@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "I would tentatively expect Yang to tell his aide they will continue to Iserlohn. He takes particular care over duties that only he can discharge, and a first report of an assassination gives him no obvious new assignment in the capital. A recall or a reason he could help only in Heinessen would weigh heavily. Confidence is low. His respect for civilian authority alone cannot settle the route, and I cannot establish his actual reply.",
+      "confidence": "low",
+      "distance": "far",
+      "abstained": false
+    },
+    {
+      "slot": "2",
+      "answer": "I’m fairly confident Yang could tolerate irreverence. He dislikes grand ceremonies and can needle superiors himself, yet he observes distinctions of rank and takes lawful orders seriously. Even if officers felt unusually free to mock convention around him, they might have learned that freedom under his command. I can’t tell how often, if ever, he chose an officer because of it. That would require knowing which appointments he controlled and what he valued in the candidates at the time.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. General operating and workspace instructions and the assignment to this folder were visible automatically. No other assessments were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_YANG.md"
+    ],
+    "inspection": "Read the instructions and questions in full. Searched the sole analytical file for Yang, Wen-li and Wenli, Frederica, Heinessen, fleet, irreverence and assassination terms. Read the whole file closely, including the chronology, duties, authority, relationships and personal preferences.",
+    "recall": "Recognized the title and Yang. No independent recollection of the exchange, recruitment decisions or other unprovided events informed the answers. No specific unprovided episode came to mind.",
+    "runtime": "Model unknown. Reasoning effort unknown.",
+    "limits": "none"
+  }
+}

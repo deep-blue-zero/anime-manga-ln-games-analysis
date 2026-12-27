@@ -5,8 +5,10 @@ scope: X_E20-E24
 scale: longitudinal_specialist
 responsibility: x_representational_world_state_mechanics
 status: active_provisional
+last_updated: 2026-12-27
+revision: AV-2026-12-27G
 generation: V2
-source_boundary: Chinese-original audiovisual evidence through complete Episode 24 targeted motion audit; E01-E24 sequential pass frozen
+source_boundary: Chinese-original audiovisual evidence through complete Episode 24 targeted motion audit; E01-E24 sequential pass frozen, E11 and E22–24 WEB comparison in QR5, E20 return with E11 and E18 controls in R27–28
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -57,6 +59,14 @@ Evidence:
 
 **Open:** literal bodily transformation, disguise, representational rewrite, or hybrid.
 
+**AV-2026-12-27G · X-RS-01–02.** [R27–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) distinguish three things that can be very close in a summary. W gives WEB seconds.
+
+| E20 | Evidence | Limit |
+|---|---|---|
+| W1423–1425 | Fingers, coin and console. A clack. A magazine carried away. | Ordinary purchase plausible. No secure interior view of the stand. |
+| W1429.625–1432.583 | Raised hand, a crack closely matching the E11 sound in QR5, burst, changed hand, city in pieces. Weak match with the E18 musical control. | Strong inference of a snap. Contact itself is masked. No matching sound can supply a missing picture. |
+| W1431–1457 | Public announcement and title, then the man on the roof. | Strong connection with the reader when taken with E21. No continuous view of a body changing or demonstration of the time required. |
+
 ### X-RS-02 — snap as recurrent execution/transition cue
 
 **Episodes:** E20–E23.
@@ -69,7 +79,7 @@ Evidence:
 
 **State:** `STRONGLY SUPPORTED CUE`.
 
-**Do not claim:** snap is necessary or sufficient for every X effect.
+**Do not claim:** snap is necessary or sufficient for every X effect. Keep a shared sound, a visible gesture and a causal requirement separate (R27).
 
 ### X-RS-03 — self-rendering plurality
 
@@ -177,10 +187,11 @@ Not yet established as:
 ### Coin
 
 Current evidence:
-- handled before E20 civilian/public transition;
+- handled before the E20 transition, several seconds before the louder crack (R27),
 - recurrent X motif;
 - appears in action/history imagery;
-- E24: X says he thought the coin invited him onto the hero path.
+- E24: X says he thought the coin invited him onto the hero path;
+- E09, identified retrospectively (`RS-E24-13`): X, in civilian presentation, gave a coin to young Qīng busking at night; E24 re-stages that gift as the event he once took for his beginning.
 
 Current best model:
 
@@ -233,11 +244,13 @@ The Association cannot rely on this contrast as a constitutional safeguard becau
 
 Later X evidence strengthens the retrospective current-layer reading of Queen's collapse after her loss.
 
+**AV-2026-12-21D** · [QR5 in TBHX-AV-E11-002](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md). At E11 WEB W1230.170 a crack survives the loss of visible detail as Queen lowers her weapon. Compare E23 W923.960 and 966.942, E24 W417.025, 500.088, 1098.005 and 1377.109. These are starts of closely matching stretches in a signal test. Listen to the surrounding passages before relating them to `X-RS-02`. No such strong match in the E22 splash test. See `RS-E24-05` on necessity.
+
 If X can change the representational state in which a combatant participates, Queen may have experienced not simply a stronger opponent but causal discontinuity outside her rule-model.
 
 Current retrospective claim:
 
-> **Queen's defeat is plausibly epistemically traumatic because X changes the level on which her rules would need to operate.**
+> **A recurrent sound links Queen’s missing interval with later scenes in which X changes the terms of an encounter. That possibility can sharpen her question without supplying an answer.**
 
 Frozen E11/E12 bodies remain immutable.
 
@@ -476,6 +489,8 @@ Current:
 
 The toss outcome is not consulted as a binary decision.
 
+**Current erratum (2026-10-25):** the “toss” above is the coin released from X's civilian hand toward young Qīng in a re-staging of the E09 nighttime gift; see `RS-E24-13`. The non-origin and open-mechanics conclusions stand.
+
 ## RS-E24-11 — spatiotemporal discontinuity at tournament convergence
 
 The history/domino sequence occurs after the night-before-tournament office/assault/bar material. It transitions continuously into the tournament opening established for the following day.
@@ -498,3 +513,18 @@ X can visualize and traverse the system while still describing himself as one of
 This strengthens the distinction between:
 - **power over local world-state**;
 - **freedom from causality**, which X never claims.
+
+## RS-E24-13 — the remembered coin was a civilian gift to young Qīng
+
+**Status:** `CONFIRMED RETROSPECTIVE IDENTITY / HIGH` — evidence intake `TBHX-AV-E09-001` (2026-10-25); [paired-source audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E09-E24_COIN_DONOR_PAIRED_SOURCE_AUDIT.md).
+
+E24 WEB 20:02–20:25 re-stages the E09 nighttime encounter (WEB 11:44–12:03): the same night square, fountain and recipient — young Qīng with her white flying-V guitar — the same gold coin with rim glyphs and a triangular emblem, and E09's coin-landing and departing-wave compositions. It shows the donor's face in the black-haired, bespectacled, dark-suited civilian presentation (`X-RS-01`), carries the same back-view figure into a finger snap and a cut to the white-suited public X, and sets X's narration `我本以为自己的英雄之路 / 是从那枚硬币开始的` over the sequence.
+
+Consequences for this ledger:
+
+- the coin event X once took for his beginning is a civilian act toward another person, not a solitary chance toss;
+- the snap appears here as a transition cue from civilian to public presentation inside a recollection; this adds one instance to `X-RS-02` and changes nothing in `RS-E24-05`;
+- the coin's mechanism remains `OPEN` (§7): nothing shows it activating powers, choosing timelines, changing fate, transferring luck, or causing Qīng's abilities;
+- E09 withholds the donor's face, so the identification is retrospective; the frozen E09 reading is unchanged.
+
+Role-sovereignty corollary: in X's own account the hero path he once dated to this night begins with an anonymous, unclaimed act of ordinary generosity performed out of the hero role. This is a character interpretation (`INT`), consistent with `P2-CR-P16`, not a mechanics finding.

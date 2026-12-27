@@ -9,7 +9,7 @@ source_boundary: "AVE-FULL-20260910: 33 source recordings computationally proces
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-09-10'
+last_updated: '2026-09-10; 2026-12-03 — Manifest 41 scoped support receiving'
 title: Gakuen Idolmaster V2 — Shinosawa Hiro AV Evidence and Metrics Matrix
 parent_authority: GKM_HIRO_COMPLETE_AUDIOVISUAL_BASELINE.md
 ---
@@ -178,3 +178,28 @@ At that prior stage, the 20 disposition categories stayed unchanged. Those added
 ## Prior authorized execution audio-trial outcome
 
 The common [audio-model validation report](SUPPORTING_DATA/AUDIO_MODEL_REVIEW.md) records the local software/model trials. Even after input delivery was demonstrated, freeform models repeatedly confused Japanese spoken lines with song or other languages and supplied unsupported musical descriptions. Those auditory judgments were **rejected as evidence**, without selectively keeping convenient outputs. ASR has only a retrieval/alignment role checked against frozen A1 text and visible captions. It does not establish heard affect, musical form, or delivery quality. No acoustic disposition is upgraded, and the direct-listening dependency is not closed.
+
+## Separate Q765 support-state hearing — 2026-12-03
+
+The twenty September rebuild dispositions and their counts above retain their historical source/mode boundary. This new scene supplies no fresh hearing of those thirty-three original recordings. H-AV-001’s spine-wide low-force hypothesis remains qualified. H-AV-002’s nonexhaustive comic model is preserved: the Q765 response has its own reported lilt and source order, without resolving all earlier joke timings. H-AV-015’s ordinary fan-labor test, H-AV-006’s crisis ethics and H-AV-020’s sustainable-floor question remain open; invoking a responsibility maxim is not an enacted longitudinal outcome.
+
+| New scene-scoped row | Own evidence | Counterpressure | Transition |
+| --- | --- | --- | --- |
+| M41-HIRO-Q765 | Hiro formulates the initial possible dismissal after Sena’s uncertainty; Sena rejects it. Hiro later borrows Sena’s actual phrase and invokes China’s responsibility maxim before requesting consultation. | Heard pleasure admits humor, challenge and deflection. Quotes/mentions use Hiro’s voice. Earlier live is uninspected; exact final vowel/breath release remains OPEN. | STRENGTHEN local response and attribution; PRESERVE prior bounded model; OPEN unique motive, performance baseline and ending precision. |
+
+[Exact three-scene guards, provenance and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). No new measurements or historical inspection credit.
+
+## Eight guarded Hiro person-part joins — 2026-12-03
+
+| Hiro part | Exact recording and scope | Requested parent / retained child (s) | Public guard delta |
+| --- | --- | --- | --- |
+| P1 Q466, [adv_event_002_main-01](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_002_main-01.txt) · 43/RA | 1年2組のアイドルたち · [usIfiHFGTcE](https://www.youtube.com/watch?v=usIfiHFGTcE), 243+251 Japanese | [32.667, 204.680) / [10.645, 182.658) | Existing China guard |
+| P0 Q679, [adv_csprt-2-0068_01](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0068_01.txt) · 37/A | 仲良しの証 · [qq4HwabOWLs](https://www.youtube.com/watch?v=qq4HwabOWLs), 135+140 Japanese | [0.150, 82.700) / [0.184, 82.732) | Existing China guard |
+| P0 Q792, [adv_csprt-3-0088_03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0088_03.txt) · 37/B | 思い出の宝箱だ、ね · [SMpB6riQzGM](https://www.youtube.com/watch?v=SMpB6riQzGM), 135+140 Japanese | [187.400, 289.400) / [5.434, 107.432) | Existing China guard |
+| P0 Q621, [adv_csprt-2-0021_01](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0021_01.txt) · 37/C | 第五種接近遭遇 · [1fYeebxeTkg](https://www.youtube.com/watch?v=1fYeebxeTkg), 135+140 Japanese | [0.150, 54.600) / [0.184, 54.632) | One new guard |
+| P0 Q737, [adv_csprt-3-0050_03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0050_03.txt) · 46/A | あなたたちのことが好き · [eEVQ0nB4Jkw](https://www.youtube.com/watch?v=eEVQ0nB4Jkw), 134+140 Japanese | [199.250, 299.065) / [6.751, 106.564) | One new guard |
+| P1 Q484, [adv_event_006_main-04](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_006_main-04.txt) · 48/A | 初星温泉～木枯らしに散る～ 第4話 · [kxKzSCJs6wA](https://www.youtube.com/watch?v=kxKzSCJs6wA), 137+251-1 Japanese | [864.750, 963.950) / [6.750, 105.950) | One new guard |
+| P1 Q722, [adv_csprt-3-0010_01](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0010_01.txt) · 48/B | 可愛いと可愛いで可愛い！ · お部屋訪問ー千奈の部屋ー · [f6LSf6cW0GM](https://www.youtube.com/watch?v=f6LSf6cW0GM), 136+140 Japanese | [0.250, 84.700) / [0.284, 84.732) | One new guard |
+| P1 Q724, [adv_csprt-3-0016_02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0016_02.txt) · 48/C | 1人たりとも欠ける事なく · よくわからない同士 · [1LUofvcyGy4](https://www.youtube.com/watch?v=1LUofvcyGy4), 136+140-1 Japanese | [70.000, 147.600) / [10.001, 87.599) | One new guard |
+
+The linked source index holds exact SHA-256 identities and rational clock mappings. These findings come from the retained native audio and discrete picture evidence. No addition changes the historical rebuild’s 33-source or 636-sample accounting. [Dialogue findings](GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)

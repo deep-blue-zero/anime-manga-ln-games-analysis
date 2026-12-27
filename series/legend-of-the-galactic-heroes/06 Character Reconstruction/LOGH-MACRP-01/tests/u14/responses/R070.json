@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Yang",
+      "answer": "The timing weakens the claim. Frederica, Schönkopf, Attenborough and Cazellnu had already organized Yang’s rescue. His name could hold the group together without his having to win them over. Yang Fleet was familiar shorthand for a command whose officers teased and challenged him. Given his distaste for the hero role and his earlier choice of retirement, he would more likely tolerate that shorthand for convenience than campaign for personal allegiance. Who proposed what, how the choice was settled and what the wandering force actually called itself remain unclear.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent, detached respondent. General operating and workspace instructions were visible automatically. Only the assigned packet and its materials informed the answer.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analyses for Yang, Wen-li, Japanese forms, epithets, fleet names, naming, votes, wandering, chronology and loyalty. Closely read relevant passages in 01, 03, 06, 08, 09, 10 and 12 on the time frame, rescue, retirement, heroic reputation, command relationships and republican aims. Distinguished the later government naming from the fleet question.",
+    "recall": "I recognize the title and characters. No unprovided episode details or naming outcome came to mind or informed the response.",
+    "runtime": "Codex based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "No access issues. The specific fleet naming procedure and usage in this interval are not established."
+  }
+}

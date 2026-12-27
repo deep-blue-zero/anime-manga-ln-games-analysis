@@ -4,11 +4,30 @@ subtitle: Corpus guide, mature thesis, document map, source policy, and reuse in
 version: '1.0'
 date: '2026-08-11'
 source_status_label: Definitive second-pass synthesis complete
+governing_architecture: series/legend-of-the-galactic-heroes/00 Frameworks/LOGH_Multi_Document_Synthesis_Architecture_v1.1.md
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 primary_corpus: 田中芳樹『銀河英雄伝説』本伝1–10・外伝1–5
+character_reconstruction_runs:
+- run_id: LOGH-MACRP-01
+  protocol: governance/source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md
+  modes: MACRP-T with MACRP-R components; MACRP-F not authorized
+  pass_state: completed
+  run_record: series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH-MACRP-01/LOGH_MACRP_01_RUN_RECORD.md
+  held_artifacts: []
+  outputs_authority: >-
+    Current derived character references under architecture v1.1 Part XII.
+    Run drafts, findings and tests remain noncurrent provenance.
+  character_directory: "series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH_MONOGRAPH_QUALIFICATION_RECORD.md"
+  claim_revision_ledger: "series/legend-of-the-galactic-heroes/03 Evidence and Crosswalk/LOGH_CLAIM_REVISION_LEDGER.md"
+  discovery_and_evaluation_leads: >-
+    The directory lists the 52 profile paths, boundaries and remaining gaps.
+    Run record Section 13 identifies the shared tables, evidence changes and test limits.
+  next_authorized_action: >-
+    None in this run. See the owner decision and closure in Sections 1, 12.2 and 13.
+  registration_note: Administrative routing metadata under AGENT_ROUTING Section 8.2; no analytical content of this release is changed
 ---
 
 # 銀河英雄伝説 / *Legend of the Galactic Heroes*

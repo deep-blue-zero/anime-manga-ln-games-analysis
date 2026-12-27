@@ -1,0 +1,2010 @@
+[
+  {
+    "unit": "E01",
+    "RAW-WEBRIP": {
+      "sha256": "25ab170c51bd5d919bdd7ba225ebac638fa295ebd965e22e64ca0719580f0c1c",
+      "bytes": 794737141,
+      "manifest_match": true
+    },
+    "JP-ASS": {
+      "sha256": "52a08aa4e3f1ed9fa203f5f0aee043b5b21e7f41fc0198ebb900a4f75aa7daeb",
+      "bytes": 48082,
+      "manifest_match": true
+    },
+    "streams": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "hevc",
+          "codec_type": "video",
+          "r_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "r_frame_rate": "0/0",
+          "start_time": "0.019000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 4,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "start_time": "0.000000",
+        "duration": "1421.010000"
+      }
+    },
+    "cuecount": 518,
+    "subtitle_witness_same_as_supplied": true
+  },
+  {
+    "unit": "E02",
+    "RAW-WEBRIP": {
+      "sha256": "bf02691e3d0cf50b3d0609512c607340aa67dd8b2306e9b06c49c937cc24291e",
+      "bytes": 609813985,
+      "manifest_match": true
+    },
+    "JP-ASS": {
+      "sha256": "83dbde2bb208cf1c4c4458a50f438b05d828e2efeb83562ec0c2b848dd0b0187",
+      "bytes": 50379,
+      "manifest_match": true
+    },
+    "streams": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "hevc",
+          "codec_type": "video",
+          "r_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "r_frame_rate": "0/0",
+          "start_time": "0.019000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 4,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "start_time": "0.000000",
+        "duration": "1420.963000"
+      }
+    },
+    "cuecount": 537,
+    "subtitle_witness_same_as_supplied": true
+  },
+  {
+    "unit": "E03",
+    "RAW-WEBRIP": {
+      "sha256": "564329530c65609613998b99aecb1fbe57670c8779e316099c6fcd963c187e4f",
+      "bytes": 816520363,
+      "manifest_match": true
+    },
+    "JP-ASS": {
+      "sha256": "2440314fedf225594774a61d010fd47db255cfc723231010dcb72ddd30f01940",
+      "bytes": 44035,
+      "manifest_match": true
+    },
+    "streams": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "hevc",
+          "codec_type": "video",
+          "r_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "r_frame_rate": "0/0",
+          "start_time": "0.019000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 4,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "start_time": "0.000000",
+        "duration": "1421.010000"
+      }
+    },
+    "cuecount": 440,
+    "subtitle_witness_same_as_supplied": true
+  },
+  {
+    "unit": "E04",
+    "RAW-WEBRIP": {
+      "sha256": "597aebc1b6dcb353b23067c83065f9277a6f1b49d7ebeb7aa109f901750f7fea",
+      "bytes": 585622110,
+      "manifest_match": true
+    },
+    "JP-ASS": {
+      "sha256": "c29f2482391b59d9e7f482d49e1946297ef4ebc7c3c7d19f64deb38ad08d4882",
+      "bytes": 51545,
+      "manifest_match": true
+    },
+    "streams": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "hevc",
+          "codec_type": "video",
+          "r_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "r_frame_rate": "0/0",
+          "start_time": "0.019000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 4,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "start_time": "0.000000",
+        "duration": "1421.010000"
+      }
+    },
+    "cuecount": 541,
+    "subtitle_witness_same_as_supplied": true
+  },
+  {
+    "unit": "E05",
+    "RAW-WEBRIP": {
+      "sha256": "cdcb40a21ffcfe62296e014d173207cbc102d7a7dc6f2f568794bc35062e0612",
+      "bytes": 757689097,
+      "manifest_match": true
+    },
+    "JP-ASS": {
+      "sha256": "157b812ee698c9774431b356715383ae434a920712b63c907423d3b7cec58c87",
+      "bytes": 74015,
+      "manifest_match": true
+    },
+    "streams": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "hevc",
+          "codec_type": "video",
+          "r_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "r_frame_rate": "0/0",
+          "start_time": "0.019000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 4,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "start_time": "0.000000",
+        "duration": "1421.056000"
+      }
+    },
+    "cuecount": 668,
+    "subtitle_witness_same_as_supplied": true
+  },
+  {
+    "unit": "E06",
+    "RAW-WEBRIP": {
+      "sha256": "acb07b13704a82a1b4475e9c3eb12f57e08a28c8f60ea4da1c55be5158cf0984",
+      "bytes": 578614037,
+      "manifest_match": true
+    },
+    "JP-ASS": {
+      "sha256": "c98cda845179f4a7afcc653857082513da85db56efb039833cf0a26f11c5d7c4",
+      "bytes": 94804,
+      "manifest_match": true
+    },
+    "streams": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "hevc",
+          "codec_type": "video",
+          "r_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "r_frame_rate": "0/0",
+          "start_time": "0.019000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 4,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 17,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 18,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "start_time": "0.000000",
+        "duration": "1421.103000"
+      }
+    },
+    "cuecount": 794,
+    "subtitle_witness_same_as_supplied": true
+  },
+  {
+    "unit": "E07",
+    "RAW-WEBRIP": {
+      "sha256": "25bae24102c2231c4d10a7669737b10a30cf62f996c05dbca7bd028976d81a7e",
+      "bytes": 569989906,
+      "manifest_match": true
+    },
+    "JP-ASS": {
+      "sha256": "8b4f4c5a13e7c31900c32779ccf29992acf4b0b0c03843e045e553efde5caaff",
+      "bytes": 43736,
+      "manifest_match": true
+    },
+    "streams": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "hevc",
+          "codec_type": "video",
+          "r_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "r_frame_rate": "0/0",
+          "start_time": "0.019000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 4,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "start_time": "0.000000",
+        "duration": "1421.056000"
+      }
+    },
+    "cuecount": 450,
+    "subtitle_witness_same_as_supplied": true
+  },
+  {
+    "unit": "E08",
+    "RAW-WEBRIP": {
+      "sha256": "c39ec74805cff910fc5a11cf0fb1dd2497bb1cfe8a28f6cb3d7b02666e66e9de",
+      "bytes": 780656940,
+      "manifest_match": true
+    },
+    "JP-ASS": {
+      "sha256": "eb74637a2e602a31559656e412bc65b4ad05129c3b6e8d53a8b35e028aa3d001",
+      "bytes": 45146,
+      "manifest_match": true
+    },
+    "streams": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "hevc",
+          "codec_type": "video",
+          "r_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "r_frame_rate": "0/0",
+          "start_time": "0.019000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 4,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 17,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "start_time": "0.000000",
+        "duration": "1421.056000"
+      }
+    },
+    "cuecount": 465,
+    "subtitle_witness_same_as_supplied": true
+  },
+  {
+    "unit": "E09",
+    "RAW-WEBRIP": {
+      "sha256": "b7771796cb88a324831a88c6a9d05ec56142978f5086ee35dbb15468b088fcf5",
+      "bytes": 875667122,
+      "manifest_match": true
+    },
+    "JP-ASS": {
+      "sha256": "57d74a5be0d460dac16a1596d534b5d94d99f808ec59a941dfd7c2cae5a19ffa",
+      "bytes": 49390,
+      "manifest_match": true
+    },
+    "streams": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "hevc",
+          "codec_type": "video",
+          "r_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "r_frame_rate": "0/0",
+          "start_time": "0.019000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 4,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 17,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 18,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 19,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 20,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "start_time": "0.000000",
+        "duration": "1421.103000"
+      }
+    },
+    "cuecount": 501,
+    "subtitle_witness_same_as_supplied": true
+  },
+  {
+    "unit": "E10",
+    "RAW-WEBRIP": {
+      "sha256": "26e76c0b41cc1ddc4bbafe6d6d8a4c80f76eb6e739ba8d1e9d29255149b64110",
+      "bytes": 600944790,
+      "manifest_match": true
+    },
+    "JP-ASS": {
+      "sha256": "fb4b5a2c1e3c78374d87e8734f8e64a3559319d653564c5d04c902917d8d15f3",
+      "bytes": 49583,
+      "manifest_match": true
+    },
+    "streams": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "hevc",
+          "codec_type": "video",
+          "r_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "r_frame_rate": "0/0",
+          "start_time": "0.019000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 4,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 17,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 18,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "start_time": "0.000000",
+        "duration": "1421.010000"
+      }
+    },
+    "cuecount": 507,
+    "subtitle_witness_same_as_supplied": true
+  },
+  {
+    "unit": "E11",
+    "RAW-WEBRIP": {
+      "sha256": "80e76ba2a3e73b687c08ecd10dd3f9671034eedbe002ad76de56d782909ff5d5",
+      "bytes": 728091721,
+      "manifest_match": true
+    },
+    "JP-ASS": {
+      "sha256": "a8167e802aac1217e4c78b42333ab36416cccae1bff9e9be9694e9f3281d6464",
+      "bytes": 40246,
+      "manifest_match": true
+    },
+    "streams": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "hevc",
+          "codec_type": "video",
+          "r_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "r_frame_rate": "0/0",
+          "start_time": "0.019000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 4,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 17,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 18,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 19,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 20,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "start_time": "0.000000",
+        "duration": "1421.103000"
+      }
+    },
+    "cuecount": 416,
+    "subtitle_witness_same_as_supplied": true
+  },
+  {
+    "unit": "E12",
+    "RAW-WEBRIP": {
+      "sha256": "ae8470e0f6bb6a3b5e355824bdf2e6f623670362adf8f1081ab4dc9850546a20",
+      "bytes": 656533379,
+      "manifest_match": true
+    },
+    "JP-ASS": {
+      "sha256": "e7338b1e74ae874e03317e57f3f686d1b34a8c235040a6d969518035e1196c04",
+      "bytes": 48361,
+      "manifest_match": true
+    },
+    "streams": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "hevc",
+          "codec_type": "video",
+          "r_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "r_frame_rate": "0/0",
+          "start_time": "0.019000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "chi"
+          }
+        },
+        {
+          "index": 4,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "otf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "start_time": "0.000000",
+        "duration": "1420.963000"
+      }
+    },
+    "cuecount": 482,
+    "subtitle_witness_same_as_supplied": true
+  }
+]

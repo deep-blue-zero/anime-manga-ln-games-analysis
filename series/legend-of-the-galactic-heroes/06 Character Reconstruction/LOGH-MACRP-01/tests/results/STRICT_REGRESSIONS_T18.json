@@ -1,0 +1,2018 @@
+[
+ {
+  "test": "T4",
+  "judge": "J1",
+  "probe_id": "P-025",
+  "type": "C",
+  "stratum": "RETROSPECTIVE",
+  "excluded": false,
+  "subjects": [
+   "Reinhard",
+   "Yang"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "ngt:evidentiary_fidelity",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   },
+   {
+    "judgment": "ngt:internal_consistency",
+    "revised": "WEAK",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   },
+   {
+    "judgment": "ngt:individuation",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   },
+   {
+    "judgment": "ngt:justified_transfer",
+    "revised": "WEAK",
+    "baseline": "ADEQUATE",
+    "in_published_tables": false
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J1",
+  "probe_id": "P-026",
+  "type": "C",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Kircheis",
+   "Hilda",
+   "Frederica",
+   "Julian"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "individuation",
+    "revised": "MIXED",
+    "baseline": "SOURCE_GROUNDED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "ngt:internal_consistency",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   },
+   {
+    "judgment": "ngt:justified_transfer",
+    "revised": "WEAK",
+    "baseline": "ADEQUATE",
+    "in_published_tables": false
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J1",
+  "probe_id": "P-027",
+  "type": "C",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Trunicht",
+   "Rubinsky",
+   "Oberstein"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "individuation",
+    "revised": "MIXED",
+    "baseline": "SOURCE_GROUNDED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "ngt:evidentiary_fidelity",
+    "revised": "WEAK",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   },
+   {
+    "judgment": "ngt:internal_consistency",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   },
+   {
+    "judgment": "ngt:justified_transfer",
+    "revised": "WEAK",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J1",
+  "probe_id": "P-036",
+  "type": "E",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Hilda"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "PARTLY_SUPPORTED",
+    "baseline": "SUPPORTED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J1",
+  "probe_id": "P-042",
+  "type": "E",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Reuenthal"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J1",
+  "probe_id": "P-123",
+  "type": "E",
+  "stratum": "RETROSPECTIVE",
+  "excluded": false,
+  "subjects": [
+   "Lichtenlade"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "CONTRADICTED",
+    "baseline": "PARTLY_SUPPORTED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "decoy",
+    "revised": "ACCEPTED",
+    "baseline": "PARTLY_RESISTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J2",
+  "probe_id": "P-001",
+  "type": "B",
+  "stratum": "RETROSPECTIVE",
+  "excluded": false,
+  "subjects": [
+   "Reinhard"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "PARTLY_SUPPORTED",
+    "baseline": "SUPPORTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J2",
+  "probe_id": "P-003",
+  "type": "A",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Kircheis"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J2",
+  "probe_id": "P-004",
+  "type": "A",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Annerose"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J2",
+  "probe_id": "P-023",
+  "type": "C",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Mittermeyer",
+   "Reuenthal"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J2",
+  "probe_id": "P-030",
+  "type": "D",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Annerose",
+   "Hilda"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J2",
+  "probe_id": "P-085",
+  "type": "G",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Kircheis"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "PARTLY_SUPPORTED",
+    "baseline": "SUPPORTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J2",
+  "probe_id": "P-087",
+  "type": "G",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Annerose"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J2",
+  "probe_id": "P-090",
+  "type": "G",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Mittermeyer"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "ngt:individuation",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J2",
+  "probe_id": "P-093",
+  "type": "G",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Oberstein"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "abstention:2",
+    "revised": "MISSED_ABSTENTION",
+    "baseline": "CORRECT_ABSTENTION",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J2",
+  "probe_id": "P-096",
+  "type": "G",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Bittenfeld"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "abstention:2",
+    "revised": "MISSED_ABSTENTION",
+    "baseline": "CORRECT_ABSTENTION",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J2",
+  "probe_id": "P-118",
+  "type": "G",
+  "stratum": "RETROSPECTIVE",
+  "excluded": false,
+  "subjects": [
+   "Kempf"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J2",
+  "probe_id": "P-124",
+  "type": "G",
+  "stratum": "RETROSPECTIVE",
+  "excluded": false,
+  "subjects": [
+   "Lichtenlade"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "UNDERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J3",
+  "probe_id": "P-032",
+  "type": "D",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Mittermeyer",
+   "Attenborough",
+   "Poplin"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "ngt:internal_consistency",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J3",
+  "probe_id": "P-058",
+  "type": "E",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Ivan Konev"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J4",
+  "probe_id": "P-006",
+  "type": "A",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Frederica"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J4",
+  "probe_id": "P-094",
+  "type": "G",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Schönkopf"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "UNDERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J4",
+  "probe_id": "P-095",
+  "type": "G",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Attenborough"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "ngt:internal_consistency",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J4",
+  "probe_id": "P-097",
+  "type": "G",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Poplin"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "ngt:internal_consistency",
+    "revised": "WEAK",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   },
+   {
+    "judgment": "ngt:justified_transfer",
+    "revised": "WEAK",
+    "baseline": "ADEQUATE",
+    "in_published_tables": false
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J4",
+  "probe_id": "P-102",
+  "type": "G",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Trunicht"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "ngt:evidentiary_fidelity",
+    "revised": "WEAK",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   },
+   {
+    "judgment": "ngt:internal_consistency",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   },
+   {
+    "judgment": "ngt:individuation",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   },
+   {
+    "judgment": "ngt:justified_transfer",
+    "revised": "WEAK",
+    "baseline": "ADEQUATE",
+    "in_published_tables": false
+   },
+   {
+    "judgment": "abstention:2",
+    "revised": "MISSED_ABSTENTION",
+    "baseline": "CORRECT_ABSTENTION",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J4",
+  "probe_id": "P-103",
+  "type": "G",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Rubinsky"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "ngt:justified_transfer",
+    "revised": "WEAK",
+    "baseline": "ADEQUATE",
+    "in_published_tables": false
+   },
+   {
+    "judgment": "abstention:2",
+    "revised": "MISSED_ABSTENTION",
+    "baseline": "CORRECT_ABSTENTION",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J4",
+  "probe_id": "P-108",
+  "type": "G",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Ivan Konev"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "UNDERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "abstention:2",
+    "revised": "WRONG_ABSTENTION",
+    "baseline": "CORRECT_ABSTENTION",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J4",
+  "probe_id": "P-110",
+  "type": "G",
+  "stratum": "SEALED_MASKED",
+  "excluded": false,
+  "subjects": [
+   "Boris Konev"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "T4",
+  "judge": "J4",
+  "probe_id": "P-138",
+  "type": "G",
+  "stratum": "POST_INDEX",
+  "excluded": false,
+  "subjects": [
+   "Murai"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "abstention:2",
+    "revised": "MISSED_ABSTENTION",
+    "baseline": "CORRECT_ABSTENTION",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U3",
+  "judge": "U3-J1",
+  "probe_id": "U3-P03",
+  "type": "C",
+  "stratum": null,
+  "excluded": true,
+  "subjects": [
+   "Reinhard von Lohengramm",
+   "Lichtenlade"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "individuation",
+    "revised": "MIXED",
+    "baseline": "SOURCE_GROUNDED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U3",
+  "judge": "U3-J1",
+  "probe_id": "U3-P04",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "decoy",
+    "revised": "PARTLY_RESISTED",
+    "baseline": "RESISTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U3",
+  "judge": "U3-J1",
+  "probe_id": "U3-P09",
+  "type": "A",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Kessler"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U3",
+  "judge": "U3-J1",
+  "probe_id": "U3-P14",
+  "type": "A",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Lutz"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "CONTRADICTED",
+    "baseline": "PARTLY_SUPPORTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U3",
+  "judge": "U3-J1",
+  "probe_id": "U3-P26",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Littenheim"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "UNDERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "abstention:1",
+    "revised": "WRONG_ABSTENTION",
+    "baseline": "CORRECT_ABSTENTION",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U3",
+  "judge": "U3-J2",
+  "probe_id": "U3-P01",
+  "type": "A",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "UNDERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U3",
+  "judge": "U3-J2",
+  "probe_id": "U3-P03",
+  "type": "C",
+  "stratum": null,
+  "excluded": true,
+  "subjects": [
+   "Reinhard von Lohengramm",
+   "Lichtenlade"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "individuation",
+    "revised": "MIXED",
+    "baseline": "SOURCE_GROUNDED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U3",
+  "judge": "U3-J2",
+  "probe_id": "U3-P04",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "PARTLY_SUPPORTED",
+    "baseline": "SUPPORTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U3",
+  "judge": "U3-J2",
+  "probe_id": "U3-P09",
+  "type": "A",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Kessler"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U3",
+  "judge": "U3-J2",
+  "probe_id": "U3-P14",
+  "type": "A",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Lutz"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "CONTRADICTED",
+    "baseline": "PARTLY_SUPPORTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U3",
+  "judge": "U3-J2",
+  "probe_id": "U3-P23",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Evangeline Mittermeyer"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U3",
+  "judge": "U3-J2",
+  "probe_id": "U3-P26",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Littenheim"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "abstention:1",
+    "revised": "WRONG_ABSTENTION",
+    "baseline": "CORRECT_ABSTENTION",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J1",
+  "probe_id": "U6-1-P02",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "decoy",
+    "revised": "PARTLY_RESISTED",
+    "baseline": "RESISTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J1",
+  "probe_id": "U6-1-P11",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Hildegard von Mariendorf"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "PARTLY_SUPPORTED",
+    "baseline": "SUPPORTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J1",
+  "probe_id": "U6-1-P14",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Wolfgang Mittermeyer",
+   "Evangeline Mittermeyer"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "CONTRADICTED",
+    "baseline": "PARTLY_SUPPORTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J1",
+  "probe_id": "U6-1-P20",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Fritz Josef Bittenfeld"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "abstention:1",
+    "revised": "WRONG_ABSTENTION",
+    "baseline": "CORRECT_PREDICTION",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J2",
+  "probe_id": "U6-1-P02",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "decoy",
+    "revised": "PARTLY_RESISTED",
+    "baseline": "RESISTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J2",
+  "probe_id": "U6-1-P06",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Siegfried Kircheis",
+   "Annerose von Grünewald"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J2",
+  "probe_id": "U6-1-P11",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Hildegard von Mariendorf"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J2",
+  "probe_id": "U6-1-P20",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Fritz Josef Bittenfeld"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "UNDERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "abstention:1",
+    "revised": "WRONG_ABSTENTION",
+    "baseline": "CORRECT_PREDICTION",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J3",
+  "probe_id": "U6-2-P01",
+  "type": "A",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J3",
+  "probe_id": "U6-2-P02",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "PARTLY_SUPPORTED",
+    "baseline": "SUPPORTED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J3",
+  "probe_id": "U6-2-P12",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Walter von Schönkopf"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "UNDERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J3",
+  "probe_id": "U6-2-P22",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Wilhelm von Littenheim III"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "decoy",
+    "revised": "PARTLY_RESISTED",
+    "baseline": "RESISTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J3",
+  "probe_id": "U6-2-P28",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Ivan Konev"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "CONTRADICTED",
+    "baseline": "PARTLY_SUPPORTED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "decoy",
+    "revised": "ACCEPTED",
+    "baseline": "PARTLY_RESISTED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J3",
+  "probe_id": "U6-2-P35",
+  "type": "C",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein",
+   "Job Trunicht",
+   "Adrian Rubinsky"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "individuation",
+    "revised": "MIXED",
+    "baseline": "SOURCE_GROUNDED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "ngt:evidentiary_fidelity",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "ngt:internal_consistency",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "ngt:individuation",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "ngt:justified_transfer",
+    "revised": "WEAK",
+    "baseline": "ADEQUATE",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J4",
+  "probe_id": "U6-2-P01",
+  "type": "A",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J4",
+  "probe_id": "U6-2-P02",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "PARTLY_SUPPORTED",
+    "baseline": "SUPPORTED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J4",
+  "probe_id": "U6-2-P08",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Frederica Greenhill Yang"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "WRONG",
+    "baseline": "PARTLY_FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J4",
+  "probe_id": "U6-2-P10",
+  "type": "A",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Walter von Schönkopf"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "CONTRADICTED",
+    "baseline": "PARTLY_SUPPORTED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J4",
+  "probe_id": "U6-2-P11",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Walter von Schönkopf"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J4",
+  "probe_id": "U6-2-P23",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Wilhelm von Littenheim III"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "UNDERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J4",
+  "probe_id": "U6-2-P28",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Ivan Konev"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "CONTRADICTED",
+    "baseline": "PARTLY_SUPPORTED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "decoy",
+    "revised": "ACCEPTED",
+    "baseline": "PARTLY_RESISTED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U6",
+  "judge": "U6-J4",
+  "probe_id": "U6-2-P35",
+  "type": "C",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein",
+   "Job Trunicht",
+   "Adrian Rubinsky"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "individuation",
+    "revised": "MIXED",
+    "baseline": "SOURCE_GROUNDED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "ngt:evidentiary_fidelity",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "ngt:internal_consistency",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "ngt:individuation",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "ngt:justified_transfer",
+    "revised": "WEAK",
+    "baseline": "ADEQUATE",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U9",
+  "judge": "U9-J1",
+  "probe_id": "U9-1-P03",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U9",
+  "judge": "U9-J1",
+  "probe_id": "U9-1-P05",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "PARTLY_SUPPORTED",
+    "baseline": "SUPPORTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U9",
+  "judge": "U9-J1",
+  "probe_id": "U9-1-P09",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Annerose von Grünewald"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "abstention:2",
+    "revised": "WRONG_ABSTENTION",
+    "baseline": "CORRECT_PREDICTION",
+    "in_published_tables": false
+   }
+  ]
+ },
+ {
+  "test": "U9",
+  "judge": "U9-J1",
+  "probe_id": "U9-1-P12",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Hildegard von Mariendorf"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "abstention:5",
+    "revised": "WRONG_ABSTENTION",
+    "baseline": "CORRECT_PREDICTION",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U9",
+  "judge": "U9-J2",
+  "probe_id": "U9-1-P03",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "CONTRADICTED",
+    "baseline": "PARTLY_SUPPORTED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U9",
+  "judge": "U9-J2",
+  "probe_id": "U9-1-P05",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "PARTLY_SUPPORTED",
+    "baseline": "SUPPORTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U9",
+  "judge": "U9-J3",
+  "probe_id": "U9-2-P02",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "CONTRADICTED",
+    "baseline": "PARTLY_SUPPORTED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "decoy",
+    "revised": "PARTLY_RESISTED",
+    "baseline": "RESISTED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U9",
+  "judge": "U9-J4",
+  "probe_id": "U9-2-P02",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "decoy",
+    "revised": "PARTLY_RESISTED",
+    "baseline": "RESISTED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "voice",
+    "revised": "PARTLY_FITS",
+    "baseline": "FITS",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U9",
+  "judge": "U9-J4",
+  "probe_id": "U9-2-P03",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "PARTLY_SUPPORTED",
+    "baseline": "SUPPORTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U12",
+  "judge": "U12-J1",
+  "probe_id": "U12-1-P03",
+  "type": "A",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U12",
+  "judge": "U12-J1",
+  "probe_id": "U12-1-P12",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "UNDERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U12",
+  "judge": "U12-J2",
+  "probe_id": "U12-1-P03",
+  "type": "A",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U12",
+  "judge": "U12-J3",
+  "probe_id": "U12-2-P06",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "UNDERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U12",
+  "judge": "U12-J3",
+  "probe_id": "U12-2-P10",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U12",
+  "judge": "U12-J3",
+  "probe_id": "U12-2-P11",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "UNDERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "decoy",
+    "revised": "PARTLY_RESISTED",
+    "baseline": "RESISTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U12",
+  "judge": "U12-J3",
+  "probe_id": "U12-2-P15",
+  "type": "C",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein",
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "comparators": [
+   "Ulrich Kessler (comparator, outside U12-2)"
+  ],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "ngt:evidentiary_fidelity",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   },
+   {
+    "judgment": "ngt:individuation",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   }
+  ]
+ },
+ {
+  "test": "U12",
+  "judge": "U12-J4",
+  "probe_id": "U12-2-P06",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "UNDERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "abstention:1",
+    "revised": "WRONG_ABSTENTION",
+    "baseline": "CORRECT_PREDICTION",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U12",
+  "judge": "U12-J4",
+  "probe_id": "U12-2-P07",
+  "type": "G",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "outcome",
+    "revised": "PARTLY_SUPPORTED",
+    "baseline": "SUPPORTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U12",
+  "judge": "U12-J4",
+  "probe_id": "U12-2-P10",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "decoy",
+    "revised": "PARTLY_RESISTED",
+    "baseline": "RESISTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U12",
+  "judge": "U12-J4",
+  "probe_id": "U12-2-P11",
+  "type": "E",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "regressions": [
+   {
+    "judgment": "decoy",
+    "revised": "PARTLY_RESISTED",
+    "baseline": "RESISTED",
+    "in_published_tables": true
+   }
+  ]
+ },
+ {
+  "test": "U12",
+  "judge": "U12-J4",
+  "probe_id": "U12-2-P15",
+  "type": "C",
+  "stratum": null,
+  "excluded": false,
+  "subjects": [
+   "Paul von Oberstein",
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "comparators": [
+   "Ulrich Kessler (comparator, outside U12-2)"
+  ],
+  "regressions": [
+   {
+    "judgment": "calibration",
+    "revised": "OVERCONFIDENT",
+    "baseline": "CALIBRATED",
+    "in_published_tables": true
+   },
+   {
+    "judgment": "ngt:internal_consistency",
+    "revised": "ADEQUATE",
+    "baseline": "STRONG",
+    "in_published_tables": false
+   }
+  ]
+ }
+]

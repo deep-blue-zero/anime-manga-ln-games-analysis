@@ -2,21 +2,34 @@
 title: Manga / Anime Reasoning and Model Routing Policy
 artifact_id: MANGA_ANIME_REASONING_MODEL_ROUTING_POLICY
 artifact_type: reasoning_model_routing_policy
-version: "2.1"
+version: "2.5"
 status: canonical
 scope: corpus-wide cognitive workload classification and model resolution
 created: 2026-08-27
-last_updated: 2026-10-15
+last_updated: 2026-12-13
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
-current_provider: OpenAI
-current_model_families: [GPT-5.6, GPT-6]
-current_chatgpt_mapping_verified: 2026-09-13
-current_pricing_verified: 2026-09-13
+provider_snapshots:
+  OpenAI:
+    model_families: [GPT-5.6, GPT-6]
+    product_mapping_verified: 2026-09-13
+    pricing_verified: 2026-09-13
+    av_example_models: [GPT-6.3 Astra]
+    av_product_mapping_verified: 2026-12-13
+  Google:
+    product_surface: Antigravity
+    example_models: [Gemini 4 Neon, Gemini 4 Carbon]
+    product_mapping_verified: 2026-11-26
+    pricing_verified: null
+  Meta:
+    product_surface: Muse Code
+    example_models: [Muse Wonder Full]
+    product_mapping_verified: 2026-12-13
+    pricing_verified: null
 provider_verification_scope: public documentation; not the owner's live account settings
 project_mapping_status: PROPOSED_DEFAULTS_PENDING_PROJECT_CALIBRATION
-drafted_against_commit: b331a3b746622760db394ac1a79367263236336f
+drafted_against_commit: 05c6712afc42bbb14000485d89eb72e68a57c197
 canonical_home: governance/source-policies/MANGA_ANIME_REASONING_AND_MODEL_ROUTING_POLICY.md
 supersedes: null
 superseded_by: null
@@ -38,7 +51,7 @@ It owns cognitive workload classification and model/effort resolution. Related d
 
 | Responsibility | Governing document |
 |---|---|
-| Environment capabilities, stage ownership, and multi-environment arrangements | [Execution topology policy](MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md) |
+| Environment capabilities, stage ownership, multi-environment arrangements, and multi-agent participation in source readings | [Execution topology policy](MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md) |
 | Preferred lifecycle for long-series work | [Long-series hybrid execution protocol](MANGA_ANIME_LONG_SERIES_HYBRID_EXECUTION_PROTOCOL.md) |
 | Cross-session transfer and acceptance requirements | [Analytical handoff contract](MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) |
 | Infrastructure required before sequential analysis | [Project initiation policy](MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md) |
@@ -101,9 +114,23 @@ Apparent contradiction may arise from chronology, unreliable narration, ignoranc
 
 No amount of reasoning substitutes for a missing source, an inaccessible file, or a perception channel that was never inspected.
 
+### 4.1 Allocate five dimensions separately
+
+Allocate compute to the actual responsibility, uncertainty and consequences of error. Do not automatically inherit the strongest model and deepest effort for every worker. Preserve an established adequate configuration until a justified prospective change is supported under Sections 8 and 17.
+
+| Dimension | Allocation question | Governing boundary |
+|---|---|---|
+| Model capability | Can this model perform the assigned language, perception and analytical work? | Verify the required capability; a tier label is insufficient |
+| Reasoning effort | How much weighing of interacting evidence does the responsibility require? | Resolve the actual exposed control, independently of model choice |
+| Evidence delivery | Which resolution, crop, clip, text layer and surrounding context preserve the necessary evidence? | The inspection-lane policy governs fidelity and claim permissions |
+| Context scope | Which source state and analytical records must this participant retain or retrieve? | Preserve knowledge boundaries, material detail and recoverable evidence |
+| Verification arrangement | Which independent specialist, reviewer and adjudication responsibilities are needed? | Existing method and topology acceptance requirements remain binding |
+
+A change in one dimension does not establish adequacy in another. Lower effort does not repair oversized context, a larger model does not inspect omitted pages, and a high-resolution still does not supply motion or audio. Use the [compute-allocation guide](templates/MANGA_ANIME_COMPUTE_ALLOCATION_GUIDE.md) to apply these decisions through existing project records.
+
 ## 5. Current provider snapshot and proposed resolutions
 
-**Snapshot scope (2026-10-15).** This snapshot covers OpenAI products only and was last checked on 2026-09-13; its review prompt (Section 9) has passed, so recheck a product fact below before relying on it. Work run by another provider's agents resolves each reasoning class to a configuration documented for its own environment, records the model and effort at the operation or artifact level (Section 12), and assumes no equivalence to the configurations below. Another provider joins this snapshot only with dated official sources, like the OpenAI entries.
+**Snapshot scope.** Sections 5.1–5.2 retain the OpenAI snapshot last checked on 2026-09-13; its review prompt (Section 9) has passed, so recheck a product fact there before relying on it. Section 5.3 retains the Google Antigravity subset checked on 2026-11-26. Section 5.4 adds a narrowly scoped OpenAI AV and Meta Muse Code snapshot checked on 2026-12-13; it does not refresh earlier product or pricing facts or establish the owner's live settings. Each provider resolves reasoning classes to configurations documented for its own environment and records actual model and effort at operation level (Section 12). No equivalence across providers is assumed. Further provider facts join only with dated official sources.
 
 ### 5.1 Officially documented product facts, checked 2026-09-13
 
@@ -129,6 +156,51 @@ The default long-series arrangement selects a fresh cloud Pro session for substa
 
 Exact exposed effort names must be verified on the chosen surface. No numeric conversion between Chat, Work, Codex, API, or third-party reasoning controls is asserted here.
 
+<a id="google-antigravity-snapshot"></a>
+
+### 5.3 Google Antigravity snapshot, checked 2026-11-26
+
+**Documented controls.** Google lists Gemini 4 Neon and Gemini 4 Carbon. Neon exposes Low, Medium, High and Extra; its App Extra setting maps to Antigravity CLI `xhigh`, including `gemini-4-neon-xhigh`. This is a product-specific mapping, not a cross-provider effort equivalence. Availability must be checked in the actual account. [G1]
+
+Custom subagent configuration documents `model: inherit` as the default, with `flash` and `pro` tiers. It does not document an arbitrary named-model override or a separate effort field; do not translate those tiers into Neon/Carbon settings by assumption. [G2]
+
+`/swarm` is documented as a preview for the App and CLI. Workers default to the conversation's model; requested overrides must be picker-available. The App Members roster displays model IDs, and the CLI board roster displays models. Workers have clean conversations but public briefs, a shared board and, by default, a shared workspace; the coordinator delegates technical work. A waiting worker can change model while keeping its context. [G3]
+
+The CLI `/effort` command and status line describe the active session's effort. These documents do not establish separate Swarm-worker effort control or its inheritance. A parent setting or successful model override therefore does not verify a worker's effort. [G4]
+
+**Dated routing example, not a benchmark result or permanent default:**
+
+| Responsibility | Requested model example | Requested effort |
+|---|---|---|
+| Principal audiovisual analyst | Gemini 4 Neon | Extra |
+| Independent critical reviewer | Gemini 4 Carbon | High |
+| Source-language and character/performance specialists | An available, adequate model resolved for each assignment; the principal's model may qualify | Resolve from the assignment and exposed controls |
+
+These are candidates for an owner-authorized AV run, conditional on each participant's verified source capabilities. They do not establish that Neon is a better literary analyst or Carbon a better critic. Use the [AV reconciliation protocol's Swarm route](MANGA_ANIME_AUDIOVISUAL_RECONCILIATION_PROTOCOL.md#21-antigravity-swarm-execution-route) for ownership, independent observations and integration.
+
+Resolve labels against the current picker and official documentation when a freshness trigger fires. Preserve analytical roles and stable reasoning classes when names change; record any replacement and its reason prospectively under Sections 8–10. If a requested configuration cannot be established, disclose the mismatch and use an adequate already-authorized route, including separate sessions when needed. Do not silently substitute a model or promote requested effort into observed provenance. Ordinary inherited subagents remain valid when they meet the same independence and capability requirements.
+
+### 5.4 Provider-neutral audiovisual model resolution, checked 2026-12-13
+
+**Official documentation.** OpenAI's December 11 release describes GPT-6.3 Astra audio/video understanding in eligible Work and Codex configurations; availability differs by account and surface. Its Responses API documents targeted video reinspection and direct audio input. Persistent reasoning is a separate execution mode, not an inspection capability or mandatory reasoning level. The Work/Codex reasoning picker documents model-dependent controls; Ultra can distribute work among agents, which does not establish independent review or per-worker perception. [O6–O8]
+
+Meta documents audio and video inputs for Muse Wonder and distinguishes Muse Wonder Full as a higher-capability Muse Code subscription variant. Selecting API effort `max` does not select Full. The family-level input documentation does not establish the actual media representation, sampling, worker effort or synchronized audio/video capability of a particular Muse Code Full session. Resolve these in the chosen runtime. [M1–M2]
+
+**Owner-authorized routing candidates, provisional pending role-specific calibration:**
+
+| Model | Product surface | Requested effort example | Candidate responsibilities |
+|---|---|---|---|
+| Gemini 4 Neon | Antigravity | Extra | Principal AV inspection, performance, musical dramaturgy, specialist or independent review |
+| Gemini 4 Carbon | Antigravity | High | Independent source-aware review, targeted verification; principal if adequate |
+| GPT-6.3 Astra | Work / Codex | High–Ultra, where exposed | Principal AV inspection, targeted scene verification, independent review and corpus reconciliation |
+| Muse Wonder Full | Muse Code | High–Ultra, subject to actual picker and worker controls | Principal AV inspection, specialist analysis, independent review and corpus reconciliation |
+
+These are alternative configurations, not a ranked hierarchy or a new permanent default. Any adequate model may serve as principal, specialist, reviewer or integrator in an owner-authorized run. Same-provider independent sessions and cross-provider assignments are both valid when they meet the existing topology and reconciliation requirements. Neither provider diversity nor a premium label substitutes for independence or source-grounded review.
+
+Before assigning a `CONTINUOUS_AV` responsibility, verify each participant's actual access to synchronized moving images and audio, source-clock calibration, effective visual sampling (or record `UNKNOWN` and limit claims accordingly), and task-appropriate Japanese-language comprehension. Opening a media file, inspecting extracted frames or receiving ASR text alone does not qualify. Apply the [inspection-lane policy](MANGA_ANIME_MEDIUM_AND_INSPECTION_LANE_ROUTING_POLICY.md), [AV reconciliation protocol](MANGA_ANIME_AUDIOVISUAL_RECONCILIATION_PROTOCOL.md), and topology capability checks. No model owns the lane exclusively. If the required evidence is unavailable, use an authorized adequate route or retain the debt; do not relax the lane requirements.
+
+Record the actual model variant, surface, reasoning control, execution mode, evidence delivery and worker-specific capability separately under Section 12. Treat the effort examples as requests, not verified controls or cross-provider equivalents. Adopt configurations prospectively under Sections 8–10 and 17; preserve established adequate workflows and historical provenance. Check applicable source-disclosure permissions and data-use settings before transmitting source material, including Muse Code's Standard versus Contributor mode; this amendment grants no new permission to disclose media, train provider models, or spend money. [M1]
+
 ## 6. Provider guidance versus project judgment
 
 Official documentation establishes product names, availability, control semantics, and applicable billing rules. It does not establish this project's ideal literary methodology or prove the optimality of the owner's topology.
@@ -145,11 +217,28 @@ Personal subscriptions, workspace seats, API keys, and independently hosted mode
 
 Routing across separately available product limits is permitted within legitimate access and stated allowances, but it does not imply separate billing credits or additional workspace budget. A second Work/Codex session does not create another shared allowance. Record the relevant product limit and billing-credit pool separately when known. Product facts belong in the dated snapshot; the durable principle is efficient routing without weakened evidence, provenance, or review.
 
+### 7.1 Optimize through accepted output
+
+Evaluate total resource use through an accepted result: source ingestion and reinspection, repeated context, coordination, inference, independent review, transfer, integration, retries and corrective rework. Raw token totals, first-pass speed and agent count are incomplete measures. A cheaper first pass is useful only when the complete route remains adequate and economical.
+
+For an expensive run, use available observations to make a rough resource estimate, reserve capacity for required review and rework, and reassess at coherent unit or stage boundaries. State when the estimate or remaining allowance is unknown. Use the existing run or execution record; this is not a separate budget document or approval gate.
+
+When resources tighten, first remove unnecessary coordination turns and repeated context loading, script mechanical work, and eliminate overlapping general summaries. Then improve retrieval and faithful evidence delivery, and apply calibrated lower-effort or lower-cost configurations to comparable future assignments. Preserve required source coverage, analytical depth, independent participation, unit-close review and consequential source checks. Give readers clear coverage and quality contracts rather than instructions to be terse or omit evidence to save tokens. If adequate completion will not fit, checkpoint and pause under the existing continuation rules; do not manufacture completion by lowering acceptance standards.
+
 ## 8. Escalation and downgrade
 
 Escalate when a pilot or live operation repeatedly loses state distinctions, cannot reconcile strong evidence routes, misses consequential counterevidence, or demonstrably improves under a stronger configuration. First determine whether the actual problem is source access, poor task definition, context management, or transfer loss.
 
 Downgrade future comparable tasks when representative review demonstrates equivalent quality at lower cost. Do not silently downgrade an active sequential run, rewrite its historical model records, or weaken architecture-defined standards. Record material configuration changes and their reasons at the operation or project-profile level.
+
+Diagnose the failure before selecting a remedy:
+
+1. Improve missing or inadequate evidence: recover the original, a legible crop or clip, the correct language layer, or surrounding source context.
+2. Obtain a fresh independent source reading when anchoring, context overload or a disputed observation remains material.
+3. Change the model or inspection route when perception or capability is inadequate. Raise reasoning effort when the unresolved work is weighing adequate but interacting evidence. These changes may be combined when both problems exist.
+4. If the source still does not settle the question, retain supported alternatives or an `OPEN` finding with its evidence limitation.
+
+Agreement among agents does not establish truth. A final checker needs adequate capability for the claim it tests; neither the word "final" nor a presumed global ranking above the author requires Maximum effort. A reconciler must not silently replace a source ruling, but material contrary evidence reopens it through the existing correction and reconciliation route. No model has an epistemic veto.
 
 ## 9. Freshness rules
 
@@ -180,7 +269,7 @@ Preserve existing authority metadata. The following fields describe recommendati
 ```yaml
 recommended_reasoning_class: DEEP_SYNTHESIS
 reasoning_policy: governance/source-policies/MANGA_ANIME_REASONING_AND_MODEL_ROUTING_POLICY.md
-reasoning_policy_version: "2.0"
+reasoning_policy_version: "2.5"
 recommended_reasoning_at_design_time: "fresh Pro Chat for substantial synthesis"
 execution_profile_ref: "<project entrypoint or handoff section>"
 ```
@@ -190,17 +279,40 @@ At stage level, record actual choices only when observed:
 ```yaml
 execution_record:
   stage_id: "<stable stage ID>"
-  provider: OpenAI
+  participant_id: "<worker or session ID>"
+  analytical_role: "<assigned responsibility>"
+  provider: "<observed provider or UNKNOWN>"
   surface: "<observed product surface>"
+  model_label_requested: null
+  reasoning_control_requested: null
   model_label_observed: null
+  model_id_observed: null
   reasoning_control_observed: null
+  configuration_basis: "<observed inheritance, override, or UNKNOWN>"
   observation_basis: "not exposed in this session"
-  model_guidance_verified_date: "2026-09-13"
+  settings_observed_at: null
+  model_guidance_verified_date: "<date applicable to this provider and surface>"
 ```
+
+Requested settings and observed settings are separate. Record a worker's UI/roster or runtime evidence as the observation basis; a prompt, coordinator assertion or model self-description alone does not verify execution. Unexposed values remain null or `UNKNOWN`, with the reason. Reusing a project recommendation is not proof that a runtime inherited it. Record material configuration changes at their actual stage boundary; a model switch in a retained conversation does not create a fresh independent context. These are documentation fields in existing execution records, not a new executable schema or a requirement to backfill historical artifacts.
 
 The legacy `resolved_reasoning_option` remains readable as a historical combined label. Do not reinterpret it as evidence of unobserved settings. Retain `pro_justification`, `reasoning_override`, and `reasoning_override_reason` where already used; new profiles may use a more general `quality_first_rationale`.
 
-Store shared routing once in a project profile or handoff and inherit it where practical. Sidecars need not embed YAML. A multi-stage artifact must not imply that its last model produced every earlier stage.
+Store shared routing once in a project profile or handoff and inherit it where practical. Sidecars need not embed YAML. A multi-stage artifact must not imply that its last model produced every earlier stage, and a multi-agent reading must not imply that one agent or configuration produced every contribution.
+
+### 12.1 Resource observations
+
+For calibration and expensive runs, record available resource observations in the existing stage record at a useful granularity. Separate requested settings from observed settings, estimates from measurements, and the following quantities:
+
+- unique source objects inspected, repeated inspections, and the scope of each participant's coverage;
+- cumulative processed input, active context, cached input, output and reasoning tokens, only where separately exposed;
+- submitted image dimensions or delivery settings versus effective resolution or sampling actually exposed by the runtime;
+- elapsed time, retries and integration/rework effort;
+- metered API cost, subscription allowance changes and other account limits, with the applicable surface, observation interval and measurement basis.
+
+Keep the harness's metric name and counting definition when known. State whether a parent total includes children and whether cached or reasoning tokens are already included before summing categories. A cumulative subagent token count is not an active context measurement; a subscription percentage is not an API bill. Do not infer a universal tokens-per-page rate, cache discount, context-replay behavior or savings multiplier from an unverified postmortem. Report mixed-activity allowance changes as such. Unexposed values remain unknown, not zero.
+
+These are optional documentation dimensions, not a new schema, a requirement to collect unavailable telemetry, or permission to publish private raw logs. Reuse a shared profile and record material exceptions instead of repeating identical boilerplate for every tool call or artifact.
 
 ## 13. Defaults by artifact role
 
@@ -219,11 +331,43 @@ Store shared routing once in a project profile or handoff and inherit it where p
 
 A small supporting-character study is not automatically a premium monograph. The owner's preference for substantial cloud-Pro synthesis remains the default; exceptions should be task-specific, not silent broad substitutions.
 
+### 13.1 Provisional allocation by responsibility
+
+The following configurations are starting candidates for prospective assignment and calibration, not measured equivalences or mandatory product labels. They supplement the stable classes above. Resolve each against the actual workload, required perception capability, current official documentation, exposed controls and owner-selected arrangement. They do not silently replace a successful established configuration.
+
+**Model vocabulary:** Frontier means the provider's most capable generally available tier for complex work; Balanced means its general-purpose tier below Frontier; Small means its economical tier; Script means deterministic code. These are convenience labels, not a universal ranking of task competence. If a named tier is absent, select an available adequate configuration rather than inventing one. A model looking at source pages must support and pass the required image-inspection check.
+
+**Effort vocabulary:** Low, Medium, High and Maximum describe relative depth within the chosen model and surface. Map them only through its documented controls. Record adaptive behavior or a missing exact match honestly; do not invent numeric budget equivalences. Maximum means the deepest documented setting available within the authorized arrangement, not permission for another paid mode or parallel run. A mismatch is resolved from task adequacy, with a recorded reason for consequential changes.
+
+| Responsibility | Starting class | Candidate model | Candidate effort / qualification |
+|---|---|---|---|
+| Hashes, extraction orchestration, manifests and exact approved transformations | `ROUTINE_FAST` | Script; Small only for bounded supervision | None for code; Low for supervision. Source interpretation and authority decisions are separate |
+| Routine dispatch, logging and pacing | `BOUNDED_STANDARD` | Small or Balanced | Low; escalate substantive decisions to the analytical owner |
+| Structural page, chapter, spread or time index | `BOUNDED_STANDARD` | Script or Balanced with required inspection | Low–Medium; semantic identities, dialogue and inferred relevance are separate work |
+| Architecture, audit design, briefs and acceptance criteria | `DEEP_SYNTHESIS` | Frontier | High; consider Maximum for load-bearing integration problems |
+| Principal sequential reader | `SUBSTANTIVE_ANALYSIS` | Frontier; Balanced only after relevant calibration | Medium–High; preserve complete required inspection; escalate dense language, chronology or state distinctions |
+| Source-language, speaker or attribution specialist | `SUBSTANTIVE_ANALYSIS` | Frontier | High candidate; test perception as well as reasoning |
+| Character and relationship specialist during reading | `SUBSTANTIVE_ANALYSIS` | Frontier | High candidate; retain ordinary-life evidence and counterexamples |
+| Visual form or performance specialist | `SUBSTANTIVE_ANALYSIS` | Frontier with the required lane | Medium–High; added effort cannot supply an absent perception channel |
+| Material, place, travel or bounded technical specialist | `SUBSTANTIVE_ANALYSIS` | Calibrated Balanced or Frontier | Medium–High; escalate interacting routes, dates or causal claims |
+| Independent source-first reviewer | `SUBSTANTIVE_ANALYSIS` | Adequate source-capable Frontier candidate | High candidate; competence follows the evidence and claim, not a global rank relative to the author |
+| Bounded final source check on a claimed error | `SUBSTANTIVE_ANALYSIS` | Model demonstrated adequate for that source task | Medium–High; escalate propagation-sensitive or interacting disputes under Sections 3–4 |
+| Batch integration, difficult cross-document reconciliation or comparison of interacting claims | `DEEP_SYNTHESIS` | Frontier with adequate context management | High; compare claims and their witnesses, not summaries alone |
+| Major monograph, behavior model and independent validation | `DEEP_SYNTHESIS` | Frontier | High; consider Maximum for unusually difficult or load-bearing cases |
+| Continuous full-series synthesis or corpus-wide contradiction audit | `PREMIUM_QUALITY_FIRST` | Frontier | Maximum candidate with the marginal-reliability rationale required by Section 3.5 |
+| Repository integration of already adjudicated changes | `BOUNDED_STANDARD` | Script or Balanced | Low–Medium; semantic conflicts return to the analytical owner; publication checks remain required |
+
+Ordinary reconciliation within a source unit remains part of the principal's reading responsibility and inherits its actual workload class; it does not automatically become `DEEP_SYNTHESIS` at closeout. Escalate interacting or propagation-sensitive disputes under Sections 3–4.
+
+A monograph's document-only self-containment test uses the intended reader's model tier at a suitable ordinary effort, with only the document as evidence. A separate source-aware reviewer grades both correctness and whether the document supports each answer; latent knowledge of a well-known work must not conceal missing evidence. Builders and independent validators use separate contexts. Such tests complement the governing monograph and reconstruction standards and do not confer capability grades.
+
 ## 14. Sequential-reading rule
 
 Preserve a successful method, reasoning class, source order, and transaction discipline. Continuity belongs in committed readings, ledgers, checkpoints, and the current entrypoint, not in one indefinitely growing chat.
 
 Reset or hand off a session when context quality deteriorates, while retaining the same authorized run and verified high-water mark. Do not assign extended conversational endurance as a model-quality criterion. Follow the sequential continuation policy for atomic closeout and recovery.
+
+A substantive reading's multi-agent workflow ([topology Section 4.1](MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading)) is an execution and acceptance requirement, not a reasoning-class escalation. The principal, each specialist and the reviewer resolve a class from their actual responsibility. Reading-stage specialists and reviewers start from Section 13's sequential deep reading row and escalate under Sections 3.3 and 8 only when the unit warrants it; that table's specialist and adversarial-audit rows describe synthesis-layer and corpus-level work. A specialist or reviewer is not assigned a lower class merely because its output is shorter. Adding agents does not substitute for adequate source access or reasoning, and model or provider diversity is not required.
 
 ## 15. Monograph, synthesis, and reconstruction remain distinct
 
@@ -245,11 +389,23 @@ Hold the authorized source snapshot and acceptance criteria constant. Where prac
 
 Neither elegance nor word count alone establishes quality. A long-series role can warrant extensive prose; brevity is not automatically better. Product benchmarks are not a substitute for domain calibration.
 
+For a proposed cheaper or lower-effort configuration, define the tested responsibility and acceptance criteria before seeing its answers. Use the real source language, reading direction, image or AV delivery pipeline and runtime. Include known failures, correctly handled controls and previously unseen representative material; a set containing only known errors cannot measure false corrections or ordinary coverage. Verify the reference rulings against the source, preserve genuine ambiguity, and keep candidate answers and published corrections out of blind inputs. The incumbent model's answer is not ground truth.
+
+Score perception separately from interpretation: speaker and actor attribution, event type such as present action, memory or dream, source wording and locators, as well as inference quality, uncertainty, counterevidence, omissions, ordinary-life detail and longitudinal consistency. Compare the complete route through acceptance, including review and rework. Change one allocation dimension at a time where practical; if several change together, report the result for the combined route rather than attributing it to model or effort alone.
+
+Scope a result to the tested role, source characteristics, model/control and delivery conditions. A transcription pass does not qualify a principal reader or character analyst. A small successful sample does not establish broad equivalence. Use independent source-grounded review to decide whether observed differences are acceptable, and revalidate affected configurations when a material model, runtime, evidence pipeline or workload change makes the prior comparison inapplicable.
+
+An execution profile may describe a configuration as `PROVISIONAL`, `CALIBRATED` within a named test scope, or `REVALIDATION_REQUIRED`. These are optional routing notes, not artifact authority states, reconstruction grades or a new initiation gate. Apply verified improvements prospectively and retain an adequate fallback; no corpus-wide calibration campaign or historical backfill is required to adopt this policy's allocation principles.
+
 ## 18. Memory and fresh-context synthesis
 
 The repository's current eligible state is durable project memory. Conversation history is a working aid. Fresh context means initialization from the authorized canonical snapshot, not an empty context and not reliance on a short handoff summary alone.
 
 The long-series protocol owns synthesis readiness and return-to-evidence requirements. A new session must not recreate a root or restart completed source work just to obtain familiarity.
+
+Keep routine coordination context limited to assignments, status, artifact references and blockers. Retrieve source records for actual analytical decisions rather than appending every image and specialist response to a permanent scheduler conversation. A coordinator that performs intellectual integration still needs the evidence and reasoning appropriate to that responsibility. These are separable responsibilities, not a requirement to create another agent.
+
+Use coherent unit or stage boundaries for fresh contexts when this improves attention, independence or resource use. Preserve relevant canonical state, evidence routes, unresolved questions and material findings; a short summary alone is insufficient. Do not impose resets after every small operation or universal page/token caps. Account for the retrieval, transfer and continuity costs of resetting as well as the cost of carrying context.
 
 ## 19. Existing artifacts and backfill
 
@@ -267,6 +423,8 @@ Use live repository controls for routing, curation, checksums, focused/full chec
 
 Resolve the canonical root and current entrypoint; read the applicable method and architecture; confirm scope and source boundary; assign or inherit the class; resolve an available model/effort using the dated snapshot; verify required capabilities; identify stage and repository owners; state any quality-first rationale; and record the outcome at the appropriate shared or artifact level.
 
+For multi-agent work, also resolve each responsibility's evidence packet, coverage and independence contract, escalation triggers and acceptance criteria. For expensive runs, include the estimate, review/rework reserve and checkpoint plan of Section 7.1, with unknowns stated. The [compute-allocation guide](templates/MANGA_ANIME_COMPUTE_ALLOCATION_GUIDE.md) collects these decisions in a practical checklist; reuse existing architecture and execution records rather than adding a new lock or approval step.
+
 Generation completes only the assigned responsibility. The handoff and integration contracts determine whether additional stages, review, or promotion remain.
 
 ## 22. Summary rule
@@ -275,7 +433,7 @@ Generation completes only the assigned responsibility. The handoff and integrati
 
 ## Official-source references
 
-These are dated product references, not literary evidence or permanent product guarantees. Accessed 2026-09-13.
+These are dated product references, not literary evidence or permanent product guarantees. OpenAI [O1–O5] were checked on 2026-09-13; Google [G1–G4] on 2026-11-26; OpenAI AV/control references [O6–O8] and Meta [M1–M2] on 2026-12-13. No set verifies a live account or run.
 
 - [O1] OpenAI Help Center, *GPT-5.6 and GPT-6 Pro in ChatGPT*: `https://help.openai.com/en/articles/20001354-gpt-56-in-chatgpt`
 - [O2] OpenAI Help Center, *Managing usage with GPT-6 Astra in Work and Codex*: `https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex`
@@ -283,7 +441,35 @@ These are dated product references, not literary evidence or permanent product g
 - [O4] OpenAI Help Center, *ChatGPT Rate Card (Enterprise token-based pricing)*: `https://help.openai.com/en/articles/20001415`
 - [O5] OpenAI, [ChatGPT Work admin FAQ - Usage and cost](https://learn.chatgpt.com/docs/enterprise/work-admin-faq#usage-and-cost), checked 2026-09-13. Distinguishes shared Work/Codex usage and the shared workspace credit allocation applicable to eligible credit-based agreements.
 
+- [O6] OpenAI Help Center, [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes), December 11, 2026 entries on GPT-6.3 Astra and uploaded audio/video.
+- [O7] OpenAI, [API changelog](https://developers.openai.com/api/docs/changelog), December 11, 2026 entries on direct audio, video understanding and persistent reasoning.
+- [O8] OpenAI Help Center, [Choosing a model in ChatGPT](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt), model-specific Work/Codex reasoning controls.
+
+- [G1] Google Antigravity, [Choose a model](https://antigravity.google/docs/models): current labels and product-specific effort controls.
+- [G2] Google Antigravity, [Custom subagents](https://antigravity.google/docs/subagents): documented model tiers and context behavior.
+- [G3] Google Antigravity, [Swarm](https://antigravity.google/docs/swarm): worker models, shared communications, ownership and roster inspection.
+- [G4] Google Antigravity, [Effort command](https://antigravity.google/docs/cli/commands/effort/): active-session effort inspection and controls.
+
+- [M1] Meta, [Muse Wonder](https://dev.meta.ai/docs/muse-wonder), model inputs, Full variant availability and data-use modes.
+- [M2] Meta, [Muse Code changelog](https://dev.meta.ai/docs/muse-code/changelog), evidence that effort availability and effective settings can differ.
+
 ## Changelog
+
+### v2.5 - 2026-12-13 - Provider-neutral audiovisual routing
+
+Adds GPT-6.3 Astra and Muse Wonder Full as provisional AV candidates alongside Neon and Carbon; documents a narrowly scoped, dated provider update, per-worker capability verification, requested versus actual effort, separate execution mode and independent review. Preserves the five reasoning classes, older verification dates, accepted workflows, source controls and historical records. No new source, publication, spending or control authority is created.
+
+### v2.4 - 2026-11-28 - Role-based compute allocation
+
+Separates model, effort, evidence delivery, context scope and verification decisions; adds provisional responsibility-level configurations, total cost through accepted output, failure-specific escalation, scoped calibration and optional resource observations. Links a reusable execution guide and limits coordination context without reducing required coverage, analytical depth or independent review. Preserves the five classes, dated provider snapshots, current owner arrangements and historical provenance. No new spending authority, schema, validator or initiation gate is added.
+
+### v2.3 - 2026-11-26 - Google Antigravity snapshot and worker provenance
+
+Adds a dated Google snapshot with Neon/Carbon routing examples, distinguishes ordinary subagent tiers from Swarm worker model selection, and separates requested settings from observed per-participant model and effort. Replaces single-provider snapshot metadata with provider-scoped dates while preserving the older OpenAI verification boundary. Keeps model renames prospective, capability checks mandatory and historical execution records intact; no model ranking, new reasoning class or universal effort mapping is adopted.
+
+### v2.2 - 2026-11-15 - Multi-agent source reading
+
+Routes multi-agent participation in source readings to topology Section 4.1. Section 14 states that it is not a class escalation, that each participant's class follows its own responsibility starting from the sequential deep reading row, and that model diversity is not required; Section 12 keeps contributions attributable without invented settings. No class, routing default or product fact changed.
 
 ### v2.1 - 2026-10-15 - Snapshot scope
 

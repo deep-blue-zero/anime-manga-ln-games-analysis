@@ -9,7 +9,8 @@ source_boundary: Chinese-original audiovisual Season 1, Episodes 1–24, prospec
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: 2026-08-18
+last_updated: 2026-12-27
+revision: AV-2026-12-27G
 ---
 
 # To Be Hero X V2 — Current State and Corpus Map
@@ -21,24 +22,28 @@ This is the canonical first-read routing surface for the active *To Be Hero X* V
 - **Generation:** V2 Chinese-original audiovisual reread.
 - **Primary evidence:** Mandarin dialogue/audio and visual form.
 - **Secondary witness:** aligned Japanese subtitles/dialogue.
+- **Governing frameworks:** `TBHX_V2_ANALYTICAL_METHOD.md` (reading method); `TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md` **v1.6** (architecture, `STABILIZED`); `TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md` **v1.0** (governs Document 20 and any later subject models). This file is the project's **sole current entrypoint** (architecture §10.2); any Phase-9 reader guide is subordinate and carries no status.
+- **Future authorized episode readings:** [Architecture §10.8](TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md#standing-team-for-a-future-episode-reading) assigns independent episode work and review. [Method §7](TBHX_V2_ANALYTICAL_METHOD.md#7-canonical-episode-document-structure) records their evidence and the principal’s reconciliation.
 - **Sequential readings:** **E01–E24 canonical / prospectively frozen**.
 - **Current phase:** **Phase 5 — language, audio, visual-form, and character-modeling synthesis; active**.
-- **Phase-5 progress:** **1/4 architecture-defined specialist documents complete**; Document 17 is canonical; Document 20 character behavior/personality/speech/situational modeling is now architecture-defined; and the mandatory E05–E07 AV-form evidence unit remains next before Documents 18–19.
+- **Phase 5 remains at 1/4.** Document 17 is canonical. Original-speed listening, sampled motion and native frame checks now support the named E01–E20 decisions and comparisons in §14. Documents 18 and 19 still require the remaining selected returns and synthesis. Begin 20 only after both are canonical.
 - **Completed Phase-5 synthesis:** **Document 17 — Mandarin dialogue, discourse voice, naming, register, and Japanese-reference audit**.
 - **Phase-4 progress:** **5/5 complete / formally closed**.
 - **Completed Phase-4 systems/thematic syntheses:** **Documents 01–05 canonical** — narrative architecture; Trust/Fear social ontology; heroism/legitimacy/dignity/coercion; institutions/political economy; and public narrative/branding/celebrity/myth/collective belief.
 - **Phase-3 specialist progress:** **11/11 complete / formally closed**.
 - **Phase 2:** **closed** after all longitudinal ledgers, claim-confidence stabilization, the V1→V2 audit, and the canonical closure checkpoint.
-- **Phase 3:** **closed** under `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`; all eleven architecture-defined character/relationship specialists are canonical, totaling approximately 123,624 whitespace-delimited words.
-- **Phase 4:** **closed** under `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md`; all five architecture-defined system/thematic syntheses are canonical, totaling approximately 52,800 whitespace-delimited words.
+- **Phase 3:** **closed** under `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`; all eleven architecture-defined character/relationship specialists are canonical, totaling 142,570 current whitespace-delimited words.
+- **Phase 4:** **closed** under `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md`; all five architecture-defined system/thematic syntheses are canonical, totaling 59,517 current whitespace-delimited words.
 - **Current claim authority:** Part I of `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`, containing 145 canonical `P2-CR-*` keys.
-- **Completed Phase-3 specialists:** **06 revision 1.1 + 07 + 08 + 09 + 10 + 11 + 12 + 13 + 14 + 15 + 16**. Specialist 06 incorporates the E24 Lin Ling/Nice dual-entry correction; 07–15 stabilize the individual and paired character clusters; Specialist 16 closes the sequence by establishing **answerable interdependence** as the cross-arc relational standard across testimony, kinship, mentorship, care, rivalry, alliance, public recognition, and survivable separation.
-- **Next recommended work unit:** **`TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md`**, completed before Documents 18–19; Document 20 follows stabilization of Documents 18–19 before Phase-5 closure.
-- **Active evidence intake:** `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` under `04 V2 Evidence and Revision`; first packet `TBHX-AV-E11-001` records Queen vs X and the immediate post-defeat collapse.
+- **Completed Phase-3 specialists:** **06 revision 1.4 + 07 + 08 + 09 + 10 + 11 + 12 + 13 + 14 + 15 + 16**. Specialist 06 separates Lin’s cooperation, the reports of two deaths and the E24 dual entry; 07–15 stabilize the individual and paired character clusters; Specialist 16 closes the sequence by establishing **answerable interdependence** as the cross-arc relational standard across testimony, kinship, mentorship, care, rivalry, alliance, public recognition, and survivable separation.
+- **Next permitted work.** Reconcile the remaining E21–24 movement and sound questions, including the classified coda. Use §14 and its direct review receipts for the earlier arcs and the cross-episode limits. All eleven handoffs are in. Integrate accepted results in 18 and 19 under architecture §10.5.
+- **Active evidence intake:** `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` under `04 V2 Evidence and Revision` now indexes 16 permanent packets: existing E11-001 and four E05–E07 entries, ten remaining-arc entries, and the paired E09/E24 coin-donor entry `TBHX-AV-E09-001`. The [remaining-arcs checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md) records ten matrices, seven supplemental reports, exact inputs, current revisions and outstanding source debts; the [E05–E07 checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_GEMINI_AV_INTEGRATION_CHECKPOINT.md) retains its historical tranche receipt.
 - **V1 status:** `historical_legacy`; all forty imported hypotheses have final dispositions in `V1_TO_V2_REVISION_LEDGER.md`.
 - **Later TV source:** none inside the currently supplied 24-episode Season-1 corpus.
 
 Phase-1 episode bodies remain immutable prospective readings. Later knowledge routes through longitudinal ledgers, claim-revision surfaces, specialist synthesis, and evidence indexes rather than silently rewriting what each episode established at its original boundary.
+
+**Repository authority.** The current specialist metrics in §§12–14 use the Git files in this revision, including front matter. Older completion receipts and Drive identifiers retain their historical meaning. The [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) receipt describes the analysis at its own revision. For the subsequent corrections see §14. A change on a series branch has branch authority. Integrated authority requires verification on main. For publication, require a successful Repository integration audit on the exact head and, after merge, verify the change and audit on main.
 
 ## 2. Authority hierarchy
 
@@ -58,7 +63,7 @@ Dates, filenames such as “definitive,” and upload recency do not override ex
 
 ## 3. Canonical Drive architecture
 
-- `00 V2 Frameworks` — method, source profile, synthesis architecture, bundle catalog, this corpus map.
+- `00 V2 Frameworks` — method, character reconstruction method, source profile, synthesis architecture, bundle catalog, this corpus map.
 - `01 V2 Episode Deep Readings` — frozen E01–E24 readings and phase handoffs.
 - `02 V2 Longitudinal Ledgers` — stabilized Phase-2 topical and revision authority; mutable only through explicit evidence-backed updates.
 - `03 V2 Specialist Syntheses` — Phase-3 character/relationship and Phase-4 system/institution/thematic syntheses closed; Phase-5 language/audio/visual-form/character-modeling synthesis active at 1/4.
@@ -123,15 +128,15 @@ Current governing proposition:
 
 The current macro-order is:
 
-`Zero / pre-Commission catastrophe`
+`Zero / Downfall as presented in the year before the Commission`
 → `Commission anti-apotheosis architecture`
 → institutional/media development
-→ Lucky Cyan / Queen / Ghostblade / Luo Li / Big Johnny historical layers
+→ Lucky Cyan / Queen / Ghostblade / Luo Li / Big Johnny historical layers, very likely including the adult Yang succession before the ruins
 → ruins/Fear-research convergence
 → **E21–E23 Original Nice–Smile–A-Hu pre-E01 causal chain**
 → **E01 Original Nice suicide / Lin succession**
-→ Lin/Nice and E-Soul present-line consequences
-→ **E24 twentieth-tournament convergence**.
+→ Lin’s public self-naming and the consequences of both successions
+→ **E24 twenty-first-tournament convergence** (native E04 countdown; historical twentieth suspension remains distinct).
 
 Broadcast order remains independently important because delayed causal disclosure is part of the work's form.
 
@@ -341,8 +346,8 @@ Checkpoint:
 First entry:
 
 - `TBHX-AV-E11-001` — Queen vs X and immediate post-defeat collapse.
-- Transition: **STRENGTHEN**.
-- Result: the existing claim that X destabilizes Queen's assumption of controllable legibility is strengthened by motion/still evidence of a sustained private crisis of control: loss of the public Queen presentation, floor-level bodily contraction, face-hidden withdrawal, and a room strongly coded through multiple bottles/solitary drinking. Exact beverage contents and any clinical diagnosis remain unclaimed.
+- **Transition.** `STRENGTHEN` at intake. `REVISE` through `TBHX-AV-E11-002` (QR5–7).
+- In E11 Queen raises a remote. Place CLOSE and OVERHEAD at E12 WEB 05:58.083 and 06:23.875. The body on the floor, the voices through the doors and the response to the proposed visit to DOS support a sustained crisis. Withdraw the drinking inference.
 - Downstream routing: `VISUAL_AUDIO_MOTIF_AND_FORM_LEDGER.md` (`P2-VF-21`), `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md` (`P2-CR-F17`, `P2-CR-F18`, `P2-CR-CH05`, `P2-CR-CH06`), and canonical Specialist 09 `09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md`.
 
 The targeted AV layer is evidence infrastructure, not a new numbered phase and not a reason to reopen completed Phase-2 tranches.
@@ -382,7 +387,7 @@ The ledger also standardizes:
 - protected full-series unknowns;
 - cross-ledger contradiction controls.
 
-`TBHX-AV-E11-001` is integrated as `P2-CR-F17`, `P2-CR-F18`, `P2-CR-CH05`, and `P2-CR-CH06`: X's defeat does not disprove Queen's political diagnosis, but motion/still evidence strengthens the claim that it produces a sustained embodied private crisis of control. The scene's alcohol coding remains a bounded inference; exact beverage contents and clinical diagnosis remain unclaimed.
+For `TBHX-AV-E11-001` use `P2-CR-F17`, `P2-CR-F18`, `P2-CR-CH05`, `P2-CR-CH06` and `P2-CR-R16` with the corrections in Part I §12. The E11 sofa and E12 floor belong to different stages of the aftermath. Retain the contrast with her bearing in public. No reliable evidence that she drinks from a bottle.
 
 Checkpoint:
 - `TBHX_V2_PHASE2_CLAIM_REVISION_CONFIDENCE_CHECKPOINT.md`
@@ -432,16 +437,18 @@ Phases 2, 3, and 4 are closed. Phase 5 is authorized.
 
 ## 12. Phase 3 status — character and relationship specialist synthesis
 
-### Specialist 06 — Lin Ling / Original Nice / Xiao Yueqing (Moon) — complete, revision 1.1 current
+### Specialist 06 — Lin Ling / Original Nice / Xiao Yueqing (Moon) — complete, revision 1.4 current
 
 Canonical artifact:
 
 - `06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md`
 - **Drive ID:** `1KQVaxq9vsJIVdhXy_ImfCFUIB63L8_nG`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
-- **Current SHA-256:** `bf92fa3b737c93f86b8bc09e858302906d9001e58d566f0be54921e1133e46a8`
+- **Current revision** `1.4` · [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 06. Previous revision `1.3` · [AV-2026-12-21C](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E01-E04_DIRECT_AV_CHECKPOINT.md)
+- **Current SHA-256:** `eb51afa5475a9cd50fe0060ea6fd1b5b5c6622a2a96d55f3d6787d9fc23fd1f9`
+- **Bytes:** 134,980
 - **Revision 1.0 SHA-256:** `1e9fe87829c5880c1e3c73d034e5d0b7a5ff8295cede91ebb149803436ef4cc3`
-- **Approximate length:** 18,200 words
+- **Current length:** 20,178 whitespace-delimited words
 
 Canonical home:
 
@@ -468,9 +475,9 @@ Major conclusions:
 - Lin/Xiao mutual affection is real but does not legitimize coercive couple labor, forced proximity, or contractual capture.
 - Xiao's direction/negative-freedom grammar and the returned movement device make survivable exit a central test of care.
 - Wreck demonstrates that succession transfers operational responsibility more readily than memory, intimacy, consent, or moral authorship.
-- E24 first regularizes Lin's succession administratively, then separately foregrounds **Lin Ling** and **Nice** in the tournament. The dual-entry fact is frame-secure; the cracked Original-Nice-like morphology is high-confidence supplemental visual evidence; resurrection/reincarnation mechanism and continuous personhood remain open.
+- In E24 cooperation with Lin helps restore Treeman’s image. The report leaves the terms of cooperation unknown. Native pictures confirm separate presentations of **Lin Ling** and **Nice** and visible fissures on Nice. The method of return and personal continuity remain open.
 
-Current revision checkpoint:
+Revision 1.1 checkpoint (archival)
 
 - `TBHX_V2_PHASE3_06_E24_NICE_RETURN_REVISION_CHECKPOINT.md`
 
@@ -485,8 +492,10 @@ Canonical artifact:
 - `07_YANG_CHENG_ESOUL_POMELO_AND_INHERITED_HEROISM.md`
 - **Drive ID:** `16AHYbGugXafi5abVAAN4jKf3tNhf8eg8`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/07_YANG_CHENG_ESOUL_POMELO_AND_INHERITED_HEROISM.md
-- **SHA-256:** `7e49509a19237684d2a70674d2f4925f1d9b85fd3212f252859176d15d9d0834`
-- **Approximate length:** 9,100 words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 07. Previous revision [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) for Document 07
+- **SHA-256:** `f073bbb3b3b75a45f8c8ee51261ce4530b1b565efb8d92f07db51c64f638d815`
+- **Bytes:** 71,544
+- **Current length:** 10,618 whitespace-delimited words
 
 Current governing proposition:
 
@@ -499,7 +508,8 @@ Major conclusions:
 - Shang Chao models comparatively transparent infrastructure; Yan Mo models hidden environmental authorship / engineered agency.
 - E07 succession is socially and materially real but procedurally contaminated by choice architecture and public-pressure engineering.
 - The veteran E-Soul remains a sincere incumbent rather than a convenient fraudulent predecessor.
-- E19-E20 separate inherited legitimacy from permanent moral credit: contemporary E-Soul participates in covert assassination, cites ranking advantage, and nevertheless reaches rank nine.
+- Distinguish the 34 years attached to the name from publicity for a move unseen in 37. E07 sells a recurrence of the feat against Zero. Yang asks about the cost of promotion. His knowledge of Yan’s coercion remains unestablished.
+- In E19 Yang proposes killing Ghostblade and identifies an advantage in the tournament. The E20 display gives nine and a downward marker. No demonstrated promotion (R8, R25).
 - E-Soul is a trans-bearer historical identity, but exact legal/metaphysical continuity remains open.
 
 ### Specialist 08 — Qīng / Lucky Cyan / Luo — complete
@@ -509,8 +519,10 @@ Canonical artifact:
 - `08_LUCKY_CYAN_HOPE_SURVIVORHOOD_AND_PUBLIC_NEED.md`
 - **Drive ID:** `1-PCA-DU56nUAceUQO__BxRTKsZNVjtOF`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/08_LUCKY_CYAN_HOPE_SURVIVORHOOD_AND_PUBLIC_NEED.md
-- **SHA-256:** `a21b8915d69a48b57357dcad781273f5bb39bda2357a0aa79bb937dec956665b`
-- **Approximate length:** 8,600 words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 08. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 08
+- **SHA-256:** `64a1d9e581b13e1de5e018c00c00ad5a2e6d94f9ee887d5ff109869185d2acbe`
+- **Bytes:** 75,312
+- **Current length:** 11,356 whitespace-delimited words
 
 Current governing proposition:
 
@@ -521,10 +533,11 @@ Major conclusions:
 - `我想做一个能犯错的普通人` makes fallibility a direct dignity claim.
 - The Sacred Maiden system is benevolent instrumentalization: sincere public benefit does not settle Qīng's obligation to provide herself as hope infrastructure.
 - Luo/Qīng is a de-totalizing relation built around opposite causal stigmas, survivable failure, shared music, and later recovered provenance.
-- `这是属于我的真相` is a claim to epistemic standing over a history used to define her, not relativism.
+- `是属于我的真相` is a claim to standing over a history used to define Qīng (E10 WEB 733.375–737, CY7).
 - The recorder restores the dead as intentional agents and distinguishes entrusted hope from extractive hope without proving a universal luck mechanism.
 - Queen explicitly recognizes Qīng's singing, not her luck utility, as what gave her strength and brought her out of gloom.
 - Later Lucky Cyan heroism distributes care through cooperation with Queen and the Johnnies rather than requiring Qīng to embody hope alone.
+- One of the first coins of Qīng's post-escape self-support was an anonymous, unclaimed gift from X in civilian presentation, identified retrospectively by E24 (`TBHX-AV-E09-001`); it stands outside the Sacred Maiden petition economy, and nothing shows Qīng learning who gave it.
 
 ### Paired Specialist-07/08 checkpoint
 
@@ -539,8 +552,10 @@ Canonical artifact:
 - `09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md`
 - **Drive ID:** `1jX7rSrlery6jHKAD7dgNbYW1w4SX12rn`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md
-- **SHA-256:** `7aff3b2fbca6389953101d4fb184540722aca8d4a24138fa36de2f59bc181a5c`
-- **Approximate length:** 10,616 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 09. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 09
+- **SHA-256:** `c0fc80cb7f90fbbd6a97c80412daf7963ac33943d787be88f6e70b1d9df6eddc`
+- **Bytes:** 85,430
+- **Current length:** 12,721 whitespace-delimited words
 
 Current governing proposition:
 
@@ -550,13 +565,13 @@ Major conclusions:
 
 - Liu Yuwei’s valid defense of self-authorship becomes politically dangerous when scaled into unilateral sovereign authorship over everyone else.
 - Queen’s diagnosis of volatile, socially produced hero power is serious; X destabilizes her premise of controllable legibility rather than disproving the need for reform.
-- `TBHX-AV-E11-001` establishes a sustained embodied crisis of control after X: loss of public regalia, floor-level spatial contraction, withdrawal, and strongly alcohol-coded coping without supporting clinical diagnosis or exact beverage claims.
+- The defeat reaches into private life. Follow the remote, the phone, the two visitors to the closed door and the later exchange with Qīng (QR5–7). Two stills formerly assigned to E11 come from E12.
 - Bowa’s labor/causal-credit grievance is real, while proprietary merit, conspiratorial closure, and violent possession are rejected.
 - Qīng’s song gives Queen strength by revealing `内心中的另一个声音`; the relation changes Queen without replacing her judgment or reducing Qīng to magical utility.
 - `不破不立`, rule loopholes, and self-directed rule use move Queen toward corrigible and self-binding authority but do not by themselves supply consent, appeal, external review, or rights limits.
-- Queen’s decision to stop Bowa at the cost of the X path makes local responsibility a constraint on vertical ambition.
+- Attacked on the eve, Queen stops Bowa and misses the tournament. The hospital bulletin is about last week's event. No voluntary withdrawal established.
 - E13 establishes Queen as symbolic precedent for Luo Li without causal ownership of Luo Li’s work.
-- E20 supplies Queen’s most legitimate Season-1 rule form: bounded emergency containment that remains open to Lucky Cyan’s differentiated restorative care.
+- Queen's rule in E20 leaves her in reach of Big Johnny while Qīng finds his father and prepares shelter. The interrupted attacks can finish (R22–23).
 - Queen and X preserve different necessities—public order and personal exit—and neither alone supplies a complete constitutional settlement.
 
 Checkpoint:
@@ -572,8 +587,10 @@ Canonical artifact:
 - `10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md`
 - **Drive ID:** `1NLZRPAVz9hPC-45L-JUTZ0YId4PuYiB5`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md
-- **SHA-256:** `89b4e807789f02a1b45ab38a6aae885cae8347ab39d9d19bed1b14d56ef02386`
-- **Approximate length:** 12,530 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 10. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 10
+- **SHA-256:** `f29e0ecad366c1ed9c4a78eef245ad31b09ef541dde741adbe5802775372d63b`
+- **Bytes:** 99,467
+- **Current length:** 15,117 whitespace-delimited words
 
 Current governing proposition:
 
@@ -582,17 +599,17 @@ Current governing proposition:
 Major conclusions:
 
 - E13 treats appearance as an evidentiary override: people can discount competence already demonstrated once Luo Li’s cuteness/smallness becomes the dominant explanatory category.
-- Her first dignity claim is refusal of self-erasure, not yet uncomplicated positive “cute pride”; `英雄人设` then turns self-authored construction into counter-rhetoric.
-- The suit’s helmet reveals by concealing, changing the order in which hero action and facial appearance become legible.
-- Nuonuo’s `第一印象往往会代替简历` supplies the institutional analogue to Luo Li’s problem; their friendship becomes stronger through shared technical work, testimony, and fallible mutual revision.
+- The mirror scene contains both her refusal and a positive aim. She thanks Nuonuo for showing her how a design can accommodate both strength and beauty.
+- The helmet gives her time to act. It comes off during the alley fight. Nuonuo has already called for assistance.
+- Nuonuo's qualified comparison with a résumé, followed by her hiring story, gives an institutional parallel. She helps finish the fight and gives the field test verdict. The alarm is already sounding.
 - Luo Tong combines legitimate safety duties, real love, professional absence, obsolete knowledge of his daughter, and a technocratic theory that mistakes objective control for removal of normative politics.
-- Alien material, not technology abstractly, supplies the demonstrated local Trust/Fear-law exception; nullification is therefore a politically ambivalent counter-power rather than automatic emancipation.
-- E19’s transmitter distinguishes consensual relational tracking from Ghostblade’s unilateral surveillance and shows friendship becoming rescue infrastructure.
-- E20 culminates the appearance/evidence thesis when the armor detects intense `敌意` beneath Original Nice’s perfected public hero image.
+- The failure of compulsion and the bead over the glove strongly support a local exception. Alien matter and the extension even to Trust are Luo Tong's account. Medicine is a prospect. The survey wins approval.
+- Luo Li explains live tracking to Nuonuo. Compare the surveillance by Wang Yi. The gift may help in the rescue. Its exact role remains open (R5, R11).
+- Luo Li says her system detected Original Nice's intense hostility in E20. The warning is visible, the interpretation hers (R13).
 - Luo Li’s mature armor is organized around interposition, shielding, and reduction rather than sovereign field control.
-- Luo Tong dies shielding Nuonuo from Fear-created/augmented attackers; Original Nice does not directly deliver the fatal blow.
-- The grief-triggered feral sequence is motion-confirmed, while direct Fear amplification of Luo Li remains open. Big Johnny’s parallel is formal/narrative, not proof of identical transformation mechanics.
-- Nice’s clean Fear-manufactured perfection versus Luo Li’s ugly grief establishes that polished legibility is not moral truth and formal breakdown is not lost personhood.
+- Strong evidence that Luo Tong dies shielding Nuonuo in the attack by masked men. No secure single fatal stroke (R15, R21, R24).
+- Luo Li's grief and Big Johnny's alarm precede a visual parallel in their attacks. Distinguish the giant's growth from the change in line. Fear's exact contribution remains open (R21).
+- Shang De boasts of having made Nice's perfect image with Fear. Luo Li has to decide what that perfect image conceals (R12–13).
 - FOMO immediately markets Luo Li through the language of self-authorship, demonstrating that genuine authenticity can be captured through circulation without becoming retroactively fake.
 
 Checkpoint:
@@ -608,24 +625,26 @@ Canonical artifact:
 - `11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md`
 - **Drive ID:** `1_PelyDAPsHSbCz0o6aTLL0OxWdnTvg3n`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md
-- **SHA-256:** `74c341e328a5b8b53042c9e2d20d8d3243d45adf2d1b3768dc5299924adbc9cd`
-- **Approximate length:** 9,957 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 11. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 11
+- **SHA-256:** `be6d5eed68236cfcf6933e4308c4bd2634fd5d091841d95e544a37e46821e520`
+- **Bytes:** 85,274
+- **Current length:** 13,238 whitespace-delimited words
 
-Current governing proposition:
+Governing proposition in brief
 
-> **Wang Yi's Season-1 development is a change in what he refuses. He begins by refusing noise, disclosure, target biography, emotional legibility, and the burden of knowing why another person has been marked for death. By E19-E20 he refuses something different: the institutional story that makes Little Johnny and Big Johnny killable, the order to complete A-Sheng's annihilation, MG's claim on his role, and finally the impulse to force entry into his daughter's hospital room. His moral progress is movement from silence as insulation toward bounded, answerable refusal - still incomplete until he can tell the truths his actions alone cannot supply.**
+Wang Yi first refuses to learn about the people he kills. In the wreck he risks his life for two of his assigned targets. His break with MG still leaves debts that only an account of his conduct could discharge.
 
 Major conclusions:
 
 - quiet begins as a legitimate preference/privacy boundary before FOMO and Trust make silence socially overcomplete and harder to revise;
 - MG professionalizes the same non-disclosure that private family life cannot survive;
-- Ghostblade's assassin code uses non-knowledge as moral insulation, with A-Sheng becoming the definitive biography excluded by that system;
+- the file gives a name and a charge of disclosure. Refusal of inquiry excludes A-Sheng's biography and leaves the charge untested,
 - fatherhood gives Wang Yi belated access to A-Sheng's dying concern without reducing historical responsibility;
 - surveillance improves factual accuracy about Nuonuo while remaining nonreciprocal and nonconsensual; the notebook is important because it supplies a self-authored trace instead;
-- E16 protection answers whether Wang Yi will defend Nuonuo, not whether he can comfort, explain, apologize, or become present;
-- E19 disobedience begins before E-Soul attacks him, so the refusal cannot be reduced to self-defense;
-- E19 motion evidence confirms protective interposition toward the Johnnies;
-- E20 withdrawal from MG and the hospital flowers move Wang Yi toward **presence without jurisdiction** rather than completed reconciliation;
+- a coat settles on Nuonuo's shoulders. A request for her father to stay goes unanswered. The attempt at comfort, act of protection and reception of either are separate questions,
+- Nuonuo teaches Wang Yi to cut. Later his blade is up when Big Johnny finds the way through the door (R3, R6).
+- A blast interrupts an attack. Wang Yi's later return to defend father and son gives the strongest evidence of disobedience (R7–9).
+- He leaves MG. A gift of flowers is plausible. Leave a visit and any recognition by Nuonuo open (R24).
 - protection does not erase A-Sheng's killing, abandonment, or the obligation to disclose truths his actions cannot communicate.
 
 ### Specialist 12 — Little Johnny / Big Johnny — complete
@@ -635,8 +654,10 @@ Canonical artifact:
 - `12_LITTLE_JOHNNY_BIG_JOHNNY_FAMILY_MONSTERHOOD_AND_RECOGNITION.md`
 - **Drive ID:** `1Vq5mBHt9fJT7yBeXCVe_uqaSwm2Od9ha`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/12_LITTLE_JOHNNY_BIG_JOHNNY_FAMILY_MONSTERHOOD_AND_RECOGNITION.md
-- **SHA-256:** `44f7a2c54c05ef87b3d4823d241b853d6ecdca8c014990748d3f20f8b5c606f2`
-- **Approximate length:** 7,904 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 12. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 12
+- **SHA-256:** `dba6d0c26e588096fc9d5ff15f689bb8c49b82c7b41a109175ced38675229df4`
+- **Bytes:** 68,625
+- **Current length:** 10,175 whitespace-delimited words
 
 Current governing proposition:
 
@@ -644,18 +665,18 @@ Current governing proposition:
 
 Major conclusions:
 
-- `我的儿子` is an epistemically naive but ethically serious family claim stabilized through repeated obligation; Xiao Qiang remains a child and A-Sheng the adult household caregiver, so chosen fatherhood is relational rather than an invented legal-adulthood claim;
+- `他是我的儿子` (“He’s my son”, E17 W461.375) is an ethically serious family claim stabilized through repeated obligation. Xiao Qiang remains a child and A-Sheng the adult household caregiver,
 - Big Johnny's danger does not retroactively make `怪物` an adequate total ontology; dignity and risk governance remain independent variables;
 - Little Johnny's E18 de-escalation combines recognition with correction and does not establish a universal literal family/love power mechanic;
-- public narration converts family relation into possible summoner/control ability; FOMO later converts an inherited grief-smile practice into repeatable mascot labor;
+- the boy has plans to train his son as a hero before the public sees a possible summoner. The smile learned at home becomes repeatable work for FOMO,
 - the resulting public image is **market-assigned authenticity** rather than simple fabrication;
 - FOMO visibility is both cage and shield: the Johnnies are narrowed while becoming harder to erase covertly;
 - Big Johnny's unusual wreck navigation makes him a carrier of buried history without proving recovered memory or a defined sensory mechanism;
 - Yan Mo weaponizes true fragments into a false personhood narrative that recodes family as classified security threat;
-- E19 motion evidence establishes reciprocal protection: Big Johnny intervenes for Little Johnny and Ghostblade later shields Big Johnny;
+- Big Johnny intervenes in E19. Later Little Johnny holds his son behind Wang Yi (R7–9).
 - E20 confirms morphological transformation under electrical/family-threat crisis while direct Fear causation remains open;
 - Big Johnny/Luo Li are formal/narrative parallels, not one demonstrated transformation mechanism;
-- Queen/Cyan provide bounded care: preserve the person while constraining dangerous affect;
+- Queen addresses Big Johnny. Qīng searches and shelters. Distinguish the earlier gift from the protection at the break (R22–23).
 - hero rank, fandom, and merchandise do not resolve Big Johnny's legal status, consent, research rights, self-articulation, or survivable exit.
 
 ### Paired Specialist-11/12 checkpoint
@@ -675,8 +696,10 @@ Canonical artifact:
 - `13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md`
 - **Drive ID:** `1IfP0iN7F2UtUz2wAlKXWf71WfYsmjLWJ`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md
-- **SHA-256:** `6374718854b451d9b4a14c32b7d1b8eb246078e5649b9fd77bcec14fb17ff2ab`
-- **Approximate length:** 12,200 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 13
+- **SHA-256:** `3bc9f3ef28e597851a70b38f98cfafb5989161d9242dc931f777fea2a2454291`
+- **Bytes:** 83,743
+- **Current length:** 12,367 whitespace-delimited words
 
 Current governing proposition:
 
@@ -713,8 +736,9 @@ Canonical artifact:
 - `14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md`
 - **Drive ID:** `1p6aDGiqsLUkG_kGJxMsiW29_vmlUY-xc`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md
-- **SHA-256:** `f3ff98f3c663e7a431775d7cb4a8c6918c0cb2d641bfeeed79e52233dca79229`
-- **Approximate length:** 11,457 whitespace-delimited words
+- **SHA-256:** `7092c4c6b5787ca6ff7788e02155a3cf022846106cf5c6a584c45da8c6ebc1bc`
+- **Bytes:** 79,319
+- **Current length:** 11,457 whitespace-delimited words
 
 Current governing proposition:
 
@@ -750,8 +774,10 @@ Canonical artifact:
 - `15_X_ZERO_GODHOOD_FATE_AND_THE_LIMIT_OF_PUBLIC_WILL.md`
 - **Drive ID:** `1FGR6Qcw7Z0lxebZA_ib0MTXim3cawOpp`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/15_X_ZERO_GODHOOD_FATE_AND_THE_LIMIT_OF_PUBLIC_WILL.md
-- **SHA-256:** `0f3dbf62a8a6a370c8afcfaa66bc607e5e471dd5bc3b95c567fda68ff91ecb60`
-- **Approximate length:** 11,610 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 15. Previous revision [AV-2026-12-21D](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E11-E12_DIRECT_AV_CHECKPOINT.md) for Document 15
+- **SHA-256:** `e1b24b1f1d6484e07360a84fc4e85215c93335b173e5c2ee8bcbdb62490f521b`
+- **Bytes:** 86,156
+- **Current length:** 12,566 whitespace-delimited words
 
 Current governing proposition:
 
@@ -771,6 +797,7 @@ Key stabilized findings:
 - the anti-X operation attacks the private/role boundary that currently most clearly distinguishes X from Zero;
 - X/A-Hu remains adversarial trust and an interpersonal prototype of answerability, not a complete constitution;
 - the coin is a remembered threshold rather than origin or fate selector;
+- the coin X once took for his beginning was his anonymous civilian gift to young Qīng in E09, identified retrospectively by E24's re-staging (`TBHX-AV-E09-001`); its mechanism remains open;
 - `都早已被种下` establishes causal embeddedness without strict determinism;
 - `违抗命运的安排 / 准点下班` defines freedom as refusing expected repetition and preserving the right to end the role's claim.
 
@@ -787,8 +814,10 @@ Canonical artifact:
 - `16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md`
 - **Drive ID:** `1lnBuyDfhSZgDHkozetKw5sL5O3dTOl_w`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md
-- **SHA-256:** `6bee2f647aef2f9727c8bad604e74f372545a9eead3272d7b5a019d60e04849b`
-- **Approximate length:** 11,453 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 16. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 16
+- **SHA-256:** `6b5c6c9f31b3b277f533296936eae79fb5b60557f64b2953fe1000e18fc390c4`
+- **Bytes:** 89,724
+- **Current length:** 12,777 whitespace-delimited words
 
 Current governing proposition:
 
@@ -809,7 +838,7 @@ Major conclusions:
 - relational totalization occurs when one partial truth becomes the only socially actionable account of a person;
 - the strongest positive relationships preserve the possibility that the other person may become someone the founding relation did not predict.
 
-Checkpoint:
+Original completion checkpoint (archival):
 
 - `TBHX_V2_PHASE3_16_RELATIONSHIPS_CHECKPOINT.md`
 - **Drive ID:** `1Wa-mqpF1KEl2w7E-_I4U4hpx7LgmxMTx`
@@ -822,7 +851,7 @@ Canonical closure:
 - `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`
 - **Drive ID:** `1m5DrG9PMDsJWd8qNy3W3m8RSBSGsuGd8`
 - **Drive URL:** ../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md
-- **Closed specialist corpus:** 11/11 architecture-defined artifacts, approximately 123,624 whitespace-delimited words.
+- **Closed specialist corpus:** 11/11 architecture-defined artifacts, 142,570 current whitespace-delimited words.
 
 Phase 3 establishes:
 
@@ -842,8 +871,10 @@ Canonical artifact:
 - **Drive ID:** `10CPoAoLbaC5RSPquqzPRW-6cAhu2BANc`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/01_NARRATIVE_ARCHITECTURE_CHRONOLOGY_PERSPECTIVE_AND_RECONTEXTUALIZATION.md
 - **Canonical home:** `03 V2 Specialist Syntheses/02 Systems Institutions and Themes`
-- **SHA-256:** `296238f84a351a8ab9ff28d8a7783c8a5bcf9650255d38f6d2cfbc973fb044c6`
-- **Approximate length:** 9,994 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 01. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 01
+- **SHA-256:** `23203aba2ec9458d0e3245c9590754e342eff427bbd9bdb4c2919a4481d8bc31`
+- **Bytes:** 82,102
+- **Current length:** 11,885 whitespace-delimited words
 
 Current governing proposition:
 
@@ -879,8 +910,10 @@ Canonical artifact:
 - **Drive ID:** `1nEbI2j-HR2Qw_Abk-qUlKQc0QKauy-LD`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/02_TRUST_FEAR_POWER_AND_SOCIAL_ONTOLOGY.md
 - **Canonical home:** `03 V2 Specialist Syntheses/02 Systems Institutions and Themes`
-- **SHA-256:** `622e59da3ee811cbb315b207b0b41dc6ddf6d641807f1e0c14c8cef06930ae0d`
-- **Approximate length:** 11,314 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 02. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 02
+- **SHA-256:** `df088dbe83f2a165bd34d3776369f8f5535457f377f6f88c7c1008f6e4f3a393`
+- **Bytes:** 89,896
+- **Current length:** 12,824 whitespace-delimited words
 
 Current governing proposition:
 
@@ -899,7 +932,7 @@ Major conclusions:
 - Fear can amplify or occupy pre-existing wounds, become technologically engineered, and operate through bearer-specific mechanics without becoming universal mind control;
 - Trust and Fear can coexist, reverse, contaminate, and redirect rather than forming a universal zero-sum bar;
 - equipment, engineering, hidden labor, and technical access are constitutive of heroic efficacy;
-- extraterrestrial suppression proves the Trust/Fear regime is real but locally conditioned rather than cosmologically total;
+- the two local anomalies support the material explanation. Keep the larger claim about all energy laws attributed to Luo Tong,
 - A-Hu establishes non-human Trust responsiveness while preserving personhood before heroization and human-legible speech;
 - X expands the ontology through representational/world-state sovereignty while remaining outside a solved ordinary Trust/Fear formula;
 - Zero is apotheotic totalization, not merely very high Trust;
@@ -919,8 +952,10 @@ Canonical artifact:
 - **Drive ID:** `1tDQxOpFuIf8sJsm0lZ1Xtmt2H2FFTum2`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/03_HEROISM_POWER_LEGITIMACY_DIGNITY_AND_COERCION.md
 - **Canonical home:** `03 V2 Specialist Syntheses/02 Systems Institutions and Themes`
-- **SHA-256:** `63c322f3b827f1205ffe6036f77fe41acdd9a42fd8fb23049339a29c5db557f3`
-- **Approximate length:** 11,066 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 03. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 03
+- **SHA-256:** `833d2080a5016188c06f9859ed65b2978e479703c4029c8daa67e42d3a779a2a`
+- **Bytes:** 82,042
+- **Current length:** 11,617 whitespace-delimited words
 
 Current governing proposition:
 
@@ -958,8 +993,10 @@ Canonical artifact:
 - **Drive ID:** `1Ds_krUlv9m8YIegWq49E3sPwyQmGxjbB`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/04_AGENCIES_COMMISSION_RANKINGS_MEDIA_RESEARCH_AND_POLITICAL_ECONOMY.md
 - **Canonical home:** `03 V2 Specialist Syntheses/02 Systems Institutions and Themes`
-- **SHA-256:** `947497efce137c163d07f2aee33c8177f9898d0a3b37fe7e65ebf4619ca739f5`
-- **Approximate length:** 10,610 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 04. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 04
+- **SHA-256:** `2024f536352237bc72d7f7716396e7150f353979aa3d208144e5a3ce734f58f0`
+- **Bytes:** 91,678
+- **Current length:** 12,658 whitespace-delimited words
 
 Current governing proposition:
 
@@ -998,8 +1035,10 @@ Canonical artifact:
 - **Drive ID:** `1A2UikzlVkxNXsqu1H9Z3NweneZq50nLB`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/05_PUBLIC_NARRATIVE_BRANDING_CELEBRITY_MYTH_AND_COLLECTIVE_BELIEF.md
 - **Canonical home:** `03 V2 Specialist Syntheses/02 Systems Institutions and Themes`
-- **SHA-256:** `76d6d19bed32b3fc7004c71135e0ff36c46962b9d7e0b4ac114464af696b729d`
-- **Approximate length:** 9,816 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 05. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 05
+- **SHA-256:** `e4e98a176b53a23ff8ff2f92a16adf7280b2ef16fef9a55454c6babe53f8eb5f`
+- **Bytes:** 73,930
+- **Current length:** 10,533 whitespace-delimited words
 
 Current governing proposition:
 
@@ -1037,7 +1076,7 @@ Canonical closure artifact:
 - `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md`
 - **Drive ID:** `1GwhBN5PBKPO1gZZgKWLhH0yPkb4hP6wC`
 - **Drive URL:** ../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md
-- **Closed system/thematic corpus:** 5/5 architecture-defined artifacts, approximately 52,800 whitespace-delimited words.
+- **Closed system/thematic corpus:** 5/5 architecture-defined artifacts, 59,517 current whitespace-delimited words.
 
 Phase 4 establishes:
 
@@ -1059,8 +1098,10 @@ Canonical artifact:
 - **Drive ID:** `13z_uNfrjV7GBcO6XaZ5ivn01fdjC6jA7`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md
 - **Canonical home:** `03 V2 Specialist Syntheses/03 Language Audio and Visual Form`
-- **SHA-256:** `9a9f2d7a38a47134c4cc35f397081e72bf8010ac1089a09ddb19386989552afa`
-- **Approximate length:** 9,575 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 17. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 17
+- **SHA-256:** `61b5abd1c23e0659d4b4eec39995533af02f49e41f441dd18695023acc677d59`
+- **Bytes:** 106,525
+- **Current length:** 15,173 whitespace-delimited words
 - **Claim routing:** 108 resolved `P2-CR-*` keys
 
 Current governing proposition:
@@ -1085,7 +1126,7 @@ Major conclusions:
 
 Document 17 is canonical for **discourse voice** and lexical/register findings. It does not claim a fresh uninterrupted audition of all twenty-four episode audio tracks. Full acoustic profiles, singing technique, systematic pause/overlap analysis, and public/private voice-placement comparison remain reserved for directly auditioned evidence and Document 19.
 
-Checkpoint:
+Original completion checkpoint (archival):
 
 - `TBHX_V2_PHASE5_17_LANGUAGE_VOICE_NAMING_CHECKPOINT.md`
 - **Drive ID:** `1nYalEy1NkyECW9mb8bpwTEixjPhApzD9`
@@ -1093,55 +1134,129 @@ Checkpoint:
 
 ### Naming/localization crosswalk — Phase-5 pass complete, not frozen
 
-`TBHX_NAME_LOCALIZATION_CROSSWALK.md` was updated in place to **v2.1**.
+`TBHX_NAME_LOCALIZATION_CROSSWALK.md` was updated in place to **v2.7**.
 
 - **Drive ID:** `1XU_L2r5wsDW9g-lWboaFlw3GvgbKmzb5`
 - **Status:** `active_provisional`
-- **Rows:** 77
-- **SHA-256:** `c3106a0911d49007723a76b924e97c95c7739e186d585fbc9487ff46162e922d`
+- **Rows:** 78
+- **SHA-256:** `2ea190e14c4c613f6f8fe141604d7a35534128791e2a6c285d269730ca241662`
 
 The Phase-5 pass preserves all row-level identity separations while formalizing four Japanese-reference functions: semantic completion, interpretive sharpening, independent localization, and source flattening/shift. Japanese remains a secondary semantic/timing witness, not Mandarin lexical authority. Phase 7 must still perform the second claim-to-source/locator audit; Phase 9 alone may freeze the crosswalk as archival `canonical` authority.
 
-### Mandatory next evidence work before Documents 18–19
+### E05–E07 Gemini tranche and remaining Phase-5 evidence
 
-Complete:
+The received V2 bundle is adjudicated in two canonical evidence artifacts:
 
-`TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md`
+- [E05–E07 formal microsequence audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md): visible 0→1, covenant/rescue, conditional support, helmet/shooting, memory, concert/duel, local consolidation, source QA, and the 30-finding matrix.
+- [Yan Mo retrospective causal audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_YAN_MO_RETROSPECTIVE_AV_EVIDENCE_AUDIT.md): exclusion, paid commission, coercion, intended target/actual casualty, concrete disposal, assistance, expectation engineering, and bounded adaptive strategy.
 
-Canonical home:
+October’s reception distinguished direct stills, text and metadata from attributed sound and movement. **The later Mandarin return below governs reuse** of `AV-D01–07`. Formal §§1–14 and Yan §§1–8 preserve what the earlier reception established.
 
-`04 V2 Evidence and Revision/Targeted AV Evidence/`
+Full-season Gemini handoff receipt: **COMPLETE — eleven supplied arc bundles**, with ten remaining-arc audits and seven supplemental reports reconciled in the [October checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md). Each matrix limits its own source claims. Current revisions correct E01 cue 134 alignment, the twenty-first tournament ordinal, E15 A-Sheng naming versus later biography and E10 scene-specific Fear naming. Phase 5 remains **1/4**; **Documents 18–20 are PENDING ADEQUATE ACCEPTED EVIDENCE**, especially continuous motion and actual acoustic audition. A further unspecified ZIP is no longer the blocking condition.
 
-This is a bounded continuous-video/audio formal audit, not a replacement episode reading. It must directly examine:
-
-- Yang's continuing rescue attempt, Yòuzi/Pomelo's recognition, and first E-Soul manifestation;
-- the veteran E-Soul covenant speech and whether agency formally precedes amplification;
-- the E06 conversion of private rescue into scalable managed hero image;
-- the prototype E-Soul helmet / Shang Chao shooting sequence as mistaken visual identity;
-- Shang Chao's funeral, MG pressure, Yan Mo's `电光斩` expectation engineering, and a substantial uninterrupted duel passage;
-- Lucky Cyan's visible/vocal concern in relation to crowd excitement, music, cutting, duration, and bodily violence;
-- the duel climax, veteran E-Soul's death, Trust consolidation, and the complete Yan Mo reveal montage.
-
-Only after this audit should Phase 5 proceed to:
-
-1. `18_VISUAL_FORM_ANIMATION_MODES_COLOR_EDITING_SCREENS_AND_SPECTACLE.md`
-2. `19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md`
-3. `20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md` — after Documents 18 and 19, integrating the Phase-3 monographs plus Documents 17–19 into evidence-bounded character reconstruction models.
+1. `18_VISUAL_FORM_ANIMATION_MODES_COLOR_EDITING_SCREENS_AND_SPECTACLE.md` will retrieve the accepted visual evidence with its continuous-source limits.
+2. `19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md` will retrieve attributed audio candidates and require actual audition before acoustic conclusions.
+3. `20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md` follows Documents 18/19 and retains its architecture-defined confidence-graded behavioral and speech modeling responsibility. Inference remains inference, not canon or a simulated acoustic profile.
 
 Document 20 is now a mandatory Phase-5 closure artifact. It is responsible for plausible situational reconstruction of sufficiently evidenced characters through baseline temperament, worldview/salience, decision heuristics, emotional needs and defenses, relationship-conditioned variants, speech-generation constraints, directly observed acoustic/embodied behavior, stress/failure/recovery patterns, negative constraints, and a confidence-graded `stimulus -> interpretation -> emotion -> priorities -> behavior -> speech -> aftereffect` inference chain. It must label extrapolation as inference rather than canon.
 
-A separate prerequisite before Phase 6 remains:
+Use the revision lines in §§12–14 for current metrics. Original completion checkpoints retain their historical metrics. The E09/E24 paired-source donor question remains settled for identity. Phase 5 closure and Phases 6–9 await the §10.5 gates in the architecture.
 
-`TBHX_V2_E05-E07_YAN_MO_RETROSPECTIVE_AV_EVIDENCE_AUDIT.md`
+### Architecture v1.5 and the character reconstruction method (2026-10-25)
 
-That causal/claim audit must adjudicate the E05 kidnapping call, zero-Trust exclusion, E06 mistaken-target assassination chain, coercion, concrete disposal, and Yan Mo's pivot from attempted elimination to adaptive assistance. It must not promote a fully planned awakening/succession without direct evidence.
+The synthesis architecture is amended to **v1.5** (§10 there). Current identities and dependencies:
+
+- **Document 20** remains `20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md`. The older Phase-6 assignment of the same number is retired; the Phase-6 artifact is the unnumbered `04 V2 Evidence and Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md`. Documents 17, 18, 19, 21 and 22 keep their numbers; 21 and 22 are homed in `04 V2 Evidence and Revision/`.
+- **Dependency order:** Phase-3 specialists → Phase-4 syntheses → Document 17 → Documents 18 and 19 (parallel) → Document 20 → Phase-5 closure → Phase 6 → Phase 7 → Phase 8 → Phase 9.
+- **Governing method for Document 20:** [`TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md`](TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md) v1.0, adapted from the opt-in generic reconstruction method. It binds models to `Subject@State` with knowledge-state tables, separates subject/office/presentation/attribution, keeps Mandarin text evidence apart from lane-bounded performance evidence, requires ordinary-life sampling, types negative constraints, and labels validation as retrospective unless a blind or prospective design applies. Phase-3 monographs remain the literary authority; Document 20 is a derived reference; predictions are never canon. Neither the method nor Document 20 assigns the global evaluator's tiers or edits the capability or discovery registries.
+- **Evidence and authority states:** acquired, producer-reported, independently verified, accepted claim, synthesis complete, closure authorized and integrated are distinct (architecture §10.4). Possession of the Gemini bundles is acquisition, not certified audiovisual coverage.
+- **Completion gates:** Documents 18–20 need source-appropriate evidence for their load-bearing claims, not a fresh uninterrupted audition of all twenty-four episodes; each named debt blocks only the claim classes it names; protected metaphysical questions are not closure blockers (architecture §10.5).
+- **Phase 9:** no second status-bearing map. Phase 9 either adds reading order to this file or writes an optional subordinate `05 V2 Full Series Synthesis/00_READER_GUIDE_AND_READING_ORDER.md` that carries no status.
+
+No Document 18–20 drafting, Phase-5 closure or Phase 6–9 work is initiated by this amendment.
+
+### E09/E24 coin-donor reconciliation (2026-10-25)
+
+[`TBHX-AV-E09-001`](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E09-E24_COIN_DONOR_PAIRED_SOURCE_AUDIT.md) compared native E09 and E24 WEB frames and hardsubs. **Confirmed retrospective identity:** the E09 nighttime coin donor (WEB 11:44–12:03) is X in his black-haired, bespectacled, dark-suited civilian presentation. E24 WEB 20:02–20:25 re-stages the encounter — same square, recipient and coin; matching coin-landing and departing-wave compositions — shows his face, carries the same figure into X's snap and public presentation, and sets X's `我本以为自己的英雄之路 / 是从那枚硬币开始的` over it. The Liu Zhen attribution is rejected; the daytime tipper is a separate giver; the reported “counter 0” is Qīng's eye image rather than a wrist reading, and the wrist value stays open, narrowed. The coin's mechanism remains a protected question. Debts `E08A-D2` and `E24-D03` are satisfied for identity. The frozen E09 reading's uncertainty is preserved as its prospective state; `P2-CR-X06`, the X sovereignty ledger (`RS-E24-13`) and Specialists 08 and 15 carry labeled current revisions.
+
+### Bounded Gemini-substrate corrections (2026-10-25)
+
+The [follow-up audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md) adds nine static/text qualifications to four existing targeted packets: Shang De/MG recruitment; written *Because of you* and *growL* credits; E17's Year 18 card and correctly mapped hospital HUD; E18's anonymous warning and real tank UI; the E22 ending's displayed clauses/locator; and the E24 FOCUS-attributed tenth-ranked E-Soul replacement / Treeman dual-entry report. Current audit/claim routes and chronology, form, institutions and public-narrative homes carry those qualifications. The [checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_CHECKPOINT.md) preserves the tranche boundary; earlier intake checkpoints are unchanged.
+
+This is targeted frame/text acceptance, not new continuous playback or acoustic coverage. Complete roster/order, private continuity, named sender/operator, exact telemetry/causal mechanisms and channel-specific timing/performance claims retain their stated limits. The permanent packet count stays 16; Phase 5 stays 1/4. Other findings in the separate substrate assessment, including E04's dense attack sequence, are not integrated by this minor follow-up. Publication requires this branch's exact-head audit; current integrated authority remains the last verified main until the PR is merged and audited.
+
+### Direct review of E05–07 and comparisons · 2026-12-21
+
+The [direct review receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) covers current changes to five specialists, the cumulative ledgers, crosswalk and existing evidence packets. E05–07 are ready for synthesis **within the bounds of formal §20**. The 16 packets and 145 master keys retain their identities.
+
+The [AV-2026-12-21A.1 review](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_REVIEW_CHECKPOINT.md) records the name and reference check, restores the original C03 entry and the dated E10 erratum, and aligns the packet decisions with the claim ledger. For the probable order of the successions use §7.2 of that ledger and P2-CH-02 G. The review leaves Phase 5 at 1/4. The next evidence work concerns the remaining arcs for Documents 18–19.
+
+The [CH-E24-01 correction](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_CH_E24_01_CORRECTION_CHECKPOINT.md) applies the E24 audit to the chronology’s summary as well as its final synthesis. It separates Original Nice’s death, Xiao Yueqing’s reported death and the later news of Lin Ling’s cooperation with Treeman Group.
+
+- In the formal audit §§15–20 use original-speed Mandarin with time-ordered sampled picture, source frames and measurements, each at the resolution stated. Yang stays to protect Yòuzi. The call comes after contact and electrical effects. The regular 1 holds for 14 presentations, the separate wrist 1 for 47. The E06 waiting condition is audible. The proposed agency name is absent at its claimed location. Treat the assault, duel, remembered voices and Yan’s part in the disposal with the limits in §§17–18 and Yan §9.
+- Formal §§18.7–8, the E01–04 audit FM1–3 and E24 audit §6 bind the chronology in §5 to the witnesses. E07 headlines already link E-Soul with the defeat of Zero. X’s historical presentation puts that event in the year before the Commission. The 21st is secure as ordinal. The Year 41 Smile clipping is evidence for the eve, leaving the date of the contest open. Keep Firm Man’s conflicting rescue districts and separate the two death reports. The island report concerns Xiao Yueqing.
+- **Carry forward.** E07 individual response by Lucky Cyan (`AV-D03`), later call division, exact shot count and investigative chain remain open. No untested clock conversion, complete music attribution or season-wide audition follows. See formal §20.3.
+
+### Direct review of E08–10 · 2026-12-21
+
+The [AV-2026-12-21B receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E08-E10_DIRECT_AV_CHECKPOINT.md) records 18 channel decisions and related returns under `TBHX-AV-E08-001`. Use [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) for W in seconds, sample rates, credits, methods and limits. The same 145 master keys govern. Specialist 08 and Document 17 are revised. The active crosswalk keeps 77 keys. The earlier paired ruling on civilian X stands.
+
+- Year 23 anchors the crash report. Year 36 introduces the radio announcement of a coming concert. Withdraw the live relay. E10 most likely returns to the private disclosure first seen and partly withheld in E09. Leave the earlier words open.
+- Ken’s offer elicits a request in Mandarin. The director tries to complete Qīng’s sentence at the gate. In the hall the game with Luo precedes playback, and recovery is under way before the clasp. The room conversation about the song returns after the family farewell. Neither first composition nor infant recall follows.
+- Carry `E08A-D1` for exact numbers and unverified print, `D3` for specific protection, object continuity and mechanism, `D4` for missing speech, song and performer limits. Use the verified parts of CY9 in 18–19.
+
+### Direct review of E01–04 · 2026-12-21
+
+The [AV-2026-12-21C receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E01-E04_DIRECT_AV_CHECKPOINT.md) records 19 channel decisions in [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) under `TBHX-AV-E01-001`, including one earlier FM result. Same 145 keys and 77 names. Revised specialists 02, 04, 06 (1.3), 16 and 17. See Part I §12 for the transition from the earlier claims.
+
+- E01 cues 117 and 134 each span several changes of caption. LL2 supplies the native lists. Use E02 W224–246 for the return to the bed. The blood at the wedding and the shore calls for separate tests. The girl in the fire has her hands on the firefighter’s thigh. Later the weight can fall on two men at once.
+- E04 returns to Xiao’s words in the lift. Lin answers. An attack precedes the named cheer. A fake captive and an interrupted offer on the island qualify any account of mutual recognition here. The two fights use common music across different attributions of heroism.
+- Carry `E01A-D1` for the means, responsibility and result of the attack, `D2–4` for residual speakers, witnesses, action, hearing and song limits in LL11. Keep the public report in E24 distinct.
+
+### Direct review of E11–12 · 2026-12-21
+
+The [AV-2026-12-21D receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E11-E12_DIRECT_AV_CHECKPOINT.md) records fifteen channel decisions in [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) under `TBHX-AV-E11-002`, including AV §7 priority 1 and a correction to `TBHX-AV-E11-001`. Same 145 keys and 77 name entries. Revisions of 01, 02, 04, 08, 09, 15, 16 and 17. Use Part I §12 and form §2A.
+
+- Bowa defeats Smile in the sixteenth final. The eighteenth belongs to the stranger later called X. A post about Queen’s defeat dates it to Year 36. A crack in the missing exchange has close signal matches in E23 and E24. The action itself is still missing.
+- Queen questions the measure of luck. Qīng agrees. Bowa discovers who Queen's father is. Micky visits the tower. A hand holding a remote, a closed door and a phone beside bottles make three distinct problems of access. The likely *Wishing* in E11 gives way to *My Color* in E12. Compare the two promises of company in QR12.
+- A weapon threatens even under restraint. Keep the named attacks apart. Bowa’s standing to speak and her eligibility arise at different moments. On waking Queen has already missed her chance. Qīng's arms reach her before we can see her reach back.
+- Use QR13 for the tested portions of E11A-D1–4. Keep exact actions at the gap, conspiracy, knowledge of the call, chronology of the private listening, power laws, copies of the recording and remaining credit and song questions bounded. D5 stays optional, D6 requires publication checks.
+
+### Direct review of E13–14 · 2026-12-21
+
+The [AV-2026-12-21E receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E13-E14_DIRECT_AV_CHECKPOINT.md) records twelve channel decisions under `TBHX-AV-E13-001`. Start at [RL29 in the E13–14 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) or see form §2F. Same sixteen packets, 145 master keys and 77 provisional name entries. Updates to 01–05, 08–11, 16 and 17. Use Part I §12.
+
+- E13 W63.375–65.375. Probably 14 down to 9. The step through 12 is particularly uncertain. The hand leaves the bar later. E10 supplies a local comparison for the shapes. E08 Luo probably 18. No whole number for Qīng. No change to the E09 and E24 coin findings or the unresolved donor wrist.
+- The bar challenge to one man comes back as a challenge to anyone prejudiced against the two women in the warehouse. Nuonuo acts on it. She can be mistaken about who is after her and still be a good witness to what it took to stop Shindig.
+- The supervisor can refuse while laughing. The limits of compulsion become even clearer in the fight. A field test succeeds. A sample escapes. What happens when the glove opens is still a surprise to the scientist who later explains it.
+- See J15 below for the later comparison of the masked speaker with E16 and E18. Location and employer remain open. Luo Tong’s explanation has yet to establish an exact mechanism. Credits and likely uses of *Candy Mountain* are different findings. Incidental OCR optional.
+
+### Direct review of E15–18 · inspected 2026-12-21 · revised 2026-12-27
+
+The [AV-2026-12-27F receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) records 23 channel decisions under `TBHX-AV-E15-001` and `TBHX-AV-E17-001`. Use [G23 and the tests in G1–22](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J19 and the tests in J1–18](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md), Part I §12 and form §2G. Current revisions of 01–05, 08–12, 16 and 17. Same sixteen packets, 145 keys and 77 provisional name entries. NM-076 now has the familiar designation `六哥` (“Brother Six”).
+
+- A dying appeal, the name, a charge of disclosure, the family's account. Preserve their order. Distinguish it from what the boy believes he can learn about the killing from Vortex.
+- E16 W540.125 `他们` (“they”, male or mixed), E18 W1131.625 `她们` (“they”, female). Luo Tong’s question about the women has two written forms, two pictures of a dip and very different consequences for the people looking. Leave the scope of the answer open.
+- Distinguish the coat, fight, book, friend's embrace and the phone with Queen's name. Correct the *Because of you* writing credit. Keep the notebook placement stronger than the fight comparison.
+- Vortex describes the limit on what people will grant. A-Sheng answers the later argument from memory with one about self-belief. The direct attack has no sustained success against Big Johnny. No test of his composition. Two voices in the lesson that helps the boy where the champion failed.
+- Probable Liu Zhen at the end of E14 and high confidence for the masked report in E16. Compare the two faces at E18 W978.458, the returning experiment and Micky's address. High visual confidence in Shang De as observer at different apparatus. No settled control, percentage increase, complete chain of command or identified sender of the warning.
+
+### Direct review of E19–20 · 2026-12-27
+
+The [AV-2026-12-27G receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) gives the eleven channel decisions in [R30 and the tests in R1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) under `TBHX-AV-E19-001`. Read the two earlier motion audits with these corrections. See Part I §12 and form §2H. Revised 01–13 and 15–17. Sixteen packets, 145 keys and 78 provisional name entries. NM-078 adds Yan Feng, the man Micky most likely credits with creating Zero.
+
+- Keep the direction of the kitchen lesson, the danger of a second use of the blade, the son's intervention and the father's grip on him behind Wang Yi. One visible placement of flowers, by Luo Li. The other bouquet has no visible giver.
+- Distinguish the official asking for research on regulating Trust Value, the proposal to allocate blame to MG, the history told to Shang De and Yan Mo's promise to Zero. The visitor after the credits is Liang Long. Withdraw this scene as evidence for an alliance with Spotlight.
+- Separate the reduction claimed by Luo Li from cancellation. Queen's exposure and Qīng's search overlap. The injured man's explanation invokes an earlier gift. No secure healing.
+- Correct promotion to the sight of nine with a downward marker. The office cannot date Lin's succession. The crack associated with X can be compared to E11. The earlier clack at the stand is a different sound. Retain the year-end basis for the title during the suspension of the twentieth tournament.
+- 141 of 171 channel questions have decisions within their stated scope. Continue with E21–24, including `E24-D01/D02/D04`. Retain the earlier donor resolution, the separate coda classification and all protected limits. Phase 5 remains at 1/4.
 
 ## 15. Protected full-series questions
 
 Do not smooth over:
 
 - exact Trust/Fear equations, thresholds, persistence, and conversion laws;
-- exact Zero/Downfall/Union-Year-0 calendar relation;
+- extent of the Downfall around the credited blow, historical E-Soul continuity, calendar conventions, the 34/37-year difference and precise year of the 21st tournament,
 - literal versus structural Zero persistence;
 - exact relationship between X and ordinary Trust/Fear mechanics;
 - exact coin mechanism and literal time-manipulation status;
@@ -1156,15 +1271,15 @@ Do not smooth over:
 
 For current analysis:
 
-1. read this file;
+1. read this file; for artifact identities, dependencies, evidence states and completion gates, read `TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md` §10;
 2. for narrative architecture, broadcast order, chronology, focalization, credits, montage, or recontextualization questions, read `01_NARRATIVE_ARCHITECTURE_CHRONOLOGY_PERSPECTIVE_AND_RECONTEXTUALIZATION.md`;
 3. for Trust/Fear mechanics, power categories, bearer receptivity, institutional quantification, material exceptions, apotheosis, or social ontology, read `02_TRUST_FEAR_POWER_AND_SOCIAL_ONTOLOGY.md`;
 4. for heroism, legitimacy, dignity, coercion, consent, force, protection, risk governance, or constitutional-authority questions, read `03_HEROISM_POWER_LEGITIMACY_DIGNITY_AND_COERCION.md`;
 5. for agencies, the Commission, ranking, tournament, offices, platforms, media institutions, research, secrecy, labor, or political economy, read `04_AGENCIES_COMMISSION_RANKINGS_MEDIA_RESEARCH_AND_POLITICAL_ECONOMY.md`;
 6. for public narrative, branding, celebrity, myth, collective belief, testimony, privacy, or public memory, read `05_PUBLIC_NARRATIVE_BRANDING_CELEBRITY_MYTH_AND_COLLECTIVE_BELIEF.md`;
 7. for Mandarin identity grammar, lexical/discourse voice, address, naming, register, translation discipline, or Japanese-reference comparison, read `17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md`;
-8. for hypothetical or novel-situation reconstruction of character behavior, personality, likely decision-making, and speech after Phase-5 completion, read `20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md`, then escalate to Documents 17–19 and direct audiovisual evidence when acoustic/gesture/timing precision matters;
-9. for identity resolution across Mandarin, canonical V2 forms, official English, and Japanese surfaces, use `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.1;
+8. for hypothetical or novel-situation reconstruction of character behavior, personality, likely decision-making, and speech, read `TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md` for how models are built and bounded; after Phase-5 completion, read `20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md`, then escalate to Documents 17–19 and direct audiovisual evidence when acoustic/gesture/timing precision matters, and to the relevant Phase-3 specialist for literary authority;
+9. for identity resolution across Mandarin, canonical V2 forms, official English, and Japanese surfaces, use `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.7;
 10. for cross-arc relationship, alliance, mentorship, testimony, or recognition questions, read `16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md`;
 11. use `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md` and `TBHX_V2_PHASE5_17_LANGUAGE_VOICE_NAMING_CHECKPOINT.md` to verify the current transition state;
 12. use `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md` Part I to identify current claim wording and topical home;

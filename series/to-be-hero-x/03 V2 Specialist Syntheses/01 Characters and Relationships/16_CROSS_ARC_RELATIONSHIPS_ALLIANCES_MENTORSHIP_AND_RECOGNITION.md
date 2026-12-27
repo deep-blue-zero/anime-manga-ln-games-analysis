@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 16
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; canonical Specialists 06-15; targeted audiovisual and episode-specific motion evidence where those layers revise relationship interpretation
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; canonical Specialists 06-15; targeted audiovisual and episode-specific motion evidence where those layers revise relationship interpretation; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, with E01–04 direct returns in LL4–9 and E11–12 returns in QR2–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-R01
@@ -123,6 +123,10 @@ governing_artifacts:
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
 - V1_TO_V2_REVISION_LEDGER.md
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
 - 07_YANG_CHENG_ESOUL_POMELO_AND_INHERITED_HEROISM.md
@@ -138,7 +142,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-08-17
+last_updated: 2026-12-27
+revision: AV-2026-12-27G
 ---
 
 # Cross-Arc Relationships, Alliances, Mentorship, and Recognition
@@ -146,6 +151,8 @@ last_updated: 2026-08-17
 ## 0. Authority, scope, and reading rule
 
 This is the final numbered Phase-3 character and relationship specialist synthesis in the *To Be Hero X* V2 corpus. Specialists 06-15 establish the mature individual and cluster-level arguments. This document asks what becomes visible only when those arcs are read **relationally across the season**.
+
+**Revision AV-2026-12-21C.** Read the opening arc with [LL1–11](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) and Specialist 06 revision 1.3, especially §§8–10 there. W counts seconds from Mandarin WEB start.
 
 Its subject is not a hidden friendship network in which every important character secretly knows every other character. The source is more structurally interesting. It repeatedly shows that heroes are constituted through relations that may never become intimate:
 
@@ -171,7 +178,7 @@ The document is reader-facing synthesis. It does not replace the narrower eviden
 
 The season's heroes are not autonomous essences waiting for public recognition to reveal what they already are.
 
-Lin becomes capable of separating himself from Nice because Moon, Wreck, Firm Man, and eventually the public provide different recognition channels. Yang becomes E-Soul through Yòuzi, Xia Qing, Shang Chao, the veteran bearer, equipment, staged contest, and public judgment. Qīng's escape from sacred utility depends on Luo, work, music, recorded testimony, DOS resources, and later Queen. Luo Li's self-authored armor depends on Nuonuo, Glimmer Lab, Luo Tong's science, alien material, and institutional access. A-Hu's hero telos becomes inhabitable through Xinya and the neighborhood before FOCUS and rank make it public.
+Lin becomes capable of separating himself from Nice because Moon, Wreck, Firm Man, and eventually the public provide different recognition channels. Yang becomes E-Soul through Yòuzi, Xia Qing, Shang Chao, the veteran bearer, equipment, staged contest, and public judgment. Qīng's escape from sacred utility depends on Luo, work, music, recorded testimony, DOS resources, and later Queen. Luo Li's self-authored armor depends on Nuonuo, Glimmer Lab, material taken in secret and institutional access. A-Hu's hero telos becomes inhabitable through Xinya and the neighborhood before FOCUS and rank make it public.
 
 The source therefore rejects a purity model of selfhood. A role shaped by others is not automatically false. A person influenced by a mentor is not therefore derivative. A community can help produce a hero without acquiring ownership of the bearer.
 
@@ -251,7 +258,7 @@ The cross-arc relation is often not direct friendship. It is causal inheritance.
 
 Smile teaches Original Nice how to understand a genuine smile. Shang De weaponizes Nice's aspiration. Smile's death becomes part of Nice's collapse. Lin later inherits the office without inheriting the friendship. X preserves Smile's pendant. A-Hu witnesses X's counter-history. The tournament then places these heterogeneous causal histories into one ranked space.
 
-Likewise, Queen inspires Luo Li without meeting her as mentor in the ordinary sense. Qīng later helps Queen revise her model of solitary authorship. Queen and Qīng then provide differentiated containment and restoration during the E20 catastrophe affecting Luo Li and Big Johnny.
+Likewise, Queen inspires Luo Li without meeting her as mentor in the ordinary sense. Qīng later helps Queen revise her model of solitary authorship. Queen and Qīng then share the work of restraint, search and protection during the E20 catastrophe affecting Luo Li and Big Johnny.
 
 The season's social ontology is therefore relational at two levels:
 
@@ -286,7 +293,7 @@ The relation preserves who acted, taught, suffered, cared, or was harmed. The re
 
 ### Consent and boundary
 
-Concern does not create unlimited access. Moon's exit, Luo Li's consensual transmitter, and Wang Yi's hospital restraint show different forms of boundary.
+Concern does not create unlimited access. Compare Moon's exit and Luo Li's explanation of the transmitter with the possibility of a gift at the hospital (R5, R24).
 
 ### Non-totalization
 
@@ -336,7 +343,7 @@ The source does not romanticize intimacy as the sole location of truth.
 
 Private actors can be possessive, obsolete, traumatized, surveillant, or materially dependent on the role they assign another person. Public evidence can contest them.
 
-Nuonuo's testimony changes Luo Tong's understanding of Luo Li because it carries witnessed conduct into a paternal relation organized around outdated knowledge. Lin's public confession reattributes acts that private management had assigned to Original Nice. Xia Qing's testimony grounds E-Soul in Yang's pre-fame practice. FOCUS visibility limits Treeman Group's capacity to coerce A-Hu's neighborhood in private. Public recognition of A-Hu makes the local relation politically consequential and harder to erase.
+Nuonuo's testimony about the rescue draws an apology from Luo Tong. It puts her account of his daughter's work alongside his own outdated picture of it (RL25). Lin's public confession reattributes acts that private management had assigned to Original Nice. Xia Qing's testimony grounds E-Soul in Yang's pre-fame practice. FOCUS visibility limits Treeman Group's capacity to coerce A-Hu's neighborhood in private. Public recognition of A-Hu makes the local relation politically consequential and harder to erase.
 
 The corrective power remains unstable. Public testimony can be cropped, sensationalized, branded, or converted into another total role. A-Hu's distributed neighborhood victory becomes one Civilian Hero. Nuonuo's witness can legitimate Luo Li while FOMO markets the language of self-authorship. Lin's confession can restore his name while producing `THE COMMONER` as a new commodity.
 
@@ -386,7 +393,7 @@ This is why the source's best relations often move between scales rather than ch
 
 Many characters cannot become socially legible alone. Another person acts as witness.
 
-Moon distinguishes Lin from Original Nice and restores his personal name. Wreck's embodied memory exposes discontinuity that the replicated body conceals. Wolf Girl preserves Firm Man's vulnerability against monument myth. Xia Qing grounds Yang's E-Soul claim in conduct that predates fame. Luo preserves Qīng's ordinary fallibility; Qīng later acknowledges Luo's provenance. Nuonuo carries Luo Li's heroism and competence to Luo Tong. Little Johnny carries Big Johnny's family standing against monster classification. A-Hu preserves X's civilian anonymity while later receiving forbidden history. X carries counter-testimony about Zero into a field structured by the Commission's founding narrative.
+Moon distinguishes Lin from Original Nice and restores his personal name. For Wreck both talk and the feel of a punch can betray a break beneath an apparently continuous exterior. Wolf Girl preserves Firm Man's vulnerability against monument myth. Xia Qing grounds Yang's E-Soul claim in conduct that predates fame. Luo preserves Qīng's ordinary fallibility; Qīng later acknowledges Luo's provenance. Nuonuo carries Luo Li's heroism and competence to Luo Tong. Little Johnny carries Big Johnny's family standing against monster classification. A-Hu preserves X's civilian anonymity while later receiving forbidden history. X carries counter-testimony about Zero into a field structured by the Commission's founding narrative.
 
 Testimony is not infallible. Witnesses can misunderstand, omit, protect through deception, or become part of a new simplification. A-Hu's podium answer protects X while erasing the neighborhood's distributed causality. X's history-space gives A-Hu unusually strong witness standing while remaining authored through X's power.
 
@@ -471,6 +478,8 @@ Neither statement settles law. Xiao Qiang is a child when Da Qiang enters A-Shen
 
 Chosen kinship gains weight through repeated conduct: naming, ordinary routine, defense, grief, correction, route-finding, return, and mutual protection. Little Johnny can tell Big Johnny that destructive conduct must stop without withdrawing family. Xinya's co-authorship becomes more legitimate when A-Hu's answer changes the offered role.
 
+Consider the relation Little Johnny can already take for granted when he scolds his son for eating the gift he meant for Big Johnny's grandmother. It takes a household to explain the offence. He can address the creature just as clearly when he has to tell him to stop destroying things. Even the means of helping him smile comes from home. Fingers that pressed real cheeks in one scene are an example offered across a gap in the other (E17 W750–782, E18 W229–295, [J4, J10](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md)).
+
 The relation therefore precedes classification without eliminating public-safety questions, consent, or the subject's own eventual account of the bond.
 
 ---
@@ -513,7 +522,9 @@ Making the other person's distress intelligible and answerable rather than merel
 
 Wang Yi is the clearest separation. He observes, tracks, and protects Nuonuo. He can kill for her and later shield the Johnnies. He does not thereby provide the ordinary presence or emotional answer Nuonuo lacked.
 
-Luo Tong is almost the inverse. He offers recognizable paternal concern and institutional safety, yet his professional absence and outdated model of Luo Li prevent him from seeing the scale of her current competence. His eventual recognition is real but late.
+Wang Yi putting a coat round Nuonuo offers a difficult intermediate case. She asks her father to stay and he is close enough for both hands to be working at her shoulders. He goes. His assurance in the woods can answer the viewer’s question about protection without having comforted her at all (E16 W996–1001 and W1075–1093, [G18](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md)).
+
+Luo Tong is almost the inverse. He offers recognizable paternal concern and institutional safety, yet his professional absence and outdated model of Luo Li prevent him from seeing the scale of her current competence. He apologizes and finds himself asking how she did it. How much else he has taken in is an open question (RL25).
 
 Little Johnny's fatherhood to Big Johnny is built from time and verbal relation as much as protection. A-Sheng supplies domestic care, grief teaching, and concealment from research capture. Xinya gives belonging before heroic utility.
 
@@ -522,6 +533,8 @@ The cross-arc result is:
 > **A body can be saved while the person remains relationally abandoned.**
 
 This distinction prevents protective action from functioning as automatic moral absolution. Ghostblade's interposition changes his current trajectory; it does not complete accountability. Luo Tong's sacrifice confirms love; it does not erase the conflict over Luo Li's future. Institutions that protect society from catastrophic heroes do not thereby acquire unlimited jurisdiction over those heroes.
+
+Look again at the work being done behind Ghostblade. Little Johnny has his son in his arms. He helped arm his protector and he has also tried to get Big Johnny out of a restraint. A dependency on the man who killed his father can arise through cooperation in which Little Johnny already has a considerable part (E19 W1223–1249 and W1304–1337, [R8–9](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
 
 ---
 
@@ -537,11 +550,19 @@ Wang Yi's absence is structurally concealed by surveillance. He accumulates accu
 
 Luo Tong is more publicly and institutionally present. He knows Luo Li as daughter but underestimates the present bearer of technical competence and heroic ambition. His problem is not secret knowledge without presence; it is obsolete knowledge with procedural authority.
 
+In E13 he names the failure himself. She would like to take his admission as grounds for continued nonintervention. When the same man turns up in Nuonuo's story he can apparently see right through another bad assignment. He can picture the young woman at reception in a technical post more readily than he can picture his daughter in a suit of armour. Nuonuo then defends him to the one person who can tell her how rarely she sees him (W775–784, W1118–1178, [RL6, RL8](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)).
+
+The reversal in E14 is expensive. Following Luo Li's example, Nuonuo has challenged a man with the power to get others to do what he wants. She has helped Luo Li beat him. She can now make a case for the girl to her father on the authority of a field test she questioned on the grounds that the tuning was unfinished. Listen for the one qualification. They **might** still be in danger. She has no such hesitation over whether Luo Li is a real hero (W528–547, W718, W1084–1119, W1227–1246, RL14, 17, 22–25).
+
+E19 W738–747 adds a relationship that runs the other way. For Nuonuo it was extraordinarily good fortune to find a friend who could recognize **her**. The Japanese captions supply hero and treasure. The Mandarin of this exchange praises Luo Li and names the luck of being her friend. It is to Luo Tong in E14 that Nuonuo actually makes the case for a hero (R5, RL25).
+
+Listen to Nuonuo speak over Luo Tong's `但是我` (“but I…”) at dinner. Luo Tong and Luo Li can dispute the food and talk about all the time he hasn't spent with her. What Nuonuo envies for an instant is the very opportunity to have this argument. Then Luo Li envies Little Johnny, who can say how little of the life she imagines has actually been his (E16 W812–880, W957–964, E18 W1290–1298, G16–17, J17).
+
 Their later revisions also differ.
 
-Wang Yi protects and leaves an interpretable trace, approaching presence without forcing jurisdiction. Spoken accountability remains open.
+Wang Yi protects Nuonuo. The book in which he has kept track of her preferences falls from a fold of clothing. That accident of access has a chance to produce something his deliberate surveillance never could. She can learn what it has been like for him to try to know her. Spoken accountability remains open (E16 W1261–1346, G20–21).
 
-Luo Tong responds to Nuonuo's testimony, entrusts more scientific responsibility, and dies protecting Nuonuo. His death creates a posthumous inheritance problem rather than a living reconciliation.
+Luo Tong apologizes after Nuonuo's testimony, entrusts more scientific responsibility, and dies protecting Nuonuo. His death creates a posthumous inheritance problem rather than a living reconciliation.
 
 The comparison blocks the generic category “overprotective father.”
 
@@ -581,7 +602,7 @@ Mentors in *To Be Hero X* do not merely teach techniques. They transmit possible
 - Shang Chao helps Yang imagine an E-Soul not reducible to imitation.
 - Xia Qing does not function as a formal mentor, but her recognition gives Yang an agency audit: is this role what *he* wants?
 - Liu Zhen gives Queen political language, Trust/Fear knowledge, and a model of serious public purpose.
-- Queen's televised ambition makes herohood imaginable to Luo Li.
+- Watching Queen on television, Luo Li declares her ambition. Her mother asks for another take (RL2).
 - Xinya offers A-Hu the possibility of becoming a protector rather than a clown.
 - A-Sheng teaches Xiao Qiang how grief may be carried without denial.
 - Yan Mo offers Liang a path from pain-bearer to god.
@@ -657,7 +678,7 @@ They provide:
 - crisis response;
 - access to public recognition.
 
-Those are real goods. Yang cannot become E-Soul through private sincerity alone. Luo Li's technology depends on laboratory infrastructure and alien materials. Qīng's public re-authoring uses DOS resources. A-Hu's rank creates protection and social audibility.
+Those are real goods. Yang cannot become E-Soul through private sincerity alone. Luo Li's technology depends on laboratory infrastructure and material very likely connected to the wreck (RL7, RL26). Qīng's public re-authoring uses DOS resources. A-Hu's rank creates protection and social audibility.
 
 The danger is that opportunity becomes debt.
 
@@ -690,7 +711,9 @@ The series' strongest intimate relationships resist a common narrative shortcut:
 
 Lin and Xiao develop genuine reciprocal recognition inside an imposed public romance. Xiao distinguishes Lin from Original Nice, asks for his name, and acknowledges that her days with him were happier. None of this makes confinement, forced content, marriage escalation, or contractual romantic labor acceptable.
 
-Yang's attachment to Xia Qing is longstanding, and Xia's recognition of `另一个你` gives his performed self legitimacy without requiring permanent performance. Reciprocal romance remains unconfirmed; the ethical significance lies in recognition that survives failure of the role.
+Xiao asks Lin his name and lets him answer for himself (E02 W464–468, W517–529). In E04 a spectator has to ask her companions. She can then cheer him as Lin (W1086–1112). When he tries to tell Xiao that he has found his direction, he is addressing a dummy (W1279–1290). We have no answer from her (LL6, LL8).
+
+Yang's attachment to Xia Qing is longstanding, and Xia's recognition of `另一个你` gives his performed self legitimacy without requiring permanent performance. Reciprocal romance remains unconfirmed; the ethical significance lies in recognition that survives failure of the role. The Chinese rain passage also protects Xia's own future: wholehearted support is conditional on honest self-facing, and she refuses to stop and wait indefinitely if he cannot do that. `TBHX-AV-E06-001` revises the earlier Japanese-dependent waiting interpretation. Recognition across role failure does not impose unlimited availability on the recognizer; this strengthens the two-sided exit and answerability standard. See [formal audit §5](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md).
 
 Qīng and Luo's relation carries intense attachment, sacrifice, music, and mutual de-totalization. Its exact romantic classification is less important than its refusal of the blessing/jinx categories that reduce each person to causal use.
 
@@ -704,11 +727,11 @@ The mature principle is:
 
 Many stories treat separation as proof that love failed. *To Be Hero X* repeatedly presents a different possibility.
 
-Xiao's departure from Lin preserves her freedom and forces the relationship to stop relying on the compulsory Nice/Moon script. Lin's return of the spatial-transfer device becomes symbolically important because protection gives back movement rather than fixing the protected person in place.
+Xiao leaves with her luggage. The transmitter stays behind. At the beach Lin holds it out. The attack comes while they are still apart and the overhead view leaves it with him (E02 W1232–1278, E04 W1432–1455, LL6, LL9). The offer matters because he might put a choice in her hands. Her ability to exercise it matters just as much. Calling the return complete would make his willingness to help the end of her story.
 
 Qīng's escape from sacred utility does not require denying that people cared for her or that her gift helped. It requires separation from the structure that made care conditional on continued service.
 
-Wang Yi's hospital withdrawal is a modest late example. He approaches, leaves flowers, and does not force entry. The act is incomplete, but it accepts that paternal motive does not automatically grant access.
+Consider a less certain case. The cut from Wang Yi passing flowers to Wang Nuonuo with Zhang Lan suggests that the bouquet on a cart might be from him. It never puts him in the room. The scene allows the possibility that concern might find expression without claiming access. It cannot establish that he stood at the door and chose separation (E20 W1328–1346, R24).
 
 X repeatedly uses enormous power to terminate encounters and leave rather than install permanent jurisdiction.
 
@@ -724,7 +747,7 @@ Friendship matters most when it preserves a person who is otherwise legible only
 
 ### Original Nice and Wreck
 
-Their early shared hero aspiration becomes the nemesis script. Wreck's labor supports Nice's Trust while consuming his own dream. Later embodied familiarity lets him recognize discontinuity beneath Lin's appearance.
+Their early shared hero aspiration becomes the nemesis script. Wreck's labor supports Nice's Trust while consuming his own dream. Later Wreck finds reasons in both conversation and combat to doubt the apparent continuity.
 
 ### Yang and Shang Chao
 
@@ -776,6 +799,10 @@ The rivalry becomes a mirror because both risk converting insight into unilatera
 
 Queen's later `不破不立` and self-binding rule use suggest a capacity for revision. Bowa's later relation remains open.
 
+They make almost the same refusal in Micky’s office. Bowa will not give Queen X. Queen does not want Bowa to give it to her. At the port Bowa repeats the refusal. Queen flings back a word Bowa has already used against her, `资格`, standing to say such a thing. Only then does Bowa threaten to kill her. The question of whether Bowa has standing to **enter** the tournament comes at the end, after she has announced what she plans to do once she has killed Queen ([E11 W762–802 and E12 W877–883, 1006–1017, 1172–1185, QR2 and QR9–10](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md)). To hear only a quarrel over rank is to miss how nearly the two women agree about gifts.
+
+What breaks that symmetry? Bowa takes the news of a father, the record of her own injury and the story of a bad-luck rival as sufficient to assign a debt. A real injury, a real father and a real conversation about luck make the suspicion intelligible. None establishes the conspiracy (QR4, QR6).
+
 The cross-arc significance is that rivalry can be a form of recognition without becoming agreement. Each makes the other's blind spot legible. Neither has yet produced a fully reciprocal institutional solution.
 
 ---
@@ -804,7 +831,7 @@ The Nice/Wreck relation reveals that a public rivalry may conceal another person
 
 Wreck accepts the nemesis role so Original Nice can gain Trust. He interprets that contribution as a secondary route toward his own hero dream. The role depends on apparent enmity, so public success requires private relation to remain invisible.
 
-As Nice withdraws, Wreck loses both friend and derivative vocation. Lin later inherits the antagonistic office without inheriting the original consent, memory, or grief.
+To hear Wreck tell it, every unanswered call puts both a friend and a vocation farther out of reach. Lin later inherits the antagonistic office without inheriting the original consent, memory, or grief.
 
 This relation demonstrates three cross-arc principles.
 
@@ -814,7 +841,7 @@ Second, institutional roles can transfer while relational history cannot.
 
 Third, an opponent may recognize the person more accurately than allies who know only the brand.
 
-Wreck's body remembers who Original Nice was. That familiarity makes substitution visible where public image does not.
+He says the conversation has already told him something is wrong. The fight is underway by then. Xiao is inviting attack and Lin will have to explain what happened to Nice. Only after that news does Wreck appeal to the evidence of a fist he knows better than anyone else (E02 W882–921, W1026–1032, LL6). Being able to recognize the difference gives him no way to call his old friend back.
 
 The nemesis relation is therefore not merely fake performance. It is a real friendship converted into antagonistic labor and later into evidentiary counter-memory.
 
@@ -888,9 +915,11 @@ An alliance becomes dangerous when strategic necessity suspends the standing of 
 
 The strongest emergency collaborations do not require every participant to perform the same function.
 
-Queen creates a bounded rule-domain. Lucky Cyan supplies restorative protection. The Johnnies contribute family-centered care and bodily intervention. X may interrupt representational conditions rather than overpowering through equivalent force. Luo Li contributes engineering and interposition. Nuonuo contributes technical collaboration and testimony.
+Queen creates a bounded rule-domain. Lucky Cyan searches and gives shelter. The Johnnies contribute family-centered care and bodily intervention. X may interrupt representational conditions rather than overpowering through equivalent force. Luo Li contributes engineering and interposition. Nuonuo contributes technical collaboration and testimony.
 
 These scenes model **differentiated alliance**.
+
+Some of the work crosses these categories. Queen still has a hand on Big Johnny while she gives Qīng the task of finding his father. Qīng raises her thumb from the shelter before the field recedes. If that is a signal to Queen, the power to impose a rule and information about when to end it reside in different hands (E20 W1161–1225, R22–23).
 
 A weak coalition narrative reduces everyone to one metric: who delivered the final blow, generated the greatest Trust, or held the highest rank.
 
@@ -927,7 +956,7 @@ The circle therefore differs from both hierarchy and therapy-as-authorship.
 - ordinary hospitality matters alongside exceptional power;
 - recovery does not require immediate return to public function.
 
-The long-term durability remains unshown, and the full audiovisual mechanics of Qīng's intervention remain open pending targeted review. Still, the relation supplies one of the season's clearest images of noncompetitive care.
+The timing of care matters. Little Johnny can leave the parcel without getting an answer. Liu Zhen can get a hearing before we know what he will tell her. The door opens when Queen calls him back. In the hospital it takes several cuts for us to see her return the embrace. And on the road she has barely begun to tell Qīng what the other voice said when the journey is interrupted (QR7 and QR11). It is possible to respond late, partially, or in a form the other person cannot yet use. Lasting repair remains open.
 
 ---
 
@@ -982,6 +1011,8 @@ Silence can protect privacy. It can also force others to carry the entire burden
 Wang Yi's quiet begins as sensory refuge and information boundary. FOMO turns it into negative-space branding: composure, coolness, professionalism. Trust then makes the role harder to revise.
 
 Zhang Lan initially shares quiet compatibility. Her needs change. Wang Yi's silence cannot answer the changed relation.
+
+The minimal request for a nod meets a rush of family imagery. The effort at sound follows the door. Later two dips do get taken for answers. One permits Luo Li to claim vindication. The second lets Luo Tong go on to a question about affection. The first leaves the extent of Wang Yi’s admission unclear and the second concerns his being single. The viewer can hear an answer to the question of love. Luo Tong's advice goes on as if he cannot (E15 G8, E16 G15, E18 J16).
 
 Nuonuo experiences an absent father whose motives must be reconstructed from surveillance, protection, and traces. Little Johnny's talkativeness functions as a foil because it exposes how much relational meaning depends on interpretable standing.
 
@@ -1076,7 +1107,7 @@ It corrects when:
 
 - Lin's confession returns acts to his own name;
 - Xia Qing's testimony grounds E-Soul in Yang's conduct;
-- Nuonuo's witness changes Luo Tong's interpretation;
+- Nuonuo's testimony draws an apology from Luo Tong,
 - FOCUS exposure constrains covert coercion;
 - A-Hu's visibility makes disappearance more difficult.
 

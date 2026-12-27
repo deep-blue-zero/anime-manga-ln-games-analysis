@@ -1532,3 +1532,608 @@ Whole supplied edition accepted at stated scopes; containing publication/full ga
 |---|---|---|---|---|
 | EXP01-WHOLE-JV01 | Megumin’s function-first repertoire and Yunyun’s directness; VoiceV001–V108;U037P0268–0329;U043P0183–0219 | Polite structures carry ordinary reasoning, firm preference, manipulation, care, disclosure and threats. Yunyun uses hesitant invitations as well as precise objections, chosen instructions and direct refusal. | Preserve recipient, function, confidence and context before style; ordinary neutral speech remains possible. | 108 exact original fragments are written witnesses, not complete speech frequencies, sound evidence, native-human review or catchphrase mandates. |
 | EXP01-WHOLE-JV02 | Child/devil address, reference and source-plane language; IMG011/017/020/025–043;U018P0496–0539;U043P0574–0614 | Repeated name reference rebounds against its inventor; deferential devil/child address changes with particular requests and is later renegotiated. Long image dialogue and prose carry indispensable language evidence. | Use explicit native image hashes and narrative groups; distinguish creator address, fictional article and character speech. | Not every ruby, idiom or theatrical name is L3. The central 親子丼 hinge requires cultural/lexical reconstruction; no acoustic inference. |
+
+
+## Expanded EXP-02 received observations — 2026-10-18T15:42:20.857727+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_LEDGER_APPEND_DECISIONS.json), [7 unchanged-contract local assessments](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_EXPLORATORY_LOCAL_ASSESSMENTS.json), [46 qualifications](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_RECEIVING_AND_PROVENANCE.json) control uptake. Same informed root after main17/four principal holdouts/mixed sources/eight complete Dust editions/EXP01; no pristine blindness, independent native-human reader or audio claim. Main R1 remains frozen. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| EXP02-WHOLE-JV01 | Ninety-three exact contextual written witnesses; EXP02-WHOLE-V001–V093;all native windows exact | Megumin varies practical explanation, job politeness, evasive officialese, performance, apology, direct refusal, tactical address and quiet wish. | Recover speaker/addressee, knowledge and function before recognizable phrasing; neutral practical voice remains available. | No acoustic/native-human certification, speech census or fresh independent main J01 trial. |
+| EXP02-WHOLE-JV02 | Form-dependent charge and pragmatic title layers; U032P0075–0099;IMG044–048/050 | 外患誘致→外姦誘恥 depends centrally on written homophony; theatrical title ruby juxtaposes work/destiny, saviors/fanatics and visitor/destroyer. | Distinguish strong L3 orthographic hinge from L2 register/recipient work and ordinary informative ruby. | No automatic L3 for every idiom, title, Japanese cultural behavior or ornate speech. |
+| EXP02-WHOLE-JV03 | Bounded offers, refusals and false audience repair; U015P0192–0233;U029P0181–0289;U038P0249–0267;U044P0602–0639 | Forgiveness denial, retracted anything, one-finger boundary, always-believed lie and gentle proposal withdrawal have different functions. | A polite ending does not imply assent or sincere belief; actual response and limits control interpretation. | Institutional identity, affection, gifts and stylistic softness cannot substitute for receipt or agreement. |
+
+
+## Expanded EXP-03 received observations — 2026-10-18T17:10:59.994625+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_LEDGER_APPEND_DECISIONS.json), [7 unchanged-contract local assessments](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_EXPLORATORY_LOCAL_ASSESSMENTS.json), [62 qualifications](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root after main17/four principal holdouts/mixed sources/eight whole Dust editions/EXP01–02, with possible pretraining and known prior score outcomes. No pristine blindness, independent reader, native-human or audio claim. Main R1 remains frozen. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| EXP03-WHOLE-JV01 | Written role and recipient force; 114exact-current-fragment witnesses | Formal self-positioning, apology, frank technical speech, evasive truth and direct refusal coexist within the same speakers. | Use each exact window and its individual form/function warrant; register is contextual rather than a catchphrase sincerity switch. | 113original exact matches plus one preserved bracket omission/current exact form; no acoustic, native-human or frequency claim. |
+| EXP03-WHOLE-JV02 | Printed glyph and narrative-image form; U034P0315/IMG048;IMG019–040 | A voiced-い gaiji is not recovered by base-text extraction;20integral prose images carry full independent narration and2closures are decorative. | Preserve separate image reading and native member hashes beside paragraph joins. | No automaticL3 from gaiji/ruby, no blank-wrapper reading credit or21page prose overcount. |
+
+
+## Expanded CONTEXP-01 received observations — 2026-10-18T18:32:42.189891+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_LEDGER_APPEND_DECISIONS.json), [7 unchanged-contract local assessments](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_EXPLORATORY_LOCAL_ASSESSMENTS.json), [65 qualifications](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root after main17/four principal holdouts/five mixed programs/eight whole Dust editions/EXP01–03, with possible pretraining and known prior score outcomes. No pristine blindness, independent reader, native-human or audio claim. Main R1 remains frozen. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| CONTEXP01-WHOLE-JV01 | Specific pragmatic form and one central polysemy; 117exact native fragments;U019P0078–0097 | Polite direct love, bounded refusals, precise solo oath and the gaming/sexual 縛りプレイ ambiguity require different individual warrants. | Preserve L3 for the central shared-form hinge; ordinary アレ and cover labels receive contextual rather than automatic form-exclusive classifications. | Print-only analysis, no audio/native-human validation or new main J01 trial. |
+| CONTEXP01-WHOLE-JV02 | Narrator and performed role voices; U011–019;U021–023;U026P0028–0050 | Megumin narration changes to Kazuma, then bonus Megumin; Chris’s wooden villain voice and assistant address belong to staged/undercover roles. | Bind speaker/addressee/narrator and exact knowledge before interpreting tone or sincerity. | Banner portraits are not narrators; played confession is not proof of alleged cat assault. |
+
+
+## Expanded CONTEXP-02 received observations — 2026-10-18T20:19:00.916436+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_LEDGER_APPEND_DECISIONS.json), [7 unchanged-contract local assessments](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_EXPLORATORY_LOCAL_ASSESSMENTS.json), [76 qualifications](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root after seventeen main novels, four principal holdouts, five mixed programs, eight whole Dust editions, EXP01–03 and CONTEXP01. Possible pretraining; no pristine blindness, independent review, native-human or audio claim. Main R1 remains frozen. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| CONTEXP02-WHOLE-JV01 | Japanese-form dependence: name share and legs idiom; U023P0249–0250;U026P0003–0005 | カモネギ/カモシカ andめぐ/みん segmentation require reconstruction; most selected effects instead depend on recipient pragmatics. | Two selected H-L3cases and one selectedV-L3fragment with explicit shared-form warrants. | No statistical rate, native-human validation, audio or centrality from standard ruby alone. |
+| CONTEXP02-WHOLE-JV02 | Recipient-specific familiar politeness and coercive uptake; U013P0091–0178;U016P0115–0130/0439–0485;U018P0151–0170 | Polite grammar can request ordinary friendship, refuse contact, impose an intrusive interpretation or set conditional entry. | Keep stance/function/recipient and actual permission separate from morphology. | Same register is not same motive, truth or consent; no performed kiss or blanket bath agreement. |
+| CONTEXP02-WHOLE-JV03 | 148source-context witnesses with attributable pointer/anchor handling; CurrentVOICE_REGISTER;VOICE_NATIVE_JOIN_AUDIT | 140originalfragmentsmatchoriginalwindows,oneexactfragmentneeds earlierwindow,sevenoriginalemptyanchorsreceiveexplicitpostsealcurrentselections;all148currentjoin. | Preserve original notes and disclose current accuracy without false all-original exactness. | No rewritingoriginalselectionchronology or new independent J01trial; printed timing only. |
+
+
+## Expanded MASK received observations — 2026-10-18T21:29:15.090786+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_LEDGER_APPEND_DECISIONS.json), [31 unchanged-contract local assessments](../10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_EXPLORATORY_LOCAL_ASSESSMENTS.json), [79 qualifications](../10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root after17main novels,4principal holdouts,5mixed programs,8whole Dust editions,EXP01–03andCONTEXP01–02. Possible pretraining; no pristine blindness, independent review, native-human or audio claim. R1main remains frozen. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| MASK-WHOLE-JV01 | Written forms and independently known contexts; All130voice records;U015P0161–0168/0354–0375;U025P0008–0009 | Every current short form joins its native window, with individual warrants for role, recipient, correction, knowledge and actual act. | Japanese segmentation and lexical reinterpretation are separated from pragmatic dependence and portable mechanisms. | Written source only; no audio, native-human validation, census or new blind prediction. |
+| MASK-WHOLE-JV02 | Proper names, titles and ambiguous concern; U019P0607–0618;U017;U021P0470;U025P0041–0049 | A name signals recognition, repeated role insults conceal familiarity, and concern becomes a deliberately managed romantic inference. | Do not classify voice from pronouns or polite endings without actual role and uptake. | The bonus civil apology needs the independently present provider constraint; it does not revise frozen scores. |
+
+
+## Expanded FD received observations — 2026-10-18T22:53:49.333509+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_LEDGER_APPEND_DECISIONS.json), [31 unchanged-contract local assessments](../10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_EXPLORATORY_LOCAL_ASSESSMENTS.json), [77 qualifications](../10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_RECEIVING_AND_PROVENANCE.json) control uptake. Continuinginformedrootafter17mainnovels,4principalholdouts,5mixedprograms,14whole-supplementalgatesincludingMASK,withall6enteringmodels/43exactcontractsandpriorinquiriesreloadedbeforeFDbody0/0. DistinctHirukumagame-novelizationplane,possiblepretraining;noindependent/newblindclaim. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| FD-WHOLE-JV01 | Written voices by actual recipient and uptake; U011–019 | All177 original short fragments native-join in their actual windows, with individual form/function arguments and received/unreceived role context. | Honorificsurfacealoneisnotpressure;actualwrongword, consent, interruptionandcounterpartfixforce. | Noaudio/nativehuman/independentreviewclaim;overlapisnotneweventcount. |
+| FD-WHOLE-JV02 | Japanese-form necessity and additive MASK correction; U012P0132;U014P0148–0149;MASK-U025 | Hot/hotto andクズマ nameblend require reconstruction; ordinary idiom, reward thanks and customer-god commercial formula need contextual explanation. | Use the lowest supported dependence class at the chosen whole-effect boundary. | OriginalMASKH086/V127remainL3historically;currenteffectiveL2isnewanddated,notbackdated. |
+
+
+## Expanded YORI-01 received observations — 2026-10-19T00:06:22.409696+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_LEDGER_APPEND_DECISIONS.json), [31 unchanged-contract local assessments](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_EXPLORATORY_LOCAL_ASSESSMENTS.json), [64 qualifications](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root after17mainprincipals/fourholdoutvalidations/fivemixedprograms/15supplementalwholegates includingFD. PriorYORI01principalcontentandresults known, all6models43contracts reloaded before new whole-edition body0/0. SameAIlineage,possiblepretraining,noindependence/nativehuman/audio/newblindness. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| YORI01-WHOLE-JV01 | 126 individual written-context witnesses; U012–026;VOICE_REGISTER | Every current fragment joins its original native context; speaker/recipient/access and form function are independently argued. | Polite alias, internal politeness, actual apologies, threats and recipient-specific misreadings remain different. | No audio/native-human/independent pass or prospective J01score. |
+| YORI01-WHOLE-JV02 | Attributable short-form correction and later selection; U018P0022/0101/0121/0149;V060/062/063/065 | V060original maxim is absent; current form and gloss correct to actual crime-is-crime. Three original empty quotations receive explicitly later current anchors. | Preserve sealed originals and date current correction instead of silently improving historical observations. | 122original nonempty fragments match, three were blank and one was wrong; all126current fragments match. |
+
+
+## Expanded YORI-02 received observations — 2026-10-19T01:00:35.578390+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_LEDGER_APPEND_DECISIONS.json), [31 unchanged-contract local assessments](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_EXPLORATORY_LOCAL_ASSESSMENTS.json), [70 qualifications](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root after17mainprincipals/fourholdoutvalidations/fivemixedprograms/16supplemental fullgates throughYORI01. YORI02new whole-edition source received after prebody43exact-contract reload at0body/0images. SameAIlineage/possiblepretraining; no independent/native-human/audio/pristine-blindness claim. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| YORI02-WHOLE-JV01 | 83exact native-joined context witnesses; VOICE_REGISTER | Each initial fragment matches the actual paragraph window and has an individual speaker/function warrant. | Written contextual force differs from audio, generic archetype or a prospective language test. | Alloriginal notes exact; no new J01outcomes or native-human/independent claim. |
+
+
+## Expanded YORI-03 received observations — 2026-10-19T02:33:28.359773+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_LEDGER_APPEND_DECISIONS.json), [31 unchanged-contract local assessments](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_EXPLORATORY_LOCAL_ASSESSMENTS.json), [81 qualifications](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root after17accepted main principals/fourholdoutvalidations/fivemixedprograms/17supplemental fullgates throughYORI02. New complete YORI03 source after43contract prebody reload and target-fit additive at0body/0images; sameAI lineage/possiblepretraining, no native-human/audio/independent/pristine-blindness claim. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| YORI03-WHOLE-JV01 | 146native-joined interval-time voice witnesses; VOICE_REGISTER | Alloriginal fragments match base or ruby-displayed native windows; one ruby-only match is explicitly located at839. | Actual addressee, statement force, speaker switch and branch state govern written voice. | No audio/native-human/independent newJ01claim; original notes remain exact. |
+
+
+## Expanded YORI-04 received observations — 2026-10-19T03:57:28.974898+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_LEDGER_APPEND_DECISIONS.json), [31 unchanged-contract local assessments](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_EXPLORATORY_LOCAL_ASSESSMENTS.json), [47 qualifications](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root AI after main17/fourholdouts/art-fan/Core/Advanced and accepted whole supplemental editions DUST-01,DUST-02,DUST-03,DUST-04,DUST-05,DUST-06,DUST-07,DUST-CONT,EXP-01,EXP-02,EXP-03,CONTEXP-01,CONTEXP-02,MASK,FD,YORI-01,YORI-02,YORI-03. Known Dust06/07 principal holdout outcomes and possible pretraining. No pristine blindness, independent reader, native-human or acoustic claim. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| YORI04-WHOLE-JV01 | Native written voice with literal and contextual planes; U012P183/276/531;U014P56/82/311;U018P328;U020P68/139/215/465 | 76 exact native fragments have specified P, speaker, gloss, independent scene context and form argument. | Register can support care, coercion, refusal, professional respect, self-defense or performance. | After-seal fragment selection explicit; raw rough witnesses preserved; no audio/native-human or new J01voice score. |
+| YORI04-WHOLE-JV02 | Reported and borrowed voice kept attributed; U012P62/74/353/379;U014P529;U016P65–88;U020P496–499;IMG021 | K’s imagined Chris/D words, letters read by Yun, complaint quotes, repeated Assassin correction and cartoon have different speakers/planes. | Do not count every written turn as the present actor spontaneously speaking. | No exact tiny-credit/cursive transcription claim or new enacted reunion from paratext. |
+
+
+## Main 01 excluded-component received observations — 2026-10-19T05:57:58.543749+00:00
+
+New21resources152P/29images actually read/viewed; accepted6principal members2878P retained withzero newprincipal reading credit. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) control uptake. Same informed root; selected17premises/22fragments are not a census, independent experiment or new blind scores. Frozen66/72/fourscores/14originalDustblanks exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M01EX-LD04 | Aqua/Kazuma; anonymous actual interlocutors as individually specified; V01-V22 | Artist title, vague patron naming, occupational status and care language vary by actual recipient. | Post-seal exact fragments; no voice window experiment or acoustic performance. | New bonus or explicitly identified paratext; actual retained principal image joins are audits, not new events. Original prefix/controls/scores remain exact. |
+
+
+## Main 02 excluded-component received observations — 2026-10-19T06:58:55.601202+00:00
+
+New21resources171P/30images actually read/viewed; accepted7principal members2915P retained withzero newprincipal reading credit. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) control uptake. Same informed root; selected11premises/24fragments are not a census, independent experiment or new blind scores. Frozen66/72/fourscores/14originalDustblanks exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M02EX-LD04 | Kazuma/Megumin/Darkness/Aqua/Chris, with actual actors and evidence planes individually fixed; V01-V24 | Game terms, formal competitive protest, Chris's casual D address and D's practical imperative perform different local functions. | Exact bounded written fragments after seal; no acoustic, native-human, preselected-window or L3-by-vocabulary claim. | New bonus and declared paratext; retained-principal joins are audits of existing events, not new independent tests. Original ledger prefixes, controls and scores stay exact. |
+
+
+## Main 03 excluded-component received observations — 2026-10-19T07:51:28.048149+00:00
+
+New24resources180P/30images actually read/viewed; accepted8principal members3001P retained withzero newprincipal reading credit. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) control uptake. Same informed root; selected12premises/30fragments are not a census, independent experiment or new blind scores. Frozen66/72/fourscores/14originalDustblanks exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M03EX-LD04 | Kazuma/Megumin/Darkness/Aqua/Chris, with actual actors and evidence planes individually fixed; V01-V30 | Practical proposals, conditional mercy, alarm correction, qualified causal inference and distinct raster roles remain separate. | The local ヒキニート/カズマ reading relation is L3 at that form; the whole role-mismatch effect remains portable. Written-only post-seal selection. | New bonus and declared paratext; retained-principal joins are audits of existing events, not new independent tests. Original ledger prefixes, controls and scores stay exact. |
+
+
+## Main 04 excluded-component received observations — 2026-10-19T08:38:07.954302+00:00
+
+New24resources144P/31images actually read/viewed; accepted9principal members3135P retained withzero newprincipal reading credit. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) control uptake. Same informed root; selected12premises/32fragments are not a census, independent experiment or new blind scores. Frozen66/72/fourscores/14originalDustblanks exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M04EX-LD04 | Kazuma/Aqua/Wiz/other hired workers; staged or imagined actors separately typed; V01-V32 | Wiz's preference correction, scoped acceptance, interrupted clarifications and group requests have distinct speakers and information. | Task/register/function require context; all selected whole effects portableL1, no automatic L3 from ruby/hesitation or acoustic claim. | New bonus and declared paratext; retained-principal joins are audits of existing events, not new independent tests. Original ledger prefixes, controls and scores stay exact. |
+
+
+## Main 05 excluded-component received observations — 2026-10-19T09:24:40.182556+00:00
+
+New24resources58P/37images actually read/viewed; accepted12principal members3417P retained withzero newprincipal reading credit. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) control uptake. Same informed root; selected17premises/16fragments are not a census, independent experiment or new blind scores. Frozen66/72/fourscores/14originalDustblanks exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M05EX-LD04 | Kazuma/Aqua/Megumin/Darkness/Yunyun/Arue/chief/family/other stated actors; creator and hypothetical roles separately typed; CURRENT_SELECTED_VOICE_REGISTER | 16short written fragments preserve the actual speaker/document/imagined-role/creator/promotional plane; whole selections areL1with native forms retained. | No forced Japanese-only dependence from ruby, names, titles, honorifics or repeated formulas; no acoustic/native-human claim. | New image/document/paratext reception; known principal event audit only, zero new principal pass credit or independent trial. Exact old ledger prefix, forecasts and scores retained. |
+
+
+## Main 06 excluded-component received observations — 2026-10-19T10:06:54.861629+00:00
+
+New19resources69P/31images actually read/viewed; accepted11principal members3392P retained withzero newprincipal reading credit. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) control uptake. Same informed root; selected14premises/18fragments are not a census, independent experiment or new blind scores. Frozen66/72/fourscores/14originalDustblanks exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M06EX-LD04 | Kazuma/Aqua/Megumin/Darkness/Iris/Chris-Eris/Claire/Rain; controlling mind, attributed mediation, staged and creator roles separately typed; CURRENT_SELECTED_VOICE_REGISTER;U012P423-426 | 18short fragments preserve fourteen raster/fourcreator-text routes; Claire's mediated speech is not assigned directly to Iris. | Allwhole selectionsL1; no automatic Japanese-only dependence from honorific/title/repeated phrase and no acoustic/native-human claim. | New image/document/paratext reception; known principal event audit only, zero new principal pass credit or independent trial. Exact old ledger prefix, forecasts and scores retained. |
+
+
+## Main 07 excluded-component received observations — 2026-10-19T11:40:53.818751+00:00
+
+New19resources131P/32images actually received, including52Pseparatebonus; accepted9principal members3288P retained withzero newprincipal readingcredit. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;25selectedpremises/24shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01original14nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M07EX-LD05 | Kazuma/Aqua/Megumin/Darkness/Wiz/Vanir/Yunyun/Chris-Eris/Dust/Keith; unknown gratitude speaker, creator, report and promotional voices separately attributed; MAIN-07-U024P3-51;24selectedwrittenvoicefragments;U020P8/11/20/31 | Broadcast brackets differ from ordinary speech after removal; polite Megumin forms can rebuke or direct, Darkness sharpens address in refusal, Aqua restarts toward a proof demand and Kazuma ends with familiar resignation. | L0 causal structures, L1 phrasing, L2 stance and narrow L3 nickname/name forms remain separate; no audio, census or catchphrase law. | New bonus and separately typed edition images/paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 08 excluded-component received observations — 2026-10-19T12:38:36.616728+00:00
+
+All18new text resources128P/30native images actually received;8accepted principal members2927P retained exact/newprincipalcredit0. New60P electronic bonus『漢のロマンを叶えるために』,22Pauthorafterword and46other wrapper/credit/contents slots are distinct. Covers/fronts/profile/eight chapter banners/body illustrations/illustrator and guest codas/future promotion retain separate planes.650bounded retainedP support image attribution and current corrections; no extra events or full principal pass. Counts are not a narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;25selectedpremises/24shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01original14nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M08EX-LD05 | Kazuma/Aqua/Wiz/Chris-Eris/Megumin/Darkness/Yunyun/Cecily/Vanir/Aigis/Zel; projected doll, reported counterpart, creator and promotion separately typed; 24exactshortwrittenfragments;MAIN-08-U023/U019 | Wiz's様/polite objections coexist with real refusal of harm, Aqua's familiar entitlement contrasts with claimed self-control, Kazuma's emphatic directives differ by addressee, and projected doll敬語 is not Wiz's own submission. | L0structure,L1phrasing,L2stance distinguished; ordinary burning/killer-phrase/heart idioms and names do not automatically earn L3. No audio or voice census. | New bonus and separately typed edition images/paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## YUN-C01 — written relational voice
+
+Yunyun's polite hesitant entry with Kazuma/new helpful people can become emphatic acceptance or a clear technical limit; plain-form correction and rival challenge with Megumin can be sharp. Own reflective私 and marked chief/CrimsonDemondeclaration have different planes. Native MAIN03C2P480–499/574–605, MAIN14I13P24–85/C4P638–681, MAIN15C2P217–240, MAIN16C1P201–208, MAIN17FP730–759 and20EXP03own-interlude pages support functions, not a stutter ratio or audio performance. Preserve real gratitude without romance and refusal without a personality replacement. Canonical timing can amplify friendship distraction; transfer retains goals/voice while reducing cartoon harm and catchphrase repetition.
+
+
+## Main 09 excluded-component received observations — 2026-10-19T14:18:26.827810+00:00
+
+All22new textual resources131P and33unique native images actually received. Eight accepted principal members3076P remain exact, with zero new principal reading credit. Separate61P electronic bonus『とあるひよこの必殺芸』,21P author afterword and49other wrapper/credit/contents slots; illustrator coda and five-page popularity appendix are separate raster paratext.1187bounded retainedP support current image/knowledge/chronology checks; these are no new events, full principal pass or eligible secondary source tests. Counts do not supply a narrative-component denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;26selectedpremises/29shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M09EX-LD05 | Kazuma/Aqua/Darkness/Megumin/Zel; reported father, retained Yunyun/Wolbach/Iris and staged poll/creator voices separately typed; MAIN09U021P55-57/H12/V20-V21 | Aqua's sleep/wake proverb substitution and Kazuma's coarse conventional correction create a central form-dependent gag. | L3for the full selected proverb effect; portable attention trap remains separately L0/L1/L2. No audio or frequency claim. | New bonus and separately typed profile/creator/poll/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+| M09EX-LD06 | Kazuma/Aqua/Darkness/Megumin/Zel; reported father, retained Yunyun/Wolbach/Iris and staged poll/creator voices separately typed; MAIN09V01-V29/IMG031 | Polite Megumin performance, D's family/military/game register and K's time-out/protest each depend on role; creator prayer/craft language has a different speaker plane. | Neither polite morphology nor question form proves sincerity/deference/pressure; Mithsurugi name-play is a separate raster L3selection. | New bonus and separately typed profile/creator/poll/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 10 excluded-component received observations — 2026-10-19T15:14:05.907503+00:00
+
+All17new textual resources127P and28unique native images actually received. Seven accepted principal members3026P remain exact with zero new principal reading credit. New60P electronic bonus『女神、頑張ってます』,20P author afterword and47other wrapper/contents/credit slots; illustrator coda and future-volume11 promotion are separate raster paratext.955bounded retainedP across allseven principal members support current scene/identity/chronology precision without a new full-principal pass, new event or eligible secondary trial. Counts do not establish a narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;21selectedpremises/23shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M10EX-LD04 | Kazuma/Aqua/Darkness/Megumin/Cecily/Zel; unnamed elder/cat/vendors/police/priest/children, retained Iris/Claire/Rain/Levi/Ragcraft and creator/promotion separately typed; MAIN10V01-V18/U021P4-60 | Modal endings and causal hedges mark Kazuma's limits; embedded reports are not complete direct Aqua/Cecily transcripts. Final goddess-denial is an emphatic familiar status act. | Function/context/access precede pragmatic coding. A direct explanatory clause does not manufacture a civil K08 surface; preserve current adverse evidence. | New bonus and separately typed profile/creator/poll/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+| M10EX-LD05 | Kazuma/Aqua/Darkness/Megumin/Cecily/Zel; unnamed elder/cat/vendors/police/priest/children, retained Iris/Claire/Rain/Levi/Ragcraft and creator/promotion separately typed; MAIN10U018P4-16/V19-V23/IMG027 | Author home/hermit/game language and poll-origin audience framing differ from fictional voices; future Komekko script is a promotional plane. | No audio or series-wide voice frequency. Unverified fullDsmallcaption receives no exact Japanese microcoding. | New bonus and separately typed profile/creator/poll/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 11 excluded-component received observations — 2026-10-19T16:06:43.392524+00:00
+
+All18 new textual resources130P and28 unique native images actually received, including EPUB3 nonparagraph navigation residual. Seven accepted principal members2865P remain exact with zero new principal-pass credit. New53P electronic bonus『そのスキル、危険につき』,30P author afterword and47other wrapper/contents/credit slots. Domestic sisters/book composition has no uniquely bound prose event; illustrator coda and future-volume12 promotional script remain separate raster paratext.1119 bounded retained base-textP across allseven members support current scene/identity/chronology precision without a new full-principal pass, event or eligible secondary trial. Counts are not a narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;20selectedpremises/27shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M11EX-LD04 | Kazuma/Aqua/Darkness; represented Countビフランツ and unnamed banquet actors, retained Iris/Megumin/Funifura/Dodonko/Komekko/Luna/Lucy/Regina/AnrakuPrincess/Yuiyui/Yunyun/Vanir/shop-succubi separately attributed; author/creator/promotion separately typed; M11EX-V01-V27/Q06-Q07/Q15-Q17 | Twenty-seven exact short native fragments retain direct turns, Kazuma-voiced lip-reading, retrospective reports and author address as different language planes. | No acoustic or native-human judgment, overall voice frequency or mandatory catchphrase; ordinary formal courtesy does not itself prove private desire. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+| M11EX-LD05 | Kazuma/Aqua/Darkness; represented Countビフランツ and unnamed banquet actors, retained Iris/Megumin/Funifura/Dodonko/Komekko/Luna/Lucy/Regina/AnrakuPrincess/Yuiyui/Yunyun/Vanir/shop-succubi separately attributed; author/creator/promotion separately typed; MAIN11U021P45-50/M11EX-H10-H12/V18-V22 | The local exact pairs ところで/ところ天, ビフランツ伯/透けパンツ好き and きちんと/キッチンと make the represented lip-reading error centrally Japanese-form dependent. | These are not perfect homophones or the targets' true preferences; the final output stays unfinished. Local L3 cannot supply a series-wide percentage. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 12 excluded-component received observations — 2026-10-19T17:15:27.529005+00:00
+
+All17 new textual resources124P and29 unique native images actually received and uncoded-sealed. Eight accepted principal members2841P remain exact with zero new principal-pass credit. New53P electronic bonus『伝説の魔女』,23P creator afterword and48other wrapper/contents/credit slots. Color portraits/montages and scene art join retained sources; cover pose is editorial, character profile, illustrator comment and NEXT13 script retain separate planes.1497 bounded retained base-textP across all eight members support exact current scene/identity/chronology/agency precision without a new whole-principal/ruby/independent-test claim. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;14selectedpremises/35shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M12EX-LD05 | Kazuma/Wiz/Megumin/Yunyun in new shop bonus; reported Aqua/Vanir and legendary/unnamed actors separately attributed; retained Darkness/Sylphina/unnamed orphanage children/Chris-Eris/Zereschilt/male orc guards and guild staff keep exact actor/knowledge planes; creator and promotion separate; M12EX-V01-V35;Q12-Q22/Q37-Q40 | Thirty-five exact written fragments distinguish hosts, private disclosure, qualified dissent, untagged rumor turns, passive coda and creator address. | All current L2 warrants are pragmatic; no central Japanese-form mechanism or acoustic performance is invented. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 13 excluded-component received observations — 2026-10-19T18:16:36.685091+00:00
+
+All17new textual resources129P and28unique native images actually received and uncoded-sealed. Seven accepted principal members2456P remain exact with zero new principal-pass credit. New60P electronic bonus『本物のマジックアイテム！』,22P creator afterword and47other wrapper/contents/credit slots. Cover/profile/montage/banners, illustrator staged comic and NEXT14 keep separate planes. Current2008retained base-textP across7units provide source-specific image/identity/transaction/agency/chronology precision; no fresh whole retained novel/ruby/residual/independent validation credit. Five retained units complete at current base-text scope, C2/C4 bounded. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;16selectedpremises/43shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M13EX-LD05 | Kazuma/Aqua/Megumin/Darkness and separately unnamed merchant/familiar adventurer/untagged audience in new bonus; retained Wiz/Vanir/Duke/Zereschilt/Sylphina/Yunyun/Chomusuke/EmperorZel/new Anraku girl and unnamed succubus keep exact actor/access planes; Luna specifically excluded from disguised tavern art; creator/promotion separate; M13EX-V01-V43;Q21/Q24-Q27 | Forty-three exact short written witnesses35bonus/8creator track disclaimers, limiting assent, gift/loan negotiation, frank nonrepayment, defensive explanation, untagged uptake and creator apology/ellipsis. | Nested クズマ nameplay warrants one L3 witness without making the whole social failure Japanese-form dependent. No acoustic judgment, permanent boke role or invented speaker. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 14 excluded-component received observations — 2026-10-19T19:19:44.536714+00:00
+
+All18new textual resources129P and29unique native images actually received and uncoded-sealed. Eight accepted principal members2691P remain exact with zero new principal-pass credit. New57P electronic bonus『少女の苗は無邪気に嗤う』,22P creator afterword and50other wrapper/contents/heading/credit slots. Cover/profile/montage/banners/decorative vacation art, Nerimaki's imagined contributor comic and NEXT15 keep separate planes. All2691retained principal base-textP across8complete units were actually re-received for current image/identity/agency/chronology precision; no fresh retained ruby/residual, whole-EPUB or independent validation claim. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;17selectedpremises/41shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M14EX-LD06 | Kazuma/Aqua/Megumin/Darkness/Yunyun/Komekko and the named humanoid seedling in new bonus; retained Nerimaki/Aigis/Mitsurugi/Serena-Celesdina/Wiz/Vanir/Dust/Bukkorori/Soketto/Funifura/Dodonko/Yuiyui/unnamed current chief and guild staff retain separate access/agency; Luna not identified by unlabelled art; creator/promotion separate; M14EX-V01-V41 | Forty-one exact short written fragments31bonus/10afterword track distinct addressees and functions; P35/P39 remain untagged. | Katakana rudeness, questions, formal endings and shyness do not independently prove L3, pressure purpose or speaker identity; no acoustic/frequency claim. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 15 excluded-component received observations — 2026-10-19T20:16:57.387976+00:00
+
+All19new textual resources108P/ruby/residuals and27unique native images actually received and uncoded-sealed. Seven accepted principal members3013P remain exact with zero new principal-pass credit. New57P electronic bonus『貴族スタイル』,14P creator afterword and37other notice/contents/heading/colophon/use slots. Current retained native precision recheck1088unique BASE-TEXTP across6of7units, with onlyPr44/Ep65complete; no fresh retained ruby/residual/C3whole-unit/whole-EPUB/independent reading claim. Cover/montage/main illustrations, anniversary composition, editorial profile, illustrator's note-drafting vignette, jacket biographies and NEXT16 retain distinct planes. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;12selectedpremises/36shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M15EX-LD05 | Kazuma/Darkness and unnamed noblewoman in new bonus; Aqua/Megumin/Yunyun/Iris have no new bonus choices. Retained Eris/Wiz/Vanir/Serena/Zereschilt/Aloerina/Claire/Rain/Chomusuke retain separate source phases and information; unjoined nun art stays unnamed; creator/contributor/promotion separate; MAIN15V01-V36;Q11/Q39-Q40 | 36exact short written forms pair speaker/context/function: authoritative correction, sincere clarification, formal encounter repair, direct accusation, defensive gratitude and a future forgiveness appeal; creator framing/thanks are separately attributed. | Ordinary question/politeness cannot prove status pressure, consent or L3; no audio/frequency/independent-window claim. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 16 excluded-component received observations — 2026-10-19T21:08:48.472817+00:00
+
+All18new textual resources121P/ruby/residuals and28unique native images actually received and uncoded-sealed. Ten accepted principal members2844P retain exact authority and zero new principal-pass credit. New60P electronic bonus『アクセルの街の名物女神』,21Pcreator afterword and40other notice/contents/heading/colophon/use slots. Current retained precision1395unique BASE-TEXTP acrossall10units: fourinterludes179P/final515P/epilogue29Pcomplete at base-text scope, four main chapters bounded. No fresh retained ruby/residual, full2844P/wholeEPUB/newprincipalpass or independent-reading claim. Cover/crop, contents, two montages, banners/profile, dependent contributor closet art, jacket biographies and NEXT17 keep their own planes. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;12selectedpremises/36shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M16EX-LD05 | New bonus Kazuma/Pierre/unknownmother/unnamedhelper/children/adultaudience/police/untaggedhouseholdvoice; Aqua/Darkness/Megumin/Iris/Yunyun have no directly identified new bonus choices. Retained Aqua/Anna/Chomusuke/Zel/Cecily/Mitsurugi/unnamedcompanions/Wiz/Vanir/unnamedvampire/minions/Serena/Zesta/D/M/Irisletter retain actual distinct source phases, knowledge and agency; creator/promotion separate.; MAIN16V01-V36;Q12/Q20/Q45 | 36exact short written witnesses distinguish mother/K/performer/children/unattributed voices/police/creator: requests, confusion, boasting, stock-patter literalization, objections, corrective disclosure and limited knowledge. | Thirtybonus/sixcreator; exactcontext/speaker limits explicit, no audio/frequency/independent-window claim or forcedL3 from Japanese wording. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 17 excluded-component received observations — 2026-10-19T21:47:19.613697+00:00
+
+All15 new textual resources71P/ruby/residuals and25 unique native images actually received and uncoded-sealed. Five accepted principal members2,608P retain exact authority and zero new principal-pass credit. There is no separate prose bonus:37Pcreator afterword includes a modal parallel-campaign synopsis and future threads;34other notice/contents/colophon/use slots. Current retained precision1,517unique BASE-TEXTP acrossallfiveunits: completeC1=591P/Ep=93P;C2=342P/C3=141P/final=350Pbounded. No fresh retainedruby/residual/all2,608P/wholeEPUB/newprincipalpass/independent claim. Cover/crop, two color compositions, promotional role montage, profiles/banners, closing contributor dedication, jacket biographies/blurb and edition text keep distinct source planes. These counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;9selectedpremises/27shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M17EX-LD05 | Creator/illustrator/readers/contributors and attributed parallel Iris/Aigis/Crimson-Demon/Axis/Axel actors; known retained Kazuma/Aqua/Megumin/Darkness/Yunyun/Eris/Mitsurugi/two unnamed companions/Pain/Nos/Logia/Mammon/unnamedgatekeeper/DemonKing/daughter, and externally supplied Wiz/Vanir/Dust/Assassin/DarkStalker resources. No direct new excluded bonus choices for Iris or Yunyun.; U016P3–34;IMG003/004/008/024;M17EX-V01–V27 | Eighteen exact short creator fragments and nine raster fragments distinguish modal でしょう/かもしれません, reader/contributor gratitude, self-directed biography and named caption/blurb speakers. | Written source evidence only. Register/pragmatic function is not an acoustic voice, frequency census or proxy for consent; captionか correction is attributable. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## VN-C01 — performed superiority and different addressees
+Written我輩, elevated declaratives, counterpart classification, anticipated questions and selected laughter establish stance without fixed catchphrase frequency. MAIN07C5P234–236failedjoke→practicaladjustment andP313service-register formulation differ from I72–80ducal bow/貴公 toward Maxwell and I93–140contemptuous completion toward Alderp. Aqua rivalry can break composure. Englishhypotheticaloutputs test written function only, not Japanese wording or audio. Katakana/laughter are not themselves L3.
+
+
+## WZ-C01 — polite form can accuse or refuse
+MAIN04C5P425 recalls a binding moral condition in question form; P431 adds quiet sadness while actual force continues. This is not a request for Hans to grant permission. Excited recognition P244–257, technical limitation P522/P565, the shared-work refusal in MASK U011 and an insult-linked threat in U019 have different purposes. Preserve written register/pragmatic functions without a fixed stutter, apology count or audio claim.
+
+
+## CE-C01 — chosen register and an explicit no
+CONTEXP01 U026P7–8 and MAIN17 EpP21–23 distinguish familiar address from formal office speech. MAIN17 EpP59's repeated refusal retains force despite affection; C3P397–400 shifts into ordinary Chris-like voice without a newly shown physical transformation. MAIN12's professional face, curiosity and target-specific hostility have different pragmatic aims. Preserve written forms and purpose; no audio, fixed verbal tic or politeness-as-consent claim follows.
+
+
+## DUST-COHORT06-C01 — purpose-sensitive written voice and corrected attribution
+
+Dust's rough current voice can ask careful terms, help, refuse or repair face; polite language can flatter, corner, disguise or maintain a knight role. DUST05 U012P574–603, DUST06's registration/recipient repairs and DUST-CONT's king-directed repair keep independently established actor/role context. Neither a pronoun nor politeness certifies identity, care, truth or consent. Source-known invented exercise snippets cover selected rough-register jobs only; no audio, native-human adequacy, new main J01/J02 result or independent trial is claimed.
+
+CR-SECONDARY-MAIN15-PV29-001 is a separate current external factual qualification: Aqua accuses Kazuma of flirting at MAIN15 C4P349; Darkness denies at P350. P333/P343/P345/P348 establish Aqua's continuing address. The independent PV29 original incorrectly names Kazuma as accuser. Keep the original rationale/codes/fixed bounds/mapping/disagreement exact and use the [attributable overlay](../09%20Audits%20and%20Manifests/KONOSUBA_MAIN15_PV29_ACTOR_ATTRIBUTION_ERRATUM_01.json). No actual flirting, neutral prior baseline, universal privacy rule, full D02 eligibility or new score follows.
+
+
+## Komekko cohort07 source-informed consolidation — 2026-10-20T03:13:02.170207+00:00
+
+Source-known admitted EXP01/02 and MAIN05/11/14; eighteen actual image-prose pages and1,602bounded BASE member slots, not new whole-source/ruby/independent credit. The [Komekko index](../08%20Evidence%20and%20Indexes/KONOSUBA_KOMEKKO_EVIDENCE_INDEX.md) owns exact ranges/event joins; older entries remain historical at their original scopes.
+
+| Record | Acting subject and exact route | Current uptake | Limits |
+|---|---|---|---|
+| K07-JV01 | Komekko particular pragmatic acts; EXP01IMG026-031/043;EXP02U023P550-588;MAIN11C3P204-213/240-241;MAIN14C1P272-284 | Name correction, practical formal food request, brief thanks, copied grudging phrase, grand introduction, barbs and quiet return request differ by act/recipient. Hoost explicitly acknowledges one taught phrase; specific Bukkorori lessons are child reports, another attribution is Megumin guess. | Image first-person prose differs from actual memo writing and mother-read quotation. BLESSING reader-song and promotional script keep their own planes. No acoustic/native-human adequacy, universal dialect or new L3/score claim. |
+
+
+## Hoost cohort08 source-informed consolidation — 2026-10-20T04:07:47.235077+00:00
+
+Source-known admitted EXP01/03: prior eighteen actually read integral image-prose pages reused,1,172unique EXP03 BASE slots/five members newly received, thirteen selected ledger rows/seven files. No fresh EXP01 pixel pass, whole-source/ruby/image/independent credit. [Hoost index](../08%20Evidence%20and%20Indexes/KONOSUBA_HOOST_EVIDENCE_INDEX.md) owns event joins and exact return scopes; previous entries remain historical.
+
+| Record | Acting subject and exact route | Current uptake | Limits |
+|---|---|---|---|
+| H08-JV01 | Hoost particular speech acts; EXP01IMG027-031/036/043;EXP03U020P500-516/U034P364-493 | Rough rank self-presentation, Wolbach-sama, a reluctant polite child request, mutually relaxed address, borrowed grand introduction, wary taunt, impatient bargaining and remaining-life complaint differ by act/recipient. | No permanent Komekko-san after unspecified address stage, compulsory profanity/accent or acoustic/native-human adequacy. HHC01 wording remains underidentified without the arrangement; printed contrast is not a validated full voice. |
+
+
+## Cohort09 — Levi printed stance and uncertain generation — 2026-10-20T06:09:56.297297+00:00
+
+MAIN10C3P529–578/C4P251–281/C5P185–211/715–758 and DUST04U014P89–105/418–430 distinguish Levi's directives/challenges, explanations/apologies and personal pleading. Printed 俺, 貴様 and カズマ殿 are locally bound forms; respectful naming can carry grievance and an intrusive request. A bow is action, not proof every following clause is honorific grammar. Ordinary translated equivalents can preserve these pragmatic differences and the coin location distinction; Japanese pronouns or rank alone supply no L3 warrant. No acoustic/native-human adequacy or representative rate follows. Four same-author hypothetical English first bodies are conspicuously cautious/administrative and do not demonstrate Japanese voice, mistakes or comic timing; that limitation remains uncorrected in the preserved outputs.
+
+Known admitted-source retrospective consolidation; no new source admission, whole-source/ruby/image/independent-test credit. Exact earlier ledger bytes remain the prefix. Frozen forecasts, failures, scores and blank/null fields remain unchanged.
+
+
+## Cohort10 — whose voice is actually speaking — 2026-10-20T06:58:02.053067+00:00
+
+Actual Nos's imperious challenge, distress at the apparent comrade judgment and knightly self-instruction belong to MAIN17U011P465–473/528–549 andDUST07U013P207/233–245. MAIN17U012P119 is Kazuma in Nos's voice/armor; Mammon123 describes a prior style expectation to the impersonator. Vocal likeness, performed register and actor identity must stay separate. Source contains printed forms and functional shifts, not measured acoustics or demonstrated full Japanese generation.
+
+MAIN03 performer's apparent quotation is embedded in Aqua's report630; it is no new directly witnessed performer turn. Pierre's showman address, objections and attempted repair are his actual dialogue inMAIN16U023P14–49. The mother's request/benefit statementP2–10 are her own turns; the helper has no own speech here. Ordinary semantic/register contrasts supply no automaticL3 or new representative voice rate.
+
+Retrospective known-source consolidation; exact previous ledger bytes remain the prefix. No new whole-source/ruby/image/admission/independent-test credit or changed historical forecast, score or blank/null field.
+
+
+## Cohort11 — speaker, controller and practical stance — 2026-10-20T08:11:12.082088+00:00
+
+Claire's public enforcement, technical question, private alliance, gratitude, apology and fear differ in purpose despite recurrent titles. Rain's reduced-deference introduction, correction, protest, apology and warning differ from a single soothing tone. Printed 私/貴様/自分 and アイリス様/カズマ殿 supply local forms, not acoustic or native-human adequacy. MAIN06 C1P425–538/623–658/C2P23–35/261–327; MAIN10 C2P64–95; MAIN11 C1P495–603; MASK U015P244–247/443–449.
+
+DUST03 U013P793–807/868–869 explicitly monitors Dust's imitation of Rain. The performed clauses and intrusive aims stay with that controller. The café joint-role sentence U014P59–60 is retained at consultation scope, without forcing a uniquely tagged Rain turn. Ordinary register/function contrasts do not automatically supply L3. Seven English first bodies demonstrate no Japanese timing, representative voice rate or independent language validity.
+
+Known admitted-source consolidation; prior ledger bytes remain the exact prefix. No new whole-source/ruby/image/admission/independent trial or changed frozen forecast, score, first body or blank/null field.
+
+
+## Luna cohort12 — own work, relief, pressure and boundaries — 2026-10-20T08:58:31.797980+00:00
+
+Luna printed public voice combines polite acknowledgment, specific explanation and instruction (MASKU017P10-16/P93). MAIN11U014P438-444 announces a collective outcome then presses confirmation; polite syntax does not make adult assent freely supplied. U015P119-125 moves through conditional incentive, rumor inquiry and stopping departure while retaining Satou-san address.
+
+MASKU017P316-330 uses accumulated grievances/direct wants;P511-519 names a crossed line;P541 retracts an unwanted forecast request. YORI04U014P504/P507 repeats the youth reassurance as contextual pressure rather than certifying ages. Unquoted narrator-side turns and Assassin's mediated correction remain distinct from Luna quoted turns. BASE text supports printed pragmatics only: no new ruby, acoustic or native-human adequacy credit. Tidy English internal bodies underrepresent these ambiguities.
+
+
+## Cecily and Zesta cohort13 — scoped receiving; containing publication pending
+
+Cecily older-sister bids (お姉さん/セシリーお姉ちゃん), Aqua address and formal branch introduction at CONTEXP01U015392 have different recipient effects; invented kinship is rejected MAIN08U013146. Zesta courteous introduction DUST04U013266, deferral-as-assent306, casual どんまい150 and quiet Aqua-welfare question CONTEXP02U018423 require content and relation to establish pragmatic force. Polite morphology supplies no truth/consent guarantee. Current BASE excludes rt/rp; image prose is read at printed scope. No new full ruby, L3, acoustic, native-human or English-to-Japanese adequacy credit. First English bodies retain tidy rhetoric/metatext defects.
+
+
+## Cohort14 clergy and merchant bounded returns — 2026-10-20T11:12:02.861945+00:00
+
+Known BASE returns differentiate guide's courteous reception, joke/retraction, sect pseudo-apology, devotional excitement and transactional warmth; Axel priest's formal refusal, justification, embarrassment and conditional threat; Arcanretia priest's denial, invocation and subdued poverty account; chair's advisory honorifics, caution and convivial toast. Recipient and event determine pragmatic force. Zesta's romantic interpretation is his attributed frame against a direct denial. No full ruby, acoustic timing, Japanese generation certificate or new L3 outcome follows from these printed passages. See [event index](../08%20Evidence%20and%20Indexes/KONOSUBA_CLERGY_AND_MERCHANT_EVIDENCE_INDEX.md).
+
+
+## Cohort15 Leen, Keith and Taylor — 2026-10-20T13:11:28.160162+00:00
+
+Known BASE passages contrast Leen direct casual criticism, hesitation, private denial, softer encouragement and performed Rionor persona; Keith rough contractions, provocative questions, complaints and accurate task reports; Taylor measured organized plain speech, corrective questions and urgent instructions. Content, recipient and pragmatics matter as well as endings. Taylor can use俺 and measured duty vocabulary without every utterance being grammatical polite register. DUSTCONTU012P118/P170 and U014P304–317 support this bounded distinction; a role-based formal/plain binary is unwarranted. Vanir impersonation has a different speaker. Twelve English hypothetical bodies supply no Japanese-generation, ruby, acoustic or native-human adequacy finding.
+
+[Leen event index](../08%20Evidence%20and%20Indexes/KONOSUBA_LEEN_EVIDENCE_INDEX.md), [Keith event index](../08%20Evidence%20and%20Indexes/KONOSUBA_KEITH_EVIDENCE_INDEX.md), [Taylor event index](../08%20Evidence%20and%20Indexes/KONOSUBA_TAYLOR_EVIDENCE_INDEX.md). These are actor-specific retrievals of shared known episodes, not new independent observations or a completed global census.
+
+
+## Cohort16 Lolisa, Rionor and Feit — 2026-10-20T14:52:18.145824+00:00
+
+Known BASE dialogue distinguishes inventedロリーサ,currentリオノール and fullフェイトフォー/own phoneticふぇいとふぉー. Lolisa’s polite forms can carry refusal,criticism,professional explanation or deliberate false presentation;バニル様 alone does not prove obedience. Rionor’s bare-name invitation CONTU01531 changes local address permission,not physical consent or formal office. Feit’s concrete short requests and conditional yeses have particular antecedents; do not replace them with an adult theory or a caricatured English dialect. Four source-known English hypotheticals add no Japanese/native-human adequacy finding or new L3 classification.
+
+Individual retrieval: [Lolisa](../08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_EVIDENCE_INDEX.md),[Rionor](../08%20Evidence%20and%20Indexes/KONOSUBA_RIONOR_EVIDENCE_INDEX.md),[Feit](../08%20Evidence%20and%20Indexes/KONOSUBA_FEIT_EVIDENCE_INDEX.md). Shared [native provenance](../08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_ROYAL_DRAGON_NATIVE_PROVENANCE_01.json). Exact containing publication remains pending; full program continues.
+
+
+## Cohort17 Wolbach and Chomusuke — 2026-10-20T16:06:56.617701+00:00
+
+Wolbach’s 私/situationalお姉さん,warm questions and softened refusals coexist with direct military self-naming,embarrassment and angry status defense. Chomusuke’s vocalizations/movements are not a fluent adult private monologue. Kazuma’s qualified smile impression MAIN09F564-565 remains qualified; Megumin’s recognition inference is hers. Current text scope is known BASE; eight EXP03 prose images were separately inspected completely with visible ruby. Four same-author informed English hypothetical first bodies do not establish Japanese/native-human adequacy,new L3 classifications or voice reliability.
+
+Individual [Wolbach](../08%20Evidence%20and%20Indexes/KONOSUBA_WOLBACH_EVIDENCE_INDEX.md) and [Chomusuke](../08%20Evidence%20and%20Indexes/KONOSUBA_CHOMUSUKE_EVIDENCE_INDEX.md) indices; [shared provenance](../08%20Evidence%20and%20Indexes/KONOSUBA_WOLBACH_CHOMUSUKE_NATIVE_PROVENANCE_01.json). Exact containing publication pending; full program active.
+
+
+## Cohort18 Sena and Arnes — 2026-10-20T17:14:33.263380+00:00
+
+Sena’s 自分,accusatory貴様,politeサトウさん and formal貴殿 belong to different occasions; narrator inference of a natural polite voice is not inner fact. Arnes’s 貴方様/我が主/ウォルバク様 deference shifts toward rougherあたし/貴様 and imperatives after exposure/conflict. Name correction and local apology do not become universal catchphrases. Current native recheck is BASE excludingrt/rp; eight informed same-author English hypothetical first bodies establish no Japanese/native-human adequacy,newL3class or voice reliability.
+
+
+## Cohort19 Rex, Sophie and Terry — attributable update
+
+Rex’s 俺/お前さん/嬢ちゃん and colloquial challenges shift force across mockery,apology,warning,invitation and name correction (R01/R06/R16/R19/R21-R22). Sophie supplies correction/report-based caution/hint/finish appeal; Terry supplies hearsay uncertainty,defensive shout and reassurance. Anonymous recruitment lines are not mechanically assigned. BASE-only inspection supplies no fresh full ruby/audio/native-human adequacy or automatic L3; English first bodies are internal analogues.
+
+Known EXP03/CONTEXP02 BASE returns only:1,556 distinct context slots/six members/two native objects,including blanks,other actors,reports and hypotheses; no fresh whole-source,ruby/image,admission,independent decision,accuracy or confidence credit. Current claims route to `CR-SECONDARY-COHORT19-001` and the shared crew index/provenance; exact containing publication remains pending.
+
+
+## Cohort20 — individual village peers and attributed writer correction
+
+EXP01 U023 P62/67/70 tags Funifura's informal asymmetric friendship offer, direct name correction/imperative and flustered response. P122–123 tags Dodonko's self-correction from preferred type to the previous-life script. U037 P157–158 assigns her stammered but persistent illness defense. MAIN11 P153–156/169–170 separates Funifura's task exclusion from Dodonko's qualification claim and relationship-specific challenge. Untagged paired lines remain unassigned.
+
+MAIN14 C1 P358 moves Nerimaki from a heightened self-introduction into customer service/news barter; P370/P373/390/P403 perform social expectation, paraphrase, harassment naming and counterreport. Writer/professional-defense voice at C3 P166–192 belongs to Arue. BASE rechecks plus one actual image do not renew whole ruby/audio coverage or establish Japanese simulation adequacy. [village-peer index](../08%20Evidence%20and%20Indexes/KONOSUBA_VILLAGE_PEERS_EVIDENCE_INDEX.md)
+
+
+## Cohort21 — separate agency, conditional models and attributed revision
+
+Arue's conversational 私/なんだい/外の人 and elevated classroom/gift performance have different pragmatic functions. Soketto's one-time concession and changeable-future explanation differ from her explicit refusal of details; the man's blank-crystal statement is not her own line. Bukkorori uses 俺 in several EXP/MAIN05 contexts and 僕 in MAIN14, with ordinary questions, embarrassment, complaints and ceremonial self-presentation. One invariant catchphrase/register would conceal the variation. The [individual A/S/B/I index](../08%20Evidence%20and%20Indexes/KONOSUBA_ARUE_SOKETTO_BUKKORORI_EVIDENCE_INDEX.md) supplies direct source rows and contextual joins.
+
+The first diagnostic bodies are English, written by the same informed root with all inputs visible. Formatting compliance is no Japanese-adequacy result. Shared village style and generic modern adviser/volunteer language remain strong rivals; no new audio, native-human, whole-ruby or independent voice-validation claim.
+
+
+## Cohort22 — Mitsurugi and separately bounded companions
+
+Mitsurugi's full name 御剣響夜 already occurs at MAIN01C3P592, with a later repeat at MAIN17C2P336. ミツルギ・キョウヤ is the advanced-rulebook reference reading. 僕/ボク are frequent and listed reference forms, but DUST01C03P222 directly gives 私 in polite explanation. A generator must preserve contextual register rather than an exceptionless pronoun spelling. Aqua-sama marks reverence/attachment; Dust's Axis-member inference from it remains his own.
+
+The [index](../08%20Evidence%20and%20Indexes/KONOSUBA_MITSURUGI_COMPANIONS_EVIDENCE_INDEX.md) locates proper-name corrections, introductions, reassurance, mission declarations, fairness complaints and emotional protest. Reference sample 魔王を倒すのはこのボクだ is a sample, not completed victory. Katakana/ruby/honorifics alone do not establish L3. MAIN17 role-tagged companion commitments have informal personal address, but untagged earlier replies do not alternate into stable individual idiolects. フィオ/クレメア remain unassigned to spear/thief; Fio/Clemea are working renderings. Four English diagnostics establish no Japanese adequacy or language-dependence grade.
+
+
+## Cohort23: named voices and source-dependent pragmatics
+
+[cohort23 individual index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_PARENTS_TEACHER_EVIDENCE_INDEX.md) verifies native ゆいゆい, ひょいざぶろー and the teacher's self-introduced ぷっちん; Latin renderings remain working retrieval labels. Yuiyui's polite hospitality, local apologies, resource appeals and smiling reassurances can coexist with objection-overriding actions. Hyoizaburoo's shift from キミ to カズマさん after gifts, repeated relationship question, gratitude and Komekko boundary belong to him. Neither parent's words automatically voice the other.
+
+Pucchin's formal teacher role, points, dramatic titles/entrances, abrupt rebuke and mixed practical support/disparagement are indexed as written pragmatics. An interesting cat story being permitted does not establish literal belief; plated props and score utterances do not establish real giant strength or a universal numerical rubric. Editorial wording and actual novel speech retain their separate planes. Katakana, ruby, titles and honorifics alone do not entail L3; L0/L1/L2/L3 remain distinct local judgments. Twelve English hypothetical bodies test neither Japanese register nor acoustic performance and supply no language-dependence grade.
+
+
+## Cohort24 — Crimson village work and staff, source-known scope
+
+Chekera repeats the self-name/ArchWizard/leading-clothier introduction across EXP02P72 and MAIN05p-014P115, shifting into familiar task requests, alarmed rebuke, tentative reassessment and welcome. Shared Crimson ceremony and ordinary task urgency remain strong rivals to a unique idiolect. Cafe menu/order/local report and farm incantation/work-warning/praise shifts are bounded pragmatic evidence, with no new L3 outcome, acoustic/native-human claim or Japanese-generation test (CC01-CC07,CA01-CA02,FA01-FA02).
+
+Exact locators and access: [cohort24 index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_TRADES_STAFF_EVIDENCE_INDEX.md). The shared known-source union is 1,149 BASE slots/7 text members/4 text objects, including context, blanks, other actors and rejected joins; no fresh whole-source, ruby, residual, image-set, admission or independent validation credit. Earlier models, scores, firsts and prospective missingness remain unchanged. Canonical receiving is complete for this candidate only; exact containing publication/full program remain pending.
+
+
+## Cohort25 — chief, Sylvia, trial machine and castle courier
+
+Sylvia's アタシ,わ/わね and ボウヤ can accompany warmth,teasing or coercion; register does not identify consent or primary motive. The rough hostile turn at MAIN05p-018P668 is situational,not evidence that embodiment causes cruelty. Moguninnin's printed speech uses mixed-kana classification/project language. Kazuma's先生方 for village experts does not identify all as schoolteachers. Code-entry humor depends on recognized script/remembered command; katakana,ruby or a magic name alone does not earn a culture-dependent classification.
+
+Exact locators and access: [cohort25 index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_CHIEF_SYLVIA_MOGUNINNIN_EVIDENCE_INDEX.md). This source-known scope adds no new whole-source,ruby,residual,image-set,admission or independent validation credit. Earlier models,first bodies,scores and prospective missingness remain unchanged. Canonical receiving/publication is pending for this candidate; the full KonoSuba program continues.
+
+
+## Cohort26 — Aigis, the contest announcer and flower-giving sisters
+
+The printed armor voice uses inflated introductions, appraisal, complaints, abrupt deference, counterpart-dependent address and 俺/あたい variation. These are pragmatic forms in print, not an acoustic performance or human gender diagnosis. A slang form, katakana item, pronoun shift or magic name does not alone earn L3. The announcer supplies an occupational contrast between fluent spectacle and hesitant honorific interviewing. The sisters supply bounded questions and thanks without an invented whole-person voice generator (AG26-03,06,09,14–16,20,25,28,30,33).
+
+Locators and source planes: [Aigis cohort26 index](../08%20Evidence%20and%20Indexes/KONOSUBA_AIGIS_EVIDENCE_INDEX.md). The source-known scope adds no blind-source accuracy, independent confidence gain or evaluator grade. Exact containing publication is pending at authorship.
+
+
+## Cohort 27 — generals, police officers and a distinct commander
+
+Beldia’s knightly challenge, technical questions and dependent politeness are situational rather than a moral certificate. Hans’s administrative denial gives way to familiar-name exposure, appeals and threats. Serena’s public modesty, private roughness, alias admission, puppet explanation and later forced junior deference change with information and power. The two officers have separate names/offices; Lolierina’s apologies and corrections differ from Aloerina’s personal disclosure and patronage response. The commander drops honorific distance while imagining Beldia’s rank. Print supplies pragmatic evidence, not audio; ordinary register, katakana or names are not automatic L3. Eighteen English diagnostics have recurrent audit-language leakage and weakly identified distinctive voice, retained without repairs (BE27; HA27; SE27; AO27; LO27; DU27).
+
+Locators and source planes: [cohort 27 evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_BELDIA_HANS_SERENA_COHORT27_EVIDENCE_INDEX.md). All sources are known; no blind accuracy, independent grade or confidence gain. Exact containing publication is pending at authorship.
+
+
+## Cohort 28 source-bound receiving — 2026-10-24T02:34:13.712112+00:00
+
+Alderp's printed private focalization includes both ワシ and 私; normalize neither into a universal pronoun rule. Maxwell's 僕, repeated vocatives and ヒュー forms are print, not audio, diagnosis or biological-sex proof. Balter's 僕, courteous reluctance and urgent cessation differ from Alderp. The unnamed guard's 自分 and firm literal boundary coexist with shy admonition. Ragcraft's institutional explanation and rushed defense, and Ignis's affection/assignment/threat require counterpart-sensitive register. The 24 English exercise bodies test no Japanese/audio/L3 accuracy; their analytic guardposts weaken natural performance.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ALDERP_MAXWELL_RAGCRAFT_COHORT28_EVIDENCE_INDEX.md). Exact containing publication is pending; full program remains open.
+
+
+## Cohort 29 bounded receiving — 2026-10-24T04:01:04.559905+00:00
+
+Barton uses professor correction, familiar 君, intimate バーベラちゃん and shifts between exposition, ignorance and appeal. Zereschilt's courtesy, 少年, superior-directed honorifics, recognition-dependent names and pleas differ by counterpart. 残虐公/残虐候/着ぐるみ侯爵 and count address remain attested textual functions, not a normalized rank. Sylphina's formal introduction, role-play and private ママ permission differ from adult speech. Sixteen English firsts establish no Japanese/audio/L3 performance.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_BARTON_BARBERA_ZERESCHILT_COHORT29_EVIDENCE_INDEX.md). Exact containing publication is pending; full program remains active.
+
+
+## Cohort 30 bounded receiving — 2026-10-24T05:35:03.079134+00:00
+
+Lia's 私, familiar partner names, きみ, blunt antagonist refusal and brief アクア様 shift with relationship and information. Cielo's ボク, カズマさん, リアちゃん/エーリカちゃん include gentle explanation, refusal, urgency and label protest; ボク is not male-identity proof. Erika's アタシ, 可愛い frame, sharper アンタ and parent-directed パパとママ have different pragmatic jobs. Charlie's シエロちゃん and ダニエル様 differ from Daniel's formal 私/あなた and coercive claims. The 24 English methodological firsts provide no Japanese, audio, native-human or new L3 performance result.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_FANTASTIC_DAYS_COHORT30_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 31 bounded receiving — 2026-10-24T07:16:33.598838+00:00
+
+Native スズキ・チホ/チホ governs both books; older Chio is derivative error, not rename. クラリオン・ヒート・ギルバート,御手洗音姫/みたらいおとひめ,てみれん and 21番 have separate player identities.21 この身 can mix with casual reply/refusal; manufacturing number and一頭身 are not life/head counts. Religious boasting, health judgment, requests, refusals, professional pride and practical explanation have different addressees/functions.26 English methodological firsts and marked self-reference do not validate Japanese voice, audio or L3 performance.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_TRPG_REPLAY_COHORT31_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 32 individual receiving — 2026-10-24T09:20:49.568045+00:00
+
+ブラッド and ロザリー govern project retrieval names; P47/P49 identify occupations, not levels. Brad rough correction, Rosary prayer/protest and each worker deferential requests have different purposes. Compelled speech through Rosary is Vanir speech, while host resistance and no-looking request are hers. The leader つまらない物 repair depends on gift pragmatics. Small-worker customer address, fan pressure and whispered plea differ; later untagged pair lines remain joint. Six English methodological firsts do not validate Japanese voice, audio or human recognition.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MASK_CLIENTS_COHORT32_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 33 individual receiving — 2026-10-24T10:43:54.974512+00:00
+
+Karen's カレンと申します at U021P28, 従業員に代わり at P54 and お金を生み出す at P476 have distinct self-presentation, representative-apology and commercial-redefinition functions. Beat's self-name and level-four reassurance differ from Clarice's level-two/equipment/name compliment, explicitly attached at CONTEXP02U020P104. P112–113 exclamations stay unassigned. The payment sentence attributed to クレイン is a note read by Cecily, not a heard personal voice. アーシェア is the complete native name; アーシェ was a prefix lead. Six polished English probes do not validate Japanese or audio.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_CONTEXP_CAST_COHORT33_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 34 individual receiving — 2026-10-24T12:23:53.695527+00:00
+
+Lucy names Regina and states a retaliation doctrine at MAIN11C3P525/533; the interested debt account at542, thanks at553 and angry departure at567–579 have different functions. The Princess’s accepted human label 安楽王女 and later selective accusations are written witnesses, not an audio persona. ビフランツ伯 remains the native count name, with English retrieval spelling qualified. The EXP01 coda’s 先日、逃げたそうですよ？ is explicitly hearsay under the existing Arue attribution. Ten English exercises do not certify Japanese or acoustic voice.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN11_CAST_COHORT34_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 35 bounded reported-cast receiving — 2026-10-24T13:11:58.197962+00:00
+
+マリス and セリス remain distinct written names; Maris and Selis/Celis are retrieval spellings. セリス is not mechanically collapsed with セシリー. The P895 first-person distinction identifies a correction act but does not itself fix personal gender,class or ownership of neighboring turns. No new Japanese or acoustic voice reconstruction is certified.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN07_REPORTED_CAST_COHORT35_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 36 animal agency and reported sale — 2026-10-24T14:05:41.973035+00:00
+
+キングスフォード・ゼルトマン and ゼル帝 give the native full-name/nickname bridge; Zel/Emperor Zel are retrieval spellings. Ordinary chirps,crows and human interpretations do not certify semantic animal speech or acoustic voice. MAIN07U018 is Ep1 / start under the preserved header-only correction; MAIN09U018 is verified Ep2 / start.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ZEL_COHORT36_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort37 Main13 cast and qualified neighboring agents — 2026-10-24T15:26:24.755654+00:00
+
+Duke grand self-naming/contempt,quiet clarification,Vanir honorific/request and survival plea vary with recipient and state. Garden coarse reply and tongue click differ from adult descriptions;Shiro/biology turns stay untagged. Seller polite caveats/surprise and anonymous audience remain distinct. Four English original diagnostics do not certify Japanese/acoustic voice.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN13_CAST_COHORT37_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort38 Perie and selected Dust06 roles — 2026-10-24T17:10:38.125614+00:00
+
+Perie self-nameペリエ and roughあたい are anchored in current Japanese prose. Attention demands,affiliation withholding,live-capture report and later killing proposal belong to different knowledge and affect states. Early fashion comments and guild crowd turns remain untagged. Waitress recommendation/cost wording and guard refusal/nonreporting offer remain separate speakers;head-butler/maid speech is not borrowed into a composite guard. Textual voice is not acoustic performance certification.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_PERIE_COHORT38_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort39 Rouzeri,store owner and helmeted noble — 2026-10-24T19:06:19.622893+00:00
+
+Rouzeri self-nameルーゼリ,courteous introduction,resentment,compact argument and age protest vary by addressee. Owner rough rebuttal,polite sales address,child apology and siege account differ. Noble own僕viewpoint,courteous eagerness,practical questions and no-cleaning request are situated;breath marks are not compulsory. Inline ruby is preserved in actual receiving;English firsts certify no Japanese or acoustic voice.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ROUZERI_STORE_NOBLE_COHORT39_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort40 Doreck, Gaibil, Bridol king and head butler — 2026-10-24T21:08:27.831290+00:00
+
+Doreck private admissions and proposal differ from Gaibil performed groom register and rough own voice. King私/俺shift and butler formal address/rank wordplay are situated. Twelve original Japanese-plus-English responses remain exact;written十分inGAI-A1has a qualified reading ambiguity,not a proved wrong duration or acoustic result. No native-human or pronunciation certification is claimed.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CONT_CAST_COHORT40_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort41 — documentary makers, plants and encounter partners — 2026-10-24T22:38:34.409784+00:00
+
+Scientist quoted private writing uses colloquial complaint,self-questioning and abrupt appraisal reversals;public register remains weakly observed. MAIN05plant halting katakana switches to fluent private speech and back at exposure. Dust03plant changes sibling appeal to deferential bargaining and insults. MAIN15guest surprise belongs to her byP38and differs from Darkness laughter. Four exact Japanese hypothetical originals remain informed written work,not acoustic or native-speaker certification.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_LAKE_DIARY_DINNER_COHORT41_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort42 — criminal trio and supporting roles — 2026-10-25T00:36:03.269045+00:00
+
+Chief directives, argument, protest and refusal vary with leverage. Adjacentっす/オイラturns help local mapping but are not permanent voice IDs. Small worker polite corrections, flat refusal and stated danger exit differ from an always-timid or always-praise-responsive type. Girl repeatsおじちゃん/correctsガキtoお嬢ちゃんthenchanges address after gift. Native ruby received in exact3461Pscope; no acoustic/native-human adequacy finding.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CRIMINAL_TRIO_COHORT42_EVIDENCE_INDEX.md). Exact containing publication remains pending;the full program continues.
+
+
+## Cohort43 — Yorimichi 1 visitors and supporting cast — 2026-10-25T02:36:22.720524+00:00
+
+Ozuma’s plain self-introduction, explanatory exchange correction, contracted threats and rough phrasing with カズマさん vary by state. Rakuresu’s タナカ殿, table strike and protective explanation coexist; Megumi’s personal disclosure, quoted accusation, stammer and rule objection are distinct functions. Crow’s pedigree claims differ from pleading; Pickles’s voice is Aqua-mediated. Four new English hypothetical firsts retain functional limits and do not certify Japanese particles, native performance or acoustics.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI01_VISITORS_COHORT43_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort44 — Yorimichi 2 cast and supporting roles — 2026-10-25T04:08:32.596571+00:00
+
+Dryad and storm-spirit meanings are mediated; raw glyphs and translated propositions have different warrants. The dryad’s resource requests, contempt and indignation do not give every translator line direct Japanese authority. The follower’s reverence and coercive demands remain his local voice, without borrowing Hoost or Arnes. Siegwald and mother have nonverbal acts rather than invented human monologues. Two retained English dryad originals are functional hypothetical renderings through an explicitly supplied interpreter, without Japanese or acoustic certification.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI02_CAST_COHORT44_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort45 — Yorimichi 3 individuals and supporting roles — 2026-10-25T07:34:24.234913+00:00
+
+Shumel's formal contempt and later imperatives/status addressU014358–391 are written pragmatic shifts, not an acoustic certificate. Crank's respectful opening282 and stronger entitlement/protest300–303 preserve local pressure. Vice's declarations and compressed apologyU01839–86 contrast with the largely unvoiced later bargain. Tia's side's court account and narrated forgiveness cannot be borrowed as her extended idiolect. Liliantine teacher-address/questions and the veteran polite refusal/broken gratitude retain small attributed native samples. All six C45 hypothetical originals are invented English; no new Japanese/acoustic adequacy or repair of prior language failures follows.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI03_CAST_COHORT45_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort46 — Yorimichi 4 individuals and source roles — 2026-10-25T10:26:04.006105+00:00
+
+The female class-named professionals have separate attributed turns; Assassin practical refusals/corrections cannot be replaced with Dark Stalker first-person narration. Angie senior address, class language, protests and later knowledge update are source-bound pragmatic evidence, not one invariant catchphrase. Printed Anna author attribution is not a recorded child writing/speaking performance, and Kazuma often receives her through Aqua. 両手斧 is two-handed axe; お天気占い師 is weather diviner and 軍隊イナゴ is the swarm term, not a military institution. All eight new first responses are invented English; no acoustic/native-human or Japanese-performance adequacy is certified.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI04_CAST_COHORT46_EVIDENCE_INDEX.md); [current post-freeze qualifications](../09%20Audits%20and%20Manifests/KONOSUBA_COHORT46_POST_FREEZE_SOURCE_QUALIFICATIONS_01.json). Exact containing publication is pending; the full program continues.
+
+
+## Cohort47 — Keele, early royal roles and supporting encounters — 2026-10-25T12:57:39.814894+00:00
+
+Keele's formal self-presentation, time correction, proud history, uncertainty and direct request supply a more varied voice than a generic doomed romantic MAIN02U015. The transfer angel's polite office speech and Eris's later account remain different speakers. No Jatice performed line is manufactured from Luna's fantasy, Claire's wishes or a Kazuma mistaken-identity exchange. Winter and the two creature encounters have no articulate own dialogue here. Heidel's four English originals retain polished aphorism, unnecessary caution and excess explicitness relative to source assent; they do not certify Japanese pragmatic or acoustic adequacy.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT47_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort48 — MAIN16 dungeon cast and source-qualified supporting encounters — 2026-10-25T15:05:58.178067+00:00
+
+Stella has her own first-person appraisal,urgent reply,apology and devotional thanks. Gil own requests/instruction/thanks are tagged; later shopping turns are not. Amaryllis plain私/sibling address/repeated promise pressure309 shifts to respectful address321 andわたくし325. The vampire moves from a ceremonial introduction477 to hesitant courtesy486 and modest attachment540. Three worker complaints456-458 remain untagged,not three named idiolects. Four English firsts retain coy under-amplification,polished transfer phrasing and unsupplied prior vocal states; they certify neither Japanese pragmatics nor acoustics.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT48_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort49 — final castle defenders and source-qualified command — 2026-10-25T16:49:44.123736+00:00
+
+Pain’s genuine thought brackets differ from Kazuma’s imitations;colloquial challenge,urgent explanation467 and qualified affinity493 have distinct functions. Logia’s own assignment order403 is not every trio line. Mammon’s question list175,apology205,hesitation306,stop334 and repeated self-naming350 vary within rough speech. Gatekeeper ceremony96/108 becomes fragmented134 and practical142 through Kazuma-mediated lip reading. The king’s 我/貴様 stance,managerial lists,私 full-name turn367 and changed negotiation remain contextual. No daughter utterance is supplied. No full grammar,acoustic measurement or Japanese adequacy grade follows.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT49_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort50 — incidental roles and supporting castle actors — 2026-10-25T18:26:58.080611+00:00
+
+Butcher confrontation shifts to hesitant retraction; campaigner polite solicitation contrasts farmer plain responses; the child maintains a resource objection under pressure. The pub manager repeats クビ around a brief hearing. Mary formal summons is actual, while Heidel proposals are not her performed choices. The server's ちゃんと/違います protests differ from commands; one interceptor's katakana voice is locally recognizable, but Kazuma404is imitation. Library colloquial denial contradicts Megumin staged accusation. Pair letters, reports and unassigned group speech do not create full individual grammar or acoustic proof.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT50_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## C51/C52 — attributed written stance and source-sensitive terminology
+
+**Source class/phase:** retrospective uptake of admitted artbook/fanbook fiction and Core/Advanced guide, optional samples and supplied scenarios. [C51](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT51_ART_REFERENCE_EVIDENCE_INDEX.md) and [C52](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT52_TRPG_REFERENCE_GUIDE_SCENARIO_EVIDENCE_INDEX.md) provide the speaker/source routes and current precision qualifications. All observations concern print; no acoustic performance or tested Japanese imitation is supplied.
+
+The Medusa owner's バニル様 and 先生 mark different relations to Vanir and Kazuma. Suspicious dismissal, questions, note-taking, selective objection and urgent pleading vary with the interaction. The forms support locally changing reliance, not a complete stable idiolect or a measured affection scale. Kazuma asks the toilet question. The final plea belongs to the owner; Kazuma's hope for her return remains narration rather than her known outcome. (FAN-MEM S097–099.)
+
+Greed's title is 子爵 and his name form is グリード. The correction of the old derivative title preserves the original annotation instead of inventing another noble. Water-god naming in the reprint is contextual nickname use, with the supplier's act, the woman's request/report/thanks and Aqua's donation/curse demands kept under their actual speakers. The masked Vanir inset is distinguishable from Wiz's smile; the unballooned observing line retains its qualified attribution. Reader-facing drawing-song address supplies neither a heard song nor a completed hug. (ART-BLESSING S142–148; FAN-MEM S110–111; C51 image/comic routes.)
+
+キミ is the Core guide narrator's address to its fictional newcomer, not the newcomer's name or usual self-reference. Narrated inner appraisals and the newcomer's courteous final partnership acceptance have different evidentiary forms. The unfamiliar girl's equipment suggests a priest role without revealing an actual class field or church. Okina's supplied apology, practical instructions and ワシ/わし self-reference belong to the client/instructor context. They do not establish every elderly man's voice or an exact age. (CORE S252–262/S303–305/S312.)
+
+Boren's 私, self-announced titles, labor account and abrupt appeal at the device have different functions within his scripted speech. The Wizard's quotation remains nested report. The four captive women retain separate class-labelled turns rather than becoming one generic female voice. Metal Mōrā's attack, escape and lifeform announcements support functional communication, with no supplied ordinary conversational grammar. Player, PC, GM, reference narrator and editorial principal balloons are not merged. (ADV S298–311.)
+
+The native thief title is 探求の盗賊; preserved 探索 in the first annotation is derivative error. 胸を高鳴らせる allows heightened feeling, with excitement and tension kept as contextual rivals. The Assassin sample's polite ending and colloquial ちょー do not determine gender, age or identity with the Yorimichi woman. 牢屋 means jail, and ロマン in its reference context need not mean romantic attachment. These qualifications do not recode older L/H selections. L3 still requires central dependence on Japanese form, not merely an English gloss that was too literal. No new voice frequency, native-human adequacy result or confidence gain follows.

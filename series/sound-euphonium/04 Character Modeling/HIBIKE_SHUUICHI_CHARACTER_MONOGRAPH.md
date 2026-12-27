@@ -7,7 +7,7 @@ scope: V01-V14_POSTGRAD
 media: Japanese prose
 generation: V2
 version: '0.2'
-status: historical_legacy
+status: active_provisional
 tier: A
 simulation_readiness: audited_provisional_pass
 validation_status: independent_audit_pass_minor_revisions_r01_r02_patch_verified_pending_japanese_realization_formal_reciprocal_and_later_counterpart_audits
@@ -17,7 +17,7 @@ audit_result: pass_with_minor_revisions_patch_verified
 source_boundary: Initial locked Japanese EPUB core HIBIKE-V01 through HIBIKE-V14, canonical V2 sequential readings, deterministic locator indexes, movement checkpoints, cumulative ledgers, and audited-provisional Kumiko/Reina models used only for reciprocal context
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 canonical_home: 04 Character Modeling/HIBIKE_SHUUICHI_CHARACTER_MONOGRAPH.md
 created: '2026-08-22'
 updated: '2026-08-23'

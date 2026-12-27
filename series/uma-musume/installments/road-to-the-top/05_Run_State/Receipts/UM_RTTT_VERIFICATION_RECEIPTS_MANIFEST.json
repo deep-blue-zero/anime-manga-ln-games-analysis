@@ -1,0 +1,151 @@
+{
+  "manifest_id": "UM_RTTT_VERIFICATION_RECEIPTS_MANIFEST",
+  "series": "uma-musume",
+  "installment": "road-to-the-top",
+  "source_unit": "RTTT_FILM_BD",
+  "source_id": "UM-RTTT-2024-FILM-BD-W01",
+  "source_sha256": "6c4a9bae6c515790f3ce00b95b982d82700a7749d5f31c289825a0fcccf0bd5f",
+  "synthetic_probe": {
+    "basename": "reconcil_av_probe.mp4",
+    "sha256": "2446908f2b4e17b688f2597bae2529d4e59070f5681a398c6c63714e73086a2f",
+    "storage_status": "local_media_excluded_from_git_per_repository_media_policy",
+    "reproducibility": "Synthetic 6.0 s 1.0 fps timestamped frame counter + 440/660/880 Hz stepped stereo tone probe used solely to empirically calibrate CONTINUOUS_AV perception; zero copyrighted media."
+  },
+  "authority_note": "Supporting Phase I, Phase II, and Phase VII verification receipts published in Git for independent auditability. Do not treat individual working reports as superseding canonical ledgers or syntheses under 02_Episodes/, 03_Ledgers/, 04_Research/, and 06_Synthesis/.",
+  "created": "2026-12-04",
+  "receipt_count": 11,
+  "receipts": [
+    {
+      "receipt_id": "RTTT-RECON-D1",
+      "repo_path": "series/uma-musume/installments/road-to-the-top/05_Run_State/Receipts/01_lang_char_reconciliation.md",
+      "original_basename": "01_lang_char_reconciliation.md",
+      "producer_role": "Domain Reconciler 1 — Language, Psychology & Relationships",
+      "exposure_boundary": "Post-freeze read-only comparison of both 07_Pre_Reconciliation packages (no Git mutation)",
+      "original_freeze_bytes": 155326,
+      "original_freeze_sha256": "aa11e59711f396c18d76690f3f7fce08069bc638119361526f2b5fc1342d79a1",
+      "published_bytes": 155547,
+      "published_sha256": "9b52edef8d48b606a07c0c2d1b73b3a30b8976df7731785db462a9dd6cb528e9",
+      "publication_transformation": "noncurrent_receipt_frontmatter_and_lf_normalization"
+    },
+    {
+      "receipt_id": "RTTT-RECON-D2",
+      "repo_path": "series/uma-musume/installments/road-to-the-top/05_Run_State/Receipts/02_visual_form_reconciliation.md",
+      "original_basename": "02_visual_form_reconciliation.md",
+      "producer_role": "Domain Reconciler 2 — Visual Direction, Animation & Form",
+      "exposure_boundary": "Post-freeze read-only comparison of both 07_Pre_Reconciliation packages (no Git mutation)",
+      "original_freeze_bytes": 109234,
+      "original_freeze_sha256": "fc286f84957720aabf96882bb24d7069043baffed4db9088f440e9214af9455a",
+      "published_bytes": 109455,
+      "published_sha256": "487c62e52f96908f79c1eb7a4ee8ddb35a7258481621ee52fd6a620d9fafc91f",
+      "publication_transformation": "noncurrent_receipt_frontmatter_and_lf_normalization"
+    },
+    {
+      "receipt_id": "RTTT-RECON-D3",
+      "repo_path": "series/uma-musume/installments/road-to-the-top/05_Run_State/Receipts/03_music_sound_reconciliation.md",
+      "original_basename": "03_music_sound_reconciliation.md",
+      "producer_role": "Domain Reconciler 3 — Music, Voice & Sound Dramaturgy",
+      "exposure_boundary": "Post-freeze read-only comparison of both 07_Pre_Reconciliation packages (no Git mutation)",
+      "original_freeze_bytes": 102712,
+      "original_freeze_sha256": "859b22162610a9085570c55bf6050a1cb6aaebcfeb8ab71886e2686d59b576fb",
+      "published_bytes": 102933,
+      "published_sha256": "5b9dafcbf9e3077adc1f4c2159cc068b44e4b306980189a6538dc28b0186cab7",
+      "publication_transformation": "noncurrent_receipt_frontmatter_and_lf_normalization"
+    },
+    {
+      "receipt_id": "RTTT-RECON-D4",
+      "repo_path": "series/uma-musume/installments/road-to-the-top/05_Run_State/Receipts/04_racing_claims_reconciliation.md",
+      "original_basename": "04_racing_claims_reconciliation.md",
+      "producer_role": "Domain Reconciler 4 — Racing, Claims & Research",
+      "exposure_boundary": "Post-freeze read-only comparison of both 07_Pre_Reconciliation packages (no Git mutation)",
+      "original_freeze_bytes": 93055,
+      "original_freeze_sha256": "8e1933ad83ac31e17c4f29d047c6f5151c768a621f64617a187f40ecb938ae8c",
+      "published_bytes": 93275,
+      "published_sha256": "0f7a37f25cdb040f12c78a4f1a6e58d24abba84d35b2416faa1c484cad6abcf3",
+      "publication_transformation": "noncurrent_receipt_frontmatter_and_lf_normalization"
+    },
+    {
+      "receipt_id": "RTTT-RECON-BF-ACT1",
+      "repo_path": "series/uma-musume/installments/road-to-the-top/05_Run_State/Receipts/blind_freeze_act1.md",
+      "original_basename": "blind_freeze_act1.md",
+      "producer_role": "Blind Source-First AV Verifier — Act I (packets B01-B09, [0, 2954000) ms)",
+      "exposure_boundary": "STRICTLY BLIND: zero exposure to 07_Pre_Reconciliation/, prior claims, or team names before freeze",
+      "original_freeze_bytes": 74974,
+      "original_freeze_sha256": "09aaead9f805dea367385c25252e7a5eceaedfc335a4471193430c9742d3675a",
+      "published_bytes": 75559,
+      "published_sha256": "5514622b2a8c30fc3df2582fc5d552bbad9e5da568eb6dfb119d3e17a2de73bc",
+      "publication_transformation": "private_path_sanitization+noncurrent_receipt_frontmatter_and_lf_normalization"
+    },
+    {
+      "receipt_id": "RTTT-RECON-BF-ACT2",
+      "repo_path": "series/uma-musume/installments/road-to-the-top/05_Run_State/Receipts/blind_freeze_act2.md",
+      "original_basename": "blind_freeze_act2.md",
+      "producer_role": "Blind Source-First AV Verifier — Act II (packets B10-B16, [3053000, 4736000) ms)",
+      "exposure_boundary": "STRICTLY BLIND: zero exposure to 07_Pre_Reconciliation/, prior claims, or team names before freeze",
+      "original_freeze_bytes": 60485,
+      "original_freeze_sha256": "a50e61929ff4a628a878a34af32a3a64526562a28676a5b9ee3590c827b5ac69",
+      "published_bytes": 60883,
+      "published_sha256": "2d6fbb0dec1391f16995dca10c34ad30e21a7eabaad1f6c8d3b7376d26dee313",
+      "publication_transformation": "private_path_sanitization+noncurrent_receipt_frontmatter_and_lf_normalization"
+    },
+    {
+      "receipt_id": "RTTT-RECON-BF-ACT3",
+      "repo_path": "series/uma-musume/installments/road-to-the-top/05_Run_State/Receipts/blind_freeze_act3.md",
+      "original_basename": "blind_freeze_act3.md",
+      "producer_role": "Blind Source-First AV Verifier — Act III (packets B17-B23, [4733500, 5948485) ms)",
+      "exposure_boundary": "STRICTLY BLIND: zero exposure to 07_Pre_Reconciliation/, prior claims, or team names before freeze",
+      "original_freeze_bytes": 70563,
+      "original_freeze_sha256": "2d37ebfefe538f920f572313a1e5702a263be7893ae36dd2875907dc12e522dc",
+      "published_bytes": 70962,
+      "published_sha256": "808e49dcad6fdea3b5ced2fe31599eb0e118132c0e4b66d43f784b1e7ed5d789",
+      "publication_transformation": "private_path_sanitization+noncurrent_receipt_frontmatter_and_lf_normalization"
+    },
+    {
+      "receipt_id": "RTTT-RECON-DET-V2-AUDIO",
+      "repo_path": "series/uma-musume/installments/road-to-the-top/05_Run_State/Receipts/deterministic_audio_tail_audit_v2.json",
+      "original_basename": "deterministic_audio_tail_audit_v2.json",
+      "producer_role": "Deterministic Signal Audit (full-film 24-bit FLAC scan, 3-Classic pre-start & Okita roar)",
+      "exposure_boundary": "Deterministic objective DSP measurement against primary witness UM-RTTT-2024-FILM-BD-W01",
+      "original_freeze_bytes": 83532,
+      "original_freeze_sha256": "f5843ca2dc73de2514a0b711deebc251f25ce2165b18fbc7cbc010ad8e28903b",
+      "published_bytes": 80263,
+      "published_sha256": "0fb7e2be01d7f37ea005d3be38d1e1d10025fd863414593e4158a11d3ec3ad78",
+      "publication_transformation": "lf_normalization_only"
+    },
+    {
+      "receipt_id": "RTTT-RECON-DET-V2-TAIL-COLOR",
+      "repo_path": "series/uma-musume/installments/road-to-the-top/05_Run_State/Receipts/deterministic_tail_and_color_verified.json",
+      "original_basename": "deterministic_tail_and_color_verified.json",
+      "producer_role": "Deterministic Tail & 10-bit BT.709->16-bit sRGB Colorimetry Audit (DET-04 + C01-C05)",
+      "exposure_boundary": "Deterministic objective frame-luma and colorimetry measurement against primary witness UM-RTTT-2024-FILM-BD-W01",
+      "original_freeze_bytes": 3518,
+      "original_freeze_sha256": "5d020b562f40246a06a96acf3bd19292f23c100f8576f6bfe8801a98e0a1e0e1",
+      "published_bytes": 3051,
+      "published_sha256": "f0cfc918d6db236b61ace6d204b05c806f330d43a84b95eb7b2fd7834df940bf",
+      "publication_transformation": "private_path_sanitization_and_lf_normalization"
+    },
+    {
+      "receipt_id": "RTTT-RECON-P7-SELF",
+      "repo_path": "series/uma-musume/installments/road-to-the-top/05_Run_State/Receipts/phase7_monograph_self_containment.md",
+      "original_basename": "phase7_monograph_self_containment.md",
+      "producer_role": "Phase VII Strictly Isolated Document-Only Monograph Self-Containment Auditor",
+      "exposure_boundary": "STRICTLY ISOLATED: read only the 4 character monographs under 06_Synthesis/Characters/ (zero ledgers, deep reading, syntheses, or pre-reconciliation files)",
+      "original_freeze_bytes": 80352,
+      "original_freeze_sha256": "30364df0e1c5305c67bffb1d5215c696dd5b691f9b5e3a70e08becd9db84752a",
+      "published_bytes": 80397,
+      "published_sha256": "0d48d4b2fe968d24fa6c65ae0719c04579526c0cfc0fda8724aed4572e5054e6",
+      "publication_transformation": "private_path_sanitization+noncurrent_receipt_frontmatter_and_lf_normalization"
+    },
+    {
+      "receipt_id": "RTTT-RECON-P7-ADV",
+      "repo_path": "series/uma-musume/installments/road-to-the-top/05_Run_State/Receipts/phase7_adversarial_fidelity_audit.md",
+      "original_basename": "phase7_adversarial_fidelity_audit.md",
+      "producer_role": "Phase VII Independent Adversarial Source-Fidelity, Cross-Corpus & Contract Sec 15.6 Auditor",
+      "exposure_boundary": "Distinct non-authoring reviewer; read-only inspection of canonical corpus + Phase II blind/deterministic receipts",
+      "original_freeze_bytes": 61121,
+      "original_freeze_sha256": "e8fb55a53c8b2fd3fbb7001e8e7d577deb32f6347e3b93512be107e662f596d5",
+      "published_bytes": 61655,
+      "published_sha256": "65b0f194c54345a1a23d5ba8191cf87e5ea3a28d721eb1f3f935ac7e82eda639",
+      "publication_transformation": "private_path_sanitization+noncurrent_receipt_frontmatter_and_lf_normalization"
+    }
+  ]
+}

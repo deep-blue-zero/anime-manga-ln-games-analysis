@@ -1,0 +1,732 @@
+[
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/00_README_AND_CORPUS_MAP.md",
+    "bytes": 2048,
+    "git_blobs": {
+      "518f14ae": "ba75513ed7cd7b868f7531fa035fe26d556e7b56",
+      "175c83c3": "ba75513ed7cd7b868f7531fa035fe26d556e7b56",
+      "21cd96b2": "ba75513ed7cd7b868f7531fa035fe26d556e7b56",
+      "3f32e54d": "ba75513ed7cd7b868f7531fa035fe26d556e7b56",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "ba75513ed7cd7b868f7531fa035fe26d556e7b56"
+    },
+    "sha256": "88306ea6adf4f6cf4580a77934534377c057c2bcbe64ac539a912dc2609dba70",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/02 Sequential Episode Readings/MAEBASHI_E01_DEEP_READING.md",
+    "bytes": 30327,
+    "git_blobs": {
+      "518f14ae": "831d74d16ec6a317027a971d414b7bc29b53af4a",
+      "175c83c3": "831d74d16ec6a317027a971d414b7bc29b53af4a",
+      "21cd96b2": "831d74d16ec6a317027a971d414b7bc29b53af4a",
+      "3f32e54d": "831d74d16ec6a317027a971d414b7bc29b53af4a",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "831d74d16ec6a317027a971d414b7bc29b53af4a"
+    },
+    "sha256": "092c2ccc1d3a87e37413d0acdee5fe4701d7d2d88b8af5203a78e1d9d3ebf94d",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/02 Sequential Episode Readings/MAEBASHI_E02_DEEP_READING.md",
+    "bytes": 40783,
+    "git_blobs": {
+      "518f14ae": "7cfb001494d55d7c4133eaa3992a5853da0f4119",
+      "175c83c3": "7cfb001494d55d7c4133eaa3992a5853da0f4119",
+      "21cd96b2": "7cfb001494d55d7c4133eaa3992a5853da0f4119",
+      "3f32e54d": "7cfb001494d55d7c4133eaa3992a5853da0f4119",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "7cfb001494d55d7c4133eaa3992a5853da0f4119"
+    },
+    "sha256": "9bed503e520f468fb2752d3f4319c0687c419dd599f5441bfc534ab039b62175",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/02 Sequential Episode Readings/MAEBASHI_E03_DEEP_READING.md",
+    "bytes": 54503,
+    "git_blobs": {
+      "518f14ae": "667159fc77391e111fafffb37081d4fbebcb8da7",
+      "175c83c3": "667159fc77391e111fafffb37081d4fbebcb8da7",
+      "21cd96b2": "667159fc77391e111fafffb37081d4fbebcb8da7",
+      "3f32e54d": "667159fc77391e111fafffb37081d4fbebcb8da7",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "667159fc77391e111fafffb37081d4fbebcb8da7"
+    },
+    "sha256": "4363ef5ea8ca2498c3ff500114b8d740bf54b85012df7f9d072e5cf14d74cfd2",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/02 Sequential Episode Readings/MAEBASHI_E04_DEEP_READING.md",
+    "bytes": 53118,
+    "git_blobs": {
+      "518f14ae": "c3146136e430e76e3e6f57cc013561942d69385b",
+      "175c83c3": "c3146136e430e76e3e6f57cc013561942d69385b",
+      "21cd96b2": "c3146136e430e76e3e6f57cc013561942d69385b",
+      "3f32e54d": "c3146136e430e76e3e6f57cc013561942d69385b",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "c3146136e430e76e3e6f57cc013561942d69385b"
+    },
+    "sha256": "a9d7f77c99958dd08f8bc6bbbf82b669e4b0e774faf6b52f3bda4f036a710190",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/02 Sequential Episode Readings/MAEBASHI_E05_DEEP_READING.md",
+    "bytes": 52839,
+    "git_blobs": {
+      "518f14ae": "82293e5dcfbf642d274e4322bc03199d861ab5c5",
+      "175c83c3": "82293e5dcfbf642d274e4322bc03199d861ab5c5",
+      "21cd96b2": "82293e5dcfbf642d274e4322bc03199d861ab5c5",
+      "3f32e54d": "82293e5dcfbf642d274e4322bc03199d861ab5c5",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "82293e5dcfbf642d274e4322bc03199d861ab5c5"
+    },
+    "sha256": "399470b329c069fd8e65d9ae609a359be9be40da151f05bb34a6bd66fe5079b9",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/02 Sequential Episode Readings/MAEBASHI_E06_DEEP_READING.md",
+    "bytes": 55955,
+    "git_blobs": {
+      "518f14ae": "a7587889d5839fcc83cf8dab0ced1107cbce312d",
+      "175c83c3": "a7587889d5839fcc83cf8dab0ced1107cbce312d",
+      "21cd96b2": "a7587889d5839fcc83cf8dab0ced1107cbce312d",
+      "3f32e54d": "a7587889d5839fcc83cf8dab0ced1107cbce312d",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "a7587889d5839fcc83cf8dab0ced1107cbce312d"
+    },
+    "sha256": "01e44021915d12ffd941a47f34ed0318d3179923ff8ffd75a54da8e155bced32",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/02 Sequential Episode Readings/MAEBASHI_E07_DEEP_READING.md",
+    "bytes": 54414,
+    "git_blobs": {
+      "518f14ae": "16b4ff0179499987eab6536ee027e69020012353",
+      "175c83c3": "16b4ff0179499987eab6536ee027e69020012353",
+      "21cd96b2": "16b4ff0179499987eab6536ee027e69020012353",
+      "3f32e54d": "16b4ff0179499987eab6536ee027e69020012353",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "16b4ff0179499987eab6536ee027e69020012353"
+    },
+    "sha256": "838f8a9f3a4e805faec1802b999ab4e93df01a1f24df8fbffd444a700227521b",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/02 Sequential Episode Readings/MAEBASHI_E08_DEEP_READING.md",
+    "bytes": 55416,
+    "git_blobs": {
+      "518f14ae": "2bb5a12ffc2c7adedecf986d1902fecce31b88c4",
+      "175c83c3": "2bb5a12ffc2c7adedecf986d1902fecce31b88c4",
+      "21cd96b2": "2bb5a12ffc2c7adedecf986d1902fecce31b88c4",
+      "3f32e54d": "2bb5a12ffc2c7adedecf986d1902fecce31b88c4",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "2bb5a12ffc2c7adedecf986d1902fecce31b88c4"
+    },
+    "sha256": "843981aacd2a8dfaa4da8584cad25c2e2bb66bbbbc1a2058e7d81c990d518345",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/02 Sequential Episode Readings/MAEBASHI_E09_DEEP_READING.md",
+    "bytes": 64183,
+    "git_blobs": {
+      "518f14ae": "348df5c4005d5ceea6bf3ac4e6c8af1b9a5b55b6",
+      "175c83c3": "348df5c4005d5ceea6bf3ac4e6c8af1b9a5b55b6",
+      "21cd96b2": "348df5c4005d5ceea6bf3ac4e6c8af1b9a5b55b6",
+      "3f32e54d": "348df5c4005d5ceea6bf3ac4e6c8af1b9a5b55b6",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "348df5c4005d5ceea6bf3ac4e6c8af1b9a5b55b6"
+    },
+    "sha256": "e6b12e74a2d63988214f5ebad76b235165fe67ad61890dc5083c239c82da00ae",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/02 Sequential Episode Readings/MAEBASHI_E10_DEEP_READING.md",
+    "bytes": 71474,
+    "git_blobs": {
+      "518f14ae": "7eb2e25321450110c3f67a5b34818ddc24ee5b41",
+      "175c83c3": "7eb2e25321450110c3f67a5b34818ddc24ee5b41",
+      "21cd96b2": "7eb2e25321450110c3f67a5b34818ddc24ee5b41",
+      "3f32e54d": "7eb2e25321450110c3f67a5b34818ddc24ee5b41",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "7eb2e25321450110c3f67a5b34818ddc24ee5b41"
+    },
+    "sha256": "c7656a2b7a45420e935d07775a237ed4abc09fea48d69071d027cf9a5d67ea2a",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/02 Sequential Episode Readings/MAEBASHI_E11_DEEP_READING.md",
+    "bytes": 66336,
+    "git_blobs": {
+      "518f14ae": "cd52244eafaae56dc49d7c336a8a858023bb54fb",
+      "175c83c3": "cd52244eafaae56dc49d7c336a8a858023bb54fb",
+      "21cd96b2": "cd52244eafaae56dc49d7c336a8a858023bb54fb",
+      "3f32e54d": "cd52244eafaae56dc49d7c336a8a858023bb54fb",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "cd52244eafaae56dc49d7c336a8a858023bb54fb"
+    },
+    "sha256": "43d6ed2d24fb815b8cae1609c36ba998dc15d48d6c5797b54997afb40cea4e8f",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/02 Sequential Episode Readings/MAEBASHI_E12_DEEP_READING.md",
+    "bytes": 88161,
+    "git_blobs": {
+      "518f14ae": "d70aac50b77e4f2dec3fbaffcf80a8b3bc07fec0",
+      "175c83c3": "d70aac50b77e4f2dec3fbaffcf80a8b3bc07fec0",
+      "21cd96b2": "d70aac50b77e4f2dec3fbaffcf80a8b3bc07fec0",
+      "3f32e54d": "d70aac50b77e4f2dec3fbaffcf80a8b3bc07fec0",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "d70aac50b77e4f2dec3fbaffcf80a8b3bc07fec0"
+    },
+    "sha256": "714238e2de1c4c3ec9baa887a6c2aa034681f0affec01b961bd378354e5f1a18",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/04 Character and Specialist Analysis/MAEBASHI_YUINA_CHARACTER_ROLE_ANALYSIS.md",
+    "bytes": 11445,
+    "git_blobs": {
+      "518f14ae": "0ccf06fa423bbfb70ebf682d185fc408a7710f90",
+      "175c83c3": "0ccf06fa423bbfb70ebf682d185fc408a7710f90",
+      "21cd96b2": "0ccf06fa423bbfb70ebf682d185fc408a7710f90",
+      "3f32e54d": "0ccf06fa423bbfb70ebf682d185fc408a7710f90",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "0ccf06fa423bbfb70ebf682d185fc408a7710f90"
+    },
+    "sha256": "937e6d58e5ea79b347ca904aa88716d12a40e996945b3416d5fbb6a7858bfb5a",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/05 Comparative Analysis/MAEBASHI_CHOCO_KOTONE_COMPARATIVE_ANALYSIS.md",
+    "bytes": 14391,
+    "git_blobs": {
+      "518f14ae": "e736fd2ad092b9c127ac6378198d23b1a061cb54",
+      "175c83c3": "e736fd2ad092b9c127ac6378198d23b1a061cb54",
+      "21cd96b2": "e736fd2ad092b9c127ac6378198d23b1a061cb54",
+      "3f32e54d": "e736fd2ad092b9c127ac6378198d23b1a061cb54",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "e736fd2ad092b9c127ac6378198d23b1a061cb54"
+    },
+    "sha256": "bb7a6c4c22c6a0a873c6a1d7c38b9e511ed32fc28ed388b2660eaa79db6629b0",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/05 Comparative Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md",
+    "bytes": 17550,
+    "git_blobs": {
+      "518f14ae": "db1337492b60e8a607e019dd1d8fa3856eaee9a3",
+      "175c83c3": "db1337492b60e8a607e019dd1d8fa3856eaee9a3",
+      "21cd96b2": "db1337492b60e8a607e019dd1d8fa3856eaee9a3",
+      "3f32e54d": "db1337492b60e8a607e019dd1d8fa3856eaee9a3",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "db1337492b60e8a607e019dd1d8fa3856eaee9a3"
+    },
+    "sha256": "3a4b75c45e98263107090cb2d63f490a35faf82a877d7fa06c8abefef10077d5",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/90 Conversation Archives/Manga and anime discussions - Maebashi Witches Analysis - Full Transcript.md",
+    "bytes": 740513,
+    "git_blobs": {
+      "518f14ae": "69f0f2fa7f12f9f4f41ee298b854ecfb43b098f0",
+      "175c83c3": "69f0f2fa7f12f9f4f41ee298b854ecfb43b098f0",
+      "21cd96b2": "69f0f2fa7f12f9f4f41ee298b854ecfb43b098f0",
+      "3f32e54d": "69f0f2fa7f12f9f4f41ee298b854ecfb43b098f0",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "69f0f2fa7f12f9f4f41ee298b854ecfb43b098f0"
+    },
+    "sha256": "bcfc3238469378c7966637364fc3c1ced9ca76c6f612739d367d70f4914cae63",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "V1",
+    "path": "series/maebashi-witches/V1 Analysis/MANIFEST.md",
+    "bytes": 2706,
+    "git_blobs": {
+      "518f14ae": "22b93416d4754f4f675040b0974919577f56208f",
+      "175c83c3": "22b93416d4754f4f675040b0974919577f56208f",
+      "21cd96b2": "22b93416d4754f4f675040b0974919577f56208f",
+      "3f32e54d": "22b93416d4754f4f675040b0974919577f56208f",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "22b93416d4754f4f675040b0974919577f56208f"
+    },
+    "sha256": "94c23fbbb6e040a64f8de1bfae8831912902661cdebba79393781bdf69f36101",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": null,
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E01_INDEPENDENT_AV_READING.md",
+    "bytes": 156961,
+    "git_blobs": {
+      "ea1f466b": "0c61fd30cdb0545a095f4f114e711066fc116780",
+      "175c83c3": "0c61fd30cdb0545a095f4f114e711066fc116780",
+      "21cd96b2": "0c61fd30cdb0545a095f4f114e711066fc116780",
+      "3f32e54d": "0c61fd30cdb0545a095f4f114e711066fc116780",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "0c61fd30cdb0545a095f4f114e711066fc116780"
+    },
+    "sha256": "61c0f6d042f02a808c68dea3ff00da05509ec119ec95940afbdbb078ca742b26",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "61c0f6d042f01999b56eb99696b769d9e19480197253dd47292e68582bd8162b",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E01_UNIT_TRANSACTION.md",
+    "bytes": 27190,
+    "git_blobs": {
+      "ea1f466b": "a9153a7b7f3afef629c54c1d644f82c2286cb14b",
+      "175c83c3": "a9153a7b7f3afef629c54c1d644f82c2286cb14b",
+      "21cd96b2": "a9153a7b7f3afef629c54c1d644f82c2286cb14b",
+      "3f32e54d": "a9153a7b7f3afef629c54c1d644f82c2286cb14b",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "a9153a7b7f3afef629c54c1d644f82c2286cb14b"
+    },
+    "sha256": "64611864d9ba7eb743639e5bbb8c239c381f040593093353a66eed9845b0ec83",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "64611864d9ba0cf9179d9444621193640a9cb2a9dbab3d95079803f78b42388c",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E02_INDEPENDENT_AV_READING.md",
+    "bytes": 97340,
+    "git_blobs": {
+      "0d2f64f8": "6f9771257576c82c1d5124ddf00440a8e910c4e7",
+      "175c83c3": "6f9771257576c82c1d5124ddf00440a8e910c4e7",
+      "21cd96b2": "6f9771257576c82c1d5124ddf00440a8e910c4e7",
+      "3f32e54d": "6f9771257576c82c1d5124ddf00440a8e910c4e7",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "6f9771257576c82c1d5124ddf00440a8e910c4e7"
+    },
+    "sha256": "13c1ce41d241ec43813bb85f68e482f34797797306a62304cdeef86e6d3ae25a",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "13c1ce41d241c3c9f75fbff7e18f8e5788e9b5cf20d0cc8a9c69ec17a7a6c6f1",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E02_UNIT_TRANSACTION.md",
+    "bytes": 20191,
+    "git_blobs": {
+      "0d2f64f8": "f65d3f4fdb0a16f384fd6dc0b5a0d651c4d3a8d5",
+      "175c83c3": "f65d3f4fdb0a16f384fd6dc0b5a0d651c4d3a8d5",
+      "21cd96b2": "f65d3f4fdb0a16f384fd6dc0b5a0d651c4d3a8d5",
+      "3f32e54d": "f65d3f4fdb0a16f384fd6dc0b5a0d651c4d3a8d5",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "f65d3f4fdb0a16f384fd6dc0b5a0d651c4d3a8d5"
+    },
+    "sha256": "d18ad14a20895c704e687b5cb8243543189286d129f7f5263df01c357ecc97c6",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "d18ad14a20892a840eb9e5397e9176eb878b9f9f6d7bf3b1d7c4c63a1f73704c",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E03_INDEPENDENT_AV_READING.md",
+    "bytes": 111681,
+    "git_blobs": {
+      "0d2f64f8": "0fd1f661d77060674698d290a910f89974b9f97c",
+      "175c83c3": "0fd1f661d77060674698d290a910f89974b9f97c",
+      "21cd96b2": "0fd1f661d77060674698d290a910f89974b9f97c",
+      "3f32e54d": "0fd1f661d77060674698d290a910f89974b9f97c",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "0fd1f661d77060674698d290a910f89974b9f97c"
+    },
+    "sha256": "ca91dbf35e198a311e7814ae795b30be92a95f6ba2d175bf231ba795af0c1cc8",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "ca91dbf35e19e5c2614dfcc0e439cc25e2107428562b22c4a12419ef3289b03f",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E03_UNIT_TRANSACTION.md",
+    "bytes": 25083,
+    "git_blobs": {
+      "0d2f64f8": "afdc89d4a449e13fbd810793008b2b601d815cba",
+      "175c83c3": "afdc89d4a449e13fbd810793008b2b601d815cba",
+      "21cd96b2": "afdc89d4a449e13fbd810793008b2b601d815cba",
+      "3f32e54d": "afdc89d4a449e13fbd810793008b2b601d815cba",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "afdc89d4a449e13fbd810793008b2b601d815cba"
+    },
+    "sha256": "efebd90d326d5bb05c2a03661c2880371ea02fcf5abde03d63d1da110b04043b",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "efebd90d326d72441b7041bc065ec6bf5102d12d73d6896fc1a8e4bd4699e3c4",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E04_INDEPENDENT_AV_READING.md",
+    "bytes": 92651,
+    "git_blobs": {
+      "0d2f64f8": "a945ba81905bf9fa1a6189c2a0a4e61a8d295551",
+      "175c83c3": "a945ba81905bf9fa1a6189c2a0a4e61a8d295551",
+      "21cd96b2": "a945ba81905bf9fa1a6189c2a0a4e61a8d295551",
+      "3f32e54d": "a945ba81905bf9fa1a6189c2a0a4e61a8d295551",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "a945ba81905bf9fa1a6189c2a0a4e61a8d295551"
+    },
+    "sha256": "db3f7a87a763f61c8a5a283ade93c15a5565ae27f4dfb031ed270f7ec869c572",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "db3f7a87a7639a409cb0f4f5c71b1db03f14cf61a37fb0d6be6b9be29b7a2c90",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E04_UNIT_TRANSACTION.md",
+    "bytes": 26663,
+    "git_blobs": {
+      "0d2f64f8": "c8373cd90d0a8008aaab882595a4f85240d957cc",
+      "175c83c3": "c8373cd90d0a8008aaab882595a4f85240d957cc",
+      "21cd96b2": "c8373cd90d0a8008aaab882595a4f85240d957cc",
+      "3f32e54d": "c8373cd90d0a8008aaab882595a4f85240d957cc",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "c8373cd90d0a8008aaab882595a4f85240d957cc"
+    },
+    "sha256": "6af2d30fc9a3dc4d87ba2854bad02976f7dc949bbfe40d746d759b273a3ed0b8",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "6af2d30fc9a33d70d4e55005579fd0e54b1cc6cc4dc79388e5b27cf613a6e7cc",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E05_INDEPENDENT_AV_READING.md",
+    "bytes": 97452,
+    "git_blobs": {
+      "175c83c3": "4790947ef1a690241e0e0373858cb96ad8d6a2c8",
+      "21cd96b2": "4790947ef1a690241e0e0373858cb96ad8d6a2c8",
+      "3f32e54d": "4790947ef1a690241e0e0373858cb96ad8d6a2c8",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "4790947ef1a690241e0e0373858cb96ad8d6a2c8"
+    },
+    "sha256": "3e1f10f39c629e3400bc0b8a3630458a7c59a87af22fc3b6ebc45035e841929e",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "3e1f10f39c629e3400bc0b8a3630458a7c59a87af22fc3b6ebc45035e841929e",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E05_UNIT_TRANSACTION.md",
+    "bytes": 24928,
+    "git_blobs": {
+      "175c83c3": "006845c15fb45fb0cefc214e119a0564aa13a2d4",
+      "21cd96b2": "006845c15fb45fb0cefc214e119a0564aa13a2d4",
+      "3f32e54d": "006845c15fb45fb0cefc214e119a0564aa13a2d4",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "006845c15fb45fb0cefc214e119a0564aa13a2d4"
+    },
+    "sha256": "d253a6c8383d2935f75cad6fbd1e3e04eb06e2051946e67d51e42547af8f91c7",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "d253a6c8383d2935f75cad6fbd1e3e04eb06e2051946e67d51e42547af8f91c7",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E06_INDEPENDENT_AV_READING.md",
+    "bytes": 101343,
+    "git_blobs": {
+      "175c83c3": "c389cafa79733bdafe7dc0dc86f5c4ce05f8110c",
+      "21cd96b2": "c389cafa79733bdafe7dc0dc86f5c4ce05f8110c",
+      "3f32e54d": "c389cafa79733bdafe7dc0dc86f5c4ce05f8110c",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "c389cafa79733bdafe7dc0dc86f5c4ce05f8110c"
+    },
+    "sha256": "9dfedf84ad9d3879cadaee43ae3c93ef95270c24fe901cdedd9f9876bcdea43d",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "9dfedf84ad9d3879cadaee43ae3c93ef95270c24fe901cdedd9f9876bcdea43d",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E06_UNIT_TRANSACTION.md",
+    "bytes": 44933,
+    "git_blobs": {
+      "175c83c3": "95d4f173d7154bb51e8cd99ab82c1013ceca7798",
+      "21cd96b2": "95d4f173d7154bb51e8cd99ab82c1013ceca7798",
+      "3f32e54d": "95d4f173d7154bb51e8cd99ab82c1013ceca7798",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "95d4f173d7154bb51e8cd99ab82c1013ceca7798"
+    },
+    "sha256": "ea7bea83e42e7a3a869229137878040d8d3dcac2b63762a9e9837e546ea25ddb",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "ea7bea83e42e7a3a869229137878040d8d3dcac2b63762a9e9837e546ea25ddb",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E07_INDEPENDENT_AV_READING.md",
+    "bytes": 101872,
+    "git_blobs": {
+      "175c83c3": "f2f45dd817cf0eb448525630dd229b26240e5fbc",
+      "21cd96b2": "f2f45dd817cf0eb448525630dd229b26240e5fbc",
+      "3f32e54d": "f2f45dd817cf0eb448525630dd229b26240e5fbc",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "f2f45dd817cf0eb448525630dd229b26240e5fbc"
+    },
+    "sha256": "fa44f7b9aa86951c44b30c7e83e1aa80ad4e4ca1bda1c35bd5de16806ba561b5",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "fa44f7b9aa86951c44b30c7e83e1aa80ad4e4ca1bda1c35bd5de16806ba561b5",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E07_UNIT_TRANSACTION.md",
+    "bytes": 38021,
+    "git_blobs": {
+      "175c83c3": "625b50965ba007bf2a99c02738af81ed420c879c",
+      "21cd96b2": "625b50965ba007bf2a99c02738af81ed420c879c",
+      "3f32e54d": "625b50965ba007bf2a99c02738af81ed420c879c",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "625b50965ba007bf2a99c02738af81ed420c879c"
+    },
+    "sha256": "5cd5b800a30edd6854e8ed801aedc7ca5ca47c6aa5eb73eb699d533993e9d250",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "5cd5b800a30edd6854e8ed801aedc7ca5ca47c6aa5eb73eb699d533993e9d250",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E08_INDEPENDENT_AV_READING.md",
+    "bytes": 89082,
+    "git_blobs": {
+      "175c83c3": "8a812fde8b3e5b9b3e8f1659ce7a304b9d8b8254",
+      "21cd96b2": "8a812fde8b3e5b9b3e8f1659ce7a304b9d8b8254",
+      "3f32e54d": "8a812fde8b3e5b9b3e8f1659ce7a304b9d8b8254",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "8a812fde8b3e5b9b3e8f1659ce7a304b9d8b8254"
+    },
+    "sha256": "cf0439b54e6d7e304531e85b8ca055aaaab650fdd1a3df61235f67f192c562da",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "cf0439b54e6d7e304531e85b8ca055aaaab650fdd1a3df61235f67f192c562da",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E08_UNIT_TRANSACTION.md",
+    "bytes": 38236,
+    "git_blobs": {
+      "175c83c3": "312a029e7944774dee254580b9b595065c2a1811",
+      "21cd96b2": "312a029e7944774dee254580b9b595065c2a1811",
+      "3f32e54d": "312a029e7944774dee254580b9b595065c2a1811",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "312a029e7944774dee254580b9b595065c2a1811"
+    },
+    "sha256": "d35025ce346b637cfeee43327a7e24a042a957de0b9dd2bf248544b42ef067ff",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "d35025ce346b637cfeee43327a7e24a042a957de0b9dd2bf248544b42ef067ff",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E09_INDEPENDENT_AV_READING.md",
+    "bytes": 114134,
+    "git_blobs": {
+      "175c83c3": "f8c3637b7306dc110f591efece0273f4ecc1caf3",
+      "21cd96b2": "f8c3637b7306dc110f591efece0273f4ecc1caf3",
+      "3f32e54d": "f8c3637b7306dc110f591efece0273f4ecc1caf3",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "f8c3637b7306dc110f591efece0273f4ecc1caf3"
+    },
+    "sha256": "aa9c4f1ed0bdd19831b7a0f79edba288a671f70bde4ce403cc0b0c3b9531d760",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "aa9c4f1ed0bdd19831b7a0f79edba288a671f70bde4ce403cc0b0c3b9531d760",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E09_UNIT_TRANSACTION.md",
+    "bytes": 22313,
+    "git_blobs": {
+      "175c83c3": "2d002e7c64c1c7c89b6410f237db97920de6aa24",
+      "21cd96b2": "2d002e7c64c1c7c89b6410f237db97920de6aa24",
+      "3f32e54d": "2d002e7c64c1c7c89b6410f237db97920de6aa24",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "2d002e7c64c1c7c89b6410f237db97920de6aa24"
+    },
+    "sha256": "301470e122100bccc7dbaada8497c488b9f2c68a44e57cb8f91a47c63279a414",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "301470e122100bccc7dbaada8497c488b9f2c68a44e57cb8f91a47c63279a414",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E10_INDEPENDENT_AV_READING.md",
+    "bytes": 136692,
+    "git_blobs": {
+      "175c83c3": "49366a21aac276e0bf408f8214ae99cffe26ecb0",
+      "21cd96b2": "49366a21aac276e0bf408f8214ae99cffe26ecb0",
+      "3f32e54d": "49366a21aac276e0bf408f8214ae99cffe26ecb0",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "49366a21aac276e0bf408f8214ae99cffe26ecb0"
+    },
+    "sha256": "575d438777b36a1ede2ef428df76f57b989d19ba62beab9d892d6e41d2044658",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "575d438777b36a1ede2ef428df76f57b989d19ba62beab9d892d6e41d2044658",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E10_UNIT_TRANSACTION.md",
+    "bytes": 24246,
+    "git_blobs": {
+      "175c83c3": "c36734f29ca0f66fcd525ee3d9ba4d00b2bee36d",
+      "21cd96b2": "c36734f29ca0f66fcd525ee3d9ba4d00b2bee36d",
+      "3f32e54d": "c36734f29ca0f66fcd525ee3d9ba4d00b2bee36d",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "c36734f29ca0f66fcd525ee3d9ba4d00b2bee36d"
+    },
+    "sha256": "7e483ba6832aaada775f83a0df36ae12032aad7eaf659c51a55d07ef7daef972",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "7e483ba6832aaada775f83a0df36ae12032aad7eaf659c51a55d07ef7daef972",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E11_INDEPENDENT_AV_READING.md",
+    "bytes": 155063,
+    "git_blobs": {
+      "175c83c3": "e4873d19ab97c6adf617bd7cb9b1d612a0ad38eb",
+      "21cd96b2": "e4873d19ab97c6adf617bd7cb9b1d612a0ad38eb",
+      "3f32e54d": "e4873d19ab97c6adf617bd7cb9b1d612a0ad38eb",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "e4873d19ab97c6adf617bd7cb9b1d612a0ad38eb"
+    },
+    "sha256": "eb1a1eb802d57af2decccbc7991cb7f9e3d49e94ca2fc2521f1147a9ca39d062",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "eb1a1eb802d57af2decccbc7991cb7f9e3d49e94ca2fc2521f1147a9ca39d062",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E11_UNIT_TRANSACTION.md",
+    "bytes": 21617,
+    "git_blobs": {
+      "175c83c3": "9273033c93d0641a5e46d5e4a1dfdb7276566126",
+      "21cd96b2": "9273033c93d0641a5e46d5e4a1dfdb7276566126",
+      "3f32e54d": "9273033c93d0641a5e46d5e4a1dfdb7276566126",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "9273033c93d0641a5e46d5e4a1dfdb7276566126"
+    },
+    "sha256": "de3368587510ba7a2c614d95f63ee5ae22ad4379e4feff4303b7ae47b41cc3e0",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "de3368587510ba7a2c614d95f63ee5ae22ad4379e4feff4303b7ae47b41cc3e0",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E12_INDEPENDENT_AV_READING.md",
+    "bytes": 156537,
+    "git_blobs": {
+      "175c83c3": "43e49ab6f4be35d502aa5e8ebb75189cc7c7ce32",
+      "21cd96b2": "43e49ab6f4be35d502aa5e8ebb75189cc7c7ce32",
+      "3f32e54d": "43e49ab6f4be35d502aa5e8ebb75189cc7c7ce32",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "43e49ab6f4be35d502aa5e8ebb75189cc7c7ce32"
+    },
+    "sha256": "be6ba15123af9d8d039ff1075aac207c20a3b13226459f6a991d94eb681e95c9",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "be6ba15123af9d8d039ff1075aac207c20a3b13226459f6a991d94eb681e95c9",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E12_UNIT_TRANSACTION.md",
+    "bytes": 25353,
+    "git_blobs": {
+      "175c83c3": "741d3430debeebfc12a21432cd6309ca32fbbd4a",
+      "21cd96b2": "741d3430debeebfc12a21432cd6309ca32fbbd4a",
+      "3f32e54d": "741d3430debeebfc12a21432cd6309ca32fbbd4a",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "741d3430debeebfc12a21432cd6309ca32fbbd4a"
+    },
+    "sha256": "927a57bbf5fd4f78dc9f565ab391dcf48fdd97384f11221bd67b53171d9bf0b0",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "927a57bbf5fd4f78dc9f565ab391dcf48fdd97384f11221bd67b53171d9bf0b0",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/Independent AV/MAEBASHI_V2_INDEPENDENT_STATE.md",
+    "bytes": 583240,
+    "git_blobs": {
+      "175c83c3": "8e025161ea52747ba278eb64cb69aa0b00dd70ae",
+      "21cd96b2": "8e025161ea52747ba278eb64cb69aa0b00dd70ae",
+      "3f32e54d": "8e025161ea52747ba278eb64cb69aa0b00dd70ae",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "8e025161ea52747ba278eb64cb69aa0b00dd70ae"
+    },
+    "sha256": "3dbb4b7f9ad7b0fb721aef782ca2022ec99ff08f3472b0258b11fb11c8ccf895",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "3dbb4b7f9ad7b0fb721aef782ca2022ec99ff08f3472b0258b11fb11c8ccf895",
+    "canonical_digest_in_index": true
+  },
+  {
+    "group": "independent",
+    "path": "series/maebashi-witches/V2 Analysis/06 Synthesis/Independent AV/MAEBASHI_V2_INDEPENDENT_RETROSPECTIVE.md",
+    "bytes": 133939,
+    "git_blobs": {
+      "175c83c3": "8b14c391cea1dd753fc169c735606c92abb46448",
+      "21cd96b2": "8b14c391cea1dd753fc169c735606c92abb46448",
+      "3f32e54d": "8b14c391cea1dd753fc169c735606c92abb46448",
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "8b14c391cea1dd753fc169c735606c92abb46448"
+    },
+    "sha256": "3f9b2ade4e1248e4d50d1afc41d47937d18eaf9d4fa7480fa67df13486791b7a",
+    "unchanged": true,
+    "machine_receipt_match": true,
+    "original_index_digest": "3f9b2ade4e1248e4d50d1afc41d47937d18eaf9d4fa7480fa67df13486791b7a",
+    "canonical_digest_in_index": true
+  }
+]

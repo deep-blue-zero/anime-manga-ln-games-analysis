@@ -1,0 +1,36 @@
+{
+  "audit": "COTE_Y3V05_LOCAL_CONTENT_AUDIT_1.0",
+  "status": "PASS",
+  "scope": "Local literary/source/ledger content; not publication or integration certification",
+  "paragraphs": 3793,
+  "spines": 29,
+  "read_chunks": 12,
+  "artwork_occurrences": 26,
+  "gaiji_assets": 1,
+  "gaiji_occurrences": 16,
+  "evidence_records": 179,
+  "japanese_passage_rows": 44,
+  "rolling_snapshots": 17,
+  "question_states": 55,
+  "inherited_question_histories_unchanged": 54,
+  "independent_returns": 2,
+  "acceptance_fixes_applied": 68,
+  "images_with_second_identification": 19,
+  "images_compared_by_coordinator": 6,
+  "forecast_freeze_commit": "b9391c6adc72339a0b5961ce4ae000646668a673",
+  "checks": [
+    "Two independent complete text readings, frozen before exchange",
+    "Source-first adversarial review, then acceptance review of the finished package",
+    "All cited Volume 5 locators and Japanese anchors exist in the source text",
+    "Relative links and evidence anchors",
+    "Inherited question records unchanged",
+    "No later narrative admitted"
+  ],
+  "limits": [
+    "Ledger claims sampled, not exhaustively checked",
+    "Volumes 1-4 background checked mainly against earlier evidence ledgers",
+    "Seven images rest on one reader"
+  ],
+  "repository_author_preflight": "SEPARATE_FINAL_INDEX_RUN",
+  "errors": []
+}

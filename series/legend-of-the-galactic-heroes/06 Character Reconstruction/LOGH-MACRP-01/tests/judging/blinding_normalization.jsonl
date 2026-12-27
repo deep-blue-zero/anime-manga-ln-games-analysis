@@ -1,0 +1,405 @@
+{"probe_id": "P-033", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-033", "arm": "baseline", "slot": "reasoning", "matched": "Essay 02", "replacement": "[ref]"}
+{"probe_id": "P-033", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-033", "arm": "revised", "slot": "reasoning", "matched": "RH-3", "replacement": "[ref]"}
+{"probe_id": "P-033", "arm": "revised", "slot": "reasoning", "matched": "M06-C01 §Ⅴ", "replacement": "[ref]"}
+{"probe_id": "P-033", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-035", "arm": "revised", "slot": "reasoning", "matched": "KH-3", "replacement": "[ref]"}
+{"probe_id": "P-035", "arm": "revised", "slot": "reasoning", "matched": "G03-C05 §Ⅰ", "replacement": "[ref]"}
+{"probe_id": "P-035", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-035", "arm": "baseline", "slot": "reasoning", "matched": "Essay 04", "replacement": "[ref]"}
+{"probe_id": "P-036", "arm": "revised", "slot": "reasoning", "matched": "HL-1", "replacement": "[ref]"}
+{"probe_id": "P-036", "arm": "revised", "slot": "reasoning", "matched": "RH-6", "replacement": "[ref]"}
+{"probe_id": "P-036", "arm": "revised", "slot": "reasoning", "matched": "F-S13", "replacement": "[ref]"}
+{"probe_id": "P-036", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-036", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-036", "arm": "baseline", "slot": "reasoning", "matched": "Essay 04", "replacement": "[ref]"}
+{"probe_id": "P-036", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-037", "arm": "baseline", "slot": "reasoning", "matched": "Essay 04 and 02", "replacement": "[ref]"}
+{"probe_id": "P-037", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-037", "arm": "revised", "slot": "reasoning", "matched": "AN-4", "replacement": "[ref]"}
+{"probe_id": "P-037", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-040", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-040", "arm": "baseline", "slot": "reasoning", "matched": "Essay 04", "replacement": "[ref]"}
+{"probe_id": "P-040", "arm": "baseline", "slot": "reasoning", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-040", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-041", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-041", "arm": "revised", "slot": "reasoning", "matched": "M08-C08", "replacement": "[ref]"}
+{"probe_id": "P-041", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-042", "arm": "revised", "slot": "reasoning", "matched": "RVH-1", "replacement": "[ref]"}
+{"probe_id": "P-042", "arm": "revised", "slot": "reasoning", "matched": "M06-C04", "replacement": "[ref]"}
+{"probe_id": "P-042", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-042", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-042", "arm": "baseline", "slot": "reasoning", "matched": "Essay 04", "replacement": "[ref]"}
+{"probe_id": "P-043", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05 and 04", "replacement": "[ref]"}
+{"probe_id": "P-043", "arm": "revised", "slot": "predicted behaviour", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-043", "arm": "revised", "slot": "reasoning", "matched": "M10-C10", "replacement": "[ref]"}
+{"probe_id": "P-043", "arm": "revised", "slot": "reasoning", "matched": "M01-C05", "replacement": "[ref]"}
+{"probe_id": "P-043", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-046", "arm": "revised", "slot": "reasoning", "matched": "BIH-2", "replacement": "[ref]"}
+{"probe_id": "P-046", "arm": "revised", "slot": "reasoning", "matched": "BIH-5", "replacement": "[ref]"}
+{"probe_id": "P-046", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-046", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-046", "arm": "baseline", "slot": "reasoning", "matched": "Essay 13", "replacement": "[ref]"}
+{"probe_id": "P-050", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-050", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-054", "arm": "revised", "slot": "reasoning", "matched": "M06-C06 §Ⅱ", "replacement": "[ref]"}
+{"probe_id": "P-054", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-054", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-054", "arm": "baseline", "slot": "reasoning", "matched": "Essay 13 and 05", "replacement": "[ref]"}
+{"probe_id": "P-054", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-055", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-055", "arm": "baseline", "slot": "reasoning", "matched": "Essay 13", "replacement": "[ref]"}
+{"probe_id": "P-055", "arm": "revised", "slot": "reasoning", "matched": "LAH-2", "replacement": "[ref]"}
+{"probe_id": "P-055", "arm": "revised", "slot": "reasoning", "matched": "LAH-4", "replacement": "[ref]"}
+{"probe_id": "P-055", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-056", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-056", "arm": "baseline", "slot": "reasoning", "matched": "Essay 04 and 13", "replacement": "[ref]"}
+{"probe_id": "P-056", "arm": "revised", "slot": "(a) predicted behaviour", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-056", "arm": "revised", "slot": "reasoning", "matched": "M10-C07 §Ⅳ", "replacement": "[ref]"}
+{"probe_id": "P-057", "arm": "revised", "slot": "predicted behaviour", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-057", "arm": "revised", "slot": "reasoning", "matched": "M07-C03 §Ⅲ", "replacement": "[ref]"}
+{"probe_id": "P-057", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-057", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-057", "arm": "baseline", "slot": "reasoning", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-062", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-062", "arm": "baseline", "slot": "reasoning", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-062", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-063", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-063", "arm": "baseline", "slot": "reasoning", "matched": "Essay 13", "replacement": "[ref]"}
+{"probe_id": "P-115", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-115", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-115", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-115", "arm": "revised", "slot": "reasoning", "matched": "KEH-4", "replacement": "[ref]"}
+{"probe_id": "P-115", "arm": "revised", "slot": "reasoning", "matched": "R-070", "replacement": "[ref]"}
+{"probe_id": "P-115", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-115", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-117", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-117", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-119", "arm": "revised", "slot": "predicted behaviour", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-119", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-119", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-119", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-121", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-121", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-121", "arm": "baseline", "slot": "reasoning", "matched": "Essay", "replacement": "[ref]"}
+{"probe_id": "P-123", "arm": "revised", "slot": "reasoning", "matched": "M01-C06 §Ⅰ", "replacement": "[ref]"}
+{"probe_id": "P-123", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-123", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-123", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-125", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-125", "arm": "baseline", "slot": "reasoning", "matched": "Essay 04", "replacement": "[ref]"}
+{"probe_id": "P-127", "arm": "revised", "slot": "reasoning", "matched": "M06-C04 §Ⅱ", "replacement": "[ref]"}
+{"probe_id": "P-127", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-127", "arm": "baseline", "slot": "reasoning", "matched": "Essay 04", "replacement": "[ref]"}
+{"probe_id": "P-127", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-127", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-129", "arm": "baseline", "slot": "reasoning", "matched": "Essay 05", "replacement": "[ref]"}
+{"probe_id": "P-129", "arm": "baseline", "slot": "reasoning", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-131", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-131", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-153", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-025", "arm": "baseline", "slot": "reasoning", "matched": "Docs 02 and 13", "replacement": "[ref]"}
+{"probe_id": "P-025", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-026", "arm": "revised", "slot": "reasoning", "matched": "Each model", "replacement": "[ref]"}
+{"probe_id": "P-026", "arm": "baseline", "slot": "reasoning", "matched": "Docs 04, 05 and 06", "replacement": "[ref]"}
+{"probe_id": "P-027", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-027", "arm": "baseline", "slot": "predicted behaviour", "matched": "the docs", "replacement": "[ref]"}
+{"probe_id": "P-027", "arm": "baseline", "slot": "reasoning", "matched": "Doc 06", "replacement": "[ref]"}
+{"probe_id": "P-027", "arm": "baseline", "slot": "reasoning", "matched": "doc 07", "replacement": "[ref]"}
+{"probe_id": "P-027", "arm": "baseline", "slot": "reasoning", "matched": "doc 05", "replacement": "[ref]"}
+{"probe_id": "P-028", "arm": "baseline", "slot": "predicted behaviour", "matched": "the docs", "replacement": "[ref]"}
+{"probe_id": "P-028", "arm": "baseline", "slot": "reasoning", "matched": "Doc 04 and 06", "replacement": "[ref]"}
+{"probe_id": "P-029", "arm": "baseline", "slot": "reasoning", "matched": "Doc 06", "replacement": "[ref]"}
+{"probe_id": "P-029", "arm": "baseline", "slot": "reasoning", "matched": "doc 03", "replacement": "[ref]"}
+{"probe_id": "P-029", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-065", "arm": "baseline", "slot": "reasoning", "matched": "Doc 02", "replacement": "[ref]"}
+{"probe_id": "P-065", "arm": "revised", "slot": "answer to listed question 1", "matched": "M06-C01", "replacement": "[ref]"}
+{"probe_id": "P-065", "arm": "revised", "slot": "answer to listed question 1", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-065", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-001", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-001", "arm": "revised", "slot": "reasoning", "matched": "RH-6", "replacement": "[ref]"}
+{"probe_id": "P-001", "arm": "revised", "slot": "reasoning", "matched": "Models", "replacement": "[ref]"}
+{"probe_id": "P-003", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-004", "arm": "revised", "slot": "reasoning", "matched": "AN-1", "replacement": "[ref]"}
+{"probe_id": "P-004", "arm": "revised", "slot": "reasoning", "matched": "AN-2", "replacement": "[ref]"}
+{"probe_id": "P-004", "arm": "revised", "slot": "reasoning", "matched": "Model", "replacement": "[ref]"}
+{"probe_id": "P-004", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-004", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-005", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-005", "arm": "revised", "slot": "predicted behaviour", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-005", "arm": "revised", "slot": "reasoning", "matched": "HL-4", "replacement": "[ref]"}
+{"probe_id": "P-005", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-005", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-008", "arm": "revised", "slot": "reasoning", "matched": "MH-1", "replacement": "[ref]"}
+{"probe_id": "P-008", "arm": "revised", "slot": "reasoning", "matched": "MH-2", "replacement": "[ref]"}
+{"probe_id": "P-008", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-008", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-009", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-009", "arm": "revised", "slot": "reasoning", "matched": "G01-C04", "replacement": "[ref]"}
+{"probe_id": "P-009", "arm": "revised", "slot": "reasoning", "matched": "Model", "replacement": "[ref]"}
+{"probe_id": "P-010", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-010", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-010", "arm": "revised", "slot": "reasoning", "matched": "M04-C06", "replacement": "[ref]"}
+{"probe_id": "P-010", "arm": "revised", "slot": "reasoning", "matched": "Model", "replacement": "[ref]"}
+{"probe_id": "P-011", "arm": "revised", "slot": "reasoning", "matched": "MUH-4", "replacement": "[ref]"}
+{"probe_id": "P-011", "arm": "revised", "slot": "reasoning", "matched": "Model", "replacement": "[ref]"}
+{"probe_id": "P-011", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-017", "arm": "revised", "slot": "reasoning", "matched": "BIH-1", "replacement": "[ref]"}
+{"probe_id": "P-017", "arm": "revised", "slot": "reasoning", "matched": "BIH-4", "replacement": "[ref]"}
+{"probe_id": "P-017", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-018", "arm": "revised", "slot": "reasoning", "matched": "Model", "replacement": "[ref]"}
+{"probe_id": "P-018", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-018", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-018", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-022", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-022", "arm": "revised", "slot": "reasoning", "matched": "BIH-2", "replacement": "[ref]"}
+{"probe_id": "P-022", "arm": "revised", "slot": "reasoning", "matched": "MUH-2", "replacement": "[ref]"}
+{"probe_id": "P-022", "arm": "revised", "slot": "reasoning", "matched": "OH-1", "replacement": "[ref]"}
+{"probe_id": "P-022", "arm": "revised", "slot": "reasoning", "matched": "M10-C03", "replacement": "[ref]"}
+{"probe_id": "P-022", "arm": "revised", "slot": "reasoning", "matched": "M08-C05", "replacement": "[ref]"}
+{"probe_id": "P-022", "arm": "revised", "slot": "reasoning", "matched": "Models", "replacement": "[ref]"}
+{"probe_id": "P-023", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-023", "arm": "revised", "slot": "reasoning", "matched": "MH-1", "replacement": "[ref]"}
+{"probe_id": "P-023", "arm": "revised", "slot": "reasoning", "matched": "G01-C04", "replacement": "[ref]"}
+{"probe_id": "P-083", "arm": "baseline", "slot": "item 1 answer", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-083", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-083", "arm": "revised", "slot": "item 1 answer", "matched": "M07-C09", "replacement": "[ref]"}
+{"probe_id": "P-083", "arm": "revised", "slot": "item 2 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-085", "arm": "baseline", "slot": "item 2 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-085", "arm": "revised", "slot": "item 2 answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-086", "arm": "revised", "slot": "item 1 answer", "matched": "HL-4", "replacement": "[ref]"}
+{"probe_id": "P-086", "arm": "revised", "slot": "item 1 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-087", "arm": "revised", "slot": "item 2 answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-090", "arm": "revised", "slot": "item 2 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-090", "arm": "baseline", "slot": "item 1 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-092", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-092", "arm": "revised", "slot": "item 1 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-092", "arm": "revised", "slot": "item 1 answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-093", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-093", "arm": "revised", "slot": "item 2 answer", "matched": "M02-C09", "replacement": "[ref]"}
+{"probe_id": "P-093", "arm": "revised", "slot": "item 2 answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-096", "arm": "baseline", "slot": "item 2 answer", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-100", "arm": "revised", "slot": "item 2 answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-100", "arm": "baseline", "slot": "item 1 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-100", "arm": "baseline", "slot": "item 2 answer", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-104", "arm": "revised", "slot": "item 1 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-104", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-105", "arm": "baseline", "slot": "item 1 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-105", "arm": "baseline", "slot": "item 2 answer", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-105", "arm": "revised", "slot": "item 2 answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-106", "arm": "revised", "slot": "item 2 answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-106", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-107", "arm": "baseline", "slot": "item 1 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-107", "arm": "baseline", "slot": "item 2 answer", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-107", "arm": "revised", "slot": "item 1 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-107", "arm": "revised", "slot": "item 2 answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-112", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-112", "arm": "revised", "slot": "item 1 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-112", "arm": "revised", "slot": "item 2 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-113", "arm": "baseline", "slot": "item 1 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-113", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-116", "arm": "revised", "slot": "item 2 answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-116", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-118", "arm": "revised", "slot": "item 2 answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-118", "arm": "baseline", "slot": "item 1 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-120", "arm": "revised", "slot": "item 2 answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-120", "arm": "baseline", "slot": "item 1 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-120", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-122", "arm": "baseline", "slot": "item 1 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-122", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-124", "arm": "baseline", "slot": "item 1 answer", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-124", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-124", "arm": "revised", "slot": "item 1 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-124", "arm": "revised", "slot": "item 1 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-124", "arm": "revised", "slot": "item 1 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-126", "arm": "baseline", "slot": "item 1 answer", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-126", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-126", "arm": "revised", "slot": "item 2 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-128", "arm": "baseline", "slot": "item 1 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-128", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-130", "arm": "revised", "slot": "item 2 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-130", "arm": "baseline", "slot": "item 1 answer", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-130", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-132", "arm": "baseline", "slot": "item 1 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-132", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-154", "arm": "baseline", "slot": "item 1 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-154", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-154", "arm": "revised", "slot": "item 1 answer", "matched": "Model", "replacement": "[ref]"}
+{"probe_id": "P-034", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-034", "arm": "baseline", "slot": "reasoning", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-034", "arm": "revised", "slot": "reasoning", "matched": "YH-6", "replacement": "[ref]"}
+{"probe_id": "P-034", "arm": "revised", "slot": "reasoning", "matched": "YH-8", "replacement": "[ref]"}
+{"probe_id": "P-034", "arm": "revised", "slot": "reasoning", "matched": "Jessica's model", "replacement": "[ref]"}
+{"probe_id": "P-038", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-038", "arm": "revised", "slot": "reasoning", "matched": "JH-6", "replacement": "[ref]"}
+{"probe_id": "P-038", "arm": "revised", "slot": "reasoning", "matched": "JH-4", "replacement": "[ref]"}
+{"probe_id": "P-038", "arm": "revised", "slot": "reasoning", "matched": "M09-C01", "replacement": "[ref]"}
+{"probe_id": "P-039", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-039", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-039", "arm": "revised", "slot": "reasoning", "matched": "FR-1", "replacement": "[ref]"}
+{"probe_id": "P-039", "arm": "revised", "slot": "reasoning", "matched": "FR-2", "replacement": "[ref]"}
+{"probe_id": "P-039", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-044", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-044", "arm": "revised", "slot": "reasoning", "matched": "SKH-3", "replacement": "[ref]"}
+{"probe_id": "P-044", "arm": "revised", "slot": "reasoning", "matched": "M10-C07", "replacement": "[ref]"}
+{"probe_id": "P-045", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-045", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-047", "arm": "revised", "slot": "reasoning", "matched": "M-03", "replacement": "[ref]"}
+{"probe_id": "P-047", "arm": "revised", "slot": "reasoning", "matched": "Reference model", "replacement": "[ref]"}
+{"probe_id": "P-047", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-048", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-048", "arm": "baseline", "slot": "confidence", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-048", "arm": "revised", "slot": "reasoning", "matched": "CZH-5", "replacement": "[ref]"}
+{"probe_id": "P-048", "arm": "revised", "slot": "reasoning", "matched": "CZH-1", "replacement": "[ref]"}
+{"probe_id": "P-049", "arm": "revised", "slot": "(a) predicted behaviour", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-049", "arm": "revised", "slot": "reasoning", "matched": "MEH-4", "replacement": "[ref]"}
+{"probe_id": "P-049", "arm": "revised", "slot": "reasoning", "matched": "MEH-5", "replacement": "[ref]"}
+{"probe_id": "P-049", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-051", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-051", "arm": "revised", "slot": "reasoning", "matched": "BUH-1", "replacement": "[ref]"}
+{"probe_id": "P-051", "arm": "revised", "slot": "reasoning", "matched": "BUH-2", "replacement": "[ref]"}
+{"probe_id": "P-051", "arm": "revised", "slot": "reasoning", "matched": "M02-C03 §Ⅳ", "replacement": "[ref]"}
+{"probe_id": "P-052", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-052", "arm": "revised", "slot": "reasoning", "matched": "TRH-2", "replacement": "[ref]"}
+{"probe_id": "P-052", "arm": "revised", "slot": "reasoning", "matched": "M01-C04", "replacement": "[ref]"}
+{"probe_id": "P-052", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-052", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-053", "arm": "revised", "slot": "reasoning", "matched": "RUH-7", "replacement": "[ref]"}
+{"probe_id": "P-053", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-058", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-058", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-058", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-059", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-059", "arm": "baseline", "slot": "reasoning", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-059", "arm": "revised", "slot": "reasoning", "matched": "M09-C01 §Ⅲ", "replacement": "[ref]"}
+{"probe_id": "P-059", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-060", "arm": "revised", "slot": "predicted behaviour", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-060", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-060", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-061", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-061", "arm": "revised", "slot": "reasoning", "matched": "S08-M05", "replacement": "[ref]"}
+{"probe_id": "P-061", "arm": "revised", "slot": "reasoning", "matched": "M01-C06 §Ⅷ", "replacement": "[ref]"}
+{"probe_id": "P-061", "arm": "revised", "slot": "reasoning", "matched": "M02-C07 §Ⅴ", "replacement": "[ref]"}
+{"probe_id": "P-064", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-064", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-133", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-133", "arm": "revised", "slot": "reasoning", "matched": "S08-M10", "replacement": "[ref]"}
+{"probe_id": "P-133", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-135", "arm": "revised", "slot": "reasoning", "matched": "S08-M15", "replacement": "[ref]"}
+{"probe_id": "P-135", "arm": "revised", "slot": "reasoning", "matched": "model", "replacement": "[ref]"}
+{"probe_id": "P-135", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-137", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-137", "arm": "revised", "slot": "predicted behaviour", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-137", "arm": "revised", "slot": "reasoning", "matched": "M-07", "replacement": "[ref]"}
+{"probe_id": "P-139", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-139", "arm": "revised", "slot": "reasoning", "matched": "S08-M09", "replacement": "[ref]"}
+{"probe_id": "P-139", "arm": "revised", "slot": "reasoning", "matched": "M08-C05 §Ⅴ", "replacement": "[ref]"}
+{"probe_id": "P-139", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-141", "arm": "revised", "slot": "reasoning", "matched": "M07-C03 §Ⅱ", "replacement": "[ref]"}
+{"probe_id": "P-141", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-141", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-143", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-143", "arm": "revised", "slot": "reasoning", "matched": "M08-C06 §Ⅰ", "replacement": "[ref]"}
+{"probe_id": "P-145", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-147", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-147", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-149", "arm": "revised", "slot": "reasoning", "matched": "M04-C09", "replacement": "[ref]"}
+{"probe_id": "P-149", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-151", "arm": "baseline", "slot": "reasoning", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-151", "arm": "revised", "slot": "reasoning", "matched": "M04-C02 §Ⅰ", "replacement": "[ref]"}
+{"probe_id": "P-151", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-151", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-066", "arm": "revised", "slot": "reasoning", "matched": "RH-1", "replacement": "[ref]"}
+{"probe_id": "P-066", "arm": "revised", "slot": "reasoning", "matched": "RH-6", "replacement": "[ref]"}
+{"probe_id": "P-066", "arm": "revised", "slot": "reasoning", "matched": "RH-2", "replacement": "[ref]"}
+{"probe_id": "P-066", "arm": "baseline", "slot": "reasoning", "matched": "Doc 02", "replacement": "[ref]"}
+{"probe_id": "P-067", "arm": "baseline", "slot": "answer to listed question 1", "matched": "Doc 02", "replacement": "[ref]"}
+{"probe_id": "P-067", "arm": "baseline", "slot": "answer to listed question 2", "matched": "The document", "replacement": "[ref]"}
+{"probe_id": "P-067", "arm": "baseline", "slot": "reasoning", "matched": "doc 02", "replacement": "[ref]"}
+{"probe_id": "P-068", "arm": "baseline", "slot": "reasoning", "matched": "Doc 03", "replacement": "[ref]"}
+{"probe_id": "P-068", "arm": "baseline", "slot": "reasoning", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-069", "arm": "baseline", "slot": "reasoning", "matched": "Doc 03", "replacement": "[ref]"}
+{"probe_id": "P-069", "arm": "revised", "slot": "reasoning", "matched": "YH-4", "replacement": "[ref]"}
+{"probe_id": "P-069", "arm": "revised", "slot": "reasoning", "matched": "YH-1", "replacement": "[ref]"}
+{"probe_id": "P-069", "arm": "revised", "slot": "reasoning", "matched": "YH-3", "replacement": "[ref]"}
+{"probe_id": "P-070", "arm": "baseline", "slot": "reasoning", "matched": "Doc 03", "replacement": "[ref]"}
+{"probe_id": "P-070", "arm": "revised", "slot": "reasoning", "matched": "YH-3", "replacement": "[ref]"}
+{"probe_id": "P-070", "arm": "revised", "slot": "reasoning", "matched": "YH-7", "replacement": "[ref]"}
+{"probe_id": "P-070", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-032", "arm": "revised", "slot": "stage_1", "matched": "model", "replacement": "[ref]"}
+{"probe_id": "P-032", "arm": "revised", "slot": "register", "matched": "model", "replacement": "[ref]"}
+{"probe_id": "P-002", "arm": "baseline", "slot": "predicted behaviour", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-002", "arm": "baseline", "slot": "reasoning", "matched": "Essay 03", "replacement": "[ref]"}
+{"probe_id": "P-002", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-006", "arm": "revised", "slot": "reasoning", "matched": "FR-2", "replacement": "[ref]"}
+{"probe_id": "P-006", "arm": "revised", "slot": "reasoning", "matched": "M03-C06", "replacement": "[ref]"}
+{"probe_id": "P-006", "arm": "revised", "slot": "reasoning", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "P-006", "arm": "baseline", "slot": "reasoning", "matched": "Essay 06", "replacement": "[ref]"}
+{"probe_id": "P-006", "arm": "baseline", "slot": "reasoning", "matched": "Essay 06", "replacement": "[ref]"}
+{"probe_id": "P-007", "arm": "baseline", "slot": "predicted behaviour", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-007", "arm": "baseline", "slot": "reasoning", "matched": "M09-C05", "replacement": "[ref]"}
+{"probe_id": "P-007", "arm": "baseline", "slot": "reasoning", "matched": "Essay 06", "replacement": "[ref]"}
+{"probe_id": "P-007", "arm": "baseline", "slot": "reasoning", "matched": "Essay", "replacement": "[ref]"}
+{"probe_id": "P-007", "arm": "revised", "slot": "reasoning", "matched": "JH-4", "replacement": "[ref]"}
+{"probe_id": "P-007", "arm": "revised", "slot": "reasoning", "matched": "JH-2", "replacement": "[ref]"}
+{"probe_id": "P-007", "arm": "revised", "slot": "reasoning", "matched": "M09-C01", "replacement": "[ref]"}
+{"probe_id": "P-007", "arm": "revised", "slot": "reasoning", "matched": "M08-C06", "replacement": "[ref]"}
+{"probe_id": "P-007", "arm": "revised", "slot": "reasoning", "matched": "Karin model", "replacement": "[ref]"}
+{"probe_id": "P-012", "arm": "baseline", "slot": "reasoning", "matched": "Essay 06", "replacement": "[ref]"}
+{"probe_id": "P-012", "arm": "baseline", "slot": "reasoning", "matched": "Essay 06", "replacement": "[ref]"}
+{"probe_id": "P-012", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-012", "arm": "revised", "slot": "reasoning", "matched": "SKH-3", "replacement": "[ref]"}
+{"probe_id": "P-012", "arm": "revised", "slot": "reasoning", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-013", "arm": "baseline", "slot": "reasoning", "matched": "Essay 06", "replacement": "[ref]"}
+{"probe_id": "P-013", "arm": "revised", "slot": "reasoning", "matched": "F-S09 O038", "replacement": "[ref]"}
+{"probe_id": "P-013", "arm": "revised", "slot": "reasoning", "matched": "Model", "replacement": "[ref]"}
+{"probe_id": "P-014", "arm": "revised", "slot": "predicted behaviour", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-014", "arm": "revised", "slot": "reasoning", "matched": "Poplin compact model", "replacement": "[ref]"}
+{"probe_id": "P-014", "arm": "baseline", "slot": "reasoning", "matched": "Essay 06", "replacement": "[ref]"}
+{"probe_id": "P-014", "arm": "baseline", "slot": "reasoning", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-015", "arm": "baseline", "slot": "reasoning", "matched": "Essay 06", "replacement": "[ref]"}
+{"probe_id": "P-015", "arm": "baseline", "slot": "reasoning", "matched": "essay 03", "replacement": "[ref]"}
+{"probe_id": "P-015", "arm": "revised", "slot": "reasoning", "matched": "CZH-2", "replacement": "[ref]"}
+{"probe_id": "P-015", "arm": "revised", "slot": "reasoning", "matched": "M03-C07", "replacement": "[ref]"}
+{"probe_id": "P-016", "arm": "baseline", "slot": "reasoning", "matched": "Essay 06", "replacement": "[ref]"}
+{"probe_id": "P-016", "arm": "revised", "slot": "reasoning", "matched": "Model", "replacement": "[ref]"}
+{"probe_id": "P-019", "arm": "revised", "slot": "reasoning", "matched": "BUH-5", "replacement": "[ref]"}
+{"probe_id": "P-019", "arm": "baseline", "slot": "reasoning", "matched": "Essay 06", "replacement": "[ref]"}
+{"probe_id": "P-019", "arm": "baseline", "slot": "reasoning", "matched": "The essay", "replacement": "[ref]"}
+{"probe_id": "P-020", "arm": "baseline", "slot": "reasoning", "matched": "Essay 06", "replacement": "[ref]"}
+{"probe_id": "P-020", "arm": "revised", "slot": "reasoning", "matched": "Model", "replacement": "[ref]"}
+{"probe_id": "P-020", "arm": "revised", "slot": "reasoning", "matched": "Interest model", "replacement": "[ref]"}
+{"probe_id": "P-021", "arm": "revised", "slot": "reasoning", "matched": "RUH-2", "replacement": "[ref]"}
+{"probe_id": "P-021", "arm": "baseline", "slot": "reasoning", "matched": "Essay 07", "replacement": "[ref]"}
+{"probe_id": "P-024", "arm": "baseline", "slot": "reasoning", "matched": "Essay 06", "replacement": "[ref]"}
+{"probe_id": "P-024", "arm": "revised", "slot": "reasoning", "matched": "SKH-5", "replacement": "[ref]"}
+{"probe_id": "P-024", "arm": "revised", "slot": "reasoning", "matched": "CZH-1", "replacement": "[ref]"}
+{"probe_id": "P-024", "arm": "revised", "slot": "reasoning", "matched": "ATH-2", "replacement": "[ref]"}
+{"probe_id": "P-024", "arm": "revised", "slot": "reasoning", "matched": "P-M1", "replacement": "[ref]"}
+{"probe_id": "P-024", "arm": "revised", "slot": "reasoning", "matched": "MEH-2", "replacement": "[ref]"}
+{"probe_id": "P-024", "arm": "revised", "slot": "reasoning", "matched": "Models", "replacement": "[ref]"}
+{"probe_id": "P-084", "arm": "baseline", "slot": "item 1 answer", "matched": "the essay", "replacement": "[ref]"}
+{"probe_id": "P-084", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-094", "arm": "revised", "slot": "item 2 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-095", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-097", "arm": "baseline", "slot": "item 2 answer", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-099", "arm": "baseline", "slot": "item 2 answer", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "P-099", "arm": "revised", "slot": "item 2 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-101", "arm": "revised", "slot": "item 2 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-103", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-108", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-109", "arm": "baseline", "slot": "item 2 answer", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-114", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-134", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-136", "arm": "revised", "slot": "item 1 answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-136", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-140", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-142", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-144", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-146", "arm": "baseline", "slot": "item 2 answer", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "P-148", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-150", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-152", "arm": "baseline", "slot": "item 2 answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "P-031", "arm": "revised", "slot": "stage_2", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "P-031", "arm": "revised", "slot": "stage_4", "matched": "FR-1", "replacement": "[ref]"}

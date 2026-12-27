@@ -1,0 +1,76 @@
+---
+title: "A Certain Dark Side ITEM — Kinuhata@V03 · evidence ledger"
+artifact_id: ITEM_KINUHATA_V03_EVIDENCE
+artifact_type: character_evidence_ledger
+series: a-certain-dark-side-item
+version: "1.0"
+status: active_provisional
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+authority_generation: ITEM-LN-01
+authority_scope: "Diagnostic retrieval for the model at Kinuhata@V03 · Japanese LN V01–V03 · provisional"
+source_boundary: "Japanese Dengeki Bunko LN V01 through V03 only. See ITEM_SOURCE_REGISTER.md."
+basis_commit: "95709765b7489de0e255aed89e1b34c92831ed15"
+canonical_home: series/a-certain-dark-side-item/models/ITEM_KINUHATA_V03_EVIDENCE.md
+created: 2026-12-26
+last_updated: 2026-12-26
+recommended_reasoning_class: DEEP_SYNTHESIS
+subject: "Kinuhata Saiai"
+discovery_subject_id: null
+state: "Kinuhata@V03"
+continuity: "Japanese Dengeki Bunko ITEM novels registered in ITEM-LN-01"
+temporal_boundary: "V01 opening through V03 coda. Earlier scenes are dated history."
+model_version: "1.0"
+inspection_lanes: [japanese_prose, xhtml_typography]
+excluded_evidence: "Outside the registered narrative, later observations, other portrayals, author commentary, performed voice and synthetic outputs. No visual premise needed for these rules."
+do_not_use_as_literary_evidence: true
+---
+
+# Kinuhata@V03 · Being wanted and being useful
+
+Provisional retrieval sample for the [operational model](ITEM_KINUHATA_V03_MODEL.md) and its [literary basis](../characters/ITEM_KINUHATA_MONOGRAPH.md) at the Git input above. The [source register](../ITEM_SOURCE_REGISTER.md) identifies the Japanese witnesses. Vnn/mm.p gives volume, spine member and paragraph. Reopen the corresponding [reading](../CURRENT_STATE_AND_CORPUS_MAP.md#volume-checkpoints) and [dated corrections](../ITEM_MISSION_AND_PAGE_LEDGER.md) before revising a reading. No generated outcome supplies an observation.
+
+Each ID identifies an occasion or a connected sequence. A reprise or another view of the same event adds no independent trial. O marks ordinary situations, C a crisis or dangerous task. The code after it identifies access. DS is printed speech, DB presented behavior, NI represented thought or feeling. These are DIRECT_OBSERVATION of presentation. A stated reason or claim, another person’s account (RB) and an institutional judgment (OS) remain SOURCE_ATTRIBUTED. INF marks ANALYTICAL_INFERENCE. The quoted words are Japanese with adjacent glosses. Unless a role is specified, voluntary choices concern the named subject as herself. Capitalized preference terms follow [§6.3](../../../governance/source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md#63-ordinary-life-and-personal-preference). Blank opportunities confer no preference.
+
+## Occasions
+
+| ID and access | Situation, audience and then-current state | Action, attributable reason or limit | Japanese witness |
+| --- | --- | --- | --- |
+| K01 C · OS RB | Cold storage, discussed in her absence | Dark May record describes acquired calculations, automatic protection and altered speech under extreme excitation. Mugino identifies a use for Kinuhata as a shield and an alternative use for Kuroyoru Umidori as a suspect. No demonstrated knowledge by Kinuhata of that sorting. | V01/02.123–165, V01/04.26–31 |
+| K02 C → O · DS DB NI | Awake, needs lodging and identity papers, Mugino asking how freedom tastes | 「超悪くないです」 (Really quite good, literally super not bad). Senses a change of rules beyond subsistence. Smiles. Her dependence remains real. The later recollection belongs to this occasion. | V01/02.189–207, V03/08.632–636, V03/08.648–651 |
+| K03 O · DS DB NI | Frenda and Takitsubo supplying clothes | EXPLICIT_PREFERENCE against fluttering material. Fear of tearing the expensive clothes constrains resistance. Objects to losing washing instructions with the tags. The dress and leggings seem to fit. The expedition is largely imposed. Stable style UNKNOWN. | V01/05.67–126 |
+| K04 O within C · DS | First real cinema visit with ITEM, later explanation to Mugino | Brushes off Hanano's question there. Complains of the intrusion of work later. Remembers earlier laboratory screenings, suspects hidden conditioning. Unproved. | V01/05.209–212, V01/07.78–87 |
+| K05 C · DS DB | Recruit competition, then assigned a role and facing Kōzaku Mitori | Says menial work would suffice for food, clothing and shelter. Asks what she should do. Interposes her body for Takitsubo, invoking the assignment. Threat mixes politeness with rough forms. Interposes again, staggering after a kick. | V01/05.271–276, V01/05.337–343, V01/05.407–410, V01/05.454–458, V01/05.499–506 |
+| K06 C · DB DS | Mugino presses two recruits to torture a captive | Participates with Hanano Chōbi. The intensifier favors Kinuhata as the speaker claiming they have to keep the man alive. No allocation of individual injuries. | V01/05.628–671, V01/07.143 |
+| K07 O · DS DB | Mugino encounters her after an overnight program | EXPLICIT_PREFERENCE for specialist theaters despite a good screen at home. Calls the intrusion of work at K04 a disappointment. Explains an obvious package drop as a possible desire for an incident on the client's part. Unconfirmed. | V01/07.78–101 |
+| K08 C · DS DB | Hanano, the apparent new recruit, has asked to be rescued | Climbs about twenty-eight floors, pulls her out by force and reminds her of her own request. Armor available. | V01/07.198, V01/07.284–289, V01/07.293–299 |
+| K09 O · DS DB | At lunch with the others, then outfitting a junior | SITUATIONAL_CHOICE of a garlic-free vegetable dumpling set as a test of the shop. An angry retort about body comparison gets the same association with the first-ranked esper as the earlier threat. Invokes tradition to impose a fitting on Hanano despite a limit on spending. | V01/07.313–326, V01/07.375–388 |
+| K10 C · DS DB | Frenda saves her from Waniguchi Nokoba, then lecturing puts Frenda in danger | Returns rescue and rebuke. Objects to a theory about Ibotanokikōji Kaede which leaves a microphone unexplained. Applies machine oil against a joint lock but neglects other uses of leverage despite contrary evidence. | V01/07.827–852, V01/07.868–887 |
+| K11 O amid C · DS NI DB RB | Avoiding home after the loss of Hanano | Again says subsistence would suffice. Defends the artistic value of accidental failure. Takitsubo hears distress. Turns toward home before articulating a personal reason to act. Later sees how badly she read Mugino's response. | V01/08.97–125, V01/08.143–175, V01/08.191–209 |
+| K12 C · DS DB | Mugino allows mourning leave, then confronts a woman they take for the broker | Drops the suffix after noticing solicitude. Mugino approves. Agrees the alleged Sixth probably bluffed, citing lack of reprisals. Proposes to use a tank for cooling and makes her own charge against the apparent broker. Untagged turns and reader access to the operator cannot establish her subsequent knowledge. Familiarity in address persists. | V01/11.43–65, V01/11.104–132, V01/12.4–5, V01/14.1–46, V01/14.69–85, V02/04.148, V02/08.249–255 |
+| K13 C → O · DS DB | Frenda catches her above the street. Later a dispute about age | A question about equipment. Once on the ground, enthusiasm for vacuum tubes for an imagined home theater. Compares her age to that of Kanō, approximately ten. Frenda makes a separate category for killers. | V02/02.62–75, V02/02.91–97, V02/02.144–146 |
+| K14 O, C · DS DB | Group dinner and the attack that follows | SITUATIONAL_CHOICE of sweet sauce. Receives a towel in flight and later carries an unconscious Mugino. | V02/04.145–155, V02/04.276–277, V02/04.434 |
+| K15 O · DS DB | Takitsubo discussing ability and privilege | Calls herself 「量産品」 (a mass-produced article). Responds to exaggeration about the potential of nitrogen. Objects to reserved access even while benefiting. | V02/06.15–45 |
+| K16 C · DS DB RB | Planning entry to a casino with the team | Dislikes elaborate deception. Objects to a comparison with public officers. Volunteers on grounds of risk and armor. Requests retirement of 「新入り」 (newcomer) after work. Frenda describes an electrical vulnerability and coaches her, then offers a story about a weapon. Kinuhata believes it. Frenda later cites that as her reason to accompany her. | V02/02.192–196, V02/06.259–289, V02/06.293–322, V02/06.680–683 |
+| K17 C · DS DB NI | Undercover at the gate and in an interview with Kawazakana | Invents a contact called Kinoshita. Claims Level 0 and thinks of a vanished enthusiast for disguises. Frenda feeds a card answer. Imitates Kawazakana's laugh. Hanano's introduction and disguise are suggestive. The thought and later bad memory of makeup leave the identity unstated. | V01/05.175–190, V01/07.284–295, V02/06.345–365, V02/06.371–402, V02/06.420–439, V02/06.1110–1111 |
+| K18 C · DS DB | Assigned the name Haruka and required to change | IMPOSED_CONDUCT in role. Insists that the cameras be interrupted even at operational risk. | V02/06.454–466 |
+| K19 C · NI DS DB | Kawazakana orders disposal of a captive, the investigator Yamagami Erina | Objects inwardly to killing a civilian to protect herself. Removes the gag before the data exchange gives her a justification. Wants a molar. Inflicts dental damage of uncertain extent to fake a death. Threatens and releases Yamagami. Frenda and Takitsubo advise. Thinks the girl should be clear. Later survival evidence is separate. | V02/06.509–567, V02/06.568–646, V02/06.687, V02/06.839, V03/04.213–214, V03/06.282–283 |
+| K20 C · DS DB NI | Same venue. Protects Frenda. Kubota the manager claims coercion | Shoots Kawazakana before Frenda fires. After Mugino kills Kubota, makes a grim joke of his last words. Checks on Frenda, presses to attack the crowd to stop renewed exploitation. Exempts her ally. Complains about aim, uses a table against armed staff and kicks a machine into a fleeing woman's back. Requests destruction of funds. Later wants a list circulated. Delivery unknown. | V02/06.737–801, V02/06.830–839, V02/06.929–934 |
+| K21 C → O · DS DB NI | Frenda has praised film technicians during the fighting | Embraces a protesting Frenda. Claims the trick that gets Sawaki shot owes nothing to movies. On the ride Frenda asks by name if she is hurt. Silence, Frenda's look, Kinuhata's chuckle and Frenda's question. Shared laughter in memory belongs to the same exchange. | V02/06.802–824, V02/06.855–860, V03/08.653–655 |
+| K22 C · DS DB NI | Stadium, Mitsuari Ayu posing as Shokuhō Misaki | Tests the crowd's warmth, the enemy's actions and Takitsubo's change of subject. Recognizes Frenda's lesson. Exposes a bluff, learns a name, cautions against abrupt release of Mugino. Demands proof no spectators were hurt during evacuation, threatens a beating and is unsure where her own concern comes from. | V02/06.293–302, V02/06.1040–1054, V02/06.1073–1138 |
+| K23 O · DS DB | Earlier roles reversed, drying Takitsubo | ACCOMMODATION explicitly described as returning a favor. The visible pleasure is Takitsubo's. | V02/08.430–439 |
+| K24 C · OS NI DB DS | Late August. External assessment and Kinuhata's private reaction to contact with a child | An observer of uncertain identity questions her education and sees room for improvement. Kinuhata acknowledges help but questions Frenda's exposure of her face. Her own part is done. She doubts her fine work. No verification here or evidence of what she would do to the witness. | V03/02.6–33, V03/03.29–31 |
+| K25 O across tasks · DS DB NI | Frenda recommends a screen for a film with demanding color. Takitsubo twice uses a popcorn analogy | Takes notes. Questions Frenda's criteria for a café. Frenda gets the choice. Defends even cinema popcorn. Follows a channel on minor films. Later regrets a missed rewatch. REPEATED_VOLUNTARY_CHOICE of cinema as a pursuit with K07. No attendance confirmed for the recommended screening. | V03/04.353–375, V03/06.225, V03/06.296, V03/06.548–550, V03/08.682–686 |
+| K26 C · DB | Kitchen, fighting armed musicians, Frenda nearby | Frenda helps her out of danger. Takes the opportunity to kill the isolated drummer Amamo using an oven. Contrast K19. | V03/04.99–100, V03/04.469–482, V03/04.525–528 |
+| K27 O within C · DS RB | Planning with Frenda | Questions the strength of proposed equipment. Concern for subordinates is Frenda's reading. Her choice of middle school in reply to a proposal is SITUATIONAL_CHOICE about a proposed record. No enrollment shown. | V03/05.370–388 |
+| K28 O · DS DB | Exhausted, with team at breakfast and waiting for laundry | Uses Takitsubo's jacket as a pillow. Claims credit for providing the laundry site in a discussion about who must stay awake. Asks for talk to keep her up. Objects to heavy breakfast on another occasion. Actual order and settled diet UNKNOWN. | V03/04.16–28, V03/06.132–147 |
+| K29 C · DB DS NI | Assigned to protect Takitsubo against the detective Shiratori Okibi | Interposes herself between Mugino and the wolf Rōzeki. Loses her hold. Draws Takitsubo away. After a breath, directs Takitsubo behind her. Takitsubo refuses, drives the wolf off and calls for vigilance. | V03/06.716–725, V03/06.761–762, V03/06.781–815 |
+| K30 C · DB DS INF | Same fight, drone lunges at Takitsubo | Repeats order to get behind her. Tries to strike, stiffens, then a crack. Likely electrical failure consistent with Frenda's warning. No contact confirmed. Takitsubo lifts her. Takitsubo's subsequent question about Hanano supplies no direct knowledge for Kinuhata. | V02/06.275–283, V03/06.847–886, V03/06.914–930 |
+| K31 C · NI DS DB | Holding an unconscious Mugino beyond easy reach of Frenda and of the hostage Takitsubo | Having earlier broken ice for an escape, now doubts the floor will hold. Considers a hostage tactic. Surprised by her own refusal. Remembers why she was rescued. Yamada Coyote suggests flight alone. Wishes the original three could save themselves by abandoning her. K02 and K21 return. Loses her sense of invincibility. | V03/08.109–115, V03/08.556–629, V03/08.632–660 |
+| K32 C · DS DB NI | Same crisis. Inoue Fox denies that criminals can keep promises | Insists she cannot betray chosen insiders. Notices tears. Gets a smile from Takitsubo, later explicitly distinguished from resignation. The threat turns on Kinuhata and Mugino. The leader answers her outcry, invoking family. How much she heard remains open. | V03/08.661–699 |
+| K33 C · DB | After battle, defeated opponents | Takes Mugino's wrist as the leader is about to fire. Her influence on the decision is a possibility among several. No settled motive for the gesture. | V03/08.767–802 |
+
+## Acceptance and limits
+
+The independent recheck accepted the distinctions between competing protective duties, the time of intervention and the justification offered for it, belief and verification. The wording at K13 and K22 specifies the imagined home theater and absence of harm during evacuation. No assumptions about completed evacuation or later safety. See the [independent review](ITEM_KINUHATA_V03_MODEL.md#independent-review) for the shared §15.6 check and disposition of each rule. The principal accepts this provisional ledger only at the registered boundary. Reopen on a locator correction, a material change in attribution or an admitted successor state.

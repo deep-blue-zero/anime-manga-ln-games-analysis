@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 10
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E20 full-motion audit including Luo Li/Original Nice and Luo Tong sacrifice/rage sequences
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register, direct Mandarin WEB E13 and E14 checks in TBHX-AV-E13-001; E20 full-motion audit including Luo Li/Original Nice and Luo Tong sacrifice/rage sequences, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH07
@@ -68,13 +68,18 @@ primary_episode_artifacts:
 - TBHX_V2_E19_DEEP_READING.md
 - TBHX_V2_E20_DEEP_READING.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-08-17
+last_updated: 2026-12-27
+revision: AV-2026-12-27G
 ---
 
 # Luo Li: Cuteness, Technology, Grief, and Self-Authorship
@@ -83,14 +88,16 @@ last_updated: 2026-08-17
 
 This is the fifth numbered Phase-3 character and relationship specialist synthesis in the *To Be Hero X* V2 corpus. It treats **Luo Li (罗莉)** not as a generic “cute girl who proves she can be strong,” but as one of the season’s most precise tests of how **appearance, evidence, technology, family, public image, grief, and institutional capture** interact.
 
+**Revision AV-2026-12-21E.** [The E13–14 evidence review (RL1–29)](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) supplies the WEB seconds W, frame tests, spoken turns, translation variants and limits for the revisions below. The earlier readings retain the perspective available at their original dates.
+
 The primary source spine is deliberately concentrated:
 
-- **E13** establishes appearance as an evidentiary override, Luo Li’s refusal of aesthetic self-erasure, the self-designed `英雄人设` / hero persona, the double function of her suit, her collaboration with Wang Nuonuo, and the first articulation that `力与美`—strength and beauty—can coexist in one designed form.
-- **E14** subjects that counter-image to real danger, confirms action-grounded recognition, introduces Project Zero and extraterrestrial material as a local Trust/Fear-law exception, and moves Luo Tong from static paternal classification toward partial evidence-based recognition.
+- **E13** gives Luo Li three attempts to get her point across. She lets people see her work, decides she needs a new `英雄人设` / hero persona and finally works with someone who can show her a design she could not have specified at the mirror.
+- **E14** tests the equipment in a fight. Nuonuo calls her a real hero. Her father apologizes and asks how she could hold what she shows him. The audience for his technical explanation is much smaller than the group summoned to hear about Project Zero.
 - **E15** places Luo Li inside Ghostblade/Wang Yi’s family problem. Her visible, talkative, mechanically expressive hero grammar becomes a formal opposite to his silence, concealment, and unilateral observation; her friendship with Nuonuo becomes evidence that a daughter is a changing person rather than a fixed object of paternal knowledge.
 - **E16** exposes surveillance, paternal absence, comparative family wounds, and the fact that both Luo Li and Luo Tong know their relationship has been damaged by insufficient shared time. Fear synchronizes those existing wounds rather than inventing them.
 - **E19** makes Luo Li’s engineering materially more sophisticated, sharpens Luo Tong’s contradiction between praising her future and restricting her present, converts friendship into consensual rescue infrastructure through the transmitter, and states Luo Tong’s technocratic hope that objective science can replace volatile human subjectivity as the governor of Trust and Fear.
-- **E20 plus the motion audit** supplies the decisive culmination: Luo Li’s armor interposes against Original Nice, reduces/cancels his power, reads intense `敌意` / hostility beneath a polished public hero image, carries Luo Tong’s science into direct protection, survives his death while he shields Nuonuo, and then loses the controlled heroic image itself in grief-triggered feral violence. The credits place her at Luo Tong’s grave and then immediately show FOMO turning the language of her self-authorship into platform branding.
+- **E20** brings Luo Li between Original Nice and two people he threatens. She credits her system with detecting his hostility and her armour with reducing his strength. The attack on the researchers, her father's death shielding Nuonuo, her own violence, mourning and FOMO's circulation of her image change what that achievement can mean. Read [R5, R10–13, R15, R17 and R21–24](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) with E19–20 and the motion audits.
 
 The mature synthesis therefore has to preserve several distinctions simultaneously:
 
@@ -113,7 +120,7 @@ The governing thesis is:
 
 E13’s most important formal fact arrives before Luo Li explains anything about herself.
 
-She completes a difficult exercise. The scene first gives the viewer **evidence**: repetition count, exertion, physical completion. Only after that do nearby men notice her appearance and ask whether the cute, young-looking girl can even perform the task the episode has just shown her performing.
+We see exercise in progress and hear the count reach fifty. The coach says she's met the standard. Four men have had a chance to watch. When the hat comes off and the hair falls free, the question becomes whether a girl who looks like this can even pull the bar. The hand is still on it (E13 W34–70, RL1).
 
 This creates the central social mechanism of her arc:
 
@@ -123,17 +130,21 @@ This creates the central social mechanism of her arc:
 → `prior evidence is discounted`
 → `Luo Li must re-establish the competence already demonstrated`.
 
+That last task gets harder as they look. At W63.500 the wrist most likely reads 14. An 11 is there for about an eighth of a second near W64.3. The display passes through 10 and holds on 9 with a high chirp. The flattening we can measure happens within the **next** shot of the arm. Her account of getting weaker in the rain (W421.500, RL3) makes an unusually good case for social judgment making a physical difference. Fatigue remains a possible contributor. The sound doesn't mark each change, and we can't assign one point to one spectator.
+
 The problem is not invisibility. Luo Li is looked at constantly. The problem is that she is **seen too quickly**.
 
 This distinction matters because the obvious solution to invisibility would be “become more visible.” Luo Li instead has to intervene in the **order of legibility**. The world already reads her. It simply allows one visible category to become overcomplete.
 
 E13 names the problem through the idiom `以貌取人`—judging people by appearance—and later through Nuonuo’s institutional formulation:
 
-> `给人的第一印象往往会代替简历`
+> `有时候 / 给人的第一印象往往会代替简历`
 >
-> **A person’s first impression often replaces the résumé.**
+> **There are times when first impressions routinely take the place of a résumé.**
 
 Luo Li’s body substitutes for evidence of heroic capacity. Nuonuo’s appearance substitutes for documentary evidence of technical qualification. Their problems are not identical, but they share a social decision rule: visible surface is allowed to answer questions that should require additional evidence.
+
+Listen to `有时候` coming just before `往往` (W1068.792–1072.500, RL8). Nuonuo is going to tell a story about a hiring decision that had to be made twice. Had first impressions always prevailed she might still be working at reception.
 
 Luo Li’s suit is her first mature response. It does not eliminate representation. It constructs another representation deliberately.
 
@@ -149,7 +160,7 @@ First see rescue. Then see the small body inside the armor.
 
 First receive evidence. Then interpret appearance.
 
-The season will later make this principle harder. By E20, Luo Li’s own machine reads intense hostility beneath Original Nice’s immaculate public hero presentation. What began as a teenage argument about being underestimated becomes a system-level epistemic rule:
+By E20 Luo Li credits her own machine with detecting intense hostility beneath Original Nice's immaculate public presentation. Her early objection to being underestimated has consequences for the design of a protective system.
 
 > **surface legibility and moral reality can diverge so strongly that a protective system must be able to read beyond the socially authorized image.**
 
@@ -159,7 +170,7 @@ The season will later make this principle harder. By E20, Luo Li’s own machine
 
 The word `可爱` / cute carries an unusual burden around Luo Li because the series refuses to make every use of it malicious.
 
-Her mother calls her cute out of unmistakable affection. She preserves childhood video, remembers Luo Li’s first hero declaration, delights in her daughter, and imagines herself as Luo Li’s first supporter. Da Xiong recognizes her inventions as impressive before also describing her as cute. Nuonuo’s first “such a cute girl” response after rescue is appreciative rather than contemptuous.
+Her mother asks for a second take and years later still has the video. Da Xiong can admire her ingenuity and doubt she fits people's image of a hero. Nuonuo examines the equipment and **then** marvels at the cute girl inside. Listen to the last two and the men from the gym over the same rooftops (RL5, W744.5–754). Luo Li has good reason to hear a single objection. The three speakers mean very different things.
 
 If the analysis treated every compliment as violence, it would flatten the source.
 
@@ -168,10 +179,10 @@ The more exact problem is **category saturation**.
 Luo Li hears variations of the same description from:
 
 - gym spectators who doubt capability after capability has already been demonstrated;
-- peers whose attraction reroutes a heroic intervention into a romance story;
+- a bully who says he was trying to attract her attention all along. Even when the device compels him to bow, he can use the posture to present a love letter (W337–349, RL3)
 - Da Xiong when she asks whether her appearance is compatible with becoming a hero;
 - her mother, whose loving language still preserves a childhood image around a sixteen-year-old;
-- Nuonuo immediately after Luo Li has protected her.
+- Nuonuo, who thinks she's paying a compliment and apologizes when Luo Li goes quiet.
 
 The adjective may be true. The social inference built from it is the problem.
 
@@ -206,6 +217,8 @@ In Union Year 28, a child Luo Li watches Queen explain why she intends to become
 >
 > **When I grow up, I want to be a hero too.**
 
+RL2, W170–241. The cut into Luo Li's home keeps the demand for guidance while shortening the explanation of how hard it would be to provide. We hear a stammer, a breath and the girl telling us what she wants to be. At her mother's urging she squares up and does it again for the camera. The earlier certainty that follows the teenager upstairs is already a performance for someone she loves. We can't time the birth of this wish from its repetition.
+
 This scene matters after Specialist 09 because it supplies a positive version of symbolic influence.
 
 Queen’s image matters. The public speech matters. A powerful woman occupying heroic and political space matters. Luo Li later explicitly measures the problem of her own appearance against the hero future Queen made imaginable.
@@ -237,7 +250,7 @@ Luo Li’s own later public image will face the same test. If another girl event
 
 ---
 
-## 4. The almost-haircut: refusal comes before reclamation
+## 4. At the mirror
 
 The strongest corrective to a simplistic “cute pride” reading is Luo Li’s near-assimilation scene.
 
@@ -255,17 +268,9 @@ Her decisive response is negative rather than celebratory:
 >
 > **Why should I be the one who gives in?**
 
-She likes long hair. Being small is not a wrongdoing. She asks why she should be the one required to change.
+Some fine strands have fallen by her shoes. The thick lock is still there as she lets the scissors go. Hear the clatter, then her protest. Long hair **and pink**, the stature she has no obligation to change, and then, even as the news starts to break up her reflection, `我一定要找到力与美兼得的办法`. She's going to find a way to have both strength and beauty (W439–459, RL3).
 
-That language matters because dignity often appears first as a boundary:
-
-> **I may not yet possess a complete positive theory of who I want to become, but I know that your stereotype is not entitled to demand my self-erasure.**
-
-This parallels the wider V2 personhood principle established in other arcs. Refusal can be legitimate before a person possesses a complete alternative life plan.
-
-For Luo Li, the positive synthesis—strength and beauty, technology and cuteness, expressive femininity and serious heroism—emerges later through design and action. The ethical foundation comes first:
-
-> **she will not mutilate her preferences to make prejudice easier to obey.**
+She can set a condition on a future design before she has the least idea how to meet it. Notice how little time separates the question of why she should have to submit from the statement of what she wants. The refusal and the positive aim belong to the same encounter with herself. The solution will take more than one person.
 
 ---
 
@@ -280,6 +285,8 @@ She declares that she will create a battle suit for herself and:
 > **create an entirely new hero persona/image**
 
 in order to break prejudice.
+
+The model on hand is a man who seems to have lost his audience. The news has told us about FOMO and Shindig's split. Luo Li fits his round helmet between her hands on the screen. Her own face appears inside it. The edit allows a debt to him even here (RL3–4, W461–522). In the next scene we hear one sentence over a succession of journeys across her mother's living room. The sentence makes a single act of willing out of who knows how many evenings of work.
 
 This is one of the strongest demonstrations in *To Be Hero X* that construction does not settle legitimacy.
 
@@ -302,14 +309,7 @@ The relevant ethical questions become:
 
 Luo Li’s E13 suit is comparatively legitimate because it is **counter-rhetoric**. A prior image has already been imposed—cute, small, unserious, incapable. She constructs a second image to prevent the first from exhausting interpretation.
 
-The suit says, before she has to argue verbally:
-
-> there is a hero here;
-> there is engineering here;
-> there is danger-response capacity here;
-> there is someone whose small body does not preclude force.
-
-That is not pure self-expression. It is strategic communication inside an unequal field of interpretation.
+A landing, a pair of eyes in lights and a set of mechanical limbs ought to tell anyone watching that someone capable of answering a threat has arrived. Whether that person is a hero is precisely what Luo Li still has to explain. The woman already fleeing one stranger has good reason to want an answer from the next.
 
 The distinction becomes especially clear beside Lucky Cyan. Qīng’s public image also uses real traits, but much of its coherence is selected and circulated by institutions around her. Luo Li begins from the opposite direction: she deliberately chooses a visible rhetoric that will let her contest a socially prior label.
 
@@ -323,13 +323,7 @@ The season’s broader image ethic is therefore:
 
 Luo Li’s self-authored armor is not a simple celebration of transparency.
 
-It retains:
-
-- long pink hair;
-- a small body;
-- white, green, and pink technological surfaces;
-- rounded mechanical forms;
-- expressive digital eyes rather than a grim faceless military silhouette.
+There are the rabbit ears, pink accents and a little face in lights. Under the helmet her long pink hair and small stature are still her own. The two faces sometimes appear together. At E14 W721.667–722.417 one smile seems to become the other. When the laboratory leaks, the same luminous mouth holds its little curves through a warning (RL17, RL24). We can't simply read off her mood.
 
 She refuses the assumption that serious heroism requires visual masculinization.
 
@@ -337,7 +331,7 @@ But the helmet also conceals her face.
 
 This is analytically important.
 
-When she first protects Nuonuo, the armor lets Luo Li enter the scene through a hero grammar. She can say that she is the hero who came to protect her and direct Nuonuo behind the armored body. Only after the heroic function has already been demonstrated does Nuonuo discover the cute sixteen-year-old inside.
+The armour also gives Nuonuo quite a fright. She has been running away from one stranger. Why should she welcome a second? Luo Li has to explain she's a hero here to protect her, then ask her to get behind her. Nuonuo does. The helmet comes off **during** the fight. Nuonuo has already called for help on their behalf (W566–582, 638–646, 666–680, RL4–5). The girl in the suit is herself in real danger.
 
 The mask therefore does not simply hide the “real” person.
 
@@ -351,35 +345,17 @@ That does not make anonymity automatically emancipatory. A concealed face can al
 
 ---
 
-## 7. `力与美`: strength and beauty are first solved as a design problem
+## 7. `力与美` at the workbench
 
-Nuonuo’s technical collaboration with Luo Li produces the first explicit synthesis of the episode’s false opposition:
+Luo Li recognizes the form she wanted as soon as someone shows it to her. She also says who designed it.
 
-> `力与美两者可以兼顾的造型`
+> `谢谢你的新设计 / 让我见识到了力与美两者可以兼顾的造型`
 >
-> **a form in which strength and beauty can both be achieved.**
+> Thank you for your new design. You've shown me a form that allows for both strength and beauty.
 
-The wording is significant because it emerges from engineering work.
+**Luo Li to Nuonuo**, W1044.958–1048.333 (RL7). The word `兼顾` is a fine choice for the second encounter with the idea. Both demands can be taken into account in one design. The word at the mirror was `兼得`, to get both. There is a real addition here to what she knew about possibilities.
 
-The episode does not suddenly ask Luo Li to deliver a manifesto that “cute is strength.” Instead, two technically competent women discover that the apparent opposition can be solved in the material design of an object.
-
-This keeps the conclusion grounded.
-
-Strength and beauty can coexist because:
-
-- mass can be distributed;
-- structure can be reinforced;
-- interfaces can be redesigned;
-- form can communicate without sacrificing function;
-- aesthetic selection need not be mechanically useless.
-
-The body-level and identity-level implications follow from this technical insight rather than replacing it.
-
-Luo Li’s later suit demonstrates the same principle. Its bright, expressive aesthetics do not prevent it from carrying real protective and nullifying functions.
-
-The deeper point is not that femininity possesses mystical combat value. It is that **there is no technical necessity requiring the strong body, strong machine, or serious hero to abandon beauty in order to count as functional**.
-
-This protects the analysis from turning one stereotype into another.
+Nuonuo laughs and calls this a return of the favour. She has already addressed appearances in Da Xiong's prototype and faults in its electronics in much the same breath. The two women have declined his offer. We see a strip that looks like scrap to one of them, a mechanical grip, wires, panels, the work of hands. Nuonuo reports the signal restored. The pink ears were there long before these improvements. The story makes room at once for invention, appropriation of found advantages and the specific debt of one engineer to another. There is no view adequate to infer a particular redistribution of mass or a complete assembly sequence.
 
 ---
 
@@ -387,7 +363,7 @@ This protects the analysis from turning one stereotype into another.
 
 Wang Nuonuo is crucial precisely because she does not recognize Luo Li perfectly from the beginning.
 
-Immediately after rescue she reproduces the same “cute girl” framing Luo Li resents. Her intent is appreciative, but intent does not eliminate the pattern. E13 therefore refuses the comforting idea that the “right friend” simply sees the whole person at first glance.
+Before the compliment about cuteness she has an arm around Luo Li and a tentative diagnosis of impact damage. She tries to thank her. After the compliment we can hear an apology and the beginning of an explanation. The sound of the departing boots makes quite a reply (RL5, W701–743). Recognition of a technical problem comes rather more easily to her than the recognition of a sore point.
 
 Nuonuo becomes a stronger recognizer through **shared work**.
 
@@ -403,13 +379,15 @@ She sees Luo Li:
 
 Luo Li likewise sees Nuonuo as more than the visually impressive woman routed toward reception work. She encounters her résumé through practice.
 
+The dispatch to reception explains why. A pretty face appears to disqualify Nuonuo for the work she studied to do. She is told how to greet the world on behalf of the laboratory. Later she can do a wonderful imitation of the one visitor willing to object. She has to rearrange his words to build up to her favourite part, his rebuke to HR. Only now is she entertaining someone who understands the joke (RL8–9, W1074–1155 and W1306–1314).
+
 Their relation therefore develops through a reciprocal correction:
 
 > **each has been socially overread through appearance; each becomes evidence that the other cannot be exhausted by first impression.**
 
 This is stronger than solidarity based only on shared category membership.
 
-E14 explicitly complicates Nuonuo further. Because she has been misrecognized, she becomes confident that she knows the kind of man threatening her and misidentifies DJ Shindig. The source refuses to grant epistemic immunity to someone merely because she has experienced prejudice.
+When she calls on Luo Li to declare war on prejudice in storage, Nuonuo includes herself among the people with a fight on their hands. At the lab door she says she's applying the lesson Luo Li taught her. She leaves to face the man she believes has come for her. The door closes and Luo Li can't get out on her card. Whether Nuonuo meant to confine her is less clear. The man has already found something and will soon be asking about the contents of a tank. Keep her reason to be afraid even as that attribution breaks down (RL9, 14–16, 20).
 
 That is a mature relationship rule:
 
@@ -419,11 +397,11 @@ Luo Li and Nuonuo’s friendship matters because it survives the need for contin
 
 ---
 
-## 9. “To me, Luo Li is a hero”: private testimony before rank
+## 9. What Nuonuo tells a father and what she tells a friend
 
-By E19, Nuonuo can tell Luo Li directly:
+In E14 W1235–1240 (RL25) Nuonuo turns towards Luo Li, but her words about a real hero still answer the professor. She is testifying to the value of work he proposes to put a stop to.
 
-> **To me, Luo Li is a hero.**
+In E19 W738–747 the two friends have a little time alone. Nuonuo remembers meeting somebody who shared her interests and believed in her. `罗莉 你真的很棒` (“Luo Li, you're really wonderful”). Being her friend is the luckiest thing in her life. A kiss on the cheek. The Japanese captions at 169–170 supply the hero and treasure language in the earlier reading of this scene. The Mandarin makes a different claim. For once Nuonuo has no need to secure anybody else's approval for what she values in her friend (R5).
 
 This does not function as a sentimental replacement for public legitimacy. It identifies a different evidentiary route.
 
@@ -435,9 +413,7 @@ Nuonuo has witnessed:
 - repeated intervention;
 - friendship that produces practical safety infrastructure.
 
-Her testimony therefore means:
-
-> I possess first-person evidence that your heroic claim has become conduct.
+She has the evidence to tell a father why his daughter is a hero. It takes more than the achievement to explain what that daughter's friendship has meant to her.
 
 This matters in a world where rankings and Trust can make public recognition materially consequential. The series does not pretend private testimony automatically produces institutional standing. But it establishes that institutional certification does not monopolize the word “hero.”
 
@@ -445,7 +421,9 @@ Nuonuo’s recognition becomes even more important because it is not passive adm
 
 That is where Luo Li’s arc begins moving beyond self-authorship narrowly understood. She does not become heroic by becoming independent of other people. Her strongest technical actions are increasingly co-produced through relation.
 
-The positive model is not autonomous purity. It is **answerable interdependence**.---
+The positive model is not autonomous purity. It is **answerable interdependence**.
+
+---
 
 ## 10. Luo Tong: love, absence, legitimate danger, and obsolete knowledge
 
@@ -458,13 +436,9 @@ His errors are real:
 - he continues to classify her as a child after her competence has materially changed;
 - he often uses safety and procedure to make unilateral decisions without naming the emotional motive underneath them.
 
-Luo Li’s grievance in E13 is therefore precise:
+**Luo Tong** is the one who charges himself with ignorance. Keep the beginning of his sentence. `是我太专注工作 / 连自己的女儿在做些什么都一概不知`. He has been so absorbed by work he has no idea what his own daughter is doing. Luo Li draws a conclusion he can hardly welcome. He didn't concern himself with her before, he can stay out of her affairs now (W775–784, RL6).
 
-> `连自己的女儿在做些什么都一概不知`
->
-> **You don’t even know what your own daughter has been doing.**
-
-But Luo Tong’s safety concern is also legitimate. Luo Li is sixteen. She has used advanced research materials without permission, built devices capable of dangerous force, and entered real violence. A parent who simply applauded that conduct would not necessarily be more respectful.
+This is an acknowledgment of fault, and he has an answer ready too. Safety obliges him to intervene. Luo Li is sixteen. She has spoken of secretly taking materials, built weapons and just been within reach of a knife. We have seen ample reason for concern even if he knows nothing of the last incident.
 
 The initial conflict is not:
 
@@ -476,7 +450,7 @@ It is:
 versus
 `a father whose duty includes risks the daughter is motivated to discount`.
 
-His better decision in E13 is **redirection rather than prohibition**. He removes uncontrolled access to the home laboratory but routes Luo Li toward Glimmer Lab, where scientific work can occur inside a wider technical and safety infrastructure.
+As things are packed away at home he offers science at Glimmer Lab, an application he will make on her behalf, a visit with Da Xiong and a place in storage to begin with (W787–842, RL6). The warehouse puts limits on her, one of them a door that won't accept her temporary card in a crisis. It also brings the two engineers together again.
 
 That is why the current relationship should be described as:
 
@@ -497,7 +471,7 @@ For Luo Li, the laboratory is enabling.
 It gives her access to:
 
 - technical peers;
-- controlled materials;
+- materials that become objects of research, some already within reach at home
 - prototyping infrastructure;
 - expertise she can challenge and learn from;
 - a workplace in which her engineering can become legible.
@@ -509,10 +483,10 @@ This matters because Luo Li’s heroic capacity is not produced by isolated geni
 Her equipment rests on:
 
 - inherited access to Luo Tong’s scientific world;
-- Da Xiong’s prototypes and practical collaboration;
+- Da Xiong’s introduction to the warehouse and the occasion to argue over his machine, which the women decline to work on together in that exchange (RL7)
 - Nuonuo’s electronics and industrial-design competence;
 - institutional laboratories;
-- research into alien materials;
+- possible access to the substance her father will describe as alien (see §13)
 - threat data and later field experience.
 
 The specialist therefore rejects the mythology of the self-made inventor as strongly as it rejects the mythology of the naturally empowered hero.
@@ -528,7 +502,7 @@ Glimmer Lab also introduces the danger of scientific capture. Once Fear can be e
 Science therefore enters her arc as both:
 
 - **liberating infrastructure**, because it expands what her body can do;
-- **governance infrastructure**, because whoever controls the technology can decide whose socially generated power remains effective.
+- **a possible instrument of government** if its custodians acquire the capacity to decide whose powers remain effective.
 
 ---
 
@@ -541,6 +515,8 @@ Luo Li builds an image so that **evidence can finally be seen**.
 Shindig clings to image because public attention has become **evidence that he exists and matters**.
 
 He once embodied FOMO’s promise that openness could democratize hero creation. A DJ could gather followers, become a hero, and rise extraordinarily quickly. His historical rank is real. His later moral conduct is separately evaluable.
+
+Zac, a programme graphic and the man himself all emphasize speed (RL13, 27). FOMO's first hero by Zac's account. Listen to how a beat that brought hands up in a crowd returns in the lab. A man taken by the throat can be made to laugh and still refuse to open a tank. Luo Li answers an order to raise a hand by slapping Shindig with it. He calls what he wants willingness and operates a switch (RL15, 20).
 
 By E14, lost attention has become a wound. Luo Li’s new armor matters to him partly because a novel, spectacular image might make people look again.
 
@@ -562,11 +538,9 @@ Their contrast is therefore:
 
 Both are “performative” in a broad sense. That is why performance itself cannot settle legitimacy.
 
-Luo Li’s finishing sequence changes the **medium of contest**. Shindig works through crowd rhythm, music, contagion, celebrity memory, and spectacular assertion. Luo Li answers with measurement, timing, engineered resistance, trajectory, and a mechanically decisive strike.
+Her answer is itself spectacular. It takes a friend's help, a bat already listed on a phone, the wait for the thing to load, an extraordinary one-handed catch and a two-handed swing. An extra wait while the ports light up. A burst through the glass. The room is harder to live in for what she has just done to save the people in it (RL22–24).
 
-She does not beat him by producing a bigger emotional spectacle.
-
-She constructs a system in which his preferred source of dominance is no longer decisive.
+Listen to what happens to his name. An invitation to revel on the way in. A plea to be remembered at the end. The man who offered others relief if they would follow him now begs an organization for a light and hears there is another task (RL10, 13, 27). His search for an audience and his account of acting under instruction can both be true.
 
 That is the early form of a principle E20 will make much larger:
 
@@ -582,18 +556,16 @@ E13 tempts an easy thesis:
 
 E14 corrects it.
 
-The decisive exception comes from **extraterrestrial material**. Luo Tong explains that alien matter can ignore the local world’s energy laws, including Fear and even Trust. Luo Li’s engineering matters because it integrates and applies material whose provenance already gives it unusual behavior.
+Luo Tong supplies an explanation that fits much of what we've just seen. One can trace the making of that explanation without taking his last step for granted.
 
-The more precise chain is:
+1. In the warehouse Luo Li identifies the source of a metal that struck her as scrap. The properties that interest Nuonuo are malleability and hardness (E13 W1022–1041, RL7).
+2. At the laboratory a command that ought to move her seems to fail. The same ability, used on the attacker by his own account, leaves him easily able to move her by force (E14 W896–990, RL20–21).
+3. Luo Li shows her father a bead over a glove and asks what it is. He wants to know how she held it. We see the contrast to the little black drops making inroads on Shindig. There is no equivalent view of one trying to take hold of her. Leave a gap even between the bead and the palm (W1126–1132, 1248–1259, RL24–25).
+4. He claims complete suppression of Fear and extends his account to **all** local energy laws, even Trust. The central official draws the consequence for abilities conferred by Trust Value (W1286–1312, RL26).
 
-`extraterrestrial matter`
-→ `local exception to Trust/Fear laws`
-→ `scientific investigation`
-→ `engineered integration`
-→ `protective equipment`
-→ `new contestability inside hero society`.
+The strongest reading connects the find, the two local exceptions and the account of alien matter. Keep the joints visible. There's no assay tying that strip to the pictured ship, uninterrupted view of installation or test on the same subject with and without the equipment. The later encounter with Nice supplies another case with its own limits (§23).
 
-Technology is the mediator and organizer of the exception, not necessarily its metaphysical source.
+The renewed report in E18 W610–665 contains a proposal, a question and permission to investigate. Luo Tong has a discovery to his credit. It is remarkably hard to recover Luo Li’s or Nuonuo’s contribution from what he says there ([J13](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md)).
 
 This distinction matters philosophically.
 
@@ -614,17 +586,17 @@ It gives relation material form.
 
 ## 14. Extraterrestrial matter and the possibility of metaphysical privacy
 
-The alien material is politically explosive because it proves the Trust/Fear order is not cosmologically total.
+Take the breadth of Luo Tong's claim seriously for a moment. What if the pressure that can make it harder for her to lift a weight at the gym could be kept outside her skin?
 
 If public belief can alter bodies, powers, capacities, and roles, then hero society can start to feel naturalized. Rank and public expectation are not merely opinions; they can become embodied reality.
 
-An exogenous material that ignores those laws demonstrates that the system is **contingent**.
+A material with the properties Luo Tong claims would put the reach of this system in question.
 
 That creates an emancipatory possibility:
 
 > a person might be protected from unwanted social authorship at the level of the body itself.
 
-E14 even raises the possibility of medicine using the material’s isolating property. In the language of the mature personhood framework, this approaches a possible right to **metaphysical privacy**: the ability not to have public feeling directly alter one’s body or capacity.
+This possibility is one way to think about **metaphysical privacy**. It goes a long way beyond the immediate proposal. Luo Tong sees a better chance of developing medicine if one can isolate Trust or Fear. What to refine, for whom and with what effect are all less clear in Mandarin than a comparison of the translations might suggest. What the panel actually authorizes is a survey of the wreckage (RL26–27).
 
 But the same technology could support domination.
 
@@ -640,7 +612,7 @@ The material itself therefore cannot carry the ethical conclusion.
 
 > **Contestability is not liberation by definition. It creates the possibility of resisting one power regime while opening a new struggle over who controls the counter-power.**
 
-Luo Li’s use is comparatively legitimate because it is protective and person-directed. That legitimacy comes from purpose, consent, proportionality, and relation—not from the material being alien or the method being scientific.
+Luo Li's case for using force is strongest when she is protecting someone. Take proportionality seriously too. The DJ is asking her to stop before the interrogation has even begun. The music of victory partly masks a warning (RL20, 24). Who in that room could have consented to a field test?
 
 ---
 
@@ -652,18 +624,15 @@ E14 shows that the suit does not magically cure prejudice. Shindig still calls L
 
 What changes is Luo Li’s capacity to act **despite** those frameworks.
 
-The suit provides:
+The suit lets her put herself in the way of a man with a knife. It gives her speed, protection and the force to strike back. We see a would-be rescuer survive a blow and come back to fight again.
 
-- interposition;
-- mobility;
-- force;
-- resistance to Shindig’s affective attack;
-- survivability;
-- a way to protect others before formal institutions arrive.
+We also see an attempt at compulsion fail. How much credit goes to the equipment for that is a separate question (§13, RL20–21).
 
 Nuonuo’s later statement that Luo Li is `一个真正的英雄`—a real hero—therefore has a specific basis.
 
-It is testimony after witnessed conduct.
+The witness has a hand in producing the result. At W718 she warns that tuning is unfinished. At W1084 she offers something to make do with for the moment. By W1118 she is the one prepared to call the field test a success. A few minutes of screen time turn an objection into a contribution and a verdict (RL17, 22–24).
+
+`我和这些同事可能都还处在危险之中`. The colleagues here and I **might** all still be in danger. Nuonuo qualifies the prediction and then leaves the noun hero unqualified. She addresses the father and turns to the girl. His answer is an apology. The quieter voice and his readiness to listen support a partial change. He gives no express endorsement and we cannot tell how far the apology goes (W1227–1249, RL25).
 
 That gives E14 three distinct legitimacy layers:
 
@@ -679,7 +648,7 @@ This is why the arc does not say that image creates reality merely because peopl
 → `enabled action`
 → `witnessed consequence`
 → `testimony`
-→ `new public legibility`.
+→ `a case others can hear`.
 
 The action cannot be removed from the chain without turning the suit into the kind of empty brand the episode is criticizing.
 
@@ -698,6 +667,8 @@ Wang Yi’s initial analytical temptation is to classify the new friend as a cau
 > **Nuonuo is not a static person waiting to be rediscovered by her absent father. She continues becoming in relation to other people.**
 
 Luo Li is therefore an unintentional educator of Ghostblade. She does not teach him through a lecture. Her friendship exists as evidence that paternal knowledge cannot be restored simply by collecting data about the child he remembers.
+
+Look at the changes of scale in Wang Yi’s evidence. Two projections in view for barely half a second. A cry repeated in his own voice. A whole crime supplied in time for him to act. Then the suit opens and Luo Li can shout him down. On the board he can write `坏` (“bad”) next to her photograph. At camp her arm is around the shoulders of the daughter he has been trying so hard to understand (E15 W899–988, W1129–1133, E16 W1368–1372, [G9–10, G21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md)).
 
 The formal opposition makes this especially sharp.
 
@@ -730,18 +701,17 @@ Neither method is pure. Luo Li can misidentify him. Ghostblade’s observation s
 
 > **knowledge gathered without answerability cannot substitute for relationship.**
 
+At camp Luo Li is right to take the following and the calls seriously, right to distrust what she cannot place and in no position to sort out Wang Yi's motives from a nod. Hear the exultant `你看我没瞎说吧` (“See? I wasn’t making it up”) twice. The second edit shows what her vindication does to Little Johnny, who is busily construing the very same evidence as a love story (E16 W549.875, E18 W1138.833–1139.417, G15, J16).
+
 ---
 
 ## 17. E16: family absence cannot be repaired by concentrated attention
 
 The E16 dinner is one of the best scenes for understanding the father-daughter layer because it places several unlike family histories in the same room without declaring them equivalent.
 
-Luo Li accuses Luo Tong of interfering in many matters while failing to know what actually matters to her. Even Da Xiong knows some ordinary preferences better.
+Luo Li accuses Luo Tong of interfering in many matters while failing to know what actually matters to her. Even Da Xiong knows her taste in food better. The comparison is Luo Li's, made across the table from Nuonuo (W812–822, Chinese 158, G16).
 
-Little Johnny then states the practical rule:
-
-> children require time and guidance from childhood;
-> last-minute concentrated instruction cannot replace that time.
+Little Johnny, feeding his son, makes the case for time. No crash course can make up for years without guidance.
 
 The line applies to both Luo Tong and Wang Yi.
 
@@ -765,6 +735,8 @@ Luo Li’s arc never supplies an easy numeric answer.
 
 It does insist that noble purpose does not make the relational cost unreal.
 
+At E16 W957–964 it is Luo Li envying Little Johnny. He got to be himself and to be a hero so young. He objects, with ample cause as the return to the exchange in his story reveals. Nuonuo's questions about her father came earlier. The lamp changes later still. These are good grounds for separating the grievances even when there is reason to think the crying has become infectious (G17, E18 W1290–1298, J17).
+
 ---
 
 ## 18. E19: praise for the future, restriction in the present
@@ -776,6 +748,8 @@ Luo Li arrives with improved equipment. She has strengthened the suit, increased
 Luo Li responds with the idiom that the blue derived from indigo should surpass the indigo.
 
 Then he assigns her to stay outside the wreck and manage signal infrastructure.
+
+Luo Li is the first to put out a fist. Her father meets it. They are already walking away when she objects that anybody could do this. Her agreement to help precedes her understanding of what the help rules out (W586–628, R5).
 
 The decision is defensible. Communications are dangerous. Magnetic interference is real. The expedition has already encountered unknown threats. Signal maintenance is necessary.
 
@@ -829,7 +803,7 @@ It is:
 
 > **whether the monitored person possesses standing inside the monitoring relationship.**
 
-E19 later validates the object. What first sounds like interference becomes an alarm that lets the separated group be found and answered.
+At the gift Luo Li explains the advantage of a live position. At the sound inside the wreck Nuonuo wonders about interference and Luo Tong hears something more like an alarm. The later rescue makes the value of the connection plausible. The sequence never shows every step by which Luo Li located them (W750–773, W951–973 and W1367–1381, R5 and R11).
 
 The sequence turns relationship into technical infrastructure:
 
@@ -837,7 +811,7 @@ The sequence turns relationship into technical infrastructure:
 → `open device`
 → `shared knowledge`
 → `signal`
-→ `alarm`
+→ `possible alarm`
 → `rescue possibility`.
 
 This is an especially strong Luo Li principle:
@@ -887,11 +861,11 @@ Those are political and ethical questions.
 
 The episode’s most elegant answer arrives immediately. Nuonuo’s transmitter begins making what seems like noise just after Luo Tong finishes arguing that subjectivity and emotion must be excluded.
 
-He listens and realizes it is an alarm.
+He listens and suspects an alarm.
 
 The object exists because of friendship.
 
-The signal is recognized through science.
+The measurement needs interpreting. It is Luo Tong who has to ask Nuonuo what the device is.
 
 Neither layer is sufficient alone.
 
@@ -901,9 +875,11 @@ Luo Li’s mature inheritance should therefore not be “choose emotion over fat
 
 It is:
 
-> **retain the science while rejecting the fantasy that science becomes ethical by excluding relation from governance.**---
+> **retain the science while rejecting the fantasy that science becomes ethical by excluding relation from governance.**
 
-## 21. E20 cold open: public Nice versus machine-readable hostility
+---
+
+## 21. E20 · What Luo Li says the machine detected
 
 The final Luo Li/Original Nice motion audit returns the entire arc to its first question: **what counts as evidence when appearance is socially authoritative?**
 
@@ -917,29 +893,25 @@ He is publicly recognizable.
 
 His whole engineered persona tells observers what kind of being they are looking at.
 
-Luo Li’s suit produces a different reading:
+E19 lets the viewer hear the threat. E20 returns to the approach and drops the long exchange. There is a blow to intercept. A hand goes to the visor. Red graphics and a warning. It is **Luo Li** who supplies the more exact term. `系统检测到了他强烈的 / 敌意` (“The system picked up his intense hostility”, W249.667–250.708, R13).
 
-> `系统检测到了他强烈的 / 敌意`
->
-> **The system has detected his intense hostility.**
+Her account is quite consistent with the earlier threat and the attack. It gives the audience her understanding of what the instrument detected. The display gives danger and warning. No amount of red establishes a Fear reading. The order in which the viewer learns these things is also a poor guide to what she heard before acting.
 
-The wording is essential. The display does not say `恐惧`, `恐惧值`, or Trust. It says **hostility / 敌意**.
-
-The episode therefore opens with two epistemic surfaces:
+Two accounts of the same person are now available.
 
 ### Public/social reading
 
 > Nice — perfected hero image.
 
-### Protective machine reading
+### Luo Li's account of the warning
 
-> intense hostile intent.
+> intense hostility.
 
 This is the system-scale culmination of E13.
 
 At the gym, people saw a cute girl and discounted strength already demonstrated.
 
-At the ruins, hero society sees Nice and the armor detects danger beneath the authorized image.
+At the ruins Nuonuo wonders whether Nice has come to help. Luo Li credits her equipment with a danger assessment. Each girl has to give the available evidence a meaning (E19 W1342–1363 and E20 W249–251, R10 and R13).
 
 The logic has expanded from gender stereotype into political epistemology:
 
@@ -957,28 +929,15 @@ The mature principle is **evidentiary plurality**.
 
 ---
 
-## 22. The hostility sensor revises Luo Tong: technology does not abolish subjectivity
+## 22. A test for Luo Tong's idea of objectivity
 
 The hostility warning also modifies Luo Tong’s own objective-versus-subjective framework.
 
-His daughter’s equipment succeeds partly by making a subjective state technically legible.
+On Luo Li's account, the system can read something about one person's attitude to another. `敌意` (“hostility”) could name affect or intent. Neither is as straightforward a target for a sensor as structural load.
 
-`敌意` is not the same thing as a simple external quantity such as temperature or structural load. It names orientation toward another person: hostile intent or affect.
+A judgment about hostility would bring a question of subjectivity straight back into the field of technical decision. It matters whether the hardware is evaluating a movement, a physiological event, a power signature or something else. The words and graphics give very little purchase on the distinction.
 
-The system therefore does not remove subjectivity from the field.
-
-It **measures, models, and responds to it**.
-
-This is a stronger revision of Luo Tong than a simple “father was wrong; emotion wins” conclusion.
-
-The engineering question becomes:
-
-- what counts as hostile intent;
-- what evidence supports classification;
-- how certain the detector is;
-- what automatic response follows;
-- whether a person can contest or override the result;
-- whether detection protects or becomes preemptive policing.
+How reliable is the classification? Could an alert initiate a response on its own? What could a user or the person identified as dangerous do to contest the result? Those questions remain urgent even where the viewer has independent grounds to credit the warning.
 
 That is exactly the political problem Luo Tong wanted science to solve.
 
@@ -996,11 +955,13 @@ Hero society itself requires institutions capable of reading public feeling whil
 
 ## 23. Interposition: Luo Li’s mature technology is protective before it is dominant
 
-The continuous E20 fight footage clarifies the moral grammar of Luo Li’s equipment.
+The first block is unusually well supported. Glare, disc, abrupt recoil, the sound of the blow and the return at a second angle in E20. A direct hit on Nice's face at this point is much harder to make out. Compare E19 W1368–1372 with E20 W233–245 (R11 and R13).
 
 Her armor is organized around **interposition**.
 
-She repeatedly places the armored body between Original Nice and Luo Tong/Nuonuo, receiving, redirecting, attenuating, or reducing his attacks.
+She repeatedly places the armoured body between Original Nice and the two people she is trying to protect. She blocks a blow and temporarily restrains him.
+
+There is a limit to what this says about strength. At W439.333 she says the armour will reduce his power. Nice can already break free of adhesive restraint. At W907–917 the face she has to watch is smiling in front of a wall already beginning to crack. His claim to handle everything perfectly and her short question in reply both need testing against the surface behind him. Whether she aimed to miss him is open (R13, R21).
 
 This matters because it distinguishes two uses of technical power.
 
@@ -1017,7 +978,7 @@ Luo Li’s suit is capable of force, but its most important E20 function is defe
 The formal contrast with Nice is explicit:
 
 - Nice’s energy penetrates and expands;
-- Luo Li’s pink-white armor interposes, shields, and reduces.
+- Luo Li's armour blocks the attack and can hold the attacker.
 
 This is not a universal color morality. It is a local functional contrast.
 
@@ -1080,11 +1041,9 @@ E20 therefore makes the deeper personhood contrast:
 
 ## 25. Luo Tong’s death: particular protection replaces abstract control
 
-The motion evidence requires precise causality.
+A warning broken off in blood, masked assailants and an edit from one face to a respirator in the production apparatus give strong grounds for connecting the killings with Shang De's project (W493–527, R15). The team is under attack before Luo Li sees what happened to her father.
 
-Luo Tong is **not** killed directly by Original Nice.
-
-Fear-created or Fear-augmented attackers overrun the scientific team. Luo Li reaches the devastated area and discovers Luo Tong physically shielding Nuonuo among the bodies. He dies protecting her; Nuonuo survives and is later hospitalized.
+At W958–964 there is a shaft at Luo Tong's already bloody back. Nuonuo is underneath him. At a wet sound both bodies move and go down. Nice only comes into this space later. The sight of Nuonuo alive in hospital and Luo Tong's name at the grave make a compelling case that he died shielding her in that assault (R21, R24). No unique fatal stroke or individual attacker's manufacturing history can be identified.
 
 This is the final action of a man whose political theory had emphasized objective control over volatile subjectivity.
 
@@ -1147,6 +1106,8 @@ Luo Li changes formally, emotionally, and behaviorally.
 That distinction must remain protected.
 
 The resulting violence can accurately be called **feral** at the level of animation and choreography. The linework loosens. Faces distort. Smear frames replace polished anatomy. Poses prioritize force over clean silhouette.
+
+Consider the case. Repeated descents over a prone body, audible wet impacts. The point of contact is hidden. A serious risk of excessive force even without proof that she killed anyone. Then consider the suit. After the light travels down her spine the arm pieces are still holding Nice while she runs at him with the helmet. Some of the design remains useful to a woman who has largely lost control of the image. Some of her ingenuity remains available for violence (W1008–1043, R21).
 
 But “feral” must not become an ontological label.
 
@@ -1274,22 +1235,11 @@ The distinction protects the full-series personhood model from collapsing into e
 
 ---
 
-## 30. Queen and Lucky Cyan: boundary and restoration after self-control fails
+## 30. The interval Queen and Qīng make possible
 
 The later E20 Queen/Cyan intervention is important to Luo Li even though it is not her specialist relationship in the same direct sense as Nuonuo or Luo Tong.
 
-The formal sequence is:
-
-`relation`
-→ `loss`
-→ `rage`
-→ `feral excess`
-→ `Queen / boundary`
-→ `Lucky Cyan / restoration`.
-
-Queen supplies containment.
-
-Qīng supplies a restorative/protective function.
+The gold reaches Luo Li and Nice while they are still attacking. Queen walks between unfinished blows, addresses Big Johnny and helps open a space for Qīng. After Qīng raises her thumb and the gold begins to retreat, Luo Li and Nice visibly complete movements checked by the field. Containment created an interval for others to act. There is no visible healing of Luo Li or proof the crisis ended in this instant (W1085–1225, R22–23).
 
 The larger ethical statement is:
 
@@ -1316,6 +1266,8 @@ A legitimate boundary can therefore protect the person being bounded as well as 
 ## 31. The grave: inheritance without posthumous possession
 
 The E20 credits begin with a bandaged Luo Li at Luo Tong’s grave.
+
+Hands in grey sleeves lower the bouquet. There is wind and the sound of wrapping before the sung lead rises. Another stone carries Da Xiong's name. The public can learn of a new hero without being shown what the viewer has just seen her do (W1285–1306, R24 and R28).
 
 There is no triumphal resolution.
 
@@ -1537,11 +1489,11 @@ The difference is scale.
 
 Queen’s danger emerges when justified self-authorship becomes a claim to author the rules for everyone.
 
-Luo Li’s Season-1 technology is comparatively bounded. It protects her ability to act, counters specific hostile effects, and intervenes in local danger.
+In the cases we see, Luo Li's use of technology is comparatively bounded. It protects her ability to act. Resistance to particular hostile effects in E14 and E20 invites a stronger causal argument. Keep the evidence for each separate (§§13, 23).
 
 She is therefore closer to a **counter-power** than a sovereign.
 
-But the alien nullification technology creates the possibility that Luo Li’s technical field could someday scale into the same political problem. Whoever can suppress Trust and Fear could acquire enormous jurisdiction over heroes.
+But the possibility of suppressing Trust in the way Luo Tong suggests raises the prospect that Luo Li’s technical field could someday scale into the same political problem. Whoever can suppress Trust and Fear could acquire enormous jurisdiction over heroes.
 
 Queen is therefore not only Luo Li’s childhood inspiration.
 
@@ -1595,8 +1547,8 @@ Original Nice is a **social machine**:
 
 Luo Li’s armor is a **technical counter-machine**:
 
-- hostile-intent detection;
-- nullification/reduction;
+- hostility by her account,
+- reduction of strength on her testimony,
 - shielding;
 - wearer-authored visual design;
 - iterative engineering.
@@ -1605,9 +1557,7 @@ The public machine says:
 
 > this is Nice, therefore hero.
 
-The technical machine says:
-
-> intense hostility detected.
+The wearer explains the machine's warning in terms of hostility.
 
 Neither should become sovereign truth on its own.
 
@@ -1686,11 +1636,11 @@ This is Luo Li’s core boundary claim before mature reclamation.
 
 Strength and beauty can both be achieved / balanced.
 
-The synthesis first appears in technical design, not metaphysical gender essentialism.
+At the mirror she already wants both (`兼得`). At the bench she thanks Nuonuo for a design that accommodates both (`兼顾`, RL3 and RL7).
 
 ### `第一印象往往会代替简历`
 
-First impression often replaces the résumé.
+Often a first impression takes the place of a résumé. Keep the opening qualification `有时候` (sometimes) with this line (RL8).
 
 Nuonuo supplies the institutional version of Luo Li’s problem.
 
@@ -1700,11 +1650,9 @@ Subjectivity and emotion / objectivity and rationality.
 
 Luo Tong’s political-scientific binary is later revised by the transmitter and hostility detector, both of which make relational or affective information technically actionable.
 
-### `敌意`
+### Hostility
 
-Hostility.
-
-The E20 armor warning is not a generic Fear reading. It identifies hostile orientation and should not be silently rewritten as `恐惧`.
+`敌意` (“hostility”, R13) belongs to Luo Li's explanation. A readout of danger, a spoken report of hostility and a measure of Fear are three different claims.
 
 These lexical distinctions matter because the arc’s thesis depends on not collapsing appearance, affect, Fear, intent, and public image into one category.
 
@@ -1716,7 +1664,7 @@ Luo Li’s formal development is unusually coherent.
 
 ### 41.1 Evidence before stereotype
 
-E13 repeatedly shows competent action before observers reduce her to appearance. Editing order becomes part of the argument.
+E13 puts ability before the question at the gym. A replay makes the hurtful comparison over the roofs, letting Nuonuo's admiration run into Da Xiong's worry about appearances and then the men's doubts. See RL1, 5 for the three audio offsets and overlap.
 
 ### 41.2 Pink-white technological armor
 
@@ -1724,7 +1672,7 @@ The suit retains aesthetic continuity with Luo Li rather than turning seriousnes
 
 ### 41.3 Helmeted sequence
 
-The face is temporarily withheld so hero-action can become legible before cuteness dominates the encounter. Concealment functions as sequencing, not essence revelation.
+The helmet lets action come first. It can also frighten the person she hopes to protect. The face in lights can qualify a smile or keep smiling long after the mood has turned (RL4–5, 17, 24).
 
 ### 41.4 Interposition
 
@@ -1732,7 +1680,7 @@ By E20, the armor’s mature visual grammar is standing between hostile force an
 
 ### 41.5 Nice versus Luo Li
 
-Nice remains clean and polished while hostility is detected beneath the image. Luo Li’s equipment is bright too, but its function is shielding and reduction rather than penetration and expansion.
+Nice remains polished. The user of the bright suit facing him reports a warning of hostility. The shield and grips buy time. How much they reduce his strength remains open (R11, R13, R21).
 
 ### 41.6 Feral deformation
 
@@ -1801,7 +1749,7 @@ It becomes illegitimate when the bearer loses standing to answer how her labor, 
 
 ### ALT-3 — Technology frees Luo Li from Trust/Fear society
 
-**Why insufficient:** the demonstrated exception depends on extraterrestrial material; the technology is institutionally produced and politically contestable; FOMO and hero society still mediate her public identity.
+**Why insufficient.** The apparent local exception fits the explanation involving alien matter. Its scope is in dispute, its development depends on other people's labour and the platform can still make use of her image.
 
 **Disposition:** `REJECT` as total claim.
 
@@ -1821,7 +1769,7 @@ It becomes illegitimate when the bearer loses standing to answer how her labor, 
 
 **Partial truth:** the rage is an emotionally truthful response to catastrophic loss and visually rejects polished heroic legibility.
 
-**Why insufficient:** she loses restraint and requires later containment/restoration. Emotional authenticity does not grant unlimited moral authority.
+**Why insufficient.** Watch the case come down after the victim is already prone. Other people have good reason to need the interval Queen creates (R21–23).
 
 **Disposition:** `REVISE STRONGLY`.
 
@@ -1839,13 +1787,13 @@ It becomes illegitimate when the bearer loses standing to answer how her labor, 
 
 ### ALT-9 — Nuonuo is the person who simply sees Luo Li correctly from the start
 
-**Why insufficient:** Nuonuo initially reproduces the cute-girl framing and later misidentifies Shindig. Recognition develops through shared work and remains fallible.
+**Why insufficient.** Nuonuo initially reproduces the cute-girl framing. She has strong grounds for alarm and much weaker grounds for identifying the DJ with her stalker (RL5, 14–16). Recognition develops through shared work and remains fallible.
 
 **Disposition:** `REJECT`.
 
 ### ALT-10 — Science and emotion are opposites and Luo Li chooses one side
 
-**Why insufficient:** the transmitter converts friendship into technical signal; Luo Tong interprets it scientifically; the hostility sensor makes affect machine-readable; Luo Li’s best technology is motivated by relation.
+**Why insufficient.** A transmitter built for a friend gives Luo Tong something to interpret as a possible alarm. Luo Li takes a warning about Nice to be evidence of hostility. Both still have to decide what to do with the information.
 
 **Disposition:** `REJECT`.
 
@@ -1856,17 +1804,17 @@ It becomes illegitimate when the bearer loses standing to answer how her labor, 
 | ID | Mature specialist claim | Confidence |
 |---|---|---|
 | `SP10-01` | Luo Li’s central E13 problem is appearance functioning as an evidentiary override, not simple invisibility. | High |
-| `SP10-02` | Her first dignity claim is refusal of aesthetic self-erasure; mature strength/beauty synthesis develops later. | High |
+| `SP10-02` | Refusal and a positive aim at the mirror precede the design she credits to Nuonuo. | High |
 | `SP10-03` | `英雄人设` establishes self-authored constructed image as potentially legitimate counter-rhetoric. | High |
 | `SP10-04` | The armor’s helmet reveals by concealing: it changes the order in which action and appearance become legible. | High |
 | `SP10-05` | Luo Li’s technology is infrastructurally and relationally produced; it is not isolated-genius purity. | High |
-| `SP10-06` | Extraterrestrial material, not technology in the abstract, supplies the demonstrated local Trust/Fear-law exception. | High |
+| `SP10-06` | Local exceptions strongly support a material explanation. Alien origin and scope belong to Luo Tong's account. | High for report, medium for mechanism |
 | `SP10-07` | Nuonuo becomes a strong recognizer through shared technical work, testimony, and answerable friendship rather than perfect first sight. | High |
 | `SP10-08` | Luo Tong’s paternal failure combines genuine love, legitimate safety responsibility, professional absence, obsolete knowledge, and an overconfident theory of technical control. | High |
 | `SP10-09` | The E19 transmitter shows consensual technical tracking as a promise of response, contrasting with Ghostblade’s unilateral surveillance. | High |
-| `SP10-10` | E20’s `敌意` warning culminates the arc’s epistemic problem by placing machine-readable hostile intent beneath a socially perfected Nice image. | High |
-| `SP10-11` | Luo Li’s mature armor is organized primarily around protective interposition and bounded nullification rather than sovereign field control. | High |
-| `SP10-12` | Luo Tong dies shielding Nuonuo from Fear-created/augmented attackers; Original Nice does not directly deliver the fatal blow. | High / motion-confirmed |
+| `SP10-10` | Luo Li names hostility in explaining the warning about Original Nice. | High on speech, sensor open |
+| `SP10-11` | The armour allows interposition. Luo Li claims a reduction in strength. | High on action and wording |
+| `SP10-12` | Luo Tong dies protecting Nuonuo in the assault by masked men. Nice reaches this spot later. | High, R15, R21, R24 |
 | `SP10-13` | Luo Li’s rage after discovering Luo Tong’s sacrifice is grief-triggered and formally feral; direct Fear amplification remains open. | High trigger / Open Fear mechanism |
 | `SP10-14` | The Luo Li/Big Johnny montage creates equivalent narrative states but not identical transformation mechanics. | High |
 | `SP10-15` | FOMO’s post demonstrates that a genuine self-authored identity can be captured by marketing through the language of authenticity itself. | High |
@@ -1877,6 +1825,8 @@ It becomes illegitimate when the bearer loses standing to answer how her labor, 
 ## 45. Primary-source locator route
 
 ### E13 — appearance capture and authored image
+
+For current use read [RL1–10](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) first. E13 W63–70 wrist and grip, W337–349 letter, W439–459 mirror, W638–753 intervention and replay, W775–784 father's admission, W1044–1052 design, W1074–1155 recruitment and W1306–1342 challenge.
 
 Consult `TBHX_V2_E13_DEEP_READING.md`, especially:
 
@@ -1897,10 +1847,12 @@ Key Mandarin anchors include:
 - `长相可爱难道就不能当英雄吗`
 - `凭什么要我屈服`
 - `创造一个全新的英雄人设`
-- `第一印象往往会代替简历`
+- Nuonuo on first impressions, `有时候 / 给人的第一印象往往会代替简历` (RL8)
 - `力与美两者可以兼顾的造型`.
 
 ### E14 — action-grounded recognition and metaphysical outside
+
+Begin with [RL11–29](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md). W516–558 lock, W578–632 forced laughter, W701–724 interception, W896–990 limits, W1050–1119 two displays and field test, W1118–1174 alarm, W1227–1260 testimony and bead, W1277–1380 interrupted report.
 
 Consult `TBHX_V2_E14_DEEP_READING.md`, especially:
 
@@ -1941,7 +1893,7 @@ Consult `TBHX_V2_E16_DEEP_READING.md` for:
 Consult `TBHX_V2_E19_DEEP_READING.md`, especially:
 
 - §9 — Luo Tong praises Luo Li’s scientific future while restricting present field authority;
-- §10 — Nuonuo’s explicit hero recognition;
+- E19 §10 with R5 and §9 of this study for praise and friendship. The explicit Mandarin hero testimony is in E14 RL25,
 - §11 — transmitter as consensual relational tracking;
 - §14–15 — technocratic manifesto and alarm interruption.
 
@@ -1954,16 +1906,16 @@ Consult:
 
 Priority findings:
 
-- Luo Li’s armor reduces/cancels Original Nice’s power;
-- the armor detects intense `敌意` rather than explicitly naming Fear;
+- reduction in strength claimed, R13,
+- hostility as Luo Li explains the warning, R13,
 - Luo Li interposes between danger and Luo Tong/Nuonuo;
-- Fear attackers massacre the science team;
+- masked attackers linked by the edit to Shang De’s chambers, R15,
 - Luo Tong dies shielding Nuonuo;
 - Luo Li’s grief-to-rage chain is motion-confirmed;
-- Big Johnny’s morphological transformation and Luo Li’s formal/behavioral transformation are parallel but mechanically distinct;
-- later Queen/Cyan intervention supplies boundary/restoration;
+- Big Johnny grows. Luo Li changes in conduct and drawing. The relation between the underlying causes remains open (R21).
+- later Queen and Qīng make room for search and shelter, R22–23,
 - Luo Li mourns at the grave;
-- FOMO immediately circulates her through self-authorship branding.
+- The credits bring FOMO's account of her achievement close to the moment of mourning (R24).
 
 ---
 
@@ -1971,11 +1923,11 @@ Priority findings:
 
 The specialist does **not** resolve the following:
 
-1. the exact sensor mechanism by which Luo Li’s suit detects `敌意`;
-2. whether that hostility detection directly controls nullification automatically;
-3. the exact component and proportion of extraterrestrial material inside the suit;
+1. how the system could detect the hostility Luo Li names,
+2. whether any such warning automatically directs a response,
+3. whether extraterrestrial material has been installed and, if so, which component contains it and in what proportion
 4. whether Luo Li possesses any separate Trust-derived personal ability;
-5. the exact limits, cost, and durability of Trust/Fear nullification;
+5. which effects the proposed mechanism could suppress, for how long and at what cost
 6. whether Fear mechanically amplifies Luo Li’s E20 grief/rage;
 7. whether the Fear attackers that kill Luo Tong are individually created, possessed, augmented, or otherwise constituted by Fear;
 8. the exact long-term status of Project Zero and Glimmer Lab after Luo Tong’s death;
@@ -1986,7 +1938,7 @@ The specialist does **not** resolve the following:
 13. how Luo Li ultimately interprets Luo Tong’s technocratic philosophy;
 14. whether she continues his research, revises it, or rejects specific lines of control;
 15. the final legal or institutional status of anti-Trust/Fear technology;
-16. whether later seasons generalize the suit’s exception beyond alien-derived material;
+16. whether comparable protection would be available without any alien material
 17. Luo Li’s eventual rank, office, and long-term right of exit from hero labor.
 
 These questions should remain open until later source evidence answers them. They should not be resolved merely because one answer would make Luo Li’s arc more symmetrical.
@@ -2029,7 +1981,7 @@ Technical collaboration matters because competence becomes reciprocal evidence.
 
 Glimmer Lab matters because invention requires infrastructure.
 
-Alien material matters because the Trust/Fear order is not metaphysically closed.
+Alien material matters because it puts a limit to the reach of public belief within imaginable distance.
 
 Luo Tong matters because science, love, protection, absence, and control arrive to Luo Li through one complicated father rather than through separate moral categories.
 
@@ -2039,13 +1991,13 @@ Luo Tong wants objective science to control subjectivity.
 
 Luo Li’s world answers with stranger hybrids.
 
-A friendship device becomes an alarm.
+A device given to a friend may be sounding an alarm.
 
 A scientist interprets relational noise.
 
-A suit reads hostility beneath a hero image.
+The girl in the suit has a word for the danger beneath a hero image.
 
-Alien material suppresses socially generated power.
+The failure of an attack makes the material hypothesis worth pursuing.
 
 Protection is produced not by eliminating emotion but by building systems capable of responding to dangerous emotion without allowing it to become sovereign.
 
@@ -2057,7 +2009,7 @@ Her father’s science works.
 
 She stands between Original Nice and the people behind her.
 
-The machine sees what the public image conceals.
+Luo Li reads the warning against the evidence of the smile.
 
 And none of that prevents Luo Tong from dying elsewhere in the same sabotage crisis while shielding Nuonuo.
 
@@ -2079,7 +2031,7 @@ A person cannot ground dignity in perfect authorship over presentation because h
 
 If Luo Li only deserved recognition while she could perform the ideal integration of cute + strong + brilliant + heroic, then she would have built another perfection trap.
 
-The later containment/restoration sequence offers the better standard.
+The interval that Queen secures gives other people a chance to help.
 
 Others can place boundaries around a dangerous state without deciding that the state is the whole person.
 

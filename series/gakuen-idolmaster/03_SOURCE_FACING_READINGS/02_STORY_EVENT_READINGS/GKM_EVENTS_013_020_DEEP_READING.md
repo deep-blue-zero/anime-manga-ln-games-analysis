@@ -8,16 +8,34 @@ source_boundary: GAKUMAS V2 Source Lock 1.0 — dedicated story-event tranche ev
 source_lock: GAKUMAS V2 Source Lock 1.0
 source_commit: 00d150a069a3ffa723a1ff264752ba242024caad
 source_revision: 32
+reinspection_boundary: "Events 017–018 written corrections and Wave 15 follow-up at Source Lock 1.2 revision 88 (f8ff5ef7b243f2f7e3b2723def31072874539ca9); Event 017 parts 03–05 and Event 018 parts 02, 04–05 have ten admitted recording guards."
 governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-23'
+version: "1.4"
+revised: "2026-12-03"
+revision_note: "Records the December Events 017 and 018 corrections from the scoped Wave 15 review and their effect on relationship attribution. The original tranche retains its Source Lock 1.0 boundary."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 ---
 
 # GKM EVENTS 013–020 DEEP READING
+
+<a id="mao-school-film-and-fever"></a>
+
+## Event 017 part 02 · What the camera stays to hear
+
+Rinami sets up a tour of school life. Mao interrupts the planned explanation to help a younger student. The person filming turns that interruption into the ending of her account. Filming gives the scene its form without making Mao’s choice fictitious. [School film and fever memory](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
+> **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** First versioned revision; the text before this date counts as v1.0. Dated notes mark each change: §1.2 continuity notes on the escort-program order (GKM-SAA-269; STRENGTHEN for Events 015 and 018 running in parallel, OPEN for Event 019) and on the Mao–Sena order across Events 013, 017 and 022 (GKM-SAA-157, OPEN), cross-referenced in §6.5, §12, §13.1 and §17 Q8; §2.4, its relationship-promotion row and §12 bound Tsubame's reading of Sena (GKM-SAA-030, STRENGTHEN); §3.5 Misuzu's twice-stated nostalgia (HSCA-118, STRENGTHEN); §9.4 Sumika's first-person gyaru origin (GKM-SAA-078, HSCA-091, STRENGTHEN); §11 and §18 owner-policy note on core integration (GKM-SAA-104). Earlier formulations stay in place beside each note.
+
+> **Revision record — v1.2, 2026-11-25 (Event 014 written-source correction).** **REVISE** the object of Hiro's choice, the speaker of Ume's reported advice, and the audience of China's resolution. **REJECT** the direction and timing of the earlier MVP paraphrase. **REVISE** the account of the post-loss smile and the attribution of the closing words. **PRESERVE** the reciprocal-friendship finding and original replay priorities. The pinned Japanese files for parts 03–05 match byte for byte between Source Locks 1.0 and 1.2. The locators in §3 refer to those written files. Performance coverage follows the [current verification queue](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md).
+
+> **Revision record — v1.3, 2026-11-25 (Events 014 and 015 written source).** **REVISE** Misuzu's post-race question, the speakers in the two castle conversations, the jump across the audience song, and the scope of Rinami's eventual recognition. **PRESERVE** the reciprocal-support finding. All five Event 015 files are byte-identical between Source Locks 1.0 and 1.2. §4 cites the written scenes. The recording review follows the linked verification queue.
+
+> **Revision record — v1.4 (2026-12-03), Events 017–018.** The December 2 Wave 15 write-through **REVISES** who speaks and who receives each turn in Sena’s cafe and smile-advice scenes, Rinami’s proposed camera-role reversal and interview, and the Osaka rehearsal and disclosures (§§6.4–6.6, 7.1–7.4 and §12). It **STRENGTHENS** the bounded distinction between Hiro’s narration, revised stage role and authorship (§7.3). The rehearsal decision is prospective, the university account skips some detail, and the styling offer remains prospective. The base tranche remains Source Lock 1.0 revision 32. The later written corrections and six-part Wave 15 recording comparison use Source Lock 1.2 revision 88, f8ff5ef7b243f2f7e3b2723def31072874539ca9, with nine accepted person-scoped answers across ten guards. [Wave 15 reconciliation record](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_AV_RECONCILIATION_20261203.md).
 
 ## 0. Scope, method, and principal finding
 
@@ -83,6 +101,11 @@ Event numbering again cannot be used as a calendar. This tranche contains severa
 | Event 018 | escort-program state; Sumika is still managing dance-related fear after injury | high locally; moderate global placement | Mao is third-year lead; Sumika and Hiro are first-year participants; Sumika describes ongoing graded return to dance |
 | Event 019 | escort-program emergency replacement state; likely after prior regional program installments, but exact order beyond program continuity remains bounded | high for program identity; moderate-high for relation to E015/E018 | student council describes Nagoya as the next upcoming escort-program performance; Saki is recruited as exceptional first-year substitute leader |
 | Event 020 | first-year Lilja–Sumika shared-life state, less than one year into their present cohabitation/routine | high locally | they explicitly say it has not yet been a year; both are active Hatsuboshi idols and discuss current work, SNS, and magazine questionnaires |
+
+**Continuity notes — 2026-11-15 (source-to-analysis audit).**
+
+- **Events 015, 018 and 019 (GKM-SAA-269; STRENGTHEN for E015 ∥ E018, OPEN for E019).** While planning the Osaka program, Mao says that Rinami's escort program with Lilja and China is supposed to go to Hiroshima (`adv_event_018_main-01` L186–L209). Event 015 is therefore planned or under way when Event 018 begins. Mao adds `ことねたちは例外みたいだし`, with emphasis on `例外` in A1 (L216). The most economical referent is the first-year-led Nagoya unit of Event 019, where the council calls Nagoya the next scheduled program performance (`adv_event_019_main-01` L96–L117). If that identification holds, the Event 019 emergency arrangement is already known when Event 018 begins, which revises the Event 019 row's "likely after prior regional program installments" (retained above). This is inference only: Event 019 does not mention Osaka or Hiroshima, and `例外` could refer to another arrangement involving Kotone.
+- **Events 013, 017 and 022: Mao and Sena (GKM-SAA-157; OPEN).** In Event 017, Mao's inner speech says that she has lost even the right to chase Sena and has been averting her eyes (`adv_event_017_main-04` L433–L472). In Event 022 she has avoided Sena's third-year lives (`adv_event_022_main-05` L277–L289, inner speech) and ends by resolving to stop running (L429–L460). Both states are pre-summer-H.I.F. They cohere with the Event 013 vow `今度こそ` (`adv_event_013_main-05` L462–L469) only if they precede it, or if the events are read as separate modular states. The Event 013 vow carries no season anchor; Tsubame's `次の『H.I.F』` (L265) is unspecified. Do not narrate the Event 013 vow as preceding the Event 017 advice. One economical local order is E017/E022 (pre-summer) → E022 resolution → E013 vow before a later H.I.F., but the order stays OPEN. Alternative: Mao vows in Event 013 and regresses in Event 017, since modular events need not cohere.
 
 ### Embedded C1 history inside modular events
 
@@ -191,6 +214,14 @@ Tsubame accepts the successor work only after Sena promises full commitment to t
 
 This interaction is a clean instance of **heroic rivalry as anti-displacement**. Tsubame does not reject Sena's institutional vocation; she refuses to let it become a substitute for continuing to exist as a contestant herself.
 
+**Bounded mutual knowledge — 2026-11-15 (GKM-SAA-030, STRENGTHEN).** Tsubame's reading of Sena is real but bounded. Tsubame detects the distraction (`気もそぞろだな`, `adv_event_013_main-05` L167), and Sena acknowledges it (L183). Sena then gives the student-council production project as her worry. In inner speech she apologizes to Tsubame for withholding the belief that she can no longer grow as an idol (L305–L322). Tsubame's later shrine wish, that Sena grow overwhelmingly by the next H.I.F. (L519–L537), unknowingly targets that hidden fear (§2.5). Event 021 extends the pattern:
+
+- after her first Prima Stella win, Sena confided the pressure to Rinami, not to Tsubame (`adv_event_021_main-04` L47–L92);
+- Sena keeps her envy of Tsubame's "wings" unspoken (`adv_event_021_main-05` L345–L363, inner speech);
+- Sena calls Tsubame's ideal of her Tsubame's own (`adv_event_021_main-03` L243).
+
+Tsubame's claim that Sena can rely only on her (`adv_event_021_main-05` L175) is Tsubame's statement, not an established fact. This complements Relationship Systems II §5.7, where the pair misses affective information that Rinami supplies. Counterevidence: Tsubame does detect Sena's distraction here and her fatigue in Event 021. Sena's inner apology could also be read as conventional dramatic irony rather than a durable asymmetry.
+
 ## 2.5 The shrine: successor logic becomes rival logic
 
 At the arts shrine, Sena wishes for her juniors to succeed at H.I.F. Mao and Rinami instead make declarations aimed at Sena. Mao vows to catch her. Rinami says she lacks Mao's confidence but still wants to confront Sena directly because Sena called her an `敵`/rival. Tsubame wishes that Sena will have grown overwhelmingly by the next H.I.F. because defeating a stagnant Sena would be meaningless.
@@ -216,7 +247,7 @@ Rinami regulates the group, Mao returns an old unanswered promise, Tsubame refus
 ### Relationship promotions
 
 - **Sena ↔ Rinami — PROMOTE:** institutional trust is rooted in Sena's explicit recognition of Rinami's emotional-perceptual competence and Rinami's long history of seeing Sena's less perfect states.
-- **Sena ↔ Tsubame — STRENGTHEN:** childhood/long-term rivalry includes unusually accurate mood detection and the right to challenge Sena's self-displacement into mentorship.
+- **Sena ↔ Tsubame — STRENGTHEN:** childhood/long-term rivalry includes unusually accurate mood detection and the right to challenge Sena's self-displacement into mentorship. *(Bounded 2026-11-15, GKM-SAA-030: Tsubame detects the mood but not the growth-limit belief Sena withholds from her; see §2.4.)*
 - **Sena ↔ Mao — STRENGTHEN:** long asymmetry contains a specific unanswered plea to be pursued; Mao's current challenge is a delayed relational answer.
 - **third-year quartet — PROMOTE:** their present mutual legibility is historically earned. Rinami is not simply “the nice one,” Mao not merely “the prince,” Tsubame not merely “the rival,” and Sena not merely “the leader”; each role has been renegotiated across years of shared observation.
 
@@ -269,7 +300,7 @@ Her solution is not self-punishment for its own sake. She separates what can and
 - rehearse the live;
 - search for strategic ways Class 1-2 can compete.
 
-The crucial admission comes to Misuzu. Hiro had always known that choosing an unusually weak body could someday impose costs on others. She thought she would simply accept that consequence when it came. Then she made friends.
+Hiro tells Misuzu that when she decided to enter Hatsuboshi, she knew her hobby might one day hold someone else back. She had planned to accept that possibility and give up when the time came. Making friends changed what she could bear (`adv_event_014_main-03` L300–331).
 
 > She can tolerate difficulty for herself. She cannot casually tolerate making friends lose because of her.
 
@@ -283,9 +314,11 @@ This is one of the strongest corrections to any “Hiro likes failure” model.
 
 ## 3.3 Ume's advice: shared defeat rather than rescue fantasy
 
-Hiro asks Ume what happens when one's ability is genuinely insufficient.
+**Recorded evidence, 2026-11-25.** The recorded exchange separates Ume’s remembered speech from current Hiro and limits the tail to visible lexical words with the rest of the delivery outside attendance. [Sports day and Hiroshima adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#hiro-and-ume-distinguish-choosing-a-challenge-from-deciding-who-pays-for-it)
 
-Ume gives a strikingly unsentimental answer: sometimes there are very few choices; sometimes the team will suffer and lose. In that situation, **suffer together and be frustrated together**.
+Hiro tells Misuzu that she consulted Ume. Hiro reports Ume's view that limited ability narrows one's choices and can make pain and frustration unavoidable. Hiro then recalls asking what to do in that situation (`adv_event_014_main-03` L335–355).
+
+In the exchange Hiro remembers, Ume urges her to **suffer together and be frustrated together** (L362–372).
 
 She uses sport logic: a player who did not score still has the right to celebrate a win; a player who scored brilliantly still has the right to grieve a loss.
 
@@ -300,13 +333,17 @@ This is a strong example of Ume's relational intelligence being **recipient-spec
 
 ## 3.4 China performs morale as chosen professional labor
 
-China is assigned endurance running, a terrible fit. Her response on the day is not denial. She knows she is likely to struggle and says that until the result is decided she will become an “idiot” who believes in victory and smiles because they are idols.
+**Recorded evidence, 2026-11-25.** China changes addressee and delivery inside the class appeal. Saki’s competitive recognition belongs after a gap and uses a different initiative. [Sports day and Hiroshima adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#china-shifts-from-addressing-a-teammate-to-calling-in-the-class)
+
+China is assigned endurance running and doubts her stamina. She tells Hiro that she has resolved to be a “fool” until the day's events are over. She thinks she would fail as an idol if she faced the contest without a smile. China then addresses the class, asking everyone to believe in victory and keep fighting until the result is decided (`adv_event_014_main-01` L180, `adv_event_014_main-04` L111–169).
 
 This is important for China's `ふにゃ／きり` governance. The bright public posture is neither spontaneous obliviousness nor pure falsification. It is a consciously chosen role performed for collective morale.
 
-Saki later calls China the “boss” of Class 1-2 with genuine competitive respect. The joke works because China has become a moral center despite low physical rank.
+China reports losing her individual event. When Saki says her first place brought the classes level, China insists Class 1-2 has yet to lose. Saki praises China's fighting spirit and calls her the “boss” of Class 1-2 (`adv_event_014_main-04` L245–251, L288–322).
 
 ## 3.5 Misuzu: friendship can motivate effort without converting her into an effort absolutist
+
+**Recorded evidence, 2026-11-25.** The retained race segments separate a fearful pre-race conversation, staged exertion and three heard thoughts, the smile and its separate interpretation, and the final friendship exchange. The pre-race MVP explanation and several later responses fall in the gaps. [Sports day and Hiroshima adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#exertion-relief-and-friendship-across-four-windows)
 
 Misuzu does not suddenly discover that sports festivals are wonderful. She repeatedly says they are troublesome. She trains only “a little.” Even at the decisive relay-like paired event she does not rewrite herself as someone who should have gone all-out from the start.
 
@@ -316,9 +353,11 @@ When Hiro asks Misuzu to try, Misuzu accepts a bounded commitment. At the final 
 
 The point is not that Misuzu's “true self” is a hidden athlete waiting for friendship to unlock it. The event preserves her chosen economy of effort. What changes is **jurisdiction**: friendship gives this particular situation enough value that extraordinary exertion becomes worth choosing.
 
-After losing, Hiro explicitly refuses to complain that Misuzu should have worked harder earlier. Misuzu says getting Hiro motivated was already enough to make Hiro the class MVP. Hiro answers that a permanently full-power Misuzu would not even feel like Misuzu.
+Before the start, Misuzu calls Hiro Class 1-2's MVP because Hiro made Misuzu want to try (`adv_event_014_main-05` L116–158). After Class 1-1 wins, Misuzu asks whether Hiro will say she wishes Misuzu had given her all from the start of the day. Hiro says she won't, thanks her, and says she had fun (L591–651). After they discuss Hiro's smile, Hiro says a Misuzu who went all out from the start would seem unlike herself and would seem weak. Misuzu says she has been thinking something similar (L677–733).
 
 This is mature differentiation: capability does not create an obligation to live permanently at maximum output.
+
+**Nostalgia cue — 2026-11-15 (HSCA-118, STRENGTHEN).** Misuzu twice names the motivated state as nostalgic (`懐かしい`): when she becomes Hiro's pair (`adv_event_014_main-03` L514) and at the decisive race (`adv_event_014_main-05` L116). Temari predicts the comeback from long acquaintance (`美鈴のことは、よく知ってるから`, `adv_event_014_main-04` L476; `adv_event_014_main-05` L408). This is an instance of the tranche's continuity-bearing-witness thesis. The referent of `懐かしい` is unstated. A link to an earlier period of effort with Temari or SyngUp! is plausible but inferential. The jurisdiction reading above stands, with one refinement: Misuzu may experience the exertion as the return of a remembered state rather than as something friendship newly licenses.
 
 ## 3.6 Hiro learns shared disappointment
 
@@ -326,13 +365,13 @@ Before the final event Hiro says she has never been this afraid. The novelty sho
 
 Class 1-2 loses.
 
-The expected state exists: Hiro has failed in a public competition and still feels the uncomfortable consequences. But she is smiling. She cannot fully explain why. Misuzu gives the simplest relational answer: Hiro is smiling, so perhaps the loss can be borne.
+Hiro says the outcome she dreaded is right in front of her and the discomfort is still there. She wonders why she is smiling. Misuzu says she feels something similar. She expected to feel sorry about losing, but seeing Hiro smile makes her think she can let the loss go (`adv_event_014_main-05` L670–710).
 
 Hiro then tells Misuzu directly:
 
 > `あなたはわたしの……大切な友達。大好き。`
 
-Misuzu reciprocates.
+Misuzu answers `はい……わたしもです。` (“Yes … me too”), affirming what Hiro has said (L786–807).
 
 This is not merely friendship confirmation. It changes the structure of failure. Shared disappointment becomes emotionally different from isolated self-authored suffering.
 
@@ -342,13 +381,13 @@ This is not merely friendship confirmation. It changes the structure of failure.
 
 ### Relationship promotions
 
-- **Hiro ↔ Misuzu — PROMOTE:** direct mutual `大切な友達` / `大好き` confirmation; Misuzu's exceptional effort and Hiro's refusal to demand a different Misuzu make the relation strongly reciprocal.
+- **Hiro ↔ Misuzu — PROMOTE (preserved).** Hiro calls Misuzu a dear friend and says `大好き`. Misuzu answers `わたしもです`. Their exchange, Misuzu's choice to exert herself and Hiro's refusal to reproach her support reciprocal friendship (L427–515, L636–662, L786–807).
 - **Class 1-2 collective — STRENGTHEN:** the Worst Three/affiliative culture becomes a class-wide performance ethic capable of facing public loss together.
 - **Class 1-1 ↔ Class 1-2 — STRENGTHEN:** class rivalry is serious but bounded. Saki respects China; Temari recognizes Misuzu's threat; Lilja and Temari compete without dehumanization.
 
 ### Japanese-register evidence
 
-- Hiro's minimal, low-affect grammar makes `大切な友達。大好き。` unusually high-information because it is not surrounded by elaborate emotional language.
+- Hiro states `大切な友達。` and `大好き。` in two brief written turns. The words name the relationship and affection directly (L793, L797).
 - Misuzu retains polite `です／ます` even in intimate exchange; politeness is not evidence of emotional distance.
 - China's `ですわ` register carries both panic and morale leadership.
 - Ume's high-energy directness becomes unusually sober when giving Hiro sport-derived advice.
@@ -357,9 +396,9 @@ This is not merely friendship confirmation. It changes the structure of failure.
 
 **P0:** `adv_event_014_main-03` — Hiro's confession that friends make imposed failure intolerable; Ume's “suffer together” advice.
 
-**P0:** `adv_event_014_main-05` — Hiro's pre-race fear, Misuzu carrying Hiro, post-loss smile, and mutual `大好き`.
+**P0** — `adv_event_014_main-05` covers Hiro's pre-race fear, Misuzu carrying Hiro, Hiro's post-loss smile, and the exchange of Hiro's `大好き` with Misuzu's `わたしもです`.
 
-**P1:** `adv_event_014_main-04` — China's “be an idiot until the end” morale speech and Saki's “Class 1-2 boss” recognition.
+**P1** — `adv_event_014_main-04` covers China's personal resolution to Hiro, China's appeal to the class and Saki calling China the “boss” of Class 1-2.
 
 ---
 # 4. Event 015 — Hiroshima escort live: mentorship becomes reciprocal production
@@ -404,11 +443,11 @@ China then suggests researching Hiroshima itself so the MC can be locally respon
 
 ## 4.3 Lilja's audience imagination becomes stagecraft
 
-At the venue, Lilja notices that the stage is wider than expected and proposes changing gesture and fanservice scale so people in the back can see clearly.
+At the venue, Lilja says the stage gives them more room to work than she expected (L42). Rinami singles out the lateral space (L50/58). Lilja addresses her senior cautiously before asking to change the choreography and fanservice (L70/75). Her delivery steadies as she offers a concrete criterion at L90/94. A person in the back row should be able to see. [Heard proposal and rehearsal limits](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md)
 
-This is a strong Phase-4 confirmation of Lilja's transition from execution-absorbed beginner to audience-directed performer. Her concern is not “can I perform the prepared movement correctly?” but “how does this movement reach a spectator located elsewhere in the room?”
+Lilja's proposal extends her attention from executing the movement to what a person at the back can see. China endorses the idea and Rinami suggests trying it in rehearsal (`adv_event_015_main-03` L42–113).
 
-The same pattern appears during Hiroshima sightseeing. Lilja's historical mistakes and cultural curiosity are not treated as embarrassing evidence that she does not belong. Rinami immediately reframes a mistaken “Ieyasu lived in Hiroshima Castle” assumption as potentially useful MC material because mutual cultural ignorance can be funny and humanizing.
+At Hiroshima Castle, Rinami corrects Lilja's assumption about Ieyasu and suggests telling the story during the MC. Lilja says she would be embarrassed. China answers that they know little about Swedish castles (`adv_event_015_main-03` L197–268). Onstage, Lilja tells the audience she had assumed Ieyasu lived in every Japanese castle. Rinami takes up the Swedish comparison and China says the ignorance goes both ways (`adv_event_015_main-04` L331–378). Lilja chooses how to retell the mistake herself, and the other two share the joke.
 
 ### Claim transitions
 
@@ -417,17 +456,19 @@ The same pattern appears during Hiroshima sightseeing. Lilja's historical mistak
 
 ## 4.4 China takes over the crisis that Rinami thought she had to solve
 
-The strongest scene occurs when the audio fails mid-live.
+**Recorded evidence, 2026-11-25.** The original Japanese recording carries the invitation and audience effects across a time cut, with the cheer itself elided. The companion score and the failed accompaniment have distinct roles. [Sports day and Hiroshima adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#the-crowd-scene-reports-a-cheer-that-playback-elides)
 
-Rinami's internal reaction is immediate responsibility: she is the third-year leader and must keep talking. Before she can find the solution, China steps in. She announces that the group has prepared a local song and begins an a cappella Hiroshima baseball-team support song, bringing the audience into the gap until the equipment is restored.
+Rinami privately registers that the next track has failed to start. She asks the audience to wait and privately reminds herself that, as the third-year, she has to keep the show going (`adv_event_015_main-04` L389–485).
 
-Rinami is surprised specifically because **China is improvising**.
+China announces that the trio learned a local song. Lilja recognizes what she means, and Rinami identifies the Hiroshima baseball cheer. China invites the audience to sing it with the trio a cappella (L495–596). A time transition takes the scene from the invitation to China's thanks. Lilja says the equipment seems fixed, and Rinami says she enjoyed singing together with the audience before introducing `キミとセミブルー` (L611–646). The story establishes participation through their words. The script skips the cheer itself.
+
+Rinami privately wonders whether China is ad-libbing (L548). How far China had prepared for this contingency remains open.
 
 The incident matters for both characters.
 
-China does not wait for senior permission because the situation requires an answer. Her earlier local-research idea becomes actionable public judgment. She is not merely “cute junior with ideas”; she can organize a room under uncertainty.
+China takes the initiative while Rinami is trying to steady herself. China's earlier proposal to gather local material gives her intervention a precedent (`adv_event_015_main-02` L307–358).
 
-Rinami does not react defensively to the loss of control. After the live she acknowledges that the juniors carried her too.
+After the live, Rinami says her mind went blank and thanks the two juniors aloud (`adv_event_015_main-05` L129–140). Later she privately recognizes that they had led her too (L194–198).
 
 > `3年生だから、ふたりを引っぱらなきゃ` becomes `私も、ふたりに、引っぱってもらってた`.
 
@@ -435,7 +476,9 @@ That is almost a textual gloss on **reversible hospitality**.
 
 ## 4.5 Seniority becomes a reversible relation
 
-China and Lilja still credit Rinami. Lilja says they could act freely because Rinami remained steady. China says the fans smiling is enough to define the live as a success. The correction is therefore not that senior mentorship was unnecessary. It is that successful mentorship creates juniors capable of returning support.
+**Recorded evidence, 2026-11-25.** Rinami’s response to the two others is first aloud. The recognition that they also led her comes in voiced inward thought. Their contribution and their continuing deference coexist. [Sports day and Hiroshima adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#what-rinami-acknowledges-to-the-others-and-to-herself)
+
+China praises Rinami's work as MC. She says the show counts as a success if the fans are smiling. Lilja says Rinami's apparent composure gave them room to act freely (`adv_event_015_main-05` L149–171). Their accounts can stand alongside Rinami's own experience of going blank. The tour puts capacities to work that the girls already brought to it. For example, Rinami had already credited China's student-council ideas when explaining the program (`adv_event_015_main-01` L73–90).
 
 The relation evolves:
 
@@ -443,15 +486,15 @@ The relation evolves:
 
 ### Event 015 thesis
 
-> **Good mentorship is successful when it produces people who can carry the mentor without first ceasing to be juniors.**
+> **Rinami's role as senior leaves room for the juniors to exercise judgment and for Rinami to receive their help.**
 
-Rinami's authority is not diminished when China saves the transition or Lilja modifies staging. The event treats receiving competence from below as evidence that the senior structure worked.
+Rinami's senior role still matters to the others. Each girl can contribute to the show without adopting the same account of who led at every moment.
 
 ### Relationship promotions
 
 - **Rinami ↔ China — STRENGTHEN:** prior adviser relation becomes reciprocal production; China can act independently inside a frame Rinami helped create.
 - **Rinami ↔ Lilja — PROMOTE:** direct senior/junior bridge rooted in Rinami's remembered first-year hesitation and Lilja's choice to step outside habitual Sumika dependence.
-- **China ↔ Lilja — PROMOTE:** regional-live peers who plan, sightsee, perform, and improvise together; relation is not mediated by their usual closest friends.
+- **China ↔ Lilja — PROMOTE (preserved).** They collaborate on planning, travel and stage adaptation. During the disruption, China invites the audience, and Lilja recognizes the cue and later reports the apparent recovery. They develop this working relationship outside their usual partnerships.
 
 ### Japanese-register evidence
 
@@ -461,7 +504,7 @@ Rinami's authority is not diminished when China saves the transition or Lilja mo
 
 ### AV requests
 
-**P0:** `adv_event_015_main-04` — equipment failure, Rinami's hesitation, and China's spontaneous audience-leading intervention.
+**P0:** `adv_event_015_main-04` — equipment failure, Rinami's hesitation, and China's audience-leading intervention; how far China had prepared it remains open.
 
 **P1:** `adv_event_015_main-05` — Rinami's post-live recognition that the juniors were also pulling her forward.
 
@@ -489,7 +532,7 @@ This matters because Saki's identity was historically built around being the unb
 
 Kotone identifies the feeling before Saki does.
 
-Saki's reaction is not possessive sabotage. It is shame at vulnerability. She says she cannot tell Ume that she is lonely because she cannot show Ume a “weak older sister”; in Saki's logic, if anyone is going to miss the other, Ume should miss Saki.
+Saki admits her loneliness to Kotone and says she cannot tell Ume, who must never see a “weak older sister.” She would prefer to be the sister who is missed. Her selective disclosure is clear in the exchange. Shame, pride and other possible motives remain interpretations. [Paired review](../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_EVENT016_HANAMI_SISTERS_PERCEPTUAL_ADJUDICATION_20261125.md)
 
 The event therefore reveals a residual constraint inside Saki's mature care:
 
@@ -564,9 +607,9 @@ This is unusually clean reciprocity because neither peer is present to perform f
 
 It revises high-friction banter from “they tolerate one another” toward **mutual professional respect that both are embarrassed to state directly**.
 
-## 5.6 Saki and Ume convert separation anxiety into rivalry play
+## 5.6 Saki and Ume compare their separate lives
 
-At the end Saki tells Ume how much fun she had with Kotone's sister. Ume responds by emphasizing how much fun she had with her own friends. They become jealous of each other's independent day and immediately convert that jealousy into playful competitive boasting.
+At the end Saki tells Ume how much fun she had with Kotone's sister. Ume responds by emphasizing how much fun she had with her own friends. The later paired recorded evidence supports reciprocal exaggeration during the comparison. Part 2 explicitly gives Saki loneliness as she speaks to Kotone. The performance in part 5 does not establish the same motive for Ume. Its end shows Saki encouraging Ume to have further fun with her friends. [Recorded part 2 and 5 limits](../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_EVENT016_HANAMI_SISTERS_PERCEPTUAL_ADJUDICATION_20261125.md).
 
 Saki ultimately tells Ume to go have even more fun with her friends.
 
@@ -576,11 +619,11 @@ The result is not emotional detachment. It is a new form of sibling bond in whic
 
 > **Healthy separation does not require pretending that separation feels good.**
 
-Saki, Kotone, Temari, and Ume all encounter the discomfort of another person becoming less dependent. The event's mature answer is neither enclosure nor indifference: preserve connection while allowing the other person to acquire skills, friends, memories, and pleasures elsewhere.
+Saki voices the discomfort of separation. Kotone and Temari see the youngest participant exercise preferences and acquire a new skill with someone else's help. Ume describes her own social plans and joins in the comparison with Saki. The event explores how family and friends can remain close while making room for skills, friends, memories and pleasures elsewhere.
 
 ### Relationship promotions
 
-- **Saki ↔ Ume — STRENGTHEN:** active support for Ume's independent peer world plus acknowledged-but-hidden separation anxiety.
+- **Saki ↔ Ume — STRENGTHEN:** active support for Ume's independent peer world and selective disclosure of loneliness by Saki.
 - **Temari ↔ Kotone — STRENGTHEN:** third-party disclosures establish reciprocal professional admiration beneath blunt peer friction.
 - **Temari ↔ Kotone's younger sister — PROMOTE:** short but substantive teacher/child relation; Temari successfully adapts a remembered pedagogy despite believing she is bad with children.
 - **Kotone ↔ younger sister — STRENGTHEN:** family provision is reciprocated through pride in Kotone's idol identity, not only gratitude for material care.
@@ -592,13 +635,13 @@ Saki, Kotone, Temari, and Ume all encounter the discomfort of another person bec
 - Temari's remembered `りんはぁ……` sharply lowers age/register and is valuable evidence for the embodied intimacy of the earlier Rinha relation.
 - Saki's repeated self-reference through `お姉ちゃん` shows role identity operating even when Ume is not physically present.
 
-### AV requests
+### Event 016 audiovisual requests and results
 
-**P0:** `adv_event_016_main-03` — Temari's Rinha memory and immediate repetition of the same instruction to Kotone's sister.
+**P0, part 03.** Temari remembers Rinha teaching her and applies the instruction to Kotone's sister. The listening coverage of the recalled voice and distinct present-day teaching is recorded with the matching scene. [Current Rinha AV reading](../../05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_CARBON_CHARACTER_RECONCILIATION_20261125.md)
 
-**P1:** `adv_event_016_main-02` — Saki realizing she is lonely but refusing to show a “weak older sister.”
+**P1, part 02.** The paired recording supports Saki's direct admission to Kotone and her stated limit with Ume. What drives her need to keep that limit remains open. [Paired review](../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_EVENT016_HANAMI_SISTERS_PERCEPTUAL_ADJUDICATION_20261125.md)
 
-**P1:** `adv_event_016_main-05` — Saki/Ume competitive jealousy over separate friend outings; test whether the scene plays as insecurity, affection, rivalry, or all three.
+**P1, part 05.** The paired recording supports a playful contest over whose outing was more fun and Saki's encouragement of Ume's separate plans. Ume's motive for protesting and whether the next outing takes place remain open. [Verification queue](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md)
 
 ---
 
@@ -644,9 +687,9 @@ This is one of the clearest low-drama statements of Sena's institutional vocatio
 
 ## 6.4 Leisure reveals Sena without invalidating Sena
 
-On the group day off, Sena becomes an exuberant idol fan, buys goods, knows her own licensed merchandise, wants to eat at the fast-food restaurant where Kotone works, and misunderstands a menu's “happy wink 0 yen” joke as an orderable item.
+On the group day off, Sena says she bought plenty of her favorite idols’ goods. When Mao notices Sena’s own photo card, Sena identifies it as the one commemorating her Prima Stella win and says it is officially authorized by Hatsuboshi (main-03 L100–135). She wants to eat at the fast-food restaurant where Kotone works. At the counter she asks Kotone for the Happy Wink listed at zero yen. Mao orders a fair set and directs her toward the seats. Sena protests that she has not finished ordering the wink. The exchange leaves her private intent and whether the item was ever provided open. [Sena, Kotone and Mao at the counter](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_017_main-03.txt#L369-L462)
 
-She gets sauce on her mouth. Rinami catches the lapse. Sena is embarrassed.
+She gets sauce on her mouth. Tsubame points it out (main-03 L507). Sena reacts, and Rinami comments that this is the first time she has seen the president off guard (L517–525).
 
 The event refuses the obvious “real Sena versus perfect Sena” binary. Sena herself says she is proud that idolhood consumes her life and does not experience perfect conduct as imprisonment. Yet she also admits that casually eating fast food and talking with friends was a small dream.
 
@@ -662,11 +705,13 @@ This is a powerful theoretical statement for the corpus. Ordinary life is not me
 - **Sena — STRENGTHEN:** love of idolhood is not only competitive appetite; it includes fandom, institutional stewardship, and interest in how ordinary emotion becomes public art.
 - **Institution — STRENGTHEN:** Hatsuboshi's training ecology includes civic collaboration, publicity, budget governance, and the management of everyday student experience.
 
+**Recording follow-up (2026-11-30).** Sena’s exuberant request gives way to a quieter statement about what idols can sing about. Tsubame’s warning, Rinami’s observation and Sena’s account are separate turns. The listeners differ over the initial earnest and playful shading. The recorded span supports neither a fulfilled wink nor a song demonstration. [Scoped recording adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table)
+
 ## 6.5 Mao tells Sena that the unguarded smile belongs on stage too
 
 The paired amusement-park game produces a rare Mao–Sena conversation without Rinami or Tsubame mediating.
 
-Mao internally admits that she has avoided looking directly at Sena because Sena resembles the star Mao once admired and lost. Sena, meanwhile, says that she has spent the day forgetting to maintain “perfect Juo Sena.” She does not describe this as liberation from a false identity; she remains proud of the disciplined form.
+Mao recalls inwardly that she once thought of Sena as a rival. She says that while she struggled, Sena rose high enough that Mao felt she no longer had the right even to follow. In a further inward turn she says Sena reminds her of someone she admired and that she has been looking away. The two thoughts give different reasons for the difficulty. Sena says aloud that she has spent the day forgetting to maintain “perfect Juo Sena.” She does not describe this as liberation from a false identity; she remains proud of the disciplined form.
 
 Mao answers with a performance proposition:
 
@@ -676,19 +721,25 @@ This is not a request that Sena stop being the crown. It is an invitation to **e
 
 The logic parallels Mao's own integrated model: authenticity comes through the freedom to choose and integrate roles, not by stripping role away.
 
+*Continuity bound — 2026-11-15 (GKM-SAA-157, OPEN).* Mao's inner speech in this scene says she has lost even the right to chase Sena and has been averting her eyes (`adv_event_017_main-04` L433–L472). That state is hard to place after the Event 013 vow `今度こそ`. Read "intimidated observer toward peer interpreter" (Event 017 relationship promotions below) as movement within Event 017, not as progress beyond Event 013. See the §1.2 continuity notes.
+
+**Recording follow-up (2026-11-30).** Mao’s inward comparison and her spoken recommendation about Sena’s smile use distinct registers. Sena responds to the advice in the overt exchange. The recording leaves the unnamed comparison, any later adoption of the advice and the H.I.F. outcome open. [Scoped recording adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners)
+
 ## 6.6 Rinami's camera turns observation into self-revision
 
-Rinami begins the week worried that she may love idols less than the others because she feels stalled while Mao and Tsubame seem to move forward.
+After a week of following her friends, Rinami tells Tsubame that she had recently lost confidence. She felt stalled while Mao and Tsubame seemed to move forward and wondered whether her love for idols was weaker (main-05 L123–173).
 
 After filming them, her conclusion changes. She sees the senior quartet as idols not only on stage but in the way they pursue dreams, help juniors, work, play, and love other idols. Their ordinary lives remain luminous because vocation organizes what they do.
 
-Her final definition is explicit:
+In the closing sequence Mao says she will take over the camera because Rinami’s own daily life has not yet been filmed. Rinami protests, and Sena announces a further week of filming (main-05 L492–546). Rinami then completes her definition in the closing interview.
 
 > an idol is a star on stage, but also someone whose dream-pursuing daily life can shine and give other people energy.
 
-Then the others turn the camera back on Rinami. The observer is made observable.
+The opening interview stops at `私にとって、アイドルは――` (main-01 L88). In the closing sequence the question is labelled `ナレーション` (main-05 L559) and assigned Mao’s voice cue at L560; Rinami’s own answer and voice cue follow separately (L565–566).
 
-That reversal matters. Rinami cannot remain the invisible caretaker/editor who captures everyone else's charm. Her friends insist that **her ordinary self also belongs inside the record**.
+That reversal matters. Rinami began as the friend whom staff chose to operate the camera, and Sena credits her with planning the outing. The group now proposes making the usual camera operator its subject. The closing interview gives her answer its own space without establishing who finalized the film. [The camera operator’s assignment](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_017_main-01.txt#L224-L236) · [Sena credits Rinami with the plan](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_017_main-05.txt#L377-L399)
+
+**Written-source precision (2026-11-26, Source Lock 1.2 revision 88).** The sauce reminder and following comments have different speakers (`adv_event_017_main-03.txt` L507–525). Rinami’s confidence account is retrospective, and the opening/closing interview frame separates the camera-role change and assigned question voice from her answer. See `adv_event_017_main-01.txt` L88 and `adv_event_017_main-05.txt` L123–190 and L492–591. The earlier Phase-4 labels and Rinami’s distinct documentary narration in other scenes remain. These written corrections grant no new audiovisual answer or gate decision.
 
 ### Event 017 thesis
 
@@ -718,6 +769,8 @@ That reversal matters. Rinami cannot remain the invisible caretaker/editor who c
 **P1:** `adv_event_017_main-02` — Mao's black-coffee pose versus spontaneous dorm-leader help; useful for distinguishing superficial persona ornament from enacted prince vocation.
 
 ---
+**Recording follow-up (2026-11-30).** Rinami hears herself framed as a subject after she offers to film the others, protests, then gives the retained closing answer. The documentary question is labeled narration and has a Mao voice cue. The recorded answer belongs to Rinami. The guard leaves the opening narrator and completion of the camera handoff or final film open. [Scoped recording adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami)
+
 # 7. Event 018 — Osaka escort live: role co-authorship and reciprocal disclosure
 
 **Sources:** `adv_event_018_main-01` through `main-05`  
@@ -728,13 +781,13 @@ That reversal matters. Rinami cannot remain the invisible caretaker/editor who c
 
 ## 7.1 Mao notices constraint before Sumika volunteers it
 
-Mao invites Sumika first. Sumika accepts quickly and treats the Osaka trip as both work and something she can enjoy. During rehearsal, however, Mao notices that Sumika keeps protecting her knee and proposes reducing choreography difficulty.
+Mao invites Sumika first. Sumika accepts quickly and treats the Osaka trip as both work and something she can enjoy. During rehearsal Mao proposes adjusting the choreography and lowering its difficulty (L53). Hiro asks whether the reason is that Sumika is minding her knee (L68).
 
-Sumika initially hears this as criticism of dance quality. Mao clarifies that the problem is injury risk, not lack of talent.
+Sumika asks whether her dancing was bad (L62). Mao says that if she is injured, she should not be participating in the unit (L93). Her words state a conditional concern, not a finding of injury.
 
-Sumika then explains the real state: the knee is physically recovered, but intense movement still triggers a psychological block. She has been working through it gradually with Saki and Lilja.
+Sumika says her knee is fine and attributes the remaining problem to her own mind (L100–109). She reports gradually working through it with Saki and Lilja and says intense choreography is still difficult for her (L125–140).
 
-Mao's response is strong senior practice:
+Mao’s proposed response sets out a senior’s responsibilities:
 
 - accept Sumika's account rather than override it;
 - lower risk without treating her as incapable;
@@ -742,25 +795,23 @@ Mao's response is strong senior practice:
 - prohibit further apology;
 - frame the unit as mutual assistance rather than Sumika owing the others compensation.
 
-This is a significant stress test for Mao because her senior/prince role could easily become paternalistic. Here she notices, asks, receives, and changes the plan.
+This is a significant stress test for Mao because her senior/prince role could easily become paternalistic. She proposes an adjustment, Hiro articulates the knee concern, and Sumika supplies her own account. Mao then calls for careful practice and Sumika agrees (L151–164). The exchange records the terms and assent; implementation of a revised routine remains a separate question.
+
+**Written-source precision (2026-11-26; Source Lock 1.2 revision 88).** `adv_event_018_main-02.txt` distinguishes Mao’s initial proposal (L53), Hiro’s knee question (L68), Mao’s conditional injury concern (L93), Sumika’s own account (L100–140), and the proposed practice terms and assent (L151–164). The earlier Phase-4 character and relationship transitions remain at those written scopes. This correction supplies no independent medical finding, observed implementation or new audiovisual disposition.
 
 ### Claim transitions
 
-- **Mao — STRENGTHEN:** prince/senior care can operate through adaptive design rather than rescue theater.
-- **Sumika — STRENGTHEN:** dance fear is not laziness or lack of technical inheritance; she can choose ambitious work while still requiring graded exposure.
-- **Mao ↔ Sumika — PROMOTE:** direct senior/junior trust around embodied vulnerability and production adjustment.
+- **Mao — STRENGTHEN:** Mao’s care as a senior begins here with a proposed change to the work and a discussion of careful rehearsal.
+- **Sumika — STRENGTHEN:** Sumika reports gradually getting used to dancing with Saki and Lilja and still finding intense choreography difficult. She agrees to practice carefully.
+- **Mao ↔ Sumika — PROMOTE:** Sumika describes her difficulty in her own terms. Mao takes it seriously and they agree to practice carefully. Implementation remains a separate question.
 
-## 7.2 Hiro chooses the pair because their interrupted prior lives resemble her own
+**Recording follow-up (2026-11-30).** Mao proposes simplifying the rehearsal. Hiro asks about Sumika’s knee and Sumika answers the concern herself. The shared decision is prospective and does not establish a clinical finding or a performed revision. [Scoped recording adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#who-proposes-changing-rehearsal)
+
+## 7.2 Hiro says a perceived resemblance led her to approach Mao and Sumika
 
 Hiro volunteers to join after hearing Mao and Sumika will travel together. Her surface explanation is simple: she likes them and wants to try the same kind of regional live China and the others are doing.
 
-Her later disclosure adds a second motive.
-
-Hiro already knew Mao had been a child actor and Sumika a ballet prodigy. She recognizes a structural resemblance: each had a substantial life before the present idol role, and each entered Hatsuboshi after a path that did not continue straightforwardly.
-
-Hiro herself then reveals that she is already a university graduate.
-
-This is not a claim that their biographies are “the same.” The important point is **recognition through discontinuity**. Hiro approaches people whose current first-year/third-year student identity visibly fails to exhaust their history.
+Later, Hiro tells both that she is a university graduate and that hearing about their lives made her want to share part of hers. Much of her account is elided. She says she already knew Sumika had been a ballerina and Mao a child actor, and that she thought they were alike. She calls that the real reason she first approached them. Mao says this makes sense of the approach given how little they had previously talked. The scene gives Hiro’s stated reasons for approaching them and for disclosing now. Their prior experiences differ, and the shared feature Hiro singles out is her sense of resemblance. [Hiro’s disclosure and the earlier approach](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_018_main-05.txt#L234-L365)
 
 ### Claim transitions
 
@@ -786,35 +837,39 @@ This is **reciprocal authorship**, not simple fanservice texture.
 
 Mao also gets to play a prince in a context where the role is neither defensive nor imposed. She later says she had wanted to act again and enjoyed it. Event 018 therefore strengthens the claim that princehood remains a genuine positive desire after role integration.
 
-Sumika's reaction to the romantic/theatrical language also matters. She can perform a vulnerable heroine while internally experiencing real embarrassment. Performance does not require emotional detachment from the material.
+Before the altered ending, Sumika’s inward turn describes her heart pounding. After the play Hiro says she is embarrassed. These are separate responses by different performers, and both are compatible with taking part in a staged romance. [Sumika’s inward response](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_018_main-04.txt#L110-L125) · [Hiro describes her response after the play](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_018_main-04.txt#L305-L315)
 
-## 7.4 Sumika feared Hiro because Hiro threatens the usefulness of the mask
+**Recording follow-up (2026-11-30).** Hiro’s storybook narration gives way to her surprise in the revised role and her later question about the change. Sumika explains that she wanted Hiro to join the play. Mao credits Hiro with the original script and describes their addition. The acoustic mix and release of Hiro’s final line remain open. [Scoped recording adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending)
+
+## 7.4 Sumika explains why she had been avoiding Hiro
 
 After the live, Hiro asks Sumika directly whether Sumika had been avoiding her.
 
 Sumika says yes.
 
-The reason is not dislike. She felt as though lies would not work on Hiro, and that made Hiro frightening.
+Sumika says she had felt that lies would not work on Hiro and that this frightened her a little. The account describes Sumika’s expectation in this relationship. [Sumika’s own explanation](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_018_main-05.txt#L490-L520)
 
-This is one of the sharpest ensemble tests of Sumika's chosen brightness/avoidance structure. Hiro is dangerous not because she attacks the mask but because she seems able to see the mechanism by which it is being used.
+This tests how far Sumika can rely on concealment with a person she expects would be hard to mislead. That expectation comes from Sumika. Hiro’s question brings the earlier avoidance into the conversation, and the exchange goes on to their interest in talking and in a future makeover.
 
-The event's answer is not forced confession. Sumika has already voluntarily explained the knee issue; Hiro has voluntarily revealed her degree and motive for approaching them. Reciprocal disclosure makes the asymmetry less threatening.
+Sumika has already given her account in the rehearsal discussion about her knee. Hiro has told both peers about herself and explained why she approached them. In the later exchange that reciprocity can help explain why they are willing to keep talking. The scene cannot establish that the earlier fear has gone away.
 
-Hiro then admits she had wanted to talk to Sumika for a long time, likes Sumika's fashion, and wants Sumika to make her into a gyaru. Her reason is characteristically Hiro-like: it seems not to suit her.
+Hiro tells Sumika she has wanted to talk to her for a long time and likes her fashion. She says she wants to try being a gyaru and thinks it might not suit her. Sumika offers to give her a makeover another time, and Hiro accepts. [Interest, offer and answer](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_018_main-05.txt#L545-L593)
 
 That last line preserves resistance-seeking inside a social/fashion domain. Hiro is interested in mismatch itself—but the mismatch is now pursued collaboratively rather than as private self-punishment.
+
+**Recording follow-up (2026-11-30).** Hiro discloses her prior graduation to Mao and Sumika across an elided interval. She later asks Sumika separately about avoidance. Sumika describes her own apprehension and offers future styling help. Mao is depicted asleep in the second conversation, whose exact earshot, follow-through and broader effects remain open. [Scoped recording adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#two-disclosures-with-different-audiences)
 
 ### Event 018 thesis
 
 > **People become safer to be known by when observation becomes reciprocal.**
 
-Hiro begins with informational advantage. Mao and Sumika become more comfortable only after all three can author, expose, and alter one another in return.
+Hiro begins with prior knowledge that the other two do not know she has. Mao and Sumika add to Hiro’s script. In a separate exchange, Hiro shares something of her own history with both. Sumika then offers to share expertise that Hiro wants to try. These different acts make the exchange of attention observable. They leave the durability of the change open.
 
 ### Relationship promotions
 
-- **Hiro ↔ Sumika — PROMOTE:** initial fear of Hiro's perceptiveness is explicitly named and answered through mutual disclosure and future play.
-- **Hiro ↔ Mao — PROMOTE:** Hiro's prior observation becomes direct respect; Mao receives Hiro's disclosure without treating her as aberrant.
-- **Mao ↔ Sumika — STRENGTHEN:** Mao accommodates embodied fear without reducing Sumika to injury; Sumika trusts the unit with information relevant to safe production.
+- **Hiro ↔ Sumika — PROMOTE:** Sumika tells Hiro that she had felt lies would not work with her and that this made her a little afraid. She offers a future makeover later in their exchange.
+- **Hiro ↔ Mao — PROMOTE:** Hiro tells both peers that she approached them because she thought they were alike. Mao rejects the suggestion that she despises Hiro and says the explanation makes sense to her.
+- **Mao ↔ Sumika — STRENGTHEN:** Sumika explains her difficulty to the unit and accepts a plan for careful practice. Mao responds to her account with proposed rehearsal terms rather than an independently demonstrated accommodation.
 - **Mao–Sumika–Hiro trio — PROMOTE:** each member contributes a different authorship function—senior staging, embodied performance, structural observation/scriptwriting—and each becomes object as well as author.
 
 ### Japanese-register evidence
@@ -825,7 +880,7 @@ Hiro begins with informational advantage. Mao and Sumika become more comfortable
 
 ### AV requests
 
-**P1:** `adv_event_018_main-02` — Mao noticing Sumika's knee protection and shifting from performance evaluation to care/plan revision.
+**P1:** `adv_event_018_main-02` — Hiro’s knee question, Sumika’s account and Mao’s proposed rehearsal adjustment. Test delivery and assent without assuming a diagnosis or implemented routine.
 
 **P0:** `adv_event_018_main-04` — Hiro's surprise when the other two rewrite her into the play; useful for observer-to-participant transition.
 
@@ -1026,6 +1081,8 @@ The scene should not be flattened into “destiny” as objective metaphysics. I
 
 Lilja then says she wants to refill Sumika's Sweden memories with happy experiences the next time they visit.
 
+**Owned turns and guarded limits — 2026-12-03.** H10 enters within Sumika’s L245 and excludes the earlier food and family passages. Sumika proposes the future show and gives her own account of changing attachment. Lilja explains what she had assumed about Sumika’s reluctance, gives her own return hypothetical and promises to make happy memories. Sumika’s loneliness and Lilja’s remembered impression remain attributed accounts. The excerpt furnishes no travelled itinerary, completed concert or durable outcome. [Lilja’s account](../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#sweden-and-separately-owned-dreams) · [Sumika’s account](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#sweden-and-two-possible-futures)
+
 This is not erasure of trauma. It is **memory expansion**: painful history remains true while new shared experience prevents it from owning the entire place.
 
 ### Claim transitions
@@ -1047,6 +1104,8 @@ Then she immediately escalates toward a thirty-minute evangelism video, forcing 
 The comedy preserves the character mechanism. Lilja's restraint is often not lack of passion but governance of **very strong passion**. Once permission is granted, intensity appears quickly.
 
 This is relevant to her performance model. The shy exterior is not evidence of low inner amplitude.
+
+**Sumika's gyaru origin — 2026-11-15 (GKM-SAA-078, HSCA-091; STRENGTHEN).** In the same mall section Lilja asks when Sumika acquired her cosmetics knowledge. Sumika answers that after quitting ballet and returning to Japan she dressed gyaru-style in rebellion against her nagging mother, learned from friends and magazines, and found that the style had become natural to her (`adv_event_020_main-03` L186–L211; `気づいたら、馴染んでた`, L211). HSCA-091 identified this as the only first-person account in Source Lock 1.0 of where Sumika's gyaru presentation came from. Observation: the style was adopted after the ballet loss and became habitual. Inference for the Sumika core: "authentic" should not imply "original"; the gyaru self is an acquired identity that became true. Counterevidence: Sumika's pleasure in fashion here is unforced, and elsewhere she defines gyaru as a state of heart (`ギャルっていうのはね。心の在り方だから！`, `transcripts_raw/04_support_card_stories/support_series_3/story_0073/part_03.txt` L180). The core-level revision belongs to the Sumika core and its evidence matrix.
 
 The same section contains a telling self-definition. When Sumika worries that idol work leaves less time for hobbies, Lilja says both dream and hobby matter and she intends to choose both, even if that is selfish or unrealistic. The most dramatic phrasing turns out to be an anime quotation, but that does not make the commitment false. Lilja borrows media language to articulate a genuine value.
 
@@ -1077,6 +1136,8 @@ The final questionnaire asks what each would do if she were not an idol.
 Lilja describes a recurring dream in which she graduates without becoming an idol, works in translation spreading anime/manga internationally, and one day sees Sumika on television with Saki, Temari, and Kotone. The four are introduced as classmates. Lilja is absent.
 
 Sumika reveals a complementary dream: she never fully returns to dance, gives up idolhood, becomes a makeup artist, and eventually works on a now-famous idol Lilja. They politely reminisce as if their old promise no longer has force.
+
+**Two narrated dreams — 2026-12-03.** H11 preserves the strict terminal guard at child 157.417 s and parent 1527.400 s. Lilja owns the translation account and Sumika owns the makeup account. Each describes a possible profession and a different loss, then states a present commitment in her own turn. The dreams are heard as narration. There is no displayed occupational future, later stage or proof that their fears are resolved. Part 04 retains separate scope. [Guarded scope](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#sweden-and-two-possible-futures)
 
 Both alternate lives are viable. Neither is portrayed as misery or moral failure. That is why the fear is sharper.
 
@@ -1220,6 +1281,8 @@ For later relationship synthesis, **predictability of friction** should be track
 
 The following transitions are tranche-level routing instructions, not replacements for the full character ledgers.
 
+> **2026-11-15 (owner policy, source-to-analysis audit GKM-SAA-104):** event deltas are now integrated into the character cores as dated, attributed additions; see each core's 'Phase-4/5 integration pointers' section.
+
 | character | transition | Events 013–020 evidence | current implication |
 | --- | --- | --- | --- |
 | Hanami Saki | **STRENGTHEN / OPEN** | E016 permits Ume's independent friend world while concealing her own loneliness; E019 builds a functioning unit around Temari/Kotone's differentiated strengths | pedagogy and leadership are increasingly relationally adaptive; older-sister identity still constrains admitted vulnerability |
@@ -1227,7 +1290,7 @@ The following transitions are tranche-level routing instructions, not replacemen
 | Fujita Kotone | **STRENGTHEN** | E016 sibling reciprocates pride; E019 family accepts work priority and Kotone operates comfortably inside peer unit | provider identity is increasingly reciprocal; family and friendship can authorize idol self-investment |
 | Arimura Mao | **STRENGTHEN** | E013 old regret toward Sena; E017 role-integration advice to Sena; E018 adaptive senior leadership and joyful prince acting | princehood is genuine vocation when chosen and audience/recipient-sensitive, not merely a defensive shell |
 | Katsuragi Lilja | **STRENGTHEN / REVISE** | E015 independently accepts senior opportunity and adjusts stagecraft for distant spectators; E020 publicly integrates fandom and defends dream+hobby dual commitment | courage is increasingly self-authored and audience-directed; borrowed media language can be an authentic expressive resource |
-| Kuramoto China | **STRENGTHEN** | E014 consciously performs morale; E015 rescues live through improvised local audience leadership | receptive authority now includes crisis command and chosen morale labor |
+| Kuramoto China | **STRENGTHEN** | E014 consciously performs morale. In E015 China offers a familiar local cheer and invites the audience to sing with the trio during a playback failure. | receptive authority includes crisis leadership and chosen morale work |
 | Shinosawa Hiro | **STRENGTHEN / REJECT** | E014 explicitly dislikes a form of suffering whose cost falls on friends; E018 seeks socially collaborative mismatch and reciprocal disclosure | “loves failure/hardship” is decisively inadequate; resistance-seeking is consequence-sensitive and relationally governable |
 | Himesaki Rinami | **STRENGTHEN** | E013 first-year class regulation and Sena's recruitment logic; E015 mentorship reverses; E017 observer becomes observed | reversible hospitality and receptive authority are deeply historical; mature care preserves others' authorship and accepts return support |
 | Shiun Sumika | **STRENGTHEN** | E018 names fear of Hiro seeing through avoidance; E020 reclaims Sweden through Lilja and shows hobby/fashion competence as world-opening care | chosen brightness remains genuine while protecting vulnerability; relational safety can reduce the need for concealment |
@@ -1245,19 +1308,19 @@ The following edges are strong enough to enter the cumulative relationship ledge
 | relation | event state | promotion |
 | --- | --- | --- |
 | Sena ↔ Rinami | E013 | Sena explicitly recruits Rinami for emotional perception she/Tsubame lack; Rinami has long access to Sena's less-perfect states |
-| Sena ↔ Tsubame | E013 | rivalry includes mood recognition and refusal to let Sena substitute mentoring for self-development |
-| Sena ↔ Mao | E013/E017 | Mao's old failure to promise pursuit becomes present challenge and role-expansion advice |
+| Sena ↔ Tsubame | E013 | rivalry includes mood recognition and refusal to let Sena substitute mentoring for self-development; *bounded (2026-11-15, GKM-SAA-030): Sena withholds her growth-limit belief from Tsubame (`adv_event_013_main-05` L305–L322, inner speech) and confided the Prima Stella pressure to Rinami (`adv_event_021_main-04` L47–L92); see §2.4* |
+| Sena ↔ Mao | E013/E017 | Mao's old failure to promise pursuit becomes present challenge and role-expansion advice; *order OPEN (2026-11-15, GKM-SAA-157): do not read the E013 vow → E017 advice as a progression; see the §1.2 continuity notes* |
 | senior quartet | E013/E017 | long-duration peer system with differentiated functions: regulation, challenge, performance interpretation, institutional leadership |
-| Hiro ↔ Misuzu | E014 | **PROMOTE:** mutual `大切な友達` / `大好き`; shared loss and chosen exceptional effort |
-| Rinami ↔ China | E015 | senior/junior relation becomes explicitly reversible during live crisis |
+| Hiro ↔ Misuzu | E014 | **PROMOTE** preserved. Hiro says `大切な友達` and `大好き`. Misuzu affirms with `わたしもです`. Shared loss and Misuzu's chosen effort give the friendship reciprocal expression. |
+| Rinami ↔ China | E015 | China steps forward during the playback failure. Rinami thanks both juniors aloud and later recognizes the returned support privately. |
 | Rinami ↔ Lilja | E015 | Rinami supplies opportunity she once lacked; Lilja accepts without relying on Sumika |
-| China ↔ Lilja | E015 | direct peer collaboration in planning, travel, stage adaptation, and crisis performance |
-| Saki ↔ Ume | E016 | autonomous friend worlds are actively supported; separation anxiety persists without enclosure |
+| China ↔ Lilja | E015 | Direct peer collaboration in planning, travel and stage adaptation. Lilja recognizes China's cue during the crisis and later reports the apparent equipment recovery. |
+| Saki ↔ Ume | E016 | Saki actively supports separate social plans and acknowledges loneliness privately to Kotone |
 | Temari ↔ Kotone | E016 | third-party testimony confirms reciprocal professional admiration beneath antagonistic banter |
 | Temari ↔ Rinha | E016 historical | Rinha's coaching language persists as Temari's later teaching repertoire |
-| Hiro ↔ Sumika | E018 | fear of being seen through becomes reciprocal disclosure and planned shared play |
-| Hiro ↔ Mao | E018 | structural recognition of prior-life discontinuity becomes direct mutual respect |
-| Mao ↔ Sumika | E018 | senior notices embodied fear and adapts production without infantilization |
+| Hiro ↔ Sumika | E018 | Sumika recalls feeling that lies might not work on Hiro. In a separate later turn she offers Hiro a makeover; it remains prospective. |
+| Hiro ↔ Mao | E018 | Hiro says she felt a resemblance to Mao and Sumika. Mao says Hiro’s explanation makes sense and refuses the suggestion she despises her. |
+| Mao ↔ Sumika | E018 | after Hiro’s knee question and Sumika’s account, Mao calls for careful rehearsal and Sumika agrees. Proposed terms and implementation remain separate. |
 | Saki ↔ Temari ↔ Kotone | E019 | **PROMOTE:** high-friction peers become travel-capable operational friends with stable domain roles |
 | Temari ↔ Misuzu | E019 | direct evidence that care can persist across physical separation and independent peer functioning |
 | Lilja ↔ Sumika | E020 | **PROMOTE:** shared Sweden history, mutual world-expansion, intimate trait knowledge, and complementary feared futures form a central Phase-6 relationship dossier |
@@ -1278,6 +1341,8 @@ Events 015, 018, and 019 collectively establish a recurring program architecture
 - the pedagogical goal is not merely junior observation. Juniors are expected to produce, adapt, and sometimes lead.
 
 This should be promoted to the institution ledger as a concrete mechanism for **distributed production education**.
+
+*Program concurrency — 2026-11-15 (GKM-SAA-269, STRENGTHEN).* Mao plans the Osaka program while Rinami's Hiroshima program with Lilja and China is scheduled (`adv_event_018_main-01` L186–L209), so installments can run in parallel rather than strictly in series. The relation to Event 019 stays inference-labelled (§1.2 continuity notes).
 
 ## 13.2 Sports festival as spectacle and training
 
@@ -1391,7 +1456,9 @@ Phase 6 should preserve her agency rather than using “Kotone's family” as a 
 
 # 16. Audiovisual verification queue additions
 
-Priority reflects interpretive leverage, not presumed visual spectacle.
+These are original commissioning priorities and discriminators. See the [current Event 016 findings](#event-016-audiovisual-requests-and-results) for the later paired results.
+
+**Event 014 source clarification — 2026-11-25.** The original P0 shorthand “mutual `大好き`” refers to Hiro's `大好き` and Misuzu's reply `わたしもです` in part 05 L793–807. In part 04, the P1 distinguishes China's personal resolution to Hiro, her later appeal to the class and Saki's recognition (L130–169, L314–322). The original commissioning table follows.
 
 | priority | source | discrimination target |
 | --- | --- | --- |
@@ -1411,7 +1478,7 @@ Priority reflects interpretive leverage, not presumed visual spectacle.
 | P0 | `adv_event_017_main-04` | Mao/Sena private dialogue; “unguarded smile” advice |
 | P0 | `adv_event_017_main-05` | Rinami insecurity → daily-life idol definition → camera reversal |
 | P1 | `adv_event_017_main-02` | Mao coffee pose versus spontaneous enacted prince behavior |
-| P1 | `adv_event_018_main-02` | Mao noticing Sumika's knee-related hesitation and adapting plan |
+| P1 | `adv_event_018_main-02` | Hiro’s knee question, Sumika’s account and Mao’s proposed rehearsal adjustment; implementation remains separate |
 | P0 | `adv_event_018_main-04` | Hiro observer → surprise participant in theatrical ending |
 | P0 | `adv_event_018_main-05` | Hiro disclosure and Sumika naming why Hiro felt frightening |
 | P1 | `adv_event_019_main-01` | friend-invitation consent correction and instant acceptance |
@@ -1435,13 +1502,15 @@ Priority reflects interpretive leverage, not presumed visual spectacle.
 5. **Rinha transmission:** what other phrases, techniques, habits, or values in Temari can be traced to Rinha rather than inferred from current Temari alone?
 6. **Saki vulnerability:** does she ever directly tell Ume that Ume's independence makes her lonely, or is need consistently translated into rivalry/older-sister performance?
 7. **Rinami/Mao regional mentoring:** Events 015 and 018 should later be compared systematically as two senior styles rather than treated as isolated travel stories.
-8. **Escort program chronology:** Event 019 strongly suggests a serial program context around Hiroshima/Osaka/Nagoya, but exact ordering should remain bounded until a direct schedule/bridge source is found.
+8. **Escort program chronology:** Event 019 strongly suggests a serial program context around Hiroshima/Osaka/Nagoya, but exact ordering should remain bounded until a direct schedule/bridge source is found. *2026-11-15 (GKM-SAA-269):* `adv_event_018_main-01` L186–L216 now supplies a locator. Event 015 is planned or under way when Event 018 begins, and Mao's `例外` most economically refers to the Event 019 unit (inference). See the §1.2 continuity notes.
 9. **Lilja public fandom identity:** does later material reward or punish bringing otaku/cosplay identity into public idol branding?
 10. **Lilja/Sumika future:** does the shared demand that “both become idols” remain supportive when career outcomes materially diverge?
 
 ---
 
 # 18. Canonical routing instructions
+
+> **2026-11-15 (owner policy, source-to-analysis audit GKM-SAA-104):** event deltas are now integrated into the character cores as dated, attributed additions; see each core's 'Phase-4/5 integration pointers' section.
 
 ## Promote immediately to mutable ledgers
 
@@ -1586,3 +1655,7 @@ Phase 4 remains **IN PROGRESS** until the final `GKM_EVENTS_021_PLUS_DEEP_READIN
 | E018 | Mao, Sumika, Hiro | — |
 | E019 | Saki, Temari, Kotone | Sena, Tsubame, Rinami, Ume, Misuzu, Kotone's younger sister |
 | E020 | Sumika, Lilja | parents/family in recollection; classmates in alternate-future dreams |
+
+## Temari and Misuzu guarded write-through — 2026-12-05
+
+**Event019 part02, Temari Q535/TA.** The accepted delivery preserves Temari’s claimed packing competence, one missed toothbrush after Misuzu’s towel offer, reassurance, her confidence in travel companions and quiet assent. The omission is specific; neither global incapacity nor an actual tour outcome follows. TA-C7 retains exact chime decay, sub-second movement and Misuzu’s unstated chuckle motive as OPEN. The admitted child cap[5.654,93.962)s and distinct video/audio parent transforms remain authoritative. [Guarded event account](../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#peer-limits-defense-and-opportunity).

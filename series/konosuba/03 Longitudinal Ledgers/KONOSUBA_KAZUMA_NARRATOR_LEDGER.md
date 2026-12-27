@@ -1006,3 +1006,583 @@ Whole supplied edition accepted at stated scopes; containing publication/full ga
 | EXP01-WHOLE-KN01 | A non-Kazuma first-person narrator and reader-only interludes; U014–049;IMG026–043 | Megumin’s narrative mixes direct observation, admitted self-serving motive, private inference and limited access. Komekko’s separate interludes reveal facts unknown to her. | Append comparative narrator-access evidence without claiming Kazuma narrates this book. Keep publication, in-world and reader encounter order distinct. | Reader’s full main17/holdout/Dust exposure does not supply earlier protagonist knowledge or a newly blind test. |
 | EXP01-WHOLE-KN02 | Self-explanation, correction and denied comics; U028P0045–0052/0382–0454;U034P0176–0179→U035–036→U037P0001–0004;U043P0097–0108 | The narrator can distort a true request, misread a romantic frame and invent a barrier after a miss. The two-page comic is bounded by an immediately denied joking allegation. | Attribute an account before accepting its event or cause; preserve independent recipient contradiction. | CurrentQ41 corrects initial uncoded retrospective wording without altering the sealed notes. Comic depiction does not independently verify the alleged past act. |
 | EXP01-WHOLE-KN03 | Divination, public accounts and late rule disclosure; U043P0532–0573;U049;IMG025/040–043 | Adults’ divine-battle account conflicts with the known local cast; Socket withholds a desired future and later discloses the self-involvement blind spot. Horst receives a misleading report. | Retain separate public, protagonist, provider and reader belief states and the actual time of updates. | Empty output is not permanent no-partner proof; later inference is not a completed marriage, goddess death or witnessed future main event. |
+
+
+## Expanded EXP-02 received observations — 2026-10-18T15:42:20.857727+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_LEDGER_APPEND_DECISIONS.json), [7 unchanged-contract local assessments](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_EXPLORATORY_LOCAL_ASSESSMENTS.json), [46 qualifications](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_RECEIVING_AND_PROVENANCE.json) control uptake. Same informed root after main17/four principal holdouts/mixed sources/eight complete Dust editions/EXP01; no pristine blindness, independent native-human reader or audio claim. Main R1 remains frozen. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| EXP02-WHOLE-KN01 | Megumin narration and Cecily-only access; U013–050;IMG023–042 | Megumin observes, guesses, fabricates public accounts and later misses cues; Cecily interludes expose private wrongdoing and a probable accident route. | Map narrator, reader, witness, recipient and institution knowledge at each cue time; Kazuma does not narrate this book. | Reader-only evidence is not an early Megumin belief; reported sacred messages retain report-level authority. |
+| EXP02-WHOLE-KN02 | Mistaken accusation, correction and explicit later causation; U017P0077–0110;U029P0093–0127;U038P0181–0245;U044P0361–0405 | Invented devil terror, false victim rescue and bad-reputation guilt contrast with real apology/release and Arnes’s actual monster-herding disclosure. | Attribute accusation and update before accepting cause; later actual wrongdoing need not validate an earlier different allegation. | Truth-test questions and powder pour are unshown; explicit herding does not validate genre-flag laws. |
+| EXP02-WHOLE-KN03 | Public narrative, output metric and self-serving omission; U044P0280–0358/0583–0639;U050 | No-jealousy disclaimer conflicts with bodily/narrative cues, crowd always-believed statements conflict with complaint history, and a missed invitation structures the final wish. | Preserve contradictory cues and actual receipt rather than adopting the narrator’s latest coherent self-explanation. | A reflective ending is meaningful but not a new completed repair or prospective accuracy result. |
+
+
+## Expanded EXP-03 received observations — 2026-10-18T17:10:59.994625+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_LEDGER_APPEND_DECISIONS.json), [7 unchanged-contract local assessments](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_EXPLORATORY_LOCAL_ASSESSMENTS.json), [62 qualifications](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root after main17/four principal holdouts/mixed sources/eight whole Dust editions/EXP01–02, with possible pretraining and known prior score outcomes. No pristine blindness, independent reader, native-human or audio claim. Main R1 remains frozen. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| EXP03-WHOLE-KN01 | Received clues and delayed recognition; U013P0133–0134;U026P0204–0369;U045P0083–0088 | The Axis clue is received before stereotypes reject the actual worker/recipient; notice wording finally joins the identity. | Represent cue receipt, misleading relevance filters and actual late correction separately. | No absent-cue excuse or reader-name knowledge backdated into focalizer. |
+| EXP03-WHOLE-KN02 | Private premises, attributed lore and narrative access; U034P0177–0233/0483–0493;IMG035–039 | Megumin hears an unintended confession; Horst reports earlier weakening; the carriage woman’s mutter reveals more to readers than Yunyun understands. | Track who saw/heard/knows each event and whether the claim is observed, reported or inferred. | No universal demon contract law, witnessed resurrection or inferred woman identity installed as Yunyun knowledge. |
+
+
+## Expanded CONTEXP-01 received observations — 2026-10-18T18:32:42.189891+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_LEDGER_APPEND_DECISIONS.json), [7 unchanged-contract local assessments](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_EXPLORATORY_LOCAL_ASSESSMENTS.json), [65 qualifications](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root after main17/four principal holdouts/five mixed programs/eight whole Dust editions/EXP01–03, with possible pretraining and known prior score outcomes. No pristine blindness, independent reader, native-human or audio claim. Main R1 remains frozen. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| CONTEXP01-WHOLE-KN01 | Partial telling and admitted failed listening; U019P0530–0540;U021P0240–0267 | Megumin begins a real fireworks/police explanation; Kazuma and Aqua admit crab-focused nonreceipt when later scale is disclosed. | Distinguish secrecy, partial disclosure, interrupted reception and inference about another listener. | No no-cue-ever excuse, universal full disclosure or invented every-person identical receipt. |
+| CONTEXP01-WHOLE-KN02 | Artifact hypothesis corrected on unequal access; U019P0384–0421;U021P0152–0179/0444–0478;U023;U024 | Possible artifact lead becomes actual prohibited manufactured item; paid purification explains timing, and only creator paratext reveals the real artifact in Aqua’s unknown collection. | Keep observed acts, Karen confession, Kazuma/Megumin hypotheses and reader-only afterword answer separately indexed. | No story-character omniscience, confirmed shelf accident, completed later discovery or legal verdict. |
+| CONTEXP01-WHOLE-KN03 | Rumor, observed skill and hidden identities; U017P0089–0109/0278–0292/0468–0495;U021P0344–0358 | Invented romantic truth differs from real expert demonstration; Megumin learns masked identities without receiving Chris’s divine identity. | Retain accurate local cues and mistaken broad conclusions rather than flattening everyone into one knowledge state. | No new Dust romance fact, unshown named spear technique or automatic truth from an oath. |
+
+
+## Expanded CONTEXP-02 received observations — 2026-10-18T20:19:00.916436+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_LEDGER_APPEND_DECISIONS.json), [7 unchanged-contract local assessments](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_EXPLORATORY_LOCAL_ASSESSMENTS.json), [76 qualifications](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root after seventeen main novels, four principal holdouts, five mixed programs, eight whole Dust editions, EXP01–03 and CONTEXP01. Possible pretraining; no pristine blindness, independent review, native-human or audio claim. Main R1 remains frozen. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| CONTEXP02-WHOLE-KN01 | Narrator changes and interrupted identity accounts; U010;U013–020;U023;U026;U027 | K/M/K/M viewpoints differ; rank/danger cues are received while full proper name/return mechanism stay interrupted; creator identifies evolved creature only for readers. | Store known, missed, consciously avoided and reader-only facts separately. | No ignorance excuse where danger was spoken, and no reader knowledge installed in characters. |
+| CONTEXP02-WHOLE-KN02 | Causal weather and gift hypotheses; U013P0305–0328/0487–0509;U016P0034–0041;U020P0204–0239/0501–0510 | Weather/date later occur, but charm is known competing antecedent; meaningful-ring theory is not independent woman’s voiced reason. | Update outcomes without turning sequence or visible faces into exclusive cause/explicit acceptance. | No performed accepted marriage or theorem from field discovery. |
+| CONTEXP02-WHOLE-KN03 | False attribution and consciously accepted cover; U016P0481–0485;U018P0061–0082;U020P0475–0499 | Megumin refuses false Axis credit, accepts concealment of a named property theft, and authors a false kill account endorsed by royal testimony. | Truth orientation is selective; actual authorship, receipt and audience are recorded. | No permanent honesty rule or true uncontrollable urge is inferred from an explicit lie. |
+
+
+## Expanded MASK received observations — 2026-10-18T21:29:15.090786+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_LEDGER_APPEND_DECISIONS.json), [31 unchanged-contract local assessments](../10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_EXPLORATORY_LOCAL_ASSESSMENTS.json), [79 qualifications](../10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root after17main novels,4principal holdouts,5mixed programs,8whole Dust editions,EXP01–03andCONTEXP01–02. Possible pretraining; no pristine blindness, independent review, native-human or audio claim. R1main remains frozen. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| MASK-WHOLE-KN01 | Narrator and possession attribution; U021P0045–0240/0244/0276;U023;U025 | Vanir frames the book, Wiz supplies an early first-person history, and the possessed host’s forced insults differ from her own resistance. | Index narrator/date/voice-source changes and preserve actual-body versus asserted-person planes. | No Kazuma-narrated principal chapter is invented from the franchise default; bonus Kazuma is observed by Vanir. |
+| MASK-WHOLE-KN02 | Information access and deliberate nonuse; U013P0267–0305;U015P0106/0142–0145;U021P0491–0492;U023P0008 | Sight can fail, be limited, be used privately or be deliberately not used, and a story’s intended listener can fall asleep. | Preserve actual received knowledge before explaining later action or crediting a correction. | No universal mind reading or retroactive knowledge from reader access. |
+
+
+## Expanded FD received observations — 2026-10-18T22:53:49.333509+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_LEDGER_APPEND_DECISIONS.json), [31 unchanged-contract local assessments](../10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_EXPLORATORY_LOCAL_ASSESSMENTS.json), [77 qualifications](../10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_RECEIVING_AND_PROVENANCE.json) control uptake. Continuinginformedrootafter17mainnovels,4principalholdouts,5mixedprograms,14whole-supplementalgatesincludingMASK,withall6enteringmodels/43exactcontractsandpriorinquiriesreloadedbeforeFDbody0/0. DistinctHirukumagame-novelizationplane,possiblepretraining;noindependent/newblindclaim. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| FD-WHOLE-KN01 | Known warnings, maker memory and actor access; U012P0334–0362;U015P0412–0471;U016P0241–0254;U017P0337–0429 | Reader/Chris/K/Aq/trio hold different facts; known warning can be ignored, heard words misread, and a real maker forget actual item powers. | Do not substitute narrator hindsight for pre-action geometry or received cue. | No maincanonidentitybackprojectionoruniquevaguebarriercausation. |
+| FD-WHOLE-KN02 | Truth, public account and coercive suppression; U012P0247–0264;U016P0021–0033;U017P0189–0198 | K deliberately conceals causal involvement and suppresses D with actual covert power despite her resistance. | Publicly successful mobilization is not evidence the account was true or recipients agreed. | No nonliteralhumorabsolution; realapologiesandhelpalso retained. |
+
+
+## Expanded YORI-01 received observations — 2026-10-19T00:06:22.409696+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_LEDGER_APPEND_DECISIONS.json), [31 unchanged-contract local assessments](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_EXPLORATORY_LOCAL_ASSESSMENTS.json), [64 qualifications](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root after17mainprincipals/fourholdoutvalidations/fivemixedprograms/15supplementalwholegates includingFD. PriorYORI01principalcontentandresults known, all6models43contracts reloaded before new whole-edition body0/0. SameAIlineage,possiblepretraining,noindependence/nativehuman/audio/newblindness. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| YORI01-WHOLE-KN01 | Different anthology states and causal ignorance; U012P0064–0109;U014P0331–0346;U018P0122/0392;IMG023 | Rank, mushroom trigger, acquaintance and divine identity differ by actor and story slice. | A true statement about one actor’s knowledge is not reader omniscience or every other actor’s knowledge. | Sincere denial can coexist with causal agency; TOC order is not a timeline. |
+| YORI01-WHOLE-KN02 | Self-favorable narrative and actual counteraccounts; U018P0027–0036;U024P0105–0106/0180–0199/0333–0334/0472 | Independent timing exposes wallet appropriation; selective autobiography and improvised ecology mislead, then final apology is actual. | Bind observation, report, inference and self-description before accepting a causal account. | Valid corrections do not make every allegation true or every fragment false; exact confession content unshown. |
+
+
+## Expanded YORI-02 received observations — 2026-10-19T01:00:35.578390+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_LEDGER_APPEND_DECISIONS.json), [31 unchanged-contract local assessments](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_EXPLORATORY_LOCAL_ASSESSMENTS.json), [70 qualifications](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root after17mainprincipals/fourholdoutvalidations/fivemixedprograms/16supplemental fullgates throughYORI01. YORI02new whole-edition source received after prebody43exact-contract reload at0body/0images. SameAIlineage/possiblepretraining; no independent/native-human/audio/pristine-blindness claim. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| YORI02-WHOLE-KN01 | Anthology narrator and access differences; U012P19;U014;U018;U022P394–407;U030;IMG020 | M narrates the first piece; K narrates distinct later slices and reports; spirit language is mediated. | Wealth/debt/access states and temporary memory loss prevent TOC chronology or whole-cast omniscience. | Imagecoda memory motif not proof retained Japan episodes; provenance not fictional dating. |
+| YORI02-WHOLE-KN02 | Wrong safe-stranger, mother and crime accounts; U018P157–167/304;U022P295–386;U024P229–275;U028P23–51 | Caregiver abandonment claim, ingredient suspicion and K’s harmless-men theory are corrected/qualified by actual later evidence. | Track whose account changes and why, keeping biased viewpoints out of neutral analysis. | No diagnosis, child-erotic detail, endorsed recruiting method or arbitrary all-narrator unreliability. |
+
+
+## Expanded YORI-03 received observations — 2026-10-19T02:33:28.359773+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_LEDGER_APPEND_DECISIONS.json), [31 unchanged-contract local assessments](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_EXPLORATORY_LOCAL_ASSESSMENTS.json), [81 qualifications](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root after17accepted main principals/fourholdoutvalidations/fivemixedprograms/17supplemental fullgates throughYORI02. New complete YORI03 source after43contract prebody reload and target-fit additive at0body/0images; sameAI lineage/possiblepretraining, no native-human/audio/independent/pristine-blindness claim. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| YORI03-WHOLE-KN01 | Diary speaker, temporary branches and fuzzy chronology; U018P444–457;U020threebranches;U021P4/7–8 | K narrates except Aqua's actual diary entry; only he retains branch memory. The author supplies new stories and broad postMAIN07placement. | Interpret reports, performance and remembered alternatives at their actual source planes. | No all-cast omniscience, permanent retcon, full TOC continuity or automatic later intimacy. |
+| YORI03-WHOLE-KN02 | Disclosures change what was actually known; U012P373–378;U014P255/459;U018P308–310/357;U020P432/603 | Location bounty replaces imagined capture; collar/graffiti/species/detector/rulebook disclosures revise earlier accounts. | Preserve earlier uncertainty and later correction instead of flattening either into omniscient fact. | Do not infer ghost, species, legal rule or motive solely from appearance or outcome. |
+
+
+## Expanded YORI-04 received observations — 2026-10-19T03:57:28.974898+00:00
+
+Whole supplied edition accepted at stated scopes; containing publication/full gate pending. [Full seventeen-responsibility reading](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_LEDGER_APPEND_DECISIONS.json), [31 unchanged-contract local assessments](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_EXPLORATORY_LOCAL_ASSESSMENTS.json), [47 qualifications](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_CURRENT_PRECISION_QUALIFICATIONS.json) and [provenance](../10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_RECEIVING_AND_PROVENANCE.json) control uptake. Continuing informed root AI after main17/fourholdouts/art-fan/Core/Advanced and accepted whole supplemental editions DUST-01,DUST-02,DUST-03,DUST-04,DUST-05,DUST-06,DUST-07,DUST-CONT,EXP-01,EXP-02,EXP-03,CONTEXP-01,CONTEXP-02,MASK,FD,YORI-01,YORI-02,YORI-03. Known Dust06/07 principal holdout outcomes and possible pretraining. No pristine blindness, independent reader, native-human or acoustic claim. No independent reviewer or new main score/audio claim. Frozen66/72/four scores/original14blanks exact. Prior Dust04 additive coercive-scope correction remains current: no bodily-injury threshold and no later-success repair of earlier contrary evidence.
+
+| ID | Subjects / native route | Observation | Implication | Authority and adverse limit |
+|---|---|---|---|---|
+| YORI04-WHOLE-KN01 | Narrator privilege is partial and corrected; U014P3–68/156/311;U016P3–14/248–277/303;U018P500–524 | DarkStalker’s secret-watch belief conflicts with later K knowledge; genuine K misinformation meets provider corrections; divine knowledge differs by actor. | Observed detection, communicated detection, recipient receipt and analyst inference remain separate. | No secret personal names or Chris all-knowing/all-ignorant conclusion imported. |
+| YORI04-WHOLE-KN02 | Letters, remembered events and ghost mediation; U014P174–209/532–538;U016P103/224;U018P675–682;U020P496–499/511–514 | Old injuries/rescues, Komekko aptitude, Yun arrest, Chris letter and unseen ghost behavior are attributed reports. | Keep scene identity/event reuse and certainty explicit for later census. | Old duel recalled332 is same duel219; letter mention is not direct new Iris/Chris validation. |
+
+
+## Main 01 excluded-component received observations — 2026-10-19T05:57:58.543749+00:00
+
+New21resources152P/29images actually read/viewed; accepted6principal members2878P retained withzero newprincipal reading credit. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) control uptake. Same informed root; selected17premises/22fragments are not a census, independent experiment or new blind scores. Frozen66/72/fourscores/14originalDustblanks exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M01EX-LD05 | Aqua/Kazuma; anonymous actual interlocutors as individually specified; U023P20-27 | K attempts grabbing to make Aqua cry before her hostile framing and the disciple attack. | Do not erase initiating agency or assert a context-free malicious false accusation. | New bonus or explicitly identified paratext; actual retained principal image joins are audits, not new events. Original prefix/controls/scores remain exact. |
+| M01EX-LD06 | Aqua/Kazuma; anonymous actual interlocutors as individually specified; U023P44-48 | K helpful intention and unfinished skewer clause do not supply actual purchase/payment/handoff. | Retain intention versus completed act and missed-spectacle attention shift. | New bonus or explicitly identified paratext; actual retained principal image joins are audits, not new events. Original prefix/controls/scores remain exact. |
+
+
+## Main 02 excluded-component received observations — 2026-10-19T06:58:55.601202+00:00
+
+New21resources171P/30images actually read/viewed; accepted7principal members2915P retained withzero newprincipal reading credit. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) control uptake. Same informed root; selected11premises/24fragments are not a census, independent experiment or new blind scores. Frozen66/72/fourscores/14originalDustblanks exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M02EX-LD05 | Kazuma/Megumin/Darkness/Aqua/Chris, with actual actors and evidence planes individually fixed; U024P34-57 | K's correct first visitor prediction uses an overheard invitation, revealed atP48 and explicitly causally acknowledgedP57. | Visible win is informed; no blind probability test or omniscience. | New bonus and declared paratext; retained-principal joins are audits of existing events, not new independent tests. Original ledger prefixes, controls and scores stay exact. |
+| M02EX-LD06 | Kazuma/Megumin/Darkness/Aqua/Chris, with actual actors and evidence planes individually fixed; U024P48-50 | His first explanatory turn discloses the material advantage; later 'research' is a subsequent favorable framing. | Do not cherry-pick the later mitigation to replace the earlier candid account or force K07 support. | New bonus and declared paratext; retained-principal joins are audits of existing events, not new independent tests. Original ledger prefixes, controls and scores stay exact. |
+
+
+## Main 03 excluded-component received observations — 2026-10-19T07:51:28.048149+00:00
+
+New24resources180P/30images actually read/viewed; accepted8principal members3001P retained withzero newprincipal reading credit. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) control uptake. Same informed root; selected12premises/30fragments are not a census, independent experiment or new blind scores. Frozen66/72/fourscores/14originalDustblanks exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M03EX-LD05 | Kazuma/Megumin/Darkness/Aqua/Chris, with actual actors and evidence planes individually fixed; U028P7-10/61 | K's embarrassed shop account/topic shift is observable, while the exact cause of every overnight stay remains unknown. | Do not manufacture a fully established false cover from an insinuating question; preserve partial evidence. | New bonus and declared paratext; retained-principal joins are audits of existing events, not new independent tests. Original ledger prefixes, controls and scores stay exact. |
+| M03EX-LD06 | Kazuma/Megumin/Darkness/Aqua/Chris, with actual actors and evidence planes individually fixed; U028P35-39/47-61 | He suspects Aqua as cause/mediator, recognizes a poor loop and plans contact, but never actually calls her. | Private plan, hypothesis, provider availability and completed action differ; no summons, cure or proved Aqua blame. | New bonus and declared paratext; retained-principal joins are audits of existing events, not new independent tests. Original ledger prefixes, controls and scores stay exact. |
+
+
+## Main 04 excluded-component received observations — 2026-10-19T08:38:07.954302+00:00
+
+New24resources144P/31images actually read/viewed; accepted9principal members3135P retained withzero newprincipal reading credit. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) control uptake. Same informed root; selected12premises/32fragments are not a census, independent experiment or new blind scores. Frozen66/72/fourscores/14originalDustblanks exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M04EX-LD05 | Kazuma/Aqua/Wiz/other hired workers; staged or imagined actors separately typed; U029P24/30-66;retainedU019P402-406/U022P1-124 | K misidentifies arrivals initially but updates and attempts clarification; hypothetical elderly harm differs from actual flight/reward. Imagined Wiz and actual unnamed bath woman are separated. | Actual correction survives; source criticism is not omniscience or a universally candid account. | New bonus and declared paratext; retained-principal joins are audits of existing events, not new independent tests. Original ledger prefixes, controls and scores stay exact. |
+
+
+## Main 05 excluded-component received observations — 2026-10-19T09:24:40.182556+00:00
+
+New24resources58P/37images actually read/viewed; accepted12principal members3417P retained withzero newprincipal reading credit. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) control uptake. Same informed root; selected17premises/16fragments are not a census, independent experiment or new blind scores. Frozen66/72/fourscores/14originalDustblanks exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M05EX-LD05 | Kazuma/Aqua/Megumin/Darkness/Yunyun/Arue/chief/family/other stated actors; creator and hypothetical roles separately typed; U014P440;U019P1-25;U023P204-209;U027P476-479 | His theory of no prior monster victims, assumed parental relationship meaning, tactical credit, divine punishment and future Yunyun shame have separate attribution. | Observed acts, guide claims, reported letters, wishes, speculation and narration do not share one knowledge plane. | New image/document/paratext reception; known principal event audit only, zero new principal pass credit or independent trial. Exact old ledger prefix, forecasts and scores retained. |
+
+
+## Main 06 excluded-component received observations — 2026-10-19T10:06:54.861629+00:00
+
+New19resources69P/31images actually read/viewed; accepted11principal members3392P retained withzero newprincipal reading credit. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) control uptake. Same informed root; selected14premises/18fragments are not a census, independent experiment or new blind scores. Frozen66/72/fourscores/14originalDustblanks exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M06EX-LD05 | Kazuma/Aqua/Megumin/Darkness/Iris/Chris-Eris/Claire/Rain; controlling mind, attributed mediation, staged and creator roles separately typed; U016P9-17/280-315;U021/U022;IMG006/017/030/031 | His costume/mask, others' boy or mastery inferences, private Iris epilogue and mediated speech keep distinct access routes. | Visual decoration and confident narration do not supply actor identity, internal motive or shared knowledge. | New image/document/paratext reception; known principal event audit only, zero new principal pass credit or independent trial. Exact old ledger prefix, forecasts and scores retained. |
+
+
+## Main 07 excluded-component received observations — 2026-10-19T11:40:53.818751+00:00
+
+New19resources131P/32images actually received, including52Pseparatebonus; accepted9principal members3288P retained withzero newprincipal readingcredit. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_DEEP_READING.md), [all decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;25selectedpremises/24shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01original14nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M07EX-LD06 | Kazuma/Aqua/Megumin/Darkness/Wiz/Vanir/Yunyun/Chris-Eris/Dust/Keith; unknown gratitude speaker, creator, report and promotional voices separately attributed; MAIN-07-U024P17-28/38/45-52 | Kazuma reports his own attraction-motivated acceptance, others' received thoughts, retrospective street looks, uncertain gratitude and an actual extra dish. These have different access and voluntariness. | Broadcast self-exposure is not deliberately candid testimony; an unidentified voice does not prove bottle sentience or a named dead speaker. | New bonus and separately typed edition images/paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 08 excluded-component received observations — 2026-10-19T12:38:36.616728+00:00
+
+All18new text resources128P/30native images actually received;8accepted principal members2927P retained exact/newprincipalcredit0. New60P electronic bonus『漢のロマンを叶えるために』,22Pauthorafterword and46other wrapper/credit/contents slots are distinct. Covers/fronts/profile/eight chapter banners/body illustrations/illustrator and guest codas/future promotion retain separate planes.650bounded retainedP support image attribution and current corrections; no extra events or full principal pass. Counts are not a narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;25selectedpremises/24shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01original14nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M08EX-LD06 | Kazuma/Aqua/Wiz/Chris-Eris/Megumin/Darkness/Yunyun/Cecily/Vanir/Aigis/Zel; projected doll, reported counterpart, creator and promotion separately typed; MAIN-08-U023P23/38-58/60 | Kazuma witnesses damage/glow, attributes Aqua's motive, projects Japanese consumer demand and retrospectively dismisses the doll for mana cost. His imagined meaning of Wiz's help request is corrected by her actual pain. | Access, inference and retrospective product report remain separate; no source-verified market, deliberate later purification or unshown completed protection. | New bonus and separately typed edition images/paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 09 excluded-component received observations — 2026-10-19T14:18:26.827810+00:00
+
+All22new textual resources131P and33unique native images actually received. Eight accepted principal members3076P remain exact, with zero new principal reading credit. Separate61P electronic bonus『とあるひよこの必殺芸』,21P author afterword and49other wrapper/credit/contents slots; illustrator coda and five-page popularity appendix are separate raster paratext.1187bounded retainedP support current image/knowledge/chronology checks; these are no new events, full principal pass or eligible secondary source tests. Counts do not supply a narrative-component denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;26selectedpremises/29shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M09EX-LD07 | Kazuma/Aqua/Darkness/Megumin/Zel; reported father, retained Yunyun/Wolbach/Iris and staged poll/creator voices separately typed; MAIN09U021P7/23-30/48/54-60 | He recognizes Aq's art, then narrows her worth to healing/art, misreads the spectacle until highfive/reward, and calls sleeping ordinary chick behavior. | First-person causal/trait claims differ from directly narrated acts. Retained wall work prevents global incompetence uptake. | New bonus and separately typed profile/creator/poll/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 10 excluded-component received observations — 2026-10-19T15:14:05.907503+00:00
+
+All17new textual resources127P and28unique native images actually received. Seven accepted principal members3026P remain exact with zero new principal reading credit. New60P electronic bonus『女神、頑張ってます』,20P author afterword and47other wrapper/contents/credit slots; illustrator coda and future-volume11 promotion are separate raster paratext.955bounded retainedP across allseven principal members support current scene/identity/chronology precision without a new full-principal pass, new event or eligible secondary trial. Counts do not establish a narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;21selectedpremises/23shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M10EX-LD06 | Kazuma/Aqua/Darkness/Megumin/Cecily/Zel; unnamed elder/cat/vendors/police/priest/children, retained Iris/Claire/Rain/Levi/Ragcraft and creator/promotion separately typed; MAIN10U021P14-60/Q06-Q21 | He observes useful work and nuisance, speculates about minds/causes, then reveals Hide surveillance. His fuller account still lacks interior access. | Private motive/spell type/habit attribution remains hedged; observation method does not make him infallible or morally neutral. | New bonus and separately typed profile/creator/poll/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 11 excluded-component received observations — 2026-10-19T16:06:43.392524+00:00
+
+All18 new textual resources130P and28 unique native images actually received, including EPUB3 nonparagraph navigation residual. Seven accepted principal members2865P remain exact with zero new principal-pass credit. New53P electronic bonus『そのスキル、危険につき』,30P author afterword and47other wrapper/contents/credit slots. Domestic sisters/book composition has no uniquely bound prose event; illustrator coda and future-volume12 promotional script remain separate raster paratext.1119 bounded retained base-textP across allseven members support current scene/identity/chronology precision without a new full-principal pass, event or eligible secondary trial. Counts are not a narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;20selectedpremises/27shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M11EX-LD06 | Kazuma/Aqua/Darkness; represented Countビフランツ and unnamed banquet actors, retained Iris/Megumin/Funifura/Dodonko/Komekko/Luna/Lucy/Regina/AnrakuPrincess/Yuiyui/Yunyun/Vanir/shop-succubi separately attributed; author/creator/promotion separately typed; MAIN11U021P13-14/25-53/Q07/Q12/Q19-Q20 | The narrator exposes his mistaken attraction inference and retaliatory pressure, actual broken skill-use vow and irritation, embarrassment voicing court language and protective stop; later gifts are reported rather than directly witnessed. | His mediation does not expose other minds or prove all quoted private speech externally. Retained memory-loss versus knowing deflection remains explicitly chronological. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 12 excluded-component received observations — 2026-10-19T17:15:27.529005+00:00
+
+All17 new textual resources124P and29 unique native images actually received and uncoded-sealed. Eight accepted principal members2841P remain exact with zero new principal-pass credit. New53P electronic bonus『伝説の魔女』,23P creator afterword and48other wrapper/contents/credit slots. Color portraits/montages and scene art join retained sources; cover pose is editorial, character profile, illustrator comment and NEXT13 script retain separate planes.1497 bounded retained base-textP across all eight members support exact current scene/identity/chronology/agency precision without a new whole-principal/ruby/independent-test claim. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;14selectedpremises/35shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M12EX-LD06 | Kazuma/Wiz/Megumin/Yunyun in new shop bonus; reported Aqua/Vanir and legendary/unnamed actors separately attributed; retained Darkness/Sylphina/unnamed orphanage children/Chris-Eris/Zereschilt/male orc guards and guild staff keep exact actor/knowledge planes; creator and promotion separate; MAIN12U022P6-9/23-30/37-40/53;Q06-Q07/Q11-Q12/Q22 | Kazuma admits tea-price error, knows the hidden identity and reports repairing Aqua incomplete account; his passive final coda leaves the intervening actor unknown. | His own access is not everyone's access. Alternative brewing explanation and inferred Wiz preference remain claims, not causal experiments or formal consent. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 13 excluded-component received observations — 2026-10-19T18:16:36.685091+00:00
+
+All17new textual resources129P and28unique native images actually received and uncoded-sealed. Seven accepted principal members2456P remain exact with zero new principal-pass credit. New60P electronic bonus『本物のマジックアイテム！』,22P creator afterword and47other wrapper/contents/credit slots. Cover/profile/montage/banners, illustrator staged comic and NEXT14 keep separate planes. Current2008retained base-textP across7units provide source-specific image/identity/transaction/agency/chronology precision; no fresh whole retained novel/ruby/residual/independent validation credit. Five retained units complete at current base-text scope, C2/C4 bounded. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;16selectedpremises/43shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M13EX-LD06 | Kazuma/Aqua/Megumin/Darkness and separately unnamed merchant/familiar adventurer/untagged audience in new bonus; retained Wiz/Vanir/Duke/Zereschilt/Sylphina/Yunyun/Chomusuke/EmperorZel/new Anraku girl and unnamed succubus keep exact actor/access planes; Luna specifically excluded from disguised tavern art; creator/promotion separate; MAIN13U021P30-55;Q13/Q17-Q21 | Kazuma knows the merchant's warning and withholds his method until after failure; his own intended-loop account then narrows responsibility and blames a disputed garment value. | A checked purchase may still have a bad implementation. A real stated intent need not be a complete candid account; unknown remedy remains unknown. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 14 excluded-component received observations — 2026-10-19T19:19:44.536714+00:00
+
+All18new textual resources129P and29unique native images actually received and uncoded-sealed. Eight accepted principal members2691P remain exact with zero new principal-pass credit. New57P electronic bonus『少女の苗は無邪気に嗤う』,22P creator afterword and50other wrapper/contents/heading/credit slots. Cover/profile/montage/banners/decorative vacation art, Nerimaki's imagined contributor comic and NEXT15 keep separate planes. All2691retained principal base-textP across8complete units were actually re-received for current image/identity/agency/chronology precision; no fresh retained ruby/residual, whole-EPUB or independent validation claim. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;17selectedpremises/41shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M14EX-LD07 | Kazuma/Aqua/Megumin/Darkness/Yunyun/Komekko and the named humanoid seedling in new bonus; retained Nerimaki/Aigis/Mitsurugi/Serena-Celesdina/Wiz/Vanir/Dust/Bukkorori/Soketto/Funifura/Dodonko/Yuiyui/unnamed current chief and guild staff retain separate access/agency; Luna not identified by unlabelled art; creator/promotion separate; MAIN14U023P19-33/43-57 | Kazuma truly hears the plant privately, admits his own harmful disposal attempt and overextends from rudeness to innate evil and child cruelty. | Retain his accurate access and biased generalization together; no universal-unreliable-narrator or automatic K07 match. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 15 excluded-component received observations — 2026-10-19T20:16:57.387976+00:00
+
+All19new textual resources108P/ruby/residuals and27unique native images actually received and uncoded-sealed. Seven accepted principal members3013P remain exact with zero new principal-pass credit. New57P electronic bonus『貴族スタイル』,14P creator afterword and37other notice/contents/heading/colophon/use slots. Current retained native precision recheck1088unique BASE-TEXTP across6of7units, with onlyPr44/Ep65complete; no fresh retained ruby/residual/C3whole-unit/whole-EPUB/independent reading claim. Cover/montage/main illustrations, anniversary composition, editorial profile, illustrator's note-drafting vignette, jacket biographies and NEXT16 retain distinct planes. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;12selectedpremises/36shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M15EX-LD06 | Kazuma/Darkness and unnamed noblewoman in new bonus; Aqua/Megumin/Yunyun/Iris have no new bonus choices. Retained Eris/Wiz/Vanir/Serena/Zereschilt/Aloerina/Claire/Rain/Chomusuke retain separate source phases and information; unjoined nun art stays unnamed; creator/contributor/promotion separate; MAIN15U021P7-10/38-54;AS-R1-K01/K04/K07/K08 | His noble-status trust and ramen analogy explain locally plausible inference from false inputs. Later true accusation and acceptance of Darkness's explanation do not supply every K04/K07 guard or prove that the explanation is true. | Distinguish narrator perception, prior belief, actual action, attributed report and a consciously selective account. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 16 excluded-component received observations — 2026-10-19T21:08:48.472817+00:00
+
+All18new textual resources121P/ruby/residuals and28unique native images actually received and uncoded-sealed. Ten accepted principal members2844P retain exact authority and zero new principal-pass credit. New60P electronic bonus『アクセルの街の名物女神』,21Pcreator afterword and40other notice/contents/heading/colophon/use slots. Current retained precision1395unique BASE-TEXTP acrossall10units: fourinterludes179P/final515P/epilogue29Pcomplete at base-text scope, four main chapters bounded. No fresh retained ruby/residual, full2844P/wholeEPUB/newprincipalpass or independent-reading claim. Cover/crop, contents, two montages, banners/profile, dependent contributor closet art, jacket biographies and NEXT17 keep their own planes. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;12selectedpremises/36shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M16EX-LD06 | New bonus Kazuma/Pierre/unknownmother/unnamedhelper/children/adultaudience/police/untaggedhouseholdvoice; Aqua/Darkness/Megumin/Iris/Yunyun have no directly identified new bonus choices. Retained Aqua/Anna/Chomusuke/Zel/Cecily/Mitsurugi/unnamedcompanions/Wiz/Vanir/unnamedvampire/minions/Serena/Zesta/D/M/Irisletter retain actual distinct source phases, knowledge and agency; creator/promotion separate.; MAIN16U023P1-12/51-60;retainedI1–I4/Final;Q05/Q23/Q29/Q38 | The new bonus admits limited local knowledge; retained Aqua firstperson provides a separate access plane that corrects Kazuma's/others' heroic water inference. Iris letter and familiar-person reports remain mediated. | Reliability belongs to each proposition and route. Same event in firstperson/retelling/art is deduplicated; truthful accusation and wrong inference can coexist. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 17 excluded-component received observations — 2026-10-19T21:47:19.613697+00:00
+
+All15 new textual resources71P/ruby/residuals and25 unique native images actually received and uncoded-sealed. Five accepted principal members2,608P retain exact authority and zero new principal-pass credit. There is no separate prose bonus:37Pcreator afterword includes a modal parallel-campaign synopsis and future threads;34other notice/contents/colophon/use slots. Current retained precision1,517unique BASE-TEXTP acrossallfiveunits: completeC1=591P/Ep=93P;C2=342P/C3=141P/final=350Pbounded. No fresh retainedruby/residual/all2,608P/wholeEPUB/newprincipalpass/independent claim. Cover/crop, two color compositions, promotional role montage, profiles/banners, closing contributor dedication, jacket biographies/blurb and edition text keep distinct source planes. These counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;9selectedpremises/27shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M17EX-LD06 | Creator/illustrator/readers/contributors and attributed parallel Iris/Aigis/Crimson-Demon/Axis/Axel actors; known retained Kazuma/Aqua/Megumin/Darkness/Yunyun/Eris/Mitsurugi/two unnamed companions/Pain/Nos/Logia/Mammon/unnamedgatekeeper/DemonKing/daughter, and externally supplied Wiz/Vanir/Dust/Assassin/DarkStalker resources. No direct new excluded bonus choices for Iris or Yunyun.; IMG024/C3P355/C2P575;C1P267–305/403–578 | The jacket's lone powerless hero is Eris's quoted aesthetic preference, beside Kazuma's bounty question. Actual retained Kazuma shows failed trap reasoning, false translation, imported hypotheses and self-serving framing alongside costly help. | Promotional description and character appraisal cannot become neutral omniscient summary or excuse imposed cost. Maintain knowledge/time differences and full resource credit. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## VN-C01 — Vanir does not become an omniscient narrator
+MAIN07C5P221attributes unnecessary document inspection to Kazuma's inference; P227is Vanir's bounded selfclaim, P269–300his history account andP304–308Kazuma's reconstruction. P488reports the sale separately from the earlier presumptive packing. The completeI1–162is Alderp firstperson, not Vanir access to all causes. His declared intervention and future asset forecast are attributed. Other observers' gratitude, fear or belief does not certify the provider's pure motive or all offstage outcomes.
+
+
+## WZ-C01 — direct act, admission and retrospective account
+MAIN04C5P252/P273 leaves Wiz's disclosure intent uncertain; P409/P413 is Hans's admission, not a watched killing. P554/P563 near-instinct interpretation is Kazuma's hypothesis. After his loss of consciousnessP618, freezing every remnantP634 and full purificationP656–658 are retrospective accounts. Actual fading and vitality transferP641–648 have their own observed phase. Contextual gratitude does not make every private motive available.
+
+
+## CE-C01 — testimony, inference and chosen disclosure
+MAIN12 FinalP37–40 prayer linkage and P380 identity detection are Kazuma's inferences, not certified access to her private state. P230/P255 notices inconsistency without full disclosure. MAIN17 C3P355 explicitly gives Eris's preferred cool heroic result; Kazuma's manga explanation P357 remains inference. His commitment P364 precedes the Iris report P384; P392–393 guesses her disclosure motive. MAIN17 Ep's new information corrects her own prior appraisal rather than granting prior omniscience.
+
+
+## DUST-COHORT06-C01 — own viewpoint and cross-viewpoint event identity
+
+Dust is the first-person focalizer of most Dust material; Leen and the private Doreck/Gaibil epilogue have different access. This rolling responsibility keeps its established filename rather than creating a competing narrator ledger. DUST07 U011P1085–1115 supplies the sword's narrated defense, prior-role connection, performed public profit/anger cover, private protect-friend wish and genuine conditional profit. MAIN16 observes the same initial exchange with less private access; MAIN17 use is later. Do not grant either narrator the other's whole mind, infer global unreliability, or turn retellings into new initial loans. A claimed all-spell defense is not a fresh experiment.
+
+
+## Komekko cohort07 source-informed consolidation — 2026-10-20T03:13:02.170207+00:00
+
+Source-known admitted EXP01/02 and MAIN05/11/14; eighteen actual image-prose pages and1,602bounded BASE member slots, not new whole-source/ruby/independent credit. The [Komekko index](../08%20Evidence%20and%20Indexes/KONOSUBA_KOMEKKO_EVIDENCE_INDEX.md) owns exact ranges/event joins; older entries remain historical at their original scopes.
+
+| Record | Acting subject and exact route | Current uptake | Limits |
+|---|---|---|---|
+| K07-KN01 | Komekko/Megumin/Hoost/Yuiyui access; EXP01IMG040-043/U043P538-572;MAIN11C3P204-213/EpP93-99 | Reader-only child interludes, Megumin later report, village false divine account, actual writing, mother-read memo, confused achievement and accurate overheard phrase retain separate knowledge routes. | Neither Kazuma nor Megumin knows every child/Hoost scene. No fresh witnessed battle from a retelling, adult comprehension from quotation or demon control from YORI04/other aptitude reports. |
+
+
+## Hoost cohort08 source-informed consolidation — 2026-10-20T04:07:47.235077+00:00
+
+Source-known admitted EXP01/03: prior eighteen actually read integral image-prose pages reused,1,172unique EXP03 BASE slots/five members newly received, thirteen selected ledger rows/seven files. No fresh EXP01 pixel pass, whole-source/ruby/image/independent credit. [Hoost index](../08%20Evidence%20and%20Indexes/KONOSUBA_HOOST_EVIDENCE_INDEX.md) owns event joins and exact return scopes; previous entries remain historical.
+
+| Record | Acting subject and exact route | Current uptake | Limits |
+|---|---|---|---|
+| H08-KN01 | Komekko/Megumin/Hoost access; EXP01IMG026-043;EXP03U020P476-549/U026P533-598/U034P485-498 | Child image prose, Megumin forest/battle narration, unknown-voice protection guess, Hoost false-report reception, actual recognition correction and late offscreen testimony retain distinct knowledge times. | No Kazuma/Megumin access to every interlude, known sisterhood, reader-only divine identity or witnessed rebirth/release. U045 is principal epilogue; no new Hoost episode from reward reference. Injury-severity wording tension remains. |
+
+
+## Cohort09 — two narrators do not grant Levi omniscience — 2026-10-20T06:09:56.297297+00:00
+
+MAIN10 Kazuma calls Levi stupid while direct behavior shows a stopping rule, acknowledgment of error and political agency. His universal boy/dragon-hero explanation is inference, not experimentally known motive. DUST04 Dust's exact cheating-device account is inference; Levi's broad admission418 confirms cheating without validating every detail. Dust/Small explicitly author false private accusations187–208, so genuine reactions to them cannot authenticate their content. Levi's late claim430 of intended release is attributed retrospective self-account, not the companions' earlier information. The two narrators add access differences, not independent root readers or repeated original engagement events. MAIN10C4P247–284/C5P185–211/376–477/715–758;DUST04U014P183–244/248–264/418–430.
+
+Known admitted-source retrospective consolidation; no new source admission, whole-source/ruby/image/independent-test credit. Exact earlier ledger bytes remain the prefix. Frozen forecasts, failures, scores and blank/null fields remain unchanged.
+
+
+## Cohort10 — connected sources retain unequal access — 2026-10-20T06:58:02.053067+00:00
+
+MAIN17 Kazuma labels Nos foolish while Nos actually infers the protagonists' trap error. His voice deception causes the friendly strike; copied Pain insults are not Pain's true evaluation. His later Nos disguise is not Nos behavior. Aqua's armor explanation is tentative, and the police destination is Kazuma's stated choice. DUST07 Dust observes the harmful aftermath and knockout, not the transfer casting or subsequent cell. Expanded consequences do not backdate into main-only knowledge.
+
+MAIN03U017P566 is Megumin firsthand report to Kazuma;630 is Aqua gift/intention account;631 directly shows props;632–633 is Kazuma livelihood interpretation. The current [external qualification](../09%20Audits%20and%20Manifests/KONOSUBA_MAIN03_PERFORMER_OUTCOME_AND_SOURCE_PLANE_QUALIFICATION_01.json) narrows original report163/167/382 outcome certainty without denying reported distress or erasing the externality concern. MAIN16U023 mother's benefit and Pierre's helper-Teleport explanations also retain their report plane.
+
+Retrospective known-source consolidation; exact previous ledger bytes remain the prefix. No new whole-source/ruby/image/admission/independent-test credit or changed historical forecast, score or blank/null field.
+
+
+## Cohort11 — three narrators and a later officer — 2026-10-20T08:11:12.082088+00:00
+
+Kazuma's class-facing self-presentation, Dust's labels of easy manipulation and Vanir's common-sense judgments are interested accounts, alongside their directly narrated acts. Claire's amputation intention at MAIN06 C1P591 is Kazuma inference; the cut itself is actual. Rain's earlier surprise extra passenger differs from later hospitality framing. DUST03's projections and seller explanation retain their mediated/private planes, and the mask controller is not the body's owner.
+
+MAIN15 C2P429–446 provides an officer's account of handwritten assurance, tearful delivery, papers and departure plus Kazuma's reported letter contents. Fear and romance readings are interpretations. A later recovered-memory claim does not certify every remembered detail; it also prevents treating MAIN11 gaps as a demonstrated permanent condition. No new directly watched Claire/Rain court trial is created.
+
+Known admitted-source consolidation; prior ledger bytes remain the exact prefix. No new whole-source/ruby/image/admission/independent trial or changed frozen forecast, score, first body or blank/null field.
+
+
+## Luna cohort12 — own work, relief, pressure and boundaries — 2026-10-20T08:58:31.797980+00:00
+
+MAIN11's retrospective motive account is Kazuma's, though Luna's repeated staging strongly supports the audience-lever inference. His question whether she thinks him heartless is not an admission from her. Her ownP515 distinguishes original investigation, extra killing and institutional face; hisP519 says roots remain. Gratitude is not complete ecological eradication or every recipient cost vindicated.
+
+MASK gives Vanir first-person intention and retrospective bounty report; Luna's direct statements keep their different force. DUST07 gives Dust's observed vault commitment and later payment account; no independently watched transfer is added. YORI04 DarkStalker favorably narrates the request but Assassin'sP529 nonassent still matters. Another narrator is another perspective, not automatically another independent behavioral trial or Luna's knowledge.
+
+
+## Cecily and Zesta cohort13 — scoped receiving; containing publication pending
+
+Kazuma inference that the Axis clergy recognize Aqua MAIN08U013160-162 is distinct from Cecily direct evasive words157. His MAIN16 remembrance of the unnamed guideU01687 supplies a return lead, not automatic named identity. Cecily and Zesta imagined/claimed meanings are not his omniscient facts. DUST04 Dust, EXP02/CONTEXP Megumin, Aqua interludes and MAIN04 Zesta focalization retain their own access; repeated scenes remain single underlying events. Reader-only Cecily cleaning backfill does not show Zesta pouring powder. Zesta knowledge of Small species is expressly unknown DUST04U013458.
+
+
+## Cohort14 clergy and merchant bounded returns — 2026-10-20T11:12:02.861945+00:00
+
+Kazuma explicitly remembers the guide(MAIN16U016P87) but cannot thereby supply her earlier goddess knowledge. In MAIN08U014P642–667 his private resignation intention is not shown reaching the chair before hospitality. Closing U016P500–509 combines Darkness's report that chair brought a reward, Kazuma's retrospective explanation of disclosure and a directly shown money bag; exact chair handover/amount/Kazuma acceptance remain unshown. Board voices and later injuries do not identify each striking hand. CONTEXP Megumin's tentative embarrassment inference and comic brawl frame likewise do not replace directly attributed action or denial. See [event index](../08%20Evidence%20and%20Indexes/KONOSUBA_CLERGY_AND_MERCHANT_EVIDENCE_INDEX.md).
+
+
+## Cohort15 Leen, Keith and Taylor — 2026-10-20T13:11:28.160162+00:00
+
+MAIN02 Kazuma observes the party learning to depend on his skills, but exact age, universal luck causation and final payment remain unknown. Later Dust focalization has different access: real Leen private reasons are not his knowledge; the knight-era recollection in DUST05U012P654–686 is not current relapse or Leen observation. In DUST07U014 he does not hear Keith whisperP109 and mistakes left-side Vanir for Leen until the reveal. CONTU014 bride Rionor labels are corrected to LeenP331–334 and do not establish Taylor/Keith private belief. MASK narrator Vanir and YORI04 retired observer retain their own selective reporting; no narrator is replaced by an omniscient analyst.
+
+[Leen event index](../08%20Evidence%20and%20Indexes/KONOSUBA_LEEN_EVIDENCE_INDEX.md), [Keith event index](../08%20Evidence%20and%20Indexes/KONOSUBA_KEITH_EVIDENCE_INDEX.md), [Taylor event index](../08%20Evidence%20and%20Indexes/KONOSUBA_TAYLOR_EVIDENCE_INDEX.md). These are actor-specific retrievals of shared known episodes, not new independent observations or a completed global census.
+
+
+## Cohort16 Lolisa, Rionor and Feit — 2026-10-20T14:52:18.145824+00:00
+
+This uptake distinguishes the novel narrators’ access rather than granting Kazuma or Dust analyst omniscience. Dust’s learning judgments about Lolisa,wind/fault explanation for the DUST02 attraction item and fear of Rionor’s possible intelligence use remain his appraisals. Doreck’s private willing bargain CONTU013223/286-288 and Gaibil’s public control claim U014544/547 are different presentations. Rionor’s nested old farewell DUST06U011961-999 is not a second present visit. CONTU014224-327 narrator bride attribution is corrected by Leen reveal331-334. Leen’s viewpoint supplies its own actual interactions without unrestricted access to Lolisa.
+
+Individual retrieval: [Lolisa](../08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_EVIDENCE_INDEX.md),[Rionor](../08%20Evidence%20and%20Indexes/KONOSUBA_RIONOR_EVIDENCE_INDEX.md),[Feit](../08%20Evidence%20and%20Indexes/KONOSUBA_FEIT_EVIDENCE_INDEX.md). Shared [native provenance](../08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_ROYAL_DRAGON_NATIVE_PROVENANCE_01.json). Exact containing publication remains pending; full program continues.
+
+
+## Cohort17 Wolbach and Chomusuke — 2026-10-20T16:06:56.617701+00:00
+
+MAIN04 C3 continuation (item/xhtml/p-010.xhtml) P53 gives reader-facing naming stronger than Kazuma’s later uncertain memory MAIN09C4P242. His partial cat/self description produces Wolbach’s mistaken rejection C3P421-425; affinity432 is a hypothesis. Final smile F564-565 is uncertain and desired,not forgiveness/death planning. MAIN15 present fire occurs while he looks away; MAIN16I1 is Aqua’s own focalization. Megumin’s no-danger inference EXP01U043110 from docility and her village explanations are interested accounts,not Chomusuke consent or neutral mechanism certification.
+
+Individual [Wolbach](../08%20Evidence%20and%20Indexes/KONOSUBA_WOLBACH_EVIDENCE_INDEX.md) and [Chomusuke](../08%20Evidence%20and%20Indexes/KONOSUBA_CHOMUSUKE_EVIDENCE_INDEX.md) indices; [shared provenance](../08%20Evidence%20and%20Indexes/KONOSUBA_WOLBACH_CHOMUSUKE_NATIVE_PROVENANCE_01.json). Exact containing publication pending; full program active.
+
+
+## Cohort18 Sena and Arnes — 2026-10-20T17:14:33.263380+00:00
+
+MAIN03interrogation and trial are Kazuma’s access; his appraisals of Sena’s true voice,purity or personal harshness remain perspectives. MAIN03EpP60-81 is Darkness’s viewpoint before Kazuma header82 and reward account84-126. MAIN04C1P161-162 reports his sense of being seen as a hero,not Sena’s complete motive. EXP02Megumin rationalizes paid handover and invents the earlier night culprit; current refusal,release and catches have separate agents. Later EXP03rank/death/prayer comparisons are mediated,not new Arnes appearances or her private beliefs.
+
+
+## Cohort19 Rex, Sophie and Terry — attributable update
+
+EXP03 focalizer Megumin initially cannot track the crew’s attack sequence and later misremembers the capital acquaintances (R11/R21). Her bounty-giving/finisher motives remain narrated accounts; later Rex apology is Rex’s report. CONTEXP02 U023 Kazuma’s shill/coercion suggestions are teasing speculation despite a real earlier invitation (R22),not proof of fraud. Sophie’s wing-cut account is reported,not direct watched combat. Distinct focalizers,knowledge and completion stages remain explicit.
+
+Known EXP03/CONTEXP02 BASE returns only:1,556 distinct context slots/six members/two native objects,including blanks,other actors,reports and hypotheses; no fresh whole-source,ruby/image,admission,independent decision,accuracy or confidence credit. Current claims route to `CR-SECONDARY-COHORT19-001` and the shared crew index/provenance; exact containing publication remains pending.
+
+
+## Cohort20 — individual village peers and attributed writer correction
+
+Kazuma's MAIN03 appraisal follows Yunyun's report of school friendship and paid meals, not a newly watched peer transaction. MAIN05/11 contain actual peer reactions but also Megumin's strategic presentation; implied intimacy and Kazuma's interpretations retain their own access. In MAIN14 his guess that Nerimaki is accustomed to customer harassment is speculation, not proof she welcomes it. His claim to be doing Yunyun a favor also anticipates personal thanks.
+
+Megumin narrates much of EXP01/02 and supplies both protective and self-serving judgments. Later family testimony and her repeat restaurant response qualify her early fraud/peer-only explanations. Dust adds Yunyun's intended correspondence, not a witnessed Funifura/Dodonko response; Yorimichi adds a reported pattern of letters. Multiple narrators and ledger copies do not multiply independent confirmations (F11–F15/D10–D13/N02–N06). [village-peer index](../08%20Evidence%20and%20Indexes/KONOSUBA_VILLAGE_PEERS_EVIDENCE_INDEX.md)
+
+
+## Cohort21 — separate agency, conditional models and attributed revision
+
+Megumin and Kazuma provide different access to these people. Arue's warning, help and manuscript reaction are actual acts; the claim that she hid writing through the whole battle is Kazuma's accusation. Bukkorori's private-routine/level monologues are his reports and projections, not an omniscient Soketto biography. MAIN17 F P33 is Kazuma's rhetorical あるえー？, not an Arue person return. The [individual A/S/B/I index](../08%20Evidence%20and%20Indexes/KONOSUBA_ARUE_SOKETTO_BUKKORORI_EVIDENCE_INDEX.md) rejects that false hit without deleting the raw-context scope.
+
+In MAIN14 Soketto knows the tourist fiction, Aqua initially offers sincere help, and Kazuma knowingly prolongs the situation; Yunyun stops it independently. Shared knowledge is not automatic. The [bandaging erratum](../08%20Evidence%20and%20Indexes/KONOSUBA_SOKETTO_BANDAGING_ATTRIBUTION_ERRATUM_01.md) distinguishes a shop setting from Yunyun's explicitly named treatment. Source reports and original narrator judgments retain bytes; later qualifications do not grant actors the reader's later knowledge.
+
+
+## Cohort22 — Mitsurugi and separately bounded companions
+
+The [individual M/S/T/I routes](../08%20Evidence%20and%20Indexes/KONOSUBA_MITSURUGI_COMPANIONS_EVIDENCE_INDEX.md) separate Kazuma's jealousy, insults and competence judgments from Mitsurugi's actions. Kazuma's MAIN05 use of Mitsurugi's name remains impersonation, not Mitsurugi's bluff or defeat. MAIN06's Iris body is controlled by Kazuma, so its head-pat exchange cannot establish Iris's assent. MAIN16's named carriage and Gram-killed bodies are possibilities in Kazuma's account, not new watched feats. His MAIN17 reading of Aqua's subtle expression is not a cue automatically available to Mitsurugi.
+
+Aqua narrates the MAIN16 road section, including internal fear at FinalP126; audible return requests/interventions remain separate. Dust's own narration records his harassment, exploitation and self-excuse and also gives a different view of Mitsurugi's intervention/payment/correction. DUST07 overlaps the MAIN16 departure event; it is not an independent observation count. The Yorimichi03 redo branch has guild hearsay, not a baseline main fight. FD novelization and editorial/TRPG summaries retain their own planes. The model must not turn reader knowledge of a trap into an actor's knowing choice of falsehood.
+
+
+## Cohort23: witnessed action, reports and narrator appraisals
+
+[cohort23 individual index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_PARENTS_TEACHER_EVIDENCE_INDEX.md) marks Kazuma's own observed or heard household events separately from his assumptions about Yuiyui's motive, unseen spells and permission. Later attribution can qualify an earlier suspicion without becoming an earlier watched cast. Komekko's accurate overheard relationship quotation is distinct from mediated adventure summaries; neither makes Yuiyui omniscient. Megumin's MAIN11 remittance statement and prediction of her father's extra spending differ from Kazuma's own intended remittance/reimbursement and from an actual future purchase.
+
+Explosions uses Megumin's perspective. Forgetting meals, pupil embarrassment, early arrival/talisman expense, weather scapegoating, desire for resealing failure and confidentiality-as-care retain their inference/report qualifications. Pucchin's own admission of preferred rescue timing is stronger than a narrator-only diagnosis, yet no exact seconds or fatal counterfactual follows. Wiz and editorial favorable craft appraisals differ in wording and access. MAIN11's three quoted fan-letter slots and parent-role group are mediated occurrences; no verified identity, unique-person increment or independently observed rescue is manufactured. A rejected Continued Explosions pudding name hit adds no teacher appearance.
+
+
+## Cohort24 — Crimson village work and staff, source-known scope
+
+MAIN05 Kazuma suspects outsider prejudice from a sharp gaze before Chekera actual warm welcome contradicts it. Kazuma narrates robes sold/retrieved, not exact cash or loan repayment; Aqua/Kazuma identify a rifle that Chekera calls inherited clothesline. MAIN05 blacksmith rumor origin is Kazuma inference; MAIN14part0016P5 proposes a hypothetical Axel cafe and is no village proprietor occurrence. Different focalizer access is not an independent repeat of an event (CC05-CC08,BS03,CA04).
+
+Exact locators and access: [cohort24 index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_TRADES_STAFF_EVIDENCE_INDEX.md). The shared known-source union is 1,149 BASE slots/7 text members/4 text objects, including context, blanks, other actors and rejected joins; no fresh whole-source, ruby, residual, image-set, admission or independent validation credit. Earlier models, scores, firsts and prospective missingness remain unchanged. Canonical receiving is complete for this candidate only; exact containing publication/full program remain pending.
+
+
+## Cohort25 — chief, Sylvia, trial machine and castle courier
+
+Kazuma mixes battlefield achievements with misleading self-identification,attributes causes to movement/acid/repair,and rationalizes opening the weapon store. Attraction and later revulsion are narrator states rather than transparent Sylvia values. His MAIN15 diary report about Serena is retrospective and attributed,not a direct view of the original control attempt. MASK adds Vanir receiving a courier report of an earlier incident; reports nested inside another narrator do not become a directly watched fight or independent repetition.
+
+Exact locators and access: [cohort25 index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_CHIEF_SYLVIA_MOGUNINNIN_EVIDENCE_INDEX.md). This source-known scope adds no new whole-source,ruby,residual,image-set,admission or independent validation credit. Earlier models,first bodies,scores and prospective missingness remain unchanged. Canonical receiving/publication is pending for this candidate; the full KonoSuba program continues.
+
+
+## Cohort26 — Aigis, the contest announcer and flower-giving sisters
+
+Kazuma distinguishes some actual acts while conjecturing causes and private resistance: sun exposure explains heating in his account; Eris resisting inside may explain Aigis hesitation. His milk statement is not a watched drinking experiment. His doubt about divine recognition by the girls remains his interpretation. The initial questioner is only tentatively the elder; the younger resemblance remark and later elder gift are more securely attributed. MAIN17 Iris wearing/preparation is Eris report to Kazuma, with no watched battle, motive or victory (AG26-17–21,29,33).
+
+Locators and source planes: [Aigis cohort26 index](../08%20Evidence%20and%20Indexes/KONOSUBA_AIGIS_EVIDENCE_INDEX.md). The source-known scope adds no blind-source accuracy, independent confidence gain or evaluator grade. Exact containing publication is pending at authorship.
+
+
+## Cohort 27 — generals, police officers and a distinct commander
+
+Kazuma’s credit claims and retrospective power summaries are not neutral measurements. Beldia’s own P67 appraisal and P70 investigation account are distinguished from Aqua’s concern about nonpurging magic and later Mitsurugi’s report. Hans’s reduced reasoning is Kazuma’s conjecture; manager consumption is admitted, and exhaustive cleanup follows a blackout report. Serena’s diary includes represented fiction rather than performed sexual acts. Rain’s delivery/exit is reported by the officer, while guarantee-backed release is actual. Later at-large Serena confirms freedom but not every guard account. New record count is not a final person denominator (BE27-02, 11, 14; HA27-05–08; SE27-06, 09–13; AO27-03).
+
+Locators and source planes: [cohort 27 evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_BELDIA_HANS_SERENA_COHORT27_EVIDENCE_INDEX.md). All sources are known; no blind accuracy, independent grade or confidence gain. Exact containing publication is pending at authorship.
+
+
+## Cohort 28 source-bound receiving — 2026-10-24T02:34:13.712112+00:00
+
+K's earlier expectations are fallible: the supposed Leen courtship concerns Dust by later dialogue/Leen report; Alderp's abandoned fixation is not established by temporary quiet; a thought about memory-erasure lore is not a native kill-condition assay. K's claim only the prince/chancellor lose money omits actual casino-worker distress. He does not watch Ragcraft's complete final fight. His paternal-intelligence reading and feared execution are inferences, not Ignis's unspoken verdict. In MAIN07 C5 P522 K supplies the pursuit-abandonment voice; Alderp contradicts it P526.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ALDERP_MAXWELL_RAGCRAFT_COHORT28_EVIDENCE_INDEX.md). Exact containing publication is pending; full program remains open.
+
+
+## Cohort 29 bounded receiving — 2026-10-24T04:01:04.559905+00:00
+
+CONTEXP02U023 switches to Kazuma while the surrounding Barton components are Megumin-narrated. His guilt attribution and alternative cat reading remain interpretations. Megumin later reports Barton's persuasion and recalls her own deliberate miss; do not invent an unheard persuasion transcript or sole cause. Kazuma's favorable judgment of Zereschilt after the night attack does not erase the earlier deliberate humiliation spectacle. MAIN17 creator modality and Dust's observed defense retain different planes.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_BARTON_BARBERA_ZERESCHILT_COHORT29_EVIDENCE_INDEX.md). Exact containing publication is pending; full program remains active.
+
+
+## Cohort 30 bounded receiving — 2026-10-24T05:35:03.079134+00:00
+
+All FD main narration is Kazuma, including Lia's quoted recovered self-history. He suppresses Aqua's disclosure of Megumin's cart destruction, conceals producer incentives, guesses causes for Cielo and misreads her worried gaze as attraction. Actual cleanup, advice, no-touch restraint and help can coexist with those failures. Cielo's self-offer and Megumin's healing appraisal do not become a separately observed cast. The private history is invited only to Kazuma and Aqua; no general disclosure to the two partners is supplied. Source reports, judgments and direct acts retain their distinct access.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_FANTASTIC_DAYS_COHORT30_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 31 bounded receiving — 2026-10-24T07:16:33.598838+00:00
+
+The TRPG edited narrator, GM/PC/player voices, reported diaries/wills and direct rule adjudications are not automatically Kazuma narration. Core world-guide second-personキミ is not automatically Kazuma or Mitsurugi; reference balloons are not new principal scenes. CurrentC31 source-plane qualifications prevent these replay observations from silently changing the frozen Kazuma model or retrospectively re-scoring principal predictions.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_TRPG_REPLAY_COHORT31_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 32 individual receiving — 2026-10-24T09:20:49.568045+00:00
+
+MAIN02 Kazuma mistaken dream appraisal and the party manipulation theory do not show a service or Charm performed by the captured smaller visitor. The receptionist advertisement, Dust safety account, visitor apology and Kazuma actual interposition have different owners. MASK human-Wiz recollection and Vanir private narration are separate from Kazuma. No private full-erasure warning is silently supplied to the small worker, and no new current principal-model accuracy or repaired forecast follows.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MASK_CLIENTS_COHORT32_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 33 individual receiving — 2026-10-24T10:43:54.974512+00:00
+
+The CONTEXP01 final episode uses Kazuma's narration after an explicit post-Elroad interval. His business assembly at U021P478–479 differs from Karen's own profit speech and Megumin's technical identification. Earlier artifact suspicion and portable-house explanation are hypotheses. Megumin's rescue report and no-damage denial, Karen's representative apology and actual one-kill payment retain their owners. No private afterlife, fatality or plan knowledge is automatically assigned to Karen. Shelf accident and court outcome remain unperformed or conjectured at their own scopes.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_CONTEXP_CAST_COHORT33_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 34 individual receiving — 2026-10-24T12:23:53.695527+00:00
+
+Lucy’s personal-history/divine-redress testimony, Megumin’s release claim, her new-believer conjecture and Kazuma’s sincerity inference remain separate. The forest narrator’s device-based inference and later account of destroyed upper body do not establish every past visitor’s consent or completed root disposal. Kazuma represents the bonus lip-reading; no independent audio follows. His MAIN15C4P325–328 recall joins the named deity reference, while later power explanations and recaps do not retroactively establish Lucy’s knowledge or an audited follower chronology.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN11_CAST_COHORT34_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 35 bounded reported-cast receiving — 2026-10-24T13:11:58.197962+00:00
+
+MAIN07’s two anecdotes are embedded in Kazuma’s guesses about Eris’s terrestrial identity. DUST05 uses Dust’s focalization,self-serving accounts,direct untagged dialogue and aftermath report. The named Keith episode has two textual accounts of one event; source repetition is not independent eyewitness replication.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN07_REPORTED_CAST_COHORT35_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 36 animal agency and reported sale — 2026-10-24T14:05:41.973035+00:00
+
+Kazuma is outside during the MAIN08 hatch,then hears Aqua/Vanir’s reports and sees the chick. Imprinting,parent recognition,friendship and fraud motives remain his explanations at their actual times. CONTEXP01 feeding is in Megumin’s narration; MAIN16I1 is Aqua’s. The creator’s unnamed high-level chicken is another evidential plane,not a watched personal battle.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ZEL_COHORT36_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort37 Main13 cast and qualified neighboring agents — 2026-10-24T15:26:24.755654+00:00
+
+Kazuma lip-reading can accurately receive words while paraphrasing them under a false courtship frame. Wiz reported approach/years and later invented flattering quotes retain attribution. MAIN15missing/received-report andMAIN17Kazuma death recollection are later planes;the gatekeeper is another figure. He accurately hears plant speech but overextends morality;his publicity and refund appraisals do not identify unnamed actors.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN13_CAST_COHORT37_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort41 — documentary makers, plants and encounter partners — 2026-10-24T22:38:34.409784+00:00
+
+MAIN02guild hijack story,discovered remains,Aqua spiritual assessment,read journal and anticipated burial have different access. MAIN05narrator/handwriting recognition supports the scientist join without authenticating all journal claims. Kazuma roadside care proposal remains unoffered;woodcutter duty/refusal is an independent actor within the same episode. MAIN15guest actual conduct survives Darkness later interested financial explanation. Dust narration similarly mixes admitted lies,observations and uncertain victim wishes.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_LAKE_DIARY_DINNER_COHORT41_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort42 — criminal trio and supporting roles — 2026-10-25T00:36:03.269045+00:00
+
+ReturnedMAIN02P375-509retains Kazuma mistaken real-world bath-as-dream belief, actual barrier encounter, customer-cover offer andP488retrospective escape report. MASKown mansion/same-priest/barrier account andDustnamed-client failure support qualified event join, without fabricating a full barrier retelling byDust. Dust admits rumor details, Charm claim and lake persuasion stories are invented; his useful observations remain separately testable.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CRIMINAL_TRIO_COHORT42_EVIDENCE_INDEX.md). Exact containing publication remains pending;the full program continues.
+
+
+## Cohort43 — Yorimichi 1 visitors and supporting cast — 2026-10-25T02:36:22.720524+00:00
+
+The informant alias and selective history shape the visitors’ sympathy. Their impostor suspicion is their interpretation, not objectively established impersonation. Kazuma’s improvised ecology and falsely credited foresight are not world facts. Pickles’s mediated testimony, Eibram’s corroboration, reported governance, observed toy handling and unanswered parentage have different warrants. Unnamed-clerk familiarity and a household-troop question do not supply personal identity.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI01_VISITORS_COHORT43_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort44 — Yorimichi 2 cast and supporting roles — 2026-10-25T04:08:32.596571+00:00
+
+Kazuma’s weed explanation, spring-spirit reference, annual storm interpretation, noble confection-transmission history and inferred fairy gratitude are retained as inferences rather than independent fact. Darkness says she cannot touch Chomusuke atU022P16; Kazuma adds feeding and hand-removal18 and narrates Aqua-related scratching19. Family care of his Japan room is visible in effects but the individual carers are unbound. The train-station employee’s help is established by the companions’ aftermath account; the exact railway procedure is elided. The recruitment offer has no delivered refusal shown.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI02_CAST_COHORT44_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort45 — Yorimichi 3 individuals and supporting roles — 2026-10-25T07:34:24.234913+00:00
+
+Kazuma's genealogyU014373–374, initial paralysis-awarenessU012153, common wealth motiveU018310 and Melvirei tactical comprehension/sea desire421–437 remain attributed inferences. The pupil fiction/grade report316–318 qualifies earlier adult worry without a witnessed dismissal meeting. Only Kazuma carries route memoryU02047–58; counterpart knowledge must not be filled with it. Specific Hoost/Rex correspondence is supported by the checked EXP03 episode, while alternate leader names, untagged voices and Anna's unnamed new apparition remain qualified. Profitable alternative life and wanting familiar people are both represented; neither proves K06-equivalent substitution/loss validation.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI03_CAST_COHORT45_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort46 — Yorimichi 4 individuals and source roles — 2026-10-25T10:26:04.006105+00:00
+
+Kazuma private gratitude toward AngieU020529-530 differs from spoken apology or praise. His harmful bottle, billing, age and threat-information choices qualify claims of an always-cooperative party. Narrator guesses about the familiar worker hurtU016295, youthful-worker innocence569, Anna intentions and childhood remembered girlU018470 keep their access limits. MAIN16U01334 confirms Aqua misses the coach while absorbed in the ghost story, without proving Anna deliberately engineered it. Sutton mineral valuationU018447 is Angie report and garden644 is Aqua report; neither is direct Sutton speech or a quest personally issued by him.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI04_CAST_COHORT46_EVIDENCE_INDEX.md); [current post-freeze qualifications](../09%20Audits%20and%20Manifests/KONOSUBA_COHORT46_POST_FREEZE_SOURCE_QUALIFICATIONS_01.json). Exact containing publication is pending; the full program continues.
+
+
+## Cohort47 — Keele, early royal roles and supporting encounters — 2026-10-25T12:57:39.814894+00:00
+
+MAIN01U013 crossing memory24-29, guessed girl school25, guessed vehicle28 and Aqua's counterfactual report41-55 have different access. Mary MAIN06 anticipated service is interrupted by Darkness's actual arrival362. Jatice reports, artifact warnings, Aldarp focalized scheme and mistaken Kazuma identity remain separate channels. In MAIN11U012, apparent guard rank527, felt castle attitudes210-213 and online-guild causation312-325 are Kazuma's interpretations. Kazuma's distant MAIN17 lip reading does not turn a cry for a mother129 into a witnessed parent.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT47_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort48 — MAIN16 dungeon cast and source-qualified supporting encounters — 2026-10-25T15:05:58.178067+00:00
+
+MAIN16C1 guild recollection separates reports/forecasts from actual card checking and preparation. Shop-regular recognition122 does not independently invalidate civic affection113. Kazuma own comparison with his first-love motorcycle memory317-319 explains his current appraisal,not the girl private life or a confirmed couple. In C2,Stella temporarily becomes the I focalizer138-249; her simile208 is not Vanir private expectation. Kazuma calls treasure taking robbery512/539,while the owner supplies dungeon convention540. The line does not establish every item prior ownership or a universal entitlement code. MAIN17room continuity does not give the offstage owner a completed retirement.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT48_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort49 — final castle defenders and source-qualified command — 2026-10-25T16:49:44.123736+00:00
+
+The narrator’s opinions are not neutral capability measures. Dust’s borrowed sword actually blocks a dangerous strike316 despite the useless-sword complaint321;the king’s gift wording322 does not change the loan. Handkerchief catch101 precedes the daughter explanation103. The king’s anger110 has explicit alternative causes. Yunyun705 and Kazuma725 tentatively identify the daughter;creatorU01622 corroborates as attributed paratext. U015 is Eris fictional focalization:her initial death assumption is corrected by Kazuma’s alive Teleport47–60. Publication colophonU018 adds no fictional actor.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT49_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort50 — incidental roles and supporting castle actors — 2026-10-25T18:26:58.080611+00:00
+
+Kazuma attributes the tea effect to Aqua, and the server also denies blame. These are statements within one encounter, with no independent validation trial. Skeleton beheading/finishing mechanisms and final daughter identification remain qualified. The returning army's protection is seen; later approaching footsteps do not reveal individual pursuers. Creator afterword is a separate source layer with partly modal sketches and explicit daughter-outcome corroboration, not another directly attended duel or paid-temp transaction. Megumin and Cecily focalization likewise preserve interested reports and staged interpretations.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT50_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## C51/C52 — represented access, tutorial address and scenario knowledge
+
+**Source class/phase:** retrospective uptake within the already admitted artbook/fanbook and TRPG programs. [C51](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT51_ART_REFERENCE_EVIDENCE_INDEX.md) and [C52](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT52_TRPG_REFERENCE_GUIDE_SCENARIO_EVIDENCE_INDEX.md) own the current source locators and attributable corrections.
+
+In the fanbook dungeon story Kazuma narrates, with some attacks reaching him through the crystal. The device establishes a particular represented view; it does not make him omniscient about every defender, private motive or room. The compressed day sequence and repeated Kobold Hero designation do not prove one individual's death and resurrection. The Medusa owner's admission of a false level is available speech, while her true level remains unknown. Her final plea and Kazuma's hope for her safe return do not show rescue. The separate comic cannot provide the prose story's missing ending. (FAN-MEM S096–099, printed94–97.)
+
+Blessing's unknown album photographer stays unknown. Main04 wish images and Cheers' recomposed assets are image/paratext evidence with their own presentation, rather than additional Kazuma-witnessed events. A masked smirk depicts Vanir and Wiz separately smiles; an unballooned observing line has a contextually supported Vanir reading without an explicit name label. The reprinted water story distinguishes the supplier's performed spell, the woman's attributed account and Aqua's own demands. (ART-BLESSING selected album pages/S142–148; ART-CHEERS S030–031; FAN-MEM S110–111.)
+
+The Core guide's キミ narration supplies the newcomer's appraisals and emotions. Kazuma is an encountered speaker, not the first-person narrator of this guide. The newcomer can hear the receptionist's quiet concern when the three principals miss it. That local access difference does not expose every reason for her concern or name her as Luna. The newcomer's card has values in-world that the reader is not given; narrated possession is not knowledge of those values. (CORE S252–262.)
+
+In the Core supplied scenario, authorial background, Okina's claims, possible PC checks and what the PCs can report are separate channels. The dead pit goblin is scenario background; it does not prove that Okina knew of every intrusion before a report. The tourism history is his report. In Advanced, the Wizard's quotation of Boren is a report nested in her speech, distinct from his direct supplied turns. Boren's private ambition, guard dialogue, PC discovery and GM instruction must not become one shared knowledge state. (CORE S300–313; ADV S298–311.)
+
+A GM instruction to disclose Forced Defeat says what preparation should occur, without showing an actual informed player group. Scenario endings, reward calculations, preview language, reference dossiers and optional tables belong to their own layers. Darkness's editorial complaint of no lines is a staged self-claim qualified by her earlier S004 warning, not objective absence from the book. New reader access to this material supplies no retrospective knowledge to the main-novel Kazuma and no independent trial of narrator reliability.

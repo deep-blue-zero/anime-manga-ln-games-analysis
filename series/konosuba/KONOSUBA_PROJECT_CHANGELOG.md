@@ -1143,3 +1143,3851 @@ Preceding current-operation paragraph retained verbatim:
 
 
 Principal3187P/other45P/total3232P; full ruby/residual/image scopes before uncoded seal 2026-10-18T13:26:33.940923+00:00;76selected premises/108native-joined voices/7unchanged-contract local assessments/34ten-ledger appends. Supplemental9accepted/8already publishedof19; mixed5published; global percentage null. Baseline`eb4ddb3c1c176a749df2d74fe9cbfe3d821dcf52`; exact containing publication/full gate pending. Exact publication/readback/sourceaudit/housekeeping/final actual-source audit/status/freshreload before separate Explosions02 whole-edition admission; full StageC/StageD/secondary/index/finalrelease continues.
+
+
+## Explosions01 full gate and fresh authority reload — 2026-10-18T14:17:49.522166+00:00
+
+Preceding current-operation paragraph preserved verbatim:
+
+````markdown
+**Explosions01 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V01_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V01_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V01_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V01_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all54text/51imagescopes. Principal3187P/other45P, 76selected premises/108native voice fragments/7 unchanged-contract local assessments/34ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Explosions02 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Explosions01 supplied-edition analysis is accepted at all54text/51imagescopes. The next operation is separate Explosions02 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V01_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V01_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V01_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_EXP01_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental9of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Explosions02remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Source`ca8fa360d1b8e75a06b1f36e30c6189514e96090`/tree`141e8ab215ba5581e59d9c41e1cfd1461e3e3523`;8480remote paths/35changedstreams exact. Source39134506247/job117696171650 and final39134874474/job117697240045 each352fulltests/zeroallfive non-success/selectionfalse; housekeeping39134841789/job117697140236NO_OP/exact finalsource dispatch; exact integrationstatus succeeds on actualsource. Fresh445project/66current/fourscores/14blankreload 2026-10-18T14:17:46.999724+00:00. All72historicalpins exact, current main`308f4db1c492f23699c6021afe756074cce99117`reconciled without protected-main integration claim. Explosions02whole unopened at this boundary; fullprogramcontinues.
+
+
+## Explosions02 admission transition — 2026-10-18T14:18:41.230609+00:00
+
+The preceding current-operation paragraph is retained verbatim; the following admission snapshot has its own time and scope.
+
+````markdown
+**Explosions01 supplied-edition analysis is accepted at all54text/51imagescopes. The next operation is separate Explosions02 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V01_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V01_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V01_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_EXP01_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental9of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Explosions02remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Current Explosions02 separate admission — 2026-10-18T14:18:19.361476+00:00:** Exact local`Konosuba - Spin-off - Explosions - Volume 02.epub`,13672536bytes/SHA256`ecf3e635c97be3d23366b7d15a153c546ba04a597caba190bb8ae44e71a1f1ff`,freshCRC/JapaneseOPF/58text/50image structure verified after preceding fullgate/freshreload. Pre-body applicable informed family context sealed with original Dust01 questions retained as unchanged historical controls/original14blanks and declared known earlier/later exposure. No new story paragraph or image has been read at this admission snapshot; extraction is not completion. Actual whole-edition source-first readingactive/unaccepted; formal L/H/voice/local assessments wait for a complete uncodedseal. Fullremainingprogramcontinues; future sources remain separately unadmitted.
+
+
+
+## Explosions02 analytical acceptance transition — 2026-10-18T15:42:43.100280+00:00
+
+Preceding current-operation paragraph retained verbatim:
+
+````markdown
+**Explosions02 whole-edition source-first reading is active and not yet accepted.** Exact local `Konosuba - Spin-off - Explosions - Volume 02.epub` has 58textual units and 50native images. Pre-body informed exposure, applicable family model contracts and working inquiries are sealed; unchanged Dust01 questions remain historical controls. Extraction is not completion; actual full body/ruby/residual/image reading and a complete uncoded seal precede formal outcomes. Original frozen controls, four scores and14blank future fields remain unchanged. See the component matrix and continuous audit for exact identities, dated snapshots and gate evidence. Fullremainingprogramcontinues; later sources remain separately unadmitted.
+````
+
+**Explosions02 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all58text/50imagescopes. Principal3140P/other49P, 80selected premises/93native voice fragments/7 unchanged-contract local assessments/34ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Explosions03 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Principal3140P/other49P/total3189P; full ruby/residual/image scopes before uncoded seal 2026-10-18T15:16:14.227298+00:00;80selected premises/93native-joined voices/7unchanged-contract local assessments/34ten-ledger appends. Supplemental10accepted/9already publishedof19; mixed5published; global percentage null. Baseline`a71e462accc17a9eada8b13b82023634e7d451c4`; exact containing publication/full gate pending. Exact publication/readback/sourceaudit/housekeeping/final actual-source audit/status/freshreload before separate Explosions03 whole-edition admission; full StageC/StageD/secondary/index/finalrelease continues.
+
+
+## Explosions02 full gate and fresh authority reload — 2026-10-18T15:56:55.466061+00:00
+
+Preceding current-operation paragraph preserved verbatim:
+
+````markdown
+**Explosions02 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all58text/50imagescopes. Principal3140P/other49P, 80selected premises/93native voice fragments/7 unchanged-contract local assessments/34ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Explosions03 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Explosions02 supplied-edition analysis is accepted at all58text/50imagescopes. The next operation is separate Explosions03 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_EXP02_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental10of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Explosions03remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Source`f8198f2c6b7915c7340fb36e1a99f3f94fb431b3`/tree`09fc64172798e7a011c0d213be3e5255fa70874f`;8498remote paths/35changedstreams exact. Source39141929634/job117717944358 and final39142342429/job117719139920 each352fulltests/zeroallfive non-success/selectionfalse; housekeeping39142311912/job117719051505NO_OP/exact finalsource dispatch; exact integrationstatus succeeds on actualsource. Fresh463project/66current/fourscores/14blankreload 2026-10-18T15:56:55.277722+00:00. All72historicalpins exact, current main`780c8bec3e538021257915a5489d79a95ee07726`reconciled without protected-main integration claim. Explosions03whole unopened at this boundary; fullprogramcontinues.
+
+
+## Explosions03 admission transition — 2026-10-18T15:57:28.441987+00:00
+
+The preceding current-operation paragraph is retained verbatim; the following admission snapshot has its own time and scope.
+
+````markdown
+**Explosions02 supplied-edition analysis is accepted at all58text/50imagescopes. The next operation is separate Explosions03 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V02_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_EXP02_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental10of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Explosions03remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Current Explosions03 separate admission — 2026-10-18T15:57:28.102926+00:00:** Exact local`Konosuba - Spin-off - Explosions - Volume 03.epub`,15716486bytes/SHA256`22ee64b90d10075eec3769137e07bd59ee1815e22eb14f552326e9f4a06ffd87`,freshCRC/JapaneseOPF/52text/48image structure verified after preceding fullgate/freshreload. Pre-body applicable informed family context sealed with original Dust01 questions retained as unchanged historical controls/original14blanks and declared known earlier/later exposure. No new story paragraph or image has been read at this admission snapshot; extraction is not completion. Actual whole-edition source-first readingactive/unaccepted; formal L/H/voice/local assessments wait for a complete uncodedseal. Fullremainingprogramcontinues; future sources remain separately unadmitted.
+
+
+
+## Explosions03 analytical acceptance transition — 2026-10-18T17:11:11.518523+00:00
+
+Preceding current-operation paragraph retained verbatim:
+
+````markdown
+**Explosions03 whole-edition source-first reading is active and not yet accepted.** Exact local `Konosuba - Spin-off - Explosions - Volume 03.epub` has 52textual units and 48native images. Pre-body informed exposure, applicable family model contracts and working inquiries are sealed; unchanged Dust01 questions remain historical controls. Extraction is not completion; actual full body/ruby/residual/image reading and a complete uncoded seal precede formal outcomes. Original frozen controls, four scores and14blank future fields remain unchanged. See the component matrix and continuous audit for exact identities, dated snapshots and gate evidence. Fullremainingprogramcontinues; later sources remain separately unadmitted.
+````
+
+**Explosions03 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all52text/48imagescopes. Principal2614P/other48P, 87selected premises/114native voice fragments/7 unchanged-contract local assessments/31ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before ContinuedExplosions01 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Principal2614P/other48P/total2662P; full ruby/residual/image scopes before uncoded seal 2026-10-18T16:44:48.214319+00:00;87selected premises/114native-joined voices/7unchanged-contract local assessments/31ten-ledger appends. Supplemental11accepted/10already publishedof19; mixed5published; global percentage null. Baseline`f8198f2c6b7915c7340fb36e1a99f3f94fb431b3`; exact containing publication/full gate pending. Exact publication/readback/sourceaudit/housekeeping/final actual-source audit/status/freshreload before separate ContinuedExplosions01 whole-edition admission; full StageC/StageD/secondary/index/finalrelease continues.
+
+
+## Explosions03 full gate and fresh authority reload — 2026-10-18T17:25:08.934403+00:00
+
+Preceding current-operation paragraph preserved verbatim:
+
+````markdown
+**Explosions03 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all52text/48imagescopes. Principal2614P/other48P, 87selected premises/114native voice fragments/7 unchanged-contract local assessments/31ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before ContinuedExplosions01 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Explosions03 supplied-edition analysis is accepted at all52text/48imagescopes. The next operation is separate ContinuedExplosions01 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_EXP03_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental11of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. ContinuedExplosions01remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Source`d2debefa1191927594547b89320923ebfb8fffd3`/tree`76cfb6c15a7d9dad84b0cbab8af4479094a60acf`;8516remote paths/35changedstreams exact. Source39148638857/job117737568810 and final39149121697/job117738960936 each352fulltests/zeroallfive non-success/selectionfalse; housekeeping39149083363/job117738856154NO_OP/exact finalsource dispatch; exact integrationstatus succeeds on actualsource. Fresh481project/66current/fourscores/14blankreload 2026-10-18T17:25:05.163789+00:00. All72historicalpins exact, current main`780c8bec3e538021257915a5489d79a95ee07726`reconciled without protected-main integration claim. ContinuedExplosions01whole unopened at this boundary; fullprogramcontinues.
+
+
+## ContinuedExplosions01 admission transition — 2026-10-18T17:25:29.519925+00:00
+
+The preceding current-operation paragraph is retained verbatim; the following admission snapshot has its own time and scope.
+
+````markdown
+**Explosions03 supplied-edition analysis is accepted at all52text/48imagescopes. The next operation is separate ContinuedExplosions01 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Explosions/KONOSUBA_EXP_V03_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_EXP03_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental11of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. ContinuedExplosions01remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Current ContinuedExplosions01 separate admission — 2026-10-18T17:25:22.481780+00:00:** Exact local`Konosuba - Spin-off - Continued Explosions - Volume 01.epub`,18609246bytes/SHA256`60962eb6d9d10c2c640846c22749ebad305180beb6af1a41c9b05ef76b4fa51f`,freshCRC/JapaneseOPF/31text/28image structure verified after preceding fullgate/freshreload. Pre-body applicable informed family context sealed with original Dust01 questions retained as unchanged historical controls/original14blanks and declared known earlier/later exposure. No new story paragraph or image has been read at this admission snapshot; extraction is not completion. Actual whole-edition source-first readingactive/unaccepted; formal L/H/voice/local assessments wait for a complete uncodedseal. Fullremainingprogramcontinues; future sources remain separately unadmitted.
+
+
+
+## ContinuedExplosions01 analytical acceptance transition — 2026-10-18T18:33:42.020793+00:00
+
+Preceding current-operation paragraph retained verbatim:
+
+````markdown
+**ContinuedExplosions01 whole-edition source-first reading is active and not yet accepted.** Exact local `Konosuba - Spin-off - Continued Explosions - Volume 01.epub` has 31textual units and 28native images. Pre-body informed exposure, applicable family model contracts and working inquiries are sealed; unchanged Dust01 questions remain historical controls. Extraction is not completion; actual full body/ruby/residual/image reading and a complete uncoded seal precede formal outcomes. Original frozen controls, four scores and14blank future fields remain unchanged. See the component matrix and continuous audit for exact identities, dated snapshots and gate evidence. Fullremainingprogramcontinues; later sources remain separately unadmitted.
+````
+
+**ContinuedExplosions01 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all31text/28imagescopes. Main2646P/bonus50P/nonfiction77P, 72selected premises/117native voice fragments/7 unchanged-contract local assessments/33ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before ContinuedExplosions02 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Main2646P/bonus50P/nonfiction77P/total2773P; full ruby/residual/image scopes before uncoded seal 2026-10-18T18:05:27.347969+00:00;72selected premises/117native-joined voices/7unchanged-contract local assessments/33ten-ledger appends. Supplemental12accepted/11already publishedof19; mixed5published; global percentage null. Baseline`f4c8684db02772b0606db2f94c629cbbf57de913`; exact containing publication/full gate pending. Exact publication/readback/sourceaudit/housekeeping/final actual-source audit/status/freshreload before separate ContinuedExplosions02 whole-edition admission; full StageC/StageD/secondary/index/finalrelease continues.
+
+
+## ContinuedExplosions01 full gate and fresh authority reload — 2026-10-18T19:03:05.464510+00:00
+
+Preceding current-operation paragraph preserved verbatim:
+
+````markdown
+**ContinuedExplosions01 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all31text/28imagescopes. Main2646P/bonus50P/nonfiction77P, 72selected premises/117native voice fragments/7 unchanged-contract local assessments/33ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before ContinuedExplosions02 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**ContinuedExplosions01 supplied-edition analysis is accepted at all31text/28imagescopes. The next operation is separate ContinuedExplosions02 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_CONTEXP01_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental12of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. ContinuedExplosions02remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Source`b0668884aeb1e0f58db2395b214b9b3b947f0d8f`/tree`bfe536383447bb0981352516766727c62f85520d`;8536remote paths/55changedstreams exact. Source39156117969/job117759579842 and final39156575085/job117760926921 each352fulltests/zeroallfive non-success/selectionfalse; housekeeping39156544696/job117760836958NO_OP/exact finalsource dispatch; exact integrationstatus succeeds on actualsource. Fresh499project/66current/fourscores/14blankreload 2026-10-18T19:02:04.737344+00:00. All72historicalpins exact, current main`14f077fa43012012f9eca72fd83fc0cadb971ac6`reconciled without protected-main integration claim. ContinuedExplosions02whole unopened at this boundary; fullprogramcontinues.
+
+
+## ContinuedExplosions02 admission transition — 2026-10-18T19:03:46.948332+00:00
+
+The preceding current-operation paragraph is retained verbatim; the following admission snapshot has its own time and scope.
+
+````markdown
+**ContinuedExplosions01 supplied-edition analysis is accepted at all31text/28imagescopes. The next operation is separate ContinuedExplosions02 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V01_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_CONTEXP01_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental12of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. ContinuedExplosions02remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Current ContinuedExplosions02 separate admission — 2026-10-18T19:03:27.479348+00:00:** Exact local`Konosuba - Spin-off - Continued Explosions - Volume 02.epub`,2412289bytes/SHA256`ccaa0e2b83859e0abccb2d57010dda46fef6ea18048e7bd775b7fbacb45ac267`,freshCRC/JapaneseOPF/35text/25image structure verified after preceding fullgate/freshreload. Pre-body applicable informed family context sealed with original Dust01 questions retained as unchanged historical controls/original14blanks and declared known earlier/later exposure. No new story paragraph or image has been read at this admission snapshot; extraction is not completion. Actual whole-edition source-first readingactive/unaccepted; formal L/H/voice/local assessments wait for a complete uncodedseal. Fullremainingprogramcontinues; future sources remain separately unadmitted.
+
+
+
+## ContinuedExplosions02 analytical acceptance transition — 2026-10-18T20:19:12.906750+00:00
+
+Preceding current-operation paragraph retained verbatim:
+
+````markdown
+**ContinuedExplosions02 whole-edition source-first reading is active and not yet accepted.** Exact local `Konosuba - Spin-off - Continued Explosions - Volume 02.epub` has 35textual units and 25native images. Pre-body informed exposure, applicable family model contracts and working inquiries are sealed; unchanged Dust01 questions remain historical controls. Extraction is not completion; actual full body/ruby/residual/image reading and a complete uncoded seal precede formal outcomes. Original frozen controls, four scores and14blank future fields remain unchanged. See the component matrix and continuous audit for exact identities, dated snapshots and gate evidence. Fullremainingprogramcontinues; later sources remain separately unadmitted.
+````
+
+**ContinuedExplosions02 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all35text/25imagescopes. Main2573P/bonus57P/nonfiction73P, 92selected premises/148native voice fragments/7 unchanged-contract local assessments/37ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Consulting the Masked Devil separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Main2573P/bonus57P/nonfiction73P/total2703P; full ruby/residual/image scopes before uncoded seal 2026-10-18T19:51:53.347000+00:00;92selected premises/148native-joined voices/7unchanged-contract local assessments/37ten-ledger appends. Supplemental13accepted/12already publishedof19; mixed5published; global percentage null. Baseline`b0668884aeb1e0f58db2395b214b9b3b947f0d8f`; exact containing publication/full gate pending. Exact publication/readback/sourceaudit/housekeeping/final actual-source audit/status/freshreload before separate Consulting the Masked Devil whole-edition admission; full StageC/StageD/secondary/index/finalrelease continues.
+
+
+## ContinuedExplosions02 full gate and fresh authority reload — 2026-10-18T20:34:26.701384+00:00
+
+Preceding current-operation paragraph preserved verbatim:
+
+````markdown
+**ContinuedExplosions02 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all35text/25imagescopes. Main2573P/bonus57P/nonfiction73P, 92selected premises/148native voice fragments/7 unchanged-contract local assessments/37ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Consulting the Masked Devil separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**ContinuedExplosions02 supplied-edition analysis is accepted at all35text/25imagescopes. The next operation is separate Consulting the Masked Devil whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_CONTEXP02_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental13of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Consulting the Masked Devilremains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Source`b274b31dfcc96932643feba27e53e1deb2dc7813`/tree`319712d7d52ad22010724a434aa8c2d27aae2a66`;8554remote paths/35changedstreams exact. Source39163046457/job117780187546 and final39163450779/job117781405592 each352fulltests/zeroallfive non-success/selectionfalse; housekeeping39163415212/job117781302032NO_OP/exact finalsource dispatch; exact integrationstatus succeeds on actualsource. Fresh517project/66current/fourscores/14blankreload 2026-10-18T20:34:04.884288+00:00. All72historicalpins exact, current main`14f077fa43012012f9eca72fd83fc0cadb971ac6`reconciled without protected-main integration claim. Consulting the Masked Devilwhole unopened at this boundary; fullprogramcontinues.
+
+
+## Consulting the Masked Devil admission transition — 2026-10-18T20:34:48.699588+00:00
+
+The preceding current-operation paragraph is retained verbatim; the following admission snapshot has its own time and scope.
+
+````markdown
+**ContinuedExplosions02 supplied-edition analysis is accepted at all35text/25imagescopes. The next operation is separate Consulting the Masked Devil whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Continued%20Explosions/KONOSUBA_CONTEXP_V02_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_CONTEXP02_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental13of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Consulting the Masked Devilremains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Current Consulting the Masked Devil separate admission — 2026-10-18T20:34:30.309852+00:00:** Exact local`Konosuba - Spin-off - Consulting the Masked Devil.epub`,2895671bytes/SHA256`fea6f72fb35d1561ee736b1adae8cd396fc93adc3166e5bfa0eb3884a24fb127`,freshCRC/JapaneseOPF/29text/26image structure verified after preceding fullgate/freshreload. Pre-body applicable informed family context sealed with original Dust01 questions retained as unchanged historical controls/original14blanks and declared known earlier/later exposure. No new story paragraph or image has been read at this admission snapshot; extraction is not completion. Actual whole-edition source-first readingactive/unaccepted; formal L/H/voice/local assessments wait for a complete uncodedseal. Fullremainingprogramcontinues; future sources remain separately unadmitted.
+
+
+
+## Consulting the Masked Devil analytical acceptance transition — 2026-10-18T21:29:39.453525+00:00
+
+Preceding current-operation paragraph retained verbatim:
+
+````markdown
+**Consulting the Masked Devil whole-edition source-first reading is active and not yet accepted.** Exact local `Konosuba - Spin-off - Consulting the Masked Devil.epub` has 29textual units and 26native images. Pre-body informed exposure, applicable family model contracts and working inquiries are sealed; unchanged Dust01 questions remain historical controls. Extraction is not completion; actual full body/ruby/residual/image reading and a complete uncoded seal precede formal outcomes. Original frozen controls, four scores and14blank future fields remain unchanged. See the component matrix and continuous audit for exact identities, dated snapshots and gate evidence. Fullremainingprogramcontinues; later sources remain separately unadmitted.
+````
+
+**Consulting the Masked Devil whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all29text/26imagescopes. Main2862P/bonus57P/nonfiction51P, 88selected premises/130native voice fragments/31 unchanged-contract local assessments/27ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Fantastic Days separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Main2862P/bonus57P/nonfiction51P/total2970P; full ruby/residual/image scopes before uncoded seal 2026-10-18T21:05:47.312234+00:00;88selected premises/130native-joined voices/31unchanged-contract local assessments/27ten-ledger appends. Supplemental14accepted/13already publishedof19; mixed5published; global percentage null. Baseline`5a4bcad174badda442db4169ddb5f0cd9a17c6d1`; exact containing publication/full gate pending. Exact publication/readback/sourceaudit/housekeeping/final actual-source audit/status/freshreload before separate Fantastic Days whole-edition admission; full StageC/StageD/secondary/index/finalrelease continues.
+
+
+## Consulting the Masked Devil full gate and fresh authority reload — 2026-10-18T21:55:37.813935+00:00
+
+Preceding current-operation paragraph preserved verbatim:
+
+````markdown
+**Consulting the Masked Devil whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all29text/26imagescopes. Main2862P/bonus57P/nonfiction51P, 88selected premises/130native voice fragments/31 unchanged-contract local assessments/27ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Fantastic Days separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Consulting the Masked Devil supplied-edition analysis is accepted at all29text/26imagescopes. The next operation is separate Fantastic Days whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MASK_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental14of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Fantastic Daysremains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Source`e3289990f823c0fe9027d7c940b1456590361094`/tree`b8e8f870aebbc22c0168f1820ffe33f6c404e542`;8593remote paths/70changedstreams exact. Source39169061209/job117798115170 and final39169505085/job117799434773 each352fulltests/zeroallfive non-success/selectionfalse; housekeeping39169475314/job117799343788NO_OP/exact finalsource dispatch; exact integrationstatus succeeds on actualsource. Fresh535project/66current/fourscores/14blankreload 2026-10-18T21:55:03.518280+00:00. All72historicalpins exact, current main`25150d631638264c0bf383fe88bf7d6c2385b8d7`reconciled without protected-main integration claim. Fantastic Dayswhole unopened at this boundary; fullprogramcontinues.
+
+
+## Fantastic Days admission transition — 2026-10-18T21:56:20.119441+00:00
+
+The preceding current-operation paragraph is retained verbatim; the following admission snapshot has its own time and scope.
+
+````markdown
+**Consulting the Masked Devil supplied-edition analysis is accepted at all29text/26imagescopes. The next operation is separate Fantastic Days whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Masked%20Devil/KONOSUBA_MASK_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MASK_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental14of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Fantastic Daysremains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Current Fantastic Days separate admission — 2026-10-18T21:55:38.486618+00:00:** Exact local`Konosuba - Spin-off - Fantastic Days.epub`,5358777bytes/SHA256`a589a1dcfc9221433ab9969f7dc7fcd9e70931fcce83d01d93b78bb8384b7bde`,freshCRC/JapaneseOPF/25text/15image structure verified after preceding fullgate/freshreload. Pre-body applicable informed family context sealed with original Dust01 questions retained as unchanged historical controls/original14blanks and declared known earlier/later exposure. No new story paragraph or image has been read at this admission snapshot; extraction is not completion. Actual whole-edition source-first readingactive/unaccepted; formal L/H/voice/local assessments wait for a complete uncodedseal. Fullremainingprogramcontinues; future sources remain separately unadmitted.
+
+
+
+## Fantastic Days analytical acceptance transition — 2026-10-18T22:54:49.794527+00:00
+
+Preceding current-operation paragraph retained verbatim:
+
+````markdown
+**Fantastic Days whole-edition source-first reading is active and not yet accepted.** Exact local `Konosuba - Spin-off - Fantastic Days.epub` has 25textual units and 15native images. Pre-body informed exposure, applicable family model contracts and working inquiries are sealed; unchanged Dust01 questions remain historical controls. Extraction is not completion; actual full body/ruby/residual/image reading and a complete uncoded seal precede formal outcomes. Original frozen controls, four scores and14blank future fields remain unchanged. See the component matrix and continuous audit for exact identities, dated snapshots and gate evidence. Fullremainingprogramcontinues; later sources remain separately unadmitted.
+````
+
+**Fantastic Days whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all25text/15imagescopes. Main3645P/bonus0P/nonfiction62P, 92selected premises/177native voice fragments/31 unchanged-contract local assessments/27ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Yorimichi 01 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Main3645P/bonus0P/nonfiction62P/total3707P; full ruby/residual/image scopes before uncoded seal 2026-10-18T22:35:15.015450+00:00;92selected premises/177native-joined voices/31unchanged-contract local assessments/27ten-ledger appends. Supplemental15accepted/14already publishedof19; mixed5published; global percentage null. Baseline`e3289990f823c0fe9027d7c940b1456590361094`; exact containing publication/full gate pending. Exact publication/readback/sourceaudit/housekeeping/final actual-source audit/status/freshreload before separate Yorimichi 01 whole-edition admission; full StageC/StageD/secondary/index/finalrelease continues.
+
+
+## Fantastic Days full gate and fresh authority reload — 2026-10-18T23:10:16.997377+00:00
+
+Preceding current-operation paragraph preserved verbatim:
+
+````markdown
+**Fantastic Days whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all25text/15imagescopes. Main3645P/bonus0P/nonfiction62P, 92selected premises/177native voice fragments/31 unchanged-contract local assessments/27ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Yorimichi 01 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Fantastic Days supplied-edition analysis is accepted at all25text/15imagescopes. The next operation is separate Yorimichi 01 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_FD_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental15of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Yorimichi 01remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Source`8cb0beaf1a17447785ebbb7d4402d0557035ff48`/tree`645e01e0c50d85336743f54b5c17be965baf4a5a`;8612remote paths/36changedstreams exact. Source39174456428/job117814148261 and final39174902036/job117815453006 each352fulltests/zeroallfive non-success/selectionfalse; housekeeping39174868389/job117815355320NO_OP/exact finalsource dispatch; exact integrationstatus succeeds on actualsource. Fresh554project/66current/fourscores/14blankreload 2026-10-18T23:10:01.017871+00:00. All72historicalpins exact, current main`25150d631638264c0bf383fe88bf7d6c2385b8d7`reconciled without protected-main integration claim. Yorimichi 01whole unopened at this boundary; fullprogramcontinues.
+
+
+## Yorimichi 01 admission transition — 2026-10-18T23:10:26.898392+00:00
+
+The preceding current-operation paragraph is retained verbatim; the following admission snapshot has its own time and scope.
+
+````markdown
+**Fantastic Days supplied-edition analysis is accepted at all25text/15imagescopes. The next operation is separate Yorimichi 01 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Fantastic%20Days/KONOSUBA_FD_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_FD_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental15of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Yorimichi 01remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Current Yorimichi 01 separate admission — 2026-10-18T23:10:20.533665+00:00:** Exact local`Konosuba - Short Stories - Yorimichi.epub`,2395940bytes/SHA256`71bf144bb0cead076949ef195e773eadab84676c2d650935bb41786794fd3594`,freshCRC/JapaneseOPF/32text/26image structure verified after preceding fullgate/freshreload. Pre-body applicable informed family context sealed with original Dust01 questions retained as unchanged historical controls/original14blanks and declared known earlier/later exposure. No new story paragraph or image has been read at this admission snapshot; extraction is not completion. Actual whole-edition source-first readingactive/unaccepted; formal L/H/voice/local assessments wait for a complete uncodedseal. Fullremainingprogramcontinues; future sources remain separately unadmitted.
+
+
+
+## Yorimichi 01 analytical acceptance transition — 2026-10-19T00:06:26.131773+00:00
+
+Preceding current-operation paragraph retained verbatim:
+
+````markdown
+**Yorimichi 01 whole-edition source-first reading is active and not yet accepted.** Exact local `Konosuba - Short Stories - Yorimichi.epub` has 32textual units and 26native images. Pre-body informed exposure, applicable family model contracts and working inquiries are sealed; unchanged Dust01 questions remain historical controls. Extraction is not completion; actual full body/ruby/residual/image reading and a complete uncoded seal precede formal outcomes. Original frozen controls, four scores and14blank future fields remain unchanged. See the component matrix and continuous audit for exact identities, dated snapshots and gate evidence. Fullremainingprogramcontinues; later sources remain separately unadmitted.
+````
+
+**Yorimichi 01 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all32text/26imagescopes. Main2748P/bonus0P/nonfiction36P, 91selected premises/126native voice fragments/31 unchanged-contract local assessments/26ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Yorimichi 02 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Main2748P/bonus0P/nonfiction36P/total2784P; full ruby/residual/image scopes before uncoded seal 2026-10-18T23:45:55.735751+00:00;91selected premises/126native-joined voices/31unchanged-contract local assessments/26ten-ledger appends. Supplemental16accepted/15already publishedof19; mixed5published; global percentage null. Baseline`8cb0beaf1a17447785ebbb7d4402d0557035ff48`; exact containing publication/full gate pending. Exact publication/readback/sourceaudit/housekeeping/final actual-source audit/status/freshreload before separate Yorimichi 02 whole-edition admission; full StageC/StageD/secondary/index/finalrelease continues.
+
+
+## Yorimichi 01 full gate and fresh authority reload — 2026-10-19T00:22:24.577033+00:00
+
+Preceding current-operation paragraph preserved verbatim:
+
+````markdown
+**Yorimichi 01 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all32text/26imagescopes. Main2748P/bonus0P/nonfiction36P, 91selected premises/126native voice fragments/31 unchanged-contract local assessments/26ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Yorimichi 02 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Yorimichi 01 supplied-edition analysis is accepted at all32text/26imagescopes. The next operation is separate Yorimichi 02 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_YORI01_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental16of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Yorimichi 02remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Source`8d83c69b16cdd4b6272518fdccc1282504cc0714`/tree`8f80e0f341211f60f66cb0c492a82f5f75827a1b`;8630remote paths/35changedstreams exact. Source39179568640/job117829226492 and final39179964202/job117830416021 each352fulltests/zeroallfive non-success/selectionfalse; housekeeping39179927450/job117830309863NO_OP/exact finalsource dispatch; exact integrationstatus succeeds on actualsource. Fresh572project/66current/fourscores/14blankreload 2026-10-19T00:22:05.391148+00:00. All72historicalpins exact, current main`25150d631638264c0bf383fe88bf7d6c2385b8d7`reconciled without protected-main integration claim. Yorimichi 02whole unopened at this boundary; fullprogramcontinues.
+
+
+## Yorimichi 02 admission transition — 2026-10-19T00:22:52.109841+00:00
+
+The preceding current-operation paragraph is retained verbatim; the following admission snapshot has its own time and scope.
+
+````markdown
+**Yorimichi 01 supplied-edition analysis is accepted at all32text/26imagescopes. The next operation is separate Yorimichi 02 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI01_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_YORI01_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental16of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Yorimichi 02remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Current Yorimichi 02 separate admission — 2026-10-19T00:22:28.188019+00:00:** Exact local`Konosuba - Short Stories - Yorimichi 2.epub`,9172954bytes/SHA256`f7b9051a4f2bea3033eea528477d4cc80cfdebe214d51d0764a3cf1eef352baf`,freshCRC/JapaneseOPF/35text/28image structure verified after preceding fullgate/freshreload. Pre-body applicable informed family context sealed with original Dust01 questions retained as unchanged historical controls/original14blanks and declared known earlier/later exposure. No new story paragraph or image has been read at this admission snapshot; extraction is not completion. Actual whole-edition source-first readingactive/unaccepted; formal L/H/voice/local assessments wait for a complete uncodedseal. Fullremainingprogramcontinues; future sources remain separately unadmitted.
+
+
+
+## Yorimichi 02 analytical acceptance transition — 2026-10-19T01:01:13.963846+00:00
+
+Preceding current-operation paragraph retained verbatim:
+
+````markdown
+**Yorimichi 02 whole-edition source-first reading is active and not yet accepted.** Exact local `Konosuba - Short Stories - Yorimichi 2.epub` has 35textual units and 28native images. Pre-body informed exposure, applicable family model contracts and working inquiries are sealed; unchanged Dust01 questions remain historical controls. Extraction is not completion; actual full body/ruby/residual/image reading and a complete uncoded seal precede formal outcomes. Original frozen controls, four scores and14blank future fields remain unchanged. See the component matrix and continuous audit for exact identities, dated snapshots and gate evidence. Fullremainingprogramcontinues; later sources remain separately unadmitted.
+````
+
+**Yorimichi 02 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all35text/28imagescopes. Main2675P/bonus0P/nonfiction71P, 86selected premises/83native voice fragments/31 unchanged-contract local assessments/23ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Yorimichi 03 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Main2675P/bonus0P/nonfiction71P/total2746P; full ruby/residual/image scopes before uncoded seal 2026-10-19T00:45:32.454836+00:00;86selected premises/83native-joined voices/31unchanged-contract local assessments/23ten-ledger appends. Supplemental17accepted/16already publishedof19; mixed5published; global percentage null. Baseline`599fe8823ff0768ad01fba8800e3ec4656c1408a`; exact containing publication/full gate pending. Exact publication/readback/sourceaudit/housekeeping/final actual-source audit/status/freshreload before separate Yorimichi 03 whole-edition admission; full StageC/StageD/secondary/index/finalrelease continues.
+
+
+## Yorimichi 02 full gate and fresh authority reload — 2026-10-19T01:33:25.635115+00:00
+
+Preceding current-operation paragraph preserved verbatim:
+
+````markdown
+**Yorimichi 02 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all35text/28imagescopes. Main2675P/bonus0P/nonfiction71P, 86selected premises/83native voice fragments/31 unchanged-contract local assessments/23ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Yorimichi 03 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Yorimichi 02 supplied-edition analysis is accepted at all35text/28imagescopes. The next operation is separate Yorimichi 03 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_YORI02_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental17of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Yorimichi 03remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Source`db1454ef9027993713c8bcce58e8b993e6e8a0cd`/tree`ce3d7ce78e4c6e4a80a48b3b271c3559d6020dc5`;8667remote paths/60changedstreams exact. Source39185092387/job117845731354 and final39185385499/job117846619902 each352fulltests/zeroallfive non-success/selectionfalse; housekeeping39185353219/job117846521670NO_OP/exact finalsource dispatch; exact integrationstatus succeeds on actualsource. Fresh590project/66current/fourscores/14blankreload 2026-10-19T01:32:58.409620+00:00. All72historicalpins exact, current main`1f48c045276db2b58d4198d2acb4eec48a59447a`reconciled without protected-main integration claim. Yorimichi 03whole unopened at this boundary; fullprogramcontinues.
+
+
+## Yorimichi 03 admission transition — 2026-10-19T01:33:27.097231+00:00
+
+The preceding current-operation paragraph is retained verbatim; the following admission snapshot has its own time and scope.
+
+````markdown
+**Yorimichi 02 supplied-edition analysis is accepted at all35text/28imagescopes. The next operation is separate Yorimichi 03 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI02_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_YORI02_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental17of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Yorimichi 03remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Current Yorimichi 03 separate admission — 2026-10-19T01:33:26.395948+00:00:** Exact local`Konosuba - Short Stories - Yorimichi 3.epub`,8547808bytes/SHA256`f60479bfe10ed8c7c0d36f0ad618dc3d1e17e65a167fa11b9519c34bf5042c0d`,freshCRC/JapaneseOPF/26text/26image structure verified after preceding fullgate/freshreload. Pre-body applicable informed family context sealed with original Dust01 questions retained as unchanged historical controls/original14blanks and declared known earlier/later exposure. No new story paragraph or image has been read at this admission snapshot; extraction is not completion. Actual whole-edition source-first readingactive/unaccepted; formal L/H/voice/local assessments wait for a complete uncodedseal. Fullremainingprogramcontinues; future sources remain separately unadmitted.
+
+
+
+## Yorimichi 03 analytical acceptance transition — 2026-10-19T02:34:12.353600+00:00
+
+Preceding current-operation paragraph retained verbatim:
+
+````markdown
+**Yorimichi 03 whole-edition source-first reading is active and not yet accepted.** Exact local `Konosuba - Short Stories - Yorimichi 3.epub` has 26textual units and 26native images. Pre-body informed exposure, applicable family model contracts and working inquiries are sealed; unchanged Dust01 questions remain historical controls. Extraction is not completion; actual full body/ruby/residual/image reading and a complete uncoded seal precede formal outcomes. Original frozen controls, four scores and14blank future fields remain unchanged. See the component matrix and continuous audit for exact identities, dated snapshots and gate evidence. Fullremainingprogramcontinues; later sources remain separately unadmitted.
+````
+
+**Yorimichi 03 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all26text/26imagescopes. Main3006P/bonus0P/nonfiction54P, 98selected premises/146native voice fragments/31 unchanged-contract local assessments/24ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Yorimichi 04 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Main3006P/bonus0P/nonfiction54P/total3060P; full ruby/residual/image scopes before uncoded seal 2026-10-19T02:05:31.362330+00:00;98selected premises/146native-joined voices/31unchanged-contract local assessments/24ten-ledger appends. Supplemental18accepted/17already publishedof19; mixed5published; global percentage null. Baseline`fe08a355bc5c5743dd6500022bfa11cd7120974d`; exact containing publication/full gate pending. Exact publication/readback/sourceaudit/housekeeping/final actual-source audit/status/freshreload before separate Yorimichi 04 whole-edition admission; full StageC/StageD/secondary/index/finalrelease continues.
+
+
+## Yorimichi 03 full gate and fresh authority reload — 2026-10-19T02:52:05.935087+00:00
+
+Preceding current-operation paragraph preserved verbatim:
+
+````markdown
+**Yorimichi 03 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all26text/26imagescopes. Main3006P/bonus0P/nonfiction54P, 98selected premises/146native voice fragments/31 unchanged-contract local assessments/24ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Yorimichi 04 separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Yorimichi 03 supplied-edition analysis is accepted at all26text/26imagescopes. The next operation is separate Yorimichi 04 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_YORI03_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental18of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Yorimichi 04remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Source`f98205cf33575040fa9aa2706c4da99b86ad7d9d`/tree`76864a34cbf1cf841978dff07a879a08bf0e8030`;8687remote paths/39changedstreams exact. Source39191032703/job117863674966 and final39191462923/job117864978003 each352fulltests/zeroallfive non-success/selectionfalse; housekeeping39191428467/job117864880947NO_OP/exact finalsource dispatch; exact integrationstatus succeeds on actualsource. Fresh610project/66current/fourscores/14blankreload 2026-10-19T02:51:53.647882+00:00. All72historicalpins exact, current main`21481fc5a376634a0b402392c1435f2f170e198d`reconciled without protected-main integration claim. Yorimichi 04whole unopened at this boundary; fullprogramcontinues.
+
+
+## Current-map book-accounting reconciliation — 2026-10-19T02:52:08.927256+00:00
+
+The old summary table still described the Dust05 boundary while later source-specific records and the current operation described Yorimichi03. Replace only that current accounting block against the measured18 closed supplemental gates and five closed mixed programs; retain its old bytes below. No new reading, component percentage, principal-model revision or protected-main integration is implied. The current source operation remains separately gated.
+
+````markdown
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Principal narratives/checkpoints complete;17 excluded-edition-component programs still require their own dispositions |
+| Dust | 8 | Dust01–05 whole editions accepted; Dust06–07 and the separately titled unnumbered continuation still require whole-edition work |
+| Explosions / Continued Explosions | 5 | Three plus two whole editions outstanding |
+| Masked Devil / Fantastic Days | 2 | Whole editions outstanding; Mask holdout principal assessment is retained separately |
+| Yorimichi | 4 | Whole editions outstanding; first collection's holdout principal assessment retained separately |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five accepted at declared supplied-component/page scopes, with their dense-page and unequal-plane limits |
+
+Five of19 supplemental whole-edition analyses are accepted. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain their historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion.
+````
+
+
+## Yorimichi 04 admission transition — 2026-10-19T02:53:27.604969+00:00
+
+The preceding current-operation paragraph is retained verbatim; the following admission snapshot has its own time and scope.
+
+````markdown
+**Yorimichi 03 supplied-edition analysis is accepted at all26text/26imagescopes. The next operation is separate Yorimichi 04 whole-edition admission.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI03_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_YORI03_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental18of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Yorimichi 04remains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Current Yorimichi 04 separate admission — 2026-10-19T02:52:40.515958+00:00:** Exact local`Konosuba - Short Stories - Yorimichi 4.epub`,10437818bytes/SHA256`22564990f051e81d7ac1e0e5a33b8a042c48292caad2624b5e8d8d3a3fca5a3f`,freshCRC/JapaneseOPF/26text/26image structure verified after preceding fullgate/freshreload. Pre-body applicable informed family context sealed with original Dust01 questions retained as unchanged historical controls/original14blanks and declared known earlier/later exposure. No new story paragraph or image has been read at this admission snapshot; extraction is not completion. Actual whole-edition source-first readingactive/unaccepted; formal L/H/voice/local assessments wait for a complete uncodedseal. Fullremainingprogramcontinues; future sources remain separately unadmitted.
+
+
+
+## Yorimichi 04 analytical acceptance transition — 2026-10-19T03:57:29.377540+00:00
+
+Preceding current-operation paragraph retained verbatim:
+
+````markdown
+**Yorimichi 04 whole-edition source-first reading is active and not yet accepted.** Exact local `Konosuba - Short Stories - Yorimichi 4.epub` has 26textual units and 26native images. Pre-body informed exposure, applicable family model contracts and working inquiries are sealed; unchanged Dust01 questions remain historical controls. Extraction is not completion; actual full body/ruby/residual/image reading and a complete uncoded seal precede formal outcomes. Original frozen controls, four scores and14blank future fields remain unchanged. See the component matrix and continuous audit for exact identities, dated snapshots and gate evidence. Fullremainingprogramcontinues; later sources remain separately unadmitted.
+
+
+Preceding current book-accounting statements retained verbatim:
+
+| Yorimichi | 4 | Collections01–03 whole-supplied-edition gates closed; collection04 remains separately unadmitted at this correction; collection01's original principal holdout remains separately preserved |
+
+Eighteen of19 supplemental whole-supplied-edition gates and all five mixed/reference programs are closed at the current Yorimichi03 boundary.
+````
+
+**Yorimichi 04 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all26text/26imagescopes. Main2900P/bonus0P/nonfiction52P, 82selected premises/76native voice fragments/31 unchanged-contract local assessments/26ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Main 01 previously excluded components with accepted principal bodies retained separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Main2900P/bonus0P/nonfiction52P/total2952P; full ruby/residual/image scopes before uncoded seal 2026-10-19T03:35:10.750313+00:00;82selected premises/76native-joined voices/31unchanged-contract local assessments/26ten-ledger appends. Supplemental19accepted/18already publishedof19; mixed5published; global percentage null. Baseline`dd778d4e57b2b898990f543cb7d46ce54648ff8b`; exact containing publication/full gate pending. Exact publication/readback/sourceaudit/housekeeping/final actual-source audit/status/freshreload before separate Main 01 previously excluded components with accepted principal bodies retained admission; full StageC/StageD/secondary/index/finalrelease continues.
+
+
+Prior current source-accounting table and statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Principal narratives/checkpoints complete; all17 excluded-edition-component programs still require separate dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | Collections01–03 whole-supplied-edition gates closed; collection04 fully read and accepted at declared scopes with containing publication gate pending; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+Nineteen of19 supplemental supplied editions are analytically accepted; eighteen full publication gates and all five mixed/reference gates are closed. Yorimichi04 is at its containing publication gate.
+
+
+
+## Yorimichi 04 full gate and fresh authority reload — 2026-10-19T05:35:30.389335+00:00
+
+Preceding current-operation paragraph preserved verbatim:
+
+````markdown
+**Yorimichi 04 whole-edition analysis is accepted at its supplied-component scopes. The current operation is exact publication verification.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_DEEP_READING.md), [component register](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_COMPONENT_REGISTER.json), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_CURRENT_PRECISION_QUALIFICATIONS.json) and [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_EXPLORATORY_LOCAL_ASSESSMENTS.json) cover all26text/26imagescopes. Main2900P/bonus0P/nonfiction52P, 82selected premises/76native voice fragments/31 unchanged-contract local assessments/26ten-ledger appends. Original frozen authority, four scores and14future blanks remain exact. Close the full publication gate and reload published authority before Main 01 previously excluded components with accepted principal bodies retained separate admission. All remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Yorimichi 04 supplied-edition analysis is accepted at all26text/26imagescopes. The next operation is separate admission of Main 01 previously excluded components with accepted principal bodies retained; accepted principal bodies retain their earlier acceptance.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_YORI04_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental19of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Main 01 previously excluded components with accepted principal bodies retainedremains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+
+
+Source`06d75f592a6e88278b59067d88c4cc2f76884467`/tree`209a90f208a8918418b3383989e87e4347c51e74`;8714remote paths/56changedstreams exact. Source39203377666/job117900895182 and final39203922224/job117902532053 each352fulltests/zeroallfive non-success/selectionfalse; housekeeping39203883244/job117902412178NO_OP/exact finalsource dispatch; exact integrationstatus succeeds on actualsource. Fresh628project/66current/fourscores/14blankreload 2026-10-19T05:35:30.124997+00:00. All72historicalpins exact, current main`aaa8eaf09ca64e2d5ef82e3f5b6b05383e33b25f`observed; verified post-publication non-K drift remains to be merged before the next push; protected-main integration is not claimed. Main 01 previously excluded components with accepted principal bodies retained remain separately unadmitted at this boundary; accepted principal bodies are retained; fullprogramcontinues.
+
+
+## MAIN01EXCLUDED admission transition — 2026-10-19T05:36:04.924881+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Yorimichi 04 supplied-edition analysis is accepted at all26text/26imagescopes. The next operation is separate admission of Main 01 previously excluded components with accepted principal bodies retained; accepted principal bodies retain their earlier acceptance.** [Full reading](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_DEEP_READING.md), [current qualifications](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_CURRENT_PRECISION_QUALIFICATIONS.json), [local assessments](10%20Expanded%20Corpus/Yorimichi/KONOSUBA_YORI04_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_YORI04_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. Supplemental19of19whole editions and mixed5of5programs are accepted at stated scopes; the global narrative-component percentage remains unresolved. Original frozen authority, four scores and14future blanks remain exact. Main 01 previously excluded components with accepted principal bodies retainedremains separately unadmitted; all remaining StageC/StageD/secondary/index/finalrelease work continues.
+````
+
+**Main 01 excluded-component source-first reading is active and not yet accepted.** MAIN-01 exact local supplied edition 7058492bytes/SHA256 7a80b4f6c6761176927539a6274892f187f1171e773a3295225a8ab5389747c6, admitted after preceding full gate/fresh reload. Retain 6 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 21 excluded text resources and 29 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main01 excluded-component acceptance transition — 2026-10-19T05:59:52.607980+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 01 excluded-component source-first reading is active and not yet accepted.** MAIN-01 exact local supplied edition 7058492bytes/SHA256 7a80b4f6c6761176927539a6274892f187f1171e773a3295225a8ab5389747c6, admitted after preceding full gate/fresh reload. Retain 6 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 21 excluded text resources and 29 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Principal narratives/checkpoints complete; all17 excluded-edition-component programs still require separate dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+All17 main excluded-component programs remain, with accepted principal bodies retained and zero new principal reading credit.
+
+**Main 01 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_RECEIVING_AND_PROVENANCE.json) distinguish new21resources152P/29images from six retained accepted principal members2878P, withzero newprincipal reading credit. Selected17comic premises/22written fragments and31principal+8party informed comparisons retain all partial/untested branches; fourtypedconstraints are not behavioral scores. Supplemental19/mixed5gates are closed. Main02excluded admission follows this full gate/fresh reload. The other16mainexcluded programs, syntheses, versioned models, secondary-character artifacts, curation and finalrelease continue; globalnarrative percentage remains unresolved.
+
+
+New21textual resources152P/29individually viewed images; one56Pbonus,96Pnonfiction/wrappers; six accepted principal members2878P retained exact/newprincipal credit0. Selected17premises/22voicefragments,31principal+8party informed comparisons/fourtypedconstraints,11appends across tenledgers,22qualifications. Supplemental19/mixed5fullgates closed. Main01excluded analysis accepted/publicationpending; other16mainexcluded programs remain unadmitted; globalcomponentpercentage null.
+
+Exact publication/readback/source/HK/finalsource audit/status/freshreload before Main02excluded admission. Before nextpush ordinarily merge then-current main and rerun affected checks. Full17mainexcluded/syntheses/versionedmodels/secondaryaudit/curation/release continue.
+
+
+## Main01 excluded-component full gate and reload — 2026-10-19T06:37:02.995940+00:00
+
+Prior current operation preserved verbatim:
+
+````markdown
+**Main 01 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_RECEIVING_AND_PROVENANCE.json) distinguish new21resources152P/29images from six retained accepted principal members2878P, withzero newprincipal reading credit. Selected17comic premises/22written fragments and31principal+8party informed comparisons retain all partial/untested branches; fourtypedconstraints are not behavioral scores. Supplemental19/mixed5gates are closed. Main02excluded admission follows this full gate/fresh reload. The other16mainexcluded programs, syntheses, versioned models, secondary-character artifacts, curation and finalrelease continue; globalnarrative percentage remains unresolved.
+````
+
+Prior source-accounting row and statement preserved verbatim:
+
+| Main series | 17 | Principal narratives/checkpoints retained; Main01 excluded-component analysis accepted with publication gate pending; other16 excluded-component programs require separate admission and dispositions |
+
+Main01 excluded-component analysis is accepted with its publication gate pending; the other16 programs remain, with accepted principal bodies retained and zero new principal reading credit.
+
+**Main01 excluded-component full publication gate is closed; the next operation is separate Main02 excluded-component admission.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN01EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. New21textresources152P/29images actually read/viewed; six accepted principal members2878P retained exact/newprincipal reading credit0. Supplemental19/mixed5 gates closed;1of17mainexcluded programs fullgateclosed/16remain; narrativecomponent percentage null. Main02 previously excluded resources remain unadmitted; its accepted principal bodies retain exact original authority withzero newprincipal reading credit. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+
+Exact source56857658929112f685397277cf8be187a9683ab8/tree36d9b9bec731c0715de4e96f575ff5376a8eaf42; all8809remote paths/17changedstreams equal reviewed candidate. Source39209629312/job117919908813 and final39210236998/job117921763663 each352fulltests/zeroallfive non-success/selectionfalse; housekeeping39210190180/job117921618468NO_OP/exact finalsource dispatch. Final status targets the actualsource. Fresh646project/66current/fourscores/14blankreload2026-10-19T06:36:44.682036+00:00.
+
+
+## MAIN02EXCLUDED admission transition — 2026-10-19T06:37:10.821581+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Main01 excluded-component full publication gate is closed; the next operation is separate Main02 excluded-component admission.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V01_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN01EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. New21textresources152P/29images actually read/viewed; six accepted principal members2878P retained exact/newprincipal reading credit0. Supplemental19/mixed5 gates closed;1of17mainexcluded programs fullgateclosed/16remain; narrativecomponent percentage null. Main02 previously excluded resources remain unadmitted; its accepted principal bodies retain exact original authority withzero newprincipal reading credit. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+````
+
+**Main 02 excluded-component source-first reading is active and not yet accepted.** MAIN-02 exact local supplied edition 6872479bytes/SHA256 44246be88b99d34f4f9835796274d8fada2ce24cb1e8df735a55d7185a3f8b15, admitted after preceding full gate/fresh reload. Retain 7 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 21 excluded text resources and 30 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main02 excluded-component acceptance transition — 2026-10-19T07:00:11.798491+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 02 excluded-component source-first reading is active and not yet accepted.** MAIN-02 exact local supplied edition 6872479bytes/SHA256 44246be88b99d34f4f9835796274d8fada2ce24cb1e8df735a55d7185a3f8b15, admitted after preceding full gate/fresh reload. Retain 7 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 21 excluded text resources and 30 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Principal narratives/checkpoints retained; Main01 excluded-component full gate closed; other16 excluded-component programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+One of17main excluded-component programs has a closed full gate; the other16remain, with accepted principal bodies retained and zero new principal reading credit.
+
+**Main 02 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_RECEIVING_AND_PROVENANCE.json) distinguish new21resources171P/30images from seven retained accepted principal members2915P, withzero newprincipal reading credit. Selected11comic premises/24written fragments and31principal+8party informed comparisons retain all partial/untested branches; fourtypedconstraints are not behavioral scores. Supplemental19/mixed5gates are closed. Main03excluded admission follows this full gate/fresh reload. The other15mainexcluded programs, syntheses, versioned models, secondary-character artifacts, curation and finalrelease continue; globalnarrative percentage remains unresolved.
+
+
+New21textual resources171P/30individually viewed images; one63Pbonus,108Pafterword/wrapper slots; seven accepted principal members2915P retained exact/newprincipal credit0. Selected11premises/24voicefragments,31principal+8party informed comparisons/fourtypedconstraints,11appends across tenledgers,25qualifications. Supplemental19/mixed5fullgates closed. Main01excluded full gate remains closed; Main02excluded analysis accepted/publicationpending; other15mainexcluded programs remain unadmitted; globalcomponentpercentage null.
+
+Exact publication/readback/source/HK/finalsource audit/status/freshreload before Main03excluded admission. Before nextpush ordinarily merge then-current main and rerun affected checks. Fullremaining mainexcluded/syntheses/versionedmodels/secondaryaudit/curation/release continue.
+
+
+## Main02 full gate/reload — 2026-10-19T07:19:39.479821+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 02 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_RECEIVING_AND_PROVENANCE.json) distinguish new21resources171P/30images from seven retained accepted principal members2915P, withzero newprincipal reading credit. Selected11comic premises/24written fragments and31principal+8party informed comparisons retain all partial/untested branches; fourtypedconstraints are not behavioral scores. Supplemental19/mixed5gates are closed. Main03excluded admission follows this full gate/fresh reload. The other15mainexcluded programs, syntheses, versioned models, secondary-character artifacts, curation and finalrelease continue; globalnarrative percentage remains unresolved.
+
+| Main series | 17 | Principal narratives/checkpoints retained; Main01 excluded-component full gate closed; Main02 analysis accepted with publication pending; other15 excluded-component programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are also closed. One of17main excluded-component programs has a closed full gate; Main02 analysis is accepted with its publication gate pending, and the other15remain. Accepted principal bodies retain exact original authority with zero new principal reading credit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain their historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and the final audit remain active.
+````
+
+**Main 02 excluded-component full publication gate is closed; separate Main 03 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN02EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All21new textual resources171P/30images actually read/viewed;7accepted principal members2915P retained exact withzero newprincipal credit. One complete63Pbonus;108othertextslots include45Pcreator afterword and63Pwrappers/credits/navigation, with raster profile/preview/coda planes separate. No equivalent narrative-component denominator. Supplemental19/mixed5closed;2of17mainexcluded programs fullgateclosed/15remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact source2c5b72d31da9c8d015768aa9babe9c2bbec2c7d6/tree8d83ef0eb2f518ba62b9b73ada9fada173079d03; all8829remote paths/45changedstreams match. Source39213613214/job117932305134 and final39214184765/job117934111893 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39214139195/job117933965607NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh664project-path authority reload2026-10-19T07:19:32.281756+00:00.
+
+
+## MAIN03EXCLUDED admission transition — 2026-10-19T07:20:02.971669+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Main 02 excluded-component full publication gate is closed; separate Main 03 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V02_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN02EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All21new textual resources171P/30images actually read/viewed;7accepted principal members2915P retained exact withzero newprincipal credit. One complete63Pbonus;108othertextslots include45Pcreator afterword and63Pwrappers/credits/navigation, with raster profile/preview/coda planes separate. No equivalent narrative-component denominator. Supplemental19/mixed5closed;2of17mainexcluded programs fullgateclosed/15remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+````
+
+**Main 03 excluded-component source-first reading is active and not yet accepted.** MAIN-03 exact local supplied edition 3497582bytes/SHA256 c269c3478fbd247428128a7407015a4d84c5e3c64b709056a1e0c393c60d5bcc, admitted after preceding full gate/fresh reload. Retain 8 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 24 excluded text resources and 30 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main03 excluded-component acceptance transition — 2026-10-19T07:53:15.549291+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 03 excluded-component source-first reading is active and not yet accepted.** MAIN-03 exact local supplied edition 3497582bytes/SHA256 c269c3478fbd247428128a7407015a4d84c5e3c64b709056a1e0c393c60d5bcc, admitted after preceding full gate/fresh reload. Retain 8 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 24 excluded text resources and 30 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 2of17 excluded-component full gates closed; other15 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+2of17main excluded-component programs have closed full gates; other15remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main 03 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All24newresources180P/30images actually received;8accepted principal members3001P retained exact/newprincipalcredit0. One62Pbonus,53Pcreatorafterword and65otherwrapper/credit/navigation slots; two-page embedded imagined sequence and Aqua rhetorical callout have separate image-only roles. Profiles/preview/coda are separate planes. These slot counts are not a narrative denominator. Selected12comic premises/30written fragments,31principal+8party informed comparisons andfourtypedconstraints retain all partial/untested branches. MAIN01/MAIN02excluded andsupplemental19/mixed5gates are closed. MAIN04excluded admission follows this fullgate/freshreload;other14mainexcluded programs andallremaining synthesis/model/secondary/curation/releasework continue.
+
+
+All24newresources180P/30images actually received;8accepted principal members3001P retained exact/newprincipalcredit0. One62Pbonus,53Pcreatorafterword and65otherwrapper/credit/navigation slots; two-page embedded imagined sequence and Aqua rhetorical callout have separate image-only roles. Profiles/preview/coda are separate planes. These slot counts are not a narrative denominator. Selected12premises/30voicefragments,31principal+8party informedcomparisons/fourtypedconstraints,11appends across tenledgers/28qualifications. Supplemental19/mixed5fullgates closed;MAIN01/MAIN02excludedfullgates remain closed;MAIN03analysis accepted/publicationpending;other14mainexcluded programs remain;globalcomponentpercentage null.
+
+Exact sourcepublication/all-treeandchanged-streamreadback/sourceaudit/housekeeping/finalactualsourceaudit-status/freshauthorityreload beforeMAIN04excluded admission. Ordinary then-currentmain merge and affected author checks before nextpush. Fullremaining sources/syntheses/versionedmodels/secondarycensus/earnedartifacts/curation/release continue.
+
+
+## Main03 full gate/reload — 2026-10-19T08:15:31.618694+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 03 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All24newresources180P/30images actually received;8accepted principal members3001P retained exact/newprincipalcredit0. One62Pbonus,53Pcreatorafterword and65otherwrapper/credit/navigation slots; two-page embedded imagined sequence and Aqua rhetorical callout have separate image-only roles. Profiles/preview/coda are separate planes. These slot counts are not a narrative denominator. Selected12comic premises/30written fragments,31principal+8party informed comparisons andfourtypedconstraints retain all partial/untested branches. MAIN01/MAIN02excluded andsupplemental19/mixed5gates are closed. MAIN04excluded admission follows this fullgate/freshreload;other14mainexcluded programs andallremaining synthesis/model/secondary/curation/releasework continue.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01/MAIN02 excluded full gates closed; MAIN03 analysis accepted/publication pending; other14 programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 2of17main excluded-component programs have closed full gates; MAIN03analysis is accepted with its publication gate pending; other14remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**Main 03 excluded-component full publication gate is closed; separate Main 04 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN03EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All24newresources180P/30images actually received;8accepted principal members3001P retained exact/newprincipalcredit0. One62Pbonus,53Pcreatorafterword and65otherwrapper/credit/navigation slots; two-page embedded imagined sequence and Aqua rhetorical callout have separate image-only roles. Profiles/preview/coda are separate planes. These slot counts are not a narrative denominator. Supplemental19/mixed5closed;3of17mainexcluded programs fullgateclosed/14remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact source910badd95227b2a105ec9ba89ca74129434ebaf0/tree2190eae6748b1a4e276370b304949445aeaa7fa8; all8847remote paths/38changedstreams match. Source39219927315/job117952581402 and final39220678540/job117954982809 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39220620651/job117954797165NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh682project-path authority reload2026-10-19T08:14:59.063095+00:00.
+
+
+## MAIN04EXCLUDED admission transition — 2026-10-19T08:15:49.353348+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Main 03 excluded-component full publication gate is closed; separate Main 04 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V03_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN03EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All24newresources180P/30images actually received;8accepted principal members3001P retained exact/newprincipalcredit0. One62Pbonus,53Pcreatorafterword and65otherwrapper/credit/navigation slots; two-page embedded imagined sequence and Aqua rhetorical callout have separate image-only roles. Profiles/preview/coda are separate planes. These slot counts are not a narrative denominator. Supplemental19/mixed5closed;3of17mainexcluded programs fullgateclosed/14remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+````
+
+**Main 04 excluded-component source-first reading is active and not yet accepted.** MAIN-04 exact local supplied edition 3907671bytes/SHA256 1ae1f38228b10cd46e1aa8124dfb369bb2f7507e4cccc709cfa35b3b302c7fa6, admitted after preceding full gate/fresh reload. Retain 9 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 24 excluded text resources and 31 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main04 excluded-component acceptance transition — 2026-10-19T08:40:35.136963+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 04 excluded-component source-first reading is active and not yet accepted.** MAIN-04 exact local supplied edition 3907671bytes/SHA256 1ae1f38228b10cd46e1aa8124dfb369bb2f7507e4cccc709cfa35b3b302c7fa6, admitted after preceding full gate/fresh reload. Retain 9 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 24 excluded text resources and 31 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 3of17 excluded-component full gates closed; other14 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+3of17main excluded-component programs have closed full gates; other14remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main 04 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All24newresources144P/31images actually received;9acceptedprincipal members3135P retainedexact/newprincipalcredit0. One67Pbonus,26Pcreatorafterword and51otherwrapper/credit/navigation slots; one embedded welcome composition and one two-page imagined sequence identified. Staged frontmatter/profile/promotion separate. These slot counts are not a narrative denominator. Selected12comic premises/32written fragments,31principal+8party informed comparisons andfourtypedconstraints retain all partial/untested branches. MAIN01/MAIN02/MAIN03excluded andsupplemental19/mixed5gates are closed. MAIN05excluded admission follows this fullgate/freshreload;other13mainexcluded programs andallremaining synthesis/model/secondary/curation/releasework continue.
+
+
+All24newresources144P/31images actually received;9acceptedprincipal members3135P retainedexact/newprincipalcredit0. One67Pbonus,26Pcreatorafterword and51otherwrapper/credit/navigation slots; one embedded welcome composition and one two-page imagined sequence identified. Staged frontmatter/profile/promotion separate. These slot counts are not a narrative denominator. Selected12premises/32voicefragments,31principal+8party informedcomparisons/fourtypedconstraints,11appends across tenledgers/28qualifications. Supplemental19/mixed5fullgates closed;MAIN01/MAIN02/MAIN03excludedfullgates remain closed;MAIN04analysis accepted/publicationpending;other13mainexcluded programs remain;globalcomponentpercentage null.
+
+Exact sourcepublication/all-treeandchanged-streamreadback/sourceaudit/housekeeping/finalactualsourceaudit-status/freshauthorityreload beforeMAIN05excluded admission. Incorporate then-currentmain ordinarily if needed and run affected author checks before nextpush. Fullremaining sources/syntheses/versionedmodels/secondarycensus/earnedartifacts/curation/release continue.
+
+
+## Main04 full gate/reload — 2026-10-19T08:57:36.627320+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 04 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All24newresources144P/31images actually received;9acceptedprincipal members3135P retainedexact/newprincipalcredit0. One67Pbonus,26Pcreatorafterword and51otherwrapper/credit/navigation slots; one embedded welcome composition and one two-page imagined sequence identified. Staged frontmatter/profile/promotion separate. These slot counts are not a narrative denominator. Selected12comic premises/32written fragments,31principal+8party informed comparisons andfourtypedconstraints retain all partial/untested branches. MAIN01/MAIN02/MAIN03excluded andsupplemental19/mixed5gates are closed. MAIN05excluded admission follows this fullgate/freshreload;other13mainexcluded programs andallremaining synthesis/model/secondary/curation/releasework continue.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01/MAIN02/MAIN03 excluded full gates closed; MAIN04 analysis accepted/publication pending; other13 programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 3of17main excluded-component programs have closed full gates; MAIN04analysis is accepted with its publication gate pending; other13remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**Main 04 excluded-component full publication gate is closed; separate Main 05 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN04EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All24newresources144P/31images actually received;9acceptedprincipal members3135P retainedexact/newprincipalcredit0. One67Pbonus,26Pcreatorafterword and51otherwrapper/credit/navigation slots; one embedded welcome composition and one two-page imagined sequence identified. Staged frontmatter/profile/promotion separate. These slot counts are not a narrative denominator. Supplemental19/mixed5closed;4of17mainexcluded programs fullgateclosed/13remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact source1cb2c60dc554334252d3994c72e45db3e28aaadc/tree246790a5505779d5d7b45e2916bd874c1138b50c; all8865remote paths/35changedstreams match. Source39225067834/job117969227559 and final39225757083/job117971519446 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39225701641/job117971329718NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh700project-path authority reload2026-10-19T08:57:23.759774+00:00.
+
+
+## MAIN05EXCLUDED admission transition — 2026-10-19T08:58:01.394917+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Main 04 excluded-component full publication gate is closed; separate Main 05 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V04_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN04EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All24newresources144P/31images actually received;9acceptedprincipal members3135P retainedexact/newprincipalcredit0. One67Pbonus,26Pcreatorafterword and51otherwrapper/credit/navigation slots; one embedded welcome composition and one two-page imagined sequence identified. Staged frontmatter/profile/promotion separate. These slot counts are not a narrative denominator. Supplemental19/mixed5closed;4of17mainexcluded programs fullgateclosed/13remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+````
+
+**Main 05 excluded-component source-first reading is active and not yet accepted.** MAIN-05 exact local supplied edition 14376279bytes/SHA256 57d8b5f8703bc026c5ad12a7ff1408d7715906d3a6c6471c160fc342ac15e717, admitted after preceding full gate/fresh reload. Retain 12 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 24 excluded text resources and 37 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main05 excluded-component acceptance transition — 2026-10-19T09:26:04.528432+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 05 excluded-component source-first reading is active and not yet accepted.** MAIN-05 exact local supplied edition 14376279bytes/SHA256 57d8b5f8703bc026c5ad12a7ff1408d7715906d3a6c6471c160fc342ac15e717, admitted after preceding full gate/fresh reload. Retain 12 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 24 excluded text resources and 37 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 4of17 excluded-component full gates closed; other13 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+4of17main excluded-component programs have closed full gates; other13remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main 05 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All24newresources58P/37images actually received;12acceptedprincipal members3417P retainedexact/newprincipalcredit0. No separate prose bonus is supplied:14Pcreatorafterword plus44otherwrapper/credit/navigation slots. New raster documents, tourism article/map, contextual illustrations and embedded quoted/hypothetical sequences retain distinct planes. These resource/slot/image counts are not a narrative denominator. Selected17comic premises/16written fragments,31principal+8party explicit new-enactment non-tests andfourtypedconstraints retain all partial/untested branches. MAIN01-MAIN04excluded andsupplemental19/mixed5gates are closed. MAIN06excluded admission follows this fullgate/freshreload;other12mainexcluded programs andallremaining synthesis/model/secondary/curation/releasework continue.
+
+
+All24newresources58P/37images actually received;12acceptedprincipal members3417P retainedexact/newprincipalcredit0. No separate prose bonus is supplied:14Pcreatorafterword plus44otherwrapper/credit/navigation slots. New raster documents, tourism article/map, contextual illustrations and embedded quoted/hypothetical sequences retain distinct planes. These resource/slot/image counts are not a narrative denominator. Selected17premises/16voicefragments;31principal+8party explicit new-enactment non-tests andfourtypedconstraints;11appends across tenledgers/26qualifications. Supplemental19/mixed5fullgates closed;MAIN01-MAIN04excluded fullgates remain closed;MAIN05analysis accepted/publicationpending;other12mainexcluded programs remain;globalcomponentpercentage null.
+
+Exact sourcepublication/all-treeandchanged-streamreadback/sourceaudit/housekeeping/finalactualsourceaudit-status/freshauthorityreload beforeMAIN06excluded admission. Incorporate then-currentmain ordinarily if needed and run affected author checks before nextpush. Fullremaining sources/syntheses/versionedmodels/secondarycensus/earnedartifacts/curation/release continue.
+
+
+## Main05 full gate/reload — 2026-10-19T09:42:31.440575+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 05 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All24newresources58P/37images actually received;12acceptedprincipal members3417P retainedexact/newprincipalcredit0. No separate prose bonus is supplied:14Pcreatorafterword plus44otherwrapper/credit/navigation slots. New raster documents, tourism article/map, contextual illustrations and embedded quoted/hypothetical sequences retain distinct planes. These resource/slot/image counts are not a narrative denominator. Selected17comic premises/16written fragments,31principal+8party explicit new-enactment non-tests andfourtypedconstraints retain all partial/untested branches. MAIN01-MAIN04excluded andsupplemental19/mixed5gates are closed. MAIN06excluded admission follows this fullgate/freshreload;other12mainexcluded programs andallremaining synthesis/model/secondary/curation/releasework continue.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01-MAIN04 excluded full gates closed; MAIN05 analysis accepted/publication pending; other12 programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 4of17main excluded-component programs have closed full gates; MAIN05analysis is accepted with its publication gate pending; other12remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**Main 05 excluded-component full publication gate is closed; separate Main 06 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN05EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All24newresources58P/37images actually received;12acceptedprincipal members3417P retainedexact/newprincipalcredit0. No separate prose bonus is supplied:14Pcreatorafterword plus44otherwrapper/credit/navigation slots. New raster documents, tourism article/map, contextual illustrations and embedded quoted/hypothetical sequences retain distinct planes. These resource/slot/image counts are not a narrative denominator. Supplemental19/mixed5closed;5of17mainexcluded programs fullgateclosed/12remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact source0b301c0024b91e24de7dc4817fa32ac594856075/tree3adc01ecddb1e831927bcb850754a0f00014ab7b; all8883remote paths/35changedstreams match. Source39230452141/job117986868413 and final39231262646/job117989508129 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39231203692/job117989314962NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh718project-path authority reload2026-10-19T09:42:06.521297+00:00.
+
+
+## MAIN06EXCLUDED admission transition — 2026-10-19T09:42:55.123268+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Main 05 excluded-component full publication gate is closed; separate Main 06 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V05_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN05EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All24newresources58P/37images actually received;12acceptedprincipal members3417P retainedexact/newprincipalcredit0. No separate prose bonus is supplied:14Pcreatorafterword plus44otherwrapper/credit/navigation slots. New raster documents, tourism article/map, contextual illustrations and embedded quoted/hypothetical sequences retain distinct planes. These resource/slot/image counts are not a narrative denominator. Supplemental19/mixed5closed;5of17mainexcluded programs fullgateclosed/12remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+````
+
+**Main 06 excluded-component source-first reading is active and not yet accepted.** MAIN-06 exact local supplied edition 2529639bytes/SHA256 279f8c714aefe7eb492561bc8c6a91ae293297158d6cb50734840f5482439f0a, admitted after preceding full gate/fresh reload. Retain 11 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 19 excluded text resources and 31 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main06 excluded-component acceptance transition — 2026-10-19T10:08:16.796949+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 06 excluded-component source-first reading is active and not yet accepted.** MAIN-06 exact local supplied edition 2529639bytes/SHA256 279f8c714aefe7eb492561bc8c6a91ae293297158d6cb50734840f5482439f0a, admitted after preceding full gate/fresh reload. Retain 11 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 19 excluded text resources and 31 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 5of17 excluded-component full gates closed; other12 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+5of17main excluded-component programs have closed full gates; other12remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main 06 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All19newresources69P/31images actually received;11acceptedprincipal members3392P retainedexact/newprincipalcredit0. No separately supplied prose bonus:22Pcreatorafterword plus47otherwrapper/credit/navigation slots. Front composites, one embedded masked-heist composition, profile, two artist contributions and future promotion retain separate planes. CR-MAIN06EX-001 corrects the old V06restraint account with original frozen bytes preserved. These counts are not a narrative denominator. Selected14comic premises/18written fragments,31principal+8party explicit new-enactment non-tests andfourtypedconstraints retain all partial/untested branches. MAIN01-MAIN05excluded andsupplemental19/mixed5gates are closed. MAIN07excluded admission follows this fullgate/freshreload;other11mainexcluded programs andallremaining synthesis/model/secondary/curation/releasework continue.
+Current sourced erratum [CR-MAIN06EX-001](08%20Evidence%20and%20Indexes/KONOSUBA_CLAIM_REVISION_LEDGER.md) qualifies frozen V06 section4.4: Kazuma requested Chris Bind as cover; Darkness tried release. Original report/forecasts/scores remain exact.
+
+
+All19newresources69P/31images actually received;11acceptedprincipal members3392P retainedexact/newprincipalcredit0. No separately supplied prose bonus:22Pcreatorafterword plus47otherwrapper/credit/navigation slots. Front composites, one embedded masked-heist composition, profile, two artist contributions and future promotion retain separate planes. CR-MAIN06EX-001 corrects the old V06restraint account with original frozen bytes preserved. These counts are not a narrative denominator. Selected14premises/18voicefragments;31principal+8party explicit new-enactment non-tests/fourtypedconstraints;11appends across tenledgers/29qualifications, plus1sourced claim-ledger erratum. Supplemental19/mixed5fullgates closed;MAIN01-MAIN05excluded fullgates remain closed;MAIN06analysis accepted/publicationpending;other11mainexcluded programs remain;globalcomponentpercentage null.
+
+Exact publication/all-treeandchanged-streamreadback/sourceaudit/housekeeping/finalactualsourceaudit-status/freshauthorityreload beforeMAIN07excluded admission. Incorporate then-currentmain ordinarily if needed and rerun affected author checks before nextpush. Allremaining sources/syntheses/versionedmodels/secondarycensus/earnedcohorts/curation/release continue.
+
+
+## Main06 full gate/reload — 2026-10-19T10:23:55.629059+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 06 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All19newresources69P/31images actually received;11acceptedprincipal members3392P retainedexact/newprincipalcredit0. No separately supplied prose bonus:22Pcreatorafterword plus47otherwrapper/credit/navigation slots. Front composites, one embedded masked-heist composition, profile, two artist contributions and future promotion retain separate planes. CR-MAIN06EX-001 corrects the old V06restraint account with original frozen bytes preserved. These counts are not a narrative denominator. Selected14comic premises/18written fragments,31principal+8party explicit new-enactment non-tests andfourtypedconstraints retain all partial/untested branches. MAIN01-MAIN05excluded andsupplemental19/mixed5gates are closed. MAIN07excluded admission follows this fullgate/freshreload;other11mainexcluded programs andallremaining synthesis/model/secondary/curation/releasework continue.
+Current sourced erratum [CR-MAIN06EX-001](08%20Evidence%20and%20Indexes/KONOSUBA_CLAIM_REVISION_LEDGER.md) qualifies frozen V06 section4.4: Kazuma requested Chris Bind as cover; Darkness tried release. Original report/forecasts/scores remain exact.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01-MAIN05 excluded full gates closed; MAIN06 analysis accepted/publication pending; other11 programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 5of17main excluded-component programs have closed full gates; MAIN06analysis is accepted with its publication gate pending; other11remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**Main 06 excluded-component full publication gate is closed; separate Main 07 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V06_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN06EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All19newresources69P/31images actually received;11acceptedprincipal members3392P retainedexact/newprincipalcredit0. No separately supplied prose bonus:22Pcreatorafterword plus47otherwrapper/credit/navigation slots. Front composites, one embedded masked-heist composition, profile, two artist contributions and future promotion retain separate planes. CR-MAIN06EX-001 corrects the old V06restraint account with original frozen bytes preserved. These counts are not a narrative denominator. Supplemental19/mixed5closed;6of17mainexcluded programs fullgateclosed/11remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact source57c44c52e923800515c236a312f6c204c931432c/tree445d621327a286597f33695512654b0be089e966; all8901remote paths/36changedstreams match. Source39235620530/job118003845554 and final39236395834/job118006388731 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39236341473/job118006210579NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh736project-path authority reload2026-10-19T10:23:55.395743+00:00.
+
+
+## Iris cohort01 semantic acceptance — 2026-10-19T10:36:23.961554+00:00
+
+Accepted the first evidence-proportional secondary cohort: Iris monograph, distinct bounded mechanism model, exact eight-block forecast lineage, seven separately scoped informed commitments, actual22-output/11-pair synthetic exercise history and reviews, and native/derivative attribution evidence. Published35-row initial coverage responsibility includes all18mandatory candidates and additional discovery queues; only Iris receives a new scoped Tier3 disposition. SI-D05 LOW retains CONTEXP01 warning/cast adversity; competitive tactics qualify general fairness, unfamiliar-person choice remains underdetermined, journal privacy weak. MAIN06 gate is closed; this new cohort publication remains pending. No source admission, full-principal rereading, source-validation score or global enrollment occurs here. All remaining full41program responsibilities continue.
+
+
+## Iris cohort01 full publication gate — 2026-10-19T10:54:46.081453+00:00
+
+Exact sourcebc9b67dc37212868b16e8b6eed1a39f07b258dd0/tree9f35e61dfcc12aa79bb71b5d173c7d67f76bcc83; all8917remote paths/25changedstreams match. Source audit39239266627/job118015835543, housekeeping39239969560/job118018126187NO_OP/exact dispatch, final audit39240031135/job118018336065; both352fulltests/zeroall5non-success/selectionfalse; actual-source finalstatus and fresh752project authority reload2026-10-19T10:54:45.929292+00:00. ScopedTier3, eight exact historical blocks, seven informed optional future rules and22actual synthetic outputs retain all stated uncertainty. Original authority/scores/questions stay exact. Next MAIN07 excluded resources require separate admission; broad census/synthesis/revised models/curation/release continue. No protected-main integration claimed.
+
+
+## MAIN07EXCLUDED admission transition — 2026-10-19T10:55:18.249369+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Iris cohort01 full publication gate is closed; separate Main07 excluded-component admission is next.** [Iris monograph](05%20Specialist%20Synthesis/KONOSUBA_IRIS_CHARACTER_MONOGRAPH.md), [bounded reconstruction](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_IRIS_RECONSTRUCTION_MODEL.md), [coverage audit](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md), [evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_IRIS_EVIDENCE_INDEX.md) and [exact-source gate](09%20Audits%20and%20Manifests/KONOSUBA_IRIS_COHORT01_PUBLICATION_GATE_CLOSE.json) govern uptake. Actual sourcebc9b67dc37212868b16e8b6eed1a39f07b258dd0; all8917paths/25changedstreams match; both audits352full/zeroallfive non-success and final exactsource status verified; fresh752project authority reload completed. Only Iris receives a new scopedTier3 disposition; seven informed rules and22actual synthetic outputs retain adverse, LOW and underdetermined branches withzero source-validation credit. Other mandatory/discovered candidate responsibilities remain in the incomplete35-row audit, without final tiers. Supplemental19/mixed5 and6of17mainexcluded gates are closed;11mainexcluded programs and allremaining expanded/secondary/principal/party/transfer/curation/release work continue. MAIN07 is still unadmitted at this reconciliation. Component percentage remains null.
+````
+
+**Main 07 excluded-component source-first reading is active and not yet accepted.** MAIN-07 exact local supplied edition 11201415bytes/SHA256 38c1fa428ba096cdc4c8b7a5df393dd5763b438e780ef2cef138860c608143c5, admitted after preceding full gate/fresh reload. Retain 9 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 19 excluded text resources and 32 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main07 excluded-component acceptance transition — 2026-10-19T11:42:36.577532+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 07 excluded-component source-first reading is active and not yet accepted.** MAIN-07 exact local supplied edition 11201415bytes/SHA256 38c1fa428ba096cdc4c8b7a5df393dd5763b438e780ef2cef138860c608143c5, admitted after preceding full gate/fresh reload. Retain 9 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 19 excluded text resources and 32 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 6of17 excluded-component full gates closed; other11 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+6of17main excluded-component programs have closed full gates; other11remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main 07 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All19new textual resources131P and32native images actually received;9accepted principal members3288P retained exact with zero new principal reading credit. New52P electronic bonus『たまにはお礼を言いたくて』,34P author afterword and45other wrapper/credit/navigation slots are distinct. Front composites, printed profile, paired bedside images, illustrator/guest production contributions and Volume8 promotional script retain their own planes. These counts are component accounting, not a narrative denominator. Twenty-five selectedcomicpremises/24shortwrittenfragments;39explicitprincipal-party comparisons retain35absentfulltriggers and4adjacent/ambiguous findings;fourtypedconstraints andsevenIrisno-opportunityrows do not change original outcomes. MAIN01-MAIN06excluded andsupplemental19/mixed5fullgates plusIriscohort areclosed. MAIN08excluded admission follows this fullgate/freshreload;other10mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+
+All19new textual resources131P and32native images actually received;9accepted principal members3288P retained exact with zero new principal reading credit. New52P electronic bonus『たまにはお礼を言いたくて』,34P author afterword and45other wrapper/credit/navigation slots are distinct. Front composites, printed profile, paired bedside images, illustrator/guest production contributions and Volume8 promotional script retain their own planes. These counts are component accounting, not a narrative denominator. Selected25premises/24writtenfragments;31principal+8party comparisons distinguish35absent fulltriggers from4adjacent/ambiguous findings;fourtypedconstraints andsevenIrisno-opportunityrows preserve originaloutcomes. Twelveappends across tenledgers/32qualifications. Supplemental19/mixed5 andMAIN01-MAIN06fullgates plusIriscohort remainclosed; MAIN07analysis accepted/publicationpending; other10mainexcluded programs remain. Globalcomponentpercentage null.
+
+Exact publication/all-tree and changed-stream readback/source audit/housekeeping/final actual-source audit and status/fresh published-authority reload before MAIN08 excluded admission. Incorporate then-current main ordinarily if needed and repeat affected checks before the next push. Remaining main components, secondary census and earned cohorts, synthesis, versioned principal/party/transfer models, curation and release continue.
+
+
+## Main07 full gate/reload — 2026-10-19T11:58:11.917217+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 07 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All19new textual resources131P and32native images actually received;9accepted principal members3288P retained exact with zero new principal reading credit. New52P electronic bonus『たまにはお礼を言いたくて』,34P author afterword and45other wrapper/credit/navigation slots are distinct. Front composites, printed profile, paired bedside images, illustrator/guest production contributions and Volume8 promotional script retain their own planes. These counts are component accounting, not a narrative denominator. Twenty-five selectedcomicpremises/24shortwrittenfragments;39explicitprincipal-party comparisons retain35absentfulltriggers and4adjacent/ambiguous findings;fourtypedconstraints andsevenIrisno-opportunityrows do not change original outcomes. MAIN01-MAIN06excluded andsupplemental19/mixed5fullgates plusIriscohort areclosed. MAIN08excluded admission follows this fullgate/freshreload;other10mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01-MAIN06 excluded full gates closed; MAIN07 analysis accepted/publication pending; other10 programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 6of17main excluded-component programs have closed full gates; MAIN07analysis is accepted with publication gate pending; other10remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**Main 07 excluded-component full publication gate is closed; separate Main 08 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN07EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All19new textual resources131P and32native images actually received;9accepted principal members3288P retained exact with zero new principal reading credit. New52P electronic bonus『たまにはお礼を言いたくて』,34P author afterword and45other wrapper/credit/navigation slots are distinct. Front composites, printed profile, paired bedside images, illustrator/guest production contributions and Volume8 promotional script retain their own planes. These counts are component accounting, not a narrative denominator. Supplemental19/mixed5closed;7of17mainexcluded programs fullgateclosed/10remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact source854da7b49c6d9f428de41becfb74b9e3ed511b73/treedbd8c5b24bf6ac0ba8f2ae783c4ec44aca38fa2d; all8935remote paths/36changedstreams match. Source39246910233/job118040932852 and final39247662441/job118043443022 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39247614375/job118043285332NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh770project-path authority reload2026-10-19T11:57:09.012856+00:00.
+
+
+## MAIN08EXCLUDED admission transition — 2026-10-19T11:59:29.514320+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Main 07 excluded-component full publication gate is closed; separate Main 08 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V07_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN07EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All19new textual resources131P and32native images actually received;9accepted principal members3288P retained exact with zero new principal reading credit. New52P electronic bonus『たまにはお礼を言いたくて』,34P author afterword and45other wrapper/credit/navigation slots are distinct. Front composites, printed profile, paired bedside images, illustrator/guest production contributions and Volume8 promotional script retain their own planes. These counts are component accounting, not a narrative denominator. Supplemental19/mixed5closed;7of17mainexcluded programs fullgateclosed/10remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+````
+
+**Main 08 excluded-component source-first reading is active and not yet accepted.** MAIN-08 exact local supplied edition 2964798bytes/SHA256 ade837cb614f6a8548b639c96066405b36da60819b5522cf51c6bf22f998920e, admitted after preceding full gate/fresh reload. Retain 8 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 18 excluded text resources and 30 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main08 excluded-component acceptance transition — 2026-10-19T12:41:07.289490+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 08 excluded-component source-first reading is active and not yet accepted.** MAIN-08 exact local supplied edition 2964798bytes/SHA256 ade837cb614f6a8548b639c96066405b36da60819b5522cf51c6bf22f998920e, admitted after preceding full gate/fresh reload. Retain 8 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 18 excluded text resources and 30 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 7of17 excluded-component full gates closed; other10 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+7of17main excluded-component programs have closed full gates; other10remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main 08 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All18new text resources128P/30native images actually received;8accepted principal members2927P retained exact/newprincipalcredit0. New60P electronic bonus『漢のロマンを叶えるために』,22Pauthorafterword and46other wrapper/credit/contents slots are distinct. Covers/fronts/profile/eight chapter banners/body illustrations/illustrator and guest codas/future promotion retain separate planes.650bounded retainedP support image attribution and current corrections; no extra events or full principal pass. Counts are not a narrative denominator. Selected25comicpremises/24writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/sevenIrisno-opportunityrows do not change original outcomes. MAIN01-MAIN07excluded,supplemental19/mixed5fullgates andIriscohort areclosed. MAIN-09excluded admission follows this fullgate/freshreload;other9mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+
+All18new text resources128P/30native images actually received;8accepted principal members2927P retained exact/newprincipalcredit0. New60P electronic bonus『漢のロマンを叶えるために』,22Pauthorafterword and46other wrapper/credit/contents slots are distinct. Covers/fronts/profile/eight chapter banners/body illustrations/illustrator and guest codas/future promotion retain separate planes.650bounded retainedP support image attribution and current corrections; no extra events or full principal pass. Counts are not a narrative denominator. Selected25premises/24writtenfragments;31principal+8party individualcomparisons/fourtypeddiagnostics/sevenIrisno-opportunityrows. 39explicit comparisons:34full conjunctions absent/unestablished; K04restraint/K08directpressure eligibility ambiguous; E03dependency-directed request locally supported without completed recovery; E06boundary continuity and E07reported production retain missing branches. No full heldoutC/F or accuracy update;4typeddiagnostics/7IrisNT preserve original fields. Retained events are not fresh trials. 12appends across tenledgers/30qualifications. Supplemental19/mixed5 andMAIN01-MAIN07fullgates plusIriscohort remainclosed; MAIN-08analysis accepted/publicationpending;other9mainexcluded programs remain;globalcomponentpercentage null.
+
+Exact publication/all-tree and changed-stream readback/source audit/housekeeping/final actual-source audit-status/fresh published-authority reload before MAIN09 excluded admission. Reconcile then-current main ordinarily before any later push. Remaining main components, full secondary census/earned artifacts, expanded synthesis/versioned principal-party-transfer revisions, curator integration and release continue.
+
+
+## Main08 full gate/reload — 2026-10-19T13:00:55.451823+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 08 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All18new text resources128P/30native images actually received;8accepted principal members2927P retained exact/newprincipalcredit0. New60P electronic bonus『漢のロマンを叶えるために』,22Pauthorafterword and46other wrapper/credit/contents slots are distinct. Covers/fronts/profile/eight chapter banners/body illustrations/illustrator and guest codas/future promotion retain separate planes.650bounded retainedP support image attribution and current corrections; no extra events or full principal pass. Counts are not a narrative denominator. Selected25comicpremises/24writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/sevenIrisno-opportunityrows do not change original outcomes. MAIN01-MAIN07excluded,supplemental19/mixed5fullgates andIriscohort areclosed. MAIN-09excluded admission follows this fullgate/freshreload;other9mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01-MAIN07 excluded full gates closed; MAIN08 analysis accepted/publication pending; other9 programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 7of17main excluded-component programs have closed full gates; MAIN08analysis is accepted with publication gate pending; other9remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**Main 08 excluded-component full publication gate is closed; separate Main 09 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V08_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN08EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All18new text resources128P/30native images actually received;8accepted principal members2927P retained exact/newprincipalcredit0. New60P electronic bonus『漢のロマンを叶えるために』,22Pauthorafterword and46other wrapper/credit/contents slots are distinct. Covers/fronts/profile/eight chapter banners/body illustrations/illustrator and guest codas/future promotion retain separate planes.650bounded retainedP support image attribution and current corrections; no extra events or full principal pass. Counts are not a narrative denominator. Supplemental19/mixed5closed;8of17mainexcluded programs fullgateclosed/9remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact source8bde99e740ce0c23d9dee951aeb27cbb1aaa7c85/tree72e0c78e47af82b1188ff347d47106026babe7b6; all8953remote paths/35changedstreams match. Source39255069863/job118068182192 and final39255588642/job118069938990 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39255533521/job118069752928NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh788project-path authority reload2026-10-19T13:00:42.326423+00:00.
+
+
+## Yunyun cohort01 semantic acceptance — 2026-10-19T13:21:08.660638+00:00
+
+Accepted a distinct source-qualified monograph, provisional reconstruction model,18familyevidenceindex,1050actualnativeP/twelveunits and20nativeown-focalizerpages/fourlinkedinterludes, exactthree-blockY01lineage, seven separately scoped optional commitments, and16actualsame-authorresponses/eightfixedcontrasts with full causal receiving. The maintained coverage audit now has51workingrows, with grouped queues split where supported and Aigis/Zel/priest leads distinguished. Only Iris/Yunyun have scopedTier3 treatment. D04/D06stayLOW; protective-method and irreversible company/achievement ranking remain underidentified. No hypothetical source score, independent validation, source admission, new whole-principal pass or curator enrollment. MAIN08gateclosed; newcohort publication pending; full41programcontinues.
+
+
+## Yunyun cohort01 full publication gate — 2026-10-19T13:37:40.162803+00:00
+
+Exact source906a29b4c986de8035b2511ed19dbf3e7c3e0676/tree284a6a74d4c4f3cec439670cad4ddaa6acd93579; all8965remote paths/26changedstreams match. Source audit39260117525/job118085252942, housekeeping39260745026/job118087409631NO_OP/exact dispatch, final audit39260809810/job118087627394; both352fulltests/zeroall5non-success/selectionfalse; actual-source finalstatus and fresh800project authority reload2026-10-19T13:37:28.714961+00:00. ScopedTier3 monograph/model/index, three exact historical blocks, seven optional source rules and16actualsame-authorresponses retain all LOW/underidentified limits. Census51rows remains incomplete; only Iris/Yunyun assigned scopedTier3. Original authority/scores/questions and both secondary scopes remain exact. Next MAIN09 excluded resources require a distinct dual-gate admission after MAIN08 component gate and this cohort gate; all remaining work continues. No protected-main integration claimed.
+
+
+## MAIN09EXCLUDED admission transition — 2026-10-19T13:38:12.699911+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Yunyun cohort01 full publication gate is closed; separate Main09 excluded-component admission is next.** [Monograph](05%20Specialist%20Synthesis/KONOSUBA_YUNYUN_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_YUNYUN_RECONSTRUCTION_MODEL.md), [coverage audit](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md), [evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_YUNYUN_EVIDENCE_INDEX.md) and [exact-source gate](09%20Audits%20and%20Manifests/KONOSUBA_YUNYUN_COHORT01_PUBLICATION_GATE_CLOSE.json) govern uptake. Actual source906a29b4c986de8035b2511ed19dbf3e7c3e0676; all8965remote paths/26changedstreams match; both352fullaudits/zero5non-success, NO_OP housekeeping and final exactsource status/reload verified. Iris and Yunyun have scopedTier3 treatment, predictive reliability provisional. The51-row working census remains incomplete;16same-authoroutputs/eightpairs supply no independent/source validation. SevenYunyun andsevenIris optional rules retain14originalnulls each. MAIN08component gate remains closed separately; supplemental19/mixed5 and8of17mainexcluded gates closed/9remain. MAIN09 is still unadmitted here. All remaining source/secondary/expanded/versionedprincipal-party-transfer/curation/integration/release work continues; overall componentpercentage null.
+````
+
+**Main 09 excluded-component source-first reading is active and not yet accepted.** MAIN-09 exact local supplied edition 3086699bytes/SHA256 a81499cd61dda060503d35d68db71c2bdc9e12e782412cf3724bca25a7f28f0e, admitted after preceding full gate/fresh reload. Retain 8 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 22 excluded text resources and 33 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main09 excluded-component acceptance transition — 2026-10-19T14:19:02.477176+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 09 excluded-component source-first reading is active and not yet accepted.** MAIN-09 exact local supplied edition 3086699bytes/SHA256 a81499cd61dda060503d35d68db71c2bdc9e12e782412cf3724bca25a7f28f0e, admitted after preceding full gate/fresh reload. Retain 8 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 22 excluded text resources and 33 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 8of17 excluded-component full gates closed; other9 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+8of17main excluded-component programs have closed full gates; other9remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main 09 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All22new textual resources131P and33unique native images actually received. Eight accepted principal members3076P remain exact, with zero new principal reading credit. Separate61P electronic bonus『とあるひよこの必殺芸』,21P author afterword and49other wrapper/credit/contents slots; illustrator coda and five-page popularity appendix are separate raster paratext.1187bounded retainedP support current image/knowledge/chronology checks; these are no new events, full principal pass or eligible secondary source tests. Counts do not supply a narrative-component denominator. Selected26comicpremises/29writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/fourteenIris-Yunyunno-opportunityrows do not change original outcomes. MAIN01-MAIN08excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-10excluded admission follows this fullgate/freshreload;other8mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+
+All22new textual resources131P and33unique native images actually received. Eight accepted principal members3076P remain exact, with zero new principal reading credit. Separate61P electronic bonus『とあるひよこの必殺芸』,21P author afterword and49other wrapper/credit/contents slots; illustrator coda and five-page popularity appendix are separate raster paratext.1187bounded retainedP support current image/knowledge/chronology checks; these are no new events, full principal pass or eligible secondary source tests. Counts do not supply a narrative-component denominator. Selected26premises/29writtenfragments;31principal+8party individualcomparisons/fourtypeddiagnostics/fourteenIris-Yunyunno-opportunityrows. 39explicit comparisons:K02narrowresponse supported;K01adjacent game option;E01/E07partialcoordination;35fullconjunctionsNT. Fourtypeddiagnostics/14separateIris-YunyunNT preserve original fields. No full heldoutC/F, accuracy or confidence update; retained events are not fresh trials. 12appends across tenledgers/40qualifications. Supplemental19/mixed5 andMAIN01-MAIN08fullgates plusIris/Yunyuncohorts remainclosed; MAIN-09analysis accepted/publicationpending;other8mainexcluded programs remain;globalcomponentpercentage null.
+
+Exact publication/all-tree and changed-stream readback, full source audit, housekeeping, final actual-source audit/status and fresh published-authority reload before MAIN10 excluded admission. Reconcile then-current main ordinarily before any later push. Remaining main components, complete secondary census/earned artifacts, expanded synthesis/versioned principal-party-transfer revisions, curator integration and release continue.
+
+
+## Main09 full gate/reload — 2026-10-19T14:35:53.215476+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 09 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All22new textual resources131P and33unique native images actually received. Eight accepted principal members3076P remain exact, with zero new principal reading credit. Separate61P electronic bonus『とあるひよこの必殺芸』,21P author afterword and49other wrapper/credit/contents slots; illustrator coda and five-page popularity appendix are separate raster paratext.1187bounded retainedP support current image/knowledge/chronology checks; these are no new events, full principal pass or eligible secondary source tests. Counts do not supply a narrative-component denominator. Selected26comicpremises/29writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/fourteenIris-Yunyunno-opportunityrows do not change original outcomes. MAIN01-MAIN08excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-10excluded admission follows this fullgate/freshreload;other8mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01-MAIN08 excluded full gates closed; MAIN09 analysis accepted/publication pending; other8 programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 8of17main excluded-component programs have closed full gates; MAIN09analysis is accepted with publication gate pending; other8remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**Main 09 excluded-component full publication gate is closed; separate Main 10 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN09EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All22new textual resources131P and33unique native images actually received. Eight accepted principal members3076P remain exact, with zero new principal reading credit. Separate61P electronic bonus『とあるひよこの必殺芸』,21P author afterword and49other wrapper/credit/contents slots; illustrator coda and five-page popularity appendix are separate raster paratext.1187bounded retainedP support current image/knowledge/chronology checks; these are no new events, full principal pass or eligible secondary source tests. Counts do not supply a narrative-component denominator. Supplemental19/mixed5closed;9of17mainexcluded programs fullgateclosed/8remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact sourcef5ab57916f33302c0b81a700b56876aab05777a9/tree8b98cf7aa0ab05fd4755234710c6d63bea4803a6; all8983remote paths/37changedstreams match. Source39268367075/job118113819436 and final39269119731/job118116456183 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39269044682/job118116187128NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh818project-path authority reload2026-10-19T14:35:32.929983+00:00.
+
+
+## MAIN10EXCLUDED admission transition — 2026-10-19T14:35:54.275305+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Main 09 excluded-component full publication gate is closed; separate Main 10 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V09_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN09EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All22new textual resources131P and33unique native images actually received. Eight accepted principal members3076P remain exact, with zero new principal reading credit. Separate61P electronic bonus『とあるひよこの必殺芸』,21P author afterword and49other wrapper/credit/contents slots; illustrator coda and five-page popularity appendix are separate raster paratext.1187bounded retainedP support current image/knowledge/chronology checks; these are no new events, full principal pass or eligible secondary source tests. Counts do not supply a narrative-component denominator. Supplemental19/mixed5closed;9of17mainexcluded programs fullgateclosed/8remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+````
+
+**Main 10 excluded-component source-first reading is active and not yet accepted.** MAIN-10 exact local supplied edition 1630298bytes/SHA256 8b1d8befe7dc2562a9d3eb57e6c455b1a114b98af52594404e647194fd2e1733, admitted after preceding full gate/fresh reload. Retain 7 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 17 excluded text resources and 28 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main10 excluded-component acceptance transition — 2026-10-19T15:15:14.350755+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 10 excluded-component source-first reading is active and not yet accepted.** MAIN-10 exact local supplied edition 1630298bytes/SHA256 8b1d8befe7dc2562a9d3eb57e6c455b1a114b98af52594404e647194fd2e1733, admitted after preceding full gate/fresh reload. Retain 7 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 17 excluded text resources and 28 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 9of17 excluded-component full gates closed; other8 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+9of17main excluded-component programs have closed full gates; other8remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main 10 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All17new textual resources127P and28unique native images actually received. Seven accepted principal members3026P remain exact with zero new principal reading credit. New60P electronic bonus『女神、頑張ってます』,20P author afterword and47other wrapper/contents/credit slots; illustrator coda and future-volume11 promotion are separate raster paratext.955bounded retainedP across allseven principal members support current scene/identity/chronology precision without a new full-principal pass, new event or eligible secondary trial. Counts do not establish a narrative denominator. Selected21comicpremises/23writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/fourteenIris-Yunyunno-opportunityrows do not change original outcomes. MAIN01-MAIN09excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-11excluded admission follows this fullgate/freshreload;other7mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+
+All17new textual resources127P and28unique native images actually received. Seven accepted principal members3026P remain exact with zero new principal reading credit. New60P electronic bonus『女神、頑張ってます』,20P author afterword and47other wrapper/contents/credit slots; illustrator coda and future-volume11 promotion are separate raster paratext.955bounded retainedP across allseven principal members support current scene/identity/chronology precision without a new full-principal pass, new event or eligible secondary trial. Counts do not establish a narrative denominator. Selected21premises/23writtenfragments;31principal+8party individualcomparisons/fourtypeddiagnostics/fourteenIris-Yunyunno-opportunityrows. 39explicitcomparisons:2narrowlocalsupports(A01/D06),1K08direct-pressureadverse,4partial(K02/A02/E01/E07),2adjacent(K01/E05),1ambiguousK04 and29fullconjunctionsNT. Fourtypeddiagnostics/14separateIris-YunyunNT preserveoriginalfields. Sameinformedsource-localobservations,noblindC/F,accuracyorconfidenceupdate;retainedscenesarenotfreshtrials. 12appends across tenledgers/38qualifications. Supplemental19/mixed5 andMAIN01-MAIN09fullgates plusIris/Yunyuncohorts remainclosed; MAIN-10analysis accepted/publicationpending;other7mainexcluded programs remain;globalcomponentpercentage null.
+
+Exact publication/all-tree and changed-stream readback, full source audit, housekeeping, final actual-source audit/status and fresh published-authority reload before MAIN11 excluded admission. Ordinarily reconcile then-current main before another push. Remaining main components, complete secondary census/earned monographs/models/profiles, expanded synthesis/versioned principal-party-transfer revisions, curator integration and release continue.
+
+
+## Main10 full gate/reload — 2026-10-19T15:39:48.895172+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 10 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All17new textual resources127P and28unique native images actually received. Seven accepted principal members3026P remain exact with zero new principal reading credit. New60P electronic bonus『女神、頑張ってます』,20P author afterword and47other wrapper/contents/credit slots; illustrator coda and future-volume11 promotion are separate raster paratext.955bounded retainedP across allseven principal members support current scene/identity/chronology precision without a new full-principal pass, new event or eligible secondary trial. Counts do not establish a narrative denominator. Selected21comicpremises/23writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/fourteenIris-Yunyunno-opportunityrows do not change original outcomes. MAIN01-MAIN09excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-11excluded admission follows this fullgate/freshreload;other7mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01-MAIN09 excluded full gates closed; MAIN10 analysis accepted/publication pending; other7 programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 9of17main excluded-component programs have closed full gates; MAIN10analysis is accepted with publication gate pending; other7remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**Main 10 excluded-component full publication gate is closed; separate Main 11 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN10EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All17new textual resources127P and28unique native images actually received. Seven accepted principal members3026P remain exact with zero new principal reading credit. New60P electronic bonus『女神、頑張ってます』,20P author afterword and47other wrapper/contents/credit slots; illustrator coda and future-volume11 promotion are separate raster paratext.955bounded retainedP across allseven principal members support current scene/identity/chronology precision without a new full-principal pass, new event or eligible secondary trial. Counts do not establish a narrative denominator. Supplemental19/mixed5closed;10of17mainexcluded programs fullgateclosed/7remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact source64e350b3d074dc84decf180fc1a369b421de9c4e/tree76f8dd1b46f995f108fc761512046567d958fb42; all9001remote paths/35changedstreams match. Source39276959587/job118143702491 and final39277703856/job118146200902 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39277625865/job118145991978NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh836project-path authority reload2026-10-19T15:39:48.621209+00:00.
+
+
+## MAIN11EXCLUDED admission transition — 2026-10-19T15:40:12.895339+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Main 10 excluded-component full publication gate is closed; separate Main 11 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V10_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN10EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All17new textual resources127P and28unique native images actually received. Seven accepted principal members3026P remain exact with zero new principal reading credit. New60P electronic bonus『女神、頑張ってます』,20P author afterword and47other wrapper/contents/credit slots; illustrator coda and future-volume11 promotion are separate raster paratext.955bounded retainedP across allseven principal members support current scene/identity/chronology precision without a new full-principal pass, new event or eligible secondary trial. Counts do not establish a narrative denominator. Supplemental19/mixed5closed;10of17mainexcluded programs fullgateclosed/7remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+````
+
+**Main 11 excluded-component source-first reading is active and not yet accepted.** MAIN-11 exact local supplied edition 6177663bytes/SHA256 ffee8a32ec536bbacf7f72c3482a11230dc177c33740296c55238eeb62eeab46, admitted after preceding full gate/fresh reload. Retain 7 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 18 excluded text resources and 28 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main11 excluded-component acceptance transition — 2026-10-19T16:08:00.804474+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 11 excluded-component source-first reading is active and not yet accepted.** MAIN-11 exact local supplied edition 6177663bytes/SHA256 ffee8a32ec536bbacf7f72c3482a11230dc177c33740296c55238eeb62eeab46, admitted after preceding full gate/fresh reload. Retain 7 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 18 excluded text resources and 28 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 10of17 excluded-component full gates closed; other7 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+10of17main excluded-component programs have closed full gates; other7remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main 11 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All18 new textual resources130P and28 unique native images actually received, including EPUB3 nonparagraph navigation residual. Seven accepted principal members2865P remain exact with zero new principal-pass credit. New53P electronic bonus『そのスキル、危険につき』,30P author afterword and47other wrapper/contents/credit slots. Domestic sisters/book composition has no uniquely bound prose event; illustrator coda and future-volume12 promotional script remain separate raster paratext.1119 bounded retained base-textP across allseven members support current scene/identity/chronology precision without a new full-principal pass, event or eligible secondary trial. Counts are not a narrative denominator. Selected20comicpremises/27writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/fourteenIris-Yunyunno-opportunityrows do not change original outcomes. MAIN01-MAIN10excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-12excluded admission follows this fullgate/freshreload;other6mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+
+All18 new textual resources130P and28 unique native images actually received, including EPUB3 nonparagraph navigation residual. Seven accepted principal members2865P remain exact with zero new principal-pass credit. New53P electronic bonus『そのスキル、危険につき』,30P author afterword and47other wrapper/contents/credit slots. Domestic sisters/book composition has no uniquely bound prose event; illustrator coda and future-volume12 promotional script remain separate raster paratext.1119 bounded retained base-textP across allseven members support current scene/identity/chronology precision without a new full-principal pass, event or eligible secondary trial. Counts are not a narrative denominator. Selected20premises/27writtenfragments;31principal+8party individualcomparisons/fourtypeddiagnostics/fourteenIris-Yunyunno-opportunityrows. 39explicitcomparisons:1narrowE03proposal support/5partialK01-K03-K04-E01-E06/1adjacentK05/32NT;4typeddiagnostics/14separateIrisYunyunNT preserveoriginalfields. Actualnotification/unresolvedgiftremedy andfulltriggerconditionsnotinvented; sameinformedsource-localuptake,noblindscore/accuracy/confidenceupdate. 12appends across tenledgers/38qualifications. Supplemental19/mixed5 andMAIN01-MAIN10fullgates plusIris/Yunyuncohorts remainclosed; MAIN-11analysis accepted/publicationpending;other6mainexcluded programs remain;globalcomponentpercentage null.
+
+Exact publication/all-tree and changed-stream readback, full source audit, completed housekeeping, final actual-source audit/status and fresh published-authority reload before MAIN12 excluded admission. Ordinarily reconcile then-current main before another push. Remaining main components, complete secondary census/earned monographs/models/profiles, expanded synthesis/versioned principal-party-transfer revisions, curator integration and release continue.
+
+
+## Main11 full gate/reload — 2026-10-19T16:43:44.036700+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 11 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All18 new textual resources130P and28 unique native images actually received, including EPUB3 nonparagraph navigation residual. Seven accepted principal members2865P remain exact with zero new principal-pass credit. New53P electronic bonus『そのスキル、危険につき』,30P author afterword and47other wrapper/contents/credit slots. Domestic sisters/book composition has no uniquely bound prose event; illustrator coda and future-volume12 promotional script remain separate raster paratext.1119 bounded retained base-textP across allseven members support current scene/identity/chronology precision without a new full-principal pass, event or eligible secondary trial. Counts are not a narrative denominator. Selected20comicpremises/27writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/fourteenIris-Yunyunno-opportunityrows do not change original outcomes. MAIN01-MAIN10excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-12excluded admission follows this fullgate/freshreload;other6mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01-MAIN10 excluded full gates closed; MAIN11 analysis accepted/publication pending; other6 programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 10of17main excluded-component programs have closed full gates; MAIN11analysis is accepted with publication gate pending; other6remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**Main 11 excluded-component full publication gate is closed; separate Main 12 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN11EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All18 new textual resources130P and28 unique native images actually received, including EPUB3 nonparagraph navigation residual. Seven accepted principal members2865P remain exact with zero new principal-pass credit. New53P electronic bonus『そのスキル、危険につき』,30P author afterword and47other wrapper/contents/credit slots. Domestic sisters/book composition has no uniquely bound prose event; illustrator coda and future-volume12 promotional script remain separate raster paratext.1119 bounded retained base-textP across allseven members support current scene/identity/chronology precision without a new full-principal pass, event or eligible secondary trial. Counts are not a narrative denominator. Supplemental19/mixed5closed;11of17mainexcluded programs fullgateclosed/6remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact source70516f603eb2f02b3563091be6f81f142bda60d6/tree5182ea30a7318a628d012f65f3879af4ccbb49c7; all9019remote paths/35changedstreams match. Source39283431955/job118162650320 and final39285935448/job118171812976 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39285865691/job118171536789NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh854project-path authority reload2026-10-19T16:43:31.279054+00:00.
+
+
+## MAIN12EXCLUDED admission transition — 2026-10-19T16:43:45.115726+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Main 11 excluded-component full publication gate is closed; separate Main 12 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V11_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN11EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All18 new textual resources130P and28 unique native images actually received, including EPUB3 nonparagraph navigation residual. Seven accepted principal members2865P remain exact with zero new principal-pass credit. New53P electronic bonus『そのスキル、危険につき』,30P author afterword and47other wrapper/contents/credit slots. Domestic sisters/book composition has no uniquely bound prose event; illustrator coda and future-volume12 promotional script remain separate raster paratext.1119 bounded retained base-textP across allseven members support current scene/identity/chronology precision without a new full-principal pass, event or eligible secondary trial. Counts are not a narrative denominator. Supplemental19/mixed5closed;11of17mainexcluded programs fullgateclosed/6remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+````
+
+**Main 12 excluded-component source-first reading is active and not yet accepted.** MAIN-12 exact local supplied edition 1570295bytes/SHA256 d42bc3dc218d094d93ff029830e66cd4f87d466ec502c5fe63aa42fc59b53a24, admitted after preceding full gate/fresh reload. Retain 8 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 17 excluded text resources and 29 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main12 excluded-component acceptance transition — 2026-10-19T17:16:31.624596+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 12 excluded-component source-first reading is active and not yet accepted.** MAIN-12 exact local supplied edition 1570295bytes/SHA256 d42bc3dc218d094d93ff029830e66cd4f87d466ec502c5fe63aa42fc59b53a24, admitted after preceding full gate/fresh reload. Retain 8 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 17 excluded text resources and 29 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 11of17 excluded-component full gates closed; other6 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+11of17main excluded-component programs have closed full gates; other6remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main 12 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All17 new textual resources124P and29 unique native images actually received and uncoded-sealed. Eight accepted principal members2841P remain exact with zero new principal-pass credit. New53P electronic bonus『伝説の魔女』,23P creator afterword and48other wrapper/contents/credit slots. Color portraits/montages and scene art join retained sources; cover pose is editorial, character profile, illustrator comment and NEXT13 script retain separate planes.1497 bounded retained base-textP across all eight members support exact current scene/identity/chronology/agency precision without a new whole-principal/ruby/independent-test claim. Counts are not a global narrative denominator. Selected14comicpremises/35writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/seven Iris NT and seven Yunyun full-predicate NT rows do not change original outcomes. MAIN01-MAIN11excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-13excluded admission follows this fullgate/freshreload;other5mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+
+All17 new textual resources124P and29 unique native images actually received and uncoded-sealed. Eight accepted principal members2841P remain exact with zero new principal-pass credit. New53P electronic bonus『伝説の魔女』,23P creator afterword and48other wrapper/contents/credit slots. Color portraits/montages and scene art join retained sources; cover pose is editorial, character profile, illustrator comment and NEXT13 script retain separate planes.1497 bounded retained base-textP across all eight members support exact current scene/identity/chronology/agency precision without a new whole-principal/ruby/independent-test claim. Counts are not a global narrative denominator. Selected14premises/35writtenfragments;31principal+8party individualcomparisons/fourtypeddiagnostics/seven Iris NT and seven Yunyun full-predicate NT rows. 39explicit informed comparisons:1narrowE05 differing-account support/7partialK01-K03-K05-M01-E01-E03-E07/31NT;4typeddiagnostics;7IrisNT/7Yunyunno-full-eligible-predicate preserve original fields. Yunyun actual new choices are retained, not denied; no blind score, accuracy or confidence update. 12appends across tenledgers/42qualifications. Supplemental19/mixed5 andMAIN01-MAIN11fullgates plusIris/Yunyuncohorts remainclosed; MAIN-12analysis accepted/publicationpending;other5mainexcluded programs remain;globalcomponentpercentage null.
+
+Complete exact candidate review/preflight, ordinary publication, all-tree/changed-stream readback, full source audit, completed housekeeping, final actual-source audit/status and fresh authority reload before MAIN13 excluded admission. Ordinarily reconcile then-current main before another push. Remaining sources, full secondary census/earned artifacts, expanded synthesis/versioned principal-party-transfer revisions, curation/integration and release continue.
+
+
+## Main12 full gate/reload — 2026-10-19T17:36:18.262246+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 12 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All17 new textual resources124P and29 unique native images actually received and uncoded-sealed. Eight accepted principal members2841P remain exact with zero new principal-pass credit. New53P electronic bonus『伝説の魔女』,23P creator afterword and48other wrapper/contents/credit slots. Color portraits/montages and scene art join retained sources; cover pose is editorial, character profile, illustrator comment and NEXT13 script retain separate planes.1497 bounded retained base-textP across all eight members support exact current scene/identity/chronology/agency precision without a new whole-principal/ruby/independent-test claim. Counts are not a global narrative denominator. Selected14comicpremises/35writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/seven Iris NT and seven Yunyun full-predicate NT rows do not change original outcomes. MAIN01-MAIN11excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-13excluded admission follows this fullgate/freshreload;other5mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01-MAIN11 excluded full gates closed; MAIN12 analysis accepted/publication pending; other5 programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 11of17main excluded-component programs have closed full gates; MAIN12analysis is accepted with publication gate pending; other5remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**Main 12 excluded-component full publication gate is closed; separate Main 13 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN12EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All17 new textual resources124P and29 unique native images actually received and uncoded-sealed. Eight accepted principal members2841P remain exact with zero new principal-pass credit. New53P electronic bonus『伝説の魔女』,23P creator afterword and48other wrapper/contents/credit slots. Color portraits/montages and scene art join retained sources; cover pose is editorial, character profile, illustrator comment and NEXT13 script retain separate planes.1497 bounded retained base-textP across all eight members support exact current scene/identity/chronology/agency precision without a new whole-principal/ruby/independent-test claim. Counts are not a global narrative denominator. Supplemental19/mixed5closed;12of17mainexcluded programs fullgateclosed/5remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact source83b5b9db60b7ff548bb25a69eb0163fabe9e86e6/tree0d513fc8494dc186be91f799fdd0097ebd29254d; all9037remote paths/35changedstreams match. Source39293963863/job118201543891 and final39294858304/job118204606825 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39294789055/job118204364038NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh872project-path authority reload2026-10-19T17:35:55.054577+00:00.
+
+
+## MAIN13EXCLUDED admission transition — 2026-10-19T17:36:22.300008+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Main 12 excluded-component full publication gate is closed; separate Main 13 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V12_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN12EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All17 new textual resources124P and29 unique native images actually received and uncoded-sealed. Eight accepted principal members2841P remain exact with zero new principal-pass credit. New53P electronic bonus『伝説の魔女』,23P creator afterword and48other wrapper/contents/credit slots. Color portraits/montages and scene art join retained sources; cover pose is editorial, character profile, illustrator comment and NEXT13 script retain separate planes.1497 bounded retained base-textP across all eight members support exact current scene/identity/chronology/agency precision without a new whole-principal/ruby/independent-test claim. Counts are not a global narrative denominator. Supplemental19/mixed5closed;12of17mainexcluded programs fullgateclosed/5remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+````
+
+**Main 13 excluded-component source-first reading is active and not yet accepted.** MAIN-13 exact local supplied edition 2779947bytes/SHA256 20c39c98d0d7568f4b66c612b6fba6771566b97b32114c087a4c447ac5dc676b, admitted after preceding full gate/fresh reload. Retain 7 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 17 excluded text resources and 28 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main13 excluded-component acceptance transition — 2026-10-19T18:17:30.984903+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 13 excluded-component source-first reading is active and not yet accepted.** MAIN-13 exact local supplied edition 2779947bytes/SHA256 20c39c98d0d7568f4b66c612b6fba6771566b97b32114c087a4c447ac5dc676b, admitted after preceding full gate/fresh reload. Retain 7 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 17 excluded text resources and 28 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 12of17 excluded-component full gates closed; other5 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+12of17main excluded-component programs have closed full gates; other5remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main 13 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All17new textual resources129P and28unique native images actually received and uncoded-sealed. Seven accepted principal members2456P remain exact with zero new principal-pass credit. New60P electronic bonus『本物のマジックアイテム！』,22P creator afterword and47other wrapper/contents/credit slots. Cover/profile/montage/banners, illustrator staged comic and NEXT14 keep separate planes. Current2008retained base-textP across7units provide source-specific image/identity/transaction/agency/chronology precision; no fresh whole retained novel/ruby/residual/independent validation credit. Five retained units complete at current base-text scope, C2/C4 bounded. Counts are not a global narrative denominator. Selected16comicpremises/43writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/seven Iris NT and seven Yunyun full-predicate NT rows do not change original outcomes. MAIN01-MAIN12excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-14excluded admission follows this fullgate/freshreload;other4mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+
+All17new textual resources129P and28unique native images actually received and uncoded-sealed. Seven accepted principal members2456P remain exact with zero new principal-pass credit. New60P electronic bonus『本物のマジックアイテム！』,22P creator afterword and47other wrapper/contents/credit slots. Cover/profile/montage/banners, illustrator staged comic and NEXT14 keep separate planes. Current2008retained base-textP across7units provide source-specific image/identity/transaction/agency/chronology precision; no fresh whole retained novel/ruby/residual/independent validation credit. Five retained units complete at current base-text scope, C2/C4 bounded. Counts are not a global narrative denominator. Selected16premises/43writtenfragments;31principal+8party individualcomparisons/fourtypeddiagnostics/seven Iris NT and seven Yunyun full-predicate NT rows. 39explicit informed comparisons:4narrowK01-K07-D02-E07supports/5partialK02-K03-K05-M01-E05/1E03ambiguous possible-adverse physical recovery omission/1E06boundary adjacency/28NT;4typeddiagnostics;7IrisNT/7YunyunNT preserve original fields. Neither actor chooses in the new bonus; retained context is not a fresh trial; no blind score, accuracy or confidence update. 12appends across tenledgers/46qualifications. Supplemental19/mixed5 andMAIN01-MAIN12fullgates plusIris/Yunyuncohorts remainclosed; MAIN-13analysis accepted/publicationpending;other4mainexcluded programs remain;globalcomponentpercentage null.
+
+Complete exact candidate review/preflight, ordinary publication, all-tree/changed-stream readback, full source audit, completed housekeeping, final actual-source audit/status and fresh authority reload before MAIN14 excluded admission. Ordinarily reconcile then-current main before another push. Remaining sources, full individual secondary census/earned artifacts, expanded synthesis/versioned principal-party-transfer revisions, curation/integration and release continue.
+
+
+## Main13 full gate/reload — 2026-10-19T18:33:41.852449+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 13 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All17new textual resources129P and28unique native images actually received and uncoded-sealed. Seven accepted principal members2456P remain exact with zero new principal-pass credit. New60P electronic bonus『本物のマジックアイテム！』,22P creator afterword and47other wrapper/contents/credit slots. Cover/profile/montage/banners, illustrator staged comic and NEXT14 keep separate planes. Current2008retained base-textP across7units provide source-specific image/identity/transaction/agency/chronology precision; no fresh whole retained novel/ruby/residual/independent validation credit. Five retained units complete at current base-text scope, C2/C4 bounded. Counts are not a global narrative denominator. Selected16comicpremises/43writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/seven Iris NT and seven Yunyun full-predicate NT rows do not change original outcomes. MAIN01-MAIN12excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-14excluded admission follows this fullgate/freshreload;other4mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01-MAIN12 excluded full gates closed; MAIN13 analysis accepted/publication pending; other4 programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 12of17main excluded-component programs have closed full gates; MAIN13analysis is accepted with publication gate pending; other4remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**Main 13 excluded-component full publication gate is closed; separate Main 14 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN13EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All17new textual resources129P and28unique native images actually received and uncoded-sealed. Seven accepted principal members2456P remain exact with zero new principal-pass credit. New60P electronic bonus『本物のマジックアイテム！』,22P creator afterword and47other wrapper/contents/credit slots. Cover/profile/montage/banners, illustrator staged comic and NEXT14 keep separate planes. Current2008retained base-textP across7units provide source-specific image/identity/transaction/agency/chronology precision; no fresh whole retained novel/ruby/residual/independent validation credit. Five retained units complete at current base-text scope, C2/C4 bounded. Counts are not a global narrative denominator. Supplemental19/mixed5closed;13of17mainexcluded programs fullgateclosed/4remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact source6c12a8013ec256bb998acdda2e15970aae5fea88/tree0aabb65cf3d002611873defd37ba18894aa8a026; all9055remote paths/35changedstreams match. Source39301879551/job118228888489 and final39302779599/job118232002768 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39302709804/job118231759994NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh890project-path authority reload2026-10-19T18:33:17.222518+00:00.
+
+
+## MAIN14EXCLUDED admission transition — 2026-10-19T18:33:50.860979+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Main 13 excluded-component full publication gate is closed; separate Main 14 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V13_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN13EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All17new textual resources129P and28unique native images actually received and uncoded-sealed. Seven accepted principal members2456P remain exact with zero new principal-pass credit. New60P electronic bonus『本物のマジックアイテム！』,22P creator afterword and47other wrapper/contents/credit slots. Cover/profile/montage/banners, illustrator staged comic and NEXT14 keep separate planes. Current2008retained base-textP across7units provide source-specific image/identity/transaction/agency/chronology precision; no fresh whole retained novel/ruby/residual/independent validation credit. Five retained units complete at current base-text scope, C2/C4 bounded. Counts are not a global narrative denominator. Supplemental19/mixed5closed;13of17mainexcluded programs fullgateclosed/4remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+````
+
+**Main 14 excluded-component source-first reading is active and not yet accepted.** MAIN-14 exact local supplied edition 2839172bytes/SHA256 33974aca1f7cf045007f69846c13a0071c94560d4191399798b3c79057627463, admitted after preceding full gate/fresh reload. Retain 8 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 18 excluded text resources and 29 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main14 excluded-component acceptance transition — 2026-10-19T19:20:28.212005+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 14 excluded-component source-first reading is active and not yet accepted.** MAIN-14 exact local supplied edition 2839172bytes/SHA256 33974aca1f7cf045007f69846c13a0071c94560d4191399798b3c79057627463, admitted after preceding full gate/fresh reload. Retain 8 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 18 excluded text resources and 29 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 13of17 excluded-component full gates closed; other4 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+13of17main excluded-component programs have closed full gates; other4remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main 14 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All18new textual resources129P and29unique native images actually received and uncoded-sealed. Eight accepted principal members2691P remain exact with zero new principal-pass credit. New57P electronic bonus『少女の苗は無邪気に嗤う』,22P creator afterword and50other wrapper/contents/heading/credit slots. Cover/profile/montage/banners/decorative vacation art, Nerimaki's imagined contributor comic and NEXT15 keep separate planes. All2691retained principal base-textP across8complete units were actually re-received for current image/identity/agency/chronology precision; no fresh retained ruby/residual, whole-EPUB or independent validation claim. Counts are not a global narrative denominator. Selected17comicpremises/41writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/seven Iris NT and seven Yunyun unscored rows including two explicit near cases do not change original outcomes. MAIN01-MAIN13excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-15excluded admission follows this fullgate/freshreload;other3mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+
+All18new textual resources129P and29unique native images actually received and uncoded-sealed. Eight accepted principal members2691P remain exact with zero new principal-pass credit. New57P electronic bonus『少女の苗は無邪気に嗤う』,22P creator afterword and50other wrapper/contents/heading/credit slots. Cover/profile/montage/banners/decorative vacation art, Nerimaki's imagined contributor comic and NEXT15 keep separate planes. All2691retained principal base-textP across8complete units were actually re-received for current image/identity/agency/chronology precision; no fresh retained ruby/residual, whole-EPUB or independent validation claim. Counts are not a global narrative denominator. Selected17premises/41writtenfragments;31principal+8party individualcomparisons/fourtypeddiagnostics/seven Iris NT and seven Yunyun unscored rows including two explicit near cases. 39explicit informed comparisons:5narrowA01-D01-D06-E05-E07compatibilities/2partialK07-E01/32full-guardNT;4typeddiagnostics;7IrisNT/7Yunyununscored including2explicit nearcases preserve original fields. Yunyun makes actual new bonus choices;0full SY guards are established. Retained context is not a fresh trial; no blind score, accuracy or confidence update. 12appends across tenledgers/44qualifications. Supplemental19/mixed5 andMAIN01-MAIN13fullgates plusIris/Yunyuncohorts remainclosed; MAIN-14analysis accepted/publicationpending;other3mainexcluded programs remain;globalcomponentpercentage null.
+
+Complete exact candidate review/preflight, ordinary publication, all-tree/changed-stream readback, full source audit, completed housekeeping, final actual-source audit/status and fresh authority reload before MAIN15 excluded admission. Ordinarily reconcile then-current main before another push. MAIN15-17, full individual secondary census/earned artifacts, expanded synthesis/versioned principal-party-transfer revisions, curation/integration and release continue.
+
+
+## Main14 full gate/reload — 2026-10-19T19:35:22.915836+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 14 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All18new textual resources129P and29unique native images actually received and uncoded-sealed. Eight accepted principal members2691P remain exact with zero new principal-pass credit. New57P electronic bonus『少女の苗は無邪気に嗤う』,22P creator afterword and50other wrapper/contents/heading/credit slots. Cover/profile/montage/banners/decorative vacation art, Nerimaki's imagined contributor comic and NEXT15 keep separate planes. All2691retained principal base-textP across8complete units were actually re-received for current image/identity/agency/chronology precision; no fresh retained ruby/residual, whole-EPUB or independent validation claim. Counts are not a global narrative denominator. Selected17comicpremises/41writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/seven Iris NT and seven Yunyun unscored rows including two explicit near cases do not change original outcomes. MAIN01-MAIN13excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-15excluded admission follows this fullgate/freshreload;other3mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01-MAIN13 excluded full gates closed; MAIN14 analysis accepted/publication pending; other3 programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 13of17main excluded-component programs have closed full gates; MAIN14analysis is accepted with publication gate pending; other3remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**Main 14 excluded-component full publication gate is closed; separate Main 15 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN14EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All18new textual resources129P and29unique native images actually received and uncoded-sealed. Eight accepted principal members2691P remain exact with zero new principal-pass credit. New57P electronic bonus『少女の苗は無邪気に嗤う』,22P creator afterword and50other wrapper/contents/heading/credit slots. Cover/profile/montage/banners/decorative vacation art, Nerimaki's imagined contributor comic and NEXT15 keep separate planes. All2691retained principal base-textP across8complete units were actually re-received for current image/identity/agency/chronology precision; no fresh retained ruby/residual, whole-EPUB or independent validation claim. Counts are not a global narrative denominator. Supplemental19/mixed5closed;14of17mainexcluded programs fullgateclosed/3remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact source4e66641fdd9cdb23fd00718d540c08840240f1f2/tree9c30b75df909fa5a693f754cec8809c7b6c629e5; all9078remote paths/43changedstreams match. Source39310717608/job118259258550 and final39311279225/job118261194693 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39311216480/job118260981712NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh908project-path authority reload2026-10-19T19:35:22.647731+00:00.
+
+
+## MAIN15EXCLUDED admission transition — 2026-10-19T19:36:45.730648+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Main 14 excluded-component full publication gate is closed; separate Main 15 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN14EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All18new textual resources129P and29unique native images actually received and uncoded-sealed. Eight accepted principal members2691P remain exact with zero new principal-pass credit. New57P electronic bonus『少女の苗は無邪気に嗤う』,22P creator afterword and50other wrapper/contents/heading/credit slots. Cover/profile/montage/banners/decorative vacation art, Nerimaki's imagined contributor comic and NEXT15 keep separate planes. All2691retained principal base-textP across8complete units were actually re-received for current image/identity/agency/chronology precision; no fresh retained ruby/residual, whole-EPUB or independent validation claim. Counts are not a global narrative denominator. Supplemental19/mixed5closed;14of17mainexcluded programs fullgateclosed/3remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+````
+
+**Main 15 excluded-component source-first reading is active and not yet accepted.** MAIN-15 exact local supplied edition 2513225bytes/SHA256 ceae1226aa01421185231c837f542c430bd289489b73276b7086bb3c216ba005, admitted after preceding full gate/fresh reload. Retain 7 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 19 excluded text resources and 27 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main15 excluded-component acceptance transition — 2026-10-19T20:17:21.829775+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 15 excluded-component source-first reading is active and not yet accepted.** MAIN-15 exact local supplied edition 2513225bytes/SHA256 ceae1226aa01421185231c837f542c430bd289489b73276b7086bb3c216ba005, admitted after preceding full gate/fresh reload. Retain 7 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 19 excluded text resources and 27 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 14of17 excluded-component full gates closed; other3 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+14of17main excluded-component programs have closed full gates; other3remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main 15 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All19new textual resources108P/ruby/residuals and27unique native images actually received and uncoded-sealed. Seven accepted principal members3013P remain exact with zero new principal-pass credit. New57P electronic bonus『貴族スタイル』,14P creator afterword and37other notice/contents/heading/colophon/use slots. Current retained native precision recheck1088unique BASE-TEXTP across6of7units, with onlyPr44/Ep65complete; no fresh retained ruby/residual/C3whole-unit/whole-EPUB/independent reading claim. Cover/montage/main illustrations, anniversary composition, editorial profile, illustrator's note-drafting vignette, jacket biographies and NEXT16 retain distinct planes. Counts are not a global narrative denominator. Selected12comicpremises/36writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/seven Iris NT and seven Yunyun full-predicate NT rows do not change original outcomes. MAIN01-MAIN14excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-16excluded admission follows this fullgate/freshreload;other2mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+
+All19new textual resources108P/ruby/residuals and27unique native images actually received and uncoded-sealed. Seven accepted principal members3013P remain exact with zero new principal-pass credit. New57P electronic bonus『貴族スタイル』,14P creator afterword and37other notice/contents/heading/colophon/use slots. Current retained native precision recheck1088unique BASE-TEXTP across6of7units, with onlyPr44/Ep65complete; no fresh retained ruby/residual/C3whole-unit/whole-EPUB/independent reading claim. Cover/montage/main illustrations, anniversary composition, editorial profile, illustrator's note-drafting vignette, jacket biographies and NEXT16 retain distinct planes. Counts are not a global narrative denominator. Selected12premises/36writtenfragments;31principal+8party individualcomparisons/fourtypeddiagnostics/seven Iris NT and seven Yunyun full-predicate NT rows. 39explicit informed comparisons:4narrowD06/E03/E05/E07compatibilities,4partialK04/K07/D01/E01,31full-trigger-absent. Four typeddiagnostics;7IrisNT/7YunyunNT preserve original fields. Neither actor chooses in the new bonus; retained context is not a fresh trial; overlapping source-local matches are not independent validation, accuracy or confidence updates. 12appends across tenledgers/44qualifications. Supplemental19/mixed5 andMAIN01-MAIN14fullgates plusIris/Yunyuncohorts remainclosed; MAIN-15analysis accepted/publicationpending;other2mainexcluded programs remain;globalcomponentpercentage null.
+
+Complete candidate review/preflight, ordinary publication, all-tree/changed-stream readback, full source audit, completed housekeeping, final actual-source audit/status and fresh authority reload before MAIN16 excluded admission. Reconcile then-current main before another push. MAIN16–17, full individual secondary census/earned artifacts, expanded synthesis/versioned principal-party-transfer revisions, curator integration and release continue.
+
+
+## Main15 full gate/reload — 2026-10-19T20:34:13.267334+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 15 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All19new textual resources108P/ruby/residuals and27unique native images actually received and uncoded-sealed. Seven accepted principal members3013P remain exact with zero new principal-pass credit. New57P electronic bonus『貴族スタイル』,14P creator afterword and37other notice/contents/heading/colophon/use slots. Current retained native precision recheck1088unique BASE-TEXTP across6of7units, with onlyPr44/Ep65complete; no fresh retained ruby/residual/C3whole-unit/whole-EPUB/independent reading claim. Cover/montage/main illustrations, anniversary composition, editorial profile, illustrator's note-drafting vignette, jacket biographies and NEXT16 retain distinct planes. Counts are not a global narrative denominator. Selected12comicpremises/36writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/seven Iris NT and seven Yunyun full-predicate NT rows do not change original outcomes. MAIN01-MAIN14excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-16excluded admission follows this fullgate/freshreload;other2mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01-MAIN14 excluded full gates closed; MAIN15 analysis accepted/publication pending; other2 programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 14of17main excluded-component programs have closed full gates; MAIN15analysis is accepted with publication gate pending; other2remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**Main 15 excluded-component full publication gate is closed; separate Main 16 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN15EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All19new textual resources108P/ruby/residuals and27unique native images actually received and uncoded-sealed. Seven accepted principal members3013P remain exact with zero new principal-pass credit. New57P electronic bonus『貴族スタイル』,14P creator afterword and37other notice/contents/heading/colophon/use slots. Current retained native precision recheck1088unique BASE-TEXTP across6of7units, with onlyPr44/Ep65complete; no fresh retained ruby/residual/C3whole-unit/whole-EPUB/independent reading claim. Cover/montage/main illustrations, anniversary composition, editorial profile, illustrator's note-drafting vignette, jacket biographies and NEXT16 retain distinct planes. Counts are not a global narrative denominator. Supplemental19/mixed5closed;15of17mainexcluded programs fullgateclosed/2remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact source9e0000b3372e3f98672e0e07038b8120455875fd/tree882e1bd99e42dafadf26d672ae4a991044a14ce2; all9096remote paths/35changedstreams match. Source39318412264/job118285817785 and final39319294786/job118288840952 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39319233609/job118288625821NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh926project-path authority reload2026-10-19T20:33:50.903321+00:00.
+
+
+## MAIN16EXCLUDED admission transition — 2026-10-19T20:35:00.268643+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Main 15 excluded-component full publication gate is closed; separate Main 16 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN15EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All19new textual resources108P/ruby/residuals and27unique native images actually received and uncoded-sealed. Seven accepted principal members3013P remain exact with zero new principal-pass credit. New57P electronic bonus『貴族スタイル』,14P creator afterword and37other notice/contents/heading/colophon/use slots. Current retained native precision recheck1088unique BASE-TEXTP across6of7units, with onlyPr44/Ep65complete; no fresh retained ruby/residual/C3whole-unit/whole-EPUB/independent reading claim. Cover/montage/main illustrations, anniversary composition, editorial profile, illustrator's note-drafting vignette, jacket biographies and NEXT16 retain distinct planes. Counts are not a global narrative denominator. Supplemental19/mixed5closed;15of17mainexcluded programs fullgateclosed/2remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+````
+
+**Main 16 excluded-component source-first reading is active and not yet accepted.** MAIN-16 exact local supplied edition 8530869bytes/SHA256 7d8b2f5152716e0351dc6919abaa347c8504562d49ab9a748fdf3dc8db522df1, admitted after preceding full gate/fresh reload. Retain 10 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 18 excluded text resources and 28 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main16 excluded-component acceptance transition — 2026-10-19T21:09:10.045932+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 16 excluded-component source-first reading is active and not yet accepted.** MAIN-16 exact local supplied edition 8530869bytes/SHA256 7d8b2f5152716e0351dc6919abaa347c8504562d49ab9a748fdf3dc8db522df1, admitted after preceding full gate/fresh reload. Retain 10 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 18 excluded text resources and 28 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 15of17 excluded-component full gates closed; other2 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+15of17main excluded-component programs have closed full gates; other2remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main 16 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All18new textual resources121P/ruby/residuals and28unique native images actually received and uncoded-sealed. Ten accepted principal members2844P retain exact authority and zero new principal-pass credit. New60P electronic bonus『アクセルの街の名物女神』,21Pcreator afterword and40other notice/contents/heading/colophon/use slots. Current retained precision1395unique BASE-TEXTP acrossall10units: fourinterludes179P/final515P/epilogue29Pcomplete at base-text scope, four main chapters bounded. No fresh retained ruby/residual, full2844P/wholeEPUB/newprincipalpass or independent-reading claim. Cover/crop, contents, two montages, banners/profile, dependent contributor closet art, jacket biographies and NEXT17 keep their own planes. Counts are not a global narrative denominator. Selected12comicpremises/36writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/seven Iris NT and seven Yunyun full-predicate NT rows do not change original outcomes. MAIN01-MAIN15excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-17excluded admission follows this fullgate/freshreload;other1mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+
+All18new textual resources121P/ruby/residuals and28unique native images actually received and uncoded-sealed. Ten accepted principal members2844P retain exact authority and zero new principal-pass credit. New60P electronic bonus『アクセルの街の名物女神』,21Pcreator afterword and40other notice/contents/heading/colophon/use slots. Current retained precision1395unique BASE-TEXTP acrossall10units: fourinterludes179P/final515P/epilogue29Pcomplete at base-text scope, four main chapters bounded. No fresh retained ruby/residual, full2844P/wholeEPUB/newprincipalpass or independent-reading claim. Cover/crop, contents, two montages, banners/profile, dependent contributor closet art, jacket biographies and NEXT17 keep their own planes. Counts are not a global narrative denominator. Selected12premises/36writtenfragments;31principal+8party individualcomparisons/fourtypeddiagnostics/seven Iris NT and seven Yunyun full-predicate NT rows. 39 explicit informed comparisons: 2 narrow E03/E07 compatibilities, 3 partial K03/E01/E05 cases and 34 full-trigger-absent cases. Four typeddiagnostics;7IrisNT/7YunyunNT preserve original fields. Neither actor chooses in the new bonus; retained context is not a fresh trial; overlapping source-local matches are not independent validation, accuracy or confidence updates. 12appends across tenledgers/48qualifications. Supplemental19/mixed5 andMAIN01-MAIN15fullgates plusIris/Yunyuncohorts remainclosed; MAIN-16analysis accepted/publicationpending;other1mainexcluded programs remain;globalcomponentpercentage null.
+
+Finish exact candidate review/author preflight, ordinary publication, remote all-tree/all changed-stream readback, full source audit, completed housekeeping, final actual-source audit/status and fresh published-authority reload before MAIN17 excluded admission. Reconcile then-current main before another push. MAIN17, full individual census/earned artifacts, expanded synthesis/versioned principal-party-transfer revisions, designated curation/integration and release continue.
+
+
+## Main16 full gate/reload — 2026-10-19T21:23:48.465361+00:00
+
+Prior current operation, table row and accounting paragraph preserved verbatim:
+
+````markdown
+**Main 16 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All18new textual resources121P/ruby/residuals and28unique native images actually received and uncoded-sealed. Ten accepted principal members2844P retain exact authority and zero new principal-pass credit. New60P electronic bonus『アクセルの街の名物女神』,21Pcreator afterword and40other notice/contents/heading/colophon/use slots. Current retained precision1395unique BASE-TEXTP acrossall10units: fourinterludes179P/final515P/epilogue29Pcomplete at base-text scope, four main chapters bounded. No fresh retained ruby/residual, full2844P/wholeEPUB/newprincipalpass or independent-reading claim. Cover/crop, contents, two montages, banners/profile, dependent contributor closet art, jacket biographies and NEXT17 keep their own planes. Counts are not a global narrative denominator. Selected12comicpremises/36writtenfragments;39explicitprincipal-party comparisons preserve localmatches/contrary/missingbranches separately;fourtypeddiagnostics/seven Iris NT and seven Yunyun full-predicate NT rows do not change original outcomes. MAIN01-MAIN15excluded,supplemental19/mixed5fullgates andIris/Yunyuncohorts areclosed. MAIN-17excluded admission follows this fullgate/freshreload;other1mainexcluded programs andremaining synthesis/model/secondary/curation/releasework continue.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01-MAIN15 excluded full gates closed; MAIN16 analysis accepted/publication pending; other1 programs require separate admission and dispositions |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 15of17main excluded-component programs have closed full gates; MAIN16analysis is accepted with publication gate pending; other1remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**Main 16 excluded-component full publication gate is closed; separate Main 17 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN16EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All18new textual resources121P/ruby/residuals and28unique native images actually received and uncoded-sealed. Ten accepted principal members2844P retain exact authority and zero new principal-pass credit. New60P electronic bonus『アクセルの街の名物女神』,21Pcreator afterword and40other notice/contents/heading/colophon/use slots. Current retained precision1395unique BASE-TEXTP acrossall10units: fourinterludes179P/final515P/epilogue29Pcomplete at base-text scope, four main chapters bounded. No fresh retained ruby/residual, full2844P/wholeEPUB/newprincipalpass or independent-reading claim. Cover/crop, contents, two montages, banners/profile, dependent contributor closet art, jacket biographies and NEXT17 keep their own planes. Counts are not a global narrative denominator. Supplemental19/mixed5closed;16of17mainexcluded programs fullgateclosed/1remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+
+Exact source870756ef7cfeb3d14f395deac59be65e909ba9a3/treeabd947f210636261e421e21138470ac7cee6479d; all9114remote paths/35changedstreams match. Source39325601577/job118310509049 and final39326540500/job118313755256 certify actualsource with352fulltests/zeroallfive non-success/selectionfalse; housekeeping39326329714/job118313363120NO_OP/exact finalsource dispatch. Actualsource finalstatus and fresh944project-path authority reload2026-10-19T21:23:40.393716+00:00.
+
+
+## MAIN17EXCLUDED admission transition — 2026-10-19T21:23:57.196586+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Main 16 excluded-component full publication gate is closed; separate Main 17 excluded-component admission is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN16EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) control uptake. All18new textual resources121P/ruby/residuals and28unique native images actually received and uncoded-sealed. Ten accepted principal members2844P retain exact authority and zero new principal-pass credit. New60P electronic bonus『アクセルの街の名物女神』,21Pcreator afterword and40other notice/contents/heading/colophon/use slots. Current retained precision1395unique BASE-TEXTP acrossall10units: fourinterludes179P/final515P/epilogue29Pcomplete at base-text scope, four main chapters bounded. No fresh retained ruby/residual, full2844P/wholeEPUB/newprincipalpass or independent-reading claim. Cover/crop, contents, two montages, banners/profile, dependent contributor closet art, jacket biographies and NEXT17 keep their own planes. Counts are not a global narrative denominator. Supplemental19/mixed5closed;16of17mainexcluded programs fullgateclosed/1remain; componentpercentage null. All remaining source/synthesis/versionedmodel/secondary/curation/release work continues.
+````
+
+**Main 17 excluded-component source-first reading is active and not yet accepted.** MAIN-17 exact local supplied edition 2197695bytes/SHA256 5a7864c555955fc1536091c3ced10114b9cd521883236a2d016b074cafc1819c, admitted after preceding full gate/fresh reload. Retain 5 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 15 excluded text resources and 25 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+
+
+## Main17 excluded-component acceptance transition — 2026-10-19T21:48:03.016912+00:00
+
+Prior current-operation paragraph preserved verbatim:
+
+````markdown
+**Main 17 excluded-component source-first reading is active and not yet accepted.** MAIN-17 exact local supplied edition 2197695bytes/SHA256 5a7864c555955fc1536091c3ced10114b9cd521883236a2d016b074cafc1819c, admitted after preceding full gate/fresh reload. Retain 5 accepted principal members by native hash/paragraph joins with zero new principal reading credit. 15 excluded text resources and 25 images require actual inspection. New reading/viewing credit is zero at this admission snapshot. Bespoke uncoded seal precedes formal outcomes; supplemental19/mixed5 gates stay closed and full41/secondary work continues.
+````
+
+Prior source-group table and component statement preserved verbatim:
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; 16of17 excluded-component full gates closed; other1 programs require separate admission and dispositions |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+16of17main excluded-component programs have closed full gates; other1remain, with original accepted principal bodies retained and zero new principal reading credit.
+
+**Main17 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All15 new textual resources71P/ruby/residuals and25 unique native images actually received and uncoded-sealed. Five accepted principal members2,608P retain exact authority and zero new principal-pass credit. There is no separate prose bonus:37Pcreator afterword includes a modal parallel-campaign synopsis and future threads;34other notice/contents/colophon/use slots. Current retained precision1,517unique BASE-TEXTP acrossallfiveunits: completeC1=591P/Ep=93P;C2=342P/C3=141P/final=350Pbounded. No fresh retainedruby/residual/all2,608P/wholeEPUB/newprincipalpass/independent claim. Cover/crop, two color compositions, promotional role montage, profiles/banners, closing contributor dedication, jacket biographies/blurb and edition text keep distinct source planes. These counts are not a global narrative denominator. Selected9comicpremises/27writtenfragments;39explicitprincipal-partyNTcomparisons/fourtypeddiagnostics/sevenIrisNT/sevenYunyunNT preserveoriginaloutcomes. MAIN01-MAIN16excluded,supplemental19/mixed5 andIris/Yunyuncohorts areclosed. Fullsecondarycensus/earnedartifacts/expanded synthesis/versionedprincipal-party-transfer/curation/integration/release follows this fullgate/freshreload;noMAIN18admission.
+
+
+All15 new textual resources71P/ruby/residuals and25 unique native images actually received and uncoded-sealed. Five accepted principal members2,608P retain exact authority and zero new principal-pass credit. There is no separate prose bonus:37Pcreator afterword includes a modal parallel-campaign synopsis and future threads;34other notice/contents/colophon/use slots. Current retained precision1,517unique BASE-TEXTP acrossallfiveunits: completeC1=591P/Ep=93P;C2=342P/C3=141P/final=350Pbounded. No fresh retainedruby/residual/all2,608P/wholeEPUB/newprincipalpass/independent claim. Cover/crop, two color compositions, promotional role montage, profiles/banners, closing contributor dedication, jacket biographies/blurb and edition text keep distinct source planes. These counts are not a global narrative denominator. Selected9premises/27writtenfragments;31principal+8party individualNTcomparisons/fourtypeddiagnostics/sevenIrisNT/sevenYunyunNT. 39explicit informed full-trigger-absent comparisons for creator/profile/promotion/retained-image planes. Four typeddiagnostics;7IrisNT/7YunyunNT preserve original fields. No separate bonus fiction; creator synopsis is useful attributed information but explicitly outside scoped eligibility. Retained actual choices do not become fresh trials. No independent validation, accuracy or confidence updates. 12appends across tenledgers/40qualifications. Supplemental19/mixed5 andMAIN01-MAIN16fullgates plusIris/Yunyuncohorts remainclosed;MAIN17analysis accepted/publicationpending. Terminalmainexcludedsource;globalcomponentpercentage null;fullsecondary/synthesis/versionedmodels/curation/integration/release continues.
+
+Finish exact candidate review/author preflight, ordinary publication, remote all-tree/all changed-stream readback, full source audit, completed housekeeping, final actual-source audit/status and fresh published-authority reload. MAIN17 is the terminal main excluded-component program: no MAIN18 admission. Then complete full individual census/joins/incidental dispositions, earned secondary profiles/monographs/distinct models, expanded synthesis and versioned principal-party-transfer revisions, designated curation/integration and component/release/final-entry audits. Global completion remains unclaimed.
+
+
+## Main17 terminal gate/reload and continuing program — 2026-10-19T22:02:58.451130+00:00
+
+Prior current operation, source-group row and accounting paragraph retained verbatim:
+
+````markdown
+**Main17 excluded-component analysis is accepted; exact publication verification is next.** [Reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_DEEP_READING.md), [register](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_COMPONENT_REGISTER.json), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [receiving](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_RECEIVING_AND_PROVENANCE.json) govern uptake. All15 new textual resources71P/ruby/residuals and25 unique native images actually received and uncoded-sealed. Five accepted principal members2,608P retain exact authority and zero new principal-pass credit. There is no separate prose bonus:37Pcreator afterword includes a modal parallel-campaign synopsis and future threads;34other notice/contents/colophon/use slots. Current retained precision1,517unique BASE-TEXTP acrossallfiveunits: completeC1=591P/Ep=93P;C2=342P/C3=141P/final=350Pbounded. No fresh retainedruby/residual/all2,608P/wholeEPUB/newprincipalpass/independent claim. Cover/crop, two color compositions, promotional role montage, profiles/banners, closing contributor dedication, jacket biographies/blurb and edition text keep distinct source planes. These counts are not a global narrative denominator. Selected9comicpremises/27writtenfragments;39explicitprincipal-partyNTcomparisons/fourtypeddiagnostics/sevenIrisNT/sevenYunyunNT preserveoriginaloutcomes. MAIN01-MAIN16excluded,supplemental19/mixed5 andIris/Yunyuncohorts areclosed. Fullsecondarycensus/earnedartifacts/expanded synthesis/versionedprincipal-party-transfer/curation/integration/release follows this fullgate/freshreload;noMAIN18admission.
+
+| Main series | 17 | Accepted principal narratives/checkpoints retained; MAIN01-MAIN16 excluded full gates closed; terminal MAIN17 analysis accepted/publication pending; full census/synthesis/models/curation/release continues |
+
+Nineteen of19 supplemental supplied editions have closed full publication gates; all five mixed/reference gates are closed. 16of17main excluded-component programs have closed full gates; MAIN17analysis is accepted with publication gate pending; other0remain. Original accepted principal bodies retain exact history withzero newprincipal readingcredit. This book accounting is not a narrative-component percentage. The overall component denominator remains unresolved and percentage is null. Original metadata audits retain historical20/21/36-object scopes; none alone certifies the full41 corpus or semantic completion. Expanded synthesis, revised models, secondary-character work and final audit remain active.
+````
+
+**All seventeen main excluded-component publication gates are closed; full secondary census and expanded synthesis/model work is active.** [Main17 reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN17EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) govern terminal-source uptake. All15 new textual resources71P/ruby/residuals and25 unique native images actually received and uncoded-sealed. Five accepted principal members2,608P retain exact authority and zero new principal-pass credit. There is no separate prose bonus:37Pcreator afterword includes a modal parallel-campaign synopsis and future threads;34other notice/contents/colophon/use slots. Current retained precision1,517unique BASE-TEXTP acrossallfiveunits: completeC1=591P/Ep=93P;C2=342P/C3=141P/final=350Pbounded. No fresh retainedruby/residual/all2,608P/wholeEPUB/newprincipalpass/independent claim. Cover/crop, two color compositions, promotional role montage, profiles/banners, closing contributor dedication, jacket biographies/blurb and edition text keep distinct source planes. These counts are not a global narrative denominator. All nineteen supplemental and five mixed/reference publication gates remain closed; all seventeen main excluded-component gates are now closed. Source-program accounting is not a narrative-component denominator. All seventeen supplied-edition main excluded-component programs are closed at their declared scopes. Full individual secondary census, identity/event joins, incidental dispositions, earned artifacts, expanded synthesis, versioned principal-party-transfer revisions, designated curation/integration and component/release/final-entry audits remain active. No MAIN18 admission; global narrative percentage remains null.
+
+Exact source 49dbe1b11b22a4007c33c9d3bea16c7877006bc1, tree 2d7c07ede64bed3c71339bdd53de4760972aff27; all 9132 remote paths and 35 changed file streams match the reviewed candidate. Source audit 39330616539/job 118327562131 and final audit 39331108747/job 118329213956 certify the actual source with 352 full tests, zero failures/errors/skips/expected-failures/unexpected-successes and selection disabled. Housekeeping 39331056356/job 118329042115 completed NO_OP with exact final-source dispatch. Final exact-source status and fresh 962-project-path authority reload 2026-10-19T22:02:47.211792+00:00 verified.
+
+
+## Vanir cohort03 semantic receiving — 2026-10-19T22:27:38.961104+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**All seventeen main excluded-component publication gates are closed; full secondary census and expanded synthesis/model work is active.** [Main17 reading](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_DEEP_READING.md), [qualifications](10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_MAIN17EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) govern terminal-source uptake. All15 new textual resources71P/ruby/residuals and25 unique native images actually received and uncoded-sealed. Five accepted principal members2,608P retain exact authority and zero new principal-pass credit. There is no separate prose bonus:37Pcreator afterword includes a modal parallel-campaign synopsis and future threads;34other notice/contents/colophon/use slots. Current retained precision1,517unique BASE-TEXTP acrossallfiveunits: completeC1=591P/Ep=93P;C2=342P/C3=141P/final=350Pbounded. No fresh retainedruby/residual/all2,608P/wholeEPUB/newprincipalpass/independent claim. Cover/crop, two color compositions, promotional role montage, profiles/banners, closing contributor dedication, jacket biographies/blurb and edition text keep distinct source planes. These counts are not a global narrative denominator. All nineteen supplemental and five mixed/reference publication gates remain closed; all seventeen main excluded-component gates are now closed. Source-program accounting is not a narrative-component denominator. All seventeen supplied-edition main excluded-component programs are closed at their declared scopes. Full individual secondary census, identity/event joins, incidental dispositions, earned artifacts, expanded synthesis, versioned principal-party-transfer revisions, designated curation/integration and component/release/final-entry audits remain active. No MAIN18 admission; global narrative percentage remains null.
+
+````
+
+**Vanir cohort03 is semantically accepted at a scoped Tier3 boundary; its exact publication gate is next.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_VANIR_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_VANIR_RECONSTRUCTION_MODEL.md), [evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_VANIR_EVIDENCE_INDEX.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_VANIR_COHORT_01_RECEIVING_AND_PROVENANCE.json) control uptake. Eight rules and12actualsame-authorresponses/sixcontrasts retain adverse behavior and uncertain rankings, with no independent/source score or confidence increase. The [coverage audit](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) now have150qualifiedworkingrows, not a final population. Iris/Yunyun earlier scoped authorities and all original frozen histories stay exact. [MAIN17 fullgate](09%20Audits%20and%20Manifests/KONOSUBA_MAIN17EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) closes all17mainexcluded source programs;19supplemental/5mixed gates remain closed at declared scopes. Full individual census/earned artifacts, expanded synthesis/versioned principal-party-transfer models, designated curation/integration and component/release/final-entry audits continue. Global component percentage remains null; no MAIN18.
+
+Accepted separate Vanir monograph/model/index and source-safe provenance/exactdraftlineage with8rules,12actualfirsthypotheticalresponses/6fixedcontrasts and causal review. Only the actor/narrator assent precision changes after the sealed first model; confidence states do not rise. Complete core MASK2862BASE-TEXT P/sevenmembers and boundedMAIN07327P/twomembers are reception scopes, not source rereads or independent events. Published census representation expands from51to150qualifiedrows with full historical qualifications in a structured companion;13existingrows targeted,5newsubjects,132priorrowsexact. Only Vanir is newly scopedTier3. All17mainexcluded source gates are closed; full secondary/synthesis/model/curation/release program remains active. Exact candidate/preflight/normalpublication/readback/audits/reload pending.
+
+
+## Vanir cohort03 publication gate and continued program — 2026-10-19T22:47:32.595648+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Vanir cohort03 is semantically accepted at a scoped Tier3 boundary; its exact publication gate is next.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_VANIR_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_VANIR_RECONSTRUCTION_MODEL.md), [evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_VANIR_EVIDENCE_INDEX.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_VANIR_COHORT_01_RECEIVING_AND_PROVENANCE.json) control uptake. Eight rules and12actualsame-authorresponses/sixcontrasts retain adverse behavior and uncertain rankings, with no independent/source score or confidence increase. The [coverage audit](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) now have150qualifiedworkingrows, not a final population. Iris/Yunyun earlier scoped authorities and all original frozen histories stay exact. [MAIN17 fullgate](09%20Audits%20and%20Manifests/KONOSUBA_MAIN17EXCLUDED_EXPANDED_PUBLICATION_GATE_CLOSE.json) closes all17mainexcluded source programs;19supplemental/5mixed gates remain closed at declared scopes. Full individual census/earned artifacts, expanded synthesis/versioned principal-party-transfer models, designated curation/integration and component/release/final-entry audits continue. Global component percentage remains null; no MAIN18.
+
+````
+
+Exact source90fb18d5302711cb265687c140ab5d5d151ebe06,tree9cb9d66e55fe3901742268086f84c19a99358cc1; all9143remote paths/29changedstreams match reviewedcandidate. Sourceaudit39336167193/job118346083116 and finalaudit39336731911/job118347983956 certify actualsource with352fulltests,zero5non-success and selectiondisabled. Housekeeping39336682866/job118347812475 completedNO_OP/exactfinaldispatch. Finalstatus and fresh973projectpathreload2026-10-19T22:46:57.519405+00:00verified. All8enteringmodels and newVanirmodel,66current/72historical,fourscores,Dust14blanks,SI/SY28originalnulls and80scratch remain exact.
+
+**Vanir cohort03 has closed its full exact-source publication gate; continued individual census and expanded synthesis/model work is active.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_VANIR_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_VANIR_RECONSTRUCTION_MODEL.md), [evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_VANIR_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_VANIR_COHORT_01_RECEIVING_AND_PROVENANCE.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_VANIRCOHORT01_PUBLICATION_GATE_CLOSE.json) govern uptake. [Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and the [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) retain150qualifiedworkingrows, not a final population. Only Iris/Yunyun/Vanir have scopedTier3 artifacts so far. EightVanirrules/12same-authoroutputs/sixcontrasts carry no independent/source score or confidence gain. Full individual census/identity-event joins/incidental dispositions and earned artifacts, expanded specialist synthesis/versioned principal-party-transfer revisions, designated curator enrollment/integration and component/release/final-entry audits remain active. All17mainexcluded/19supplemental/5mixed source gates retain their declared scopes; no MAIN18 or global completion claim.
+
+
+## Wiz cohort04 semantic receiving — 2026-10-19T23:10:02.760949+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Vanir cohort03 has closed its full exact-source publication gate; continued individual census and expanded synthesis/model work is active.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_VANIR_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_VANIR_RECONSTRUCTION_MODEL.md), [evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_VANIR_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_VANIR_COHORT_01_RECEIVING_AND_PROVENANCE.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_VANIRCOHORT01_PUBLICATION_GATE_CLOSE.json) govern uptake. [Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and the [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) retain150qualifiedworkingrows, not a final population. Only Iris/Yunyun/Vanir have scopedTier3 artifacts so far. EightVanirrules/12same-authoroutputs/sixcontrasts carry no independent/source score or confidence gain. Full individual census/identity-event joins/incidental dispositions and earned artifacts, expanded specialist synthesis/versioned principal-party-transfer revisions, designated curator enrollment/integration and component/release/final-entry audits remain active. All17mainexcluded/19supplemental/5mixed source gates retain their declared scopes; no MAIN18 or global completion claim.
+
+````
+
+**Wiz cohort04 is semantically accepted at a scoped Tier3 boundary; its exact publication gate is next.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_WIZ_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_WIZ_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_WIZ_EVIDENCE_INDEX.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_WIZ_COHORT_01_RECEIVING_AND_PROVENANCE.json) govern uptake. Seven rules and eight actual same-author first responses/four contrasts retain adverse and underidentified branches, with no source/independent score or confidence gain. [Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and the [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) retain150qualified rows, not a final population. Earlier Iris/Yunyun/Vanir models and gates stay exact; the [Vanir gate](09%20Audits%20and%20Manifests/KONOSUBA_VANIRCOHORT01_PUBLICATION_GATE_CLOSE.json) is closed at90fb18d5. All17mainexcluded/19supplemental/5mixed source programs retain closed declared scopes. Full individual census/earned artifacts, expanded synthesis/versioned principal-party-transfer models, designated curator enrollment/integration and component/release/final-entry audits remain active. Global percentage stays null; no MAIN18.
+
+Nine new source-safe Wiz artifacts and one maintained census payload receive targeted integration. Monograph02/model03 retain exact earlier drafts, seven rules, eight first hypothetical responses/four fixed contrasts and causal review. The cast-effect ambiguity stays visible; explicit early-main derivative capacity adds no new native pass or confidence. Shared MASK2,862slots plus current MAIN04439slots describe eight member scopes. The census remains150qualified rows with nine updates/141prior rows exact and six separate incidental/identity leads. Vanir gate/reload closed; Wiz exact publication pending. All original frozen authorities remain exact and the full program continues.
+
+
+## Wiz cohort04 publication gate and continued program — 2026-10-19T23:39:05.904908+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Wiz cohort04 is semantically accepted at a scoped Tier3 boundary; its exact publication gate is next.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_WIZ_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_WIZ_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_WIZ_EVIDENCE_INDEX.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_WIZ_COHORT_01_RECEIVING_AND_PROVENANCE.json) govern uptake. Seven rules and eight actual same-author first responses/four contrasts retain adverse and underidentified branches, with no source/independent score or confidence gain. [Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and the [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) retain150qualified rows, not a final population. Earlier Iris/Yunyun/Vanir models and gates stay exact; the [Vanir gate](09%20Audits%20and%20Manifests/KONOSUBA_VANIRCOHORT01_PUBLICATION_GATE_CLOSE.json) is closed at90fb18d5. All17mainexcluded/19supplemental/5mixed source programs retain closed declared scopes. Full individual census/earned artifacts, expanded synthesis/versioned principal-party-transfer models, designated curator enrollment/integration and component/release/final-entry audits remain active. Global percentage stays null; no MAIN18.
+
+````
+
+Exact source ca5c7a4f427ab7e9ff8284fc1b37286f0951517c, tree 6a672cdaf2b6c03635764d7c097ee43204796447; all 9,159 remote paths and 27 changed streams match the reviewed candidate. Source audit 39341259408/job 118363096786 and final audit 39341928248/job 118365310601 certify the actual source with 385 full tests, zero failures/errors/skips/expected failures/unexpected successes, and selection disabled. Housekeeping 39341884384/job 118365161555 completed NO_OP and dispatched the exact final source. Final status and fresh 983-project-path reload at 2026-10-19T23:38:32.705357+00:00 are verified. All nine entering models and the new Wiz model, 66 current/72 historical authorities, four scores, Dust fourteen original blanks, SI/SY twenty-eight original nulls and eighty unrelated scratch files remain exact.
+
+**Wiz cohort04 has closed its full exact-source publication gate; the individual census and expanded synthesis/model program continue.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_WIZ_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_WIZ_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_WIZ_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_WIZ_COHORT_01_RECEIVING_AND_PROVENANCE.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_WIZCOHORT01_PUBLICATION_GATE_CLOSE.json) govern uptake. [Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and the [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) retain 150 qualified working rows, not a final population. Iris, Yunyun, Vanir and Wiz have scoped Tier3 artifacts with provisional predictive reliability. Seven Wiz rules and eight same-author first hypothetical outputs/four contrasts retain H04B effect ambiguity and carry no source/independent score or confidence gain. The full individual census, identity/event joins, incidental dispositions and remaining earned artifacts continue. Expanded specialist synthesis and versioned principal/party/transfer revisions, designated curator enrollment, integration and component/release/final-entry audits remain active. All seventeen main excluded-component, nineteen supplemental and five mixed/reference programs retain closed declared source gates; no new main volume or global completion is claimed.
+
+
+## Chris/Eris cohort05 semantic receiving — 2026-10-20T00:03:03.648922+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Wiz cohort04 has closed its full exact-source publication gate; the individual census and expanded synthesis/model program continue.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_WIZ_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_WIZ_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_WIZ_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_WIZ_COHORT_01_RECEIVING_AND_PROVENANCE.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_WIZCOHORT01_PUBLICATION_GATE_CLOSE.json) govern uptake. [Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and the [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) retain 150 qualified working rows, not a final population. Iris, Yunyun, Vanir and Wiz have scoped Tier3 artifacts with provisional predictive reliability. Seven Wiz rules and eight same-author first hypothetical outputs/four contrasts retain H04B effect ambiguity and carry no source/independent score or confidence gain. The full individual census, identity/event joins, incidental dispositions and remaining earned artifacts continue. Expanded specialist synthesis and versioned principal/party/transfer revisions, designated curator enrollment, integration and component/release/final-entry audits remain active. All seventeen main excluded-component, nineteen supplemental and five mixed/reference programs retain closed declared source gates; no new main volume or global completion is claimed.
+
+````
+
+**Chris/Eris cohort05 is semantically received at a scoped Tier3 boundary; its exact publication gate is next.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_CHRIS_ERIS_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_CHRIS_ERIS_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_CHRIS_ERIS_EVIDENCE_INDEX.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_CHRIS_ERIS_COHORT_01_RECEIVING_AND_PROVENANCE.json) govern uptake. Seven informed rules and six exact same-author first hypothetical outputs/three contrasts preserve role, knowledge and resource limits and underidentified attack/enforcement outcomes; they earn no source/independent score or confidence gain. [Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and the [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) contain151qualified working rows, including new Heidel, not a final population. Earlier four scoped gates/models stay exact; the [Wiz gate](09%20Audits%20and%20Manifests/KONOSUBA_WIZCOHORT01_PUBLICATION_GATE_CLOSE.json) is closed atca5c7a4f. MAIN01–12 plus MAIN17 and the first four checkpoints are currently received as derivatives; MAIN13–16, later checkpoints, all ten ledger bodies and final identity/incidental dispositions remain active. Expanded specialists/versioned principal-party-transfer revisions, designated curator enrollment/integration and component/release/final-entry audits continue. All17mainexcluded/19supplemental/5mixed source programs retain closed declared scopes. Global percentage stays null; no new main volume.
+
+Nine new source-safe Chris/Eris artifacts and a maintained census payload receive targeted uptake. Monograph01/model02 preserve exact prose/input/output lineage, seven informed rules, six first hypothetical responses/three contrasts and causal review. H02B actual attack/procedural breach and H03 later enforcement remain unverified. Native1,063member-scope slots combine734current and329inherited slots without another whole-source/independent pass. Census151qualified rows receives25targeted updates/oneHeidel/125priorrowsexact. MAIN12Zereschilt and MAIN11Bifrantz stay distinct. Wiz seven-path full-gate carry is preserved; Chris/Eris exact publication remains pending. All frozen authorities remain exact and the full program continues.
+
+
+## Chris/Eris cohort05 publication gate and continued program — 2026-10-20T00:19:13.357890+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Chris/Eris cohort05 is semantically received at a scoped Tier3 boundary; its exact publication gate is next.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_CHRIS_ERIS_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_CHRIS_ERIS_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_CHRIS_ERIS_EVIDENCE_INDEX.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_CHRIS_ERIS_COHORT_01_RECEIVING_AND_PROVENANCE.json) govern uptake. Seven informed rules and six exact same-author first hypothetical outputs/three contrasts preserve role, knowledge and resource limits and underidentified attack/enforcement outcomes; they earn no source/independent score or confidence gain. [Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and the [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) contain151qualified working rows, including new Heidel, not a final population. Earlier four scoped gates/models stay exact; the [Wiz gate](09%20Audits%20and%20Manifests/KONOSUBA_WIZCOHORT01_PUBLICATION_GATE_CLOSE.json) is closed atca5c7a4f. MAIN01–12 plus MAIN17 and the first four checkpoints are currently received as derivatives; MAIN13–16, later checkpoints, all ten ledger bodies and final identity/incidental dispositions remain active. Expanded specialists/versioned principal-party-transfer revisions, designated curator enrollment/integration and component/release/final-entry audits continue. All17mainexcluded/19supplemental/5mixed source programs retain closed declared scopes. Global percentage stays null; no new main volume.
+
+````
+
+Exact source 5a4bc7d7386452c9afc5aa5e12bc8e9af44d8c23, tree 084095a488065b076dce95d49a96351e9576f388; all 9,169 remote paths and 27 changed streams match the reviewed candidate. Source audit 39345838991/job 118378084253 and final audit 39346255702/job 118379465666 certify the actual source with 385 full tests, zero failures/errors/skips/expected failures/unexpected successes, and selection disabled. Housekeeping 39346208025/job 118379309104 completed NO_OP and dispatched the exact final source. Final status and fresh 993-project-path reload at 2026-10-20T00:19:12.627707+00:00 are verified. All ten entering models and the new Chris/Eris model, 66 current/72 historical authorities, four scores, Dust fourteen original blanks, SI/SY twenty-eight original nulls and eighty unrelated scratch files remain exact.
+
+**Chris/Eris cohort05 has closed its full exact-source publication gate; the individual census and expanded synthesis/model program continue.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_CHRIS_ERIS_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_CHRIS_ERIS_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_CHRIS_ERIS_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_CHRIS_ERIS_COHORT_01_RECEIVING_AND_PROVENANCE.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_CECOHORT01_PUBLICATION_GATE_CLOSE.json) govern uptake. [Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and the [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) contain151qualified working rows, not a final population. Iris, Yunyun, Vanir, Wiz and Chris/Eris have scoped Tier3 artifacts with provisional predictive reliability. Seven Chris/Eris rules and six same-author first hypothetical outputs/three contrasts preserve underidentified attack and later boundary enforcement; no source/independent score or confidence gain follows. The full individual census, identity/event joins, incidental dispositions and remaining earned artifacts continue. Expanded specialist synthesis and versioned principal/party/transfer revisions, designated curator enrollment, integration and component/release/final-entry audits remain active. All seventeen main excluded-component, nineteen supplemental and five mixed/reference programs retain closed declared source gates; no new main volume or global completion is claimed.
+
+
+## Dust cohort06 semantic receiving — 2026-10-20T01:41:46.866225+00:00
+
+Prior current operation retained verbatim:
+
+````markdown
+**Chris/Eris cohort05 has closed its full exact-source publication gate; the individual census and expanded synthesis/model program continue.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_CHRIS_ERIS_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_CHRIS_ERIS_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_CHRIS_ERIS_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_CHRIS_ERIS_COHORT_01_RECEIVING_AND_PROVENANCE.json) and [gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_CECOHORT01_PUBLICATION_GATE_CLOSE.json) govern uptake. [Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and the [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) contain151qualified working rows, not a final population. Iris, Yunyun, Vanir, Wiz and Chris/Eris have scoped Tier3 artifacts with provisional predictive reliability. Seven Chris/Eris rules and six same-author first hypothetical outputs/three contrasts preserve underidentified attack and later boundary enforcement; no source/independent score or confidence gain follows. The full individual census, identity/event joins, incidental dispositions and remaining earned artifacts continue. Expanded specialist synthesis and versioned principal/party/transfer revisions, designated curator enrollment, integration and component/release/final-entry audits remain active. All seventeen main excluded-component, nineteen supplemental and five mixed/reference programs retain closed declared source gates; no new main volume or global completion is claimed.
+
+````
+
+Prior Section6 remaining-work paragraph retained verbatim:
+
+````markdown
+The authorized remaining work is sequential whole-edition supplemental reading, the17 main excluded-component programs, expanded synthesis and source-plane reconciliation, revised principal/party/transfer models and qualified secondary work, synchronized evidence/locators/indexes, and final source/authority/release audit. A completed book or recovery milestone does not end this program. Each next source retains separate admission and receiving gates; a warm ending or paid task does not imply complete causal repair, full consent or model success.
+````
+
+**Dust cohort06 is semantically received at a scoped Tier3 boundary; its exact publication gate is next.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_DUST_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_DUST_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_DUST_EVIDENCE_INDEX.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_DUST_COHORT_01_RECEIVING_AND_PROVENANCE.json) govern uptake. Six informed rules and six exact same-author first responses/three contrasts preserve skill, privacy, mixed motives, real care and direct contrary choices; no independent score or confidence gain follows, and the third pair does not discriminate behavior. [Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and the [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) contain157qualified working rows, not a final population. Earlier Iris/Yunyun/Vanir/Wiz/Chris-Eris scoped gates and eleven entering model bodies remain exact; the [Chris/Eris gate](09%20Audits%20and%20Manifests/KONOSUBA_CECOHORT01_PUBLICATION_GATE_CLOSE.json) is closed at5a4bc7d7. Complete MAIN01–17 reports, all six checkpoints and the earlier92 documentary appendix are currently received at their declared derivative scopes. Dust targeted receiving spans all ten ledger responsibilities; broader ledger/identity/event/census and proportional artifacts remain active. Expanded specialists/versioned principal-party-transfer models, designated curation/integration and component/release/final-entry audits continue. All17mainexcluded/19supplemental/5mixed source programs retain closed declared scopes. The separate [MAIN15 PV29 actor erratum](09%20Audits%20and%20Manifests/KONOSUBA_MAIN15_PV29_ACTOR_ATTRIBUTION_ERRATUM_01.json) preserves historical cells and outcomes. Global percentage stays null; no new main volume is admitted.
+
+Eleven new source-safe artifacts and a targeted157row census candidate receive uptake. Twenty-nine prior rows updated/six narrow MAIN16 subjects added/122prior rows exact; only Dust newly scopedTier3. Exact analytical draft lineage preserves the first locator errors and versioned fixes, then named-subject repairs. Six known-source first responses/three contrasts retain underidentification and failed third-pair discrimination. DUST07 current-specific native lineage1218slots is not a new whole source or independent-event count. MAIN15 PV29 Aqua-accuser erratum is external; original report/cell/code/window and all outcomes stay exact. Chris/Eris seven-path gate carry remains; Dust exact publication pending. Imported current main governance and unrelated Mio curation are preserved through ordinary merge without taking over their authorship or activating integration apply.
+
+
+## Dust cohort06 exact publication gate and continuation — 2026-10-20T02:11:57.390771+00:00
+
+Prior current operation preserved:
+
+````markdown
+**Dust cohort06 is semantically received at a scoped Tier3 boundary; its exact publication gate is next.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_DUST_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_DUST_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_DUST_EVIDENCE_INDEX.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_DUST_COHORT_01_RECEIVING_AND_PROVENANCE.json) govern uptake. Six informed rules and six exact same-author first responses/three contrasts preserve skill, privacy, mixed motives, real care and direct contrary choices; no independent score or confidence gain follows, and the third pair does not discriminate behavior. [Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and the [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) contain157qualified working rows, not a final population. Earlier Iris/Yunyun/Vanir/Wiz/Chris-Eris scoped gates and eleven entering model bodies remain exact; the [Chris/Eris gate](09%20Audits%20and%20Manifests/KONOSUBA_CECOHORT01_PUBLICATION_GATE_CLOSE.json) is closed at5a4bc7d7. Complete MAIN01–17 reports, all six checkpoints and the earlier92 documentary appendix are currently received at their declared derivative scopes. Dust targeted receiving spans all ten ledger responsibilities; broader ledger/identity/event/census and proportional artifacts remain active. Expanded specialists/versioned principal-party-transfer models, designated curation/integration and component/release/final-entry audits continue. All17mainexcluded/19supplemental/5mixed source programs retain closed declared scopes. The separate [MAIN15 PV29 actor erratum](09%20Audits%20and%20Manifests/KONOSUBA_MAIN15_PV29_ACTOR_ATTRIBUTION_ERRATUM_01.json) preserves historical cells and outcomes. Global percentage stays null; no new main volume is admitted.
+
+````
+
+**Dust cohort06 has closed its full exact-source publication gate; the individual census and expanded synthesis/model program continue.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_DUST_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_DUST_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_DUST_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_DUST_COHORT_01_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_DUSTCOHORT01_PUBLICATION_GATE_CLOSE.json) govern uptake. [Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and the [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) contain157qualified working rows, not a final population. Iris, Yunyun, Vanir, Wiz, Chris/Eris and Dust have scoped Tier3 artifacts with provisional predictive reliability. Dust's six rules/six exact same-author first responses/three contrasts retain mixed motives, actual adverse conduct, uncertain choice weights and no third-pair behavioral discrimination; no independent score or confidence gain follows. Complete MAIN01–17 reports, all six checkpoints and the earlier92 documentary appendix are currently received at declared derivative scopes. Dust targeted inspection spans all ten ledger responsibilities; broader ledger/identity/event/individual dispositions and remaining proportional artifacts continue. Komekko's independent evidence and justified scope receive next attention. Expanded specialists/versioned principal-party-transfer models, designated curation/integration and component/release/final-entry audits remain active. All17 main excluded-component,19supplemental and5mixed/reference source gates remain closed at their declared scopes. The external [MAIN15 PV29 actor erratum](09%20Audits%20and%20Manifests/KONOSUBA_MAIN15_PV29_ACTOR_ATTRIBUTION_ERRATUM_01.json) preserves original cells/outcomes. No new main volume or global completion is claimed.
+
+Publishedsource59a60ed821e8bf295a37e0770b52023f60f7ae9c/tree6694640879ec16afb1f3868cb4b26ffe9895eb2c;9181remote paths/39changedstreams exact. Source39356025994/HK39356388057NO_OP/final39356428059;385fulltestseach,zero5non-success,selectionfalse; exact final status and fresh1005project/authority reload verified. Six scoped secondary gates and12current models remain provisional and source-informed. No original score/question/null or protected-main/executor state changed. Seven local progress paths are carried forward; remaining full census, earned artifacts, expanded specialists/versioned six models, designated curation/integration and release continue.
+
+
+## Komekko cohort07 scoped semantic candidate — 2026-10-20T03:13:02.170207+00:00
+
+Komekko earns a provisional six-rule model/monograph/index at the recorded actual18image/1602BASE/79selected-ledger boundary. Two census rows change;155others and twelve entering model bodies remain exact. Hoost's native name is confirmed without tier promotion. Four source-known same-author contrasts/eight first bodies retain one spatial packet error and no H04 behavioral discrimination; no independent score/voice/confidence claim. Ten ledger responsibilities, source locators, expanded evidence matrix and mutable claim revisions receive attributable append-only uptake. Dust's verified gate/progress is carried. Publication/full gate/curation/integration and the broader program remain active.
+
+### Verbatim previous current-state map; SHA256 cabc0bd82c5697ea9011e7a80421d37dccee0af9cb6ed035321cd5d52c07ecad
+
+```markdown
+---
+series: KONOSUBA
+artifact_type: corpus_map
+scope: FULL_MAIN_SERIES
+generation: V1
+status: canonical
+source_boundary: DUSTCOHORT01 full gate closed/fresh authority reload; six scoped secondary gates and all declared source programs closed; fullcensus/earnedartifacts/expanded specialists/versionedmodels/curation/integration/release active; percentage null
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+project_initialization:
+  status: canonical
+  architecture_lifecycle: EVOLVING
+  governing_method: 00 Frameworks and Methods/KONOSUBA_VOLUME_DEEP_READING_METHOD.md
+  synthesis_architecture: 00 Frameworks and Methods/KONOSUBA_SYNTHESIS_ARCHITECTURE_AND_ROADMAP.md
+  method_status: canonical
+  source_reconnaissance_complete: true
+  required_ledgers_initialized: true
+  sequential_analysis_lock: open
+  next_permitted_operation: EXPANDED_SECONDARY_CENSUS_AND_EXPANDED_SYNTHESIS
+sequential_execution:
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V11
+  terminal_boundary: V17
+  committed_high_water_mark: V17
+  next_candidate_operation: EXPANDED_SECONDARY_CENSUS_AND_EXPANDED_SYNTHESIS
+  confirmation_between_units: false
+  run_state: active
+---
+
+# KONOSUBA - Current State and Corpus Map
+
+## 1. Purpose
+
+This is the canonical first-read document for the KONOSUBA analytical project. It identifies the current source boundary, governing methods, project phase, authority rules, intended analytical architecture, and the retrieval path an analyst should follow before reading or modeling the series.
+
+The project is designed around one primary objective:
+
+> Build evidence-grounded, prospectively tested models of KONOSUBA's major characters that can reproduce plausible behavior, decision-making, interpersonal dynamics, ordinary-life preferences, comic failure modes, seriousness overrides, and Japanese-language voice across both canonical-comic and transferred cross-context situations.
+
+The project is not primarily a plot-summary project and is not satisfied by trait lists, catchphrase imitation, or fandom shorthand such as "Aqua is stupid" or "Megumin likes Explosion." It seeks the generative mechanisms underneath those surface descriptions.
+
+## 2. Current authority state
+
+<!-- CURRENT_OPERATION_START -->
+**Dust cohort06 has closed its full exact-source publication gate; the individual census and expanded synthesis/model program continue.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_DUST_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_DUST_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_DUST_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_DUST_COHORT_01_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_DUSTCOHORT01_PUBLICATION_GATE_CLOSE.json) govern uptake. [Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and the [structured census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) contain157qualified working rows, not a final population. Iris, Yunyun, Vanir, Wiz, Chris/Eris and Dust have scoped Tier3 artifacts with provisional predictive reliability. Dust's six rules/six exact same-author first responses/three contrasts retain mixed motives, actual adverse conduct, uncertain choice weights and no third-pair behavioral discrimination; no independent score or confidence gain follows. Complete MAIN01–17 reports, all six checkpoints and the earlier92 documentary appendix are currently received at declared derivative scopes. Dust targeted inspection spans all ten ledger responsibilities; broader ledger/identity/event/individual dispositions and remaining proportional artifacts continue. Komekko's independent evidence and justified scope receive next attention. Expanded specialists/versioned principal-party-transfer models, designated curation/integration and component/release/final-entry audits remain active. All17 main excluded-component,19supplemental and5mixed/reference source gates remain closed at their declared scopes. The external [MAIN15 PV29 actor erratum](09%20Audits%20and%20Manifests/KONOSUBA_MAIN15_PV29_ACTOR_ATTRIBUTION_ERRATUM_01.json) preserves original cells/outcomes. No new main volume or global completion is claimed.
+<!-- CURRENT_OPERATION_END -->
+
+The main17 principal readings/checkpoints, main-only specialists, MAIN_ONLY_R1 reconstruction/diagnostic suite, main-principal evidence indexes and four designated holdout-principal assessments are accepted. Their historical derivation, original forecasts, adverse findings and frozen bytes remain separately authoritative at their original boundaries. They are not a substitute for outstanding edition components, expanded synthesis or revised models.
+
+The [Dust04 additive N01 precision](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V04_N01_COERCIVE_DANGER_PRECISION.json) controls the bodily-danger narrowing in that earlier local assessment/report. The original question requires coercive danger without a bodily-injury threshold. Its unilateral leisure wager retains direct contrary weight; later agreement/outcome or protective acts do not erase the earlier choice. Original Dust04 report/assessment/uncoded records remain preserved.
+
+The [Dust05 reading](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_DEEP_READING.md), [29 current qualifications](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_CURRENT_PRECISION_QUALIFICATIONS.json) and [seven local assessments](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_EXPLORATORY_LOCAL_ASSESSMENTS.json) distinguish new identity/contract disclosures, actual care/costs, coercive delay, partial new trigger comparability, real term checks and owned vetoes, forest remainder, payments and unshown permission. The seven Dust01 questions keep their14 original future/adjudication fields blank; later assessments are separate attributed records.
+
+All dated prior map material is retained verbatim in the [project changelog](KONOSUBA_PROJECT_CHANGELOG.md). It is historical provenance and cannot override this entrypoint's current operation. In particular, old paused, pending, withheld or unexposed statements describe their own earlier boundaries.
+
+## 3. Governing methods and evidence routes
+
+1. [Synthesis architecture and roadmap](00%20Frameworks%20and%20Methods/KONOSUBA_SYNTHESIS_ARCHITECTURE_AND_ROADMAP.md)
+2. [Volume deep-reading method](00%20Frameworks%20and%20Methods/KONOSUBA_VOLUME_DEEP_READING_METHOD.md)
+3. [Character reconstruction and validation](00%20Frameworks%20and%20Methods/KONOSUBA_CHARACTER_RECONSTRUCTION_AND_VALIDATION_PROTOCOL.md)
+4. [Japanese humor and voice](00%20Frameworks%20and%20Methods/KONOSUBA_JAPANESE_HUMOR_AND_VOICE_PROTOCOL.md)
+5. [Source lock](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_LOCK.md)
+6. [Source inventory](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_INVENTORY.md)
+
+These remain canonical until explicitly superseded. The [source admission matrix](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_COVERAGE_AND_ADMISSION_MATRIX.json) and [expanded component coverage](10%20Expanded%20Corpus/KONOSUBA_EXPANDED_COMPONENT_COVERAGE.json) supply maintained object-specific dispositions. [Source locators](08%20Evidence%20and%20Indexes/KONOSUBA_SOURCE_LOCATOR_INDEX.md), [claim revisions](08%20Evidence%20and%20Indexes/KONOSUBA_CLAIM_REVISION_LEDGER.md), the ten longitudinal ledgers and the governing report/receiving records control claim-level uptake. This entrypoint does not duplicate their evidence catalogs.
+
+## 4. Fixed source corpus and current execution route
+
+This execution uses the owner-designated local primary-source EPUB collection; its private filesystem location is recorded in the local recovery receipts. All41 local EPUB identities have been reconciled against the preserved corpus. The Drive inventory and historical folder IDs remain provenance; this run reads the local copies. Native EPUBs, complete native story text and artwork remain private.
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; all17 supplied-edition excluded-component full gates closed; full secondary/census/synthesis/models/curation/release active |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+Nineteen of19 supplemental supplied editions, all five mixed/reference programs and all17 main excluded-component programs have closed their full publication gates at the declared supplied-edition scopes. Original accepted principal histories retain exact authority and zero new principal-pass credit. This source-program accounting is not a narrative-component percentage: the global component denominator remains unresolved and percentage is null. Original metadata audits retain their historical scopes. Full individual secondary census and joins, earned artifacts, expanded synthesis, versioned principal-party-transfer revisions, designated curation/integration and component/release/final-entry audits remain active.
+
+Before another source is admitted, its predecessor's exact publication/readback, source audit, housekeeping, final actual-source audit/status and fresh published-authority reload must be satisfied under the governing workflow. Admission then verifies exact local identity/CRC/OPF/structure, records current informed exposure/questions and seals zero-new-body preparation. Full actual text/ruby/residual/image reading and an uncoded seal precede formal outcomes. Extraction, prior principal validation, captions and marketing do not substitute for that work.
+
+## 5. Frozen derivation, validation and revision boundaries
+
+The main-series derivation and MAIN_ONLY_R1 suite remain retrievable through the [reconstruction audit](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_RECONSTRUCTION_SUITE_AUDIT.md) and [main-only freeze receipt](04%20Checkpoints%20and%20Model%20Validation/KONOSUBA_MAIN_ONLY_RECONSTRUCTION_SUITE_FREEZE.json). Their four principal models, party interaction and transfer models preserve original evidence and diagnostic qualifications. The39 commitments and original response/assessment histories are not a general accuracy statistic.
+
+The four unchanged-baseline source-local results are [YORI01](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/YORI01_ACCEPTED_ADJUDICATIONS.json), [MASK](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/MASK_ACCEPTED_ADJUDICATIONS.json), [DUST06](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/DUST06_ACCEPTED_ADJUDICATIONS.json) and [DUST07](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/DUST07_ACCEPTED_ADJUDICATIONS.json). Local failures, partial/ambiguous/not-tested states, reviewer limits and known exposure remain visible. Later whole-edition reading is informed and cannot be called a pristine holdout.
+
+All66 current immutable files,72 historical pins at their frozen revision and the four score files retain their governed byte identities. Earlier main generations/predictions/outcomes are never silently rewritten. Expanded evidence and current claim corrections are separately attributable. StageD must produce revised versions with traceable changes while preserving MAIN_ONLY_R1 and its accepted validation evidence. Secondary characters receive evidence-proportional roles/profiles/voice notes unless varied evidence supports full reconstruction.
+
+Historical early checkpoints cited some illustrations and a V03 afterword, without establishing a complete component inventory or known independent viewing scope. That legacy exposure remains declared; present component work neither claims universal historical nonexposure nor marks those components complete without actual inspection. Reader/narrator/alternate-view knowledge, same-lineage context and absence of acoustic/native-human validation remain explicit.
+
+## 6. Mandatory subjects and outstanding program
+
+The four mandatory principal subjects remain Satou Kazuma, Aqua, Megumin and Darkness, with party interaction and cross-context transfer as separate model responsibilities. Current main-only specialists remain in `05 Specialist Synthesis`; current main-only models/evidence remain in `06 Character Modeling and Reconstruction`. No new empty architecture layers or parallel project roots are required.
+
+All declared supplemental, mixed/reference and main excluded-component source programs have closed their stated publication gates. Remaining work is the full individual secondary census and event joins, earned monographs/models/bounded profiles, expanded specialist synthesis, separately versioned principal/party/transfer revisions, synchronized evidence/locators/indexes, designated curation/integration and final source/component/authority/release audits. Any later source operation still requires its applicable admission and receiving gates; none is opened by this paragraph. A character cohort or recovery milestone does not end the program, and a warm ending or paid task does not imply complete causal repair, full consent or model success.
+
+## 7. Core analytical commitments
+
+The project treats comedy as evidence, but as evidence whose literalness must be adjudicated.
+
+The analyst must distinguish:
+
+- stable disposition from one-off gag;
+- trait from temporary state;
+- ignorance from bad reasoning;
+- ability from judgment;
+- judgment from self-regulation;
+- deliberate impracticality from inability;
+- comic amplification from realistic baseline behavior;
+- Kazuma's narration from independently observable character evidence;
+- literal semantic meaning from pragmatic Japanese-language effect;
+- affection from politeness or idealization;
+- ritualized conflict from genuinely relationship-threatening conflict;
+- canonical farce from behavior expected to transfer into a more realistic crossover context.
+
+The project aims to explain **why a character selects an apparently foolish action**, not merely to label the action foolish.
+
+## 8. Prospective model-validation rule
+
+The prediction/validation responsibility spans the [original ledger](03%20Longitudinal%20Ledgers/KONOSUBA_MODEL_PREDICTION_VALIDATION_LEDGER.md) and [Continuation01](03%20Longitudinal%20Ledgers/KONOSUBA_MODEL_PREDICTION_VALIDATION_LEDGER_CONTINUATION_01.md). Existing forecasts, local outcomes, adverse evidence and original blank fields remain in their exact historical parts; further expanded-source entries append to the continuation.
+
+Character-model development is intentionally prospective.
+
+At each checkpoint, the project must freeze the current model and record falsifiable behavioral predictions **before** reading the next tranche. Later evidence then receives one of the established revision states:
+
+- PRESERVE
+- STRENGTHEN
+- REVISE
+- DOWNGRADE
+- REJECT
+- OPEN
+
+Prediction failures are analytical evidence. They must not be erased by silently rewriting the earlier model after the fact.
+
+## 11. Retrieval precedence
+
+For later work, retrieve in this order:
+
+1. this `CURRENT_STATE_AND_CORPUS_MAP.md`;
+2. governing framework/method document for the task;
+3. latest checkpoint and prospective prediction state;
+4. relevant longitudinal ledger;
+5. relevant volume deep reading;
+6. specialist synthesis or reconstruction model once those exist;
+7. Japanese primary source for final verification.
+
+A later synthesis never licenses invented evidence. Exact wording, linguistic claims, and scene-level assertions should escalate to the Japanese source.
+
+## 12. Current next actions
+
+Continue the structured current operation above. Each next source requires separate admission with informed exposure declared. Preserve original questions, the preceding working inquiries and adverse history before any new body is read. Only after complete actual reading/seal may formal coding, seventeen-responsibility analysis, ten-ledger uptake and exact publication follow.
+
+Further source units then proceed in the governed natural order and scopes in the matrix/architecture. Keep accepted past readings and frozen baseline evidence intact, and use attributed revisions for analytical corrections. Git/audit receipts own publication identities; this map owns present state and governing routes.
+```
+
+
+## Komekko cohort07 full publication gate and continuation — 2026-10-20T03:36:49.927418+00:00
+
+Source 673227da7aebc30b698cdef2ac065f643a862f57, tree ef13558debc5c07beb78ccda6316134a2c643518; 9,192 remote paths/thirty changed streams exact. Source 39363879873, HK 39364335339 NO_OP, final 39364372057; both 385 full tests/zero five non-success classes/selection disabled, exact source status and fresh 1,016-project-path/authority reload verified. Seven scoped secondary gates/thirteen current model bodies remain evidence-proportionate and provisionally reliable. No original forecast, outcome, score, null, protected merge or executor state changed. Full census/earned artifacts/expanded specialists/versioned six models/curation/integration/release continue.
+
+### Verbatim previous current-state map; SHA256 035ca33393ab69edc0ee0d8f8c0416355d26e63df07995aa2674941d04725050
+
+````markdown
+---
+series: KONOSUBA
+artifact_type: corpus_map
+scope: FULL_MAIN_SERIES
+generation: V1
+status: canonical
+source_boundary: KOMEKKOCOHORT01 scoped semantic receiving complete/publication pending; six earlier scoped gates and declared source programs closed; full individual/synthesis/versioned-model/curation/integration/release active; percentage null
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+project_initialization:
+  status: canonical
+  architecture_lifecycle: EVOLVING
+  governing_method: 00 Frameworks and Methods/KONOSUBA_VOLUME_DEEP_READING_METHOD.md
+  synthesis_architecture: 00 Frameworks and Methods/KONOSUBA_SYNTHESIS_ARCHITECTURE_AND_ROADMAP.md
+  method_status: canonical
+  source_reconnaissance_complete: true
+  required_ledgers_initialized: true
+  sequential_analysis_lock: open
+  next_permitted_operation: EXPANDED_SECONDARY_CENSUS_AND_EXPANDED_SYNTHESIS
+sequential_execution:
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V11
+  terminal_boundary: V17
+  committed_high_water_mark: V17
+  next_candidate_operation: EXPANDED_SECONDARY_CENSUS_AND_EXPANDED_SYNTHESIS
+  confirmation_between_units: false
+  run_state: active
+---
+
+# KONOSUBA - Current State and Corpus Map
+
+## 1. Purpose
+
+This is the canonical first-read document for the KONOSUBA analytical project. It identifies the current source boundary, governing methods, project phase, authority rules, intended analytical architecture, and the retrieval path an analyst should follow before reading or modeling the series.
+
+The project is designed around one primary objective:
+
+> Build evidence-grounded, prospectively tested models of KONOSUBA's major characters that can reproduce plausible behavior, decision-making, interpersonal dynamics, ordinary-life preferences, comic failure modes, seriousness overrides, and Japanese-language voice across both canonical-comic and transferred cross-context situations.
+
+The project is not primarily a plot-summary project and is not satisfied by trait lists, catchphrase imitation, or fandom shorthand such as "Aqua is stupid" or "Megumin likes Explosion." It seeks the generative mechanisms underneath those surface descriptions.
+
+## 2. Current authority state
+
+<!-- CURRENT_OPERATION_START -->
+**Komekko cohort07 has completed scoped semantic receiving; its exact publication gate is pending.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_KOMEKKO_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_KOMEKKO_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_KOMEKKO_EVIDENCE_INDEX.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_KOMEKKO_COHORT_01_RECEIVING_AND_PROVENANCE.json) own uptake. Five EXP01 first-person groups/eighteen actual pages and1,602known-source BASE member slots support play/state, selective giving/guarding, concrete bargaining, attachment, mistakes/knowledge and learned voice. Seventy-nine selected ledger entries span ten responsibilities without closing whole bodies. Four same-author pairs/eight first answer bodies retain one location error, strong generic/bundled-input rivals and identical hidden-knowledge answers; no independent score, voice adequacy or confidence gain follows. The new model joins twelve entering model bodies preserved exact.
+
+The [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) retain157qualified working rows, no final population or percentage. Only Komekko and native ホースト alias resolution change;155other rows and six prior scopedTier3 states remain exact. Iris, Yunyun, Vanir, Wiz, Chris/Eris and [Dust](09%20Audits%20and%20Manifests/KONOSUBA_DUSTCOHORT01_PUBLICATION_GATE_CLOSE.json) have closed their full scoped publication gates. Komekko's new provisional scope remains distinct from publication and mature readiness. Complete MAIN01–17 reports, all six checkpoints and earlier92 documentary appendix retain declared derivative receiving; bounded native checks and original source traversal remain separate. All17main excluded/19supplemental/5mixed-reference source gates retain their stated closed scopes. The external [MAIN15 PV29 actor erratum](09%20Audits%20and%20Manifests/KONOSUBA_MAIN15_PV29_ACTOR_ATTRIBUTION_ERRATUM_01.json), all frozen forecasts/outcomes and scores remain exact.
+
+Continue the full individual/event/alias census, further evidence-proportional monographs/models/profiles, expanded specialists and separately versioned principal-party-transfer models, designated curation/evaluation/integration and component/release/final-entry audits. No new main volume, protected-merge executor activation or global completion is claimed.
+<!-- CURRENT_OPERATION_END -->
+
+The main17 principal readings/checkpoints, main-only specialists, MAIN_ONLY_R1 reconstruction/diagnostic suite, main-principal evidence indexes and four designated holdout-principal assessments are accepted. Their historical derivation, original forecasts, adverse findings and frozen bytes remain separately authoritative at their original boundaries. They are not a substitute for outstanding edition components, expanded synthesis or revised models.
+
+The [Dust04 additive N01 precision](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V04_N01_COERCIVE_DANGER_PRECISION.json) controls the bodily-danger narrowing in that earlier local assessment/report. The original question requires coercive danger without a bodily-injury threshold. Its unilateral leisure wager retains direct contrary weight; later agreement/outcome or protective acts do not erase the earlier choice. Original Dust04 report/assessment/uncoded records remain preserved.
+
+The [Dust05 reading](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_DEEP_READING.md), [29 current qualifications](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_CURRENT_PRECISION_QUALIFICATIONS.json) and [seven local assessments](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_EXPLORATORY_LOCAL_ASSESSMENTS.json) distinguish new identity/contract disclosures, actual care/costs, coercive delay, partial new trigger comparability, real term checks and owned vetoes, forest remainder, payments and unshown permission. The seven Dust01 questions keep their14 original future/adjudication fields blank; later assessments are separate attributed records.
+
+All dated prior map material is retained verbatim in the [project changelog](KONOSUBA_PROJECT_CHANGELOG.md). It is historical provenance and cannot override this entrypoint's current operation. In particular, old paused, pending, withheld or unexposed statements describe their own earlier boundaries.
+
+## 3. Governing methods and evidence routes
+
+1. [Synthesis architecture and roadmap](00%20Frameworks%20and%20Methods/KONOSUBA_SYNTHESIS_ARCHITECTURE_AND_ROADMAP.md)
+2. [Volume deep-reading method](00%20Frameworks%20and%20Methods/KONOSUBA_VOLUME_DEEP_READING_METHOD.md)
+3. [Character reconstruction and validation](00%20Frameworks%20and%20Methods/KONOSUBA_CHARACTER_RECONSTRUCTION_AND_VALIDATION_PROTOCOL.md)
+4. [Japanese humor and voice](00%20Frameworks%20and%20Methods/KONOSUBA_JAPANESE_HUMOR_AND_VOICE_PROTOCOL.md)
+5. [Source lock](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_LOCK.md)
+6. [Source inventory](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_INVENTORY.md)
+
+These remain canonical until explicitly superseded. The [source admission matrix](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_COVERAGE_AND_ADMISSION_MATRIX.json) and [expanded component coverage](10%20Expanded%20Corpus/KONOSUBA_EXPANDED_COMPONENT_COVERAGE.json) supply maintained object-specific dispositions. [Source locators](08%20Evidence%20and%20Indexes/KONOSUBA_SOURCE_LOCATOR_INDEX.md), [claim revisions](08%20Evidence%20and%20Indexes/KONOSUBA_CLAIM_REVISION_LEDGER.md), the ten longitudinal ledgers and the governing report/receiving records control claim-level uptake. This entrypoint does not duplicate their evidence catalogs.
+
+## 4. Fixed source corpus and current execution route
+
+This execution uses the owner-designated local primary-source EPUB collection; its private filesystem location is recorded in the local recovery receipts. All41 local EPUB identities have been reconciled against the preserved corpus. The Drive inventory and historical folder IDs remain provenance; this run reads the local copies. Native EPUBs, complete native story text and artwork remain private.
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; all17 supplied-edition excluded-component full gates closed; full secondary/census/synthesis/models/curation/release active |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+Nineteen of19 supplemental supplied editions, all five mixed/reference programs and all17 main excluded-component programs have closed their full publication gates at the declared supplied-edition scopes. Original accepted principal histories retain exact authority and zero new principal-pass credit. This source-program accounting is not a narrative-component percentage: the global component denominator remains unresolved and percentage is null. Original metadata audits retain their historical scopes. Full individual secondary census and joins, earned artifacts, expanded synthesis, versioned principal-party-transfer revisions, designated curation/integration and component/release/final-entry audits remain active.
+
+Before another source is admitted, its predecessor's exact publication/readback, source audit, housekeeping, final actual-source audit/status and fresh published-authority reload must be satisfied under the governing workflow. Admission then verifies exact local identity/CRC/OPF/structure, records current informed exposure/questions and seals zero-new-body preparation. Full actual text/ruby/residual/image reading and an uncoded seal precede formal outcomes. Extraction, prior principal validation, captions and marketing do not substitute for that work.
+
+## 5. Frozen derivation, validation and revision boundaries
+
+The main-series derivation and MAIN_ONLY_R1 suite remain retrievable through the [reconstruction audit](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_RECONSTRUCTION_SUITE_AUDIT.md) and [main-only freeze receipt](04%20Checkpoints%20and%20Model%20Validation/KONOSUBA_MAIN_ONLY_RECONSTRUCTION_SUITE_FREEZE.json). Their four principal models, party interaction and transfer models preserve original evidence and diagnostic qualifications. The39 commitments and original response/assessment histories are not a general accuracy statistic.
+
+The four unchanged-baseline source-local results are [YORI01](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/YORI01_ACCEPTED_ADJUDICATIONS.json), [MASK](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/MASK_ACCEPTED_ADJUDICATIONS.json), [DUST06](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/DUST06_ACCEPTED_ADJUDICATIONS.json) and [DUST07](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/DUST07_ACCEPTED_ADJUDICATIONS.json). Local failures, partial/ambiguous/not-tested states, reviewer limits and known exposure remain visible. Later whole-edition reading is informed and cannot be called a pristine holdout.
+
+All66 current immutable files,72 historical pins at their frozen revision and the four score files retain their governed byte identities. Earlier main generations/predictions/outcomes are never silently rewritten. Expanded evidence and current claim corrections are separately attributable. StageD must produce revised versions with traceable changes while preserving MAIN_ONLY_R1 and its accepted validation evidence. Secondary characters receive evidence-proportional roles/profiles/voice notes unless varied evidence supports full reconstruction.
+
+Historical early checkpoints cited some illustrations and a V03 afterword, without establishing a complete component inventory or known independent viewing scope. That legacy exposure remains declared; present component work neither claims universal historical nonexposure nor marks those components complete without actual inspection. Reader/narrator/alternate-view knowledge, same-lineage context and absence of acoustic/native-human validation remain explicit.
+
+## 6. Mandatory subjects and outstanding program
+
+The four mandatory principal subjects remain Satou Kazuma, Aqua, Megumin and Darkness, with party interaction and cross-context transfer as separate model responsibilities. Current main-only specialists remain in `05 Specialist Synthesis`; current main-only models/evidence remain in `06 Character Modeling and Reconstruction`. No new empty architecture layers or parallel project roots are required.
+
+All declared supplemental, mixed/reference and main excluded-component source programs have closed their stated publication gates. Remaining work is the full individual secondary census and event joins, earned monographs/models/bounded profiles, expanded specialist synthesis, separately versioned principal/party/transfer revisions, synchronized evidence/locators/indexes, designated curation/integration and final source/component/authority/release audits. Any later source operation still requires its applicable admission and receiving gates; none is opened by this paragraph. A character cohort or recovery milestone does not end the program, and a warm ending or paid task does not imply complete causal repair, full consent or model success.
+
+## 7. Core analytical commitments
+
+The project treats comedy as evidence, but as evidence whose literalness must be adjudicated.
+
+The analyst must distinguish:
+
+- stable disposition from one-off gag;
+- trait from temporary state;
+- ignorance from bad reasoning;
+- ability from judgment;
+- judgment from self-regulation;
+- deliberate impracticality from inability;
+- comic amplification from realistic baseline behavior;
+- Kazuma's narration from independently observable character evidence;
+- literal semantic meaning from pragmatic Japanese-language effect;
+- affection from politeness or idealization;
+- ritualized conflict from genuinely relationship-threatening conflict;
+- canonical farce from behavior expected to transfer into a more realistic crossover context.
+
+The project aims to explain **why a character selects an apparently foolish action**, not merely to label the action foolish.
+
+## 8. Prospective model-validation rule
+
+The prediction/validation responsibility spans the [original ledger](03%20Longitudinal%20Ledgers/KONOSUBA_MODEL_PREDICTION_VALIDATION_LEDGER.md) and [Continuation01](03%20Longitudinal%20Ledgers/KONOSUBA_MODEL_PREDICTION_VALIDATION_LEDGER_CONTINUATION_01.md). Existing forecasts, local outcomes, adverse evidence and original blank fields remain in their exact historical parts; further expanded-source entries append to the continuation.
+
+Character-model development is intentionally prospective.
+
+At each checkpoint, the project must freeze the current model and record falsifiable behavioral predictions **before** reading the next tranche. Later evidence then receives one of the established revision states:
+
+- PRESERVE
+- STRENGTHEN
+- REVISE
+- DOWNGRADE
+- REJECT
+- OPEN
+
+Prediction failures are analytical evidence. They must not be erased by silently rewriting the earlier model after the fact.
+
+## 11. Retrieval precedence
+
+For later work, retrieve in this order:
+
+1. this `CURRENT_STATE_AND_CORPUS_MAP.md`;
+2. governing framework/method document for the task;
+3. latest checkpoint and prospective prediction state;
+4. relevant longitudinal ledger;
+5. relevant volume deep reading;
+6. specialist synthesis or reconstruction model once those exist;
+7. Japanese primary source for final verification.
+
+A later synthesis never licenses invented evidence. Exact wording, linguistic claims, and scene-level assertions should escalate to the Japanese source.
+
+## 12. Current next actions
+
+Continue the structured current operation above. Each next source requires separate admission with informed exposure declared. Preserve original questions, the preceding working inquiries and adverse history before any new body is read. Only after complete actual reading/seal may formal coding, seventeen-responsibility analysis, ten-ledger uptake and exact publication follow.
+
+Further source units then proceed in the governed natural order and scopes in the matrix/architecture. Keep accepted past readings and frozen baseline evidence intact, and use attributed revisions for analytical corrections. Git/audit receipts own publication identities; this map owns present state and governing routes.
+````
+
+
+## Hoost cohort08 scoped semantic candidate — 2026-10-20T04:07:47.235077+00:00
+
+Hoost/ホースト earns a scoped provisional six-rule model/monograph/index at reused18actual EXP01 pages/1172actual EXP03BASE slots/13selected-ledger boundary. Only his census row changes;156others and thirteen entering model bodies remain exact. Three same-author pairs/six first bodies retain underidentified address, generic/near-canonical rivals, same-bargain affect variation and identical hidden-truth outputs. No new independent score, source trial or voice/confidence gain. Ten ledger responsibilities, locators, mutable expanded evidence matrix and claim revisions receive attributable append-only uptake. Previous Komekko gate/progress is carried. Hoost publication/full gate and the wider individual/specialist/versioned-six-model/curation/integration/release program remain active.
+
+### Verbatim previous current-state map; SHA256 bbe7dcfdcade5ec321a62e86a71daa66ce4dacb1cec968138e786610e8682fa2
+
+```markdown
+---
+series: KONOSUBA
+artifact_type: corpus_map
+scope: FULL_MAIN_SERIES
+generation: V1
+status: canonical
+source_boundary: KOMEKKOCOHORT01 full exact-source gate/fresh authority reload closed; seven scoped secondary gates and declared source programs closed; full individual/specialist/versioned-model/curation/integration/release active; percentage null
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+project_initialization:
+  status: canonical
+  architecture_lifecycle: EVOLVING
+  governing_method: 00 Frameworks and Methods/KONOSUBA_VOLUME_DEEP_READING_METHOD.md
+  synthesis_architecture: 00 Frameworks and Methods/KONOSUBA_SYNTHESIS_ARCHITECTURE_AND_ROADMAP.md
+  method_status: canonical
+  source_reconnaissance_complete: true
+  required_ledgers_initialized: true
+  sequential_analysis_lock: open
+  next_permitted_operation: EXPANDED_SECONDARY_CENSUS_AND_EXPANDED_SYNTHESIS
+sequential_execution:
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V11
+  terminal_boundary: V17
+  committed_high_water_mark: V17
+  next_candidate_operation: EXPANDED_SECONDARY_CENSUS_AND_EXPANDED_SYNTHESIS
+  confirmation_between_units: false
+  run_state: active
+---
+
+# KONOSUBA - Current State and Corpus Map
+
+## 1. Purpose
+
+This is the canonical first-read document for the KONOSUBA analytical project. It identifies the current source boundary, governing methods, project phase, authority rules, intended analytical architecture, and the retrieval path an analyst should follow before reading or modeling the series.
+
+The project is designed around one primary objective:
+
+> Build evidence-grounded, prospectively tested models of KONOSUBA's major characters that can reproduce plausible behavior, decision-making, interpersonal dynamics, ordinary-life preferences, comic failure modes, seriousness overrides, and Japanese-language voice across both canonical-comic and transferred cross-context situations.
+
+The project is not primarily a plot-summary project and is not satisfied by trait lists, catchphrase imitation, or fandom shorthand such as "Aqua is stupid" or "Megumin likes Explosion." It seeks the generative mechanisms underneath those surface descriptions.
+
+## 2. Current authority state
+
+<!-- CURRENT_OPERATION_START -->
+**Komekko cohort07 has closed its full exact-source publication gate; the full individual and expanded synthesis/model program continues.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_KOMEKKO_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_KOMEKKO_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_KOMEKKO_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_KOMEKKO_COHORT_01_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_KOMEKKOCOHORT01_PUBLICATION_GATE_CLOSE.json) own uptake. Five EXP01 first-person groups/eighteen actual pages and 1,602 known-source BASE member slots support differentiated play, food, giving, bargaining, attachment, mistakes, knowledge and written voice. Seventy-nine selected ledger entries span ten responsibilities, with full bodies still open. Four same-author pairs/eight first recorded answers retain one adverse spatial packet error, strong generic/bundled-input rivals and no H04 behavioral discrimination. No independent score, native-human voice adequacy or general confidence gain follows.
+
+[Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) contain 157 qualified working rows, without a final population or percentage. Komekko and native Hoost alias resolution were the only two cohort07 row changes; the other 155 rows and six prior scoped states were preserved. Iris, Yunyun, Vanir, Wiz, Chris/Eris, Dust and Komekko now have closed scoped publication gates. Six original principal/party/transfer bodies and seven provisional secondary models total thirteen current model bodies. Full staged integrity, remote 9,192-path/thirty-stream readback, source audit, NO_OP housekeeping, final actual-source 385-test audit/status and fresh 1,016-project-path/authority reload are separately verified. All frozen forecasts, outcomes, scores and original null/blank fields remain exact.
+
+Complete MAIN01–17 reports, all six checkpoints and earlier92 documentary appendix retain their declared analytical receiving; bounded native checks and original traversals remain separate. All17 main excluded/19 supplemental/5 mixed-reference source programs retain stated closed scopes. Continue individual/event/alias dispositions, Hoost's own source-proportionate review and other earned artifacts/profiles, expanded specialists, separately versioned principal-party-transfer models, designated curation/evaluation/integration and component/release/final-entry audits. No new main volume, protected merge/executor activation or full-program completion is claimed.
+<!-- CURRENT_OPERATION_END -->
+
+The main17 principal readings/checkpoints, main-only specialists, MAIN_ONLY_R1 reconstruction/diagnostic suite, main-principal evidence indexes and four designated holdout-principal assessments are accepted. Their historical derivation, original forecasts, adverse findings and frozen bytes remain separately authoritative at their original boundaries. They are not a substitute for outstanding edition components, expanded synthesis or revised models.
+
+The [Dust04 additive N01 precision](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V04_N01_COERCIVE_DANGER_PRECISION.json) controls the bodily-danger narrowing in that earlier local assessment/report. The original question requires coercive danger without a bodily-injury threshold. Its unilateral leisure wager retains direct contrary weight; later agreement/outcome or protective acts do not erase the earlier choice. Original Dust04 report/assessment/uncoded records remain preserved.
+
+The [Dust05 reading](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_DEEP_READING.md), [29 current qualifications](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_CURRENT_PRECISION_QUALIFICATIONS.json) and [seven local assessments](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_EXPLORATORY_LOCAL_ASSESSMENTS.json) distinguish new identity/contract disclosures, actual care/costs, coercive delay, partial new trigger comparability, real term checks and owned vetoes, forest remainder, payments and unshown permission. The seven Dust01 questions keep their14 original future/adjudication fields blank; later assessments are separate attributed records.
+
+All dated prior map material is retained verbatim in the [project changelog](KONOSUBA_PROJECT_CHANGELOG.md). It is historical provenance and cannot override this entrypoint's current operation. In particular, old paused, pending, withheld or unexposed statements describe their own earlier boundaries.
+
+## 3. Governing methods and evidence routes
+
+1. [Synthesis architecture and roadmap](00%20Frameworks%20and%20Methods/KONOSUBA_SYNTHESIS_ARCHITECTURE_AND_ROADMAP.md)
+2. [Volume deep-reading method](00%20Frameworks%20and%20Methods/KONOSUBA_VOLUME_DEEP_READING_METHOD.md)
+3. [Character reconstruction and validation](00%20Frameworks%20and%20Methods/KONOSUBA_CHARACTER_RECONSTRUCTION_AND_VALIDATION_PROTOCOL.md)
+4. [Japanese humor and voice](00%20Frameworks%20and%20Methods/KONOSUBA_JAPANESE_HUMOR_AND_VOICE_PROTOCOL.md)
+5. [Source lock](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_LOCK.md)
+6. [Source inventory](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_INVENTORY.md)
+
+These remain canonical until explicitly superseded. The [source admission matrix](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_COVERAGE_AND_ADMISSION_MATRIX.json) and [expanded component coverage](10%20Expanded%20Corpus/KONOSUBA_EXPANDED_COMPONENT_COVERAGE.json) supply maintained object-specific dispositions. [Source locators](08%20Evidence%20and%20Indexes/KONOSUBA_SOURCE_LOCATOR_INDEX.md), [claim revisions](08%20Evidence%20and%20Indexes/KONOSUBA_CLAIM_REVISION_LEDGER.md), the ten longitudinal ledgers and the governing report/receiving records control claim-level uptake. This entrypoint does not duplicate their evidence catalogs.
+
+## 4. Fixed source corpus and current execution route
+
+This execution uses the owner-designated local primary-source EPUB collection; its private filesystem location is recorded in the local recovery receipts. All41 local EPUB identities have been reconciled against the preserved corpus. The Drive inventory and historical folder IDs remain provenance; this run reads the local copies. Native EPUBs, complete native story text and artwork remain private.
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; all17 supplied-edition excluded-component full gates closed; full secondary/census/synthesis/models/curation/release active |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+Nineteen of19 supplemental supplied editions, all five mixed/reference programs and all17 main excluded-component programs have closed their full publication gates at the declared supplied-edition scopes. Original accepted principal histories retain exact authority and zero new principal-pass credit. This source-program accounting is not a narrative-component percentage: the global component denominator remains unresolved and percentage is null. Original metadata audits retain their historical scopes. Full individual secondary census and joins, earned artifacts, expanded synthesis, versioned principal-party-transfer revisions, designated curation/integration and component/release/final-entry audits remain active.
+
+Before another source is admitted, its predecessor's exact publication/readback, source audit, housekeeping, final actual-source audit/status and fresh published-authority reload must be satisfied under the governing workflow. Admission then verifies exact local identity/CRC/OPF/structure, records current informed exposure/questions and seals zero-new-body preparation. Full actual text/ruby/residual/image reading and an uncoded seal precede formal outcomes. Extraction, prior principal validation, captions and marketing do not substitute for that work.
+
+## 5. Frozen derivation, validation and revision boundaries
+
+The main-series derivation and MAIN_ONLY_R1 suite remain retrievable through the [reconstruction audit](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_RECONSTRUCTION_SUITE_AUDIT.md) and [main-only freeze receipt](04%20Checkpoints%20and%20Model%20Validation/KONOSUBA_MAIN_ONLY_RECONSTRUCTION_SUITE_FREEZE.json). Their four principal models, party interaction and transfer models preserve original evidence and diagnostic qualifications. The39 commitments and original response/assessment histories are not a general accuracy statistic.
+
+The four unchanged-baseline source-local results are [YORI01](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/YORI01_ACCEPTED_ADJUDICATIONS.json), [MASK](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/MASK_ACCEPTED_ADJUDICATIONS.json), [DUST06](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/DUST06_ACCEPTED_ADJUDICATIONS.json) and [DUST07](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/DUST07_ACCEPTED_ADJUDICATIONS.json). Local failures, partial/ambiguous/not-tested states, reviewer limits and known exposure remain visible. Later whole-edition reading is informed and cannot be called a pristine holdout.
+
+All66 current immutable files,72 historical pins at their frozen revision and the four score files retain their governed byte identities. Earlier main generations/predictions/outcomes are never silently rewritten. Expanded evidence and current claim corrections are separately attributable. StageD must produce revised versions with traceable changes while preserving MAIN_ONLY_R1 and its accepted validation evidence. Secondary characters receive evidence-proportional roles/profiles/voice notes unless varied evidence supports full reconstruction.
+
+Historical early checkpoints cited some illustrations and a V03 afterword, without establishing a complete component inventory or known independent viewing scope. That legacy exposure remains declared; present component work neither claims universal historical nonexposure nor marks those components complete without actual inspection. Reader/narrator/alternate-view knowledge, same-lineage context and absence of acoustic/native-human validation remain explicit.
+
+## 6. Mandatory subjects and outstanding program
+
+The four mandatory principal subjects remain Satou Kazuma, Aqua, Megumin and Darkness, with party interaction and cross-context transfer as separate model responsibilities. Current main-only specialists remain in `05 Specialist Synthesis`; current main-only models/evidence remain in `06 Character Modeling and Reconstruction`. No new empty architecture layers or parallel project roots are required.
+
+All declared supplemental, mixed/reference and main excluded-component source programs have closed their stated publication gates. Remaining work is the full individual secondary census and event joins, earned monographs/models/bounded profiles, expanded specialist synthesis, separately versioned principal/party/transfer revisions, synchronized evidence/locators/indexes, designated curation/integration and final source/component/authority/release audits. Any later source operation still requires its applicable admission and receiving gates; none is opened by this paragraph. A character cohort or recovery milestone does not end the program, and a warm ending or paid task does not imply complete causal repair, full consent or model success.
+
+## 7. Core analytical commitments
+
+The project treats comedy as evidence, but as evidence whose literalness must be adjudicated.
+
+The analyst must distinguish:
+
+- stable disposition from one-off gag;
+- trait from temporary state;
+- ignorance from bad reasoning;
+- ability from judgment;
+- judgment from self-regulation;
+- deliberate impracticality from inability;
+- comic amplification from realistic baseline behavior;
+- Kazuma's narration from independently observable character evidence;
+- literal semantic meaning from pragmatic Japanese-language effect;
+- affection from politeness or idealization;
+- ritualized conflict from genuinely relationship-threatening conflict;
+- canonical farce from behavior expected to transfer into a more realistic crossover context.
+
+The project aims to explain **why a character selects an apparently foolish action**, not merely to label the action foolish.
+
+## 8. Prospective model-validation rule
+
+The prediction/validation responsibility spans the [original ledger](03%20Longitudinal%20Ledgers/KONOSUBA_MODEL_PREDICTION_VALIDATION_LEDGER.md) and [Continuation01](03%20Longitudinal%20Ledgers/KONOSUBA_MODEL_PREDICTION_VALIDATION_LEDGER_CONTINUATION_01.md). Existing forecasts, local outcomes, adverse evidence and original blank fields remain in their exact historical parts; further expanded-source entries append to the continuation.
+
+Character-model development is intentionally prospective.
+
+At each checkpoint, the project must freeze the current model and record falsifiable behavioral predictions **before** reading the next tranche. Later evidence then receives one of the established revision states:
+
+- PRESERVE
+- STRENGTHEN
+- REVISE
+- DOWNGRADE
+- REJECT
+- OPEN
+
+Prediction failures are analytical evidence. They must not be erased by silently rewriting the earlier model after the fact.
+
+## 11. Retrieval precedence
+
+For later work, retrieve in this order:
+
+1. this `CURRENT_STATE_AND_CORPUS_MAP.md`;
+2. governing framework/method document for the task;
+3. latest checkpoint and prospective prediction state;
+4. relevant longitudinal ledger;
+5. relevant volume deep reading;
+6. specialist synthesis or reconstruction model once those exist;
+7. Japanese primary source for final verification.
+
+A later synthesis never licenses invented evidence. Exact wording, linguistic claims, and scene-level assertions should escalate to the Japanese source.
+
+## 12. Current next actions
+
+Continue the structured current operation above. Each next source requires separate admission with informed exposure declared. Preserve original questions, the preceding working inquiries and adverse history before any new body is read. Only after complete actual reading/seal may formal coding, seventeen-responsibility analysis, ten-ledger uptake and exact publication follow.
+
+Further source units then proceed in the governed natural order and scopes in the matrix/architecture. Keep accepted past readings and frozen baseline evidence intact, and use attributed revisions for analytical corrections. Git/audit receipts own publication identities; this map owns present state and governing routes.
+```
+
+
+## Hoost cohort08 full gate and continuation — 2026-10-20T04:28:03.811756+00:00
+
+Source263916a894815bdbd3b0101d31af9682004a6cdb/tree6fdc95cb44a49c7e7e6fd24f55bdc65ef404c327;9,203remote paths/thirty changed streams exact. Source39368478263,HK39369020617NO_OP,final39369062043; both385fulltests/zero five non-success/selection disabled, exact-source status and fresh1,027project-path/authority reload verified. Eight scoped secondary gates/fourteen model bodies retain provisional reliability; full ledger/individual/earned-artifact/specialist/versioned-six-model/curation/integration/release active. No original model/history/score/null/protected merge/executor state changed.
+
+### Verbatim previous current-state map; SHA256 1a71369a764380a74c3ef8f323946b86362aff404dd117f8f8e4f3e5d443fd3c
+
+````markdown
+---
+series: KONOSUBA
+artifact_type: corpus_map
+scope: FULL_MAIN_SERIES
+generation: V1
+status: canonical
+source_boundary: HOOSTCOHORT01 scoped semantic receiving complete/publication pending; seven earlier scoped gates and declared source programs closed; full individual/synthesis/versioned-model/curation/integration/release active; percentage null
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+project_initialization:
+  status: canonical
+  architecture_lifecycle: EVOLVING
+  governing_method: 00 Frameworks and Methods/KONOSUBA_VOLUME_DEEP_READING_METHOD.md
+  synthesis_architecture: 00 Frameworks and Methods/KONOSUBA_SYNTHESIS_ARCHITECTURE_AND_ROADMAP.md
+  method_status: canonical
+  source_reconnaissance_complete: true
+  required_ledgers_initialized: true
+  sequential_analysis_lock: open
+  next_permitted_operation: EXPANDED_SECONDARY_CENSUS_AND_EXPANDED_SYNTHESIS
+sequential_execution:
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V11
+  terminal_boundary: V17
+  committed_high_water_mark: V17
+  next_candidate_operation: EXPANDED_SECONDARY_CENSUS_AND_EXPANDED_SYNTHESIS
+  confirmation_between_units: false
+  run_state: active
+---
+
+# KONOSUBA - Current State and Corpus Map
+
+## 1. Purpose
+
+This is the canonical first-read document for the KONOSUBA analytical project. It identifies the current source boundary, governing methods, project phase, authority rules, intended analytical architecture, and the retrieval path an analyst should follow before reading or modeling the series.
+
+The project is designed around one primary objective:
+
+> Build evidence-grounded, prospectively tested models of KONOSUBA's major characters that can reproduce plausible behavior, decision-making, interpersonal dynamics, ordinary-life preferences, comic failure modes, seriousness overrides, and Japanese-language voice across both canonical-comic and transferred cross-context situations.
+
+The project is not primarily a plot-summary project and is not satisfied by trait lists, catchphrase imitation, or fandom shorthand such as "Aqua is stupid" or "Megumin likes Explosion." It seeks the generative mechanisms underneath those surface descriptions.
+
+## 2. Current authority state
+
+<!-- CURRENT_OPERATION_START -->
+**Hoost cohort08 has completed scoped semantic receiving; its exact publication gate is pending.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_HOOST_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_HOOST_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_HOOST_EVIDENCE_INDEX.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_HOOST_COHORT_01_RECEIVING_AND_PROVENANCE.json) own the new scope. The prior eighteen actually read EXP01 integral image-prose pages are reused;1,172unique EXP03BASE slots/five members and thirteen selected ledger rows/seven files are newly received at known-source scope. Scarce-skill dependence, particular friendship, loyal but fallible search, coercion, resource-sensitive tactics and act-sensitive voice support six defeasible rules. Three same-root pairs/six first bodies retain address underidentification, generic/near-canonical rivals, same-bargain affect variation and exact hidden-truth invariance. No separate runtime/judge, source trial, score or confidence gain follows. The new provisional model joins thirteen entering model bodies preserved exact.
+
+The [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) retain157qualified working rows, no final population or percentage. Only Hoost changes;156other rows and seven earlier scopedTier3 states remain exact. Iris, Yunyun, Vanir, Wiz, Chris/Eris, Dust and [Komekko](09%20Audits%20and%20Manifests/KONOSUBA_KOMEKKOCOHORT01_PUBLICATION_GATE_CLOSE.json) have closed full scoped publication gates. Komekko's latest source673227da7aebc30b698cdef2ac065f643a862f57, complete9,192-path/thirty-stream readback, source/HK/final actual-source385-test/status checks and fresh1,016-project-path authority reload are recorded in its gate. Seven post-gate progress paths are carried into this candidate. Hoost's current receiving is distinct from publication, independent predictive reliability and evaluator readiness.
+
+Complete MAIN01–17 reports, six checkpoints and earlier92 documentary appendix keep declared derivative receiving; all17 main excluded/19 supplemental/5 mixed-reference programs retain stated closed source scopes. Original66immutable files/72historical pins, forecasts/outcomes/scorecards and original blank/null fields remain exact. Hoost's mistaken target and correction both occur, so the original EXP03report161 remains supported. Contract/life doctrine, offscreen retaliation and future service retain attribution/conditions. Current stewardship authority does not deploy or activate an independently enforcing executor/shared exclusion; no protected merge or service activation is performed.
+
+Continue the full individual/event/alias/incidental census, remaining earned monographs/models/profiles, expanded specialists, separately versioned principal-party-transfer models, designated curation/evaluation/integration and component/release/final-entry audits. A source or character cohort does not end the full program; no new main volume or global completion is claimed.
+<!-- CURRENT_OPERATION_END -->
+
+The main17 principal readings/checkpoints, main-only specialists, MAIN_ONLY_R1 reconstruction/diagnostic suite, main-principal evidence indexes and four designated holdout-principal assessments are accepted. Their historical derivation, original forecasts, adverse findings and frozen bytes remain separately authoritative at their original boundaries. They are not a substitute for outstanding edition components, expanded synthesis or revised models.
+
+The [Dust04 additive N01 precision](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V04_N01_COERCIVE_DANGER_PRECISION.json) controls the bodily-danger narrowing in that earlier local assessment/report. The original question requires coercive danger without a bodily-injury threshold. Its unilateral leisure wager retains direct contrary weight; later agreement/outcome or protective acts do not erase the earlier choice. Original Dust04 report/assessment/uncoded records remain preserved.
+
+The [Dust05 reading](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_DEEP_READING.md), [29 current qualifications](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_CURRENT_PRECISION_QUALIFICATIONS.json) and [seven local assessments](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_EXPLORATORY_LOCAL_ASSESSMENTS.json) distinguish new identity/contract disclosures, actual care/costs, coercive delay, partial new trigger comparability, real term checks and owned vetoes, forest remainder, payments and unshown permission. The seven Dust01 questions keep their14 original future/adjudication fields blank; later assessments are separate attributed records.
+
+All dated prior map material is retained verbatim in the [project changelog](KONOSUBA_PROJECT_CHANGELOG.md). It is historical provenance and cannot override this entrypoint's current operation. In particular, old paused, pending, withheld or unexposed statements describe their own earlier boundaries.
+
+## 3. Governing methods and evidence routes
+
+1. [Synthesis architecture and roadmap](00%20Frameworks%20and%20Methods/KONOSUBA_SYNTHESIS_ARCHITECTURE_AND_ROADMAP.md)
+2. [Volume deep-reading method](00%20Frameworks%20and%20Methods/KONOSUBA_VOLUME_DEEP_READING_METHOD.md)
+3. [Character reconstruction and validation](00%20Frameworks%20and%20Methods/KONOSUBA_CHARACTER_RECONSTRUCTION_AND_VALIDATION_PROTOCOL.md)
+4. [Japanese humor and voice](00%20Frameworks%20and%20Methods/KONOSUBA_JAPANESE_HUMOR_AND_VOICE_PROTOCOL.md)
+5. [Source lock](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_LOCK.md)
+6. [Source inventory](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_INVENTORY.md)
+
+These remain canonical until explicitly superseded. The [source admission matrix](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_COVERAGE_AND_ADMISSION_MATRIX.json) and [expanded component coverage](10%20Expanded%20Corpus/KONOSUBA_EXPANDED_COMPONENT_COVERAGE.json) supply maintained object-specific dispositions. [Source locators](08%20Evidence%20and%20Indexes/KONOSUBA_SOURCE_LOCATOR_INDEX.md), [claim revisions](08%20Evidence%20and%20Indexes/KONOSUBA_CLAIM_REVISION_LEDGER.md), the ten longitudinal ledgers and the governing report/receiving records control claim-level uptake. This entrypoint does not duplicate their evidence catalogs.
+
+## 4. Fixed source corpus and current execution route
+
+This execution uses the owner-designated local primary-source EPUB collection; its private filesystem location is recorded in the local recovery receipts. All41 local EPUB identities have been reconciled against the preserved corpus. The Drive inventory and historical folder IDs remain provenance; this run reads the local copies. Native EPUBs, complete native story text and artwork remain private.
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; all17 supplied-edition excluded-component full gates closed; full secondary/census/synthesis/models/curation/release active |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+Nineteen of19 supplemental supplied editions, all five mixed/reference programs and all17 main excluded-component programs have closed their full publication gates at the declared supplied-edition scopes. Original accepted principal histories retain exact authority and zero new principal-pass credit. This source-program accounting is not a narrative-component percentage: the global component denominator remains unresolved and percentage is null. Original metadata audits retain their historical scopes. Full individual secondary census and joins, earned artifacts, expanded synthesis, versioned principal-party-transfer revisions, designated curation/integration and component/release/final-entry audits remain active.
+
+Before another source is admitted, its predecessor's exact publication/readback, source audit, housekeeping, final actual-source audit/status and fresh published-authority reload must be satisfied under the governing workflow. Admission then verifies exact local identity/CRC/OPF/structure, records current informed exposure/questions and seals zero-new-body preparation. Full actual text/ruby/residual/image reading and an uncoded seal precede formal outcomes. Extraction, prior principal validation, captions and marketing do not substitute for that work.
+
+## 5. Frozen derivation, validation and revision boundaries
+
+The main-series derivation and MAIN_ONLY_R1 suite remain retrievable through the [reconstruction audit](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_RECONSTRUCTION_SUITE_AUDIT.md) and [main-only freeze receipt](04%20Checkpoints%20and%20Model%20Validation/KONOSUBA_MAIN_ONLY_RECONSTRUCTION_SUITE_FREEZE.json). Their four principal models, party interaction and transfer models preserve original evidence and diagnostic qualifications. The39 commitments and original response/assessment histories are not a general accuracy statistic.
+
+The four unchanged-baseline source-local results are [YORI01](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/YORI01_ACCEPTED_ADJUDICATIONS.json), [MASK](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/MASK_ACCEPTED_ADJUDICATIONS.json), [DUST06](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/DUST06_ACCEPTED_ADJUDICATIONS.json) and [DUST07](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/DUST07_ACCEPTED_ADJUDICATIONS.json). Local failures, partial/ambiguous/not-tested states, reviewer limits and known exposure remain visible. Later whole-edition reading is informed and cannot be called a pristine holdout.
+
+All66 current immutable files,72 historical pins at their frozen revision and the four score files retain their governed byte identities. Earlier main generations/predictions/outcomes are never silently rewritten. Expanded evidence and current claim corrections are separately attributable. StageD must produce revised versions with traceable changes while preserving MAIN_ONLY_R1 and its accepted validation evidence. Secondary characters receive evidence-proportional roles/profiles/voice notes unless varied evidence supports full reconstruction.
+
+Historical early checkpoints cited some illustrations and a V03 afterword, without establishing a complete component inventory or known independent viewing scope. That legacy exposure remains declared; present component work neither claims universal historical nonexposure nor marks those components complete without actual inspection. Reader/narrator/alternate-view knowledge, same-lineage context and absence of acoustic/native-human validation remain explicit.
+
+## 6. Mandatory subjects and outstanding program
+
+The four mandatory principal subjects remain Satou Kazuma, Aqua, Megumin and Darkness, with party interaction and cross-context transfer as separate model responsibilities. Current main-only specialists remain in `05 Specialist Synthesis`; current main-only models/evidence remain in `06 Character Modeling and Reconstruction`. No new empty architecture layers or parallel project roots are required.
+
+All declared supplemental, mixed/reference and main excluded-component source programs have closed their stated publication gates. Remaining work is the full individual secondary census and event joins, earned monographs/models/bounded profiles, expanded specialist synthesis, separately versioned principal/party/transfer revisions, synchronized evidence/locators/indexes, designated curation/integration and final source/component/authority/release audits. Any later source operation still requires its applicable admission and receiving gates; none is opened by this paragraph. A character cohort or recovery milestone does not end the program, and a warm ending or paid task does not imply complete causal repair, full consent or model success.
+
+## 7. Core analytical commitments
+
+The project treats comedy as evidence, but as evidence whose literalness must be adjudicated.
+
+The analyst must distinguish:
+
+- stable disposition from one-off gag;
+- trait from temporary state;
+- ignorance from bad reasoning;
+- ability from judgment;
+- judgment from self-regulation;
+- deliberate impracticality from inability;
+- comic amplification from realistic baseline behavior;
+- Kazuma's narration from independently observable character evidence;
+- literal semantic meaning from pragmatic Japanese-language effect;
+- affection from politeness or idealization;
+- ritualized conflict from genuinely relationship-threatening conflict;
+- canonical farce from behavior expected to transfer into a more realistic crossover context.
+
+The project aims to explain **why a character selects an apparently foolish action**, not merely to label the action foolish.
+
+## 8. Prospective model-validation rule
+
+The prediction/validation responsibility spans the [original ledger](03%20Longitudinal%20Ledgers/KONOSUBA_MODEL_PREDICTION_VALIDATION_LEDGER.md) and [Continuation01](03%20Longitudinal%20Ledgers/KONOSUBA_MODEL_PREDICTION_VALIDATION_LEDGER_CONTINUATION_01.md). Existing forecasts, local outcomes, adverse evidence and original blank fields remain in their exact historical parts; further expanded-source entries append to the continuation.
+
+Character-model development is intentionally prospective.
+
+At each checkpoint, the project must freeze the current model and record falsifiable behavioral predictions **before** reading the next tranche. Later evidence then receives one of the established revision states:
+
+- PRESERVE
+- STRENGTHEN
+- REVISE
+- DOWNGRADE
+- REJECT
+- OPEN
+
+Prediction failures are analytical evidence. They must not be erased by silently rewriting the earlier model after the fact.
+
+## 11. Retrieval precedence
+
+For later work, retrieve in this order:
+
+1. this `CURRENT_STATE_AND_CORPUS_MAP.md`;
+2. governing framework/method document for the task;
+3. latest checkpoint and prospective prediction state;
+4. relevant longitudinal ledger;
+5. relevant volume deep reading;
+6. specialist synthesis or reconstruction model once those exist;
+7. Japanese primary source for final verification.
+
+A later synthesis never licenses invented evidence. Exact wording, linguistic claims, and scene-level assertions should escalate to the Japanese source.
+
+## 12. Current next actions
+
+Continue the structured current operation above. Each next source requires separate admission with informed exposure declared. Preserve original questions, the preceding working inquiries and adverse history before any new body is read. Only after complete actual reading/seal may formal coding, seventeen-responsibility analysis, ten-ledger uptake and exact publication follow.
+
+Further source units then proceed in the governed natural order and scopes in the matrix/architecture. Keep accepted past readings and frozen baseline evidence intact, and use attributed revisions for analytical corrections. Git/audit receipts own publication identities; this map owns present state and governing routes.
+````
+
+
+## Hoost first-forest voice attributable erratum — 2026-10-20T04:47:13.604510+00:00
+
+CR-SECONDARY-HOOST-003 corrects an index identity exclusion through the external erratum and current claim/locator/coverage/census/receiving routes. It preserves the original index and all prior source/model/exercise/gate bytes. Same heard voice becomes visibly identified as Hoost; pre-awakening protection is only Megumin’s guess. No rule/tier/score/source-credit change follows. Full CS ledger receiving and CC1–508 progress are recorded separately from primary-source credit.
+
+### Exact entrypoint before this current operation update
+
+```markdown
+---
+series: KONOSUBA
+artifact_type: corpus_map
+scope: FULL_MAIN_SERIES
+generation: V1
+status: canonical
+source_boundary: HOOSTCOHORT01 full exact-source gate/fresh authority reload closed; eight scoped secondary gates and declared source programs closed; full individual/specialist/versioned-model/curation/integration/release active; percentage null
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+project_initialization:
+  status: canonical
+  architecture_lifecycle: EVOLVING
+  governing_method: 00 Frameworks and Methods/KONOSUBA_VOLUME_DEEP_READING_METHOD.md
+  synthesis_architecture: 00 Frameworks and Methods/KONOSUBA_SYNTHESIS_ARCHITECTURE_AND_ROADMAP.md
+  method_status: canonical
+  source_reconnaissance_complete: true
+  required_ledgers_initialized: true
+  sequential_analysis_lock: open
+  next_permitted_operation: EXPANDED_SECONDARY_CENSUS_AND_EXPANDED_SYNTHESIS
+sequential_execution:
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V11
+  terminal_boundary: V17
+  committed_high_water_mark: V17
+  next_candidate_operation: EXPANDED_SECONDARY_CENSUS_AND_EXPANDED_SYNTHESIS
+  confirmation_between_units: false
+  run_state: active
+---
+
+# KONOSUBA - Current State and Corpus Map
+
+## 1. Purpose
+
+This is the canonical first-read document for the KONOSUBA analytical project. It identifies the current source boundary, governing methods, project phase, authority rules, intended analytical architecture, and the retrieval path an analyst should follow before reading or modeling the series.
+
+The project is designed around one primary objective:
+
+> Build evidence-grounded, prospectively tested models of KONOSUBA's major characters that can reproduce plausible behavior, decision-making, interpersonal dynamics, ordinary-life preferences, comic failure modes, seriousness overrides, and Japanese-language voice across both canonical-comic and transferred cross-context situations.
+
+The project is not primarily a plot-summary project and is not satisfied by trait lists, catchphrase imitation, or fandom shorthand such as "Aqua is stupid" or "Megumin likes Explosion." It seeks the generative mechanisms underneath those surface descriptions.
+
+## 2. Current authority state
+
+<!-- CURRENT_OPERATION_START -->
+**Hoost cohort08 has closed its full exact-source publication gate; the full individual and expanded synthesis/model program continues.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_HOOST_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_HOOST_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_HOOST_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_HOOST_COHORT_01_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_HOOSTCOHORT01_PUBLICATION_GATE_CLOSE.json) own uptake. Prior18actually read EXP01 integral image-prose pages/five groups are reused;1,172unique EXP03BASE slots/five members and13selected ledger rows/seven files are actually received. Scarce-skill dependence, particular friendship, fallible loyal search, coercion, resource-sensitive means and act-sensitive voice support six defeasible rules. Three same-root pairs/six first bodies retain underidentified address, generic/near-canonical rivals, same-bargain affect variation and exact hidden-truth invariance. No separate runtime/judge, independent source test, native-human adequacy, score or confidence gain follows.
+
+[Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) retain157qualified working rows, no final population/percentage. Only Hoost changed in cohort08;156others and seven earlier scoped states were exact. Iris, Yunyun, Vanir, Wiz, Chris/Eris, Dust, Komekko and Hoost have closed scoped publication gates. Six original principal/party/transfer bodies plus eight provisional secondary models total fourteen current bodies. Remote9,203-path/thirty-stream readback, source audit, NO_OP housekeeping, final actual-source385-test audit/status and fresh1,027-project-path/authority reload are separately verified. All frozen forecasts, outcomes, scores and original null/blank fields remain exact.
+
+Complete MAIN01–17 reports, six checkpoints and earlier92documentary appendix retain declared receiving. All17main excluded/19supplemental/5mixed-reference source programs retain stated closed scopes. Full current ledgers preserve their earlier bytes as exact prefixes; prepared reader02 adds no semantic credit and the next recorded Character State raw line is584. Continue full ledger/individual/event/alias/incidental dispositions, other earned monographs/models/profiles, expanded specialists, separately versioned principal-party-transfer models, designated curation/evaluation/integration and component/release/final-entry audits. No new main volume, protected merge, executor activation or full-program completion is claimed.
+<!-- CURRENT_OPERATION_END -->
+
+The main17 principal readings/checkpoints, main-only specialists, MAIN_ONLY_R1 reconstruction/diagnostic suite, main-principal evidence indexes and four designated holdout-principal assessments are accepted. Their historical derivation, original forecasts, adverse findings and frozen bytes remain separately authoritative at their original boundaries. They are not a substitute for outstanding edition components, expanded synthesis or revised models.
+
+The [Dust04 additive N01 precision](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V04_N01_COERCIVE_DANGER_PRECISION.json) controls the bodily-danger narrowing in that earlier local assessment/report. The original question requires coercive danger without a bodily-injury threshold. Its unilateral leisure wager retains direct contrary weight; later agreement/outcome or protective acts do not erase the earlier choice. Original Dust04 report/assessment/uncoded records remain preserved.
+
+The [Dust05 reading](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_DEEP_READING.md), [29 current qualifications](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_CURRENT_PRECISION_QUALIFICATIONS.json) and [seven local assessments](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_EXPLORATORY_LOCAL_ASSESSMENTS.json) distinguish new identity/contract disclosures, actual care/costs, coercive delay, partial new trigger comparability, real term checks and owned vetoes, forest remainder, payments and unshown permission. The seven Dust01 questions keep their14 original future/adjudication fields blank; later assessments are separate attributed records.
+
+All dated prior map material is retained verbatim in the [project changelog](KONOSUBA_PROJECT_CHANGELOG.md). It is historical provenance and cannot override this entrypoint's current operation. In particular, old paused, pending, withheld or unexposed statements describe their own earlier boundaries.
+
+## 3. Governing methods and evidence routes
+
+1. [Synthesis architecture and roadmap](00%20Frameworks%20and%20Methods/KONOSUBA_SYNTHESIS_ARCHITECTURE_AND_ROADMAP.md)
+2. [Volume deep-reading method](00%20Frameworks%20and%20Methods/KONOSUBA_VOLUME_DEEP_READING_METHOD.md)
+3. [Character reconstruction and validation](00%20Frameworks%20and%20Methods/KONOSUBA_CHARACTER_RECONSTRUCTION_AND_VALIDATION_PROTOCOL.md)
+4. [Japanese humor and voice](00%20Frameworks%20and%20Methods/KONOSUBA_JAPANESE_HUMOR_AND_VOICE_PROTOCOL.md)
+5. [Source lock](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_LOCK.md)
+6. [Source inventory](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_INVENTORY.md)
+
+These remain canonical until explicitly superseded. The [source admission matrix](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_COVERAGE_AND_ADMISSION_MATRIX.json) and [expanded component coverage](10%20Expanded%20Corpus/KONOSUBA_EXPANDED_COMPONENT_COVERAGE.json) supply maintained object-specific dispositions. [Source locators](08%20Evidence%20and%20Indexes/KONOSUBA_SOURCE_LOCATOR_INDEX.md), [claim revisions](08%20Evidence%20and%20Indexes/KONOSUBA_CLAIM_REVISION_LEDGER.md), the ten longitudinal ledgers and the governing report/receiving records control claim-level uptake. This entrypoint does not duplicate their evidence catalogs.
+
+## 4. Fixed source corpus and current execution route
+
+This execution uses the owner-designated local primary-source EPUB collection; its private filesystem location is recorded in the local recovery receipts. All41 local EPUB identities have been reconciled against the preserved corpus. The Drive inventory and historical folder IDs remain provenance; this run reads the local copies. Native EPUBs, complete native story text and artwork remain private.
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; all17 supplied-edition excluded-component full gates closed; full secondary/census/synthesis/models/curation/release active |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+Nineteen of19 supplemental supplied editions, all five mixed/reference programs and all17 main excluded-component programs have closed their full publication gates at the declared supplied-edition scopes. Original accepted principal histories retain exact authority and zero new principal-pass credit. This source-program accounting is not a narrative-component percentage: the global component denominator remains unresolved and percentage is null. Original metadata audits retain their historical scopes. Full individual secondary census and joins, earned artifacts, expanded synthesis, versioned principal-party-transfer revisions, designated curation/integration and component/release/final-entry audits remain active.
+
+Before another source is admitted, its predecessor's exact publication/readback, source audit, housekeeping, final actual-source audit/status and fresh published-authority reload must be satisfied under the governing workflow. Admission then verifies exact local identity/CRC/OPF/structure, records current informed exposure/questions and seals zero-new-body preparation. Full actual text/ruby/residual/image reading and an uncoded seal precede formal outcomes. Extraction, prior principal validation, captions and marketing do not substitute for that work.
+
+## 5. Frozen derivation, validation and revision boundaries
+
+The main-series derivation and MAIN_ONLY_R1 suite remain retrievable through the [reconstruction audit](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_RECONSTRUCTION_SUITE_AUDIT.md) and [main-only freeze receipt](04%20Checkpoints%20and%20Model%20Validation/KONOSUBA_MAIN_ONLY_RECONSTRUCTION_SUITE_FREEZE.json). Their four principal models, party interaction and transfer models preserve original evidence and diagnostic qualifications. The39 commitments and original response/assessment histories are not a general accuracy statistic.
+
+The four unchanged-baseline source-local results are [YORI01](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/YORI01_ACCEPTED_ADJUDICATIONS.json), [MASK](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/MASK_ACCEPTED_ADJUDICATIONS.json), [DUST06](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/DUST06_ACCEPTED_ADJUDICATIONS.json) and [DUST07](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/DUST07_ACCEPTED_ADJUDICATIONS.json). Local failures, partial/ambiguous/not-tested states, reviewer limits and known exposure remain visible. Later whole-edition reading is informed and cannot be called a pristine holdout.
+
+All66 current immutable files,72 historical pins at their frozen revision and the four score files retain their governed byte identities. Earlier main generations/predictions/outcomes are never silently rewritten. Expanded evidence and current claim corrections are separately attributable. StageD must produce revised versions with traceable changes while preserving MAIN_ONLY_R1 and its accepted validation evidence. Secondary characters receive evidence-proportional roles/profiles/voice notes unless varied evidence supports full reconstruction.
+
+Historical early checkpoints cited some illustrations and a V03 afterword, without establishing a complete component inventory or known independent viewing scope. That legacy exposure remains declared; present component work neither claims universal historical nonexposure nor marks those components complete without actual inspection. Reader/narrator/alternate-view knowledge, same-lineage context and absence of acoustic/native-human validation remain explicit.
+
+## 6. Mandatory subjects and outstanding program
+
+The four mandatory principal subjects remain Satou Kazuma, Aqua, Megumin and Darkness, with party interaction and cross-context transfer as separate model responsibilities. Current main-only specialists remain in `05 Specialist Synthesis`; current main-only models/evidence remain in `06 Character Modeling and Reconstruction`. No new empty architecture layers or parallel project roots are required.
+
+All declared supplemental, mixed/reference and main excluded-component source programs have closed their stated publication gates. Remaining work is the full individual secondary census and event joins, earned monographs/models/bounded profiles, expanded specialist synthesis, separately versioned principal/party/transfer revisions, synchronized evidence/locators/indexes, designated curation/integration and final source/component/authority/release audits. Any later source operation still requires its applicable admission and receiving gates; none is opened by this paragraph. A character cohort or recovery milestone does not end the program, and a warm ending or paid task does not imply complete causal repair, full consent or model success.
+
+## 7. Core analytical commitments
+
+The project treats comedy as evidence, but as evidence whose literalness must be adjudicated.
+
+The analyst must distinguish:
+
+- stable disposition from one-off gag;
+- trait from temporary state;
+- ignorance from bad reasoning;
+- ability from judgment;
+- judgment from self-regulation;
+- deliberate impracticality from inability;
+- comic amplification from realistic baseline behavior;
+- Kazuma's narration from independently observable character evidence;
+- literal semantic meaning from pragmatic Japanese-language effect;
+- affection from politeness or idealization;
+- ritualized conflict from genuinely relationship-threatening conflict;
+- canonical farce from behavior expected to transfer into a more realistic crossover context.
+
+The project aims to explain **why a character selects an apparently foolish action**, not merely to label the action foolish.
+
+## 8. Prospective model-validation rule
+
+The prediction/validation responsibility spans the [original ledger](03%20Longitudinal%20Ledgers/KONOSUBA_MODEL_PREDICTION_VALIDATION_LEDGER.md) and [Continuation01](03%20Longitudinal%20Ledgers/KONOSUBA_MODEL_PREDICTION_VALIDATION_LEDGER_CONTINUATION_01.md). Existing forecasts, local outcomes, adverse evidence and original blank fields remain in their exact historical parts; further expanded-source entries append to the continuation.
+
+Character-model development is intentionally prospective.
+
+At each checkpoint, the project must freeze the current model and record falsifiable behavioral predictions **before** reading the next tranche. Later evidence then receives one of the established revision states:
+
+- PRESERVE
+- STRENGTHEN
+- REVISE
+- DOWNGRADE
+- REJECT
+- OPEN
+
+Prediction failures are analytical evidence. They must not be erased by silently rewriting the earlier model after the fact.
+
+## 11. Retrieval precedence
+
+For later work, retrieve in this order:
+
+1. this `CURRENT_STATE_AND_CORPUS_MAP.md`;
+2. governing framework/method document for the task;
+3. latest checkpoint and prospective prediction state;
+4. relevant longitudinal ledger;
+5. relevant volume deep reading;
+6. specialist synthesis or reconstruction model once those exist;
+7. Japanese primary source for final verification.
+
+A later synthesis never licenses invented evidence. Exact wording, linguistic claims, and scene-level assertions should escalate to the Japanese source.
+
+## 12. Current next actions
+
+Continue the structured current operation above. Each next source requires separate admission with informed exposure declared. Preserve original questions, the preceding working inquiries and adverse history before any new body is read. Only after complete actual reading/seal may formal coding, seventeen-responsibility analysis, ten-ledger uptake and exact publication follow.
+
+Further source units then proceed in the governed natural order and scopes in the matrix/architecture. Keep accepted past readings and frozen baseline evidence intact, and use attributed revisions for analytical corrections. Git/audit receipts own publication identities; this map owns present state and governing routes.
+```
+
+
+## Hoost factual correction closed and three full current ledgers received — 2026-10-20T05:04:09.298058+00:00
+
+CR-SECONDARY-HOOST-003 corrective source `de46f030039b8420d18756dc3d88e59aa1adf5f8` has closed exact remote9,205-path/ten-stream readback, source audit39371756703, NO_OP housekeeping39372211177, final actual-source audit39372250364 and fresh1,029project/authority reload. Both full audits ran385tests with selection disabled and zero five non-success categories. Original Hoost index, monograph/model, lineage/first bodies and prior cohort gate remain exact; eight scoped subjects/fourteen models are unchanged. The [gate](09%20Audits%20and%20Manifests/KONOSUBA_HOOSTVOICE01_PUBLICATION_GATE_CLOSE.json) owns exact identities. Full CS/CC/DE current ledger bodies are actually received; remaining ledger/individual/event/alias/incidental work, earned artifacts, expanded specialists, separately versioned six models, designated curation/integration and component/release/final-entry audits continue. No full-program completion or protected-main integration follows.
+
+### Exact entrypoint before post-gate status update
+
+```markdown
+---
+series: KONOSUBA
+artifact_type: corpus_map
+scope: FULL_MAIN_SERIES
+generation: V1
+status: canonical
+source_boundary: HOOSTCOHORT01 full exact-source gate/fresh authority reload closed; eight scoped secondary gates and declared source programs closed; full individual/specialist/versioned-model/curation/integration/release active; percentage null
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+project_initialization:
+  status: canonical
+  architecture_lifecycle: EVOLVING
+  governing_method: 00 Frameworks and Methods/KONOSUBA_VOLUME_DEEP_READING_METHOD.md
+  synthesis_architecture: 00 Frameworks and Methods/KONOSUBA_SYNTHESIS_ARCHITECTURE_AND_ROADMAP.md
+  method_status: canonical
+  source_reconnaissance_complete: true
+  required_ledgers_initialized: true
+  sequential_analysis_lock: open
+  next_permitted_operation: EXPANDED_SECONDARY_CENSUS_AND_EXPANDED_SYNTHESIS
+sequential_execution:
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V11
+  terminal_boundary: V17
+  committed_high_water_mark: V17
+  next_candidate_operation: EXPANDED_SECONDARY_CENSUS_AND_EXPANDED_SYNTHESIS
+  confirmation_between_units: false
+  run_state: active
+---
+
+# KONOSUBA - Current State and Corpus Map
+
+## 1. Purpose
+
+This is the canonical first-read document for the KONOSUBA analytical project. It identifies the current source boundary, governing methods, project phase, authority rules, intended analytical architecture, and the retrieval path an analyst should follow before reading or modeling the series.
+
+The project is designed around one primary objective:
+
+> Build evidence-grounded, prospectively tested models of KONOSUBA's major characters that can reproduce plausible behavior, decision-making, interpersonal dynamics, ordinary-life preferences, comic failure modes, seriousness overrides, and Japanese-language voice across both canonical-comic and transferred cross-context situations.
+
+The project is not primarily a plot-summary project and is not satisfied by trait lists, catchphrase imitation, or fandom shorthand such as "Aqua is stupid" or "Megumin likes Explosion." It seeks the generative mechanisms underneath those surface descriptions.
+
+## 2. Current authority state
+
+<!-- CURRENT_OPERATION_START -->
+**Hoost cohort08 has closed its full exact-source publication gate; the full individual and expanded synthesis/model program continues.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_HOOST_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_HOOST_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_HOOST_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_HOOST_COHORT_01_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_HOOSTCOHORT01_PUBLICATION_GATE_CLOSE.json) own uptake. Prior18actually read EXP01 integral image-prose pages/five groups are reused;1,172unique EXP03BASE slots/five members and13selected ledger rows/seven files are actually received. Scarce-skill dependence, particular friendship, fallible loyal search, coercion, resource-sensitive means and act-sensitive voice support six defeasible rules. Three same-root pairs/six first bodies retain underidentified address, generic/near-canonical rivals, same-bargain affect variation and exact hidden-truth invariance. No separate runtime/judge, independent source test, native-human adequacy, score or confidence gain follows.
+
+**Current factual qualification CR-SECONDARY-HOOST-003:** Read the [Hoost voice erratum](09%20Audits%20and%20Manifests/KONOSUBA_HOOST_FIRST_FOREST_VOICE_ATTRIBUTION_ERRATUM_01.json) with the preserved index. EXP03 U020P476–511 identifies the initially unknown voice as Hoost; it is not a separate actor. P488’s protection idea remains Megumin’s unconfirmed guess. Original index, lineage, monograph, model and closed gate remain exact. This corrective tranche carries the Hoost gate metadata; its own publication checks are pending at authorship.
+
+[Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) retain157qualified working rows, no final population/percentage. Only Hoost changed in cohort08;156others and seven earlier scoped states were exact. Iris, Yunyun, Vanir, Wiz, Chris/Eris, Dust, Komekko and Hoost have closed scoped publication gates. Six original principal/party/transfer bodies plus eight provisional secondary models total fourteen current bodies. Remote9,203-path/thirty-stream readback, source audit, NO_OP housekeeping, final actual-source385-test audit/status and fresh1,027-project-path/authority reload are separately verified. All frozen forecasts, outcomes, scores and original null/blank fields remain exact.
+
+Complete MAIN01–17 reports, six checkpoints and earlier92documentary appendix retain declared receiving. All17main excluded/19supplemental/5mixed-reference source programs retain stated closed scopes. Full current ledgers preserve their earlier bytes as exact prefixes. Character State current raw1–1623 has now actually been received; Competence Context raw1–508 has been received and509 is next. These are analytical-derivative ledger readings, not new native source or independent-test credit. Continue full ledger/individual/event/alias/incidental dispositions, other earned monographs/models/profiles, expanded specialists, separately versioned principal-party-transfer models, designated curation/evaluation/integration and component/release/final-entry audits. No new main volume, protected merge, executor activation or full-program completion is claimed.
+<!-- CURRENT_OPERATION_END -->
+
+The main17 principal readings/checkpoints, main-only specialists, MAIN_ONLY_R1 reconstruction/diagnostic suite, main-principal evidence indexes and four designated holdout-principal assessments are accepted. Their historical derivation, original forecasts, adverse findings and frozen bytes remain separately authoritative at their original boundaries. They are not a substitute for outstanding edition components, expanded synthesis or revised models.
+
+The [Dust04 additive N01 precision](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V04_N01_COERCIVE_DANGER_PRECISION.json) controls the bodily-danger narrowing in that earlier local assessment/report. The original question requires coercive danger without a bodily-injury threshold. Its unilateral leisure wager retains direct contrary weight; later agreement/outcome or protective acts do not erase the earlier choice. Original Dust04 report/assessment/uncoded records remain preserved.
+
+The [Dust05 reading](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_DEEP_READING.md), [29 current qualifications](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_CURRENT_PRECISION_QUALIFICATIONS.json) and [seven local assessments](10%20Expanded%20Corpus/Dust/KONOSUBA_DUST_V05_EXPLORATORY_LOCAL_ASSESSMENTS.json) distinguish new identity/contract disclosures, actual care/costs, coercive delay, partial new trigger comparability, real term checks and owned vetoes, forest remainder, payments and unshown permission. The seven Dust01 questions keep their14 original future/adjudication fields blank; later assessments are separate attributed records.
+
+All dated prior map material is retained verbatim in the [project changelog](KONOSUBA_PROJECT_CHANGELOG.md). It is historical provenance and cannot override this entrypoint's current operation. In particular, old paused, pending, withheld or unexposed statements describe their own earlier boundaries.
+
+## 3. Governing methods and evidence routes
+
+1. [Synthesis architecture and roadmap](00%20Frameworks%20and%20Methods/KONOSUBA_SYNTHESIS_ARCHITECTURE_AND_ROADMAP.md)
+2. [Volume deep-reading method](00%20Frameworks%20and%20Methods/KONOSUBA_VOLUME_DEEP_READING_METHOD.md)
+3. [Character reconstruction and validation](00%20Frameworks%20and%20Methods/KONOSUBA_CHARACTER_RECONSTRUCTION_AND_VALIDATION_PROTOCOL.md)
+4. [Japanese humor and voice](00%20Frameworks%20and%20Methods/KONOSUBA_JAPANESE_HUMOR_AND_VOICE_PROTOCOL.md)
+5. [Source lock](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_LOCK.md)
+6. [Source inventory](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_INVENTORY.md)
+
+These remain canonical until explicitly superseded. The [source admission matrix](01%20Source%20Lock%20and%20Inventory/KONOSUBA_SOURCE_COVERAGE_AND_ADMISSION_MATRIX.json) and [expanded component coverage](10%20Expanded%20Corpus/KONOSUBA_EXPANDED_COMPONENT_COVERAGE.json) supply maintained object-specific dispositions. [Source locators](08%20Evidence%20and%20Indexes/KONOSUBA_SOURCE_LOCATOR_INDEX.md), [claim revisions](08%20Evidence%20and%20Indexes/KONOSUBA_CLAIM_REVISION_LEDGER.md), the ten longitudinal ledgers and the governing report/receiving records control claim-level uptake. This entrypoint does not duplicate their evidence catalogs.
+
+## 4. Fixed source corpus and current execution route
+
+This execution uses the owner-designated local primary-source EPUB collection; its private filesystem location is recorded in the local recovery receipts. All41 local EPUB identities have been reconciled against the preserved corpus. The Drive inventory and historical folder IDs remain provenance; this run reads the local copies. Native EPUBs, complete native story text and artwork remain private.
+
+| Source group | Fixed objects | Current analytical scope and remaining work |
+|---|---:|---|
+| Main series | 17 | Accepted principal narratives/checkpoints retained; all17 supplied-edition excluded-component full gates closed; full secondary/census/synthesis/models/curation/release active |
+| Dust | 8 | All seven numbered volumes and the separately titled unnumbered continuation have closed whole-supplied-edition gates; original principal holdout histories remain separate |
+| Explosions / Continued Explosions | 5 | All three plus two whole-supplied-edition gates closed; chronology, viewpoint and individual component limits retained |
+| Masked Devil / Fantastic Days | 2 | Both whole-supplied-edition gates closed; Mask's original principal holdout and Fantastic Days' selective game-adaptation scope remain distinct |
+| Yorimichi | 4 | All four collections have closed whole-supplied-edition gates at their declared component scopes; collection01's original principal holdout remains separately preserved |
+| Cheers / Blessing / Memorial Fanbook / TRPG Core / Advanced | 5 | All five programs have closed gates at declared supplied-component/page scopes, with dense-page and unequal-source-plane limits retained |
+
+Nineteen of19 supplemental supplied editions, all five mixed/reference programs and all17 main excluded-component programs have closed their full publication gates at the declared supplied-edition scopes. Original accepted principal histories retain exact authority and zero new principal-pass credit. This source-program accounting is not a narrative-component percentage: the global component denominator remains unresolved and percentage is null. Original metadata audits retain their historical scopes. Full individual secondary census and joins, earned artifacts, expanded synthesis, versioned principal-party-transfer revisions, designated curation/integration and component/release/final-entry audits remain active.
+
+Before another source is admitted, its predecessor's exact publication/readback, source audit, housekeeping, final actual-source audit/status and fresh published-authority reload must be satisfied under the governing workflow. Admission then verifies exact local identity/CRC/OPF/structure, records current informed exposure/questions and seals zero-new-body preparation. Full actual text/ruby/residual/image reading and an uncoded seal precede formal outcomes. Extraction, prior principal validation, captions and marketing do not substitute for that work.
+
+## 5. Frozen derivation, validation and revision boundaries
+
+The main-series derivation and MAIN_ONLY_R1 suite remain retrievable through the [reconstruction audit](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_RECONSTRUCTION_SUITE_AUDIT.md) and [main-only freeze receipt](04%20Checkpoints%20and%20Model%20Validation/KONOSUBA_MAIN_ONLY_RECONSTRUCTION_SUITE_FREEZE.json). Their four principal models, party interaction and transfer models preserve original evidence and diagnostic qualifications. The39 commitments and original response/assessment histories are not a general accuracy statistic.
+
+The four unchanged-baseline source-local results are [YORI01](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/YORI01_ACCEPTED_ADJUDICATIONS.json), [MASK](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/MASK_ACCEPTED_ADJUDICATIONS.json), [DUST06](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/DUST06_ACCEPTED_ADJUDICATIONS.json) and [DUST07](04%20Checkpoints%20and%20Model%20Validation/WITHHELD_SOURCE_VALIDATION_EVIDENCE/DUST07_ACCEPTED_ADJUDICATIONS.json). Local failures, partial/ambiguous/not-tested states, reviewer limits and known exposure remain visible. Later whole-edition reading is informed and cannot be called a pristine holdout.
+
+All66 current immutable files,72 historical pins at their frozen revision and the four score files retain their governed byte identities. Earlier main generations/predictions/outcomes are never silently rewritten. Expanded evidence and current claim corrections are separately attributable. StageD must produce revised versions with traceable changes while preserving MAIN_ONLY_R1 and its accepted validation evidence. Secondary characters receive evidence-proportional roles/profiles/voice notes unless varied evidence supports full reconstruction.
+
+Historical early checkpoints cited some illustrations and a V03 afterword, without establishing a complete component inventory or known independent viewing scope. That legacy exposure remains declared; present component work neither claims universal historical nonexposure nor marks those components complete without actual inspection. Reader/narrator/alternate-view knowledge, same-lineage context and absence of acoustic/native-human validation remain explicit.
+
+## 6. Mandatory subjects and outstanding program
+
+The four mandatory principal subjects remain Satou Kazuma, Aqua, Megumin and Darkness, with party interaction and cross-context transfer as separate model responsibilities. Current main-only specialists remain in `05 Specialist Synthesis`; current main-only models/evidence remain in `06 Character Modeling and Reconstruction`. No new empty architecture layers or parallel project roots are required.
+
+All declared supplemental, mixed/reference and main excluded-component source programs have closed their stated publication gates. Remaining work is the full individual secondary census and event joins, earned monographs/models/bounded profiles, expanded specialist synthesis, separately versioned principal/party/transfer revisions, synchronized evidence/locators/indexes, designated curation/integration and final source/component/authority/release audits. Any later source operation still requires its applicable admission and receiving gates; none is opened by this paragraph. A character cohort or recovery milestone does not end the program, and a warm ending or paid task does not imply complete causal repair, full consent or model success.
+
+## 7. Core analytical commitments
+
+The project treats comedy as evidence, but as evidence whose literalness must be adjudicated.
+
+The analyst must distinguish:
+
+- stable disposition from one-off gag;
+- trait from temporary state;
+- ignorance from bad reasoning;
+- ability from judgment;
+- judgment from self-regulation;
+- deliberate impracticality from inability;
+- comic amplification from realistic baseline behavior;
+- Kazuma's narration from independently observable character evidence;
+- literal semantic meaning from pragmatic Japanese-language effect;
+- affection from politeness or idealization;
+- ritualized conflict from genuinely relationship-threatening conflict;
+- canonical farce from behavior expected to transfer into a more realistic crossover context.
+
+The project aims to explain **why a character selects an apparently foolish action**, not merely to label the action foolish.
+
+## 8. Prospective model-validation rule
+
+The prediction/validation responsibility spans the [original ledger](03%20Longitudinal%20Ledgers/KONOSUBA_MODEL_PREDICTION_VALIDATION_LEDGER.md) and [Continuation01](03%20Longitudinal%20Ledgers/KONOSUBA_MODEL_PREDICTION_VALIDATION_LEDGER_CONTINUATION_01.md). Existing forecasts, local outcomes, adverse evidence and original blank fields remain in their exact historical parts; further expanded-source entries append to the continuation.
+
+Character-model development is intentionally prospective.
+
+At each checkpoint, the project must freeze the current model and record falsifiable behavioral predictions **before** reading the next tranche. Later evidence then receives one of the established revision states:
+
+- PRESERVE
+- STRENGTHEN
+- REVISE
+- DOWNGRADE
+- REJECT
+- OPEN
+
+Prediction failures are analytical evidence. They must not be erased by silently rewriting the earlier model after the fact.
+
+## 11. Retrieval precedence
+
+For later work, retrieve in this order:
+
+1. this `CURRENT_STATE_AND_CORPUS_MAP.md`;
+2. governing framework/method document for the task;
+3. latest checkpoint and prospective prediction state;
+4. relevant longitudinal ledger;
+5. relevant volume deep reading;
+6. specialist synthesis or reconstruction model once those exist;
+7. Japanese primary source for final verification.
+
+A later synthesis never licenses invented evidence. Exact wording, linguistic claims, and scene-level assertions should escalate to the Japanese source.
+
+## 12. Current next actions
+
+Continue the structured current operation above. Each next source requires separate admission with informed exposure declared. Preserve original questions, the preceding working inquiries and adverse history before any new body is read. Only after complete actual reading/seal may formal coding, seventeen-responsibility analysis, ten-ledger uptake and exact publication follow.
+
+Further source units then proceed in the governed natural order and scopes in the matrix/architecture. Keep accepted past readings and frozen baseline evidence intact, and use attributed revisions for analytical corrections. Git/audit receipts own publication identities; this map owns present state and governing routes.
+```
+
+
+## Preserved operation before Levi cohort09 — 2026-10-20T06:13:07.283554+00:00
+
+**Hoost cohort08 has closed its full exact-source publication gate; the full individual and expanded synthesis/model program continues.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_HOOST_CHARACTER_MONOGRAPH.md), [model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_HOOST_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_HOOST_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_HOOST_COHORT_01_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_HOOSTCOHORT01_PUBLICATION_GATE_CLOSE.json) own uptake. Prior18actually read EXP01 integral image-prose pages/five groups are reused;1,172unique EXP03BASE slots/five members and13selected ledger rows/seven files are actually received. Scarce-skill dependence, particular friendship, fallible loyal search, coercion, resource-sensitive means and act-sensitive voice support six defeasible rules. Three same-root pairs/six first bodies retain underidentified address, generic/near-canonical rivals, same-bargain affect variation and exact hidden-truth invariance. No separate runtime/judge, independent source test, native-human adequacy, score or confidence gain follows.
+
+**Current factual qualification CR-SECONDARY-HOOST-003:** Read the [Hoost voice erratum](09%20Audits%20and%20Manifests/KONOSUBA_HOOST_FIRST_FOREST_VOICE_ATTRIBUTION_ERRATUM_01.json) with the preserved index. EXP03 U020P476–511 identifies the initially unknown voice as Hoost; it is not a separate actor. P488’s protection idea remains Megumin’s unconfirmed guess. Original index, lineage, monograph, model and closed gate remain exact. The [corrective publication gate](09%20Audits%20and%20Manifests/KONOSUBA_HOOSTVOICE01_PUBLICATION_GATE_CLOSE.json) and fresh authority reload are closed for source `de46f030039b8420d18756dc3d88e59aa1adf5f8`: all9,205remote paths/ten changed streams, source385tests, NO_OP housekeeping and final actual-source385tests/status/fresh1,029project-path reload are verified. The displayed final-workflow main metadata is distinct from its actual audited source.
+
+[Coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) retain157qualified working rows, no final population/percentage. Only Hoost changed in cohort08;156others and seven earlier scoped states were exact. Iris, Yunyun, Vanir, Wiz, Chris/Eris, Dust, Komekko and Hoost have closed scoped publication gates. Six original principal/party/transfer bodies plus eight provisional secondary models total fourteen current bodies. Remote9,203-path/thirty-stream readback, source audit, NO_OP housekeeping, final actual-source385-test audit/status and fresh1,027-project-path/authority reload are separately verified. All frozen forecasts, outcomes, scores and original null/blank fields remain exact.
+
+Complete MAIN01–17 reports, six checkpoints and earlier92documentary appendix retain declared receiving. All17main excluded/19supplemental/5mixed-reference source programs retain stated closed scopes. Full current ledgers preserve their earlier bytes as exact prefixes. Character State raw1–1623, Competence Context raw1–1374 and Decision Error raw1–1836 have now actually been received in full at their pinned current bytes. Humor Mechanics raw1 is next. These are analytical-derivative ledger readings, not new native source or independent-test credit. Continue full ledger/individual/event/alias/incidental dispositions, other earned monographs/models/profiles, expanded specialists, separately versioned principal-party-transfer models, designated curation/evaluation/integration and component/release/final-entry audits. No new main volume, protected merge, executor activation or full-program completion is claimed.
+
+## Levi cohort09 current expansion — 2026-10-20T06:13:07.283554+00:00
+
+Levi monograph/five-rule provisional model/index and source-known internal limitations are substantively received; containing publication gate pending. Six narrow EXP03 profiles and five individual replay PC candidates enter168qualified working rows. Three group rows remain historical aggregates. All ten rolling responsibilities were actually received at disclosed literal/verified-reuse scopes; no fresh primary or independent credit follows. Fourteen prior model bodies, historical forecasts/scores/nulls and Hoost original/erratum/gates remain exact. Full individual/specialist/six-versioned-model/curation/integration/component-release program continues.
+
+
+## Preserved Levi operation before full gate closure — 2026-10-20T06:31:28.926664+00:00
+
+**Levi cohort09 is substantively received; its containing publication gate is pending.** The new [monograph](05%20Specialist%20Synthesis/KONOSUBA_LEVI_CHARACTER_MONOGRAPH.md), [five-rule provisional model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_LEVI_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_LEVI_EVIDENCE_INDEX.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_LEVI_COHORT_01_RECEIVING_AND_PROVENANCE.json) distinguish perceived contest limits, specific updating, political choice, acknowledged debt with later coercion and printed stance. Aid precedes Ragcraft exposure; its causal weights remain OPEN. Four same-author hypothetical first bodies preserve generic/near-canonical rivals, exact hidden-truth invariance and overly coherent administrative English. No independent validity, Japanese adequacy, score or confidence gain follows.
+
+Eight earlier scoped secondary gates, all declared source programs and the Hoost factual correction full gate remain closed at their exact scopes. [CR-SECONDARY-HOOST-003](09%20Audits%20and%20Manifests/KONOSUBA_HOOST_FIRST_FOREST_VOICE_ATTRIBUTION_ERRATUM_01.json) still controls the preserved original index. Source`de46f030039b8420d18756dc3d88e59aa1adf5f8` audits certify that published source, not this later candidate. Six original principal/party/transfer bodies and eight entering secondary models remain exact; Levi adds a fifteenth model body with provisional reliability.
+
+The [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) and [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) now retain168working rows. Six EXP03 trial-party actors have individual scopedTier1 profiles in Character State; five replay PCs have separate substantial candidates, without a Tier1 ceiling. Three old group rows are historical routes and another discovery bucket stays open. These are not final people/tiers or a percentage.
+
+Complete MAIN01–17 reports, six checkpoints, earlier92 documentary appendix and supplemental/mixed report routes retain their declared receiving. All ten rolling ledger responsibilities have now actually been received in eleven physical current files, through literal views plus explicitly verified exact prior-semantic reuse where recorded. This is analytical-derivative receiving, not new native or independent reading. Continue full individual/event/alias/incidental reconciliation, other earned artifacts, expanded seven specialists and extended/full-series syntheses, six separately versioned principal/party/transfer models, designated curation/evaluation/integration and component/release/final-entry audits. No source admission, protected merge, executor activation or full-program completion is claimed.
+
+## Levi cohort09 exact publication gate closed — 2026-10-20T06:31:28.926664+00:00
+
+Source`02a355704ac14db3455f1f738c92a6c576e78746`/tree`6b6e5af77b4c7f1bbe54b567f5d72a4e5c3da046`: all9,215remote paths/29changed streams, source39379825295/NO_OP housekeeping39380153236/final actual-source39380197761, each full audit385tests/zero5non-success/selectionfalse and fresh1,039project/control/model reload verified. Fifteen model bodies, earlier histories/errata/gates and six source-local profiles remain exact. Full census/specialist/six-versioned-model/curation/integration/component-release program remains active; percentage null.
+
+
+## Preserved operation before cohort10 — 2026-10-20T07:02:46.042359+00:00
+
+**Levi cohort09 has closed its full exact-source publication gate; the full KonoSuba program continues.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_LEVI_CHARACTER_MONOGRAPH.md), [five-rule provisional model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_LEVI_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_LEVI_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_LEVI_COHORT_01_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_LEVICOHORT01_PUBLICATION_GATE_CLOSE.json) retain local contest limits, updating, political choice, gratitude with coercive grievance and printed stance. Aid precedes Ragcraft exposure; causal weights remain OPEN. Four same-author first bodies retain generic/near-canonical rivals, exact hidden-truth invariance and overly coherent administrative English, with no independent validity, Japanese adequacy, score or confidence gain.
+
+All9,215remote paths/29changed streams, full source385test audit, NO_OP housekeeping, final actual-source385test audit/status and fresh1,039project/control/model reload are verified for source`02a355704ac14db3455f1f738c92a6c576e78746`. Displayed final-workflow main metadata is distinct from the actual audited source. Six original principal/party/transfer models and nine provisional secondary models total fifteen unchanged current bodies after publication. Earlier gates and [CR-SECONDARY-HOOST-003](09%20Audits%20and%20Manifests/KONOSUBA_HOOST_FIRST_FOREST_VOICE_ATTRIBUTION_ERRATUM_01.json) remain exact.
+
+The [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) and [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) retain168qualified working rows. Six EXP03 trial-party actors have published source-local Tier1 profiles in Character State; five replay PCs have separate substantial candidates, without a Tier1 ceiling. Three old groups are historical routes and another discovery bucket stays open. This is no final population/tier denominator or percentage.
+
+Complete MAIN01–17 reports, six checkpoints, earlier92 documentary appendix and supplemental/mixed routes retain their stated receiving. All ten rolling ledger responsibilities were actually received in eleven physical files through literal views plus disclosed verified exact prior-semantic reuse; current cohort appendices preserve that history. Declared41source-object programs remain closed at their scopes. Continue full individual/event/alias/incidental dispositions, further earned artifacts, seven expanded specialists and extended/full-series syntheses, six separately versioned principal/party/transfer successors, designated curation/evaluation/integration and component/release/final-entry audits. No source admission, protected merge, executor activation or full-program completion is claimed.
+
+## Cohort10 current substantive expansion — 2026-10-20T07:02:46.042359+00:00
+
+Nos Tier2 monograph/index, high-confidence episode join, three bounded profiles and helper index are semantically received; external MAIN03report outcome/source-plane qualification preserves original bytes and reported cost. No new model: all15current model bodies/nineTier3subjects and previous scopes remain exact. Containing publication gate pending.168working rows are nonfinal; full census/expanded seven specialists/extended-fullseries/six separate StageD/curation-integration/component-release program continues.
+
+
+## Preserved cohort10 operation before full gate closure — 2026-10-20T07:30:32.042803+00:00
+
+**Cohort10 substantively receives Nos's Tier2 monograph and source-plane profiles; its containing publication gate is pending.** The [Nos monograph](05%20Specialist%20Synthesis/KONOSUBA_NOS_CHARACTER_MONOGRAPH.md) and [index](08%20Evidence%20and%20Indexes/KONOSUBA_NOS_EVIDENCE_INDEX.md) join the MAIN17castle knight with DUST07's displaced swordsman through specific name/role/armor/destination/castle cues. This is high-confidence inference, not an explicit cross-volume narrator equation. Own self-command, coalition affect, actual inference, real skill, errors and harm justify the monograph; no separate reconstruction is earned automatically.
+
+The [MAIN03 qualification](09%20Audits%20and%20Manifests/KONOSUBA_MAIN03_PERFORMER_OUTCOME_AND_SOURCE_PLANE_QUALIFICATION_01.json) preserves the frozen report while separating Megumin report, Aqua gift/intention account, visible props and Kazuma livelihood inference. Reported distress/externality remain; performed departure/completed farm work/permanent ruin are unestablished. Pierre, the reported performer and the mother receive narrow profiles in Character State; the helper staysTier0. Shared profession gives no proven alias or distinct-person certainty.
+
+The [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [cohort receiving](09%20Audits%20and%20Manifests/KONOSUBA_NOS_AND_INCIDENTAL_COHORT_01_RECEIVING_AND_PROVENANCE.json) retain168working rows, historical groups, a joined episode route and an open bucket. No final population or percentage follows. All nine priorTier3subject gates, fifteen model bodies, six earlier narrow profiles, source-program closures and prior errata remain exact. The [Levi gate](09%20Audits%20and%20Manifests/KONOSUBA_LEVICOHORT01_PUBLICATION_GATE_CLOSE.json) certifies published02a35570 and fresh1,039project paths, not this later candidate.
+
+Complete current ten-responsibility ledger receiving and earlier source/report/checkpoint histories retain their exact scopes.526source-known BASEcontextslots across five members are bounded rechecks, with no new whole-source/ruby/image/admission/independent-test credit. Continue all individual/event/alias/incidental dispositions, further earned artifacts, seven expanded specialists/extended-full-series syntheses, six separately versioned principal/party/transfer successors, designated curation/evaluation/integration and component/release/final-entry audits. No source admission, protected merge, executor activation or full-program completion is claimed.
+
+## Cohort10 full exact publication gate closed — 2026-10-20T07:30:32.042803+00:00
+
+Source `6958c3726a1dc3f9fb505915508af32a2f7e7bae` / tree `c5099aabc11179acdd12299c018de5c75fd4cb54`: all 9,221 remote paths and 25 changed streams, source 39385391510, NO_OP housekeeping 39385943214, final actual-source 39385994786, full source/final 385 tests with selection disabled/all five non-success categories zero, exact-source status and fresh 1,045 project/control paths verified. All fifteen model bodies, original MAIN03 report, prior gates/errata and historical scores/blanks/nulls remain exact. Nos Tier2 monograph, three profiles, helper index and joined episode are scoped dispositions. Full census, further artifacts, expanded specialists, six separately versioned StageD successors, designated curation/integration and component/release/final-entry work continue; percentage null.
+
+
+## Preserved operation before royal cohort11 — 2026-10-20T08:16:00.363533+00:00
+
+**Cohort10 has closed its full exact-source publication gate; the full KonoSuba program continues.** The [Nos monograph](05%20Specialist%20Synthesis/KONOSUBA_NOS_CHARACTER_MONOGRAPH.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_NOS_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_NOS_AND_INCIDENTAL_COHORT_01_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_NOSCOHORT01_PUBLICATION_GATE_CLOSE.json) preserve own self-command, coalition affect, actual inference, skill, errors and harmful conduct. The MAIN17/DUST07 identity join remains high-confidence multi-cue inference. Nos earns Tier2; a separate generative model is not automatically earned.
+
+The [MAIN03 qualification](09%20Audits%20and%20Manifests/KONOSUBA_MAIN03_PERFORMER_OUTCOME_AND_SOURCE_PLANE_QUALIFICATION_01.json) leaves the original report exact and separates Megumin report, Aqua gift/intention account, visible props and Kazuma livelihood inference. Reported distress and externality remain; completed departure/farming/permanent ruin are not proved. Pierre, the reported performer and the mother have narrow profiles in Character State; the helper has an incidental index. No Pierre/MAIN03 alias or distinct-person certainty is established.
+
+All 9,221 remote paths and 25 changed streams, source/final 385-test audits, NO_OP housekeeping, exact-source final status and fresh 1,045 project/control paths are verified for `6958c3726a1dc3f9fb505915508af32a2f7e7bae`. Final workflow main metadata is distinct from the verified actual source. All fifteen model bodies, nine prior Tier3 subjects, earlier gates/errata and historical failures/scores/blanks/nulls remain exact.
+
+The [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) and [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) retain 168 working records, historical groups, a joined episode route and an open discovery bucket. Nine narrow profiles and one monograph-only subject do not close the full population or tier denominator. All ten rolling ledger responsibilities and source/report/checkpoint receiving retain their exact earlier scopes. The current 526 BASE-context rechecks add no new global unique-primary, full-source, ruby, image, admission or independent-test credit.
+
+Continue all individual/event/alias/incidental dispositions, further earned artifacts, seven expanded specialists and extended/full-series syntheses, six separately versioned principal/party/transfer successors, designated curation/evaluation/integration and component/release/final-entry audits. No protected merge, executor activation, new source admission or full-program completion is claimed; percentage remains null.
+
+## Royal cohort11 current substantive expansion — 2026-10-20T08:16:00.363533+00:00
+
+Claire and Rain each have a separate monograph, five-rule provisional model and evidence index. Seven same-author first bodies retain an invented council defect, generic/near-canonical rivals, designed/primed contrasts and unknown thresholds. Two targeted census rows change;166 others and all earlier histories remain exact. Fifteen entering models are preserved; two new candidate bodies make seventeen after adoption. Full containing publication gate pending; no new source/independent credit. Full census, further artifacts, seven expanded specialists/full-series synthesis, six separate Stage D successors and designated curation/integration/component-release/final-entry program continue.
+
+
+## Preserved royal cohort11 operation before gate closure — 2026-10-20T08:48:29.372932+00:00
+
+**Royal cohort11 substantively receives Claire and Rain as separate scoped Tier3 model candidates; its containing publication gate is pending.** Their individual monographs, five-rule models and evidence indexes retain own agency, constraints, contrary choices, ordinary concerns and source-sensitive voice. [Claire](05%20Specialist%20Synthesis/KONOSUBA_CLAIRE_CHARACTER_MONOGRAPH.md) combines office/skill, conditional rank restraint, affection with refusals and imposed control. [Rain](05%20Specialist%20Synthesis/KONOSUBA_RAIN_CHARACTER_MONOGRAPH.md) combines practical repair, finite means, contextual knowledge/protest and warning with compromised compliance.
+
+The shared [provenance](08%20Evidence%20and%20Indexes/KONOSUBA_CLAIRE_RAIN_NATIVE_AND_DERIVATIVE_PROVENANCE_01.json) receives 3,285 known-source BASE context slots in eleven members/eight admitted objects, counted once. Rain's cast and Iris's surprise passenger, proposed versus performed treatment, actual memory gaps and later recovery/guarantor reports, and Dust controlling Rain's body retain exact actors and planes. No fresh global unique-primary/full-source/ruby/image/admission/independent credit follows.
+
+Seven first bodies follow the bound prebody contract. Claire's B appeal response invents a council absent from the packet; the defect stays exact. Reader-only truth does not become new knowledge; Rain's cost pair and unmatched primed compliance case retain generic-role and near-canonical rivals. No separate runtime/judge, Japanese adequacy, capability grade, source accuracy or confidence gain is claimed.
+
+The [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) retains 168 nonfinal working records. Two rows change;166 others and all earlier histories remain exact. Fifteen entering models and nine prior model-subject gates are protected; two new candidates would make seventeen model bodies after adoption. Nos Tier2 monograph and nine bounded profiles retain their scopes. The [Nos gate](09%20Audits%20and%20Manifests/KONOSUBA_NOSCOHORT01_PUBLICATION_GATE_CLOSE.json) certifies published `6958c372` and fresh 1,045 project paths, not this later candidate.
+
+Complete source/report/checkpoint and ten-ledger receiving retain their exact scopes. Continue full individual/event/alias/incidental dispositions, further earned artifacts, seven expanded specialists and extended/full-series syntheses, six separately versioned principal/party/transfer successors, designated curation/evaluation/integration and component/release/final-entry audits. No new source admission, protected merge, executor activation or full-program completion is claimed; percentage null.
+
+## Royal cohort11 full exact-source gate closed — 2026-10-20T08:48:29.372932+00:00
+
+Source `56dd3653c85d475ab85cdf891202d8e97531d729` / tree `23c73348bd59d7a231ffc85e0644884050732ae5`: all 9,239 remote paths and 37 changed streams, source 39394115696, NO_OP housekeeping 39394836833, final actual-source 39394885667, full source/final 385 tests with selection disabled/all five non-success categories zero, exact-source status and fresh 1,063 project/control paths verified. All seventeen model bodies, entering fifteen models, original reports, prior gates/errata, first bodies and historical scores/blanks/nulls remain exact. Claire and Rain each earn a scoped Tier3 model/monograph/index; no independent accuracy, native-human voice adequacy, capability grade or confidence gain. Eleven secondary model subjects, nine bounded profiles and one Nos Tier2 monograph-only subject retain different scopes. Full census, further earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors, designated curation/evaluation/integration and component/release/final-entry work continue; percentage null.
+
+
+## Preserved operation before Luna cohort12 — 2026-10-20T09:00:50.328496+00:00
+
+**Royal cohort11 has closed its full exact-source publication gate; the full KonoSuba program continues.** [Claire](05%20Specialist%20Synthesis/KONOSUBA_CLAIRE_CHARACTER_MONOGRAPH.md) and [Rain](05%20Specialist%20Synthesis/KONOSUBA_RAIN_CHARACTER_MONOGRAPH.md) have separate monographs, five-rule models and evidence indexes. [Receiving](09%20Audits%20and%20Manifests/KONOSUBA_ROYAL_COHORT_11_RECEIVING_AND_PROVENANCE.json) and the [exact-source gate](09%20Audits%20and%20Manifests/KONOSUBA_ROYAL_COHORT11_PUBLICATION_GATE_CLOSE.json) distinguish substantive receiving, publication and later capability evaluation.
+
+Source `56dd3653c85d475ab85cdf891202d8e97531d729` / tree `23c73348bd59d7a231ffc85e0644884050732ae5`: all 9,239 remote paths and 37 changed streams, source 39394115696, NO_OP housekeeping 39394836833, final actual-source 39394885667, full source/final 385 tests with selection disabled/all five non-success categories zero, exact-source status and fresh 1,063 project/control paths verified. All seventeen model bodies, entering fifteen models, original reports, prior gates/errata, first bodies and historical scores/blanks/nulls remain exact. Claire and Rain each earn a scoped Tier3 model/monograph/index; no independent accuracy, native-human voice adequacy, capability grade or confidence gain. Eleven secondary model subjects, nine bounded profiles and one Nos Tier2 monograph-only subject retain different scopes. Full census, further earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors, designated curation/evaluation/integration and component/release/final-entry work continue; percentage null.
+
+The shared [provenance](08%20Evidence%20and%20Indexes/KONOSUBA_CLAIRE_RAIN_NATIVE_AND_DERIVATIVE_PROVENANCE_01.json) counts 3,285 known-source BASE context slots in eleven members/eight admitted objects once. Actors, reports, body controllers and later knowledge remain distinct. Seven same-author hypothetical first bodies preserve the invented council, generic/near-canonical rivals, designed cost contrast and unmatched primed compliance case. No new global unique-primary/full-source/ruby/image/admission/independent credit.
+
+The [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) and [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) retain 168 nonfinal working records. Two rows receive gate closure;166 others and all earlier histories stay exact. Historical groups, episode alias and open discovery bucket are not a final population or tier denominator. Complete source/report/checkpoint and ten-ledger receiving retain their exact scopes. No protected merge, executor activation, new source admission or full-program completion is claimed.
+
+## Luna cohort12 substantive expansion — 2026-10-20T09:00:50.328496+00:00
+
+Luna has a separate monograph, four-rule provisional model and evidence index. Three actual same-author first bodies retain designed audience leverage, continued asking after refusal and unmatched hopeful appraisal; generic-role/company rivals, tidy English and unisolated mechanisms remain. One target row changes;167 others and all histories stay exact. Seventeen entering models protected, one new candidate makes eighteen after adoption. Full containing publication gate pending. No new global source/independent credit. Full census, further artifacts, expanded seven specialists/full-series synthesis, six separate StageD successors and designated curation/integration/component-release/final-entry work continue; percentage null.
+
+
+## Preserved Luna cohort12 operation before gate closure — 2026-10-20T09:17:45.612017+00:00
+
+**Luna cohort12 substantively receives a scoped Tier3 model candidate; its containing publication gate is pending.** Her [monograph](05%20Specialist%20Synthesis/KONOSUBA_LUNA_CHARACTER_MONOGRAPH.md), [four-rule model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_LUNA_RECONSTRUCTION_MODEL.md) and [evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_LUNA_EVIDENCE_INDEX.md) preserve own work, finite means, ordinary wants, actual pressure and real withdrawal. Useful selection, gratitude and payment do not supply broad consent, repair or infallible judgment.
+
+The current [provenance](08%20Evidence%20and%20Indexes/KONOSUBA_LUNA_NATIVE_AND_DERIVATIVE_PROVENANCE_01.json) counts1033known-source BASEcontextslots in eight members/four admitted objects once. Vanir's narrator knowledge, Luna's own words, complaint and payment reports, DarkStalker narration and Assassin's mediated objection retain distinct planes. Three actual same-author internal first bodies preserve a designed audience contrast, continued asking after refusal and an unmatched hopeful plan. Generic official/company rivals, tidy English and unknown thresholds remain; no source/independent accuracy, Japanese adequacy, capability grade or confidence gain.
+
+The [royal gate](09%20Audits%20and%20Manifests/KONOSUBA_ROYAL_COHORT11_PUBLICATION_GATE_CLOSE.json) certifies published `56dd3653` and fresh1063project paths, controls and17models, not this later candidate. Eleven prior scoped model-subject gates, Nos Tier2 monograph and nine bounded profiles retain their scopes. One row changes;167 others and all earlier histories remain exact. One new model would make eighteen bodies after adoption.
+
+The [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) retains168nonfinal working records; historical groups, episode alias and open discovery bucket are not a final population or tier denominator. Full source/report/checkpoint and ten-ledger receiving retain exact scopes. Continue all individual/event/alias/incidental dispositions, further earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work. No new admission, protected merge, executor activation or full-program completion; percentage null.
+
+## Luna cohort12 full exact-source gate closed — 2026-10-20T09:17:45.612017+00:00
+
+Source `432b8fd18d0d4ad0047defc8d8a614ecfb2770f4` / tree `779d0f1f1d581c991aac25a0507c163f39b205cc`: all 9,250 remote paths and 30 changed streams, source 39398221230, NO_OP housekeeping 39398653037, final actual-source 39398706376, full source/final 385 tests with selection disabled/all five non-success categories zero, exact-source status and fresh 1,074 project/control paths verified. All eighteen model bodies, entering seventeen models, original reports, earlier gates/errata, first bodies and historical scores/blanks/nulls remain exact. Luna earns a scoped Tier3 four-rule model/monograph/index; no independent accuracy, native-human voice adequacy, capability grade or confidence gain. Twelve secondary model subjects, nine bounded profiles and one Nos Tier2 monograph-only subject retain different scopes. Full census, further earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors, designated curation/evaluation/integration and component/release/final-entry work continue; percentage null.
+
+
+## Preserved operation before Cecily/Zesta cohort13 — 2026-10-20T10:24:46.733311+00:00
+
+**Luna cohort12 has closed its full exact-source publication gate; the full KonoSuba program continues.** Her [monograph](05%20Specialist%20Synthesis/KONOSUBA_LUNA_CHARACTER_MONOGRAPH.md), [four-rule model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_LUNA_RECONSTRUCTION_MODEL.md) and [evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_LUNA_EVIDENCE_INDEX.md) preserve useful work, own relief/company goals, actual social pressure and real boundary-respecting withdrawal. [Receiving](09%20Audits%20and%20Manifests/KONOSUBA_LUNA_COHORT_12_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_LUNA_COHORT12_PUBLICATION_GATE_CLOSE.json) distinguish semantic receiving, publication and capability evaluation.
+
+Source `432b8fd18d0d4ad0047defc8d8a614ecfb2770f4` / tree `779d0f1f1d581c991aac25a0507c163f39b205cc`: all 9,250 remote paths and 30 changed streams, source 39398221230, NO_OP housekeeping 39398653037, final actual-source 39398706376, full source/final 385 tests with selection disabled/all five non-success categories zero, exact-source status and fresh 1,074 project/control paths verified. All eighteen model bodies, entering seventeen models, original reports, earlier gates/errata, first bodies and historical scores/blanks/nulls remain exact. Luna earns a scoped Tier3 four-rule model/monograph/index; no independent accuracy, native-human voice adequacy, capability grade or confidence gain. Twelve secondary model subjects, nine bounded profiles and one Nos Tier2 monograph-only subject retain different scopes. Full census, further earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors, designated curation/evaluation/integration and component/release/final-entry work continue; percentage null.
+
+The current [provenance](08%20Evidence%20and%20Indexes/KONOSUBA_LUNA_NATIVE_AND_DERIVATIVE_PROVENANCE_01.json) counts 1,033 known-source BASE context slots/eight members/four objects once. Three same-author hypothetical first bodies retain designed audience leverage, continued asking after refusal, an unmatched hopeful plan, generic official/company rivals and tidy English. Hidden inaccessible intent is not an ignored knowable cue. No new global unique-primary/full-source/ruby/image/admission/independent credit.
+
+The [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) and [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) retain 168 nonfinal records. One row receives gate closure;167 others and all prior histories stay exact. Historical groups, episode alias and open discovery bucket are not a final population or tier denominator. Complete source/report/checkpoint/ten-ledger receiving retains exact scopes. No protected merge, executor activation, new admission or full-program completion is claimed.
+
+## Cecily and Zesta cohort13 substantive receiving — 2026-10-20T10:24:46.733311+00:00
+
+Cecily and Zesta each receive a separate monograph, four-rule scoped model and event index. Eight actual same-author first bodies retain designed sensitivity/invariance, generic rivals, stage/style defects and continued pressure without repair, accuracy/Japanese/capability/confidence gain. Two Tier1 profiles receive Tristan and existing reporting priest142. Nineteen source-bound records extend168to187workingrecords, not final unique-person population; three old rows targeted,165others exact. Eighteen entering model bodies protected; two additions make20/fourteen secondary model subjects. Nos Tier2/nine prior profiles retained; two new profiles make eleven. Exact containing publication gate pending; full census/synthesis/six StageD successors/designated curation/evaluation/integration/release continue; percentage null.
+
+
+## Preserved cohort13 operation before gate closure — 2026-10-20T10:51:34.613595+00:00
+
+**Cecily and Zesta cohort13 receive separate scoped models; their containing publication gate is pending.** Each has a monograph, four-rule model and event index. [Shared provenance](08%20Evidence%20and%20Indexes/KONOSUBA_CECILY_ZESTA_NATIVE_AND_DERIVATIVE_PROVENANCE_01.json) preserves3702knownBASEcontextslots/fifteenmembers/sevenobjects plus20known image-prose pages once. Useful work, power and particular care coexist with false appraisal, deception, coercion and unreliable protection; actor/access/action stages stay separate.
+
+Eight actual same-author hypothetical first bodies follow frozen contracts and retain generic rivals, weak discrimination, invariant Zesta departure, stage/style defects and continued pressure. No source/independent/Japanese/capability/confidence gain. [Two bounded clergy profiles](05%20Specialist%20Synthesis/KONOSUBA_COHORT13_BOUNDED_PROFILES.md) receive Tristan and existing reporting priest142; [nineteen source-bound returns](08%20Evidence%20and%20Indexes/KONOSUBA_CECILY_ZESTA_COHORT13_CENSUS_RETURN_INDEX.md) bring working records to187, not a final population.
+
+The [Luna gate](09%20Audits%20and%20Manifests/KONOSUBA_LUNA_COHORT12_PUBLICATION_GATE_CLOSE.json) certifies432b8fd1/1074publishedprojectpaths/18models, not this later candidate. Eighteen entering bodies protected; two additions would make20models/fourteen scoped secondary model subjects. Nos Tier2 monograph and nine earlier profiles retain scopes; two more would make eleven. Three existing rows change;165others and all historical protections stay exact.
+
+Continue the full individual/event/alias/incidental census, further earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work. All41declared source programs retain their closed exact scopes. No new admission, protected merge, executor activation or full-program completion; percentage null.
+
+## Cecily and Zesta cohort13 full exact-source gate closed — 2026-10-20T10:51:34.613595+00:00
+
+Source `9904a30d88aadc00d8d5748a28e1bc1be3d43eef` / tree `4bcb52bf2402477741b47e8e1fa4a889217a095f`: all9,271remote paths and40changed streams exact; source 39409185153, NO_OP housekeeping 39409888446, final actual-source 39409943168; source/final385fulltests, selection disabled/all five non-success categories zero, exact-source status and fresh1,095project/control paths verified. Twenty current model bodies include eighteen unchanged entering models and two separate four-rule candidates. Eight source-known same-author first bodies retain generic rivals, weak discrimination, invariant action, stage/style defects and continued pressure without repair or independent/Japanese/capability/confidence gain. Two Tier1 clergy profiles and19qualifiedindividual/occurrence records retain source/identity limits;187workingrecords are not final people. Fourteen scoped secondary model subjects, eleven bounded profiles and Nos Tier2 retain separate scopes. Full census, further earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+
+## Preserved operation before clergy/merchant cohort14 — 2026-10-20T11:15:25.845559+00:00
+
+**Cecily and Zesta cohort13 has closed its full exact-source publication gate; the full KonoSuba program continues.** Separate [Cecily monograph](05%20Specialist%20Synthesis/KONOSUBA_CECILY_CHARACTER_MONOGRAPH.md)/[model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_CECILY_RECONSTRUCTION_MODEL.md) and [Zesta monograph](05%20Specialist%20Synthesis/KONOSUBA_ZESTA_CHARACTER_MONOGRAPH.md)/[model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_ZESTA_RECONSTRUCTION_MODEL.md) preserve wanted ordinary lives, useful skills, particular care, mistaken appraisal, deception and coercion. [Two clergy profiles](05%20Specialist%20Synthesis/KONOSUBA_COHORT13_BOUNDED_PROFILES.md), [individual returns](08%20Evidence%20and%20Indexes/KONOSUBA_CECILY_ZESTA_COHORT13_CENSUS_RETURN_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_CECILY_ZESTA_COHORT_13_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_CECILY_ZESTA_COHORT13_PUBLICATION_GATE_CLOSE.json) own distinct scopes.
+
+Source `9904a30d88aadc00d8d5748a28e1bc1be3d43eef` / tree `4bcb52bf2402477741b47e8e1fa4a889217a095f`: all9,271remote paths and40changed streams exact; source 39409185153, NO_OP housekeeping 39409888446, final actual-source 39409943168; source/final385fulltests, selection disabled/all five non-success categories zero, exact-source status and fresh1,095project/control paths verified. Twenty current model bodies include eighteen unchanged entering models and two separate four-rule candidates. Eight source-known same-author first bodies retain generic rivals, weak discrimination, invariant action, stage/style defects and continued pressure without repair or independent/Japanese/capability/confidence gain. Two Tier1 clergy profiles and19qualifiedindividual/occurrence records retain source/identity limits;187workingrecords are not final people. Fourteen scoped secondary model subjects, eleven bounded profiles and Nos Tier2 retain separate scopes. Full census, further earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+The [provenance](08%20Evidence%20and%20Indexes/KONOSUBA_CECILY_ZESTA_NATIVE_AND_DERIVATIVE_PROVENANCE_01.json) counts3702knownBASEcontextslots/fifteenmembers/sevenobjects plus20knownimage-prose pages once. Counts include others/blanks, not per-subject independent trials. Two private prebody indices retain original CRLF; disclosed publication derivatives change only line endings. Frozen models/inputs/firstbodies and prior histories remain exact.
+
+The [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) and [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) retain187qualifiedsource-bound records, not final unique population or tiers. Four status rows receive closure;183others exact. Complete prior41source programs/report/checkpoint/ten-responsibility scopes remain. No protected merge, executor activation, new admission or full-program completion is claimed.
+
+## Four clergy and merchant bounded profiles — 2026-10-20T11:15:25.845559+00:00
+
+Four existing records170/171/172/177 receive separate bounded Tier1 profiles: returning Axis guide, distinct Axel/Arcanretia Eris priests and merchant chair. Exact earlier guide co-reference and actual kick versus unproved mob participation; refusal/Powered/defense; actual agreement, reported reward delivery and visible bag retain attribution/action stages.534knownBASEcontexts/ninemembers/fiveobjects are not new global/full/ruby/image/admission/independent credit. Four rows targeted,183others exact;187records not final population. Twenty model bodies/fourteen scoped secondary model subjects/Nos Tier2/eleven prior profiles exact; four current profiles would make fifteen. No new model/test/grade/confidence or fixed tier ceiling. Current Claire/Rain/Luna pending-status sentence corrected to their closed gates; historical chronology retained. Containing gate pending; full program/six separate StageD successors/designated ownership continue; percentage null.
+
+
+## Preserved cohort14 operation before gate closure — 2026-10-20T11:38:58.506493+00:00
+
+**Four clergy and merchant profiles are semantically received; the containing cohort14 publication gate is pending.** The returning Axis guide, separate Axel/Arcanretia Eris priests and merchant chair receive [bounded profiles](05%20Specialist%20Synthesis/KONOSUBA_COHORT14_CLERGY_AND_MERCHANT_BOUNDED_PROFILES.md) with an [event index](08%20Evidence%20and%20Indexes/KONOSUBA_CLERGY_AND_MERCHANT_EVIDENCE_INDEX.md). The exact earlier guide co-reference, actual kick versus unproved mob participation, recipient denials, performed defensive spell and agreement/reward stages stay explicit.
+
+Two later packets have534knownBASEcontextslots/ninemembers/fiveobjects, including repetitions and adjacent actors. No new admission, globalunique/full/ruby/image/independent credit, model, scenario output, accuracy/confidence/capability grade or fixed tier ceiling. Twenty model bodies/fourteen scoped secondary model subjects and Nos Tier2 remain exact. Eleven earlier bounded profiles plus four candidates would make fifteen after adoption. Four existing census rows change;183others remain exact, and the working count stays187nonfinal records.
+
+The [Cecily/Zesta cohort13 gate](09%20Audits%20and%20Manifests/KONOSUBA_CECILY_ZESTA_COHORT13_PUBLICATION_GATE_CLOSE.json) certifies9904a30d/1095projectpaths/20models, not this later candidate. Full candidate review, preflight, normal publication, remote readback, source audit, housekeeping, final actual-source audit and fresh reload are still required for cohort14.
+
+Continue the full individual/event/alias/incidental reconciliation and earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work. All41declared source programs retain exact closed scopes; full program active and percentage null.
+
+## Clergy and merchant cohort14 full exact-source gate closed — 2026-10-20T11:38:58.506493+00:00
+
+Source `587fb9d0eea923c730c4e7e532dfc4929862e344` / tree `b673527a6ef11dd7f24dda060dcd8eb9f6ee7245`: all9,276remote paths and24changed streams exact; source 39414733032, NO_OP housekeeping 39415444499, final actual-source 39415509323; source/final385fulltests, selection disabled/all five non-success categories zero, exact-source status and fresh1,100project/control paths verified. Four bounded Tier1 profiles receive returning Axis guide, distinct Axel/Arcanretia Eris priests and merchant chair. Direct harm, refusal, actual defense, agreement and reported reward delivery/visible money retain actors and stages. Two known packets534BASEcontextslots/ninemembers/fiveobjects include repetitions and adjacent actors; zero new globalunique/full/ruby/image/admission/independent credit. Twenty model bodies/fourteen scoped secondary model subjects/Nos Tier2 stay exact; four profiles make fifteen. No new model/test/grade/confidence or fixed tier ceiling;187records are not final people. Full census/earned artifacts/seven expanded specialists/full-series/six separate StageD successors/designated curation/evaluation/integration/component-release/final entry continue; percentage null.
+
+
+## Cohort15 separate Leen, Keith and Taylor candidates — 2026-10-20T13:13:27.338436+00:00
+
+**Leen, Keith and Taylor have separate monographs and provisional conditional models; the containing cohort15 publication gate is pending.** Their event indices preserve individual agency, shared-event deduplication, source access, practical contributions, mistakes, coercion and partial repair: [Leen](08%20Evidence%20and%20Indexes/KONOSUBA_LEEN_EVIDENCE_INDEX.md), [Keith](08%20Evidence%20and%20Indexes/KONOSUBA_KEITH_EVIDENCE_INDEX.md), [Taylor](08%20Evidence%20and%20Indexes/KONOSUBA_TAYLOR_EVIDENCE_INDEX.md).
+
+Three new candidates add ten frozen rules and twelve actual source-known same-informed-author English first bodies with zero regeneration. Generic rivals, underidentification, unprobed branches, overcoherence and Leen practice-permission ambiguity remain. No pristine forecast, independent accuracy, source-validation/confidence gain, Japanese adequacy or capability grade. Earlier twenty model bodies are exact; the candidate would carry23models/seventeen scoped secondary subjects. Fifteen bounded profiles and Nos Tier2 remain unchanged. Relative to the verified post-cohort14 working census, rows14–16 receive new analytical dispositions and184other rows stay exact. Four earlier gate-closure status rows are also carried relative to published587fb9d0;187records remain nonfinal. Seven later packets2394knownBASEcontextslots/13members/7objects include repetitions/other actors/blanks, zero new globalunique/full/ruby/image/admission/independent credit.
+
+The [clergy/merchant cohort14 gate](09%20Audits%20and%20Manifests/KONOSUBA_CLERGY_MERCHANT_COHORT14_PUBLICATION_GATE_CLOSE.json) certifies587fb9d0/1100publishedprojectpaths/20models, with source39414733032, NO_OP housekeeping39415444499 and final39415509323,385fulltests in each audit. It does not certify this later candidate. Cohort15 still requires complete candidate review, author preflight, normal publication, full remote readback, source audit, housekeeping, final actual-source audit/status and fresh authority reload.
+
+Continue full individual/event/alias/incidental reconciliation and earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work. All41declared source programs retain exact closed scopes; full program active and percentage null. No protected merge, executor activation, new admission or designated global-output authorship.
+
+### Preserved preceding map operation
+
+**Four clergy and merchant profiles have closed their full exact-source cohort14 publication gate; the full KonoSuba program continues.** The returning Axis guide, distinct Axel/Arcanretia Eris priests and merchant chair now have [bounded profiles](05%20Specialist%20Synthesis/KONOSUBA_COHORT14_CLERGY_AND_MERCHANT_BOUNDED_PROFILES.md), an [event index](08%20Evidence%20and%20Indexes/KONOSUBA_CLERGY_AND_MERCHANT_EVIDENCE_INDEX.md), [native provenance](08%20Evidence%20and%20Indexes/KONOSUBA_CLERGY_AND_MERCHANT_NATIVE_PROVENANCE_01.json), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_CLERGY_MERCHANT_COHORT_14_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_CLERGY_MERCHANT_COHORT14_PUBLICATION_GATE_CLOSE.json). Their source-bound individual agency and actual/claimed/unperformed stages stay explicit.
+
+Source `587fb9d0eea923c730c4e7e532dfc4929862e344` / tree `b673527a6ef11dd7f24dda060dcd8eb9f6ee7245`: all9,276remote paths and24changed streams exact; source 39414733032, NO_OP housekeeping 39415444499, final actual-source 39415509323; source/final385fulltests, selection disabled/all five non-success categories zero, exact-source status and fresh1,100project/control paths verified. Four bounded Tier1 profiles receive returning Axis guide, distinct Axel/Arcanretia Eris priests and merchant chair. Direct harm, refusal, actual defense, agreement and reported reward delivery/visible money retain actors and stages. Two known packets534BASEcontextslots/ninemembers/fiveobjects include repetitions and adjacent actors; zero new globalunique/full/ruby/image/admission/independent credit. Twenty model bodies/fourteen scoped secondary model subjects/Nos Tier2 stay exact; four profiles make fifteen. No new model/test/grade/confidence or fixed tier ceiling;187records are not final people. Full census/earned artifacts/seven expanded specialists/full-series/six separate StageD successors/designated curation/evaluation/integration/component-release/final entry continue; percentage null.
+
+The current [census](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) and [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) retain187nonfinalrecords with four status rows changed and183others exact. Earlier41source/report programs and full ten-responsibility receiving retain exact qualified scopes. New local Leen/Keith/Taylor preparation follows its own receiving boundary; it cannot retrospectively validate this cohort. No protected merge, executor activation, new admission or full-program completion is claimed.
+
+
+## Preserved cohort15 operation before gate closure — 2026-10-20T13:47:53.507682+00:00
+
+**Leen, Keith and Taylor have separate monographs and provisional conditional models; the containing cohort15 publication gate is pending.** Their event indices preserve individual agency, shared-event deduplication, source access, practical contributions, mistakes, coercion and partial repair: [Leen](08%20Evidence%20and%20Indexes/KONOSUBA_LEEN_EVIDENCE_INDEX.md), [Keith](08%20Evidence%20and%20Indexes/KONOSUBA_KEITH_EVIDENCE_INDEX.md), [Taylor](08%20Evidence%20and%20Indexes/KONOSUBA_TAYLOR_EVIDENCE_INDEX.md).
+
+Three new candidates add ten frozen rules and twelve actual source-known same-informed-author English first bodies with zero regeneration. Generic rivals, underidentification, unprobed branches, overcoherence and Leen practice-permission ambiguity remain. No pristine forecast, independent accuracy, source-validation/confidence gain, Japanese adequacy or capability grade. Earlier twenty model bodies are exact; the candidate would carry23models/seventeen scoped secondary subjects. Fifteen bounded profiles and Nos Tier2 remain unchanged. Relative to the verified post-cohort14 working census, rows14–16 receive new analytical dispositions and184other rows stay exact. Four earlier gate-closure status rows are also carried relative to published587fb9d0;187records remain nonfinal. Seven later packets2394knownBASEcontextslots/13members/7objects include repetitions/other actors/blanks, zero new globalunique/full/ruby/image/admission/independent credit.
+
+The [clergy/merchant cohort14 gate](09%20Audits%20and%20Manifests/KONOSUBA_CLERGY_MERCHANT_COHORT14_PUBLICATION_GATE_CLOSE.json) certifies587fb9d0/1100publishedprojectpaths/20models, with source39414733032, NO_OP housekeeping39415444499 and final39415509323,385fulltests in each audit. It does not certify this later candidate. Cohort15 still requires complete candidate review, author preflight, normal publication, full remote readback, source audit, housekeeping, final actual-source audit/status and fresh authority reload.
+
+Continue full individual/event/alias/incidental reconciliation and earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work. All41declared source programs retain exact closed scopes; full program active and percentage null. No protected merge, executor activation, new admission or designated global-output authorship.
+
+## Leen, Keith and Taylor cohort15 full exact-source gate closed — 2026-10-20T13:47:53.507682+00:00
+
+Source `76851fae4b84b13b182e0112b17ccc5765bcd712` / tree `b4513500f6e87ce770a796e38dd19dc1d53235ab`: all9,300remote paths and43changed streams exact; source 39431008010, NO_OP housekeeping 39431926119, final actual-source 39431995144; both audits385fulltests, selection disabled/all five non-success categories zero, terminal reporters/exact-source status and fresh1,124project/control paths verified. Three distinct monographs and conditional models add ten rules and twelve actual source-known same-author English first bodies, zero regeneration. Generic rivals, underidentification, unprobed branches, overcoherence and Leen practice-permission ambiguity remain; publication checks are not independent behavioral accuracy, Japanese adequacy, capability grades or confidence gains. All23model bodies and original inputs/first bodies/assessments remain exact. Seventeen scoped secondary model subjects, fifteen bounded profiles and Nos Tier2 are scoped dispositions, not full census completion. Seven known preparation packets2394BASEcontextslots/13members/7objects include repetitions/other actors/blanks and supply zero new globalunique/full/ruby/image/admission/independent credit.187records remain nonfinal; full census, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+
+## Cohort16 separate Lolisa, Rionor and Feit artifacts — 2026-10-20T14:54:40.490143+00:00
+
+**Lolisa, Rionor and Feit have completed scoped semantic receiving; exact containing cohort16 publication remains pending.** Separate [Lolisa](08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_EVIDENCE_INDEX.md),[Rionor](08%20Evidence%20and%20Indexes/KONOSUBA_RIONOR_EVIDENCE_INDEX.md) and [Feit](08%20Evidence%20and%20Indexes/KONOSUBA_FEIT_EVIDENCE_INDEX.md) indices route three substantial monographs and one new Lolisa conditional model. [Native provenance](08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_ROYAL_DRAGON_NATIVE_PROVENANCE_01.json) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_LOLISA_ROYAL_DRAGON_COHORT_16_RECEIVING_AND_PROVENANCE.json) retain exact exposure and chronology.
+
+The candidate adds three rules and four actual source-known same-author English first replies,zero regeneration. H01 shows a provenance-related answer contrast with generic fandom/reciprocity rivals. H02 retains pressure after refusal and essentially the same chair grip; no completed forced movement or interview is inferred. Most R02 and own-threat R03 claims remain unprobed; compound inputs and a minor input-format typo remain visible. No independent source prediction,accuracy,Japanese adequacy,grade or confidence gain. Rionor and Feit earn Tier2 monographs without automatic models or case batteries; future reconstruction remains open. Prior23models exact; candidate24model bodies/eighteen scoped secondary subjects/fifteen bounded profiles/three monograph-only subjects including Nos.
+
+Seven pre-case packets2902knownBASEcontextslots/18members/7acceptedobjects and a separately dated20Ppost-case precision check total2922contexts/19members. They include repetitions,other actors,blanks and reports,with zero new globalunique/full/ruby/image/admission/independent credit. The post-case check is not backdated validation. Only existing census rows17-19 change analytically relative to verified post-C15current authority;184others exact. Three preceding C15gate-status rows are carried relative to published76851fae,so six rows differ from that parent and181others remain exact.187records are not a final unique population.
+
+Entering published source76851fae4b84b13b182e0112b17ccc5765bcd712/treeb4513500f6e87ce770a796e38dd19dc1d53235ab retains its [full C15gate](09%20Audits%20and%20Manifests/KONOSUBA_LEEN_PARTY_COHORT15_PUBLICATION_GATE_CLOSE.json): all9300paths/43changedstreams,source39431008010,NO_OPhousekeeping39431926119,final39431995144,both385fulltests and fresh1124projectpaths. That gate certifies its source,not this later candidate. C16still requires complete candidate review/preflight,normal push/full remote readback,source-housekeeping-final actual-source terminal reports/status and fresh authority reload. Full census,seven expanded specialists,extended/full-series synthesis,six separate StageDsuccessors,designated curation/evaluation/integration/component-release/final-entry remain unfinished; percentage null. No protected merge,executor activation,new admission or designated global-output authorship.
+
+### Preserved preceding map operation
+
+**Leen, Keith and Taylor have closed their full exact-source cohort15 publication gate; the full KonoSuba program continues.** Their distinct monographs, conditional models and event access are routed through [Leen](08%20Evidence%20and%20Indexes/KONOSUBA_LEEN_EVIDENCE_INDEX.md), [Keith](08%20Evidence%20and%20Indexes/KONOSUBA_KEITH_EVIDENCE_INDEX.md), [Taylor](08%20Evidence%20and%20Indexes/KONOSUBA_TAYLOR_EVIDENCE_INDEX.md), [provenance](08%20Evidence%20and%20Indexes/KONOSUBA_LEEN_PARTY_NATIVE_PROVENANCE_01.json), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_LEEN_PARTY_COHORT_15_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_LEEN_PARTY_COHORT15_PUBLICATION_GATE_CLOSE.json).
+
+Source `76851fae4b84b13b182e0112b17ccc5765bcd712` / tree `b4513500f6e87ce770a796e38dd19dc1d53235ab`: all9,300remote paths and43changed streams exact; source 39431008010, NO_OP housekeeping 39431926119, final actual-source 39431995144; both audits385fulltests, selection disabled/all five non-success categories zero, terminal reporters/exact-source status and fresh1,124project/control paths verified. Three distinct monographs and conditional models add ten rules and twelve actual source-known same-author English first bodies, zero regeneration. Generic rivals, underidentification, unprobed branches, overcoherence and Leen practice-permission ambiguity remain; publication checks are not independent behavioral accuracy, Japanese adequacy, capability grades or confidence gains. All23model bodies and original inputs/first bodies/assessments remain exact. Seventeen scoped secondary model subjects, fifteen bounded profiles and Nos Tier2 are scoped dispositions, not full census completion. Seven known preparation packets2394BASEcontextslots/13members/7objects include repetitions/other actors/blanks and supply zero new globalunique/full/ruby/image/admission/independent credit.187records remain nonfinal; full census, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+The census/coverage receive three gate-status rows relative to published76851fae, with184others exact. The earlier four cohort14 status rows were already carried in76851fae. New private Lolisa/Rionor/Feit preparation is separately receipted and cannot retrospectively validate this cohort. No protected merge, executor activation, new admission, designated global-output authorship or full-program completion is claimed.
+
+
+## Preserved cohort16 operation before gate closure — 2026-10-20T15:27:39.206585+00:00
+
+**Lolisa, Rionor and Feit have completed scoped semantic receiving; exact containing cohort16 publication remains pending.** Separate [Lolisa](08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_EVIDENCE_INDEX.md),[Rionor](08%20Evidence%20and%20Indexes/KONOSUBA_RIONOR_EVIDENCE_INDEX.md) and [Feit](08%20Evidence%20and%20Indexes/KONOSUBA_FEIT_EVIDENCE_INDEX.md) indices route three substantial monographs and one new Lolisa conditional model. [Native provenance](08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_ROYAL_DRAGON_NATIVE_PROVENANCE_01.json) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_LOLISA_ROYAL_DRAGON_COHORT_16_RECEIVING_AND_PROVENANCE.json) retain exact exposure and chronology.
+
+The candidate adds three rules and four actual source-known same-author English first replies,zero regeneration. H01 shows a provenance-related answer contrast with generic fandom/reciprocity rivals. H02 retains pressure after refusal and essentially the same chair grip; no completed forced movement or interview is inferred. Most R02 and own-threat R03 claims remain unprobed; compound inputs and a minor input-format typo remain visible. No independent source prediction,accuracy,Japanese adequacy,grade or confidence gain. Rionor and Feit earn Tier2 monographs without automatic models or case batteries; future reconstruction remains open. Prior23models exact; candidate24model bodies/eighteen scoped secondary subjects/fifteen bounded profiles/three monograph-only subjects including Nos.
+
+Seven pre-case packets2902knownBASEcontextslots/18members/7acceptedobjects and a separately dated20Ppost-case precision check total2922contexts/19members. They include repetitions,other actors,blanks and reports,with zero new globalunique/full/ruby/image/admission/independent credit. The post-case check is not backdated validation. Only existing census rows17-19 change analytically relative to verified post-C15current authority;184others exact. Three preceding C15gate-status rows are carried relative to published76851fae,so six rows differ from that parent and181others remain exact.187records are not a final unique population.
+
+Entering published source76851fae4b84b13b182e0112b17ccc5765bcd712/treeb4513500f6e87ce770a796e38dd19dc1d53235ab retains its [full C15gate](09%20Audits%20and%20Manifests/KONOSUBA_LEEN_PARTY_COHORT15_PUBLICATION_GATE_CLOSE.json): all9300paths/43changedstreams,source39431008010,NO_OPhousekeeping39431926119,final39431995144,both385fulltests and fresh1124projectpaths. That gate certifies its source,not this later candidate. C16still requires complete candidate review/preflight,normal push/full remote readback,source-housekeeping-final actual-source terminal reports/status and fresh authority reload. Full census,seven expanded specialists,extended/full-series synthesis,six separate StageDsuccessors,designated curation/evaluation/integration/component-release/final-entry remain unfinished; percentage null. No protected merge,executor activation,new admission or designated global-output authorship.
+
+## Lolisa, Rionor and Feit cohort16 full exact-source gate closed — 2026-10-20T15:27:39.206585+00:00
+
+Source `5ec165a0b9a209ad3d8781e751a3feb4064484e7` / tree `7e0431ff118502689b4e3f2bab0d4901b8c06975`: all 9,314 remote paths and 33 changed streams match. Source audit 39445400476, NO_OP housekeeping 39446324144 and final actual-source audit 39446399201 are verified. Both audits ran 385 full tests with selection disabled and all five non-success categories zero; terminal reporters and exact-source status passed. Fresh 1,138 project paths,12 governing controls and all 24 model bodies match the published source. Three individual monographs add one Lolisa conditional model/three rules and four actual source-known same-author English first replies,zero regeneration. Rionor and Feit retain Tier2 monograph scope with future reconstruction open. Generic rivals,partial rule coverage,compound inputs and the same chair grip/pressure after refusal remain; no completed movement or interview inferred. Publication checks add no independent behavioral accuracy,Japanese adequacy,grade or confidence gain. Seven pre-case known packets contain 2,902 BASE context slots/eighteen members/seven objects; the separately dated post-case 20P precision check brings known context to 2,922/nineteen members,with no backdated validation. Other actors,blanks,reports and prior qualified contexts are included,not new global unique/full/ruby/image/admission/independent coverage. Eighteen scoped secondary model subjects,fifteen bounded profiles and Nos/Rionor/Feit Tier2 monographs are scoped dispositions;187records remain nonfinal. Full census,seven expanded specialists,extended/full-series synthesis,six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+
+## Cohort17 separate Wolbach and Chomusuke artifacts — 2026-10-20T16:09:06.702226+00:00
+
+**Wolbach and Chomusuke have completed scoped semantic receiving; exact containing cohort17 publication remains pending.** Separate [Wolbach](08%20Evidence%20and%20Indexes/KONOSUBA_WOLBACH_EVIDENCE_INDEX.md) and [Chomusuke](08%20Evidence%20and%20Indexes/KONOSUBA_CHOMUSUKE_EVIDENCE_INDEX.md) indices route two substantial monographs and one Wolbach conditional model. [Native provenance](08%20Evidence%20and%20Indexes/KONOSUBA_WOLBACH_CHOMUSUKE_NATIVE_PROVENANCE_01.json) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_WOLBACH_CHOMUSUKE_COHORT_17_RECEIVING_AND_PROVENANCE.json) retain exact scope/chronology.
+
+Four provisional rules precede four exact all-adult English hypothetical inputs,then four actual first saved bodies and internal assessment,zero regeneration/repair. Same informed author anticipated directions and response ideas. H01different means share intended delivery; H02goal-purpose cues strongly drive refusal/cooperation and B adds an unvoiced blanket-favor obligation argument. Generic rivals remain; R03/R04largelyunprobed. No independent source prediction,accuracy,Japanese adequacy,grade or confidence gain. Chomusuke earns Tier2 monograph/index without automatic model/cases; future Tier3open. Prior24models exact; candidate25model bodies/nineteen scoped secondary subjects/fifteen bounded profiles/four monograph-only subjects Nos/Rionor/Feit/Chomusuke.
+
+Current union3093knownBASEcontextslots/twenty text members/seven accepted native objects plus eight separately inspected known EXP03 integral prose images with visible ruby includes collateral actors,blanks/reports/hypotheses and is not global coverage or independent decisions. Only rows20-21 change analytically relative current,185others exact. Three C16closure rows17-19 are carried relative published5ec165a0,so five rows differ from that parent and182others remain exact.187records are not a final population; private historical-only fields are not wholesale imported into canonical records.
+
+Entering source5ec165a0b9a209ad3d8781e751a3feb4064484e7/tree7e0431ff118502689b4e3f2bab0d4901b8c06975 retains its [full C16gate](09%20Audits%20and%20Manifests/KONOSUBA_LOLISA_ROYAL_DRAGON_COHORT16_PUBLICATION_GATE_CLOSE.json): all9314paths/33changedstreams,source39445400476,NO_OPhousekeeping39446324144,final39446399201,both385fulltests and fresh1138projectpaths. That gate certifies its source,not this candidate. C17requires full diff review/preflight,normal push/remote readback,source-housekeeping-final actual-source reports/status and fresh reload. Full census,seven expanded specialists,extended/full-series synthesis,six separate StageDsuccessors,designated curation/evaluation/integration/component-release/final-entry remain unfinished; percentage null. No protected merge,executor activation,new admission or global-output authorship.
+
+### Preserved preceding map operation
+
+**Lolisa, Rionor and Feit have closed their full exact-source cohort16 publication gate; the full KonoSuba program continues.** Their distinct [Lolisa](08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_EVIDENCE_INDEX.md),[Rionor](08%20Evidence%20and%20Indexes/KONOSUBA_RIONOR_EVIDENCE_INDEX.md) and [Feit](08%20Evidence%20and%20Indexes/KONOSUBA_FEIT_EVIDENCE_INDEX.md) indices route three monographs and one new model. [Provenance](08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_ROYAL_DRAGON_NATIVE_PROVENANCE_01.json),[receiving](09%20Audits%20and%20Manifests/KONOSUBA_LOLISA_ROYAL_DRAGON_COHORT_16_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_LOLISA_ROYAL_DRAGON_COHORT16_PUBLICATION_GATE_CLOSE.json) retain scope and exposure.
+
+Source `5ec165a0b9a209ad3d8781e751a3feb4064484e7` / tree `7e0431ff118502689b4e3f2bab0d4901b8c06975`: all 9,314 remote paths and 33 changed streams match. Source audit 39445400476, NO_OP housekeeping 39446324144 and final actual-source audit 39446399201 are verified. Both audits ran 385 full tests with selection disabled and all five non-success categories zero; terminal reporters and exact-source status passed. Fresh 1,138 project paths,12 governing controls and all 24 model bodies match the published source. Three individual monographs add one Lolisa conditional model/three rules and four actual source-known same-author English first replies,zero regeneration. Rionor and Feit retain Tier2 monograph scope with future reconstruction open. Generic rivals,partial rule coverage,compound inputs and the same chair grip/pressure after refusal remain; no completed movement or interview inferred. Publication checks add no independent behavioral accuracy,Japanese adequacy,grade or confidence gain. Seven pre-case known packets contain 2,902 BASE context slots/eighteen members/seven objects; the separately dated post-case 20P precision check brings known context to 2,922/nineteen members,with no backdated validation. Other actors,blanks,reports and prior qualified contexts are included,not new global unique/full/ruby/image/admission/independent coverage. Eighteen scoped secondary model subjects,fifteen bounded profiles and Nos/Rionor/Feit Tier2 monographs are scoped dispositions;187records remain nonfinal. Full census,seven expanded specialists,extended/full-series synthesis,six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+Three gate-status rows change relative to published5ec165a0,with184others exact. Earlier C15closure rows were already carried in that source. Separately receipted private Wolbach/Chomusuke source preparation cannot retrospectively validate C16. No protected merge,executor activation,new admission,designated global-output authorship or full-program completion is claimed.
+
+
+## Wolbach and Chomusuke cohort17 full exact-source gate closed — 2026-10-20T16:39:44.082658+00:00
+
+Source `3ed7a3e59383fc701f72073619ec8a7b5d6c16f2` / tree `995baa89ee644239afa783e887d7cea75d1ed247`: all 9,326 remote paths and 31 changed streams match. Source audit 39456715375, NO_OP housekeeping 39457421618 and final actual-source audit 39457492287 are verified. Both audits ran 385 full tests with selection disabled and all five non-success categories zero; terminal reporters and exact-source status passed. Fresh 1,150 project paths,12 governing controls and all 25 model bodies match the published source. Two substantial individual monographs add one four-rule Wolbach conditional model and four actual same-author source-known English first saved bodies,zero regeneration/repair. Chomusuke retains Tier2 monograph-only scope with future modeling open. H01explicit arm cue changes means/shared intended delivery; H02purpose/value cues strongly drive cooperation/refusal and B adds an unvoiced blanket-favor obligation argument. Generic rivals and largely unprobed R03/R04 remain; no completed whole task,bus journey or later conversation inferred. Publication checks add no independent behavioral accuracy,Japanese adequacy,grade or confidence gain. Six known text receipts bind 3,093 BASE context slots/twenty members/seven native objects plus eight separately inspected known EXP03 integral prose images with visible ruby. Collateral actors,blanks,reports and hypotheses are included,not new admission/global coverage/full-principal/ruby passes or independent decisions. Nineteen scoped secondary model subjects,fifteen bounded profiles and four monograph-only subjects Nos/Rionor/Feit/Chomusuke retain distinct maturity limits;187records remain nonfinal. Full census,seven expanded specialists,extended/full-series synthesis,six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+
+## Cohort18 separate Sena and Arnes artifacts — 2026-10-20T17:16:34.203945+00:00
+
+**Sena and Arnes have completed scoped semantic receiving; exact containing cohort18 publication remains pending.** Separate [Sena](08%20Evidence%20and%20Indexes/KONOSUBA_SENA_EVIDENCE_INDEX.md) and [Arnes](08%20Evidence%20and%20Indexes/KONOSUBA_ARNES_EVIDENCE_INDEX.md) indices route two substantial monographs and two provisional conditional models. [Native provenance](08%20Evidence%20and%20Indexes/KONOSUBA_SENA_ARNES_NATIVE_PROVENANCE_01.json) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_SENA_ARNES_COHORT_18_RECEIVING_AND_PROVENANCE.json) retain exact scope and freeze order.
+
+Three Sena/four Arnes rules precede eight exact all-adult English hypothetical inputs,then eight actual first saved root-authored bodies and internal assessments,zero regeneration/repair. Same informed author anticipated broad directions and response ideas. Strong contradiction/commitment/current-preference/information cues support generic rivals. Sena’s unprovided note/furniture and time ambiguity remain; Arnes’s uncued influence/extra-errand anticipation/broad silence remain,and both capability outputs grant two minutes/tap the schedule. Unprobed mechanisms remain open. No independent source prediction,accuracy,Japanese adequacy,grade or confidence gain. Prior25models exact; candidate27models/twenty-one scoped secondary subjects/fifteen bounded profiles/four monograph-only subjects Nos,Rionor,Feit,Chomusuke.
+
+Shared3,275knownBASEcontextslots/fifteen members/four accepted native objects include collateral,blanks,reports and hypotheses,not global coverage or independent decisions. No new image/full-ruby/source admission. Only rows22/50 change analytically relative current,185others exact. Two C17closure rows20/21 carry relative published3ed7a3e5,so four rows differ from that parent,183others exact.187records are not final people; private historical-only fields are not wholesale imported.
+
+Entering source3ed7a3e59383fc701f72073619ec8a7b5d6c16f2/tree995baa89ee644239afa783e887d7cea75d1ed247 retains its [full C17gate](09%20Audits%20and%20Manifests/KONOSUBA_WOLBACH_CHOMUSUKE_COHORT17_PUBLICATION_GATE_CLOSE.json): all9,326paths/31changedstreams,source39456715375,NO_OPhousekeeping39457421618,final39457492287,both385fulltests and fresh1,150projectpaths. It certifies that source,not this candidate. C18requires complete diff review/preflight,normal push/whole remote tree and changed bytes,source-housekeeping-final actual-source reports/status and fresh reload. Full census,seven expanded specialists,extended/full-series synthesis,six separate StageDsuccessors,designated curation/evaluation/integration/component-release/final-entry remain active; percentage null. No protected merge,executor activation,new admission or global-output authorship.
+
+### Preserved preceding map operation
+
+**Wolbach and Chomusuke have closed their full exact-source cohort17 publication gate; the full KonoSuba program continues.** Their separate [Wolbach](08%20Evidence%20and%20Indexes/KONOSUBA_WOLBACH_EVIDENCE_INDEX.md) and [Chomusuke](08%20Evidence%20and%20Indexes/KONOSUBA_CHOMUSUKE_EVIDENCE_INDEX.md) indices route two monographs and one conditional model. [Provenance](08%20Evidence%20and%20Indexes/KONOSUBA_WOLBACH_CHOMUSUKE_NATIVE_PROVENANCE_01.json),[receiving](09%20Audits%20and%20Manifests/KONOSUBA_WOLBACH_CHOMUSUKE_COHORT_17_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_WOLBACH_CHOMUSUKE_COHORT17_PUBLICATION_GATE_CLOSE.json) retain exact scope and exposure.
+
+Source `3ed7a3e59383fc701f72073619ec8a7b5d6c16f2` / tree `995baa89ee644239afa783e887d7cea75d1ed247`: all 9,326 remote paths and 31 changed streams match. Source audit 39456715375, NO_OP housekeeping 39457421618 and final actual-source audit 39457492287 are verified. Both audits ran 385 full tests with selection disabled and all five non-success categories zero; terminal reporters and exact-source status passed. Fresh 1,150 project paths,12 governing controls and all 25 model bodies match the published source. Two substantial individual monographs add one four-rule Wolbach conditional model and four actual same-author source-known English first saved bodies,zero regeneration/repair. Chomusuke retains Tier2 monograph-only scope with future modeling open. H01explicit arm cue changes means/shared intended delivery; H02purpose/value cues strongly drive cooperation/refusal and B adds an unvoiced blanket-favor obligation argument. Generic rivals and largely unprobed R03/R04 remain; no completed whole task,bus journey or later conversation inferred. Publication checks add no independent behavioral accuracy,Japanese adequacy,grade or confidence gain. Six known text receipts bind 3,093 BASE context slots/twenty members/seven native objects plus eight separately inspected known EXP03 integral prose images with visible ruby. Collateral actors,blanks,reports and hypotheses are included,not new admission/global coverage/full-principal/ruby passes or independent decisions. Nineteen scoped secondary model subjects,fifteen bounded profiles and four monograph-only subjects Nos/Rionor/Feit/Chomusuke retain distinct maturity limits;187records remain nonfinal. Full census,seven expanded specialists,extended/full-series synthesis,six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+Two gate-status rows change relative published3ed7a3e5,with185others exact. Earlier C16closure rows were already carried in that source. No protected merge,executor activation,new admission,designated global-output authorship or full-program completion is claimed.
+
+
+## Sena and Arnes cohort18 full exact-source gate closed — 2026-10-20T17:44:03.663249+00:00
+
+Source `5e001f0e5c97f994f9bce98707e2566026b74a33` / tree `a035ffafe045b633560c4a33b36d2f3691fbac47`: all9,343remote paths and36changed streams match. Source audit39465831329,NO_OPhousekeeping39466847043 and final actual-source audit39466913288 are verified. Both audits ran385full tests with selection disabled and all five non-success categories zero; terminal reporters and latest exact-source status passed. Fresh1,167project paths,12governing controls and all27model bodies match the published source. Separate substantial Sena/Arnes monographs add provisional three-rule/four-rule models and eight actual same-informed-author English first saved bodies,zero regeneration/repair. Sena’s strongly cued contradiction/commitment contrasts retain unprovided note/table/book and temporal ambiguity. Arnes’s explicitly cued current-preference/context contrasts retain an uncued influence suspicion,extra-errand anticipation and overstated silence; both capability versions grant two minutes/tap the schedule. Generic rivals and unprobed mechanisms remain; no completed recipient consent,staffed shift,return or presentation inferred. Six known text receipts bind3,275BASEcontextslots/fifteen members/four local native objects including collateral,blanks,reports and hypotheses,not new image/full-ruby/whole-source/admission/globalcoverage or independent decisions. Publication checks add no independent accuracy,Japanese adequacy,grade or confidence gain. Twenty-one scoped secondary model subjects,fifteen bounded profiles and four monograph-only Nos,Rionor,Feit,Chomusuke retain distinct maturity limits.187records remain nonfinal; full census,seven expanded specialists,extended/full-series synthesis,six separate StageDsuccessors and designated curation/evaluation/integration/component-release/final-entry work remain active; percentage null.
+
+
+## Cohort19 Rex and separate companion profiles — 2026-10-20T18:04:44.598318+00:00
+
+**Rex, Sophie and Terry completed scoped semantic receiving; exact cohort19 publication remains pending and the full KonoSuba program continues.** The [crew index](08%20Evidence%20and%20Indexes/KONOSUBA_REX_SOPHIE_TERRY_EVIDENCE_INDEX.md) routes a separate twelve-dimension Rex monograph/provisional three-rule model and individual Sophie/Terry bounded profiles. [Provenance](08%20Evidence%20and%20Indexes/KONOSUBA_REX_SOPHIE_TERRY_NATIVE_PROVENANCE_01.json) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_REX_SOPHIE_TERRY_COHORT_19_RECEIVING_AND_PROVENANCE.json) retain exact source,freeze and authorship scopes.
+
+Rex keeps selective ability judgment,partial corrections,actual team work and finite bodily readiness alongside ambition,pressure and a later role-sensitive invitation. Sophie’s correction/risk argument/spear support and Terry’s information/transport/interception remain their own; each profile is revisable without an automatic model or fixed ceiling. Four actual same-informed-author English first saved bodies/two controlled modern pairs have zero regeneration/repair. H01 changes evidential access but shares a help endpoint;H02 uses explicit refusal/role-fit cues and does not perform departure inA. Unasked capability challenge,blame shift,unprovided look/plan location/prior knowledge and largely unprobed RX-R02 remain. Generic rivals are strong; no independent accuracy,Japanese adequacy,grade or confidence gain. Five actual native receipts bind1,556 distinct known BASE context slots/six members/two native objects including other actors,blanks,reports and hypotheses,not new ruby/image/whole-source/admission/globalcoverage or independent decisions. Current candidate 28 model bodies/twenty-two secondary model subjects/seventeen bounded profiles/four monograph-only Nos,Rionor,Feit,Chomusuke retain different responsibilities. Prior 27 models and all frozen history remain intact.
+
+The preceding cohort18 source `5e001f0e5c97f994f9bce98707e2566026b74a33` closed its source audit 39465831329, NO_OP housekeeping 39466847043 and final audit 39466913288 gate. Both audits passed 385 full tests; 9,343 whole-tree paths, 36 changed streams, 1,167 fresh project paths and 27 models were verified. Cohort19 still requires complete candidate review, index preflight, normal push, whole remote tree/changed bytes, terminal source/HK/final reports/reporters/status and fresh published reload. Only analytical rows 51/52/53 change relative current, 184 others exact; carried C18 closure rows 22/50 make five differ from the parent, 182 others exact. The 187 records remain nonfinal. The full census, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain active; percentage null. No protected merge, executor activation, new admission or designated global-output authorship is claimed.
+
+### Preserved preceding map operation
+
+**Sena and Arnes have closed their full exact-source cohort18 publication gate; the full KonoSuba program continues.** Separate [Sena](08%20Evidence%20and%20Indexes/KONOSUBA_SENA_EVIDENCE_INDEX.md) and [Arnes](08%20Evidence%20and%20Indexes/KONOSUBA_ARNES_EVIDENCE_INDEX.md) indices route their substantial monographs and provisional models. [Provenance](08%20Evidence%20and%20Indexes/KONOSUBA_SENA_ARNES_NATIVE_PROVENANCE_01.json),[receiving](09%20Audits%20and%20Manifests/KONOSUBA_SENA_ARNES_COHORT_18_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_SENA_ARNES_COHORT18_PUBLICATION_GATE_CLOSE.json) retain exact scopes and exposure.
+
+Source `5e001f0e5c97f994f9bce98707e2566026b74a33` / tree `a035ffafe045b633560c4a33b36d2f3691fbac47`: all9,343remote paths and36changed streams match. Source audit39465831329,NO_OPhousekeeping39466847043 and final actual-source audit39466913288 are verified. Both audits ran385full tests with selection disabled and all five non-success categories zero; terminal reporters and latest exact-source status passed. Fresh1,167project paths,12governing controls and all27model bodies match the published source. Separate substantial Sena/Arnes monographs add provisional three-rule/four-rule models and eight actual same-informed-author English first saved bodies,zero regeneration/repair. Sena’s strongly cued contradiction/commitment contrasts retain unprovided note/table/book and temporal ambiguity. Arnes’s explicitly cued current-preference/context contrasts retain an uncued influence suspicion,extra-errand anticipation and overstated silence; both capability versions grant two minutes/tap the schedule. Generic rivals and unprobed mechanisms remain; no completed recipient consent,staffed shift,return or presentation inferred. Six known text receipts bind3,275BASEcontextslots/fifteen members/four local native objects including collateral,blanks,reports and hypotheses,not new image/full-ruby/whole-source/admission/globalcoverage or independent decisions. Publication checks add no independent accuracy,Japanese adequacy,grade or confidence gain. Twenty-one scoped secondary model subjects,fifteen bounded profiles and four monograph-only Nos,Rionor,Feit,Chomusuke retain distinct maturity limits.187records remain nonfinal; full census,seven expanded specialists,extended/full-series synthesis,six separate StageDsuccessors and designated curation/evaluation/integration/component-release/final-entry work remain active; percentage null.
+
+Two gate-status rows22/50change relative published5e001f0e,185others exact; earlier C17closure is already in that source. No protected merge,executor activation,new admission,designated global-output authorship or full-program completion is claimed.
+
+
+## Rex and separate Sophie/Terry profiles cohort19 full gate closed — 2026-10-20T18:29:43.118489+00:00
+
+Source `fdd72d658e75bf527f9b564118a39edaf5809caa` / tree `7902e3e007f7f74119ea99259097096b031a5ee9`: all 9,354 remote paths and 30 changed streams matched. Source audit 39473086304, NO_OP housekeeping 39473978223 and final actual-source audit 39474051339 are verified. Both audits passed 385 full tests with selection disabled and all five non-success categories zero; terminal isolated reporters and latest exact-source status passed. Fresh 1,178 project paths, 12 governing controls and all 28 model bodies match the published source. Rex adds a substantial twelve-dimension monograph and provisional three-rule model; Sophie and Terry have separate revisable Tier1 profiles. Four actual same-informed-author English first saved bodies have zero regeneration or repair. Explicit evidence/refusal/role-fit cues leave strong generic rivals; unasked capability challenge/blame shift, unprovided reaction/plan location/prior knowledge, a shared help endpoint and largely unprobed RX-R02 remain. H02A has verbal leave-taking, no performed departure. Five actual native receipts bind 1,556 distinct known BASE context slots in six members/two objects, including other actors, blanks, reports and hypotheses. They give no fresh full-source, ruby/image, admission, global coverage or independent decision credit. Publication checks add no independent accuracy, Japanese adequacy, grade or confidence gain. Twenty-two scoped secondary model subjects, seventeen bounded profiles and four monograph-only subjects (Nos, Rionor, Feit, Chomusuke) retain distinct responsibilities. The 187 records remain nonfinal. Full census, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain active; percentage null.
+
+
+## Cohort20 separate village-peer artifacts and attributed correction — 2026-10-20T19:11:37.518747+00:00
+
+**Funifura and Dodonko have separate Tier2 monographs; Nerimaki has a Tier1 profile with an explicit Arue writer-attribution correction. Cohort20 semantic receiving is complete; containing publication remains pending.** The [individual index](08%20Evidence%20and%20Indexes/KONOSUBA_VILLAGE_PEERS_EVIDENCE_INDEX.md), [native provenance](08%20Evidence%20and%20Indexes/KONOSUBA_VILLAGE_PEERS_NATIVE_PROVENANCE_01.json) and [receiving record](09%20Audits%20and%20Manifests/KONOSUBA_VILLAGE_PEERS_COHORT_20_RECEIVING_AND_PROVENANCE.json) preserve each responsibility. No new model, rule, scenario input, first body or test is added; the prior 28 model bodies remain exact. Generic peer/status/family incentives, group speech and private-reasoning gaps leave future modeling open without a fixed ceiling. Earlier writer wording remains recoverable history; MAIN14 C3 writer/publication/pay belongs to Arue, while C1 selfname/service/imagination belongs to Nerimaki.
+
+Nine actual receiving receipts bind 2,535 unique known BASE context slots/fifteen members/eight native objects plus one actual afterword-image recheck. Other actors, blanks, reports, hypotheses and collateral costs remain included; neither the union nor 42 retrieval rows are independent decisions. No fresh whole-source/ruby/residual/image-set/admission/accuracy/grade/confidence gain is claimed. Three existing analytical rows 48/49/85 change relative current; 184 other existing records remain exact. Three Tier0 family/operator occurrences bring the nonfinal register to 190, not 190 proven distinct people. Carried C19 closure rows 51/52/53 make six existing rows differ from published fdd72d65, 181 others exact. Candidate totals remain 28 model bodies/twenty-two scoped secondary model subjects, eighteen bounded profiles and six monograph-only subjects (Nos, Rionor, Feit, Chomusuke, Funifura, Dodonko).
+
+The preceding Rex/Sophie/Terry source fdd72d658e75bf527f9b564118a39edaf5809caa/tree7902e3e007f7f74119ea99259097096b031a5ee9 closed source audit 39473086304, NO_OP housekeeping 39473978223 and final 39474051339, both audits 385 full tests; its postgate record is carried intact. Full individual/event/alias/incidental census, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors, designated curation/evaluation/integration/component-release/final-entry work remain active. Percentage null. No protected merge, executor activation or designated global-output authorship is claimed.
+
+### Preserved preceding map operation
+
+**Rex, Sophie and Terry have closed their full exact-source cohort19 publication gate; the full KonoSuba program continues.** The [crew index](08%20Evidence%20and%20Indexes/KONOSUBA_REX_SOPHIE_TERRY_EVIDENCE_INDEX.md) routes Rex’s monograph/provisional model and the separate Sophie/Terry profiles. [Provenance](08%20Evidence%20and%20Indexes/KONOSUBA_REX_SOPHIE_TERRY_NATIVE_PROVENANCE_01.json), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_REX_SOPHIE_TERRY_COHORT_19_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_REX_SOPHIE_TERRY_COHORT19_PUBLICATION_GATE_CLOSE.json) retain exact scopes and exposure.
+
+Source `fdd72d658e75bf527f9b564118a39edaf5809caa` / tree `7902e3e007f7f74119ea99259097096b031a5ee9`: all 9,354 remote paths and 30 changed streams matched. Source audit 39473086304, NO_OP housekeeping 39473978223 and final actual-source audit 39474051339 are verified. Both audits passed 385 full tests with selection disabled and all five non-success categories zero; terminal isolated reporters and latest exact-source status passed. Fresh 1,178 project paths, 12 governing controls and all 28 model bodies match the published source. Rex adds a substantial twelve-dimension monograph and provisional three-rule model; Sophie and Terry have separate revisable Tier1 profiles. Four actual same-informed-author English first saved bodies have zero regeneration or repair. Explicit evidence/refusal/role-fit cues leave strong generic rivals; unasked capability challenge/blame shift, unprovided reaction/plan location/prior knowledge, a shared help endpoint and largely unprobed RX-R02 remain. H02A has verbal leave-taking, no performed departure. Five actual native receipts bind 1,556 distinct known BASE context slots in six members/two objects, including other actors, blanks, reports and hypotheses. They give no fresh full-source, ruby/image, admission, global coverage or independent decision credit. Publication checks add no independent accuracy, Japanese adequacy, grade or confidence gain. Twenty-two scoped secondary model subjects, seventeen bounded profiles and four monograph-only subjects (Nos, Rionor, Feit, Chomusuke) retain distinct responsibilities. The 187 records remain nonfinal. Full census, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain active; percentage null.
+
+Three gate-status rows51/52/53 change relative published fdd72d65,184 others exact; C18closure is already in that source. No protected merge,executor activation,new admission,designated global-output authorship or full-program completion is claimed.
+
+
+## Separate village-peer artifacts cohort20 full gate closed — 2026-10-20T19:40:05.958093+00:00
+
+Source `9449d4288becc31754e064ea8436a5c09145738a` / tree `a196360b13fe2709ce9aa2dd50c73d22f6ca2a3a`: all 9,361 remote paths and 26 changed streams matched. Source audit 39482808547, NO_OP housekeeping 39483693612 and final actual-source audit 39483754414 are verified. Both audits passed 385 full tests with selection disabled and all five non-success categories zero; terminal isolated reporters and latest exact-source status passed. Fresh 1,185 project paths, 12 governing controls and all 28 model bodies match the published source. Funifura and Dodonko have separate revisable Tier2 monographs; Nerimaki has a Tier1 profile with an explicit correction assigning writer/publication/pay material to named Arue. The exact old attribution remains recoverable. Generic peer/status/family incentives, collective dialogue and private-reasoning gaps leave future models open without a fixed ceiling. No new reconstruction, rule, scenario input, first body or test was added. Nine actual receipts bind 2,535 unique known BASE context slots in fifteen members/eight objects plus one actual afterword-image recheck, including blanks, other actors, reports and hypotheses. The 42 index rows are retrieval units, not independent decisions. No new whole-source/ruby/residual/image-set/admission/independent accuracy/Japanese adequacy/grade/confidence gain is claimed. Twenty-two scoped secondary model subjects, eighteen bounded profiles and six monograph-only subjects (Nos, Rionor, Feit, Chomusuke, Funifura, Dodonko) retain distinct responsibilities. Three Tier0 family/operator occurrences remain report/identity bounded; the 190 records are nonfinal. Six gate-status rows change relative published 9449d428, 184 other records exact. Full census, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain active; percentage null.
+
+
+## C20-CR04 medicine wording and attribution clarification — 2026-10-20T20:03:49.238645+00:00
+
+**Cohort20 remains fully published and audited; a focused medicine-attribution clarification is semantically received with containing publication pending.** The [external erratum](08%20Evidence%20and%20Indexes/KONOSUBA_VILLAGE_PEERS_MEDICINE_ATTRIBUTION_ERRATUM_01.md) qualifies medicine work in the two sealed village-peer monographs and shared index. EXP02 U023 P433 reports apparent good effect of Megumin-made potion, not Dodonko production or treatment. Her speaker assignment there is contextual, not an explicit narrator tag. Actual ingredient assistance in EXP01 U037 belongs to Arue with Megumin. All five prior core bytes remain unchanged.
+
+The [focused receiving record](09%20Audits%20and%20Manifests/KONOSUBA_VILLAGE_PEERS_MEDICINE_CLARIFICATION_01_RECEIVING_AND_PROVENANCE.json) binds qualified reuse of 96 known BASE context slots/two members/two objects, not a new source pass or independent cure test. Existing rows 48/49/187 receive current qualifications; 187 other rows exact relative current. Carried C20 gate-status changes make six rows differ from published 9449d428, 184 others exact. No new row, tier, model, rule, input, first body or test. Current 28 models/twenty-two scoped secondary model subjects, eighteen bounded profiles, six monograph-only subjects and 190 nonfinal records retain their scopes.
+
+The preceding source 9449d4288becc31754e064ea8436a5c09145738a / tree a196360b13fe2709ce9aa2dd50c73d22f6ca2a3a closed source audit 39482808547, NO_OP housekeeping 39483693612 and final 39483754414; both audits 385 full tests. New clarification requires exact-index author preflight, normal publication/readback, source-HK-final gates and fresh reload. Full census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain active; percentage null. No protected merge, executor activation or designated global-output authorship.
+
+### Preserved preceding map operation
+
+**Funifura, Dodonko and Nerimaki have closed their full exact-source cohort20 publication gate; the full KonoSuba program continues.** The [individual index](08%20Evidence%20and%20Indexes/KONOSUBA_VILLAGE_PEERS_EVIDENCE_INDEX.md) routes two separate Tier2 monographs and one Tier1 profile. [Provenance](08%20Evidence%20and%20Indexes/KONOSUBA_VILLAGE_PEERS_NATIVE_PROVENANCE_01.json), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_VILLAGE_PEERS_COHORT_20_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_VILLAGE_PEERS_COHORT20_PUBLICATION_GATE_CLOSE.json) preserve exact scopes and the attributable Arue correction.
+
+Source `9449d4288becc31754e064ea8436a5c09145738a` / tree `a196360b13fe2709ce9aa2dd50c73d22f6ca2a3a`: all 9,361 remote paths and 26 changed streams matched. Source audit 39482808547, NO_OP housekeeping 39483693612 and final actual-source audit 39483754414 are verified. Both audits passed 385 full tests with selection disabled and all five non-success categories zero; terminal isolated reporters and latest exact-source status passed. Fresh 1,185 project paths, 12 governing controls and all 28 model bodies match the published source. Funifura and Dodonko have separate revisable Tier2 monographs; Nerimaki has a Tier1 profile with an explicit correction assigning writer/publication/pay material to named Arue. The exact old attribution remains recoverable. Generic peer/status/family incentives, collective dialogue and private-reasoning gaps leave future models open without a fixed ceiling. No new reconstruction, rule, scenario input, first body or test was added. Nine actual receipts bind 2,535 unique known BASE context slots in fifteen members/eight objects plus one actual afterword-image recheck, including blanks, other actors, reports and hypotheses. The 42 index rows are retrieval units, not independent decisions. No new whole-source/ruby/residual/image-set/admission/independent accuracy/Japanese adequacy/grade/confidence gain is claimed. Twenty-two scoped secondary model subjects, eighteen bounded profiles and six monograph-only subjects (Nos, Rionor, Feit, Chomusuke, Funifura, Dodonko) retain distinct responsibilities. Three Tier0 family/operator occurrences remain report/identity bounded; the 190 records are nonfinal. Six gate-status rows change relative published 9449d428, 184 other records exact. Full census, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain active; percentage null.
+
+Six local gate-status rows 48/49/85/187/188/189 change relative published 9449d428; 184 other records exact. No protected merge, executor activation, new admission, designated global-output authorship or full-program completion is claimed.
+
+
+## C20-CR04 focused medicine clarification full gate closed — 2026-10-20T20:29:17.090732+00:00
+
+Source `0c0146c354b05649cb669cc5ec7e414d4dddac5c` / tree `6286c3f5f34618f92745a0f6643298747a18d37b` matched all 9,364 remote paths and 15 changed streams. Source audit 39490429192, NO_OP housekeeping 39491113325 and final actual-source audit 39491183580 are verified. Both audits passed 385 full tests with selection disabled and all five non-success categories zero; terminal isolated reporters and latest exact-source status passed. Fresh 1,188 project paths, twelve governing controls and all 28 model bodies matched the published source. C20-CR04 clarifies apparent effect of Megumin-made potion, Arue's actual preparation assistance and contextual P433 speaker attribution. All five sealed C20 cores remain exact. The source basis reuses 96 known BASE context slots in two members/two objects; no new primary pass, independently watched cure, source admission, tier, model, rule, input, first body or test. Counts remain 190 nonfinal records, twenty-two scoped secondary model subjects, eighteen bounded profiles and six monograph-only subjects. Three current qualification-status rows 48/49/187 change relative this published source; 187 other rows remain exact. No independent accuracy, Japanese adequacy, grade or confidence gain. Full individual/event/alias/incidental census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain active; percentage null.
+
+### Preserved preceding map operation
+
+**Cohort20 remains fully published and audited; a focused medicine-attribution clarification is semantically received with containing publication pending.** The [external erratum](08%20Evidence%20and%20Indexes/KONOSUBA_VILLAGE_PEERS_MEDICINE_ATTRIBUTION_ERRATUM_01.md) qualifies medicine work in the two sealed village-peer monographs and shared index. EXP02 U023 P433 reports apparent good effect of Megumin-made potion, not Dodonko production or treatment. Her speaker assignment there is contextual, not an explicit narrator tag. Actual ingredient assistance in EXP01 U037 belongs to Arue with Megumin. All five prior core bytes remain unchanged.
+
+The [focused receiving record](09%20Audits%20and%20Manifests/KONOSUBA_VILLAGE_PEERS_MEDICINE_CLARIFICATION_01_RECEIVING_AND_PROVENANCE.json) binds qualified reuse of 96 known BASE context slots/two members/two objects, not a new source pass or independent cure test. Existing rows 48/49/187 receive current qualifications; 187 other rows exact relative current. Carried C20 gate-status changes make six rows differ from published 9449d428, 184 others exact. No new row, tier, model, rule, input, first body or test. Current 28 models/twenty-two scoped secondary model subjects, eighteen bounded profiles, six monograph-only subjects and 190 nonfinal records retain their scopes.
+
+The preceding source 9449d4288becc31754e064ea8436a5c09145738a / tree a196360b13fe2709ce9aa2dd50c73d22f6ca2a3a closed source audit 39482808547, NO_OP housekeeping 39483693612 and final 39483754414; both audits 385 full tests. New clarification requires exact-index author preflight, normal publication/readback, source-HK-final gates and fresh reload. Full census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain active; percentage null. No protected merge, executor activation or designated global-output authorship.
+
+
+## Cohort21 individual artifacts, diagnostics and actor qualification — 2026-10-20T21:31:49.825104+00:00
+
+**Cohort21 semantic receiving is complete; exact containing publication remains pending.** Arue has a separate revisable Tier2 monograph; Soketto and Bukkorori each have a substantial monograph and distinct conditional model candidate. A compact profile for Bukkorori’s father remains in the existing state ledger, while a departure operator and reported grandfather retain Tier0 occurrences. The [individual index](08%20Evidence%20and%20Indexes/KONOSUBA_ARUE_SOKETTO_BUKKORORI_EVIDENCE_INDEX.md), [native provenance](08%20Evidence%20and%20Indexes/KONOSUBA_ARUE_SOKETTO_BUKKORORI_NATIVE_PROVENANCE_01.json) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_ARUE_SOKETTO_BUKKORORI_COHORT_21_RECEIVING_AND_PROVENANCE.json) own the scoped responsibilities.
+
+The [bandaging erratum](08%20Evidence%20and%20Indexes/KONOSUBA_SOKETTO_BANDAGING_ATTRIBUTION_ERRATUM_01.md) corrects the accepted report's Soketto treatment attribution to explicitly named Yunyun; original bytes remain exact. Arue patch contradiction/fiction, father's promise, collective/individual casts and reported/present acts remain qualified. Three old analytical rows 45/46/47 and three new bounded occurrences yield 193 nonfinal records; 187 other current rows stay exact. Carried focused-clarification closure rows 48/49/187 makes six old rows differ from source 0c0146c3,184 others exact. Private divergent histories are not wholesale imported.
+
+Candidate scope is 30 model bodies/twenty-four scoped secondary model subjects, nineteen bounded profiles and seven monograph-only subjects (Nos, Rionor, Feit, Chomusuke, Funifura, Dodonko, Arue). Seven new conditional rules have eight actual first English hypothetical bodies/four pairs from the same informed model/case/response/assessment author, zero regenerations/repairs. Strong cues, generic rivals, shared endpoints, unprovided details and unprobed mechanisms remain; no independent accuracy, Japanese adequacy, grade or confidence gain. The 3,154 known BASE contexts/twenty members/five objects plus three actual prior images are not a fresh whole-source/admission pass or independent-event denominator.
+
+The preceding source 0c0146c354b05649cb669cc5ec7e414d4dddac5c/tree 6286c3f5f34618f92745a0f6643298747a18d37b closed source audit 39490429192, NO_OP housekeeping 39491113325 and final audit 39491183580, each audit 385 full tests. New candidate requires complete diff/link/preservation review, index author preflight, normal publication/exact remote readback, source-HK-final terminal evidence/status and fresh authority reload. Full census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry remain active;percentage null. No protected merge, executor activation, new source admission or designated global-output authorship.
+
+### Preserved preceding map operation
+
+**The focused C20-CR04 medicine attribution clarification has closed its full exact-source publication gate; the KonoSuba program continues.** The [erratum](08%20Evidence%20and%20Indexes/KONOSUBA_VILLAGE_PEERS_MEDICINE_ATTRIBUTION_ERRATUM_01.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_VILLAGE_PEERS_MEDICINE_CLARIFICATION_01_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_VILLAGE_PEERS_MEDICINE_CLARIFICATION_PUBLICATION_GATE_CLOSE.json) provide current qualification while preserving the sealed monographs/index.
+
+Source `0c0146c354b05649cb669cc5ec7e414d4dddac5c` / tree `6286c3f5f34618f92745a0f6643298747a18d37b` matched all 9,364 remote paths and 15 changed streams. Source audit 39490429192, NO_OP housekeeping 39491113325 and final actual-source audit 39491183580 are verified. Both audits passed 385 full tests with selection disabled and all five non-success categories zero; terminal isolated reporters and latest exact-source status passed. Fresh 1,188 project paths, twelve governing controls and all 28 model bodies matched the published source. C20-CR04 clarifies apparent effect of Megumin-made potion, Arue's actual preparation assistance and contextual P433 speaker attribution. All five sealed C20 cores remain exact. The source basis reuses 96 known BASE context slots in two members/two objects; no new primary pass, independently watched cure, source admission, tier, model, rule, input, first body or test. Counts remain 190 nonfinal records, twenty-two scoped secondary model subjects, eighteen bounded profiles and six monograph-only subjects. Three current qualification-status rows 48/49/187 change relative this published source; 187 other rows remain exact. No independent accuracy, Japanese adequacy, grade or confidence gain. Full individual/event/alias/incidental census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain active; percentage null.
+
+Eight later local progress paths publish with the next governed revision; this gate certifies the exact source above. No protected merge, executor activation or designated global-output authorship is claimed.
+
+
+## Cohort21 full publication gate closed — 2026-10-20T22:12:04.560586+00:00
+
+Source `6cdc432fc24893957af1717db86982aa9da8b848` / tree `e1fba0a2affab5772b105995b8b7322c07c520dd` matched all 9,382 remote paths and 43 changed streams: 38 analytical paths plus three exact current-main governance and two designated-curator imports through an ordinary merge. Source audit 39504607065, NO_OP housekeeping 39505210888 and final actual-source audit 39505275375 are verified. Both audits passed 385 full tests with selection disabled and all five non-success categories zero; terminal isolated reporters and latest exact-source status passed. Fresh 1,206 project paths, twelve governing controls and all thirty model bodies matched the published source. Arue has a revisable Tier2 monograph; Soketto and Bukkorori each have a separate monograph and conditional Tier3 model. Bukkorori’s father has a compact existing-ledger Tier1 profile; an unnamed departure operator and reported grandfather retain Tier0 occurrences. Twenty-four scoped secondary model subjects, nineteen profiles, seven monograph-only subjects and 193 qualified records remain nonfinal. Seven new rules have eight informed English first bodies/four pairs with zero regeneration or repair, strong generic cues, shared endpoints, unprovided details and weak/unprobed mechanisms. No independent accuracy, Japanese adequacy, grade or confidence gain. Twelve actual known-source receipts bind 3,154 BASE contexts/twenty members/five objects plus three prior actual images; these are not fresh whole-source/ruby/residual/image-set/admission passes or independent decisions. The external bandaging erratum identifies Yunyun while preserving the accepted report. Arue patch contradiction/retracted fiction, unresolved identity joins and individual/group/report/performance distinctions remain explicit. Six publication-status rows 45/46/47/190/191/192 change relative this source; 187 other rows remain exact. Full individual/event/alias/incidental census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+### Preserved preceding map operation
+
+**Cohort21 semantic receiving is complete; exact containing publication remains pending.** Arue has a separate revisable Tier2 monograph; Soketto and Bukkorori each have a substantial monograph and distinct conditional model candidate. A compact profile for Bukkorori’s father remains in the existing state ledger, while a departure operator and reported grandfather retain Tier0 occurrences. The [individual index](08%20Evidence%20and%20Indexes/KONOSUBA_ARUE_SOKETTO_BUKKORORI_EVIDENCE_INDEX.md), [native provenance](08%20Evidence%20and%20Indexes/KONOSUBA_ARUE_SOKETTO_BUKKORORI_NATIVE_PROVENANCE_01.json) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_ARUE_SOKETTO_BUKKORORI_COHORT_21_RECEIVING_AND_PROVENANCE.json) own the scoped responsibilities.
+
+The [bandaging erratum](08%20Evidence%20and%20Indexes/KONOSUBA_SOKETTO_BANDAGING_ATTRIBUTION_ERRATUM_01.md) corrects the accepted report's Soketto treatment attribution to explicitly named Yunyun; original bytes remain exact. Arue patch contradiction/fiction, father's promise, collective/individual casts and reported/present acts remain qualified. Three old analytical rows 45/46/47 and three new bounded occurrences yield 193 nonfinal records; 187 other current rows stay exact. Carried focused-clarification closure rows 48/49/187 makes six old rows differ from source 0c0146c3,184 others exact. Private divergent histories are not wholesale imported.
+
+Candidate scope is 30 model bodies/twenty-four scoped secondary model subjects, nineteen bounded profiles and seven monograph-only subjects (Nos, Rionor, Feit, Chomusuke, Funifura, Dodonko, Arue). Seven new conditional rules have eight actual first English hypothetical bodies/four pairs from the same informed model/case/response/assessment author, zero regenerations/repairs. Strong cues, generic rivals, shared endpoints, unprovided details and unprobed mechanisms remain; no independent accuracy, Japanese adequacy, grade or confidence gain. The 3,154 known BASE contexts/twenty members/five objects plus three actual prior images are not a fresh whole-source/admission pass or independent-event denominator.
+
+The preceding source 0c0146c354b05649cb669cc5ec7e414d4dddac5c/tree 6286c3f5f34618f92745a0f6643298747a18d37b closed source audit 39490429192, NO_OP housekeeping 39491113325 and final audit 39491183580, each audit 385 full tests. New candidate requires complete diff/link/preservation review, index author preflight, normal publication/exact remote readback, source-HK-final terminal evidence/status and fresh authority reload. Full census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry remain active;percentage null. No protected merge, executor activation, new source admission or designated global-output authorship.
+
+
+## Cohort22 Mitsurugi/companion candidate — 2026-10-20T23:27:45.174708+00:00
+
+**Cohort22 semantic receiving is complete; exact containing publication remains pending.** Mitsurugi has a [separate monograph](05%20Specialist%20Synthesis/KONOSUBA_MITSURUGI_CHARACTER_MONOGRAPH.md), four-rule provisional model and four original informed English responses/two pairs. His spear-user and thief companions have separate compact Tier1 profiles in the existing character-state ledger. The [individual index](08%20Evidence%20and%20Indexes/KONOSUBA_MITSURUGI_COMPANIONS_EVIDENCE_INDEX.md), [native provenance](08%20Evidence%20and%20Indexes/KONOSUBA_MITSURUGI_COMPANIONS_NATIVE_PROVENANCE.json) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_MITSURUGI_COMPANIONS_COHORT_22_RECEIVING_AND_PROVENANCE.json) own qualifications.
+
+The candidate adds one model to thirty preserved bodies: thirty-one model bodies/twenty-five scoped secondary model subjects, twenty-one profiles and seven monograph-only subjects. All 193 source-bound records remain nonfinal; only current rows10/127/128 change for this cohort, with the other190 exact. Shared names フィオ/クレメア stay role-unmapped, working Latin spellings qualified and no duplicate people added. Four rules preserve capable aid and local learning beside pressure/idealization and generic rivals. The first bodies retain unsupported duration/selective framing, an unprovided possession, added relative staging, shared preparation and potentially overtidy cooperation; R02/R04 lack dedicated contrasts. Zero regeneration/feedback repair, no independent accuracy, Japanese adequacy, evaluator grade or confidence gain.
+
+Fifteen actual known-source receipts bind the recomputed union of 5,026 BASE slots/thirty-five text members/seventeen text objects plus five actual reference images in two further objects: nineteen objects total, including blanks and other actors. No fresh whole-source/ruby/residual/image-set/admission/independent credit. Aqua's private fear versus audible request, changed Kazuma skill premises, actual earlier healing versus later need, real crafted gift value, equipment types, role-tagged versus shared voices and main/Dust/FD/redo/reference planes remain distinct. Eight sealed owned artifacts and two exact profile fragments are reviewed; earlier cores, thirty models, firsts, four scores, prospective missingness and eighty unrelated scratch files are preserved.
+
+Cohort21's [closed gate](09%20Audits%20and%20Manifests/KONOSUBA_ARUE_SOKETTO_BUKKORORI_COHORT21_PUBLICATION_GATE_CLOSE.json) certifies source6cdc432fc24893957af1717db86982aa9da8b848 and its exact 9,382-path tree, source/NO_OP-housekeeping/final terminal audits and fresh1,206-project reload. Its seven later progress paths travel with this revision. That prior gate does not certify this new candidate. Source audit, completed housekeeping, final actual-source audit/status, fresh reload and PR254 body refresh are still required for cohort22. Full individual/event/alias/incidental census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null. No protected merge, executor activation or designated global-output authorship is claimed.
+
+### Preserved preceding map operation
+
+**Cohort21 has closed its full exact-source publication gate; the KonoSuba program continues.** The [individual index](08%20Evidence%20and%20Indexes/KONOSUBA_ARUE_SOKETTO_BUKKORORI_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_ARUE_SOKETTO_BUKKORORI_COHORT_21_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_ARUE_SOKETTO_BUKKORORI_COHORT21_PUBLICATION_GATE_CLOSE.json) carry the source qualifications and diagnostics.
+
+Source `6cdc432fc24893957af1717db86982aa9da8b848` / tree `e1fba0a2affab5772b105995b8b7322c07c520dd` matched all 9,382 remote paths and 43 changed streams: 38 analytical paths plus three exact current-main governance and two designated-curator imports through an ordinary merge. Source audit 39504607065, NO_OP housekeeping 39505210888 and final actual-source audit 39505275375 are verified. Both audits passed 385 full tests with selection disabled and all five non-success categories zero; terminal isolated reporters and latest exact-source status passed. Fresh 1,206 project paths, twelve governing controls and all thirty model bodies matched the published source. Arue has a revisable Tier2 monograph; Soketto and Bukkorori each have a separate monograph and conditional Tier3 model. Bukkorori’s father has a compact existing-ledger Tier1 profile; an unnamed departure operator and reported grandfather retain Tier0 occurrences. Twenty-four scoped secondary model subjects, nineteen profiles, seven monograph-only subjects and 193 qualified records remain nonfinal. Seven new rules have eight informed English first bodies/four pairs with zero regeneration or repair, strong generic cues, shared endpoints, unprovided details and weak/unprobed mechanisms. No independent accuracy, Japanese adequacy, grade or confidence gain. Twelve actual known-source receipts bind 3,154 BASE contexts/twenty members/five objects plus three prior actual images; these are not fresh whole-source/ruby/residual/image-set/admission passes or independent decisions. The external bandaging erratum identifies Yunyun while preserving the accepted report. Arue patch contradiction/retracted fiction, unresolved identity joins and individual/group/report/performance distinctions remain explicit. Six publication-status rows 45/46/47/190/191/192 change relative this source; 187 other rows remain exact. Full individual/event/alias/incidental census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six separate StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+Seven later local progress paths publish with the next governed revision; this gate certifies the exact source above. No protected merge, executor activation or designated global-output authorship is claimed.
+
+
+## Cohort22 full publication gate closed — 2026-10-20T23:55:18.557669+00:00
+
+Source `9b191f37ae735b24786a52a52f46d10e82609771` / tree `486141c171ff750e54d8e5a155bd4d9a6a485617` matched all 9,392 remote paths and 29 changed streams. Source audit 39516379860, NO_OP housekeeping 39517020268 and final actual-source audit 39517069341 are verified. Both audits passed all 385 full tests with selection disabled and all five non-success categories zero; terminal isolated reporters and latest exact-source status passed. Fresh 1,216 project paths, twelve governing controls and all thirty-one model bodies matched the published source. Mitsurugi has a separate monograph and four-rule provisional Tier3 model; his spear-user and thief companions have separate compact existing-ledger Tier1 profiles. Twenty-five scoped secondary model subjects, twenty-one profiles, seven monograph-only subjects and 193 qualified records remain nonfinal. Four original informed English first bodies/two pairs retain zero regeneration or feedback repair, strong generic cues, unsupported duration/possession/staging, shared preparation, potentially overtidy cooperation and R02/R04 without dedicated contrasts. No independent accuracy, Japanese adequacy, evaluator grade or confidence gain. Fifteen actual known-source receipts bind 5,026 BASE slots/thirty-five text members/seventeen text objects plus five actual reference views in two further objects: nineteen objects total, including blanks and other actors. These are no fresh whole-source/ruby/residual/image-set/admission passes or independent decisions. The shared names フィオ/クレメア remain role-unmapped; working Latin spellings, early voice joins, actor knowledge, real crafted gifts, equipment types, healing/recovery and main/Dust/FD/redo/reference planes remain qualified. Three publication-status rows 10/127/128 change relative this source; 190 other rows remain exact. Earlier models, cores, firsts, four scores, prospective missingness and eighty unrelated scratch files are preserved. Full individual/event/alias/incidental census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+### Preserved preceding map operation
+
+**Cohort22 semantic receiving is complete; exact containing publication remains pending.** Mitsurugi has a [separate monograph](05%20Specialist%20Synthesis/KONOSUBA_MITSURUGI_CHARACTER_MONOGRAPH.md), four-rule provisional model and four original informed English responses/two pairs. His spear-user and thief companions have separate compact Tier1 profiles in the existing character-state ledger. The [individual index](08%20Evidence%20and%20Indexes/KONOSUBA_MITSURUGI_COMPANIONS_EVIDENCE_INDEX.md), [native provenance](08%20Evidence%20and%20Indexes/KONOSUBA_MITSURUGI_COMPANIONS_NATIVE_PROVENANCE.json) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_MITSURUGI_COMPANIONS_COHORT_22_RECEIVING_AND_PROVENANCE.json) own qualifications.
+
+The candidate adds one model to thirty preserved bodies: thirty-one model bodies/twenty-five scoped secondary model subjects, twenty-one profiles and seven monograph-only subjects. All 193 source-bound records remain nonfinal; only current rows10/127/128 change for this cohort, with the other190 exact. Shared names フィオ/クレメア stay role-unmapped, working Latin spellings qualified and no duplicate people added. Four rules preserve capable aid and local learning beside pressure/idealization and generic rivals. The first bodies retain unsupported duration/selective framing, an unprovided possession, added relative staging, shared preparation and potentially overtidy cooperation; R02/R04 lack dedicated contrasts. Zero regeneration/feedback repair, no independent accuracy, Japanese adequacy, evaluator grade or confidence gain.
+
+Fifteen actual known-source receipts bind the recomputed union of 5,026 BASE slots/thirty-five text members/seventeen text objects plus five actual reference images in two further objects: nineteen objects total, including blanks and other actors. No fresh whole-source/ruby/residual/image-set/admission/independent credit. Aqua's private fear versus audible request, changed Kazuma skill premises, actual earlier healing versus later need, real crafted gift value, equipment types, role-tagged versus shared voices and main/Dust/FD/redo/reference planes remain distinct. Eight sealed owned artifacts and two exact profile fragments are reviewed; earlier cores, thirty models, firsts, four scores, prospective missingness and eighty unrelated scratch files are preserved.
+
+Cohort21's [closed gate](09%20Audits%20and%20Manifests/KONOSUBA_ARUE_SOKETTO_BUKKORORI_COHORT21_PUBLICATION_GATE_CLOSE.json) certifies source6cdc432fc24893957af1717db86982aa9da8b848 and its exact 9,382-path tree, source/NO_OP-housekeeping/final terminal audits and fresh1,206-project reload. Its seven later progress paths travel with this revision. That prior gate does not certify this new candidate. Source audit, completed housekeeping, final actual-source audit/status, fresh reload and PR254 body refresh are still required for cohort22. Full individual/event/alias/incidental census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null. No protected merge, executor activation or designated global-output authorship is claimed.
+
+
+## Cohort23 Crimson parents/teacher candidate — 2026-10-21T01:25:18.918639+00:00
+
+**Cohort23 semantic receiving is complete; its exact publication sequence is pending and the full KonoSuba program continues.** The [individual index](08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_PARENTS_TEACHER_EVIDENCE_INDEX.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_CRIMSON_PARENTS_TEACHER_COHORT_23_RECEIVING_AND_PROVENANCE.json) preserve actor-specific evidence and limitations.
+
+Yuiyui and Pucchin each have a separate twelve-dimension monograph, three-rule provisional Tier3 model and six informed English first bodies/three pairs. Hyoizaburoo has a separate twelve-dimension Tier2 monograph; craft/control/budget/private-choice mechanisms remain underidentified, with no matched-parent model quota. Candidate totals are33model bodies/27scoped secondary model subjects,21bounded profiles,eight monograph-only subjects and207nonfinal census records. Three current rows39/40/44 change,190others remain exact and14candidate/role/roster/mediated occurrence slots are added; they are not14proved unique people. Private and canonical histories remain separately preserved.
+
+Eleven actual known-source receipts bind3,992 BASE context slots/22text members in7text native objects plus one actually viewed FAN-MEM S036 image in an eighth object. Direct action, heard casts, later attribution, daughter/other actor reports, narrator inference and editorial repeat remain distinct. The contextual pudding hit is excluded as teacher evidence. No new whole-source/ruby/residual/image-set/admission or independent validation credit. Parent preference and later particular willingness do not grant prior assent; failed spells/exhaustion constrain Yuiyui, mediated craft reports constrain Hyoizaburoo and effective intervention does not make Pucchin's admitted delay safe.
+
+All twelve original bodies were frozen before assessment with zero regeneration/feedback repair. One YY-H01-B executable launch failed before identical text serialized once successfully. The same informed author designed, composed and assesses all visible contrasts; no external model call/independent judge. Shared cards/tea/intervention endpoints, strong generic rivals, source-colored unscaled grades, possible overtidy restraint, extra context/history/spatial/timing assumptions and an invented prior pupil failure remain explicit. All six rules have dedicated pairs, not every source mechanism tested; no independent accuracy, Japanese adequacy, evaluator grade, readiness classification or confidence gain.
+
+Prior cohort22 source9b191f37/tree486141c1 has a closed full source/HK/final gate; its seven later progress paths travel with this revision. Current main b6614b13's curator-authored Kazuma discovery was incorporated by ordinary local merge ac8fd87a; both imported files are preserved exactly and no designated global output was authored here. Exact candidate review, author preflight, fresh-head reconciliation, normal owner publication, full source audit/housekeeping/final exact-source audit, fresh authority reload and PR254 refresh remain required for cohort23. All earlier models/cores/firsts/four scores, prospective missingness and80unrelated scratch files remain protected. Full individual/event/alias/incidental census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; global percentage null.
+### Preserved preceding map operation
+
+**Cohort22 has closed its full exact-source publication gate; the KonoSuba program continues.** The [individual index](08%20Evidence%20and%20Indexes/KONOSUBA_MITSURUGI_COMPANIONS_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_MITSURUGI_COMPANIONS_COHORT_22_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_MITSURUGI_COMPANIONS_COHORT22_PUBLICATION_GATE_CLOSE.json) own exact source qualifications.
+
+Source `9b191f37ae735b24786a52a52f46d10e82609771` / tree `486141c171ff750e54d8e5a155bd4d9a6a485617` matched all 9,392 remote paths and 29 changed streams. Source audit 39516379860, NO_OP housekeeping 39517020268 and final actual-source audit 39517069341 are verified. Both audits passed all 385 full tests with selection disabled and all five non-success categories zero; terminal isolated reporters and latest exact-source status passed. Fresh 1,216 project paths, twelve governing controls and all thirty-one model bodies matched the published source. Mitsurugi has a separate monograph and four-rule provisional Tier3 model; his spear-user and thief companions have separate compact existing-ledger Tier1 profiles. Twenty-five scoped secondary model subjects, twenty-one profiles, seven monograph-only subjects and 193 qualified records remain nonfinal. Four original informed English first bodies/two pairs retain zero regeneration or feedback repair, strong generic cues, unsupported duration/possession/staging, shared preparation, potentially overtidy cooperation and R02/R04 without dedicated contrasts. No independent accuracy, Japanese adequacy, evaluator grade or confidence gain. Fifteen actual known-source receipts bind 5,026 BASE slots/thirty-five text members/seventeen text objects plus five actual reference views in two further objects: nineteen objects total, including blanks and other actors. These are no fresh whole-source/ruby/residual/image-set/admission passes or independent decisions. The shared names フィオ/クレメア remain role-unmapped; working Latin spellings, early voice joins, actor knowledge, real crafted gifts, equipment types, healing/recovery and main/Dust/FD/redo/reference planes remain qualified. Three publication-status rows 10/127/128 change relative this source; 190 other rows remain exact. Earlier models, cores, firsts, four scores, prospective missingness and eighty unrelated scratch files are preserved. Full individual/event/alias/incidental census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+Seven later local progress paths publish with the next governed revision; this gate certifies the exact source above. No protected merge, executor activation or designated global-output authorship is claimed.
+
+
+## Cohort23 full publication gate closed — 2026-10-21T01:51:18.190475+00:00
+
+Source `d7eb6ef45283a473c97f019f9db4400647cfce5a` / tree `acb2a7424a8b3585e4aa9b179c3e0295aa4f991e` matched all 9,409 remote paths and 38 changed streams:36owned/carried project paths and2exact curator-authored main imports through ordinary merge. Source audit 39528315830, NO_OP housekeeping 39528885954 and final actual-source audit 39528923925 are verified. Both audits passed all385full tests with selection disabled and all five non-success categories zero; terminal isolated reporters and latest exact-source status passed. Fresh1,233project paths,twelve governing controls and all33models matched the published source. Yuiyui/Pucchin each have a separate12dimension monograph/three-rule provisional Tier3 model; Hyoizaburoo has a separate12dimension Tier2 monograph only, with no matched-parent model quota.27scoped secondary model subjects,21bounded profiles,eight monograph-only subjects and207qualified records remain nonfinal. Twelve original informed English first bodies/six pairs retain zero regeneration/feedback repair; YY-H01-B had a failed executable launch before identical text serialized once successfully. Strong generic rivals,shared endpoints,source-colored unscaled grades,possibly overtidy restraint,unsupported context/history/spatial/timing assumptions and an invented earlier pupil failure remain. All6rules have dedicated pairs,not all source mechanisms tested. No independent accuracy,Japanese adequacy,evaluator grade,readiness classification or confidence gain. Eleven actual known-source receipts bind3,992BASE context slots/22text members/7text objects plus one actual FAN-MEM reference image in eighth object,including blanks/other actors. No new whole-source/ruby/residual/image-set/admission or independent validation credit. Direct action,heard casts,later attribution,craft/financial reports,narrator inference and editorial repeat remain distinct. Parent preference and later particular willingness do not grant prior assent; failed spells/exhaustion,mediated craft limits and effective intervention versus safe timing remain. Three original target rows39/40/44 and14new occurrence rows193-206 change publication status;190other rows remain exact. New candidate/role/roster/letter slots are not14proved unique people or newly completed profiles. Earlier models,cores,firsts,four scores,prospective missingness and80unrelated scratch files remain preserved. Full individual/event/alias/incidental census,earned artifacts,seven expanded specialists,extended/full-series synthesis,six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+### Preserved preceding map operation
+
+**Cohort23 semantic receiving is complete; its exact publication sequence is pending and the full KonoSuba program continues.** The [individual index](08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_PARENTS_TEACHER_EVIDENCE_INDEX.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_CRIMSON_PARENTS_TEACHER_COHORT_23_RECEIVING_AND_PROVENANCE.json) preserve actor-specific evidence and limitations.
+
+Yuiyui and Pucchin each have a separate twelve-dimension monograph, three-rule provisional Tier3 model and six informed English first bodies/three pairs. Hyoizaburoo has a separate twelve-dimension Tier2 monograph; craft/control/budget/private-choice mechanisms remain underidentified, with no matched-parent model quota. Candidate totals are33model bodies/27scoped secondary model subjects,21bounded profiles,eight monograph-only subjects and207nonfinal census records. Three current rows39/40/44 change,190others remain exact and14candidate/role/roster/mediated occurrence slots are added; they are not14proved unique people. Private and canonical histories remain separately preserved.
+
+Eleven actual known-source receipts bind3,992 BASE context slots/22text members in7text native objects plus one actually viewed FAN-MEM S036 image in an eighth object. Direct action, heard casts, later attribution, daughter/other actor reports, narrator inference and editorial repeat remain distinct. The contextual pudding hit is excluded as teacher evidence. No new whole-source/ruby/residual/image-set/admission or independent validation credit. Parent preference and later particular willingness do not grant prior assent; failed spells/exhaustion constrain Yuiyui, mediated craft reports constrain Hyoizaburoo and effective intervention does not make Pucchin's admitted delay safe.
+
+All twelve original bodies were frozen before assessment with zero regeneration/feedback repair. One YY-H01-B executable launch failed before identical text serialized once successfully. The same informed author designed, composed and assesses all visible contrasts; no external model call/independent judge. Shared cards/tea/intervention endpoints, strong generic rivals, source-colored unscaled grades, possible overtidy restraint, extra context/history/spatial/timing assumptions and an invented prior pupil failure remain explicit. All six rules have dedicated pairs, not every source mechanism tested; no independent accuracy, Japanese adequacy, evaluator grade, readiness classification or confidence gain.
+
+Prior cohort22 source9b191f37/tree486141c1 has a closed full source/HK/final gate; its seven later progress paths travel with this revision. Current main b6614b13's curator-authored Kazuma discovery was incorporated by ordinary local merge ac8fd87a; both imported files are preserved exactly and no designated global output was authored here. Exact candidate review, author preflight, fresh-head reconciliation, normal owner publication, full source audit/housekeeping/final exact-source audit, fresh authority reload and PR254 refresh remain required for cohort23. All earlier models/cores/firsts/four scores, prospective missingness and80unrelated scratch files remain protected. Full individual/event/alias/incidental census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; global percentage null.
+
+
+## Cohort24 Crimson trades/staff candidate — 2026-10-21T03:05:19.428176+00:00
+
+**Cohort24 is semantically received; exact containing publication is pending. The full KonoSuba program continues.** Chekera has a scoped [Tier2 monograph](05%20Specialist%20Synthesis/KONOSUBA_CHEKERA_CHARACTER_MONOGRAPH.md); six compact Tier1 work/staff profiles extend the [existing coverage audit](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md#cohort24-six-compact-crimson-work-and-staff-profiles). The [index](08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_TRADES_STAFF_EVIDENCE_INDEX.md), [native provenance](08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_TRADES_STAFF_NATIVE_PROVENANCE.json) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_CRIMSON_TRADES_STAFF_COHORT_24_RECEIVING_AND_PROVENANCE.json) own exact evidence and authority limits.
+
+The candidate retains all 33 models/27 scoped secondary model subjects and contains 27 bounded profiles, nine monograph-only subjects and 219 nonfinal records. Six entering rows change; 201 other current rows remain exact; twelve new occurrences include one profiled supervisor, ten indexed incidental dispositions and a deferred Arcanretia manager review. These are not twelve proved unique people or a final denominator. Thirty-two complete known-source windows cover 1,149 BASE context slots/seven text members/four objects, including blanks, other actors and rejected joins. No new whole-source/ruby/residual/image-set/admission/independent credit or new model/first body is added.
+
+Chekera practical correction coexists with a second failed test, unverified advice, shared village ceremony and ordinary trade rivals. Reported family/client identities, manufacturing/clinical claims, payment/repayment, diner dismissal/settlement and future rehire retain their access limits. Earlier cores/firsts, four scores, fourteen Dust blanks, twenty-eight SI/SY null fields and eighty unrelated scratch files remain preserved. Cohort23 full gate remains closed at its exact source; PR254 has merged as fed8be4aa1be8213e1baa703972eb3201ce7ac1b, whose complete tree equals remote source d7cc099fd6b5bccaeb64ae54a28801ed98172021. Current main is ordinarily reconciled; no protected merge or executor activation is performed here. The full census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain active; percentage null.
+
+### Preserved preceding map operation at cohort24 preparation
+
+**Cohort23 has closed its full exact-source publication gate; the KonoSuba program continues.** The [individual index](08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_PARENTS_TEACHER_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_CRIMSON_PARENTS_TEACHER_COHORT_23_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_CRIMSON_PARENTS_TEACHER_COHORT23_PUBLICATION_GATE_CLOSE.json) own exact source qualifications.
+
+Source `d7eb6ef45283a473c97f019f9db4400647cfce5a` / tree `acb2a7424a8b3585e4aa9b179c3e0295aa4f991e` matched all 9,409 remote paths and 38 changed streams:36owned/carried project paths and2exact curator-authored main imports through ordinary merge. Source audit 39528315830, NO_OP housekeeping 39528885954 and final actual-source audit 39528923925 are verified. Both audits passed all385full tests with selection disabled and all five non-success categories zero; terminal isolated reporters and latest exact-source status passed. Fresh1,233project paths,twelve governing controls and all33models matched the published source. Yuiyui/Pucchin each have a separate12dimension monograph/three-rule provisional Tier3 model; Hyoizaburoo has a separate12dimension Tier2 monograph only, with no matched-parent model quota.27scoped secondary model subjects,21bounded profiles,eight monograph-only subjects and207qualified records remain nonfinal. Twelve original informed English first bodies/six pairs retain zero regeneration/feedback repair; YY-H01-B had a failed executable launch before identical text serialized once successfully. Strong generic rivals,shared endpoints,source-colored unscaled grades,possibly overtidy restraint,unsupported context/history/spatial/timing assumptions and an invented earlier pupil failure remain. All6rules have dedicated pairs,not all source mechanisms tested. No independent accuracy,Japanese adequacy,evaluator grade,readiness classification or confidence gain. Eleven actual known-source receipts bind3,992BASE context slots/22text members/7text objects plus one actual FAN-MEM reference image in eighth object,including blanks/other actors. No new whole-source/ruby/residual/image-set/admission or independent validation credit. Direct action,heard casts,later attribution,craft/financial reports,narrator inference and editorial repeat remain distinct. Parent preference and later particular willingness do not grant prior assent; failed spells/exhaustion,mediated craft limits and effective intervention versus safe timing remain. Three original target rows39/40/44 and14new occurrence rows193-206 change publication status;190other rows remain exact. New candidate/role/roster/letter slots are not14proved unique people or newly completed profiles. Earlier models,cores,firsts,four scores,prospective missingness and80unrelated scratch files remain preserved. Full individual/event/alias/incidental census,earned artifacts,seven expanded specialists,extended/full-series synthesis,six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+Seven later local progress paths publish with the next governed revision; this gate certifies the exact source above. No protected merge,executor activation or designated global-output authorship is claimed.
+
+
+## Cohort24 full publication gate closed — 2026-10-21T04:26:25.289224+00:00
+
+Source `bb4de2bd0c6dfad9d4134f73ac9312339d02cb08` / tree `7adba31479a90fd5c49f69894d99c1ee01b0a491` matched all 9,417 remote paths and 37 changed streams:24owned/carried project paths and13exact integrated-owner main imports across this cohort. The last governance reconciliation changed9paths and preserved all1,238project files. Source audit 39542387120, NO_OP housekeeping 39542745230 and final actual-source audit 39542784032 are verified; both audits passed all447full tests with selection disabled and all five non-success categories zero. Terminal isolated reporters and latest exact-source status passed. The final displayed workflow head is main, while the verified actual source is the commit above. Fresh1,238project paths,twelve governing controls,five additional policy/workflow pins and all33models matched the published source. Chekera has one scoped Tier2 monograph only; six Tier1 work/staff profiles are consolidated in the existing coverage audit.33models/27scoped secondary model subjects,27bounded profiles,nine monograph-only subjects and219qualified records remain nonfinal. No new model,rule,input,first body,paired hypothetical,evaluator grade,readiness classification,independent accuracy or confidence gain. Ten actual known-source receipts/32complete windows bind1,149BASE context slots/seven text members/four native text objects,including blanks,other actors and rejected joins. No new whole-source/ruby/residual/image-set/admission or independent reading credit. Chekera practical correction coexists with repeated test failure,unverified advice and strong ordinary trade/shared-village rivals. Six profiles retain direct/report/inference boundaries; family number,client joins,manufacturing/clinical claims,payment/repayment,diner dismissal/settlement and future rehire remain limited. Six entering target rows and twelve new occurrence rows change publication status;201others remain exact. Ten new Tier0 dispositions,one profiled supervisor and one deferred Arcanretia role do not prove twelve unique people. Earlier cores/firsts,four scores,prospective missingness and eighty unrelated scratch files remain preserved. Publication incorporated main `d3623758cfd1324b4f05597078936349b4d699ce`; later observed main `524f5978cf79311e3d648b9c32313e2e2b9a37ff` is recorded without claiming current protected-merge readiness. Fresh main reconciliation remains due before the next push if drifted. Full individual/event/alias/incidental census,earned artifacts,seven expanded specialists,extended/full-series synthesis,six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+### Preserved preceding map operation
+
+**Cohort24 is semantically received; exact containing publication is pending. The full KonoSuba program continues.** Chekera has a scoped [Tier2 monograph](05%20Specialist%20Synthesis/KONOSUBA_CHEKERA_CHARACTER_MONOGRAPH.md); six compact Tier1 work/staff profiles extend the [existing coverage audit](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md#cohort24-six-compact-crimson-work-and-staff-profiles). The [index](08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_TRADES_STAFF_EVIDENCE_INDEX.md), [native provenance](08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_TRADES_STAFF_NATIVE_PROVENANCE.json) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_CRIMSON_TRADES_STAFF_COHORT_24_RECEIVING_AND_PROVENANCE.json) own exact evidence and authority limits.
+
+The candidate retains all 33 models/27 scoped secondary model subjects and contains 27 bounded profiles, nine monograph-only subjects and 219 nonfinal records. Six entering rows change; 201 other current rows remain exact; twelve new occurrences include one profiled supervisor, ten indexed incidental dispositions and a deferred Arcanretia manager review. These are not twelve proved unique people or a final denominator. Thirty-two complete known-source windows cover 1,149 BASE context slots/seven text members/four objects, including blanks, other actors and rejected joins. No new whole-source/ruby/residual/image-set/admission/independent credit or new model/first body is added.
+
+Chekera practical correction coexists with a second failed test, unverified advice, shared village ceremony and ordinary trade rivals. Reported family/client identities, manufacturing/clinical claims, payment/repayment, diner dismissal/settlement and future rehire retain their access limits. Earlier cores/firsts, four scores, fourteen Dust blanks, twenty-eight SI/SY null fields and eighty unrelated scratch files remain preserved. Cohort23 full gate remains closed at its exact source; PR254 has merged as fed8be4aa1be8213e1baa703972eb3201ce7ac1b, whose complete tree equals remote source d7cc099fd6b5bccaeb64ae54a28801ed98172021. Current main is ordinarily reconciled; no protected merge or executor activation is performed here. The full census, earned artifacts, seven expanded specialists, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain active; percentage null.
+
+
+## Cohort25 semantic receiving — 2026-10-21T05:15:30.747701+00:00
+
+One Sylvia Tier2 monograph and three consolidated Tier1 profiles (chief,Moguninnin,MASK courier) are semantically received. No new model,rule,input,first body or pair; all33models/27scoped secondary model subjects remain unchanged. Candidate30profiles/10monograph-only subjects/223nonfinal records; three entering rows change,216others exact and four new occurrence records are not four proved people.35complete known-source windows bind2122BASE slots/19members/9native text objects; no fresh whole-source,ruby,residual,image-set,admission or independent credit. Sylvia information updates coexist with coercion and revenge; chief agency is not daughter/institution proxy; machine original policy competes with attributed Serena interference; courier reports remain distinct from full watched fights. Earlier cores/firsts,scores,prospective missingness and80unrelated scratch files are preserved. Exact containing publication is pending. C24 full447-test gate remains exact at BB4; its reviewed seven later progress paths are carried. Five current-table stale publication labels are corrected from existing closed-gate receipts,with no semantic-core rewrite. Full census,earned artifacts,seven expanded specialists,extended/full-series synthesis,six distinct StageD successors and designated closure work continue; percentage null.
+
+[Individual evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_CHIEF_SYLVIA_MOGUNINNIN_EVIDENCE_INDEX.md).
+
+### Preserved preceding map operation
+
+**Cohort24 has closed its full exact-source publication gate; the KonoSuba program continues.** The [Chekera monograph](05%20Specialist%20Synthesis/KONOSUBA_CHEKERA_CHARACTER_MONOGRAPH.md), [six compact profiles](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md#cohort24-six-compact-crimson-work-and-staff-profiles), [index](08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_TRADES_STAFF_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_CRIMSON_TRADES_STAFF_COHORT_24_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_CRIMSON_TRADES_STAFF_COHORT24_PUBLICATION_GATE_CLOSE.json) own exact qualifications.
+
+Source `bb4de2bd0c6dfad9d4134f73ac9312339d02cb08` / tree `7adba31479a90fd5c49f69894d99c1ee01b0a491` matched all 9,417 remote paths and 37 changed streams:24owned/carried project paths and13exact integrated-owner main imports across this cohort. The last governance reconciliation changed9paths and preserved all1,238project files. Source audit 39542387120, NO_OP housekeeping 39542745230 and final actual-source audit 39542784032 are verified; both audits passed all447full tests with selection disabled and all five non-success categories zero. Terminal isolated reporters and latest exact-source status passed. The final displayed workflow head is main, while the verified actual source is the commit above. Fresh1,238project paths,twelve governing controls,five additional policy/workflow pins and all33models matched the published source. Chekera has one scoped Tier2 monograph only; six Tier1 work/staff profiles are consolidated in the existing coverage audit.33models/27scoped secondary model subjects,27bounded profiles,nine monograph-only subjects and219qualified records remain nonfinal. No new model,rule,input,first body,paired hypothetical,evaluator grade,readiness classification,independent accuracy or confidence gain. Ten actual known-source receipts/32complete windows bind1,149BASE context slots/seven text members/four native text objects,including blanks,other actors and rejected joins. No new whole-source/ruby/residual/image-set/admission or independent reading credit. Chekera practical correction coexists with repeated test failure,unverified advice and strong ordinary trade/shared-village rivals. Six profiles retain direct/report/inference boundaries; family number,client joins,manufacturing/clinical claims,payment/repayment,diner dismissal/settlement and future rehire remain limited. Six entering target rows and twelve new occurrence rows change publication status;201others remain exact. Ten new Tier0 dispositions,one profiled supervisor and one deferred Arcanretia role do not prove twelve unique people. Earlier cores/firsts,four scores,prospective missingness and eighty unrelated scratch files remain preserved. Publication incorporated main `d3623758cfd1324b4f05597078936349b4d699ce`; later observed main `524f5978cf79311e3d648b9c32313e2e2b9a37ff` is recorded without claiming current protected-merge readiness. Fresh main reconciliation remains due before the next push if drifted. Full individual/event/alias/incidental census,earned artifacts,seven expanded specialists,extended/full-series synthesis,six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+Seven later local progress paths publish with the next governed revision; this gate certifies the exact source above. No protected merge,executor activation or designated global-output authorship is claimed.
+
+
+## Cohort25 full publication gate closed — 2026-10-23T20:45:09.778022+00:00
+
+Certified source `8330092eb4ad1c76bd9b4930180652ab47d47c3c` and integrated main `5aabc6aee871d3292bc22c14c152c6bd3400a0a7` share tree `14b9962773ef9560b98bf7d9530f6077435bbe61`. Source audit 39866466186 and post-integration main audit 39867325429 each executed all450discovered tests with all five non-success categories zero; terminal isolated reporters and latest exact-source statuses passed. Under the current owner-revised publication rules,the source push is directly certified when routing is already materialized. No separate housekeeping or repository_dispatch execution is invented,and absent selection metadata is not fabricated as false. The initial444source's failed458-test run remains historical. Remote readback matched all9,485paths;137owner-reconciliation changed paths equal accepted main and127unique changed remote blobs matched. All1,243KonoSuba files equal the original reviewed author source,including its24authored/carried project paths. Fresh project bytes,33models,and published-source/current-main control pins were reacquired. Sylvia has one scoped Tier2 monograph only; current village chief,Moguninnin and an unnamed MASK courier have three compact Tier1 profiles in the existing coverage audit.33models/27scoped secondary model subjects,30bounded profiles,ten monograph-only subjects and223qualified records remain nonfinal. No new model,rule,input,first body,paired hypothetical,evaluator grade,readiness classification,independent accuracy or confidence gain. Thirty-five complete known-source windows bind2,122BASE context slots/19text members/9native text objects,including blanks,other actors and rejected joins. No new whole-source/ruby/residual/image-set/admission or independent reading credit. Sylvia revises some threat beliefs but incurs repeated feint and retaliation errors; reciprocity does not erase coercion. Generic strategic,affective and instrumental rivals remain unseparated. Chief acts remain distinct from daughter/institution reports and unproved office transfer. Machine own acts remain distinct from Kazuma hypotheses and attributed later Serena interference; unknown maker and unobserved data receipt stay open. Courier operational initiative and fear do not establish broad courage or a named identity. Seven scoped rows change publication status;216others remain exact. Three group/reported-role dispositions and one compact courier profile are not four proved new people. Earlier cores/firsts,four scores,prospective missingness and eighty unrelated scratch files remain preserved. Publication incorporated main `d9e94eb6452e1ee329a3cf95e13033766dddbc71`; current local base `297bc0d05040a24facbeb5440481b9c604de5568` contains the certified source with identical project bytes. Fresh main reconciliation remains due before the next push if drifted. Full individual/event/alias/incidental census,earned artifacts,seven expanded specialists,extended/full-series synthesis,six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+### Preserved preceding map operation
+
+**Cohort25 is semantically received; exact containing publication is pending. The full KonoSuba program continues.** Sylvia has a scoped [Tier2 monograph](05%20Specialist%20Synthesis/KONOSUBA_SYLVIA_CHARACTER_MONOGRAPH.md). Three Tier1 profiles for the current Crimson chief,Moguninnin and an unnamed MASK castle courier are consolidated in the [existing coverage audit](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md#cohort25-chief-trial-machine-and-castle-courier). The [index](08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_CHIEF_SYLVIA_MOGUNINNIN_EVIDENCE_INDEX.md), [native provenance](08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_CHIEF_SYLVIA_MOGUNINNIN_NATIVE_PROVENANCE.json) and receiving record own exact findings and publication limits.
+
+All33models/27scoped secondary model subjects remain unchanged. Candidate coverage is30bounded profiles,10monograph-only subjects and223nonfinal records; four new group/reported-role/courier records are not four proved new people. Thirty-five complete known-source windows cover2,122BASE context slots/19members/9native text objects,including blanks,other actors and rejected joins. No new whole-source,ruby,residual,image-set,admission,independent test,model,rule,input,first body or hypothetical pair is added.
+
+Sylvia revises some threat beliefs while retaliation and repeated feints contribute to costly errors. Limited reciprocity does not cancel coercion. Chief own acts remain distinct from daughter/institution reports and unproved office transfer; machine original control versus attributed later interference remains underidentified. A courier reports adverse facts and actually leads while earlier fights remain reports. Earlier cores/firsts,four scores,14Dust blanks,28SI/SY null fields and80unrelated scratch files are preserved. Cohort24 full447-test source/HK/final gate remains closed at bb4de2bd0c6dfad9d4134f73ac9312339d02cb08; seven precise later progress paths are carried here. PR262 remains the ongoing continuation review. Current main has been ordinarily reconciled locally; publication checks remain due. Full census/earned artifacts,seven expanded specialists,extended/full-series synthesis,six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain open; percentage null.
+
+
+## Cohort26 semantic receiving — 2026-10-23T21:55:59.322577+00:00
+
+Aigis adds a scoped Tier3 monograph and separate provisional three-rule generator. Three contest/flower individuals have consolidated Tier1 profiles; five lower-density roles/groups/reports have Tier0 indexing. Candidate34models/28scoped secondary model subjects,33bounded profiles,ten monograph-only subjects and231nonfinal records remain revisable. Only entering row58 changes;222others retain their own histories. Eight new records do not prove eight unique people.28known complete windows bind1427BASE slots/11members/3local EPUBs,without new whole-source,ruby,residual,image-set,admission or independent credit. Six exact prompts and six original responses in three dependent pairs follow foundation/input freezes and precede receiving. Same informed root authored all stages; no external responder,blind accuracy,evaluator grade or confidence gain. Cosmetic/temporal embellishments and blame displacement are retained with strong generic rivals; no regeneration or feedback repair. Earlier33models,cores,firsts,four scores,Dust14blanks,SI/SY28nulls and80unrelated scratch files remain exact. C25 semantic closure and its separately published a907 closing records remain certified by their own450/459-test audits. Current C26 exact publication is pending; full census,specialists,synthesis,six StageD successors and designated global/integration/release/final-entry work continue; percentage null.
+
+[Individual evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_AIGIS_EVIDENCE_INDEX.md).
+
+### Preserved preceding map operation (historical wording before cohort26)
+
+**Cohort25 has closed its full exact-source publication gate; the KonoSuba program continues.** The [Sylvia monograph](05%20Specialist%20Synthesis/KONOSUBA_SYLVIA_CHARACTER_MONOGRAPH.md), [three compact profiles](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md#cohort25-chief-trial-machine-and-castle-courier), [index](08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_CHIEF_SYLVIA_MOGUNINNIN_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_CRIMSON_CHIEF_SYLVIA_MOGUNINNIN_COHORT_25_RECEIVING_AND_PROVENANCE.json) and [gate](09%20Audits%20and%20Manifests/KONOSUBA_CRIMSON_CHIEF_SYLVIA_MOGUNINNIN_COHORT25_PUBLICATION_GATE_CLOSE.json) own exact qualifications.
+
+Certified source `8330092eb4ad1c76bd9b4930180652ab47d47c3c` and integrated main `5aabc6aee871d3292bc22c14c152c6bd3400a0a7` share tree `14b9962773ef9560b98bf7d9530f6077435bbe61`. Source audit 39866466186 and post-integration main audit 39867325429 each executed all450discovered tests with all five non-success categories zero; terminal isolated reporters and latest exact-source statuses passed. Under the current owner-revised publication rules,the source push is directly certified when routing is already materialized. No separate housekeeping or repository_dispatch execution is invented,and absent selection metadata is not fabricated as false. The initial444source's failed458-test run remains historical. Remote readback matched all9,485paths;137owner-reconciliation changed paths equal accepted main and127unique changed remote blobs matched. All1,243KonoSuba files equal the original reviewed author source,including its24authored/carried project paths. Fresh project bytes,33models,and published-source/current-main control pins were reacquired. Sylvia has one scoped Tier2 monograph only; current village chief,Moguninnin and an unnamed MASK courier have three compact Tier1 profiles in the existing coverage audit.33models/27scoped secondary model subjects,30bounded profiles,ten monograph-only subjects and223qualified records remain nonfinal. No new model,rule,input,first body,paired hypothetical,evaluator grade,readiness classification,independent accuracy or confidence gain. Thirty-five complete known-source windows bind2,122BASE context slots/19text members/9native text objects,including blanks,other actors and rejected joins. No new whole-source/ruby/residual/image-set/admission or independent reading credit. Sylvia revises some threat beliefs but incurs repeated feint and retaliation errors; reciprocity does not erase coercion. Generic strategic,affective and instrumental rivals remain unseparated. Chief acts remain distinct from daughter/institution reports and unproved office transfer. Machine own acts remain distinct from Kazuma hypotheses and attributed later Serena interference; unknown maker and unobserved data receipt stay open. Courier operational initiative and fear do not establish broad courage or a named identity. Seven scoped rows change publication status;216others remain exact. Three group/reported-role dispositions and one compact courier profile are not four proved new people. Earlier cores/firsts,four scores,prospective missingness and eighty unrelated scratch files remain preserved. Publication incorporated main `d9e94eb6452e1ee329a3cf95e13033766dddbc71`; current local base `297bc0d05040a24facbeb5440481b9c604de5568` contains the certified source with identical project bytes. Fresh main reconciliation remains due before the next push if drifted. Full individual/event/alias/incidental census,earned artifacts,seven expanded specialists,extended/full-series synthesis,six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work continue; percentage null.
+
+Seven later local progress paths publish with the next governed revision; this gate certifies the exact source above. PR262 was integrated by the CI agent. These closing records add no executor activation or designated global-output authorship.
+
+
+## Cohort26 full exact-source author gate closed — 2026-10-23T22:21:59.963197+00:00
+
+Cohort26 source `27dc73f0948e41dfcb49aa9eb014fc657cc81d00` and tree `0217a4e5106938caa566115f80361f4e41ab7882` close the exact-source author publication tranche. Audit 40031152155 executed all459discovered tests with all five non-success categories zero; isolated reporter/latest trusted status and full9,569-path/26-stream remote readback were verified.34models/28scoped secondary subjects,33profiles,ten monograph-only subjects and231nonfinal records remain provisional. Aigis three rules/six original informed firsts/three dependent pairs give no independent accuracy,grade or confidence gain; all defects and earlier evidence remain exact. Nine scoped status rows change;222other canonical/private rows retain their histories. Full program and separately owned protected integration remain open. No separate housekeeping/dispatch execution is invented.
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort26 Aigis semantic receiving is complete; its exact containing publication is pending.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_AIGIS_CHARACTER_MONOGRAPH.md), [separate provisional model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_AIGIS_RECONSTRUCTION_MODEL.md), [index](08%20Evidence%20and%20Indexes/KONOSUBA_AIGIS_EVIDENCE_INDEX.md), [three compact profiles](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md#cohort26-contest-host-and-flower-giving-sisters) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_AIGIS_COHORT_26_RECEIVING_AND_PROVENANCE.json) own its bounded scope.
+
+Aigis adds three conditional rules and six preserved original responses in three dependent informed pairs. Foundations and exact prompts froze before the responses, and receiving followed the complete body freeze. The same source-informed root authored all stages; no external responder, blind prediction, independent accuracy, capability grade or confidence gain is claimed. Strong cueing and generic rivals remain. All response defects are retained; three pairs do not complete the nine-category final battery or mature the model. Three contest/flower roles receive compact profiles and five lower-density roles/groups/reports receive source-bound indexing. Candidate totals are 34 models, 28 scoped secondary model subjects, 33 profiles, ten monograph-only subjects and 231 nonfinal records. Only entering row58 changes; 222 other entering rows retain their own histories, and eight new records do not prove eight new unique people.
+
+Twenty-eight complete known-source windows bind 1,427 BASE slots across eleven members and three local EPUBs. Two complete BASE members do not grant whole-source/ruby/residual/image-set or new admission credit. Service choice differs from defensive capacity, actual wearing from reports, and useful protection from permission or repair. Kazuma owns the heat-cause inference and milk statement; the fishing actor is another reported villager, the initial elder-question attribution is tentative, and accepted MAIN17 C3 controls the retained mislabeled transport file. Earlier cores, firsts, four historical scores, fourteen Dust blanks, twenty-eight SI/SY null fields and eighty unrelated scratch files remain exact.
+
+Cohort25 remains closed at source `8330092eb4ad1c76bd9b4930180652ab47d47c3c` and integrated main `5aabc6aee871d3292bc22c14c152c6bd3400a0a7`, with both full 450-test audits. Its seven closing records were separately published at `a90722d065e56e8fe2c2131e4307e4fa03d0c289`; exact-head audit 40022500019 passed all 459 discovered tests. Current routing already materialized, so no separate housekeeping or dispatch execution is invented. Fresh main/source reconciliation remains due before the next push if drifted. Full census, earned individual artifacts, seven expanded specialist studies, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain active; global completion percentage is null.
+
+
+## Census row storage transition and C26 closure records — 2026-10-23T22:29:10.568729+00:00
+
+The existing structured-census path becomes one authoritative manifest with three ordered row files. All 231 canonical rows, their order, metadata and histories are preserved. Restoring the original schema and root order with the concatenated rows reproduces the complete 1,032,255-byte input. Each component stays below the repository’s 1 MiB review threshold.
+
+Stable part numbers keep payload paths unchanged as the last part grows. These storage boundaries impose no analytical tier or quota. Canonical and private histories remain separate, and WORK88 is unchanged. This revision carries the seven C26 closing records; its full 459-test author gate certifies source `27dc73f0948e41dfcb49aa9eb014fc657cc81d00`.
+
+The storage change adds no source reading, model, rule, first response, independent accuracy, capability grade or confidence gain. The full program and separately owned protected integration remain open.
+
+
+## Cohort 27 semantic receiving — 2026-10-24T01:01:02.909360+00:00
+
+Beldia, Hans and Serena add separate scoped Tier 3 monographs and provisional 3/3/4-rule generators. Aloerina, Lolierina and the distinct DUST07 commander receive Tier 2 monographs; Sedol, Hains and Garil receive Tier 1 compact profiles. Candidate 37 models / 31 scoped secondary model subjects, 36 bounded profiles, 13 monograph-only subjects and 236 nonfinal records remain revisable. Four entering rows change, 227 others retain their own histories; five new records do not prove five unique people. 195 known complete windows bind 9685 BASE slots/68 members / 29 local EPUBs without new whole-source, ruby, residual, image-set, admission or independent credit. Eighteen exact inputs and actual original firsts in nine dependent pairs follow foundation/input freezes and precede receiving. The same informed root authored all stages, with all contrasts visible; no blind accuracy, evaluator grade or confidence gain. Unsupported states, overstated agency, audit-language leakage and strong generic rivals remain explicit without regeneration or feedback repair. SE-R02 lacks a dedicated isolated pair; no final nine-category maturity is claimed. Earlier 34 models, originals, four scores, Dust’s 14 blank fields, SI/SY’s 28 null fields and 80 unrelated scratch files remain exact. Cohort 26 and the storage transition retain their earlier exact-source author gates at 27dc / audit 40031152155 and 85aae / audit 40035191128. Fresh main 6a3afaaf was merged ordinarily before this tranche. Current C27 publication is pending; protected-main integration, full census, seven specialist expansions, extended synthesis, six StageD successors and designated global/integration/release/final-entry work remain open; percentage null.
+
+[Individual evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_BELDIA_HANS_SERENA_COHORT27_EVIDENCE_INDEX.md).
+
+### Preserved preceding map operation (historical wording before cohort 27)
+
+**Cohort26 Aigis has closed its full exact-source author publication gate; the KonoSuba program continues.** The [monograph](05%20Specialist%20Synthesis/KONOSUBA_AIGIS_CHARACTER_MONOGRAPH.md), [separate provisional model](06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_AIGIS_RECONSTRUCTION_MODEL.md), [three compact profiles](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md#cohort26-contest-host-and-flower-giving-sisters), [index](08%20Evidence%20and%20Indexes/KONOSUBA_AIGIS_EVIDENCE_INDEX.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_AIGIS_COHORT_26_RECEIVING_AND_PROVENANCE.json) and [source gate](09%20Audits%20and%20Manifests/KONOSUBA_AIGIS_COHORT26_PUBLICATION_GATE_CLOSE.json) own the bounded evidence and publication scope.
+
+Source `27dc73f0948e41dfcb49aa9eb014fc657cc81d00`, tree `0217a4e5106938caa566115f80361f4e41ab7882`, passed author preflight and full remote readback of all 9,569 files and 26 changed streams. Exact-source audit 40031152155 ran all 459 discovered tests with all five non-success categories zero; the isolated reporter and latest trusted exact-source status were verified. Under the current author profile, the pushed continuing branch, ready PR and exact-head success close this author tranche. No separate housekeeping or dispatch execution is invented. Protected main integration/post-integration verification remain separately owned and are not certified here.
+
+There are 34 models, 28 scoped secondary model subjects, 33 bounded profiles, ten monograph-only subjects and 231 nonfinal records. Aigis has three conditional rules and six preserved original responses in three dependent source-informed pairs. The same root authored the model, cases, responses and assessment; all contrasts were visible. Explicit cueing and generic rivals remain, defects are retained, and no independent accuracy, grade or confidence gain follows. Final nine-category validation and model maturity remain open. Source receiving remains 28 complete known windows, 1,427 BASE slots across eleven members and three EPUB objects, with no new whole-source/ruby/residual/image-set/admission or independent credit. Nine scoped rows now change publication status; 222 other rows retain their own histories. Eight added records do not prove eight new unique people. Earlier models, cores, firsts, four historical scores, fourteen Dust blanks, twenty-eight SI/SY null fields and eighty unrelated scratch files remain exact.
+
+This revision carries the seven closing progress records and partitions the structured census into one manifest with three delegated row payloads. All 231 row objects, order and metadata/history remain recoverable byte for byte; the 34 models and all original responses are unchanged. Publication of this storage revision is pending at authorship. Fresh main/source reconciliation is due before that push. Full census, earned artifacts, seven expanded specialist studies, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain active; global completion percentage is null.
+
+
+## Cohort 27 exact-source author gate closed — 2026-10-24T01:15:30.394628+00:00
+
+Cohort 27 source `b7a698ec8b8567012eab945d5c96756e27c67f99` and tree `7bdc074beee89f2b1c0dca2ef3f5c454e3ee1f83` close the exact-source author publication tranche. Audit 40048307237 executed all 459 discovered tests with all five non-success categories zero; the isolated reporter, latest trusted status, all 9,596 remote file bindings and 43 changed byte streams were verified. The 37 models, 31 scoped secondary model subjects, 36 profiles, 13 monograph-only subjects and 236 nonfinal records remain scoped. Eighteen known-source same-root firsts form nine dependent pairs; no independent accuracy, grade or confidence gain. All defects and earlier evidence remain exact. Nine scoped status rows change; 227 canonical/private rows retain their histories. Full program and separately owned protected integration remain open.
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort 27 semantic receiving is complete; exact containing publication is pending.** Beldia, Hans and Serena have dedicated twelve-dimension monographs and separate provisional models. Aloerina, Lolierina and the distinct DUST07 Dullahan commander have monographs without models; three returned adventurers have compact profiles. The [cohort 27 index](08%20Evidence%20and%20Indexes/KONOSUBA_BELDIA_HANS_SERENA_COHORT27_EVIDENCE_INDEX.md), [coverage audit](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT27_RECEIVING_AND_PROVENANCE.json) own the new scope.
+
+Candidate totals are 37 models, 31 scoped secondary model subjects, 36 bounded profiles, 13 monograph-only subjects and 236 nonfinal source-bound records. Four entering rows change and 227 others remain exact; five added records are not a final unique-person denominator. The structured census remains a manifest plus three delegated row payloads; the historical byte-reconstructible storage transition remains its original snapshot. No private inline census replaces that canonical layout.
+
+The known-source recheck received 195 complete windows, 9685 BASE slots, 68 members and 29 local EPUB objects. All routed literal hits have received context, but no new source admission, whole/ruby/residual/image-set credit or exhaustive anonymous absence is claimed. Eighteen actual first responses in nine dependent pairs followed foundation/input freezes and preceded annotations. The same informed root authored every stage; all contrasts were visible. Defects, strong generic rivals and the unprobed Serena SE-R02 condition remain explicit. No full nine-category maturity, independent accuracy, capability grade or confidence gain follows. Earlier 34 models, original firsts, four scores, Dust’s 14 blank fields, SI/SY’s 28 null fields and 80 scratch files are preserved.
+
+Cohort 26's author tranche remains certified at 27dc73f0948e41dfcb49aa9eb014fc657cc81d00 / audit 40031152155; the census-storage author tranche is certified at 85aae6484feaf4542e6b5ce6f358df684ca6a75d / audit 40035191128, both with all 459 discovered tests. The [storage gate](09%20Audits%20and%20Manifests/KONOSUBA_CENSUS_STORAGE_AUTHOR_TRANCHE_COMPLETE.json) preserves that exact earlier scope. Fresh main 6a3afaaf was ordinarily merged before this tranche; no protected-main integration is performed or certified by the author. Full census, earned artifacts, seven specialist expansions, extended synthesis, six distinct StageD successors and designated global/integration/release/final-entry work remain active; global completion percentage is null.
+
+
+## Cohort 28 semantic receiving — 2026-10-24T02:34:13.712112+00:00
+
+Cohort 28 receives four provisional models/ten monographs, ten compact profiles and fifteen Tier 0 indexes. Candidate 41 models/35 scoped secondary model subjects, 46 profiles, 19 monograph-only subjects and 264 nonfinal records remain revisable. Seven entering rows change, 229 others exact; 28 new records are not a person denominator. 89 complete known windows/12655 BASE/43 members/18 EPUB objects/24 complete BASE members cover all 560 routed hit paragraphs without new whole-source/ruby/residual/image-set/admission or independent credit. 24 original firsts/12 dependent pairs retain MX-H02 nonisolation/strike-to-kill error, IG-H02 unsupported partition, strong generic/cueing and analytic-prose limitations without regeneration or repair. All 37 entering models and historical scores/blanks/nulls/scratch remain exact. Cohort 27 closed gate and its ten progress records are carried. Current exact publication is pending; full census, specialists, synthesis, six Stage D successors, designated global/integration/release/final entry remain open; percentage null.
+
+[Evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_ALDERP_MAXWELL_RAGCRAFT_COHORT28_EVIDENCE_INDEX.md).
+
+### Preserved preceding map operation (historical wording before cohort 28)
+
+**Cohort 27 has closed its exact-source author publication gate; the KonoSuba program continues.** Beldia, Hans and Serena have separate provisional generators and monographs; Aloerina, Lolierina and the distinct DUST07 Dullahan commander have monographs without models; three revived adventurers have compact profiles. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_BELDIA_HANS_SERENA_COHORT27_EVIDENCE_INDEX.md), [coverage audit](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT27_RECEIVING_AND_PROVENANCE.json) and [source author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT27_PUBLICATION_GATE_CLOSE.json) own the bounded scope.
+
+Source `b7a698ec8b8567012eab945d5c96756e27c67f99`, tree `7bdc074beee89f2b1c0dca2ef3f5c454e3ee1f83`, passed author preflight and remote verification of all 9,596 file bindings and all 43 changed byte streams. Exact-source audit 40048307237 ran all 459 discovered tests with all five non-success categories zero. The isolated reporter and latest trusted exact-source status were verified. The ordinary continuing-source push and ready PR close this author tranche under current policy; protected-main integration and its post-integration checks remain separately owned. No extra housekeeping or dispatch execution is invented.
+
+There are 37 models, 31 scoped secondary model subjects, 36 bounded profiles, 13 monograph-only subjects and 236 nonfinal records. The census remains a manifest with three ordered payloads; the original storage snapshot remains byte-reconstructible. Nine scoped rows now change publication status, while 227 retain their histories. Source receiving remains 195 complete known windows, 9685 BASE slots, 68 members and 29 local EPUB objects, without new whole-source/ruby/residual/image-set/admission or independent credit. Eighteen actual firsts in nine dependent source-informed pairs retain strong cueing, generic rivals and defects; the same informed root authored and assessed every stage with all contrasts visible. SE-R02 still lacks a dedicated isolated pair; final nine-category batteries and model maturity remain open. Earlier models, originals, four scores, fourteen Dust blanks, twenty-eight SI/SY null fields and eighty scratch files remain exact.
+
+These ten closing progress records publish with the next governed revision. Fresh main/source reconciliation is due before that push. Full census, remaining earned artifacts, seven expanded specialist studies, extended/full-series synthesis, six distinct Stage D successors and designated curation/evaluation/integration/component-release/final-entry work remain active; global completion percentage is null.
+
+
+## Cohort 28 exact-source author gate closed — 2026-10-24T02:55:05.894431+00:00
+
+Cohort 28 source `068a950a967d9fcf7a5f15bceaa317a48380ec30` and tree `9ca1a6ad407c3f239e7696a695bba422824224cc` close the exact-source author publication tranche. Audit 40055608877 executed all 459 discovered tests with all five non-success categories zero. Reporter, latest trusted status, all 9,627 remote file bindings and 53 changed byte streams were verified; all 1,309 project paths reloaded exactly. Totals remain 41 models/35 scoped secondary model subjects, 46 profiles, 19 monograph-only subjects and 264 nonfinal records. Twenty-four original informed firsts/twelve dependent pairs retain all failures without repair or independent accuracy/grade/confidence gain. Thirty-five scoped publication-status rows change; 229 other histories remain exact. Full program and separately owned protected integration remain open.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT28_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort 28 source-bound semantic receiving is complete; exact containing publication is pending.** Alderp, Maxwell, Ragcraft and Ignis have separate provisional three-rule generators and monographs. Aulip, Balter, Hagen, the unnamed Dustiness wedding guard, Elroad prosecutor and state-casino manager have twelve-dimension monographs without models. Ten compact profiles and fifteen Tier 0 indexes retain bounded identities and evidence planes. The [cohort index](08%20Evidence%20and%20Indexes/KONOSUBA_ALDERP_MAXWELL_RAGCRAFT_COHORT28_EVIDENCE_INDEX.md), [coverage audit](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT28_RECEIVING_AND_PROVENANCE.json) own the scope.
+
+Candidate totals are 41 models, 35 scoped secondary model subjects, 46 bounded profiles, 19 monograph-only subjects and 264 nonfinal records. Seven entering rows change, 229 others remain exact; 28 added records include groups, roles and reports and do not establish a person denominator. The census uses four ordered payloads at the existing eighty-row boundary; its original historical snapshot remains byte-reconstructible.
+
+Eighty-nine complete known-source windows bind 12,655 unique BASE slots in 43 members/18 local EPUB objects, including 24 complete BASE members. All 560 routed literal hit paragraphs are covered, without exhaustive anonymous/alias/image coverage or new whole-source, ruby, residual, image-set, admission or independent credit. Twenty-four original source-informed responses form twelve dependent pairs after frozen foundations and inputs. One informed root authored all stages with every contrast visible. MX-H02 is nonisolating and its B response escalates strike to kill; IG-H02-B invents an undisputed payment portion. Minor invented details, generic rivals, cueing and analytic narration remain unrepaired. No independent accuracy, grade, confidence gain or completed final battery.
+
+Cohort 27 retains its closed author gate at source `b7a698ec8b8567012eab945d5c96756e27c67f99`, tree `7bdc074beee89f2b1c0dca2ef3f5c454e3ee1f83`, audit 40048307237/all 459 tests; its ten closing records travel with this revision. Fresh main `6a3afaaf1bb61e0993db379ab4074c46e9ea98dd` is already an ancestor and was rechecked before this candidate. Current C28 preflight, push, ready PR and exact-head audit remain due; protected-main integration remains separately owned. All 37 entering model bodies, earlier artifacts/scores, Dust fourteen blanks, SI/SY twenty-eight nulls and eighty scratch files remain exact.
+
+The ongoing census, remaining earned individual artifacts, seven specialist expansions, extended/full-series synthesis, six distinct Stage D successors and designated curation/evaluation/integration/component-release/final-entry responsibilities remain active. Global completion percentage remains null.
+
+
+## Cohort 29 semantic receiving — 2026-10-24T04:01:04.559905+00:00
+
+Cohort 29 receives two provisional four-rule models, three monographs, six compact profiles and one unresolved-group index. Candidate totals are 43 models, 37 scoped secondary model subjects, 52 profiles, 20 monograph-only subjects and 270 nonfinal records. Six old rows change; 258 others stay exact. Six new records are not a person denominator. The 68 complete known windows comprise 6,730 BASE slots across forty members in eighteen objects, with fourteen complete BASE members. No new whole-source, ruby, residual, image-set, admission or independent credit follows. Sixteen original firsts form eight dependent pairs and preserve defects, underidentified transfer, cueing and generic rivals without repair. Cohort 28 retains its closed gate and eleven closing records. Current exact publication is pending; all 41 entering models and earlier scores, blanks, nulls and scratch files remain exact. The full program remains active; percentage is null.
+
+[Evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_BARTON_BARBERA_ZERESCHILT_COHORT29_EVIDENCE_INDEX.md).
+
+### Preserved preceding map operation (historical wording before cohort 29)
+
+**Cohort 28 has closed its exact-source author publication gate; the KonoSuba program continues.** Alderp, Maxwell, Ragcraft and Ignis have separate provisional three-rule models and monographs. Aulip, Balter, Hagen, the unnamed Dustiness wedding guard, Elroad prosecutor and state-casino manager have monographs without models; ten compact profiles and fifteen Tier 0 indexes retain bounded source planes. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_ALDERP_MAXWELL_RAGCRAFT_COHORT28_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT28_RECEIVING_AND_PROVENANCE.json) and [source author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT28_PUBLICATION_GATE_CLOSE.json) own the scope.
+
+Source `068a950a967d9fcf7a5f15bceaa317a48380ec30`, tree `9ca1a6ad407c3f239e7696a695bba422824224cc`, passed author preflight and remote verification of all 9,627 file bindings and all 53 changed byte streams. Exact-head audit 40055608877 ran all 459 discovered tests with all five non-success categories zero; isolated reporter and latest trusted status were verified. All 1,309 published project paths were reloaded exactly. Ordinary continuing-source push and ready PR close the author tranche; protected-main integration and post-integration checks remain separately owned.
+
+There are 41 models, 35 scoped secondary model subjects, 46 bounded profiles, 19 monograph-only subjects and 264 nonfinal records. The census retains four ordered payloads and its original byte-reconstructible storage snapshot. Thirty-five scoped rows now change publication status; 229 other histories remain exact. Source receiving remains 89 complete known windows, 12,655 BASE slots, 43 members and 18 local EPUB objects, including 24 complete BASE members, without new whole-source/ruby/residual/image-set/admission or independent credit. Twenty-four original informed responses form twelve dependent pairs. One informed root authored every stage with all contrasts visible. MX-H02 remains nonisolating, MX-H02-B escalates strike to kill and IG-H02-B invents an undisputed partition. Generic rivals, cueing and analytic narration remain unrepaired; no independent accuracy, grade, confidence gain or completed final battery.
+
+These eleven closing progress records publish with the next governed revision. Fresh main/source reconciliation is due before that push. Earlier model bodies, artifacts, four scores, fourteen Dust blanks, twenty-eight SI/SY nulls and eighty scratch files remain exact. Full census, remaining earned artifacts, seven specialist expansions, extended/full-series synthesis, six distinct Stage D successors and designated curation/evaluation/integration/component-release/final-entry work remain active. Global completion percentage is null.
+
+
+## Cohort 29 exact-source author gate closed — 2026-10-24T04:19:02.466690+00:00
+
+Cohort 29 source `f6297f384640a97edf0bbd31853699e6f632edea` and tree `abb5d944c89bb5054b623934964fb2522a546fbb` close the exact-source author publication tranche. Audit 40061340948 executed all 459 discovered tests with all five non-success categories zero. Reporter, latest trusted status, all 9,642 remote file bindings and 38 changed byte streams were verified; all 1,324 project paths reloaded exactly. Totals remain 43 models, 37 scoped secondary model subjects, 52 profiles, 20 monograph-only subjects and 270 nonfinal records. Sixteen original informed firsts/eight dependent pairs retain defects without repair or independent accuracy, grade or confidence gain. Ten scoped status rows change; 260 other histories remain exact. Full program and separately owned protected integration remain open.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT29_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort 29 bounded semantic receiving is complete; exact containing publication is pending.** Barton and Zereschilt have separate provisional four-rule models and monographs. Sylphina has a child-centered twelve-dimension monograph without a model. Barbera and five occupational roles have compact profiles; castle gatekeepers/guide retain a Tier 0 unresolved-group index. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_BARTON_BARBERA_ZERESCHILT_COHORT29_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT29_RECEIVING_AND_PROVENANCE.json) own this scope.
+
+Candidate totals are 43 models, 37 scoped secondary model subjects, 52 bounded profiles, 20 monograph-only subjects and 270 nonfinal records. Six entering rows change; 258 others remain exact. Two Yorimichi rows receive name precision only, with broader tier review still open. Six new scope records are not a final population denominator. Four ordered census payloads and the historical storage snapshot remain intact.
+
+Sixty-eight complete known windows comprise 6,730 unique BASE slots across forty members in eighteen local EPUB objects, including fourteen complete BASE members. Fifteen bibliographic slots and a 37-slot creator afterword retain their source planes. There is no new whole-source, ruby, residual, image-set, admission or independent credit. Barbera's reply remains unheard; Barton's weather cause and completed compensation remain unproved; Zereschilt's finite lives, coerced concessions and effective shop defense coexist; Sylphina's own choices remain separate from adult acts and reported school attendance.
+
+Sixteen original informed responses form eight dependent pairs after frozen foundations and inputs. One informed root authored and assessed all stages with every contrast visible. BT-H02 leaves an underprovided location unanswered; explicit-refusal transfer remains unvalidated; BT-H04-A adds prior dialogue; ZS-H03-A accepts before details and adds task/visibility assumptions; ZS-H04 changes several variables. Strong cueing, generic rivals and English methodological dialogue remain unrepaired. No independent accuracy, grade, confidence gain or completed nine-category final battery.
+
+Cohort 28 retains its closed author gate at source `068a950a967d9fcf7a5f15bceaa317a48380ec30`, tree `9ca1a6ad407c3f239e7696a695bba422824224cc`, audit 40055608877/all 459 tests. Its eleven closing records travel intact with this revision. Fresh main `6a3afaaf1bb61e0993db379ab4074c46e9ea98dd` is already an ancestor. Current preflight, ordinary push, ready PR and exact-head audit remain due; protected-main integration remains separately owned. All 41 entering models, prior artifacts, four scores, fourteen Dust blanks, twenty-eight SI/SY nulls and eighty scratch files remain exact.
+
+Full census and remaining earned artifacts, seven specialist expansions, extended/full-series synthesis, six distinct Stage D successors and designated curation/evaluation/integration/component-release/final-entry responsibilities remain active. Global completion percentage is null.
+
+
+## Cohort 30 semantic receiving — 2026-10-24T05:35:03.079134+00:00
+
+Cohort 30 receives three provisional four-rule models, five monographs, seven compact profiles and five occurrence indexes. Candidate totals: 46 models, 40 scoped secondary model subjects, 59 profiles, 22 monograph-only subjects and 282 nonfinal records. Five entering rows change and 265 others remain exact; twelve new source-bound records are not a person denominator. Thirty-three known native deliveries covering 3,707 BASE slots in 15 complete members from one object add no fresh whole-source, ruby, residual, image-set, admission or independent credit. Twenty-four original firsts in twelve dependent pairs preserve unprovided additions, overrides, cueing and generic rivals without repair. The C29 closed gate and nine closing records are carried. Current exact publication is pending; all 43 entering models and earlier histories/scores/blanks/nulls/scratch remain exact. The full program remains active; its completion percentage is null.
+
+[Evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_FANTASTIC_DAYS_COHORT30_EVIDENCE_INDEX.md).
+
+### Preserved preceding map operation (historical wording before cohort30)
+
+**Cohort 29 has closed its exact-source author publication gate; the full KonoSuba program continues.** Barton and Zereschilt have separate provisional four-rule models and monographs. Sylphina has a child-centered twelve-dimension monograph without a model. Barbera and five occupational roles have compact profiles; castle gatekeepers/guide retain an unresolved Tier 0 group index. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_BARTON_BARBERA_ZERESCHILT_COHORT29_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT29_RECEIVING_AND_PROVENANCE.json) and [source author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT29_PUBLICATION_GATE_CLOSE.json) own the scope.
+
+Source `f6297f384640a97edf0bbd31853699e6f632edea`, tree `abb5d944c89bb5054b623934964fb2522a546fbb`, passed author preflight. Remote verification matched all 9,642 file bindings and all 38 changed byte streams. Audit 40061340948 executed all 459 discovered tests with all five non-success categories zero; reporter and latest trusted status were verified. All 1,324 published project paths were reloaded exactly. Ordinary push and ready PR close the author tranche; protected-main integration and post-integration checks remain separately owned.
+
+There are 43 models, 37 scoped secondary model subjects, 52 bounded profiles, 20 monograph-only subjects and 270 nonfinal records. Ten scoped rows now change publication status; 260 other histories stay exact, including the two identity-only Yorimichi rows with broader tier review open. Four ordered census payloads and the historical storage snapshot remain intact. Source receiving stays at 68 complete known windows, 6,730 BASE slots, forty members and eighteen local objects, including fourteen complete BASE members, with bibliographic and creator-afterword planes explicit. No new whole-source, ruby, residual, image-set, admission or independent credit.
+
+Sixteen original informed responses form eight dependent pairs by the same root with all contrasts visible. The underprovided Barton location task, unvalidated explicit-refusal transfer, added dialogue, Zereschilt's premature acceptance/task/visibility assumptions and confounded work contrast remain unrepaired. Strong cues, generic rivals and English methodological dialogue remain. No independent accuracy, grade, confidence gain or completed final battery follows.
+
+These nine closing progress records publish with the next governed revision. Fresh main/source reconciliation is due before that push. All 43 current model bodies, earlier artifacts, four scores, fourteen Dust blanks, twenty-eight SI/SY nulls and eighty scratch files remain exact. Full census and earned artifacts, seven specialist expansions, extended/full-series synthesis, six distinct Stage D successors and designated curation/evaluation/integration/component-release/final-entry work remain active. Global completion percentage is null.
+
+
+## Cohort 30 exact-source author gate closed — 2026-10-24T05:56:05.063055+00:00
+
+Cohort 30 source `681d9d058caabc38a26c56496c255677e2a2d616` and tree `36f40e0ce1b96d153a9b9386e66c748a44fbfa47` close the exact-source author publication tranche. Audit 40067718104 executed all 459 discovered tests with all five non-success categories zero. Reporter, latest trusted status, all 9,663 remote file bindings and 42 changed byte streams were verified; all 1,345 project paths reloaded exactly. Totals remain 46 models, 40 scoped secondary model subjects, 59 profiles, 22 monograph-only subjects and 282 nonfinal records. Twenty-four original informed firsts in twelve dependent pairs retain defects without repair or independent accuracy, grade or confidence gain. Seventeen scoped status rows change; 265 other histories remain exact. The full program and separately owned protected integration remain open.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT30_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort 30 bounded semantic receiving is complete; exact containing publication is pending.** Lia, Cielo and Erika have separate monographs and provisional four-rule models. Charlie and Daniel have substantial individual monographs without models. Seven compact Tier1 profiles and five Tier0 occurrence records retain source-bound encounters. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_FANTASTIC_DAYS_COHORT30_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT30_RECEIVING_AND_PROVENANCE.json) own the scope.
+
+Candidate totals are 46 models, 40 scoped secondary model subjects, 59 bounded profiles, 22 monograph-only subjects and 282 nonfinal records. Five entering rows change and 265 others stay exact. Twelve new role/group records are not a final individual denominator. Four ordered census payloads and the historical storage snapshot remain intact.
+
+All nine FD narrative BASE bodies/3,645 slots and six nonfiction bodies/62 slots were rechecked through 33 complete immutable deliveries: 3,707 unique slots across fifteen members in one admitted local EPUB object. Original full-text/ruby/residual/15-image admission remains separate. Full deep-reading/precision/component derivatives retain their planes; 81 outside-FD lexical-hit paragraphs supply no identity joins or exhaustive absence. No new whole-source, ruby, image-set, admission or independent credit. Cielo healing is offered and credited after the quest, not a separate cast inferred from apology; Lia actually dies and Aqua resurrects her, while later keyboard protection has finite range and cost.
+
+Twenty-four immutable informed firsts form twelve dependent pairs after foundation/input freezes. The same root authored and assessed all stages with every contrast visible. LI-H02-A adds a current-pause explanation; CI-H02-B assumes male spectators; CI-H03-B attributes an unprovided protective reason and steps despite refusal; ER-H02-B overstates absence of urgent timing; ER-H03 cannot isolate friendship from commitment; ER-H04-A extrapolates an initiating unauthorized pledge. Strong cues, generic rivals and methodological English remain. No repair, independent accuracy, grade, confidence gain or complete nine-category final battery.
+
+Cohort 29 retains its closed author gate at source `f6297f384640a97edf0bbd31853699e6f632edea`, tree `abb5d944c89bb5054b623934964fb2522a546fbb`, audit 40061340948 / all 459 tests. Its nine closing records travel with this revision. Fresh main `6a3afaaf1bb61e0993db379ab4074c46e9ea98dd` is already an ancestor. Current preflight, ordinary publication, ready PR and full exact-head audit remain due; protected-main integration is separately owned. All 43 entering model bodies, previous artifacts, four scores, fourteen Dust blanks, twenty-eight SI/SY nulls and eighty scratch files remain exact.
+
+Full census and remaining earned artifacts, seven specialist expansions, extended/full-series synthesis, six distinct Stage D successors and designated curation/evaluation/integration/component-release/final-entry work remain active. Global completion percentage is null.
+
+
+## Cohort 31 semantic receiving — 2026-10-24T07:16:33.598838+00:00
+
+Cohort 31 receives five provisional models with 13 rules, seven monographs, seven compact profiles and four occurrence indexes. Candidate totals:51 models, 45 scoped secondary model subjects, 66 profiles, 24 monograph-only subjects, 295 nonfinal records. Seven entering rows change, 275 others/history stay exact per plane; 13 new records are not unique people.56 current native images/170 complete source-order replay notes/3 current derivatives add no new whole-source or independent credit.26 original firsts/13 dependent pairs retain source echo, unprovided additions, possibly overconscientious rendering, cueing and generic rivals without repair. C30 closed gate/nine closing records carried; all 46 entering models, earlier histories, scores, blanks, nulls and scratch remain exact. Current exact publication pending; full program active; percentage null.
+
+[Evidence index](08%20Evidence%20and%20Indexes/KONOSUBA_TRPG_REPLAY_COHORT31_EVIDENCE_INDEX.md).
+
+### Preserved preceding map operation (historical wording before cohort31)
+
+**Cohort 30 has closed its exact-source author publication gate; the full KonoSuba program continues.** Lia, Cielo and Erika have separate twelve-dimension monographs and provisional four-rule models. Charlie and Daniel have individual Tier2 monographs without models. Seven occupational/social encounters have compact profiles, and five roles/groups retain unresolved Tier0 indexes. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_FANTASTIC_DAYS_COHORT30_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT30_RECEIVING_AND_PROVENANCE.json) and [source author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT30_PUBLICATION_GATE_CLOSE.json) own the scope.
+
+Source `681d9d058caabc38a26c56496c255677e2a2d616`, tree `36f40e0ce1b96d153a9b9386e66c748a44fbfa47`, passed author preflight. Remote verification matched all 9,663 file bindings and all 42 changed byte streams. Audit 40067718104 executed all 459 discovered tests with all five non-success categories zero; reporter and latest trusted status were verified. All 1,345 published project paths were reloaded exactly. Ordinary push and ready PR close the author tranche; protected-main integration and post-integration checks remain separately owned.
+
+There are 46 models, 40 scoped secondary model subjects, 59 bounded profiles, 22 monograph-only subjects and 282 nonfinal records. Seventeen scoped rows now change publication status; 265 other histories stay exact in their separate canonical/private planes. Twelve new role/group records are not twelve certified unique people. Four ordered census payloads and the historical storage snapshot remain intact. Source receiving stays at 33 complete known deliveries, 3,707 BASE slots, fifteen complete positive-text members and one local EPUB object, with principal/nonfiction planes explicit. Original source admission remains separate; no new whole-source, ruby, residual, image-set, admission or independent credit follows.
+
+Twenty-four original informed responses form twelve dependent pairs by the same root with every contrast visible. LI-H02-A adds a current-pause explanation; CI-H02-B assumes male spectators; CI-H03-B attributes an unprovided protective reason and steps despite refusal; ER-H02-B overstates absence of urgent timing; ER-H03 cannot isolate friendship from commitment; ER-H04-A extrapolates an initiating unauthorized pledge. Strong cues, generic rivals and methodological English remain. No output repair, independent accuracy, grade, confidence gain or completed final battery follows.
+
+These nine closing progress records publish with the next governed revision. Fresh main/source reconciliation is due before that push. All 46 current model bodies, earlier artifacts, four scores, fourteen Dust blanks, twenty-eight SI/SY nulls and eighty scratch files remain exact. Full census and earned artifacts, seven specialist expansions, extended/full-series synthesis, six distinct Stage D successors and designated curation/evaluation/integration/component-release/final-entry work remain active. Global completion percentage is null.
+
+
+## Cohort 31 exact-source author gate closed — 2026-10-24T08:00:50.914593+00:00
+
+Cohort 31 source `be0005b8599c08c9d8eb15ddbf453e68dfc12b49` and tree `57e93d3379599a2f1de2b27d6ad322e0a3002a69` close the exact-source author publication tranche. Audit 40074965468 executed all 459 discovered tests with all five non-success categories zero. Reporter, latest trusted status, all 9,694 remote file bindings and 53 changed byte streams were verified; all 1,376 project paths reloaded exactly. Totals remain 51 models, 45 scoped secondary model subjects, 66 profiles, 24 monograph-only subjects and 295 nonfinal records. Twenty-six original informed firsts in thirteen dependent pairs retain defects without repair or independent accuracy, grade or confidence gain. Twenty scoped publication-status rows change; 275 other histories remain exact in each census plane. Aggregate 37 adds no extra PC and population route 38 stays open. The full program and separately owned protected integration remain open.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT31_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort 31 bounded semantic receiving is complete; exact containing publication is pending.** Gilbert, Suzuki Chiho, Otohime, Temiren and 21 have separate twelve-dimension monographs and provisional 3/2/3/2/3 rule models. Froger and Goran have individual Tier 2 monographs without models. Seven compact Tier 1 profiles and four Tier 0 occurrence records preserve source-bound role, group and agency-state uncertainty. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_TRPG_REPLAY_COHORT31_EVIDENCE_INDEX.md),[coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT31_RECEIVING_AND_PROVENANCE.json) own the scope.
+
+Candidate totals:51 models, 45 scoped secondary model subjects, 66 bounded profiles, 24 monograph-only subjects and 295 nonfinal records. Seven entering rows 37/38/163–167 change; 275 others/history remain exact within each separate canonical/private plane. Thirteen new role/group/state records are not thirteen disjoint people. Aggregate 37 routes five existingPCs without another model/person, and population 38 remains open. The four ordered census payloads and historical storage snapshot remain intact.
+
+Source recheck:56 complete current native Japanese images, 25 Core/31 Advanced, original 1441 x 2048 detail; 170 complete source-order replay-note records and 3 current full derivatives retain separate planes.664 image/wrapper technical joins verify identity, not viewing. Original 333 Core/331 Advanced admissions retain their individual scopes; no new whole-source, ruby, residual, image-set, OCR, audio, human or independent credit. Chio is a derivative spelling error for nativeスズキ・チホ/チホ; Froger differs from the Advanced surviving toad;千本槍 is ThousandSpears, notTenSpears;冬旗本 differs from冬将軍;ザムザー spelling, coauthored will and mindless-corpse agency remain qualified.21 swallowing follows dragon animation and its individual bedding level is unspecified. Statue recovery is facility data, not Heal/miracle; magicdamage is not automatically magicattack.
+
+Twenty-six unchanged original firsts form 13 dependent source-known pairs after foundation/input freezes. Same root authors and assesses all stages, all contrasts visible, no external model or blind judge. Explicit cues and audit-style English can flatten voice. Overcandid Gilbert, prudent Chiho/Otohime and boundary-respecting Temiren may overcorrect source. OT-H03-A extrapolates a detailed source fear account; N21-H01-A adds absence of any familiar person; N21-H02-A presupposes an earlier answer; N21-H03-B names missingHP as wounds. No feedback repair, independent accuracy, grade, confidence gain, Japanese voice certification or completed nine-category final battery.
+
+Cohort 30 retains its closed author gate at source `681d9d058caabc38a26c56496c255677e2a2d616`, tree `36f40e0ce1b96d153a9b9386e66c748a44fbfa47`, audit 40067718104/all 459 tests; 9663 remote filebindings/42 changed streams and 1345 project paths were exact. Its nine closing records travel here. Fresh main `6a3afaaf1bb61e0993db379ab4074c46e9ea98dd` is already an ancestor and PR298 is open, ready, unlabeled. Current preflight, ordinary publication, ready PR refresh and full exact-head audit remain due; protected-main integration is separately owned. All 46 entering models, earlier artifacts, four scores, fourteen Dust blanks, twenty-eight SI/SY nulls and eighty scratch files remain exact.
+
+Full census and earned artifacts, seven specialist expansions, extended/full-series synthesis, six distinct StageD successors and designated curation/evaluation/integration/component-release/final-entry work remain active. Global completion percentage is null.
+
+
+## Cohort 32 — MASK clients and qualified worker scope — 2026-10-24T09:20:49.568045+00:00
+
+Four monographs, one asymmetric provisional three-rule model, eight compact profiles and fifteen Tier 0 dispositions are semantically received; exact publication pending. Eight entering rows change and twenty new source-bound records yield 315 nonfinal records. All 51 entering models remain exact. Six unchanged original English firsts/three dependent pairs preserve identified assumptions, cueing and voice limitations without repair. Qualified MAIN02/MASK identity, narrator-only risk and distinct worker/leader/counter roles remain explicit. [Index](08%20Evidence%20and%20Indexes/KONOSUBA_MASK_CLIENTS_COHORT32_EVIDENCE_INDEX.md). Full program and protected integration remain open.
+
+
+## Cohort 32 exact-source author gate closed — 2026-10-24T09:44:24.793262+00:00
+
+Cohort 32 source `a36777f6eec6274b3da1b40e899b37bf279b46a0` and tree `867e192da1ac1aa657e2f0d145d05a1e72272f87` close the exact-source author publication tranche. Audit 40082421051 executed all 459 discovered tests with all five non-success categories zero. Reporter, latest trusted status, all 9,707 remote file bindings and 36 changed byte streams were verified; all 1,389 project paths reloaded exactly. Totals remain 52 models,46 scoped secondary model subjects,74 profiles,27 monograph-only subjects and315 nonfinal records. Six original informed firsts/three dependent pairs retain defects without repair or independent accuracy,grade or confidence gain. Twenty-eight scoped publication-status rows change,including route-only17;287 other histories remain exact per plane. Qualified MAIN02/MASK event identity and unresolved Lolisa name join stay explicit. Full program and separately owned protected integration remain open.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT32_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort 32 bounded semantic receiving is complete; exact containing publication is pending.** Brad, Rosary and the unnamed MASK succubus leader have separate twelve-dimension monographs without invented models. The unnamed small MAIN02/MASK worker has a monograph and asymmetric provisional three-rule reconstruction. The qualified mansion/barrier event bridge extends existing row 132; Lolisa row 17 receives a route while her frozen individual support remains unchanged. Eight compact profiles and fifteen Tier 0 dispositions preserve unresolved source roles, groups and identity joins. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_MASK_CLIENTS_COHORT32_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT32_RECEIVING_AND_PROVENANCE.json) own the scope.
+
+Candidate totals: 52 models, 46 scoped secondary model subjects, 74 bounded profiles, 27 monograph-only subjects and 315 nonfinal records. Eight entering rows 17,60–65,132 change; 287 others remain exact within each separate canonical/private plane. Twenty new role/group/report records are not twenty disjoint people. The four ordered census payloads and historical storage snapshot remain intact.
+
+Source recheck: 2,360 unique current native P/base/ruby slots including blanks, comprising 2,320 contextual slots and forty additional lexical paragraphs. Four main context objects and six objects with any P are distinguished. All 41 EPUB byte/retrieval checks are technical, not reading or absence proof. No new whole-source, residual, image-set, OCR, audio, human or independent admission.
+
+Six unchanged original English firsts form three dependent source-informed pairs after separate foundation/input/body freezes. They retain unprovided other-mind, run-demand and prior-instruction assumptions, explicit cueing, source echo and explanatory voice. H03-A supplies misleading framing without a literal false-claim demonstration; R03 remains especially weak. No independent accuracy, evaluator grade, confidence gain or completed final nine-category battery follows. All fifty-one entering models, earlier firsts, scores, blanks/nulls and unrelated scratch remain exact.
+
+Cohort 31 retains its closed [exact-source author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT31_PUBLICATION_GATE_CLOSE.json) at be0005b8 with the full 459-test audit. Full secondary census, mature final batteries, seven expanded specialist studies, extended/full-series synthesis, six versioned original Stage D successors, designated global curation/evaluation, protected-main integration and final release remain outstanding. The full program continues.
+
+
+## Cohort 33 — Continued Explosions cast — 2026-10-24T10:43:54.974512+00:00
+
+Karen Donnelly receives a twelve-dimension monograph and three-rule provisional model; Beat, Clarice, クレイン and the inn woman receive four separate compact profiles. Five new sparse name/role/group records yield 320 nonfinal records. Six entering rows change, with reported MASK Karen (row 62) route only and unchanged C32 support; 309 others remain exact per plane. Candidate totals: 53 models, 47 scoped secondary model subjects, 78 profiles, 27 monograph-only subjects. Six original firsts/three dependent pairs preserve unprovided ownership, information-speaker and fee-role defects without repair. [Index](08%20Evidence%20and%20Indexes/KONOSUBA_CONTEXP_CAST_COHORT33_EVIDENCE_INDEX.md). Exact publication, protected integration and full program remain open.
+
+
+## Cohort 33 exact-source author gate closed — 2026-10-24T11:13:58.948173+00:00
+
+Cohort 33 source `48d5b27916773293b054a0bbd04b8a65d347b458` and tree `4bf5dbf620c49b9c136a28595f46ed5d36af94bf` close the exact-source author publication tranche. Audit 40087962089 executed all 459 discovered tests with all five non-success categories zero. Reporter, latest trusted status, all 9,736 remote file bindings and 33 changed byte streams were verified; all 1,399 project paths reloaded exactly. Totals remain 53 models, 47 scoped secondary model subjects, 78 profiles, 27 monograph-only subjects and 320 nonfinal records. Six original informed firsts/three dependent pairs retain defects without repair or independent accuracy, grade or confidence gain. Eleven scoped publication-status rows change, including route-only62; 309 other histories remain exact per plane. Karen Donnelly and reported MASK Karen remain unjoined without a certified unique-person split. Full program and separately owned protected integration remain open.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT33_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort 33 bounded semantic receiving is complete; exact containing publication is pending.** Karen Donnelly has a twelve-dimension monograph and an asymmetric provisional three-rule reconstruction. Beat, Clarice, クレイン and the unnamed inn woman have four separate compact profiles. Five new sparse name/role/group entries remain Tier 0. Reported MASK Karen receives only a Donnelly scope route with C32 tier and support unchanged; the identity join remains unresolved. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_CONTEXP_CAST_COHORT33_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT33_RECEIVING_AND_PROVENANCE.json) govern scoped use.
+
+Candidate totals: 53 models, 47 scoped secondary model subjects, 78 bounded profiles, 27 monograph-only subjects and 320 nonfinal records. Six entering rows 41, 42, 62, 70, 169, 173 change; 309 others remain exact in each separate canonical/private plane. Five new records 315–319 include groups/reports and are not five certified disjoint people. The four stable census payloads now have 80 rows each; the historical storage snapshot remains exact.
+
+Source recheck: 1,151 actual unique contextual native P/base/ruby slots plus three complete MASK paragraph rechecks, 1,154 current slots total. Both complete CONTEXP reports total 149,462 characters; prior C32 complete MASK context is reused exact. All 41 byte/name retrieval is technical and not an alias absence proof. No new whole-source, residual, image-set, OCR, audio, human or independent admission.
+
+Six unchanged original English firsts form three dependent pairs after separate foundation/input/body freezes. H01B unprovided exhibition ownership, H02B assurance-speaker attribution and H03A fee-role ambiguity remain, along with strong cueing and procedural voice. H02 did not prebind cancellation; H03 is a weaker nonsexual property/face analogue. No independent accuracy, evaluator grade, confidence gain or completed final nine-category battery follows. All 52 entering models, earlier firsts, scores, blanks/nulls and unrelated scratch remain exact.
+
+Cohort 32 retains its closed [exact-source author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT32_PUBLICATION_GATE_CLOSE.json) at a36777f6 with the full 459-test audit. Current main b20de0ed is reconciled into local `40571cea` without changing committed KonoSuba bytes; that unpublished merge is not certified by the earlier source audit. The next exact publication requires its own preflight, remote readback and full audit/status. Full secondary census, final batteries, seven expanded specialist studies, extended/full-series synthesis, six versioned original Stage D successors, designated curation/evaluation, protected-main integration and final release remain outstanding. The full program continues.
+
+
+## Cohort 34 — MAIN11 cast — 2026-10-24T12:23:53.695527+00:00
+
+Lucy and the particular forest Princess receive separate twelve-dimension monographs and provisional two-rule models; Biflantz and Regina receive two compact profiles. Nine sparse new records open PART005 and yield 329 nonfinal records. Seven entering rows change, 313 others remain exact per plane; two aggregate routes synchronize to six already published EXP03 child profiles without new credit, and garden row 76 stays route only. Candidate totals: 55 models, 49 scoped secondary model subjects, 80 profiles and 27 monograph-only subjects. Ten unchanged original firsts/five dependent pairs preserve input underbinding and all knowledge/scene-detail defects, without repairs or independent success claims. [Index](08%20Evidence%20and%20Indexes/KONOSUBA_MAIN11_CAST_COHORT34_EVIDENCE_INDEX.md). Exact publication, protected integration and full program remain open.
+
+
+## Cohort 34 exact-source author gate closed — 2026-10-24T12:42:58.508345+00:00
+
+Cohort 34 source `dd66c466d1b14accf73646e3b52e8418dc8e349b` and tree `ac9e6cc19cb9f85d7bf822a8a3fc640abfa4e1fa` close the author publication tranche. Audit 40094359692 executed all 459 discovered tests with all five non-success categories zero. Reporter/latest trusted status, all 9,753 remote file bindings and 39 changed streams were verified; all 1,416 project paths reloaded exactly. Totals: 55 models, 49 scoped secondary model subjects, 80 profiles, 27 monograph-only subjects and 329 nonfinal records. Ten informed originals/five dependent pairs retain underbinding/unprovided details without repair or independent accuracy, grade, confidence gain. Sixteen scoped publication-status rows change; 313 others stay exact per plane. Existing EXP03 children and garden core fields remain exact. Full program and separately owned protected integration remain open.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT34_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort 34 bounded semantic receiving is complete; exact containing publication is pending.** Lucy and the individual forest Tranquility Princess have separate twelve-dimension monographs and provisional two-rule models. Biflantz and the reported deity Regina have two compact profiles. Nine new sparse report/role/group records remain Tier 0. Aggregate parents 54/55 now point to six already published EXP03 individual profiles without new child credit; those children and their support stay exact. Garden row 76 receives a distinct-plant route only. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_MAIN11_CAST_COHORT34_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT34_RECEIVING_AND_PROVENANCE.json) govern scoped use.
+
+Candidate totals: 55 models, 49 scoped secondary model subjects, 80 bounded profiles, 27 monograph-only subjects and 329 nonfinal records. Seven entering rows (54, 55, 66, 67, 68, 69, 76) change, while 313 remain exact in each canonical/private plane. Nine records 320–328 include unresolved groups/reports; they are not nine disjoint people. Four stable 80-row census payloads are joined by a fifth nine-row payload; the historical storage snapshot remains exact.
+
+Current source review covers 1,538 complete contextual P slots with 1,396 inline ruby occurrences across thirteen members of six known EPUBs in 34 actual displays, plus one fully viewed known EXP01 coda image. The complete MAIN11 principal/excluded reports, MAIN15 attribution erratum and bounded MAIN15 principal sections total 207,952 derivative characters in 26 displays. All 41 byte/name retrieval is technical, not alias absence or complete semantic rereading. No new whole-source, globally unique paragraph, OCR, audio, human or independent credit follows.
+
+Ten unchanged original English firsts form five dependent pairs after foundation/input/body freezes. Lucy’s archive-role underbinding and added registration imagery remain. Princess responses add an initial sorrow mask, finitude implication, past speech not given in that case, an afternoon and a map-position transition; possible carryover is not a proven cause. The same informed root authors and assesses every stage, knows all contrasts and retains generic/cueing/source rivals. No repaired bodies, full-constraint-clean pair, independent accuracy, grade, confidence gain, Japanese voice or completed final nine-category battery follows. All 53 entering models, earlier firsts, scores, blanks/nulls and unrelated scratch remain exact.
+
+Cohort 33 retains its closed [exact-source author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT33_PUBLICATION_GATE_CLOSE.json) at `48d5b279`, with full 459-test audit `40087962089`. Its ten gate-closing paths are carried. The current main at preparation is `b20de0ed`; the new candidate needs its own exact-index preflight, ordinary publication, full remote readback, full exact-source audit/status and authority reload. Full secondary census, final batteries, seven expanded specialist studies, extended/full-series synthesis, six versioned original Stage D successors, designated curation/evaluation, protected-main integration and final release remain outstanding. The full program continues.
+
+
+## Cohort 34 operation retained at cohort 35 handoff — 2026-10-24T13:11:58.197962+00:00
+
+**Cohort 34 has closed its exact-source author publication gate; the full KonoSuba program continues.** Lucy and the particular forest Tranquility Princess have separate twelve-dimension monographs and provisional two-rule models. Biflantz and reported Regina have two compact profiles; nine sparse report/role/group records remain Tier 0. Two historical EXP03 aggregate routes point to six already published exact individual profiles without duplicate credit. Garden row 76 retains its own open review and receives only a distinct-plant route. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_MAIN11_CAST_COHORT34_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT34_RECEIVING_AND_PROVENANCE.json) and [source author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT34_PUBLICATION_GATE_CLOSE.json) own the scope.
+
+Source `dd66c466d1b14accf73646e3b52e8418dc8e349b`, tree `ac9e6cc19cb9f85d7bf822a8a3fc640abfa4e1fa`, passed author preflight. Remote verification matched all 9,753 file bindings and all 39 changed byte streams. Audit 40094359692 executed all 459 discovered tests with all five non-success categories zero; reporter and latest trusted status were verified. All 1,416 published project paths were reloaded exactly. Ordinary push and ready PR close the author tranche; protected-main integration and post-integration checks remain separately owned.
+
+There are 55 models, 49 scoped secondary model subjects, 80 bounded profiles, 27 monograph-only subjects and 329 nonfinal source records. Sixteen scoped publication-status rows change, including the two historical aggregate routes and route-only garden row. The other 313 histories stay exact in their separate canonical/private planes; nineteen historical cross-plane differences remain. Five ordered census payloads (80/80/80/80/9 rows) and the historical storage snapshot remain intact. New source records are not nine disjoint people.
+
+The current recheck retains 1,538 complete contextual P slots with 1,396 inline ruby occurrences across thirteen members of six known EPUBs in 34 displays, plus one fully viewed known EXP01 coda image. Complete MAIN11 principal/excluded reports, MAIN15 erratum and bounded MAIN15 principal sections total 207,952 derivative characters in 26 displays. All 41 byte/name retrieval is technical, not semantic corpus closure or alias absence proof. Lucy’s benefactor duty, gratitude and retaliatory exit retain generic rivals; the Princess’s presentation and adaptive offers retain audience/confrontation confounding, failed offers and poisoning counterevidence. Biflantz’s mediated approach and Regina’s attributed history retain knowledge boundaries. No new whole-source, globally unique, OCR, audio, human or independent admission follows.
+
+Ten unchanged original informed English responses form five dependent pairs after foundation/input/body freezes. The same root authors and assesses all stages with sources and contrasts visible. Lucy’s archive-role underbinding and registration imagery remain. Princess responses add an initial mask, finitude implication, past conversation absent from that case, afternoon and a map-position transition. Possible carryover is unproved; cueing, generic rivals, source echoes and explanatory English remain. No repaired body, full-constraint-clean pair, independent accuracy, grade, confidence gain, Japanese voice or completed final nine-category battery follows.
+
+These nine closing progress paths publish with the next governed revision. Fresh main/source reconciliation is due before that push. All 55 current models, previous artifacts, four scores, fourteen Dust blanks, twenty-eight SI/SY nulls and eighty scratch files remain exact. Remaining secondary audit and earned artifacts, seven specialist expansions, extended/full-series synthesis, six distinct original Stage D successors and designated curation/evaluation/integration/component-release/final-entry work remain active. Global completion percentage is null.
+
+## Cohort 35 — MAIN07 reports and DUST05 attribution — 2026-10-24T13:11:58.197962+00:00
+
+Three compact profiles, one new Tier 1 correction-role record and two Tier 0 sparse role/report/group indexes yield 83 profiles and 332 nonfinal records. Model/secondary-model/monograph-only counts remain 55/49/27. Three entering rows change; 326 remain exact per plane. The earlier CONTEXP01 priest receives a route only. All 55 models and earlier original outputs remain exact; no new model or diagnostic is created. Source repeats, inferred personal joins, untied turns and attempted patronage retain their limits. [Index](08%20Evidence%20and%20Indexes/KONOSUBA_MAIN07_REPORTED_CAST_COHORT35_EVIDENCE_INDEX.md). Exact publication, protected integration and full program remain open.
+
+
+## Cohort 35 exact-source author gate closed — 2026-10-24T13:24:47.565385+00:00
+
+Cohort 35 source `4491664acee5ad901620d795acf0812f86e5747c` and tree `fbc6a0eb5f1d2b5b0c569e43620986ca11bc1b99` close the author publication tranche. Audit 40097531812 executed all 459 discovered tests with all five non-success categories zero. Reporter/latest trusted status, all 9,757 remote file bindings and 26 changed files were verified; all 1,420 project paths reloaded exactly. Totals: 55 models, 49 scoped secondary model subjects, 83 profiles, 27 monograph-only subjects and 332 nonfinal records. No new model or diagnostic was created. Six scoped publication-status rows change; 326 others stay exact per plane. The earlier CONTEXP01 priest fields/support and all previous model bodies/original outputs remain exact. Named reports, inferred Selis identity and untied church turns remain qualified. Full program and separately owned protected integration remain open.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT35_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort 35 bounded semantic receiving is complete; exact containing publication is pending.** Maris, Selis and the unnamed DUST05 P895 attribution-correction speaker receive three compact profiles. The first two are named reported actors; the third makes a directly heard referent distinction. Three source records append: one Tier 1 correction role and two Tier 0 sparse role/report/group indexes. The earlier CONTEXP01 Axel Eris priest receives a qualified route only, with all current fields, profile and support exact. No new monograph, model, rule, input or first output is created. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_MAIN07_REPORTED_CAST_COHORT35_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT35_RECEIVING_AND_PROVENANCE.json) govern scoped use.
+
+Candidate totals: 55 models, 49 scoped secondary model subjects, 83 bounded profiles, 27 monograph-only subjects and 332 nonfinal records. Three entering rows (56, 57, 171) change while 326 remain exact in each canonical/private plane. Nineteen older historical differences remain separate. New records 329–331 have unresolved possible overlaps and are not three certified disjoint people. The stable census payloads contain 80, 80, 80, 80 and 12 rows; the historical storage snapshot stays exact.
+
+The current native recheck is MAIN07U013/C2 P1–130 and DUST05U011 P800–970: 301 complete P slots with 240 inline ruby occurrences, two members, two known EPUBs and seven actual displays. Complete MAIN07 principal/excluded analytical reports total 74,791 characters in ten displays. DUST05 has bounded native scope only. All 41 byte/name retrieval is technical; no new whole-source, globally unique, image, OCR, audio, human or independent credit follows.
+
+Maris’s Keith episode has two textual accounts, not two assaults or independent eyewitness trials. The DUST05 Darkness grievance is a strong event link, with the present speaker’s Selis identity still inferred. MAIN07 does not explicitly fix Selis’s individual priest class. Untagged church turns, the present punch, ad hoc doctrine and group acts are not all assigned to the correction speaker or Selis. The older believer has no demonstrated patronage acceptance or other-elder join. All 55 entering models and earlier original responses, scores, blanks/nulls and unrelated scratch stay exact. Existing final batteries and six distinct original Stage D successors remain owed.
+
+Cohort 34 retains its closed [exact-source author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT34_PUBLICATION_GATE_CLOSE.json) at `dd66c466`, with full 459-test audit `40094359692`; its nine reviewed closing paths are carried. Current main is `b20de0ed`. This candidate needs exact-index preflight, ordinary publication, full remote readback, its own full exact-source audit/status and authority reload. Full secondary census, final batteries, seven expanded specialist studies, extended/full-series synthesis, original Stage D successors, designated curation/evaluation, protected-main integration and final release remain outstanding. The full program continues.
+
+
+## Cohort35 operation retained at cohort36 handoff — 2026-10-24T14:05:41.973035+00:00
+
+**Cohort 35 has closed its exact-source author publication gate; the full KonoSuba program continues.** Maris, Selis and the unnamed DUST05 P895 correction speaker retain three compact profiles. One new Tier 1 correction role and two Tier 0 sparse role/report/group records append. The earlier CONTEXP01 Axel Eris priest receives an unjoined route only, with preceding fields, profile and support exact. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_MAIN07_REPORTED_CAST_COHORT35_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT35_RECEIVING_AND_PROVENANCE.json) and [source author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT35_PUBLICATION_GATE_CLOSE.json) govern the scope.
+
+Source `4491664acee5ad901620d795acf0812f86e5747c`, tree `fbc6a0eb5f1d2b5b0c569e43620986ca11bc1b99`, passed author preflight. Remote verification matched all 9,757 file bindings and all 26 changed files. Audit 40097531812 executed all 459 discovered tests with all five non-success categories zero; reporter and latest trusted status were verified. All 1,420 published project paths were reloaded exactly. Ordinary push and ready PR close the author tranche; protected-main integration and post-integration checks remain separately owned.
+
+There are 55 models, 49 scoped secondary model subjects, 83 bounded profiles, 27 monograph-only subjects and 332 nonfinal source records. Six scoped publication-status rows change; the other 326 histories stay exact in their separate canonical/private planes. Nineteen historical cross-plane differences remain. Five ordered census payloads contain 80/80/80/80/12 rows and preserve the historical storage snapshot. Three source records do not establish three disjoint people.
+
+Current native review retains 301 complete P slots with 240 inline ruby occurrences across two members of two known EPUBs in seven displays. Complete MAIN07 principal/excluded analytical reports total 74,791 characters in ten displays. DUST05 has bounded native scope only. All 41 byte/name retrieval is technical, not semantic corpus closure or alias absence proof. Maris’s Keith episode has two accounts of one event; DUST05’s strongly corresponding Darkness grievance leaves the speaker’s Selis identity inferred. Present church turns, violence, ad hoc doctrine and group acts remain unassigned where personal mapping is unresolved. No new whole-source, globally unique, image, OCR, audio, human or independent admission follows.
+
+No new monograph, model, rule, input or first response is created. All 55 model bodies, earlier original outputs and their defects, four scores, fourteen Dust blanks, twenty-eight SI/SY nulls and eighty scratch files remain exact. Final model batteries, remaining secondary audit and earned artifacts, seven expanded specialist studies, extended/full-series synthesis, six distinct original Stage D successors and designated curation/evaluation/integration/component-release/final-entry work remain active. These ten closing progress paths publish with the next governed revision, after fresh main/source reconciliation. Global completion percentage is null.
+
+## Cohort36 — Zel,reported egg sale and marketing roles — 2026-10-24T14:05:41.973035+00:00
+
+Two compact profiles and one Tier0 reported role yield85profiles and333nonfinal records. Model/secondary-model/monograph-only counts remain55/49/27. Two entering rows change;330 remain exact per plane. Animal acts,human appraisals,temporal change and unresolved seller identities remain distinct. All55 models and prior originals stay exact; no new model or diagnostic. [Index](08%20Evidence%20and%20Indexes/KONOSUBA_ZEL_COHORT36_EVIDENCE_INDEX.md). Exact publication,protected integration and full program remain open.
+
+
+## Cohort36 exact-source author gate closed — 2026-10-24T14:28:33.928596+00:00
+
+Cohort36 source `b264fb26b64cf94d2281981779c26f2f3d21ecb8` and tree `d7308228e73804b384b162d1ea6655b12a23e114` close the author tranche. Audit40102047304:459/459tests,all five non-success categories zero. Reporter/latest status,9761remote bindings/27changed files and1424project-path reload verified. Totals55models/49scoped secondary model subjects/85profiles/27monograph-only/333nonfinal records. Three publication-status rows change;330others exact per plane. No new model or diagnostic. Animal/source-time/identity qualifications,failed preflight,eleven frozen private artifacts,WORK107/108 and all prior originals remain preserved. Full program and separately owned protected integration remain open.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT36_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort36 bounded semantic receiving is complete; exact containing publication is pending.** Zel and the original unnamed dragon-egg seller receive two compact profiles. One Tier0 record preserves Aqua-reported marketing sender(s),with unknown identity/count and no original-seller join. The opened Iris letter is separate. No new monograph,model,rule,input or first output is created. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_ZEL_COHORT36_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT36_RECEIVING_AND_PROVENANCE.json) govern this scope.
+
+Candidate totals:55 models,49 scoped secondary model subjects,85 compact profiles,27 monograph-only subjects and333 nonfinal records. Two entering rows59/149 change;330 remain exact in each census plane. Nineteen older historical differences remain separate. New row332 is a reported role,not another certified disjoint person. Stable census parts contain80,80,80,80,13 rows; the historical storage snapshot stays exact.
+
+The actual current native union is2382complete P slots/2389inline ruby occurrences,40members/13knownEPUBs,61planned plus2adaptive displays,8complete members/32bounded members and2knownMAIN16 image rechecks. Four complete reports plus6bounded contexts total206874characters in26displays. No new source object,whole-source,globally unique,OCR,audio,human or independent credit. Technical all41 byte/name retrieval is not an absence proof.
+
+Observed animal actions remain distinct from human imprinting,dragon,training and decoded-cluck claims. Early high mana is not automatically unchanged after reported mana-to-level conversion. Seller speech and price are Aqua’s report; Kazuma’s profit/fraud motive is inferred. Unnamed merchant roles are neither joined nor certified different people. Creator high-level chicken identification is strongly inferred,with no watched Zel battle. All55 models,earlier original responses,scores,blanks/nulls and scratch remain exact. Final batteries and six distinct original StageD successors remain owed.
+
+Cohort35 retains its closed [exact-source author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT35_PUBLICATION_GATE_CLOSE.json) at4491664a with full459 audit40097531812; its ten reviewed closing paths are carried. Current main is b20de0ed. This candidate needs exact-index preflight,ordinary publication,full remote readback,its own full actual-source audit/status and authority reload. Full census,specialists,extended/full-series synthesis,original StageD successors,designated global work,protected-main integration and release remain outstanding. The full program continues.
+
+
+## Cohort36 operation retained at cohort37 handoff — 2026-10-24T15:26:24.755654+00:00
+
+**Cohort36 has closed its exact-source author publication gate; the full KonoSuba program continues.** Zel and the original unnamed egg seller retain two compact profiles. One Tier0 role preserves Aqua-reported marketing sender(s),with identity/count unresolved. The opened Iris letter is separate. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_ZEL_COHORT36_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT36_RECEIVING_AND_PROVENANCE.json) and [source author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT36_PUBLICATION_GATE_CLOSE.json) govern this scope.
+
+Source `b264fb26b64cf94d2281981779c26f2f3d21ecb8`,tree `d7308228e73804b384b162d1ea6655b12a23e114`,passed author preflight after a preserved publication-path correction. Remote verification matched all9761file bindings and27changed files. Audit40102047304 executed all459discovered tests with all five non-success categories zero; reporter/latest trusted status were verified. All1424published project paths reloaded exactly. Ordinary push and ready PR close the author tranche; protected-main integration and post-integration checks remain separately owned.
+
+There are55models,49scoped secondary model subjects,85compact profiles,27monograph-only subjects and333nonfinal records. Three scoped publication-status rows change;330others remain exact per canonical/private plane. Nineteen historical plane differences remain. Five stable payloads contain80/80/80/80/13rows and preserve the historical storage snapshot. The reported marketing role is not another certified disjoint person.
+
+Current native scope:2382complete P/2389ruby,40members/13knownEPUBs,8complete members/32bounded members,63displays and2knownMAIN16images. Four complete reports plus6bounded contexts total206874characters/26displays. Animal acts,human appraisals,early mana/later reported conversion and source-required anonymity retain their limits. No new whole-source,globally unique,OCR,audio,human or independent credit follows. Public filenames retain hashes; full locations remain private. No new monograph,model,rule,input or first output.
+
+All55models,earlier original responses and defects,four scores,14Dustblanks,28SI/SYnulls and80scratch files remain exact. Final batteries,remaining secondary audit and earned artifacts,seven expanded specialist studies,extended/full-series synthesis,six distinct original StageD successors and designated global/integration/release work remain active. These ten closing paths publish with the next governed revision after fresh main/source reconciliation. Global completion percentage remains null.
+
+## Cohort37 — Main13 cast and neighboring agents — 2026-10-24T15:26:24.755654+00:00
+
+Duke earns one monograph and one-rule provisional model;garden individual and magic seller earn2compact profiles;nine sparse records yield342nonfinal records. Candidate56models50scoped87profiles27monograph-only. Three entering rows change,330others and19older plane differences remain exact. Four original firsts/two dependent pairs retain DK-A1 shelving detail and generic/cueing rivals without repair or independent success claim. [Index](08%20Evidence%20and%20Indexes/KONOSUBA_MAIN13_CAST_COHORT37_EVIDENCE_INDEX.md). Exact publication,protected integration and full program remain open.
+
+
+## Cohort37 exact-source author gate closed — 2026-10-24T16:01:33.484258+00:00
+
+Cohort37 source `2ca18ed619005ae19c35a86ae759494501d19b7f` and tree `eb5fc561f89ed9c77eb06d2957e6a22346f095e0` close the author tranche. Audit40109031492:459/459tests,all five non-success categories zero. Reporter/latest status,9909remote bindings/33changed files and1435project-path reload verified. Totals56models/50scoped secondary model subjects/87profiles/27monograph-only/342nonfinal records. Twelve publication-status rows change;330others exact per plane. Nine cores,22private artifacts,10supporting records,compact fragment,four originals/two dependent pairs and all prior failures remain preserved. DK-A1 shelving detail and generic/cueing rivals remain. Full program and separately owned protected integration stay open.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT37_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort37 semantic receiving is complete;exact containing publication is pending.** Duke receives a twelve-dimension monograph and one provisional status/affiliation rule. The garden individual and magic-item seller receive2compact profiles;nine sparse source-role records append. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_MAIN13_CAST_COHORT37_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT37_RECEIVING_AND_PROVENANCE.json) govern scope.
+
+Candidate totals:56models,50scoped secondary model subjects,87compact profiles,27monograph-only subjects and342nonfinal records. Three entering rows75/76/77 change;330remain exact in each plane. Nine role/occurrence records333-341 do not certify9disjoint people. Nineteen historical cross-plane differences and garden forest-route support stay exact. Stable census parts contain80,80,80,80,22rows;the storage snapshot remains unchanged.
+
+Current actual native recheck is2128P/1965inline ruby,15members7known EPUBs,49displays,7full members8bounded and4known images. Four complete reports plus1boundedMAIN14principal context total452129characters61displays. All41literal retrieval is technical,not alias/image/unnamed/nonparagraph absence proof. No new whole-source,globally unique,acoustic,native-human or independent credit follows.
+
+DUST05Dust/Darkness approaches retell MAIN13,but Small approach is distinct and explicitly supplies Vanir-connection restraint. Military goal differs from courtship inference;MAIN15retains priorAxel targeting,andMAIN17later narrator death recollection is not a returned Duke. Plant actual reply/gestures/fear differ from caretaker morality;Shiro stays untagged/uncompleted. Seller terms/payment differ from unaccepted return request;anonymous roles stay unjoined.
+
+One rule froze before exact inputs;four actual immutable original English firsts/two dependent pairs preceded feedback. DK-A1 adds unbound shelving wording and is kept. PairB body constraints acceptable does not mean mechanism isolation;generic power/patronage,goal persistence and source/prompt cueing remain. No repair,accuracy,grade,confidence gain,JPvoice,final battery or original StageD successor is claimed. All55entering models and prior original histories remain exact.
+
+Cohort36 retains its closed [author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT36_PUBLICATION_GATE_CLOSE.json) atb264fb26/full459audit40102047304;its10closing paths are carried. Accepted main6c13420a was ordinarily merged without changing1425working project files. The new candidate needs its own exact-index preflight,ordinary publication,whole-tree/every-changed-stream remote readback,full actual-source audit/status and authority reload. Full census,final batteries,seven expanded specialist studies,extended/full-series synthesis,six original StageD successors,designated global work,protected-main integration and release remain outstanding. The full program continues.
+
+
+## Cohort37 operation retained at cohort38 handoff — 2026-10-24T17:10:38.125614+00:00
+
+**Cohort37 has closed its exact-source author publication gate;the full KonoSuba program continues.** Duke retains a twelve-dimension monograph and one-rule provisional model. The garden individual and magic-item seller retain2compact profiles;nine sparse source-role records append without a certified disjoint-person count. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_MAIN13_CAST_COHORT37_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT37_RECEIVING_AND_PROVENANCE.json) and [source author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT37_PUBLICATION_GATE_CLOSE.json) govern this scope.
+
+Source `2ca18ed619005ae19c35a86ae759494501d19b7f`,tree `eb5fc561f89ed9c77eb06d2957e6a22346f095e0`,passed required author preflight on the exact final candidate tree. Remote verification matched all9909file bindings and33changed files. Audit40109031492 executed all459discovered tests with all five non-success categories zero;reporter/latest trusted status verified. All1435published project paths reloaded exactly. PR298’s preceding tranche is integrated;this new PR312 closes only the author publication tranche. Protected-main integration/post-integration checks remain separately owned.
+
+There are56models,50scoped secondary model subjects,87compact profiles,27monograph-only subjects and342nonfinal records. Twelve scoped publication-status rows change;330others stay exact per canonical/private plane. Nineteen historical plane differences remain. Stable payloads contain80/80/80/80/22rows and preserve the historical storage snapshot.
+
+Current native scope:2128complete P/1965ruby,15members7knownEPUBs,7complete members8bounded contexts,49displays and4known images. Four complete reports plus1bounded report context total452129characters61displays. DUST05Small approach is distinct from retold Dust/Darkness approaches;army-office goal differs from courtship inference. Wiz owns final Explosion;later attributed death and prior Axel targeting stay qualified. Plant own reply/gestures/fear differ from caretaker morality;Shiro stays untagged/uncompleted. Seller limitations/payment differ from unaccepted return. Unnamed roles remain unjoined. No new whole-source,globally unique,audio,human or independent credit follows.
+
+One rule froze before exact inputs;four immutable original English firsts/two dependent pairs preceded feedback. DK-A1 unsupplied shelving detail remains. PairB body compliance does not establish mechanism isolation;generic power/patronage,goal persistence and source/prompt cueing remain. No repair,accuracy,grade,confidence gain,JPvoice,final battery or original StageD successor is claimed. All56models,earlier original defects,four scores,14Dustblanks,28SI/SYnulls and80scratch files stay exact.
+
+Remaining secondary audit and earned artifacts,seven expanded specialist studies,extended/full-series synthesis,six distinct original StageD successors and designated global/integration/release work remain active. These nine closing paths publish with the next governed revision after fresh main/source reconciliation. Global completion percentage remains null.
+
+## Cohort38 — Perie and selected Dust06 roles — 2026-10-24T17:10:38.125614+00:00
+
+Perie earns one twelve-dimension Tier2 monograph without a new model;two compact profiles and four sparse records yield348nonfinal records. Candidate56models50scoped89profiles28monograph-only. Only entering row74 changes,341others and19older plane differences remain exact. Native622P/548ruby4members2EPUBs12displays;no current images. Own reports,coercion,order violation,adaptive fighting and retrospective comparison retain limits. [Index](08%20Evidence%20and%20Indexes/KONOSUBA_PERIE_COHORT38_EVIDENCE_INDEX.md). Exact publication,current protected integration and full program remain open.
+
+
+## Cohort38 exact-source author gate closed — 2026-10-24T17:26:48.744941+00:00
+
+Cohort38 source `9eb4d4c1a4f2c4c6ac130e9869ad478ecb40e47a` and tree `ee52b44c0ab5bb6d43b9ecc320f1934f28ec13bb` close the author tranche. Audit40115509649:459/459tests,all five non-success categories zero. Reporter/latest status,9922remote bindings/25changed files and1440project-file reload verified. Totals56models/50scoped secondary model subjects/89profiles/28monograph-only/348nonfinal records. Seven publication-status rows change;341others exact per plane. Three cores,20private artifacts,18supporting records,compact04 and all prior models/original diagnostics remain exact. Guard gender attribution corrected;all drafts preserved. No new model,rule,input,first,independent accuracy,grade,confidence or final battery. Full program and separately owned current protected integration stay open.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT38_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort38 semantic receiving is complete;exact containing publication is pending.** Perie receives a twelve-dimension Tier2 monograph without a new generative model. The guild waitress and mansion gate guard receive two compact profiles;four sparse role indexes append. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_PERIE_COHORT38_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT38_RECEIVING_AND_PROVENANCE.json) govern scope.
+
+Candidate totals:56models,50scoped secondary model subjects,89compact profiles,28monograph-only subjects and348nonfinal records. Only entering row74 changes;341others remain exact per plane. Six role records342-347 are not six certified disjoint people. Nineteen historical cross-plane differences remain. Five stable census parts contain80,80,80,80,28rows;the historical storage snapshot stays exact.
+
+Current actual native recheck is622P/548inline ruby,4members2knownEPUBs12displays,one full member and three bounded ranges,no current images. Two complete Dust06 reports total48135characters/8displays;all34precision qualifications separately received. All41fresh object hashes/literal-name retrieval are technical;18paragraph leads fall inside actual received contexts. No new whole-book,alias/unnamed/image absence,acoustic,human or independent credit follows.
+
+Perie clothing preference,anger and narrated discouragement differ from an unestablished embarrassment motive. Jacket cause,Cure,superior order/praise and forced assignment takeover keep attribution. Dust low-hostage-value claim is deliberately false;Perie killing proposal violates her reported live-capture order. Accurate aerial retreats qualify mindlessness;severe aftermath is not an independent death check. DUST07comparison is retrospective,not her return. Incapacity and later drinking do not establish prior consent. Waitress cost/recommendation/service and guard refusal/nonreporting are bounded roles;unresolved military and guild joins remain open.
+
+Substantial individual analysis earns a Tier2 monograph,but presentation sensitivity,practical costume use,military utility,status,irritation and retaliation are not isolated into a differentiated conditional policy. No new model,rule,input or first was authored. All56existing models and every earlier original diagnostic body remain exact. No accuracy,grade,confidence gain,Japanese/acoustic certification,final-battery credit or original StageD successor is claimed.
+
+Cohort37 retains its closed [author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT37_PUBLICATION_GATE_CLOSE.json) at2ca18ed6/full459audit40109031492;its nine closing paths are carried. Its PR312 source tranche is integrated;the subsequent remote53639c0e full459audit40111003864 was separately verified. Accepted mainbee2e0d1 and remote history were ordinarily merged while preserving all1436working project files. New governance preserves the existing project methods;this tranche uses the TEXT lane. The new candidate needs its own exact-index preflight,ordinary publication,whole-tree/every-changed-stream remote readback,full actual-source audit/status and authority reload. Full census,final batteries,seven expanded specialists,extended/full-series synthesis,six original StageD successors,designated global work,current protected-main integration and release remain outstanding. The full program continues.
+
+
+## Cohort38 operation retained at cohort39 handoff — 2026-10-24T19:06:19.622893+00:00
+
+**Cohort38 has closed its exact-source author publication gate;the full KonoSuba program continues.** Perie retains a twelve-dimension Tier2monograph without a new generative model. The guild waitress and mansion gate guard retain two compact profiles;four sparse role indexes remain distinct source records without a disjoint-person count. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_PERIE_COHORT38_EVIDENCE_INDEX.md), [coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md), [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT38_RECEIVING_AND_PROVENANCE.json) and [author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT38_PUBLICATION_GATE_CLOSE.json) govern this scope.
+
+Source `9eb4d4c1a4f2c4c6ac130e9869ad478ecb40e47a`,tree `ee52b44c0ab5bb6d43b9ecc320f1934f28ec13bb`,passed required author preflight on the exact candidate tree. Remote verification matched all9922file bindings and25changed files. Audit40115509649 executed all459discovered tests with all five non-success categories zero;reporter/latest trusted status verified. All1440published project files reloaded exactly. PR312's preceding source tranche is integrated;PR314 closes this author publication tranche. Current protected-main integration/post-integration checks remain separately owned.
+
+There are56models,50scoped secondary model subjects,89compact profiles,28monograph-only subjects and348nonfinal records. Seven publication-status rows change;341others remain exact per canonical/private plane. Nineteen historical plane differences remain. Census payloads contain80/80/80/80/28rows and retain the historical storage snapshot.
+
+Current native scope:622P/548ruby,4members2knownEPUBs,one full member3bounded contexts12displays and0current images. Two complete Dust06reports48135source characters8displays and34precision qualifications were received. Technical all41literal retrieval is not alias/unnamed/image/nonparagraph absence proof. Perie own preferences,anger/narrated discouragement,reported order/praise/Cure/takeover,live-capture violation,accurate aerial retreats and retrospective Dust07comparison stay qualified. Waitress service is not printed payment;guard pay history and false belief remain attributed. Guard gender is unprovided;compact04 corrects the old male pronouns while preserving every original and intermediate draft.
+
+Substantial monograph scope does not isolate a generative policy among presentation sensitivity,practical costume use,military utility,status,irritation and retaliation. No new model,rule,input or first was authored. All56models,earlier original diagnostic defects,four scores,14Dustblanks,28SI/SYnulls and80scratch files remain exact. No independent accuracy,grade,confidence gain,Japanese/acoustic certification,final battery or original StageD successor is claimed.
+
+Remaining secondary audit and earned artifacts,seven expanded specialists,extended/full-series synthesis,six distinct original StageD successors and designated global/integration/release work remain active. These nine closing paths publish with the next governed revision after fresh source/main reconciliation. Global completion percentage remains null.
+
+## Cohort39 — Rouzeri,general-store owner and helmeted noble — 2026-10-24T19:06:19.622893+00:00
+
+Three monographs/one-rule provisional models,four compact profiles andfive sparse records yield59models53scoped93profiles28monograph-only357nonfinal records. Three entering rows change,345others and19historical plane differences remain exact. Twelve immutable firsts/six dependent pairs retain DGO-B1/HNO-A2defects without regeneration or independent success claim. [Index](08%20Evidence%20and%20Indexes/KONOSUBA_ROUZERI_STORE_NOBLE_COHORT39_EVIDENCE_INDEX.md). PR314integrated;own exact publication and full program remain open.
+
+
+## Cohort39 publication metadata normalization — 2026-10-24T19:16:47.238978+00:00
+
+Required preflight attempt01 rejected scoped_provisional in3monograph headers and1evidence-index header. Publication successors use accepted active_provisional with every analytical body/model/rule/input/first exact;all originals and failed preflight retained. Semantic receiving02 carries35frozen private artifacts and37supporting records. Twelve receiving-reference rows change,345others remain exact in each plane;counts59models53scoped93compact28monograph-only357records unchanged. WORK114 remains exact,WORK115 is the separate publication-metadata successor. No diagnostic regeneration or feedback repair. Required preflight attempt02 and own exact publication gate remain due;full program continues.
+
+
+## Cohort39 exact-source author gate closed — 2026-10-24T19:30:19.303072+00:00
+
+Cohort39 source `bebd59912de46d82a02777050ccb175f5e075029` and tree `37d0213161e1a0cffcd278b8af19f3f80babff85` close the author tranche. Audit40124981724:459/459tests with all five non-success categories zero;reporter/latest status,9949remote bindings/46changed files and1465project-file reload verified. Totals59models/53scoped secondary model subjects/93profiles/28monograph-only/357nonfinal records. Twelve publication-status rows change;345others and19historical plane differences exact. 23cores35private37supporting,compact fragment,all59models and12original firsts remain exact. DGO-B1/HNO-A2defects retained. Four status metadata labels corrected with failed preflight/originals preserved;no analytical or diagnostic feedback repair. No independent accuracy,grade,confidence gain,voice or final-battery claim. Full program and separately owned current protected integration stay open.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT39_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort39 semantic receiving is complete;exact containing publication is pending.** Rouzeri,the recurring Axel general-store owner and helmeted noble each receive a twelve-dimension monograph and one provisional rule. Four compact profiles and five sparse role/report records append. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_ROUZERI_STORE_NOBLE_COHORT39_EVIDENCE_INDEX.md),[coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT39_RECEIVING_AND_PROVENANCE.json) govern scope.
+
+Candidate totals:59models,53scoped secondary model subjects,93compact profiles,28monograph-only subjects and357nonfinal records. Three entering rows79/80/88 change;345remain exact in each plane. New records348-356 are not9certified disjoint people. Nineteen historical cross-plane differences and the census storage snapshot remain exact. Stable parts contain80,80,80,80,37rows. All56entering models and earlier original histories remain unchanged.
+
+Current actual native coverage is4192selectedP/4128inline ruby,23members7knownEPUBs84complete displays:4167fictionP and25Dust05author-afterwordP. Nine complete paragraph projections/fourteen bounded members give no nonparagraph,image or whole-edition credit;current image views zero. D1-D4analytical contexts actually received,prior completeD5/D6surfaces reused with exact receipts. All41literal retrieval is technical,not alias/unnamed/image absence proof.
+
+Rouzeri own army-life reason differs from ogre salary speech;Vanir former executive and Wiz current barrier/neutrality terms remain distinct. Owner recurring general-store identity corrects weapon-only label without erasure;tip failureP832,neglect DustP834 and later repair account keep their warrants. Noble own private viewpoint,loan accepted on Dust proposed one-day terms andD7P184separate horse loan differ from fantasies and unjoined wider nobles. Actual contact violations stay adverse;child care stays distinct from adult attraction.
+
+Three one-rule foundations froze before exact inputs;twelve actual original English firsts/six dependent pairs were sealed before feedback. DGO-B1 imports upstairs from its contrast and unspecified ledger duration;HNO-A2 adds price marking and ambiguous audience absence. All originals remain exact. Four other pairs respect current body constraints,but no pair cleanly isolates cause against generic prudence,ownership,care,sentiment or source/prompt cueing. No regeneration,independent accuracy,grade,confidence gain,Japanese/acoustic certification,final battery or original StageD successor is claimed.
+
+Cohort38 retains its closed [author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT38_PUBLICATION_GATE_CLOSE.json) at9eb4d4c1/full459audit40115509649;PR314was integrated and its9closing paths are carried. Accepted mainb44b96da was ordinarily merged with all1441working project files and12controls exact. The new candidate needs its own exact-index preflight,publication,every-changed-stream/whole-tree remote readback,full source audit/latest trusted status and authority reload. Further Dust ordinary-life roles,remaining corpus gaps,final batteries,seven expanded specialist studies,extended/full-series synthesis,six original StageD successors,designated global work,integration and release remain outstanding. The full program continues.
+
+
+## Cohort39 operation retained at cohort40 handoff — 2026-10-24T21:08:27.831290+00:00
+
+**Cohort39 has closed its exact-source author publication gate;the full KonoSuba program continues.** Rouzeri,the recurring Axel general-store owner and helmeted noble retain three individual monographs and provisional one-rule models. Four compact profiles and five sparse role/report records retain their separate scopes. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_ROUZERI_STORE_NOBLE_COHORT39_EVIDENCE_INDEX.md),[coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md),[receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT39_RECEIVING_AND_PROVENANCE.json) and [author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT39_PUBLICATION_GATE_CLOSE.json) govern this scope.
+
+Source `bebd59912de46d82a02777050ccb175f5e075029`,tree `37d0213161e1a0cffcd278b8af19f3f80babff85`,passed required author preflight after four metadata-only status corrections. All9949remote file bindings and46changed files matched;source audit40124981724 executed all459discovered tests with all five non-success categories zero. Reporter/latest trusted status and complete1465project-file authority reload are verified. PR314is integrated;PR316 records this author tranche. Current protected-main integration/post-integration checks remain separately owned.
+
+There are59models,53scoped secondary model subjects,93compact profiles,28monograph-only subjects and357nonfinal records. Twelve publication-status rows change;345others remain exact in each canonical/private plane. Nineteen historical differences remain. Census parts contain80/80/80/80/37rows with the historical storage snapshot intact;records are not a certified disjoint-person denominator.
+
+Current native scope is4192selectedP/4128ruby,23members7knownEPUBs84complete displays:4167fictionP and25Dust05author-afterwordP. Nine whole paragraph projections/fourteen bounded members give no image/nonparagraph/whole-edition credit. Current D1-D4analytical receiving and prior completeD5/D6reuse remain distinct;all41literal retrieval is technical. Rouzeri own reason is not ogre salary,former Vanir and current Wiz obligations differ,owner store identity/spear failure/repair retain warrants,and noble private viewpoint/accepted loans/contact violations remain source-qualified. Wider noble joins and additional Dust ordinary-life roles stay open.
+
+Three foundations froze before exact inputs;twelve original English firsts/six dependent pairs preceded feedback. DGO-B1invented upstairs/duration and HNO-A2price/audience defects remain exact. Four other pairs respect current body constraints,but generic prudence,ownership,care,sentiment and explicit prompt cues prevent clean cause isolation. All59models,earlier histories,four scores,14Dustblanks,28SI/SYnulls and80scratch files remain exact. No independent accuracy,grade,confidence gain,Japanese/acoustic certification,final battery or original StageD successor is claimed. Metadata normalization changed no analytical body or first response;the failed preflight and originals are preserved.
+
+Remaining secondary audit and earned artifacts,seven expanded specialist studies,extended/full-series synthesis,six distinct original StageD successors and designated global/integration/release work remain active. These ten closing paths publish with the next governed revision after fresh source/main reconciliation. Global completion percentage remains null.
+
+## Cohort40 — Doreck, Gaibil, Bridol king and head butler — 2026-10-24T21:08:27.831290+00:00
+
+Four monographs/three provisional models/five rules,seven compact profiles and19sparse routes yield62models56scoped100profiles29monograph-only383nonfinal records. Four entering rows change,353others and19historical plane differences remain exact. Twelve immutable firsts/six dependent pairs retainGAI-A1/B1/B2contextual qualifications and bundled/generic rivals,without regeneration or independent success claim. [Index](08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CONT_CAST_COHORT40_EVIDENCE_INDEX.md). TenC39closing paths carried;PR316open;own exact publication and full program remain open.
+
+
+## Cohort40 owner-main reconciliation — 2026-10-24T21:27:39.847875+00:00
+
+Owner PR317integrated namespace registry storage at ec04a1d6 while C40was staged. Exact47path staged candidate was checkpointed,main ordinarily merged at7c7ddaf6,and candidate/index restored;all1491project files,62models,12originals,WORK117and80scratch files remained exact. All397discovery rows are logically identical across38owner partitions. No global curation authored or retired registry recreated. Earlier frozen global/control pins remain verifiable at their historical sources;all current owner104paths and12controls checked separately. Only current publication metadata changes. Prior9975path preflight retained;reconciled10052path author preflight and own exact-source publication/audit/reload remain due. Full program continues.
+
+
+## Cohort40 exact-source author gate closed — 2026-10-24T21:42:07.147536+00:00
+
+Cohort40 source `0eb0b972c14532191a4c57c8c5dc66c7cd25649c` and tree `320b65dc0186746388e3ad7ce03370e2a4060434` close the author tranche. Audit40134804125:479/479tests,all five non-success categories zero;reporter/latest trusted status,10052remote file bindings/150changed byte streams/owner registry deletion and1491project-file reload verified. Totals62models/56scoped/100profiles/29monograph-only/383nonfinal records. Thirty status rows change;353others and19historical differences exact. All24cores31private48supporting,compact fragment,62models and12originals unchanged. GAI-A1/B1/B2qualified,generic/bundled rivals retained;no independent accuracy,grade,confidence gain,acoustic or final-battery claim. Current owner controls/partitioned globals and historical prior snapshots separately verified. Full program and separately owned protected integration remain open.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT40_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort40 semantic receiving is complete; exact containing publication is pending.** Doreck,Gaibil and the positively recurring Bridol head butler receive twelve-dimension monographs and three provisional models/five rules. The king of Bridol receives a substantial monograph without a model. Seven compact profiles and nineteen sparse, potentially overlapping routes append. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CONT_CAST_COHORT40_EVIDENCE_INDEX.md),[coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT40_RECEIVING_AND_PROVENANCE.json) govern scope.
+
+Candidate totals:62models,56scoped secondary model subjects,100compact profiles,29monograph-only subjects and383nonfinal records. Four entering rows81–84change;353remain exact in each plane. New routes357–382are not26certified disjoint people. Nineteen historical cross-plane differences and the census storage snapshot remain exact. Stable parts contain80,80,80,80,63rows. All59entering models and earlier original histories remain unchanged.
+
+Current actual native coverage is2826selectedP/1219inline ruby,11members3knownEPUBs58complete displays. Seven complete paragraph/ruby projections andfour bounded members give no nonparagraph,image,acoustic or whole-edition credit;current images viewed zero. Complete continuation analytical context/component/45qualifications and all357census labels were actually received;the latter is not all full row histories. All41literal name/role retrieval is technical,not alias/unnamed/image absence proof. The continuation is a separate unnumbered title,not Dust08.
+
+Real Doreck,Gaibil proxy,real Rionor dungeon visitor and Leen wedding bride remain distinct at the correct knowledge times. Public brainwashing conflicts with private willing contract. No-killing rhetoric does not erase confinement,shock,hostage pressure or dangerous attacks. Revised request and new handshake are not achieved cure,marriage or office. King proposes Feit exchange;Dust refuses. Cooling-off travel is not demonstrated equivalent to a permanent ban. Butler useful coordination,oblique national-stake concern,explicit work relief,false gag interpretation and knowledge failures coexist;Hagen/Heidel/other servants remain unjoined.
+
+Three models/five rules froze before exact inputs;twelve actual original Japanese-plus-English responses/six dependent comparisons were authored once after actual input receiving and sealed before feedback. All remain exact. GAI-A1written十分reading ambiguity is not a proved wrong duration;GAI-B1adds a spatial planning topic without naming a place;GAI-B2unprovided debt frame asserts no fabricated transaction. Doreck phase/means,butler authority/stakes/workload and Gaibil reward/commission comparisons retain generic and bundled rivals. Zero clean independently established character-specific mechanism isolations,regeneration,post-first repair,accuracy,grade,confidence gain,acoustic certification or final-battery credit.
+
+Cohort39 retains its closed [author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT39_PUBLICATION_GATE_CLOSE.json) at bebd5991/full459audit40124981724. Its ten closing paths are carried;PR316 remains open. Main at semantic receiving was b44b96da. Owner-integrated registry partition ec04a1d6 was subsequently merged ordinarily at7c7ddaf6,with all1491working KonoSuba files and62models exact. The397global discovery rows are unchanged across38owner partitions;the retired single registry stays absent. Frozen former global/control snapshots remain historical;current owner files are separately verified. The earlier9975path author preflight is preserved and does not certify the reconciled10052path candidate. This candidate needs its own exact-index preflight,publication,every-changed-stream/whole-tree remote readback,full actual-source audit/latest trusted status and authority reload. Remaining character/incidental queues,Hagen row114name comparison,final batteries,seven expanded specialist studies,extended/full-series synthesis,six original StageD successors,designated global work,integration and release remain outstanding. The full program continues.
+
+
+## Prior cohort40 operation retained at cohort41 handoff — 2026-10-24T22:38:34.409784+00:00
+
+**Cohort40 has closed its exact-source author publication gate;the full KonoSuba program continues.** Doreck,Gaibil and recurring Bridol head butler retain three provisional models/five rules and individual twelve-dimension monographs. The king retains a substantial monograph without a model. Seven compact profiles and19sparse overlapping routes have bounded scopes. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CONT_CAST_COHORT40_EVIDENCE_INDEX.md),[coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md),[receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT40_RECEIVING_AND_PROVENANCE.json) and [author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT40_PUBLICATION_GATE_CLOSE.json) govern this scope.
+
+Source `0eb0b972c14532191a4c57c8c5dc66c7cd25649c`,tree `320b65dc0186746388e3ad7ce03370e2a4060434`,passed the required reconciled10052path author preflight. All10052remote file bindings,47authored and103owner-carried changed byte streams,and the owner-retired registry deletion matched. Source audit40134804125 ran all479discovered tests with all five non-success categories zero. Reporter/latest trusted exact-head status and complete1491project-file authority reload are verified. PR316 records the author tranche;current protected integration/post-integration checks remain separately owned.
+
+Totals:62models,56scoped secondary model subjects,100compact profiles,29monograph-only subjects and383nonfinal records. Thirty publication-status rows change;353others remain exact in each canonical/private plane. Nineteen historical differences and the storage snapshot remain exact. Parts contain80/80/80/80/63rows. Twenty-six appended routes are not26certified disjoint people. All62models and earlier histories remain unchanged.
+
+Current native scope remains2826selectedP/1219ruby,11members3knownEPUBs58complete displays:seven full paragraph projections/four bounded members,zero current images/nonparagraph/whole-edition credit. Continuation is a separate unnumbered title. Real Doreck/Gaibil proxy,Rionor visitor/Leen bride,private willingness/public brainwashing contradiction,actual harm,royal exchange refusal,butler recurrence/knowledge failures and unresolved role overlaps retain their warrants. Preparation confirms that [Hagen's existing monograph](05%20Specialist%20Synthesis/KONOSUBA_HAGEN_CHARACTER_MONOGRAPH.md) and row114already record the MAIN05/MAIN07/YORI04named-household join underHG28. The technical self-name lead adds no new person,native view or model;his wider autonomous-life gaps remain open.
+
+Three foundations/five rules precede exact inputs;twelve actual original Japanese-plus-English responses/six dependent comparisons precede feedback. GAI-A1written-reading ambiguity,B1spatial topic andB2debt framing remain calibrated qualifications. Generic and bundled rivals prevent independently established mechanism isolation. No regeneration,post-first repair,independent accuracy,grade,confidence gain,acoustic certification,final battery or original StageD successor follows. Four scores,14Dustblanks,28SI/SYnulls,80scratch files and earlier originals remain exact.
+
+Owner PR317registry partition ec04a1d6 was ordinarily merged before this tranche;397logical discovery rows stayed identical across38partitions. No global curation authored or retired single registry recreated. Earlier global/control snapshots remain historical and current owner files separately verified. Remaining character/incidental work,final batteries,seven expanded specialist studies,extended/full-series synthesis,six distinct original StageD successors and designated global/integration/release responsibilities remain active. These nine closing paths publish with the next governed revision after fresh source/main reconciliation. Global completion percentage remains null.
+
+## Cohort41 — documentary makers, plants and encounter partners — 2026-10-24T22:38:34.409784+00:00
+
+Four monographs/one two-rule provisional scientist reconstruction,six compact profiles,eight sparse/access records andtwo substantive unfinished routes yield63models57scoped106compact32monograph-only397nonfinal records. Six entering rows change,377others and19historical plane differences remain exact. Four Japanese originals/two dependent comparisons retain ambiguous public account,notification frame,effort-only branch andresidual-two-hours issue without repair or independent-success claim. [Index](08%20Evidence%20and%20Indexes/KONOSUBA_LAKE_DIARY_DINNER_COHORT41_EVIDENCE_INDEX.md). NineC40closing paths carried;PR316open;own publication andfull program remain open.
+
+
+## Prior cohort41 operation before owner authority reconciliation — 2026-10-24T22:56:10.472786+00:00
+
+
+**Cohort41 semantic receiving is complete; exact containing publication is pending.** Four twelve-dimension monographs treat the positively joined MAIN02/05scientist,the Dust02diary inventor,the Dust03lake plant and the MAIN05roadside plant. The scientist alone receives a two-rule provisional reconstruction. Six compact profiles retain the MAIN15dinner guest,woodcutter,reported female laboratory colleague and three YORI03inspectees/offerer. Eight new sparse/access records andtwo unfinished substantive criminal-trio routes append. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_LAKE_DIARY_DINNER_COHORT41_EVIDENCE_INDEX.md),[coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT41_RECEIVING_AND_PROVENANCE.json) govern current scope.
+
+Candidate totals:63models,57scoped secondary model subjects,106compact profiles,32monograph-only subjects and397nonfinal records. Six existing rows89/90/92/133/145/146change;377others remain exact separately in canonical/private planes. Fourteen new records383–396may overlap existing people/groups;they are not14certified disjoint people. All19historical plane differences andthe historical census-storage snapshot remain exact. Stable parts contain80/80/80/80/77rows. All62entering models andolder original histories remain unchanged.
+
+Current source-known native reception is2130selected P/1954ruby,10members8localEPUBs44displays,four complete paragraph/ruby projections andsix bounded members. Current image/nonparagraph residual/whole-edition/independent credits are zero.41-source literal retrieval485leads,current383label review andreused pinned earlier Dust02/03analytical contexts remain distinct from primary reception and identity proof. Complete17page foundations plus2correction pages precede the scientist freeze;coverage-link/timing correction changed no model,rule or monograph body.
+
+MAIN05explicit narrator/handwriting recognition joins the scientist to MAIN02;Dust02inventor similarity andMoguninnin maker association remain unresolved routes. Earlier roadside plant reported killed is positively distinguished from new Dust03lake sighting. Forest Princess,named garden plant andPrimo garden collection do not become one individual. Diary claims,actual devices,other operators andDust evidence editing remain separate;selective self-protection does not establish universal safety. MAIN15guest actual request/repair survives Darkness later interested financial allegation. Unrelated row142priest remains untouched.
+
+Four exact hypothetical inputs/pre-first plan froze andwere actually received after foundation freeze. Four direct original Japanese bodies/two dependent comparisons were authored once andsealed before feedback. A1public prototype account is ambiguous;A2earlier-notification frame is an unbound pragmatic loose end;B1tests only effort,not absent realized hazard;B2retains unreconciled residual-two-hours wording after work. All original bodies andmodel/rules remain exact. Source known,same informed root,all contrasts visible,possible pretraining andgeneric rivals mean zero independent trials,character-specific mechanism isolations,scalar accuracy,grade,confidence gain,acoustic certification or final-battery completion.
+
+Cohort40 retains its closed [author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT40_PUBLICATION_GATE_CLOSE.json) at0eb0b972/full479audit40134804125. Its nine closing paths are carried. Current main ec04a1d6is the owner-approved partitioned character registry;the retiredglobal registry stays absent. PR316is open;provider base/preview metadata is not current-ref or protected-integration authority. This candidate still needs exact-index author preflight,authorized publication,every changed-stream/whole-tree remote readback,full actual-source audit/latest trusted status andfresh authority reload.
+
+Remaining queues include substantive criminal trio mapping andC39incidental roles,Yorimichi individuals/dryad/animals/professionals,other main characters andanonymous/reference/image joins. The Hagen MAIN05/07/YORI04join is already covered in HG28;do not count it as new work. Seven expanded specialist studies,extended/full-series synthesis,six original distinct StageDsuccessors,nine-category final validation,designated global curation/evaluation,integration,component release andfinal entry remain due. The full program continues.
+
+
+
+## Cohort41 owner authority reconciliation — 2026-10-24T22:56:10.472786+00:00
+
+Owner main7e4cd5ce andordinary series reconciliation01a822cf change onlyAGENTS.md relative to the prior source. The new instruction requires approved author/committer identities checked before commit andfor every unpublished commit before push. Complete instruction receiving,retained staged-only checkpoint7359cba7,ordinary fast-forward andbyte-exact reapplication ofall36reviewed paths are verified. Current12controls andthe complete preservation chain pass with63models;historical ec04AGENTS andall analytical foundations,rules,originals andWORK119remain exact. Only current publication metadata changes. The old33a6288bpreflight is preserved as historical;the reconciled candidate needs a fresh exact-index author preflight,publication,remote-tree/changed-stream verification,actual-source audit/status andauthority reload. PR316andthe full program remain open.
+
+
+## Prior cohort41 operation before owner PR316 integration — 2026-10-24T23:02:24.958115+00:00
+
+
+**Cohort41 semantic receiving is complete; exact containing publication is pending.** Four twelve-dimension monographs treat the positively joined MAIN02/05scientist,the Dust02diary inventor,the Dust03lake plant and the MAIN05roadside plant. The scientist alone receives a two-rule provisional reconstruction. Six compact profiles retain the MAIN15dinner guest,woodcutter,reported female laboratory colleague and three YORI03inspectees/offerer. Eight new sparse/access records andtwo unfinished substantive criminal-trio routes append. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_LAKE_DIARY_DINNER_COHORT41_EVIDENCE_INDEX.md),[coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT41_RECEIVING_AND_PROVENANCE.json) govern current scope.
+
+Candidate totals:63models,57scoped secondary model subjects,106compact profiles,32monograph-only subjects and397nonfinal records. Six existing rows89/90/92/133/145/146change;377others remain exact separately in canonical/private planes. Fourteen new records383–396may overlap existing people/groups;they are not14certified disjoint people. All19historical plane differences andthe historical census-storage snapshot remain exact. Stable parts contain80/80/80/80/77rows. All62entering models andolder original histories remain unchanged.
+
+Current source-known native reception is2130selected P/1954ruby,10members8localEPUBs44displays,four complete paragraph/ruby projections andsix bounded members. Current image/nonparagraph residual/whole-edition/independent credits are zero.41-source literal retrieval485leads,current383label review andreused pinned earlier Dust02/03analytical contexts remain distinct from primary reception and identity proof. Complete17page foundations plus2correction pages precede the scientist freeze;coverage-link/timing correction changed no model,rule or monograph body.
+
+MAIN05explicit narrator/handwriting recognition joins the scientist to MAIN02;Dust02inventor similarity andMoguninnin maker association remain unresolved routes. Earlier roadside plant reported killed is positively distinguished from new Dust03lake sighting. Forest Princess,named garden plant andPrimo garden collection do not become one individual. Diary claims,actual devices,other operators andDust evidence editing remain separate;selective self-protection does not establish universal safety. MAIN15guest actual request/repair survives Darkness later interested financial allegation. Unrelated row142priest remains untouched.
+
+Four exact hypothetical inputs/pre-first plan froze andwere actually received after foundation freeze. Four direct original Japanese bodies/two dependent comparisons were authored once andsealed before feedback. A1public prototype account is ambiguous;A2earlier-notification frame is an unbound pragmatic loose end;B1tests only effort,not absent realized hazard;B2retains unreconciled residual-two-hours wording after work. All original bodies andmodel/rules remain exact. Source known,same informed root,all contrasts visible,possible pretraining andgeneric rivals mean zero independent trials,character-specific mechanism isolations,scalar accuracy,grade,confidence gain,acoustic certification or final-battery completion.
+
+Cohort40 retains its closed [author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT40_PUBLICATION_GATE_CLOSE.json) at0eb0b972/full479audit40134804125. Its nine closing paths are carried. Current main is7e4cd5ce60b846f283ef237fdaace11ae8cca6bd;owner reconciliation01a822cfafc7a1452d17aad81b1fe454206cc1b1changes onlyAGENTS.md from the prior0eb0b972series source. Its approved author/committer checks were completely received. The staged-only checkpoint remains retained,andall36candidate streams were reapplied byte-exact after ordinary fast-forward. The owner-approved partitioned registry andall analytical/model/rule/original bodies remain exact;the retiredglobal registry stays absent. The old33a6288bindex preflight is historical anddoes not certify this reconciled candidate. PR316is open;provider base/preview metadata is not current-ref or protected-integration authority. This candidate still needs exact-index author preflight,authorized publication,every changed-stream/whole-tree remote readback,full actual-source audit/latest trusted status andfresh authority reload.
+
+Remaining queues include substantive criminal trio mapping andC39incidental roles,Yorimichi individuals/dryad/animals/professionals,other main characters andanonymous/reference/image joins. The Hagen MAIN05/07/YORI04join is already covered in HG28;do not count it as new work. Seven expanded specialist studies,extended/full-series synthesis,six original distinct StageDsuccessors,nine-category final validation,designated global curation/evaluation,integration,component release andfinal entry remain due. The full program continues.
+
+
+
+## Cohort41 continuation after owner PR316 integration — 2026-10-24T23:02:24.958115+00:00
+
+Owner merged PR316atdb1e0652196adae10a01a1d1899d0782011e52f6,withthe exact01a822cfsource tree. No controls,analysis ormodel changed upstream. Retained staged-only checkpointf4461c4e,ordinary fast-forward andexact36-path reapplication preserve the reviewed cohort. Current12controls/63models andall frozen originals remain exact. Current scope now requires a newtranche PR;the closedPR316is historical. Earlier semanticreceiving/WORK119andall prior preflights remain unchanged dated evidence. Six publication-metadata paths change;allcensus row/part bodies andanalytical cores remain exact. Fresh exact-index preflight,approved commit/range identity checks,ordinarypush,remote readback,full actual-source audit/status andauthority reload remain due. The owner merge alone does not certify post-integration audit orrelease. Full program continues.
+
+
+## Prior cohort41 publication paragraph before foreign owner integration — 2026-10-24T23:08:05.276143+00:00
+
+Cohort40 retains its closed [author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT40_PUBLICATION_GATE_CLOSE.json) at0eb0b972/full479audit40134804125;its nine closing paths are carried. The owner merged PR316atdb1e0652196adae10a01a1d1899d0782011e52f6. That current main has exactly the prior01a822cfseries tree. Ordinary fast-forward andretained staged-only checkpointf4461c4e preserveall36reviewed candidate paths byte-exact. Current12controls retain the approved-identity AGENTS amendment;all63models,rules,originals andthe partitioned global registry remain exact. This is a new author tranche andrequires a new PR;PR316will not be reused. The old index preflights are historical:the updated candidate still needs its fresh exact-index preflight,approved commit/every-unpublished-commit identity checks,ordinary publication,remote-tree/changed-stream verification,full actual-source audit/latest trusted status andfresh authority reload. Owner merge is verified;post-integration audit/release authority is not inferred.
+
+## Cohort41 final baseline after owner foreign-series integration — 2026-10-24T23:08:05.276143+00:00
+
+Final publication parent38cb5cbd contains ownerPR318four Shuukura paths,retained byte-exact. All KonoSuba/control/model/rule/original streams remained exact through retained checkpointeebbf78e andordinary fast-forward. The earlier db1e0652ownerPR316integration now independently passes full479audit40140324280andtrusted status. That result does not transfer to this candidate. Five current publication-metadata paths are updated;10068repository files/1506project files require fresh author preflight andtheir own source audit. New author PR,remote readback andauthority reload remain due. Full program continues.
+
+
+## Cohort41 exact-source author gate closed — 2026-10-24T23:22:39.124076+00:00
+
+Cohort41 source `86aa4073afc6e1f6431f5e9a485c4c7e4f67bc8a` /tree `f5f886c9af74a7b02a25073f832f69dc5ea0ff4e` closes the author tranche. Audit40141674799:479/479tests,allfive non-success categories zero;trusted reporter/status,10068remote bindings/40changed streams and1506file reload verified. Totals63models/57scoped/106compact/32monograph-only/397nonfinal records. Twenty status rows change;377others and19historical plane differences exact. All13cores16private15supporting,four originals and63models unchanged. Public-account,notification,effort-only andresidual-time findings remain withgeneric rivals;no independent accuracy/grade/confidence gain. Criminal-trio mapping andfull remaining program stay open. PriorPR316owner integration separately verified;PR320new-tranche protected integration/release are separately owned.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT41_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort41 semantic receiving is complete; exact containing publication is pending.** Four twelve-dimension monographs treat the positively joined MAIN02/05scientist,the Dust02diary inventor,the Dust03lake plant and the MAIN05roadside plant. The scientist alone receives a two-rule provisional reconstruction. Six compact profiles retain the MAIN15dinner guest,woodcutter,reported female laboratory colleague and three YORI03inspectees/offerer. Eight new sparse/access records andtwo unfinished substantive criminal-trio routes append. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_LAKE_DIARY_DINNER_COHORT41_EVIDENCE_INDEX.md),[coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT41_RECEIVING_AND_PROVENANCE.json) govern current scope.
+
+Candidate totals:63models,57scoped secondary model subjects,106compact profiles,32monograph-only subjects and397nonfinal records. Six existing rows89/90/92/133/145/146change;377others remain exact separately in canonical/private planes. Fourteen new records383–396may overlap existing people/groups;they are not14certified disjoint people. All19historical plane differences andthe historical census-storage snapshot remain exact. Stable parts contain80/80/80/80/77rows. All62entering models andolder original histories remain unchanged.
+
+Current source-known native reception is2130selected P/1954ruby,10members8localEPUBs44displays,four complete paragraph/ruby projections andsix bounded members. Current image/nonparagraph residual/whole-edition/independent credits are zero.41-source literal retrieval485leads,current383label review andreused pinned earlier Dust02/03analytical contexts remain distinct from primary reception and identity proof. Complete17page foundations plus2correction pages precede the scientist freeze;coverage-link/timing correction changed no model,rule or monograph body.
+
+MAIN05explicit narrator/handwriting recognition joins the scientist to MAIN02;Dust02inventor similarity andMoguninnin maker association remain unresolved routes. Earlier roadside plant reported killed is positively distinguished from new Dust03lake sighting. Forest Princess,named garden plant andPrimo garden collection do not become one individual. Diary claims,actual devices,other operators andDust evidence editing remain separate;selective self-protection does not establish universal safety. MAIN15guest actual request/repair survives Darkness later interested financial allegation. Unrelated row142priest remains untouched.
+
+Four exact hypothetical inputs/pre-first plan froze andwere actually received after foundation freeze. Four direct original Japanese bodies/two dependent comparisons were authored once andsealed before feedback. A1public prototype account is ambiguous;A2earlier-notification frame is an unbound pragmatic loose end;B1tests only effort,not absent realized hazard;B2retains unreconciled residual-two-hours wording after work. All original bodies andmodel/rules remain exact. Source known,same informed root,all contrasts visible,possible pretraining andgeneric rivals mean zero independent trials,character-specific mechanism isolations,scalar accuracy,grade,confidence gain,acoustic certification or final-battery completion.
+
+Cohort40 retains its closed [author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT40_PUBLICATION_GATE_CLOSE.json) at0eb0b972/full479audit40134804125;its nine closing paths are carried. The owner merged PR316atdb1e0652196adae10a01a1d1899d0782011e52f6. That owner-merged main has exactly the prior01a822cfseries tree. Final publication baseline is38cb5cbdb32ef77596f93b4d2c5c7ee1609ca357,which subsequently integrates ownerPR318withfour Shuukura paths only. Their exact owner bytes are retained;no KonoSuba/control/model/rule/original changes arise from that reconciliation. The prior db1e0652integration audit40140324280has separately verified all479tests andtrusted status;it does not certify this new author candidate. Ordinary fast-forward andretained staged-only checkpointf4461c4e preserveall36reviewed candidate paths byte-exact. Current12controls retain the approved-identity AGENTS amendment;all63models,rules,originals andthe partitioned global registry remain exact. This is a new author tranche andrequires a new PR;PR316will not be reused. The old index preflights are historical:the updated candidate still needs its fresh exact-index preflight,approved commit/every-unpublished-commit identity checks,ordinary publication,remote-tree/changed-stream verification,full actual-source audit/latest trusted status andfresh authority reload. Owner merge is verified;post-integration audit/release authority is not inferred.
+
+Remaining queues include substantive criminal trio mapping andC39incidental roles,Yorimichi individuals/dryad/animals/professionals,other main characters andanonymous/reference/image joins. The Hagen MAIN05/07/YORI04join is already covered in HG28;do not count it as new work. Seven expanded specialist studies,extended/full-series synthesis,six original distinct StageDsuccessors,nine-category final validation,designated global curation/evaluation,integration,component release andfinal entry remain due. The full program continues.
+
+
+## Prior cohort41 operation retained at cohort42 handoff — 2026-10-25T00:36:03.269045+00:00
+
+**Cohort41 has closed its exact-source author publication gate;the full KonoSuba program continues.** Four individual twelve-dimension monographs treat the positively joined MAIN02/05scientist,Dust02diary inventor,Dust03lake plant andMAIN05roadside plant. Only the scientist receives a provisional two-rule model. Six compact profiles,eight sparse/access records andtwo unfinished substantive criminal-trio routes retain distinct scopes. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_LAKE_DIARY_DINNER_COHORT41_EVIDENCE_INDEX.md),[coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md),[receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT41_RECEIVING_AND_PROVENANCE.json) and[author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT41_PUBLICATION_GATE_CLOSE.json) govern scope.
+
+Published source `86aa4073afc6e1f6431f5e9a485c4c7e4f67bc8a`,tree `f5f886c9af74a7b02a25073f832f69dc5ea0ff4e`,passed the final10068file exact-index author preflight. Remote verification matched all10068file bindings and40changed streams:36authored paths/four owner-carried Shuukura paths. Full source audit40141674799 ran all479discovered tests with allfive non-success categories zero;isolated reporter/latest trusted status andcomplete1506project-file reload passed. PR320is the ready author tranche;its protected integration/release remain separately owned. Earlier preflights are retained as distinct historical attempts.
+
+Totals:63models,57scoped secondary model subjects,106compact profiles,32monograph-only subjects and397nonfinal records. Twenty publication-status rows change;377others remain exact separately in canonical/private planes. Nineteen historical differences andcensus-storage snapshot remain exact. Parts contain80/80/80/80/77rows. Fourteen appended routes do not establish14disjoint new people. All63models/rules andearlier original histories remain exact.
+
+Current native scope remains2130selectedP/1954ruby,10members8localEPUBs44displays:four full paragraph projections/six bounded members;zero current image,nonparagraph residual orwhole-edition credit. Explicit scientist recognition differs from unresolvedDust02/Moguninnin associations. Distinct plants,documentary testimony,selective self-protection,coercion,actual force/deaths andinterested dinner explanations retain their warrants. All41literal retrieval is technical rather than an absence oridentity proof.
+
+The scientist foundation froze before exact inputs;four original Japanese bodies/two dependent comparisons were authored once andsealed before feedback. Ambiguous public prototype account,unbound notification frame,effort-only branch andunreconciled residual-two-hours wording remain. Source known,same informed root,visible contrasts,possible pretraining andgeneric rivals prevent independently established character-specific mechanism isolation. No regeneration,post-first repair,independent accuracy,grade,confidence gain,acoustic certification,final battery ororiginalStageDsuccessor follows. Four scores,14Dustblanks,28SI/SYnulls and80scratch files remain exact.
+
+Owner PR316was merged atdb1e0652andits separate main audit40140324280passed full479tests. Current author publication began frommain38cb5cbd,retaining ownerPR318four foreign-series files exactly. Current12controls include approved author/committer checks;all unpublished identities were checked before ordinarypush. The partitioned global registry remains owner-held andthe retired single registry absent. No global curation is authored.
+
+Next work maps the criminal chief/subordinate routes andC39incidental actors using localDustEPUBs;preparation has no completed-cohort credit. Remaining Yorimichi/main/TRPGindividuals,anonymous/reference/image joins,seven expanded specialist studies,extended/full-series synthesis,six distinct originalStageDsuccessors,nine-category final validation anddesignated global/integration/release responsibilities remain active. These nine closing paths publish withthe next governed tranche after fresh authority reconciliation. Global completion percentage remains null.
+
+## Cohort42 — criminal trio and supporting roles — 2026-10-25T00:36:03.269045+00:00
+
+Two monographs,seven compact profiles andfifteen reported/group/dream/access routes yield63model artifacts57source-scoped secondary entries113compact34monograph-only419nonfinal records. Seven entering rows change,390others and19historical differences exact;22newroutesnot22newpeople. Qualified Lolisa event join/contextual Luna disguise preserve frozen support. Chief collective apology/own persuasion failure,reported MAIN02escape,narrowed staff route andprecise source bindings received. No new model/rule/input/firsts. OwnerPR320integrated62c26cdb;current main7a78b207/full479audit40145592318includesPR321curation417global entries. NineC41closing paths carried;new containing publication and full program remain open. [Index](08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CRIMINAL_TRIO_COHORT42_EVIDENCE_INDEX.md).
+
+
+## Cohort42 final publication authority reconciliation — 2026-10-25T00:49:56.532446+00:00
+
+Owner mainc2e8af7cincludesPR322nineShuukurastreams/two new paths,all retained exactly. Current10074path/full479audit40146686536verified;it does not certify the new candidate. Original31KonoSuba staged scope andsix frozen cores retained;only six authority/navigation metadata streams change,all419canonical/private row bodies unchanged. WORK121remains immutable;WORK122owns new authority metadata. Global108bindings/12controls/40namespaces/417entries remain atPR321baseline7a78b207. Finalcandidate expects10083paths;no new analysis/model/rule/input/first/foreign-reading orindependent credit. Exactauthorpreflight,ordinarypublication/fullsource gates andfullprogram continue.
+
+
+## Cohort42 exact-source author gate closed — 2026-10-25T01:13:52.697603+00:00
+
+Cohort42 source `7acb76f63f77539b79dd4d9f7891855043058af1` /tree `1290426538132b4fe72067fa1c5dcc31699f2fe4` closes the scoped author tranche. Audit40148739580:479/479tests,every discoveredID matched,allfive non-success categories zero;trusted reporter/status,10083remote bindings/43changed streams and1515-body reload verified. Totals63models/57source-scoped entries/113compact/34monograph-only/419nonfinal records. Twenty-nine publication-status rows change;390others and19historical plane differences remain exact. Five earlier model-route tier/disposition/priority fields stay exact. Allsix analytical cores,63models,rules,originals,adverse findings andscratch history unchanged. No new model,rule,input,first,independent performance orfull-program closure. PR324protected integration,newer owner main andthe full remaining census/synthesis/successor/validation/release program stay separately governed.
+
+[Gate receipt](09%20Audits%20and%20Manifests/KONOSUBA_COHORT42_PUBLICATION_GATE_CLOSE.json).
+
+### Preserved preceding map operation (historical pre-gate wording)
+
+**Cohort42 semantic receiving is complete; exact containing publication is pending.** The criminal chief and unresolved subordinate route receive two substantial monographs;seven compact profiles retain the child client,apparent proprietor,infiltrator,confection-maker,contracted fighter,bath attendant andmountain couple. Fifteen reported/group/dream/access routes append. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CRIMINAL_TRIO_COHORT42_EVIDENCE_INDEX.md),[profiles](08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CRIMINAL_TRIO_COHORT42_COMPACT_PROFILES.md),[identity supplement](05%20Specialist%20Synthesis/KONOSUBA_DUST_EARLY_IDENTITY_COHORT42_SUPPLEMENT.md) and [receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT42_RECEIVING_AND_PROVENANCE.json) govern current scope.
+
+Candidate totals:63model artifacts,57source-scoped secondary model entries,113compact profiles,34monograph-only routes and419nonfinal census records. Two preserved source-scoped models atprovisionally joined Lolisa17/132do not certify two people or independent evidence. Seven entering rows11/17/80/88/132/395/396change;390others remain exact in both census planes,with all19historical differences retained. New22records are not22disjoint people. Six stable parts hold80/80/80/80/80/19rows. All63models,frozen rules,genuine firsts,scores,old notes andblank/null commitments remain exact. No new model,rule,input or first body is authored in this tranche.
+
+Core native reception:3461unique currentP/3426ruby,10members5localDustEPUBs50prepared pages,six fullparagraph projections/four bounded;zeroimage/nonparagraph/whole-edition credit. Separate259already received MAIN02/MASKPreturned for a specific-event comparison,without new global primary credit. Complete16page foundations and2precision pages were actually received before freeze. Chief final lake apology is collective;his own persuasion failure has a distinct owner. MAIN02escape is later reported;staff route excludes the individual worker acts. Original drafts/partial wording andgoverning calendar qualification remain preserved.
+
+The specific failed-Kazuma-service/priest-fear conjunction earns a qualified Lolisa event join,with another unshown failure still a rival. Interruptedル,guild knowledge andfamiliarity strongly support contextual Luna disguise without a police-employment claim. Earlier frozen model scopes do not silently broaden. Darkness group continuity is explicit,but masked weapon/turn mapping remains open. Dream onset is unmarked;no independently proved physical Leen assault/drugging or real dream-orc count. Actual gift return,bath watcher explanation andold-couple shelter retain their completed/uncompleted outcomes.
+
+Cohort41author publication remains closed at86aa4073andownerPR320integrated at62c26cdb. OwnerPR321registry baseline7a78b207contains Doreck/Gaibilcuration;current mainc2e8af7calso includes ownerPR322nineforeign Shuukura streams/two new repository paths. All9foreign bodies are retained exactly;no foreign semantic reading or model credit is claimed. Exactcurrent-main10074path/full479audit40146686536andlatest trustedstatus are verified,but do not certify this new candidate. The108global/control bindings remain unchanged atregistry baseline7a78b207with40namespaces/417global entries;older415/397scopes remain historical. All31reviewed KonoSuba staged bodies were carried;this authority update changes only six maintained metadata/navigation streams andseparate privateWORK122metadata,with all419row bodies andsix analytical cores exact. Final10083path exact-index author preflight,approved identities,ordinarypublication,whole-tree/changed-streamremote readback,fullactual-sourceaudit/lateststatus andfresh authorityreload remain due.
+
+Next queues include Yorimichi visiting individuals,dryad/fairy/animals/professionals,other main-series secondary characters andanonymous/reference/image joins. Hagen MAIN05/07/YORI04join is already covered;do not count it again. Seven expanded specialist studies,extended/full-series synthesis,six distinct original StageDsuccessors,the nine-category final battery,designated global curation/evaluation,integration,component release andfinal entry remain due. The full program continues.
+
+
+## PR324 artifact-reference correction — 2026-10-25T01:37:40.568616+00:00
+
+PR324comment4369184138is confirmed:15Tier0records contained the evidence index twice. Stable first-occurrence normalization retains the same3distinct targets and removes onlythe redundant fourth edge ineach canonical/private row. All404otherrecords,19historical plane differences,63models/rules/originals and6analytical cores remain exact. WORK123andoriginal frozen drafts retain historical bytes;newprivateWORK124carries the current correction. Earlier C42source7acb76f6author gate remains historical;this containing correction requires fresh preflight,ordinarypublication,remote readback,full479-test audit andauthorityreload. No newprimary reading,model,rule,input,first orindependent credit. Fullprogram continues.
+
+[Reference correction](09%20Audits%20and%20Manifests/KONOSUBA_COHORT42_ARTIFACT_REFERENCE_NORMALIZATION_01.json).
+
+### Preserved preceding operation (C42author closure before reference correction)
+
+**Cohort42 has closed its exact-source author publication gate; the full KonoSuba program continues.** Two substantial twelve-dimension studies treat the criminal chief and unresolved subordinate route. Seven bounded profiles andfifteen reported/group/dream/access routes preserve proportional responsibility. Qualified Lolisa17/132specific-event identity andcontextual Luna disguise are current supplement judgments;all earlier frozen model support scopes remain intact. The [index](08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CRIMINAL_TRIO_COHORT42_EVIDENCE_INDEX.md),[coverage](08%20Evidence%20and%20Indexes/KONOSUBA_SECONDARY_CHARACTER_COVERAGE_AUDIT.md),[receiving](09%20Audits%20and%20Manifests/KONOSUBA_COHORT42_RECEIVING_AND_PROVENANCE.json) and[author gate](09%20Audits%20and%20Manifests/KONOSUBA_COHORT42_PUBLICATION_GATE_CLOSE.json) govern scope.
+
+Published source `7acb76f63f77539b79dd4d9f7891855043058af1`,tree `1290426538132b4fe72067fa1c5dcc31699f2fe4`,passed the exact10083-file author preflight. Remote verification matched10083repository bindings andall43changed streams:31authored,3owner registry and9foreign owner streams. Full source audit40148739580 passed all479discovered tests with every ID compared andallfive non-success categories zero;isolated reporter/latest trusted status andfresh1515project-body reload passed. PR324is open atthis source;protected integration/release remain separately owned. Newer main `10576e0dace0d2fe888f28357e9ed6dc95846c15` was observed after publication andrequires its own authority reconciliation;this author gate does not certify it.
+
+Totals:63model artifacts,57source-scoped secondary model entries,113compact profiles,34monograph-only routes and419nonfinal census records. Twenty-nine publication-status records change;390others remain exact separately in canonical/private planes. Nineteen historical differences andthe231-row storage snapshot remain exact. Parts contain80/80/80/80/80/19records. These are not disjoint people;qualified17/132identity retains two historical source-scoped artifacts. No new model,rule,input orfirst body is introduced. Five earlier model-route tier/disposition/priority fields remain exact.
+
+Current native scope is3461unique selectedP/3426ruby,10members5localDustEPUBs50prepared pages:six full paragraph projections/four bounded. Zero current image,nonparagraph residual orwhole-edition credit. Separate259alreadyreceived MAIN02/MASKparagraphs were returned for specific-event comparison in2members2objects,without extra core/global primary credit. All-seven-object fresh hashes andCRC checks passed. Literal all-Dust retrieval is technical,rather than full semantic reading orabsence proof.
+
+Chief own persuasion failure andjoint final lake apology,unresolved subordinate turn ownership,coercive kidnapping andDust imposed sexual coercion retain separate owners. Useful rescue does not erase harm orprove privately willing participation. MAIN02exit is reported; dream onset is unmarked;week begins today andtwo days thenpass before later custody knowledge. No unperformed threat,payment,sexual act,assault,death orpromised dream is upgraded to an observed outcome. All63models,rules,genuine original bodies/errors,four scores,14Dustblanks,28SI/SYnulls and80scratch files remain exact. No independent accuracy,grade,confidence gain,acoustic certification orfinal-battery credit follows.
+
+OwnerPR320integration,PR321three-path registry curation andPR322nineforeign streams were reconciled asdistinct dated authorities before publication. Current publicationparent is `c2e8af7cd40b2c49bba015396c9aee58f9018649`. The partitioned global registry anddesignated reconstruction evaluation remain owner responsibilities;no global curation is authored. Persistent Gitidentity remains unchanged;approved per-command author/committer identities were verified for every unpublished commit before ordinarypush.
+
+Next work returns toremaining Yorimichi/main secondary individuals andTRPGanonymous/reference/image joins fromthe localEPUBs. Seven expanded specialist studies,extended/full-series synthesis,six distinct originalStageDsuccessors,nine-category final validation anddesignated curation/evaluation,integration/release remain active. These eleven closing paths publish withthe next governed tranche after fresh authority reconciliation. Global completion percentage remains null.
+
+
+## Changelog continuation
+
+Further attributable entries continue in [KONOSUBA_PROJECT_CHANGELOG_CONTINUATION_01.md](KONOSUBA_PROJECT_CHANGELOG_CONTINUATION_01.md). The preceding historical body is preserved exactly.

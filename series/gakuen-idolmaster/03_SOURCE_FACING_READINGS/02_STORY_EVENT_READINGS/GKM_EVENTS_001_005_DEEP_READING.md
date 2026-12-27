@@ -12,12 +12,23 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-23'
+version: "1.2"
+revised: "2026-12-03"
+revision_note: "Source-to-analysis audit 2026-11-15 corrections (GKM-SAA-104, 106, 206, 267, 272) applied by targeted edit with A1 locators, using the STRENGTHEN, OPEN, PRESERVE and REVISE transitions and keeping earlier wording recoverable. 2026-12-03: Receive Tsubame Q474 in Event 005 part 01. Distinguish her competitive and authorization objections from Rinami's procedural question and the separately received parts 04–05."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 ---
 
 # GKM EVENTS 001–005 DEEP READING
+
+<a id="sumika-ballet-festival"></a>
+
+## What Sumika asks Saki to hear
+
+At the festival Sumika thanks Saki for playing with Lilja before she lightly admits she might be jealous. Saki answers the thanks. Her bare noun for comrade at L295 leaves subject and number unstated. A genuine twinge and affectionate exaggeration both survive the replay. Sumika’s subsequent play with the word “leader” makes no demand that Lilja give up the new friendship. [Original turns and the six replay passages](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#ballet-and-festival)
+
+> **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** First versioned revision; the text before this date, including the 2026-11-12 HSCA-006 correction in §6.7, counts as v1.0. Dated notes mark each change: §3.1 Kotone's internal-progression status (GKM-SAA-267, STRENGTHEN); §3 AV request and §14 row narrowed from voice ownership to delivery (GKM-SAA-272, PRESERVE attribution, REVISE request scope); §4.6 and §9.2 cross-source confirmation of the unnamed friend (GKM-SAA-106, STRENGTHEN); §7.6 and §13.10 bearing evidence for Misuzu's capacity question (GKM-SAA-106, OPEN retained); §6.7 the Support 3-0049 echo of the dubbed line (GKM-SAA-206, STRENGTHEN); §8 owner-policy note on core integration (GKM-SAA-104). Earlier formulations stay in place beside each note.
 
 ## 0. Scope, method, and principal finding
 
@@ -137,6 +148,8 @@ The event therefore begins with a chain:
 
 That is already an example of courage becoming circulatory. Lilja supplies the need; Sumika gives it social form.
 
+**Internal-progression status — 2026-11-15 (GKM-SAA-267, STRENGTHEN).** In this scene the internal/external divide is voiced by Temari (`内部進学組`, `adv_event_001_main-01` L32) and Saki (L76). Class 1-1's sorting is not simply Temari versus external entrants. In a Lilja-focalized flashback in Event 012, Kotone calls herself `内部進学組` (`adv_event_012_main-02` L117). In Event 005 Tsubame reports that she had dealt with Kotone as a `中等部` student trying to work without permission (`adv_event_005_main-02` L62–L80; see §7.3). Observation: both lines are in A1. Inference: Kotone is an internal-progression student whom this opening scene does not mark as one. Uncertainty: L117 is a self-description inside a flashback, and the Event 005 account is Tsubame's report.
+
 ## 3.2 Lilja versus Temari: fear does not cancel jurisdiction
 
 The Event 001 confrontation with Temari is one of the strongest Phase-4 tests of Lilja.
@@ -205,7 +218,9 @@ At the classroom party Temari apologizes for the earlier way she spoke. Her prop
 
 The important reading is not “Temari is secretly cute.” It is that **Temari has poor calibration of interpersonal distance**. She can move from defensive hostility to an unexpectedly high-intimacy proposal without possessing the ordinary social gradations that would make the move feel natural.
 
-Kotone and Sumika normalize the situation toward first-name address instead.
+Kotone proposes that they use their ordinary names. Lilja suggests that fans could give them nicknames. Sumika endorses that distinction and Temari agrees to the ordinary name use. The complete fan-naming reply and later acceptance are written evidence outside the new attended scope (L258, L282, L288, L292).
+
+**Recorded readback, 2026-11-25.** On SRC-0039 at 1174–1225 s, Temari’s first example `りーぴゃん` is relatively flat. Her direct repetition and question about Lilja’s expression sound puzzled, with a possible hurt edge (L231 and L244). Sumika comments more lightly on the sudden address delivered with a straight face (L249). Kotone jokingly threatens to use `てまりん` (L258). Temari breathes, laughs and says she does not dislike nicknames (L267–278). The contrast favors an earnest but awkward attempt to become closer. Lilja’s brief hesitation and Temari’s private intent remain open. [Paired delivery and limits](../../05_AUDIOVISUAL_ANALYSIS/GKM_CAFE_CINEMA_AND_NICKNAME_PERCEPTUAL_ADJUDICATION_20261125.md).
 
 This gives Phase 6 a concrete mechanism for Temari's social difficulty: not lack of desire for relation, but an unstable translation between desire and acceptable social form.
 
@@ -230,7 +245,7 @@ Its members do not solve difference. They discover procedures—competition, tea
 
 ### AV requests
 
-**P0:** `adv_event_001_main-02` — Lilja/Temari confrontation and Sumika's ventriloquized blunt line. Voice ownership, timing, and Temari's freeze/recovery would materially sharpen the social reading.
+**P0:** `adv_event_001_main-02` — Lilja/Temari confrontation and Sumika's ventriloquized blunt line. Delivery, timing, and Temari's freeze/recovery would materially sharpen the social reading. *(Narrowed 2026-11-15, GKM-SAA-272; the request formerly began "Voice ownership". A1 already settles ownership: the voice command after the L341 line labelled `リーリヤ？` is `sud_vo_adv_event_001_main-02_ssmk-018` with `actorId=ssmk` (L342), and Sumika admits the `アテレコ` at L378. The attribution to Sumika's dub is PRESERVED; the AV question now concerns delivery, timing and Temari's reaction.)*
 
 **P1:** `adv_event_001_main-05` — Temari's apology and `りーぴゃん` proposal. Delivery could discriminate between earnest overcorrection, deadpan experiment, and more self-conscious embarrassment.
 
@@ -271,7 +286,7 @@ Their friendship does not require psychological sameness.
 
 Ume's search for Misuzu is comic exaggeration, but it also supplies a clean early distinction between athletic capacity and idol skill. She races through the school, identifies Misuzu at extreme distance, and treats physical action as her default solution.
 
-That matters later in Event 005, when Sena cannot read Ume's idol talent but is astonished by the physical demonstrations that won the headmaster's supplementary-admission approval. Across the tranche, Ume's body is an obvious resource whose translation into “idol talent” remains uncertain.
+Event 005 later distinguishes athletic ability from the talent Sena is trying to assess. Ume says she demonstrated athletic skills at her reinterview, and Sena praises that ability. Ume’s reserve admission leaves the selection criterion open (adv_event_005_main-05 L353, L440–475, L534).
 
 This supports the Phase-3 distinction between **developmental potential** and conventional starting metrics.
 
@@ -314,13 +329,25 @@ That maps closely onto the later `receive → register → organize → answer` 
 
 ## 4.6 Misuzu's jealousy and the unnamed friend
 
-The final scene contains a high-value relationship locator. Misuzu is upset that her friend in Class 1-1 has apparently made close friends while remaining in conflict with Misuzu. She responds childishly and honestly: if that person is going to make friends, Misuzu will make many friends in Class 1-2 too.
+Misuzu says she resents seeing an unnamed friend make close friends while their own quarrel continues. She answers Hiro softly, then declares she will make plenty of friends in Class 2 herself. Hiro frames the retaliation with dry comments even as Misuzu states her hurt. The preceding Class 1 discussion informs the cross-source inference about Temari. The friend’s name and the class of those new friends remain unstated. [Recorded Event 002 exchange](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-unnamed-friend).
 
 Given the established Phase-3 Misuzu/Temari history, Temari's Class 1-1 membership, and the active quarrel state, **Temari is the leading identification of this unnamed friend**. However, Event 002 itself withholds the name. The identification should therefore remain an explicit analytical inference rather than be laundered into textual fact until cross-source confirmation is cited.
 
-Misuzu and Hiro decide to organize a class party partly to prove useful to China and Ume after causing trouble. China and Ume overhear, refuse exclusion, and turn the plan into the class's first collective task.
+**Cross-source confirmation — 2026-11-15 (GKM-SAA-106, STRENGTHEN).** The condition in the previous paragraph is now met with Source Lock 1.0 event locators. The identification is upgraded to **strongly supported by cross-event evidence; unnamed in Event 002**. Event 002 itself still withholds the name (`adv_event_002_main-05` L85–L101). The bearing evidence:
+
+- Event 005: Sena tells Tsubame and Rinami that SyngUp! disbanded through `仲違い`, that she can scout only one of its three members, and that she sets Temari aside (`adv_event_005_main-03` L145–L176).
+- Event 008: Temari names Misuzu and Rinha as the co-members absent from her stage (`adv_event_008_main-02` L99).
+- Event 010: Misuzu recalls middle-school Valentine exchanges within the unit and names `まりちゃん` (`adv_event_010_main-01` L164–L178).
+- Event 014: Misuzu addresses Temari as `まりちゃん`, and Temari says she knows Misuzu well (`adv_event_014_main-04` L463, L476).
+- Event 023: Temari says SyngUp!'s dissolution kept her from celebrating Misuzu's birthday the year before, and Misuzu speaks of their reconciliation (`adv_event_023_main-01` L250–L272).
+
+Limits: the identification remains a cross-event relational inference. Each event is C1 internally and C2 globally, and Event 002 could in principle mean another Class 1-1 member. The earlier formulation (v1.0) is the paragraph above.
+
+When Hiro asks why Misuzu confided in her alone, Misuzu says the pair have caused trouble for their class. With a new piano cue under the exchange, Hiro wants China and the others to see them do well because they are friends. Misuzu agrees and mentions Class 1’s gathering. Hiro starts suggesting the same as the attended interval ends. In the later script Ume and China ask to help, Misuzu proposes including everyone, and the four take on different jobs.
 
 ### Event 002 thesis
+
+**Guarded receiving for Hiro · 2026-12-03.** Q466 draws on existing guard 43/RA, already public for China. Hiro’s reassurance makes the low result a shared start, with a moment of comic disappointment at second from bottom. The after-news gasp at L233 is China and Hiro. The later L342 voiced answer about having fun is Ume and Hiro. Her written and practical entrance marks are separate from this overall rank. The Unit Story differs in who gives the Worst Three its name. [Guarded Hiro Q466](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q466-the-entrance-results-become-a-shared-start)
 
 > **Class 1-2 creates solidarity by making weakness, eccentricity, and social trouble survivable inside explicit friendship.**
 
@@ -328,7 +355,7 @@ This is not simply “the nice class” opposite the “competitive class.” Um
 
 ### AV requests
 
-**P0:** `adv_event_002_main-05` — Misuzu's `悔しい` / “that girl made close friends” passage. Tone and pacing would help distinguish wounded possessiveness, comic sulking, and deeper abandonment anxiety.
+**P0:** `adv_event_002_main-05` — Misuzu's `悔しい` / “that girl made close friends” passage. Tone and pacing would help distinguish wounded possessiveness, comic sulking, and deeper abandonment anxiety. The [Recorded Event 002 exchange](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-unnamed-friend) supports hurt and comic texture coexisting. The precise private motive remains open. The final joint agreement falls beyond attendance.
 
 **P1:** `adv_event_002_main-01` — Worst Three naming sequence. Useful for modeling how China, Hiro, and Ume assign sharply different affects to the same low-rank information.
 
@@ -351,6 +378,8 @@ She first admonishes Kotone for working too much. The concern is substantively g
 The same pattern intensifies with Sumika. Seeing Sumika work at a beach restaurant while other first-years may be training, Mao warns that three years disappear quickly and that Sumika may fall far behind Saki, Temari, and Lilja.
 
 Sumika refuses the implied jurisdiction: summer vacation is hers to spend.
+
+Sumika greets her seniors, explains her summer work and says she will cheer for them. After Mao’s initial disapproval and grave warning, Sumika voices a short nonlexical reaction, stalls, gives marked formal thanks and claims her own summer in brighter casual speech. Rinami addresses Mao first by name and then proposes leaving the busy worker before Mao completes her reply. Departing footsteps and Sumika’s solitary voiced sigh close the scene. The sigh has multiple possible causes. [Recorded first encounter at the restaurant](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-warning-at-the-beach-restaurant).
 
 The scene is valuable because **both characters are partly right**.
 
@@ -390,7 +419,7 @@ Rinami is not maternally soothing Mao back into passivity. She redirects profess
 
 ## 5.4 Sumika's “unseriousness” contains real obligation
 
-When Mao returns to the beach restaurant, she learns that Sumika is spending the summer there because the shop belongs to a relative whose health has failed. The restaurant has long supported the school's summer live. Closing it would damage an event the family and community care about, so Sumika is filling the labor gap.
+Mao asks about a photograph at the beach restaurant. Sumika says an older woman in her family owns the shop and has watched over Hatsuboshi students since the first Summer Live. After the woman collapsed, they discussed closing for the summer. She wanted to keep the shop open for the people looking forward to it. Sumika says she would miss it too and decided to help for the season.
 
 This materially revises any simple equation of “not training” with “avoidance.”
 
@@ -402,11 +431,11 @@ She also says that she treats customer-facing speech and posture as practice: se
 
 **REVISE:** strategic unseriousness is a defense against judgment, not a reliable indicator of low investment or low responsibility.
 
-**STRENGTHEN:** Sumika can convert an externally imposed practical duty into an internally useful performance laboratory.
+**STRENGTHEN:** Having chosen to help at the shop for the summer, Sumika asks whether practising her voice and bearing with customers can also count as a lesson.
 
 ## 5.5 Repair becomes collaboration
 
-Mao apologizes once she knows the facts. Sumika immediately recognizes that the original criticism came from concern and admits that she pushed back too hard.
+Mao apologizes for speaking insensitively before she knew why Sumika was at the shop. Sumika says she understood that Mao was worried, then apologizes for snapping back.
 
 The repair is notable for its symmetry. Neither person is required to become wholly wrong.
 
@@ -414,7 +443,7 @@ Later, when the restaurant becomes dangerously understaffed, Mao and Rinami spen
 
 This makes the event a particularly strong Mao text. Princehood becomes **portable social conduct**: taking responsibility, stepping into disorder, preserving another person's room to work, and then returning the scene to collective pleasure.
 
-It also prevents a moralizing reading of “real idol work” versus ordinary labor. The restaurant and the live become one festival ecology. Customers at the restaurant become live spectators; the live drives food sales; the sick grandmother watches the live remotely and is emotionally restored; Sumika's service labor makes the festival possible.
+The restaurant and the live both benefit. Rinami says the shop’s customers cheered, and Sumika credits the show with brisk ice-pop sales. Sumika also reports that her older relative watched the livestream, said the show cheered her, and expected to be able to return to the shop after discharge. Mao and Rinami hear this news from Sumika.
 
 ## 5.6 Sena's absence and competitive mercy
 
@@ -430,6 +459,8 @@ After the successful live Mao privately realizes that her last summer at Hatsubo
 
 That ending helps explain why “enjoy the festival” is not a lightweight lesson. For Mao, pleasure becomes an answer to time scarcity that performance results alone cannot solve.
 
+Mao's inward voice acknowledges a season she cannot repeat and says she enjoyed it. The shutter and subsequent outward exchange distinguish that reflection from Sumika’s account of taking a candid photograph and her separate group proposal. The countdown and later sharing have separate written locators. [Guarded care and summer adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MAO_CARE_AND_LAST_SUMMER_PERCEPTUAL_ADJUDICATION_20261125.md#maos-summer-and-sumikas-camera)
+
 ### Event 003 thesis
 
 > **Professional seriousness fails when it forgets what the profession is for.**
@@ -438,11 +469,11 @@ Mao begins by interpreting limited time as a reason to optimize harder. Rinami a
 
 ### AV requests
 
-**P0:** `adv_event_003_main-03` — Mao's self-critique, Sumika's explanation, apology, and reconciliation. Delivery is important for distinguishing pride wound from reflective responsibility.
+**P0:** `adv_event_003_main-03` — Mao's self-critique, Sumika's explanation, apology, and reconciliation. Delivery is important for distinguishing pride wound from reflective responsibility. The [Recorded reconciliation at the restaurant](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#repair-at-the-beach-restaurant) addresses the shop disclosure and apologies. Mao's separate earlier discussion with Rinami remains outside the recorded result.
 
 **P0:** `adv_event_003_main-05` — Mao's internal “last summer” passage. This is a major low-action affective state relevant to reconstruction of Mao outside competitive dialogue.
 
-**P1:** `adv_event_003_main-02` — Mao's first confrontation with Sumika, to compare senior/prince register under stress against the repaired state.
+**P1:** `adv_event_003_main-02` — Mao's first confrontation with Sumika, to compare senior/prince register under stress against the repaired state. The [Recorded first encounter at the restaurant](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-warning-at-the-beach-restaurant) distinguishes Mao’s warning, Sumika’s changes of register and Rinami’s two later interventions. The apology has its own window.
 
 ---
 
@@ -470,7 +501,7 @@ The scene should not be overread as secret romance or hidden favoritism. Its ana
 
 ## 6.3 Sumika deliberately loosens exclusivity
 
-When the group becomes separated in the crowd, Sumika and Temari eventually find the others but remain at a distance. Sumika explains that Lilja is becoming friends with Saki and Kotone without her, so she wants to watch rather than interrupt—even though she is a little jealous.
+When the group becomes separated in the crowd, Sumika and Temari eventually find the others but remain at a distance. Sumika explains that Lilja is becoming friends with Saki and Kotone without her, so she wants to watch rather than interrupt—though she later tells Saki that she might be a little jealous.
 
 This is a crucial refinement to the Lilja–Sumika relationship.
 
@@ -490,11 +521,13 @@ The developmental mechanism is therefore:
 
 > **recognize another person's seriousness → transfer competence → remove excuses → demand a real contest.**
 
-This pattern closely resembles Saki's broader generative rivalry, but here it appears in the smallest possible setting: a festival shooting game.
+This pattern closely resembles Saki's broader generative rivalry, but here it appears in the smallest possible setting: the festival’s shooting and ball-toss games, with distinct rounds and outcomes.
 
-Her care is also embodied and procedural. She checks whether Lilja rested and hydrated. She keeps teaching until Lilja can beat her.
+**Sumika’s distinct sideline answer — 2026-12-03.** In Event 004 part 04 L8–42 Sumika cheers Lilja, observes Lilja growing closer to Saki and proposes watching from farther away. Listeners distinguish her louder encouragement and a softer rising clause about worry over unchanged upbeat backing. Temari’s L14 prompt is her own. Sumika’s final in-guard turn notes the approaching result. The verification heard that turn complete and places Temari’s L43 after the cap. The prior Saki/Lilja performance claim begins later. None of this settles a single motive or the result of the contest. [Sumika’s guarded record](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#watching-lilja-from-the-sideline)
 
-That is why Lilja experiences the contest as care. She tells Kotone that she is happy because Saki keeps teaching her even though she repeatedly fails.
+Lilja is already out of breath when Saki gives her a passing mark. Saki later asks whether she has rested and had water, then shows her how to aim in the ball-toss game.
+
+Lilja tells Kotone she is glad Saki keeps teaching her through repeated failures. After Saki declares the first ball-toss round hers, Lilja asks to try again. Kotone suggests rejoining the others. Lilja wants to continue because she feels close to getting it. Saki ends the lesson and takes her on at full strength. Lilja declares she won that round and accepts another challenge from Saki.
 
 ### Claim transitions
 
@@ -527,7 +560,9 @@ From the edge of the scene Temari tells Sumika that Lilja has enough nerve that 
 
 Later Temari again yields to Lilja's invitation while verbally denying that Lilja has special leverage over her.
 
-The Event 001 relation has become a stable grammar: Lilja's quiet earnestness reaches Temari because it cannot easily be dismissed as status play. Temari may be hostile to soft social pressure, but she respects conviction.
+**Historical correction — HSCA-006 (REVISE).** In Event 001, Lilja gives her own reason for class cooperation before the line labeled `リーリヤ？`. Sumika identifies the aggressive line as her own `アテレコ`, and Temari then says Lilja's argument has a point. At the next gathering Temari attributes a harsher version to Lilja and adds `雑魚`. Sumika reinforces the impression, and Lilja denies the attribution. At the summer festival, Temari asks whether Lilja means to threaten her again. Sumika calls the impression a reusable tactic, and Lilja calls it a misunderstanding. The scenes establish both conviction and a comic misattribution. Temari's precise balance of apprehension, face-saving and play remains open to audiovisual review (`LOC-HSCA-006A`–`006D`).
+
+**Later echo in ordinary life — 2026-11-15 (GKM-SAA-206, STRENGTHEN; cross-reference).** In Support 3-0049 part 2, Temari again voices the image of Lilja as a harsh judge (`雑魚がって？`), and Lilja again denies saying it (`transcripts_raw/04_support_card_stories/support_series_3/story_0049/part_02.txt` L33, L40). The wording matches the harsher version Temari attributed to Lilja in Event 001 (`adv_event_001_main-05` L95, denied at L102), a version that Sumika's dub authored (`adv_event_001_main-02` L341–L378). Inference: the misattributed image persists into later ordinary life, and Lilja keeps disavowing it. Counterevidence: the support story makes no explicit callback to Event 001, and the shared word could be coincidental. Temari's projection may also reflect her own harsh inner standard, as the support reading suggests. The support object is C4 evidence; the proposed locator is `LOC-HSCA-006E`.
 
 ## 6.8 “Friend” versus “comrade”
 
@@ -552,11 +587,19 @@ Class 1-1's relational language remains combative even as its behavior becomes i
 
 ### AV requests
 
-**P0:** `adv_event_004_main-04` — Saki/Lilja repeated contest and teaching sequence, including Sumika/Temari observation. Facial and vocal transitions are central to distinguishing coercive pressure from mutually escalating play.
+**P0:** `adv_event_004_main-04` — Saki/Lilja repeated contest and teaching sequence, including Sumika/Temari observation. Facial and vocal transitions are central to distinguishing coercive pressure from mutually escalating play. The [Recorded festival rematch](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-coach-becomes-an-opponent) establishes Lilja’s decision to continue and Saki’s shift from teaching to opposing her. Sumika’s earlier turns remain outside the attendance window.
 
 **P1:** `adv_event_004_main-05` — Lilja's friendship wish, Saki's `仲間` answer, Sumika's jealousy admission, and Temari's reluctant participation.
 
 ---
+
+<a id="dec-festival-control"></a>
+
+## The expression that accompanies Temari’s agreement
+
+In the recording of Event 004 part 01, Temari wears a checked casual blazer, while Kotone wears a casual jacket and Saki, Sumika and Lilja wear school outfits. At about 51 s the script explicitly clears Temari’s upper-face shadow. At 160.5 s, when she says she will go too, the central image shows dark shading and short blue strokes under her eye. L279 activates the shadow. Neither of the two commands sets a cheek blush. Sumika hears another agreement to come to the festival and credits her use of Lilja’s appeal. Lilja calls it a misunderstanding. Temari’s expression complicates the easy success Sumika claims; it cannot settle everything Temari thought about attending.
+
+This is a later festival scene. The dubbed line in Event 001 has its own source, delivery and previously settled speaker attribution. [Event 004 recording](https://www.nicovideo.jp/watch/sm45316802?from=160) · [Costume assignments](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_004_main-01.txt#L2-L3) · [First shadow setting](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_004_main-01.txt#L92-L93) · [Agreement, second shadow setting and Lilja’s response](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_004_main-01.txt#L269-L292) · [Separate Event 001 guarded answer](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md)
 
 # 7. Event 005 — Sena's prototype agency and the politics of succession
 
@@ -570,7 +613,7 @@ Class 1-1's relational language remains combative even as its behavior becomes i
 
 Sena proposes that the current student council operate as a `疑似的なアイドル事務所`. She will recruit promising freshmen and personally produce them as possible successors.
 
-The institution permits the experiment—but under explicit constraints:
+Sena says the headmaster gave permission and describes explicit constraints:
 
 - an idol-course student acting as producer cannot contractually bind assigned idols;
 - she does not receive the full benefits available to Producer Course students;
@@ -580,15 +623,15 @@ The institution permits the experiment—but under explicit constraints:
 
 This is one of the tranche's most important institutional findings.
 
-It demonstrates that Producer Course privilege is not merely cultural prestige. It includes **formal powers and resource priority**. It also demonstrates that Hatsuboshi recognizes a conflict-of-role problem when an elite idol and student-council president attempts to accumulate production authority.
+The debate treats contracts and resource priority as substantive parts of the Producer Course’s jurisdiction. Sena’s report describes how the school proposes to manage her dual role. The guarded exchange establishes what she says, with later enforcement outside the evidence.
 
-The safeguards are imperfect—Tsubame and Rinami both regard the whole arrangement as questionably permissive—but they are real.
+Sena reports these conditions as the basis on which the headmaster allowed her plan. Tsubame first challenges whether Sena could beat her while tending to other idols. Rinami poses a separate courteous question about holding both roles. Tsubame later treats the restrictions as ordinary precautions and sharply returns to the issue of the president’s kinship with the headmaster and use of a special exception. The native R05 return hears all seven Tsubame turns. The quieter rising L148 leaves its affect open. Sena’s L258 throat-clear changes the subject, with L267 excluded. Her claimed authority and conditions are explicit, while actual enforcement and private intent remain open. [Guarded Tsubame adjudication](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 ### Institutional transitions
 
 - **STRENGTHEN:** the Producer Course is a distinct professional jurisdiction rather than just a label for “students who give advice.”
 - **PROMOTE:** contracts, institutional benefits, and facility access are concrete components of producer authority.
-- **STRENGTHEN:** Hatsuboshi can tolerate experimental cross-role production while imposing conflict-of-interest limits.
+- **STRENGTHEN:** Sena presents the experiment as permitted under stated conflict-of-role limits.
 - **OPEN:** how consistently these safeguards are enforced outside Sena's exceptional case.
 
 ## 7.2 Sena names the project: successor before rival
@@ -659,6 +702,14 @@ That sequence strongly suggests that her decision is relationally strategic, but
 
 **OPEN:** why the remaining-capacity question changes Misuzu's decision.
 
+**Bearing evidence — 2026-11-15 (GKM-SAA-106, OPEN retained).** The motive stays OPEN under Source Lock 1.0, but three locators bear on it.
+
+1. Before Sena approaches Misuzu, Sena tells Tsubame and Rinami that she can scout only one SyngUp! member and that it will not be Temari (`adv_event_005_main-03` L151–L176). Misuzu has no line in that exchange and is first addressed after a scene transition (L213–L262). The text therefore does not show that she knows of the remark.
+2. Misuzu's capacity question and decision follow: Sena says the structure can take `せいぜいあと数人`, and after a silence Misuzu joins (L402–L427).
+3. In Source Lock 1.1 Event 027, Misuzu again invites Temari onto the council, and Temari answers with an emphasized `また` (`adv_event_027_main-01` L130–L145). At the end Temari says she now understands why Misuzu accepted Sena's production, without stating the reason (`adv_event_027_main-05` L268–L273).
+
+Competing readings: Misuzu was keeping room for Temari; Misuzu's motive centred on Sena, which is one way to read Temari's Event 027 remark; or Misuzu simply preferred a small group or was uncertain. Event 027 is SL1.1 and later in local campaign continuity, so it cannot close a Source Lock 1.0 OPEN.
+
 ## 7.7 Sena versus Saki: mirror recognition through antagonism
 
 Sena's encounter with Saki is one of the most important scenes in the tranche.
@@ -667,18 +718,18 @@ Sena observes that Saki has grown significantly since the entrance ceremony, the
 
 Saki does not accept the senior's authority. She says that Sena's older public words once embodied the pride and ambition she admired in Hatsuboshi. The present Sena is therefore a disappointment. Saki then announces that she will destroy the supposedly unbreakable wall and become an example **for Sena**, replacing the example supplied by Sena's earlier self.
 
-After Saki leaves, Sena insults her talent and calls her reckless—while visibly, according to Rinami's dialogue, becoming more animated. Tsubame and Rinami both say Saki resembles Sena. Sena refuses to recruit her.
+After Saki leaves, Sena calls her reckless and says she can only look ahead. Rinami describes Sena as in good spirits. Sena says anger is making her chest burn. Tsubame says Saki shows promise and suggests scouting her. Sena refuses and rejects the successor category (L442–487).
 
 Her reason is decisive:
 
-> Saki is not a successor. She is an enemy/rival.
+Sena rules out Saki as her successor and calls her an enemy.
 
 This scene directly exposes the difference between two relational categories in Sena's early production project:
 
 - **successor** — someone Sena can cultivate from above;
 - **rival/enemy** — someone whose claim can answer Sena from the same competitive plane.
 
-Saki becomes valuable precisely because she refuses the first category.
+Saki says the present Sena is no model for her. Sena declines Tsubame’s suggestion to recruit Saki and calls Saki an enemy (adv_event_005_main-04 L367–416, L474–487).
 
 ### Claim transitions
 
@@ -689,17 +740,19 @@ Saki becomes valuable precisely because she refuses the first category.
 - **Saki — STRENGTHEN:** her “false genius” self-understanding is compatible with elite observers seeing real limits. Her development claim is not “I secretly have infinite natural talent” but “a limit is not entitled to final jurisdiction.”
 - **Saki/Sena — PROMOTE:** mirror rivalry is a major Phase-6 relationship edge.
 
-## 7.8 Ume defeats Sena's talent-reading eye by being unreadable
+**Guarded conversation.** Saki’s delivery gathers force as she moves from a judgment about the present Sena to her own promise to become an example. Her disappointment and the new challenge belong to the same address. Sena’s later decision about recruitment remains a separate exchange. Sena answers Saki directly, then gives Tsubame a crisp refusal and calls Saki an enemy in the officers’ exchange. Earlier Rinami observes that Sena looks pleased, while Sena gives anger as her account. The delivery supports a rivalry that can carry different affects in one encounter. Their balance remains open. [Guarded Event 005 and 024 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+## 7.8 Sena cannot assess Ume’s talent in their first encounter
 
 Sena looks for one more freshman who might develop fast enough for the summer H.I.F. She sees Ume running and immediately chases her.
 
-The crucial discovery is not that Sena sees enormous talent. It is that **Sena cannot read Ume at all**.
+Sena says she could not tell how much talent Ume had in this encounter. She calls it the first time this has happened (adv_event_005_main-05 L401–415).
 
-Ume is a supplementary admit. Her demonstrated qualification was extreme athletic capacity: inverted fingertip push-ups and acrobatics. Sena is astonished that someone with that body entered from the bottom of the selection system. Yet the thing that excites Sena is precisely that her usual eye fails.
+Ume says she was admitted from the reserve list. Tsubame treats that as evidence of lower current standing. Ume later recounts demonstrating her athletic ability at her second interview by doing handstand fingertip push-ups. Sena reacts with surprise. Earlier, Sena says she is excited and asks why (adv_event_005_main-05 L353, L368–394, L427, L440–475).
 
 This is a small but powerful epistemic wound in the early Sena model.
 
-If her talent-recognition skill were perfect, Ume would be only another high-potential asset. Instead Ume becomes a source of uncertainty—and uncertainty becomes exciting.
+Uncertainty and excitement coexist in Sena's account. That uncertainty itself interests her is a possible reading; she does not state the cause of her excitement.
 
 **STRENGTHEN:** Ume's development cannot be reduced to conventional idol parameters.
 
@@ -717,11 +770,13 @@ This gives a useful low-stakes reconstruction rule for Rinami: **soft delivery c
 
 **STRENGTHEN:** hospitality is compatible with boundary judgment and criticism.
 
+**Guarded appraisal and invitation.** Ume’s short first yes confirms her sister as the target. In the later exchange she reports her reserve admission and prior athletic display, then accepts Sena’s conditional council invitation. Each affirmative answers its immediate question. The exact samples and captions leave the rendering of the full athletic display unsettled. Sena’s unusually emphatic admission that she could not tell Ume’s talent is followed by her question about her own excitement. She later praises the reported athletic display and moves to a conditional offer. She describes having received a push toward recruitment. The cause of the earlier excitement and the earlier reserve-admission criterion remain open. [Guarded Event 005 and 024 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md)
+
 ## 7.10 Event 005 thesis
 
 > **Sena tries to reproduce the future vertically and discovers the most interesting people are those who resist being legible as successors.**
 
-China readily enters the inherited structure. Misuzu enters for reasons that remain partly opaque. Kotone resists possession. Saki rejects the successor relation so completely that Sena reclassifies her as a rival. Ume defeats the talent-recognition apparatus by being unreadable.
+China readily enters the inherited structure. Misuzu enters for reasons that remain partly opaque. Kotone resists possession. Saki challenges the present Sena as a model. Sena calls her an enemy. Sena reports that she could not assess Ume’s talent in this encounter.
 
 The story therefore does more than introduce a student council roster. It dramatizes the limit of succession as a model of development.
 
@@ -733,23 +788,27 @@ The story therefore does more than introduce a student council roster. It dramat
 
 **P1:** `adv_event_005_main-01` — Tsubame/Rinami responses to Sena's pseudo-agency plan; useful for institutional-role voice modeling.
 
+**Current scope (2026-11-26).** The requests above record the original selection. The scoped accepted answers are Hanami Saki P0 Q472, Juo Sena P0 Q472, Hanami Ume P0 Q473, Juo Sena P0 Q473. Other individual requests and readiness requirements retain their own dispositions. [Guarded Event 005 and 024 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md)
+
 ---
 
 # 8. Cross-event character-state audit
 
 Phase 4 should not silently rewrite the character cores. The following table records the first event-tranche transitions against current Phase-3 authority.
 
+> **2026-11-15 (owner policy, source-to-analysis audit GKM-SAA-104):** event deltas are now integrated into the character cores as dated, attributed additions; see each core's 'Phase-4/5 integration pointers' section.
+
 | character | Phase-4 transition | Events | current result |
 | --- | --- | --- | --- |
 | Hanami Saki | **STRENGTHEN** competitive relation; **STRENGTHEN** caregiving competence; **REVISE** rationality-as-complete-causal-explanation | 001, 004, 005 | contest is epistemology and pedagogy; care can be practical and nonintrusive; relational desire can outrun stated optimization logic |
-| Tsukimura Temari | **STRENGTHEN** professional severity; **REVISE** aloofness; **STRENGTHEN** distance-calibration problem | 001, 004 | wants relation more than surface hostility suggests; moves awkwardly from exclusion to high-intimacy proposals; respects conviction |
+| Tsukimura Temari | **STRENGTHEN** professional severity; **REVISE** aloofness; **STRENGTHEN** distance-calibration problem | 001, 004 | wants relation more than surface hostility suggests; moves awkwardly from exclusion to high-intimacy proposals; responds to conviction and misattributes Sumika's dubbed warning to Lilja (§6.7) |
 | Fujita Kotone | **STRENGTHEN** precarity; **STRENGTHEN** social reading/regulation; **STRENGTHEN** boundary defense | 001, 003, 004, 005-discussed | exhaustion is materially visible; she regulates peers without standing outside the group; poor status does not imply low talent |
 | Arimura Mao | **STRENGTHEN** senior/prince role as chosen action; **REVISE** care calibration under pressure | 003 | result anxiety can make care overreach, but she detects and repairs the error; princehood becomes practical service rather than static image |
 | Katsuragi Lilja | **STRENGTHEN** ambition, courage, and competitiveness; **STRENGTHEN** cultural-specific uncertainty | 001, 004 | fear coexists with explicit desire not to lose; she converts teaching into repeated self-authored attempts and expands beyond Sumika |
 | Kuramoto China | **STRENGTHEN** accurate weakness-awareness; **STRENGTHEN** receptive authority; **STRENGTHEN** inherited-legitimacy problem | 002, 005 | anxiety becomes steady practice; friendliness does not erase norm enforcement; elite endorsement precedes later stewardship questions |
 | Shinosawa Hiro | **STRENGTHEN** resistant-form model; **REJECT** selfish-failure-seeking simplification | 002 | wants personal hardship but explicitly dislikes harming friends through her weakness |
 | Himesaki Rinami | **STRENGTHEN** reversible hospitality; **STRENGTHEN** firm judgment inside soft register | 003, 005 | reframes performance around shared pleasure without denying ambition; politely challenges questionable institutional arrangements |
-| Shiun Sumika | **STRENGTHEN** social intelligence; **REVISE** nontraining as simple avoidance; **STRENGTHEN** nonpossessive handling of jealousy | 001, 003, 004 | engineers social connection, carries family/community labor, converts work into craft, and gives Lilja room to build independent relationships |
+| Shiun Sumika | **STRENGTHEN** social intelligence; **REVISE** nontraining as simple avoidance; **STRENGTHEN** nonpossessive handling of jealousy | 001, 003, 004 | engineers social connection and reinforces the dubbed-warning misunderstanding, carries family/community labor, converts work into craft, and gives Lilja room to build independent relationships |
 | Hanami Ume | **STRENGTHEN** reciprocal propulsion; **STRENGTHEN** body/metric distinction | 002, 005 | low starting rank becomes fuel; athletic capacity is obvious while idol potential remains epistemically open even to Sena |
 | Hataya Misuzu | **STRENGTHEN** low-tempo self-authorship and relational possessiveness; **OPEN** student-council motive | 002, 005 | gentle behavior coexists with notorious reputation, truancy, jealousy, care, and elite skill; remaining-capacity question needs later resolution |
 | Juo Sena | **STRENGTHEN** generative supremacy; **PROMOTE** successor/rival distinction; **REJECT** infallible talent-eye model | 005; 003 inference | pseudo-agency externalizes her succession project; Saki becomes rival instead of successor; Ume creates productive epistemic failure |
@@ -773,16 +832,16 @@ Event delta: singing contest turns recognized strength into Saki's unilateral de
 ### Sumika ↔ Lilja
 
 Early relation: preexisting high trust and intuitive emotional translation.  
-Event delta: Sumika converts Lilja's fear into group action, later deliberately remains outside Lilja's new social interaction despite jealousy.
+Event delta: Sumika converts Lilja's fear into group action, later deliberately remains outside Lilja's new social interaction while acknowledging possible jealousy.
 
-**State:** secure-enough attachment to permit differentiated social expansion; possession risk present as felt jealousy but not enacted enclosure.
+**State:** secure-enough attachment to permit differentiated social expansion; the later admission allows jealousy while the degree of any hurt remains open.
 
 ### Lilja ↔ Temari
 
 Early relation: fear versus professional contempt.  
-Event delta: Lilja's quiet counter-demand earns respect; Temari remembers her, changes policy, later treats Lilja as unusually persuasive and courageous.
+Event delta: Lilja's conviction supplies a reason to cooperate. Sumika's dub and Temari's attribution give Lilja extra leverage that Lilja herself disavows.
 
-**State:** conviction-based respect under persistent temperamental distance.
+**State:** respect for conviction mixed with an attribution error and persistent temperamental distance. Temari's exact delivery remains open (HSCA-006, §6.7).
 
 ### Saki ↔ Lilja
 
@@ -816,11 +875,14 @@ The class initially fears her reputation. China/Ume/Hiro convert fear into curio
 
 **State:** reputational outsider becoming ordinary friend through low-stakes acceptance.
 
-### Misuzu ↔ unnamed Class 1-1 friend
+### Misuzu ↔ unnamed friend
 
-**Evidence:** Misuzu is in an unresolved quarrel with a close friend in another class; she is hurt when that person makes new friends in Class 1-1.  
+**Evidence:** Misuzu remains in an unresolved quarrel with an unnamed friend and resents seeing that friend make close friends. Class 1 came up earlier in the conversation.
+
 **Inference:** Temari is the leading identification given established source history and class membership.  
 **Status:** keep name inference explicit until cross-source locator is attached.
+
+**Status update — 2026-11-15 (GKM-SAA-106, STRENGTHEN):** cross-source locators are now attached in §4.6 (Events 005, 008, 010, 014 and 023). The identification of Temari is strongly supported by cross-event evidence but remains unnamed in Event 002; keep the inference label.
 
 ## 9.3 Upperclassmen and juniors
 
@@ -870,15 +932,15 @@ Sena selects Misuzu as elite successor material; Misuzu joins only after checkin
 
 ### Sena ↔ Saki
 
-Sena tests Saki with a deterministic wall; Saki rejects the premise and turns the challenge back on Sena. Sena refuses to place her below herself as a successor and instead names her an enemy/rival.
+Sena tests Saki with a deterministic wall. Saki turns the challenge back on Sena and says the present Sena offers her no model. Tsubame suggests scouting Saki. Sena declines and calls Saki an enemy (adv_event_005_main-04 L367–416, L474–487).
 
 **State:** mirror rivalry / anti-succession relation. High priority for Phase 6.
 
 ### Sena ↔ Ume
 
-Sena cannot read Ume's talent in her usual way and experiences the uncertainty as excitement.
+Sena says this is her first encounter in which she cannot assess a person’s talent. She also says she feels excited and asks why. After Ume recounts the athletic demonstration from her reinterview, Sena praises her ability and offers to guide her if she joins the student council (adv_event_005_main-05 L401–427, L440–574).
 
-**State:** epistemic fascination plus experimental mentorship.
+**State:** uncertain initial assessment and an explicit offer of mentorship.
 
 ### Tsubame ↔ Kotone
 
@@ -964,7 +1026,7 @@ That is not universally benign—rivalry can still become coercive—but it expl
 Several scenes distinguish helping from possessing.
 
 - Saki aids exhausted Kotone without demanding her private story.
-- Sumika gives Lilja room to form new friendships despite jealousy.
+- Sumika gives Lilja room to form new friendships while acknowledging possible jealousy.
 - Rinami reframes Mao without deciding Mao's ambition for her.
 - Tsubame protects Kotone's confidential history.
 - Mao's error with Sumika occurs precisely when concern becomes presumed jurisdiction; repair requires restoring Sumika's authorship.
@@ -1002,7 +1064,7 @@ At the same time, characters modify those mechanisms:
 - Sumika invents a bonding intervention.
 - Class 1-2 copies and transforms it.
 - Sena redesigns the student council into a pseudo-agency.
-- Saki refuses Sena's succession model and forces a rival model into view.
+- Saki challenges the present Sena as a model. Tsubame suggests scouting Saki. Sena declines and identifies Saki as an enemy.
 
 Institution and character are mutually productive.
 
@@ -1108,7 +1170,7 @@ The tranche produces few outright Phase-3 rejections, but it does reject several
    Her jealousy is overt even though the delivery remains soft.
 
 7. **REJECT:** Sena's talent eye is infallible.  
-   Ume is explicitly unreadable to her, and the failure increases rather than decreases interest.
+   Sena describes her first failed assessment of this kind in her encounter with Ume. She separately reports excitement and asks why.
 
 8. **REVISE:** Class cohesion should not be measured by absence of argument.  
    Class 1-1 becomes more functional while remaining argumentative.
@@ -1119,6 +1181,8 @@ The tranche produces few outright Phase-3 rejections, but it does reject several
 10. **OPEN:** Misuzu's reason for asking about remaining student-council capacity.  
     The source invites a relational inference but does not complete it here.
 
+    *2026-11-15 (GKM-SAA-106):* still OPEN. Bearing evidence and competing readings are recorded in §7.6.
+
 ---
 
 # 14. Audiovisual verification queue from Events 001–005
@@ -1127,7 +1191,7 @@ No new AV claim is asserted in this document. These are retrieval targets create
 
 | priority | source | target | question |
 | --- | --- | --- | --- |
-| P0 | `adv_event_001_main-02` | Lilja–Temari confrontation / Sumika ad-lib | How do hesitation, imitation, silence, and Temari's recovery distribute agency in the scene? |
+| P0 | `adv_event_001_main-02` | Lilja–Temari confrontation / Sumika ad-lib | How do hesitation, imitation, silence, and Temari's recovery distribute agency in the scene? *(2026-11-15, GKM-SAA-272: speaker ownership is settled in A1 by L342 `actorId=ssmk` and the L378 `アテレコ` admission; ask about delivery, timing and Temari's reaction only.)* |
 | P1 | `adv_event_001_main-05` | Temari apology / `りーぴゃん` | Earnest overcorrection, deadpan proposal, embarrassment, or mixed state? |
 | P0 | `adv_event_002_main-05` | Misuzu jealousy about unnamed friend | How much is comic sulking versus genuine attachment distress? |
 | P1 | `adv_event_002_main-01` | Worst Three formation | Contrast China anxiety, Hiro delight, Ume propulsion in performed affect. |
@@ -1189,15 +1253,15 @@ The following findings should be promoted into mutable cumulative infrastructure
 Promote:
 
 - Saki: competition-as-pedagogy; bounded care for Kotone; Sena wall confrontation.
-- Temari: nickname/intimacy overcorrection; respect for Lilja conviction.
+- Temari: nickname/intimacy overcorrection; respect for Lilja's conviction and the leverage of Sumika's dubbed warning (§6.7).
 - Kotone: visible overwork plus class-level social regulation.
 - Mao: senior-care overreach → self-correction → collaborative repair.
 - Lilja: explicit early competitiveness; cross-cultural festival uncertainty; competitive mentorship with Saki.
 - China: Worst Three low-rank state; practice-as-answer-to-anxiety.
 - Hiro: friends create a prosocial boundary around desired difficulty.
 - Rinami: festival/audience reframe; institutional critique inside soft register.
-- Sumika: family service obligation; deliberate nonpossessive handling of jealousy.
-- Ume: Worst Three identity; body/talent distinction; unreadability to Sena.
+- Sumika: family service obligation; deliberate nonpossessive response to a friendship she says she might envy.
+- Ume: Worst Three identity; athletic ability and idol talent; Sena’s unresolved initial assessment.
 - Misuzu: early Class 1-2 reputation gap; jealous friend state; student-council motive OPEN.
 - Sena: pseudo-agency successor project; Saki rival reclassification; Ume epistemic failure.
 - Tsubame: Kotone confidentiality; role-bounded skepticism of Sena.
@@ -1265,7 +1329,7 @@ The biggest corrections are not new secret backstories. They are **mechanisms**:
 - China answers anxiety through governed practice and social responsibility.
 - Hiro's appetite for difficulty stops where it would make friends pay for her pleasure.
 - Rinami can criticize institutions without abandoning warmth.
-- Sumika can feel jealousy without enclosing Lilja and can choose obligation without advertising it as seriousness.
+- Sumika can voice possible jealousy without enclosing Lilja and can choose obligation without advertising it as seriousness.
 - Ume turns low rank into propulsion while remaining difficult for elite measurement to interpret.
 - Misuzu's softness comfortably contains truancy, possessiveness, competence, and care.
 - Sena's successor project becomes most generative when people refuse to remain successors.
@@ -1282,3 +1346,9 @@ That proposition should remain provisional until Events 006–021+ and the suppo
 `GKM_EVENTS_006_012_DEEP_READING.md`
 
 Do not begin it by assuming the relational grammar of Events 001–005 is universal. Its job is to look for confirmation, new mechanisms, and counterexamples.
+
+## Guarded China source correction and reception — 2026-12-03
+
+**STRENGTHEN** — Event 002 part 01, RA/Q466. China welcomes the chance to make friends, says aloud that she feared her grades might leave her alone, uses last place as a comic boast and promises to work hard. L112 is her addressed self-report. L233 carries China and Hiro, while L342 carries Ume and Hiro. China’s insistence at L355–367 follows their answer. The handset does not establish readable rankings or a discrete tap, and exact decay and later standings remain open.
+
+[Exact guarded evidence](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Heinrich’s own judgment of the Empire’s treatment of children born with disabilities remains unclear. As enforcement of the Inferior Genes Exclusion Act weakened, his survival through severe illness still depended on the resources his social position afforded him. That inequality is apparent in his life. His resentment at how little he could do with that life does not establish whether he endorsed or condemned the policy.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "No specific arrangement for Heinrich’s continued care can be attributed to the Church leaders by the time of the 799 discussion on Earth. The Church saw how to exploit his isolation by offering him a sense of historical purpose. That interest in him leaves open whether the leaders provided a caregiver, paid for treatment or undertook any continuing responsibility for his health.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic session and workspace instructions and the assignment were visible. No other responses or outside analysis were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and both questions in full. Searched all thirteen analyses for Heinrich, surname variants, disability, eugenics, medical care and Church activity. Closely read the relevant passages on the chronology, the old law, class and survival, recruitment and illness, including surrounding context. Other sections were searched only.",
+    "recall": "I recognized the title and character names. No unprovided episode or answer came to mind or informed either judgment.",
+    "runtime": "GPT-6, reasoning effort unknown.",
+    "limits": "none"
+  }
+}

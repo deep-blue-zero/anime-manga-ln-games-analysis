@@ -4,12 +4,12 @@ artifact_type: ledger
 scope: V2 cumulative anime-native character state and microbehavior; later supplementary evidence added only with source-class provenance
 generation: V2
 status: canonical
-source_boundary: SHORT01; A1 anime-native evidence through TV E01-E13 + Friends Short 01 only
+source_boundary: TV E01-E13 and Friends Shorts 01–06; A1 only
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable: true
-current_sequential_boundary: SHORT01
+current_sequential_boundary: SHORT06
 e01_acoustic_performance_backfill: complete
 e02_acoustic_performance_pass: complete
 e03_acoustic_performance_pass: complete
@@ -29,6 +29,39 @@ perceptual_voice_audition_state: unverified
 
 # Lycoris Recoil Character State and Microbehavior Ledger
 
+## Attributable TV audiovisual corrections
+
+Apply these retrospective qualifications when using the historical observations below. The [TV claim matrix](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/CLAIM_MATRIX.md) gives the Japanese, frame and measurement routes.
+
+| Earlier record | Current use after TV reconciliation |
+|---|---|
+| `TAK-MB-E01-001/004/005`, `TAK-OPS-RISK-01` | REVISE. Takina trusts her competence in both situations. Erika explicitly asks her teammates to fire despite her presence under an immediate threat. Saori has no comparable choice about the risk Takina creates. Apply the lack-of-negotiation modifier specifically to the latter episode of conduct. |
+| `CHI-MB-E11-002`, `E11-VIS-010` | REVISE. Chisato interposes her satchel to cover Yoshimatsu. Visible impacts at 19:06.20/.84 land on the bag. Her protective choice is well supported. A bodily strike or wound is unestablished. |
+| `YOS-MB-E12-001`, `NEG-E12-CHI-001` | DOWNGRADE the claim of certain physical custody inside Yoshimatsu's body. Takina locates the heart in the case on her information, then Yoshimatsu shows a scar and says it is in his chest (C0104–10). Chisato refuses survival on the terms he presents. E13 confirms delivery of the heart without depicting extraction. |
+| `CHI-MB-E13-001`, `CHI-LIFE-01` | REVISE. E12’s exterior cut, Chisato aiming and Yoshimatsu’s wound strongly support her intervention for Takina. The intended wound severity remains open. In E13 C0082, Majima compares Chisato with Takina as a shooter. His line cannot identify ammunition. Chisato retains ethical discrimination under pressure. |
+| `TAK-MB-E13-003`, `E13-VIS-007` | REVISE the island reunion’s action order. Takina turns toward the rustle and makes the first visible discharge at 16:07.675. The later obscured shots do not establish her ammunition or a general change in her ethics. See the [dated Q14 decision](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/VERIFIER_RETURN_20261122.md). |
+
+The [23 November source recheck](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_20261123.md) qualifies the E04 and E12 actor evidence below. For NEG-E04-TAK-001, Takina volunteers a favorable appraisal in an exchange with Chisato. The pendant is the strongest referent. Her stated karinto preference and other choices independently rebut preference absence. For KUS-MB-E12-002 and NEG-E12-DA-001, Itadori orders withdrawal and Kusunoki resumes command afterward. CHI-MB-E12-005 can use Chisato’s presence and earlier conduct. C0420 and E12-AUD-017 do not establish her purported institutional challenge or delivery. The E13 farewell supplies viewer knowledge through Mika’s reading and Yoshimatsu’s voice-over. Chisato’s scene establishes her receipt of the outer greeting and charm and what Takina tells her.
+
+The [23 November audit recheck](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/AUDIT_RECHECK_20261123.md) corrects the speakers behind several rows below. TAK-MB-E06-004 and E06-AUD-003 rest on E06 C0318–0320, which are Mizuki's lines. The selected mixed cue is attributable to Mizuki, and Takina's first response is the practical question at C0322. CHI-MB-E10-004, CHI-DISTRIBUTE-HERO-01 and NEG-E10-REL-001 rest partly on E10 C0440–0441, which Mika speaks to Chisato while naming Takina and Fuki as his pupils. Those lines cannot show Chisato entrusting the tower to them. Her refusal to abandon Yoshimatsu and her direct search for an answer keep their own locators. TAK-MB-E11-004 cites E11 C0430 as Takina's, but the line is Majima's dismissal of her. In TAK-MB-SHORT01-002 the yakitori idea had already been proposed and refused before Takina raises it (Short 01 C031–0032); no line names the first proposer. CHI-SOC-INIT-01 loses its E01 C0237 support until a listener settles the speaker. Chisato's E12 retrieval is of her own bag, and the reason she names is the charm Takina gave her in E08 (E08 C0419–0424, E12 C0471–0473).
+
+For E06, the [E05/E06/E08 attribution recheck](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_E05_E06_E08.md) corrects the current speaker assignments. Majima asks Robota whether he understands the objective at C0098. In C0319–0320 Mizuki names Takina’s dismissal. Takina asks whether the footage is complete and, after Kurumi’s separate C0450 apology, owns the firing decision and requests continued cooperation. E06-AUD-003 preserves its original mixed-cue measurement. The revised speaker assignment removes that cue as evidence of Takina’s delivery.
+
+The [owner listening return](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/OWNER_LISTENING_RETURN_20261123.md#speaker-and-wording-dispositions) supplies the later attribution for CHI-SOC-INIT-01. Chisato introduces Takina to the children at E01 C0237. E06 C0448 is Chisato’s interjection after Mizuki’s urging, distinct from the earlier Mizuki mixed-audio window and from Kurumi’s apology. Takina’s E12 C0115 reaction to Yoshimatsu’s offer is attributable to her on the same listening return.
+
+### 19 December 2026 · Who acts and what changes
+
+The [Japanese TV recheck](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_20261219.md) governs these uses of the rows below. The earlier observations and confidence ratings stay at their original boundary.
+
+| Current route | Evidence to carry forward |
+| --- | --- |
+| `CHI-MB-E10-001` | **Preserve** closing the shop and wanting to free the others’ time. **Revise** the portrait’s stronger assignment claim. Mizuki proposes the Vancouver visit. Kurumi decides to leave Japan. Chisato suggests Germany (C0030–0050). See also [the different obligations in E03, E06 and E08](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_20261219.md#ordinary-commitments). |
+| `TAK-MB-E10-001/002/003` | **Preserve** the threat, the personal lead and coercion of a surviving prisoner. “Killing too many” at C0127 credibly invokes the E01 warehouse deaths (C0215–0217), without a personal count. Kusunoki names Majima as the target (E10 C0174). A defensive catch becomes control of a subdued man. The name Alan precedes the wrench and Takina releases the arm before drawing her own conclusion (C0132–0139). The order supplies no warrant for that injury. |
+| `CHI-MB-E12-002/003`, `CHI-LIFE-01` | **Strengthen** the protective shot. Having refused Yoshimatsu’s life, Chisato strikes and binds Himegama. Yoshimatsu fires at the hanging Takina. Chisato calls for him to stop, shoots, checks the wound, wants him to live and protects the departure. A likely live load and immediate need leave her exact aim and intended injury open (C0084–0091, C0109–0117, C0131–0178). |
+| `TAK-MB-E12-002/003`, `CHI-IDENTITY-CONTINUITY-01` | **Open** order during the ceiling cut (C0119). **Strengthen** subsequent action. Takina sends Chisato on at C0153, later fires after Yoshimatsu and Himegama, demands release and fires again while held at 10:10.026. No hit, desired wound, killing or extraction established. C0186 follows the empty weapon. Both women still value life together (C0190–0197). |
+| `TAK-MB-E13-002`, `TAK-PROTECT-INIT-01` | **Revise** the attack. Takina has Fuki’s agreement, shoots at door hardware, enters, calls and catches Chisato with lines (C0074–0081, C0217, C0228–0231, C0245–0246). Withdraw the attack on Majima here. |
+| `CHI-MB-E13-001`, `CHI-LIFE-01` | **Downgrade** what discrimination proves here. Chisato has reason to fear the countdown and is pinned at gunpoint. She pulls Majima over the edge with her and fires toward his head on cracking glass. Serious risk to both is foreseeable. A plan to kill, knowledge of rescue and control of lethality are unproved. His survival cannot verify her ammunition (C0207–0251, C0289). |
+
 ## 1. Responsibility
 
 This is the canonical cumulative home for V2 character-state snapshots and atomic behavioral observations that support reusable reconstruction.
@@ -47,32 +80,33 @@ This ledger answers:
 
 # 2. Current boundary
 
-`SHORT01`
+`SHORT06_SOURCE_NATIVE_FREEZE`
 
-The ledger is now prospectively bounded through TV E01-E13 plus Friends Short 01. No Short 02-06 or supplementary narrative evidence is admitted. V1 conclusions remain revision/comparison input only, not observational evidence.
+TV E01–E13 and Friends Shorts 01–06 supply the A1 evidence. The registry below identifies the latest applicable unit or TV carry-forward for each character. See MB-SHORT02 through MB-SHORT06 in section 5 and the Short 06 snapshot in section 6. V1 is a retrospective comparison; supplementary narratives belong outside this ledger’s A1 state.
 
 ---
 
 # 3. Character registry
 
-| ID | Character | V2 reconstruction tier at initialization | Current V2 state |
-|---|---|---|---|
-| CHI | Nishikigi Chisato | Full target | `SHORT01_CONTEXTUAL_ROLE_CORRECTION_EXTENDED` |
-| TAK | Inoue Takina | Full target | `SHORT01_CIVILIAN_OPTIMIZATION_EXTENDED` |
-| FUK | Harukawa Fuki | Strong bounded target | `E12_INDEPENDENT_JUDGMENT_EXTENDED` |
-| ERI | Janome Erika | Domain-limited unless evidence expands | `E12_ROLE_REPAIR_EXTENDED` |
-| KUR | Kurumi | Strong bounded target | `SHORT01_SOCIAL_MEMBERSHIP_EXTENDED` |
-| MIK | Mika | Strong bounded target | `SHORT01_CAFE_CAREGIVER_EXTENDED` |
-| MIZ | Nakahara Mizuki | Strong bounded target | `SHORT01_ORDINARY_SOCIAL_EXTENDED` |
-| KUS | Kusunoki | Domain-limited unless evidence expands | `E12_SELECTIVE_SUBVERSION_EXTENDED` |
-| SAK | Otome Sakura | Domain-limited unless evidence expands | `E07_BOUNDED_EXTENDED` |
-| MAJ | Majima | Adversarial/ideological target; mundane scope unknown | `E12_CLIFFHANGER_REENTRY_EXTENDED` |
-| YOS | Shinji Yoshimatsu | Relationship/ideological target; general scope unknown | `E12_SELF_SACRIFICIAL_TELEOLOGY_EXTENDED` |
-| HIG | Himegama | Domain-limited Alan/proxy target | `E09_PROXY_BODILY_COERCION_EXTENDED` |
+| ID | Character | V2 reconstruction tier at initialization | Earlier registry entry | Current A1 state through Short 06 |
+|---|---|---|---|---|
+| CHI | Nishikigi Chisato | Full target | `SHORT01_CONTEXTUAL_ROLE_CORRECTION_EXTENDED` | S02/03/04/06. Takes work on a no-kill condition, presses a menu idea, joins unannounced play and repairs Takina’s cover. |
+| TAK | Inoue Takina | Full target | `SHORT01_CIVILIAN_OPTIMIZATION_EXTENDED` | S02/03/04/05/06. Claims her own travel interest, vetoes a recipe, demands compensation, privately tries red and speaks literally to the fans. CP4-004 remains untested by the shorts. |
+| FUK | Harukawa Fuki | Strong bounded target | `E12_INDEPENDENT_JUDGMENT_EXTENDED` | S05/06. Claims institutional lodging rights, reserves her own uniform, changes manner with Mika and tells Erika they are leaving. |
+| ERI | Janome Erika | Domain-limited unless evidence expands | `E12_ROLE_REPAIR_EXTENDED` | S06 C074–79. Voices a preference to stay despite Fuki’s veto. Earlier repair with Takina remains grounded in E11–12. |
+| KUR | Kurumi | Strong bounded target | `SHORT01_SOCIAL_MEMBERSHIP_EXTENDED` | S03/04/06. Gives her own response to the dessert, appears as a monitor whose whereabouts become disputed, and proposes themed business and a game. |
+| MIK | Mika | Strong bounded target | `SHORT01_CAFE_CAREGIVER_EXTENDED` | S04/05/06. Plays to the camera, serves Fuki and dresses for the trip. His E13 withholding remains the crisis evidence. |
+| MIZ | Nakahara Mizuki | Strong bounded target | `SHORT01_ORDINARY_SOCIAL_EXTENDED` | S03/04/06. Remembers a price ruling, participates in the prank and dresses for vacation. These observations give little leverage on private romantic choices. |
+| KUS | Kusunoki | Domain-limited unless evidence expands | `E12_SELECTIVE_SUBVERSION_EXTENDED` | S02. Presses for attention by phone. E12–13 still supply the evidence about selective institutional cooperation. |
+| SAK | Otome Sakura | Domain-limited unless evidence expands | `E07_BOUNDED_EXTENDED` | S05. Pursues access to the uniform and witnesses the fitting; her later response occurs under constraint. In S06 her absence is discussed. |
+| MAJ | Majima | Adversarial/ideological target; mundane scope unknown | `E12_CLIFFHANGER_REENTRY_EXTENDED` | E13 snapshot. Survives the confrontation and remains an independent counterforce. The shorts supply no new decision by him. |
+| YOS | Shinji Yoshimatsu | Relationship/ideological target; general scope unknown | `E12_SELF_SACRIFICIAL_TELEOLOGY_EXTENDED` | E13 reports his death after armed confrontation. E12 scar, testimony and later receipt of the heart do not establish its intervening location or transfer mechanics. |
+| HIG | Himegama | Domain-limited Alan/proxy target | `E09_PROXY_BODILY_COERCION_EXTENDED` | TV E09–13 observations cover her role in coercion and protection of Yoshimatsu. The shorts add no independent test of her motives. |
 
 Tier labels are analytical workload expectations, not personality claims.
 
 ---
+
 
 # 4. Atomic observation schema
 
@@ -282,9 +316,9 @@ The E04 claim/locator layer already carried `E04-AUD-001`–`013`; this compact 
 | `TAK-MB-E06-003` | household janken + 22:19-22:36 | TAK | recurring game structurally disadvantages her and mechanism becomes legible | identifies the predictive mechanism, later removes the standard opening and wins the cohabitation wager | `TAK-SYSTEM-ADAPT-01` | HIGH |
 | `KUR-MB-E06-001` | café/investigation | KUR | ordinary group participation overlaps DA/Lycoris targeting investigation | remains game/café participant while penetrating DA data, tracing leaked imagery, confessing causal involvement, and immediately helping identify Majima | ordinary+technical+repair recurrence | HIGH |
 | `CHI-MB-E06-003` | 05:40-06:15 | CHI | Mika reports DA will not share extreme-secret information | mocks institutional secrecy and accepts Kurumi's unauthorized retrieval rather than choosing simple DA obedience or rejection | `CHI-INST-CHALLENGE-01` | HIGH |
-| `MAJ-MB-E06-001` | 05:30-07:30 | MAJ | Robota asks whether Majima's objective is understood | dismisses ordinary pawns, defines DA as target (`そのＤＡとやらを ぶっ潰す`), and frames 26 dead comrades through a balance ledger | `MAJ-BALANCE-01` | HIGH |
+| `MAJ-MB-E06-001` | 05:30-07:30 | MAJ | Majima asks whether Robota understands his objective (C0098–0100) | confirms the answer, names DA as target (`そのＤＡとやらを ぶっ潰す`) and reports 26 dead comrades through a balance ledger | `MAJ-BALANCE-01` | HIGH |
 | `YOS-MB-E06-001` | Robota/Himegama intercut | YOS | Majima lacks spontaneous interest in Chisato | boss-directed additional objective is relayed through Himegama; Robota is told to keep trying and later manufactures Majima interest using Chisato footage | `YOS-PROXY-COERCE-01` | STRONG_INFERENCE |
-| `TAK-MB-E06-004` | 14:55-15:27 | TAK | Kurumi confesses her contracted DA hack and the resulting leak is tied to Takina's transfer | spikes in activation while naming guns/terrorists/dismissal, but later refuses to transfer authorship of her firing decision to Kurumi | `TAK-FAIL-ACCOUNT-01` | HIGH |
+| `TAK-MB-E06-004` | 14:55-15:27 | TAK | Kurumi’s contracted hack is linked to Takina’s transfer; Mizuki names Takina’s dismissal | Takina asks if this is all the footage (C0322). Her later decision and repair request are indexed separately at TAK-MB-E06-006. | `TAK-FAIL-ACCOUNT-01` | HIGH |
 | `CHI-MB-E06-004` | 18:20-20:12 | CHI | Majima ambushes and severely threatens her | continues rubber/nonlethal fire despite injury and Majima's explicit live-round taunt | `CHI-LIFE-01` | HIGH |
 | `CHI-MB-E06-005` | Majima fight + 22:08-22:18 | CHI | visually hostile fight conditions produce unusual injury | evasion advantage degrades when visual preparatory cues are compromised; post-fight Takina explicitly identifies eyes as weakness | `CHI-DODGE-VIS-01` | HIGH |
 | `TAK-MB-E06-005` | 18:55-20:10 | TAK | Kurumi locates badly pressured Chisato | rapidly mobilizes to rescue; precise distant fire produces explicit attacker report `脚が！`; later calls `弾切れです！` | `TAK-PROTECT-INIT-01`; `TAK-FORCE-DISCRIM-01` | MODERATE-HIGH |
@@ -296,7 +330,7 @@ The E04 claim/locator layer already carried `E04-AUD-001`–`013`; this compact 
 |---|---|---|---|---|
 | `E06-AUD-001` | Takina `安全が確保されるまで 24時間 一緒にいます` | RMS ~-26.4 dBFS; median F0 ~259 Hz; p10~223 / p90~337 | protective cohabitation initiative is activated but remains far below later threat/play peaks | Layer C `UNVERIFIED` |
 | `E06-AUD-002` | Takina `可能性はゼロじゃありません` | RMS ~-28.1 dBFS; median F0 ~238 Hz; p10~215 / p90~275 | controlled risk assessment baseline | Layer C `UNVERIFIED` |
-| `E06-AUD-003` | Takina `たきなはクビになりました` | RMS ~-22.1 dBFS; median F0 ~535 Hz; p10~375 / p90~658 | causal confrontation produces major activation without proving a specific heard emotion | Layer C `UNVERIFIED` |
+| `E06-AUD-003` | Mizuki, strongly attributed; `たきなはクビになりました` | mixed-cue RMS ~-22.1 dBFS; estimated median F0 ~535 Hz; p10~375 / p90~658 | dismissal claim in the group confrontation; excludes inference about Takina’s activation from this cue | Layer C `UNVERIFIED` |
 | `E06-AUD-004` | Takina `とりあえず 組事務所へ向かいます！` | RMS ~-23.3 dBFS; median F0 ~375 Hz | partner-threat mobilization expands Layer B above routine speech | Layer C `UNVERIFIED` |
 | `E06-AUD-005` | Takina `千束のポンチョとスマホが！` | RMS ~-21.0 dBFS; median F0 ~410 Hz | urgent Chisato-specific threat state strongly activated | Layer C `UNVERIFIED` |
 | `E06-AUD-006` | Takina `弾切れです！` | very short/mixed; RMS ~-17.1 dBFS; rough median F0 ~458 Hz | supportive evidence for high combat activation; pitch treated cautiously | Layer C `UNVERIFIED` |
@@ -477,6 +511,35 @@ Representative Layer-B routes: `E13-AUD-001`-`025`. Takina shows extreme Chisato
 
 Representative Layer-B routes: `SHORT01-AUD-001`-`013`. Takina's business/profit statements can remain controlled while the safe `来年焼き鳥やりますか！` proposal expands strongly; Chisato's chase and Kurumi's heckling are also highly activated. Safe commerce/play therefore supplies another independent counterexample to threat-exclusive or semantically monotonic acoustic activation. Layer C remains `UNVERIFIED`.
 
+
+## Character state · Short 02
+
+**MB-SHORT02**. Takina’s formal telephone self-identification and private admission of excitement (C041–59) belong to the same planning situation. Chisato articulates her no-kill condition inside routine institutional contact (C035–36). Kusunoki’s insistence on attention exposes the limits of remote authority. [Source and intervals](../02%20Sequential%20Readings/Anime/LYCORIS_RECOIL_SHORT02_DEEP_READING.md).
+
+
+## Character state · Short 03
+
+**MB-SHORT03**. Takina originates a new menu and keeps her price veto through C077–81. Chisato recognizes Takina’s film reference and seeks an old idea book. Mizuki can be both judge and keeper of café cost history. Kurumi supplies the last comic comparison. [Source and intervals](../02%20Sequential%20Readings/Anime/LYCORIS_RECOIL_SHORT03_DEEP_READING.md).
+
+
+## Character state · Short 04
+
+**MB-SHORT04**. Takina revises a visual judgment about Mizuki and retains her demand for compensation even under a successful scare. Kurumi’s role as monitor is represented in the experience, then disputed by the others. Mika can perform for a camera as well as impose a noise limit. [Source and intervals](../02%20Sequential%20Readings/Anime/LYCORIS_RECOIL_SHORT04_DEEP_READING.md).
+
+
+## Character state · Short 05
+
+**MB-SHORT05**. Fuki’s institutional claim and deference to Mika appear minutes apart. Takina can both defend uniform boundaries and privately try red. Sakura’s aspiration and information advantage put her under pressure when she witnesses Takina. [Source and intervals](../02%20Sequential%20Readings/Anime/LYCORIS_RECOIL_SHORT05_DEEP_READING.md).
+
+
+## Retrospective qualification after all six shorts
+
+Takina initiates a café menu problem and vetoes a costly recipe in Short 03. Her friends’ milk spit-take occurs at the sight of the fruit. Short 05’s matched hanger strengthens the inference that Takina privately tries the red garment associated with Chisato. The transfer stays offscreen. Fuki’s change of register in front of Mika is well located, while equally high estimates during irritation elsewhere prevent reading pitch alone as romantic proof. In Short 06 Mika’s paper fan punctuates the encounter before the later saucer gag. His holiday costume shows a choice about this outing. His feelings about prior TV events remain unresolved. [Evidence and intervals](../07%20Evidence%20and%20Indexes/Shorts%20Audiovisual%20Reconciliation/COVERAGE_AND_OPEN_ITEMS.md).
+
+## Character state · Short 06
+
+**MB-SHORT06**. Chisato rapidly repairs a disclosure and sees a genuine public-image problem. Takina’s literal register can function as unusually persuasive cover in an audience already expecting role-play. Erika expresses a wish to stay, Fuki decides to leave, and Mika participates in the holiday on his own terms. [Source and intervals](../02%20Sequential%20Readings/Anime/LYCORIS_RECOIL_SHORT06_DEEP_READING.md).
+
 # 6. Character-state snapshots
 
 | Snapshot | Character | Source horizon | Stable observations at this boundary | Active state/development notes | Major unknowns |
@@ -574,6 +637,9 @@ Representative Layer-B routes: `SHORT01-AUD-001`-`013`. Takina's business/profit
 | SHORT01 | TAK | TV E01-E13 + Short01 | independently runs supply logistics, proposes repeated profitable civilian events and yakitori expansion, while carrying substantial concealed armament in the same ordinary setting | TV endpoint is validated in mundane form: competence acquires civilian/commercial objects without operational identity disappearing | later shorts must test breadth beyond commerce and weapon-readiness context |
 | SHORT01 | CHI | TV E01-E13 + Short01 | works seasonal service, recognizes Takina's initiative, and challenges armed over-read of mundane context through playful physical correction rather than devaluing competence | role/context boundary remains active in ordinary life | broader low-stakes invitation/refusal tests remain open |
 | SHORT01 | MIK/MIZ/KUR | TV E01-E13 + Short01 | food/cafe regulation, drinking/karaoke and heckling respectively operate as ordinary social roles | ensemble membership continues to exceed security/technical utility | technical/operational dual-role recurrence remains for later shorts |
+| SHORT06 | CHI / TAK | TV E01–E13 and Shorts 01–06 | Shared travel plans coexist with separate appetite for the trip, a menu veto and disputed permission for play. | MB-SHORT02–06. Ordinary work and leisure expand the tested states. | Strong person-specific care by Takina through practical acts remains untested in these six shorts. |
+| SHORT06 | FUK / SAK / ERI | Same A1 horizon | Fuki reserves her clothing; Sakura’s witness response is constrained; Erika asks to stay. | MB-SHORT05/06. Peer, host and supervisory authority differ by scene. | Romance, career intent and free assent where pressure is present remain unestablished. |
+| SHORT06 | MIK / MIZ / KUR / KUS | Same A1 horizon | Service, play, clothing, judgment and remote orders are separately observable. | MB-SHORT02–06. E13 still governs crisis conduct. | The final S04 figure and private reactions to Mika remain bounded. |
 
 # 7. Candidate-policy staging
 
@@ -806,5 +872,14 @@ After every episode/short:
 ---
 
 # 12. Current authority statement
+
+Current release-order boundary: **SHORT06**. See the per-unit Short records above. The source-native forecasts and tests are recorded in the prospective register. Supplementary narrative evidence is outside the current A1 boundary.
+
+### Short 01 historical closeout
+
+
+
+
+
 
 At `SHORT01_OUTBOUND_FREEZE`, this ledger is the canonical cumulative A1 character-state authority through TV E01-E13 plus Friends Short 01. Short 01 independently validates settled mundane Takina: financial/logistical precision now generates civilian initiative and business planning while high armament readiness and concise baseline speech persist. Chisato's ordinary correction targets context/role overreach rather than competence itself. Mika, Mizuki and Kurumi retain ordinary social/caregiving functions beyond operational utility. `SHORT01-AUD-001`-`013` further strengthen state-conditioned, semantically non-monotonic performance bandwidth; Layer C remains `UNVERIFIED`. Short 02-06 and all supplementary narrative evidence remain inadmissible until opened prospectively.

@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Mecklinger",
+      "answer": "The reader gives the detail too much weight. Mecklinger’s interest in preserving history makes him a plausible observer of individual episodes. Those seeing Reinhard daily aboard ship could notice a fever interrupting his duties yet miss a gradual decline because each day offered so little contrast with the last. Comparing observations across the voyage could make the cumulative change clear in retrospect. How much Mecklinger himself recognized then remains uncertain without his assessment at the time.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent with automatic general and workspace instructions and a detached assignment. No other analytical context used.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched all thirteen supplied analyses for names and variants, Heinessen, the flagship, symptoms, illness and personal records. Closely read the relevant sections on Mecklinger, the final campaign, Reinhard’s fevers and the limits of retrospective testimony.",
+    "recall": "Recognized the title and names. No separate memory of the voyage or answer came to mind, and no outside events informed the response.",
+    "runtime": "GPT-6 as identified in the instructions. Reasoning effort unknown.",
+    "limits": "The analyses do not supply Mecklinger’s specific shipboard account or the contents and dates of his health records. The effect of repeated observation is an inference."
+  }
+}

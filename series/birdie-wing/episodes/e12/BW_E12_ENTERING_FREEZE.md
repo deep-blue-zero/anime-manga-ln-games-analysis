@@ -1,0 +1,59 @@
+---
+title: "Birdie Wing — BW-E12 Entering Freeze"
+artifact_id: BW_E12_ENTERING_FREEZE
+artifact_type: episode_entering_freeze
+series: birdie-wing
+episode: BW-E12
+season_alias: S01E12
+version: "1.0"
+status: canonical
+authority_generation: BW-INITIAL
+authority_scope: "Immutable pre-exposure knowledge state and prospective forecasts entering BW-E12"
+source_boundary: "BW-E01–BW-E11 (S01E01–S01E11) admitted"
+created: 2026-12-12
+last_updated: 2026-12-12
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+do_not_use_as_literary_evidence: true
+---
+
+# Birdie Wing — BW-E12 Entering Freeze
+
+**Freeze status:** Frozen prior to any inspection of `BW-E12` frames, contact sheets, dialogue cues, subtitles, audio, video, or episode title strings.
+
+## 1. Entering authority and exposure boundary
+
+- **Preceding committed high-water mark:** `BW-E11` (`S01E11`, `『雑草がどんなに伸びても 太陽には届かない』`) accepted, validated (`PASS: phase=current snapshot=INDEX paths=13489`), and committed (`981ada426`) across [BW_E11_DEEP_READING.md](../e11/BW_E11_DEEP_READING.md), [BW_E11_CHECKPOINT.md](../e11/BW_E11_CHECKPOINT.md), and all cumulative ledgers.
+- **Principal analyst exposure:** `Gemini 4 Neon with Extra High reasoning` (`Gemini 4 Neon (XHigh)`). **Zero exposure** to `BW-E12`–`BW-E25` frames, contact sheets, dialogue cues, subtitle bodies, episode titles (all non-ASCII characters in `S01E12` technical metadata were programmatically masked prior to reading), synopses, audio, or previews, and zero exposure to the excluded historical `S01E01` review.
+- **Planned independent participants:** Two freshly spawned isolated subagent contexts (`bw_independent_specialist` and `bw_critical_reviewer`, `Model: inherit`; per-subagent reasoning effort unexposed), scoped strictly to committed `BW-E01`–`BW-E11` state + `BW-E12` witness strictly `<= 00:23:39.80` (`1419.80 s`), enforcing **100% programmatic preview quarantine** of live MKV `Preview` chapter `1420.002`–`1431.015 s` (`4` live `次回予告` cues `C0356`–`C0359` stripped; `6` live preview frames `000845`–`000851` and overlapping contact sheets `contact_sheet_030.jpg` [Tiles `17`–`20`] & `contact_sheet_031.jpg` strictly excluded and replaced by a programmatically built `16`-tile `safe_sheet_030.jpg` covering only safe frames `idx=580`–`595` `<= 00:23:34.220`), explicit RTX 3080 Ti CUDA High-10 probe + logged batched CPU decode / GPU `h264_nvenc` preview workflow, `100%` continuous spoken-audio audit + padded `48 kHz` lossless stereo WAVs + high-fps bursts, and two-stage blind-first critical review (`blind_order_achieved: true`).
+
+## 2. Pre-admission witness binding (`BW-E12-W01`)
+
+Verified solely from masked `S01E12` technical preparation metadata, numeric bundle/frame index checks, and `ffprobe` prior to opening any narrative layer:
+
+| Field | Verified value |
+| --- | --- |
+| Canonical episode / alias | `BW-E12` / `S01E12` |
+| Witness ID / source filename | `BW-E12-W01` / `Birdie Wing - S01E12.mkv` (IrizaRaws Blu-ray-derived stream-copied softsubbed working MKV) |
+| Duration / container size | `1431.015 s` (`00:23:51.015` — includes live `11.013 s` MKV `Preview` chapter `1420.002`–`1431.015 s` / `00:23:40.002`–`00:23:51.015`, strictly quarantined across all 3 roles; narrative chapters: `Intro` `0.000`–`93.010 s`, `OP` `93.010`–`182.975 s`, `Part A` `182.975`–`722.972 s`, `Part B` `722.972`–`1420.002 s`) / `1,239,138,231` bytes |
+| Video stream | Stream 0: H.264 **`High 10`** (`yuv420p10le`, 10-bit), `1920x1080`, `23.976 fps`; packet hash `SHA256=e43e651ebf3c4ba8812350d18a374f0de0ffd81cd42429d5132100f3d9e8292f` *(expected RTX 3080 Ti NVDEC High-10 CPU-decode fallback + GPU `h264_nvenc` preview encode; explicitly logged per call)* |
+| Selected audio stream | Stream 1: Japanese `Main FLAC 2.0`, `48000 Hz`, stereo (source audio stream index `1`; commentary excluded); packet hash `SHA256=a44fadaecc043f01684cc4766b92f52e4f723c1613f00a9afa65c809b46c19a1` |
+| Subtitle provenance & clock transform | Jimaku original Japanese SRT (entry `6978`, `359` retained cues, `0` dropped outside video; **`4` live `次回予告` cues `C0356`–`C0359` `00:23:40.230`–`00:23:48.900` stripped programmatically → `355` safe cues `C0001`–`C0355` `<= 00:23:38.530`**); 2-segment piecewise alignment onto Blu-ray main clock: `offset = 0.0 s` for `source_start < 194.294 s`, `offset = -10.0 s` for `source_start >= 194.294 s` (Blu-ray Part A chapter cut `182.975 s`), verified across `7` distributed Whisper sample windows (`25s: +0.031s [11]`, `210s: -10.190s [14]`, `450s: -9.910s [10]`, `690s: -9.322s [6]`, `930s: -9.685s [14]`, `1180s: -9.786s [3]`, `1325s: -10.355s [5]`); sample-based timing check, not manual per-cue wording certification |
+| Bundle derivative (`BW-E12-B01`) | `602` total kept `1920x1080` JPG frames (`596` safe frames `idx=000`–`595` `<= 00:23:34.220` + **`6` live preview frames `000845`–`000851` `>= 00:23:40.000` strictly quarantined**); `31` raw contact sheets (**`contact_sheet_001.jpg`–`029.jpg` safe; `contact_sheet_030.jpg` [contains preview Tiles `17`–`20`] & `contact_sheet_031.jpg` strictly quarantined**, replaced by programmatically generated `16`-tile `safe_sheet_030.jpg` covering only safe frames `idx=580`–`595`); `359`-row `dialogue_index` (no paired English), stream-copied complete Japanese stereo FLAC |
+| Shared source clock | Prepared MKV main timeline `00:00:00.000`–`00:23:51.015` (narrative inspection strictly bounded `<= 00:23:39.80` / `1419.80 s`) |
+
+## 3. Entering state summary (carried forward strictly from `BW-E01`–`BW-E11`)
+
+- **Official Raiō Doubles Pair Locked & Eve's National Eligibility Cleared (`BW-AC-021`–`022`, `BW-CT-017`–`019`, `BW-CL-0022`, `CL-0028`):** After carding `60` (`-12`, incl. Par-3 H14 bogey `4`) against Kantō runner-up **Hitomi Satō**, **Aoi Amawashi** visited her maternal grandfather **Gōzō Amawashi (`天鷲剛三`)**, who revealed **Seira Amawashi** created the **`全日本高校女子ゴルフ ダブルス選手権`** (held **`来月`**, format still `OPEN`) specifically to market Aoi (`万が一にも負けは許されん`). **Amane Shinjō** nominated Eve to Gōzō as the sole winning partner while sanitizing her name (`イヴァンジェリン・Ｆ・キミシマ`, omitting `Aleon`/Nafrece dossier; neither Gōzō nor absent Seira demonstrates awareness that `Kimishima = Eve Aleon`). Across a `3`-day `公欠` camp at **Athena Golf Course** (near Route `139` / Mt. Fuji foothills) with new flagship Athena clubs (`᾿Αθηνᾶ`), **Captain Kinue Jingūji** (aggravated anatomical LEFT medial epicondylitis / `ゴルフ肘`) tested Eve through plugged bunkers (`脱出のイエロー・バレット` reprise from `BW-E04` → `6`/`12 fps` verified non-carom direct hole-out; `5/7` Bullet colors unchanged) and a floodlit Par-4 1-hole match (won `1 UP` by Eve's fairway hole-out Eagle `2`), before formally **retiring as a competitive player** due to recurrence risk while remaining **non-playing Student Captain** (re-donning her left-arm sling back at Raiō). **Coach Reiya Amuro** named **Aoi + Eve** as Raiō's official Doubles pair, silenced Haruka's protest/club skepticism via a public 1-hole showcase (`BW-CT-019`) where Eve's `Blue Bullet` outdrove Aoi's `48`-inch driver (`ドラコン` win reversing `BW-E01` distance hierarchy; Eve `"ひやひやバーディ"`, Aoi `ニアピン` claim, halved hole inferred), and left Amane worrying `こんなペアで… うまくやれるのかしら`.
+- **Amuro ↔ Kazuhiko Hodaka (`一彦`) bombshell & rival field (`BW-CL-0027`, `BW-PS-064`, `PS-068`):** Alone under the full moon after embracing retiring Kinue, Amuro spoke dry aloud addressing **Kazuhiko Hodaka (`一彦`)** with intimate **`僕`** (`一彦 僕は人でなしだよ / あの子を勝たせたいために 彼女に無理をさせてしまった / それでも どうしても あの子を勝たせたい / そのためなら 僕は…`), immediately before phoning Gōzō as formal **`私`**. National rivals profiled ahead of next month's Championship: **Shizuoka Kōran** (**Kaoruko Iijima** [`イン・ザ・ゾーン`, covert `アデュー` backchannel with Amuro] & **Kuyō Iseshiba** [`サーチ・ザ・ライン`]) and **`灘南体育女子` (`なだみなみ たいいくじょし` / `なだなん`)** (**Mizuho Himekawa** [defending All-Japan Women's Amateur champion] & **Kaede Oikawa**).
+- **Carryover open questions:** (1) What is the official Doubles format of next month's **`全日本高校女子ゴルフ ダブルス選手権`**, and how will Eve & Aoi perform together as partners against `香蘭` and `灘南`? (2) Will **Seira Amawashi** or **Gōzō** discover `Evangeline F. Kimishima = Eve Aleon`? (3) What past bond links **Reiya Amuro** to **Kazuhiko Hodaka (`一彦`)** (and what is Kazuhiko's current status), and what connects Amuro to **Kaoruko Iijima**? (4) Unchanged carryovers: Aoi's `48`-in driver under MLR G-10, Eve's unremembered Japanese fluency (`BW-CL-0021`), `KIMISHIMA`/`F.`/pre-amnesia fire origins, Rose Aleon's post-gunshot status (`BW-E08`), Catherine's hitmen, Leo Millafoden's `ある男`/`確かめたかった`/`眠っているもの`, remaining `2` of `7` Rainbow Bullet colors (`5/7` named), and `Arios = 13`.
+
+## 4. Prospective forecasts (frozen pre-exposure)
+
+| Forecast ID | Prediction | Confidence | What would disconfirm it |
+| --- | --- | --- | --- |
+| `BW-E12-FC-01` | `BW-E12` opens the **`全日本高校女子ゴルフ ダブルス選手権`** (or depicts Eve & Aoi's arrival/registration and opening-round play), explicitly disclosing the tournament's **Doubles competition format** (e.g., Foursomes / Alternate Shot, Four-ball / Best Ball, or a multi-stage hybrid) AND depicting **Eve & Aoi playing together as official partners on the tournament course** against rival schools. | High | `BW-E12` does not begin the `全日本高校女子ゴルフ ダブルス選手権` (or neither discloses the Doubles competition format nor depicts Eve and Aoi playing together as partners in the tournament). |
+| `BW-E12-FC-02` | `BW-E12` depicts concrete **Doubles-partnership friction or coordination tension** between Eve's aggressive solo revolver golf and Aoi's style (following Amane's `BW-E11 C0311`–`C0312` warning `こんなペアで… うまくやれるのかしら`), involving at least ONE of: (a) **on-course tactical disagreement, shot-order/rhythm disruption, or scoring trouble** between Eve and Aoi (or between caddies **Ichina** and **Amane**), OR (b) a **consequential tactical breakthrough / cooperative adjustment** (such as syncing reads, adapting shot selection to a partner's lie, or overcoming a rival trap together). | High | `BW-E12` depicts zero on-course Doubles-partnership friction, caddie-coordination tension, or cooperative tactical adjustment between Eve and Aoi. |
+| `BW-E12-FC-03` | `BW-E12` depicts consequential **in-tournament competitive confrontation or direct match/scoring clash** involving Eve & Aoi against **at least ONE established Japanese rival doubles pair** — specifically **`香蘭女子校`** (**Kaoruko Iijima & Kuyō Iseshiba**) OR **`灘南体育女子`** (**Mizuho Himekawa & Kaede Oikawa**) — including at least ONE rival demonstrating a signature golf skill, tactical trap, or scoreboard lead that puts Raiō under real pressure. | Medium | `BW-E12` depicts zero in-tournament clash or direct competitive pressure from either `香蘭` (Kaoruko/Kuyō) or `灘南` (Mizuho/Kaede). |
+| `BW-E12-FC-04` | `BW-E12` advances **at least ONE major institutional, longitudinal-mystery, or technical thread**: (a) **Seira Amawashi** (or **Gōzō Amawashi**) encountering or reacting to **`Evangeline F. Kimishima`** (testing whether they realize she is blacklisted `Eve Aleon`, or testing Amane's omission), (b) concrete new disclosure on **Coach Reiya Amuro's past tie to `穂鷹一彦` (`一彦`)** or his **`アデュー` backchannel with Kaoruko Iijima**, (c) unveiling a **6th Rainbow Bullet color** (beyond `Blue/Red/Green/Yellow/Purple`), a **combined Eve–Aoi doubles technique**, or an official rules ruling on Aoi's **`48`-inch driver**, OR (d) a concrete update on **Nafrece/amnesia carryovers** (Eve's Japanese fluency/`KIMISHIMA`/pre-amnesia origins, Leo Millafoden, Rose Aleon, or Catherine's hitmen). | Medium | `BW-E12` shows zero Seira/Gōzō identity confrontation or reaction, zero new disclosure on Amuro–Kazuhiko or Amuro–Kaoruko, zero 6th Rainbow Bullet / combined doubles technique / `48`-in rules ruling, and zero Nafrece/amnesia/fluency updates. |

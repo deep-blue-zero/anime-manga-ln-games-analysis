@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Bucock",
+      "answer": "Islands’s candor and energy could earn him a fresh hearing. Bucock is fair even when his tongue is sharp. When Lobos proved unreachable, Bucock put his crews’ lives first. He would likely weigh how well Islands addressed the fleet’s practical needs separately from his willingness to admit fault. Without knowing what business they settled or how Bucock reacted as Islands left, I can’t tell whether Bucock came to trust his judgment or simply respected his effort.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic workspace and operating instructions were visible. No outside analytical context was used.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_BUCOCK.md"
+    ],
+    "inspection": "Read the instructions, question and complete analytical text closely. Searched for name variants, the chairman, Fezzan and the relevant period.",
+    "recall": "I recognized the title and character names. No unprovided episode details or answer came to mind or informed my response.",
+    "runtime": "Codex based on GPT-6. Effort unknown.",
+    "limits": "none"
+  }
+}

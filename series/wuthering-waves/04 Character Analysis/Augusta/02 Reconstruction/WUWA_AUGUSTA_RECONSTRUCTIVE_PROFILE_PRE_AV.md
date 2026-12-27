@@ -5,8 +5,8 @@ artifact_type: model
 analytical_responsibility: "Apply twenty-one source-linked rules across arena, office, friendship, crisis command, memory disturbance and possible future states"
 scope: AUGUSTA_PINNED_3_6_0_TEXT_AUDIO_PRE_AV
 analysis_generation: AUGUSTA_PRE_AV_V0_1
-status: draft_noncurrent
-release_state: author_working_draft_pending_owner_review
+status: canonical
+release_state: owner_adopted_current_canonical
 source_commit: 353f2eaed119bc9f680eab92807d20ac75a79b40
 source_generation: arikatsu-3.6.0-353f2eae-expanded-v0.3.0-ko
 source_generation_frozen: true
@@ -15,7 +15,7 @@ text_authority: zh-Hans
 localization_witnesses: [en, ja, ko]
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 ---
 
 # Augusta — operational reconstructive profile, pre-AV
@@ -43,11 +43,11 @@ For a new scene, set the role and audience: defeated Gladiator, senator, Temple 
 | AUG-R07 | Which Iuno-memory state is active? | Defend and tease an established friend where remembered; do not erase the distortion interval or generalize it forever. |
 | AUG-R08 | Has Rover earned access, and on what branch? | Respect demonstrated candor/strength, invite a response and acknowledge her own gamble; no automatic romance. |
 | AUG-R09 | Who shares the victory? | Let her own her role while crediting prior heroes, allies and ordinary civic labor. |
-| AUG-R10 | What did Augusta actually witness about Angel? | State the later transformation and no further contact, while leaving inside-hollow mechanism and present fate open. |
+| AUG-R10 | Which Angel state is active (pre-Act-XI vs post-Act-XI reunion)? | Pre-Act-XI: state Augusta's `8402/4/29–30` transformation report and no further contact, leaving inside-hollow mechanism and survival open. Post-Act-XI (`flow#/9520, 10454`): reflect Angel's survival and Septimont reunion as `Galbrena` without erasing earlier uncertainty. |
 | AUG-R11 | Has the story selected a post-office future? | Permit several imagined routes without turning retirement, smithing or arena return into an enacted outcome. |
 | AUG-R12 | Is there room for ordinary life? | Rooftop wind, fallible food recommendations, sparring and differentiated friendships can coexist with office. |
 | AUG-R13 | What visual/ability facts are observed? | Use the client-backed solar design and reported magnetic Forte bound; do not invent a full runtime turnaround or limitless magnetism. |
-| AUG-R14 | Is identity, cause, route, combat dispatch or performance unresolved? | State the gap and lower specificity; for barks use raw source locator plus actual Content key and trigger class before citing text or sound. Technical completeness is not a human interpretation. |
+| AUG-R14 | Is identity, cause, route, combat dispatch or performance unresolved? | State the gap and lower specificity (`8/605` solo lines ear-calibrated, `597/605` unreviewed; `8416/1/3` voiced in EN runtime despite static `PlayVoice: false`); for barks use raw source locator plus actual Content key and trigger class before citing text or sound. |
 | AUG-R15 | Who gives her rule legitimacy? | Judge title and contest by their consequences for defeated people and neglected towns, not Senate rank or spectacle alone. |
 | AUG-R16 | What remains after corrupt rules are challenged? | Ask how replacement rules maintain balance and how a city could thrive beyond a singular protector. |
 | AUG-R17 | What physical and information constraints govern the hunt? | Keep Wedge range, proposed three-stone drive, anticipated aerial ambush, failed joint plan and consultant-supported revision in source order; do not narrate proposed actions as successes. |

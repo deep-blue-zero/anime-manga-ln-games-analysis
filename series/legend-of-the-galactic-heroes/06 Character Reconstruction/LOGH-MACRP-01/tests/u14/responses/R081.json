@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Whether Greenhill helped secure the appointment is undetermined. His seniority and familiarity with Yang at a family dinner make a personal approach conceivable. Neither shows that he recommended Frederica or influenced whoever chose the aide. His later, mistaken expectation that Yang would relieve her tells us little about how she got the post. The missing link is Greenhill’s part, if any, in the original selection.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "I’d expect Greenhill to cut the speculation short with a calm, firm reminder that trading suspicions could turn his officers against one another. He checks their anger even when Bucock challenges him and insists they treat Bucock courteously. That makes restraining his own camp a stronger inference than any verdict on the leak. Whether he privately believed someone had warned Trunicht or pursued an inquiry remains open.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic general operating and workspace instructions were visible. Only the assigned packet, question and supplied material informed the judgments.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_DWIGHT_GREENHILL.md"
+    ],
+    "inspection": "Read the packet and both questions fully. Searched the sole analytical file for names, variants and role terms and read it in full, including the relationship limits, conduct in council and gaps.",
+    "recall": "Recognized the title and character names. No specific unprovided events or answers came to mind or informed the responses.",
+    "runtime": "GPT-6 as identified in the session instructions. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

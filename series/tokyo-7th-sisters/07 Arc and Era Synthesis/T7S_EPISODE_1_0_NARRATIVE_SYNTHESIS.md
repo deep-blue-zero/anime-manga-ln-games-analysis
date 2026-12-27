@@ -4,7 +4,7 @@ artifact_id: T7S_EPISODE_1_0_NARRATIVE_SYNTHESIS
 artifact_type: arc_era_narrative_synthesis
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.0"
+version: "1.5"
 status: canonical
 scope: "Native Main family layer 200030 / EPISODE 1.0"
 block_ids:
@@ -36,7 +36,7 @@ retrospective_annotations: true
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
 created: 2026-09-10
-last_updated: 2026-09-10
+last_updated: 2026-12-13
 ---
 
 # Tokyo 7th Sisters — Episode 1.0 narrative synthesis
@@ -49,37 +49,41 @@ EPISODE 1.0 is a complete bounded formation story. It begins after Seven Sisters
 
 That achievement is ethically unstable. Coney—canonically spelled **Coney Rokusaki**, while literal Japanese dialogue uses `六咲コニー`—repeatedly perceives hidden or unarticulated possibility with extraordinary accuracy. She also converts perception into assumed authority through deception, surveillance, forced performance, hidden recording, rigged selection, public streaming, costume pressure, and wager logic. The Player alternates between resistance and participation. Peers gradually develop a vocabulary of boundaries and practical care, but Episode 1.0 never shows a durable procedure capable of constraining managerial overreach. The group becomes more capable faster than it becomes governable.
 
-This synthesis integrates the eleven bounded readings and their reconciled causal/entity/claim ledgers. It does not replace their episode-level reconstruction. The admitted unit contains exactly 91 Main episodes, 4,285 primary pages/logs, 4,068 text records, 217 command-only pages, 2,968 native voice references, and eleven authored choice groups with every branch retained. Static visual composites were reconstructed for selected characters at verified native face offsets. Representative voice files were resolved and byte-verified but not listened to. Nearly every recruitment performance is elided; no technical singing, choreography, acoustic affect, or music claim is load-bearing here.
+This synthesis integrates the eleven bounded readings and their reconciled causal/entity/claim ledgers. It does not replace their episode-level reconstruction. The admitted unit contains exactly 91 Main episodes, 4,285 primary pages/logs, 4,068 text records, 217 command-only pages, 2,968 native voice references, and eleven authored choice groups with every branch retained. Static visual composites were reconstructed for selected characters at verified native face offsets. At first publication the representative voices had been matched and verified by hash alone. For the subsequent listening scope see the [prologue audit](../09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md), the [Haru audit](../09%20Audits%20and%20Manifests/T7S_B0002_FIDELITY_AUDIT.md), the [Musubi audit](../09%20Audits%20and%20Manifests/T7S_B0003_FIDELITY_AUDIT.md), the [Rona audit](../09%20Audits%20and%20Manifests/T7S_B0004_FIDELITY_AUDIT.md), the [Hime audit](../09%20Audits%20and%20Manifests/T7S_B0005_FIDELITY_AUDIT.md) and the [calibration](../09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md). Nearly every recruitment performance is elided; no technical singing, choreography, acoustic affect, or music claim is load-bearing here.
 
 ## 1. Causal reconstruction
 
 ### 1.1 The opening converts succession from replication into responsibility
 
-The opening presents Seven Sisters' last live as monumental, then relocates the Player to an ordinary, underused HakoSta two years later. The first manager reports an idol ice age, appoints the Player as successor without prior consent, introduces Coney, transfers a supposedly special HoloCom, and leaves. The Player initially insists that a second Seven Sisters cannot be made. Coney agrees with the impossibility of copying them and redirects the task toward an idol form that belongs to the present. His acceptance is therefore not confidence that the old summit can be reproduced; it is willingness to work without that guarantee. [`EV-B0001-001`–`006`; `CL-B0001-001`–`008`]
+The Player has been replaying Seven Sisters' last live at an underused HakoSta. The first manager dates the dissolution two years back. He reports an idol ice age, appoints the Player as successor without prior consent, introduces Coney as the new head's support, transfers a supposedly special HoloCom and leaves. The Player insists that a second Seven Sisters cannot be made. Coney agrees and proposes an idol form that belongs to the present. He reconsiders before the menu. One answer affirms abundant love if love is all she means. On the other path an admission of doubt leads to a promise to try and a personal pledge of help. Both paths give them a joint answer to the first manager. Coney's final invitation to scout receives no answer here. [`EV-B0001-001`–`006`, `CL-B0001-001`–`013`]
 
 This distinction becomes the line's regulating principle. The old unit remains an origin, aspiration, memory, and concealed personal history. It is never a production template that can simply be reapplied.
 
 ### 1.2 Haru separates loved practice from the institution that harmed her
 
-Haru arrives as a cleaner who says she hates idols. Her prior history explains why: an unauthorized audition application, intense work, a failed debut, and her belief that the aftermath harmed her younger brother. Coney deceives her into singing and stages identity pressure around Nicole. The Player, however, objects to fraud, makes the cleaner-only offer real, discloses the situation, and asks what Haru wants. Her brother later says his school withdrawal was his own problem and urges her to sing. Haru chooses Nanasta while retaining cleaner identity. [`EV-B0002-001`–`009`; `THREAD-0004`]
+Haru wants a cleaning job. She knows what it is to have a career chosen for her. Her brother entered her for an audition without permission. After a failed debut she believes she has brought trouble on him. Now the Player asks her to sing and Coney invokes the contract. The Player objects to the pressure, but it is Haru who gives her two duties a name and sets a limit on what the job can mean. She declines recruitment and leaves with a cleaning place still open. In the park she puts her wish into words, supports a child already defending a wish of her own and promises to keep trying too. Haru comes back to apply. Her brother appears after the audition to dispute her blame and pass her. She accepts the Player's invitation after he has warned her how little work they may have. There is one job she can already see needs doing. She volunteers to clean. [B0002, both paths and the limits of the testimony](../09%20Audits%20and%20Manifests/T7S_B0002_FIDELITY_AUDIT.md) · `EV-B0002-001`–`009` and `THREAD-0004`.
 
-The first recruitment establishes a pattern that later chapters repeatedly test: desire can survive an exploitative institution, but later consent does not authorize the method that exposed it.
+A desire can survive the institution that put it to use. Haru's yes matters because she has been allowed to say no and go. It cannot authorize the earlier pressure.
 
-### 1.3 Musubi moves from approval-managed perfection to chosen plurality
+### 1.3 Musubi answers a friend
 
-Musubi is publicly celebrated as the perfect St. Corsica student-council president and privately denies ordinary appetite and song. Coney and the school idol-club president expose those hidden practices through pressure and spectacle. Musubi eventually explains that achievement made others happy and that she feared affection would fail if she disappointed them. She chooses a public test, discovers that the shown peers can accept both cool authority and cute song, and enters Nanasta through Haru's invitation as a friend. [`EV-B0003-001`–`010`; `THREAD-0005`]
+Musubi's admirers give the scouts an account of a perfect president over her objections. She can order strangers out in the name of the school and still struggle to stop a chant of her own name. Coney bargains with a confidence about food, then works it into a costume. Twice Musubi objects to demands to sing. We learn about the singing from the people left to discuss it. When schoolmates hear, she seeks lessons at Nanasta. She wants to protect an image built through hard work because she remembers the pleasure her success gave others.
 
-Her transition is not the revelation that competent Musubi was false. It is a widening of permissible self-presentation. The final broadcast also exposes her private material, leaving the institution that welcomes plurality still unable to protect it reliably.
+Haru learns that Musubi likes singing and wants to try karaoke with friends. Musubi fears letting people hear her. Haru asks what they would see as she sings. Musubi agrees to go on under pressure. The students welcome a new side of her. They still chant her name. Haru tells her what she herself has seen, a smile of pleasure. She asks her to work alongside her as a friend. This is the invitation Musubi accepts. She objects immediately to revealing clothes, asks for secrecy and starts to explain. Coney's question takes the confidence further than she realizes. The stream is still live. The welcome is real. A privacy safeguard has yet to materialize. [B0003, evidence and qualifications](../09%20Audits%20and%20Manifests/T7S_B0003_FIDELITY_AUDIT.md) · `EV-B0003-001`–`010` and `THREAD-0005`.
 
-### 1.4 Rona preserves aspiration by refusing identity substitution
+### 1.4 Rona debuts under her own name
 
-Nicole imitation gave Rona courage, community, and a way to act. It later becomes an exclusive worth test: if she cannot reproduce Nicole, she sees no value in Tsunomori Rona. Coney recruits through the mistaken premise that Rona has encountered Nicole; a forced street battle produces public excitement but does not change the self-judgment. Haru's private testimony does. She identifies the concrete courage Rona already gives others, separating aspiration from replacement. Rona returns, chooses Nanasta, and debuts as herself. Coney refuses to coach her into a closer Nicole copy because successors should surpass `私たち`. [`EV-B0004-001`–`008`; `THREAD-0006`]
+Rona wants to encourage someone as her idols encouraged her. Imitating Nicole helped her find a place at school. A fan's recognition gives a scout's invitation particular force. Coney denies the identification. What she meant to offer in Nicole's name, if anything, remains unclear. Praise in practice and public interest in a street contest Haru presses on her both leave Rona comparing herself unfavorably with Nicole.
 
-The chapter operationalizes the opening doctrine: inheritance becomes usable when it enlarges the self rather than erasing it. Rona's immediate costume-error relapse shows that this is a decision, not a completed cure.
+Haru has benefited already. She tells Rona how the girl who cleans the theater and studies so hard has made her more hopeful. She asks if that counts. Rona asks if she herself can give someone energy and everyone courage. The Player adds the experience of the group and invites her back. This time she can finish her promise to try. She debuts as the third performer. Only one answer before the stream elicits an explicit affirmation of Nicole as her goal. [B0004, evidence and qualifications](../09%20Audits%20and%20Manifests/T7S_B0004_FIDELITY_AUDIT.md) · `EV-B0004-001`–`008` and `THREAD-0006`.
 
-### 1.5 Hime can add idol work only after care ceases to be solitary
+Coney says she held back advice that might have brought Rona closer to Nicole. She wants the girls to surpass “us”. Here is one practical application of the prologue's proposal. On the stream Rona asks for support as well as offering it, then tries to retract the request. The clearest exchange of support has already happened between friends. After Coney reports a torn costume Rona begins to doubt herself again. She breaks off before reaching a conclusion.
 
-Hime's tofu-shop skill, rough `オレ` register, sibling labor, grief for her mother, and desire for cuteness are simultaneous. Her first refusal is grounded in something to protect, later made materially visible through deliveries, cooking, sales, and care. Coney imposes an initial test; the Player later offers a lower-audience rehearsal that Hime accepts. Rona recognizes Hime's energizing effect, and Nanasta helps at the shop. Hime's family promises to redistribute work. Only in that altered environment does she choose entry and public performance without abandoning the shop. [`EV-B0005-001`–`008`; `THREAD-0007`; `UNIT-0005`]
+### 1.5 Hime asks for a future the shop can afford
+
+In Hime's memory the child asks in her father's idiom if becoming cuter could surprise him. She can take pride in inheriting her mother's looks and still hurt when someone praises her as her mother did. At the shop Coney sets a test after refusal. We hear Hime puzzle over having sung. By the river Hime agrees to try with video companions. What she repeats afterward is the Player's comparison with an earlier self.
+
+The wish is out in the open before the family answers. The issue is what pursuing it would cost them. Rona's proposal has already produced some help in the shop. Father says they'll manage. The children volunteer for work. In return Hime offers to look after the people who helped. Both choices leave her free to make the same public bid for the top in the name of the tofu shop. She goes on to debut. Her flight from the demand to put the dress on at once sends us back to the riverside view she gave the Player. He guesses. We see her there. Her last named line goes to her mother. [`EV-B0005-001` through `008`, `THREAD-0007`, `UNIT-0005`]
 
 Care here is not a sentimental trait but an allocation problem. The later costume flight proves that entry and chosen femininity are not blanket presentation consent.
 
@@ -125,9 +129,9 @@ Sawara's final intervention is both perceptive and presumptive: Shinju has teste
 | --- | ---: | --- | --- |
 | B0001 | 0 | Player accepts non-replicative rebuilding with Coney | audience recovery, content, consent governance, HoloCom function |
 | B0002 | 1 | Haru chooses song alongside cleaner identity | repair of deceptive recruitment or stable labor |
-| B0003 | 2 | Musubi chooses plurality through friendship | privacy protection or freedom from approval management |
-| B0004 | 3 | Rona joins as herself while retaining Nicole aspiration | stable error tolerance or Coney disclosure |
-| B0005 | 4 | redistributed family/peer care makes Hime's addition possible | durable household equality or costume consent |
+| B0003 | 2 | Musubi accepts Haru's invitation as a friend | privacy protection or freedom from the need to please |
+| B0004 | 3 | Rona returns and debuts under her own name. Only the second reply elicits a declaration of the continuing goal | lasting confidence after mistakes, the meaning of the original invitation or disclosure to the Player |
+| B0005 | 4 | Hime cites help, offers care in return and debuts in her own right | long-term relief at home, a fitting or a reunion by the river |
 | B0006 | 5 | Momoka joins through media-shaped effort | stable recurring-work assent or transparent motivation support |
 | B0007 | 6 | Sumire owns one non-half-hearted desire | complete self-worth repair or generalized name/costume authority |
 | B0008 | 7 | Sui preserves princehood while accepting development | touch safety, romance certainty, or total gender conversion |
@@ -141,13 +145,13 @@ No ordinal “tenth/eleventh/twelfth” ranking is assigned among the three sist
 
 ### 3.1 Inheritance works by transformation, not resemblance
 
-Seven Sisters supplies grief, aspiration, physical infrastructure, and concealed expertise. The successor becomes viable only when those inheritances are not treated as a likeness test. Haru recovers practice without returning to the old institution. Rona retains Nicole as inspiration but rejects replacement. Shizuka follows Mana's experiential model while authoring a different family rationale. Alessandra converts fandom for a dissolved group into work for a new one. Coney's own best intervention—refusing to make Rona a closer Nicole copy—states the principle most clearly: continuity is fidelity to generative possibility, not to surface replication.
+Seven Sisters supplies grief, aspiration, physical infrastructure and concealed expertise. Haru recovers practice outside the old institution. Rona still wants Nicole to see her debut. Shizuka follows Mana's experiential model while giving her family a different reason for her own decision. Alessandra converts fandom for a dissolved group into work for a new one. Coney explains why she passed up a chance to coach a closer likeness. Her stated ambition for the next generation leaves room for a girl to count what she has given a friend. Whether that coaching would have worked stays open.
 
 ### 3.2 Every recruit already belongs somewhere
 
 The formation story is additive. Haru is a cleaner and sister; Musubi a student leader with ordinary appetites; Rona a fan whose imitation has history; Hime a shop worker and caregiver; Momoka a media expert with selective motivation; Sumire a fashionable peer and cook; Sui a swimmer-prince; Shizuka a Kuonji heir; Alessandra a disciplined international fan; the Harumis a sister/shop unit with distinct plans. Idol work becomes sustainable only when it can join these lives rather than declare them preliminaries.
 
-This is why the strongest decisions occur through altered environments rather than motivational conquest: Haru receives a real cleaner-only option, Musubi receives friendship, Rona receives specific testimony, Hime receives redistributed work, Momoka receives an effort-bearing story, Sumire receives evidence against global inadequacy, Sui recovers a forgotten ethical dimension, Shizuka negotiates duty, Alessandra receives a successor object, and Shinju receives togetherness.
+This is why the strongest decisions occur through altered environments rather than motivational conquest: Haru receives a real cleaner-only option, Musubi receives friendship, Rona receives specific testimony, Hime receives help and offers of cover, Momoka receives an effort-bearing story, Sumire receives evidence against global inadequacy, Sui recovers a forgotten ethical dimension, Shizuka negotiates duty, Alessandra receives a successor object, and Shinju receives togetherness.
 
 ### 3.3 Perception is Nanasta's gift; presumed authority is its recurrent fault
 
@@ -161,11 +165,11 @@ Yet care remains unevenly governed. It can become paternalism when Sawara decide
 
 ### 3.5 Public media creates opportunity, solidarity, and exposure at once
 
-Streams and HoloComs repeatedly extend Nanasta's reach. They make local performances visible, connect dispersed people, support Hime's rehearsal, produce the airport opportunity, and let peers address Alessandra. The same infrastructure also reveals Musubi, secretly broadcasts Shizuka, and force-links an airport terminal. Episode 1.0 does not position technology as inherently emancipatory or exploitative. Its effects depend on who controls the transmission, whose knowledge is exposed, and whether the person made visible consented.
+Streams and HoloComs repeatedly extend Nanasta's reach. They make local performances visible, connect dispersed people, give the Player a way to offer Hime company, produce the airport opportunity, and let peers address Alessandra. The same infrastructure also carries Coney's question about Musubi's confidence, secretly broadcasts Shizuka, and force-links an airport terminal. Episode 1.0 does not position technology as inherently emancipatory or exploitative. Its effects depend on who controls the transmission, whose knowledge is exposed, and whether the person made visible consented.
 
 ### 3.6 Peer relations partially counterbalance management
 
-The line grows less manager-monopolized over time. Haru becomes a bridge for Musubi and Rona. Rona organizes help for Hime. Hime and Musubi object to force. Sui, Musubi, and Haru contribute technique and restart practice. Eight performers can run a broadcast while managers leave. Musubi welcomes Alessandra and later defends Shinju's refusal. Sawara identifies the relational condition Coney's solo test missed.
+The line grows less manager-monopolized over time. Haru becomes a bridge for Musubi and Rona. Rona proposes help for Hime. Hime and Musubi object to force. Sui, Musubi, and Haru contribute technique and restart practice. Eight performers can run a broadcast while managers leave. Musubi welcomes Alessandra and later defends Shinju's refusal. Sawara identifies the relational condition Coney's solo test missed.
 
 This distributed capacity is the principal evidence that Nanasta is becoming an institution rather than a sequence of one-to-one captures. It is incomplete because peer care can also pressure—gender policing, costume crowding, unverified interpretation, or public intervention. The correction is plural accountability, not a romantic belief that peers are harmless.
 
@@ -184,7 +188,7 @@ By the final scene, Nanasta has twelve current performers and greater practical 
 | Presented Coney is Nicole | Explicitly confirmed for the narrative audience by Mana's `ニコちゃん` address | Player remains ignorant; literal labels/denials and machine routing remain unchanged |
 | Alessandra seeks Nicole | Alessandra and audience know; she states it privately before meeting managers | Coney/Player do not acquire the target; Alessandra's recognition of Coney remains unresolved |
 | Coney once knew a girl called prince | Coney states the memory | B0011's generic “prince” friend wording supplies no named referent; `PRED-0006` remains open |
-| Inherited HoloCom is special | First manager attributes special contents | Later HoloCom functions do not establish prop identity or special contents |
+| Inherited HoloCom is special | The first manager singles out what is inside. The Player later offers Hime video companions | Ordinary playback suffices. Neither continuity of the unit nor exceptional contents have been shown |
 | Unidentified tofu customer has public significance | Player has familiarity; Coney makes an autograph remark | Name, role, and later relevance remain unknown |
 | Shinju wants idol work | She rejects abstract/solo work, then reports qualified togetherness enjoyment; one branch confirms entry | No categorical dream, abandonment of accounting, or stable work preference follows |
 
@@ -196,11 +200,11 @@ This reading mistakes outcome for authority. Haru, Musubi, Rona, Hime, Momoka, S
 
 ### 5.2 “The recruits discover their true idol selves”
 
-The source repeatedly preserves prior identities. Hime remains a shop daughter, Sui remains a prince, Shizuka remains a Kuonji heir, and Shinju retains accounting. Even Rona's decisive development is not abandonment of Nicole but a change from exclusive likeness to inspiration. “True self” is too singular for the evidence.
+The source repeatedly preserves prior identities. Hime remains a shop daughter, Sui remains a prince, Shizuka remains a Kuonji heir and Shinju retains accounting. Rona admired Nicole when imitation helped her find a place and when comparison threatened her new one. Talking about a single true self obscures what these commitments allow and cost.
 
 ### 5.3 “Public performance cures private conflict”
 
-Public exposure fails as a sufficient cause for Rona, violates Musubi's privacy, and cannot be technically evaluated in most chapters. Quiet testimony, changed labor conditions, remembered care, negotiated authority, and togetherness carry causal weight. Performance is one arena of recognition, not an automatic cure.
+Interest in the street leaves Rona comparing herself with Nicole. Exposure puts Musubi's privacy at risk even when the students welcome her. Much of the music passes in gaps between scenes. We can trace the effects of personal testimony, changed labor conditions, remembered care, negotiated authority and togetherness without judging the performances we never hear.
 
 ### 5.4 “The group becomes ethical as it becomes close”
 
@@ -214,7 +218,7 @@ Coney explicitly says the opposite, and the institutional ledger agrees. Members
 
 Ten bounded visual reviews plus the B0011 sister review reconstruct selected exact body/face states across the formation line. They support continuity of presentation, alternate costumes, and bounded expression differences. They do not establish full runtime blocking, transitions, timing, camera behavior, continuous movement, outfit authorship, or performed emotion. The Alessandra crying page is a specific caution: the dialogue clearly records sobbing, while the static selected face does not independently show obvious tears.
 
-Eleven performed-voice/music review records remain queued. Exact representative files and relation rows were recovered and byte-verified, and the native source contains 2,968 voice references. None was listened to in scene context. Textual register claims—Hime's downtown `オレ`, Sumire's `イミワカ`, Sui's `ボク`, Shizuka's formality/play, Alessandra's transnational phrasing, and Shinju's precision—are therefore linguistic, not acoustic. No seiyuu-performance, accent, singing, crying delivery, music-affect, or mix claim is admitted.
+The original eleven review records document what remained unheard at closeout. The [prologue audit](../09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md) has since checked all 101 assigned dialogue placements in B0001. The [calibration](../09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) also checked specific turns in B0008 and B0009. The [Haru audit](../09%20Audits%20and%20Manifests/T7S_B0002_FIDELITY_AUDIT.md), the [Musubi audit](../09%20Audits%20and%20Manifests/T7S_B0003_FIDELITY_AUDIT.md), the [Rona audit](../09%20Audits%20and%20Manifests/T7S_B0004_FIDELITY_AUDIT.md) and the [Hime audit](../09%20Audits%20and%20Manifests/T7S_B0005_FIDELITY_AUDIT.md) add 341, 267, 247 and 220 inspected voice placements respectively. Their evidence includes several uses of one recording in different circumstances. The arc contains 2,968 voice references. These local checks cannot settle an arc-wide question about delivery. Hime's paternal `オレ` is audible even in the child's question. Read Sumire's `イミワカ`, Sui's `ボク`, Shizuka's formality and play, Alessandra's transnational phrasing and Shinju's precision as observations of language. The singing, music and mix remain unassessed here.
 
 ## 7. Closeout state and continuing obligations
 
@@ -234,9 +238,9 @@ No story outside native Main EPISODE 1.0 was read to produce this synthesis. Fut
 
 - [T7S_B0001_DEEP_READING.md](../02%20Readings/T7S_B0001_DEEP_READING.md) — opening succession and non-replication
 - [T7S_B0002_DEEP_READING.md](../02%20Readings/T7S_B0002_DEEP_READING.md) — Haru
-- [T7S_B0003_DEEP_READING.md](../02%20Readings/T7S_B0003_DEEP_READING.md) — Musubi
-- [T7S_B0004_DEEP_READING.md](../02%20Readings/T7S_B0004_DEEP_READING.md) — Rona
-- [T7S_B0005_DEEP_READING.md](../02%20Readings/T7S_B0005_DEEP_READING.md) — Hime
+- [T7S_B0003_DEEP_READING.md](../02%20Readings/T7S_B0003_DEEP_READING.md) — Musubi · [Musubi audit](../09%20Audits%20and%20Manifests/T7S_B0003_FIDELITY_AUDIT.md)
+- [T7S_B0004_DEEP_READING.md](../02%20Readings/T7S_B0004_DEEP_READING.md) — Rona · [Rona audit](../09%20Audits%20and%20Manifests/T7S_B0004_FIDELITY_AUDIT.md)
+- [T7S_B0005_DEEP_READING.md](../02%20Readings/T7S_B0005_DEEP_READING.md) — Hime · [Hime audit](../09%20Audits%20and%20Manifests/T7S_B0005_FIDELITY_AUDIT.md)
 - [T7S_B0006_DEEP_READING.md](../02%20Readings/T7S_B0006_DEEP_READING.md) — Momoka
 - [T7S_B0007_DEEP_READING.md](../02%20Readings/T7S_B0007_DEEP_READING.md) — Sumire
 - [T7S_B0008_DEEP_READING.md](../02%20Readings/T7S_B0008_DEEP_READING.md) — Sui

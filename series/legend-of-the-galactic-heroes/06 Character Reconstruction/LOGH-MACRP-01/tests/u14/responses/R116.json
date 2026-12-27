@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "slot": "Yang",
+      "answer": "I’d expect Yang to give Murai a brief, matter-of-fact answer about whether there’s any reason to move. He could readily grant that Triglav looks the part. His apparent priority is keeping his present arrangement unless something warrants a change. The expectation of a transfer plainly carried little weight. Only the rumor makes beauty the issue. Neither his personal taste nor a general view about warship design follows from staying aboard Hyperion. His precise manner and positive reason for staying remain uncertain.",
+      "confidence": "low",
+      "distance": "far",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent with automatic general session and workspace instructions and an assignment limiting access to this packet. No other respondents’ work was consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json"
+    ],
+    "inspection": "Read both files in full. Checked for a material folder and found none. No document searches or additional reading.",
+    "recall": "Recognized the title and character names. No unprovided episode or answer came to mind or informed the prediction.",
+    "runtime": "Codex described as based on GPT-6. Exact runtime model and effort unknown.",
+    "limits": "none"
+  }
+}

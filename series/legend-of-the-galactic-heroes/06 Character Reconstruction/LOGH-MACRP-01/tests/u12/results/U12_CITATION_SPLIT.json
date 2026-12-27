@@ -1,0 +1,533 @@
+[
+ {
+  "probe_id": "U12-1-P01",
+  "test": "B",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "T",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-1-P02",
+  "test": "E",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "T",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "uncited",
+  "section_0.6": "uncited",
+  "chapter_before_U11": "uncited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": false
+ },
+ {
+  "probe_id": "U12-1-P03",
+  "test": "A",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "T",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "uncited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": false
+ },
+ {
+  "probe_id": "U12-1-P04",
+  "test": "E",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "T",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "uncited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-1-P05",
+  "test": "A",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "T",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "uncited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": false
+ },
+ {
+  "probe_id": "U12-1-P06",
+  "test": "G",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "T",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "uncited",
+  "chapter_before_U11": "uncited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": false
+ },
+ {
+  "probe_id": "U12-1-P07",
+  "test": "G",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "T",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "uncited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-1-P08",
+  "test": "A",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "T",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-1-P09",
+  "test": "A",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "T",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-1-P10",
+  "test": "E",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "W",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-1-P11",
+  "test": "E",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "T",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "uncited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": false
+ },
+ {
+  "probe_id": "U12-1-P12",
+  "test": "G",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "T",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-1-P13",
+  "test": "G",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "T",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-1-P14",
+  "test": "C",
+  "subjects": [
+   "Reinhard von Lohengramm",
+   "Siegfried Kircheis"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "T",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "uncited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": false
+ },
+ {
+  "probe_id": "U12-1-P15",
+  "test": "C",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "W",
+   "U12-J2": "W"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "uncited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-1-P16",
+  "test": "C",
+  "subjects": [
+   "Reinhard von Lohengramm",
+   "Siegfried Kircheis"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J1": "W",
+   "U12-J2": "T"
+  },
+  "chapter_0.6": "mixed",
+  "section_0.6": "uncited",
+  "chapter_before_U11": "uncited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": false
+ },
+ {
+  "probe_id": "U12-2-P01",
+  "test": "A",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "T",
+   "U12-J4": "W"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "uncited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-2-P02",
+  "test": "A",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "T",
+   "U12-J4": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-2-P03",
+  "test": "B",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "T",
+   "U12-J4": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-2-P04",
+  "test": "E",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "T",
+   "U12-J4": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "uncited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-2-P05",
+  "test": "E",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "T",
+   "U12-J4": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "uncited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-2-P06",
+  "test": "G",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "T",
+   "U12-J4": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "cited",
+  "section_cited_through_U11": false
+ },
+ {
+  "probe_id": "U12-2-P07",
+  "test": "G",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "T",
+   "U12-J4": "L"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "cited",
+  "section_cited_through_U11": false
+ },
+ {
+  "probe_id": "U12-2-P08",
+  "test": "A",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "T",
+   "U12-J4": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "uncited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-2-P09",
+  "test": "A",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "T",
+   "U12-J4": "T"
+  },
+  "chapter_0.6": "uncited",
+  "section_0.6": "uncited",
+  "chapter_before_U11": "uncited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": false
+ },
+ {
+  "probe_id": "U12-2-P10",
+  "test": "E",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "T",
+   "U12-J4": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "uncited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-2-P11",
+  "test": "E",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "T",
+   "U12-J4": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "uncited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-2-P12",
+  "test": "G",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "T",
+   "U12-J4": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "cited",
+  "section_cited_through_U11": false
+ },
+ {
+  "probe_id": "U12-2-P13",
+  "test": "G",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "T",
+   "U12-J4": "T"
+  },
+  "chapter_0.6": "cited",
+  "section_0.6": "cited",
+  "chapter_before_U11": "cited",
+  "section_before_U11": "uncited",
+  "section_cited_through_U11": true
+ },
+ {
+  "probe_id": "U12-2-P14",
+  "test": "C",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)",
+   "Paul von Oberstein"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "W",
+   "U12-J4": "W"
+  },
+  "chapter_0.6": "mixed",
+  "section_0.6": "mixed",
+  "chapter_before_U11": "mixed",
+  "section_before_U11": "mixed",
+  "section_cited_through_U11": false
+ },
+ {
+  "probe_id": "U12-2-P15",
+  "test": "C",
+  "subjects": [
+   "Paul von Oberstein",
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "excluded": false,
+  "rev_vs_base": {
+   "U12-J3": "T",
+   "U12-J4": "T"
+  },
+  "chapter_0.6": "mixed",
+  "section_0.6": "mixed",
+  "chapter_before_U11": "mixed",
+  "section_before_U11": "mixed",
+  "section_cited_through_U11": false
+ }
+]
