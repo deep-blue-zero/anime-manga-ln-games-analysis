@@ -5,13 +5,13 @@ artifact_type: execution_admission_audit
 series: "Shuukura / 週に一度クラスメイトを買う話"
 series_id: shuukura
 generation: SHUUKURA_V2
-version: "1.70"
+version: "1.71"
 status: active_provisional
 scope: "Verified foundation, bounded source admission, exposure limits and atomic recovery"
-source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0038 through complete accepted introduction, with method 0.3 from E0037. E0039 next after publication clearance. V1 and later releases excluded."
+source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0039 through complete accepted introduction, with method 0.3 from E0037. E0040 next after publication clearance. V1 and later releases excluded."
 canonical_home: series/shuukura/08 Audits and Handoffs/SHUUKURA_V2_RUN_ADMISSION_AND_CHECKPOINT.md
 created: "2026-10-17"
-review_status: E0038_ACCEPTED_LN_PRIMARY_NEXT_E0039_AFTER_PUBLICATION
+review_status: E0039_ACCEPTED_LN_PRIMARY_NEXT_E0040_AFTER_PUBLICATION
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -19,6 +19,16 @@ do_not_use_as_literary_evidence: true
 ---
 
 # Run admission and checkpoint
+
+## E0039 endpoint
+
+This entry supersedes earlier next-step instructions through the complete [E0039 introduction](SHUUKURA_V2_KAK_JP_E0039_TRANSACTION_AUDIT.md). On 27 December 2026 UTC [E0038](SHUUKURA_V2_KAK_JP_E0038_TRANSACTION_AUDIT.md) at `5f0865bf3ff877cf37a81c7432d0391a0dfa897d` passed remote readback and [the exact push audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52073857744), including 609 tests with no failures, errors or skips. Entry for E0039 used that head. The owner removed the former merge hold on [PR 1129](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1129) after the E0038 content decision. Live PR state governs. No self-merge or final release is authorized here.
+
+The [reading](../03%20Web%20and%20Supplemental%20Readings/SHUUKURA_V2_KAK_JP_E0039_DEEP_READING.md) follows Sendai’s answer through a dispute about what she will allow. Miyagi calls a halt. Sendai goes beyond the instruction and causes pain. The end of the task and later release of the collar leave the wrists bound at the last check. Sendai privately distinguishes a person-specific exception from a norm and withholds her reason. Miyagi returns a complaint about how they ask questions. The tie’s removal, the reason for asking and any common future limit remain open. Sendai’s own account, her observations of Miyagi and the latest exchange reach E0039. Miyagi’s private account and her view of Sendai, Maika, Ami and Ibaraki stay at E0037.
+
+- [Coverage](../00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY.md#edition-comparison-and-accounting) includes 10 LN volumes, 23 supplements, 36 earlier full web readings and three mixed episodes. I1 66/458, with the five additions 71/463, combined 72/464. At ordinal 66, the title and all 181 web positions are accounted for against LN02 chapter 2 L124–231 including its illustration at L134. Of 113 written web positions, 95 received direct treatment and 18 bounded reuse. No additional credit for the novel.
+- The [four ledgers](../04%20Longitudinal%20Ledgers/SHUUKURA_CHARACTER_STATE_AND_READINESS_LEDGER_CONTINUATION_01.md#e0039-cumulative-revision-163) at 1.63 retain eleven physical parts. They hold 316 claim IDs and 1,278 versions in 1,785 rows, 2,385 proposition IDs and 3,055 versions in as many rows, and 209 rule IDs and 550 version pairs in 569 rows including 19 repeats. Three new local records add no standing term. The 18 historical forecasts and 13 attempts retain their outcomes and qualifications. M0.13 and S0.14 remain draft, noncurrent, UNTESTED, zero validated domains.
+- The next candidate is KAK-JP-E0040, I1 ordinal 67. Check the complete introducing commit, exact remote tip, trusted push audit, any housekeeping child, inbound changes, live PR and holds before a new freeze and separate assignments. Preserve the 392 remaining Kakuyomu episodes, 0/290 Narō, 51 gap identities with 47 unresolved, 27 overlapping discovery responsibilities, pending portraits, V1 quarantine and G3–G7 obligations. No scope or promotion change.
 
 ## E0038 endpoint
 

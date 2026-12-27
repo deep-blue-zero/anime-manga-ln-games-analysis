@@ -5,14 +5,14 @@ artifact_type: source_inventory
 series: "Shuukura / 週に一度クラスメイトを買う話"
 series_id: shuukura
 generation: SHUUKURA_V2
-version: "1.73"
+version: "1.74"
 status: active_provisional
 scope: "Exact acquired source identities, edition boundaries, supplemental provenance and future inventory freeze"
-source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0038 through complete accepted introduction, with method 0.3 from E0037. E0039 next after publication clearance. V1 and later releases excluded."
+source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0039 through complete accepted introduction, with method 0.3 from E0037. E0040 next after publication clearance. V1 and later releases excluded."
 canonical_home: series/shuukura/00 Frameworks and Methods/SHUUKURA_SOURCE_INVENTORY.md
 created: "2026-10-17"
 planning_date: "2026-10-16"
-review_status: E0038_ACCEPTED_LN_PRIMARY_NEXT_E0039_AFTER_PUBLICATION
+review_status: E0039_ACCEPTED_LN_PRIMARY_NEXT_E0040_AFTER_PUBLICATION
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -25,18 +25,18 @@ do_not_use_as_literary_evidence: true
 
 **27 December 2026 UTC.** [Method 0.3](SHUUKURA_ANALYTICAL_METHOD.md) governs the remaining web responsibility. [I1](SHUUKURA_V2_EXECUTION_INVENTORY_20261017.json), [retailer backfill](SHUUKURA_V2_BW_BACKFILL_INVENTORY_20261022_A1.json) and [LN10](SHUUKURA_V2_LN10_ADMISSION_INVENTORY_20261024_A1.json) remain exact. Historical inspection states in those files are scoped to their freeze. At adoption the accepted counts were 10 novels, 23 external supplements and 36 full Kakuyomu episodes. New mixed, equivalent-only and independent episodes under 0.3 are each zero at adoption. Narō stands at 0/290 reviewed. No change to the 51 historical gap identities, four resolved aliases or 27 overlapping discovery obligations.
 
-The two web comparisons through E0038 include [the E0037 recovery](../08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0037_TRANSACTION_AUDIT.md#occurrence-crosswalk) at ordinal 64 and [the E0038 comparison](../08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0038_TRANSACTION_AUDIT.md#occurrence-crosswalk) at ordinal 65. The latter covers W1–212 and LN02 spine 12, `item/xhtml/p-004.xhtml`, L1–123. Each carries its own retrieval hashes, clause decisions and accepted LN references. The web extent is 38/431 including the 36 historical full readings. This leaves 393. Original I1 65/458, with the five additions 70/463, with LN10 71/464.
+The three mixed episodes through E0039 have independent receipts at [ordinal 64, E0037](../08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0037_TRANSACTION_AUDIT.md#occurrence-crosswalk), [65, E0038](../08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0038_TRANSACTION_AUDIT.md#occurrence-crosswalk) and [66, E0039](../08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0039_TRANSACTION_AUDIT.md#occurrence-crosswalk). These give the native hashes, clause decisions and specific LN evidence. E0039 covers W1–181 against LN02 spine 12, `item/xhtml/p-004.xhtml` L124–231, continuing directly from E0038 at L123. The web extent is 39/431 including 36 historical full readings, leaving 392. Original I1 66/458, with the five additions 71/463, with LN10 72/464.
 
-| Through E0038 under 0.3 | Spans | Web prose paragraphs | LN02 prose paragraphs |
+| Through E0039 under 0.3 | Spans | Web prose paragraphs | LN02 prose paragraphs |
 | --- | ---: | ---: | ---: |
-| Meaningful differences including one-sided additions | 42 | 67 | 60 |
-| Equivalent within the stated observation scope | 26 | 57 | 55 |
-| Matching, treated directly for context or insufficient earlier treatment | 38 | 93 | 90 |
+| Meaningful differences including one-sided additions | 59 | 121 | 110 |
+| Equivalent within the stated observation scope | 32 | 75 | 72 |
+| Matching, treated directly for context or insufficient earlier treatment | 54 | 134 | 130 |
 | Independent web narrative | 1 | 3 | 0 |
-| Unresolved within these two episodes | 0 | 0 | 0 |
-| Disjoint correspondence total | 107 | 220 | 205 |
+| Unresolved within these three episodes | 0 | 0 | 0 |
+| Disjoint correspondence total | 146 | 333 | 312 |
 
-All 220 web prose paragraphs were inspected directly. Of these, 163 received direct analytical treatment, including all three independent paragraphs at E0038, 124–125 and 127. The other 57 reuse defined LN evidence. Web-only language inside paired paragraphs such as E0037, 32 and E0038, 12 is counted under material difference. No wholly equivalent episode or wholly new independent episode has been credited. Two web titles, 134 web formatting positions, eight LN framing positions and one LN illustration sit outside the prose totals. Both the overlap in inspection and the disjoint categories apply prospectively from adoption. No other lane advances.
+All 333 web prose paragraphs were inspected directly. Of these, 258 received direct analytical treatment, including all three independent paragraphs at E0038, 124–125 and 127. The other 75 reuse defined LN evidence. Web-only elements within paired paragraphs, including the physical responses at E0039 W97 and W105–106, count under material difference. No wholly equivalent or wholly independent new episode has been credited. Three web titles, 202 web formatting positions, eight LN framing positions and two LN illustrations sit outside the prose totals. Both the overlap in inspection and the disjoint categories apply prospectively from adoption. No other lane advances.
 
 ### Correspondence record
 
