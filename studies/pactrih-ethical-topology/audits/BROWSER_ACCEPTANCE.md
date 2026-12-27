@@ -11,36 +11,38 @@ do_not_use_as_current_authority: false
 
 # Atlas real-browser check
 
-**Passed on 26 December 2026** for dataset v33 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `9db1c966248005bc04a3179ac24146ab4efae537c10249247ae8420e4b6652e1`. This build adds two new profiles, Asumi Ogasawara and Momo Adachi, publishes a reviewed successor for the inherited Kōenji Rokusuke, and refits the projection over 149 profiles. A changed atlas needs a new check.
+**Passed on 26 December 2026** for dataset v34 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `bfce9ab0fbc819136a624166019762335e19ef8e2d86db0697db751c98e51e9c`. This build publishes reviewed successors for the inherited Lin Ling and Ayanokōji Kiyotaka and refits the projection over the same 149 profiles. A changed atlas needs a new check.
 
-[The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chrome for Testing 159 (Chrome/159.0.8154.112) on Linux with Node.js 22.24.0, in the scheduled run's cloud environment. It reported no page or console errors and no requests beyond the file itself. The environment's proxy refused one connection from Chromium's own update service during the run; the page made none. After the test, an agent opened the same file in the same browser build through Playwright, selected the three profiles of this release, the six earlier inherited reviews and X (To Be Hero X) in turn, and read each primary panel and its neighbor list. That pass also saw no page error and no outside request.
+[The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chrome for Testing 159 (Chrome/159.0.8154.112) on Linux with Node.js 22.24.0, in the scheduled run's cloud environment. The script was the unmodified version on `main`. It reported no page or console errors and no requests beyond the file itself. The environment's proxy refused one connection from Chromium's own update service during the run; the page made none. After the test, an agent opened the same file in the same browser build through Playwright, selected the two characters of this release in turn, and read each primary panel, history and neighbor list. That pass also saw no page error and no outside request.
+
+An earlier draft release, withdrawn before publication, failed this test at "Choosing a neighbor selects it". The cause is in the script and not in the atlas: its full-page screenshot hides the page scrollbar, and when the scrollbar returns, long names in the four newest rows can move the button. This release adds no new row, so those four names are unchanged and the test passes. A release that adds new names can still meet the fault.
 
 ## Inherited histories
 
-The test checked all seven inherited reviews: each panel's review ID, description and current scores, the "Original v12 scores" entry and that both fit inside the panel. The values below come from the [successor records](../data/inherited_successors.json), the [published CSV](../data/pactrih_scores.csv) and the embedded records. This release adds one, for Kōenji Rokusuke. The other six are unchanged.
+The test checked all nine inherited reviews: each panel's review ID, description and current scores, the "Original v12 scores" entry and that both fit inside the panel. The values below come from the [successor records](../data/inherited_successors.json), the [published CSV](../data/pactrih_scores.csv) and the embedded records. This release adds two, for Lin Ling and Ayanokōji Kiyotaka. The other seven are unchanged.
 
 | Character | Current review in P A C T R I H order | Original v12 | Regard / structure | Clusters at k = 8, 10, 12 |
 | --- | --- | --- | --- | --- |
-| Chisato Nishikigi | 9 7 9 7 7 3 4 | 10 9 10 8 8 1 3 | 8.0 / 8.0 | 6, 7, 9 |
-| Takina Inoue | 7 4 7 4 5 6 8 | 7 7 7 7 7 4 7 | 5.5 / 5.5 | 4, 3, 5 |
-| Rin Shima | 8 8 7 2 6 1 1 | 9 10 7 2 8 1 0 | 8.0 / 4.5 | 7, 8, 11 |
+| Chisato Nishikigi | 9 7 9 7 7 3 4 | 10 9 10 8 8 1 3 | 8.0 / 8.0 | 7, 8, 11 |
+| Takina Inoue | 7 4 7 4 5 6 8 | 7 7 7 7 7 4 7 | 5.5 / 5.5 | 3, 5, 3 |
+| Rin Shima | 8 8 7 2 6 1 1 | 9 10 7 2 8 1 0 | 8.0 / 4.5 | 7, 8, 5 |
 | Majima | 4 2 5 7 3 8 9 | 4 2 6 9 5 7 9 | 3.0 / 6.0 | 3, 5, 3 |
 | Go Gunhee | 8 7 8 9 6 4 4 | 9 9 10 10 9 3 5 | 7.5 / 8.5 | 6, 7, 9 |
-| Sung Jinwoo | 7 4 7 6 5 7 8 | 8 8 8 8 7 4 7 | 5.5 / 6.5 | 4, 3, 5 |
+| Sung Jinwoo | 7 4 7 6 5 7 8 | 8 8 8 8 7 4 7 | 5.5 / 6.5 | 3, 5, 3 |
 | Kōenji Rokusuke | 4 5 5 2 3 4 5 | 6 8 5 2 6 4 3 | 4.5 / 3.5 | 5, 6, 7 |
+| Lin Ling | 8 7 7 5 7 2 3 | 9 9 8 8 8 1 2 | 7.5 / 6.0 | 7, 8, 11 |
+| Ayanokōji Kiyotaka | 4 2 3 5 5 9 8 | 6 3 5 7 8 8 5 | 3.0 / 4.0 | 3, 5, 3 |
 
-An agent looked at Kōenji Rokusuke's history panel in the inherited-history screenshot: the current review `assessment:classroom-of-the-elite:koenji-rokusuke@original-light-novels-through-year-2~inherited-v12.r1` with P4 A5 C5 T2 R3 I4 H5, above the original v12 scores P6 A8 C5 T2 R6 I4 H3 and their original description. His neighbors are Elaina (3.46), Leen (3.61), Saya (4.00), Kogane Mochiko (4.36) and Kushida Kikyō (4.80). The history panels of the other six were not reopened by hand in this release, though the test rechecked them. X (To Be Hero X) was flagged for reassessment in this release but has no successor; his panel still shows the inherited P8 A9 C7 T5 R8 I2 H5.
+An agent looked at full-page screenshots of both new history panels. Each shows the current review ID and scores above the original v12 scores and their original description. The history panels of the other seven were not reopened by hand in this release, though the test rechecked them.
 
-## New profiles
+| Character | Nearest neighbors |
+| --- | --- |
+| Lin Ling | Saki Yoshida (1.41), Momoi Airi (1.41), Tenma Tsukasa (1.41), Marcille (1.73), Aoyagi Toya (1.73) |
+| Ayanokōji Kiyotaka | Adrian Rubinsky (2.65), Majima (3.74), Hōsen Kazuomi (4.00), Idi Amin (4.36), Gendo Ikari (4.47) |
 
-The release appended two rows. An agent read each primary panel and neighbor list in the browser.
+## Projection
 
-| Character | Scores in P A C T R I H order | Regard / structure | Clusters at k = 8, 10, 12 | Nearest neighbors |
-| --- | --- | --- | --- | --- |
-| Asumi Ogasawara (Kamakura Police Station novels, V01–V07) | 7 4 6 6 4 6 3 | 5.5 / 6.0 | 5, 6, 7 | Reira Serizawa (3.00), Kushida Kikyō (3.32), Leen (3.87), Louis Miller (4.00), kana (4.36) |
-| Momo Adachi (Peach Girl manga, V01–V18) | 7 5 6 2 7 3 4 | 6.0 / 4.0 | 7, 8, 4 | Iseri Nina (2.00), Laios (2.45), Yanami Anna (2.65), Aragaki Ayase (3.04), Kaori Miyazono (3.32) |
-
-Among profiles published earlier, the cluster label changes for 54 at k = 8, 29 at k = 10 and 7 at k = 12. The refit over a larger cohort with one changed vector causes this. No score other than Kōenji Rokusuke's changed.
+The release appended no row. Among profiles published earlier, the cluster label changes for 34 at k = 8, 23 at k = 10 and 43 at k = 12. The refit with two changed vectors causes this. No score other than those of Lin Ling and Ayanokōji Kiyotaka changed.
 
 ## Views and controls
 
@@ -50,7 +52,7 @@ Among profiles published earlier, the cluster label changes for 54 at k = 8, 29 
 
 ## Half points
 
-Aragaki Ayase's R 6.5 remains the only published half point; this release adds none. One scorer proposed a P of 3.5 for Kōenji Rokusuke, and it was not adopted. In the v28 check an agent saw Ayase's R in her primary panel as "6.5" beside whole scores on the other axes, and her radar's R vertex drawn between grid lines with no added grid line; her ethics-map point is unaffected because R is not one of its coordinates. The tooltip and the synthetic-correction cases were not retested on the real atlas; the record below is from an earlier check, on a [disposable copy](../scripts/tests/half_point_fixture.py) with 133 subjects holding two synthetic profiles of whole and half scores, published through the real release script. An agent looked at its screenshots then.
+Aragaki Ayase's R 6.5 remains the only published half point; this release adds none. One scorer proposed a C of 6.5 for Lin Ling, and it was not adopted. In the v28 check an agent saw Ayase's R in her primary panel as "6.5" beside whole scores on the other axes, and her radar's R vertex drawn between grid lines with no added grid line; her ethics-map point is unaffected because R is not one of its coordinates. The tooltip and the synthetic-correction cases were not retested on the real atlas; the record below is from an earlier check, on a [disposable copy](../scripts/tests/half_point_fixture.py) with 133 subjects holding two synthetic profiles of whole and half scores, published through the real release script. An agent looked at its screenshots then.
 
 | Place | Seen |
 | --- | --- |
@@ -65,6 +67,6 @@ The atlas has no filter, sort, histogram or export by score, so none was tested.
 
 ## Limits
 
-As in the prior release, labels overlap in dense areas of the ethics map. Long names can be clipped at the right edge of the plot. Search, the selection list and the primary panel still exposed the full names. The test found no clipping in the six reviewed history panels.
+As in the prior release, labels overlap in dense areas of the ethics map. Long names can be clipped at the right edge of the plot. Search, the selection list and the primary panel still exposed the full names. The test found no clipping in the nine reviewed history panels.
 
 This check covered headless Chrome in the light color scheme. It did not test other browsers, mobile devices, the dark color scheme, keyboard-only use, screen readers or the hosted copy. Screenshots stayed outside the repository.
