@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-27
-targeted_revision: AV-2026-12-27F
+targeted_revision: AV-2026-12-27G
 ---
 
 # Trust, Fear, and Power Mechanics Ledger
@@ -1351,6 +1351,15 @@ Read the E15–18 entries through [G1–23](../04%20V2%20Evidence%20and%20Revisi
 - **Experiment.** The man on the phone reports smooth progress, expects something already to have happened and says further experiments are arranged. The falling figure is a different observation. Read G14 with J14–15. Liu Zhen is very likely the masked speaker and explicitly makes a claim for stability and control. The later chambers have different readings and a different witness, very likely Shang De. No sequence measures a growth in Fear between these devices.
 - **TF-E17-01–04.** Correct the first speaker to **Vortex** (W546–552). Distinguish what people are prepared to confer after the Downfall, what they still remember and what a hero can do without belief in himself. Two conversations, two voices. A-Sheng's wife opens her eyes, yet dies. Vortex declines the offer to treat his injured hand. Neither event isolates the cause of a failure. The wrist shines too brightly to settle the numbers (J2–3, J6).
 - **05–08 and TF-E18-01–02.** Net, threat, visible change. Later four brief presentations of cyan eyes before the vow. No settled trigger. Vortex stops debris and directs air and matter against Big Johnny. An announced direct attempt to make him disappear fails to keep him out of view. The cut breaks the trajectory. At the hospital Vortex doubles over coughing while `消失` (“Disappear”) is still on screen. The same word can dismiss somebody in anger. Evidence of an effect reaching Big Johnny directly, a general energy law or biological equivalence to the recovered matter is missing. Preserve the scope of Luo Tong's argument and his listener's question (J5, J8–9, J12–13).
+
+### AV-2026-12-27G · What the instruments can tell their users
+
+Apply [R1–30](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) to TF-E19-01–02 and TF-E20-01–07/H01. Distinguish what is said about a capability from a demonstrated use and a measured limit.
+
+- **E19.** Luo Tong can identify an induced experience and describe a reversal of Shindig's effect. His conclusion about Ghostblade's heart has a much weaker basis. Yan Mo has heard something unusual about the same night. No general proof of immunity (R2–4).
+- **E20, 01–03.** Shang De takes credit for a persona. No dose, composition or formula. Luo Li claims a reduction of strength and says the system detected intense hostility. Correct both the cancellation alternative and the attribution of that full sentence to the readout. Warning graphics, a block, adhesive giving way, detached components still holding the man and the user's words must bear different weights. The Commission still wants a means of suppressing Trust Value. Electrical powers operate inside the wreck (R11–14, R17–21).
+- **04–06.** Strong temporal case for threat to family. Only Big Johnny grows. Gold arrives in stages. The eyes change before contact is clear. Queen is still touching the giant as she asks Qīng for help. Search and protection are visible. Leave healing, exact contributor at the break and literal time manipulation open. Nonconductivity is the father's account of a charm given before departure (R21–23).
+- **07 and H01.** The coin goes out of sight at the stand. The loud crack belongs with a later graphic change. Use R27 with X-RS-01–02 for the match to E11 and the masking of finger contact.
 
 ## P2-TF master rule table
 
