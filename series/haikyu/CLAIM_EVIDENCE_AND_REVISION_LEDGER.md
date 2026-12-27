@@ -18,7 +18,7 @@ last_updated: 2026-12-26
 
 ## Responsibility
 
-Route exact evidence to full arguments, retain counterreadings and record changing interpretations. This register has zero narrative evidence, claims or forecasts at INITIAL. Source inventory rows are administrative provenance, not literary findings.
+Route exact evidence to full arguments, retain counterreadings and record changing interpretations. This register began with zero narrative evidence, claims or forecasts. Evidence and claims enter with each accepted volume, and the current view gives their present wording. Source inventory rows are administrative provenance, not literary findings.
 
 ## Schemas and revision vocabulary
 
@@ -42,13 +42,34 @@ Append claim versions and revisions, preserving former formulations and full rou
 
 Freeze prospective forecasts before exposure; otherwise label RETROSPECTIVE_CONSISTENCY_TEST. Synthetic outputs stay separate and never count as primary observations or independent support. Current-view pointers can move after acceptance; frozen readings and predictions cannot be silently edited.
 
+## Current view
+
+Frontier: end of V01. Evidence, rivals and tests: [V01–V05 partition](ledgers/HQ_CLAIM_EVIDENCE_V01_V05.md).
+
+| Live claim | Present wording | Confidence |
+|---|---|---|
+| HQ-C-0001.v1 | The volume's rule, its protagonists' problems and its climax turn on whether someone is there to receive the ball | moderate to high for V01 |
+| HQ-C-0002.v1 | Being there is necessary and not sufficient; at the end the setter takes over the task of adjusting; untested | high for what is said, unresolved for the result |
+| HQ-C-0003.v1 | Kageyama's regard for Hinata's ability precedes their cooperation and is first spoken to him at i0188 | high |
+| HQ-C-0004.v1 | Refusal to lose explains mutual notice and does not solve the pair's problem | moderate |
+| HQ-C-0005.v1 | That the last toss of the final was refused is Kageyama's belief, unconfirmed by a teammate | high as belief, moderate as fact |
+| HQ-C-0006.v1 | Hinata lacked a like-minded setter and team, not help | high |
+| HQ-C-0007.v1 | Attacks credited to one player depend on several people, including opponents and errors | high for the listed cases |
+
+**Open disputes.** HQ-D-0001, voice of untailed lettering. HQ-D-0002, motive of the first toss. HQ-D-0003, whether the refusal was agreed. HQ-D-0004, the main account against refusal to lose and complementary talent.
+
+**Questions for V02.** Does the new toss work, and who adjusts? Does Kageyama's offer extend to others? How does Sugawara regard his own position? Why does eagerness irritate Tsukishima? What is the status of the scene at i0005–i0007, where the boy wears a uniform Hinata does not yet have? Does 居る (“to be there”) keep its marked use? No forecast is frozen.
+
+## Administrative gaps
+
 | Administrative obligation | Current state | Closure criterion |
 |---|---|---|
-| HQ-EA-001 No literary evidence or claims admitted | OPEN | Actual authorized inspection and accepted full reading with retrieval routes |
+| HQ-EA-001 Literary evidence and claims admitted for V01 only | CLOSED for V01 on acceptance of `HQ-TX-0001`; OPEN beyond | Actual authorized inspection and accepted full reading with retrieval routes |
 | HQ-EA-002 Colour/companion source layers can be conflated | OPEN | Every claim names exact witness/source class and admitted boundary |
-| HQ-EA-003 No forecasts or independent tests exist | NOT_STARTED | Genuine prospective freeze/evaluation or explicit retrospective label |
+| HQ-EA-003 No forecasts or independent tests exist after V01 | NOT_STARTED | Genuine prospective freeze/evaluation or explicit retrospective label |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | HQ-EH-001 | 2026-11-07 | Initialized evidence, claims, disputes and forecast schemas | Administrative baseline only; no invented literary argument |
 | HQ-EH-002 | 2026-12-26 | Opened for run HQ-RUN-20261226-COL-V01-V45 | Accepted rows go to five-volume partitions `ledgers/HQ_CLAIM_EVIDENCE_Vaa_Vbb.md`; this file keeps schemas, rules and the compact current view |
+| HQ-EH-003 | 2026-12-26 | Volume 01 integrated under `HQ-TX-0001` | Eighteen evidence rows, seven claims and four disputes in the V01–V05 partition; no revision or forecast |

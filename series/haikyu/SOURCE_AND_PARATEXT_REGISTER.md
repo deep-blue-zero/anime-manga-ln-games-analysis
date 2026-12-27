@@ -26,7 +26,7 @@ Identity is VERIFIED for all 47 witnesses. Admission is AUTHORIZED_NOT_ADMITTED 
 
 | Local witness key | Reported unit | Source lane |
 |---|---|---|
-| HQ-COL-V01 | Main colour V01 | Main candidate |
+| HQ-COL-V01 | Main colour V01 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0001`) |
 | HQ-COL-V02 | Main colour V02 | Main candidate |
 | HQ-COL-V03 | Main colour V03 | Main candidate |
 | HQ-COL-V04 | Main colour V04 | Main candidate |
@@ -141,6 +141,16 @@ Presence, identity, admission, inspection and analytical closure are independent
 
 A page map cannot be guessed from file counts. A duplicated image occurrence and a duplicate publication are different things. Verify spreads and reading order in the actual edition; retain covers/extra pages with explicit classification rather than silently subtracting them.
 
+## Current view
+
+| Volume | Witness | Admission and inspection | Closure | Rows |
+|---|---|---|---|---|
+| HQ-COL-V01 | HQ-WV-0001 | ADMITTED; 193 of 193 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0001`) | [V01–V05 partition](ledgers/HQ_SOURCE_PAGES_V01_V05.md) |
+
+- V01 has seven chapters (i0005–i0189), colophon and reproduced cover matter (i0190–i0193). Facing pages were confirmed by eye on two-page pictures. Profiles between chapters (i0086, i0110, i0130, i0150, i0170) are editorial paratext, and their numbers are not known to the characters.
+- HQ-SG-002 is narrowed for V01. The volume states that it combines the author's colour originals with digital colouring at Shūeisha from the author's drawings (i0002, i0190). It does not identify pages, and the relation to a monochrome edition is still unknown.
+- HQ-SG-004 is closed for V01, apart from partly legible names on a scoreboard (i0153, i0189).
+
 ## Source gaps
 
 | ID | Known limitation | Consequence | Closure requirement |
@@ -157,3 +167,4 @@ The source custodian proposes identity corrections; one series integrator owns t
 |---|---|---|---|
 | HQ-SH-001 | 2026-11-07 | Initialized metadata inventory and witness/component schemas | Forty-seven reported witnesses; five gaps; no narrative or companion content admitted |
 | HQ-SH-002 | 2026-12-26 | Opened for run HQ-RUN-20261226-COL-V01-V45 | Accepted rows go to five-volume partitions `ledgers/HQ_SOURCE_PAGES_Vaa_Vbb.md`; this file keeps schemas, rules and the compact current view |
+| HQ-SH-003 | 2026-12-26 | Volume 01 inspected and integrated under `HQ-TX-0001` | Page rows HQ-PG-0001 to HQ-PG-0011 in the V01–V05 partition; current view opened |

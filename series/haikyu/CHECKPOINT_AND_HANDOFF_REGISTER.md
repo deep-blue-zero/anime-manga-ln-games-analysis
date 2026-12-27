@@ -56,13 +56,24 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 | Image capability | STILL_IMAGE inspection verified in the coordinating context and in a separate agent context on V01 pages, including furigana and small balloons. At 760x1200 (V01–V20) drawn sound words can be misread at page size, so they are checked on an enlarged crop before quotation. The larger page size of V21–V45 is to be tested when V21 is admitted |
 | Prior exposure | The participants' models have general prior familiarity with this well-known series. Forecasts therefore carry limited prospective credit, and remembered facts are not evidence |
 
+## Current view
+
+| Item | State |
+|---|---|
+| Last transaction | `HQ-TX-0001`, HQ-COL-V01, ACCEPTED; [V01–V05 partition](ledgers/HQ_TRANSACTIONS_V01_V05.md) |
+| Reading | [Volume 01](readings/HQ_COL_V01_READING.md), 1.0 |
+| Participants | Principal 193 of 193 images; collective-action specialist and critical reviewer all 97 composites each |
+| Character qualification | Hinata and Kageyama QUALIFIED_PENDING; Sawamura, Sugawara, Tanaka, Tsukishima, Yamaguchi, Izumi and Sekimukai DEFERRED_EVIDENCE (HQ-RG-0001 to HQ-RG-0008) |
+| Debts carried forward | Partly legible scoreboard, three open voices and motives, one rally count; see the transaction |
+| Next checkpoint | After V05 at the latest; no early checkpoint is needed for V01 |
+
 ## Current gates
 
 | Gate | Current state | Required completion evidence |
 |---|---|---|
 | H0 foundation | PASSED WITH AMENDMENTS 2026-12-26 (`HQ-GR-0001`) | Independent sixteen-duty/source/schema/depth review |
 | H1 admission | PASSED 2026-12-26 for the main volumes (`HQ-GR-0002`); companions not admitted | Owner-bounded scope, verified source/capability, OPEN precondition |
-| H2 sequential | NOT_STARTED | Actual page inspection/full transactions |
+| H2 sequential | IN PROGRESS: 1 of 45 volumes accepted (193 of 8,975 images) | Actual page inspection/full transactions |
 | H3 longitudinal | NOT_STARTED | Individual/collective/relationship, time/knowledge and form reconciliation |
 | H4 claims | NOT_STARTED | Central retrieval and propagated revisions |
 | H5 role readiness | NOT_STARTED | Character/specialist coverage and explicit gap decisions |
@@ -81,7 +92,7 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 | HQ-DEP-A001 | HQ-SG-004 per-volume legibility and component mapping (bytes and page order verified 2026-12-26) | Every evidence and coverage claim | OPEN for volumes not yet accepted; closed volume by volume in `HQ-TX` |
 | HQ-DEP-A002 | HQ-SG-002 colour provenance/equivalence unknown | Visual/edition arguments and derivatives | OPEN; bound to supplied colour witness until comparative verification |
 | HQ-DEP-A003 | HQ-SG-003 companion boundary unknown | Prospective knowledge and character facts | OPEN; component classification and separate admission |
-| HQ-DEP-A004 | No narrative/ordinary/ensemble/voice evidence | All studies/synthesis/models | OPEN; staged source, reconciliation and readiness gates |
+| HQ-DEP-A004 | No narrative/ordinary/ensemble/voice evidence | All studies/synthesis/models | OPEN; evidence now accumulates volume by volume from HQ-COL-V01; reconciliation and readiness gates still ahead |
 
 Append actual results with their input boundary. Never fabricate hashes, run authorization, model settings or review outcomes. Preserve past holds and displaced reasoning. Git/workflow receipts own volatile publication state; the current entrypoint remains a present router.
 
@@ -89,3 +100,4 @@ Append actual results with their input boundary. Never fabricate hashes, run aut
 |---|---|---|---|
 | HQ-INT-H001 | 2026-11-07 | Initialized transactions, checkpoints, dependencies, roles and transfer | CLOSED bootstrap; all substantive source/synthesis/evaluation work unstarted |
 | HQ-INT-H002 | 2026-12-26 | Opened for run HQ-RUN-20261226-COL-V01-V45 | Accepted rows go to five-volume partitions `ledgers/HQ_TRANSACTIONS_Vaa_Vbb.md`; this file keeps schemas, rules and the compact current view |
+| HQ-INT-H003 | 2026-12-26 | Volume 01 reading and register changes prepared as `HQ-TX-0001` | ACCEPTED; frontier advanced to HQ-COL-V01 |
