@@ -64,3 +64,26 @@ Witness HQ-WV-0012: identity VERIFIED, admission ADMITTED, all 211 images inspec
 | HQ-PG-0145 | i0208–i0211 | Colophon, jacket flaps, inner cover | REVIEWED_MATERIAL for the publication data; the rest NO_MATERIAL_ADDITION | Paratext |
 
 Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.
+
+## Volume 13
+
+Arguments are in the [volume reading](../readings/HQ_COL_V13_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V13 unless marked V01 to V12.
+
+Witness HQ-WV-0013: identity VERIFIED, admission ADMITTED, all 219 images inspected on 2026-12-27 by the principal and the reviewer, and all but the first three and the last two also by the specialist; closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0146 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring |
+| HQ-PG-0147 | i0007–i0026 | Chapter 108 集結 (“Gathering”) | REVIEWED_MATERIAL | i0026 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0148 | i0027–i0050 | Chapter 109 開戦 (“Outbreak of War”) | REVIEWED_MATERIAL | Painted double page i0028–i0029; i0050 author's note |
+| HQ-PG-0149 | i0051–i0070 | Chapter 110 自由の為の力 (“Strength for the Sake of Freedom”) | REVIEWED_MATERIAL | i0070 profile of Terushima |
+| HQ-PG-0150 | i0071–i0090 | Chapter 111 未熟 (“Unripe”) | REVIEWED_MATERIAL | i0090 profiles of Futamata and Numajiri |
+| HQ-PG-0151 | i0091–i0110 | Chapter 112 アソビバ (“Playground”) | REVIEWED_MATERIAL | i0110 profiles of Bobata and Iizaka |
+| HQ-PG-0152 | i0111–i0129 | Chapter 113 アソビバ・2 (“Playground, 2”) | REVIEWED_MATERIAL | None |
+| HQ-PG-0153 | i0130–i0152 | Chapter 114 アソビバ・3 (“Playground, 3”) | REVIEWED_MATERIAL | Painted double page i0130–i0131; i0132 profiles of Higashiyama and Tsuchiyu; i0152 enlarged pictures, NO_MATERIAL_ADDITION |
+| HQ-PG-0154 | i0153–i0172 | Chapter 115 次へ (“On to the Next”) | REVIEWED_MATERIAL | i0172 profile of Misaki |
+| HQ-PG-0155 | i0173–i0194 | Chapter 116 VS和久谷南高校 (“Versus Wakutani South High”) | REVIEWED_MATERIAL | i0174 title lettering only and i0194 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0156 | i0195–i0215 | Chapter 117 小さな巨人戦の途中ですが (“In the Middle of the Little Giants' Battle, but…”) | REVIEWED_MATERIAL | Last chapter of the volume; i0214 joke page, NO_MATERIAL_ADDITION; i0215 profile of Nakashima |
+| HQ-PG-0157 | i0216–i0219 | Colophon, jacket flaps, inner cover | REVIEWED_MATERIAL for the publication data; the rest NO_MATERIAL_ADDITION | Paratext |
+
+Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.

@@ -113,3 +113,50 @@ All other outcomes are unchanged. For Tsukishima (HQ-RG-0040) the question of a 
 | HQ-DEP-0004 | HQ-C-0008.v6, HQ-C-0010.v8, HQ-C-0012.v11, HQ-C-0014.v10, HQ-C-0018.v7, HQ-C-0047.v3 | Portraits of Hinata, Kageyama, Sugawara, Azumane, Sawamura and Ukai; relationship study HQ-RG-0053; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
 
 HQ-DEP-0003 is RESOLVED_WITH_ROUTE to HQ-DEP-0004: its trigger is met by the new versions in V12, and no portrait or study had been written from the old ones.
+
+## Volume 13
+
+Arguments are in the [volume reading](../readings/HQ_COL_V13_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V13 unless marked V01 to V12.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0013 | HQ-COL-V13 / HQ-WV-0013 | 2026-12-27 | ACCEPTED |
+
+### Record of transaction 0013
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V12 (`HQ-TX-0012`). Exit: end of V13, i0213 for the story and i0219 for the volume. Chapters 108 to 117 |
+| Principal | 219/219 page images as 110 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. Earlier pages opened: V01 i0009; V06 i0056; V08 i0012–i0013, i0070–i0073, i0176; V09 i0186–i0187; V10 i0034–i0035; V11 i0064–i0065, i0142–i0143; V12 i0014–i0015, i0048–i0049, i0130–i0131, i0142, i0154–i0157 |
+| Collective-action specialist | 107 of 110 composites (i0004 to i0217), with rallies rebuilt from enlargements; no page of an earlier volume. Departure disclosed by the specialist: one text search returned lines of the V01–V10 partition ledgers and of the V08 reading beyond the current views, which showed that Aoba Jōsai had left Hinata unblocked in V08; the packet says so and does not use it as its own check. Did not open the other participants' folders |
+| Critical reviewer | All 219 images in stage 1, observations frozen before the draft was opened; then reviewed the draft, the freeze and the specialist packet, not the principal's notes; about 143 sentences of action compared with the page, 24 faulty. Earlier pages checked: V01 i0009; V06 i0056; V08 i0012–i0013, i0071–i0073, i0176; V09 i0186–i0187; V10 i0034–i0035; V11 i0064–i0065, i0143; V12 i0014–i0015, i0048–i0049, i0130–i0131, i0142, i0155–i0157 |
+| Independence | Three separate contexts of the same model family, all with general prior familiarity. Their agreement is therefore weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, seven major and 24 minor findings. All seven major ones were confirmed on reopened pages and accepted. M1, the ringed hand at i0197 belongs to Hinata's way of hitting: three places rewritten, HQ-C-0054 worded as Ukai's supposition. M2, the main account too wide: limited to the first match and its aftermath, two kinds of case separated, Takeda's enjoyment entered against it, second test added. M3, no cost at the desk: HQ-C-0043 keeps its wording. M4, the last rally: only the drawn touches, the noise and the limbs are stated, the collision stays an inference, no condition is named. M5, match point: Sawamura alone before the hitter, and the two who leave the ball. M6, order of the save at the gallery. M7, two cases of failed calls described anew. The minor findings were accepted, among them the name Anabara. Claims: HQ-C-0040 and HQ-C-0043 not revised, as advised; HQ-C-0008 preserved with a parallel, where the reviewer had allowed a new version too. Specialist: used for the judgement at match point, the dropping back, the two savers at i0060, Yachi's remark, the grammar at i0140, the parallel in V08 and Tanaka's receptions. Not adopted: the word “injury” for i0213, and two readings of names against the ruby. Details in section 10 of the [reading](../readings/HQ_COL_V13_READING.md) |
+| New claims | HQ-C-0053 and HQ-C-0054, both narrower than in the draft |
+| Corrected after the review | Not seen by the reviewer in the draft: section 3 as rebuilt; the two sentences on V08 i0013 and i0071–i0073; and 22 passages changed after the principal's own comparison: Hinata before the hall (i0008); the woman pulls Terushima back (i0010); the players of Niiyama turn with a glare (i0022); nobody gets a hand to the first point (i0038); “without seeing where” removed (i0047); the voice at i0060 only probably the coach's; Futamata scores against the block, not past it (i0063); Hinata's words not marked as thought (i0064); the withheld question answered within chapter 111 (i0086–i0089); “first words” removed (i0111); no page count for the interval (i0112); “leaving” removed (i0118); Misaki repeats the warning, question and answer return as memory (i0124–i0125); speakers at i0136 not separated; a small Bokuto beside Hinata (i0147); Terushima gives the word, then they run (i0149); Kuribayashi named in a caption, successor an inference (i0157); the player at the door (i0159); Sawamura's sentence before the ring (i0168); a caption beside Takeda and Ukai (i0183); Hinata twitches at two runners (i0185); order and gesture at i0207. Also the wording of the five new or revised claims, and cuts in sections 2, 4.1 to 4.4, 5, 7, 8 and 11 |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | ACCEPT_WITH_LISTED_FIXES, 2026-12-27, with no second review required. The settlement of M1 to M7, section 3 as rebuilt, the two sentences on V08, HQ-C-0038, 0047, 0048, 0053 and 0054 as worded, the ending, the synopsis and the exit state were examined and upheld. The 22 passages changed on the principal's own check and a sample of twenty others were compared with the page, and none was wrong. Fixes F1 to F3, in five replacements, rechecked on the page and entered the same day: F1, the speaker of the remark about the collision at i0060 left open between Obara and Sakunami; F2, three runners at i0185–i0187, of whom Kawatabi is the third; F3, the score 19–17 is printed at i0206 |
+| Outputs | The reading 1.0; Volume 13 rows in the six partitions; current views of the six root registers |
+| Retrieval check | In integration the composites with action of i0008 to i0213 were reopened, 166 passages that say who touches, throws, sets, blocks, hits, looks or speaks were compared with the page and logged: 120 right, 46 changed (24 on the reviewer's findings, 22 on the principal's own). Other quotations rest on the checks made while drafting and on the reviewer's sample |
+| Editorial check (contract 15.6) | Sample: synopsis, 3, all of 4, 5 to 11. New full names carry form, reading, locator and transliteration. SOURCE_REQUIRED_ANONYMITY: Misaki's older manager and captain (i0159). Reading not printed: 叶 (i0022). AMBIGUOUS_REFERENT left and marked: the hitter at i0041, the voice and the remark about the collision at i0060, the owner of the sentence at i0078, the call at i0121, the passer at i0190, the third touch at i0212. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation at its first use |
+| Debts | HQ-D-0001 (with i0065, i0078, i0085); who touched the ball at i0103; the gap at i0212. None blocks acceptance |
+| Early checkpoint | Not needed: no earlier claim is overturned; the one claim whose test was met has been revised |
+| Next operation | HQ-COL-V14, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0056 | HQ-SUB-088 Terushima with HQ-SUB-091 Misaki and HQ-SUB-092 Okudake | DEFERRED_EVIDENCE, first evidence | One match, a remembered question, a rebuke and its effect, an admission, a farewell | One day; Okudake in memory only; Terushima without Misaki | Reappearance |
+| HQ-RG-0057 | HQ-SUB-054 Nakashima | DEFERRED_EVIDENCE, first sustained evidence | Play, esteem for Karasuno, care for a teammate, a comic view of his home | Conduct under defeat; his own account of his technique | Rest of the match |
+
+All other outcomes are unchanged. For the relationship study (HQ-RG-0053) one gap is closed, a choice drawn in the quick (i0143–i0144), and neither says anything of the other as a person; it stays EARNED, WAITING. Sawamura (HQ-RG-0030) gains his own view of his limits (i0108), and his trigger, a scene in which his failure is discussed, is not met. Tsukishima (HQ-RG-0040) and Ukai Keishin (HQ-RG-0046) gain one case each, Aone (HQ-RG-0022) his first sentences to Hinata. The specialist question HQ-RG-0048 gains three failures round a call (i0060, i0121, i0211–i0212).
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0005 | HQ-C-0008.v6, HQ-C-0010.v8, HQ-C-0012.v11, HQ-C-0014.v10, HQ-C-0018.v7, HQ-C-0047.v4, HQ-C-0053.v1 | Portraits of Hinata, Kageyama, Sugawara, Azumane, Sawamura and Ukai; relationship study HQ-RG-0053; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
+
+HQ-DEP-0004 is RESOLVED_WITH_ROUTE to HQ-DEP-0005: its trigger is met by HQ-C-0047.v4, and no portrait or study had been written from the old version.

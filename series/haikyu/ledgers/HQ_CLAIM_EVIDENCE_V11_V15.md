@@ -187,3 +187,83 @@ Frozen on 2026-12-27 before any page of the volume and before its chapter titles
 | HQ-F-0053 | Karasuno win both matches of the first stage | A defeat, or the volume ends before | Supported, i0059, i0142 |
 | HQ-F-0054 | The first opponents get thoughts or a history of their own | They stay a body and a number | Supported, i0033–i0037, i0053–i0062, i0145 |
 | HQ-F-0055 | Tsukishima uses a lesson of the camp in an official match and still states no reason of his own | He states one, or does not differ from before | Partly supported: he anticipates and blocks, i0029, i0117, without a tie to a particular lesson; no reason, i0181 |
+
+## Volume 13
+
+Arguments are in the [volume reading](../readings/HQ_COL_V13_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V13 unless marked V01 to V12.
+
+Evidence rows were checked against the image on 2026-12-27 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0280 | i0024, i0049, i0064 | OBSERVATION | Terushima's wish to play more than anyone; Ukai on playing to the end; Hinata's “in earnest”; Takeda finds the opponents enjoyable, without a condition | 3, 4.1 to 4.3 |
+| HQ-E-0281 | i0042 | INFERENCE by a character | Sugawara: the uncertain element is normal for Jōzenji | 4.2 |
+| HQ-E-0282 | i0052–i0053, i0111, i0138 | EVALUATION by a character | Anabara: conviction and ability; foundation and pairs; will and skill as the condition of free play | 4.3, 4.6, 4.7 |
+| HQ-E-0283 | i0059–i0060 | Report at second hand, INFERENCE by a character, OBSERVATION | Two against two; two players dive for one ball after two calls | 4.3 |
+| HQ-E-0284 | i0063–i0065 | EVALUATION by characters | Takinoue on mentality and technique; the elder Ukai's saying on strength, passed on by Yamaguchi | 4.3 |
+| HQ-E-0285 | i0076–i0079 | EVALUATION by characters | No absolute reason to keep Hinata without the setter; Aone's reply; Hinata's “so much to do” | 4.4 |
+| HQ-E-0286 | i0074–i0086 | OBSERVATION | Sugawara's nine points; Narita; four runners and a back toss to Sawamura | 4.4 |
+| HQ-E-0287 | i0102–i0109 | OBSERVATION, SELF_REPORT | Sawamura's two touches, his forecast of the error, “foundation”, the banner; Terushima's memory | 4.5 |
+| HQ-E-0288 | i0112, i0118, i0123–i0127, i0133 | Statements of characters | Okudake's warning and request; Misaki on mood, patience, playground and thought | 4.6, 4.7 |
+| HQ-E-0289 | i0099, i0105, i0114–i0117, i0137–i0138 | OBSERVATION | Dropping back, and the exception that succeeds; conditional approval | 4.6, 4.7 |
+| HQ-E-0290 | i0121 | OBSERVATION | “Mine”, one balloon with two tails; both stop | 4.6 |
+| HQ-E-0291 | i0139–i0146 | OBSERVATION | Hinata unblocked and dug; a free place seen and hit; the next one read | 4.7 |
+| HQ-E-0292 | i0147–i0148 | OBSERVATION | Feint on Sawamura's reminder | 4.7 |
+| HQ-E-0293 | i0149–i0158 | OBSERVATION | Repeated attack, out; two players leave the ball; coach and manager accept it | 4.7, 4.8 |
+| HQ-E-0294 | i0169 | OBSERVATION | Sawamura at a desk with an open book, no text | 4.8 |
+| HQ-E-0295 | i0179–i0183, i0189 | OBSERVATION, SELF_REPORT | Wakutani are not surprised, touch the first quick, dig the second | 4.9 |
+| HQ-E-0296 | i0190–i0193, i0197–i0198 | OBSERVATION, INFERENCE by a character | Block-out off Hinata's hand; Ukai's comparison and his supposition on angle | 4.9, 4.10 |
+| HQ-E-0297 | i0201–i0203 | OBSERVATION | The ace recalled; middle blocker with Hinata; Azumane scores | 4.10 |
+| HQ-E-0298 | i0207–i0208 | OBSERVATION, comic | Nakashima steadies Kawatabi; his family; Takeda's “foundation” | 4.10 |
+| HQ-E-0299 | i0209–i0213 | OBSERVATION | Last rally; no third touch and no contact drawn; Sawamura on the floor | 4.10 |
+
+Earlier pages reopened for these rows: V01 i0009; V06 i0056; V08 i0012–i0013, i0070–i0073, i0176; V09 i0186–i0187; V10 i0034–i0035; V11 i0064–i0065, i0142–i0143; V12 i0014–i0015, i0048–i0049, i0130–i0131, i0142, i0154–i0157.
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0038.v3 | A place outside the court is also a source of knowledge that is used on it, and this knowledge has limits, as in v2. In V13 it is right in Sugawara's explanation of the opponents (i0042), in Misaki's time-out as judged by her coach (i0154), and in Ukai's advice to drop back at doubtful last balls (i0099, i0115–i0117). Tsukishima does not follow this advice and succeeds, and Ukai approves on condition of the success (i0137–i0138) | high for the cases, moderate as a generalization | HQ-E-0281, 0288, 0289 | He judged the ball not doubtful, so that no advice was set aside | Advice from outside that fails when it is followed, more than once |
+| HQ-C-0047.v4 | The new quick scores in official matches as in v3, and both parts of its test are met. A choice of place on a free side of the net is drawn once, with no blocker in front of Hinata (i0143–i0144). Opponents who prepare can answer the attack: Jōzenji leave him unblocked and dig him (i0140–i0141), Terushima reads the next choice (i0145–i0146), Wakutani touch the first ball, dig the second and are not surprised (i0179–i0181, i0189). A choice against a block and a heavier hit are not shown | high for the cases | HQ-E-0291, 0295 | The free place is an accident of a formation without a block | A direction chosen against a block; or an opponent who stops the attack for a whole set |
+| HQ-C-0048.v2 | A call alone does not settle whose ball it is, as in v1. In V13 calls that are made still fail: two players dive for one ball after “cover” and “leave it to me” (i0060), and “mine”, probably called by both, stops both (i0121). In the last rally no claiming call is printed, and the cause of the crash is open (i0211–i0212) | high for the cases, open for the last | HQ-E-0283, 0290, 0299 | Balloons are left out for the sake of the picture | A page that gives the cause of the crash |
+| HQ-C-0053.v1 | In the match with Jōzenji several speakers name a ground on which free play rests, and they mean different things: a mentality and a technique (Takinoue), a will and the skill to carry it out (Anabara), strength (the elder Ukai's saying), a playground, patience and thought (Misaki with Okudake). Sawamura's covering is a neighbouring case, joined to these by Terushima's memory (i0108) and not a statement about play | high for the statements, moderate for the grouping | HQ-E-0282, 0284, 0287, 0288 | The condition is stated mainly to a team that is losing. Against it: Takeda's enjoyment without a condition (i0064) and the unprepared successes of the first set (i0037–i0047) | Karasuno's play when the one who covers is missing; independently, Jōzenji's play without Misaki |
+| HQ-C-0054.v1 | Ukai supposes that Nakashima is the prefecture's nearest in style to the former “Little Giant”, and that he differs from Hinata by working on the angle at the block where Hinata aims at a fine spot | high as his supposition, which he hedges | HQ-E-0296 | The two skills are not exclusive: Hinata has scored off hands (V12 i0142) | The former player's way of hitting is described, or Hinata takes over the angle |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0139 | HQ-C-0038 | REVISE: v2 to v3 | Old: right and wrong advice of a reserve. New: advice of a manager and a coach, and a success without it | HQ-E-0288, 0289 |
+| HQ-R-0140 | HQ-C-0047 | REVISE: v3 to v4 | Old: no drawn choice. New: one, against no block; prepared opponents answer | HQ-E-0291, 0295 |
+| HQ-R-0141 | HQ-C-0048 | REVISE: v1 to v2 | Old: calls unheeded or clashing. New: also calls that stop both or keep nobody away | HQ-E-0283, 0290 |
+| HQ-R-0142 | HQ-C-0053 | NEW | Narrowed from “the volume” to the first match, with Takeda as counterevidence | HQ-E-0280, 0282, 0284, 0288 |
+| HQ-R-0143 | HQ-C-0054 | NEW | Entered as Ukai's hedged supposition only | HQ-E-0296 |
+| HQ-R-0144 | HQ-C-0040.v7 | PRESERVE with an addition | Its test is not met on i0027–i0213; at i0201–i0203 the threat of Hinata frees Azumane, an ordinary decoy. A new version proposed in the draft is withdrawn | HQ-E-0286, 0297 |
+| HQ-R-0145 | HQ-C-0043.v1 | PRESERVE, test open | Sawamura's desk is compatible with the teacher's warning; no cost is shown. A new version proposed in the draft is withdrawn | HQ-E-0294; V08 i0176 |
+| HQ-R-0146 | HQ-C-0008.v6 | PRESERVE with a parallel | An opponent's error at match point is not reproached on i0150–i0158; it cannot test how Karasuno speak of their own. Missed serves of Karasuno fall at no decisive moment (i0119, i0145, i0205) | HQ-E-0293 |
+| HQ-R-0147 | HQ-C-0014.v10, HQ-C-0018.v7 | PRESERVE with additions | 0014: nine points as setter, the four-man attack, advice. 0018: ignored by the block he is angrier than when blocked; the feint scores, reminder by Sawamura, lesson from Bokuto | HQ-E-0286, 0291, 0292 |
+| HQ-R-0148 | HQ-C-0002.v9, HQ-C-0007.v2 | PRESERVE with cases | 0002: the old quick was not found in play. 0007: the last point against Jōzenji joins a team's attack, its hitter's error and the judgement of two receivers | HQ-E-0293 |
+| HQ-R-0149 | HQ-C-0010.v8, HQ-C-0012.v11 | PRESERVE | A request followed by the ball, without a word from Kageyama (i0142–i0143); “these members” (i0102) | HQ-E-0291 |
+| HQ-R-0150 | HQ-C-0042.v1, HQ-C-0044.v3, HQ-C-0045.v2, HQ-C-0046.v2, HQ-C-0052.v1 | PRESERVE with cases | 0042: Misaki on lacks before the end and liking after it. 0044: “classic ace”. 0045, 0046: the present is worn, no reason, no word on the lie. 0052: its test is not met; Nakashima is a case from the other side of the net | HQ-E-0288, 0293, 0296, 0297 |
+| HQ-R-0151 | HQ-C-0011.v5, HQ-C-0032.v5, HQ-C-0033.v1, HQ-C-0035.v6 | PRESERVE | 0011: whether Hinata knew at i0202 that he drew the block is not shown. 0032: the call for the last touch at i0211 comes from a spectator. 0033: Narita plays because of an absence and of practice, not of membership (i0078). 0035: no test; Futakuchi measures a hitter by his setter, the reverse relation (i0076) | HQ-E-0285, 0297 |
+| HQ-R-0152 | HQ-C-0003.v1, HQ-C-0005.v1, HQ-C-0022.v4, HQ-C-0039.v2, HQ-C-0041.v1, HQ-C-0049.v1, HQ-C-0051.v1 and the settled claims | PRESERVE | Unchanged; no new evidence | None |
+
+Propagation: HQ-CS-0132, HQ-CS-0134, HQ-CS-0136, HQ-CS-0143 and HQ-CD-0061 to HQ-CD-0063 follow the new wordings. The new version of HQ-C-0047 meets the trigger of HQ-DEP-0004, which passes to HQ-DEP-0005.
+
+### Disputes
+
+No new dispute. HQ-D-0001: new cases at i0065, i0078 and i0085. HQ-D-0005: for the instrument, Futakuchi's judgement (i0076), conceded by Aone for the present (i0077–i0078); against it, Hinata's choice by sight (i0143–i0144) and his decision for the feint (i0148). HQ-D-0002, HQ-D-0003, HQ-D-0006 and HQ-D-0008: no new evidence.
+
+### Forecasts
+
+Frozen on 2026-12-27 before any page of the volume and before its chapter titles were seen. General prior familiarity limits the credit of all five. Graded by the principal and checked by the reviewer; not an independent held-out test.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0056 | Karasuno's first match of October is against the blond player's school, and he is named | Another school first; he stays in the stand | Supported, i0011, i0034, i0070 |
+| HQ-F-0057 | The other side's playful manner troubles Karasuno and is given a reason or history from inside, not simply refuted | Mere lack of seriousness, and punished | Supported, i0036–i0063, i0111–i0118, i0133 |
+| HQ-F-0058 | An unfinished weapon (Yamaguchi's serve, Nishinoya's toss, Tanaka's sharp cross) is used in an official match, with at least one failure | None is used, or all succeed at once | Not supported: none was identified on i0027–i0213 |
+| HQ-F-0059 | Karasuno win the match or matches completed in the volume | A defeat, or no match completed | Supported, i0151; the second match is unfinished |
+| HQ-F-0060 | A drawn choice of direction in the new quick, or quick and synchronised attack in one play | Again only undirected success | Supported by the first alternative only, against no block, i0143–i0144 |

@@ -202,3 +202,85 @@ Other ties: scoped no change.
 |---|---|---|---|---|
 | HQ-MC-0024 | Tsukishima (extends HQ-MC-0023) | Official match, report at home, offence named, request for teaching, play among adults | His own account of a reason | NOT_ASSESSED for modelling |
 | HQ-MC-0025 | Kageyama | A fear admitted and a resolve; advice to Hinata; dealings with Yachi | His view of Hinata as a partner | NOT_ASSESSED for modelling |
+
+## Volume 13
+
+Arguments are in the [volume reading](../readings/HQ_COL_V13_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V13 unless marked V01 to V12.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-088 | 照島遊児 | てるしま ゆうじ, i0070 | Terushima Yūji | V11 i0162; i0034 | Jōzenji (条善寺, じょうぜんじ, i0034), second-year, captain, wing spiker, 177.2 cm; the blond player of V11 and V12 |
+| HQ-SUB-089 | 二岐丈春 | ふたまた たけはる, i0090 | Futamata Takeharu | i0034 | Jōzenji, second-year, setter |
+| HQ-SUB-090 | 沼尻凛太郎, 母畑和馬, 飯坂信義, 東山勝道, 土湯新 | ぬまじり りんたろう, i0090; ぼばた かずま, いいざか のぶよし, i0110; ひがしやま かつみち, つちゆ あらた, i0132 | Numajiri Rintarō, Bobata Kazuma, Iizaka Nobuyoshi, Higashiyama Katsumichi, Tsuchiyu Arata | i0034 | Second-years of Jōzenji; Tsuchiyu is the libero |
+| HQ-SUB-091 | 三咲華 | みさき はな, i0098, i0172 | Misaki Hana | i0010; i0098 | Jōzenji, third-year, manager |
+| HQ-SUB-092 | 奥岳誠治 | おくだけ せいじ, i0112 | Okudake Seiji | i0108; i0112 | Jōzenji, former captain; left after the summer |
+| HQ-SUB-093 | 穴原 | あなばら, i0052 | Anabara | i0052 | Coach of Jōzenji since the present second-years entered; no given name seen |
+| HQ-SUB-094 | 栗林るな | くりばやし るな, i0157 | Kuribayashi Runa | i0157 | Jōzenji, first-year in the stand, probably the next manager |
+| HQ-SUB-095 | 花山, 白石, 松島, 鳴子, 秋保, 川渡 | はなやま, しろいし, まつしま, なるこ, あきう, かわたび, i0177 | Hanayama, Shiraishi, Matsushima, Naruko, Akiu, Kawatabi | i0177 | Players of Wakutani South (和久谷南, わくたにみなみ, i0171); Hanayama is the setter, Akiu the libero |
+| HQ-SUB-096 | 鬼首 | おにこうべ, i0207 | Onikōbe | i0207 | Coach of Wakutani South |
+
+**Name records.** HQ-SUB-054 Nakashima Takeru (V05 i0015) now has a profile: third-year, captain, wing spiker, 173.4 cm (i0215); “Wakutani-minami” and “Wakutani South” are one school. The player of Niiyama whom Tanaka addresses is written 叶 without a printed reading (i0022). Nakashima's family is named at i0208. Unnamed: Misaki's own older manager and captain (i0159).
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0132 | Hinata | Taken off without the setter, and finds much to do; asks for the ball when ignored by the block; sees, chooses and hits a free place; replaces it by a feint; becomes the target of a block-out, i0078–i0079, i0142–i0148, i0191–i0192 | One choice, against no block; the next was read; follows runners with his eyes, i0185, i0188 | CONDUCT; KNOWLEDGE | 4.4, 4.7, 4.9 |
+| HQ-CS-0133 | Kageyama | Blocks with his face, denies the nosebleed, returns; grins at Hinata's chosen hit, i0068–i0073, i0144 | Says nothing on it; no wish asked of a hitter | CONTINUED | 4.3, 4.4, 5.2 |
+| HQ-CS-0134 | Sawamura | Expects the pair's error, saves twice, offers a “foundation”; cheers Hinata with a story, reminds Kageyama of the ace; lies on the floor at the end, i0103–i0109, i0182, i0201, i0211–i0213 | A feint and a last hit pass him; tense before the first match, i0033 | REVEALED | 4.5, 4.9, 4.10 |
+| HQ-CS-0135 | Sugawara, Narita | Plays nine points as setter and conducts the four-man attack; scores twice from a practised timing, i0074–i0086 | His own idea is not mentioned | CONDUCT | 4.4 |
+| HQ-CS-0136 | Tsukishima | Wears his brother's present; keeps to the block against general advice and succeeds, i0032–i0033, i0137–i0138 | No reason stated | CONTINUED | 4.2, 4.7 |
+| HQ-CS-0137 | Azumane, Tanaka, Nishinoya | Scores through two blockers as the ace; digs three hits and leaves the last ball; saves with fist and with one arm, i0044–i0047, i0151, i0202–i0203, i0209–i0211 | Tanaka loses a ball off his arms, i0146 | CONTINUED | 4.7, 4.10 |
+| HQ-CS-0138 | Ukai Keishin | Takes up the word “play”; accepts an exception; supposes a likeness between Nakashima and the “Little Giant”, i0049, i0138, i0192–i0193, i0197–i0198 | Hedges each time | CONTINUED | 4.2, 4.7, 4.10 |
+| HQ-CS-0139 | Terushima | Plays for pleasure and superiority; admits that Karasuno play more freely; finds pleasure in thought; dares the failed attack again, i0024, i0126, i0141, i0149–i0154 | Loses the last point himself | KNOWLEDGE; CONDUCT | 4.6 to 4.8 |
+| HQ-CS-0140 | Misaki | Defends the old banner, rebukes, asks for patience and thought, at last says that she likes the style, i0098, i0123–i0133, i0151, i0157–i0159 | She leaves; her effect on later play is open | REVEALED | 4.5 to 4.8 |
+| HQ-CS-0141 | Anabara | Trusts conviction joined to skill; credits Misaki, i0052–i0053, i0111, i0138, i0154–i0156 | None | first evidence | 4.3, 4.8 |
+| HQ-CS-0142 | Aone, Futakuchi | Says of Hinata what he lacks for now, and announces that he will stop him; judges him by his setter, i0076–i0078, i0161 | The meeting is to come | CONDUCT | 4.4, 4.8 |
+| HQ-CS-0143 | Nakashima | Esteems Karasuno, plays off the blockers' hands, teases and steadies, is the second son of an unruly family, i0180, i0190–i0192, i0200, i0207–i0208 | Technique as Ukai supposes it | first sustained evidence | 4.9, 4.10 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0164 | Hinata → Kageyama (updates 0148) | Holds the fort in words; asks him for the next ball | i0073, i0083, i0142 | 5.2 |
+| HQ-REL-0165 | Kageyama → Hinata (updates 0149) | Reminds him of a boast, tells him to follow the ball; gives the ball asked for, without a word | i0083, i0144, i0188 | 5.2 |
+| HQ-REL-0166 | Sawamura → Hinata and Kageyama | Reckons with their failure and offers them a foundation; gives reminders and encouragement | i0107–i0109, i0147, i0182 | 4.5, 5.2 |
+| HQ-REL-0167 | Sawamura → Azumane (updates 0033) | Recalls him to the setter as the classic ace; proud of him in thought | i0201, i0203 | 4.10, 5.2 |
+| HQ-REL-0168 | Terushima ↔ Hinata (updates 0160) | Wants to beat him at play; is told that Hinata cannot lose with these members | i0067, i0101–i0102 | 4.5 |
+| HQ-REL-0169 | Misaki ↔ Terushima and the team | Rebuke on another's commission, late affection; familiar tone, polite thanks | i0098, i0123–i0127, i0157–i0158 | 5.2 |
+| HQ-REL-0170 | Okudake → Terushima, Misaki | Warns him and lets him keep his answer; entrusts the team to her | i0112, i0118 | 4.6 |
+| HQ-REL-0171 | Anabara → Misaki | Says that she understands the players better than he does | i0154 | 4.8 |
+| HQ-REL-0172 | Aone → Hinata (updates 0081) | Defends him by conceding his present lack; announces in words that he will stop him | i0077–i0078, i0161 | 4.4, 4.8 |
+| HQ-REL-0173 | Nakashima → Hinata, Kawatabi | Teases the one, distracts and restores the other | i0200, i0207 | 4.10 |
+| HQ-REL-0174 | Nakashima ↔ Sawamura | A look through the net after a provocation recognised | i0200 | 4.10 |
+| HQ-REL-0175 | Tsukishima ↔ Akiteru (updates 0152) | Is given sports glasses and wears them; answers curtly | i0032–i0033 | 4.2 |
+
+Other ties: scoped no change.
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0139 | 遊ぶ, アソビ, 遊び倒す (“play”, “play to the utmost”), extends HQ-L-0136 | Terushima, Ukai, Hinata, Misaki, Anabara, each in another sense | i0024, i0049, i0064, i0127, i0133, i0138 | 6 |
+| HQ-L-0140 | 遊び場, アソビバ (“playground”) | Okudake as quoted by Misaki; title of the volume | i0127 | 4.6, 6 |
+| HQ-L-0141 | 土台 (“foundation”); compare 基盤 (“base”), V12 i0048 | Anabara of training, Sawamura of his work, Takeda of Nakashima | i0108, i0111, i0208 | 4.5, 6 |
+| HQ-L-0142 | 自由, 自由度, 自由人 (“freedom”, “degree of freedom”, “free people”) | Title, Takinoue, Terushima, Nakashima's family | i0063, i0126, i0208 | 3, 4.10 |
+| HQ-L-0143 | 楽しくない (“no fun”) | Okudake, Misaki, Terushima | i0112, i0124–i0127 | 4.6 |
+| HQ-L-0144 | 質実剛健, 地味 (“plain, solid and strong”, “unshowy”) | Jōzenji's banner; Terushima of Sawamura | i0095–i0098, i0101, i0109 | 4.5 |
+| HQ-L-0145 | 考える (“think”) | Misaki in her warning and at the last ball | i0133, i0149–i0150 | 4.7 |
+| HQ-L-0146 | 見える (“can see”); compare V08 i0013 of the receiver Watari | Hinata before the chosen hit; Takeda of Nakashima | i0143, i0197 | 4.7, 4.10 |
+| HQ-L-0147 | 角度 (“angle”) | Ukai of Nakashima's hits | i0197–i0198 | 4.10 |
+| HQ-L-0148 | 王道エース (“classic ace”), extends HQ-L-0056 and HQ-L-0088 | Sawamura of Azumane | i0201 | 4.10 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0033 | Tanaka, Hinata, Sawamura | The night between the two days, without words | Two sleep, one sits at a desk; no reason given | i0169 |
+| HQ-O-0034 | Nakashima | At home with brothers, sister and parents | Comic; the one who looks after the others | i0208 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0026 | Sawamura | Speech to teammates, thought, own view of his limits, an evening alone, others' judgements | His own account of the cost; what happened at the end | NOT_ASSESSED for modelling |

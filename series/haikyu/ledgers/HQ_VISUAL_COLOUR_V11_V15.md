@@ -91,3 +91,39 @@ Arguments are in the [volume reading](../readings/HQ_COL_V12_READING.md); sectio
 | HQ-VX-0073 | i0088–i0089 | HQ-VX-0051: Karasuno with crows on a heap of refuse, painted across facing pages | Title picture, not an event of the story | 7 |
 
 No modality debt.
+
+## Volume 13
+
+Arguments are in the [volume reading](../readings/HQ_COL_V13_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V13 unless marked V01 to V12.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0061 | i0108–i0109 | Sawamura from behind beside the opponents' banner in full, after four pages about it | The page gives him the motto that its owners reject | A statement of the drawing; nobody remarks on it | 4.5 |
+| HQ-VF-0062 | i0143, i0145 | The court darkened as Hinata sees it, one patch of floor lit | A choice becomes visible that the hit alone would not show | Publisher's colour strengthens a drawn contrast | 4.7, 7 |
+| HQ-VF-0063 | i0149–i0150 | Misaki's sentence on failure and success cut by the page turn | Reproach becomes description | Serial habit | 4.7, 7 |
+| HQ-VF-0064 | i0133 | Words of the time-out printed after the restart, before the points | The points can be read as an answer | No player says that they result from it | 4.7 |
+| HQ-VF-0065 | i0192–i0193 | Ukai's comparison divided over facing pages around Hinata and Nakashima | Weighs more than its two hedges | None | 4.9 |
+| HQ-VF-0066 | i0211–i0213 | The third touch and the contact left out; reactions, then the body on the floor | The spectators' error is shared by the reader for a page | Economy | 4.10 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0049 | i0078 | 「わかってる」 (“knows”) in a balloon without tail over Hinata | Aone's by syntax, Hinata's by place | 4.4 |
+| HQ-VR-0050 | i0065 | Words on body and ball over pictures of Jōzenji | Yamaguchi's speech or the remembered saying | 6 |
+| HQ-VR-0051 | i0085 | 「菅原版!!!」 (“Sugawara version!!!”) without speaker | Editorial or Sugawara's | 6 |
+| HQ-VR-0052 | i0121 | One balloon with a tail to each side | Probably both call | 4.6 |
+| HQ-VR-0053 | i0147, i0197–i0198 | Diagrams of what others suppose: a hand marked with a ring for Hinata, angles for Nakashima | Ukai's and Sawamura's ideas, not sight | 4.10, 7 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0043 | i0032, i0111–i0112, i0118, i0133, i0159 | Dark blue gutters for the past, tinted balloons by speaker | Extends HQ-VC-0041 and HQ-VC-0042 | 7 |
+| HQ-VC-0044 | i0213 | Black gutters on the last page, no memory | Shows that gutter colour alone does not mark the past | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0074 | i0108–i0109 | V12 i0048–i0049, Sawamura saving a ball under the elder Ukai's words on a base | There an outsider speaks, here he himself | 4.5 |
+| HQ-VX-0075 | i0190–i0193, i0197 | HQ-VX-0068: hands of the block as a target; at V12 i0142 Hinata's shot, now Nakashima's off Hinata's hand | Same act, sides exchanged | 4.9 |
+| HQ-VX-0076 | i0140–i0144 | V08 i0012–i0013 and i0071–i0073: Hinata unblocked; the receiver sees well, now the hitter sees | Takinoue names the earlier match; the exchange of the verb is not remarked on | 4.7 |
+| HQ-VX-0077 | i0161 | V06 i0056: Aone's hand under the net, now a sentence | Different acts | 4.8 |
+| HQ-VX-0078 | i0211–i0213 | V09 i0186–i0187: collision of Hinata and Azumane | There the contact is drawn | 4.10 |
+
+No modality debt.

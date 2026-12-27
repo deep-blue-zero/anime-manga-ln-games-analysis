@@ -163,3 +163,72 @@ HQ-K-0050, HQ-K-0063, HQ-K-0069 and HQ-K-0076 are unchanged. For HQ-K-0074, Ukai
 | HQ-CD-0057 | Why does the first new quick beat Hyakuzawa? | Komaki's instruction to follow the ball; the attack is earlier than a block; he is a beginner | Contributory; the instruction explains the first case only |
 | HQ-CD-0058 | What wins the last point? | The soft block, Azumane's reception, Tanaka's pass, Hinata's hit, remembered words of Kageyama and Bokuto | Contributory; the aim is probable, not stated |
 | HQ-CD-0059 | Why does Tsukishima telephone his brother? | Hinata's offer to do it instead; the invitation of 11 August | Hinata's words are the nearest occasion; no reason stated (HQ-C-0045) |
+
+## Volume 13
+
+Arguments are in the [volume reading](../readings/HQ_COL_V13_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V13 unless marked V01 to V12.
+
+### Action movements
+
+Scores are Karasuno first.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0172 | i0035–i0038 | Azumane serves, Numajiri receives badly, Tsuchiyu reaches it, Terushima turns and hits from his end line | Point for Jōzenji | None | 4.2 |
+| HQ-A-0173 | i0039–i0041 | Bobata digs Tanaka's hit, Futamata kicks the ball up, a middle player hits at once | Past Kageyama's block, point | Hitter probably Iizaka | 4.2 |
+| HQ-A-0174 | i0044–i0049 | Net serve: Tanaka with one hand, Hinata with one hand beside the gallery railing, then his foot against the wall, Nishinoya with his fist | Falls between Tsuchiyu and Futamata, point | None | 4.2 |
+| HQ-A-0175 | i0060, i0062–i0063 | Higashiyama and Futamata dive for one ball after two calls; later Higashiyama tosses from the back row and Futamata, the setter, hits | A collision; 17–17 | The voice at i0060 is probably the coach's | 4.3 |
+| HQ-A-0176 | i0068–i0076 | Kageyama blocks Futamata's second-ball hit with his face; nosebleed; Sugawara and, two pages later, Narita replace the pair | 20–17, then both off | None | 4.3, 4.4 |
+| HQ-A-0177 | i0079–i0086 | Narita scores twice from Sugawara; four run at once, and Sugawara tosses backwards to Sawamura | 24–21 | None | 4.4 |
+| HQ-A-0178 | i0086–i0094 | Jōzenji copy the four-man attack; Futamata sets, Terushima swings past the ball | 25–21, first set | None | 4.4 |
+| HQ-A-0179 | i0101–i0107 | Failed quick; Sawamura sends the ball over; Futamata digs, Tsuchiyu reaches, Terushima hits; Sawamura receives; Kageyama and Hinata repeat the quick | First point of the second set | Who touched the failed ball | 4.5 |
+| HQ-A-0180 | i0114–i0123 | Karasuno drop back from the block, Tanaka digs Iizaka, Hinata scores; Terushima serves out; two receivers stop at one ball; Futamata hits out | 17–11, time-out of Jōzenji | Speakers of the call at i0121, probably both | 4.6 |
+| HQ-A-0181 | i0134–i0138 | Higashiyama's feint before Sawamura; Futamata feigns a hit and sets to Terushima; Tsukishima blocks Bobata alone | 19–15, 19–16, 20–16 | None | 4.7 |
+| HQ-A-0182 | i0139–i0141 | Jōzenji leave Hinata unblocked; Tsuchiyu digs, Terushima kicks up, Numajiri hits | 20–18 | What Terushima told his players | 4.7 |
+| HQ-A-0183 | i0142–i0144 | Nishinoya receives, no block; Hinata sees a free place and hits there past Tsuchiyu | 21–18 | Kageyama's reason for the toss | 4.7 |
+| HQ-A-0184 | i0145–i0146 | Hinata aims at the free place again; Terushima runs in and takes it above his head, Futamata sets, Iizaka scores off Tanaka's arms | 23–20 | None | 4.7 |
+| HQ-A-0185 | i0147–i0148 | On Sawamura's reminder Hinata drops the ball in front of the diving Terushima | 24–20 | None | 4.7 |
+| HQ-A-0186 | i0149–i0153 | Jōzenji repeat the copied attack; Terushima hits past Sawamura, who jumps alone; Tanaka and Hinata leave the ball | Out, 25–20 | None | 4.7 |
+| HQ-A-0187 | i0178–i0187 | Against Wakutani: Nakashima gets his arms to the first quick; Nakashima receives, Hanayama sets, Kawatabi comes round and hits past Tanaka | 1–0, 1–1 | None | 4.9 |
+| HQ-A-0188 | i0188–i0192 | Shiraishi digs Hinata's quick; Nakashima hits the edge of one of Hinata's hands before a block of three | 1–2 | Who passes to Nakashima | 4.9 |
+| HQ-A-0189 | i0196–i0203 | Nakashima off the block; quick at Akiu's body; Tanaka digs, Kageyama sets, Azumane hits through two while the middle blocker follows Hinata | 14–15, 15–15, 16–15 | None | 4.10 |
+| HQ-A-0190 | i0209–i0213 | Sawamura serves; Kawatabi, Hanayama, Naruko; Tanaka digs; Azumane hits, Akiu digs; Nakashima off three blockers; Sawamura punches the ball up in a dive, Nishinoya reaches it with one arm; a crash; the ball falls from the tape | Point for Karasuno; Sawamura lies on the floor | Third touch, contact, partner, condition, printed score | 4.10 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0061 | i0007–i0169 | 25 October, first day of the deciding tournament, in Sendai, with the evening; continues HQ-T-0059 | High |
+| HQ-T-0062 | i0169–i0213 | The second day, 26 October by the dates given in V12 | High for the relation |
+| HQ-T-0063 | i0111–i0112, i0118 | Jōzenji's past: two years ago, the coach's first year, the summer, the leaving of the third-years | High for the order |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0084 | More than half of Jōzenji's practice is two against two | Date Tech, from Sakunami; the reader, from the coach | Karasuno, so far as shown | i0059–i0060, i0111 |
+| HQ-K-0085 | Without Kageyama there is no absolute reason to keep Hinata on the court | Futakuchi and Aone; Hinata thinks alike on his own account | That others say it: Hinata, so far as shown | i0076–i0079 |
+| HQ-K-0086 | The pair's quick has changed since the summer | Date; Jōzenji and Wakutani by play or preparation | None stated | i0155, i0180–i0181 |
+| HQ-K-0087 | Okudake asked Misaki to rouse the team | Misaki; the team since the time-out | None stated | i0118, i0126 |
+| HQ-K-0088 | Ukai thinks Nakashima perhaps nearest in style to the former “Little Giant” | Takeda | Hinata is not shown hearing it | i0192–i0193 |
+| HQ-K-0089 | Sawamura sits over books on the evening between the two days | The reader | Nobody at Karasuno is shown to know | i0169 |
+
+For HQ-K-0060, the content of what Hinata sees is now drawn (i0143, i0145); that Kageyama knows it is not shown.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0056 | Jōzenji | Freedom to improvise rests on two-against-two practice; each player may set, hit and receive | Anabara | i0052–i0053, i0059–i0060, i0111 |
+| HQ-G-0057 | Karasuno | At doubtful last balls the front players drop back and receive; an exception is accepted when it succeeds | Ukai; Sawamura gives the order | i0099, i0115, i0138 |
+| HQ-G-0058 | Jōzenji | A manager may criticise the way of playing in a time-out, after apologising to the coach | Misaki, on Okudake's request | i0123–i0127, i0154 |
+| HQ-G-0059 | Wakutani | One tall blocker goes with Hinata, the others narrow the course for the receivers | Shimada's and Ukai's descriptions | i0200–i0201 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0060 | Why does Jōzenji's improvisation succeed? | Conviction and ability (Anabara); training in pairs (Sakunami); mentality and technique (Takinoue); strength (the elder Ukai's saying) | Contributory; four outlooks |
+| HQ-CD-0061 | Why does Hinata's hit at i0144 score? | No block; he sees the free place; Kageyama's toss and Nishinoya's reception | Contributory; the absence of a block is a condition |
+| HQ-CD-0062 | What ends the match with Jōzenji? | Terushima's hit goes out; two receivers leave it; an attack that all of them chose | Contributory |
+| HQ-CD-0063 | Why does Sawamura lie on the floor? | A collision, most probably with Tanaka | Inference; contact not drawn |
