@@ -19,7 +19,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`azur-lane`](characters/index/azur-lane.md) | 5 |
 | [`birdie-wing`](characters/index/birdie-wing.md) | 27 |
 | [`blue-archive`](characters/index/blue-archive.md) | 47 |
-| [`chainsaw-man`](characters/index/chainsaw-man.md) | 22 |
+| [`chainsaw-man`](characters/index/chainsaw-man.md) | 23 |
 | [`chiramune`](characters/index/chiramune.md) | 10 |
 | [`classroom-of-the-elite`](characters/index/classroom-of-the-elite.md) | 8 |
 | [`cornered-mouse`](characters/index/cornered-mouse.md) | 4 |
@@ -49,7 +49,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`ntr-netsuzou-trap`](characters/index/ntr-netsuzou-trap.md) | 4 |
 | [`one-punch-man`](characters/index/one-punch-man.md) | 5 |
 | [`oreimo`](characters/index/oreimo.md) | 8 |
-| [`overlord`](characters/index/overlord.md) | 26 |
+| [`overlord`](characters/index/overlord.md) | 34 |
 | [`peach-girl`](characters/index/peach-girl.md) | 6 |
 | [`project-sekai`](characters/index/project-sekai.md) | 20 |
 | [`psycho-pass`](characters/index/psycho-pass.md) | 5 |
@@ -238,6 +238,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Dark Stalker (Yorimichi 4)](characters/index/konosuba.md#yorimichi04-retired-dark-stalker) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi04-retired-dark-stalker@original-light-novel` | — |
 | [Darkness](characters/index/konosuba.md#darkness) | Original light-novel continuity, main-principal and expanded analysis | `konosuba:darkness@original-light-novel` | Dustiness Ford Lalatina |
 | [Decartes](characters/index/blue-archive.md#decartes) | Blue Archive game | `blue-archive:decartes@game` | — |
+| [Decem Hougan](characters/index/overlord.md#decem-hougan) | Japanese light novels | `overlord:decem-hougan@japanese-light-novels` | Elf King; Decem Hougan; デケム・ホウガン |
 | [Demiurge](characters/index/overlord.md#demiurge) | Japanese light novels | `overlord:demiurge@japanese-light-novels` | デミウルゴス |
 | [Demon King](characters/index/konosuba.md#demon-king) | Original light-novel continuity, scoped Tier 2 cohort monograph | `konosuba:demon-king@original-light-novel` | 八坂恭一; Yasaka Kyōichi |
 | [Denia](characters/index/wuthering-waves.md#denia) | Wuthering Waves game | `wuthering-waves:denia@game` | — |
@@ -370,6 +371,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hiiragi Mao](characters/index/love-live-superstar.md#hiiragi-mao) | Love Live! Superstar!! television anime | `love-live-superstar:hiiragi-mao@television-anime` | 柊摩央 |
 | [Hijirisawa Yuna](characters/index/love-live-superstar.md#hijirisawa-yuna) | Love Live! Superstar!! television anime | `love-live-superstar:hijirisawa-yuna@television-anime` | Hijirisawa Yuuna; Hijirisawa Yūna; 聖澤悠奈 |
 | [Hildegard von Mariendorf](characters/index/legend-of-the-galactic-heroes.md#hildegard-von-mariendorf) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:hildegard-von-mariendorf@original-novels` | Empress Hildegard; Hilda |
+| [Hilma Cygnaeus](characters/index/overlord.md#hilma-cygnaeus) | Japanese light novels | `overlord:hilma-cygnaeus@japanese-light-novels` | Hilma Cygnaeus; ヒルマ・シュグネウス |
 | [Himari](characters/index/blue-archive.md#himari) | Blue Archive game | `blue-archive:himari@game` | 明星ヒマリ |
 | [Himemiya Karen](characters/index/makeine.md#himemiya-karen) | Makeine light novel | `makeine:himemiya-karen@light-novel` | 姫宮 華恋 |
 | [Himeno](characters/index/chainsaw-man.md#himeno) | Japanese main manga | `chainsaw-man:himeno@japanese-manga` | 姫野 |
@@ -537,6 +539,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Laios Touden](characters/index/delicious-in-dungeon.md#laios-touden) | Japanese manga | `delicious-in-dungeon:laios-touden@manga` | ライオス; ライオス・トーデン |
 | [Lakan](characters/index/the-apothecary-diaries.md#lakan) | Japanese light novels | `the-apothecary-diaries:lakan@japanese-light-novels` | Lakan; 羅漢; ラカン |
 | [Lake Tranquility Girl (Dust 3)](characters/index/konosuba.md#dust03-lake-tranquility-girl) | Original light-novel continuity, bounded character study | `konosuba:dust03-lake-tranquility-girl@original-light-novel` | — |
+| [Lakyus Alvein Dale Aindra](characters/index/overlord.md#lakyus) | Japanese light novels | `overlord:lakyus@japanese-light-novels` | Lakyus Alvein Dale Aindra; ラキュース・アルベイン・デイル・アインドラ |
 | [Lalatine](characters/index/konosuba.md#lilac-lalatine) | Original light-novel continuity, scoped cohort monograph | `konosuba:lilac-lalatine@original-light-novel` | ライラック・ロッド・ララティーナ; ララティーヌ |
 | [Lana Colette](characters/index/silent-witch.md#lana-colette) | Silent Witch Japanese light novels | `silent-witch:lana-colette@light-novel` | ラナ・コレット |
 | [Lara](characters/index/sayonara-lara.md#lara) | Television anime continuity | `sayonara-lara:lara@anime` | — |
@@ -718,11 +721,13 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [owl](characters/index/the-idolmaster.md#owl) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:owl@mobile-game` | — |
 | [Ozuma](characters/index/konosuba.md#ozuma) | Original light-novel continuity, bounded expanded cohort | `konosuba:ozuma@original-light-novel` | ザトゥ・オズマ |
 | [Pain](characters/index/konosuba.md#pain) | Original light-novel continuity, scoped Tier 2 cohort monograph | `konosuba:pain@original-light-novel` | ペイン |
+| [Pandora's Actor](characters/index/overlord.md#pandoras-actor) | Japanese light novels | `overlord:pandoras-actor@japanese-light-novels` | Pandora's Actor; パンドラズ・アクター |
 | [Patrasche](characters/index/re-zero.md#patrasche) | Re:Zero main light novel | `re-zero:patrasche@light-novel` | パトラッシュ |
 | [Paul](characters/index/mushoku-tensei.md#paul) | Japanese light-novel continuity | `mushoku-tensei:paul@light-novel` | — |
 | [Paul von Oberstein](characters/index/legend-of-the-galactic-heroes.md#paul-von-oberstein) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:paul-von-oberstein@original-novels` | — |
 | [Perie](characters/index/konosuba.md#perie) | Original light-novel continuity, bounded expanded cohort | `konosuba:perie@original-light-novel` | ペリエ |
 | [Petra Leyte](characters/index/re-zero.md#petra-leyte) | Re:Zero main light novel | `re-zero:petra-leyte@light-novel` | ペトラ・レイテ |
+| [Philip Didon Līru Mocharasu](characters/index/overlord.md#philip) | Japanese light novels | `overlord:philip@japanese-light-novels` | Philip Didon Līru Mocharasu; フィリップ・ディドン・リイル・モチャラス |
 | [Phoebe](characters/index/wuthering-waves.md#phoebe) | Wuthering Waves game | `wuthering-waves:phoebe@game` | — |
 | [Pickles](characters/index/konosuba.md#pickles) | Original light-novel continuity, bounded expanded cohort | `konosuba:pickles@original-light-novel` | トランザム・ルッソ・ピクルス |
 | [Plana](characters/index/blue-archive.md#plana) | Blue Archive game | `blue-archive:plana@game` | — |
@@ -797,6 +802,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Sakura](characters/index/tokyo-7th-sisters.md#sakura-child) | Tokyo 7th Sisters game | `tokyo-7th-sisters:sakura-child@game` | — |
 | [Sakurai Hiroto](characters/index/makeine.md#sakurai-hiroto) | Makeine light novel | `makeine:sakurai-hiroto@light-novel` | 桜井 弘人 |
 | [Sakurakoji Kinako](characters/index/love-live-superstar.md#sakurakoji-kinako) | Love Live! Superstar!! television anime | `love-live-superstar:sakurakoji-kinako@television-anime` | 桜小路きな子 |
+| [Samurai Sword](characters/index/chainsaw-man.md#samurai-sword) | Japanese main manga | `chainsaw-man:samurai-sword@japanese-manga` | サムライ; モミアゲマン; 若; サムライソード |
 | [Santa Claus](characters/index/chainsaw-man.md#santa-claus) | Japanese main manga | `chainsaw-man:santa-claus@japanese-manga` | 師匠; サンタクロース |
 | [Saori](characters/index/blue-archive.md#saori) | Blue Archive game | `blue-archive:saori@game` | — |
 | [Sara](characters/index/mushoku-tensei.md#sara) | Japanese light-novel continuity | `mushoku-tensei:sara@light-novel` | — |
@@ -909,6 +915,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Tomozaki](characters/index/tomozaki.md#tomozaki) | Bottom-Tier Character Tomozaki light novel | `tomozaki:tomozaki@light-novel` | — |
 | [Totsuki Sheena](characters/index/kimishinu.md#totsuki-sheena) | KimiShinu manga through Volume 9 and side stories | `kimishinu:totsuki-sheena@manga-v09-side-stories` | トツキ・シーナ |
 | [Toya](characters/index/project-sekai.md#toya) | Project SEKAI game — Vivid BAD SQUAD | `project-sekai:toya@game` | — |
+| [Tsaindorcus Vaision](characters/index/overlord.md#tsaindorcus-vaision) | Japanese light novels | `overlord:tsaindorcus-vaision@japanese-light-novels` | Tsa; Tsaindorcus Vaision; ツァインドルクス゠ヴァイシオン; ツアー |
 | [Tsubaki](characters/index/maebashi-witches.md#tsubaki) | Maebashi Witches anime | `maebashi-witches:tsubaki@anime` | 山田 椿; Yamada Tsubaki |
 | [Tsukasa](characters/index/project-sekai.md#tsukasa) | Project SEKAI game — Wonderlands×Showtime | `project-sekai:tsukasa@game` | — |
 | [Tsukasa Akeuraji](characters/index/medalist.md#tsukasa-akeuraji) | Japanese manga | `medalist:tsukasa-akeuraji@manga` | 明浦路司; Akeuraji Tsukasa |
@@ -998,11 +1005,13 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Yuzuki Nanase](characters/index/chiramune.md#yuzuki-nanase) | Chiramune light novel | `chiramune:yuzuki-nanase@light-novel` | — |
 | [Yūki](characters/index/shiboyugi.md#yuuki) | Japanese light-novel continuity | `shiboyugi:yuuki@light-novel` | 反町友樹; 幽鬼; Sorimachi Yūki |
 | [Yūko](characters/index/chainsaw-man.md#yuko) | Japanese main manga | `chainsaw-man:yuko@japanese-manga` | ユウコ |
+| [Zanac Valleon Igana Ryle Vaiself](characters/index/overlord.md#zanac) | Japanese light novels | `overlord:zanac@japanese-light-novels` | Zanac Valleon Igana Ryle Vaiself; ザナック・ヴァルレオン・イガナ・ライル・ヴァイセルフ |
 | [Zani](characters/index/wuthering-waves.md#zani) | Wuthering Waves game | `wuthering-waves:zani@game` | — |
 | [Zanoba](characters/index/mushoku-tensei.md#zanoba) | Japanese light-novel continuity | `mushoku-tensei:zanoba@light-novel` | — |
 | [Zaryusu Shasha](characters/index/overlord.md#zaryusu-shasha) | Japanese light novels | `overlord:zaryusu-shasha@japanese-light-novels` | ザリュース・シャシャ |
 | [Zenba Nana](characters/index/fx-fighter-kurumi-chan.md#zenba-nana) | Japanese manga | `fx-fighter-kurumi-chan:zenba-nana@manga` | 善波なな; Zenba Nana; ばなな |
 | [Zereschilt](characters/index/konosuba.md#zereschilt) | Original light-novel continuity, scoped current monograph | `konosuba:zereschilt@original-light-novel` | 残虐公; ゼーレシルト |
+| [Zesshi](characters/index/overlord.md#zesshi) | Japanese light novels | `overlord:zesshi@japanese-light-novels` | Zesshi; Zesshi Zetsumei; 絶死絶命 |
 | [Zesta](characters/index/konosuba.md#zesta) | Original light-novel continuity, bounded character study | `konosuba:zesta@original-light-novel` | ゼスタ |
 | [Ōgaki Chiaki](characters/index/yuru-camp.md#ogaki-chiaki) | Japanese manga | `yuru-camp:ogaki-chiaki@manga` | 大垣千明 |
 | [シャオ・ヘイフォン](characters/index/tokyo-7th-sisters.md#xiao-heifeng) | Tokyo 7th Sisters game | `tokyo-7th-sisters:xiao-heifeng@game` | — |
