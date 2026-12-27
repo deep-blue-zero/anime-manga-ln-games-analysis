@@ -3,17 +3,17 @@ title: "Overlord — Analytical method"
 artifact_id: OVL_ANALYTICAL_METHOD
 artifact_type: analytical_method
 series: overlord
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: OVL-INITIAL
-authority_scope: "Source inspection and evidentiary judgment for future authorized readings"
-source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 metadata only; no admitted narrative"
+authority_scope: "Source inspection and evidentiary judgment for authorized sequential readings"
+source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; no admitted narrative prior to V01 closeout"
 canonical_home: series/overlord/OVL_ANALYTICAL_METHOD.md
 created: 2026-11-15
-last_updated: 2026-11-15
+last_updated: 2026-12-26
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -32,7 +32,14 @@ Distinguish event time, text disclosure, acquisition of knowledge by each actor,
 
 ## Prose, register and edition-dependent art
 
-Use the supplied original Japanese as authority for names, pronouns, shifting registers, omitted subjects, titles and printed game terms. Keep ruby base and reading distinct with a brief checked anchor and labeled gloss when necessary; reliable speaker attribution matters more than a tidy English label. Pair volume/section/paragraph with a public evidence ID resolving privately to the verified EPUB witness digest, spine member, paragraph and optional character range; use clearly identified asset/occurrence IDs for admitted plates or maps. Focus illustration analysis on authorized original witness layout and function in a verified still-image lane. A map, image or place label may frame the reader's access or show a depicted feature; it does not override who was present or what the prose establishes. Check original text on any material discrepancy. Exclude illustrations outside admissible components from the actual reading frontier.
+Use the supplied original Japanese as authority for names, pronouns, shifting registers, omitted subjects, titles and printed game terms. Keep ruby base and reading distinct with a brief checked anchor and labeled gloss when necessary; preserve native game/spell typography (such as `《...》` and `〈...〉` brackets, emphasis dots, and inline gaiji glyphs) without conflating markup ruby with native prose punctuation; reliable speaker attribution matters more than a tidy English label. Pair volume/section/paragraph with a public evidence ID resolving privately to the verified EPUB witness digest, spine member, paragraph and optional character range; use clearly identified asset/occurrence IDs for admitted plates or maps. Focus illustration analysis on authorized original witness layout and function in a verified still-image lane. A map, image or place label may frame the reader's access or show a depicted feature; it does not override who was present or what the prose establishes. Check original text on any material discrepancy. Exclude illustrations outside admissible components from the actual reading frontier.
+
+Apply [analytical handoff contract §15](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md#15-named-subjects-and-referential-clarity-in-analytical-prose) (`v1.6`) to all substantial analytical prose, synopses, ledgers and reviews:
+
+- **Exposition, quotations and translation (§15.7–§15.8):** Write analytical exposition, headings, summaries and ledger commentary in English. Quote verified original Japanese (`EXACT_VERIFIED` against the witness) immediately followed by a parenthetical English translation, e.g. `「全身鎧」 (“full plate” [ruby: フルプレート])`; distinguish verbatim quotes from paraphrase, identify analyst translations at document level, explain translation loss when register, wordplay, address or omitted subjects affect the argument, and preserve plausible alternatives.
+- **Impersonal academic voice (§15.9):** Write substantial analytical prose in clear, impersonal third-person academic English without first-person singular or plural analyst narration (`I`, `we`, `my`, `our`), while preserving attributed source quotations and demarcated methodological/operational provenance records.
+- **Japanese name, ruby and spelling evidence (§15.2):** Treat original written script, kana reading and official Latin-script/English spelling as separate evidence-bearing facts. Verify personal-name readings strictly from source furigana/ruby, attributable official Japanese listings or unambiguous spoken witnesses—never from ordinary kanji dictionaries, fan databases or model inference. Prefer verified official licensed light-novel spellings for the admitted continuity when verified; label consistent romanizations of verified kana readings as project transliterations, record verification status (`verified`, `transliterated`, `disputed`, `unknown`) with exact locators in [command and world ledger](OVL_COMMAND_AND_WORLD_LEDGER.md) and unit readings/checkpoints, and never consult future narrative material to settle a prospective name.
+- **Dispassionate ethical-evidence retention (no scores):** Track morally consequential conduct, intentions, values, alternatives, treatment of subordinates/allies/outsiders, power asymmetries, constraints, stated justifications versus observed practice and consequences with non-sensational source fidelity, distinguishing in-universe norms, character attitudes, narrator presentation and analyst evaluation. Preserve qualitative PACTRIH-relevant ethical evidence in readings and project-local ledgers without ever assigning PACTRIH axis scores, numeric ethical ratings or PACTRIH eligibility dispositions inside `series/overlord/`.
 
 ## Read-through transaction
 
@@ -40,4 +47,4 @@ Obtain the approved configuration and record actual exposure separately for ever
 
 After brief witness and entering context, place a clearly labeled **Current-unit story synopsis** before the thesis, close reading or ledger inventory. Once the applicable prospective captures are frozen, write coherent, accessible prose following the participants, stakes, concrete actions and mechanics, material disclosures, causal turning points and ending. Attribute testimony, inference and disputed outcomes; retain actual source limits and give stable evidence pointers for load-bearing events. It is a spoiler-bearing orientation to the admitted unit only, kept from all earlier-horizon participants. It neither substitutes for causal argument nor supplies independent evidence.
 
-Complete the canonical reading with a witness/coverage receipt, entering and exit records, the synopsis, causal and formal close reading of decisive and countervailing scenes, character and directed relationship changes, independent review and reconciliation, and a ledger delta or explicit no material change in each required home. Cite source evidence, distinguish reports and inferences, and keep each unresolved material question or coverage debt visible. Freeze prospective judgments separately from later outcomes and synopsis. Unit completion requires the architecture's source and contribution checks, not just a readable draft.
+Complete the canonical reading (`readings/OVL_Vnn_DEEP_READING.md`, `artifact_type: deep_reading`) together with its pre-exposure entering freeze (`checkpoints/OVL_Vnn_ENTERING_STATE.md`, `artifact_type: entering_state_freeze`) and unit closeout checkpoint (`checkpoints/OVL_Vnn_CHECKPOINT.md`, `artifact_type: unit_checkpoint`), containing a witness/coverage receipt, entering and exit records, the synopsis, causal and formal close reading of decisive and countervailing scenes, character and directed relationship changes, independent review and reconciliation, a bounded [handoff §15.6](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md#156-editorial-verification-before-semantic-acceptance-authority-promotion-or-integration) editorial verification receipt (covering the six controlled name/reference labels plus §15.2 name-evidence and §15.7–§15.9 checks), and a ledger delta or explicit no material change in each required home. Cite source evidence, distinguish reports and inferences, and keep each unresolved material question or coverage debt visible. Freeze prospective judgments separately from later outcomes and synopsis. Unit completion requires the architecture's source, editorial and contribution checks, not just a readable draft.

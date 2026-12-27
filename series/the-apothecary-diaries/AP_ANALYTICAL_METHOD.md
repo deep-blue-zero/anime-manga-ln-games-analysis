@@ -2,16 +2,16 @@
 title: "The Apothecary Diaries — Analytical Method"
 artifact_id: AP_ANALYTICAL_METHOD
 artifact_type: analytical_method
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: AP-INITIAL
-authority_scope: "INITIAL bootstrap method, architecture, and administrative metadata only; no literary findings"
-source_boundary: "Metadata reconnaissance: Japanese volumes 01–16 and separate simplified Chinese volume 15; no narrative admitted"
+authority_scope: "Accepted INITIAL analytical method (G0/G1 passed) governing bounded Japanese light-novel analysis V01–V16"
+source_boundary: "Verified local inventory: Japanese volumes 01–16 (AP-WV-0001–0016, authorized unadmitted at G1) and separate excluded simplified Chinese volume 15 (AP-WV-ZH15, NOT_ADMITTED)"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-26
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -27,7 +27,7 @@ A reading must retain the full reasoning behind a claim: what happened in the bo
 
 ## 2. Admission and witness identity
 
-A run needs an OPEN architecture gate **and** explicit bounded authorization. Neither exists now. Before each future admitted unit, confirm the authorized run, selected witness, admitted high-water mark and permitted within-volume segmentation. Do not peek ahead to solve an uncertainty. If reliable chapter boundaries are not yet established, map them as a separate authorized preparatory operation rather than inventing them.
+A run needs an OPEN architecture gate **and** explicit bounded authorization. Neither existed at initialization (2026-11-07); the current lock, authorized run and admitted frontier are recorded in the [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md). Before each future admitted unit, confirm the authorized run, selected witness, admitted high-water mark and permitted within-volume segmentation. Do not peek ahead to solve an uncertainty. If reliable chapter boundaries are not yet established, map them as a separate authorized preparatory operation rather than inventing them.
 
 Use project-local keys `AP-JP-Vnn` and `AP-ZH-HANS-V15`, then bind each to the exact immutable byte digest and versioned spine map in the governed source receipt. The local key alone is not an identity proof. Distinguish metadata-reported presence, byte-verified receipt, admitted source, inspected components and accepted analytical closure. New bytes, even under the same filename or UUID, reopen identity verification; they do not overwrite the old witness.
 
@@ -45,7 +45,7 @@ Each load-bearing evidence item has both a human locator and a deterministic rou
 
 The source receipt retains private object resolution. Public analytical prose uses stable local references and allowed short quotations, not private IDs, full copyrighted text or acquisition paths. Reflow page numbers are display coordinates unless a print-page mapping is proven. Record a retrieval test for central claims: a second pass must reach the same bounded evidence in the locked witness. Failure leaves `RETRIEVAL_UNRESOLVED`; it cannot be fixed by a more confident paraphrase.
 
-Japanese is the anchor language for this lane. Preserve consequential original wording, orthography, address terms, ellipsis, modal endings, agency, politeness shifts and ruby/base distinctions. An English gloss is an interpretation and must expose consequential ambiguity. Use `EXACT_VERIFIED`, `WORKING_TRANSCRIPTION` or `PARAPHRASE` honestly. Verify exact quotations against the admitted witness. Normalization improves search only and never silently replaces evidence.
+Japanese is the anchor language for this lane. Write all analytical exposition—headings, synopses, arguments, conclusions, tables, and ledger commentary—in English, glossing significant Japanese terms on first use ([handoff contract §15.7](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md#15-named-subjects-and-referential-clarity-in-analytical-prose)). Preserve consequential original wording, orthography, address terms, ellipsis, modal endings, agency, politeness shifts and ruby/base distinctions. Follow every Japanese direct quotation immediately with a parenthetical English translation, e.g., 「…」 (“…”), with analyst translations identified (a document-level note is permitted) and verbatim wording kept distinct from paraphrase (§15.8). An English gloss is an interpretation and must expose consequential ambiguity, register loss, or omitted-subject alternatives. Use `EXACT_VERIFIED`, `WORKING_TRANSCRIPTION` or `PARAPHRASE` honestly. Verify exact quotations against the admitted witness. Normalization improves search only and never silently replaces evidence.
 
 ## 4. Five clocks and several knowledge positions
 
@@ -60,7 +60,7 @@ At each consequential passage distinguish:
 5. Reader knowledge at that disclosure frontier.
 6. Analyst inference at the authorized boundary.
 
-Names and identities must follow the admitted text. Preserve an intentional disguise or withheld identity without using later knowledge to “correct” the original reading. When a name is established, use it rather than repetitive generic role substitutions. Reliability is evaluated for a particular act of testimony or focalization, not assigned globally to a narrator or character because one claim failed.
+Names and identities must follow the admitted text. Preserve an intentional disguise or withheld identity without using later knowledge to “correct” the original reading. When a name is established, use it rather than repetitive generic role substitutions. Under handoff contract §15.2, treat a Japanese personal, place, or title name's written script, its kana reading (verified solely from source furigana/ruby or an attributable official Japanese listing, never ordinary kanji guessing, dictionaries, fan databases, or model inference), and its official English/Latin-script spelling for this light-novel continuity—or explicitly labeled project transliteration when no official spelling is verified—as three separate evidence-bearing facts. Record the forms, verification status (`verified / transliterated / disputed / unknown`), and exact locator or official metadata reference in the character ledger and reading without consulting future narrative material; preserve unresolved or conflicting forms openly. Reliability is evaluated for a particular act of testimony or focalization, not assigned globally to a narrator or character because one claim failed.
 
 Record alternative chronologies or knowledge states where the text permits them. A retrospective reassessment links to the earlier frozen reading and explains the later evidence; it does not rewrite what a prospective reader could have known.
 
@@ -117,7 +117,7 @@ The minimum completed future reading contains the following developed responsibi
 | Revision and integration | Claims preserved/strengthened/revised/downgraded/rejected/opened; linked evidence, ledger deltas and affected destinations |
 | Exit freeze | Accepted source frontier, unresolved questions, preserved prospective forecasts and exact next authorized operation or none |
 
-At closeout, synchronize the source coverage, evidence/revision, serial state, character/register and checkpoint surfaces as one reviewed transaction. Each substantive delta links to its full argument. Before semantic acceptance, promotion or integration, sample the introduction, a substantial middle section, conclusion and every major relationship where actors could be confused. Check known names, purposeful titles, pronouns, concealment, speaker/thinker/recipient attribution and knowledge boundaries. Classify findings as `JUSTIFIED_ROLE_REFERENCE`, `SOURCE_REQUIRED_ANONYMITY`, `KNOWLEDGE_BOUNDARY_REQUIRED`, `UNNECESSARY_GENERICIZATION`, `AMBIGUOUS_REFERENT` or `INCORRECT_IDENTITY_OR_ATTRIBUTION`; repair supported defects and record sampled scope/material findings in closeout. No automatic name substitution is permitted.
+At closeout, synchronize the source coverage, evidence/revision, serial state, character/register and checkpoint surfaces as one reviewed transaction. Each substantive delta links to its full argument. Sequential volume readings carry a machine-recognized sequential `artifact_type` (`deep_reading`) and complete authority metadata; future individual character monographs carry `artifact_type: character_monograph`. Write all substantial analytical exposition in an impersonal, third-person academic voice (handoff contract §15.9: no first-person singular or plural analyst narration such as "I argue" or editorial "we"), while preserving attributed source quotations and clearly demarcated operational provenance records. Before semantic acceptance, promotion or integration, sample the introduction or synopsis, a substantial middle section, conclusion and every major relationship where actors could be confused (§15.6). Check known names, purposeful titles, pronouns, concealment, speaker/thinker/recipient attribution, knowledge boundaries, newly introduced or revised Japanese name evidence (§15.2), English exposition with immediate parenthetical translations and accuracy/ambiguity on sampled quotations (§15.7–§15.8), and impersonal third-person academic voice versus operational provenance (§15.9). Classify name and reference findings as `JUSTIFIED_ROLE_REFERENCE`, `SOURCE_REQUIRED_ANONYMITY`, `KNOWLEDGE_BOUNDARY_REQUIRED`, `UNNECESSARY_GENERICIZATION`, `AMBIGUOUS_REFERENT` or `INCORRECT_IDENTITY_OR_ATTRIBUTION`, and describe other prose/translation/voice issues in plain language; repair supported defects and record sampled scope/material findings in closeout. No automatic name substitution is permitted.
 
 A reading is incomplete if a needed source or modality remains uninspected, an important claim cannot be retrieved, required ledger updates are missing, or a thesis suppresses strong counterevidence. Explicitly bounded unresolved interpretation can remain after completion; false certainty is not an acceptance requirement.
 
@@ -134,6 +134,7 @@ Use only the admitted Japanese unit and explicitly identified inherited context.
 The synopsis is unit-end, spoiler-bearing orientation. Compose or finalize it only after the applicable prospective captures have been frozen; do not give the full spoiler-bearing reading to an analyst working at an earlier chapter, movement or volume horizon. It is neither a prospective freeze nor independent corroboration. Full causal reasoning, focalization and form, Japanese language, character and relationship analysis, competing explanations, source/image debts and synchronized cumulative updates remain required. Only a genuinely non-narrative separately scoped pass may record the synopsis duty as inapplicable with a reason.
 
 _Prospective amendment — 2026-11-13, method v1.1: implements initiation policy §5.3 for future eligible units; no narrative synopsis, source admission, run authorization or retrospective change to frozen readings is made._
+_Prospective amendment — 2026-12-26, method v1.3: aligns §§3, 4, and 9 with live handoff contract v1.4–v1.6 (§15.2 Japanese name/ruby/spelling evidence, §15.6 expanded pre-acceptance editorial verification, §15.7–§15.8 English exposition and immediate parenthetical English translations, §15.9 impersonal third-person academic voice) and notes machine-gate `artifact_type` values prior to admitting V01._
 
 ## 10. Reconstruction and preserved history
 
