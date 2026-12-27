@@ -7,7 +7,7 @@ generation: V2
 phase: 5
 specialist_number: 17
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; selected original-speed Mandarin WEB returns and native text checks under TBHX-AV-E01-001 LL1–11 and TBHX-AV-E08-001 CY1–9 and TBHX-AV-E11-002 QR1–12, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; selected original-speed Mandarin WEB returns and native text checks under TBHX-AV-E01-001 LL1–11 and TBHX-AV-E08-001 CY1–9 and TBHX-AV-E11-002 QR1–12, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
 canonical_home: 03 V2 Specialist Syntheses/03 Language Audio and Visual Form
 acoustic_scope: Lexical/discourse voice is canonical; pitch, timbre, breath, tempo, vocal placement, laughter, singing technique, and complete character-acoustic profiles remain outside this document unless directly auditioned in a cited local evidence artifact
 primary_claim_keys:
@@ -134,6 +134,8 @@ governing_artifacts:
 - BROADCAST_ORDER_AND_DIEGETIC_CHRONOLOGY_LEDGER.md
 - VISUAL_AUDIO_MOTIF_AND_FORM_LEDGER.md
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - 01_NARRATIVE_ARCHITECTURE_CHRONOLOGY_PERSPECTIVE_AND_RECONTEXTUALIZATION.md
 - 02_TRUST_FEAR_POWER_AND_SOCIAL_ONTOLOGY.md
 - 03_HEROISM_POWER_LEGITIMACY_DIGNITY_AND_COERCION.md
@@ -155,8 +157,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-18
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-27
+revision: AV-2026-12-27F
 ---
 
 # Mandarin Dialogue, Voice, Naming, Register, and Japanese Reference Audit
@@ -205,7 +207,7 @@ Characters answer through negation, self-naming, future-directed becoming, relat
 - `我叫林凌` — my name is Lin Ling;
 - `我很清楚自己不想要什么` — I know clearly what I do not want;
 - `我要成为…` — I will / want to become…;
-- `就是我儿子` — he is my son;
+- `他就是我儿子` (“That’s my son”), E16 W254 and E18 W747.458.
 - `我不愿当小丑` — I do not want to be a clown;
 - `绝不加班` — absolutely no overtime;
 - `准点下班` — clock out on time.
@@ -438,6 +440,8 @@ The season differentiates:
 
 Restore the subject at E07 W769.5–778. On the beach, `现在的我` leads through being more than himself to `他` carrying that burden, before `我` returns. Compare Lin in §5. Yang can refer to a public self in the third person for the duration of an obligation. A first-person paraphrase conveys the load while losing the movement. The hardsub gives the graph (formal §18.2).
 
+Whom does `我们` (“us”) include in the lift? In Vortex’s account the public will no longer grant heroes power greater than a god’s. Vortex can still include the man who is retiring. The caption begins across his high collar and ends across the other man's wrist. Give Vortex the historical judgment and later the argument from being remembered. A-Sheng supplies the condition about belief in oneself and the dismissal of even many people's `信赖` (“trust”) as useless figures (E17 W546–552, W1019–1029, [J3, J6](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md)). Vortex can speak for a public. A-Sheng can refuse on his own behalf.
+
 Japanese may translate these scenes through belief, trust, admiration, or confidence. The variation can be useful. It must not encourage the English synthesis to alternate among “popularity,” “faith,” and “reputation” as though they were source synonyms.
 
 ---
@@ -457,13 +461,15 @@ Japanese may translate these scenes through belief, trust, admiration, or confid
 
 Repeated verbs include `感染` and `吞没`. These verbs make Fear more than a reputation score while resisting a single purely medical interpretation.
 
-The aligned Japanese track often uses `恐怖粒子`, foregrounding particles. Mandarin E18 and related research scenes use `恐惧值`, foregrounding a quantified value. Particle behavior may be locally real, but the Japanese term cannot replace the Mandarin ontology.
+The aligned Japanese track often makes particles explicit. Check the word once per turn. In E16 the masked man qualifies `他应该已经被恐惧吞没` (“Fear should have engulfed him by now”) with `如果不出意外` (“barring any surprises”). His estimate leaves room for news. The word `安排` (“arrange”) in the same report can refer to trials which have yet to take place (W449–464, G14).
 
 Compare the E03 W294.583 file on 魔影. The broken line in `恐怖分子` runs across an ordinary designation for a terrorist. A graphic fragment or a search for 分子 would be a bad basis for inferring a substance there. At E10 W1429–1430.2 the Commission's naming formula gives `恐惧` (E08A-06c).
 
 The presenter isolates `恐惧` in the act of naming (CY7). Japanese 341 gives `恐怖粒子`. Preserve the explicit particle reading on that track. The sound and text here do not require it in Mandarin.
 
 Listen for the isolated noun again in Luo Tong's first report (E14 W465.208, [RL14](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md), Japanese 87 `恐怖粒子`). The supervisor appears to use it in two stages after the alarm. First `泄漏了`, then `恐惧 / 泄漏了` to Luo Tong (W1134.583, W1172–1174, RL24). At the next report the scientist includes `恐惧` and then even `信赖`. The official asks what would become of abilities conferred by `信赖值`. Keep the new syllable with the question (W1300–1312). The proposal about medicine turns on `更有机会`, a better chance (RL26).
+
+E18 makes the shift unusually clear. At the meeting the proposal runs through `恐惧` (“Fear”) and even `信赖` (“Trust”) to a question about powers from `信赖值` (“Trust Value”) in a different voice (W620–644, J13). At the office Micky speaks of `恐惧值增幅实验` (“Fear Value amplification experiment”). Liu Zhen credits the staff, asserts necessity and sets `更稳定 可控` (“more stable, controllable”) against Trust Value (W993–1011, J15). Compare Japanese 129 and 133–134, then 217–222. Even that witness goes from `恐怖粒子` (“Fear particles”) to `恐怖値` (“Fear Value”). Translating all four exchanges with the same noun would settle too quickly the question of whether the speakers agree on what is being studied.
 
 **SP17-06 — The Mandarin Fear vocabulary deliberately spans affect, quantification, contagion, research, and violence; a Japanese particle gloss is a secondary explanatory model, not a universal source correction.**
 
@@ -572,13 +578,13 @@ The right analytical response is not to force every source form into English pro
 
 ## 17. Kinship language can create real relation before biology is known
 
-`就是我儿子` gives Little Johnny’s relation to Big Johnny direct linguistic force before the series settles species, mechanism, or biology.
+Two edits preserve Little Johnny’s introduction of Big Johnny to Ghostblade. `他就是我儿子` (“That’s my son”). A little later in E16 he specifies `不是亲生的` (“not my biological [son]”). Even then, he is telling his driver why his son has a different temperament. E17 goes back to his first announcement, `他是我的儿子` (“He’s my son”), and his defence of the relationship in the words `他是我儿子` (“He’s my son”) to the other boys. The latter omits the possessive particle. At the second telling of the drive the audience knows a great deal more about the man he takes for a sympathetic listener (E16 W254–275, E17 W461.375 and W811.375, E18 W747.458, G13, J3, J5, J13).
 
 The statement is not a genetic claim. It is a normative one: this being is my son, and that relation creates duties.
 
 The same network depends on father, son, mother, husband, wife, and grandfather language. These terms are not automatically legal findings. They nevertheless organize care, grievance, inheritance, and public misrecognition.
 
-The public controller/summoner narrative later translates father reaching son into hero controlling anomalous creature. The category may be operationally useful while missing the relation that made the intervention possible.
+The coverage turns a father reaching his son into a hero controlling or summoning an anomalous creature. The category may be operationally useful while missing the relation that made the intervention possible.
 
 **SP17-08 — Kinship terms can be socially and ethically constitutive without settling biology or law; the source repeatedly gives chosen relation priority over complete classification.**
 
@@ -592,7 +598,7 @@ Several compact formulas recur:
 - `还记得你是谁` — still remember who you are;
 - `深信不疑` — believe deeply, without doubt;
 - `我不想在诺诺面前撒谎` — I do not want to lie in front of Nuonuo;
-- `当然是我最爱的人` — of course, the person I love most.
+- `你当然是我最爱的人了` (“Of course you’re the person I love most”, E16 W673.125).
 
 Their ethical value depends on use. “I am here” can provide presence or become possessive assurance. “Remember who you are” can restore plural identity or demand a fixed role. The same words are not automatically benevolent outside relation and context.
 
@@ -793,6 +799,8 @@ When Liu Zhen reaches the plan for her eighteenth year, Queen’s `爸` cuts acr
 
 Qīng's `女王前辈` places Queen in a professional lineage. In E12 Queen thanks her as `小青` (CY7 W558–560). Compare the director addressing the child in E08 W1121.417 and Micky talking about her in E10 W849.500. The familiar form alone cannot specify which of these relationships is at work.
 
+Compare the incoming screen `女王前辈` (“Queen”, marked as a professional senior) at E16 W1353.833. The address stored in Qīng’s phone identifies a caller whose half of the conversation is inaudible here. The sudden return to camp and `小强呢` (“Where’s Little Johnny?”) do not put Luo Li on the other end (G21).
+
 Within one meeting `小强前辈` becomes `小强哥哥` when Qīng asks for Big Johnny (E11 W1112.875, 1154.750). In between she acknowledges uncertainty about her power, **Queen** calls luck `辩证的`, Qīng agrees. The strongest generalization and the curt refusal of help come from the same mouth (QR4). And it is Queen again who can later say `我马上回去` (E12 W720.667). What the first encounter made a question of causation has become a question of coming home.
 
 Bowa’s self-description through `无所不用其极` is harsher than a generic line about trying hard. The Japanese witness softens it toward relentless effort. Mandarin better preserves the willingness to use every means.
@@ -829,16 +837,29 @@ The personal name Luo Li and official English hero surface Loli must remain dist
 
 `默杀` carries silence/killing semantics. The public identity Ghostblade turns an absence of speech into a functional hero surface.
 
-Wang Yi’s private language is sparse but decisive when it appears:
+There is a great deal of Wang Yi's language in E15–16. Very little of the most revealing material has an interlocutor who can answer it. Two thoughts in particular reach the audience in the wake of the accusations at camp.
 
-- he does not want to lie before Nuonuo;
-- she is the person he loves most.
+- He does not want to lie before Nuonuo.
+- She is the person he loves most.
 
 The problem is not that he has no interiority. It is that observation and protection repeatedly substitute for reciprocal speech.
 
-Japanese speaker labels are especially risky in this arc. The E16 reference associates some masked-experiment dialogue with Liu Zhen, while the visual source identifies a masked clandestine handler. Speaker metadata cannot override visible identity evidence.
+Use [G1–21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J11, J13–16](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) to separate the turns. Parenthetical translations in these revisions are analytical glosses unless identified as borrowed.
 
-Acoustic analysis of Wang Yi’s silence, pauses, and environmental sound remains Document 19 work.
+| WEB | Selected speech, writing and paraphrase | What this allows |
+|---|---|---|
+| E15 W69–104, 328–365 | A-Sheng's `放过他` (“Spare him”), Wang Yi's `阿生` (A-Sheng), file `泄密者` (“person who divulged a secret”), Wang Yi's `我从来不打听` (“I never ask”) | The plea, the name in the account, the file's charge and the killer's refusal of inquiry come from different positions. The Chinese accusation warrants neither a proven offence nor the public interest motive suggested by *Whistle Blower*. |
+| E15 W782–811, 850–858 | Zhang Lan asks for a nod, then Wang Yi speaks of `父亲` (“father”) and `总是旁观多过参与` (“always spent more time watching than participating”) | No intelligible assent to the first. Restore `当年为什么教我杀猪的时候` (“why, back when [he] taught me to slaughter pigs…”) to the second. Continuity favours his father as the subject of both teaching and watching. Compare Japanese 154–156. This makes a particular precedent for his own observation of his daughter. |
+| E15 W1048–1059, 1211–1214 | Wang Yi's `我的嘴被信赖者们捂上了` (“Those who trust me have covered my mouth”), Nuonuo's screen `未知号码` (“unknown number”) | One names agents no spectator can see in that passage. The other withholds the name even the spectator can supply with high confidence. Audible effort in both. |
+| E16 W540–550, W650–699 and E18 W1131–1143 | Luo Tong asks `他们说的都是真的` (“Is everything they said true?”). E18 uses `她们` (“they”, female) in place of the masculine or mixed form. Luo Li exclaims `你看我没瞎说吧` (“See? I wasn’t making it up”). Wang Yi explains `我是她爸` (“I’m her dad”) | The gender distinction in writing is inaudible here. Restore Luo Li's `没瞎说` (“wasn’t talking nonsense”), distinct from an accusation of lying. She takes a dip for confirmation. Luo Tong takes a later one for confirmation of single status. No clear evidence either hears his clarification. The reply at the kitchen is to an offer of help. |
+| E16 W812–880, W957–964 | Two daughters addressing the problem of fathers | In Chinese 158 Luo Li invokes Da Xiong. It is Nuonuo who wonders what her father looks like. In 191 Luo Li envies Little Johnny. Compare Japanese 185, 222–225 and E18 W1290–1298. |
+| E16 W997–1001, W1078–1093, W1209–1214 | Nuonuo's `爸` (“Dad”) and printed `爸爸` (“Daddy”), Wang Yi's `诺诺` (“Nuonuo”) and `格杀勿论` (“kill without hesitation”), Shindig's `放过我吧` (“Please spare me”) | Keep the second printed call apart from how well one can hear the consonants and whether he hears them. Shindig has a final `吧` (a particle softening the plea). The change in pronoun is crucial. He asks for himself where A-Sheng pleaded for someone else. |
+| E16 W1318–1320 | `就感觉和女儿的距离又更近了些` (“[I] felt a little closer to my daughter again”) | The writing. In the voice and at the bottom, hear and read `我` (“I”, implicit on the page) and `一些` (“a little”, expanded from the shorter written form). A reduction in distance for the father. Japanese 302 stresses understanding. |
+| E18 W295–298, W916–936 | `现在` (“now”), `而事后我听说` (“and afterwards I heard”), `可能` (“perhaps”) | The first marks the time of the message, outside `别做多余的事` (“Don’t do anything extra”). Micky reports hearsay about the investigation results and a possibility about the number who know. Preserve both even against the more definite Japanese 196–205. |
+
+The E16 speaker tags deserve another hearing. Japanese 87 and 91 give `リウ・ジェン` (Liu Zhen, NM-021). A gold mask is perfectly compatible with that reading. E18 associates the two faces, repeats a passage from the experiment and provides a further basis in the dialogue for assessing the attribution. Restore `刘大记者` (“our great reporter Liu”) at W999.833 between Chinese 220 and 221. Japanese 218 makes the personal name explicit. High retrospective confidence in Liu Zhen for the E16 report, lower for the answer at the end of E14. Keep the man at the phone distinct from the hand at the controls (G14, J15).
+
+Document 19 should compare these opportunities to hear Wang Yi with the limited opportunities the other characters have to reply.
 
 ---
 
@@ -850,7 +871,9 @@ This network relies on kinship, diminutive, and familiar forms more than formal 
 
 `阿生` identifies a familiar person before A-Sheng is restored as father, caregiver, and retired hero. `旋涡` becomes the working analytical Vortex while official English remains incomplete.
 
-The Japanese external aliases for Xiao Qiang’s mother and the Johnnies’ manager are recorded without inventing Mandarin names. This is an important model for uncertainty: localization can possess a usable surface that the source dialogue never speaks.
+At E17 W457.875 `我知道他是谁` (“I know who he is”) precedes `他是我的儿子` (“He’s my son”) (W461.375). The story of a descent from the sky comes next. The classification looks like a discovery in the grammar of the child. He can make someone a grandfather, call Big Johnny `逆子` (“unfilial son”), then be the errant son himself. Later `制服` (“bring under control”), `降服` (“subdue”) and `驯服` (“tame”) push a relation in the other direction, towards the grammar of handling a creature (J3–5, J11). In E18 W411.125 retain `分裂` (“Division”) for the second-ranked hero, Japanese 79 `ディビジョン` (“Division”). The son supplies the name for his own argument.
+
+E17 W1395.500 credits `小强母亲` (“Little Johnny’s mother”). The Japanese site supplies a personal surface still missing in Mandarin. The manager is a different case. At E18 W792.833 `六哥` (“Brother Six”) is the source of the advice on conversation. W1395.083 casts `六哥` (“Brother Six”) and `刘真` (Liu Zhen) separately. Japanese 97, 101 and 172 use `ロクさん` (“Roku-san”, project transliteration). Keep the English Dubtitles label `[LIU]` as a localization witness. The spelling drops the difference in tone between Liù (“six”) and Liú (the surname Liu). The manager’s familiar designation supplies no surname (J13, NM-076).
 
 ---
 
@@ -999,7 +1022,7 @@ Some Japanese lines change emphasis:
 - Qīng’s `能犯错的普通人` becomes a more general wish to be ordinary (E08 Japanese 259).
 - Bowa’s `无所不用其极` is softened toward relentless effort.
 - E10 Japanese 305–308 retains the wife request but loses the message to a daughter printed above a parallel line (CY6 W1320–1324). Japanese 332 has hope where the WEB presenter says `祝福`. Hope also occurs on the portrait and in the crawl. Preserve each surface (CY7 W1400–1411).
-- E18 `恐惧值` becomes particle-oriented `恐怖粒子`.
+- E18 amplification, `恐惧值` (“Fear Value”) beside `恐怖粒子` (“Fear particles”) and later `恐怖値` (“Fear Value”) in Japanese (217–222, §11).
 - Shang De’s `武器 / 花瓶` becomes `マシン / 人形`.
 - E11 Japanese 30 foregrounds self-cultivation more strongly than the Mandarin balance between others and self.
 
@@ -1030,7 +1053,7 @@ Subtitle alignment and reconstruction can fail in four distinct ways:
 3. **Semantic overcompletion** — a plausible Japanese line tempts the analyst to manufacture exact Chinese wording.
 4. **Interval collapse** — one retained OCR caption occupies an interval containing several different native hardsubs, making a valid secondary passage appear unrelated.
 
-E01 cue 134 shows interval collapse. E16's masked handler tests speaker labels. E09 provides a necessary check *before* semantic completion. Extend the WEB window past the old quotation boundary. The question itself survives, including `帮我`. What Japanese cannot supply is the missing proper name. Ken's card gives `肯` and `英雄经纪人` at W1057.625. A credit for `米基助理` alone could not do that work (CY7).
+E01 cue 134 shows interval collapse. E16's masked reporter shows why even a suspected speaker error needs a second test (§30). E09 provides a necessary check *before* semantic completion. Extend the WEB window past the old quotation boundary. The question itself survives, including `帮我` (“help me”). What Japanese cannot supply is the missing proper name. Ken's card gives `肯` (Ken) and `英雄经纪人` (“hero manager”) at W1057.625. A credit for `米基助理` (“Micky’s assistant”) alone could not do that work (CY7).
 
 A confident audit records the mismatch. It does not hide it for the sake of a smoother bilingual transcript.
 
@@ -1044,7 +1067,7 @@ The largest categories are:
 
 - 22 adapted or semantic localizations;
 - 16 direct/phonetic carryovers;
-- 12 address or relational surfaces;
+- 13 address or relational surfaces including NM-076,
 - 12 institution/event/item translations;
 - several identity-state, group, historical-category, and external-alias cases.
 
@@ -1057,14 +1080,14 @@ The most recurrent semantic responsibilities are similarly heterogeneous:
 | personal names | 17 direct personal-name rows, plus several mixed person/hero rows | private personhood cannot be inferred from the hero surface alone |
 | hero identities | 8 dedicated rows, plus mixed and continuity-state rows | title continuity may outlive or fork from bearer continuity |
 | organizations / platforms / institutions | at least 6 dedicated organizations plus translated event/item/institution rows | stable English house style is needed for institutional retrieval |
-| relational and professional addresses | 12 address-type localization rows plus additional mixed title rows | one referent may require several socially distinct lookup keys |
+| relational and professional addresses | 13 address-type localization rows plus additional mixed title rows | one referent may require several socially distinct lookup keys |
 | adapted or semantic localizations | 22 rows | official English or Japanese can legitimately re-author the surface rather than transliterate it |
 | direct or phonetic carryovers | 16 rows | romanization remains relatively stable, though person/role distinctions still matter |
 | institution/event/item translations | 12 rows | translation concerns world-model categories, not only character names |
 
 Twenty current English fields remain intentionally unresolved, pending, or inapplicable, mostly around minor persons, historical identities, addresses, items, and organizations. Japanese coverage is broader in some of those cases, but external Japanese aliases cannot manufacture absent Mandarin legal names.
 
-The Phase-5 synthesis pass took the crosswalk to **v2.1** without a row merger. **v2.2** keeps the 77 keys, advances source bounds and resolves the E21 reference at NM-008 (§38). **v2.3** keeps those keys and updates the E08–10 evidence, including Ken and `小青`. **v2.4** separates the FOMO handle and the later addresses, as well as two Japanese witnesses to Qishi’s designations. **v2.5** distinguishes E14 Japanese 45 `ジャー代表` from 69 `アージャー`, and corrects the E13 caller in NM-050. The crosswalk remains `active_provisional` pending the Phase-7 claim-to-source audit and Phase-9 freeze.
+The Phase-5 synthesis pass took the crosswalk to **v2.1** without a row merger. **v2.2** keeps the 77 keys, advances source bounds and resolves the E21 reference at NM-008 (§38). **v2.3** keeps those keys and updates the E08–10 evidence, including Ken and `小青` (Xiao Qing, a familiar address). **v2.4** separates the FOMO handle and the later addresses, as well as two Japanese witnesses to Qishi’s designations. **v2.5** distinguishes E14 Japanese 45 `ジャー代表` (Zac with an executive title) from 69 `アージャー` (Zac without the title), and corrects the E13 caller in NM-050. **v2.6** verifies the familiar designation `六哥` (“Brother Six”) and moves NM-076 into the relational class. The crosswalk remains `active_provisional` pending the Phase-7 claim-to-source audit and Phase-9 freeze.
 
 ---
 
@@ -1128,7 +1151,7 @@ The following should not be “solved” for convenience:
 
 - X’s civilian/personal name;
 - the source-Chinese legal-name characters for Zac beyond the handle `阿扎-Zac` and cast form `阿扎` at E04 W1187.250 and W1360.500;
-- Mandarin personal names for Xiao Qiang’s mother and the Johnnies’ manager;
+- Mandarin personal names for Xiao Qiang’s mother and the Johnnies’ manager (the latter's designation is secure),
 - the personal name behind the redaction on Firm Man's file (the E21 Japanese reference itself is resolved in §38),
 - the personal identity of the historical E-Soul credited in the Zero narrative;
 - official English surfaces for several historical and minor identities;

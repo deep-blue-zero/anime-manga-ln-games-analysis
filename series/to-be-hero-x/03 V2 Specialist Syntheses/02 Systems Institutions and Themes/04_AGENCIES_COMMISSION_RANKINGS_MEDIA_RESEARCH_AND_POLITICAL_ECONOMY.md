@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 4
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters, with LL1–3 and LL8 for the opening arc and QR1–2 and QR5–8 for the DOS cases, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters, with LL1–3 and LL8 for the opening arc and QR1–2 and QR5–8 for the DOS cases, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-I01
@@ -164,6 +164,8 @@ supporting_specialists:
 supporting_evidence_artifacts:
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
@@ -174,8 +176,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: '2026-08-17'
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-27
+revision: AV-2026-12-27F
 ---
 # Agencies, Commission, Rankings, Media, Research, and Political Economy
 
@@ -562,6 +564,8 @@ Qīng's professional musical life becomes more viable through this infrastructur
 In [E11 W386–410 and W715–802 (QR1–2)](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) Ken warns of a risk attached to promoting Queen in the wake of a scandal. Micky has more than one woman in mind. A claim on the value of a whole movement becomes a claim on gratitude. When Micky tells her to thank Queen, Bowa asks if she is meant to concede the next X. She refuses. Only then does he put a hand on her shoulder to remind her who chose her. Queen calls it a threat. She wants to earn the title herself. Micky laughs off the idea with a claim to be keeping the peace. The force of the scene depends on how much is possible short of a binding order.
 
 What does Micky know when it comes to the man who defeats Queen? Micky reports a search of city records, Liu Zhen takes the result further than Micky will and Micky finds a staircase under vegetation. An information board can surround X with links and still print question marks and qualify the affiliation with NINE as suspected (E11 W1310–1347, E12 W672.500, QR5 and QR8). None of those surfaces speaks for every search available to the Commission.
+
+Consider another exercise of that talent for getting people to supply what he leaves out. As Luo Tong leaves, Micky calls. Only the second telling includes the reference to a failure to submit results. `我听说` (“I heard”). A story offered as hearsay, a question about what was brought back, perhaps one person who knows. It is enough to prompt a question from Liu Zhen about what Yan Mo will think. Then Micky puts a trip to Queen as something discussed with her father. Liu's sharp reaction precedes the specification of the site (E18 W664–696, W896–973 and W1241–1289, [J14–16](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md)). See how little any of this requires of the official's reply or the father's prior assent.
 
 But alignment is not equality.
 
@@ -980,6 +984,8 @@ Count the chairs in the two reports on Project Zero. Nine occupied, then three. 
 
 Secrecy may protect dangerous material and prevent premature public amplification. It can also obscure subject treatment, accident responsibility, and the relation between official science and covert Fear experimentation.
 
+Three very different limits on access. A charge of disclosure comes with an instruction to eliminate A-Sheng, without grounds adequate to judge the charge. A tap on a shoulder in a conversation about the risk of leakage can get Wang Yi taken on as an escort precisely for his discretion. An anonymous warning against doing anything extra sits below an official notice about robberies. Only the middle case shows the exchange in which authority to act is negotiated (E15 W328–331, W1355–1375, [G5, G12](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md), E18 W295–304, J11).
+
 The lab is therefore not a simple benevolent-science/corrupt-conspiracy binary. It is the site where expertise becomes governance.
 
 ---
@@ -997,6 +1003,10 @@ A program motivated by the Zero catastrophe may defensibly study:
 - counter-power.
 
 Elsewhere Yan Mo and affiliated actors turn research toward cultivation of future godhood. Compare the capacity to turn knowledge of a threat into a way to produce it. Retain separate attributions. Nothing in the E14 secret survey decision alone authorizes such a programme or places it under his control.
+
+Follow the experiment across three sequences. A plea for a light and the prospect of a new task at the end of E14. A man with the same mask design reporting that he expects someone to have been swallowed up by Fear in E16. A face behind rectangular glasses dissolving into the mask in E18. The imagery of the hand and emerging head returns for 108 consecutive matching positions. The next cut lands on a cup. Micky addresses `刘大记者` (“our great reporter Liu”) and credits his companion with the success of an experiment. That gives the visual association institutional weight (RL27–28, G14, J15).
+
+High confidence for Liu Zhen as the masked reporter in E16, probable identification in E14. The person at the other end of the line, the wearer of the yellow glove and the exact relation between the experiments remain separate questions. The visible change at the first apparatus is a fall. Later a silent observer strongly matching Shang De watches violet chambers with a display about fusion. Even a perfect reading of the completion badge would leave open who operates the machine and whether Fear increases. The sequence offers evidence of competition as well as possible connection.
 
 This is not accidental mission drift alone. The same institutional capacities are dual-use:
 
@@ -1043,6 +1053,8 @@ Institutions have reasons to investigate:
 - extraterrestrial provenance.
 
 A-Sheng's concealment of Big Johnny does not prove that all research is evil. It shows that the available institutional pathway does not appear trustworthy enough to preserve the subject as a person.
+
+A-Sheng’s fear has a very specific echo in Vortex's proposal to take the transformed creature back to the Commission for research. Vortex has just done the village the considerable service of stopping falling debris. What standing does Little Johnny, who has been raising the creature, have in the decision about what to do next? (E17 W418–445 and W1338–1360, J3, J8.)
 
 The problem is sharpened by classification uncertainty. Big Johnny can be:
 
