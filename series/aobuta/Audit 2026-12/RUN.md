@@ -1,0 +1,147 @@
+---
+title: "AoButa · Retrospective audit and MACRP run AO27"
+artifact_id: AOBUTA_AO27
+artifact_type: macrp_run_record
+status: draft_noncurrent
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
+macrp_protocol_version: "1.1"
+---
+
+# AoButa · Retrospective audit and MACRP run AO27
+
+## 1. Draft-only run notice
+
+**Owner hold.** The canonical entrypoint and Phase 9 release remain locked. On 2026-12-27 the owner approved a notice here and in the draft PR for this run only. This is the exception to MACRP §13.2. No authority, registry, routing, supersession, completion or publication decision follows from it. The V2 map remains the sole entrypoint.
+
+Configuration tranche. After the exact-head audit, seal the tests and collect independent findings. Only the principal holds the new draft subtree. Preserve all V2 material and every historical judgment in place.
+
+```yaml
+macrp_run:
+  run_id: AOBUTA_AO27
+  modes:
+    all_eligible_subjects: MACRP-R
+    named_diagnostic_selections: MACRP-T
+  pass_state: active
+  accepted_subjects: []
+  next_stage: independent_findings
+  project_root: series/aobuta
+  canonical_entrypoint: series/aobuta/V2 Analysis/05 Continuous Synthesis/00_README_AND_CORPUS_MAP.md
+  run_record_path: series/aobuta/Audit 2026-12/RUN.md
+  held_artifacts: ["series/aobuta/Audit 2026-12/**"]
+  governing_method: "series/aobuta/V2 Analysis/00 Frameworks/AOBUTA_ANALYTICAL_METHOD_V2.md (2.0)"
+  governing_architecture: "series/aobuta/V2 Analysis/00 Frameworks/AOBUTA_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V1.md (1.0)"
+  reconstruction_method: "governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md (1.3)"
+  baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
+  publication_branch: series/aobuta
+  pull_request: null
+  last_audited_head: null
+  last_verified_checkpoint: null
+```
+
+## 2. Authorization and scope
+
+The owner's **AOBUTA_CODEX_VOLUME_AUDIT_AND_MACRP_PROMPT.md**, invoked on 2026-12-27, authorizes execution of an independent audit of all 17 preserved readings and the aggregate, R for every eligible subject, T for bounded extraction deficiencies and a source-free draft PR. No adaptation, later work, new admission, sequential restart, F, cross-series scoring, merge or release edit. Apply MACRP 1.1 and runbook 1.0 with the generic method adopted for these candidates only. Other governing inputs at the same commit include initiation 1.13, handoff 1.6 §15, reasoning 2.5, topology 1.5, lanes 1.2, long-series 1.3, archive authority 1.0, routing, registry, branch, change, publication and discovery controls.
+
+**Selection rule.** R covers every project identity with substantial integrated or distributed analysis and evidence meeting initiation §5.5.1. Screen even a concentrated supporting role. Seek convergence, variation by situation or recipient, and counterevidence that excludes a generic sketch. Separate threshold, partial evidence and materialization. Revisit on differentiated new evidence or a significant correction. Use the project's own names. No discovery partition for this series was found. No global IDs assigned.
+
+| Initial identity screen | State boundaries to test wherever attested, through V15 | Principal baseline homes |
+|---|---|---|
+| Azusagawa Sakuta and Sakurajima Mai | V01 before and after recognition, V02–05 courtship and public work, V06–07 donor alternatives, V08–09 family, bridge, V10–13 university, V14–15 rewrite and endpoint | D02, D03, D04, L4–6 |
+| Kaede and Hanakaede | V01–05 domestic self and remembered child, V05 return, V08–09 school and family, bridge, later development, R1 coexistence, RF limits | D05, L2, L4–5 |
+| Makinohara Shoko | early recollection, V02 onward child, V06–07 donor and disclosure states, subsequent meetings and endpoint | D06, L1–5 |
+| Koga Tomoe, Futaba Rio and Toyohama Nodoka | V01–04 introductions, loops, divided and exchanged states, later school, work and relationships, route variants | D07, D08, D15, L1–5 |
+| Hirokawa Uzuki, Akagi Ikumi and Himeji Sara | early appearances, V10–12 focal conflicts, subsequent choice, counterpart, rewrite and later work where shown | D07, D14, L1–6 |
+| Mito Miori, Kirishima Toko and Iwamizawa Nene | first reported traces, V10–13 appearances and attributions, V14–15 disclosures, adjacent histories, R1 and RF | D07–12, L1–6 |
+| Kunimi Yuma, Uesato Saki, Fukuyama Takumi and Kano Kotomi | each first appearance through the last supported state, distinguishing recovered history, observed change and counterparts | D07, D14, L4–5 |
+| Parents on both sides of the two families, teachers, colleagues, managers, fellow idols, friends, students and other people including variant selves | screen the whole admitted span, including single-unit variation, reports about absent people and brief endpoint appearances | L4–6, D02–07, D13–15, readings and continuous synthesis |
+
+Treat affiliations and stage names as questions of attribution. Use the map §9 notation with its local ledger qualifications. Index the body, accessible memories, standpoint, audience, knowledge and control independently. Do not transfer an inference across a recorded reset. At each state preserve publication-local reach, the depicted event and subsequent retrospective revision separately. Earlier state selectors remain runnable even after a later disclosure.
+
+Required outputs include the [freeze and routing register](BASELINE.md), independent records in **Findings/**, coverage, citations, dispositions, dependencies and targeted evidence in **Audit/**, candidate qualification, portraits as warranted and operational models in **Reconstruction/**, tests, reviews and comparison in **Review/** and an owner transaction proposal. All are under this run's held directory. Preserve V2 authorship and the Japanese text's credit to Kamoshida Hajime and illustration credit to Mizoguchi Keiji. No reciprocal links into current authority.
+
+Acceptance requires MACRP §12 plus full reading of each analytical volume document across the team, independent direct Japanese evidence on consequential decisions, uncited sampling in each cohort, a separate audit of the aggregate and the published counts, traceable defects and rejected challenges, conditioned early and late models, a sealed comparison, independent exact-head review and unchanged release bytes. Stop the affected work on an unresolved authority or identity, missing required lane or independent role, branch collision, scope expansion or comprehensive reread requirement. Preserve the failure and continue independent work within scope. No reduction by omission.
+
+## 3. Baseline and eligibility
+
+**ELIGIBLE** for this R/T selection at the 2026-12-27 freeze. [BASELINE](BASELINE.md) gives every path, digest, lock and lineage. The registry records PRESENT_VERIFIED, GIT_PRIMARY and G5_FINAL_AGGREGATE. The full entrypoint and frameworks support the mature legacy route under initiation §3.9.2. All 17 local analyses, eight ledgers, 21 specialist and control documents, and the continuous synthesis survive. The old project has no located operational models, modern qualification record, prior MACRP or exposure-controlled model results. Historical forecast, Japanese, duplication and delivery checks have their own purposes. They cannot establish model performance. D02–07 are substantial interpretive resources. Test individually whether an existing portrait can stand and what it lacks. Do not duplicate a sound conclusion to give it a new label.
+
+The primary checkout had unrelated index and working changes. Execution uses a new isolated worktree based on fetched main. Neither local nor remote continuing branch, conflicting open PR nor competing AoButa worktree appeared at acquisition. Global character and unrelated series work remains separate. Keep checking drift before publication.
+
+| Diagnosis | Work and limits |
+|---|---|
+| Map and D20 report missing files. The frozen tree and archive disagree with those markers | Document verified aliases and historical omissions. Leave damaged links untouched |
+| Early partial routes, later native ledgers, grouped citations, inconsistent pending totals to test | Audit locators and original claims separately. Density cannot decide fidelity |
+| Existing longitudinal, ethical and relationship readings lack executable selectors and exception arbitration | R integrates and checks them. Narrative focalization, spoken knowledge, transport across worlds and the reach of ordinary competence require direct checks |
+| Sparse routine and recipient evidence in specific legacy summaries | T below tests what was actually omitted. If already captured, retain it as an R integration result |
+| No opportunity, external boundary or disputed causal explanation | Record the distinction between an open question, absent evidence and a witnessed limit. No new source route |
+
+## 4. Inspection and diagnostics
+
+| Source | Requirement | Lane and state at configuration |
+|---|---|---|
+| 15 numbered Japanese novels plus B01 and B02 as enumerated in BASELINE | REQUIRED | TEXT, PARTIAL. Local spine and ruby inspection verified. Original units sampled against claims. Full analytical artifacts required |
+| In-edition ancillary material, illustrations and credits | REQUIRED for cited or disputed uses | TEXT and STILL_IMAGE, PARTIAL. Keep the authority of a colophon, illustration, preview or authorial aside distinct from narrative testimony |
+| Other languages, media, later volumes, external commentary, bundled extracts, audio and continuous video | OUT_OF_SCOPE | NOT_APPLICABLE. Zero reliance |
+
+**R selection.** Start a source-led tranche with independently chosen ordinary openings, interiors or transitions and a consequential scene before reading the interpretation. Preserve that first choice. Compare against exact and thematic citations, then expand around adverse testimony, discrepancies and high-impact claims. Include a spread of less consequential checks. An uncited paragraph need not represent an omitted idea. Count only actual inspection. Search results, hashes, structural matches, interrupted displays and routed but unread sections stay separate.
+
+**T selection.** These are diagnostic questions for the named participants and their interlocutors. The lack of discriminating evidence in L4–5 and the compressed route summaries motivates testing. For each batch require an independent source specialist, principal inspection and a distinct critical source reviewer. Choose a brief ordinary exchange and a contrasting occurrence by recipient, initiative, stakes or knowledge. Check against the fuller baseline before crediting a capture gap. Stop when the proposed contrast can be bounded, fails or has no further diagnostic opportunity within the named sample. Retain failed searches.
+
+| Batch | Bounds and discrimination | Adverse case sought |
+|---|---|---|
+| T1 | V01 and V04. Sakuta, Mai and Nodoka in practical bargaining and address. Does public competence predict private control of the same interaction? | Help declined or a change of speaker or body that defeats the apparent voice rule |
+| T2 | V02 and V03. Tomoe and Rio with a confidant versus a peer. Can concealment be separated from ordinary initiative? | Enjoyment, refusal, repair or voluntary speech outside confession |
+| T3 | V05 and V08. Kaede and Hanakaede at home and on a school task. Who initiates and who owns a remembered aim? | Difference between requested assistance and a decision made for someone |
+| T4 | V06 and V07. Shoko and Sakuta in routine care and consequential disclosure. Who can know or choose what at that instant? | Incomplete access or divergent donor interest beneath similar phrasing |
+| T5 | V12 and V14. Sara and Miori in ordinary requests versus privileged information. Does contact establish authority to disclose? | Social skill without access, restraint or error despite apparent knowledge |
+
+B01, B02, V09–11, V13 and V15 initially supply R verification and comparisons. Do not infer missing extraction solely from their different density. Within the owner's rule, record any further bounded T selection with an independent diagnosis, aim, stop and countercase before using it. None of the batches requires a full volume, a full arc or a new unit reading. No high-water mark advances.
+
+```yaml
+execution_profile:
+  product_surface: Codex desktop
+  tool_runtime_location: local Windows tools with separate model contexts
+  observation_date: "2026-12-27"
+  capability_scope: LOCAL_ONLY
+  source_transport: authenticated owner library to private local inspection
+  filesystem_read: VERIFIED
+  filesystem_write: VERIFIED
+  image_inspection: VERIFIED
+  audio_content_inspection: UNVERIFIED
+  continuous_av_inspection: UNVERIFIED
+  git_write: VERIFIED
+  inspection_method: indexed Japanese XHTML with ruby and direct original stills
+  inspection_lanes: [TEXT, STILL_IMAGE]
+  independent_contexts: VERIFIED
+```
+
+## 5. Participation and receipts
+
+Dense configuration split by tranche and responsibility. Every T batch uses the default multi-agent configuration. Substantive source work starts at SUBSTANTIVE_ANALYSIS. Modeling, integration and adjudication start at DEEP_SYNTHESIS with separate checks on high-consequence inferences. Execution classes specify the work, without claiming hidden settings.
+
+| Owner | Workstreams and packet boundary |
+|---|---|
+| Principal | All integration, primary counterchecks, state and occurrence mapping, claims, publication and recovery. Sole writer to Git |
+| Independent volume and downstream specialists | 1–3 psychology, reasoning and interiority, 4–5 behavior and ordinary life, 6–7 language and humor, 8 relationship, 9–10 ethics and competence, 11 change. Split by analytical tranche. Each returns contrary observations and limits |
+| Reviewer A | Direct source, selection, attribution, contrary evidence, locator and rule audit, including a separate sample |
+| Reviewer B | 12 adversarial evidence. Independent uncited sample, rival hypotheses, omissions, overreach and needless abstention |
+| Probe designer and private custodian | A fresh non-revising context writes and seals the set. Only its digest leaves custody before draft freeze |
+| Respondents and judges | Fresh contexts by input condition, normalized blinded comparison by separate source-aware judges |
+| Acceptance reviewer | Separate read-only exact-head check after fixes, with receipt on the PR |
+
+The principal saw the owner brief, live repository controls, map, frameworks, ledger and audit material and authenticated sources. Prior familiarity cannot be excluded. The isolated capability context received only a technical assignment and V01 18.1–3 with ruby. It correctly resolved both names and the end marker, saw no principal interpretation, recognized the work and reported the Codex GPT-6 description with no observed reasoning setting. System, developer, machine and tool instructions were present. This technical check earns no analytical coverage. Other roles receive only the authorized private routes, chronological constraints, relevant methods, exposure limits and unique IDs. Record actual exposure and findings separately. No cross-environment stage handoff planned.
+
+## 6. Findings, reconciliation and tests
+
+Commit each independent finding record before reconciling. Map local occurrence IDs, overlapping citations and re-presentations to a common event. Preserve epistemic status by proposition and record severity, category, alternative, disposition, claim transition, verification and affected homes. Reconcile in project order, then integrate corrections into candidate models. Keep the author's earlier historical horizon intact. A correction never erases a forecast.
+
+Seal an independent A–G battery before revision. Reserve fresh source windows away from revision inputs where possible. Audit actual leakage by arm. Never claim a prospective test. Include untargeted items, E and G on every changed subject, A or B and C or a controlled A, sustained D on extended use cases, and F on every central new or generally revised portrait. Where warranted use B, E and G for cross-domain transfer. Compare matched baseline analysis, candidate and unaided conditions, with a separate monograph-only arm. Record hypotheses without ground truth separately. Keep all three exposure classes, distance, calibration, abstentions, failures, corrections and targeted reruns. No inference from fluency or aggregate accuracy.
+
+## 7. Checkpoints and completion
+
+First checkpoint pending. Publish in order and require the exact Repository integration audit before advancing. Record each completed head in the next transaction and the final one in the draft PR. On interruption recover from the branch, main, this record and the latest successful receipt. Do not infer stage completion from file presence.
+
+The remaining checkpoints are independent findings, reconciled drafts, then review, tests, comparison and acceptance accounting. Record all fifteen protocol criteria, per-subject decisions, remaining items and discovery and evaluation leads. No candidate can become current on this branch. A frozen successor requires the separate owner-reviewed transaction under §9.5. If acceptance remains outstanding, leave the run blocked with the affected items and next owner.
