@@ -49,7 +49,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`ntr-netsuzou-trap`](characters/index/ntr-netsuzou-trap.md) | 4 |
 | [`one-punch-man`](characters/index/one-punch-man.md) | 5 |
 | [`oreimo`](characters/index/oreimo.md) | 8 |
-| [`overlord`](characters/index/overlord.md) | 22 |
+| [`overlord`](characters/index/overlord.md) | 26 |
 | [`peach-girl`](characters/index/peach-girl.md) | 6 |
 | [`project-sekai`](characters/index/project-sekai.md) | 20 |
 | [`psycho-pass`](characters/index/psycho-pass.md) | 5 |
@@ -158,6 +158,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [August Samuel Wahlen](characters/index/legend-of-the-galactic-heroes.md#august-samuel-wahlen) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:august-samuel-wahlen@original-novels` | — |
 | [Augusta](characters/index/wuthering-waves.md#augusta) | Wuthering Waves game | `wuthering-waves:augusta@game` | — |
 | [Aulip](characters/index/konosuba.md#aulip) | Original light-novel continuity, scoped current monograph | `konosuba:aulip@original-light-novel` | アウリープ |
+| [Aura Bella Fiora](characters/index/overlord.md#aura-bella-fiora) | Japanese light novels | `overlord:aura-bella-fiora@japanese-light-novels` | Aura; アウラ・ベラ・フィオーラ |
 | [Awa Subaru](characters/index/girls-band-cry.md#awa-subaru) | Girls Band Cry television anime | `girls-band-cry:awa-subaru@television-anime` | — |
 | [Awa Tendo](characters/index/girls-band-cry.md#awa-tendo) | Girls Band Cry television anime | `girls-band-cry:awa-tendo@television-anime` | — |
 | [Ayame](characters/index/blue-archive.md#ayame) | Blue Archive game | `blue-archive:ayame@game` | — |
@@ -322,6 +323,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Go Gunhee](characters/index/solo-leveling.md#go-gunhee) | Solo Leveling original Korean novel | `solo-leveling:go-gunhee@original-korean-novel` | — |
 | [Goeidō](characters/index/watayuri.md#goeido) | Japanese manga continuity | `watayuri:goeido@manga` | 五影堂; 葉子 |
 | [Gokō Ruri](characters/index/oreimo.md#goko-ruri) | Oreimo original light novels | `oreimo:goko-ruri@original-light-novels` | Kuroneko |
+| [Gondo Firebeard](characters/index/overlord.md#gondo-firebeard) | Japanese light novels | `overlord:gondo-firebeard@japanese-light-novels` | Gondo; ゴンド・ファイアビアド |
 | [Gondou Asami](characters/index/makeine.md#gondou-asami) | Makeine light novel | `makeine:gondou-asami@light-novel` | 権藤 アサミ |
 | [Goran](characters/index/konosuba.md#goran) | Edited TRPG replay continuity, bounded character study | `konosuba:goran@trpg-edited-replay` | ウォーリー; ゴラン |
 | [Grace](characters/index/sayonara-lara.md#grace) | Television anime continuity | `sayonara-lara:grace@anime` | Gon |
@@ -674,6 +676,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Natsuki](characters/index/cornered-mouse.md#natsuki) | Japanese manga continuity | `cornered-mouse:natsuki@manga` | 夏生 |
 | [Nayuta](characters/index/chainsaw-man.md#nayuta) | Japanese main manga | `chainsaw-man:nayuta@japanese-manga` | ナユタ |
 | [Nazuna Ayase](characters/index/chiramune.md#nazuna-ayase) | Chiramune light novel | `chiramune:nazuna-ayase@light-novel` | — |
+| [Neia Baraja](characters/index/overlord.md#neia-baraja) | Japanese light novels | `overlord:neia-baraja@japanese-light-novels` | Neia; ネイア・バラハ |
 | [Neidhardt Müller](characters/index/legend-of-the-galactic-heroes.md#neidhardt-muller) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:neidhardt-muller@original-novels` | Neidhart Müller |
 | [Nene](characters/index/watayuri.md#nene) | Japanese manga continuity | `watayuri:nene@manga` | Saionji; Nishidera Nene; Saionji Nene; 西園寺; 西園寺寧々; 西寺寧々 |
 | [Nene](characters/index/project-sekai.md#nene) | Project SEKAI game — Wonderlands×Showtime | `project-sekai:nene@game` | — |
@@ -749,6 +752,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Reinhard von Lohengramm](characters/index/legend-of-the-galactic-heroes.md#reinhard-von-lohengramm) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:reinhard-von-lohengramm@original-novels` | Reinhard von Müsel; ラインハルト・フォン・ローエングラム |
 | [Reiya Amuro](characters/index/birdie-wing.md#reiya-amuro) | Birdie Wing television anime | `birdie-wing:reiya-amuro@television-anime` | 亜室麗矢 |
 | [Rem](characters/index/re-zero.md#rem) | Re:Zero main light novel | `re-zero:rem@light-novel` | — |
+| [Remedios Custodio](characters/index/overlord.md#remedios-custodio) | Japanese light novels | `overlord:remedios-custodio@japanese-light-novels` | Remedios; レメディオス・カストディオ |
 | [Rena](characters/index/tomozaki.md#rena) | Bottom-Tier Character Tomozaki light novel | `tomozaki:rena@light-novel` | レナ |
 | [Renner](characters/index/overlord.md#renner) | Japanese light novels | `overlord:renner@japanese-light-novels` | Renner Theiere Chardelon Ryle Vaiself; ラナー; ラナー・ティエール・シャルドロン・ライル・ヴァイセルフ |
 | [Replacement transfer angel](characters/index/konosuba.md#replacement-transfer-angel) | Original light-novel continuity, bounded source-specific study | `konosuba:replacement-transfer-angel@original-light-novel` | — |
