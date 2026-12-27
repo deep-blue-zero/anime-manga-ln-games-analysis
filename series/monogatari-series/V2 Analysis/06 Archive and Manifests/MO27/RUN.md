@@ -14,7 +14,7 @@ macrp_protocol_version: "1.1"
 
 ## 1. Start here
 
-The 32 independent audit records contain 1,907 proposals. Reconciliation continues. A separate eight-person comparison now has frozen early inputs. Six evaluation packets remain sealed. No portrait or model has passed acceptance.
+Start with the [2,926-entry concordance](LOC.md) and [Japanese wording and passage decisions](WORDS.md). The concordance measures retrieval and direct inspection separately. Reconciliation of the 1,907 independent proposals continues. Six evaluation packets remain sealed. No portrait or model has passed acceptance.
 
 ```yaml
 macrp_run:
@@ -39,7 +39,7 @@ macrp_run:
     additional_subjects_selected_by_section_2: MACRP-R
   pass_state: active
   accepted_subjects: []
-  next_stage: Finish locator exceptions, reconcile findings and record occurrence, coverage, dependency and qualification decisions.
+  next_stage: Reconcile evidence and reviewer objections. Record occurrence, unique coverage, dependency and subject decisions.
   project_root: series/monogatari-series
   canonical_entrypoint: series/monogatari-series/V2 Analysis/CURRENT_STATE_AND_CORPUS_MAP.md
   run_record_path: series/monogatari-series/V2 Analysis/06 Archive and Manifests/MO27/RUN.md
@@ -52,8 +52,8 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/monogatari-series
   pull_request: https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1122
-  last_audited_head: 03d48d45ae166f0734985ff5d3c29589326512a4
-  last_verified_checkpoint: early_comparison_profiles_frozen
+  last_audited_head: 85e4e300ebfbef88b3d341098ea5d2584cadffbf
+  last_verified_checkpoint: evidence_register_and_wording_checked
 ```
 
 ## 2. Authorization and scope
@@ -182,6 +182,10 @@ The J readers audit the longitudinal and historical layer. The K readers test pe
 
 Reviewer A began source-fidelity review against the unaltered records. The first assignments split the numbered and supplementary findings between AV1 and AV2 and the first character returns to AR1. This preliminary review neither certifies later products nor replaces review of the publication head.
 
+Independent source review extends to every assignment group. Separate B contexts began looking for adverse examples through Japanese before consulting analysis. The first assignments concern Koyomi and Hitagi, vampires and origin testimony, and Tsubasa and the beings associated with her.
+
+[LOC](LOC.md) fixes the principal's inspection snapshot at 73,627 distinct edition blocks. This number excludes independent readers and additional review after the table was made. Structural parsing and preview-only searches do not count toward it. [WORDS](WORDS.md) distinguishes wording, locators, turn attribution and consequences. The records use the original reading IDs. Neither file supplies final D23 or independent acceptance.
+
 ## 7–9. Occurrences, reconciliation and outputs
 
 Use the MO27 directory for run records, findings, coverage, review, errata and working candidates. Reconcile by fictional occurrence, including paired witnesses, flashbacks and re-presentations. Follow section 8.1 dispositions separately from PRESERVE, STRENGTHEN, REVISE, DOWNGRADE, REJECT and OPEN. TF records presentation, NR and CD attribute accounts, SI and IT mark inference and interpretation, UA preserves alternatives, RC dates a later correction and VJ requires a stated standard. No unsupported claim receives a fact label.
@@ -244,5 +248,9 @@ Through 08:33 UTC on 27 December the branch incorporated main through 163f918d26
 - Complete independent proposal set at 03d48d45ae166f0734985ff5d3c29589326512a4 passed author preflight and push identity checks. [Repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52082755513) passed 609 checks, none skipped.
 
 Reconciliation at 08:52 UTC brought in unrelated series work through c0762cd3adc083a423da4f4e31eefec9d7bbb1d8. No shared governing or series inputs changed. Local parent c7378528a9e332708e6ef8d7d1bae40c3929a6c6 has no separate remote certification.
+
+- Early comparison inputs at 85e4e300ebfbef88b3d341098ea5d2584cadffbf passed author preflight and push identity checks. [Repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52085037425) passed 609 checks, none skipped.
+
+At 09:32 UTC the publication branch incorporated main through 5d26c91d482469471faeaf3159d2b61d08d7df84. Intervening changes concerned unrelated series. No remote check is assigned to the local merge f9cbe56966960677ec613f529f8fb68f1bdcc2d4.
 
 Each publication SHA is recorded after observation. The principal verifies byte identity of independent returns, publication scope and the integrated working tree. A repository check does not supply literary acceptance.
