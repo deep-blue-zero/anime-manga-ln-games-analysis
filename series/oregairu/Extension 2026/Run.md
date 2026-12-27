@@ -32,8 +32,8 @@ macrp_run:
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
   pull_request: 1114
-  last_audited_head: 452d19da4832bf0256c71552c7cad2c7f562274c
-  last_verified_checkpoint: 452d19da4832bf0256c71552c7cad2c7f562274c
+  last_audited_head: 74861a8c8a8da75c1a9d16bda7c69f444a26d10d
+  last_verified_checkpoint: 74861a8c8a8da75c1a9d16bda7c69f444a26d10d
 ```
 
 ## Mandate, holds and eligibility
@@ -237,3 +237,21 @@ After the configuration, blind seal and retrospective model readings, assignment
 | 6 | Rumi, Orimoto, Tamanawa and the search for other materially distinct candidates |
 
 The split follows density, closely coupled choices and different kinds of support in the existing files. It neither decides eligibility nor transfers a knowledge state between characters. T1 and T2 each require specialist evidence and separate critical source review before acceptance. Ketsu, individual anthology lanes, the mook and supplementary evidence outside the numbered editions require their own assessment. Primary observations will be preserved as returned before any ruling.
+
+### Historical suite and supporting studies · first five R/T returns
+
+The [suite decisions](Suite.md) on QA26 and the [supporting study decisions](Support.md) on SC26 follow the separate historical receipts. In that order the decisions cover 39 and 58 challenges, with four and 30 major, 13 and 21 minor, one editorial in each, and 21 and six retained. All 163 explicit book, spine and paragraph addresses in the two decision records resolve. These are still occurrence counts. In particular, the wrong voice at HIR-061 and missing evidence in the study of Totsuka intersect without requiring the same correction. No new monograph decision has been applied to a specialist return.
+
+GitHub checks 52060318761 at `8ec5578ff5c59476b52ab28878e88978728588e4` and 52062550893 at `74861a8c8a8da75c1a9d16bda7c69f444a26d10d` passed with 609 tests each. The second includes the five historical audit records at `9b44fb0dc14e1ec852e88bd07fed00bfc0d4c398`. The A04 commitment `e6c35e35639e52bf003bae250428e201a02bde3b` passed local checks again after main integration at `4c36644734b613b8189160e6a9b2b1af4b09bb09`. Check 52064812815 opened on that head. X26 moved to T. The two metadata fields above continue to point to the most recent confirmed remote pass at recording time.
+
+The [CO26f](CO26.md) comparisons extend the registered inspection to 49,342 raw positions and 48,423 with text. The separate R/T participants returned the following evidence. The group and workstream assignments are above. Participant details, primary order, later exposure including any additional checks after the initial reading, analytical line receipts, original IDs and qualifications remain in each report. The integrator checked partial files for readiness during intake and saw some provisional lines. No evidence or interpretation was sent between these contexts. The submissions below are final bodies as received before metadata, including all initial judgments. This commit preserves them before adjudication. Neither their recommendations nor the number of times an occurrence appears constitutes a vote.
+
+| Record | Books | Spine entries | Raw | With text | Union raw | Union with text | SHA-256 |
+|---|---:|---:|---:|---:|---:|---:|---|
+| [RA1](RA1.md) | 10 | 39 | 3,580 | 3,525 | 49,511 | 48,588 | `4d9877f9a8400a7f1254c4d3fffc9bb891c8e82162daef8c68498897d4a90d0d` |
+| [RB1](RB1.md) | 9 | 20 | 3,249 | 3,205 | 49,618 | 48,695 | `84cfa90ed73e94345e60f9263bef10cf62cdd2e4895d118f536d910053dccf3e` |
+| [RA2](RA2.md) | 10 | 36 | 3,721 | 3,672 | 49,842 | 48,917 | `69131c109613c2b13ec1f4d71074e6daae8c22c4ea059eb888b9966104a12b1f` |
+| [RB2](RB2.md) | 11 | 37 | 3,266 | 3,232 | 50,069 | 49,140 | `8367f9a699aa7d83d8aefd38ffc1698d83d44c32998d164eb79b665297262cce` |
+| [RA3](RA3.md) | 14 | 38 | 3,719 | 3,675 | 50,116 | 49,186 | `3d17a54b12fbe67549b9fc2da923123b907bb798ff9d77c8463b7252e3861565` |
+
+All 162 fully expressed book, spine and paragraph addresses in these five returns are structurally valid. The five primary range lists were separately expanded, tested and joined by edition, spine and paragraph. As of this receipt 326 spines contribute to the numbered union. **14,635 of 64,751 positions and 14,188 of 63,374 with text remain outside**. No model arm has received questions, and neither an independent critical ruling nor any model acceptance is claimed. Next steps include the remaining independent R work, adjudication of MA26–MC26 and preparation of the cross-source assessments following the mook.
