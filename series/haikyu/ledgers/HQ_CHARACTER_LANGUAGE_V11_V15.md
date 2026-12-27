@@ -284,3 +284,82 @@ Other ties: scoped no change.
 | ID | Subject | Channels present | Missing | State |
 |---|---|---|---|---|
 | HQ-MC-0026 | Sawamura | Speech to teammates, thought, own view of his limits, an evening alone, others' judgements | His own account of the cost; what happened at the end | NOT_ASSESSED for modelling |
+
+## Volume 14
+
+Arguments are in the [volume reading](../readings/HQ_COL_V14_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V14 unless marked V01 to V13.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-097 | 黒川広樹 | くろかわ ひろき, i0033 | Kurokawa Hiroki | i0033 | Former captain of Karasuno's club, Sawamura's predecessor; in Ennoshita's memory |
+| HQ-SUB-098 | 中島勇 | なかしま いさむ, i0121 | Nakashima Isamu | i0121 | Eldest brother of Nakashima Takeru; former captain and setter of Wakutani South; in the stand |
+
+**Name records.** The players of HQ-SUB-095 have full names and profiles: 花山一雅 (はなやま かずまさ, Hanayama Kazumasa), third-year, setter, 176.6 cm (i0086); 白石優希 (しろいし ゆうき, Shiraishi Yūki), third-year, wing spiker, 177.2 cm, and 鳴子哲平 (なるこ てっぺい, Naruko Teppei), third-year, middle blocker, 184.7 cm (i0106); 秋保和光 (あきう かずてる, Akiu Kazuteru), second-year, libero, 172.5 cm, and 松島剛 (まつしま つよし, Matsushima Tsuyoshi), first-year, middle blocker, 186.2 cm (i0128); 川渡瞬己 (かわたび しゅんき, Kawatabi Shunki), third-year, wing spiker, 174.2 cm (i0026). HQ-SUB-019 Ennoshita: 175 cm. Nakashima's sister and the player who walks beside Ushijima (i0074) are unnamed here.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0144 | Hinata | Grants Nakashima's superiority and asks what to do; reaches a ball by running, rebuilds an attack, hurries once, wins the last point; counts the direct contest as lost, i0073, i0081–i0085, i0111–i0112, i0141–i0142, i0147–i0153 | The attempt over three blockers goes far out, i0077 | KNOWLEDGE; CONDUCT | 4.4, 4.6 to 4.8 |
+| HQ-CS-0145 | Kageyama | Advises against rivalry; quotes Ennoshita; passes over the coach's hint and sets to him, i0073, i0088, i0133–i0134 | Gives no reason aloud | CONDUCT | 4.4, 4.5, 4.7 |
+| HQ-CS-0146 | Sawamura | Hurt in the collision, apologises first, gives Tanaka the point and Azumane the team; watches from about the twentieth point and does not return; singles out Ennoshita's last ball, i0009–i0014, i0157–i0160 | How fit he is rests on his own word | CONDUCT | 4.1, 4.8 |
+| HQ-CS-0147 | Ennoshita | Says that the debt of having run away will probably not disappear, i0034; steadies Tanaka and Yamaguchi while afraid himself, i0018, i0042; proposes the new division and saves twice, i0097–i0103, i0146; after his best match condemns his relief at the captain's return, i0161–i0162 | Half of his hits are errors by his own count; Ukai supposes that he no longer feels a substitute, i0117 | REVEALED; CONDUCT | 4.1, 4.2, 4.5, 4.7, 4.8 |
+| HQ-CS-0148 | Yamaguchi | One serve drops over by luck; he chooses a safe one, freezes, and finds himself gutless although the point is won; leaves with an excuse, i0043–i0059, i0163 | What he intends is not shown | REVEALED | 4.2, 4.3, 4.8 |
+| HQ-CS-0149 | Tanaka | Downcast over the collision, hears the question about “sorry” and returns it; judges Ennoshita one year behind the captain and one receive nice; scores at 9–10, i0012–i0018, i0093, i0115 | None | CONDUCT | 4.1, 4.5, 4.6 |
+| HQ-CS-0150 | Azumane, Nishinoya | Takes the captain's charge, scores, serves out at 23–21 and apologises; widens his area, plays second balls, praises in a low voice, answers “next one”, i0014, i0021, i0037–i0038, i0092, i0104, i0112–i0116, i0136–i0137 | A last ball hit out, i0092 | CONTINUED | 4.1 to 4.7 |
+| HQ-CS-0151 | Tsukishima, Sugawara | Blocks Nakashima, explains the rebound, sees what others miss, gives no reason for playing; calls Ennoshita the only choice and explains him to others, i0015, i0019, i0113, i0120, i0145, i0163 | Sugawara's own idea is not mentioned | CONTINUED | 4.1, 4.6, 4.7 |
+| HQ-CS-0152 | Ukai Keishin, Takeda | Abolishes the block of three, is angry at the safe serve and lets himself be stopped, is vexed or glad when his hint is passed over; Takeda insists on the examination, i0011, i0056–i0057, i0091, i0117, i0135 | An order that is followed does not save the next ball, i0095 | CONTINUED | 4.1, 4.3, 4.6, 4.7 |
+| HQ-CS-0153 | Nakashima | Wants to surpass the former “Little Giant”; asks for encouragement and laughs at criticism; beaten, he tells of a moment in which he saw much, and weeps for one more time, i0075, i0119, i0122, i0164–i0165 | His account of Hinata reaches only Kawatabi | REVEALED | 4.6 to 4.8 |
+| HQ-CS-0154 | Oikawa, Futakuchi | Explains Sawamura's worth and says that the stronger is stronger, whatever the year; answers a provocation in kind, i0013, i0064–i0068 | Oikawa does not see the second set | CONTINUED | 4.3, 4.4 |
+| HQ-CS-0155 | Terushima | Names the captain as the one who decided, and number 10 as the most interesting, i0007 | None | KNOWLEDGE | 4.1 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0176 | Ennoshita → Sawamura | Measures himself by him at every failure and does not tell him; is relieved at his return and condemns it | i0016, i0021, i0093, i0161–i0162 | 5.2 |
+| HQ-REL-0177 | Sawamura → Ennoshita | Found on seeing the team that they were all right; praises one ball; is not shown to see the effect | i0160 | 5.2 |
+| HQ-REL-0178 | Ennoshita ↔ Tanaka | Each asks the other what “sorry” is for; Tanaka makes the flight a qualification and doubts his own superiority as a receiver | i0018, i0035, i0093, i0101 | 5.2 |
+| HQ-REL-0179 | Ennoshita → Yamaguchi | Shares his nausea before the serve, steps before the coach after it; no answer found | i0042, i0056–i0057 | 5.2 |
+| HQ-REL-0180 | Ukai → Yamaguchi | Angry, stopped; later a glance and “difficult” | i0056, i0117–i0118 | 5.2 |
+| HQ-REL-0181 | Tsukishima ↔ Yamaguchi (updates 0124) | Encourages by belittling, recognises the safe serve, doubts the excuse; Yamaguchi is ashamed before him | i0041, i0050, i0059, i0163 | 5.2 |
+| HQ-REL-0182 | Hinata → Nakashima | Grants him superiority and the name “Little Giant” | i0073, i0153 | 5.2 |
+| HQ-REL-0183 | Nakashima → Hinata (updates 0173) | First the bearer of a number, then one who can do much without the setter, at last the one who saw what he saw | i0089, i0115, i0119, i0164 | 5.2 |
+| HQ-REL-0184 | Kageyama ↔ Hinata (updates 0164, 0165) | Advises him against rivalry and calls it kindness; is contradicted; sets him the ball after the dive and the last ball | i0073, i0084, i0147, i0154 | 5.2 |
+| HQ-REL-0185 | Kageyama ↔ Ennoshita (updates 0089) | Asks before playing him a fast ball, quotes him, gives him the ball at 20–19; Ennoshita agrees with a slight smile | i0017, i0088–i0089, i0134 | 5.2 |
+| HQ-REL-0186 | Nishinoya, Azumane → Ennoshita | Covers for him and praises him; accepts his plan | i0021, i0101, i0115–i0116 | 5.2 |
+| HQ-REL-0187 | Sawamura → Tanaka, Azumane (updates 0167) | Takes the fault on himself and leaves him the point; asks the ace to look after the team | i0012–i0014 | 4.1 |
+| HQ-REL-0188 | Nakashima ↔ his team | Asks for encouragement, gets criticism, protects the first-year after a missed serve | i0122, i0138 | 5.2 |
+| HQ-REL-0189 | Isamu and the sister → Nakashima Takeru | Would like to toss for him again; finds the present team stronger than the brothers' | i0121 | 4.6 |
+
+Other ties: scoped no change.
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0149 | 根性無し (“gutless”) | Title; Ennoshita and Yamaguchi, each of himself; compare V03 i0012, Nishinoya of Azumane | i0035, i0059 | 6 |
+| HQ-L-0150 | 逃げる (“run away”), 逃げ切る (“run out a lead”) | Absence, an excuse, a serve; in the compound without blame | i0022, i0028, i0034, i0041, i0058 | 6 |
+| HQ-L-0151 | 負い目 (“debt”) | Ennoshita of what remains after his return | i0034 | 4.2 |
+| HQ-L-0152 | 大黒柱, 代理, 代替品 (“central pillar”, “deputy”, “substitute article”), beside 土台 (“foundation”), HQ-L-0141 | Oikawa; title and Nakashima; Ukai; a teammate of Terushima | i0008, i0013, i0015, i0023, i0117 | 6 |
+| HQ-L-0153 | 火力 (“firepower”) | Kageyama, after Ennoshita; Ennoshita's memory of it at the save | i0088, i0105 | 4.5 |
+| HQ-L-0154 | だからどうしようか (“so what to do then”) | Hinata; printed again twice | i0073, i0085, i0097 | 3, 4.4 |
+| HQ-L-0155 | 立て直す (“rebuild”) | Hinata before the rebound; extends the term rebound, V11 i0039 | i0111 | 4.6 |
+| HQ-L-0156 | ナイスレシーブ (“nice receive”) | A routine cry made a judgement by Tanaka, Nishinoya, Sawamura | i0093, i0116, i0160 | 6 |
+| HQ-L-0157 | すまん, スミマセン (“sorry”), extends HQ-L-0083 | Its purpose is questioned twice | i0012, i0018, i0093, i0137, i0158 | 4.1, 4.5 |
+| HQ-L-0158 | 良いジャンプ, 良い助走 (“good jump”, “good run-up”) | Question and answer of Ennoshita and Hinata, repeated at the last ball | i0143, i0149 | 4.7, 4.8 |
+| HQ-L-0159 | 安全サーブ (“safe serve”) | A spectator of Matsushima's | i0137 | 4.7 |
+| HQ-L-0160 | もう一回 (“once more”), extends HQ-L-0055 | Nakashima, of a match that cannot be repeated | i0165 | 4.8 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0035 | Ennoshita | At home on a day of feigned illness: cool air, books, a head on the table | Relief first, then discomfort | i0029–i0032 |
+| HQ-O-0036 | Nakashima | In the living room before the television with brother and sister | Where the admiration began | i0119 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0027 | Ennoshita | Speech to equals, seniors and coach; thought under strain; memory; an evaluation of himself alone; judgements of others | Conduct with the first-years outside play; what he says of the captaincy now; home beyond one memory | NOT_ASSESSED for modelling |

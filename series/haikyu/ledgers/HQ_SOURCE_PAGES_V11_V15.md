@@ -87,3 +87,26 @@ Witness HQ-WV-0013: identity VERIFIED, admission ADMITTED, all 219 images inspec
 | HQ-PG-0157 | i0216–i0219 | Colophon, jacket flaps, inner cover | REVIEWED_MATERIAL for the publication data; the rest NO_MATERIAL_ADDITION | Paratext |
 
 Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.
+
+## Volume 14
+
+Arguments are in the [volume reading](../readings/HQ_COL_V14_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V14 unless marked V01 to V13.
+
+Witness HQ-WV-0014: identity VERIFIED, admission ADMITTED, all 193 images inspected on 2026-12-27 by the principal and the reviewer, and by the specialist as composites; closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0158 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring |
+| HQ-PG-0159 | i0007–i0026 | Chapter 118 土台代理 (“Deputy Foundation”) | REVIEWED_MATERIAL | i0026 profile of Kawatabi |
+| HQ-PG-0160 | i0027–i0046 | Chapter 119 根性無しの戦い (“The Battle of the Gutless”) | REVIEWED_MATERIAL | i0046 sketch with the author's note on his own flight from practice |
+| HQ-PG-0161 | i0047–i0066 | Chapter 120 根性無しの戦い・2 (“The Battle of the Gutless, 2”) | REVIEWED_MATERIAL | i0066 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0162 | i0067–i0086 | Chapter 121 小さな巨人戦再開 (“The Little Giants' Battle Resumes”) | REVIEWED_MATERIAL | i0086 profile of Hanayama |
+| HQ-PG-0163 | i0087–i0106 | Chapter 122 挑戦 (“Challenge”) | REVIEWED_MATERIAL | i0106 profiles of Shiraishi and Naruko |
+| HQ-PG-0164 | i0107–i0110 | Result of a readers' poll, with the title of chapter 123 | NO_MATERIAL_ADDITION | Paratext |
+| HQ-PG-0165 | i0111–i0128 | Chapter 123 もう一つの憧れ (“Another Admiration”) | REVIEWED_MATERIAL | i0128 profiles of Akiu and Matsushima |
+| HQ-PG-0166 | i0129–i0148 | Chapter 124 終盤戦 (“The Final Phase”) | REVIEWED_MATERIAL | i0148 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0167 | i0149–i0167 | Chapter 125 敗北者達 (“The Defeated”) | REVIEWED_MATERIAL | Last chapter of the volume; title page at i0150 |
+| HQ-PG-0168 | i0168–i0189 | Two additional comics with sketches and notes: ニセキュー!! (“Nisekyū!!”), with Komi Naoshi, i0169–i0183; バボカ!! 最強への道!! (“Baboka!! The Road to the Strongest!!”), i0185–i0188 | REVIEWED_MATERIAL, kept apart from the main story | A joint comic and an advertisement for a card game; no evidence on the characters |
+| HQ-PG-0169 | i0190–i0193 | Colophon, spine and flaps, inner covers | REVIEWED_MATERIAL for the publication data; the rest NO_MATERIAL_ADDITION | Paratext |
+
+Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.

@@ -160,3 +160,50 @@ All other outcomes are unchanged. For the relationship study (HQ-RG-0053) one ga
 | HQ-DEP-0005 | HQ-C-0008.v6, HQ-C-0010.v8, HQ-C-0012.v11, HQ-C-0014.v10, HQ-C-0018.v7, HQ-C-0047.v4, HQ-C-0053.v1 | Portraits of Hinata, Kageyama, Sugawara, Azumane, Sawamura and Ukai; relationship study HQ-RG-0053; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
 
 HQ-DEP-0004 is RESOLVED_WITH_ROUTE to HQ-DEP-0005: its trigger is met by HQ-C-0047.v4, and no portrait or study had been written from the old version.
+
+## Volume 14
+
+Arguments are in the [volume reading](../readings/HQ_COL_V14_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V14 unless marked V01 to V13.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0014 | HQ-COL-V14 / HQ-WV-0014 | 2026-12-27 | ACCEPTED |
+
+### Record of transaction 0014
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V13 (`HQ-TX-0013`). Exit: end of V14, i0167 for the story and i0193 for the volume. Chapters 118 to 125, and two additional comics |
+| Principal | 193/193 page images as 97 composites, with strips and enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. Earlier pages opened: V01 i0009; V03 i0012; V04 i0030–i0032, i0039; V07 i0052; V10 i0163; V11 i0039, i0134–i0135; V13 i0107–i0109, i0166, i0192–i0193, i0211–i0213 |
+| Collective-action specialist | All composites, those of i0008 to i0167 twice, and thirteen enlargements. Earlier pages opened: V07 i0050–i0053; V08 and V09 i0050–i0053, from which nothing was taken; V13 i0210–i0213. Read the current views of the collective-action and character ledgers and the row HQ-REL-0089. Did not open the other participants' folders |
+| Critical reviewer | All 193 images in stage 1, observations frozen before the draft was opened; then reviewed the draft and the specialist packet. 46 passages marked right in the principal's log were compared with the page, of which four were wrong, and ten passages not in the log, of which three were wrong, all in wording. Earlier pages checked: V03 i0012; V04 i0030–i0031; V07 i0052–i0053; V09 i0142–i0143; V11 i0038–i0039, i0134–i0135; V13 i0108–i0109, i0166–i0167, i0192–i0193 |
+| Independence | Three separate contexts of the same model family, all with general prior familiarity. Their agreement is therefore weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, six major and 22 minor findings. All six major ones were confirmed on reopened pages and accepted. M1, imitation fails only where the whole task of the captain is taken over; three things learned from better players succeed. M2, Ennoshita condemns relief, not a wish to be replaced, and his printed reason for returning is restored. M3, the purpose of Hinata's moved arm (i0145) is not shown. M4, HQ-C-0053.v2 no longer says that the attack does not suffer. M5, one shot on television does not weaken Ukai's comparison. M6, the self-judgements of Ennoshita and Yamaguchi are kept out of HQ-C-0042 and entered as character rows. The minor findings were accepted. Specialist: used for i0095 as the page that separates Ukai's order from Ennoshita's plan, for the risk that the plan admits (i0101), for its limit at i0139, for the toss at i0142 and for the third touch of V13. Decided differently: HQ-C-0054 keeps version 1 with an addition, where the reviewer had worded a version 2, since neither of its tests is met. Not adopted: the question at i0015 as Ukai's, against the tail of the balloon; Yamaguchi's paralysis as a continuation of his avoidance, which the page only places side by side. Details in section 10 of the [reading](../readings/HQ_COL_V14_READING.md) |
+| New claims | HQ-C-0055, narrower than in the draft. A second proposal, that having run away remains a judgement on oneself, is not admitted as a claim; two cases are kept as HQ-CS-0147 and HQ-CS-0148 |
+| Corrected after the review | Not seen by the reviewer in the draft, 18 passages changed after the principal's own second comparison: the question at i0015 most probably Oikawa's; “the page”, not the club, condemns nobody (i0034); Shimada on the force of a jump (i0058); Ennoshita's faint smile and the voice off panel (i0072); the ball at i0080 saved, not a point for Nakashima; the balloon beside the line judge (i0077); Ennoshita's answer to Kageyama (i0089); Nishinoya under the ball on his knees (i0112); two possible connections of the words at i0126–i0127; who thinks of the ace (i0133–i0134); a spectator, not the same one, calls the serve safe (i0137); where Hinata looks before the hurried quick (i0141); “calls them to order” (i0143); the grin only most probably Ennoshita's (i0147); Sawamura has watched from about the twentieth point (i0159); Ennoshita is not shown leaving the washroom (i0162); the stairs (i0163); Nakashima's “best moment” not said (i0164). Also the wording of the four new or revised claims, the two corrections to the V13 record in section 1, and cuts in sections 3, 4 and 5 |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | ACCEPT_WITH_LISTED_FIXES, 2026-12-27. The settlement of M1 to M6, the wording of HQ-C-0008, 0042, 0053, 0054 and 0055, the speaker at i0015, HQ-R-0165 and HQ-R-0166, the synopsis, the scores and the exit state were examined and upheld. The 18 passages changed on the principal's own comparison and a sample of fifteen others were compared with the page; one of the 18 was wrong (i0141), none of the fifteen. Seven fixes, entered the same day, those that concern events rechecked on the page: F1, a sentence printed twice in section 4.6; F2, at i0039 Kawatabi receives and Hanayama tips the second ball over (HQ-A-0193); F3, the order of Hinata's thoughts at i0141; F4 to F6, Kageyama's question to Ennoshita (i0017) entered beside HQ-C-0010 and HQ-C-0012 and in the collective-action ledger, without a new version; F7, Hinata grants superiority during and after the match, not before it. Optional compaction taken: the history rows HQ-CH-003 to HQ-CH-018 of the character register are merged into one row that keeps the range of identifiers, units and transactions |
+| Outputs | The reading 1.0; Volume 14 rows in the six partitions; current views of the six root registers |
+| Retrieval check | Before the review 107 passages that say who touches, sets, hits, looks or speaks were compared with the page and logged: 82 marked right, 25 changed. In integration the story pages i0007 to i0167 were reopened and the whole text compared again: 39 further passages changed or added, 21 on the reviewer's findings and 18 on the principal's own; some of them had been marked right before. Japanese quotations were compared by script with the page notes; those added in integration were read from the page |
+| Editorial check (contract 15.6) | Sample: the whole text. New full names carry form, reading, locator and transliteration. SOURCE_REQUIRED_ANONYMITY: Nakashima's sister; the player beside Ushijima (i0074); spectators. AMBIGUOUS_REFERENT left and marked: the speaker at i0008 and i0015, the first asker at i0113, the second blocker at i0070, the lettering at i0105 and i0117, the player with the grin at i0147. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Debts | HQ-D-0001 (with i0105, i0117); the second blocker at i0070; the first set of Date against Aoba Jōsai is not shown. The V13 gap about the third touch is closed. None blocks acceptance |
+| Early checkpoint | Not needed: no earlier claim is overturned; the claims whose tests were met or touched have been revised. Checkpoint 03 is due after V15 |
+| Next operation | HQ-COL-V15, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0058 | HQ-SUB-019 Ennoshita (replaces HQ-RG-0012) | DEFERRED_EVIDENCE, near to a change | A full match, a memory of flight and return, help to others under his own fear, a plan of his own, a judgement on himself when alone | One day of sustained evidence; his answer to the captaincy; conduct towards the first-years over time | Review at checkpoint 03 |
+| HQ-RG-0059 | HQ-SUB-054 Nakashima (replaces HQ-RG-0057) | DEFERRED_EVIDENCE | As before, with the origin of his play, conduct under criticism and conduct in defeat | His team without him; anything after the defeat | Reappearance |
+
+All other outcomes are unchanged. The triggers of Yamaguchi (HQ-RG-0045), his next serve, and of Ukai Keishin (HQ-RG-0046), a change of plan in an official match, are met; both stay QUALIFIED_PENDING, and their portraits can use the new evidence. Sawamura (HQ-RG-0030) gains conduct when hurt; a scene in which his failure is discussed has not come. For the relationship study HQ-RG-0053 nothing changes; it stays EARNED, WAITING. The specialist question HQ-RG-0048 gains a setter who passes over his coach's hint and reckons with what the opponents expect (i0133–i0134).
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0006 | HQ-C-0008.v7, HQ-C-0010.v8, HQ-C-0012.v11, HQ-C-0014.v10, HQ-C-0018.v7, HQ-C-0047.v4, HQ-C-0053.v2, HQ-C-0055.v1 | Portraits of Hinata, Kageyama, Sugawara, Azumane, Sawamura, Yamaguchi and Ukai; relationship study HQ-RG-0053; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
+
+HQ-DEP-0005 is RESOLVED_WITH_ROUTE to HQ-DEP-0006: its trigger is met by HQ-C-0008.v7 and HQ-C-0053.v2, and no portrait or study had been written from the old versions.

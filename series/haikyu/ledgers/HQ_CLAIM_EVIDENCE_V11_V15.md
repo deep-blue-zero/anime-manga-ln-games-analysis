@@ -267,3 +267,84 @@ Frozen on 2026-12-27 before any page of the volume and before its chapter titles
 | HQ-F-0058 | An unfinished weapon (Yamaguchi's serve, Nishinoya's toss, Tanaka's sharp cross) is used in an official match, with at least one failure | None is used, or all succeed at once | Not supported: none was identified on i0027–i0213 |
 | HQ-F-0059 | Karasuno win the match or matches completed in the volume | A defeat, or no match completed | Supported, i0151; the second match is unfinished |
 | HQ-F-0060 | A drawn choice of direction in the new quick, or quick and synchronised attack in one play | Again only undirected success | Supported by the first alternative only, against no block, i0143–i0144 |
+
+## Volume 14
+
+Arguments are in the [volume reading](../readings/HQ_COL_V14_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V14 unless marked V01 to V13.
+
+Evidence rows were checked against the image on 2026-12-27 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0300 | i0009, i0012–i0014 | OBSERVATION, account of a character | Tanaka plays the third ball and collides with Sawamura; apology, point and charge handed on | 4.1 |
+| HQ-E-0301 | i0016, i0021–i0025 | SELF_REPORT, OBSERVATION | Ennoshita's fear; one receive fails, the next succeeds | 4.1 |
+| HQ-E-0302 | i0018, i0093 | OBSERVATION | The question what “sorry” is for, asked and returned | 4.1, 4.5 |
+| HQ-E-0303 | i0027–i0035 | SELF_REPORT, EVALUATION by characters | Flight and return; taken back without a condition of ability; Kurokawa on kindness; the debt; Tanaka's answer | 4.2 |
+| HQ-E-0304 | i0043–i0061 | OBSERVATION, SELF_REPORT | Yamaguchi's two serves; Ukai's anger; Ennoshita's plea; “gutless like this”; no reproach by a player | 4.2, 4.3 |
+| HQ-E-0305 | i0058, i0069 | EVALUATION by a character | Shimada on this server's only weapon and on Ennoshita's unaccustomed side | 4.3, 4.4 |
+| HQ-E-0306 | i0064–i0065, i0096, i0131 | INFERENCE by characters | Oikawa, spectators and Onikōbe on Sawamura's absence | 4.3, 4.5, 4.7 |
+| HQ-E-0307 | i0068–i0072 | OBSERVATION, EVALUATION by a character | Third hitting error, lost set; “the attack is scoring well”, off panel | 4.4 |
+| HQ-E-0308 | i0072–i0073 | OBSERVATION, SELF_REPORT | Ukai's comparison told to Hinata; “like Daichi”; “so what to do then” | 4.4 |
+| HQ-E-0309 | i0077–i0085 | OBSERVATION | Hit over three blockers out; dive, strip of drills, return and point; Ukai on technique and on everything acquired | 4.4 |
+| HQ-E-0310 | i0091–i0095 | OBSERVATION | Order against the block of three; good receive of a feint, point lost; ball lost against a block of two | 4.5 |
+| HQ-E-0311 | i0096–i0105 | OBSERVATION, SELF_REPORT | Reprinted sentence; plan in four parts, success not promised; the save | 4.5 |
+| HQ-E-0312 | i0111–i0115 | OBSERVATION | Rebound as learned from Bokuto; Tanaka scores behind Hinata's run | 4.6 |
+| HQ-E-0313 | i0117 | INFERENCE by a character | Ukai supposes that the feeling of being a substitute has gone | 4.6 |
+| HQ-E-0314 | i0119 | SELF_REPORT, OBSERVATION | The match on television: a line and what the hitter sees | 4.6 |
+| HQ-E-0315 | i0120, i0124–i0127 | OBSERVATION | Nakashima blocked and overtopped; then a block-out | 4.6 |
+| HQ-E-0316 | i0132–i0135 | OBSERVATION, SELF_REPORT | Hint about Azumane; back set to Ennoshita; Hanayama's and Ukai's reactions | 4.7 |
+| HQ-E-0317 | i0136–i0140 | OBSERVATION | Two missed serves, “next one”; tip into Nishinoya's empty place; a serve off the net | 4.7 |
+| HQ-E-0318 | i0141–i0147 | OBSERVATION | Hurried quick fails; “good run-up”; the moved arm; the save with one hand | 4.7 |
+| HQ-E-0319 | i0149–i0154 | OBSERVATION, SELF_REPORT | Last point; title page; Hinata counts the contest as lost | 4.8 |
+| HQ-E-0320 | i0159–i0162 | SELF_REPORT | Sawamura on why he did not return; Ennoshita's account and his condemnation of relief | 4.8 |
+| HQ-E-0321 | i0164–i0165 | SELF_REPORT | Nakashima on the last attack; tears, caption of the elimination | 4.8 |
+
+Earlier pages reopened for these rows: V01 i0009; V03 i0012; V04 i0030–i0032, i0039; V07 i0052; V10 i0163; V11 i0039, i0134–i0135; V13 i0107–i0109, i0166, i0192–i0193, i0211–i0213.
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0008.v7 | As v6, with these additions. A serve hit with full force late in a deciding set goes out at 23–21; the server apologises and is answered with “next one” (i0136–i0137), which bears out Ukai's promise of the summer (V11 i0135). No reproach by a teammate or by Ukai was found on i0136–i0147. A safe serve is judged a flight although the point is won, by the server, by Ukai's anger and, for this server only, by Shimada; no player reproaches him (i0051–i0061) | high for the cases | HQ-E-0302, 0304, 0305, 0317 | Karasuno still led, 23–22, after the miss; during play there is no time for reproach | An error that costs the match |
+| HQ-C-0042.v2 | The work keeps the result of a match apart from what it proves about those who played, as in v1. In V14 the separation is applied by a winner to himself: Hinata counts a lost contest in a won match (i0153), and the title page sets winners beside the beaten captain (i0150). Nakashima keeps a moment of seeing from a lost one (i0164) | moderate | HQ-E-0319, 0321 | The caption gives the elimination without comment, and Nakashima does not console himself (i0165) | A page on which the result is accepted as the whole verdict |
+| HQ-C-0053.v2 | In the match with Jōzenji several speakers name different grounds of free play, as in v1. Its first test is met: when Sawamura is missing, balls off the block and feints are lost, and his replacement misses half of his spikes by his own count; the attack as a whole is said to score well (i0072, probably Ukai, off panel). The third set is won after the work at the back has been divided anew | high for the events, moderate for the connection | HQ-E-0301, 0306, 0307, 0310, 0311, 0318, 0320 | Two weaknesses at once, in receiving and in hitting from an unaccustomed side. That the absence cost the set is an inference of Oikawa, who does not see it, of spectators and of the opposing coach | A match with Sawamura in which others keep the new division; Jōzenji's play without Misaki |
+| HQ-C-0055.v1 | In this match a recognised inferiority is answered with success when the task is changed, and without success when the whole task of the better player is taken over. Techniques learned from better players succeed (i0082, i0113) | high for the sequence, moderate for the connection | HQ-E-0308 to 0312, 0318 | Ukai's block of two or calmer nerves; but with two blockers the ball was still lost at i0095. Against it: the feint is received well and the point lost for another reason (i0092–i0093); a ball falls after the new division (i0139). That Hinata's sentence moved Ennoshita is inferred from its reprint | A stand-in who succeeds by doing the same work as the one he replaces, or a changed task that fails |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0153 | HQ-C-0053 | REVISE: v1 to v2 | Old: play without the one who covers as an open test. New: the test met, with losses at the back and a new division of the work | HQ-E-0306, 0307, 0311 |
+| HQ-R-0154 | HQ-C-0008 | REVISE: v6 to v7 | Old: a missed serve at a decisive moment not seen. New: seen, and not reproached while the lead holds | HQ-E-0304, 0317 |
+| HQ-R-0155 | HQ-C-0042 | REVISE: v1 to v2 | Old: of losers. New: also applied by a winner to himself. The self-judgements of Ennoshita and Yamaguchi are kept out and entered as HQ-CS-0147 and HQ-CS-0148 | HQ-E-0319 |
+| HQ-R-0156 | HQ-C-0055 | NEW | Narrowed from “imitation fails”, which i0082, i0113 and i0119 contradict | HQ-E-0309, 0311, 0312 |
+| HQ-R-0157 | HQ-C-0054.v1 | PRESERVE with an addition | Ukai repeats the comparison to Hinata, again with “may”, and thinks both players superior to him in technique (i0072, i0083); Nakashima formed himself on a broadcast (i0119); Onikōbe and Hinata give him the name (i0132, i0153). Neither test is met. A new version proposed in the draft is withdrawn | HQ-E-0308, 0314 |
+| HQ-R-0158 | HQ-C-0038.v3 | PRESERVE with additions | Unfavourable: an order that is followed does not save the next ball (i0095), one case where the test asks for more; a hint not followed, and another choice scores (i0133–i0135). Favourable: Shimada on Ennoshita's hits (i0069) | HQ-E-0305, 0310, 0316 |
+| HQ-R-0159 | HQ-C-0033.v1, HQ-C-0044.v3 | PRESERVE with additions | 0033: its strongest case, members who fled taken back without a condition of ability, against Kurokawa's objection (i0033–i0034); “no worth on this court” is a player's own sentence (i0102). 0044: the ace keeps the captain's charge and the coach's confidence, before and after a missed serve (i0014, i0133, i0136–i0137) | HQ-E-0300, 0303, 0317 |
+| HQ-R-0160 | HQ-C-0047.v4, HQ-C-0040.v7, HQ-C-0052.v1 | PRESERVE with cases | 0047: a hurried quick fails, a fast attack after a save scores; no direction against a block. 0040: quick and synchronised attack in one play not found on i0020–i0151. 0052: Nakashima overtopped and blocked; its test is not met | HQ-E-0309, 0315, 0318 |
+| HQ-R-0161 | HQ-C-0018.v7, HQ-C-0048.v2, HQ-C-0035.v6 | PRESERVE with additions | 0018: Hinata uses a ball that he could hit to rebuild. 0048: Sawamura says that he saw Tanaka go for the ball (i0012); his account of the crash. 0035: Kageyama repeats Ennoshita's view of the hitters (i0088; V07 i0052) and is admired for a set to a little-used hitter (i0135) | HQ-E-0300, 0312, 0316 |
+| HQ-R-0162 | HQ-C-0010.v8, HQ-C-0012.v11, HQ-C-0014.v10, HQ-C-0043.v1 | PRESERVE | 0010, 0012: kindness as an estimate of the opponent, a hint passed over; trust not named. 0014: Sugawara names Ennoshita as the only choice (i0015). 0043: Oikawa counts a defeat as Sawamura's last match (i0013) | HQ-E-0308, 0316 |
+| HQ-R-0163 | HQ-C-0007.v2, HQ-C-0011.v5, HQ-C-0032.v5, HQ-C-0045.v2, HQ-C-0046.v2 | PRESERVE with cases | 0007: six touches by five players at i0102–i0115. 0011: a run without the ball at i0114. 0032: the call at i0023. 0045, 0046: Tsukishima blocks, explains and gives no reason | HQ-E-0312, 0315 |
+| HQ-R-0164 | HQ-C-0002.v9, HQ-C-0003.v1, HQ-C-0005.v1, HQ-C-0022.v4, HQ-C-0039.v2, HQ-C-0041.v1, HQ-C-0049.v1, HQ-C-0051.v1 and the settled claims | PRESERVE | Unchanged; no new evidence | None |
+| HQ-R-0165 | Erratum to the [V13 reading](../readings/HQ_COL_V13_READING.md), sections 2, 4.8 and 11, and to the current view of the collective-action ledger after V13 | QUALIFICATION; reading unchanged | Old, ledger: “Date Technical are on the same side of the bracket and next after Wakutani; they, Aoba Jōsai and Shiratorizawa have won their first matches”; section 11: “Date Tech wait on the same side of the bracket”, with Aoba Jōsai named apart. The bracket on V13 i0166 pairs Date Tech with Aoba Jōsai; the winner meets the winner of Karasuno against Wakutani South. Sections 2 and 4.8 name only Wakutani as what lies before Date | V13 i0166; i0062–i0068, i0157, i0167; HQ-K-0090 |
+| HQ-R-0166 | HQ-CD-0063, HQ-A-0190 and the open point in section 10 of the [V13 reading](../readings/HQ_COL_V13_READING.md) | SETTLED by later evidence; reading unchanged | Old: third touch and partner in the collision open, Tanaka most probable. New: the touches are Sawamura, Nishinoya, Tanaka, and Tanaka is the one with whom Sawamura collides | HQ-E-0300; HQ-CD-0064 |
+
+Propagation: HQ-CS-0144 to HQ-CS-0148, HQ-CS-0153, HQ-CD-0064 to HQ-CD-0067 and HQ-K-0090 to HQ-K-0092 follow the new wordings. The new versions of HQ-C-0008 and HQ-C-0053 meet the trigger of HQ-DEP-0005, which passes to HQ-DEP-0006.
+
+### Disputes
+
+No new dispute. HQ-D-0001: new cases at i0105 and i0117. HQ-D-0005: for the partner, Hinata's rebound, which needs no toss (i0112), and Nakashima's changed opinion that he does not depend on the setter alone (i0115); for the instrument nothing new. The other disputes: no new evidence.
+
+### Forecasts
+
+Frozen on 2026-12-27 before any page of the volume and before its chapter titles were seen. General prior familiarity limits the credit of all five. Graded by the principal and checked by the reviewer; not an independent held-out test.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0061 | Sawamura leaves the court for part of the match, and probably Ennoshita replaces him | He gets up and plays on, or another player comes in | Supported, i0016, i0157–i0158 |
+| HQ-F-0062 | The substitute is measured against Sawamura, and a ball that Sawamura might have taken is lost or difficult | The absence is only an emotional matter and is not shown in play | Supported, i0021, i0093–i0096 |
+| HQ-F-0063 | Somebody accuses himself and is limited by a teammate | Open blame, or no word of guilt | Supported, i0012, i0018, i0093 |
+| HQ-F-0064 | Karasuno win; Hinata wins a point off the blockers' hands in the manner discussed by Ukai | Defeat; or speed and feints only | First part supported, i0152. Second part not supported: his failed ball touches nobody (i0077), the last goes off a receiver's arms (i0147, i0151) |
+| HQ-F-0065 | Yamaguchi serves, and it is not an unqualified success | He does not serve, or scores directly at his first attempt | Supported, i0043–i0059 |

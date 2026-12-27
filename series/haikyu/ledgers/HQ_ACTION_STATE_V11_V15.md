@@ -232,3 +232,71 @@ For HQ-K-0060, the content of what Hinata sees is now drawn (i0143, i0145); that
 | HQ-CD-0061 | Why does Hinata's hit at i0144 score? | No block; he sees the free place; Kageyama's toss and Nishinoya's reception | Contributory; the absence of a block is a condition |
 | HQ-CD-0062 | What ends the match with Jōzenji? | Terushima's hit goes out; two receivers leave it; an attack that all of them chose | Contributory |
 | HQ-CD-0063 | Why does Sawamura lie on the floor? | A collision, most probably with Tanaka | Inference; contact not drawn |
+
+## Volume 14
+
+Arguments are in the [volume reading](../readings/HQ_COL_V14_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V14 unless marked V01 to V13.
+
+### Action movements
+
+Scores are Karasuno first. HQ-A-0190 is completed by HQ-A-0191.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0191 | i0009, i0012–i0013 | Last rally of V13: after Sawamura and Nishinoya the third touch is Tanaka's, who collides with Sawamura | The twentieth point; Sawamura leaves with a blow to the head and a lost tooth | None | 4.1 |
+| HQ-A-0192 | i0016–i0025, i0036–i0037 | Ennoshita for Sawamura; Nakashima's jump serve flies off his arms, he takes the next; Kageyama sets, Azumane hits through two blockers | 20–19, 21–19 | None | 4.1, 4.2 |
+| HQ-A-0193 | i0038–i0040 | Azumane's serve off Kawatabi's arm; Kawatabi receives the next and Hanayama tips the second ball over; Tanaka's hit | 22–19, 22–20, 23–20 | None | 2 |
+| HQ-A-0194 | i0041–i0049 | Yamaguchi for Tsukishima; a throw too low, the serve strikes the net and drops over | 24–20 | None | 4.2 |
+| HQ-A-0195 | i0050–i0055 | Safe serve, received by Nakashima; the attack touches Hinata's hand; Ennoshita dives in front of Yamaguchi, Kageyama sets underarm, Azumane hits | 25–20, first set | Whether the last ball touches a hand | 4.3 |
+| HQ-A-0196 | i0065–i0071 | Ennoshita's third hitting error of the set; Nakashima off the block | 20–25, second set | Second blocker at i0070; course of the set between the scoreboards | 4.4 |
+| HQ-A-0197 | i0074–i0077 | Nakashima down the line; Hinata, before three blockers, far out | 1–3 | Whether Hinata aimed at the hands | 4.4 |
+| HQ-A-0198 | i0078–i0085 | Nishinoya receives, Azumane's back attack is dug; Nakashima off the block of Tanaka and Hinata; Hinata runs, dives beside the bench, runs back and hits | 2–3 (printed at i0089) | None | 4.4 |
+| HQ-A-0199 | i0090–i0092 | Kageyama's ace; Nakashima off a block of three; Shiraishi's feint, dug by Ennoshita, emergency toss by Nishinoya, Azumane out | Points for either side | None | 4.5 |
+| HQ-A-0200 | i0094–i0095 | Against a block of two Nakashima hits off the hands of Tsukishima and Kageyama; Ennoshita dives | Ball lost, 6–8 | None | 4.5 |
+| HQ-A-0201 | i0100–i0115 | Ennoshita, deep in the middle, saves; Nishinoya bumps; Hinata taps the ball against the block; Nishinoya; Kageyama sets behind Hinata's run; Tanaka | 9–10 | None | 4.5, 4.6 |
+| HQ-A-0202 | i0120–i0121 | Tsukishima, with Kageyama beside him, blocks Nakashima | 13–13 | None | 4.6 |
+| HQ-A-0203 | i0124–i0127 | Kageyama overtops Nakashima in a push at the net; Kawatabi saves; Nakashima off the block | Point for Wakutani | None | 4.6 |
+| HQ-A-0204 | i0129–i0131 | Long rally: Kawatabi, Nakashima and others keep Azumane's and Hinata's hits in play; Karasuno leave a ball that goes out | 19–18 | Some Karasuno touches in small panels | 4.7 |
+| HQ-A-0205 | i0132–i0135 | Tanaka digs, four hitters run, Kageyama sets backwards to Ennoshita, who hits from the right | Point for Karasuno, from 20–19 | None | 4.7 |
+| HQ-A-0206 | i0136–i0140 | Azumane serves out; Matsushima serves out; Nakashima tips into Nishinoya's empty place past Tsukishima; Kawatabi's serve drops off the net and Nishinoya digs it | 23–22, 24–22, 24–23 | None | 4.7 |
+| HQ-A-0207 | i0141–i0143 | Hurried quick from a disturbed ball; Hinata reaches it with his fingertips | A free ball for Wakutani | Whether the toss was too high | 4.7 |
+| HQ-A-0208 | i0144–i0152 | Nakashima off Hinata's hand; Ennoshita jumps and stops the ball with one hand; Kageyama sets; Hinata, after a long run, off Kawatabi's arms; Akiu runs after it | 25–23, match | Purpose of Hinata's moved arm at i0145 | 4.7, 4.8 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0064 | i0007–i0167 | 26 October, the second day; continues HQ-T-0062. The match with Wakutani is followed the same day by part of the match between Date and Aoba Jōsai | High for the relation |
+| HQ-T-0065 | i0027–i0035 | Ennoshita's memory in two layers: a walk home in the second year; inside it the summer of the first year, when the elder Ukai trained the club | High for the order |
+| HQ-T-0066 | i0119 | Nakashima as a schoolboy sees Karasuno's former number ten on television | High for the order; his age is not given |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0090 | The bracket: Date Tech and Aoba Jōsai play each other, and the winner meets the winner of Karasuno against Wakutani. Replaces the statement in the V13 record that Date come next after Wakutani | All schools concerned | None stated | V13 i0166; i0062–i0068, i0157, i0167 |
+| HQ-K-0091 | Ukai thinks Nakashima perhaps nearest in style to the former “Little Giant” (updates HQ-K-0088) | Takeda; now also Hinata | Nakashima is not shown hearing it | i0072 |
+| HQ-K-0092 | Hinata understood where Nakashima was aiming with the last hit | Nakashima, by his own statement; Kawatabi, whom he tells | That Nakashima says so: Hinata, so far as shown | i0145, i0164 |
+| HQ-K-0093 | Ennoshita condemns himself for relief at Sawamura's return | The reader; Narita and Kinoshita notice only his mood | Sawamura, so far as shown | i0160–i0162 |
+| HQ-K-0094 | Yamaguchi does not go where he says | Tsukishima supposes so | Hinata, Kageyama and Yachi; the reader does not learn his aim | i0163 |
+| HQ-K-0095 | The new division of the back of the court | Karasuno's players on court | That it was agreed: Wakutani, so far as shown | i0097, i0101 |
+| HQ-K-0096 | Sawamura has watched from about the twentieth point | The team, after the match | Ennoshita during the match, so far as shown | i0159–i0160 |
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0060 | Karasuno | The better receivers of hard hits guard the straight side, Ennoshita stands deep in the middle for balls off the block; its limit appears when Nishinoya is off the court (i0139) | Ennoshita's proposal, accepted by Azumane; success not promised | i0097, i0101 |
+| HQ-G-0061 | Karasuno | No block of three against Nakashima, so as not to widen the target | Ukai, carried onto the court by Nishinoya | i0091 |
+| HQ-G-0062 | Karasuno | A serve hit to win and missed is answered with “next one”; extends HQ-G-0047 | Nishinoya; Ukai's promise of the summer | i0136–i0137 |
+| HQ-G-0063 | Karasuno | Those who fled are taken back when they ask; kindness alone is said not to do | Sawamura; the former captain Kurokawa | i0033–i0034 |
+| HQ-G-0064 | Karasuno | A blow to the head is examined before anything else | Takeda | i0010–i0011 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0064 | Why did Sawamura lie on the floor? (settles HQ-CD-0063) | He collided with Tanaka, who played the third ball: Oikawa's account with a picture of the moment, and Sawamura's own words | Established, i0009, i0012 |
+| HQ-CD-0065 | Why is the second set lost? | Missing receives (Oikawa, who is in another hall); hits from an unaccustomed side, and pressure (Shimada) | Contributory; inferences of characters |
+| HQ-CD-0066 | Why does the ball come up at 8–10? | Ennoshita's division of the court; Ukai's block of two; Hinata's sentence, by its reprint | Contributory; the block of two alone was not enough at i0095 |
+| HQ-CD-0067 | What decides the end of the third set? | Errors in serving on both sides, a call to order, a remembered lesson, a save at the agreed place, a long run | Contributory |

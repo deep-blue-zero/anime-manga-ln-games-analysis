@@ -127,3 +127,37 @@ Arguments are in the [volume reading](../readings/HQ_COL_V13_READING.md); sectio
 | HQ-VX-0078 | i0211–i0213 | V09 i0186–i0187: collision of Hinata and Azumane | There the contact is drawn | 4.10 |
 
 No modality debt.
+
+## Volume 14
+
+Arguments are in the [volume reading](../readings/HQ_COL_V14_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V14 unless marked V01 to V13.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0067 | i0023–i0036 | A rally broken after the receive by nine pages of memory, then seen from behind the server | The fear is explained before the point is told | Serial habit; one receive, drawn twice | 4.2, 7 |
+| HQ-VF-0068 | i0097–i0101 | He asks for attention; what he says is given only between the hit and the save, in blue | The plan is understood while it is being used | The delay also hides it from the reader | 4.5, 7 |
+| HQ-VF-0069 | i0102–i0103 | The save across facing pages, small ball above, closed hand below | Gives the deputy the largest picture of the match | i0146 gives his second save a page | 4.5, 7 |
+| HQ-VF-0070 | i0050 | Three small panels of teammates beside the safe serve | The missing jump is judged before the ball crosses the net | None | 4.3 |
+| HQ-VF-0071 | i0150 | Title page: Nakashima from behind, Hinata through the net, Yamaguchi with Ennoshita | Winners stand among “the defeated” | A title picture, no event | 4.8 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0054 | i0015 | The question who will replace the pillar, in balloons over Sawamura leaving | By the tail most probably Oikawa's | 3, 8 |
+| HQ-VR-0055 | i0105 | 「—に」「繋ぐ」 (“—to that”, “I connect”) over Hinata's profile | More likely Ennoshita's thought; Hinata's is possible | 6 |
+| HQ-VR-0056 | i0117 | Three phrases on thinking, telling and carrying out, without balloon | Ukai's thought or a caption | 6 |
+| HQ-VR-0057 | i0053 | 「動け!」「足!!」 (“move!”, “feet!!”) as text beside a grey figure | Reversed order against i0052 | 4.3 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0045 | i0027–i0035, i0100–i0101, i0161; i0057, i0059, i0082, i0164 | Blue gutters for memory; black for Yamaguchi's memories, the strip of drills and Nakashima's last hit | Extends HQ-VC-0043 | 7 |
+| HQ-VC-0046 | i0085, i0149 | Balloons of reprinted dialogue tinted by speaker | Extends HQ-VC-0042 | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0079 | i0009 | V13 i0211–i0213: the third touch and the contact left out there are now drawn, under a spectator's words | Settles HQ-VF-0066 for the event | 4.1 |
+| HQ-VX-0080 | i0085, i0097 | Hinata's sentence of i0073 printed again at his point and at Ennoshita's decision | The link is made by the page; nobody states it | 3, 4.5 |
+| HQ-VX-0081 | i0043–i0049 | V08 i0036–i0041: the missed serve of the summer inserted beside the one that drops over | Same fault, other result | 4.2 |
+| HQ-VX-0082 | i0119 | V01 i0009 and V04 i0039: the match on television, now in another boy's home | One shot more; no fuller account of the technique | 4.6 |
+| HQ-VX-0083 | i0145 | One arm drawn twice, dark and light; compare the hatched arms of HQ-VR-0037 | A late change; purpose not shown | 4.7, 7 |
+
+No modality debt.
