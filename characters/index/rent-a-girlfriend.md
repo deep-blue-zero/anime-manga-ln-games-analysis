@@ -137,9 +137,10 @@ Reviewed analysis subjects in the `rent-a-girlfriend` namespace of the [Characte
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `bounded-ledger-scope`: MANGA VOLUME: Substantial conduct in V001-V003, V005-V006, V009-V010 and V020. Contradiction testing, audience-sensitive presentation and access-building are supported; motive and endpoint remain unresolved. The V011-V019 gap is not continuous planning evidence.; continuity `rent-a-girlfriend-manga`
+  - `bounded-ledger-scope`: MANGA VOLUME: Substantial conduct in V001-V003, V005-V006, V009-V010, V020-V026, V030 and V037-V039 of the main Japanese manga. Contradiction testing, audience-sensitive presentation and access-building are supported; motive and endpoint remain unresolved. V007-V008, V011-V019 and V027-V029 are negative-evidence intervals, not continuous planning evidence.; continuity `rent-a-girlfriend-manga`
 - Reviewed current evidence:
-  - [`reviewed-character-ledger` — Mami Nanami longitudinal evidence ledger through V020](../../series/rent-a-girlfriend/04%20Character%20Analysis/Mami%20Nanami/RAG_MAMI_EVIDENCE_LEDGER.md)
+  - [`reconstruction-model` — Mami Nanami reconstruction model v1.11](../../series/rent-a-girlfriend/04%20Character%20Analysis/Mami%20Nanami/RAG_MAMI_RECONSTRUCTION_MODEL.md)
+  - [`reviewed-character-ledger` — Mami Nanami longitudinal evidence ledger with entries through V039](../../series/rent-a-girlfriend/04%20Character%20Analysis/Mami%20Nanami/RAG_MAMI_EVIDENCE_LEDGER.md)
 
 <a id="mini-yaemori"></a>
 
