@@ -613,6 +613,26 @@ This entry corrects the wording of a receipt in [CM_CP05](checkpoints/CM_CP05.md
 |---|---|---|
 | Coverage of the contract-status check: CP05 §1.4 (`100%` of dialogue pages; "every occurrence" of `契約(けいやく)` (“contract”)); `CM-INT-H021`, `CM-CP-05`, `CM-D-0041` | CP05 returned to the contract-, heart-, dream- and climax-bearing stretches, not to every page with dialogue. Its own list (§1.3) leaves out `24` story pages, and at least two of them carry speech: `i0036` (`最強(さいきょ)オオオオ!!` (“Stroooongest!!”)) and `i0038` (`サウザンド テラ ブラッド レイン!!` (“Thousand Tera Blood Rain!!”)). For those `24` pages the negative rests on the earlier full `V11` reading under `CM-TX-0011`, which inspected `197/197` admitted occurrences. | QUALIFIED. The answer stands: neither reading records a `V11` page that states the contract's status. `CM-D-0041`'s contract limb stays OPEN, and the contract's survival stays an `INFERENCE`; the absence of a statement is not evidence for it. |
 
+### Errata to `CM-TX-0012` and the V12 records (2026-12-27)
+
+These entries correct the [V12 reading](readings/CM_JP_V12_READING.md), the `CM-TX-0012` summaries and the register rows that repeat them. The reading and the frozen forecasts keep their accepted wording. The corrections rest on the committed records. No page was reinspected for them. They use no new `CM-R` ID, so the next operation can continue from the next unused one.
+
+| Record corrected | Correction | State |
+|---|---|---|
+| What Yoshida saw: `CM-S-0080`, `CM-K-0152`, `CM-REL-0334`, `CM-R-0136`, `CM-C-0053.v2`, `CM-L-0102`; V12 reading §5.2 and later summaries | He notices scars on Asa's face (`i0072` P2). No page shows him recognizing a takeover or the War Devil. | QUALIFIED. |
+| Ignorance stated as fact: `CM-S-0127`, `CM-K-0155`, `0160`, `CM-REL-0314`, `0316`, `0331`, `0339`, `0340`, `CM-C-0096.v1`; V12 reading §5.3 | The pages show no contact or disclosure. That is not proof of what a character does not know. Read "`100%` oblivious", "ignorant" and "totally unaware" as "not shown to learn". | QUALIFIED. |
+| "Orphan" and "orphanhood": `CM-S-0125`, `0127`, `CM-A-0130`, `CM-REL-0314`, `0336`, `CM-E-0182`, `CM-PG-0245`; V12 reading §2.3, §4.2 | `親(おや)` (“parent[s]”) does not give a number. Asa's mother is confirmed dead; her father's fate is open (`CM-D-0053`). Yūko reports losing parent(s). Read "shared parental bereavement". | QUALIFIED. |
+| The rumor about Asa's parents: `CM-K-0147`; V12 reading §3.1 | The flashback shows how her mother died. It contradicts "eaten" for the mother only. | QUALIFIED. |
+| `CM-S-0135` | The ID groups the mother with other flashback figures. In `CM-REL-0337`/`0338` it means the mother only. No ID is reused. | CLARIFIED. |
+| Yoshida's absence and status: `CM-S-0080`, `CM-REL-0342`, `CM-R-0136`, `CM-C-0053.v2`; V12 reading §5.2 | Yūko says he skipped school (`i0106`). No page says he did so to watch Denji. "Cover", "poses" and "undercover" go beyond his own claim to be a transfer student. | DOWNGRADED. |
+| Who tripped Asa: `CM-S-0128`, `CM-A-0122`, `CM-REL-0322`, `CM-X-0075` | That the Class President did it on purpose is her own later statement (`i0040`, `SELF_REPORT`), as reading §3.1 records. | QUALIFIED. |
+| The hostages and the cat: `CM-S-0001`, `CM-K-0160`, `CM-C-0096.v1`; V12 reading §3, §5.2 | Order of events: the hostages fall, the Cockroach Devil is bisected (`i0166`–`i0167`), all six are shown dead (`i0168`), and he lifts the cat (`i0170`). That he ignored them in order to save the cat is not shown. | QUALIFIED. |
+| "Complete indifference": V12 reading §3.2 | This is a rival reading of Denji's conduct, not an observed state. `V12` gives him `0/184` verbal interiority. | QUALIFIED. |
+| `CM-V-0013`, `CM-X-0080`; `CM-REL-0319`/`0320` | Ringed irises are exclusive to Yoru within `V12` only; Makima and Nayuta have them earlier. Denji is told of the monitoring (`i0183`), so he is undeterred, not unaware. Tanaka is turned into the sword on `i0046` and still cries out until it is blown up on `i0054`. | CORRECTED. |
+| `CM-FC-0045`, `CM-FC-0047`: V12 reading §10.3 | The forecasts run across `V13`+, but the falsifiers name `V13` alone, and §3.3 uses `V13`+. Record the `V13` result as an immediate test. Judge the full forecast at a stated later horizon. Do not reword either. | HORIZON NOTED. |
+
+**Open for the author; these need the printed page:** who says `バカヤロー！！` (“You idiot!!”, `i0134`): the reading gives it to Asa (§4.3), and `CM-REL-0312` to Yoru; and whether `V12` prints any support for the Bat Devil being a reincarnation distinct from `CM-S-0009`, or whether that is an `INFERENCE`. Also state whether `CM-C-0079.v2` keeps `v1`'s claim that publicity weakens Chainsaw Man.
+
 ## Cross-Artifact Dependencies (`CM-DEP`)
 
 | Dependency ID | Upstream | Downstream | Trigger | Owner / Review | Disposition |
