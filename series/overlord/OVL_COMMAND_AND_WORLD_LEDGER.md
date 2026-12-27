@@ -3,14 +3,14 @@ title: "Overlord — Command and world ledger"
 artifact_id: OVL_COMMAND_AND_WORLD_LEDGER
 artifact_type: longitudinal_ledger
 series: overlord
-version: "1.17"
+version: "1.18"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: OVL-INITIAL
 authority_scope: "Carry forward who can order, act or refuse; track capabilities, jurisdictions, effects, directed ties and person-level qualification."
-source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01–V09 closed (OVL-TX-0001/OVL_CP01/OVL-REV-0003, OVL-TX-0002/OVL-REV-0004, OVL-TX-0003/OVL-REV-0005, OVL_CP02/OVL-REV-0006/OVL-REV-0007, OVL-TX-0004/OVL-REV-0008, OVL-TX-0005/OVL-REV-0009, OVL-TX-0006/OVL-REV-0010, OVL_CP03/OVL-REV-0011/OVL-REV-0012, OVL-TX-0007/OVL-REV-0013, OVL-TX-0008/OVL-REV-0014, OVL-REV-0015, OVL-TX-0009/OVL-REV-0016)"
+source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01–V09 closed (OVL-TX-0001/OVL_CP01/OVL-REV-0003, OVL-TX-0002/OVL-REV-0004, OVL-TX-0003/OVL-REV-0005, OVL_CP02/OVL-REV-0006/OVL-REV-0007, OVL-TX-0004/OVL-REV-0008, OVL-TX-0005/OVL-REV-0009, OVL-TX-0006/OVL-REV-0010, OVL_CP03/OVL-REV-0011/OVL-REV-0012, OVL-TX-0007/OVL-REV-0013, OVL-TX-0008/OVL-REV-0014, OVL-REV-0015, OVL-TX-0009/OVL-REV-0016, OVL_CP04/OVL-REV-0017)"
 canonical_home: series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-27
@@ -20,7 +20,7 @@ recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 
 # Command and world ledger
 
-Admitted narrative coverage through **V09** (`OVL-JP-V01-W01` closed under `OVL-TX-0001` & `OVL_CP01` with `OVL-REV-0003`; `OVL-JP-V02-W01` closed under `OVL-TX-0002`; `OVL-JP-V03-W01` closed under `OVL-TX-0003` & `OVL_CP02` with `OVL-REV-0006` & `OVL-REV-0007`; `OVL-JP-V04-W01` closed under `OVL-TX-0004` with `OVL-REV-0008`; `OVL-JP-V05-W01` closed under `OVL-TX-0005` with `OVL-REV-0009`; `OVL-JP-V06-W01` closed under `OVL-TX-0006` & `OVL_CP03` with `OVL-REV-0010`, `OVL-REV-0011`, & `OVL-REV-0012`; `OVL-JP-V07-W01` closed under `OVL-TX-0007` with `OVL-REV-0013`; `OVL-JP-V08-W01` closed under `OVL-TX-0008` with `OVL-REV-0014` & `OVL-REV-0015`; `OVL-JP-V09-W01` closed under `OVL-TX-0009` with `OVL-REV-0016`; [V09 deep reading](readings/OVL_V09_DEEP_READING.md)). This ledger indexes material state and control transitions. Use an independent claim record in [disclosure and claim ledger](OVL_DISCLOSURE_AND_CLAIM_LEDGER.md) when the interpretation can be contested or changes across a volume.
+Admitted narrative coverage through **V09** (`OVL-JP-V01-W01` closed under `OVL-TX-0001` & `OVL_CP01` with `OVL-REV-0003`; `OVL-JP-V02-W01` closed under `OVL-TX-0002`; `OVL-JP-V03-W01` closed under `OVL-TX-0003` & `OVL_CP02` with `OVL-REV-0006` & `OVL-REV-0007`; `OVL-JP-V04-W01` closed under `OVL-TX-0004` with `OVL-REV-0008`; `OVL-JP-V05-W01` closed under `OVL-TX-0005` with `OVL-REV-0009`; `OVL-JP-V06-W01` closed under `OVL-TX-0006` & `OVL_CP03` with `OVL-REV-0010`, `OVL-REV-0011`, & `OVL-REV-0012`; `OVL-JP-V07-W01` closed under `OVL-TX-0007` with `OVL-REV-0013`; `OVL-JP-V08-W01` closed under `OVL-TX-0008` with `OVL-REV-0014` & `OVL-REV-0015`; `OVL-JP-V09-W01` closed under `OVL-TX-0009` & `OVL_CP04` with `OVL-REV-0016` & `OVL-REV-0017`; [V09 deep reading](readings/OVL_V09_DEEP_READING.md)). This ledger indexes material state and control transitions. Use an independent claim record in [disclosure and claim ledger](OVL_DISCLOSURE_AND_CLAIM_LEDGER.md) when the interpretation can be contested or changes across a volume.
 
 | Record | Stable ID prefix | Preserve for state retrieval |
 | --- | --- | --- |
