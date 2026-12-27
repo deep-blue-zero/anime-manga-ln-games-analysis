@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-27
-revision: AV-2026-12-27F
+revision: AV-2026-12-27G
 ---
 
 # Character, Relationship, and Recognition Ledger
@@ -1123,6 +1123,16 @@ Use [G1–23](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 - **Two interpreters.** At camp Luo Li can use a nod to support the charge of following and harassment. Little Johnny tries to make an inarticulate affection legible. Neither can claim a confession about motive. Luo Tong takes a much smaller dip for an answer to his question about being single. He warns against coercion. Nothing gives him authority to consent on Nuonuo's behalf (G9, G11, G15, J16).
 - **Passing on a lesson.** A-Sheng credits his wife. The father can make his son smile with his fingers. Later the son can spread his fingers and let an enormous creature see him smile. Compare the effort of holding the creature back after the net breaks. Different responses to the different risks to a family. Little Johnny had his own plans for making his son a hero before anybody marketed the pair (J1–5, J8–12).
 - **Answers from the dead.** Little Johnny asks his late father for guidance in the car and thanks his driver for giving it. Later an ordinary request for help turns into the occasion to offer a rescue. Big Johnny returns to him after he falls. The arrangement of faces, flowers, marks and blood recalls E17. The editing leaves the boundaries of each character’s memory uncertain (G13, J13, J17).
+
+### AV-2026-12-27G · A daughter at the cutting board
+
+Current E19–20 corrections to the family entries. See [R2–9 and R17–25](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md).
+
+- Nuonuo tastes the food and corrects Wang Yi's technique. Her complaint about a mess changes in the presence of vegetable roses. The hospital edit can suggest another gift of flowers without showing who put them there. Preserve the possibility of care, the gap between care and repair and Zhang Lan's actual place beside their daughter (R3–4, R24).
+- In the exchange with Luo Li the **Japanese** 169–170 supply the hero and greatest treasure in the earlier entry. Mandarin gives praise and good fortune in friendship. Use E14 RL25 for the testimony to Luo Tong. He meets Luo Li's fist in E19 before she realizes her job will keep her outside. She meets Nuonuo's good opinion with a gift meant to keep them connected. Later it is the father who shields the friend (R5, R21).
+- Little Johnny's son reaches a panel while a blade is raised behind the father. At the flight the son intervenes, the father works to release him, the father arms Wang Yi and holds his son behind Wang Yi's guard. Later he offers to cover Wang Yi himself. He can be grateful to Wang Yi. Whether he knows who killed A-Sheng remains open (R6–9, R17, R23).
+- Qīng names her worry about Queen's double disappointment. Queen invites her along. At the jaws Queen first identifies herself, then addresses Big Johnny. Qīng finds his father and shelters two injured men. Little Johnny credits a prior gift as well as the person he calls Lao Mo, Ghostblade. This is a demanding friendship to describe as simply lucky (R2 and R22–23).
+- For the earlier account of Yan Mo's filial history use R19. Kinship and the production of Zero are claims made by Micky in an argument with Shang De. Preserve the evidence of childhood witness separately.
 
 ## P2-RR-01 — recognition is not the same as accurate identification
 

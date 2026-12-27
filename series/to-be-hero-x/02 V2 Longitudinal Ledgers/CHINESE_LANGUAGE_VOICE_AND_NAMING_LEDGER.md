@@ -11,7 +11,7 @@ status: canonical
 source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; targeted WEB listening and native caption checks in §14, including E01 and E10 under TBHX-AV-E01-001 and TBHX-AV-E08-001
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
-targeted_revision: AV-2026-12-27F extends AV-2026-12-21A through E, Mandarin WEB listening and native text checks
+targeted_revision: AV-2026-12-27G extends AV-2026-12-21A through AV-2026-12-27F, Mandarin WEB listening and native text checks
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
 naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
 supersedes: []
@@ -282,7 +282,7 @@ Zero’s vocabulary moves toward godhood, totality, sovereignty, history, and fa
 
 ## 11. Naming and localization policy after the first full audit
 
-Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.6.
+Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.7.
 
 Use one form per semantic responsibility rather than one form per character regardless of context:
 
@@ -427,6 +427,16 @@ Current corrections to the prospective language notes. See [G1–23](../04%20V2%
 - **E16.** Luo Tong asks `他们说的都是真的` (“Is everything they said true?”, male or mixed pronoun) (W540.125), `她们说的都是真的` (“Is everything they said true?”, female pronoun) (E18 W1131.625). Different spelling over very closely matching speech. Luo Li twice exclaims `你看我没瞎说吧` (“See? I wasn’t making it up”) in these accounts. Distinguish an answer about single status from Wang Yi’s `我是她爸` (“I’m her dad”) and the second-person intimacy of `你当然是我最爱的人了` (“Of course you’re the person I love most”). No clear hearing by Luo Tong. Preserve the caution about harassment. Read the assertion of influence and the words about coercion through G14–19. At W1319.542 the page has `又更近了些` (“a little closer again”), speech and caption `又更近了一些` (“a little closer again”, with an expanded quantifier). The incoming screen identifies `女王前辈` (“Queen”, marked as a senior) (W1353.833, G20–21).
 - **E17.** Little Johnny’s `他是我的儿子` (“He’s my son”) (W461.375), `他是我儿子` (“He’s my son”, possessive particle omitted) (W811.375). Household usage already permits `逆子` (“unfilial son”). Reject the reading of `超越神` (“surpass a god”) as the healer's own account of failure. Vortex says this while still including him in `我们` (“us”). Give A-Sheng the later condition `如果自己不相信自己的话` (“if you don’t believe in yourself”). The assurance `有我在` (“I’m here”) passes from the bedside to the village in another voice (J2–8).
 - **E18.** Vortex’s `消失` (“Disappear”) can be directed at an enormous threat or a small visitor to a hospital. Neither target disappears for good. `制服` (“bring under control”), `降服` (“subdue”), `驯服` (“tame”) and the possibility of summoning are different formulations of the public achievement. Restore the hero `分裂` (“Division”) (W411.125), Little Johnny’s address to his driver `默杀前辈` (“Ghostblade”, marked as a senior) (W746.625), the manager's designation `六哥` (“Brother Six”) (W792.833), Micky’s hearsay `我听说` (“I heard”) (W924–928), `刘大记者` (“our great reporter Liu”) (W999.833) and Queen’s `米基叔叔` (“Uncle Micky”) (W1241.833). Keep a familiar form distinct from a legal relation (J9–16).
+
+### E19–20 · AV-2026-12-27G
+
+Use [R1–30](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) to qualify the entries below. W gives WEB seconds, B the DB clock for the English dub captions. Parentheses supply analytical translations unless a witness is specified.
+
+- **E19.** Qīng's concern at W158–163, Queen's `所以` (“so”) at W164.375. Luo Tong's `看来` (“it looks as if”) before judging Wang Yi cold, then the voice of Nuonuo teaching her father to cut (W297–346). At W738–744 it is Nuonuo again. `罗莉 你真的很棒` (“Luo Li, you're really wonderful”), then the good fortune of having Luo Li as a friend. The hero and the treasure in this exchange belong to Japanese 169–170. For Mandarin hero language addressed to Luo Tong see E14 RL25 (R2–5).
+- **The car and the attack.** At W1261–1284 separate Yan Mo's `很可能` (“very likely”) from Yang Cheng's `少一个对手` (“one fewer opponent”). The knower in Yan Mo's suspicion is very probably Ghostblade. The parties to the ending partnership remain implicit. Original Nice threatens to `杀光他们` (“kill them all”) at W1360–1363. Shang's requirement as heard in E20 W218–222 is `完美无瑕` (“flawless”). Luo Li calls the detected state `敌意` (“hostility”) and predicts `削减` (“reduction”) of Nice's strength (W249–251 and W439, R8, R10–13).
+- **Administration and conspiracy.** The official asks for research, `抑制信赖值` (“suppress Trust Value”). Preserve `平均水平` (“an average level”) and `也` (“also”) at W454–471. Micky's `如果任务失败` (“if the mission fails”) comes before the insert, his talk of using the media to make MG answer for the deaths after it. Micky names `岩风` (Yan Feng). The next pronoun most likely credits him with creating Zero. Compare Japanese 122 and DB 258 *Yan Fung* at B714.789. Yan Mo addresses Zero in the undertaking to revive him, W888–891 (R14, R16–20, NM-078).
+- **Familiarity.** Little Johnny calls the man he offers to cover `老默` (“Lao Mo”, familiar form of Ghostblade) at W719–721. Preserve this spelling at the rescue too. The claim `正巧不导电` (“happened not to conduct electricity”) concerns the gift made before departure, W1241–1250 (R17, R23).
+- **Public language.** `第20届排位赛暂停` (“the twentieth ranking tournament is suspended”), W1435.625. The title continues on year-end standing. `聚光灯` (“spotlight”) at W1472 belongs to the song. The organization provisionally called Spotlight is `探照灯` (“searchlight”). Liang Long answers Yan Mo in the doorway. Use E21 W277.250 and W378–399 for identification (R29).
 
 ## 15. Prospective episode ledger — preserved
 

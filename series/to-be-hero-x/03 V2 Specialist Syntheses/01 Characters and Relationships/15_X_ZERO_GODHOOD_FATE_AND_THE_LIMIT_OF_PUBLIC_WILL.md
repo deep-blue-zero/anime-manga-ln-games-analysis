@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 15
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; X-specific sovereignty ledger; primary close reading E20-E24 with E24 full-motion audit, and E11-E12 for X's first institutional/Queen encounter; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, E11–12 Mandarin WEB QR5–8 with E22–24 sound controls
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; X-specific sovereignty ledger; primary close reading E20-E24 with E24 full-motion audit, and E11-E12 for X's first institutional/Queen encounter; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, E11–12 Mandarin WEB QR5–8 with E22–24 sound controls, and E19–20 in TBHX-AV-E19-001 R1–30
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH14
@@ -120,6 +120,7 @@ primary_episode_artifacts:
 supporting_evidence_artifacts:
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 - TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E21_RETROSPECTIVE_MOTION_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E23_VIDEO_EVIDENCE_AUDIT.md
@@ -135,8 +136,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-21
-revision: AV-2026-12-21D
+last_updated: 2026-12-27
+revision: AV-2026-12-27G
 ---
 
 # X and Zero: Godhood, Fate, and the Limit of Public Will
@@ -341,6 +342,8 @@ X thus functions as a test not only of power but of how institutions respond whe
 
 The office-worker presentation could be read as a disguise hiding the authentic X.
 
+At E20 W1421–1425 somebody can be interested in a magazine about heroes, put a coin out of sight at a stand and walk away with the magazine. A clack. A different sound comes with the raised hand several seconds later. The city breaks apart and gives way to the public X. Even a strong identification of the two presentations leaves time, payment and the function of this particular coin open ([R27](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)). The E09 gift recovered through E24 has its own history.
+
 The source resists that hierarchy.
 
 The worker has:
@@ -461,7 +464,7 @@ The public may create the conditions of power while lacking:
 
 The Commission is founded around a real danger.
 
-E20 describes its purpose as suppressing both Trust and Fear and holding Trust Values within a fixed range. E21 clarifies the reason: prevent `造神`, the manufacture of a god.
+E20 W454–471 supplies one stated founding purpose. The official asks for work on suppressing Trust Value alongside Fear Value so that Trust Value between people can remain at an average. There is room for that average to move. E21 gives the political danger a name, `造神` (“making a god”). Keep the official's additional aim distinct from a fixed numerical range or a complete charter (R14).
 
 This is not irrational bureaucracy reacting to a harmless eccentric.
 
@@ -472,6 +475,8 @@ Zero's history supplies the strongest possible warrant:
 - dissenters can become killable;
 - Trust can reverse into mass Fear;
 - the resulting catastrophe can persist through memory and institutions.
+
+One speaker offering such a history also wants Shang De to believe a case against MG can be made to stick. Micky names Yan Mo's father Yan Feng. The following pronoun very likely credits Yan Feng with the creation of Zero. His voice drops, then lengthens the interval between god and god of death. The spectator can see bodies taking blows as Micky speaks. Neither these images nor the photograph with a face lost to glare independently establishes the entire history he tells (E20 W755–855, R18–19).
 
 The Commission's legitimate functions include:
 
@@ -791,6 +796,8 @@ Yan Mo's adult project combines:
 
 His phrase `培育成为神`—cultivate into a god—shows that he treats apotheosis as a developmental project rather than an accidental threshold.
 
+There is also a direct promise. After Micky's four motive words, a low, rougher voice undertakes to bring someone back to life. The name after the pause is Zero. The speaker is Yan Mo. Micky's voice has stopped. Attributing the pledge to the storyteller or making the listener in the bar privy to it would give the history a quite different evidentiary force (E20 W875–891, R20).
+
 Yet the exact objective remains open. He may seek:
 
 - literal Zero resurrection;
@@ -856,6 +863,8 @@ This gives the finger snap a double meaning:
 - a symbol of voluntary movement among socially legible selves.
 
 The sound itself recurs. Compare the burst under E11's whitening at WEB 20:30 with E23 around 15:24 and 16:07 and E24 on the stairs, at the wall, by the monument and on the approach to the tournament (QR5, including the E22 control). In E11 the blow, the finger movement and the exact operation are all missing from the account we can give. We can recognize a sound without being able to specify a mechanism. Keep the cue distinct from a prerequisite.
+
+In E20 the closest match is at W1429.754. The burst obscures the very finger contact one might have hoped the shared crack could confirm. What can be compared is a sudden change in the sound and the interruption of a visible configuration. The E18 ending supplies a useful control with much the same music under a similar break in the singing. The acoustic match there is poor (R27–28).
 
 Role sovereignty means more than costume control. It means the bearer retains practical standing to determine when the public office is active and when the private person is not available to it.
 
