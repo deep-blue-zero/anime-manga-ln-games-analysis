@@ -5,7 +5,7 @@ artifact_type: execution_admission_audit
 series: "Shuukura / 週に一度クラスメイトを買う話"
 series_id: shuukura
 generation: SHUUKURA_V2
-version: "1.72"
+version: "1.73"
 status: active_provisional
 scope: "Verified foundation, bounded source admission, exposure limits and atomic recovery"
 source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0040 through complete accepted introduction, with method 0.3 from E0037. E0041 next after publication clearance. V1 and later releases excluded."
@@ -19,6 +19,12 @@ do_not_use_as_literary_evidence: true
 ---
 
 # Run admission and checkpoint
+
+## Retrospective corrections to Japanese volumes 1–5
+
+This [evidence audit](SHUUKURA_V2_LN_01_05_EVIDENCE_AUDIT.md) and the four ledger revisions at 1.65 supersede only the identified findings. The unit boundary below is unchanged. The revision records 91 earlier identities and two state corrections. It carries 317 claim identities with 1,303 versions in 1,810 rows, 2,408 proposition identities with 3,098 versions in as many rows and 211 rule identities with 567 distinct versions in 586 rows including 19 repeats. The changes include the difference between a thought and a demand, attempts to end contact, and what Sendai could know at the end of volume 5. Preserve all original reading, character, forecast and outcome records. No validation or formal grade change.
+
+The [map](../CURRENT_STATE_AND_CORPUS_MAP.md#current-operation) remains the first read. I1 stays at 67/458, combined coverage at 73/464, Kakuyomu at 40/431 and Narō at 0/290. KAK-JP-E0041 remains next after exact publication verification and a new entry freeze. Use the retrospective record when interpreting older evidence. No reclassification of an earlier episode or transfer of an LN finding into the web witness follows.
 
 ## E0040 endpoint
 
