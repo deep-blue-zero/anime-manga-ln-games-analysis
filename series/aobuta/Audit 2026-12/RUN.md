@@ -37,8 +37,8 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/aobuta
   pull_request: 1123
-  last_audited_head: 281df7836d63a8a58897d30f359256ca16a1d324
-  last_verified_checkpoint: 281df7836d63a8a58897d30f359256ca16a1d324
+  last_audited_head: bb65b4673f93c0d0ccaa3b9abe60381b0dfd9dcd
+  last_verified_checkpoint: bb65b4673f93c0d0ccaa3b9abe60381b0dfd9dcd
   sealed_probe_sha256: 5afb24d160b0bd1f4aa5e3b65b8c06d76cb969bfefaa13ad57cc8a26fdb440ba
 ```
 
@@ -184,3 +184,9 @@ The principal compared the frozen returns, checked the cited disputes against th
 | [Positions](Audit/Positions.md) · [boundary cases](Audit/Boundaries.md) · [migration](Audit/Trace.md) | Selection, denominators, adverse explanations, supplementary items and exceptions. |
 
 Next apply the qualification test without a numerical cap. Route supported literary propositions through draft analytical homes before deriving rules. The high-consequence blocks on donor and spouse attribution remain in effect for candidate use. No qualification, acceptance, resolution of the promotion route or change to the frozen authority is implied here.
+
+### Supporting qualification checkpoint
+
+The principal’s audit at `bb65b4673f93c0d0ccaa3b9abe60381b0dfd9dcd` passed staged preflight, change scope, release verification and authorship checks. Repository integration audit 52082071452 passed on that commit at 08:43:25 UTC on 2026-12-27. An isolated branch sync brought in unrelated main changes up to 4335172c64b6b48c7482cdc3e2f93eac36da19cc. The AoButa baseline, release and applicable controls did not change.
+
+Three additional [detached supporting reviews](Findings/Supporting.md) supply 122 threshold checks. The principal held the sealed material apart, prepared central candidate work privately and retained separate responsibility for reconciliation, qualification and all literary and derived drafts. No new source capture target, canonical change or semantic acceptance. The next action is to decide each threshold and complete the candidates before the evaluation release.
