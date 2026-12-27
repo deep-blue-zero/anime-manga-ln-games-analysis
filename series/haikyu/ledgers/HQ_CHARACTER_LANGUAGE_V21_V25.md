@@ -104,3 +104,86 @@ Other ties: scoped no change. Between Hinata and Kageyama no word of trust or of
 | HQ-MC-0048 | Tsukishima (extends HQ-MC-0041) | A wish in his own words, a plan, conduct after the victory | The wish told to anybody; home | NOT_ASSESSED for modelling |
 | HQ-MC-0049 | Washijō | Youth, a refusal, a longing, a hostile wish | Life without the team; the forty years | NOT_ASSESSED for modelling |
 | HQ-MC-0050 | Tendō (extends HQ-MC-0042) | Conduct after the match, a decision about his future | Family | NOT_ASSESSED for modelling |
+
+## Volume 22
+
+Arguments are in the [volume reading](../readings/HQ_COL_V22_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V22 unless marked V01 to V21.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-126 | 山本あかね | やまもと あかね, i0008, i0026 | Yamamoto Akane | i0008; i0008 | 13, second year of Nekoma's middle school; sister of Taketora (HQ-SUB-040); leads the cheering |
+| HQ-SUB-127 | 灰羽アリサ | はいば ありさ, i0009, i0046 | Haiba Alisa | i0009; i0009 | 19; elder sister of Lev (HQ-SUB-062) |
+| HQ-SUB-128 | 闇路建行 | やみじ たけゆき, i0077 | Yamiji Takeyuki | i0077; i0077 | Coach of Fukurōdani |
+| HQ-SUB-129 | 大水清心 | おおみず きよし, i0119 | Ōmizu Kiyoshi | i0119; i0119 | Coach of Nohebi |
+| HQ-SUB-130 | 潜 | くぐり, i0119, i0123 | Kuguri | i0119; i0119 | Nohebi, first-year, wing spiker, 12, 180 cm; plays for Numa; given name not printed |
+| HQ-SUB-131 | 高千穂, 広尾, 背黒, 先島, 赤間 | たかちほ, ひろお, せぐろ, さきしま, i0122; あかま, i0123 | Takachiho, Hiroo, Seguro, Sakishima, Akama | i0122–i0123 | Nohebi's other starters: wing spiker, third-year, 2, 175 cm; middle blocker, third-year, 5, 185 cm; middle blocker, second-year, 10, 186 cm; setter, third-year, 7, 174 cm; libero, second-year, 8, 172 cm. Given names not printed |
+| HQ-SUB-132 | 沼 | ぬま, i0119 | Numa | i0119 | Nohebi, hitter, right thumb dislocated in the semi-final; perhaps the blond number 4 at i0178 |
+
+**Name records.** Washio Tatsuki (HQ-SUB-069) is named again with year, position, number 2 and height, 187 cm (i0065). The two coaches of Nekoma and all its starters were on record. SOURCE_REQUIRED_ANONYMITY: Fukurōdani's manager who speaks to Akaashi (i0013–i0014), its reserves (i0077, i0100), the referee and line judges, the spectators, the women's team (i0116).
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0263 | Bokuto | Hits freely, hits out before a full court, is blocked, forgets the cross, has it given back and wins the match, i0018–i0020, i0050–i0052, i0084–i0107 | The miss was preceded by a stretched toss; he explains the loss by his own success, i0090 | CONDUCT in an official match | 4, ch. 191–195 |
+| HQ-CS-0264 | Akaashi | Watches a mood, distinguishes a forgotten stroke from a slump, plans a feint against one blocker, shows a small sign of joy, i0013–i0018, i0090–i0096 | Whether the feint would have worked against Kuroo is only his thought | CONTINUED, in an official match | 4, ch. 195; 5 |
+| HQ-CS-0265 | Kenma | Plans against Bokuto and Akaashi, teaches Lev, sees through Nohebi, is the last to encourage the others, i0039–i0045, i0059, i0077, i0133, i0152, i0187 | He gives no ground for his last sentence; the plan against Akaashi is answered by others | CONDUCT; the encouragement is new | 4, ch. 192–199 |
+| HQ-CS-0266 | Kuroo | Speaks to each in another form; blocks Bokuto once alone and once with Kai; dark when Yaku has gone, i0012, i0043–i0045, i0084, i0113–i0114, i0176–i0177, i0184 | His thought at the injury is not given | CONTINUED | 4, ch. 191, 192, 194, 196, 199 |
+| HQ-CS-0267 | Lev | Calls himself the ace, misses, follows an instruction, wants to be cheered, scores by a hard ball and then praises another, i0053–i0071, i0112–i0114, i0155, i0166–i0171 | The swinging block needs Yaku's dig, i0154; he has not seen what Yaku sees | CONDUCT; a beginning, one ball | 3; 4, ch. 193–199; 5 |
+| HQ-CS-0268 | Yaku | Glides into the paths of the balls, scolds and frees Lev, fetches a lost ball and is hurt, i0024, i0034, i0112, i0125, i0155, i0163–i0179 | Nature of the injury not stated | CONDUCT; out of the match | 4, ch. 191, 198, 199; 5 |
+| HQ-CS-0269 | Yamamoto Taketora | Explains stray thoughts and falls to one, is provoked, dives three times, is struck, hits out, i0010, i0129–i0146, i0161–i0162 | Scores at once after the first taunt and at 16–14, i0133, i0154 | CONDUCT | 4, ch. 191, 197, 198 |
+| HQ-CS-0270 | Shibayama | Contradicts Lev modestly, vows to be like Yaku, replaces him, loses the first ball, recognizes his former relief, i0033, i0125, i0177–i0184 | One ball only | first sustained thought | 4, ch. 199 |
+| HQ-CS-0271 | Daishō | Provokes, bows and grins; admits his team's lack to himself; dives for a ball like his men; counts Nekoma as kin, i0132–i0147, i0160–i0165, i0175 | No effect of the bows on a call is shown | first sustained evidence | 4, ch. 197–198; 5; 9 |
+| HQ-CS-0272 | Akane and Alisa | One explains and the other asks; at the end the one who asked consoles, i0008–i0186 | The explanations are a supporter's | first evidence | 4 |
+| HQ-CS-0273 | Konoha; Kai | Save, make easy balls, set and pass for others; Kai has the idea of closing the straight, i0039, i0061, i0064, i0079–i0082, i0092, i0157 | The page's praise goes elsewhere, except in Komi's mock documentary | first sustained evidence | 8 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0300 | Akaashi ↔ Bokuto (updates 0139) | Promises to make the way and makes it, in polite forms; is found cool | i0086–i0096 | 4, ch. 195; 5 |
+| HQ-REL-0301 | Fukurōdani's others → Bokuto (updates 0140) | Sympathize with his lost stroke; Sarukui thinks of his temper when he has to set; Komi calls for him from the floor | i0078, i0091, i0101 | 4, ch. 194–195 |
+| HQ-REL-0302 | Kenma ↔ Lev (updates 0114) | Teaches by facts and a wounding comparison on the coach's order, laughs at him, trusts him with a toss; is feared and obeyed | i0058–i0062, i0069–i0071, i0132 | 4, ch. 193, 197 |
+| HQ-REL-0303 | Yaku ↔ Lev | Scolds, allows five mistakes, worries; the junior says that he relies on him, and praises him first after his own success | i0054, i0112, i0125, i0155, i0171, i0179 | 5 |
+| HQ-REL-0304 | Kuroo → Lev, Yaku, Shibayama | A pleasure promised; a disaster treated as a courtesy; a blow and an instruction to breathe | i0113–i0114, i0176–i0177, i0184 | 4, ch. 196, 199 |
+| HQ-REL-0305 | Kenma ↔ Akaashi | A remark and an evasion through the net; mutual annoyance as setters | i0038, i0080–i0081 | 4, ch. 192, 194 |
+| HQ-REL-0306 | Kuroo ↔ Daishō (updates 0299) | Each knows the other's ways; Kuroo sees through the courtesy | i0118, i0120–i0121, i0138, i0152 | 4, ch. 196–198 |
+| HQ-REL-0307 | Daishō → Nekoma; → Yamamoto, Lev, Shibayama | Of one kind with his team; chosen as those who can be provoked or aimed at | i0121, i0132–i0135, i0160–i0165, i0180–i0182 | 3; 4, ch. 197–199 |
+| HQ-REL-0308 | Shibayama → Yaku | Wants one day to be like him | i0125, i0183 | 4, ch. 196, 199 |
+| HQ-REL-0309 | Yamamoto Akane ↔ Taketora; Alisa ↔ Lev; Akane ↔ Alisa | Boasts of him by criticizing and knows his weak stroke and his wish; admires and apologizes for him; teacher and pupil, then the reverse | i0008–i0009, i0058, i0076, i0162, i0184–i0186 | 4, ch. 191, 193, 198, 199 |
+| HQ-REL-0310 | Kenma ↔ Hinata (updates 0162) | Has his message open, tells nobody; holds him up to Lev | i0059, i0115 | 4, ch. 193, 196 |
+
+Other ties: scoped no change. Nishinoya's praise of Yaku (HQ-REL-0054) is repeated before Hinata (i0023–i0025). Karasuno's own ties are not touched.
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0259 | 整える, 整う (“to put in order”, “to come into order”) | Akane and Yamiji of a team's work, Kenma of what comes about | i0037, i0069, i0075, i0077, i0083 | 3; 6 |
+| HQ-L-0260 | 自滅 (“destroying oneself”), 崩れる (“fall apart”) | Akane of what Nohebi seek and Nekoma resist; Daishō of the desperate | i0131, i0152, i0163 | 3; 4 |
+| HQ-L-0261 | 目立つ (“to stand out”) | Nishinoya of receivers, Kuroo in general and then of himself, Yaku to Lev of his sister | i0025, i0033, i0045, i0054 | 6 |
+| HQ-L-0262 | 穴 (“hole”) | From a gap in a system to a name for a person | i0083, i0157, i0183 | 6 |
+| HQ-L-0263 | 〝脳〟, 血液, 酸素, 呼吸 (“‘brain’”, “blood”, “oxygen”, “breathing”) | The speech of V04 i0053 repeated; then an instruction to one person | i0013, i0035, i0184 | 4, ch. 191, 199 |
+| HQ-L-0264 | エース (“ace”) | Of Lev by himself, of Bokuto on his shirt, of Yaku by Akane | i0053, i0089, i0103–i0106, i0152, i0184 | 3 |
+| HQ-L-0265 | 繋ぎ (“connecting”), 粘り (“holding out”) | Konoha claims the first from Nekoma, Nohebi the second for themselves | i0065, i0121, i0165 | 4 |
+| HQ-L-0266 | 猫をかぶる (“to wear a cat”), 化け猫 (“ghost-cat”) | Kuroo of Daishō; Bokuto of Nekoma's receiving | i0061, i0138, i0152 | 4, ch. 193, 197, 198 |
+| HQ-L-0267 | 〝煽り〟, 〝媚び〟 (“‘provoking’”, “‘fawning’”) | Daishō's own ugly names for his means | i0160 | 4, ch. 198; 9 |
+| HQ-L-0268 | 自分 (“I”, correct) and 俺達 (“we”, rough) | Daishō before the referee and in thought | i0137, i0160 | 4, ch. 197–198 |
+| HQ-L-0269 | ダイジョブ (“all right”) | Kenma's last word in the volume, as a question | i0187 | 4, ch. 199 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0055 | Karasuno's players | Practice in the evening, talk of Nekoma; practice again on the day of the matches | Hinata has no special impression of Yaku; no new task is given | i0022–i0025, i0126–i0127 |
+| HQ-O-0056 | Nekoma's players | The pause between two matches | One laments, one sits alone with his telephone, three stand in a doorway | i0112–i0117 |
+| HQ-O-0057 | Karasuno's players, in the first extra | A mock council on why Tanaka is not popular | Comic supplement, not used for the story | i0188–i0189 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0051 | Bokuto, Akaashi (extends HQ-MC-0022) | An official match, an own account of a lost stroke, a plan and its reasons | Defeat in a match that counts; life outside the game | NOT_ASSESSED for modelling |
+| HQ-MC-0052 | Kenma (extends HQ-MC-0007) | Plans, teaching, a private reason, encouragement | Home; school | NOT_ASSESSED for modelling |
+| HQ-MC-0053 | Lev, Yaku | Play, quarrel and reliance, a wish to be cheered; for Yaku also an injury | Lev after his senior's exit; Yaku's life outside the team | NOT_ASSESSED for modelling |
+| HQ-MC-0054 | Daishō | Taunt, courtesy, private thought, a profile | A result; talk outside the match | NOT_ASSESSED for modelling |

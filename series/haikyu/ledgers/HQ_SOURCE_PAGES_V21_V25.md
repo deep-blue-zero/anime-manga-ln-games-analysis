@@ -44,3 +44,29 @@ Witness HQ-WV-0021: identity VERIFIED, admission ADMITTED, SHA-256 `a7a54b7926fe
 | HQ-PG-0293 | i0220–i0221 | Book body | NO_MATERIAL_ADDITION | Paratext |
 
 The sketches and the extra are editorial paratext or comic supplements; only i0086 is used, as a pointer to a speaker. No duplicate, exclusion or unreadable page, and no legibility debt. HQ-SG-002 is unchanged: i0002 and i0217 repeat the statement on colouring and name no page.
+
+## Volume 22
+
+Arguments are in the [volume reading](../readings/HQ_COL_V22_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V22 unless marked V01 to V21.
+
+Witness HQ-WV-0022: identity VERIFIED, admission ADMITTED, SHA-256 `40b414fda2fabe6732f3f92ad473fae9fb2d9db0e3c545e587344d36666b747e`, 147,513,373 bytes, all 197 images inspected on 2026-12-27 by the principal, the specialist and the reviewer, as 99 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0294 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | Cover: Yaku; title page: Kenma and Akaashi; i0002 repeats the statement on colouring |
+| HQ-PG-0295 | i0007–i0026 | Chapter 191 「ネコVSフクロウ」 (“Cat VS Owl”), with a profile of Yamamoto Akane | REVIEWED_MATERIAL | Semi-final, first set |
+| HQ-PG-0296 | i0027–i0046 | Chapter 192 「エンジン」 (“Engine”), with a profile of Haiba Alisa | REVIEWED_MATERIAL | First set to 18–16 for Fukurōdani |
+| HQ-PG-0297 | i0047–i0066 | Chapter 193 「〝自称〟エース」 (“The ‘Self-Styled’ Ace”), with a sketch | REVIEWED_MATERIAL | Lev comes in; i0065 also gives Washio's name and number |
+| HQ-PG-0298 | i0067–i0088 | Chapter 194 「包囲網」 (“Encirclement”), with a sketch | REVIEWED_MATERIAL; i0068 NO_MATERIAL_ADDITION | End of the first set, second set to 16–14 for Nekoma |
+| HQ-PG-0299 | i0089–i0108 | Chapter 195 「陸VS空」 (“Land VS Sky”), with a sketch | REVIEWED_MATERIAL | End of the semi-final; the title is that of the volume |
+| HQ-PG-0300 | i0109–i0128 | Chapter 196 「背水の陣」 (“With Their Backs to the Water”), with a sketch | REVIEWED_MATERIAL | Between the matches; Nohebi presented, i0122 |
+| HQ-PG-0301 | i0129–i0147 | Chapter 197 「蛇VS猫」 (“Snake VS Cat”) | REVIEWED_MATERIAL | Match for the last place, first set |
+| HQ-PG-0302 | i0148–i0168 | Chapter 198 「理不尽」 (“Unreasonable”), with a profile of Daishō | REVIEWED_MATERIAL; i0150 NO_MATERIAL_ADDITION | Title picture across two pages, i0148–i0149 |
+| HQ-PG-0303 | i0169–i0187 | Chapter 199 「動揺」 (“Shaken”) | REVIEWED_MATERIAL | Ends in the set, 22–20 for Nohebi |
+| HQ-PG-0304 | i0188–i0190 | Extras 「番外編」 and 「番外編・2」 (“Extra Chapter”, “Extra Chapter 2”) | REVIEWED_MATERIAL | Comic supplements, kept apart from the main story |
+| HQ-PG-0305 | i0191 | Author's sketch and announcement of the next volume | REVIEWED_MATERIAL | Paratext only, not used |
+| HQ-PG-0306 | i0192–i0194 | Credits, colophon, logo | REVIEWED_MATERIAL for the publication data; otherwise NO_MATERIAL_ADDITION | First published 2016, digital edition 2022, i0193 |
+| HQ-PG-0307 | i0195 | Spine and flaps, with the author's note | REVIEWED_MATERIAL | Not used for the story |
+| HQ-PG-0308 | i0196–i0197 | Covers of the book body | NO_MATERIAL_ADDITION | None |
+
+No duplicate, exclusion or unreadable page, and no legibility debt. HQ-SG-002 is unchanged: i0002 and i0193 repeat the statement on colouring and name no page. A slip in the printed text: Nohebi are called 戸美高校 (“Nohebi High School”) in a box at i0136 and 戸美学園 (“Nohebi Academy”) on the shirts and in the bracket.

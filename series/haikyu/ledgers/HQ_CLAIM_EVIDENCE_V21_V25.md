@@ -101,3 +101,79 @@ Frozen before the unit was opened (`freeze.md` of the principal, A to E). Prior 
 | HQ-F-0098 | The last or last but one point of Karasuno comes from an attack in which more than two run, or from the pair's quick, and not from a mistake of the other side | A block, a serve or a mistake decides | Supported by the first alternative: five run, i0163–i0165 |
 | HQ-F-0099 | Ushijima is not brought to doubt his way of playing, and somebody of his team or his coach defends it in words | He or his coach revises the judgement of Karasuno, or of the ace, aloud | Supported in part: no doubt is stated, and Washijō defends height, i0119. No defence was found after the last ball, and Tendō says that he had left his usual way, i0183–i0184 |
 | HQ-F-0100 | If the match ends, later chapters turn to consequences away from the court, with at least one new person of importance | The match or its evening fills the volume | Supported in part: i0193–i0211; Daishō is new, i0207, his importance not yet shown |
+
+## Volume 22
+
+Arguments are in the [volume reading](../readings/HQ_COL_V22_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V22 unless marked V01 to V21.
+
+Evidence rows were checked against the image on 2026-12-27 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0501 | i0037, i0069, i0073, i0083 | EVALUATION by characters | Akane: “they are putting things in order, I think”; Kenma: “it's properly coming into order”; Nekomata: the defence “is coming into its ideal shape” | 3; 4, ch. 191–194; 6 |
+| HQ-E-0502 | i0038–i0040 | STATEMENT by characters | Kenma lists what he has seen of Bokuto's straight; Kai asks whether to close it; “let's first make tasty use of it” | 3; 4, ch. 192 |
+| HQ-E-0503 | i0042–i0045, i0047 | OBSERVATION | A free lane beside Kenma, Kuroo in his place, the diagram of the changed places; afterwards the order to close the line | 4, ch. 192–193 |
+| HQ-E-0504 | i0049–i0052, i0084, i0101–i0103 | OBSERVATION | The full court three times: hit out, block, a cross before the attack line | 4, ch. 193–195; 7 |
+| HQ-E-0505 | i0056–i0059, i0062–i0071 | OBSERVATION, STATEMENT | Lev's miss, Kenma's instruction, the high hit saved by Konoha, the point over Onaga | 4, ch. 193–194 |
+| HQ-E-0506 | i0077–i0082 | STATEMENT, OBSERVATION | The plan to serve and return at the setter; two balls at Akaashi; Sarukui and Konoha set in his place, and Sarukui scores, i0081 | 3; 4, ch. 194 |
+| HQ-E-0507 | i0086–i0087, i0090–i0091 | SELF_REPORT, thought | Bokuto has forgotten the cross and gives his own success with the straight as the cause; Akaashi: not yet a slump | 4, ch. 194–195 |
+| HQ-E-0508 | i0092–i0096, i0110 | OBSERVATION, thought | Akaashi's request, the feint that draws Lev, his reasons, the cross; Nekomata's applause for the “‘Bokuto repair’” | 3; 4, ch. 195 |
+| HQ-E-0509 | i0112–i0114, i0124–i0125 | STATEMENT by characters | Lev wants to be cheered and knows of the circle; Kuroo on the pleasure of teamwork; Yaku's sum of five and ten points | 4, ch. 196 |
+| HQ-E-0510 | i0129–i0134, i0139–i0146 | OBSERVATION, SELF_REPORT | Three soft balls, the step forward, Daishō's look, the ball in the face; “it feels as if I was lured out” | 3; 4, ch. 197 |
+| HQ-E-0511 | i0132–i0134, i0141, i0161–i0163 | STATEMENT, thought | Taunts at Lev and Yamamoto in the form of advice; Yamamoto's straight goes out; Daishō on “the self that cannot do it” | 4, ch. 197–198; 9 |
+| HQ-E-0512 | i0135–i0138, i0142, i0155, i0157–i0159 | OBSERVATION | Five signals by officials, two for Nekoma and three for Nohebi; the first bow follows the touch given at 8–8 | 8 |
+| HQ-E-0513 | i0146–i0147, i0151–i0152 | OBSERVATION, EVALUATION by characters | A deep bow and the grin under it; the spectators' praise; Kuroo and Kenma on the disguise | 4, ch. 197–198 |
+| HQ-E-0514 | i0160, i0165 | Thought | The referee “is neither a god nor a machine”; what he says of Nekoma holds for his own team; “our ‘provoking’ and our ‘fawning’ too”; “we are of one kind” | 3; 4, ch. 198; 9 |
+| HQ-E-0515 | i0154–i0155, i0163–i0171 | OBSERVATION, STATEMENT | Lev's swinging block saved by Yaku; “you always dig it for us, don't you!!”; the save from among the spectators and Lev's point | 4, ch. 198–199 |
+| HQ-E-0516 | i0119, i0172–i0183 | OBSERVATION, STATEMENT, thought | Numa's thumb and Kuguri; Yaku's ankle and Shibayama; the ball that he loses, and his relief recognized | 4, ch. 196, 199 |
+| HQ-E-0517 | i0025, i0035, i0183–i0184 | EVALUATION by characters | Four measures of a libero, by Nishinoya, Akane and Shibayama | 4, ch. 191, 192, 199 |
+| HQ-E-0518 | i0184, i0186–i0187 | STATEMENT by characters | Kuroo's instruction to breathe; Alisa's comfort; Kenma's “isn't it going to be all right?” | 4, ch. 199 |
+
+Earlier pages reopened for these rows and for the reading: V03 i0177; V04 i0053; V09 i0160, i0164; V12 i0199–i0200; V21 i0207, i0209.
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0062.v1 | By his own thought Daishō uses two things as means for points, because his team lacks a finisher: the goodwill of officials and public, sought by manners (V22 i0137–i0138, i0146–i0147, i0152, i0160), and the temper of opponents, sought by insults (V22 i0132–i0134, i0141, i0160–i0163) | high for the thoughts, low for an effect on calls | HQ-E-0511 to 0514 | Rival: he likes to humiliate, and the reason is found afterwards (V22 i0147). Limit: no effect on a call is shown; an effect on temper is shown for Yamamoto (V22 i0161–i0162) | He keeps the manners where no official or spectator can see them, or drops them when they cost a point |
+
+| ID | Proposal | State |
+|---|---|---|
+| HQ-C-0061 | Nekoma's defence is made out of what the opponent has got used to (draft of this volume) | NOT ENTERED (HQ-R-0323); the number is not used again |
+
+### Revisions and dispositions
+
+No earlier claim gets a new version.
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0322 | HQ-C-0062.v1 | NEW, in the narrower form proposed by the reviewer | The claim is worded as his own thought and names the pages for each means; the unclear test of the draft (“gives up the manner when it costs nothing”) is replaced; the effect on temper is named for Yamamoto alone | HQ-E-0511, 0512, 0513, 0514 |
+| HQ-R-0323 | HQ-C-0061, proposal of the draft | NOT ENTERED | It can hardly fail, since every defence adapts; it generalizes one plan against one hitter; its supposed counter-case, Bokuto's last cross, is a return to his favourite stroke, i0038, i0102 | HQ-E-0502, 0503, 0504 |
+| HQ-R-0324 | HQ-C-0035.v11 | PRESERVE, new case recorded | Unfavourable for keeping the two measures apart: Akaashi serves the strongest hitter and in the same act draws from him what he had lost. Favourable: both can still be stated separately. The test is not met | HQ-E-0506, 0508 |
+| HQ-R-0325 | HQ-C-0056.v4 | PRESERVE, new case recorded | Lev is a fourth unfinished player for whom others arrange, i0059–i0071, i0124–i0125. Unfavourable: his strike at i0166 follows no arrangement. One ball is no stretch, and the test is not met | HQ-E-0505, 0509, 0515 |
+| HQ-R-0326 | HQ-C-0008.v8, HQ-C-0033.v2 | PRESERVE | The first concerns Karasuno; the answers to Lev's misses are recorded only for comparison, i0058–i0059, i0125. For the second, two first-years play, each because another player is hurt, i0119, i0177 | HQ-E-0505, 0509, 0516 |
+| HQ-R-0327 | HQ-C-0038.v5, HQ-C-0048.v4 | PRESERVE | Kuroo's warning is right and does not prevent the first point, i0121, i0129; no case decides a match. No ball claimed by two callers was found | HQ-E-0510 |
+| HQ-R-0328 | HQ-C-0057.v7, HQ-C-0058.v3 | PRESERVE | Lev, who does not wait, is drawn by a feint, i0093, which does not test the waiting blocker. Yaku divides the work by Lev's limit and not by his own, i0125 | HQ-E-0508, 0509 |
+| HQ-R-0329 | HQ-C-0010.v12, 0012.v12, 0014.v14, 0018.v8, 0040.v11, 0045.v5, 0047.v7, 0059.v3, 0060.v1; dormant 0039.v2, 0041.v2, 0043.v2, 0054.v1 | PRESERVE, no test touched | Karasuno play no match in this volume, and neither Oikawa nor Washijō appears | None |
+| HQ-R-0330 | HQ-C-0051 (settled), HQ-C-0021 (historical) | NOTE | The first has a new case that agrees with it, i0091. The second, how Nekoma stopped the quick in V04, should be looked at again at checkpoint 05, because this volume says that Nekoma's defence is completed during the match | HQ-E-0501, 0507 |
+| HQ-R-0331 | Question left by V21: what is different in Nekoma's “as always” (V21 i0209) | ANSWERED | By the page that recalls the sentence it is Lev as a finisher, i0167 | HQ-E-0515 |
+
+Propagation: the root view gains HQ-C-0062.v1. No version named in HQ-DEP-0012 changes.
+
+### Disputes
+
+HQ-D-0001: new cases, HQ-VR-0085 and HQ-VR-0086. The others: no new evidence.
+
+### Forecasts
+
+Frozen before the unit was opened (`freeze.md` of the principal, A to E). Prior familiarity makes their credit small. The rival to the whole, that the volume does not stay in Tokyo or passes over the matches in few pages, fails.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0101 | The volume shows Nekoma against Fukurōdani and its result, and Fukurōdani win | Nekoma win, or the match is not finished | Supported: 25–21, 30–28, i0107 |
+| HQ-F-0102 | Nekoma get a second match for a place, against Nohebi | Nekoma are out, or Nohebi play somebody else | Supported: i0111, i0118 |
+| HQ-F-0103 | What Lev calls different is his block, or serves and attack, not better receiving | The difference lies in Kenma or in the receivers | In part: his attack, i0166–i0167; his block mostly fails |
+| HQ-F-0104 | An opponent plans against Kenma as a person, and he answers with a plan | Kenma is not singled out | Not supported: the taunts choose Lev and Yamamoto, i0132–i0133; Kenma plans against the other setter, i0077 |
+| HQ-F-0105 | Karasuno take up little space but return before the end with a new task or problem for a first-year | Karasuno are absent, or only watch | Only the first half: two short scenes without a new task, i0022–i0025, i0126–i0127 |

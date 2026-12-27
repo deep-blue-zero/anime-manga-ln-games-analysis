@@ -53,3 +53,39 @@ Arguments are in the [volume reading](../readings/HQ_COL_V21_READING.md); sectio
 | HQ-VX-0116 | i0006, i0099, i0166, i0170–i0171, i0189 | Crow, eagle and feathers for teams | The crow at i0189 is a joke | 4.5, 7 |
 
 No modality debt.
+
+## Volume 22
+
+Arguments are in the [volume reading](../readings/HQ_COL_V22_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V22 unless marked V01 to V21.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0111 | i0050–i0051, i0084, i0101 | The full court of Nekoma three times, twice as Bokuto sees it, once from behind | The reader measures Bokuto by the same view: a miss, a block, a point | Mere reuse of a formation; the changed colour speaks against it | 7 |
+| HQ-VF-0112 | i0022–i0025 | Karasuno's gymnasium set into a rally; Nishinoya's sentence is finished over the match | A judgement made elsewhere becomes the caption of a dig | None | 4, ch. 191 |
+| HQ-VF-0113 | i0024 | One body in three stages, almost black, with a small sound | Speed shown as stillness | None | 4, ch. 191 |
+| HQ-VF-0114 | i0092–i0095 | Serve, then the request made before it, then the feint, then its reasons (extends the rows on effect before reason) | The reader is deceived with Lev | Serial habit | 4, ch. 195 |
+| HQ-VF-0115 | i0137–i0138, i0146–i0147 | A bow, and on the next page the face that it hides (i0147) | The courtesy is judged by the hall and then by the reader | At i0138 Kuroo's words do the same work | 4, ch. 197 |
+| HQ-VF-0116 | i0164, i0173 | Yaku's landing is left out and supplied by a bystander | The accident interrupts the joy over the point | Lack of room is not excluded | 4, ch. 199 |
+| HQ-VF-0117 | i0097–i0098, i0105–i0107, i0155–i0156 | Points left out, one of them only noticed by the boards (extends HQ-VF-0089) | The set runs faster; the count has a gap | A slip on a board is possible at i0155–i0156 | 4, ch. 195, 198 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0085 | i0089, i0103–i0106 | The printed rules of a shirt written with a brush across the pictures and cut by the panels | Spoken by nobody; whose voice it is stays open, HQ-D-0001 | 7 |
+| HQ-VR-0086 | i0083–i0084, i0100, i0133, i0146, i0157 | Balloons without tails and words without balloon | At i0100 one is assigned to Nekoma as a group, at i0133 and i0146 to Yamamoto by position; HQ-D-0001 | 9 |
+| HQ-VR-0087 | i0065, i0085, i0133, i0165 | The reading gives the speaker's word, the characters the reader's: “over there”, “block”, “the other side”, “the cats” (extends HQ-VR-0082) | None | 6 |
+| HQ-VR-0088 | i0165 | One cry of Daishō's divided over three balloons | The last part could be taken for another voice; the sense decides | 4, ch. 198; 10 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0066 | i0007–i0107, i0129–i0187 | Nekoma in red against Fukurōdani, in white against Nohebi; the liberos the other way round | In the second match the libero is the only red figure on the side, so that the exchange at i0177 is one red shirt for another | 7 |
+| HQ-VC-0067 | i0051, i0084, i0101 | The full court cold blue, then black, then in ordinary colours | See HQ-VF-0111 | 7 |
+| HQ-VC-0068 | i0092, i0146, i0167, i0183 | Green balloons, dark strips and grey pictures for what was said or seen before | No code: four means in one volume | 4 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0117 | i0013, i0184 | The speech on the blood, V04 i0053, over other faces; then its oxygen as an instruction | The words are repeated, the pictures are new | 4, ch. 191, 199 |
+| HQ-VX-0118 | i0067, i0148–i0149 | The two supporters on a dustbin among cats, i0067, and Nekoma's team among cats and refuse, i0148–i0149, painted; the counterpart of the crows on refuse (HQ-VX-0051, HQ-VX-0073) and a play on the “decisive battle at the rubbish dump”, V03 i0177 | Title pictures, not events | Not used in the reading |
+| HQ-VX-0119 | i0160, i0167 | Sentences of V21 i0207 and i0209 return, the first with a second half | Quotation is certain | 4, ch. 198 |
+| HQ-VX-0120 | i0160 | A giant serpent round the court and the referee's stand | An image of Daishō's thought, not of an effect on the referee | 4, ch. 198 |
+
+No modality debt.

@@ -91,3 +91,85 @@ Changed rows: HQ-K-0135 to 0137 (the hurt finger, the points without Ushijima, t
 | HQ-CD-0105 | Why does the hit at 10–12 stop? | A flair for jumping backwards (the assistant); a fluke (Kageyama); a reception at short range (Ukai) | Judgements, not causes, i0023–i0025 |
 | HQ-CD-0106 | Why does 12–12 fall? | A quick that does not fit, grazed, behind a blocker who has jumped | Drawn, i0033–i0034 |
 | HQ-CD-0107 | Was the last ball of V20 arranged? | Kageyama had expected the usual quick; Hinata, as he believes, went in on purpose | Settled for Kageyama, i0008; settles part of HQ-CD-0100 |
+
+## Volume 22
+
+Arguments are in the [volume reading](../readings/HQ_COL_V22_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V22 unless marked V01 to V21.
+
+### Action movements
+
+Every score names the side that leads. “Counted” marks a score without a board. A table of selected points is in section 8 of the reading.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0342 | i0016–i0021 | Kuroo's quick attack; Bokuto hits off the block of Kai and Kuroo into the gallery | Nekoma 1–0, then 1–1 | None | 4, ch. 191 |
+| HQ-A-0343 | i0024–i0037 | Yaku glides into Bokuto's paths; three pages of play without speech; Bokuto's straight throws Kenma over | Nekoma 12–11; Fukurōdani 18–14 | Most points between | 4, ch. 191–192 |
+| HQ-A-0344 | i0038–i0045 | Kenma has Bokuto's straight left open for a while; Fukurōdani serve out; Kuroo, in Kenma's place, blocks Bokuto | Fukurōdani 18–15, 18–16 | When the change was agreed is not shown; the high ball may have given the time | 3; 4, ch. 192 |
+| HQ-A-0345 | i0048–i0052 | A long rally; Akaashi sets at full stretch; Bokuto sees somebody at every point and hits out; Kai lets the ball pass | Fukurōdani 18–17 (counted) | Two grounds side by side, the full court and the stretched toss | 4, ch. 193 |
+| HQ-A-0346 | i0053–i0058 | Lev comes in for Yaku and swings past an easy ball | Fukurōdani 20–18 | Points between | 4, ch. 193 |
+| HQ-A-0347 | i0059–i0069 | Kenma instructs Lev; Kai digs Bokuto's serve; Lev hits high; Washio touches, Konoha beats the ball over the net | Fukurōdani 21–18 | None | 4, ch. 193 |
+| HQ-A-0348 | i0070–i0073 | Lev is blocked, hits over Onaga, serves out | Fukurōdani 24–21 (counted), 25–21, first set | Points between | 4, ch. 194 |
+| HQ-A-0349 | i0074–i0082 | Digs all over the court; Nekoma twice send the ball at Akaashi, by a hit of Fukunaga's and a push of Kenma's; Sarukui and Konoha set in his place; Konoha's rebound | Nekoma 10–9; Fukurōdani score once against the plan, i0081 | The course of the score between | 4, ch. 194 |
+| HQ-A-0350 | i0083–i0087 | Kuroo and Kai block Bokuto; he has forgotten how to hit a cross | Nekoma 16–14 | None | 4, ch. 194 |
+| HQ-A-0351 | i0090–i0096 | Akaashi foresees Kenma's serve, has Konoha pass near the net, feigns an attack that draws Lev, and sends the ball to Bokuto with one hand | Nekoma 16–15 | None | 4, ch. 195 |
+| HQ-A-0352 | i0097–i0107 | Rallies with pleasure on both sides; Bokuto's cross before the attack line; Kuroo equalizes; Bokuto ends the match | 18–18, 21–21, Fukurōdani 24–23, 24–24, 30–28; match to Fukurōdani, 2–0 | The points from 24–24 to 28–30 | 4, ch. 195 |
+| HQ-A-0353 | i0111–i0125 | Pause: one place left; Kuroo and Yaku speak to Lev; Nohebi replace the injured Numa by Kuguri | Match Nekoma against Nohebi | The other semi-final is given by the figures of the bracket only, i0111 | 4, ch. 196 |
+| HQ-A-0354 | i0129–i0136 | A soft ball that Yamamoto digs, Hiroo strikes it down; taunts at Lev and Yamamoto; a second soft ball; a touch by Nekoma's block is given | Nohebi 1–0; 8–8 | Lev and Yamamoto deny the touch; the drawing shows none | 4, ch. 197 |
+| HQ-A-0355 | i0137–i0140 | Kai hits off Nohebi's block; Daishō confesses a touch that has already been given, and bows; Fukunaga scores after the third soft ball | Points to Nekoma | No board | 4, ch. 197; 8 |
+| HQ-A-0356 | i0141–i0147, i0151 | Hiroo beats Lev; Lev stops Daishō and touches the net; Yamamoto steps forward and is struck in the face | Nohebi 14–13, 15–13, 16–13 | Whether the ball touches the block | 3; 4, ch. 197 |
+| HQ-A-0357 | i0153–i0156 | Yaku digs a ball off Lev's arm, Yamamoto scores; net touch by Seguro; Kuroo's serve scores | Nohebi 16–14, 18–17, 19–18 | Nohebi's nineteenth point | 4, ch. 198 |
+| HQ-A-0358 | i0157–i0160 | Fukunaga's ball is given in by the line judge and out by the referee | Nohebi 20–18 | Where the ball falls; what the referee saw | 4, ch. 198; 8 |
+| HQ-A-0359 | i0160–i0162 | Fukunaga hits off the block; Yamamoto, provoked, tries the straight and hits out | Nohebi 20–19 (counted), 21–19 | None | 4, ch. 198 |
+| HQ-A-0360 | i0163–i0172 | Yaku fetches a ball from among the spectators; Akama, Kuguri and Daishō save it in turn; Lev strikes it down | Nohebi 21–20 | Yaku's landing is told by a bystander afterwards, i0173 | 4, ch. 198–199 |
+| HQ-A-0361 | i0173–i0187 | Yaku cannot go on; Shibayama comes in and loses Daishō's ball; Kuroo and Kenma speak to the team | Nohebi 22–20; the volume ends in the set | The nature of the injury; whether the block touches the ball | 4, ch. 199 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0103 | i0007–i0187 | One day in the middle of November: semi-finals of Tokyo's tournament, then the match for the last place | High |
+| HQ-T-0104 | i0022–i0025 | Karasuno's gymnasium in the evening, set into the rally at 1–1 | High that it is before the result is known; the day is not given |
+| HQ-T-0105 | i0089 | Hinata and Bokuto's shirt, a memory, probably of a camp | High that it is earlier; place and date are not given |
+| HQ-T-0106 | i0092 | Akaashi's request to Konoha, made before the serve and shown after it | High for the order; that it falls in the time-out is probable and not stated |
+| HQ-T-0107 | i0115 | Hinata's message on the victory; the talk of V12 i0199–i0200 | High |
+| HQ-T-0108 | i0126–i0127 | Karasuno train on the day of the matches: they “must be going on just now” | High for the day |
+| HQ-T-0109 | i0117, i0183 | Pictures of earlier times: the third-years as beginners, the farewell after the match in May; Shibayama's vow and his cheering | High that they are earlier |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0149 | Bokuto's straight was left open on purpose for a while | Nekoma's players; the reader | Bokuto, Akaashi, so far as shown; a Fukurōdani player sees the changed block only | i0039–i0045, i0090 |
+| HQ-K-0150 | The feigned attack was meant for Lev | Akaashi; the reader | Whether Bokuto knows it is not shown | i0092–i0095 |
+| HQ-K-0151 | Fukurōdani have won the semi-final, Nekoma play Nohebi for the last place | Everybody in the hall | Karasuno | i0107, i0111, i0126–i0127 |
+| HQ-K-0152 | Why Kenma wants the match with Karasuno, a match without “one more time” | Kenma, Hinata; the reader | Nekoma's others, so far as shown | i0115 |
+| HQ-K-0153 | Daishō's courtesy is a disguise | Kuroo, Kenma, those who hear them; the reader | The referee and the public are not shown to know | i0138, i0147, i0152 |
+| HQ-K-0154 | Why Daishō uses taunts and courtesy: his team, too, lacks a finisher | Daishō; the reader | Nekoma, so far as shown | i0160 |
+| HQ-K-0155 | Daishō counts Nekoma as of one kind with his team | The reader | Everybody on the court, so far as shown | i0165 |
+| HQ-K-0156 | Yaku worries about Lev and not about Shibayama | Naoi | Lev, so far as shown | i0179 |
+| HQ-K-0157 | Shibayama had felt relief at not being called on | Shibayama; the reader | The others | i0183 |
+
+Changed row: HQ-K-0148 (Nekoma and Fukurōdani among the last four) stands for Karasuno, who still do not know the result.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0106 | Tokyo's tournament | Three places for the national tournament; the losers of the semi-finals play for the third | Bracket; balloon | i0111 |
+| HQ-G-0107 | Nekoma | The defence is put in order in the course of a match: observe, leave open, close | Kenma, Nekomata, Akane | i0037, i0039–i0045, i0069, i0073, i0083 |
+| HQ-G-0108 | Nekoma | Serves and returned balls go to the opposing setter | Kenma's plan for this set | i0077 |
+| HQ-G-0109 | Fukurōdani | When Akaashi has had to take the first ball, Sarukui or Konoha sets; Sarukui, too, considers Bokuto's temper | Practice; Yamiji's advice to get a touch first and to make easy balls | i0077–i0082 |
+| HQ-G-0110 | Fukurōdani | A usual remedy for Bokuto, praise from a girl in the stand, offered by the manager and declined | Custom of the team | i0013–i0014 |
+| HQ-G-0111 | Nohebi | Keep the ball in play; provoke chosen opponents in the form of advice to one's own men; courtesy to the officials | Daishō | i0121, i0131–i0138, i0160 |
+| HQ-G-0112 | Tokyo's tournament | The referee may overrule a line judge after speaking with him; no video review in high-school play | Page; Akane | i0158–i0159 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0108 | Why does Bokuto lose the cross? | His own success with the straight has become a habit (Bokuto, i0090); he thinks too much of the receivers (Akaashi, i0086); Nekoma's open line fed the habit (inference from i0040 and i0090) | The first two are named; nobody names the third |
+| HQ-CD-0109 | Why does Bokuto hit out at i0052? | No free place, i0050–i0051; a toss made at full stretch, i0049 | Both on the page; no weight is given |
+| HQ-CD-0110 | Why does Yamamoto stand too far forward at i0144? | Guarding against the soft ball, then “lured out” (Yamamoto, i0146); Kuroo's warning, i0121; two of the three dives ended in points for Nekoma, i0134, i0139–i0140 | Joint conditions; that Nohebi meant to draw him forward is his inference; Akane supposes another purpose, i0134 |
+| HQ-CD-0111 | Why is the line call reversed? | The referee spoke with the judge, i0158; a hidden view and a ball on the line (Akane, i0158); a leaning without knowing it (Daishō, as a possibility, i0160) | Open: what the referee saw is not said |
+| HQ-CD-0112 | Why does Yamamoto hit out at i0162? | Taunts about his straight, i0132–i0133, i0161; a stroke still unsteady (Akane, i0162) | Joint conditions |
+| HQ-CD-0113 | How is Yaku hurt? | He landed on a spectator's foot (a bystander, i0173) | One account; the landing is not drawn at i0164 |
