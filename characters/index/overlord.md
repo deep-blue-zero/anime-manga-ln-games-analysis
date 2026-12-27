@@ -34,12 +34,18 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v01`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 01.; continuity `japanese-light-novels`
   - `v02`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 02.; continuity `japanese-light-novels`
   - `v03`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 03.; continuity `japanese-light-novels`
+  - `v04`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 04.; continuity `japanese-light-novels`
+  - `v05`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 05: mainly the S14 intermission and the closing arrival; a small role.; continuity `japanese-light-novels`
+  - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06.; continuity `japanese-light-novels`
 - Reviewed current evidence:
-  - [`v01-claim-ledger` — Disclosure and claim ledger: knowledge rows, claims and forecasts on him through Volume 03, including OVL-CLM-0024 and 0033, and errata OVL-REV-0007](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
-  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0001 with its V02 and V03 updates, directed ties, command chains and qualification row OVL-MQ-0001](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v01-claim-ledger` — Disclosure and claim ledger: knowledge rows, claims and forecasts on him through Volume 06, including OVL-CLM-0024, 0050, 0074 and 0076, and errata OVL-REV-0007 and 0012](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0001 with its V02-V06 updates, directed ties, command chains and qualification row OVL-MQ-0001](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v01-deep-reading` — V01 deep reading: thesis and counterreading, causal close reading, command divergence, qualitative ethical profile, directed ties and voice registers (sections C, D, G-I)](../../series/overlord/readings/OVL_V01_DEEP_READING.md)
   - [`v02-deep-reading` — V02 deep reading: thesis and counterreading, causal close reading, qualitative ethical evidence, states and voice (sections C, D, G-I)](../../series/overlord/readings/OVL_V02_DEEP_READING.md)
   - [`v03-deep-reading` — V03 deep reading: thesis and counterreading, duel and aftermath, qualitative ethical analysis, ties and voice (sections C, D, G-I)](../../series/overlord/readings/OVL_V03_DEEP_READING.md)
+  - [`v04-deep-reading` — V04 deep reading: thesis and counterreading, throne-room reversal and governance experiment, four ethical regimes (sections C, D, G, H)](../../series/overlord/readings/OVL_V04_DEEP_READING.md)
+  - [`v05-deep-reading` — V05 deep reading: cash-flow intermission and private doubt (sections D and E)](../../series/overlord/readings/OVL_V05_DEEP_READING.md)
+  - [`v06-deep-reading` — V06 deep reading: loyalty audit, diary debt, bluffed foresight and the Momon performance (sections C, D, G-I)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
 
 <a id="albedo"></a>
 
@@ -62,12 +68,176 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v01`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 01.; continuity `japanese-light-novels`
   - `v02`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 02; a smaller supporting role than in Volumes 01 and 03.; continuity `japanese-light-novels`
   - `v03`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 03.; continuity `japanese-light-novels`
+  - `v04`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 04; a supporting role.; continuity `japanese-light-novels`
+  - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06: mainly the S12 third section.; continuity `japanese-light-novels`
 - Reviewed current evidence:
-  - [`v01-claim-ledger` — Disclosure and claim ledger: knowledge rows and claims on her through Volume 03, including OVL-CLM-0009, 0011, 0012 and 0019](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
-  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0002 with its V02 and V03 updates, directed ties, command chains and qualification row OVL-MQ-0002](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v01-claim-ledger` — Disclosure and claim ledger: claims on her through Volume 06, with the errata](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0002 with its updates through V06, directed ties and command chains](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v01-deep-reading` — V01 deep reading: command divergence, ordinary baseline, directed ties and voice (sections C, D, G-I)](../../series/overlord/readings/OVL_V01_DEEP_READING.md)
   - [`v02-deep-reading` — V02 deep reading: consort-faction conduct, distaste at Demiurge's torture games and command effects (sections D, G, H)](../../series/overlord/readings/OVL_V02_DEEP_READING.md)
   - [`v03-deep-reading` — V03 deep reading: private vow, Treasury grief, Floor 7 standoff and aftermath (sections D, G, H)](../../series/overlord/readings/OVL_V03_DEEP_READING.md)
+  - [`v04-deep-reading` — V04 deep reading: guilt diagnosis, the rebuke of Cocytus and the living-chair scene (sections D, G, H)](../../series/overlord/readings/OVL_V04_DEEP_READING.md)
+  - [`v06-deep-reading` — V06 deep reading: the discarded guild banner and Momonga-only devotion, with the register break (sections C, D, H, I)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
+
+<a id="brain-unglaus"></a>
+
+### Brain Unglaus
+
+- Entity ID: `overlord:brain-unglaus`
+- Entity aliases:
+  - ブレイン・アングラウス (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: project ledger OVL-CHR-0040.
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `overlord:brain-unglaus@japanese-light-novels`
+- Series: `overlord`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v03`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 03.; continuity `japanese-light-novels`
+  - `v05`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 05.; continuity `japanese-light-novels`
+  - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`v01-claim-ledger` — Disclosure and claim ledger: claims on him through Volume 06, including OVL-CLM-0062 and 0078](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0040 with its later updates, directed ties, command chains and qualification row OVL-MQ-0018](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v03-deep-reading` — V03 deep reading: the duel with Shalltear and his flight (sections D, G, H)](../../series/overlord/readings/OVL_V03_DEEP_READING.md)
+  - [`v05-deep-reading` — V05 deep reading: collapse, shelter with Gazef, Climb as example and the brothel raid (sections D, G, H, I)](../../series/overlord/readings/OVL_V05_DEEP_READING.md)
+  - [`v06-deep-reading` — V06 deep reading: the stand against Shalltear and the evacuation (sections C, D, G, H)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
+
+<a id="climb"></a>
+
+### Climb
+
+- Entity ID: `overlord:climb`
+- Entity aliases:
+  - クライム (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: project ledger OVL-CHR-0044.
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `overlord:climb@japanese-light-novels`
+- Series: `overlord`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v03`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 03: brief ledger baseline.; continuity `japanese-light-novels`
+  - `v05`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 05.; continuity `japanese-light-novels`
+  - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`v01-claim-ledger` — Disclosure and claim ledger: claims on him through Volume 06, including OVL-CLM-0059, 0062 and 0078](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0044 with its later updates, directed ties, command chains and qualification row OVL-MQ-0023](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v05-deep-reading` — V05 deep reading: origin, the Gold-rank baseline, Sebas's trial and the raid (sections D, G, H)](../../series/overlord/readings/OVL_V05_DEEP_READING.md)
+  - [`v06-deep-reading` — V06 deep reading: the Succulent fight, the warehouse rescue and his blindness to Renner (sections C, D, G, H)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
+
+<a id="cocytus"></a>
+
+### Cocytus
+
+- Entity ID: `overlord:cocytus`
+- Entity aliases:
+  - コキュートス (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: project ledger OVL-CHR-0007.
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `overlord:cocytus@japanese-light-novels`
+- Series: `overlord`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 01: ledger baseline.; continuity `japanese-light-novels`
+  - `v04`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 04, his principal arc.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`v01-claim-ledger` — Disclosure and claim ledger: claims on him through Volume 04, including OVL-CLM-0046 and 0049](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0007 with its later updates, directed ties, command chains and qualification row OVL-MQ-0011](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v04-deep-reading` — V04 deep reading: the campaign, the throne-room plea, the honour paid to Zaryusu and the governorship (sections C, D, G-I)](../../series/overlord/readings/OVL_V04_DEEP_READING.md)
+
+<a id="crusch-lulu"></a>
+
+### Crusch Lulu
+
+- Entity ID: `overlord:crusch-lulu`
+- Entity aliases:
+  - クルシュ・ルールー (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: project ledger OVL-CHR-0054.
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `overlord:crusch-lulu@japanese-light-novels`
+- Series: `overlord`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v04`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 04.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`v01-claim-ledger` — Disclosure and claim ledger: claims touching her in Volume 04, including OVL-CLM-0049](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0054 with its later updates, directed ties, command chains and qualification row OVL-MQ-0028](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v04-deep-reading` — V04 deep reading: famine trauma, survival ethic, battle support and the coerced spy pact (sections C, D, G, H)](../../series/overlord/readings/OVL_V04_DEEP_READING.md)
+
+<a id="demiurge"></a>
+
+### Demiurge
+
+- Entity ID: `overlord:demiurge`
+- Entity aliases:
+  - デミウルゴス (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: project ledger OVL-CHR-0008.
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `overlord:demiurge@japanese-light-novels`
+- Series: `overlord`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 01.; continuity `japanese-light-novels`
+  - `v02`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 02; a supporting role.; continuity `japanese-light-novels`
+  - `v04`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 04.; continuity `japanese-light-novels`
+  - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`v01-claim-ledger` — Disclosure and claim ledger: claims on him through Volume 06, including OVL-CLM-0050, 0074 and 0075](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0008 with its later updates, directed ties, command chains and qualification row OVL-MQ-0005](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v01-deep-reading` — V01 deep reading: his insider and outsider partition and the codified conquest remark (sections D and G)](../../series/overlord/readings/OVL_V01_DEEP_READING.md)
+  - [`v02-deep-reading` — V02 deep reading: the S16 intermission: counsel to Albedo and the prisoner experiments (section D)](../../series/overlord/readings/OVL_V02_DEEP_READING.md)
+  - [`v04-deep-reading` — V04 deep reading: the ranch scene, the governance pitch and their ethics (sections D, G, H)](../../series/overlord/readings/OVL_V04_DEEP_READING.md)
+  - [`v06-deep-reading` — V06 deep reading: the Jaldabaoth operation, parallel interiority and the preserved Renner rivals (sections D, G, H)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
+
+<a id="evileye"></a>
+
+### Evileye
+
+- Entity ID: `overlord:evileye`
+- Entity aliases:
+  - イビルアイ (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: project ledger OVL-CHR-0069.
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `overlord:evileye@japanese-light-novels`
+- Series: `overlord`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v05`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 05; a supporting role.; continuity `japanese-light-novels`
+  - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06, a principal viewpoint.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`v01-claim-ledger` — Disclosure and claim ledger: claims touching her through Volume 06, including OVL-CLM-0071 and 0072](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0069 with its later updates, directed ties, command chains and qualification row OVL-MQ-0036](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v05-deep-reading` — V05 deep reading: masked introduction, lore and register (sections D and I)](../../series/overlord/readings/OVL_V05_DEEP_READING.md)
+  - [`v06-deep-reading` — V06 deep reading: the Entoma fight, grief, the Vampire reveal and infatuation with Momon (sections D, E, H)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
 
 <a id="gazef-stronoff"></a>
 
@@ -89,11 +259,15 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
 - Analytical coverage:
   - `v01`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 01.; continuity `japanese-light-novels`
   - `v03`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 03: the palace intermission (S15). He is off-page in Volume 02.; continuity `japanese-light-novels`
+  - `v05`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 05; a supporting role.; continuity `japanese-light-novels`
+  - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06; a supporting role.; continuity `japanese-light-novels`
 - Reviewed current evidence:
-  - [`v01-claim-ledger` — Disclosure and claim ledger: knowledge rows and claims that name him, including OVL-CLM-0015](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
-  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0013 with its V03 update, directed ties, and qualification row OVL-MQ-0003](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v01-claim-ledger` — Disclosure and claim ledger: claims on him through Volume 06, with the errata](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0013 with its updates through V06, directed ties and command chains](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v01-deep-reading` — V01 deep reading: frontier choice, last stand, directed ties and voice (sections D, G-I)](../../series/overlord/readings/OVL_V01_DEEP_READING.md)
   - [`v03-deep-reading` — V03 deep reading: the Valancia Palace intermission framed through Gazef, and related ties (sections D, H)](../../series/overlord/readings/OVL_V03_DEEP_READING.md)
+  - [`v05-deep-reading` — V05 deep reading: resilience through protective duty, the spar with Climb and shelter for Brain (section D)](../../series/overlord/readings/OVL_V05_DEEP_READING.md)
+  - [`v06-deep-reading` — V06 deep reading: trust in Brain and the front-line rescue of King Ramposa III (sections G and H)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
 
 <a id="narberal-gamma"></a>
 
@@ -116,10 +290,72 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - _None._
 - Analytical coverage:
   - `v02`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 02. An unnamed squad member in Volume 01 and off-page in Volume 03.; continuity `japanese-light-novels`
+  - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06; a small supporting role.; continuity `japanese-light-novels`
 - Reviewed current evidence:
-  - [`v01-claim-ledger` — Disclosure and claim ledger: rows that name her, including OVL-DK-0021, OVL-CLM-0024 and 0029](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
-  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0022, directed ties OVL-REL-0023-0026, 0039-0040, 0045-0046, 0051-0052 and qualification row OVL-MQ-0012](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v01-claim-ledger` — Disclosure and claim ledger: claims touching her, with the errata](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0022 with its updates, directed ties and command chains](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v02-deep-reading` — V02 deep reading: undercover conduct, combat, qualitative ethical evidence, states and voice lexicon (sections D, G-I)](../../series/overlord/readings/OVL_V02_DEEP_READING.md)
+  - [`v06-deep-reading` — V06 deep reading: backstage Pleiades exchange and the adventurer performance (section D and the S28 focalization inventory)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
+
+<a id="renner"></a>
+
+### Renner
+
+- Entity ID: `overlord:renner`
+- Entity aliases:
+  - Renner Theiere Chardelon Ryle Vaiself (en, TRANSLITERATION) — Latin form printed in the Japanese edition's Volume 05 paratext S28-I01, per the V05 reading's name table; not an English publisher spelling.
+  - ラナー (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: project ledger OVL-CHR-0043.
+  - ラナー・ティエール・シャルドロン・ライル・ヴァイセルフ (ja, ORIGINAL_SCRIPT) — Full name (OVL-CHR-0043).
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `overlord:renner@japanese-light-novels`
+- Series: `overlord`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v03`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 03: brief ledger baseline.; continuity `japanese-light-novels`
+  - `v05`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 05.; continuity `japanese-light-novels`
+  - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06; the project records no direct viewpoint of hers there.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`v01-claim-ledger` — Disclosure and claim ledger: claims on her through Volume 06, including OVL-CLM-0064, 0075 and 0081](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0043 with its later updates, directed ties, command chains and qualification row OVL-MQ-0022](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v05-deep-reading` — V05 deep reading: the political reading of her and the solo unmasking (sections D, G-I)](../../series/overlord/readings/OVL_V05_DEEP_READING.md)
+  - [`v06-deep-reading` — V06 deep reading: childhood account, succession pact, bait order and cover-up (sections C, D, G-I)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
+
+<a id="sebas-tian"></a>
+
+### Sebas Tian
+
+- Entity ID: `overlord:sebas-tian`
+- Entity aliases:
+  - Sebas (en, SPELLING) — Short form used by the project.
+  - セバス (ja, ORIGINAL_SCRIPT) — Given name alone, as attested before Volume 05 (OVL-CHR-0003).
+  - セバス・チャン (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: project ledger OVL-CHR-0003.
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `overlord:sebas-tian@japanese-light-novels`
+- Series: `overlord`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 01: ledger baseline.; continuity `japanese-light-novels`
+  - `v03`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 03.; continuity `japanese-light-novels`
+  - `v05`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 05.; continuity `japanese-light-novels`
+  - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`v01-claim-ledger` — Disclosure and claim ledger: claims on him through Volume 06, including OVL-CLM-0053, 0061 and 0077](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0003 with its later updates, directed ties, command chains and qualification row OVL-MQ-0010](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v03-deep-reading` — V03 deep reading: first focalization: the rescue creed beside consigning the coachman, and the exchange with Shalltear (sections D and H)](../../series/overlord/readings/OVL_V03_DEEP_READING.md)
+  - [`v05-deep-reading` — V05 deep reading: rescue of Tsuare, the Climb and Brain trial and the brothel raid (sections D, G, H, I)](../../series/overlord/readings/OVL_V05_DEEP_READING.md)
+  - [`v06-deep-reading` — V06 deep reading: the loyalty audit, the Six Arms fight and escorting Tsuare into Nazarick (sections C, D, G-I)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
 
 <a id="shalltear-bloodfallen"></a>
 
@@ -142,7 +378,35 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
 - Analytical coverage:
   - `v01`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 01: introduction and baseline in ledger rows, with no solo focalization or combat.; continuity `japanese-light-novels`
   - `v03`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 03, her principal arc. Her brief Volume 02 appearances are not claimed as coverage.; continuity `japanese-light-novels`
+  - `v04`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 04; supporting scenes.; continuity `japanese-light-novels`
+  - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06; a small role.; continuity `japanese-light-novels`
 - Reviewed current evidence:
-  - [`v01-claim-ledger` — Disclosure and claim ledger: claims and knowledge rows on her, including OVL-CLM-0002, 0030, 0031 and 0034](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
-  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0006 (V01 baseline with later updates), directed ties and qualification row OVL-MQ-0009](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v01-claim-ledger` — Disclosure and claim ledger: claims on her through Volume 06, with the errata](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0006 with its updates through V06, directed ties and command chains](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v03-deep-reading` — V03 deep reading: hunt, cave, Blood Frenzy, mind control, duel, resurrection and voice collapse (sections D, H, I)](../../series/overlord/readings/OVL_V03_DEEP_READING.md)
+  - [`v04-deep-reading` — V04 deep reading: trauma collapse, absolution and the living-chair scene (sections D, H, I)](../../series/overlord/readings/OVL_V04_DEEP_READING.md)
+  - [`v06-deep-reading` — V06 deep reading: the encounter with Brain and Climb and the halted pursuit (sections D, G, H)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
+
+<a id="zaryusu-shasha"></a>
+
+### Zaryusu Shasha
+
+- Entity ID: `overlord:zaryusu-shasha`
+- Entity aliases:
+  - ザリュース・シャシャ (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: project ledger OVL-CHR-0053.
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `overlord:zaryusu-shasha@japanese-light-novels`
+- Series: `overlord`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v04`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 04.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`v01-claim-ledger` — Disclosure and claim ledger: claims touching him in Volume 04, including OVL-CLM-0052](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0053 with its later updates, directed ties, command chains and qualification row OVL-MQ-0027](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v04-deep-reading` — V04 deep reading: fish-farming, coalition diplomacy, the Iguva kill, death and revival (sections C, D, G-I)](../../series/overlord/readings/OVL_V04_DEEP_READING.md)
