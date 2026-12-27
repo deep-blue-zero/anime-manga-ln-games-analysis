@@ -14,7 +14,7 @@ macrp_protocol_version: "1.1"
 
 ## 1. Start here
 
-Configuration IN_PROGRESS. The independent volume audit precedes reconciliation. After configuration passes its repository audit, seal the test set and freeze specialist findings before drafting. No subject has been accepted. No known conflicting owner.
+Configuration complete. Independent findings IN_PROGRESS. The six numbered-volume records are frozen on receipt before reconciliation. Complete the supplementary and specialist records and seal the evaluation materials. No subject has been accepted. No known conflicting owner.
 
 ```yaml
 macrp_run:
@@ -51,9 +51,9 @@ macrp_run:
   reconstruction_method: governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md v1.3 under local architecture IV and phase 5.5
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/monogatari-series
-  pull_request: null
-  last_audited_head: null
-  last_verified_checkpoint: null
+  pull_request: https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1122
+  last_audited_head: c0b1b3146bc887b75ad2fd40bc257f1c78fc4c43
+  last_verified_checkpoint: independent_findings_numbered_V01_V19
 ```
 
 ## 2. Authorization and scope
@@ -80,6 +80,8 @@ All twelve workstreams and protocol section 12.1 are REQUIRED. Also require an a
 | MO27-R4 | Major operational gap across subjects, not a refutation of the essays. D21 routes evidence but D22–D25 do not exist. Build bounded candidates in order from L03/D03, L08/D18, L01–L09/D12 and the relevant portraits. D20 and the continuous synthesis cannot originate claims. |
 | MO27-T1 | D07 section 8.3, D05 relationship treatment and E08-017 compress an ordinary exchange into a claim about the ability to prefer. The operational distinction between observed selection, accommodation, a speaker's inference and a stable aversion requires renewed capture. See section 4. |
 
+Historical verification on 27 December used the crosswalk's 80 file identifiers. All 80 Drive names, sizes and SHA-256 values agreed with the migration source fields. The map and eight historical V2 folders yielded no additional analytical targets. A search for the missing appendix names and the earlier V1 synthesis located no usable successor. A local copy of the legacy V1 transcript also matched the historical digest 2076d53381aa886af9c139c5fb309ba426aac6be069d9d3fd126b8f397411639. This establishes lineage only. The cleaned Git transcript remains the historical reference.
+
 The versioned chronology closes Final at C344, Off at C444, Monster at C686, Family at C729, H at C741 and M at C764. Publication append IDs are independent of story time. Preserve the four numbered checkpoints and supplementary integration freeze, placement controls, all sequential artifacts and package history. L01–L09 are cumulative current inputs by map section 6. Their historical rows remain untouched. No final Phase 9 release or byte lock on the map was identified. No claim changes on the strength of a migration digest alone.
 
 ## 4. Inspection contract
@@ -97,13 +99,13 @@ execution_profile:
   source_transport: owner local edition checked by SHA-256
   filesystem_read: VERIFIED
   filesystem_write: VERIFIED
-  image_inspection: UNVERIFIED
+  image_inspection: VERIFIED
   audio_content_inspection: UNVERIFIED
   continuous_av_inspection: UNVERIFIED
   git_write: VERIFIED
   independent_contexts: VERIFIED
   inspection_method: in-memory ZIP and XML inspection, selected original passages read in context
-  inspection_lanes: [TEXT]
+  inspection_lanes: [TEXT, STILL_IMAGE]
 ```
 
 ## 5. Owners
@@ -115,6 +117,19 @@ Dense responsibilities split by tranche in successive detached contexts. Volume 
 ## 6. Packets and receipts
 
 VA assignments supply only the allocated Japanese source route, edition key, locator grammar, handoff section 15 and the corresponding prior reading after source selection. No model, probe or principal diagnosis. Participants report actual exposure, material inspected, counterevidence and precise block ranges in their own source-free records. No participant operates Git. Later packets follow the same separation and restrict respondents to assigned inputs. Preserve individual records before reconciliation.
+
+The six independent audits below cover all thirty prior numbered readings. Their 540 numbered submissions include confirmations, alternative readings, additions, proposed errors and editorial notes. Local labels belong to the submitting auditor until adjudication. All have POST_REVEAL exposure. Each began with an empty conversation history apart from the runtime, assignment and listed inputs. Earlier assignments in a block could inform later judgments. Selection within a block proceeded by supplied order. Concurrent work in other blocks gives no reader a prospective claim. Use the receipts for precise exposure and COVER intervals.
+
+| Contributor | Prior readings | Rows | Japanese blocks |
+|---|---|---:|---:|
+| [VA01](VA01.md) | V01–V07 | 80 | 7,371 |
+| [VA08](VA08.md) | V08–V13 | 76 | 7,335 |
+| [VA14](VA14.md) | V14–V19 | 114 | 7,068 |
+| [VA20](VA20.md) | V20–V23 | 114 | 6,830 |
+| [VA24](VA24.md) | V24–V27 | 90 | 6,071 |
+| [VA28](VA28.md) | V28–V30 | 66 | 4,395 |
+
+Total prior lines 44,716 including trailing empty lines in V09, V10, V14 and V23. The authors variously stop at final prose or include the last blank. Across the six records 39,070 of 130,839 distinct numbered blocks were viewed in full, excluding previews. This count excludes other roles and V21's nine image pages, p007 through p015, each viewed by both VA20 and the principal. The pointer in VA28-029 extends seven blocks before the reported V29 range. Those seven receive no VA28 coverage credit and require separate checking. Review the wording, narrative frame and literal mechanism independently of these totals.
 
 ## 7–9. Occurrences, reconciliation and outputs
 
@@ -129,3 +144,10 @@ Seal definitions, withheld outcomes and independent grading grounds before model
 ## 12–14. Acceptance and recovery
 
 All fifteen criteria and additional owner conditions remain under review. No discovery or evaluation change is asserted. Resume from the latest verified commit, check governing inputs and target drift, preserve independent receipts and verify each publication head before the next push. Required checkpoints are configuration, frozen findings, reconciled drafts and acceptance. The PR records its own final head and audit to avoid a self-referential hash.
+
+### Publication checkpoints
+
+- Configuration ad9f6aa2a076bf343726424c950b8f78dc350dfe passed the author preflight and push identity check. [Repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52049700359) passed 609 checks, none skipped.
+- First independent records c0b1b3146bc887b75ad2fd40bc257f1c78fc4c43 passed the author preflight and push identity check. [Repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52051855734) passed 609 checks, none skipped. The fetched publication head and main still matched the expected heads at this checkpoint.
+
+Each publication SHA is recorded after observation. The principal verifies byte identity of independent returns, publication scope and the integrated working tree. A repository check does not supply literary acceptance.
