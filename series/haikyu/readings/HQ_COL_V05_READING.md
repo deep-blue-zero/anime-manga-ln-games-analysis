@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 05 Deep Reading"
 artifact_id: HQ_COL_V05_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2026-12-26: two plain slips corrected, in section 9, HQ-C-0002, on which quick Aone stops (HQ-R-0041), and in section 3.2, on who speaks last (HQ-R-0045); nothing else changed. Section 4.7 and the entry HQ-C-0009 are qualified by HQ-R-0044"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -85,7 +86,7 @@ The first match shows the other side. A tournament sends home nearly half of its
 
 On this reading the volume belongs to Azumane. Chapter 39 is called 復活 (“revival”). The opponent is the one who broke him; he is blocked, he goes on calling, and at the end he sees again what lies beyond the wall. His own question frames the last chapter: 「鉄壁の向こう側は」「どんな景色だろうか」 (“what kind of view is it, on the other side of the iron wall?”) (`i0189`). The answer, 「…ああ」「これか」 (“...ah. So it's this”) (`i0203`), is his.
 
-This is true, and it explains the emotion of the last chapter better than anything else. It does not explain the point. The ace does not break the wall. The wall has jumped with somebody else, and what Azumane says afterwards is addressed to others: 「…お前ら凄いよ…」「ありがとうな」 (“...you lot are amazing... thank you”) (`i0205`). Nor is his the last word. That goes to Hinata, who did not hit the last ball. The ace's return is therefore taken into the main account as one of two results. He does score against a set block: through three Tokonami players (`i0100`), and off Date's hands (`i0160`, and in a summary panel `i0178`). This rival would become the better reading if he did so repeatedly against Date's full block while Hinata drew nobody.
+This is true, and it explains the emotion of the last chapter better than anything else. It does not explain the point. The ace does not break the wall. The wall has jumped with somebody else, and what Azumane says afterwards is addressed to others: 「…お前ら凄いよ…」「ありがとうな」 (“...you lot are amazing... thank you”) (`i0205`). Nor does the talk about the point end with him; it ends with Hinata, who did not hit the last ball (`i0206–i0207`). The ace's return is therefore taken into the main account as one of two results. He does score against a set block: through three Tokonami players (`i0100`), and off Date's hands (`i0160`, and in a summary panel `i0178`). This rival would become the better reading if he did so repeatedly against Date's full block while Hinata drew nobody.
 
 ### 3.3 Second rival: the maxim about trying to win
 
@@ -335,7 +336,7 @@ Other Tokonami starters with ruby at `i0094`: 渋谷 (しぶや, Shibuya), 桜�
 
 **Earlier claims.**
 
-- `HQ-C-0002` REVISE as `HQ-C-0002.v4`. *Old:* the attack without looking beats a blocker who has seldom met it; the ordinary quick is unreliable. *New:* the attack without looking also beats a block that waits to see the toss (`i0172`, `i0182`), and begins to be reached at its third appearance (`i0191`). The ordinary quick now scores by design (`i0104`, `i0193`), and after the other has been shown its delay is itself deceptive. Both can be stopped by Aone (`i0163`, `i0196`). High for the sequence; improvement by practice is inferred.
+- `HQ-C-0002` REVISE as `HQ-C-0002.v4`. *Old:* the attack without looking beats a blocker who has seldom met it; the ordinary quick is unreliable. *New:* the attack without looking also beats a block that waits to see the toss (`i0172`, `i0182`), and begins to be reached at its third appearance (`i0191`). The ordinary quick now scores by design (`i0104`, `i0193`), and after the other has been shown its delay is itself deceptive. The ordinary quick can be stopped by Aone (`i0163`, `i0196`); the freak quick he has only touched (`i0191`). High for the sequence; improvement by practice is inferred.
 - `HQ-C-0009` REVISE as `HQ-C-0009.v2`. *Old:* the terms used against Kageyama in middle school are reversed at Karasuno for the reader; no character compares. *New:* a member of Date's staff compares the tosses that left hitters behind with the ones that Hinata hits (`i0179`); nobody at Karasuno does. Moderate.
 - `HQ-C-0011` EXTEND as `HQ-C-0011.v3`. On the last ball Hinata calls in earnest and is surprised by the effect; that he knew it would go to Azumane is again not shown (`i0201–i0206`).
 - `HQ-C-0012` EXTEND as `HQ-C-0012.v3`. Kageyama asks a hitter other than Hinata to correct his tosses, and carries out Tsukishima's wish (`i0036`, `i0175–i0176`). High.

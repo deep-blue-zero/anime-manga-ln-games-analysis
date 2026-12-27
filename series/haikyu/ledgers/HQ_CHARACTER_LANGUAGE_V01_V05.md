@@ -439,3 +439,32 @@ Other ties: scoped no change. Oikawa on the pair's attack (i0174) continues HQ-R
 | ID | Subject | Channels present | Missing | State |
 |---|---|---|---|---|
 | HQ-MC-0009 | Azumane | Speech to juniors, thought, play under pressure, jokes about his nerves | Home, future, talk with Sugawara about March in this volume | NOT_ASSESSED for modelling |
+
+## Checkpoint 01
+
+Arguments are in [checkpoint 01](../checkpoints/HQ_CP01.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+### States across the block
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0038 | Sawamura | Arranges, conceals and sets terms, V01 i0084; names what is missing, V02 i0179; assigns the ace the last ball, V03 i0101; stands behind Hinata, V04 i0109; softens a rule for Michimiya, V05 i0030 | Own fear not shown; that he was the last to be blocked in March, V03 i0078, he does not mention at V03 i0100–i0101 | CONTINUED | 3.4 |
+| HQ-CS-0039 | Shimizu | Unremarked work in every volume, V03 i0182, V04 i0035, i0176; declines an invitation in order to finish the banner, V05 i0036, i0040–i0043 | Reasons and most speech missing | CONTINUED | 3.5 |
+| HQ-CS-0040 | Tsukishima | Three signs of a stake: swears at a lost reception, V02 i0143; remembers Oikawa's advice, V05 i0038; asks for a toss that suits him, V05 i0175 | Manner constant; no reason given | REVEALED_NOT_NEW | 3.5 |
+| HQ-CS-0041 | Sugawara (refines HQ-CS-0032) | Accepts the second place and prepares for chances to play, V04 i0018, V05 i0036 | Silent at the line-up, V05 i0133 | ROLE | 3.3 |
+
+### Expressions across the block
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0051 | Demands for the ball: 居るぞ (“I'm here”), もう一本 (“one more”), 持って来い (“bring it here”), バック (“back”) | Answered, answered and blocked, or followed by a toss to another; once a silent presence is taken for a call, V04 i0164 | V01 i0167; V02 i0107; V03 i0078, i0104–i0105; V04 i0164; V05 i0157, i0201 | 2.4 |
+| HQ-L-0052 | 信じる / 信用 / 信頼 (“believe” / “confidence” / “trust”), extends HQ-L-0012 and HQ-L-0034 | 信じる: Hinata in the air. 信用: Hinata of the toss, in a denial. 信頼: of relationships by Ukai and Hinata, denied by Kageyama; of the toss by Nekomata | V02 i0015–i0016, i0118; V03 i0122, i0131; V04 i0067, i0106 | 4 |
+| HQ-L-0053 | 東峰さん / 旭さん (“Azumane-san” / “Asahi-san”) | Kageyama / Tanaka and Nishinoya | V05 i0036, i0033, i0157 | 4 |
+
+### Model coverage
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0010 | Sawamura, Ikejiri | Talk with peers and juniors, memory, play; Ikejiri also regret and farewell | Sawamura's fears; Ikejiri after the defeat | NOT_ASSESSED for modelling |
+
+Other subjects and ties: scoped no change at the checkpoint.

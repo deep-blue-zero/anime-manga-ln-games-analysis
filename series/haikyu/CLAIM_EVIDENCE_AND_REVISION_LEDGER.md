@@ -2,7 +2,7 @@
 title: "Haikyu!! — Claim, Evidence and Revision Ledger"
 artifact_id: HQ_CLAIM_LEDGER
 artifact_type: claim_evidence_revision_ledger
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -44,46 +44,38 @@ Freeze prospective forecasts before exposure; otherwise label RETROSPECTIVE_CONS
 
 ## Current view
 
-Frontier: end of V05. Evidence, rivals and tests: [V01–V05 partition](ledgers/HQ_CLAIM_EVIDENCE_V01_V05.md).
+Frontier: end of V05, reconciled in [checkpoint 01](checkpoints/HQ_CP01.md). Evidence, rivals, tests and settled claims: [V01–V05 partition](ledgers/HQ_CLAIM_EVIDENCE_V01_V05.md).
 
 | Live claim | Present wording | Confidence |
 |---|---|---|
-| HQ-C-0001.v4 | Someone must be there to receive the ball (v1); the pair alone does not meet that condition (v2); between Azumane and Sugawara position is not readiness, and the call supplies the information (v3). In the last rally of V04 Kageyama takes Hinata's presence itself as a call; his perception at that moment, no rule for the pair | high as attributed |
-| HQ-C-0002.v4 | The attack in which Hinata does not follow the ball beats blockers who have seldom met it and a block that waits to see the toss; familiarity wears it out, and Aone touches it at its third appearance. The ordinary quick, in which he looks, now scores by design, and its delay deceives once the other has been shown; Aone can stop it | high for the sequence; improvement by practice inferred |
-| HQ-C-0003.v1 | Kageyama's regard for Hinata's ability precedes their cooperation and is first spoken to him at V01 i0188; in V05 he expects a common stage for years | high |
-| HQ-C-0004.v1 | Refusal to lose explains mutual notice and does not solve the pair's problem | moderate |
-| HQ-C-0005.v1 | That the last toss of the final was refused is Kageyama's belief, unconfirmed by a teammate. A teammate had complained to the coach in the name of several (V02 i0163), undated against the toss | high as belief, moderate as fact |
-| HQ-C-0006.v1 | Hinata lacked a like-minded setter and team, not help | high |
-| HQ-C-0007.v1 | Attacks credited to one player depend on several people, including opponents and errors; the same holds of blocks and saves | high for the listed cases |
-| HQ-C-0008.v1 | Tanaka's rule makes belonging independent of performance and answers Hinata's fear; it frees him only together with what precedes it. Hinata applies it to the seniors in V03; Sawamura encourages a costly attempt in V04 | high for content, moderate for effect |
-| HQ-C-0009.v2 | The tosses that left hitters behind in middle school are hit at Karasuno; in V05 a member of Date's staff makes the comparison, nobody at Karasuno does | moderate |
-| HQ-C-0010.v3 | Hinata and Nekomata both speak of trust in Kageyama's toss. Neither of the pair states trust in the other as a person; trust between persons is seen in others | high as attributed |
-| HQ-C-0011.v3 | In V02 Hinata was not told on which ball he was the decoy; since V03 he accepts the role. On the last ball of V03 and of V05 it is not shown that he knew the ball would go to another | high |
-| HQ-C-0012.v3 | Kageyama's change is remarked on at Karasuno (v2). In V05 he asks another hitter to correct his tosses and carries out the wish of one he dislikes | high |
-| HQ-C-0013.v2 | A poor reception prevents the pair's attack only if Kageyama cannot reach the ball (V05 i0182); it can still make the attack readable (V05 i0199) | moderate |
-| HQ-C-0014.v4 | Sugawara recommended Kageyama for the sake of winning and of more chances to play, and goes on competing (v3). Not playing in V05, he asks the pair to open the ace's path and contributes information and calls | high |
-| HQ-C-0015.v1 | The quarrel after the March defeat begins with blame refused, not with blame given | high |
-| HQ-C-0016.v1 | Azumane's return has several contributors, among them Hinata's words, chance and an order given in ignorance; none is shown to be sufficient | high, unranked |
-| HQ-C-0017.v2 | After a blocked ball that nobody saves, Azumane at once asks for the next one and scores off the block two points later. Practice, Nishinoya's words, Kageyama's care and the early stage of the set are conditions beside Ukai's maxim that a block is not the end | high for the sequence, moderate for the causes |
-| HQ-C-0018.v2 | Hinata's envy was answered by the equality of points and by the decoy's use (v1); in V05 he takes pleasure in a point he did not hit, without counting it | high, his own report |
-| HQ-C-0019.v1 | The feint at V03 i0148 is the first clear case in which Hinata's own choice of movement decides an attack; the principle is Kageyama's. The same feint fails against Inuoka in V04 | moderate |
-| HQ-C-0020.v1 | Ukai's contrast of talent with accumulated trust states Sugawara's claim to the position and does not decide it; the choice falls on Kageyama (V04 i0014, i0027) | high |
-| HQ-C-0021.v1 | Nekoma stop the pair's attack by observation, narrowing, assignment and repetition, in which Kenma, Nekomata, Inuoka, the two shifted blockers and Yaku have separate parts | high for plan and execution, medium against Inuoka's reach |
-| HQ-C-0022.v1 | Hinata's looking at the ball begins with him, without being told to look; Ukai interprets it, as an attempt to copy Kageyama's straight, and Kageyama makes it possible | high for the sequence; copying not asserted |
-| HQ-C-0023.v1 | Hinata's excitement before a block is bound to Inuoka and to the sense that the opponent, too, is at his limit; it does not abolish his fear of blocks. His thrill at V05 i0206 concerns being watched, not being blocked | high, his own report |
-| HQ-C-0024.v1 | The last rally of V04 is lost to a ball kept alive and to an open back court, after an attack that passed the block; it does not refute the new attack | high for the sequence, medium for the causes |
-| HQ-C-0025.v2 | “Once more” is limited where it means another match: not after an official one. Within an official match a captain uses it for the next rally | high as attributed |
-| HQ-C-0026.v1 | “Attention” and “being on guard” link Ikejiri's thought in the first match of V05 and Kageyama's advice before the second: the weak team lacks what is to bring out Hinata's ability and to dazzle the block for others | high for the echo, moderate as organizing idea |
-| HQ-C-0027.v1 | In the first round Karasuno show only the ordinary quick, and Date's coach misjudges Hinata by it; the freak quick was probably, but not demonstrably, withheld by plan | high for the misjudgement, moderate for the plan |
-| HQ-C-0028.v1 | The point at V05 i0204 depends on six players, on Ukai's planning after Nekoma's model, on Sugawara's request and on Oiwake's order to mark number 10 | high for the contributors, moderate for the order's causal share |
-| HQ-C-0029.v1 | Sawamura's maxim, that one cannot win without trying to, states a necessary condition; the two teams in which it is remembered, Tokonami and Karasuno's girls, both lose. For Ikejiri it is one of several possible causes of a regret that differs from his earlier relief | high for the first part, moderate for the second |
-| HQ-C-0030.v1 | Sugawara's request and Kageyama's action are presented as one sentence, after a quotation in which “wall” has become “path” | high for the form; the voice of the verb is open |
+| HQ-C-0002.v4 | The freak quick, in which Hinata does not follow the ball, beats blockers who have seldom met it and a block that waits to see the toss. Familiarity wears it out: Nekoma stopped it in V04 by plan and repetition (HQ-C-0021), and at its third use against Date Aone touches it. The ordinary quick, in which he looks, scores by design and by delay, and Aone can stop it | high for the sequence |
+| HQ-C-0003.v1 | Kageyama's regard for Hinata's ability precedes their cooperation | high |
+| HQ-C-0005.v1 | That the last toss of his middle-school final was refused is Kageyama's belief, unconfirmed by a teammate | high as belief, moderate as fact |
+| HQ-C-0007.v2 | Most attacks credited to one player depend on several people, opponents included. A question to ask of each point, no law; serves are the clearest exceptions | high for the cases |
+| HQ-C-0008.v2 | Tanaka's rule makes everyone on this side of the net an ally and help the purpose of a team. It repairs a confidence that Hinata already had and says nothing about selection. It has not been tested by an error that costs an official match | high for content, moderate for effect |
+| HQ-C-0010.v4 | Hinata believes in the toss from V02 on and once denies distrusting it (V04 i0106); Nekomata infers absolute trust in it (V04 i0067). Neither of the pair states trust in the other as a person | high as attributed |
+| HQ-C-0011.v3 | Hinata was not told when he was the decoy in V02 and has accepted the role since V03. That he knew the last ball of V03 or V05 would go to another is not shown | high |
+| HQ-C-0012.v4 | A hitter's wish now counts in Kageyama's judgement of a toss (Hinata, Azumane, Tsukishima). His tone, his command and his difficulty in approaching others persist. Rival: he perfects a craft | high for conduct, moderate for the standard |
+| HQ-C-0013.v3 | A poor reception makes the pair's attack riskier and easier to read, and removes it when Kageyama cannot play the second ball; from balls that he reaches it has usually succeeded and has failed once (V02 i0104) | moderate |
+| HQ-C-0014.v5 | Sugawara accepts Kageyama as first setter and seeks every chance to play; he prepares a quick with Hinata and contributes from the bench | high |
+| HQ-C-0017.v2 | After a blocked ball that nobody saves, Azumane at once asks for the next and scores off the block. One lost ball, early in a set | high for the sequence |
+| HQ-C-0018.v3 | Hinata is surprised by pleasure in a point that he did not hit; hitting remains his ordinary measure | high, his own report |
+| HQ-C-0021.v1 | Nekoma stop the quick by observation, narrowing, assignment and repetition, each supplied by different people. Compare Date, who follow the man by order and leave another hitter free | high for the plan, moderate against the rival that Inuoka's reach suffices |
+| HQ-C-0022.v1 | Hinata's looking at the ball begins with him; Ukai interprets it and Kageyama makes it possible | high for the sequence |
+| HQ-C-0026.v2 | “Attention” and “being on guard” link Ikejiri's thought and Kageyama's advice. The echo explains the second match only in part: Date single Hinata out after the first round, and follow him without the ball only after two freak quicks | high for the echo, low to moderate as explanation |
+| HQ-C-0028.v1 | The point at V05 i0204 depends on six players, on Ukai's plan, on Sugawara's request and on Oiwake's order to mark number 10 | high for the contributors, moderate for the weight of the order |
+| HQ-C-0031.v1 | Tosses that left hitters behind in middle school are hit at Karasuno once Kageyama fits them to the hitter. The two times are compared by Sugawara (V01 i0184), by Aoba Jōsai (V02) and by a member of Date's staff (V05 i0179) | high for the comparisons, moderate for the cause |
+| HQ-C-0032.v1 | A call for the ball informs both sides of the net. It is answered, answered and blocked, or followed by a toss to another; once a silent presence is taken for a call. No intention to deceive is shown | high for the cases, no development claimed |
+| HQ-C-0033.v1 | Membership does not depend on success, playing time does; the club holds both principles unreconciled | high as attributed |
+| HQ-C-0034.v1 | Sawamura's two remedies for the March defeat, attack that does not lean on the ace and cover for him (V03 i0101), are both seen in V05, by means that he did not foresee; no page shows that his programme caused them. Rival: talent and coaching suffice | high for the correspondence, low for the cause |
 
-**Open disputes.** HQ-D-0001, voice of untailed lettering (V03 i0095–i0096; V04 i0091–i0093, i0115; V05 i0118, i0121, i0203). HQ-D-0002, motive of the first toss. HQ-D-0003, whether the refusal in the V01 final was agreed. HQ-D-0005, the main account against precision alone and against Hinata as an instrument: strongest image V04 i0069, conditionally revoked at i0123; Hinata's unprompted look and his pleasure in the decoy's work (V05 i0206–i0207) tell against it, Kageyama's announcing of the freak quick (V05 i0165, i0181) for it; for the delayed quick no order is shown. HQ-D-0006, whose memory V02 i0163 is and whether Kageyama heard. HQ-D-0008, what Ukai means by 非情 (“heartless”), narrowed by V04 i0013. HQ-D-0007 is closed: on his own and Sugawara's testimony Hinata was not aiming before V04 i0104, at moderate to high confidence.
+**Rules learned at the checkpoint.** A case that changes the subject of a claim opens a new claim. A negative names the words or pages searched.
 
-**Forecasts.** Twenty were frozen before the volumes concerned were opened (HQ-F-0001 to 0020). For V02 four were supported, one of them with a qualification, and one partly. For V03 and V04 all ten were supported. For V05 three were supported, one in its first half, and one was partly refuted: the ordinary quick, not the freak quick, came first. Prior familiarity limits their credit, and they are not independent tests.
+**Open disputes.** HQ-D-0001, voice of lettering without balloon or tail (last at V05 i0203). HQ-D-0002, motive of the first toss. HQ-D-0003, whether the refusal in the V01 final was agreed. HQ-D-0005, Hinata as partner or as instrument: for the instrument, V03 i0145 and V04 i0069; against it, Hinata's own looking (V04 i0104), his unprompted return and his pleasure in the decoy's work (V05 i0200–i0207). HQ-D-0006, whose memory V02 i0163 is. HQ-D-0008, Ukai's 非情 (“heartless”).
 
-**Questions for V06 (next: checkpoint 01, then HQ-COL-V06).** How do Date defend once they have to reckon with Azumane from behind, and does the decoy still work? What is left when an opponent has seen every weapon? Is Sugawara used, and do he and Hinata play their own quick? Can Yamaguchi learn the serve, and does he tell Tsukishima? Will Azumane call himself the ace? What does Hinata do with what he saw in Ikejiri's back? Can the reception stand a series of hard serves? Does Hinata learn how the Little Giant began? What does winning mean to Kenma?
+**Forecasts.** HQ-F-0001 to HQ-F-0020 are closed and none is open. Their high rate deserves little credit because of prior familiarity.
+
+**Questions for V06.** Does the attack still divide the block when opponents reckon with Azumane from behind, and what is left once every attack has been seen? What if a hitter's wish conflicts with Kageyama's judgement? Does Hinata ever act as a decoy knowingly, and does his pleasure survive a lost point? Is Sugawara used? How does the club treat an error that costs an official match? Does anyone call in order to deceive? Do opponents show arrangements comparable to Karasuno's? Further questions are in section 9 of the checkpoint.
 
 ## Administrative gaps
 
@@ -102,3 +94,4 @@ Frontier: end of V05. Evidence, rivals and tests: [V01–V05 partition](ledgers/
 | HQ-EH-005 | 2026-12-26 | Volume 03 integrated under `HQ-TX-0003` | Twenty-three evidence rows, six new claims, six claims revised, nine dispositions, one dispute and five graded forecasts in the V01–V05 partition |
 | HQ-EH-006 | 2026-12-26 | Volume 04 integrated under `HQ-TX-0004` | Twenty-five evidence rows, five new claims, four claims revised, eight disposition rows, one dispute closed and two narrowed, and five graded forecasts in the V01–V05 partition |
 | HQ-EH-007 | 2026-12-26 | Volume 05 integrated under `HQ-TX-0005` | Twenty evidence rows, five new claims, eight claims revised or extended, eight disposition rows, one dispute narrowed, and five graded forecasts in the V01–V05 partition |
+| HQ-EH-008 | 2026-12-26 | Checkpoint 01 (`HQ-CP-01`) | Fourteen evidence rows; ten claims changed, four new, twenty preserved; four errata; settled claims removed from the current view; disposition in the transaction partition |

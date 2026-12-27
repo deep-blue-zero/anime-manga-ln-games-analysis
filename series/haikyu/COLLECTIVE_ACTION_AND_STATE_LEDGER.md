@@ -2,7 +2,7 @@
 title: "Haikyu!! — Collective Action and State Ledger"
 artifact_id: HQ_ACTION_LEDGER
 artifact_type: collective_action_state_ledger
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -42,13 +42,17 @@ Checkpoint review retrieves the central action chains, tests plausible alternati
 
 ## Current view
 
-Frontier: end of V05. Detailed rows: [V01–V05 partition](ledgers/HQ_ACTION_STATE_V01_V05.md). Locators below are V05 unless marked.
+Frontier: end of V05, reconciled in [checkpoint 01](checkpoints/HQ_CP01.md). Detailed rows: [V01–V05 partition](ledgers/HQ_ACTION_STATE_V01_V05.md). Locators below are V05 unless marked.
 
 **Situation.** It is 2 June, the first day of the Miyagi qualifiers for the Inter-High; one defeat ends the tournament (i0011). Karasuno have beaten Tokonami 25–12, 25–14 and lead Date Technical 19–15 in the first set of the second round (i0204–i0207). Date have used one time-out. In the last rally shown Sawamura, Hinata and Tanaka were in front, Azumane, Nishinoya and Kageyama behind. Aoba Jōsai, seeded in the same section, are watching. Karasuno's girls have lost their first match. Kageyama starts as setter; Sugawara has not played. Earlier: Aoba Jōsai beaten 2–1 in V02, a practice game lost to the neighbours in V03, three matches lost to Nekoma without a set in V04.
 
-**March.** Against Date Azumane was blocked repeatedly and did not call; the breach it caused ended in V03. In the return match he is blocked once with nobody saving the ball, asks for the next one, and scores off the block and through an open lane (i0158, i0160, i0204).
+**March.** Against Date Azumane was blocked repeatedly and did not call; Sawamura called, and his was the last blocked ball (V03 i0078). Sawamura then named two remedies, attacks that do not lean on the ace and receiving to cover him (V03 i0101). In the return match both occur: Azumane is blocked once with nobody saving the ball, asks for the next one, and scores off the block and through an open lane (i0158, i0160, i0204); Nishinoya saves a later ball (i0200).
 
 **Attack.** The 変人速攻 (“freak quick”), in which Hinata does not follow the ball, was not used in the first round. It has scored on each of the three occasions shown against Date, whose read block (jumping after seeing the toss) comes too late; at the third Aone touched it (i0172, i0182, i0191). Familiarity wears it out, so it matters where it is used (i0165–i0166). The 普通の速攻 (“ordinary quick”), in which he looks, now scores (i0104, i0154, i0193) and is blocked when Aone recognises it (i0163, i0196). After the freak quick has been shown, its delay deceives. Hinata as decoy frees others: Azumane's back-row hit behind him, taken over from Nekoma, scores (i0202–i0204). Kageyama can set from far off the net (i0182). By Ukai's word every weapon has now been shown (i0207). Sugawara and Hinata practise a quick of their own, not yet used (i0036).
+
+**Information.** A call for the ball reaches both sides of the net: it may be answered, answered and blocked, or followed by a toss to another; once a silent presence is taken for a call (HQ-C-0032). Kageyama weighs reliability first and has once set to a presence he felt (V04 i0160, i0164). Not every point is collective: serves by Oikawa and Shimada scored almost alone.
+
+**Selection.** Everyone is an ally, and the stronger plays (HQ-G-0021). Hinata, Sugawara, Ennoshita and Yamaguchi each speak of a place that they lack or might lose.
 
 **Defence.** Receiving was drilled (i0009–i0012). Hard serves can still break the reception and make the attack readable (i0199). Nishinoya missed one blocked ball and saved one (i0158, i0200).
 
@@ -67,7 +71,7 @@ Frontier: end of V05. Detailed rows: [V01–V05 partition](ledgers/HQ_ACTION_STA
 | Hinata | Kageyama's “we” to Kindaichi (HQ-K-0013) | How the Little Giant began (HQ-K-0028); that Kageyama felt called (HQ-K-0029), and overheard him in V01 (HQ-K-0004) |
 | Reader | That Sawamura's was the last blocked ball in March (HQ-K-0023); Kageyama's belief about the V01 final (HQ-K-0003) | Whether his teammates agreed to refuse the toss |
 
-**Open.** How do Date defend once they reckon with Azumane from behind? What is left when every weapon has been seen? Is Sugawara used? Can the reception stand a series of hard serves? Was the freak quick withheld by plan (HQ-CD-0020)? Kageyama's motive on Thursday in V01 (HQ-CD-0002) stays open.
+**Open.** How do Date defend once they reckon with Azumane from behind? What is left when every weapon has been seen? Is Sugawara used? Can the reception stand a series of hard serves? Was the freak quick withheld by plan (HQ-CD-0020)? Kageyama's motive on Thursday in V01 (HQ-CD-0002) stays open. Which causes let Karasuno divide Date's block is contributory and unranked (HQ-CD-0025).
 
 ## Administrative gaps
 
@@ -86,3 +90,4 @@ Frontier: end of V05. Detailed rows: [V01–V05 partition](ledgers/HQ_ACTION_STA
 | HQ-AH-005 | 2026-12-26 | Volume 03 integrated under `HQ-TX-0003` | Action, time, knowledge, group and cause rows in the V01–V05 partition; current view rewritten |
 | HQ-AH-006 | 2026-12-26 | Volume 04 integrated under `HQ-TX-0004` | Action, time, knowledge, group and cause rows in the V01–V05 partition; current view rewritten |
 | HQ-AH-007 | 2026-12-26 | Volume 05 integrated under `HQ-TX-0005` | Action, time, knowledge, group and cause rows in the V01–V05 partition; current view rewritten |
+| HQ-AH-008 | 2026-12-26 | Checkpoint 01 (`HQ-CP-01`) | One group row and one cause row in the V01–V05 partition; current view revised |

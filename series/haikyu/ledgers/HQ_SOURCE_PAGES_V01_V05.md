@@ -132,3 +132,7 @@ Witness HQ-WV-0005: identity VERIFIED, admission ADMITTED, all 211 images inspec
 | HQ-PG-0060 | i0208–i0211 | Colophon, spine and flaps with author's comment, inner cover | REVIEWED_MATERIAL | Paratext |
 
 Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.
+
+## Checkpoint 01
+
+Checkpoint 01 reopened 178 images of the five volumes; the list is in section 1 of [the checkpoint](../checkpoints/HQ_CP01.md). Page mapping, component classes and legibility: scoped no change. The witness key in the root register is brought into line with `HQ-TX-0002` to `HQ-TX-0005`.

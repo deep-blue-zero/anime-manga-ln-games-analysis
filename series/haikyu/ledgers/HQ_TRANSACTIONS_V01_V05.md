@@ -215,3 +215,47 @@ Arguments are in the [volume reading](../readings/HQ_COL_V05_READING.md); sectio
 | HQ-RG-0025 | HQ-SUB-052 Michimiya | DEFERRED_EVIDENCE | Speech to Sawamura and to her team, seen by them | Her own account | Reappearance, or the final census |
 
 HQ-RG-0001 to HQ-RG-0021: outcomes unchanged. The triggers for Sawamura (HQ-RG-0003), Sugawara (HQ-RG-0004), Yamaguchi (HQ-RG-0007), Nishinoya (HQ-RG-0013) and Azumane (HQ-RG-0014) were met at least in part, and their evidence has grown. Hinata and Kageyama (HQ-RG-0001, HQ-RG-0002) come up for review at checkpoint 01.
+
+## Checkpoint 01
+
+Arguments are in [checkpoint 01](../checkpoints/HQ_CP01.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+| ID | Tranche | Date | Disposition |
+|---|---|---|---|
+| HQ-CP-01 | HQ-COL-V01 to HQ-COL-V05 | 2026-12-26 | ACCEPTED |
+
+### Record of checkpoint 01
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; five-volume cadence under `HQ-GR-0002` |
+| Inputs | Five readings, six partitions and six root registers in the state accepted under `HQ-TX-0005`; paths, versions and digests in [section 1](../checkpoints/HQ_CP01.md#1-receipt). Authority: accepted files of generation HQ-INITIAL |
+| Frozen states | The digests in section 1 fix the individual, collective, relationship, knowledge and visual states at the end of V05. Later rows do not alter the rows under the volume headings |
+| Claims and forecasts | Twenty forecasts closed, none open or added. Thirty live claims judged: ten changed, twenty preserved, four new (HQ-C-0031 to HQ-C-0034) |
+| Reconciliation report | [HQ_CP01](../checkpoints/HQ_CP01.md); page returns: 89 composites, 178 images; after the review ten more, 20 images |
+| Contradictions | One cleared (V03 i0034 against V05 i0134–i0135); two slips corrected (HQ-R-0041, HQ-R-0045); two statements qualified (HQ-R-0042, HQ-R-0044) |
+| Role gaps | Shimizu and nine minor participants had no qualification row (HQ-RG-0026, HQ-RG-0027); one specialist question earned and not commissioned (HQ-RG-0032) |
+| Participants | One author in a separate context, who also read one internal procedural note of the run not named in the assignment; an independent reviewer follows. General prior familiarity in all contexts |
+| Remaining limits | 813 images not reopened; HQ-D-0001 to 0003, 0005, 0006 and 0008 open; home and school life almost absent |
+| Review | 2026-12-26: ACCEPT_WITH_LISTED_FIXES, 76 edits. The author tested the substantive points on the pages (V01 i0184; V02 i0056, i0102–i0106, i0118–i0121; V04 i0067; V05 i0130, i0149, i0178–i0179, i0204–i0207) and applied all 76, then corrected the wording of five of them: in the sections on standing on the court, on Ikejiri's outcome and on HQ-C-0023, and one locator in HQ-R-0045 and the V05 reading. Consequent wordings on calls and on the March remedies were adjusted. V05 reading 1.1: digest `fa704144d6cc` |
+| Next operation | Coordinator sets the disposition; then HQ-COL-V06 |
+
+### Character and specialist qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0026 | HQ-SUB-008 Shimizu | DEFERRED_EVIDENCE | Work in every volume, banner scene | Her reasons and nearly all her speech | Any scene from her position |
+| HQ-RG-0027 | HQ-SUB-021 Kunimi, 023 Iwaizumi, 026 Irihata, 035 Shimada, 044 Kai, 045 Fukunaga, 047 Kinoshita, 048 Narita, 059 Oiwake | DEFERRED_EVIDENCE | A function in one or more scenes | Anything apart from that function | Any sustained scene |
+| HQ-RG-0028 | HQ-SUB-006 Sugawara (replaces HQ-RG-0004) | QUALIFIED_PENDING | Offer, criticism, fear confessed, recommendation, request, practice | Talk with Kageyama about the decision; official play | He is sent in, or renounces playing |
+| HQ-RG-0029 | HQ-SUB-031 Azumane (replaces HQ-RG-0014) | QUALIFIED_PENDING | Failure, return, own account, recovery tested by a lost ball | Life outside the breach; repeated failure | Rest of the match with Date |
+| HQ-RG-0030 | HQ-SUB-005 Sawamura (replaces HQ-RG-0003) | QUALIFIED_PENDING | Decisions, private talks, memories, errors in play, tie to Ikejiri; a rule kept in his own team and softened for Michimiya | His own fear and pressure | A scene in which his own failure is discussed |
+| HQ-RG-0031 | HQ-SUB-049 Ikejiri (replaces HQ-RG-0024) | QUALIFIED_PENDING, short closed sequence | Memory, match, regret, farewell in his own voice | Life after the defeat | Reappearance, or the final census |
+| HQ-RG-0032 | Specialist question: how information about the ball is produced, addressed, withheld and misread within a rally | EARNED, NOT COMMISSIONED | Evidence in matches of all five volumes, on both sides of the net, with failures (HQ-C-0032) | Who hears what is often not shown | Checkpoint 02; owner: collective-action participant of each volume |
+
+Reviewed and unchanged: HQ-RG-0001 Hinata and HQ-RG-0002 Kageyama, QUALIFIED_PENDING, next review at checkpoint 02; HQ-RG-0005 to HQ-RG-0013, HQ-RG-0015 to HQ-RG-0023 and HQ-RG-0025, DEFERRED_EVIDENCE. No subject is in REASSESS_AFTER_REVISION. Portraits are due for the six qualified subjects; none has been written.
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0001 | HQ-C-0012.v4, HQ-C-0014.v5, HQ-C-0018.v3, HQ-C-0034.v1 | Portraits of Kageyama, Sugawara, Hinata, Azumane and Sawamura; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |

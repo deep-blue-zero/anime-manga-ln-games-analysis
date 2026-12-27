@@ -401,3 +401,73 @@ Frozen on 2026-12-26 before any page of the volume and before its chapter titles
 | HQ-F-0018 | Date Technical return; Azumane's test is a blocked ball in earnest; Nishinoya's cover is part of the answer | Another school, no reference to March | Supported, i0158, i0200; the first cover fails, the second saves a ball of Hinata's |
 | HQ-F-0019 | Practice is given to receiving, and receiving is still judged the weak point | Only attack is practised | First half supported, i0009–i0012; no such judgement found |
 | HQ-F-0020 | Sugawara does not start and acts from the bench | He starts, or replaces Kageyama for a sustained period | Supported, i0094, i0133–i0138, i0150–i0151 |
+
+## Checkpoint 01
+
+Arguments are in [checkpoint 01](../checkpoints/HQ_CP01.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+Evidence rows were checked against the image on 2026-12-26. They add places that earlier rows did not use for these claims. Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0108 | V02 i0178–i0179; V03 i0100–i0101 | SELF_REPORT | Sawamura: nothing is left once Hinata is blocked or the reception broken; after March the team must practise attacks that do not lean on the ace, and receiving to cover him | 2.2 |
+| HQ-E-0109 | V02 i0015, i0118 | SELF_REPORT | Hinata on the toss: 信じる (“believe”), first written over a spoken それ (“that”), then plain | 4 |
+| HQ-E-0110 | V02 i0057, i0068 | SELF_REPORT | Hinata thinks that they are one team; later that others can replace him | 2.5 |
+| HQ-E-0111 | V02 i0107–i0108 | OBSERVATION | Tanaka demands the ball aloud; Kageyama sends it to Hinata, who scores | 2.4 |
+| HQ-E-0112 | V04 i0018 | SELF_REPORT | Sugawara: even if he is not the first setter he will never give up playing; one play more, as a stopgap or substitute | 3.3 |
+| HQ-E-0113 | V04 i0030, i0032–i0033, i0097, i0108 | SELF_REPORT | The stronger stands on the court (Nishinoya); Ennoshita means to compete; Hinata would not be chosen without the toss; Ukai might have replaced him; Tsukishima warns of it | 2.5 |
+| HQ-E-0114 | V04 i0160–i0161, i0164–i0165 | SELF_REPORT | In one rally Kageyama passes over Hinata's quick as unreliable, then feels called by him | 2.4 |
+| HQ-E-0115 | V05 i0162–i0163, i0191, i0194–i0196 | OBSERVATION | Both of Aone's stops follow the soft toss of the ordinary quick; the freak quick is grazed and scores | 6.3 |
+| HQ-E-0116 | V05 i0033–i0034 | OBSERVATION | Ukai remembers Nekoma's back-row attack, asks Azumane about his own, and draws and practises it | 2.2 |
+| HQ-E-0117 | V02 i0142–i0143 | OBSERVATION | Oikawa's aimed serves score off Tsukishima, who swears at his failure | 2.6, 3.5 |
+| HQ-E-0118 | V05 i0036, i0175–i0176 | OBSERVATION | Azumane asks for a higher ball further from the net, Tsukishima for one off the net; Kageyama agrees to both, and the second is shown | 3.2 |
+| HQ-E-0119 | V05 i0149–i0150, i0172, i0182–i0185 | OBSERVATION | Oiwake underrates Hinata after the first round and has him marked after two freak quicks | 2.3 |
+| HQ-E-0120 | V01 i0184; V02 i0056, i0106, i0119–i0120 | SELF_REPORT | Sugawara: this is the same as in middle school; later, whoever thinks Kageyama unchanged is mistaken. Kindaichi, Yahaba and Irihata remark that he apologises and fits himself to another | 3.2, 6.1 |
+| HQ-E-0121 | V05 i0130, i0149 | OBSERVATION | Before the second match Date's players want number 10 watched, and Oiwake wants him stopped as thoroughly as the ace | 2.3 |
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0001.v5 | In V01, and between Azumane and Sugawara in V03, an attack fails or is feared to fail because nobody is there for the ball or nobody makes his readiness known. This is not the rule of the block | high for the cases named | HQ-E-0001, 0007, 0011, 0014, 0048, 0052 | Hitters who are present and call are blocked, V03 i0078, V05 i0157; the verb is common | None expected; historical |
+| HQ-C-0007.v2 | Most attacks credited to one player prove on inspection to depend on several people, including opponents. This is a question to ask of each point and no law; serves are the clearest exceptions | high for the cases, no general rate claimed | HQ-E-0004, 0005, 0014, 0100, 0117 | Selection of cases; Oikawa and Shimada score almost alone | A count over whole matches |
+| HQ-C-0008.v2 | Tanaka's rule names everyone on this side of the net an ally and makes help for the weak the purpose of a team. It repairs a sense of belonging that Hinata already had, and says nothing about selection. In V04 Tanaka, Azumane and Sawamura act on it | high for the content, moderate for the effect | HQ-E-0028, 0029, 0034, 0110, 0113 | A pep talk of short effect | A player is blamed or abandoned after an error costs an official match |
+| HQ-C-0009.v3 | For the reader, terms used against Kageyama in middle school are reversed in Hinata's favour at Karasuno. Restores the subject of v1; the comparison of tosses moves to HQ-C-0031 | low | HQ-E-0036, 0038 | Coincidence of common idiom | A further marked pairing of the terms |
+| HQ-C-0010.v4 | Hinata speaks of believing in the toss from V02 on; at V04 i0106 he uses 信用 (“trust, confidence”) of it for the first time found, in a denial; Nekomata infers 信頼 (“trust”) in it from his jump (V04 i0067). Neither of the pair states trust in the other as a person | high as attributed | HQ-E-0067, 0076, 0109 | They express a stronger bond by what they do | A statement of trust in the person by either |
+| HQ-C-0012.v4 | What has changed in Kageyama is that a hitter's wish counts in judging his toss, for Hinata, Azumane and Tsukishima. His tone, his command and his difficulty in approaching others persist | high for the conduct, moderate for the standard | HQ-E-0022, 0037, 0095, 0118 | He perfects a craft and uses hitters as its measure | A match in which a hitter's wish makes the toss worse |
+| HQ-C-0013.v3 | A poor reception makes the pair's attack riskier and removes it when Kageyama cannot play the second ball. When he reaches the ball the attack has usually succeeded in the cases drawn (V03 i0117–i0119; V04 i0058–i0059; V05 i0182) and has failed once (V02 i0104–i0105) | moderate | HQ-E-0022, 0055, 0066, 0107 | The block's reading, not reception, decides; few cases | Regular failure, or regular success, from balls that he reaches |
+| HQ-C-0014.v5 | Sugawara accepts and recommends Kageyama as first setter and seeks every chance to play beside him; he prepares a quick with Hinata and contributes from the bench | high | HQ-E-0063, 0064, 0096, 0112 | Resignation in the form of generosity | He claims the first place again, or gives up playing |
+| HQ-C-0018.v3 | At V05 i0206 Hinata is surprised by pleasure in a point that he neither scored nor hit. Hitting remains his ordinary measure and the wish to hit persists | high as self-report | HQ-E-0102; V05 i0100–i0101 | Excitement at having deceived the block | Pleasure in the decoy's work after a lost point |
+| HQ-C-0026.v2 | “Attention” and “being on guard” link Ikejiri's thought in the first match of V05 with Kageyama's advice before the second. The echo explains the second match only in part: Date single Hinata out because of the first round, and follow him instead of the ball only after two freak quicks | high for the echo, low to moderate as explanation | HQ-E-0088, 0089, 0119, 0121 | A threat demonstrated in the match; a decoy works without fame, V02 i0114 | Opponents who follow him without the ball by reputation alone |
+| HQ-C-0031.v1 | Kageyama's fast tosses, which left hitters behind in middle school and at first failed with Hinata too, are hit at Karasuno once he fits them to the hitter. People in the story compare the two times from V01 on: Sugawara (V01 i0184; V02 i0056), Aoba Jōsai (V02 i0106, i0119–i0120) and, as a spectator of the old matches, a member of Date's staff (V05 i0179) | high for the comparisons, moderate for the cause | HQ-E-0094, 0120 | Hinata's speed and not the altered toss makes the difference | Kageyama himself compares, or the old hitters could hit the altered toss |
+| HQ-C-0032.v1 | A call for the ball informs both sides of the net. It may be answered and succeed, be answered and blocked, or be followed by a toss to another, in which case it can occupy the block. Once a silent presence is taken for a call (V04 i0164) | high for the cases, no development claimed | HQ-E-0048, 0052, 0083, 0097, 0100, 0111, 0114 | Shouting is normal in play; no intention to deceive is shown | A player says that he called in order to deceive |
+| HQ-C-0033.v1 | At Karasuno membership does not depend on success, and playing time does. The two principles are stated by different people and are not reconciled | high as attributed | HQ-E-0029, 0112, 0113; V05 i0037–i0038 | Ordinary practice of any school team | An official selection that sets the stronger aside, or an expulsion |
+| HQ-C-0034.v1 | After the March defeat, before the first-years join, Sawamura names two remedies, attack that does not lean on the ace and cover for him. Both are seen in V05, by means that he did not foresee. That his programme caused them is not shown | high for the correspondence, low for the cause | HQ-E-0108, 0116; V05 i0158, i0200, i0204 | Talent and Ukai's planning suffice; the pages of V05 do not recall the plan; Azumane is again the last hitter | A return to one hitter in a hard moment, or a page that recalls the plan |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0031 | HQ-C-0001 | REVISE: v4 to v5 | Old: four propositions under one heading. New: the cases of V01 and V03 only; the perceived call goes to HQ-C-0032 | V03 i0078; V05 i0157 |
+| HQ-R-0032 | HQ-C-0007 | DOWNGRADE: v1 to v2 | Old: attacks credited to one depend on several. New: a working question with exceptions | HQ-E-0117 |
+| HQ-R-0033 | HQ-C-0008 | REVISE: v1 to v2 | Old: belonging independent of performance. New: ally, not selection; repairs an existing confidence | HQ-E-0110, 0113 |
+| HQ-R-0034 | HQ-C-0009 | REJECT v2 as a version; v3 restores the subject of v1 at low confidence | v2 had replaced expressions by tosses; that proposition is now HQ-C-0031 | HQ-E-0036, 0094 |
+| HQ-R-0035 | HQ-C-0010 | REVISE: v3 to v4 | Old: no earlier word for trust in the toss. New: 信じる from V02, 信用 first found in V04 | HQ-E-0109 |
+| HQ-R-0036 | HQ-C-0012 | REVISE: v3 to v4 | Old: a list of new conduct. New: the hitter's wish counts; tone and command persist | HQ-E-0118; V04 i0138 |
+| HQ-R-0037 | HQ-C-0014 | REVISE: v4 to v5 | Old: goes on competing. New: accepts the first setter and seeks chances to play | HQ-E-0112 |
+| HQ-R-0038 | HQ-C-0018 | REVISE: v2 to v3 | Old: pleasure without counting. New: pleasure measured against hitting | HQ-E-0102 |
+| HQ-R-0039 | HQ-C-0026 | DOWNGRADE: v1 to v2 | Old: moderate as organizing idea. New: low to moderate, a part of the explanation | HQ-E-0119, 0121 |
+| HQ-R-0040 | HQ-C-0002.v4 to 0006.v1, 0011.v3, 0015.v1, 0016.v1, 0017.v2, 0019.v1 to 0025.v2, 0027.v1 to 0030.v1, each in its current version | PRESERVE | Unchanged; tested on the pages listed in section 1 of the checkpoint or, where no page was reopened, against the readings. The STRENGTHEN given to HQ-C-0003 in HQ-R-0028 is withdrawn: V05 i0054 is later than the order of events that the claim asserts | HQ-E-0115 for 0002 |
+| HQ-R-0041 | Erratum to [V05 reading](../readings/HQ_COL_V05_READING.md), section 9, entry HQ-C-0002 | PLAIN SLIP, corrected in version 1.1 | Old: “Both can be stopped by Aone (`i0163`, `i0196`).” New: “The ordinary quick can be stopped by Aone (`i0163`, `i0196`); the freak quick he has only touched (`i0191`).” | HQ-E-0115 |
+| HQ-R-0042 | Erratum to [V04 reading](../readings/HQ_COL_V04_READING.md), section 4.6, on V04 i0106 | QUALIFICATION; reading unchanged | “No earlier use by him of a word for trust in the toss is recorded” holds for 信頼 and 信用 of the toss, not for 信じる | HQ-E-0109 |
+| HQ-R-0043 | HQ-C-0013 | REVISE: v2 to v3 | Old: prevented only if Kageyama cannot reach the ball. New: riskier in general, removed when he cannot play it. The failure at V02 i0104–i0105 is of the kind that v2 named as its own falsifier | HQ-E-0022 |
+| HQ-R-0044 | Erratum to [V05 reading](../readings/HQ_COL_V05_READING.md), sections 4.7 and 9, on V05 i0179 | QUALIFICATION; reading unchanged | The comparison with middle school is not made there for the first time, and “nobody at Karasuno does” is mistaken: Sugawara makes it at V01 i0184 and V02 i0056, Aoba Jōsai at V02 i0106 and i0119–i0120 | HQ-E-0120 |
+| HQ-R-0045 | Erratum to [V05 reading](../readings/HQ_COL_V05_READING.md), section 3.2 | PLAIN SLIP, corrected in version 1.1 | Old: “Nor is his the last word. That goes to Hinata, who did not hit the last ball.” New: “Nor does the talk about the point end with him; it ends with Hinata, who did not hit the last ball (`i0206–i0207`).” The last balloons of the volume are Ukai's (i0207), as section 4.8 says | V05 i0205–i0207 |
+
+Settled or historical, no longer in the root view: HQ-C-0001, 0004, 0006, 0009, 0015, 0016, 0019, 0020, 0023, 0024, 0025, 0027, 0029 and 0030.
+
+### Disputes and forecasts
+
+HQ-D-0001 to HQ-D-0003, HQ-D-0005, HQ-D-0006 and HQ-D-0008 remain OPEN; no reopened page resolves them. No forecast was frozen at this checkpoint.

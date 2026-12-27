@@ -350,3 +350,17 @@ HQ-G-0016 is refined: the limit concerns another match, not another attempt with
 | HQ-CD-0024 | Why is there no block before Azumane at i0202–i0204? | Oiwake's order; Hinata's run and call; fatigue or lateness after the first block | Contributory; weight of the order moderate |
 
 HQ-CD-0002, HQ-CD-0005, HQ-CD-0014: scoped no change.
+
+## Checkpoint 01
+
+Arguments are in [checkpoint 01](../checkpoints/HQ_CP01.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0021 | Karasuno's club | Everyone on this side of the net is an ally; the stronger plays | Tanaka for the first, Nishinoya and Ukai for the second | V02 i0100–i0101; V04 i0030, i0097 |
+
+| ID | Question | Proposed causes | Relation and limits |
+|---|---|---|---|
+| HQ-CD-0025 | Why can Karasuno divide Date's block in V05 when they could not in March? | Sawamura's programme of attack and cover (V03 i0101); Kageyama and Hinata; Ukai's plan after Nekoma (V05 i0033–i0034); Oiwake's order (V05 i0184–i0185) | Contributory; talent and plan better attested than the programme; none shown to be sufficient |
+
+Rally counts, knowledge rows and time rows: scoped no change. Whether Sawamura knew of the dawn practice in V01 (HQ-K-0010) was tested on V01 i0134–i0135 and stays UNRESOLVED.

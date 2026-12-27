@@ -199,3 +199,15 @@ Arguments are in the [volume reading](../readings/HQ_COL_V05_READING.md); sectio
 | HQ-VX-0031 | i0039–i0041, i0157, i0202 | The banner 飛べ (“fly”), found, hung, then beside Azumane's back-row hits | New; may simply mark the gallery | 4.2, 7 |
 
 No modality debt.
+
+## Checkpoint 01
+
+Arguments are in [checkpoint 01](../checkpoints/HQ_CP01.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0032 | V02 i0156; V03 i0108–i0109; V05 i0204 | A ground of a single colour behind a decisive hit; crimson at V05 i0204, not recorded before | A violet ground behind a serve that is received, V05 i0156; the ground does not by itself mark a turning point | 5 |
+| HQ-VX-0033 | V03 i0044–i0045; V05 i0203 | HQ-VX-0029: Hinata's words about the view are reprinted beside Azumane's face | Azumane had already scored without the view, V05 i0160 | 5 |
+| HQ-VX-0034 | V01 i0178; V05 i0118 | HQ-VF-0006: lettering without a tail over the backs of Hinata and Kageyama, first a wish to stand on the court, then the fact | Not marked as a quotation; whose voice is open (HQ-D-0001) | 4 |
+
+Kenma's eyes were reopened at V04 i0060–i0065: white highlights, no reflected figure. The reflection in a pupil therefore remains limited to Kageyama (V01, V02) and Hinata (V05 i0126). Crosshair, crows and frames carry no fixed meaning; section 5 of the checkpoint discusses the first two.

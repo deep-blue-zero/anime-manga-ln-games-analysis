@@ -2,7 +2,7 @@
 title: "Haikyu!! — Source and Paratext Register"
 artifact_id: HQ_SOURCE_REGISTER
 artifact_type: source_paratext_register
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -27,10 +27,10 @@ Identity is VERIFIED for all 47 witnesses. Admission is AUTHORIZED_NOT_ADMITTED 
 | Local witness key | Reported unit | Source lane |
 |---|---|---|
 | HQ-COL-V01 | Main colour V01 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0001`) |
-| HQ-COL-V02 | Main colour V02 | Main candidate |
-| HQ-COL-V03 | Main colour V03 | Main candidate |
-| HQ-COL-V04 | Main colour V04 | Main candidate |
-| HQ-COL-V05 | Main colour V05 | Main candidate |
+| HQ-COL-V02 | Main colour V02 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0002`) |
+| HQ-COL-V03 | Main colour V03 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0003`) |
+| HQ-COL-V04 | Main colour V04 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0004`) |
+| HQ-COL-V05 | Main colour V05 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0005`) |
 | HQ-COL-V06 | Main colour V06 | Main candidate |
 | HQ-COL-V07 | Main colour V07 | Main candidate |
 | HQ-COL-V08 | Main colour V08 | Main candidate |
@@ -177,3 +177,4 @@ The source custodian proposes identity corrections; one series integrator owns t
 | HQ-SH-005 | 2026-12-26 | Volume 03 inspected and integrated under `HQ-TX-0003` | Page rows HQ-PG-0024 to HQ-PG-0035 in the V01–V05 partition |
 | HQ-SH-006 | 2026-12-26 | Volume 04 inspected and integrated under `HQ-TX-0004` | Page rows HQ-PG-0036 to HQ-PG-0048 in the V01–V05 partition |
 | HQ-SH-007 | 2026-12-26 | Volume 05 inspected and integrated under `HQ-TX-0005` | Page rows HQ-PG-0049 to HQ-PG-0060 in the V01–V05 partition |
+| HQ-SH-008 | 2026-12-26 | Checkpoint 01 (`HQ-CP-01`) | Witness key brought into line with `HQ-TX-0002` to `HQ-TX-0005`; no change of mapping, component or legibility |
