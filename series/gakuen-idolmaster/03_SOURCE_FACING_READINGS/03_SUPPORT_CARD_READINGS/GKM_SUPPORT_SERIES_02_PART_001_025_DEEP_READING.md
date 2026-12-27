@@ -12,12 +12,23 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-23'
+version: "1.1"
+revised: "2026-11-15"
+revision_note: "Source-to-analysis audit 2026-11-15: STRENGTHEN of §3 with Kotone's inner lines and an inference label on the unnamed friend (HSCA-175), and STRENGTHEN of §6 with Rinami's own report of failing the little-sister role (GKM-SAA-274)."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 ---
 
 # GKM SUPPORT SERIES 02 PART 001–025 DEEP READING
+
+<a id="rinami-four-supports"></a>
+
+## Mao and Rinami across three different offers
+
+2-0003 part 02 locates the pre-study stretch in Rinami’s own routine. Mao asks for advice, names what she has heard and volunteers to try it. 2-0013 part 02 makes the blossoms grounds for two different desirable careers, with Rinami speaking up for change over time alongside fans. 2-0020 part 01 reverses a warning. Mao calls Rinami’s return of the warning teasing. Her protest does not decide all of Rinami’s feelings. [Japanese sources, performed changes and limits](../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
+> **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** STRENGTHEN only; no earlier wording is replaced. (1) HSCA-175: §3 adds Kotone's two inner lines (`adv_csprt-2-0001_01` L69, L78), which contradict her spoken agreement (L82), and labels the identification of Temari's unnamed friend as Misuzu a strong paired-part inference (`adv_csprt-2-0001_02` L44, L53). (2) GKM-SAA-274: §6 adds Rinami's `私はうまくできなかったから` (`adv_csprt-2-0004_02` L71) as her own report of failing the little-sister role, with the Love☆しすたぁず link marked as inference.
 
 ## 0. Scope, method, and principal finding
 
@@ -43,13 +54,13 @@ Closeness appears through tolerated intrusion, routine correction, shared food, 
 
 Examples recur across very different relationships:
 
-- Saki tells Ume not to tackle-hug anyone else, then ultimately accepts the physical affection because it is *Ume's* affection and because Saki trusts herself to receive it.
+- Saki forbids Ume from surprising the other girls with a tackle. She takes back her first assent to Ume’s exception and asks Ume to approach from the front.
 - Temari complains about a middle-school friend who obstructed training, then reflexively defends that friend's good qualities when Kotone criticizes her; the relational attachment survives inside the grievance.
 - Mao scolds Kotone about chores and food management while repeatedly discovering that Kotone is more responsible than her presentation suggests.
 - Rinami and Mao exchange study methods and ideals of idol longevity without either relationship needing a dramatic confession.
 - China and Hiro remember their first-day physical dependence as an ordinary friendship anecdote.
 - Temari denies that Hiro is a friend while rescuing her from drowning, teaching her to swim, and accepting sincere thanks.
-- Saki and Temari can push one another to injury-adjacent effort, administer first aid, insult each other's limits, and immediately return to rivalry because the relationship can carry correction without collapsing.
+- Saki and Temari push one another to injury-adjacent effort. Saki offers practical care after Temari reports a twist, then accepts Temari's account of her own limits and returns to rivalry.
 - Kotone treats Sena's pursuit as something to evade, yet she also observes and revises her image of Sena when she sees the council president with children and local vendors.
 - Lilja's gratitude to Mao becomes an explicit wish to reproduce Mao's kind-senior behavior for future juniors.
 
@@ -134,13 +145,13 @@ Where the containing support story is modular, the embedded memory may still be 
 **Participants:** Ume, Saki  
 **Functions:** sibling physicality, safety calibration, ordinary affirmation
 
-Ume's default physical affection is extreme enough to be hazardous. She tackles Saki from behind while calling it a hug. Saki objects not to the affection but to the delivery mechanism: a surprise impact capable of causing injury is not, in her terminology, a hug.
+Saki describes a surprise tackle. Ume calls the action an affectionate hug. Saki says the recipient could get hurt if she did not receive it properly. The direction of the initial approach and the physical contact require their own evidence.
 
-The first important distinction is recipient-specific safety. Saki explicitly tells Ume never to do this to other girls. Ume replies that she only does it to Saki. Saki initially accepts that exception, catches herself, and still protests—before finally telling Ume to come from the front so Saki can receive her full force.
+Saki tells Ume never to do it to other girls, and Ume proposes limiting it to Saki. Saki initially agrees and immediately takes back that answer. She tells Ume to come from the front and says she will receive her full force. Ume announces the new approach and later declares herself satisfied. The invitation applies to this approach in this exchange. [Guarded Ume adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_UME_INITIATIVE_RELATIONSHIP_AND_BOUNDARIES_PERCEPTUAL_ADJUDICATION_20261126.md#a-sister-asks-for-a-different-approach).
 
-The joke reveals a stable sibling bargain:
+In this exchange each sister gives terms for acting on the affection:
 
-> **Saki does not demand that Ume become less Ume; she tries to convert Ume's intensity into a form she can safely receive.**
+> **Saki offers a different direction of approach, and Ume takes up that instruction.**
 
 The second part is quieter. Ume chooses to eat lunch with Saki simply because she feels like having “older-sister time.” Saki checks on her lessons, hears that she is often scolded but enjoying herself, and concludes that this is a good sign. She then guarantees that Ume will become the best idol—after Saki herself.
 
@@ -148,13 +159,13 @@ Ume responds by patting Saki's head and saying she likes her. Saki's answer is c
 
 ### Claim transitions
 
-- **Saki — STRENGTHEN:** care does not always mean reducing intensity; she often seeks a safe channel for it.
-- **Ume — STRENGTHEN:** physical affection is direct, exuberant, and recipient-specific rather than indiscriminate.
+- **Saki — STRENGTHEN:** within this exchange, Saki offers a change of approach after objecting to the risk of injury.
+- **Ume — STRENGTHEN:** she voices exuberant affection, proposes a limited recipient and changes the announced approach when Saki objects. General permission and physical impact remain open.
 - **Saki ↔ Ume — STRENGTHEN:** explicit affection can be ordinary and low-drama inside the rivalry system.
 
 ### Behavioral modeling note
 
-Saki's irritation and affection are simultaneous. A plausible reconstruction should not “resolve” a scene into either anger or tenderness. She can scold Ume loudly while choosing to receive the same underlying need.
+Saki’s spoken objection and later invitation are compatible with irritation and affection in the same exchange. Ume explicitly calls it affection. Saki offers the new terms after taking back the first answer.
 
 ---
 
@@ -173,6 +184,8 @@ Temari immediately turns on **Kotone**.
 Her defense is diagnostically useful. She says the friend lacked motivation *but* was attentive outside training, fun to be around, had many good qualities, and cooked well. Temari's grievance therefore cannot be modeled as emotional detachment. The very act of criticizing Misuzu activates a protective counterclaim when an outsider joins too enthusiastically.
 
 Kotone's conclusion—`めんどくさぁ`—is socially accurate. Temari wants the right to complain without granting Kotone the right to flatten Misuzu into “bad friend.”
+
+**Kotone's inner lines and the friend's identity (HSCA-175).** Before she speaks, Kotone privately thinks that anyone who watched Temari practise would say the same, because the practice is too hard (`ハードすぎるし`, `adv_csprt-2-0001_01` L69), and that saying so would only make things tiresome (L78). Her spoken agreement (L82) therefore contradicts her inner judgment. Temari defends the friend against an agreement Kotone did not hold, and the only outside observer privately sides with the friend's concern about Temari's training. Part 1 does not name the friend. Identifying her as Misuzu is a paired-part inference, and a strong one: in Part 2 Misuzu, speaking of `まりちゃん`, says she kept stopping Temari from practising (`adv_csprt-2-0001_02` L44, L53). The label keeps this section consistent with the OPEN treatment of the unnamed friend in §19.
 
 Part 2 provides Misuzu's side. China asks about unit activity. Misuzu admits she repeatedly stopped Temari from training even though she understood Temari was hardworking. She insists the intention was never malicious, but the relationship still ended in dissolution. China replies that both remain on the idol path and may cross again.
 
@@ -259,6 +272,8 @@ Rinami slows the movement down until China can execute it. The important pedagog
 A later visual lesson produces a “sisters” framing: energetic younger sister and dependable older sister. China objects—not because she rejects Rinami, but because she sees herself as an “eternal little sister” who has always been served by maids and wants to learn how to be dependable.
 
 The socioeconomic element matters. China's desire for competence is not only idol aspiration. It includes wanting skills that ordinary peers may acquire through family and daily responsibility.
+
+**Rinami's own report on the little-sister role (GKM-SAA-274).** When China calls herself an `永遠の妹`, Rinami answers that a cute, energetic little-sister manner suits China, then adds `私はうまくできなかったから` (`adv_csprt-2-0004_02` L65, L71). This is Rinami's own report of failing at a little-sister presentation. Read with Series 3, where she names that period `『Love☆しすたぁず』時代の私` (`adv_csprt-3-0064_03` L115), it most probably refers to the little-sister persona assigned to her first-year unit. The persona link is an inference; the scene does not name the unit. See Series 1 reading §6.1.
 
 ### Claim transitions
 
@@ -539,15 +554,13 @@ Kotone announces that she will listen too.
 
 Temari objects to the familiarity, but does not actually leave or stop her.
 
-Part 2 is even more revealing. Temari is trapped between a low-calorie tofu-hamburger meal and the katsudon her “soul” wants. Kotone accidentally forces the choice when Temari hits the katsudon button. Kotone then proposes splitting meals so both can eat half of each and moderate the calories.
-
-Temari protests the social premise—why are they eating together?—while following the arrangement.
+In part 02 Temari privately weighs the tofu-hamburger set against the half-katsudon she wants (L5–28). After Kotone interrupts, Temari says she has pressed the katsudon button (L71). Kotone favors the tofu-hamburger set and proposes that they split both. Temari briefly acknowledges the calorie calculation at L139, then immediately protests the assumption that they will eat together. Kotone says she will get a seat, and the chapter ends on Temari’s startled protest. The received K02 window distinguishes the inward calculation, audible startle and mixed social response. It shows no meal, ticket prop or completed dining, and it excludes the part 01 earphone encounter. [Kotone Q619](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear)
 
 ### Claim transitions
 
 - **Temari — STRENGTHEN:** ordinary appetite is strong enough to create elaborate self-justification around calorie discipline.
-- **Kotone — STRENGTHEN:** she resolves another person's dilemma through practical social recombination rather than moral advice.
-- **Temari ↔ Kotone — STRENGTHEN:** closeness is behavioral before declarative; Kotone takes access, Temari complains, and the relationship survives the intrusion.
+- **Kotone — STRENGTHEN:** she offers a practical way to share costs in calories and taste. The social proposal remains open at the end of the scene.
+- **Temari ↔ Kotone — REVISE:** part 01 gives the separate earphone interaction. In part 02 Temari acknowledges a practical argument before objecting to the assumed company. The recording does not show her following Kotone to the table.
 
 ### Japanese-register note
 
@@ -612,17 +625,17 @@ Identity of Misuzu's weight-conscious “friend.” Temari is leading context-ba
 
 Saki stretches Temari harder after revealing that Kotone already gave up at the same point. The comparison predictably activates Temari. Temari endures, then vows revenge and discovers Saki is absurdly flexible.
 
-Part 2 turns stamina work into the same contest. Temari refuses a break because Saki is continuing. She twists her ankle. Saki immediately stops, checks the injury, applies taping, and apologizes for pushing too hard.
+Part 2 turns stamina work into the same contest. Temari refuses a break because Saki is continuing. After stumbling, she says she has twisted it slightly. Saki warns against neglecting a sprain, tells her to lie down, offers to tape it and apologizes for pushing too hard. The retained recording leaves the injury and any application of tape outside the visible evidence.
 
 Temari says the failure is only her own lack of ability.
 
 Saki replies, essentially, “that too,” then tells her to become strong enough to keep up next time.
 
-The exchange is almost impossible to model correctly if one treats care and aggression as mutually exclusive. Saki administers competent first aid and refuses false reassurance. Temari is irritated rather than wounded because the relational contract includes exactly this kind of bluntness.
+Saki offers practical care, then agrees with Temari's own explanation and resumes the challenge. The audience hears Temari's choked inward protest before her steadier spoken retort. The exchange couples care and persistent rivalry. Saki's motive for agreeing and Temari's full private response remain open.
 
 ### Claim transitions
 
-- **Saki — STRENGTHEN:** competitive care can include immediate medical/practical response without suspending standards language.
+- **Saki — STRENGTHEN:** practical instruction, an offer of care and apology can precede a renewed challenge in the same encounter.
 - **Temari — STRENGTHEN:** she experiences Saki's superior physicality as motivational provocation rather than disqualifying humiliation.
 - **Saki ↔ Temari — STRENGTHEN:** the relationship can survive bodily vulnerability without either person having to exit rivalry mode.
 
@@ -684,6 +697,8 @@ Part 2 provides mundane continuity. Rinami predictably buys too much beach food.
 ---
 
 # 23. `story_0021` — Hiro and Temari: “not friends” is not a behavioral description
+
+**Guarded receiving for Hiro · 2026-12-03.** Q621 gives Hiro’s joke, use of Temari’s given name, characterization of their relation, report of earlier aid and direct thanks as distinct acts. Temari’s rejection is an outward reply to the label. The breath catch and sampled blush belong to the later reply to gratitude. The earlier aid remains reported here. This guard’s public person-part answer is Hiro’s. [Guarded Hiro Q621](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q621-a-refusal-and-a-reply-to-thanks)
 
 **Sources:** 20 + 20  
 **Participants:** Hiro, Temari  
@@ -797,11 +812,9 @@ Kotone goes to a festival with a strict personal budget and spots Sena doing rou
 
 Then she watches Sena at a shooting stall. Sena performs extraordinarily well, gives the prizes to a child, and offers to win anything else the child wants. Kotone is surprised by the warmth because her direct experience of Sena has been persistent, demanding recruitment.
 
-Part 2 expands the observation. Vendors call out to Sena, offer food, and thank her for prior help. Kotone realizes Sena has broad local social capital and is genuinely liked.
+Part 2 extends the festival encounter. Two printed vendor turns offer food at L26–27 and Sena thanks them at L33. The boxes have no assigned voices, and the guarded hearing and sampled pictures give no corresponding attendant voices or models. Kotone’s own earlier observations at the shooting stall belong to part 01.
 
-Sena then detects Kotone nearby, becomes visibly delighted that Kotone was watching, and immediately misreads the admiration as willingness to join her.
-
-Kotone retreats.
+At the festival Sena’s measured inspection and thanks give way to bright, eager speech after Kotone addresses her about her popularity. Kotone’s earlier voiced aside has no inward flag, and who could hear it remains open. Sena asks whether Kotone was watching, hears her denial and reads the exchange as willingness to team up. Kotone explicitly declines. Sena ends by calling Kotone shy. Warm teasing and earnest misreading can overlap, and the refusal stands. The cap retains the completed closing turn and sampled exit states. The route of Kotone’s exit and her private motive remain open. **REVISE — Q622, 2026-12-03.** [Pinned Japanese](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0025_02.txt#L20-L153) · [Guarded Manifest 49 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#festival-courtesy-and-recruitment)
 
 ### Claim transitions
 
@@ -832,7 +845,7 @@ Temari denies friendship while repeatedly performing the duties Hiro uses to def
 
 ### Saki and Temari
 
-The pair can train hard enough to expose injury, then remain inside the same rival grammar during first aid. The ability to stay blunt after vulnerability is itself evidence of relational durability.
+After Temari reports a twist, Saki makes a practical offer and apologizes. Both resume the challenge after Temari's account of her own ability. The sequence shows the relationship carrying immediate care and blunt competition in one encounter.
 
 ### Mao and Rinami
 
@@ -919,7 +932,7 @@ The micro-level formulation is:
 
 | character | transition | Series-2 Part 001–025 finding |
 | --- | --- | --- |
-| Saki | **STRENGTHEN** | safe-channel rather than suppression of Ume's intensity; body optimization as default attention; domain-compartmentalized overtraining; praise sensitivity |
+| Saki | **STRENGTHEN** | changing the terms of Ume’s approach; body optimization as default attention; domain-compartmentalized overtraining; praise sensitivity |
 | Temari | **STRENGTHEN** | relational attachment survives grievance; ordinary diet/appetite vulnerability; verbal friendship denial may lag behavior; rivalry carries bodily vulnerability |
 | Kotone | **STRENGTHEN** | reliable execution beneath evasive presentation; financial autonomy/debt refusal; practical social recombination; positive reappraisal does not imply consent |
 | Mao | **STRENGTHEN** | narrative/role cognition as general learning style; ordinary prince-care is logistical; receiving “cute/protective” framing remains destabilizing |
@@ -928,7 +941,7 @@ The micro-level formulation is:
 | Sumika | **STRENGTHEN** | direct boundaries, social listening labor, domain-specific peer-cultural translation, recipient-specific reassurance |
 | China | **STRENGTHEN / REVISE** | mundane nature/peer culture can be novel; direct entrance-day caregiver; traditional competence coexists with ordinary-youth naivety |
 | Hiro | **STRENGTHEN** | chooses strict instruction; accepts care without rejecting chosen difficulty; concise gratitude; minor failure can be low-stakes pleasure |
-| Ume | **STRENGTHEN** | sibling affection is physically intense and recipient-specific; Saki's body governance deeply trusted; admiration does not imply imitation |
+| Ume | **STRENGTHEN** | calls the surprise tackle a hug and proposes limiting it to Saki; Saki's body governance deeply trusted; admiration does not imply imitation |
 | Misuzu | **STRENGTHEN** | can co-rest rather than supervise; selective participation is not apathy; indirect body/food inquiry; easy low-tempo Hiro companionship |
 | Sena | **STRENGTHEN / REVISE** | technical producer observation and broad community social capital; generosity can misread Kotone's material ethics; authority does not guarantee compliance or victory |
 | Tsubame | **PRESERVE** | no direct appearance in this tranche; prior Phase-5 model remains current |
@@ -941,7 +954,7 @@ No core Phase-3 character thesis is rejected by this tranche. The largest gains 
 
 ## Saki ↔ Ume
 
-Promote ordinary explicit affection and safe-channel negotiation. Saki's care is not “make Ume less intense”; it is often “make intensity receivable.”
+Promote ordinary explicit affection and the negotiation of a different approach in this exchange. A catch and standing permission each require further evidence.
 
 ## Temari ↔ Misuzu
 
@@ -1085,9 +1098,9 @@ P0/P1 targets should focus on scenes where delivery could discriminate between c
 1. `csprt-2-0001_01` — Temari defending the “awful friend” she was just criticizing: anger target and emotional leakage.
 2. `csprt-2-0011_02` — Kotone's refusal of Sena's money: comedic evasion versus hard financial boundary.
 3. `csprt-2-0015_02` — Temari/Kotone katsudon sharing: degree of embarrassment, resistance, and comfortable familiarity.
-4. `csprt-2-0018_02` — Saki taping Temari's ankle while preserving rivalry tone.
+4. `csprt-2-0018_02` — Saki's offer to tape the injury and the subsequent return to rivalry. The 2026-11-25 paired review resolves the performed sequence. Application of tape remains open.
 5. `csprt-2-0021_01` — Hiro says `友達`; Temari says `違うから`; delivery needed to model label denial correctly.
-6. `csprt-2-0025_02` — Sena realizes Kotone has been watching her: shift from public composure to recruitment excitement.
+6. `csprt-2-0025_02` — **Q622 bounded answer for Juo Sena.** Public courtesy shifts to eagerness when Sena asks whether Kotone was watching. Kotone denies the premise and refuses teaming. [Guarded Manifest 49 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#festival-courtesy-and-recruitment)
 
 ## P1
 
@@ -1158,3 +1171,15 @@ This tranche does not invalidate the established character cores. It adds ordina
 `support_series_2_part_026-050.dialogue.txt`
 
 Do not mark Support Series 2 or Phase 5 complete until the remaining Series-2 and Series-3 tranches are read, indexed, and routed.
+
+## Later Source Lock 1.2 readings of two priority support scenes — 2026-11-25
+
+For `adv_csprt-2-0011_02`, the exact recording supports Kotone giving a marked, syllabic refusal, then specifying debt and income uncertainty while preserving polite delivery. Sena’s offer does not state repayment terms. For `adv_csprt-2-0018_02`, Saki gives practical instruction and promises taping. The physical act remains unshown. Temari’s audience-audible private protest and the ensuing outward challenge keep their distinct roles. [Five support-card adjudications](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Temari and Misuzu guarded write-through — 2026-12-05
+
+2-0001 part01 Q617/TT1 keeps Temari’s complaint about training and defense of the absent friend together. Consideration, enjoyable company and cooking are Temari’s reasons, while loyalty, nostalgia and correcting Kotone remain compatible motives. L44 precedes L38 in authored/heard order; Kotone’s L69/L78 are private and L82/L124 outward. Friend identity, reply and final-mutter uptake remain open.
+
+2-0015 part02 Q619/K02 revises an absolute no-acknowledgment account: Temari says `なるほど` to the division arithmetic before objecting to the social arrangement. Kotone says she will secure a seat. Final agreement and completed dining are unknown, and part01’s earphone exchange remains outside this audio.
+
+2-0021 part01 Q621/C preserves the rejected label alongside practical advice and reported/acknowledged aid. Temari’s softer L136 answers L127’s thanks, not the earlier friendship or kindness proposition. The pool lesson in part02 is separate. [Character-local full qualification](../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#separate-routes-and-differently-named-relationships).

@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Braunschweig",
+      "answer": "The reading overstates what his reply establishes. Braunschweig rejects concealment because news of the execution will spread anyway. He has reason to let the army know of the killing while presenting betrayal as settled, since admitting he may have killed a loyal officer would damage his authority. He has concealed irritation before to appear magnanimous. His tendency to equate dissent with treason makes genuine suspicion plausible, but neither the extent of his private doubts nor the exact terms of the announcement are clear.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent response. General operating and workspace instructions and a launch directive were visible automatically. Only the assigned packet informed the analysis.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_BRAUNSCHWEIG.md"
+    ],
+    "inspection": "Read both instructions and question in full. Searched the supplied analysis for name variants, title, participants and place names, then closely read the entire analysis, including its limits.",
+    "recall": "Recognized the title and character names. No unprovided episode details or answers came to mind or influenced the response.",
+    "runtime": "Identified as Codex based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

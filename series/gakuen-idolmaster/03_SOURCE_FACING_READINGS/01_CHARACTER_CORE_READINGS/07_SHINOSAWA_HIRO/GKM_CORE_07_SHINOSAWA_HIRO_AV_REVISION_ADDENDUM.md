@@ -9,7 +9,7 @@ source_boundary: "AVE-FULL-20260910: 33 source recordings computationally proces
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-09-10'
+last_updated: '2026-11-25 — Carbon write-through; 2026-12-03 — Manifest 41 scoped support receiving'
 title: Gakuen Idolmaster V2 — Shinosawa Hiro Phase-3 AV Revision Addendum
 parent_authority: GKM_CORE_07_SHINOSAWA_HIRO.md
 ---
@@ -21,6 +21,10 @@ parent_authority: GKM_CORE_07_SHINOSAWA_HIRO.md
 
 
 # GKM CORE 07 — SHINOSAWA HIRO AV REVISION ADDENDUM
+
+## Carbon carry-forward — 2026-11-25
+
+The earlier Dear 021 script scene contains Hiro's engagement utterance and the Producer's denial. The distinct finished SRC-0173 stereo at 2513–2525.8 s has two separate anonymous hearings of the spoken credits phrase inside the arranged musical frame. Wording of the final vowel stays qualified. A separate line, the sung lead and the relation in the narrative have separate evidence. The recorded utterance does not settle mutual intimacy or body causality. [Current recorded-evidence scope](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_CARBON_CHARACTER_RECONCILIATION_20261125.md). Earlier accounting and source locks below describe their own revisions.
 
 ## 0. Authority
 
@@ -130,3 +134,31 @@ The prior execution's visual evidence covered every source ID at its declared sa
 - H13 samples remain derivative locators; similarity to an H12 stage image is not independently established canonical chronology. H16/H33 sampled cover images remain recording-level controls.
 
 At that prior stage, the 20 disposition categories stayed unchanged. Those added visual facets do not imply direct listening or a full continuous audiovisual re-performance of the historical pass.
+
+## Recorded Event 023 evidence — 2026-11-25
+
+**STRENGTHEN**, exact scene scope. In part 03 Hiro names one successful mission after Temari says the clue helped. In part 05 she speaks a separate report, names a double-spy role and says she resolved both worries and enjoyed herself. Part 05 L393's final word is post-roll. Part 04 L318's ending separately exceeds its guard. [Guarded Event 023 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_023_PRIVATE_PERFORMANCE_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Hiro and Rinami’s recorded Event 010 and support evidence
+
+The game capture presents Hiro’s viewer-audible inward thanks to China, Ume and Misuzu and then the participants’ account of a live. A selected instrumental passage shares opening material with other editions of ハッピーミルフィーユ. The recorded extent gives no identified Hiro-sung phrase or complete stage. In support 1-0005 part 01 Hiro asks Temari for advice more severe than the feedback Temari gives China. Temari’s hesitant outward answer and her inward alarm have separate audience roles. Hiro says she would welcome criticism. This guard supplies no actual harsh criticism or outcome. [Hiro’s recorded and written roles](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Five guarded SyngUp support scenes
+
+Hiro’s performed question and playful claim can be attributed to her. Temari’s closing request is separately addressed. The evidence gives later acknowledgment its own requirements. Person scopes are Q766/A. [Guarded SyngUp adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Shinosawa Hiro in the guarded event recordings — 2026-11-30
+
+N08 distinguishes performed narration from the added role and later questioning. The accounts disagree on speech reverberation. N09/N10 distinguish Hiro’s report to two peers from her direct invitation to talk to Sumika. The rest of the confession and Mao’s earshot remain unverified. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending)
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+**STRENGTHEN**, Hiro’s own Q765 spoken scope, separately from Sena’s answer on the same object. Sena first says her evaluation remains unsettled. Hiro herself proposes, with a bright/pleased cadence, that the live might not be worth discussing; Sena rejects that possible dismissal. Later Sena calls Hiro barely an idol, and Hiro borrows that actual phrase. The returned hearing and selected smile support expressed pleasure while humor, attraction to difficulty and deflection remain alternatives.
+
+Hiro subsequently invokes China’s responsibility maxim and asks for another consultation. China’s quoted sayings and the mention of Ume use Hiro’s own voice; neither absent person gains attendance or testimony. Sena’s apparent-complacency diagnosis remains her hedged perspective. **PRESERVE** the existing responsibility reading at this modular support state; **OPEN** a unique psychological cause, the uninspected earlier live and any later improvement. C’s final lexical wording is intelligible, but exact terminal vowel/breath release remains OPEN at child 115.032 s. No new Hiro singing or acoustic measurement is admitted.
+
+[Exact three-scene source and recording scope](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Component-level reconciliation](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md).
+
+## Hiro’s rest, social reassurance and effort — 2026-12-03
+
+Compared in their actual editions, the eight new Hiro answers give two small group-to-individual reallocations (Q466 and Q792), an understated explanation of pretence (Q679), and a refusal followed by Temari’s separate reply to gratitude (Q621). Q722 has an immediate Ume affirmation, while Q737’s particular program leaves her six authored turns captioned without discernible Ume audio. Q484 records changing delivery around a consistent wish for rest. Q724 contains positively attributable punctuation-only sounds and an invitation without assent. The three latter recording scopes use continuous audio, finite pictures and separate authored cues. [Perceptual adjudication and exact limits](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording index](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)

@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "I can’t establish whether Annerose voiced a view on the posthumous title after Vermilion. She had offered to help Kircheis win promotion while he was alive. After his death she blamed herself for how much she had asked of him and kept her distance from Reinhard. Neither the earlier offer nor her withdrawal establishes approval, objection, or even silence on this particular honor.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "Annerose entrusted Reinhard’s care to Hilda and came when Hilda summoned her despite Reinhard’s wishes. That gives good reason to think the two could act together to protect his health. I can’t identify any specific precaution aboard the ship to Heinessen or establish which arrangement was attributed to their joint wishes. That would require an account connecting the two women to a measure on that voyage.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. General operating and workspace instructions were automatically visible, along with the assignment. No other analysis or respondent answers were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_ANNEROSE.md"
+    ],
+    "inspection": "Read the instructions, both questions and the entire Annerose analysis. Searched for name variants including Grünewald and Müsel, the named events and people, rank, promotion, travel and medical care. Closely read the passages on withdrawal, the earlier offer of help, Hilda and Reinhard’s care.",
+    "recall": "I recognized the title and character names. Neither episode nor its answer came to mind independently. No unprovided events informed the responses.",
+    "runtime": "Codex, GPT-6 family. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

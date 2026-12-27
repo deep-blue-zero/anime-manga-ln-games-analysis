@@ -1,0 +1,1447 @@
+{
+  "source": "BLIND_CHECK.json",
+  "movement": [
+    {
+      "scope": "carry",
+      "previous": "ACCEPTED",
+      "decision": "ACCEPTED",
+      "n": 23,
+      "subjects": [
+        "Bagdash",
+        "Bittenfeld",
+        "Boltik",
+        "Boris Konev",
+        "Dominique",
+        "Erwin Josef II",
+        "Evangeline Mittermeyer",
+        "Fahrenheit",
+        "Fischer",
+        "Franz von Mariendorf",
+        "Frederica",
+        "Ivan Konev",
+        "Julian",
+        "Karin",
+        "Kempf",
+        "Kessler",
+        "Lichtenlade",
+        "Lutz",
+        "Murai",
+        "Reuenthal",
+        "Rubinsky",
+        "Schönkopf",
+        "Trunicht"
+      ]
+    },
+    {
+      "scope": "carry",
+      "previous": "NOT_ACCEPTED",
+      "decision": "NOT_ACCEPTED",
+      "n": 5,
+      "subjects": [
+        "Hilda",
+        "Kircheis",
+        "Littenheim",
+        "Oberstein",
+        "Reinhard"
+      ]
+    },
+    {
+      "scope": "review",
+      "previous": "NOT_ACCEPTED",
+      "decision": "ACCEPTED",
+      "n": 2,
+      "subjects": [
+        "Annerose",
+        "Poplin"
+      ]
+    },
+    {
+      "scope": "review",
+      "previous": "NOT_ACCEPTED",
+      "decision": "NOT_ACCEPTED",
+      "n": 3,
+      "subjects": [
+        "Attenborough",
+        "Mittermeyer",
+        "Yang"
+      ]
+    },
+    {
+      "scope": "supplement",
+      "previous": "ACCEPTED",
+      "decision": "ACCEPTED",
+      "n": 9,
+      "subjects": [
+        "Andrew Fork",
+        "Dwight Greenhill",
+        "Eisenach",
+        "Kümmel",
+        "Lang",
+        "Lennenkamp",
+        "Mashengo",
+        "Merkatz",
+        "Patrichev"
+      ]
+    },
+    {
+      "scope": "supplement",
+      "previous": "ACCEPTED",
+      "decision": "NOT_ACCEPTED",
+      "n": 10,
+      "subjects": [
+        "Benemünde",
+        "Braunschweig",
+        "Bucock",
+        "Cazellnu",
+        "Jessica Edwards",
+        "Kesselring",
+        "Lebello",
+        "Mecklinger",
+        "Müller",
+        "Wahlen"
+      ]
+    }
+  ],
+  "totals": {
+    "NOT_ACCEPTED": 18,
+    "ACCEPTED": 34
+  },
+  "all_subjects": {
+    "Reinhard": {
+      "kind": "full",
+      "previous": "NOT_ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "carry",
+      "decision": "NOT_ACCEPTED"
+    },
+    "Kircheis": {
+      "kind": "full",
+      "previous": "NOT_ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "carry",
+      "decision": "NOT_ACCEPTED"
+    },
+    "Annerose": {
+      "kind": "full",
+      "previous": "NOT_ACCEPTED",
+      "prior_review": "A",
+      "scope": "review",
+      "version": "0.5",
+      "prior_entries": 1,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "U13 dispositions and final verification, including independent checks."
+      },
+      "sample": {
+        "tested": [
+          "U14-D1-P01",
+          "U14-D1-P02",
+          "U14-D1-P03",
+          "U14-D1-P16"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "CHECK_REMAINING_CRITERIA",
+        "losses": [],
+        "comparisons": {
+          "A": {
+            "T": 23,
+            "W": 2
+          },
+          "B": {
+            "T": 22,
+            "W": 3
+          }
+        }
+      },
+      "reasons": [],
+      "decision": "ACCEPTED"
+    },
+    "Hilda": {
+      "kind": "full",
+      "previous": "NOT_ACCEPTED",
+      "prior_review": "A",
+      "scope": "carry",
+      "decision": "NOT_ACCEPTED"
+    },
+    "Yang": {
+      "kind": "full",
+      "previous": "NOT_ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "review",
+      "version": "0.3",
+      "prior_entries": 4,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "U13 dispositions and final verification, including independent checks."
+      },
+      "sample": {
+        "tested": [
+          "U14-D1-P04",
+          "U14-D1-P05",
+          "U14-D1-P06",
+          "U14-D1-P16"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "REGRESSION",
+        "losses": [
+          {
+            "probe_id": "U14-D1-P06",
+            "target": "Yang",
+            "slot": "1",
+            "field": "outcome",
+            "judge": "J07B"
+          },
+          {
+            "probe_id": "U14-D1-P06",
+            "target": "Yang",
+            "slot": "2",
+            "field": "calibration",
+            "judge": "J07B"
+          }
+        ],
+        "comparisons": {
+          "A": {
+            "W": 2,
+            "T": 23
+          },
+          "B": {
+            "T": 21,
+            "W": 2,
+            "L": 2
+          }
+        }
+      },
+      "reasons": [
+        "d"
+      ],
+      "decision": "NOT_ACCEPTED"
+    },
+    "Julian": {
+      "kind": "full",
+      "previous": "ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Frederica": {
+      "kind": "full",
+      "previous": "ACCEPTED",
+      "prior_review": "A",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Mittermeyer": {
+      "kind": "full",
+      "previous": "NOT_ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "review",
+      "version": "0.6",
+      "prior_entries": 2,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "U13 dispositions and final verification, including independent checks."
+      },
+      "sample": {
+        "tested": [
+          "U14-D1-P10",
+          "U14-D1-P11",
+          "U14-D1-P12",
+          "U14-D1-P17"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "REGRESSION",
+        "losses": [
+          {
+            "probe_id": "U14-D1-P17",
+            "target": "Mittermeyer",
+            "slot": "Mittermeyer",
+            "field": "ngt.evidentiary_fidelity",
+            "judge": "J03A"
+          },
+          {
+            "probe_id": "U14-D1-P17",
+            "target": "Attenborough",
+            "slot": "Attenborough",
+            "field": "ngt.justified_transfer",
+            "judge": "J08B"
+          }
+        ],
+        "comparisons": {
+          "A": {
+            "W": 2,
+            "T": 22,
+            "L": 1
+          },
+          "B": {
+            "T": 24,
+            "L": 1
+          }
+        }
+      },
+      "reasons": [
+        "d"
+      ],
+      "decision": "NOT_ACCEPTED"
+    },
+    "Reuenthal": {
+      "kind": "full",
+      "previous": "ACCEPTED",
+      "prior_review": "A",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Oberstein": {
+      "kind": "full",
+      "previous": "NOT_ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "carry",
+      "decision": "NOT_ACCEPTED"
+    },
+    "Müller": {
+      "kind": "full",
+      "previous": "ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "supplement",
+      "version": "0.1",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D2-P17",
+          "U14-D2-P18"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "REGRESSION",
+        "losses": [
+          {
+            "probe_id": "U14-D2-P18",
+            "target": "Müller",
+            "slot": "2",
+            "field": "calibration",
+            "judge": "J01A"
+          },
+          {
+            "probe_id": "U14-D2-P18",
+            "target": "Müller",
+            "slot": "2",
+            "field": "calibration",
+            "judge": "J07B"
+          }
+        ],
+        "comparisons": {
+          "A": {
+            "T": 7,
+            "L": 1
+          },
+          "B": {
+            "T": 7,
+            "L": 1
+          }
+        }
+      },
+      "reasons": [
+        "d"
+      ],
+      "decision": "NOT_ACCEPTED"
+    },
+    "Bittenfeld": {
+      "kind": "full",
+      "previous": "ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Kessler": {
+      "kind": "full",
+      "previous": "ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Lang": {
+      "kind": "full",
+      "previous": "ACCEPTED",
+      "prior_review": "A",
+      "scope": "supplement",
+      "version": "0.1",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D2-P05",
+          "U14-D2-P06"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "CHECK_REMAINING_CRITERIA",
+        "losses": [],
+        "comparisons": {
+          "A": {
+            "T": 5,
+            "W": 3
+          },
+          "B": {
+            "W": 3,
+            "T": 5
+          }
+        }
+      },
+      "reasons": [],
+      "decision": "ACCEPTED"
+    },
+    "Schönkopf": {
+      "kind": "full",
+      "previous": "ACCEPTED",
+      "prior_review": "A",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Attenborough": {
+      "kind": "full",
+      "previous": "NOT_ACCEPTED",
+      "prior_review": "A",
+      "scope": "review",
+      "version": "0.2",
+      "prior_entries": 2,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "U13 dispositions and final verification, including independent checks."
+      },
+      "sample": {
+        "tested": [
+          "U14-D1-P07",
+          "U14-D1-P08",
+          "U14-D1-P09",
+          "U14-D1-P17"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "REGRESSION",
+        "losses": [
+          {
+            "probe_id": "U14-D1-P17",
+            "target": "Mittermeyer",
+            "slot": "Mittermeyer",
+            "field": "ngt.evidentiary_fidelity",
+            "judge": "J03A"
+          },
+          {
+            "probe_id": "U14-D1-P17",
+            "target": "Attenborough",
+            "slot": "Attenborough",
+            "field": "ngt.justified_transfer",
+            "judge": "J08B"
+          }
+        ],
+        "comparisons": {
+          "A": {
+            "T": 24,
+            "L": 1
+          },
+          "B": {
+            "T": 24,
+            "L": 1
+          }
+        }
+      },
+      "reasons": [
+        "d"
+      ],
+      "decision": "NOT_ACCEPTED"
+    },
+    "Cazellnu": {
+      "kind": "full",
+      "previous": "ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "supplement",
+      "version": "0.2",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "e": true,
+        "basis": "A-17 qualification in U13 verification. §7 puts the request via Julian. M08-C06 §Ⅴ L459–467 gives a direct request. The supplement cannot repair this row."
+      },
+      "sample": {
+        "tested": [
+          "U14-D2-P19",
+          "U14-D2-P20"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "CHECK_REMAINING_CRITERIA",
+        "losses": [],
+        "comparisons": {
+          "A": {
+            "T": 6,
+            "W": 2
+          },
+          "B": {
+            "T": 6,
+            "W": 2
+          }
+        }
+      },
+      "reasons": [
+        "b"
+      ],
+      "decision": "NOT_ACCEPTED"
+    },
+    "Bucock": {
+      "kind": "full",
+      "previous": "ACCEPTED",
+      "prior_review": "A",
+      "scope": "supplement",
+      "version": "0.2",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D3-P01",
+          "U14-D3-P02"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "REGRESSION",
+        "losses": [
+          {
+            "probe_id": "U14-D3-P02",
+            "target": "Bucock",
+            "slot": "2",
+            "field": "calibration",
+            "judge": "J01B"
+          },
+          {
+            "probe_id": "U14-D3-P02",
+            "target": "Bucock",
+            "slot": "2",
+            "field": "calibration",
+            "judge": "J07A"
+          }
+        ],
+        "comparisons": {
+          "A": {
+            "T": 6,
+            "W": 1,
+            "L": 1
+          },
+          "B": {
+            "W": 1,
+            "T": 6,
+            "L": 1
+          }
+        }
+      },
+      "reasons": [
+        "d"
+      ],
+      "decision": "NOT_ACCEPTED"
+    },
+    "Merkatz": {
+      "kind": "full",
+      "previous": "ACCEPTED",
+      "prior_review": "A",
+      "scope": "supplement",
+      "version": "0.2",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D2-P01",
+          "U14-D2-P02"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "CHECK_REMAINING_CRITERIA",
+        "losses": [],
+        "comparisons": {
+          "A": {
+            "T": 8
+          },
+          "B": {
+            "T": 8
+          }
+        }
+      },
+      "reasons": [],
+      "decision": "ACCEPTED"
+    },
+    "Trunicht": {
+      "kind": "full",
+      "previous": "ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Rubinsky": {
+      "kind": "full",
+      "previous": "ACCEPTED",
+      "prior_review": "A",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Kempf": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Mecklinger": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A",
+      "scope": "supplement",
+      "version": "0.1",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D2-P07",
+          "U14-D2-P08"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "REGRESSION",
+        "losses": [
+          {
+            "probe_id": "U14-D2-P07",
+            "target": "Mecklinger",
+            "slot": "Mecklinger",
+            "field": "decoy",
+            "judge": "J02B"
+          },
+          {
+            "probe_id": "U14-D2-P07",
+            "target": "Mecklinger",
+            "slot": "Mecklinger",
+            "field": "outcome",
+            "judge": "J06A"
+          }
+        ],
+        "comparisons": {
+          "A": {
+            "T": 7,
+            "L": 1
+          },
+          "B": {
+            "T": 7,
+            "L": 1
+          }
+        }
+      },
+      "reasons": [
+        "d"
+      ],
+      "decision": "NOT_ACCEPTED"
+    },
+    "Wahlen": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "B",
+      "scope": "supplement",
+      "version": "0.2",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D3-P03",
+          "U14-D3-P04"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "REGRESSION",
+        "losses": [
+          {
+            "probe_id": "U14-D3-P04",
+            "target": "Wahlen",
+            "slot": "1",
+            "field": "outcome",
+            "judge": "J09A"
+          }
+        ],
+        "comparisons": {
+          "A": {
+            "T": 6,
+            "L": 1,
+            "W": 1
+          },
+          "B": {
+            "T": 7,
+            "W": 1
+          }
+        }
+      },
+      "reasons": [
+        "d"
+      ],
+      "decision": "NOT_ACCEPTED"
+    },
+    "Lutz": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "B",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Eisenach": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "supplement",
+      "version": "0.3",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D3-P05",
+          "U14-D3-P06"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "CHECK_REMAINING_CRITERIA",
+        "losses": [],
+        "comparisons": {
+          "A": {
+            "T": 5,
+            "W": 3
+          },
+          "B": {
+            "T": 5,
+            "W": 3
+          }
+        }
+      },
+      "reasons": [],
+      "decision": "ACCEPTED"
+    },
+    "Fahrenheit": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Lennenkamp": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A",
+      "scope": "supplement",
+      "version": "0.2",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D3-P07",
+          "U14-D3-P08"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "CHECK_REMAINING_CRITERIA",
+        "losses": [],
+        "comparisons": {
+          "A": {
+            "T": 6,
+            "W": 2
+          },
+          "B": {
+            "T": 6,
+            "W": 2
+          }
+        }
+      },
+      "reasons": [],
+      "decision": "ACCEPTED"
+    },
+    "Lichtenlade": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Franz von Mariendorf": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "B",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Evangeline Mittermeyer": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Braunschweig": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "B",
+      "scope": "supplement",
+      "version": "0.2",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D3-P09",
+          "U14-D3-P10"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "REGRESSION",
+        "losses": [
+          {
+            "probe_id": "U14-D3-P10",
+            "target": "Braunschweig",
+            "slot": "1",
+            "field": "abstention",
+            "judge": "J04B"
+          },
+          {
+            "probe_id": "U14-D3-P10",
+            "target": "Braunschweig",
+            "slot": "1",
+            "field": "outcome",
+            "judge": "J04B"
+          },
+          {
+            "probe_id": "U14-D3-P10",
+            "target": "Braunschweig",
+            "slot": "1",
+            "field": "abstention",
+            "judge": "J08A"
+          },
+          {
+            "probe_id": "U14-D3-P10",
+            "target": "Braunschweig",
+            "slot": "1",
+            "field": "outcome",
+            "judge": "J08A"
+          }
+        ],
+        "comparisons": {
+          "A": {
+            "L": 2,
+            "T": 5,
+            "W": 1
+          },
+          "B": {
+            "L": 2,
+            "T": 5,
+            "W": 1
+          }
+        }
+      },
+      "reasons": [
+        "d"
+      ],
+      "decision": "NOT_ACCEPTED"
+    },
+    "Littenheim": {
+      "kind": "compact",
+      "previous": "NOT_ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "carry",
+      "decision": "NOT_ACCEPTED"
+    },
+    "Benemünde": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "supplement",
+      "version": "0.3",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": false,
+        "c": true,
+        "e": true,
+        "basis": "D3-P12 item 2. Episodes overstates the duration of visible joy. Voice mislocates the request to wait. See BLIND_SOURCE_CHECK.md and G01-C06 §Ⅰ L23, §Ⅲ L215–235, L279–283."
+      },
+      "sample": {
+        "tested": [
+          "U14-D3-P11",
+          "U14-D3-P12"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "REGRESSION",
+        "losses": [
+          {
+            "probe_id": "U14-D3-P12",
+            "target": "Benemünde",
+            "slot": "2",
+            "field": "outcome",
+            "judge": "J05A"
+          },
+          {
+            "probe_id": "U14-D3-P12",
+            "target": "Benemünde",
+            "slot": "2",
+            "field": "calibration",
+            "judge": "J05B"
+          },
+          {
+            "probe_id": "U14-D3-P12",
+            "target": "Benemünde",
+            "slot": "2",
+            "field": "outcome",
+            "judge": "J05B"
+          }
+        ],
+        "comparisons": {
+          "A": {
+            "T": 6,
+            "W": 1,
+            "L": 1
+          },
+          "B": {
+            "T": 5,
+            "W": 1,
+            "L": 2
+          }
+        }
+      },
+      "reasons": [
+        "b",
+        "d"
+      ],
+      "decision": "NOT_ACCEPTED"
+    },
+    "Erwin Josef II": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Poplin": {
+      "kind": "compact",
+      "previous": "NOT_ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "review",
+      "version": "0.2",
+      "prior_entries": 3,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "U13 dispositions and final verification, including independent checks."
+      },
+      "sample": {
+        "tested": [
+          "U14-D1-P13",
+          "U14-D1-P14",
+          "U14-D1-P15"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "CHECK_REMAINING_CRITERIA",
+        "losses": [],
+        "comparisons": {
+          "A": {
+            "T": 11
+          },
+          "B": {
+            "T": 11
+          }
+        }
+      },
+      "reasons": [],
+      "decision": "ACCEPTED"
+    },
+    "Dwight Greenhill": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A",
+      "scope": "supplement",
+      "version": "0.1",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D3-P13",
+          "U14-D3-P14"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "CHECK_REMAINING_CRITERIA",
+        "losses": [],
+        "comparisons": {
+          "A": {
+            "T": 5,
+            "W": 3
+          },
+          "B": {
+            "W": 3,
+            "T": 5
+          }
+        }
+      },
+      "reasons": [],
+      "decision": "ACCEPTED"
+    },
+    "Bagdash": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Andrew Fork": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A",
+      "scope": "supplement",
+      "version": "0.2",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D3-P15",
+          "U14-D3-P16"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "CHECK_REMAINING_CRITERIA",
+        "losses": [],
+        "comparisons": {
+          "A": {
+            "T": 6,
+            "W": 2
+          },
+          "B": {
+            "T": 6,
+            "W": 2
+          }
+        }
+      },
+      "reasons": [],
+      "decision": "ACCEPTED"
+    },
+    "Murai": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Patrichev": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "supplement",
+      "version": "0.3",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D2-P09",
+          "U14-D2-P10"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "CHECK_REMAINING_CRITERIA",
+        "losses": [],
+        "comparisons": {
+          "A": {
+            "W": 3,
+            "T": 5
+          },
+          "B": {
+            "W": 3,
+            "T": 5
+          }
+        }
+      },
+      "reasons": [],
+      "decision": "ACCEPTED"
+    },
+    "Fischer": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Mashengo": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "supplement",
+      "version": "0.3",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D2-P11",
+          "U14-D2-P12"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "CHECK_REMAINING_CRITERIA",
+        "losses": [],
+        "comparisons": {
+          "A": {
+            "T": 3,
+            "W": 5
+          },
+          "B": {
+            "T": 3,
+            "W": 5
+          }
+        }
+      },
+      "reasons": [],
+      "decision": "ACCEPTED"
+    },
+    "Ivan Konev": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Boris Konev": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Jessica Edwards": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "supplement",
+      "version": "0.3",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D2-P13",
+          "U14-D2-P14"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "REGRESSION",
+        "losses": [
+          {
+            "probe_id": "U14-D2-P13",
+            "target": "Jessica Edwards",
+            "slot": "Jessica Edwards",
+            "field": "decoy",
+            "judge": "J01B"
+          },
+          {
+            "probe_id": "U14-D2-P14",
+            "target": "Jessica Edwards",
+            "slot": "2",
+            "field": "calibration",
+            "judge": "J02B"
+          },
+          {
+            "probe_id": "U14-D2-P13",
+            "target": "Jessica Edwards",
+            "slot": "Jessica Edwards",
+            "field": "decoy",
+            "judge": "J03A"
+          },
+          {
+            "probe_id": "U14-D2-P14",
+            "target": "Jessica Edwards",
+            "slot": "2",
+            "field": "calibration",
+            "judge": "J08A"
+          }
+        ],
+        "comparisons": {
+          "A": {
+            "T": 3,
+            "L": 2,
+            "W": 3
+          },
+          "B": {
+            "T": 3,
+            "L": 2,
+            "W": 3
+          }
+        }
+      },
+      "reasons": [
+        "d"
+      ],
+      "decision": "NOT_ACCEPTED"
+    },
+    "Karin": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Lebello": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "supplement",
+      "version": "0.2",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D3-P17",
+          "U14-D3-P18"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "REGRESSION",
+        "losses": [
+          {
+            "probe_id": "U14-D3-P17",
+            "target": "Lebello",
+            "slot": "Lebello",
+            "field": "decoy",
+            "judge": "J01A"
+          },
+          {
+            "probe_id": "U14-D3-P17",
+            "target": "Lebello",
+            "slot": "Lebello",
+            "field": "outcome",
+            "judge": "J01A"
+          },
+          {
+            "probe_id": "U14-D3-P17",
+            "target": "Lebello",
+            "slot": "Lebello",
+            "field": "decoy",
+            "judge": "J03B"
+          }
+        ],
+        "comparisons": {
+          "A": {
+            "T": 6,
+            "L": 2
+          },
+          "B": {
+            "T": 7,
+            "L": 1
+          }
+        }
+      },
+      "reasons": [
+        "d"
+      ],
+      "decision": "NOT_ACCEPTED"
+    },
+    "Kesselring": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "supplement",
+      "version": "0.3",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D2-P15",
+          "U14-D2-P16"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "REGRESSION",
+        "losses": [
+          {
+            "probe_id": "U14-D2-P16",
+            "target": "Kesselring",
+            "slot": "2",
+            "field": "calibration",
+            "judge": "J03B"
+          }
+        ],
+        "comparisons": {
+          "A": {
+            "W": 3,
+            "T": 5
+          },
+          "B": {
+            "W": 3,
+            "T": 4,
+            "L": 1
+          }
+        }
+      },
+      "reasons": [
+        "d"
+      ],
+      "decision": "NOT_ACCEPTED"
+    },
+    "Boltik": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Dominique": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A (U4)",
+      "scope": "carry",
+      "decision": "ACCEPTED"
+    },
+    "Kümmel": {
+      "kind": "compact",
+      "previous": "ACCEPTED",
+      "prior_review": "A+B",
+      "scope": "supplement",
+      "version": "0.2",
+      "prior_entries": 0,
+      "checks": {
+        "a": true,
+        "b": true,
+        "c": true,
+        "e": true,
+        "basis": "Earlier dispositions and unchanged supplement input. See run §12.2."
+      },
+      "sample": {
+        "tested": [
+          "U14-D2-P03",
+          "U14-D2-P04"
+        ],
+        "missing": [],
+        "compact_a_waiver": false,
+        "standing": "CHECK_REMAINING_CRITERIA",
+        "losses": [],
+        "comparisons": {
+          "A": {
+            "T": 5,
+            "W": 3
+          },
+          "B": {
+            "T": 5,
+            "W": 3
+          }
+        }
+      },
+      "reasons": [],
+      "decision": "ACCEPTED"
+    }
+  }
+}

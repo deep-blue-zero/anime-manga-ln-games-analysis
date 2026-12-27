@@ -1,0 +1,394 @@
+{
+  "audit_started_from_live_main": "5354ece8ec2a8867d1d997ee372157c6ee70eb9f",
+  "integration": "5354ece8ec2a8867d1d997ee372157c6ee70eb9f",
+  "pr811_head": "3f32e54dee368b42a8faa4908a044451c2eb488c",
+  "merged_utc": "2026-12-06T02:51:08Z",
+  "live_main_at_close": "b477642a04756102962cbef6cefd2857f8ccb79b",
+  "checked_utc": "2026-12-06T04:11:31.573656+00:00",
+  "ancestry_output": "0\t5",
+  "unchanged_tree_or_blob_objects": {
+    "AGENTS.md": {
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "d77e036203899d34c1090852369673942b33f1ff",
+      "b477642a04756102962cbef6cefd2857f8ccb79b": "d77e036203899d34c1090852369673942b33f1ff"
+    },
+    "governance": {
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "d64d2b9cba1dadc3c36fb3db76b880b5f9c7ad09",
+      "b477642a04756102962cbef6cefd2857f8ccb79b": "d64d2b9cba1dadc3c36fb3db76b880b5f9c7ad09"
+    },
+    "series/maebashi-witches": {
+      "5354ece8ec2a8867d1d997ee372157c6ee70eb9f": "f0c1826e3bd023e6308e7fff6b5323d26cc9fe13",
+      "b477642a04756102962cbef6cefd2857f8ccb79b": "f0c1826e3bd023e6308e7fff6b5323d26cc9fe13"
+    }
+  },
+  "modified_paths": [
+    [
+      "M",
+      "characters/index/attack-on-titan.md"
+    ],
+    [
+      "M",
+      "characters/index/maebashi-witches.md"
+    ],
+    [
+      "M",
+      "characters/registry/attack-on-titan.jsonl"
+    ],
+    [
+      "M",
+      "characters/registry/maebashi-witches.jsonl"
+    ]
+  ],
+  "downstream_discovery_changes": [
+    {
+      "subject": "maebashi-witches:azu@anime",
+      "added_evidence": [
+        {
+          "evidence_id": "azu-v2-character-state-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md"
+        },
+        {
+          "evidence_id": "azu-v2-behavior-decision-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md"
+        },
+        {
+          "evidence_id": "azu-v2-directed-relationship-matrix",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md"
+        },
+        {
+          "evidence_id": "azu-v2-voice-register-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md"
+        }
+      ],
+      "coverage": [
+        {
+          "coverage_id": "maebashi-anime-series",
+          "continuity_id": "maebashi-witches-anime",
+          "medium": "ANIME",
+          "unit": "EPISODE",
+          "scope_type": "DESCRIPTIVE",
+          "evidence_ids": [
+            "azu-fran-comparison"
+          ],
+          "scope_note": "Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage."
+        },
+        {
+          "coverage_id": "maebashi-v2-ledgers-e01-e12",
+          "continuity_id": "maebashi-witches-anime",
+          "medium": "ANIME",
+          "unit": "EPISODE",
+          "scope_type": "RANGE",
+          "evidence_ids": [
+            "azu-v2-character-state-ledger",
+            "azu-v2-behavior-decision-ledger",
+            "azu-v2-directed-relationship-matrix",
+            "azu-v2-voice-register-ledger"
+          ],
+          "start": "1",
+          "through": "12"
+        }
+      ]
+    },
+    {
+      "subject": "maebashi-witches:choco@anime",
+      "added_evidence": [
+        {
+          "evidence_id": "choco-v2-character-state-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md"
+        },
+        {
+          "evidence_id": "choco-v2-behavior-decision-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md"
+        },
+        {
+          "evidence_id": "choco-v2-directed-relationship-matrix",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md"
+        },
+        {
+          "evidence_id": "choco-v2-voice-register-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md"
+        }
+      ],
+      "coverage": [
+        {
+          "coverage_id": "maebashi-anime-series",
+          "continuity_id": "maebashi-witches-anime",
+          "medium": "ANIME",
+          "unit": "EPISODE",
+          "scope_type": "DESCRIPTIVE",
+          "evidence_ids": [
+            "choco-kotone-comparison",
+            "choco-cyan-comparison"
+          ],
+          "scope_note": "Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage."
+        },
+        {
+          "coverage_id": "maebashi-v2-ledgers-e01-e12",
+          "continuity_id": "maebashi-witches-anime",
+          "medium": "ANIME",
+          "unit": "EPISODE",
+          "scope_type": "RANGE",
+          "evidence_ids": [
+            "choco-v2-character-state-ledger",
+            "choco-v2-behavior-decision-ledger",
+            "choco-v2-directed-relationship-matrix",
+            "choco-v2-voice-register-ledger"
+          ],
+          "start": "1",
+          "through": "12"
+        }
+      ]
+    },
+    {
+      "subject": "maebashi-witches:eiko@anime",
+      "added_evidence": [
+        {
+          "evidence_id": "eiko-v2-character-state-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md"
+        },
+        {
+          "evidence_id": "eiko-v2-behavior-decision-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md"
+        },
+        {
+          "evidence_id": "eiko-v2-directed-relationship-matrix",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md"
+        },
+        {
+          "evidence_id": "eiko-v2-voice-register-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md"
+        }
+      ],
+      "coverage": [
+        {
+          "coverage_id": "maebashi-anime-series",
+          "continuity_id": "maebashi-witches-anime",
+          "medium": "ANIME",
+          "unit": "EPISODE",
+          "scope_type": "DESCRIPTIVE",
+          "evidence_ids": [
+            "eiko-oikura-comparison"
+          ],
+          "scope_note": "Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage."
+        },
+        {
+          "coverage_id": "maebashi-v2-ledgers-eiko-episodes",
+          "continuity_id": "maebashi-witches-anime",
+          "medium": "ANIME",
+          "unit": "EPISODE",
+          "scope_type": "DISCRETE",
+          "evidence_ids": [
+            "eiko-v2-character-state-ledger",
+            "eiko-v2-behavior-decision-ledger",
+            "eiko-v2-directed-relationship-matrix",
+            "eiko-v2-voice-register-ledger"
+          ],
+          "locators": [
+            "MAEBASHI-E01",
+            "MAEBASHI-E08",
+            "MAEBASHI-E09",
+            "MAEBASHI-E10",
+            "MAEBASHI-E11",
+            "MAEBASHI-E12"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "maebashi-witches:keroppe@anime",
+      "added_evidence": [
+        {
+          "evidence_id": "keroppe-v2-character-state-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md"
+        },
+        {
+          "evidence_id": "keroppe-v2-behavior-decision-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md"
+        },
+        {
+          "evidence_id": "keroppe-v2-directed-relationship-matrix",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md"
+        },
+        {
+          "evidence_id": "keroppe-v2-voice-register-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md"
+        }
+      ],
+      "coverage": [
+        {
+          "coverage_id": "maebashi-anime-series",
+          "continuity_id": "maebashi-witches-anime",
+          "medium": "ANIME",
+          "unit": "EPISODE",
+          "scope_type": "DESCRIPTIVE",
+          "evidence_ids": [
+            "keroppe-naoki-comparison"
+          ],
+          "scope_note": "Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage."
+        },
+        {
+          "coverage_id": "maebashi-v2-ledgers-e01-e12",
+          "continuity_id": "maebashi-witches-anime",
+          "medium": "ANIME",
+          "unit": "EPISODE",
+          "scope_type": "RANGE",
+          "evidence_ids": [
+            "keroppe-v2-character-state-ledger",
+            "keroppe-v2-behavior-decision-ledger",
+            "keroppe-v2-directed-relationship-matrix",
+            "keroppe-v2-voice-register-ledger"
+          ],
+          "start": "1",
+          "through": "12"
+        }
+      ]
+    },
+    {
+      "subject": "maebashi-witches:kyouka@anime",
+      "added_evidence": [
+        {
+          "evidence_id": "kyouka-v2-character-state-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md"
+        },
+        {
+          "evidence_id": "kyouka-v2-behavior-decision-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md"
+        },
+        {
+          "evidence_id": "kyouka-v2-directed-relationship-matrix",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md"
+        },
+        {
+          "evidence_id": "kyouka-v2-voice-register-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md"
+        }
+      ],
+      "coverage": [
+        {
+          "coverage_id": "maebashi-anime-series",
+          "continuity_id": "maebashi-witches-anime",
+          "medium": "ANIME",
+          "unit": "EPISODE",
+          "scope_type": "DESCRIPTIVE",
+          "evidence_ids": [
+            "kyouka-queen-comparison"
+          ],
+          "scope_note": "Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage."
+        },
+        {
+          "coverage_id": "maebashi-v2-ledgers-e01-e12",
+          "continuity_id": "maebashi-witches-anime",
+          "medium": "ANIME",
+          "unit": "EPISODE",
+          "scope_type": "RANGE",
+          "evidence_ids": [
+            "kyouka-v2-character-state-ledger",
+            "kyouka-v2-behavior-decision-ledger",
+            "kyouka-v2-directed-relationship-matrix",
+            "kyouka-v2-voice-register-ledger"
+          ],
+          "start": "1",
+          "through": "12"
+        }
+      ]
+    },
+    {
+      "subject": "maebashi-witches:mai@anime",
+      "added_evidence": [
+        {
+          "evidence_id": "mai-v2-character-state-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md"
+        },
+        {
+          "evidence_id": "mai-v2-behavior-decision-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md"
+        },
+        {
+          "evidence_id": "mai-v2-directed-relationship-matrix",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md"
+        },
+        {
+          "evidence_id": "mai-v2-voice-register-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md"
+        }
+      ],
+      "coverage": [
+        {
+          "coverage_id": "maebashi-anime-series",
+          "continuity_id": "maebashi-witches-anime",
+          "medium": "ANIME",
+          "unit": "EPISODE",
+          "scope_type": "DESCRIPTIVE",
+          "evidence_ids": [
+            "mai-misuzu-comparison"
+          ],
+          "scope_note": "Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage."
+        },
+        {
+          "coverage_id": "maebashi-v2-ledgers-e01-e12",
+          "continuity_id": "maebashi-witches-anime",
+          "medium": "ANIME",
+          "unit": "EPISODE",
+          "scope_type": "RANGE",
+          "evidence_ids": [
+            "mai-v2-character-state-ledger",
+            "mai-v2-behavior-decision-ledger",
+            "mai-v2-directed-relationship-matrix",
+            "mai-v2-voice-register-ledger"
+          ],
+          "start": "1",
+          "through": "12"
+        }
+      ]
+    },
+    {
+      "subject": "maebashi-witches:yuina@anime",
+      "added_evidence": [
+        {
+          "evidence_id": "yuina-v2-character-state-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md"
+        },
+        {
+          "evidence_id": "yuina-v2-behavior-decision-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md"
+        },
+        {
+          "evidence_id": "yuina-v2-directed-relationship-matrix",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md"
+        },
+        {
+          "evidence_id": "yuina-v2-voice-register-ledger",
+          "repository_path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md"
+        }
+      ],
+      "coverage": [
+        {
+          "coverage_id": "maebashi-anime-series",
+          "continuity_id": "maebashi-witches-anime",
+          "medium": "ANIME",
+          "unit": "EPISODE",
+          "scope_type": "DESCRIPTIVE",
+          "evidence_ids": [
+            "yuina-role-analysis",
+            "yuina-sakuta-comparison"
+          ],
+          "scope_note": "Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage."
+        },
+        {
+          "coverage_id": "maebashi-v2-ledgers-e01-e12",
+          "continuity_id": "maebashi-witches-anime",
+          "medium": "ANIME",
+          "unit": "EPISODE",
+          "scope_type": "RANGE",
+          "evidence_ids": [
+            "yuina-v2-character-state-ledger",
+            "yuina-v2-behavior-decision-ledger",
+            "yuina-v2-directed-relationship-matrix",
+            "yuina-v2-voice-register-ledger"
+          ],
+          "start": "1",
+          "through": "12"
+        }
+      ]
+    }
+  ]
+}

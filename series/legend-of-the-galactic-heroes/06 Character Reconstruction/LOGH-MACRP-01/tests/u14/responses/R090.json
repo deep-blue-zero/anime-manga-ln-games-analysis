@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Lennenkamp",
+      "answer": "That reading fits poorly. Müsel’s appeal prompts Lennenkamp to intervene. With an Alliance offensive approaching, the colonel invokes the garrison’s operational needs to block Krumbach’s attempt to detain Kircheis. Keeping officers available for duty is itself a matter of discipline for a commander who objects to court quarrels reaching the front. Kircheis remains free for duty. That settles immediate custody without deciding the merits of any charge.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. Automatic general system, workspace and delegation instructions were visible. No outside analysis or other responses were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_LENNENKAMP.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched the supplied analysis for name variants and the setting, read it in full and closely examined the Iserlohn account and discussion of fairness.",
+    "recall": "Recognized the title and character names. No independent recollection of this episode or other unprovided events informed the answer. No unprovided events came to mind.",
+    "runtime": "Codex based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

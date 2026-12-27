@@ -3,7 +3,12 @@ title: "Yuru Camp Multi-Document Synthesis Architecture v1.0"
 series: "ゆるキャン△ / Yuru Camp△"
 document_type: "synthesis_architecture"
 version: "1.0"
-status: "proposed"
+artifact_type: synthesis_architecture
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+authority_metadata_reconciled: "2026-10-17"
 governing_method: "YURUCAMP_ANALYTICAL_METHOD_V1.md"
 ---
 
@@ -30,6 +35,8 @@ and:
 ---
 
 # 2. Directory architecture
+
+Historical design tree (the V18 endpoint was a planning horizon, not a publication or completion claim). The current Git root is `series/yuru-camp/`; primary objects, page images, and derived raw extractions remain on the external evidence plane and must not be committed. Current scope and publication gaps are routed by `../CURRENT_STATE_AND_CORPUS_MAP.md`.
 
 Recommended project tree:
 
@@ -167,6 +174,18 @@ Corrections should be logged.
 
 ---
 
+### Independent reading of ordinary practice
+
+For a newly authorized volume the principal reads the full Japanese tankobon in sequence, reconstructs the events and owns the integrated account. Give a second reader the actual pages in a fresh bounded context. Ask them to follow how someone learns a practice, gives help, chooses solitude or quietly changes who initiates. Return the actions, relevant Japanese forms of address or page rhythms, a competing explanation and locators. Preserve cases where a routine stays ordinary or an invitation has no larger consequence.
+
+A separate critical reader reopens the decisive pages and challenges every material finding of the reading, whatever its dimension: source attribution, locators, temporal boundaries, unsupported inferences, missing counterexamples, character-state errors, conflicting interpretations and information lost during integration. This includes testing whether a presumed change of competence or relationship exceeds the evidence. Distinguish dialogue, silent panels and the narrator's account. For a geography claim, apply the existing evidence layers before assigning a place to a character's experience. Withhold later volumes and the principal's hypotheses until the independent findings are recorded. Record prior exposure and replace a reader where it compromises prospective judgment.
+
+Retain actual assignments, access, horizon, material findings and challenges in the volume reading. The principal records reasons for adoption, qualification, rejection or deferral, links supported deltas to the existing longitudinal and revision homes, and closes only after semantic and coverage review. Existing extracted rows keep their recorded basis. Use `SUBSTANTIVE_ANALYSIS` for interpretive work, `DEEP_SYNTHESIS` for retrospective convergence, and escalate propagation-sensitive adjudication to `PREMIUM_QUALITY_FIRST`. Metadata checks can use `BOUNDED_STANDARD`. Verify page access independently of reasoning class. Hold acceptance when required independent or sensory coverage is unavailable.
+
+Before the queued retrospective specialist work proceeds, as the project's next entry into character or specialist synthesis under [initiation §10](../../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#10-existing-projects-and-grandfathering), the character state ledger records each assessed person's source horizon, individual qualification outcome and reasons, coverage gaps, next review trigger and portrait destination. Include concentrated, differentiated conduct by supporting people. Keep standalone individual portraits retrievable by the naming rule in §15. Document 04 remains the ensemble account; it does not discharge an individual obligation. Test the portrait alone for a usable understanding of the person, then check the account against diagnostic Japanese pages. Behavioral portability requires its own validation. Retrospective specialists use their frozen V19 inputs and declared evidence routes.
+
+[Source-reading configurations](../../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading) · [Individual monograph acceptance](../../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard)
+
 # 5. Phase 2 — Three-volume checkpoints
 
 After every three volumes, write a compact adversarial checkpoint:
@@ -194,6 +213,26 @@ These are analytical checkpoints, not final reader-facing essays.
 # 6. Phase 3 — Longitudinal ledger consolidation
 
 After the volume sequence is stable, consolidate the working ledgers.
+
+## 6.0 Bounded amendment — V01–V15_RETROSPECTIVE_LEDGER_BACKFILL
+
+Adopted 2026-10-17 under the owner's targeted continuation-readiness repair request. The original standalone-ledger deferral was intentional. Completed V01–V15 readings and five checkpoints already carry the working evidence. Agent handoff and the new character-reconstruction responsibility now justify advancing **core consolidation through V15**, before further sequential reading. This changes the production schedule, not the accepted source boundary or project generation.
+
+The existing V1 architecture is current governing authority; its legacy `proposed` label has been reconciled to `canonical`. The following operations remain distinct:
+
+1. **Prospective analysis:** frozen volume readings and checkpoints retain exactly the knowledge and uncertainty available at V03, V06, V09, V12, and V15. V13's canonical generation remains V1.2. This repair does not read V16 or authorize a V16–V19 run.
+2. **Retrospective evidence consolidation:** extract candidates from those canonical artifacts, preserve original formulations and first-support boundaries, then recheck selected Japanese scenes. A record's October audit date is not its narrative knowledge date. Later evidence must not be inserted into an earlier character state. Errors in frozen artifacts receive attributable errata/revision records; their bytes remain intact.
+3. **Later synthesis and reconstruction:** character/relationship monographs, thematic synthesis, and validated behavioral models remain later responsibilities. A ledger is evidence infrastructure, not a finished simulation or a global capability grade.
+
+The immediate standalone outputs in `04 Longitudinal Ledgers/` are the Character State, Relationship State, Japanese Voice, Camping Competence and Material Culture, and Primary Source Locator and Claim Revision ledgers, using the filenames in the design tree. The locator/revision ledger owns the common evidence-register schema, checkpoint-boundary matrix, verification counts, conflicts, and routing for the remaining five responsibilities. Do not duplicate evidence merely to populate ten files.
+
+Every substantive row identifies a stable ID, source boundary, source-image locator or explicit locator gap, canonical reading/checkpoint route, evidence class (DE/RP/IN/TH/CA), confidence/alternatives, and verification state. `ANALYSIS_EXTRACTED` means faithfully extracted, not independently source-checked; `PRIMARY_VERIFIED` applies only to the bounded observation actually inspected; `CONFLICT_REQUIRES_REVIEW` preserves unresolved attribution/contradiction; `UNVERIFIED` marks insufficient validation. A verified page does not automatically verify a recurrent pattern, motive, theme, absence across fifteen volumes, or a whole chapter.
+
+Exact Japanese quotations require direct image inspection and bounded excerpts. Reinspect surrounding scenes for attribution, facial expression, timing, dialect, competence limits, apparent contradictions, and major behavioral rules. Record what was actually viewed, including any contextual limit. Confidence is independent of verification status.
+
+The reconstruction specification is `YURUCAMP_CHARACTER_RECONSTRUCTION_SPEC.md`. It consumes these ledgers under explicit temporal, voice, competence, uncertainty, and counterexample controls. No global character index or capability record is authorized by this amendment. Remaining planned ledger classes stay recoverable in their exact embedded homes until a retrieval or analytical need warrants independent consolidation.
+
+Completion requires coherent V01–V15 coverage or named gaps, source identity reconciliation, current-state routing, link/authority validation, preserved historical hashes, and exact-head stable-branch publication. Partial batches must be labeled in progress and cannot claim repair completion.
 
 ## 6.1 Character State Ledger
 
@@ -650,6 +689,10 @@ Frameworks:
 
 `YURUCAMP_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V1.md`
 
+Individual portraits (paths relative to the series root):
+
+Documents 02 (Rin) and 03 (Nadeshiko) remain the existing individual portrait paths at their recorded boundaries. For a qualified subject without an existing portrait at the assessed boundary, use `05 Full-Series Synthesis/Individual Portraits/YURUCAMP_<CHARACTER_ID>_<BOUNDARY>_CHARACTER_MONOGRAPH.md`. Use the exact stable character-state-ledger ID (such as `YC-CHIAKI`) and a filesystem-safe key for the assessed source horizon (such as `V01_V19`), both recorded with the qualification. Route each subject and boundary to one current individual portrait, recording its actual path and separate self-containment and source-fidelity review references in the character state ledger. Do not create placeholders or renumber the synthesis documents.
+
 Final release:
 
 `Yuru_Camp_Definitive_Deep_Reading_v1`
@@ -729,6 +772,8 @@ Anime-only behavior should never be retroactively attributed to the manga.
 ---
 
 # 19. Final interpretive constraint
+
+Current-scope clarification — 2026-10-17: the eighteen-volume/six-checkpoint counts below preserve the original planning horizon. They are not a terminal boundary for the ongoing manga. The current-state map and current source inventory govern publication/acquisition scope (V19 is now published but unacquired). Reaching V18 would not by itself establish complete-series coverage or authorize final synthesis; a later authorized scope review must resolve that dependency.
 
 The architecture intentionally delays the final thematic document until after:
 

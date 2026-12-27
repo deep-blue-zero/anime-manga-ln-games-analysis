@@ -1,0 +1,187 @@
+{
+  "tested/LOGH_MACRP_01_MODEL_ANNEROSE.md": {
+    "source": "drafts/models/LOGH_MACRP_01_MODEL_ANNEROSE.md",
+    "commit": "963be474ccfbe3fd0d15af1882d6b73fab40cc8e",
+    "sha256": "e5b69d4e292ef8ae587b8470b275ac60ff3ad8d85f1cf2c4453b5fa21f68d75a"
+  },
+  "incoming/LOGH_MACRP_01_MODEL_ANNEROSE.md": {
+    "source": "drafts/models/LOGH_MACRP_01_MODEL_ANNEROSE.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "e5b69d4e292ef8ae587b8470b275ac60ff3ad8d85f1cf2c4453b5fa21f68d75a"
+  },
+  "tested/LOGH_MACRP_01_MODEL_YANG.md": {
+    "source": "drafts/models/LOGH_MACRP_01_MODEL_YANG.md",
+    "commit": "55e3b532d3964f75bb216cd44cc0a17a62117965",
+    "sha256": "cdc4a43908272fc8ff6904b2089b51a3484e6c024f08fd079e9130cc63505a99"
+  },
+  "incoming/LOGH_MACRP_01_MODEL_YANG.md": {
+    "source": "drafts/models/LOGH_MACRP_01_MODEL_YANG.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "afc7f7d71bc01e9b71486d62f7e224c87c841d15711f3cc4e560d030723fe7c2"
+  },
+  "tested/LOGH_MACRP_01_MODEL_ATTENBOROUGH.md": {
+    "source": "drafts/models/LOGH_MACRP_01_MODEL_ATTENBOROUGH.md",
+    "commit": "55e3b532d3964f75bb216cd44cc0a17a62117965",
+    "sha256": "2ce99968e0e9535004bcac518e6acf14b0afe4a866964a51533c6f0b3d1f8bc0"
+  },
+  "incoming/LOGH_MACRP_01_MODEL_ATTENBOROUGH.md": {
+    "source": "drafts/models/LOGH_MACRP_01_MODEL_ATTENBOROUGH.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "2ce99968e0e9535004bcac518e6acf14b0afe4a866964a51533c6f0b3d1f8bc0"
+  },
+  "tested/LOGH_MACRP_01_MODEL_MITTERMEYER.md": {
+    "source": "drafts/models/LOGH_MACRP_01_MODEL_MITTERMEYER.md",
+    "commit": "55e3b532d3964f75bb216cd44cc0a17a62117965",
+    "sha256": "4faf97518dc78d00fc6972985ff080380e50a9438ca14fbca926192bfc20d96f"
+  },
+  "incoming/LOGH_MACRP_01_MODEL_MITTERMEYER.md": {
+    "source": "drafts/models/LOGH_MACRP_01_MODEL_MITTERMEYER.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "ecfd81bc9e70e3b7639cedd03da61d384638136cd7b0046830ec95cb2ae0792c"
+  },
+  "tested/LOGH_MACRP_01_COMPACT_POPLIN.md": {
+    "source": "drafts/models/LOGH_MACRP_01_COMPACT_POPLIN.md",
+    "commit": "55e3b532d3964f75bb216cd44cc0a17a62117965",
+    "sha256": "9c6304e2946b1e374a2412235b97d8990c9a750611df0f63721c6bbf88ae7d63"
+  },
+  "incoming/LOGH_MACRP_01_COMPACT_POPLIN.md": {
+    "source": "drafts/models/LOGH_MACRP_01_COMPACT_POPLIN.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "9c6304e2946b1e374a2412235b97d8990c9a750611df0f63721c6bbf88ae7d63"
+  },
+  "findings/LOGH_MACRP_01_F_S01.md": {
+    "source": "findings/LOGH_MACRP_01_F_S01.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "5f27087479dbad2dda507ad2925a8547572f68324a9c76f27270681c69ce83a0"
+  },
+  "findings/LOGH_MACRP_01_F_S02.md": {
+    "source": "findings/LOGH_MACRP_01_F_S02.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "c7e09e6bea8fb73e3a74e0f9cbb9334271f183b260ad67c5d553883b796ca6ae"
+  },
+  "findings/LOGH_MACRP_01_F_S03.md": {
+    "source": "findings/LOGH_MACRP_01_F_S03.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "536028c460c92b8fdbda3ddf95c523c2de18e13dd0e18f6a73013708c7a62b8e"
+  },
+  "findings/LOGH_MACRP_01_F_S04.md": {
+    "source": "findings/LOGH_MACRP_01_F_S04.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "86131dc104d71bb2a78cb021c163f929e075c2bf4886281249b0bc90b21404d2"
+  },
+  "findings/LOGH_MACRP_01_F_S05.md": {
+    "source": "findings/LOGH_MACRP_01_F_S05.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "856278f46b633c0901167cf0d732ef4d701b78296bf303272ebf0141ca9eecb4"
+  },
+  "findings/LOGH_MACRP_01_F_S06.md": {
+    "source": "findings/LOGH_MACRP_01_F_S06.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "02e8967b0abca04496f242d07e31dd93b79df29339aeab1d49659399a64dc3d9"
+  },
+  "findings/LOGH_MACRP_01_F_S07.md": {
+    "source": "findings/LOGH_MACRP_01_F_S07.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "713e490761db5bf99a65a0fe879b8d96fbee822c6693592407ff834968baf2e7"
+  },
+  "findings/LOGH_MACRP_01_F_S08.md": {
+    "source": "findings/LOGH_MACRP_01_F_S08.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "c0b89577575d0457941257e5d4f709f2f64bd73071e0f6a52f5e49d6b67f71cd"
+  },
+  "findings/LOGH_MACRP_01_F_S09.md": {
+    "source": "findings/LOGH_MACRP_01_F_S09.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "c3e1088166583d176b3287d69c2eba3729c8627b9dc66217b9b8e9c8b1bc85c7"
+  },
+  "findings/LOGH_MACRP_01_F_S10.md": {
+    "source": "findings/LOGH_MACRP_01_F_S10.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "3653dea3704aeef3691f0841f167fbf87a1bb7020cb6de66f57aa17382732bcd"
+  },
+  "findings/LOGH_MACRP_01_F_S11.md": {
+    "source": "findings/LOGH_MACRP_01_F_S11.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "b8fd0483e8d0f8886e737753ff45e0b5be2ac7695cd34c5e50859455852cfc8e"
+  },
+  "findings/LOGH_MACRP_01_F_S12.md": {
+    "source": "findings/LOGH_MACRP_01_F_S12.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "181daf6b16654b89658dc4083e92f878c5e17a69fb8d353f2d24db6922254df3"
+  },
+  "findings/LOGH_MACRP_01_F_S13.md": {
+    "source": "findings/LOGH_MACRP_01_F_S13.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "94acf886e8126115bfc540bdf6a26c675007257123e5408b0852b0934705fb3b"
+  },
+  "registers/LOGH_MACRP_01_OCCURRENCE_REGISTER.md": {
+    "source": "registers/LOGH_MACRP_01_OCCURRENCE_REGISTER.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "31913886eda48da8f919e5b05fe324d624ae6b1aba5beb98eee83bff0cb8b28b"
+  },
+  "registers/LOGH_MACRP_01_RECONCILIATION_REGISTER.md": {
+    "source": "registers/LOGH_MACRP_01_RECONCILIATION_REGISTER.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "5d864c7815af572d15bb612c870fca96e556989ee0b7da5d64e4ca411109b3f9"
+  },
+  "drafts/LOGH_MACRP_01_DIRECTED_RELATIONSHIP_TABLE.md": {
+    "source": "drafts/LOGH_MACRP_01_DIRECTED_RELATIONSHIP_TABLE.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "e96b23f8d535e4c8641644734aaa7b2114faa965c2d16c102995ed7b4279e488"
+  },
+  "drafts/LOGH_MACRP_01_DISCRIMINATION_MATRIX.md": {
+    "source": "drafts/LOGH_MACRP_01_DISCRIMINATION_MATRIX.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "1295d842f31baff40ee7a5aea1a76387bc77f9853e851f96ab2f9d241060351b"
+  },
+  "drafts/LOGH_MACRP_01_JAPANESE_REGISTER_MATRICES.md": {
+    "source": "drafts/LOGH_MACRP_01_JAPANESE_REGISTER_MATRICES.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "44024033d5350958796e9bb31d791d9d34c45fc3377d995db8be85ddc25a2310"
+  },
+  "drafts/LOGH_MACRP_01_LOCATOR_AND_ATTRIBUTION_ERRATUM_REGISTER.md": {
+    "source": "drafts/LOGH_MACRP_01_LOCATOR_AND_ATTRIBUTION_ERRATUM_REGISTER.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "db8be0e8e14e8e6fa7e9bc8983272e2ed4a01a673e3e7a76ad67992194492019"
+  },
+  "packets/testing/JUDGE_COMMON.md": {
+    "source": "packets/testing/JUDGE_COMMON.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "e2bffbd32cef5518cc8c4ac52610b55f6f9457ecd5b767bb3f526d59cf1a37cf"
+  },
+  "packets/testing/RESPONDENT_COMMON.md": {
+    "source": "packets/testing/RESPONDENT_COMMON.md",
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "sha256": "675b0e708555ae490fd6ad3e0adcb6aed25acd4075fb4747ee3dc1baafd321ed"
+  },
+  "cases/P-025.json": {
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "source": "tests/ (ID selection)",
+    "sha256": "578cbd7d06a55f31f73a823ebf5287234cc656bc2e49859deda39b15938f1535"
+  },
+  "cases/P-032.json": {
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "source": "tests/ (ID selection)",
+    "sha256": "06ff18d8e8b1582c6c27987dcc7e50418b4dd1eb70db096e7f3d32711f63d37a"
+  },
+  "cases/P-090.json": {
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "source": "tests/ (ID selection)",
+    "sha256": "0d48315c269ddc36a7af56ad4a00ffd809d8c320c1c6e006fed974dd2f6af932"
+  },
+  "cases/P-095.json": {
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "source": "tests/ (ID selection)",
+    "sha256": "f04a998962c59f742ce354443eef9a2cf2a45c1512ef1fe0d6ea684d721a2447"
+  },
+  "cases/P-097.json": {
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "source": "tests/ (ID selection)",
+    "sha256": "dd4aeea8caf6592fb1fb111905c8eba512a8762a40f87efae4e55b2cf0dceea8"
+  },
+  "cases/U9-1-P09.json": {
+    "commit": "a9b0e2898970247eff3a6f18a02f211b5ab6eb5c",
+    "source": "tests/u9/ (ID selection)",
+    "sha256": "0f190de9d2247dca94fa3df804b02cd8f8c0dcde4ac616cc649b344b8233261f"
+  }
+}

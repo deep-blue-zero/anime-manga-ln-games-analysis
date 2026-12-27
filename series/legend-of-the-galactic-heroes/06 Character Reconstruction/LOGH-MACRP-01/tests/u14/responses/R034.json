@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Mashengo's loyalty and physical strength help explain why Yang chose him to accompany Julian to Fezzan. His tact in handling Marinesk also shows his value to Julian. The grounds for his promotion remain unknown. Nothing connects the decision to make him an ensign to those qualities or to any particular feat on the return journey.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "Mashengo laughs and raises a logical objection to Poplin's romance plot. His laughter suggests he is joining in the banter even as he questions how the story would work. A short, polite challenge fits his usual manner. The precise flaw he points out and his wording are uncertain.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic session and workspace instructions and the isolation assignment were visible. No other analytical context was consulted.",
+    "access": ["PACKET.md", "question.json", "material/LOGH_MACRP_01_COMPACT_MASHENGO.md"],
+    "inspection": "Read the packet, question and entire supplied character profile. Searched for Louis Mashengo, name variants, rank terms, Fezzan, Earth, Poplin and the exchange. Closely read the selection for Fezzan, conduct with Julian and Marinesk, and the voice and relationship passages.",
+    "recall": "Recognized the title and character names. No unprovided episode or answer came to mind or influenced the responses.",
+    "runtime": "Codex based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

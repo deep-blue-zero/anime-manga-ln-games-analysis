@@ -9,7 +9,7 @@ source_boundary: "AVE-FULL-20260910: 33 source recordings computationally proces
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-09-10'
+last_updated: '2026-09-10; 2026-12-03 — Manifest 41 scoped support receiving'
 title: Gakuen Idolmaster V2 — Shinosawa Hiro Music, MV, and Performance Close Reading
 parent_authority: GKM_HIRO_COMPLETE_AUDIOVISUAL_BASELINE.md
 ---
@@ -21,6 +21,8 @@ parent_authority: GKM_HIRO_COMPLETE_AUDIOVISUAL_BASELINE.md
 
 
 # SHINOSAWA HIRO — MUSIC, MV, AND PERFORMANCE CLOSE READING
+
+> **Current recording scopes — 2026-12-03.** Read the [character-local current reconciliation](GKM_HIRO_CARBON_CHARACTER_RECONCILIATION_20261125.md) for accepted edition and performance qualifications. The [three-scene support adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) adds only dialogue-score and reported-performance distinctions, with its own source/guard limits. Historical song metrics and release accounting below are unchanged.
 
 ## 0. Method
 
@@ -199,3 +201,11 @@ At that prior stage, the 20 disposition categories stayed unchanged. Those added
 ## Prior authorized execution audio-trial outcome
 
 The common [audio-model validation report](SUPPORTING_DATA/AUDIO_MODEL_REVIEW.md) records the local software/model trials. Even after input delivery was demonstrated, freeform models repeatedly confused Japanese spoken lines with song or other languages and supplied unsupported musical descriptions. Those auditory judgments were **rejected as evidence**, without selectively keeping convenient outputs. ASR has only a retrieval/alignment role checked against frozen A1 text and visible captions. It does not establish heard affect, musical form, or delivery quality. No acoustic disposition is upgraded, and the direct-listening dependency is not closed.
+
+## Manifest 41 dialogue-score dramaturgy — 2026-12-03
+
+Q765 is a spoken conversation with musical punctuation. Sena reports that Hiro’s earlier singing moved her while she judges the live barely viable; no part of that earlier singing is inspected here. The scene therefore adds Sena’s account of artistic impact and Hiro’s response to evaluation, not a new Hiro singing baseline, isolated timbre or confirmation of the existing musical-development model.
+
+The source schedules daily-001 to stop at L75 around the tentative council-support proposal and pretty-001 at L90 with Sena’s rejection of the scouting label. Native hearings report a bare interval and new piano/string backing; the roughly eleven-second estimate is listening, not metering. Hiro’s final lexical request remains intelligible while exact final vowel/breath release at child 115.032 s stays OPEN.
+
+[Source/recording identities, exact guards and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). Individual Gate E remains OPEN; Source Lock 1.2 rev88 is unchanged.

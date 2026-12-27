@@ -1,0 +1,734 @@
+[
+  {
+    "episode": "E01",
+    "mkv_duration_s": 1439.985,
+    "mkv_start_time_s": 0.0,
+    "video_start_time_s": 0.0,
+    "audio_start_time_s": 0.0,
+    "flac_duration_s": 1439.985488,
+    "mkv_minus_flac_dur_s": -0.0005,
+    "bundle_frame_count": 843,
+    "first_frame_ts": "0.250",
+    "last_frame_ts": "1437.520",
+    "abema_to_mkv_constant_offset_s": -0.153,
+    "abema_onset_mad_s": 0.018,
+    "abema_three_window_local_offsets_s": [
+      -0.16,
+      -0.174,
+      -0.145
+    ],
+    "abema_activity_f1_after": 0.899066,
+    "abema_drift_correction": "none required",
+    "mkv_to_bundle_clock_offset_s": 0.0,
+    "citation_clock": "source_mkv_and_bundle_aligned_timeline (0.000s origin)",
+    "navigation_tolerance_s": 0.5,
+    "distributed_cue_frame_anchors": [
+      {
+        "cue_index": 1,
+        "aligned_start_s": 18.57,
+        "aligned_end_s": 19.91,
+        "nearest_frame": "000011_silent-gap+shot-representative_00-00-18.250.jpg",
+        "nearest_frame_ts": "00-00-18.250"
+      },
+      {
+        "cue_index": 81,
+        "aligned_start_s": 302.68,
+        "aligned_end_s": 306.22,
+        "nearest_frame": "000271_subtitle-start+auto-visual-interval_00-04-59.750.jpg",
+        "nearest_frame_ts": "00-04-59.750"
+      },
+      {
+        "cue_index": 162,
+        "aligned_start_s": 616.03,
+        "aligned_end_s": 619.87,
+        "nearest_frame": "000579_shot-representative_00-10-16.450.jpg",
+        "nearest_frame_ts": "00-10-16.450"
+      },
+      {
+        "cue_index": 243,
+        "aligned_start_s": 1005.85,
+        "aligned_end_s": 1007.75,
+        "nearest_frame": "000897_subtitle-start_00-16-45.850.jpg",
+        "nearest_frame_ts": "00-16-45.850"
+      },
+      {
+        "cue_index": 323,
+        "aligned_start_s": 1348.0,
+        "aligned_end_s": 1350.27,
+        "nearest_frame": "001228_shot-change_00-22-26.513.jpg",
+        "nearest_frame_ts": "00-22-26.513"
+      }
+    ]
+  },
+  {
+    "episode": "E02",
+    "mkv_duration_s": 1440.125,
+    "mkv_start_time_s": 0.0,
+    "video_start_time_s": 0.0,
+    "audio_start_time_s": 0.0,
+    "flac_duration_s": 1440.124807,
+    "mkv_minus_flac_dur_s": 0.0002,
+    "bundle_frame_count": 827,
+    "first_frame_ts": "1.960",
+    "last_frame_ts": "1433.684",
+    "abema_to_mkv_constant_offset_s": -0.174,
+    "abema_onset_mad_s": 0.019,
+    "abema_three_window_local_offsets_s": [
+      -0.23,
+      -0.184,
+      -0.199
+    ],
+    "abema_activity_f1_after": 0.907282,
+    "abema_drift_correction": "none required",
+    "mkv_to_bundle_clock_offset_s": 0.0,
+    "citation_clock": "source_mkv_and_bundle_aligned_timeline (0.000s origin)",
+    "navigation_tolerance_s": 0.5,
+    "distributed_cue_frame_anchors": [
+      {
+        "cue_index": 1,
+        "aligned_start_s": 1.96,
+        "aligned_end_s": 5.63,
+        "nearest_frame": "000001_subtitle-start_00-00-01.960.jpg",
+        "nearest_frame_ts": "00-00-01.960"
+      },
+      {
+        "cue_index": 82,
+        "aligned_start_s": 382.68,
+        "aligned_end_s": 384.82,
+        "nearest_frame": "000402_subtitle-start_00-06-22.680.jpg",
+        "nearest_frame_ts": "00-06-22.680"
+      },
+      {
+        "cue_index": 164,
+        "aligned_start_s": 607.23,
+        "aligned_end_s": 608.6,
+        "nearest_frame": "000602_subtitle-start_00-10-07.230.jpg",
+        "nearest_frame_ts": "00-10-07.230"
+      },
+      {
+        "cue_index": 246,
+        "aligned_start_s": 949.54,
+        "aligned_end_s": 951.44,
+        "nearest_frame": "000949_subtitle-start_00-15-49.540.jpg",
+        "nearest_frame_ts": "00-15-49.540"
+      },
+      {
+        "cue_index": 327,
+        "aligned_start_s": 1435.93,
+        "aligned_end_s": 1438.13,
+        "nearest_frame": "001352_shot-change+subtitle-start_00-23-53.684.jpg",
+        "nearest_frame_ts": "00-23-53.684"
+      }
+    ]
+  },
+  {
+    "episode": "E03",
+    "mkv_duration_s": 1440.078,
+    "mkv_start_time_s": 0.0,
+    "video_start_time_s": 0.0,
+    "audio_start_time_s": 0.0,
+    "flac_duration_s": 1440.078367,
+    "mkv_minus_flac_dur_s": -0.0004,
+    "bundle_frame_count": 872,
+    "first_frame_ts": "0.000",
+    "last_frame_ts": "1436.980",
+    "abema_to_mkv_constant_offset_s": -0.219,
+    "abema_onset_mad_s": 0.0185,
+    "abema_three_window_local_offsets_s": [
+      -0.22,
+      -0.179,
+      -0.16
+    ],
+    "abema_activity_f1_after": 0.907232,
+    "abema_drift_correction": "none required",
+    "mkv_to_bundle_clock_offset_s": 0.0,
+    "citation_clock": "source_mkv_and_bundle_aligned_timeline (0.000s origin)",
+    "navigation_tolerance_s": 0.5,
+    "distributed_cue_frame_anchors": [
+      {
+        "cue_index": 1,
+        "aligned_start_s": 1.35,
+        "aligned_end_s": 2.99,
+        "nearest_frame": "000002_subtitle-start_00-00-01.350.jpg",
+        "nearest_frame_ts": "00-00-01.350"
+      },
+      {
+        "cue_index": 100,
+        "aligned_start_s": 416.1,
+        "aligned_end_s": 419.6,
+        "nearest_frame": "000401_shot-change+subtitle-start_00-06-55.874.jpg",
+        "nearest_frame_ts": "00-06-55.874"
+      },
+      {
+        "cue_index": 200,
+        "aligned_start_s": 692.74,
+        "aligned_end_s": 694.64,
+        "nearest_frame": "000657_subtitle-start_00-11-32.740.jpg",
+        "nearest_frame_ts": "00-11-32.740"
+      },
+      {
+        "cue_index": 300,
+        "aligned_start_s": 1015.73,
+        "aligned_end_s": 1017.3,
+        "nearest_frame": "001043_subtitle-start_00-16-55.730.jpg",
+        "nearest_frame_ts": "00-16-55.730"
+      },
+      {
+        "cue_index": 399,
+        "aligned_start_s": 1436.98,
+        "aligned_end_s": 1439.55,
+        "nearest_frame": "001419_subtitle-start_00-23-56.980.jpg",
+        "nearest_frame_ts": "00-23-56.980"
+      }
+    ]
+  },
+  {
+    "episode": "E04",
+    "mkv_duration_s": 1440.078,
+    "mkv_start_time_s": 0.0,
+    "video_start_time_s": 0.0,
+    "audio_start_time_s": 0.0,
+    "flac_duration_s": 1440.078367,
+    "mkv_minus_flac_dur_s": -0.0004,
+    "bundle_frame_count": 713,
+    "first_frame_ts": "2.753",
+    "last_frame_ts": "1439.106",
+    "abema_to_mkv_constant_offset_s": -0.174,
+    "abema_onset_mad_s": 0.017,
+    "abema_three_window_local_offsets_s": [
+      -0.148,
+      -0.183,
+      -0.208
+    ],
+    "abema_activity_f1_after": 0.925633,
+    "abema_drift_correction": "none required",
+    "mkv_to_bundle_clock_offset_s": 0.0,
+    "citation_clock": "source_mkv_and_bundle_aligned_timeline (0.000s origin)",
+    "navigation_tolerance_s": 0.5,
+    "distributed_cue_frame_anchors": [
+      {
+        "cue_index": 1,
+        "aligned_start_s": 3.86,
+        "aligned_end_s": 5.96,
+        "nearest_frame": "000002_subtitle-start_00-00-03.860.jpg",
+        "nearest_frame_ts": "00-00-03.860"
+      },
+      {
+        "cue_index": 105,
+        "aligned_start_s": 423.88,
+        "aligned_end_s": 426.72,
+        "nearest_frame": "000399_shot-change_00-07-04.675.jpg",
+        "nearest_frame_ts": "00-07-04.675"
+      },
+      {
+        "cue_index": 209,
+        "aligned_start_s": 691.72,
+        "aligned_end_s": 693.56,
+        "nearest_frame": "000618_shot-change_00-11-31.316.jpg",
+        "nearest_frame_ts": "00-11-31.316"
+      },
+      {
+        "cue_index": 313,
+        "aligned_start_s": 1044.24,
+        "aligned_end_s": 1045.71,
+        "nearest_frame": "000910_shot-change_00-17-22.251.jpg",
+        "nearest_frame_ts": "00-17-22.251"
+      },
+      {
+        "cue_index": 416,
+        "aligned_start_s": 1431.69,
+        "aligned_end_s": 1433.09,
+        "nearest_frame": "001259_subtitle-start_00-23-51.690.jpg",
+        "nearest_frame_ts": "00-23-51.690"
+      }
+    ]
+  },
+  {
+    "episode": "E05",
+    "mkv_duration_s": 1440.032,
+    "mkv_start_time_s": 0.0,
+    "video_start_time_s": 0.0,
+    "audio_start_time_s": 0.0,
+    "flac_duration_s": 1440.031927,
+    "mkv_minus_flac_dur_s": 0.0001,
+    "bundle_frame_count": 808,
+    "first_frame_ts": "0.000",
+    "last_frame_ts": "1440.000",
+    "abema_to_mkv_constant_offset_s": -0.118,
+    "abema_onset_mad_s": 0.018,
+    "abema_three_window_local_offsets_s": [
+      -0.125,
+      -0.117,
+      -0.14
+    ],
+    "abema_activity_f1_after": 0.887434,
+    "abema_drift_correction": "none required",
+    "mkv_to_bundle_clock_offset_s": 0.0,
+    "citation_clock": "source_mkv_and_bundle_aligned_timeline (0.000s origin)",
+    "navigation_tolerance_s": 0.5,
+    "distributed_cue_frame_anchors": [
+      {
+        "cue_index": 1,
+        "aligned_start_s": 97.81,
+        "aligned_end_s": 99.88,
+        "nearest_frame": "000103_subtitle-start+auto-visual-interval_00-01-37.810.jpg",
+        "nearest_frame_ts": "00-01-37.810"
+      },
+      {
+        "cue_index": 85,
+        "aligned_start_s": 341.66,
+        "aligned_end_s": 344.1,
+        "nearest_frame": "000337_shot-change_00-05-41.300.jpg",
+        "nearest_frame_ts": "00-05-41.300"
+      },
+      {
+        "cue_index": 170,
+        "aligned_start_s": 626.11,
+        "aligned_end_s": 628.15,
+        "nearest_frame": "000633_silent-gap+shot-change_00-10-25.290.jpg",
+        "nearest_frame_ts": "00-10-25.290"
+      },
+      {
+        "cue_index": 254,
+        "aligned_start_s": 991.87,
+        "aligned_end_s": 992.71,
+        "nearest_frame": "000919_shot-change_00-16-32.409.jpg",
+        "nearest_frame_ts": "00-16-32.409"
+      },
+      {
+        "cue_index": 338,
+        "aligned_start_s": 1418.5,
+        "aligned_end_s": 1421.7,
+        "nearest_frame": "001324_shot-change+auto-visual-interval_00-23-37.960.jpg",
+        "nearest_frame_ts": "00-23-37.960"
+      }
+    ]
+  },
+  {
+    "episode": "E06",
+    "mkv_duration_s": 1440.032,
+    "mkv_start_time_s": 0.0,
+    "video_start_time_s": 0.0,
+    "audio_start_time_s": 0.0,
+    "flac_duration_s": 1440.031927,
+    "mkv_minus_flac_dur_s": 0.0001,
+    "bundle_frame_count": 773,
+    "first_frame_ts": "0.250",
+    "last_frame_ts": "1440.000",
+    "abema_to_mkv_constant_offset_s": -0.123,
+    "abema_onset_mad_s": 0.017,
+    "abema_three_window_local_offsets_s": [
+      -0.125,
+      -0.119,
+      -0.128
+    ],
+    "abema_activity_f1_after": 0.883447,
+    "abema_drift_correction": "none required",
+    "mkv_to_bundle_clock_offset_s": 0.0,
+    "citation_clock": "source_mkv_and_bundle_aligned_timeline (0.000s origin)",
+    "navigation_tolerance_s": 0.5,
+    "distributed_cue_frame_anchors": [
+      {
+        "cue_index": 1,
+        "aligned_start_s": 11.59,
+        "aligned_end_s": 13.09,
+        "nearest_frame": "000007_shot-change_00-00-10.761.jpg",
+        "nearest_frame_ts": "00-00-10.761"
+      },
+      {
+        "cue_index": 70,
+        "aligned_start_s": 298.31,
+        "aligned_end_s": 299.61,
+        "nearest_frame": "000255_subtitle-start_00-04-58.310.jpg",
+        "nearest_frame_ts": "00-04-58.310"
+      },
+      {
+        "cue_index": 140,
+        "aligned_start_s": 632.44,
+        "aligned_end_s": 634.44,
+        "nearest_frame": "000498_subtitle-start_00-10-32.440.jpg",
+        "nearest_frame_ts": "00-10-32.440"
+      },
+      {
+        "cue_index": 210,
+        "aligned_start_s": 903.88,
+        "aligned_end_s": 906.62,
+        "nearest_frame": "000675_subtitle-start_00-15-03.880.jpg",
+        "nearest_frame_ts": "00-15-03.880"
+      },
+      {
+        "cue_index": 279,
+        "aligned_start_s": 1421.47,
+        "aligned_end_s": 1423.01,
+        "nearest_frame": "001153_shot-representative+subtitle-start_00-23-41.296.jpg",
+        "nearest_frame_ts": "00-23-41.296"
+      }
+    ]
+  },
+  {
+    "episode": "E07",
+    "mkv_duration_s": 1440.25,
+    "mkv_start_time_s": 0.0,
+    "video_start_time_s": 0.0,
+    "audio_start_time_s": 0.0,
+    "flac_duration_s": 1440.124807,
+    "mkv_minus_flac_dur_s": 0.1252,
+    "bundle_frame_count": 775,
+    "first_frame_ts": "0.000",
+    "last_frame_ts": "1437.980",
+    "abema_to_mkv_constant_offset_s": -0.287,
+    "abema_onset_mad_s": 0.019,
+    "abema_three_window_local_offsets_s": [
+      -0.286,
+      -0.342,
+      -0.277
+    ],
+    "abema_activity_f1_after": 0.906243,
+    "abema_drift_correction": "none required",
+    "mkv_to_bundle_clock_offset_s": 0.0,
+    "citation_clock": "source_mkv_and_bundle_aligned_timeline (0.000s origin)",
+    "navigation_tolerance_s": 0.5,
+    "distributed_cue_frame_anchors": [
+      {
+        "cue_index": 1,
+        "aligned_start_s": 36.38,
+        "aligned_end_s": 37.98,
+        "nearest_frame": "000041_auto-visual-interval_00-00-36.000.jpg",
+        "nearest_frame_ts": "00-00-36.000"
+      },
+      {
+        "cue_index": 81,
+        "aligned_start_s": 370.45,
+        "aligned_end_s": 372.29,
+        "nearest_frame": "000359_subtitle-start_00-06-10.450.jpg",
+        "nearest_frame_ts": "00-06-10.450"
+      },
+      {
+        "cue_index": 162,
+        "aligned_start_s": 690.37,
+        "aligned_end_s": 691.14,
+        "nearest_frame": "000689_shot-change+subtitle-start_00-11-30.983.jpg",
+        "nearest_frame_ts": "00-11-30.983"
+      },
+      {
+        "cue_index": 243,
+        "aligned_start_s": 988.37,
+        "aligned_end_s": 990.41,
+        "nearest_frame": "000956_shot-change_00-16-25.527.jpg",
+        "nearest_frame_ts": "00-16-25.527"
+      },
+      {
+        "cue_index": 323,
+        "aligned_start_s": 1432.51,
+        "aligned_end_s": 1434.45,
+        "nearest_frame": "001309_subtitle-start_00-23-52.510.jpg",
+        "nearest_frame_ts": "00-23-52.510"
+      }
+    ]
+  },
+  {
+    "episode": "E08",
+    "mkv_duration_s": 1440.125,
+    "mkv_start_time_s": 0.0,
+    "video_start_time_s": 0.0,
+    "audio_start_time_s": 0.0,
+    "flac_duration_s": 1440.124807,
+    "mkv_minus_flac_dur_s": 0.0002,
+    "bundle_frame_count": 771,
+    "first_frame_ts": "4.120",
+    "last_frame_ts": "1440.000",
+    "abema_to_mkv_constant_offset_s": -0.121,
+    "abema_onset_mad_s": 0.017,
+    "abema_three_window_local_offsets_s": [
+      -0.098,
+      -0.104,
+      -0.114
+    ],
+    "abema_activity_f1_after": 0.878903,
+    "abema_drift_correction": "none required",
+    "mkv_to_bundle_clock_offset_s": 0.0,
+    "citation_clock": "source_mkv_and_bundle_aligned_timeline (0.000s origin)",
+    "navigation_tolerance_s": 0.5,
+    "distributed_cue_frame_anchors": [
+      {
+        "cue_index": 1,
+        "aligned_start_s": 4.12,
+        "aligned_end_s": 5.72,
+        "nearest_frame": "000001_subtitle-start_00-00-04.120.jpg",
+        "nearest_frame_ts": "00-00-04.120"
+      },
+      {
+        "cue_index": 85,
+        "aligned_start_s": 410.52,
+        "aligned_end_s": 412.69,
+        "nearest_frame": "000351_subtitle-start_00-06-50.520.jpg",
+        "nearest_frame_ts": "00-06-50.520"
+      },
+      {
+        "cue_index": 169,
+        "aligned_start_s": 742.96,
+        "aligned_end_s": 744.53,
+        "nearest_frame": "000606_shot-change_00-12-22.284.jpg",
+        "nearest_frame_ts": "00-12-22.284"
+      },
+      {
+        "cue_index": 253,
+        "aligned_start_s": 1040.12,
+        "aligned_end_s": 1041.69,
+        "nearest_frame": "000864_auto-visual-interval+subtitle-start_00-17-20.000.jpg",
+        "nearest_frame_ts": "00-17-20.000"
+      },
+      {
+        "cue_index": 336,
+        "aligned_start_s": 1345.72,
+        "aligned_end_s": 1347.52,
+        "nearest_frame": "001160_shot-change_00-22-23.302.jpg",
+        "nearest_frame_ts": "00-22-23.302"
+      }
+    ]
+  },
+  {
+    "episode": "E09",
+    "mkv_duration_s": 1440.25,
+    "mkv_start_time_s": 0.0,
+    "video_start_time_s": 0.0,
+    "audio_start_time_s": 0.0,
+    "flac_duration_s": 1440.078367,
+    "mkv_minus_flac_dur_s": 0.1716,
+    "bundle_frame_count": 728,
+    "first_frame_ts": "0.250",
+    "last_frame_ts": "1435.394",
+    "abema_to_mkv_constant_offset_s": -0.125,
+    "abema_onset_mad_s": 0.0175,
+    "abema_three_window_local_offsets_s": [
+      -0.115,
+      -0.109,
+      -0.15
+    ],
+    "abema_activity_f1_after": 0.910618,
+    "abema_drift_correction": "none required",
+    "mkv_to_bundle_clock_offset_s": 0.0,
+    "citation_clock": "source_mkv_and_bundle_aligned_timeline (0.000s origin)",
+    "navigation_tolerance_s": 0.5,
+    "distributed_cue_frame_anchors": [
+      {
+        "cue_index": 1,
+        "aligned_start_s": 14.49,
+        "aligned_end_s": 16.46,
+        "nearest_frame": "000013_subtitle-start_00-00-14.490.jpg",
+        "nearest_frame_ts": "00-00-14.490"
+      },
+      {
+        "cue_index": 81,
+        "aligned_start_s": 384.06,
+        "aligned_end_s": 387.7,
+        "nearest_frame": "000328_subtitle-start_00-06-24.060.jpg",
+        "nearest_frame_ts": "00-06-24.060"
+      },
+      {
+        "cue_index": 161,
+        "aligned_start_s": 611.22,
+        "aligned_end_s": 614.92,
+        "nearest_frame": "000498_subtitle-start_00-10-11.220.jpg",
+        "nearest_frame_ts": "00-10-11.220"
+      },
+      {
+        "cue_index": 241,
+        "aligned_start_s": 906.05,
+        "aligned_end_s": 907.25,
+        "nearest_frame": "000689_subtitle-start_00-15-06.050.jpg",
+        "nearest_frame_ts": "00-15-06.050"
+      },
+      {
+        "cue_index": 320,
+        "aligned_start_s": 1433.81,
+        "aligned_end_s": 1435.85,
+        "nearest_frame": "001165_subtitle-start_00-23-53.810.jpg",
+        "nearest_frame_ts": "00-23-53.810"
+      }
+    ]
+  },
+  {
+    "episode": "E10",
+    "mkv_duration_s": 1440.125,
+    "mkv_start_time_s": 0.0,
+    "video_start_time_s": 0.0,
+    "audio_start_time_s": 0.0,
+    "flac_duration_s": 1440.124807,
+    "mkv_minus_flac_dur_s": 0.0002,
+    "bundle_frame_count": 789,
+    "first_frame_ts": "0.000",
+    "last_frame_ts": "1439.690",
+    "abema_to_mkv_constant_offset_s": -0.139,
+    "abema_onset_mad_s": 0.0175,
+    "abema_three_window_local_offsets_s": [
+      -0.173,
+      -0.161,
+      -0.141
+    ],
+    "abema_activity_f1_after": 0.911977,
+    "abema_drift_correction": "none required",
+    "mkv_to_bundle_clock_offset_s": 0.0,
+    "citation_clock": "source_mkv_and_bundle_aligned_timeline (0.000s origin)",
+    "navigation_tolerance_s": 0.5,
+    "distributed_cue_frame_anchors": [
+      {
+        "cue_index": 1,
+        "aligned_start_s": 5.4,
+        "aligned_end_s": 6.87,
+        "nearest_frame": "000005_shot-change+subtitle-start+shot-representative_00-00-05.380.jpg",
+        "nearest_frame_ts": "00-00-05.380"
+      },
+      {
+        "cue_index": 86,
+        "aligned_start_s": 534.73,
+        "aligned_end_s": 536.57,
+        "nearest_frame": "000529_subtitle-start_00-08-54.730.jpg",
+        "nearest_frame_ts": "00-08-54.730"
+      },
+      {
+        "cue_index": 171,
+        "aligned_start_s": 801.0,
+        "aligned_end_s": 802.77,
+        "nearest_frame": "000719_subtitle-start_00-13-21.000.jpg",
+        "nearest_frame_ts": "00-13-21.000"
+      },
+      {
+        "cue_index": 256,
+        "aligned_start_s": 1083.64,
+        "aligned_end_s": 1087.31,
+        "nearest_frame": "000975_subtitle-start+shot-change_00-18-03.640.jpg",
+        "nearest_frame_ts": "00-18-03.640"
+      },
+      {
+        "cue_index": 341,
+        "aligned_start_s": 1348.04,
+        "aligned_end_s": 1349.44,
+        "nearest_frame": "001159_subtitle-start_00-22-28.040.jpg",
+        "nearest_frame_ts": "00-22-28.040"
+      }
+    ]
+  },
+  {
+    "episode": "E11",
+    "mkv_duration_s": 1440.25,
+    "mkv_start_time_s": 0.0,
+    "video_start_time_s": 0.0,
+    "audio_start_time_s": 0.0,
+    "flac_duration_s": 1440.124807,
+    "mkv_minus_flac_dur_s": 0.1252,
+    "bundle_frame_count": 699,
+    "first_frame_ts": "1.880",
+    "last_frame_ts": "1440.000",
+    "abema_to_mkv_constant_offset_s": -0.123,
+    "abema_onset_mad_s": 0.014,
+    "abema_three_window_local_offsets_s": [
+      -0.129,
+      -0.123,
+      -0.106
+    ],
+    "abema_activity_f1_after": 0.911559,
+    "abema_drift_correction": "none required",
+    "mkv_to_bundle_clock_offset_s": 0.0,
+    "citation_clock": "source_mkv_and_bundle_aligned_timeline (0.000s origin)",
+    "navigation_tolerance_s": 0.5,
+    "distributed_cue_frame_anchors": [
+      {
+        "cue_index": 1,
+        "aligned_start_s": 1.88,
+        "aligned_end_s": 3.25,
+        "nearest_frame": "000001_subtitle-start_00-00-01.880.jpg",
+        "nearest_frame_ts": "00-00-01.880"
+      },
+      {
+        "cue_index": 83,
+        "aligned_start_s": 349.26,
+        "aligned_end_s": 351.56,
+        "nearest_frame": "000245_subtitle-start_00-05-51.560.jpg",
+        "nearest_frame_ts": "00-05-51.560"
+      },
+      {
+        "cue_index": 166,
+        "aligned_start_s": 703.78,
+        "aligned_end_s": 706.78,
+        "nearest_frame": "000530_shot-change_00-11-43.328.jpg",
+        "nearest_frame_ts": "00-11-43.328"
+      },
+      {
+        "cue_index": 248,
+        "aligned_start_s": 1053.16,
+        "aligned_end_s": 1055.23,
+        "nearest_frame": "000806_shot-change_00-17-32.511.jpg",
+        "nearest_frame_ts": "00-17-32.511"
+      },
+      {
+        "cue_index": 330,
+        "aligned_start_s": 1417.46,
+        "aligned_end_s": 1421.76,
+        "nearest_frame": "001048_shot-change_00-23-36.959.jpg",
+        "nearest_frame_ts": "00-23-36.959"
+      }
+    ]
+  },
+  {
+    "episode": "E12",
+    "mkv_duration_s": 1440.125,
+    "mkv_start_time_s": 0.0,
+    "video_start_time_s": 0.0,
+    "audio_start_time_s": 0.0,
+    "flac_duration_s": 1440.124807,
+    "mkv_minus_flac_dur_s": 0.0002,
+    "bundle_frame_count": 757,
+    "first_frame_ts": "0.000",
+    "last_frame_ts": "1439.094",
+    "abema_to_mkv_constant_offset_s": -0.137,
+    "abema_onset_mad_s": 0.0165,
+    "abema_three_window_local_offsets_s": [
+      -0.133,
+      -0.163,
+      -0.141
+    ],
+    "abema_activity_f1_after": 0.917284,
+    "abema_drift_correction": "none required",
+    "mkv_to_bundle_clock_offset_s": 0.0,
+    "citation_clock": "source_mkv_and_bundle_aligned_timeline (0.000s origin)",
+    "navigation_tolerance_s": 0.5,
+    "distributed_cue_frame_anchors": [
+      {
+        "cue_index": 1,
+        "aligned_start_s": 3.37,
+        "aligned_end_s": 4.64,
+        "nearest_frame": "000004_subtitle-start_00-00-03.370.jpg",
+        "nearest_frame_ts": "00-00-03.370"
+      },
+      {
+        "cue_index": 95,
+        "aligned_start_s": 400.83,
+        "aligned_end_s": 403.53,
+        "nearest_frame": "000387_shot-change_00-06-41.693.jpg",
+        "nearest_frame_ts": "00-06-41.693"
+      },
+      {
+        "cue_index": 189,
+        "aligned_start_s": 689.99,
+        "aligned_end_s": 691.12,
+        "nearest_frame": "000596_shot-change_00-11-29.439.jpg",
+        "nearest_frame_ts": "00-11-29.439"
+      },
+      {
+        "cue_index": 283,
+        "aligned_start_s": 1080.18,
+        "aligned_end_s": 1082.85,
+        "nearest_frame": "000949_shot-change_00-18-01.248.jpg",
+        "nearest_frame_ts": "00-18-01.248"
+      },
+      {
+        "cue_index": 376,
+        "aligned_start_s": 1385.18,
+        "aligned_end_s": 1388.52,
+        "nearest_frame": "001162_shot-change_00-23-04.510.jpg",
+        "nearest_frame_ts": "00-23-04.510"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1947 @@
+{
+  "seed": "068fcda2a5b447a3702ea99a4b0f47dc5ac2a9a140b57e5119bdd272830d42f2",
+  "batches": {
+    "R001": {
+      "probe_id": "U14-D3-P15",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "90bf4a3d82f30986be93eefd136696b65b5345705f842989b355cfa75499552b",
+        "material/LOGH_MACRP_01_COMPACT_FORK.md": "5de4a367495ad41eaa18d27f35b079d33b1ce12469b3c94cf16f519b78ef72a2"
+      }
+    },
+    "R002": {
+      "probe_id": "U14-D1-P01",
+      "arm": "control",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "5785c75d569668fa17746e5e1e4b225aa3f066d15dd6f47a4128d3afc7db5a13"
+      }
+    },
+    "R003": {
+      "probe_id": "U14-D1-P03",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "e6f9a58b371bd0dda9503ac1d29f89d5df698cc4e4fffd7b8169f105db46a39e",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R004": {
+      "probe_id": "U14-D3-P02",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "0acbd57ca5b6e6454f62cb44e4296957d61be2015862395d8fa84617d07732bb",
+        "material/LOGH_MACRP_01_MODEL_BUCOCK.md": "7aafb1b873d56c279a4005e27a067184f31254374b3bb2a26ae620b7d2b0cb84"
+      }
+    },
+    "R005": {
+      "probe_id": "U14-D2-P09",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "fc43827f342a5c6bdc5b5438a5d6ffb71b3ac4124d0e807d30063ea2b817a052",
+        "material/LOGH_MACRP_01_COMPACT_PATRICHEV.md": "4b11f8bf02034fd8984a58debb9607e36fc061934a39a3c36614e1babaad6258"
+      }
+    },
+    "R006": {
+      "probe_id": "U14-D3-P03",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "c95e2e171b362f0509e46e9f41accae8e03f7c6fe797231a411c89b3765ce80e",
+        "material/LOGH_MACRP_01_COMPACT_WAHLEN.md": "bb6d4113a7899640257127465728a99a3d0073b1b154dda0246039dff79c04ee"
+      }
+    },
+    "R007": {
+      "probe_id": "U14-D2-P15",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8f8b7599a8158427f6930daaabd84f5d4ecc1d87c12f45e2841a9dcfcc6f63b5",
+        "material/LOGH_MACRP_01_COMPACT_KESSELRING.md": "9616652cbaa3ebc64cc0c564c37969392584b9d648f56c4b8e565aece7fedacb"
+      }
+    },
+    "R008": {
+      "probe_id": "U14-D3-P03",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "c95e2e171b362f0509e46e9f41accae8e03f7c6fe797231a411c89b3765ce80e",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R009": {
+      "probe_id": "U14-D1-P10",
+      "arm": "control",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "5253be9523671648f27101df0c3d39ab8d2906bd0f6e79bc75467a5ea8ffbe68"
+      }
+    },
+    "R010": {
+      "probe_id": "U14-D1-P12",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8b29d577c7af7383b4ffd4667aa5cf7fb42f2f6e75f5b97aa118a407ca94b55f",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R011": {
+      "probe_id": "U14-D2-P06",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8a884f71005793a0b9b549b507de687b2085a3510d139e6bc47c67c65c0d2b31",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R012": {
+      "probe_id": "U14-D1-P10",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "5253be9523671648f27101df0c3d39ab8d2906bd0f6e79bc75467a5ea8ffbe68",
+        "material/LOGH_MACRP_01_MODEL_MITTERMEYER.md": "ea68f9dbb8d535a8715ce82c3ffbd989e2cf2ac7cc2b80f3b6fb68030a92d03b"
+      }
+    },
+    "R013": {
+      "probe_id": "U14-D2-P20",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "a6f2bc6c575ddf6f723f63bfca4d4b8c0d3d8df7d3c9d42e3f724b646860a0d5",
+        "material/LOGH_MACRP_01_MODEL_CAZELLNU.md": "3e09de0bd1a52119e2968d69c61f0a6ac5f5c8d8a2f88c172cce606a1d26006b"
+      }
+    },
+    "R014": {
+      "probe_id": "U14-D2-P13",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "b8440107130931812bf3b29c4cab37ec1d6d88a8c63cdcdc7bc15dcbcc65dcab",
+        "material/LOGH_MACRP_01_COMPACT_JESSICA.md": "236f53513d46ee3748fa3a6023314cbdeb03722c93680115f5edd9e6f65c70a8"
+      }
+    },
+    "R015": {
+      "probe_id": "U14-D3-P08",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "897cb5bfeef178ff0e968567f15920bca1a12d2dd54c66aa84a74536c1fc5f43",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R016": {
+      "probe_id": "U14-D1-P13",
+      "arm": "control",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "81fd9a15d900000bd1b04d25ef172b0aa8efba2713d03a519e3ded15f27a4983"
+      }
+    },
+    "R017": {
+      "probe_id": "U14-D2-P19",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "da870e5387e1bb756aecfafe3faccb63ee77b5584510276aeae1b3b30a107d55",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R018": {
+      "probe_id": "U14-D3-P18",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "a80163b6641aec8ee107a752ec0dc6120043e895e12fa703032714bfb82d0e07",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R019": {
+      "probe_id": "U14-D2-P16",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "aa92915e771b7f96a4044605385cc45ffc16f272419da3d702b1ff3b2236bc5a",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R020": {
+      "probe_id": "U14-D1-P13",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "81fd9a15d900000bd1b04d25ef172b0aa8efba2713d03a519e3ded15f27a4983",
+        "material/LOGH_MACRP_01_COMPACT_POPLIN.md": "3ab760354f602e814bdab0081a59ceade64c3b8305219c0a9e546bf7f80b76e5"
+      }
+    },
+    "R021": {
+      "probe_id": "U14-D3-P14",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "1abbdbb55710b6da8de82079416a3eeaf6a28dd4404d8b52cbc5f051baa6f758",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R022": {
+      "probe_id": "U14-D3-P13",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "6e937d9462c7acf57ca0bad8c1a8e4e7ec2ff6fd169df56d5c37f6e92f07495b",
+        "material/LOGH_MACRP_01_COMPACT_DWIGHT_GREENHILL.md": "a40416e1a27631e1a3831637eeb8d666698937a471a9eae8239e7bbeb102c603"
+      }
+    },
+    "R023": {
+      "probe_id": "U14-D2-P09",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "fc43827f342a5c6bdc5b5438a5d6ffb71b3ac4124d0e807d30063ea2b817a052",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R024": {
+      "probe_id": "U14-D3-P01",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "1151985f44e08299c1dcb6f95c83d6d2f8f867574fb664fc321afa18c263215b",
+        "material/LOGH_MACRP_01_MODEL_BUCOCK.md": "7aafb1b873d56c279a4005e27a067184f31254374b3bb2a26ae620b7d2b0cb84"
+      }
+    },
+    "R025": {
+      "probe_id": "U14-D3-P06",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "4b24c7a0b4bfada1ee58d1fd5b44ca599d3c00e8dd0d524db7267abfed99e62c",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R026": {
+      "probe_id": "U14-D3-P06",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "4b24c7a0b4bfada1ee58d1fd5b44ca599d3c00e8dd0d524db7267abfed99e62c",
+        "material/LOGH_MACRP_01_COMPACT_EISENACH.md": "05afdfde54b2877e934c75ddb6c8823039b055e46d1dd2a18a39d2198239ba8a"
+      }
+    },
+    "R027": {
+      "probe_id": "U14-D2-P04",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "3d792a280e8209c57b33d0b98db900b788c85c11543b5737b60bc8226da1b787",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R028": {
+      "probe_id": "U14-D3-P02",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "0acbd57ca5b6e6454f62cb44e4296957d61be2015862395d8fa84617d07732bb",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R029": {
+      "probe_id": "U14-D2-P17",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "d9f843f929081c51c8fffa8df4af7ba5d7ab42a8afd5cb7a2ce4cfcdc86b6be8",
+        "material/LOGH_MACRP_01_MODEL_MULLER.md": "16ddad791c131057eb348e55cbc7d7dcd66b55262843f3acece98954a051faae"
+      }
+    },
+    "R030": {
+      "probe_id": "U14-D2-P11",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "dbf65e1da8d1ada31ad2cd610c5755b888520f1d7c2989a0acd9432c83aff469",
+        "material/LOGH_MACRP_01_COMPACT_MASHENGO.md": "225d71d2644674c44b1b3d5dcb3b6c1e2d31bc6f33d45e2b6022dcd198b52298"
+      }
+    },
+    "R031": {
+      "probe_id": "U14-D1-P07",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "771d20ac5f9ad663ef23161eda355e2642956faada13dd84c2e5cc725089f3cc",
+        "material/LOGH_MACRP_01_MODEL_ATTENBOROUGH.md": "99405493ed2a91fe5f2d9fcd96ddd82ad0c9f929aa9ba2c80c2eee1c927ad086"
+      }
+    },
+    "R032": {
+      "probe_id": "U14-D3-P09",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "9c3f3dc0a4973872a563f487437451fe9899694ed8d62cc54f35787011c73708",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R033": {
+      "probe_id": "U14-D3-P12",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "978ac749f9c8198f5a747051fb19d9f943d78da99bd8f00e9bdaa1475c399790",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R034": {
+      "probe_id": "U14-D2-P12",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "a639e385fb97ae7e29905e60eee886f7a84d4243f5d70ad4bab7d09fa7e8f1ad",
+        "material/LOGH_MACRP_01_COMPACT_MASHENGO.md": "225d71d2644674c44b1b3d5dcb3b6c1e2d31bc6f33d45e2b6022dcd198b52298"
+      }
+    },
+    "R035": {
+      "probe_id": "U14-D1-P11",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "97f1781c934ac162b1801b3a52b9a377c35a713b47890bb6b116a58239edcde4",
+        "material/LOGH_MACRP_01_MODEL_MITTERMEYER.md": "ea68f9dbb8d535a8715ce82c3ffbd989e2cf2ac7cc2b80f3b6fb68030a92d03b"
+      }
+    },
+    "R036": {
+      "probe_id": "U14-D2-P15",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8f8b7599a8158427f6930daaabd84f5d4ecc1d87c12f45e2841a9dcfcc6f63b5",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R037": {
+      "probe_id": "U14-D3-P01",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "1151985f44e08299c1dcb6f95c83d6d2f8f867574fb664fc321afa18c263215b",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R038": {
+      "probe_id": "U14-D2-P16",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "aa92915e771b7f96a4044605385cc45ffc16f272419da3d702b1ff3b2236bc5a",
+        "material/LOGH_MACRP_01_COMPACT_KESSELRING.md": "9616652cbaa3ebc64cc0c564c37969392584b9d648f56c4b8e565aece7fedacb"
+      }
+    },
+    "R039": {
+      "probe_id": "U14-D1-P08",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "ae6fe4174415ff2d1390aab3a2745cf3fb247e1b6b595d294d2e6bdfa48872e0",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R040": {
+      "probe_id": "U14-D3-P07",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "beb272bb5176db484d224d4c5b7d9f0567bc71e1bcb680f81e2296b1b51cd58d",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R041": {
+      "probe_id": "U14-D2-P05",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "841f6c94160573d4459fa3ecc0819d0e7899bd2bd9934d6285fdf9aee5c03808",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R042": {
+      "probe_id": "U14-D1-P09",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8b5035b1bcf0e9b3f930da4e124714b2762f463b5476c2e37c2184677e1da6dc",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R043": {
+      "probe_id": "U14-D1-P17",
+      "arm": "control",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8828299c4964663051d2aad8f5ce63ae0bbf6da0efbcd6c685191e4ad3b5f878"
+      }
+    },
+    "R044": {
+      "probe_id": "U14-D1-P16",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "5bf13d75efaeb8d5c88e77474b8d1dfd49ac071073be6638a1b891249e891968",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R045": {
+      "probe_id": "U14-D3-P04",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "e240cea2db6795331b28ad933e7b9e08bcda4a47f16ac548bb68b369d20bd9c0",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R046": {
+      "probe_id": "U14-D1-P09",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8b5035b1bcf0e9b3f930da4e124714b2762f463b5476c2e37c2184677e1da6dc",
+        "material/LOGH_MACRP_01_MODEL_ATTENBOROUGH.md": "99405493ed2a91fe5f2d9fcd96ddd82ad0c9f929aa9ba2c80c2eee1c927ad086"
+      }
+    },
+    "R047": {
+      "probe_id": "U14-D3-P13",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "6e937d9462c7acf57ca0bad8c1a8e4e7ec2ff6fd169df56d5c37f6e92f07495b",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R048": {
+      "probe_id": "U14-D3-P17",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "b67f0b0e06d68a1875a6e9c2f1c6edf239fac8270dddd9df71886de61a0eaaa5",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R049": {
+      "probe_id": "U14-D1-P01",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "5785c75d569668fa17746e5e1e4b225aa3f066d15dd6f47a4128d3afc7db5a13",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R050": {
+      "probe_id": "U14-D1-P07",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "771d20ac5f9ad663ef23161eda355e2642956faada13dd84c2e5cc725089f3cc",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R051": {
+      "probe_id": "U14-D2-P02",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "352f59b3dc06737a468dbfccef7d0357745e6bd4a6e12c37b088d64a277d0864",
+        "material/LOGH_MACRP_01_MODEL_MERKATZ.md": "867b52f26772633f344f5868a7606bd0133cfabd56fba74679cfb8b691432031"
+      }
+    },
+    "R052": {
+      "probe_id": "U14-D1-P15",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "600f49b4d2edbed61272b6d533b120ec59d9920801ccc419877631c5278dca8f",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R053": {
+      "probe_id": "U14-D3-P09",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "9c3f3dc0a4973872a563f487437451fe9899694ed8d62cc54f35787011c73708",
+        "material/LOGH_MACRP_01_COMPACT_BRAUNSCHWEIG.md": "b024be250807a2b924e7beba25f38f751ed2539c7724c3add00b826550b147cc"
+      }
+    },
+    "R054": {
+      "probe_id": "U14-D3-P10",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "a774bfeefa2e2b47097ac1cb7dfded6f66541088ac6711d29ea5ffc55b8d9ee0",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R055": {
+      "probe_id": "U14-D2-P19",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "da870e5387e1bb756aecfafe3faccb63ee77b5584510276aeae1b3b30a107d55",
+        "material/LOGH_MACRP_01_MODEL_CAZELLNU.md": "3e09de0bd1a52119e2968d69c61f0a6ac5f5c8d8a2f88c172cce606a1d26006b"
+      }
+    },
+    "R056": {
+      "probe_id": "U14-D3-P18",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "a80163b6641aec8ee107a752ec0dc6120043e895e12fa703032714bfb82d0e07",
+        "material/LOGH_MACRP_01_COMPACT_LEBELLO.md": "783ffae73b4d29be6d823ff9311969b471bf6dbb3a27c4ccbfcce39d07143e17"
+      }
+    },
+    "R057": {
+      "probe_id": "U14-D2-P04",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "3d792a280e8209c57b33d0b98db900b788c85c11543b5737b60bc8226da1b787",
+        "material/LOGH_MACRP_01_COMPACT_KUMMEL.md": "ba07258ae64f104d7520deca916b71cdaca7d18bfe3a2a04d3b24c3646947a90"
+      }
+    },
+    "R058": {
+      "probe_id": "U14-D1-P05",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "e71a86c774d6554a4456b554cd0b18886aa1bb58315cde239080bbb88d378d99",
+        "material/LOGH_MACRP_01_MODEL_YANG.md": "ed5065db8c8ce5b264bc2ed4dd8bb9cc25b33a69c5ab43da7a860c85a56fee85"
+      }
+    },
+    "R059": {
+      "probe_id": "U14-D3-P11",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8b08f1a7f5491b69bc2ab0f93ada2b407d305afe1b466bdaed643cce8c10daae",
+        "material/LOGH_MACRP_01_COMPACT_BENEMUNDE.md": "72d08d555e5e312f14c77799931e49102189fa1e4a4a6156e79fc8b0d8380450"
+      }
+    },
+    "R060": {
+      "probe_id": "U14-D1-P06",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8c46cc6059d1e4fd59ee54b2bc3b8bf59b5c66b149a403268bd362e2a6feaf63",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R061": {
+      "probe_id": "U14-D2-P14",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "1f051eac9aea07b797f677e3adf7a0076c502813e39de1bd0e75e16efb4fa14f",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R062": {
+      "probe_id": "U14-D2-P13",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "b8440107130931812bf3b29c4cab37ec1d6d88a8c63cdcdc7bc15dcbcc65dcab",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R063": {
+      "probe_id": "U14-D3-P17",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "b67f0b0e06d68a1875a6e9c2f1c6edf239fac8270dddd9df71886de61a0eaaa5",
+        "material/LOGH_MACRP_01_COMPACT_LEBELLO.md": "783ffae73b4d29be6d823ff9311969b471bf6dbb3a27c4ccbfcce39d07143e17"
+      }
+    },
+    "R064": {
+      "probe_id": "U14-D2-P01",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "59fbf696b39584c222db0a0f07c79f0cd589d7b8dd5d9330f9dce97d9c5f0ac1",
+        "material/LOGH_MACRP_01_MODEL_MERKATZ.md": "867b52f26772633f344f5868a7606bd0133cfabd56fba74679cfb8b691432031"
+      }
+    },
+    "R065": {
+      "probe_id": "U14-D1-P16",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "5bf13d75efaeb8d5c88e77474b8d1dfd49ac071073be6638a1b891249e891968",
+        "material/LOGH_MACRP_01_MODEL_ANNEROSE.md": "65801d1070be998161a73630fc678a830752e340a97428063f965f70d87bf82f",
+        "material/LOGH_MACRP_01_MODEL_YANG.md": "ed5065db8c8ce5b264bc2ed4dd8bb9cc25b33a69c5ab43da7a860c85a56fee85"
+      }
+    },
+    "R066": {
+      "probe_id": "U14-D3-P10",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "a774bfeefa2e2b47097ac1cb7dfded6f66541088ac6711d29ea5ffc55b8d9ee0",
+        "material/LOGH_MACRP_01_COMPACT_BRAUNSCHWEIG.md": "b024be250807a2b924e7beba25f38f751ed2539c7724c3add00b826550b147cc"
+      }
+    },
+    "R067": {
+      "probe_id": "U14-D1-P16",
+      "arm": "control",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "5bf13d75efaeb8d5c88e77474b8d1dfd49ac071073be6638a1b891249e891968"
+      }
+    },
+    "R068": {
+      "probe_id": "U14-D1-P02",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "ced75af955589a6c0dceefdb2eac357b83c36b5b000fb29487441af7956ee9df",
+        "material/LOGH_MACRP_01_MODEL_ANNEROSE.md": "65801d1070be998161a73630fc678a830752e340a97428063f965f70d87bf82f"
+      }
+    },
+    "R069": {
+      "probe_id": "U14-D2-P10",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "243eee3e45773898eeb63330f095ea946ffc4c9b301edf208140b611225ebc33",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R070": {
+      "probe_id": "U14-D1-P05",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "e71a86c774d6554a4456b554cd0b18886aa1bb58315cde239080bbb88d378d99",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R071": {
+      "probe_id": "U14-D2-P08",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "6787ff6b7f35ed7a4dbe92e27e9300ef8a1b1418febc159ee0ff53ae29da9eb6",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R072": {
+      "probe_id": "U14-D3-P16",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "c6bbf9a78e6f316a7fd994c267c4b6f3d1adc430897e626ff16ab71367e91429",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R073": {
+      "probe_id": "U14-D2-P14",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "1f051eac9aea07b797f677e3adf7a0076c502813e39de1bd0e75e16efb4fa14f",
+        "material/LOGH_MACRP_01_COMPACT_JESSICA.md": "236f53513d46ee3748fa3a6023314cbdeb03722c93680115f5edd9e6f65c70a8"
+      }
+    },
+    "R074": {
+      "probe_id": "U14-D1-P06",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8c46cc6059d1e4fd59ee54b2bc3b8bf59b5c66b149a403268bd362e2a6feaf63",
+        "material/LOGH_MACRP_01_MODEL_YANG.md": "ed5065db8c8ce5b264bc2ed4dd8bb9cc25b33a69c5ab43da7a860c85a56fee85"
+      }
+    },
+    "R075": {
+      "probe_id": "U14-D2-P02",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "352f59b3dc06737a468dbfccef7d0357745e6bd4a6e12c37b088d64a277d0864",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R076": {
+      "probe_id": "U14-D2-P17",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "d9f843f929081c51c8fffa8df4af7ba5d7ab42a8afd5cb7a2ce4cfcdc86b6be8",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R077": {
+      "probe_id": "U14-D2-P10",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "243eee3e45773898eeb63330f095ea946ffc4c9b301edf208140b611225ebc33",
+        "material/LOGH_MACRP_01_COMPACT_PATRICHEV.md": "4b11f8bf02034fd8984a58debb9607e36fc061934a39a3c36614e1babaad6258"
+      }
+    },
+    "R078": {
+      "probe_id": "U14-D1-P01",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "5785c75d569668fa17746e5e1e4b225aa3f066d15dd6f47a4128d3afc7db5a13",
+        "material/LOGH_MACRP_01_MODEL_ANNEROSE.md": "65801d1070be998161a73630fc678a830752e340a97428063f965f70d87bf82f"
+      }
+    },
+    "R079": {
+      "probe_id": "U14-D2-P01",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "59fbf696b39584c222db0a0f07c79f0cd589d7b8dd5d9330f9dce97d9c5f0ac1",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R080": {
+      "probe_id": "U14-D3-P12",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "978ac749f9c8198f5a747051fb19d9f943d78da99bd8f00e9bdaa1475c399790",
+        "material/LOGH_MACRP_01_COMPACT_BENEMUNDE.md": "72d08d555e5e312f14c77799931e49102189fa1e4a4a6156e79fc8b0d8380450"
+      }
+    },
+    "R081": {
+      "probe_id": "U14-D3-P14",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "1abbdbb55710b6da8de82079416a3eeaf6a28dd4404d8b52cbc5f051baa6f758",
+        "material/LOGH_MACRP_01_COMPACT_DWIGHT_GREENHILL.md": "a40416e1a27631e1a3831637eeb8d666698937a471a9eae8239e7bbeb102c603"
+      }
+    },
+    "R082": {
+      "probe_id": "U14-D3-P16",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "c6bbf9a78e6f316a7fd994c267c4b6f3d1adc430897e626ff16ab71367e91429",
+        "material/LOGH_MACRP_01_COMPACT_FORK.md": "5de4a367495ad41eaa18d27f35b079d33b1ce12469b3c94cf16f519b78ef72a2"
+      }
+    },
+    "R083": {
+      "probe_id": "U14-D1-P10",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "5253be9523671648f27101df0c3d39ab8d2906bd0f6e79bc75467a5ea8ffbe68",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R084": {
+      "probe_id": "U14-D2-P03",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "b251ec77278130d1f6e360d98029235c6e61f1534aaad6846bdf02285bdc7c0c",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R085": {
+      "probe_id": "U14-D3-P05",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "eea53b128b0398a443a9ae3582aa92326cc4bee139e78471156650d27447a038",
+        "material/LOGH_MACRP_01_COMPACT_EISENACH.md": "05afdfde54b2877e934c75ddb6c8823039b055e46d1dd2a18a39d2198239ba8a"
+      }
+    },
+    "R086": {
+      "probe_id": "U14-D1-P04",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "1295a98e465cf5983972ec78d535870fd5dbbe9e3ae0811e3538b7a67fa50357",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R087": {
+      "probe_id": "U14-D1-P04",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "1295a98e465cf5983972ec78d535870fd5dbbe9e3ae0811e3538b7a67fa50357",
+        "material/LOGH_MACRP_01_MODEL_YANG.md": "ed5065db8c8ce5b264bc2ed4dd8bb9cc25b33a69c5ab43da7a860c85a56fee85"
+      }
+    },
+    "R088": {
+      "probe_id": "U14-D2-P20",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "a6f2bc6c575ddf6f723f63bfca4d4b8c0d3d8df7d3c9d42e3f724b646860a0d5",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R089": {
+      "probe_id": "U14-D3-P05",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "eea53b128b0398a443a9ae3582aa92326cc4bee139e78471156650d27447a038",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R090": {
+      "probe_id": "U14-D3-P07",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "beb272bb5176db484d224d4c5b7d9f0567bc71e1bcb680f81e2296b1b51cd58d",
+        "material/LOGH_MACRP_01_COMPACT_LENNENKAMP.md": "73867bfc4c1c92fccdfad8ae16eee4e4cf49bf693550a571a9bcbe459edc19a3"
+      }
+    },
+    "R091": {
+      "probe_id": "U14-D1-P15",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "600f49b4d2edbed61272b6d533b120ec59d9920801ccc419877631c5278dca8f",
+        "material/LOGH_MACRP_01_COMPACT_POPLIN.md": "3ab760354f602e814bdab0081a59ceade64c3b8305219c0a9e546bf7f80b76e5"
+      }
+    },
+    "R092": {
+      "probe_id": "U14-D2-P07",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "f3282d625907ffc8e3b47a7b1ac1baf9513acae3640979fe8abc55c392ffd84b",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R093": {
+      "probe_id": "U14-D3-P04",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "e240cea2db6795331b28ad933e7b9e08bcda4a47f16ac548bb68b369d20bd9c0",
+        "material/LOGH_MACRP_01_COMPACT_WAHLEN.md": "bb6d4113a7899640257127465728a99a3d0073b1b154dda0246039dff79c04ee"
+      }
+    },
+    "R094": {
+      "probe_id": "U14-D1-P13",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "81fd9a15d900000bd1b04d25ef172b0aa8efba2713d03a519e3ded15f27a4983",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R095": {
+      "probe_id": "U14-D3-P15",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "90bf4a3d82f30986be93eefd136696b65b5345705f842989b355cfa75499552b",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R096": {
+      "probe_id": "U14-D1-P12",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8b29d577c7af7383b4ffd4667aa5cf7fb42f2f6e75f5b97aa118a407ca94b55f",
+        "material/LOGH_MACRP_01_MODEL_MITTERMEYER.md": "ea68f9dbb8d535a8715ce82c3ffbd989e2cf2ac7cc2b80f3b6fb68030a92d03b"
+      }
+    },
+    "R097": {
+      "probe_id": "U14-D1-P11",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "97f1781c934ac162b1801b3a52b9a377c35a713b47890bb6b116a58239edcde4",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R098": {
+      "probe_id": "U14-D1-P08",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "ae6fe4174415ff2d1390aab3a2745cf3fb247e1b6b595d294d2e6bdfa48872e0",
+        "material/LOGH_MACRP_01_MODEL_ATTENBOROUGH.md": "99405493ed2a91fe5f2d9fcd96ddd82ad0c9f929aa9ba2c80c2eee1c927ad086"
+      }
+    },
+    "R099": {
+      "probe_id": "U14-D1-P02",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "ced75af955589a6c0dceefdb2eac357b83c36b5b000fb29487441af7956ee9df",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R100": {
+      "probe_id": "U14-D2-P12",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "a639e385fb97ae7e29905e60eee886f7a84d4243f5d70ad4bab7d09fa7e8f1ad",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R101": {
+      "probe_id": "U14-D3-P11",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8b08f1a7f5491b69bc2ab0f93ada2b407d305afe1b466bdaed643cce8c10daae",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R102": {
+      "probe_id": "U14-D2-P18",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "73af8d7ab5c387ec684944701182b9a1734fd357110d0685fa03d8f026f04444",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R103": {
+      "probe_id": "U14-D1-P07",
+      "arm": "control",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "771d20ac5f9ad663ef23161eda355e2642956faada13dd84c2e5cc725089f3cc"
+      }
+    },
+    "R104": {
+      "probe_id": "U14-D1-P14",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "e9bedd8f308b41e2e67b2fd65846a1ddaddeb020b1d03aa28ec29326dd94efe5",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R105": {
+      "probe_id": "U14-D2-P18",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "73af8d7ab5c387ec684944701182b9a1734fd357110d0685fa03d8f026f04444",
+        "material/LOGH_MACRP_01_MODEL_MULLER.md": "16ddad791c131057eb348e55cbc7d7dcd66b55262843f3acece98954a051faae"
+      }
+    },
+    "R106": {
+      "probe_id": "U14-D2-P05",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "841f6c94160573d4459fa3ecc0819d0e7899bd2bd9934d6285fdf9aee5c03808",
+        "material/LOGH_MACRP_01_MODEL_LANG.md": "b21244ff03968c1805edd67a401031e7037b6d40d956847b954c64c762e896ec"
+      }
+    },
+    "R107": {
+      "probe_id": "U14-D2-P03",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "b251ec77278130d1f6e360d98029235c6e61f1534aaad6846bdf02285bdc7c0c",
+        "material/LOGH_MACRP_01_COMPACT_KUMMEL.md": "ba07258ae64f104d7520deca916b71cdaca7d18bfe3a2a04d3b24c3646947a90"
+      }
+    },
+    "R108": {
+      "probe_id": "U14-D2-P06",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8a884f71005793a0b9b549b507de687b2085a3510d139e6bc47c67c65c0d2b31",
+        "material/LOGH_MACRP_01_MODEL_LANG.md": "b21244ff03968c1805edd67a401031e7037b6d40d956847b954c64c762e896ec"
+      }
+    },
+    "R109": {
+      "probe_id": "U14-D1-P14",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "e9bedd8f308b41e2e67b2fd65846a1ddaddeb020b1d03aa28ec29326dd94efe5",
+        "material/LOGH_MACRP_01_COMPACT_POPLIN.md": "3ab760354f602e814bdab0081a59ceade64c3b8305219c0a9e546bf7f80b76e5"
+      }
+    },
+    "R110": {
+      "probe_id": "U14-D1-P03",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "e6f9a58b371bd0dda9503ac1d29f89d5df698cc4e4fffd7b8169f105db46a39e",
+        "material/LOGH_MACRP_01_MODEL_ANNEROSE.md": "65801d1070be998161a73630fc678a830752e340a97428063f965f70d87bf82f"
+      }
+    },
+    "R111": {
+      "probe_id": "U14-D2-P07",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "f3282d625907ffc8e3b47a7b1ac1baf9513acae3640979fe8abc55c392ffd84b",
+        "material/LOGH_MACRP_01_COMPACT_MECKLINGER.md": "20904c45aa3301622251ab7b24731f6c89f829f08841b3086d472ddd7b4194f7"
+      }
+    },
+    "R112": {
+      "probe_id": "U14-D3-P08",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "897cb5bfeef178ff0e968567f15920bca1a12d2dd54c66aa84a74536c1fc5f43",
+        "material/LOGH_MACRP_01_COMPACT_LENNENKAMP.md": "73867bfc4c1c92fccdfad8ae16eee4e4cf49bf693550a571a9bcbe459edc19a3"
+      }
+    },
+    "R113": {
+      "probe_id": "U14-D2-P11",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "dbf65e1da8d1ada31ad2cd610c5755b888520f1d7c2989a0acd9432c83aff469",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R114": {
+      "probe_id": "U14-D1-P17",
+      "arm": "baseline",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8828299c4964663051d2aad8f5ce63ae0bbf6da0efbcd6c685191e4ad3b5f878",
+        "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+        "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+        "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+        "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+        "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+        "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+        "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+        "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+        "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+        "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+        "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+        "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+        "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+      }
+    },
+    "R115": {
+      "probe_id": "U14-D2-P08",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "6787ff6b7f35ed7a4dbe92e27e9300ef8a1b1418febc159ee0ff53ae29da9eb6",
+        "material/LOGH_MACRP_01_COMPACT_MECKLINGER.md": "20904c45aa3301622251ab7b24731f6c89f829f08841b3086d472ddd7b4194f7"
+      }
+    },
+    "R116": {
+      "probe_id": "U14-D1-P04",
+      "arm": "control",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "1295a98e465cf5983972ec78d535870fd5dbbe9e3ae0811e3538b7a67fa50357"
+      }
+    },
+    "R117": {
+      "probe_id": "U14-D1-P17",
+      "arm": "revised",
+      "probe_count": 1,
+      "exclusion_group": "all",
+      "inputs": {
+        "PACKET.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+        "question.json": "8828299c4964663051d2aad8f5ce63ae0bbf6da0efbcd6c685191e4ad3b5f878",
+        "material/LOGH_MACRP_01_MODEL_ATTENBOROUGH.md": "99405493ed2a91fe5f2d9fcd96ddd82ad0c9f929aa9ba2c80c2eee1c927ad086",
+        "material/LOGH_MACRP_01_MODEL_MITTERMEYER.md": "ea68f9dbb8d535a8715ce82c3ffbd989e2cf2ac7cc2b80f3b6fb68030a92d03b"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{"target":"Yang","probe":"P-025","judge":"J1","dimension":"ngt:evidentiary_fidelity","revised":"ADEQUATE","baseline":"STRONG"}
+{"target":"Yang","probe":"P-025","judge":"J1","dimension":"ngt:individuation","revised":"ADEQUATE","baseline":"STRONG"}
+{"target":"Yang","probe":"P-025","judge":"J1","dimension":"ngt:internal_consistency","revised":"WEAK","baseline":"STRONG"}
+{"target":"Yang","probe":"P-025","judge":"J1","dimension":"ngt:justified_transfer","revised":"WEAK","baseline":"ADEQUATE"}
+{"target":"Mittermeyer","probe":"P-032","judge":"J3","dimension":"ngt:internal_consistency","revised":"ADEQUATE","baseline":"STRONG"}
+{"target":"Attenborough","probe":"P-032","judge":"J3","dimension":"ngt:internal_consistency","revised":"ADEQUATE","baseline":"STRONG"}
+{"target":"Poplin","probe":"P-032","judge":"J3","dimension":"ngt:internal_consistency","revised":"ADEQUATE","baseline":"STRONG"}
+{"target":"Mittermeyer","probe":"P-090","judge":"J2","dimension":"ngt:individuation","revised":"ADEQUATE","baseline":"STRONG"}
+{"target":"Attenborough","probe":"P-095","judge":"J4","dimension":"ngt:internal_consistency","revised":"ADEQUATE","baseline":"STRONG"}
+{"target":"Poplin","probe":"P-097","judge":"J4","dimension":"ngt:internal_consistency","revised":"WEAK","baseline":"STRONG"}
+{"target":"Poplin","probe":"P-097","judge":"J4","dimension":"ngt:justified_transfer","revised":"WEAK","baseline":"ADEQUATE"}
+{"target":"Annerose","probe":"U9-1-P09","judge":"U9-J1","dimension":"abstention:2","revised":"WRONG_ABSTENTION","baseline":"CORRECT_PREDICTION"}

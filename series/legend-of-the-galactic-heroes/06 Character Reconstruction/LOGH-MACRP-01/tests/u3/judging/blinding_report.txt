@@ -1,0 +1,11 @@
+probes with answers: 28
+problems: 0
+normalization substitutions by arm: {'revised': 79, 'baseline': 81}
+over length bound: 6
+  U3-P03 baseline 490
+  U3-P10 baseline 269
+  U3-P19 revised 241
+  U3-P06 baseline 272
+  U3-P07 baseline 262
+  U3-P08 baseline 298
+residual reference terms after normalization: 0

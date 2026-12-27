@@ -4,29 +4,43 @@ artifact_id: T7S_STORY_CHRONOLOGY_AND_CAUSAL_STATE_LEDGER
 artifact_type: story_causal_state_ledger
 series: Tokyo 7th Sisters
 generation: V1
-version: "11.73"
+version: "11.167"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
-source_boundary: "c20260909-r484; complete native 2034 Main through EPISODE NANASUTA / T7S_B0001–T7S_B0079 / 235 primary episode documents plus 87 attached inline movie-transcript occurrences across 86 unique source documents, and first 253 complete i-n-g primary documents / T7S_B0080–T7S_B0172; eleven authored choice groups, all in EPISODE 1.0; no other non-Main/additional story or 2053 semantic source"
+source_boundary: "c20260909-r484; complete native 2034 Main through EPISODE NANASUTA / T7S_B0001–T7S_B0079 / 235 primary episode documents plus 87 attached inline movie-transcript occurrences across 86 unique source documents, and first 280 complete i-n-g primary documents / T7S_B0080–T7S_B0181; eleven authored choice groups, all in EPISODE 1.0; complete 349 Intimacy primary documents across 49 family portfolios / T7S_B0182–T7S_B0230; all45 complete independent Short messages / T7S_B0231–T7S_B0232 (first3known-exposure, remaining42prospective);12whole LegendBoss documents/6paired chapters throughT7S_B0233, with retained first3native-heading exposure and ordered dialogue freezes;9whole ManyMerryParty201510documents throughT7S_B0234 with actual prospective whole-consumer/entering gate and ordered complete case freezes;3whole independent Birthday portfolios throughT7S_B0235 with genuine prospective consumers/entering and ordered complete text/native/static case freezes;12additional whole independent Birthday portfolios throughT7S_B0236 with genuine prospective complete consumers/entering and actual ordered text/native/static freezes;12additional whole independent Birthday portfolios throughT7S_B0237 under the genuine prospective42image complete-consumer contract and actual ordered case freezes;12additional whole Birthday portfolios throughT7S_B0238 under actual prospective complete consumers and ordered freezes;9additional whole Birthday portfolios throughT7S_B0239 under actual prospective complete consumers and ordered freezes;2whole Event portfolios throughT7S_B0240 under actual prospective complete consumers and ordered freezes;2whole Event portfolios throughT7S_B0241 under actual prospective complete consumers and ordered freezes; complete3chapter Event family200240 throughT7S_B0242 under actual prospective consumers and ordered freezes; fifteen complete Event documents in three original five-chapter families200250/200260/200270 throughT7S_B0243 under genuine prospective complete consumers and ordered case/family freezes; fourteen complete Event documents in three original families200280/200290/200300 in5/4/5chapters throughT7S_B0244 under genuine prospective complete consumers and ordered case/family freezes; fifteen complete Event documents in original families200310/200320/200330 in5/5/5chapters throughT7S_B0245 under genuine prospective complete consumers and ordered case/family freezes; fifteen complete Event documents in original families200340/200350/200360 in5/5/5chapters throughT7S_B0246 under genuine prospective complete consumers and ordered case/family freezes; eleven complete Event documents in original families200370/200380/200390 in2/5/4chapters throughT7S_B0247 under genuine prospective complete consumers and ordered case/family freezes; fifteen complete Event documents in original families200400/200410/200420 in5/4/6chapters throughT7S_B0248 under genuine prospective complete consumers and ordered case/family freezes; seven complete Event documents in original families200430/200440/200450 in2/1/4chapters throughT7S_B0249 under genuine prospective complete consumers and ordered case/family freezes; five complete Event documents in original families200460/200470/200480 in1/2/2chapters throughT7S_B0250 under genuine prospective complete consumers and ordered case/family freezes; eight complete Event documents in original families200490/200500/200510 in2/2/4chapters throughT7S_B0251 under genuine prospective complete consumers and ordered case/family freezes; three complete Event documents in original single-document families200520/200530/200540 throughT7S_B0252 under genuine prospective complete consumers and ordered case/family freezes; the complete six-chapter Event family200550 throughT7S_B0253 under genuine prospective complete consumers and ordered case/family freezes; the complete six-chapter Event family200560 throughT7S_B0254 under genuine prospective complete consumers and ordered case/family freezes; the complete six-chapter Event family200570 throughT7S_B0255 under genuine prospective complete consumers and ordered case/family freezes; the complete six-chapter Event family200580 throughT7S_B0256 under genuine prospective complete consumers and ordered case/family freezes; the complete six-chapter Event family200590 throughT7S_B0257 under genuine prospective complete consumers and ordered case/family freezes; the complete six-chapter Event family200600 throughT7S_B0258 under genuine prospective complete consumers and ordered case/family freezes; the complete six-chapter Event family200610 throughT7S_B0259 under genuine prospective complete consumers and ordered case/family freezes; one complete original Event family200620 throughT7S_B0260 under genuine prospective complete consumers and ordered case/family freezes; all further non-Main/additional story and2053 semantic sources remain outside"
+storage_representation: manifest_bound_components_v1
+storage_manifest: "T7S_STORY_CAUSAL_STATE_LEDGER_MANIFEST.json"
 architecture_lifecycle: EVOLVING
 created: 2026-09-09
-last_updated: 2026-10-12
+last_updated: 2026-12-13
 ---
 
 # Tokyo 7th Sisters story chronology and causal state ledger
 
 Current route: [CURRENT_STATE_AND_CORPUS_MAP.md](../CURRENT_STATE_AND_CORPUS_MAP.md). Governing pair: [T7S_ANALYTICAL_METHOD.md](../00%20Frameworks%20and%20Methods/T7S_ANALYTICAL_METHOD.md) and [T7S_SYNTHESIS_ARCHITECTURE.md](../00%20Frameworks%20and%20Methods/T7S_SYNTHESIS_ARCHITECTURE.md). Source recovery: [T7S_EVIDENCE_SUBSTRATE_AND_LOCATOR_PROTOCOL.md](../00%20Frameworks%20and%20Methods/T7S_EVIDENCE_SUBSTRATE_AND_LOCATOR_PROTOCOL.md).
 
-This ledger began as initialized schema rather than placeholder findings. `INIT-20260909` contained zero analytical records and no seeded fictional psychology, chronology, theme, or identity resolution; that historical fact is retained below. Current literary records extend through the complete admitted native Main EPISODE 1.0, EPISODE.4U, EPISODE 2.0, KARAKURI, EPISODE 3.0, EPISODE 4.0 AXiS, EPISODE 0.0, EPISODE 0.7, EPISODE 5.0, EPISODE 6.0 FINAL, and EPISODE NANASUTA horizon. Administrative authority metadata is not literary evidence.
+This ledger began as initialized schema rather than placeholder findings. `INIT-20260909` contained zero analytical records and no seeded fictional psychology, chronology, theme, or identity resolution; that historical fact is retained below. Current literary records extend through the complete admitted native Main EPISODE 1.0, EPISODE.4U, EPISODE 2.0, KARAKURI, EPISODE 3.0, EPISODE 4.0 AXiS, EPISODE 0.0, EPISODE 0.7, EPISODE 5.0, EPISODE 6.0 FINAL, and EPISODE NANASUTA horizon. B0234adds the coherent9document ManyMerryParty family, including post-live reports and a later-read earlier live-day/remembered-school perspective; no exact Main chronology is inferred. B0235adds three independent Birthday portfolios: Haru receiving familiar celebration, Xiao choosing temporary respite while renewing training, and Monaka recognizing belonging within a continuing search. Their source/menu order supplies no common year or exact Main chronology. B0236adds twelve further independent Birthday portfolios: Mana, Rona, Honoka, Ei, Sisara, Hina, Nicole, Musubi, Shizuka, Kazumi, Hime and Kyoko. Gratitude can coexist with a request for preparation, refusal, embarrassment, grief, restrained thanks or a chosen exception. Named recipients and reports retain their exact case horizons; illustrations, costume gifts and unfinished future wishes do not supply new participants, assent or completed outcomes. Catalog order supplies no common year or cross-party cause. B0237 adds twelve further Birthday recipients, Shinju through Susu. Specific gratitude retains aptitude doubt, qualified rivalry, happy tears, active hosting, voluntary-welcome correction, remembered craft and play, conditional travel and parental attachment. Murasaki explicitly reports a previous-day Ferb celebration, without independently fixing its annual identity or a wider calendar; the earlier Ferb freeze remains. No request, gift depiction or future wish supplies an omitted answer or completed outcome. B0238 adds twelve Birthday portfolios, Saori through Rui, with particular recognition, qualified gratitude, bodily/self-dressing limits, chosen receiving/play, differentiated learning and unresolved futures. The twins remain distinct, represented figures/cake are not new actors, and overlapping graphic facets supply no extra causal chronology. Earlier Murasaki/Ferb history remains. B0239 adds the final nine Birthday portfolios, Yumeno through Miu. Particular care remains differentiated through correction, negotiated self-presentation, protective performance, chosen receiving and qualified gratitude. Later written Yamai/Saori adjudication is explicitly subsequent to both original freezes; Jersey, unsigned Memoru authors and anonymous S remain unresolved. No universal maturity or exact annual calendar is supplied. B0240 adds two whole Event portfolios, Sweet Seventh Days and its special. Date framing changes Rona’s valued company; a prepared meal makes care reciprocal while the supplement preserves stated objections beside personal reliance. Rona’s established Nicole/Coney knowledge is not first disclosed, and the special’s eating/taste remains later-known than the original first freeze. One exact non-dialogue ending voice carrier is unresolved; all138dialogue WAVs remain unheard. No readiness or exact Main calendar is supplied. B0241 adds independent NewYear/anniversary Event portfolios. Selective recollection, explicit alternative Player responses, reversed timetable reform and differentiated messages retain imperfect knowledge, objections and institutional costs. Player addressee and Coney agency-manager roles stay distinct; two exact command-only ending cues unresolved, all302dialogue plus2opening WAVs unheard. No exact calendar, runtime, readiness or fullAV claim. B0242 adds one complete three-chapter Event family. Differentiated lyric attempts, reciprocal judgment, selection and reported dream support renewed collective work without displayed finallyrics/live. Exact endingvo_special_107_140/P65 unresolved;143availableWAVs unheard. No exactcalendar/runtime/readiness/fullAV claim. B0243 adds three separate complete five-chapter Event families/15documents/562pages. Interview recognition preserves privacy/addressee objections;4U shared image preserves friction and one explicit YouthBpurchase;Kajika outing yields specific enjoyment and conditional care without a completed departure.419available WAVbindinginstances remain unheard;two exact non-dialogue gaps and two actualItemobjects are explicit. No exactcalendar/runtime/readiness/fullAV claim. B0244 adds three separate complete original Event families/14documents/417pages in5/4/5chapters. Ordinary-life recognition retains privacy/public-reach uncertainty;NI+CORA pressure/objections lead to bounded repair;distributed hip-hop teaching/care and reported success leave Ei agency unresolved. All283WAVbindings unheard;one exact command-only gap;noItem/Choices/InlineMovie. No exactcalendar/runtime/readiness/fullAV claim. B0245 adds15complete Event documents/674native pages in three original5/5/5families: chosen lady models, task-specific teaching, situated care and an unperformed live proposal. Source-explicit camp front/back continuity does not impose another common calendar. Qualified permission, attributed reports and reader/manager knowledge limits remain. All551WAVbindings unheard;selected Item/title presences reviewed;noChoices/InlineMovie/runtime/readiness/fullAV claim. B0246 adds15complete Event documents/579native pages in three original5/5/5families: differentiated service pleasure, camp planning/disagreement and shared party authorship. Cafe/party completion is reported; the camp candidate remains unperformed. Reports/hypotheses/objections retain holders;no cross-family time/cause edge.485availableWAVs unheard;5exactcommand-onlygaps,sixTitleinstances;Item/Choices/InlineMovieabsent;no readiness/fullAV/era promotion. B0247 adds11complete Event documents/550native pages in three original2/5/4families: collaboration/recognition and unresolvedHaru experience; Ferb/Yumeno musical appreciation with distinct romantic readings and explicit boundaries; contestedschoolwork,attributedreception and proposed4Ugathering. Reports/privatequestions/fantasy/objections/denials retain holders;no cross-familytime/cause.402availableWAVs unheard;9exact unresolved cues/10carriers,sixTitleinstances/oneItem;Choices/InlineMovieabsent;no readiness/fullAV/era promotion. B0248 adds15complete Event documents/854native pages in three original5/4/6families: sports preparation/support,LeSca making-of recording and Christmas preparation. Different contributions,camera/body boundaries,assigned roles,theme choice,reported resources and private interpretations retain holders and alternatives;no cross-familytime/cause.658availableWAVs unheard;3exact unresolved cues/4carriers,sixTitleinstances/oneItem;Choices/InlineMovie/Loopabsent;no readiness/fullAV/era promotion. B0249 adds7complete Event documents/492native pages in three original2/1/4families: Christmas gathering and aftermath,New Year repertoire discussion and the snow-family walk. Particular contribution/refusal,attributed public accounts,private thought and imagined appeal retain holders and alternatives;no cross-familytime/cause.421availableWAVs unheard;one exact Mimi P27 ellipsis cue unresolved,sixTitleinstances/14Items;Choices/InlineMovie/Loopabsent;no readiness/fullAV/era promotion. B0250 adds five complete Event documents/546 native pages in three original1/2/2families: anniversary thanks, LeSca joint practice and qualified4U rivalry. Named contributions, dissent, unequal knowledge, reports and unfinished futures retain source-local horizons;one explicitly named temporary contest collective is added, no permanent-band or identity promotion. Five complete documents in three families: 546 native pages, 486 written records, 60 command-only pages and 486 dialogue-voice pages were actually acquired through 94 bounded lossless text/native parts. All 195 selected sprite/object occurrences, 13 background occurrences and six title-asset occurrences were actually viewed or explicitly bound to exact earlier genuinely viewed bytes. The independent aggregate comparison reconstructs all 546 reviewed native objects and checks all 102 projection records: 60 complete command records and 42 nonstandard-field records. All 493 available current WAV occurrences remain UNHEARD, runtime UNOBSERVED and zero named current cue carriers are unresolved. Written text, native instructions and selected stills support this qualified account; no listening, watched choreography, objective musical judgment or readiness, monograph or era-release promotion is claimed. B0251 adds eight complete Event documents and three original2/2/4families: KARAKURI recognition, distributed post-live appraisal and LeSca reciprocal gift planning. Named initiative, reports, partial knowledge, graded assent and unfinished futures retain source-local horizons. No new person, unit, permanent membership or readiness promotion. B0251 covers eight complete Event documents in three original families of 2, 2 and 4 chapters, catalog 892–899: 632 native pages, 587 written TextAreas, 45 command-only pages, 479 dialogue-voice pages and 4,326 visual references. All 101 bounded text/native parts and three separate whole-family reconstructions were completed in the preserved order. The visual review covers 232 selected sprite/object instances across 119 distinct resources, 13 background instances across nine originals, and six title-image instances across four files, with genuine exact-byte reuse disclosed. All 490 available, distinct WAV bindings remain unheard. Command-only cue memory_0217_131 at 508021704:P54 is unresolved after a fresh registry and retained-bank probe; the strict failure and separately controlled case-only qualification remain preserved. That page has no TextArea, and all dialogue cues resolve. No Choice or InlineMovie occurs. The arguments use wording, native order and inspected stills under AV-D; performed delivery and runtime remain unreviewed, and no technical grade or readiness promotion follows. B0252 adds three complete single-document Event families: archive reception and privacy, a wanted late Christmas visit and adapted karuta with unresolved outcome. Named initiative, separate memories, reports, graded permission and unfinished futures retain source-local horizons. No new person, unit, permanent membership or readiness promotion. B0252 covers three complete Event documents in three original single-document families, catalog 900–902: 620 native pages, 514 written pages, 106 command pages and 502 written-page voice references. All 95 bounded text/native parts and 170 selected sprite/object instances, 18 original background instances and six title instances were actually reviewed. The selected resources comprise 139 distinct sprite/object resources, 14 distinct backgrounds and four distinct title images. All 504 available, distinct WAV bindings remain UNHEARD. Two exact unresolved carriers remain separately qualified: command-only memory_0218_172 at509022101:P207 and written Emoco interjection vo_ing3_053_01_01_180 at511022301:P105;501 of502 written-voice references resolve. No Choice or InlineMovie occurs; runtime and continuous motion are unobserved. Source-grounded narrative interpretation proceeds within those limits; performed AV, readiness, monograph maturity and era-release requirements are not promoted. B0253 adds one complete original six-chapter Event family: assumed illness, two particular care grievances and a backstage attention strategy. Named choice and reluctance, separate reports and media roleplay, public/backstage knowledge and source-local temporal frames remain differentiated. No new person,unit or readiness promotion. B0253 covers one complete original six-chapter Event family200550/catalog903–908:512native pages,434written,78command-only,299written voice carriers and3402native visual occurrences. All72bounded text/native parts and155case-selected sprite renditions across69unique resources,13background occurrences across9unique backgrounds and2title images were actually reviewed. All306distinct named WAV resources, including7non-dialogue subtitle/title carriers, are hash-bound UNHEARD with no unresolved current-family cue. Complete cases contain no Choice,InlineMovie,LoopSe orItem field. Runtime/continuous motion and acoustic performance remain unobserved. No new identity,unit,READY,monograph maturity or era release is promoted;2053closed. B0254 adds one complete original six-chapter Event family: unequal wants, shared effort and a qualified ending. Specific practical support coexists with pressure and substitution;private rival encouragement is not universally disclosed;Yumeno’s deferredshoot/protestedrepeatweek remains unresolved. No newperson,unit orreadiness promotion. B0254 covers one complete original six-chapter Event family200560/catalog909–914:640native pages,574written,66command-only,495written voice pages and4116native visual occurrences. All103bounded text/native parts were actually acquired and losslessly restored. Actual selected-static review covers257case sprite/object instances across142unique resources (141sprites and1communication object),12background instances across6unique originals and2title images.503voice-carrier pages resolve501distinct waveform hashes;allUNHEARD,including reused cue216 within chapter3 and249 across chapters3/4. Complete scripts have no Choice,InlineMovie orLoopSe field;the Item field in chapter1 is retained. Encoded effects and static art are not observed runtime or acoustic performance. No new identity,unit,READY,monograph maturity or era release is promoted;2053closed. B0255 adds one complete original six-chapter Event family: three incompatible private propositions,real care and interference,and a shared LeSca wish before specified disclosure. Member-authored coordinated work recovers while the false head premise,Player’s incomplete access and Coney’s unperformed gossip intention remain. No new person,unit orreadiness promotion. This complete original six-chapter Event family, NM-EVENT-200570 (catalog 915–920), contains 545 native pages: 464 written records and 81 command-only pages, with 363 dialogue-associated voice references and 4,834 visual-reference occurrences. All six documents were reviewed in order with a known-then exit before the next chapter and a separate whole-family causal and epistemic reconstruction. The entering state is B0254/SourceLock 12.163; this unit proposes B0255/12.164. Voice performance remains UNHEARD and runtime remains UNOBSERVED. The remaining 2034 release is not complete; 2053 is closed. B0256 adds complete original six-chapter Eventfamily200580: a demand for live-show rank becomes five heterogeneous tests. Explicit Haru-friend and Hina/Emoco-family-like acknowledgment coexists with an official KARAKURI win,contested pearl ruling and wager coda preserving renewed rivalry. Local Mitsuba,new Yumeno pen-name horizon and attributed acts/reports remain distinct. No new person,unit orreadiness promotion. Six complete chapters contain624 native pages,527 written turns,97 command-only pages,521 dialogue-voice carriers and5249 visual references. All selected120 sprite/object resources,5 backgrounds and2 title images were actually inspected across304/11/2 instances. All528 distinct named waveform resources remain UNHEARD across528 carriers; no runtime or performed-voice claim. Chapterwise knowledge boundaries, two different draw reasons, three shown quiz answers versus announced team10/10, local Haru/Mitsuba presentation and the newly acquired Yumeno pen-name link remain separate. No readiness,era-release or2053 promotion. Complete original Event/category2/root100010 family200590, catalog927–932, six documents516024801–516024806:809native/707written/102command-only pages,461dialogue-voice cues and6501visual references. Entry remains B0256/SourceLock12.165; completed closure proposes B0257/12.166. Each chapter retains its actual known-then boundary before whole-family interpretation. The local feud is publicly ended and all four are reported to have failed the audition; Matsuri leadership acceptance is unestablished. All468 named waveform carriers remainUNHEARD; runtimeUNOBSERVED. Catalog order does not fix exact dates or Main insertion;2053UNOPENED. B0258 closes the six complete documents of original Event family 200600, 姉妹ガールズバンド！～4Uの新弟子！？～の巻, catalog 933–938, at SourceLock 12.167 after the genuine B0257/12.166 entering state. All 693 native pages comprise 576 written records and 117 command-only pages, with 523 dialogue-voice carriers and 5,952 visual references. Each chapter was completely read and frozen before the next; the whole family was reconstructed after all six. Selected stills were actually reviewed. All 530 named voice resources remain unheard, and runtime remains unobserved. T7S_B0259 concerns Event/category2/root100010, original family200610, ナナスタ・聖なる夜の悪だくみの巻, catalog939–944 and episodes518026001–518026006 in the admitted Japanese offline witness T7S_GAME_OFFLINE_JA_R484, corpus c20260909-r484. The entering published analytical boundary is B0258/SourceLock12.167. The source receipt binds506native pages:434TextArea records,72command-only pages,396dialogue-voice occurrences and3318visual references. All six text/native packets were actually acquired in83bounded parts, and every chapter was frozen before the next chapter exposure. Selected stills, backgrounds and title assets were actually viewed as recorded separately for each chapter. All403named waveform resources—396dialogue and7non-dialogue title/family-title cues—remain unheard. The38text turns without a named original dialogue cue are Oosugi twice in chapter2 and twice in chapter5, and34Player turns in chapter6. No continuous audiovisual runtime was inspected. Textual and static findings remain distinct from proposed performed-voice extensions. Administrative authority metadata is not literary evidence.
 
-Read the complete current ledger before editing; append stable history and patch current rows without changing unaffected bytes or IDs. Every non-administrative assertion requires an admitted witness/horizon, source locator and a reading/event/claim route. `UNKNOWN`, missing and explicit negative evidence are different. Stable IDs are never recycled. Retractions retain their old formulation and successor decision. Entry/current counts advance only after source verification and all linked responsibilities close together.
+T7S_B0260 continues this ledger through the single complete New Year calligraphy case in original Event family NM-EVENT-200620. See the B0260 component route below. The review carries 244 native pages and directly inspected selected original stills. All 164 named source WAVs remain unheard, and continuous runtime is unobserved.
+
+Read the complete manifest-bound logical ledger through its current owner, manifest and every ordered component before interpreting or editing; append stable history and patch current rows without changing unaffected bytes or IDs. Every non-administrative assertion requires an admitted witness/horizon, source locator and a reading/event/claim route. `UNKNOWN`, missing and explicit negative evidence are different. Stable IDs are never recycled. Retractions retain their old formulation and successor decision. Entry/current counts advance only after source verification and all linked responsibilities close together.
 
 ## Current state
 
-`event_records = 884`; `world_state_records = 25`; `thread_records = 47`; `chronology_and_dependency_edges = 1041`; `last_closed_block = T7S_B0172`. The admitted horizon contains 488 primary documents comprising every native Main family in `T7S_STACK_2034`, together with 87 source-bound inline movie-transcript occurrences across 86 unique source documents. Recommendation ranks 1–235 are consumed exactly; the formerly discontinuous EPISODE 3.0 ranks 179–218 are not duplicated. All eleven choice-bearing episodes are in EPISODE 1.0 and retain both authored branches; the ten later units have no authored choices. B0036 remains a recounted Seven Sisters interval. EPISODE 0.0 and 0.7 are later-consumed earlier-history families; Episode 5.0 has an explicit 2043 frame. Episode 6.0 is explicitly after AXiS and its tour and calls AXiS “last year,” but supplies no exact year; placement before Episode 5.0 is a bounded state-continuity inference. NANASUTA supplies no exact date or explicit relation to every Episode 6.0 event. The first 253 admitted i-n-g episode documents are integrated; all other non-Main and every 2053 semantic state remain outside this ledger horizon. Complete 2034 Main-family reading does not complete the separate 2034-era release. Source-family/menu topology remains owned by the topology document.
+`event_records = 2813`; `world_state_records = 29`; `thread_records = 57`; `chronology_and_dependency_edges = 2789`; `last_closed_block = T7S_B0260`. The admitted horizon contains1136primary documents:235Main,280i-n-g,349Intimacy,45Short,12Legend,9ManyMerryParty,48Birthday and158Event, comprising every native Main family in `T7S_STACK_2034`, together with 87 source-bound inline movie-transcript occurrences across 86 unique source documents. Recommendation ranks 1–235 are consumed exactly; the formerly discontinuous EPISODE 3.0 ranks 179–218 are not duplicated. All eleven choice-bearing episodes are in EPISODE 1.0 and retain both authored branches; the ten later units have no authored choices. B0036 remains a recounted Seven Sisters interval. EPISODE 0.0 and 0.7 are later-consumed earlier-history families; Episode 5.0 has an explicit 2043 frame. Episode 6.0 is explicitly after AXiS and its tour and calls AXiS “last year,” but supplies no exact year; placement before Episode 5.0 is a bounded state-continuity inference. NANASUTA supplies no exact date or explicit relation to every Episode 6.0 event. All280admitted i-n-g episode documents,349Intimacy across49complete family portfolios,45independent Short messages and12complete Legend documents/6native pairs plus9ManyMerryParty documents and48independent Birthday portfolios plus158Event documents in43original portfolios are integrated; all further non-Main and every2053semantic state remain outside this ledger horizon. Legend route ordinals/recollections support bounded ordering, not an exact Main calendar or observed intervening contests. Formal comparisons between independent Intimacy occurrences do not establish before/after or causal order. Complete 2034 Main-family reading does not complete the separate 2034-era release. Source-family/menu topology remains owned by the topology document.
+
+Read the [B0001 qualification](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0001-event-qualifications--2026-12-13) with EV-B0001-003 and EV-B0001-006 for the disputed authority, the handover and the limits of what was heard or shown.
+
+2026-12-13 · [B0002 fidelity review](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0002-event-qualifications--2026-12-13). Haru's first chapter separates a working test, a personal wish, a public promise and an admission decision.
+
+2026-12-13 · [B0003 fidelity review](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0003-event-qualifications--2026-12-13). Separate the gym, school contest and public test. Each performance has different witnesses and limits.
+
+2026-12-13 · [B0004 fidelity review](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0004-event-qualifications--2026-12-13). Haru challenges Rona and later asks her to judge what her help counts for. A return follows a new invitation.
+
+2026-12-13 · [B0005 fidelity review](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0005-the-order-of-the-offers--2026-12-13). Separate the reasons for helping, the assent to each occasion and the manager's guess at her destination.
 
 ## Event record contract
 
@@ -44,3035 +58,886 @@ Use `EV-B0001-001` for an event, where the stable block ID remains independent o
 
 `WORLD-0001` identifies a world/institution situation; `THREAD-0001` a continuing problem, promise or conflict; `EDGE-0001` a typed dependency. Each records its supported interval, current state, grounding events and retained transition history. A closed thread records the resolving event; silence does not close it. Offscreen causes remain uncertain when the source does not establish them.
 
-## Current event records
-
-All locator ranges are inclusive and resolve under witness `T7S_GAME_OFFLINE_JA_R484`, alias `c20260909-r484`. B0001 was closed under source-lock version 1.1; EPISODE 1.0 through B0011 under version 2.1; EPISODE.4U through B0016 under version 2.2; the interleaved EPISODE 2.0/KARAKURI recommendation prefix through B0024 under version 3.0; EPISODE 3.0 through B0041 under version 4.0; EPISODE 4.0 AXiS through B0054 under version 5.0; EPISODE 0.0 through B0060 under version 6.0; EPISODE 0.7 through B0063 under version 7.0; EPISODE 5.0 through B0069 under version 8.0; EPISODE 6.0 through B0076 under version 9.0; and EPISODE NANASUTA through B0079 under version 10.0. Canonical reconstruction stays in the 79 bounded readings linked from the current map. Unit-level causal integration lives in the eleven narrative syntheses; the separate eleven arc deep readings own their deletion-tested literary/formal arguments.
-
-| ID | Position and factual/causal record | State delta, threads, and evidence |
-| --- | --- | --- |
-| `EV-B0001-001` | **Seven Sisters' last live, shown through a recording.** An immense crowd calls to the unit; literal `七咲ニコル` declares both the last live and that the ending is where a beginning starts. The event is before the 2034 office frame; the first manager later reports that dissolution occurred two years earlier. Exact calendar date remains unknown. | Establishes the legacy object replayed by the Player and the episode's ending/beginning formulation. Advances `THREAD-0001` by supplying the inheritance it must transform. `t7s://c20260909-r484/v1/script/scout_000_00_01.json__8df3fd723276f650?doc=primary&log=0#/Pages/0` through `...&log=14#/Pages/14`; decisive line at `...&log=11#/Pages/11/TextArea/Dialogue`. |
-| `EV-B0001-002` | **The Player's legacy fixation and Nanasta's scarcity are established.** In the 2034 office, `PLAYER` replays the live, idealizes the six named Seven Sisters, recalls wanting to make a “second” unit, and concludes that girls like them will not reappear. `支配人` reports a two-year cultural decline and idol ice age; the Player independently confirms poor local viewership and lack of content. | Establishes `CHAR-0001`, `WORLD-0001`, and the attributed `WORLD-0002`; opens the actionable deficit in `THREAD-0001`. Pages/logs 15–67; `...&log=25#/Pages/25/TextArea/Dialogue`, `...&log=26#/Pages/26/TextArea/Dialogue`, and `...&log=44#/Pages/44/TextArea/Dialogue` through `...&log=64#/Pages/64/TextArea/Dialogue`. |
-| `EV-B0001-003` | **The first manager imposes succession.** He announces an imminent wandering trip, invents an “upper management” rationale, and names the Player second Nanasta manager before requesting consent. The Player contests the process, the institution's lack of idols, and the incumbent's failures without rejecting the underlying dream. | Changes `CHAR-0001`, `CHAR-0002`, `REL-0001`, `REL-0002`, and `UNIT-0002`; advances `THREAD-0001`. Pages/logs 68–93; appointment at `...&log=80#/Pages/80/TextArea/Dialogue`; objection at `...&log=82#/Pages/82/TextArea/Dialogue` through `...&log=93#/Pages/93/TextArea/Dialogue`. |
-| `EV-B0001-004` | **Coney arrives as support and actively conceals prior identity/history.** She joins the criticism, self-identifies as `六咲コニー` and a `ジャーマネ`, is presented as the Player's right hand and industry senior, and twice prevents the first manager from completing `ナナサ…`. | Establishes `IDENTITY-0003`, `CHAR-0003`, `KNOW-0003`, `REL-0003`–`REL-0006`; opens `THREAD-0002`. Pages/logs 94–130; introduction at `...&log=116#/Pages/116/TextArea/Dialogue` and `...&log=117#/Pages/117/TextArea/Dialogue`; concealment at `...&log=113#/Pages/113/TextArea/Dialogue` through `...&log=126#/Pages/126/TextArea/Dialogue`. |
-| `EV-B0001-005` | **The rebuilding mission is revised and accepted.** Coney reframes the goal from recreating old idols to gathering girls born in and needed by the present, making a new “now” idol image and proposed “Nanasta Sisters.” The Player recognizes that fixation on Seven Sisters hid the future. Both page-151 choice branches are retained: plentiful love, or low confidence repaired into a promise to try. Both converge on the “new Nanasta.” | Moves `CHAR-0001` from discouragement to bounded commitment, establishes Coney's support obligation, updates `REL-0003`/`REL-0004` and `UNIT-0002`, and advances `THREAD-0001`. Pages/logs 131–160, including both branches 152–153 and 154–158; mission at `...&log=142#/Pages/142/TextArea/Dialogue` through `...&log=149#/Pages/149/TextArea/Dialogue`; convergence at `...&log=159#/Pages/159/TextArea/Dialogue`. |
-| `EV-B0001-006` | **The HoloCom is transferred, the first manager departs, and scouting becomes the next action.** The device appears ordinary and common to the Player but is claimed to contain something special. After departure, Coney reveals familiar address for the former manager, blocks the Player's near-recognition, and redirects attention to recruitment. | Establishes `WORLD-0003`; opens `THREAD-0003`; leaves `THREAD-0002` unresolved; converts `THREAD-0001` from intention to immediate scouting direction. Pages/logs 161–194; device claim at `...&log=167#/Pages/167/TextArea/Dialogue` through `...&log=175#/Pages/175/TextArea/Dialogue`; recognition/concealment at `...&log=180#/Pages/180/TextArea/Dialogue` through `...&log=193#/Pages/193/TextArea/Dialogue`; next action at `...&log=194#/Pages/194/TextArea/Dialogue`. |
-| `EV-B0002-001` | **Haru frames the first-meeting story from a later narrating position.** Sixteen-year-old first-year student 春日部ハル introduces ordinary girls who meet, struggle, and become “Sisters,” born from one girl's dream and a small HakoSta, then asks `キミはなにがしたい？` before withholding her own answer. | Establishes the retrospective frame and recurring desire question without importing later events into the entering state. Opens the chapter's subject route `CHAR-0004`. Episode `201000101`, pages/logs 0–16; decisive question at `t7s://c20260909-r484/v1/script/scout_001_01_01.json__254b557ec7fc6874?doc=primary&log=14#/Pages/14/TextArea/Dialogue`. |
-| `EV-B0002-002` | **A stale cleaning notice brings Haru to Nanasta, where she refuses idol work and accepts cleaner work.** Coney solicits enthusiasm with a generic happy-job description before naming “idol”; Haru says she hates idols and came only to clean. Coney secures a cleaning contract, and Haru responds positively to the unused, dirty HakoSta. | Establishes `IDENTITY-0004`, `CHAR-0004`, `REL-0007`–`REL-0010`; advances `THREAD-0001` while preserving explicit refusal. Episode `201000101`, pages/logs 20–83; refusal at `t7s://c20260909-r484/v1/script/scout_001_01_01.json__254b557ec7fc6874?doc=primary&log=57#/Pages/57/TextArea/Dialogue`, cleaning acceptance at logs 62–83. |
-| `EV-B0002-003` | **Cleaning uncovers old idol media; Coney coerces an equipment test, and Haru creates a non-idol singing role.** Haru and the Player find a worn HoloCom with a silent August 2016 recording. Coney invokes expansive contract terms to compel singing. Haru admits song is fun and liked but says it cannot make people smile; the Player calls the arrangement fraud-like. Haru keeps the role as cleaner/equipment checker while insisting it is not idol work. | Establishes `WORLD-0004`; advances `CHAR-0001`, `CHAR-0003`, `CHAR-0004`, `REL-0007`–`REL-0010`, and `THREAD-0004`. Episodes `201000102`–`201000103`; contract at `t7s://c20260909-r484/v1/script/scout_001_01_02.json__09458c8085ef31d9?doc=primary&log=49#/Pages/49/TextArea/Dialogue`; pleasure/refusal and ethical objection at `t7s://c20260909-r484/v1/script/scout_001_01_03.json__7a6b811a036468c1?doc=primary&log=7#/Pages/7/TextArea/Dialogue` through `...&log=19#/Pages/19/TextArea/Dialogue`. |
-| `EV-B0002-004` | **Stage light elicits Haru's recounted former-idol interval.** Her brother submitted an application without permission; she won, endured harsh training, repeated gravure work and replaceability threats, and was ordered to earn rather than pursue ideals. After her debut failure, her brother was mocked and stopped attending school. Haru made her idol work the cause and withdrew. | Establishes the past basis for Haru's present refusal and `KNOW-0006`; introduces `IDENTITY-0005`/`CHAR-0005`. This is a narrated prior interval, not simultaneous present action. Episode `201000104`, pages/logs 7–41; replaceability at log 25, earning command at log 35, conclusion at log 41. |
-| `EV-B0002-005` | **Coney performs, Haru recognizes her, and Haru discloses the former career.** The stage presentation changes from an unlit Nanasta background to a crowd-lit stage and a distinct character resource during Coney's song. Haru begins naming Seven Sisters' 七咲; Coney asserts that 六咲コニー and “七咲-something” are different people. Haru agrees to the fiction, then explains she quit and believes she has no right or wish to return. | Sharply advances `THREAD-0002`, establishes `KNOW-0005`, updates `CHAR-0003`/`004` and `UNIT-0001`. Coney≈Nicole becomes a high-confidence bounded inference, not machine identity or Player knowledge. Episode `201000104`, logs 43–79, especially 47–58 and 67–77; follow-through in `201000105`, logs 0–20. |
-| `EV-B0002-006` | **Coney separates wanting from talent and institutional label.** After hearing Haru's causal guilt, Coney describes a singing/dancing group leader for whom `すごいね` was lonely, says the first memory was only `これがしたい！`, and proposes that an idol may be “not idol.” Asked why Nicole quit, she denies being Nicole while saying Nicole follows what she wants and may now be a skilled manager. Haru agrees to one last equipment test. | Recontextualizes `EV-B0002-005`, advances `CHAR-0003`/`004`, `KNOW-0005`, `THREAD-0002`, and `THREAD-0004`. Episode `201000106`, logs 15–72; `すごいね` at 38, desire at 43–44, Nicole question/answer at 48–51, category proposition at 56. |
-| `EV-B0002-007` | **Haru completes the final test, resigns, and is allowed to leave.** When the Player admits the recruitment intent, Coney asks what Haru wants. Haru answers through weakness/comparison, then says Nanasta's comfort will become painful and quits. The Player offers to retain the cleaner position; Coney says the next decision must be Haru's and predicts her return. | Makes departure available and therefore preserves the possibility of a later voluntary return. Advances `REL-0007`–`REL-0010`, `THREAD-0001`, and `THREAD-0004`; Coney's “first cohort” remains prediction, not membership. Episode `201000107`, logs 0–40; question at 15, resignation at 21–29, decision-space statement at 34. |
-| `EV-B0002-008` | **A park encounter turns advice to Yūki into Haru's self-recognition.** A young girl is mocked for wanting an outdated idol role. Haru admits she wants song and stage again, tells the child not to abandon a real desire whatever others say, and promises she too will not give up. She also repeats that idols must not cry and must make everyone smile. | Moves `CHAR-0004` from defensive refusal to articulated desire; advances `THREAD-0004`. The no-cry rule remains an unresolved possible residue, not a settled norm. Episode `201000108`, logs 3–57; desire at 28–29, advice at 40–54. |
-| `EV-B0002-009` | **Haru returns, auditions, receives a family correction, consents, and becomes Nanasta's first current performer while remaining its cleaner.** She explicitly names love of singing/dancing and asks for an audition. Both post-audition choice branches converge. Her brother rejects her causal blame and passes her. The Player discloses Nanasta's limited opportunities and asks; Haru agrees. The first assigned work is finishing the cleaning. | Updates `KNOW-0006`, all Haru relationship pairs, `CHAR-0001`/`003`/`004`/`005`, `UNIT-0002`, and `WORLD-0001`; materially advances `THREAD-0001` and `THREAD-0004`. Episodes `201000108`, logs 61–78, and `201000109`, logs 0–51 including both branches at 5–9; family correction at 19, consent at 35–37, cleaning at 43–48. |
-| `EV-B0003-001` | **Musubi privately denies the public “perfect honor student” construction.** Her prologue repeats others' description—top academics/sport, universal model, cool and enviable—then says such a person cannot exist. The nature of the omitted imperfection remains unknown. | Establishes `IDENTITY-0006`, `CHAR-0006`, `KNOW-0007`, and opens `THREAD-0005`. Episode `201000201`, pages/logs 0–5; break at `t7s://c20260909-r484/v1/script/scout_002_01_01.json__8f8fabffc32c7073?doc=primary&log=5#/Pages/5/TextArea/Dialogue`. |
-| `EV-B0003-002` | **Musubi enforces a school boundary while peers turn her action into public spectacle.** She stops Coney and Player as suspicious outsiders at a restricted boundary and orders them out. Students list achievements and beauty, name her perfect girl, and chant despite her objections to disclosure and embarrassment. | Establishes `UNIT-0003` and the public/private asymmetry in `KNOW-0007`; advances `CHAR-0006` and `THREAD-0005`. Episode `201000201`, logs 9–35; boundary at 21–23, peer narration and objection at 24–33. |
-| `EV-B0003-003` | **Coney converts boundary enforcement into charisma, offers idol work, and persists after Musubi's explicit refusal.** Peers call idols outdated yet imagine Musubi excelling; Musubi states no interest and again expels the pair. Coney admires the departure and refuses to give up; the Player remains interested and foregrounds beauty. | Establishes `REL-0013`/`REL-0014`; leaves `THREAD-0005` open with no consent, audition, or membership. Episode `201000201`, logs 36–52; refusal at 41 and 47, persistence at 49–52. |
-| `EV-B0003-004` | **A private ordinary preference is discovered and used to compel the act Musubi specifically excludes.** Coney and Player find Musubi secretly enjoying yakisoba bread; Haru arrives as recruitment help. Musubi again refuses idol work and asks that the preference remain private because it conflicts with her image. Coney conditions silence on a favor; Musubi excludes idol work and then says song alone is forbidden, but Coney starts the music. The Player asks Haru to trust Coney's method. | Advances `CHAR-0001`, `003`, `004`, `006`, `KNOW-0007`, `REL-0013`–`0018`, and `THREAD-0005`. Episode `201000202`, logs 1–87; image response at 16–20, secret request at 56–71, leverage and explicit exclusions at 72–87. |
-| `EV-B0003-005` | **The elided forced song exposes a cute singing mode that Musubi interprets as ridicule-worthy.** Haru reports that Musubi sang enthusiastically, Coney calls the dance perfect, and all three recruiters say the voice is cute rather than bad. Musubi assumes they will laugh, loses her controlled register, cries, and runs; she returns only to renew the bread secrecy request. Coney treats the childlike side as intensified appeal. | Establishes the singing-belief state in `KNOW-0008`; advances `CHAR-0006`, `REL-0013`–`0018`, and `THREAD-0005` without creating consent. Episode `201000203`, logs 0–27; self-judgment at 8–13, return for secrecy at 19–23, renewed pursuit at 24–27. |
-| `EV-B0003-006` | **Rival producers claim Musubi, ignore her stated view, force a secret-themed costume and another song, and expose the result to classmates.** The near-defunct St. Corsica idol-club president claims Musubi for her club; Coney claims her for Nanasta. Musubi says neither interests her and repeatedly asks where her opinion went. Coney's yakisoba-bread costume violates the earlier secrecy request; both organizers admire resistance and order a song over `歌だけはダメ`. Classmates hear, express surprise rather than ridicule, and Musubi flees in distress while the producers celebrate a “new charm.” | Establishes `IDENTITY-0007`, `CHAR-0007`, and `UNIT-0004`; advances `CHAR-0001`, `003`, `004`, `006`, `KNOW-0008`, all Musubi relation pairs, `UNIT-0003`, and `THREAD-0005`. Episodes `201000204`, logs 5–57, and `201000205`, logs 0–27; opinion at 20–26 and 47–57, peer discovery at episode 205 logs 10–21. |
-| `EV-B0003-007` | **Musubi voluntarily seeks singing lessons to repair her public image while again rejecting assumed idol membership.** She comes to Nanasta herself because classmates heard her sing, asks for instruction, and says the perfect version makes everyone happy. Haru and the Player accept the training request; Musubi authorizes direct name address in that relation. Coney voices a plan to convert training into membership, which Musubi hears and rejects. | Restores domain-specific agency, updates `CHAR-0001`, `003`, `004`, `006`, `REL-0013`–`0018`, and advances `THREAD-0005`. Episode `201000206`, logs 8–35; membership correction at 10–11, reason/request at 13–20, training agreement at 21–35. |
-| `EV-B0003-008` | **Training elicits the causal history of perfection and Musubi's disallowed desire.** Musubi says study and sport were learned rather than effortless: taking first place made parents and others happy, so she became the perfect cool student they wanted. She admits liking song and wanting karaoke with friends, but predicts disappointment. Haru questions the prediction and proposes showing everyone the “real Musubi.” Both Player branches are retained and converge on that proposal. | Recontextualizes `EV-B0003-001`–`003`; establishes the fuller `KNOW-0007`/`0008`, advances `CHAR-0004`/`006`, `REL-0015`–`0020`, and materially narrows `THREAD-0005`. Episode `201000207`, logs 0–28, including choice at 21 and both authored branches 22–26; causal account at 11–15 and convergence at 27–28. |
-| `EV-B0003-009` | **Musubi takes the public test and receives evidence that affection can include the singing self.** A local audience and livestream are prepared. Musubi wants to wait for perfection but ultimately says she will appear with Haru. After the elided performance, students call the voice cute, chant, and say the new side increases their affection; Haru says Musubi smiles because she enjoys singing and likes both her cool and cute selves. Musubi receives this without yet abandoning the rule that she should be cool. | Corrects Musubi's predicted rejection in `KNOW-0008`, advances `CHAR-0004`/`006`, `REL-0015`–`0020`, `UNIT-0003`/`0004`, `WORLD-0002`, and `THREAD-0005`. Episode `201000208`, logs 1–18, and `201000209`, logs 0–26; decision to appear at episode 208 logs 14–17 and reception at episode 209 logs 4–25. |
-| `EV-B0003-010` | **Haru's friendship invitation produces explicit Nanasta consent, followed immediately by an unresolved privacy breach.** Haru asks Musubi to do idol work together as a friend; Musubi accepts, calls her Haru, and receives the Player's welcome. She then refuses revealing costumes and privately explains why. Coney repeats the private self-report while the stream and microphones remain live; viewers turn it into fandom novelty. Musubi collapses, and Coney defers apology while the Player proposes placation. | Makes Musubi Nanasta's second consenting current performer, updating `CHAR-0001`, `003`, `004`, `006`, `REL-0013`–`0020`, `KNOW-0009`, `UNIT-0002`, `WORLD-0001`, and `THREAD-0001`. `THREAD-0005` remains open around plurality and boundary protection. Episode `201000209`, logs 27–59; invitation/acceptance at 27–37, costume boundary at 38–43, live disclosure and response at 44–59. |
-| `EV-B0004-001` | **Nicole's recorded promise gives Rona an inherited care-goal, and Rona voluntarily asks to pursue it.** Literal `七咲ニコル` promises to make downcast and crying listeners smile. Rona remembers idols as people who gave her courage and wants to support someone in turn. At a donut café Coney frightens her with an abrupt approach; the Player stops the forced scouting and begins to leave. Rona then stops them herself, names herself, and asks to become an idol like Nicole. | Establishes `IDENTITY-0008`, `CHAR-0008`, `KNOW-0010`, `REL-0021`–`0024`, and opens `THREAD-0006`; advances `THREAD-0001`. Episode `201000301`, logs 0–8 and 37–75; anti-force intervention at 58–67 and Rona's request at 68–75. Her request is voluntary in this scene but its Nicole/Coney information basis is qualified by `EV-B0004-002`. |
-| `EV-B0004-002` | **Rona demonstrates real skill through Nicole imitation and identifies Coney as Nicole; Coney denies and blocks clarification.** After Coney starts an immediate live-format lesson over Rona's stated unreadiness, Musubi and Haru praise Rona's elided performance. Rona says she reproduced Nicole from memory and joined because Nicole invited her, pointing to Coney. Coney panics, asserts separate identity, invents work, and physically interrupts the Player's question. Haru and Musubi understand; the Player remains oblivious. | Advances `CHAR-0001`, `003`, `004`, `006`, `008`, `KNOW-0002`, `0005`, `0010`, `0011`, all Rona relation pairs, and `THREAD-0002`/`0006`. Episodes `201000302`, logs 11–27, and `201000303`, logs 1–25; identity recognition/denial at episode 303 logs 7–25. Strong reader inference is not literal route merger or Player knowledge. |
-| `EV-B0004-003` | **Rona explains imitation as the route by which a shy, clumsy child acquired courage and belonging.** She arrives early, cleans Nanasta because it belongs to idols and guests, and says peers first praised her when she dared imitate Nicole's dance. Nicole's song gave her a place; she wants to give another person energy in turn. Haru, Musubi, and Rona cohere as a three-person practice group while the Player imagines revival and surpassing Seven Sisters. | Establishes fuller `KNOW-0010`; advances `CHAR-0001`, `004`, `006`, `008`, `REL-0021`–`0028`, `UNIT-0002`, `THREAD-0001`, and `THREAD-0006`. Episode `201000304`, logs 1–36; causal account at 18–24 and group cohesion at 28–36. |
-| `EV-B0004-004` | **Nicole-likeness turns from a useful model into an exclusive worth criterion, and Rona withdraws.** Although the trio's practice has improved and synchronized, Rona rejects it because Nicole is greater and concludes she cannot become an idol like Nicole. Coney remains silent. Rona then stays away for three days and plans to resign, describing herself globally as weak. | Advances `CHAR-0003`, `004`, `006`, `008`, `KNOW-0010`, and `THREAD-0006`; creates a temporary participation rupture in all Rona relation pairs without ending membership interest. Episodes `201000305`, logs 0–13, and `201000306`, logs 1–5 and 20–28. |
-| `EV-B0004-005` | **Haru searches as a friend, compels a street battle, and obtains public evidence that initially fails to repair Rona's belief.** Haru says she does not want to lose a new friend and can imagine with Rona and Musubi a group greater than idols; Musubi waits at Nanasta. Haru then makes return the stake of an immediate street live over Rona's objection. Passersby who call idols old nevertheless respond with interest, but Rona still judges the act only by its failure to resemble Nicole. | Advances `CHAR-0001`, `004`, `006`, `008`, `REL-0021`–`0028`, `WORLD-0002`, `THREAD-0001`, `0004`, and `0006`. Episodes `201000306`, logs 6–18 and 29–40, and `201000307`, logs 0–10. The Player explicitly names Haru's method forceful; later return does not retroactively authorize the battle. |
-| `EV-B0004-006` | **Private, relation-specific testimony separates Rona's effect from Nicole's identity and produces a chosen return.** Haru removes Rona from the crowd, buys juice, shares silence, admits her own uncertainty, and names Rona's concrete care and effort. She says Rona has already made her more forward-looking—not merely as an idol, but as the girl Tsunomori Rona. Rona asks whether she herself can give courage; Haru and the Player say she already has, and Rona chooses to try again. | Establishes the local correction in `KNOW-0010`; advances `CHAR-0001`, `004`, `008`, `REL-0021`/`0022`, `0025`/`0026`, and `THREAD-0004`/`0006`. Episode `201000307`, logs 11–67; specific recognition at 37–47, Player corroboration at 50–54, and return at 55–67. |
-| `EV-B0004-007` | **Rona accepts self-presentation without abandoning Nicole as an aspiration and completes a reciprocal-support debut.** Before the streamed debut she asks whether she may be herself. Both Player branches are retained: direct affirmation, or a joke corrected by Haru/Musubi and Rona. Rona says she still wants idol work and keeps Nicole as her goal. Onstream she says she wants to encourage viewers, then also asks for their support; the audience identifies the reciprocity. The performance itself is elided. | Makes the new self/aspiration distinction actionable, advances `CHAR-0001`, `004`, `006`, `008`, `KNOW-0010`, all Rona relation pairs, `UNIT-0002`, `WORLD-0001`, and `THREAD-0001`/`0006`. Episodes `201000308`, logs 1–19 including both branches 11–16, and `201000309`, logs 0–5. No singing-quality or acoustic claim follows. |
-| `EV-B0004-008` | **Coney names a non-replicative succession motive; Rona claims third-member familiarity, then immediately relapses after an accident.** Coney says advice from her could move Rona toward Nicole but would be wrong because she wants the girls to become new-era idols who surpass `私たち`; the Player's identity question is interrupted again. Coney praises Rona's own performance. Rona identifies herself as a Sisters member and asks the Player to call her `ロナ`. After jumping, falling, and tearing a costume, she again infers that a clumsy person cannot be an idol. | Strengthens but does not resolve `THREAD-0002`/`KNOW-0011`; makes Rona Nanasta's third current performer in `UNIT-0002`/`WORLD-0001`; advances `CHAR-0001`, `003`, `004`, `006`, `008`, `REL-0021`–`0028`, and leaves `THREAD-0006` open around unstable self-worth. Episode `201000309`, logs 9–50; succession motive at 13–19, membership address at 28–35, relapse at 42–50. |
-| `EV-B0005-001` | **Hime rejects the passive-princess script, then enters Nanasta as a working protector whose effect precedes recruitment.** In the prologue 野ノ原ヒメ denies that someone with something to protect needs cuteness or a rescuer, yet imagines a place, chance, and `家族` that might let her become cute. At Nanasta she arrives as a competent tofu deliverer, tells frightened Rona to eat and stand straight, and later refuses an appearance-led idol offer. | Establishes `IDENTITY-0009`, `CHAR-0009`, `KNOW-0013`, and `THREAD-0007`; advances `CHAR-0003`, `004`, `006`, `008`, `REL-0029`–`0034`, `THREAD-0001`, and `0006`. Episode `201000401`, logs 0–10, 14–20, and 21–61; exact source begins `t7s://c20260909-r484/v1/script/scout_004_01_01.json__9e26666955a9372f?doc=primary&log=0#/Pages/0/TextArea/Dialogue`. |
-| `EV-B0005-002` | **The tofu shop makes Hime's protection claim materially true, while Coney imposes a test over refusal.** Hime serves customers, handles products, deliveries, cooking, clothing, her father, and younger siblings as the shop/household's practical center. Rona asks to wait; after another refusal Coney declares a public signboard-girl test. The song itself is elided. Hime accurately describes idol labor and interest but says it does not suit her; Musubi explicitly says force is wrong given the family circumstances. | Establishes `IDENTITY-0011`–`0013`, `UNIT-0005`, and the labor side of `THREAD-0007`; advances `CHAR-0001`, `003`, `006`, `008`, `009`, `REL-0029`–`0036`, and `THREAD-0001`/`0005`/`0006`. Episodes `201000402`–`201000403`; exact scripts `scout_004_01_02.json__4c6b2ec4b7f43c93` and `scout_004_01_03.json__ee31a7a812eece40`, complete logs 0–28 and 0–29. No later success retroactively authorizes the test. |
-| `EV-B0005-003` | **A reciprocal labor encounter opens Hime's private grief/desire conflict.** The Player walks to save money for Nanasta; Hime returns to offer an old-bicycle ride and chooses a sunset riverbank detour. She identifies the bicycle as her late mother's, explains that her mother's promise made later praise painful, admits envy of `可愛い`/`女らしい`, and treats sibling care, lack of time, and her `男勝り` self as reasons the desire may be impermissible. | Establishes `IDENTITY-0010`, the grief/desire distribution in `KNOW-0013`, and `REL-0029`/`0030`; advances `CHAR-0001`, `009` and `THREAD-0007`. Episode `201000404`, logs 5–53; `t7s://c20260909-r484/v1/script/scout_004_02_02.json__7975f18a06c661e1?doc=primary&log=5#/Pages/5/TextArea/Dialogue` through `...&log=53#/Pages/53/TextArea/Dialogue`. |
-| `EV-B0005-004` | **Hime agrees to a low-audience HoloCom-assisted song and receives a practice-based alternative, but does not yet join.** The Player projects current Nanasta performers from a carried HoloCom so Hime can imagine a group live; after objecting to an abrupt solo, she agrees. The song is elided. He reframes cuteness as becoming through training and public work. Hime begins asking whether he could make her cute, stops herself, and reasserts shop/family duty. | Gives `WORLD-0003`/`THREAD-0003` a matching functional HoloCom instance without proving device identity or special contents; advances `CHAR-0001`, `009`, `REL-0029`/`0030`, and `THREAD-0007`. Episode `201000404`, logs 54–64, and `201000405`, logs 0–15; exact second script `scout_004_02_03.json__a0971e385f1d543a`. The Player's becoming model is useful but retains gender and producer-authority limits. |
-| `EV-B0005-005` | **Childhood evidence and redistributed care change the conditions of Hime's decision.** A sepia memory shows child Hime already using paternal `オレ` while wanting to become cute, defeating a post-loss false-mask account. In the present, Nanasta helps at the shop and with siblings; Rona explains Hime's concrete energizing effect and shared desire. Hime admits the wish but refuses to burden family. Her father and siblings claim capacity and support; Hime then consents in her own caregiving idiom and thanks them. | Corrects Hime's solitary-burden belief in `KNOW-0014`; advances `CHAR-0001`, `003`, `004`, `006`, `008`, `009`, `REL-0029`–`0036`, `UNIT-0002`/`0005`, and `THREAD-0001`, `0005`–`0007`. Episode `201000406`, logs 1–52; exact script `scout_004_03_02.json__5e34150643ca454c`. The decision follows changed material support and does not authorize earlier pressure. |
-| `EV-B0005-006` | **Hime assents to a shopping-district live, publicly combines shop and idol identities, and an unidentified customer opens a clue.** Coney proposes an immediate guerrilla live; after surprise, Hime tells the group to call everyone once it is framed as showing her decision to the community. The performance is elided. The district calls her its princess; her father sends her out as both parents' daughter; both Player branches converge on her signboard-girl/top-idol declaration. A literal `？？？` customer then appears familiar to the Player, while Coney hints at autograph significance and withholds explanation. | Moves Hime into current membership/public practice in `UNIT-0002`/`WORLD-0001`, advances `THREAD-0001`/`0007`, and opens `IDENTITY-0014`, `KNOW-0015`, and `THREAD-0008`. Episode `201000406`, logs 53–62, and `201000407`, logs 0–20 including both authored branches; exact second script `scout_004_03_03.json__dbb1903e63342c48`. The woman's name and role remain unknown. |
-| `EV-B0005-007` | **A streamed debut confirms Hime as the fourth performer and expands Nanasta's family language.** Haru, Musubi, Rona, and the Player answer Hime's pre-debut doubt; the act itself is elided. Hime calls Rona a new younger sister and asks her to drop honorific speech. The Player calls all Nanasta idols family; Coney sets a world-scale goal beyond Seven Sisters. | Establishes Hime as Nanasta's fourth current performer in `WORLD-0001`/`UNIT-0002`; advances `CHAR-0001`, `003`, `004`, `006`, `008`, `009`, `REL-0029`–`0034`, and `THREAD-0001`, `0006`, `0007`. Episode `201000408`, logs 1–7, and `201000409`, logs 0–12; scripts `scout_004_04_02.json__e64dada90214b4bb` and `scout_004_04_03.json__1793a050a9549a77`. |
-| `EV-B0005-008` | **The costume coda proves membership is not blanket consent.** Coney presents an extremely frilled costume, Haru joins the pressure, Hime tries to force herself into a rhetoric of resolve and flees by bicycle. Musubi again names excessive force as wrong. The Player finds Hime at the riverbank, where she tells her late mother that becoming cute is difficult. Hime is never shown wearing the costume. | Preserves `THREAD-0007` as open around the terms of feminine/idol practice and advances Musubi's outward ethical role in `THREAD-0005`; qualifies `REL-0029`–`0034` and Nanasta's “family” claim. Episode `201000409`, logs 13–35. This refusal neither revokes membership nor receives retroactive override from the completed debut. |
-| `EV-B0006-001` | **Momoka enters as an intensely selective viewer and skilled player rather than an empty “lazy” type.** She closely evaluates an idol anime, assumes the visible work is easy, and assigns unfinished preparation to “tomorrow's Momoka.” At the arcade she defeats Coney decisively, prioritizes anime/sleep over a rematch, and says she lives honestly according to her feelings. Coney recognizes candidacy but turns the encounter into personal rematch pursuit and forgets scouting. | Establishes `IDENTITY-0015`, `CHAR-0012`, `KNOW-0016`, `REL-0037`–`0040`, and `THREAD-0009`; advances `CHAR-0001`, `003` and `THREAD-0001`. Episode `201000501`, logs 0–9 and 12–52; exact source begins `t7s://c20260909-r484/v1/script/scout_005_01_01.json__4d2f2a36f33a5173?doc=primary&log=0#/Pages/0/TextArea/Dialogue`. Skill, preference, willingness, and durable follow-through remain separate. |
-| `EV-B0006-002` | **A named idol stage elicits voluntary participation and a successful first act, but lessons trigger immediate withdrawal.** After refusing a stale rematch, Momoka lights up at `ステージ`/`アイドル`, explicitly volunteers, and later cites reported talent and cute costumes when offering to join. The act is elided. She then says talent should make lessons unnecessary, invokes effortless anime success, and quits when practice is required. | Advances `CHAR-0001`, `003`, `004`, `008`, `009`, `012`, `KNOW-0016`, `REL-0037`–`0042`, `THREAD-0001`, and `0009` without creating durable lesson consent. Episodes `201000502`–`201000503`; exact scripts `scout_005_01_02.json__aac3190bc4ef6fca` and `scout_005_01_03.json__15786b998c7f9fd1`, complete logs 0–37 and 0–24. Coney's exaggerated “legendary Nanasta” description remains part of the information context. |
-| `EV-B0006-003` | **Girls-band identification repeats the image-without-apprenticeship cycle.** Momoka arrives at a music shop with a complete self-chosen rock costume after watching a band anime but cannot play guitar. Coney invents a Nanasta band vacancy and offers leadership; Momoka accepts. At Nanasta she presents the other four girls as members, then dissolves the band for “musical differences” when instrument practice and ongoing commitment become salient. Coney proposes miming and repaired audio; the Player rejects it. | Advances `CHAR-0001`, `003`, `004`, `006`, `008`, `009`, `012`, `REL-0037`–`0042`, `THREAD-0001`, and `0009`; supplies a repeated causal counterexample rather than a new identity. Episodes `201000504`–`201000505`, complete logs 0–41 and 0–32, including both Player branches at episode 504 logs 16–20. The branches differ only in immediate correction of `ハチスカ` and converge before the offer. |
-| `EV-B0006-004` | **Recruitment escalates into capture, explicit refusal, and narrowly transactional assent.** Coney scripts the group, compares Momoka to an arcade prize, and orders the Player/Rona to block exits. Momoka says idol work is tiring, wants candy and leisure, and believes others are more suited. The group then displays an unreleased Chubax, promises audition rewards and flavor design, and obtains agreement to be an idol `あと一回だけ`. | Opens the acute coercion state in `THREAD-0009`; advances `CHAR-0001`, `003`, `004`, `006`, `008`, `009`, `012`, `REL-0037`–`0042`, and `THREAD-0001`. Episode `201000506`, logs 1–71; exact script `scout_005_03_02.json__abe2e8a765473f7b`. The assent is to one product audition under promised reward, not Nanasta membership. |
-| `EV-B0006-005` | **The audition ends through a scripted loss and a participation gift carrying Coney's next intervention.** The Player reads a prepared result awarding the commercial to contestant 14; Momoka asks whether 14 existed, accepts candy/keepsake, says the work exhausted her, and leaves again. The Player says another chosen path should be accepted. Coney's remaining script and laughter reveal an unfinished plan. | Establishes the staged-result and hidden-intervention side of `KNOW-0017`; advances `CHAR-0001`, `003`, `012`, `REL-0037`–`0040`, and `THREAD-0009`. Episode `201000507`, logs 0–22; exact script `scout_005_03_03.json__88bbc9b65fe36285`. The source does not independently establish a real contestant 14 or fair competition. |
-| `EV-B0006-006` | **Before Momoka returns, Nanasta has assumed a five-person formation; Hime names the force problem and Rona renews the Nicole clue.** The group worries that Momoka has not arrived for a scheduled stream despite a schedule hidden with her gift. Hime says an unwilling person should not be forced. Rona proposes `ニコさ――じゃなくてコニーさん` as substitute, and the group is silent when the Player asks why a manager should perform. | Advances `THREAD-0002`, `0007`, and `0009`; updates `KNOW-0002`, `0011`, `0017`, `CHAR-0001`, `004`, `006`, `008`, `009`, and `REL-0037`–`0042`. Episode `201000508`, logs 1–10; exact script `scout_005_04_02.json__9d72b049233b6e11`. The silence marks an asymmetry but does not establish exact knowledge for every participant. |
-| `EV-B0006-007` | **A deliberately selected sports-idol anime produces self-initiated preparation, a successful stream, and current formal admission.** Momoka arrives saying she came to be an idol, memorized the material, and has full power. Coney discloses that she planted an old sports-training idol anime because Momoka would model it, along with the schedule. After the elided stream, the Player reports favorable response and formally admits her; Momoka enthusiastically accepts and says she loves idols. | Makes Momoka Nanasta's fifth current performer in `WORLD-0001`/`UNIT-0002`; advances `CHAR-0001`, `003`, `004`, `006`, `008`, `009`, `012`, `KNOW-0016`, `0017`, `REL-0037`–`0042`, `THREAD-0001`, `0009`, and locally `WORLD-0002`. Episodes `201000508`, logs 19–30, and `201000509`, logs 0–16; exact second script `scout_005_04_03.json__e23923cc376d76ec`. Preparation and assent are real while their durability remains unproved. |
-| `EV-B0006-008` | **The first post-admission lesson immediately exhausts the sports-anime charge, so Nanasta externalizes motivation management.** At Musubi's lesson proposal Momoka's `がん――` turns toward `めんどくさい`. Coney supplies further anime; when Momoka has already seen it, her utterances splice `めん` and `がんばる`. The group ratifies the effort fragment and rushes onward; the Player concludes that anime must never run out. | Preserves `THREAD-0009` as open and qualifies Momoka's fifth-performer state, `REL-0037`–`0042`, and `UNIT-0002`; advances the institutional-safeguard obligation in `THREAD-0001`. Episode `201000509`, logs 17–46. The scene proves neither cured work aversion nor counterfeit prior effort; it shows present membership paired with unstable recurring-labor assent and externally managed novelty. |
-| `EV-B0007-001` | **Sumire introduces ordinary/current life as both enjoyed lightness and unexplained weight.** Calling herself `ウスタ`, she describes fashion, after-school play, freedom, and a carefree `フワフワ` life, then says being `フツーでイマドキ` can feel strangely heavy. Because her friends do not voice the same doubt, she treats it as perhaps hers alone, becomes frustrated, and suppresses it as `イミワカ`. | Establishes `IDENTITY-0016`, `CHAR-0013`, `KNOW-0018`, and `THREAD-0010`. Episode `201000601`, logs 0–10; exact source begins `t7s://c20260909-r484/v1/script/scout_006_01_01.json__6128561e1329882d?doc=primary&log=0#/Pages/0/TextArea/Dialogue`. Pleasure and burden coexist; the horizon does not establish a false mask or the cause of the weight. |
-| `EV-B0007-002` | **Coney oversleeps, emits an ambiguous Seven-live phrase, and retroactively calls her absence a lion's trial that transfers scouting responsibility.** The Player finds her asleep after `セブンスライブはっじまるよー`, feels vague familiarity, then drops the association. Her lion/wrestling/tiger explanation is visibly improvised, but she does order him to stop relying on her. He acknowledges dependence on her intuition, searches alone, fails, and doubts his ability to recognize talent. | Advances `CHAR-0001`, `CHAR-0003`, `KNOW-0002`, `THREAD-0001`, and `THREAD-0002`. Episode `201000601`, logs 14–40. The absence is not established as planned; the practical test is real. Sleep speech adds identity-bearing pressure without disclosure or Player acquisition. |
-| `EV-B0007-003` | **Sumire mistakes the exhausted scout for a person about to jump, intervenes, and becomes his candidate only by helping him.** She physically stops him, checks his reassurance, admits she does not understand work hardship, encourages him, and then rejects his `優しい` attribution as `イミワカ` and a whim. After she leaves, the Player treats her as memorable and privately resolves to find and scout her; Coney infers from his expression that he met a rough gem. | Establishes `REL-0043`–`0044`; advances `CHAR-0001`, `CHAR-0003`, `CHAR-0013`, `THREAD-0001`, and `THREAD-0010`. Episode `201000601`, logs 41–72; intervention at logs 45–53, encouragement/disavowal at 54–64, candidate judgment at 65–72. Her suicide inference is false, but the intervention is real. There is no name exchange, offer, stated idol interest, consent, refusal, audition, or membership. |
-| `EV-B0007-004` | **The Player discloses scouting, receives an idol refusal and an explicit name boundary, then shared karaoke opens curiosity without a recruitment answer.** Sumire suspects a pickup, provisionally accepts his role claim, gives `ウスタ` and reluctantly `スミレ`, anticipates ridicule that the feminine name mismatches her appearance, and permits only surname address. She says idol work is impossible/outdated. After the Player states his dream, she will hear more because friends canceled karaoke but refuses a two-person session as too intimate; Coney reveals continuous surveillance and inserts herself. After the elided session Sumire enjoys Nanasta footage and Coney's singing, laughs openly, and is affected by the Player's praise of her name, but leaves without answering the invitation. | Advances `CHAR-0001`, `003`, `013`, `KNOW-0018`, `REL-0043`–`0046`, `THREAD-0001`, and `0010`. Episodes `201000602`–`201000603`, complete logs 0–66 and 0–32; decisive offer/name/refusal at 602 logs 19–47, intimacy refusal/surveillance at 55–62, and laughter/name praise at 603 logs 15–30. Enjoyment and attraction are not membership consent. |
-| `EV-B0007-005` | **A voluntary Nanasta visit exposes hidden cooking competence, peer recognition, forced singing, and comparison-driven withdrawal.** Sumire denies having chosen membership, offers to leave if inconvenient, and again states her name boundary. She brings handmade cookies, calls them trivial, lies that they were purchased, and calls cooking old-fashioned; Hime recognizes the work and Rona envies it. Coney starts music after Sumire refuses both singing and idol work. Sumire later says she was made to sing, concedes enjoyment, praises the Player's and members' serious labor, then compares her cookies downward against their apparent professionalism and leaves. | Advances `CHAR-0001`, `003`, `004`, `006`, `008`, `009`, `012`, `013`, `KNOW-0018`, `REL-0043`–`0048`, `THREAD-0001`, and `0010`. Episodes `201000604`–`201000605`, complete logs 0–49 and 0–20; visit at 604 logs 4–14, cookie/name field at 22–41, refusal/forced start at 42–48, and aftermath/comparison at 605 logs 0–19. Voluntary entry into the building does not authorize the song. |
-| `EV-B0007-006` | **Sumire admits interest but refuses membership because her reasons seem inadequate beside others' serious labor; she then treats the earnest refusal itself as uncool.** Both Player choice branches converge on honest worry. Sumire says the prior visit was fun, she could get along with everyone, and joining might not be bad, but refuses to enter with an `いいかげんな気持ち`. She immediately predicts that serious talk is unfashionable and off-putting. The Player recognizes kindness, cooking, seriousness, and her given name as fitting her and asks for her feelings, while again violating the name boundary. Coney then pushes another song over hesitation. | Establishes `KNOW-0019`; advances `CHAR-0001`, `003`, `013`, `REL-0043`–`0046`, and `THREAD-0010`. Episode `201000606`, complete logs 0–58, including both authored branches at logs 12–16 and convergence at 17; interest/refusal at 21–30, self-policing and recognition at 32–43, second song push at 45–57. The adequacy refusal is itself evidence of ethical seriousness. |
-| `EV-B0007-007` | **The elided song yields a bounded “shining” judgment that Sumire uses against a global half-finished self-model.** Coney says she cannot know whether Sumire's feeling is half-hearted but can know she shone while singing; the Player agrees. Sumire links that report to having been half-finished at everything and laughs openly. Coney calls the smile natural, credits the Player, and then forgets the lion's trial entirely. | Advances `CHAR-0001`, `003`, `013`, `KNOW-0019`, `REL-0043`–`0046`, and `THREAD-0010`. Episode `201000607`, complete logs 0–16; epistemic limit at logs 2–5, half-finishedness and laughter at 6–10, forgotten trial at 11–15. The source reports effect, not heard singing quality or stable aptitude. |
-| `EV-B0007-008` | **Sumire returns after deciding but before finding courage, then explicitly assents to an immediate livestream proposed under pressure.** The Player states he would accept a refusal. Sumire privately says she came because she decided, but lacks courage; Coney interrupts her prepared approach with a sudden stream proposal. The Player objects to the speed, Coney assumes Sumire's purpose, and Sumire first hesitates before saying she will do it. | Advances `CHAR-0001`, `003`, `013`, `KNOW-0019`, `REL-0043`–`0046`, `THREAD-0001`, and `0010`. Episode `201000608`, complete logs 0–24; Player's refusal acceptance at 1–3, Sumire's prior decision/fear at 4–13, proposal/pressure/assent at 15–23. The assent is real and local to the immediate performance; terms and the performance itself are not shown. |
-| `EV-B0007-009` | **After the elided stream, Sumire explicitly chooses Nanasta membership, identifies one feeling as not half-hearted, and turns her given name into relation-specific permission.** She asks whether she shone, says she came to become an idol, acknowledges she may not equal the others' seriousness, and says she wants to shine at the Nanasta where the Player is. She grants him alone permission to call her `スミレ`, changes his address from `アンタ` to `支配人`, and asks whether he has a girlfriend. | Makes Sumire Nanasta's sixth current performer; updates `WORLD-0001`, `UNIT-0002`, `CHAR-0001`, `013`, `KNOW-0018`, `0019`, `REL-0043`–`0048`, `THREAD-0001`, and `0010`. Episode `201000609`, logs 0–29; membership at 7–17, name permission at 18–24, girlfriend question/response at 25–29. Attraction is strongly implied, not literally confessed. Later permission does not authorize earlier name use. |
-| `EV-B0007-010` | **The coda pressures Sumire toward a bunny costume, records later assent after undisclosed persuasion, and reveals a full alternate stage body.** Coney calls the prior exchange `ラヴ`; Sumire denies it. Coney whispers a proposal, receives emphatic refusal, claims the Player likes this kind of thing, and then receives `わかった`/`うん`. Sumire returns in the costume with a microphone and `ご主人さま`; the Player faints. | Advances `CHAR-0001`, `003`, `013`, `REL-0043`–`0046`, and the institutional costume/consent obligation in `THREAD-0001`/`0010`. Episode `201000609`, logs 30–52; persuasion at 36–43, reveal at 46–52. The exact whispered terms are unknown. Membership/attraction is not blanket consent; initial refusal, pressure, later assent, presentation, and reaction remain distinct facts. |
-| `EV-B0008-001` | **Sui introduces princehood as protection, strength, and boyish aspiration while knowing that its origin has been forgotten.** She names herself, says she is “for the time being” a girl, uses `ボク`, identifies swimming as her strength, and intends to become a “boy above boys” and prince who protects everyone. She then asks why she wanted the role, what she meant to do with it, and what she felt. | Establishes `IDENTITY-0017`, `CHAR-0014`, `KNOW-0020`, and `THREAD-0011`. Episode `201000701`, logs 0–9; exact source begins `t7s://c20260909-r484/v1/script/scout_007_01_01.json__6dd916ae293fdd45?doc=primary&log=0#/Pages/0/TextArea/Dialogue`. The source establishes a remembered gap, not its cause or an identity verdict. |
-| `EV-B0008-002` | **The Player rescues a drowning child before Sui can act; she praises him, converts the intervention into a loss, and challenges him.** Sui had moved to help, but he jumps in fully clothed and reaches the child first. She says she will defeat him and become the prince who helps everyone. Coney twice reacts to `王子様` as personally familiar, first calling it nostalgic and later recalling an unnamed girl once called prince. | Establishes `REL-0049`–`0052`; advances `CHAR-0001`, `003`, `014`, `KNOW-0022`, `THREAD-0001`, `0002`, and `0011`. Episode `201000701`, logs 23–55, with rescue at 28–41, challenge at 45–49, and first clue at 51–53; second clue occurs in `201000709`, logs 33–35. Child safety is achieved; Sui's win/loss framing and Coney's referent remain separate. |
-| `EV-B0008-003` | **Coney crookedly converts Sui's challenge into recruitment by performance; the first elided loss exposes a reduced prince account and the first touch/punch sequence.** Coney calls idol production the Player's specialty and says defeating his idol defeats him; he calls the tactic crooked, Sui agrees to sing, and Hime agrees to compete. After the omitted act, Sui accepts defeat and describes her prince only as a strong boy who beat a bully. Hime gender-polices `ボク`; when the Player offers a hand, Sui forbids male touch, strikes reflexively, apologizes, and runs. | Establishes `REL-0053`–`0054`; advances `CHAR-0001`, `003`, `006`, `009`, `014`, `KNOW-0020`, and `THREAD-0011`. Episodes `201000702`, logs 1–49, and `201000703`, logs 0–21. Agreement is local to the contest. The performance is elided; the explicit touch boundary and harmful punch are both retained. |
-| `EV-B0008-004` | **Sui initiates a rematch, loses another elided contest, and makes her body/gender conflict and repeated touch boundary explicit.** She sends a challenge letter and asks for another performance contest; Hime and Musubi join. After losing, Sui says a prince cannot lose or cry like a girl, reports distress that her body is becoming feminine, and rejects peers' female/cute classification as weak. Hime asks whether her prince was only strong and points to the Player's towel. Sui refuses it and touch; he persists, she strikes, apologizes, calls the reflex an allergy, and flees. | Advances `CHAR-0001`, `003`, `006`, `009`, `014`, `KNOW-0020`, `REL-0049`–`0056`, and `THREAD-0011`. Episodes `201000704`, logs 1–29, and `201000705`, logs 0–38; body conflict at 705 logs 6–15, kindness question at 16–23, and boundary/punch at 24–34. Her initiated contest does not authorize touch; concern does not nullify refusal. |
-| `EV-B0008-005` | **Sui recounts the childhood prince and recovers the kindness she had omitted from a victory-only memory.** A transferred boy fought a larger boy who was harassing a girl and won; Sui vowed to become strong enough to protect everyone. She now remembers that the winner spoke with the aggressor, understood that confused affection motivated the rough conduct, and became his friend. She explicitly says he was kind to both girl and opponent and that she forgot this while thinking only about strength and victory. | Supplies a narrated elementary-school interval before `EV-B0008-001`; advances `CHAR-0014`, `KNOW-0020`, and `THREAD-0011`. Episode `201000706`, logs 14–31; exact script `scout_007_03_02.json__8069e79e326f8ef7`. Sui's recollection is the source; exact date, identities, later contact, and independent perspectives remain unknown. |
-| `EV-B0008-006` | **Sui recognizes first love through a peer-supplied explanation, then accepts an elided mood-lifting song and one-more-self test.** Her racing breath, sleeplessness, and mental blankness lead Musubi to call the childhood attachment love and propose that Sui tried to become the boy to hide embarrassment about him. Sui first distinguishes identification from love, then says she had been in love. Hime calls her an ordinary girl; Hime and Musubi propose a song, and Sui quietly agrees. After the omitted act, they describe her as feminine/cute and advise full self-expression before the Player. | Establishes `KNOW-0021`; advances `CHAR-0006`, `009`, `014`, `REL-0053`–`0056`, and `THREAD-0005`, `0007`, `0011`. Episodes `201000706`, logs 32–64, and `201000707`, logs 0–10. The love recognition is Sui's adopted self-description; the claim that all prince identification was disguise remains Musubi's interpretation, not omniscient adjudication. |
-| `EV-B0008-007` | **Sui requests a final duel, chooses a boys' song as full self-expression, and receives joined cool/cute recognition after the elided performance.** She first calls it the childhood boy's song, corrects herself to a boys' song sung by boys, and says she wants to sing it coolly at full force. Both final choice branches are retained: the Player credits Nanasta's practice, or praises Sui's clean loss as “man among men.” They converge before he says Sui drew out the song best and was both cool and cute. | Advances `CHAR-0001`, `004`, `006`, `008`, `009`, `012`–`014`, `REL-0049`–`0056`, and `THREAD-0001`, `0011`. Episode `201000708`, logs 1–22, and `201000709`, logs 0–9 including both branches at 2–6 and convergence at 7. Choice and reported recognition are established; singing quality is not independently available. |
-| `EV-B0008-008` | **Sui preserves her formative feeling and effort, asks for development, accepts entry, retains the touch reflex, and exchanges prince/princess roles with Hime.** She calls the Player prince-like, says excessive fixation is gone but her old feeling and effort remain, and decides to face future love. Her `ボクを、女にしてください` request is answered as becoming a full-fledged girl; she accepts with `よろしくお願いします` and a handshake, reflexively strikes, and apologizes. Musubi says the “male allergy” persists and the Player has not learned. Coney recalls an unnamed former prince-girl; Sui calls Hime princess, and Hime answers that they will work together, calling Sui prince. | Treats Sui as Nanasta's seventh current performer; updates `WORLD-0001`, `UNIT-0002`, `CHAR-0001`, `003`, `006`, `009`, `014`, `KNOW-0020`–`0022`, `REL-0049`–`0056`, `THREAD-0001`, `0002`, `0005`, `0007`, and `0011`. Episode `201000709`, logs 10–37. No literal sex, touch cure, formal contract, debut, stable labor, or complete identity conversion is established. |
-| `EV-B0009-001` | **Mana gives Shizuka an experiential model for idol work.** In a private prologue Shizuka calls her `マナお姉さま` and asks why she became an idol. Mana says a forceful friend recruited her reluctantly but the work showed worlds unavailable on the mansion-to-school route; Shizuka asks whether she can see them too, and Mana says she surely can. | Establishes `IDENTITY-0018`, `0020`, `CHAR-0015`, `0017`, `KNOW-0023`, and `THREAD-0012`. Episode `201000801`, logs 0–13; exact source begins `t7s://c20260909-r484/v1/script/scout_008_01_01.json__baf782fe3895a172?doc=primary&log=0#/Pages/0/TextArea/Dialogue`. Mana offers possibility, not an order or completed recruitment. |
-| `EV-B0009-002` | **Hime's tofu shop makes Nanasta's family-like ordinary world visible, and Shizuka leaves an initial offer unanswered.** The Player helps because Hime's father has a bad back; Hime calls Nanasta's noisy strangeness comfortable and family-like. Shizuka enters, becomes fascinated by tofu, `てやんでい`, and puns, buys the remaining stock, and finds Nanasta interesting. The Player independently sees candidacy; Coney proposes leaving the rails, but Shizuka departs for tea instruction before answering. | Establishes `REL-0057`–`0062`; advances `CHAR-0001`, `003`, `009`, `015`, `THREAD-0001`, `0007`, and `0012`. Episode `201000801`, logs 17–85. Wealth/ordinary-world unfamiliarity and genuine curiosity are established; recruitment consent is not. |
-| `EV-B0009-003` | **Shizuka asks to join a guest performance after seeing Hime, then displays reported aptitude without giving a recruitment answer.** She associates Hime's stage beauty with Mana, asks whether she could dance like that, agrees to Coney's guest proposal, and asks Hime to teach her. After the elided act, the Player reports elegance/presence and Sui reports aptitude; Shizuka cites archery, drifts into conveyor-sushi fantasy, and leaves for that lesson after renewed invitation. | Advances `CHAR-0001`, `003`, `009`, `012`, `014`, `015`, `REL-0057`–`0062`, `KNOW-0023`, `THREAD-0001`, `0007`, and `0012`. Episodes `201000802`, logs 1–40, and `201000803`, logs 0–34. Guest-performance assent is local; the act and technical quality are unavailable. |
-| `EV-B0009-004` | **Shizuka returns voluntarily, exchanges ordinary candy, brings excessive luggage, and authors a theatrical surname contest after a premature membership declaration.** Momoka first tries to sell cheap candy for ten thousand yen, retracts the scam, and gives it freely. The Player calls Shizuka a member before formal terms or surname. Shizuka says losing a song contest will make her reveal the name because such a line makes things exciting. | Advances `CHAR-0001`, `003`, `012`, `015`, `REL-0057`–`0060`, `THREAD-0001`, `0009`, and `0012`. Episode `201000804`, logs 1–60 and 67–70. Shizuka's genre play and participation are self-authored; formal membership and the elided contest result remain separate. |
-| `EV-B0009-005` | **The contest discloses Kuonji identity and Mana connection; Coney leaks familiarity, and family authority produces immediate retirement.** Shizuka concedes the elided contest and names herself 久遠寺シズカ, youngest Kuonji daughter. The group learns the family's global scale and Central Park ownership. Shizuka says Mana has long treated her well; Coney blurts familiarity and retracts when questioned. An attendant reports her grandfather's anger. Shizuka admits joining secretly because he would not allow it and announces retirement. | Establishes `IDENTITY-0019`, `KNOW-0024`; advances `CHAR-0001`, `003`, `015`, `016`, `REL-0057`–`0066`, `WORLD-0005`, `THREAD-0001`, `0002`, and `0012`. Episode `201000805`, logs 1–42. Family constraint, not vanished desire, causes the exit. |
-| `EV-B0009-006` | **Nanasta undertakes coordinated appeal labor, while Shizuka converts elite tea training into care and predicts institutional danger.** Coney proposes a live and opportunistically imagines Kuonji wealth rescuing Nanasta; the Player rebukes the motive. Shizuka supports the live, and members agree, Momoka citing shared candy. Musubi, Sui, and Haru coordinate practice. Shizuka installs a tea room without permission but serves cooled strong tea selected for tired performers. She predicts that failure will make her grandfather crush Nanasta. | Advances `CHAR-0001`, `003`, `004`, `006`, `008`, `009`, `012`–`015`, `REL-0057`–`0064`, `WORLD-0001`, `0005`, `THREAD-0001`, `0005`, `0007`, `0009`, `0011`, and `0012`. Episodes `201000806`, logs 1–28, and `201000807`, logs 0–52. Shizuka's destruction statement is her prediction, not a direct grandfather threat; care and unauthorized spatial change coexist. |
-| `EV-B0009-007` | **Shizuka obtains the historic Seven Sisters stage; her grandfather sets a duty test, and the group starts the live through trust and responsibility.** The stage is on the Kuonji estate and was used for a million-person Seven Sisters live. Her grandfather confirms affection but says Shizuka and her brother must support the house; trivial entertainment will end her stage access. Haru grounds confidence in group trust. Both authored branches are retained: the Player calls everyone protagonists, or places leadership on Shizuka; she responds constructively in either route before the live begins. | Advances `CHAR-0001`, `003`, `004`, `009`, `012`–`016`, `REL-0057`–`0066`, `UNIT-0001`, `0002`, `WORLD-0005`, `THREAD-0001`, `0002`, and `0012`. Episode `201000808`, logs 1–60 including both branches at 54–57. The stage loan shows negotiated access; severe conditional authority remains. |
-| `EV-B0009-008` | **After the elided live and an unauthorized stream, Shizuka articulates outward experience as Kuonji service, receives permission, joins Nanasta, and Mana directly addresses Nicole.** The grandfather says sincerity reached him, asks what Shizuka will learn, and accepts her answer that friends and worlds beyond the garden will become Kuonji's flesh and blood. He entrusts her to the Player and wants the video. Shizuka is happy to join. Privately he tells Mana her acceptance is sincere; Mana had asked him to watch silently and then asks offscreen `ニコちゃん` to care for Shizuka. | Makes Shizuka Nanasta's eighth current performer; establishes `KNOW-0025`; updates `WORLD-0001`, `0005`, `UNIT-0001`, `0002`, `CHAR-0001`, `003`, `015`–`017`, `REL-0057`–`0066`, `THREAD-0001`, `0002`, and `0012`. Episode `201000809`, logs 0–52 and 54–61. Confirms Coney/Nicole at the narrative audience layer; no Player knowledge, on-screen confession, machine resolution, or heard performance is added. |
-| `EV-B0010-001` | **Alessandra arrives in Japan with Nanasta as destination and Nicole as private target.** She calls Japan the farthest country, guesses it smells of soy sauce, orients herself toward Nanasta, and tells 七咲ニコル to wait for her. | Establishes `IDENTITY-0021`, `CHAR-0018`, `KNOW-0026`, and `THREAD-0013`. Episode `201000901`, logs 0–6; exact source begins `t7s://c20260909-r484/v1/script/scout_009_01_01.json__cda86bf05849cc41?doc=primary&log=0#/Pages/0`. Purpose, prior relation, and knowledge of Nicole's cover remain unknown. |
-| `EV-B0010-002` | **The Player and Coney meet Alessandra at the airport, misproject a language barrier, attempt immediate scouting, and receive a method-specific refusal.** Their airport broadcast opportunity explicitly follows Coney's secret Kuonji stream. Coney performs pseudo-foreign language until Alessandra answers in Japanese. She asks directions to Nanasta, calls it the birthplace of national idols, identifies Coney's proposal as scouting, asks for more delicate treatment, and leaves without name or Nicole disclosure. | Establishes `REL-0067`–`0070`; advances `CHAR-0001`, `003`, `018`, `KNOW-0002`, `0026`, `UNIT-0002`, `THREAD-0001`, `0002`, and `0013`. Episode `201000901`, logs 9–64. Her rejection applies to the shown approach, not necessarily idol work; audience knowledge exceeds the meeting participants'. |
-| `EV-B0010-003` | **Coney rigs a Nanasta-stream lottery to place Alessandra onstage, where Alessandra's delight answers a preexisting Seven Sisters attachment.** Coney memorizes Alessandra's ticket and announces that number as the winner; Musubi explicitly calls the act fraud. Alessandra accepts the invitation and is thrilled to stand on Nanasta's stage before an elided gift performance begins. | Advances `CHAR-0003`, `006`, `018`, `REL-0069`, `0070`, `UNIT-0002`, `THREAD-0001`, and `0013`. Episode `201000902`, logs 0–49. Secret selection is not informed assent; the response is nevertheless Alessandra's own. No performance-quality claim follows from the omitted act. |
-| `EV-B0010-004` | **Alessandra discloses lifelong fandom and Japanese study, pressures Coney's cover, grieves Seven Sisters' dissolution, then accepts the new-Nanasta offer.** She prefers `スース`, knows Nanasta's pre-major-debut history, asks Coney whether they have met, and receives denial/evasion. She says she has been a fan since childhood and learned Japanese to meet Seven Sisters. After first trying to leave, she answers the Player's emotionally framed request for her power in romantic/proposal-like language; her passport discloses age fourteen. | Makes Alessandra Nanasta's ninth current performer; advances `CHAR-0001`, `003`, `004`, `018`, `KNOW-0011`, `0026`, `REL-0067`–`0072`, `UNIT-0001`, `0002`, `THREAD-0001`, `0002`, and `0013`. Episode `201000903`, logs 0–79. Consent is explicit but pressured and term-poor; recognition, guardianship, housing, pay, schedule, and formal contract remain unknown. |
-| `EV-B0010-005` | **Airport-live preparation turns Alessandra's tactile/flirtatious style into recipient-specific boundary questions and a Musubi rivalry.** Alessandra calls the Player darling, shares his drink, hugs him and Rona, and explains hugging as ordinary greeting practice. The Player protests some intimacy; Rona appears delighted; Sui's self-pressured attempt reproduces her reflexive strike. Musubi invokes national propriety, Alessandra exposes the affective stake, and Coney streams their repeated song/dance challenge. | Establishes `REL-0071`–`0074`; advances `CHAR-0001`, `003`, `004`, `006`, `008`, `014`, `018`, `REL-0049`, `0050`, `0067`–`0070`, `UNIT-0002`, `THREAD-0001`, `0005`, `0011`, and `0013`. Episodes `201000904`–`201000905`, complete logs. Cultural account, local objection, welcome, self-pressure, rivalry, and commercialization remain distinct. All performed acts are elided. |
-| `EV-B0010-006` | **Alessandra's altered behavior and crying prompt concern, rehearsal insistence, and unconsented surveillance without revealing the cause.** She arrives late, declines her usual greeting and food, says she has no appetite, cries, and insists on rehearsal. The group tails her to a hotel; Haru hypothesizes homesickness because she is fourteen and alone. A private call improves her mood, but no observer hears it or asks her account. | Advances `CHAR-0001`, `003`, `004`, `018`, `KNOW-0027`, `REL-0071`, `0072`, `UNIT-0002`, `THREAD-0001`, and `0013`. Episodes `201000906`–`201000907`, complete logs. Distress is explicit; homesickness, caller identity, and causal explanation remain participant hypotheses/unknowns. The selected static face does not independently show obvious tears. |
-| `EV-B0010-007` | **Alessandra's event absence, luggage, and flight inquiry become a shared but unverified departure narrative.** The managers learn she left the hotel with a bag and asked international-flight times. The eight prior performers say they can run the airport broadcast while the managers search. | Advances `CHAR-0001`, `003`, `004`, `006`, `008`, `009`, `012`–`015`, `018`, `KNOW-0027`, `UNIT-0002`, `WORLD-0001`, and `THREAD-0001`, `0013`. Episode `201000908`, logs 0–39. Operational independence and sincere concern are explicit; neither makes the homesickness/departure inference true. |
-| `EV-B0010-008` | **Nanasta publicly asks Alessandra to stay and force-links a nearby HoloCom terminal, naming her friend and companion before hearing her explanation.** The group appears on airport screens; a passenger raises signal-hijacking as a possibility, and Momoka says she followed the Player's manual to force a link. | Advances `CHAR-0001`, `003`, `004`, `006`, `008`, `009`, `012`–`015`, `018`, `KNOW-0027`, `REL-0071`, `0072`, `WORLD-0001`, `0003`, `UNIT-0002`, `THREAD-0001`, and `0013`. Episode `201000908`, logs 40–63, and `201000909`, logs 0–20. Public care and distributed technical capacity coexist with surveillance, unverified diagnosis, and intrusive transmission. |
-| `EV-B0010-009` | **The air-cargo reveal refutes departure while the public intervention still produces reciprocal welcome.** Alessandra says she never intended to return home and collected a swimsuit shipped by her parents, expecting to make the live. She apologizes for causing worry. Musubi says `おかえり`, Alessandra answers `ただいま`, and embraces her. | Establishes `KNOW-0027`; advances `CHAR-0006`, `018`, `REL-0071`–`0074`, `UNIT-0002`, `THREAD-0005`, and `0013`. Episode `201000909`, logs 21–60. The group did not prevent departure; its companion language and welcome still change the current peer relation. Earlier crying remains unexplained. |
-| `EV-B0010-010` | **Both swimsuit-response branches converge on a comic housing proposal without resolving professional safeguards.** One Player branch objects and is accused of improper imagination; the other calls the swimsuit individuality and receives thanks/love. Alessandra then proposes living with him because hotel costs are high and wrongly claims he gave the swimsuit before he corrects that it came from her parents. | Advances `CHAR-0001`, `003`, `018`, `REL-0067`, `0068`, `UNIT-0002`, `THREAD-0001`, and `0013`. Episode `201000909`, choice at log 61, branch logs 62–64 / 65–66, convergence 67–87. Both authored attitudes remain live; housing, guardian approval, employment terms, and romance/professional boundaries remain unresolved. |
-| `EV-B0011-001` | **Sawara brings Kajika and Shinju to challenge Nanasta before the sisters share one plan, while Coney treats “real sisters” as a missing collectible category.** Sawara says the action is best for youngest sister Shinju; Kajika trusts without understanding; Shinju is skeptical and enforces a three-o'clock return. The Player proposes slowing recruitment, but Coney lists missing types and selects the sisters. | Establishes `IDENTITY-0022`–`0024`, `CHAR-0019`–`0021`, `KNOW-0028`, `UNIT-0006`, and `THREAD-0014`; advances `CHAR-0001`, `003`, `UNIT-0002`, and `THREAD-0001`. Episode `201001001`, logs 0–77. Birth order and uneven knowledge are explicit; Sawara's judgment is not shared consent. Unnamed prince/wild-child/evil-emperor references remain unidentified. |
-| `EV-B0011-002` | **Sawara accepts a wager whose stated win condition is entry either way, while Kajika and Shinju choose only to observe; Shinju then uses the reported draw to void recruitment.** Coney promises obedience if Sawara wins and all-three entry if Nanasta wins. Sawara's desired reward is entry anyway. The performance is elided and reported equal; Coney tries to enroll all three, but Shinju applies the literal terms and leaves. | Establishes `REL-0077`–`0080`; advances `CHAR-0003`, `006`, `019`–`021`, `KNOW-0028`, `UNIT-0002`, `0006`, `THREAD-0001`, and `0014`. Episodes `201001002`–`201001003`, complete logs. Sawara's assent cannot bind her sisters; observation is not performance or membership consent. |
-| `EV-B0011-003` | **At fish shop 魚晴, Coney challenges working Kajika without agreement, while Shinju controls hospitality/labor and explicitly refuses idol work.** Hime knows the sisters as signboard girls. The Player recognizes business-interference risk. Shinju serves tea, keeps Kajika on duty, describes Sawara's enthusiasm as changeable, and says she herself has no intention of becoming an idol. | Establishes `REL-0081`–`0086`; advances `CHAR-0001`, `003`, `009`, `019`–`021`, `KNOW-0028`, `UNIT-0002`, `0005`, `0006`, `THREAD-0001`, `0007`, and `0014`. Episodes `201001004`–`201001005`, complete logs. Coney's abstract potential claim does not answer the refusal or authorize disruption. |
-| `EV-B0011-004` | **Hidden overhearing discloses the sisters' different motives and Shinju's concrete accounting future while violating her preferred address and information boundary.** Coney calls Shinju `シィちゃん` after correction and has her secretly hear Sawara/Kajika. Kajika interprets brief stream viewing as aspiration. Sawara says Shinju rejects groundless dreams and plans to inherit the family business, mainly accounting, but should encounter dreams while still a child. Kajika says she wants to support Shinju; Sawara also wants idol work herself. | Establishes `KNOW-0029`; advances `CHAR-0003`, `019`–`021`, `REL-0077`–`0084`, `UNIT-0006`, `THREAD-0001`, and `0014`. Episode `201001006`, logs 0–50. Care and personal desire coexist; Kajika's inference is overbroad; information gained through intrusion remains attributable evidence, not ethical authorization. |
-| `EV-B0011-005` | **Coney states that idols must sincerely find the work fun, then forces a solo song whose explicit result is non-enjoyment and a request for time.** Shinju says she can manage herself but will go along with sisterly concern. Coney rejects that as insufficient desire, immediately starts music, and after the elided act Shinju says she did not understand the fun. The Player says she cannot be forced; Coney later begs her to join for any reason. | Establishes `REL-0083`, `0084`; advances `CHAR-0001`, `003`, `021`, `KNOW-0030`, `THREAD-0001`, and `0014`. Episodes `201001006`, logs 51–61, and `201001007`, complete logs. The desire criterion is ethically meaningful; Coney's method and later pleading contradict it. No performance-quality claim is available. |
-| `EV-B0011-006` | **Shinju returns a reasoned refusal, and Musubi explicitly supports the no-force boundary before Sawara proposes a different relational test.** After serious thought Shinju says idol work is still not especially fun and should not be done half-heartedly. Musubi agrees that someone should not be forced into an unenjoyed activity. Sawara observes that Shinju sang alone and asks the sisters to sing together; Kajika agrees. | Advances `CHAR-0006`, `019`–`021`, `KNOW-0030`, `REL-0079`–`0086`, `THREAD-0001`, `0005`, and `0014`. Episode `201001008`, complete logs. The refusal remains current until a new, locally accepted test changes the decision environment. |
-| `EV-B0011-007` | **Singing together produces qualified relational enjoyment; both choice branches converge on all three sisters being welcomed into Nanasta.** Shinju says that with all three together it is not impossible to find the act fun. One branch emphasizes shared enjoyment and earns a “good person” judgment; the other asks whether she will join and receives explicit confirmation. Coney then welcomes the “real sisters.” | Makes Sawara, Kajika, and Shinju current Nanasta performers collectively, bringing the roster to twelve; establishes `KNOW-0030`; advances `CHAR-0001`, `003`, `019`–`021`, `REL-0077`–`0086`, `UNIT-0002`, `0006`, `THREAD-0001`, and `0014`. Episode `201001009`, logs 0–20, including choice at 6 and both branches 7–10. Common roster state and branch-specific assent wording are both retained; performance is elided. |
-| `EV-B0011-008` | **Immediate clothing pressure demonstrates that sister/group membership is not presentation consent, and Coney closes EPISODE 1.0 by demanding worldwide expansion.** Shinju doubts popularity, refuses Sawara's hand-me-down proposal, and voices regret as sisters/peers crowd her. Coney says the roster is still insufficient and wants to scout girls around the world. | Advances `CHAR-0003`, `019`–`021`, `REL-0077`–`0086`, `UNIT-0002`, `0006`, `THREAD-0001`, and `0014`. Episode `201001009`, logs 21–48. Entry is current; costume preference, formal roles, stable labor, and institutional completion remain open. |
-| `EV-B0012-001` | **4U enters as an already functioning rival and Ume directs anti-idol hostility toward Nanasta and Coney.** A false summons brings the groups together. Ume calls idols outdated and singles out the manager; Emoco sharpens the attack, while Hina objects to deception and tries to contain conflict. The first contest is elided and reported for Nanasta, but Ume refuses closure. | Establishes `IDENTITY-0025`–`0027`, `CHAR-0022`–`0024`, `REL-0087`–`0094`, `UNIT-0007`, and `THREAD-0015`; advances `WORLD-0002`, `UNIT-0002`, `THREAD-0001`, `0002`, `0004`. Episodes `203000701`–`203000702`, complete logs. Hostility, mediation, and outcome are explicit; technical performance and Ume's cause are not. |
-| `EV-B0012-002` | **A rematch exposes Emoco's anti-transcendence claim without resolving rivalry.** Emoco says idols are merely an occupation and denies that 4U treats Nanasta as a rival, even as the band returns to correct the previous result. Another elided contest favors Nanasta and again leaves the dispute active. | Advances `CHAR-0022`–`0024`, `REL-0087`–`0094`, `UNIT-0002`, `0007`, `THREAD-0015`. Episodes `203000801`–`203000802`, complete logs. Attributed ideology and narrative outcome do not establish genre truth or comparative musicianship. |
-| `EV-B0012-003` | **Hina arranges a friendlier encounter, and Coney names 4U a present rival who may surpass Seven Sisters.** Hina distinguishes her love of rock/4U from Ume's idol hatred. After the reported result, Coney calls Seven Sisters a past legend and 4U an evolving contemporary. | Establishes `WORLD-0006`; advances `WORLD-0002`, `CHAR-0003`, `0022`–`0024`, `UNIT-0001`, `0002`, `0007`, `THREAD-0001`, `0002`, `0015`. Episodes `203000901`–`203000902`, complete logs, especially `203000902` logs 23–26. Rival recognition does not imply acquisition or stable alliance. |
-| `EV-B0013-001` | **Reciprocal reconnaissance exposes Ume's constructed public persona, serious rehearsal, and Nicole-directed eternity doctrine.** Rona nearly calls Coney `ニコさま`; 4U reveals that Ume's cute-genius and supposed true-crybaby personae are both made. Ume nevertheless demands serious fan-facing labor and says idols ended with Seven Sisters/Nicole, whereas 4U's self-made music can be eternal and prove superiority to Nicole. | Establishes `KNOW-0031`, advances `CHAR-0003`, `0004`, `0008`, `0022`–`0024`, `REL-0087`–`0094`, `UNIT-0007`, `THREAD-0002`, `0004`, `0006`, `0015`. Episodes `203001101`–`203001102`, complete logs. Construction and sincere labor coexist; eternity remains Ume's claim, not world fact. |
-| `EV-B0013-002` | **Emoco infiltrates Nanasta, humiliates Musubi, recognizes Coney as Nicole, and prompts Coney's distributed-agency claim.** Emoco weaponizes a retained image and insults, then treats Coney's cover as a charade. Coney says current Nanasta performers shine themselves rather than because she makes them shine. | Establishes `KNOW-0032`; advances `CHAR-0003`, `0006`, `0023`, `REL-0089`, `0090`, `0093`, `0094`, `THREAD-0002`, `0005`, `0015`. Episodes `203001201`–`203001202`, complete logs. Coney's principle is meaningful but does not repair concealment or prior control. |
-| `EV-B0013-003` | **4U intrudes on a Nanasta event, but a proposed dissolution wager never becomes a valid adjudication.** Sawara proposes staking existence; the audience reads the disorder as entertainment, and no clean contest or authority to bind either group is established. | Advances `CHAR-0019`, `0022`–`0024`, `UNIT-0002`, `0007`, `THREAD-0001`, `0014`, `0015`. Episode `203001301`, complete logs. Audience amusement and an unconstituted wager establish neither consent nor technical victory. |
-| `EV-B0013-004` | **Shinju helps Hina distinguish beloved music from Ume's war, and Hina directly contests the band's assigned purpose.** Hina says Ume/Emoco are childhood friends and she joined because she heard the music she wanted. She identifies Ume's envy and desired meeting with Nicole. Shinju notes that Ume is not happy; Hina tells Ume 4U does not make music to defeat idols and resolves to repeat that truth after Ume flees. | Establishes `KNOW-0033` and `REL-0095`, `0096`; advances `CHAR-0022`–`0024`, `REL-0087`–`0092`, `UNIT-0006`, `0007`, `THREAD-0014`, `0015`. Episode `203001302`, complete logs. Hina's account refutes unit unanimity without making her the sole owner of 4U's purpose. |
-| `EV-B0014-001` | **A prior interval establishes Ume's isolation and Emoco as her first durable witness.** Ume is called `地味子` and understands herself as poor, plain, untalented, and without anyone for ordinary stories. Emoco asks to hear them, remembers her, calls her by name, brings her to an instrument shop, and identifies her voice as a capacity. | Advances `CHAR-0022`, `0023`, `REL-0087`, `0088`, `THREAD-0015`. Episode `203001401`, logs 0–104. This narrated/represented past precedes 4U's present; global self-judgments remain Ume's perspective. |
-| `EV-B0014-002` | **Seven Sisters fandom gives Ume a shareable attachment and a social world.** She watches a promotional video for one hour fifty-three minutes, gains a liked object she can discuss, and forms peer connections. She rejects becoming an idol herself as impossible for an ordinary person. | Advances `CHAR-0022`, `KNOW-0031`, `UNIT-0001`, `THREAD-0002`, `0015`. Episode `203001401`, logs 105–143. Fandom's social effect is explicit; it does not establish stable friendship, technical idol knowledge, or hidden occupational desire. |
-| `EV-B0014-003` | **Seven Sisters' dissolution and peer departure become Ume's illusion rule and the defensive founding of 4U.** Ume concludes that idols, vitality, and friendship were all unreal because they ended. She asks Emoco to make music able to erase Nicole/idols inside and outside her; Emoco accepts because it is Ume's answer. | Recontextualizes `EV-B0012-001`–`EV-B0013-004`; advances `CHAR-0022`, `0023`, `REL-0087`, `0088`, `UNIT-0001`, `0007`, `THREAD-0002`, `0015`. Episode `203001402`, complete logs. The injury and founding are explicit; eternity and nullity remain defensive conclusions, not world truth. |
-| `EV-B0015-001` | **Ume publicly tells Coney that disappearing idols make invested love feel wasted, while Emoco/Hina expose her possessive band frame.** Coney does not confess or apologize. Ume calls 4U “my band”; Emoco echoes “your band,” and Hina asks whether their course is right. | Establishes `KNOW-0034`, `0035`; advances `CHAR-0003`, `0022`–`0024`, `REL-0087`–`0094`, `UNIT-0007`, `THREAD-0002`, `0015`. Episodes `203001501`–`203001502`, complete logs. Silence is a response but its motive is unknown; grievance does not confer unit ownership. |
-| `EV-B0015-002` | **Player and Coney defer acceptance of 4U's challenge to Nanasta's twelve performers.** The group begins a real deliberation rather than being deployed through an all-outcomes wager. Members distinguish lack of hatred from reasons to answer. | Advances `CHAR-0001`, `0003`, the twelve EPISODE 1.0 performer states, `UNIT-0002`, `THREAD-0001`, `0005`, `0006`, `0014`, `0015`. Episode `203001601`, complete logs and opening of `203001602`. This is a locally evidenced decision procedure, not proof of mature governance. |
-| `EV-B0015-003` | **Nanasta collectively chooses the confrontation through differentiated reasons, and Coney calls Nicole's enduring wound a performer's destiny.** Rona recognizes dissolution grief; Shinju recognizes constrained action; Haru wants to receive Ume fully and help her smile/understand. | Advances `KNOW-0034`–`0036`, `CHAR-0003`, `0004`, `0008`, `0021`–`0024`, `REL-0093`–`0100`, `UNIT-0002`, `0007`, `THREAD-0001`, `0002`, `0004`, `0006`, `0014`, `0015`. Episode `203001602`, complete logs. Collective assent does not merge motives; “destiny” acknowledges consequence without completing accountability. |
-| `EV-B0016-001` | **Nanasta's favorable reception by 4U fans triggers Ume's exclusivity crisis, audience attack, and repudiation of her own music.** Ume drives listeners away, plays without the prior relational coherence, calls rock another illusion, and says she is alone. | Advances `CHAR-0022`–`0024`, `REL-0087`–`0094`, `UNIT-0002`, `0007`, `THREAD-0015`. Episode `203001701` and `203001702`, logs 0–58. Audience response and breakdown are narrative facts; technical music quality remains unreviewed. |
-| `EV-B0016-002` | **Nanasta and the audience return 4U's song to Ume, and Haru answers impermanence without promising eternity.** Rona/Susu begin the song; others join. Haru says even momentary smiles and feelings remain enough reason to choose idol work tomorrow, then asks what Ume wants apart from Nicole/idol/real/instant categories. | Advances `CHAR-0004`, `0008`, `0015`, `0022`, `REL-0097`–`0100`, `UNIT-0002`, `0007`, `THREAD-0004`, `0006`, `0013`, `0015`. Episode `203001702`, logs 59–97. Haru's lyric reading is effective participant interpretation, not exclusive authorial fact. |
-| `EV-B0016-003` | **Emoco and Hina admit complicity, dissolve the mission-bound band, and return after Ume chooses shared music.** They knew Ume was hurt but delayed because playing together was fun. Hina ends 4U; Emoco says goodbye/love. Ume stops them, says she always enjoyed 4U, and wants to continue with them without organizing it around idols or Nicole. The audience becomes a renewable fourth-member role. | Transforms `CHAR-0022`–`0024`, `REL-0087`–`0092`, `UNIT-0007`, and `THREAD-0015`. Episode `203001702`, logs 98–153. Same name/members do not imply an unchanged institution; recommitment does not guarantee permanence. |
-| `EV-B0016-004` | **Ume refuses Coney's idol invitation, withholds forgiveness from Nicole, and 4U re-debuts on its renewed basis.** Ume prefers this band and these people, permits future contact without absolution, and no longer treats Nicole as the purpose of her work. The three publicly begin 4U again and invite listeners to become the fourth member. | Advances `CHAR-0003`, `0022`–`0024`, `REL-0091`–`0094`, `UNIT-0007`, `THREAD-0002`, `0015`; closes only the defensive-mission phase of `THREAD-0015`, not Coney's responsibility. Episode `203001702`, logs 154–232. No Nanasta membership or forgiveness follows. |
-| `EV-B0016-005` | **The postscript tests renewed 4U in ordinary comic life and opens collaboration without absorption.** Emoco secretly seeks a commemorative object; Ume/Emoco expose care through abrasive vulnerability; Hina proposes all three choose together. The Player considers joint work, and Coney names rivalry as competition plus cooperation. | Advances `CHAR-0001`, `0003`, `0022`–`0024`, `REL-0087`–`0094`, `UNIT-0002`, `0007`, `THREAD-0001`, `0015`. Episodes `203001801`–`203001802`, complete logs. One shared decision is not mature governance; collaboration is proposed, not completed. |
-| `EV-B0017-001` | **KARAKURI seizes the HoloCom channel and challenges Nanasta through a fused holographic presentation.** Hitoha and Futaba call Nanasta false Sisters/idols and claim authentic Sisters status for their synchronized pair. | Establishes `IDENTITY-0028`–`0029`, `CHAR-0025`–`0026`, `REL-0101`–`0104`, `UNIT-0011`, and `THREAD-0018`. `204001001`, script `legend_010_02.json__b1b2b4dbdad42bdc`, logs 0–23. The hack and challenge are explicit; fused presentation is not literal identity. |
-| `EV-B0017-002` | **Encounter changes the twins' authentication judgment.** After the elided performance, KARAKURI retracts “fake,” recognizes Nanasta's potential, names Nanasta rivals/Sisters, and identifies 4U as its only earlier serious challenge. | Advances `UNIT-0002`, `0007`, `0011`, `REL-0101`–`0104`, `THREAD-0001`, `0018`. `204001002`, script `legend_010_03.json__94635aeb1a19f25c`, logs 0–19. Outcome and recognition are textual; technical quality is not reviewed. |
-| `EV-B0017-003` | **KARAKURI refuses Coney's recruitment while preserving future encounter.** The twins say they are not idols and remain outside Nanasta. | Advances `UNIT-0002`, `0011`, `THREAD-0001`, `0018`. `204001002`, logs 20–23. Recognition does not imply acquisition or category conversion. |
-| `EV-B0018-001` | **Coney assigns a same-day official Central tourism PV and leaves the cast to execute it.** The commission links Nanasta to Tokyo-7th's civic image while reproducing deadline/information asymmetry. | Establishes `WORLD-0007`, advances `UNIT-0002`, `THREAD-0001`, `0016`. `311100101`, script `ing_101001_01.json__aee671176e8678c5`, complete logs 0–143. |
-| `EV-B0018-002` | **The members map Central through differentiated local knowledge and aspiration.** Transit, fashion, games, market/festival labor, a fish-shop network, Skydome ambition, Rona's dome memory, and children's idol nonrecognition produce a plural civic portrait. | Advances `WORLD-0002`, `0007`, `UNIT-0002`, `THREAD-0001`, `0006`, `0016`. `311100101` and `311100102`, script `ing_101001_02.json__d5e94bf81d4ea1f8`, logs 0–193. Musubi's coerced/filmed tourist act remains a consent failure. |
-| `EV-B0018-003` | **Haru makes the Nanasta office the final attraction, and the ensemble calls it home and launch point.** They declare an intention to revive idols and become number one in Tokyo-7th. | Advances `CHAR-0004`, `UNIT-0002`, `WORLD-0007`, `THREAD-0001`, `0004`, `0016`. `311100102`, logs 194–226. Ambition is a present declaration, not an achieved public state. |
-| `EV-B0019-001` | **WITCH NUMBER 4's first commercial withholds its real roles to capture genuine surprise.** The members discover they are comic digital thieves defeated by children; Haru's protest becomes successful branded content. | Establishes `UNIT-0008`; advances `THREAD-0016`. `311100201–311100202`, scripts `ing_101002_01.json__3868bda37a4b3670` and `ing_101002_02.json__abce0b6bd9f5326d`, complete logs. Later success does not retroactively establish informed consent. |
-| `EV-B0019-002` | **A director says SiSH does not sufficiently resemble its own older-sister brand.** Sumire, Sui, and Shizuka confront an abstraction derived from them but used to judge them deficient. | Establishes `UNIT-0009`; advances `THREAD-0016`. `311100301`, script `ing_101003_01.json__eb9bf6206cc5c6fd`, logs 0–72. |
-| `EV-B0019-003` | **Unscripted care for a lost child lets SiSH enact the concept relationally.** Sumire comforts, Sui acts, Shizuka coordinates, and the later shoot succeeds; the three rest against one another afterward. | Advances `UNIT-0009`, `REL-0043`–`0068`, `THREAD-0016`. `311100302`, script `ing_101003_02.json__bc932834439006e3`, logs 0–111. Complementarity, not individual conformity, explains the state change. |
-| `EV-B0020-001` | **Susu discloses why she withdrew from her overseas family.** With her biological mother absent from the current household for unstated reasons and a current non-biological mother caring for younger daughters, she fears accepting love would steal her sisters' place. | Advances `CHAR-0018`, `KNOW-0037`, `REL-0105`–`0108`, and opens `THREAD-0017`. `311100401`, script `ing_101004_01.json__ed5b0677209bdb3a`, complete logs. |
-| `EV-B0020-002` | **A remembered-scent perfume and family letter provide direct counterevidence; Susu answers home.** Musubi enables disclosure but opens the private letter without permission. Susu preserves her biological mother's nickname, accepts an enduring place with father/current mother, and calls Musubi an older sister. | Advances `CHAR-0006`, `0018`, `KNOW-0037`–`0039`, `REL-0071`–`0074`, `0105`–`0108`, `UNIT-0010`, `THREAD-0017`. `311100402`, script `ing_101004_02.json__6163c67d943fabec`, complete logs. Beneficial outcome does not erase the privacy breach. |
-| `EV-B0020-003` | **Illness reverses care in the Harumi household.** Shinju and then Sawara become sick; Kajika sacrifices a scarce cream puff, Shinju anticipates the Player's visit, and Sawara learns that adult incapacity does not make her disappear. | Advances `CHAR-0019`–`0021`, `REL-0075`–`0086`, `THREAD-0014`, `0016`. `311100501–311100502`, scripts `ing_101005_01.json__dbae138ddbf98f64` and `ing_101005_02.json__9aa3b9f92ea5795d`, complete logs. |
-| `EV-B0021-001` | **The public interview states KARAKURI's impossible founding mandate.** Debuting at eleven after Seven Sisters' dissolution, the twins were told to defeat the predecessor; later victories remain empty because the assigned contest cannot occur. | Advances `CHAR-0025`–`0026`, `UNIT-0011`, `THREAD-0018`. `313300101`, script `ing_103001_01.json__43692b487b77c975`, complete logs. The account is direct twin testimony. |
-| `EV-B0021-002` | **Nanasta's hot-pot welcome gives the twins same-colored but differently patterned bowls and chopsticks.** The Player explicitly distinguishes Hitoha from Futaba while preserving shared participation and future return. | Advances `REL-0101`–`0104`, `0109`–`0112`, `THREAD-0018`. `313300102`, script `ing_103001_02.json__6865a7d868127932`, complete logs. |
-| `EV-B0021-003` | **Joint training exposes KARAKURI's resource-rich apparatus and restricted ordinary autonomy.** The twins help Nanasta qualify for a real contest; Nanasta later celebrates in their tower room, while an unknown voice reasserts the anti-idol purpose. | Establishes `WORLD-0008`; advances `UNIT-0002`, `0011`, `THREAD-0001`, `0018`. `313300201–313300202`, scripts `ing_103002_01.json__7e5c7ccc08b98c04` and `ing_103002_02.json__b6d61ab27b8e127c`, complete logs. The voice's personal identity remains unresolved here. |
-| `EV-B0022-001` | **Media and fan discourse reframe collaboration as sabotage and demand KARAKURI's lonely image.** Management suspends joint training; the twins treat changed purpose as the cause of harm and plan withdrawal. | Advances `WORLD-0008`, `UNIT-0002`, `0011`, `THREAD-0018`. `313300301–313300302`, scripts `ing_103003_01.json__9b751760e9c22485` and `ing_103003_02.json__cc39546930be1295`, complete logs. |
-| `EV-B0022-002` | **Ume's karaoke intervention elicits the twins' orphan/project history.** “Dr. Serge” is a shifting production collective that selected and discarded children; the twins seized KARAKURI and singing as their survival identity. | Establishes `IDENTITY-0030`, `UNIT-0012`, advances `CHAR-0022`, `0025`–`0026`, `REL-0113`–`0114`, `THREAD-0015`, `0018`. `313300401–313300402`, scripts `ing_103004_01.json__60416e02dec37448` and `ing_103004_02.json__785bb59a8e34675d`, complete logs. |
-| `EV-B0022-003` | **Nanasta refuses KARAKURI's withdrawal and offers a stage without category conversion or safety guarantee.** Haru and Musubi distinguish friendship from possession and victory from governing purpose; the twins ask for time and say goodbye. | Advances `UNIT-0002`, `0011`, `REL-0101`–`0104`, `0109`–`0112`, `THREAD-0001`, `0004`, `0018`. `313300501–313300502`, scripts `ing_103005_01.json__6f6219c871343d4a` and `ing_103005_02.json__9ef8b9a1700987f0`, complete logs. |
-| `EV-B0023-001` | **The twins identify the former Dr. Serge participant and cut the inherited purpose rather than every relation.** They choose Grand Fest for a good stage, not idol destruction; the Player explicitly honors their non-idol self-designation. | Advances `IDENTITY-0030`, `CHAR-0025`–`0027`, `UNIT-0011`–`0012`, `THREAD-0018`. `313300601–313300602`, scripts `ing_103006_01.json__04c231933e3cf52b` and `ing_103006_02.json__7b2ee79f1e3d25b8`, complete logs. |
-| `EV-B0023-002` | **KARAKURI decomposes its two-in-one performance.** Hitoha and Futaba sing separate solos, assert distinct feelings and rejection of doll/vessel status, apologize for public effects, and choose synchronized song again. | Advances `CHAR-0025`–`0026`, `UNIT-0011`, `REL-0101`–`0104`, `0113`–`0114`, `THREAD-0018`. `313300701`, script `ing_103007_01.json__b2a472c2f6d5c570`, logs 0–181. The performance sequence is textual/visual fact; technique is unreviewed. |
-| `EV-B0023-003` | **KARAKURI wins MVA after victory is decentered; cross-voting and named adult praise change its meaning.** The twins retain rival distance while acknowledging friends. Player praises Hitoha and Futaba as children/persons, and they cry. | Advances `UNIT-0002`, `0007`, `0011`, `REL-0101`–`0104`, `0109`–`0112`, `THREAD-0001`, `0018`. `313300702`, script `ing_103007_02.json__116bfb0b754bcc77`, complete logs. Award ranking does not substitute for care. |
-| `EV-B0024-001` | **Nanasta restores the building's unused bathhouse through shared labor.** Musubi teaches Hitoha and Futaba ordinary cleaning/bathing practices without ranking or selection. | Advances `WORLD-0001`, `CHAR-0006`, `0025`–`0026`, `REL-0115`–`0118`, `THREAD-0018`. `313300801`, script `ing_103008_01.json__47182d09137e1f61`, complete logs. |
-| `EV-B0024-002` | **Saved separate bowls, new separate pajamas, a shared meal, and distinct bath bodies translate public individuation into domestic continuity.** | Advances `REL-0101`–`0104`, `0109`–`0112`, `UNIT-0002`, `0011`, `THREAD-0018`. `313300802`, script `ing_103008_02.json__b06a250e45fd5b23`, logs 0–88. Static visual evidence supports distinction, not runtime motion. |
-| `EV-B0024-003` | **Musubi thanks each twin by name; the twins say people like her make their song possible, and the sleepover ends with “see you tomorrow.”** | Transforms but does not close `THREAD-0018`; advances `REL-0115`–`0118` and `UNIT-0011`. `313300802`, logs 89–111. Tomorrow is a renewed relation, not a permanence guarantee. |
-| `EV-B0025-001` | **A documentary commission tries to fit Nanasta into one fixed camera and one synchronized availability window.** Dispersed work schedules and the office's growing traffic turn recent success into a coordination problem rather than simple arrival. | Advances `WORLD-0001`, `UNIT-0002`, `THREAD-0001`, and `THREAD-0016`. Episodes `611100101`–`611100102`; complete native range and exact routes in [B0025](../02%20Readings/T7S_B0025_DEEP_READING.md). |
-| `EV-B0025-002` | **The office can no longer safely contain the production, so members and staff choose relocation.** The move does not restore simultaneous presence; it redistributes preparation across absent and present participants. | Advances `WORLD-0001`, `THREAD-0001`, and `THREAD-0016`. `611100101`–`611100102`; [B0025](../02%20Readings/T7S_B0025_DEEP_READING.md). |
-| `EV-B0025-003` | **The relocated live succeeds through portable, distributed coordination.** Nanasta's common place becomes a relation carried among schedules rather than a room that must visibly contain everyone at once. | Advances `UNIT-0002`, `THREAD-0001`, and the EPISODE 3.0 composition problem. `611100102`; [B0025](../02%20Readings/T7S_B0025_DEEP_READING.md). Technical music quality remains unreviewed. |
-| `EV-B0026-001` | **WITCH NUMBER 4 receives drama roles whose “natural” expression must be rehearsed against type.** The production treats spontaneity as an output while assigning each member differentiated labor. | Advances `UNIT-0008`, `THREAD-0006`, and `THREAD-0016`. `611100201`–`611100202`; [B0026](../02%20Readings/T7S_B0026_DEEP_READING.md). |
-| `EV-B0026-002` | **Repeated takes strain Haru while Rona supplies quiet practical support.** The support remains less visible than the expression the camera is trying to capture. | Advances `CHAR-0004`, `THREAD-0006`, and `THREAD-0016`. `611100201`–`611100202`; [B0026](../02%20Readings/T7S_B0026_DEEP_READING.md). |
-| `EV-B0026-003` | **Artificial wind and accumulated off-camera work produce the accepted image and later interview account.** The result is source-established success, not proof that the accepted expression was unmade or effortless. | Advances `UNIT-0008` and `THREAD-0016`. `611100202`; [B0026](../02%20Readings/T7S_B0026_DEEP_READING.md). Technique and performed voice remain unreviewed. |
-| `EV-B0027-001` | **Separate media opportunities and overbooking make SiSH fear that individual visibility will dissolve the unit.** Solo work enters as a threat because the shared form has been mistaken for constant co-presence. | Advances `UNIT-0009`, `THREAD-0010`–`0012`, and `THREAD-0016`. `611100301`–`611100302`; [B0027](../02%20Readings/T7S_B0027_DEEP_READING.md). |
-| `EV-B0027-002` | **Separate work and practice expose distinct capacities and different perfection horizons.** No member is made a replaceable copy of the older-sister abstraction. | Advances `UNIT-0009` and `THREAD-0010`–`0012`. `611100301`–`611100302`; [B0027](../02%20Readings/T7S_B0027_DEEP_READING.md). |
-| `EV-B0027-003` | **The members recombine their solo-gained intelligence in a SiSH live.** Audience reception confirms current viability without proving that individuation is risk-free or that technical performance has been reviewed. | Advances `UNIT-0009`, `THREAD-0001`, and `THREAD-0016`. `611100302`; [B0027](../02%20Readings/T7S_B0027_DEEP_READING.md). |
-| `EV-B0028-001` | **Musubi's collapse reveals the scheduling, preparation, and emotional regulation she had been performing invisibly.** Apparent competence had concealed workload rather than eliminated it. | Advances `CHAR-0006`, `THREAD-0005`, and `THREAD-0016`. `611100401`–`611100402`; [B0028](../02%20Readings/T7S_B0028_DEEP_READING.md). |
-| `EV-B0028-002` | **Susu completes solo work successfully but rejects the inference that success makes Musubi dispensable.** Capability and attachment are held together rather than ranked. | Advances `CHAR-0018`, `THREAD-0005`, `THREAD-0013`, and `THREAD-0016`. `611100401`–`611100402`; [B0028](../02%20Readings/T7S_B0028_DEEP_READING.md). |
-| `EV-B0028-003` | **A girls-talk reversal lets Musubi receive care and revise the immediate failure narrative.** The repair does not establish a durable workload-sharing procedure. | Advances `THREAD-0005`, `THREAD-0013`, and `THREAD-0016`. `611100402`; [B0028](../02%20Readings/T7S_B0028_DEEP_READING.md). |
-| `EV-B0029-001` | **Sanbon Ribbon is ordered to become “new,” and its members assent before the demand has usable content.** Renewal is initially framed as compulsory visible difference. | Establishes `UNIT-0013`; advances `THREAD-0014` and `THREAD-0016`. `611100501`–`611100502`; [B0029](../02%20Readings/T7S_B0029_DEEP_READING.md). |
-| `EV-B0029-002` | **The search for novelty repeatedly fails while an ordinary three-person radio exchange already generates a viable form.** Relation produces difference before the group can name it as innovation. | Advances `UNIT-0013`, `THREAD-0014`, and `THREAD-0016`. `611100501`–`611100502`; [B0029](../02%20Readings/T7S_B0029_DEEP_READING.md). |
-| `EV-B0029-003` | **A rainy-day continuation becomes Sanbon Ribbon's second form.** The change preserves the group's ordinary relation instead of replacing it with an imposed novelty concept. | Advances `UNIT-0013` and `THREAD-0014`. `611100502`; [B0029](../02%20Readings/T7S_B0029_DEEP_READING.md). |
-| `EV-B0030-001` | **A romance-triangle drama casts the Player as rehearsal stand-in and turns Haru and Kajika's relation into a heterosexual performance problem.** The device creates a professional/romantic boundary issue rather than establishing either girl's desire for the Player. | Opens `THREAD-0019`; advances `THREAD-0004`, `THREAD-0014`, and `THREAD-0016`. `611100601`–`611100602`; [B0030](../02%20Readings/T7S_B0030_DEEP_READING.md). |
-| `EV-B0030-002` | **Haru and Kajika recognize themselves through their existing friendship while trying to play rivalry.** The text permits a queer reading but does not canonically resolve their relation as romance. | Advances `REL-0119`–`0120`, `THREAD-0004`, `THREAD-0014`, and `THREAD-0019`. `611100601`–`611100602`; [B0030](../02%20Readings/T7S_B0030_DEEP_READING.md). |
-| `EV-B0030-003` | **The ending is revised so friendship, not successful competition for the stand-in, carries the act.** The production is completed while the exact romantic status remains open. | Advances `THREAD-0016` and `THREAD-0019`. `611100602`; [B0030](../02%20Readings/T7S_B0030_DEEP_READING.md). |
-| `EV-B0031-001` | **An animal-program assignment meets Idag's refusal while Kyoko repeatedly pressures contact.** Performance desire and animal consent do not align automatically. | Advances `THREAD-0016` and opens the chapter's animal-access problem. `611100701`–`611100702`; [B0031](../02%20Readings/T7S_B0031_DEEP_READING.md). |
-| `EV-B0031-002` | **Idag approaches only after Kyoko stops forcing the encounter.** Withdrawal of pressure, rather than improved capture technique, changes the relation. | Advances `THREAD-0016`. `611100701`–`611100702`; [B0031](../02%20Readings/T7S_B0031_DEEP_READING.md). |
-| `EV-B0031-003` | **The farewell becomes a memory object while secret cameras make the achieved footage ethically unstable.** Affection and production success do not retroactively authorize concealed capture. | Advances `THREAD-0016`. `611100702`; [B0031](../02%20Readings/T7S_B0031_DEEP_READING.md). |
-| `EV-B0032-001` | **A Queen of Purple camp and a partial phone call generate a false romance/separation narrative.** Incomplete information is converted into a total explanation of another member's possible departure. | Establishes `UNIT-0015`; advances `WORLD-0009`, `THREAD-0015`, and `THREAD-0016`. `611100801`–`611100802`; [B0032](../02%20Readings/T7S_B0032_DEEP_READING.md). |
-| `EV-B0032-002` | **The band members affirm loyalty while allowing that one member may choose to leave.** Relation is protected by making exit thinkable rather than by demanding permanence. | Advances `UNIT-0015` and `THREAD-0015`. `611100801`–`611100802`; [B0032](../02%20Readings/T7S_B0032_DEEP_READING.md). |
-| `EV-B0032-003` | **The hidden fact is a music-shop closure, not romance; the group confronts loss of local infrastructure and a possible song response.** The misunderstanding is corrected without reducing the shop's material importance to a plot trick. | Establishes `WORLD-0009`; advances `UNIT-0015`, `THREAD-0015`, and `THREAD-0016`. `611100802`; [B0032](../02%20Readings/T7S_B0032_DEEP_READING.md). |
-| `EV-B0033-001` | **Ume undertakes an “Emoco friendliness” project because Emoco's abrasive public manner is treated as an access problem.** The intervention initially confuses public legibility with friendship. | Advances `CHAR-0022`–`0023`, `WORLD-0006`, and `THREAD-0015`. `611100901`–`611100902`; [B0033](../02%20Readings/T7S_B0033_DEEP_READING.md). |
-| `EV-B0033-002` | **Public friendliness techniques fail and place pressure on the pair's private abrasive idiom.** Their existing relation is not deficient merely because outsiders cannot read it. | Advances `WORLD-0006` and `THREAD-0015`. `611100901`–`611100902`; [B0033](../02%20Readings/T7S_B0033_DEEP_READING.md). |
-| `EV-B0033-003` | **Hina recognizes care in the private idiom; compulsory normalization is withdrawn and Emoco's smile becomes unforced.** The scene revises access without turning friendliness into a universal personality standard. | Advances `WORLD-0006` and `THREAD-0015`. `611100902`; [B0033](../02%20Readings/T7S_B0033_DEEP_READING.md). |
-| `EV-B0034-001` | **Hitoha and Futaba's first day apart is registered as danger because synchronization has functioned as survival practice.** Separation is not treated as proof that the pair should dissolve. | Advances `CHAR-0025`–`0026`, `UNIT-0011`, `WORLD-0008`, and `THREAD-0018`. `611101001`–`611101002`; [B0034](../02%20Readings/T7S_B0034_DEEP_READING.md). |
-| `EV-B0034-002` | **Different routes and relationships give each twin a secret the other does not automatically possess.** Privacy enters the pair without becoming abandonment. | Advances `KNOW-0044`, `REL-0101`–`0104`, `WORLD-0008`, and `THREAD-0018`. `611101001`–`611101002`; [B0034](../02%20Readings/T7S_B0034_DEEP_READING.md). |
-| `EV-B0034-003` | **Coney explicitly makes privacy compatible with their bond, and simultaneous messages restore contact without erasing difference.** | Advances `UNIT-0011`, `WORLD-0008`, and `THREAD-0018`. `611101002`; [B0034](../02%20Readings/T7S_B0034_DEEP_READING.md). |
-| `EV-B0035-001` | **Makoto and Ayumu propose a duo organized around monopolizing the Player, then lose their first audition against NI+CORA.** The zero-sum premise initially makes each partner a rival as well as collaborator. | Establishes `UNIT-0016`; advances `UNIT-0006`, `THREAD-0016`, and `THREAD-0019`. `611101101`–`611101102`; [B0035](../02%20Readings/T7S_B0035_DEEP_READING.md). |
-| `EV-B0035-002` | **The cat Citrus and distributed peer care expose prior collaboration and make repair possible.** Neither girl has to disappear for the duo to become workable. | Advances `UNIT-0016` and `THREAD-0019`; no separate directional Makoto/Ayumu relationship row is instantiated at this horizon. `611101101`–`611101102`; [B0035](../02%20Readings/T7S_B0035_DEEP_READING.md). |
-| `EV-B0035-003` | **The rematch still ends in defeat, but Makoto and Ayumu pass and continue as Citrus.** Institutional recognition follows relational revision; it does not prove the Player can be possessed or that NI+CORA was narratively wrong to win. | Advances `UNIT-0016`, `THREAD-0016`, and `THREAD-0019`. `611101102`; [B0035](../02%20Readings/T7S_B0035_DEEP_READING.md). |
-| `EV-B0036-001` | **A recounted Seven Sisters interval subjects Sakura to an explicit public “idol equals smile” commission.** This is earlier diegetic history presented inside EPISODE 3.0, after the referenced `SEVENTH HAVEN` work and before Seven Sisters' dissolution; exact dating remains unknown. | Establishes `CHAR-0032`, `REL-0121`–`0122`, and opens `THREAD-0021`. `611101201`–`611101202`; [B0036](../02%20Readings/T7S_B0036_DEEP_READING.md). The file/family position is not a claim of contemporaneity with current Nanasta. |
-| `EV-B0036-002` | **A comedy campaign produces fun without the demanded smile, and Sakura's inability becomes guilt.** Memoru provides practical care while Nicole ultimately stops the escalating extraction; care is real but partial because the metric itself remains active. | Advances `THREAD-0002` and `THREAD-0021`. `611101201`–`611101202`; [B0036](../02%20Readings/T7S_B0036_DEEP_READING.md). |
-| `EV-B0036-003` | **Rui's testimony lets Sakura choose the live and say thank you without supplying an explicit smile or cure.** The exact reconstructed closing frame depicts Sakura's body as a faceless silhouette with no expression layer, so it cannot establish either a smile or an unsmiling facial expression. | Advances `CHAR-0032`, `REL-0121`–`0122`, and `THREAD-0021`. `611101202`, decisive closing range documented in [B0036](../02%20Readings/T7S_B0036_DEEP_READING.md); visual witness `AV-0029`. |
-| `EV-B0037-001` | **Chizuru is given a coercive agency trilemma and absorbs its cost to protect Shisara.** Success, compliance, and relational loyalty are made mutually punishing. | Establishes `REL-0123`–`0124`, `UNIT-0017`, `WORLD-0010`, and opens `THREAD-0020`. `611101301`–`611101302`; [B0037](../02%20Readings/T7S_B0037_DEEP_READING.md). |
-| `EV-B0037-002` | **Mimi, Miwako, Chacha, and Rui investigate through methods that include invasive access.** The rescue coalition expands agency while reproducing a privacy problem. | Advances `UNIT-0017`, `WORLD-0010`, `THREAD-0016`, and `THREAD-0020`. `611101301`–`611101302`; [B0037](../02%20Readings/T7S_B0037_DEEP_READING.md). |
-| `EV-B0037-003` | **A broadcast confession makes Chizuru's exit possible, and the four-person CASQUETTE'S formation is chosen.** The outcome does not retroactively legitimate the investigative intrusion or establish industry reform. | Advances `UNIT-0017`, `WORLD-0010`, `THREAD-0016`, and `THREAD-0020`. `611101302`; [B0037](../02%20Readings/T7S_B0037_DEEP_READING.md). |
-| `EV-B0038-001` | **Seven performers are selected for a new formation whose smile concept excludes Tomoe unless she imitates an externally legible expression.** Selection therefore creates a substitution burden inside inclusion. | Establishes `UNIT-0018`; advances `CHAR-0029`, `THREAD-0016`, and `THREAD-0021`. `611101401`–`611101404`; [B0038](../02%20Readings/T7S_B0038_DEEP_READING.md). |
-| `EV-B0038-002` | **Tomoe's isolation, severe weather, and an unsafe rushed journey delay the live.** The group confronts material vulnerability rather than solving belonging through attitude alone. | Advances `UNIT-0018`, `THREAD-0016`, and `THREAD-0021`. `611101401`–`611101404`; [B0038](../02%20Readings/T7S_B0038_DEEP_READING.md). |
-| `EV-B0038-003` | **Shared mud and the completed live turn the concept from polished sameness toward wildflower persistence; Tomoe is chosen leader.** Exact reconstruction supports the mud-covered body/expression state, not runtime motion or performed singing. | Advances `UNIT-0018`, `CHAR-0029`, `THREAD-0016`, and `THREAD-0021`. `611101404`; [B0038](../02%20Readings/T7S_B0038_DEEP_READING.md); visual witness `AV-0029`. The formation's later public name is not uttered here. |
-| `EV-B0039-001` | **Katsuragi Kazumi receives a love-song commission and turns to interviews because borrowed genre language feels insufficient.** | Establishes `CHAR-0035`; advances `THREAD-0016` and `THREAD-0019`. `611101501`–`611101504`; [B0039](../02%20Readings/T7S_B0039_DEEP_READING.md). The local token does not adjudicate external romanization. |
-| `EV-B0039-002` | **Situated accounts of love fail to yield one universal definition.** Their incompatibility becomes evidence that the song cannot be assembled by substituting other people's formulations for experience. | Advances `THREAD-0019`. `611101501`–`611101504`; [B0039](../02%20Readings/T7S_B0039_DEEP_READING.md). |
-| `EV-B0039-003` | **The Player releases the demand for a definitive answer; an ambiguous heartbeat accompanies acceptance of the recording.** The text supports affective disturbance, not a settled romantic object or confession. | Advances `THREAD-0016` and `THREAD-0019`. `611101504`; [B0039](../02%20Readings/T7S_B0039_DEEP_READING.md). Performed voice/music remains unreviewed. |
-| `EV-B0040-001` | **Jeda's dome solo is followed by Royal Medix withdrawing sponsorship in retaliation.** Institutional support is exposed as conditional leverage rather than a neutral measure of worth. | Establishes `CHAR-0036`, `WORLD-0010`, `WORLD-0011`, and advances `THREAD-0020`. `611101601`–`611101604`; [B0040](../02%20Readings/T7S_B0040_DEEP_READING.md). |
-| `EV-B0040-002` | **Isolation follows the withdrawal, while Jeda's local friends organize an alternative plan.** Their action converts audience relation into practical infrastructure rather than moral encouragement alone. | Advances `REL-0125`–`0126`, `WORLD-0011`, and `THREAD-0020`. `611101601`–`611101604`; [B0040](../02%20Readings/T7S_B0040_DEEP_READING.md). |
-| `EV-B0040-003` | **A locally backed TANIMACHI live returns Jeda to the stage and names a chosen-family relation.** A photograph carries the relation forward, but her sister's reception and durable institutional consequences remain unknown. | Advances `WORLD-0011`, `REL-0125`–`0126`, and `THREAD-0020`. `611101604`; [B0040](../02%20Readings/T7S_B0040_DEEP_READING.md). Technical performance remains unreviewed. |
-| `EV-B0041-001` | **An injury/emergency context and a haunted shoot bring Saori and Ei together; a fan spirit follows them into production.** Access begins through a safety failure and unequal visibility. | Establishes `REL-0127`–`0132` and opens `THREAD-0022`; advances `THREAD-0016`. `611101701`–`611101704`; [B0041](../02%20Readings/T7S_B0041_DEEP_READING.md). |
-| `EV-B0041-002` | **Accidental possession becomes productive labor while Saori weakens, and the spirit ultimately leaves rather than retaining the body.** Fan help and performer autonomy remain in tension. | Advances `REL-0127`–`0132`, `THREAD-0016`, and `THREAD-0022`. `611101701`–`611101704`; [B0041](../02%20Readings/T7S_B0041_DEEP_READING.md). |
-| `EV-B0041-003` | **An unseen-hand stage succeeds through Ei and Saori's accompaniment without possession; solo offers follow, and a second spirit recurs.** Exact reconstruction shows Ei and Saori as the two visible bodies in the decisive frame, not the absent third participant; it does not establish motion or sung technique. | Advances `REL-0127`–`0132`, `THREAD-0016`, and `THREAD-0022`. `611101704`; [B0041](../02%20Readings/T7S_B0041_DEEP_READING.md); visual witness `AV-0029`. The recurrence keeps the supernatural labor/safety problem open. |
-| `EV-B0042-001` | **Nero announces AXiS as the true successor to Seven Sisters and warns Nanastar not to interfere.** The declaration makes succession a claim to exclusive institutional inheritance rather than merely a contest of performance. | Opens `THREAD-0023` and advances `THREAD-0002`, `THREAD-0015`, and `WORLD-0012`. `711100101`; [B0042](../02%20Readings/T7S_B0042_DEEP_READING.md). |
-| `EV-B0042-002` | **AXiS hijacks 777☆SISTERS' announced Egg Hall solo live, seizes its venue and broadcast, and deploys the Seven Sisters-associated “Seventh Strike” system.** The assault joins infrastructural defeat, communications capture, and narrative replacement. | Establishes `WORLD-0012`; advances `THREAD-0001`, `THREAD-0016`, `THREAD-0020`, and `THREAD-0023`. `711100101`; [B0042](../02%20Readings/T7S_B0042_DEEP_READING.md). Exact runtime choreography remains unreviewed. |
-| `EV-B0042-003` | **The intruders reproduce vocal signs associated with Seven Sisters and address Nanastar's audience from the stolen live.** Copying is used as capture: familiar forms are detached from the relations that made them meaningful. | Advances `WORLD-0002`, `WORLD-0012`, and `THREAD-0023`. `711100101`; [B0042](../02%20Readings/T7S_B0042_DEEP_READING.md). |
-| `EV-B0043-001` | **Rona distinguishes Nicole's inherited effect from AXiS's coercive imitation while Nanastar begins investigating the attack.** Her fandom becomes a criterion for relation rather than a demand for visual sameness. | Advances `THREAD-0002`, `THREAD-0006`, and `THREAD-0023`. `711100102`; [B0043](../02%20Readings/T7S_B0043_DEEP_READING.md). |
-| `EV-B0043-002` | **AXiS-controlled circulation rewrites the Egg Hall seizure as benevolent rescue from Nanastar's equipment failure, while Hime names the years of labor erased by that account.** Visible interruption and replacement are retained while their causal link is removed. | Advances `THREAD-0007`, `THREAD-0016`, `WORLD-0012`, and `WORLD-0013`. `711100102`; [B0043](../02%20Readings/T7S_B0043_DEEP_READING.md). |
-| `EV-B0043-003` | **A recovery stream is again captured, and Nero frames Seven Sisters' legacy as a curse that AXiS alone can settle.** The enemy converts predecessor injury into authorization for present domination. | Advances `THREAD-0002`, `THREAD-0023`, and `WORLD-0013`. `711100102`; [B0043](../02%20Readings/T7S_B0043_DEEP_READING.md). |
-| `EV-B0044-001` | **AXiS surrounds Nanastar across ordinary and professional relations rather than only onstage, while Hime and Rona refine the legacy dispute into intention versus effect.** Followers and tailored elite contacts make intimacy an attack surface; the separate Hime/Rona exchange acknowledges predecessor consequence without equating it with deliberate invasion. | Advances `THREAD-0006`, `THREAD-0007`, `THREAD-0016`, and `WORLD-0012`. `711100103`; [B0044](../02%20Readings/T7S_B0044_DEEP_READING.md). |
-| `EV-B0044-002` | **The six AXiS members prove to be a coalition held together by Nero's individually tailored offers and borrowed attachments.** Their unity is operationally real but does not establish a shared account of its purpose. | Establishes `UNIT-0019`; advances `THREAD-0023` and `THREAD-0026`. `711100103`; [B0044](../02%20Readings/T7S_B0044_DEEP_READING.md). |
-| `EV-B0044-003` | **Nero directs Coney and the Manager to Dr.END, who identifies himself as AXiS's producer and the last member of the Dr. Serge collective.** The project therefore has a production lineage and authority layer beyond its six visible performers, although its internal authorship hierarchy remains unresolved here. | Advances `THREAD-0023`, `THREAD-0024`, and `THREAD-0026`. `711100103`; [B0044](../02%20Readings/T7S_B0044_DEEP_READING.md). |
-| `EV-B0045-001` | **Dr.END frames society as the neutral judge of the ultimate idol while AXiS aligns performers and institutional support from all six surrounding special zones into a Tokyo-7th encirclement.** The appeal to public choice follows material restriction of what the public can encounter. | Establishes `WORLD-0013`; advances `THREAD-0001`, `THREAD-0016`, `THREAD-0020`, and `THREAD-0023`. `711100104`; [B0045](../02%20Readings/T7S_B0045_DEEP_READING.md). |
-| `EV-B0045-002` | **Nanastar recognizes that the adversary is not reducible to six performers: a producer, venue and network obstruction, media access, zone logistics, and public attention compose the attack.** This changes the problem from defeating faces to surviving an infrastructure; the investor layer remains undisclosed. | Advances `WORLD-0012`, `WORLD-0013`, `THREAD-0020`, and `THREAD-0023`. `711100104`; [B0045](../02%20Readings/T7S_B0045_DEEP_READING.md). |
-| `EV-B0045-003` | **Haru and Hime split over non-dominating coexistence versus material defense when neither can yet provide a survivable route.** The conflict exposes the cost of making Haru supply certainty she does not possess. | Advances `THREAD-0004`, `THREAD-0007`, and `THREAD-0001`. `711100104`; [B0045](../02%20Readings/T7S_B0045_DEEP_READING.md). |
-| `EV-B0046-001` | **Haru carries a detailed joint-live proposal into monitored End Production and argues for mutual ascent rather than attack.** She acts under constrained information without pretending coexistence already exists. | Advances `THREAD-0004`, `THREAD-0016`, and `THREAD-0023`. `711100105`; [B0046](../02%20Readings/T7S_B0046_DEEP_READING.md). |
-| `EV-B0046-002` | **Nero discloses surveillance and apparent subordination to Dr.END, offers a fair joint-live alliance, and asks Haru for access to Nicole while withholding her actual use of the encounter.** Credible constraint above coexists with information control below. | Advances `THREAD-0002`, `THREAD-0016`, `THREAD-0023`, and `THREAD-0024`. `711100105`; [B0046](../02%20Readings/T7S_B0046_DEEP_READING.md). |
-| `EV-B0046-003` | **AXiS converts Nanastar's refusal and distress into press content that appears to validate the puppet accusation.** Captured representation makes resistance legible only inside the attacker's script. | Advances `WORLD-0013`, `THREAD-0016`, and `THREAD-0023`. `711100105`; [B0046](../02%20Readings/T7S_B0046_DEEP_READING.md). |
-| `EV-B0047-001` | **Public polling and copied signatures make AXiS and Nanastar appear symmetrically exchangeable.** Formal similarity erases the asymmetry between authored relation and appropriated surface. | Advances `WORLD-0013`, `THREAD-0023`, and `THREAD-0021`. `711100106`; [B0047](../02%20Readings/T7S_B0047_DEEP_READING.md). |
-| `EV-B0047-002` | **Hime offers to perform alone so that only she will be lost if Nanastar loses; Musubi refuses, and Hime's battle language breaks open into fear of losing their shared future.** Her old solitary-care logic returns at institutional scale without being accepted as the solution. | Advances `THREAD-0007`, `THREAD-0001`, and `THREAD-0023`. `711100106`; [B0047](../02%20Readings/T7S_B0047_DEEP_READING.md). |
-| `EV-B0047-003` | **Coney questions whether self-determination without protective guidance helped produce both Seven Sisters' catastrophe and the present puppet charge, while Dr.END's physical collapse reveals the plan's mortal deadline.** Self-accusation is opened as a real ethical question, not accepted as a complete causal verdict. | Advances `THREAD-0002`, `THREAD-0016`, `THREAD-0024`, and `THREAD-0026`. `711100106`; [B0047](../02%20Readings/T7S_B0047_DEEP_READING.md). |
-| `EV-B0048-001` | **The Manager carries the collapsed Dr.END to a hospital, rejects rescue as a debt-creating exchange, and describes management as supporting the girls' human growth and self-authored effort.** Care and authority are distinguished from collection and ownership. | Advances `THREAD-0001`, `THREAD-0016`, `THREAD-0020`, and `THREAD-0024`. `711100107`; [B0048](../02%20Readings/T7S_B0048_DEEP_READING.md). |
-| `EV-B0048-002` | **Sabina's transactional account of relation clarifies the kind of exchange Nero has assembled.** The coalition can distribute resources and leverage while leaving its participants mutually disposable. | Advances `UNIT-0019`, `THREAD-0023`, and `THREAD-0026`. `711100107`; [B0048](../02%20Readings/T7S_B0048_DEEP_READING.md). |
-| `EV-B0048-003` | **Nero presents herself as AXiS's showrunner while her conflict with Dr.END and the first sister-related evidence expose the personal wager beneath the production.** The light she controls is also consuming her. | Opens `THREAD-0024`; advances `THREAD-0023` and `THREAD-0026`. `711100107`; [B0048](../02%20Readings/T7S_B0048_DEEP_READING.md). |
-| `EV-B0049-001` | **Susu rejects a world in which defeat turns people into disposable losers.** Her answer preserves relation across unequal outcomes rather than denying that outcomes matter. | Advances `THREAD-0013`, `THREAD-0023`, and `WORLD-0014`. `711100108`; [B0049](../02%20Readings/T7S_B0049_DEEP_READING.md). |
-| `EV-B0049-002` | **Nero defines the idol field as war and makes survival depend on eliminating replacement.** This is an attributed governing belief, not an objective law of the setting. | Advances `THREAD-0024`, `THREAD-0023`, and `WORLD-0013`. `711100108`; [B0049](../02%20Readings/T7S_B0049_DEEP_READING.md). |
-| `EV-B0049-003` | **The histories of multiple AXiS members show distinct injuries and ambitions translated into one antagonistic machine.** Shared participation does not make their motives identical or remove responsibility for what they do. | Advances `UNIT-0019`, `THREAD-0026`, and `THREAD-0023`. `711100108`; [B0049](../02%20Readings/T7S_B0049_DEEP_READING.md). |
-| `EV-B0050-001` | **Nero visits a hospitalized patient who does not recognize her while Haru reaches the limit of demanded certainty.** The episode places vulnerable need beside systems that require performers to remain functions; the patient's identity is disclosed only later. | Advances `THREAD-0004`, `THREAD-0024`, and `THREAD-0023`. `711100109`; [B0050](../02%20Readings/T7S_B0050_DEEP_READING.md). |
-| `EV-B0050-002` | **Hime continues beside Haru without demanding an immediate answer or replacing her decision.** Accompaniment answers the earlier split more precisely than reassurance did. | Advances `THREAD-0004`, `THREAD-0007`, and `WORLD-0014`. `711100109`; [B0050](../02%20Readings/T7S_B0050_DEEP_READING.md). |
-| `EV-B0050-003` | **Aguri rescues a drowning child, and Sui then rescues Aguri before their imposed enemy status is settled.** Material need precedes categorical allegiance while Aguri's disregard for her own life keeps the two rescues ethically distinct. | Advances `THREAD-0011`, `THREAD-0023`, `THREAD-0026`, and `WORLD-0014`. `711100109`; [B0050](../02%20Readings/T7S_B0050_DEEP_READING.md). |
-| `EV-B0051-001` | **Aguri's family history and AXiS recruitment disclose how fear of dispensability can be converted into an endgame role.** Her participation is intelligible without becoming innocent or freely informed. | Advances `THREAD-0023` and `THREAD-0026`. `711100110`; [B0051](../02%20Readings/T7S_B0051_DEEP_READING.md). |
-| `EV-B0051-002` | **Seneca conditionally apologizes for Haru's collapse while asking intention to limit her own responsibility, then demands punishment for Nanastar's unintended effects; Kajika sets a frightened boundary when that judgment turns toward Shinju.** The encounter exposes asymmetric responsibility rather than resolving the enemy line through care. | Advances `THREAD-0014`, `THREAD-0016`, and `THREAD-0026`. `711100110`; [B0051](../02%20Readings/T7S_B0051_DEEP_READING.md). |
-| `EV-B0051-003` | **Nero initiates the final serial, invokes A・SiX and the successor curse, and Haru disappears into the plan's next stage.** The six public voices still serve a design substantially held by one person. | Advances `THREAD-0004`, `THREAD-0023`, `THREAD-0024`, and `THREAD-0026`. `711100110`; [B0051](../02%20Readings/T7S_B0051_DEEP_READING.md). |
-| `EV-B0052-001` | **Aguri remembers Nero interrupting her intended jump by naming her and making her continued life necessary, while the other four AXiS members recover the authentic terminal plan.** The remembered rescue and instrumental recruitment are intertwined; present disclosure gives the four a decision they did not have at entry. | Advances `THREAD-0023`, `THREAD-0024`, and `THREAD-0026`. `711100111`; [B0052](../02%20Readings/T7S_B0052_DEEP_READING.md). The remembered ledge imagery and Aguri's unspoken response remain unresolved. |
-| `EV-B0052-002` | **Four AXiS members leave Nero's rails while Aguri stays for reasons that are her own but formed inside coercive conditions.** Divergence proves the coalition is neither one mind nor a set of consequence-free victims. | Advances `UNIT-0019`, `THREAD-0023`, and `THREAD-0026`. `711100111`; [B0052](../02%20Readings/T7S_B0052_DEEP_READING.md). |
-| `EV-B0052-003` | **Nanastar refuses a reputation war, and Rona answers Nicole's inheritance as a relation capable of revision rather than a command to repeat.** | Advances `THREAD-0001`, `THREAD-0002`, `THREAD-0006`, and `WORLD-0014`. `711100111`; [B0052](../02%20Readings/T7S_B0052_DEEP_READING.md). |
-| `EV-B0053-001` | **Haru meets Coney after the plan's concealments are no longer sustainable.** Their exchange preserves guidance while denying that either manager can author the members' choice for them. | Advances `THREAD-0002`, `THREAD-0004`, and `THREAD-0016`. `711100112`; [B0053](../02%20Readings/T7S_B0053_DEEP_READING.md). |
-| `EV-B0053-002` | **Nanastar members give different reasons for returning to the live, including reasons shaped by prior injury and compromised knowledge.** Their action is plural consent under acknowledged non-innocence, not unanimity produced by ignorance. | Advances `THREAD-0001`, `THREAD-0016`, `THREAD-0023`, and `WORLD-0014`. `711100112`; [B0053](../02%20Readings/T7S_B0053_DEEP_READING.md). |
-| `EV-B0053-003` | **The group authors the next live as a distributed act rather than executing one leader's complete plan.** Risk, judgment, and care are shared without becoming identical. | Establishes `WORLD-0014`; advances `THREAD-0001`, `THREAD-0004`, and `THREAD-0023`. `711100112`; [B0053](../02%20Readings/T7S_B0053_DEEP_READING.md). |
-| `EV-B0054-001` | **Investors treat both Nero and AXiS's ending as replaceable assets, and the coalition fractures as its members act on newly available knowledge.** The institution that promised singular succession reveals its own authors as disposable. | Advances `WORLD-0012`, `WORLD-0013`, `THREAD-0023`, `THREAD-0024`, and `THREAD-0026`. `711100113`; [B0054](../02%20Readings/T7S_B0054_DEEP_READING.md). |
-| `EV-B0054-002` | **Coney voluntarily tells the Player that she is Nicole, then uses access and sabotage to open the captured live while refusing to dictate Nanastar's answer.** Disclosure repairs the central knowledge asymmetry but does not erase earlier concealment or settle every legacy harm. | Transforms `THREAD-0002`; advances `THREAD-0016`, `THREAD-0023`, and `THREAD-0025`. `711100113`; [B0054](../02%20Readings/T7S_B0054_DEEP_READING.md). |
-| `EV-B0054-003` | **Haru addresses the audience without promising universal consolation, while workers and the Player keep the event materially possible.** Speech, labor, and performance form one distributed act without collapsing their distinct contributors. | Advances `THREAD-0001`, `THREAD-0004`, `THREAD-0016`, and `WORLD-0014`. `711100113`; [B0054](../02%20Readings/T7S_B0054_DEEP_READING.md). |
-| `EV-B0054-004` | **4U and KARAKURI relay the live, and audience devices become an unplanned blue landing beacon.** The public ceases to function only as verdict and becomes counter-infrastructure that no single planner owns. | Advances `UNIT-0007`, `UNIT-0011`, `WORLD-0003`, `WORLD-0014`, `THREAD-0015`, and `THREAD-0018`. `711100113`; [B0054](../02%20Readings/T7S_B0054_DEEP_READING.md). Technical music and runtime lighting remain unreviewed. |
-| `EV-B0054-005` | **Nero undergoes an implied fall/crisis, survives, and Dr.END's protective cover preserves a “slip” account rather than the full event.** The intervention may protect her while leaving responsibility and public truth unresolved. | Transforms `THREAD-0023` and `THREAD-0024`; advances `THREAD-0016`. `711100113`; [B0054](../02%20Readings/T7S_B0054_DEEP_READING.md). Later testimony strongly implies a fall, but its exact action, rescue, and shot mechanics are unresolved without the missing runtime movies. |
-| `EV-B0054-006` | **The post-crisis coda releases AXiS members from the contract, lets Nero's sister recognize her, and has the Player affirm Coney as the accumulated present self; Coney is absent from the final beat.** The arc closes the attack but opens separate futures rather than restoring a prior equilibrium. | Closes `THREAD-0023`; transforms `THREAD-0002`, `THREAD-0024`, and `THREAD-0026`; opens `THREAD-0025`. `711100113`; [B0054](../02%20Readings/T7S_B0054_DEEP_READING.md); static visual witness `AV-0031`. Coney's location and return remain unknown. |
-| `EV-B0055-001` | **Mana records a birthday letter that introduces each Seven Sisters member through public profile and backstage counterimage.** The intended family gift becomes a collaboratively authored archive rather than a neutral catalogue. | Establishes `WORLD-0015` and `THREAD-0027`; advances `THREAD-0002`. `101000101`; [B0055](../02%20Readings/T7S_B0055_DEEP_READING.md). Mana's father's receipt remains unknown. |
-| `EV-B0055-002` | **Nicole enters her own introduction and turns the camera toward Mana by producing a shelved photograph over Mana's refusal; Mana still closes by describing her group life as happy.** Sustaining intimacy and a local representational breach remain simultaneously true. | Advances `THREAD-0016` and `THREAD-0027`; recontextualizes `CHAR-0003` and `CHAR-0017`. `101000101`; [B0055](../02%20Readings/T7S_B0055_DEEP_READING.md); static visual witness `AV-0034`. |
-| `EV-B0056-001` | **Rui leaves a theatrically narrated card game to inhabit the prince role on radio and offers care to unseen listeners.** Deliberate performance functions as shared play and public labor, not presumptive deception. | Advances `WORLD-0015` and `THREAD-0027`; recontextualizes `CHAR-0028`. `101000201`; [B0056](../02%20Readings/T7S_B0056_DEEP_READING.md); `AV-0034`. |
-| `EV-B0056-002` | **Nicole and Memoru enter the broadcast as prank correspondents; Rui preserves the program, catches them during a song break, and separates play from work.** Intimate readability becomes leverage, while Rui's accountability remains addressed to the responsible peers. | Advances `THREAD-0016` and `THREAD-0027`. `101000201`; [B0056](../02%20Readings/T7S_B0056_DEEP_READING.md). |
-| `EV-B0057-001` | **Nicole's interview training pressures Mito from artistic explanation into romantic and first-kiss disclosure; Mito accepts unintended interpersonal hurt without surrendering her account of the song.** A childhood kiss is remembered by Mito as sudden and minimized by Nicole. | Advances `THREAD-0016`, `THREAD-0021`, and `THREAD-0027`; establishes the current Nicole/Mito relationship state. `101000301`; [B0057](../02%20Readings/T7S_B0057_DEEP_READING.md). |
-| `EV-B0057-002` | **Mito cannot produce a commanded smile, then smiles after tickling becomes reciprocal ensemble play.** Relational expression occurs outside the interview demand and does not become proof that public display is owed. | Advances `THREAD-0021` and `THREAD-0027`; recontextualizes the smile ideal. `101000301`; [B0057](../02%20Readings/T7S_B0057_DEEP_READING.md); `AV-0034`. |
-| `EV-B0058-001` | **Memoru declares her fan-facing sweetness to be commercial mode and describes idol/fan exchange as dream for money.** Construction and calculation remain compatible with performer-authored labor. | Advances `WORLD-0015`, `THREAD-0016`, and `THREAD-0027`; establishes Memoru's current state. `101000401`; [B0058](../02%20Readings/T7S_B0058_DEEP_READING.md); `AV-0034`. |
-| `EV-B0058-002` | **Nicole demands a more “raw” comic Memoru; Memoru rejects the substitute plan and authors a juice demonstration that becomes collective chaos.** Authenticity rhetoric does not grant another person jurisdiction over the representation. | Advances `THREAD-0016` and `THREAD-0027`. `101000401`; [B0058](../02%20Readings/T7S_B0058_DEEP_READING.md). |
-| `EV-B0059-001` | **After Nicole reveals Kurt's freezing before a young fan, the group sends Kurt on a watched purchase exercise and she again freezes before a clerk.** Care, disclosure, and exposure are joined without evidence of informed consent to the full method. | Advances `THREAD-0016` and `THREAD-0027`; establishes Kurt's context-specific social state. `101000501`; [B0059](../02%20Readings/T7S_B0059_DEEP_READING.md); `AV-0034`. |
-| `EV-B0059-002` | **Nicole stages a robbery; Kurt immediately stops it, apologizes for the force, introduces herself, and makes a bounded purchase.** A concrete moral need routes agency where self-presentation failed, while the deception's success does not erase its imposed risk. | Advances `THREAD-0016` and `THREAD-0027`; transforms Kurt's local encounter only. `101000501`; [B0059](../02%20Readings/T7S_B0059_DEEP_READING.md). No permanent cure follows from the `その①` title. |
-| `EV-B0060-001` | **A proposed Misonoo Electronics HoloCom game prompts the active Seven Sisters to imagine their own roles, opponents, powers, and costumes.** Commercial conversion into game objects becomes material for participant self-authorship. | Updates `WORLD-0003`; advances `WORLD-0015` and `THREAD-0027`. `101000601`; [B0060](../02%20Readings/T7S_B0060_DEEP_READING.md). Release and final design remain unknown. |
-| `EV-B0060-002` | **Mito recounts questioning child Nicole about peace purchased by killing minor enemies; Nicole proposes making enemies and the demon king smile with Mito's song and forming an absolutely invincible party.** Mito supplies the ethical objection and Nicole the collective response. | Recontextualizes `THREAD-0002` and `THREAD-0021`; advances `THREAD-0027`. `101000601`; [B0060](../02%20Readings/T7S_B0060_DEEP_READING.md); child assets reviewed in `AV-0034`. Exact causal relation to group formation remains unconfirmed. |
-| `EV-B0060-003` | **Adult Nicole deflects Mito's possible-origin question; the group enters public performance, and Mito's narration offers Nicole to a future recipient as someone who may make them a little happier.** The archive ends in bounded encounter rather than certified origin or invulnerable monument. | Recontextualizes `UNIT-0001`, `THREAD-0002`, `THREAD-0021`, and `THREAD-0027`. `101000601`; [B0060](../02%20Readings/T7S_B0060_DEEP_READING.md). Recipient identity and precise recording time remain unknown. |
-| `EV-B0061-001` | **Seven Sisters' live success immediately becomes a corporate contest for future access.** The members display real diplomacy, code-switching, contract literacy, and resource power while praise repeatedly converts their capacity into presumed availability. | Establishes `WORLD-0016` and `UNIT-0021`; advances `THREAD-0016`, `THREAD-0027`, and `THREAD-0028`. `811100101`, logs 2–323; [B0061](../02%20Readings/T7S_B0061_DEEP_READING.md); `AV-0036`–`0038`. |
-| `EV-B0061-002` | **Ito's small home functions as the six members' protected afterparty, while Mito and Rui disclose diminished reasons for continuing.** Mito's domestic care and the group's ordinary plurality remain real; public success has made Rui feel unable to change a complete world and left Mito singing because praise once made her valuable. | Advances `WORLD-0015`, `THREAD-0027`, and `THREAD-0028`; establishes the current Mito/Ito care state. `811100101`, roughly logs 385–595; [B0061](../02%20Readings/T7S_B0061_DEEP_READING.md). |
-| `EV-B0061-003` | **A producer demands a marketable love song while admitting nobody can define love; Mito refuses to make what she does not understand.** A remembered maternal goodbye makes the category already inseparable from departure and fear. | Advances `THREAD-0021`, `THREAD-0027`, and `THREAD-0028`. `811100101`, logs 636–704; [B0061](../02%20Readings/T7S_B0061_DEEP_READING.md). The mother's complete circumstances and motive remain unknown. |
-| `EV-B0061-004` | **Mito returns for Nicole's forgotten HoloCom and finds Ito collapsed.** A mundane work-era object joins the public and private plots without implying providential intent. | Causes the terminal-care crisis; advances `THREAD-0028`. `811100101`, final sequence; [B0061](../02%20Readings/T7S_B0061_DEEP_READING.md). |
-| `EV-B0062-001` | **Ito receives a terminal prognosis of less than a month and possibly no tomorrow; Mito conceals it, invents winter leave, and promises travel.** The lie attempts care and future preservation while withholding Ito's diagnostic agency. | Advances `THREAD-0028`; establishes `KNOW-0063`. `811100102`, opening hospital sequence; [B0062](../02%20Readings/T7S_B0062_DEEP_READING.md). Ito's actual knowledge remains unknown. |
-| `EV-B0062-002` | **Sadamoto explains that canceling the Christmas live would threaten debt and future creative control, using the birdcage-restaurant parable to join genuine collective dependence to a fatalistic ownership claim.** | Establishes `WORLD-0016`; advances `THREAD-0016` and `THREAD-0028`. `811100102`, logs 161–336; [B0062](../02%20Readings/T7S_B0062_DEEP_READING.md); parable movie sampled in `AV-0037`. |
-| `EV-B0062-003` | **Mito connects love to her mother's remembered abandonment and tries to reject group, fans, money, work, love, and life so that only Ito remains; Nicole repeatedly tells her to choose Ito and denies that doing so makes her the mother.** | Transforms the Nicole/Mito relation and advances `THREAD-0021`, `THREAD-0027`, and `THREAD-0028`. `811100102`, roughly logs 349–480; [B0062](../02%20Readings/T7S_B0062_DEEP_READING.md); `AV-0036`. |
-| `EV-B0062-004` | **Producers turn penalties, imagined audience desire, and possibly true dying-fan stories into leverage; Sadamoto invokes the member-withdrawal clause as the one decision the committee cannot own.** The protected exit is resignation, revealing both a real safeguard and the institution's ordinary inflexibility. | Advances `WORLD-0016`, `THREAD-0016`, and `THREAD-0028`; establishes `KNOW-0064`. `811100102`, roughly logs 500–558; [B0062](../02%20Readings/T7S_B0062_DEEP_READING.md). |
-| `EV-B0062-005` | **Sadamoto discloses the stakes and offers to bear the debt while Mana, Rui, Memoru, and Kurt separately confront the limits and possible uses of status, money, visibility, justice, and courage.** | Advances `THREAD-0027` and `THREAD-0028`; transforms the four member states without making any resource omnipotent. `811100102`, roughly logs 559–760; [B0062](../02%20Readings/T7S_B0062_DEEP_READING.md). |
-| `EV-B0062-006` | **The group refuses a five-person simulation of Seven Sisters, but Mito chooses resignation so the others retain their “future wings.”** Her decision has agency inside a menu manufactured by illness, contract, and retaliation. | Transforms `UNIT-0001`; advances `THREAD-0027`; opens the dissolution terms in `THREAD-0028`. `811100102`, logs 760–893; [B0062](../02%20Readings/T7S_B0062_DEEP_READING.md). |
-| `EV-B0063-001` | **Formation recollections and Mito's farewells establish that Seven Sisters was collaboratively made and that each member carries a non-equivalent capacity.** Mito credits Nicole with wings while declaring she can now smile and travel without Nicole's continued direction. | Recontextualizes `WORLD-0015`, `UNIT-0001`, and `THREAD-0027`; advances `THREAD-0028`. `811100103`, logs 0–213; [B0063](../02%20Readings/T7S_B0063_DEEP_READING.md). |
-| `EV-B0063-002` | **A native card fixes the Christmas crisis at `A.D.2031.12.24`; the five-member live and delayed “personal reasons” announcement preserve future access through a knowingly incomplete public account.** Sadamoto confirms the contractual exit and asks Mito not to stop singing. | Establishes `KNOW-0065`; advances `WORLD-0016`, `THREAD-0016`, and `THREAD-0028`. `811100103`, logs 248–340; [B0063](../02%20Readings/T7S_B0063_DEEP_READING.md). |
-| `EV-B0063-003` | **Sadamoto reveals that the restaurant had two cooks, that he followed capital and betrayed his partner, and that the partner later built Nanasta and entrusted Seven Sisters to him.** The parable becomes interested confession without losing institutional force. | Recontextualizes `EV-B0062-002`; advances `THREAD-0028`. `811100103`, logs 351–407; [B0063](../02%20Readings/T7S_B0063_DEEP_READING.md). |
-| `EV-B0063-004` | **Memoru/Kurt and Rui/Mana turn confession, remorse, poverty, wealth, and helplessness into bounded accompaniment, while Nicole admits fear and defines strength as continuing to struggle without seeing the route.** No participant claims to save everyone or guarantee forgiveness. | Advances `THREAD-0027` and `THREAD-0028`; establishes `KNOW-0066`–`0068`. `811100103`, roughly logs 434–623; [B0063](../02%20Readings/T7S_B0063_DEEP_READING.md). |
-| `EV-B0063-005` | **Ito wakes, names regret toward Mito's mother, distinguishes Mito's staying kindness from the love she must enact, and asks Mito to sing and live; after Mito refuses, Ito arranges a locked door that sends her toward the group.** | Transforms the Mito/Ito relation and `THREAD-0028`. `811100103`, roughly logs 625–733; [B0063](../02%20Readings/T7S_B0063_DEEP_READING.md); `AV-0036`–`0037`. |
-| `EV-B0063-006` | **Mito returns for Ito's chosen wish and delegates force to her companions if grief makes her flee; Ito dies after naming the farewell love, and the group carries Mito through the performance after an untimely staff announcement.** The act is consensually delegated and brutally costly, not general authorization for compulsory smiling. | Advances `THREAD-0021`, `THREAD-0027`, and `THREAD-0028`; establishes `KNOW-0068`. `811100103`, logs 736–879; [B0063](../02%20Readings/T7S_B0063_DEEP_READING.md); `AV-0036`–`0038`. |
-| `EV-B0063-007` | **A native card fixes `A.D.2032.07.07`; Seven Sisters chooses a final dual-dome concert and dissolution, distributes member futures, and revises the restaurant ending toward continuing hope to create.** | Establishes `WORLD-0017`; closes the organizational portion of `THREAD-0028`; advances `THREAD-0027`. `811100103`, logs 882–1068; [B0063](../02%20Readings/T7S_B0063_DEEP_READING.md). |
-| `EV-B0063-008` | **Mito visits Ito's grave, says her understanding of love remains approximate, promises annual return, and begins an unspecified journey without fear.** Departure preserves address without supplying destination or later state. | Opens `THREAD-0029`; closes the arc-local paralysis state in `THREAD-0028`. `811100103`, logs 1071–1100; [B0063](../02%20Readings/T7S_B0063_DEEP_READING.md); `AV-0037`. |
-| `EV-B0064-001` | **A younger Shirayuki, Manon, Tasha, and Shinju promise that four small people together will become “real idols”; the 2043 present shows the successful SOL members distributed across school, university, research, domestic life, and performance.** | Establishes `WORLD-0018`, `THREAD-0030`, and `THREAD-0031`; advances the current states of Shinju and Nanasta. `911100101`, logs 0–374 including the opening attached transcript; [B0064](../02%20Readings/T7S_B0064_DEEP_READING.md); `AV-0039`–`0040`. |
-| `EV-B0064-002` | **A television report explicitly announces `7thオータムフェス2043` one month away and presents MiTO's 2042 homecoming as the prior scale; Momoka offers SOL a vacant fourth-stage slot after perceiving an unspoken problem and leaves refusal available.** | Establishes `WORLD-0019` and `THREAD-0032`; advances `THREAD-0030`. `911100101`, roughly logs 375–465; [B0064](../02%20Readings/T7S_B0064_DEEP_READING.md). Reported attendance remains attributed. |
-| `EV-B0065-001` | **All four members accept the festival, with Manon naming it a chance before individual confirmations; Tasha rejects Momoka's proposed rename and says present work can overwrite the “Kidnapper Sol” association.** | Advances `THREAD-0030`–`0031`; establishes SOL's retained-name state. `911100102`, roughly logs 0–150; [B0065](../02%20Readings/T7S_B0065_DEEP_READING.md). |
-| `EV-B0065-002` | **Manon converts arts-school precarity, peer expectation, Kahoru's visibility, MiTO history, and Shinju's status into a private test of whether she is a real idol; Shirayuki sees concern but withholds it.** | Advances `THREAD-0031`; establishes the Manon/Shirayuki silence state. `911100102`, roughly logs 151–409; [B0065](../02%20Readings/T7S_B0065_DEEP_READING.md). |
-| `EV-B0065-003` | **The golden-haired visitor calls herself Himemiya Sol, recognizes Nanasta after eleven years, asks for the Player, is recognized by Tasha, and calls herself SOL's senior.** | Opens `THREAD-0033`; advances `THREAD-0002` and `THREAD-0032`. `911100102`, logs 410–488; [B0065](../02%20Readings/T7S_B0065_DEEP_READING.md). Exact identity remains unresolved at this horizon. |
-| `EV-B0066-001` | **Momoka identifies Himemiya Sol as Wakaoji Rui; Rui reports an alias-bearing international practice connecting uncommon talent to places and gives partial later-life reports for Mana, Kurt, and Memoru while neither woman knows Coney's location.** | Establishes `WORLD-0020`; advances `THREAD-0002`, `0027`, `0033`, and `0034`. `911100103`, roughly logs 0–205; [B0066](../02%20Readings/T7S_B0066_DEEP_READING.md). Reports remain attributed and institutionally incomplete. |
-| `EV-B0066-002` | **Momoka withholds Rui's identity and purpose from SOL; Shinju invokes the group's no-secrets promise, asks that anyone leaving at least say goodbye, and exposes Momoka's continuing wish for Coney to return.** | Advances `THREAD-0030`, `0032`, and `0034`; recontextualizes Coney's prior disappearance. `911100103`, roughly logs 206–274; [B0066](../02%20Readings/T7S_B0066_DEEP_READING.md). |
-| `EV-B0066-003` | **Shinju channels concealed grief into harder rehearsal; Manon treats that discipline as real-idol evidence, overtrains, and accidentally injures Shinju, producing an estimated month without intense movement.** | Causes the festival crisis; advances `THREAD-0030`–`0032`. `911100103`, roughly logs 275–337; [B0066](../02%20Readings/T7S_B0066_DEEP_READING.md). No malicious intent or single-factor cause is inferred. |
-| `EV-B0067-001` | **Momoka's exactly dated `2036年2月19日` letter uses a returned abandoned puppy called Coney to ask the absent human Coney to return and to describe those left behind as children without her.** | Recontextualizes `THREAD-0002`, `0027`, `0032`, and `0034`; establishes the long duration of Momoka's return-centered grief. `911100104`, opening letter; [B0067](../02%20Readings/T7S_B0067_DEEP_READING.md). The analogy is Momoka's, not evidence of Coney's motive. |
-| `EV-B0067-002` | **SOL moves toward cancellation without fully disclosed preference: Manon and Tasha say four are required, Shirayuki retracts her wish to proceed, and Manon reveals a fan-derived hierarchy in which she and Shirayuki are lesser.** | Advances `THREAD-0030`–`0032`; deepens the Manon/Shirayuki relation problem. `911100104`, roughly logs 76–245; [B0067](../02%20Readings/T7S_B0067_DEEP_READING.md). Audience-wide judgment is not established. |
-| `EV-B0067-003` | **A three-person trial live fails after audience calls for Shinju; Manon discards the childhood wand and flees into rain, converting relational failure into the verdict that only she is not an idol and must become adult.** | Opens Manon's immediate-risk phase inside `THREAD-0031`; advances `THREAD-0030` and `0032`. `911100104`, roughly logs 390–481; [B0067](../02%20Readings/T7S_B0067_DEEP_READING.md); `AV-0039`–`0040`. |
-| `EV-B0068-001` | **Shinju rejects Momoka's distant self-answer doctrine and identifies the preserved office/glasses as Coney-directed stasis; Momoka reveals that both she and Shinju could not cry because they could not trust that Coney had not abandoned them, then joins the search.** | Transforms `THREAD-0032` and advances `THREAD-0034`; recontextualizes the Shinju/Momoka relation. `911100105`, roughly logs 0–316; [B0068](../02%20Readings/T7S_B0068_DEEP_READING.md); `AV-0039`. |
-| `EV-B0068-002` | **Tasha tells Shinju that the grief belongs to Shinju's story while companions may witness it, exposing “manager” as defensive address rather than emotional completion.** | Advances `THREAD-0032`–`0033`; transforms the Shinju/Tasha relation. `911100105`, roughly logs 317–372; [B0068](../02%20Readings/T7S_B0068_DEEP_READING.md). |
-| `EV-B0068-003` | **Rui finds, warms, clothes, feeds, and accompanies Manon before refusing adult platitudes; she says failure, regret, and loneliness remain part of the self, while Haru's remembered spell restores “idol need not be idol” as `君は、君でいい`.** Rui tells Manon to burn rather than lock memory, and Manon returns. | Resolves the flight phase without closing `THREAD-0031`; advances `THREAD-0030`, `0033`, and `WORLD-0020`. `911100105`, roughly logs 373–545 including attached transcript; [B0068](../02%20Readings/T7S_B0068_DEEP_READING.md); `AV-0039`–`0040`. |
-| `EV-B0069-001` | **Momoka/Shinju and Manon/Shirayuki disclose the fear and adaptation beneath their role surfaces; Shirayuki asks Manon not to become adult alone, and all four tell Momoka they want to continue despite eventual separation.** | Transforms and arc-closes the immediate crisis in `THREAD-0030`–`0032`; advances `THREAD-0034`. `911100106`, logs 0–221; [B0069](../02%20Readings/T7S_B0069_DEEP_READING.md); `AV-0039`–`0040`. |
-| `EV-B0069-002` | **Momoka reveals that she retained the festival slot; SOL prepares “as themselves,” while the beneficial result leaves her consequential nondisclosure as a governance limit.** | Advances `WORLD-0018`–`0019` and `THREAD-0032`; causes the available festival route. `911100106`, roughly logs 222–397; [B0069](../02%20Readings/T7S_B0069_DEEP_READING.md). |
-| `EV-B0069-003` | **Rui offers Tasha an elite overseas laboratory; Tasha declines for now, Rui preserves future revision, and Shinju explicitly calls Tasha an irreplaceable partner without acquiring her future.** | Transforms `THREAD-0033`; advances `THREAD-0030`; establishes a refusal-compatible offer in `WORLD-0020`. `911100106`, roughly logs 398–538; [B0069](../02%20Readings/T7S_B0069_DEEP_READING.md); `AV-0039`. |
-| `EV-B0069-004` | **Manon reclaims the wand as an ordinary precious object, Shirayuki adapts Haru's inner fire into `ぬぐぬぐ` warmth, and all four complete the Autumn Festival performance in a plural gold-lit group image.** | Arc-closes the festival obligation in `THREAD-0030`–`0031`; advances `WORLD-0019`. `911100106`, roughly logs 529–767; [B0069](../02%20Readings/T7S_B0069_DEEP_READING.md); `AV-0039`–`0040`. No technical audio claim follows. |
-| `EV-B0069-005` | **At the golden beach, Momoka releases Coney from the obligation to return and asks only for her happiness; Rui insists Momoka own the message, says neither Coney nor Nicole exhausts the ordinary person, and the recovered movie visually presents Coney's arrival without a direct reply.** | Transforms `THREAD-0002`, `0027`, and `0034`; advances rather than closes reciprocal Coney/Momoka repair. `911100106`, roughly logs 768–925; [B0069](../02%20Readings/T7S_B0069_DEEP_READING.md); `AV-0040`. |
-| `EV-B0070-001` | **After the tour finale, professional group and subunit success disperses the twelve across work, reduces shared time, and leaves the Player carrying unsustainable coordination.** | Establishes `WORLD-0021` and `THREAD-0035`; advances current 777☆SISTERS and Nanasta state. `1011100101`, logs 0–390 including four attached transcripts; [B0070](../02%20Readings/T7S_B0070_DEEP_READING.md); `AV-0042`. |
-| `EV-B0070-002` | **Sumire and the Player disclose mutual desire for ordinary contact while an outside watcher turns the encounter into a privacy vulnerability.** | Advances the Sumire/Player relation and opens the exposure route in `THREAD-0036`. `1011100101`, roughly logs 256–390; [B0070](../02%20Readings/T7S_B0070_DEEP_READING.md). |
-| `EV-B0070-003` | **The twelve choose shared administrative responsibility and handmade Nanasta; the first manager then offers a worldwide 7th Rainbow Dome live.** | Advances `THREAD-0035`; opens `THREAD-0040`; establishes member-governance intent before scale conditions are known. `1011100101`, roughly logs 391–567, especially 498–500; [B0070](../02%20Readings/T7S_B0070_DEEP_READING.md). |
-| `EV-B0071-001` | **Public revival makes Rainbow Dome aspirational while strangers call 777☆SISTERS the Seven Sisters successor; Haru rejects replacement identity.** | Advances `WORLD-0021`, `THREAD-0035`, and the inheritance relation. `1011100102`, roughly logs 0–170; [B0071](../02%20Readings/T7S_B0071_DEEP_READING.md). |
-| `EV-B0071-002` | **All twelve accept the Rainbow live in a six-days-earlier deliberation, while privacy pressure reaches Haru, the Harumi family/shop, and dorm arrangements.** | Advances `THREAD-0036` and `0040`; distinguishes consent to the event from consent to later means. `1011100102`, roughly logs 171–344; [B0071](../02%20Readings/T7S_B0071_DEEP_READING.md). |
-| `EV-B0071-003` | **NI+CORA demonstrates autonomous competence as industry praise assigns the Player authorship of having “raised” the group; Haru later finds him exhausted beside Coney's lunch-box HoloCom.** | Deepens `THREAD-0035`–`0036`; advances `WORLD-0003`–`0004`. `1011100102`, roughly logs 345–768 including the attached transcript; [B0071](../02%20Readings/T7S_B0071_DEEP_READING.md). |
-| `EV-B0072-001` | **Dream★Age producer Reiji Gotoda presents the Sumire/Player photograph, claims suppression, praises the AXiS live, describes cross-industry story exchange, and offers partnership; the Player refuses.** | Establishes Gotoda and `WORLD-0022`; advances `THREAD-0036`. `1011100103`, roughly logs 84–488, decisive refusal at log 451; [B0072](../02%20Readings/T7S_B0072_DEEP_READING.md). |
-| `EV-B0072-002` | **Gotoda orders a planned operation; Rainbow Dome and industry work disappear through coordinated leverage using Nanasta's missing owner/registration documents.** | Converts vulnerability into manufactured scarcity; advances `THREAD-0036` and `0040`. `1011100103`, roughly logs 218–690; [B0072](../02%20Readings/T7S_B0072_DEEP_READING.md). |
-| `EV-B0072-003` | **The group considers rebuilding from zero with fans, but the Player chooses Dream★Age as an adult shield, criticizes unbounded staff burden, and imagines the members eventually leaving Nanasta; Haru hesitates.** | Transforms the Player/group relation and `THREAD-0035`–`0036`; acceptance remains constrained rather than unanimous preference. `1011100103`, roughly logs 691–864; [B0072](../02%20Readings/T7S_B0072_DEEP_READING.md). |
-| `EV-B0072-004` | **Gotoda's private exchange with Sand Mountain Toru links his control doctrine to the prior Seven Sisters dissolution and an exile after the “Seventh incident.”** | Opens `THREAD-0039`; recontextualizes `THREAD-0028` without resolving exact responsibility. `1011100103`, closing logs; [B0072](../02%20Readings/T7S_B0072_DEEP_READING.md). |
-| `EV-B0073-001` | **Three weeks into partnership, Dream★Age places 777☆SISTERS and 58 trainees in a vote-driven program, separates the Player for training, and produces peer enforcement through numerical ranking.** | Advances `WORLD-0022`, `THREAD-0036`, and `0040`. `1011100104`, roughly logs 0–360; [B0073](../02%20Readings/T7S_B0073_DEEP_READING.md). |
-| `EV-B0073-002` | **Haru befriends bullied fan Natsumi, trains with her, and temporarily renews her participation through Coney-derived language of self-authorship.** | Opens `THREAD-0037`; advances Haru's teaching state. `1011100104`, roughly logs 36–500; [B0073](../02%20Readings/T7S_B0073_DEEP_READING.md). |
-| `EV-B0073-003` | **After trainees assault Natsumi and ruin her school uniform, she leaves and explains that Haru's words do not cross unequal worlds automatically; “idol as job” lets her preserve what she loved.** | Transforms `THREAD-0037`; revises Haru's universal-maxim assumption. `1011100104`, roughly logs 850–1,000, decisive exchange at log 931; [B0073](../02%20Readings/T7S_B0073_DEEP_READING.md); `AV-0042`. |
-| `EV-B0073-004` | **Gotoda exploits Hime's mother's memorial and AXiS trauma in a staged parody ambush; Hime nearly exits while the others carry the broadcast to commercial under coercion.** | Opens `THREAD-0038`; advances `THREAD-0036`; performance competence does not establish consent. `1011100104`, roughly logs 1,001–1,333 including three attached transcripts; [B0073](../02%20Readings/T7S_B0073_DEEP_READING.md); `AV-0042`. |
-| `EV-B0074-001` | **Acquired managers describe relief from financial/existential risk alongside loss of decision authority; Hime separates group-made joy from a personal idol vocation and prepares to leave.** | Advances `WORLD-0022` and `THREAD-0038`; establishes risk transfer as real benefit with governance cost. `1011100105`, roughly logs 0–300; [B0074](../02%20Readings/T7S_B0074_DEEP_READING.md). |
-| `EV-B0074-002` | **Gotoda invades Nanasta, calls the members puppets, discloses coercive control, threatens penalties/exclusion, and reveals surveillance through a disposable listening device.** | Brings `THREAD-0036` to open fracture and advances `WORLD-0022`. `1011100105`, roughly logs 301–570; [B0074](../02%20Readings/T7S_B0074_DEEP_READING.md). |
-| `EV-B0074-003` | **The Player issues a last directive releasing each member from live, contract, money, and group-continuity claims; the members separate, while Susu chooses to remain as a return point and later grieves alone.** | Opens the return phase of `THREAD-0035`; advances `THREAD-0038`. `1011100105`, roughly logs 571–900, especially 601; [B0074](../02%20Readings/T7S_B0074_DEEP_READING.md). |
-| `EV-B0074-004` | **Gotoda's father's sincere commercial failure and inherited debt explain Reiji's numeric doctrine; Sadamoto rejects purity, identifies idol work as commerce/fantasy, exposes the Player's delegated-choice evasion, and asks what he wants.** | Deepens `THREAD-0039`; redirects `THREAD-0035` toward accountable adult desire. `1011100105`, roughly logs 901–1,308, decisive question at log 1,172; [B0074](../02%20Readings/T7S_B0074_DEEP_READING.md); `AV-0042`. |
-| `EV-B0075-001` | **Shizuka reaches Hime; Hime, Sui, and Shizuka choose present accompaniment without solving vocation or promising changelessness, and cross the “cold wall” by acting before certainty.** | Transforms `THREAD-0038`; advances `THREAD-0035`. `1011100106`, roughly logs 0–1,000, decisive wall line at log 988; [B0075](../02%20Readings/T7S_B0075_DEEP_READING.md). |
-| `EV-B0075-002` | **The Harumi sisters expose reciprocal overprotection and make distinct time-bounded choices; Rona accepts change and a fair contest of desires while Momoka names Nanasta management as her own want.** | Advances `THREAD-0035` and `0040`; transforms family and Rona/Momoka states. `1011100106`, roughly logs 700–1,200; [B0075](../02%20Readings/T7S_B0075_DEEP_READING.md). |
-| `EV-B0075-003` | **Susu reduces total-life certainty to the next action; Sumire admits both idol desire and love for the Player and returns without making romance the sole cause.** | Advances `THREAD-0035`; transforms Sumire/Susu and Sumire/Player relations. `1011100106`, roughly logs 1,100–1,450; [B0075](../02%20Readings/T7S_B0075_DEEP_READING.md). |
-| `EV-B0075-004` | **Nero distinguishes Haru's truth-for-self from objective authority; the Player admits adult-role evasion and re-scouts Musubi into shared search; Haru converts advice to self-owned testimony before Natsumi.** | Transforms Haru and Musubi; advances `THREAD-0035`, `0037`, and `0039`. `1011100106`, roughly logs 1,450–2,050, especially 1,600, 1,692, and 1,996; [B0075](../02%20Readings/T7S_B0075_DEEP_READING.md). |
-| `EV-B0075-005` | **All twelve renew the immediate live while preserving later departure and rehearse to sunrise; Gotoda then abducts Haru and the Player.** | Advances `THREAD-0035` and `0040`; reopens direct coercion in `THREAD-0036`. `1011100106`, roughly logs 2,000–2,266 including four attached transcripts; [B0075](../02%20Readings/T7S_B0075_DEEP_READING.md); `AV-0042`. |
-| `EV-B0076-001` | **Dream★Age leadership plans a fabricated global boycott/conflict scandal and holds Haru/Player; the chairman treats free children and “the real” as unstable products while coercing Gotoda through debt and his mother's care.** | Establishes the upper-control layer of `WORLD-0022`; advances `THREAD-0036` and `0039`. `1011100107`, roughly logs 0–410, decisive doctrine at log 145; [B0076](../02%20Readings/T7S_B0076_DEEP_READING.md). |
-| `EV-B0076-002` | **Haru invites Gotoda to test his own desire; Coney's lunch-box HoloCom enables Sadamoto and Sand Mountain to trace the captives, and Gotoda eventually refuses the executive and releases Haru.** | Transforms `THREAD-0039`; advances `THREAD-0034`, `0036`, and `0040`. `1011100107`, roughly logs 411–850, especially 491; [B0076](../02%20Readings/T7S_B0076_DEEP_READING.md). |
-| `EV-B0076-003` | **Eleven members refuse a forced performance without Haru; an ordinary worker cuts the track, and Musubi tells the global audience that nonperformance is their choice rather than failure to fit an idol category.** | Establishes `WORLD-0023`; advances `THREAD-0035` and `0040`. `1011100107`, roughly logs 851–1,336, especially 948 and 1,224; [B0076](../02%20Readings/T7S_B0076_DEEP_READING.md). |
-| `EV-B0076-004` | **4U, KARAKURI, staff, fans, Nero, managers, Nicole, and Mana interrupt distinct control points; Haru reaches the stage, insists on a self-authored performance despite an injured foot, and the Rainbow live begins.** | Resolves the immediate live/capture crisis in `THREAD-0036` and `0040`; establishes distributed counterpower in `WORLD-0023`. `1011100107`, roughly logs 1,337–1,850 including attached transcripts, Haru arrival at log 1,641; [B0076](../02%20Readings/T7S_B0076_DEEP_READING.md); `AV-0042`. |
-| `EV-B0076-005` | **After Dream★Age's hostile acquisitions are exposed and countervailing support secures the aftermath, Nanasta regains independence, adds managers and trainees, circulates teaching/business knowledge, receives Natsumi, and treats Haru's injury; futures remain plural.** | Establishes `WORLD-0024`; transforms rather than finally closes `THREAD-0035`, `0037`, `0039`, and `0040`. `1011100107`, roughly logs 1,851–2,155 including closing attached transcripts; [B0076](../02%20Readings/T7S_B0076_DEEP_READING.md); `AV-0042`. |
-| `EV-B0077-001` | **A film director casts Kyoko as a cold, perfect assassin and calls her the movie's face; a viral quiz clip then circulates an earnest, mistaken, funny Kyoko during a typhoon stoppage.** | Opens `THREAD-0041` and establishes the first everyday case in `WORLD-0025`; public contradiction is shown, commercial harm is not. `1013100101`, pages/logs 0–134, especially 19, 26, and 33–34; [B0077](../02%20Readings/T7S_B0077_DEEP_READING.md); `AV-0044`. |
-| `EV-B0077-002` | **Kyoko explains that the director and staff trusted her and fears her image may lower the film's evaluation; fan devotion, Ferb's praise, and a self-made recovery video do not address that specific professional fear.** | Establishes `KNOW-0088`–`0089`; advances `THREAD-0041`–`0042`. `1013100102` pages/logs 0–83; `1013100103` pages/logs 0–70, especially 36–47; `1013100104` pages/logs 0–60; [B0077](../02%20Readings/T7S_B0077_DEEP_READING.md). |
-| `EV-B0077-003` | **Ferb initially treats Kyoko's competence as reason to withdraw, remains uneasy, returns nominally for her bass, and offers a bounded rehearsal task; Kyoko first refuses and then asks for a scene partner.** | Transforms the Kyoko/Ferb relation and advances `THREAD-0042`; competence and need remain compatible. `1013100104`, pages/logs 61–75; `1013100105`, pages/logs 0–60; [B0077](../02%20Readings/T7S_B0077_DEEP_READING.md). |
-| `EV-B0077-004` | **Ferb rejects Kyoko's forced recovery, proposes an assassin whose perfection is achieved through effort and pride, and says she wants to talk about Kyoko; Kyoko adopts the interpretation, completes the film's liberation scene, and offers reciprocal bass time.** | Establishes `KNOW-0090`; transforms `CHAR-0059`–`0060`, `REL-0205`–`0206`, and `THREAD-0041`–`0042`. `1013100105`, pages/logs 61–134, especially 88–115 and 120–133; [B0077](../02%20Readings/T7S_B0077_DEEP_READING.md); `AV-0044`. |
-| `EV-B0078-001` | **Sumire reads beyond accidental access into Kazumi's private romance notebook; Kazumi withdraws behind formal politeness and later rejects a pair-show offer premised on their natural compatibility.** | Advances the Sumire/Kazumi boundary and opens the B0078 route in `THREAD-0042`; truthful acquired knowledge does not erase the breach. `1013100201`, pages/logs 0–21; `1013100202`, pages/logs 0–150, especially 32–60 and 91–110; [B0078](../02%20Readings/T7S_B0078_DEEP_READING.md). |
-| `EV-B0078-002` | **Sumire researches the program, the pair score two points, discover one shared storm referent, and then each privately misreads the other as bored or uncomfortable; Sumire reads Kazumi's recommended book and seeks Haru's counsel.** | Establishes `KNOW-0091`; advances `THREAD-0042` while preserving difference. `1013100203`, pages/logs 0–112, especially 24–38 and 66–112; `1013100204`, pages/logs 0–49; [B0078](../02%20Readings/T7S_B0078_DEEP_READING.md); `AV-0044`. |
-| `EV-B0078-003` | **Sumire overhears a producer planning to sell cute young women's expected failure; the Player restores Sumire and Kazumi's names and moves to refuse, while the pair knowingly accept and practice from two to four points.** | Establishes `WORLD-0025`, `UNIT-0025`, and `KNOW-0092`–`0093`; advances `THREAD-0041`. `1013100204`, pages/logs 50–69; `1013100205`, pages/logs 0–83, especially 2–27 and 41–64; [B0078](../02%20Readings/T7S_B0078_DEEP_READING.md). |
-| `EV-B0078-004` | **Sumire and Kazumi perform the expected weakness early, reserve their reversal for the final VR stage, win, and choose a high-five; Kazumi still calls them mismatched but defines coordination as mutual supplementation, later offering an umbrella and bounded future company.** | Transforms `CHAR-0013` and `0035`, `REL-0207`–`0212`, `THREAD-0041`–`0042`, and `UNIT-0025`; partial appropriation does not erase producer control or the privacy breach. `1013100206`, pages/logs 0–157, especially 28–106 and 114–156; [B0078](../02%20Readings/T7S_B0078_DEEP_READING.md); `AV-0044`. |
-| `EV-B0079-001` | **Haru overprepares for a live awaited by a letter-writing child while Shirayuki aspires to support Nanasta like her; Shirayuki's confident solo return fails with a lost umbrella, and the rain-postponed Haru gives shared shelter while keeping the loss from the Player.** | Advances Haru/Shirayuki care and opens the B0079 route in `THREAD-0042`; material help and a safeguarding limit coexist. `1013100301`, pages/logs 0–44, especially 11–29 and 36–43; `1013100302`, pages/logs 0–102, especially 8–27 and 35–65; [B0079](../02%20Readings/T7S_B0079_DEEP_READING.md); `AV-0044`. |
-| `EV-B0079-002` | **Haru's cookies and joint baking repair Shirayuki's bad day; Shirayuki later sees disappointment beneath Haru's claim to be fine and decides to make a gift for her.** | Establishes `KNOW-0094`; reverses the expected senior/junior information direction in `REL-0213`–`0214`; advances `THREAD-0042`. `1013100302`, pages/logs 80–101; `1013100303`, pages/logs 0–94, especially 21–56 and 64–93; [B0079](../02%20Readings/T7S_B0079_DEEP_READING.md); `AV-0044`. |
-| `EV-B0079-003` | **After repeated baking errors, Shirayuki accepts ingredient help from Kyoko and Ferb, then gives the Haru-intended cookies to a child excluded from the rescheduled live; her account of Haru's care sharpens his loss, and he rejects the gift.** | Establishes supported competence and `KNOW-0095`; transforms `REL-0215`–`0218` and `THREAD-0042`. `1013100304`, pages/logs 0–106; `1013100305`, pages/logs 0–93, especially 16–32 and 37–85; [B0079](../02%20Readings/T7S_B0079_DEEP_READING.md). |
-| `EV-B0079-004` | **Shirayuki discloses the failed gift; Haru receives courage from her willingness to risk it. The child later returns with cookies made through repeated work and parental support, apologizes, and asks when Shirayuki will perform.** | Establishes `KNOW-0096`; transforms `CHAR-0004`, `0052`, `0061`, `REL-0213`–`0216`, and `THREAD-0042`; failed reception remains attributable while care circulates. `1013100305`, pages/logs 94–141; `1013100306`, pages/logs 0–76, especially 25–76; [B0079](../02%20Readings/T7S_B0079_DEEP_READING.md); `AV-0044`. |
-
-In the B0001 rows, abbreviated `...` expands without substitution to `t7s://c20260909-r484/v1/script/scout_000_00_01.json__8df3fd723276f650?doc=primary`. In later rows, a suffix beginning `...&log=` expands to the full URI printed immediately before it in the same cell; each displayed log and pointer remains exact.
-
-
-### First 2034 non-Main i-n-g portfolio tranche
-
-These events are ordered only within each complete native chapter. Their table order follows the mandated source-routing sequence and is **not** a total diegetic chronology among chapters or against Main.
-
-| ID | Position and factual/causal record | State delta, threads, and evidence |
-| --- | --- | --- |
-| `EV-B0080-001` | **Tomoe's failed towel offer, accidental park audience, threat-parsed praise, public nausea, and continued improvised song establish recognition without treatment.** | `CHAR-0029`, `KNOW-0097`, and `REL-0219`; recognition reaches Tomoe while safe reception and performance capacity remain open. Complete two-episode boundary and exact hashes: [T7S_B0080](../02%20Readings/T7S_B0080_DEEP_READING.md). |
-| `EV-B0081-001` | **Madoka's friends scaffold a matching gift; an accidental HoloCom broadcast forces the direct thanks she could not initiate.** | `CHAR-0062`, `KNOW-0098`, and `REL-0220`; completed gratitude does not authorize the privacy breach or establish romance. Complete two-episode boundary and exact hashes: [T7S_B0081](../02%20Readings/T7S_B0081_DEEP_READING.md). |
-| `EV-B0082-001` | **Ayumu translates maid-café practice into a one-day idol café and uses its social network to force an apology after a customer gropes Sumire.** | `CHAR-0031`, `KNOW-0099`, and `REL-0221`; immediate de-escalation does not create a safeguarding procedure. Complete two-episode boundary and exact hashes: [T7S_B0082](../02%20Readings/T7S_B0082_DEEP_READING.md). |
-| `EV-B0083-001` | **Kyoko's unilateral live concept breaks rehearsal; Shinju's counsel and partner dissent lead her to apologize and reopen authorship to Hime and Rona.** | `CHAR-0059`, `KNOW-0100`, and `REL-0222`; shared planning is established, the live outcome is not. Complete two-episode boundary and exact hashes: [T7S_B0083](../02%20Readings/T7S_B0083_DEEP_READING.md). |
-| `EV-B0084-001` | **Honoka refuses a live over a peer-invisible weight change; Coney's extreme group regimen produces temporary measured reversal before comparison renews the demand.** | `CHAR-0063`, `KNOW-0101`, and `REL-0223`; solidarity coexists with intensified body surveillance. Complete two-episode boundary and exact hashes: [T7S_B0084](../02%20Readings/T7S_B0084_DEEP_READING.md). |
-| `EV-B0085-001` | **Rena finishes fourth after work prevents peers attending, hides grief, then accepts the Player's effort-centered comfort and renews a perfect dual-success goal.** | `CHAR-0064`, `KNOW-0102`, and `REL-0224`; grief becomes shareable while perfectionism remains active. Complete two-episode boundary and exact hashes: [T7S_B0085](../02%20Readings/T7S_B0085_DEEP_READING.md). |
-| `EV-B0086-001` | **Mimi's younger peers fail to copy 'older sister' authority; she defines the role through reciprocal reliance and checks whether her own teasing is welcome.** | `CHAR-0065`, `KNOW-0103`, and `REL-0225`; the Player's acceptance is local rather than blanket permission. Complete two-episode boundary and exact hashes: [T7S_B0086](../02%20Readings/T7S_B0086_DEEP_READING.md). |
-| `EV-B0087-001` | **Farb's Mito-directed perfect composition fails to fit Murasaki; Coney's legacy account and Murasaki's question redirect the work toward present coauthorship.** | `CHAR-0060`, `KNOW-0104`, and `REL-0226`; revision is established, performance success is not. Complete two-episode boundary and exact hashes: [T7S_B0087](../02%20Readings/T7S_B0087_DEEP_READING.md). |
-| `EV-B0088-001` | **The group mistakes Chacha's fatigue and literary fatalism for terminal illness; medical checking defeats the fiction and Chacha accepts an apology while rejecting tragic-heroine status.** | `CHAR-0066`, `KNOW-0105`, and `REL-0227`; projection and health-privacy failures remain attributable. Complete two-episode boundary and exact hashes: [T7S_B0088](../02%20Readings/T7S_B0088_DEEP_READING.md). |
-| `EV-B0089-001` | **Miu converts missed post-live praise into private time and teaches the Player that recognition requires noticing specific effort and change.** | `CHAR-0067`, `KNOW-0106`, and `REL-0228`; importance is established without exclusivity or confirmed romance. Complete two-episode boundary and exact hashes: [T7S_B0089](../02%20Readings/T7S_B0089_DEEP_READING.md). |
-| `EV-B0090-001` | **Monaka's fashion attention expands Musubi's experience while repeated seven/eight-day lateness finally leads the Player to stop buffering and Musubi to enforce rehearsal.** | `CHAR-0068`, `KNOW-0107`, and `REL-0229`; charisma and labor harm remain simultaneously true. Complete two-episode boundary and exact hashes: [T7S_B0090](../02%20Readings/T7S_B0090_DEEP_READING.md). |
-| `EV-B0091-001` | **Ei recreates a Seven Sisters live for the ghost Yuuko; the performance comforts her and reframes Ei's power, but Yuuko remains with new performance desire.** | `CHAR-0037`, `KNOW-0108`, and `REL-0230`; repair generates agency rather than final closure. Complete two-episode boundary and exact hashes: [T7S_B0091](../02%20Readings/T7S_B0091_DEEP_READING.md). |
-| `EV-B0092-001` | **Manon's solitary magical-girl domestic imitation ends in damage and performance strain; Shisara teaches exact small steps without substituting for her labor.** | `CHAR-0053`, `KNOW-0109`, and `REL-0231`; a new learning relation is established, not mastery or literal magic. Complete two-episode boundary and exact hashes: [T7S_B0092](../02%20Readings/T7S_B0092_DEEP_READING.md). |
-| `EV-B0093-001` | **Yumeno sexualizes ordinary candy sharing and pressures younger members; children's reciprocal care and Miwako's redirection expose the imposed frame without reforming Yumeno.** | `CHAR-0069`, `KNOW-0110`, and `REL-0232`; safeguarding remains inadequate. Complete two-episode boundary and exact hashes: [T7S_B0093](../02%20Readings/T7S_B0093_DEEP_READING.md). |
-| `EV-B0094-001` | **Miwako's tutoring protects plural futures; the Player's externally assigned opportunities reveal that possibility must be authored by the person who may take it.** | `CHAR-0070`, `KNOW-0111`, and `REL-0233`; materials and resolve do not establish an audition or career outcome. Complete two-episode boundary and exact hashes: [T7S_B0094](../02%20Readings/T7S_B0094_DEEP_READING.md). |
-| `EV-B0095-001` | **A school live helps Tasha connect with classmates only after Yumeno discloses private facts; later covert photography and forced physical attention remain unresolved.** | `CHAR-0054`, `KNOW-0112`, and `REL-0234`; beneficial connection does not authorize privacy or bodily violations. Complete two-episode boundary and exact hashes: [T7S_B0095](../02%20Readings/T7S_B0095_DEEP_READING.md). |
-| `EV-B0096-001` | **Shisara discloses the burden of being named Seven Sisters' successor and enters a holographic legacy-stage rehearsal with present peers.** | `CHAR-0034`, `KNOW-0113`, and `REL-0235`; chosen collective ambition is established without actual surpassing or total chronology. Complete two-episode boundary and exact hashes: [T7S_B0096](../02%20Readings/T7S_B0096_DEEP_READING.md). |
-| `EV-B0097-001` | **Jeda has already rejected an international transfer before peers project a selfless departure; she chooses Nanasta while preserving future global and family routes.** | `CHAR-0036`, `KNOW-0114`, and `REL-0236`; Coney's opening of her letter remains a privacy failure. Complete two-episode boundary and exact hashes: [T7S_B0097](../02%20Readings/T7S_B0097_DEEP_READING.md). |
-| `EV-B0098-001` | **Matsuri's song-and-game event converts arcade skill into public community action and makes the owner reconsider closure.** | `CHAR-0071`, `KNOW-0115`, and `REL-0237`; reconsideration is not permanent economic rescue. Complete two-episode boundary and exact hashes: [T7S_B0098](../02%20Readings/T7S_B0098_DEEP_READING.md). |
-| `EV-B0099-001` | **With explicit permission, Rishuri transforms a torn legacy costume into an ensemble mushroom design; the live succeeds and Sui asks to learn sewing.** | `CHAR-0072`, `KNOW-0116`, and `REL-0238`; craft becomes teachable authorship without a permanent program. Complete two-episode boundary and exact hashes: [T7S_B0099](../02%20Readings/T7S_B0099_DEEP_READING.md). |
-
-## Current world-state records
-
-| ID | Supported interval and current formulation | Basis and uncertainty |
-| --- | --- | --- |
-| `WORLD-0001` | **Nanasta institutional condition through EPISODE 4.0 AXiS.** EPISODE 1.0 forms a twelve-performer institution; EPISODE.4U adds collective response without absorbing a rival; EPISODE 2.0 makes the office a civic home while exposing production defects; KARAKURI extends hospitality to autonomous non-idol rivals; EPISODE 3.0 adds dispersed schedules, specialization, and solo work returned to groups. AXiS nearly destroys the institution by capturing venue, media, information, and public judgment. Nanastar survives when members choose with different reasons, managers relinquish complete authorship, workers sustain the event, autonomous rivals relay it, and audiences become infrastructure. This is a demonstrated emergency counterform, not ordinary governance. | Prior basis through `EV-B0041-003`; AXiS at `EV-B0042-001`–`EV-B0054-006`, especially `EV-B0048-001`, `EV-B0052-003`, `EV-B0053-002`–`003`, and `EV-B0054-002`–`004`. Contracts, pay/schedules/content, durable non-crisis decision procedure, guardianship, accountability for concealment, and reliable privacy/deception/touch/presentation/romance safeguards remain unknown. Success does not settle governance. |
-| `WORLD-0002` | **Wider idol-cultural condition, attributed, contested, and pluralized.** The first manager reports dissolution, decline, and an idol ice age; admitted units supply active counterexamples and non-idol performer categories. EPISODE 3.0 shows an expanding field of productions, bands, agencies, sponsorship, and local patronage. AXiS demonstrates that “successor” status can be manufactured as exclusive legitimacy through captured stages and media, while Nanastar, 4U, KARAKURI, workers, and audiences enact a plural field that cannot be reduced to one inheritor. “Idol” remains a powerful public demand but not a universal category or sufficient account of how performance is made. | B0001 pages 51–64; `EV-B0012-001`–`EV-B0041-003`; AXiS at `EV-B0042-001`–`003`, `EV-B0047-001`, `EV-B0052-003`, and `EV-B0054-003`–`004`. The evidence defeats a single rightful-successor model; it does not establish society-wide revival, category hierarchy, stable public demand, or durable defeat of concentrated media power. |
-| `WORLD-0003` | **Inherited, carried, and networked HoloCom condition.** In an earlier Seven Sisters memory, Mana credits Misonoo Electronics with the first HoloCom unit and Memoru describes the platform as globally ubiquitous; a Seven Sisters HoloCom game is proposed. HoloComs are ordinary/common in 2034 according to the Player. The transferred device is claimed to be special “inside,” but its contents remain unknown. Later uses establish projection and force-link capability; KARAKURI and then AXiS demonstrate hostile channel capture. In the AXiS finale, distributed audience devices help relay a live and their blue light becomes an improvised physical beacon. | `EV-B0060-001`; B0001 pages 163–176; `EV-B0005-004`; `EV-B0010-008`; `EV-B0017-001`; `EV-B0054-002`–`004`; `AV-0009`, `AV-0027`. The proposed game, worn B0002 device, Player-carried projections, terminals, audience devices, and any special property are not established as one object or mechanism. Static reconstruction does not establish runtime light behavior. |
-| `WORLD-0004` | **Nanasta archive and equipment condition.** Cleaning exposes old idol goods and a separate worn HoloCom holding a silent recording dated August 2016 in dialogue. Old stage equipment is reported and demonstrated as still functional after testing. | `EV-B0002-003` and `005`; episode `201000102`, logs 18–55, and `201000104`, logs 43–50. Recording identity, complete provenance, and relation to `WORLD-0003` remain unknown. |
-| `WORLD-0005` | **Kuonji household, estate, and authority condition.** Kuonji is presented as a globally wealthy old family comparable to Misonoo; Central Park and a historic Seven Sisters million-person-live stage are under its control. Shizuka calls her grandfather absolute and joins Nanasta secretly because she expects prohibition. He says Shizuka and her brother must support the house and conditions future stage access on the appeal's value, while also confirming affection, listening, granting permission, entrusting her to the Player, and requesting the video. | `EV-B0009-005`–`008`; episodes `201000805`–`201000809`. Shizuka's fear that he would crush Nanasta is her prediction, not his direct threat. Affection/support and coercive institutional authority coexist; later durability, legal control, family-member views, and the brother's position remain unknown. |
-| `WORLD-0006` | **4U and the post-EPISODE 1.0 band field.** 4U is an active three-person rock band whose anti-idol mission is replaced by renewed member choice and an audience-as-fourth-member relation. Its private abrasive care later survives pressure toward public friendliness. During AXiS, 4U acts as an autonomous relay for Nanastar rather than being absorbed into its identity. Queen of Purple separately shows that a band can allow possible exit while treating loss of local infrastructure as material. | `EV-B0012-001`–`EV-B0016-005`; `EV-B0032-001`–`EV-B0033-003`; `EV-B0054-004`. Legal/business forms, contracts, audience stability, leadership durability, technical performance, and the music shop's future remain unknown. |
-| `WORLD-0007` | **Tokyo-7th civic/administrative geography.** The seventh new Tokyo district is a reclaimed special administrative/economic zone whose planned Central landmarks coexist with markets, family shops, and local labor networks. An earlier idol subsidy ended; Nanasta's official tourism commission reconnects idol labor to civic representation without restoring that support. | `EV-B0018-001`–`003`; B0018. Exact legal powers, finances, full district geography, other zones, and later policy remain unknown. |
-| `WORLD-0008` | **KARAKURI production/media field.** A resource-rich training apparatus monitors body, voice, and brainwaves while a distributed Dr. Serge project converts orphaned children into competitive vessels. Press/fan quotation can reproduce obsolete mandates; Grand Fest permits public revision. EPISODE 3.0 establishes private knowledge within synchronization. During AXiS, KARAKURI independently relays Nanastar's live, turning a formerly captured network capacity into chosen cross-unit support. | `EV-B0021-001`–`EV-B0024-003`; `EV-B0034-001`–`003`; `EV-B0054-004`. Full corporate ownership, contracts, all discarded children, legal guardianship, media coordination, audience durability, and durable privacy remain unknown. |
-| `WORLD-0009` | **Local cultural infrastructure.** Queen of Purple's music-shop relation makes rehearsal, instruments, advice, and continuity depend on a place whose closure cannot be replaced by sentiment alone. | `EV-B0032-001`–`003`; [B0032](../02%20Readings/T7S_B0032_DEEP_READING.md). Ownership, finances, closure outcome, and the proposed song's later effect remain unknown. |
-| `WORLD-0010` | **Coercive agency and sponsor power.** Chizuru's agency converts work into a punitive relational trilemma; Royal Medix later withdraws Jeda's sponsorship after a solo choice. Broadcast exposure and alternative support permit local exits, but no admitted evidence establishes structural reform. | `EV-B0037-001`–`003`; `EV-B0040-001`–`003`; [B0037](../02%20Readings/T7S_B0037_DEEP_READING.md); [B0040](../02%20Readings/T7S_B0040_DEEP_READING.md). Legal terms, ownership, sanctions, and durability of the alternatives remain unknown. |
-| `WORLD-0011` | **Local-to-transnational stage infrastructure.** Jeda's friends convert a locally organized TANIMACHI relation into material support for a world-stage performer after corporate withdrawal. The event demonstrates an alternative route back to performance, not equivalence in scale, security, or future access. | `EV-B0040-001`–`003`; [B0040](../02%20Readings/T7S_B0040_DEEP_READING.md). Funding details, legal form, audience scale, Jeda's sister's response, and long-term viability remain unknown. |
-| `WORLD-0012` | **AXiS institutional encirclement and captured infrastructure.** AXiS joins six performers, Nero and Dr.END's competing plans, investors, arena control, surveillance, city-zone logistics, broadcast seizure, copied signs, and contract leverage. Its power is therefore infrastructural rather than reducible to artistic rivalry. The project is defeated and its member contracts are released, but the investors' broader capability and accountability are not resolved. | `EV-B0042-001`–`EV-B0054-006`; [AXiS synthesis](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_4_0_AXIS_NARRATIVE_SYNTHESIS.md). Exact ownership, corporate identities, legal authority, financing, sanctions, and continuing control remain unknown. |
-| `WORLD-0013` | **Manufactured public verdict.** AXiS can make attack appear as rescue, refusal as proof of puppetry, copied form as equivalence, and a controlled poll as public choice. The audience is materially real, but the conditions under which its judgment is solicited are engineered. The final relay interrupts this monopoly without proving that the media structure is reformed. | `EV-B0043-002`–`003`, `EV-B0045-001`–`002`, `EV-B0046-003`, `EV-B0047-001`, and `EV-B0054-001`–`004`. Poll methodology, platform ownership, audience scale, durable opinion, and post-crisis reform remain unknown. |
-| `WORLD-0014` | **Distributed counter-infrastructure in the AXiS crisis.** Nanastar members, managers, workers, 4U, KARAKURI, and audience devices each carry non-equivalent parts of the final live. The blue landing beacon is not one person's completed design; it emerges because prior relations can be activated across institutional boundaries. This establishes emergency resilience and plural authorship, not a frictionless collective or guaranteed future capacity. | `EV-B0048-001`, `EV-B0049-001`, `EV-B0050-002`–`003`, `EV-B0052-003`, `EV-B0053-002`–`003`, and `EV-B0054-002`–`004`; [AXiS synthesis](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_4_0_AXIS_NARRATIVE_SYNTHESIS.md). Technical performance, exact runtime coordination, resource distribution, governance, and repeatability remain unreviewed or unknown. |
-| `WORLD-0015` | **Original Seven Sisters backstage production and collaborative authorship.** While active, the six members move among public costume, commercial persona, backstage play, peer discipline, camera work, intimate knowledge, and self-authored speculation. These modes pluralize rather than unmask the performers. The group supplies sustaining relation and recurrent correction while Nicole's interventions repeatedly convert access into presumed permission. | `EV-B0055-001`–`EV-B0060-003`; [EPISODE 0.0 synthesis](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_0_0_NARRATIVE_SYNTHESIS.md). EPISODE 0.0 alone leaves dates, formal governance, contracts, public knowledge, dissolution causes, and durable consent norms unknown; B0061–B0063 later supply bounded crisis/dissolution state in `WORLD-0016`–`0017`. Later consumption does not make this later-current state. |
-| `WORLD-0016` | **Seven Sisters' captured-scale condition in winter 2031.** Global popularity depends on real partner labor, capital, media, audiences, and jobs, while contracts and imagined public desire turn contribution into authority over schedule, expression, membership narrative, and future creative control. One protected membership clause permits exit only at the cost of resignation. | `EV-B0061-001`, `EV-B0062-002`, `004`, and `EV-B0063-002`; [EPISODE 0.7 synthesis](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_0_7_NARRATIVE_SYNTHESIS.md). The network is not one conspirator; complete legal terms and anecdote truth remain unknown. |
-| `WORLD-0017` | **Seven Sisters' chosen dissolution state.** After the `A.D.2031.12.24` crisis performance, the six remain together long enough to author a final dual-dome live on `A.D.2032.07.07`, then end the organization without replacing Mito or treating prior relation as false. Separate futures and a second-generation possibility remain. | `EV-B0063-006`–`008`; [EPISODE 0.7 synthesis](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_0_7_NARRATIVE_SYNTHESIS.md). Complete public response, legal wind-down, and later lives remain unknown. |
-| `WORLD-0018` | **Nanasta and SOL in the 2043 current frame.** The Player is abroad long-term, Momoka is second-generation manager, Nanasta has numerous trainees, and four-person SOL has been active for six months after a successful eighth Nanasta live. School, university, research, domestic life, and idol work coexist. | `EV-B0064-001`–`002`, `EV-B0069-002`; [Episode 5.0 synthesis](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_5_0_NARRATIVE_SYNTHESIS.md). Exact succession procedure, contracts, staffing, Player mission, and durable governance remain unknown. |
-| `WORLD-0019` | **The 2043 Autumn Festival public field.** A report places `7thオータムフェス2043` one month away, uses MiTO's 2042 homecoming as scale precedent, and SOL receives and completes a fourth-stage slot after cancellation by another act. | `EV-B0064-002`, `EV-B0065-001`, `EV-B0069-002`, `004`; Episode 5.0 synthesis. Attendance language remains attributed; complete festival organization, metrics, labor, and audience reception are unknown. |
-| `WORLD-0020` | **Rui/Himemiya Sol's transnational opportunity network.** Rui reports scouting unusual talent across regions; Momoka later reports Sol Houses/orphanages, education, and job connection. Tasha receives a concrete laboratory offer that survives refusal. | `EV-B0066-001`, `EV-B0068-003`, `EV-B0069-003`, `005`; Episode 5.0 synthesis. This is not an institutional audit: funding, safeguards, consent across other placements, scale, and outcomes remain unknown. |
-| `WORLD-0021` | **777☆SISTERS after AXiS and the tour.** The twelve have substantial group/subunit visibility, inspire younger entrants, and are publicly cast as Seven Sisters successors while their schedules reduce shared time. They choose shared operational responsibility and a handmade Nanasta before the Rainbow offer. | `EV-B0070-001`–`003`, `EV-B0071-001`–`003`; Episode 6.0 synthesis. Exact year, earnings, contracts, audience distribution, and workload remain incomplete; public succession is a contested label, not identity fact. |
-| `WORLD-0022` | **Dream★Age capture apparatus.** A diversified entertainment company and upper power network uses media exchange, legal/document vulnerability, venue and job access, training, ranking, surveillance, scheduling, contract penalty, family/medical dependence, and fabricated scandal to convert protection into control. | `EV-B0072-001`–`EV-B0076-002`; B0072–B0076. This analytical apparatus is not proof that every employee shares knowledge or that one legal entity controls every participant; exact ownership, jurisdiction, liability, and remedies remain unknown. |
-| `WORLD-0023` | **Rainbow Dome as contested global infrastructure.** Dream★Age tries to make the venue/broadcast a forced simulation; performers, an ordinary worker, rival units, staff, fans, managers, technology, and countervailing capital preserve refusal and Haru's entry. | `EV-B0076-003`–`004`; Episode 6.0 synthesis; `AV-0042`. Distributed intervention establishes a crisis counterform, not a permanent governance guarantee or audience-wide response. Technical performance remains unreviewed. |
-| `WORLD-0024` | **Nanasta after Episode 6.0.** Independence is restored with more managers and trainees, member teaching, business/design study, trusted outside assistance, and retained financial constraint. Handmade identity now denotes distributed, revisable authorship rather than organizational smallness. | `EV-B0076-005`; Episode 6.0 synthesis. Ownership, pay, contract review, safeguarding, privacy, guardianship, ordinary voting/revision procedure, and durability remain unresolved. |
-| `WORLD-0025` | **Everyday 2034 media abstraction and partial recapture.** A viral quiz clip isolates Kyoko's error against her film-face responsibility; a Battle Park producer reduces Sumire and Kazumi to cute young women expected to fail. Kyoko reinterprets the acting role through person-specific effort, while Sumire/Kazumi partially appropriate the show's sequence and declare a constructed “us.” | `EV-B0077-001`–`004`, `EV-B0078-003`–`004`; [NANASUTA synthesis](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_NANASUTA_NARRATIVE_SYNTHESIS.md). Recapture is partial: participants do not control circulation, editing, commercial use, audience-wide reception, or every production condition. |
-
-## Current thread records
-
-| ID | Opened/advanced by | Current state and obligation |
-| --- | --- | --- |
-| `THREAD-0001` | `EV-B0001-001`–`006`; advanced through `EV-B0041-003` and throughout `EV-B0042-001`–`EV-B0054-006` | **OPEN, TRANSFORMED — rebuild Nanasta.** AXiS nearly dissolves the twelve-performer institution by capturing its stage, channels, information, and public verdict. Nanastar persists because members choose from different positions, managerial authority becomes enabling rather than total authorship, and workers, rivals, and audiences carry distinct parts of the live. That emergency success does not supply routine governance, repair concealed information, or guarantee the counter-network's durability. Sustainable labor/content, formal roles/contracts, broad audience relations, repeatable decision procedure, guardianship, and enforceable privacy/information/touch/costume/gender/romance/deception safeguards remain open. |
-| `THREAD-0002` | `EV-B0001-004`, `006`; advanced through `EV-B0016-004` and `EV-B0042-001`–`EV-B0054-006` | **OPEN, IDENTITY DISCLOSED TO PLAYER — Coney/Nicole, inheritance, and responsibility.** AXiS weaponizes Nicole as exclusive authority; Rona distinguishes inherited effect from repetition; Coney confronts the puppet accusation and voluntarily tells the Player that she is Nicole before enabling the final live. The Player answers by affirming “Coney” as the accumulated present self. Disclosure closes the central Player-knowledge asymmetry but does not erase earlier concealment, settle Ume's non-forgiveness, resolve Alessandra's recognition, adjudicate all Seven Sisters harms, or establish Coney's whereabouts after the final beat. |
-| `THREAD-0003` | `EV-B0001-006`; bounded non-resolution in `EV-B0002-003`; partial functions in `EV-B0005-004`, `EV-B0010-008`, and `EV-B0017-001` | **OPEN — inherited HoloCom.** Player-carried projection, an airport-terminal force-link, and KARAKURI's hostile insertion into a Coney summons establish networked functions but not physical-device identity or the transferred unit's special contents. Do not conflate the worn B0002 device, later terminals, or broad visual similarity. |
-| `THREAD-0004` | `EV-B0002-003`–`009`; advanced through `EV-B0041-003`, `EV-B0045-003`–`EV-B0054-003`, and `EV-B0079-001`–`004` | **OPEN, TRANSFORMED — Haru's chosen practice and ethical address.** AXiS subjects Haru to failure, demanded certainty, surveillance, disappearance, and action after innocence is unavailable. NANASUTA then shows ordinary overwork and disappointment beneath reassurance; Shirayuki sees the limit and gives Haru courage through an action Haru says she could not take. Test whether self-authored testimony, disclosed need, reciprocal junior care, workload, and safeguarding become sustainable practice rather than depending on breakdown, concealment, or emergency solidarity. |
-| `THREAD-0005` | `EV-B0003-001`–`010`; advanced through `EV-B0024-003` and `EV-B0028-001`–`003` | **OPEN, TRANSFORMED — Musubi, plurality, protected choice, and invisible labor.** Musubi increasingly performs peer care, but EPISODE 3.0 makes her own overfunctioning visible only when she collapses. Susu's competent solo work does not make Musubi dispensable, and the reversal permits care to return to her. Test whether workload, privacy, and consent become enforceable procedure rather than being repaired only by crisis or benevolent intrusion. |
-| `THREAD-0006` | `EV-B0004-001`–`008`; advanced through `EV-B0019-001` and `EV-B0043-001`–`EV-B0052-003` | **OPEN, TRANSFORMED — Rona, aspiration, and self-authorship.** Nicole imitation first gave Rona courage, then became an exclusive worth test; 4U turns fandom into an empathic resource. During AXiS she distinguishes a predecessor's relational effect from copied surfaces and answers inheritance as something successors may revise. Coney's eventual Player disclosure repairs neither Rona's original mistaken recruitment premise nor all consequences of the concealment. Test whether this criterion survives future nostalgia, error, and production control. |
-| `THREAD-0007` | `EV-B0005-001`–`008`; advanced through `EV-B0019-001` and by `EV-B0043-002`, `EV-B0045-003`, `EV-B0047-002`, `EV-B0050-002`, and `EV-B0054-003` | **OPEN, TRANSFORMED — Hime, care, grief, plurality, chosen femininity, and peer boundary speech.** During AXiS, defense of accumulated labor and material survival drives Hime back toward solitary substitution: she offers to bear Nanastar's possible loss alone. Musubi's refusal, Hime's breakdown, and Haru's collapse help revise care into accompaniment that neither demands certainty nor treats an opponent's fracture as confidence. Test durable workload sharing, self-defined presentation, and whether this crisis revision becomes enforceable ordinary practice. |
-| `THREAD-0008` | `EV-B0005-006` | **OPEN — unidentified tofu customer and Coney's clue.** A literal `？？？` woman appears familiar to the Player, says tofu purchases may become difficult, and prompts Coney's autograph remark. Preserve name, public role, Coney's knowledge, and relevance as unknown until admitted primary evidence establishes them. |
-| `THREAD-0009` | `EV-B0006-001`–`008`; advanced by `EV-B0018-002` and `EV-B0019-001` | **OPEN, TRANSFORMED — Momoka, selective interest, sustained labor, and externalized motivation.** Intensive viewing, game skill, rapid role adoption, and successful acts coexist with resistance to preparation and durable obligation. Her gaming knowledge becomes civic contribution, while WITCH NUMBER 4 supplies another attractive fictional role but withholds its actual comic conditions. Test task/reward/control/fatigue, novelty exhaustion, future-cost ownership, and whether recurring production gives her informed rather than merely outcome-ratified choice. |
-| `THREAD-0010` | `EV-B0007-001`, `003`–`010`; advanced by `EV-B0019-002`–`003` and `EV-B0078-001`–`004` | **OPEN, TRANSFORMED — Sumire, currentness, adequacy, chosen seriousness, and relational boundaries.** Her enjoyed fashionable life coexists with recurrent self-disqualification and a chosen not-half-hearted Nanasta desire. SiSH establishes complementary care without impersonating an archetype. NANASUTA adds invasive curiosity, imperfect book-mediated effort, mutual misreading, resistance to sexist expected-failure content, and coordination with Kazumi that does not require sameness. Test durability, apology/privacy repair, unit authorship, and professional/romantic/costume boundaries. |
-| `THREAD-0011` | `EV-B0008-001`–`008`; advanced by `EV-B0010-005`, `EV-B0019-002`–`003`, and `EV-B0050-003` | **OPEN, TRANSFORMED — Sui, princehood, first love, embodied change, and touch.** Sui preserves `ボク`, coolness, protective effort, and prince address alongside first-love knowledge. During AXiS she enters a dangerous river after hesitation to save Aguri, acting on need before the assigned enemy category is settled. Her no-touch boundary and the Player's persistence remain unresolved. Test enacted care, self-authored gender/romance, future relation with Aguri, unit authorship, and respected touch without compulsory normality. |
-| `THREAD-0012` | `EV-B0009-001`–`008`; advanced by `EV-B0019-002`–`003` | **OPEN, TRANSFORMED — Shizuka, outward experience, Kuonji duty, and resource reciprocity.** Shizuka authors outward experience as knowledge compatible with Kuonji duty. SiSH then turns her situational coordination into one component of collective older-sister care, while the members' mutual rest permits dependence in return. Test whether freedom persists without instrumental family justification, how resources are governed, whether permission survives failure, and whether unit/family roles remain self-authored. |
-| `THREAD-0013` | `EV-B0010-001`–`010`; advanced by `EV-B0020-001`–`002`, `EV-B0028-001`–`003`, and `EV-B0049-001` | **OPEN, TRANSFORMED — Susu's fandom, Nanasta entry, cross-cultural relation, and plural belonging.** EPISODE 2.0 rejects her zero-sum family premise. EPISODE 3.0 lets Susu succeed alone without treating capability as independence from Musubi; during AXiS she extends that logic across competitive defeat, refusing a world in which losing makes continuing relation unavailable. Test durable contact, cross-cultural negotiation, guardianship/housing/professional boundaries, privacy safeguards, and Coney/Nicole recognition. |
-| `THREAD-0014` | `EV-B0011-001`–`008`; advanced through `EV-B0020-003` and by `EV-B0051-002` | **OPEN, TRANSFORMED — Harumi sisterhood, care, self-authorship, and relational enjoyment.** Shinju's independent moral analysis survives beyond recruitment, and reciprocal household care reverses fixed eldest/youngest roles. During AXiS, Kajika remains afraid yet places a bounded protective limit around Shinju when Seneca's punitive judgment turns toward her. Test whether this local boundary and reciprocal dependence coexist with vocational/presentation control and sustainable shop/idol labor. |
-| `THREAD-0015` | `EV-B0012-001`–`003`; advanced through `EV-B0033-003` and `EV-B0054-004` | **OPEN, TRANSFORMED — Ume, 4U, impermanence, and legacy injury.** 4U replaces its inherited anti-idol mission with renewable relation, preserves a private abrasive idiom, and during AXiS becomes an autonomous relay for Nanastar rather than its convert. Coney's Nicole disclosure occurs to the Player, not as a direct repair with Ume; non-forgiveness and future accountability therefore remain. Test durability, governance, labor, audience relation, infrastructure, and the terms of collaboration after crisis. |
-| `THREAD-0016` | `EV-B0018-001`–`003`; `EV-B0019-001`–`003`; advanced throughout `EV-B0025-001`–`EV-B0054-006` and `EV-B0077-001`–`EV-B0078-004` | **OPEN, TRANSFORMED — image, information, access, and consent inside performance work.** AXiS escalates local defects into systemic capture. NANASUTA returns to ordinary media: a viral clip threatens to exhaust Kyoko's public image, Sumire's notebook access remains unauthorized, and a producer scripts gendered failure. Participants recapture roles and sequence only partially. Test whether later work creates informed procedure, privacy, safety, credit, editorial recourse, and accountability rather than treating useful outcomes as retroactive consent. |
-| `THREAD-0017` | `EV-B0020-001`–`002` | **OPEN, TRANSFORMED — Susu's family place.** A remembered-scent gift and explicit welcome counter the fear that accepting a current mother's love steals younger sisters' place. Susu answers and retains her biological mother's nickname. Durable contact, family members' direct perspectives, the biological mother's status/history, and future household relation remain unknown. |
-| `THREAD-0018` | `EV-B0017-001`–`003`; `EV-B0021-001`–`EV-B0024-003`; advanced by `EV-B0034-001`–`003` and `EV-B0054-004` | **OPEN, TRANSFORMED — KARAKURI personhood, project inheritance, privacy, and social return.** Hitoha/Futaba cut the annihilation mandate, assert separate personhood, choose synchronization again, and later relay Nanastar's captured live as autonomous actors. The production past, discarded children, legal/adult support, audience stability, durable privacy, and future self-governance remain unresolved. |
-| `THREAD-0019` | `EV-B0030-001`–`003`; advanced by `EV-B0035-001`–`003` and `EV-B0039-001`–`003` | **OPEN — manager/performer romantic and professional boundary.** A drama uses the Player as stand-in, Citrus begins with a possessive competition for the Player, and Kazumi's love-song inquiry ends in an ambiguous heartbeat rather than a declared object. None establishes a general romance, mutual availability, or adequate workplace boundary. Future analysis must preserve speaker-local desire and professional power separately. |
-| `THREAD-0020` | `EV-B0037-001`–`003`; advanced by `EV-B0040-001`–`003` and `EV-B0042-002`–`EV-B0054-005` | **OPEN — coercive industry, rescue, privacy, and alternative support.** AXiS scales coercive sponsorship and agency power into captured urban/media infrastructure and investor control. Workers, rival units, and audiences create a counter-network sufficient for one crisis, while contracts are released. Beneficial rescue still does not authorize invasion or concealment, and no legal or structural reform is established. Test investor accountability, security consequences, and durability of the alternative network. |
-| `THREAD-0021` | `EV-B0036-001`–`003`; advanced by `EV-B0038-001`–`003`, `EV-B0047-001`, `EV-B0054-003`, `EV-B0061-002`, `EV-B0063-006`, `EV-B0077-004`, and `EV-B0079-002` | **OPEN, TRANSFORMED — smile, self-substitution, and performer safety.** AXiS and EPISODE 0.7 distinguish public form from replaceable person and authorize one painful delegated exception without creating a duty to display emotion. NANASUTA adds cute/cool/Kyoko-like plurality and Haru's sincere but incomplete “fine” performance, which Shirayuki can read without declaring every smile false. Test whether ordinary public work can receive non-smiling, contradictory, and non-imitative presence safely. |
-| `THREAD-0022` | `EV-B0041-001`–`003` | **OPEN — spirit possession, safety, access, and invisible credit.** A fan spirit gains proximity and production labor through accidental possession, leaves when Saori weakens, and is later answered through accompaniment without continued possession. A second recurrence confirms an ongoing supernatural problem. Identity, rules, consent capacity, emergency safeguards, and credit remain unresolved. |
-| `THREAD-0023` | `EV-B0042-001`–`EV-B0054-006` | **CLOSED AS ATTACK; TRANSFORMED AS CONSEQUENCE — AXiS's serial dissolution campaign.** The stolen live, six-zone verdict, coerced coalition, and final plan fail; Nanastar completes the counter-live, AXiS fractures, and its members are released from contract. The close does not erase injuries, restore the pre-attack state, or resolve the institutions capable of building the project. |
-| `THREAD-0024` | `EV-B0044-003`; advanced by `EV-B0048-003`–`EV-B0054-006` | **OPEN, TRANSFORMED — Nero, her sister, Dr.END, and investor control.** Nero's war model and solitary authorship are exposed as responses to sister-related loss and systems that make performers replaceable. She survives an implied fall/crisis and is recognized by her waking sister; Dr.END preserves a protective “slip” account. Recovery, responsibility, their future relation, the truth of the incident, and investor accountability remain unresolved. |
-| `THREAD-0025` | `EV-B0054-002`, `006` | **OPEN — Coney after disclosure.** Coney voluntarily identifies herself as Nicole to the Player, is affirmed as the present accumulated Coney, enables the live, and is absent from the final early-summer beat. Her location, return, present role, wider disclosure, and direct accountability to injured parties remain unknown. Absence is not evidence of death, departure, or repudiation. |
-| `THREAD-0026` | `EV-B0044-002`; advanced through `EV-B0054-006` | **OPEN, TRANSFORMED — AXiS members after coerced coalition.** Distinct motives, injuries, bargains, rescues, and late choices prevent a single victim/villain classification. Four leave the rails, Aguri stays under constrained but non-zero agency, the coalition fractures, and contracts are released. Individual futures, responsibility for harms, repair, and continuing relationships remain unresolved. |
-| `THREAD-0027` | `EV-B0055-001`; advanced through `EV-B0063-008` | **OPEN, TRANSFORMED — Seven Sisters' group interior, public/private authorship, and accountable inheritance.** EPISODE 0.0 establishes a sustaining, collaboratively authored backstage life; EPISODE 0.7 adds captured scale, differentiated member accounts, bounded dissolution causes/terms, and a choice to end without making prior relation false or replacing Mito. Nicole and Mito's childhood ideal becomes a non-possessive practice when Nicole permits Mito to choose Ito. Formal governance, complete contracts, public reception, legal wind-down, later lives, the HoloCom game's fate, and the route from this plural interior into later legend remain open. |
-| `THREAD-0028` | `EV-B0061-001`; advanced through `EV-B0063-008` | **CLOSED AT ARC HORIZON — cause and terms of Seven Sisters' dissolution.** Captured global scale and Ito's terminal illness create the crisis; Nicole permits Mito to choose Ito, Mito chooses resignation for the others' wings, members reject substitution, Ito releases Mito toward life, and the six later author a public final live and dissolve. Closure concerns the bounded cause/terms, not every consequence, later life, or assignment of one guilty actor. |
-| `THREAD-0029` | `EV-B0063-008` | **OPEN — Mito's post-Seven-Sisters journey.** Mito leaves Ito's grave for a long unspecified journey, promises annual return, and says she is no longer afraid. Destination, duration, companions, contact, work, later performance, and relation to 2034 remain unknown. Absence is not death, repudiation, or permanent disappearance. |
-| `THREAD-0030` | `EV-B0064-001`; advanced through `EV-B0069-004` | **CLOSED AT ARC HORIZON, FUTURE OPEN — SOL's festival crisis and chosen continuation.** Four members move from an undefined “real idol” promise through comparison, injury, false unanimity, failed three-person performance, disclosure, renewed choice, and completed festival live. They choose continuation now while explicitly retaining eventual separation; long-term duration and later member routes remain open. |
-| `THREAD-0031` | `EV-B0064-001`; advanced through `EV-B0069-004` | **TRANSFORMED, OPEN — Manon's role-based self-worth and adulthood.** She stops requiring magic or professional category to replace her, reclaims an ordinary precious wand, and chooses finite present work. Comparison, career precarity, later adulthood, Kahoru conversation, and durable recurrence of self-belief remain unobserved. |
-| `THREAD-0032` | `EV-B0064-002`; advanced through `EV-B0069-002` | **TRANSFORMED, OPEN — Momoka's inherited management and presence.** She moves from perceptive but distant opportunity/cancellation/concealment toward search, disclosure, and direct inquiry. Keeping the festival slot without telling the group shows relational growth without a formal transparent governance system. |
-| `THREAD-0033` | `EV-B0065-003`; advanced through `EV-B0069-003` | **OPEN — Tasha's international route and Rui's offer.** Tasha declines the laboratory for now, chooses current SOL company, and retains future contact. Later travel, research career, duration of refusal, and the broader network's terms remain unknown. |
-| `THREAD-0034` | `EV-B0066-001`; advanced through `EV-B0076-002` | **OPEN, TRANSFORMED — Coney/Nicole's later personhood and reciprocal return.** Momoka releases the obligation to return before the 2043 visual arrival. In Episode 6.0, the lunch-box HoloCom enables rescue and Nicole asks Mana to protect the aftermath while remaining outside permanent Nanasta command. Her complete intervening history, current role, response to Momoka, and future route remain open. |
-| `THREAD-0035` | `EV-B0070-001`; transformed through `EV-B0076-005` | **OPEN, TRANSFORMED — 777☆SISTERS self-authorship after formation.** Administrative desire, coercive partnership, fracture, plural return, public refusal, and expanded Nanasta convert “what do you want?” from isolated answer into supported revisable practice. Later departures, ordinary governance, workload, and careers remain open. |
-| `THREAD-0036` | `EV-B0070-002`; immediate crisis closed by `EV-B0076-004` | **CLOSED LOCALLY / ACCOUNTABILITY OPEN — Dream★Age capture.** Partnership, surveillance, numerical abuse, abduction, and fabricated scandal fail; Nanasta regains independence. Legal responsibility, remedies, executive outcome, and structural recurrence remain unresolved. |
-| `THREAD-0037` | `EV-B0073-002`; transformed through `EV-B0076-005` | **OPEN, TRANSFORMED — Natsumi, unequal worlds, and reception.** Natsumi leaves abuse while preserving idol love as bounded work, receives Haru's non-demanding testimony, and later enters Nanasta as a trainee. Return does not invalidate refusal or prove equal conditions; her later agency and work remain open. |
-| `THREAD-0038` | `EV-B0073-004`; transformed through `EV-B0075-001` | **OPEN, TRANSFORMED — Hime's grief and vocation.** The memorial ambush reveals that group joy did not equal lifelong vocation. Hime returns for the immediate live without claiming certainty or permanent work; grief, family relation, and later career choice remain open. |
-| `THREAD-0039` | `EV-B0072-004`; transformed through `EV-B0076-005` | **OPEN — Gotoda's inherited failure and accountable restart.** His father's failure/death/debt and his mother's coerced care explain the numeric doctrine; his final refusal begins revision without absolving surveillance, abuse, abduction, or violence. Repair and accountability remain unshown. |
-| `THREAD-0040` | `EV-B0070-003`; live closed and governance transformed by `EV-B0076-005` | **OPEN, TRANSFORMED — Rainbow scale and Nanasta infrastructure.** The live begins after distributed refusal; Nanasta later expands support without surrendering independence. Full performance, audience response, finances, ownership, safeguards, and durable procedure remain open. |
-| `THREAD-0041` | `EV-B0077-001`; advanced through `EV-B0078-004` | **OPEN, TRANSFORMED — person and ordinary public image.** Kyoko's cold assassin, viral mistake, cute/cool reception, and effortful personhood remain plural; Sumire and Kazumi answer a generic expected-failure concept with a coordinated authored “us.” Film/program reception, editing, commercial control, recurrence, and durable recourse against exhaustive categories remain open. |
-| `THREAD-0042` | `EV-B0077-002`; advanced through `EV-B0079-004` | **OPEN, LOCALLY DEMONSTRATED — care, reception, and circulation.** Specific attention reaches Kyoko where generic reassurance does not; mismatch-compatible coordination gives Sumire/Kazumi a shared route; Shirayuki's well-meant gift hurts its first recipient yet circulates through disclosure, courage, labor, apology, and new relation. Care remains revisable and reception-limited; future recurrence, privacy repair, safeguarding, and failures without later repair remain open. |
-
-## Current chronology and dependency edges
-
-| ID | Type | Endpoints and basis |
-| --- | --- | --- |
-| `EDGE-0001` | `BEFORE` | `EV-B0001-001 → EV-B0001-002`. The last-live event precedes the 2034 office frame; the first manager's page-51 report supplies “two years earlier.” Exact date remains unknown. |
-| `EDGE-0002` | `CAUSES` | `EV-B0001-003 + EV-B0001-004 → EV-B0001-005`. The imposed succession and arranged support create the institutional setting in which the mission can be reframed and jointly accepted. This is not a temporal total-order claim beyond native sequence. |
-| `EDGE-0003` | `CAUSES` | `EV-B0001-005 → EV-B0001-006` (recruitment direction only). Commitment to new Nanasta grounds Coney's final instruction to begin scouting; it does not cause the separate concealed-identity incident. |
-| `EDGE-0004` | `BEFORE` | The prior-idol interval recounted in `EV-B0002-004 → EV-B0002-002`. Haru's audition, work and withdrawal precede her present Nanasta arrival; exact calendar dates and duration remain unknown. |
-| `EDGE-0005` | `CAUSES` | `EV-B0002-004 → EV-B0002-002` (Haru's defensive refusal only). Her later account explicitly grounds `アイドルなんて、だいっきらい` in prior exploitation and causal guilt; this does not make every detail of the prior interval an objective cause exactly as she believes it. |
-| `EDGE-0006` | `RECONTEXTUALIZES` | `EV-B0002-005 → EV-B0002-006`. Haru's recognition and Coney's staged denial give the “certain idol” autobiography and Nicole/manager remarks an identity-bearing force without converting equivalence into literal disclosure. |
-| `EDGE-0007` | `CAUSES` | `EV-B0002-007 + EV-B0002-008 → EV-B0002-009`. The available departure prevents simple forced continuation; the park encounter lets Haru articulate her own desire; together they ground her self-authored return. They do not erase earlier coercion. |
-| `EDGE-0008` | `RECONTEXTUALIZES` | `EV-B0002-009 → EV-B0002-004`. Her brother rejects Haru's assignment of his school problem to her idol activity, revising her belief without changing the fact that the earlier events and distress occurred. |
-| `EDGE-0009` | `CAUSES` | `EV-B0003-002 → EV-B0003-003` (offer/persistence only). The peers' public response and Musubi's effective boundary enforcement are what Coney interprets as charisma and candidacy; they do not cause Musubi's refusal or prove latent interest. |
-| `EDGE-0010` | `CAUSES` | `EV-B0003-004 → EV-B0003-005`. Coney's leverage and forced song create the disclosure whose cute difference Musubi experiences as shame; praise afterward does not retroactively authorize the act. |
-| `EDGE-0011` | `CAUSES` | `EV-B0003-005 + EV-B0003-006 → EV-B0003-007`. Musubi explicitly seeks lessons because the forced performances made her singing publicly known and threaten her maintained image. The causal result is a voluntary training request, not prior idol consent. |
-| `EDGE-0012` | `RECONTEXTUALIZES` | `EV-B0003-008 → EV-B0003-001 + EV-B0003-002`. Musubi's later account identifies cultivated approval-seeking and hidden singing desire as the content behind the opening public/private split. It does not make her competence false or import later consent into the opening. |
-| `EDGE-0013` | `CAUSES` | `EV-B0003-008 → EV-B0003-009`. Haru's proposal to test the rejection belief produces the arranged public performance; both Player choice branches converge before this consequence. |
-| `EDGE-0014` | `RECONTEXTUALIZES` | `EV-B0003-009 → EV-B0003-008`. The audience's actual acceptance defeats Musubi's prediction that showing her singing self must cause disappointment. It does not establish universal acceptance or waive privacy. |
-| `EDGE-0015` | `CAUSES` | `EV-B0003-009 → EV-B0003-010` (later choice only). The corrective public response and Haru's peer recognition create the changed information/relationship context in which Musubi accepts Haru's invitation. They do not prove that earlier pressure was necessary or legitimate. |
-| `EDGE-0016` | `RECONTEXTUALIZES` | `EV-B0003-010 → EV-B0003-003 + EV-B0003-006`. Musubi's explicit later agreement establishes development across states; it confirms that the opening refusal and forced performances were not themselves consent. The final disclosure also prevents membership from being treated as blanket authorization. |
-| `EDGE-0017` | `CAUSES` | `EV-B0004-001 → EV-B0004-002` (participation only). Rona's self-initiated request brings her to Nanasta and into the first lesson; it does not authorize Coney to override stated unreadiness or cure the request's mistaken Nicole premise. |
-| `EDGE-0018` | `RECONTEXTUALIZES` | `EV-B0004-003 → EV-B0004-001 + EV-B0004-002`. The childhood account explains why Nicole likeness carries skill, courage, and belonging rather than being superficial mimicry. It does not establish that Coney's concealment is harmless. |
-| `EDGE-0019` | `CAUSES` | `EV-B0004-003 → EV-B0004-004` (criterion formation). The same imitation that historically enabled participation becomes the exclusive benchmark by which a successful present performance is rejected. This is a changed use of the model, not proof that the earlier scaffold was intrinsically harmful. |
-| `EDGE-0020` | `CAUSES` | `EV-B0004-004 → EV-B0004-005`. Rona's comparison-driven collapse causes the three-day absence and Haru's friend-motivated search; the search then produces the compelled street test. |
-| `EDGE-0021` | `RECONTEXTUALIZES` | `EV-B0004-005 → EV-B0004-006`. Public excitement alone leaves Rona's Nicole criterion intact; the later quiet conversation supplies the relation-specific interpretation that makes her already-real effect recognizable. This negative control blocks a simple coercive-exposure cure claim. |
-| `EDGE-0022` | `RECONTEXTUALIZES` | `EV-B0004-006 → EV-B0004-003`. Haru distinguishes the courage Rona already gives as a girl from perfect idol likeness, preserving the original reciprocal goal while revising its required form. |
-| `EDGE-0023` | `CAUSES` | `EV-B0004-006 → EV-B0004-007` (later choice only). Rona's explicit return after new testimony creates the decision context for her debut as herself; it does not retroactively authorize the forced battle. |
-| `EDGE-0024` | `RECONTEXTUALIZES` | `EV-B0004-008 → EV-B0001-005`. Coney's refusal to coach Nicole replication operationalizes the earlier new-era/non-replication doctrine and explicitly aims at successors who surpass `私たち`; it strengthens continuity without resolving identity. |
-| `EDGE-0025` | `RECONTEXTUALIZES` | `EV-B0004-008 → EV-B0004-006 + EV-B0004-007`. The final mundane accident shows that Rona's self/aspiration distinction is a real decision but not yet a stable rule under error; successful debut and relapse must remain simultaneous exit facts. |
-| `EDGE-0026` | `CAUSES` | `EV-B0005-001 → EV-B0005-002` (pursuit/test only). Hime's concrete effect on Rona and the recruitment refusal lead the group to follow her to the shop; this does not authorize Coney's imposed performance. |
-| `EDGE-0027` | `RECONTEXTUALIZES` | `EV-B0005-002 → EV-B0005-001`. Observed shop, household, and sibling labor supplies the material content of Hime's opening “something to protect”; it prevents treating the refusal as mere fear while leaving the exclusivity of her burden open to challenge. |
-| `EDGE-0028` | `CAUSES` | `EV-B0005-003 → EV-B0005-004` (agreed rehearsal and reframe only). Hime's private disclosure of grief and conflicted desire creates the conditions for the Player's lower-audience proposal and her assent; it does not itself cause later membership. |
-| `EDGE-0029` | `RECONTEXTUALIZES` | `EV-B0005-005 → EV-B0005-001 + EV-B0005-003`. Childhood `オレ` alongside a wish for cuteness defeats a post-loss false-mask account, while family members' asserted capacity revises Hime's belief that protection must be solitary. Her shop attachment and grief remain real. |
-| `EDGE-0030` | `CAUSES` | `EV-B0005-002 + EV-B0005-003 + EV-B0005-004 → EV-B0005-005` (support intervention and changed decision context). Rona's unresolved concern, the revealed labor burden, and the private articulation of desire lead Nanasta to help materially and family to respond; Hime accepts only after that changed context. Earlier pressure is not made necessary or legitimate. |
-| `EDGE-0031` | `CAUSES` | `EV-B0005-005 → EV-B0005-006` (specific public decision). Hime's chosen entry and the household's support make the shopping-district live possible; her separate assent to calling everyone remains load-bearing. |
-| `EDGE-0032` | `CAUSES` | `EV-B0005-006 → EV-B0005-007`. Hime's public declaration and local acceptance establish the immediate route to her streamed debut and fourth-performer state; the performed acts remain elided. |
-| `EDGE-0033` | `RECONTEXTUALIZES` | `EV-B0005-008 → EV-B0005-005 + EV-B0005-007`. Flight from the proposed costume shows that consent to membership and performances is not consent to every feminizing presentation. It qualifies, rather than revokes, the earlier decisions. |
-| `EDGE-0034` | `RECONTEXTUALIZES` | `EV-B0005-004 → EV-B0001-006` (device-function thread only). The B0005 carried HoloCom supplies a concrete rehearsal-enabling function compatible with the opening prediction, but different prop IDs and the ordinary prevalence of HoloComs leave transferred-device identity and special contents unresolved. |
-| `EDGE-0035` | `CAUSES` | `EV-B0006-001 → EV-B0006-002` (pursuit and opportunity only). Coney's competitive pursuit and recognition of Momoka's selective skill produce the return encounter; Momoka's own interest in a named stage/idol role produces her explicit participation. Neither establishes durable lesson consent. |
-| `EDGE-0036` | `RECONTEXTUALIZES` | `EV-B0006-002 → EV-B0006-001`. Immediate reported success followed by lesson-triggered withdrawal clarifies that Momoka's opening ease model concerns skipping process, not absence of talent, attention, or authentic attraction to the finished role. |
-| `EDGE-0037` | `RECONTEXTUALIZES` | `EV-B0006-003 → EV-B0006-002`. The band cycle repeats the same image-without-apprenticeship structure under a different media genre, supporting a stable decision rule rather than a one-off dislike of idol work. |
-| `EDGE-0038` | `CAUSES` | `EV-B0006-002 + EV-B0006-003 → EV-B0006-004` (Coney's capture strategy only). Repeated withdrawals lead Coney to escalate from attractive roles to blocked exits and candy leverage; the causal sequence does not make that escalation necessary or legitimate. |
-| `EDGE-0039` | `CAUSES` | `EV-B0006-004 → EV-B0006-005`. Momoka's bounded candy-audition assent creates the occasion for the scripted result and participation gift. It does not authorize a hidden future recruitment intervention. |
-| `EDGE-0040` | `CAUSES` | `EV-B0006-005 + EV-B0006-001 → EV-B0006-007` (return conditions only). Coney's planted sports-training anime and schedule operate through Momoka's already established media receptivity and produce her self-initiated prepared return. They do not exhaustively determine her interior choice or establish informed assent to the manipulation. |
-| `EDGE-0041` | `RECONTEXTUALIZES` | `EV-B0006-007 → EV-B0006-002 + EV-B0006-003`. Momoka's rapid preparation and successful stream show that effort is possible when an effort-bearing role itself becomes compelling; they do not convert prior refusal into incapacity or consent. |
-| `EDGE-0042` | `RECONTEXTUALIZES` | `EV-B0006-008 → EV-B0006-007`. Immediate lesson resistance establishes that successful performance and enthusiastic current membership do not prove durable assent to recurring labor. The source preserves both states. |
-| `EDGE-0043` | `RECONTEXTUALIZES` | `EV-B0006-006 → EV-B0005-008`. Hime's statement that an unwilling person should not be forced plausibly generalizes the boundary made explicit by her own prior costume flight. This is a bounded developmental inference; the source does not state that causal memory directly or show the objection changing group procedure. |
-| `EDGE-0044` | `CAUSES` | `EV-B0007-002 → EV-B0007-003` (encounter conditions only). Coney's absence forces the Player to search alone; his failed search and fatigue place him at the riverside where Sumire intervenes. The chain does not establish that Coney planned the encounter, caused Sumire's choice, or correctly identified a target in advance. |
-| `EDGE-0045` | `RECONTEXTUALIZES` | `EV-B0007-003 → EV-B0007-001`. Sumire's urgent, effortful intervention shows conduct not exhausted by her opening lightness script. It does not prove the prologue false, disclose the cause of its weight, or establish “kind girl” as her complete hidden identity. |
-| `EDGE-0046` | `CAUSES` | `EV-B0007-003 → EV-B0007-004` (the Player's pursuit/offer only). His private candidate judgment produces the deliberate search, role disclosure, and offer. It does not cause Sumire's name history, refusal, enjoyment, or later response. |
-| `EDGE-0047` | `CAUSES` | `EV-B0007-004 → EV-B0007-005` (visit conditions only). Enjoyed karaoke, Nanasta footage, and curiosity about the Player's workplace support Sumire's voluntary visit. They do not establish that she arrived having accepted membership or the song later imposed there. |
-| `EDGE-0048` | `CAUSES` | `EV-B0007-005 → EV-B0007-006` (stated comparison mechanism). Seeing the members' serious practice and apparent professionalism informs Sumire's later conclusion that her own fun/curiosity is an inadequate basis for entry. This does not prove the comparison fair or her interest absent. |
-| `EDGE-0049` | `RECONTEXTUALIZES` | `EV-B0007-006 → EV-B0007-001`. Sumire's immediate treatment of earnest speech as unfashionable joins her earlier name, cooking, and idol judgments, partially identifying currentness as a recurrent self-disqualification rule. It does not make the opening pleasure false or supply the rule's full history. |
-| `EDGE-0050` | `CAUSES` | `EV-B0007-006 → EV-B0007-007` (recognition/performance conditions only). The Player's specific recognition and Coney's pushed song create the setting in which Sumire receives the “shining” judgment. The outcome does not legitimize coercion or permit a singing-quality inference from an elided act. |
-| `EDGE-0051` | `RECONTEXTUALIZES` | `EV-B0007-007 → EV-B0007-001 + EV-B0007-003`. Sumire's explicit `中途半端` self-judgment supplies a broader adequacy pressure behind the opening weight and difficulty owning care; the observed shining event supplies local counterevidence. Neither establishes a single hidden essence or total causal explanation. |
-| `EDGE-0052` | `CAUSES` | `EV-B0007-007 → EV-B0007-008` (decision support only). Sumire's acceptance that she shone immediately precedes her private statement that she has decided and returned to Nanasta. Exact sufficiency and the content of her prepared statement remain unknown. |
-| `EDGE-0053` | `CAUSES` | `EV-B0007-008 → EV-B0007-009`. The immediate livestream experience becomes the explicit referent when Sumire asks whether she shone and declares membership afterward. Local assent and later membership are sequentially related but remain distinct decisions. |
-| `EDGE-0054` | `RECONTEXTUALIZES` | `EV-B0007-009 → EV-B0007-004`. Exclusive later permission turns `スミレ` into chosen relational intimacy and counters anticipated name fraud. It changes the current relation but does not authorize the Player's earlier prohibited uses. |
-| `EDGE-0055` | `RECONTEXTUALIZES` | `EV-B0007-010 → EV-B0007-009`. The costume coda demonstrates that membership, attraction, and given-name intimacy do not entail blanket presentation consent. Initial refusal, undisclosed persuasion, later assent, and the actual costume remain separate evidentiary states. |
-| `EDGE-0056` | `BEFORE` | `EV-B0008-005 → EV-B0008-001`. The elementary-school encounter Sui later recounts precedes her present self-introduction and forgotten-origin question. Exact date, duration, and later contact remain unknown. |
-| `EDGE-0057` | `CAUSES` | `EV-B0008-002 → EV-B0008-003` (challenge conversion only). Being beaten to the rescue makes Sui challenge the Player; Coney's crooked reframing then produces the first idol contest. It does not establish prior idol interest or authorize later touch. |
-| `EDGE-0058` | `CAUSES` | `EV-B0008-003 → EV-B0008-004` (rematch decision only). Sui's accepted first loss and unresolved prince criterion lead her to initiate another contest. The causal sequence does not make Hime's gender policing or the first touch violation necessary. |
-| `EDGE-0059` | `CAUSES` | `EV-B0008-004 → EV-B0008-006` (disclosure conditions only). The second loss, body conflict, and Hime's kindness question create the immediate problem Sui later explains to Hime and Musubi. They do not determine the truth of the peers' interpretation. |
-| `EDGE-0060` | `RECOUNTS` | `EV-B0008-006 → EV-B0008-005`. Sui supplies the childhood narrative during the later private conversation; the embedded interval is represented separately rather than placed at the telling date. |
-| `EDGE-0061` | `RECONTEXTUALIZES` | `EV-B0008-005 → EV-B0008-001 + EV-B0008-003`. Remembered kindness to the protected girl and defeated aggressor revises Sui's opening uncertainty and victory-only prince definition without erasing identification, strength, or the historical feeling. |
-| `EDGE-0062` | `RECONTEXTUALIZES` | `EV-B0008-006 → EV-B0008-001`. Sui's adopted recognition of first love supplies one missing affective dimension of her prince origin; Musubi's stronger disguise theory remains participant interpretation rather than total identity resolution. |
-| `EDGE-0063` | `CAUSES` | `EV-B0008-006 → EV-B0008-007` (self-expression test only). The new interpretation and mood-lifting song lead Sui to request one final duel and choose a boys' song herself. They do not establish performance quality or complete feminization. |
-| `EDGE-0064` | `CAUSES` | `EV-B0008-007 → EV-B0008-008` (current entry context). Sui's final chosen act and the Player's joined cool/cute recognition immediately precede her request for development and Nanasta entry. The relation does not turn earlier contests into informed recruitment consent. |
-| `EDGE-0065` | `RECONTEXTUALIZES` | `EV-B0008-008 → EV-B0008-006`. Sui's preservation of old feeling and effort, unchanged `ボク`/touch response, and Hime's prince address qualify the peers' earlier claim that becoming a girl requires discarding princehood; love recognition and persistent boyish self-presentation coexist. |
-| `EDGE-0066` | `CAUSES` | `EV-B0009-002 → EV-B0009-003` (renewed encounter conditions only). The initial tofu-shop encounter and invitation precede Shizuka's return to observe Hime and request guest participation; they do not establish an accepted recruitment offer. |
-| `EDGE-0067` | `RECONTEXTUALIZES` | `EV-B0009-003 → EV-B0009-001`. Shizuka explicitly associates Hime's stage beauty with Mana and asks to try the act, turning Mana's abstract “other worlds” into an observed, chosen experiment. This does not make Hime a substitute Mana or prove performance quality. |
-| `EDGE-0068` | `CAUSES` | `EV-B0009-003 → EV-B0009-004` (voluntary return and contest conditions). The guest act and continued interest precede Shizuka's invited return and self-authored surname contest; they do not establish formal membership. |
-| `EDGE-0069` | `CAUSES` | `EV-B0009-004 → EV-B0009-005`. Shizuka's contest promise and accepted loss disclose her surname/family, which makes the Mana/Kuonji connections and grandfather's intervention actionable. The chain does not validate the Player's earlier membership declaration. |
-| `EDGE-0070` | `CAUSES` | `EV-B0009-005 → EV-B0009-006`. The grandfather's order and Shizuka's announced retirement create the appeal-live problem around which the group organizes practice and care. They do not make Coney's wealth motive legitimate or prove the live is the only possible response. |
-| `EDGE-0071` | `CAUSES` | `EV-B0009-006 → EV-B0009-007` (prepared appeal only). Coordinated practice and Shizuka's contribution make the Kuonji-stage appeal possible; the stage also depends on her separate request to her grandfather. |
-| `EDGE-0072` | `CAUSES` | `EV-B0009-007 → EV-B0009-008` (decision setting). The prepared live, group participation, and grandfather's stated test lead to his question and Shizuka's answer. The elided performance is one component, not an independently demonstrated causal monopoly. |
-| `EDGE-0073` | `RECONTEXTUALIZES` | `EV-B0009-008 → EV-B0009-001`. Shizuka's final account preserves Mana's experiential model but converts it into her own goal: friends and worlds outside the garden can become Kuonji's flesh and blood. Inspiration and self-authorship coexist. |
-| `EDGE-0074` | `RECONTEXTUALIZES` | `EV-B0009-008 → EV-B0009-005 + EV-B0009-007`. Mana's letter explains why the grandfather watched without immediately stopping the appeal; his insistence that acceptance is sincere prevents reducing permission to Mana's order. |
-| `EDGE-0075` | `RECONTEXTUALIZES` | `EV-B0009-008 → EV-B0001-004 + EV-B0002-005 + EV-B0004-002 + EV-B0006-006`. Mana's direct `ニコちゃん` address supplies explicit audience-layer confirmation for the accumulated Coney≈Nicole evidence. It does not create Player knowledge, an on-screen confession, or machine identity resolution. |
-| `EDGE-0076` | `CAUSES` | `EV-B0009-008 → EV-B0010-002` (broadcast opportunity only). Coney explicitly says her secret Kuonji stream produced the airport opportunity. The benefit does not retroactively authorize the stream. |
-| `EDGE-0077` | `CAUSES` | `EV-B0010-001 → EV-B0010-002` (encounter conditions only). Alessandra's self-directed search for Nanasta brings her into contact with its managers; their visual assumptions and scout method remain their actions, and neither is shown learning her Nicole target. |
-| `EDGE-0078` | `CAUSES` | `EV-B0010-002 → EV-B0010-003` (Coney's capture strategy only). The failed blunt airport pitch precedes Coney's decision to “secure” Alessandra through a rigged lottery. It does not cause Alessandra's Seven Sisters attachment or authorize the fraud. |
-| `EDGE-0079` | `CAUSES` | `EV-B0010-003 → EV-B0010-004` (meeting/disclosure setting). The staged invitation brings Alessandra into the group conversation where dissolution, fandom, recognition pressure, and the new offer emerge. It does not author her prior desire. |
-| `EDGE-0080` | `RECONTEXTUALIZES` | `EV-B0010-004 → EV-B0010-001 + EV-B0010-002`. Childhood fandom and language study disclose the labor behind the private Nicole target and show why an appearance-led scout gaze was incomplete. Later consent does not erase the earlier method refusal. |
-| `EDGE-0081` | `CAUSES` | `EV-B0010-004 → EV-B0010-005` (membership/rehearsal context only). Alessandra's entry creates the airport-live preparation and peer field in which touch and rivalry occur; entry does not authorize any specific intimacy, stream, or policing response. |
-| `EDGE-0082` | `CAUSES` | `EV-B0010-006 → EV-B0010-007` (observer inference only). Distress, private calling, luggage, and absence lead managers/peers to infer departure. The relation records their reasoning, not the truth of its conclusion. |
-| `EDGE-0083` | `CAUSES` | `EV-B0010-007 → EV-B0010-008` (public intervention only). The unverified departure narrative motivates the airport pursuit and forced public link. Sincere care does not validate surveillance or diagnosis. |
-| `EDGE-0084` | `RECONTEXTUALIZES` | `EV-B0010-009 → EV-B0010-006 + EV-B0010-007`. The cargo purpose refutes departure and narrows what the earlier observations establish. It does not explain the crying or prove that homesickness never existed in any form. |
-| `EDGE-0085` | `CAUSES` | `EV-B0010-008 → EV-B0010-009` (exchange and peer-recognition setting only). The public link makes apology and reciprocal welcome possible. It does not prevent a departure Alessandra never intended. |
-| `EDGE-0086` | `RECONTEXTUALIZES` | `EV-B0010-009 → EV-B0010-005`. Musubi's `おかえり` and Alessandra's `ただいま` show rivalry becoming guarded peer care without proving agreement about culture, touch, or the Player. |
-| `EDGE-0087` | `CAUSES` | `EV-B0010-009 → EV-B0010-010` (swimsuit/housing-comedy occasion). The retrieved package produces the authored Player responses and cohabitation proposal; it does not settle housing, guardianship, or professional boundaries. |
-| `EDGE-0088` | `CAUSES` | `EV-B0011-001 → EV-B0011-002` (wager setting only). Sawara's challenge and Coney's category interest produce the contest terms. Neither creates Kajika's or Shinju's membership assent. |
-| `EDGE-0089` | `CAUSES` | `EV-B0011-002 → EV-B0011-003` (Coney's pursuit strategy only). Shinju's successful voiding of the draw precedes Coney's attempt to reach the sisters through the fish shop. It does not justify interfering with work. |
-| `EDGE-0090` | `CAUSES` | `EV-B0011-003 → EV-B0011-004` (information-gathering strategy only). Shinju's explicit refusal leads Coney to stage hidden overhearing. The information gained does not authorize the method or convert the refusal. |
-| `EDGE-0091` | `CAUSES` | `EV-B0011-004 → EV-B0011-005` (Coney's test only). The sisters' care accounts and Shinju's qualified willingness lead Coney to impose a solo song. They do not establish that solo performance addresses Shinju's actual relational condition. |
-| `EDGE-0092` | `CAUSES` | `EV-B0011-005 → EV-B0011-006` (deliberation interval). Shinju's non-enjoyment and request for time create the later answer visit; they do not predict acceptance. |
-| `EDGE-0093` | `CAUSES` | `EV-B0011-006 → EV-B0011-007` (new-test proposal). Shinju's reasoned refusal and Sawara's recognition that the first test was solitary produce the sisters-together performance. The altered environment, not repetition of the same test, precedes qualified enjoyment. |
-| `EDGE-0094` | `RECONTEXTUALIZES` | `EV-B0011-007 → EV-B0011-004 + EV-B0011-005`. Relational enjoyment supports Sawara's togetherness insight while refuting any claim that the solo song had already disclosed hidden idol desire. It leaves Sawara's paternalism, Kajika's overbroad inference, and Shinju's accounting plan intact. |
-| `EDGE-0095` | `RECONTEXTUALIZES` | `EV-B0011-007 → EV-B0011-002 + EV-B0011-003`. Current entry changes the sisters' affiliation but does not retroactively authorize wager capture, shop disruption, or the earlier refusal. |
-| `EDGE-0096` | `CAUSES` | `EV-B0011-007 → EV-B0011-008` (new membership context). Welcome produces the immediate presentation discussion and allows Coney to frame the expanded roster as still insufficient. Membership does not supply costume consent or institutional completion. |
-| `EDGE-0097` | `CAUSES` | `EV-B0012-001 → EV-B0012-002` (rematch setting). The first unresolved loss and Ume's refusal of closure lead 4U to summon Nanasta again. They do not establish Nanasta's technical superiority or Emoco's private belief. |
-| `EDGE-0098` | `RECONTEXTUALIZES` | `EV-B0012-003 → EV-B0001-001 + WORLD-0002`. Coney's past-legend/present-rival distinction makes 4U a current counterexample to cultural finality without proving society-wide revival. |
-| `EDGE-0099` | `CAUSES` | `EV-B0012-003 → EV-B0013-001` (reconnaissance only). Recognition of 4U as a same-era rival motivates Nanasta's spying; it does not authorize intrusion or cause 4U's identity practices. |
-| `EDGE-0100` | `RECONTEXTUALIZES` | `EV-B0013-001 → EV-B0012-001 + EV-B0012-002`. Ume's Nicole-directed eternity doctrine supplies a more exact reason for repeated anti-idol confrontation while leaving its personal origin undisclosed until B0014. |
-| `EDGE-0101` | `RECONTEXTUALIZES` | `EV-B0013-002 → EV-B0009-008 + THREAD-0002`. Emoco's direct recognition extends audience-confirmed Coney/Nicole into 4U's knowledge field but still does not create Player knowledge or public confession. |
-| `EDGE-0102` | `CAUSES` | `EV-B0013-003 → EV-B0013-004` (private diagnostic encounter). Public disorder and Ume's unhappy playing create the context in which Shinju and Hina discuss the band's purpose. They do not cause the longer origin of Ume's distress. |
-| `EDGE-0103` | `RECONTEXTUALIZES` | `EV-B0013-004 → EV-B0013-001`. Hina's “not to defeat idols” statement converts Ume's claimed unit purpose into a contested member claim rather than 4U's settled institutional truth. |
-| `EDGE-0104` | `BEFORE` | `EV-B0014-001 → EV-B0014-002`. Emoco's early witnessing and instrument-shop relation precede Ume's Seven Sisters fandom. Exact calendar dates and interval remain unknown. |
-| `EDGE-0105` | `BEFORE` | `EV-B0014-002 → EV-B0014-003`. Idol-mediated social opening precedes Seven Sisters' dissolution, peer departure, and the founding request. Exact duration is unknown. |
-| `EDGE-0106` | `RECONTEXTUALIZES` | `EV-B0014-003 → EV-B0012-001 + EV-B0013-001 + EV-B0013-004`. The dissolution/abandonment account explains Ume's eternity demand and Nicole fixation as defense without legitimating band ownership or converting participant history into genre truth. |
-| `EDGE-0107` | `CAUSES` | `EV-B0014-003 → EV-B0015-001` (grievance content). The origin supplies the injury Ume later addresses to Coney; the public intrusion and possessive framing remain Ume's separate actions. |
-| `EDGE-0108` | `CAUSES` | `EV-B0015-001 → EV-B0015-002` (decision problem). Ume's public challenge requires Nanasta to decide whether it will answer; it does not predetermine acceptance. |
-| `EDGE-0109` | `CAUSES` | `EV-B0015-002 → EV-B0015-003`. Member-local deliberation produces the collective decision while preserving differentiated reasons. This is not a general governance rule beyond the event. |
-| `EDGE-0110` | `CAUSES` | `EV-B0015-003 → EV-B0016-001` (performance setting). Both groups' current decisions make the final encounter possible; they do not guarantee its outcome or validate every earlier challenge. |
-| `EDGE-0111` | `CAUSES` | `EV-B0016-001 → EV-B0016-002` (responsive address). Ume's repudiation of audience/music prompts Nanasta to return 4U's song and Haru to answer. The communal song does not erase the attack or establish technical judgment. |
-| `EDGE-0112` | `CAUSES` | `EV-B0016-002 → EV-B0016-003` (desire articulation conditions). Haru's finite-effect answer and question allow the bandmates' complicity and Ume's own desire to be stated. They do not alone cause recommitment by Emoco or Hina. |
-| `EDGE-0113` | `RECONTEXTUALIZES` | `EV-B0016-003 + EV-B0016-004 → EV-B0014-003 + EV-B0013-001`. Renewed mutual choice preserves 4U's real past pleasure while ending its anti-idol mission; Ume's no-forgiveness statement prevents the change from being mistaken for resolved Nicole accountability. |
-| `EDGE-0114` | `RECONTEXTUALIZES` | `EV-B0017-002 → EV-B0017-001`. Encounter revises KARAKURI's “fake Sisters” judgment without dissolving category difference. |
-| `EDGE-0115` | `CONSTRAINS` | `EV-B0017-003 → EV-B0017-002`. Recognition does not authorize Nanasta recruitment or idol labeling. |
-| `EDGE-0116` | `CAUSES` | `EV-B0018-001 → EV-B0018-002`. The official commission produces the ensemble's member-specific civic survey. |
-| `EDGE-0117` | `RECONTEXTUALIZES` | `EV-B0018-003 → EV-B0018-002`. The office as return address turns a list of attractions into an inhabited map. |
-| `EDGE-0118` | `RECONTEXTUALIZES` | `EV-B0019-001 → THREAD-0016`. Commercial success does not retroactively make withheld information consensual. |
-| `EDGE-0119` | `CAUSES` | `EV-B0019-002 → EV-B0019-003`. Alienation from the abstract brand makes the lost-child encounter a test of enacted relation. |
-| `EDGE-0120` | `RECONTEXTUALIZES` | `EV-B0019-003 → EV-B0019-002`. Complementary care, not imitation, supplies the supported SiSH identity. |
-| `EDGE-0121` | `CAUSES` | `EV-B0020-001 → EV-B0020-002`. Susu's zero-sum family belief makes the letter and remembered scent decisive counterevidence. |
-| `EDGE-0122` | `CONSTRAINS` | `EV-B0020-002 → REL-0071`. Beneficial disclosure does not erase Musubi's privacy breach. |
-| `EDGE-0123` | `RECONTEXTUALIZES` | `EV-B0020-003 → THREAD-0014`. Reversed care shows eldest-sister/adult competence is compatible with dependency. |
-| `EDGE-0124` | `CAUSES` | `EV-B0021-001 → EV-B0021-002`. The empty-victory account makes ordinary named hospitality an alternative source of recognition. |
-| `EDGE-0125` | `RECONTEXTUALIZES` | `EV-B0021-003 → EV-B0021-001`. Resource-rich monitoring locates perfect synchronization inside an apparatus. |
-| `EDGE-0126` | `CAUSES` | `EV-B0021-003 → EV-B0022-001`. Joint practice and the returning mandate create the material exploited by distorted reporting. |
-| `EDGE-0127` | `CAUSES` | `EV-B0022-001 → EV-B0022-002`. Withdrawal pressure elicits the origin history needed to understand why closure feels safe. |
-| `EDGE-0128` | `RECONTEXTUALIZES` | `EV-B0022-002 → EV-B0017-001`. Presented two-in-one authenticity becomes both imposed production form and appropriated survival identity. |
-| `EDGE-0129` | `CAUSES` | `EV-B0022-002 → EV-B0022-003`. Knowledge of the double history enables Nanasta to oppose withdrawal without demanding identity repudiation. |
-| `EDGE-0130` | `CAUSES` | `EV-B0022-003 → EV-B0023-001`. Relation offered without conversion helps the twins distinguish inherited strings from chosen ties. |
-| `EDGE-0131` | `CAUSES` | `EV-B0023-001 → EV-B0023-002`. Cutting the imposed purpose makes solo self-presentation and renewed joint song possible. |
-| `EDGE-0132` | `RECONTEXTUALIZES` | `EV-B0023-002 → EV-B0021-002`. The separate bowls anticipate public individuation without requiring separation. |
-| `EDGE-0133` | `CONSTRAINS` | `EV-B0023-003 → EV-B0023-002`. MVA success does not become the moral proof of personhood. |
-| `EDGE-0134` | `CAUSES` | `EV-B0023-002 → EV-B0023-003`. Public individuation enables an award and cross-voting to be received outside the old empty-victory mandate. |
-| `EDGE-0135` | `CAUSES` | `EV-B0024-001 → EV-B0024-002`. Shared work prepares domestic participation and preserved individual places. |
-| `EDGE-0136` | `RECONTEXTUALIZES` | `EV-B0024-002 → EV-B0023-002`. Separate bodies and possessions make the festival proposition ordinary and repeatable. |
-| `EDGE-0137` | `RECONTEXTUALIZES` | `EV-B0024-003 → THREAD-0018`. “See you tomorrow” supplies a finite renewable future rather than closure through endless victory. |
-| `EDGE-0138` | `CAUSES` | `EV-B0025-001 → EV-B0025-002`. The fixed-camera commission exposes schedule and room constraints, producing the relocation decision; success does not make those constraints disappear. |
-| `EDGE-0139` | `RECONTEXTUALIZES` | `EV-B0025-003 → EV-B0025-001`. Distributed completion shows that institutional continuity need not equal simultaneous visible presence. |
-| `EDGE-0140` | `CAUSES` | `EV-B0026-001 → EV-B0026-002`. Assigned drama roles and repeated takes create the labor situation in which Haru strains and Rona supports her. |
-| `EDGE-0141` | `RECONTEXTUALIZES` | `EV-B0026-003 → EV-B0026-001`. The accepted “natural” image is disclosed as an artifact of accumulated rehearsal, peer care, and production machinery. |
-| `EDGE-0142` | `CAUSES` | `EV-B0027-001 → EV-B0027-002`. Separate opportunities turn feared dissolution into actual differentiated work and practice. |
-| `EDGE-0143` | `RECONTEXTUALIZES` | `EV-B0027-003 → EV-B0027-001`. Recombination makes solo work unit intelligence rather than proof of separation, without guaranteeing all future schedules. |
-| `EDGE-0144` | `CAUSES` | `EV-B0028-001 → EV-B0028-002`. Musubi's collapse creates the immediate solo-work demand placed on Susu. |
-| `EDGE-0145` | `RECONTEXTUALIZES` | `EV-B0028-003 → EV-B0028-002`. Successful substitution for one task becomes compatible with insisting that the person remains nonreplaceable. |
-| `EDGE-0146` | `CAUSES` | `EV-B0029-001 → EV-B0029-002`. The compulsory renewal demand initiates the group's failed novelty search. |
-| `EDGE-0147` | `RECONTEXTUALIZES` | `EV-B0029-003 → EV-B0029-001`. The resulting second form comes from ordinary relation and weather-bound continuation, not imposed difference for its own sake. |
-| `EDGE-0148` | `CAUSES` | `EV-B0030-001 → EV-B0030-002`. The romance-triangle rehearsal makes Haru and Kajika examine the relation the template misdescribes. |
-| `EDGE-0149` | `RECONTEXTUALIZES` | `EV-B0030-003 → EV-B0030-001`. Revision lets friendship carry the drama without resolving friendship itself as heterosexual rivalry or canonical romance. |
-| `EDGE-0150` | `CAUSES` | `EV-B0031-001 → EV-B0031-002`. Repeated pressure fails; Kyoko's stopping is the condition under which Idag approaches. |
-| `EDGE-0151` | `CONSTRAINS` | `EV-B0031-003 → EV-B0031-002`. Voluntary approach does not authorize the separate use of secret cameras. |
-| `EDGE-0152` | `CAUSES` | `EV-B0032-001 → EV-B0032-002`. The partial-call interpretation forces Queen of Purple to articulate whether relation can survive possible exit. |
-| `EDGE-0153` | `RECONTEXTUALIZES` | `EV-B0032-003 → EV-B0032-001`. The revealed music-shop closure refutes the romance narrative while preserving the band's reasoning about non-possessive loyalty. |
-| `EDGE-0154` | `CAUSES` | `EV-B0033-001 → EV-B0033-002`. Treating access as a friendliness defect produces techniques that strain the relation they are meant to improve. |
-| `EDGE-0155` | `RECONTEXTUALIZES` | `EV-B0033-003 → EV-B0033-001`. Hina's reading of private care withdraws the premise that public smoothness is required for friendship. |
-| `EDGE-0156` | `CAUSES` | `EV-B0034-001 → EV-B0034-002`. The day apart creates distinct routes through which private knowledge can form. |
-| `EDGE-0157` | `RECONTEXTUALIZES` | `EV-B0034-003 → EV-B0034-001`. Renewed contact makes privacy compatible with synchronization rather than evidence of abandonment. |
-| `EDGE-0158` | `CAUSES` | `EV-B0035-001 → EV-B0035-002`. The failed zero-sum duo creates the repair problem answered by distributed care and recovered collaboration. |
-| `EDGE-0159` | `RECONTEXTUALIZES` | `EV-B0035-003 → EV-B0035-001`. Passing after a second loss separates unit viability from victory and possession of the Player. |
-| `EDGE-0160` | `RECOUNTS` | `EV-B0036-001 → EV-B0001-001`. B0036 presents an earlier Seven Sisters interval after the referenced `SEVENTH HAVEN` work and before dissolution; exact placement relative to the last-live recording remains unresolved. |
-| `EDGE-0161` | `CAUSES` | `EV-B0036-001 → EV-B0036-002`. The explicit smile commission turns Sakura's inability into a production failure and source of guilt. |
-| `EDGE-0162` | `CONSTRAINS` | `EV-B0036-003 → EV-B0036-002`. Choice, testimony, and a completed live do not establish an explicit smile, cure, or endorsement of the metric. |
-| `EDGE-0163` | `CAUSES` | `EV-B0037-001 → EV-B0037-002`. Chizuru's coerced position motivates the four-person investigation and rescue effort. |
-| `EDGE-0164` | `CONSTRAINS` | `EV-B0037-003 → EV-B0037-002`. Successful exit and CASQUETTE'S formation do not retroactively authorize invasive access. |
-| `EDGE-0165` | `CAUSES` | `EV-B0038-001 → EV-B0038-002`. The formation's substitution burden isolates Tomoe and helps produce the unsafe rushed response when weather threatens the live. |
-| `EDGE-0166` | `RECONTEXTUALIZES` | `EV-B0038-003 → EV-B0038-001`. Shared mud and chosen leadership revise the smile concept toward heterogeneous persistence without proving permanent safety. |
-| `EDGE-0167` | `CAUSES` | `EV-B0039-001 → EV-B0039-002`. The commission and insufficiency of borrowed language initiate Kazumi's situated interviews. |
-| `EDGE-0168` | `CONSTRAINS` | `EV-B0039-003 → EV-B0039-002`. An ambiguous heartbeat and accepted song do not supply the universal definition the inquiry failed to find. |
-| `EDGE-0169` | `CAUSES` | `EV-B0040-001 → EV-B0040-002`. Sponsorship retaliation produces the isolation to which Jeda's friends answer materially. |
-| `EDGE-0170` | `RECONTEXTUALIZES` | `EV-B0040-003 → EV-B0040-001`. The TANIMACHI live relocates stage possibility outside Royal Medix without erasing its coercive power or proving durable reform. |
-| `EDGE-0171` | `CAUSES` | `EV-B0041-001 → EV-B0041-002`. Accidental possession creates the productive work and bodily danger that end when the spirit leaves Saori. |
-| `EDGE-0172` | `RECONTEXTUALIZES` | `EV-B0041-003 → EV-B0041-002`. Accompaniment without continued possession offers a less substitutive relation, while the second spirit recurrence keeps safety and access unresolved. |
-| `EDGE-0173` | `CAUSES` | `EV-B0042-001 → EV-B0042-002`. Nero's exclusive-successor claim is enacted by taking Nanastar's arena, broadcast, and live rather than tested on neutral terms. |
-| `EDGE-0174` | `RECONTEXTUALIZES` | `EV-B0042-003 → EV-B0042-001`. Copied signs clarify “succession” as appropriation of legible form; they do not prove the copied relation or audience history has transferred. |
-| `EDGE-0175` | `CAUSES` | `EV-B0042-002 → EV-B0043-001`. Defeat and channel capture create the investigation and make Rona's distinction between inheritance and imitation immediately consequential. |
-| `EDGE-0176` | `RECONTEXTUALIZES` | `EV-B0043-002 → EV-B0042-003`. AXiS's rescue narrative shows that capture includes ownership of the causal account of its own imposed substitution, not only copied signs. |
-| `EDGE-0177` | `CAUSES` | `EV-B0043-003 → EV-B0044-001`. The renewed hijack and curse claim widen Nanastar's response while AXiS moves into members' ordinary relational environments. |
-| `EDGE-0178` | `RECONTEXTUALIZES` | `EV-B0044-003 → EV-B0044-002`. Dr.END's producer role and Dr. Serge lineage reveal an authority layer beyond the visible coalition while leaving the exact authorship hierarchy unresolved at this boundary. |
-| `EDGE-0179` | `CAUSES` | `EV-B0044-001 + EV-B0044-002 → EV-B0045-001`. Relational encirclement and coordinated member roles enable the six-zone verdict to appear socially comprehensive. |
-| `EDGE-0180` | `RECONTEXTUALIZES` | `EV-B0045-002 → EV-B0042-002`. Recognizing infrastructure revises the opening defeat from a six-performer victory into a system-level seizure without denying their agency. |
-| `EDGE-0181` | `CAUSES` | `EV-B0045-001 + EV-B0045-003 → EV-B0046-001`. Captured public choice and the failure of reassurance lead Haru to use surveillance itself as the condition of a counterplan. |
-| `EDGE-0182` | `CAUSES` | `EV-B0046-002 → EV-B0046-003`. The information-poor alliance and puppet accusation become the frame through which Nanastar's refusal is circulated. |
-| `EDGE-0183` | `CAUSES` | `EV-B0046-003 → EV-B0047-001`. Media conversion supplies the apparent symmetry required for spectators to judge copied groups as exchangeable. |
-| `EDGE-0184` | `RECONTEXTUALIZES` | `EV-B0047-002 → EV-B0005-003 + EV-B0005-005`. Hime's offer repeats solitary substitution at institutional scale; earlier household redistribution makes the relapse visible rather than proving care itself false. |
-| `EDGE-0185` | `RECONTEXTUALIZES` | `EV-B0047-003 → EV-B0046-002`. Coney's self-question accepts the puppet charge as a live ethical test while refusing to make Dr.END's accusation a complete verdict. |
-| `EDGE-0186` | `RECONTEXTUALIZES` | `EV-B0048-001 → EV-B0044-002 + EV-B0046-002`. The Manager's aid without debt supplies a direct counterexample to Nero's use of rescue and selective disclosure as claims over another person's action. |
-| `EDGE-0187` | `RECONTEXTUALIZES` | `EV-B0048-002 → EV-B0044-002`. Sabina's transactional model specifies how individually tailored attachments can form an effective coalition without mutual security. |
-| `EDGE-0188` | `RECONTEXTUALIZES` | `EV-B0048-003 → EV-B0044-003`. Nero's showrunner claim and sister-related stake reveal that Dr.END's rivalry sits inside a more personal but still coercive authored design. |
-| `EDGE-0189` | `RECONTEXTUALIZES` | `EV-B0049-001 → EV-B0049-002`. Susu's relation across defeat supplies a lived counterexample to Nero's claim that the field must divide winners from disposable losers. |
-| `EDGE-0190` | `CONSTRAINS` | `EV-B0049-003 → EV-B0044-002`. Distinct member histories explain recruitment leverage but neither absolve later harms nor make the six one motive. |
-| `EDGE-0191` | `RECONTEXTUALIZES` | `EV-B0050-001 → EV-B0049-002`. Vulnerable bodies and Haru's exhaustion expose the human cost excluded by the war ontology. |
-| `EDGE-0192` | `RECONTEXTUALIZES` | `EV-B0050-003 → EV-B0044-001`. Sui's river rescue demonstrates that need can create an obligation before the imposed enemy category is accepted. |
-| `EDGE-0193` | `CAUSES` | `EV-B0051-001 → EV-B0051-003` (Aguri's assigned role only). Aguri's fear and recruitment history make her usable within Nero's endgame; they do not exhaust her later choice to stay. |
-| `EDGE-0194` | `RECONTEXTUALIZES` | `EV-B0051-002 → EV-B0049-002`. Seneca's selective responsibility and Kajika's bounded protection show two responses to injury that do not require accepting Nero's total war ontology. |
-| `EDGE-0195` | `RECONTEXTUALIZES` | `EV-B0052-001 → EV-B0051-001`. Aguri's remembered ledge encounter shows why an assigned AXiS function could also be experienced as life-preserving necessity, while the recovered plan exposes the information withheld from the other four members. |
-| `EDGE-0196` | `RECONTEXTUALIZES` | `EV-B0052-002 → EV-B0044-002 + EV-B0051-001`. Divergent departures and Aguri's remaining choice defeat both a fused-coalition account and a simple absence-of-agency account. |
-| `EDGE-0197` | `RECONTEXTUALIZES` | `EV-B0052-003 → EV-B0043-001`. Rona's inheritance answer develops her earlier distinction into a collective refusal of reputation warfare. |
-| `EDGE-0198` | `CAUSES` | `EV-B0052-003 + EV-B0053-001 → EV-B0053-002`. Refusal of the imposed contest and Haru/Coney's transfer of authorship create the conditions for member-specific return decisions. |
-| `EDGE-0199` | `CAUSES` | `EV-B0053-002 → EV-B0053-003`. Differentiated reasons, rather than a single innocent premise, compose the group's authored live. |
-| `EDGE-0200` | `RECONTEXTUALIZES` | `EV-B0054-001 → EV-B0048-003`. Investor disposability reveals that Nero's showrunner authority was real downward and constrained upward. |
-| `EDGE-0201` | `CAUSES` | `EV-B0053-003 + EV-B0054-002 → EV-B0054-003`. The members' distributed decision and Coney's enabling sabotage make the audience address materially possible without making Coney its sole author. |
-| `EDGE-0202` | `CAUSES` | `EV-B0054-003 → EV-B0054-004`. The live's address activates workers, autonomous rivals, and audiences as relays; the blue beacon is emergent rather than a fully specified prior plan. |
-| `EDGE-0203` | `RECONTEXTUALIZES` | `EV-B0054-005 → EV-B0049-002 + EV-B0048-003`. Nero's crisis and survival expose the body consumed by her war/showrunner model, while Dr.END's protective lie preserves rather than settles accountability. |
-| `EDGE-0204` | `RECONTEXTUALIZES` | `EV-B0054-006 → EV-B0042-001 + EV-B0044-002`. Separate post-contract futures and the sister's recognition defeat exclusive succession and fused coalition as final ontologies without erasing the attack's consequences. |
-| `EDGE-0205` | `CAUSES` | `EV-B0055-001 → EV-B0055-002` (camera jurisdiction only). Mana's representational project creates the frame Nicole redirects; it does not cause or authorize the refused photograph exposure. |
-| `EDGE-0206` | `CAUSES` | `EV-B0056-001 → EV-B0056-002` (entry channel only). Rui's radio program gives Nicole and Memoru an audience channel for the prank; Rui's public labor does not cause their decision. |
-| `EDGE-0207` | `CAUSES` | `EV-B0057-001 → EV-B0057-002` (smile exercise only). Failed compelled display prompts the embodied intervention; the eventual smile does not validate the preceding extraction. |
-| `EDGE-0208` | `RECONTEXTUALIZES` | `EV-B0058-001 → EV-B0055-001`. Memoru's explicit account of sales mode shows that the birthday video's public/backstage contrasts concern plural authored modes rather than a simple false/true binary. |
-| `EDGE-0209` | `CAUSES` | `EV-B0058-001 → EV-B0058-002`. The fan-club production creates the contested representational jurisdiction; Memoru's commercial purpose does not authorize Nicole's substitute plan. |
-| `EDGE-0210` | `CAUSES` | `EV-B0059-001 → EV-B0059-002` (staged intervention only). Kurt's frozen purchase prompts Nicole's escalation; it neither requires the fake robbery nor makes its risk consensual. |
-| `EDGE-0211` | `RECONTEXTUALIZES` | `EV-B0060-001 → EV-B0055-001 + EV-B0058-001`. The members' self-authored game speculation shows that commercial translation can be appropriated as play without becoming unmediated selfhood. |
-| `EDGE-0212` | `BEFORE` | `EV-B0060-002 → EV-B0060-001`. Mito explicitly recounts the Nicole/Mito game as childhood history before the active Seven Sisters dressing-room interval; exact dates and duration remain unknown. |
-| `EDGE-0213` | `RECONTEXTUALIZES` | `EV-B0060-002 → EV-B0001-001`. The childhood exchange supplies a jointly authored antecedent for the later Seven Sisters smile/beginning language without proving a sole or direct founding cause. |
-| `EDGE-0214` | `RECONTEXTUALIZES` | `EV-B0060-003 → EV-B0060-002`. Nicole's adult deflection and Mito's bounded address convert a possible origin myth into a partial memory offered for future relation. |
-| `EDGE-0215` | `OVERLAPS` | `EV-B0055-001 + EV-B0056-001 + EV-B0057-001 + EV-B0058-001 + EV-B0059-001 ↔ EV-B0060-001`. All are presented as active Seven Sisters backstage intervals; their exact internal order and relation to the final live remain unknown. |
-| `EDGE-0216` | `RECONTEXTUALIZES` | `EV-B0055-001`–`EV-B0060-003 → EV-B0054-002 + EV-B0054-006`. The earlier collaborative group interior enlarges what Coney's later Nicole disclosure carries without replacing the accumulated Coney identity or resolving later accountability. |
-| `EDGE-0217` | `CAUSES` | `EV-B0061-001 → EV-B0062-002`. The scale and partner network demonstrated at the reception create the obligations and leverage Sadamoto later describes; individual offers do not exhaust the system. |
-| `EDGE-0218` | `RECONTEXTUALIZES` | `EV-B0061-002 → EV-B0061-001`. Ito's small home shows that bounded exclusion can protect person-specific relation; it does not make large-scale work intrinsically false. |
-| `EDGE-0219` | `CAUSES` | `EV-B0061-004 → EV-B0062-001`. Ito's collapse produces the hospital diagnosis and Mito's concealment response. |
-| `EDGE-0220` | `RECONTEXTUALIZES` | `EV-B0061-003 → EV-B0062-003`. Mito's maternal memory supplies the wound beneath her refusal of market-ready love without validating the producer's authority or the mother's claimed motive. |
-| `EDGE-0221` | `CAUSES` | `EV-B0062-001 + EV-B0062-002 → EV-B0062-003`. Imminent loss and captured group obligation create the crisis in which Mito tries to reject every competing relation. |
-| `EDGE-0222` | `RECONTEXTUALIZES` | `EV-B0062-003 → EV-B0057-001 + EV-B0060-002`. Nicole's permission to choose Ito revises her earlier tendency to convert intimacy into direction and gives the jointly authored childhood ideal a non-possessive practice. It does not erase earlier breaches. |
-| `EDGE-0223` | `CAUSES` | `EV-B0062-004 → EV-B0062-006`. The membership loophole creates the legal route Mito chooses; it does not make resignation freely desirable absent the surrounding coercion. |
-| `EDGE-0224` | `RECONTEXTUALIZES` | `EV-B0062-006 → EV-B0061-001`. The members' rejection of a five-person container exposes the difference between corporate brand continuity and their non-substitutable relation. |
-| `EDGE-0225` | `RECOUNTS` | `EV-B0063-001 → earlier Seven Sisters formation intervals`. The installment's recruiting, first-live, and Sky Dome recollections precede the dated Christmas crisis, but their complete dates/order are not supplied. |
-| `EDGE-0226` | `BEFORE` | `EV-B0063-002 → EV-B0063-007`. Native cards establish `A.D.2031.12.24` before `A.D.2032.07.07`; the edge does not total-order every embedded memory. |
-| `EDGE-0227` | `RECONTEXTUALIZES` | `EV-B0063-003 → EV-B0062-002`. The second-cook confession makes the parable a guilty participant's interested theory rather than omniscient institutional law. |
-| `EDGE-0228` | `RECONTEXTUALIZES` | `EV-B0063-004 → EV-B0062-005`. Memoru, Kurt, Rui, Mana, and Nicole convert allegedly cursed or insufficient traits into bounded accompaniment without claiming total rescue. |
-| `EDGE-0229` | `CAUSES` | `EV-B0063-005 → EV-B0063-006`. Ito's explicit request and enforced separation create Mito's chosen reason to return; they do not cause Ito's death or erase the door's coercion. |
-| `EDGE-0230` | `RECONTEXTUALIZES` | `EV-B0063-006 → EV-B0061-001 + EV-B0062-004`. Mito's delegated performance appropriates professional form for Ito's wish without establishing a general corporate right to hidden grief. |
-| `EDGE-0231` | `CAUSES` | `EV-B0062-003 + EV-B0063-005 → EV-B0063-008`. Nicole's and Ito's permissions make chosen movement possible; they do not fully determine Mito's journey or destination. |
-| `EDGE-0232` | `RECONTEXTUALIZES` | `EV-B0063-007 → EV-B0001-001`. The previously viewed “last live” is now natively dated and grounded in a chosen dissolution process rather than an unspecified catastrophe, while exact correspondence of every recorded shot remains bounded. |
-| `EDGE-0233` | `RECONTEXTUALIZES` | `EV-B0063-007 → EV-B0062-006`. July dissolution shows Mito's Christmas resignation was not used to preserve an immortal five-person product; the six author the organizational ending together. |
-| `EDGE-0234` | `RECONTEXTUALIZES` | `EV-B0063-008 → EV-B0061-003`. Mito leaves with only approximate knowledge of love, showing that action and address no longer require the complete definition the producer demanded. |
-| `EDGE-0235` | `RECOUNTS` | `EV-B0064-001 → an earlier SOL debut-stage interval`. The attached movie precedes the 2043 domestic/school frame but supplies no exact date. |
-| `EDGE-0236` | `CAUSES` | `EV-B0064-002 → EV-B0065-001`. Momoka's offered vacancy creates the decision SOL accepts; her observation does not itself cause their concealed problem. |
-| `EDGE-0237` | `RECONTEXTUALIZES` | `EV-B0065-001 → EV-B0065-002`. Tasha's claim that present practice can change a name exposes Manon's inability to allow her own past and role meanings to change. |
-| `EDGE-0238` | `REVEALS` | `EV-B0065-003 → EV-B0066-001`. The golden visitor's identity and work are disclosed as Rui/Himemiya Sol; this does not erase either presented name. |
-| `EDGE-0239` | `CAUSES` | `EV-B0066-002 + EV-B0065-002 → EV-B0066-003`. Concealed grief/history and Manon's comparison meet in rehearsal discipline and accidental injury; neither factor alone is treated as total cause. |
-| `EDGE-0240` | `RECONTEXTUALIZES` | `EV-B0067-001 → EV-B0066-002`. The 2036 letter exposes the return-centered grief beneath Momoka's present concealment and Shinju's goodbye demand. |
-| `EDGE-0241` | `CAUSES` | `EV-B0066-003 → EV-B0067-002`. Shinju's injury creates the three-versus-four decision, while false unanimity arises from additional silence. |
-| `EDGE-0242` | `CAUSES` | `EV-B0067-002 → EV-B0067-003`. The undisclosed hierarchy and cancellation conflict enter the trial live; the failure does not prove Manon's essence verdict. |
-| `EDGE-0243` | `RECONTEXTUALIZES` | `EV-B0068-001 → EV-B0067-001`. Momoka recognizes that preserved waiting and answer-distance can repeat abandonment even when intended as respect. |
-| `EDGE-0244` | `ENABLES` | `EV-B0068-001 + EV-B0068-002 → EV-B0068-003`. Search, disclosure, and companion witness create conditions under which Rui's care can return Manon to a first-person choice. |
-| `EDGE-0245` | `RECONTEXTUALIZES` | `EV-B0068-003 → EV-B0067-003`. Haru's spell and Rui's self-account turn the discarded wand from failed conversion device into recoverable relational memory. |
-| `EDGE-0246` | `CAUSES` | `EV-B0068-001 + EV-B0068-003 → EV-B0069-001`. The search and return make pair-specific disclosure possible; they do not predetermine renewed group membership. |
-| `EDGE-0247` | `RECONTEXTUALIZES` | `EV-B0069-001 → EV-B0064-001`. “Four together” becomes renewed present choice among changing people rather than proof of permanent fused identity. |
-| `EDGE-0248` | `ENABLES_WITH_LIMIT` | `EV-B0069-002 → EV-B0069-004`. Momoka's retained slot makes festival performance possible while remaining a consequential nondisclosure rather than a general governance model. |
-| `EDGE-0249` | `TESTS` | `EV-B0069-003 → WORLD-0020`. Tasha's accepted refusal supplies local evidence that one Rui offer preserves agency; it cannot audit every placement. |
-| `EDGE-0250` | `RECONTEXTUALIZES` | `EV-B0069-003 → REV-0018 + REV-0028`. Irreplaceability is shown compatible with possible future departure; non-substitution does not imply captivity. |
-| `EDGE-0251` | `RECONTEXTUALIZES` | `EV-B0069-004 → EV-B0065-001`. SOL overwrites the criminal name association through warmth and chosen group practice rather than a rename or exclusivity claim. |
-| `EDGE-0252` | `AFTER` | `EV-B0069-005 → EV-B0069-001`. Coney's depicted arrival follows Momoka's ability to accept non-return; arrival does not cause the release. |
-| `EDGE-0253` | `RECONTEXTUALIZES` | `EV-B0069-005 → EV-B0001-004 + EV-B0054-003`. Coney and Nicole remain valid identities, but neither has total jurisdiction over the later ordinary person. |
-| `EDGE-0254` | `RECONTEXTUALIZES` | `EV-B0069-004 → EV-B0030-001 + EV-B0036-003`. Idol role becomes one practice through which a person may offer warmth without guaranteeing emotion or replacing ordinary selfhood. |
-| `EDGE-0255` | `RECONTEXTUALIZES` | `EV-B0068-003 + EV-B0069-004 → EV-B0063-008`. Memory and love become sufficient for open movement without complete definition; Episode 5.0 makes that capacity explicitly transmissible to a later generation. |
-| `EDGE-0256` | `AFTER` | `EV-B0054-006 → EV-B0070-001`. Episode 6.0 explicitly calls the AXiS live “last year” and follows a tour; no exact calendar year is supplied. |
-| `EDGE-0257` | `MOTIVATES` | `EV-B0070-001 → EV-B0070-003`. Distributed success and managerial overload motivate shared-governance desire. |
-| `EDGE-0258` | `SCALES` | `EV-B0070-003 → EV-B0071-002`. The Rainbow offer turns handmade governance into a global-production test. |
-| `EDGE-0259` | `EXPOSES` | `EV-B0070-002 + EV-B0071-002 → EV-B0072-001`. Public/private vulnerability supplies partnership leverage. |
-| `EDGE-0260` | `ENABLES` | `WORLD-0022 + Nanasta legal/document gaps → EV-B0072-002`. Distributed power converts real fragility into manufactured scarcity. |
-| `EDGE-0261` | `CONSTRAINS` | `EV-B0072-002 → EV-B0072-003`. Lost venue/work narrows the partnership choice without eliminating all voiced alternatives. |
-| `EDGE-0262` | `ENABLES` | `EV-B0072-003 → EV-B0073-001`. Partnership transfers sufficient control to impose the competition and separate the Player. |
-| `EDGE-0263` | `PRODUCES` | `EV-B0073-001 → EV-B0073-003`. Numerical scarcity and peer enforcement create the conditions for Natsumi's assault and exit. |
-| `EDGE-0264` | `REVISES` | `EV-B0073-003 → Haru's Coney-derived maxim`. Unequal worlds remove automatic authority without proving Haru's own truth false. |
-| `EDGE-0265` | `FRACTURES` | `EV-B0073-004 → EV-B0074-001`. Memorial exploitation makes Hime distinguish group joy from vocation and consider departure. |
-| `EDGE-0266` | `ESCALATES` | `EV-B0074-002 → EV-B0074-003`. Explicit ownership, surveillance, and threats precipitate the group's separation. |
-| `EDGE-0267` | `PRESERVES_ROUTE_FOR` | `EV-B0074-003 → EV-B0075-003`. Susu's chosen presence makes return possible without compelling it. |
-| `EDGE-0268` | `REVISES` | `EV-B0074-004 → Player adult responsibility`. Sadamoto returns desire and accountable action to the adult rather than treating delegated choice as innocence. |
-| `EDGE-0269` | `ENABLES` | `EV-B0075-001 → Hime/Sui immediate return`. Accompaniment permits action before a complete vocation answer. |
-| `EDGE-0270` | `REVISES` | `EV-B0075-002 → Harumi sister care`. Reciprocal disclosure replaces benevolent substitution with time-bounded choice. |
-| `EDGE-0271` | `ADVANCES` | `EV-B0075-002 → WORLD-0024`. Momoka's stated desire to manage anticipates distributed post-crisis infrastructure. |
-| `EDGE-0272` | `ENABLES` | `EV-B0074-003 → EV-B0075-003`. Susu's distinction between next action and total future enables Sumire's return. |
-| `EDGE-0273` | `REVISES` | `Nero AXiS history + EV-B0075-004 → Haru testimony`. A former antagonist distinguishes truth-for-self from authority over reception. |
-| `EDGE-0274` | `RECONTEXTUALIZES` | `EV-B0075-004 → Musubi watcher role`. Shared uncertainty replaces detached correctness as a basis for action. |
-| `EDGE-0275` | `AGGREGATES_WITHOUT_MERGING` | `EV-B0075-001 + 002 + 003 + 004 → EV-B0075-005`. Distinct motives produce one immediate live commitment while preserving later departure. |
-| `EDGE-0276` | `INTERRUPTS` | `EV-B0075-005 → EV-B0076-001`. Abduction converts ideological/contractual capture into direct physical control. |
-| `EDGE-0277` | `ENABLES` | `WORLD-0003/0004 + EV-B0076-002 → rescue route`. The keepsake HoloCom becomes usable infrastructure only when living actors answer and trace it. |
-| `EDGE-0278` | `CAUSES` | `eleven-member refusal → EV-B0076-003`. Refusal makes the forced track visibly incompatible with the performers' state. |
-| `EDGE-0279` | `ENABLES` | `worker track cutoff → Musubi public address in EV-B0076-003`. Candid speech remains real because production machinery can be stopped. |
-| `EDGE-0280` | `DISTRIBUTES_CAUSATION` | `Sadamoto + Sand Mountain + Nero + staff + 4U + KARAKURI + fans + Nicole + Mana → EV-B0076-004`. No single rescuer owns Haru's arrival or the broadcast's survival. |
-| `EDGE-0281` | `CONSTRAINED_CHOICE` | `Haru injury + manager objection + Haru insistence → EV-B0076-004`. Authorship is established while bodily cost and safeguarding tension remain. |
-| `EDGE-0282` | `ENABLES_WITHOUT_AUTHORING` | `Mana/Misonoo counterpower → EV-B0076-005`. Older capital protects aftermath without becoming the source of the members' answer. |
-| `EDGE-0283` | `INSTITUTIONALIZES` | `EV-B0076-003 + 004 → EV-B0076-005`. Emergency distributed refusal becomes an incomplete ordinary program of more managers, teaching, study, and trusted alliance. |
-| `EDGE-0284` | `CAUSES` | `director's film-face assignment + viral clip → EV-B0077-002`. Public contradiction creates Kyoko's professional fear; no actual commercial harm follows as fact. |
-| `EDGE-0285` | `MISADDRESSES` | `fan devotion + generic reassurance → Kyoko's stated fear`. Affection answers continued lovability without resolving responsibility for entrusted film work. |
-| `EDGE-0286` | `MOTIVATES_REVISION` | `Ferb's unease after withdrawal → EV-B0077-003`. Respect for competence remains valid but no longer justifies complete absence. |
-| `EDGE-0287` | `ENABLES_WITHOUT_AUTHORING` | `Ferb's specific interpretation + scene-partner labor → EV-B0077-004`. Kyoko retains selection and performance authorship. |
-| `EDGE-0288` | `RECONTEXTUALIZES` | `EV-B0077-004 → EV-B0077-001`. The assassin's cold perfection becomes a history of effort and pride rather than a mold requiring Kyoko's contradictions to disappear. |
-| `EDGE-0289` | `VIOLATES_BOUNDARY` | `Sumire's notebook reading → EV-B0078-001`. Intimate knowledge is acquired without permission; later closeness cannot retroactively authorize access. |
-| `EDGE-0290` | `ENABLES` | `shared storm referent → EV-B0078-002`. One common object permits connection without identical sensibility or transparent mutual knowledge. |
-| `EDGE-0291` | `REVEALS` | `mutual post-conversation misreading → Sumire/Kazumi epistemic limit`. Each mistakes difference for rejection, motivating further work without proving symmetry of interior state. |
-| `EDGE-0292` | `MOTIVATES` | `producer's expected-failure statement + Player's named refusal route → EV-B0078-003`. Knowledge of the intended stereotype grounds the pair's decision to contest it. |
-| `EDGE-0293` | `ENABLES` | `incremental practice + reserved final-stage plan → EV-B0078-004`. Constructed coordination makes reversal possible without revealing natural compatibility. |
-| `EDGE-0294` | `RECONTEXTUALIZES` | `chosen high-five + umbrella offer → EV-B0078-001`. Later relation appropriates received form and offers bounded proximity while leaving the original privacy breach attributable. |
-| `EDGE-0295` | `CONSTRAINS` | `lost umbrella + pride + severe weather → EV-B0079-001`. A failed independent plan narrows Shirayuki's safe route and makes shared shelter materially consequential. |
-| `EDGE-0296` | `REVEALS` | `Haru's visible silence + prior “fine” claim → EV-B0079-002`. Shirayuki acquires evidence of disappointment without gaining transparent access to every feeling. |
-| `EDGE-0297` | `ENABLES_WITHOUT_AUTHORING` | `Kyoko/Ferb ingredient help → Shirayuki's cookies in EV-B0079-003`. Supported competence preserves Shirayuki's purpose, labor, and recipient decision. |
-| `EDGE-0298` | `CIRCULATES_WITHOUT_ERASING_FAILURE` | `rejected gift → disclosure to Haru → courage → child's labor-supported apology → new Shirayuki attachment`. Later effects do not make the first reception successful or transfer authorship to one participant. |
-
-## Closeout and consistency
-
-B0070–B0079 reconstruct complete EPISODE 6.0 FINAL and EPISODE NANASUTA. Episode 6.0 follows professional dispersion through institutional capture, fracture, plural return, distributed refusal, and expanded independent Nanasta. NANASUTA then supplies three ordinary-scale care cases: specific attention amid public-image conflict, coordination without sameness inside gendered media expectation, and a gift whose failed reception circulates through disclosure and repair. The combined horizon distinguishes event consent from consent to means, protection from jurisdiction, testimony from authority over reception, competence from isolation, knowledge from authorized access, cooperation from assimilation, intention from effect, and later moral use from retroactive success. All 2034 Main families are consumed; the separate 2034-era release and all 2053 semantic state remain outside this transaction.
-
-Each block's “what is now true” handoff must reconcile with these event/causal rows and the entity ledger. Verify ordering and every load-bearing action, information movement and consequence against the complete bounded source. Apply temporal cycle checks only to `BEFORE`; retain `CAUSES`, `REQUIRES_KNOWLEDGE_OF`, `OVERLAPS`, `RECOUNTS`, `RECONTEXTUALIZES` separately. Later dependencies are marked retrospective. Shared side-story portfolios retain separate mini-case chains and uncertain placement.
-
-History starts with `INIT-20260909`: schemas, zero state, and source routes established; no substantive findings. Transactions through `T7S_EPISODE_1_0_CLOSE-20260910` establish 93 events, five world states, fourteen threads, and 96 typed edges across the complete formation unit. `T7S_EPISODE_4U_CLOSE-20260912` admits exactly 22 Main episodes, adds eighteen events, one world state, one thread, and seventeen typed edges, advances Coney/Nicole, Haru, Rona, Shinju, and Nanasta state, and closes only 4U's defensive founding mission—not Ume's relationship with Nicole or the band members' future obligations. Detailed reconstruction stays in B0012–B0016; [T7S_EPISODE_4U_NARRATIVE_SYNTHESIS.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_4U_NARRATIVE_SYNTHESIS.md) integrates rather than erases these routes.
-
-`T7S_NEXT_TWO_UNITS_CLOSE-20260912` admits the exact 28-document recommendation horizon that completes EPISODE 2.0 and KARAKURI. It adds 24 events, two world states, three threads, and 24 typed edges. EPISODE 2.0 establishes civic placement, answerable unit images, and non-zero-sum family care while retaining information/consent failures. KARAKURI separates individuation from abandonment and chosen relation from imposed purpose without converting the twins into idols or erasing their survival identity. Detailed reconstruction stays in B0017–B0024; the two unit syntheses integrate rather than replace these routes. No AXiS or performed voice/music state is admitted.
-
-`T7S_EPISODE_3_0_CLOSE-20260914` admits the exact 42-document native EPISODE 3.0 family and adds 51 events, three world states, four threads, and 35 typed edges. It records distributed institutional scale, differentiated subunit and solo work, invisible support, nonreplaceable attachment, coercive image/industry demands, local counter-infrastructure, and supernatural access labor. B0036 remains a recounted Seven Sisters interval inside the unit's presentation order. Detailed reconstruction stays in B0025–B0041; [T7S_EPISODE_3_0_NARRATIVE_SYNTHESIS.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_3_0_NARRATIVE_SYNTHESIS.md) integrates causal state and [T7S_EPISODE_3_0_ARC_DEEP_READING.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_3_0_ARC_DEEP_READING.md) owns the deletion-tested literary argument. No AXiS, audio audition, or performed voice/music state is admitted.
-
-`T7S_EPISODE_4_0_AXIS_CLOSE-20260912` admits the exact 13-primary-document native EPISODE 4.0 AXiS family plus 33 inline movie-transcript documents attached to those episodes. It adds 42 events, three world states, four threads, and 32 typed edges. The transaction records infrastructural capture, manufactured public verdict, coerced but non-fused coalition, consent after innocence is unavailable, distributed counter-infrastructure, Coney's voluntary Nicole disclosure, Nero's survival and sister recognition, AXiS contract release, and Coney's unresolved final absence. Detailed reconstruction stays in B0042–B0054; [T7S_EPISODE_4_0_AXIS_NARRATIVE_SYNTHESIS.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_4_0_AXIS_NARRATIVE_SYNTHESIS.md) integrates causal state and [T7S_EPISODE_4_0_AXIS_ARC_DEEP_READING.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_4_0_AXIS_ARC_DEEP_READING.md) owns the deletion-tested literary argument. Five static sprite states were directly reviewed; no voice cue was auditioned, and missing runtime movie files prevent exact fall, motion, camera, and lighting claims.
-
-`T7S_EPISODE_0_0_CLOSE-20260912` admits the exact six-primary-document native EPISODE 0.0 family and adds thirteen events, one world state, one thread, and twelve typed edges. It records the original Seven Sisters' collaboratively authored backstage life, plural public/private modes, intimate access without automatic consent, Nicole's catalytic and coercive interventions, Kurt's context-specific agency, Memoru's commercial self-authorship, Mito's artistic limit, and the jointly made childhood invincible-party ideal. Detailed reconstruction stays in B0055–B0060; [T7S_EPISODE_0_0_NARRATIVE_SYNTHESIS.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_0_0_NARRATIVE_SYNTHESIS.md) integrates causal state and [T7S_EPISODE_0_0_ARC_DEEP_READING.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_0_0_ARC_DEEP_READING.md) owns the deletion-tested literary argument. Nine static sprite composites were reviewed; all 471 voice references remain unauditioned.
-
-`T7S_EPISODE_0_7_CLOSE-20260912` admits the exact three-primary plus twenty-attached-document EPISODE 0.7 family and adds eighteen events, two world states, two threads, and eighteen typed edges. It natively dates the Christmas crisis and final-live intervals; closes the bounded cause/terms of Seven Sisters' dissolution; distinguishes market contribution from ownership, shelter from enclosure, constrained choice from no agency, delegated endurance from compulsory smiling, and departure from abandonment; and opens Mito's unspecified journey. Detailed reconstruction stays in B0061–B0063; [T7S_EPISODE_0_7_NARRATIVE_SYNTHESIS.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_0_7_NARRATIVE_SYNTHESIS.md) integrates causal state and [T7S_EPISODE_0_7_ARC_DEEP_READING.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_0_7_ARC_DEEP_READING.md) owns the deletion-tested wings/cages/departure argument. Fourteen sprite composites, ten backgrounds, and bounded still samples from all attached movies were reviewed; all 1,338 voice references remain unauditioned.
-
-`T7S_EPISODE_5_0_CLOSE-20260912` admits the exact six-primary plus ten-attached-document Episode 5.0 family and adds nineteen events, three world states, five threads, and twenty-one typed edges. It fixes the 2043 festival frame, follows SOL through comparison, injury, false unanimity, search, direct disclosure, renewed finite company, and completed performance, and transforms Coney-directed waiting before visually presenting her arrival. Detailed reconstruction stays in B0064–B0069; [T7S_EPISODE_5_0_NARRATIVE_SYNTHESIS.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_5_0_NARRATIVE_SYNTHESIS.md) integrates causal state and [T7S_EPISODE_5_0_ARC_DEEP_READING.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_5_0_ARC_DEEP_READING.md) owns the deletion-tested seasonal/thermal argument. Fourteen sprite composites, eight backgrounds, and bounded still samples from all ten blocking movies were reviewed; all 2,371 voice references remain unauditioned. At that close, Episode 6.0 remained metadata-only.
-
-`T7S_EPISODE_6_0_CLOSE-20260913` admits the exact seven-primary plus twenty-four-attached-occurrence Episode 6.0 family and adds twenty-eight events, four world states, six threads, and twenty-eight typed edges. It follows post-tour professional dispersion and shared-governance desire through privacy/legal capture, Dream★Age partnership, numerical abuse, Natsumi and Hime's ruptures, group fracture, plural return, abduction, public refusal, distributed rescue, Rainbow live commencement, and expanded independent Nanasta. Detailed reconstruction stays in B0070–B0076; [T7S_EPISODE_6_0_NARRATIVE_SYNTHESIS.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_6_0_NARRATIVE_SYNTHESIS.md) integrates causal state and [T7S_EPISODE_6_0_ARC_DEEP_READING.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_6_0_ARC_DEEP_READING.md) owns the deletion-tested straight-line/network and contract/promise argument. Nineteen character states, seventeen backgrounds, and bounded samples from all forty-one distinct bound movies were reviewed; all 4,675 voice-reference pages remain unauditioned. No readiness level or monograph is promoted, EPISODE NANASUTA remains metadata-only, and 2053 semantic admission remains blocked.
-
-`T7S_EPISODE_NANASUTA_CLOSE-20260913` admits the exact seventeen-primary-document EPISODE NANASUTA family and adds twelve events, one world state, two threads, and fifteen typed edges. It follows Kyoko/Ferb through image anxiety and person-specific rehearsal, Sumire/Kazumi through privacy breach and mismatch-compatible media strategy, and Haru/Shirayuki/the child through shelter, failed gift, circulating courage, and labor-supported repair. Detailed reconstruction stays in B0077–B0079; [T7S_EPISODE_NANASUTA_NARRATIVE_SYNTHESIS.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_NANASUTA_NARRATIVE_SYNTHESIS.md) integrates causal state and [T7S_EPISODE_NANASUTA_ARC_DEEP_READING.md](../07%20Arc%20and%20Era%20Synthesis/T7S_EPISODE_NANASUTA_ARC_DEEP_READING.md) owns the deletion-tested rain/umbrella and care-circulation argument. Seventeen exact character states and nine backgrounds were reviewed; all 989 voice-reference pages remain unauditioned. All eleven 2034 Main families are now consumed, but the complete 2034-era release remains pending and 2053 semantic admission remains blocked.
-
-`T7S_ING_B0080_B0099_CLOSE-20260924` admits the first twenty complete native i-n-g chapters as forty exact primary documents and adds `EV-B0080-001`–`EV-B0099-001`. Each compact event routes the complete local chapter chain to its canonical reading; table order is the prescribed portfolio route rather than a cross-chapter chronology. The transaction adds no world-state record, thread record, or chronology/dependency edge because no supported relation requires one. All 2,624 pages and 190 command-only states were reviewed; performed audio remains unauditioned, later i-n-g chapters remain unopened, and all 2053 semantics remain blocked.
-
-## B0100 bounded i-n-g state addition
-
-This is a separately placed ordinary-life interval, not a sequel inferred from menu order. All records below use witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.2 and the exact A/B locator key in [B0100](../02%20Readings/T7S_B0100_DEEP_READING.md). Earlier states and prospective readings remain intact.
-
-| ID | Position and factual/causal record | State delta, threads, and evidence |
-| --- | --- | --- |
-| `EV-B0100-001` | Saori attributes lateness to a broken alarm, receives repeated impacts while hurrying to the sisters' shopping-district live, accidentally intercepts a thief and finds a cat, then deliberately warns an elder of a falling pot. The waiting group lacks this account. | A:P2–57; `CHAR-0038`; `KNOW-0117`; `THREAD-0043`. Different degrees of agency are retained; no clinical diagnosis or total chronology. |
-| `EV-B0100-002` | Broadcast timing pressures the Player to remove absent Saori from formation; Kajika objects because sharing Nanasta friends with her hometown matters. After a vehicle impact Saori arrives by ambulance and reports first aid and transport. | B:P1–31; `REL-0259`–`0260`; `KNOW-0117`–`0118`. Desired inclusion precedes explanation. Her account does not establish fitness to perform. |
-| `EV-B0100-003` | Kajika asks about injury, Saori asserts ability, and four encountered beneficiaries arrive as supporters. Saori cannot explain how they found her; the group invites the crowd to enjoy the live. | B:P32–48; `KNOW-0118`; `UNIT-0002`; `THREAD-0043`. Reunion and invitation, not a complete performed set, durable fandom or recovery, are shown. |
-
-| ID | State | Evidence and limit |
-| --- | --- | --- |
-| `THREAD-0043` | `CLOSED_LOCAL`: delayed arrival/incomplete live formation resolves at the stage reunion. | `EV-B0100-001`–`003`. Medical outcome and later performance remain unknown; no fabricated cure or continuing clinical storyline. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0299` | `CONSTRAINS` | Broadcast deadline → waiting/formation decision in `EV-B0100-002`; Kajika's inclusion objection changes the immediate plan, not broadcast time. |
-| `EDGE-0300` | `ENABLES` | Encounters in `EV-B0100-001` → new supporters in `EV-B0100-003`; their means of identifying Saori and locating the show is unknown. |
-| `EDGE-0301` | `ENABLES_WITHOUT_PROVING_FITNESS` | Saori's reported first aid and ambulance lift → reunion in `EV-B0100-002`–`003`; no medical clearance follows. |
-
-`T7S_B0100_CLOSE-20260925`: add three events, one locally closed thread and three non-temporal dependency edges. No world-state record or cross-chapter `BEFORE` relation is warranted.
-
-## B0101 bounded i-n-g state addition
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.3. [B0101](../02%20Readings/T7S_B0101_DEEP_READING.md) owns the exact A/B script/page locator key and reconstruction. Placement against other chapters remains unknown; later Main comparison is retrospective.
-
-| ID | Position and factual/causal record | State delta, threads, and evidence |
-| --- | --- | --- |
-| `EV-B0101-001` | The Player joins Shirayuki's requested park role-play as a card soldier. Manon participates reciprocally after earlier magical-item play; Sui enjoys improvisation; Hime's tofu identity intrudes into her queen role; Susu sleeps. Dusk ends the game. | A:P0–42; B:P1–12. Player's assumption of a minor role and of one-way indulgence is not the group's complete experience. No literal magical conflict. |
-| `EV-B0101-002` | At the office, Shirayuki apologizes, discloses homesickness and Tokyo anxiety, and reports an overseas older sister's former picture-book reading. She says she loves card soldiers, then proposes growing up by no longer escaping or involving others. | B:P14–30; `KNOW-0119`–`0120`; `IDENTITY-0091`; `CHAR-0073`. Family history is attributed testimony, not an enacted flashback. |
-| `EV-B0101-003` | Hime and the Player normalize adults' need for company; Hime and Manon affirm enjoyment. Manon proposes inviting others into Shirayuki's Wonderland. Shirayuki accepts mutual enjoyment and promises a future hometown visit as group comedy resumes. | B:P31–58; `REL-0261`–`0264`; `THREAD-0044`; `UNIT-0002`. No cure, completed visit, public performance or all-audience effect is established. |
-
-| ID | State | Evidence and limit |
-| --- | --- | --- |
-| `THREAD-0044` | `OPEN`: Shirayuki promises to take companions someday to her northern home, named her real Wonderland. | B:P56 / `EV-B0101-003`. No date, itinerary, particular-trip agreement or fulfillment is shown. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0302` | `RECONTEXTUALIZES` | Disclosure in `EV-B0101-002` → play in `EV-B0101-001`: previously concealed coping motive adds to, not replaces, actual enjoyment. |
-| `EDGE-0303` | `REVISES_BELIEF` | Peer enjoyment testimony in `EV-B0101-003` → Shirayuki's burden estimate in `EV-B0101-002`; no universal promise of availability. |
-| `EDGE-0304` | `ENABLES` | Reassurance plus Manon's invitation proposal → Shirayuki's shared-world and hometown invitation in `EV-B0101-003`; future execution unproved. |
-
-`T7S_B0101_CLOSE-20260925`: add three events, one open invitation thread and three chapter-local non-temporal dependencies. No world-state record or cross-chapter chronology edge.
-
-## B0102 bounded i-n-g state addition
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.4. [B0102](../02%20Readings/T7S_B0102_DEEP_READING.md) owns the A/B script/page locator key and full factual reconstruction. A and B give one explicit next-day relation; neither the chapter menu nor B0087 determines a total chronology.
-
-| ID | Position and factual/causal record | State delta and evidence |
-| --- | --- | --- |
-| `EV-B0102-001` | Murasaki reaches a daytime Nanasta rehearsal hours late and attributes exhaustion and little sleep to work at her mother's understaffed shop. Musubi insists that participation requires shared practice; Murasaki says she could be left behind and complete her singing alone like Hami. | A:P2–37; `KNOW-0123`; `REL-0265`–`0266`; `THREAD-0045`. The Player's hesitation and Musubi's comparison to other shop-working idols neither solve staffing nor prove negligence alone. |
-| `EV-B0102-002` | Coney visits the mother's bar, orders an unusual drink to call Murasaki to her table, and the two acknowledge their different daytime and nighttime presentations. | A:P38–44; B:P0–5; `UNIT-0026`; `REL-0267`–`0270`. The native `EZ Bar` foreground image supports a bar setting; its ownership, wages and exact working hours remain unknown. |
-| `EV-B0102-003` | Coney tells Murasaki about her childhood friend Hami's difficult idol years and a shared dream. Murasaki realizes her solo ideal omitted others, accepts help and invites Coney to hear a piano-based Seven Sisters arrangement. | B:P6–39; `KNOW-0121`; `REL-0267`–`0268`. Hami's history is Coney's account; her current singing is Coney's expectation. Song quality and a successful recording are not evidenced by the text/static packet. |
-| `EV-B0102-004` | The next day Murasaki arrives before the Player, accepts Musubi's timing correction and repeated practice, and playfully repeats the shared-step request. Coney's message reports oversleeping after a late sentimental night. | B:P40–57; `KNOW-0122`–`0123`; `REL-0265`–`0266`. One observed rehearsal does not settle rest, future attendance or the family's work allocation; the Player does not know the bar conversation. |
-
-| ID | State | Evidence and limit |
-| --- | --- | --- |
-| `THREAD-0045` | `OPEN`: Murasaki has rejoined shared rehearsal, but her mother's understaffed bar still competes for time and sleep. Coney promises group support without a concrete accommodation. | A:P14–32; B:P29–30,42–49. No staffing replacement, revised lesson schedule or durable attendance is shown. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0305` | `MOTIVATES` | Coney hears the withdrawal in `EV-B0102-001` and then seeks Murasaki at the bar in `EV-B0102-002`; no hidden coordination with Musubi is established. |
-| `EDGE-0306` | `REVISES_BELIEF` | Coney's attributed Hami account in `EV-B0102-003` changes Murasaki's interpretation of the self-contained singer ideal in `EV-B0102-001`; Hami's unshown present is not independently verified. |
-| `EDGE-0307` | `ENABLES` | Murasaki's accepted relational ideal in `EV-B0102-003` is followed by voluntary joint practice in `EV-B0102-004`; causal contribution is strong, but no permanent conversion is proved. |
-| `EDGE-0308` | `EXPLICIT_LOCAL_BEFORE` | Bar conversation in `EV-B0102-002`–`003` precedes the next-day `EV-B0102-004`: B:P40 calls the Murasaki–Musubi quarrel yesterday. This adds no relation to B0087 or Main. |
-
-`T7S_B0102_CLOSE-20260925`: four chapter events, one open labor/rehearsal thread and four local dependency/explicit-time edges; no new world-state record or cross-chapter chronology edge.
-
-## B0103 nightmare and knowledge-boundary addition
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.5. [B0103](../02%20Readings/T7S_B0103_DEEP_READING.md) owns the A/B locator key. The wake-up does not identify where the dream began, so the events below are typed by presentation/actor experience and do not certify all depicted exchanges as waking history. B0035/B0039 comparisons are retrospective without a cross-chapter time edge.
-
-| ID | Presented narrative/causal record | State and evidence limit |
-| --- | --- | --- |
-| `EV-B0103-001` | In the Player's narrated experience, five-in-the-morning avoidance meets Makoto cleaning his desk and offering undisclosed-ingredient soup. He recalls frequent messages, a rejected restroom intrusion, costly gifts and a threatening Makoto figure he suspects is hallucinated. He resolves to say he manages others too. | A:P0–57; `KNOW-0124`; `REL-0271`–`0272`; `THREAD-0019`. No ingredient or harm is established, and the intended boundary conversation never occurs. The dream's starting point is later unresolved. |
-| `EV-B0103-002` | The Player appears to observe Makoto praised by Coney, Haru and Yumeno, disclosing distress and accepting their kindness. Coney jokes that manager authority permits her pursuit; the others join the language of mutual pursuit. | B:P1–39; `UNIT-0002` annotation. This is a **presented scene of uncertain waking status** after B:P54–67; no actual peer relationship repair, consent from the Player or standing institutional permission is inferred. |
-| `EV-B0103-003` | The Player's apparent relief at Makoto's new attention turns to loneliness and a possessive self-accusation, then Coney wakes him after lesson. He asks how far the dream extended; Makoto's final call and his scream do not locate the onset. | B:P40–71; `KNOW-0125`; `AV-0050`. His dependency claim is dream content rather than a durable waking commitment or reciprocal romance. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0019` | The existing manager/performer romantic-professional boundary remains `OPEN`. B0103 adds the Player's represented discomfort, deferred confrontation and a pre-wake managerial permission line of uncertain waking status. No adequate consent or safeguarding is established. A:P20–57; B:P20–39,54–69. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0309` | `MOTIVATES_INTENTION` | Player-represented intrusions and fear in `EV-B0103-001` → his resolve to speak to Makoto within the same event. The conversation is not enacted. |
-| `EDGE-0310` | `DREAM_RECONTEXTUALIZES` | Presented peer redistribution in `EV-B0103-002` → the Player's imagined loss of singular attention in `EV-B0103-003`; not proof the group scene occurred outside his dream. |
-| `EDGE-0311` | `EVIDENCE_QUALIFIER` | Explicit waking and the Player's question in `EV-B0103-003` → limit on treating `EV-B0103-001`–`002` as fully objective waking events. The onset and final call remain unresolved. |
-
-`T7S_B0103_CLOSE-20260925`: three presentation-qualified events and three non-temporal edges; existing `THREAD-0019` advanced without a new thread, world state or cross-chapter chronology edge.
-
-## B0104 manuscript access and chosen conversation addition
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.6. [B0104](../02%20Readings/T7S_B0104_DEEP_READING.md) owns the A/B locator key. B0039/B0078 comparisons are retrospective, not cross-chapter time edges. The fictional protagonist is not Kazumi's certified autobiography.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0104-001` | After rehearsal, Kazumi asks to leave for a new book. Rona proposes closeness for better performance; the Player privately wants her to breach Kazumi's “wall.” Kazumi defends an ideal of reflective solo idol practice and leaves; Rona then finds Kazumi's named novel notebook. | A:P2–41; `KNOW-0126`; `REL-0273`–`0274`. The Player's glasses-off compliment is textual, not confirmed by the selected sprite; Kazumi's ideal does not prove permanent social refusal. |
-| `EV-B0104-002` | Rona first tries to protect the misplaced notebook. Musubi reads despite Rona's warning, Rona joins, and both praise the story when Kazumi returns. Kazumi objects to the unpermitted reading; their plot description concerns fiction. | B:P1–43; `KNOW-0127`–`0128`; `REL-0273`–`0276`; `THREAD-0046`. Sincere admiration does not constitute an apology, consent or biography of Kazumi. |
-| `EV-B0104-003` | Kazumi refuses to equate the novel with her own life. Rona asks for more of the created story, Kazumi promises to try, and she accepts dinner with Rona and Musubi while choosing idol activity as a topic. The Player, absent during the exchange, wants to read but has not received access. | B:P44–66; `KNOW-0129`; `REL-0273`–`0276`; `THREAD-0046`; `UNIT-0002` annotation. Neither a completed sequel nor a general readership right follows. |
-
-| ID | State | Evidence and limit |
-| --- | --- | --- |
-| `THREAD-0046` | `OPEN`: Kazumi says she will try to continue an unplanned private novel after Rona and Musubi ask to read more. Their initial access was unpermitted; the future manuscript and its distribution remain Kazumi's choice. | B:P32–37,52–56,66. No completion date, finished novel, publication, broad authorization or Player access. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0312` | `MOTIVATES_SEARCH` | Rona's failed A:P14–34 friendship approach in `EV-B0104-001` → her expressed wish to understand Kazumi, not a license to read the found manuscript. |
-| `EDGE-0313` | `BREACH_AND_RECEPTION` | Unauthorized reading in `EV-B0104-002` → the peers' specific praise and Kazumi's simultaneous objection. Appreciation does not retrospectively erase the breach. |
-| `EDGE-0314` | `REVISES_CLAIM` | Kazumi's fiction/reality warning in `EV-B0104-003` → Rona's shift from inferred inner truth to requesting more of the created story. Kazumi need not endorse Rona's earlier inference. |
-| `EDGE-0315` | `ENABLES_BOUNDED_INVITATION` | Rona and Musubi's appreciation and revised request in `EV-B0104-003` → Kazumi's prospective writing attempt and chosen idol-activity conversation. No unconditional friendship or readership right. |
-
-`T7S_B0104_CLOSE-20260925`: three chapter events, one open authorship/access thread and four chapter-local causal/interpretive edges; no new world state or cross-chapter chronology edge.
-
-## B0105 self-denial, scale and care addition
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.7. [B0105](../02%20Readings/T7S_B0105_DEEP_READING.md) owns the A/B locator key. B0038's account of Xiao's mental-training motive and B0102's Murasaki labor evidence are retrospective comparisons; no cross-chapter time edge is added.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0105-001` | Xiao struggles with a difficult book; Kazumi recommends a beloved, substantial picture book. Xiao delights in it but classifies pleasure as failed training. | A:P0–20; `IDENTITY-0094`; `CHAR-0076`; `KNOW-0130`; `REL-0277`–`0278`. Kazumi did not reveal a planned trap; delight does not prove a durable reading practice. |
-| `EV-B0105-002` | Xiao offers an okara-cheese donut to tired, breakfast-skipping Murasaki as a refusal test. Murasaki dislikes sweets and urges Xiao to eat before lesson; Xiao accepts the bite and names her test failed. Sumire then counsels smaller ordinary steps, while Xiao says she wants rapid strength without burdening peers. | A:P21–48; `KNOW-0131`; `REL-0279`–`0282`; `THREAD-0047`. The scene neither solves Murasaki's work/rest burden nor diagnoses Xiao's physical health. |
-| `EV-B0105-003` | Xiao guards a favorite strawberry cream puff for an asserted day-long abstinence trial. Peers worry; lesson is delayed; the Player mistakes it for a gift and eats it despite Murasaki's warning, just as Xiao considers quitting. Xiao says she succeeded yet cries over the loss. | B:P1–37; `KNOW-0132`; `REL-0283`–`0284`; `THREAD-0047`. No elapsed full day, intentional malice, lasting growth or medical condition is established. |
-| `EV-B0105-004` | Sumire offers a cream puff she made in anticipation and calls it a reward, not failure. Xiao accepts, thanks her and smiles through tears; Kazumi contrasts fit friendship with irrational trials, while Coney scolds the Player. | B:P38–51; `KNOW-0133`; `REL-0281`–`0284`; `UNIT-0002` annotation. The local repair is not a permanent training solution, mandatory smile rule or institutional procedure. |
-
-| ID | State | Evidence and limit |
-| --- | --- | --- |
-| `THREAD-0047` | `OPEN`: Xiao still wants strong-hearted idol practice and not to burden peers. Sumire's appropriately scaled counsel and reward supply one alternative to punitive refusal; Xiao receives it in this moment. | A:P40–48; B:P38–47. No durable training regimen, resolved fear or proof of what her master intended. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0316` | `TESTS_CRITERION` | The pleasure of Kazumi's book in `EV-B0105-001` → Xiao's verdict that enjoyable reading cannot count as hard mental training; the inference is hers. |
-| `EDGE-0317` | `REPEATS_TEST` | The donut refusal in `EV-B0105-002` repeats the difficulty-as-growth premise of `EV-B0105-001`; Murasaki's practical counter-need produces eating, not a measured failure of idol capacity. |
-| `EDGE-0318` | `NARROW_SUCCESS_WITH_COST` | The Player's unknowing consumption in `EV-B0105-003` satisfies Xiao's don't-eat-that-puff rule while generating distress; narrow success does not settle the larger growth goal. |
-| `EDGE-0319` | `RECLASSIFIES_GIFT` | Sumire's `EV-B0105-004` reward answers the loss in `EV-B0105-003` with a separate, consented dessert. Xiao can accept care within her training vocabulary without a completed transformation. |
-
-`T7S_B0105_CLOSE-20260925`: four chapter events, one open training/care thread and four chapter-local conceptual/causal edges; no new world state or cross-chapter chronology edge.
-
-## B0106 off-day labor, public address and rumor addition
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.8. [B0106](../02%20Readings/T7S_B0106_DEEP_READING.md) owns the A/B/C locator key. B0002's cleaning/recruitment history and B0079's care/overwork caution are retrospective comparisons, not cross-chapter time edges.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0106-001` | Haru organizes an off-day Nanasta office cleaning with Kajika, Shizuka, Sumire and the Player. The peers finish and clean Coney's desk without asking, discarding what Kajika calls unmistakable trash. Haru still wants more cleaning and proposes the city. | A:P2–40; `KNOW-0134`; `REL-0285`–`0288`; `UNIT-0002`. Peers state reasons for joining, but no standing off-day work duty or consent to every desk item is proved. |
-| `EV-B0106-002` | The group cleans part of the shopping district. Shopkeepers thank them, peers renew voluntary reasons, and idol recognition gathers a crowd; the Player directs retreat. Haru values being known yet regrets unfinished ordinary work. | B:P1–52; `KNOW-0135`; `REL-0285`–`0288`; `THREAD-0004` annotation. No actual photo, citywide completion or stable public-access rule follows. |
-| `EV-B0106-003` | Park visitors recognize the group. Haru invites them to help; one declines, another joins, and participation grows. An unsupported campaign/live rumor then circulates, and Haru apologizes for the unmet expectation. | C:P1–36; `KNOW-0136`; `REL-0287`–`0288`; `UNIT-0002`. An invitation is not a planned publicity campaign, and some volunteers also seek idol proximity. |
-| `EV-B0106-004` | Coney reports stage permission from Shizuka's grandfather, asks the performers about a live, and the group assents. Haru announces it. After the elided act, the group reports enjoyment and returns to a cleaned office. | C:P37–75; `KNOW-0137`; `REL-0289`–`0290`; `UNIT-0002`. Reported stage access is not a displayed full permit; performed quality, attendance, pay and event safety are unreviewed. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0004` | Haru's continuing choice and cost of idol-care work receive one chapter-local instance: she mobilizes off-day cleaning, sees fame obstruct its ordinary completion, then authors a public invitation. This does not resolve workload or prove her private reason beyond her words. A:P2–40; B:P38–52; C:P10–26,71–75. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0320` | `SCALES_PROPOSAL` | Completion of office cleaning in `EV-B0106-001` → Haru's proposed city-scale work; desire and title do not prove entire-city execution. |
-| `EDGE-0321` | `PUBLIC_VISIBILITY_CONSTRAINS` | Recognition and crowd growth in `EV-B0106-002` → retreat and unfinished shopping-street work, prompting the park attempt. |
-| `EDGE-0322` | `INVITATION_REFRAMES` | Haru's invitation in `EV-B0106-003` → optional co-work for some onlookers; explicit refusal and idol attraction limit a universal-civic-conversion claim. |
-| `EDGE-0323` | `RUMOR_CREATES_EXPECTATION` | Unplanned live rumor in `EV-B0106-003` → Coney's reported permission and specific performer decision in `EV-B0106-004`; later performance does not make the earlier event an actual campaign. |
-
-`T7S_B0106_CLOSE-20260925`: four chapter events and four chapter-local dependency edges; existing `THREAD-0004` advanced without a new thread, world state or cross-chapter chronology edge.
-
-## B0107 Musubi consent, craft and uncertain self addition
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.9. [B0107](../02%20Readings/T7S_B0107_DEEP_READING.md) owns the A/B/C locator key. Musubi and Rona explicitly recall B0003 and B0004 scenes, creating only the two bounded earlier-to-here edges below. Chapter-menu order does not establish a total chronology among i-n-g cases.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0107-001` | Nanasta selects Musubi for national `Vi☆少女☆DEキッチン` in her absence. She refuses solo PR and revealing/costume demands; Haru and Coney then invoke her yakisoba-bread preference and speculative commercial, and Musubi decides to enter while framing it as professionalism. | A:P0–66; `KNOW-0138`–`0139`; `REL-0291`–`0294`; `THREAD-0005`. Later participation does not erase the first refusal or grant costume consent; Coney has no actual commercial offer. |
-| `EV-B0107-002` | Musubi experiments with bread construction and defends affordable, portable yakisoba bread against Coney's novelty proposal. Peers praise test breads; she says serious effort is all she can do. | B:P1–31; `KNOW-0139`; `CHAR-0006`. Dialogue does not certify winning taste or measured technical quality. |
-| `EV-B0107-003` | The televised contest is mostly elided; the Player states Musubi did not win and is shocked that she did not look upset. | B:P32–50; `KNOW-0140`. No judge rationale, ranking, earned solo PR, audible/visible act or inner indifference is evidenced. |
-| `EV-B0107-004` | Rona alerts the Player to Musubi's late training. At eleven at night he finds her outside, falls while running in office slippers, criticizes the dark/hour with an initial gender frame and takes her menu; she reports training since noon and asks what she should have done to win, then questions whether she wanted victory. | C:P1–66; `KNOW-0141`; `REL-0291`–`0292`, `0297`–`0298`; `THREAD-0005`. No full exertion duration, medical diagnosis, deliberate self-harm or proof her site was safe. |
-| `EV-B0107-005` | Musubi recalls the cultivated expected self and says the “true” self Haru helped reveal remains unknown, including whether she wants idol work. The Player asks for her account and allows that its answer may be leaving idol work. She chooses dorm rest and requests next-day lessons. Rona recalls her own Haru/Player talk and infers Musubi was glad. | C:P68–136; `KNOW-0141`–`0142`; `REL-0291`–`0292`, `0295`–`0298`; `THREAD-0005`. No fixed true self, formal exit procedure, final career choice or direct Musubi statement of happiness. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0005` | Musubi's protected plurality/choice and overfunctioning remain `OPEN`. B0107 adds preselection after refusal, food-preference leverage, serious practice, contest loss, late training and an explicit uncertainty about wanting idol work. The Player verbally permits different answers, including exit; Musubi chooses rest plus next-day lessons. No lasting workload, costume, participation or privacy safeguard has been instituted. A:P0–66; B:P1–50; C:P1–136. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0324` | `CONSENT_CONSTRAINT` | Group preselection and Musubi's refusal in `EV-B0107-001` → the later targeted bread appeal and participation decision. The decision is real but not retroactive permission for earlier pressure. |
-| `EDGE-0325` | `ENABLES_CRAFT` | Musubi's entry in `EV-B0107-001` → serious recipe testing in `EV-B0107-002`; practical investment does not guarantee winning or validate Coney's promised commercial. |
-| `EDGE-0326` | `EPISTEMIC_ASYMMETRY` | Loss and calm appearance in `EV-B0107-003` → the Player's shock, later qualified by Musubi's uncertain desire in `EV-B0107-004`–`005`. An untroubled face is not inner indifference. |
-| `EDGE-0327` | `MOTIVATES_DISCLOSURE` | Rona's warning and the late-training confrontation in `EV-B0107-004` → Musubi's account of expected identity in `EV-B0107-005`; safety concern and a seized menu are not themselves a cure. |
-| `EDGE-0328` | `ENABLES_BOUNDED_CHOICE` | The Player's invitation to an open answer in `EV-B0107-005` → Musubi's dorm/next-day-lesson choice. This is one local response, not a permanent identity or exit policy. |
-| `EDGE-0329` | `EXPLICIT_RECOLLECTION_ANCHOR` | Musubi's C:P69–72 report of meeting Haru and discovering a possible other self places the remembered B0003 formation events before `EV-B0107-005`. It does not order B0107 against unrelated i-n-g chapters. |
-| `EDGE-0330` | `EXPLICIT_RECOLLECTION_ANCHOR` | Rona's C:P123–128 recall of Haru's idol question and the Player emerging from hiding places B0004's person-first conversation before `EV-B0107-005`. Rona's happiness inference about Musubi remains unconfirmed. |
-
-`T7S_B0107_CLOSE-20260925`: five chapter events, seven bounded edges including two explicit recollection anchors; existing `THREAD-0005` advanced without a new thread, world state or total i-n-g chronology.
-
-## B0108 Rona solo attempt, safety dilemma and incomplete performance addition
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.10. [B0108](../02%20Readings/T7S_B0108_DEEP_READING.md) owns the A/B/C locator key. Rona's Nicole aspiration has a B0004 formation anchor and Coney repeats B0002's idol maxim privately; her references to Haru, Musubi and Sumire are actor-local comparisons, not a total chronology across i-n-g chapters.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0108-001` | Rona reports a requested end-of-next-month solo live at `ビバド`, initially asks Haru and Sumire to join, then accepts alone after Coney's always-ready idol injunction and the Player's offer to decline. Coney takes on preparation. | A:P2–27; `KNOW-0143`; `REL-0299`–`0304`; `THREAD-0006`. Rona's choice is real but socially loaded; no reviewed contract, fee or stage terms. |
-| `EV-B0108-002` | Daily practice is fitted around part-time/idol work. Coney presses stamina and steps; peers visit with company and honey-lemon food. Coney calls rest, Rona resists and becomes unsteady, then reports dizziness without injury. | A:P29–61; B:P1–5; `KNOW-0144`; `REL-0299`–`0304`; `UNIT-0002`. No completed five-kilometer run, clinical diagnosis or quantified exertion. |
-| `EV-B0108-003` | The Player and Coney offer simpler choreography. Rona refuses, saying she wants a solo effort to change her fearful dependence while retaining Nicole aspiration. Coney permits the original routine but privately questions how an adult should balance injury prevention and encouragement; the Player runs with Rona and can contact her. After he leaves she recalls the B0002 maxim and voices loneliness. | B:P6–64; `KNOW-0145`–`0146`; `REL-0299`–`0302`, `0307`–`0308`; `THREAD-0002`, `0006`. No proved safe workload or Player knowledge of her private words. |
-| `EV-B0108-004` | At the event a reported mall-owner loan has placed Rona on a bigger stage than expected. She freezes backstage. A HoloCom call brings Haru, Musubi and peers' Rona-specific confidence and audible crowd address; she says the shaking stopped and chooses to go on. | C:P1–63; `KNOW-0147`; `REL-0305`–`0308`; `THREAD-0006`. No independently reviewed agreement, actual audience count or proof every pictured peer is physically at the venue. |
-| `EV-B0108-005` | Coney begins an unfinished Nanasta thought before interruption. Rona gives an opening greeting, promises a song for happy and sad listeners and receives crowd response. The chapter ends before singing or assessment. | C:P64–80; `KNOW-0146`–`0147`; `REL-0299`–`0304`; `THREAD-0002`, `0006`. No completed solo live, outcome, injury-free period, stable self-confidence or determined content of Coney's clause. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0006` | Rona's aspiration/self-authorship remains `OPEN`. B0108 adds a chosen solo attempt under Coney's absolute professional norm, visible training risk, articulated wish to change without merely copying Nicole, stage freeze, Rona-specific peer address and public opening. The source ends before a song or stable confidence outcome. A:P2–61; B:P1–38; C:P1–80. |
-| `THREAD-0002` | Coney/Nicole identity and responsibility remain `OPEN`. B0108 shows Rona nearly addressing her as Nicole, Coney's safety/ambition question, private uncertainty over adulthood and the B0002 maxim, and her interrupted Nanasta thought. The Player does not hear the private speech, receive identity disclosure or learn a determinate future plan. A:P18; B:P40–64; C:P64–72. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0331` | `CONSENT_UNDER_NORM` | Coney's always-ready claim and the Player's decline option in `EV-B0108-001` → Rona's voiced decision to try. The choice is neither pure compulsion nor proof of safe preparation. |
-| `EDGE-0332` | `WORKLOAD_RISK` | Accepted solo work in `EV-B0108-001` → practice and unsteadiness in `EV-B0108-002`. Training effort is not evidence of completed stamina gain or a safe regimen. |
-| `EDGE-0333` | `DISCLOSURE_QUALIFIES_SUPPORT` | Unsteadiness and simplification proposal in `EV-B0108-002`–`003` → Rona's specific reason for continuing and Coney's unresolved adult question. A stated ambition does not cancel injury risk. |
-| `EDGE-0334` | `SITUATIONAL_ESCALATION` | The larger-than-expected stage in `EV-B0108-004` → Rona's freeze. Neither crowd size nor production terms are independently measured. |
-| `EDGE-0335` | `PEER_SUPPORT_ENABLES_ACTION` | The phone call and Rona-specific testimony in `EV-B0108-004` → her public opening in `EV-B0108-005`, not a demonstrated complete song or permanent recovery. |
-| `EDGE-0336` | `EXPLICIT_RECOLLECTION_ANCHOR` | Coney's B:P61 quotation of `アイドルはアイドルじゃなくてもいい` recalls Haru's B0002 turning point before her B0108 private question. It is not heard by the absent Player and orders no unrelated i-n-g unit. |
-| `EDGE-0337` | `INTERRUPTED_INTENT` | Coney's private adult uncertainty in `EV-B0108-003` frames her C:P69–70 unfinished Nanasta clause in `EV-B0108-005`; the missing predicate cannot be filled with a specific plan. |
-
-`T7S_B0108_CLOSE-20260926`: five chapter events, seven bounded edges; existing `THREAD-0002` and `0006` advanced without new thread, world state, performance verdict or total i-n-g chronology.
-
-## B0109 Hime illness, competitive care and reversible sister roles addition
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.11. [B0109](../02%20Readings/T7S_B0109_DEEP_READING.md) owns the A/B/C locator key. Rona explicitly recalls B0005's promise to aid Hime's family; no chapter-menu total order among i-n-g cases follows.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0109-001` | Hime sways and is feverish during voice practice; she resists missing a lesson while peers work, then agrees to rest after the Player, Sui and Rona urge it. Momoka's lovesickness/sore-throat jokes do not diagnose anyone. | A:P2–32; `KNOW-0148`; `REL-0309`–`0312`; `THREAD-0007`. No thermometer result, clinical diagnosis or sick-leave rule. |
-| `EV-B0109-002` | Hime lacks energy for housework. After their lesson and the Player's permission, Sui and Rona arrive, recall the earlier family-help promise, and compete to be the better nurse. Sui breaks dishes; Rona falls while dressing Hime's younger brother, whose sister proposes a fake-doughnut diversion. | A:P34–54; B:P1–37; `KNOW-0149`; `REL-0309`–`0314`; `UNIT-0005`. The father jokes about five plates, not an exact count; the children and father remain agents. |
-| `EV-B0109-003` | Sumire's porridge and Kajika's jelly help supply dinner. Sui and Rona argue over feeding Hime until she asks them to hurry. Later Hime falls asleep holding their hems; Rona and father infer that she wants closeness, and father invites an overnight stay. | C:P1–38; `KNOW-0150`–`0151`; `REL-0309`–`0314`; `UNIT-0005`. Sleeping grip is not conscious verbal assent or proof of medical recovery. |
-| `EV-B0109-004` | Hime's sleep talk names both friends. Rona and Sui admit reciprocal jealousy about each other's Hime bond, apologize for rivalry and agree sometimes to care for her as older sisters. | C:P39–56; `KNOW-0151`–`0152`; `REL-0313`–`0314`; `THREAD-0007`. Hime does not hear the private pact; no adoption, romance verdict or permanent role reversal. |
-| `EV-B0109-005` | Next morning Hime advertises tofu at the shop while Rona and Sui help and appear closer. They do not explain the pact to Hime, saying only that they cherish the same thing; the Player and Momoka infer a referent. | C:P58–80; `KNOW-0152`; `REL-0309`–`0314`; `UNIT-0005`. Energetic appearance is not medical clearance or lasting redistribution of shop work. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0007` | Hime's care/household burden remains `OPEN`. B0109 gives one explicit day of rest and previously promised household help, but Rona/Sui's contest can make receiving care harder. Their private agreement to sometimes become older sisters offers reciprocal support without changing Hime's whole role. She is back working at the tofu shop next morning; no durable load rule is visible. A:P11–46; B:P1–37; C:P1–80. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0338` | `ILLNESS_CONSTRAINS_WORK` | Hime's fever and peer intervention in `EV-B0109-001` → her same-day departure/rest and the household need in `EV-B0109-002`; no diagnosis or standing sick leave follows. |
-| `EDGE-0339` | `PROMISE_TO_LOCAL_ACTION` | Rona's A:P45 explicit recollection of B0005's family-help promise → Sui and Rona's one-day household work in `EV-B0109-002`. It orders the recalled promise before this case, not all i-n-g chapters. |
-| `EDGE-0340` | `COMPETITION_IMPAIRS_CARE` | The nursing contest in `EV-B0109-002` → broken dishes, a child chase and delayed feeding in `EV-B0109-003`; partial completed help is not negated. |
-| `EDGE-0341` | `INTERPRETED_DEPENDENCE` | Sleeping hem grip in `EV-B0109-003` → Rona/father inference and father's overnight invitation. It is not Hime's conscious verbal request. |
-| `EDGE-0342` | `RECIPROCAL_DISCLOSURE` | Hime's sleep talk and the girls' recognition of their rivalry in `EV-B0109-003`–`004` → mutual jealousy disclosure and a sometimes-reversed sister-role agreement. Hime remains outside this knowledge. |
-| `EDGE-0343` | `LOCAL_PRACTICE_NOT_POLICY` | The private pact in `EV-B0109-004` → joint shop help in `EV-B0109-005`, while Hime's return to work prevents a durable burden-sharing conclusion. |
-
-`T7S_B0109_CLOSE-20260926`: five chapter events, six bounded edges including one explicit B0005 anchor; existing `THREAD-0007` advanced without new thread, world state, diagnosis or total i-n-g chronology.
-
-## B0110 Momoka documentary portrait and production boundary addition
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.12. [B0110](../02%20Readings/T7S_B0110_DEEP_READING.md) owns the A/B/C locator key. B0006 supplies prior Momoka selective-interest context, not an asserted adjacency or a total i-n-g chronology. The in-story program narrator is a claim-making voice, not omniscient authority.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0110-001` | `情熱列島` films Momoka at Nanasta. Musubi urges her to attend a 777☆SISTERS lesson, learns the camera was running and asks that the exchange not be filmed. Momoka then describes anime, games and invented occupational labels while the narrator frames free behavior as idol appeal. | A:P2–48; `KNOW-0153`–`0154`; `REL-0315`–`0316`; `THREAD-0009`. Voice acting is unperformed; `キング・モモカ` is a suggestion, not a used handle. No contract or response to Musubi's immediate request is shown. |
-| `EV-B0110-002` | Sumire, Haru, Kajika and Musubi describe Momoka's lateness, sofa use, influence and welcome freedom; the narrator blends mixed testimony into a positive influence claim. Days later Momoka concentrates on an anime, not secret idol preparation. | A:P49–58; B:P1–7; `KNOW-0153`–`0155`; `REL-0315`–`0322`. Peer affection and scheduling cost coexist; selective interest is not incapacity. |
-| `EV-B0110-003` | Momoka misses a full-group rehearsal to find limited `チューバックス`. The group cannot check her dance part, she apologizes and offers snacks, then asks to delay again. Musubi calls for work to start. Afterward peers acknowledge both trouble and a comforting stable presence, which the narrator recasts as natural indispensability. | B:P9–46; `KNOW-0155`; `REL-0315`–`0322`; `THREAD-0009`. Later warmth does not restore lost rehearsal time or reveal Momoka's unspoken interior. |
-| `EV-B0110-004` | The program reports a later successful stream and dance; fans send snacks. At broadcast viewing, Player and Sumire note narratorial/editing beautification, Musubi says the segment she asked not to show was aired, and Rona is moved by the portrait. Momoka sleeps after overnight anime watching; the Player says this would not be shown to home viewers. | C:P1–27; `KNOW-0156`–`0157`; `REL-0315`–`0322`; `THREAD-0009`. Actual full performance, raw edit, consent terms and any remedy are not available. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0009` | Momoka's selective interest, real performance capability and recurring-work burden remain `OPEN`. B0110 shows intense anime viewing, snack-motivated lateness that delays group rehearsal, genuine later effort and a reported successful live. An edited documentary turns her natural manner into a fixed public promise while a peer's filming objection is ignored. Neither the good outcome nor screen appeal settles her sustained work choice or institutional production consent. A:P2–58; B:P1–46; C:P1–27. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0344` | `CAMERA_CHANGES_PEER_BOUNDARY` | Camera awareness in `EV-B0110-001` → Musubi's specific do-not-film request; later screening is a distinct noncompliant event, not retroactive assent. |
-| `EDGE-0345` | `SELECTIVE_ATTENTION` | Momoka's anime/game talk in `EV-B0110-001` and concentrated viewing in `EV-B0110-002` → evidence of focused preference, not a proven voice-acting job or generalized work capacity. |
-| `EDGE-0346` | `PREFERENCE_HAS_GROUP_COST` | Limited-snack pursuit in `EV-B0110-003` → late arrival and blocked dance-part check. A later good live cannot erase this local preparation cost. |
-| `EDGE-0347` | `AFFECTION_QUALIFIES_CONFLICT` | Peers' comments after `EV-B0110-003` → genuine appreciation alongside the complaint; positive testimony does not make the delay harmless. |
-| `EDGE-0348` | `EDITING_SHAPES_INFERENCE` | Mixed scenes and peer testimony in `EV-B0110-001`–`003` → polished narration and Rona's moved reading in `EV-B0110-004`. The program's fixed-smile forecast exceeds shown future evidence. |
-| `EDGE-0349` | `BOUNDARY_BREACH_CONFIRMED` | Musubi's A:P21 objection in `EV-B0110-001` → her C:P13 statement in `EV-B0110-004` that the unwanted segment aired. The full contract and remedy remain unknown. |
-
-`T7S_B0110_CLOSE-20260926`: four chapter events, six bounded edges; existing `THREAD-0009` advanced without new thread, world state, audited stream footage or total i-n-g chronology.
-
-## B0111 Sumire alternative path and present specialness addition
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.13. [B0111](../02%20Readings/T7S_B0111_DEEP_READING.md) owns the A/B/C locator key. B0007 supplies the earlier ordinary/current self-disqualification and chosen Nanasta commitment; no total chronology among i-n-g menu neighbors is inferred.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0111-001` | Sumire calls idol work rewarding but questions if it is `real`. Her nail exchange respects Sui's swim plans. After Haru/Shizuka's museum job, peers suggest Sumire's design sense could support art promotion; Player says she may refuse. | A:P0–51; `KNOW-0158`; `REL-0323`–`0330`; `THREAD-0010`. No commission, exhibition, artistic qualification or required feminine presentation. |
-| `EV-B0111-002` | Sumire visits school art club once, asks about materials and technique, enjoys its serious practice but denies joining. Sui describes swimming-club fulfillment, and the Player notices Sumire's unsettled expression without knowing why. | B:P1–39; `KNOW-0159`; `REL-0323`–`0330`. The club's membership motive is only Sumire's report; no art output is reviewed. |
-| `EV-B0111-003` | Sumire is absent from Nanasta for a while. Sui and peers speculate that she joined art club; Player would accept a genuine alternative but warns against concluding from absence. Sumire reaches the entrance then leaves and Haru follows. | C:P1–40; `KNOW-0160`; `REL-0323`–`0328`; `THREAD-0010`. Speculated club membership or career exit is false/unsupported at this point. |
-| `EV-B0111-004` | Sumire tells Haru the art visit was pleasant and made her think some other practice might have supplied the purpose she sought; she fears this would make past idol work with the group counterfeit, so she avoided both places. | C:P41–65; `KNOW-0161`; `REL-0323`–`0324`; `THREAD-0010`. Her fear is real; counterfactual art interest does not prove past consent or work fake. |
-| `EV-B0111-005` | Haru brings Sumire back and announces a stream appearance before her clear assent; Sumire objects. Haru argues her distress shows idol work has become particular. A stage/crowd scene elides any song; later Sumire says she did not join art club and wants to work here fully now. | C:P66–103; `KNOW-0162`; `REL-0323`–`0326`; `THREAD-0010`. Later present choice does not retroactively authorize Haru's announcement or prove exclusive lifetime vocation. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0010` | Sumire's ordinary/current self-policing and chosen seriousness remain `OPEN`. B0111 adds pleasure in an art-club alternative and an all-or-nothing inference that its possibility would make Nanasta history fake. Haru names the specificity of her present distress but also announces a performance before assent. Sumire later chooses Nanasta now while leaving art valuable. Durable occupational choice, full-stream participation and formal consent practice remain unproved. A:P1–50; B:P1–38; C:P1–103. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0350` | `PROPOSAL_ENABLES_TRIAL` | Optional art-promotion idea in `EV-B0111-001` → Sumire's one art-club inquiry in `EV-B0111-002`. Inquiry is neither enrollment nor delivered professional art. |
-| `EDGE-0351` | `COUNTERFACTUAL_TRIGGERS_WITHDRAWAL` | Genuine art-club enjoyment in `EV-B0111-002` → Sumire's later counterfeit-fear account in `EV-B0111-004`, explaining her absence in `EV-B0111-003`. Another possible path does not logically falsify lived work. |
-| `EDGE-0352` | `EPISTEMIC_GAP` | Sumire's absence in `EV-B0111-003` → Sui/peers' incorrect club-membership hypothesis; Player keeps the alternative open while refusing certainty. |
-| `EDGE-0353` | `DISCLOSURE_ENABLES_REFRAME` | Sumire's C:P50–64 account in `EV-B0111-004` → Haru's specific present-attachment argument in `EV-B0111-005`; Haru's inference is an intervention, not omniscient proof. |
-| `EDGE-0354` | `CONSENT_SEQUENCE` | Haru's return/stream announcement in `EV-B0111-005` precedes Sumire's clear local choice; Sumire's initial objection must not be erased by later assent to Nanasta work. |
-| `EDGE-0355` | `PRESENT_CHOICE_WITH_OPEN_FUTURE` | Stage-like realization and later C:P96 statement in `EV-B0111-005` → current full-effort Nanasta choice, not a completed song, permanent exclusive vocation or repudiation of art. |
-
-`T7S_B0111_CLOSE-20260926`: five chapter events, six bounded edges; existing `THREAD-0010` advanced without new thread, world state, art commission, stream verdict or total i-n-g chronology.
-
-## B0112 Sui food rule, victory publicity and Hime labor addition
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.14. [B0112](../02%20Readings/T7S_B0112_DEEP_READING.md) owns the A/B/C locator key. B0005/B0109 supply bounded Hime household-load context; chapter-menu order does not establish a total chronology among i-n-g units. Coach, interviewer and customers have no stable invented identities.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0112-001` | Sui reports a coach asked for diet review before a swim competition, criticizing meat bias and mentioning plant protein. Hime offers tofu-shop varieties; Sui enjoys them, and Hime offers daily delivery. | A:P2–49; `KNOW-0163`; `REL-0331`–`0338`; `THREAD-0011`. Coach's full instruction, nutrition prescription and measured benefit are unavailable. |
-| `EV-B0112-002` | Sui later reports a coach's overeating reprimand and lists only tofu with different toppings. Sumire prepares a tofu hamburger to retain Sui's liked food and explains her interpretation of balanced meals; Sui likes it. | B:P1–46; `KNOW-0164`–`0165`; `REL-0331`–`0336`; `THREAD-0011`. No clinical plan, verified food composition or causal contest benefit follows. |
-| `EV-B0112-003` | Rona supplies okara doughnuts as a sweet change; Coney eats the remaining supply, and Sui shares her portion with Player while saying excess is unwise. Player says Sui's body is no longer hers alone. | B:P47–52; C:P1–40; `KNOW-0166`; `REL-0335`–`0338`; `UNIT-0002`. Treats are not a certified athletic diet; manager care is not ownership. |
-| `EV-B0112-004` | A reported swim win and Sui's interview praise bring customers to the Nonohara shop. Peers help serve; customers ask about becoming a swimmer or slimmer, and Sui responds broadly. Hime reports that the surge keeps her from Nanasta and asks for relief, while Sui suggests tofu for her stamina. | C:P42–70; `KNOW-0167`; `REL-0331`–`0338`; `THREAD-0007`; `UNIT-0005`. No viewed race, causal diet proof, customer outcome, verified profit or durable staffing/promotion plan. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0011` | Sui's single-minded protective/action model remains `OPEN`. B0112 shows a dietary version: she extends a coach's plant-protein example into tofu-only meals and is corrected through Sumire's practical food substitution. After a reported win she enthusiastically publicizes the shop while underweighting Hime's finite labor. The local food correction and Hime's request do not prove she will generalize balance to publicity or health claims. A:P2–49; B:P1–46; C:P42–70. |
-| `THREAD-0007` | Hime's shop/household labor remains `OPEN`. Her product expertise and offer benefit Sui, and Sui's interview brings demand. Peers help, but Hime says the surge prevents Nanasta attendance and asks Sui to slow it. No stable staffing, rest, pay or promotional boundary is enacted. A:P15–43; C:P42–70. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0356` | `ADVICE_TO_PRODUCT_EXAMPLE` | Sui's second-hand coach account in `EV-B0112-001` → Hime's tofu offer and Sui's acceptance; no complete coach plan is available. |
-| `EDGE-0357` | `LITERALIZATION_TO_EXCESS` | Sui's focused tofu intake after `EV-B0112-001` → reported overeating scolding in `EV-B0112-002`. Different toppings do not make a fully varied food pattern. |
-| `EDGE-0358` | `PRACTICAL_REFRAME` | Sumire's liked-food tofu hamburger in `EV-B0112-002` → Sui's acceptance of a more flexible interpretation. This is local understanding, not a certified nutrition plan or race cause. |
-| `EDGE-0359` | `SCARCITY_AND_SHARING` | Coney's doughnut depletion in `EV-B0112-003` → Sui's sharing with Player; the comic incident does not validate a portion rule. |
-| `EDGE-0360` | `PUBLICITY_CREATES_DEMAND` | Reported race win and Sui's interview praise in `EV-B0112-004` → shop rush. Sequence does not prove tofu caused victory or quantify revenue. |
-| `EDGE-0361` | `DEMAND_STRAINS_CARE_WORK` | Shop rush in `EV-B0112-004` → Hime's reported loss of Nanasta time and plea for rest. Peer help is visible, but capacity remains unresolved. |
-
-`T7S_B0112_CLOSE-20260926`: four chapter events, six bounded edges; existing `THREAD-0011` and `0007` advanced without new thread, world state, clinical advice, race verdict beyond report or total i-n-g chronology.
-
-## B0113 Shizuka at the fish shop and the unequal household exchange
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.15. [B0113](../02%20Readings/T7S_B0113_DEEP_READING.md) owns the A/B/C locator key. B0009 and B0011 are bounded household/shop context; native chapter routing is not a total fictional chronology.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0113-001` | Shizuka reports her grandfather disliked her Kuonji-group solution to a shopping-district question because it misses ordinary fans' lives. Wanting to know peers better, she accepts Sawara's offer to stay and work at the Harumi fish shop after the Player asks her. | A:P2–45; `KNOW-0168`; `THREAD-0012`. The grandfather's `ordinary people` category is his framing, not a mastered homogeneous class. |
-| `EV-B0113-002` | Sawara proposes a paired visit to Kuonji home. Shinju refuses to leave the shop; Kajika resists going alone but attendant Oosugi takes her. | A:P46–66; `KNOW-0169`; `REL-0343`–`0346`. Shizuka's agreement to her own visit does not grant consent for Kajika's. |
-| `EV-B0113-003` | Shizuka interprets fish-shop `マケる` as giving a luxury Kuonji knife with flounder. A crowd gathers; guards offer help and her helicopter-borne grandfather offers to buy all fish. Shinju cancels the knife, guards and buyout and forbids landing. | B:P1–45; `KNOW-0170`; `UNIT-0006`; `THREAD-0012`. Knife price/transfer, complete buyout, landing, and financial effects are unproved. |
-| `EV-B0113-004` | Shinju calls Shizuka a friend and guides a regular customer's fish purchase by knowing her husband's taste and cat, adding surplus stock. Shizuka sees heavy shop work and recognizes the cost of fans' earnings; Sawara says customer smiles and good fish make the work joyful. | C:P2–67; `KNOW-0171`; `REL-0339`–`0342`; `UNIT-0006`. A situated sale and labor account are not universal worker economics. |
-| `EV-B0113-005` | Shizuka thanks working fans at a public address, then invites Nanasta merchandise purchases. Sawara and Shinju report online notice, more customers and higher shop sales. Kajika returns and says her Kuonji-house night was lonely; Shizuka offers a future shared sleepover. | C:P68–88; `KNOW-0172`; `REL-0343`–`0346`; `UNIT-0002`; `THREAD-0012`. No net profit, durable exchange or completed future sleepover follows. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0012` | Shizuka's outward experience and Kuonji-resource reciprocity remain `OPEN`. Her chosen shop stay lets her see customer-specific judgment and work/fan cost, while her luxury promotion and grandfather's attempted intervention must be stopped by Shinju's shop boundary. Her later gratitude and merch invitation coexist. Kajika's involuntary lonely mansion stay prevents the exchange being recorded as equally beneficial. A:P2–66; B:P1–45; C:P2–88. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0362` | `REPORTED_CRITIQUE_TO_VOLUNTARY_STAY` | Grandfather's reported criticism and Shizuka's wish to learn in `EV-B0113-001` → her accepted Harumi stay; Sawara's offer is the proximate opportunity. |
-| `EDGE-0363` | `ASYMMETRIC_EXCHANGE_CONSENT` | Shizuka's chosen stay in `EV-B0113-001` is paired by Sawara with `EV-B0113-002`, but Shinju refuses and Kajika protests; no group-wide consent. |
-| `EDGE-0364` | `RESOURCE_SCALE_OVERFLOWS_SHOP` | A small-service lesson in `EV-B0113-003` → Shizuka's luxury-knife offer, crowd and proposed Kuonji support. Reputation and crowd are shown, completed transfer is not. |
-| `EDGE-0365` | `LOCAL_AUTHORITY_BOUNDS_INTERVENTION` | Shinju's refusal in `EV-B0113-003` stops the knife/guard/buyout proposals before completion; it does not negate friendship with Shizuka. |
-| `EDGE-0366` | `PARTICULAR_KNOWLEDGE_TO_SERVICE` | Shinju's knowledge of one regular household in `EV-B0113-004` → flounder recommendation and extra fish from surplus; no generic gift rule. |
-| `EDGE-0367` | `LABOR_EXPERIENCE_TO_PUBLIC_PITCH` | Shizuka's work and Sawara's account in `EV-B0113-004` precede the gratitude/merch address in `EV-B0113-005`; sequence supports local learning, not full ethical resolution or quantified sales causality. |
-| `EDGE-0368` | `SWAP_COST_CORRECTS_UNIVERSAL_BENEFIT` | Kajika's reported loneliness in `EV-B0113-005` defeats Sawara's early universal-benefit account of `EV-B0113-002`; offered future sleepover is not observed repair. |
-
-`T7S_B0113_CLOSE-20260926`: five chapter events, seven bounded edges and existing `THREAD-0012` advanced; no new world/thread record, total i-n-g chronology, full sale audit or equal-consent fiction.
-
-## B0114 Suss study camp, rest boundary and unconsulted reward
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.16. [B0114](../02%20Readings/T7S_B0114_DEEP_READING.md) owns the A/B/C locator key. B0010 supplies the established fourteen-year-old/manager-boundary context. The father is an existing role route `IDENTITY-0031`, not a newly named character; menu order is not total chronology.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0114-001` | Musubi rebukes Suss's poor online-school marks; Suss receives an email she says is her father's warning to come home if results stay poor. Musubi, Haru and Sumire offer to help before a one-week-away retest. | A:P2–40; `KNOW-0173`; `THREAD-0013`. Musubi's residency/curriculum statement is her understanding, not verified law; father is not directly heard. |
-| `EV-B0114-002` | English-only texts make peer teaching harder; Musubi offers subject knowledge plus dictionary work and orders an immediate weeklong Nanasta study camp. Suss initially resists. | A:P41–72; C:P15–18; `KNOW-0174`; `UNIT-0002`. No complete curriculum or durable accommodation is documented. |
-| `EV-B0114-003` | Sumire cooks fried udon when Suss says hunger blocks study; Suss grows sleepy and says she cannot persist. The Player offers broad help. Sawara privately speaks with Suss, then Suss apologizes and explicitly requests tutoring. | B:P1–55; `KNOW-0175`; `REL-0349`–`0356`. Sawara's bargain is withheld here and disclosed later; a broad help offer is not specific contact assent. |
-| `EV-B0114-004` | Suss works through Musubi's diagram but nods off after three hours without a break. Sumire flags the duration; Musubi proposes one last problem and rest, citing bodily harm from overexertion. Sawara bars Player contact until results. | B:P56–96; `KNOW-0176`; `REL-0347`–`0352`. Local stopping point does not certify the full week safe. |
-| `EV-B0114-005` | Suss reports all retests passed, with Haru confirming passing marks. She thanks Sumire, Haru and Musubi. Sawara reveals she promised Suss access to the Player as a reward, citing his earlier broad offer, without his consultation; he objects as Suss seeks a hug. | C:P1–78; `KNOW-0177`; `REL-0347`–`0356`; `THREAD-0013`. No father response, future grades, unlimited reward completion or valid transferred consent. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0013` | Suss's plural belonging and professional/guardian boundaries remain `OPEN`. She fears leaving Nanasta after her father's conditional email and successfully works with peer support. Her chosen affection toward the Player is real, but Sawara cannot promise his intimate availability as a prize; the Player is excluded from the deal and later protests. The reported all-pass retest does not settle father agreement, immigration law, schooling arrangements or manager/minor boundaries. A:P17–72; B:P1–96; C:P1–78. |
-| `THREAD-0014` | Sawara's perceptive but intrusive care remains `OPEN`. She finds a reward that Suss finds motivating and enforces study-period distance, yet does so by treating the Player's nonspecific offer as authority to promise his person without asking. The local academic result does not make this a consent rule. B:P26–41,88–95; C:P36–78. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0369` | `FATHER_WARNING_TO_RETEST_URGENCY` | Suss's report in `EV-B0114-001` → fear of departure and peer study mobilization; no independent legal determination or father reply. |
-| `EDGE-0370` | `LANGUAGE_BARRIER_TO_DICTIONARY_WORK` | English-only materials in `EV-B0114-002` → Musubi's dictionary plan and Haru's later lookup help, not effortless expertise. |
-| `EDGE-0371` | `FOOD_AND_FATIGUE_INTERRUPT` | Sumire's meal and Suss's later drowsiness in `EV-B0114-003` delay work; nutritional causation is not assessed. |
-| `EDGE-0372` | `UNDISCLOSED_INCENTIVE_TO_STUDY` | Sawara's private proposal during `EV-B0114-003`, disclosed in `EV-B0114-005`, precedes Suss's renewed effort; exact motive share is unknown. |
-| `EDGE-0373` | `CARE_LIMITS_CRAMMING` | Three hours' fatigue in `EV-B0114-004` → Musubi's one-more-problem stopping point, correcting her earlier no-time-to-waste push. |
-| `EDGE-0374` | `PEER_WORK_TO_REPORTED_PASS` | Tutoring, lookup, food, Suss's work and rest precede reported all-pass result in `EV-B0114-005`; no controlled causal attribution or later grade trajectory. |
-| `EDGE-0375` | `BROAD_OFFER_MISUSED_AS_CONSENT` | Player's offer to help in `EV-B0114-003` → Sawara's unconsulted reward promise revealed in `EV-B0114-005`; his objection defeats a claimed authorization, irrespective of comic presentation. |
-
-`T7S_B0114_CLOSE-20260926`: five chapter events, seven bounded edges and existing `THREAD-0013`/`0014` advanced; no new world/thread record, immigration-law finding, total i-n-g chronology or transferred consent.
-
-## B0115 Sawara ability, preference and collaborative fit
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.17. [B0115](../02%20Readings/T7S_B0115_DEEP_READING.md) owns the A/B/C locator key. B0011/B0113/B0114 give bounded Sawara care and trick context; chapter-menu order is not total chronology. Designer and callers remain roles without invented stable identities.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0115-001` | A designer invited the Player and Sawara to inspect/plan a Nanasta costume. He reports several show models stranded after a no-injury traffic accident; Sawara volunteers for a show she wished to try once, and designer/Player praise the result. | A:P2–48; `KNOW-0178`; `UNIT-0002`. No independent accident, contract/pay, technical runway, full audience or dress approval audit. |
-| `EV-B0115-002` | Calls offer Sawara another runway, news and anime voice work. Shinju/Kajika describe her spontaneous capabilities; Player plans career expansion. Sawara declines because she wants idol work with her sisters, not those new occupations. | B:P1–57; `KNOW-0179`; `REL-0357`–`0364`; `THREAD-0014`. A named offer cannot simply be transferred to Momoka. |
-| `EV-B0115-003` | Shinju distinguishes capacity from interest, reports Sawara's uneven school work and neighborhood `残念女王` nickname; Sawara says she may want skydiving. | B:P23–35,58–70; `KNOW-0180`; `THREAD-0014`. The school/rank/nickname are attributed, and skydiving is no booked activity. |
-| `EV-B0115-004` | Coney stages a story that a Nanasta room contains a secret available only to a legendary idol. Sawara accepts cross-media offers to pursue the challenge; Shinju says she has seen Coney enter the ordinary storeroom, and Coney admits she has no fulfillment plan. | B:P71–77; C:P1–47; `KNOW-0181`; `REL-0361`–`0364`. No supernatural lock, verified secret, attained legend or informed Sawara knowledge of Coney's uncertainty. |
-| `EV-B0115-005` | Player gets phone reports that Sawara's later runway dance obscured outfits, her news strayed off topic, and voice ad-libs disrupted co-actors despite audience amusement; Shinju reiterates talent need not fit task. | C:P48–73; `KNOW-0182`; `REL-0357`–`0360`; `UNIT-0002`. Productions are not directly watched here; exact reception, contracts, repair and Sawara's response unknown. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0014` | Sawara's care, appetite for play and sisters' continuing household/work relation remain `OPEN`. She enters one emergency runway voluntarily, refuses expansion because her present idol work with Shinju/Kajika is sufficient, then changes course for Coney's unsupported room challenge. Shinju's account separates competence from desire and collaborators' aims; later phone reports suggest the latter mismatch without proving her worth is `wasted`. A:P2–48; B:P1–77; C:P1–73. No durable job policy or Sawara response to the reports. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0376` | `REPORTED_ABSENCE_TO_VOLUNTARY_SUBSTITUTE` | Designer's reported model delay in `EV-B0115-001` → Sawara's chosen one-time runway; no accident file or contract terms. |
-| `EDGE-0377` | `VISIBLE_SUCCESS_TO_OFFER_CLUSTER` | Praised first show in `EV-B0115-001` precedes model/news/voice offers in `EV-B0115-002`; exact selectors and reasons for each offer are unverified. |
-| `EDGE-0378` | `ABILITY_NOT_OBLIGATION` | Shinju's ability account in `EV-B0115-003` differs from Sawara's explicit refusal in `EV-B0115-002`; talent does not compel career expansion. |
-| `EDGE-0379` | `FALSE_OR_UNSUPPORTED_PREMISE_TO_CHOICE` | Coney's legendary-room challenge in `EV-B0115-004` → Sawara's later acceptance of the declined offers; she has not been told Shinju/Coney's doubts. |
-| `EDGE-0380` | `INTEREST_TO_INTENSE_WORK` | Sawara's new curiosity in `EV-B0115-004` precedes Player's observation that she works hard in `EV-B0115-005`; no legendary outcome follows. |
-| `EDGE-0381` | `PERFORMANCE_TO_TASK_MISMATCH` | Phone reports in `EV-B0115-005` distinguish popular/amusing performance from clothes visibility, news function and ensemble voice coordination. |
-| `EDGE-0382` | `CORRECTION_WITHOUT_CONFIRMED_UPTAKE` | Shinju's `EV-B0115-005` explanation challenges Player's earlier expansion/legend inference; his closing `migratory bird` image is not a settled production plan. |
-
-`T7S_B0115_CLOSE-20260926`: five chapter events, seven bounded edges and existing `THREAD-0014` advanced; no new world/thread record, supernatural room, total i-n-g chronology or career-fit verdict beyond partial reports.
-
-## B0116 Kajika's framed space trial and unequal retrospective consent
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.18. [B0116](../02%20Readings/T7S_B0116_DEEP_READING.md) owns the A/B/C locator key and the fiction/reveal distinction. B0011/B0113 give bounded Kajika sister/choice context; menu order is not total chronology. `HAL777` and `Shi-3PO` are performed story roles, not new actual-world identities, machine species or world states.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0116-001` | Player imagines a possible Kajika solo image without an existing solo project or her input; Coney proposes `cosmic idol`. | A:P0–20; `KNOW-0183`; `THREAD-0014`. No authorized solo plan, sexy image adoption or travel decision. |
-| `EV-B0116-002` | In an immersive space frame, Kajika/Player awaken disoriented in a cockpit set; Haru-voiced `HAL777` asserts spaceflight and routine 2034 launches. | A:P21–59; `KNOW-0184`; `WORLD-0025` remains unchanged. The later museum reveal defeats literal space-history uptake. |
-| `EV-B0116-003` | Framed trials attach described light electric shocks for Kajika's failures to Player and threaten his space ejection; Kajika dances after exercise to protect him, and he praises her effort. | B:P1–75; `KNOW-0185`; `REL-0365`–`0372`. Actual voltage/dance precision unverified; ejection is fictional threat. |
-| `EV-B0116-004` | `HAL777` narrates false Earth destruction/machine rule, and Shinju-as-`Shi-3PO` stages a protective farewell that Kajika experiences as grief. | C:P1–43; `KNOW-0186`; `REL-0369`–`0370`. No real apocalypse, implanted family memory, robot sacrifice or loss of Shinju. |
-| `EV-B0116-005` | Coney reveals a space-museum guide audition/experience, while Player says they were moved inside asleep and questions earlier tea. Coney reports Kajika's guide casting. Kajika says she enjoyed much of it, felt sadness and gained some confidence; Player says he does not forgive the method. | C:P44–70; `KNOW-0187`; `THREAD-0014`; `UNIT-0002`. No tea-composition proof, informed prior assent, formal casting/pay/safety terms or future confidence measurement. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0014` | Kajika's chosen support motive and separate assent remain `OPEN`. The Player first imagines solo branding without her participation. In Coney's unannounced museum fiction Kajika decides to protect him, completes the presented dance, and later reports pleasure, grief and a little more confidence; this is not proof that she needed deceptive peril or wished a solo debut. The Player's distinct objection and unknown sleep/tea mechanism preserve the consent boundary. A:P0–59; B:P1–75; C:P1–70. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0383` | `UNCONSULTED_BRAND_PROBLEM_TO_STAGED_PITCH` | Player's hypothetical solo-position problem in `EV-B0116-001` → Coney's cosmic-idol idea, without Kajika's stated solo request. |
-| `EDGE-0384` | `FRAME_ENTRY_NOT_WORLD_CHANGE` | Discontinuity into `EV-B0116-002` → space-ship presentation; `EV-B0116-005` later identifies it as a museum scenario, not actual 2034 travel. |
-| `EDGE-0385` | `FAILURE_PUNISHES_OTHER` | Trial failure in `EV-B0116-003` → represented electrical punishment of Player and Kajika's guilt; device impact remains unknown. |
-| `EDGE-0386` | `THREAT_TO_PROTECTIVE_EFFORT` | Fictional ejection threat in `EV-B0116-003` → Kajika's chosen fatigued dance for Player; achievement is not evidence the false threat was ethically needed. |
-| `EDGE-0387` | `SCRIPTED_FAREWELL_TO_REAL_FEELING` | `Shi-3PO` sacrifice scene in `EV-B0116-004` → Kajika's reported sadness in `EV-B0116-005`, without an actual sibling death. |
-| `EDGE-0388` | `REVEAL_RECLASSIFIES_CLAIMS` | Museum disclosure in `EV-B0116-005` bounds `EV-B0116-002`/`004` as fiction and limits the trial's real job result to reported guide casting. |
-| `EDGE-0389` | `DIVERGENT_RETROSPECTIVE_JUDGMENT` | Kajika's enjoyment/confidence and Player's non-forgiveness in `EV-B0116-005` coexist; neither retroactively grants the other advance consent. |
-
-`T7S_B0116_CLOSE-20260926`: five chapter events, seven bounded edges and existing `THREAD-0014` advanced; no new real world/thread state, robot identity, literal 2034 space history or consent-by-outcome rule.
-
-## B0117 Shinju child-show performance and particular play
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.19. [B0117](../02%20Readings/T7S_B0117_DEEP_READING.md) owns the A/B/C locator key. B0011 established elementary-age Shinju and shop-accounting interest; B0113/B0116 are bounded comparison, not total i-n-g chronology. Children's-show host and guest children remain local roles without invented stable identities.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0117-001` | After an awkward children's-show rehearsal Shinju says staff were unimpressed, asks Player to correct her un-childlike speech, and woodenly tries his `big brother`/bright register. | A:P0–48; `KNOW-0188`; `THREAD-0014`. Her age and ordinary intellect are not mutually exclusive, and staff's eventual evaluation is not given. |
-| `EV-B0117-002` | Sumire objects to forced wording and suggests play. In a family-role game Shinju asks income, living standard and shared childcare scheduling; Player/Sumire grow flustered. | B:P1–35; `KNOW-0189`; `REL-0377`–`0378`. These are play settings, not real salary/marriage/household obligations. |
-| `EV-B0117-003` | Momoka offers children's animation. Shinju tests transformation timing, identity concealment and the fictional enemy empire's political logic; Player sees the childlike project has not worked. | B:P36–61; `KNOW-0190`. Political speculation concerns the anime fiction, not actual T7S world institutions. |
-| `EV-B0117-004` | Sawara/Coney take over coaching. At recording Shinju uses her normal formal voice; they say they never corrected it, despite Player's protest. | C:P1–58; `KNOW-0191`; `REL-0373`–`0376`. Their off-page interval and production staff's final judgment remain unavailable. |
-| `EV-B0117-005` | Shinju draws an unusual frog and receives a child's `cute` praise, thanks her, then reads macroeconomics openly because she no longer wishes to suppress an interest as un-childlike. Player revises his age interpretation. | C:P59–92; `KNOW-0192`; `REL-0373`–`0380`; `THREAD-0014`. One child's response is not full audience or competency proof; self-censorship change may or may not endure. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0014` | The Harumi sisters' care and Shinju's agency remain `OPEN`. Shinju seeks help for a child-show role and initially treats her formal speech/interests as disqualifying. Sawara and Coney stop mannerism policing, while a child responds to Shinju's particular frog knowledge; Shinju herself extends the lesson to open economics reading. This does not flatten her into `really just a child`, erase staff expectations, or certify future role fit. A:P0–48; B:P1–61; C:P1–92. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0390` | `REHEARSAL_FEEDBACK_TO_SELF_CORRECTION` | Weak staff/self assessment in `EV-B0117-001` → Shinju's requested speech-monitoring; no final staff verdict yet. |
-| `EDGE-0391` | `SURFACE_MIMICRY_TO_STIFFNESS` | Player's `big brother` register in `EV-B0117-001` → wooden practice, prompting Sumire's alternative in `EV-B0117-002`. |
-| `EDGE-0392` | `PLAY_REVEALS_EXISTING_REASONING` | House-play in `EV-B0117-002` → Shinju's income/childcare questions, without real marriage or adult status. |
-| `EDGE-0393` | `FICTION_QUERY_REVEALS_ENGAGEMENT` | Children's anime in `EV-B0117-003` → Shinju's earnest rule/political questions, not a world-state finding. |
-| `EDGE-0394` | `NONCORRECTION_TO_NATIVE_PRESENTATION` | Sawara/Coney's choice in `EV-B0117-004` → Shinju keeps formal speech on air, without an audited producer approval. |
-| `EDGE-0395` | `PARTICULAR_KNOWLEDGE_TO_CHILD_RESPONSE` | Shinju's unusual frog drawing/explanation in `EV-B0117-005` → one child's compliment and her thanks; not a representative ratings sample. |
-| `EDGE-0396` | `LOCAL_ACCEPTANCE_TO_UNHIDDEN_INTEREST` | On-air encounter in `EV-B0117-005` → Shinju's stated decision to read economics without child-image self-censorship; durability unknown. |
-
-`T7S_B0117_CLOSE-20260926`: five chapter events, seven bounded edges and existing `THREAD-0014` advanced; no new world/thread record, child-audience generalization, total i-n-g chronology or adulthood substitution.
-
-## B0118 Tomoe's protective bridge, shared lead and bodily limit
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.20. [B0118](../02%20Readings/T7S_B0118_DEEP_READING.md) owns the A/B/C locator key. B0080 supplies recurring self-denigration/recognition/nausea motif, not a fixed exact-event chronology; B0038 is later-source context. Audience voices remain local roles, not new stable identities.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0118-001` | Tomoe struggles with backing-dance choreography. Hime demands near-limit effort for shared responsibility; Haru defends her pace. Tomoe reads their difference as her fault and doubts her Nanasta belonging; Player wants her to stay. | A:P2–35; `KNOW-0193`; `THREAD-0021`. Neither peer style establishes a measured skill ceiling or full workload policy. |
-| `EV-B0118-002` | On live day Haru/Hime report a monorail maintenance stop without injury and expect to be late. The audience grows impatient; Player considers explanation. | B:P1–22; `KNOW-0194`; `UNIT-0002`. Transport defect and delay are reported, not independently audited; no contingency plan is shown. |
-| `EV-B0118-003` | Tomoe independently enters before Player's explanation, defends Haru/Hime against abandonment charges, improvises self-deprecation and asks fans to wait, then sings `SAKURA` a cappella. | B:P19–49; C:P1–9; `KNOW-0195`; `REL-0381`–`0386`. Protective agency coexists with low self-worth; performed voice unauditioned. |
-| `EV-B0118-004` | Haru/Hime arrive, ask Player approval for Tomoe to co-lead, gain crowd assent and Tomoe's agreement. Cheers follow the shared stage. Hime apologizes for harsh training and peers affirm Tomoe's belonging. | C:P10–54; `KNOW-0196`; `REL-0381`–`0386`; `THREAD-0021`. Acceptance is real, but pressured by public/peer context and not proof of future capacity. |
-| `EV-B0118-005` | Audience requests encore; Hime assigns Tomoe opening center without advance preparation. Tomoe says it is unexpected, vomits and is taken backstage; a fan asks after her and promises to return, while Tomoe hopes for a future `swan` self. | C:P55–69; `KNOW-0197`; `REL-0383`–`0384`; `THREAD-0016`, `0021`. Fan care is not a medical or workload plan, and prior shared-song success is not erased. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0021` | Smile/self-substitution and performer safety remain `OPEN`. Tomoe's protective song and co-lead acceptance answer one moment of public doubt, while continued self-belittling and renewed vomiting under surprise encore show recognition cannot substitute for graduated load and a real exit option. Hime's apology is local repair, not a lasting limit. A:P2–35; B:P19–49; C:P1–69. |
-| `THREAD-0016` | Image, access and consent in public work remain `OPEN`. Manager and crowd explicitly approve shared lead and Tomoe agrees, but a further center assignment is imposed amid applause without demonstrated preparation or renewed assent. This case adds an ordinary-work safeguarding question without importing later institutional conclusions. C:P21–69. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0404` | `DISCIPLINE_DEFENSE_TO_SELF_BLAME` | Hime/Haru's different care in `EV-B0118-001` → Tomoe's burden interpretation; her conclusion is an actor belief, not proof they fought. |
-| `EDGE-0405` | `REPORTED_TRANSIT_STOP_TO_SHOW_GAP` | Haru/Hime's delayed monorail in `EV-B0118-002` → impatient audience and need for a bridge; exact defect unverified. |
-| `EDGE-0406` | `ACCUSATION_TO_PROTECTIVE_STAGE_ENTRY` | Fans' abandonment accusation in `EV-B0118-002` → Tomoe's unscheduled defense in `EV-B0118-003`, before Player's planned explanation. |
-| `EDGE-0407` | `IMPROVISED_BRIDGE_TO_SHARED_LEAD` | Tomoe's stand in `EV-B0118-003` → Haru/Hime's invitation, manager/crowd permission and Tomoe's assent in `EV-B0118-004`; no technical vocal assessment. |
-| `EDGE-0408` | `HARSHNESS_TO_LOCAL_APOLOGY` | Hime's early discipline in `EV-B0118-001` → stated apology in `EV-B0118-004`; no full workload reform. |
-| `EDGE-0409` | `CELEBRATION_TO_UNPREPARED_ESCALATION` | Cheers and encore in `EV-B0118-004`/`005` → sudden center assignment and Tomoe's overload, not proof the prior shared song failed. |
-| `EDGE-0410` | `BODILY_FAILURE_WITH_FAN_CONCERN` | Tomoe's vomiting in `EV-B0118-005` → backstage move and fan concern/return promise; recognition and physical limit coexist. |
-
-`T7S_B0118_CLOSE-20260926`: five chapter events, seven bounded edges and existing `THREAD-0016`/`0021` advanced; no new world/thread record, technical song verdict, total i-n-g chronology or cured anxiety claim.
-
-## B0119 four middle-school performers and a nearer center
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.21. [B0119](../02%20Readings/T7S_B0119_DEEP_READING.md) owns the A/B/C locator key. B0081/B0035/B0041/B0108 supply bounded Madoka/Makoto/Saori/Rona context; menu order is not total chronology. The four-person streamed live is not named as a durable unit.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0119-001` | Madoka, Makoto, Kajika and Saori rehearse a four-middle-schooler stream live that does not quite cohere. Saori reports a fall/wall impact and rib-side pain; Madoka blames herself, while Coney/Player cannot locate a simple timing fault. | A:P2–55; `KNOW-0198`; `THREAD-0022`. No clinical evaluation, injury clearance or stable group judgment. |
-| `EV-B0119-002` | Saori adds cat-scratch/head-bump injuries. Rona/Sui bring food, propose a break, and dance with the four; the move now feels right. | B:P1–41; `KNOW-0199`; `THREAD-0022`. A doughnut break and ability to dance are not medical clearance or complete choreography proof. |
-| `EV-B0119-003` | Sui says each of the four watches someone else for a lead; Rona says fear drives such looking and describes imagining Nicole when she performs. Both encourage the four to trust a model. | B:P42–59; `KNOW-0200`; `THREAD-0006`. Peer account, not measured psychology or identity replacement. |
-| `EV-B0119-004` | Without the two older dancers, the four retry and report a good fit. Makoto/Saori identify Madoka as immediate lead; Madoka credits Rona/Sui. Coney notes a closer model and vaguely markets the age group to a segment. | B:P60–89; `KNOW-0201`; `REL-0387`–`0394`. No permanent leader appointment, named unit or specified audience segment. |
-| `EV-B0119-005` | After the stream, peers/managers praise it but name Madoka errors, Saori's MC fall and Sawara's unexplained replacement of Kajika. Rona cries over their progress; Madoka says she wanted to dance like Rona, who herself invokes Nicole. | C:P1–37; `KNOW-0202`; `REL-0387`–`0394`; `UNIT-0002`. No directly inspected full live, platform metrics, injury outcome or substitution authorization. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0006` | Rona aspiration/self-authorship remains `OPEN`. Here she explicitly says picturing Nicole helps when she is afraid onstage, and Madoka then says Rona's dance/confidence inspired her. Rona is surprised to be an intermediate model. The chain is a relational resource, not evidence of identity transfer, complete confidence or a rule to copy a predecessor's surfaces. B:P47–53; C:P18–31. |
-| `THREAD-0022` | Saori's injury/performer-safety burden remains `OPEN`. She reports rib-side pain after a fall, later a scratch and head bump, resumes dance and after the live jokes no ribs broke despite an MC fall. Other members call a break and provide food, but no health assessment or work limit is shown. A:P5–23; B:P1–29; C:P1–14. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0411` | `RECIPROCAL_WATCHING_TO_CENTER_GAP` | Four dancers' individually directed attention in `EV-B0119-001` → unresolved formation fit diagnosed in `EV-B0119-003`, not an isolated Madoka fault. |
-| `EDGE-0412` | `BREAK_AND_DEMONSTRATION` | Rona/Sui's food/rest and dance in `EV-B0119-002` → an observed better group fit, without establishing a health clearance or quantified skill. |
-| `EDGE-0413` | `DISTANT_MODEL_TO_NEAR_EXAMPLE` | Rona's Nicole image in `EV-B0119-003` → Madoka's use of Rona as model in `EV-B0119-004`/`005`; neither becomes the other. |
-| `EDGE-0414` | `NEAR_PEER_TO_FORMATION_LEAD` | Madoka's renewed attempt in `EV-B0119-004` → Makoto/Saori's attribution of local lead, without formal permanent appointment. |
-| `EDGE-0415` | `REHEARSAL_TO_REPORTED_LIVE` | Renewed formation precedes praised stream in `EV-B0119-005`; intervening production, full performed quality and audience response uninspected. |
-| `EDGE-0416` | `INJURY_REPORT_WITH_CONTINUED_WORK` | Saori's pain/injuries in `EV-B0119-001`/`002` coexist with rehearsal and `EV-B0119-005` fall; no diagnosed fracture or safe-work determination. |
-| `EDGE-0417` | `PRAISE_WITH_PRODUCTION_GAPS` | Warm post-live assessment in `EV-B0119-005` coexists with errors, Sawara substitution and Coney's vague demographic pitch; success does not document governance. |
-
-`T7S_B0119_CLOSE-20260926`: five chapter events, seven bounded edges and existing `THREAD-0006`/`0022` advanced; no new world/thread/unit record, full live audit, injury diagnosis or total i-n-g chronology.
-
-## B0120 Ayumu's formal service lesson and café-context mismatch
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.22. [B0120](../02%20Readings/T7S_B0120_DEEP_READING.md) owns the A/B/C locator key. B0035/B0078/B0094 supply bounded Ayumu/Kazumi/Miwako context; menu order is not a fictional total chronology. The maid café is Ayumu's outside workplace, not a newly named Nanasta unit.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0120-001` | Ayumu says a Victorian-themed café event forbids her usual `ぽえきゅん` manner. After she clings to Player and he asks her to release, Miwako offers speech lessons, and Ayumu accepts. | A:P2–36; `KNOW-0203`. Neither the initial embrace nor teasing proves Player misconduct; Victorian premises are character claims. |
-| `EV-B0120-002` | Miwako demonstrates ordinary and master-oriented formal language; Ayumu repeatedly slips. Kazumi says her British reading may help and Ayumu welcomes her teaching. | B:P1–43; `KNOW-0204`. Demonstration does not certify period expertise. |
-| `EV-B0120-003` | A week later Ayumu presents a formal costume/register and calls it another maid mode. Her tea tastes bitter to Player/Coney; Chacha supplies a hard-water and milk/sugar explanation. | C:P1–38; `KNOW-0205`. Formal skill is shown; historical accuracy, brewing method and general tea claims are not verified. |
-| `EV-B0120-004` | Ayumu declines Coney's desk-cleaning request under a claimed service contract and rank schema, treating Chacha as lady and Player as worker. Kazumi praises fidelity; Player/Coney see the café-customer mismatch, and Coney floats an insult-maid concept. | C:P39–58; `KNOW-0205`; `REL-0397`–`0400`. No displayed legal contract, verified class status or implemented concept. |
-| `EV-B0120-005` | At a later lesson Ayumu uses her usual voice, says it fits her best, and Player reports the café event trouble-free. She still addresses Chacha as lady when asked for tea, a pseudo-master/servant residue. | C:P59–78; `KNOW-0206`; `REL-0399`–`0400`. Event delivery and future arrangement unobserved. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0418` | `EVENT_CONSTRAINT_TO_HELP_SEEKING` | The reported ban on Ayumu's usual idiom in `EV-B0120-001` → her accepted Miwako lesson, not a documented permanent workplace prohibition. |
-| `EDGE-0419` | `DEMONSTRATION_LIMIT_TO_NEW_TEACHER` | Ayumu's repeated slips after Miwako's models in `EV-B0120-002` → Kazumi's accepted period-themed instruction, not proof Miwako's care failed. |
-| `EDGE-0420` | `TRAINING_TO_ADDED_REGISTER` | Kazumi's week of teaching in `EV-B0120-002` → Ayumu's credible formal demonstration in `EV-B0120-003`, without independent historical authentication. |
-| `EDGE-0421` | `ROLE_FIDELITY_TO_CUSTOMER_MISMATCH` | The enacted contract/rank logic in `EV-B0120-004` → Player/Coney's objection about café customers; no actual contract or class finding. |
-| `EDGE-0422` | `REPORTED_EVENT_TO_PREFERRED_RETURN` | Player's trouble-free event report in `EV-B0120-005` coexists with Ayumu choosing her familiar idiom; no direct customer or full-event review. |
-| `EDGE-0423` | `ROLE_RESIDUE_AFTER_RETURN` | Formal deference in `EV-B0120-004` → Chacha's continued `お嬢様` address in `EV-B0120-005`; playful continuation, not binding service obligation. |
-
-`T7S_B0120_CLOSE-20260926`: five chapter events and six bounded edges; no new world/thread/unit record, historical-authenticity claim, contract finding, complete café-event audit or total i-n-g chronology.
-
-## B0121 Kyoko's horror offer, rehearsal and bounded broadcast report
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.23. [B0121](../02%20Readings/T7S_B0121_DEEP_READING.md) owns the A/B/C locator key. B0031/B0077 and B0041/B0091 supply bounded Kyoko/Ei context; B0119's Saori injuries are a comparison horizon, not an established previous fictional day.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0121-001` | Player brings Kyoko a prime-time horror-special offer after advocacy, assuming her horror viewing makes an abandoned-hospital shoot a fit. Kyoko's excitement about the offer gives way to alarm at the format. | A:P2–44; `KNOW-0207`. No assent to the specified shoot at the initial announcement; casting criteria beyond his assumption unverified. |
-| `EV-B0121-002` | Ei explains Kyoko watches from frightened curiosity. Player apologizes and offers to substitute someone else; Kyoko explicitly insists on taking the job and organizes a Nanasta night rehearsal. | B:P1–33; `KNOW-0208`; `REL-0401`–`0404`. Choice is stated; no risk assessment or fear cure shown. |
-| `EV-B0121-003` | During the three-checkpoint rehearsal, Saori trips over a cable and topples a light, Makoto appears under Player's desk, and Tomoe's crying in a costume room sounds ghostly. Kyoko startles, grabs Player and later asks for his hand. | C:P1–62; `KNOW-0209`. Each local scare has a mundane person/cause; Saori equipment hazard and Tomoe distress remain material, with no injury diagnosis. |
-| `EV-B0121-004` | Kyoko learns Player will attend location and feels less frightened; he privately notes she will be alone while cameras run. | C:P63–71; `KNOW-0210`. Support is conditional; exact shoot/crew/safety arrangement unknown. |
-| `EV-B0121-005` | Player later reports a well-received location shoot and possible repeat interest. Kyoko gripped his arm between takes and asked secrecy. Ei relays an online male-ghost rumor, then identifies the visible figure as Player. | C:P74–103; `KNOW-0211`; `REL-0401`–`0404`. Full broadcast, reach, privacy outcome and future commission uninspected; no confirmed ghost. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0424` | `MISREAD_INTEREST_TO_UNSUITED_OFFER` | Kyoko's horror viewing → Player's initially mistaken format assumption in `EV-B0121-001`; interest is not tolerance. |
-| `EDGE-0425` | `CORRECTION_TO_OFFERED_EXIT` | Ei's fear knowledge in `EV-B0121-002` → Player's apology and alternative offer, not cancellation imposed on Kyoko. |
-| `EDGE-0426` | `EXPLICIT_CHOICE_TO_REHEARSAL` | Kyoko's insistence in `EV-B0121-002` → her self-proposed night rehearsal, without making fear disappear. |
-| `EDGE-0427` | `APPARENT_GHOST_TO_ORDINARY_CAUSE` | Apparent scares in `EV-B0121-003` → Saori/Makoto/Tomoe identifications; local explanations do not adjudicate all spiritual claims. |
-| `EDGE-0428` | `REHEARSAL_TO_SUPPORT_EXPECTATION` | Player's presence in `EV-B0121-003` → Kyoko's conditional comfort in `EV-B0121-004`, while camera-on solitude remains expected. |
-| `EDGE-0429` | `PRIVATE_SUPPORT_TO_FRAME_RUMOR` | Kyoko's off-camera arm-gripping and Player's partial frame appearance in `EV-B0121-005` → a male-ghost rumor that Ei resolves as Player, with no actual footage audit. |
-| `EDGE-0430` | `REPORTED_SUCCESS_WITH_UNRESOLVED_FEAR` | Positive shoot report in `EV-B0121-005` coexists with Kyoko's need for support and secrecy; success is not fear cure or site-safety proof. |
-
-`T7S_B0121_CLOSE-20260926`: five chapter events and seven bounded edges; no new world/thread/unit record, paranormal finding, external-production safety audit or total i-n-g chronology.
-
-## B0122 Honoka's selected role exercise and peer boundary
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.24. [B0122](../02%20Readings/T7S_B0122_DEEP_READING.md) owns the A/B/C locator key. A:P0–4 is a flash-forward to park-date conflict; A:P7 explicitly rewinds one week. B0084/B0085/B0077/B0093 provide bounded character context, not total i-n-g chronology.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0122-001` | After a future-scene hook, Player announces Honoka's former-lover drama role; Honoka doubts she can play an experienced tease. | A:P0–32; `KNOW-0212`. Player's imagined director preference is conjecture; no independent casting criterion. |
-| `EV-B0122-002` | Honoka accepts on condition of practice date with Player, citing no personal dating experience; he accepts, but Kyoko/Rena take over as coaches and she agrees uncertainly. | A:P32–60; `KNOW-0213`; `REL-0405`–`0410`. Her first selected configuration is displaced, not revoked by an explicit refusal. |
-| `EV-B0122-003` | At the script-like amusement park, Kyoko/Rena compete over ride/date styles and admit inexperience. Yumeno intrudes, sexualizes the girls' contact and directs closer practice; Rena asks her to back away from Honoka. | B:P1–61; `KNOW-0214`; `REL-0411`–`0412`. Some peer practice is mutual; Yumeno's perspective is not Honoka's. |
-| `EV-B0122-004` | Yumeno pushes unscripted intimate food/drink sharing; Kyoko/Rena remove her as the exercise becomes uncomfortable. Honoka then asks Player again and says peer dates were fun but did not answer her acting question; he agrees. | C:P1–31; `KNOW-0215`; `REL-0405`–`0412`. Manager–performer role-play remains bounded; no romance or rehearsal protocol shown. |
-| `EV-B0122-005` | Honoka briefly names Player her lover for the exercise, both blush and fall silent. Later Kyoko/Rena praise the aired drama, while Honoka keeps the practice detail secret with Player. | C:P32–51; `KNOW-0216`. No physical intimacy specified or complete drama/technical acting audit. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0431` | `CASTING_GAP_TO_SELECTED_EXERCISE` | Honoka's uncertainty in `EV-B0122-001` → her own request for a date-role exercise in `EV-B0122-002`, not a requirement for actual romantic experience. |
-| `EDGE-0432` | `PEER_CARE_TO_CHOICE_DISPLACEMENT` | Kyoko/Rena's help in `EV-B0122-002` → their competing park methods in `EV-B0122-003`; care and override coexist. |
-| `EDGE-0433` | `COMPETING_METHODS_TO_SCRIPT_REDIRECT` | Park disagreement in `EV-B0122-003` → Player's attempt to mix approaches and return to scripted scenes; neither peer has privileged expertise. |
-| `EDGE-0434` | `INTRUSION_TO_PEER_BOUNDARY` | Yumeno's gaze, proximity and unscripted intimacy directions in `EV-B0122-003`/`004` → Kyoko/Rena's removal of her, with Player's agreement. |
-| `EDGE-0435` | `FAILED_FIT_TO_RENEWED_CHOICE` | Enjoyable but unhelpful peer rehearsal in `EV-B0122-004` → Honoka's explicit renewed request to Player; no inference of dating off script. |
-| `EDGE-0436` | `PRIVATE_EXERCISE_TO_REPORTED_RESULT` | Brief chosen role-play in `EV-B0122-005` precedes peers' drama praise and Honoka's secret, but exclusive causal efficacy and technical quality are unverified. |
-
-`T7S_B0122_CLOSE-20260926`: five chapter events and six bounded edges; no new world/thread/unit record, actual romance, full drama audit or total i-n-g chronology.
-
-## B0123 Rena's love letter, capacity decision and private reply
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.25. [B0123](../02%20Readings/T7S_B0123_DEEP_READING.md) owns the A/B/C locator key. B0085/B0122 supply bounded Rena context; menu order is not total fictional chronology. The letter writer is an unnamed school-club senior in this chapter, not a new stable character route.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0123-001` | Rena finds an addressed letter after club, then is called out at Nanasta for distracted practice and a mistaken live song entrance. | A:P1–39; `KNOW-0217`. Performance error is reported, not acoustically reviewed; Coney's “debut” correction is no public identity disclosure. |
-| `EV-B0123-002` | Rena discloses under group attention that a kind club senior/life attendee wrote a love letter requesting a Monday 18:00 answer; peers infer his feelings while she worries it might be a prank. | A:P40–58; B:P1–23; `KNOW-0218`. Envelope exterior inspected, inner text/senior's direct voice not. |
-| `EV-B0123-003` | Rena considers pretending not to see the letter, then runs when the group presses. Coney offers pro-romance rhetoric, but no formal dating policy is produced. | B:P24–41; `KNOW-0219`. No obligation to accept or written rule. |
-| `EV-B0123-004` | Player follows; Rena states self-doubt, hears praise and an ambiguously phrased “like” clarified as vocational, then says she wants to decline for current club/idol capacity and plans an honest answer. | C:P1–46; `KNOW-0220`; `REL-0413`–`0414`. His prediction of senior acceptance is not prior knowledge of the outcome. |
-| `EV-B0123-005` | Player prevents Coney/Honoka from watching Rena's reply. Rena returns reporting senior acceptance and support for ordinary/idol selves; her teasing manner resumes. | C:P47–71; `KNOW-0221`; `REL-0413`–`0418`. Meeting and future support are reported, not directly shown. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0437` | `LETTER_TO_WORK_DISTRACTION` | Rena's discovery in `EV-B0123-001` → her admitted distraction in rehearsal/live; exact performed mistake uninspected. |
-| `EDGE-0438` | `GROUP_INQUIRY_TO_DISCLOSURE` | Coney's work concern and peers' promise not to laugh in `EV-B0123-001` → Rena's letter disclosure in `EV-B0123-002`; care and pressure coexist. |
-| `EDGE-0439` | `ROMANCE_SPECULATION_TO_FLIGHT` | Group interpretation and reply deadline in `EV-B0123-002`/`003` → Rena's flight, without proving senior's unreported inner motives. |
-| `EDGE-0440` | `ONE_ON_ONE_SUPPORT_TO_CAPACITY_CHOICE` | Player's pursuit/praise in `EV-B0123-004` helps Rena state an already developing refusal grounded in current capacity, not an imposed idol ban. |
-| `EDGE-0441` | `CHOSEN_REPLY_TO_REPORTED_ACCEPTANCE` | Rena's intention in `EV-B0123-004` → her reported answer/outcome in `EV-B0123-005`; no direct meeting or future follow-through. |
-| `EDGE-0442` | `PRIVACY_BOUNDARY_WITH_GROUP_CARE` | Player's blocking of covert observation in `EV-B0123-005` protects a private reply despite earlier collective concern and excitement. |
-
-`T7S_B0123_CLOSE-20260926`: five chapter events and six bounded edges; no new world/thread/unit, dating-policy, named-senior or total i-n-g chronology record.
-
-## B0124 Mimi's cover, hidden load and shared-risk limit
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.26. [B0124](../02%20Readings/T7S_B0124_DEEP_READING.md) owns the A/B/C locator key. B0086 supplies Mimi's prior relational older-sister account, B0118 Tomoe overload and B0105 Xiao context; menu order is not a fictional total chronology.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0124-001` | Player lists same-day administration/calls/stream, misses Rona's concern and hears Tomoe's nausea/failure fear while feeling dizzy, weak and unsteady. Mimi feels forehead heat and suspects a cold. | A:P2–54; `KNOW-0222`. No clinical diagnosis or safety clearance; Rona's need not yet disclosed. |
-| `EV-B0124-002` | Mimi offers cover; Player rests on sofa and locally approves her sample and access to nonconfidential accounting. She completes visible forms/calls as acting contact. | A:P55–61; B:P1–18; `KNOW-0223`. No standing credential, all-task audit or general finance-access rule. |
-| `EV-B0124-003` | Mimi offers Tomoe herb scent, which Tomoe says calms her, and adjusts Rona's stained costume after she finally speaks. Later a completed stream and thanks are reported. | B:P19–48; C:P1–9; `KNOW-0224`; `REL-0421`–`0424`. No clinical treatment, full readiness or performance review. |
-| `EV-B0124-004` | Kyoko praises Mimi and discounts Player; Mimi says she appeared assured for his rest, credits his many roles and admits exhaustion. | C:P5–22; `KNOW-0225`; `REL-0425`–`0426`. Local capability and hidden effort, not permanent replacement. |
-| `EV-B0124-005` | Xiao reports harasser rumor; Rona does not answer Kyoko's Holocom. Mimi takes alarm and goes alone, admits fear; recently ill Player follows and asks her to rely on him, and she names her overfunction habit. | C:P22–64; `KNOW-0226`; `REL-0419`–`0420`. No attack on Rona shown, safe-pursuit protocol or recovery assessment. |
-| `EV-B0124-006` | Coney later says she apprehended a harasser, handed him to police and told Rona; Mimi imagines teaching Coney to rely on others. | C:P65–79; `KNOW-0227`. Capture, transfer and Rona status are Coney's report, not directly witnessed. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0443` | `OVERLOAD_TO_MISSED_NEED` | Player's concentrated work/illness in `EV-B0124-001` → Rona's withheld costume concern and thin performer attention; no generalized competence verdict. |
-| `EDGE-0444` | `ILLNESS_TO_LOCAL_DELEGATION` | Mimi's concern in `EV-B0124-001` → Player's rest and permissioned cover in `EV-B0124-002`, not a formal backup appointment. |
-| `EDGE-0445` | `DELEGATION_TO_MEMBER_SUPPORT` | Mimi's temporary administrative cover in `EV-B0124-002` allows direct Tomoe/Rona care in `EV-B0124-003`; full stream quality remains uninspected. |
-| `EDGE-0446` | `PUBLIC_CONFIDENCE_WITH_HIDDEN_COST` | Mimi's poised cover in `EV-B0124-002`/`003` → Kyoko's praise and Mimi's later exhaustion disclosure in `EV-B0124-004`. |
-| `EDGE-0447` | `RUMOR_AND_UNANSWERED_CALL_TO_PURSUIT` | Xiao's report plus Holocom failure in `EV-B0124-005` → Mimi's solo search, without proving Rona was attacked. |
-| `EDGE-0448` | `PURSUIT_TO_RECIPROCAL_ASK` | Mimi's admitted fear in `EV-B0124-005` → Player's invitation to rely and her explicit request, despite his unresolved illness. |
-| `EDGE-0449` | `REPORTED_CAPTURE_TO_PROSPECTIVE_LESSON` | Coney's retrospective account in `EV-B0124-006` → Mimi's thought that Coney too could learn reliance; no changed Coney practice observed. |
-| `EDGE-0450` | `CARE_WITH_NO_PROTOCOL_PROOF` | Successful local substitution and claimed incident resolution in `EV-B0124-002`–`006` leave backup staffing, clinical, route-safety and police-verification processes unshown. |
-
-`T7S_B0124_CLOSE-20260926`: six chapter events and eight bounded edges; no new world/thread/unit record, medical or legal finding, durable protocol or total i-n-g chronology.
-
-## B0125 Ferb's injury, unoptimized peer time and unfinished commission
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.27. [B0125](../02%20Readings/T7S_B0125_DEEP_READING.md) owns the A/B/C locator key. A:P0–4 precedes the title card and shows Ferb listening unsuccessfully to schoolgirl chatter. B0032/B0077 and B0089/B0078/B0104 supply bounded Ferb/Miu/Kazumi context; menu order is not fictional total chronology.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0125-001` | Ferb struggles with composition; Miu/Kazumi hear near-continuous bass from Nanasta storeroom, and Player identifies a beverage-commercial commission. | A:P0–19; `KNOW-0228`. Overnight practice is Kazumi's observation, not a measured sleep log; exact brief disclosed later. |
-| `EV-B0125-002` | Player sees bleeding on Ferb's playing finger, takes the bass and sets return after healing; Ferb protests, citing unfinished work and first outside-Nanasta paid composition. | A:P20–31; B:P1–25; `KNOW-0229`; `REL-0427`–`0428`. No clinical assessment, specific treatment or general instrument-ban authority shown. |
-| `EV-B0125-003` | Miu volunteers herself/Kazumi to watch and spend off-time with Ferb. Player accepts; Ferb is focused on DTM/air-bass alternatives, does not hear the proposal and is pushed into the plan. | B:P26–44; `KNOW-0230`; `REL-0429`–`0432`. Her assent to continuous monitoring is unclear; later music-shop attempts expose limits. |
-| `EV-B0125-004` | Ferb spends shopping, café, food-court and book time with Miu/Kazumi, initially confused by hours without a specific purpose. Their ideas of ordinary same-age life differ. | C:P1–31; `KNOW-0231`. One friend outing is not a representative definition of high-school life. |
-| `EV-B0125-005` | Player locally judges Ferb's finger improved and returns bass. Ferb connects shared time to the commercial theme, begins a melody and receives praise, then vows to perfect it tomorrow; Player asks Miu to divert her again. | C:P33–69; `KNOW-0232`; `REL-0427`–`0432`. No medical clearance, completed track, client response, auditioned music or durable overwork change. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0451` | `BRIEF_UNCERTAINTY_TO_EXCESS_PRACTICE` | Ferb's composition gap in `EV-B0125-001` → repeated bass work and injury in `EV-B0125-002`; no proof that practice alone caused every creative obstacle. |
-| `EDGE-0452` | `VISIBLE_HARM_TO_WORK_STOP` | Bleeding finger in `EV-B0125-002` → Player's temporary instrument confiscation, a protective but agency-limiting act. |
-| `EDGE-0453` | `RESTRICTION_TO_PEER_WATCH` | Player's stop in `EV-B0125-002` → Miu/Kazumi off-hours plan in `EV-B0125-003`; Ferb's informed assent is not established. |
-| `EDGE-0454` | `UNSTRUCTURED_TIME_TO_NEW_REFERENCE` | Peer hours in `EV-B0125-004` → Ferb's experience of shared enjoyment as creative material in `EV-B0125-005`, not a universal norm for girls. |
-| `EDGE-0455` | `LOCAL_FINGER_JUDGMENT_TO_BASS_RETURN` | Player's visual check in `EV-B0125-005` → returned bass; no professional clearance or quantified healing. |
-| `EDGE-0456` | `NEW_MELODY_WITHOUT_DELIVERY` | Ferb's changed brief interpretation in `EV-B0125-005` → an emerging melody praised locally, not a finished or client-approved commercial track. |
-| `EDGE-0457` | `REFRESHMENT_WITH_RECURRENT_PRESSURE` | Ferb's fun and melody in `EV-B0125-004`/`005` coexist with covert shop playing and next-day perfection vow; the risk pattern remains open. |
-
-`T7S_B0125_CLOSE-20260926`: five chapter events and seven bounded edges; no new world/thread/unit record, clinical clearance, final-song verdict or total i-n-g chronology.
-
-## B0126 false death premise, unsafe tests and bounded correction
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.28. [B0126](../02%20Readings/T7S_B0126_DEEP_READING.md) owns the A/B/C locator key. B0119/B0121 supply bounded Saori injury context; no total fictional order follows from i-n-g menu routing. Chacha's detective costume is a role performance, not certified investigative authority.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0126-001` | Kajika/Player find Saori unresponsive with broken tofu, doughnut, peace sign and wet hair/dry clothing; group presumes murder and worries Player will be suspected. Chacha says culprit hunting is pointless but leads an inquiry. | A:P2–60; `KNOW-0233`; `THREAD-0022`. No clinical check, death confirmation or actual police suspicion. |
-| `EV-B0126-002` | Water drops lead to locker hypothesis. Chacha has Kajika press protesting Player into a divided locker; Makoto shows even a smaller person cannot fit. | B:P1–23; `KNOW-0234`; `REL-0433`–`0434`. A hypothesis is rejected through a painful test, not a proven Saori route. |
-| `EV-B0126-003` | Madoka recalls a splash and disappearance; Chacha pushes unwilling Player into river, showing how he vanishes from one sightline. Hime reports seeing wet Saori, giving towel and tofu. | B:P24–73; `KNOW-0235`; `REL-0433`–`0434`. Possible mechanism, not proof Saori entered river that way; no safety evaluation. |
-| `EV-B0126-004` | Hime relays neighbor's apparent ghost-car collision. Chacha presses Player to reenact being hit; he refuses, then is guilted toward agreement. Kajika finds bent grass before any car test, and Chacha infers a car-strike return to Nanasta. | B:P74–108; `KNOW-0236`. No actual reenactment, verified collision or Saori confirmation. |
-| `EV-B0126-005` | Chacha links Saori's doughnut, Coney's tofu crumbs and soy sauce. Coney admits trading donut for tofu; group falsely escalates that to murder guilt. | C:P1–32; `KNOW-0237`; `REL-0437`–`0438`. Trade not causal proof of fall or violence. |
-| `EV-B0126-006` | Saori reappears and says she came back to change after getting wet, then slipped in wet shoes and fainted. Chacha claims she knew and calls the search boredom relief. | C:P33–55; `KNOW-0238`; `THREAD-0022`. Earlier wetness/road event unresolved; no clinical follow-up shown. |
-
-| ID | Existing responsibility, bounded update |
-| --- | --- |
-| `THREAD-0022` | Saori's injury/performer-safety burden remains `OPEN`. Here a reported slip is followed by loss of consciousness and mistaken death; neither the team's dramatic search nor her return documents assessment of the fainting or related work safety. A:P2–21; C:P33–49. No retrospective diagnosis or total order against B0119/B0121. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0458` | `UNASSESSED_STILLNESS_TO_FALSE_DEATH_PREMISE` | Saori's state/props in `EV-B0126-001` → group murder story without a shown health check. |
-| `EDGE-0459` | `PREMATURE_SUSPICION_TO_AMATEUR_INQUIRY` | Fear of Player as suspect in `EV-B0126-001` → group culprit hunt, not an actual police accusation. |
-| `EDGE-0460` | `LOCKER_TEST_TO_HYPOTHESIS_REJECTION` | Coerced fitting test in `EV-B0126-002` → rejection of hiding-in-locker account; no necessity for the pain shown. |
-| `EDGE-0461` | `SPLASH_TO_POSSIBLE_SIGHTLINE` | Madoka's splash in `EV-B0126-003` → Chacha's forced river demonstration; a possible perception mechanism, not verified Saori history. |
-| `EDGE-0462` | `ROAD_REPORT_TO_UNPROVEN_IMPACT_STORY` | Neighbor's secondhand car report and bent grass in `EV-B0126-004` → Chacha's inferred strike/return; Saori does not confirm. |
-| `EDGE-0463` | `FOOD_CLUES_TO_EXCHANGE_ONLY` | Doughnut, tofu crumbs and soy sauce in `EV-B0126-005` → Coney's admitted trade, not culpability. |
-| `EDGE-0464` | `TRADE_TO_FALSE_GUILT_ESCALATION` | Group's leap after `EV-B0126-005` → accusation that Coney harmed Saori; `EV-B0126-006` contradicts the homicide premise. |
-| `EDGE-0465` | `SURVIVAL_WITH_UNRESOLVED_SAFETY` | Saori's return and fall account in `EV-B0126-006` revise the death story but leave prior wetness and loss-of-consciousness evaluation open. |
-
-`T7S_B0126_CLOSE-20260926`: six chapter events, eight bounded edges and existing `THREAD-0022` advanced; no new world/thread/unit, crime, diagnosis or total i-n-g chronology record.
-
-## B0127 Miu's undisclosed idol work and two valued memberships
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.29. [B0127](../02%20Readings/T7S_B0127_DEEP_READING.md) owns the A/B/C locator key. B0089/B0102/B0084/B0125 are bounded comparison horizons; menu order is not total fictional chronology. Miu's outside friend is unnamed and never directly heard here.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0127-001` | Miu struggles with Holocom contact, is distracted during trio stream planning, declines Player's offer to be excused and asks whether friendship survives infrequent meetings. | A:P0–49; `KNOW-0239`. No message text, sender identity or emergency established. |
-| `EV-B0127-002` | After the stream, Murasaki proposes more practice; Miu fears further friend absence. Murasaki calls work prior and judges the friend as if she knew Miu's idol role; Miu objects. | B:P1–30; `KNOW-0240`; `REL-0439`–`0440`. Performance dissatisfaction reported, not a full technical live verdict. |
-| `EV-B0127-003` | Honoka halts the argument, describes distance from old friends and asks for reflection. Murasaki apologizes for imposing her own measure and proposes that she/Honoka can practice meanwhile. | B:P31–48; `KNOW-0241`; `REL-0441`–`0442`. Local repair, not a negotiated schedule. |
-| `EV-B0127-004` | Coney learns Miu has not disclosed idol work to the friend, offers her own example of friendship across absence and urges honest speech; Miu says she will go to the friend. | C:P1–33; `KNOW-0242`; `REL-0443`–`0444`. Friend meeting, answer and Coney's ambiguous “tofu girl” identity unverified. |
-| `EV-B0127-005` | Next day Miu rejoins Murasaki/Honoka, accepts/apologizes after Murasaki's apology and wants to finish a dance step, saying she better understands friendship. | C:P35–60; `KNOW-0243`; `REL-0439`–`0442`. No direct external-friend response, durable calendar or full live result. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0466` | `UNDISCLOSED_WORK_TO_FRIENDSHIP_STRAIN` | Miu's repeated idol-work refusals without explanation in `EV-B0127-001`/`002` → fear of losing friend, without direct friend testimony. |
-| `EDGE-0467` | `WORK_NEED_TO_FALSE_PREMISE_JUDGMENT` | Murasaki's rehearsal request in `EV-B0127-002` → judgment that friend should understand idol work, though `EV-B0127-004` reveals friend does not know. |
-| `EDGE-0468` | `MEDIATION_TO_PERSPECTIVE_REVISION` | Honoka's lived comparison in `EV-B0127-003` → Murasaki's apology and end of immediate argument, not timetable resolution. |
-| `EDGE-0469` | `DISCLOSURE_GAP_TO_HONEST_CONVERSATION_INTENT` | Coney's question in `EV-B0127-004` exposes the missing premise and Miu decides to speak; actual encounter unshown. |
-| `EDGE-0470` | `ABSENCE_MODEL_WITH_NO_GUARANTEE` | Coney's own friendship-across-distance account in `EV-B0127-004` helps Miu reconsider, not a universal prediction of her friend's reaction. |
-| `EDGE-0471` | `LOCAL_APOLOGY_TO_REHEARSAL_RETURN` | Murasaki's apology and Miu's new resolve in `EV-B0127-005` permit trio rehearsal; no finished performance verdict. |
-| `EDGE-0472` | `RETURN_WITH_EXTERNAL_OUTCOME_OPEN` | Miu's next-day energy in `EV-B0127-005` follows her stated intent but does not prove the friend's exact answer or lasting schedule repair. |
-
-`T7S_B0127_CLOSE-20260926`: five chapter events and seven bounded edges; no new world/thread/unit, stable friend identity, completed external repair or total i-n-g chronology.
-
-## B0128 Monaka's school tour under a mistaken acting requirement
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.30. [B0128](../02%20Readings/T7S_B0128_DEEP_READING.md) owns the A/B/C locator key. B0090/B0125/B0039/B0040 are bounded comparison horizons, not a total fictional sequence. Four schools occur in this chapter's local order; access permissions and their relation to other chapters are not inferred.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0128-001` | Monaka accepts a minor drama role described as a high-school girl, says she is a freeter and did not attend high school while looking for her desired path. | A:P2–31; `KNOW-0244`. The described role does not yet specify its café setting; no general educational conclusion. |
-| `EV-B0128-002` | Kazumi suggests school observation; Musubi warns outsiders could cause trouble; Jedah offers support and Monaka chooses all four friends' schools. | A:P32–45; B:P1–8; `KNOW-0245`. No formal visitor consent or school research arrangement shown. |
-| `EV-B0128-003` | At Ferb's school two fans recognize her, and Monaka's admiring conversation eclipses the intended observation. | B:P9–35; `KNOW-0246`; `REL-0447`–`0448`. Particular fans, not a school-wide popularity measure. |
-| `EV-B0128-004` | Jedah describes online/monthly attendance and daytime student access; her friend Jesse welcomes the visitors, and Monaka communicates about fashion with gesture support. | B:P37–81; `KNOW-0247`; `REL-0449`–`0450`. Local welcome does not prove institutional visitor permission or English fluency. |
-| `EV-B0128-005` | Monaka praises Kazumi's idol costumes in classmates' hearing despite her request for quiet; Kazumi says she will leave early. | C:P1–17; `KNOW-0248`; `REL-0451`–`0452`. Classmates know the report, not the underlying costumes by direct witness. |
-| `EV-B0128-006` | Musubi fears being discovered with Monaka at her school; an idol-club president recognizes Monaka, heads to announce a live, and Musubi refuses. | C:P18–38; `KNOW-0249`; `REL-0453`–`0454`. No announcement, authorized live or performance shown. |
-| `EV-B0128-007` | Monaka thanks peers for their school lives; later says the completed filming was of a high-school café worker and needed no school knowledge. | C:P39–55; `KNOW-0249`. Neither shoot quality nor elapsed interval nor unanimous peer satisfaction is shown. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0473` | `ROLE_DESCRIPTION_TO_PERCEIVED_SCHOOL_GAP` | Minor role description and Monaka's self-described non-attendance in `EV-B0128-001` → felt need for school atmosphere, not objectively necessary research. |
-| `EDGE-0474` | `PEER_SUGGESTION_TO_IMPROVISED_TOUR` | Kazumi's proposal and Jedah's support in `EV-B0128-002` → all-school plan despite Musubi's access warning; no permission record. |
-| `EDGE-0475` | `FERB_RECOGNITION_TO_RESEARCH_DISPLACEMENT` | Ferb's two fans in `EV-B0128-003` → Monaka's praise conversation and forgotten observation, not a general school survey. |
-| `EDGE-0476` | `JEDAH_GUIDANCE_TO_LOCAL_WELCOME` | Jedah identifies the group as friends in `EV-B0128-004` → Jesse's welcome and fashion exchange, without institution-wide authorization. |
-| `EDGE-0477` | `PRAISE_WITHOUT_DISCRETION_TO_KAZUMI_RETREAT` | Monaka's costume disclosures in `EV-B0128-005` → overheard speculation and Kazumi's expressed departure; benign intent does not erase objection. |
-| `EDGE-0478` | `FAN_RECOGNITION_TO_UNAPPROVED_LIVE_PROPOSAL` | Club president's excitement and Monaka's playful offer in `EV-B0128-006` → move toward broadcast room; no completed announcement/live. |
-| `EDGE-0479` | `MUSUBI_REFUSAL_TO_OPEN_EVENT_OUTCOME` | Musubi's explicit refusal in `EV-B0128-006` preserves her position, while the cut leaves others' later actions unseen. |
-| `EDGE-0480` | `CAFE_REVEAL_TO_RESEARCH_PREMISE_REVISION` | Monaka's post-shoot report in `EV-B0128-007` → school observation was not required for this role; filmed result unreviewed. |
-| `EDGE-0481` | `UNNEEDED_RESEARCH_WITH_RETAINED_SOCIAL_EFFECT` | The reveal in `EV-B0128-007` does not cancel the witnessed welcome, embarrassment, refusal and Monaka's gratitude in `EV-B0128-003`–`006`. |
-
-`T7S_B0128_CLOSE-20260926`: seven chapter events and nine bounded edges; no new world, thread or stable school-unit state, school-access finding, completed live, acting verdict or total i-n-g chronology.
-
-## B0129 Ei's one-day shrine show and unanticipated media audience
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.31. [B0129](../02%20Readings/T7S_B0129_DEEP_READING.md) owns the A/B/C locator key. B0041/B0091/B0099/B0092 are bounded comparison horizons, not a total fictional sequence. The opening villain voices are anime content watched by Manon, not a literal threat or independent stable identities.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0129-001` | Manon watches Mikola; peers report boys at school mocked her claim the heroine exists, leaving her crying and later asleep. | A:P0–40; `KNOW-0250`. School dispute is secondhand; immediate distress is reported, not a later child-belief audit. |
-| `EV-B0129-002` | Saori and peers propose a shrine character show; the Player and others ask Ei, who agrees for Manon despite embarrassment. | A:P18–49; `KNOW-0251`; `REL-0455`–`0460`. Consent is one-day local participation under pressure, not indefinite or recorded work. |
-| `EV-B0129-003` | Rehearsal goes well; Player proposes official work and Ei refuses; Saori questions rights; Player cites Coney's staff connection and non-general audience. Rishuri supplies costumes. | B:P1–29; `KNOW-0252`. No license, performer release, contract or official approval displayed. |
-| `EV-B0129-004` | At 7th Shrine the group performs a villain/Mikola battle; Ei overcomes initial hesitation, Manon cheers and a boy says Mikola exists. | C:P1–50; `KNOW-0253`. Immediate represented reception and static effects, not literal magic, enduring belief or auditioned performance. |
-| `EV-B0129-005` | Ei dislikes the short skirt but sees smiling children; Sisara reports Manon/boys reconciled; Ei again declines recurring magical-girl role. | C:P51–64; `KNOW-0254`. Reconciliation is Sisara's observation, and refusal remains effective despite satisfaction with this day. |
-| `EV-B0129-006` | Saori relays Coney's call that the company requests an official show; Coney reportedly recorded, surprising Ei, who has not accepted the new request. | C:P65–75; `KNOW-0255`. Recording contents, distribution path, rights/consent and subsequent decision unshown. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0482` | `CHILD_RIDICULE_REPORT_TO_SHOW_PROPOSAL` | Reported school mockery in `EV-B0129-001` → adults/peers plan a show in `EV-B0129-002`; no direct schoolboy testimony before the show. |
-| `EDGE-0483` | `CARE_REQUEST_WITH_PRESSURE_TO_ONE_DAY_ASSENT` | Multiple requests and Manon's distress in `EV-B0129-002` → Ei's reluctant one-day agreement, not blanket performer consent. |
-| `EDGE-0484` | `ROLE_REHEARSAL_TO_UNINVITED_CAREER_PROPOSAL` | Rehearsal effectiveness in `EV-B0129-003` → Player's official-show suggestion, which Ei explicitly rejects. |
-| `EDGE-0485` | `STAFF_CONNECTION_TO_ASSERTED_CLEARANCE_ONLY` | Player's Coney acquaintance claim in `EV-B0129-003` answers Saori's worry verbally, not with a rights document. |
-| `EDGE-0486` | `COSTUME_AND_ACTING_TO_LOCAL_CHILD_RESPONSE` | Rishuri's costumes/rehearsal in `EV-B0129-003` → staged battle and immediate delight in `EV-B0129-004`, without literal magic or technical verdict. |
-| `EDGE-0487` | `HESITATION_TO_ROLE_COMMITMENT` | Ei's initial stage embarrassment in `EV-B0129-004` → self-cue and energetic performance; not consent to a future series. |
-| `EDGE-0488` | `CHILD_JOY_WITH_RETAINED_REFUSAL` | Smiles and reported repair in `EV-B0129-005` coexist with Ei's repeated no to continuing the role. |
-| `EDGE-0489` | `UNANNOUNCED_RECORDING_TO_COMPANY_SOLICITATION` | Reported Coney video in `EV-B0129-006` precedes reported company interest; precise transmission and authorization unknown. |
-| `EDGE-0490` | `COMPANY_REQUEST_WITH_NO_ACCEPTANCE` | New official-show proposal in `EV-B0129-006` changes the audience for Ei's work but does not override her stated limit or establish a contract. |
-
-`T7S_B0129_CLOSE-20260926`: six chapter events and nine bounded edges; no new world, thread, character identity, rights clearance, official show or total i-n-g chronology.
-
-## B0130 Manon's Magiko outing, queue risk and staged inclusion
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.32. [B0130](../02%20Readings/T7S_B0130_DEEP_READING.md) owns the A/B/C locator key. B0129's heroine is Mikola, whereas this chapter names Magiko; motif/menu adjacency does not establish sequel, common production or total chronology. A:P2–12 is a present mall frame followed by setup flashback and return.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0130-001` | Manon asks to attend a Magiko show; Coney offers schedule cover, Player agrees to accompany her, and Momoka volunteers. | A:P14–46; `KNOW-0256`. No parental/legal relation or formal care protocol shown. |
-| `EV-B0130-002` | Food-court outing becomes a public “Papa” joke initiated by Momoka; Manon joins and says she enjoys the three-person trip. | A:P48–89; `KNOW-0257`; `REL-0461`–`0462`, `0467`–`0468`. Passersby's family guesses are not kinship evidence. |
-| `EV-B0130-003` | Child-priority queue is crowded and partly exposed to sun; Player forgot drinks, Momoka shares hers, and he judges waiting further unsafe. | B:P1–40; `KNOW-0258`. No measured heat, symptoms, injury or general queue rule. |
-| `EV-B0130-004` | Coney's earlier bag yields frozen sports drink, cooling pack and glucose/salt supplies, allowing a continued wait. | B:P41–57; `KNOW-0259`; `REL-0465`–`0466`. Immediate mitigation, not medical clearance. |
-| `EV-B0130-005` | Momoka escorts Manon to the restroom, delays their return to tease Player, and the group reaches front row at audience turnover. | B:P60–70; C:P1–12; `KNOW-0260`; `REL-0463`–`0464`. Not an actual disappearance; care and prank coexist. |
-| `EV-B0130-006` | Coney hosts the show, later says Magiko rescues a front-row child; Player reports Coney steered a villain to take Manon, who afterward cries happily. | C:P13–40; `KNOW-0261`. Prior participation assent and complete stage performance unshown. |
-| `EV-B0130-007` | Sleeping Manon murmurs “Papa” and wishes to go out together again after the earlier public joke. | A:P74–88; C:P41–45; `KNOW-0262`. Referent not resolved; no new father or guardian identity. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0491` | `CHILD_REQUEST_TO_ACCOMPANIED_OUTING` | Manon's desire and concern about going alone in `EV-B0130-001` → Player/Momoka escort, with Coney arranging time off. |
-| `EDGE-0492` | `PUBLIC_GAZE_TO_PERFORMED_FAMILY_LABEL` | Passersby's guesses in `EV-B0130-002` → Momoka's exaggerated “Papa” routine and Manon's uptake, not literal kinship. |
-| `EDGE-0493` | `SHORTCUT_EXPECTATION_TO_HEAT_EXPOSURE` | Momoka's child-line strategy in `EV-B0130-003` meets unexpectedly long sunny wait; no universal child-access rule. |
-| `EDGE-0494` | `MISSING_DRINKS_TO_SHARED_SUPPLY` | Player's omission in `EV-B0130-003` → request for Momoka's juice to Manon, but the drink later runs out. |
-| `EDGE-0495` | `RECOGNIZED_RISK_TO_CONEY_KIT` | Player's decision not to keep waiting without support in `EV-B0130-003` → use of prepared cooling/drink supplies in `EV-B0130-004`; no clinical clearance. |
-| `EDGE-0496` | `HYDRATION_TO_RESTROOM_ASSISTANCE` | Drink in `EV-B0130-004` → Manon's restroom request and Momoka's accompaniment in `EV-B0130-005`; no generalized custody status. |
-| `EDGE-0497` | `ASSISTANCE_WITH_DELAYED_RETURN` | Momoka's real help in `EV-B0130-005` is followed by a teasing delay that worries Player; return is shown. |
-| `EDGE-0498` | `HOST_INTERVENTION_TO_SURPRISE_STAGE_ROLE` | Coney's host/selection role in `EV-B0130-006` produces Manon's staged capture/rescue and Player's worry, without prior assent evidence. |
-| `EDGE-0499` | `POST_SHOW_JOY_WITH_AMBIGUOUS_PAPA` | Manon's happy fatigue in `EV-B0130-006` precedes her sleeping wish in `EV-B0130-007`; neither joy nor prior joke fixes the referent. |
-
-`T7S_B0130_CLOSE-20260926`: seven chapter events and nine bounded edges; no new world, thread, guardian identity, heat-safety verdict, stage-consent record or cross-anime chronology.
-
-## B0131 Yumeno's changed memory, two accidents and unresolved boundary
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.33. [B0131](../02%20Readings/T7S_B0131_DEEP_READING.md) owns the A/B/C locator key. B0093 is the prior completed Yumeno boundary case; comparison does not imply total i-n-g chronology. A:P10–24 is Yumeno's recounted earlier approach to Hime before the displayed chase/first accident.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0131-001` | Yumeno recounts pressing Hime for hug/kiss, Hime refuses and kicks to separate; Yumeno sees her again and rushes forward. | A:P2–33; `KNOW-0263`; `REL-0469`–`0470`. No accepted kiss; Hime's no is explicit. |
-| `EV-B0131-002` | An accident is elided by sound/cuts; first hospital exam reports scratches/no immediate mortal danger, and Yumeno does not recognize peers. | A:P30–53; B:P1–11; `KNOW-0264`. Vehicle/collision path unknown; doctor says shock likely and permanence possible. |
-| `EV-B0131-003` | Discharged Yumeno asks peers to be friends, keeps song/dance skills, and says her own lost memories may be tolerable while their sadness motivates recovery. | B:P12–36; `KNOW-0265`; `REL-0471`–`0476`. One person with altered recognition, not a new identity. |
-| `EV-B0131-004` | Peers try manga, proposed music/massage and Hime's voluntary hand offer; Yumeno does not recall and thanks them. | B:P37–75; `KNOW-0266`. No demonstrated treatment; Hime's present offer does not authorize past pursuit. |
-| `EV-B0131-005` | Hime adopts lay “shock therapy” logic and moves toward an undisclosed kiss; Yumeno warns of danger, then shields Hime in another accident. | C:P1–31; `KNOW-0267`. Kiss not shown; neither impact mechanism nor medical safety established. |
-| `EV-B0131-006` | After second hospital visit Yumeno recognizes peers and resumes prior flirtation; Ferb speculates shock restored memory, while Hime again refuses a demanded kiss. | C:P31–57; `KNOW-0268`. No physician mechanism, full second exam or consent repair. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0500` | `UNWANTED_PURSUIT_TO_HIME_REFUSAL` | Yumeno's repeated hug/kiss pursuit in `EV-B0131-001` → Hime's verbal no and defensive kick, not reciprocal romance. |
-| `EDGE-0501` | `CHASE_TO_ELIDED_FIRST_ACCIDENT` | Yumeno's rush in `EV-B0131-001` precedes `EV-B0131-002`; exact collision mechanics and Hime's causal role are not shown. |
-| `EDGE-0502` | `FIRST_ACCIDENT_TO_BOUNDED_MEMORY_IMPAIRMENT` | First accident precedes lost peer/Nanasta recognition in `EV-B0131-002`; doctor says shock probably caused it, not a comprehensive neurological report. |
-| `EDGE-0503` | `PRESERVED_SKILLS_WITH_LOST_SOCIAL_MEMORY` | `EV-B0131-003` joins continued song/dance capacity with missing autobiographical relations, not separate persons or orientation finding. |
-| `EDGE-0504` | `FRIEND_DISTRESS_TO_RECOVERY_EFFORT` | Yumeno's own report in `EV-B0131-003` ties her wish to remember partly to friends' sadness; no proof she found current life impossible. |
-| `EDGE-0505` | `FAMILIAR_CUES_WITH_NO_RECALL` | Manga/hand/proposed activities in `EV-B0131-004` do not visibly restore memory; present hand assent is specific and bounded. |
-| `EDGE-0506` | `LAY_SHOCK_THEORY_TO_UNINFORMED_KISS_ATTEMPT` | Hime's idea in `EV-B0131-005` → attempted kiss without disclosure to Yumeno; no actual contact or clinical basis shown. |
-| `EDGE-0507` | `DANGER_WARNING_TO_SECOND_ACCIDENT` | Yumeno warns Hime and shields her in `EV-B0131-005`; staging elides the exact hazard and excludes a therapeutic interpretation. |
-| `EDGE-0508` | `SECOND_ACCIDENT_BEFORE_RECOGNITION_RETURN` | Return of old recognition/manner in `EV-B0131-006` follows the incident; temporal sequence alone does not prove effective “shock therapy.” |
-| `EDGE-0509` | `RECOVERY_WITH_RECURRENT_CONSENT_BREACH` | Familiar Yumeno in `EV-B0131-006` again presses for a kiss, while Hime refuses; personality restoration is not relational repair. |
-
-`T7S_B0131_CLOSE-20260926`: six chapter events and ten bounded edges; no new world, thread, split identity, neurological mechanism, actual kiss, second health clearance or consent repair.
-
-## B0132 Miwako's guided festival outing and separate-stage offer
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.34. [B0132](../02%20Readings/T7S_B0132_DEEP_READING.md) owns the A/B/C locator key. B0094/B0037/B0093/B0131/B0125 are bounded comparison horizons, not total fictional order. KUONJI is an audience trip without a booking; the later offer is from a different festival.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0132-001` | Coney/Player ask festival-experienced Miwako to escort members; lineup excitement almost makes her refuse, then Sumire/Ferb's hopes and Yumeno monitoring motivate assent. | A:P2–61; `KNOW-0269`; `REL-0477`–`0484`. No KUONJI performance offer or proven monitoring plan. |
-| `EV-B0132-002` | Miwako chooses shade, teaches multiple listening modes/hydration and shares food while peers explore music and stalls. | B:P1–45; `KNOW-0270`. No independent venue rule, safety certification or unwanted Yumeno contact shown. |
-| `EV-B0132-003` | At a favorite band's set Miwako suppresses excited calls and criticizes front energy privately; Ferb sees her body's response. | C:P1–31; `KNOW-0271`. Band sound/crowd level are Miwako's reports, not audited acoustics. |
-| `EV-B0132-004` | Ferb urges the front; Miwako names jostling/escort risk but pivots to lead the group there. | C:P26–44; `KNOW-0272`. Peers follow, but individual front-area risk assent/geometry unshown. |
-| `EV-B0132-005` | Two spectators remark on a loud attendee; Miwako is embarrassed, while Yumeno, Sumire, Jedah and Ferb say they enjoyed her lead. | C:P45–59; `KNOW-0273`. Local reception, not festival-wide impact or complete safety audit. |
-| `EV-B0132-006` | Later articles photograph/identify Nanasta members; Coney reports another festival's rookie-stage offer to Miwako/Yumeno/Ferb, and Miwako says she has not refused. | C:P60–80; `KNOW-0274`. No acceptance, contract, stable new unit or completed second live. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0510` | `FUTURE_FESTIVAL_PREPARATION_TO_GUIDE_REQUEST` | No current booking in `EV-B0132-001` → request for Miwako's experience as audience escort, not KUONJI stage work. |
-| `EDGE-0511` | `LINEUP_DESIRE_TO_ESCORT_CONFLICT` | Favorite performers in `EV-B0132-001` → Miwako fears excitement will compromise guidance and nearly declines. |
-| `EDGE-0512` | `PEER_HOPE_TO_SCOPED_ASSENT` | Sumire's first-festival wish and Ferb's question in `EV-B0132-001` → Miwako's agreement, not a transfer of all crowd-risk decisions to her. |
-| `EDGE-0513` | `BASE_AND_PLURAL_MODES_TO_INITIAL_SAFETY` | Shade, food, hydration/seated options in `EV-B0132-002` establish local care, not a universal festival protocol. |
-| `EDGE-0514` | `FAN_SUPPRESSION_TO_FERB_RECOGNITION` | Miwako's restrained calls in `EV-B0132-003` → Ferb names the desire to move closer; no external band-quality verdict. |
-| `EDGE-0515` | `FERB_CHALLENGE_TO_FRONT_PIVOT` | Ferb's invitation in `EV-B0132-004` → Miwako's group lead despite a jostling warning; risk not measured away. |
-| `EDGE-0516` | `FRONT_PARTICIPATION_TO_LOCAL_PRAISE` | Group movement in `EV-B0132-004` → peer pleasure/two spectator remarks in `EV-B0132-005`, not crowd-wide quantitative change. |
-| `EDGE-0517` | `PEER_PRAISE_TO_SHAME_REVISION` | Peers' feedback in `EV-B0132-005` revises Miwako's role-model embarrassment locally, without proving all decisions safe. |
-| `EDGE-0518` | `ARTICLE_IDENTIFICATION_TO_OTHER_FESTIVAL_OFFER` | Unplanned exposure in `EV-B0132-006` precedes Coney's reported new offer; exact publisher/selection mechanism not audited. |
-| `EDGE-0519` | `OFFER_WITHOUT_BOOKED_LIVE` | Miwako's “not said no” and Ferb's studio impulse in `EV-B0132-006` leave contract, trio status and performance open. |
-
-`T7S_B0132_CLOSE-20260926`: six chapter events and ten bounded edges; no new world, thread, KUONJI performance, stable trio unit, safety clearance or second-festival booking.
-
-## B0133 Tasha's adult-model aspiration and repaired listening
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.35. [B0133](../02%20Readings/T7S_B0133_DEEP_READING.md) owns the A/B/C locator key. B0130/B0127/B0132 are comparison horizons, not total fictional order. `ジェーンシチナ` and `太夫` are Tasha's terms/analogy, the latter corrected by the Player.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0133-001` | Tasha watches Miwako/Mimi/Miu model and wants to become an admired grown `ジェーンシチナ`. | A:P0–23; `KNOW-0275`; `REL-0485`–`0492`. Tasha does not receive their casting. |
-| `EV-B0133-002` | At the dorm Tasha touches Mimi's chest to model clay; Mimi is surprised/ticklish, and the Player enters without knocking, apologizes, then scolds Tasha. | A:P26–55; `KNOW-0276`. No advance touch assent or durable privacy rule shown. |
-| `EV-B0133-003` | At the sea Tasha pursues adult appearance through enka imagery, milk and makeup; the Player notes lipstick during a schoolbag ad, urges childlike appeal, and they quarrel. | B:P1–32; `KNOW-0277`. No biological maturation effect or adequate response to her hidden motive. |
-| `EV-B0133-004` | Matsuri offers a comic game regimen; the Player again promises future growth; Miu interrupts, offers suitable makeup and asks him to listen to the wish to change. | C:P1–53; `KNOW-0278`. No adult-style assignment authorized. |
-| `EV-B0133-005` | Tasha says she sought Player praise, more work and time with him; he recognizes the listening failure, and both apologize. | C:P54–66; `KNOW-0279`. Her hoped causal link from looks to work remains unproved. |
-| `EV-B0133-006` | Tasha asks to learn makeup from Miu; Player agrees and promises to wait as she grows. | C:P67–81; `KNOW-0280`. The lesson, new work and future adult state are not shown. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0520` | `MODELING_PRAISE_TO_TASHA_ASPIRATION` | Manager-facing reactions at `EV-B0133-001` precede Tasha's ideal; no casting or age transition follows. |
-| `EDGE-0521` | `UNASKED_MOTIVE_TO_BODY_EXPERIMENT` | Tasha's desired adult form in `EV-B0133-002` drives clay/touch; motive does not itself license Mimi's body use. |
-| `EDGE-0522` | `DORM_ENTRY_TO_PRIVACY_OBJECTION` | Player's unannounced entry in `EV-B0133-002` draws teasing/apology; no enduring access policy is established. |
-| `EDGE-0523` | `WORK_ROLE_MISMATCH_TO_MANAGER_RESTRICTION` | Lipstick during a schoolbag ad in `EV-B0133-003` gives a real role concern, not a complete answer to Tasha's desire. |
-| `EDGE-0524` | `CHILD_ROLE_ANSWER_TO_QUARREL` | Repeated wait/grow advice in `EV-B0133-003` and `004` misses present recognition need and prompts refusal to talk. |
-| `EDGE-0525` | `MATSURI_DIVERSION_TO_UNMET_MODEL` | Matsuri's joke in `EV-B0133-004` does not fit the adult women Tasha named; no training regimen is adopted. |
-| `EDGE-0526` | `MIU_INTERVENTION_TO_DISCLOSURE` | Miu's listening challenge in `EV-B0133-004` makes room for Tasha's own motive in `005`, not a mandate for adult styling. |
-| `EDGE-0527` | `MOTIVE_DISCLOSURE_TO_MUTUAL_APOLOGY` | Tasha's account in `EV-B0133-005` changes Player's response and yields mutual apologies, not a work-allocation guarantee. |
-| `EDGE-0528` | `SCOPED_REQUEST_TO_MAKEUP_PERMISSION` | Direct question in `EV-B0133-006` secures a Miu-led lesson, not evidence of its completion. |
-| `EDGE-0529` | `FUTURE_WAIT_WITH_OPEN_RESULT` | Tasha's gradual aspiration and Player's wait in `EV-B0133-006` leave adulthood, jobs, attention and safeguarding open. |
-
-`T7S_B0133_CLOSE-20260926`: six chapter events and ten bounded edges; no new world, thread, completed makeup result, adult-role casting, biological maturation rule or privacy/consent clearance.
-
-## B0134 Shisara's chosen weak-task experiment with Tomoe
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.36. [B0134](../02%20Readings/T7S_B0134_DEEP_READING.md) owns the A/B/C locator key. B0038/B0096 are bounded comparison horizons, not total fictional order. The named `ぼっちーず` is a show-opening gag, not an established unit.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0134-001` | Haru/Tomoe/Shisara's live loses lighting and mic sound; Haru starts an unknown story, Tomoe corrects, Player restores equipment. | A:P0–31; `KNOW-0281`; `REL-0493`–`0498`. Technical root cause, full music and crowd response unreviewed. |
-| `EV-B0134-002` | Backstage Shisara admits she waited silently while Haru/Tomoe filled time; Tomoe acknowledges MC fear and Shisara values not carrying all alone. | B:P1–25; `KNOW-0282`. No general task allocation or anxiety cure. |
-| `EV-B0134-003` | Peer glimpses accompany Shisara's report that delegation aids song/dance focus; Player senses unease as she seeks more rehearsal. | B:P26–47; `KNOW-0283`. Montage is not total schedule or measured performance improvement. |
-| `EV-B0134-004` | Shisara overhears Tomoe trying MC talk despite self-deprecation/nausea, while Haru offers cover and warns against forcing it. | B:P48–63; `KNOW-0284`. No recovery or duty to endure symptoms. |
-| `EV-B0134-005` | Shisara asks for a Tomoe duo live to face her own MC weakness; Player consents with concern and they plan. | C:P1–35; `KNOW-0285`. Locally approved live, not permanent named group. |
-| `EV-B0134-006` | In coordinated comedy suits, duo opens as `ぼっちーず`; planned manzai first meets silence, then some audience laughter/cheers. | C:P36–56; `KNOW-0286`. No uniform crowd or successful intended punchline established. |
-| `EV-B0134-007` | Player reports enjoyable, stronger overall live; Shisara calls the comic mechanism failed and wants study, then says she likes current self. | C:P57–77; `KNOW-0287`. Distinct reception criteria; song and audience aggregate unauditioned. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0530` | `EQUIPMENT_LOSS_TO_IMPROVISED_TALK` | Failure in `EV-B0134-001` forces Haru/Tomoe to fill time; no causal blame on Shisara. |
-| `EDGE-0531` | `TOMOE_CORRECTION_TO_LOCAL_RECOVERY` | Tomoe corrects Haru's story while Player restores equipment; no proved audience-wide comic success. |
-| `EDGE-0532` | `RECOVERY_TO_PEER_COMPETENCE_RECOGNITION` | Backstage `EV-B0134-002` makes Shisara name others' attempted MC and her own silence. |
-| `EDGE-0533` | `DELEGATION_TO_CONCENTRATED_PRACTICE` | Shared labor in `EV-B0134-003` lets Shisara focus on song/dance by her report; no objective skill measure. |
-| `EDGE-0534` | `DELEGATION_TO_AVOIDANCE_REALIZATION` | Same support in `EV-B0134-003` becomes an avoidance concern after `EV-B0134-004`; not a rejection of peers. |
-| `EDGE-0535` | `TOMOE_PRACTICE_TO_SHISARA_PROPOSAL` | Tomoe's risky attempt in `EV-B0134-004` prompts Shisara's chosen duo experiment in `005`; not a duty imposed by Tomoe. |
-| `EDGE-0536` | `PLAYER_CONCERN_TO_SCOPED_SUPPORT` | Player permits `EV-B0134-005` despite duo worry, not a standing new unit. |
-| `EDGE-0537` | `PREPARED_COMEDY_TO_INITIAL_SILENCE` | Planned `ぼっちーず` opening in `EV-B0134-006` meets confusion/silence; matching costume does not equal punchline success. |
-| `EDGE-0538` | `AWKWARD_PERSISTENCE_TO_LOCAL_ENCOURAGEMENT` | Continued awkwardness in `EV-B0134-006` draws some laughter/cheers, not a quantified universal response. |
-| `EDGE-0539` | `DUAL_CRITERIA_TO_MIXED_ASSESSMENT` | Player's overall praise and Shisara's intended-laugh failure in `EV-B0134-007` evaluate different targets. |
-| `EDGE-0540` | `FAILED_MECHANISM_TO_FURTHER_STUDY` | Shisara wants another try and likes her present self in `EV-B0134-007`; no later comedy result is shown. |
-
-`T7S_B0134_CLOSE-20260926`: seven chapter events and eleven bounded edges; no new world, thread, permanent duo unit, technical root-cause finding, measured reception or performed-audio judgment.
-
-## B0135 Jedah's bon-dance difficulty and reciprocal teaching
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.37. [B0135](../02%20Readings/T7S_B0135_DEEP_READING.md) owns the A/B/C locator key. B0132/B0133 and Jedah's earlier chosen-family state are bounded comparisons, not total fictional order. Actor descriptions of bon dance and nationality/rhythm are not treated as independent cultural or musicological authority.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0135-001` | Player authorizes Hime/Manon/Tasha/Shirayuki/Jedah bon-dance job with Hime/Jedah to support younger members; Jedah accepts proposed `やぐら` lead. | A:P0–42; `KNOW-0288`; `REL-0499`–`0506`. Plan, not completed event or full staffing audit. |
-| `EV-B0135-002` | Jedah cannot parse Hime's changing rhythm syllables; Tasha learns readily despite Player's nationality speculation. | B:P1–25; `KNOW-0289`. No universal nationality/taiko/cognition law. |
-| `EV-B0135-003` | After late practice and stopping, Jedah apologizes and withdraws; Player/Hime admit they presumed ease and missed struggle. | B:P28–40; C:P1–9; `KNOW-0290`. Withdrawal is real then, not an event result. |
-| `EV-B0135-004` | Younger members pursue Jedah, who privately views sister's photo and wants to show the dance at home despite continuing difficulty. | C:P10–33; `KNOW-0291`. Sister's direct response and later return unknown. |
-| `EV-B0135-005` | Manon/Tasha/Shirayuki teach via sung rhythm, moonward hand and swaying analogy; Jedah laughs and asks to see more. | C:P34–51; `KNOW-0292`. Renewed practice, not measured mastery. |
-| `EV-B0135-006` | Hime obtains Jedah's yukata through a shopping-district contact; group prepares to leave, and Jedah promises future Holocon footage to absent Player. | C:P52–78; `KNOW-0293`. Public dance, audience response and video not shown. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0541` | `ABSENT_MANAGER_TO_SCOPED_ESCORT` | Player's conflicting job in `EV-B0135-001` yields Hime/Jedah support condition; no full event-safety plan documented. |
-| `EDGE-0542` | `PEER_CONFIDENCE_TO_JEDAH_LEAD` | Hime and younger peers invite Jedah onto `やぐら` in `EV-B0135-001`; endorsement does not prove competence. |
-| `EDGE-0543` | `UNSTABLE_SYLLABLES_TO_PRACTICE_DIFFICULTY` | Hime's changing instruction and Jedah's beat parsing in `EV-B0135-002` block easy uptake; exact musical cause unverified. |
-| `EDGE-0544` | `REPUTATION_ASSUMPTION_TO_MISSED_SUPPORT` | Hime/Player expect Jedah's usual quick learning, then admit in `EV-B0135-003` they missed her struggle. |
-| `EDGE-0545` | `REPEATED_STOP_TO_WITHDRAWAL` | Jedah's late incomplete practice in `EV-B0135-003` precedes stated withdrawal, not a permanent impossibility. |
-| `EDGE-0546` | `SISTER_WISH_TO_CONTINUED_PRIVATE_PRACTICE` | Private motive in `EV-B0135-004` helps explain practice despite withdrawal; no future demonstration proven. |
-| `EDGE-0547` | `YOUNGER_PEERS_TO_EMBODIED_CUES` | Manon/Tasha/Shirayuki return care as teaching in `EV-B0135-005`; no adult expertise transfer claim. |
-| `EDGE-0548` | `EMBODIED_CUES_TO_RENEWED_ENGAGEMENT` | Jedah laughs and asks to see more in `EV-B0135-005`; mastery/public outcome remains open. |
-| `EDGE-0549` | `HIME_MATERIAL_GIFT_TO_WELCOME` | Yukata from Hime's local contact in `EV-B0135-006` is a practical welcoming act, not evidence a dance occurred. |
-| `EDGE-0550` | `PRE_EVENT_PROMISE_WITHOUT_RECORDING` | Group departure/Holocon promise in `EV-B0135-006` stops before show or actual footage. |
-
-`T7S_B0135_CLOSE-20260926`: six chapter events and ten bounded edges; no new world, thread, completed festival show, universal rhythm rule or actual recording.
-
-## B0136 a real watcher within an imagined organization mission
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.38. [B0136](../02%20Readings/T7S_B0136_DEEP_READING.md) owns the A/B/C locator key. B0093/B0131/B0132 and B0098/B0133 are bounded comparison horizons, not total fictional order. Game-organization terms are character constructions; Yumeno's following is a different, observed issue.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0136-001` | Matsuri reports feeling watched; Player/Coney worry, Musubi raises stalking possibility, Momoka introduces secret-organization game theory. | A:P2–37; `KNOW-0294`; `REL-0507`–`0512`. Watcher still unidentified; no legal conclusion. |
-| `EV-B0136-002` | Matsuri joins Momoka's agent mission at mall; others follow with mixed concern/play, while a hidden voice/figure is staged. | A:P38–75; B:P1–14; `KNOW-0295`. No actual organization or acquired weapon shown. |
-| `EV-B0136-003` | Momoka/Matsuri intimidate Rona during VivaDo sampling; Momoka apologizes, but they continue the mission. | B:P15–29; `KNOW-0296`. Rona reports fear; no contact or weapon use shown. |
-| `EV-B0136-004` | Ayumu describes possibly ordinary customers; Player suggests event-goers, then glimpses someone watching. | B:P30–52; `KNOW-0297`. Bags/camouflage/cameras do not prove conspiracy. |
-| `EV-B0136-005` | Matsuri senses someone at arcade, catches a figure recognized as Yumeno, who says she wanted to watch Matsuri. | C:P1–27; `KNOW-0298`. Supports original unease, not another organization. |
-| `EV-B0136-006` | Yumeno cites Matsuri's cosmetics commercial as attraction trigger; Musubi summarizes following, while Matsuri expresses discomfort. | C:P26–43; `KNOW-0299`. No permission, romantic reciprocity or boundary agreement shown. |
-| `EV-B0136-007` | Matsuri/Momoka reject Yumeno as whole explanation, continue conspiracy mission, and Yumeno runs after them. | C:P36–55; `KNOW-0300`. No independently verified second watcher or safeguarding/remedy outcome. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0551` | `UNEASE_TO_REASONABLE_INITIAL_CONCERN` | Matsuri's report in `EV-B0136-001` prompts Player/Coney concern without yet proving identity. |
-| `EDGE-0552` | `GAME_FRAME_TO_ORGANIZATION_BELIEF` | Momoka's sneaking-game theory moves Matsuri into `EV-B0136-002`; not corroborated by real evidence. |
-| `EDGE-0553` | `BELIEF_TO_MALL_ROLE_PLAY` | Agent mission produces surveillance/interrogation behavior in `EV-B0136-002`–`004`, not real law-enforcement authority. |
-| `EDGE-0554` | `ROLE_PLAY_TO_RONA_FEAR` | Mall interrogation in `EV-B0136-003` frightens Rona; apology is local and mission continues. |
-| `EDGE-0555` | `AMBIGUOUS_CUSTOMERS_TO_FALSE_CLUE` | Ayumu's description in `EV-B0136-004` is read conspiratorially despite Player's event-customer alternative. |
-| `EDGE-0556` | `INDEPENDENT_GAZE_TO_CONCEALED_FIGURE` | Player's glimpse in `EV-B0136-004` plus Matsuri's fear in `005` lead to one caught watcher. |
-| `EDGE-0557` | `COMMERCIAL_ATTRACTION_TO_UNINVITED_FOLLOWING` | Yumeno's account in `EV-B0136-006` explains pursuit, not Matsuri's consent. |
-| `EDGE-0558` | `WATCHER_REVEAL_WITHOUT_CONSPIRACY` | Yumeno's identification in `EV-B0136-005`–`006` supports the gaze but not the organization. |
-| `EDGE-0559` | `COUNTEREVIDENCE_TO_BELIEF_REFUSAL` | Matsuri/Momoka in `EV-B0136-007` preserve theory by calling Yumeno a cover; no second source. |
-| `EDGE-0560` | `FOLLOWING_CONTINUES_WITHOUT_BOUNDARY` | Yumeno runs after them in `EV-B0136-007`; no non-following agreement or protective response is shown. |
-
-`T7S_B0136_CLOSE-20260926`: seven chapter events and ten bounded edges; no new world, thread, verified organization, real weapon, legal stalking finding or completed safety response.
-
-## B0137 Rishuri's internship, three-month interval and chosen return
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.39. [B0137](../02%20Readings/T7S_B0137_DEEP_READING.md) owns the A/B/C locator key. B0128/B0129/B0134 are comparison horizons, not total fictional order. This chapter itself supplies several-days and three-month transitions; do not project them onto other i-n-g cases.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0137-001` | Rishuri shares design with Player/Sui; Sui wants her own sense, and they exchange sewing/swim learning. | A:P2–17; `KNOW-0301`; `REL-0513`–`0520`. Specific creative friendship, not Sui's ownership of designs. |
-| `EV-B0137-002` | Admired foreign brand invites Rishuri to intern; she feels torn, Sui urges the leap, and Rishuri leaves abruptly. | A:P19–50; `KNOW-0302`. Initial decision/claim not immutable or full offer terms. |
-| `EV-B0137-003` | Sui refuses send-off to avoid deterring Rishuri, then grieves with Player, pauses lessons and returns; three months pass. | A:P51–71; B:P1–43; `KNOW-0303`. Composure is not complete recovery. |
-| `EV-B0137-004` | Nanasta attends fashion show displaying Rishuri-attributed work; Sui recognizes designs but fears distance. | C:P1–14; `KNOW-0304`. No complete visual/catalogue or guaranteed career status. |
-| `EV-B0137-005` | Rishuri announces next-day Nanasta return, publicly stresses immature skill, retains design ambition and receives Sui's renewed support. | C:P15–42; `KNOW-0305`. Intended return, not shown resumed work. |
-| `EV-B0137-006` | Privately Rishuri confirms employer asked her to stay, says Nanasta peers currently animate her best ideas, recounts loneliness and says choice is for herself. | C:P44–60; `KNOW-0306`. Request-to-stay is not necessarily employment offer; self-critique may remain sincere. |
-| `EV-B0137-007` | Rishuri fears she will not be accepted after leaving; Player reassures, keeps reason private, and Sui welcomes her `ただいま`. | C:P61–82; `KNOW-0307`. Social welcome, no future work/career guarantee. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0561` | `CRAFT_EXCHANGE_TO_SPECIFIC_FRIENDSHIP` | Sewing, sketch feedback and swim teaching in `EV-B0137-001` establish mutual exchange, not a dependency law. |
-| `EDGE-0562` | `BRAND_INVITATION_TO_COMPETING_GOODS` | Overseas opportunity in `EV-B0137-002` puts dream and peer life in tension; no proven forced permanent choice. |
-| `EDGE-0563` | `SUI_ENCOURAGEMENT_TO_INITIAL_DEPARTURE` | Sui's forceful advice precedes Rishuri's stated decision; her influence does not erase Rishuri's own choice. |
-| `EDGE-0564` | `HIDDEN_LOSS_TO_NON_SENDOFF` | Sui avoids farewell in `EV-B0137-003` to protect Rishuri's decision, not because she feels no loss. |
-| `EDGE-0565` | `SAFE_DISCHARGE_TO_GRIEF_EXPRESSION` | Player's presence/permission lets Sui voice grief in `EV-B0137-003`; no cure is inferred. |
-| `EDGE-0566` | `THREE_MONTH_GAP_TO_SHOW_ENCOUNTER` | Explicit three months separate departure/lesson pause from `EV-B0137-004`; no cross-chapter order follows. |
-| `EDGE-0567` | `DISPLAY_TO_RECOGNITION_AND_DISTANCE_FEAR` | Rishuri's displayed designs in `EV-B0137-004` bring pride and Sui's worry of losing contact. |
-| `EDGE-0568` | `PUBLIC_SKILL_ACCOUNT_TO_DREAM_WORRY` | Initial explanation in `EV-B0137-005` makes Sui ask if design dream is abandoned; Rishuri says no. |
-| `EDGE-0569` | `PRIVATE_STAY_REQUEST_TO_ACCOUNT_CORRECTION` | Employer's request in `EV-B0137-006` limits the public impression that no staying path existed; exact terms unshown. |
-| `EDGE-0570` | `RELATIONAL_DESIGN_TO_SELF_CHOSEN_RETURN` | Rishuri's peer-directed imagination/loneliness in `EV-B0137-006` informs present return, not self-sacrifice for Sui or inability to work elsewhere forever. |
-| `EDGE-0571` | `WELCOME_WITH_FUTURE_WORK_OPEN` | Reassurance and `ただいま`/`おかえり` in `EV-B0137-007` repair belonging without showing next-day reactivation. |
-
-`T7S_B0137_CLOSE-20260926`: seven chapter events and eleven bounded edges; no new world/thread, permanent professional conclusion, guaranteed job offer or witnessed resumed Nanasta labor.
-
-## B0138 Saori's smile boundary and the child's chosen timing
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.40. [B0138](../02%20Readings/T7S_B0138_DEEP_READING.md) owns the A/B/C locator key. B0041 and B0011/B0023 are bounded comparison horizons, not total fictional order. The unnamed girl's dog-walking, fan relation and Sawara's later recognition ground one chapter-local subject `IDENTITY-0095`; no personal name, age, full appearance or identity with other child fans is inferred.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0138-001` | Saori/Sawara finish live after a light reportedly falls toward Saori; Saori minimizes small wounds amid local audience praise and names dog-walking girl as loyal fan. | A:P2–20; `KNOW-0308`; `REL-0521`–`0528`. No safety/medical clearance. |
-| `EV-B0138-002` | Girl stops appearing; Saori fears boredom, then learns from her that dog died by mother's account and she cannot smile. | A:P22–39; `KNOW-0309`. Cause/date unverified, absence not a critique of idol quality. |
-| `EV-B0138-003` | Saori promises to turn suffering into joy; child says dog cannot return and she cannot be obliged to smile through grief. | A:P35–59; `KNOW-0310`. Child's refusal is her present need, not hatred of Saori. |
-| `EV-B0138-004` | Sawara/Coney reveal overhearing; Saori recognizes she cannot absorb already occurred loss and says she is not angry at child. | B:P2–39; `KNOW-0311`. No universal impossibility of support or safety cure. |
-| `EV-B0138-005` | Coney asks whether smile must come now, proposes waiting; Saori chooses to remain available as idol, Sawara supports. | B:P40–42; C:P1–17; `KNOW-0312`. No guaranteed recovery timetable. |
-| `EV-B0138-006` | Coney reads Sawara's gentle smile as care despite sadness; Sawara says relentless smiles are not all of idol work and alludes to Coney's past. | C:P18–33; `KNOW-0313`. No full historical disclosure or all-purpose affect reading. |
-| `EV-B0138-007` | Girl returns outside a live wishing to speak/apologize; Sawara invites stage viewing then backstage; Saori gives broad audience greeting. | C:P34–57; `KNOW-0314`. No direct reunion, accepted apology or grief resolution shown. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0572` | `HAZARDOUS_LIVE_TO_SAFETY_OBLIGATION` | Light incident and small wounds in `EV-B0138-001` remain safety questions despite local pleasure. |
-| `EDGE-0573` | `FAN_FEEDBACK_TO_SAORI_PROMISE` | Dog-walking girl's prior encouragement in `EV-B0138-001` informs Saori's wish to keep her smiling. |
-| `EDGE-0574` | `ABSENCE_TO_INCORRECT_BOREDOM_INFERENCE` | Saori's worry in `EV-B0138-002` is corrected by girl's grief account, not evidence of poor art. |
-| `EDGE-0575` | `DOG_LOSS_TO_PRESENT_SMILE_INABILITY` | Child's report in `EV-B0138-002` grounds her current inability to smile; no clinical diagnosis. |
-| `EDGE-0576` | `UNIVERSAL_SMILE_PROMISE_TO_REFUSAL` | Saori's immediate reassurance in `EV-B0138-003` meets child's direct refusal of compulsory joy. |
-| `EDGE-0577` | `REFUSAL_TO_SAORI_LIMIT_RECOGNITION` | Saori in `EV-B0138-004` names grief she cannot take over, not a reason to stop caring. |
-| `EDGE-0578` | `SAORI_NONANGER_TO_FUTURE_OPENNESS` | Saori says she is not angry in `EV-B0138-004`; child does not hear that directly yet. |
-| `EDGE-0579` | `CONEY_WAITING_TO_NONIMPOSING_CARE` | Coney's question in `EV-B0138-005` shifts Saori from instant result to availability, with no promised cure. |
-| `EDGE-0580` | `SAWARA_GENTLE_SMILE_TO_COMPLEX_AFFECT` | Coney's reading in `EV-B0138-006` distinguishes visible smile from simple happiness locally. |
-| `EDGE-0581` | `CHILD_INITIATIVE_TO_RETURN` | Girl chooses to come back in `EV-B0138-007` wishing to communicate; grief endpoint remains unknown. |
-| `EDGE-0582` | `SAWARA_BRIDGE_WITH_REUNION_OPEN` | Sawara proposes show then backstage in `EV-B0138-007`; direct Saori–girl conversation is not in chapter. |
-
-`T7S_B0138_CLOSE-20260926`: seven chapter events and eleven bounded edges; no new world/thread, safety clearance, grief cure or completed backstage reconciliation.
-
-## B0139 Shirayuki's one-live quartet and hidden older-peer care
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.41. [B0139](../02%20Readings/T7S_B0139_DEEP_READING.md) owns the A/B/C locator key. B0133/B0135 are comparison horizons; later 2043 SOL `UNIT-0022` is not inferred to be this 2034 one-live formation. `ザシキワラシ` is Shirayuki's folklore explanation for snacks whose human donors are shown separately.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0139-001` | Player proposes an under-twelve quartet and Shirayuki as youngest leader; Shinju/Manon/Tasha endorse, Shirayuki accepts despite fear. | A:P2–29; `KNOW-0315`; `REL-0529`–`0534`; `UNIT-0027`. One-live role, not permanent named group/SOL. |
-| `EV-B0139-002` | Miwako/Mimi question lack of an onstage adult and unconsulted plan; Hime asks them to respect recognized child performers. | A:P8–12,31–42; `KNOW-0316`. No complete safeguarding plan. |
-| `EV-B0139-003` | Children find exact-count snacks and invoke zashiki-warashi/fairy; separate scene reveals Mimi/Miwako donors and Hime joins covert checks. | B:P1–21,29–36; `KNOW-0317`. No supernatural event or equal child knowledge. |
-| `EV-B0139-004` | Tasha fears solo child performance; Shirayuki/Manon/Shinju cite rehearsal, rally and perform. | B:P22–37; `KNOW-0318`. Preparation not guarantee. |
-| `EV-B0139-005` | Shirayuki reports talk/choreography mistakes and audience enjoyment; peers reject sole leader blame and choose review. | C:P1–23; `KNOW-0319`. Performance sound/aggregate audience unreviewed. |
-| `EV-B0139-006` | Hime prevents Miwako/Mimi from rushing to hug, urging recognition/praise without unasked physical comfort. | C:P24–34; `KNOW-0320`. Not a ban on child-requested care. |
-| `EV-B0139-007` | Player praises effort; Shirayuki initiates hug, asks to be held/patted and asks for peers' praise. | C:P35–59; `KNOW-0321`. Request scoped to her moment; no blanket consent or abandonment of review. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0583` | `AGE_BOUNDED_PLAN_TO_QUARTET` | Manager's under-twelve live plan in `EV-B0139-001` forms one-live `UNIT-0027`, not later SOL. |
-| `EDGE-0584` | `PEER_ENDORSEMENT_TO_LEADER_ASSENT` | Shinju/Manon/Tasha support Shirayuki, who accepts while scared; manager preference remains visible. |
-| `EDGE-0585` | `ADULT_WORRY_TO_COVERT_CHECKS` | Miwako/Mimi's concern in `EV-B0139-002` becomes hidden snacks/visits in `003`; not a documented full safety plan. |
-| `EDGE-0586` | `FOOD_APPEARANCE_TO_FOLKLORE_INFERENCE` | Unexplained snacks in `EV-B0139-003` prompt Shirayuki's `ザシキワラシ` guess; donors shown separately. |
-| `EDGE-0587` | `HIME_RESTRAINT_WITH_PARTICIPATION` | Hime urges older peers to avoid overcontrol yet joins quiet checks; context, not hypocrisy erasing care. |
-| `EDGE-0588` | `REHEARSAL_TO_SCOPED_CONFIDENCE` | Preparation in `EV-B0139-004` supports going onstage, not a flawless result. |
-| `EDGE-0589` | `IMPERFECT_LIVE_WITH_PLEASURE` | Shirayuki's errors and audience enjoyment report in `EV-B0139-005` can coexist; no technical verdict. |
-| `EDGE-0590` | `LEADER_SELF_BLAME_TO_PEER_DISTRIBUTION` | Manon/Tasha/Shinju counter sole-leader blame and choose group review in `EV-B0139-005`. |
-| `EDGE-0591` | `ADULT_IMPULSE_TO_BOUNDARY_CHECK` | Hime interrupts unasked hugging in `EV-B0139-006` so child performers can own poststage reflection. |
-| `EDGE-0592` | `PLAYER_PRAISE_TO_CHILD_INITIATED_HUG` | Shirayuki seeks comfort in `EV-B0139-007`; no general touch permission follows. |
-| `EDGE-0593` | `COMFORT_WITH_CRAFT_CONTINUITY` | Requested hug and shared review in `EV-B0139-005`–`007` coexist; neither cancels the other. |
-
-`T7S_B0139_CLOSE-20260926`: seven chapter events and eleven bounded edges; one one-live unnamed unit, no supernatural finding, permanent `コドモ連合` or inferred SOL origin.
-
-## B0140 Murasaki's school-festival cover and contested `Miss Purple`
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.42. [B0140](../02%20Readings/T7S_B0140_DEEP_READING.md) owns the A/B/C locator key. B0087/B0102/B0127 are comparison horizons, not a total fictional chronology. The song attribution to 4U does not put 4U onstage, and the native page transition does not expose the performed audio.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0140-001` | Murasaki/Ferb rehearse for her school festival; Player calls it booked work, while two school fans anticipate solitary `Miss Purple`. | A:P2–13; C:P29–31; `KNOW-0322`. Two voiced fans, not entire school's view; Player arrives too late for song. |
-| `EV-B0140-002` | Nanastar visitors eat, joke, seek mysteries and sell crafts; Murasaki scolds disruptive behavior and students fear loss of her prior image. | A:P14–39; B:P11–13; `KNOW-0323`. No verified ghost or changing-room intrusion/arrest. |
-| `EV-B0140-003` | Backstage friends report musical preparation and gift a knitted likeness of Murasaki's rescued kitten; she thanks them and expects a good stage. | B:P1–41; `KNOW-0324`. Gift not proven magical; individual preparation not technically audited. |
-| `EV-B0140-004` | Murasaki credits Ferb's arrangement, introduces five peers and calls them artists/idols; announces 4U's `Hello…my friend` as cover for her present self. | B:P45–67; `KNOW-0325`. No 4U presence, lyric transcript, licensed-status or exact mix/choral audit. |
-| `EV-B0140-005` | Two students react positively after song; Ferb/Murasaki say closeness does not erase self, old solitude or those helped by earlier songs. | C:P1–18; `KNOW-0326`. Their local reception is not whole-audience conversion. |
-| `EV-B0140-006` | Companions interrupt closing talk; Murasaki scolds, two fans still guard mystique, and she asks for no-slacking review. | C:P19–39; `KNOW-0327`. No shown later review or settled fan allegiance. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0594` | `FESTIVAL_BOOKING_TO_AUDIENCE_EXPECTATION` | `EV-B0140-001` places a professional live before two fans of solitary `Miss Purple`, not an audience census. |
-| `EDGE-0595` | `COMPANION_VISIBILITY_TO_FAN_DISSONANCE` | Visible visitors and Murasaki's correction in `EV-B0140-002` trouble the two fans' image; no mass rejection. |
-| `EDGE-0596` | `BACKSTAGE_CARE_TO_COLLABORATOR_RECOGNITION` | Preparation and kitten charm in `EV-B0140-003` lead Murasaki to acknowledge peers; no magic efficacy. |
-| `EDGE-0597` | `ARRANGEMENT_CREDIT_TO_PUBLIC_AUTHORSHIP` | Murasaki names Ferb and chorus peers in `EV-B0140-004` while retaining song selection/lead; no equal-contribution claim. |
-| `EDGE-0598` | `FAN_PROTEST_TO_SONG_ADDRESS` | Protest in `EV-B0140-004` prompts Murasaki to sing rather than rely on explanation alone; source does not contain the full song. |
-| `EDGE-0599` | `FOUR_U_COVER_TO_LOCAL_RECEPTION` | The attributed cover is followed by two students' positive reactions in `EV-B0140-005`; not a technical performance verdict. |
-| `EDGE-0600` | `RELATIONAL_CHANGE_WITH_MEMORY` | Ferb/Murasaki articulate connection without forgetting solitude/listeners in `EV-B0140-005`; prior hurt not erased. |
-| `EDGE-0601` | `PARTIAL_RECEPTION_TO_MYSTIQUE_GUARDING` | Students hear continuity but in `EV-B0140-006` still wish to maintain the old mystique; no complete conversion. |
-| `EDGE-0602` | `COLLABORATOR_CARE_WITH_STAGE_DISRUPTION` | Gift/rehearsal in `EV-B0140-003` and interruptions in `006` coexist; neither cancels the other. |
-| `EDGE-0603` | `LATE_MANAGER_TO_LIMITED_TESTIMONY` | Player's late arrival in `EV-B0140-006` bars use of his success question as first-hand song review. |
-
-`T7S_B0140_CLOSE-20260926`: six chapter events and ten bounded edges; no new formal ensemble, universal fan reception, song-quality verdict, spirit finding, rights finding or completed post-live review.
-
-## B0141 Makoto's divided attention, Sumire's correction and reciprocal gift
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.43. [B0141](../02%20Readings/T7S_B0141_DEEP_READING.md) owns the A/B/C locator key. B0103 has an explicit unresolved dream boundary; no such marker reclassifies this chapter's presented conversations and gift, and menu order does not make it a verified fictional sequel. Makoto's world-filling `お兄ちゃん` is her claim, not actual ubiquity or entitlement.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0141-001` | Player reports Makoto's distance, reduced mail and absent lunches; Haru/Yumeno/Coney blame him before knowing cause, while Sumire asks for her reasons. | A:P2–30; `KNOW-0328`. Counts are Player estimates; no shown wrongdoing. |
-| `EV-B0141-002` | Makoto calls Sumire rival/untrustworthy and says she cannot be near Player; Sumire follows her to karaoke room and gets her agreement to talk. | A:P33–48; B:P1–8; `KNOW-0329`. Sumire's insistence is not an ideal freely negotiated exit. |
-| `EV-B0141-003` | Makoto says Nanastar work, fans and a recent live became pleasurable beyond pleasing Player, which she experiences as betrayal. | B:P9–20; `KNOW-0330`. Unseen live and Player's presumed dislike not independently established. |
-| `EV-B0141-004` | Sumire says caring for fans/work does not betray Player; Makoto recasts this as omnipresence and escape-proof possession, which Sumire rejects. | B:P20–39; C:P1–8; `KNOW-0331`. Reassurance does not license possessive conclusion. |
-| `EV-B0141-005` | Player delights in reported mail over 200/day and larger lunch; peers encourage volume, Sumire questions sleep. | C:P11–20; `KNOW-0332`. Momentary welcome not durable consent or rest audit. |
-| `EV-B0141-006` | Makoto gives Sumire a face-shaped character bento and note thanking `スミレお姉ちゃん`, while prefacing gift with possessive connection-to-Player language. | C:P21–39; `KNOW-0333`. Real peer gratitude and unresolved fixation coexist. |
-| `EV-B0141-007` | Sumire imitates Makoto's sister/possessive speech; Player's comic fear closes scene. | C:P39–56; `KNOW-0334`. No literal new Sumire identity or permanent behavioral adoption. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0604` | `WITHDRAWAL_TO_UNGROUNDED_BLAME` | Player's report in `EV-B0141-001` makes others presume guilt before Makoto speaks. |
-| `EDGE-0605` | `SUMIRE_INQUIRY_TO_DISCLOSURE` | Sumire's insistence in `EV-B0141-002` elicits Makoto's account in `003`; assent follows initial reluctance. |
-| `EDGE-0606` | `NEW_WORK_PLEASURE_TO_GUILT` | Makoto values fans/peers in `EV-B0141-003` and experiences that as Player disloyalty; no Player demand shown. |
-| `EDGE-0607` | `NON_ZERO_SUM_REASSURANCE_TO_RELIEF` | Sumire in `EV-B0141-004` says Player can see serious work while Makoto faces outward; Makoto says distress clears. |
-| `EDGE-0608` | `REASSURANCE_TO_POSSESSIVE_OVEREXTENSION` | Makoto's world/escape language exceeds Sumire's actual claim; Sumire objects in `EV-B0141-004`. |
-| `EDGE-0609` | `RELIEF_TO_CONTACT_ESCALATION` | Restored access in `EV-B0141-004` precedes reported 200-plus messages in `005`; no quantified causal mechanism or policy. |
-| `EDGE-0610` | `CONTACT_ESCALATION_TO_SUMIRE_REST_QUERY` | Sumire questions Makoto's sleep in `EV-B0141-005`; no clinical or schedule evidence. |
-| `EDGE-0611` | `PRIVATE_TALK_TO_PEER_GRATITUDE` | B conversation is thanked with character bento/note in `EV-B0141-006`; not solely Player-directed. |
-| `EDGE-0612` | `PEER_GRATITUDE_WITH_POSSESSIVE_FRAME` | Makoto's gift and ownership preface in `EV-B0141-006` coexist; neither nullifies the other. |
-| `EDGE-0613` | `IMITATION_TO_PLAYER_FEAR` | Sumire's staged `お兄ちゃん` copy in `EV-B0141-007` alarms Player; no actual second Makoto. |
-| `EDGE-0614` | `OFFICE_APPROVAL_WITHOUT_BOUNDARY_CONTRACT` | Peers' praise and Player's delight in `EV-B0141-005` do not establish sustained consent to any future volume. |
-
-`T7S_B0141_CLOSE-20260926`: seven chapter events and eleven bounded edges; no diagnosed condition, real omnipresence, blanket contact consent, Sumire personality transfer or dream-frame import.
-
-## B0142 Kazumi's chosen bar work and reciprocal unfamiliarity
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.44. [B0142](../02%20Readings/T7S_B0142_DEEP_READING.md) owns the A/B/C locator key. B0102 provides separately bounded Murasaki family-work strain, not a dated predecessor or staffing resolution. The unnamed regular's appraisal is not a grant of personal-service rights; the generic native patron/mother silhouettes are not portraits.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0142-001` | Kazumi wants expensive scarce edition at Chacha's family shop; Chacha lacks pricing authority, Nanastar cannot advance pay, and Kazumi rejects debt. | A:P2–37; `KNOW-0335`. No full budgets, price or family-shop control. |
-| `EV-B0142-002` | Kazumi mistakes Murasaki's general part-time-work suggestion for bar invitation; Murasaki agrees and schedules start next day. | A:P38–63; `KNOW-0336`. No hiring terms, school-policy audit or durable position. |
-| `EV-B0142-003` | Kazumi shops/carries stock and performs dish/towel/bottle/table work; Murasaki and mother note effort. | B:P2–35; `KNOW-0337`. Physical difficulty and learned effort coexist; no pay/rest account. |
-| `EV-B0142-004` | Regular objectifies Kazumi and asks her to pour drink; Murasaki refuses outside back-of-house assignment; Kazumi uses unattributed literary riddle to leave. | B:P36–53; `KNOW-0338`. No completed personal service, author attribution or legal ruling. |
-| `EV-B0142-005` | Player/Coney/Honoka visit; Murasaki dedicates song to Kazumi; after cut Kazumi praises different resonance and Murasaki revises her impression. | C:P1–35; `KNOW-0339`. No performed audio or full audience verdict. |
-| `EV-B0142-006` | Kazumi later has bought edition, values work experience above contents for novelty; Murasaki asks for a suitable reading recommendation. | C:P37–50; `KNOW-0340`. No wage arithmetic, shift count, completed recommendation or reading conversion. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0615` | `RARE_BOOK_TO_LIQUIDITY_PROBLEM` | Scarcity/expense and recent purchases in `EV-B0142-001` create short-term acquisition problem; not destitution. |
-| `EDGE-0616` | `LIMITED_AUTHORITY_TO_NO_DISCOUNT` | Chacha's family-shop link does not give her pricing power in `EV-B0142-001`. |
-| `EDGE-0617` | `DEBT_REFUSAL_TO_WORK_CHOICE` | Kazumi rejects advance and accepts work in `EV-B0142-001`–`002`; not a universal rule against borrowing. |
-| `EDGE-0618` | `GENERAL_SUGGESTION_TO_SPECIFIC_INVITATION` | Kazumi's misunderstanding becomes Murasaki's actual bar offer in `EV-B0142-002`; initial suggestion was not a prearranged post. |
-| `EDGE-0619` | `UNFAMILIAR_LABOR_TO_PRACTICED_EFFORT` | Kazumi struggles with stock but completes assigned duties in `EV-B0142-003`; no instant equal strength. |
-| `EDGE-0620` | `CUSTOMER_APPRAISAL_TO_BOUNDARY_REFUSAL` | Murasaki blocks request for Kazumi's drink-pouring in `EV-B0142-004` on assigned-task grounds. |
-| `EDGE-0621` | `LITERARY_RIDDLE_TO_EXIT` | Kazumi's unattributed quotation deflects regular after Murasaki's refusal; not the only or necessary protection. |
-| `EDGE-0622` | `WORK_VISIT_TO_SONG_ADDRESS` | Player/Coney/Honoka visit and Murasaki dedicates unreviewed song in `EV-B0142-005`; no technical verdict. |
-| `EDGE-0623` | `BAR_EXPERIENCE_TO_BOOK_PURCHASE` | Kazumi says Murasaki's help enabled acquisition in `EV-B0142-006`; wage/price arithmetic unavailable. |
-| `EDGE-0624` | `MUTUAL_DISCOVERY_TO_RECOMMENDATION_OFFER` | Kazumi values new work; Murasaki considers books in `EV-B0142-006`; no completed reading transfer. |
-
-`T7S_B0142_CLOSE-20260926`: six chapter events and ten bounded edges; no employment-contract, wage, legal, quote-author, song-quality or long-term habit finding.
-
-## B0143 Xiao's film offer, heterogenous training and role-control limit
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.45. [B0143](../02%20Readings/T7S_B0143_DEEP_READING.md) owns the A/B/C locator key. B0038/B0105 are separately bounded Xiao horizons, not a total fictional order. The film's director praises material shot, but neither complete film nor intimate-action safeguards are shown. Xiao's racing heart is reported by her; peers' romance readings are attributed rather than adopted as fact.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0143-001` | Player explains foreign B-film lead and seductive-assassin premise, notes Susu fourteen/Xiao fifteen, offers Xiao refusal; she elects role and he invites consultation. | A:P2–30; `KNOW-0341`. No contract, guardian/production safety protocol or completed informed-risk audit. |
-| `EV-B0143-002` | Xiao recruits Susu/Miu/Makoto as playful masters of pose, responsive cuteness and stealth/patience; they later affirm her work. | B:P1–32; C:P1–10; `KNOW-0342`. Informal peer advice, not accredited intimacy training. |
-| `EV-B0143-003` | Xiao traps Player in hold at Nanastar; he says it hurts and taps out while she calls it assassination success. | B:P33–38; `KNOW-0343`. No actual killing or injury exam; stop cues explicit. |
-| `EV-B0143-004` | Shoot begins; director says Xiao was good and Player reports favorable staff reaction, crediting daily effort. | C:P1–24; `KNOW-0344`. No completed film or direct performance audit. |
-| `EV-B0143-005` | Xiao applies neck restraint/ear-breathing despite Player's objections, then performs flirtatious voice; he blushes and praises acting beauty. | C:P25–40; `KNOW-0345`. Later affect is not retroactive consent to hold/closeness. |
-| `EV-B0143-006` | Xiao's role speech falters into racing-heart distress and crying; Miu calms her; Susu/Miu/Makoto guess attraction/competition while Xiao remains uncertain. | C:P35–59; `KNOW-0346`. No diagnosis, settled romance or proven maturity. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0625` | `KUNGFU_TO_FILM_OFFER` | Xiao's trained ability is Player's stated basis for offer in `EV-B0143-001`; not proof of full casting rationale. |
-| `EDGE-0626` | `ROLE_SURPRISE_TO_OFFERED_REFUSAL` | Provocative premise makes Player ask whether Xiao should decline; her answer is real but safeguard details missing. |
-| `EDGE-0627` | `MANAGER_OPPORTUNITY_TO_ASSENT` | Xiao cites Player's work bringing offer when she accepts in `EV-B0143-001`; neither nullifies her choice nor proves absence of pressure. |
-| `EDGE-0628` | `THREE_PEERS_TO_DIFFERENT_METHODS` | Susu/Miu/Makoto provide posing, response-reading and patience in `EV-B0143-002`; no unified accredited technique. |
-| `EDGE-0629` | `TRAINING_TO_MISNAMED_HONEY_TRAP` | Xiao claims the hold in `EV-B0143-003` follows lessons; Player says it is not a honey trap and taps out. |
-| `EDGE-0630` | `SHOOT_WORK_TO_LOCAL_PRAISE` | Director and Player praise in `EV-B0143-004` stays local to begun shooting. |
-| `EDGE-0631` | `PRAISE_TO_RENEWED_HOLD` | Xiao uses praise moment for second neck/ear action in `EV-B0143-005`; not permission. |
-| `EDGE-0632` | `STOP_CUES_WITH_LATER_BLUSH` | Player's protests and later embarrassment both occur in `EV-B0143-005`; no consent transfer. |
-| `EDGE-0633` | `ROLE_SPEECH_TO_UNCONTROLLED_AFFECT` | Xiao's performed flirtation in `EV-B0143-005` becomes distress in `006`; no stable role mastery. |
-| `EDGE-0634` | `DISTRESS_TO_MIU_COMFORT` | Miu directs attention to sky and Xiao calms/thanks her in `EV-B0143-006`; no complete emotional resolution. |
-| `EDGE-0635` | `PEER_ATTRACTION_READING_WITH_UNCERTAINTY` | Others interpret Xiao's heartbeat as attraction, but Xiao does not name it; no couple status. |
-
-`T7S_B0143_CLOSE-20260926`: six chapter events and eleven bounded edges; no completed film, physical-injury ruling, blanket contact consent, safeguarded minor-role certification or mutual romance finding.
-
-## B0144 Haru's day of detours, shared venue labor and dream costume
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.46. [B0144](../02%20Readings/T7S_B0144_DEEP_READING.md) owns the A/B/C locator key. This first i-n-g3 chapter in the run has source orders 1061–1063, a corpus routing jump rather than a new total-fictional chronology. Dream A:P4–16 reuses actual costume body `adv_chara_003_09`, but the source gives no cause for Haru's visual foreknowledge. C ends before song/audience evidence.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0144-001` | Haru dreams late-stage panic in new costume, then teacher wakes her during class; friends recall sleep talk. | A:P4–29; `KNOW-0347`. Dream costume body reappears in C; no actual missed live or mechanism. |
-| `EV-B0144-002` | Stage-equipment fault delays call time; Player informs Haru; school friends have clubs; Haru chooses a solo walk. | A:P30–59; C:P42–61; `KNOW-0348`. Later repair reported; no safety audit or performed live. |
-| `EV-B0144-003` | Shizuka explores convenience store for first time inside, recognizes foods from Player and stays as Haru leaves for pen. | A:P60–91; `KNOW-0349`. No shown purchase or generalized isolation. |
-| `EV-B0144-004` | Hime resists cute stationery for old tofu shop, privately favors tofu-themed memo for children and says shopping done. | B:P1–39; `KNOW-0350`. Selection probable, checkout/child response not documented. |
-| `EV-B0144-005` | Haru walks riverside, meets Sawara/Shinju on Kajika pickup; frog prompts contrasting reactions and sister teasing. | B:P45–84; `KNOW-0351`. Species/age is Shinju's identification, not independent zoology. |
-| `EV-B0144-006` | Musubi joins Haru toward Nanastar, urges collective cleanup, lists Player's mess and becomes embarrassed when Haru notices. | C:P1–53; `KNOW-0352`. No actual cleanup, repair plan or confessed romance. |
-| `EV-B0144-007` | Player reveals secretly ordered stage costumes; Haru says hers appeared in dream; dream and waking pages reuse same costume body. | A:P9–15; C:P57–78,82–94; `KNOW-0353`. Visual echo proven, precognition mechanism not. |
-| `EV-B0144-008` | Haru fits costume, thanks preparation and rallies herself for today's unique stage. | C:P83–96; `KNOW-0354`. No song, crowd or tomorrow's show evidenced. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0636` | `DREAM_LATE_STAGE_TO_CLASSROOM_WAKE` | Teacher wake in `EV-B0144-001` marks feared miss as dream, not real event. |
-| `EDGE-0637` | `EQUIPMENT_FAULT_TO_CALL_DELAY` | Player moves Haru's arrival in `EV-B0144-002`; later repair is reported, not fully audited. |
-| `EDGE-0638` | `DELAY_TO_PEER_DETOURS` | Released time makes encounters `EV-B0144-003`–`006` possible; others retain their own schedules. |
-| `EDGE-0639` | `SHIZUKA_CURIOSITY_TO_SEPARATE_ROUTE` | First store visit in `EV-B0144-003` continues independently when Haru seeks pen. |
-| `EDGE-0640` | `HIME_OLD_SHOP_RULE_TO_LOCAL_EXCEPTION` | Hime privately considers tofu memo in `EV-B0144-004`; no business rebrand. |
-| `EDGE-0641` | `SISTER_ERRAND_TO_BRIEF_COMPANY` | Sawara/Shinju meet Haru on route to Kajika in `EV-B0144-005`, then depart. |
-| `EDGE-0642` | `FREE_WALK_TO_PACE_NOTICE` | Haru notices slow walking after recent busyness in `EV-B0144-005`; no rest prescription/cure. |
-| `EDGE-0643` | `SHARED_VENUE_TO_SHARED_CLEANUP` | Musubi refuses Haru's solo burden in `EV-B0144-006`; proposed, not executed. |
-| `EDGE-0644` | `PLAYER_OBSERVATION_TO_MUSUBI_EMBARRASSMENT` | Haru notes detailed Player talk and Musubi blushes/denies in `EV-B0144-006`; no confession. |
-| `EDGE-0645` | `SECRET_COSTUME_TO_DREAM_MATCH` | Ordered outfit in `EV-B0144-007` reuses dream body in `001`; same staged image, unexplained access. |
-| `EDGE-0646` | `DREAM_MATCH_TO_SEVENTH_ABILITY_SPECULATION` | Haru wonders about power; Player jokes in `EV-B0144-007`; no supernatural finding. |
-| `EDGE-0647` | `COSTUME_AND_REPAIR_TO_STAGE_READINESS` | Haru ready in `EV-B0144-008` after delay; not show-performance proof. |
-| `EDGE-0648` | `ONE_TIME_STAGE_TO_CONTINUING_INTENTION` | Haru invokes today/tomorrow/day-after in `EV-B0144-008`; no verified future calendar. |
-
-`T7S_B0144_CLOSE-20260926`: eight chapter events and thirteen bounded edges; no precognition mechanism, completed cleanup, purchase receipt, performed-live verdict or future schedule.
-
-## B0145 Musubi's search, estranged perfection and offered shared work
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.47. [B0145](../02%20Readings/T7S_B0145_DEEP_READING.md) owns the A/B/C locator key. This i-n-g3 chapter follows B0144 in native menu/source order, not by a proven fictional elapsed interval. C cuts before Musubi's election answer and before the later live's announced first song.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0145-001` | Musubi writes `探求` and recalls Player's park invitation to make her own story, including option not to be an idol. | A:P1–56; `KNOW-0355`. Own-story license is not instruction to drop every other role. |
-| `EV-B0145-002` | Musubi studies past idols, triples lessons, runs mornings and reports submitting council-president resignation; declines experimental brace. | A:P53–93; `KNOW-0356`. Submission is shown by her report; acceptance/effective exit not. |
-| `EV-B0145-003` | Susu persists at NI+CORA practice to stay alongside Musubi; Musubi prepares council handover/manual, seeks perfect live, and Susu falls asleep tired. | B:P1–61; `KNOW-0357`. Player reports rest/improved technique; no medical or audio audit, no shown documentary or brace use. |
-| `EV-B0145-004` | Musubi's first optimized live feels empty despite technique; spectators call her smile strange; Player reports two further unsuccessful lives. | B:P67–154; `KNOW-0358`. Performer/manager judgments and audience lines, not auditioned song quality. |
-| `EV-B0145-005` | No one applies by council election deadline; idol-club president challenges Musubi's resignation and condemns a polished stream lacking Musubi's own fan-directed address. | B:P159–185; C:P1–16; `KNOW-0359`. Critic's severe “third-rate” verdict is attributed, not adopted. |
-| `EV-B0145-006` | Managers say club president cheered at previous live; Musubi cannot recall individual audience faces and asks what idol she is; Coney gives no fixed answer. | C:P27–59; `KNOW-0360`. Her recalled gap is local, not proof of no fans or permanent incapacity. |
-| `EV-B0145-007` | Council girl publicly discloses Musubi's hidden effort/occasional illness and nominates her; students call for continuation, Musubi objects to untenable busyness, club president offers collective help and supports her ultimate wish. | C:P64–128; `KNOW-0361`. Speech cuts before answer/vote; labor offer not implemented. |
-| `EV-B0145-008` | School fans and club president join later live, Musubi tells them not to disrupt other patrons, Player notes livelier atmosphere, Coney says search continues. | C:P133–168; `KNOW-0362`. Social president continuation implied; formal result and song after P167 unshown. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0649` | `PLAYER_OWN_STORY_TO_MUSUBI_SEARCH` | Park recollection in `EV-B0145-001` grounds chosen search, not a fixed identity answer. |
-| `EDGE-0650` | `SEARCH_TO_INTENSIFIED_TRAINING` | Musubi's research and practice in `EV-B0145-002` are self-directed, with exhaustion concern retained. |
-| `EDGE-0651` | `TRAINING_TO_COUNCIL_EXIT_PLAN` | Reported resignation/manual in `EV-B0145-002`–`003` free intended focus but not proven formal exit. |
-| `EDGE-0652` | `UNIT_SOLIDARITY_TO_SHARED_FATIGUE` | Susu stays in `EV-B0145-003` and sleeps; no generalized unit collapse. |
-| `EDGE-0653` | `PERFECTION_GOAL_TO_AUDIENCE_MISMATCH` | `EV-B0145-004` separates observed polish from connection; no universal causal law. |
-| `EDGE-0654` | `REPEATED_LIVE_GAP_TO_CRITIQUE` | Manager/Coney and club president articulate addressed-audience problem in `EV-B0145-004`–`005`. |
-| `EDGE-0655` | `FAN_PRESENCE_TO_SELF_KNOWLEDGE_GAP` | Club president's cheers had escaped Musubi's notice in `EV-B0145-006`; fans were present. |
-| `EDGE-0656` | `MANAGER_COUNSEL_TO_OPEN_SEARCH` | Coney refuses a ready-made definition in `EV-B0145-006`; later result is not closure. |
-| `EDGE-0657` | `COUNCIL_TESTIMONY_TO_VISIBLE_LABOR` | Girl's speech in `EV-B0145-007` makes effort/illness publicly legible, not a health plan. |
-| `EDGE-0658` | `BUSYNESS_OBJECTION_TO_COLLECTIVE_OFFER` | Students propose helping in `EV-B0145-007`, conditioned on Musubi's wish; execution unknown. |
-| `EDGE-0659` | `SCHOOL_PARTICIPATION_TO_LIVELIER_LIVE` | `EV-B0145-008` shows local change in crowd/performer exchange, not sound-quality certification. |
-| `EDGE-0660` | `CUT_ELECTION_TO_BOUNDED_CONTINUITY` | Later president address implies social continuation, while formal vote/term is absent from `EV-B0145-007`–`008`. |
-| `EDGE-0661` | `LIVELIER_LIVE_TO_UNFINISHED_SEARCH` | Coney explicitly extends identity search beyond `EV-B0145-008`. |
-
-`T7S_B0145_CLOSE-20260926`: eight chapter events and thirteen bounded edges; submitted resignation, offered help and improved represented response are distinct from formal office, implemented labor redistribution and heard song quality.
-
-## B0146 Rona passes on courage without requiring identity-copying
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.48. [B0146](../02%20Readings/T7S_B0146_DEEP_READING.md) owns the A/B/C locator key. B0004/B0108 are bounded comparison horizons for Rona's imitation and stage fear, not total fictional dating. The girl's repeated letter, VIVADO attendance, lessons, park reunion and event report support chapter-local `IDENTITY-0096`, distinct from B0138's unnamed child; generic art supplies no identifying likeness.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0146-001` | At a Nanastar live Rona thanks fans before a solo; a girl watches; peers later praise Rona, who says she has private plans. | A:P2–55; `KNOW-0363`. Song/voice technique unauditioned; no authorized private photograph. |
-| `EV-B0146-002` | Rona explains girl who visits VIVADO and watched earlier lives asked to sing like her; she accepted two-person lessons and prevents Coney intruding. | A:P55–62; B:P1–20; `KNOW-0364`. Girl's precise age/name and private family context unknown. |
-| `EV-B0146-003` | Coney proposes mall amateur event conditional on Rona/girl assent; Rona coaches with Musubi/Haru aid, Coney plan and Player office-work absorption. | B:P21–94; `KNOW-0365`. Girl's initial event assent not on page; one-week idol formula is Coney's joke. |
-| `EV-B0146-004` | Girl withdraws from scheduled stage from fear and copy/magic belief; Rona reports cancellation, then brings two costumes toward park. | B:P95–107; C:P1–41; `KNOW-0366`. Her withdrawal remains a choice, not proof of Rona's coaching failure. |
-| `EV-B0146-005` | At park Rona recounts nearly fleeing, then says she wanted to be Nicole but cannot be Nicole and girl need not copy Rona. | C:P42–75; `KNOW-0367`. Inspiration is retained; no permanent fearlessness. |
-| `EV-B0146-006` | Rona starts a spontaneous public live battle; girl first sounds surprised, then participates and later wants another stage try. | C:P76–107; `KNOW-0368`. Explicit yes before start, minor/venue safeguards and performed audio not documented. |
-| `EV-B0146-007` | Later amateur event is reported successful; Coney's scout offer is refused because girl's family plans overseas relocation. | C:P108–120; `KNOW-0369`. No on-page contest song, destination, completed move or Nanastar membership. |
-| `EV-B0146-008` | Rona credits Nicole and peers for her dream, then chooses a larger aim: give many people courage through lives. | C:P119–144; `KNOW-0370`. Future reach and doughnut/running joke not verified. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0662` | `RONA_STAGE_TO_GIRL_ASPIRATION` | Girl's observed fandom/letter in `EV-B0146-001`–`002` links Rona's stage to aspiration, not her whole private identity. |
-| `EDGE-0663` | `PRIVATE_REQUEST_TO_TWO_PERSON_LESSONS` | Rona honors girl's specified meeting boundary in `EV-B0146-002`; no blanket secrecy duty. |
-| `EDGE-0664` | `COACHING_REQUEST_TO_CONDITIONAL_EVENT_PLAN` | Coney proposes mall event in `EV-B0146-003`; child assent at proposal not recorded. |
-| `EDGE-0665` | `PEER_RESOURCES_TO_PREPARATION` | Musubi/Haru/Coney/Player support the lessons in `EV-B0146-003`; no one-week guaranteed transformation. |
-| `EDGE-0666` | `EVENT_APPROACH_TO_FEAR_WITHDRAWAL` | Girl stops initial contest in `EV-B0146-004`; not proof of poor coaching. |
-| `EDGE-0667` | `SHARED_FEAR_TO_NONCOPYING_COUNSEL` | Rona's own flight/Nicole history in `EV-B0146-005` addresses fear without erasing it. |
-| `EDGE-0668` | `COUNSEL_TO_UNPLANNED_PARK_PERFORMANCE` | Rona invites/starts `EV-B0146-006`; pre-start explicit assent/safeguards absent. |
-| `EDGE-0669` | `PARK_PARTICIPATION_TO_RENEWED_CHOICE` | Girl says she wants another stage try after performing in `EV-B0146-006`; no general fear cure. |
-| `EDGE-0670` | `RENEWED_CHOICE_TO_CONTEST_REPORT` | Later event in `EV-B0146-007` is reported, not shown as technical song. |
-| `EDGE-0671` | `SCOUT_OFFER_TO_NONRECRUITMENT` | Girl/family move premise yields refused offer in `EV-B0146-007`; no new member. |
-| `EDGE-0672` | `MENTORING_TO_RONA_NEW_AMBITION` | Girl's aspiration helps Rona state future courage-giving goal in `EV-B0146-008`; future reach unmeasured. |
-
-`T7S_B0146_CLOSE-20260926`: eight chapter events and eleven bounded edges; the original withdrawal, park performance, later contest and refused recruitment remain distinct.
-
-## B0147 Hime's party disguise, protective action and recognition
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.49. [B0147](../02%20Readings/T7S_B0147_DEEP_READING.md) owns the A/B/C locator key. B0005/B0109 are bounded family/work comparisons, not a complete dated interval. The fictitious `久遠寺ヒメ` is a performed alias for `IDENTITY-0009`, not a new kin or person route.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0147-001` | Family helps Hime leave tofu shop; she addresses deceased mother's portrait; father says she is already lovely. | A:P2–19; `KNOW-0371`. Mother is absent/dead, not present judge; selected shop art is not her portrait. |
-| `EV-B0147-002` | Shizuka expects lonely affiliate party; Hime offers company and, learning formal requirements, accepts training after Shizuka says no coercion. | A:P23–74; `KNOW-0372`. Invitation is care under social pressure, not effortless/free of obligation. |
-| `EV-B0147-003` | Coney, Shizuka, Haru, Rona and Sui teach etiquette, attire and dance; father recalls mother's ballroom fantasy; Hime fears overexpectation. | A:P78–157; `KNOW-0373`. Foot pain and threatened dinner denial are stated; no delivered doughnuts or mother's present wishes. |
-| `EV-B0147-004` | At party Shizuka introduces wigged Hime as cousin `久遠寺ヒメ`; male guests accept class/kinship performance and Shizuka enjoys company. | B:P2–52; `KNOW-0374`. False cousin claim remains false; no status transfer. |
-| `EV-B0147-005` | Coney-arranged surprise Player invites disguised Hime to dance, fails to know her and tries to scout her; Hime asks why he cannot notice. | B:P56–135; `KNOW-0375`. Mistaken prospect is existing Hime, not second recruitment/romance proof. |
-| `EV-B0147-006` | Security announces paparazzo; Hime chases camera-bearing intruder who pushes maid/spills wine, discards heels and reaches him. | C:P10–80; `KNOW-0376`. Camera contents, physical injuries, arrest and protocol remain unverified. |
-| `EV-B0147-007` | Hime loses wig and fears ruining party; guests praise supposed Kuonji daughter's energy, Shizuka says she was the center. | C:P81–94; `KNOW-0377`. Guests do not explicitly learn/accept actual tofu-shop class identity. |
-| `EV-B0147-008` | Player now recognizes and praises Nonohara Hime's range; Hime asks him to lead identity-aware dance, recalling mother's wish. | C:P95–128; `KNOW-0378`. No romance declaration or completion of every maternal hope. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0673` | `HOUSEHOLD_AID_TO_HIME_DEPARTURE` | Siblings/father enable Hime's routine Nanastar travel in `EV-B0147-001`; lasting labor shares unknown. |
-| `EDGE-0674` | `MOTHER_ADDRESS_TO_BEAUTY_GOAL` | Hime's repeated private promise in `EV-B0147-001` frames growth, not mother's present judgment. |
-| `EDGE-0675` | `SHIZUKA_LONELINESS_TO_HIME_OFFER` | Hime volunteers in `EV-B0147-002`; friendship pressure and later training remain. |
-| `EDGE-0676` | `PARTY_GATEKEEPING_TO_FORMAL_TRAINING` | Elite dress/etiquette conditions generate `EV-B0147-003`, not inherent inability of a tofu-shop daughter. |
-| `EDGE-0677` | `TRAINING_TO_SUCCESSFUL_MASQUERADE` | Hime can enact false cousin in `EV-B0147-004`; performance is not actual kinship. |
-| `EDGE-0678` | `SECRET_INVITATION_TO_PLAYER_MISRECOGNITION` | Coney/Shizuka surprise yields `EV-B0147-005`; no shown Hime advance consent to that surprise. |
-| `EDGE-0679` | `PLAYER_SECOND_SCOUT_TO_HIME_HURT` | Player praises unknown prospect but fails to identify Hime in `EV-B0147-005`; same person. |
-| `EDGE-0680` | `INTRUSION_TO_HIME_PURSUIT` | Hime acts protectively in `EV-B0147-006`; no authority/safety adjudication. |
-| `EDGE-0681` | `PURSUIT_TO_WIG_REVEAL` | Hime's appearance changes in `EV-B0147-007`; no literal transformation or second identity. |
-| `EDGE-0682` | `PUBLIC_REACTION_TO_SHIZUKA_ENJOYMENT` | Guests/Shizuka enjoy lively Hime in `EV-B0147-007`; class pretense remains uncorrected. |
-| `EDGE-0683` | `RECOGNITION_TO_IDENTITY_AWARE_DANCE` | Player's praise and Hime's request in `EV-B0147-008` join new dress to known Hime, no romance proof. |
-| `EDGE-0684` | `FATHER_MEMORY_TO_HIME_ESCORT_CHOICE` | Mother's remembered fantasy resonates with Hime's Player choice in `EV-B0147-003`,`008`, without present maternal consent. |
-
-`T7S_B0147_CLOSE-20260926`: eight chapter events and twelve bounded edges; a fictitious cousin alias, camera incident and affectionate dance do not create kinship, security clearance or romantic finding.
-
-## B0148 Momoka's imagined nonwork becomes bodily overwork
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.50. [B0148](../02%20Readings/T7S_B0148_DEEP_READING.md) owns the A/B/C locator key. Native market, medical and employment assertions are actor speech within fiction; no contemporary legal/financial guidance follows. B0147 is a menu horizon only.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0148-001` | Momoka complains about lessons/work and searches effortless-income page; Player says workload rose for group but Momoka not uniquely burdened. | A:P2–35; `KNOW-0379`. No schedule/legal audit; search page not reliable advice. |
-| `EV-B0148-002` | Sawara/Player discuss stocks and insider examples; Momoka takes simplified share-work restriction as escape route. | A:P36–79; `KNOW-0380`. In-world legal claims not verified; no automatic CM ban established. |
-| `EV-B0148-003` | Momoka reports purchase with parental allowance permission; delayed dividend news and day-trader mention spur active trading. | A:P84–121; `KNOW-0381`. No amount, account, actual return or safe strategy. |
-| `EV-B0148-004` | Momoka follows markets, buys perfume-firm shares by Sumire cue and explains Arrival 99 CM prospect to Player; leaves for London market. | B:P1–76; `KNOW-0382`. Forecast, public grant and client legitimacy actor-supplied, not independently vetted. |
-| `EV-B0148-005` | Overnight market attention displaces sleep and lessons; peers report missed session and no Holocom response. | C:P1–36; `KNOW-0383`. Exact exposure/positions unknown; idol schedule also not audited. |
-| `EV-B0148-006` | Momoka collapses en route; clinician states malnutrition/overwork; Momoka says screen fixation and poor eating; doctor initially blames idol agency. | C:P37–70; `KNOW-0384`. Episode-level clinical statement, not full record/recovery; attribution contested. |
-| `EV-B0148-007` | Sawara points out trading has become more work than Momoka wanted; Momoka says she will quit. | C:P76–111; `KNOW-0385`. Persuasion local, no relapse prevention or formal plan. |
-| `EV-B0148-008` | Momoka reports closing brokerage position, spending proceeds on media and asking for very light idol work with equal pay after CM offer. | C:P116–139; `KNOW-0386`. No financial statements, medical clearance or accepted employment terms. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0685` | `WORK_AVOIDANCE_TO_INCOME_SEARCH` | Momoka's goal motivates `EV-B0148-001`, without proving actual agency overwork. |
-| `EDGE-0686` | `SHARE_LAW_DIALOGUE_TO_FALSE_ESCAPE` | Simplified examples prompt Momoka's interpretation in `EV-B0148-002`; not external law. |
-| `EDGE-0687` | `DIVIDEND_DELAY_TO_ACTIVE_TRADING` | Player's day-trading mention redirects `EV-B0148-003`; no investment endorsement. |
-| `EDGE-0688` | `PEER_TREND_CUE_TO_SPECULATIVE_PURCHASE` | Sumire perfume report occasions claimed buy in `EV-B0148-004`; future price unknown. |
-| `EDGE-0689` | `RESEARCH_VOCABULARY_TO_CLIENT_TRUST` | Player relies on Momoka's Arrival 99 account in `EV-B0148-004`, not independent diligence. |
-| `EDGE-0690` | `GLOBAL_MARKET_ATTENTION_TO_SLEEP_LOSS` | Trading reports in `EV-B0148-005` link to tiredness/missed lesson, not precise hours. |
-| `EDGE-0691` | `SCREEN_AND_MEAL_NEGLECT_TO_CLINICAL_COLLAPSE` | Momoka's account and clinician finding align in `EV-B0148-006`; wider medical history unknown. |
-| `EDGE-0692` | `CLINICIAN_ASSUMPTION_TO_MANAGER_ACCOUNTABILITY` | Doctor questions Player in `EV-B0148-006` without trading detail; safeguarding still open. |
-| `EDGE-0693` | `SAWARA_MIRROR_TO_MOMOKA_EXIT_DECISION` | Her own anti-work premise persuades Momoka in `EV-B0148-007`; no guaranteed durability. |
-| `EDGE-0694` | `REPORTED_EXIT_TO_SPENDING` | Momoka says proceeds were spent in `EV-B0148-008`; no audited profit or cash balance. |
-| `EDGE-0695` | `HEALTH_EVENT_TO_WORK_BARGAIN` | Momoka invokes real collapse to resist new CM in `EV-B0148-008`; terms not agreed. |
-
-`T7S_B0148_CLOSE-20260926`: eight chapter events and eleven bounded edges; no certified trade result, legal rule, sponsor due diligence or medical recovery.
-
-## B0149 Sumire seeks a witness while finding her stage reason
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.51. [B0149](../02%20Readings/T7S_B0149_DEEP_READING.md) owns the A/B/C locator key. B0007 is a bounded comparison to Sumire's early view of the Player, not a complete elapsed chronology. The solo song itself is cut away; Player's stream report and Sumire's postshow speech support occurrence but not technical/audio/audience assessment.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0149-001` | Earlier group live draws cheers for Sumire; peers praise her and Player responds late/distracted. | A:P0–20; `KNOW-0387`. His preoccupation is visible but motive not yet disclosed; no song-quality audit. |
-| `EV-B0149-002` | Player proposes solo live with some chorus support for growth; Sumire initially lacks same goal but agrees because he sees potential; peers commit. | A:P21–84; `KNOW-0388`. Coney's romance reading is joke, not confession; solo burden remains. |
-| `EV-B0149-003` | Sumire rehearses while Player absent; she reports not meeting him for over two weeks and seeks direct evaluation. | B:P2–44; `KNOW-0389`. Durations actor-reported; peers' praise does not replace requested feedback. |
-| `EV-B0149-004` | Sumire sends complaints about absent/slow replies, finds Coney covering office work during Player's Sendai trip and asks Player to attend live. | B:P49–128; `KNOW-0390`. Future tour planned, not held; his remote reply taken as promise. |
-| `EV-B0149-005` | Momoka phones fragmentary accident/injury news; Sumire drops microphone, cannot stand and rests; Coney lets her find her reason. | C:P1–83; `KNOW-0391`. Hospital/severity initially unknown; no diagnosis of leg weakness. |
-| `EV-B0149-006` | Sumire considers stopping show, recalls Player's dream/back as radiant and returns saying she will perform. | C:P84–128; `KNOW-0392`. Reason is self-found, not proof absence/concern solved. |
-| `EV-B0149-007` | Show occurs across cut; Player says he watched stream from hospital, judges it good; Sumire tells him she feared for him but wanted to shine. | C:P129–152; `KNOW-0393`. No live sound/audience audit or accident mechanism. |
-| `EV-B0149-008` | Sumire offers hospital care during off time, asks Seven Sisters comparison; Player limits streamed comparison; she leaves an intimate thought unfinished and asks him to watch her. | C:P157–203; `KNOW-0394`. Coney covers work roughly a week; no confession, guaranteed recovery or future tour. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0696` | `GROUP_STAGE_TO_SOLO_PROPOSAL` | Sumire's praised stage in `EV-B0149-001` triggers Player's offer in `002`, not her preexisting solo goal. |
-| `EDGE-0697` | `MANAGER_GROWTH_FRAME_TO_QUALIFIED_ACCEPTANCE` | Sumire accepts `EV-B0149-002` because he sees possible shine; she says the future-goal language feels alien. |
-| `EDGE-0698` | `SOLO_PREPARATION_TO_MANAGER_ABSENCE` | Player's production work coexists with nonattendance in `EV-B0149-003`–`004`; not a contradiction resolved by busyness. |
-| `EDGE-0699` | `ABSENCE_TO_WITNESS_NEED` | Sumire's messages/darkness in `EV-B0149-003`–`004` specify desired feedback, not mere applause. |
-| `EDGE-0700` | `REMOTE_PROMISE_TO_SHOWDAY_EXPECTATION` | Sumire treats Player's reply as attendance promise in `EV-B0149-004`–`005`; unforeseeable accident not shown in advance. |
-| `EDGE-0701` | `FRAGMENTARY_ACCIDENT_TO_ACUTE_DISTRESS` | Momoka's call in `EV-B0149-005` destabilizes Sumire; injury/severity information absent. |
-| `EDGE-0702` | `REST_AND_REFLECTION_TO_OWN_REASON` | Coney gives space and Sumire recalls radiant back in `EV-B0149-006`; no universal protocol. |
-| `EDGE-0703` | `OWN_REASON_TO_OFFSCREEN_PERFORMANCE` | Sumire exits toward stage, later accounts support occurrence in `EV-B0149-007`; audio/crowd unknown. |
-| `EDGE-0704` | `STREAM_VIEW_TO_BOUNDED_PRAISE` | Player praises `EV-B0149-007` but refuses definitive Seven Sisters comparison in `008`. |
-| `EDGE-0705` | `RECOVERED_CONTACT_TO_WATCH_ME_REQUEST` | Hospital conversation in `EV-B0149-008` asks for sustained recognition; unfinished thought not confession. |
-| `EDGE-0706` | `PLAYER_INJURY_TO_CONEY_COVER` | Coney reports about a week of work cover in `EV-B0149-008`; exact staffing/medical plan unknown. |
-
-`T7S_B0149_CLOSE-20260926`: eight chapter events and eleven bounded edges; performed show by report/stream is distinct from listened song, accident audit and resolved intimacy.
-
-## B0150 Sui, Masaru and a reward called a date
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.52. [B0150](../02%20Readings/T7S_B0150_DEEP_READING.md) owns the A/B/C locator key. A opens on Sui's date-planning request, then returns to earlier coaching; this is presentation order rather than a simple forward sequence. B0008 is a bounded Sui prince-language comparison, not a final identity adjudication. Masaru has one named chapter-local identity `IDENTITY-0097`; ordinary/swim generic role sprites do not make separate boys.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0150-001` | Sui asks Nanastar peers to plan a date, then recounts how the request arose. | A:P0–31,198–204; `KNOW-0395`. Opening title/word does not establish adult romance. |
-| `EV-B0150-002` | Peers secretly follow Sui and see named schoolboy Masaru at running practice; Sui later states school/coaching relationship. | A:P32–114; `KNOW-0396`. Kajika/Sumire object; generic sprites are not unique likeness. |
-| `EV-B0150-003` | Earlier Masaru challenges idol Sui in swimming, loses, then asks training; she coaches/times repeated drills for meet. | A:P115–173; `KNOW-0397`. No professional authorization, guardian assent or training-load audit. |
-| `EV-B0150-004` | Masaru messages first place, asks reward date after Sui limits price; later admits missed personal best that Sui had inferred. | A:P174–204; C:P70–89; `KNOW-0398`. No official meet sheet/precise times, request not pre-authorized as romance. |
-| `EV-B0150-005` | Susu/Shizuka propose expensive adult-coded places; Sumire/Susu press clothing try-ons; Shinju questions seriousness then apologizes. | B:P1–73; `KNOW-0399`. Later outfit purchase does not erase earlier resistance. |
-| `EV-B0150-006` | Shinju asks what Sui and Masaru actually wish to do; Sui chooses plan from mutual enjoyment. | B:P74–83; `KNOW-0400`. No guardian/logistical consent shown. |
-| `EV-B0150-007` | Sui/Masaru play in pool, eat and ride attractions; peers covertly follow a second time. | C:P2–69; `KNOW-0401`. Pair report enjoyment; privacy/safety audit absent. |
-| `EV-B0150-008` | Masaru discloses missed best, Sui values effort/win, he declares himself Sui's fan and she jokes date secret. | C:P70–116; `KNOW-0402`. No adult romance or claim that result never matters. |
-| `EV-B0150-009` | Peers conceal knowledge, joke about lady/escort/buddy roles, then slips expose spying; Sui protests. | C:P117–149; `KNOW-0403`. No apology/permission repair shown; prince/gender identity not finally settled. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0707` | `DATE_REQUEST_TO_EXPLANATORY_FLASHBACK` | `EV-B0150-001` frames rather than chronologically precedes coaching `002`–`004`. |
-| `EDGE-0708` | `EARLY_DEPARTURES_TO_PEER_SURVEILLANCE` | Suspicions produce unpermitted first following in `EV-B0150-002`; concern is not consent. |
-| `EDGE-0709` | `IDOL_CHALLENGE_TO_SWIM_COACHING` | Masaru loses challenge and asks aid in `EV-B0150-003`; no romance inference. |
-| `EDGE-0710` | `COACHING_TO_REPORTED_MEET_WIN` | Sui times improvement and Masaru reports first place in `EV-B0150-003`–`004`; official times absent. |
-| `EDGE-0711` | `WIN_TO_REWARD_DATE_REQUEST` | Masaru asks after Sui grants bounded reward in `EV-B0150-004`; she later chooses to proceed. |
-| `EDGE-0712` | `DATE_LABEL_TO_MISMATCHED_PLANS` | Adult-price/travel/fashion scripts in `EV-B0150-005` do not fit boy/budget or Sui's style. |
-| `EDGE-0713` | `SHINJU_REFRAME_TO_MUTUAL_INTEREST_PLAN` | `EV-B0150-006` redirects from form to shared recreation, not a full child-safeguarding plan. |
-| `EDGE-0714` | `MUTUAL_PLAN_TO_RECREATION` | Pool/food/rides in `EV-B0150-007` are shown as enjoyable; safety/logistics unknown. |
-| `EDGE-0715` | `PEER_CURIOSITY_TO_SECOND_SURVEILLANCE` | Peers follow outing in `EV-B0150-007`; their concern does not make it authorized. |
-| `EDGE-0716` | `CONCEALED_BEST_TO_DISCLOSURE` | Masaru admits omission in `EV-B0150-008`; placing and personal best remain separate. |
-| `EDGE-0717` | `SUI_RECOGNITION_TO_MASARU_FAN_DECLARATION` | She values effort and he names himself fan in `EV-B0150-008`; no adult commitment. |
-| `EDGE-0718` | `SECRET_JOKE_TO_PRIVACY_IRONY` | Sui asks for discretion while peers have listened in `EV-B0150-008`–`009`. |
-| `EDGE-0719` | `SURVEILLANCE_SLIPS_TO_SUI_PROTEST` | Peers' detailed knowledge exposes second following in `EV-B0150-009`; no repair shown. |
-| `EDGE-0720` | `ESCORT_ROLE_TO_BUDDY_JOKE` | Competing lady/buddy descriptions in `EV-B0150-009` do not settle Sui's identity. |
-
-`T7S_B0150_CLOSE-20260926`: nine chapter events and fourteen bounded edges; meet report, child coaching, date word and peer surveillance retain separate evidentiary/ethical states.
-
-## B0151 Shizuka, the sponsor and an on-air answer
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.53. [B0151](../02%20Readings/T7S_B0151_DEEP_READING.md) owns the A/B/C locator key. B0009's Kuonji household negotiation is a bounded comparison; B0054's corporate leverage is not established as the same sponsor or the next event. The B portion recounts a prior private management explanation after A's overhearing and alongside later reschedules; native presentation is not one unbroken forward chronology.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0151-001` | Shizuka/Sawara tape national late-night mini-segment; peers anticipate all-member live and Shizuka offers a lavish celebration. | A:P2–56; `KNOW-0404`. Street uplift is Sawara's attribution, not audited data. |
-| `EV-B0151-002` | A director calls Coney to producer; Shizuka later overhears Coney tell Player that 777☆S appearances must cease. | A:P19–30,60–68; `KNOW-0405`. She hears a consequence before a full private explanation. |
-| `EV-B0151-003` | Coney privately attributes multi-station sponsor pressure to a new chief treating Shizuka's surname as rival Kuonji promotion. | B:P22–49; `KNOW-0406`. Manager-reported sponsor/producers' positions, no contract or direct chief testimony. |
-| `EV-B0151-004` | Bookings are rescheduled; uninformed Kajika blames possible personal failure and Player evades; group keeps rehearsing. | B:P1–19,52–57; `KNOW-0407`. Rescheduling does not prove permanent cancellation or resolution. |
-| `EV-B0151-005` | Shizuka volunteers for deliveries, fish-shop and Nanastar cleaning as apology, then hears street anticipation of full group. | B:P61–79; `KNOW-0408`. Overwork cannot remove sponsor condition or prove demand caused by her intent. |
-| `EV-B0151-006` | Shizuka offers temporary television withdrawal without quitting Nanastar; Player resists, Coney tests her true wish, and an additional request is withheld. | B:P84–123; `KNOW-0409`. Choice is sincere but under exclusion pressure and without group consultation. |
-| `EV-B0151-007` | Backstage group is told illness; Haru challenges Player's incongruent reply; he later admits Shizuka's choice may extend beyond tonight. | C:P23–45,77–84; `KNOW-0410`. False health account is not group consent. |
-| `EV-B0151-008` | Coney differentiates Kuonji-role answer from Shizuka's wish, shows viewers asking for her by name, and takes her to studio. | C:P1–19,50–73; `KNOW-0411`. Selected lobby comments are not measured whole audience. |
-| `EV-B0151-009` | Shizuka arrives in costume; Haru pauses live introduction and peers demand her own wish; Shizuka says she wants to sing with them. | C:P87–135; `KNOW-0412`. Public interruption imposes production cost; sung performance itself not fully captured. |
-| `EV-B0151-010` | After live, staff accepts apology, chief reportedly phones as new fan, group praises event; peers demand consultation and Shizuka affirms full name plus personal voice. | C:P139–177; `KNOW-0413`. Reported resolution is chapter-local, not contract/policy verification. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0721` | `MINI_SEGMENTS_TO_FULL_GROUP_OPPORTUNITY` | `EV-B0151-001` frames a forthcoming live; no measured reach or guaranteed booking. |
-| `EDGE-0722` | `PRODUCER_CONTACT_TO_MANAGER_DISCLOSURE` | A:P19–30 leads to Coney's conversation overheard in `EV-B0151-002`; exact off-screen negotiation absent. |
-| `EDGE-0723` | `SPONSOR_RIVALRY_TO_EXCLUSION` | Coney's report in `EV-B0151-003` gives the chief's rationale, not objective promotion or legal necessity. |
-| `EDGE-0724` | `EXCLUSION_TO_RESCHEDULES` | The sponsor condition explains disrupted shows in `EV-B0151-004`; individual network records absent. |
-| `EDGE-0725` | `MANAGER_SECRECY_TO_KAJIKA_SELF_BLAME` | Evasion in `EV-B0151-004` permits misattributed personal fault; no real Kajika failure shown. |
-| `EDGE-0726` | `OVERHEARING_TO_APOLOGY_LABOR` | Shizuka's partial knowledge drives voluntary overwork in `EV-B0151-005`; labor does not cure sponsor pressure. |
-| `EDGE-0727` | `STREET_ANTICIPATION_TO_WITHDRAWAL_OFFER` | Anticipated fans intensify her choice in `EV-B0151-005`–`006`; fan demand not polled. |
-| `EDGE-0728` | `WITHDRAWAL_TO_ILLNESS_COVER` | `EV-B0151-006` is presented to peers as illness in `007`; no collective assent. |
-| `EDGE-0729` | `PLAYER_EVASION_TO_HARU_CHALLENGE` | Haru notices false account in `EV-B0151-007`; the later admission follows, not complete contract disclosure. |
-| `EDGE-0730` | `LOBBY_NAMES_TO_SHIZUKA_RECONSIDERATION` | Coney's selected comments in `EV-B0151-008` show support for her, not a national plebiscite. |
-| `EDGE-0731` | `CONEY_ESCORT_TO_STUDIO_ARRIVAL` | `EV-B0151-008` precedes Shizuka's costumed arrival in `009`; access mechanics off-screen. |
-| `EDGE-0732` | `HARU_QUESTION_TO_SHIZUKA_WISH` | Haru and peers ask rather than assume in `EV-B0151-009`; Shizuka declares wish to sing together. |
-| `EDGE-0733` | `UNSCRIPTED_REUNION_TO_REPORTED_DEESCALATION` | Live interruption precedes chief's reported fan call in `EV-B0151-010`; permanent policy change not established. |
-| `EDGE-0734` | `SELF_EXPRESSION_TO_CONSULTATION_BOUNDARY` | Shizuka's answer and peers' later warning in `EV-B0151-009`–`010` reject unilateral group sacrifice. |
-
-`T7S_B0151_CLOSE-20260926`: ten chapter events and fourteen typed, bounded edges; sponsor testimony, broadcast recording and future booking state remain separate unverified levels.
-
-## B0152 Susu's audition, principle and private disappointment
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.54. [B0152](../02%20Readings/T7S_B0152_DEEP_READING.md) owns the A/B/C locator key. The chapter follows its own viewing–practice–audition–aftermath sequence, without establishing a total order against other i-n-g chapters. Native `プリンシパル・プリンシプル` does not identify a principal-dancer vacancy. The named `プラトー・バレエ団` receives one bounded institution state, not a Susu membership or verified selection policy.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0152-001` | Shizuka invites Susu/Haru to Kuonji-sponsored company show; Susu discusses choreography, says she once studied ballet, sees local special-audition notice and decides to enter. | A:P1–47; `KNOW-0414`. Show quality is their judgment; notice not contract or principal-role offer. |
-| `EV-B0152-002` | Susu trains about five hours daily by Musubi's report and runs outside when the shared room is needed; peers revise expectation that she will quit quickly. | B:P1–36; `KNOW-0415`. No medical/nutrition/guardian audit. |
-| `EV-B0152-003` | Peers worry a company offer could conflict with idol work; Susu says she will decide if accepted and wants to test her dancing first. | B:P37–81; `KNOW-0416`. Hypothetical affiliation, no actual contract or managerial solution. |
-| `EV-B0152-004` | Sui, Haru and Musubi assist runs, food restraint and basics; Susu sleeps on Sawara's lap, who jokes about selling sleeping image and names Susu as fourteen. | B:P85–137; `KNOW-0417`. Support and overtraining/image-privacy risks coexist. |
-| `EV-B0152-005` | Susu chooses to go to audition alone; other applicants question her foreignness/idol seriousness and hope she fails. | C:P1–39; `KNOW-0418`. Their claims are speculation, not judge findings. |
-| `EV-B0152-006` | Peer holocom messages and Musubi's principle question steady Susu; she answers “Just do it” when called as entry 37. | C:P40–64; `KNOW-0419`. Full audition dance, score and judging absent. |
-| `EV-B0152-007` | Phone result leads Susu to report rejection, publicly disavow disappointment and celebrate with group. | C:P65–118; `KNOW-0420`. She speculates others worked harder; no ranking evidence. |
-| `EV-B0152-008` | In private Susu asks Player to turn away, cries about not being chosen, sets an end to disclosure, then offers him a ballet showing as its audience. | C:P119–164; `KNOW-0421`. Fourteen-year-old/manager boundary, no adult romance or complete dance record. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0735` | `BALLET_VIEWING_TO_RENEWED_TEST` | Visiting company and flyer in `EV-B0152-001` prompt Susu's audition choice; no guaranteed place. |
-| `EDGE-0736` | `DECISION_TO_HIGH_PRACTICE_LOAD` | `EV-B0152-001`–`002`; intensity observed/reported, safety not certified. |
-| `EDGE-0737` | `PRACTICE_SERIOUSNESS_TO_PEER_REAPPRAISAL` | Peers revise “she'll tire of it” in `EV-B0152-002`; later result does not erase effort. |
-| `EDGE-0738` | `POSSIBLE_ACCEPTANCE_TO_AFFILIATION_WORRY` | `EV-B0152-003`; worry is hypothetical, no binding exclusivity read. |
-| `EDGE-0739` | `SUSU_CHALLENGE_TO_DEFERRED_CAREER_DECISION` | She chooses test before deal in `EV-B0152-003`; neither career abandoned. |
-| `EDGE-0740` | `PEER_SUPPORT_TO_ADDED_TRAINING` | `EV-B0152-004` adds runs and diet restraint; support does not equal medical clearance. |
-| `EDGE-0741` | `SUSU_INDEPENDENCE_TO_SOLO_ARRIVAL` | `EV-B0152-005`; specific accompaniment choice, not proof of all safeguarding. |
-| `EDGE-0742` | `APPLICANT_GATEKEEPING_TO_DISTRESS` | Unnamed peers' foreign/idol stereotypes unsettle her in `EV-B0152-005`, without evidencing skill. |
-| `EDGE-0743` | `HOLOCOM_SUPPORT_TO_PRINCIPLE_REFOCUS` | Messages in `EV-B0152-006` return attention to dancing; no rank guarantee. |
-| `EDGE-0744` | `AUDITION_TO_REPORTED_REJECTION` | Call in `EV-B0152-007` brings outcome; complete audition and judge basis absent. |
-| `EDGE-0745` | `PUBLIC_COMPOSURE_TO_PRIVATE_DISCLOSURE` | `EV-B0152-007`–`008`; two audiences reveal compatible emotional states. |
-| `EDGE-0746` | `PRIVATE_GRIEF_TO_BOUNDED_DANCE_OFFER` | She ends crying and clarifies audience-only invitation in `EV-B0152-008`; no adult intimacy claim. |
-
-`T7S_B0152_CLOSE-20260926`: eight chapter events and twelve typed edges; outcome, technique, health and intimacy cannot be inferred from effort or costume.
-
-## B0153 Sawara's phantom-thief intervention and image boundaries
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.55. [B0153](../02%20Readings/T7S_B0153_DEEP_READING.md) owns the A/B/C locator key. The plan/preparation precedes the train, stream, inn call and bath within this chapter; menu source order does not establish a global chronology. Sawara's `怪盗Ｓ` and Coney's `怪盗Ｃ` are playful roles, not separately indexed people or a literal criminal judgment.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0153-001` | Player expands work for live/new show and misplaces meeting materials; Shinju and Haru wait while Sawara/Coney exchange a cue. | A:P2–29; `KNOW-0422`. Workload felt/observed, no clinical diagnosis or quantified hours. |
-| `EV-B0153-002` | Player finds himself on train; Sawara admits surprise trip lacked agreement, leaves a playful notice and claims Coney covers office. | A:P33–65; `KNOW-0423`. Transport/authorization mechanism not shown. |
-| `EV-B0153-003` | Sawara has locked holocom, says Coney unlocked it, photographs protesting Player, later uses it to press him into stream and more photographs. | A:P66–80; B:P39–71; `KNOW-0424`. Unlock method and deletion not evidenced. |
-| `EV-B0153-004` | Sawara asks about members' faces, Player cannot recall Haru's; quiet mountain/stream and Sawara's reconnection philosophy give him partial rest. | B:P1–38,52–106; `KNOW-0425`. His enjoyment does not retroactively authorize method. |
-| `EV-B0153-005` | At inn Player retrieves dropped device without touching Sawara's clothing; Shinju relays prior-day proposal completion and broad concern for his health. | C:P1–53; `KNOW-0426`. One urgent proposal reported complete, not every deadline or formal leave. |
-| `EV-B0153-006` | Player sees photos of exhausted train face and later smile, realizes he missed group/self, thanks Sawara and elects to retain those images. | C:P54–67; `KNOW-0427`. Limited after-the-fact retention choice, not consent to initial or future capture. |
-| `EV-B0153-007` | Sawara photographs him in bath with his device and threatens to send naked image to Nanastar; he demands return/deletion and chases. | C:P68–92; `KNOW-0428`. Transmission and eventual deletion not shown. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0747` | `WORK_EXPANSION_TO_ATTENTION_FAILURE` | `EV-B0153-001` and later B:P17–24 show faces no longer noticed; no diagnosis. |
-| `EDGE-0748` | `OBSERVED_OVERWORK_TO_SURPRISE_PLAN` | Sawara/Coney cue in `EV-B0153-001` precedes unagreed travel in `002`; full coordination unshown. |
-| `EDGE-0749` | `ADVANCE_PROPOSAL_TO_PARTIAL_COVER` | Shinju's later relay in `EV-B0153-005` confirms one prior-day work item, not blanket leave authority. |
-| `EDGE-0750` | `UNAGREED_TRAVEL_TO_WORK_ANXIETY` | `EV-B0153-002` produces Player's inability to check tasks; reasoned worry, not false by later cover. |
-| `EDGE-0751` | `DEVICE_TAKING_TO_CONTACT_LOSS` | `EV-B0153-003`; Player cannot manage his own phone while Sawara has it; signal also uncertain. |
-| `EDGE-0752` | `DEVICE_POSSESSION_TO_PHOTO_ACCESS` | Sawara uses Player's holocom for images in `EV-B0153-003`; technical access method attributed only to her. |
-| `EDGE-0753` | `FACIAL_QUESTION_TO_SELF_OBSERVATION` | `EV-B0153-004` moves from Haru's forgotten expression to Player's stream reflection. |
-| `EDGE-0754` | `STREAM_PRESSURE_TO_PARTIAL_ENJOYMENT` | Coercive phone threat and pleasant water coexist in `EV-B0153-003`–`004`; enjoyment not consent. |
-| `EDGE-0755` | `NATURE_PAUSE_TO_RECONNECTION_ARGUMENT` | Sawara's B:P84–94 theory frames temporary withdrawal as reassessment, while she controls his exit. |
-| `EDGE-0756` | `INN_CALL_TO_WORK_AND_CARE_DISCLOSURE` | Shinju's C:P24–53 report in `EV-B0153-005` supplies partial task and peer-knowledge correction. |
-| `EDGE-0757` | `PHOTO_SEQUENCE_TO_SELF_RECOGNITION` | Player narrates fatigue-to-smile in `EV-B0153-006`; photographs not independently inspected. |
-| `EDGE-0758` | `LATER_RETENTION_TO_LIMITED_CONSENT` | He keeps earlier photos in `EV-B0153-006`; no initial access or sharing license. |
-| `EDGE-0759` | `BATH_CAPTURE_TO_RENEWED_PROTEST` | `EV-B0153-007` breaks apparent photo truce; no actual distribution shown. |
-
-`T7S_B0153_CLOSE-20260926`: seven chapter events and thirteen typed edges; restorative result, work coverage and consent remain separate.
-
-## B0154 Kajika's private-club petition and reciprocal gaze
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.56. [B0154](../02%20Readings/T7S_B0154_DEEP_READING.md) owns the A/B/C locator key. Sawara is described as out of town here; this alone does not prove identity with her B0153 photography trip or establish adjacent chapter dates. C:P13–16 obscures the Player's direct response; Kajika later reports its substance. The proposed private fan club is not yet an officially established or operational institution.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0154-001` | Peers read fan letters; Kajika assumes none target her personally and counts herself an appendage to sisters. | A:P2–38; `KNOW-0429`. Haru remembers correspondent detail; no popularity ranking established. |
-| `EV-B0154-002` | Player/Coney report signed fan petition for Kajika private club, distinguish it from agency official club and plan possible video cooperation. | A:P43–86; `KNOW-0430`. Petition reported, no operating club/rules or delivered message. |
-| `EV-B0154-003` | Kajika cannot understand being first; peers propose varying ordinary/cute/contrast explanations, none sourced to petitioners. | B:P1–49; `KNOW-0431`. Fan motives remain unknown. |
-| `EV-B0154-004` | Shinju says Sawara holds Harumi-family letters under claimed guardian authority; Kajika has not requested hers and Sawara is away before deadline. | B:P50–72; C:P1–6; `KNOW-0432`. Legal entitlement, informed mail custody and eventual handover not shown. |
-| `EV-B0154-005` | Kajika asks Player what is good about her; direct answer is cut, and her video later reports he named many small virtues. | C:P7–16,40–52; `KNOW-0433`. His exact words and petitioners' actual reasons not recorded. |
-| `EV-B0154-006` | Kajika records a greeting thanking those who found her and promising to look for their good, while still worrying about talk quality. | C:P17–60; `KNOW-0434`. Recording is shown; transmission and fan response absent. |
-| `EV-B0154-007` | Sawara secretly watches, adds fan-facing sisterly/romantic jokes and promises letters tomorrow. | C:P61–76; `KNOW-0435`. No Kajika permission, letter handover or final edited delivery shown. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0760` | `PEER_LETTERS_TO_KAJIKA_ABSENCE_ASSUMPTION` | `EV-B0154-001`; she has not seen personal mail, not proof none exists. |
-| `EDGE-0761` | `PETITION_TO_PERSONAL_RECOGNITION_SHOCK` | `EV-B0154-002` contradicts Kajika's appendage model without proving relative rank. |
-| `EDGE-0762` | `PRIVATE_CLUB_TO_PROPOSED_AGENCY_COOPERATION` | Player proposes greeting/community learning, not official conversion or full control. |
-| `EDGE-0763` | `PEER_TRAIT_THEORIES_TO_UNSETTLED_MOTIVE` | `EV-B0154-003`; friends' theories are not fan testimony. |
-| `EDGE-0764` | `LETTER_CUSTODY_TO_MOTIVE_ACCESS_GAP` | Sawara-held mail in `EV-B0154-004` cannot be read before recording deadline. |
-| `EDGE-0765` | `RECENT_TRAVEL_TO_DEADLINE_CONSTRAINT` | Sawara away in `EV-B0154-004`; no proof which trip or exact return. |
-| `EDGE-0766` | `KAJIKA_QUESTION_TO_OFFSCREEN_COMPLIMENTS` | `EV-B0154-005` has a cut before Player's answer; later retelling is only source. |
-| `EDGE-0767` | `COMPLIMENTS_TO_FOUND_QUALITIES_INFERENCE` | Kajika reasons that Player/fans can find good she missed; latter remains inference. |
-| `EDGE-0768` | `FOUND_QUALITIES_TO_RECORDED_THANKS` | `EV-B0154-006` turns insight into fan-directed speech, without delivery proof. |
-| `EDGE-0769` | `RECIPROCAL_LOOKING_TO_FAN_BOUNDARY` | Kajika offers attention, not individual intimacy or romantic status. |
-| `EDGE-0770` | `SECRET_VIEWING_TO_SISTER_POSTSCRIPT` | Sawara's `EV-B0154-007` speech follows unseen viewing, not Kajika's documented approval. |
-| `EDGE-0771` | `LETTER_PROMISE_TO_UNVERIFIED_HANDOVER` | C:P73 promises next-day delivery; chapter ends before it occurs. |
-
-`T7S_B0154_CLOSE-20260926`: seven chapter events and twelve bounded edges; petition, recording and future operation remain distinct stages.
-
-## B0155 Shinju's bounded counsel and uncertain frog journey
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.57. [B0155](../02%20Readings/T7S_B0155_DEEP_READING.md) owns the A/B/C locator key. The rescue, Kerosuke, Kaeru and gate are explicitly questioned as dream material and followed by waking; no ordinary-world state, stable external frog identity or new institution is minted. The post-waking behavior and tears are narrated without adjudicating ontology.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0155-001` | Shinju gives Sui conditional advice: tell teammate own wish to stay without deciding for her; privately feels overpraised as book-reading child. | A:P2–43; `KNOW-0436`. Teammate's motives/academic state secondhand. |
-| `EV-B0155-002` | Shinju appears to rescue struggling frog, hears it speak, first proposes lucid dream and hears kingdom claim. | A:P44–64; B:P1–18; `KNOW-0437`. Later waking leaves rescue's external status unknown. |
-| `EV-B0155-003` | Named Kerosuke travels with Shinju, calls her chosen hero, invites her worries; she says others overestimate her, and he analogizes his own hero label. | B:P19–74; `KNOW-0438`. Relationship is within uncertain experience. |
-| `EV-B0155-004` | Kerosuke describes stone/beacon and environmental crisis; Shinju assesses shore/green/tourist sites, chooses Kuonji-built park and places stone. | C:P1–62; `KNOW-0439`. Kingdom, habitat effects and future protection unverified outside frame. |
-| `EV-B0155-005` | Kerosuke says he will become ordinary/unrecognizable and that only Shinju helped him; he distinguishes ability from willingness before farewell. | C:P63–113; `KNOW-0440`. No external witness to rule or prior bystanders. |
-| `EV-B0155-006` | Shinju wakes in park with tears noticed by Kajika; later cannot identify Kerosuke and remains unsure if dream. | C:P114–135,155–160; `KNOW-0441`. Tears are experiential evidence, not ontology proof. |
-| `EV-B0155-007` | Shinju accepts Sumire's request and privately links modest help to idol work as small light. | C:P136–165; `KNOW-0442`. No counseling outcome or supernatural expertise. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0772` | `SECONDHAND_PROBLEM_TO_LIMITED_COUNSEL` | `EV-B0155-001`; Shinju asks Sui to state own wish, not command teammate. |
-| `EDGE-0773` | `PEER_PRAISE_TO_CHILD_SELF_DOUBT` | Appreciation precedes her private concern in `EV-B0155-001`; no incapacity proven. |
-| `EDGE-0774` | `APPARENT_RESCUE_TO_SPEAKING_FROG` | `EV-B0155-002` moves into extraordinary frame; material status left open. |
-| `EDGE-0775` | `DREAM_HYPOTHESIS_TO_ONTOLOGY_DEBATE` | Shinju/Kerosuke offer competing explanations in `EV-B0155-002`; none resolved. |
-| `EDGE-0776` | `HERO_LABEL_TO_CONFIDENCE` | Kerosuke's chosen role initially intensifies Shinju's overpraise concern in `EV-B0155-003`. |
-| `EDGE-0777` | `RECIPROCAL_HERO_DOUBT_TO_DISCLOSURE` | Kerosuke's analogous burden lets Shinju voice self-doubt within uncertain frame. |
-| `EDGE-0778` | `DEVELOPMENT_CLAIM_TO_RELOCATION_TASK` | `EV-B0155-004`; ecology/gate claims are frog's report, not external world facts. |
-| `EDGE-0779` | `SITE_CONSTRAINTS_TO_PARK_CHOICE` | Salinity, traffic, development and tourists are considered before framed placement. |
-| `EDGE-0780` | `STONE_PLACEMENT_TO_CLAIMED_RESCUE` | Kerosuke announces success in `EV-B0155-004`; no independent effect measurement. |
-| `EDGE-0781` | `FAREWELL_RULE_TO_UNRECOGNIZABILITY` | `EV-B0155-005` gives a claimed ordinary-frog transition, not verified taxonomy. |
-| `EDGE-0782` | `ANYONE_CAN_TO_ONLY_ONE_DID` | Kerosuke says others could see him but Shinju helped; inside-frame testimonial claim. |
-| `EDGE-0783` | `WAKING_TO_PERSISTENT_UNCERTAINTY` | `EV-B0155-006` leaves dream/material alternatives and visible tears together. |
-| `EDGE-0784` | `REVALUED_SMALL_HELP_TO_SUMIRE_RESPONSE` | `EV-B0155-007` shows an ordinary behavior change and idol-light analogy. |
-
-`T7S_B0155_CLOSE-20260926`: seven chapter events and thirteen typed edges; framed possibility never promoted to externally verified world state.
-
-## B0156 Tomoe's friend, two songs and separate futures
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.58. [B0156](../02%20Readings/T7S_B0156_DEEP_READING.md) owns the A/B/C locator key. The unnamed classmate is a consistent friend/fan role, not an invented stable identity. B0134's Tomoe/Sisara MC experiment and B0140's Murasaki cover are bounded comparisons, not proof that covers are always good or bad. The Haru medley and new song are skipped in source text; acoustic/lyric quality cannot be independently assessed.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0156-001` | Tomoe's classmate says seeing shy Tomoe perform gave her courage and calls her favorite idol; Tomoe deflects praise. | A:P2–40; `KNOW-0443`. Direct fan testimony for this girl, not generalized reach. |
-| `EV-B0156-002` | Tomoe says first school friend will transfer to Sendai-6th toward research; she is both proud and lonely. | A:P45–60; B:P1–22; `KNOW-0444`. Departure is shown later, arrival/enrollment not. |
-| `EV-B0156-003` | Peers arrange small debut-stage farewell; Tomoe performs Haru medley, says no stumble/nausea; girl leaves silent. | B:P23–66; `KNOW-0445`. Full performance and girl's immediate motive uninspected. |
-| `EV-B0156-004` | Murasaki/Sisara call the copy insufficient for Tomoe's fan; Player objects to harshness; Tomoe confesses fear she lacks her own talent and flees crying. | B:P67–110; `KNOW-0446`. Peer diagnosis plausible, not direct first-exit testimony. |
-| `EV-B0156-005` | Player respects request not to look, reports Tomoe's repeated practice and urges self-direction while promising nearby support. | C:P1–57; `KNOW-0447`. No clinical or performance certification. |
-| `EV-B0156-006` | Tomoe apologizes to waiting Murasaki/Sisara and asks them to help make her first original song; both agree. | C:P62–79,105–109; `KNOW-0448`. Authorship and chorus help coexist. |
-| `EV-B0156-007` | On departure day Tomoe and girl apologize; Tomoe asks permission for second song in claimed-permitted event space, and girl agrees. | C:P83–109; `KNOW-0449`. Permit document/flight arrival absent. |
-| `EV-B0156-008` | After new song girl explicitly calls it Tomoe's best; passersby praise; each promises to pursue her own dream and friend leaves. | C:P108–157; `KNOW-0450`. Direct local reception, no scored acoustic/wider outcome. |
-| `EV-B0156-009` | Murasaki/Sisara name Tomoe friend/rival; Haru admires her; Tomoe panics at public ambition and seeks Player praise while insisting she will walk on her own. | C:P163–199; `KNOW-0451`. Anxiety persists; no broken promise or stable cure. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0785` | `TOMOE_STAGE_EXAMPLE_TO_FRIEND_COURAGE` | Girl directly attributes her inspiration in `EV-B0156-001`; only her account. |
-| `EDGE-0786` | `FRIEND_DREAM_TO_IMPENDING_SEPARATION` | Research move produces Tomoe's sadness in `EV-B0156-002`, not death/betrayal. |
-| `EDGE-0787` | `PEER_SUPPORT_TO_FIRST_FAREWELL_STAGE` | `EV-B0156-003` is arranged for one fan; no full performance evidence. |
-| `EDGE-0788` | `HARU_ADMIRATION_TO_IMITATION` | Tomoe chooses beloved model in `EV-B0156-003`; admiration itself not false. |
-| `EDGE-0789` | `SILENT_DEPARTURE_TO_PEER_DIAGNOSIS` | Friend leaves; Murasaki/Sisara infer mismatch in `EV-B0156-004`, not direct confirmation. |
-| `EDGE-0790` | `HARSH_CRITIQUE_TO_TALENT_FEAR` | Their words expose distress, while Player calls harshness excessive. |
-| `EDGE-0791` | `PRACTICE_HISTORY_TO_PLAYER_ENCOURAGEMENT` | He cites after-lesson work and notes in `EV-B0156-005`; no talent proof. |
-| `EDGE-0792` | `NEARBY_SUPPORT_TO_TOMOE_DECISION` | Player does not claim to make Haru/Tomoe shine; she elects retry in `EV-B0156-005`–`006`. |
-| `EDGE-0793` | `TOMOE_REQUEST_TO_COLLABORATIVE_SONG` | Murasaki/Sisara accept first-song work and chorus; ownership not solitude. |
-| `EDGE-0794` | `SECOND_REQUEST_TO_EXPLICIT_LISTENING` | Tomoe asks, friend agrees in `EV-B0156-007`; no assumed audience duty. |
-| `EDGE-0795` | `NEW_SONG_TO_DIRECT_FAN_PRAISE` | Friend calls it best in `EV-B0156-008`; full audio/lyrics unavailable. |
-| `EDGE-0796` | `MUTUAL_ENCOURAGEMENT_TO_SEPARATE_PATHS` | Both commit to ambitions as girl goes; no future outcome guarantee. |
-| `EDGE-0797` | `LOCAL_SUCCESS_TO_PEER_RIVALRY` | Murasaki/Sisara recognize stimulation in `EV-B0156-009`; no permanent status ranking. |
-| `EDGE-0798` | `PUBLIC_AMBITION_TO_RENEWED_ANXIETY` | Tomoe's later panic and praise request coexist with her chosen path. |
-
-`T7S_B0156_CLOSE-20260926`: nine chapter events and fourteen typed edges; no performed-song verdict, exact first-exit motive or departure outcome beyond shown farewell.
-
-## B0157 Madoka's under-specified casting and on-set interpretation
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.59. [B0157](../02%20Readings/T7S_B0157_DEEP_READING.md) owns the A/B/C locator key. Kanna, Nagase, the gang and Kanna's father's killing are **film fiction**, not events in Madoka's world. The complete film, performed voice/audio, release, contracts and child-performer safeguards are unavailable.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0157-001` | Player reports no-audition director request after a stream, with only a middle-school-girl role known; Madoka accepts. | A:P0–34; `KNOW-0452`. Peers' merit guesses and actual casting criterion differ. |
-| `EV-B0157-002` | Script reveals ninkyo confrontation; Madoka cries, and Player says his report of her excitement moved shooting to this week. | A:P37–93; `KNOW-0453`. No fully informed initial acceptance or explicit coercion. |
-| `EV-B0157-003` | On-set director asks more confidence; peers hear correct, loud lines but missing force. | B:P1–21,126–130; `KNOW-0454`. Lines concern a fictional killing, not actual threat. |
-| `EV-B0157-004` | Chase drill causes fall/scrape and bandage; shouted phrases and cries are called cute, worsening insecurity. | B:P22–65; `KNOW-0455`. No safe training protocol or causal proof drills enabled success. |
-| `EV-B0157-005` | Honoka offers ice cream and role-as-encounter analogy; Madoka interprets Kanna's grief, while Player escorts both minors back from late rehearsal. | B:P66–130; `KNOW-0456`. Analogy is support, not obligation; no standing night protocol. |
-| `EV-B0157-006` | Madoka changes paper-tearing to spoken challenge in filmed confrontation; assistant alarms, director orders camera rolling and approves take. | C:P1–42; `KNOW-0457`. One authorized production decision, not general script license. |
-| `EV-B0157-007` | Peers see heavily annotated script; director incorrectly supposes her earlier insecure acting was planned foreshadowing. | C:P39–67; `KNOW-0458`. Prior distress was real, not a demonstrated technique. |
-| `EV-B0157-008` | At wrap director admits Hiroshima dialect originally drove casting, then praises her role development and asks her to keep acting. | C:P68–87; `KNOW-0459`. No contract, release or future role. |
-| `EV-B0157-009` | Madoka expresses bounded pride and desire to remain at Nanastar; Player imagines future offers and she trails off in embarrassment. | C:P92–103; `KNOW-0460`. Speculation and unfinished line are not career or romance facts. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0799` | `STREAM_EXPOSURE_TO_FILM_OFFER` | Player reports director saw stream in `EV-B0157-001`; dialect rationale emerges only at wrap. |
-| `EDGE-0800` | `LIMITED_ROLE_DESCRIPTION_TO_ACCEPTANCE` | Madoka says yes before reading genre/script; choice is genuine but incomplete. |
-| `EDGE-0801` | `SCRIPT_REVEAL_TO_ROLE_ANXIETY` | Ninkyo threat and fictional adult confrontation occasion tears in `EV-B0157-002`. |
-| `EDGE-0802` | `PLAYER_ENTHUSIASM_TO_EARLIER_SHOOT` | His communication directly precedes schedule change; not Madoka's informed request. |
-| `EDGE-0803` | `LINE_ACCURACY_WITHOUT_FORCE_TO_REHEARSAL` | Director/peers distinguish recitation from Kanna's emotional conviction in `EV-B0157-003`. |
-| `EDGE-0804` | `CHASE_DRILL_TO_MINOR_SCRAPE` | Fall and Kajika's bandage occur in `EV-B0157-004`; no permanent harm shown. |
-| `EDGE-0805` | `CUTE_LABEL_TO_SELF_DOUBT` | The reactions clash with Madoka's imagined role; not a judgment of inherent ability. |
-| `EDGE-0806` | `HONOKA_ANALOGY_TO_EMPATHETIC_READING` | Honoka's example helps Madoka articulate Kanna's grief in `EV-B0157-005`. |
-| `EDGE-0807` | `LATE_REHEARSAL_TO_PLAYER_ESCORT` | Player finds two minors outside and returns them; no broad safety system proven. |
-| `EDGE-0808` | `SCRIPT_STUDY_TO_ROLE_INTERPRETATION` | Worn annotated script and Madoka's account support her preparation, not full technical review. |
-| `EDGE-0809` | `UNSCRIPTED_CHANGE_TO_DIRECTOR_CONTINUATION` | Director overrides assistant's stop impulse during one take in `EV-B0157-006`. |
-| `EDGE-0810` | `APPROVED_TAKE_TO_DIRECTOR_PRAISE` | Local assessment after cut; final edit and audience outcome unknown. |
-| `EDGE-0811` | `DIALECT_CASTING_TO_CHANCE_ACCESS` | Director's wrap confession revises peers' initial merit assumption in `EV-B0157-008`. |
-| `EDGE-0812` | `LATER_CRAFT_TO_BOUNDED_PRIDE` | Director praises development, Madoka learns a limited capability; future career not established. |
-
-`T7S_B0157_CLOSE-20260926`: nine events and fourteen typed edges; film violence remains fictional, and no performed-film, contract, injury-policy, career or romantic outcome is promoted.
-
-## B0158 proposed maid stage, fever and reciprocal service
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.60. [B0158](../02%20Readings/T7S_B0158_DEEP_READING.md) owns the A/B/C locator key. Involuntary “poe-kyun” speech is chapter-observed, but maid power, transformed virus, transmission pathway and Player's later cold source are character speculation, not established epidemiology or metaphysics. The four-person stage is proposed but not performed.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0158-001` | Ayumu tells Sisara she invents maid language to warm others and playfully says she restrains maid power. | A:P2–16; `KNOW-0461`. Self-description not proof of supernatural capacity. |
-| `EV-B0158-002` | Player proposes Ayumu/Sisara with NI+CORA; all assent to develop concept, but maid costumes/flower marks/timing remain unsettled. | A:P17–64; `KNOW-0462`. No stage performance or final plan. |
-| `EV-B0158-003` | Sisara detects fever; group moves Ayumu to dorm, gives medicine, contacts closed nearby hospitals, and persuades coughing Ayumu to rest. | A:P58–95; `KNOW-0463`. Lay care depicted, not audited medical advice. |
-| `EV-B0158-004` | Sisara, Musubi and Player unexpectedly use Ayumu's speech while she sleeps; they are embarrassed and hypothesize causes. | A:P98–108; B:P1–26; `KNOW-0464`. Cause unresolved. |
-| `EV-B0158-005` | Returning Susu/Coney first doubt and then use the speech; Sisara speculates about altered virus and Musubi imagines wider spread. | B:P28–50; C:P1–20; `KNOW-0465`. No demonstrated pathogen or public outbreak. |
-| `EV-B0158-006` | Group prioritizes Ayumu's discomfort, shares care, observes improved color/lower fever; she wakes recovered and speech returns. | C:P21–56; `KNOW-0466`. Co-occurrence does not identify mechanism or medical clearance. |
-| `EV-B0158-007` | Player subsequently falls ill; others have work, so Coney asks newly recovered Ayumu to tend him until they return. | C:P57–74; `KNOW-0467`. Source of cold not tested. |
-| `EV-B0158-008` | Ayumu changes ice pillow, recalls reciprocal bedside care, admits being happy to receive it, and chooses future service to bring Player joy. | C:P75–98; `KNOW-0468`. No exclusive romance, certain infection or future recovery shown. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0813` | `MAID_IDEAL_TO_INVENTED_SPEECH` | Ayumu says she composes wording to comfort others in `EV-B0158-001`. |
-| `EDGE-0814` | `CROSS_UNIT_PROPOSAL_TO_PRELIMINARY_ASSENT` | Four performers agree to explore stage; content details unresolved. |
-| `EDGE-0815` | `FEVER_TO_INTERRUPTED_PLANNING` | Sisara's observation shifts attention from show to illness in `EV-B0158-003`. |
-| `EDGE-0816` | `DUTY_RESISTANCE_TO_REST_CORRECTION` | Musubi/Sisara argue health management includes resting; Ayumu eventually sleeps. |
-| `EDGE-0817` | `AYUMU_SLEEP_TO_SPEECH_CHANGE` | Temporal observation in `EV-B0158-004`, not proved biological/supernatural causation. |
-| `EDGE-0818` | `LATE_RETURN_TO_SHARED_SPEECH` | Susu/Coney also change after arrival; no verified transmission route. |
-| `EDGE-0819` | `SPECULATIVE_PANDEMIC_TO_CARE_PRIORITY` | Group considers wider danger but addresses Ayumu's evident suffering first. |
-| `EDGE-0820` | `SHARED_CARE_TO_REPORTED_IMPROVEMENT` | Care precedes lower fever; no treatment-efficacy proof. |
-| `EDGE-0821` | `AYUMU_RECOVERY_TO_SPEECH_RESET` | Peers report co-occurrence; mechanism remains unknown. |
-| `EDGE-0822` | `PLAYER_ILLNESS_TO_CARE_REASSIGNMENT` | Coney asks Ayumu because others have work; infection chain unverified. |
-| `EDGE-0823` | `REMEMBERED_CARE_TO_RECIPROCAL_MAID_PATH` | Ayumu uses received warmth to rethink service in `EV-B0158-008`. |
-| `EDGE-0824` | `RECIPROCAL_SERVICE_TO_BOUNDED_PROMISE` | She promises more care for Player's smile; not forced convalescent labor or romance. |
-
-`T7S_B0158_CLOSE-20260926`: eight events and twelve typed edges; no actual epidemic mechanism, performed stage or certified medical process.
-
-## B0159 a mother's film, a daughter's audition and her present name
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.61. [B0159](../02%20Readings/T7S_B0159_DEEP_READING.md) owns the A/B/C locator key. *Agapanthus for You* is an in-story film and remake, not available as an independent AV source. The audition, successful newcomer's performance and staff rubric are likewise uninspected. Kyoko's mother has a named, reported identity link, but no direct scene or acted-film review. The chapter does not prove the invitation's nepotistic or meritocratic motive.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0159-001` | Honoka's revised omelet earns Rena/Kyoko praise; she saves Player's portion, but he calls Kyoko away. | A:P0–27; `KNOW-0469`. No Player tasting or finished recipe rating. |
-| `EV-B0159-002` | Player relays chance industry invitation to audition for lead of mother's-film remake; Kyoko accepts and requests acting lessons. | A:P30–77; `KNOW-0470`. Audition offer, not casting; reason unknown. |
-| `EV-B0159-003` | Rena initially withholds family information; Kyoko returns and permits disclosure that retired actress Midorikawa Juri is her mother Uesugi Asuna. | A:P79–125; `KNOW-0471`. Reported identity, not direct mother appearance. |
-| `EV-B0159-004` | Kyoko says producer may or may not know her lineage and elects to give best effort regardless. | B:P23–35; C:P139–145; `KNOW-0472`. Second-generation concern not casting evidence. |
-| `EV-B0159-005` | Rena checks workload; she/Honoka watch original and offer scene partnering, which Kyoko accepts. | B:P1–16,40–63; `KNOW-0473`. Viewers' reaction not independent film review. |
-| `EV-B0159-006` | Peers' line reading is awkward; Kyoko explains subjective role inhabiting and remembers mother's cross-gender roles. | B:P68–117; `KNOW-0474`. Fictional confession is not Honoka's real declaration; no universal craft method. |
-| `EV-B0159-007` | Rena/Honoka switch to dinner/laundry/chores; Kyoko feels supported and vows to pass. | B:P118–138; `KNOW-0475`. No demonstrated acting gain or guaranteed result. |
-| `EV-B0159-008` | Kyoko reports losing audition to another agency's newcomer and says inviter apologized; team did not observe selection. | C:P3–92; `KNOW-0476`. Process and comparative talent not independently verified. |
-| `EV-B0159-009` | Rena refuses Kyoko's attempt to leave and cry privately; Honoka names hurt, Kyoko weeps and thanks peers/Player. | C:P93–132; `KNOW-0477`. Locally accepted presence, not standing privacy waiver. |
-| `EV-B0159-010` | Kyoko says she respects mother anew, sees her own gap, feels able to face idol work; Player calls her herself. | C:P133–164; `KNOW-0478`. Present resolution, not permanent relief, new booking or mother rupture. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0825` | `HONOKA_PRACTICE_TO_PRACTICAL_HELP` | Omelet gain in `EV-B0159-001` returns as meal offer in `EV-B0159-007`. |
-| `EDGE-0826` | `CHANCE_CONTACT_TO_AUDITION_INVITE` | Player relays named invitation, not selection or reason. |
-| `EDGE-0827` | `FILM_TITLE_TO_KYOKO_URGENCY` | Her knowledge of mother-led original helps explain intensive preparation; not known to Player initially. |
-| `EDGE-0828` | `RENA_PRIVACY_TO_KYOKO_AUTHORIZATION` | Rena pauses until Kyoko allows disclosure in `EV-B0159-003`. |
-| `EDGE-0829` | `SCREEN_AND_PERSONAL_NAMES_TO_REPORTED_MOTHER_ROUTE` | Kyoko and Rena identify Juri/Asuna as one mother; actress offscreen. |
-| `EDGE-0830` | `LINEAGE_UNCERTAINTY_TO_DETERMINED_AUDITION` | Kyoko tries whether or not staff recognized lineage; no staff testimony. |
-| `EDGE-0831` | `FRIENDS_FILM_VIEWING_TO_SCENE_PARTNER_OFFER` | Rena/Honoka prepare to help, not to evaluate film independently. |
-| `EDGE-0832` | `AWKWARD_REHEARSAL_TO_HELP_REDIRECTION` | Weak line reading moves peers toward ordinary chores in `EV-B0159-006`–`007`. |
-| `EDGE-0833` | `PRACTICAL_HELP_TO_KYOKO_STRENGTH` | She says support steadies her; no audition-score causation. |
-| `EDGE-0834` | `AUDITION_LOSS_TO_CONCEALED_GRIEF` | Kyoko reports failure and tries to leave before crying in `EV-B0159-008`–`009`. |
-| `EDGE-0835` | `RENA_PRESENCE_TO_SHARED_TEARS` | Rena/Honoka stay and Kyoko accepts comfort locally; no universal override. |
-| `EDGE-0836` | `GRIEF_EXPRESSION_TO_THANKS` | Kyoko thanks peers and Player after crying; no permanent repair proven. |
-| `EDGE-0837` | `MOTHER_CRAFT_TO_DIFFERENTIATED_RESPECT` | Kyoko respects mother while recognizing own distance in `EV-B0159-010`. |
-| `EDGE-0838` | `PLAYER_DISTINCT_NAME_TO_IDOL_RECOMMITMENT` | He affirms Kyoko is herself; she chooses next work, not guaranteed career. |
-
-`T7S_B0159_CLOSE-20260926`: ten events and fourteen typed edges; mother identity is attributed, casting motive and acted performance remain unverified.
-
-## B0160 Honoka learns to teach and receives one pupil's response
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.64. [B0160](../02%20Readings/T7S_B0160_DEEP_READING.md) owns the complete A/B/C locator key. The native chapter's invitation, rehearsal, classroom and after-class response form one causal envelope. No total fictional order against earlier i-n-g chapters or Main is supplied; B0159 is an execution boundary only. The unnamed pupils/teacher remain chapter-local roles.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0160-001` | Honoka worries over invited elementary-school idol lesson; Player reports regular professional visits and teacher's fandom. | A:P0–15,18–30; `KNOW-0479`. Invitation, not proof of all pupils' idol knowledge. |
-| `EV-B0160-002` | Honoka wants words she herself believes rather than a ready-made answer; adults speculate about children's perception. | A:P33–60; `KNOW-0480`. Accepting support is compatible with content authorship; no universal child-psychology fact. |
-| `EV-B0160-003` | Miwako offers method coaching, not dictated content; Honoka accepts strict lessons. | A:P61–75; `KNOW-0481`. Teaching technique distinguished from personal conviction. |
-| `EV-B0160-004` | Rehearsal corrects stiff greeting then intense self-introduction. | B:P1–19; `KNOW-0482`. Age17/birthday5/28 self-report does not date chapter; mock pupils not real reception. |
-| `EV-B0160-005` | Sisara/Player's mock questions expose assumed vocabulary; Miwako requests gradual practice and Honoka loses confidence. | B:P20–46; `KNOW-0483`. Sisara models named young peers, not actual classroom testimony. |
-| `EV-B0160-006` | Miwako/Sisara report their own nerves; coaches accept Honoka's tension and continue preparation for next week. | B:P47–84; `KNOW-0484`. Cool face is not absence of anxiety; no instant habituation/cure. |
-| `EV-B0160-007` | Sisara suggests first idol encounter as content; Honoka finds direction and asks thinking time; help continues voluntarily. | B:P85–107; `KNOW-0485`. Adults' optimism remains prospective. |
-| `EV-B0160-008` | Teacher introduces Honoka; silence/beauty joke unsettle opening, then girl asks why she became idol. | C:P0–56; `KNOW-0486`. Player watches from corridor; coaches at other jobs, not lesson witnesses. |
-| `EV-B0160-009` | Honoka recalls ordinary peers' committed desires as light, voices wish to be light for someone, clarifies metaphor after literal-power question. | C:P57–93; `KNOW-0487`. Retrospective partial motive, unnamed examples, no literal power or viewed stage. |
-| `EV-B0160-010` | Girl returns after class and reports mother humming, hidden idol interest and feared ridicule, then voices idol wish; Honoka recognizes possible local light. | C:P98–141; `KNOW-0488`. Girl report, not actual parental ridicule, recruitment or entire class conversion. |
-| `EV-B0160-011` | Honoka's hunger interrupts reflection; she requests ramen and leads peers onward. | C:P142–164; `KNOW-0489`. Meal intended, not depicted; no general manager-pay rule. |
-| `EV-B0160-012` | Honoka thanks Player for finding her; he thanks her for joining Nanasta. | C:P165–174; `KNOW-0490`. Reciprocal gratitude, no romance or later career guarantee. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0839` | `TEACHER_INVITATION_TO_HONOKA_PREPARATION` | Reported teacher fandom helps explain commission in `EV-B0160-001`; no general school demand. |
-| `EDGE-0840` | `OWN_WORDS_TO_METHOD_CONTENT_DISTINCTION` | `EV-B0160-002` leads Miwako to offer coaching rather than dictate ideal in `003`. |
-| `EDGE-0841` | `COACHING_ACCEPTANCE_TO_REHEARSAL` | Honoka consents to strict preparation, then tests greeting/self-introduction in `004`. |
-| `EDGE-0842` | `MOCK_QUESTIONS_TO_ASSUMPTION_EXPOSURE` | Sisara/Player expose vocabulary gaps in `005`; no actual pupil reaction. |
-| `EDGE-0843` | `PRACTICE_DIFFICULTY_TO_SCAFFOLDING_DISPUTE` | Miwako calibrates questions to Honoka's confidence in `005`. |
-| `EDGE-0844` | `REPORTED_NERVES_TO_ACCEPTED_TENSE_PRACTICE` | Coaches disclose anxiety and continue preparation in `006`, not certify cure. |
-| `EDGE-0845` | `CONTENT_UNCERTAINTY_TO_FIRST_ENCOUNTER_PROMPT` | Sisara's suggestion in `007` gives Honoka a direction and thinking time. |
-| `EDGE-0846` | `CLASS_QUESTION_TO_HONOKA_ORIGIN_ACCOUNT` | Actual girl's question in `008` opens recollection in `009`. |
-| `EDGE-0847` | `ORDINARY_ASPIRATION_TO_LIGHT_METAPHOR` | Honoka interprets peers' resolve/stage appearance, not literal illumination, in `009`. |
-| `EDGE-0848` | `LITERAL_POWER_QUESTION_TO_METAPHOR_CLARIFICATION` | Boy's question about idols' techniques/powers elicits explicit figurative explanation in `009`. |
-| `EDGE-0849` | `HIDDEN_INTEREST_AND_LESSON_TO_VOICED_ASPIRATION` | Girl reports pre-existing interest and lesson's local encouragement in `010`; no sole-origin claim. |
-| `EDGE-0850` | `PUPIL_THANKS_TO_TENTATIVE_SELF_RECOGNITION` | Honoka wonders if she has been someone's light and says she likes idols in `010`. |
-| `EDGE-0851` | `TEACHING_INTERVAL_TO_HUNGER_CODA` | Miwako notes Honoka has not eaten while teaching; Honoka requests ramen in `011`, with no completed meal. |
-| `EDGE-0852` | `LESSON_SELF_DISCOVERY_TO_RECIPROCAL_GRATITUDE` | Final thanks in `012` returns her present understanding to the enabling recruitment relation. |
-
-`T7S_B0160_CLOSE-20261011`: twelve events and fourteen typed edges; the pupil's reception remains local and attributed, with no total cross-chapter chronology or new recruitment.
-
-## B0161 Rena's possible recommendation and conditional dual pursuit
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.65. [B0161](../02%20Readings/T7S_B0161_DEEP_READING.md) owns the complete A/B/C locator key and prospective committed B0160 entering boundary. The possible recommendation, one-week deliberation, optional live and conditional decision form one causal envelope. Local week/tomorrow intervals are explicit; no total order against Main or earlier i-n-g is supplied. Adviser, schoolgirls and viewer reception remain attributed/local roles.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0161-001` | On club day off Rena enjoys Nanasta work; classmate assumes professional future; another conveys adviser summons. | A:P0–19; `KNOW-0491`. Classmate assumption not settled career; adviser meeting unshown. |
-| `EV-B0161-002` | Ferb offers existing upbeat song, reports QOP composition benefiting other work and promises data for Player/Jeda. | A:P20–34; `KNOW-0492`. Delivery/composition not heard or independently confirmed; no permanent trio. |
-| `EV-B0161-003` | Rena reports recommendation might follow continued high-jump results; assesses athletics as loved but not prospective profession and anticipates university/idol conflict. | A:P35–77; `KNOW-0493`. Explicitly no issued recommendation; talent ceiling and university constraints are her assessments. |
-| `EV-B0161-004` | One week of circular thought affects club focus; chance café-area meeting brings distracted Rena to Ferb/Jeda before rehearsal and tomorrow's stream. | B:P0–34; `KNOW-0494`. Local interval, no exact calendar date or cure from exercise. |
-| `EV-B0161-005` | Ferb/Jeda state musical aims while qualifying future certainty; Rena recalls Kyoko/Honoka opening unexpected idol route. | B:P35–63; `KNOW-0495`. Present commitment and possible change coexist; no abandoned music career. |
-| `EV-B0161-006` | Three seek Player's experience; he reports prior hesitation, present non-regret and desire to work with idols, then challenges no-regret criterion and validates plural loves. | B:P64–111; `KNOW-0496`. Situated testimony, not guaranteed career formula or future foresight. |
-| `EV-B0161-007` | Jeda proposes tomorrow's stream as change of pace; Player raises preparation concern, confirms optionality, obtains Rena's assent and advances today's schedule. | B:P112–139; `KNOW-0497`. One present choice/adjustment, no long-term university coordination. |
-| `EV-B0161-008` | Rena remains nervous after one-night practice; peers praise rehearsal; readiness and narration lead through black transitions into aftermath. | C:P0–16; `KNOW-0498`. Actual stage act elided, no heard song/choreography verdict. |
-| `EV-B0161-009` | Peers/Player report success, good viewer response and chemistry; Rena admits positioning errors but rejects mistake-based explanation of tears. | C:P17–37; `KNOW-0499`. Attributed reception and reassurance, not independent viewer/technical evidence. |
-| `EV-B0161-010` | Rena recalls athletic defeat through wish for more practice, higher jumps and better dance and voices both loves; Ferb calls both indispensable. | C:P38–52; `KNOW-0500`. Frustrated improvement-desire, not denial of reported success or completed cure. |
-| `EV-B0161-011` | If recommended, Rena intends university without quitting idols, wants to try both within capacity despite difficulty/regret; others support and she feels a little relieved. | C:P53–68; `KNOW-0501`. Recommendation still undecided; no admission, sustainable dual-career proof or accommodation plan. |
-| `EV-B0161-012` | Player praises smile; Rena/peers tease him for apparent flirting and he denies intention; familiar banter returns. | C:P69–86; `KNOW-0502`. Local interaction, not established romance or eliminated logistical problem. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0853` | `CLASSMATE_ASSUMPTION_TO_PROFESSIONAL_FUTURE_QUESTION` | `001` exposes a professional expectation Rena has not adopted; no causation of the adviser proposal claimed. |
-| `EDGE-0854` | `REPORTED_QOP_CREATIVITY_TO_CROSS_WORK_SONG_OFFER` | `002` supplies existing song for planned stream; Ferb attributes spillover to QOP, with delivery unshown. |
-| `EDGE-0855` | `POSSIBLE_RECOMMENDATION_TO_DUAL_PURSUIT_CONFLICT` | `003` turns prospective opportunity into anticipated constraint, not confirmed university prohibition. |
-| `EDGE-0856` | `UNRESOLVED_DELIBERATION_TO_DISTRACTION` | `003` persists into reported one-week rumination and club inattention in `004`. |
-| `EDGE-0857` | `PEER_DISCLOSURE_TO_QUALIFIED_CAREER_COMPARISON` | `005` counters Rena's assumption that others possess definitive answers; future change remains hypothetical. |
-| `EDGE-0858` | `UNEXPECTED_IDOL_ROUTE_TO_NEW_POSSIBILITY_PRECEDENT` | Rena's Kyoko/Honoka recollection in `005` supports openness without predicting a specific later occupation. |
-| `EDGE-0859` | `PEER_LIMITED_FORESIGHT_TO_ADULT_EXPERIENCE_REQUEST` | `005` leads three to ask Player in `006`; testimony not universal adult authority. |
-| `EDGE-0860` | `PLAYER_HESITATION_ACCOUNT_TO_NO_REGRET_CRITERION_CHALLENGE` | `006` distinguishes particular present commitment from regret-proof future choice. |
-| `EDGE-0861` | `RUMINATION_AND_FAILED_ROUTINE_RESPITE_TO_OPTIONAL_LIVE` | `007` proposes different activity after high jump/jogging cannot readily interrupt this concern. |
-| `EDGE-0862` | `RENA_ASSENT_TO_PREPARATION_SCHEDULE_ADJUSTMENT` | Her affirmative choice in `007` precedes Player advancing today's schedule; no coercive treatment or future plan. |
-| `EDGE-0863` | `SHORT_PREPARATION_TO_CHALLENGE_AND_REPORTED_RESULT` | `008` leads through performance ellipsis to success reports in `009`, not independently certified technique. |
-| `EDGE-0864` | `TEARS_AND_MISREADING_TO_DUAL_ATTACHMENT_DISCLOSURE` | Rena rejects mistake explanation in `009`, then articulates unfinished improvement and both loves in `010`. |
-| `EDGE-0865` | `DUAL_ATTACHMENT_TO_CAPACITY_BOUNDED_ATTEMPT` | `010` grounds conditional university-and-idol choice in `011` despite anticipated regret. |
-| `EDGE-0866` | `SUPPORTED_PRESENT_CHOICE_TO_FAMILIAR_BANTER` | Support/little relief in `011` precedes joking in `012`; future compatibility remains open. |
-
-`T7S_B0161_CLOSE-20261011`: twelve events and fourteen typed edges. The present decision closes; recommendation, future scheduling, performance technique and long-term outcome do not.
-
-## B0162 Mimi's search and chosen relational fate
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.66. [B0162](../02%20Readings/T7S_B0162_DEEP_READING.md) owns the complete A/B/C key and prospective committed B0161 entering boundary. Search, mistaken interpretations, disclosed origin and present reaffirmation form one causal envelope. The three-day interval belongs to Mimi's account; morning/tomorrow cues supply local order, not a total chronology. University friend, contacts and diviner remain local/attributed roles.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0162-001` | Tomoe reports and apologizes for needing Mimi's conversational cover and admires apparent ease; Mimi voices singing uncertainty and asks whether she believes in a fated person after recognizing recruit clothes. | A:P0–31; `KNOW-0503`. World-conquest praise is hyperbole; Tomoe reports vomiting, Mimi says off camera; no clinical finding. |
-| `EV-B0162-002` | Musubi reports private errand; Haru reports frequent unexplained private errands and a search-for-something sighting; Tomoe connects street/question into fate hypothesis while Musubi/Ei question intervention. | A:P34–60; `KNOW-0504`. Purpose remains unknown; no requested inquiry. |
-| `EV-B0162-003` | Musubi notes the question does not establish a target; Tomoe admits no answer; Haru/Tomoe nevertheless go to offer assistance. | B:P1–18; `KNOW-0505`. Goodwill plus admitted gap, not Mimi's assent. |
-| `EV-B0162-004` | Haru/Tomoe hesitate while watching Mimi with a woman; Musubi criticizes tail-like conduct; Mimi leaves during their argument. | B:P19–43; `KNOW-0506`. Mimi later says she noticed the crowd; exact observation duration unshown. |
-| `EV-B0162-005` | University friend recalls grades/company expectation and reports closed fortune shop plus Mimi's interest in practitioner. | B:P44–62; `KNOW-0507`. Attributed lead, not company offer/business verification; same generic art does not join A's passerby to this friend. |
-| `EV-B0162-006` | Peers conjecture romantic/vocational divination dependence and seek Ei through their association of her with spirits. | B:P67–81; `KNOW-0508`. Helpers' hypothesis, no established spiritual method. |
-| `EV-B0162-007` | Ei reports contacts' investigation: supposed amateur fraud, dangerous business and overseas flight. | B:P86–95; `KNOW-0509`. Contact-mediated hearsay; no independently verified crime, arrest or whereabouts. |
-| `EV-B0162-008` | Musubi proposes withholding bad news; Mimi notices inquiry, says she already regards diviner as bogus and rejects prediction/revenge purposes, then agrees to explain. | C:P1–47; `KNOW-0510`. Correction of premise, not a collapse of belief or confirmation of Ei's flight report. |
-| `EV-B0162-009` | Mimi reports steady study/improvisation behind excellent-student expectations, career unease and an inaccurate prediction she disbelieved/forgot. | C:P48–64; `KNOW-0511`. Retrospective account, not complete verified educational/employment biography. |
-| `EV-B0162-010` | Recalled three-days-later encounter identifies Player as manager of スリーセブン; Mimi interprets relationship through her own agency and present satisfaction with idol choice. | C:P65–94; `KNOW-0512`. Staged within testimony; Player's attitude is her inference, no supernatural proof or isolated self-sufficiency. |
-| `EV-B0162-011` | Mimi explains intended report, tentatively considers stopping, feels closure, offers Tomoe care and asks reassurance for Haru; peers say they heard and still call her adult. | C:P95–121; `KNOW-0513`. No reunion/permanent cancellation, clinical clearance or exact listening position/duration. |
-| `EV-B0162-012` | Next morning Player wants to help but cannot picture worry; Tomoe renews hyperbole; Mimi teases about reciprocal fate then affirms chosen present self. | C:P126–147; `KNOW-0514`. No confirmed romance, future regret immunity or universal understanding. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0867` | `LOCAL_CONVERSATIONAL_COVER_TO_COMPETENCE_ADMIRATION` | `001` places Tomoe's admiration beside Mimi's singing uncertainty; no effortless-superiority proof. |
-| `EDGE-0868` | `PRIVATE_ERRAND_AND_PRIOR_QUESTION_TO_FATE_HYPOTHESIS` | `002` links observations into Tomoe's conjecture, not established purpose. |
-| `EDGE-0869` | `ADMITTED_INFORMATION_GAP_WITH_UNSOLICITED_HELP_ATTEMPT` | `003` proceeds despite Musubi's warning; no consent inferred. |
-| `EDGE-0870` | `HESITANT_APPROACH_TO_CONCEALED_OBSERVATION_AND_REBUKE` | `004` turns intended help into conduct Musubi criticizes; Mimi's departure loses direct contact. |
-| `EDGE-0871` | `UNIVERSITY_FRIEND_REPORT_TO_DIVINER_LEAD` | `005` supplies shop/practitioner lead without verifying company or romantic expectations. |
-| `EDGE-0872` | `DEPENDENCE_HYPOTHESIS_TO_CONTACT_ASSISTANCE` | `006` motivates Ei inquiry and contact-mediated report in `007`; no supernatural capacity established. |
-| `EDGE-0873` | `DISTURBING_HEARSAY_TO_PROTECTIVE_CONCEALMENT_PROPOSAL` | `007` precedes `008` silence proposal on the mistaken belief that Mimi trusts the diviner. |
-| `EDGE-0874` | `NOTICED_SEARCH_ASSISTANCE_TO_PREMISE_CORRECTION_AND_DISCLOSURE` | `008` reveals prior judgment and opens explanation because peers worried. |
-| `EDGE-0875` | `EXCELLENT_STUDENT_EXPECTATIONS_TO_REPORTED_CAREER_UNEASE` | `009` distinguishes achievement from a meaningful chosen future; testimony not objectively guaranteed offer. |
-| `EDGE-0876` | `DISBELIEVED_PREDICTION_TO_RECALLED_OCCASION` | `009` enters the explicitly recalled interval in `010`; temporal coincidence not prophecy validation. |
-| `EDGE-0877` | `RECALLED_PLAYER_ENCOUNTER_TO_CHOSEN_IDOL_INTERPRETATION` | `010` interprets an enabling relation through Mimi's own action, not magical rescue. |
-| `EDGE-0878` | `SEARCH_PURPOSE_DISCLOSURE_TO_TENTATIVE_SUBSTITUTE_CLOSURE` | `011` lets telling Tomoe feel sufficient; eventual search/reunion remains unperformed. |
-| `EDGE-0879` | `DISCLOSED_EFFORT_AND_WORRY_WITH_PERSISTENT_ADULT_IDEALIZATION` | Peers' response in `011` and Tomoe/Player's `012` reactions qualify, not erase, the image. |
-| `EDGE-0880` | `SERIOUS_FATE_REDEFINITION_TO_TEASING_REUSE_AND_REAFFIRMATION` | `012` repeats relational phrase without confirming mutual romance or future certainty. |
-
-`T7S_B0162_CLOSE-20261011`: twelve events and fourteen typed edges. The search's purpose and present choice close; the diviner's whereabouts and Mimi's eventual search action do not.
-
-## B0163 Ferb's changed commission and situated cute-song experiment
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.67. [B0163](../02%20Readings/T7S_B0163_DEEP_READING.md) owns the complete A/B/C key and prospective committed B0162 entering boundary. Changed brief, accepted challenge, unsuccessful spectator search, requested practice and retrospective outcome form one causal envelope. C:P93 reports roughly a week of training; the native cuts and that account supply local order, not chronology against other chapters. Client, sponsor and cast remain attributed offscreen roles; Yumeno's remark is recalled by Ferb, not a new present scene.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0163-001` | Ferb enjoys a developing old-style rock phrase; Player reports a changed commission for a new-snack web CM, sponsor-driven cast change and a client who allows refusal. | A:P0–54; `KNOW-0515`. Song unfinished, shelving possible; sponsor/client circumstances mediated by Player; his relationship reassurance is interrupted, not a completed guarantee. |
-| `EV-B0163-002` | Ferb stops the proposed refusal and accepts to test herself when the board is overturned, saying she will not abandon music midway; Kyoko recognizes competitiveness and Player goes to relay acceptance. | A:P55–69; `KNOW-0516`. Voluntary local choice despite a real mismatch, not proof of unlimited genre competence, completed contract or safe general client policy. |
-| `EV-B0163-003` | Seeking a cute model, Ferb studies and praises Kyoko, who leaves; Ferb follows and learns Kyoko was surprised by sudden praise rather than offended. | A:P70–91; B:P1–9; `KNOW-0517`. Composition context and fluster coexist; no confirmed romance or authoritative definition of femininity. |
-| `EV-B0163-004` | Kyoko offers to help find a reference around the mall only until her Nanasta lesson; Ferb thanks her and they notice Rona. | B:P10–17; `KNOW-0518`. Explicitly chosen and time-bounded assistance, not permission to alter Kyoko's later lesson. |
-| `EV-B0163-005` | Rona distributes new-product flyers, offers recommendations and reports other products' popularity while admitting she has not tried the spicy dragon-fruit flavor; Ferb appraises her uniform and the peers' conversation as cute. | B:P18–43; `KNOW-0519`. Rona's account is not verified customer research; Ferb's protective/girl-like appraisal is her perspective, not Rona's consent or essential nature. |
-| `EV-B0163-006` | Ferb requests to observe Rona working but begins a very close stare without shown assent; Rona objects and exits. Kyoko says not to chase because of work, requires follow-up and corrects Ferb's gender generalization to excessive proximity; the coda shows Ferb apologizing. | B:P44–75; C:P94–95; `KNOW-0520`. The later apology is locally performed; Rona's future offer in `011` cannot retroactively authorize this encounter. |
-| `EV-B0163-007` | Back at Nanasta after an unsuccessful search, Kyoko reaffirms her own choice to help. Ayumu reports a forthcoming shared live, introduces poekyun as something felt, and Ferb asks her to teach it; Ayumu goes to request a lesson change. | C:P1–38; `KNOW-0521`. Future live is unperformed; Ferb requests instruction, not a settled equivalence between poekyun and the client brief or blanket assent for Kyoko. |
-| `EV-B0163-008` | Native preparation cuts lead into Ferb's embarrassed practice and demonstration. Ayumu qualifies shyness rather than simply excluding it; returning Kyoko learns from Ayumu that Player changed the lesson and asks what happens to scheduled dance. Ferb apologizes. | C:P39–74; `KNOW-0522`. Permission is Ayumu's offscreen report; Kyoko lacked shown prior notice. Demonstration is practice, not an inspected commissioned song or proof of technical mastery. |
-| `EV-B0163-009` | Ferb says she cannot turn back, renews the challenge and expands her stated aim from pleasing the client to impressing everyone who hears the song; she continues with Ayumu while Kyoko voices exasperation. | C:P75–89; `KNOW-0523`. Listener effect is aspiration, not achieved reception; Kyoko's headache line supplies no diagnosis or resolved scheduling agreement. |
-| `EV-B0163-010` | After a native coda cut, Ferb recounts roughly a week's training, distinguishes poepoe-kyun from kyapikyapi-kyunkyun, thinks the experience nevertheless informed this song, and reports great delight relayed through Player. She thanks Ayumu and Kyoko. | C:P90–108; `KNOW-0524`. Retrospective self-assessment and mediated reception, not direct client inspection, public CM release, heard music or proof that training alone caused success. |
-| `EV-B0163-011` | Ferb proposes going home to compose something new; Ayumu offers further training and Rona offers not to flee next time. Ferb appreciates their intent but declines this type for a while, partly as unlike her style and because poekyun took long to shake. | C:P109–117; `KNOW-0525`. Future offers/new composition remain prospective; temporary limit, not permanent incapacity, settled consent to all gazes or durable conversion into a cute persona. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0881` | `REPORTED_CHANGED_BRIEF_WITH_REFUSAL_OPTION_TO_VOLUNTARY_CHALLENGE` | `001` supplies mismatch and an offered exit; `002` is Ferb's active acceptance, not forced self-betrayal. |
-| `EDGE-0882` | `ACCEPTED_CHALLENGE_TO_CUTE_REFERENCE_SEARCH` | `002` motivates `003`; praise and attention do not themselves produce a complete method or genre definition. |
-| `EDGE-0883` | `SURPRISE_CORRECTION_TO_TIME_BOUNDED_HELP` | Kyoko's B:P6–8 explanation in `003` precedes her chosen offer in `004`; a local clarification, not universal permission. |
-| `EDGE-0884` | `BOUNDED_MALL_SEARCH_TO_WORKING_PEER_APPRAISAL` | `004` encounters Rona's work and situated product talk in `005`, rather than a purpose-made research subject. |
-| `EDGE-0885` | `OBSERVATION_REQUEST_WITHOUT_SHOWN_ASSENT_TO_CLOSE_GAZE_AND_REFUSAL` | `005` leads into `006`; a request and helpful motive do not establish permission before the stare. |
-| `EDGE-0886` | `WORK_BOUNDARY_AND_PROXIMITY_CORRECTION_TO_LOCAL_FOLLOWUP` | `006` separates immediate non-pursuit, Kyoko's required follow-up and the later C:P95 apology; no durable protocol or retroactive authorization. |
-| `EDGE-0887` | `UNSUCCESSFUL_SPECTATOR_SEARCH_TO_REQUESTED_FIRSTPERSON_PRACTICE` | `007` replaces searching for a ready-made model with Ferb's own request to experience Ayumu's idiom. |
-| `EDGE-0888` | `REQUESTED_INSTRUCTION_TO_REPORTED_LESSON_CHANGE_WITH_UNBRIEFED_PEER` | `007` enters `008`; Ferb's assent and Ayumu's reported Player permission do not supply Kyoko's prior agreement. |
-| `EDGE-0889` | `EMBARRASSED_PRACTICE_AND_SCHEDULING_OBJECTION_TO_RENEWED_AMBITION` | `008` is followed by `009`; comic determination does not resolve the displaced dance lesson or prove achieved reception. |
-| `EDGE-0890` | `LOCAL_PRACTICE_TO_RETROSPECTIVE_DURATION_AND_NONIDENTITY` | `009` reaches the C:P90–93 coda in `010`; roughly a week is reported and the two kyun idioms are explicitly distinguished. |
-| `EDGE-0891` | `NONIDENTICAL_IDIOMS_WITH_TENTATIVE_TRANSFER_AND_MEDIATED_DELIGHT` | `010` places Ferb's belief that practice informed the song beside Player-relayed reception; neither establishes exclusive causation or inspected musical quality. |
-| `EDGE-0892` | `REPORTED_SUCCESS_AND_GRATITUDE_TO_TEMPORARY_GENRE_LIMIT` | `010` leads to `011`; appreciative reciprocal offers coexist with Ferb's bounded refusal and lingering-practice account. |
-
-`T7S_B0163_CLOSE-20261011`: eleven events and twelve typed edges. The chapter's commission experiment and reported reception close; public CM, future live/new composition, performed music and durable consent/work policy do not.
-
-## B0164 Chacha's temporary school visit and chosen farewell address
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.68. [B0164](../02%20Readings/T7S_B0164_DEEP_READING.md) owns the complete A/B/C key and prospective committed B0163 entering boundary. Role offer, school accounts, conversation attempts, farewell gift, public thanks and private chosen belief form one causal envelope. A:P64/P121 explicitly say next day; C:P1 names the final day. The proposed approximately two-week attendance and these local transitions do not date the chapter against Main or other i-n-g cases. Producer arrangements/reception remain mediated; class activities recalled at C:P93 are not separately shown scenes.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0164-001` | Player offers a quiet literary girl's school-drama role; Chacha initially refuses because she reports limited attendance through poor health, then accepts producer-arranged trial attendance from sincerity and boredom-relief motives. | A:P0–21,28; `KNOW-0526`. Approximately two weeks proposed, research/arrangements mediated; high-school graduation self-reported, no present age, filmed result or compulsory acceptance. |
-| `EV-B0164-002` | After the first day, Chacha recounts rejecting A/B/C's transactional companionship and reports hidden indoor shoes, interpreting the latter through a novel; Haru resists her disappointment over absent thumbtacks. | A:P24–60; `KNOW-0527`. No identified shoe-hider, thumbtack injury or harmless-bullying rule; A/B/C are not established perpetrators. |
-| `EV-B0164-003` | In her account, a reporter pressures D/E for information/photos. Chacha intervenes, demands apology, conditionally addresses possible violence and invokes police; he leaves, while D/E express fear and E admiration. | A:P64–108; `KNOW-0528`. No blow, actual call/police intervention or apology; D says her recommended defiance is beyond her capacity. |
-| `EV-B0164-004` | Chacha considers leaving to avoid trouble; after the second next-day card, E reports spreading the story and F/G/H express admiration. Chacha finds it excessive and still doubts staying; Haru supports her choice and Shizuka interprets enjoyment. | A:P112–147; `KNOW-0529`. Local circulated admiration, not school-wide measurement, formal fan club or Chacha's settled agreement with the enjoyment inference. |
-| `EV-B0164-005` | Chacha finds an improvisational ordinary-girl-conversation passage and asks classmates to demonstrate; D cannot talk readily on demand, F is nervous and G admires her face. She seeks peer help. | B:P1–24; `KNOW-0530`. Admiration obstructs spontaneous exchange; no filmed improvisation or acting mastery. |
-| `EV-B0164-006` | At Bibado, Chacha offers doughnuts for the peers' free time, notes Yumeno was uninvited, and describes idling/old-book-store reading; Momoka reads a holocom search and the difficult topic prompts another demonstration request. | B:P25–54; `KNOW-0531`. Her literary preference and ordinary work account are situated; Yumeno's unsolicited gaze is not authorized by the gathering. |
-| `EV-B0164-007` | Doughnut talk moves through personal diet claims into peers' embarrassment and grievances about Player-selected outfits. Chacha joins, recognizes possible enjoyment, and receives a work-story suggestion after Haru limits manager gossip at school. | B:P55–90; `KNOW-0532`. Personal physiology claims attributed; no actual costume-policy repair, universal girl-talk definition or measured live outcome. |
-| `EV-B0164-008` | Work stories bring D/E/G's admiration and dismissal of their own stories; Chacha wants mutual talk but reports lecturing. Momoka counts excitement over an admired person's stories as casual conversation; Shizuka answers with a written pun. | B:P95–124; `KNOW-0533`. A proposed redefinition, not demonstrated equal reciprocity or heard pun delivery. |
-| `EV-B0164-009` | On the final day, D/F stop Chacha's departure and E gives a message board, reporting classmates/younger students contributed; F/G promise future viewing and D values sharing a class. Chacha gives brief thanks and later identifies her own reply as the problem. | C:P1–45; `KNOW-0534`. Gift and local expressions shown, inscriptions not transcribed, all students not certified; promises are not completed viewing. |
-| `EV-B0164-010` | Momoka proposes school-manga farewells; Chacha says she had not expected personal attachment as a troublesome outsider. Peers interpret belonging, which she tentatively accepts; she wants better thanks, discovers holocom messaging as an option, and Shizuka offers another route. | C:P49–72; `KNOW-0535`. No actual tearful embrace, message sent or contacts exchanged; Monaka's contact inference remains attributed. |
-| `EV-B0164-011` | At a streamed guest appearance after a song reported by Haru, Shizuka names forthcoming drama `恋の詩を届けて`. Chacha's terse promotion becomes a retrospective school account, explicit enjoyment and thanks; generic audience text depicts applause. | C:P77–103; `KNOW-0536`. Her memories attributed; no heard song/applause, completed drama, identified classmates or confirmed stream reach. |
-| `EV-B0164-012` | Backstage Chacha thanks Player for the requested appearance; he reports Haru's group also requested it and the producer welcomed promotion. She asks whether her feelings reached the girls, challenges his ungrounded reassurance, chooses belief and renews partnership. | C:P108–140; `KNOW-0537`. Changed concern/expression and trust shown; no direct classmate receipt, romance, certified lifetime first or lasting social cure. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0893` | `REPORTED_ROLE_ACCOMMODATION_TO_CHOSEN_EXCURSION` | `001` accepts an initially refused role for mixed stated motives; the producer's accommodation does not prove filming or universal professional policy. |
-| `EDGE-0894` | `FIRSTDAY_EXCLUSION_AND_GENRE_APPRAISAL_TO_NEXTDAY_REPORT` | `002` precedes `003` through explicit A:P64 next-day segmentation; no causal assignment of shoes to A/B/C or chronology against other chapters. |
-| `EDGE-0895` | `REPORTER_INTERVENTION_TO_CIRCULATED_ADMIRATION_AND_UNRESOLVED_STAYING` | `003` supplies E's next-day circulation in `004`; protection attracts deference but does not settle Chacha's concern or prove a safe general confrontation rule. |
-| `EDGE-0896` | `SCRIPT_CONVERSATION_REQUIREMENT_AND_ADMIRATION_TO_PEER_REQUEST` | `005` exposes inhibited classmate exchange and motivates the gathering in `006`, not a demonstrated acting deficiency cured by peers. |
-| `EDGE-0897` | `DIFFICULT_MODEL_REQUEST_TO_SHARED_SITUATED_TOPICS` | `006` turns into doughnut/costume talk in `007`; mutual stakes, not a universal topic formula, make enjoyment intelligible. |
-| `EDGE-0898` | `PEER_WORK_TOPIC_SUGGESTION_TO_CLASSROOM_LECTURE` | `007` proposes work stories; `008` shows the attempt becoming admired narration rather than equal exchange. |
-| `EDGE-0899` | `LECTURE_ACCOUNT_TO_PROPOSED_REDEFINITION_WITHOUT_RECIPROCITY_PROOF` | Momoka's reply in `008` makes admiration compatible with casual talk, without showing Chacha's reciprocity problem resolved. |
-| `EDGE-0900` | `FINALDAY_FAREWELL_GIFT_TO_CONCERN_OVER_OWN_REPLY` | `009` connects the gift and brief farewell to Chacha's explicit problem statement, not unkindness by the girls. |
-| `EDGE-0901` | `UNEXPECTED_PERSONAL_ATTACHMENT_TO_PEER_BELONGING_INTERPRETATION` | `009` reaches `010`; genre examples and peer accounts help her tentatively revise outsider status rather than force a stock crying scene. |
-| `EDGE-0902` | `WISH_FOR_BETTER_THANKS_AND_CONTACT_LIMIT_TO_PUBLIC_GUEST_ROUTE` | Shizuka's idea in `010` is followed by `011`; backstage requests bind the platform, without showing direct messaging or exact offscreen arrangements. |
-| `EDGE-0903` | `TERSE_PROMOTION_TO_RETROSPECTIVE_ENJOYMENT_AND_THANKS` | `011` changes the content of public speech while the producer's reported promotional benefit remains distinct from her purpose. |
-| `EDGE-0904` | `PUBLIC_ADDRESS_WITH_GENERIC_APPLAUSE_TO_PARTICULAR_RECEPTION_QUESTION` | `011` does not answer `012`'s question about the girls; no audience identity or actual viewing is imported. |
-| `EDGE-0905` | `UNWARRANTED_REASSURANCE_TO_CHOSEN_BELIEF_AND_RENEWED_PARTNERSHIP` | `012` distinguishes Player's confidence, Chacha's criticism and her election to believe; it does not manufacture empirical reception. |
-
-`T7S_B0164_CLOSE-20261011`: twelve events and thirteen typed edges. The complete temporary-attendance case closes; filmed role, direct message, reunion, classmate reception, performed music and durable social transformation do not.
-
-## B0165 Miu's demanding lead and consultation before protective withdrawal
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, source-lock 12.69. [B0165](../02%20Readings/T7S_B0165_DEEP_READING.md) owns the complete A/B/C key and committed B0164 entering freeze. General willingness, accepted offer, disclosed demands, peer preparation, fatigue/collapse report, intended cancellation, consultation, explained trust and a reported-success coda form one causal envelope. The specific offer is accepted before A:P92–99 informs Miu of its demands; her subsequent assent is explicit but not a shown pre-acceptance detailed consultation. Cuts do not supply dates or place the case against Main. B:P7 explicitly recalls earlier cute instruction; B0143 supplies a bounded comparison, not a dated whole-portfolio order.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0165-001` | At work Player considers an offer; before a planned joint stream, Miu/Monaka tease his chair fall and disorder. Asked about career direction, Miu accepts his suitability judgment but wants a new challenge. | A:P2–56; `KNOW-0538`. Prior bit-part/occupational history and upcoming recording/stream are reported context, not present performed material or specific informed contract assent. |
-| `EV-B0165-002` | After the phone exchange Player announces Miu's lead in popular-manga drama `エメラルドの弾丸`. Coney qualifies benefits and reports strict direction, English/action and limited reliance on stunt doubles; Player hopes effort/time will suffice. | A:P61–87; `KNOW-0539`. Offer/director/production claims mediated; Coney's exact concern initially remains unshared, no safety plan or guaranteed result. |
-| `EV-B0165-003` | Player explains training/English requirements to Miu. She anticipates friends' teasing, acknowledges weak English grades and commits because he judged her capable; they jointly cheer. | A:P92–99; `KNOW-0540`. Explicit challenge acceptance after the specific job is accepted, no full contract/guardianship/safeguards adjudication. |
-| `EV-B0165-004` | Xiao demands sharper action repetition, names herself master and invokes repayment for prior cute instruction; Susu teaches confident delivery and imitation rather than assessing pronunciation alone. | B:P1–19; `KNOW-0541`. Reciprocal informal peer lessons, not certified curriculum, heard English, native fluency or actually inspected choreography. |
-| `EV-B0165-005` | Monaka waits to go home with Miu because lessons reduce shared leisure. Miu is asleep; Monaka suspects fatigue and mentions tests. On waking, Miu objects to Player staring; he apologizes. | B:P24–40; `KNOW-0542`. Particular friend concern and stated boundary, not universal gender law or visually rendered prone body. |
-| `EV-B0165-006` | Player consults Susu/Xiao. Susu distinguishes plausible role-line delivery from impossible native-level fluency in the available time and rejects reducing lessons; Xiao makes action success contingent on director demands despite lacrosse coordination. | B:P45–56; `KNOW-0543`. Narrow margins by coaches' accounts; daily/no-rest language is not an endorsed safe professional plan. |
-| `EV-B0165-007` | Player doubts his earlier judgment; Xiao reports a collapse during lessons. At the hospital Miu attributes it to all-night study and sleeping deeply, reports her mother's laughter, and discusses Monaka's glucose suggestion with a nurse's contrary answer. | B:P61–86; `KNOW-0544`. Collapse reported, sleep/recovery explanations attributed; no clinical diagnosis/clearance or actual infusion administered. |
-| `EV-B0165-008` | Player proposes cancellation from concern over harm. Coney establishes Miu has not asked to quit, challenges his surface model and avoidance of knowing her, and recommends talking before deciding while allowing refusal. | B:P91–132; `KNOW-0545`. Her latent-doubt account is interpretation; concern remains legitimate, no unconditional command to persist or actual cancellation. |
-| `EV-B0165-009` | Miu self-trains after reported restorative sleep, acknowledges unusually hard work, asks for praise and says Player's confidence keeps impossibility from her mind. He asks why his word matters so much. | C:P1–15; `KNOW-0546`. Her recovery/capability confidence is stated, not medical evidence or unlimited obedience established. |
-| `EV-B0165-010` | Miu/Player recall their meeting, photo/games/latte and his awkward assistance. Miu says quick recruitment assent followed serious thought about her future: she judged him willing to look foolish for another and reports no regret. | C:P16–53; `KNOW-0547`. Recollection and motives attributed, not a replay or independently reviewed original scene; generic holocom does not show the photo's contents. |
-| `EV-B0165-011` | Miu requests renewed belief. Player apologizes for deciding alone without understanding her wishes; she distinguishes the awkward admission before accepting it, and both renew their commitment and cheer. | C:P54–65; `KNOW-0548`. Relational repair shown, no perfect safety, infallible manager or guarantee from the absolute confidence language. |
-| `EV-B0165-012` | After a cut, Monaka reports public buzz, Xiao/Susu praise drama action/English and Miu reports improved grades while aspiring to bilingualism. Player reflects on surface reading; professional future-responsibility becomes ensemble proposal teasing, which he denies. | C:P70–100; `KNOW-0549`. Mediated outcome with omitted filming interval, not viewed drama/English, measured audience, fluency, actual proposal or lasting managerial reform. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0906` | `GENERAL_CHALLENGE_WISH_TO_ACCEPTED_SPECIFIC_OFFER` | `001` informs Player's decision in `002`; broad willingness is not prior informed acceptance of all demands. |
-| `EDGE-0907` | `ACCEPTED_OFFER_AND_REPORTED_DEMANDS_TO_DISCLOSURE_AND_ASSENT` | `002` precedes `003`; preserve the difference between his acceptance and her subsequently shown choice. |
-| `EDGE-0908` | `EXPRESSED_COMMITMENT_TO_INFORMAL_PEER_PREPARATION` | `003` is followed by `004`; lessons are preparation, not a verified performance or safety curriculum. |
-| `EDGE-0909` | `RECALLED_CUTE_INSTRUCTION_TO_RECIPROCAL_PEER_COACHING` | B:P7 in `004` explicitly names earlier teaching as repayment motive; `EV-B0143-002` supplies the closed comparison. No exact time interval or total chronology is inferred. |
-| `EDGE-0910` | `LESSON_WORKLOAD_TO_REDUCED_SHARED_LEISURE_AND_SLEEP_OBSERVATION` | Monaka in `005` relates waiting to lessons in `004`; fatigue is her inference, not a clinical finding. |
-| `EDGE-0911` | `OBSERVED_STRAIN_TO_COACH_CONSULTATION` | `005` is followed by `006`; answers delimit skill expectations and available margin rather than proving an agreed rest schedule. |
-| `EDGE-0912` | `PREPARATION_MARGIN_AND_PRIVATE_DOUBT_TO_COLLAPSE_REPORT` | `006` precedes Player's doubt/Xiao's report in `007`; no independent medical mechanism or injury severity follows. |
-| `EDGE-0913` | `COLLAPSE_CONCERN_TO_PROPOSED_WITHDRAWAL_WITHOUT_MIU_REQUEST` | `007` motivates `008`; protective intention does not supply her wish or a completed cancellation. |
-| `EDGE-0914` | `CONEY_CONSULTATION_CHALLENGE_TO_DIRECT_QUESTION` | `008` is followed by Player asking Miu in `009`; Coney allows refusal, not obligatory perseverance regardless of strain. |
-| `EDGE-0915` | `QUESTION_ABOUT_TRUST_TO_RECOLLECTED_REASONED_CHOICE` | `009` elicits `010`; Miu's account supplies her judgment, not omniscient recruitment history. |
-| `EDGE-0916` | `EXPLAINED_TRUST_AND_REASSURANCE_REQUEST_TO_APOLOGY_AND_JOINT_COMMITMENT` | `010` reaches `011`; knowledge of her reasons changes the relationship, without making his confidence infallible. |
-| `EDGE-0917` | `RECOMMITMENT_TO_LATER_PEER_REPORTED_SUCCESS_WITH_FILMING_ELLIPSIS` | `011` precedes `012` through native C:P66–69 cut; effort, teaching and disclosure remain distinct contributors, no proof reassurance alone caused success. |
-| `EDGE-0918` | `REPEATED_CHEER_AND_UNCOOL_LANGUAGE_TO_CHANGED_MEANING_NOT_PERFECT_IMAGE` | A:P39–49/99, C:P30–53/57–65/96–99 connect `001`, `003`, `010`–`012`: care/consultation becomes intelligible while awkwardness persists; not every error is virtuous. |
-
-`T7S_B0165_CLOSE-20261011`: twelve events and thirteen typed edges. The complete opportunity/preparation/consultation case closes; clinical clearance, inspected film/performed English, unlimited effort, romance and lasting policy do not.
-
-## B0166 finding fitting work without making belonging permanent retention
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, corpus `c20260909-r484`, source-lock 12.70. [B0166](../02%20Readings/T7S_B0166_DEEP_READING.md) owns the complete native/interpretive review. `A` = episode `612202301`, script `ing3_102023_01.json__ac3c61f2bd004eb9`, P0–81; `B` = `612202302`, `ing3_102023_02.json__4d9f5fc1c9be24e4`, P0–197; `C` = `612202303`, `ing3_102023_03.json__fef40207fbf54314`, P0–158. All are `document_ref=primary`; P is inclusive, zero-based native page/log order, with text pointers `/Pages/N/TextArea/Dialogue`. Source-order indices 1127–1129 route this one chapter, not a total fictional chronology.
-
-The entering freeze binds committed B0165 head `ee16fb991c71de51be335fbf2fef9bd79cab441d`, prior source-lock 12.69 and freeze SHA-256 `1e0bd91a23b0c9e92bd7c6b6be7299c029e6d0c8f7f1ea4aa3db4f897b2fb4fe`. B0090/B0128 are closed comparison homes, not dated predecessors of this case or proof of improved punctuality/enrollment. The represented sequence runs from visible job variety through failed motive guesses, uneven pursuit and direct disclosure to possible separation and a later manager conversation. Madoka's dog-walk recollection and Monaka's sister account retain their report frames. Player appears in the opening/setup but is not an outing or airport eyewitness. C:P120–123 supplies a native cut to Nanasta, not a next-day date.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0166-001` | After lessons Monaka declines Musubi's extra-practice invitation for work. Musubi recalls traffic counting, Momoka anime-shop service, and Murasaki milk delivery; Monaka confirms those accounts and describes borrowed-holocom testing with later feedback. She estimates fifty or more kinds previously tried, aims for one hundred and leaves. | A:P2–53; `KNOW-0550`. Prior jobs are attributed recollections; testing is called a job but actual payment is not shown. An approximate ever-tried count is neither concurrent employment nor an audited history. |
-| `EV-B0166-002` | After her departure Murasaki distinguishes habitual family-shop help from Monaka's work. Momoka asks the motive; Player realizes he does not know. Money, research and idol experience are proposed/qualified; Momoka invents a buried-treasure explanation and they decide to ask. | A:P56–80; `KNOW-0551`. Competing guesses, not established finances, research affiliation, underground treasure or an already agreed investigation. |
-| `EV-B0166-003` | Momoka/Matsuri's game cosplay turns asking into spy play despite Musubi's direct-question suggestion. Madoka recounts meeting Monaka with a client's dog, accepting a shared walk and hearing of a later 7109 Street job; the pair use the clue to set off. | B:P1–46; `KNOW-0552`. Player's B:P5–7 setup question is not participation in the outing. B:P25–41 frames the earlier dog encounter within Madoka's report; the whole group did not witness it, and a clue is not consent to following. |
-| `EV-B0166-004` | Five peers find Monaka guiding people around construction, warning an older woman about a step and directing a truck on the foreman's request. Murasaki appraises her practice; Musubi guesses prior training. The foreman offers spare coffee and reports younger workers' enthusiasm; reluctant peers question being brought along. | B:P52–83; `KNOW-0553`. Distinguish peer observation, Musubi's inference and the foreman's account. No Player eyewitness, qualification, wages/hours, safety audit or complete worker motives. |
-| `EV-B0166-005` | Monaka guides overseas visitors on old Edo Street, uses English phrases, handles a photograph request and takes the group onto a water bus. Peers appraise her ease; the pursuers are left behind, Momoka/Matsuri tire from attempted pursuit, and Musubi proposes a doughnut-shop rest. | B:P88–123; `KNOW-0554`. Situated exchanges/appraisals, not heard English or fluency. Madoka's imagined freezing is her comparison; no inspected resulting photograph or exact travel duration. |
-| `EV-B0166-006` | The resting place is another Monaka workplace: she serves doughnuts/drinks, an adult customer and a child's meal-set toy. Musubi reproaches taking three doughnuts while Matsuri describes her pleased face/lively voice; Momoka's illusion jokes are corrected. | B:P129–167; `KNOW-0555`. Matsuri's delivery/affect descriptions remain testimony, not this review's heard voice; no clinical hallucination, eating disorder or complete service-performance assessment. |
-| `EV-B0166-007` | After the shift Momoka directly asks the motive and Monaka learns of the day's following. Monaka calls Momoka's guess the closest, renewing Momoka's literal-treasure misunderstanding; another job defers explanation. At the night airport the peers wait for the shop shift to end and ask again. | B:P168–197; C:P1–13; `KNOW-0556`. Momoka credits bought employee-discount doughnuts with easing the wait; purchase time is not fixed. Disclosure begins through asking, not surveillance alone; Player is absent from the airport encounter. |
-| `EV-B0166-008` | Monaka describes her older sister's many jobs and work stories, finding a purpose, spending savings to go abroad, annual cards and incompletely understood food/smiles project with reported collaborators. | C:P14–43; `KNOW-0557`. Monaka's mediated account includes uncertain places/elapsed years; no independent sister viewpoint, verified organization/itinerary, inspected card or audited collaborator roster. |
-| `EV-B0166-009` | Monaka qualifies sister imitation: establishments require different presentation and different people fit different work. Others' shine is an example of the fitting purpose she wants for herself. Idol work offers unfamiliar tasks and, most importantly, fellow seekers with differing dreams/doubts. | C:P44–84; `KNOW-0558`. She rejects some jobs; no universal maximal-work ethic. The hot-spring/inn recollection, also recalled by Matsuri, does not admit an unread event or date a cross-portfolio sequence. |
-| `EV-B0166-010` | Matsuri asks whether finding purpose could mean leaving Nanasta. Monaka gives no plan, reassures worried Madoka that any departure is far away, recalls her sister's airport farewell and expresses continuing friendship/shared-home return confidence; teasing follows. | C:P85–119; `KNOW-0559`. Hypothetical future, remembered language, Monaka's belief and reassurance—not resignation, fulfilled future return, verified sister intention or permanent relief for Madoka. |
-| `EV-B0166-011` | After the native cut, Monaka tells Player about the peer conversation. Madoka's question repeated her own old question; borrowed reassurance had once felt like rejection and she reports crying alone. Speaking now leaves her feeling renewed understanding and a little less loneliness. | C:P124–140; `KNOW-0560`. Player gains later reported access. Elapsed interval is unspecified; remembered crying is not a new depicted past scene, direct sister testimony or clinical cure. |
-| `EV-B0166-012` | Player hopes she finds purpose and says he would support a future departure despite its difficulty. Monaka's parenthesized inward gratitude names this manager as a reason she can continue as an idol; spoken thanks and a playful future Nanasta-assistance offer follow. | C:P141–157; `KNOW-0561`. Player hears thanks/offer, not the inward thought. No implemented departure policy, resignation, hiring, wages, administrative role, exclusive bond or romantic commitment. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0919` | `VISIBLE_JOB_VARIETY_TO_MOTIVE_GUESSES_AND_PLAN_TO_ASK` | `EV-B0166-001` → `002`, A:P2–53 before P56–80. Job accounts occasion questions but do not disclose motive or prove concurrent employment. |
-| `EDGE-0920` | `PLAN_TO_ASK_TO_SPY_PLAY_AND_RECALLED_LOCATION_CLUE` | `002` → `003`, A:P56–80 then B:P1–46. Momoka/Matsuri change the method; Musubi's direct-question alternative survives, no consent or Player outing inferred. |
-| `EDGE-0921` | `RECALLED_LOCATION_CLUE_TO_PEER_CONSTRUCTION_OBSERVATION` | `003` → `004`, B:P1–46 before P52–83. Madoka's earlier dog walk enters through her present report, not a shared group recollection or newly simultaneous event. |
-| `EDGE-0922` | `CONSTRUCTION_DEPARTURE_TO_TOUR_GUIDE_PURSUIT` | `004` → `005`, B:P52–83 before P88–123. The native order connects observed jobs; no measured transit interval, complete work schedule or certification. |
-| `EDGE-0923` | `LOST_WATER_BUS_PURSUIT_AND_FATIGUE_TO_SHOP_REST_ENCOUNTER` | `005` → `006`, B:P88–123 before P129–167. Musubi proposes rest; the shop reveals another job, without making the illustrated object a bought item or clinical evidence. |
-| `EDGE-0924` | `SHOP_ENCOUNTER_TO_DIRECT_MOTIVE_QUESTION_AND_DEFERRED_ANSWER` | `006` → `007`, B:P129–167 before P168–197/C:P1–13. Momoka abandons spy method; work postpones disclosure, no exact wait or doughnut-purchase time. |
-| `EDGE-0925` | `AIRPORT_REQUEST_TO_MEDIATED_SISTER_ACCOUNT` | `007` → `008`, C:P1–13 before P14–43. The answer is Monaka's report; waiting does not produce independent sister/project verification. |
-| `EDGE-0926` | `SISTER_EXAMPLE_TO_QUALIFIED_OWN_PURPOSE_AND_FELLOW_SEEKERS` | `008` → `009`, C:P14–43 before P44–84. Monaka explicitly says influence is not the whole explanation and seeks her own fit, not merely collecting others' shine. |
-| `EDGE-0927` | `OWN_PURPOSE_AND_PRESENT_IDOL_VALUE_TO_POSSIBLE_SEPARATION_QUESTION` | `009` → `010`, C:P44–84 before P85–119. Matsuri/Madoka ask about a possible future; no departure is decided or enacted. |
-| `EDGE-0928` | `AIRPORT_REASSURANCE_TO_LATER_MANAGER_REPORT_AND_MODEST_RELIEF` | `010` → `011`, C:P85–119, native cut P120–123, then P124–140. Player learns later; no next-day date, direct replay or cure. |
-| `EDGE-0929` | `REPORTED_REUNDERSTANDING_TO_SUPPORT_FOR_OPEN_FUTURE_AND_INWARD_GRATITUDE` | `011` → `012`, C:P124–140 before P141–157. Local support and represented gratitude coexist; causation is not a lasting policy, contract or Player knowledge of the inward reason. |
-
-`T7S_B0166_CLOSE-20261011`: twelve events and eleven local represented-order edges. No world/thread record is added; cross-portfolio/Main order remains unproven. The bounded case closes without a future departure, employment change, audited sister project or performed-channel completion.
-
-## B0167 wanted clothing, relational memories and retained private knowledge
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, corpus `c20260909-r484`, source-lock 12.71. [B0167](../02%20Readings/T7S_B0167_DEEP_READING.md) owns the complete native/interpretive review. `A` = episode `612202401`, script `ing3_102024_01.json__d4fb376463d2af09`, P0–92; `B` = `612202402`, `ing3_102024_02.json__ccf79ca92442091e`, P0–35; `C` = `612202403`, `ing3_102024_03.json__f9d1b9471f47a500`, P0–216. All are `document_ref=primary`; P is inclusive, zero-based native page/log order, with text pointers `/Pages/N/TextArea/Dialogue`. Source-order indices 1130–1132 route one chapter, not a total fictional chronology.
-
-The entering freeze retains committed B0166 head `5cf388365693c060ef2a804dcc072882287fdf79`, prior source-lock 12.70 / SHA-256 `ec5c35bb1831d7fb30e73b82467f041068656ddcf215d5b65e70cea3fa7fb534`, and prospective SHA-256 `372b89648d7c6702fbf06e9364301353e5e28c176f949dee26dffa40a44c80f2`. B0091/B0129 are closed comparison homes, not dated predecessors or proof of repaired consent/supernatural efficacy. Event numbering is analytical: EV-001 wraps the recalled EV-002, and EV-003 wraps the Rena coordination EV-004. Edges below qualify the exact segments rather than force whole-event numerical order. Player arrives after Ei's initial explanation, remains outside the underwear shop, and does not receive her inward scouting memory. The past purchases, transferred friend, online circulation, work requests and talisman benefits retain their report/belief frames. C:P154 explicitly says `後日`; the later C:P199–202 cut supplies no second date.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0167-001` | Ei asks Rena/Jeda/Ayumu to help choose ordinary cute clothes. After recounting school comments she worries her private appearance could reflect on fellow idols; the peers praise individuality, Ayumu proposes service-mindedness and Ei qualifies that account. Player arrives afterward and is drawn into the group shopping invitation. | A:P2–12,62–92; `KNOW-0562`. Contains the report frame of EV-002, not a wholly earlier event. Player's first explicit coordination-purpose summary is B:P1–2 in EV-003; he is not a school eyewitness or established recipient of every earlier detail. Request is not advance assent to all later acts. |
-| `EV-B0167-002` | In Ei's recalled school encounter, girls A/B/C discuss her modeling and private-clothes feature. Ei reports Player's praise and points toward a fashion site. Mixed compliments/qualifications and `ダサ可愛い` follow; girl C distances herself from blunt wording, while Ei fixes on `ダサ`. | A:P13–61; `KNOW-0563`. Attributed earlier encounter inside EV-001; report-frame entry P13–15 and return P59–62. Not unanimous ugliness, objective fashion ranking, complete bullying history, independently inspected website or Player eyewitness knowledge. |
-| `EV-B0167-003` | During the outing Player summarizes the coordination-help purpose; Rena says he need only accompany shopping and recommends her first shop. After Rena's intervening coordination the peers turn the choices into a contest. Player's line comments on an unnamed influence. | B:P1–12,26–35; `KNOW-0564`. EV-004 intervenes at P13–25. The influence line is not explicitly marked inward; do not invent listeners' knowledge, attribute influence to Coney or infer complete budget, global assent, contractual production or later disclosure permission from shopping agreement. |
-| `EV-B0167-004` | Rena's hoodie/shorts/colored-tights coordination prompts Player's approval and imagined active-dancer comparisons with difficult choreography. Ei appreciates a new possibility while saying her dancing is not that advanced. | B:P13–25; `KNOW-0565`. A different look, not a performed dance, acquired competence or permanent corrected taste. Located between EV-003's early and later segments. |
-| `EV-B0167-005` | Jeda's coordination prompts admiration and Player's work-costume thinking. Ei initially feels unlike herself without full stage makeup, then herself begins accepting such private wear as a possibility; Jeda responds that it suits her. | C:P1–19; `KNOW-0566`. New possibility is Ei's own interpretation, not fabricated Jeda pedagogy. Other approval does not cancel the private/stage distinction or authorize a future shoot. |
-| `EV-B0167-006` | Rena proposes an underwear-shop detour; Ei questions/reluctantly receives it and Player stays outside. Inside the peers appraise/tease, while Ei protests sudden contact and says not to touch. Player reports hearing commotion outside and rebukes a proposed revealing-item try-on for Honoka. | C:P20–60; `KNOW-0567`. No Player interior sight, actually reviewed voice, Honoka appearance/try-on/consent or inferred mutual enjoyment of each act. C:P35–48 has blank background/no character resources; text conveys contact, no inspected hand/body depiction. |
-| `EV-B0167-007` | Ayumu adapts frills/florals and composed coloring to Ei instead of simply duplicating her own style. Rena notes that difference; Ei appreciates the care/new look. Player appraises possible work use and the peers tease him as work-focused. | C:P61–84; `KNOW-0568`. Distinct styling and hypothetical work use, not a new booking/performance or a workaholism diagnosis. No approval of future acts follows merely from accepting a coordination. |
-| `EV-B0167-008` | Ei wants all three coordinations. The peers disclose an expectation Player will pay; surprised, he limits purchase to one coordination and offers a wardrobe rationale involving reported photo-work requests. Ei chooses before a native cut. | C:P85–111; `KNOW-0569`. No shown checkout, three-set permission, displayed new assignment, contract, wage arrangement or institution-wide expense policy. Payment expectation is not an already known shared agreement. |
-| `EV-B0167-009` | At Nanasta Player reports buying the items. Ei identifies Rena's hoodie, Jeda's boots/tights and Ayumu's skirt, says she tried their mismatched combination, rejects Jeda's consideration-only explanation and says she wanted each piece. Care and the enjoyable shared day make them treasures. | C:P112–127; `KNOW-0570`. Four named pieces, not three full outfits. Ei's explicit desire resists pure appeasement; coordination quality differs from emotional worth. No distinct new four-piece hybrid sprite or checkout scene. |
-| `EV-B0167-010` | Ei explains her old private outfit through remembered shopping with her grandmother, a blouse found with a now-transferred friend, and childhood hair ornaments her mother later allowed her to wear. Player offers a costume/use analogy; Ei recognizes warmth in repeated wear. Ayumu objects to school criticism, but Ei says she never told those stories and friends' understanding is enough. | C:P128–151; `KNOW-0571`. Reported memories, not displayed past scenes, new family/friend identities, deaths or dated transfer history. `パンツ` means the private outfit's trousers, not underwear. Interview suggestion/gratitude is not permission to publish. |
-| `EV-B0167-011` | After explicit `後日`, schoolgirls know the clothing stories. Ei asks why; girl C reports online attention. Framed statements from Rena/Jeda/Ayumu explain clothing/memory/value. Girls offer differentiated apologies; Ei partly blames not explaining, girl C acknowledges misleading wording, and Ei complains friends talked freely. | C:P152–195; `KNOW-0572`. Changed local reception and reported circulation, no reviewed publication interface/recording, known transmission path/reach or advance release. Jeda's national-clothing comparison is her generalization, not verified cultural fact or a duty for Ei to disclose. |
-| `EV-B0167-012` | Ei's parenthesized inward thought identifies wearing the private outfit when Player scouted her as its most important memory, then decides she is too embarrassed to tell. | C:P196–198; `KNOW-0573`. Reader-only inward access, not shared confession, date/circumstances of an inspected scouting scene, exclusive romance or ranking every family/friend bond in her life. |
-| `EV-B0167-013` | A native cut returns to Nanasta without another date. Ei offers Player her currently favored 山田山御札 as thanks, claims several protective benefits, says she has others' shares and wishes continued relations. Player inwardly still finds her taste unusual. | C:P199–216; `KNOW-0574`. Gift representation and attributed beliefs, not verified medical/safety/magical efficacy, shown distribution to everyone, fashion cure, changed vocation or permanent agreement about taste. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0930` | `RECALLED_SCHOOL_RECEPTION_TO_STATED_STYLING_MOTIVE` | `EV-B0167-002` → `001`: A:P13–61 reports the school encounter supplying the motive voiced at P2–12,62–92. This is report-frame/motive linkage, not present-page order or independent past chronology. |
-| `EDGE-0931` | `PRESENT_STYLING_REQUEST_TO_OUTING_PRELUDE` | `001` → early `003`: A:P2–12,62–92 before B:P1–12. Player's arrival/requested attendance does not grant school eyewitness access or knowledge of every earlier explanation. |
-| `EDGE-0932` | `OUTING_PRELUDE_TO_RENA_COORDINATION` | Early `003` B:P1–12 → `004` B:P13–25. Qualifies the early segment only: EV-003's contest portion at P26–35 follows, rather than wholly preceding EV-004. |
-| `EDGE-0933` | `RENA_COORDINATION_VIA_CONTEST_TO_JEDA_COORDINATION` | `004` B:P13–25 → `005` C:P1–19 through later `003` B:P26–35. Native represented order/competition links alternatives; not new dance competence or whole-event ID order. |
-| `EDGE-0934` | `JEDA_COORDINATION_TO_UNDERWEAR_DETOUR_AND_OBJECTIONS` | `005` → `006`, C:P1–19 before P20–60. Ei's own new private-wear possibility and Jeda's approval do not supply assent to sudden contact or every detour. |
-| `EDGE-0935` | `UNDERWEAR_CONTEXT_TO_AYUMU_COORDINATION` | `006` → `007`, C:P20–60 before P61–84. Represented shopping sequence, not erasure of touch objections, Player interior sight, Honoka try-on or a claim every act was welcomed. |
-| `EDGE-0936` | `ALTERNATIVE_COORDINATION_TO_PAYMENT_EXPECTATION_AND_LIMIT` | `007` → `008`, C:P61–84 before P85–111. Ei's wish for all three encounters a surprising payer expectation/one-coordination limit; no formal wardrobe or expense regime. |
-| `EDGE-0937` | `LIMITED_CHOICE_TO_REPORTED_FOUR_PIECE_PURCHASE` | `008` → `009`, C:P85–111 before P112–127. Native cut then Player's purchase report, not shown checkout/duration; four pieces and wanted mismatch, not three complete bought sets or new hybrid artwork. |
-| `EDGE-0938` | `WANTED_NEW_TREASURES_TO_ATTRIBUTED_OLDER_OUTFIT_MEMORIES` | `009` → `010`, C:P112–127 before P128–151. Ei explains value through earlier family/friend experiences; those memories are reports, not freshly witnessed purchases or a dated past sequence. |
-| `EDGE-0939` | `MEMORY_EXPLANATION_TO_LATER_REPORTED_RECEPTION` | `010` → `011`, C:P128–151, cut P152–153, explicit `後日` P154, then through P195. Supports a later encounter/reported circulation, not exact publication mechanism, filmed interview, reach or advance permission. |
-| `EDGE-0940` | `CHANGED_SCHOOL_RECEPTION_TO_WITHHELD_INWARD_MEMORY` | `011` → `012`, C:P152–195 before P196–198. Reader learns what Ei retains privately; no audience/Player receipt or shared romantic confession follows from earlier circulation. |
-| `EDGE-0941` | `INWARD_MEMORY_THROUGH_NATIVE_CUT_TO_GIFT_CODA` | `012` → `013`, C:P196–198, cut P199–202, gift through P216. Represented order only: not a second dated occasion, proof the private thought caused the gift, verified talisman benefits or everyone receiving a share. |
-
-`T7S_B0167_CLOSE-20261011`: thirteen events and twelve segment-qualified/report-aware edges. No world/thread record is added; neither event numbering nor prior portfolio homes imposes total chronology. The case closes without new identity, actual dance/shoot, unrestricted consent, published-memory permissions, verified efficacy or performed-channel completion.
-
-## B0168 selective diary access, nested ordinary lessons and retained private authorship
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, corpus `c20260909-r484`, source-lock 12.72 for this proposed cumulative closure. [B0168](../02%20Readings/T7S_B0168_DEEP_READING.md) owns the complete native/interpretive review. `A` = episode `612202501`, script `ing3_102025_01.json__e21973234e942efb`, P0–121; `B` = `612202502`, `ing3_102025_02.json__890a5d5a837f3cc4`, P0–80; `C` = `612202503`, `ing3_102025_03.json__e60b2467fc8393c4`, P0–78. All are `document_ref=primary`; P is inclusive, zero-based native page/log order, with text pointers `/Pages/N/TextArea/Dialogue`. Source-order indices 1133–1135 route one native chapter, not a total fictional chronology.
-
-The entering freeze retains committed B0167 head `552e40513359a56574b46569e19ee1c3624bee6b`, T7S subtree `f9c882d76bd2c690c285b053d05c0cf0839d2f36`, prior source-lock 12.71 / SHA-256 `029837f2af01279ccfa371087e6f39b0924c15fa113596e87b114fdbd3fb3e7a`, and prospective SHA-256 `c1a6b2074b96ed45ad3a5b9808158716d7ce8cb39d513614c699b09f5cd01222`. The immutable plan's original B0159 boundary is not this chapter's entering state. One present diary-reading envelope contains three represented retrospective mini-cases; symbolic `○月○日`, `○月△日`, `○月□日` are not actual dates or consecutive days. Current-frame progression, entry-to-memory information routes and local remembered order are distinguished below. No edge places the three past cases into a dated global sequence or makes every dramatized private thought a diary transcript received by adults. The final new entry follows an explicit access refusal and reaches only the reader in the shown source.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0168-001` | In the office Manon works on her picture diary and thanks Player for its use; extra homework has displaced expected shared dance practice. Player treats schoolwork as important work alongside lessons. Coney teases his competence and he recalls helping Tasha's composition only to be taught. Manon insists on making her own diary, reports daily submissions earning a teacher's flower stamp, and agrees to show a little after Player expressly permits refusal. The adults begin interpreting the first drawing. | A:P2–38; `KNOW-0575`. Present access frame, not completed submission or independently inspected school policy. The brief Tasha recollection is not a full account delivered to Manon. Limited sharing does not transfer authorship or create permanent access. |
-| `EV-B0168-002` | The first diary-framed scene shows Manon hurrying from a finished lesson to the anime. Hime/Shizuka follow; Manon names `マジカルスイーパー・イレイジー`, explains its premise and invites them to watch. Hime knows children around her watch it but privately expects a simple story and has little interest; Shizuka accepts. | A:P42–58; `KNOW-0576`. Retrospective representation entered through A:P39–41. Hime's parenthesized reservation is reader-access, not shown speech to Manon or proven adult receipt from a verbatim diary. No television episode is independently inspected. |
-| `EV-B0168-003` | Hime reacts to an enemy described as a shopping-association president changed into a monster while protecting family/community. Manon explains that the heroine cleans adults' hearts, not simply bad people, and keeps standing to show new light through sadness. Her insistence prompts Hime and then Shizuka to join encouragement. | A:P59–86; `KNOW-0577`. Local viewing/interpretive change. Enemy motives and magical rescue belong to viewers' nested anime account, not new Nanasta world facts, supernatural efficacy or heard cheering intensity. |
-| `EV-B0168-004` | After the program Shizuka praises the reversal and effort to save the shopping street. Manon says Hime cried; Shizuka says Hime cheered loudest. Hime denies crying, admits getting heated and acknowledges greater interest than expected. They express willingness to watch together again. | A:P91–101; `KNOW-0578`. Preserve report/denial rather than adjudicate tears from a static face without distinct tear streams. Willingness is not a shown next broadcast, fixed viewing contract or inspected transformation practice. |
-| `EV-B0168-005` | Back in the current frame, Coney reads the drawing's beams as support sent to イレイジー. Player connects the entry with recent recommendations; Coney says it explains Hime/Shizuka's weekly gathering with Manon. Manon reports love of the show and practicing transformation poses with Shizuka. Coney proposes a magical-girl project, Player requires the participants' confirmation and she agrees; they turn to the dance drawing and offer initial ninja/paparazzi guesses. | A:P105–120; `KNOW-0579`. Frame return P102–104. Recommendations, gatherings and pose proficiency are reports. Early P105–113 interpretation/proposal differs from late P114–120 next-picture guesses; no unit, booking, actual costume performance or Hime/Shizuka permission is established. |
-| `EV-B0168-006` | In the second diary-framed scene, Player coaches Manon's counts, steps and jump, praises progress, calls a break and reminds her to hydrate. | B:P1–8; `KNOW-0580`. Represented local lesson; break does not end it. No measured dance mastery, independently inspected continuous choreography or complete training-safety procedure. |
-| `EV-B0168-007` | An initially `？？？` admirer is locally named as Yumeno. She calls recording Manon a mission, claims to have spent the previous month's salary on a camera and announces photo/video preservation. Player catches her hiding in a locker, rejects concealed recording/further shooting and excludes outsiders while the lesson continues. Manon noticed her but interprets concealment as a game. | B:P10–29; `KNOW-0581`. Player expressly reports Yumeno's inner voice leaking aloud; parentheses do not prove successful secrecy here. Camera purchase and archive ambition remain claims, not inspected financial records/saved files, permission or a completed archive. |
-| `EV-B0168-008` | Manon wonders whether Yumeno wanted to dance. Player tries to resume; Yumeno persists and claims another concealed vantage. He again calls out leaking inner voice and, after a command cut, identifies ceiling intrusion. Manon admires it as ninja-like. Player offers ordinary lesson observation; Yumeno rejects it because she wants to preserve everything. | B:P31–48; `KNOW-0582`. Ceiling location is textual; the cut establishes no specific pursuit, fall, impact or injury. Observation is offered, not recording permission. Ninja likeness is Manon's comparison, not actual costume, supernatural identity or measured skill. |
-| `EV-B0168-009` | Manon says she does not mind and would enjoy many photographs; Yumeno escalates her determination to shoot. Player says Nanasta still objects even if Manon is willing. Manon calls the conflict friendly tag and tells them to finish training before playing. Player protests her misunderstanding and notes being scolded. | B:P49–58; `KNOW-0583`. Photos-positive assent coexists with vocabulary uncertainty and continued organizational refusal; no blanket release for concealment/video/use/publication, durable Yumeno reform, completed chase or romance. |
-| `EV-B0168-010` | In the current frame Player recognizes his difficult day with Yumeno. Coney reports her acquiring a very large telephoto lens; Manon reports searches for Shirayuki/Tasha and a wish to photograph different appearances, wondering if it is homework. Player anticipates police involvement unless he stops her, and Coney assigns handling to him. They open the study entry and puzzle over apparent Haru collapse, Rona tears and hearts. | B:P62–79; `KNOW-0584`. Frame return P59–61; early P62–69 present reports/anticipated risk differ from late P70–79 next-picture interpretation. No inspected lens, weapon, arrest, assignment, publication or actual Haru fainting. Current new information is not back-projected into past lesson knowledge. |
-| `EV-B0168-011` | The third diary-framed scene shows Haru guiding arithmetic; Manon says she solved the difficult problem and praises Haru/Rona as teachers like Miwako. Haru reports a sudden handover because Miwako received work; Manon calls it clothing-model work. Their praise and teacher designation encourage Haru to invite more questions; Rona initially credits Manon's quick understanding. | C:P1–14; `KNOW-0585`. Miwako remains report-only, not shown on a shoot. Success is problem-local, not unlimited expertise or a formal teaching appointment. No new school identity or occupational qualification. |
-| `EV-B0168-012` | Manon's `こい` question first permits a fish reading, then resolves to romance. She reports an anime heroine crying after seeing a close male companion with another woman and proposes everyone play together. Rona offers a tentative explanation of relational pain and hearsay about adulthood; both tutors admit uncertainty and consider Player/Susu, while Haru worries consultation could complicate matters. | C:P15–36; `KNOW-0586`. Consultation does not occur. No named anime partner, affair, personal triangle, secret tutor confession, diagnosis or completed universal romance theory. Her group-play proposal does not settle fictional jealousy. |
-| `EV-B0168-013` | Manon fears the struggling tutors mean her question was bad. Rona emphatically rejects that and calls love important; Haru agrees, admits their knowledge gap and apologizes. Manon recognizes the serious effort, learns that love is difficult/important and promises to remember. Rona cries; Manon worries again, and Haru interprets the tears as happiness at her words. | C:P37–51; `KNOW-0587`. The question's legitimacy is repaired without expert romantic understanding. Haru qualifies the tear explanation with `と思う`; no Rona causal self-report, complete answer, new romance or universal adulthood rule. |
-| `EV-B0168-014` | Returning to the frame, the adults respond to the vivid diary and debate hypothetical fan access to ordinary scenes. Manon asks to finish reading and Player accepts. They praise words, pictures and affection for Nanasta, make a shared magical-diary comparison and notice matching words. She resolves to keep drawing but refuses them access to the new entry, still secret. | C:P55–73; `KNOW-0588`. Frame return P52–54. Preserve `PLAYER＆コニー` as joint attributed line, not Player alone or heard voice overlap. Fan appeal is not publication authority; praise does not cancel the accepted stop/refusal. No access violation is shown. |
-| `EV-B0168-015` | After the cut, the final diary page records a sunny day when Player/Coney praised the diary, her happiness and wish to keep making a magical picture diary. | C:P76–77; `KNOW-0589`; transition P74–78. New entry is reader-presented, not shown received by the excluded adults. Warmth/praise does not revoke privacy, establish literal magic, an actual calendar date or school submission. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0942` | `CURRENT_READING_ACCESS_TO_FIRST_FRAME_INTERPRETATION` | Present `EV-B0168-001` A:P2–38 → current `005` early A:P105–113, across the represented first memory/return. Order of the current reading encounter, not proof every private remembered thought is written or shared. |
-| `EDGE-0943` | `CURRENT_DIARY_FRAME_CONTINUES_TO_SECOND_ENTRY_RESPONSE` | Current `005` A:P105–120 → current `010` early B:P62–69. Entry-reading progression and new reports only; not a calendar order joining the two past experiences or evidence past Player already knew Coney's later lens report. |
-| `EDGE-0944` | `CURRENT_READING_PROGRESS_TO_ACCEPTED_STOP_AND_NEW_ACCESS_LIMIT` | Current `010` B:P62–79 → current `014` C:P55–73. Third-entry response, hypothetical fan discussion and explicit stop/refusal occur in the same reading envelope; nested tutoring remains a separate remembered interval. |
-| `EDGE-0945` | `FIRST_PICTURE_TO_NESTED_VIEWING_INFORMATION_ROUTE` | `001` late A:P34–38 → represented `002` A:P42–58 via P39–41. The diary opens a memory to the reader; no claim the remembered viewing happened after the present permission or Hime's private reservation reached every actor. |
-| `EDGE-0946` | `VIEWING_INVITATION_TO_RESTORATIVE_INTERPRETATION_AND_ENCOURAGEMENT` | `002` A:P42–58 → `003` A:P59–86 within the first past mini-case. Manon's explanation affects local Hime/Shizuka engagement; not omniscient competence, actual magic or heard cheering intensity. |
-| `EDGE-0947` | `VIEWING_ENGAGEMENT_TO_QUALIFIED_POSTPROGRAM_APPRAISAL` | `003` A:P59–86 → `004` A:P91–101 through program cuts P87–90. Hime acknowledges interest while disputing Manon's crying claim; no adjudicated tearful conversion or actual repeat broadcast. |
-| `EDGE-0948` | `REPRESENTED_VIEWING_TO_CURRENT_DIARY_EXPLANATION` | `004` A:P91–101 → current `005` early A:P105–113 through return P102–104. Entry/conversation explains the drawing and reported recommendations/gathering; no full diary transcription of private thoughts or approved magical-girl project. |
-| `EDGE-0949` | `SECOND_PICTURE_TO_NESTED_LESSON_INFORMATION_ROUTE` | Current `005` late A:P114–120 → represented `006` B:P1–8 through transition A:P121/B:P0. This is entry-to-memory presentation, not first-anime-memory then dance-memory chronology or proof the ninja drawing is literal. |
-| `EDGE-0950` | `ACTIVE_LESSON_BREAK_TO_DISCOVERED_CONCEALED_RECORDING` | `006` B:P1–8 → `007` B:P10–29 in the second past mini-case. Lesson remains ongoing; hydration break is not permission for filming, completed rehearsal or verified camera expenditure. |
-| `EDGE-0951` | `FIRST_RECORDING_REFUSAL_TO_PERSISTENT_SECOND_INTRUSION` | `007` B:P10–29 → `008` B:P31–48. Player twice reports audible leakage and later identifies ceiling intrusion; command cut is not shown pursuit/fall/injury. Observation offered at P45–48 remains distinct from shooting. |
-| `EDGE-0952` | `OBSERVATION_OFFER_TO_PHOTO_ASSENT_AND_CONTINUING_ORGANIZATIONAL_REFUSAL` | `008` B:P31–48 → `009` B:P49–58. Manon's welcome does not end Player's Nanasta objection, and her friendly-tag reading produces a rebuke despite that objection; no blanket release or repaired recorder conduct. |
-| `EDGE-0953` | `RECORDING_CONFLICT_MEMORY_TO_NEW_CURRENT_REPORTS` | `009` B:P49–58 → current `010` early B:P62–69 via P59–61. Player recognizes the represented day, while Coney/Manon add attributed present reports; anticipated police risk is not an actual arrest or verified future offense. |
-| `EDGE-0954` | `THIRD_PICTURE_TO_NESTED_TUTORING_INFORMATION_ROUTE` | Current `010` late B:P70–79 → represented `011` C:P1–14 via B:P80/C:P0. Illustration question opens a memory, not an asserted third consecutive diary day or actual Haru collapse. |
-| `EDGE-0955` | `LOCAL_ARITHMETIC_SUCCESS_TO_INVITED_ROMANCE_QUESTION` | `011` C:P1–14 → `012` C:P15–36 within the third past mini-case. Teacher recognition and Haru's invitation enable the question; solved arithmetic does not guarantee romance expertise or actual consultation with Player/Susu. |
-| `EDGE-0956` | `TUTOR_UNCERTAINTY_TO_QUESTION_LEGITIMACY_REPAIR` | `012` C:P15–36 → `013` C:P37–51. Manon's fear is met with reassurance/apology and recognition of effort; incomplete answer survives. Haru's `と思う` explanation does not settle Rona's tear motive. |
-| `EDGE-0957` | `REPRESENTED_TUTORING_REPAIR_TO_CURRENT_DIARY_RESPONSE` | `013` C:P37–51 → current `014` C:P55–73 via return P52–54. The adults respond to the entry/drawing, not necessarily every dramatized thought; fan appeal remains hypothetical and subsequent access refusal remains binding locally. |
-| `EDGE-0958` | `PRAISE_AND_ACCESS_REFUSAL_TO_READER_ONLY_NEW_ENTRY` | `014` C:P55–73 → `015` C:P76–77 through P74–78. The new entry itself credits praise with happiness/continued authorship; its representation is reader-access, not adult reading, revoked refusal, public release or magical efficacy. |
-
-`T7S_B0168_CLOSE-20261011`: fifteen events and seventeen frame/segment-qualified local information/order/causal edges. No world/thread record is added. The three retrospective cases are not chained into dated/consecutive days; adult reading does not create omniscience, unlimited recording permission, expert romance knowledge or access to the final private entry.
-
-## B0169 imagined relationships, actual counterreplies and unrealized manuscript work
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, corpus `c20260909-r484`, proposed cumulative source-lock 12.73. [B0169](../02%20Readings/T7S_B0169_DEEP_READING.md) owns the complete chapter reconstruction and interpretation. `A` = episode `612202601`, script `ing3_102026_01.json__d3bcc32c8309a46d`, P0–108; `B` = `612202602`, `ing3_102026_02.json__e0e9bac223479404`, P0–98; `C` = `612202603`, `ing3_102026_03.json__db0bc04048ec054f`, P0–106. All are `document_ref=primary`; P denotes inclusive zero-based native page/log order and dialogue pointers end in `/Pages/N/TextArea/Dialogue`. Native chapter301410, family200260 and source-order1136–1138 route this bounded case without dating it after other i-n-g chapters.
-
-The actual entering freeze binds committed B0168 head `2e389962c7eecfed61ced0982dae7aadda15b092`, T7S subtree `17a197dfa0812262013f05b28db1a1c58e973b4a`, prior source-lock 12.72 / SHA-256 `1f6c32f2111ed9ec632aa04290e561db6476da670f7eaaaa44e7680b9a2b0785`, and prospective SHA-256 `df9034221ac0dec2a6904dcfd859e9626d10b16bcbd81d1350a98b4b1dcf9258`. The immutable metadata plan retains its original B0159/12.62 boundary; it is not relabelled as this chapter's predecessor. Source receipt `fe2c571473e133bcc62e84cd2bedb24fb95b6286117e9c1ec8115657ed18d2d5` binds all three complete scripts.
-
-Actual daytime conduct, represented fantasy, attributed observer explanation and the morning endpoint are separate factual responsibilities. Four bracketed daytime tableaux do not add actual romances or hidden motives. C:P1–90 is a nocturnal represented sequence retrospectively dream-qualified by the morning sleep reveal; its precise sleep entry is not marked. C:P24 is the romantic pivot, not a proven onset. The night opening's plausible rebuke cannot become an independently verified conversation. Clock utterances, source-order and frame settings do not establish a calendar date, nine-hour sleep, printer disposition or a global chronological bridge to B0093, B0131 or B0168.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0169-001` | In the shared daytime setting Yumeno cries out about the approaching deadline. Matsuri identifies her usual doujinshi manuscript and asks its theme; Yumeno names yuri. Rona first asks whether she means the flower, then receives Yumeno's explanation of works about girls' romance. Matsuri calls it fiction/imagination as Yumeno notices another interaction. | A:P2–18; `KNOW-0590`. Actual topic and deadline distress, not proof of the members' private sexuality, a publication history, measured creative capacity or a genre rule outside this exchange. |
-| `EV-B0169-002` | Ayumu serves Kyoko tea and retains mistress/master-style address outside work. Kyoko thanks her, questions the address and praises the tea; Ayumu says she already knows Kyoko's taste. Yumeno's excitement and Matsuri's switch label follow. | A:P19–30; `KNOW-0591`. Actual service, attributed preference knowledge and recipient appreciation supply material for the invention. No lifelong command, hidden control or real romantic arrangement is established. |
-| `EV-B0169-003` | White-fade brackets surround a repetition of the tea opening that adds demanding Kyoko commands, devoted Ayumu service, a fruit tart and an order never to leave. After the return, Yumeno celebrates the pair as mistress/maid and declares that the maid actually controls the mistress. | A:P31–51; `KNOW-0592`. A fact about represented fantasy and Yumeno's gloss, not actual dominance, lifelong attendance, tart exchange or discovery of a concealed pair motive. |
-| `EV-B0169-004` | Player startles and asks what just happened; Rona says it looked as if Kyoko/Ayumu were before her. Matsuri gives a comic explanation of a 0.2-second imagination switch and an as-if-real effect on others. Coney calls the imagination the source of idol energy, while Player notices Matsuri's enjoyment and Rona reacts to Coney's arrival. | A:P52–65; `KNOW-0592`. Preserve source-presented reactions and attributed explanations, neither exclusively reader-private thought nor measured latency, telepathy, universal transcript access or demonstrated performance gain. Interrupted ニコ…コニー address is not a new identity decision. |
-| `EV-B0169-005` | Tasha asks about Sisara's cake and worries that accepting it would leave Sisara without a portion. Sisara calls her kind, reassures her that there is plenty and explains sharing as eating together. Tasha accepts; Rona/Player/Matsuri describe the pleasant scene before Yumeno exults over sharing. | A:P67–79; `KNOW-0593`. Actual reciprocal consideration and invitation, not feeding, blushing, seduction or child-over-adult dominance. Observer enjoyment remains their local appraisal. |
-| `EV-B0169-006` | A second white-bracketed tableau changes shared cake into feeding, close-face teasing and Sisara's blush. Yumeno publicly praises a sadistic/little-devil Tasha and an inverted age hierarchy. Actual Tasha recoils; Matsuri identifies her fear and forbids bothering others in reality, while Rona doubts Tasha would say those lines. Coney jokes about freedom and Player objects to its excess. | A:P80–107; `KNOW-0594`. Fantasy roles and attributed evaluations do not reveal actual hidden personality, age relation, romance or permission. The actual recoil/conduct boundary and counterjudgment remain resistant evidence. |
-| `EV-B0169-007` | Rona shows a photograph of a cat at a friend's home. Jeda admires the image and compares its charm with cats she knows. Tomoe reports being avoided by animals and calls herself lonely; Rona and Jeda encourage her. Tomoe values their kindness and exaggerates how happy she is before Yumeno associates cat/Rona/Jeda/Tomoe. | B:P5–16; `KNOW-0595`. Photo conversation, self-report and encouragement, not a live animal encounter, verified universal aversion, cured difficulty or forecast death. |
-| `EV-B0169-008` | The third bracketed fantasy makes Jeda pursue Tomoe and Rona claim a possessive dating relationship and accuse Jeda of stealing her. Returning to the actual frame, Yumeno praises the assigned roles; Jeda asks whether Rona/Tomoe date, Rona denies it, and Player identifies the cat-to-thieving-cat association. Coney comments on assembling an improbable scenario from little material. | B:P17–49; `KNOW-0596`. Actual question/denial and Player's explanation stay distinct from invented prior warnings, romance, abusive baseline or private desire. Frame response does not prove complete receipt of every fantasy sentence. |
-| `EV-B0169-009` | Matsuri says her bandmates are imagined about even without a keyword. Ferb and Murasaki arrive, ask what the others are doing, and jointly respond to Yumeno's claimed aura. | B:P50–55; `KNOW-0597`. Actual arrival and compound `ファーブ＆ムラサキ` attribution, not a new person, separately assigned heard line or measurable aura. No real initiating confession precedes the next invention. |
-| `EV-B0169-010` | A fourth bracketed tableau makes Murasaki confess to Matsuri and Ferb interrupt with her own supposed long-held love. Back in the actual frame, Yumeno praises Matsuri's fluster, Murasaki's directness and Ferb's romantic jealousy, calling QOP a yuri band; Murasaki and Ferb reject that label. | B:P56–84; `KNOW-0597`. Represented confessions and Yumeno's role appraisals do not change actual relationships, orientation, band membership or hidden history. The actual label correction is not a comprehensive account of private sexuality. |
-| `EV-B0169-011` | Matsuri reports Yumeno's recurring fantasies. Ferb says she is used to it and that leaving Yumeno alone for roughly ten minutes normally settles her; Matsuri describes eventual abatement and no interference with band activity/work. Player objects that the current manuscript has advanced zero pages, prompting Yumeno's distress and Coney's comic consolation. | B:P85–98; `KNOW-0598`. Habit and work reports remain speaker-/scope-bounded. Current nonprogress resists a universal harmless/productive reading without disproving every band-work report or establishing permanent inability. |
-| `EV-B0169-012` | The nocturnal represented opening gives Yumeno's stated 1 a.m., printer deadline described as tomorrow morning at ten, and claimed permission from Player/Coney to stay in the women's dorm for creative benefit. Represented Matsuri warns against overusing QOP as material, attributes hidden confusion/tolerance to Ferb/Murasaki and receives only partial repentance before asking why she is angry. | C:P1–23; later corroboration P102; `KNOW-0599`. The missing sleep-onset marker prevents promotion of this rebuke, inner-motive report or repentance to waking history. Actual Coney later confirms permission and its stated rationale, not every night utterance. |
-| `EV-B0169-013` | At the romantic pivot represented Matsuri says Yumeno misses her feelings, expresses jealousy and presses through close-face proximity; Yumeno first calls it good acting, then reacts with uncertainty and excitement. Murasaki and Ferb successively profess love to Yumeno, reversing the earlier spectator's position. | C:P24–63; `KNOW-0600`. Dream-qualified addresses and represented responses, not real private disclosure, confession, kiss, actual pressure encounter or newly validated lasting preference. P24 is not the instant of falling asleep. |
-| `EV-B0169-014` | Kyoko, Ayumu, Sisara, Tasha, Jeda, Tomoe and Rona enter the represented escalation in earlier assigned motifs. From P79 the blue cosmic/star-field accompanies competing selection demands, repeated thieving-cat accusation and Yumeno's paradise conclusion despite inconsistent settings; command pages pause/fade/return toward the morning. | C:P64–94; `KNOW-0601`. Reader/represented-Yumeno access and motif recombination, not actual overnight attendance, a selected lover, cosmic travel, new address, teacher appointment or mutual romance. |
-| `EV-B0169-015` | In the morning frame Coney greets Player, who explains coming from the office to check on Yumeno. He observes her asleep beside a blank manuscript. Coney recalls granting the stay because Yumeno promised greater proximity would improve work, then accepts her happy-looking sleeping face as consolation. | C:P95–103; `KNOW-0602`. Actual observation and attributed permission rationale, not adult access to the dream's confessions, completed work, prior nocturnal eyewitness testimony or an unrestricted dorm/creative-material policy. |
-| `EV-B0169-016` | Player states that it is ten in the morning and calls for Yumeno to wake; she continues sleep-talk about liking everyone before the ending fade. | C:P104–106; `KNOW-0603`. Attempted waking and sleep-talk, not shown waking, reflective reform, finished manuscript, submission, official lateness, printer rejection or reciprocal affection. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0959` | `GENRE_FRAME_TO_FIRST_OBSERVED_CASE` | Actual `EV-B0169-001` A:P9–18 → actual `002` A:P19–30 is the source's movement from genre discussion to a tea exchange. It does not make deadline distress cause Ayumu's service or make the pair's role address a romance. |
-| `EDGE-0960` | `OBSERVED_TEA_TO_BRACKETED_ROLE_APPROPRIATION` | Actual `002` A:P19–24 and Yumeno's ensuing excitement → represented `003` A:P34–45 through A:P31–33. Repeated tea wording supplies recognizable material; demanding/lifelong commands are added fiction, not later actual tea events. |
-| `EDGE-0961` | `REPRESENTED_TEA_TO_ATTRIBUTED_OBSERVER_RECEPTION` | Represented `003` A:P34–45, return P46–48 and Yumeno's P49–51 gloss → actual `004` A:P52–65. Staged reception and explanations, not proven projection physics or automatic full transcript transfer. |
-| `EDGE-0962` | `OBSERVER_ATTENTION_TO_NEXT_ORDINARY_INTERACTION` | `004` late A:P65 → actual `005` A:P67–79 follows Coney's comment that Yumeno found a target. This routes attention, not causation of Tasha/Sisara's cake exchange or Coney's endorsement of its invented roles. |
-| `EDGE-0963` | `CONSIDERATE_SHARING_TO_INVENTED_HIERARCHY` | Actual `005` A:P67–73 and Yumeno's P77–79 response → represented `006` A:P83–95 through P80–82. A material-sharing cue is transformed into feeding/teasing; no actual dominance relationship is inferred. |
-| `EDGE-0964` | `ACTUAL_COUNTERREPLIES_TO_NEXT_DISTINCT_DAYTIME_CASE` | Actual return within `006` A:P101–107 → actual `007` B:P5–16 through the continuing frame B:P0–4. Source presentation order between cases, not identity of their invented scenes or a measured elapsed interval. |
-| `EDGE-0965` | `CAT_PHOTO_TO_BRACKETED_POSSESSIVE_SCENARIO` | Actual `007` B:P6–14 and Yumeno's P16 keyword response → represented `008` B:P20–37 via P17–19. Player's later P48 association supports a bounded mechanism; it is not discovery of actual prior dating/warnings. |
-| `EDGE-0966` | `FANTASY_CORRECTION_TO_BANDMATE_ARRIVAL_FRAME` | Actual reply/explanation segment of `008` B:P43–49 → actual `009` B:P50–55. Conversation proceeds from the dating denial and keyword explanation to Matsuri's report and bandmates' arrival; no invented relation becomes their history. |
-| `EDGE-0967` | `MERE_ARRIVAL_TO_DOUBLE_CONFESSION_FICTION` | Actual `009` B:P51–54 → represented `010` B:P58–76 via P55–57. The preceding content is arrival/question/compound reaction, not real confession or evidence of the romantic aura Yumeno claims. |
-| `EDGE-0968` | `PUBLIC_LABEL_REJECTION_TO_LIMITED_TOLERANCE_AND_COST_CHECK` | Actual return in `010` B:P80–84 → actual `011` B:P85–98. Corrections lead into habit/work reports and Player's present nonprogress observation; the discussion does not certify all fantasies harmless or establish actual romantic orientation. |
-| `EDGE-0969` | `ACTUAL_CONDUCT_BOUNDARY_CONSTRAINS_GENERAL_TOLERANCE_READING` | Actual `006` A:P102–105 → the interpretation of `011` B:P85–95 is a typed evidentiary constraint, not a new physical cause. Tasha's distress/Matsuri's rule prevent habitual tolerance from meaning unlimited consent or no present costs. |
-| `EDGE-0970` | `DAYTIME_NONPROGRESS_TO_REPRESENTED_NIGHT_WORK_SETUP` | Actual `011` B:P95–98 → represented opening of `012` C:P1–23 follows source presentation. Urgency/accommodation context does not certify waking night dialogue, an exact overnight duration or chronology against another chapter. |
-| `EDGE-0971` | `REPRESENTED_REBUKE_TO_FIRST_ROMANTIC_PIVOT` | `012` specifically C:P21–23 → `013` C:P24–63. The answer substitutes jealous desire for the plausible admonition; both remain represented, and P24 is not a proven sleep-entry timestamp. |
-| `EDGE-0972` | `SERVICE_AND_SHARING_MOTIFS_RECOMBINED_AROUND_YUMENO` | The fictional roles in `003` A:P34–45 and `006` A:P83–95 → the Ayumu/Sisara/Tasha passages of `014` C:P66–70. A formal reuse route, not actual actors remembering/performing those events or a transferred dominance bond. |
-| `EDGE-0973` | `CAT_AND_POSSESSION_MOTIFS_RECUR_IN_DREAM_QUALIFIED_ESCALATION` | Represented `008` B:P20–37 → Jeda/Tomoe/Rona passages in `014` C:P71–90. Recognizable kitten/thieving-cat motifs support recombination without actual seduction, mentorship, jealousy or prior warnings. |
-| `EDGE-0974` | `BAND_FANTASY_REVERSES_OBJECT_OF_DESIRE` | Represented `010` B:P58–76 → `013` C:P24–63 is a bounded comparative role route: Matsuri was the confession recipient, whereas Yumeno is now addressed. Not a causal proof of real feelings or a developmental correction in the band. |
-| `EDGE-0975` | `REPRESENTED_CONFESSION_CHAIN_TO_EXPANDED_SELECTION_PRESSURE` | `013` C:P24–63 → `014` C:P64–94 continues the represented escalation. Reused portraits and addresses do not establish actual group attendance, a physical kiss or a selected lover. |
-| `EDGE-0976` | `DREAM_QUALIFIED_TABLEAU_TO_ACTUAL_MORNING_REVEAL` | `014` specifically C:P79–94 → actual `015` C:P95–103 follows cosmic backdrop/pause/white fade and return to the common interior. The reveal qualifies preceding confessions, not a precise sleep onset or factual trip from space. |
-| `EDGE-0977` | `REPRESENTED_LODGING_REPORT_TO_ACTUAL_ATTRIBUTED_CORROBORATION` | `012` specifically Yumeno's C:P3 claim → actual `015` C:P102 Coney's permission/rationale report. Corroboration is limited to that accommodation and stated creative premise; it neither authenticates the night rebuke nor gives Player knowledge of dream content. |
-| `EDGE-0978` | `MORNING_MANUSCRIPT_OBSERVATION_TO_ATTEMPTED_WAKING` | Actual `015` C:P101–103 → actual `016` C:P104–106. Blank manuscript/happy-face consolation are followed by Player's stated time and call; no successful waking, finished work or printer response completes the edge. |
-
-`T7S_B0169_CLOSE-20261012`: sixteen events and twenty segment-qualified source-order, appropriation, information, contrast and formal-reuse edges. No world/thread record is added. The predecessor contains 951 distinct edge IDs but a maximum of 0958; new IDs begin 0959 and preserve those historical gaps. Whole-event numbering does not collapse actual/represented frames, make C:P102 corroboration precede the C:P24 pivot, or impose a calendar sequence on other i-n-g chapters.
-
-## B0170 adult respite, transferred care and the teacher-container disclosure
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, corpus `c20260909-r484`, cumulative source-lock 12.74. [B0170](../02%20Readings/T7S_B0170_DEEP_READING.md) owns the accepted complete chapter reconstruction and interpretation. `A` = episode `612202701`, script `ing3_102027_01.json__b202421651f894cf`, P0–61; `B` = `612202702`, `ing3_102027_02.json__5f6b98d93288967f`, P0–66; `C` = `612202703`, `ing3_102027_03.json__a4653af56c4653d5`, P0–143. All are `document_ref=primary`; P denotes inclusive zero-based native page/log order and dialogue pointers end in `/Pages/N/TextArea/Dialogue`. Native chapter301420, family200270, title アルコール・ラプソディー / EPISODE.3.5-027 and source-order1139–1141 route one bounded case, not its fictional position after B0169 or any other i-n-g chapter.
-
-The actual entering freeze binds committed B0169 head `ebb257c1c2dcf093065b8620078cf105231009ae`, T7S subtree `94eb150d99491f431f84c9d4f78a8b7989cb8813`, prior source-lock12.73 / SHA-256 `68acef94c63f490f6224afa372861556d5a88d379e8dc1b79cfa99c942cde462`, and prospective SHA-256 `5c2478b97b8094b1e2e4a5b483958f0b696c526700fd85f82571816606645ad9`. The immutable metadata plan `8c4de42a9ca263af29df8e1a9e2ece570db6afb910ddb28a41eb1bf2a7c7f347` retains its original B0159/12.62 boundary. Source receipt `5dd668fcd7ea74797a86a401be4b685a142f68723045cf9e3dc430596d25380c` binds all three complete scripts; cumulative integration does not relabel that entering freeze.
-
-Present gathering, participants' earlier-event reports, private disclosure, next-morning recall and the reader's retained knowledge remain separate responsibilities. The shared-car photograph is identified in dialogue, not separately viewed car imagery. Coney's tracking and Player's Rona message are unverified accounts. Matsuri's arcade grievance is an earlier-event report; Murasaki's C:P59 anecdote concerns the present party's drunken Matsuri, not a newly introduced earlier incident. Cleanup, carrying and answered conversation are shown; exact consumption, clinical recovery, home arrival, pupil interiority, medical sobriety, a therapeutic plan and durable growth are not.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0170-001` | Player arrives late and receives Miwako/Matsuri's strict teasing and Mimi's gentler greeting. He reports Coney delayed him. Matsuri names an adult gathering and excludes minors from drinking; Murasaki takes orders at the privately booked shop, and the group toasts their Nanasta work. | A:P2–24; `KNOW-0604`. Earlier Coney interaction and the source-presented age boundary remain attributed, not a new age/identity record, legal ruling or universal drinking policy. Toast/drink wording does not measure intake. |
-| `EV-B0170-002` | Murasaki describes preparation and receives Mimi's praise. Matsuri describes QOP members as like precious little sisters; Murasaki welcomes the sentiment. Miwako admires that bond, receives Mimi/Matsuri's praise of her teaching, then says teaching is also her study and worries the children may see only a teacher rather than family/companions. | A:P25–38; `KNOW-0605`. Actual statements and responses, not literal kinship, new membership or direct testimony about the children's view. Praise and uncertain self-assessment coexist. |
-| `EV-B0170-003` | Miwako asks about Mimi's advice and unit interest. Mimi describes fashion/makeup help and says one partner suffices; Miwako amplifies the ambiguity and Player imagines a romantic relation. Matsuri notices his mistake; Mimi presents a photograph, which Player identifies as a shared rental car, and Mimi explains renting it with friends. | A:P39–60; `KNOW-0606`. Shown correction plus attributed rental explanation, not actual lover, sole ownership, new unit, a demonstrated drive or separately inspected photograph pixels. |
-| `EV-B0170-004` | The group orders named cocktails. Mimi relates the pace to not needing to mind others in the reserved shop; Miwako reports usually worrying about customers' gaze, while Matsuri says she does not. Matsuri reports earlier age checks at an arcade and when buying alcohol, protests and declares she will drink more after Mimi laughs. | B:P1–20; `KNOW-0607`. Different stated dispositions and earlier-event reports, not one shared motive, verified past age checks, new age/legal determination, measured doses or actually heard laughter. |
-| `EV-B0170-005` | Miwako values the adult atmosphere and contrasts it with often teaching at Nanasta. Mimi/Matsuri and Player offer company; Miwako thanks them and asks them to accompany more drinking. Their assent receives Player's explicit request for moderation and the compound reply. | B:P21–38; `KNOW-0608`. Local peer support and a stated restraint boundary, not unlimited hospitality/consent, a new collective identity or evidence that future drinking is harmless. |
-| `EV-B0170-006` | After B's command bracket, Miwako pressures Player to drink/refill. Mimi calls his fear cute, describes a racing heart and asks Miwako for a lap pillow. Matsuri cries, repeats the arcade report and accuses Player of bullying; Miwako blames him, while he says Matsuri was already crying. Player later reports escalation to stronger drinks, hopes for Murasaki's help, receives her shift-end announcement and observes continuing demands. | B:P39–66; C:P1–9; `KNOW-0609`. Current conduct and contested blame coexist with Player's retrospective shochu/tequila report. No measured intake, diagnosis, objective attribution of the tears to Player, completed lap-pillow pose, new romance or actual Murasaki departure. |
-| `EV-B0170-007` | Coney enters after the unidentified introduction, says she enabled tracking of Player's Holocon and requests a drink. Player objects and calls it a crime; Matsuri encourages drinking, Mimi asks Coney to stay, and Player invokes the minor boundary before Coney's response to the invitations. | C:P10–24; `KNOW-0610`. Literal unknown speaker P12 is locally followed by named Coney P13, not a new identity. Tracking mechanics, the legal label, a new age fact and Coney drinking remain unverified/unshown. |
-| `EV-B0170-008` | Player says a message reports Rona left new Bibado snacks at the office and warns the small supply may disappear. Coney reacts and dashes away; her slot clears. Player initially feels helped, then Matsuri/Miwako/Mimi's complaints continue and he retracts that relief. | C:P25–35; `KNOW-0611`. Successful local redirection/removal, not verified Rona action, confirmed message truth, a certified deliberate lie, snack arrival/eating or resolution of the adults' care problem. |
-| `EV-B0170-009` | Murasaki says she cannot keep watching and will handle cleanup. She directs the group to drink water; Mimi/Matsuri respond and Miwako requests more. A cleared-black/restoration bracket follows. | C:P36–44; `KNOW-0612`. Actual continued help counteracts the earlier anticipated escape. Water and a transition do not independently prove recovery, precise elapsed time or the sole cause of the later improvement assessment. |
-| `EV-B0170-010` | Matsuri reports feeling sick and Mimi says they overdid it. Murasaki provisionally judges the two clearer/apparently all right; Miwako remains sleepy. Mimi suggests Player escort her and Matsuri says they cannot do so. Player agrees and asks their plans; Matsuri plans more shop rest and Mimi apologizes to Murasaki. Murasaki says the party supplied a drunken-Matsuri story; Matsuri asks non-relay to Ferb/Yumeno. Player then addresses Miwako about leaving and she responds. | C:P45–64; `KNOW-0613`. Provisional assessment, actual allocation and rest plans, not medical clearance, fulfilled rest duration or disclosure to absent bandmates. Murasaki has not promised silence; Miwako's exact sleep onset/wake interval is not supplied. |
-| `EV-B0170-011` | The shop bracket opens the night street. Player says they are nearly at Miwako's home. He objects when she sits down, receives her tiredness, offers a piggyback, lifts her and continues the exchange. Miwako apologizes; he acknowledges her usual work and says she should sometimes enjoy herself. | C:P65–79; `KNOW-0614`. Text establishes the offer and carry, not a carrying portrait, exact route/address, elapsed journey or arrival inside the home. Her fatigue/apology is not a clinical state or romantic confession. |
-| `EV-B0170-012` | Miwako tells Player she sometimes fears whether she is fit to teach, relies on the teacher position and is a university student playing a teacher. She reports children approaching her with sensei calls, fears having nothing to offer without that container, judges the thought negatively and says she cannot leave the position. | C:P80–90; `KNOW-0615`. Source-established self-account, not independently adjudicated credentials, fraudulent teaching, pupil rejection or direct pupil testimony. Affectionate approaches and role anxiety remain together. |
-| `EV-B0170-013` | Player supports her particular work and distinguishes Miwako-sensei from Miwako-san who teaches. Miwako hesitates about relying on the role; he gives his impression of happy pupils and belief in her contribution. She locally agrees, reflects on others growing up and asks to remain like this a little longer; he assents and she thanks him. | C:P91–108; `KNOW-0616`. Supportive assessment and local reception, not independently proven universal pupil affection, immediate/complete acceptance, therapeutic cure, permanent confidence, kiss or new reciprocal romance. Her request's breadth stays local. |
-| `EV-B0170-014` | After the street's fade/black/return bracket, Player is surprised Miwako does not remember; she acknowledges it and apologizes. Matsuri apologizes and says she remembers little; Mimi greets him in the morning and has an uncertain impression of having caused trouble. Player reassures them and invites another outing. | C:P109–128; `KNOW-0617`. Yesterday references P119/P125 and morning greeting P123 establish the next-morning relation, not the background cut alone. Differentiated reports are not uniform total amnesia, a diagnosed blackout, measured sobriety or a promise of reformed future behavior. |
-| `EV-B0170-015` | Miwako's parenthesized address/question receives Player's replies. His pause makes her infer she said something; he denies it and calls her the usual Miwako-sensei. She shows relief and thanks him, and he answers. | C:P129–139; `KNOW-0618`. Answered aside, not exclusively inner thought. The earlier disclosure remains reader/Player knowledge; the denial does not erase it. No recovered memory, exact whisper volume, others' overhearing or conscious therapeutic plan is established. |
-| `EV-B0170-016` | After Miwako's thanks, Player pauses, minimizes what there is to tell and offers a final acknowledgment of Miwako-san before the ending fade. | C:P140–143; `KNOW-0619`. Local non-repetition and person-directed wording support a bounded discretion reading, not no actual disclosure, perfect motive knowledge, completed integration into her teaching or lasting repair. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0979` | `PEER_ROLE_CONTRAST_TO_PARTNER_SUBJECT_CHANGE` | `EV-B0170-002` specifically Miwako's A:P36–37 teacher account → `003` A:P39–54 follows her change of subject to Mimi. This is presentation/conversation order, not proof anxiety caused the car joke or that pupil distance is objectively true. |
-| `EDGE-0980` | `ATTRIBUTED_PRIVATE_BOOKING_TO_PEER_RESPITE` | `004` B:P8–10 → `005` B:P22–33 connects stated freedom from customer scrutiny with Miwako's appreciation of the adult atmosphere. Different dispositions remain; no universal alcohol/role-relief mechanism or sole motive is inferred. |
-| `EDGE-0981` | `STATED_MODERATION_CONSTRAINS_ESCALATED_DEMANDS` | `005` B:P34–38 → `006` B:P43–65 is a typed contrast between offers/assent with explicit restraint and later refill/comfort pressure. It does not turn invitation into unlimited consent or doses into a diagnosed causal process. |
-| `EDGE-0982` | `EARLIER_REPORTED_GRIEVANCE_TO_PRESENT_REPETITION_AND_CONTESTED_BLAME` | `004` specifically B:P15–18 → `006` B:P51–56. Player identifies repetition and contests who caused crying; neither recurrence nor crying independently verifies the earlier arcade age check. |
-| `EDGE-0983` | `UNRESOLVED_GROUP_DEMANDS_TO_INTRUDER_ENTRANCE_FRAME` | `006` specifically C:P9 → `007` C:P10–24 follows command cue/unidentified introduction/named entrance. This is a new local interruption, not proof of how Coney found the shop or that the tracking claim caused arrival. |
-| `EDGE-0984` | `TRACKING_CLAIM_TO_EXPLICIT_OBJECTION` | Within `007`, Coney's C:P16 claim → Player's P17 objection. The reply establishes reception and disapproval, not independently demonstrated surveillance, jurisdictional crime or a new Nanasta privacy policy. |
-| `EDGE-0985` | `SOURCE_PRESENTED_DRINKING_BOUNDARY_TO_SNACK_REDIRECTION` | `007` C:P18–24 → `008` C:P25–30. Player's minor-boundary objection precedes the snack message and Coney's departure; no Coney consumption, changed age, confirmed Rona action or verified message truth closes this route. |
-| `EDGE-0986` | `REMOVAL_WITH_CONTINUING_DEMANDS_TO_SHOWN_CLEANUP` | `008` specifically C:P31–35 → `009` C:P36–40. Player's initial relief is undone by continuing complaints before Murasaki decides to help; removal of one intruder is not removal of the practical care burden. |
-| `EDGE-0987` | `ANNOUNCED_SHIFT_END_CONSTRAINED_BY_ACTUAL_CONTINUED_HELP` | `006` specifically C:P4–5 → `009` C:P36–40 is an evidentiary countercontrol. Murasaki's actual cleanup prevents Player's escape joke becoming factual abandonment; her announcement does not disappear or become a general standing obligation. |
-| `EDGE-0988` | `WATER_AND_COMMAND_BRACKET_TO_PROVISIONAL_ASSESSMENT` | `009` C:P37–44 → `010` C:P45–48. Source order supports a cleanup/assessment phase, not a measured sobering period, medical clearance or proof that water alone caused improvement. |
-| `EDGE-0989` | `LIMITED_CAPACITY_AND_ESCORT_ALLOCATION_TO_ROUTE_FOLLOWTHROUGH` | `010` C:P50–62 → `011` C:P65–79. Miwako's sleepy condition, Mimi's suggestion, Matsuri's capacity statement and Player's agreement precede the shown street/carry sequence; the destination remains unshown. |
-| `EDGE-0990` | `INITIAL_TEACHER_DISTANCE_ACCOUNT_TO_DEEPER_ROLE_DISCLOSURE` | `002` A:P36–37 → `012` C:P80–90 is a bounded thematic/self-account route from possible teacher distance to the container fear. It does not certify pupil rejection, a credential defect or chronology against earlier teacher chapters. |
-| `EDGE-0991` | `SITTING_AND_FATIGUE_TO_OFFER_AND_LIFT` | Within `011`, C:P69–70 → C:P71–73. Player's explicit offer/lift follows the sitting problem and tiredness. This local action route establishes carrying from text, not portrait posture, home arrival or consent to unrelated intimacy. |
-| `EDGE-0992` | `TEACHER_CONTAINER_DISCLOSURE_TO_PERSONALIZED_REPLY` | `012` C:P80–90 → `013` C:P91–100. Player receives the anxiety and answers with his own evaluation of Miwako's work and pupils; he does not acquire direct pupil testimony or erase her dependence concern. |
-| `EDGE-0993` | `RETAINED_HESITATION_TO_LOCAL_SUPPORTED_REQUEST` | Within `013`, C:P95 and P96–101 → P104–108. Continued reassurance and local assent precede her request to remain supported. No complete acceptance, cure, exclusive bond or durable self-sufficiency is established. |
-| `EDGE-0994` | `STREET_SUPPORT_TO_NEXT_MORNING_RECALL_EXCHANGE` | `013` specifically C:P104–108 → `014` C:P109–128 through pause/fade/black/return. Yesterday references and the greeting qualify the next-morning relation; no exact interval, completed home delivery or measured recovery fills the cut. |
-| `EDGE-0995` | `DIFFERENTIATED_RECALL_TO_ANSWERED_PRIVATE_INQUIRY` | `014` C:P113–128 → `015` C:P129–139. Public apology/unequal recall precede Miwako's addressed question and Player's answers. Parentheses are not exclusively inaccessible interiority; cast-state changes do not prove others heard. |
-| `EDGE-0996` | `SHOWN_DISCLOSURE_CONSTRAINS_MORNING_DENIAL` | `012` C:P80–90 and `013` C:P91–108 → the interpretation of `015` C:P131–139 is a typed epistemic constraint. Reader/Player access prevents the denial meaning no disclosure occurred; no complete memory recovery or therapeutic intention is inferred. |
-| `EDGE-0997` | `EXPOSED_CAR_MISREADING_CONTRASTS_WITH_UNREPEATED_DISCLOSURE` | `003` specifically A:P42–54 → `015` C:P129–139 is a formal comparison of managed knowledge gaps. Correction exposes Player's first mistake; the ending leaves Miwako's vulnerability unrepeated. Neither malicious joking nor universally beneficial withholding is certified. |
-| `EDGE-0998` | `RELIEF_AND_THANKS_TO_FINAL_PERSON_ACKNOWLEDGMENT` | `015` C:P137–139 → `016` C:P140–143. Her local relief/thanks precede Player's minimization and Miwako-san acknowledgment. This supports bounded discretion/person recognition, not retained insight, changed teaching practice or lasting repair. |
-
-`T7S_B0170_CLOSE-20261012`: sixteen events and twenty segment-qualified conversation-order, reply, counterevidence, action, epistemic and formal-comparison edges. New edge IDs0979–0998 follow the actual B0169 maximum0978; the prior971 distinct IDs and their historical gaps remain intact. No world/thread record or whole-event causal cycle is added. A formal/evidentiary route is not a claim that an earlier scene physically caused a later scene; all source-local next-morning links stop short of unshown home delivery, diagnosis and future growth.
-
-## B0171 child-authored family account, contested audience and imperfect care
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, corpus `c20260909-r484`, cumulative source-lock 12.75. [B0171](../02%20Readings/T7S_B0171_DEEP_READING.md) owns complete chapter reconstruction/interpretation. A=`612202801` / `ing3_102028_01.json__20f0ef23e568e135`, P0–63; B=`612202802` / `ing3_102028_02.json__898b37c8a888ad65`, P0–140; C=`612202803` / `ing3_102028_03.json__16ed55e2bdb63afc`, P0–120. All `document_ref=primary`; P is inclusive zero-based native page/log order. Wording pointer `/Pages/N/TextArea/Dialogue`. Native chapter301430/family200280/title Моя семья/EPISODE.3.5-028/source-order1142–1144 supply one local envelope, not fictional order against previous chapters or2043 Main scenes.
-
-Actual entering B0170 head `b35f66227cd489675afe39447019b4d1379e72e2`, T7S subtree `5be100f93a0c06124feea13d4951800d02ee5ecc`, source-lock12.74 SHA `b36b2b3c2ccea721f9e4b52845ca3e56b9ae73fbe76adfd0a0a2bc34da87bf31`; prospective `eb8daabc7451b2c11fcdede5677ffc00d41ff29bfc0278c8e424672e393fb9c1`; evidence receipt `dfcf6dd817bcf2454d9c92b86acf89a3f089d7e244126c1aed1ff7859d6bb8a4`. Immutable plan retains B0159/12.62. Reports, inward wording, actual conduct, declared transitions and essay illustrations are distinct. No new world/thread record, master identity, performed-channel finding or total chronology is added.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0171-001` | Player sighs; Tasha describes07:15, about ten bathroom minutes and two sighs, worries, reports a dorm stay and asks a bowel question. Player gives a gendered objection. Her mimed sighs prompt his explanation of leaving negative thoughts behind; she asks 憂鬱, receives heavy-mood wording, writes an always-heavy generalization and receives correction. She identifies homework. | A:P2–25; `KNOW-0620`. Attributed time/duration/stay, not measured chronology or permanent residence; local inference/correction, not clinical mood diagnosis or endorsement of his gender rule. |
-| `EV-B0171-002` | Coney arrives; Tasha calls seven-am attendance unprecedented in her record, Player reports an ordinary11am habit. Tasha describes donut boxes/tracksuits; Coney names a secret brainbuster and accuses prying. Player denies it and asks her to stop wrestling techniques; Tasha writes a close-friends wrestling-play gloss. | A:P26–43; `KNOW-0621`. Reported habits/room evidence remain attributed. Child's friendly interpretation does not erase actual denial/protest, prove harmlessness, exact maneuver or injury. |
-| `EV-B0171-003` | Tasha names essay material-gathering, expects parents at observation, plans more interviews and leaves for school. Adults fear embarrassment/custodial image; Coney reports the father's Japan enthusiasm/sword possession and proposes showing elite adult competence. | A:P44–63; `KNOW-0622`. Planned visit/reported possession, not actual parental arrival, demonstrated threat, nationality, legal judgment or new institutional duty. |
-| `EV-B0171-004` | Momoka calls Nanasta a black company, repeats lesson complaints and proposes unearned-income study. Susu tells her to attend and reports Musubi's anger. Momoka converts social pressure into feared Musubi flattening; Tasha records it literally. | B:P1–17; `KNOW-0623`. Attributed hyperbole; no independently audited exploitation, Musubi attendance or demonstrated violence. |
-| `EV-B0171-005` | Tasha reports ChaCha's gathering advice. Susu offers a mutual-love-with-Player claim and hug example. Tasha asks meanings; Player interrupts/demands omission and expressly rejects making a nonfact official. Tasha links flattening to mochi pounding. | B:P18–40; `KNOW-0624`. Publicity attempt and factual counterreply, not reciprocal romance, completed hug or independently heard flirtation. |
-| `EV-B0171-006` | Tasha reports teacher-given writing freedom; Player distinguishes appropriate/private information. Susu asks the theme, Player offers his job-visit assumption and Tasha echoes a mistaken word; he corrects it, describes company/image confidentiality and she asks how to write everyone properly. | B:P41–56; `KNOW-0625`. Assumption originates with Player, not an actual job theme. No certified deliberate lie by Tasha; genuine privacy/fact issues do not establish the later performance as true. |
-| `EV-B0171-007` | Player directs a re-interview with Coney and hands an interview permit whose handover means permission/essay access in his local scheme. Tasha welcomes it and goes; Player approves his move. | B:P57–65; `KNOW-0626`. Local permission mechanism and steering, not law, durable Nanasta policy, actual independent interview freedom or verified business data. |
-| `EV-B0171-008` | After the office/black/stage bracket, Coney presents corporate loanword talk as a call. Tasha admires her incomprehension; Player endorses Coney's supposed real competence and says ordinary joking relaxes children. His inner comments admit not understanding and the obvious pretense; he urges the essay to use this. | B:P66–90; `KNOW-0627`. Reader/Player know the admitted pretense; Tasha receives his different gloss. Prop/native Item and stage art do not prove connection, caller, contract, budget or genuine professionalism. |
-| `EV-B0171-009` | ChaCha comes to check Tasha, identifies the farce and is drawn aside by Player. Following a cleared-black bracket, unquoted explanation has been given. She critiques the adults' private notes and shallow redirection, recognizes their job-theme mistake, declines to reveal what Tasha withholds and cites repeated proofreading plus her own-handed effort in unfamiliar language. Player apologizes. | B:P91–121; `KNOW-0628`. Earlier mentoring is reported; exact explanation/overhearing unknown. Tasha's cast persistence before clearing is not knowledge of every aside. |
-| `EV-B0171-010` | Tasha asks ChaCha not to bully the adults while admitting confusion. Adults accept possible embarrassment, restore writing freedom and request discretion from school recipients. Tasha promises a masterpiece but refuses Coney's advance access; ChaCha hints at another theme without fully disclosing it. | B:P122–140; `KNOW-0629`. Shown local correction/limit, not complete understanding, permanent reform or granted finished-paper access. |
-| `EV-B0171-011` | Player says deadline tomorrow. Tasha says unfinished writing no longer matters because parents cannot attend for work; she wanted them to watch. In later common-room discussion, ChaCha attributes the cancellation to Tasha's account and proposes waiting until she settles; Coney agrees/anticipates teacher understanding. | C:P1–21; `KNOW-0630`. Parent schedule/cancellation remain reports; no actual parent conversation, independent work verification or completed teacher accommodation. |
-| `EV-B0171-012` | Player asks ChaCha to help complete the essay in any form, values Tasha's effort and takes responsibility for the audience problem. She points to absent recipients, then conditionally trusts his proposal this time. Classroom transition follows. | C:P22–34; `KNOW-0631`. Assistance/undisclosed plan, not shown composition, blanket mentor endorsement or authorization to ignore all grief/refusal. |
-| `EV-B0171-013` | Teacher opens parent observation/essay presentations, pupils assent. Tasha privately finds her family alone absent, understands parents' busyness and wants them to know her current life. Black-backed portrait isolates the inner account before the entrance cue. | C:P35–43; `KNOW-0632`. Focalized absence, not independently counted roster, physical black classroom or adult hearing of her thoughts. |
-| `EV-B0171-014` | Player/Coney arrive late; pupils assign father/mother labels. Player says they are substitutes but cannot replace the parents. Coney reports Musubi's teacher negotiation. Tasha objects to reading a parents-addressed essay; Coney promises filming/sending. She calls the adults forceful/unfair, then assents as teacher resumes/calls her. | C:P44–64; `KNOW-0633`. Reported negotiation, not new office power or school-identity binding. Labels are not literal kinship/guardianship; eventual assent retains embarrassment/initial objection. |
-| `EV-B0171-015` | Tasha reads the displayed 私の家族 passage: busy parents after Japan arrival, Nanasta after school, idol work, loneliness and kind peers, language learning/shared meals/warmth, father-like Player/mother-like Coney. She includes quarrels/untidiness and values serious concern/perceived sharp work, introducing Japan-formed family to equally loved parents. | C:P65–81; `KNOW-0634`. Her account/valuation, not independently audited biography/business skill or each illustrated peer's testimony. Sepia inserts illustrate without adding simultaneous events/listener knowledge. Remaining essay, grading/submission are unshown. |
-| `EV-B0171-016` | Classroom-to-office bracket precedes adults' exuberant response; Tasha notes having kept it secret. ChaCha explicitly reveals the family theme and parents-addressed affection. Adults express emotion; Coney vows to be a fine mother. | C:P82–95; `KNOW-0635`. Textual reception/role amplification, not heard sobbing, adoption, new mother identity or verified original-parent reception. |
-| `EV-B0171-017` | Player proposes a father hug. Tasha refuses/compares it to scary Yumeno conduct, says attendance was embarrassing, receives surprise explanation/apology and still acknowledges gladness. She thanks them with Russian-script affection, keeps direct explanation secret, thanks ChaCha and receives the mentor's positive local assessment. | C:P96–108; `KNOW-0636`. Thanks and refusals coexist; no completed Tasha hug, broad bodily/privacy consent, nationality, performed fluency, romance or durable loneliness cure. |
-| `EV-B0171-018` | Tasha asks Coney to give the filmed video to parents and announces play with Manon/others before departure. Player asks the phrase's meaning and calls pronunciation too smooth; ChaCha repeats/glosses family love. Coney overreacts/clings, Player protests contact/mucus, ChaCha comments and ending title appears. | C:P109–120; `KNOW-0637`. Recorded-video reference, not verified capture mechanics/footage/delivery/playback/reception. Play is a plan; glossary/fluency judgment are textual, not auditioned. Contact objection remains; no acoustic/motion proof. |
-
-| ID | Edge type | Bounded relation |
-| --- | --- | --- |
-| `EDGE-0999` | `CANDID_OBSERVATION_TO_ADULT_IMAGE_ANXIETY` | `001` A:P22–25 and `002` A:P35–43 → `003` A:P44–58: notes gain a feared school/parent audience. Not proof every note is accurate, every publication permissible or father threat real. |
-| `EDGE-1000` | `PRIVATE_EXPOSURE_TO_DISPUTED_PHYSICAL_COMEDY` | Within `002`, A:P35–37→P38–42. Coney's accusation/named technique and Player's denial/protest constrain Tasha's friendly-play gloss; no measured maneuver/harmlessness. |
-| `EDGE-1001` | `FIGURATIVE_PRESSURE_TO_LITERAL_WORD_TRANSFER` | `004` B:P7–17→`005` B:P35–37. Flattening becomes mochi-pounding inquiry. Local linguistic connection, not Musubi violence or diagnosis of general incapacity. |
-| `EDGE-1002` | `CLAIMED_MUTUAL_ROMANCE_TO_EXPLICIT_NONFACT_REPLY` | Within `005`, B:P25–31→P32–40. Susu's proposed publicity receives Player's factual rejection; publication desire is not reciprocity. |
-| `EDGE-1003` | `PRIVACY_DISCUSSION_TO_ASSUMED_ASSIGNMENT` | `005` B:P34–40→`006` B:P41–56. Writing freedom prompts constraints and Player's job-visit assumption. Legitimacy of privacy concerns does not verify the later staged display. |
-| `EDGE-1004` | `ADULT_IMAGE_PLAN_TO_PERMIT_AND_STAGING` | `003` A:P56–62→`007` B:P59–65→`008` B:P70–88. Prepared interview channels material toward adult convenience. No durable policy or real contract/call. |
-| `EDGE-1005` | `PRIVATE_PRETENSE_CONSTRAINS_PUBLIC_COMPETENCE_GLOSS` | Within `008`, B:P82–83 qualifies P77–88. Player/reader know pretense/incomprehension; Tasha's admiration does not establish knowledge of deception or competence. |
-| `EDGE-1006` | `MENTOR_CHECK_TO_ASIDE_AND_AUTHORSHIP_CHALLENGE` | `008` B:P89–90→`009` B:P91–121. ChaCha encounters the farce; bracketed aside precedes critique. No complete overhearing roster or exact unquoted explanation. |
-| `EDGE-1007` | `OWN_HANDED_LANGUAGE_EFFORT_TO_LOCAL_RELEASE_OF_CONTROL` | `009` B:P118–121→`010` B:P124–129. Mentor distinguishes assistance from adult replacement; apologies/released writing follow. Permanent reform and unrestricted circulation do not follow. |
-| `EDGE-1008` | `CHILD_WITHHOLDING_TO_MENTOR_DISCRETION_AND_REFUSED_ACCESS` | `009` B:P117→`010` B:P130–139. Theme withholding/mentor silence and declined advance reading are distinct limits; no absolute permanent secrecy. |
-| `EDGE-1009` | `EXPECTED_PARENT_AUDIENCE_TO_REPORTED_CANCELLATION` | `003` A:P49→`011` C:P8–20. Her anticipated audience is lost through reported work conflict. Not independent verification of employer, schedule or parental motives. |
-| `EDGE-1010` | `AUDIENCE_LOSS_TO_EFFORT_PRESERVING_ASSISTANCE` | `011` C:P19–21→`012` C:P22–30. Proposed waiting receives completion/audience plan and conditional trust. No shown composition or mandate to override later refusal. |
-| `EDGE-1011` | `PRIVATE_ABSENCE_ACCOUNT_TO_CONTESTED_SUBSTITUTE_ENTRY` | `013` C:P40–43→`014` C:P44–58. Source entrance follows felt absence; visitors do not hear the inner thought or literally replace parents. |
-| `EDGE-1012` | `PARENTS_ADDRESSED_OBJECTION_TO_RECORDING_PROMISE_AND_ASSENT` | Within `014`, C:P55→P56–64. Promise offers a route to original recipients; pressure/objection remains and delivery is not fulfilled. |
-| `EDGE-1013` | `ASSISTED_EFFORT_TO_SHOWN_READING_WITH_UNSHOWN_COMPOSITION` | `012` C:P24–30→`015` C:P65–81. Later reading supports completion-enabling effort without depicting writing or entire paper/submission. |
-| `EDGE-1014` | `IMPERFECT_NOTES_TO_INCLUSIVE_FAMILY_VALUATION` | `001` A:P18–23/`002` A:P35–42→`015` C:P78–81. Quarrels/untidiness remain within affection. Formal comparison, not proof of chronology, perfect interpretation or real corporate ability. |
-| `EDGE-1015` | `ESSAY_ILLUSTRATION_TO_CLASSROOM_REACTION_RETURN` | Within `015`, C:P67–75 sepia background/cast resources→P76–81 classroom return. Illustrative native order, not simultaneous new events, past plot consumption or all depicted peers hearing. |
-| `EDGE-1016` | `FAMILY_PASSAGE_TO_ADULT_RECEPTION_AND_THEME_REVEAL` | `015` C:P75–81→`016` C:P86–95 through bracket. Adults receive the account and ChaCha's explicit theme; no original-parent reception, adoptive status or heard tears. |
-| `EDGE-1017` | `PARENTAL_ROLE_AMPLIFICATION_TO_EXPLICIT_REFUSAL` | `016` C:P95 and `017` C:P96→P97–99. Hug/attendance boundaries qualify familial appreciation; metaphor grants no general contact right. |
-| `EDGE-1018` | `SURPRISE_EXPLANATION_TO_MIXED_GRATEFUL_RECEPTION` | Within `017`, C:P99–101→P102–108. Apology/intention explanation coexist with embarrassment and thanks, not retroactive prior approval or total rejection. |
-| `EDGE-1019` | `OPAQUE_BUSINESS_AUTHORITY_TO_CHILD_CONTROLLED_AFFECTION` | `008` B:P76–88→`017` C:P103–106/`018` C:P112–115. Formal reversal of interpretive control followed by mediation, not audible bilingual mastery or permanent secrecy. |
-| `EDGE-1020` | `RECORDING_PROMISE_TO_LATER_RECORDED_VIDEO_REFERENCE` | `014` C:P56→`018` C:P109. Text preserves intended parent-directed recording/delivery; no footage/capture-mechanics or completed transmission proof fills the gap. |
-| `EDGE-1021` | `AFFECTION_GLOSS_TO_ADULT_OVERREACTION_AND_BODILY_PROTEST` | Within `018`, C:P113–115→P116–119. Family-love explanation precedes comic clinging and Player's objection; no exact motion, acoustic crying or blanket consent. |
-| `EDGE-1022` | `CHILD_FRIENDLY_GLOSS_CONSTRAINED_BY_REPEATED_ADULT_OBJECTION` | `002` A:P41–42→`018` C:P117. Formal boundary comparison preserves Player's protests across comic familiality; not a claim of one chronologically continuous physical incident. |
-
-`T7S_B0171_CLOSE-20261012`: eighteen events and twenty-four segment-qualified order, reply, action, epistemic, evidentiary and formal-comparison edges. IDs0999–1022 extend the actual0998 maximum while preserving prior991 distinct edge IDs and historical gaps. No whole-event causal cycle, new world/thread, global calendar or future outcome is added. No performance/parent reception, entire essay, legal guardianship or durable reform is inferred.
-
-## B0172 assigned exceptionalism, corrected grievance and competitive repair
-
-Witness `T7S_GAME_OFFLINE_JA_R484`, corpus `c20260909-r484`, cumulative source-lock 12.76. [B0172](../02%20Readings/T7S_B0172_DEEP_READING.md) owns full reconstruction/interpretation. A=`612202901` / `ing3_102029_01.json__e04d7db18d8f843e`, P0–89; B=`612202902` / `ing3_102029_02.json__7ead762cd3ccd3dd`, P0–95; C=`612202903` / `ing3_102029_03.json__67c4365b387c1af9`, P0–201. All `document_ref=primary`; P is inclusive zero-based native page/log order; wording pointer `/Pages/N/TextArea/Dialogue`. Chapter301440/family200290/さよならシンデレラガール/EPISODE.3.5-029/source-order1145–1147 supplies one local envelope, not a total fictional calendar.
-
-Original entering B0171 head `53cedcd07550b34b1c2b8e09264936a6be1df51f`, T7S subtree `82263347e4b57bcfc2d0192e9511b9236547a7e8`, source-lock12.75 SHA `fca3a23b0e33e0fd49f6a49d1fa495dfe278a96f9c6d04eb2c5bfd0999cf3057`; prospective `fc466bd1338efdf7cc75ec52893214a1dd13df8db4f965f298c74ad88b01c468`; receipt `9839611683e7b84399d2ce235e67c102dc7b15378adb685a89a36f92b8a88440`. Immutable plan retains B0159/12.62. Reports, inward perceptions, retrospective representation, current private replies, public coda and declared presentation states remain separate.
-
-| ID | Position and factual/causal record | State delta and evidence limit |
-| --- | --- | --- |
-| `EV-B0172-001` | Player reports completed fashion shoot/interviews, asks about the hard morning and receives Sisara's acknowledgment. Hunger/café/expense plans meet Haru/Ei/Tomoe's school-return conversation; menu-cost teasing is explicitly a joke. Player inwardly compares her current laughter with an earlier cold/withdrawn image. | A:P2–42; `KNOW-0638`. Offscreen work/reputed bread/current times are attributed; no pictured shoot, inspected interview, actual five-thousand-yen order/payment or omniscient lasting recovery. |
-| `EV-B0172-002` | An unidentified magazine reader rejects the Cinderella/Seven Sisters successor publicity and calls Sisara an ended person. | A:P43–47; `KNOW-0639`; explicit black/no character/no voice carrier. Reader identity remains unknown; later Mayuka vocabulary permits a rival attribution but does not certify it. |
-| `EV-B0172-003` | Office conversation reports café food/photo, regrets missed participation and proposes later outings. Player presents Nanakore main-model invitation; prestige/breakthrough/streaming are reported. Conditional Nanasta mini-live opportunity prompts peers' excitement. Sisara hesitates, denies a problem, then accepts for her Nanasta companions; Ei plans an email. | A:P48–89; `KNOW-0640`. Reported photo not actually inspected; future outing/email not delivered; no complete roster, verified web listing, broadcast contract or universal industry law. |
-| `EV-B0172-004` | At the venue, Manon's MiKola/anime association is distinguished from the actual work setting. Sisara's distraction receives Haru's illness question/denial; Coney catches up after reported oversleeping. | B:P1–27; `KNOW-0641`. Local fiction reference, not magical occurrence/crossover admission; no diagnosis, exact trip or lasting professional incapacity. |
-| `EV-B0172-005` | Generic158 enters; Sisara recognizes/names Mayuka, former-agency connection becomes explicit, peers report model/event/TV visibility, and Player privately associates the Cinderella background. Mayuka questions the idol role and warns of hurting others as before. | B:P28–43; `KNOW-0642`. Contextual named identity warranted; peer reports not independent career/broadcast audit; inner association not universal peer knowledge or A's unknown-reader identification. |
-| `EV-B0172-006` | Mayuka disparages idols on a fashion stage, asserts current industry adequacy/healthy specialization and declares willingness to meet drastic hypothetical client demands as proper model labor. | B:P46–64; `KNOW-0643`. Contested professional rhetoric, not shown nudity/haircut orders, all-model consensus, world law or validated consent/ethical standard. |
-| `EV-B0172-007` | Ei objects/reclaims the idol label. Sisara asks her to stop because Manon is crying. Mayuka asserts model-wide rejection, calls Sisara ended and threatens to crush her return before fading/departing. | B:P65–79; `KNOW-0644`. Textual distress, not actually heard sobbing; threat not carried out; generic imagery/claimed consensus not all models' stance. |
-| `EV-B0172-008` | After the threat, peers are unsure what it entails. Ei asks about the past, Player intervenes, and Sisara explicitly allows discussion, describing changed Mayuka and her own earlier self-focus. | B:P80–95; `KNOW-0645`. A local disclosure-permission boundary; self-blame is her current premise, not final adjudicated cause or blanket permission for public exposure. |
-| `EV-B0172-009` | Retrospective presentation shows unnamed models pressuring Sisara and Mayuka defending/encouraging her. Generic158 repeats in separate slots/roles. | C:P0–9; `KNOW-0646`; empty BackGround{}, not explicitly black. Framed past account, not an independent archive or source for collapsing Mayuka with ModelsA–D. |
-| `EV-B0172-010` | Sepia venue presentation frames Sisara/Mayuka anticipating a coming shared booking and Mayuka's support. Fade/empty bracket restores office002 with present Sisara/Coney. | C:P10–19; `KNOW-0647`. Earlier hope within retrospective frame; no exact global date, fulfilled old booking, present simultaneous event or proved travel interval. |
-| `EV-B0172-011` | Present Sisara calls the earlier departure flight rather than retirement. She reports contest-triggered agency redirection toward an idol successor path, colleagues uninformed by her understanding, uncertain wishes/relations and no usable confidant. She left without telling Mayuka and reports the canceled Mayuka booking as a consequence. | C:P20–39; `KNOW-0648`. Attributed constrained-choice/booking account, not complete contract audit or final motive adjudication. Later correction revises the inferred grievance rather than erasing reported loss. |
-| `EV-B0172-012` | Sisara apologizes for the account, reaffirms the present Nanakore choice for Nanasta and asks for Manon to be told; she says she must speak to Mayuka. | C:P40–45; `KNOW-0649`. Intended conversation and relay, not fulfilled delivery/all-peer historical knowledge, full old-agency restitution or outcome already resolved. |
-| `EV-B0172-013` | Show setting133 holds excitement, Tomoe's anxiety and unnamed girls' doubts about idol participation. Manon wants support; Coney asks for Sisara to face the past herself. Haru pauses on flight language then trusts Sisara; Tomoe objects to leaving her with threats. Coney expects a reliable watcher. | C:P46–88; `KNOW-0650`–`0651`. No census, literal death, new identified Haru biography, guaranteed safety, full hidden surveillance or universally shared care strategy. |
-| `EV-B0172-014` | Backstage079 holds Sisara's acknowledgment/apology and Mayuka's fear of renewed betrayal and one-glass-shoe competition. Formal136_05 Sisara is presented. | C:P89–102; `KNOW-0652`. Private current exchange; glass-shoe scarcity is her metaphor, not an independently verified number of industry places or Player-heard dialogue. |
-| `EV-B0172-015` | Sisara forbids devaluing friends, values shared worry/laughter/stage work and Mayuka's own effort, contrasts earlier carried childhood with a presently chosen path and claims responsibility. She offers to take any harassment herself while forbidding harm to peers. | C:P103–131, especially128–129; `KNOW-0653`. Defended labor and protective intention coexist with broad self-punishment; no actual harassment, endorsement of unlimited endurance or complete autonomy/safeguarding. |
-| `EV-B0172-016` | Mayuka denies booking loss as the grievance, says she knew its dependency on Sisara, and identifies admiration and abandoned companionship as the hurt. | C:P133–145; `KNOW-0654`. Explicit correction of Sisara's inferred motive; Mayuka self-account, not audited full motive/contract, denial of all loss or erasure of earlier threats. |
-| `EV-B0172-017` | Sisara says Mayuka is not at fault, answers the idealized special-person image and claims an enjoyable found path. Mayuka leaves, allows that she relied on Sisara and vows not to lose; Sisara reciprocates. | C:P147–165; `KNOW-0655`. Asymmetrical partial repair/competition, not explicit complete forgiveness, lasting friendship, partnership, Nanasta membership or romance. |
-| `EV-B0172-018` | Show setting returns before Player asks whether she conveyed the message. Sisara reports incomplete resolution/some relief and hopes Mayuka is lighter. Peers arrive and promise live support; Sisara welcomes reliance/enjoyment. Player inwardly narrates her straight runway walk. | C:P166–189; `KNOW-0656`. Post-conversation support compatible with Coney expectation, not proved eavesdropping; textually represented walking, not observed gait/choreography or full upcoming roster. |
-| `EV-B0172-019` | Fade bracket gives explicit black191–193/ordinary136_01 reflective past/future wording, then restores stage133. Generic audience girls compare model/idol expressions, value cool/cute contrast and intend to support Nanasta. | C:P190–197; `KNOW-0657`. Limited live-occurrence inference from context/comments; reflection not certified audience-heard speech/actual wardrobe change; no individual conversion proof, set list, technical performance or later attendance. |
-| `EV-B0172-020` | Mayuka's stage-side aside values Sisara's face; formal136_05_03 returns with Sisara's inward future-step wording and the final fade. | C:P198–201; `KNOW-0657`. Private approval and inner futurity, not Sisara hearing Mayuka, a complete threat retraction, permanent cure or performed sound/motion. |
-
-| ID | Relation kind | Directed endpoints and qualification |
-| --- | --- | --- |
-| `EDGE-1023` | `REPORTED_WORK_TO_SHARED_COMPANIONSHIP` | Within `001`, A:P2–15→P16–42; completed-work report and hunger support a shared café possibility. Actual shoot/interview/order/payment remain offscreen or unshown. |
-| `EDGE-1024` | `CURRENT_LAUGHTER_TO_PRIVATE_REASSESSMENT` | Within `001`, A:P16–36→P37–38; Player's comparison, not omniscient sustained recovery, independent age evidence or all-peer judgment. |
-| `EDGE-1025` | `REPRESENTED_PUBLICITY_TO_UNIDENTIFIED_HOSTILITY` | `002` A:P43–47; magazine successor/Cinderella language receives unknown-reader refusal. Not a certified Mayuka identity or objective endorsement of the publicity. |
-| `EDGE-1026` | `MODEL_INVITATION_TO_CONDITIONAL_PEER_STAGE` | `003` A:P59–89; main-model offer makes a Nanasta mini-live possible and helps explain assent. No complete roster, email delivery or performed stage follows yet. |
-| `EDGE-1027` | `HESITATION_TO_REPEATED_DENIAL` | `003` A:P71–79→`004` B:P10–27; unease precedes denial/renewed distraction. No clinical cause, exact interval or complete access to inward motive. |
-| `EDGE-1028` | `FORMER_AGENCY_RECOGNITION_TO_PAST_THREAT` | `005` B:P28–43; named encounter raises prior departure/harm. Context identifies Mayuka locally without resolving A's anonymous reader or auditing her career. |
-| `EDGE-1029` | `PROFESSIONAL_COMPLIANCE_TO_IDOL_DEVALUATION` | `006` B:P46–64; Mayuka makes obedience/industry specialization a rhetorical exclusion. Not author-endorsed world law or actually imposed nakedness/haircut. |
-| `EDGE-1030` | `DEVALUED_LABEL_TO_EXPLICIT_PEER_DEFENSE` | `006`→`007` B:P65–73; Ei takes the idol category and objects. Local opposition, not full institutional reform or all companions' identical view. |
-| `EDGE-1031` | `REPORTED_CHILD_DISTRESS_TO_DEESCALATION` | Within `007`, B:P65–73→P74–79; Sisara restrains conflict because Manon is crying. Textual account, not heard sobs, verified protection or disappearance of threat. |
-| `EDGE-1032` | `PUBLIC_THREAT_TO_PERMITTED_HISTORICAL_ACCOUNT` | `007`→`008`, B:P80–95; questioning is checked before Sisara permits discussion. Not blanket audience entitlement or unqualified exposure. |
-| `EDGE-1033` | `CURRENT_ACCOUNT_TO_FRAMED_PRIOR_ALLIANCE` | `008`→`009`, C:P0–9; earlier model pressure/Mayuka defense is represented within the telling. Generic158/empty backgrounds do not establish an independent archive. |
-| `EDGE-1034` | `PRIOR_ENCOURAGEMENT_TO_SHARED_BOOKING_HOPE` | `009`→`010`, C:P10–17; sepia venue marks earlier anticipation. No exact global date, actual completed old appearance or present simultaneous promise. |
-| `EDGE-1035` | `CONTEST_RESULT_TO_REPORTED_IMPOSED_REDIRECTION` | Within `011`, C:P20–33; agency chooses an idol-successor destination in Sisara's account. Not a complete contract record or legal/institutional adjudication. |
-| `EDGE-1036` | `UNUSABLE_COUNSEL_AND_UNCERTAINTY_TO_FLIGHT_ACCOUNT` | Within `011`, C:P26–39; Sisara links uncertain wishes/relations/no confidant with departure. Attributed explanation, not proof courage alone would solve the constraint. |
-| `EDGE-1037` | `DEPARTURE_TO_BOOKING_LOSS_AND_MISTAKEN_GRIEVANCE` | `011` C:P34–39→`014`–`015`; loss/untold departure motivate Sisara's guilt model. Reported loss remains; presumed central motive is later corrected by `016`. |
-| `EDGE-1038` | `VALUED_CURRENT_PEERS_TO_RENEWED_CHOSEN_STAGE` | `003` A:P80–89 and `012` C:P40–45→`015` C:P103–131; shared work supplies an articulated reason. Not complete independence or rejection of modeling. |
-| `EDGE-1039` | `THREATENED_PAST_TO_CONTESTED_SUPPORTIVE_DISTANCE` | `012`→`013`, C:P67–86; Coney's self-answer strategy meets Tomoe's safety objection and qualified watcher expectation. No full surveillance/hearing guarantee. |
-| `EDGE-1040` | `INTENDED_CONVERSATION_TO_PRIVATE_APOLOGY` | `012` C:P45→`014` C:P89–102; Sisara addresses Mayuka directly. No automatic transfer of private dialogue to Player, companions or public. |
-| `EDGE-1041` | `SINGLE_SHOE_COMPETITION_TO_SHARED_LABOR_ANSWER` | `014`→`015`; Sisara answers carried exceptionalism with peer work/current reasons. A local argument, not disproved material scarcity or a universal industry resolution. |
-| `EDGE-1042` | `PEER_PROTECTION_TO_SELF_DIRECTED_HARASSMENT_OFFER` | Within `015`, C:P103–129; defended companions coexist with willingness to bear any harassment. Protective intent/self-punishment tension, not endorsed unlimited consent or actual attack. |
-| `EDGE-1043` | `INFERRED_MOTIVE_TO_EXPLICIT_CORRECTION` | `011`/ `015`→`016` C:P133–145; Mayuka denies booking loss as grievance and names admiration/lost companionship. Correction does not erase reported cancellation or exhaust all motives. |
-| `EDGE-1044` | `IDEALIZED_ADMIRATION_TO_ABANDONMENT_GRIEVANCE` | Within `016`, C:P136–145; Mayuka's self-account links reliance with missing shared counsel/path. Not retroactive innocence, all-party knowledge or romantic confession. |
-| `EDGE-1045` | `CORRECTED_RECOGNITION_TO_COMPETITIVE_PARTING` | `016`→`017` C:P147–165; acknowledgment/admitted reliance lead to reciprocal won't-lose commitments. Partial repair, not complete forgiveness or permanent friendship. |
-| `EDGE-1046` | `PARTIAL_RELIEF_TO_PEER_RELIANCE_AND_RUNWAY_RETURN` | `017`→`018` C:P170–189; incomplete report and companions' support accompany narrated straight walking. No complete overhearing, actual gait or clinical recovery. |
-| `EDGE-1047` | `PLANNED_LIVE_TO_CONTEXTUAL_PUBLIC_RECEPTION` | `003`/ `018`→`019` C:P195–197; expression comparison supports limited occurrence inference. No set/roster/technical quality, identified individual conversion or later attendance. |
-| `EDGE-1048` | `PRIVATE_APPROVAL_AND_REFLECTION_TO_OPEN_FUTURITY` | `019`→`020` C:P198–201; Mayuka's aside and Sisara's inner step join the coda without shared hearing. No threat-wide retraction, permanent cure or mature release. |
-
-The26 new edge IDs follow actual prior maximum1022 while retaining all seven historical gaps. No WORLD/THREAD record, total i-n-g calendar, unrelated historical revision or prediction verdict is created.
+B0234distinguishes presentation order from story time: the first7documents progress from search to live eve, the after-party reports an elided live, and the final other-side returns to live day and an earlier school recollection. Costume recovery/default-blame correction are current answers, not OPEN theft claims.
+
+B0235has three independent birthday dates/years left unspecified. Its nine new edges are document-local text/cut sequences; no edge joins the parties or claims later execution of a pledge. The three declared inline-loop contents and all27available voice cues remain unreviewed as performance.
+
+B0236adds twelve independent whole Birthday documents in catalog732-743. Its26new chronology edges are document-local text/cut sequences; none joins the parties or turns a wish, offered invitation or costume gift into an observed future outcome. All176current voice cues remain unheard, eleven declared loop contents unresolved and runtime unobserved; Nicole has no InlineMovie reference in this source.
+
+B0237 adds twelve independent Birthday documents in catalog744-755. Twenty-four new edges are document-local sequence; one retains Murasaki's source-local previous-day Ferb report, with exact annual-instance identity and wider chronology unresolved. No earlier case freeze is rewritten. All166voices remain unheard, twelve loop contents unresolved and runtime unobserved.
+
+B0238 adds twelve whole Birthday portfolios/catalog756-767.44factual facets add21checked disjoint sequence links,10graphic-component dependencies and1Rui-attributed recollection of earlier grand birthdays without equating annual instances. All263voices remain unheard,12actual movie contents narrowly unresolved and runtime unobserved. Every older freeze and chronology qualification remains.
+
+B0239 adds final nine whole Birthday portfolios/catalog768-776.48factual facets add27checked disjoint document-local sequence links and7graphic-component inclusions; no common party/year or exact Main placement.169voices remain unheard,10actual movie contents unresolved and runtime unobserved. Six Kajika literal-space voice fields remain exact. Every original freeze and earlier chronology qualification remains.
+
+B0240 adds two whole Event portfolios/catalog788-789.16factual facets add14document-sequence links and1particular same-meal continuation, with no exact gap/year/Main placement.140native voice references accounted;139availableWAVs unheard and one exact non-dialogue ending title unresolved. Both original freezes, actual failure/probe and earlier chronology qualifications remain.
+
+B0241 adds two independent whole Event portfolios/catalog790-791.29factual facets and27within-document order links; first NewYear choice facet retains two alternatives, no cross-document chronology edge.306named voice references accounted;304availableWAVs unheard and2exact command-only endings unresolved. Original freezes, actual failures/recovery and all earlier chronology qualifications remain.
+
+B0242 adds complete3chapter Event family200240/catalog792-794.26factualfacets and25sequence links (23withinchapter,2nativechapterorder); noexactelapsedtime/Maininsertion orfinallyrics/live.144namedvoice references accounted;143availableWAVsunheard and1exactcommandendingunresolved. Originalfreezes andall earlierqualifications retained.
+
+B0243 adds82factual facets and79order links:67within-document and12within-family chapter links, with no cross-family EDGE. Reports, disputed intention and conditional future care retain their sources. All original freezes, older seven edge-ID gaps and actual audio/static limits remain.
+
+B0244 adds66factual facets and63order links:52within-document and11within-family chapter links; no cross-family EDGE. Selected self-accounts, attributed motives, nested testimony, private inference and future offers/remedies retain their sources. Earlier seven edge-ID gaps and all original modality/chronology limits remain.
+
+B0245 adds65factual facets and63order links:50within-document,12within-family and one source-explicit front/back camp continuation. No other cross-family edge or automatic presentation-to-cause inference. Reports, disputed appraisal, nested testimony, qualified permission and proposed live retain their sources. All seven prior edge-ID gaps and original modality/chronology limits remain.
+
+B0246 adds61factual facets and58order links:46within-document and12within-family. No cross-family time/cause edge or automatic presentation-to-cause inference. Reports, authored fantasies, unfinished choices and objections retain their source frames. All seven older edge-ID gaps and chronology/modality limits remain.
+
+B0247 adds61factual facets and58order links:50within-document and8within-family. No cross-familytime/cause edge or automaticpresentation-to-cause inference. Reports,localalias,authoredfantasy,explicitboundaries,unfinishedproposals andsleepdenial retain sourceframes. Allsevenolderedge-IDgaps and chronology/modalitylimits remain.
+
+B0248 adds83factual facets and80order links:68within-document and12within-family. No cross-familytime/cause edge or automaticpresentation-to-cause inference. Reports,privateinterpretations,hypotheticals,explicitboundaries,themechoice,unfinishedacts andpreparationclosure retain sourceframes. Allsevenolderedge-IDgaps and chronology/modalitylimits remain.
+
+B0249 adds56factual facets and53order links:49within-document and4within-family. No cross-familytime/cause edge or automaticpresentation-to-cause inference. Reports,private thought,hypothetical advice,local refusal,unfinished futures and unresolved bodily outcomes retain sourceframes. Allsevenolderedge-IDgaps and chronology/modalitylimits remain.
+
+B0250 adds43 factual facets and40 order links:38 within-document and2 within-family. No cross-family time/cause edge or automatic presentation-to-cause inference. Screen address, reported permission, uncertainty, refusal and unfinished futures retain source frames. All seven older edge-ID gaps and chronology/modality limits remain.
+
+B0251 adds71factualfacets and68typedlinks:62within-document presentation,one opening/closing-framing-facetindex and5within-familychapterlinks. The framing index is not event chronology;no cross-familytime/cause edge or automatic presentation-to-cause inference. Separate contributors,reports,unmatched referents,gradedconsent and futureactsretain sourceframes. Allsevenolderedge-IDgaps andchronology/modalitylimits remain.
+
+B0252 adds38factualfacets and35within-documentpresentationlinks. No automatic cause or cross-familytime/cause edge follows. Interested interpretations,privacydenial,correctedwelcome,namedgamecontributions and futureacts retain holders/sourceframes. Allsevenolderedge-IDgaps andchronology/modalitylimits remain.
+
+B0253 adds56factualfacets and55presentationlinks:50within-document plus5original six-chapter presentation links. These do not establish automatic cause,absolute chronology or Main insertion. Shared attention strategy retains different underlying grievances and unequal audiences; announced/agreed/reported/future/completed acts remain distinct. Allsevenolderedge-IDgaps andchronology/modalitylimits remain.
+
+B0254 adds48factualfacets and47presentationlinks:42within-document plus5originalsix-chapter links. No automaticcause/absolutecalendar/Main insertion. Practicalcare,pressure,substituteddesire and privatecoordination remain differentiated;generalcompletion isqualified by deferredshoot and proposedrepeatweek. All7olderedge-IDgaps andchronology/modalitylimits remain.
+
+B0255 adds45 factual facets and44 presentation links:39 within-document plus5 original six-chapter links. Three private propositions,care/interference and distributed shared-unit authorship remain distinct. Work recovery does not clear the false head premise or supply Player with its origin. All7older edge-ID gaps and chronology/modality limits remain.
+
+B0256 adds35 factual facets and34 presentation links:29 within-document plus5 original six-chapter links. Five contests distinguish locally demonstrated skill,knowledge,judgment and social recognition. Explicit friend/family-like acknowledgment coexists with the official KARAKURI win and disputed ruling;Ume renews rivalry. All7older edge-ID gaps and chronology/modality limits remain.
+
+B0257 adds43 factual facets and42 presentation links:37 within-document plus5 original six-chapter links. Rehearsal and wrong-school welcome lead through failed mediation to a four-person joint live and publicly declared local feud end; Matsuri leadership acceptance remains unestablished and casting is reported failed. All7older edge-ID gaps and chronology/modality limits remain.
+
+B0258 adds59 factual facets and58 presentation links:53 within-document plus5 original six-chapter links. The sisters learn and play the intro while4U supplies the continuation behind the scenes. The final flashback discloses the earlier plan without revising prior known-then exits;the temporary project announces its local ending. Public disclosure,address transfer,email and the upcoming4Ulive remain unshown. All7older edge-ID gaps and chronology/modality limits remain.
+
+B0259 adds the six-case NM-EVENT-200610 family: Christmas preparation conflict, selective hobby-tour uptake, exposed limits of recruitment, an unintended ritual-linked reversal, and a final decision to defer restoration while redistributing preparation work. Its 49 factual facets are ordered separately from the bounded causal arguments. Open gifts, purchases, travel, tournament, manuscript, restoration and party outcomes remain distinguished from shown events, reports and commitments. Selected still observations are recorded at their actual scope; performed voice and continuous runtime remain pending.
+
+<!-- T7S STORY CAUSAL STATE COMPONENT ROUTES -->
+
+The complete current story ledger is the manifest-bound logical prefix plus every ordered component payload. This wrapper alone is not the complete ledger. All original heading addresses route below.
+
+<a id="current-event-records"></a>
+
+[Current event records](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#current-event-records)
+
+<a id="first-2034-non-main-i-n-g-portfolio-tranche"></a>
+
+[First 2034 non-Main i-n-g portfolio tranche](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#first-2034-non-main-i-n-g-portfolio-tranche)
+
+<a id="current-world-state-records"></a>
+
+[Current world-state records](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#current-world-state-records)
+
+<a id="current-thread-records"></a>
+
+[Current thread records](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#current-thread-records)
+
+<a id="current-chronology-and-dependency-edges"></a>
+
+[Current chronology and dependency edges](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#current-chronology-and-dependency-edges)
+
+<a id="closeout-and-consistency"></a>
+
+[Closeout and consistency](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#closeout-and-consistency)
+
+<a id="b0100-bounded-i-n-g-state-addition"></a>
+
+[B0100 bounded i-n-g state addition](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0100-bounded-i-n-g-state-addition)
+
+<a id="b0101-bounded-i-n-g-state-addition"></a>
+
+[B0101 bounded i-n-g state addition](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0101-bounded-i-n-g-state-addition)
+
+<a id="b0102-bounded-i-n-g-state-addition"></a>
+
+[B0102 bounded i-n-g state addition](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0102-bounded-i-n-g-state-addition)
+
+<a id="b0103-nightmare-and-knowledge-boundary-addition"></a>
+
+[B0103 nightmare and knowledge-boundary addition](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0103-nightmare-and-knowledge-boundary-addition)
+
+<a id="b0104-manuscript-access-and-chosen-conversation-addition"></a>
+
+[B0104 manuscript access and chosen conversation addition](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0104-manuscript-access-and-chosen-conversation-addition)
+
+<a id="b0105-self-denial-scale-and-care-addition"></a>
+
+[B0105 self-denial, scale and care addition](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0105-self-denial-scale-and-care-addition)
+
+<a id="b0106-off-day-labor-public-address-and-rumor-addition"></a>
+
+[B0106 off-day labor, public address and rumor addition](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0106-off-day-labor-public-address-and-rumor-addition)
+
+<a id="b0107-musubi-consent-craft-and-uncertain-self-addition"></a>
+
+[B0107 Musubi consent, craft and uncertain self addition](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0107-musubi-consent-craft-and-uncertain-self-addition)
+
+<a id="b0108-rona-solo-attempt-safety-dilemma-and-incomplete-performance-addition"></a>
+
+[B0108 Rona solo attempt, safety dilemma and incomplete performance addition](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0108-rona-solo-attempt-safety-dilemma-and-incomplete-performance-addition)
+
+<a id="b0109-hime-illness-competitive-care-and-reversible-sister-roles-addition"></a>
+
+[B0109 Hime illness, competitive care and reversible sister roles addition](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0109-hime-illness-competitive-care-and-reversible-sister-roles-addition)
+
+<a id="b0110-momoka-documentary-portrait-and-production-boundary-addition"></a>
+
+[B0110 Momoka documentary portrait and production boundary addition](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0110-momoka-documentary-portrait-and-production-boundary-addition)
+
+<a id="b0111-sumire-alternative-path-and-present-specialness-addition"></a>
+
+[B0111 Sumire alternative path and present specialness addition](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0111-sumire-alternative-path-and-present-specialness-addition)
+
+<a id="b0112-sui-food-rule-victory-publicity-and-hime-labor-addition"></a>
+
+[B0112 Sui food rule, victory publicity and Hime labor addition](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0112-sui-food-rule-victory-publicity-and-hime-labor-addition)
+
+<a id="b0113-shizuka-at-the-fish-shop-and-the-unequal-household-exchange"></a>
+
+[B0113 Shizuka at the fish shop and the unequal household exchange](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0113-shizuka-at-the-fish-shop-and-the-unequal-household-exchange)
+
+<a id="b0114-suss-study-camp-rest-boundary-and-unconsulted-reward"></a>
+
+[B0114 Suss study camp, rest boundary and unconsulted reward](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0114-suss-study-camp-rest-boundary-and-unconsulted-reward)
+
+<a id="b0115-sawara-ability-preference-and-collaborative-fit"></a>
+
+[B0115 Sawara ability, preference and collaborative fit](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0115-sawara-ability-preference-and-collaborative-fit)
+
+<a id="b0116-kajikas-framed-space-trial-and-unequal-retrospective-consent"></a>
+
+[B0116 Kajika's framed space trial and unequal retrospective consent](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0116-kajikas-framed-space-trial-and-unequal-retrospective-consent)
+
+<a id="b0117-shinju-child-show-performance-and-particular-play"></a>
+
+[B0117 Shinju child-show performance and particular play](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0117-shinju-child-show-performance-and-particular-play)
+
+<a id="b0118-tomoes-protective-bridge-shared-lead-and-bodily-limit"></a>
+
+[B0118 Tomoe's protective bridge, shared lead and bodily limit](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0118-tomoes-protective-bridge-shared-lead-and-bodily-limit)
+
+<a id="b0119-four-middle-school-performers-and-a-nearer-center"></a>
+
+[B0119 four middle-school performers and a nearer center](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0119-four-middle-school-performers-and-a-nearer-center)
+
+<a id="b0120-ayumus-formal-service-lesson-and-café-context-mismatch"></a>
+
+[B0120 Ayumu's formal service lesson and café-context mismatch](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0120-ayumus-formal-service-lesson-and-café-context-mismatch)
+
+<a id="b0121-kyokos-horror-offer-rehearsal-and-bounded-broadcast-report"></a>
+
+[B0121 Kyoko's horror offer, rehearsal and bounded broadcast report](T7S_STORY_CAUSAL_STATE_COMPONENT_001.md#b0121-kyokos-horror-offer-rehearsal-and-bounded-broadcast-report)
+
+<a id="b0122-honokas-selected-role-exercise-and-peer-boundary"></a>
+
+[B0122 Honoka's selected role exercise and peer boundary](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0122-honokas-selected-role-exercise-and-peer-boundary)
+
+<a id="b0123-renas-love-letter-capacity-decision-and-private-reply"></a>
+
+[B0123 Rena's love letter, capacity decision and private reply](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0123-renas-love-letter-capacity-decision-and-private-reply)
+
+<a id="b0124-mimis-cover-hidden-load-and-shared-risk-limit"></a>
+
+[B0124 Mimi's cover, hidden load and shared-risk limit](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0124-mimis-cover-hidden-load-and-shared-risk-limit)
+
+<a id="b0125-ferbs-injury-unoptimized-peer-time-and-unfinished-commission"></a>
+
+[B0125 Ferb's injury, unoptimized peer time and unfinished commission](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0125-ferbs-injury-unoptimized-peer-time-and-unfinished-commission)
+
+<a id="b0126-false-death-premise-unsafe-tests-and-bounded-correction"></a>
+
+[B0126 false death premise, unsafe tests and bounded correction](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0126-false-death-premise-unsafe-tests-and-bounded-correction)
+
+<a id="b0127-mius-undisclosed-idol-work-and-two-valued-memberships"></a>
+
+[B0127 Miu's undisclosed idol work and two valued memberships](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0127-mius-undisclosed-idol-work-and-two-valued-memberships)
+
+<a id="b0128-monakas-school-tour-under-a-mistaken-acting-requirement"></a>
+
+[B0128 Monaka's school tour under a mistaken acting requirement](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0128-monakas-school-tour-under-a-mistaken-acting-requirement)
+
+<a id="b0129-eis-one-day-shrine-show-and-unanticipated-media-audience"></a>
+
+[B0129 Ei's one-day shrine show and unanticipated media audience](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0129-eis-one-day-shrine-show-and-unanticipated-media-audience)
+
+<a id="b0130-manons-magiko-outing-queue-risk-and-staged-inclusion"></a>
+
+[B0130 Manon's Magiko outing, queue risk and staged inclusion](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0130-manons-magiko-outing-queue-risk-and-staged-inclusion)
+
+<a id="b0131-yumenos-changed-memory-two-accidents-and-unresolved-boundary"></a>
+
+[B0131 Yumeno's changed memory, two accidents and unresolved boundary](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0131-yumenos-changed-memory-two-accidents-and-unresolved-boundary)
+
+<a id="b0132-miwakos-guided-festival-outing-and-separate-stage-offer"></a>
+
+[B0132 Miwako's guided festival outing and separate-stage offer](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0132-miwakos-guided-festival-outing-and-separate-stage-offer)
+
+<a id="b0133-tashas-adult-model-aspiration-and-repaired-listening"></a>
+
+[B0133 Tasha's adult-model aspiration and repaired listening](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0133-tashas-adult-model-aspiration-and-repaired-listening)
+
+<a id="b0134-shisaras-chosen-weak-task-experiment-with-tomoe"></a>
+
+[B0134 Shisara's chosen weak-task experiment with Tomoe](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0134-shisaras-chosen-weak-task-experiment-with-tomoe)
+
+<a id="b0135-jedahs-bon-dance-difficulty-and-reciprocal-teaching"></a>
+
+[B0135 Jedah's bon-dance difficulty and reciprocal teaching](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0135-jedahs-bon-dance-difficulty-and-reciprocal-teaching)
+
+<a id="b0136-a-real-watcher-within-an-imagined-organization-mission"></a>
+
+[B0136 a real watcher within an imagined organization mission](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0136-a-real-watcher-within-an-imagined-organization-mission)
+
+<a id="b0137-rishuris-internship-three-month-interval-and-chosen-return"></a>
+
+[B0137 Rishuri's internship, three-month interval and chosen return](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0137-rishuris-internship-three-month-interval-and-chosen-return)
+
+<a id="b0138-saoris-smile-boundary-and-the-childs-chosen-timing"></a>
+
+[B0138 Saori's smile boundary and the child's chosen timing](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0138-saoris-smile-boundary-and-the-childs-chosen-timing)
+
+<a id="b0139-shirayukis-one-live-quartet-and-hidden-older-peer-care"></a>
+
+[B0139 Shirayuki's one-live quartet and hidden older-peer care](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0139-shirayukis-one-live-quartet-and-hidden-older-peer-care)
+
+<a id="b0140-murasakis-school-festival-cover-and-contested-miss-purple"></a>
+
+[B0140 Murasaki's school-festival cover and contested `Miss Purple`](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0140-murasakis-school-festival-cover-and-contested-miss-purple)
+
+<a id="b0141-makotos-divided-attention-sumires-correction-and-reciprocal-gift"></a>
+
+[B0141 Makoto's divided attention, Sumire's correction and reciprocal gift](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0141-makotos-divided-attention-sumires-correction-and-reciprocal-gift)
+
+<a id="b0142-kazumis-chosen-bar-work-and-reciprocal-unfamiliarity"></a>
+
+[B0142 Kazumi's chosen bar work and reciprocal unfamiliarity](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0142-kazumis-chosen-bar-work-and-reciprocal-unfamiliarity)
+
+<a id="b0143-xiaos-film-offer-heterogenous-training-and-role-control-limit"></a>
+
+[B0143 Xiao's film offer, heterogenous training and role-control limit](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0143-xiaos-film-offer-heterogenous-training-and-role-control-limit)
+
+<a id="b0144-harus-day-of-detours-shared-venue-labor-and-dream-costume"></a>
+
+[B0144 Haru's day of detours, shared venue labor and dream costume](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0144-harus-day-of-detours-shared-venue-labor-and-dream-costume)
+
+<a id="b0145-musubis-search-estranged-perfection-and-offered-shared-work"></a>
+
+[B0145 Musubi's search, estranged perfection and offered shared work](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0145-musubis-search-estranged-perfection-and-offered-shared-work)
+
+<a id="b0146-rona-passes-on-courage-without-requiring-identity-copying"></a>
+
+[B0146 Rona passes on courage without requiring identity-copying](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0146-rona-passes-on-courage-without-requiring-identity-copying)
+
+<a id="b0147-himes-party-disguise-protective-action-and-recognition"></a>
+
+[B0147 Hime's party disguise, protective action and recognition](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0147-himes-party-disguise-protective-action-and-recognition)
+
+<a id="b0148-momokas-imagined-nonwork-becomes-bodily-overwork"></a>
+
+[B0148 Momoka's imagined nonwork becomes bodily overwork](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0148-momokas-imagined-nonwork-becomes-bodily-overwork)
+
+<a id="b0149-sumire-seeks-a-witness-while-finding-her-stage-reason"></a>
+
+[B0149 Sumire seeks a witness while finding her stage reason](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0149-sumire-seeks-a-witness-while-finding-her-stage-reason)
+
+<a id="b0150-sui-masaru-and-a-reward-called-a-date"></a>
+
+[B0150 Sui, Masaru and a reward called a date](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0150-sui-masaru-and-a-reward-called-a-date)
+
+<a id="b0151-shizuka-the-sponsor-and-an-on-air-answer"></a>
+
+[B0151 Shizuka, the sponsor and an on-air answer](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0151-shizuka-the-sponsor-and-an-on-air-answer)
+
+<a id="b0152-susus-audition-principle-and-private-disappointment"></a>
+
+[B0152 Susu's audition, principle and private disappointment](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0152-susus-audition-principle-and-private-disappointment)
+
+<a id="b0153-sawaras-phantom-thief-intervention-and-image-boundaries"></a>
+
+[B0153 Sawara's phantom-thief intervention and image boundaries](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0153-sawaras-phantom-thief-intervention-and-image-boundaries)
+
+<a id="b0154-kajikas-private-club-petition-and-reciprocal-gaze"></a>
+
+[B0154 Kajika's private-club petition and reciprocal gaze](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0154-kajikas-private-club-petition-and-reciprocal-gaze)
+
+<a id="b0155-shinjus-bounded-counsel-and-uncertain-frog-journey"></a>
+
+[B0155 Shinju's bounded counsel and uncertain frog journey](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0155-shinjus-bounded-counsel-and-uncertain-frog-journey)
+
+<a id="b0156-tomoes-friend-two-songs-and-separate-futures"></a>
+
+[B0156 Tomoe's friend, two songs and separate futures](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0156-tomoes-friend-two-songs-and-separate-futures)
+
+<a id="b0157-madokas-under-specified-casting-and-on-set-interpretation"></a>
+
+[B0157 Madoka's under-specified casting and on-set interpretation](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0157-madokas-under-specified-casting-and-on-set-interpretation)
+
+<a id="b0158-proposed-maid-stage-fever-and-reciprocal-service"></a>
+
+[B0158 proposed maid stage, fever and reciprocal service](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0158-proposed-maid-stage-fever-and-reciprocal-service)
+
+<a id="b0159-a-mothers-film-a-daughters-audition-and-her-present-name"></a>
+
+[B0159 a mother's film, a daughter's audition and her present name](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0159-a-mothers-film-a-daughters-audition-and-her-present-name)
+
+<a id="b0160-honoka-learns-to-teach-and-receives-one-pupils-response"></a>
+
+[B0160 Honoka learns to teach and receives one pupil's response](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0160-honoka-learns-to-teach-and-receives-one-pupils-response)
+
+<a id="b0161-renas-possible-recommendation-and-conditional-dual-pursuit"></a>
+
+[B0161 Rena's possible recommendation and conditional dual pursuit](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0161-renas-possible-recommendation-and-conditional-dual-pursuit)
+
+<a id="b0162-mimis-search-and-chosen-relational-fate"></a>
+
+[B0162 Mimi's search and chosen relational fate](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0162-mimis-search-and-chosen-relational-fate)
+
+<a id="b0163-ferbs-changed-commission-and-situated-cute-song-experiment"></a>
+
+[B0163 Ferb's changed commission and situated cute-song experiment](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0163-ferbs-changed-commission-and-situated-cute-song-experiment)
+
+<a id="b0164-chachas-temporary-school-visit-and-chosen-farewell-address"></a>
+
+[B0164 Chacha's temporary school visit and chosen farewell address](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0164-chachas-temporary-school-visit-and-chosen-farewell-address)
+
+<a id="b0165-mius-demanding-lead-and-consultation-before-protective-withdrawal"></a>
+
+[B0165 Miu's demanding lead and consultation before protective withdrawal](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0165-mius-demanding-lead-and-consultation-before-protective-withdrawal)
+
+<a id="b0166-finding-fitting-work-without-making-belonging-permanent-retention"></a>
+
+[B0166 finding fitting work without making belonging permanent retention](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0166-finding-fitting-work-without-making-belonging-permanent-retention)
+
+<a id="b0167-wanted-clothing-relational-memories-and-retained-private-knowledge"></a>
+
+[B0167 wanted clothing, relational memories and retained private knowledge](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0167-wanted-clothing-relational-memories-and-retained-private-knowledge)
+
+<a id="b0168-selective-diary-access-nested-ordinary-lessons-and-retained-private-authorship"></a>
+
+[B0168 selective diary access, nested ordinary lessons and retained private authorship](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0168-selective-diary-access-nested-ordinary-lessons-and-retained-private-authorship)
+
+<a id="b0169-imagined-relationships-actual-counterreplies-and-unrealized-manuscript-work"></a>
+
+[B0169 imagined relationships, actual counterreplies and unrealized manuscript work](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0169-imagined-relationships-actual-counterreplies-and-unrealized-manuscript-work)
+
+<a id="b0170-adult-respite-transferred-care-and-the-teacher-container-disclosure"></a>
+
+[B0170 adult respite, transferred care and the teacher-container disclosure](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0170-adult-respite-transferred-care-and-the-teacher-container-disclosure)
+
+<a id="b0171-child-authored-family-account-contested-audience-and-imperfect-care"></a>
+
+[B0171 child-authored family account, contested audience and imperfect care](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0171-child-authored-family-account-contested-audience-and-imperfect-care)
+
+<a id="b0172-assigned-exceptionalism-corrected-grievance-and-competitive-repair"></a>
+
+[B0172 assigned exceptionalism, corrected grievance and competitive repair](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0172-assigned-exceptionalism-corrected-grievance-and-competitive-repair)
+
+<a id="b0173-wanted-guest-work-family-film-memory-and-a-comic-shared-release"></a>
+
+[B0173 wanted guest work, family film memory and a comic shared release](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0173-wanted-guest-work-family-film-memory-and-a-comic-shared-release)
+
+<a id="b0174-game-leadership-shared-absorption-and-familiar-limits"></a>
+
+[B0174 game leadership, shared absorption and familiar limits](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0174-game-leadership-shared-absorption-and-familiar-limits)
+
+<a id="b0175-practical-care-shared-independence-and-recipient-room"></a>
+
+[B0175 practical care, shared independence and recipient room](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0175-practical-care-shared-independence-and-recipient-room)
+
+<a id="b0176-injury-free-recording-reciprocal-caution-and-shared-protection"></a>
+
+[B0176 injury-free recording, reciprocal caution and shared protection](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0176-injury-free-recording-reciprocal-caution-and-shared-protection)
+
+<a id="b0177-family-taste-distributed-work-and-another-home"></a>
+
+[B0177 family taste, distributed work and another home](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0177-family-taste-distributed-work-and-another-home)
+
+<a id="b0178-other-directions-and-the-work-of-finding-ones-colour"></a>
+
+[B0178 other directions and the work of finding one's colour](T7S_STORY_CAUSAL_STATE_COMPONENT_002.md#b0178-other-directions-and-the-work-of-finding-ones-colour)
+
+<a id="b0179-competing-promises-and-the-maids-chosen-return"></a>
+
+[B0179 competing promises and the maid's chosen return](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0179-competing-promises-and-the-maids-chosen-return)
+
+<a id="b0180-opening-the-role-toward-its-viewers"></a>
+
+[B0180 opening the role toward its viewers](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0180-opening-the-role-toward-its-viewers)
+
+<a id="b0181-effort-gratitude-and-the-distance-between-words"></a>
+
+[B0181 effort, gratitude and the distance between words](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0181-effort-gratitude-and-the-distance-between-words)
+
+<a id="b0182-sisaras-seven-ordinary-life-presentations"></a>
+
+[B0182 Sisara's seven ordinary-life presentations](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0182-sisaras-seven-ordinary-life-presentations)
+
+<a id="b0183-suis-independent-ordinary-life-presentations"></a>
+
+[B0183 Sui's independent ordinary-life presentations](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0183-suis-independent-ordinary-life-presentations)
+
+<a id="b0184-ronas-independent-ordinary-life-presentations"></a>
+
+[B0184 Rona's independent ordinary-life presentations](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0184-ronas-independent-ordinary-life-presentations)
+
+<a id="b0185-harus-independent-ordinary-life-presentations"></a>
+
+[B0185 Haru's independent ordinary-life presentations](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0185-harus-independent-ordinary-life-presentations)
+
+<a id="b0186-kyokos-requests-and-professional-restraint"></a>
+
+[B0186 Kyoko's requests and professional restraint](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0186-kyokos-requests-and-professional-restraint)
+
+<a id="b0187-shizukas-independent-ordinary-life-presentations"></a>
+
+[B0187 Shizuka's independent ordinary-life presentations](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0187-shizukas-independent-ordinary-life-presentations)
+
+<a id="b0188-himes-independent-ordinary-life-presentations"></a>
+
+[B0188 Hime's independent ordinary-life presentations](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0188-himes-independent-ordinary-life-presentations)
+
+<a id="b0189-mimis-older-sister-address-across-independent-occasions"></a>
+
+[B0189 Mimi's older-sister address across independent occasions](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0189-mimis-older-sister-address-across-independent-occasions)
+
+<a id="b0190-ferbs-short-addresses-and-complete-named-attention-episode"></a>
+
+[B0190 Ferb's short addresses and complete named-attention episode](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0190-ferbs-short-addresses-and-complete-named-attention-episode)
+
+<a id="b0191-momokas-selective-investment-and-continuing-place"></a>
+
+[B0191 Momoka's selective investment and continuing place](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0191-momokas-selective-investment-and-continuing-place)
+
+<a id="b0192-nicoles-selected-listeners-and-passing-idol-world"></a>
+
+[B0192 Nicole's selected listeners and passing idol world](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0192-nicoles-selected-listeners-and-passing-idol-world)
+
+<a id="b0193-mitos-song-and-the-demand-to-be-visible"></a>
+
+[B0193 Mito's song and the demand to be visible](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0193-mitos-song-and-the-demand-to-be-visible)
+
+<a id="b0194-manas-wishes-and-the-meanings-others-supply"></a>
+
+[B0194 Mana's wishes and the meanings others supply](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0194-manas-wishes-and-the-meanings-others-supply)
+
+<a id="b0195-kurts-categories-inside-an-imposed-presentation-frame"></a>
+
+[B0195 Kurt's categories inside an imposed presentation frame](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0195-kurts-categories-inside-an-imposed-presentation-frame)
+
+<a id="b0196-ruis-chosen-access-and-particular-limits"></a>
+
+[B0196 Rui's chosen access and particular limits](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0196-ruis-chosen-access-and-particular-limits)
+
+<a id="b0197-memorus-love-and-the-terms-she-sets"></a>
+
+[B0197 Memoru's love and the terms she sets](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0197-memorus-love-and-the-terms-she-sets)
+
+<a id="b0198-kazumis-words-taste-and-chosen-interpreters"></a>
+
+[B0198 Kazumi's words, taste and chosen interpreters](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0198-kazumis-words-taste-and-chosen-interpreters)
+
+<a id="b0199-renas-chosen-heights-and-the-terms-of-support"></a>
+
+[B0199 Rena's chosen heights and the terms of support](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0199-renas-chosen-heights-and-the-terms-of-support)
+
+<a id="b0200-honokas-ordinary-self-and-the-happiness-she-chooses-to-carry"></a>
+
+[B0200 Honoka's ordinary self and the happiness she chooses to carry](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0200-honokas-ordinary-self-and-the-happiness-she-chooses-to-carry)
+
+<a id="b0201-makotos-offered-closeness-and-the-pressure-of-being-known"></a>
+
+[B0201 Makoto's offered closeness and the pressure of being known](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0201-makotos-offered-closeness-and-the-pressure-of-being-known)
+
+<a id="b0202-madokas-chosen-bridges-and-unfinished-invitations"></a>
+
+[B0202 Madoka's chosen bridges and unfinished invitations](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0202-madokas-chosen-bridges-and-unfinished-invitations)
+
+<a id="b0203-musubis-chosen-openings-and-the-limits-of-disclosure"></a>
+
+[B0203 Musubi's chosen openings and the limits of disclosure](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0203-musubis-chosen-openings-and-the-limits-of-disclosure)
+
+<a id="b0204-rishuris-own-pattern-and-the-company-that-widens-it"></a>
+
+[B0204 Rishuri's own pattern and the company that widens it](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0204-rishuris-own-pattern-and-the-company-that-widens-it)
+
+<a id="b0205-yumenos-looking-making-and-borrowed-permission"></a>
+
+[B0205 Yumeno's looking, making and borrowed permission](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0205-yumenos-looking-making-and-borrowed-permission)
+
+<a id="b0206-tashas-names-for-closeness-and-an-unfinished-future"></a>
+
+[B0206 Tasha's names for closeness and an unfinished future](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0206-tashas-names-for-closeness-and-an-unfinished-future)
+
+<a id="b0207-jedas-effort-and-her-ways-of-seeing"></a>
+
+[B0207 Jeda's effort and her ways of seeing](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0207-jedas-effort-and-her-ways-of-seeing)
+
+<a id="b0208-saoris-safety-and-the-reception-of-care"></a>
+
+[B0208 Saori's safety and the reception of care](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0208-saoris-safety-and-the-reception-of-care)
+
+<a id="b0209-sumires-recognition-and-the-pace-of-closeness"></a>
+
+[B0209 Sumire's recognition and the pace of closeness](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0209-sumires-recognition-and-the-pace-of-closeness)
+
+<a id="b0210-sawaras-older-sister-role-and-wanted-company"></a>
+
+[B0210 Sawara's older-sister role and wanted company](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0210-sawaras-older-sister-role-and-wanted-company)
+
+<a id="b0211-kajikas-ordinary-self-and-wanted-recognition"></a>
+
+[B0211 Kajika's ordinary self and wanted recognition](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0211-kajikas-ordinary-self-and-wanted-recognition)
+
+<a id="b0212-shinjus-dependable-company-and-chosen-limits"></a>
+
+[B0212 Shinju's dependable company and chosen limits](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0212-shinjus-dependable-company-and-chosen-limits)
+
+<a id="b0213-monakas-wanted-work-and-unevenly-received-care"></a>
+
+[B0213 Monaka's wanted work and unevenly received care](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0213-monakas-wanted-work-and-unevenly-received-care)
+
+<a id="b0214-eis-chosen-company-and-the-ownership-of-affection"></a>
+
+[B0214 Ei's chosen company and the ownership of affection](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0214-eis-chosen-company-and-the-ownership-of-affection)
+
+<a id="b0215-matsuris-play-wanted-recognition-and-local-corrections"></a>
+
+[B0215 Matsuri's play, wanted recognition and local corrections](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0215-matsuris-play-wanted-recognition-and-local-corrections)
+
+<a id="b0216-tomoes-wanted-company-giving-care-and-uncertain-worth"></a>
+
+[B0216 Tomoe's wanted company, giving care and uncertain worth](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0216-tomoes-wanted-company-giving-care-and-uncertain-worth)
+
+<a id="b0217-mius-tangible-specialness-and-imagined-shared-life"></a>
+
+[B0217 Miu's tangible specialness and imagined shared life](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0217-mius-tangible-specialness-and-imagined-shared-life)
+
+<a id="b0218-xiaos-courage-company-and-selective-disclosure"></a>
+
+[B0218 Xiao's courage, company and selective disclosure](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0218-xiaos-courage-company-and-selective-disclosure)
+
+<a id="b0219-manons-chosen-company-and-imagined-roles"></a>
+
+[B0219 Manon's chosen company and imagined roles](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0219-manons-chosen-company-and-imagined-roles)
+
+<a id="b0220-chachas-boundaries-preferences-and-chosen-company"></a>
+
+[B0220 ChaCha's boundaries, preferences and chosen company](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0220-chachas-boundaries-preferences-and-chosen-company)
+
+<a id="b0221-murasakis-own-colour-and-the-feeling-she-addresses"></a>
+
+[B0221 Murasaki's own colour and the feeling she addresses](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0221-murasakis-own-colour-and-the-feeling-she-addresses)
+
+<a id="b0222-miwakos-chosen-disclosures-study-and-reciprocal-teaching"></a>
+
+[B0222 Miwako's chosen disclosures, study and reciprocal teaching](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0222-miwakos-chosen-disclosures-study-and-reciprocal-teaching)
+
+<a id="b0223-ayumus-service-ideal-practice-and-fallible-explanations"></a>
+
+[B0223 Ayumu's service ideal, practice and fallible explanations](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0223-ayumus-service-ideal-practice-and-fallible-explanations)
+
+<a id="b0224-shirayukis-growing-skills-and-wanted-company"></a>
+
+[B0224 Shirayuki's growing skills and wanted company](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0224-shirayukis-growing-skills-and-wanted-company)
+
+<a id="b0225-hinas-self-presentation-and-qualified-resolve"></a>
+
+[B0225 Hina's self-presentation and qualified resolve](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0225-hinas-self-presentation-and-qualified-resolve)
+
+<a id="b0226-emocos-audience-refusals-and-particular-care"></a>
+
+[B0226 Emoco's audience, refusals and particular care](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0226-emocos-audience-refusals-and-particular-care)
+
+<a id="b0227-umes-account-of-herself-interrupted"></a>
+
+[B0227 Ume's account of herself, interrupted](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0227-umes-account-of-herself-interrupted)
+
+<a id="b0228-hitoha-and-futaba-extend-the-duet"></a>
+
+[B0228 Hitoha and Futaba extend the duet](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0228-hitoha-and-futaba-extend-the-duet)
+
+<a id="b0229-susu-asks-to-be-understood"></a>
+
+[B0229 Susu asks to be understood](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0229-susu-asks-to-be-understood)
+
+<a id="b0230-coney-asks-what-the-manager-wants"></a>
+
+[B0230 Coney asks what the manager wants](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0230-coney-asks-what-the-manager-wants)
+
+<a id="b0231-three-short-messages-and-an-unanswered-recipient"></a>
+
+[B0231 Three Short messages and an unanswered recipient](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0231-three-short-messages-and-an-unanswered-recipient)
+
+<a id="b0232-forty-two-short-messages-offered-selves-and-absent-answers"></a>
+
+[B0232 Forty-two Short messages, offered selves and absent answers](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0232-forty-two-short-messages-offered-selves-and-absent-answers)
+
+<a id="b0233-legend-encounters-inherited-images-and-present-work"></a>
+
+[B0233 Legend encounters, inherited images and present work](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0233-legend-encounters-inherited-images-and-present-work)
+
+<a id="b0233-bounded-world-qualifier"></a>
+
+[B0233 bounded world qualifier](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0233-bounded-world-qualifier)
+
+<a id="b0234-costume-search-corrected-attribution-and-delegated-performance"></a>
+
+[B0234 costume search, corrected attribution and delegated performance](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0234-costume-search-corrected-attribution-and-delegated-performance)
+
+<a id="b0234-local-thread-closure-and-presentationchronology-edges"></a>
+
+[B0234 local thread closure and presentation/chronology edges](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0234-local-thread-closure-and-presentationchronology-edges)
+
+<a id="b0234-world-state-qualification"></a>
+
+[B0234 world-state qualification](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0234-world-state-qualification)
+
+<a id="b0235-being-known-on-three-independent-birthdays"></a>
+
+[B0235 being known on three independent birthdays](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0235-being-known-on-three-independent-birthdays)
+
+<a id="b0235-source-local-chronology-edges"></a>
+
+[B0235 source-local chronology edges](T7S_STORY_CAUSAL_STATE_COMPONENT_003.md#b0235-source-local-chronology-edges)
+
+<a id="b0236-receiving-care-across-twelve-independent-birthdays"></a>
+
+[B0236 receiving care across twelve independent birthdays](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0236-receiving-care-across-twelve-independent-birthdays)
+
+<a id="b0236-source-local-chronology-edges"></a>
+
+[B0236 source-local chronology edges](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0236-source-local-chronology-edges)
+
+<a id="b0237-particular-attention-across-twelve-birthday-cases"></a>
+
+[B0237 particular attention across twelve Birthday cases](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0237-particular-attention-across-twelve-birthday-cases)
+
+<a id="b0237-local-sequence-and-attributed-chronology"></a>
+
+[B0237 local sequence and attributed chronology](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0237-local-sequence-and-attributed-chronology)
+
+<a id="b0238-particular-recognition-across-twelve-birthday-portfolios"></a>
+
+[B0238 particular recognition across twelve Birthday portfolios](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0238-particular-recognition-across-twelve-birthday-portfolios)
+
+<a id="b0238-declared-local-sequence-and-graphic-dependencies"></a>
+
+[B0238 declared local sequence and graphic dependencies](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0238-declared-local-sequence-and-graphic-dependencies)
+
+<a id="b0239-recognition-belief-and-recipient-agency-across-nine-birthday-portfolios"></a>
+
+[B0239 recognition, belief and recipient agency across nine Birthday portfolios](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0239-recognition-belief-and-recipient-agency-across-nine-birthday-portfolios)
+
+<a id="b0239-declared-local-sequence-and-graphic-dependencies"></a>
+
+[B0239 declared local sequence and graphic dependencies](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0239-declared-local-sequence-and-graphic-dependencies)
+
+<a id="b0240-two-outings-reciprocal-food-and-incomplete-understanding"></a>
+
+[B0240 two outings, reciprocal food and incomplete understanding](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0240-two-outings-reciprocal-food-and-incomplete-understanding)
+
+<a id="b0240-local-order-and-bounded-scene-continuation"></a>
+
+[B0240 local order and bounded scene continuation](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0240-local-order-and-bounded-scene-continuation)
+
+<a id="b0241-commemorative-gatherings-and-unfinished-practical-work"></a>
+
+[B0241 commemorative gatherings and unfinished practical work](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0241-commemorative-gatherings-and-unfinished-practical-work)
+
+<a id="b0241-document-order-with-explicit-alternatives-contained"></a>
+
+[B0241 document order with explicit alternatives contained](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0241-document-order-with-explicit-alternatives-contained)
+
+<a id="b0242-shared-lyric-work-judged-drafts-and-a-narrated-dream"></a>
+
+[B0242 shared lyric work, judged drafts and a narrated dream](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0242-shared-lyric-work-judged-drafts-and-a-narrated-dream)
+
+<a id="b0242-source-supported-order-inside-one-complete-family"></a>
+
+[B0242 source-supported order inside one complete family](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0242-source-supported-order-inside-one-complete-family)
+
+<a id="b0243-three-separate-event-families-and-their-retained-horizons"></a>
+
+[B0243 three separate Event families and their retained horizons](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0243-three-separate-event-families-and-their-retained-horizons)
+
+<a id="b0243-source-supported-order-separated-by-original-family"></a>
+
+[B0243 source-supported order, separated by original family](T7S_STORY_CAUSAL_STATE_COMPONENT_004.md#b0243-source-supported-order-separated-by-original-family)
+
+<a id="b0244-three-separate-event-families-and-source-established-order"></a>
+
+[B0244 three separate Event families and source-established order](T7S_STORY_CAUSAL_STATE_COMPONENT_005.md#b0244-three-separate-event-families-and-source-established-order)
+
+<a id="b0244-typed-source-order"></a>
+
+[B0244 typed source order](T7S_STORY_CAUSAL_STATE_COMPONENT_005.md#b0244-typed-source-order)
+
+<a id="b0245-chosen-models-camp-events-and-source-established-order"></a>
+
+[B0245 chosen models, camp events and source-established order](T7S_STORY_CAUSAL_STATE_COMPONENT_005.md#b0245-chosen-models-camp-events-and-source-established-order)
+
+<a id="b0245-typed-source-order"></a>
+
+[B0245 typed source order](T7S_STORY_CAUSAL_STATE_COMPONENT_005.md#b0245-typed-source-order)
+
+<a id="b0246-source-established-planning-service-and-shared-authorship"></a>
+
+[B0246 source-established planning, service and shared authorship](T7S_STORY_CAUSAL_STATE_COMPONENT_005.md#b0246-source-established-planning-service-and-shared-authorship)
+
+<a id="b0246-typed-source-order"></a>
+
+[B0246 typed source order](T7S_STORY_CAUSAL_STATE_COMPONENT_005.md#b0246-typed-source-order)
+
+<a id="b0247-source-established-collaboration-recognition-and-divided-work"></a>
+
+[B0247 source-established collaboration, recognition and divided work](T7S_STORY_CAUSAL_STATE_COMPONENT_005.md#b0247-source-established-collaboration-recognition-and-divided-work)
+
+<a id="b0247-typed-source-order"></a>
+
+[B0247 typed source order](T7S_STORY_CAUSAL_STATE_COMPONENT_005.md#b0247-typed-source-order)
+
+<a id="b0248-preparation-representation-and-differentiated-collective-work"></a>
+
+[B0248 preparation, representation and differentiated collective work](T7S_STORY_CAUSAL_STATE_COMPONENT_006.md#b0248-preparation-representation-and-differentiated-collective-work)
+
+<a id="b0248-typed-source-order"></a>
+
+[B0248 typed source order](T7S_STORY_CAUSAL_STATE_COMPONENT_006.md#b0248-typed-source-order)
+
+<a id="b0249-gathering-public-accounts-and-particular-choices"></a>
+
+[B0249 gathering, public accounts and particular choices](T7S_STORY_CAUSAL_STATE_COMPONENT_006.md#b0249-gathering-public-accounts-and-particular-choices)
+
+<a id="b0249-typed-source-order"></a>
+
+[B0249 typed source order](T7S_STORY_CAUSAL_STATE_COMPONENT_006.md#b0249-typed-source-order)
+
+<a id="b0250-gratitude-shared-practice-and-qualified-recognition"></a>
+
+[B0250 gratitude, shared practice and qualified recognition](T7S_STORY_CAUSAL_STATE_COMPONENT_006.md#b0250-gratitude-shared-practice-and-qualified-recognition)
+
+<a id="b0250-typed-source-order"></a>
+
+[B0250 typed source order](T7S_STORY_CAUSAL_STATE_COMPONENT_006.md#b0250-typed-source-order)
+
+<a id="b0251-recognition-audience-knowledge-and-reciprocal-gifts"></a>
+
+[B0251 recognition, audience knowledge and reciprocal gifts](T7S_STORY_CAUSAL_STATE_COMPONENT_006.md#b0251-recognition-audience-knowledge-and-reciprocal-gifts)
+
+<a id="b0251-typed-source-order"></a>
+
+[B0251 typed source order](T7S_STORY_CAUSAL_STATE_COMPONENT_006.md#b0251-typed-source-order)
+
+<a id="b0252-shared-occasions-and-differentiated-acts"></a>
+
+[B0252 shared occasions and differentiated acts](T7S_STORY_CAUSAL_STATE_COMPONENT_006.md#b0252-shared-occasions-and-differentiated-acts)
+
+<a id="b0252-typed-document-presentation-order"></a>
+
+[B0252 typed document presentation order](T7S_STORY_CAUSAL_STATE_COMPONENT_006.md#b0252-typed-document-presentation-order)
+
+<a id="b0253-assumed-illness-and-particular-care"></a>
+
+[B0253 assumed illness and particular care](T7S_STORY_CAUSAL_STATE_COMPONENT_006.md#b0253-assumed-illness-and-particular-care)
+
+<a id="b0254-common-purpose-and-differentiated-desire"></a>
+
+[B0254 common purpose and differentiated desire](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0254-common-purpose-and-differentiated-desire)
+
+<a id="b0255-three-secrets-a-common-wish-and-unequal-recovery"></a>
+
+[B0255 three secrets, a common wish and unequal recovery](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0255-three-secrets-a-common-wish-and-unequal-recovery)
+
+<a id="b0256-five-contests-different-judgments-and-a-disputed-treasure"></a>
+
+[B0256 five contests, different judgments and a disputed treasure](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0256-five-contests-different-judgments-and-a-disputed-treasure)
+
+<a id="b0257-rehearsed-menace-mistaken-welcome-and-a-locally-ended-feud"></a>
+
+[B0257 rehearsed menace, mistaken welcome and a locally ended feud](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0257-rehearsed-menace-mistaken-welcome-and-a-locally-ended-feud)
+
+<a id="bounded-world-and-professional-constraints"></a>
+
+[Bounded world and professional constraints](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#bounded-world-and-professional-constraints)
+
+<a id="closed-and-open-local-threads"></a>
+
+[Closed and open local threads](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#closed-and-open-local-threads)
+
+<a id="b0258-bounded-learning-hidden-performance-and-a-locally-closed-collaboration"></a>
+
+[B0258 bounded learning, hidden performance and a locally closed collaboration](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0258-bounded-learning-hidden-performance-and-a-locally-closed-collaboration)
+
+<a id="bounded-world-and-professional-constraints-1"></a>
+
+[Bounded world and professional constraints](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#bounded-world-and-professional-constraints-1)
+
+<a id="closed-and-open-local-threads-1"></a>
+
+[Closed and open local threads](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#closed-and-open-local-threads-1)
+
+<a id="b0259-source-established-events-and-bounded-source-order-links"></a>
+
+[B0259 source-established events and bounded source-order links](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0259-source-established-events-and-bounded-source-order-links)
+
+<a id="bounded-world-constraints"></a>
+
+[Bounded world constraints](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#bounded-world-constraints)
+
+<a id="local-threads-and-open-outcomes"></a>
+
+[Local threads and open outcomes](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#local-threads-and-open-outcomes)
+
+<a id="b0260--new-years-day-preparation-resolutions-and-greeting"></a>
+
+[B0260 — New Year's Day preparation, resolutions and greeting](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0260--new-years-day-preparation-resolutions-and-greeting)
+
+<a id="within-member-presentation-order"></a>
+
+[Within-member presentation order](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#within-member-presentation-order)
+
+<a id="b0001-event-qualifications--2026-12-13"></a>
+
+[B0001 event qualifications · 2026-12-13](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0001-event-qualifications--2026-12-13)
+
+<a id="b0002-event-qualifications--2026-12-13"></a>
+
+[B0002 event qualifications · 2026-12-13](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0002-event-qualifications--2026-12-13)
+
+<a id="b0003-event-qualifications--2026-12-13"></a>
+
+[B0003 event qualifications · 2026-12-13](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0003-event-qualifications--2026-12-13)
+
+<a id="three-times-the-performance-goes-missing"></a>
+
+[Three times the performance goes missing](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#three-times-the-performance-goes-missing)
+
+<a id="who-decided-between-those-cuts"></a>
+
+[Who decided between those cuts](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#who-decided-between-those-cuts)
+
+<a id="b0004-event-qualifications--2026-12-13"></a>
+
+[B0004 event qualifications · 2026-12-13](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0004-event-qualifications--2026-12-13)
+
+<a id="from-a-public-promise-to-a-private-comparison"></a>
+
+[From a public promise to a private comparison](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#from-a-public-promise-to-a-private-comparison)
+
+<a id="what-still-depends-on-what"></a>
+
+[What still depends on what](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#what-still-depends-on-what)
+
+<a id="continuing-threads"></a>
+
+[Continuing threads](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#continuing-threads)
+
+<a id="b0005-the-order-of-the-offers--2026-12-13"></a>
+
+[B0005 the order of the offers · 2026-12-13](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0005-the-order-of-the-offers--2026-12-13)
+
+<a id="what-happened-between-invitations"></a>
+
+[What happened between invitations](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#what-happened-between-invitations)
+
+<a id="which-connections-still-hold"></a>
+
+[Which connections still hold](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#which-connections-still-hold)

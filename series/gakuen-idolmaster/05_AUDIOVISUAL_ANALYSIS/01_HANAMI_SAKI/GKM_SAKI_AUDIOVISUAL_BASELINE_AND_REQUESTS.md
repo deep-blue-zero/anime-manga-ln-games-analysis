@@ -7,7 +7,12 @@ phase: "3 — Character-Core Readings"
 character: "Hanami Saki / 花海咲季"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 created: "2026-08-13"
-status: "resolved; complete audiovisual baseline inspected 2026-08-14"
+status: superseded
+authority_note: "Authority quartet completed 2026-12-03 from this file's earlier free-text status: resolved; complete audiovisual baseline inspected 2026-08-14. Its requests were resolved by the complete audiovisual baseline, which supersedes it"
+supersedes: []
+superseded_by:
+- series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_SAKI_COMPLETE_AUDIOVISUAL_BASELINE.md
+do_not_use_as_current_authority: true
 ---
 
 # HANAMI SAKI — AUDIOVISUAL BASELINE AND REQUEST SET

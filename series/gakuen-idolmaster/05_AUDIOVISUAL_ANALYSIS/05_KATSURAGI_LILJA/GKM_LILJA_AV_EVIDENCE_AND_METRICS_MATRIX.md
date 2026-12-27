@@ -10,11 +10,18 @@ source_boundary: "Claim-level routing across complete Dear 001-037, seven comple
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-08-22"
+last_updated: "2026-12-07"
 title: "Katsuragi Lilja AV Evidence and Metrics Matrix"
+lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the final central P1. One nonnumbered ski-slope guard and one individual answer."
 ---
 
 # GKM — KATSURAGI LILJA AV EVIDENCE AND METRICS MATRIX
+
+<a id="lilja-q658"></a>
+
+## Latest character-specific audiovisual evidence
+
+Q658 separates one registered physical guard from seven shorter returns. The exhale and complaint placements are approximate listener timings. The pictures at 74.816, 76.516 and 81.916 s support distinct visible states. They cannot recover the movement between them. [Edition and sample checks](GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md#source-and-edition) · [Recording index](GKM_LILJA_GUARDED_RECORDING_INDEX_20261203.json)
 
 ## 0. Use
 
@@ -113,3 +120,9 @@ Supported by `桜フォトグラフ`, N.I.A. proof obligation, and Dear 037. Cou
 The integrated thesis is stable:
 
 > **courage made circulatory through permeable world-making.**
+
+## The spectator in the back row — 2026-12-07
+
+Q523: L42→L70/75→L90/94 supports a change in communicative stance, heard over one bounded guard. The visible hand near the chest at 547 s cannot decide motive. The revised show was never shown in this scope.
+
+[Lilja’s Hiroshima staging decision](../GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md)

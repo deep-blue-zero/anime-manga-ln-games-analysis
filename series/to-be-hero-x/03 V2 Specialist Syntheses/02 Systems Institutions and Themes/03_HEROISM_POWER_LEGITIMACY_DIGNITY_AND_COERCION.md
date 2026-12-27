@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 3
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, institution, relationship, public-narrative, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-02; targeted and episode-specific motion evidence where coercion or causation depends on sequence
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, institution, relationship, public-narrative, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-02; targeted and episode-specific motion evidence where coercion or causation depends on sequence, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-P01
@@ -159,6 +159,7 @@ supporting_specialists:
 - 16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md
 supporting_evidence_artifacts:
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
@@ -168,7 +169,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-08-17
+last_updated: 2026-12-21
+revision: AV-2026-12-21E
 ---
 # Heroism, Power, Legitimacy, Dignity, and Coercion
 
@@ -706,7 +708,7 @@ The scene suggests that legitimate restraint can coexist with care if neither is
 
 Luo Li's conflict is not simply a child demanding danger while adults prudently resist. She possesses real technical competence. She also inhabits a field in which appearance is used to pre-decide whether her evidence counts.
 
-Her armor and hero image reorganize the order of legibility. Observers encounter capability before stereotype can settle the judgment. That is a legitimate use of authored representation because it creates standing for evidence.
+Consider two uses of a device. A bolt makes a bully bow. He uses the opportunity to offer her a love letter. A visor gives her room to act before the people watching see her face. Both are deliberate interventions into what others can see. The first tries to command a gesture of which the boy can still make a mockery. The second gives a judgment of her work a chance to survive what happens when the helmet comes off (E13 W272–349 and W638–753, [RL3–5](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)). The case for freedom to make the suit need not extend to the use of the bow.
 
 But self-authorship does not make Luo Li immune to risk or error. Her grief-stricken violence in E20 demonstrates that a carefully designed heroic form can fail under extreme loss. Dignity requires that this failure not erase her personhood; responsibility requires that authenticity not justify everything the grief demands.
 
@@ -723,13 +725,13 @@ A legitimate answer would require:
 
 ---
 
-## 22. Luo Tong: love does not create jurisdiction over an adult child's future
+## 22. How far can Luo Tong decide his daughter's future?
 
 Luo Tong genuinely loves Luo Li. He has credible safety concerns. He recognizes that she may surpass him scientifically. He ultimately dies protecting Nuonuo.
 
 These facts complicate judgment without resolving it in his favor.
 
-Professional absence has left him with an outdated model of his daughter. He can praise her future competence while withholding present authority. His care risks becoming paternalistic when his knowledge of danger is treated as sufficient to decide who Luo Li is now.
+She is sixteen by her own account (E13 W228). He has obligations in the present, including safety. It is **Luo Tong** who says that he has been so absorbed in work he doesn't know what his daughter does. **She** tells him to keep out now. He could accept the justice of the first charge and still feel bound to intervene. Even the compromise specifies an application and temporary storage (W775–838, RL6). In E14 he checks her arms and asks after her safety, then tries to put an end to the dream itself. Nuonuo's account of the rescue earns an apology. How much further it takes him remains to be tested (W1185–1248, RL25).
 
 The series therefore distinguishes motive from standing:
 

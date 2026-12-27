@@ -1,0 +1,16 @@
+{
+  "series_id": "days-with-my-stepsister",
+  "stable_slug": "days-with-my-stepsister",
+  "canonical_title": "Days with My Stepsister",
+  "media": [
+    "LIGHT_NOVEL"
+  ],
+  "repository_path": "series/days-with-my-stepsister/",
+  "canonical_entrypoint": "series/days-with-my-stepsister/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_BOOTSTRAP_20261222",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese light-novel project for 義妹生活 (Days with My Stepsister / Gimai Seikatsu); eighteen main volumes plus the side volume another days, read for focalization, interpersonal negotiation, ordinary life and Japanese expression."
+}

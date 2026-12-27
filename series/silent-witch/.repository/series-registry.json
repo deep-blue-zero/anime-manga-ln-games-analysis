@@ -12,5 +12,5 @@
   "migration_scope": "GIT_NATIVE_POST_CUTOVER_SILENT_WITCH_BOOTSTRAP_V1",
   "authority_status": "GIT_PRIMARY",
   "project_initiation_gate": "REQUIRED",
-  "catalog_note": "Owner-accepted Japanese-LN INITIAL foundation; V01 byte-locked with validated locators retained locally at owner direction. Day-one master ledger has zero narrative findings; sequential-analysis lock CLOSED. Primary and deterministic derived evidence remain outside Git."
+  "catalog_note": "Japanese-primary literary analysis of the Silent Witch light-novel series and its published companion volumes: source-locked sequential deep readings, longitudinal ledgers, specialist, character and relationship arguments, integrated synthesis and character reconstruction work. Primary sources and deterministic derived evidence remain outside Git."
 }

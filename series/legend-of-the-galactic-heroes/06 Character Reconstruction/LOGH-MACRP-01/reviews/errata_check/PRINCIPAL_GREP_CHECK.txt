@@ -1,0 +1,124 @@
+LE-11	M01-C01.txt:479	line_ok=True	corpus=1	absent_in=M01-C02.txt:0	len=23
+LE-11	M01-C01.txt:479	line_ok=True	corpus=1	absent_in=M01-C02.txt:0	len=17
+LE-12	G04-C01.txt:53	line_ok=True	corpus=1	absent_in=G04-C02.txt:0	len=21
+LE-12	G04-C01.txt:53	line_ok=True	corpus=1	absent_in=G04-C02.txt:0	len=13
+LE-14	G04-C05.txt:207	line_ok=True	corpus=1	absent_in=G04-C06.txt:0	len=17
+LE-14	G04-C05.txt:209	line_ok=True	corpus=1	absent_in=G04-C06.txt:0	len=20
+LE-15	M03-C08.txt:71	line_ok=True	corpus=1	absent_in=M03-C09.txt:0	len=18
+LE-15	M03-C08.txt:71	line_ok=True	corpus=1	absent_in=M03-C09.txt:0	len=19
+LE-16	M03-C05.txt:225	line_ok=True	corpus=1	absent_in=M03-C06.txt:0	len=13
+LE-16	M03-C05.txt:225	line_ok=True	corpus=1	absent_in=M03-C06.txt:0	len=17
+LE-18	M10-C06.txt:33	line_ok=True	corpus=1	absent_in=M10-C07.txt:0	len=10
+LE-18	M10-C06.txt:33	line_ok=True	corpus=1	absent_in=M10-C07.txt:0	len=23
+LE-19	M02-C03.txt:505	line_ok=True	corpus=1	absent_in=M02-C06.txt:0	len=14
+LE-19	M02-C07.txt:605	line_ok=True	corpus=1	absent_in=M02-C06.txt:0	len=22
+LE-23	M09-C01.txt:45	line_ok=True	corpus=1	absent_in=M09-C03.txt:0	len=13
+LE-23	M09-C01.txt:55	line_ok=True	corpus=1	absent_in=M09-C03.txt:0	len=17
+LE-24	M08-C02.txt:187	line_ok=True	corpus=1	absent_in=M08-C04.txt:0	len=23
+LE-24	M08-C02.txt:187	line_ok=True	corpus=1	absent_in=M08-C04.txt:0	len=19
+LE-25	M09-C03.txt:315	line_ok=True	corpus=1	absent_in=M09-C05.txt:0	len=18
+LE-25	M09-C03.txt:315	line_ok=True	corpus=1	absent_in=M09-C05.txt:0	len=22
+LE-26	G01-C04.txt:111	line_ok=True	corpus=1	absent_in=G01-C06.txt:0	len=11
+LE-26	G01-C04.txt:111	line_ok=True	corpus=1	absent_in=G01-C06.txt:0	len=23
+LE-26	G01-C06.txt:159	line_ok=True	corpus=1	absent_in=None:None	len=21
+LE-29	M03-C02.txt:313	line_ok=True	corpus=1	absent_in=None:None	len=23
+LE-29	M05-C02.txt:183	line_ok=True	corpus=1	absent_in=None:None	len=20
+LE-29	M06-C04.txt:409	line_ok=True	corpus=1	absent_in=None:None	len=17
+LE-29	M09-C05.txt:407	line_ok=True	corpus=1	absent_in=None:None	len=23
+LE-29	M09-C05.txt:439	line_ok=True	corpus=1	absent_in=None:None	len=22
+LE-35	M09-C02.txt:159	line_ok=True	corpus=1	absent_in=M09-C03.txt:0	len=24
+LE-35	M09-C02.txt:155	line_ok=True	corpus=1	absent_in=M09-C04.txt:0	len=20
+LE-35	M09-C02.txt:147	line_ok=True	corpus=1	absent_in=M09-C05.txt:0	len=18
+LE-36	M08-C08.txt:63	line_ok=True	corpus=1	absent_in=M08-C09.txt:0	len=18
+LE-36	M08-C08.txt:73	line_ok=True	corpus=1	absent_in=M08-C09.txt:0	len=21
+LE-36	M09-C09.txt:165	line_ok=True	corpus=1	absent_in=None:None	len=20
+LE-36	M10-C06.txt:269	line_ok=True	corpus=1	absent_in=M10-C07.txt:0	len=19
+LE-41	M08-C02.txt:473	line_ok=True	corpus=1	absent_in=M08-C04.txt:0	len=24
+LE-41	M08-C05.txt:339	line_ok=True	corpus=1	absent_in=M08-C04.txt:0	len=20
+LE-41	M08-C05.txt:437	line_ok=True	corpus=1	absent_in=M08-C04.txt:0	len=23
+LE-42	G02-C02.txt:409	line_ok=True	corpus=1	absent_in=G02-C03.txt:0	len=15
+LE-42	G02-C02.txt:411	line_ok=True	corpus=1	absent_in=G02-C03.txt:0	len=19
+LE-42	M07-C05.txt:9	line_ok=True	corpus=1	absent_in=None:None	len=17
+LE-46	M04-C01.txt:473	line_ok=True	corpus=1	absent_in=M04-C02.txt:0	len=14
+LE-46	M04-C01.txt:495	line_ok=True	corpus=1	absent_in=M04-C02.txt:0	len=23
+LE-46	M04-C02.txt:7	line_ok=True	corpus=1	absent_in=None:None	len=20
+AE-01	M09-C09.txt:283	line_ok=True	corpus=1	absent_in=None:None	len=22
+AE-01	M09-C09.txt:295	line_ok=True	corpus=1	absent_in=None:None	len=13
+AE-01	M09-C09.txt:297	line_ok=True	corpus=1	absent_in=None:None	len=22
+AE-04	M06-C07.txt:409	line_ok=True	corpus=1	absent_in=None:None	len=17
+AE-04	M06-C08.txt:325	line_ok=True	corpus=1	absent_in=None:None	len=16
+AE-08	M08-C05.txt:555	line_ok=True	corpus=1	absent_in=None:None	len=17
+AE-08	M08-C05.txt:591	line_ok=True	corpus=1	absent_in=None:None	len=18
+AE-08	M08-C05.txt:593	line_ok=True	corpus=1	absent_in=None:None	len=20
+AE-11	M02-C02.txt:215	line_ok=True	corpus=1	absent_in=None:None	len=11
+AE-11	M02-C02.txt:261	line_ok=True	corpus=1	absent_in=None:None	len=16
+AE-11	M02-C02.txt:291	line_ok=True	corpus=1	absent_in=None:None	len=8
+AE-11	M02-C02.txt:347	line_ok=True	corpus=1	absent_in=None:None	len=24
+AE-12	M06-C05.txt:239	line_ok=True	corpus=1	absent_in=None:None	len=25
+AE-12	M06-C08.txt:487	line_ok=True	corpus=1	absent_in=None:None	len=17
+AE-12	M06-C07.txt:77	line_ok=True	corpus=1	absent_in=None:None	len=15
+AE-12	M06-C07.txt:67	line_ok=True	corpus=1	absent_in=None:None	len=10
+AE-12	M06-C02.txt:207	line_ok=True	corpus=1	absent_in=None:None	len=25
+AE-12	M06-C07.txt:143	line_ok=True	corpus=1	absent_in=None:None	len=20
+AE-13	M03-C09.txt:155	line_ok=True	corpus=1	absent_in=None:None	len=18
+AE-13	M03-C09.txt:167	line_ok=True	corpus=1	absent_in=None:None	len=22
+AE-13	M05-C03.txt:311	line_ok=True	corpus=1	absent_in=None:None	len=17
+AE-13	M04-C09.txt:175	line_ok=True	corpus=1	absent_in=None:None	len=23
+AE-14	M04-C09.txt:185	line_ok=True	corpus=1	absent_in=None:None	len=16
+AE-14	M04-C09.txt:177	line_ok=True	corpus=1	absent_in=None:None	len=14
+AE-14	M04-C09.txt:169	line_ok=True	corpus=1	absent_in=None:None	len=13
+AE-14	M05-C03.txt:291	line_ok=True	corpus=1	absent_in=None:None	len=11
+AE-14	M05-C03.txt:287	line_ok=True	corpus=1	absent_in=None:None	len=12
+AE-15	M03-C09.txt:367	line_ok=True	corpus=1	absent_in=None:None	len=21
+AE-15	M05-C10.txt:415	line_ok=True	corpus=1	absent_in=None:None	len=16
+AE-15	M05-C10.txt:419	line_ok=True	corpus=1	absent_in=None:None	len=24
+AE-15	M06-C01.txt:237	line_ok=True	corpus=1	absent_in=None:None	len=17
+AE-15	M06-C01.txt:347	line_ok=True	corpus=1	absent_in=None:None	len=22
+AE-15	M06-C01.txt:399	line_ok=True	corpus=1	absent_in=None:None	len=17
+AE-16	M06-C01.txt:123	line_ok=True	corpus=1	absent_in=None:None	len=17
+AE-16	M04-C01.txt:447	line_ok=True	corpus=1	absent_in=None:None	len=15
+AE-16	M08-C05.txt:111	line_ok=True	corpus=1	absent_in=None:None	len=21
+AE-16	M06-C08.txt:265	line_ok=True	corpus=1	absent_in=None:None	len=22
+AE-16	M09-C02.txt:449	line_ok=True	corpus=1	absent_in=None:None	len=21
+AE-17	M03-C04.txt:181	line_ok=True	corpus=1	absent_in=None:None	len=15
+AE-17	M10-C01.txt:133	line_ok=True	corpus=1	absent_in=None:None	len=24
+AE-17	M10-C01.txt:139	line_ok=True	corpus=1	absent_in=None:None	len=13
+AE-17	M10-C04.txt:35	line_ok=True	corpus=1	absent_in=None:None	len=14
+AE-17	M10-C10.txt:357	line_ok=True	corpus=1	absent_in=None:None	len=13
+AE-18	M08-C05.txt:553	line_ok=True	corpus=1	absent_in=None:None	len=11
+AE-19	M08-C05.txt:61	line_ok=True	corpus=1	absent_in=None:None	len=12
+AE-19	M08-C05.txt:67	line_ok=True	corpus=1	absent_in=None:None	len=22
+AE-19	M08-C05.txt:369	line_ok=True	corpus=1	absent_in=None:None	len=19
+AE-19	M08-C05.txt:207	line_ok=True	corpus=1	absent_in=None:None	len=14
+AE-19	M09-C02.txt:13	line_ok=True	corpus=1	absent_in=None:None	len=19
+AE-19	M06-C01.txt:449	line_ok=True	corpus=1	absent_in=None:None	len=24
+
+AE-01: anchors 3, on named line 3, absent-checks 0/0, problems []
+AE-04: anchors 2, on named line 2, absent-checks 0/0, problems []
+AE-08: anchors 3, on named line 3, absent-checks 0/0, problems []
+AE-11: anchors 4, on named line 4, absent-checks 0/0, problems []
+AE-12: anchors 6, on named line 6, absent-checks 0/0, problems []
+AE-13: anchors 4, on named line 4, absent-checks 0/0, problems []
+AE-14: anchors 5, on named line 5, absent-checks 0/0, problems []
+AE-15: anchors 6, on named line 6, absent-checks 0/0, problems []
+AE-16: anchors 5, on named line 5, absent-checks 0/0, problems []
+AE-17: anchors 5, on named line 5, absent-checks 0/0, problems []
+AE-18: anchors 1, on named line 1, absent-checks 0/0, problems []
+AE-19: anchors 6, on named line 6, absent-checks 0/0, problems []
+LE-11: anchors 2, on named line 2, absent-checks 2/2, problems []
+LE-12: anchors 2, on named line 2, absent-checks 2/2, problems []
+LE-14: anchors 2, on named line 2, absent-checks 2/2, problems []
+LE-15: anchors 2, on named line 2, absent-checks 2/2, problems []
+LE-16: anchors 2, on named line 2, absent-checks 2/2, problems []
+LE-18: anchors 2, on named line 2, absent-checks 2/2, problems []
+LE-19: anchors 2, on named line 2, absent-checks 2/2, problems []
+LE-23: anchors 2, on named line 2, absent-checks 2/2, problems []
+LE-24: anchors 2, on named line 2, absent-checks 2/2, problems []
+LE-25: anchors 2, on named line 2, absent-checks 2/2, problems []
+LE-26: anchors 3, on named line 3, absent-checks 2/2, problems []
+LE-29: anchors 5, on named line 5, absent-checks 0/0, problems []
+LE-35: anchors 3, on named line 3, absent-checks 3/3, problems []
+LE-36: anchors 4, on named line 4, absent-checks 3/3, problems []
+LE-41: anchors 3, on named line 3, absent-checks 3/3, problems []
+LE-42: anchors 3, on named line 3, absent-checks 2/2, problems []
+LE-46: anchors 3, on named line 3, absent-checks 2/2, problems []

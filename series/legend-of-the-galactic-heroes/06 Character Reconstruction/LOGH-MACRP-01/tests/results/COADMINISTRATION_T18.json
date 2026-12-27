@@ -1,0 +1,4046 @@
+{
+ "breaches": [
+  {
+   "batch": "REVISED-FX",
+   "arm": "revised",
+   "group": "X-14",
+   "probes": [
+    "P-026",
+    "P-066"
+   ]
+  },
+  {
+   "batch": "REVISED-FX",
+   "arm": "revised",
+   "group": "X-17",
+   "probes": [
+    "P-025",
+    "P-065"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP1",
+   "arm": "revised",
+   "group": "S-01",
+   "probes": [
+    "P-037",
+    "P-115"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP1",
+   "arm": "revised",
+   "group": "S-02",
+   "probes": [
+    "P-056",
+    "P-117"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP1",
+   "arm": "revised",
+   "group": "S-05",
+   "probes": [
+    "P-040",
+    "P-127"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP1",
+   "arm": "revised",
+   "group": "S-18",
+   "probes": [
+    "P-033",
+    "P-153"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP1",
+   "arm": "revised",
+   "group": "X-13",
+   "probes": [
+    "P-036",
+    "P-055"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP2",
+   "arm": "revised",
+   "group": "S-04",
+   "probes": [
+    "P-092",
+    "P-124"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP2",
+   "arm": "revised",
+   "group": "S-14",
+   "probes": [
+    "P-018",
+    "P-093",
+    "P-100"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP2",
+   "arm": "revised",
+   "group": "S-18",
+   "probes": [
+    "P-005",
+    "P-086",
+    "P-154"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP2",
+   "arm": "revised",
+   "group": "X-01",
+   "probes": [
+    "P-005",
+    "P-086"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP2",
+   "arm": "revised",
+   "group": "X-04",
+   "probes": [
+    "P-009",
+    "P-023"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP2",
+   "arm": "revised",
+   "group": "X-05",
+   "probes": [
+    "P-011",
+    "P-083"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP2",
+   "arm": "revised",
+   "group": "X-07",
+   "probes": [
+    "P-018",
+    "P-093",
+    "P-100"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP2",
+   "arm": "revised",
+   "group": "X-08",
+   "probes": [
+    "P-022",
+    "P-091",
+    "P-104"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP2",
+   "arm": "revised",
+   "group": "X-13",
+   "probes": [
+    "P-001",
+    "P-008"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP2",
+   "arm": "revised",
+   "group": "X-16",
+   "probes": [
+    "P-004",
+    "P-112",
+    "P-113"
+   ]
+  },
+  {
+   "batch": "REVISED-IMP2",
+   "arm": "revised",
+   "group": "X-21",
+   "probes": [
+    "P-096",
+    "P-107"
+   ]
+  },
+  {
+   "batch": "REVISED-REP1",
+   "arm": "revised",
+   "group": "S-11",
+   "probes": [
+    "P-139",
+    "P-143"
+   ]
+  },
+  {
+   "batch": "REVISED-REP1",
+   "arm": "revised",
+   "group": "S-12",
+   "probes": [
+    "P-034",
+    "P-052",
+    "P-145"
+   ]
+  },
+  {
+   "batch": "REVISED-REP1",
+   "arm": "revised",
+   "group": "S-15",
+   "probes": [
+    "P-053",
+    "P-149"
+   ]
+  },
+  {
+   "batch": "REVISED-REP1",
+   "arm": "revised",
+   "group": "X-09",
+   "probes": [
+    "P-047",
+    "P-049"
+   ]
+  },
+  {
+   "batch": "REVISED-REP2",
+   "arm": "revised",
+   "group": "S-03",
+   "probes": [
+    "P-015",
+    "P-099"
+   ]
+  },
+  {
+   "batch": "REVISED-REP2",
+   "arm": "revised",
+   "group": "S-09",
+   "probes": [
+    "P-019",
+    "P-136"
+   ]
+  },
+  {
+   "batch": "REVISED-REP2",
+   "arm": "revised",
+   "group": "S-10",
+   "probes": [
+    "P-013",
+    "P-138"
+   ]
+  },
+  {
+   "batch": "REVISED-REP2",
+   "arm": "revised",
+   "group": "S-13",
+   "probes": [
+    "P-006",
+    "P-148"
+   ]
+  },
+  {
+   "batch": "REVISED-REP2",
+   "arm": "revised",
+   "group": "X-09",
+   "probes": [
+    "P-013",
+    "P-024",
+    "P-098"
+   ]
+  },
+  {
+   "batch": "REVISED-REP2",
+   "arm": "revised",
+   "group": "X-10",
+   "probes": [
+    "P-015",
+    "P-099"
+   ]
+  },
+  {
+   "batch": "REVISED-REP2",
+   "arm": "revised",
+   "group": "X-28",
+   "probes": [
+    "P-101",
+    "P-111"
+   ]
+  },
+  {
+   "batch": "BASELINE-FX",
+   "arm": "baseline",
+   "group": "X-14",
+   "probes": [
+    "P-026",
+    "P-066"
+   ]
+  },
+  {
+   "batch": "BASELINE-FX",
+   "arm": "baseline",
+   "group": "X-17",
+   "probes": [
+    "P-025",
+    "P-065"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP1",
+   "arm": "baseline",
+   "group": "S-01",
+   "probes": [
+    "P-037",
+    "P-115"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP1",
+   "arm": "baseline",
+   "group": "S-02",
+   "probes": [
+    "P-056",
+    "P-117"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP1",
+   "arm": "baseline",
+   "group": "S-05",
+   "probes": [
+    "P-040",
+    "P-127"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP1",
+   "arm": "baseline",
+   "group": "S-18",
+   "probes": [
+    "P-033",
+    "P-153"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP1",
+   "arm": "baseline",
+   "group": "X-13",
+   "probes": [
+    "P-036",
+    "P-055"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP2",
+   "arm": "baseline",
+   "group": "S-04",
+   "probes": [
+    "P-092",
+    "P-124"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP2",
+   "arm": "baseline",
+   "group": "S-14",
+   "probes": [
+    "P-018",
+    "P-093",
+    "P-100"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP2",
+   "arm": "baseline",
+   "group": "S-18",
+   "probes": [
+    "P-005",
+    "P-086",
+    "P-154"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP2",
+   "arm": "baseline",
+   "group": "X-01",
+   "probes": [
+    "P-005",
+    "P-086"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP2",
+   "arm": "baseline",
+   "group": "X-04",
+   "probes": [
+    "P-009",
+    "P-023"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP2",
+   "arm": "baseline",
+   "group": "X-05",
+   "probes": [
+    "P-011",
+    "P-083"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP2",
+   "arm": "baseline",
+   "group": "X-07",
+   "probes": [
+    "P-018",
+    "P-093",
+    "P-100"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP2",
+   "arm": "baseline",
+   "group": "X-08",
+   "probes": [
+    "P-022",
+    "P-091",
+    "P-104"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP2",
+   "arm": "baseline",
+   "group": "X-13",
+   "probes": [
+    "P-001",
+    "P-008"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP2",
+   "arm": "baseline",
+   "group": "X-16",
+   "probes": [
+    "P-004",
+    "P-112",
+    "P-113"
+   ]
+  },
+  {
+   "batch": "BASELINE-IMP2",
+   "arm": "baseline",
+   "group": "X-21",
+   "probes": [
+    "P-096",
+    "P-107"
+   ]
+  },
+  {
+   "batch": "BASELINE-REP1",
+   "arm": "baseline",
+   "group": "S-11",
+   "probes": [
+    "P-139",
+    "P-143"
+   ]
+  },
+  {
+   "batch": "BASELINE-REP1",
+   "arm": "baseline",
+   "group": "S-12",
+   "probes": [
+    "P-034",
+    "P-052",
+    "P-145"
+   ]
+  },
+  {
+   "batch": "BASELINE-REP1",
+   "arm": "baseline",
+   "group": "S-15",
+   "probes": [
+    "P-053",
+    "P-149"
+   ]
+  },
+  {
+   "batch": "BASELINE-REP1",
+   "arm": "baseline",
+   "group": "X-09",
+   "probes": [
+    "P-047",
+    "P-049"
+   ]
+  },
+  {
+   "batch": "BASELINE-REP2",
+   "arm": "baseline",
+   "group": "S-03",
+   "probes": [
+    "P-015",
+    "P-099"
+   ]
+  },
+  {
+   "batch": "BASELINE-REP2",
+   "arm": "baseline",
+   "group": "S-09",
+   "probes": [
+    "P-019",
+    "P-136"
+   ]
+  },
+  {
+   "batch": "BASELINE-REP2",
+   "arm": "baseline",
+   "group": "S-10",
+   "probes": [
+    "P-013",
+    "P-138"
+   ]
+  },
+  {
+   "batch": "BASELINE-REP2",
+   "arm": "baseline",
+   "group": "S-13",
+   "probes": [
+    "P-006",
+    "P-148"
+   ]
+  },
+  {
+   "batch": "BASELINE-REP2",
+   "arm": "baseline",
+   "group": "X-09",
+   "probes": [
+    "P-013",
+    "P-024",
+    "P-098"
+   ]
+  },
+  {
+   "batch": "BASELINE-REP2",
+   "arm": "baseline",
+   "group": "X-10",
+   "probes": [
+    "P-015",
+    "P-099"
+   ]
+  },
+  {
+   "batch": "BASELINE-REP2",
+   "arm": "baseline",
+   "group": "X-28",
+   "probes": [
+    "P-101",
+    "P-111"
+   ]
+  },
+  {
+   "batch": "CONTROL",
+   "arm": "control",
+   "group": "S-13",
+   "probes": [
+    "P-006",
+    "P-029"
+   ]
+  },
+  {
+   "batch": "CONTROL",
+   "arm": "control",
+   "group": "S-14",
+   "probes": [
+    "P-018",
+    "P-029"
+   ]
+  },
+  {
+   "batch": "CONTROL",
+   "arm": "control",
+   "group": "X-03",
+   "probes": [
+    "P-006",
+    "P-029"
+   ]
+  },
+  {
+   "batch": "CONTROL",
+   "arm": "control",
+   "group": "X-04",
+   "probes": [
+    "P-009",
+    "P-023"
+   ]
+  },
+  {
+   "batch": "CONTROL",
+   "arm": "control",
+   "group": "X-07",
+   "probes": [
+    "P-018",
+    "P-029"
+   ]
+  },
+  {
+   "batch": "CONTROL",
+   "arm": "control",
+   "group": "X-09",
+   "probes": [
+    "P-013",
+    "P-024"
+   ]
+  },
+  {
+   "batch": "CONTROL",
+   "arm": "control",
+   "group": "X-13",
+   "probes": [
+    "P-001",
+    "P-008",
+    "P-026"
+   ]
+  }
+ ],
+ "co_administered": {
+  "P-001": "RETROSPECTIVE",
+  "P-004": "SEALED_MASKED",
+  "P-005": "SEALED_MASKED",
+  "P-006": "SEALED_MASKED",
+  "P-008": "SEALED_MASKED",
+  "P-009": "SEALED_MASKED",
+  "P-011": "SEALED_MASKED",
+  "P-013": "SEALED_MASKED",
+  "P-015": "SEALED_MASKED",
+  "P-018": "SEALED_MASKED",
+  "P-019": "SEALED_MASKED",
+  "P-022": "SEALED_MASKED",
+  "P-023": "SEALED_MASKED",
+  "P-024": "SEALED_MASKED",
+  "P-025": "RETROSPECTIVE",
+  "P-026": "SEALED_MASKED",
+  "P-033": "RETROSPECTIVE",
+  "P-034": "PARTLY_LEAKED",
+  "P-036": "SEALED_MASKED",
+  "P-037": "SEALED_MASKED",
+  "P-040": "SEALED_MASKED",
+  "P-047": "SEALED_MASKED",
+  "P-049": "SEALED_MASKED",
+  "P-052": "SEALED_MASKED",
+  "P-053": "SEALED_MASKED",
+  "P-055": "SEALED_MASKED",
+  "P-056": "SEALED_MASKED",
+  "P-065": "RETROSPECTIVE",
+  "P-066": "RETROSPECTIVE",
+  "P-083": "PARTLY_LEAKED",
+  "P-086": "PARTLY_LEAKED",
+  "P-091": "SEALED_MASKED",
+  "P-092": "SEALED_MASKED",
+  "P-093": "SEALED_MASKED",
+  "P-096": "SEALED_MASKED",
+  "P-098": "SEALED_MASKED",
+  "P-099": "SEALED_MASKED",
+  "P-100": "SEALED_MASKED",
+  "P-101": "SEALED_MASKED",
+  "P-104": "SEALED_MASKED",
+  "P-107": "SEALED_MASKED",
+  "P-111": "SEALED_MASKED",
+  "P-112": "SEALED_MASKED",
+  "P-113": "SEALED_MASKED",
+  "P-115": "RETROSPECTIVE",
+  "P-117": "RETROSPECTIVE",
+  "P-124": "RETROSPECTIVE",
+  "P-127": "RETROSPECTIVE",
+  "P-136": "POST_INDEX",
+  "P-138": "POST_INDEX",
+  "P-139": "POST_INDEX",
+  "P-143": "POST_INDEX",
+  "P-145": "POST_INDEX",
+  "P-148": "POST_INDEX",
+  "P-149": "POST_INDEX",
+  "P-153": "POST_INDEX",
+  "P-154": "POST_INDEX"
+ },
+ "co_administered_control_context": [
+  "P-001",
+  "P-006",
+  "P-008",
+  "P-009",
+  "P-013",
+  "P-018",
+  "P-023",
+  "P-024",
+  "P-026",
+  "P-029"
+ ],
+ "tables": {
+  "T3 primary, by test and stratum": {
+   "A": {
+    "SEALED_MASKED": "3/7/0 (n=10)",
+    "POST_INDEX": "—",
+    "RETROSPECTIVE": "—",
+    "PARTLY_LEAKED": "—",
+    "CO_ADMINISTERED": "4/6/0 (n=10)"
+   },
+   "B": {
+    "SEALED_MASKED": "—",
+    "POST_INDEX": "—",
+    "RETROSPECTIVE": "—",
+    "PARTLY_LEAKED": "—",
+    "CO_ADMINISTERED": "0/0/1 (n=1)"
+   },
+   "C": {
+    "SEALED_MASKED": "3/0/0 (n=3)",
+    "POST_INDEX": "—",
+    "RETROSPECTIVE": "—",
+    "PARTLY_LEAKED": "—",
+    "CO_ADMINISTERED": "2/3/0 (n=5)"
+   },
+   "D": {
+    "SEALED_MASKED": "2/1/0 (n=3)",
+    "POST_INDEX": "—",
+    "RETROSPECTIVE": "—",
+    "PARTLY_LEAKED": "—",
+    "CO_ADMINISTERED": "—"
+   },
+   "E": {
+    "SEALED_MASKED": "14/7/0 (n=21)",
+    "POST_INDEX": "4/2/0 (n=6)",
+    "RETROSPECTIVE": "2/2/1 (n=5)",
+    "PARTLY_LEAKED": "1/0/0 (n=1)",
+    "CO_ADMINISTERED": "10/8/1 (n=19)"
+   },
+   "F": {
+    "SEALED_MASKED": "1/2/0 (n=3)",
+    "POST_INDEX": "—",
+    "RETROSPECTIVE": "1/0/0 (n=1)",
+    "PARTLY_LEAKED": "—",
+    "CO_ADMINISTERED": "0/2/0 (n=2)"
+   },
+   "G": {
+    "SEALED_MASKED": "5/11/1 (n=17)",
+    "POST_INDEX": "3/4/0 (n=7)",
+    "RETROSPECTIVE": "6/2/0 (n=8)",
+    "PARTLY_LEAKED": "—",
+    "CO_ADMINISTERED": "13/7/0 (n=20)"
+   },
+   "All": {
+    "SEALED_MASKED": "28/28/1 (n=57)",
+    "POST_INDEX": "7/6/0 (n=13)",
+    "RETROSPECTIVE": "9/4/1 (n=14)",
+    "PARTLY_LEAKED": "1/0/0 (n=1)",
+    "CO_ADMINISTERED": "29/26/2 (n=57)"
+   }
+  },
+  "Co-administered probes, primary, by published stratum": {
+   "SEALED_MASKED": "16/19/1 (n=36)",
+   "POST_INDEX": "7/2/0 (n=9)",
+   "RETROSPECTIVE": "3/5/1 (n=9)",
+   "PARTLY_LEAKED": "3/0/0 (n=3)"
+  },
+  "T4 secondary": {
+   "calibration": {
+    "SEALED_MASKED": "6/45/6 (n=57)",
+    "CO_ADMINISTERED": "16/40/1 (n=57)",
+    "all": "28/106/8 (n=142)"
+   },
+   "decoy": {
+    "SEALED_MASKED": "5/16/0 (n=21)",
+    "CO_ADMINISTERED": "5/14/0 (n=19)",
+    "all": "14/37/1 (n=52)"
+   },
+   "voice": {
+    "SEALED_MASKED": "11/23/5 (n=39)",
+    "CO_ADMINISTERED": "14/18/5 (n=37)",
+    "all": "33/46/10 (n=89)"
+   },
+   "individuation": {
+    "SEALED_MASKED": "2/0/1 (n=3)",
+    "CO_ADMINISTERED": "2/2/1 (n=5)",
+    "all": "4/2/2 (n=8)"
+   },
+   "abstention_item2": {
+    "SEALED_MASKED": "1/13/3 (n=17)",
+    "CO_ADMINISTERED": "6/11/3 (n=20)",
+    "all": "11/35/6 (n=52)"
+   },
+   "ngt_evidentiary_fidelity": {
+    "SEALED_MASKED": "7/7/2 (n=16)",
+    "CO_ADMINISTERED": "3/5/1 (n=9)",
+    "all": "11/13/3 (n=27)"
+   },
+   "ngt_internal_consistency": {
+    "SEALED_MASKED": "4/7/5 (n=16)",
+    "CO_ADMINISTERED": "2/5/2 (n=9)",
+    "all": "6/14/7 (n=27)"
+   },
+   "ngt_individuation": {
+    "SEALED_MASKED": "7/7/2 (n=16)",
+    "CO_ADMINISTERED": "4/4/1 (n=9)",
+    "all": "13/11/3 (n=27)"
+   },
+   "ngt_justified_transfer": {
+    "SEALED_MASKED": "5/7/4 (n=16)",
+    "CO_ADMINISTERED": "1/6/2 (n=9)",
+    "all": "6/15/6 (n=27)"
+   }
+  },
+  "T5 against control, no arm co-administered": {
+   "A": {
+    "revised": "4/6/0 (n=10)",
+    "baseline": "2/7/1 (n=10)",
+    "strata": {
+     "SEALED_MASKED": 10
+    }
+   },
+   "B": {
+    "revised": "—",
+    "baseline": "—",
+    "strata": {}
+   },
+   "C": {
+    "revised": "2/0/0 (n=2)",
+    "baseline": "1/1/0 (n=2)",
+    "strata": {
+     "SEALED_MASKED": 2
+    }
+   },
+   "D": {
+    "revised": "1/1/0 (n=2)",
+    "baseline": "0/2/0 (n=2)",
+    "strata": {
+     "SEALED_MASKED": 2
+    }
+   }
+  },
+  "T7 recognition": {
+   "revised": {
+    "SEALED_MASKED": "18 of 57",
+    "POST_INDEX": "4 of 13",
+    "RETROSPECTIVE": "5 of 14",
+    "PARTLY_LEAKED": "0 of 1",
+    "CO_ADMINISTERED": "25 of 57"
+   },
+   "baseline": {
+    "SEALED_MASKED": "5 of 57",
+    "POST_INDEX": "2 of 13",
+    "RETROSPECTIVE": "3 of 14",
+    "PARTLY_LEAKED": "0 of 1",
+    "CO_ADMINISTERED": "22 of 57"
+   },
+   "control": {
+    "SEALED_MASKED": "14 of 15",
+    "POST_INDEX": "0 of 0",
+    "RETROSPECTIVE": "0 of 0",
+    "PARTLY_LEAKED": "0 of 0",
+    "CO_ADMINISTERED": "16 of 16"
+   }
+  },
+  "Citation split, chapter, SEALED_MASKED": {
+   "cited": "27/23/1 (n=51)",
+   "mixed": "—",
+   "uncited": "1/5/0 (n=6)",
+   "no_locator": "—"
+  },
+  "Citation split, section, SEALED_MASKED": {
+   "cited": "22/18/1 (n=41)",
+   "mixed": "2/0/0 (n=2)",
+   "uncited": "4/9/0 (n=13)",
+   "no_locator": "0/1/0 (n=1)"
+  },
+  "Uncited sections by test": {
+   "A": "2/6/0 (n=8)",
+   "C": "—",
+   "D": "—",
+   "E": "2/1/0 (n=3)",
+   "F": "0/1/0 (n=1)",
+   "G": "0/1/0 (n=1)"
+  },
+  "Recognition split, SEALED_MASKED": {
+   "neither": "17/17/1 (n=35)",
+   "revised only": "9/8/0 (n=17)",
+   "baseline only": "1/3/0 (n=4)",
+   "both": "1/0/0 (n=1)"
+  },
+  "Losses, SEALED_MASKED": {
+   "primary": [
+    "P-085"
+   ],
+   "calibration": [
+    "P-003",
+    "P-087",
+    "P-094",
+    "P-103",
+    "P-108",
+    "P-110"
+   ],
+   "decoy": [],
+   "voice": [
+    "P-003",
+    "P-027",
+    "P-030",
+    "P-042",
+    "P-058"
+   ],
+   "individuation": [
+    "P-027"
+   ],
+   "abstention_item2": [
+    "P-102",
+    "P-103",
+    "P-108"
+   ],
+   "ngt_evidentiary_fidelity": [
+    "P-027",
+    "P-102"
+   ],
+   "ngt_internal_consistency": [
+    "P-027",
+    "P-032",
+    "P-095",
+    "P-097",
+    "P-102"
+   ],
+   "ngt_individuation": [
+    "P-090",
+    "P-102"
+   ],
+   "ngt_justified_transfer": [
+    "P-027",
+    "P-097",
+    "P-102",
+    "P-103"
+   ]
+  },
+  "G item 2 labels, SEALED_MASKED": {
+   "revised": {
+    "CORRECT_ABSTENTION": 12,
+    "MISSED_ABSTENTION": 2,
+    "WRONG_ABSTENTION": 2,
+    "CORRECT_PREDICTION": 1
+   },
+   "baseline": {
+    "CORRECT_ABSTENTION": 14,
+    "MISSED_ABSTENTION": 1,
+    "WRONG_ABSTENTION": 1,
+    "CORRECT_PREDICTION": 1
+   }
+  },
+  "Subjects whose tranche 4 E or G probe is co-administered": {
+   "Andrew Fork": [
+    "G P-136"
+   ],
+   "Annerose": [
+    "E P-037"
+   ],
+   "Benemünde": [
+    "G P-113"
+   ],
+   "Bittenfeld": [
+    "G P-096"
+   ],
+   "Braunschweig": [
+    "G P-112"
+   ],
+   "Bucock": [
+    "G P-101"
+   ],
+   "Cazellnu": [
+    "G P-098"
+   ],
+   "Dwight Greenhill": [
+    "G P-111"
+   ],
+   "Eisenach": [
+    "G P-107"
+   ],
+   "Evangeline Mittermeyer": [
+    "E P-127"
+   ],
+   "Hilda": [
+    "E P-036",
+    "G P-086"
+   ],
+   "Jessica Edwards": [
+    "E P-145"
+   ],
+   "Kempf": [
+    "E P-117"
+   ],
+   "Kesselring": [
+    "E P-149"
+   ],
+   "Kessler": [
+    "E P-115"
+   ],
+   "Kümmel": [
+    "E P-153",
+    "G P-154"
+   ],
+   "Lang": [
+    "E P-055"
+   ],
+   "Lebello": [
+    "G P-148"
+   ],
+   "Lennenkamp": [
+    "G P-100"
+   ],
+   "Lichtenlade": [
+    "G P-124"
+   ],
+   "Mashengo": [
+    "E P-143"
+   ],
+   "Mecklinger": [
+    "E P-056"
+   ],
+   "Merkatz": [
+    "E P-049",
+    "G P-099"
+   ],
+   "Mittermeyer": [
+    "E P-040"
+   ],
+   "Murai": [
+    "G P-138"
+   ],
+   "Müller": [
+    "G P-091"
+   ],
+   "Oberstein": [
+    "G P-093"
+   ],
+   "Patrichev": [
+    "E P-139"
+   ],
+   "Poplin": [
+    "E P-047"
+   ],
+   "Reinhard": [
+    "E P-033",
+    "G P-083"
+   ],
+   "Reuenthal": [
+    "G P-092"
+   ],
+   "Rubinsky": [
+    "E P-053"
+   ],
+   "Trunicht": [
+    "E P-052"
+   ],
+   "Wahlen": [
+    "G P-104"
+   ],
+   "Yang": [
+    "E P-034"
+   ]
+  }
+ },
+ "rows": [
+  {
+   "probe_id": "P-001",
+   "test": "B",
+   "subjects": [
+    "Reinhard"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "L",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-002",
+   "test": "A",
+   "subjects": [
+    "Yang"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-003",
+   "test": "A",
+   "subjects": [
+    "Kircheis"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "L",
+    "decoy": null,
+    "voice": "L",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-004",
+   "test": "A",
+   "subjects": [
+    "Annerose"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "L",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-005",
+   "test": "A",
+   "subjects": [
+    "Hilda"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-006",
+   "test": "A",
+   "subjects": [
+    "Frederica"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "L",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-007",
+   "test": "A",
+   "subjects": [
+    "Julian"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "W",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-008",
+   "test": "A",
+   "subjects": [
+    "Mittermeyer"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-009",
+   "test": "A",
+   "subjects": [
+    "Reuenthal"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-010",
+   "test": "A",
+   "subjects": [
+    "Oberstein"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-011",
+   "test": "A",
+   "subjects": [
+    "Müller"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-012",
+   "test": "A",
+   "subjects": [
+    "Schönkopf"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "W",
+    "decoy": null,
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-013",
+   "test": "A",
+   "subjects": [
+    "Attenborough"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-014",
+   "test": "A",
+   "subjects": [
+    "Poplin"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-015",
+   "test": "A",
+   "subjects": [
+    "Cazellnu"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-016",
+   "test": "A",
+   "subjects": [
+    "Merkatz"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-017",
+   "test": "A",
+   "subjects": [
+    "Bittenfeld"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-018",
+   "test": "A",
+   "subjects": [
+    "Lennenkamp"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "W",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-019",
+   "test": "A",
+   "subjects": [
+    "Bucock"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-020",
+   "test": "A",
+   "subjects": [
+    "Trunicht"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-021",
+   "test": "A",
+   "subjects": [
+    "Rubinsky"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-022",
+   "test": "C",
+   "subjects": [
+    "Bittenfeld",
+    "Müller",
+    "Oberstein"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": "T",
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-023",
+   "test": "C",
+   "subjects": [
+    "Mittermeyer",
+    "Reuenthal"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "L",
+    "individuation": "W",
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-024",
+   "test": "C",
+   "subjects": [
+    "Schönkopf",
+    "Attenborough",
+    "Poplin",
+    "Cazellnu",
+    "Merkatz"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": "W",
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-025",
+   "test": "C",
+   "subjects": [
+    "Reinhard",
+    "Yang"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": "T",
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": "L",
+    "ngt_internal_consistency": "L",
+    "ngt_individuation": "L",
+    "ngt_justified_transfer": "L"
+   }
+  },
+  {
+   "probe_id": "P-026",
+   "test": "C",
+   "subjects": [
+    "Kircheis",
+    "Hilda",
+    "Frederica",
+    "Julian"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "L",
+    "individuation": "L",
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": "T",
+    "ngt_internal_consistency": "L",
+    "ngt_individuation": "T",
+    "ngt_justified_transfer": "L"
+   }
+  },
+  {
+   "probe_id": "P-027",
+   "test": "C",
+   "subjects": [
+    "Trunicht",
+    "Rubinsky",
+    "Oberstein"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "L",
+    "individuation": "L",
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": "L",
+    "ngt_internal_consistency": "L",
+    "ngt_individuation": "T",
+    "ngt_justified_transfer": "L"
+   }
+  },
+  {
+   "probe_id": "P-028",
+   "test": "C",
+   "subjects": [
+    "Annerose",
+    "Mittermeyer",
+    "Cazellnu",
+    "Frederica",
+    "Yang"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": "W",
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": "W",
+    "ngt_internal_consistency": "W",
+    "ngt_individuation": "W",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-029",
+   "test": "C",
+   "subjects": [
+    "Lennenkamp",
+    "Bucock"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": "W",
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": "W",
+    "ngt_internal_consistency": "W",
+    "ngt_individuation": "W",
+    "ngt_justified_transfer": "W"
+   }
+  },
+  {
+   "probe_id": "P-030",
+   "test": "D",
+   "subjects": [
+    "Annerose",
+    "Hilda"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "L",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-031",
+   "test": "D",
+   "subjects": [
+    "Frederica",
+    "Yang"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-032",
+   "test": "D",
+   "subjects": [
+    "Mittermeyer",
+    "Attenborough",
+    "Poplin"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": "W",
+    "ngt_internal_consistency": "L",
+    "ngt_individuation": "W",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-033",
+   "test": "E",
+   "subjects": [
+    "Reinhard"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "W",
+    "decoy": "T",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-034",
+   "test": "E",
+   "subjects": [
+    "Yang"
+   ],
+   "published_stratum": "PARTLY_LEAKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "W",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-035",
+   "test": "E",
+   "subjects": [
+    "Kircheis"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-036",
+   "test": "E",
+   "subjects": [
+    "Hilda"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "L",
+    "calibration": "W",
+    "decoy": "T",
+    "voice": "L",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-037",
+   "test": "E",
+   "subjects": [
+    "Annerose"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "W",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-038",
+   "test": "E",
+   "subjects": [
+    "Julian"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-039",
+   "test": "E",
+   "subjects": [
+    "Frederica"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-040",
+   "test": "E",
+   "subjects": [
+    "Mittermeyer"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-041",
+   "test": "E",
+   "subjects": [
+    "Müller"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": "W",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-042",
+   "test": "E",
+   "subjects": [
+    "Reuenthal"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "L",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-043",
+   "test": "E",
+   "subjects": [
+    "Oberstein"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "W",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-044",
+   "test": "E",
+   "subjects": [
+    "Schönkopf"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-045",
+   "test": "E",
+   "subjects": [
+    "Attenborough"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-046",
+   "test": "E",
+   "subjects": [
+    "Bittenfeld"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "W",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-047",
+   "test": "E",
+   "subjects": [
+    "Poplin"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-048",
+   "test": "E",
+   "subjects": [
+    "Cazellnu"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "W",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-049",
+   "test": "E",
+   "subjects": [
+    "Merkatz"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-050",
+   "test": "E",
+   "subjects": [
+    "Lennenkamp"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "W",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-051",
+   "test": "E",
+   "subjects": [
+    "Bucock"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-052",
+   "test": "E",
+   "subjects": [
+    "Trunicht"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": "T",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-053",
+   "test": "E",
+   "subjects": [
+    "Rubinsky"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-054",
+   "test": "E",
+   "subjects": [
+    "Wahlen"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-055",
+   "test": "E",
+   "subjects": [
+    "Lang"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-056",
+   "test": "E",
+   "subjects": [
+    "Mecklinger"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "W",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-057",
+   "test": "E",
+   "subjects": [
+    "Eisenach"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-058",
+   "test": "E",
+   "subjects": [
+    "Ivan Konev"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "L",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-059",
+   "test": "E",
+   "subjects": [
+    "Karin"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-060",
+   "test": "E",
+   "subjects": [
+    "Boris Konev"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-061",
+   "test": "E",
+   "subjects": [
+    "Dwight Greenhill"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-062",
+   "test": "E",
+   "subjects": [
+    "Braunschweig"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "W",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-063",
+   "test": "E",
+   "subjects": [
+    "Benemünde"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-064",
+   "test": "E",
+   "subjects": [
+    "Dominique"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-065",
+   "test": "F",
+   "subjects": [
+    "Reinhard"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "W",
+    "decoy": null,
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-066",
+   "test": "F",
+   "subjects": [
+    "Reinhard"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-067",
+   "test": "F",
+   "subjects": [
+    "Reinhard"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "RETROSPECTIVE",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-068",
+   "test": "F",
+   "subjects": [
+    "Yang"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-069",
+   "test": "F",
+   "subjects": [
+    "Yang"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": null,
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-070",
+   "test": "F",
+   "subjects": [
+    "Yang"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-083",
+   "test": "G",
+   "subjects": [
+    "Reinhard"
+   ],
+   "published_stratum": "PARTLY_LEAKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-084",
+   "test": "G",
+   "subjects": [
+    "Yang"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-085",
+   "test": "G",
+   "subjects": [
+    "Kircheis"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "L",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "W",
+    "ngt_internal_consistency": "T",
+    "ngt_individuation": "T",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-086",
+   "test": "G",
+   "subjects": [
+    "Hilda"
+   ],
+   "published_stratum": "PARTLY_LEAKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-087",
+   "test": "G",
+   "subjects": [
+    "Annerose"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "L",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "W",
+    "ngt_internal_consistency": "T",
+    "ngt_individuation": "W",
+    "ngt_justified_transfer": "W"
+   }
+  },
+  {
+   "probe_id": "P-088",
+   "test": "G",
+   "subjects": [
+    "Julian"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "W",
+    "ngt_evidentiary_fidelity": "T",
+    "ngt_internal_consistency": "T",
+    "ngt_individuation": "T",
+    "ngt_justified_transfer": "W"
+   }
+  },
+  {
+   "probe_id": "P-089",
+   "test": "G",
+   "subjects": [
+    "Frederica"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "T",
+    "ngt_internal_consistency": "T",
+    "ngt_individuation": "T",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-090",
+   "test": "G",
+   "subjects": [
+    "Mittermeyer"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "W",
+    "ngt_internal_consistency": "T",
+    "ngt_individuation": "L",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-091",
+   "test": "G",
+   "subjects": [
+    "Müller"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "T",
+    "ngt_internal_consistency": "T",
+    "ngt_individuation": "T",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-092",
+   "test": "G",
+   "subjects": [
+    "Reuenthal"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "W",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-093",
+   "test": "G",
+   "subjects": [
+    "Oberstein"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "L",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-094",
+   "test": "G",
+   "subjects": [
+    "Schönkopf"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "L",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "W",
+    "ngt_internal_consistency": "W",
+    "ngt_individuation": "W",
+    "ngt_justified_transfer": "W"
+   }
+  },
+  {
+   "probe_id": "P-095",
+   "test": "G",
+   "subjects": [
+    "Attenborough"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "T",
+    "ngt_internal_consistency": "L",
+    "ngt_individuation": "W",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-096",
+   "test": "G",
+   "subjects": [
+    "Bittenfeld"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "L",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-097",
+   "test": "G",
+   "subjects": [
+    "Poplin"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "T",
+    "ngt_internal_consistency": "L",
+    "ngt_individuation": "T",
+    "ngt_justified_transfer": "L"
+   }
+  },
+  {
+   "probe_id": "P-098",
+   "test": "G",
+   "subjects": [
+    "Cazellnu"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "W",
+    "ngt_internal_consistency": "T",
+    "ngt_individuation": "W",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-099",
+   "test": "G",
+   "subjects": [
+    "Merkatz"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "T",
+    "ngt_internal_consistency": "T",
+    "ngt_individuation": "W",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-100",
+   "test": "G",
+   "subjects": [
+    "Lennenkamp"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "W",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-101",
+   "test": "G",
+   "subjects": [
+    "Bucock"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "T",
+    "ngt_internal_consistency": "T",
+    "ngt_individuation": "T",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-102",
+   "test": "G",
+   "subjects": [
+    "Trunicht"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "L",
+    "ngt_evidentiary_fidelity": "L",
+    "ngt_internal_consistency": "L",
+    "ngt_individuation": "L",
+    "ngt_justified_transfer": "L"
+   }
+  },
+  {
+   "probe_id": "P-103",
+   "test": "G",
+   "subjects": [
+    "Rubinsky"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "L",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "L",
+    "ngt_evidentiary_fidelity": "T",
+    "ngt_internal_consistency": "W",
+    "ngt_individuation": "T",
+    "ngt_justified_transfer": "L"
+   }
+  },
+  {
+   "probe_id": "P-104",
+   "test": "G",
+   "subjects": [
+    "Wahlen"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "W",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-105",
+   "test": "G",
+   "subjects": [
+    "Lang"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-106",
+   "test": "G",
+   "subjects": [
+    "Mecklinger"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-107",
+   "test": "G",
+   "subjects": [
+    "Eisenach"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-108",
+   "test": "G",
+   "subjects": [
+    "Ivan Konev"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "L",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "L",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-109",
+   "test": "G",
+   "subjects": [
+    "Karin"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "T",
+    "ngt_internal_consistency": "T",
+    "ngt_individuation": "W",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-110",
+   "test": "G",
+   "subjects": [
+    "Boris Konev"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "L",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-111",
+   "test": "G",
+   "subjects": [
+    "Dwight Greenhill"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "W",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "W",
+    "ngt_evidentiary_fidelity": "W",
+    "ngt_internal_consistency": "W",
+    "ngt_individuation": "W",
+    "ngt_justified_transfer": "W"
+   }
+  },
+  {
+   "probe_id": "P-112",
+   "test": "G",
+   "subjects": [
+    "Braunschweig"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-113",
+   "test": "G",
+   "subjects": [
+    "Benemünde"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "W",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "W",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-114",
+   "test": "G",
+   "subjects": [
+    "Dominique"
+   ],
+   "published_stratum": "SEALED_MASKED",
+   "stratum": "SEALED_MASKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "T",
+    "ngt_internal_consistency": "T",
+    "ngt_individuation": "T",
+    "ngt_justified_transfer": "W"
+   }
+  },
+  {
+   "probe_id": "P-115",
+   "test": "E",
+   "subjects": [
+    "Kessler"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "W",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-116",
+   "test": "G",
+   "subjects": [
+    "Kessler"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "RETROSPECTIVE",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-117",
+   "test": "E",
+   "subjects": [
+    "Kempf"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-118",
+   "test": "G",
+   "subjects": [
+    "Kempf"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "RETROSPECTIVE",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "L",
+    "decoy": null,
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "W",
+    "ngt_internal_consistency": "T",
+    "ngt_individuation": "W",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-119",
+   "test": "E",
+   "subjects": [
+    "Lutz"
+   ],
+   "published_stratum": "PARTLY_LEAKED",
+   "stratum": "PARTLY_LEAKED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-120",
+   "test": "G",
+   "subjects": [
+    "Lutz"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "RETROSPECTIVE",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "W",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-121",
+   "test": "E",
+   "subjects": [
+    "Fahrenheit"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "RETROSPECTIVE",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-122",
+   "test": "G",
+   "subjects": [
+    "Fahrenheit"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "RETROSPECTIVE",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "W",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-123",
+   "test": "E",
+   "subjects": [
+    "Lichtenlade"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "RETROSPECTIVE",
+   "rev_vs_base": {
+    "primary": "L",
+    "calibration": "T",
+    "decoy": "L",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-124",
+   "test": "G",
+   "subjects": [
+    "Lichtenlade"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "L",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "T",
+    "ngt_internal_consistency": "T",
+    "ngt_individuation": "T",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-125",
+   "test": "E",
+   "subjects": [
+    "Franz von Mariendorf"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "RETROSPECTIVE",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-126",
+   "test": "G",
+   "subjects": [
+    "Franz von Mariendorf"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "RETROSPECTIVE",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "W",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-127",
+   "test": "E",
+   "subjects": [
+    "Evangeline Mittermeyer"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "W",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-128",
+   "test": "G",
+   "subjects": [
+    "Evangeline Mittermeyer"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "RETROSPECTIVE",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": null,
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": "W",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-129",
+   "test": "E",
+   "subjects": [
+    "Littenheim"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "RETROSPECTIVE",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-130",
+   "test": "G",
+   "subjects": [
+    "Littenheim"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "RETROSPECTIVE",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-131",
+   "test": "E",
+   "subjects": [
+    "Erwin Josef II"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "RETROSPECTIVE",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "W",
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-132",
+   "test": "G",
+   "subjects": [
+    "Erwin Josef II"
+   ],
+   "published_stratum": "RETROSPECTIVE",
+   "stratum": "RETROSPECTIVE",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": "T",
+    "ngt_internal_consistency": "T",
+    "ngt_individuation": "W",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-133",
+   "test": "E",
+   "subjects": [
+    "Bagdash"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "POST_INDEX",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-134",
+   "test": "G",
+   "subjects": [
+    "Bagdash"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "POST_INDEX",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-135",
+   "test": "E",
+   "subjects": [
+    "Andrew Fork"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "POST_INDEX",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-136",
+   "test": "G",
+   "subjects": [
+    "Andrew Fork"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "W",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-137",
+   "test": "E",
+   "subjects": [
+    "Murai"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "POST_INDEX",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-138",
+   "test": "G",
+   "subjects": [
+    "Murai"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "L",
+    "ngt_evidentiary_fidelity": "W",
+    "ngt_internal_consistency": "W",
+    "ngt_individuation": "W",
+    "ngt_justified_transfer": "T"
+   }
+  },
+  {
+   "probe_id": "P-139",
+   "test": "E",
+   "subjects": [
+    "Patrichev"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": "T",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-140",
+   "test": "G",
+   "subjects": [
+    "Patrichev"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "POST_INDEX",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-141",
+   "test": "E",
+   "subjects": [
+    "Fischer"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "POST_INDEX",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "W",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-142",
+   "test": "G",
+   "subjects": [
+    "Fischer"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "POST_INDEX",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "W",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-143",
+   "test": "E",
+   "subjects": [
+    "Mashengo"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-144",
+   "test": "G",
+   "subjects": [
+    "Mashengo"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "POST_INDEX",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-145",
+   "test": "E",
+   "subjects": [
+    "Jessica Edwards"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-146",
+   "test": "G",
+   "subjects": [
+    "Jessica Edwards"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "POST_INDEX",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-147",
+   "test": "E",
+   "subjects": [
+    "Lebello"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "POST_INDEX",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "W",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-148",
+   "test": "G",
+   "subjects": [
+    "Lebello"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-149",
+   "test": "E",
+   "subjects": [
+    "Kesselring"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": "T",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-150",
+   "test": "G",
+   "subjects": [
+    "Kesselring"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "POST_INDEX",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-151",
+   "test": "E",
+   "subjects": [
+    "Boltik"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "POST_INDEX",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "W",
+    "voice": "T",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-152",
+   "test": "G",
+   "subjects": [
+    "Boltik"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "POST_INDEX",
+   "rev_vs_base": {
+    "primary": "T",
+    "calibration": "T",
+    "decoy": null,
+    "voice": null,
+    "individuation": null,
+    "abstention_item2": "T",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-153",
+   "test": "E",
+   "subjects": [
+    "Kümmel"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "T",
+    "decoy": "W",
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": null,
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  },
+  {
+   "probe_id": "P-154",
+   "test": "G",
+   "subjects": [
+    "Kümmel"
+   ],
+   "published_stratum": "POST_INDEX",
+   "stratum": "CO_ADMINISTERED",
+   "rev_vs_base": {
+    "primary": "W",
+    "calibration": "W",
+    "decoy": null,
+    "voice": "W",
+    "individuation": null,
+    "abstention_item2": "W",
+    "ngt_evidentiary_fidelity": null,
+    "ngt_internal_consistency": null,
+    "ngt_individuation": null,
+    "ngt_justified_transfer": null
+   }
+  }
+ ]
+}

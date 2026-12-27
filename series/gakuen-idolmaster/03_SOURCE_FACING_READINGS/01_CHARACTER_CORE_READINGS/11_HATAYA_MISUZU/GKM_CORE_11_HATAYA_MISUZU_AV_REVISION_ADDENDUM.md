@@ -3,19 +3,34 @@ series: GKM
 generation: V2
 status: canonical
 do_not_use_as_current_authority: false
-last_updated: '2026-09-10'
+last_updated: "2026-12-05 — guarded event/support write-through"
 artifact_type: claim_revision_ledger
 scope: CHARACTER_HATAYA_MISUZU_PHASE3_AV_ADDENDUM
 character: Hataya Misuzu / 秦谷美鈴
 supersedes: []
 superseded_by: []
 source_boundary: "AVE-FULL-20260910: 27 source recordings computationally processed; 565 sampled still points reviewed; no fresh direct listening or continuous-motion review. Earlier evidence generations retain their stated provenance."
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
 ---
 
 > **Repository adoption — 2026-09-10.** This is the owner-requested branch revision of the exported rebuild. Pre-import candidate labels and repository-state statements in preserved records describe their original execution. Current analytical use remains bounded by the stated evidence modalities. The [import record](../../../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_AVE_FULL_REBUILD_IMPORT_20260910.md) identifies export hashes and repository transformations.
 
 
 # Misuzu — current AV integration addendum
+
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## An audible admission and a deliberate non-answer
+
+The earlier April Misuzu voices her intention to evade a scheduled lesson. Her final phrase about being found is incomplete in the newly focused hearing. In Q803 she voices the whole answer to Lilja. Its completeness still leaves concern and advance planning undecided. [Concert promise and skipped class](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+## Decisions, outcomes and first-person feeling · December 7
+
+Revise the drink-and-towel episode to an audible reconsideration and stated future arrangement. Preserve the practical reach and boundary problem in the chocolate planning. On the train, strengthen Misuzu’s explicitly voiced pleasure in renewed companionship. The supposed distinct train rumble and a view of the coastline in part 01 have been withdrawn. These are later person-specific support decisions with separate playback provenance from the 45-claim rebuild. [Misuzu’s supplies, chocolate and train journey](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
+## Carbon carry-forward — 2026-11-25
+
+The café maintains ordinary co-presence after an actual disagreement about whether repair applies to Rinha. The voice identity in a remembered or masked scene stays distinct from a literally shown body or attribution of the remembered speaker's intention. The September 45-claim rebuild and latest perceptual corrections have different authority. The named singing and ending witnesses cannot close a person-wide romance or ending-dispatch claim. [Current recorded-evidence scope](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARBON_CHARACTER_RECONCILIATION_20261125.md). Earlier accounting and source locks below describe their own revisions.
 
 This is the adopted audiovisual companion for the unchanged canonical textual core. It preserves all 18 original MZ-R identifiers and the complete repository addendum below. These 18 integration rows are separate from the 45 MZ-AV evidence-matrix claims; their inherited transition labels are not automatically current AV confidence categories.
 
@@ -129,3 +144,29 @@ For current authority, retrieve:
 → relevant specialist document
 → `GKM_MISUZU_AV_EVIDENCE_AND_METRICS_MATRIX.md`
 → source manifest / exact AV source / Source Lock locator.
+
+## Recorded Event 023 evidence — 2026-11-25
+
+**STRENGTHEN**, exact scene scope. Part 03 L223–232 gives Misuzu's giving formula. Part 04 L219–221 is her recalled daily nap request. In part 05 L268–281 her gift response moves from bright to quiet, and at L296 she voices her planned bedtime listening. Her delivery varies while retaining polite speech. The written emphasis on important people and the future bedtime plan remain separately attributable. [Guarded Event 023 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_023_PRIVATE_PERFORMANCE_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Recorded exchange and scope — 2026-11-26
+
+Misuzu gives her own reasons for volunteering, examines the proposals, and suggests turning Ume’s idea into practical work. She asks for the floor before proposing that they finish the work together. Her earlier formal apology is separately audible, with the ensuing self-description crossing the first guard. The plan leaves her private motives and the final result open. [Guarded Event 005 and 024 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md#ume-and-misuzu-agree-to-work-together)
+
+## Recorded moon-viewing and its remembered quarrel
+
+Misuzu points to their resumed shared life and agrees it has not returned to its old form. She says she will stop asking Temari to sing together and gives up the aim of being Temari’s wings. Misuzu still intends to use her own method to make Temari shine. She keeps her polite address even when her remembered reply is forceful. In the present she includes her own inaction in the account of what went wrong. One backing recedes around Temari's question and another enters near Misuzu's answer in part 01. Part 02 carries its heard backing across remembered and present turns. The exact upper-bound score change is unresolved. No observed rendition of the earlier song follows. [Guarded moon-viewing adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_TEMARI_MISUZU_MOON_VIEWING_PERCEPTUAL_ADJUDICATION_20261126.md#misuzu-gives-up-one-role-and-keeps-an-aim).
+
+## Five guarded SyngUp support scenes
+
+The listening supports distinct deliveries in her admission of enjoyment, hesitation and lunch assent, filtered question over the phone and voiced changes in her dream and its waking frame. Person scopes are Q766/A, Q788/B, Q713/D and Q714/E. [Guarded SyngUp adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Misuzu’s council meal proposal response — 2026-12-03
+
+**STRENGTHEN — Misuzu Q577, Event 025 part 03 CX1.** Misuzu asks China why she proposes the meal, describes sparing the seniors extra work while expressing gratitude, volunteers to handle the menu and says acting for people important to her and for herself is no bother. Her L234, L278/282, L304/324 and L339/343 carry that answer. The accepted range includes her completed L343. Ume’s next proposal at L345 is excluded. China independently proposes shared funding and gives her own reasons. A warm reported chuckle belongs to the menu discussion, with no exclusive motive or settled dish. In CX2 Misuzu's observed offers have contextual standing only. Her other requests and individual Gate E are separate. [Exact guarded evidence](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Accepted event/support write-through — 2026-12-05
+
+Three Misuzu own-person answers enter dated body additions in §§2 and 9 and the Phase-4/5 pointer index. STRENGTHEN reciprocal ordinary pleasure and her own competitive route; PRESERVE Q710’s unspoken anticipation while sharpening the voice/room/inner distinction. REVISE the Q762 score-absence account and Q764 attribution; REJECT directly heard/seen Misuzu participation in U02. Q764 and the separate Q573 remain zero-answer retirements, and the already public Q577 is preserved.
+
+The [substantive guarded adjudication](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md) and [exact source, recording, receipt and clause index](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json) own the evidence. The parent cores now place the consequences in their existing analytical sections. Superseded request registers, Phase 3 completion/accounting records, original matrices and seals retain their bytes. This receiving adds no fresh author hearing, continuous-motion review, local answer credit or gate decision. Individual Gate E and corpus Gates F/G remain open.

@@ -10,11 +10,13 @@ source_boundary: Six complete song communications, eight rendered performances, 
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-21'
+last_updated: '2026-08-21; 2026-12-03 — Manifest 41 scoped support receiving'
 title: Kuramoto China — Music, MV, and Performance Close Reading
 ---
 
 # GKM — KURAMOTO CHINA MUSIC, MV, AND PERFORMANCE CLOSE READING
+
+> **Current recording scopes — 2026-12-03.** Read the [character-local current reconciliation](GKM_CHINA_CARBON_AV_UPDATE_20261125.md) for accepted edition and performance qualifications. The [three-scene support adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) adds only dialogue-score and reported-performance distinctions, with its own source/guard limits. Historical song metrics and release accounting below are unchanged.
 
 ## 0. Scope
 
@@ -427,3 +429,15 @@ China’s music does not move from softness to strength in a straight line. It m
 The strongest musical formulation is:
 
 > **Wonder becomes mature in China not when it ends, but when it learns whom it must answer.**
+
+## Manifest 41 dialogue-score dramaturgy — 2026-12-03
+
+Q645 and Q708 add dialogue-score dramaturgy, not new sung repertoire. In support 2-0029 part 02 the authored daily-002 stop at L106 precedes Temari’s warning; pretty-001 is scheduled with China’s kindness claim. Native hearings report a bare interval and warm new accompaniment. This frames China’s earnest reading without proving Temari’s motive or erasing her earlier concession and later disagreement.
+
+In support 3-0006 part 03 the daily-001 stop at L63 exposes two reported breaths before China’s model-choice declaration; pretty-001 is scheduled with that aspiration. Nervous courage, solemnity and bashfulness remain competing weights. Authored fadeTime1 and cue identities are distinct from measured acoustic cutoff or exact silence. The three greetings are spoken, despite a ♪ glyph; neither a song performance nor a fixed multi-day montage follows.
+
+[Source/recording identities, exact guards and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). Individual Gate E remains OPEN; Source Lock 1.2 rev88 is unchanged.
+
+## Dialogue score, remembered taste and received appraisal — 2026-12-03
+
+In Event 025 CX1 the backing recedes around China’s proposal and returns during her explanation. L216/L246 locate authored instructions. CX2 the pause and lowered backing before Tsubame’s L565 praise leave the voice audible. For the later reaction, the authored L589 score shares the L586 display clock, and L593–595 assign three junior voices 0.100 script seconds later. The historical mix places the score in that reaction range without proving exact acoustic simultaneity. In CX3 the reported nonlexical sounds belong to Kotone rather than China. Event 007 H04 is Temari’s short English backed solo. These comparisons expand dialogue and score analysis; the China musical profile remains grounded in the earlier independently checked solo, duet, game and authored-MV editions. [Exact guarded evidence](GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

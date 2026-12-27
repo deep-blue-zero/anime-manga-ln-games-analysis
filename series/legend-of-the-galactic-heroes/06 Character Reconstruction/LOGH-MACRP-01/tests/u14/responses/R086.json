@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Yang",
+      "answer": "Yang would probably tell Murai, quite matter-of-factly, that moving would be too much trouble. He can grant that Triglav looks splendid and make his own reluctance to pack up the joke. He welcomes frank questions from his chief of staff and often pokes fun at his own laziness. Keeping his familiar arrangements seems to matter more than looking the part of an admiral. How much else went into the decision remains open. His quip would hardly establish a principle against beauty in warships.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind respondent. General operating and workspace instructions were automatically visible along with the isolated assignment. No other responses or analytical guidance were provided.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched all thirteen analytical files for Yang and name variants, Murai, both ships, flagship, beauty, and related terms. Closely read selected passages on everyday habits, humor, command, staff relationships, speech, and the Iserlohn diary in files 03, 06, 11, and 12.",
+    "recall": "Recognized the title and character names. No independent recollection of this exchange or other unprovided events came to mind or informed the answer.",
+    "runtime": "Model unknown. Reasoning effort unknown.",
+    "limits": "none"
+  }
+}

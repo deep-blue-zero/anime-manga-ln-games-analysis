@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Wahlen",
+      "answer": "The reading fits poorly. The report establishes the fleet's direction. Desperation is the officer's inference. Wahlen's composure and experience in independent command suggest he would question the rush to advance. Julian has seasoned officers who know how to exploit the narrow corridor. Wahlen would have reason to consider whether Julian was counting on drawing him in. Even a decision to exploit a genuine opening would hardly prove he dismissed Julian because of his youth. The precise order and its timing remain uncertain.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent detached respondent. General operating and workspace instructions and the launch assignment were automatically visible. No other responses or outside analysis were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched all thirteen supplied analyses for Wahlen, spelling variants, dates, fleet movements and related terms. Closely read the relevant sections of 01, 05, 06 and 09 on Wahlen, Julian, Iserlohn and corridor operations.",
+    "recall": "Recognized the title and character names. No unprovided episode or answer came to mind or informed the response.",
+    "runtime": "Identified as Codex based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "No access issues. The supplied character and operational context supports an inference but does not establish the exact order in this episode."
+  }
+}

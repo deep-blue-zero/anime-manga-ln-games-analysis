@@ -10,7 +10,7 @@ source_boundary: Four complete Dear compilations covering 001-037 at 720p or bet
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-22'
+last_updated: "2026-08-22; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 parent_authority: GKM_RINAMI_COMPLETE_AUDIOVISUAL_BASELINE.md
 title: Himesaki Rinami — Dialogue, Register, and Voice-Acting Close Reading
 legacy_supersession_notes:
@@ -18,6 +18,16 @@ legacy_supersession_notes:
 ---
 
 # HIMESAKI RINAMI — DIALOGUE, REGISTER, AND VOICE-ACTING CLOSE READING
+
+<a id="rinami-four-supports"></a>
+
+## Four later spoken exchanges
+
+Mao’s study question draws a change from hesitation to bright explanation. Rinami’s assurance about remaining an idol gives way to two different instances of embarrassment. At the beach her lighter question yields to an emphatic description of Mao, who protests being teased. At the riverbank a lengthened きっと locates an interpretation of a senior’s kindness in Rinami’s present telling. [The four recorded dialogues and their limits](GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
+> **Current scoped addition — 2026-12-03.** Q708 distinguishes Rinami’s modest deflection, outward acknowledgment and player-only inward resolve. It supplies no later performance or settled cause of her modesty. Read the [three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) and [component-level reconciliation](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md) with the historical specialist below. The dated Manifest 41 section gives this character’s accepted scope; no September inspection is retrospectively attributed to a listener.
+
+**Manifest 49, scoped dialogue — 2026-12-03.** Rinami’s gentle question to Kotone stays provisional and her invitation offers a joint next step. To Sena she later gives a higher, drawn-out surprise reply. The voice cues at L127, L134 and L141 identify the speakers. The exchange gives the addressees. Sena names Rinami at L133, and her L140 reply answers Sena. The capped hearing confirms the reply’s completion without resolving Rinami’s prior knowledge. [Guarded Manifest 49 adjudication](../GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#two-answers-in-the-same-corridor) · [Rinami’s recording index](GKM_RINAMI_GUARDED_RECORDING_INDEX_20261203.json)
 
 ## 0. Scope and caution
 
@@ -200,3 +210,17 @@ Do not reconstruct Rinami as:
 ## 14. Compact model
 
 > **Rinami first makes the encounter safe. Under pressure she may overfunction, soften her own need, or activate the onee-san frame deliberately. Mature Rinami lets the frame become permeable: fear, tears, desire, rivalry, grief, and dependence can enter and remain visible; she names the want; then she reconnects it to a shared future without taking it back or pretending the destabilization never happened.**
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+**STRENGTHEN**, Rinami’s own Q708 scope in support 3-0006 part 03. Warm reception gives way to hesitant modest redirection when China chooses Rinami as her idol model. Genuine uncertainty and conventional politeness retain competing weights. Rinami’s outward response that she must answer such trust is followed by a separately marked player-heard inward exhortation to try. The source roles and native reported reverberant delivery distinguish those audiences; China does not hear the inward thought.
+
+Rinami does not adopt China’s Sena comparison as her own equal rating. Fan agreement remains China’s prediction, and no later success or singing follows. The second montage fade is authored but missed between sampled stills; post-cap fade/artwork are excluded. **OPEN** deep single-cause motives, fan testimony and future outcomes. The already-received Q515 classroom-command scope remains correct and separate; this Q708 addition supplies no second Q515 answer or Gate E closure.
+
+[Exact source/recording guards and native component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). These qualitative native returns add no voice-isolated measurements, continuous motion or whole-character Gate E closure.
+
+## Care, reciprocity and an earlier ambition — 2026-12-05
+
+In Q676 Rinami’s cool-pause offer responds to Kotone’s stated heat and family work. Her manner supports a temporary invitation to receive care; it does not establish head contact or a clinical effect. In Q644 the native accounts report Rinami’s gentle, coaxing delivery of her swap request; Mao’s thanks to Rinami are quieter and gentler than her ordinary exchange with Sena. Actual listening supports the vocal contrast; Sena’s statement about Mao’s expression is a different evidence channel. Invented craving, hidden dislike and privately planned rescue remain open.
+
+Q681 places Rinami’s admiration and wish for evaluation in heard inner turns during the explicitly earlier lesson. Her outward invitation to practice lets Mao’s warm answer become reciprocal help. Mao’s attempt is omitted, and neither objective failure nor durable recovery follows. The end-card blend in the retained cap carries no scene-action credit. These local voices coexist with Q515’s forceful command and Q715’s optional inquiry; there is no universal soft or maternal register. [Current received scenes](GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05) · [Exact recording index](GKM_RINAMI_GUARDED_RECORDING_INDEX_20261203.json).

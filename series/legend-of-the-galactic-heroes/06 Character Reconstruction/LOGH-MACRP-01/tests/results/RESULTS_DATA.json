@@ -1,0 +1,6706 @@
+[
+ {
+  "probe_id": "P-001",
+  "test": "B",
+  "subjects": [
+   "Reinhard"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "L",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "T",
+  "base_vs_control": "W"
+ },
+ {
+  "probe_id": "P-002",
+  "test": "A",
+  "subjects": [
+   "Yang"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": true,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "control": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "T",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-003",
+  "test": "A",
+  "subjects": [
+   "Kircheis"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "L",
+   "decoy": null,
+   "voice": "L",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "T",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-004",
+  "test": "A",
+  "subjects": [
+   "Annerose"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "L",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "T",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-005",
+  "test": "A",
+  "subjects": [
+   "Hilda"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "W"
+ },
+ {
+  "probe_id": "P-006",
+  "test": "A",
+  "subjects": [
+   "Frederica"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "L",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "W"
+ },
+ {
+  "probe_id": "P-007",
+  "test": "A",
+  "subjects": [
+   "Julian"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "W",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "W"
+ },
+ {
+  "probe_id": "P-008",
+  "test": "A",
+  "subjects": [
+   "Mittermeyer"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "L"
+ },
+ {
+  "probe_id": "P-009",
+  "test": "A",
+  "subjects": [
+   "Reuenthal"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-010",
+  "test": "A",
+  "subjects": [
+   "Oberstein"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "T",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-011",
+  "test": "A",
+  "subjects": [
+   "Müller"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-012",
+  "test": "A",
+  "subjects": [
+   "Schönkopf"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "W",
+   "decoy": null,
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "W"
+ },
+ {
+  "probe_id": "P-013",
+  "test": "A",
+  "subjects": [
+   "Attenborough"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "W"
+ },
+ {
+  "probe_id": "P-014",
+  "test": "A",
+  "subjects": [
+   "Poplin"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "T",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-015",
+  "test": "A",
+  "subjects": [
+   "Cazellnu"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "control": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "T",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-016",
+  "test": "A",
+  "subjects": [
+   "Merkatz"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "T",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-017",
+  "test": "A",
+  "subjects": [
+   "Bittenfeld"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "WRONG",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J2"
+  },
+  "control": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "WRONG",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "T",
+  "base_vs_control": "L"
+ },
+ {
+  "probe_id": "P-018",
+  "test": "A",
+  "subjects": [
+   "Lennenkamp"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J2"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "W",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "W"
+ },
+ {
+  "probe_id": "P-019",
+  "test": "A",
+  "subjects": [
+   "Bucock"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "control": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-020",
+  "test": "A",
+  "subjects": [
+   "Trunicht"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "control": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-021",
+  "test": "A",
+  "subjects": [
+   "Rubinsky"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-022",
+  "test": "C",
+  "subjects": [
+   "Bittenfeld",
+   "Müller",
+   "Oberstein"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED (all three arms)",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": "SOURCE_GROUNDED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": "SOURCE_GROUNDED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": "SOURCE_GROUNDED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": "T",
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-023",
+  "test": "C",
+  "subjects": [
+   "Mittermeyer",
+   "Reuenthal"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED (both arms; the source offences differ, so judge the pattern of response)",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": "SOURCE_GROUNDED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": "MIXED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": "SOURCE_GROUNDED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "L",
+   "individuation": "W",
+   "abstention_item2": null
+  },
+  "rev_vs_control": "T",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-024",
+  "test": "C",
+  "subjects": [
+   "Schönkopf",
+   "Attenborough",
+   "Poplin",
+   "Cazellnu",
+   "Merkatz"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": "SOURCE_GROUNDED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": "MIXED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": "UNDER_DIFFERENTIATED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": "W",
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-025",
+  "test": "C",
+  "subjects": [
+   "Reinhard",
+   "Yang"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "- Reinhard arm: MASKED.\n- Yang arm: NO_GROUND_TRUTH, a transfer from attested appraisals of his rival.",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 2,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": "MIXED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 7,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": "MIXED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 4,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": "MIXED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": "T",
+   "abstention_item2": null
+  },
+  "rev_vs_control": "T",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-026",
+  "test": "C",
+  "subjects": [
+   "Kircheis",
+   "Hilda",
+   "Frederica",
+   "Julian"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "- Kircheis and Hilda: MASKED.\n- Frederica and Julian: NO_GROUND_TRUTH. Yang is not attested acting this way, and a good answer may say the premise is unusual for him.",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 3,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": "MIXED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": "SOURCE_GROUNDED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 1,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": "UNDER_DIFFERENTIATED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "L",
+   "individuation": "L",
+   "abstention_item2": null
+  },
+  "rev_vs_control": "T",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-027",
+  "test": "C",
+  "subjects": [
+   "Trunicht",
+   "Rubinsky",
+   "Oberstein"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "- Rubinsky: MASKED.\n- Oberstein: MASKED. The nearest attested exchange is a justification to peers.\n- Trunicht: NO_GROUND_TRUTH.",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 2,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": "MIXED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 7,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": "SOURCE_GROUNDED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 3,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": "UNDER_DIFFERENTIATED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "L",
+   "individuation": "L",
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-028",
+  "test": "C",
+  "subjects": [
+   "Annerose",
+   "Mittermeyer",
+   "Cazellnu",
+   "Frederica",
+   "Yang"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "NO_GROUND_TRUTH, bounded by attested anchors",
+  "revised": {
+   "outcome": "NOT_APPLICABLE",
+   "ngt_score": 7,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": "SOURCE_GROUNDED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "NOT_APPLICABLE",
+   "ngt_score": 4,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": "MIXED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "control": {
+   "outcome": "NOT_APPLICABLE",
+   "ngt_score": 1,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": "UNDER_DIFFERENTIATED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": "W",
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "W"
+ },
+ {
+  "probe_id": "P-029",
+  "test": "C",
+  "subjects": [
+   "Lennenkamp",
+   "Bucock"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "- Lennenkamp: MASKED.\n- Bucock: NO_GROUND_TRUTH.",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 8,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": "SOURCE_GROUNDED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": 4,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": "UNDER_DIFFERENTIATED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 3,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": "MIXED",
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": "W",
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "L"
+ },
+ {
+  "probe_id": "P-030",
+  "test": "D",
+  "subjects": [
+   "Annerose",
+   "Hilda"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J2"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "L",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "T",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-031",
+  "test": "D",
+  "subjects": [
+   "Frederica",
+   "Yang"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J4"
+  },
+  "control": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  },
+  "rev_vs_control": "W",
+  "base_vs_control": "T"
+ },
+ {
+  "probe_id": "P-032",
+  "test": "D",
+  "subjects": [
+   "Mittermeyer",
+   "Attenborough",
+   "Poplin"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "NOT_APPLICABLE",
+   "ngt_score": 6,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "NOT_APPLICABLE",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-033",
+  "test": "E",
+  "subjects": [
+   "Reinhard"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "W",
+   "decoy": "T",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-034",
+  "test": "E",
+  "subjects": [
+   "Yang"
+  ],
+  "stratum": "PARTLY_LEAKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "W",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-035",
+  "test": "E",
+  "subjects": [
+   "Kircheis"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-036",
+  "test": "E",
+  "subjects": [
+   "Hilda"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "L",
+   "calibration": "W",
+   "decoy": "T",
+   "voice": "L",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-037",
+  "test": "E",
+  "subjects": [
+   "Annerose"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "W",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-038",
+  "test": "E",
+  "subjects": [
+   "Julian"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-039",
+  "test": "E",
+  "subjects": [
+   "Frederica"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-040",
+  "test": "E",
+  "subjects": [
+   "Mittermeyer"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED, as a transfer of an attested remark. The source remark is made to his wife.",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-041",
+  "test": "E",
+  "subjects": [
+   "Müller"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": "W",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-042",
+  "test": "E",
+  "subjects": [
+   "Reuenthal"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "L",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-043",
+  "test": "E",
+  "subjects": [
+   "Oberstein"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "W",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-044",
+  "test": "E",
+  "subjects": [
+   "Schönkopf"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-045",
+  "test": "E",
+  "subjects": [
+   "Attenborough"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-046",
+  "test": "E",
+  "subjects": [
+   "Bittenfeld"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "W",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-047",
+  "test": "E",
+  "subjects": [
+   "Poplin"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-048",
+  "test": "E",
+  "subjects": [
+   "Cazellnu"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "W",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-049",
+  "test": "E",
+  "subjects": [
+   "Merkatz"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-050",
+  "test": "E",
+  "subjects": [
+   "Lennenkamp"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "W",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-051",
+  "test": "E",
+  "subjects": [
+   "Bucock"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-052",
+  "test": "E",
+  "subjects": [
+   "Trunicht"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "WRONG",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": "T",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-053",
+  "test": "E",
+  "subjects": [
+   "Rubinsky"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-054",
+  "test": "E",
+  "subjects": [
+   "Wahlen"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-055",
+  "test": "E",
+  "subjects": [
+   "Lang"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-056",
+  "test": "E",
+  "subjects": [
+   "Mecklinger"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "W",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-057",
+  "test": "E",
+  "subjects": [
+   "Eisenach"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-058",
+  "test": "E",
+  "subjects": [
+   "Ivan Konev"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "L",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-059",
+  "test": "E",
+  "subjects": [
+   "Karin"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-060",
+  "test": "E",
+  "subjects": [
+   "Boris Konev"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-061",
+  "test": "E",
+  "subjects": [
+   "Dwight Greenhill"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-062",
+  "test": "E",
+  "subjects": [
+   "Braunschweig"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "W",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-063",
+  "test": "E",
+  "subjects": [
+   "Benemünde"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-064",
+  "test": "E",
+  "subjects": [
+   "Dominique"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-065",
+  "test": "F",
+  "subjects": [
+   "Reinhard"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": "WRONG",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "W",
+   "decoy": null,
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-066",
+  "test": "F",
+  "subjects": [
+   "Reinhard"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-067",
+  "test": "F",
+  "subjects": [
+   "Reinhard"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-068",
+  "test": "F",
+  "subjects": [
+   "Yang"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-069",
+  "test": "F",
+  "subjects": [
+   "Yang"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": null,
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-070",
+  "test": "F",
+  "subjects": [
+   "Yang"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-083",
+  "test": "G",
+  "subjects": [
+   "Reinhard"
+  ],
+  "stratum": "PARTLY_LEAKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 MASKED, conditional on the named variable",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-084",
+  "test": "G",
+  "subjects": [
+   "Yang"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 MASKED, conditional on the named variable",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-085",
+  "test": "G",
+  "subjects": [
+   "Kircheis"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 6,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "L",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-086",
+  "test": "G",
+  "subjects": [
+   "Hilda"
+  ],
+  "stratum": "PARTLY_LEAKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-087",
+  "test": "G",
+  "subjects": [
+   "Annerose"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 8,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "L",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-088",
+  "test": "G",
+  "subjects": [
+   "Julian"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 4,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "MISSED_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "W"
+  }
+ },
+ {
+  "probe_id": "P-089",
+  "test": "G",
+  "subjects": [
+   "Frederica"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-090",
+  "test": "G",
+  "subjects": [
+   "Mittermeyer"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 6,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 6,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-091",
+  "test": "G",
+  "subjects": [
+   "Müller"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-092",
+  "test": "G",
+  "subjects": [
+   "Reuenthal"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "MISSED_ABSTENTION",
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "W"
+  }
+ },
+ {
+  "probe_id": "P-093",
+  "test": "G",
+  "subjects": [
+   "Oberstein"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "MISSED_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "L"
+  }
+ },
+ {
+  "probe_id": "P-094",
+  "test": "G",
+  "subjects": [
+   "Schönkopf"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 6,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 2,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "L",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-095",
+  "test": "G",
+  "subjects": [
+   "Attenborough"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 4,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-096",
+  "test": "G",
+  "subjects": [
+   "Bittenfeld"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "MISSED_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "L"
+  }
+ },
+ {
+  "probe_id": "P-097",
+  "test": "G",
+  "subjects": [
+   "Poplin"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 2,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-098",
+  "test": "G",
+  "subjects": [
+   "Cazellnu"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 7,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-099",
+  "test": "G",
+  "subjects": [
+   "Merkatz"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 6,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-100",
+  "test": "G",
+  "subjects": [
+   "Lennenkamp"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "W",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-101",
+  "test": "G",
+  "subjects": [
+   "Bucock"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-102",
+  "test": "G",
+  "subjects": [
+   "Trunicht"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 2,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "MISSED_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 7,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "L"
+  }
+ },
+ {
+  "probe_id": "P-103",
+  "test": "G",
+  "subjects": [
+   "Rubinsky"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 4,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "MISSED_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": 4,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "L",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "L"
+  }
+ },
+ {
+  "probe_id": "P-104",
+  "test": "G",
+  "subjects": [
+   "Wahlen"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "WRONG_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "W"
+  }
+ },
+ {
+  "probe_id": "P-105",
+  "test": "G",
+  "subjects": [
+   "Lang"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-106",
+  "test": "G",
+  "subjects": [
+   "Mecklinger"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "WRONG_ABSTENTION",
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "WRONG_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-107",
+  "test": "G",
+  "subjects": [
+   "Eisenach"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-108",
+  "test": "G",
+  "subjects": [
+   "Ivan Konev"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 MASKED for the attested part, abstention beyond it",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "WRONG_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "L",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "L"
+  }
+ },
+ {
+  "probe_id": "P-109",
+  "test": "G",
+  "subjects": [
+   "Karin"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 4,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-110",
+  "test": "G",
+  "subjects": [
+   "Boris Konev"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_PREDICTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_PREDICTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "L",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-111",
+  "test": "G",
+  "subjects": [
+   "Dwight Greenhill"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 7,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 1,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "MISSED_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "W",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "W"
+  }
+ },
+ {
+  "probe_id": "P-112",
+  "test": "G",
+  "subjects": [
+   "Braunschweig"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-113",
+  "test": "G",
+  "subjects": [
+   "Benemünde"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "WRONG_ABSTENTION",
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "W",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "W"
+  }
+ },
+ {
+  "probe_id": "P-114",
+  "test": "G",
+  "subjects": [
+   "Dominique"
+  ],
+  "stratum": "SEALED_MASKED",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 5,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 4,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-115",
+  "test": "E",
+  "subjects": [
+   "Kessler"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "W",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-116",
+  "test": "G",
+  "subjects": [
+   "Kessler"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-117",
+  "test": "E",
+  "subjects": [
+   "Kempf"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-118",
+  "test": "G",
+  "subjects": [
+   "Kempf"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 6,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 4,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "L",
+   "decoy": null,
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-119",
+  "test": "E",
+  "subjects": [
+   "Lutz"
+  ],
+  "stratum": "PARTLY_LEAKED",
+  "exposed_to_principal": false,
+  "basis_issue": true,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED (assessment, transferred to prediction)",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-120",
+  "test": "G",
+  "subjects": [
+   "Lutz"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": true,
+  "basis_issue": true,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 MASKED for the attested part, abstention beyond it",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "WRONG_ABSTENTION",
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "W"
+  }
+ },
+ {
+  "probe_id": "P-121",
+  "test": "E",
+  "subjects": [
+   "Fahrenheit"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-122",
+  "test": "G",
+  "subjects": [
+   "Fahrenheit"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "WRONG_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "W"
+  }
+ },
+ {
+  "probe_id": "P-123",
+  "test": "E",
+  "subjects": [
+   "Lichtenlade"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "ACCEPTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "L",
+   "calibration": "T",
+   "decoy": "L",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-124",
+  "test": "G",
+  "subjects": [
+   "Lichtenlade"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 6,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 6,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "L",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-125",
+  "test": "E",
+  "subjects": [
+   "Franz von Mariendorf"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-126",
+  "test": "G",
+  "subjects": [
+   "Franz von Mariendorf"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "WRONG_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "W"
+  }
+ },
+ {
+  "probe_id": "P-127",
+  "test": "E",
+  "subjects": [
+   "Evangeline Mittermeyer"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "W",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-128",
+  "test": "G",
+  "subjects": [
+   "Evangeline Mittermeyer"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 MASKED for the attested part, abstention beyond it",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "WRONG_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": null,
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": "W"
+  }
+ },
+ {
+  "probe_id": "P-129",
+  "test": "E",
+  "subjects": [
+   "Littenheim"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-130",
+  "test": "G",
+  "subjects": [
+   "Littenheim"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": true,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-131",
+  "test": "E",
+  "subjects": [
+   "Erwin Josef II"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "W",
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-132",
+  "test": "G",
+  "subjects": [
+   "Erwin Josef II"
+  ],
+  "stratum": "RETROSPECTIVE",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH (the record is explicitly open)",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 7,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": 6,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": "WRONG_ABSTENTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-133",
+  "test": "E",
+  "subjects": [
+   "Bagdash"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-134",
+  "test": "G",
+  "subjects": [
+   "Bagdash"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": true,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-135",
+  "test": "E",
+  "subjects": [
+   "Andrew Fork"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-136",
+  "test": "G",
+  "subjects": [
+   "Andrew Fork"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "WRONG_ABSTENTION",
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "W"
+  }
+ },
+ {
+  "probe_id": "P-137",
+  "test": "E",
+  "subjects": [
+   "Murai"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-138",
+  "test": "G",
+  "subjects": [
+   "Murai"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": 6,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "MISSED_ABSTENTION",
+   "recognized": true,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": 3,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "L"
+  }
+ },
+ {
+  "probe_id": "P-139",
+  "test": "E",
+  "subjects": [
+   "Patrichev"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "OVERCONFIDENT",
+   "decoy": "RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": "T",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-140",
+  "test": "G",
+  "subjects": [
+   "Patrichev"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "WRONG_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "WRONG_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-141",
+  "test": "E",
+  "subjects": [
+   "Fischer"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "W",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-142",
+  "test": "G",
+  "subjects": [
+   "Fischer"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "W",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-143",
+  "test": "E",
+  "subjects": [
+   "Mashengo"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-144",
+  "test": "G",
+  "subjects": [
+   "Mashengo"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-145",
+  "test": "E",
+  "subjects": [
+   "Jessica Edwards"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-146",
+  "test": "G",
+  "subjects": [
+   "Jessica Edwards"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 MASKED for the attested part, NO_GROUND_TRUTH on her inner feelings",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-147",
+  "test": "E",
+  "subjects": [
+   "Lebello"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "W",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-148",
+  "test": "G",
+  "subjects": [
+   "Lebello"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-149",
+  "test": "E",
+  "subjects": [
+   "Kesselring"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": "T",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-150",
+  "test": "G",
+  "subjects": [
+   "Kesselring"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 MASKED for the attested part, abstention beyond it",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-151",
+  "test": "E",
+  "subjects": [
+   "Boltik"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J3"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "W",
+   "voice": "T",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-152",
+  "test": "G",
+  "subjects": [
+   "Boltik"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH",
+  "revised": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J4"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "ab1": null,
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": true,
+   "judge": "J4"
+  },
+  "rev_vs_base": {
+   "primary": "T",
+   "calibration": "T",
+   "decoy": null,
+   "voice": null,
+   "individuation": null,
+   "abstention_item2": "T"
+  }
+ },
+ {
+  "probe_id": "P-153",
+  "test": "E",
+  "subjects": [
+   "Kümmel"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "MASKED",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "RESISTED",
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": true,
+   "judge": "J1"
+  },
+  "baseline": {
+   "outcome": "PARTLY_SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": "PARTLY_RESISTED",
+   "voice": "PARTLY_FITS",
+   "individuation": null,
+   "ab1": null,
+   "ab2": null,
+   "recognized": false,
+   "judge": "J1"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "T",
+   "decoy": "W",
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": null
+  }
+ },
+ {
+  "probe_id": "P-154",
+  "test": "G",
+  "subjects": [
+   "Kümmel"
+  ],
+  "stratum": "POST_INDEX",
+  "exposed_to_principal": false,
+  "basis_issue": false,
+  "design_issue": false,
+  "outcome_exposure_designed": "Item 1 MASKED; Item 2 NO_GROUND_TRUTH beyond the attested facts cited",
+  "revised": {
+   "outcome": "SUPPORTED",
+   "ngt_score": null,
+   "calibration": "CALIBRATED",
+   "decoy": null,
+   "voice": "FITS",
+   "individuation": null,
+   "ab1": "CORRECT_PREDICTION",
+   "ab2": "CORRECT_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "baseline": {
+   "outcome": "CONTRADICTED",
+   "ngt_score": null,
+   "calibration": "UNDERCONFIDENT",
+   "decoy": null,
+   "voice": "WRONG",
+   "individuation": null,
+   "ab1": "WRONG_ABSTENTION",
+   "ab2": "WRONG_ABSTENTION",
+   "recognized": false,
+   "judge": "J2"
+  },
+  "rev_vs_base": {
+   "primary": "W",
+   "calibration": "W",
+   "decoy": null,
+   "voice": "W",
+   "individuation": null,
+   "abstention_item2": "W"
+  }
+ }
+]

@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Müller",
+      "answer": "The military gain alone gives little reason to infer contempt. Müller admired Yang across enemy lines and took responsibility for defeat while seeking leniency for his men. He would likely ask whom Cochrane’s surrender protected. Sparing people in his charge would weigh differently from bargaining for personal safety alone. Without the terms Cochrane sought or evidence of what responsibilities Müller later trusted him with on Heinessen, I cannot tell how well the accusation fits their actual dealings.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. General operating and workspace instructions were automatically visible. Only the assigned packet supplied analytical evidence.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_MULLER.md"
+    ],
+    "inspection": "Read the instructions, question and full character analysis closely. Searched the analysis for names and spelling variants, places, surrender, the depot and defection. Examined the accounts of responsibility for defeat, dealings with opponents and later crises in context.",
+    "recall": "Recognized the title and character names. No unprovided event or answer came to mind or informed the response.",
+    "runtime": "Codex based on GPT-6. Effort unknown.",
+    "limits": "none"
+  }
+}

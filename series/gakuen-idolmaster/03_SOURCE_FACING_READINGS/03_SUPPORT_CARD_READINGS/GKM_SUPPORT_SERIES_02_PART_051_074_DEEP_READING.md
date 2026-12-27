@@ -12,12 +12,17 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-24'
+version: "1.3"
+revised: "2026-12-03"
+revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao to she/her with a pronoun method note (GKM-SAA-013/031), and REVISE (narrowing) of the story_0071 Sena–Kotone consent critique in §20, §28.12 and §33.7 (HSCA-067). November 25: STRENGTHEN §15 with guarded, exact recorded delivery in the costume exchange. 2026-12-03: Receive W16 C/D for Tsubame's public fan correction and school authority, and enlarge the accepted Q694 context. Keep the separate Kotone own-person decision out of this receiving tranche."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 ---
 
 # GKM SUPPORT SERIES 02 PART 051–074 DEEP READING
+
+> **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** (1) REVISE, wording only, GKM-SAA-013 / GKM-SAA-031: all 43 masculine pronouns for Mao, on 28 lines in §5, §8, §11, §14, §15, §18, §21, §24 and §28.4, now read she/her, or name Mao or the other participant where a pronoun would be ambiguous; no analytical claim changes. A pronoun method note is added to §0. (2) REVISE (narrowing), HSCA-067: §20 gains a dated note that `story_0071` shows concealed authorship, not a decision taken for Kotone (`adv_csprt-2-0071_01` L71, L136, L140, L144); the informed-consent caution is kept, and the earlier Phase-6 warning text is preserved above the note. §28.12 and §33.7 carry matching dated qualifications.
 
 ## 0. Scope, method, and principal finding
 
@@ -33,6 +38,8 @@ As throughout Phase 5, story numbering is not converted into global chronology. 
 
 The A2 dialogue extraction is the reading surface. A1 raw-script paths remain the wording authority and are retained in the locator appendix. No uninspected facial animation, card illustration, camera state, costume rendering, or vocal nuance is promoted from the text alone. Performance-sensitive distinctions are routed to the audiovisual queue.
 
+**Pronoun convention for Mao (GKM-SAA-013 / GKM-SAA-031, 2026-11-15).** Mao's ボク and prince register are not grounds for masculine English pronouns; pronouns follow the character, not the persona (see MAO-C14). Mao describes herself as a girl (`adv_dear_amao_003` L81; `adv_cidol-amao-3-015_02` L147). This reading therefore uses she/her for Mao, and names Mao where a pronoun could be confused with another person in the scene. Quoted Japanese is unchanged.
+
 ### Principal tranche thesis — care becomes shared interpretation
 
 The first three Phase-5 readings built a sequence:
@@ -47,11 +54,11 @@ The present tranche adds a fourth layer:
 
 The key development is not merely more care. It is **better reading**.
 
-- Ume correctly reads Temari's desire to approach a dog, then later recognizes exactly how far she can tease Temari about friendship before retreating.
+- Ume reads Temari's desire to approach a dog, later teases her about friendship, and calls the teasing excessive after Temari leaves.
 - Rinami reads Kotone's exhaustion as older-sister overload and temporarily offers her permission to stop performing that role.
 - Mao and Rinami can disagree about a dance, remember earlier disagreements, and treat friction as part of a durable relation rather than evidence that the relation has failed.
 - Tsubame recognizes that Hiro's request for greater severity is precisely when severity must be constrained by physical reality.
-- Kotone reads Tsubame's intrusive training check as concern and thanks her even while complaining about the intrusion.
+- Kotone objects to Tsubame’s entry, privately guesses that she is probably worried and later thanks her.
 - China and Misuzu exchange cultural expertise without either reducing the other to “wealthy beginner” or “lazy girl.”
 - Lilja and Hiro discover that superficially similar physical weakness rests on very different motivational grammars, then design a low-intensity activity that can accommodate both.
 - Sena's peers and juniors increasingly see the person behind the institutional role without needing to declare the role false.
@@ -171,6 +178,12 @@ A plausible Misuzu response to a struggling peer often begins by reducing effort
 
 # 3. `story_0052` — China and Sumika: admiration reopens ballet as positive language
 
+<a id="sumika-ballet-festival"></a>
+
+## What China notices in Sumika
+
+China calls Swan Lake her favorite and then speaks about ballet more broadly. Sumika supplies the delighted observations about massed movement and a prima’s line. Her retreat when China notices how much she likes ballet is evidence of local self-consciousness. This support never identifies an injury as its cause. [Japanese lines, heard turns and sampled pictures](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#ballet-and-festival)
+
 **Sources:** 20 + 19 messages  
 **Participants:** China, Sumika  
 **Functions:** flexibility, physical assistance, admiration, ballet interest, hidden continuity
@@ -243,16 +256,16 @@ The pair is a useful falsification test for character simulators. Given the same
 **Participants:** Sumika, Mao  
 **Functions:** clothing, reciprocal gaze, humor, institutional outreach, performance rehearsal
 
-Mao asks Sumika for help choosing clothing. Sumika happily turns the task into a dress-up session until Mao notices. Instead of ending the play, Mao reverses it: a jacket that does not fit him suits Sumika, and he begins styling *her* with equal enthusiasm.
+Mao asks Sumika for help choosing clothing. Sumika happily turns the task into a dress-up session until Mao notices. Instead of ending the play, Mao reverses it: a jacket that does not fit Mao suits Sumika, and Mao begins styling *Sumika* with equal enthusiasm.
 
-The important point is reciprocal gaze. Mao is not simply the prince who evaluates others or the senior who receives junior fashion knowledge. He notices Sumika's height, legs, and model-like proportions and becomes excited by how clothing works on her body.
+The important point is reciprocal gaze. Mao is not simply the prince who evaluates others or the senior who receives junior fashion knowledge. Mao notices Sumika's height, legs, and model-like proportions and becomes excited by how clothing works on Sumika's body.
 
 Part 2 reveals a different kind of performance adaptation. Mao and Sumika have been assigned a comedy routine for prospective Hatsuboshi applicants because the student council wants the school to feel approachable. Sumika thinks the demand is unreasonable. Mao treats it as a job and studies how to make it work, even deliberately feeding Sumika a false claim about Idol Course students walking through halls in dance steps so that her natural `なんでやねーん` becomes the desired straight-man response.
 
 ### Claim transitions
 
 - **Mao — STRENGTHEN:** performance authorship extends into humor and outreach work, not only prince acting or dramatic roles.
-- **Mao — STRENGTHEN:** he can engineer another person's spontaneous register instead of demanding polished acting.
+- **Mao — STRENGTHEN:** she can engineer another person's spontaneous register instead of demanding polished acting.
 - **Sumika — STRENGTHEN:** fashion competence is both technical and playful; she accepts role reversal when Mao becomes stylist.
 - **Mao ↔ Sumika — STRENGTHEN:** reciprocal teasing/styling has become low-stakes social play rather than solely production collaboration.
 - **Institution — STRENGTHEN:** student-council recruitment strategy includes making Idol Course life legible and approachable to prospective students.
@@ -271,9 +284,9 @@ Mao's attempt to sharpen `なんでやねん` and Sumika's eventual natural reto
 
 Tsubame is helping supervise first-year running. She begins in her normal severe register: straighten the arm, look forward, do not quit because it hurts. Hiro falls far behind. Tsubame initially interprets continued effort as admirable and pushes harder.
 
-Then she notices Hiro's actual physical state.
+Hiro coughs. Tsubame notices her poor colour, orders a break and asks whether she can hear her.
 
-The shift is immediate. Tsubame orders rest, water, and safety. Hiro, barely functional, asks her to be *more* severe. Tsubame reacts with genuine alarm.
+Tsubame offers water. Hiro struggles to get the words out, and Tsubame guesses that she wants more water. Hiro asks for stricter training and insists she can keep going. In SRC-0085 (0.2–105.7 s), the audible contrast is between Hiro’s fragmented breaths and words and Tsubame’s increasingly urgent calls. The opening score drops away around the collapse. Voices and effects continue during the musical gap. Whether Hiro drinks or recovers is left open. [Part 01 recording and voice cues](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_FOUR_SUPPORT_SCENE_PERCEPTUAL_ADJUDICATION_20261125.md)
 
 Part 2 makes the principle explicit. Tsubame describes Hiro's body without euphemism: poor base stamina, little muscle or fat, slight skeletal build, small appetite, and therefore a body not naturally suited to idol work. Hiro calls her kind.
 
@@ -307,9 +320,7 @@ Rinami sees Kotone visibly depleted during summer. Kotone's exhaustion is not re
 
 Rinami understands immediately because she is also an older sister. The similarity matters more than socioeconomic symmetry. Their circumstances differ, but they share the experience of being a child who is routinely expected to think about younger children.
 
-Rinami buys Kotone ice cream, listens, validates the strain, and then makes an explicitly temporary offer: for this moment, Kotone can stop being the older sister and become Rinami's younger sister instead.
-
-Kotone accepts with exaggerated sweetness rather than rejecting the dependency as humiliating.
+Rinami sees Kotone and then offers her ice cream in dialogue (L68). Kotone’s initially strained greeting L31 gives way to lively gratitude and relief L80/90. She describes the heat and concurrent school and family demands, correcting her own term for her sisters at L118. Rinami offers the explicitly temporary younger-sister role at L186, and Kotone accepts with exaggerated sweetness at L197. The received K04 window supplies the heard shift and sampled setting. The blue popsicle drawn in an upload border is outside the game viewport, contact with head or bench is not established, and the cap precedes part 02’s greeting and cookies. [Kotone Q676](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear)
 
 This is a strong addition to both characters. Kotone's resistance to being controlled does not imply resistance to receiving care. She accepts care when it is **bounded, freely offered, and does not create debt or claim authority over her future**.
 
@@ -337,9 +348,9 @@ Kotone should not be treated as globally suspicious of nurturing senior women. T
 **Participants:** Hiro, Mao, dance trainer  
 **Functions:** martial-arts training, childhood play, software/game expertise, gamification risk
 
-Hiro decides that martial-arts training might strengthen body and mind and invents a self-imposed challenge: catch a falling leaf before it reaches the ground. Mao recognizes the structure immediately because he invented similar “training” games as a child.
+Hiro decides that martial-arts training might strengthen body and mind and invents a self-imposed challenge: catch a falling leaf before it reaches the ground. Mao recognizes the structure immediately because she herself invented similar “training” games as a child.
 
-Mao does not mock the impulse. He redirects it toward fundamentals and offers to teach basic forms.
+Mao does not mock the impulse. She redirects it toward fundamentals and offers to teach basic forms.
 
 This is a small but useful overlap between them: both can turn development into stylized challenge, but Mao has enough embodied training to know where fantasy needs technique.
 
@@ -352,7 +363,7 @@ This is analytically valuable because it shows **Hiro recognizing an unintended 
 ### Claim transitions
 
 - **Hiro — STRENGTHEN:** technical/software competence includes product-behavior observation and iterative design judgment.
-- **Mao — STRENGTHEN:** challenge/reward structures can pull his disciplined personality into overinvestment.
+- **Mao — STRENGTHEN:** challenge/reward structures can pull her disciplined personality into overinvestment.
 - **Mao — STRENGTHEN:** childhood imagination and current training discipline are continuous rather than opposed.
 - **Hiro ↔ Mao — STRENGTHEN:** expertise is strongly bidirectional—Mao supplies embodied technique; Hiro supplies systems/design expertise.
 - **Institution — STRENGTHEN:** Idol Course students participate in ordinary-course club projects across school subcultures.
@@ -433,15 +444,15 @@ Temari's internal shift from weight panic to delighted reception of Rinami's pra
 **Participants:** Kotone, Mao  
 **Functions:** Halloween play, fear response, remembered preference, sweet coffee identity
 
-Mao is choosing a Halloween costume and remembers that Rinami teased him the previous year by proposing a bunny outfit. He has come alone this time because he wants to choose something “cool.”
+Mao is choosing a Halloween costume and remembers that Rinami teased her the previous year by proposing a bunny outfit. She has come alone this time because she wants to choose something “cool.”
 
-Kotone hides, appears as a zombie, and scares him badly enough that his composed senior image collapses into a startled cry. Kotone immediately recognizes that she may have gone too far.
+Kotone hides, appears as a zombie, and scares Mao badly enough that Mao's composed senior image collapses into a startled cry. Kotone immediately recognizes that she may have gone too far.
 
 The point is not “Mao is secretly cowardly.” The point is role permeability. Kotone has enough relational access to create a scene in which Mao's unguarded reaction appears without making the relationship unsafe.
 
-Part 2 is subtler. Kotone makes coffee jelly because Mao previously said he likes coffee. Mao's private reaction shows anxiety about the coffee bitterness, but Kotone adds a very sweet condensed-milk sauce because that is how *she* likes to make the dessert. Mao is relieved, genuinely enjoys it, and considers trying the combination again.
+Part 2 is subtler. Kotone makes coffee jelly because Mao previously professed to like coffee. Mao's private reaction shows anxiety about the coffee bitterness, but Kotone adds a very sweet condensed-milk sauce because that is how *she* likes to make the dessert. Mao is relieved, genuinely enjoys it, and considers trying the combination again.
 
-This should not be overread as Kotone deliberately exposing the black-coffee pose. The text does not establish that she knows. What it does show is that an ordinary gift accidentally creates a bridge between **Mao's stated coffee identity and his actual sweet preference**.
+This should not be overread as Kotone deliberately exposing the black-coffee pose. The text does not establish that she knows. What it does show is that an ordinary gift accidentally creates a bridge between **Mao's stated coffee identity and her actual sweet preference**.
 
 ### Claim transitions
 
@@ -521,15 +532,15 @@ Lilja's desire to “fully reproduce” `ごきげんよう` is a strong reminde
 **Participants:** Mao, Misuzu  
 **Functions:** dorm leadership, fatigue, naps, training autonomy, senior/junior perception
 
-Mao goes looking for Misuzu because she has skipped practice. He intends to correct her, discovers her preferred nap location, and falls asleep there himself because the environment is genuinely comfortable.
+Mao goes looking for Misuzu because she has skipped practice. Mao intends to correct Misuzu, discovers Misuzu's preferred nap location, and falls asleep there herself because the environment is genuinely comfortable.
 
 Misuzu interprets Mao's fatigue generously: dorm management is hard, especially with a lively first-year cohort.
 
-When Mao wakes, he does not conclude that skipping practice is therefore acceptable. He acknowledges the appeal of the spot and still tells Misuzu to attend training.
+When Mao wakes, she does not conclude that skipping practice is therefore acceptable. She acknowledges the appeal of the spot and still tells Misuzu to attend training.
 
-Part 2 repeats the negotiation more directly. Mao finds Misuzu asleep in the dance room, wakes her with theatrical `sleeping beauty` language, and invites her to train with him. Misuzu declines: she has her own pace.
+Part 2 repeats the negotiation more directly. Mao finds Misuzu asleep in the dance room, wakes her with theatrical `sleeping beauty` language, and invites her to train together. Misuzu declines: she has her own pace.
 
-Mao accepts the refusal and does his own practice.
+Mao accepts the refusal and does her own practice.
 
 This is useful because it distinguishes **rule enforcement from takeover**. Mao can disapprove of Misuzu's pace while allowing her to retain ownership over it once the immediate shared obligation is not controlling the scene.
 
@@ -537,8 +548,8 @@ Misuzu watches Mao's high-quality practice and then privately concludes that the
 
 ### Claim transitions
 
-- **Mao — STRENGTHEN:** dorm leadership combines normative expectations with recipient autonomy; he does not automatically coerce compliance outside clear shared duties.
-- **Misuzu — STRENGTHEN:** she can accurately perceive and appreciate Mao's effort while refusing to adopt his effort level.
+- **Mao — STRENGTHEN:** dorm leadership combines normative expectations with recipient autonomy; she does not automatically coerce compliance outside clear shared duties.
+- **Misuzu — STRENGTHEN:** she can accurately perceive and appreciate Mao's effort while refusing to adopt Mao's effort level.
 - **Mao ↔ Misuzu — PROMOTE:** the pair can negotiate incompatible work rhythms without turning disagreement into moral hostility.
 - **Mao — STRENGTHEN:** visible fatigue is compatible with high-functioning senior care; competence does not erase workload cost.
 
@@ -556,25 +567,25 @@ The final beat where Misuzu decides Mao may be “a little strange” should rem
 
 Tsubame asks Mao to repair a torn costume. Mao uses embroidery to disguise the damage and adds an enormous gold dragon. Tsubame initially hates the conspicuous result.
 
-Then Mao explains why he chose it: Tsubame's stage looked to him like a golden ascending dragon, forcefully climbing into the sky.
+Then Mao explains why she chose it: Tsubame's stage looked to Mao like a golden ascending dragon, forcefully climbing into the sky.
 
-Tsubame changes her mind.
+Mao offers to replace the embroidery if Tsubame dislikes it. Tsubame chooses to keep it and allows that it might be good after all. The broader guarded original adds her admission that she tore the fabric through carelessness and Rinami’s mediation. Native listeners distinguish a raised objection from the hushed and qualified acceptance. Sampled pictures show averted gaze and crossed arms. The words and offer allow a new choice; Tsubame’s precise motive and the backing during the assent remain open. [Guarded Tsubame adjudication](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) [Costume exchange on the original recording](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_CARBON_PLAYBACK_SUCCESSOR.md#the-gold-dragon-on-tsubames-costume).
 
-This scene is a compact statement of Mao's artistic process. Craft is not merely technical repair. He interprets another performer, materializes the interpretation, and then offers it back to the performer as an object.
+This scene is a compact statement of Mao's artistic process. Craft is not merely technical repair. She interprets another performer, materializes the interpretation, and then offers it back to the performer as an object.
 
-The second part reveals that Mao and Tsubame regularly align in film and book taste. Tsubame raises Mao's child-actor history and asks why he does not pursue acting alongside idol work.
+The second part reveals that Mao and Tsubame regularly align in film and book taste. Tsubame raises Mao's child-actor history and asks why Mao does not pursue acting alongside idol work.
 
-Mao's answer is one of the clearest career-priority statements in the support corpus. He still loves acting and wants to do it, but first wants to become a top idol. He rejects half-measures: the ideal is to become someone recognized at the top of idol work **and** active as an actor.
+Mao's answer is one of the clearest career-priority statements in the support corpus. She still loves acting and wants to do it, but first wants to become a top idol. She rejects half-measures: the ideal is to become someone recognized at the top of idol work **and** active as an actor.
 
 This is not renunciation of the actor self. It is sequencing.
 
 ### Claim transitions
 
-- **Mao — STRENGTHEN:** role authorship includes translating his reading of another performer into costume/craft decisions.
+- **Mao — STRENGTHEN:** role authorship includes translating her reading of another performer into costume/craft decisions.
 - **Tsubame — STRENGTHEN:** strong aesthetic resistance can reverse when the symbolic rationale fits her self-understanding.
 - **Mao — STRENGTHEN:** acting remains an affirmative future ambition; current idol priority is a chosen order of operations, not rejection of the acting vocation.
 - **Mao ↔ Tsubame — PROMOTE:** shared film/book taste provides an ordinary friendship channel outside hierarchy and competition.
-- **Mao — REJECT:** any model that requires him to “leave acting behind” to become authentic.
+- **Mao — REJECT:** any model that requires her to “leave acting behind” to become authentic.
 
 ---
 
@@ -588,19 +599,17 @@ Temari wants to approach a friendly dog but hesitates. Ume reads the desire almo
 
 Temari's internal reaction is intensely soft. She is delighted by the animal and privately notices that the dog's openly happy expression resembles Ume's.
 
-Part 2 lets Ume convert the observation into teasing. She says both she and the dog want to play with Temari. After Temari thanks her, Ume parses Temari's earlier comment in the most embarrassing possible way: if the dog felt safe because it resembled Ume, then perhaps Temari thinks of Ume as a friend and wants physical closeness with her too.
+Ume says she and the dog want to play with Temari. Temari expressly says the dog's Ume-like manner helped her feel safe touching it. Ume starts a deduction, says Temari apparently thinks of her as a friend, then asks whether Temari wants to get close to her or touch her. This follows Temari's spoken explanation, which is separate from her earlier private thought about their expressions.
 
-Temari explodes.
-
-Ume immediately recognizes that she has teased enough and retreats with `からかいすぎちゃった`.
+Temari gives a voiced nonlexical reaction and then explicitly insists she wants to touch animals. After Temari leaves, Ume says `からかいすぎちゃった`. The scene shows retrospective recognition of excess. An initial plan to tease remains open.
 
 This is good counterevidence against an “energetic but socially blunt” caricature. Ume is not always subtle, but she can:
 
 1. read a hidden desire;
 2. lower the cost of acting on it;
 3. identify an embarrassment point;
-4. deliberately tease it;
-5. recognize when to stop.
+4. turn the spoken explanation into teasing;
+5. identify her own overreach afterward.
 
 ### Claim transitions
 
@@ -616,6 +625,8 @@ Temari's transition from guarded hesitation to internal delight, then to explosi
 ---
 
 # 17. `story_0068` — Hiro and China: intimacy experimented with as a social form
+
+**Guarded receiving for Hiro · 2026-12-03.** In Q679 China supplies the proverb and Hiro uses it to propose a pretend quarrel. The compact voiced clarification and named wish for more closeness are Hiro’s own. China’s willingness and her choice of the idiom remain the distinct response already recorded for her. The end of the cap still concerns a proposal. [Guarded Hiro Q679](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q679-a-pretend-quarrel-for-more-closeness)
 
 **Sources:** 20 + 20  
 **Participants:** Hiro, China, Ume; Saki referenced/observed  
@@ -661,7 +672,7 @@ The scene itself shows that **performing the surface form of intimacy does not m
 
 Sena and Mao encounter one another carrying large quantities of Valentine's chocolate from students and fans. Both focus less on quantity than on labor: chosen wrapping colors, cards, letters, and the time someone spent preparing a gift.
 
-Mao says the gifts are so meaningful he hesitates to open them. Sena agrees that letters are especially enjoyable. Mao mentions writing replies.
+Mao says the gifts are so meaningful she hesitates to open them. Sena agrees that letters are especially enjoyable. Mao mentions writing replies.
 
 This is useful because it frames fan relation as reciprocal attention rather than one-way adoration. Neither treats popularity as abstract status; both notice **evidence of another person's effort**.
 
@@ -735,9 +746,7 @@ This is an important bounded critique for Sena's character model:
 
 Temari privately wonders whether Sena is surprisingly clumsy in relationships.
 
-Part 2 humanizes the encounter without cancelling the critique. Sena successfully pressures Temari into sharing the food, respects the fact that idols should not overeat, gets sauce on her mouth, struggles with the mechanics of a hamburger, and is embarrassed when Temari calls the imperfection cute.
-
-Temari agrees to secrecy.
+**REVISE — Q680, 2026-12-03.** At the park Sena gives Temari a formal welcome and tells her she need not eat too much. Temari’s voiced thought at L24 describes feeling pressed into coming. Her outward compliment at L165 follows a separate stretch in which Sena reacts to the sauce report, thanks Temari for the mirror offer and regains her measured register. The personal compliment brings the sharper stammer and a request for privacy. Shared professional restraint and teasing can coexist. The request establishes neither Temari’s compliance nor a mutual romantic understanding. The clock wipe elides eating. Temari reports sauce and offers a mirror, with no verified transfer, wiping or amount eaten. Sena’s sentence is complete within the tighter cap, before the excluded card art. This is the SR park part. The SSR arcade Q768 is a separate object. [Pinned Japanese](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0071_02.txt#L9-L182) · [Guarded Manifest 49 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#the-park-meal-and-the-privacy-request)
 
 ### Claim transitions
 
@@ -745,11 +754,13 @@ Temari agrees to secrecy.
 - **Sena → Kotone — REVISE:** benevolence and value-recognition do not automatically make the method relationally healthy.
 - **Temari — STRENGTHEN:** she can read relational awkwardness in a senior whose public competence otherwise appears overwhelming.
 - **Sena ↔ Temari — PROMOTE:** private fallibility becomes sharable; Temari can praise Sena's cuteness and receive a secrecy request.
-- **Sena — STRENGTHEN:** ordinary-food incompetence coexists with high institutional competence without exposing the latter as fake.
+- **Sena — STRENGTHEN:** Sena’s practical awkwardness at this meal coexists with a poised welcome and a brief recovery before the more personal compliment.
 
 ### Phase-6 warning
 
 When modeling Sena and Kotone, **do not equate accurate talent perception with authority to decide for Kotone**. This story is direct counterevidence.
+
+**Narrowed 2026-11-15 (HSCA-067; REVISE).** What this scene shows is concealed authorship, not a decision taken for Kotone. Sena conceals that the campaign was her idea in order to pre-empt a refusal based on who proposed it (`adv_csprt-2-0071_01` L136). The school issued the request, and Kotone kept and exercised the choice to accept: Sena is glad Kotone took the job (L140), and Kotone told Temari about it herself (L71). The only in-scene observer, Temari, reads Sena as clumsy, `かなり不器用？` (L144), not as manipulative. The informed-consent caution stands, because withholding who originated an offer in order to change the recipient's choice is a consent problem. The phrase “authority to decide for Kotone” is not supported by this scene, and neither the section heading's “manipulative” nor “consent avoidance” in the transitions should be read beyond concealed authorship that pre-empts a source-based refusal. Earlier wording is kept above.
 
 ---
 
@@ -759,7 +770,7 @@ When modeling Sena and Kotone, **do not equate accurate talent perception with a
 **Participants:** Mao, Saki  
 **Functions:** acting, stage combat, audience orientation, star presence, role adaptation
 
-Mao coaches Saki through a sword-fighting scene and discovers that she has enough martial background to absorb the physical material quickly. He then introduces a concept Saki initially dislikes: the professional skill of the `斬られ役`, a performer whose job is to lose convincingly so that the protagonist looks strong.
+Mao coaches Saki through a sword-fighting scene and discovers that she has enough martial background to absorb the physical material quickly. Mao then introduces a concept Saki initially dislikes: the professional skill of the `斬られ役`, a performer whose job is to lose convincingly so that the protagonist looks strong.
 
 Saki's reaction is completely characteristic: even in acting, losing sounds frustrating.
 
@@ -868,11 +879,13 @@ Part 2 is much more important for continuity. It is explicitly a first-year scen
 
 Mao volunteers.
 
-His performance goes poorly. He says this is not his “real” self and falls back into the old height logic: once he grows taller, he will become the cool Mao he imagines.
+The recording elides Mao’s attempt. In the next setting she calls it a failure and connects the coolness she wants to growing taller. That is Mao’s own assessment of what happened. The listeners hear her initial aloud offer and the subsequent disappointment, with Rinami’s earlier admiration and hesitation carried in distinctly inward turns.
 
-Rinami tells him he is already cool.
+Rinami tells Mao that Mao is already cool.
 
-Then she asks him to practice with her because she also wants to catch Sena and Tsubame.
+Then Rinami asks Mao to practice with her because she also wants to catch Sena and Tsubame.
+
+**Q681 — 2026-12-03.** Rinami names her own goal of catching Sena and Tsubame. Mao accepts warmly. The last words are completely heard before an end-card blend. Their agreement to practise is an immediate choice, with Mao’s actual attempt and any lasting self-acceptance outside the guard. [Mao’s exact scope](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#coffee-practice-and-a-new-demand)
 
 This is a major Phase-6 promotion. Rinami's affirmation is not late-stage reassurance after Mao's identity reconstruction. It exists **inside the earlier insecure period**, while Mao still believes physical growth will solve the gap between desired and actual self.
 
@@ -967,15 +980,15 @@ Kotone attends Sena's live to “study.” Tsubame is also there, in disguise, a
 
 Both are fans.
 
-Tsubame praises Sena's improved singing and performance, then immediately converts the admiration back into rivalry: they cannot fall behind because she is a rival before she is only an object of fandom.
+Tsubame says Sena’s singing seems to have improved, and insists that they are rivals before they are fans. The native listeners hear her abort enjoyment mid-word and describe the concert as instructive. She gives avoiding a commotion as the reason for her disguise. The singing assessment belongs to her after the omitted set. [Guarded Tsubame adjudication](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 This is a valuable complement to the event-corpus rivalry model. Admiration does not weaken competitive legitimacy. It supplies evidence of what the rival has become.
 
-Part 2 has Tsubame enter Kotone's practice without invitation to check her condition. Kotone correctly infers that the intrusion is probably concern. She asks for dance advice; Tsubame gives it effectively; then she asks whether Kotone is sleeping enough.
+In part 02 Tsubame says she has come to watch Kotone’s lesson. Kotone objects to the lack of permission at L51. Her L65 probable guess that Tsubame is concerned is formally inner and heard by the player. Kotone outwardly asks for dance advice at L72. The montage elides part of the practice. Tsubame credits a correction, then asks whether Kotone is sleeping enough.
 
 Kotone says she is fine.
 
-Tsubame does not accept self-report alone. She makes her own judgment from the observed condition and ends the lesson early. Kotone complains but ultimately accepts the call and thanks her.
+Tsubame calls health an idol’s capital and argues that poor health can burden other people. She ends the lesson on her own stated appraisal. The listeners distinguish her forceful entry from later warmer turns. Kotone objects twice and eventually says she will no longer oppose the decision before thanking Tsubame at L178. D closes before its trailing padding. Initial permission, Kotone’s hedged attribution, Tsubame’s separate stated motive, and later cooperation each keep their own scope. Actual condition and objective training gain are open. [Kotone Q683 in the previously public Tsubame guard](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear)
 
 This is health-sensitive mentorship in a harder register than Rinami's hospitality or Misuzu's anticipatory environmental design.
 
@@ -983,7 +996,7 @@ This is health-sensitive mentorship in a harder register than Rinami's hospitali
 
 - **Tsubame — STRENGTHEN:** fandom and rivalry are not opposites; she can openly admire Sena's growth while treating it as competitive data.
 - **Tsubame → Kotone — PROMOTE:** mentorship includes technical correction plus willingness to override a junior's training preference when health appears at risk.
-- **Kotone — STRENGTHEN:** she can distinguish intrusive concern from exploitative control and accept the former when the evidence is good.
+- **Kotone — STRENGTHEN:** her local guess of concern, her expressed objection and her later thanks each supply a different response to the same intervention.
 - **Kotone ↔ Tsubame — PROMOTE:** complaint, trust, correction, and gratitude can coexist in one short interaction.
 - **Tsubame — STRENGTHEN:** health is explicitly framed as professional capital whose loss imposes costs on others.
 
@@ -1044,7 +1057,7 @@ This tranche materially strengthens Mao's role plurality:
 - film/book enthusiast;
 - actor who still wants a future acting career after top-idol achievement.
 
-Most important is `story_0075`: Rinami recognized him as cool during first-year insecurity, before his mature role-authorship model stabilized.
+Most important is `story_0075`: Rinami recognized Mao as cool during first-year insecurity, before Mao's mature role-authorship model stabilized.
 
 ## 28.5 Katsuragi Lilja — STRENGTHEN
 
@@ -1106,8 +1119,8 @@ Ume's support-card model becomes more socially sophisticated:
 
 - she notices Temari's hidden desire;
 - provides recipient-specific access;
-- teases intentionally;
-- recognizes when the teasing is enough;
+- lets a spoken comparison develop into teasing;
+- names her own excess after Temari leaves;
 - teaches Sena an unfamiliar activity;
 - proposes new council culture rather than simply inheriting old routines.
 
@@ -1125,7 +1138,7 @@ Sena continues to gain ordinary reversibility:
 
 - she can be taught by Ume;
 - she can be embarrassed by Temari's “cute” judgment;
-- she can be an intense Kotone fan/producer whose correct talent judgment coexists with consent-avoidant tactics;
+- she can be an intense Kotone fan/producer whose correct talent judgment coexists with consent-avoidant tactics (narrowed 2026-11-15, HSCA-067: in `story_0071` she conceals her authorship to pre-empt a refusal based on who proposed it, while Kotone retains and exercises the choice to accept, and Temari reads this as clumsiness; see §20);
 - she thinks institutionally about what remains after departure.
 
 The key warning remains:
@@ -1276,10 +1289,10 @@ The text is sufficient for factual structure but several claims depend on degree
 4. `story_0061/part_01` — Temari's body-anxiety reaction followed by delight under Rinami's praise.
 5. `story_0067/part_02` — Ume's deliberate teasing and Temari's escalation into embarrassed denial.
 6. `story_0068/part_01` — Hiro's explicit `友達。もっともっと仲良くなりたい` relational intent.
-7. `story_0071/part_02` — Sena's ordinary food awkwardness and embarrassment at Temari's “cute” evaluation.
+7. `story_0071/part_02` — **Q680 bounded answer for Juo Sena.** The sauce response and recovery precede the stronger stammer after Temari’s compliment. A later response to the privacy request stays open. [Guarded Manifest 49 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#the-park-meal-and-the-privacy-request)
 8. `story_0075/part_02` — first-year Mao failure, height-based self-criticism, and Rinami's `カッコいい` affirmation.
 9. `story_0079/part_01` — Tsubame's attempt to disguise fandom as study/rivalry.
-10. `story_0079/part_02` — Kotone's complaint → recognition of concern → acceptance/gratitude toward Tsubame.
+10. `story_0079/part_02` — Kotone’s complaint, hedged inward guess, outward request for advice and later cooperation and thanks. Tsubame’s initial instruction and later health rationale have separate placements.
 
 ## P1
 
@@ -1308,7 +1321,7 @@ The present tranche shows fluent, spontaneous, positive aesthetic engagement wit
 
 ## 33.3 “Tsubame's harshness means she always wants people pushed harder” — REJECT
 
-Hiro's physical state causes Tsubame to reverse immediately into rest, hydration, and limit-setting. Kotone's observed fatigue similarly causes Tsubame to end training.
+Hiro's physical state causes Tsubame to call a halt and offer water. In support 2-0079 part 02, Tsubame asks how Kotone is doing and whether she has been sleeping. Kotone says she feels energetic. Tsubame ends the lesson on her own assessment, and Kotone accepts her decision (L116–178).
 
 ## 33.4 “Kotone rejects being cared for” — REJECT
 
@@ -1316,7 +1329,7 @@ She accepts Rinami's temporary dependency structure, Saki's sleep advice, and Ts
 
 ## 33.5 “Ume is socially oblivious” — DOWNGRADE
 
-She can recognize hidden desire, facilitate access, tease deliberately, and stop after recognizing overreach. Her most consistent problems are force and enthusiasm calibration.
+She can recognize hidden desire, facilitate access, and later recognize that she teased too much. In this case the recognition follows Temari's departure. Her ability to gauge the limit before overstepping remains open.
 
 ## 33.6 “Mao's actor self must be superseded by idol authenticity” — REJECT
 
@@ -1324,7 +1337,7 @@ Mao explicitly wants both: top-idol achievement first, acting work afterward/alo
 
 ## 33.7 “Sena's developmental judgment is benevolent, therefore relationally safe” — REJECT
 
-The Kotone campaign shows accurate talent judgment paired with deliberate circumvention of anticipated refusal.
+The Kotone campaign shows accurate talent judgment paired with deliberate circumvention of anticipated refusal. (Narrowed 2026-11-15, HSCA-067: the circumvention is concealed authorship; the school made the request and Kotone kept and exercised the choice to accept; see §20.)
 
 ## 33.8 “Close relationships are those without conflict” — REJECT
 
@@ -1492,3 +1505,13 @@ Counterevidence to seek:
 - support-story branch material that should not be generalized across continuity.
 
 Do not close Phase 5 until all architecture-defined support bundles have been read and the cumulative ledger/locator/participant audit passes.
+
+## Later Source Lock 1.2 reading of Temari and Ume’s dog encounter — 2026-11-25
+
+The support `adv_csprt-2-0067_02` comparison confirms playful escalation and Ume’s own recognition of excessive teasing at the end. Bind her reaction to Temari’s spoken explanation in L150, keeping Temari’s earlier voiced private comparison separate. The cut skips the play. Dog sound and printed text supply different evidence from the static uploader image. Premeditation and Temari’s private acceptance of a relationship label remain open. [Five support-card adjudications](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Guarded China source correction and reception — 2026-12-03
+
+**STRENGTHEN** — Support 2-0068 part 01, A/Q679. China applies the proverb from the observed sibling quarrel, reacts to Hiro’s proposal with alarm, then confirms it is pretend and eagerly calls it a tiff between best friends. The comic idiom carries a lovers’ tiff shade and an explicit close-friend framing. An actual quarrel, completed experiment and romance remain outside the guard.
+
+[Exact guarded evidence](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

@@ -1,0 +1,18 @@
+{
+  "series_id": "makeine",
+  "stable_slug": "makeine",
+  "canonical_title": "Makeine: Too Many Losing Heroines! / 負けヒロインが多すぎる！",
+  "media": [
+    "LIGHT_NOVEL",
+    "ANIME",
+    "AUDIO_DRAMA"
+  ],
+  "repository_path": "series/makeine/",
+  "canonical_entrypoint": "series/makeine/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_UNREVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_BOOTSTRAP_20261201",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese light novels, anime and Drama CDs. The study examines character relationships and ordinary life through prose focalization, dialogue and audiovisual performance. Manga is excluded."
+}

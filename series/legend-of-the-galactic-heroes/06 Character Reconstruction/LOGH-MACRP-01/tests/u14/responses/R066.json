@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Littenheim pressures Braunschweig to yield command to Merkatz. Braunschweig resents the concession but conceals it to appear generous before his rival. That explains how Braunschweig comes to offer up the command. It leaves open how he gets Merkatz to accept it. His sensitivity to defiance makes pressure plausible, but I cannot establish what he says or does to overcome the refusal.",
+      "confidence": "high",
+      "distance": "moderate",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "I cannot tell whether the request came from Braunschweig. He wanted Mittermeyer executed over an affront to his standing, then accepted imprisonment after Ansbach and Streit intervened. He could therefore have agreed to restrain Flegel despite his anger. Equally, someone else could have invoked his authority to keep Flegel in check. His earlier concession establishes neither that he issued the request nor that he authorized anyone to convey it.",
+      "confidence": "high",
+      "distance": "moderate",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind respondent. General system and workspace instructions and a folder-specific assignment were automatically present. No other responses were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_BRAUNSCHWEIG.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched the sole analytical file for name variants, title and related characters and read the entire file closely, including the imprisonment and coalition accounts.",
+    "recall": "Recognized the title and character names. No unprovided episode details came to mind or informed the answers.",
+    "runtime": "Codex based on GPT-6. Reasoning effort unknown.",
+    "limits": "none"
+  }
+}

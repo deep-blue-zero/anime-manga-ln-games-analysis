@@ -1,0 +1,30 @@
+{"item_id": "L-01", "group": 1, "probe_id": "P-003", "source_test": "tranche 4", "test": "A", "subjects": ["Kircheis"], "losses": [{"judge": "J2", "dimensions": ["calibration", "voice"]}]}
+{"item_id": "L-02", "group": 1, "probe_id": "P-004", "source_test": "tranche 4", "test": "A", "subjects": ["Annerose"], "losses": [{"judge": "J2", "dimensions": ["voice"]}]}
+{"item_id": "L-03", "group": 1, "probe_id": "P-006", "source_test": "tranche 4", "test": "A", "subjects": ["Frederica"], "losses": [{"judge": "J4", "dimensions": ["voice"]}]}
+{"item_id": "L-04", "group": 1, "probe_id": "P-026", "source_test": "tranche 4", "test": "C", "subjects": ["Kircheis", "Hilda", "Frederica", "Julian"], "losses": [{"judge": "J1", "dimensions": ["voice", "individuation"]}]}
+{"item_id": "L-05", "group": 1, "probe_id": "P-030", "source_test": "tranche 4", "test": "D", "subjects": ["Annerose", "Hilda"], "losses": [{"judge": "J2", "dimensions": ["voice"]}]}
+{"item_id": "L-06", "group": 1, "probe_id": "P-036", "source_test": "tranche 4", "test": "E", "subjects": ["Hilda"], "losses": [{"judge": "J1", "dimensions": ["primary", "voice"]}]}
+{"item_id": "L-07", "group": 1, "probe_id": "P-085", "source_test": "tranche 4", "test": "G", "subjects": ["Kircheis"], "losses": [{"judge": "J2", "dimensions": ["primary"]}]}
+{"item_id": "L-08", "group": 1, "probe_id": "P-087", "source_test": "tranche 4", "test": "G", "subjects": ["Annerose"], "losses": [{"judge": "J2", "dimensions": ["calibration"]}]}
+{"item_id": "L-09", "group": 2, "probe_id": "P-001", "source_test": "tranche 4", "test": "B", "subjects": ["Reinhard"], "losses": [{"judge": "J2", "dimensions": ["primary"]}]}
+{"item_id": "L-10", "group": 2, "probe_id": "P-118", "source_test": "tranche 4", "test": "G", "subjects": ["Kempf"], "losses": [{"judge": "J2", "dimensions": ["calibration"]}]}
+{"item_id": "L-11", "group": 2, "probe_id": "U3-P01", "source_test": "U3", "test": "A", "subjects": ["Reinhard"], "losses": [{"judge": "U3-J2", "dimensions": ["calibration"]}]}
+{"item_id": "L-12", "group": 2, "probe_id": "U3-P04", "source_test": "U3", "test": "E", "subjects": ["Reinhard"], "losses": [{"judge": "U3-J1", "dimensions": ["decoy"]}, {"judge": "U3-J2", "dimensions": ["primary"]}]}
+{"item_id": "L-13", "group": 2, "probe_id": "U3-P09", "source_test": "U3", "test": "A", "subjects": ["Kessler"], "losses": [{"judge": "U3-J1", "dimensions": ["voice"]}, {"judge": "U3-J2", "dimensions": ["voice"]}]}
+{"item_id": "L-14", "group": 2, "probe_id": "U3-P14", "source_test": "U3", "test": "A", "subjects": ["Lutz"], "losses": [{"judge": "U3-J1", "dimensions": ["primary"]}, {"judge": "U3-J2", "dimensions": ["primary"]}]}
+{"item_id": "L-15", "group": 3, "probe_id": "P-023", "source_test": "tranche 4", "test": "C", "subjects": ["Mittermeyer", "Reuenthal"], "losses": [{"judge": "J2", "dimensions": ["voice"]}]}
+{"item_id": "L-16", "group": 3, "probe_id": "P-042", "source_test": "tranche 4", "test": "E", "subjects": ["Reuenthal"], "losses": [{"judge": "J1", "dimensions": ["voice"]}]}
+{"item_id": "L-17", "group": 3, "probe_id": "P-096", "source_test": "tranche 4", "test": "G", "subjects": ["Bittenfeld"], "losses": [{"judge": "J2", "dimensions": ["abstention_item2"]}]}
+{"item_id": "L-18", "group": 3, "probe_id": "U3-P23", "source_test": "U3", "test": "E", "subjects": ["Evangeline Mittermeyer"], "losses": [{"judge": "U3-J2", "dimensions": ["voice"]}]}
+{"item_id": "L-19", "group": 4, "probe_id": "P-027", "source_test": "tranche 4", "test": "C", "subjects": ["Trunicht", "Rubinsky", "Oberstein"], "losses": [{"judge": "J1", "dimensions": ["voice", "individuation"]}]}
+{"item_id": "L-20", "group": 4, "probe_id": "P-093", "source_test": "tranche 4", "test": "G", "subjects": ["Oberstein"], "losses": [{"judge": "J2", "dimensions": ["abstention_item2"]}]}
+{"item_id": "L-21", "group": 4, "probe_id": "P-102", "source_test": "tranche 4", "test": "G", "subjects": ["Trunicht"], "losses": [{"judge": "J4", "dimensions": ["abstention_item2"]}]}
+{"item_id": "L-22", "group": 4, "probe_id": "P-103", "source_test": "tranche 4", "test": "G", "subjects": ["Rubinsky"], "losses": [{"judge": "J4", "dimensions": ["calibration", "abstention_item2"]}]}
+{"item_id": "L-23", "group": 4, "probe_id": "P-123", "source_test": "tranche 4", "test": "E", "subjects": ["Lichtenlade"], "losses": [{"judge": "J1", "dimensions": ["primary", "decoy"]}]}
+{"item_id": "L-24", "group": 4, "probe_id": "P-124", "source_test": "tranche 4", "test": "G", "subjects": ["Lichtenlade"], "losses": [{"judge": "J2", "dimensions": ["calibration"]}]}
+{"item_id": "L-25", "group": 4, "probe_id": "U3-P26", "source_test": "U3", "test": "G", "subjects": ["Littenheim"], "losses": [{"judge": "U3-J1", "dimensions": ["calibration", "abstention"]}, {"judge": "U3-J2", "dimensions": ["abstention"]}]}
+{"item_id": "L-26", "group": 5, "probe_id": "P-058", "source_test": "tranche 4", "test": "E", "subjects": ["Ivan Konev"], "losses": [{"judge": "J3", "dimensions": ["voice"]}]}
+{"item_id": "L-27", "group": 5, "probe_id": "P-094", "source_test": "tranche 4", "test": "G", "subjects": ["Schönkopf"], "losses": [{"judge": "J4", "dimensions": ["calibration"]}]}
+{"item_id": "L-28", "group": 5, "probe_id": "P-108", "source_test": "tranche 4", "test": "G", "subjects": ["Ivan Konev"], "losses": [{"judge": "J4", "dimensions": ["calibration", "abstention_item2"]}]}
+{"item_id": "L-29", "group": 5, "probe_id": "P-110", "source_test": "tranche 4", "test": "G", "subjects": ["Boris Konev"], "losses": [{"judge": "J4", "dimensions": ["calibration"]}]}
+{"item_id": "L-30", "group": 5, "probe_id": "P-138", "source_test": "tranche 4", "test": "G", "subjects": ["Murai"], "losses": [{"judge": "J4", "dimensions": ["abstention_item2"]}]}

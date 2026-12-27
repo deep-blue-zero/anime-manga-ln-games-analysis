@@ -1,0 +1,4 @@
+{"designer": "U12-1", "agent_id": "a81740cf3ed05abd6", "model": "opus", "effort": "xhigh", "launched_utc": "2026-12-08T05:50:45Z"}
+{"designer": "U12-2", "agent_id": "a95bc6da4c5bf8ba7", "model": "opus", "effort": "xhigh", "launched_utc": "2026-12-08T05:50:45Z"}
+{"event": "handback", "agent": "a81740cf3ed05abd6", "set": "U12-1", "probes": 16, "digests_verified": true, "utc": "2026-12-08"}
+{"event": "handback", "agent": "a95bc6da4c5bf8ba7", "set": "U12-2", "probes": 15, "digests_verified": true, "utc": "2026-12-08"}

@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Mittermeyer",
+      "answer": "Only partly. Each man has saved the other’s life, but friendship hardly singles out reputation as the issue. As soon as he can reach Fezzan, Mittermeyer asks about the baby. I’d put the child’s welfare first. That concern could turn painfully personal given his and Evangeline’s unfulfilled hope of having a child. If Reuenthal takes fatherhood for granted, Mittermeyer could well be angry with his friend. Elfriede’s earlier conduct alone cannot establish that he blames her. Without the authorities’ reply, his exact next reaction remains uncertain.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. Automatic operating and workspace instructions and the assignment were visible. No other analysis or respondent answers were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analyses for name variants, the mother, family, baby, security inquiry and campaign context. Closely read relevant passages on the friendship, household, parenthood, justice, language and chronology, distinguishing later family decisions from the June inquiry.",
+    "recall": "Recognized the title and names. No independent recollection of the call or its aftermath came to mind. No unprovided events informed the answer.",
+    "runtime": "Model identified as GPT-6. Reasoning effort unknown.",
+    "limits": "none"
+  }
+}

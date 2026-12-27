@@ -1,0 +1,15 @@
+{
+  "series_id": "the-idolmaster-cinderella-girls-u149",
+  "stable_slug": "the-idolmaster-cinderella-girls-u149",
+  "canonical_title": "THE IDOLM@STER CINDERELLA GIRLS U149",
+  "media": [
+    "ANIME"
+  ],
+  "repository_path": "series/the-idolmaster-cinderella-girls-u149/",
+  "canonical_entrypoint": "series/the-idolmaster-cinderella-girls-u149/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "G5_FINAL_AGGREGATE",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED"
+}

@@ -1,0 +1,798 @@
+{
+  "series": "GKM",
+  "artifact_type": "audiovisual_adjudication",
+  "status": "canonical",
+  "generation": "V2",
+  "scope": "CHARACTER_SHINOSAWA_HIRO",
+  "source_revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+  "analytical_base": "b68f7186de6bf0dd523d032a7075352fb6c63877",
+  "dated_counting": {
+    "previous_audited_public_guards": 131,
+    "previous_audited_public_person_parts": 155,
+    "new_Hiro_guards": 5,
+    "new_Hiro_person_parts": 8,
+    "public_guards": 136,
+    "public_person_parts": 163,
+    "local_guards": 155,
+    "local_person_parts": 199,
+    "local_source_applicability_retirements": 3,
+    "Hiro_person_parts": {
+      "P0": 12,
+      "P1": 5
+    }
+  },
+  "physical_guards": [
+    {
+      "guard_id": "43/RA",
+      "part": "adv_event_002_main-01",
+      "source": {
+        "path": "Resource/adv_event_002_main-01.txt",
+        "git_blob": "59d057deef10992f4c3a3330c6a14bc82a79e934",
+        "sha256": "f54335ce5915310b94f0c59207326f79614627e9f9803926e3eda26f473203ab",
+        "physical_lines": 373
+      },
+      "provider": "usIfiHFGTcE",
+      "provider_url": "https://www.youtube.com/watch?v=usIfiHFGTcE",
+      "original_format": "243+251",
+      "selected_language": "ja",
+      "Japanese_retrieval_title": "1年2組のアイドルたち",
+      "parent_sha256": "8f84cdf030bc07a11e620a1e6a466aefa67198db16a1ac1f18387190351020bc",
+      "child_sha256": "8b786d1dec95e9faef8e96b2c0f34263f1aaa037b79153c1d0fb7ab5484a7290",
+      "parent_request_half_open_s": [
+        32.667,
+        204.68
+      ],
+      "child_half_open_s": [
+        10.645,
+        182.658
+      ],
+      "newly_public_physical_guard": false,
+      "previously_published_person": "Kuramoto China",
+      "video_opus_parent_minus_child_s": "11011/500"
+    },
+    {
+      "guard_id": "37/A",
+      "part": "adv_csprt-2-0068_01",
+      "source": {
+        "path": "Resource/adv_csprt-2-0068_01.txt",
+        "git_blob": "923f5ff99d914b2390cb6271e855d6a1d4aa0c69",
+        "sha256": "32d149f558917f53f20c37836bac01afd6e2b110f36d593c92e303d2da897790",
+        "physical_lines": 138
+      },
+      "provider": "qq4HwabOWLs",
+      "provider_url": "https://www.youtube.com/watch?v=qq4HwabOWLs",
+      "original_format": "135+140",
+      "selected_language": "ja",
+      "Japanese_retrieval_title": "仲良しの証",
+      "parent_sha256": "822a49ea9d5c889b37bd7e425c7a2f3ed214182dfbcd411aac204281d264d1dc",
+      "child_sha256": "c51865b1019ec3116a7c0362f9ed9f94e82ee0681a22c1b132ee380fc085e391",
+      "parent_request_half_open_s": [
+        0.15,
+        82.7
+      ],
+      "child_half_open_s": [
+        0.184,
+        82.732
+      ],
+      "newly_public_physical_guard": false,
+      "previously_published_person": "Kuramoto China",
+      "clock_map": {
+        "video_parent_minus_child_pts_s": "-33/1000",
+        "video_mapped_parent_half_open_s": [
+          "151/1000",
+          "82699/1000"
+        ],
+        "audio_parent_minus_child_pts_extrema_s": [
+          "-211/6300",
+          "-1433/44100"
+        ],
+        "audio_mapped_parent_half_open_s": [
+          "4741/31500",
+          "18235241/220500"
+        ]
+      }
+    },
+    {
+      "guard_id": "37/B",
+      "part": "adv_csprt-3-0088_03",
+      "source": {
+        "path": "Resource/adv_csprt-3-0088_03.txt",
+        "git_blob": "16cae3a547ed2d59fe5b542eeae5944f976bea0a",
+        "sha256": "31faa00b70afc7c8c2950a27b6dd7086e6b2e08d9af920deab764c05711db6ad",
+        "physical_lines": 156
+      },
+      "provider": "SMpB6riQzGM",
+      "provider_url": "https://www.youtube.com/watch?v=SMpB6riQzGM",
+      "original_format": "135+140",
+      "selected_language": "ja",
+      "Japanese_retrieval_title": "思い出の宝箱だ、ね",
+      "parent_sha256": "4c45b15bb896ac6f104da53d72067996e1910fa3ec5a544c9abe1d13c6873231",
+      "child_sha256": "6593f380b989b99d899eb2447040248f368b9186487b3cbf7c028bb8ccdb240d",
+      "parent_request_half_open_s": [
+        187.4,
+        289.4
+      ],
+      "child_half_open_s": [
+        5.434,
+        107.432
+      ],
+      "newly_public_physical_guard": false,
+      "previously_published_person": "Kuramoto China",
+      "clock_map": {
+        "video_parent_minus_child_pts_s": "181967/1000",
+        "video_mapped_parent_half_open_s": [
+          "187401/1000",
+          "289399/1000"
+        ],
+        "audio_parent_minus_child_pts_extrema_s": [
+          "2674907/14700",
+          "229279/1260"
+        ],
+        "audio_mapped_parent_half_open_s": [
+          "6886967/36750",
+          "9116083/31500"
+        ]
+      }
+    },
+    {
+      "guard_id": "37/C",
+      "part": "adv_csprt-2-0021_01",
+      "source": {
+        "path": "Resource/adv_csprt-2-0021_01.txt",
+        "git_blob": "021d017bfdaaed9473c63a6bead524a5a793fac3",
+        "sha256": "e4b92ee7cff59600894c305290583f80d9680c1e1598e8c24fe327d7cfe1f4ea",
+        "physical_lines": 141
+      },
+      "provider": "1fYeebxeTkg",
+      "provider_url": "https://www.youtube.com/watch?v=1fYeebxeTkg",
+      "original_format": "135+140",
+      "selected_language": "ja",
+      "Japanese_retrieval_title": "第五種接近遭遇",
+      "parent_sha256": "830b03b0ac91ac9b11c4cfaeace0fe9fc5ce35c8b5e7c30c8b8ded93c14d6dce",
+      "child_sha256": "adc0a76e79f46c138d3cfb8a08ae0ede0239c6cad58c45a62312cc0b90948609",
+      "parent_request_half_open_s": [
+        0.15,
+        54.6
+      ],
+      "child_half_open_s": [
+        0.184,
+        54.632
+      ],
+      "newly_public_physical_guard": true,
+      "previously_published_person": null,
+      "clock_map": {
+        "video_parent_minus_child_pts_s": "-33/1000",
+        "video_mapped_parent_half_open_s": [
+          "151/1000",
+          "54599/1000"
+        ],
+        "audio_parent_minus_child_pts_extrema_s": [
+          "-211/6300",
+          "-1433/44100"
+        ],
+        "audio_mapped_parent_half_open_s": [
+          "4741/31500",
+          "12039191/220500"
+        ]
+      }
+    },
+    {
+      "guard_id": "46/A",
+      "part": "adv_csprt-3-0050_03",
+      "source": {
+        "path": "Resource/adv_csprt-3-0050_03.txt",
+        "git_blob": "9e620932012995cc49f7e832418b94269f3e45bc",
+        "sha256": "8593a7cdaf64d1083c471fbcb866096d4b9ce102d1b92ebef4953e6d3f147db2",
+        "physical_lines": 155
+      },
+      "provider": "eEVQ0nB4Jkw",
+      "provider_url": "https://www.youtube.com/watch?v=eEVQ0nB4Jkw",
+      "original_format": "134+140",
+      "selected_language": "ja",
+      "Japanese_retrieval_title": "あなたたちのことが好き",
+      "parent_sha256": "dbbbf7beab63b5e2affd50a57efa32c65f1a32813dcdac127dd9c44e882d2776",
+      "child_sha256": "0266163b02fdc5f80b1f843acb4c701e584996e79e726c9525380ade4566f5bc",
+      "parent_request_half_open_s": [
+        199.25,
+        299.065
+      ],
+      "child_half_open_s": [
+        6.751,
+        106.564
+      ],
+      "newly_public_physical_guard": true,
+      "previously_published_person": null,
+      "video_parent_minus_child_s": "385/2",
+      "video_mapped_parent_bounds_s": [
+        199.251,
+        299.064
+      ]
+    },
+    {
+      "guard_id": "48/A",
+      "part": "adv_event_006_main-04",
+      "source": {
+        "path": "Resource/adv_event_006_main-04.txt",
+        "git_blob": "75739a4ee17d232a8bbe6d96bf8895118b37a865",
+        "sha256": "36e2219f8448a12ffe56da09cf86d94a996c333e4cf663316e30b0d2d8226f2f",
+        "physical_lines": 484
+      },
+      "provider": "kxKzSCJs6wA",
+      "provider_url": "https://www.youtube.com/watch?v=kxKzSCJs6wA",
+      "original_format": "137+251-1",
+      "selected_language": "ja",
+      "Japanese_retrieval_title": "初星温泉～木枯らしに散る～ 第4話",
+      "parent_sha256": "03ccc17c7de7418f645647c9dd66556b4466a4004bf453291bef12e396cbad40",
+      "child_sha256": "0b4a720475a58c52ee4f8a3c8ca7e2e75ccf65682832796289d4149c89b662e1",
+      "parent_request_half_open_s": [
+        864.75,
+        963.95
+      ],
+      "child_half_open_s": [
+        6.75,
+        105.95
+      ],
+      "newly_public_physical_guard": true,
+      "previously_published_person": null,
+      "clock_map": {
+        "child_half_open_s": [
+          6.75,
+          105.95
+        ],
+        "requested_parent_half_open_s": [
+          864.75,
+          963.95
+        ],
+        "video_exact_shift_s": "858",
+        "video_parent_guard_from_child_s": [
+          864.75,
+          963.95
+        ],
+        "audio_exact_shift_min_max_s": [
+          "858",
+          "858"
+        ],
+        "audio_parent_guard_outer_rational_s": [
+          "3459/4",
+          "19279/20"
+        ]
+      }
+    },
+    {
+      "guard_id": "48/B",
+      "part": "adv_csprt-3-0010_01",
+      "source": {
+        "path": "Resource/adv_csprt-3-0010_01.txt",
+        "git_blob": "b095a7cce49854097bafb8da4619497dd2498e77",
+        "sha256": "d3800757d4dd03b6b8bbca9cfbf1bf726fdb21975ba24270d20f4b01c11f4026",
+        "physical_lines": 153
+      },
+      "provider": "f6LSf6cW0GM",
+      "provider_url": "https://www.youtube.com/watch?v=f6LSf6cW0GM",
+      "original_format": "136+140",
+      "selected_language": "ja",
+      "Japanese_retrieval_title": "可愛いと可愛いで可愛い！ · お部屋訪問ー千奈の部屋ー",
+      "parent_sha256": "e480f7ef8c68c690bf03b0b15ccdf3d1a77ad35b4e85f7f9b0a2fdf5466f57c9",
+      "child_sha256": "9714338f3d63d802c272705aebc75ab2d275f3e69beb8848b8ef3a6bc049a1da",
+      "parent_request_half_open_s": [
+        0.25,
+        84.7
+      ],
+      "child_half_open_s": [
+        0.284,
+        84.732
+      ],
+      "newly_public_physical_guard": true,
+      "previously_published_person": null,
+      "clock_map": {
+        "child_half_open_s": [
+          0.284,
+          84.732
+        ],
+        "requested_parent_half_open_s": [
+          0.25,
+          84.7
+        ],
+        "video_exact_shift_s": "-33/1000",
+        "video_parent_guard_from_child_s": [
+          0.251,
+          84.699
+        ],
+        "audio_exact_shift_min_max_s": [
+          "-211/6300",
+          "-1433/44100"
+        ],
+        "audio_parent_guard_outer_rational_s": [
+          "7891/31500",
+          "18676241/220500"
+        ]
+      }
+    },
+    {
+      "guard_id": "48/C",
+      "part": "adv_csprt-3-0016_02",
+      "source": {
+        "path": "Resource/adv_csprt-3-0016_02.txt",
+        "git_blob": "0308b8d053fa82575706d77b68026fe320d14436",
+        "sha256": "39bd3759d37279f569f84582b492f14b9a915ce486aae2819526775076e68c44",
+        "physical_lines": 152
+      },
+      "provider": "1LUofvcyGy4",
+      "provider_url": "https://www.youtube.com/watch?v=1LUofvcyGy4",
+      "original_format": "136+140-1",
+      "selected_language": "ja",
+      "Japanese_retrieval_title": "1人たりとも欠ける事なく · よくわからない同士",
+      "parent_sha256": "b70894408c82d5082ebd78903eb6bde49fdce20107009c528cc825976510691a",
+      "child_sha256": "24b9b2cd02c19df87f36a554401f3bb80fdac259e1bd4a6ac62de0bf38311f88",
+      "parent_request_half_open_s": [
+        70.0,
+        147.6
+      ],
+      "child_half_open_s": [
+        10.001,
+        87.599
+      ],
+      "newly_public_physical_guard": true,
+      "previously_published_person": null,
+      "clock_map": {
+        "child_half_open_s": [
+          10.001,
+          87.599
+        ],
+        "requested_parent_half_open_s": [
+          70.0,
+          147.6
+        ],
+        "video_exact_shift_s": "60",
+        "video_parent_guard_from_child_s": [
+          70.001,
+          147.599
+        ],
+        "audio_exact_shift_min_max_s": [
+          "125999/2100",
+          "2646023/44100"
+        ],
+        "audio_parent_guard_outer_rational_s": [
+          "1470011/21000",
+          "65091389/441000"
+        ]
+      }
+    }
+  ],
+  "public_Hiro_answer_keys": [
+    {
+      "person": "Shinosawa Hiro",
+      "priority": "P1",
+      "part": "adv_event_002_main-01",
+      "Q": 466,
+      "guard": "43/RA",
+      "observed_result": "Hiro reassures China, is briefly disappointed to place second from bottom, and uses the three girls’ low entrance results as a shared starting point. China and Hiro voice the gasp at L233, while Ume and Hiro carry L342.",
+      "interpretive_limit": "An overall entrance result is distinct from the perfect written and zero practical marks reported in Dear 001. Exact decay, a readable displayed rank, a completed tap and later standing stay open. China names the group in the separately authored Unit Story."
+    },
+    {
+      "person": "Shinosawa Hiro",
+      "priority": "P0",
+      "part": "adv_csprt-2-0068_01",
+      "Q": 679,
+      "guard": "37/A",
+      "observed_result": "China gives the proverb about quarrelling and closeness. Hiro envies what she sees between the Hanami sisters, proposes a quarrel, then clarifies that she means pretence and wants to be closer. The native reports hear the concise ふり in Hiro’s reassurance. China takes up the game in her own terms.",
+      "interpretive_limit": "China chooses the lovers’ tiff idiom within a close-friends challenge. The guard establishes a proposal and an agreement to try. An enacted quarrel, lasting effect and romance remain unestablished."
+    },
+    {
+      "person": "Shinosawa Hiro",
+      "priority": "P0",
+      "part": "adv_csprt-3-0088_03",
+      "Q": 792,
+      "guard": "37/B",
+      "observed_result": "Hiro voices the China she imagines at L85/L92 and wishes for an imagined Ume at L125. China herself voices the distinct report that thinking of Hiro smiling at a hard lesson helps her face it.",
+      "interpretive_limit": "L67 uses China and Ume’s two voices despite the group nameplate and a misleading shared actor field. It contributes no Hiro layer. The earlier outfit premise is outside the excerpt. Neither girl’s account supplies the other's future judgment."
+    },
+    {
+      "person": "Shinosawa Hiro",
+      "priority": "P0",
+      "part": "adv_csprt-2-0021_01",
+      "Q": 621,
+      "guard": "37/C",
+      "observed_result": "Hiro jokes and attempts given-name familiarity. Temari refuses the friend label. Hiro reports earlier aid and infers that Temari likes her. Temari calls the aid common sense. The breath catch, pause and sampled blush belong to Temari’s later reply to Hiro’s thanks.",
+      "interpretive_limit": "The aid is reported in this encounter. Temari’s courteous reply answers gratitude and leaves her friendship refusal in force. This publication files Hiro’s answer only."
+    },
+    {
+      "person": "Shinosawa Hiro",
+      "priority": "P0",
+      "part": "adv_csprt-3-0050_03",
+      "Q": 737,
+      "guard": "46/A",
+      "observed_result": "Hiro gives up trying to perform friendship correctly and emphasizes present enjoyment in her general definition at L104. Her L134 affection addresses both girls after imagined futures of success, less time together and eventual distance.",
+      "interpretive_limit": "Ume’s six outward authored turns and captions remain present. This edition yields no discernible Ume voice. China’s L143 is the last discernible speech at about child 100.45 s before piano, and the last admitted new image at parent 299.033 has Ume’s L153 caption. Alternate voiced delivery, later outcomes and romantic meaning remain open."
+    },
+    {
+      "person": "Shinosawa Hiro",
+      "priority": "P1",
+      "part": "adv_event_006_main-04",
+      "Q": 484,
+      "guard": "48/A",
+      "observed_result": "Hiro’s preference for doing nothing persists as she explains that the bath tires her and voices a warmer wish to be soothed. Ume objects first. China restates Hiro’s preference and recalls Rinami’s advice. Ume and China voice L284. Ume thanks Hiro and says she may have an idea. Hiro answers warmly and says she does not understand it.",
+      "interpretive_limit": "Hiro describes a need and supplies no event proposal. Parent 963.900 fading and 963.967 clear bracket the exclusive 963.950 boundary. The first clear frame and the later cut, chime and call receive no in-guard credit. Q483 covers part 03 of this parent."
+    },
+    {
+      "person": "Shinosawa Hiro",
+      "priority": "P1",
+      "part": "adv_csprt-3-0010_01",
+      "Q": 722,
+      "guard": "48/B",
+      "observed_result": "China says this is her first time inviting school friends to her home. Hiro asks whether China and Ume are her friends, then says she has never had friends. Ume reassures her immediately after the disclosure. China affirms her affection and names her own reasons. Hiro directly asks Ume for help at L124.",
+      "interpretive_limit": "L125 is Hiro’s voice cue and L130 authored gaze. The samples support a visible blush and the observers differ on how shy she sounds. The maid is mentioned and neither a shown maid nor crying is established. Prior friendship history and China’s answer after the cap stay open. Q737’s selected audio does not transfer."
+    },
+    {
+      "person": "Shinosawa Hiro",
+      "priority": "P1",
+      "part": "adv_csprt-3-0016_02",
+      "Q": 724,
+      "guard": "48/C",
+      "observed_result": "Hiro reports collapsing in a lesson. Misuzu counsels rest and later asks whether the fun comes from results. Hiro specifies that effort, the difficult attempt and its difficulty are enjoyable to her. She then says the two do not fully understand each other and invites Misuzu to get along.",
+      "interpretive_limit": "L97/L122/L130 have Misuzu, Misuzu and Hiro voice stems, though actorId is omitted. The reports retain a disagreement on Misuzu’s second nonlexical sound. A targeted still supports folded hands at L40. No cup, in-cap assent, successful return or recovery is established. China’s following part and English 140-0 stay outside."
+    }
+  ],
+  "other_nine_previously_published_Hiro_answer_routes": [
+    {
+      "priority": "P0",
+      "part": "adv_event_014_main-03",
+      "Q": 518,
+      "document": "../GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md"
+    },
+    {
+      "priority": "P0",
+      "part": "adv_event_014_main-05",
+      "Q": 519,
+      "document": "../GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md"
+    },
+    {
+      "priority": "P0",
+      "part": "adv_event_010_main-04",
+      "Q": 494,
+      "document": "../GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md"
+    },
+    {
+      "priority": "P0",
+      "part": "adv_event_010_main-05",
+      "Q": 495,
+      "document": "../GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md"
+    },
+    {
+      "priority": "P1",
+      "part": "adv_csprt-1-0005_01",
+      "Q": 601,
+      "document": "../GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md"
+    },
+    {
+      "priority": "P0",
+      "part": "adv_csprt-3-0067_01",
+      "Q": 766,
+      "document": "../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md"
+    },
+    {
+      "priority": "P0",
+      "part": "adv_event_018_main-04",
+      "Q": 532,
+      "document": "../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md"
+    },
+    {
+      "priority": "P0",
+      "part": "adv_event_018_main-05",
+      "Q": 533,
+      "document": "../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md"
+    },
+    {
+      "priority": "P0",
+      "part": "adv_csprt-3-0066_03",
+      "Q": 765,
+      "document": "../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md"
+    }
+  ],
+  "exact_provenance": {
+    "accepted_private_revision5_sha256": "d7cd900169be81cbf9ff922a03215fc008b1b365a746b0c41c932bf6425eea3d",
+    "individual_receipt_sha256": "b32e9b1f9272b77caa9c4dd6e9c7c2ee148b9fcf19a88d840b29eb1339487df5",
+    "independent_exact_review_sha256": "78f1682eb63c764003e698bd437c5091356af87497b856335d87e3468c28a770",
+    "native_independent_source_proof_sha256": "5234cd0d71a14b1fd8310be3027996a7a612c8949ac26610d698f0740cdf7e95",
+    "Manifest48_native_seal_sha256": "e82d73586de842ba90662792b56fe3ab27343dcb7d33ce9228bf9b6d92bacb7b",
+    "earlier_public_baseline_commit": "15cfe45a1905336d6092325dec87738002dca227",
+    "earlier_public_baseline_audit": "47123495277"
+  },
+  "Manifest48_native_clauses": [
+    {
+      "clause_id": "A-C1",
+      "window_id": "A",
+      "disposition": "MIXED / NUANCED"
+    },
+    {
+      "clause_id": "A-C2",
+      "window_id": "A",
+      "disposition": "SUPPORTED"
+    },
+    {
+      "clause_id": "A-C3",
+      "window_id": "A",
+      "disposition": "CONTRADICTED"
+    },
+    {
+      "clause_id": "A-C4",
+      "window_id": "A",
+      "disposition": "SUPPORTED"
+    },
+    {
+      "clause_id": "A-C5",
+      "window_id": "A",
+      "disposition": "MIXED / NUANCED"
+    },
+    {
+      "clause_id": "A-C6",
+      "window_id": "A",
+      "disposition": "SUPPORTED"
+    },
+    {
+      "clause_id": "A-C7",
+      "window_id": "A",
+      "disposition": "INSUFFICIENT / OPEN"
+    },
+    {
+      "clause_id": "A-C8",
+      "window_id": "A",
+      "disposition": "OUT_OF_SCOPE"
+    },
+    {
+      "clause_id": "B-C1",
+      "window_id": "B",
+      "disposition": "SUPPORTED"
+    },
+    {
+      "clause_id": "B-C2",
+      "window_id": "B",
+      "disposition": "SUPPORTED"
+    },
+    {
+      "clause_id": "B-C3",
+      "window_id": "B",
+      "disposition": "SUPPORTED"
+    },
+    {
+      "clause_id": "B-C4",
+      "window_id": "B",
+      "disposition": "CONTRADICTED"
+    },
+    {
+      "clause_id": "B-C5",
+      "window_id": "B",
+      "disposition": "MIXED / NUANCED"
+    },
+    {
+      "clause_id": "B-C6",
+      "window_id": "B",
+      "disposition": "SUPPORTED"
+    },
+    {
+      "clause_id": "B-C7",
+      "window_id": "B",
+      "disposition": "INSUFFICIENT / OPEN"
+    },
+    {
+      "clause_id": "B-C8",
+      "window_id": "B",
+      "disposition": "OUT_OF_SCOPE"
+    },
+    {
+      "clause_id": "C-C1",
+      "window_id": "C",
+      "disposition": "SUPPORTED"
+    },
+    {
+      "clause_id": "C-C2",
+      "window_id": "C",
+      "disposition": "SUPPORTED"
+    },
+    {
+      "clause_id": "C-C3",
+      "window_id": "C",
+      "disposition": "SUPPORTED"
+    },
+    {
+      "clause_id": "C-C4",
+      "window_id": "C",
+      "disposition": "MIXED / NUANCED"
+    },
+    {
+      "clause_id": "C-C5",
+      "window_id": "C",
+      "disposition": "CONTRADICTED"
+    },
+    {
+      "clause_id": "C-C6",
+      "window_id": "C",
+      "disposition": "SUPPORTED"
+    },
+    {
+      "clause_id": "C-C7",
+      "window_id": "C",
+      "disposition": "INSUFFICIENT / OPEN"
+    },
+    {
+      "clause_id": "C-C8",
+      "window_id": "C",
+      "disposition": "OUT_OF_SCOPE"
+    }
+  ],
+  "Manifest48_self_audit_keys": [
+    {
+      "audit_id": "SA-01",
+      "window_id": "B",
+      "severity": "MODERATE_QUARANTINE_LEAKAGE_CORRECTED",
+      "bounded_resolution": "The in-pane badge is 千奈の部屋. The added sidebar supplied an extra お and remains non-narrative."
+    },
+    {
+      "audit_id": "SA-02",
+      "window_id": "A, B",
+      "severity": "MINOR_AUDIO_TECHNICAL_REFINEMENT",
+      "bounded_resolution": "A L191/L234/L312 and B L57 specify one-second authored fades. Subjective change and exact heard slopes remain separate."
+    },
+    {
+      "audit_id": "SA-03",
+      "window_id": "A",
+      "severity": "MINOR_SFX_OMISSION_CORRECTED",
+      "bounded_resolution": "The opening A reports include both the door sound and footsteps. Ume’s neighboring preceding line stays outside."
+    },
+    {
+      "audit_id": "SA-04",
+      "window_id": "A",
+      "severity": "MINOR_ORTHOGRAPHIC_AND_EDGE_REFINEMENT",
+      "bounded_resolution": "A L262 uses full-size ねえ. The principal-qualified 963.900/963.967 bracket replaces exact-first-clear wording at the exclusive 963.950 cap."
+    },
+    {
+      "audit_id": "SA-05",
+      "window_id": "B",
+      "severity": "MINOR_ORTHOGRAPHIC_PRECISION",
+      "bounded_resolution": "The locked text and eligible print settle the long-vowel marks, kana sizes and punctuation in B without prescribing a vocal duration."
+    },
+    {
+      "audit_id": "SA-06",
+      "window_id": "C",
+      "severity": "TOOL_SAMPLING_RESOLVED",
+      "bounded_resolution": "At C’s opening parent 70.000 the discrete picture is captionless, before the L5 waking line types in. Approximate first-pass bins are not native frame boundaries."
+    },
+    {
+      "audit_id": "SA-07",
+      "window_id": "C",
+      "severity": "MINOR_PRECISION_AND_ATTRIBUTION_REFINEMENT",
+      "bounded_resolution": "C L96 has sixteen ellipsis glyphs. L97/L122/L130 omit actorId and have positive character-specific stems."
+    },
+    {
+      "audit_id": "SA-08",
+      "window_id": "C",
+      "severity": "SELF_CHALLENGE_CONFIRMED",
+      "bounded_resolution": "The targeted C still shows folded hands, resolving the cup impression."
+    }
+  ],
+  "Manifest48_disagreement_keys": [
+    {
+      "disagreement_id": "DIS-01",
+      "window_id": "C",
+      "topic": "C05 (L40, 00:28-00:31) — Misuzu holding a white cup/mug vs folded hands with no prop",
+      "significance_tag": "COULD_CHANGE_CHARACTER_READING",
+      "bounded_resolution": "C L40 targeted frame supports folded hands with no cup."
+    },
+    {
+      "disagreement_id": "DIS-02",
+      "window_id": "C",
+      "topic": "C12 (L96/L97 hmsz-005) — Affective register of Misuzu's second non-lexical vocalization on the 16-ellipsis turn",
+      "significance_tag": "COULD_CHANGE_CHARACTER_READING",
+      "bounded_resolution": "Misuzu’s L96 response is voiced and comprises two sounds. Perceived quality ranges between subdued perplexity and a stronger startle."
+    },
+    {
+      "disagreement_id": "DIS-03",
+      "window_id": "B",
+      "topic": "B17 (L124/L125) — Degree of vocal vs visual flusteredness in Hiro's 'たすけて佑芽。'",
+      "significance_tag": "COULD_CHANGE_CHARACTER_READING",
+      "bounded_resolution": "B L124 has a visible blush and an audible outward appeal. Reports differ on the strength of vocal shyness; L125 is voice and L130 is gaze."
+    },
+    {
+      "disagreement_id": "DIS-04",
+      "window_id": "A",
+      "topic": "A26 (L284 一同: 幸せ！) — Strength of blind acoustic certainty regarding Hiro's absence",
+      "significance_tag": "COULD_CHANGE_CHARACTER_READING",
+      "bounded_resolution": "A L284 carries only the Ume and China stems and two corresponding voices."
+    },
+    {
+      "disagreement_id": "DIS-05",
+      "window_id": "B",
+      "topic": "B01 (B_0001500.jpg) — Exact wording of in-pane top-left UI title card (千奈の部屋 vs 千奈のお部屋)",
+      "significance_tag": "TOOL_SAMPLING_OR_NON_SUBSTANTIVE",
+      "bounded_resolution": "The in-pane B title reads 千奈の部屋; the sidebar variant is quarantined as presentation."
+    },
+    {
+      "disagreement_id": "DIS-06",
+      "window_id": "A, B",
+      "topic": "BGM stop mechanism at A10/A18/A29 and B08 (abrupt cutoff vs fadeTime=1) plus Window A opening door SFX",
+      "significance_tag": "TOOL_SAMPLING_OR_NON_SUBSTANTIVE",
+      "bounded_resolution": "One-second A and B authored fade stops coexist with mixed-program observations. The A opening includes door and footstep sounds."
+    },
+    {
+      "disagreement_id": "DIS-07",
+      "window_id": "A, B",
+      "topic": "Exact kana size, tilde counts, and trailing punctuation in Windows A (L262) and B (L17/L35/L46/L59/L142)",
+      "significance_tag": "TOOL_SAMPLING_OR_NON_SUBSTANTIVE",
+      "bounded_resolution": "The localized A and B orthographic disputes were resolved against the exact authored messages and eligible printed samples."
+    },
+    {
+      "disagreement_id": "DIS-08",
+      "window_id": "C",
+      "topic": "Exact printed orthography in Window C (L5 んん, L40/L103 trailing 。, L150 kanji 仲良く)",
+      "significance_tag": "TOOL_SAMPLING_OR_NON_SUBSTANTIVE",
+      "bounded_resolution": "C printed punctuation and kanji were resolved at the specified samples with matching pinned source."
+    },
+    {
+      "disagreement_id": "DIS-09",
+      "window_id": "C",
+      "topic": "Opening 00:10 still (10.000 C) vs 10.001 s C guard edge",
+      "significance_tag": "TOOL_SAMPLING_OR_NON_SUBSTANTIVE",
+      "bounded_resolution": "Binned opening C observations remain distinct from the discrete captionless parent 70.000 sample and capped Japanese audio."
+    }
+  ],
+  "Manifest48_receiving_qualifications": [
+    {
+      "transition": "REVISE",
+      "target": "A 04B L80/L153/L310/L378 transition_type field in normalized downstream use",
+      "native_state_preserved": true,
+      "finding": "Raw Japanese script transition lines omit type. Keep displayed In as a normalized direction/default label only. In particular, the exclusive A upper guard makes the L310 cut and after-guard motion non-evidentiary.",
+      "actual_field_checks": [
+        {
+          "window": "A",
+          "line": 80,
+          "field": "transition_type",
+          "source": null,
+          "reported": "In"
+        },
+        {
+          "window": "A",
+          "line": 153,
+          "field": "transition_type",
+          "source": null,
+          "reported": "In"
+        },
+        {
+          "window": "A",
+          "line": 310,
+          "field": "transition_type",
+          "source": null,
+          "reported": "In"
+        },
+        {
+          "window": "A",
+          "line": 378,
+          "field": "transition_type",
+          "source": null,
+          "reported": "In"
+        }
+      ]
+    },
+    {
+      "transition": "REVISE",
+      "target": "A-C6/A final boundary wording",
+      "native_state_preserved": "SUPPORTED",
+      "finding": "Parent 963.900 retains L306 fading and parent 963.967 shows it clear according to the final verifier’s panel findings. Parent 963.950 labels the requested exclusive boundary and the diagnostic A_0963950 locator. This supports edge compliance and no later speech/chime under capped hearing. It does not identify the exact first cleared or wipe frame."
+    },
+    {
+      "transition": "REVISE",
+      "target": "B-C3 L124/L130 locator in normalized downstream use",
+      "native_state_preserved": "SUPPORTED",
+      "finding": "Hiro's outward address is L124 with voice L125 and authored gaze L130. China's name in L124 is third-person reference, while Ume is addressed directly. L87 and L130 provide authored staging instructions, and the recorded finite images establish sampled positions."
+    },
+    {
+      "transition": "PRESERVE",
+      "target": "First-pass independence under actual access and message trace",
+      "native_state_preserved": "qualified scope",
+      "finding": "Each first-pass role read the four approved files, wrote both outputs, and directed its content-bearing note only to the coordinator. After 03a had written its own outputs it sent such a note one second before 01b completed writing. No other worker was the recipient, no pre-freeze peer reads or incoming messages appear, and there was no pre-freeze coordinator relay. This is qualified independent first-pass evidence with early coordinator exposure."
+    }
+  ],
+  "Manifest48_scope": "Continuous selected Japanese program audio, finite sampled stills and capped retests. Authored staging and physical clocks keep separate warrants. The first pass had path and title cues and early content-bearing notes only to the coordinator, with no evidenced pre-freeze peer reads, inbound peer messages or relays.",
+  "other_person_credits_added": 0,
+  "additional_source_admission": false,
+  "new_media_inspection": false
+}

@@ -1,0 +1,688 @@
+{
+  "baseline": "5354ece8ec2a8867d1d997ee372157c6ee70eb9f",
+  "interface": "Local Antigravity agy CLI, --model gemini-4-neon-xhigh --mode plan --sandbox, stream-json, separate packet working directories. Eleven instances, two synthetic controls and nine source inspections. One of the nine returned a partial result.",
+  "scope": "Source-facing filenames were opaque. The R09 code-to-source key and all adjudications stayed with the coordinator. Two independent executions on one recording and one model are correlated observations. The original dispatches and NDJSON are retained as separate private sidecars at the same audit location.",
+  "technical": "R01–05: source 0:v:0 and Japanese 0:a:0, subtitle streams excluded. 854px wide H.264/AAC MP4, independent PCM16 WAV decoded from raw AAC, and time-labelled direct-source stills with clip-relative offsets. R01 still samples 2.0–6.4 s at 0.4 s; others eight equally spaced samples. R08 supplies uncaptioned MP4 and original decoded WAV. R07 and R10 supply direct-source PCM. R09 uses 7 five-second stereo slots padded after each unchanged sound excerpt.",
+  "receipts": [
+    {
+      "packet": "R00",
+      "task": "Synthetic visual and speech calibration",
+      "source": [
+        {
+          "synthetic": "SAPI spoken three-word challenge, static golden circle with code, multiplexed four-second H.264/AAC video and companion WAV/PNG. No title content."
+        }
+      ],
+      "materials": [
+        {
+          "name": "sample.mp4",
+          "bytes": 32146,
+          "sha256": "19df08e8f485c226b4418d0220e9a8acd278a362cd002e949b6bb99731b1c5cd"
+        },
+        {
+          "name": "sound.wav",
+          "bytes": 181698,
+          "sha256": "03bbd9bba79356e989322a26de5ab18a8c86a2fd3d5c39ab447269de59045a4b"
+        },
+        {
+          "name": "still.png",
+          "bytes": 3803,
+          "sha256": "58210e9feda309c361c231247ffadf194f30a90901a2866cda0b8b92e28e86c4"
+        }
+      ],
+      "fresh_conversation_id": "c3cba6a1-15e7-40cd-a605-ba541995d00d",
+      "actual_runtime_model": "gemini-4-neon-xhigh",
+      "opened_utc": "2026-12-06T03:40:27.363161+00:00",
+      "closed_utc": "2026-12-06T03:43:40.991882+00:00",
+      "process_exit": 0,
+      "service_status": "SUCCESS",
+      "exposure": "New process and conversation. Sandbox requested. No resume. Only the bounded source files and the recorded task supplied by the coordinator. No Phase 1 text, candidate words, alternative cast names or other observer's answer. Internal prior knowledge cannot be inspected.",
+      "observer_prompt": "Calibration only. In the current packet directory {PACKET} the files sample.mp4, sound.wav and still.png are synthetic. Use your native multimodal media display/read tools. First describe exactly what you see and hear in the MP4; then independently report what words you hear on the WAV and the shape, color and characters visible on the PNG. Identify what each tool actually exposed to you, sampling limits, and any inaccessible channel. Use these three files only. Do not use terminal, OCR, transcription, memory, internet, other paths, other agents, or project history. Do not guess.",
+      "observed_file_calls": [
+        {
+          "order": 2,
+          "operation": "read_file",
+          "file": "sample.mp4"
+        },
+        {
+          "order": 4,
+          "operation": "read_file",
+          "file": "sound.wav"
+        },
+        {
+          "order": 6,
+          "operation": "read_file",
+          "file": "still.png"
+        }
+      ],
+      "delegated_observation": "Saw a golden circular mark and K 47 on the supplied still and sampled frames. Returned Cedar, Seven, Lantern. Described speech as a text-mediated presentation.",
+      "capability_or_limit": "Visual recognition and recovery of spoken contents were demonstrated. Self-reported waveform listening was unavailable on this route in this context.",
+      "coordinator_adjudication": "Use a second non-speech control before accepting an acoustic description.",
+      "raw_local_stream": "R00-stream.ndjson",
+      "raw_local_dispatch": "R00-dispatch.json",
+      "dispatch_sha256": "8bf8742aa11d80ee22f0794cdeb95fc343eb7cb5a085ee936783a6a0c14d6bc2",
+      "raw_stream_sha256": "da19f5840bfa88fd55787f006cc17f22941f9ca3a0d5ca63624c67acae7348e6",
+      "raw_stderr_sha256": "3a7f8550106d86abb322e8ed0fb30a0296c0e97c6be03d5a8033b99d16737459",
+      "returned_text_sha256_utf8": "699c01bab09d424eb722d289e051352a3ff74bd1007c4eb50d57b34137766eb1"
+    },
+    {
+      "packet": "R01",
+      "task": "E05 gaze and soundtrack",
+      "source": [
+        {
+          "source": "MAEBASHI-E05-RAW-WEBRIP",
+          "sha256": "cdcb40a21ffcfe62296e014d173207cbc102d7a7dc6f2f568794bc35062e0612",
+          "start_seconds": 1155,
+          "end_seconds": 1166
+        }
+      ],
+      "materials": [
+        {
+          "name": "clip.mp4",
+          "bytes": 3941620,
+          "sha256": "edb99110dbd3ddb28ed30a717e56bec0d363b703d3af9f24894ff348fb9098ab"
+        },
+        {
+          "name": "frames.jpg",
+          "bytes": 194259,
+          "sha256": "92c23b7033f405400ba14d3cdf3927080392701443ebe17ab1fd00cf894458a8"
+        },
+        {
+          "name": "sound.wav",
+          "bytes": 1940410,
+          "sha256": "15afcb500695bfade64ba437e56bcbe367fa6e6561a952d1bf518a12efeb06f6"
+        }
+      ],
+      "fresh_conversation_id": "c891b0fe-c96a-41fc-be86-afe90565f85c",
+      "actual_runtime_model": "gemini-4-neon-xhigh",
+      "opened_utc": "2026-12-06T03:44:18.287708+00:00",
+      "closed_utc": "2026-12-06T03:49:07.277351+00:00",
+      "process_exit": 0,
+      "service_status": "SUCCESS",
+      "exposure": "New process and conversation. Sandbox requested. No resume. Only the bounded source files and the recorded task supplied by the coordinator. No Phase 1 text, candidate words, alternative cast names or other observer's answer. Internal prior knowledge cannot be inspected.",
+      "observer_prompt": "You are a source observer in a fresh context. Only inspect these local files in {PACKET}, using native read_file on clip.mp4, sound.wav and frames.jpg. The synchronized excerpt contains original Japanese audio; stills are time labeled. Permission is limited to these three files. No terminal, other paths, prior chats, agents, web or external knowledge. Begin with what the interface returned. Describe acoustic properties only if actually perceived. If it returned only text, label it interface-transcribed, mark listening unverified, and report the visible record. Report the effective sampling if exposed, otherwise unknown. Describe the order of the shots and any changes in the girl's head position and framing. Describe when the soundtrack changes, and what is audible through the gaps. Give relative times, acknowledge unresolved timing and distinguish observation from interpretation. Use clip-relative seconds only. Identify what was heard in audio, seen in video or seen only in stills, and any limitations. No analysis of the full work. Return the observation record in your final response.",
+      "observed_file_calls": [
+        {
+          "order": 2,
+          "operation": "read_file",
+          "file": "clip.mp4"
+        },
+        {
+          "order": 3,
+          "operation": "read_file",
+          "file": "sound.wav"
+        },
+        {
+          "order": 4,
+          "operation": "read_file",
+          "file": "frames.jpg"
+        }
+      ],
+      "delegated_observation": "Reported a lowered head, cropped mouth and eye insert, an altered image, a very quiet interval, then a burst. The denser stills added shots absent from the one-second playback.",
+      "capability_or_limit": "The motion was sampled and the listener could not measure the residual acoustic floor or exact cut onsets.",
+      "coordinator_adjudication": "Accept progression and perceptual contrast. Original PTS and stereo PCM show an eye insert and finite noise. Change the literal digital-zero claim in SC-10.",
+      "raw_local_stream": "R01-stream.ndjson",
+      "raw_local_dispatch": "R01-dispatch.json",
+      "dispatch_sha256": "cdf19769e28d9811100cbcec65a5f385baba9ab687c736690dc0024584209d82",
+      "raw_stream_sha256": "ddec0224e4bd89be2986e73d70677339a2d246b8c01e2382de27c9e80265da8c",
+      "raw_stderr_sha256": "3a7f8550106d86abb322e8ed0fb30a0296c0e97c6be03d5a8033b99d16737459",
+      "returned_text_sha256_utf8": "9ed7fcd2771074f4227fd7de388ceee671e792b3da59726af66581c0290e668a"
+    },
+    {
+      "packet": "R02",
+      "task": "E03 lounge exchange",
+      "source": [
+        {
+          "source": "MAEBASHI-E03-RAW-WEBRIP",
+          "sha256": "564329530c65609613998b99aecb1fbe57670c8779e316099c6fcd963c187e4f",
+          "start_seconds": 974,
+          "end_seconds": 1002
+        }
+      ],
+      "materials": [
+        {
+          "name": "clip.mp4",
+          "bytes": 1875101,
+          "sha256": "fc94a197483522f53b43479d0169b242d436fc0cb19b4a7919d99b3e8a56c984"
+        },
+        {
+          "name": "frames.jpg",
+          "bytes": 159661,
+          "sha256": "4d9e9c50c2cfa324e56662e5cdb4e237f51e9c02fe5783a3e23331f85991d1ea"
+        },
+        {
+          "name": "sound.wav",
+          "bytes": 4939146,
+          "sha256": "e682d1f6ed9cf2f224b8548f1ae49c081b7fa1a3e7e823c6dd709d9b4bef3ca0"
+        }
+      ],
+      "fresh_conversation_id": "69c1761c-4655-4764-a044-c7c1265156e2",
+      "actual_runtime_model": "gemini-4-neon-xhigh",
+      "opened_utc": "2026-12-06T03:44:18.293708+00:00",
+      "closed_utc": "2026-12-06T03:48:50.518042+00:00",
+      "process_exit": 0,
+      "service_status": "SUCCESS",
+      "exposure": "New process and conversation. Sandbox requested. No resume. Only the bounded source files and the recorded task supplied by the coordinator. No Phase 1 text, candidate words, alternative cast names or other observer's answer. Internal prior knowledge cannot be inspected.",
+      "observer_prompt": "You are a source observer in a fresh context. Only inspect these local files in {PACKET}, using native read_file on clip.mp4, sound.wav and frames.jpg. The synchronized excerpt contains original Japanese audio; stills are time labeled. Permission is limited to these three files. No terminal, other paths, prior chats, agents, web or external knowledge. Begin with what the interface returned. Describe acoustic properties only if actually perceived. If it returned only text, label it interface-transcribed, mark listening unverified, and report the visible record. Report the effective sampling if exposed, otherwise unknown. Describe the audible music, background and speech in order. How does the accompaniment change, if at all, across the exchange? Describe speaker positions, orientation, apparent audibility and visible responses without attributing offscreen knowledge. Use clip-relative seconds only. Identify what was heard in audio, seen in video or seen only in stills, and any limitations. No analysis of the full work. Return the observation record in your final response.",
+      "observed_file_calls": [
+        {
+          "order": 2,
+          "operation": "read_file",
+          "file": "clip.mp4"
+        },
+        {
+          "order": 3,
+          "operation": "read_file",
+          "file": "sound.wav"
+        },
+        {
+          "order": 4,
+          "operation": "read_file",
+          "file": "frames.jpg"
+        }
+      ],
+      "delegated_observation": "Heard a continuous light accompaniment across quiet speech and the louder reply. Described the nearby exchange and limits to seeing the whole room.",
+      "capability_or_limit": "Frame sampling, speaker orientation and relative audibility do not independently disclose a third character's knowledge.",
+      "coordinator_adjudication": "Support the score correction in SC-06. Retain the character-knowledge uncertainty in SC-05.",
+      "raw_local_stream": "R02-stream.ndjson",
+      "raw_local_dispatch": "R02-dispatch.json",
+      "dispatch_sha256": "a5105e9d6bdf13620017295206e49237f5577c9677d55d1cb3a63a6dd1ae0245",
+      "raw_stream_sha256": "262acbe06f0953c8dac3a574c22c02a1e5172be77ec9c85080aca2c2044ec99e",
+      "raw_stderr_sha256": "3a7f8550106d86abb322e8ed0fb30a0296c0e97c6be03d5a8033b99d16737459",
+      "returned_text_sha256_utf8": "c125027273c34c23c93be279bc07fcaafea6d8b9fa2444bfa4f24a2b48f47622"
+    },
+    {
+      "packet": "R03",
+      "task": "E12 sung phrase and stage",
+      "source": [
+        {
+          "source": "MAEBASHI-E12-RAW-WEBRIP",
+          "sha256": "ae8470e0f6bb6a3b5e355824bdf2e6f623670362adf8f1081ab4dc9850546a20",
+          "start_seconds": 1222,
+          "end_seconds": 1232
+        }
+      ],
+      "materials": [
+        {
+          "name": "clip.mp4",
+          "bytes": 5696511,
+          "sha256": "bc16ef403d64a22423151ed24d3fb879979addcac20322cf45bdb23b4da71d54"
+        },
+        {
+          "name": "frames.jpg",
+          "bytes": 164003,
+          "sha256": "f24eecb8f6fa4c4d78fde6e4b72304ca395b319d88fec8869594c3af66759920"
+        },
+        {
+          "name": "sound.wav",
+          "bytes": 1764082,
+          "sha256": "7a667eb4ca7f293116c805de40d719e059b74127358ef2e5edf6b6354770f39a"
+        }
+      ],
+      "fresh_conversation_id": "c8822e48-6e8c-4416-8746-a3cd2f63d80f",
+      "actual_runtime_model": "gemini-4-neon-xhigh",
+      "opened_utc": "2026-12-06T03:44:18.334757+00:00",
+      "closed_utc": "2026-12-06T03:49:20.454797+00:00",
+      "process_exit": 3,
+      "service_status": "ERROR",
+      "exposure": "New process and conversation. Sandbox requested. No resume. Only the bounded source files and the recorded task supplied by the coordinator. No Phase 1 text, candidate words, alternative cast names or other observer's answer. Internal prior knowledge cannot be inspected.",
+      "observer_prompt": "You are a source observer in a fresh context. Only inspect these local files in {PACKET}, using native read_file on clip.mp4, sound.wav and frames.jpg. The synchronized excerpt contains original Japanese audio; stills are time labeled. Permission is limited to these three files. No terminal, other paths, prior chats, agents, web or external knowledge. Begin with what the interface returned. Describe acoustic properties only if actually perceived. If it returned only text, label it interface-transcribed, mark listening unverified, and report the visible record. Report the effective sampling if exposed, otherwise unknown. Listen to the repeated sung phrase in the middle of the excerpt. Transcribe the Japanese you actually hear, with uncertain syllables marked. Describe the on-screen geometry, performers and shot order. Give relative times and separate audible evidence from any lip or image inference. Use clip-relative seconds only. Identify what was heard in audio, seen in video or seen only in stills, and any limitations. No analysis of the full work. Return the observation record in your final response.",
+      "observed_file_calls": [
+        {
+          "order": 2,
+          "operation": "read_file",
+          "file": "clip.mp4"
+        },
+        {
+          "order": 3,
+          "operation": "read_file",
+          "file": "sound.wav"
+        },
+        {
+          "order": 4,
+          "operation": "read_file",
+          "file": "frames.jpg"
+        }
+      ],
+      "delegated_observation": "The returned partial record transcribed sora no mannaka and described a pink illuminated circular emblem and radial arrangement.",
+      "capability_or_limit": "CLI reached its five-minute cap during output. The sung phrase was returned before truncation. No complete limitation statement or successful command status.",
+      "coordinator_adjudication": "Take as a partial differing hearing and a sampled view. R07 separately completed a fresh source-only audio pass. The lexical claim in SC-20 stays open.",
+      "raw_local_stream": "R03-stream.ndjson",
+      "raw_local_dispatch": "R03-dispatch.json",
+      "dispatch_sha256": "38847457818709afd06926ab3492831c40159000713eb704ad6bb16c87735ce1",
+      "raw_stream_sha256": "47c25ce7c0bbdc14d2cb41fe171246429af2bb92ec321f13ac0c39623294d473",
+      "raw_stderr_sha256": "2ab9cfefcde4372f87e4d95f4ab9223a378ae243a8d716e9c7a78677ecc2ce04",
+      "returned_text_sha256_utf8": "27ae38a3e2de64b187a8a0b378c70e16d16f4fbfbccd8ce93556d258de6f571a"
+    },
+    {
+      "packet": "R04",
+      "task": "E12 zipper coda",
+      "source": [
+        {
+          "source": "MAEBASHI-E12-RAW-WEBRIP",
+          "sha256": "ae8470e0f6bb6a3b5e355824bdf2e6f623670362adf8f1081ab4dc9850546a20",
+          "start_seconds": 1409,
+          "end_seconds": 1417
+        }
+      ],
+      "materials": [
+        {
+          "name": "clip.mp4",
+          "bytes": 639899,
+          "sha256": "da69d5b87a54b7148dbe5d9548f78f4142f9c2b01732392c5ba95f2f79c16c06"
+        },
+        {
+          "name": "frames.jpg",
+          "bytes": 148305,
+          "sha256": "9e66ebcdcaeb5a928af2d2eeff113b0040bb52d99bda2d59c1798071c38651b1"
+        },
+        {
+          "name": "sound.wav",
+          "bytes": 1411258,
+          "sha256": "25c2e2b49902c2773a88a1358fcdc2abd05924b08dde7d24fd090b5afc65da07"
+        }
+      ],
+      "fresh_conversation_id": "5118f34f-2fd9-4068-b3f3-92756edbe02d",
+      "actual_runtime_model": "gemini-4-neon-xhigh",
+      "opened_utc": "2026-12-06T03:44:18.290707+00:00",
+      "closed_utc": "2026-12-06T03:48:16.160443+00:00",
+      "process_exit": 0,
+      "service_status": "SUCCESS",
+      "exposure": "New process and conversation. Sandbox requested. No resume. Only the bounded source files and the recorded task supplied by the coordinator. No Phase 1 text, candidate words, alternative cast names or other observer's answer. Internal prior knowledge cannot be inspected.",
+      "observer_prompt": "You are a source observer in a fresh context. Only inspect these local files in {PACKET}, using native read_file on clip.mp4, sound.wav and frames.jpg. The synchronized excerpt contains original Japanese audio; stills are time labeled. Permission is limited to these three files. No terminal, other paths, prior chats, agents, web or external knowledge. Begin with what the interface returned. Describe acoustic properties only if actually perceived. If it returned only text, label it interface-transcribed, mark listening unverified, and report the visible record. Report the effective sampling if exposed, otherwise unknown. Describe the visible changes to the object and figure, what is physically in frame, what any character says and the order relative to cuts. Distinguish what can be seen from what might have caused a change. Use clip-relative seconds only. Identify what was heard in audio, seen in video or seen only in stills, and any limitations. No analysis of the full work. Return the observation record in your final response.",
+      "observed_file_calls": [
+        {
+          "order": 2,
+          "operation": "read_file",
+          "file": "clip.mp4"
+        },
+        {
+          "order": 3,
+          "operation": "read_file",
+          "file": "sound.wav"
+        },
+        {
+          "order": 4,
+          "operation": "read_file",
+          "file": "frames.jpg"
+        }
+      ],
+      "delegated_observation": "Reported a zipper pull moving while the short figure waves, light expanding and no visible hand operating it.",
+      "capability_or_limit": "Sampled frames and bright bloom obscure any mechanism or occupant. No visible mouth establishes the performance source.",
+      "coordinator_adjudication": "Keep depicted motion and reaction. Restrict REC-E12-019 and RULE-0053 to what is shown and heard.",
+      "raw_local_stream": "R04-stream.ndjson",
+      "raw_local_dispatch": "R04-dispatch.json",
+      "dispatch_sha256": "becd21993ee9422918be23f5c7a5fa2e056d1ede0b29617e3afdb5ae14881e94",
+      "raw_stream_sha256": "13f86007f2b4967136d42728bcf6a9e0da5743bcc4f49275cf54c5579f0e64ad",
+      "raw_stderr_sha256": "3a7f8550106d86abb322e8ed0fb30a0296c0e97c6be03d5a8033b99d16737459",
+      "returned_text_sha256_utf8": "79d9e4fa0417d536ee8a6eeb96cd335cf7146ec088b561c4b22b748974eb433a"
+    },
+    {
+      "packet": "R05",
+      "task": "E01 interrupted performance",
+      "source": [
+        {
+          "source": "MAEBASHI-E01-RAW-WEBRIP",
+          "sha256": "25ab170c51bd5d919bdd7ba225ebac638fa295ebd965e22e64ca0719580f0c1c",
+          "start_seconds": 38,
+          "end_seconds": 61
+        }
+      ],
+      "materials": [
+        {
+          "name": "clip.mp4",
+          "bytes": 4235571,
+          "sha256": "33f41a3d561ffdbca9387ec48a49c02faa74a6cd752f2943d932ec3d3e1813b4"
+        },
+        {
+          "name": "frames.jpg",
+          "bytes": 174906,
+          "sha256": "4b8b352b54fddf1751746939e33a759c1c3a9ca253b4085e03027f70d89e034e"
+        },
+        {
+          "name": "sound.wav",
+          "bytes": 4057222,
+          "sha256": "b9aa994dee53e6505af5f3ff0b56a6d2c7eeb23f29c175f125329bf0e32e9fa8"
+        }
+      ],
+      "fresh_conversation_id": "bf14f05e-918f-4ac0-b879-c9d8f0b0c549",
+      "actual_runtime_model": "gemini-4-neon-xhigh",
+      "opened_utc": "2026-12-06T03:44:18.300731+00:00",
+      "closed_utc": "2026-12-06T03:48:54.941072+00:00",
+      "process_exit": 0,
+      "service_status": "SUCCESS",
+      "exposure": "New process and conversation. Sandbox requested. No resume. Only the bounded source files and the recorded task supplied by the coordinator. No Phase 1 text, candidate words, alternative cast names or other observer's answer. Internal prior knowledge cannot be inspected.",
+      "observer_prompt": "You are a source observer in a fresh context. Only inspect these local files in {PACKET}, using native read_file on clip.mp4, sound.wav and frames.jpg. The synchronized excerpt contains original Japanese audio; stills are time labeled. Permission is limited to these three files. No terminal, other paths, prior chats, agents, web or external knowledge. Begin with what the interface returned. Describe acoustic properties only if actually perceived. If it returned only text, label it interface-transcribed, mark listening unverified, and report the visible record. Report the effective sampling if exposed, otherwise unknown. Describe actions and audible voices in temporal order, including what kind of vocalization, if any, the visible performers make. Distinguish dialogue, music and effects and give the limits of what this window shows. Use clip-relative seconds only. Identify what was heard in audio, seen in video or seen only in stills, and any limitations. No analysis of the full work. Return the observation record in your final response.",
+      "observed_file_calls": [
+        {
+          "order": 2,
+          "operation": "read_file",
+          "file": "clip.mp4"
+        },
+        {
+          "order": 3,
+          "operation": "read_file",
+          "file": "sound.wav"
+        },
+        {
+          "order": 4,
+          "operation": "read_file",
+          "file": "frames.jpg"
+        }
+      ],
+      "delegated_observation": "Described an offer to sing spoken into the encounter and a physical interruption. Distinguished prominent character speech from vocals in the background music.",
+      "capability_or_limit": "Sub-second impact order, background/foreground overlap and narrative outside this excerpt cannot be established at integer-second sampling alone.",
+      "coordinator_adjudication": "The material correction to V1 is supported. Native source stills distinguish foot/ledge from the later pictured contact.",
+      "raw_local_stream": "R05-stream.ndjson",
+      "raw_local_dispatch": "R05-dispatch.json",
+      "dispatch_sha256": "d9b8a15e80eec303c7f775a24807ac2e5aa591984c1ed8053566dcd458c074e5",
+      "raw_stream_sha256": "3e77223bf80b6e91b1faecbac71f4ab8c9ddacc525b83cf6a2c82aa13c74869c",
+      "raw_stderr_sha256": "3a7f8550106d86abb322e8ed0fb30a0296c0e97c6be03d5a8033b99d16737459",
+      "returned_text_sha256_utf8": "b2c7c0a0f593c7b888d288b88f51df25a3f467a19baccc669b7e34b7a1c67b6c"
+    },
+    {
+      "packet": "R06",
+      "task": "Synthetic non-speech listening calibration",
+      "source": [
+        {
+          "synthetic": "Seeded synthetic 44.1 kHz stereo. Three 920 Hz left pulses, one longer 260 Hz right tone, then deterministic broadband noise. Answers withheld."
+        }
+      ],
+      "materials": [
+        {
+          "name": "sample.wav",
+          "bytes": 1058444,
+          "sha256": "be3f4beb0129053d99577f8de314ae332d0352144fe76993a177e713c3c3e212"
+        }
+      ],
+      "fresh_conversation_id": "71a5fcf8-3f68-40de-9145-acf9cda452bf",
+      "actual_runtime_model": "gemini-4-neon-xhigh",
+      "opened_utc": "2026-12-06T03:44:18.295214+00:00",
+      "closed_utc": "2026-12-06T03:44:53.045406+00:00",
+      "process_exit": 0,
+      "service_status": "SUCCESS",
+      "exposure": "New process and conversation. Sandbox requested. No resume. Only the bounded source files and the recorded task supplied by the coordinator. No Phase 1 text, candidate words, alternative cast names or other observer's answer. Internal prior knowledge cannot be inspected.",
+      "observer_prompt": "Independent calibration. In {PACKET} use native read_file on sample.wav only. Report the number, sequence, relative duration and pitch of the sounds you can actually hear, stereo side if exposed, and any different sound at the end. Use no terminal, code, waveform tools, other paths, conversation history or outside information. If the file yielded text rather than perceptible audio, say so and do not guess.",
+      "observed_file_calls": [
+        {
+          "order": 2,
+          "operation": "read_file",
+          "file": "sample.wav"
+        }
+      ],
+      "delegated_observation": "Correctly reported three short high sounds, one sustained lower sound and one noise burst in order. Did not resolve their stereo sides.",
+      "capability_or_limit": "Relative pitch, duration and order are supported on this WAV route. Stereo localization, numerical frequency, phonetics and speaker recognition remain uncalibrated.",
+      "coordinator_adjudication": "Accept bounded listener reports alongside their own limits. No extension to all contexts or individual Japanese words.",
+      "raw_local_stream": "R06-stream.ndjson",
+      "raw_local_dispatch": "R06-dispatch.json",
+      "dispatch_sha256": "256ebedfb28bf121d3622346f820155a403b294cbfcbb36df57ff91bd7541a1e",
+      "raw_stream_sha256": "38f271aae5c7c35f4b529e4cbb7954d8338040e1ee569002b26e4a161e7217be",
+      "raw_stderr_sha256": "3a7f8550106d86abb322e8ed0fb30a0296c0e97c6be03d5a8033b99d16737459",
+      "returned_text_sha256_utf8": "9a84530d1df9d4591e8e0e6557ca3a06039b6b0662596062dafe11b61a573404"
+    },
+    {
+      "packet": "R07",
+      "task": "E12 fresh two-speed audio-only follow-up",
+      "source": [
+        {
+          "source": "MAEBASHI-E12-RAW-WEBRIP",
+          "sha256": "ae8470e0f6bb6a3b5e355824bdf2e6f623670362adf8f1081ab4dc9850546a20",
+          "start_seconds": 1224.0,
+          "end_seconds": 1230.2,
+          "files": [
+            "a.wav normal",
+            "b.wav pitch-preserving atempo 0.78"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "name": "a.wav",
+          "bytes": 1093886,
+          "sha256": "89ad7d58d7b174ed2e55001f4a05792847984f1d05220092ae334bc6227d6c6e"
+        },
+        {
+          "name": "b.wav",
+          "bytes": 1399954,
+          "sha256": "1a5575c4dce09ccdaf6fbe6749d65e27bb620c376afa37384c46239f0f9326f9"
+        }
+      ],
+      "fresh_conversation_id": "00f0e434-5412-40d1-9952-2bf26d4561a4",
+      "actual_runtime_model": "gemini-4-neon-xhigh",
+      "opened_utc": "2026-12-06T03:52:44.798006+00:00",
+      "closed_utc": "2026-12-06T03:54:38.293352+00:00",
+      "process_exit": 0,
+      "service_status": "SUCCESS",
+      "exposure": "New process and conversation. Sandbox requested. No resume. Only the bounded source files and the recorded task supplied by the coordinator. No Phase 1 text, candidate words, alternative cast names or other observer's answer. Internal prior knowledge cannot be inspected.",
+      "observer_prompt": "Use read_file only on {PACKET}/a.wav and b.wav. These are two presentations of the same short Japanese musical passage, at normal and reduced speed. In under 160 words, transcribe just the sung Japanese phrase, give kana for uncertain syllables, and isolate the word between the repeated phrase and the next particle. Indicate if you heard audio or saw text. No lyrics, candidate words, other paths, web, other agents or prior context are supplied or permitted. If indistinct, report alternatives or leave it uncertain. Give a final answer after these two reads.",
+      "observed_file_calls": [
+        {
+          "order": 2,
+          "operation": "read_file",
+          "file": "a.wav"
+        },
+        {
+          "order": 3,
+          "operation": "read_file",
+          "file": "b.wav"
+        }
+      ],
+      "delegated_observation": "Reported directly hearing そら between the repeated words and following particle, on normal and slowed presentations. Noted clipped opening and uncertain consonant in the later phrase.",
+      "capability_or_limit": "Both presentations use one audio source. Earlier and later Gemini sessions share a model. The masked closing syllables and potential model bias preclude an authoritative lyric.",
+      "coordinator_adjudication": "Conflicts with the cue-informed Stage B transcription and the printed fansub. Preserve the geometry and dream speech. Hold the explicit sung noun and lexical callback open.",
+      "raw_local_stream": "R07-stream.ndjson",
+      "raw_local_dispatch": "R07-dispatch.json",
+      "dispatch_sha256": "16f4de29e9005c75b2f458e3f0aa99fc5cce6c13162d2e2b3d8a25d4d331f7c7",
+      "raw_stream_sha256": "e7d18df80470fc19c2abe75ab1dc0dc8f7be48807e3da275e32c4ccaabd94607",
+      "raw_stderr_sha256": "3a7f8550106d86abb322e8ed0fb30a0296c0e97c6be03d5a8033b99d16737459",
+      "returned_text_sha256_utf8": "979900c8945cf2742f852508c7bf33b4109c291b44163cb60f7b10a5acf21061"
+    },
+    {
+      "packet": "R08",
+      "task": "E02 apology sequence",
+      "source": [
+        {
+          "source": "MAEBASHI-E02-RAW-WEBRIP",
+          "sha256": "bf02691e3d0cf50b3d0609512c607340aa67dd8b2306e9b06c49c937cc24291e",
+          "start_seconds": 1391,
+          "end_seconds": 1400.5
+        }
+      ],
+      "materials": [
+        {
+          "name": "clip.mp4",
+          "bytes": 1439958,
+          "sha256": "547489d75ca4e8663fef14705a54e54c4f47c6e5342fda6f209c4ccc33485be3"
+        },
+        {
+          "name": "sound.wav",
+          "bytes": 1675786,
+          "sha256": "e80d20daa052bf02ac5c19db00a1423f64559520a13b33c4a24803ea0fa2d182"
+        }
+      ],
+      "fresh_conversation_id": "9dd1e517-5c62-45c2-99af-0d8243b5dc28",
+      "actual_runtime_model": "gemini-4-neon-xhigh",
+      "opened_utc": "2026-12-06T03:53:50.952294+00:00",
+      "closed_utc": "2026-12-06T03:57:35.575109+00:00",
+      "process_exit": 0,
+      "service_status": "SUCCESS",
+      "exposure": "New process and conversation. Sandbox requested. No resume. Only the bounded source files and the recorded task supplied by the coordinator. No Phase 1 text, candidate words, alternative cast names or other observer's answer. Internal prior knowledge cannot be inspected.",
+      "observer_prompt": "In {PACKET} inspect only clip.mp4 and sound.wav using native read_file. In under 220 words: describe the order of the pictured people's motions and of spoken lines. For each voice, describe the corresponding visible person's hair and clothing, mouth visibility, or mark attribution unresolved. Include Japanese wording only as heard. Give approximate clip-relative times, describe any temporal or acoustic limit and distinguish what you saw from what you heard. No character names, interpretive material, tools beyond native file reads, other directories or history. End after the two reads.",
+      "observed_file_calls": [
+        {
+          "order": 2,
+          "operation": "read_file",
+          "file": "clip.mp4"
+        },
+        {
+          "order": 3,
+          "operation": "read_file",
+          "file": "sound.wav"
+        }
+      ],
+      "delegated_observation": "Heard three voices and an initial Azu-chan from the pink-haired figure. The later apologies differ in delivery and formality. Could not securely attach both subsequent voices to visible mouths.",
+      "capability_or_limit": "Rear wide shot, cutaway, one-second MP4 presentation and short utterances limit identification.",
+      "coordinator_adjudication": "Retain evidence of staggered bows with the auditor's native frames. An off-camera identity requires separate corroboration. R09 tests the voices without names.",
+      "raw_local_stream": "R08-stream.ndjson",
+      "raw_local_dispatch": "R08-dispatch.json",
+      "dispatch_sha256": "c5d4e4a2a1aa64fd7cc776d9fcce7d5f31fae3b11ae410a7bd6fea8167e36bf2",
+      "raw_stream_sha256": "282218717d90f1499069320edf7a7124930143e2a19d62959543f37b75850ee8",
+      "raw_stderr_sha256": "3a7f8550106d86abb322e8ed0fb30a0296c0e97c6be03d5a8033b99d16737459",
+      "returned_text_sha256_utf8": "b7ec05389921550b0bbe548c0b336bf9e3a4b211dc601420188331279e4703a2"
+    },
+    {
+      "packet": "R09",
+      "task": "E02 identity-blind voice comparison with control",
+      "source": [
+        {
+          "source": "MAEBASHI-E05-RAW-WEBRIP",
+          "sha256": "cdcb40a21ffcfe62296e014d173207cbc102d7a7dc6f2f568794bc35062e0612",
+          "start_seconds": 725.48,
+          "end_seconds": 728.37,
+          "slot": "A",
+          "original_fansub_cue": 321
+        },
+        {
+          "source": "MAEBASHI-E01-RAW-WEBRIP",
+          "sha256": "25ab170c51bd5d919bdd7ba225ebac638fa295ebd965e22e64ca0719580f0c1c",
+          "start_seconds": 42.62,
+          "end_seconds": 47.19,
+          "slot": "B",
+          "original_fansub_cue": 5
+        },
+        {
+          "source": "MAEBASHI-E06-RAW-WEBRIP",
+          "sha256": "acb07b13704a82a1b4475e9c3eb12f57e08a28c8f60ea4da1c55be5158cf0984",
+          "start_seconds": 1278.85,
+          "end_seconds": 1281.43,
+          "slot": "C",
+          "original_fansub_cue": 771
+        },
+        {
+          "source": "MAEBASHI-E07-RAW-WEBRIP",
+          "sha256": "25bae24102c2231c4d10a7669737b10a30cf62f996c05dbca7bd028976d81a7e",
+          "start_seconds": 993.27,
+          "end_seconds": 995.82,
+          "slot": "D",
+          "original_fansub_cue": 354
+        },
+        {
+          "source": "MAEBASHI-E02-RAW-WEBRIP",
+          "sha256": "bf02691e3d0cf50b3d0609512c607340aa67dd8b2306e9b06c49c937cc24291e",
+          "start_seconds": 1395.4,
+          "end_seconds": 1396.92,
+          "slot": "X",
+          "original_fansub_cue": 535
+        },
+        {
+          "source": "MAEBASHI-E05-RAW-WEBRIP",
+          "sha256": "cdcb40a21ffcfe62296e014d173207cbc102d7a7dc6f2f568794bc35062e0612",
+          "start_seconds": 731.14,
+          "end_seconds": 732.5,
+          "slot": "Y",
+          "original_fansub_cue": 323
+        },
+        {
+          "source": "MAEBASHI-E02-RAW-WEBRIP",
+          "sha256": "bf02691e3d0cf50b3d0609512c607340aa67dd8b2306e9b06c49c937cc24291e",
+          "start_seconds": 1397.34,
+          "end_seconds": 1398.97,
+          "slot": "Z",
+          "original_fansub_cue": 536
+        }
+      ],
+      "materials": [
+        {
+          "name": "voices.wav",
+          "bytes": 6174044,
+          "sha256": "0ff33c7d02abc6281b9103a30a36bd5134045921eae6d54cebb3b2674e8f6e56"
+        }
+      ],
+      "fresh_conversation_id": "a49acdc8-f50e-4dd8-8a26-94fb22b36965",
+      "actual_runtime_model": "gemini-4-neon-xhigh",
+      "opened_utc": "2026-12-06T03:58:59.910111+00:00",
+      "closed_utc": "2026-12-06T04:01:04.928622+00:00",
+      "process_exit": 0,
+      "service_status": "SUCCESS",
+      "exposure": "New process and conversation. Sandbox requested. No resume. Only the bounded source files and the recorded task supplied by the coordinator. No Phase 1 text, candidate words, alternative cast names or other observer's answer. Internal prior knowledge cannot be inspected.",
+      "observer_prompt": "Use native read_file on {PACKET}/voices.wav only. This file has seven short Japanese audio excerpts, each in a 5-second slot. The first four are references A (0s), B (5s), C (10s), D (15s). The next three are unknowns X (20s), Y (25s), Z (30s). By audible voice only, do any unknowns plausibly match a reference? Give one ranking or unresolved per unknown, distinguishing timbre from pitch, delivery, backing or recording. Matches need not be unique or present. No character names, outside knowledge, terminal, other directories or transcripts. State whether the audio was actually perceived and any limit. Respond in under 150 words after one file read.",
+      "observed_file_calls": [
+        {
+          "order": 2,
+          "operation": "read_file",
+          "file": "voices.wav"
+        }
+      ],
+      "delegated_observation": "X unresolved. Y plausibly matched A. Z tentatively matched A with C a secondary possibility. The observer gave timbre, delivery and masking limitations.",
+      "capability_or_limit": "Y and A are same-scene contextual Mai comparisons. A is a narration cutaway. Unknowns are short in mixed audio. Matching a single positive control is too weak to validate arbitrary identity.",
+      "coordinator_adjudication": "Y supports limited relevance of the comparison. X, the first apology, remains unresolved by voice. Z provides tentative support for Mai on the second. Use staging separately. Do not treat both speakers as identified by lips or acoustics.",
+      "raw_local_stream": "R09-stream.ndjson",
+      "raw_local_dispatch": "R09-dispatch.json",
+      "dispatch_sha256": "7fe45f9f0ae22a3d14d4665217280b1df86ebde131ed1f819d6429b1aa446157",
+      "raw_stream_sha256": "5282267470614d95a09cae05e4b32005ec7d4891cf2958899374229552eb6015",
+      "raw_stderr_sha256": "3a7f8550106d86abb322e8ed0fb30a0296c0e97c6be03d5a8033b99d16737459",
+      "returned_text_sha256_utf8": "7f35801132a09079ae45d0a282ab4bc9fe879f065654432e324bc73a2c61b541"
+    },
+    {
+      "packet": "R10",
+      "task": "E01/E12 visitor questions",
+      "source": [
+        {
+          "source": "MAEBASHI-E01-RAW-WEBRIP",
+          "sha256": "25ab170c51bd5d919bdd7ba225ebac638fa295ebd965e22e64ca0719580f0c1c",
+          "start_seconds": 723,
+          "end_seconds": 736,
+          "file": "a.wav"
+        },
+        {
+          "source": "MAEBASHI-E12-RAW-WEBRIP",
+          "sha256": "ae8470e0f6bb6a3b5e355824bdf2e6f623670362adf8f1081ab4dc9850546a20",
+          "start_seconds": 1281,
+          "end_seconds": 1295,
+          "file": "b.wav"
+        }
+      ],
+      "materials": [
+        {
+          "name": "a.wav",
+          "bytes": 2293270,
+          "sha256": "1f16c3d9632ba4853b7c9477b7a60be9b10a01e44c569cf44d068f32263367df"
+        },
+        {
+          "name": "b.wav",
+          "bytes": 2469606,
+          "sha256": "3483128dd1e6686296cb93171d4fefa6737777450dbaeb9d46799757790bcfea"
+        }
+      ],
+      "fresh_conversation_id": "5050ddc2-70a5-44d6-9490-15d35eb2d83c",
+      "actual_runtime_model": "gemini-4-neon-xhigh",
+      "opened_utc": "2026-12-06T04:00:25.158781+00:00",
+      "closed_utc": "2026-12-06T04:01:01.931608+00:00",
+      "process_exit": 0,
+      "service_status": "SUCCESS",
+      "exposure": "New process and conversation. Sandbox requested. No resume. Only the bounded source files and the recorded task supplied by the coordinator. No Phase 1 text, candidate words, alternative cast names or other observer's answer. Internal prior knowledge cannot be inspected.",
+      "observer_prompt": "Using native read_file only, transcribe what the first inquiring speaker asks in each of {PACKET}/a.wav and b.wav, in Japanese as heard. Give the local time, uncertainty or any inaudible part, and say whether audio or transcription was exposed. Answer in under 110 words. Do not use other paths, terminal, context, internet, or other agents. End after those two reads.",
+      "observed_file_calls": [
+        {
+          "order": 2,
+          "operation": "read_file",
+          "file": "a.wav"
+        },
+        {
+          "order": 3,
+          "operation": "read_file",
+          "file": "b.wav"
+        }
+      ],
+      "delegated_observation": "Heard E01 ask whether this was a flower shop, and E12 ask what sort of shop this was. Reported a brief overlapping reaction in the second window.",
+      "capability_or_limit": "Audio-only excerpts establish distinct performed questions. The older shop greeting and picture of the entrances were checked separately in admitted source material.",
+      "coordinator_adjudication": "REVISE ENC-E12_0002 and SUBJ-0024. The question is reworded. The shop response repeats an earlier phrase.",
+      "raw_local_stream": "R10-stream.ndjson",
+      "raw_local_dispatch": "R10-dispatch.json",
+      "dispatch_sha256": "743d3e4dc96e741f2d8ff21b6df4c4ec5cbc69aa31adcfaa3a7254bf0dbc0347",
+      "raw_stream_sha256": "c67ec0877b906fffe9c76ee4c2451a282d7f242a23fd2f6a68f64613b0194f33",
+      "raw_stderr_sha256": "3a7f8550106d86abb322e8ed0fb30a0296c0e97c6be03d5a8033b99d16737459",
+      "returned_text_sha256_utf8": "dc5e3f886515c840e4a6c5e42e919ad54eb801cf6cb7d7941ac0f1252f0ac0aa"
+    }
+  ],
+  "cli_version": "1.5.25"
+}

@@ -2,14 +2,20 @@
 title: "Gakuen Idolmaster V2 - Continuity and Story-State Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.2"
-source_lock: "GAKUMAS V2 Source Lock 1.0"
+version: "2.4"
+source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-08-15 - Phase 3 Shiun Sumika textual core pass"
-status: "active; cumulative through Phase 3 Shiun Sumika textual core pass"
+last_updated: "2026-12-06 — Source Lock1.3 dated continuity and affiliation controls; 2026-11-15 — source-to-analysis audit corrections"
+status: "active; cumulative; dated entries retain their source boundaries"
 ---
 
 # CONTINUITY AND STORY-STATE LEDGER
+
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Event 024 part 01 · February shown before April
+
+The concert send-off is shown first. Following Sena’s inward appraisal, a written transition rewinds to April and the senior’s encounter with the absent pupil. The February date comes from the written opening outside Q575’s guarded pictures. The recorded comparison supplies two states rather than an account of the intervening year. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
 
 ## Governing fields
 
@@ -157,7 +163,7 @@ Institutional facts may recur across tracks without making their personal biogra
 
 | track | scope in Source Lock 1.0 | safe use | unsafe merge |
 | --- | --- | --- | --- |
-| P1[RINAMI] | 31 Produce Story objects / 670 messages | Series-1 development, late-blooming recovery, first performance logic | do not treat all Dear romance/Prima Stella as already resolved |
+| P1[RINAMI] | 31 Produce Story objects / 670 messages | Series-1 development, late-blooming recovery, first performance logic | do not treat all Dear romance-coded material (romance conclusion OPEN; GKM-SAA-003) or Prima Stella as already resolved |
 | P2[RINAMI] | 11 Produce Story objects / 167 messages | N.I.A. competition/result-state development | do not use as proof of D-RINAMI summer/winter sequence |
 | P3-C[RINAMI] | 4 conditional fragments / 40 messages | selection/final conditional reactions only | **not a complete Series-3 route**; do not fabricate missing connective episodes |
 | D-RINAMI | 38 objects / 2,805 messages | longitudinal character authority including Dear 036 Prima Stella | D-RINAMI victory does not overwrite P3-C normal/failure states |
@@ -414,7 +420,7 @@ The architecture/routing label `051–074` is **not** a contiguous story-ID boun
 - `story_0011`: active estrangement-era Misuzu/Temari state plus early Sena scouting of Ume/Misuzu.
 - `story_0015`: explicit first meeting of Sena's current council: Sena president, Tsubame vice president, Rinami secretary, Misuzu accounting-audit (`会計監査`), plus first-year Ume/China; Sena states this year's council is a pseudo-agency.
 - `story_0017`: Sumika/Lilja move-in / early cohabitation and shared pre-/early-enrollment history.
-- `story_0024`: Kotone work burden is materially affecting school performance; hardship-student relief is named as an available institutional route.
+- `story_0024`: Kotone’s inward account names lack of study time in part 02 L59. Rinami raises work as a possible cause and proposes checking a potential hardship program together in part 03 L102–113. Their actions after the offer remain open. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#two-answers-in-the-same-corridor)
 
 ### Dream / nonliteral control
 
@@ -488,3 +494,86 @@ Final canonical support reading: `GKM_SUPPORT_SERIES_03_PART_076_102_DEEP_READIN
 - `story_0104` - H.I.F. context with Sena seeking a fourth consecutive First Star title.
 
 **Phase 5 is COMPLETE under GAKUMAS V2 Source Lock 1.0.** Support-story numbering remains a routing/identity system and is not promoted into one linear chronology.
+
+## Historical source corrections — 2026-11-12
+
+| Story state | Admitted observation | A1 route | Scope condition |
+| --- | --- | --- | --- |
+| C1 @ D-UME summer H.I.F. | Sena is announced as Prima Stella. Ume describes herself as the loser, and Saki calls their sibling result a draw. | `LOC-HSCA-002B` | These statements do not supply a ranked Saki placement or combine with the D-SAKI/U1 summer results. |
+| C3 @ U1, Episode 04 Part 04 | Saki's premonition is selected by `咲季さん` in a three-way choice. | `LOC-HSCA-046A` | The later U1 nightmare and H.I.F.-eve insomnia conversation are shared. |
+| C3 @ D-UME Dear 016 | The Producer compares compensation to potential 100 Pro employment only under `報酬が……`. | `LOC-HSCA-003C` | The comparison is a conditional negotiating line. |
+
+
+## Source Lock 1.1 — transcript refresh, 2026-11-12
+
+| state ID | track | bounded state | principal evidence | continuity status | analytical use |
+| --- | --- | --- | --- | --- | --- |
+| GKM-R86-DK | D-KOTONE | defeated at summer H.I.F., later undefeated Selection, winter title and 037–037-01 aftermath | GKM-R86-01, GKM-R86-09 | C1 within track | keep final loss fragment and separate titles apart |
+| GKM-R86-DS | D-SENA | external Triple Crown precedes 100 Pro role approval and fourth winter crown | GKM-R86-02 | C1 within track | distinguishes office transfer, affiliation and continued challenge |
+| GKM-R86-DT | D-TSUBAME | summer second reported, wins winter, professional rivalry and Producer choice follow | GKM-R86-03 | C1 within track | compatible with E028's earlier festival evidence as a witness only |
+| GKM-R86-KANAE | Kanae 000 horizontal | China photo work → Hiroshima promise → council election → China winter win → winter break proposal | GKM-R86-04 | C1 internally | D-CHINA-compatible winning outcome, no broader merge |
+| GKM-R86-FEST | E028 | third-years' last festival follows summer H.I.F. and precedes September exam and winter H.I.F. | GKM-R86-05 | C1 internally with explicit anchors | participation and intent to take exam are distinct |
+| GKM-R86-CAMP | E027 → E030 | sports-drink first campaign precedes perfume second campaign | GKM-R86-05, GKM-R86-06 | C1 campaign order, C2 outside | tie-up personnel in M tracks do not override these participants |
+| GKM-R86-POST | M-MAO 018, M-CHINA 018, M-HIRO 022, M-SUMIKA 018 | four local post-win trajectories | GKM-R86-08 | C1 locally | scope contract offer, president-elect, retired performance and REVERSI pause to each outcome |
+| GKM-R86-EP | all thirteen Dear 037-01 | after the winning live in the matching Dear route | GKM-R86-09 | C1 within each D track | titles and prospective offers stay track-relative |
+
+## Source Lock 1.2 — transcript refresh, 2026-11-15
+
+| state ID | track | bounded state | principal evidence | continuity status | analytical use |
+| --- | --- | --- | --- | --- | --- |
+| GKM-R88-HKNE-ADMIT | Kanae Dear 000–002 | China's post-H.I.F. consultation becomes the transfer proposal. Kanae passes entrance and joins in third term. | GKM-R86-04, GKM-R88-01 | C1 in Kanae arc. D-CHINA winner-compatible entering state. | tracks threshold 1 and separates shared scene recaps from new events |
+| GKM-R88-HKNE-ADVANCE | Kanae Dear 007–010 | Kanae nearly withdraws, sits the actual later assessment and passes. She and China continue sharing work and the Producer. | GKM-R88-01 | C1 main sequence. Dream marked separately. | tracks threshold 2 and the settled Dear result |
+| GKM-R88-HKNE-P1 | Kanae Produce 001 | Mid and final outcomes, live wrappers, and endings form local alternatives. School_010 independently presents China as Prima Stella during dual production. | GKM-R88-02, GKM-R88-03, GKM-R88-06 | C3 for switches and results; state comparison with Kanae Dear is C2. | chronology supported at the level of transfer after China's title, not dispatch |
+| GKM-R88-HKNE-SOLO | Kanae communication 3-000 | Solo demo, costume exploration and staged preparation for its performance. | GKM-R88-04 | C1 across parts, C2 against other Kanae source families. | position relative to D010 remains open |
+| GKM-R88-HKNE-CARE | support 1-0013 / 2-0084 / 3-0115; birthday startup | ordinary care and reciprocal gestures, including short recollection within 1-0013_01 | GKM-R88-05, GKM-R88-06 | C4 across source families | compare roles without assigning an exact school year or date |
+
+## Source-to-analysis audit corrections — 2026-11-15
+
+Source authority: the owner-authorized change plan of the source-to-analysis audit of 2026-11-15, as landed by the content editors in the homes named in the last column, plus findings whose canonical home is this ledger. Rows above are not edited, with one romance-scoping exception recorded in the last row: where an entry below supersedes or narrows one, it names that entry. Placement claims are relative unless an anchor says otherwise; an inference is labelled as such.
+
+| Entry affected | Story state | Admitted observation | A1 route | Scope condition | Audit ID and home |
+| --- | --- | --- | --- | --- | --- |
+| Phase 5 S2 026–050 Hanami household notes (`story_0028`, `story_0034`) | C1 in each source; C4 across | the grandparents raised the sisters while their parents were away (D-SAKI 010); a farming grandfather (U1); the grandparents made matching costumes (support 3-0112) | `adv_dear_hski_010` L290–L302; `adv_unit_01-02_03` L492; `adv_csprt-3-0112_02` L15 | extends the support notes; household texture does not fix a school year | GKM-SAA-171 (PARTIAL: four texture items were not re-read and were not landed); CORE-Saki §3.4.6, §6.4 |
+| Phase 5 S3 051–075 continuity control (Saki's unnamed original inspiration) | C1 @ D-SAKI; C4 support | cross-read with D-SAKI Dear 021 (ENDLESS DANCE as origin) and Dear 026 (told to Sena) | `adv_dear_hski_021` L219–L272; `adv_dear_hski_026` L425; `adv_csprt-3-0052_03` L125 | the referent of the support's unnamed `あの人` is not asserted; the OPEN status at the support locator stands | GKM-SAA-174; CORE-Saki §3.2.5, §3.3.5, §13.2 |
+| Phase 3 Kotone continuity update | D-KOTONE; C-KOTONE | three unrewarded middle-division years at Hatsuboshi; her first live in her fourth academy year; relative-order anchors: CIDOL 007_03 and 011_03 after Dear 018, CIDOL 013_01 after the Dear 020–021 party | `adv_cidol-fktn-3-013_02` L61; `adv_dear_fktn_008` L21; `adv_cidol-fktn-3-013_01` L33 | relative order only; with GKM-SAA-267 (internal-progression student, E012) | GKM-SAA-187; CORE-Kotone §2.1, §1.4 |
+| Hiro continuity checkpoint — Phase 3 | C1 @ D-HIRO 020 | the address shift `篠澤さん` → `広さん` at Dear 020 is a chronology marker for later communications | `adv_dear_shro_020` L208–L226 | supports relative placement only | GKM-SAA-217; CORE-Hiro §22–§23 |
+| `STATE-SUMIKA-M` | C1 across the anchored objects | CIDOL 007_02 repeats Dear 013's dorm-night exchange verbatim, so `Campus mode!!` sits inside the N.I.A. rumour crisis; its flashback continues Dear 006, so Lilja learns of the knee injury right after Dear 006, unseen by the Producer; CIDOL 010 retells Dear 001–007; CIDOL 000, 001 and 014 remain floating | `adv_cidol-ssmk-3-007_02` L56–L139 = `adv_dear_ssmk_013` L298–L373; `007_02` L148–L158 = `adv_dear_ssmk_006` L418–L439 | licenses D-SUMIKA placement for the anchored episodes only; CIDOL 012 and 018_01 placements were not re-read | GKM-SAA-228; EVM-Sumika SUMIKA-C05, C22; song ledger `Campus mode!!` row |
+| `STATE-UME-M` | C1 where anchored | unique event references (CIDOL 006_03 L90; the 017_01 caption at L4) and explicit recalls (006_02 L10–L11; 018_03 L174; Dear 028 → CIDOL 009) license a D-UME reading | `adv_cidol-hume-3-006_03` L90; `adv_cidol-hume-3-017_01` L4 | verbal echoes are compatible only and license no placement | GKM-SAA-139; CORE-Ume §24 |
+| `STATE-MISUZU-P1` (bounded authority superseded) | P1[MISUZU] | read "post-SyngUp! solo start → self-paced development → solo ambition"; loneliness and the mediator habit appear only in selected branches (mid-normal-04 choice 3; step-1-normal-01 choice 2) | `adv_pstory_001_hmsz_after-audition-mid-normal-04` L78–L108; `adv_dear_hmsz_037` L305–L327 | the earlier formulation "post-SyngUp! depression → self-paced development → solo ambition" imported a D-MISUZU retrospective (Dear 037) into P1 and is superseded | GKM-SAA-143; CORE-Misuzu §30 |
+| Juo Sena continuity map, `M-SENA` | C1 cross-object anchors | hard anchors: CIDOL 002_01 after Dear 011; 006_03 after Dear 009; 015_02 replays Dear 005; 017_01 quotes Dear 008; 021_01 after Dear 029–033 (021_01 L58 repeats Dear 029 L317 verbatim); `赤裸々` is sung in Dear 027; CIDOL 003 and 011 are unanchored (C2/C4) | `adv_cidol-jsna-3-021_01` L53–L63; `adv_dear_jsna_029` L317 | only the 021_01 anchor was re-read (by the ledger editor); the other anchors are recorded from the register (specialist finding, not independently reviewed) | GKM-SAA-253; register entry; this ledger is the home |
+| `CONT-013` | Source Lock 1.0 boundary | its restraint "not present for Kotone/Tsubame/Sena" describes Source Lock 1.0 only; for those three tracks it is superseded by the Source Lock 1.1 rows `GKM-R86-DK`, `GKM-R86-DS` and `GKM-R86-DT` and, for the P3 final-failure fragments, by `BR-R86-HIF-RESULT` in the branch-divergence ledger | `transcripts_raw/01_produce_main_story/series_003/atbm=Tsubame_Amaya/final-failure-01.txt` | the Source Lock 1.0 row stays as history | GKM-SAA-262; Tsubame winter refresh; RS-II Source Lock 1.1 section |
+| `STATE-MAO-C` | C2/C4 unless anchored | internal anchors as recorded under `BR-MAO-COMMU` in the branch-divergence ledger; D-MAO 022 L174 (Lilja) recalls the LED `流しそうめんマシーン` of CIDOL 001_02; the welcome-party naming varies (D026 L143 and D032 L197 call the all-in event the welcome party, while CIDOL 001_01 L58 places it after); CIDOL 015_01 L155 `あれから` may follow D010 L288–L291 | `adv_dear_amao_022` L174; `adv_cidol-amao-3-001_02` L61–L79; `adv_dear_amao_026` L143; `adv_dear_amao_032` L197; `adv_cidol-amao-3-001_01` L58; `adv_cidol-amao-3-015_01` L155; `adv_dear_amao_010` L288–L291 | relative order only; the `あれから` link is possible, not established | GKM-SAA-195; `GKM_COMMU_REVISION_86_DEEP_READING.md` |
+| `CONT-034` (P3 shared Produce Events) and Juo Sena absence control | C3 lesson pools | the Source Lock 1.0 `pevent_003` lesson variants ending `-02` presuppose a P3-C[SENA] run (the Producer as Sena's `担当`; a `4連覇` defence) | `adv_pevent_003_cmmn_school_1-006-02` L5, L13; `adv_pevent_003_cmmn_school_3-005-02` L5, L13 | C3 conditional states; still no Sena Series-3 Produce Story in Source Lock 1.0 and no Sena P3 biography | GKM-SAA-116; continuity map §3.3, §8 |
+| `CONT-004` and Rinami continuity delta (P2 → P3 bridge) | P2[RINAMI] mid-failure (C3) | the H.I.F. still lies ahead after N.I.A. | `adv_pstory_002_hrnm_after-audition-mid-failure-01` L33, L37 | supporting witness only; the bridge stays provisional | GKM-SAA-292; continuity map §3.4 |
+| Phase 4 Events 013–020 table (E013, E017) and E021+ table (E022) | E013 / E017 / E022 Mao–Sena scenes | the order is OPEN; one economical local order is E017 and E022 avoidance → E022 resolution → E013 vow; a modular reading is also admissible | `adv_event_017_main-04` L433–L472; `adv_event_022_main-05` L277–L289, L429–L460; `adv_event_013_main-05` L462–L469 | do not read the E013/E017 promotion as a progression | GKM-SAA-157; E013–020 §1.2, §6.5 |
+| Phase 4 Events 013–020 table (E015, E018, E019) | escort-program installments | E015 and E018 run in parallel; the E019 relation is OPEN, and Mao's `例外` (L216) most economically refers to the E019 first-year-led Nagoya unit (inference) | `adv_event_018_main-01` L186–L216; `adv_event_019_main-01` L96–L117 | replaces the estimate "likely after prior regional program installments" with an OPEN relation that has a locator | GKM-SAA-269; E013–020 §1.2, §13.1 |
+| `GKM-R86-FEST` (E028) and E024 | Source Lock 1.1 E028; Source Lock 1.0 E024 | the E024 culture-festival project and the E028 festival are most economically one festival (inference); E024 dates the planning `9月下旬`, while E028 places the festival "next week" with the September 100 Pro exam still ahead | `adv_event_024_main-02` L4, L175; `adv_event_028_main-01` L9; `adv_event_028_main-02` L155; `adv_event_028_main-03` L203–L214, L452; `adv_event_028_main-05` L522 | the date is OPEN; an exam held late in September is the alternative reading; C2 between the events | GKM-SAA-270, GKM-SAA-291 (e); E027/028/030 refresh |
+| `CONT-021`, `CONT-SAKI-007` (U1 order) | U1 Episode 01 | part_05 carries the title card `6話`, duplicating part_06, while part_04 carries `4話`; chronology follows archive part order, so the U1 placement is unaffected | `adv_unit_01-01_04` L75; `adv_unit_01-01_05` L13; `adv_unit_01-01_06` L21 | a metadata anomaly on which no narrative claim rests; the speaker-field and voice-asset anomalies of the same finding are recorded in the source-identity and dedup ledger | GKM-SAA-291 (a), A1 checked by the ledger editor; register entry |
+| `STATE-MAO-D-SUMMERLOSS` | C1 within D-MAO, Dear 027 | the post-result sequence is: an unguarded cry at the result with the Producer (L10–L16), composed framing (L52–L57), composure at the party, inner grief about not going pro with the Producer now (L501–L516) and a breakdown in front of Rinami (L528–L598); the 100 Pro scene with Ryuusei Juo (L61–L117) is a flashback to before the summer H.I.F., inserted after the result, and Ryuusei is not present at L16 | `adv_dear_amao_027` L10–L16, L52–L57, L61–L117, L501–L598 | "Mao privately grieves" in the Phase-3 row is read as inner grief, not as a private cry after public framing; the row is not edited | GKM-SAA-012 (verifier V2, delta sweep); CORE-Mao §2.9 |
+| Phase 3 Rinami continuity delta, `P1[RINAMI]` unsafe-merge cell (the one row qualified in place, at the principal's request) | D-RINAMI | the earlier wording "do not treat all Dear romance/Prima Stella as already resolved" presented a Dear romance as settled; it now reads "Dear romance-coded material (romance conclusion OPEN)" | `adv_dear_hrnm_037` L433–L453 | Rinami's love is explicit; the Producer's romantic reciprocity is implied, never voiced | GKM-SAA-003 (owner decision 2); CORE-Rinami §6 |
+
+## Five guarded SyngUp support scenes
+
+The one-night thunder exchange occurs within an ongoing quarrel. The later waking line follows a dream with incompatible school-year and uniform references. The separate lunch chapter begins from Temari’s stated perception that they have made up. None of these conditions follows automatically from support-card numbering. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Events 017 and 018 recording follow-up — 2026-11-30
+
+The cut before Rinami’s closing interview separates the proposed subsequent week of filming from what the guard shows. Hiro’s account to Mao and Sumika has an elapsed-time transition. The later sleeping tableau narrows the depicted addressee and leaves Mao’s earshot unverified. These are local scene boundaries and support no new calendar ordering. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+
+## Source Lock 1.3 — new communications, Event031 and supports (admitted 2026-12-05; integrated 2026-12-06)
+
+This is a dated extension at revision93 / commit `38aa158b2709c0602d375b2dc3fc56f1ba8b887e`. Earlier source-lock rows, absence statements and historical corpus counts retain their original scope. Reading-group IDs route the original source identities; they do not add evidence objects. The [31-row delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) binds original names, old/new hashes, blobs and raw A1 paths. This section accounts for the 21 new objects, not the separately adjudicated ten inherited modifications. No AV inspection or Gate E/F/G credit is added.
+
+| state ID | track | bounded state | principal evidence | continuity status | analytical use |
+| --- | --- | --- | --- | --- | --- |
+| GKM-R93-01-MAO-C023 | M-MAO communication023 | Three-part present preparation with an embedded two-years-earlier rehearsal-room confrontation in part02 L117–313; return to present at L316–321 | GKM-R93-01: `adv_cidol-amao-3-023_01/02/03.txt`; [reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) | C1 within the communication, including explicit retrospective boundary; C2 against other current partnership sources | Compare real craft and earlier peer protection without narrating the flashback as current senior-office enforcement or fixing an Event031 appointment |
+| GKM-R93-02-TSUBAME-C020 | M-TSUBAME communication020 | Preparation with Producer, peer criticism, visible labor cost and accepted acting/song/dance exchange | GKM-R93-02: `adv_cidol-atbm-3-020_01/02/03.txt`; _01 L62–85; _03 L194–280; [reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) | C1 internal; C2 across the separate communication and Event031 constructions | Preserve the changed labor arrangement, not an achieved live outcome or shown recovery |
+| GKM-R93-03-HERO | support2-0085 | Children's hero-show preparation and act; recalled/relayed audience judgments remain attributed; Sena identifies the costume constraint | GKM-R93-03: `adv_csprt-2-0085_01/02.txt`; _01 L166–193; _02 L95–156; [reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) | Local preparation/show order; C4 against communications, Event031 and Dear routes | No general combat ranking, independently confirmed audience response or universal lesson retained |
+| GKM-R93-04-ARCADE | support3-0116 | Limited opportunity to play, new games, observed learning and a time-bounded end to rematches | GKM-R93-04: `adv_csprt-3-0116_01/02/03.txt`; _02 L100–181; _03 L84–113; [reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) | Local game progression; C4 outside the support | Counterexample to instant mastery and inability ever to stop before winning; not necessarily after the communication partnership |
+| GKM-R93-05-CARE | support3-0117 | Survey-attributed flavor improvement in part01; distinct council recall/advice/unnamed imagined recipient in part02; childhood recollection and present sister play in part03 | GKM-R93-05: `adv_csprt-3-0117_01/02/03.txt`; _01 L12–33; _02 L36–144; _03 L6–53, L68–164; [reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) | C4 between scenes and other families; explicit recollections remain earlier than their enclosing present scene; advice-to-tasting causality OPEN | Use independent witnesses for responsiveness and ordinary conduct, not a demonstrated causal or universal developmental sequence |
+| GKM-R93-06-MAO | E031-MAO / parts01–03 | Mao-Producer construction: own recruitment, a week in Mao's dorm room, local cooperation and disclosure | GKM-R93-06: `adv_event_031_main-01/02/03.txt`; _01 L85–120, L263–285; _02 L67–138; _03 L480–585; [reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) | C1 internally; C3-like separation from E031-TSUBAME by affiliation; technical selector OPEN; exact cross-track placement OPEN | Do not concatenate this recruitment/stay with parts04–06 into one confirmed biography |
+| GKM-R93-06-TSUBAME | E031-TSUBAME / parts04–06 | Tsubame-Producer construction: separate recruitment, several days in Amaya home, family testimony and its own naming episode | GKM-R93-06: `adv_event_031_main-04/05/06.txt`; _04 L182–213, L275–344; _05 L19–56; _06 L43–80; [reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) | C1 internally; C3-like affiliation restriction; no explicit source branch/choice selector established | Keep childhood reports, current action and next-day bear rumor separate; no literal bear feat or identified unnamed Juo pupil |
+| GKM-R93-07-INTRO | separate unit-activity introduction | Asari asks for the next plan and whether members are chosen; Producer begins an introduction, then object ends | GKM-R93-07: `adv_event_unit_introduction-01.txt` L7–19; [reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) | C4 / institutional opening; no named members or Event031 join | No unit identity, Event031 prerequisite or new calendar era follows |
+
+The drink-bar memory's first-year wording in Event031 part01 and two-years-earlier wording in part04 are compatible descriptions, not an independent dispatch or chronology certificate. Keep both original sources and all previous branch families. Sonic and motion realization remain separate evidence questions; the new written observations do not relabel revision88 AV inspections as revision93 work.

@@ -5,8 +5,8 @@ artifact_type: av_human_retrieval_crosswalk
 analytical_responsibility: "Exact sound and runtime retrieval for cover speech, consent, repair, and chosen visibility"
 scope: YINLIN_PINNED_3_6_0_TEXT_AUDIO_PRE_AV
 analysis_generation: YINLIN_PRE_AV_V0_1
-status: draft_noncurrent
-release_state: author_working_draft_pending_owner_review
+status: active_provisional
+release_state: owner_adopted_current_provisional
 source_commit: 353f2eaed119bc9f680eab92807d20ac75a79b40
 source_generation: arikatsu-3.6.0-353f2eae-expanded-v0.3.0-ko
 source_generation_frozen: true
@@ -15,7 +15,7 @@ text_authority: zh-Hans
 localization_witnesses: [en, ja, ko]
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 ---
 
 # Yinlin — claim-driven human AV retrieval crosswalk
@@ -114,3 +114,7 @@ Human notes should retain occurrence ID and per-language render variant, hash, t
 | YIN-R12 | `flow#/668/3`; `PlotHandBook#/12`; `114000018` | Traverse the compliance T11 and refusal T12 alternatives separately; determine whether speaker-812 Zapstring tablet text dispatches sound despite raw `PlayVoice: true`, and when/if restraints change. Preserve Dollmaker/811's surveillance claim apart from Yinlin's earlier admission and compare `_45_19` by locale. | Fourteen speaker-370 Yinlin occurrences yield 64 PCM-valid render associations/58 distinct PCM; six 812 items have no resolved media join in this ledger. Two gender-path keys contain English distinct PCM and JA/KO/ZH same-PCM aliases. No runtime or human review. |
 
 Future capture should record client build, exact state key, path/branch, language, timecodes, speaker and audience, gesture/camera and contrary observations. Up to 1080p with sound is an owner-permitted local capture option, not footage already reviewed. Copyrighted AV remains private and outside Git.
+
+## Chapter II shared AV scope verification (`WUWA_RINASCITA_CH2_SHARED_AV_V01`)
+
+> **Historical authority at initial Chapter II reconciliation (`draft_noncurrent`; subsequently promoted to `active_provisional` / `do_not_use_as_current_authority: false` on 2026-11-19).** All 33 Yinlin crosswalk targets (`YIN-AV-*` and `YIN-R01`–`R12`, centered on Companion Story `114000018` *Solitary Path*, event quests `32750018` / `880700001` / `139000039` / `211750002`, and archive `FavorWord` items) are verified **`out_of_recording_scope`** across all `105,804.732367 s` (`SEG-001`–`SEG-013`) of the Chapter II *Rinascita* main-story witness `WUWA_CH2_FAYATO_1080P60_6076F127`, with zero diegetic or player-avatar appearances (see the [Chapter II shared AV reconciliation audit](../../../08%20Audits%20and%20Manifests/WUWA_RINASCITA_CH2_SHARED_AV_RECONCILIATION_AUDIT.md)). Companion Story runtime acquisition and four-dub human listening remain open; this packet now holds `active_provisional` authority within its declared bounds.

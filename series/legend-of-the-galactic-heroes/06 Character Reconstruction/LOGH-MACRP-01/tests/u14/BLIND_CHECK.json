@@ -1,0 +1,43 @@
+{
+  "when": "2026-12-13T20:59:46+00:00",
+  "flags": [],
+  "bad": [],
+  "digests": "ab503c252d0276ab8665e46dc6c32de8a9babf408f8d04794025d31e075df564",
+  "reviewed": "2026-12-13T21:04:32+00:00",
+  "excluded": {},
+  "dispositions": {},
+  "validation": {
+    "judges": 18,
+    "rows": 342,
+    "distinct_notes": 342,
+    "citations": 1160,
+    "distinct_ranges": 580,
+    "no_matching_range": [],
+    "absent_from_access": [],
+    "unresolved_or_blank": []
+  },
+  "judge_inputs_sha256": "19434576c6321ea9e53c69907faaa4f69665fd5eecb99ae924522bddb7ac0d18",
+  "submissions_sha256": "21e9c70bc694583062647d1727ac05e895c1689d14b8d03a527d5a410561eeb6",
+  "preflight": {
+    "when": "2026-12-13T19:41:56+00:00",
+    "sha256": "6d3dd6bcddf2e475443a7c5842ca7b753f8bade0a27c5ed259133b363a62affc",
+    "counts": {
+      "revised": 55,
+      "control": 7,
+      "baseline": 55
+    }
+  },
+  "method": "Every expected question, response label, target, slot, dimension and allowed value checked for both panels. Each rating includes a distinct note, at least one source range overlapping the item basis and nonblank source evidence. Every range resolves against physical line and section bounds. Additional sources are allowed. Notes read and material issues checked against the Japanese with the key closed. All 55 questions retained. No ratings changed.",
+  "access": "All required chapters appear in the respective access declarations. J01B, J04B and J06B additionally list their own return files. J06A checked a nonexistent further chapter number inside the evidence scope. Truncated displays were followed by narrower searches. No identified breach. All judges recognized the work and reported using only the assigned narrative as evidence. Directory integrity and participant declarations cannot prove absence of latent knowledge or extra reads.",
+  "normalization": "No answer text substitutions. Control or controls in R019, R028, R082 and R084 are ordinary descriptions of authority or access. Revised in R064 and R079 concerns a changed estimate. All six passed review. No arm labels identified in blind text.",
+  "source_check": {
+    "criteria_sha256": "0582e0301553fcea29df094ff145b525591c25d9d0bd1aaaa067a46f6312adb6",
+    "note_sha256": "80f68c29edd80ca671b7b1408f415b104aa20959a97436a57ca91446d5a72d18",
+    "subject": "Benemünde",
+    "criterion": "b",
+    "before": true,
+    "after": false,
+    "draft_sha256": "72d08d555e5e312f14c77799931e49102189fa1e4a4a6156e79fc8b0d8380450",
+    "basis": "D3-P12 item 2. Episodes overstates the duration of visible joy. Voice mislocates the request to wait. See BLIND_SOURCE_CHECK.md and G01-C06 §Ⅰ L23, §Ⅲ L215–235, L279–283."
+  }
+}

@@ -9,12 +9,16 @@ source_boundary: Claim-transition bridge from GKM_CORE_04_ARIMURA_MAO.md to the 
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-17'
+last_updated: '2026-11-25'
 parent_textual_authority: GKM_CORE_04_ARIMURA_MAO.md
 parent_av_authority: GKM_MAO_COMPLETE_AUDIOVISUAL_BASELINE.md
 ---
 
 # ARIMURA MAO — PHASE-3 AV REVISION ADDENDUM
+
+## Carbon carry-forward — 2026-11-25
+
+For MAO-C24/C25/C27/C31, the revised `SRC-0241` clock binds Dear 022's shock and subsequent Kansai wording without new authority for prosody or the seriousness of the first cry. For attachment, the *Face Me* encounter is a displayed Producer formulation, Mao's question, his deflection, Mao's future-oriented request and her final promise to give him stronger reason to be taken with her. A professional reading coexists with romantic coding. Mutual romantic intent and any relationship inference from a separate sung track stay OPEN. See [the current scene and edition routes](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_CARBON_AV_UPDATE_20261125.md).
 
 ## Current integrated capsule
 
@@ -67,3 +71,21 @@ For current Mao AV claims, read:
 4. the original AV source and Source Lock transcript for exact verification.
 
 Do not prefer the superseded request register over the complete baseline.
+
+## Guarded care, chosen company and a summer photograph — 2026-11-25
+
+Mao’s polite replies to the trainer sit between her inward last-chance thoughts and her later conviction that she cannot afford to rest. Kotone initiates care, and Mao later requests a small light. At Sena’s live, Mao distinguishes her private avoidance from what she tells Kotone afterward. The separate Event 003 summer reflection is inward and concerns the particular season she enjoyed. Guarded edges leave some complete speech, the cause of her symptoms and the effect of her future resolve open. [Guarded care and summer adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MAO_CARE_AND_LAST_SUMMER_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Arimura Mao in the guarded event recordings — 2026-11-30
+
+N03/N04 separate inward language and its breathy transition from the spoken recommendation. N07 gives Mao the initiative in proposing a different rehearsal. The knee question belongs to Hiro and the answer to Sumika. Exact earlier backing in N03 remains open. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners)
+
+## A rest close to the floor — 2026-12-07
+
+At about 267.021 s in the Mao 023 upload (part 02 child 17 s), Mao’s upturned face is seen from above against wooden flooring as she cools down. Her own L50 statement, sitting and reclining cues, downward camera and near-floor position at L52–58 support lying back to recover. The close shot cannot show the full body or establish how she moved into the pose. Her decision to cool down establishes a discrete recovery action in this practice, without diagnosing exhaustion.
+
+[Mao 023 original-frame controls](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)
+
+## L’Espoir in the December recording comparison
+
+In the studio *L’Espoir*, repetitions keep the invitation in the air as the journey continues. The sheet’s late move from a singular traveler to a plural gives that waiting a possible destination. Neither the repetitions nor an unidentified instrumental glide tells us how a particular audience responded to Mao. [Recording, original intervals and limits](../../../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d001) · [Character audiovisual reading](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_CARBON_AV_UPDATE_20261125.md)

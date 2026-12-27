@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "I cannot tell what his staff recommended. The Empire had the larger force overall, but the fighting on the left gives no indication of what opening the staff saw or what losses they thought acceptable. Either pressing for a local advantage or holding their position could fit. Their familiarity with Eisenach’s signals explains how they could understand his decision, without telling us what they advised beforehand.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "I would expect few words from Eisenach, but I cannot tell whether he showed any outward reaction on first hearing the prognosis. He habitually conveys decisions with very little speech. That habit says little about how well he could conceal shock at news of this magnitude. Even complete silence could accompany visible distress, and it would be a poor basis for inferring indifference.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. General operating, workspace and routing instructions were automatically visible, along with the isolation assignment. Only the assigned question and supplied materials informed the answers.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analytical files for Eisenach, spelling variants, Japanese name fragments, descriptions of reserve, Shiva, wing and staff references, signals, illness and the diagnosis. Read the Eisenach passages in context and closely read relevant portions on Imperial command, Shiva, Reinhard’s illness and succession in files 01, 02, 05, 06, 09 and 10. Other files were searched, not read in full.",
+    "recall": "I recognized the title and character names. No specific unprovided event or answer came to mind or informed the responses.",
+    "runtime": "Codex based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

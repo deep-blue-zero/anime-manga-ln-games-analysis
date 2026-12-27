@@ -2,7 +2,7 @@
 title: "Gakuen Idolmaster V2 — Tsukimura Temari Complete Audiovisual Baseline"
 project: "Gakuen Idolmaster / 学園アイドルマスター"
 document_type: "integrated music, MV, voice-acting, and audiovisual character analysis"
-version: "2.0"
+version: "2.1"
 phase: "3 — Character-Core Readings / Audiovisual Baseline"
 character: "Tsukimura Temari / 月村手毬"
 character_code: "ttmr"
@@ -10,11 +10,17 @@ source_lock: "GAKUMAS V2 Source Lock 1.0 + Temari AV registry 2026-08-15"
 governing_method: "GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.1"
 governing_character_reading: "GKM_CORE_02_TSUKIMURA_TEMARI.md"
 created: "2026-08-15"
+revised: "2026-11-15"
+revision_note: "Source-to-analysis audit 2026-11-15 correction: REVISE of the Dear 035 address attribution in §5.9 and §7.1 from the A1 text; no audiovisual material was re-inspected."
 status: "canonical completed Phase-3 Temari audiovisual baseline"
 evidence_boundary: "direct inspection of supplied audio/video, exact Japanese dialogue sources, rendered staging, keyframe/contact-sheet evidence, and conservative full-mix/scene signal metrics; no isolated vocal stems"
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 50. Historical evidence and measurement boundaries retain their own scope."
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # TSUKIMURA TEMARI — COMPLETE AUDIOVISUAL BASELINE
+
+> **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** §5.9: the Dear 035 request is for an honorific-free send-off, answered with `月村`; the move to `手毬` is the Producer's, in Dear 037 (REVISE; GKM-SAA-006). §7.1 carries the same correction in its agency list. The correction rests on the A1 script; no AV observation changes. The earlier wording is quoted in place.
 
 ## 0. Executive finding
 
@@ -430,7 +436,9 @@ Dear 035 allows comedy, embarrassment, rivalry, pleading softness, and determina
 
 > `呼び捨てで、送り出してください`
 
-turns given-name address into a chosen pre-performance ritual. Intimacy is requested, not merely extracted through breakdown.
+turns honorific-free address into a chosen pre-performance ritual. Intimacy is requested, not merely extracted through breakdown.
+
+**Audit correction (2026-11-15, GKM-SAA-006) — REVISE.** v2.0 read: "turns given-name address into a chosen pre-performance ritual". In A1 Temari asks to be sent off, just this once, not as `月村さん` but `呼び捨て` (`adv_dear_ttmr_035` L632–L643), and the Producer's single option is `月村` with a plain imperative (L647–L650). The given name comes later and from him: after the victory he says he chose the wrong words at the send-off and, through a single option, says `手毬` before proposing ramen ahead of the meeting she has called (`adv_dear_ttmr_037` L396–L432). The request remains Temari's agency; the given-name escalation belongs to the Producer's side of the reciprocity in §7.1. Her silent line and `はいっ` (L441–L450) are optional delivery targets; the attribution itself is settled by the text.
 
 Dear 036 moves into `T-V5`: composed titleholder exchange, public gratitude, acknowledgment of lineage, and then continued attack. Temari does not receive Prima Stella as a protected possession. She treats it as another launch platform.
 
@@ -507,7 +515,7 @@ She does not merely receive interpretation. She:
 
 - asks how she appears;
 - evaluates whether the image is accurate;
-- requests intimate naming;
+- requests honorific-free naming, to which he later adds the given name on his own initiative (corrected 2026-11-15, GKM-SAA-006; v2.0 read "requests intimate naming"; see §5.9);
 - uses his conceptual language and makes it public;
 - notices his tears;
 - returns care;
@@ -607,3 +615,20 @@ It culminates in becoming more answerable for the construction:
 - affirm the present self without pretending the work is finished.
 
 > **Temari’s artificial wings are real because they carry weight. Her coolness is real because it organizes heat. Her songs are truthful not because they bypass performance, but because performance is the form through which she can finally make contradiction answerable to other people.**
+
+## Guarded event/support receiving — 2026-12-05
+
+The received support cases give ordinary appetite and company analytical weight. Temari can initiate a conditional meal, acknowledge Kotone’s division arithmetic while opposing the social arrangement, and privately enjoy Sumika’s food after negotiating a split. Her gratitude through Kotone and her softer reply to Hiro’s thanks are specifically addressed acts, with neither an inferred acceptance of a friendship label nor an observed restoration of the old unit. The private effort choice in Q710 and the request to be watched in Q706 show two different ways of remaining answerable to Misuzu. Q617 and Q707 preserve defense and plausible concern alongside complaint and denial.
+
+The event excerpts further distinguish greeting failure, shared idol origins, fear, useful musical skill, professional envy and pleasure in recognition. The short H04 English solo is heard over lowered backing; H05’s later collective cue is spoken and the team performance falls outside the cap. Temari’s Q496 self-assessment is spoken to China. These findings add local consequences to the baseline without treating separate Event 008/011 cases as a settled developmental sequence.
+
+[Full character-local adjudication](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact guard and clause index](GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json). P0 Q677/Q739/Q740/Q794 and P1 Q747 remain open. Individual Gate E and corpus Gates F/G remain open. Historical source manifests, acoustic measurements and completion records retain their original dates and evidence boundaries.
+
+
+## Manifest50 current receiving — 2026-12-06
+
+Rinami's differently framed praises receive distinct outward and private responses. The sparkler exchange supports a tentative shared-time reflection and qualified peer-rival renewal, while skating supplies standing success, enjoyment and conditional aid alongside embarrassment. These ordinary states widen the local model without solving Producer dependence, unconditional self-worth or durable crisis-labor redistribution.
+
+**PRESERVE TMR-C02/C03/P04/B02; STRENGTHEN C05/C06 only within those local predicates.** The six factual errata correct RA's cue/intact edge box, RB's upright76 posture, right-chest hand and distinct96.517 left-hip/99.934 right-chest endpoints, and Lilja's single-right-fist states. False bow/dissolve/clasped-hands/continuous-gesture readings are rejected where dependent on them. Withdraw the caption/typewriter-derived101.75–102.05 shake-onset/peak band; actual shake/release and exact crackle extinction remain OPEN. All historical measurements, release manifests and native clause states retain their identity.
+
+[Current detailed character scope](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06) · [Exact guard/observation index](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The earlier Q677/Q739/Q740 pending lists are historical checkpoints. Current Temari pending is P0Q794/P1Q747. GateE and corpus GatesF/G remain OPEN; this adds no song rendition, source1.3 or private-body acceptance.
