@@ -32,8 +32,8 @@ macrp_run:
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
   pull_request: 1114
-  last_audited_head: ee593bc5f12da56e6836a5a0cb9b269a8dcb8c4b
-  last_verified_checkpoint: ee593bc5f12da56e6836a5a0cb9b269a8dcb8c4b
+  last_audited_head: 184e92ef18904525c8b1c923da2d28ca8a4ebf21
+  last_verified_checkpoint: 184e92ef18904525c8b1c923da2d28ca8a4ebf21
 ```
 
 ## Mandate, holds and eligibility
@@ -154,3 +154,24 @@ The [coordinator receipt](CO26.md) gives a reproducible subset of the integrator
 This subtotal covers 312 spines in 18 books. **26,418 raw positions, 25,739 with text**, are outside the subtotal. It excludes further analysis, any unlogged windows and separate witnesses. The RC10 returns in [References](References.md) independently reproduce 707 ELP anchors in EL26 windows, 673 distinct positions. The union includes 753 anchors, 718 distinct positions. The 63 remaining rows, and especially the 21 Komachi rows among them, warrant direct searches. Context at a matched address can still contradict the observation. The coordinator has begun comparing the individual rows including their actual evidence labels. No finding is a fresh model test. The sealed packet remains unopened.
 
 Outstanding work includes the remaining X26 units, downstream input audits, disposition and eligibility, synthesis by lane and comparison, the separately staffed workstreams, construction, masked comparison and exact-head acceptance.
+
+### Completion of the specialist input review and the ordinary-life return
+
+GitHub audit 52051634273 passed `184e92ef18904525c8b1c923da2d28ca8a4ebf21` with 609 tests. The following two detached reviews complete the initial retrospective reading of 05 Specialist Synthesis, with SS26 in the preceding tranche. Each received a source-first assignment for the numbered editions with a short chronology and four exact V2 targets. Neither received other reviewers' interpretations. Their original proposals include rejected suspicions, 21 in this pair. Joint disposition and verification remain separate. The 12 publications total 17,093 physical lines. Non-numbered claims in them require the separately governed checks.
+
+| Record | Read in full | Tests | SHA-256 before metadata |
+|---|---|---:|---|
+| [ST26](ST26.md) | 05–08, 6,294 lines | 61 | `61d31ef58ca4adc71de27415c8a4cd60f64c75c3d896e0345ecaeafbdc439978` |
+| [SU26](SU26.md) | 09–12, 5,865 lines | 59 | `c65dd30add8577d8db9cd6e353c126f086cbe40542ead8a62005096b03c096b0` |
+
+The coordinator finished a direct Japanese return on every ELP observation. The [receipt](CO26.md) gives the exact sampling rule and longer contextual windows. This covers the 63 remaining rows as well as the 753 already reached. Inspection of one target paragraph and its neighbors does not validate everything that a row implies.
+
+| Intake | Raw | With text | Union raw | Union with text |
+|---|---:|---:|---:|---:|
+| Through EL26 | 38,333 | 37,635 | 38,333 | 37,635 |
+| CO26b, 181 spines | 2,253 | 2,242 | 38,520 | 37,822 |
+| CO26c, 114 spines | 5,623 | 5,544 | 39,097 | 38,381 |
+| ST26, 157 merged windows in 122 spines | 8,638 | 8,487 | 40,044 | 39,307 |
+| SU26, 210 merged windows in 152 spines | 9,682 | 9,516 | 41,029 | 40,267 |
+
+The union covers 316 spines. **23,722 raw positions, 23,107 with text**, remain outside this count. Other windows overlap, and the samples intentionally overrepresent high-consequence decisions. The roster and calendar in V07.5 S8–9 also received SU26 visual attention. No lexical or visual search adds to paragraph counts. The remaining main tasks include model, monograph and suite audit, rulings, synthesis, eligibility, separate R/T findings, candidate construction and independent tests. X26 remains at A03. The sealed packet stays closed. No release status changes.
