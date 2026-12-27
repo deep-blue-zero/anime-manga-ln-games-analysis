@@ -17,7 +17,7 @@ macrp_protocol_version: '1.1'
 
 # Classroom of the Elite • Independent reconstruction audit B
 
-**Stage 2 · Independent findings.** The [series map](../../COTE_CURRENT_STATE_AND_CORPUS_MAP.md) retains routing authority. The returns have individual receipts and await disposition.
+**Stage 2 · Independent findings.** The [series map](../../COTE_CURRENT_STATE_AND_CORPUS_MAP.md) retains routing authority. The comparisons are complete and await adjudication.
 
 ```yaml
 macrp_run:
@@ -32,7 +32,7 @@ macrp_run:
   - 08 Audits and Manifests/COTE-MACRP-R-2026-12-B/
   - 05 Character Monographs/ (B drafts only)
   - 06 Character Reconstruction/Operational Models/ (B drafts only)
-  next_action: Finish the remaining independent comparisons and audits. Verify all signed findings before reconciling.
+  next_action: Complete the independent analytical, character and eligibility examinations. Verify all signed findings before reconciliation.
   accepted_subjects: []
   project_root: series/classroom-of-the-elite
   canonical_entrypoint: series/classroom-of-the-elite/COTE_CURRENT_STATE_AND_CORPUS_MAP.md
@@ -43,8 +43,8 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/classroom-of-the-elite
   pull_request: https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1124
-  last_audited_head: d78db7d83ae7bdd186e94cff6f6580d4b9a7e042
-  last_verified_checkpoint: "2A \xB7 Source-only and archival checks on d78db7d83ae7bdd186e94cff6f6580d4b9a7e042"
+  last_audited_head: b8b2c9b7c272c24e5e9dc13d3b614d599c4f46d5
+  last_verified_checkpoint: "2B \xB7 First volume and comparison records on b8b2c9b7c272c24e5e9dc13d3b614d599c4f46d5"
 ```
 
 ## Mandate and scope
@@ -159,14 +159,41 @@ Fifteen detached volume specialists reviewed the existing readings for Y1V01 thr
 The first volume sequence is frozen in project order. This checkpoint preserves the individual findings before reconciliation. All materials remain noncurrent, without a model disposition, release, retrospective forecast score or change to the sealed tests.
 
 
+## Independent work · Year 2 and complete source-led comparison
+
+The seventeen detached returns for Year 2 include Volume 0 at its documented position and the separate supplementary unit. The readers reviewed 28,853 analytical lines across eighteen files, including the Volume 0 retrospective ledger. The 596 volume tests here and 604 Year 1 tests are proposed findings and controls. Each check can involve several claims and multiple cases can involve the same defect. Preserve the order of the original disclosures and consult the local receipts for uncertainty.
+
+- [Seventeen volume examinations](RECEIPTS_V_Y2.md). The initial source observations precede each reader's comparison. There is no general primary rereading or alteration to a historical lock.
+- [Final source-only lists](RECEIPTS_A9_11.md) and [remaining comparison returns](RECEIPTS_X5_11.md). The latter also cover the Year 3 source-first selections. The order of access is individual. Repository filing dates are later than the actual private seals.
+- [Comparison index](CANDIDATE_CROSSWALK.md). All 259 original observations have comparison records. The 281 comparison rows are a first assessment of the earlier analysis. The source-first union comprises 28,049 distinct paragraphs, increasing to 31,996 with comparison extensions.
+- [Year 1 historical audit](JY1_AUDIT.md). The principal separately tested 283 local keys. Use these tests with the volume records and the earlier routing analysis.
+
+The following principal checks explicitly revisit difficult claims, including claims that survive objections. These tests used the baseline and signed findings. Their numbers of source references count occurrences of parseable addresses in the report. The same source can appear many times. Neither those counts nor the number of checks measures unique defects.
+
+| Checks | Text references | Questions |
+|---|---|---|
+| [P38–P47](PRINCIPAL_WITNESS_TESTS_4.md) | 93 | Who heard the explanation · What counts as a check · A tip, a question and an admission · A trigger the earlier deferral already meets · The direction of a radio message · Four ways to give someone extra knowledge · Two offers of help · One search, several accounts · An everyday choice and a shift of voice |
+| [P49–P50](PRINCIPAL_WITNESS_TESTS_5.md) | 45 | One last chance · Price, trust and enforcement |
+| [P51–P54](PRINCIPAL_WITNESS_TESTS_6.md) | 47 | From the corridor to the café · What counts as an undertaking · The power to stay away · The direction of the expectation |
+| [P55–P59](PRINCIPAL_WITNESS_TESTS_7.md) | 67 | Three transfers of credit in the same volume · How independent is the convergence · Two different identification questions · What opting out would cost · The fourth evening |
+| [P60–P62](PRINCIPAL_WITNESS_TESTS_8.md) | 31 | Who can see the experiment · A missing last sentence and a missing year · When refusal and intervention coexist |
+| [P63–P66](PRINCIPAL_WITNESS_TESTS_9.md) | 49 | An exam and an election · Who belongs and who can bind the group · What Hiyori actually hears · A convincing lie and an unsuccessful concealment |
+| [P67–P69](PRINCIPAL_WITNESS_TESTS_10.md) | 32 | Two uses of protection · Proof of what, held by whom · The price of being believed |
+| [P70–P73](PRINCIPAL_WITNESS_TESTS_11.md) | 59 | Camp · Two kinds of inclusion · Defeat without equal endowments · Two ways to use equality |
+| [P74–P76](PRINCIPAL_WITNESS_TESTS_12.md) | 23 | An April interview · The classroom · Two layers of a guide |
+
+Further independent volume, model, monograph, eligibility, dispute and synthesis work is required before disposition. The probe commitments, prior forecast and recorded outcomes remain intact. All materials are noncurrent.
+
+
 ## Checkpoints
 
 | Tranche | State | Checkpoint and next action |
 |---|---|---|
 | 1 · Configuration | VERIFIED | `d6fb73bf8bdc0cdefdd50a31fe5a112aaf56039a`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52051058356) successful at 03:42:11 UTC, before the first substantive detached assignment. Synchronization with main at `793a186156ad611d500095bfab0bde5f4e46413c` changed only separate study material. No series or governing inputs changed. |
 | 2A · Source-only and archival checks | VERIFIED | `d78db7d83ae7bdd186e94cff6f6580d4b9a7e042`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52059748073) successful at 05:07:43 UTC. The 216 source-first candidates, five test commitments and initial diagnostics are preserved. |
-| 2B · First volume and comparison records | FROZEN_LOCAL | Year 1, 604 volume tests and 122 comparison rows. Publish and verify this exact head. |
-| 2C · Further independent records | IN_PROGRESS | Complete supplementary source selection, old readings, character pairs, deferrals, synthesis, disputed points and comparisons. Verify the final findings head before reconciliation. |
+| 2B · First volume and comparison records | VERIFIED | `b8b2c9b7c272c24e5e9dc13d3b614d599c4f46d5`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52071043396) successful at 06:58:55 UTC. Year 1, 604 volume tests and 122 comparison rows. |
+| 2C · Further independent records | FROZEN_LOCAL | Year 2, 596 volume tests. All 259 source-first candidates have comparisons in 281 rows. Publish and check this exact head. |
+| 2D · Year 3 and further independent records | IN_PROGRESS | Review the remaining analytical artifacts, all character pairs, eligibility and contested points. Verify the findings head before reconciliation. |
 | 3 · Reconciliation | PLANNED | Occurrences, dispositions, transitions, eligibility, any named targeted records and material draft successors. |
 | 4 · Review and handoff | PLANNED | Release packets after draft freeze, judge, retest, report leads and limitations, check authority and deliver to owner. |
 
