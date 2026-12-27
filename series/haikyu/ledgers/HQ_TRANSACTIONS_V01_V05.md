@@ -97,3 +97,42 @@ Arguments are in the [volume reading](../readings/HQ_COL_V02_READING.md); sectio
 | HQ-RG-0013 | HQ-SUB-030 Nishinoya | DEFERRED_EVIDENCE | One reception, reputation | Almost everything | Next volume |
 
 HQ-RG-0001 to HQ-RG-0008: outcomes unchanged. The evidence for Sugawara, Sawamura, Tanaka and Tsukishima has grown (HQ-CS-0009 to HQ-CS-0012), and the triggers of HQ-RG-0003 to HQ-RG-0006 were met at least in part. Reviewed at this boundary, the outcome stays DEFERRED_EVIDENCE: history, and conduct apart from the first-years, are still missing. Next review at the V05 checkpoint or earlier disclosure. For Kageyama, HQ-RG-0002, the teammates' view is now partly supplied (i0163).
+
+## Volume 03
+
+Arguments are in the [volume reading](../readings/HQ_COL_V03_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V03 unless marked V01 or V02.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0003 | HQ-COL-V03 / HQ-WV-0003 | 2026-12-26 | ACCEPTED |
+
+### Record of transaction 0003
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V02 (`HQ-TX-0002`). Exit: end of V03, i0195 for the story and i0203 for the volume |
+| Principal | 203/203 page images as 102 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers |
+| Collective-action specialist | All 102 composites, with enlarged crops; fifteen findings, quiet scenes and undetermined points. Did not open the other participants' folders |
+| Critical reviewer | All 102 composites in stage 1, observations frozen before the draft was opened; then reviewed the draft and the specialist packet |
+| Independence | Three separate contexts of the same model family, all with general prior familiarity. Their agreement is therefore weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, seven major and twenty-seven minor findings; all confirmed, the major ones on reopened pages and the minor ones on the pages or against the page notes, and corrected or removed with the passage concerned. M1, order of causes of the failed call; M2, end of i0031; M3, promise at i0092; M4, Hinata's part at i0085; M5, call not a general rule; M6, Ukai's formulation moderate and attributed; M7, the vow at i0058–i0059 is Ukai Keishin's. The advice on claims was adopted. Specialist: findings used, among them Sawamura's blocked spike in March, the two different balls, the policy of distribution and the decoy recorded apart from the rally; Sawamura's silence kept as a fact without a motive; the reading Uchisawa rejected for うちざわ (i0070). Details in section 10 of the [reading](../readings/HQ_COL_V03_READING.md) |
+| Corrected after the review | Not seen by the reviewer in the draft: the sentence that Ukai's words qualify the promise of i0092 (4.5); the hope of the two schools as having failed in two generations (4.10); three grounds of Ukai's change of mind instead of two (4.3); Sugawara's audience at i0034–i0035 named as Hinata and Kageyama (2) |
+| Reviewer's verdict | ACCEPT_WITH_LISTED_FIXES, 2026-12-26. The four changes made after the review were examined on the pages and upheld, the second with its inference stated. Fixes F1 to F9 entered the same day. F1 corrects the order of events at i0146–i0147, F2 the place of the sign at i0126, which the reviewer had wrongly confirmed in stage 2. No claim, confidence level or open question changed |
+| Outputs | The reading 1.0 and rows in all six partitions; current views of the six root registers |
+| Retrieval check | In integration the principal reopened: i0013, i0017, i0027, i0031, i0045, i0058–i0060, i0063, i0069, i0072–i0073, i0076, i0078, i0080–i0081, i0083, i0085, i0092, i0103, i0105–i0107, i0127–i0130, i0139, i0148, i0152–i0153, i0163–i0165, i0168, i0173, i0177, i0181, i0193. Quotations on these pages were compared with the final text. In stage 3 the reviewer compared the final text with further pages, among them i0034–i0035, i0054, i0068, i0070, i0086–i0087, i0102, i0112, i0122, i0126, i0140–i0141, i0146–i0147, i0150, i0166, i0170–i0172, i0178, i0182, i0187, i0190–i0191 and i0196–i0199. Other quotations rest on the checks made while drafting |
+| Editorial check (contract 15.6) | Sample: synopsis, all of section 4, 5.2–5.4, 10 and 11. New names carry form, reading, locator and transliteration label. SOURCE_REQUIRED_ANONYMITY: vice-principal, the Nekoma player of i0058, Date's players by number. INCORRECT_IDENTITY_OR_ATTRIBUTION found in the draft and repaired: the vow at i0058–i0059, the number of heads at i0172–i0173. AMBIGUOUS_REFERENT: none left in the sample. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Debts | Voice at i0095–i0096 (HQ-D-0001); HQ-D-0003, HQ-D-0006, HQ-D-0007 and HQ-D-0008. None blocks acceptance |
+| Early checkpoint | Not needed |
+| Next operation | HQ-COL-V04, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0014 | HQ-SUB-031 Azumane | DEFERRED_EVIDENCE | Speech, thought against speech, failure, return, several ties | Life outside the breach; conduct after a lost block | Next official match |
+| HQ-RG-0015 | HQ-SUB-032 Ukai Keishin | DEFERRED_EVIDENCE | Refusal and consent, judgements as coach | A decision that costs somebody something | Choice of setter |
+| HQ-RG-0016 | HQ-SUB-038 Kozume Kenma | DEFERRED_EVIDENCE | One conversation | Play, teammates, almost everything | Match with Karasuno |
+| HQ-RG-0017 | HQ-SUB-039 Kuroo | DEFERRED_EVIDENCE | One statement as captain | Almost everything | Match with Karasuno |
+
+HQ-RG-0001 to HQ-RG-0013: outcomes unchanged. The evidence for Nishinoya (HQ-RG-0013), Sugawara (HQ-RG-0004) and Takeda (HQ-RG-0011) has grown, and their triggers were met at least in part; ordinary life apart from the club and conduct over a longer time are still missing. Next review at the V05 checkpoint or earlier disclosure.

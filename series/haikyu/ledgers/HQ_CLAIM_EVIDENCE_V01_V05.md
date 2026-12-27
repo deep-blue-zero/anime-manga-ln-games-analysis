@@ -149,3 +149,90 @@ Frozen on 2026-12-26 before any page of the volume was opened, after sight of th
 | HQ-F-0003 | Sugawara's position becomes an explicit issue | It stays unspoken | Supported, i0050–i0056; the outside condition was not foreseen |
 | HQ-F-0004 | Tsukishima is not won over and gives no reason | A reason, or a visible change | Supported in words; qualified by i0040, i0143, i0146 |
 | HQ-F-0005 | 居る (“to be there”) or the empty place returns at a decisive moment, answered affirmatively from the start | The wording drops out | Partly supported, i0057, i0100, i0144; threat and rejection at i0068, i0163 not foreseen |
+
+## Volume 03
+
+Arguments are in the [volume reading](../readings/HQ_COL_V03_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V03 unless marked V01 or V02.
+
+Evidence rows were checked against the image on 2026-12-26 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0040 | i0011–i0013, i0040–i0041 | SELF_REPORT | Nishinoya's condition, declared earlier, and its reason | 4.1, 4.2 |
+| HQ-E-0041 | i0021–i0023 | SELF_REPORT | Libero by choice; Hinata ashamed of 囮 (“decoy”) | 4.1 |
+| HQ-E-0042 | i0042, i0047 | SELF_REPORT | Kageyama: nobody wins alone; learned only recently; Hinata mocks him with V01 i0089 | 4.2 |
+| HQ-E-0043 | i0043, i0054 | SELF_REPORT | Everyone on this side an ally; liking volleyball is reason enough | 4.2, 4.3 |
+| HQ-E-0044 | i0044–i0045, i0051, i0074 | SELF_REPORT | Azumane's lost image, fear of calling, love of the court | 3.2, 4.2, 4.3 |
+| HQ-E-0045 | i0058–i0061 | OBSERVATION | Ukai's grounds, among them his own vow as a pupil | 4.3 |
+| HQ-E-0046 | i0062–i0065, i0073 | OBSERVATION, SELF_REPORT | Azumane in club jacket, with shoes, ordered in; ashamed of having drifted back | 4.3 |
+| HQ-E-0047 | i0066–i0068 | SELF_REPORT | Sugawara's fear and relief; rivalry stated | 4.3 |
+| HQ-E-0048 | i0076–i0078 | OBSERVATION | Blocks, silence, Sawamura's call and blocked spike | 4.4 |
+| HQ-E-0049 | i0079–i0084 | OBSERVATION | Order of the quarrel; 「俺に上げたって どうせ 決めらんねーよ」 (“even if you'd put it up to me I couldn't have scored anyway”); thoughts against words | 4.4 |
+| HQ-E-0050 | i0060, i0079, i0089–i0093 | OBSERVATION | Drill in covering the block; save with one hand; unspoken promise and shouted demand | 4.5 |
+| HQ-E-0051 | i0085–i0088 | OBSERVATION | The wish stated, with Hinata's gesture inside it; attack on Mori's word | 4.5 |
+| HQ-E-0052 | i0073, i0098–i0105 | OBSERVATION | Sugawara's two grounds for not using Azumane; the call; 待っていない (“not waiting”) and 待ってる (“waiting”) | 4.5 |
+| HQ-E-0053 | i0087, i0106–i0111 | OBSERVATION | Two different balls; 独りで戦っているのではない (“not fighting alone”); thanks | 4.5 |
+| HQ-E-0054 | i0112 | INFERENCE by a character | Ukai: no save is certain; what matters is knowing that others are behind | 4.5 |
+| HQ-E-0055 | i0098, i0117–i0121 | OBSERVATION | Quick attack from a bad reception, without sign or call | 4.6 |
+| HQ-E-0056 | i0122, i0158–i0159, i0168 | INFERENCE by a character | Ukai on talent, accumulated trust and choice; 非情 (“heartless”) unexplained | 4.6 |
+| HQ-E-0057 | i0130–i0135, i0138–i0141 | OBSERVATION | Envy, the blow, Kageyama's reading, Hinata's denial, answer and regret | 4.6, 4.7 |
+| HQ-E-0058 | i0142–i0151 | OBSERVATION | Announced attack, plant, reversal, open eyes, hit | 4.7, 4.8 |
+| HQ-E-0059 | i0151–i0155 | OBSERVATION | 同じ1点 (“the same one point”); Tanaka's testimony; Hinata's answer | 4.8 |
+| HQ-E-0060 | i0159–i0166 | OBSERVATION | Decoy draws three, Tanaka unblocked, rally lost | 4.9 |
+| HQ-E-0061 | i0168–i0170 | OBSERVATION | Pledge; Azumane's measure of a player | 4.9 |
+| HQ-E-0062 | i0189–i0195 | OBSERVATION | Kenma on his reasons; Kuroo's three words | 4.10 |
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0001.v3 | In V03, between Azumane and Sugawara, being in position is not taken as readiness to hit, and the call supplies that information; no rule for other players | high for this pair | HQ-E-0048, 0052 | Others hit without calling, i0087, i0120, i0163; Sawamura calls and is blocked, i0078 | Sugawara tosses to a silent Azumane without hesitation |
+| HQ-C-0010.v2 | Hinata still speaks of the arrival of the ball; trust between persons is seen in others, by Ukai, who thinks it the product of time, and by Hinata, as what a team gives its ace | high as attributed | HQ-E-0055, 0056, 0057 | Ukai overestimated how long the pair had known each other, i0158 | A statement of trust in the person by either of the pair |
+| HQ-C-0011.v2 | V02 stands: Hinata was not told on which ball he was the decoy. In V03 the role is explained to him and accepted in general terms; whether he knew that the last ball would not come to him is not shown | high | HQ-E-0059, 0060, 0061 | At i0142–i0151 he is the hitter, which is no evidence on this point | A ball on which he is shown to know that he is the decoy |
+| HQ-C-0012.v2 | Kageyama's change no longer passes without comment at Karasuno: Hinata remarks on it in mockery, and Kageyama dates it himself | high | HQ-E-0042 | A joke, not an acknowledgement | None expected; historical wording |
+| HQ-C-0013.v2 | A poor reception prevents the pair's attack only if Kageyama cannot reach the ball; reception remains the team's weakest point in the coach's judgement | moderate | HQ-E-0055, 0060 | One drawn case, opponents surprised, Nishinoya watching | Failures from balls that Kageyama reaches; or regular success |
+| HQ-C-0014.v2 | Sugawara regarded his displacement as a loss and also as a relief, out of fear of the block; having said so, he competes in earnest | high | HQ-E-0047 | Fear continues by his own word | He gives up the claim, or hides again |
+| HQ-C-0015.v1 | The quarrel after the March defeat begins with blame refused, not with blame given | high | HQ-E-0049 | The deeper cause is the giving up, i0081–i0082 | A page that shows an earlier accusation |
+| HQ-C-0016.v1 | Azumane's return has several contributors, among them Hinata's words on the weight of the ball, chance and an order given in ignorance; none is shown to be sufficient | high for the list, unranked | HQ-E-0044, 0046, 0050, 0051, 0053 | One man's nerve: he was already waiting outside with his shoes | An account of it by Azumane himself |
+| HQ-C-0017.v1 | Ukai's formulation, that a hitter must know a block is not the end, explains part of what restores the call; the actual save and Azumane's sense of his own neglected work stand beside it | moderate | HQ-E-0050, 0052, 0053, 0054 | Formulated afterwards; the second ball was also better, which bears on the point | His conduct after a blocked ball that nobody saves |
+| HQ-C-0018.v1 | Hinata's envy is answered by the equality of points and by deriving the decoy's use from his scoring; he takes on the role by his own word, after a rally in which the decoy worked and the point was lost | high for the sequence, moderate for the effect | HQ-E-0057, 0059, 0060, 0061 | Consolation for a useful instrument (HQ-D-0005) | His wish to be an ace returns as grievance, or is dropped by those who profit |
+| HQ-C-0019.v1 | The feint at i0148 is the first clear case in which Hinata's own choice of movement decides an attack; the principle is Kageyama's | moderate | HQ-E-0058 | He carries out 躱せ (“dodge”); the announcement fixed the blockers | An explanation by either; further cases |
+| HQ-C-0020.v1 | Ukai's contrast of talent with accumulated trust states Sugawara's claim to the position and does not decide it | high | HQ-E-0056 | 非情 (“heartless”) may already announce the decision | The choice of setter for an official match |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0006 | HQ-C-0001 | REVISE by extension: v1 and v2 stand, v3 added for V03 | Old: someone must be there, and the pair needs others. New: between Azumane and Sugawara position is not readiness | HQ-E-0048, 0052 |
+| HQ-R-0007 | HQ-C-0010 | REVISE: v1 to v2 | Old: trust between persons denied or missed by Kageyama. New: also seen in others by Ukai and Hinata | HQ-E-0056, 0057 |
+| HQ-R-0008 | HQ-C-0011 | REVISE: v1 to v2 | Old: not told. New: true of V02; general role now known, single ball open | HQ-E-0059, 0060 |
+| HQ-R-0009 | HQ-C-0012 | REVISE: v1 to v2 | Old: no comment at Karasuno. New: Hinata comments | HQ-E-0042 |
+| HQ-R-0010 | HQ-C-0013 | REVISE by narrowing: v1 to v2 | Old: a controlled ball is the condition. New: only a ball that Kageyama can reach | HQ-E-0055 |
+| HQ-R-0011 | HQ-C-0014 | REVISE: v1 to v2 | Old: loss and competition. New: relief and fear added | HQ-E-0047 |
+| HQ-R-0012 | HQ-C-0002.v2 | PRESERVE, with an addition at moderate confidence | Unchanged. The runner can now change direction on his own | HQ-E-0058 |
+| HQ-R-0013 | HQ-C-0007.v1, HQ-C-0008.v1 | STRENGTHEN | Unchanged. Azumane credits toss and receive; the rule is applied to seniors, with a small demand at i0054 | HQ-E-0043, 0053, 0060 |
+| HQ-R-0014 | HQ-C-0003.v1 to HQ-C-0006.v1, HQ-C-0009.v1 | PRESERVE | Unchanged; “drag down” is used by Azumane against himself, i0027 | HQ-E-0044 |
+
+Propagation: HQ-CS-0014 to HQ-CS-0018, HQ-REL-0036 to HQ-REL-0038 and HQ-CD-0009 to HQ-CD-0013 follow the new wordings.
+
+### Disputes
+
+| ID | Question | Live explanations | Needed |
+|---|---|---|---|
+| HQ-D-0008 | What does Ukai mean by 非情 (“heartless”) at i0159? | Talent outweighs years of patience; the choice he must make; both | The choice of setter, or his own explanation |
+
+HQ-D-0001: i0031 is given to Nishinoya, i0051 to Azumane; i0095–i0096 open. HQ-D-0005: evidence on both sides, i0145, i0148, i0152, i0169–i0170. HQ-D-0007 is narrowed: at i0150 the open eyes look at the far court, and aim is not shown. HQ-D-0002, HQ-D-0003 and HQ-D-0006: no new evidence.
+
+### Forecasts
+
+Frozen on 2026-12-26 before any page of the volume and before its chapter titles were seen. General prior familiarity limits the credit of all five. Graded by the principal and checked by the reviewer; not an independent held-out test.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0006 | The missing member is an attacker whose absence concerns failure at the block, explained by what he could do for others | Injury, study or a disciplinary matter | Supported, i0027, i0034–i0035, i0076–i0083 |
+| HQ-F-0007 | Nishinoya sets a condition or keeps a distance tied to the missing member | He rejoins fully and simply teaches reception | Supported, i0013, i0040–i0041 |
+| HQ-F-0008 | The person telephoned is the shopkeeper, related to the retired coach, and refuses first | Another person; immediate consent | Supported, i0023–i0025, i0056–i0061 |
+| HQ-F-0009 | Sugawara sets for others where his knowledge of them, not his technique, counts against Kageyama | Skill settles the question, or it is not raised | Supported, i0106, i0122; his fear was not foreseen |
+| HQ-F-0010 | The decoy's role becomes a matter of dissatisfaction or comparison with an “ace” before Hinata accepts it | He stays content, or the topic does not come up | Supported, i0022, i0132–i0154 |

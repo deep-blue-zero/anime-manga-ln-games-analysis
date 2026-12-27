@@ -62,3 +62,26 @@ Witness HQ-WV-0002: identity VERIFIED, admission ADMITTED, all 203 images inspec
 | HQ-PG-0023 | i0200–i0203 | Colophon, spine and flaps with author's comment, inner cover | REVIEWED_MATERIAL | Paratext |
 
 Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.
+
+## Volume 03
+
+Arguments are in the [volume reading](../readings/HQ_COL_V03_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V03 unless marked V01 or V02.
+
+Witness HQ-WV-0003: identity VERIFIED, admission ADMITTED, all 203 images inspected on 2026-12-26 by three contexts, closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0024 | i0001–i0006 | Cover, notices, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0006 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring; i0004 calls Hinata a wing spiker, against the middle blocker of i0069, i0125 and i0191 |
+| HQ-PG-0025 | i0007–i0030 | Chapter 17 嵐 (“Storm”) | REVIEWED_MATERIAL | i0008 painted; i0030 profile of Nishinoya |
+| HQ-PG-0026 | i0031–i0050 | Chapter 18 〝エース〟と呼ばれるひと (“The One Called ‘Ace’”) | REVIEWED_MATERIAL | i0050 pencil strip |
+| HQ-PG-0027 | i0051–i0070 | Chapter 19 本音 (“What One Really Thinks”) | REVIEWED_MATERIAL | i0070 profiles of Takinoue and Uchizawa |
+| HQ-PG-0028 | i0071–i0094 | Chapter 20 〝守護神〟 (“‘Guardian Deity’”) | REVIEWED_MATERIAL | i0071 painted; i0090–i0091 one composition; i0094 profiles of Shimada and Mori |
+| HQ-PG-0029 | i0095–i0114 | Chapter 21 エースへのトス (“A Toss to the Ace”) | REVIEWED_MATERIAL | i0108–i0109 one composition; i0114 profile of Azumane |
+| HQ-PG-0030 | i0115–i0136 | Chapter 22 憧れ (“Admiration”) | REVIEWED_MATERIAL | i0115 painted; i0136 sketch of Tanaka |
+| HQ-PG-0031 | i0137–i0156 | Chapter 23 同じ1点 (“The Same One Point”) | REVIEWED_MATERIAL | i0148–i0149 one composition; i0156 profile of Ukai |
+| HQ-PG-0032 | i0157–i0176 | Chapter 24 チーム烏野、始動 (“Team Karasuno, Under Way”) | REVIEWED_MATERIAL | i0157 painted; i0172–i0173 one composition above separate panels; i0176 sketch |
+| HQ-PG-0033 | i0177–i0195 | Chapter 25 遭遇 (“Encounter”) | REVIEWED_MATERIAL | Story of the volume ends at i0195 |
+| HQ-PG-0034 | i0196–i0199 | Extra comic on the T-shirts | REVIEWED_MATERIAL | Turns a slip in the drawing into a joke; i0199 has the author's apology |
+| HQ-PG-0035 | i0200–i0203 | Colophon, spine and flaps with author's comment, inner cover | REVIEWED_MATERIAL | Paratext |
+
+Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.

@@ -88,3 +88,40 @@ Arguments are in the [volume reading](../readings/HQ_COL_V02_READING.md); sectio
 | HQ-VX-0012 | i0062, i0064 | Imagined black and orange uniforms, Hinata 10, Sawamura 1 | Status of V01 i0005–i0007 still open | 8 |
 
 No modality debt.
+
+## Volume 03
+
+Arguments are in the [volume reading](../readings/HQ_COL_V03_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V03 unless marked V01 or V02.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0012 | i0084→i0085 | A question asked between black gutters is answered on a white page of the present | Two moments a month apart read as one exchange | Two present panels stand between | 4.5, 7 |
+| HQ-VF-0013 | i0085 | Tinted panel of Hinata's hand set inside Azumane's sentence | Hinata's words become part of the answer | May only name what Azumane knew | 4.5 |
+| HQ-VF-0014 | i0089–i0093, i0095–i0097 | One save drawn twice; ball and hand across i0090–i0091 | First for Nishinoya and Azumane, then for the setter | Not two saves | 4.5, 7 |
+| HQ-VF-0015 | i0095→i0096, i0103→i0104, i0139→i0140, i0149→i0150, i0191→i0192 | Clause or decision completed after the turn | Suspense laid on one word | Serial habit; also used for farce, i0009→i0010 | 7 |
+| HQ-VF-0016 | i0148–i0149 | Three figures of Hinata, one tinted, in one movement | The reversal is seen as one act | The turn itself is not drawn; Kageyama's means of following it is open | 4.8 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0006 | i0031, i0086–i0087, i0092–i0093 | Untailed text repeated almost exactly, its end in a shouted balloon | Supports giving i0031 to Nishinoya | 4.5, 6 |
+| HQ-VR-0007 | i0095–i0096 | Untailed account of a hand and two centimetres | Voice open (HQ-D-0001) | 6 |
+| HQ-VR-0008 | i0083 | Thoughts printed against the spoken words | The reader alone has them | 4.4 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0008 | i0002, i0200 | Same statement on colouring as V01 and V02 | Pages not identified | 7 |
+| HQ-VC-0009 | i0069–i0165 | Yellow bibs for Karasuno's six, green for the neighbours with Azumane, Nishinoya and Sugawara | Error at i0146: Ennoshita in green | 7 |
+| HQ-VC-0010 | i0075–i0084 | Tournament ball yellow and blue, practice ball red, white and green | Also marks the passage into memory | 7 |
+| HQ-VC-0011 | i0108–i0109 | Gymnasium in one deep blue for the hit | Edition only | 7 |
+| HQ-VC-0012 | i0058, i0177–i0179, i0193 | Red for Nekoma beside Karasuno's black | School colour, functional | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0013 | i0031, i0051, i0076–i0084, i0100–i0101, i0177–i0178 | HQ-VX-0004, black gutters, for longer retrospects | None at i0048–i0049, i0102, i0131, i0153 | 7 |
+| HQ-VX-0014 | i0044–i0045, i0089, i0109, i0133, i0154 | HQ-VX-0003, wall and view: lost by Azumane, recalled by Hinata | Not a ground for Hinata's pledge | 4.2, 4.8 |
+| HQ-VX-0015 | i0021, i0045, i0085, i0090–i0096, i0130, i0154, i0178 | Hands as the place of what is known without words | Close views of hands are frequent in play anyway | 7 |
+| HQ-VX-0016 | i0081–i0083, i0100, i0173 | The mop: broken, talked over, mended with a sleeve (closes V02 i0180) | That it is the same mop is a strong inference | 4.9 |
+| HQ-VX-0017 | i0008, i0177–i0179 | HQ-VX-0005, crows, now paired with cats | Named by the characters themselves, i0039 | 4.10 |
+| HQ-VX-0018 | i0157, i0065, i0186, i0196–i0199 | Mottoes on shirts | Comic; one slip acknowledged by the author | 6 |
+
+No modality debt.

@@ -186,3 +186,88 @@ Other ties of volume 1: scoped no change.
 |---|---|---|---|---|
 | HQ-MC-0003 | Hinata, Kageyama | V01 channels, now with match under pressure, failure, shop and walk home | Home, classroom, calm talk about each other | NOT_ASSESSED for modelling |
 | HQ-MC-0004 | Sugawara, Tanaka, Sawamura | Speech, thought, private talk, conduct under pressure | Home, history of the missing members | NOT_ASSESSED for modelling |
+
+## Volume 03
+
+Arguments are in the [volume reading](../readings/HQ_COL_V03_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V03 unless marked V01 or V02.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-031 | 東峰旭 | あずまね あさひ i0026 | Azumane Asahi | i0026; “Asahi” from i0011 | Karasuno third-year, wing spiker, the ace |
+| HQ-SUB-032 | 烏養繋心 | うかい けいしん i0024, i0156 | Ukai Keishin | V02 i0057; i0024 | The shopkeeper HQ-SUB-029 and the person telephoned HQ-SUB-028; grandson of HQ-SUB-027; former player, 26 |
+| HQ-SUB-033 | 滝ノ上祐輔 | たきのうえ ゆうすけ i0070 | Takinoue Yūsuke | i0063; i0069 | Neighbourhood team, middle blocker; former Karasuno player |
+| HQ-SUB-034 | 内沢英紀 | うちざわ ひでのり i0070 | Uchizawa Hidenori | i0063; i0069 | Neighbourhood team, wing spiker |
+| HQ-SUB-035 | 嶋田誠 | しまだ まこと i0094 | Shimada Makoto | i0063; i0069 | Neighbourhood team, wing spiker; former Karasuno player |
+| HQ-SUB-036 | 森行成 | もり ゆきなり i0094 | Mori Yukinari | i0063; i0069 | Neighbourhood team, middle blocker, student; not HQ-SUB-011 |
+| HQ-SUB-037 | 猫又 | ねこまた i0058, i0177 | Nekomata | i0177; i0058 | Nekoma's old coach, returned |
+| HQ-SUB-038 | 孤爪研磨 | こづめ けんま i0189, i0194 | Kozume Kenma | i0175; i0189 | Nekoma second-year, setter |
+| HQ-SUB-039 | 黒尾鉄朗 | くろお てつろう i0195 | Kuroo Tetsurō | i0192; i0195 | Nekoma third-year, captain, middle blocker; “Kuro” at i0192 |
+
+Unnamed and left so: the Nekoma player of Ukai's memory (i0058), the boy in the shirt reading 一期一会 (“one meeting in a lifetime”) (i0176, i0197), the person called “Tattsan” on the telephone (i0060), Date's players 7 and 10 (i0076). The vice-principal, HQ-SUB-016, appears again (i0084).
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0014 | Azumane | Afraid to call i0078; no longer pictures success i0044; calls and scores i0105–i0109; knows that he does not fight alone i0107 | Not tested by a blocked ball that is lost; place conditional i0171 | STATE and RELATIONSHIP | 4.4, 4.5 |
+| HQ-CS-0015 | Nishinoya | Refuses to play without Azumane i0013, i0041; plays for the neighbours; welcomed back i0171 | Not shown withdrawing his condition | CONTEXT | 4.1, 4.2, 4.9 |
+| HQ-CS-0016 | Sugawara | Confesses fear and relief i0066–i0067; sets, and competes i0068 | Says that the fear continues | REVEALED, then CONDUCT | 4.3, 4.5 |
+| HQ-CS-0017 | Hinata | Ashamed of “decoy” i0022; envies the ace i0046, i0133; accepts and pledges the role i0154, i0169 | Whether he still wants to be the ace | KNOWLEDGE and STATE | 4.7–4.9 |
+| HQ-CS-0018 | Kageyama | Says that nobody wins alone i0042, i0047; names Hinata's envy i0140 | Pride unchanged i0145 | CONDUCT; how he learned it is not told | 4.2, 4.7 |
+| HQ-CS-0019 | Ukai | Refuses, then coaches i0025, i0061 | Only until the Nekoma match | ROLE | 4.3, 4.6 |
+| HQ-CS-0020 | Kenma | Plays without liking the game, because he would be missed i0190; thinks his team strong i0192 | One conversation | first evidence | 4.10 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0029 | Azumane → Nishinoya | Respects him, denied it in words, now relies on him as the man who stands behind him | i0083, i0085, i0107, i0111 | 4.4, 4.5 |
+| HQ-REL-0030 | Nishinoya → Azumane | Harsh in address; keeps his place empty; demands the wish, not the result | i0012–i0013, i0041, i0082, i0093 | 5.2 |
+| HQ-REL-0031 | Sugawara → Azumane | Feels guilty for having overused him; will not toss to one who does not wait; reads his call at once | i0027, i0034, i0068, i0102, i0105 | 4.5, 5.2 |
+| HQ-REL-0032 | Azumane → Sugawara | Knew that he felt responsible; now trusts his toss | i0083, i0107, i0111 | 4.5 |
+| HQ-REL-0033 | Sawamura → Azumane | Asks only whether he may still like volleyball; keeps Nishinoya's reason to himself | i0054, i0101, i0171 | 4.3 |
+| HQ-REL-0034 | Hinata → Azumane | Admires and envies him; promises to clear his way | i0046, i0131, i0168–i0169 | 4.7, 4.9 |
+| HQ-REL-0035 | Azumane → Hinata | Recognises his feeling for the ball; treats him as a rival | i0045, i0085, i0170 | 4.5, 4.9 |
+| HQ-REL-0036 | Hinata → Kageyama (updates 0016) | The toss comes wherever he is; resents his height, regrets shouting | i0120, i0140–i0141 | 5.3 |
+| HQ-REL-0037 | Kageyama → Hinata (updates 0017) | Reads his envy; stakes his own reputation on him; harsh as before | i0139–i0145, i0151–i0155 | 5.3 |
+| HQ-REL-0038 | Sugawara → Kageyama, and back (updates 0018, 0019) | Declared rivals, each wanting the other at full strength; Kageyama shouts for him to toss again | i0066–i0068, i0098–i0099, i0168 | 5.3 |
+| HQ-REL-0039 | Nishinoya → Hinata, and back | Teaches him; is called senior | i0014–i0023 | 4.1 |
+| HQ-REL-0040 | Takeda → Ukai, and back | Persists until he agrees; relies on his knowledge; is instructed and sometimes corrects | i0023–i0025, i0058–i0061, i0143 | 4.3, 4.7 |
+| HQ-REL-0041 | Hinata → Kenma, and back | Mild curiosity on both sides; Kenma very probably knows his school | i0188–i0193 | 4.10 |
+| HQ-REL-0042 | Kuroo → Kenma | Presents him as the organ the team cannot do without | i0194–i0195 | 4.10 |
+
+Tsukishima, Yamaguchi, Tanaka, Oikawa and Kindaichi: scoped no change in their ties.
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0019 | 呼ぶ (“to call”) | Call for the toss; be called ace | i0031, i0046, i0051, i0078, i0093, i0105 | 6 |
+| HQ-L-0020 | 待つ (“to wait”) | Azumane not waiting, then waiting for the toss | i0102, i0105 | 4.5 |
+| HQ-L-0021 | もう一回 (“once more”) / もう一本 (“one more ball”) | Asked by three people, wished by Azumane; his shout uses the second | i0031, i0068, i0085, i0093, i0099, i0105 | 6 |
+| HQ-L-0022 | 独り (“alone”, solitary) / 一人 (“one person”) | Azumane / Kageyama | i0042, i0047, i0107 | 4.5 |
+| HQ-L-0023 | 勝手に (“on your own account”) | What Nishinoya will not forgive | i0081–i0082 | 4.4 |
+| HQ-L-0024 | 羨ましい (“envious”) / 嫉妬 (“jealousy”) | Hinata's word / Kageyama's word | i0046, i0140 | 4.7 |
+| HQ-L-0025 | 信頼 (“trust”), extends HQ-L-0012 | Ukai of the third-years; Hinata of a team and its ace | i0122, i0131 | 4.6 |
+| HQ-L-0026 | 大黒柱のエース (“main pillar”) | Sugawara to Azumane; Kageyama to Hinata, who cannot be one | i0027, i0144 | 4.2, 4.7 |
+| HQ-L-0027 | ビビる (“to be scared”) | Azumane and Sugawara of themselves | i0044, i0067 | 4.3 |
+| HQ-L-0028 | 負けないからな (“I won't lose to you”) | Sugawara to Kageyama; Azumane to Hinata | i0068, i0170 | 4.9 |
+| HQ-L-0029 | Ruby against its base: 旭 (“Asahi”) read レフト (“left”), トス (“toss”) read そこ (“there”), 菅原 (“Sugawara”) read スガ (“Suga”) | Person as direction, toss as place, nickname over surname | i0098, i0102, i0104 | 4.5 |
+
+HQ-L-0010, HQ-L-0013 and HQ-L-0016 (居る, 足を引っ張る, 繋ぐ) continue: i0027, i0031, i0112, i0145, i0190.
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0007 | Nishinoya and Tanaka | Rest during practice, talk about the drill | The save has a prepared and modest history | i0060 |
+| HQ-O-0008 | Sawamura and Sugawara | Clearing up the broken mop | A rule for sharing the burden, stated without a match | i0100–i0101 |
+| HQ-O-0009 | Hinata, Tanaka, Nishinoya | Night in the camp building | Play among the boys; no conflict | i0184–i0186 |
+| HQ-O-0010 | Hinata and Kenma | Talk by the roadside | Kenma without team or opponent | i0188–i0193 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0005 | Azumane, Nishinoya, Sugawara | Speech, thought, quarrel, reconciliation in play | Home, ordinary friendship before March | NOT_ASSESSED for modelling |
+| HQ-MC-0006 | Hinata, Kageyama | Earlier channels, now with envy named and answered | Home, calm talk about each other | NOT_ASSESSED for modelling |

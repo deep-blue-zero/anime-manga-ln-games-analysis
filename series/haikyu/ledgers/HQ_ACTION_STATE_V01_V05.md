@@ -140,3 +140,69 @@ HQ-K-0003 to HQ-K-0005 and HQ-K-0008: scoped no change.
 | HQ-CD-0008 | Why does nobody stop the last hit? | Speed and precision; second attacker; Kindaichi's misjudgement | Contributory, unranked |
 
 HQ-CD-0002: scoped no change.
+
+## Volume 03
+
+Arguments are in the [volume reading](../readings/HQ_COL_V03_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V03 unless marked V01 or V02.
+
+### Action movements
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0021 | i0076–i0078 | March: Azumane blocked by Date's 7 and 10; Nishinoya saves a tipped ball; Azumane does not call; Sawamura calls and is blocked | Set and match lost, 15–25 in set 2 | First set not shown; whether Azumane would have scored | 4.4 |
+| HQ-A-0022 | i0079–i0084 | Quarrel in the equipment room and in the corridor | Mop and vase broken; Azumane stays away | Cause of the suspension not stated in so many words | 4.4 |
+| HQ-A-0023 | i0062–i0069 | A side is made up from four neighbours, Nishinoya, Azumane and Sugawara | Six and a libero against Karasuno's six | Azumane's change of clothes not shown | 4.3 |
+| HQ-A-0024 | i0072–i0073 | Sugawara to Takinoue, quick | Point | Meaning of the gesture to the eye | 4.5 |
+| HQ-A-0025 | i0086–i0093, i0095–i0097 | Mori's forearm pass to Azumane; three blockers; Nishinoya saves with one hand | Ball alive | One save drawn twice | 4.5 |
+| HQ-A-0026 | i0098–i0111 | Sugawara about to use Shimada; Azumane calls; high toss; hit through the block | 3–2 | Which hands the ball touches | 4.5 |
+| HQ-A-0027 | i0117–i0119 | Ennoshita's bad reception; Kageyama runs under it; Hinata hits | Point | Nishinoya was watching | 4.6 |
+| HQ-A-0028 | i0126–i0129 | Sign, flat toss, Azumane; Hinata touches the ball | 25–19 to the neighbours | How Hinata reached the place | 4.6 |
+| HQ-A-0029 | i0133–i0135 | Hinata lost in thought is hit in the face by a ball off Kageyama's hand | Game interrupted | None | 4.7 |
+| HQ-A-0030 | i0142–i0151 | Announced attack; run, plant, reversal; Hinata hits past three blockers | Shimada cannot hold it | How Kageyama knew the new direction | 4.8 |
+| HQ-A-0031 | i0159–i0165 | Shimada's serves; Sawamura receives; Hinata draws three; Tanaka unblocked; Nishinoya digs; Azumane scores | 25–18 to the neighbours | Two serve points not drawn; whether Hinata expected the ball | 4.9 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0011 | i0076–i0084 | March match, about one month before the practice game; quarrel after it; corridor the day after a missed practice | Stated |
+| HQ-T-0012 | i0007–i0061 | Nishinoya's return to the eve of the practice game, over several school days | High for the order |
+| HQ-T-0013 | i0062–i0173 | Practice game in one evening; the camp about a week later | High |
+| HQ-T-0014 | i0177–i0178, i0058–i0059 | The coaches' retrospect begins five years ago; Ukai's memory as a pupil lies seven or eight years back | Stated |
+| HQ-T-0015 | i0180–i0195 | Camp from 2 May; meeting with Kenma on 3 May; match with Nekoma on 6 May | Stated |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0016 | Update of HQ-K-0014: what happened in March and who was missing | Hinata and Kageyama, told by Sugawara in outline | To them: the quarrel over giving up, and what Azumane thought | i0034–i0035, i0083 |
+| HQ-K-0017 | Nishinoya refused to play so as not to prove Azumane dispensable | Sawamura | Azumane, so far as shown | i0041, i0054 |
+| HQ-K-0018 | Azumane can no longer picture breaking through | Hinata, Kageyama | His friends, so far as shown | i0044 |
+| HQ-K-0019 | Sugawara was afraid to toss and felt relief behind Kageyama | All present | None | i0066–i0067 |
+| HQ-K-0020 | Hinata envied the ace | All present | None | i0139–i0141 |
+| HQ-K-0021 | Ukai's trouble over the choice of setter | Takeda | The setters | i0159, i0168 |
+| HQ-K-0022 | Hinata belongs to Karasuno | Kenma, very probably | Hinata does not know Kenma's school | i0193 |
+| HQ-K-0023 | The last blocked ball in March was Sawamura's | Those on court | Mentioned by nobody in a scene shown | i0078 |
+
+HQ-K-0011 is updated for a new occasion only: Kageyama now names what Hinata feels (i0140).
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0009 | Karasuno, coaching | Ukai coaches until the match with Nekoma | His own consent; no appointment shown | i0061 |
+| HQ-G-0010 | Neighbourhood team | Adults who play for pleasure; lend and borrow players | Agreement among acquaintances | i0060–i0069 |
+| HQ-G-0011 | Libero | Defence specialist; may not spike, serve or block; replaces a player of the back row | Caption | i0017 |
+| HQ-G-0012 | Karasuno and Nekoma | Practice matches of former days, resumed | The two old coaches; now the advisers | i0038–i0039, i0177–i0178 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0009 | Why did Azumane not call in March? | Repeated blocks; expectation of failing again | His own account; high |
+| HQ-CD-0010 | What brings Azumane back on court? | His own wish; Hinata, Kageyama and Sawamura; shortage; Ukai's ignorant order | Contributory, unranked |
+| HQ-CD-0011 | Why does he call after the save? | The save itself; others' work remembered; knowledge that a block is not the end | Contributory; third moderate |
+| HQ-CD-0012 | Why does the second spike score? | A better toss; confidence; force at the hands | First is the visible difference; moderate |
+| HQ-CD-0013 | Why does Hinata's feint succeed? | Kageyama's toss; Hinata's plant and reversal; blockers fixed on him by the announcement | First two needed; third possible |
+
+HQ-CD-0002, HQ-CD-0005: scoped no change.
