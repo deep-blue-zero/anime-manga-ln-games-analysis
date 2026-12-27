@@ -14,7 +14,7 @@ macrp_protocol_version: "1.1"
 
 ## 1. Start here
 
-Start with the [2,926-entry concordance](LOC.md) and [Japanese wording and passage decisions](WORDS.md). The concordance measures retrieval and direct inspection separately. Reconciliation of the 1,907 independent proposals continues. Six evaluation packets remain sealed. No portrait or model has passed acceptance.
+The [first source reviews](#6-packets-and-receipts) cover all 32 independent records. Their 103 numbered exceptions and qualifications enter reconciliation before rule construction. Use [LOC](LOC.md) for direct coverage and [WORDS](WORDS.md) for passage checks. Six evaluation packets remain sealed. No portrait or model has passed acceptance.
 
 ```yaml
 macrp_run:
@@ -39,7 +39,7 @@ macrp_run:
     additional_subjects_selected_by_section_2: MACRP-R
   pass_state: active
   accepted_subjects: []
-  next_stage: Reconcile evidence and reviewer objections. Record occurrence, unique coverage, dependency and subject decisions.
+  next_stage: Resolve source review exceptions, integrate evidence and test adverse cases. Record occurrence, coverage, dependency and subject decisions.
   project_root: series/monogatari-series
   canonical_entrypoint: series/monogatari-series/V2 Analysis/CURRENT_STATE_AND_CORPUS_MAP.md
   run_record_path: series/monogatari-series/V2 Analysis/06 Archive and Manifests/MO27/RUN.md
@@ -52,8 +52,8 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/monogatari-series
   pull_request: https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1122
-  last_audited_head: 85e4e300ebfbef88b3d341098ea5d2584cadffbf
-  last_verified_checkpoint: evidence_register_and_wording_checked
+  last_audited_head: ad087760a9eb857ca67c08b733c70bead5df6074
+  last_verified_checkpoint: independent_source_reviews_preserved
 ```
 
 ## 2. Authorization and scope
@@ -186,6 +186,26 @@ Independent source review extends to every assignment group. Separate B contexts
 
 [LOC](LOC.md) fixes the principal's inspection snapshot at 73,627 distinct edition blocks. This number excludes independent readers and additional review after the table was made. Structural parsing and preview-only searches do not count toward it. [WORDS](WORDS.md) distinguishes wording, locators, turn attribution and consequences. The records use the original reading IDs. Neither file supplies final D23 or independent acceptance.
 
+### Source verification before integration
+
+Nine separate Reviewer A contexts received the original submissions and source routes. Each reviewed its assigned records in full. Each had exposure to at least the assignment, and often the receipt or findings, before source selection. These are independent checks of prior claims. No reviewer had the principal’s proposed corrections or sealed evaluations as inputs. See the individual declarations for order, familiarity, interrupted displays and verification limits. The principal read these returns and compared named exceptions with source and earlier checks. Their positions remain attributable to the reviewers pending integration.
+
+| Reviewer | Inputs | Whole blocks | Numbered notes | SHA-256 |
+|---|---|---:|---:|---|
+| [AV1](AV1.md) | VA01, VA08, VA14, T1, T2 | 2,318 | 11 | `d71f85cb8d8af5b3057ce71dbe3c9c1cfdccd1a6d361af8abe7c57acf3eb420e` |
+| [AV2](AV2.md) | VA20, VA24, VA28, VAS | 2,925 | 7 | `1381801ddbc19ec6e12d87e6c220965a01023b82ea4afd0a000a30f317368837` |
+| [AR1](AR1.md) | R1–R3 | 2,922 | 13 | `20df1f5bb28ea6bc606b7b1709028d7bfb25cbc1158930f09f02302329ae7465` |
+| [AR2](AR2.md) | R4–R6 | 2,608 | 14 | `ca60320e878a718864f12d812d3ce3af9bf97f2a213d7f30387627bb4b1bceaf` |
+| [AS1](AS1.md) | S1–S4 | 2,606 | 14 | `0c555990745fe2fdc502e34deb953f136de28f417bf54881b590ff4764239e87` |
+| [AS2](AS2.md) | S5–S7, J4 | 2,330 | 12 | `31ba269e30f1636bc6b459e355e609e8f1abb2a2c633602b936a5742fb7ede3e` |
+| [AJ](AJ.md) | J1–J3 | 2,193 | 5 | `52590a7a76052d98fb4f8ff242373c4e590b85c39228aa373823b787ea8d9c64` |
+| [AK1](AK1.md) | K1–K3 | 2,376 | 15 | `7c96b0b640b324db92060db8f1b984aaad470b10e7973033257ef051266375a9` |
+| [AK2](AK2.md) | K7–K9 | 3,388 | 12 | `a11c5354d0dfd906088de41b5ac47c83e9bd01a72d87d36ccf0a936cbd71098c` |
+
+The union across these nine registers is 16,520 distinct edition blocks. AV2 also checked V21 p007–015. Unions keep G and M separate for inspection and paired for occurrences. Repeated inspections do not multiply events or witnesses. The 103 notes include matters of exposure, transcription and interpretation. They are neither 103 additional baseline errors nor a denominator for accuracy.
+
+AV2-03 and AK1-01 identify explicit citation intervals that exceed VA28 and K2 credit. The omitted V29 blocks and V16 block 625 have separate evidence from the reviewers and principal. AK2-02 identifies 57 broad K8 scene ranges containing gaps. Retain only the inspected parts as K8 evidence. AR2-02 requires the explicit R6 initial list for phase attribution. AS2-11 distinguishes historical digest assertions from independent access to the old files. Remaining qualifications must travel with any reuse, including unresolved ones. Independent B searches continue. This tranche carries no acceptance judgment.
+
 ## 7–9. Occurrences, reconciliation and outputs
 
 Use the MO27 directory for run records, findings, coverage, review, errata and working candidates. Reconcile by fictional occurrence, including paired witnesses, flashbacks and re-presentations. Follow section 8.1 dispositions separately from PRESERVE, STRENGTHEN, REVISE, DOWNGRADE, REJECT and OPEN. TF records presentation, NR and CD attribute accounts, SI and IT mark inference and interpretation, UA preserves alternatives, RC dates a later correction and VJ requires a stated standard. No unsupported claim receives a fact label.
@@ -252,5 +272,9 @@ Reconciliation at 08:52 UTC brought in unrelated series work through c0762cd3adc
 - Early comparison inputs at 85e4e300ebfbef88b3d341098ea5d2584cadffbf passed author preflight and push identity checks. [Repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52085037425) passed 609 checks, none skipped.
 
 At 09:32 UTC the publication branch incorporated main through 5d26c91d482469471faeaf3159d2b61d08d7df84. Intervening changes concerned unrelated series. No remote check is assigned to the local merge f9cbe56966960677ec613f529f8fb68f1bdcc2d4.
+
+- Evidence register and wording review at ad087760a9eb857ca67c08b733c70bead5df6074 passed author preflight and push identity checks. [Repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52090256613) passed 609 checks, none skipped.
+
+At 09:57 UTC the branch incorporated main through a391583f6389e39f8408e322f90d0b32ba048198. The changes concerned discovery outputs for unrelated series. The local merge fb5e6d61d2e3181a3ab71ee0922d173c1a6285bf has no separate remote audit claim.
 
 Each publication SHA is recorded after observation. The principal verifies byte identity of independent returns, publication scope and the integrated working tree. A repository check does not supply literary acceptance.
