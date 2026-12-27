@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 16
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; canonical Specialists 06-15; targeted audiovisual and episode-specific motion evidence where those layers revise relationship interpretation; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, with E01–04 direct returns in LL4–9 and E11–12 returns in QR2–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; canonical Specialists 06-15; targeted audiovisual and episode-specific motion evidence where those layers revise relationship interpretation; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, with E01–04 direct returns in LL4–9 and E11–12 returns in QR2–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-R01
@@ -124,6 +124,8 @@ governing_artifacts:
 - V1_TO_V2_REVISION_LEDGER.md
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
 - 07_YANG_CHENG_ESOUL_POMELO_AND_INHERITED_HEROISM.md
@@ -139,8 +141,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-27
+revision: AV-2026-12-27F
 ---
 
 # Cross-Arc Relationships, Alliances, Mentorship, and Recognition
@@ -475,6 +477,8 @@ Neither statement settles law. Xiao Qiang is a child when Da Qiang enters A-Shen
 
 Chosen kinship gains weight through repeated conduct: naming, ordinary routine, defense, grief, correction, route-finding, return, and mutual protection. Little Johnny can tell Big Johnny that destructive conduct must stop without withdrawing family. Xinya's co-authorship becomes more legitimate when A-Hu's answer changes the offered role.
 
+Consider the relation Little Johnny can already take for granted when he scolds his son for eating the gift he meant for Big Johnny's grandmother. It takes a household to explain the offence. He can address the creature just as clearly when he has to tell him to stop destroying things. Even the means of helping him smile comes from home. Fingers that pressed real cheeks in one scene are an example offered across a gap in the other (E17 W750–782, E18 W229–295, [J4, J10](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md)).
+
 The relation therefore precedes classification without eliminating public-safety questions, consent, or the subject's own eventual account of the bond.
 
 ---
@@ -517,6 +521,8 @@ Making the other person's distress intelligible and answerable rather than merel
 
 Wang Yi is the clearest separation. He observes, tracks, and protects Nuonuo. He can kill for her and later shield the Johnnies. He does not thereby provide the ordinary presence or emotional answer Nuonuo lacked.
 
+Wang Yi putting a coat round Nuonuo offers a difficult intermediate case. She asks her father to stay and he is close enough for both hands to be working at her shoulders. He goes. His assurance in the woods can answer the viewer’s question about protection without having comforted her at all (E16 W996–1001 and W1075–1093, [G18](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md)).
+
 Luo Tong is almost the inverse. He offers recognizable paternal concern and institutional safety, yet his professional absence and outdated model of Luo Li prevent him from seeing the scale of her current competence. He apologizes and finds himself asking how she did it. How much else he has taken in is an open question (RL25).
 
 Little Johnny's fatherhood to Big Johnny is built from time and verbal relation as much as protection. A-Sheng supplies domestic care, grief teaching, and concealment from research capture. Xinya gives belonging before heroic utility.
@@ -545,9 +551,11 @@ In E13 he names the failure himself. She would like to take his admission as gro
 
 The reversal in E14 is expensive. Following Luo Li's example, Nuonuo has challenged a man with the power to get others to do what he wants. She has helped Luo Li beat him. She can now make a case for the girl to her father on the authority of a field test she questioned on the grounds that the tuning was unfinished. Listen for the one qualification. They **might** still be in danger. She has no such hesitation over whether Luo Li is a real hero (W528–547, W718, W1084–1119, W1227–1246, RL14, 17, 22–25).
 
+Listen to Nuonuo speak over Luo Tong's `但是我` (“but I…”) at dinner. Luo Tong and Luo Li can dispute the food and talk about all the time he hasn't spent with her. What Nuonuo envies for an instant is the very opportunity to have this argument. Then Luo Li envies Little Johnny, who can say how little of the life she imagines has actually been his (E16 W812–880, W957–964, E18 W1290–1298, G16–17, J17).
+
 Their later revisions also differ.
 
-Wang Yi protects and leaves an interpretable trace, approaching presence without forcing jurisdiction. Spoken accountability remains open.
+Wang Yi protects Nuonuo. The book in which he has kept track of her preferences falls from a fold of clothing. That accident of access has a chance to produce something his deliberate surveillance never could. She can learn what it has been like for him to try to know her. Spoken accountability remains open (E16 W1261–1346, G20–21).
 
 Luo Tong apologizes after Nuonuo's testimony, entrusts more scientific responsibility, and dies protecting Nuonuo. His death creates a posthumous inheritance problem rather than a living reconciliation.
 
@@ -996,6 +1004,8 @@ Silence can protect privacy. It can also force others to carry the entire burden
 Wang Yi's quiet begins as sensory refuge and information boundary. FOMO turns it into negative-space branding: composure, coolness, professionalism. Trust then makes the role harder to revise.
 
 Zhang Lan initially shares quiet compatibility. Her needs change. Wang Yi's silence cannot answer the changed relation.
+
+The minimal request for a nod meets a rush of family imagery. The effort at sound follows the door. Later two dips do get taken for answers. One permits Luo Li to claim vindication. The second lets Luo Tong go on to a question about affection. The first leaves the extent of Wang Yi’s admission unclear and the second concerns his being single. The viewer can hear an answer to the question of love. Luo Tong's advice goes on as if he cannot (E15 G8, E16 G15, E18 J16).
 
 Nuonuo experiences an absent father whose motives must be reconstructed from surveillance, protection, and traces. Little Johnny's talkativeness functions as a foil because it exposes how much relational meaning depends on interpretable standing.
 
