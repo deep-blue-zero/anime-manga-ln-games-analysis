@@ -5,13 +5,13 @@ artifact_type: execution_admission_audit
 series: "Shuukura / 週に一度クラスメイトを買う話"
 series_id: shuukura
 generation: SHUUKURA_V2
-version: "1.69"
+version: "1.70"
 status: active_provisional
 scope: "Verified foundation, bounded source admission, exposure limits and atomic recovery"
-source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0037 through complete accepted introduction, with method 0.3 from E0037. E0038 next after publication clearance. V1 and later releases excluded."
+source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0038 through complete accepted introduction, with method 0.3 from E0037. E0039 next after publication clearance. V1 and later releases excluded."
 canonical_home: series/shuukura/08 Audits and Handoffs/SHUUKURA_V2_RUN_ADMISSION_AND_CHECKPOINT.md
 created: "2026-10-17"
-review_status: E0037_ACCEPTED_LN_PRIMARY_NEXT_E0038_AFTER_PUBLICATION
+review_status: E0038_ACCEPTED_LN_PRIMARY_NEXT_E0039_AFTER_PUBLICATION
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -19,6 +19,16 @@ do_not_use_as_literary_evidence: true
 ---
 
 # Run admission and checkpoint
+
+## E0038 endpoint
+
+This entry supersedes earlier next-step instructions through the complete [E0038 introduction](SHUUKURA_V2_KAK_JP_E0038_TRANSACTION_AUDIT.md). On 27 December 2026 UTC [E0037](SHUUKURA_V2_KAK_JP_E0037_TRANSACTION_AUDIT.md) at `844342df1a77e7f680cf8ac092a8166a80981ed1` passed remote readback and [the exact push audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52067180627), including 609 tests with no failures, errors or skips. Entry for E0038 used `c851798eb10a58e07b84a573fd247d8ee5ff53ba` after incorporating main `a159592bc7c1ff1e21e91b83a96cc7cbd9dbd258` with identical series inputs. PR 1129 retains an owner-controlled merge hold. It confers no release authority.
+
+The [reading](../03%20Web%20and%20Supplemental%20Readings/SHUUKURA_V2_KAK_JP_E0038_DEEP_READING.md) ends with a kick to Sendai’s shoulder after she moves to the floor. A question presupposes familiarity. The next instruction, a reply, any lasting marks and the freeing of her hands remain open. Sendai’s own account, Miyagi through Sendai and their latest exchange reach E0038. Miyagi’s private account and her view of Sendai remain at E0037, as do her observations of Maika, Ami and Ibaraki. Do not backdate the new evidence into the preceding visit.
+
+- [Coverage](../00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY.md#edition-comparison-and-accounting) includes 10 LN volumes, 23 supplements, 36 earlier full web readings and two mixed episodes. I1 65/458, with the five additions 70/463, combined 71/464. At ordinal 65 the complete title and 212 web positions correspond to the opening of LN02 chapter 2 through L123, with three independent web paragraphs. The 132 text positions comprise 96 directly treated and 36 with bounded LN reuse. No additional unit credit for the novel.
+- The [four ledgers](../04%20Longitudinal%20Ledgers/SHUUKURA_CHARACTER_STATE_AND_READINESS_LEDGER_CONTINUATION_01.md#e0038-cumulative-revision-162) at 1.62 retain eleven physical parts, 314 claim IDs and 1,261 distinct versions in 1,768 rows, 2,352 proposition IDs and 3,022 versions in as many rows, and 206 rule IDs and 541 version pairs in 560 rows with 19 repeats. Five new local records create no standing terms. M0.13 and S0.14 remain draft, noncurrent, UNTESTED, with 18 historical forecasts, 13 attempts and zero validated domains. No retrospective tests.
+- The next candidate is KAK-JP-E0039, I1 ordinal 66. First verify the complete introducing commit, exact current remote, trusted push audit, any housekeeping child, series changes and live PR and hold scope. After clearance, freeze entry and separate assignments before the original title and episode. Apply method 0.3 in order. The 393 remaining Kakuyomu episodes, 0/290 Narō correspondence, 51 gap identities with 47 unresolved and 27 overlapping discovery duties remain separate. No change to G3–G7, pending portraits, V1 quarantine, source boundary or owner release authority.
 
 ## E0037 recovery and endpoint
 
