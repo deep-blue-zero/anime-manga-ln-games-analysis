@@ -225,9 +225,9 @@ character_evaluation:
     - example:alice@original-light-novels
 ```
 
-- **Default.** For a subject the tag does not cover, `sequential_execution.run_state` in the same entrypoint decides. An active, blocked or interrupted run holds. A completed or undeclared run does not. An ordinary reading run therefore needs no tag, and its characters are released when the run records its completion.
-- **When to set `HOLD`.** Use it for work that the run state does not show and that will revise existing character files, such as a reread, an audit or a multi-agent character pass. The agents read only `main`. If the work lives on an unmerged branch, land the tag on `main` first.
-- **When to set `OPEN`.** Use it when a run is unfinished on paper but the evidence for these characters is settled, for example a run that is idle until the next volume. `release_when` is then unnecessary.
+- **Default.** For a subject the tag does not cover, the work declared in the same entrypoint decides: a reading run (`sequential_execution.run_state`) or a multi-agent character pass (`macrp_run.pass_state`). Either one holds while it is active, blocked or interrupted. Completed or undeclared work does not hold. Ordinary runs and passes therefore need no tag, and their characters are released when the entrypoint records completion.
+- **When to set `HOLD`.** Use it for work that neither state shows and that will revise existing character files, such as an audit, or a revision after a completed run. The agents read only `main`. If the work lives on an unmerged branch, land the tag on `main` first.
+- **When to set `OPEN`.** Use it when a run is unfinished on paper but the evidence for these characters is settled, for example a run that is idle until the next volume, or characters already accepted in a pass that is still blocked on others. `release_when` is then unnecessary.
 - **Who sets it.** The project's analysis author or the owner. The scoring agents never change it.
 - **Errors.** A malformed tag holds the whole project, and both queues report it as `MALFORMED_TAG`.
 

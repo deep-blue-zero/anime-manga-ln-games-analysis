@@ -42,6 +42,17 @@ class EvaluationHoldTests(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertEqual(holds(text), {})
 
+    def test_an_unfinished_character_pass_holds_until_it_completes(self) -> None:
+        macrp = "```yaml\nmacrp_run:\n  run_id: X\n  pass_state: {}\n```\n"
+        for state in ("active", "blocked", "interrupted_pending_recovery"):
+            with self.subTest(state=state):
+                found = holds(RUN.format("completed") + macrp.format(state))
+                self.assertEqual(found[ALICE], [{"project": "series/example", "source": "RUN_STATE",
+                                                 "reason": f"macrp_run.pass_state is {state}"}])
+        self.assertEqual(holds(RUN.format("completed") + macrp.format("completed")), {})
+        self.assertEqual(len(holds(RUN.format("active") + macrp.format("active"))[ALICE]), 2)
+        self.assertEqual(holds(macrp.format("active") + OPEN.format("")), {})
+
     def test_a_paused_run_kept_as_history_never_holds(self) -> None:
         past = RUN.format("interrupted_pending_recovery").replace("sequential_execution", "historical_pause")
         self.assertEqual(holds(RUN.format("completed") + past), {})

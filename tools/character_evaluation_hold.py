@@ -5,8 +5,10 @@ The reconstruction evaluator and the PACTRIH assessor both bind a judgment to
 evidence bytes, so evidence that a project is still writing costs a
 reassessment each time it changes. A project asks both agents to wait with a
 ``character_evaluation`` block in its canonical entrypoint. Without a block
-that covers a subject, the entrypoint's ``sequential_execution.run_state``
-decides. Paused or historical runs kept under another key have no effect.
+that covers a subject, the work the entrypoint declares decides: an unfinished
+reading run (``sequential_execution.run_state``) or multi-agent character pass
+(``macrp_run.pass_state``) holds. Historical runs kept under another key have
+no effect.
 
 A hold never affects discovery. A malformed tag or an unreadable run state
 holds, so that a typing error cannot release unfinished evidence, and the
@@ -29,7 +31,9 @@ PROJECT_REGISTRIES = (("series/registry.json", "series"), ("studies/registry.jso
 _FENCED_YAML = re.compile(r"(?ms)^```ya?ml[ \t]*\n(.*?)^```[ \t]*$")
 _FRONT_MATTER = re.compile(r"(?s)\A---\n(.*?\n)---(?:\n|\Z)")
 _TAG_LINE = re.compile(rf"(?m)^{TAG}[ \t]*:")
-_RUN_LINE = re.compile(r"(?m)^sequential_execution[ \t]*:")
+# Entrypoint sections that say whether work which revises the evidence is unfinished.
+RUN_KEYS = (("sequential_execution", "run_state"), ("macrp_run", "pass_state"))
+_RUN_LINE = re.compile(r"(?m)^(?:" + "|".join(section for section, _ in RUN_KEYS) + r")[ \t]*:")
 # Projects qualify the continuation policy's values, as in ``active_after_E0040``.
 _UNFINISHED_RUN = re.compile(r"active|blocked|interrupted", re.IGNORECASE)
 
@@ -54,7 +58,7 @@ def _tag_error(value: Any) -> str | None:
 
 
 def read_declarations(data: bytes, path: str) -> tuple[Mapping[str, Any] | None, list[dict[str, Any]]]:
-    """Return an entrypoint's tag, if any, and the holds its run state implies.
+    """Return an entrypoint's tag, if any, and the holds its run states imply.
 
     A tag that cannot be used becomes a project-wide ``MALFORMED_TAG`` hold.
     """
@@ -80,10 +84,11 @@ def read_declarations(data: bytes, path: str) -> tuple[Mapping[str, Any] | None,
             continue
         if TAG in loaded:
             tags.append(loaded[TAG])
-        run = loaded.get("sequential_execution")
-        state = run.get("run_state") if isinstance(run, Mapping) else None
-        if isinstance(state, str) and _UNFINISHED_RUN.match(state):
-            unfinished.append({"source": "RUN_STATE", "reason": f"sequential_execution.run_state is {state}"})
+        for section, key in RUN_KEYS:
+            run = loaded.get(section)
+            state = run.get(key) if isinstance(run, Mapping) else None
+            if isinstance(state, str) and _UNFINISHED_RUN.match(state):
+                unfinished.append({"source": "RUN_STATE", "reason": f"{section}.{key} is {state}"})
     if len(tags) > 1:
         problems.append(f"{len(tags)} {TAG} blocks; an entrypoint declares at most one")
     elif tags and (error := _tag_error(tags[0])):
