@@ -46,6 +46,7 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v13`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 13.; continuity `japanese-light-novels`
   - `v14`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 14.; continuity `japanese-light-novels`
   - `v15`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 15.; continuity `japanese-light-novels`
+  - `v16`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 16.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`v01-claim-ledger` — Disclosure and claim ledger: knowledge rows, claims and forecasts on him through Volume 09, with the errata](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0001 with its updates through V09, directed ties, command chains and qualification row OVL-MQ-0001](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
@@ -64,6 +65,7 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - [`v13-deep-reading` — V13 deep reading: managerial improvisation, Neia's revival and unresolved culpability (sections C, E, H)](../../series/overlord/readings/OVL_V13_DEEP_READING.md)
   - [`v14-deep-reading` — V14 deep reading: trial of Hilma, escalation, Zanac parley and the fall of the capital (sections B, C, E, G)](../../series/overlord/readings/OVL_V14_DEEP_READING.md)
   - [`v15-deep-reading` — V15 deep reading: paid leave, the Elf captives, the sea of trees and the Dark Elf village (sections B, C, E)](../../series/overlord/readings/OVL_V15_DEEP_READING.md)
+  - [`v16-deep-reading` — V16 deep reading: village bluffing and mentorship, humanity set against rulership, the duel with Decem and the Slane annihilation order (sections B, C, E, G)](../../series/overlord/readings/OVL_V16_DEEP_READING.md)
 
 <a id="albedo"></a>
 
@@ -94,6 +96,7 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v13`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 13; a smaller role.; continuity `japanese-light-novels`
   - `v14`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 14.; continuity `japanese-light-novels`
   - `v15`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 15.; continuity `japanese-light-novels`
+  - `v16`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 16: the short Epilogue viewpoint.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`v01-claim-ledger` — Disclosure and claim ledger: claims on her through Volume 09, with the errata](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0002 with its updates through V09, directed ties and command chains](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
@@ -108,6 +111,7 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - [`v13-deep-reading` — V13 deep reading: log house clash with Demiurge and rule of annexed territory (sections B, H)](../../series/overlord/readings/OVL_V13_DEEP_READING.md)
   - [`v14-deep-reading` — V14 deep reading: private factional planning, the war declaration and the Powered Suit ambush (sections B, E)](../../series/overlord/readings/OVL_V14_DEEP_READING.md)
   - [`v15-deep-reading` — V15 deep reading: the paid-leave audience and her own viewpoint on it (sections B, E)](../../series/overlord/readings/OVL_V15_DEEP_READING.md)
+  - [`v16-deep-reading` — V16 deep reading: the Epilogue viewpoint, the unprompted prostration and improvised cover, and the war order she receives (sections B, D, E)](../../series/overlord/readings/OVL_V16_DEEP_READING.md)
 
 <a id="arche-eeb-rile-furt"></a>
 
@@ -149,19 +153,21 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
 - Series: `overlord`
 - Continuity: `japanese-light-novels`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `v11`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 11.; continuity `japanese-light-novels`
   - `v14`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 14.; continuity `japanese-light-novels`
   - `v15`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 15.; continuity `japanese-light-novels`
+  - `v16`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 16.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`claim-ledger` — Claim ledger: V11 OVL-DK-0116, OVL-DK-0123, OVL-CLM-0146; V15 OVL-DK-0180 to 0182](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`command-world-ledger` — Command and world ledger: OVL-CHR-0004 with its V11 updates and qualification row OVL-MQ-0006](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v11-deep-reading` — V11 deep reading: first sustained solo viewpoint, mentoring Shalltear, devotion to her creator and the operation against the Quagoa (sections C, H)](../../series/overlord/readings/OVL_V11_DEEP_READING.md)
   - [`v14-deep-reading` — V14 deep reading: viewpoint in the assault on the capital (sections B, E)](../../series/overlord/readings/OVL_V14_DEEP_READING.md)
   - [`v15-deep-reading` — V15 deep reading: 6th Floor inspection and her viewpoint in the Dark Elf village (sections B, C, E)](../../series/overlord/readings/OVL_V15_DEEP_READING.md)
+  - [`v16-deep-reading` — V16 deep reading: village playmates, register slips and deadpan lethality, and the Decem confrontation (sections B, C, E, G)](../../series/overlord/readings/OVL_V16_DEEP_READING.md)
 
 <a id="brain-unglaus"></a>
 
@@ -272,6 +278,36 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - [`v01-claim-ledger` — Disclosure and claim ledger: claims touching her in Volume 04, including OVL-CLM-0049](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0054 with its later updates, directed ties, command chains and qualification row OVL-MQ-0028](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v04-deep-reading` — V04 deep reading: famine trauma, survival ethic, battle support and the coerced spy pact (sections C, D, G, H)](../../series/overlord/readings/OVL_V04_DEEP_READING.md)
+
+<a id="decem-hougan"></a>
+
+### Decem Hougan
+
+- Entity ID: `overlord:decem-hougan`
+- Entity aliases:
+  - Elf King (en, SPELLING, ambiguous) — Project designation; the only one before the V15 naming.
+  - Decem Hougan (en, TRANSLITERATION) — Project transliteration of the katakana; no English publisher spelling was checked.
+  - デケム・ホウガン (ja, ORIGINAL_SCRIPT) — Printed in katakana at V15 S15 P0162 (V15 reading, section I). Name evidence: project ledger OVL-CHR-0159.
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `overlord:decem-hougan@japanese-light-novels`
+- Series: `overlord`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v11`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 11: the intermission, where he is unnamed.; continuity `japanese-light-novels`
+  - `v15`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 15.; continuity `japanese-light-novels`
+  - `v16`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 16.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`claim-ledger` — Disclosure and claim ledger: OVL-CLM-0180 and OVL-CLM-0191 on his autocracy, lineage and collapse](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
+  - [`command-world-ledger` — Command and world ledger: OVL-CHR-0159 with its updates, directed ties and monograph queue row OVL-MQ-0084](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v11-deep-reading` — V11 deep reading: the then-unnamed Elf King's intermission viewpoint, register and eugenic designs (sections B, E)](../../series/overlord/readings/OVL_V11_DEEP_READING.md)
+  - [`v15-deep-reading` — V15 deep reading: his court, his daughter's death, Shuen's pursuit and solipsistic reading of a suicide (sections B, C)](../../series/overlord/readings/OVL_V15_DEEP_READING.md)
+  - [`v16-deep-reading` — V16 deep reading: the duel with Ainz, his flight and death at Zesshi's hands, and register fracture (sections B, C, E)](../../series/overlord/readings/OVL_V16_DEEP_READING.md)
 
 <a id="demiurge"></a>
 
@@ -571,19 +607,21 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
 - Series: `overlord`
 - Continuity: `japanese-light-novels`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `v08`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 08.; continuity `japanese-light-novels`
   - `v14`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 14.; continuity `japanese-light-novels`
   - `v15`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 15.; continuity `japanese-light-novels`
+  - `v16`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 16: no solo viewpoint; seen chiefly in shared scenes and through Zesshi.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`claim-ledger` — Claim ledger: V08 OVL-CLM-0105; V14 OVL-CLM-0173; V15 OVL-DK-0183](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`command-world-ledger` — Command and world ledger: OVL-CHR-0005 with its updates and qualification row OVL-MQ-0007](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v08-deep-reading` — V08 deep reading: childlike routine, field competence and abrupt dropping of feeling about Demiurge's captives (sections C, D, G, H)](../../series/overlord/readings/OVL_V08_DEEP_READING.md)
   - [`v14-deep-reading` — V14 deep reading: viewpoint in the destruction of the capital (sections B, E)](../../series/overlord/readings/OVL_V14_DEEP_READING.md)
   - [`v15-deep-reading` — V15 deep reading: the journey with Ainz, the Red Ogre plan and dropping the disguise (sections B, E)](../../series/overlord/readings/OVL_V15_DEEP_READING.md)
+  - [`v16-deep-reading` — V16 deep reading: indifference to the playmates' doomed parents, polite lethality and the win over Zesshi (sections B, C, E); no solo viewpoint in this volume](../../series/overlord/readings/OVL_V16_DEEP_READING.md)
 
 <a id="marquis-raeven"></a>
 
@@ -958,7 +996,8 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
 - Entity ID: `overlord:zesshi`
 - Entity aliases:
   - Zesshi (en, TRANSLITERATION) — Project transliteration of the verified ruby ぜつし; no personal name is claimed and no English publisher spelling was checked.
-  - 絶死絶命 (ja, ORIGINAL_SCRIPT) — Epithet used for her; only 絶死 has a verified reading, ぜつし (V15 reading, section I). Name evidence: project ledger OVL-CHR-0064.
+  - Zesshi Zetsumei (en, TRANSLITERATION) — Project transliteration of the V16 full ruby ぜつしぜつめい; no English publisher spelling was checked.
+  - 絶死絶命 (ja, ORIGINAL_SCRIPT) — Epithet used for her. V15 rubies only 絶死 (ぜつし); V16 S15 P0053 rubies the full ぜつしぜつめい (V16 reading, section I). Name evidence: project ledger OVL-CHR-0064.
 
 #### Subject: Japanese light novels
 
@@ -966,12 +1005,14 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
 - Series: `overlord`
 - Continuity: `japanese-light-novels`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `v15`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 15.; continuity `japanese-light-novels`
+  - `v16`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 16.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`claim-ledger` — Disclosure and claim ledger: OVL-CLM-0183 on her childhood trauma and conduct toward the Eleventh Seat](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`command-world-ledger` — Command and world ledger: OVL-CHR-0064 with its volume updates and monograph queue watch](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v15-deep-reading` — V15 deep reading: abuse recalled in a lucid dream and the waking scene before deployment (sections B, C, E)](../../series/overlord/readings/OVL_V15_DEEP_READING.md)
+  - [`v16-deep-reading` — V16 deep reading: confessional to Valerian, patricide of Decem and the duel with Mare (sections B, C, E, G)](../../series/overlord/readings/OVL_V16_DEEP_READING.md)
