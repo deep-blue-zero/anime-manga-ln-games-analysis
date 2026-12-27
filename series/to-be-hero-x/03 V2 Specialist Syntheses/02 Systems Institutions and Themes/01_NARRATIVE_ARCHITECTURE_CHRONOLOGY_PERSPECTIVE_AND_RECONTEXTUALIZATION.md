@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 1
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 chronology, public-narrative, formal, personhood, institution, and claim authorities; canonical Phase-3 Specialists 06-16; motion audits and targeted audiovisual evidence where sequence or continuity matters, including E11–12 WEB QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 chronology, public-narrative, formal, personhood, institution, and claim authorities; canonical Phase-3 Specialists 06-16; motion audits and targeted audiovisual evidence where sequence or continuity matters, including E11–12 WEB QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-C01
@@ -86,6 +86,9 @@ governing_artifacts:
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
 - TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md
 - TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md
 supporting_specialists:
@@ -104,8 +107,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-27
+revision: AV-2026-12-27G
 ---
 
 # Narrative Architecture, Chronology, Perspective, and Recontextualization
@@ -197,7 +200,7 @@ The viewer first meets Lin while he is being forced into another man's public id
 
 The viewer first encounters God Eye as someone exposing a genuine fraud. The episode then shows that accurate exposure can still seize authorship from the person whose identity is at stake. The truth of the facts does not settle the ethics of disclosure.
 
-The viewer first sees Ghostblade's 175th mission through professional silence and target abstraction. E17 later restores the biography that the assassin's code excluded. The audience experiences how easily a completed mission becomes morally manageable when the target is not allowed to appear as father, caregiver, and relational center.
+The viewer first sees Ghostblade's 175th mission through A-Sheng’s broken appeal, Wang Yi’s assured account and a file accusing A-Sheng of disclosure. E17 later restores the biography that the assassin's code excluded. The audience experiences how easily a completed mission becomes morally manageable when the target is not allowed to appear as father, caregiver, and relational center.
 
 The viewer first sees Liang confront a corrupted Smile through a public emergency frame. Later and adjacent evidence restores the provocation, the Fear injection, the damage-return rule, the family wound, and the causal participation of multiple agents. Liang really stops a danger. The visible hero story is still ethically incomplete.
 
@@ -340,7 +343,9 @@ E13-E14 introduce the watcher, Glimmer Lab, and the current crisis largely throu
 
 The second perspective does not reveal that the first was false. It changes what the same movements mean.
 
-- Surveillance that looked like unknown threat becomes paternal observation without participation.
+At the end of E15 Wang Yi interrupts. A hand on Yan Mo's shoulder takes the offer away from him before he has had time to make it. At the beginning of the next expedition account some of the very same sound joins the constraint on personnel almost directly to acceptance. Without that hand there would still be good grounds to call Wang Yi discreet. There would be much less reason to credit him with volunteering (E15 W1355–1376, E16 W198–215, [G12](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md)).
+
+- Wang Yi is one watcher and the probable caller. The shape at E15 W899.458 may already belong to the rabbit suit. Leave the question of additional watchers open (G9–11).
 - The notebook becomes a trace that differs from hidden watching because it can be encountered and interpreted.
 - Ghostblade's silence shifts from cool professional image to childhood refuge, marketable persona, ethical non-knowledge, failed family communication, and eventually bounded refusal.
 - The expedition is both legitimate research and an environment that creates assassination opportunities.
@@ -353,11 +358,11 @@ This repeated-event form is not a contest among equally incompatible memories. I
 
 ## 11. E17-E18: kinship before classification
 
-A-Sheng's death is first presented as a completed mission. E17 then travels backward and outward to reveal the household that the mission destroyed.
+E15 supplied the plea, the name, the number of the assignment and the accusation. E17 delays the revelation of who is in the case. The choice of a parent follows, the naming of a child, the attempt to get him to do chores. Then Little Johnny, full of suspicions, puts his hand on the face Wang Yi held still (E15 W69–94 and W328–331, E17 W359–481 and W1199–1201, G1, G5, [J3–4, J7](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md)).
 
 The episode gives Big Johnny ordinary family life before giving institutions a stable scientific category for him. Little Johnny calls him son before species, legality, mechanics, or public safety are resolved. The village later encounters real danger, but the earlier domestic chronology prevents danger from becoming the whole ontology.
 
-E18 returns to the transformed body and public response. Vortex's rank-one force fails. Little Johnny reaches Big Johnny through shared family grief. The public immediately translates the relation into a possible summoning or control ability, and FOMO converts the event into a career route.
+Vortex can stop the falling stones. His attempt to make Big Johnny disappear leaves him facing the creature again. Little Johnny reaches Big Johnny with a lesson in grief that sounds in two voices. On the news, viewers have to infer the nature of the victory from an excerpt that leaves out the lesson. They have a potential summoner on their hands. The boy has found a route back to the man who may know something about his father's death (J8–12).
 
 The sequence demonstrates a recurring narrative movement:
 
@@ -368,15 +373,17 @@ The sequence demonstrates a recurring narrative movement:
 
 The public account is not wholly fabricated. Little Johnny does de-escalate Big Johnny. The error is to make a relational history disappear into a power label.
 
+The two tellings of the telephone call test the spectator’s readiness to supply an explanation. The walk to the door and the acknowledgment come before the audience hears what Micky has to tell the official. When the office comes into view, pieces of the very same speech have been spaced differently. To fill in the earlier pause with all the later words would give Luo Tong a quite unwarranted chance to overhear them (E18 W664–696 and W896–944, J14).
+
 ---
 
 ## 12. E19-E20: convergence without homogenization
 
 E19 and E20 draw multiple arcs into the same causal zone: Queen and Qīng, Ghostblade and the Johnnies, Luo Li and Luo Tong, Yan Mo, the research team, Original Nice, and the ruins.
 
-Crosscutting makes simultaneous or adjacent pressures comparable without proving identical mechanisms. Luo Li and Big Johnny enter formally parallel rage escalations, but the source does not establish one shared transformation equation. Queen and Qīng later provide differentiated containment and restoration rather than one singular rescue.
+Crosscutting makes simultaneous or adjacent pressures comparable without proving identical mechanisms. Luo Li and Big Johnny enter formally parallel rage escalations, but the source does not establish one shared transformation equation. Queen's restraint of the fighters overlaps Qīng's search and work of shelter (R22–23).
 
-E20's credits extend the convergence across time. The sequence includes mourning, hospital care, career withdrawal, public reassurance, merchandise, ranking changes, tournament delay, X continuity, and hidden conspiracy. These images do not occur on one uninterrupted evening.
+E20's credits extend the convergence across time. The sequence includes mourning, hospital care, withdrawal from MG, public reassurance, merchandise, ranking changes, a report of suspension, X continuity, and hidden conspiracy. These images do not occur on one uninterrupted evening.
 
 The formal achievement is that the season can produce system-level consequence without erasing local histories. Each arc enters the shared crisis with different wounds, institutions, bodies, and relations. Convergence means causal contact, not thematic identity.
 
@@ -482,7 +489,7 @@ A late disclosure can be compatible with earlier evidence, can narrow an earlier
 
 The principal late revelations generally operate through omitted context:
 
-- E15 gives A-Sheng as mission 175; E17 restores the family biography.
+- E15 gives A-Sheng as mission 175 under a charge of disclosure. E17 restores the family biography.
 - E11 gives a mysterious X; E21-E24 reveal the private worker, friendship, power, and political conflict.
 - E01 gives Nice's death and an unnamed prior incident; E21-E23 restore the pre-E01 causal chain.
 - public history gives Demon King Zero; E24 restores Zero as first hero without denying the tyranny.
@@ -510,7 +517,7 @@ Representative cases include:
 | E-Soul is a brand contested by two bearers | acting, equipment, testimony, death, institutional pressure, and historical role | inheritance becomes covenant rather than essence |
 | Lucky Cyan is sacred luck or dangerous jinx | childhood play, exploitation, Luo, crash testimony, and public rumor | utility and personhood are separated |
 | Ghostblade is silent lethal mastery | sensory refuge, market capture, non-knowledge, failed family communication | professional image becomes morally and relationally ambivalent |
-| Big Johnny is monster/summon/research object | ordinary family life and reciprocal protection | danger remains; category ceases to exhaust personhood |
+| hero duo, father and son | household, reciprocal protection, public speculation about summoning and research interest | danger persists alongside an obligation to recognize kinship |
 | Dragon Boy defeated a Fear monster | provocation, Fear injection, damage return, family wound, public crop | protection remains real; heroic legitimacy becomes contested |
 | A-Hu saved the neighborhood alone | distributed neighborhood action and anonymous X | rank rests on protective misattribution |
 | Demon King Zero was external evil | first hero made god through Trust | institutional origin myth becomes selective causal falsification |
@@ -683,7 +690,7 @@ The formal ledger identifies several high-pressure examples:
 
 - public anniversary spectacle against ordinary rescue;
 - Luo Li and Big Johnny's parallel rage;
-- Queen's containment alongside Qīng’s restoration;
+- Queen's containment alongside Qīng's search and shelter,
 - the E20 social-afterlife montage;
 - the E24 domino sequence.
 
@@ -800,7 +807,7 @@ The episode therefore begins and ends by refusing clean boundaries between spect
 
 E20 uses credits as a bridge through the social afterlife of catastrophe.
 
-The sequence includes mourning, hospital care, platform capture, career withdrawal, public reassurance, merchandise, ranking movement, tournament suspension, X continuity, and hidden plotting. These are not one uninterrupted temporal block.
+The sequence includes mourning, hospital care, platform capture, withdrawal from MG, public reassurance, merchandise, ranking movement, tournament suspension, X continuity, and hidden plotting. These are not one uninterrupted temporal block.
 
 The sequence demonstrates how institutions metabolize crisis at different speeds:
 
@@ -812,6 +819,10 @@ The sequence demonstrates how institutions metabolize crisis at different speeds
 - conspiracies continue beneath public recovery.
 
 This is narrative compression, but not causal simplification. The credits keep multiple consequence channels visible at once.
+
+One limit matters to the story of the first episode. The worker adjusting Nice's opponent on screen looks very much like Lin Ling. Even a certain identification could place this in his life as the man who worked on the brand before being fired. The image of Nice among microphones on the airship has its own uncertain date and bearer. Withdraw the inference from the office to an interval after Lin takes over (E20 W1404–1422 against E01 W150–191 and W895–934, [R26](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
+
+The news offers a different kind of bridge. A song is already joining the work on the image to the stand, the coin and the gesture. A second voice comes in over the change of scene. It reports suspension of the twentieth contest and another title for X through year-end standing. An official can count a reign without a contest. Across the break into E21 an exchange about another contender returns with music and an extended answer. It gives Liang Long a grievance, without requiring him to have approached Yan Mo twice (W1422–1480, E21 W378–399, R27–29).
 
 ---
 
@@ -1066,8 +1077,8 @@ This matrix is also a retrieval protocol. It prevents the largest or latest docu
 | E-Soul is a winner-take-all identity | testimony, equipment, veteran sincerity, founding memory | role can transmit practice while remaining bearer-contestable |
 | Qīng’s luck cost others their lives | flight recorder and passenger wishes | public causal overconnection revised; survival remains traumatic |
 | Queen's defeat disproves her politics | X's incomprehensibility and later bounded rule | diagnosis survives; sovereign mastery is destabilized |
-| Ghostblade's target is a mission number | A-Sheng family history | professional abstraction is exposed as excluded biography |
-| Big Johnny is monster/summon | family history and reciprocal protection | danger and personhood coexist |
+| Ghostblade's target has a name, a number and an accusation | A-Sheng family history | professional abstraction is exposed as excluded biography |
+| hero duo, advertised control and a father's claim (E11–16) | family history, reciprocal protection and the summoner hypothesis (E17–18) | danger and personhood coexist |
 | Liang heroically stops Smile | full causal chain | real protection plus substantial authorship of the crisis |
 | A-Hu saves neighborhood alone | Xinya, community, X, FOCUS, Trust knowledge | protective lie creates real rank from distributed action |
 | Zero was external Demon King | first hero made god through Trust | founding myth preserves catastrophe and falsifies causal origin |

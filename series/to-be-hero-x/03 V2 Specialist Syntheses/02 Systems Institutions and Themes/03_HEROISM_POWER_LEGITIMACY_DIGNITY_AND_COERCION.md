@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 3
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, institution, relationship, public-narrative, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-02; targeted and episode-specific motion evidence where coercion or causation depends on sequence, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, institution, relationship, public-narrative, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-02; targeted and episode-specific motion evidence where coercion or causation depends on sequence, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-P01
@@ -160,6 +160,9 @@ supporting_specialists:
 supporting_evidence_artifacts:
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
@@ -169,8 +172,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-27
+revision: AV-2026-12-27G
 ---
 # Heroism, Power, Legitimacy, Dignity, and Coercion
 
@@ -693,12 +696,12 @@ Several features matter:
 - Queen is inside the field rather than ruling from an untouched exterior;
 - the intervention responds to immediate danger;
 - the boundary is temporally and spatially limited;
-- it leaves room for Qīng's different protective and restorative function;
+- it leaves room for Qīng to find and shelter the injured,
 - it does not require Queen to become the sole savior.
 
 This is not yet constitutional government. It does not establish consent, appeal, representation, or durable external review. It is a better form of coercive power because it is **bounded, self-involving, and open to differentiated contribution**.
 
-The scene suggests that legitimate restraint can coexist with care if neither is allowed to totalize the other. Containment is not restoration. Restoration is not rule. Support is not jurisdiction.
+Queen takes her own risk. The hat flies from her head before the muzzle meets her hand. Even after the eyes change she stays with Big Johnny while Qīng searches. There is care in the work of the person enforcing restraint. Qīng's raised thumb looks like a signal of readiness. It precedes the withdrawal of the field. The decision may be shared. No cure is needed to establish either achievement (E20 W1146–1225, [R22–23](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
 
 **SP03-08 — Legitimate emergency coercion is comparatively bounded when the actor is inside the risk field, the intervention is necessary and proportionate, the purpose is interruption rather than ownership, and other forms of care remain able to enter.**
 
@@ -711,6 +714,8 @@ Luo Li's conflict is not simply a child demanding danger while adults prudently 
 Consider two uses of a device. A bolt makes a bully bow. He uses the opportunity to offer her a love letter. A visor gives her room to act before the people watching see her face. Both are deliberate interventions into what others can see. The first tries to command a gesture of which the boy can still make a mockery. The second gives a judgment of her work a chance to survive what happens when the helmet comes off (E13 W272–349 and W638–753, [RL3–5](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)). The case for freedom to make the suit need not extend to the use of the bow.
 
 But self-authorship does not make Luo Li immune to risk or error. Her grief-stricken violence in E20 demonstrates that a carefully designed heroic form can fail under extreme loss. Dignity requires that this failure not erase her personhood; responsibility requires that authenticity not justify everything the grief demands.
+
+The suit can even go on restraining a man while she hits him with another part of it. The question raised by repeated blows towards a prone body remains urgent without a finding that the victim died (W1008–1042, R21).
 
 The political question is therefore how to respect self-authored risk without either infantilizing the subject or romanticizing danger.
 
@@ -740,7 +745,7 @@ The series therefore distinguishes motive from standing:
 - responsibility may justify temporary restraint in a specific emergency;
 - none of these creates permanent authority over another person's vocation.
 
-His scientific project repeats the same temptation at a larger scale. Objective measurement is asked to govern unstable social subjectivity. Yet his system ultimately detects hostility beneath Original Nice's perfected image, and the friendship-built transmitter helps redirect attention toward Nuonuo. Science becomes more adequate when it learns to perceive relation rather than replace it.
+His project at the lab also puts a great deal of weight on objective measurement. His daughter offers a particularly interesting complication. Luo Li says her own system detected hostility beneath the public image of Nice. She also makes a device for a friend. The father who would govern by evidence can find himself having to decide whether the sound coming from that device is a warning (E19 W951–973, E20 W249–251, R5, R13).
 
 
 ---
@@ -750,6 +755,8 @@ His scientific project repeats the same temptation at a larger scale. Objective 
 Ghostblade's assassin ethic depends upon limiting what he knows.
 
 A mission number, employer instruction, target category, and professional technique divide responsibility into administratively manageable parts. The employer supplies the reason. Ghostblade supplies the blade. Silence prevents biography from becoming morally disruptive.
+
+For W328.833–330.667 the film is quite specific about what can count as a reason. Name, age, height, the red `泄密者` (“person who divulged a secret”) and an urgent instruction. English on the file appears to suggest a whistleblower. Assessing either charge or defence would require the inquiry Wang Yi says he never makes. Even Micky's later suggestion that the results went unreported would raise a different question (E15 [G5](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md), E18 [J14](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md)).
 
 This is not ignorance in the innocent sense. It is cultivated non-knowledge used as insulation.
 
@@ -773,7 +780,7 @@ The restoration of biography is not sentimental excess. It is evidence necessary
 
 ## 24. Ghostblade's refusal: protective action without completed repair
 
-By E19, Wang Yi refuses the institution's category before E-Soul attacks him. The Johnnies are no longer merely security objects or anomalous targets. He places his body between lethal force and the people he was ordered to treat as disposable.
+Wang Yi has a blade up behind Little Johnny before the passage opens. The first rush at the ambush remains ambiguous. Once Yang has gone past him Wang Yi has a choice to make again. He gets between Yang and both targets, takes the cost and is back on that line after another strike. Little Johnny holds his son behind him. Protection becomes clear even if the fight began in self-defence (E19 W1098–1103 and W1316–1337, R6–9).
 
 This is a meaningful heroic act. It reverses the direction of his professional refusal:
 
@@ -782,7 +789,9 @@ This is a meaningful heroic act. It reverses the direction of his professional r
 
 The act does not complete moral repair.
 
-Wang Yi still owes Nuonuo truth, presence, accountability, and a response to A-Sheng's death. Surveillance gave him accurate knowledge while withholding reciprocal access. His flowers at the hospital are best understood as presence without jurisdiction: he approaches, leaves something interpretable, and does not force entry.
+Wang Yi still owes Nuonuo truth and presence. Little Johnny has a claim of his own concerning A-Sheng. Surveillance gave Wang Yi information without granting his daughter reciprocal access. The hospital flowers suggest a way to offer care without claiming her space. They give no secure evidence of a decision at her door (E20 W1328–1346, R24).
+
+A more difficult test comes earlier. Asked for a position by Zhang Lan, Wang Yi gives no discernible answer. Asked about the women’s allegations he lowers his head and Luo Li immediately takes the gesture as confirmation. The first failure leaves someone else to decide what to do. The second success leaves someone else deciding what he means. Answerability needs the possibility of a correction after the sign is given (E15 W781–811, E16 W547–550, E18 W1131–1143, G8, G15, J16).
 
 The case establishes that heroism can begin inside culpability without canceling culpability. A protective act can redirect a life while remaining short of confession and reconciliation.
 
@@ -797,6 +806,8 @@ Big Johnny is not secretly harmless. His transformations can create severe dange
 But danger does not settle ontology.
 
 Little Johnny's `我的儿子`—my son—gives Big Johnny relational standing before species, mechanism, or legal status is settled. The statement is naive as classification and serious as obligation. The family acts as though the uncertain being is someone for whom they must care and to whom they remain responsible.
+
+Twice Little Johnny has reason to ask his son to stop. The first time he holds on for several seconds despite the bared teeth. Later he leaves a space, spreads two fingers the way his father did and makes the smile on his own face. One way to preserve another's dignity, even while placing a limit on what he may do, is to leave him a part in the answer (E17 W863–882, E18 W228–295, J5, J10).
 
 The mature governance problem is two-dimensional:
 
@@ -1231,7 +1242,7 @@ Hero culture privileges visible resolution. The person who lands the decisive bl
 
 The season repeatedly shows that danger and protection are distributed.
 
-Smile's catastrophe involves Liang, Nice, Shang De, Yan Mo, public expectation, Fear engineering, and institutional aftercare. A-Hu's victory involves Xinya, the neighborhood, X, FOCUS, and inherited Trust knowledge. The E20 ruins crisis requires containment, restoration, technical action, family relation, and protection.
+Smile's catastrophe involves Liang, Nice, Shang De, Yan Mo, public expectation, Fear engineering, and institutional aftercare. A-Hu's victory involves Xinya, the neighborhood, X, FOCUS, and inherited Trust knowledge. The E20 ruins crisis requires containment, search, technical action, family relation, and protection.
 
 The final-blow model creates two distortions:
 
@@ -1274,7 +1285,7 @@ The person is not identical to the emergency, even when the emergency acts throu
 
 The series' most powerful ethical language is often ordinary rather than grand.
 
-X's `绝不加班` and `准点下班` insist that exceptional capacity does not create infinite availability. Qīng's desire to be ordinary claims fallibility. Moon's refusal begins from what she does not want. Wang Yi's restraint outside the hospital room respects a boundary he once ignored. Queen's later decision abandons vertical ambition to address immediate harm.
+X insists on leaving work on time. Qīng's desire to be ordinary claims fallibility. Moon's refusal begins from what she does not want. The question raised by Nuonuo’s hospital room runs in the other direction. A father might have to respect a boundary before he knows whether she wants him there. Queen's later decision abandons vertical ambition to address immediate harm.
 
 These acts are not escapes from responsibility. They define responsibility's limit.
 
