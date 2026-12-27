@@ -303,7 +303,7 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
 
 - Entity ID: `overlord:renner`
 - Entity aliases:
-  - Renner Theiere Chardelon Ryle Vaiself (en, TRANSLITERATION) — Project transliteration, which the ledger marks verified against Volume 06 paratext; not asserted as a publisher spelling.
+  - Renner Theiere Chardelon Ryle Vaiself (en, TRANSLITERATION) — Latin form printed in the Japanese edition's Volume 05 paratext S28-I01, per the V05 reading's name table; not an English publisher spelling.
   - ラナー (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: project ledger OVL-CHR-0043.
   - ラナー・ティエール・シャルドロン・ライル・ヴァイセルフ (ja, ORIGINAL_SCRIPT) — Full name (OVL-CHR-0043).
 
