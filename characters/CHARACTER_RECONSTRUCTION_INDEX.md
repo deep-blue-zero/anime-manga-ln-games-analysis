@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 383; `STALE` 30; `SUPERSEDED` 69
+- Recorded totals: `CANDIDATE` 385; `STALE` 30; `SUPERSEDED` 69
 
 ## Namespaces
 
@@ -45,7 +45,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`konosuba`](reconstruction_index/konosuba.md) | 64 | 64 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 7 | 10 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 25 |
-| [`maebashi-witches`](reconstruction_index/maebashi-witches.md) | 4 | 4 |
+| [`maebashi-witches`](reconstruction_index/maebashi-witches.md) | 5 | 5 |
 | [`makeine`](reconstruction_index/makeine.md) | 4 | 5 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
 | [`medalist`](reconstruction_index/medalist.md) | 2 | 2 |
@@ -55,6 +55,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`ntr-netsuzou-trap`](reconstruction_index/ntr-netsuzou-trap.md) | 4 | 5 |
 | [`one-punch-man`](reconstruction_index/one-punch-man.md) | 4 | 4 |
 | [`oreimo`](reconstruction_index/oreimo.md) | 5 | 5 |
+| [`overlord`](reconstruction_index/overlord.md) | 1 | 1 |
 | [`peach-girl`](reconstruction_index/peach-girl.md) | 6 | 7 |
 | [`project-sekai`](reconstruction_index/project-sekai.md) | 9 | 10 |
 | [`psycho-pass`](reconstruction_index/psycho-pass.md) | 5 | 6 |
@@ -131,7 +132,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `birdie-wing:michael-barton@television-anime` | [`birdie-wing-michael-barton-television-anime-monograph-20261217-01`](reconstruction_index/birdie-wing.md#birdie-wing-michael-barton-television-anime-monograph-20261217-01) | `SUPERSEDED` | `C` | `2e68b268656b0903919050016acc447ccf2d383b` |
 | `birdie-wing:mizuho-himekawa@television-anime` | [`birdie-wing-mizuho-himekawa-television-anime-monograph-20261216-02`](reconstruction_index/birdie-wing.md#birdie-wing-mizuho-himekawa-television-anime-monograph-20261216-02) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
 | `birdie-wing:reiya-amuro@television-anime` | [`birdie-wing-reiya-amuro-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-reiya-amuro-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `0404760285ae41535718094dd2030ea0ab617288` |
-| `birdie-wing:rimelda@television-anime` | [`birdie-wing-rimelda-television-anime-monograph-20261227-01`](reconstruction_index/birdie-wing.md#birdie-wing-rimelda-television-anime-monograph-20261227-01) | `CANDIDATE` | `C` | `e0c7781bec3d2b62dbaecf94337bd27b16a19c34` |
+| `birdie-wing:rimelda@television-anime` | [`birdie-wing-rimelda-television-anime-monograph-20261227-02`](reconstruction_index/birdie-wing.md#birdie-wing-rimelda-television-anime-monograph-20261227-02) | `CANDIDATE` | `C` | `e0c7781bec3d2b62dbaecf94337bd27b16a19c34` |
 | `birdie-wing:rose-aleon@television-anime` | [`birdie-wing-rose-aleon-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-rose-aleon-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `0404760285ae41535718094dd2030ea0ab617288` |
 | `birdie-wing:seira-amawashi@television-anime` | [`birdie-wing-seira-amawashi-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-seira-amawashi-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `702deeb3714391c243030224a4420a6d5f09a25a` |
 | `birdie-wing:vipere@television-anime` | [`birdie-wing-vipere-television-anime-monograph-ledgers-20261219-02`](reconstruction_index/birdie-wing.md#birdie-wing-vipere-television-anime-monograph-ledgers-20261219-02) | `CANDIDATE` | `B` | `07d6c7433c120e2ee7668dac325f66ff0e5faa98` |
@@ -289,8 +290,9 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `lycoris-recoil:robota@television-anime` | [`lycoris-recoil-robota-tv-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-robota-tv-monograph-20261127-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:tokuda-kazuhiko@novels` | [`lycoris-recoil-tokuda-kazuhiko-novels-monograph-20261128-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-tokuda-kazuhiko-novels-monograph-20261128-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:yoshimatsu-shinji@television-anime` | [`lycoris-recoil-yoshimatsu-shinji-tv-shorts-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-yoshimatsu-shinji-tv-shorts-monograph-20261127-01) | `STALE` | `B` | `74cfe228d9e6b56b63c7f0a7225a025c230f5357` |
+| `maebashi-witches:choco-mother@anime` | [`maebashi-witches-choco-mother-anime-v2-portrait-model-20261227-01`](reconstruction_index/maebashi-witches.md#maebashi-witches-choco-mother-anime-v2-portrait-model-20261227-01) | `CANDIDATE` | `E` | `455883e294948f3e76bf833f8183fdbfbc5f06ec` |
 | `maebashi-witches:rinko@anime` | [`maebashi-witches-rinko-anime-v2-portrait-model-20261222-02`](reconstruction_index/maebashi-witches.md#maebashi-witches-rinko-anime-v2-portrait-model-20261222-02) | `CANDIDATE` | `E` | `617e18eb75e4d51f05b02d663d76a59cf32e4b04` |
-| `maebashi-witches:tokyo-witch@anime` | [`maebashi-witches-tokyo-witch-anime-v2-portrait-model-20261227-01`](reconstruction_index/maebashi-witches.md#maebashi-witches-tokyo-witch-anime-v2-portrait-model-20261227-01) | `CANDIDATE` | `C` | `e0c7781bec3d2b62dbaecf94337bd27b16a19c34` |
+| `maebashi-witches:tokyo-witch@anime` | [`maebashi-witches-tokyo-witch-anime-v2-portrait-model-20261227-02`](reconstruction_index/maebashi-witches.md#maebashi-witches-tokyo-witch-anime-v2-portrait-model-20261227-02) | `CANDIDATE` | `C` | `e0c7781bec3d2b62dbaecf94337bd27b16a19c34` |
 | `maebashi-witches:tsubaki@anime` | [`maebashi-witches-tsubaki-anime-v2-portrait-model-20261219-01`](reconstruction_index/maebashi-witches.md#maebashi-witches-tsubaki-anime-v2-portrait-model-20261219-01) | `CANDIDATE` | `E` | `07d6c7433c120e2ee7668dac325f66ff0e5faa98` |
 | `maebashi-witches:yayoi@anime` | [`maebashi-witches-yayoi-anime-v2-portrait-model-20261225-02`](reconstruction_index/maebashi-witches.md#maebashi-witches-yayoi-anime-v2-portrait-model-20261225-02) | `CANDIDATE` | `E` | `207cf56a6333b908e9839c333bfea696c6e9ebd9` |
 | `makeine:komari-chika@light-novel` | [`makeine-komari-chika-light-novel-monograph-model-v2-ledgers-20261223-01`](reconstruction_index/makeine.md#makeine-komari-chika-light-novel-monograph-model-v2-ledgers-20261223-01) | `CANDIDATE` | `B` | `a09e91a27a2e04faf40b59d7ec5a874b02d7e32e` |
@@ -377,6 +379,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `oreimo:kosaka-kirino@original-light-novels` | [`oreimo-kosaka-kirino-original-light-novels-v1-core-deep-dive-20261121-01`](reconstruction_index/oreimo.md#oreimo-kosaka-kirino-original-light-novels-v1-core-deep-dive-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `oreimo:kosaka-kyousuke@original-light-novels` | [`oreimo-kosaka-kyousuke-original-light-novels-v1-core-deep-dive-20261121-01`](reconstruction_index/oreimo.md#oreimo-kosaka-kyousuke-original-light-novels-v1-core-deep-dive-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `oreimo:kurusu-kanako@original-light-novels` | [`oreimo-kurusu-kanako-original-light-novels-core-volume-readings-20261205-01`](reconstruction_index/oreimo.md#oreimo-kurusu-kanako-original-light-novels-core-volume-readings-20261205-01) | `CANDIDATE` | `C` | `2902d4bc808ed96681ee3aed9c2702e35b26cd5c` |
+| `overlord:zesshi@japanese-light-novels` | [`overlord-zesshi-japanese-light-novels-v15-v16-readings-ledgers-20261227-01`](reconstruction_index/overlord.md#overlord-zesshi-japanese-light-novels-v15-v16-readings-ledgers-20261227-01) | `CANDIDATE` | `D` | `455883e294948f3e76bf833f8183fdbfbc5f06ec` |
 | `peach-girl:adachi-momo@manga` | [`peach-girl-adachi-momo-manga-v01-v18-dossier-20261025-01`](reconstruction_index/peach-girl.md#peach-girl-adachi-momo-manga-v01-v18-dossier-20261025-01) | `CANDIDATE` | `D` | `7a78b2072ed6a322d3c90cf0cedf511685d3e1e8` |
 | `peach-girl:aki-misao@manga` | [`peach-girl-aki-misao-manga-v01-v18-dossier-20261113-01`](reconstruction_index/peach-girl.md#peach-girl-aki-misao-manga-v01-v18-dossier-20261113-01) | `CANDIDATE` | `D` | `0bae19f328c3fdef82047e5753568fbb8478daed` |
 | `peach-girl:aki-misao@manga` | [`peach-girl-aki-misao-manga-v01-v18-dossier-20261110-01`](reconstruction_index/peach-girl.md#peach-girl-aki-misao-manga-v01-v18-dossier-20261110-01) | `SUPERSEDED` | `D` | `f9ec5a7e4d62af6d5abf122eb759b65bd8adcdef` |

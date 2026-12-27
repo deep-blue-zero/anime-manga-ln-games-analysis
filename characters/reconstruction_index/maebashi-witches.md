@@ -6,6 +6,47 @@ Recorded assessments of subjects in the `maebashi-witches` namespace of the [Cha
 
 ## Recorded assessments
 
+### Subject `maebashi-witches:choco-mother@anime`
+
+- Registry file: [`characters/reconstruction_capabilities/maebashi-witches/choco-mother@anime.jsonl`](../reconstruction_capabilities/maebashi-witches/choco-mother@anime.jsonl)
+
+<a id="maebashi-witches-choco-mother-anime-v2-portrait-model-20261227-01"></a>
+
+#### Assessment `maebashi-witches-choco-mother-anime-v2-portrait-model-20261227-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `maebashi-witches:choco-mother`
+- Scope: continuity `maebashi-witches-anime`
+- Source boundary: The two REVIEWED items curated on the discovery row of Choko's mother at basis\_commit, both read in full: the canonical V2 portrait \(series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI\_CHOKO\_MOTHER\_TV\_E01-E12\_CHARACTER\_MONOGRAPH.md\) and its canonical companion model, version 0.3 \(series/maebashi-witches/V2 Analysis/05 Reconstruction Models/MAEBASHI\_CHOKO\_MOTHER\_RECONSTRUCTION\_MODEL.md\). The model derives from the same findings as the portrait and is one line of evidence with it; its own confidence labels were not adopted. Their boundary is the Japanese TV broadcast, E01-E12. Inspection was of captions and still images, so nothing is claimed about how she sounds. Nine other current project files name her and are not curated on her row; her passages in the relationship matrix, the state ledger and the ensemble study were read only to check for conflicts. The evaluator inspected no primary source.
+- Temporal boundary: Two exchanges and several reports. \(1\) Before outside help: Choko's and Keroppe's reports in E07, and the only waking scene in which she speaks, after a night shift \(E08 05:08-05:25, c131-c137\), from off screen. \(2\) After Choko tells her school \(E08 c293-c304\): images that illustrate Choko's account, a probable greeting \(E08 19:30.5\), and Choko's reports in E09 \(c332-c333\) and E10 \(c358-c364\). \(3\) A veranda talk that returns to Choko as a memory in E11 \(11:53-12:04, c207-c209\); when it took place is not stated. Yuina's dream in E12 \(c247\) is excluded.
+- Basis commit: `455883e294948f3e76bf833f8183fdbfbc5f06ec`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `28322a106f61ea4755f233f4cee118ba3ac331ff9e5c958a859bbe3959edd99d`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards, romantic and relationship readiness by source-supported behavior\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `DIALOGUE` condition: One to three plain lines at home to Choko: a remark on having slept too long, a question about tomorrow's shift, a promise to cook and a short apology; or, after the school help, a statement that she feels easier. Low to moderate confidence.
+  - `DIALOGUE` condition: Use お母さん or 私 for herself and 知代子 for her daughter. Do not write チョコ or formal speech to her.
+  - `DIALOGUE` condition: Do not assign her あのさ… \(E08 c135\) as a certain line, and do not quote the leisure permissions as her exact words; they are Choko's reports.
+  - `DIALOGUE` condition: Excluded: lines to the younger children, the grandmother, colleagues or patients; talk of her husband, money or magic.
+  - `CROSS_SCENARIO` bounds: chronology Considered only between the reports of E07 and the E11 memory, with the school help marked as before or after.; interlocutor Her eldest daughter Choko; no other listener is attested.; settings The Mitsumata home.
+  - `MUNDANE_SOCIAL` condition: Another afternoon at home after a night shift, with Choko present: a question about Choko's work, a promise of practical help and an apology are possible. Low to moderate confidence; one scene. Leave the object of the apology and any guilt open.
+  - `MUNDANE_SOCIAL` condition: After the school help, Choko has a chance to spend time with friends and no urgent care is needed: encouragement to go or stay longer is likely. Low to moderate confidence; two reports by Choko, one of them attributed by content.
+  - `MUNDANE_SOCIAL` condition: Excluded: a clash between a shift and Choko's plans, a refusal, a long talk about feelings, conduct toward the younger children, and any claim that care in the household is now settled.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` E; `CONFLICT_BEHAVIOR` NOT_ASSESSED; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` D; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `ano-sa-speaker-open` (evidence-backed limitation): Who says あのさ… at E08 c135 is unresolved. A mother who overlooks her daughter's attempts to speak must not be written as established.
+  - `captions-and-stills-only` (evidence-backed limitation): The model's inspection covers text and still images. Tone, pace and warmth of voice are not evidenced.
+  - `change-has-rivals` (evidence-backed limitation): Relief after the school help may show a change in her, an attitude she always had, or a change in what Choko allows. The evidence does not decide.
+  - `curated-subset-gap` (evidence gap): Nine current project files name her and are not curated on her row, among them the primary-source locator ledger, the character state ledger, the relationship matrix, the ensemble study and the portraits and models of Choko and the grandmother. None is dedicated to her. The grades rest on the portrait and model alone.
+  - `dream-excluded` (evidence-backed limitation): In Yuina's E12 dream Choko restores her sleeping mother's strength by magic \(c247\). It establishes nothing about the waking mother.
+  - `matrix-wording-conflict` (evidence gap): The project's relationship matrix \(REL-0029\) calls the E11 veranda talk a waking report and says that she accepts welfare support in E08. The portrait and model call the first a memory and show the second only as an illustration of Choko's account. This record follows the portrait and model.
+  - `report-is-not-conduct` (evidence-backed limitation): The permission for the fireworks and the offer of another night away reach the viewer through Choko, and the first is assigned to Choko by content. They support the kind of response, not wording, tone or motive.
+  - `two-exchanges-only` (evidence-backed limitation): Her own words come from one waking exchange, spoken off screen, and one memory. Everything else is report, illustration or a probable visual match.
+  - `unsampled-life` (evidence gap): Her name, work, finances, grief, pleasures, relation by blood or marriage to the grandmother, knowledge of the shop and of magic, and any quarrel are not shown.
+- Evidence at basis commit:
+  - [`maebashi-witches:choco-mother@anime#choco-mother-v2-character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/455883e294948f3e76bf833f8183fdbfbc5f06ec/series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_CHOKO_MOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md)
+  - [`maebashi-witches:choco-mother@anime#choco-mother-v2-reconstruction-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/455883e294948f3e76bf833f8183fdbfbc5f06ec/series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_CHOKO_MOTHER_RECONSTRUCTION_MODEL.md)
+
 ### Subject `maebashi-witches:rinko@anime`
 
 - Registry file: [`characters/reconstruction_capabilities/maebashi-witches/rinko@anime.jsonl`](../reconstruction_capabilities/maebashi-witches/rinko@anime.jsonl)
@@ -56,15 +97,15 @@ Recorded assessments of subjects in the `maebashi-witches` namespace of the [Cha
 
 - Registry file: [`characters/reconstruction_capabilities/maebashi-witches/tokyo-witch@anime.jsonl`](../reconstruction_capabilities/maebashi-witches/tokyo-witch@anime.jsonl)
 
-<a id="maebashi-witches-tokyo-witch-anime-v2-portrait-model-20261227-01"></a>
+<a id="maebashi-witches-tokyo-witch-anime-v2-portrait-model-20261227-02"></a>
 
-#### Assessment `maebashi-witches-tokyo-witch-anime-v2-portrait-model-20261227-01`
+#### Assessment `maebashi-witches-tokyo-witch-anime-v2-portrait-model-20261227-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `maebashi-witches:tokyo-witch`
 - Scope: continuity `maebashi-witches-anime`
 - Source boundary: The two REVIEWED items curated on the discovery row of the Tokyo flower-shop proprietor at basis\_commit, both read in full: the canonical V2 portrait \(series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI\_TOKYO\_WITCH\_TV\_E01-E12\_CHARACTER\_MONOGRAPH.md\) and its canonical companion model, version 0.2 \(series/maebashi-witches/V2 Analysis/05 Reconstruction Models/MAEBASHI\_TOKYO\_WITCH\_RECONSTRUCTION\_MODEL.md\), both from run MAEBASHI-MACRP-R-2026-12-A. The model derives from the same findings as the portrait and is one line of evidence with it. Their boundary is the Japanese TV broadcast, E01-E12; she appears only in E11 and the opening of E12. Inspection was of captions and still images, so nothing is claimed about how she sounds. The ledgers, the ethics analysis, the qualification record and the E11 reconciliation are not curated on her row and were read only to check for conflicts and to bound gaps. The run's test records are marked draft\_noncurrent and are not evidence. The project's acceptance was not adopted as a grade. The evaluator inspected no primary source.
-- Temporal boundary: One visit by one group, with two recollections. \(1\) Kyoka's conversation with her, recalled in E11 \(15:05-15:28, c263-c272\), which comes before Yuina's arrival. \(2\) E11 09:23-11:17: she hosts Yuina and hides from her that the four friends are listening. \(3\) E11 11:17-19:22: the friends are revealed; she watches the reunion and discusses the wish. \(4\) The send-off, recalled at the opening of E12 \(00:27-01:55\), which completes the same visit. A last shot has her watching from Tokyo \(E11 21:58-22:02\). Nothing else in the series shows her.
+- Temporal boundary: One visit by one group, with two recollections. \(1\) Kyoka's conversation with her, recalled in E11 \(15:05-15:28, c263-c272\), which comes before Yuina's arrival. \(2\) E11 09:23-11:17: she hosts Yuina and hides from her that the four friends are listening. \(3\) E11 11:17-19:22: the friends are revealed; she watches the reunion and discusses the wish. \(4\) The send-off, recalled at the opening of E12 \(00:27-01:55\), which completes the same visit. For a last shot in Tokyo \(E11 21:58-22:02, c405\) the two items disagree: the portrait shows her watching, chin on hands, and the model records an empty chair at 21:59.91 with no visible reaction. Nothing else in the series shows her.
 - Basis commit: `e0c7781bec3d2b62dbaecf94337bd27b16a19c34`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `6aea91d8965dd1dc192a16215694908fb9b9fa092a7dcf1b0f99ee7131a928ff`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards, romantic and relationship readiness by source-supported behavior\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
@@ -90,6 +131,7 @@ Recorded assessments of subjects in the `maebashi-witches` namespace of the [Cha
   - `appearance-change-open` (evidence-backed limitation): Azu asks to look as she does in the shop when she meets Eiko \(E12 c37-c40\). Who granted this and at what cost is not shown. It must not be used as evidence of the proprietor's power or generosity.
   - `autonomy-or-formula` (evidence-backed limitation): Returning the choice may express respect for the guest or a riddling professional manner. The model carries both, so scenes must not have her explain it as a principle.
   - `captions-and-stills-only` (evidence-backed limitation): The model's inspection covers text and still images. Tone, pace and audible laughter are not evidenced.
+  - `closing-shot-conflict` (evidence-backed limitation): The portrait places her in the last Tokyo shot of E11 \(21:58-22:02\), chin on hands, with the line at c405. The model describes the same moment \(21:59.91\) as an empty chair with no visible reaction. The evaluator did not check the picture. Until the project settles it, the shot must not be used as proof that she watches, is amused or speaks the line, and no grade rests on it.
   - `concealment-motive-open` (evidence-backed limitation): She knows that the four friends are listening while Yuina speaks of her doubts. Whose idea it was, and whether she means a surprise, a test or amusement, is not shown.
   - `curated-subset-gap` (evidence gap): Eight current project files discuss her and are not curated on her row: the primary-source locator and claim ledger, the character state, behaviour, relationship and voice ledgers, the customer-ethics analysis, the qualification record and the E11 reconciliation. None is dedicated to her. Some keep statements that the portrait and model withdraw or leave open: that she enforces the five-person condition \(STATE-E11\_0007, REL-0036\), that she grants Azu's change of appearance at no point cost \(STATE-E12\_0008, RULE-0050\), and that she shakes with suppressed laughter \(REC-E11-012\). The grades rest on the portrait and model alone.
   - `estimates-not-rules` (evidence-backed limitation): Four wishes for a memory, five perhaps enough for the shop, five for a large wish: these are statements, one of them inside a recollection. None is shown being applied, and the friends all recover their memories without a wish being shown to do it.

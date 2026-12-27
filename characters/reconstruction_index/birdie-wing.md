@@ -838,9 +838,9 @@ Recorded assessments of subjects in the `birdie-wing` namespace of the [Characte
 
 - Registry file: [`characters/reconstruction_capabilities/birdie-wing/rimelda@television-anime.jsonl`](../reconstruction_capabilities/birdie-wing/rimelda@television-anime.jsonl)
 
-<a id="birdie-wing-rimelda-television-anime-monograph-20261227-01"></a>
+<a id="birdie-wing-rimelda-television-anime-monograph-20261227-02"></a>
 
-#### Assessment `birdie-wing-rimelda-television-anime-monograph-20261227-01`
+#### Assessment `birdie-wing-rimelda-television-anime-monograph-20261227-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `birdie-wing:rimelda`
