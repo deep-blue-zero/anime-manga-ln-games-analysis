@@ -1,0 +1,15 @@
+{
+  "series_id": "legend-of-the-galactic-heroes",
+  "stable_slug": "legend-of-the-galactic-heroes",
+  "canonical_title": "Legend of the Galactic Heroes",
+  "media": [
+    "LIGHT_NOVEL"
+  ],
+  "repository_path": "series/legend-of-the-galactic-heroes/",
+  "canonical_entrypoint": "series/legend-of-the-galactic-heroes/05 Final Release/00_README.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "G5_T07_LOGH_FULL_PREFIX",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED"
+}

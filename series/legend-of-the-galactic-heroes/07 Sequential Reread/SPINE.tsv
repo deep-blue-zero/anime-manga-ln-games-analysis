@@ -1,0 +1,198 @@
+unit	spine	idref	member	code	first	last	blocks	ruby	image_refs_in_text	legacy_chapter	first_L	stride	paired_L	NCX	body_heading	roman_divisions_at_blocks	member_sha256
+M01	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	4a79adf63ea9ba465b74b75bfbffbaf3eadeb063fdf5019f25433f8678ad05e1
+M01	2	id13	text/part0000.html	NAV	1	13	13	0	0	-	-	-	-	-	-	-	dad42a9f513d11493f822c49e3de3f83cbf4470c1ba2bfa930cf8a30558d6d31
+M01	3	id14	text/part0001.html	CAST	1	44	44	2	0	M01-CAST	8	2	-	人物紹介	登場人物	-	81f2a8edf500f03a1d3ebc816e7e4ef1eccb5dd1109af09ae53a491c75c3dc5d
+M01	4	id15	text/part0002.html	PRO	1	113	113	93	0	M01-PRO	3	2	-	序章　銀河系史概略	序章　銀河系史概略	-	ac4259265f696cc02dccd433bcaa7e1b2afaf92e6b8cec478e69447db7c02df0
+M01	5	id16	text/part0003.html	C01	1	284	284	95	0	M01-C01	3	2	-	一章　永遠の夜の中で	第一章　永遠の夜のなかで	2=Ⅰ,88=Ⅱ,147=Ⅲ,174=Ⅳ,218=Ⅴ	2de59134e0ed2b6daefb099ad31ba75a1408fae4fdfd58bdf02b3ad493ccd606
+M01	6	id17	text/part0004.html	C02	1	384	384	82	0	M01-C02	3	2	-	二章　アスターテ会戦	第二章　アスターテ会戦	2=Ⅰ,40=Ⅱ,73=Ⅲ,113=Ⅳ,178=Ⅴ,278=Ⅵ,321=Ⅶ	aac7dcbaf28f210665afcf905214df7b6c7203c85211bbedd0ba1ca72121f60e
+M01	7	id18	text/part0005.html	C03	1	238	238	76	0	M01-C03	3	2	-	三章　帝国の残照	第三章　帝国の残照	2=Ⅰ,70=Ⅱ,189=Ⅲ	4eff443a94ccaa1e15aa63dd571d18a7a672572fc0af2bcd63581364b619af68
+M01	8	id19	text/part0006.html	C04	1	370	370	57	1	M01-C04	3	2	-	四章　第一三艦隊誕生	第四章　第一三艦隊誕生	2=Ⅰ,105=Ⅱ,148=Ⅲ,304=Ⅳ	4564bab94ca51a0106091749277749cceaeb0e59701f4c9d4b7de334b6bd8565
+M01	9	id20	text/part0007.html	C05	1	371	371	77	1	M01-C05	3	2	-	五章　イゼルローン攻略	第五章　イゼルローン攻略	2=Ⅰ,60=Ⅱ,153=Ⅲ,260=Ⅳ	cd26485ac92e6b338ab5888785457f6a1853d51bfcc7d8645a5b423924950ef1
+M01	10	id21	text/part0008.html	C06	1	413	413	110	0	M01-C06	3	2	-	六章　それぞれの星	第六章　それぞれの星	2=Ⅰ,55=Ⅱ,109=Ⅲ,150=Ⅳ,179=Ⅴ,205=Ⅵ,228=Ⅶ,287=Ⅷ,364=Ⅸ	35ddab1fe9c1f7829fa2cb9874a81b2274abca8bc9654948583c8bec0043d90c
+M01	11	id22	text/part0009.html	C07	1	253	253	47	0	M01-C07	3	2	-	七章　幕間狂言	第七章　幕間狂言	2=Ⅰ,41=Ⅱ,77=Ⅲ,182=Ⅳ,228=Ⅴ	73aebb5f028eca2555c843d5056927ffe5b5b67cc8705fc5824db1f65a192b26
+M01	12	id23	text/part0010.html	C08	1	370	370	63	0	M01-C08	3	2	-	八章　死線	第八章　死線	2=Ⅰ,53=Ⅱ,77=Ⅲ,198=Ⅳ,239=Ⅴ,310=Ⅵ	4c87db672f1b90e90650651ff31f74495c9bf1c684c1b210793e18ca1b1dfbff
+M01	13	id24	text/part0011.html	C09	1	258	258	46	0	M01-C09	3	2	-	九章　アムリッツァ	第九章　アムリッツァ	2=Ⅰ,173=Ⅱ	2687e32c729d23fef584f811028b3051fd45a53685f2568caa78520732f52f62
+M01	14	id25	text/part0012.html	C10	1	184	184	60	0	M01-C10	3	2	-	十章　新たなる序章	第十章　新たなる序章	2=Ⅰ,45=Ⅱ,103=Ⅲ,143=Ⅳ,155=Ⅴ	fe693fd9b1dcb8ba83936fe970e124202fc1d3cc45352cfc131dd476f06354b6
+M01	15	id26	text/part0013.html	COL	1	6	6	0	0	M01-C10	370	2	-	-	-	-	d58a05549e6bd5594fc331e6a8c97d0c129b4610fead00cd3f159d3cccd951aa
+M02	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	af088d6a3b097fa7e45b5ac8d1d0c670834d17e242ff9d6a65879e52a39ac4be
+M02	2	id12	text/part0000.html	NAV	1	11	11	0	0	-	-	-	-	-	-	-	b1678062a4168ad6bcb2d48ea01ad551a8787c01a03faf73afcbe98fb702a053
+M02	3	id13	text/part0001.html	CAST	1	48	48	4	0	M02-CAST	8	2	-	登場人物紹介	登場人物	-	47a417259c5b98e066efe8fc30a4e0fdda6050e177030b4d8650df1fd6bb9447
+M02	4	id14	text/part0002.html	C01	1	338	338	71	0	M02-C01	3	2	-	第一章　嵐の前	第一章　嵐の前	3=Ⅰ,36=Ⅱ,138=Ⅲ,153=Ⅳ,218=Ⅴ,296=Ⅵ	e5d9de2e2d4e00b80430dd925baeda66001ffb5646d8d6b2d0fe264fd229071d
+M02	5	id15	text/part0003.html	C02	1	348	348	86	0	M02-C02	3	2	-	第二章　発火点	第二章　発火点	3=Ⅰ,45=Ⅱ,87=Ⅲ,151=Ⅳ,209=Ⅴ,253=Ⅵ,277=Ⅶ	c1ad00e2c9791164e4a16d18e31beca0156391197d44407104057a1838e328ed
+M02	6	id16	text/part0004.html	C03	1	346	346	53	0	M02-C03	3	2	-	第三章　ヤン艦隊出動	第三章　ヤン艦隊出動	3=Ⅰ,81=Ⅱ,149=Ⅲ,194=Ⅳ,239=Ⅴ	6e60e3fb0c4e9f2e90f858bfffc1c43dcf9988d06ccfecc70f3d73928f37ec3b
+M02	7	id17	text/part0005.html	C04	1	329	329	120	0	M02-C04	3	2	-	第四章　流血の宇宙	第四章　流血の宇宙	3=Ⅰ,65=Ⅱ,107=Ⅲ,160=Ⅳ,224=Ⅴ,280=Ⅵ	4ab060cf37c619433fb865d3b5873480f4434e666354eef6fcae70c890e521cc
+M02	8	id18	text/part0006.html	C05	1	346	346	41	0	M02-C05	3	2	-	第五章　ドーリア星域の会戦	第五章　ドーリア星域の会戦	3=Ⅰ,79=Ⅱ,123=Ⅲ,217=Ⅳ,285=Ⅴ	e73f5a5a6e4d8a7ac4a9e3ea08be7aba0cdc922a9c46b58390de3045aa8f821c
+M02	9	id19	text/part0007.html	C06	1	339	339	72	0	M02-C06	3	2	-	第六章　勇気と忠誠	第六章　勇気と忠誠	3=Ⅰ,93=Ⅱ,144=Ⅲ,177=Ⅳ,212=Ⅴ,259=Ⅵ,296=Ⅶ	0781c7087b248a026782629e1095b2c2c09c9270d92a6fd4c1c3683ea8da1dfb
+M02	10	id20	text/part0008.html	C07	1	327	327	46	0	M02-C07	3	2	-	第七章　誰がための勝利	第七章　誰がための勝利	3=Ⅰ,67=Ⅱ,104=Ⅲ,193=Ⅳ,230=Ⅴ	e746937183e1ffb9657a996892e98ef9ee905e976ec3ac0e7a25b58a4335ac8d
+M02	11	id21	text/part0009.html	C08	1	319	319	62	0	M02-C08	3	2	-	第八章　黄金樹は倒れた	第八章　黄金樹は倒れた	3=Ⅰ,72=Ⅱ,146=Ⅲ,201=Ⅳ,230=Ⅴ	b01240ac994c67a536ee87640439cbac06922d118ac54e6f26037c388e66aa81
+M02	12	id22	text/part0010.html	C09	1	452	452	69	0	M02-C09	3	2	-	第九章　さらば、遠き日	第九章　さらば、遠き日	3=Ⅰ,86=Ⅱ,187=Ⅲ,273=Ⅳ,324=Ⅴ,360=Ⅵ,419=Ⅶ	f2444b19950c3f1cb86bcd95973f1836730aa5cd3d3d47219435a3e3ba3a52b5
+M02	13	id23	text/part0011.html	COL	1	6	6	0	0	M02-C09	906	2	-	-	-	-	036bac8cf26ff493bf661f1f85ba4d06e9adc0bc86cb5c4d416d11bd1ef57a8f
+M03	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	4a79adf63ea9ba465b74b75bfbffbaf3eadeb063fdf5019f25433f8678ad05e1
+M03	2	id11	text/part0000.html	NAV	1	11	11	1	0	-	-	-	-	-	-	-	c359ded89d31ee52d30f6f3d6d39cab2bf2ad5fd173d21655373087341dbbd28
+M03	3	id12	text/part0001.html	CAST	1	51	51	4	0	M03-CAST	8	2	-	人物紹介	登場人物	-	fa223cf7af8d7db2b0dd98f7048c027860b8bd050e4146aa026aefffb55b3b2d
+M03	4	id13	text/part0002.html	C01	1	197	197	82	0	M03-C01	3	2	-	第一章　初陣	第一章　初陣	2=Ⅰ,30=Ⅱ,83=Ⅲ,121=Ⅳ,159=Ⅴ	a1b119cacc690dfd5f62c20773b63e0f5c3a72588151319558079df8f3a1c0f4
+M03	5	id14	text/part0003.html	C02	1	226	226	83	0	M03-C02	3	2	-	第二章　はばたく禿鷹ガイエ	第二章　はばたく禿鷹	2=Ⅰ,32=Ⅱ,56=Ⅲ,99=Ⅳ,170=Ⅴ	cb27ce762c1c2505a64f195619d1f7fa937854962c84eea1e040739164881917
+M03	6	id15	text/part0004.html	C03	1	296	296	73	0	M03-C03	3	2	-	第三章　細い一本の糸	第三章　細い一本の糸	2=Ⅰ,40=Ⅱ,135=Ⅲ,198=Ⅳ	318a96d37794b8172428090fe4d2b34d91cd8ac59b77e74d05431a8d96f3760d
+M03	7	id16	text/part0005.html	C04	1	205	205	61	0	M03-C04	3	2	-	第四章　失われたもの	第四章　失われたもの	2=Ⅰ,43=Ⅱ,77=Ⅲ,111=Ⅳ,168=Ⅴ	2253024ed2385d64b7ede8683dea4adc56eda903f0cafcc4123b508f45d6ba42
+M03	8	id17	text/part0006.html	C05	1	255	255	51	0	M03-C05	3	2	-	第五章　査問会	第五章　査問会	2=Ⅰ,52=Ⅱ,124=Ⅲ,166=Ⅳ	1642d57c3d4ea5388dbfd605b9750490b0e603ec0fd38295f8ba9aa232c094a6
+M03	9	id18	text/part0007.html	C06	1	282	282	35	0	M03-C06	3	2	-	第六章　武器なき戦い	第六章　武器なき戦い	2=Ⅰ,68=Ⅱ,115=Ⅲ,147=Ⅳ,234=Ⅴ	653b3753416ad979735edfc348b13c51958e5b44882acf609a78b539f8a7f1ca
+M03	10	id19	text/part0008.html	C07	1	297	297	55	0	M03-C07	3	2	-	第七章　要塞対要塞	第七章　要塞対要塞	2=Ⅰ,73=Ⅱ,131=Ⅲ,201=Ⅳ,226=Ⅴ,274=Ⅵ	ae0a8f6dc5d1c5eab6497b100ad75ee8691a715449ecf4548f0c2b5a237ee495
+M03	11	id20	text/part0009.html	C08	1	288	288	48	0	M03-C08	3	2	-	第八章　帰還	第八章　帰還	2=Ⅰ,36=Ⅱ,84=Ⅲ,131=Ⅳ,178=Ⅴ,246=Ⅵ	37ba927ff28c6b2abf44ae8b455074d85fa30d122ebe3ae8507ed725fef6bbac
+M03	12	id21	text/part0010.html	C09	1	300	300	49	0	M03-C09	3	2	-	第九章　決意と野心	第九章　決意と野心	2=Ⅰ,54=Ⅱ,107=Ⅲ,145=Ⅳ,210=Ⅴ,269=Ⅵ	cf5e1a5b31d4ad72917746d02fed6a5094b29a104a18061c9866cd182b54b68d
+M03	13	id22	text/part0011.html	COL	1	5	5	0	0	M03-C09	602	2	-	-	-	-	5ad64d14dcf9bbaf8badad4bcc1630f07250b68d7d8656ccf5f8339bec636992
+M04	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	4a79adf63ea9ba465b74b75bfbffbaf3eadeb063fdf5019f25433f8678ad05e1
+M04	2	id11	text/part0000.html	NAV	1	11	11	3	0	-	-	-	-	-	-	-	341a8d5557aff9c0a4539ce4ad9c382002076c7e3b55cd78c9e5666b1b1d5cea
+M04	3	id12	text/part0001.html	CAST	1	52	52	4	0	M04-CAST	8	2	-	人物紹介	登場人物	-	5fbe1bef08898a1b6c6e9a95654a3bb3ba4f1b3c7967b27c0ac41997fba27d1f
+M04	4	id13	text/part0002.html	C01	1	247	247	75	0	M04-C01	3	2	-	第一章　雷鳴	第一章　雷鳴	4=Ⅰ,96=Ⅱ,176=Ⅲ	55dd7559d7782a570218634130f2139d8c4e22344ad4ad01e94cc31547c3abe7
+M04	5	id14	text/part0003.html	C02	1	216	216	79	0	M04-C02	3	2	-	第二章　迷路	第二章　迷路	2=Ⅰ,36=Ⅱ,50=Ⅲ,70=Ⅳ,148=Ⅴ,171=Ⅵ	43d14cb72c95aea54e545b7fad63f6b396f813d54279da89370bb799fb45b423
+M04	6	id15	text/part0004.html	C03	1	183	183	55	0	M04-C03	3	2	-	第三章　矢は放たれた	第三章　矢は放たれた	2=Ⅰ,37=Ⅱ,81=Ⅲ,168=Ⅳ	534600f3941abc91adc49964731ab314f8a346b736d8a263f77582f2f7d73fac
+M04	7	id16	text/part0005.html	C04	1	192	192	59	0	M04-C04	3	2	-	第四章　銀河帝国正統政府	第四章　銀河帝国正統政府	2=Ⅰ,27=Ⅱ,74=Ⅲ,106=Ⅳ,123=Ⅴ	7cb134e8f843f2ad954ddc3f4bce6cae34a3c662abb44dc3e475f940beed5d4c
+M04	8	id17	text/part0006.html	C05	1	287	287	67	0	M04-C05	3	2	-	第五章　ひとつの出発たびだち	第五章　ひとつの出発	2=Ⅰ,43=Ⅱ,153=Ⅲ,180=Ⅳ	bf5d4145a3b1a85f9c0d66c560be48f321c5eb49723337f4e88615dad36e50cc
+M04	9	id18	text/part0007.html	C06	1	216	216	72	0	M04-C06	3	2	-	第六章　作戦名「神々の黄昏ラグナロック」	第六章　作戦名「神々の黄昏」	2=Ⅰ,45=Ⅱ,97=Ⅲ,140=Ⅳ,191=Ⅴ	36102c7a1de4ef3e043e26fb0d2f86abdd4e00865c139af36beb53f4b22c0e4c
+M04	10	id19	text/part0008.html	C07	1	219	219	68	0	M04-C07	3	2	-	第七章　駐在武官ミンツ少尉	第七章　駐在武官ミンツ少尉	2=Ⅰ,75=Ⅱ,88=Ⅲ,121=Ⅳ,175=Ⅴ	ee8765a330b0fd48927490637813a45ac6c4f473763635319a79cf5629399060
+M04	11	id20	text/part0009.html	C08	1	192	192	72	0	M04-C08	3	2	-	第八章　鎮魂曲レクイエムへの招待	第八章　鎮魂曲への招待	2=Ⅰ,35=Ⅱ,68=Ⅲ,96=Ⅳ,147=Ⅴ,180=Ⅵ	aec3f12ad95b581809ec63a510f5946a15e5905389a8cc4130acb1d450e67fd3
+M04	12	id21	text/part0010.html	C09	1	256	256	69	0	M04-C09	3	2	-	第九章　フェザーン占領	第九章　フェザーン占領	2=Ⅰ,49=Ⅱ,103=Ⅲ,146=Ⅳ,227=Ⅴ	f1170d3a8c487c00638380e514f17fcc27a848b48e4fe45accb34b02786f727a
+M04	13	id22	text/part0011.html	COL	1	6	6	0	0	M04-C09	514	2	-	-	-	-	7b01b614bd0e2a5db5742188bbf685a0684e8dad6cc16c4f530b19939841825a
+M05	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	4a79adf63ea9ba465b74b75bfbffbaf3eadeb063fdf5019f25433f8678ad05e1
+M05	2	id12	text/part0000.html	NAV	1	12	12	0	0	-	-	-	-	-	-	-	3d21b5af69bf38c38023855b1ef0f756422362ec387340a70b000b0985b0279c
+M05	3	id13	text/part0001.html	CAST	1	52	52	4	0	M05-CAST	8	2	-	人物紹介	登場人物	-	9a6419225c243f99194db18dbb649887c1f71aa414023d45e8327145a3ab1915
+M05	4	id14	text/part0002.html	C01	1	148	148	89	0	M05-C01	3	2	-	第一章　寒波到る	第一章　寒波到る	2=Ⅰ,63=Ⅱ,112=Ⅲ,138=Ⅳ	d2f91169322aa9f936f8a57ff5df755f3ee780f510385bb2468171c711ab21b7
+M05	5	id15	text/part0003.html	C02	1	271	271	83	0	M05-C02	3	2	-	第二章　ヤン提督の箱船隊	第二章　ヤン提督の箱舟隊	2=Ⅰ,48=Ⅱ,89=Ⅲ,131=Ⅳ,195=Ⅴ,238=Ⅵ	92b008c8b5cbaaa631d56f6e141d5c69686d1522aa6904f6f6f57a6e6f8aec3b
+M05	6	id16	text/part0004.html	C03	1	170	170	71	0	M05-C03	3	2	-	第三章　自由の宇宙を求めて	第三章　自由の宇宙を求めて	2=Ⅰ,32=Ⅱ,89=Ⅲ,126=Ⅳ,163=Ⅴ	86a3cbd0ee313e13b7c3527d074252e296f433de2599071c5b0600b57c0819b8
+M05	7	id17	text/part0005.html	C04	1	241	241	62	0	M05-C04	3	2	-	第四章　双頭の蛇	第四章　双頭の蛇	2=Ⅰ,56=Ⅱ,113=Ⅲ,147=Ⅳ,191=Ⅴ	7c6fc032400c24a6f47caeeb808c6d6b64eed01c812aef630535fce3fca43683
+M05	8	id18	text/part0006.html	C05	1	230	230	48	0	M05-C05	3	2	-	第五章　暁暗	第五章　暁闇	2=Ⅰ,53=Ⅱ,119=Ⅲ,190=Ⅳ	ded751b63fb7acec400e8487760351e9f360cb66db926f2b1491501c6b72771d
+M05	9	id19	text/part0007.html	C06	1	264	264	56	0	M05-C06	3	2	-	第六章　連戦	第六章　連戦	2=Ⅰ,36=Ⅱ,88=Ⅲ,146=Ⅳ,197=Ⅴ	6356252ac929f92c287fdc20cb3d21315f982537f5794a83413a3355082935e0
+M05	10	id20	text/part0008.html	C07	1	259	259	45	0	M05-C07	3	2	-	第七章　バーミリオン	第七章　バーミリオン	2=Ⅰ,64=Ⅱ,150=Ⅲ,220=Ⅳ	318a856d911822694b971701fb321ff71a4b2f9a3214e600fc1b6f1bf1260c3e
+M05	11	id21	text/part0009.html	C08	1	204	204	41	0	M05-C08	3	2	-	第八章　死闘	第八章　死闘	2=Ⅰ,38=Ⅱ,106=Ⅲ,151=Ⅳ	8d1e7a1dd0ffb3efa5935eba77a624e1d5cd74f8296e1002091feb326654e6d1
+M05	12	id22	text/part0010.html	C09	1	240	240	53	0	M05-C09	3	2	-	第九章　急転	第九章　急転	2=Ⅰ,58=Ⅱ,79=Ⅲ,141=Ⅳ	e74dae04f44ff419799fdc704996096d9809ad9c106c863a916a1f51d84a692f
+M05	13	id23	text/part0011.html	C10	1	233	233	43	0	M05-C10	3	2	-	第十章　「皇帝ばんざい！」	第十章　 「皇帝ばんざい！」	2=Ⅰ,21=Ⅱ,116=Ⅲ,195=Ⅳ	e9cacbff69f59b71c884b8e4302645df64d8e3ad32701b88d8915882d05f8088
+M05	14	id24	text/part0012.html	COL	1	6	6	0	0	M05-C10	468	2	-	-	-	-	ac1e4680410601a1d9b6ed970ed6e74447b4eb7d7c72496b2b7c58d182b6471e
+M06	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	719541300f95e2bdbcf06dcfcfa8f998e4f05a9f0f5930a058ca6b09c075a3f9
+M06	2	id12	text/part0000.html	NAV	1	11	11	0	0	-	-	-	-	-	-	-	c78b69035bf114550c10dd9dabe54d8ee748107045e5bcd3e5d66a485c4f2e57
+M06	3	id15	text/part0001.html	CAST	1	53	53	5	0	M06-CAST	8	2	-	人物紹介	登場人物	-	929f10624c7a53477226c6914e7c350eed57689ee05cbdd242e62b6c8e64a9aa
+M06	4	id13	text/part0002.html	PRO	1	106	106	71	0	M06-PRO	3	2	-	序　章　地球衰亡の記録	序章　地球衰亡の記録	-	571fb593270f487c72fa9fea010776c7df76f8890f069cf7bce253b3e22e9253
+M06	5	id14	text/part0003.html	C01	1	231	231	91	0	M06-C01	3	2	-	第一章　キュンメル事件	第一章　キュンメル事件	2=Ⅰ,33=Ⅱ,89=Ⅲ,145=Ⅳ,206=Ⅴ	3e1cafd66001eab0340638bfc611eadee0af97dcd8cd60976da15bf142f3ba73
+M06	6	id9	text/part0004.html	C02	1	206	206	45	0	M06-C02	3	2	-	第二章　ある年金生活者の肖像	第二章　ある年金生活者の肖像	2=Ⅰ,39=Ⅱ,100=Ⅲ,129=Ⅳ,176=Ⅴ	7a2e9c580014d2f8f5fa07fd5a689dd467d52bceddeaf505f34ce8eee68e56e3
+M06	7	id5	text/part0005.html	C03	1	181	181	35	0	M06-C03	3	2	-	第三章　訪問者	第三章　訪問者	2=Ⅰ,33=Ⅱ,148=Ⅲ	9def345e2f777be7e4d0dfe9a86ae719e1e31a38c7bd1690dd124858b75d8c39
+M06	8	id7	text/part0006.html	C04	1	256	256	57	0	M06-C04	3	2	-	第四章　過去、現在、未来	第四章　過去、現在、未来	2=Ⅰ,103=Ⅱ,195=Ⅲ,223=Ⅳ	d172a0f2154ad438f4bc2189af8d955c278ea947e5c7a26ae936e7ea38640658
+M06	9	id8	text/part0007.html	C05	1	277	277	51	0	M06-C05	3	2	-	第五章　混乱、錯乱、惑乱	第五章　混乱、錯乱、惑乱	2=Ⅰ,31=Ⅱ,110=Ⅲ,147=Ⅳ,231=Ⅴ	55b09118a76dcbab106775bce6e2c1f8a76005d956da7faefc26d4673bb95c94
+M06	10	id6	text/part0008.html	C06	1	205	205	55	0	M06-C06	3	2	-	第六章　聖地	第六章　聖地	2=Ⅰ,68=Ⅱ,115=Ⅲ,167=Ⅳ	04f8c96636d898a6a0864b5452d760aa62ee4db10856aa81d8d8f3a5912ab2ff
+M06	11	id16	text/part0009.html	C07	1	326	326	58	0	M06-C07	3	2	-	第七章　コンバット・プレイ	第七章　コンバット・プレイ	2=Ⅰ,69=Ⅱ,102=Ⅲ,297=Ⅳ	48bbeb4a14f84bc1744eed598215477626c7687e480dd68ca53838da83cf77be
+M06	12	id11	text/part0010.html	C08	1	250	250	60	0	M06-C08	3	2	-	第八章　休暇は終わりぬ	第八章　休暇は終わりぬ	2=Ⅰ,46=Ⅱ,108=Ⅲ,156=Ⅳ	1a01282d46a23c888192e45c9052af4391cacf8bcc70e46c8347decba81e53cd
+M06	13	id10	text/part0011.html	COL	1	6	6	0	0	M06-C08	502	2	-	-	-	-	cdaeede77a2cf626d543d946b8ce532ca37e636bbc3f93adec77b90ce765d8de
+M07	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	4a79adf63ea9ba465b74b75bfbffbaf3eadeb063fdf5019f25433f8678ad05e1
+M07	2	id11	text/part0000.html	NAV	1	11	11	0	0	-	-	-	-	-	-	-	8457eac6e91d41151251f79f2c8682fe28f5214bcbd084691a39e2febc5f03aa
+M07	3	id12	text/part0001.html	CAST	1	53	53	5	0	M07-CAST	8	2	-	人物紹介	登場人物	-	ff049972b8cfc8529b4375de9128fb33d3517e2972de80fb8842a9a6af3a15a5
+M07	4	id13	text/part0002.html	X02	1	3	3	2	0	M07-CAST	113	2	-	-	-	-	196a7205ef09386ba26ebbed1da2167de8918dbede4a86cd4eab57aa48386d2b
+M07	5	id14	text/part0003.html	C01	1	290	290	102	0	M07-C01	3	2	-	第一章　黄金獅子旗の下に	第一章　黄金獅子旗の下に	2=Ⅰ,66=Ⅱ,119=Ⅲ,145=Ⅳ,162=Ⅴ,261=Ⅵ	f80247a8d40b87b47612080e91d4f42e5968409ba195754592e97d36446cbad5
+M07	6	id15	text/part0004.html	C02	1	242	242	67	0	M07-C02	3	2	-	第二章　すべての旗に背いて	第二章　すべての旗に背いて	2=Ⅰ,25=Ⅱ,107=Ⅲ,141=Ⅳ,193=Ⅴ	247b07740a1c5c844ae4b760bf5df9cc803989c714ec30d19779431f0395731d
+M07	7	id16	text/part0005.html	C03	1	194	194	43	0	M07-C03	3	2	-	第三章　「神々の黄昏」ふたたび	第三章　「神々の黄昏」ふたたび	2=Ⅰ,60=Ⅱ,178=Ⅲ	5aca607cfa5ac445566a2e62f32931b8f0a1b3030b5a73b4db9085e41764174d
+M07	8	id17	text/part0006.html	C04	1	207	207	52	0	M07-C04	3	2	-	第四章　解放・革命・謀略その他	第四章　解放・革命・謀略その他	2=Ⅰ,34=Ⅱ,68=Ⅲ,162=Ⅳ	a42887a1cb5512b2d4b7ddcc4a41f1f4a8d25e68ed579e4de98937708ec78b27
+M07	9	id18	text/part0007.html	C05	1	180	180	35	0	M07-C05	3	2	-	第五章　蕩児たちの帰宅	第五章　蕩児たちの帰宅	2=Ⅰ,30=Ⅱ,83=Ⅲ,120=Ⅳ,163=Ⅴ	dcb46c219e93de84a3361da08dc7a5a7aa08043c4785bf697cfe6dd55aaaf9b3
+M07	10	id19	text/part0008.html	C06	1	231	231	78	0	M07-C06	3	2	-	第六章　マル・アデッタ星域の会戦	第六章　マル・アデッタ星域の会戦	2=Ⅰ,39=Ⅱ,118=Ⅲ,143=Ⅳ,179=Ⅴ	aea8cd3cac41f12945882aa36700cc1a67fe8880d0d06ec49abd82fb5bf37a78
+M07	11	id20	text/part0009.html	C07	1	168	168	61	0	M07-C07	3	2	-	第七章　冬バラ園の勅令	第七章　冬バラ園の勅令	2=Ⅰ,38=Ⅱ,89=Ⅲ,135=Ⅳ	529c263f72939074810686237cfda9f59a9d128cd8587e70e08135371f8f5e83
+M07	12	id21	text/part0010.html	C08	1	246	246	42	0	M07-C08	3	2	-	第八章　前途遼遠	第八章　前途遼遠	2=Ⅰ,70=Ⅱ,107=Ⅲ,166=Ⅳ,198=Ⅴ	b2d1ec96bb959b9aaecb5c0ce2044462029db2901b08ec3edcc10c6ec6d44ff9
+M07	13	id22	text/part0011.html	C09	1	266	266	77	0	M07-C09	3	2	-	第九章　祭りの前	第九章　祭りの前	2=Ⅰ,35=Ⅱ,89=Ⅲ,123=Ⅳ,165=Ⅴ,217=Ⅵ,249=Ⅶ	08f80434129730f5c007970605094c9501c944c5d817f6f382b692cdffb0c45b
+M07	14	id23	text/part0012.html	COL	1	6	6	0	0	M07-C09	534	2	-	-	-	-	0a661026b95cb435022caf271c42d04983df013c8ed449a3a4ff7729e5556757
+M08	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	4a79adf63ea9ba465b74b75bfbffbaf3eadeb063fdf5019f25433f8678ad05e1
+M08	2	id11	text/part0000.html	NAV	1	11	11	0	0	-	-	-	-	-	-	-	183391fb2ff33b10eb31b9ede2fdc79930a9edde4089edd02aba1145a53094c4
+M08	3	id12	text/part0001.html	CAST	1	52	52	5	0	M08-CAST	8	2	-	人物紹介	登場人物	-	e1b060311bde2881de0e758bbb0bdeaf09ddec09ae4439f09e3268d4bbb3c206
+M08	4	id13	text/part0002.html	C01	1	115	115	78	0	M08-C01	3	2	-	第一章　風は回廊へ	第一章　風は回廊へ	2=Ⅰ,40=Ⅱ,81=Ⅲ	712f5aec738ffcd74dd120fb922e344c7cf6d33f1e24ae1dea9cbdb15102ac7a
+M08	5	id14	text/part0003.html	C02	1	244	244	77	0	M08-C02	3	2	-	第二章　春の嵐	第二章　春の嵐	2=Ⅰ,54=Ⅱ,96=Ⅲ,152=Ⅳ,195=Ⅴ,224=Ⅵ	a2db9d9a580ac1076e1907dd55227b241dff352cd4211a8427cd10039db73c99
+M08	6	id15	text/part0004.html	C03	1	196	196	94	0	M08-C03	3	2	-	第三章　常勝と不敗と	第三章　常勝と不敗と	2=Ⅰ,37=Ⅱ,64=Ⅲ,108=Ⅳ,165=Ⅴ	464e35a5ce33bb72437a04b583f912336bcd4d1906f5ac04756251d364640d0e
+M08	7	id16	text/part0005.html	C04	1	228	228	94	0	M08-C04	3	2	-	第四章　万華鏡	第四章　万華鏡	2=Ⅰ,47=Ⅱ,81=Ⅲ,134=Ⅳ,172=Ⅴ	f33a219b3e71ab0fb691442d91185b58f8a1029314efff079d6980c3bdf02631
+M08	8	id17	text/part0006.html	C05	1	298	298	102	0	M08-C05	3	2	-	第五章　魔術師、還らず	第五章　魔術師、還らず	2=Ⅰ,84=Ⅱ,147=Ⅲ,177=Ⅳ,204=Ⅴ,258=Ⅵ	b6b0df1772b10d36285463ef2c2ea828ef2a522f3152ae9beb398d655b576b0b
+M08	9	id18	text/part0007.html	C06	1	294	294	61	0	M08-C06	3	2	-	第六章　祭りの後	第六章　祭りの後	2=Ⅰ,67=Ⅱ,88=Ⅲ,128=Ⅳ,169=Ⅴ,242=Ⅵ	0d1b68764372a76b4e410fe04e22c89857f9c2e27e897306199470ac74b57575
+M08	10	id19	text/part0008.html	C07	1	180	180	46	0	M08-C07	3	2	-	第七章　失意の凱旋	第七章　失意の凱旋	2=Ⅰ,46=Ⅱ,93=Ⅲ,122=Ⅳ	3a84d7432334b5fcf1f3f89d2cafa327dff0f8c5a67a5310a5b67f9974363893
+M08	11	id20	text/part0009.html	C08	1	189	189	75	0	M08-C08	3	2	-	第八章　遷都令	第八章　遷都令	2=Ⅰ,75=Ⅱ,130=Ⅲ	f0337455461a5583d86775daa6f00555ac75bd6bc291541e8f4026bfaeab5224
+M08	12	id21	text/part0010.html	C09	1	239	239	65	0	M08-C09	3	2	-	第九章　八月の新政府	第九章　八月の新政府	2=Ⅰ,65=Ⅱ,125=Ⅲ	3e97cc150c8ed4f9728e51f3117284dba5440ec6c6fc6bcc7cc02308ad7b6b74
+M08	13	id22	text/part0011.html	COL	1	6	6	0	0	M08-C09	480	2	-	-	-	-	ae55d708dfadc649106c75383cf9e0e19366e5e8abe931aa53314398b6f378f5
+M09	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	4a79adf63ea9ba465b74b75bfbffbaf3eadeb063fdf5019f25433f8678ad05e1
+M09	2	id11	text/part0000.html	NAV	1	11	11	0	0	-	-	-	-	-	-	-	0a5128025593144e2f55a516cb1c6b415f08836046d9265e7e2b474a62fd38fd
+M09	3	id12	text/part0001.html	CAST	1	53	53	6	0	M09-CAST	8	2	-	人物紹介	登場人物	-	3129df6d089606c999ed7f3500006314c9075c0a86cd2061f8b5708d1f4cce8f
+M09	4	id13	text/part0002.html	C01	1	211	211	72	0	M09-C01	3	2	-	第一章　辺境にて	第一章　辺境にて	2=Ⅰ,48=Ⅱ,118=Ⅲ,162=Ⅳ,184=Ⅴ	1fc95d0581f155a86b7d62e03dd667aca0695ffdcc3fd80e576d2008123dd5d6
+M09	5	id14	text/part0003.html	C02	1	236	236	91	0	M09-C02	3	2	-	第二章　夏の終わりのバラ	第二章　夏の終わりのバラ	2=Ⅰ,40=Ⅱ,99=Ⅲ,124=Ⅳ,213=Ⅴ	8abeb479f5227437a5a7240f1bbd48c02d8170c07a97f622d0b67ae4f5b120fe
+M09	6	id15	text/part0004.html	C03	1	257	257	74	0	M09-C03	3	2	-	第三章　鳴動	第三章　鳴動	2=Ⅰ,77=Ⅱ,104=Ⅲ,138=Ⅳ,177=Ⅴ,235=Ⅵ	aeece6c736831db6cf0ee695418f3a3b2e7e8363fd75a24cbe20912a87654212
+M09	7	id16	text/part0005.html	C04	1	189	189	96	0	M09-C04	3	2	-	第四章　発芽	第四章　発芽	2=Ⅰ,36=Ⅱ,61=Ⅲ,123=Ⅳ,160=Ⅴ	ee92b94b612dd6491e86f31da9e2023d4b368cddfefc0b60734129cf4f2fe616
+M09	8	id17	text/part0006.html	C05	1	283	283	101	0	M09-C05	3	2	-	第五章　ウルヴァシー事件	第五章　ウルヴァシー事件	2=Ⅰ,41=Ⅱ,86=Ⅲ,168=Ⅳ,262=Ⅴ	2618187d7bacfa5859dcbe3a6bdb5ff885d812d2ab5677c172adc0c3f30e009e
+M09	9	id18	text/part0007.html	C06	1	257	257	112	0	M09-C06	3	2	-	第六章　叛逆は英雄の特権	第六章　叛逆は英雄の特権	2=Ⅰ,65=Ⅱ,137=Ⅲ,188=Ⅳ,236=Ⅴ	ceb7d9b46a8c6a5a3835745355058c5232cc540298dd7a846f0e4f637e01b6d9
+M09	10	id19	text/part0008.html	C07	1	311	311	128	0	M09-C07	3	2	-	第七章　剣に生き……	第七章　剣に生き……	2=Ⅰ,53=Ⅱ,114=Ⅲ,155=Ⅳ,209=Ⅴ,228=Ⅵ	01b233b95bf77a3901d03f3f56470dee3a13b6b40f8c2c2228bd913b67e002bb
+M09	11	id20	text/part0009.html	C08	1	245	245	89	0	M09-C08	3	2	-	第八章　剣に斃れ	第八章　剣に斃れ	2=Ⅰ,32=Ⅱ,81=Ⅲ,141=Ⅳ,189=Ⅴ	7484625448fc3963cf3e0c095c022b17dc550e576796c90afbe440aa81815b49
+M09	12	id21	text/part0010.html	C09	1	201	201	78	0	M09-C09	3	2	-	第九章　終わりなき鎮魂歌	第九章　終わりなき鎮魂歌	2=Ⅰ,33=Ⅱ,70=Ⅲ,99=Ⅳ,149=Ⅴ,173=Ⅵ	20589064f139f92551882f9da2b516ad75264b6e2cf05ed4689cc003f5709879
+M09	13	id22	text/part0011.html	COL	1	6	6	0	0	M09-C09	404	2	-	-	-	-	7f3e34dc4461750a8344dad65dd2c40afa32deb46e5c420901badf6c69c72ce5
+M10	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	af088d6a3b097fa7e45b5ac8d1d0c670834d17e242ff9d6a65879e52a39ac4be
+M10	2	id12	text/part0000.html	NAV	1	12	12	0	0	-	-	-	-	-	-	-	e8dc81b3b680558cd4a04a697741918045dde2aa6ddbb22e0b1b8bb9fb626a3f
+M10	3	id13	text/part0001.html	CAST	1	52	52	4	0	M10-CAST	8	2	-	人物紹介	登場人物	-	fe2279c7c21649ecbd572325b8982fd8e6898fcac2e0c55840b661038d2a38f0
+M10	4	id14	text/part0002.html	C01	1	183	183	110	0	M10-C01	5	2	3	第一章　皇妃誕生	第一章　皇妃誕生	2=Ⅰ,34=Ⅱ,70=Ⅲ,121=Ⅳ,145=Ⅴ	249a3a9b1ec2a54b9eac9b794e6672e752dcee390d33daaa8b1f0a3db73d6379
+M10	5	id15	text/part0003.html	C02	1	224	224	87	0	M10-C02	5	2	3	第二章　動乱への誘い	第二章　動乱への誘い	2=Ⅰ,48=Ⅱ,112=Ⅲ,146=Ⅳ	c07eac53b1784fb730ca29b5f64f016073c654bdcedf8e835bb8ffa214e04a3c
+M10	6	id16	text/part0004.html	C03	1	206	206	78	0	M10-C03	5	2	3	第三章　コズミック・モザイク	第三章　コズミック・モザイク	2=Ⅰ,36=Ⅱ,71=Ⅲ,147=Ⅳ	afa4b6e6c0f309c2e9c18448745b40a5ebee2ccec0d075360793e87c6c1aeb9f
+M10	7	id17	text/part0005.html	C04	1	183	183	74	0	M10-C04	5	2	3	第四章　平和へ、流血経由	第四章　平和へ、流血経由	2=Ⅰ,57=Ⅱ,118=Ⅲ,142=Ⅳ	700624ceb6abcf02b8cfc2ade85c7b011afdeff0c92e8a8fd3189f620daf2382
+M10	8	id18	text/part0006.html	C05	1	171	171	57	0	M10-C05	5	2	3	第五章　昏迷の惑星	第五章　昏迷の惑星	2=Ⅰ,46=Ⅱ,71=Ⅲ,109=Ⅳ	474e394b2d6843e5d7277bf0cab3b1d140ca13eac585c8b5a508a10e82abdd5a
+M10	9	id19	text/part0007.html	C06	1	182	182	68	0	M10-C06	5	2	3	第六章　柊館炎上	第六章　柊館炎上	2=Ⅰ,35=Ⅱ,90=Ⅲ,122=Ⅳ,144=Ⅴ	3ae276af813c75ad479f9fd1b4f7908815f5165bc61ab8c5df9c845433dc54dd
+M10	10	id20	text/part0008.html	C07	1	224	224	116	0	M10-C07	5	2	3	第七章　深紅の星路	第七章　深紅の星路	2=Ⅰ,49=Ⅱ,94=Ⅲ,126=Ⅳ,166=Ⅴ	9ae4f53cbe9f35e8bfdc26b156fa4af1dfc45d41dd10807a8425b4f37daeeb91
+M10	11	id21	text/part0009.html	C08	1	234	234	98	0	M10-C08	5	2	3	第八章　美姫は血を欲す	第八章　美姫は血を欲す	2=Ⅰ,47=Ⅱ,86=Ⅲ,137=Ⅳ,188=Ⅴ	d9e25db226dd32c997a4b9b7b4f8faf982a5b4ec7b1de0c6818aa50af2a20467
+M10	12	id22	text/part0010.html	C09	1	226	226	70	0	M10-C09	5	2	3	第九章　黄金獅子旗に光なし	第九章　黄金獅子旗に光なし	2=Ⅰ,42=Ⅱ,110=Ⅲ,158=Ⅳ,185=Ⅴ	f0556f51f24c5877544dda8728a6d64aac5a4595f4d70659fc8b3fc580dbe574
+M10	13	id23	text/part0011.html	C10	1	251	251	109	0	M10-C10	5	2	3	第十章　夢、見果てたり	第十章　夢、見果てたり	2=Ⅰ,45=Ⅱ,98=Ⅲ,159=Ⅳ,190=Ⅴ	30f82bfd29a9a3b9636790ce6b2986973083dda5a9e2ab31a5e6f052ab08bf5d
+M10	14	id24	text/part0012.html	COL	1	6	6	0	0	M10-C10	506	2	-	-	-	-	5334e9db683f5803f17c56c82d7f2b8883982a21ff3f6276fe0e85fa280e07a3
+G01	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	af088d6a3b097fa7e45b5ac8d1d0c670834d17e242ff9d6a65879e52a39ac4be
+G01	2	id11	text/part0000.html	NAV	1	11	11	0	0	-	-	-	-	-	-	-	e8f7d92610de45fe30e8521746eff1ac89d40c89d578b1385c6e0358c59b1f9e
+G01	3	id12	text/part0001.html	CAST	1	32	32	1	0	G01-CAST	8	2	-	人物紹介	登場人物	-	c7d0ba1b401be56f7bc5382a5f1d4da84be72cd597e94536dd4763b8bb6286a3
+G01	4	id13	text/part0002.html	X02	1	3	3	1	0	G01-CAST	71	2	-	-	-	-	69479e2ff73003d57b689ab3929a90260513d87462962193a1286c1129cce107
+G01	5	id14	text/part0003.html	C01	1	236	236	65	0	G01-C01	5	2	3	第一章　第三次ティアマト会戦	第一章　第三次ティアマト会戦	2=Ⅰ,60=Ⅱ,137=Ⅲ,198=Ⅳ	c5671835923016783c47c9bccd0b9a610d0ef8774831069b5576f98a60b981e5
+G01	6	id15	text/part0004.html	C02	1	212	212	64	0	G01-C02	5	2	3	第二章　蜘蛛の巣	第二章　蜘蛛の巣	2=Ⅰ,61=Ⅱ,86=Ⅲ,145=Ⅳ,178=Ⅴ	55ddd270f1e93890232890141100b83ec8ee0728e451da6a97b45d42a2c92254
+G01	7	id16	text/part0005.html	C03	1	205	205	40	0	G01-C03	5	2	3	第三章　クロプシュトック事件	第三章　クロプシュトック事件	2=Ⅰ,22=Ⅱ,47=Ⅲ,94=Ⅳ,150=Ⅴ,172=Ⅵ	31c2cc4abf440c0f99b6c39621a2469bc65a5da95420dd82c012b5243072e813
+G01	8	id17	text/part0006.html	C04	1	252	252	56	0	G01-C04	5	2	3	第四章　軍規をただす	第四章　軍規をただす	2=Ⅰ,28=Ⅱ,122=Ⅲ,161=Ⅳ	b68bc0d5176f151da2dbe172dcbf38f812b2c7a8d62187a11c7213029d2d1f22
+G01	9	id18	text/part0007.html	C05	1	210	210	46	0	G01-C05	5	2	3	第五章　間奏曲	第五章　間奏曲	2=Ⅰ,47=Ⅱ,107=Ⅲ,154=Ⅳ,183=Ⅴ	b8501c8c666a41b9f1a0fe59718c3c68ec00c5ad2ddce3d64f42f2bb7e36d306
+G01	10	id19	text/part0008.html	C06	1	211	211	52	0	G01-C06	5	2	3	第六章　女優退場	第六章　女優退場	2=Ⅰ,49=Ⅱ,92=Ⅲ,173=Ⅳ	adbe383b92b123b1025e758c5f86e9485237b7092263dc091c9b09b270e49809
+G01	11	id20	text/part0009.html	C07	1	153	153	26	0	G01-C07	5	2	3	第七章　敵、味方、敵、敵、敵……	第七章　敵、味方、敵、敵、敵……	2=Ⅰ,69=Ⅱ,80=Ⅲ,99=Ⅳ	b35de0928a4ce8596e7de2f98a9d92f3304d3e8ecb29ad96bf7f3cb192be9442
+G01	12	id21	text/part0010.html	C08	1	178	178	34	0	G01-C08	5	2	3	第八章　惑星レグニツァ	第八章　惑星レグニツァ	2=Ⅰ,47=Ⅱ,108=Ⅲ,157=Ⅳ	c0d88c64f800ce0c94fd0c99337d8f8862c04cdcaee0eabb8458cee3fee1b674
+G01	13	id22	text/part0011.html	C09	1	203	203	31	0	G01-C09	5	2	3	第九章　我が征くは星の大海	第九章　わが征くは星の大海	2=Ⅰ,40=Ⅱ,76=Ⅲ,157=Ⅳ	07fee0742f2b3c67446181f9649e4a2f1878cb4c8cd2fcdf21d33e058f43d9c3
+G01	14	id23	text/part0012.html	COL	1	6	6	0	0	G01-C09	410	2	-	-	-	-	c663bcf51d4aea0fa9e6a1c0b9f1272cb96f43fd357e7b7eabd2bcf5b5417a01
+G02	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	af088d6a3b097fa7e45b5ac8d1d0c670834d17e242ff9d6a65879e52a39ac4be
+G02	2	id11	text/part0000.html	NAV	1	11	11	0	0	-	-	-	-	-	-	-	b95c1e2a322bdba1ca20e31019c542a6baa263af9ef9b29b15f41c5cce5b23a7
+G02	3	id12	text/part0001.html	CAST	1	25	25	0	0	G02-CAST	8	2	-	人物紹介	登場人物	-	8639037fa25ad69d08605fd46f4a621da819dfc7674edc2abec4e360a79774da
+G02	4	id13	text/part0002.html	C01	1	237	237	28	0	G02-C01	5	2	3	第一章　偶数年のできごと	第一章　偶数年のできごと	-	5106d5e6ead8f676453ef44b0b060b31bb5eb836c0dbe4c8ea59b17998b6ebe8
+G02	5	id14	text/part0003.html	C02	1	238	238	27	0	G02-C02	5	2	3	第二章　はじめての給料	第二章　はじめての給料	-	3512fafb6c45287714bb75dc129c61d88fbae9a83abbb7f7b85bf77b12ec17c9
+G02	6	id15	text/part0004.html	C03	1	258	258	29	0	G02-C03	5	2	3	第三章　全員集合	第三章　全員集合	-	14d3ac01ebe7d3ed8ca3e8dc09d442bf94fb24b7551b3e5479c65b7d90de2c6b
+G02	7	id16	text/part0005.html	C04	1	219	219	16	0	G02-C04	5	2	3	第四章　帝国の提案	第四章　帝国の提案	-	09a14df50d67ba4ae95ef311cad578f18d00a839de707d7cac7a3d87b976776f
+G02	8	id17	text/part0006.html	C05	1	267	267	18	0	G02-C05	5	2	3	第五章　旧住民ＶＳ新住民	第五章　旧住民ＶＳ新住民	-	40ffb4518e1e3c7d5c6467177a9c497c77caf2ebf6bbb696cae1db79474469ae
+G02	9	id18	text/part0007.html	C06	1	232	232	24	0	G02-C06	5	2	3	第六章　捕虜交換式	第六章　捕虜交換式	-	3daacd3abf0903d32ca80dac679a66d796420b3549799a3fe48c7a967a6df765
+G02	10	id19	text/part0008.html	C07	1	222	222	24	0	G02-C07	5	2	3	第七章　ドールトン事件	第七章　ドールトン事件	-	a54884da311715a6ed43b749da4fd4c5db52d0cff4712b2d85d0aaa4b2bad826
+G02	11	id20	text/part0009.html	C08	1	204	204	12	0	G02-C08	5	2	3	第八章　ベンチの秘密会議	第八章　ベンチの秘密会議	-	e3d7e1a134a5a8f8cb727b36feeb06b6dd7d14a6c6f8f24966a499a9b1b9751f
+G02	12	id21	text/part0010.html	C09	1	233	233	16	0	G02-C09	5	2	3	第九章　出撃前夜	第九章　出撃前夜	-	1d8e31056925f68ea06ed5d9b724b0dc1dff4ec2b4b8d7be33c079f2c9676c4a
+G02	13	id22	text/part0011.html	COL	1	6	6	0	0	G02-C09	470	2	-	-	-	-	1c88774b153a97a45bf400379623e66115bcb17a12a2a83b5e247100f3425614
+G03	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	af088d6a3b097fa7e45b5ac8d1d0c670834d17e242ff9d6a65879e52a39ac4be
+G03	2	id11	text/part0000.html	NAV	1	10	10	0	0	-	-	-	-	-	-	-	a08a6311aa265f135b13a610f04ddc7bf2f2108b2380edbecd9bd584a5b00ffa
+G03	3	id12	text/part0001.html	CAST	1	34	34	1	0	G03-CAST	8	2	-	人物紹介	登場人物	-	0f48edc12c38205b935b2f33d5e3bc7691eb352430bb226e9072bbc880147a76
+G03	4	id13	text/part0002.html	C01	1	168	168	52	0	G03-C01	5	2	3	第一章　ヴァンフリート星域の会戦	第一章　ヴァンフリート星域の会戦	2=Ⅰ,32=Ⅱ,66=Ⅲ,139=Ⅳ	e816d68d909e2c6d4c135af265d25420da93fe57271b2eac67a9e51afb226a1c
+G03	5	id14	text/part0003.html	C02	1	225	225	80	0	G03-C02	5	2	3	第二章　三つの赤	第二章　三つの赤	2=Ⅰ,44=Ⅱ,95=Ⅲ,126=Ⅳ,168=Ⅴ	b94f558b92407539bb629f63b05d4c89d89740a78057df8a5f0caeee95bbe172
+G03	6	id15	text/part0004.html	C03	1	226	226	81	0	G03-C03	5	2	3	第三章　染血の四月	第三章　流血の四月	2=Ⅰ,40=Ⅱ,102=Ⅲ,151=Ⅳ,177=Ⅴ	0b1a8b27b9b398e067f87711decf89b82f22eb0c08e046e16c8f6b7237304cad
+G03	7	id16	text/part0005.html	C04	1	209	209	55	0	G03-C04	5	2	3	第四章　混戦始末記	第四章　混戦始末記	2=Ⅰ,43=Ⅱ,88=Ⅲ,141=Ⅳ	1c316b5ebd1f6ca2503298206327b7113c29f901b14114725b82eeec7fd1375b
+G03	8	id17	text/part0006.html	C05	1	259	259	50	0	G03-C05	5	2	3	第五章　初夏、風強し	第五章　初夏、風強し	2=Ⅰ,46=Ⅱ,96=Ⅲ,145=Ⅳ,199=Ⅴ	28c5a02a9ae33fc6ad8460e391e2dbf9503db94d5bc15b9275297656795b04cd
+G03	9	id18	text/part0007.html	C06	1	222	222	68	0	G03-C06	5	2	3	第六章　伯爵家後継候補	第六章　伯爵家後継候補	2=Ⅰ,44=Ⅱ,106=Ⅲ,180=Ⅳ	1ca8109bd00ba4dadf9cfe7ffa671f95eb823cece1d29600b12e5efd32c0657b
+G03	10	id19	text/part0008.html	C07	1	251	251	88	0	G03-C07	5	2	3	第七章　真実は時の娘	第七章　真実は時の娘	2=Ⅰ,59=Ⅱ,113=Ⅲ,147=Ⅳ,196=Ⅴ	122eba418e93d7cfa71232dda6ec974409865a04ca1dc35758e2c08cbe6bb592
+G03	11	id20	text/part0009.html	C08	1	262	262	74	0	G03-C08	5	2	3	第八章　千億の星、ひとつの野心	第八章　千億の星、ひとつの野心	2=Ⅰ,62=Ⅱ,104=Ⅲ,135=Ⅳ,194=Ⅴ	fda8e26eca21eff32096b274becc31cfd129d421c9308a9804d8a53b74389bfd
+G03	12	id21	text/part0010.html	COL	1	6	6	0	0	G03-C08	528	2	-	-	-	-	c31ba084525ccfbad9f4134b73188f87e15cf49f230d330f9bda7a5ada24668c
+G04	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	4a79adf63ea9ba465b74b75bfbffbaf3eadeb063fdf5019f25433f8678ad05e1
+G04	2	id11	text/part0000.html	NAV	1	11	11	0	0	-	-	-	-	-	-	-	12e94bd31118367f0af5ff91cd7535206b786854c95ab94f0c59fd3c770f9fff
+G04	3	id12	text/part0001.html	CAST	1	25	25	2	0	G04-CAST	8	2	-	人物紹介	登場人物	-	0dc527a21aa3628ae90fd123bd6bc977c46de2be4a3359ba09895df07f21785a
+G04	4	id13	text/part0002.html	C01	1	159	159	34	0	G04-C01	3	2	-	第一章　英雄のあたらしい仕事	第一章　英雄のあたらしい仕事	2=Ⅰ,42=Ⅱ,129=Ⅲ	70e3fc0780b803d9e647f2ac91dd26d6ed1de22ca6a331b8adca5c82ee6a2faf
+G04	5	id14	text/part0003.html	C02	1	180	180	52	0	G04-C02	3	2	-	第二章　過去へのささやかな旅	第二章　過去へのささやかな旅	2=Ⅰ,49=Ⅱ,84=Ⅲ,127=Ⅳ	a1c881cc71db21dc73bb599f3ba15c18a868befdefc88c93c298f639e3a553c5
+G04	6	id15	text/part0004.html	C03	1	156	156	43	0	G04-C03	3	2	-	第三章　第二次ティアマト会戦記	第三章　第二次ティアマト会戦記	2=Ⅰ,46=Ⅱ,68=Ⅲ,123=Ⅳ	12884d07dc8de9de110c60cc843c81892e6304825978335107ff1c0b508fd3f5
+G04	7	id16	text/part0005.html	C04	1	163	163	39	0	G04-C04	3	2	-	第四章　喪服と軍服のあいだ	第四章　喪服と軍服のあいだ	2=Ⅰ,65=Ⅱ,103=Ⅲ,114=Ⅳ	a530a967721622a9efeba9100b484726f0cda332a69dfbe603f9df7c2ee9f204
+G04	8	id17	text/part0006.html	C05	1	169	169	41	0	G04-C05	3	2	-	第五章　収容所惑星	第五章 収容所惑星	2=Ⅰ,57=Ⅱ,105=Ⅲ	2e5d662d2e5cd6df4e59fe9eec41d0d2c9b541d108a476c6dc73635ab649d3c1
+G04	9	id18	text/part0007.html	C06	1	261	261	26	0	G04-C06	3	2	-	第六章　捕虜と人質	第六章　捕虜と人質	2=Ⅰ,95=Ⅱ,187=Ⅲ	3293917cd0005e200f318323b22ec1dd60ca5c97f827afb3aef00cbb5485f43a
+G04	10	id19	text/part0008.html	C07	1	259	259	26	0	G04-C07	3	2	-	第七章　顕微鏡サイズの叛乱	第七章　顕微鏡サイズの叛乱	2=Ⅰ,57=Ⅱ,103=Ⅲ,152=Ⅳ,206=Ⅴ	533106da89df56956bb1b6d496988f76091957483a9c5b7bce2287e05d2322a0
+G04	11	id20	text/part0009.html	C08	1	164	164	34	0	G04-C08	3	2	-	第八章　過去からの糸	第八章　過去からの糸	2=Ⅰ,23=Ⅱ,72=Ⅲ,133=Ⅳ	90d5f14607db44f0dd588135d8175ce3e710a699becfb0eaf9d1c103bddf1cef
+G04	12	id21	text/part0010.html	C09	1	201	201	76	0	G04-C09	3	2	-	第九章　出口をさがす旅	第九章　出口をさがす旅	2=Ⅰ,27=Ⅱ,64=Ⅲ,82=Ⅳ,129=Ⅴ,180=Ⅵ	2ace20b0b4634ad71b5fa7b03498abc5ec657c8652abdc42665fd53bb152695f
+G04	13	id22	text/part0011.html	COL	1	6	6	0	0	G04-C09	404	2	-	-	-	-	225e5582a94080b1fc85d0986292b21140ae7b2b20f1dd9f19b965f43d044c21
+G05	1	titlepage	titlepage.xhtml	COVER	0	0	0	0	0	-	-	-	-	-	-	-	af088d6a3b097fa7e45b5ac8d1d0c670834d17e242ff9d6a65879e52a39ac4be
+G05	2	id11	text/part0000.html	NAV	1	7	7	0	0	-	-	-	-	-	-	-	6881ca9d3f39e18504ff7d8b2489678579e8645a2ed7c158b6ec2593cc2f6fe0
+G05	3	id12	text/part0001.html	DAGON	1	343	343	80	0	G05-DAGON	10	2	8	ダゴン星域会戦記	ダゴン星域会戦記	-	11d8170e5803a1780f700d96fe3fbe8a0c13c3b6ba98ddc0622dc0d492bd58fd
+G05	4	id13	text/part0002.html	SILVER	1	244	244	55	0	G05-SILVER	5	2	3	白銀の谷	白銀の谷	-	2409d193e3ee02c44ccef5892ace5976e6ed10f4319bbc43a7a787705b613863
+G05	5	id14	text/part0003.html	GOLDEN	1	464	464	80	0	G05-GOLDEN	5	2	3	黄金の翼	黄金の翼	-	2c36ab523d695e60239aafa6f1a371ab5499767080ada158142be003ae991cdc
+G05	6	id15	text/part0004.html	MORNING	1	328	328	56	0	G05-MORNING	5	2	3	朝の夢、夜の歌	朝の夢、夜の歌	2=Ⅰ,43=Ⅱ,79=Ⅲ,155=Ⅳ,202=Ⅴ,258=Ⅵ	debd5982e1735912a7ddad41571d7067278c77fbcfa0cfa4a63b1e67746f07b2
+G05	7	id16	text/part0005.html	MORNING	329	329	1	0	0	G05-MORNING	660	2	-	-	-	-	5c8a01f3fe5cd877420cd2948586664c3d30e5503c202ca284469cb21ded26e7
+G05	8	id17	text/part0006.html	DISHONOR	1	376	376	64	0	G05-DISHONOR	5	2	3	汚名	汚名	-	093b329c7ddde629412cf90335a16b12e6b412fe72e3ae63d0a926665982995e
+G05	9	id18	text/part0007.html	INTERVIEW	1	609	609	36	0	G05-INTERVIEW	5	2	3	田中芳樹ロングインタビュー	『銀河英雄伝説』のつくりかた	-	7d26cd26f6e75c89cdd739a5339e232ee21b5333f1a483f13679d70122a945ed
+G05	10	id19	text/part0008.html	COL	1	6	6	0	0	G05-INTERVIEW	1222	2	-	-	-	-	b34ec075d0ba267d4c80ed7fd3b951b012bde1173790c605dffd3f7fe8eff278
