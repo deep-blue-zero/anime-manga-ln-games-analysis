@@ -4,8 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-last_updated: 2026-12-21
-targeted_revision: AV-2026-12-21E
+last_updated: 2026-12-27
+targeted_revision: AV-2026-12-27F
 ---
 
 # Trust, Fear, and Power Mechanics Ledger
@@ -1342,6 +1342,16 @@ For current use of TF-E13 and TF-E14 apply [RL1–29](../04%20V2%20Evidence%20an
 - **TF-E14-01–03.** Keep the first report at W465.208 as `恐惧`. Japanese 87 adds particles. A captive laughs against a spoken refusal. The DJ's demand for a raised hand receives a slap. Self-application in his explanation, mechanical effects and a blow that does move Luo Li are consistent with two uses of his ability. His estimate of remaining Trust is qualitative. Separate the glove control, the two displays, the existing bat and inconclusive counts and readings (RL14–15, 20–23).
 - **04–09.** Use RL24–27. Repeated sound under the verdict, then much more exposed. The supervisor calls out a leak. At W1172 the leak is named. Strong identification of the drops by context. Contrast branches reaching Shindig with a bead over an open glove. Pickup, bare contact and immunity unestablished. Local suppression fits. Credit alien provenance, complete suppression and extension even to Trust to Luo Tong. An official asks about disabling powers. Preserve medicine as a prospect and approval for a survey only. The plea about torment and the marks are grounds for concern, no complete mechanism.
 
+### AV-2026-12-27F · Powers a witness can still believe in
+
+Read the E15–18 entries through [G1–23](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J1–19](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md). For the speakers compare Document 17 §§30–31.
+
+- **TF-E15-01–04.** Wang Yi’s reserve and dislike of noise have a history before the public role. Emotional difficulty is a judgment repeated later. No date of onset or clinical diagnosis. Compare a sentence about the mouth becoming harder to open with what the jaw actually does at the empty bed (W282–285, W1048–1059). The account of constraint is unusually articulate. Don't require the people in the scene to hear it (G1–3, G8–10).
+- **TF-E16-01–05.** Family grievances, tears on Wang Yi's face, Luo Li's envy, a thud and a change in the light. Strong case for amplification. The lamp changes late. It cannot date the first induced tear. The dinner knife is recoverable on either side of a gap. Particles refill the arm. A renewed claim on rank outlasts the appeal for mercy. Plausible contact of a sphere with Wang Yi’s neck after dispersal. No secure penetration, cure, death or independence from others (G16–19).
+- **Experiment.** The man on the phone reports smooth progress, expects something already to have happened and says further experiments are arranged. The falling figure is a different observation. Read G14 with J14–15. Liu Zhen is very likely the masked speaker and explicitly makes a claim for stability and control. The later chambers have different readings and a different witness, very likely Shang De. No sequence measures a growth in Fear between these devices.
+- **TF-E17-01–04.** Correct the first speaker to **Vortex** (W546–552). Distinguish what people are prepared to confer after the Downfall, what they still remember and what a hero can do without belief in himself. Two conversations, two voices. A-Sheng's wife opens her eyes, yet dies. Vortex declines the offer to treat his injured hand. Neither event isolates the cause of a failure. The wrist shines too brightly to settle the numbers (J2–3, J6).
+- **05–08 and TF-E18-01–02.** Net, threat, visible change. Later four brief presentations of cyan eyes before the vow. No settled trigger. Vortex stops debris and directs air and matter against Big Johnny. An announced direct attempt to make him disappear fails to keep him out of view. The cut breaks the trajectory. At the hospital Vortex doubles over coughing while `消失` (“Disappear”) is still on screen. The same word can dismiss somebody in anger. Evidence of an effect reaching Big Johnny directly, a general energy law or biological equivalence to the recovered matter is missing. Preserve the scope of Luo Tong's argument and his listener's question (J5, J8–9, J12–13).
+
 ## P2-TF master rule table
 
 | ID | Stabilized rule | Authority | Important limits / exceptions |
@@ -1351,7 +1361,7 @@ For current use of TF-E13 and TF-E14 apply [RL1–29](../04%20V2%20Evidence%20an
 | P2-TF-03 | **Public expectation can constrain the bearer as well as empower them.** | Nice, Xiao Yueqing, Ghostblade, Queen-adjacent cases | Constraint can be bodily, behavioral, affective, or role-based; there is no demonstrated universal formula for severity. |
 | P2-TF-04 | **A bearer can reject, revise, or cease inhabiting a Trust-bearing identity; external Trust and bearer self-relation are separable.** | Lin rejecting Nice, Lucky Cyan, A-Sheng, A-Hu | The source does **not** establish a separate numeric “self-Trust meter.” |
 | P2-TF-05 | **A bearer's ability to receive/inhabit recognition affects effective use of a socially sustained identity.** | A-Sheng, A-Hu, Nice | This is a receptivity/self-relation model, not a proven multiplicative power equation. |
-| P2-TF-06 | **Trust can persist through social memory after withdrawal from active herohood.** | A-Sheng/Vortex discussion | Exact decay rate, whether memory alone is sufficient, and persistence duration remain open. |
+| P2-TF-06 | **Vortex expects recognition to sustain power after retirement.** | E17 W1019–1062, J6 | Strong as a claim on A-Sheng. Sufficiency, decay and duration open. |
 | P2-TF-07 | **Trust quantity is not a simple monotonic combat-power scale.** | Queen's question about Bowa (QR9), equipment-mediated Luo Li, multiple specialist cases | Rank/Trust can correlate with capability and public success without determining every matchup. |
 | P2-TF-08 | **Trust can be redistributed, contested, or reassigned across competing bearers or disclosed identities.** | E-Soul succession, Lin/Nice, public-revelation cases | No universal transfer percentage or conservation law is established. |
 | P2-TF-09 | **Relational recognition can seed hero manifestation before mass recognition.** | Yang Cheng/Pomelo; A-Hu/Xinya | Do not convert this into “one believer = one Trust point.” |
@@ -1364,7 +1374,7 @@ For current use of TF-E13 and TF-E14 apply [RL1–29](../04%20V2%20Evidence%20an
 | P2-TF-16 | **Trust can reverse into Fear under catastrophic public moral reinterpretation.** | Zero history | E24 demonstrates rapid reversal at historical scale; it does not establish a universal numeric conversion equation or conservation law. |
 | P2-TF-17 | **Extremely concentrated Trust can produce godlike/apotheotic capability.** | E21 doctrine + Zero history | Exact threshold and whether all bearers could become godlike under identical Trust remain open. |
 | P2-TF-18 | **Trust and Fear coexist as cross-person causal forces that move consequences among people's lives/worlds.** | E24 X explanation + domino montage | This is explicit in-world explanation. It does not make every montage adjacency a literal one-step causal edge. |
-| P2-TF-19 | **The possibility of material protection puts a real limit on confident generalization about Trust and Fear.** | E14 W896–990, W1126–1132 and W1248–1319 (RL20–26), compare E15–18 | Strong fit to the proposed material explanation. Preserve the breadth of Luo Tong's claim as his. Range, mechanism and relevance to Big Johnny open. |
+| P2-TF-19 | **The possibility of material protection puts a real limit on confident generalization about Trust and Fear.** | E14 W896–990, W1126–1132 and W1248–1319 (RL20–26), compare E18 W161–200, W610–665 (J9, J13) | Strong fit to the proposed material explanation. Preserve the breadth of Luo Tong's claim as his. Range, mechanism and relevance to Big Johnny open. |
 | P2-TF-20 | **Non-human personhood does not exclude Trust responsiveness.** | A-Hu | A-Hu proves at least one non-human bearer can receive mechanically effective social belief. Do not generalize all animals or extraterrestrial beings. |
 | P2-TF-21 | **Media/institutional systems are part of the mechanics environment because they allocate attention, expectation, reputation, and fear.** | FOMO, agencies, rankings, Tree Man/Nice, Association | Media does not “create power from nothing”; it changes the social conditions under which Trust/Fear accumulate. |
 | P2-TF-22 | **Visibility can constrain covert violence through anticipated public judgment.** | FOCUS/FOMO interventions, E23–E24 | This is a social-operational constraint, not a supernatural shield. |
@@ -1388,7 +1398,7 @@ The following cases prevent an overly simple “more Trust = more power = better
 | Queen/Bowa | The comparison with earlier Trust is a character's assessment. The fist and the returning edge make total restraint unsafe to assume (QR3, QR9–10). |
 | Luo Li | Equipment/material efficacy complicates any assumption that all hero effectiveness is directly generated by Trust. |
 | Ghostblade | Trust can harden an absence/trait into a restrictive public image rather than simply grant a new positive capability. |
-| A-Sheng | Social memory can sustain capability while the bearer says external Trust is functionally useless without self-belief/receptivity. |
+| A-Sheng | Vortex invokes continued recognition. A-Sheng questions its use without self-belief. See J3 and J6 for the two conversations. |
 | Big Johnny / alien material | Compare the reported properties of recovered material to later biological questions. Shared origin and identical properties are unproved. |
 | Smile | Fear can occupy the very identity sign that previously sustained heroic function. |
 | Liang | Fear itself can be received and returned as harm. |
