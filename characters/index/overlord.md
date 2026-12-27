@@ -491,6 +491,7 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v10`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 10.; continuity `japanese-light-novels`
   - `v14`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 14.; continuity `japanese-light-novels`
 - Reviewed current evidence:
+  - [`claim-ledger` — Disclosure and claim ledger: OVL-CLM-0174 on her conversion under Nazarick](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`command-world-ledger` — Command and world ledger: OVL-CHR-0075 with its volume updates and qualification row OVL-MQ-0044](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v10-deep-reading` — V10 deep reading: viewpoint as Eight Fingers executive under Nazarick (sections B, E)](../../series/overlord/readings/OVL_V10_DEEP_READING.md)
   - [`v14-deep-reading` — V14 deep reading: the trial, her devotion to Ainz and the evacuation (sections B, E)](../../series/overlord/readings/OVL_V14_DEEP_READING.md)
@@ -544,10 +545,13 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - _None._
 - Analytical coverage:
   - `v05`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 05.; continuity `japanese-light-novels`
+  - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06.; continuity `japanese-light-novels`
   - `v14`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 14.; continuity `japanese-light-novels`
 - Reviewed current evidence:
+  - [`claim-ledger` — Disclosure and claim ledger: OVL-CLM-0064 and 0072 on her dread of Renner and her resurrection magic](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`command-world-ledger` — Command and world ledger: OVL-CHR-0067 with its volume updates and qualification row OVL-MQ-0034](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v05-deep-reading` — V05 deep reading: Blue Rose leadership, policy debate and unease about Renner (sections B, C)](../../series/overlord/readings/OVL_V05_DEEP_READING.md)
+  - [`v06-deep-reading` — V06 deep reading: her viewpoint sections in the capital battle, faith, difficulty assessment and command (focalization and roster sections)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
   - [`v14-deep-reading` — V14 deep reading: viewpoint meeting with Azuth and the Black Scripture, then removal by her own team (sections B, C, E)](../../series/overlord/readings/OVL_V14_DEEP_READING.md)
 
 <a id="mare-bello-fiore"></a>
@@ -708,6 +712,7 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v03`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 03.; continuity `japanese-light-novels`
   - `v14`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 14.; continuity `japanese-light-novels`
 - Reviewed current evidence:
+  - [`claim-ledger` — Disclosure and claim ledger: OVL-CLM-0038 on the creator-mimicry Albedo saw through](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`command-world-ledger` — Command and world ledger: OVL-CHR-0046 with its volume updates and qualification row OVL-MQ-0019](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v03-deep-reading` — V03 deep reading: Treasury meeting with Ainz (sections B, E)](../../series/overlord/readings/OVL_V03_DEEP_READING.md)
   - [`v14-deep-reading` — V14 deep reading: disguised as Ainz against the Platinum Dragon Lord, and the unmasked debrief (sections B, E)](../../series/overlord/readings/OVL_V14_DEEP_READING.md)
@@ -886,6 +891,7 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v07`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 07.; continuity `japanese-light-novels`
   - `v14`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 14.; continuity `japanese-light-novels`
 - Reviewed current evidence:
+  - [`claim-ledger` — Disclosure and claim ledger: OVL-CLM-0092 on the continental mobilization and the limits of his knowledge](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`command-world-ledger` — Command and world ledger: OVL-CHR-0093 with its volume updates and qualification row OVL-MQ-0056](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v07-deep-reading` — V07 deep reading: intermission with Rigrit on Players and Wild Magic (sections B, E)](../../series/overlord/readings/OVL_V07_DEEP_READING.md)
   - [`v14-deep-reading` — V14 deep reading: remote-armor combat and retreat judgments (sections B, C, E)](../../series/overlord/readings/OVL_V14_DEEP_READING.md)
@@ -913,6 +919,7 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v10`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 10.; continuity `japanese-light-novels`
   - `v14`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 14.; continuity `japanese-light-novels`
 - Reviewed current evidence:
+  - [`claim-ledger` — Disclosure and claim ledger: OVL-CLM-0064 and 0174 on his diagnosis of Renner and his doomed resistance](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`command-world-ledger` — Command and world ledger: OVL-CHR-0072 with its volume updates and qualification row OVL-MQ-0038](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v05-deep-reading` — V05 deep reading: diagnosis of Renner with Raeven (sections B, C)](../../series/overlord/readings/OVL_V05_DEEP_READING.md)
   - [`v10-deep-reading` — V10 deep reading: first sustained viewpoint and statecraft (sections E, H)](../../series/overlord/readings/OVL_V10_DEEP_READING.md)
@@ -963,5 +970,6 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
 - Analytical coverage:
   - `v15`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 15.; continuity `japanese-light-novels`
 - Reviewed current evidence:
+  - [`claim-ledger` — Disclosure and claim ledger: OVL-CLM-0183 on her childhood trauma and conduct toward the Eleventh Seat](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`command-world-ledger` — Command and world ledger: OVL-CHR-0064 with its volume updates and monograph queue watch](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v15-deep-reading` — V15 deep reading: abuse recalled in a lucid dream and the waking scene before deployment (sections B, C, E)](../../series/overlord/readings/OVL_V15_DEEP_READING.md)
