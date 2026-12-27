@@ -826,6 +826,14 @@ These entries correct [CM_CP08](checkpoints/CM_CP08.md) and the live rows change
 
 **For the author:** CP07 §6.1 also used other `CM-MC-0018` cells in senses that differ from the CP08 legend. `S4` cites institutional scenes beside the sibling negotiation, and `D11` cites where she appears more than how her power works. Match each cell to its defined meaning before `CM_CP09`. If a scene shows Nayuta weighing competing values or grieving, cite it and update `S6`.
 
+### Errata to `CM-TX-0016` and the V16 records (2026-12-27)
+
+These entries correct the [V16 reading](readings/CM_JP_V16_READING.md) and the register rows that repeat it. The reading and the frozen forecasts keep their accepted wording. The corrections rest on the committed records. No page was reinspected for them, and they use no new `CM-R` ID.
+
+| Record corrected | Correction | State |
+|---|---|---|
+| Scar visibility "confirmed", or the reader-only reading "falsified", "broken" or "resolved": V16 reading §4.2, §7.2; `CM-R-0177`, `CM-C-0092.v4`, `CM-C-0135.v1`, the V16 carry-forward row for `CM-D-0056`, and the `CM-V-0013` note in the visual register | The only evidence is Miri's line on `i0096` P2, which ends in `らしいよ` (“reportedly / I hear”). It is a `THIRD_PARTY_REPORT`: it shows that the rumor circulates, not that anyone saw the scars. No V16 record cites a character shown seeing them. The line weighs against a convention only readers can see, but does not exclude it. | QUALIFIED in the live rows; `CM-D-0056` stays OPEN, as the V16 reading §7.2 also records. |
+
 ## Cross-Artifact Dependencies (`CM-DEP`)
 
 | Dependency ID | Upstream | Downstream | Trigger | Owner / Review | Disposition |
