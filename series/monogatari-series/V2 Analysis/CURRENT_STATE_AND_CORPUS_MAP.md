@@ -32,7 +32,7 @@ macrp_run:
   held_artifacts:
     - series/monogatari-series/V2 Analysis/CURRENT_STATE_AND_CORPUS_MAP.md
     - series/monogatari-series/V2 Analysis/06 Archive and Manifests/MO27/
-  next_stage: Complete specialist returns and reconcile the evidence by occurrence.
+  next_stage: Complete the longitudinal and supporting character comparisons, then reconcile findings in publication order.
 ```
 
 The local Codex principal owns integration and publication on `series/monogatari-series`. Detached participants inspect assigned Japanese sources and return separate findings. [Run record](06%20Archive%20and%20Manifests/MO27/RUN.md) and [baseline](06%20Archive%20and%20Manifests/MO27/BASE.md) document scope and exclusions. D22–D25 candidates remain outside current authority until accepted. This operation leaves the five checkpoints and all historical readings intact.
