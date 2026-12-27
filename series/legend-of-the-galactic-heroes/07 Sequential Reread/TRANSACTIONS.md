@@ -60,3 +60,21 @@ The independent review accepted the division of duties, structural arithmetic, a
 ## Accepted partitions
 
 At initialization the high-water mark is NONE. The first permitted operation is M01. There is no SR1 source finding or inspection credit at initialization. Subsequent entries bind complete unit records by path and by the atomic commit that introduced them. Resolve that commit through the first addition of the reading in path history.
+
+### M01 · 銀河英雄伝説１　黎明篇
+
+Entry after NONE at `b32d4f5da90bbd58597186ad60afb6119ad31074`. Integration of the analysis belongs to the principal. The unit advances only in the commit containing this partition, the present entry and the updated operational fields. The resulting mark is M01. The next authorized reading is M02.
+
+The force of a warning depends on who hears it and can respond. The case that exceptional judgment suffices has a real hearing at Astarte. Its limits become clear at Iserlohn, in the occupied systems and in the settlement after Amritsar. Advice given in private can restrain a commander, but the same privileged access can narrow the circle of those entitled to object. The Alliance’s decision to combine commands at the fortress places an officer who wants to retire in an even more prominent public position.
+
+| File | Responsibility | SHA-256 |
+|---|---|---|
+| [Reading](M01/READING.md) | Interpretation, narrative and exit | `c0bf1e4c5dfd52616b9427539c1a76fc48ba0d8629dd2f871f13d9df23e134a7` |
+| [Ledger](M01/LEDGER.md) | Cumulative partition and immutable forecasts | `54b2947672b99b7bd9f08957a2315aec69977755c62e5b2a4b24dbcb0f77cdd5` |
+| [Findings](M01/FINDINGS.md) | Legacy comparison and dependencies | `11f68c76b52a11ac4f97cfeb0da275578ea902e3f7936faaf3970ccdbbd4ca40` |
+| [Checkpoint](M01/CHECKPOINT.md) | Substantive state reconciliation | `b5b2e79f280083c11b317074f9d2cda601ca00f6d0f3143f1541b7c4fbbce663` |
+| [Review](M01/REVIEW.md) | Participation, coverage, revisions and decision | `9c1014879bbe71d9bff38ecb7c87900f87c2b4f4aed3e109b57e9a618775a0b0` |
+
+Key ranges include E01–E210, K01–K32, P01–P23, S01–S64, R01–R67, A01–A16, B01–B16, F01–F26, V01–V52. The participants’ unique counts and spans are in [Review](M01/REVIEW.md). 3472 explicit locator expressions across the files above resolved against the locked witness records. The union covers 3301 distinct addressed blocks, including any cited predecessors and coverage spans. This count measures retrievability. 405 Japanese corner-bracket spans received literal lookup. All quoted spans resolve in the blocks cited on the corresponding analytical lines, including ruby. Twelve additional script warnings arise from a title split between adjacent readings at C03.108 and the image characters at C04.156 and C05.197. All were checked directly. The other script checks include the book title at COL.1 and Pastore’s name in R11, anchored by C02.3.
+
+The early checkpoint binds those competing accounts at a change of sovereign and two concentrations of command. Follow its references to the full readings, claims and contrary evidence. Reopen the tests of delegated authority, personal access, military restraint, civilian attribution and the two households at the next actual opportunity. P11, P14 and P21 remain open. In P16, evidence of Trunicht’s political calculation leaves open whether he acted from that motive alone.
