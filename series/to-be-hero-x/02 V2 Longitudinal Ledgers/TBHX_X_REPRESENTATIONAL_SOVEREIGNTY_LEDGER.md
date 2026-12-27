@@ -5,10 +5,10 @@ scope: X_E20-E24
 scale: longitudinal_specialist
 responsibility: x_representational_world_state_mechanics
 status: active_provisional
-last_updated: 2026-12-21
-revision: AV-2026-12-21D
+last_updated: 2026-12-27
+revision: AV-2026-12-27G
 generation: V2
-source_boundary: Chinese-original audiovisual evidence through complete Episode 24 targeted motion audit; E01-E24 sequential pass frozen, E11 and E22–24 WEB comparison in QR5
+source_boundary: Chinese-original audiovisual evidence through complete Episode 24 targeted motion audit; E01-E24 sequential pass frozen, E11 and E22–24 WEB comparison in QR5, E20 return with E11 and E18 controls in R27–28
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -59,6 +59,14 @@ Evidence:
 
 **Open:** literal bodily transformation, disguise, representational rewrite, or hybrid.
 
+**AV-2026-12-27G · X-RS-01–02.** [R27–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) distinguish three things that can be very close in a summary. W gives WEB seconds.
+
+| E20 | Evidence | Limit |
+|---|---|---|
+| W1423–1425 | Fingers, coin and console. A clack. A magazine carried away. | Ordinary purchase plausible. No secure interior view of the stand. |
+| W1429.625–1432.583 | Raised hand, a crack closely matching the E11 sound in QR5, burst, changed hand, city in pieces. Weak match with the E18 musical control. | Strong inference of a snap. Contact itself is masked. No matching sound can supply a missing picture. |
+| W1431–1457 | Public announcement and title, then the man on the roof. | Strong connection with the reader when taken with E21. No continuous view of a body changing or demonstration of the time required. |
+
 ### X-RS-02 — snap as recurrent execution/transition cue
 
 **Episodes:** E20–E23.
@@ -71,7 +79,7 @@ Evidence:
 
 **State:** `STRONGLY SUPPORTED CUE`.
 
-**Do not claim:** snap is necessary or sufficient for every X effect.
+**Do not claim:** snap is necessary or sufficient for every X effect. Keep a shared sound, a visible gesture and a causal requirement separate (R27).
 
 ### X-RS-03 — self-rendering plurality
 
@@ -179,7 +187,7 @@ Not yet established as:
 ### Coin
 
 Current evidence:
-- handled before E20 civilian/public transition;
+- handled before the E20 transition, several seconds before the louder crack (R27),
 - recurrent X motif;
 - appears in action/history imagery;
 - E24: X says he thought the coin invited him onto the hero path;

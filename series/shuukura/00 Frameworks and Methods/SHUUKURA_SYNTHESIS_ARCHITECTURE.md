@@ -5,14 +5,14 @@ artifact_type: synthesis_architecture
 series: "Shuukura / 週に一度クラスメイトを買う話"
 series_id: shuukura
 generation: SHUUKURA_V2
-version: "0.2"
+version: "0.3"
 status: active_provisional
 scope: "Single-home evidence accumulation, source lanes, synthesis dependencies and completion gates"
-source_boundary: "Governing architecture for frozen inventory SHUUKURA-V2-20261017-I1; no literary findings in this artifact"
+source_boundary: "Governing architecture for frozen I1 and its completed BW and LN10 additions. No literary findings."
 canonical_home: series/shuukura/00 Frameworks and Methods/SHUUKURA_SYNTHESIS_ARCHITECTURE.md
 created: "2026-10-17"
 planning_date: "2026-10-16"
-review_status: OWNER_ADOPTED_FOR_AUTHORIZED_V2_EXECUTION
+review_status: OWNER_APPROVED_LN_PRIMARY_WEB_COMPARISON_WITHIN_I1
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -29,9 +29,9 @@ The applicable initiation, continuation, reasoning, topology, long-series, hando
 
 ## Source lanes and conflict responsibility
 
-The preferred primary lane is published Japanese LN V01 onward in volume/spine order. The nine acquired EPUBs were byte-identified candidates at bootstrap. The later frozen execution inventory records their ordered admission and the exact additional lanes. V10 is scheduled, unacquired and excluded. Internal fiction is mandatory within each admitted volume; afterwords and illustrations are separately classified. Separately delivered author-written stories have their own source IDs and are required for the eventual **declared supplemental corpus**, subject to provenance/access and separately authorized reading.
+The preferred primary lane is published Japanese LN V01 onward in volume/spine order. The nine acquired EPUBs were byte-identified candidates at bootstrap. The later frozen execution inventory records their ordered admission and the exact additional lanes. The separate LN10 addition is now complete. It did not change the nine-volume I1 membership. Internal fiction is mandatory within each admitted volume; afterwords and illustrations are separately classified. Separately delivered author-written stories have their own source IDs and are required for the eventual **declared supplemental corpus**, subject to provenance/access and separately authorized reading.
 
-Kakuyomu and Narō retain independent textual witness and revision identities. The proposed web responsibility combines an LN-to-web crosswalk with a separately frozen Kakuyomu reading lane; no web material may be skipped merely because titles match. Pending a textual equivalence assessment, plan a complete Kakuyomu lane through its explicitly frozen endpoint. After the independent LN prospective freeze, the owner may approve replacing demonstrably redundant web coverage with a traceable crosswalk plus selective rereading and a continuation lane. The skipped scope must be justified passage by passage, not presumed identical. Narō initially receives a completeness/revision crosswalk responsibility, with full separate reading required where differences, omissions or independent evidence cannot be covered by bounded comparison. These decisions are in the inventory, not retrospective claims of coverage.
+Kakuyomu and Narō retain independent textual witness and revision identities. The owner adopted the LN-primary option for demonstrably redundant web passages. Apply [web coverage in V2](#web-coverage-in-v2) to outstanding correspondence and continuation. Keep the original independent LN freezes, episode sequence and all source gaps.
 
 For every discrepancy classify the live alternatives: edition revision, omission/addition, reordering, narrator access, character misunderstanding, changed intention, temporal difference, translation/extraction defect, adaptation staging or genuine unresolved inconsistency. Store witness alignment in the source inventory and interpretive alternatives in the claims ledger. No automatic harmonization or premature continuity split. A continuity label requires source-grounded justification and owner-visible scope amendment; until then record `CONTINUITY_RELATION_UNRESOLVED`.
 
@@ -44,7 +44,7 @@ For every discrepancy classify the live alternatives: edition revision, omission
 | [SHUUKURA_ANALYTICAL_METHOD](SHUUKURA_ANALYTICAL_METHOD.md) | Evidence, Japanese, focalization and reading rules; governance and reconnaissance | Owner review; operational locator and prospective contract | Provisional; exists |
 | [SHUUKURA_SOURCE_INVENTORY](SHUUKURA_SOURCE_INVENTORY.md) | All witness identities, components, alignment, admission/coverage, supplement routing and gaps | Metadata/bytes distinguished; later per-unit verification and frozen run manifest | Provisional; exists, zero narrative coverage |
 | `02 Sequential Readings/SHUUKURA_V2_LN_V##_DEEP_READING.md` | One entire admitted LN, exact observations, language/form notes and freezes | OPEN authorized run; source check; all cumulative updates; endpoint/commit | Deferred; frozen prospective artifact after acceptance |
-| `03 Web and Supplemental Readings/SHUUKURA_V2_<UNIT>_DEEP_READING.md` | One admitted web episode/group or named supplement, witness-specific | Independent lane order and cutoff; no imported LN/V1 conclusions as web facts | Deferred; same freeze contract |
+| `03 Web and Supplemental Readings/SHUUKURA_V2_<UNIT>_DEEP_READING.md` | One admitted web episode or named supplement, witness-specific | Independent lane order and cutoff; no imported LN/V1 conclusions as web facts | Deferred; same freeze contract |
 | [Character state/readiness ledger](../04%20Longitudinal%20Ledgers/SHUUKURA_CHARACTER_STATE_AND_READINESS_LEDGER.md) | State transitions, motivation hypotheses, stable/temporary distinctions, knowledge references, domain readiness | Observation and claim references; no duplicate proposition truth store | Provisional schema; exists, zero evidence rows |
 | [Directional relationship/rules ledger](../04%20Longitudinal%20Ledgers/SHUUKURA_RELATIONSHIP_RULE_AND_BOUNDARY_LEDGER.md) | Actor→other expectations, initiative/refusal/repair, negotiated rules, boundaries and commitments | Two directions distinct; events linked; each party's understanding explicit | Provisional schema; exists, zero evidence rows |
 | [Disclosure/narration ledger](../04%20Longitudinal%20Ledgers/SHUUKURA_DISCLOSURE_AND_NARRATION_LEDGER.md) | Propositions, subject knowledge, narrator access, disclosure times and paired-account tensions | Separates presented fact, belief and inference; links claims rather than adjudicating them twice | Provisional schema; exists, zero evidence rows |
@@ -89,12 +89,12 @@ For each later authorized source unit:
 1. Recover current main and stable-branch state, scope, governing revisions, previous durable endpoint and source inventory. Reconcile concurrent changes without rewriting history.
 2. Verify the next unit's witness/hash, completeness, exact component order, locator derivative and capability. Check OPEN lock **and** explicit owner authorization, active run, matching next fields, start and terminal boundary.
 3. Freeze entering knowledge, exclusions, live claims and predictions before inspection. A new context inherits verified prior state, not future conclusions.
-4. Read every authorized component in source order; retain observation IDs, narrator/actor distinctions, consequential Japanese, local alternatives and source locators. Preserve first-encounter notes as the volume progresses.
+4. Account for every authorized component in source order, with the web reuse rule below. For direct reading, retain observation IDs, narrator/actor distinctions, consequential Japanese, local alternatives and source locators. Preserve first-encounter notes as the volume progresses.
 5. Update each of the four cumulative homes with substantive deltas or an explicit reviewed no-change outcome. Store full observations only in the reading; ledger rows reference them.
 6. Adjudicate due predictions and revise claims with counterevidence; record unfinished mandatory work rather than declaring it closed. Advance inventory component coverage only for inspected content.
 7. Freeze the endpoint and transaction checklist, then update current state and next permitted operation consistently. Validate source locators, schemas, links, names, authority and exact staged paths.
 8. Commit the complete unit and synchronized state durably. A drafted reading alone never advances the verified high-water mark. After an ambiguous commit inspect actual Git state before retrying; retain the source receipt and endpoint hashes.
-9. Publish coherent tranches through author preflight, source audit, housekeeping and the final integration audit. Do not push the next tranche before the prior publication sequence closes except the policy's diagnosed-repair case. A local durable commit and a publicly audited head are distinct checkpoints.
+9. Publish coherent tranches through author preflight, applicable source and housekeeping checks and the final integration audit. Do not push the next tranche before the prior publication sequence closes except the policy's diagnosed-repair case. A local durable commit and a publicly audited head are distinct checkpoints.
 
 At run completion both recognized next fields become `NONE`, run state becomes `completed`, and no new source is implied. The architecture lock may remain OPEN between authorized runs under live policy, but that is not permission for another run. If a run seal is chosen, add the project-local closure only after its completion commit is on main and preserve every previous seal; terminal closure requires the separately governed control route. Do not create a fake completed run or closure record for this zero-reading bootstrap.
 
@@ -131,7 +131,7 @@ A substantive handoff follows the existing governance template and includes exac
 | --- | --- | --- |
 | G0 Bootstrap | Method, architecture, source inventory, reconstruction contract, four initialized instruments and current route reviewed; global routing conflict resolved through authorized workflow | Owner approval, reading authorization or OPEN lock |
 | G1 Admission | Exact authorized run freeze, acquired/verified witnesses, language/edition/component checks, persistent locator routes, OPEN and consistent active run state | Narrative inspection |
-| G2 Sequential coverage | Every frozen unit has complete admitted-component reading, entering/endpoint freeze, ledger updates and durable verified commit; unresolved skips explicit | Longitudinal reconciliation or full-series completion |
+| G2 Sequential coverage | Every available frozen unit has full required reading or reviewed web disposition, entering and endpoint freezes, ledger decisions and a durable verified commit. Required gaps block the corresponding completion claim | Longitudinal reconciliation or full-series completion |
 | G3 Longitudinal reconciliation | Character/directional/epistemic states agree by time; claims/predictions adjudicated; contradictions and backfill bounded; source coverage reconciled | Specialist readiness for an unsupported domain |
 | G4 Specialists | Role-gap audit; justified monographs; dyadic/social and narration/form arguments; V1 dispositions after independent freeze; required cross-witness work scoped and supported | Integrated argument or behavioral validity |
 | G5 Models | Domain readiness, explicit knowledge/state contract, preserved fit/test distinction, countercases and failures reviewed under reconstruction contract | Literary completion, general simulation ability or all domains ready |
@@ -149,3 +149,21 @@ An archive title or manifest entry is only a provenance lead. It does not admit 
 Current entrypoint, inventory and cumulative ledgers remain mutable through targeted edits with versioned history. Accepted unit readings and prospective predictions remain frozen; revisions live in claim/erratum homes. New specialist or ledger responsibility requires recurrence, independent retrieval value or a material evidence gap not served by existing homes. Record the rationale, dependencies, new version and targeted backfill in architecture/current state; do not recreate earlier readings wholesale. Initial revision: bootstrap only, zero literary findings.
 
 Revision 0.2: record owner adoption and route the active run to the current entrypoint and inventory. The frozen available set contains 458 units; named unavailable sources and 27 bounded discovery records remain mandatory completion debts. A missing supplement does not block the independent LN lane. Added publisher stories use the existing supplemental-reading responsibility, with direct image reading after LN09; no duplicate canonical synthesis or ledger is introduced.
+
+## Web coverage in V2
+
+**Revision 0.3, EVOLVING, 27 December 2026 UTC.** The owner exercised the option in 0.2 after the independent LN freezes. The [method](SHUUKURA_ANALYTICAL_METHOD.md) applies to Kakuyomu and Narō. The [checkpoint](../08%20Audits%20and%20Handoffs/SHUUKURA_V2_RUN_ADMISSION_AND_CHECKPOINT.md#ln-primary-continuation) binds authorization and recovery. This amendment changes how a passage can earn coverage. It preserves witness membership, old readings, episode granularity, all stage dependencies and the publication sequence.
+
+| Responsibility | Existing home and acceptance evidence |
+| --- | --- |
+| Exact coverage | Inventory and its linked unit routes. Reconcile every native node to framing, formatting or a reviewed disposition. Retain inverse LN routes, boundaries and exclusions. A reused LN occurrence is counted once for literary support. |
+| Interpretation | Use the established unit reading path for mixed or independent material. It holds the synopsis, local observations and argument, including differences and controls. A wholly redundant episode uses the existing unit transaction audit as its compact canonical receipt. No empty reading. |
+| Review | Unit transaction audit in 08. Preserve entry, exposure, original findings, competing account, distinct inspections, resolutions, dissent and exit. Qualify source, bounded comparison, material history, cumulative effects, reading and whole transaction separately. |
+| State | Four existing ledgers only. Reference an observation from its own home. Append only an actual change of evidence, support, scope or meaning. Address each affected prior identity and contrary case. Document reviewed unchanged responsibilities in the transaction. Preserve every version, failed test and independent knowledge clock. |
+| Progress | The map and checkpoint distinguish earlier full readings, new direct or mixed readings, and compact receipts. Keep correspondence, source debts, discovery and release gates separate. |
+
+One principal controls cumulative writes. The independent Japanese specialist sees only the authorized source and entry state until the return is fixed. A distinct reviewer tests the decisive passage, a self-selected ordinary or adverse case, wording and attribution, LN adequacy, the proposed changes, integration losses and the complete transaction. Keep the standing assignments in the map and topology §4.1. For a compact receipt the independent check must still verify both witnesses, local context, completeness, the cited LN analysis and the reason each ledger can stand. A failed equivalence decision restores the corresponding substantive reading duty before advance.
+
+The E0036 comparison required separate attention to presentation order even where dialogue agreed. Repeating a full literary argument for identical material would obscure that difference. Use reproducible checks for byte preservation, repeated occurrences, complete native coverage and link integrity. Spend analytical review on the force of the wording, rival readings and material state changes. Similarity never settles a case. Review actual savings and missed distinctions at the existing milestones, earlier if conditions change. Neither a selection cutoff nor a majority of matches licenses a shortcut.
+
+G2 requires every constituent to have a reviewed outcome, including full ordered reading of exclusive narrative. A wholly reused unit adds no new full reading. Mixed units count once as episodes. An unresolved required interval prevents closure. Reconcile all Narō routes separately, even where both correspondence edges can be reused. No comparison resolves missing supplemental sources. G3–G7, including independent V2 freeze before V1 access and separate reconstruction validation, retain their existing order. The ongoing series has no inferred final boundary.
