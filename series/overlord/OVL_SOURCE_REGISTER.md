@@ -3,14 +3,14 @@ title: "Overlord — Source register"
 artifact_id: OVL_SOURCE_REGISTER
 artifact_type: source_register
 series: overlord
-version: "1.27"
+version: "1.28"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: OVL-INITIAL
 authority_scope: "C1-verified witness bindings, component classification, exclusions and activation boundaries"
-source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01–V16 closed (OVL-TX-0001/OVL_CP01/OVL-REV-0003, OVL-TX-0002/OVL-REV-0004, OVL-TX-0003/OVL-REV-0005, OVL_CP02/OVL-REV-0006/OVL-REV-0007, OVL-TX-0004/OVL-REV-0008, OVL-TX-0005/OVL-REV-0009, OVL-TX-0006/OVL-REV-0010, OVL_CP03/OVL-REV-0011/OVL-REV-0012, OVL-TX-0007/OVL-REV-0013, OVL-TX-0008/OVL-REV-0014, OVL-REV-0015, OVL-TX-0009/OVL-REV-0016, OVL_CP04/OVL-REV-0017, OVL-TX-0010/OVL-REV-0018, OVL-TX-0011/OVL-REV-0019, OVL-TX-0012/OVL-REV-0020, OVL-TX-0013/OVL-REV-0021, OVL_CP05/OVL-REV-0022, OVL-TX-0014/OVL-REV-0023, OVL_CP06/OVL-REV-0024, OVL-TX-0015/OVL-REV-0025, OVL-TX-0016/OVL-REV-0026); OVL_CP07 (V01–V16 terminal synthesis-handoff reconciliation) authorized next"
+source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01–V16 closed (OVL-TX-0001/OVL_CP01/OVL-REV-0003, OVL-TX-0002/OVL-REV-0004, OVL-TX-0003/OVL-REV-0005, OVL_CP02/OVL-REV-0006/OVL-REV-0007, OVL-TX-0004/OVL-REV-0008, OVL-TX-0005/OVL-REV-0009, OVL-TX-0006/OVL-REV-0010, OVL_CP03/OVL-REV-0011/OVL-REV-0012, OVL-TX-0007/OVL-REV-0013, OVL-TX-0008/OVL-REV-0014, OVL-REV-0015, OVL-TX-0009/OVL-REV-0016, OVL_CP04/OVL-REV-0017, OVL-TX-0010/OVL-REV-0018, OVL-TX-0011/OVL-REV-0019, OVL-TX-0012/OVL-REV-0020, OVL-TX-0013/OVL-REV-0021, OVL_CP05/OVL-REV-0022, OVL-TX-0014/OVL-REV-0023, OVL_CP06/OVL-REV-0024, OVL-TX-0015/OVL-REV-0025, OVL-TX-0016/OVL-REV-0026, OVL_CP07/OVL-REV-0027); authorized V01–V16 corpus closed (run_state: completed; no further volume authorized)"
 canonical_home: series/overlord/OVL_SOURCE_REGISTER.md
 created: 2026-11-15
 last_updated: 2026-12-27
@@ -70,7 +70,7 @@ On 2026-12-26, deterministic container verification independently recomputed exa
 | `OVL-JP-V13-W01` | オーバーロード13　聖王国の聖騎士 ［下］ | 8,778,463 | `7f791e684a7db7fcc5dd46043840599565adc0ff51a4421998dd57ced75c06f6` | 40 / 36 | `2018-05-27` (`ver.005`); print `2018-04-27` 1st | `ADMITTED_CLOSED` (`OVL-TX-0013`, lower; closed after `V12`) |
 | `OVL-JP-V14-W01` | オーバーロード14　滅国の魔女 | 8,527,669 | `1354d1eebbbe2c7acd006575092b31f019032fb940cf00f6efd85d03fa1395d5` | 41 / 30 | `2020-04-12` (`ver.002`); print `2020-03-12` 1st | `ADMITTED_CLOSED` (`OVL-TX-0014`) |
 | `OVL-JP-V15-W01` | オーバーロード15　半森妖精の神人 ［上］ | 8,522,329 | `04b111709f6acedaa3ad74c6b7e10275b911421c077cd95f33aed95cd9905d69` | 30 / 22 | `2022-07-29` (`ver.002`); print `2022-06-30` 1st | `ADMITTED_CLOSED` (`OVL-TX-0015`, upper; closed before `V16`) |
-| `OVL-JP-V16-W01` | オーバーロード16　半森妖精の神人 ［下］ | 9,765,691 | `d0d2f987ff521f949ff761841511dad8045fb6448fc9ea7ea661d403d2c784b6` | 30 / 23 | `2022-08-31` (`ver.001`); print `2022-07-29` 1st | `ADMITTED_CLOSED` (`OVL-TX-0016`, lower; closes authorized `V01`–`V16` corpus; `OVL_CP07` next) |
+| `OVL-JP-V16-W01` | オーバーロード16　半森妖精の神人 ［下］ | 9,765,691 | `d0d2f987ff521f949ff761841511dad8045fb6448fc9ea7ea661d403d2c784b6` | 30 / 23 | `2022-08-31` (`ver.001`); print `2022-07-29` 1st | `ADMITTED_CLOSED` (`OVL-TX-0016`, lower; closes authorized `V01`–`V16` corpus; `OVL_CP07` closed) |
 
 **Deterministic locator and extraction contract:** Each admitted EPUB is extracted only when it becomes the active frontier unit, preserving exact UTF-8 base text without Unicode NFKC normalization, 1-based `<p>` ordinals (`P0001`..`Pnnnn`) per spine XHTML member, explicit `[ruby:BASE|RT]` markup (preventing collision with native prose `《...》` brackets), `[em-dot:...]` emphasis spans, and inline gaiji `<img class="gaiji">` `alt` text plus extracted gaiji glyph images for optional `STILL_IMAGE` verification. Public deterministic locators take the form `<SLOT>@sha256:<digest>::spine:Sxx::member:<epub-relative-path>::p:PPPP` (short human form `OVL Vnn Sxx Pnnnn`) and `<SLOT>::Sxx-Iyy` for still images. Narrative opening strings are stripped from per-volume structural spine maps for `V02`–`V16` to prevent pre-freeze disclosure.
 
