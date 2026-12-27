@@ -1,0 +1,43 @@
+---
+title: "Haikyu!! — Source and Page Rows, Volumes 06–10"
+artifact_id: HQ_SOURCE_PAGES_V06_V10
+artifact_type: source_paratext_register
+version: "1.0"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+authority_generation: HQ-INITIAL
+authority_scope: "Detailed rows accepted for HQ-COL-V06 to HQ-COL-V10, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
+source_boundary: "Japanese colour-edition main V06–V10 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
+created: 2026-12-26
+last_updated: 2026-12-26
+---
+
+# Source and Page Rows, volumes 06–10
+
+This partition holds the detailed rows of the [source and paratext register](../SOURCE_AND_PARATEXT_REGISTER.md), which keeps the schemas and the current view.
+
+## Volume 06
+
+Arguments are in the [volume reading](../readings/HQ_COL_V06_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V06 unless marked V01 to V05.
+
+Witness HQ-WV-0006: identity VERIFIED, admission ADMITTED, all 195 images inspected on 2026-12-26 by three contexts, closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0061 | i0001–i0006 | Cover, notices, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0006 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring |
+| HQ-PG-0062 | i0007–i0026 | Chapter 45 〝光〟の裏側 (“Behind the ‘Light’”) | REVIEWED_MATERIAL | i0026 profile of Kamasaki |
+| HQ-PG-0063 | i0027–i0046 | Chapter 46 背中の護り (“The Guard at One's Back”) | REVIEWED_MATERIAL | i0027 painted; i0044–i0045 one picture across both pages; i0046 profile of Sasaya |
+| HQ-PG-0064 | i0047–i0066 | Chapter 47 エースとヒーロー (“Ace and Hero”) | REVIEWED_MATERIAL | i0066 sketch of three Date players |
+| HQ-PG-0065 | i0067–i0086 | Chapter 48 〝指揮者〟 (“‘The Conductor’”) | REVIEWED_MATERIAL | i0086 profiles of Obara and Sakunami |
+| HQ-PG-0066 | i0087–i0108 | Chapter 49 VS〝大王様〟・2 (“Versus ‘the Great King’, 2”) | REVIEWED_MATERIAL; i0090 NO_MATERIAL_ADDITION | i0087–i0089 painted, i0088–i0089 across both pages; i0090 logo only; i0108 profile of Oiwake |
+| HQ-PG-0067 | i0109–i0128 | Chapter 50 ザ・セッター対決 (“The Setter Duel”) | REVIEWED_MATERIAL | i0128 profiles of Irihata and Mizoguchi |
+| HQ-PG-0068 | i0129–i0148 | Chapter 51 〝強豪〟と呼ばれる実力 (“The Strength that is Called ‘Powerhouse’”) | REVIEWED_MATERIAL; i0148 NO_MATERIAL_ADDITION | i0148 blank with publisher's mark |
+| HQ-PG-0069 | i0149–i0169 | Chapter 52 エースの資質 (“The Makings of an Ace”) | REVIEWED_MATERIAL | i0149 painted; i0150 blue border |
+| HQ-PG-0070 | i0170 | The same file as i0148 | DUPLICATE | Byte-identical |
+| HQ-PG-0071 | i0171–i0189 | Chapter 53 及川徹は天才ではない (“Oikawa Tōru Is Not a Genius”) | REVIEWED_MATERIAL | i0171 and i0177 blue borders; story of the volume ends at i0189 |
+| HQ-PG-0072 | i0190–i0191 | Extra 「鉄壁は何度でも築かれる」 (“The Iron Wall Is Built Again and Again”) | REVIEWED_MATERIAL | Pencil under a thin wash; set after the match with Date |
+| HQ-PG-0073 | i0192–i0195 | Colophon, spine and flaps with author's comment, inner cover | REVIEWED_MATERIAL | Paratext |
+
+Character profiles are editorial paratext. One duplicate (i0170); no exclusion or unreadable page, and no legibility debt.

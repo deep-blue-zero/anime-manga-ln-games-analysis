@@ -42,43 +42,44 @@ Checkpoint review retrieves the central action chains, tests plausible alternati
 
 ## Current view
 
-Frontier: end of V05, reconciled in [checkpoint 01](checkpoints/HQ_CP01.md). Detailed rows: [V01–V05 partition](ledgers/HQ_ACTION_STATE_V01_V05.md). Locators below are V05 unless marked.
+Frontier: end of V06; V01 to V05 reconciled in [checkpoint 01](checkpoints/HQ_CP01.md). Detailed rows: [V01–V05](ledgers/HQ_ACTION_STATE_V01_V05.md) and [V06–V10](ledgers/HQ_ACTION_STATE_V06_V10.md) partitions. Locators below are V06 unless marked.
 
-**Situation.** It is 2 June, the first day of the Miyagi qualifiers for the Inter-High; one defeat ends the tournament (i0011). Karasuno have beaten Tokonami 25–12, 25–14 and lead Date Technical 19–15 in the first set of the second round (i0204–i0207). Date have used one time-out. In the last rally shown Sawamura, Hinata and Tanaka were in front, Azumane, Nishinoya and Kageyama behind. Aoba Jōsai, seeded in the same section, are watching. Karasuno's girls have lost their first match. Kageyama starts as setter; Sugawara has not played. Earlier: Aoba Jōsai beaten 2–1 in V02, a practice game lost to the neighbours in V03, three matches lost to Nekoma without a set in V04.
+**Situation.** It is the second day of the Miyagi qualifiers for the Inter-High, the day after 2 June; one defeat ends the tournament (V05 i0011). Karasuno have beaten Tokonami and Date Technical (25–19, 25–22) and trail Aoba Jōsai 11–20 in the first set of the third round (i0186). Karasuno have used both time-outs of the set, Aoba Jōsai one. Sugawara has just replaced Kageyama, who is on the bench with Hinata; Nishinoya is on court (i0187–i0189). Karasuno's girls and Date are out. Earlier: Aoba Jōsai beaten 2–1 in a practice match without Oikawa as setter (V02), three practice matches lost to Nekoma (V04).
 
-**March.** Against Date Azumane was blocked repeatedly and did not call; Sawamura called, and his was the last blocked ball (V03 i0078). Sawamura then named two remedies, attacks that do not lean on the ace and receiving to cover him (V03 i0101). In the return match both occur: Azumane is blocked once with nobody saving the ball, asks for the next one, and scores off the block and through an open lane (i0158, i0160, i0204); Nishinoya saves a later ball (i0200).
+**March, answered.** Against Date Azumane had been blocked repeatedly and stopped calling (V03 i0078). Sawamura named two remedies, attacks that do not lean on the ace and receiving to cover him (V03 i0101). Both occur in the return match. At match point Azumane is blocked, loses a push at the net, and is set a third time; two saves by Nishinoya, three shouts and Sugawara's remembered advice precede the ball, and the net gives the last bounce (i0040–i0054).
 
-**Attack.** The 変人速攻 (“freak quick”), in which Hinata does not follow the ball, was not used in the first round. It has scored on each of the three occasions shown against Date, whose read block (jumping after seeing the toss) comes too late; at the third Aone touched it (i0172, i0182, i0191). Familiarity wears it out, so it matters where it is used (i0165–i0166). The 普通の速攻 (“ordinary quick”), in which he looks, now scores (i0104, i0154, i0193) and is blocked when Aone recognises it (i0163, i0196). After the freak quick has been shown, its delay deceives. Hinata as decoy frees others: Azumane's back-row hit behind him, taken over from Nekoma, scores (i0202–i0204). Kageyama can set from far off the net (i0182). By Ukai's word every weapon has now been shown (i0207). Sugawara and Hinata practise a quick of their own, not yet used (i0036).
+**Attack.** The 変人速攻 (“freak quick”), in which Hinata does not follow the ball, and the 普通の速攻 (“ordinary quick”), in which he does, were told apart by a sign of Sugawara's: 来い (“come”) and くれ (“give”) (i0062–i0063). The sign tells how he runs and not who gets the ball. Aoba Jōsai have read it (i0126–i0131): at “come” one man marks him, at “give” they wait. Both of his attacks after that still scored (i0142, i0174); a new sign is announced and not explained (i0178). Familiarity lets blockers touch the freak quick (i0009). Hinata as decoy frees others while he is in front; behind, the open lane closes (i0018, i0024). Kageyama's two-attack scored once and was blocked once (i0106, i0139). When he counts blockers his tosses quicken, and one passed Tsukishima (i0176–i0184). Sugawara and Hinata's own quick is not yet used (V05 i0036).
 
-**Information.** A call for the ball reaches both sides of the net: it may be answered, answered and blocked, or followed by a toss to another; once a silent presence is taken for a call (HQ-C-0032). Kageyama weighs reliability first and has once set to a presence he felt (V04 i0160, i0164). Not every point is collective: serves by Oikawa and Shimada scored almost alone.
+**Information.** A call for the ball reaches both sides of the net and can carry a concealed sign (HQ-C-0032). It may be answered, answered and blocked, or followed by a toss to another. Oikawa gains by a lost point, because it lets him see Hinata's eyes (i0124, i0130). Not every point is collective: serves and Oikawa's first attack are exceptions.
 
 **Selection.** Everyone is an ally, and the stronger plays (HQ-G-0021). Hinata, Sugawara, Ennoshita and Yamaguchi each speak of a place that they lack or might lose.
 
-**Defence.** Receiving was drilled (i0009–i0012). Hard serves can still break the reception and make the attack readable (i0199). Nishinoya missed one blocked ball and saved one (i0158, i0200).
+**Defence.** From the third round the middle blockers do not receive (i0079). Kindaichi's serves fall where Kageyama runs forward and Azumane receives (i0134–i0136). Oikawa's serve, aimed at Tanaka, brought the score from 7–12 to 7–15 (i0147–i0157).
 
-**Opponents.** Date: read block with Aone, Futakuchi and others, hard first serve, points by blocking (i0150, i0155). After the time-out they are to mark number 10 himself when he may attack; the order loses its condition as it spreads (i0184–i0186). Aone can jump twice (i0195–i0196). Nekoma: Kenma observes, plans and deceives; reception returns the ball to him (V04).
+**Opponents.** Aoba Jōsai: Oikawa serves at chosen men, sets each hitter to his taste, and hits or feints the second ball; Kindaichi hits above Hinata's hands (i0121, i0175); Matsukawa and Hanamaki block and attack. Date: read block; the iron wall as everybody's work (i0035). Nekoma: Kenma observes, plans and deceives (V04).
 
 | Who | Knows | Does not know |
 |---|---|---|
-| Date | Both quicks and the back-row attack, since this match (HQ-K-0031) | How Karasuno choose between them |
-| Aoba Jōsai | All of Karasuno's attacks, from the stand (HQ-K-0031) | |
-| Hinata and Kageyama | Why Azumane had left (HQ-K-0032); Sugawara's request for the ace's path (HQ-K-0033); why Nekoma stopped the quick (HQ-K-0026); Ennoshita's flight and return (HQ-K-0025) | |
+| Date | Both quicks and the back-row attack (HQ-K-0031) | The sign that tells the quicks apart (HQ-K-0038) |
+| Aoba Jōsai | All of Karasuno's attacks and the sign (HQ-K-0031, HQ-K-0038) | The new sign (HQ-K-0040) |
+| Hinata and Kageyama | Why Azumane had left (HQ-K-0032); Sugawara's request for the ace's path (HQ-K-0033); why Nekoma stopped the quick (HQ-K-0026); Ennoshita's flight and return (HQ-K-0025) | Sugawara's wish to win with his own toss, so far as shown (HQ-K-0042) |
 | Azumane | That all stand behind him (i0033) | Sugawara's request, so far as shown |
-| Sawamura | Why Nishinoya refused to play in V03 (HQ-K-0017); whether the pair practised at dawn in V01 is UNRESOLVED (HQ-K-0010) | Ikejiri's thoughts and Michimiya's tears (HQ-K-0035, HQ-K-0036) |
+| Sawamura | Sugawara's wish (HQ-K-0042); why Nishinoya refused to play in V03 (HQ-K-0017); whether the pair practised at dawn in V01 is UNRESOLVED (HQ-K-0010) | Ikejiri's thoughts and Michimiya's tears (HQ-K-0035, HQ-K-0036) |
 | Shimada | Yamaguchi's wish for a serve and its reason (HQ-K-0034) | |
 | Tsukishima | | What Yamaguchi is practising (HQ-K-0034) |
-| Kageyama | How Kenma deceived Tsukishima (HQ-K-0027); whether he knows that Sugawara asked for him to start is open (HQ-K-0024) | That he was called the “strongest ally” (HQ-K-0005) |
+| Futakuchi and Aone | That their seniors wept after the farewell (HQ-K-0043) | |
+| Kageyama | What toss Azumane likes (HQ-K-0041); suspects that the sign is read (HQ-K-0039); how Kenma deceived Tsukishima (HQ-K-0027); whether he knows that Sugawara asked for him to start is open (HQ-K-0024) | The change of the sign, so far as shown (HQ-K-0040); that he was called the “strongest ally” (HQ-K-0005) |
 | Hinata | Kageyama's “we” to Kindaichi (HQ-K-0013) | How the Little Giant began (HQ-K-0028); that Kageyama felt called (HQ-K-0029), and overheard him in V01 (HQ-K-0004) |
 | Reader | That Sawamura's was the last blocked ball in March (HQ-K-0023); Kageyama's belief about the V01 final (HQ-K-0003) | Whether his teammates agreed to refuse the toss |
 
-**Open.** How do Date defend once they reckon with Azumane from behind? What is left when every weapon has been seen? Is Sugawara used? Can the reception stand a series of hard serves? Was the freak quick withheld by plan (HQ-CD-0020)? Kageyama's motive on Thursday in V01 (HQ-CD-0002) stays open. Which causes let Karasuno divide Date's block is contributory and unranked (HQ-CD-0025).
+**Open.** What does Sugawara change, and what is the new sign? Can the reception stand Oikawa's serve, and does he turn to Azumane next (i0152)? Does a hitter speak to Kageyama about the fast tosses? What did Ukai notice on the recording (HQ-K-0044)? Was Date's gap a trap (i0024)? Was the freak quick withheld by plan in V05 (HQ-CD-0020)? The causes of the third toss, of Kageyama's haste, of the deficit and of his faster tosses are contributory (HQ-CD-0026 to HQ-CD-0029). Kageyama's motive on Thursday in V01 (HQ-CD-0002) stays open.
 
 ## Administrative gaps
 
 | Administrative gap | Initial state | Effect | Closure |
 |---|---|---|---|
-| HQ-AA-001 | CLOSED for V01 to V05 (`HQ-TX-0001` to `HQ-TX-0005`); open for later volumes | Rows warranted only within accepted volumes | Authorized page inspection and full reading |
-| HQ-AA-002 | Page map and segmentation verified for V01 to V05; exact panel timing stays unverified | No invented event phases, results or chronology | Exact page map and source-grounded temporal analysis, volume by volume |
+| HQ-AA-001 | CLOSED for V01 to V06 (`HQ-TX-0001` to `HQ-TX-0006`); open for later volumes | Rows warranted only within accepted volumes | Authorized page inspection and full reading |
+| HQ-AA-002 | Page map and segmentation verified for V01 to V06; exact panel timing stays unverified | No invented event phases, results or chronology | Exact page map and source-grounded temporal analysis, volume by volume |
 | HQ-AA-003 | Collective and institutional responsibility not evidence-established | Specialist domains remain anticipated | Recurring evidence and role-gap review |
 
 | History ID | Date | Operation | Result |
@@ -91,3 +92,4 @@ Frontier: end of V05, reconciled in [checkpoint 01](checkpoints/HQ_CP01.md). Det
 | HQ-AH-006 | 2026-12-26 | Volume 04 integrated under `HQ-TX-0004` | Action, time, knowledge, group and cause rows in the V01–V05 partition; current view rewritten |
 | HQ-AH-007 | 2026-12-26 | Volume 05 integrated under `HQ-TX-0005` | Action, time, knowledge, group and cause rows in the V01–V05 partition; current view rewritten |
 | HQ-AH-008 | 2026-12-26 | Checkpoint 01 (`HQ-CP-01`) | One group row and one cause row in the V01–V05 partition; current view revised |
+| HQ-AH-009 | 2026-12-26 | Volume 06 integrated under `HQ-TX-0006` | Action, time, knowledge, group and cause rows in the new V06–V10 partition; current view rewritten |

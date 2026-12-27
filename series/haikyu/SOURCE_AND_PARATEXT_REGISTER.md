@@ -31,7 +31,7 @@ Identity is VERIFIED for all 47 witnesses. Admission is AUTHORIZED_NOT_ADMITTED 
 | HQ-COL-V03 | Main colour V03 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0003`) |
 | HQ-COL-V04 | Main colour V04 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0004`) |
 | HQ-COL-V05 | Main colour V05 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0005`) |
-| HQ-COL-V06 | Main colour V06 | Main candidate |
+| HQ-COL-V06 | Main colour V06 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0006`) |
 | HQ-COL-V07 | Main colour V07 | Main candidate |
 | HQ-COL-V08 | Main colour V08 | Main candidate |
 | HQ-COL-V09 | Main colour V09 | Main candidate |
@@ -150,11 +150,12 @@ A page map cannot be guessed from file counts. A duplicated image occurrence and
 | HQ-COL-V03 | HQ-WV-0003 | ADMITTED; 203 of 203 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0003`) | same partition |
 | HQ-COL-V04 | HQ-WV-0004 | ADMITTED; 201 of 201 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0004`) | same partition |
 | HQ-COL-V05 | HQ-WV-0005 | ADMITTED; 211 of 211 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0005`) | same partition |
+| HQ-COL-V06 | HQ-WV-0006 | ADMITTED; 195 of 195 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0006`) | [V06–V10 partition](ledgers/HQ_SOURCE_PAGES_V06_V10.md) |
 
-- V01 has seven chapters (i0005–i0189), colophon and reproduced cover matter (i0190–i0193). V02 has chapters 8 to 16 (i0007–i0197), an extra comic shown as a dream (i0198–i0199), colophon and cover matter (i0200–i0203). V03 has chapters 17 to 25 (i0007–i0195), an extra comic on the shirts (i0196–i0199), colophon and cover matter (i0200–i0203). V04 has chapters 26 to 34 (i0007–i0191), an extra comic on Kenma's hair (i0196–i0197), colophon and cover matter (i0198–i0201). V05 has chapters 35 to 44 (i0007–i0207), colophon and cover matter (i0208–i0211). Facing pages were confirmed by eye on two-page pictures.
-- Profiles between chapters (V01 i0086, i0110, i0130, i0150, i0170; V02 i0026, i0048, i0072, i0092, i0134, i0154, i0174; V03 i0030, i0070, i0094, i0114, i0156; V04 i0050, i0090, i0114, i0134, i0154, i0172, i0192–i0195; V05 i0046, i0066, i0086, i0148, i0168, i0188) are editorial paratext, and their numbers are not known to the characters.
-- HQ-SG-002 is narrowed for V01 to V05. Each volume states that it combines the author's colour originals with digital colouring at Shūeisha from the author's drawings (V01 i0002, i0190; V02 i0002, i0200; V03 i0002, i0200; V04 i0002, i0198; V05 i0002, i0208). None identifies pages. V05 i0106 adds that chapter 40 has three pages more than its magazine version, without naming them. The relation to a monochrome edition is still unknown.
-- HQ-SG-004 is closed for V01, apart from partly legible names on a scoreboard (i0153, i0189), and for V02 to V05 without exception.
+- V01 has seven chapters (i0005–i0189), colophon and reproduced cover matter (i0190–i0193). V02 has chapters 8 to 16 (i0007–i0197), an extra comic shown as a dream (i0198–i0199), colophon and cover matter (i0200–i0203). V03 has chapters 17 to 25 (i0007–i0195), an extra comic on the shirts (i0196–i0199), colophon and cover matter (i0200–i0203). V04 has chapters 26 to 34 (i0007–i0191), an extra comic on Kenma's hair (i0196–i0197), colophon and cover matter (i0198–i0201). V05 has chapters 35 to 44 (i0007–i0207), colophon and cover matter (i0208–i0211). V06 has chapters 45 to 53 (i0007–i0189), an extra comic on Date Technical after their defeat (i0190–i0191), colophon and cover matter (i0192–i0195); i0170 repeats the blank page i0148. Facing pages were confirmed by eye on two-page pictures.
+- Profiles between chapters (V01 i0086, i0110, i0130, i0150, i0170; V02 i0026, i0048, i0072, i0092, i0134, i0154, i0174; V03 i0030, i0070, i0094, i0114, i0156; V04 i0050, i0090, i0114, i0134, i0154, i0172, i0192–i0195; V05 i0046, i0066, i0086, i0148, i0168, i0188; V06 i0026, i0046, i0086, i0108, i0128) are editorial paratext, and their numbers are not known to the characters.
+- HQ-SG-002 is narrowed for V01 to V06. Each volume states that it combines the author's colour originals with digital colouring at Shūeisha from the author's drawings (V01 i0002, i0190; V02 i0002, i0200; V03 i0002, i0200; V04 i0002, i0198; V05 i0002, i0208; V06 i0002, i0192). None identifies pages. V05 i0106 adds that chapter 40 has three pages more than its magazine version, without naming them. The relation to a monochrome edition is still unknown.
+- HQ-SG-004 is closed for V01, apart from partly legible names on a scoreboard (i0153, i0189), and for V02 to V06 without exception.
 
 ## Source gaps
 
@@ -178,3 +179,4 @@ The source custodian proposes identity corrections; one series integrator owns t
 | HQ-SH-006 | 2026-12-26 | Volume 04 inspected and integrated under `HQ-TX-0004` | Page rows HQ-PG-0036 to HQ-PG-0048 in the V01–V05 partition |
 | HQ-SH-007 | 2026-12-26 | Volume 05 inspected and integrated under `HQ-TX-0005` | Page rows HQ-PG-0049 to HQ-PG-0060 in the V01–V05 partition |
 | HQ-SH-008 | 2026-12-26 | Checkpoint 01 (`HQ-CP-01`) | Witness key brought into line with `HQ-TX-0002` to `HQ-TX-0005`; no change of mapping, component or legibility |
+| HQ-SH-009 | 2026-12-26 | Volume 06 inspected and integrated under `HQ-TX-0006` | Page rows HQ-PG-0061 to HQ-PG-0073 in the new V06–V10 partition |

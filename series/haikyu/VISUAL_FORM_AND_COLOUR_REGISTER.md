@@ -42,23 +42,23 @@ At checkpoints, test whether formal claims overfit memorable dramatic pages. Inc
 
 ## Current view
 
-Frontier: end of V05, reconciled in [checkpoint 01](checkpoints/HQ_CP01.md). Page lists for every feature: [V01–V05 partition](ledgers/HQ_VISUAL_COLOUR_V01_V05.md).
+Frontier: end of V06; V01 to V05 reconciled in [checkpoint 01](checkpoints/HQ_CP01.md). Page lists for every feature: [V01–V05](ledgers/HQ_VISUAL_COLOUR_V01_V05.md) and [V06–V10](ledgers/HQ_VISUAL_COLOUR_V06_V10.md) partitions.
 
 | Feature to test in later volumes | Pattern so far | Caution |
 |---|---|---|
 | The abandoned toss redrawn (HQ-VX-0001, 0006, 0024) | Kageyama's private picture in V01, shared scene at V02 i0163, recalled by a stranger at V05 i0179; rarer from volume to volume | Rarity is no measure of recovery; whose memory V02 i0163 is stays open |
-| The view beyond the net (HQ-VX-0003, 0014, 0029, 0033) | Hinata's in V01 and V02; lost by Azumane, V03 i0044–i0045; a lane of light, V05 i0203, with Hinata's words reprinted | Azumane had scored without it, V05 i0160 |
-| Pupil reflecting ball or person (HQ-VX-0002, 0007, 0026) | Kageyama's in V01 and V02; Hinata's, with Ikejiri's back, V05 i0126; none in Kenma's eyes, V04 i0060–i0065 | What the one who looks thinks is often not given |
+| The view beyond the net (HQ-VX-0003, 0014, 0029, 0033) | Hinata's in V01 and V02; lost by Azumane, V03 i0044–i0045; a lane of light, V05 i0203, with Hinata's words reprinted; an open lane that closes, V06 i0023–i0024 (HQ-VX-0036) | Azumane had scored without it, V05 i0160 |
+| Pupil reflecting ball or person (HQ-VX-0002, 0007, 0026, 0035) | Kageyama's in V01 and V02; Hinata's, with Ikejiri's back, V05 i0126; Oikawa's, with Hinata, V06 i0124; none in Kenma's eyes, V04 i0060–i0065 | What the one who looks thinks is often not given; at V06 i0130 it is explained |
 | Close view of an eye (HQ-VX-0021) | With learning at V04 i0060–i0065 and i0104; in contest at V05 i0201 | Frequent anyway; count only with a changed action or words |
-| Black or blue gutters and grounds (HQ-VX-0004, 0013, 0019, 0025) | Memory, concentration, defeat; blue usual for memory in V05 | The same defeat has both colours, so no code |
+| Black or blue gutters and grounds (HQ-VX-0004, 0013, 0019, 0025) | Memory, concentration, defeat; blue usual for memory in V05 and V06 (HQ-VX-0037) | The same defeat has both colours, so no code |
 | Ground of a single colour (HQ-VX-0032) | Behind decisive hits, V02 i0156, V03 i0108–i0109, V05 i0204 | Also behind a serve that is received, V05 i0156 |
-| Crosshair (HQ-VX-0011, 0020, 0028) | Round the ball in V02, round gaps and Hinata's body in V04, round a gap at V05 i0162 | The last shot is blocked; no fixed meaning |
+| Crosshair (HQ-VX-0011, 0020, 0028) | Round the ball in V02, round gaps and Hinata's body in V04, round a gap at V05 i0162, round Azumane at V06 i0023 | The last shot is blocked; no fixed meaning |
 | Arc in pale circles (HQ-VX-0022, 0027) | Softer tosses to Hinata, Azumane and others; compressed rings for the hard toss, V05 i0182 | Not tied to the ordinary quick alone |
 | Crows, cats and the banner 飛べ (“fly”) (HQ-VX-0005, 0017, 0023, 0030, 0031) | Reputation, title pictures, comic scenes; banner beside Azumane's back-row hits | Partly the characters' own images; no crow found in the match with Date |
 | Hands (HQ-VX-0015) | Knowledge in the body, V03; regret, V05 i0121, i0123 | Frequent in play |
-| Sentence broken at a page turn (HQ-VF-0001, 0010, 0015, 0019, 0025) | In every volume | Serial habit; of interest when the turn reverses an expectation or changes the speaker |
-| Rallies drawn twice or two drawn as one (HQ-VF-0011, 0014, 0023) | V02 i0152 and i0155; V03 i0090 and i0096; two halls in one rally, V05 i0111–i0112 | Shirts, numbers and balls decide |
-| Lettering without balloon or tail (HQ-VR-0001 to 0014) | In every volume; last at V05 i0118, i0121, i0203 | Never assign a voice without argument (HQ-D-0001) |
+| Sentence broken at a page turn (HQ-VF-0001, 0010, 0015, 0019, 0025, 0028) | In every volume | Serial habit; of interest when the turn reverses an expectation or changes the speaker |
+| Rallies drawn twice or two drawn as one (HQ-VF-0011, 0014, 0023, 0030) | V02 i0152 and i0155; V03 i0090 and i0096; two halls in one rally, V05 i0111–i0112; one foot save, V06 i0044–i0045 and i0048 | Shirts, numbers and balls decide |
+| Lettering without balloon or tail (HQ-VR-0001 to 0014, 0017) | In every volume; last at V06 i0047–i0049, i0191 | Never assign a voice without argument (HQ-D-0001); small tails need enlarging (HQ-VR-0019) |
 
 Colour identifies schools and separates sides by bibs; V03 i0146 shows a colouring error, so number and position decide in doubt (HQ-VC-0009). The ball changes colour between tournament and practice (HQ-VC-0010), and ball and shirt told two matches apart in V05 (HQ-VC-0017). HQ-VA-002 is narrowed by the edition's own statement on colouring; the relation to a monochrome edition stays open. Quiet pages with regular panels carry much of the evidence and should be entered as carefully as the striking ones.
 
@@ -66,9 +66,9 @@ Colour identifies schools and separates sides by bibs; V03 i0146 shows a colouri
 
 | Administrative ID | Initial condition | State | Required evidence |
 |---|---|---|---|
-| HQ-VA-001 | V01 to V05 inspected in full; later volumes not inspected | CLOSED for V01 to V05 (`HQ-TX-0001` to `HQ-TX-0005`); OPEN beyond | Actual readable STILL_IMAGE evidence and deterministic mapping |
+| HQ-VA-001 | V01 to V06 inspected in full; later volumes not inspected | CLOSED for V01 to V06 (`HQ-TX-0001` to `HQ-TX-0006`); OPEN beyond | Actual readable STILL_IMAGE evidence and deterministic mapping |
 | HQ-VA-002 | Colour provenance and monochrome equivalence unknown | OPEN; linked HQ-SG-002 | Specific authorized comparative/provenance verification |
-| HQ-VA-003 | Facing pages and page turns established for V01 to V05; recurrences known only within these volumes | IN_PROGRESS | Exact facing-page evidence and repeated/counterexample inspection |
+| HQ-VA-003 | Facing pages and page turns established for V01 to V06; recurrences known only within these volumes | IN_PROGRESS | Exact facing-page evidence and repeated/counterexample inspection |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -80,3 +80,4 @@ Colour identifies schools and separates sides by bibs; V03 i0146 shows a colouri
 | HQ-VH-006 | 2026-12-26 | Volume 04 integrated under `HQ-TX-0004` | Form, lettering, colour and recurrence rows in the V01–V05 partition; eyes and the arc of the softer toss added to the current view |
 | HQ-VH-007 | 2026-12-26 | Volume 05 integrated under `HQ-TX-0005` | Form, lettering, colour and recurrence rows in the V01–V05 partition; blue gutters, the banner and two events drawn as one added to the current view |
 | HQ-VH-008 | 2026-12-26 | Checkpoint 01 (`HQ-CP-01`) | Three recurrence rows in the V01–V05 partition; current view compacted, page lists left to the partition; the mop closed |
+| HQ-VH-009 | 2026-12-26 | Volume 06 integrated under `HQ-TX-0006` | Form, lettering, colour and recurrence rows in the new V06–V10 partition; the reflected person, the closed lane and one save drawn twice added to the current view |
