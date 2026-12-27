@@ -17,7 +17,7 @@ macrp_protocol_version: '1.1'
 
 # Classroom of the Elite • Independent reconstruction audit B
 
-**Stage 1 · IN_PROGRESS.** This operational record tracks the audit. The [series map](../../COTE_CURRENT_STATE_AND_CORPUS_MAP.md) retains sole routing authority. Publication of the configuration and a successful audit on its exact head precede independent analysis. No acceptance or authority change is implied.
+**Stage 2 · Independent findings.** The [series map](../../COTE_CURRENT_STATE_AND_CORPUS_MAP.md) retains sole routing authority. This record preserves authorship, exposure, progress and the handoff. No early acceptance is implied.
 
 ```yaml
 macrp_run:
@@ -32,7 +32,7 @@ macrp_run:
   - 08 Audits and Manifests/COTE-MACRP-R-2026-12-B/
   - 05 Character Monographs/ (B drafts only)
   - 06 Character Reconstruction/Operational Models/ (B drafts only)
-  next_action: Seal independent tests and source-only candidates, then compare with the baseline.
+  next_action: Finish independent comparisons and full analytical reviews. Freeze and audit the signed returns before reconciliation.
   accepted_subjects: []
   project_root: series/classroom-of-the-elite
   canonical_entrypoint: series/classroom-of-the-elite/COTE_CURRENT_STATE_AND_CORPUS_MAP.md
@@ -42,9 +42,9 @@ macrp_run:
   reconstruction_method: COTE_MACRP_INTEGRATION_AND_RECONSTRUCTION_CONTRACT_V1.md 1.1, generic reconstruction method, COTE behavioral protocol 1.4 through Y2SL only
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/classroom-of-the-elite
-  pull_request: null
-  last_audited_head: null
-  last_verified_checkpoint: Baseline source identities and index preflight at b865496c145ba2cf513299324df78ea26c6e7736
+  pull_request: https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1124
+  last_audited_head: d6fb73bf8bdc0cdefdd50a31fe5a112aaf56039a
+  last_verified_checkpoint: Configuration and routing audit on d6fb73bf8bdc0cdefdd50a31fe5a112aaf56039a
 ```
 
 ## Mandate and scope
@@ -118,13 +118,42 @@ Seal retrospective tests before revision. For every qualified subject use E, mix
 
 The 15 protocol criteria apply with these additional requirements. Account for every volume, both guide lanes, the 49 current pairs, Kiyotaka 1.0, 36 deferrals and credible omissions. Separate reading failures, integration failures, unsupported claims, valid exclusions and unresolved differences. Record source intervals, risk denominators, affected homes, rejected findings, comparison and failure retention. Require a rule-level fidelity review, adversarial review, portrait checks where applicable, exposure disclosure and independent acceptance at the final head. No promotion or acceptance has occurred.
 
+## Independent work · source seal
+
+This checkpoint in tranche 2 preserves the original A returns and the designers' commitments before reconciliation. The principal alone wrote the repository additions. The principal's independent checks had access to the old interpretations. No probe questions or keys were returned to the principal or used for revisions. No performance result follows from a hash commitment.
+
+- [Source-led returns and inspection receipts](RECEIPTS_A.md). Eight source-only contexts, 216 candidates, 25,179 distinct paragraphs across 215 spines in 37 of the 37 units. The sum of individual coverages is 25,179. This excludes search snippets. A candidate can be confirmed, already known, a rejected challenge, outside scope, or still unresolved. No comparison directly follows from an uncited location.
+- [Evidence routing](ROUTING_AUDIT.md). Frozen draws, admission, normalization, typed exceptions and ledger checks.
+- [Prior review and validation](PRIOR_VALIDATION_AUDIT.md). Old tests, controls, rule coverage, archive comparisons, shared anchors and protected forecast.
+- [Principal's source checks](PRINCIPAL_WITNESS_TESTS.md). These are candidate claims and positive checks, pending reconciliation with the independent returns.
+
+### Test custody
+
+Each D context both designed and retained its separate packet in designated private working storage. D1 previously performed the isolated capability receipt. D2–D5 were new contexts. Full definitions, keys and address lists remain withheld. The commitments below are the designers' reported hashes, to be checked against the actual bytes after draft freeze. Each worked from Japanese evidence under a packet excluding prior conclusions and answers. Custody depends on access instructions in a shared local environment. Reliance on latent familiarity cannot be ruled out. These tests are retrospective. Their questions were held from revisers. Publication of a novel or its reuse in historical analysis limits the stronger claim that outcomes were unknown to every model author.
+
+| Design packet | Detached custodian | Declared items | SHA-256 commitment |
+|---|---|---|---|
+| D1 | custodian | 54 | f3b4906f960bc8c12b3a163ae493668aeae33b8d3a08cc155f8a9aa608a2bd69 |
+| D2 | design2 | 54 | 6621dea19875c9ad9d37ff028dd5c6fa853b4740ba886f569420649e9182aa0d |
+| D3 | design3 | 54 | 9b96af013abbd580d04ee1295c499f8db8af77a17e04526cdce8957d65f3d1e0 |
+| D4 | design4 | 54 | aca8d6920e4292eb37bbf8b6e7293dd8ec1470a883f9135f4c288792d56d6bdd |
+| D5 | design5 | 48 | 7510b969efb45fbeb9161b018ba5963792a10d03b398104a65b9a18ee1b6b4e5 |
+
+### Work packets
+
+All detached contexts use packet-only access and receive the Japanese source route, chronology, evidence status vocabulary, admissibility and publication limits, the ban on viewing other participants or replacement material, and a receipt and local-ID convention. Readers receive a single assignment. The declared analytical scope is the union of their packets. The common A task uses the seven neutral draws per unit, a separate name, alias or speech search for every assigned unit and context extensions at their own discretion. Each reader seals a table giving opportunity, access, evidenced conduct, consequence, alternative and uncertainty before comparison.
+
+Comparison readers X work from these sealed lists and the frozen archive. V readers review the complete existing analytical reading with scene routes, earlier claims and supplementary evidence. C readers inspect the earlier portrait, model, review and rule audit in full, plus Kiyotaka's preceding version and correction where applicable. Q readers test deferrals and further search labels, without inferring personhood or eligibility from a name hit. S readers trace analyses through syntheses and dated ledgers. G readers reassess each of the 71 previous points. For V, C, Q, G and S, the initial Japanese return is sealed before opening earlier interpretations. A test of an old claim that first became apparent during comparison is recorded as exposed. No participant writes its own replacement.
+
+
 ## Checkpoints
 
 | Tranche | State | Checkpoint and next action |
 |---|---|---|
-| 1 · Configuration | IN_PROGRESS | Baseline routing preflight passed on 16,570 indexed paths. Publish configuration and await exact-head audit. |
-| 2 · Independent returns | PLANNED | Seal probes, freeze evidence, compare prior artifacts and publish original findings before reconciliation. |
-| 3 · Reconciliation | PLANNED | Dispositions, claim transitions, eligibility, targeted records and material draft successors. |
+| 1 · Configuration | VERIFIED | `d6fb73bf8bdc0cdefdd50a31fe5a112aaf56039a`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52051058356) successful at 03:42:11 UTC, before the first substantive detached assignment. Synchronization with main at `793a186156ad611d500095bfab0bde5f4e46413c` changed only separate study material. No series or governing inputs changed. |
+| 2A · Source-only and archival checks | FROZEN_LOCAL | Signed A bodies, D commitments and diagnostic evidence. Publish and verify the audited head. |
+| 2B · Remaining independent returns | IN_PROGRESS | Compare candidates with prior claims, and complete full volume, paired character, eligibility and synthesis review. Freeze the returns and wait for the independent findings tranche audit before reconciliation. |
+| 3 · Reconciliation | PLANNED | Occurrences, dispositions, transitions, eligibility, any named targeted records and material draft successors. |
 | 4 · Review and handoff | PLANNED | Release packets after draft freeze, judge, retest, report leads and limitations, check authority and deliver to owner. |
 
-Resume from the first unverified checkpoint after checking this record, branch tip, audit and main. Null PR and head fields refer to the initial pre-publication state. The subsequent checkpoint records the preceding audited SHA. A final SHA cannot be embedded in the commit that creates it.
+Resume from the first unverified checkpoint after checking this record, branch tip, audit and main. A checkpoint names the preceding audited SHA. A commit cannot contain its own final SHA. [Draft PR 1124](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1124) is the publication route. No acceptance or change in literary authority has occurred.

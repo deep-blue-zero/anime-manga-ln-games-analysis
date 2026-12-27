@@ -44,7 +44,7 @@ macrp_run:
   - 08 Audits and Manifests/COTE-MACRP-R-2026-12-B/
   - 05 Character Monographs/ (B drafts only)
   - 06 Character Reconstruction/Operational Models/ (B drafts only)
-  next_action: Seal independent tests and source-only candidates, then compare with the baseline.
+  next_action: Finish independent comparisons and full analytical reviews. Freeze and audit the signed returns before reconciliation.
 updated_at: '2026-12-27'
 ---
 
