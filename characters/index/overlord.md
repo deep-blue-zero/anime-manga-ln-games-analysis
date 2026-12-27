@@ -157,6 +157,7 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v14`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 14.; continuity `japanese-light-novels`
   - `v15`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 15.; continuity `japanese-light-novels`
 - Reviewed current evidence:
+  - [`claim-ledger` — Claim ledger: V11 OVL-DK-0116, OVL-DK-0123, OVL-CLM-0146; V15 OVL-DK-0180 to 0182](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`command-world-ledger` — Command and world ledger: OVL-CHR-0004 with its V11 updates and qualification row OVL-MQ-0006](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v11-deep-reading` — V11 deep reading: first sustained solo viewpoint, mentoring Shalltear, devotion to her creator and the operation against the Quagoa (sections C, H)](../../series/overlord/readings/OVL_V11_DEEP_READING.md)
   - [`v14-deep-reading` — V14 deep reading: viewpoint in the assault on the capital (sections B, E)](../../series/overlord/readings/OVL_V14_DEEP_READING.md)
@@ -578,6 +579,7 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v14`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 14.; continuity `japanese-light-novels`
   - `v15`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 15.; continuity `japanese-light-novels`
 - Reviewed current evidence:
+  - [`claim-ledger` — Claim ledger: V08 OVL-CLM-0105; V14 OVL-CLM-0173; V15 OVL-DK-0183](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`command-world-ledger` — Command and world ledger: OVL-CHR-0005 with its updates and qualification row OVL-MQ-0007](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v08-deep-reading` — V08 deep reading: childlike routine, field competence and abrupt dropping of feeling about Demiurge's captives (sections C, D, G, H)](../../series/overlord/readings/OVL_V08_DEEP_READING.md)
   - [`v14-deep-reading` — V14 deep reading: viewpoint in the destruction of the capital (sections B, E)](../../series/overlord/readings/OVL_V14_DEEP_READING.md)
