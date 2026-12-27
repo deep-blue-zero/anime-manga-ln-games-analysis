@@ -675,7 +675,7 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - サムライ (ja, ALTERNATIVE) — Short callsign in V18 (V18 reading).
   - モミアゲマン (ja, ALTERNATIVE) — Denji's nickname for him, V05 i0036 (V05 reading).
   - 若 (ja, ALTERNATIVE) — Address used by his retainers, V04 i0144-i0145 (V04 reading).
-  - サムライソード (ja, ORIGINAL_SCRIPT) — Editorial label at V04 i0005 and first spoken in story at V04 i0137 (V04 reading). No personal name is printed. The preferred name is the project's English rendering of this label; no publisher spelling was checked.
+  - サムライソード (ja, ORIGINAL_SCRIPT) — Editorial label at V04 i0005 and first spoken in story at V04 i0137 (V04 reading). No personal name is printed. The preferred name is the project's English rendering of this label. Naming provenance only: a review on PR #1159 reports that the licensed English Crunchyroll episode 9 synopsis, the official Japanese anime profile and the Norma Editorial volume 5 catalog corroborate it; discovery could not open those pages, so they are not independently verified. The VIZ English manga interior is not verified.
 
 #### Subject: Japanese main manga
 
