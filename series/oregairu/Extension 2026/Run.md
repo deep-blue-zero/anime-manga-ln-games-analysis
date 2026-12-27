@@ -32,8 +32,8 @@ macrp_run:
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
   pull_request: 1114
-  last_audited_head: 1941c234909b2ff29349c1c72d4592965b40dbe1
-  last_verified_checkpoint: 1941c234909b2ff29349c1c72d4592965b40dbe1
+  last_audited_head: ee593bc5f12da56e6836a5a0cb9b269a8dcb8c4b
+  last_verified_checkpoint: ee593bc5f12da56e6836a5a0cb9b269a8dcb8c4b
 ```
 
 ## Mandate, holds and eligibility
@@ -130,3 +130,27 @@ GitHub audit 52044911956 passed the checkpoint and publication tranche at `1941c
 The 189 decisions contain 80 major, 69 minor and one editorial change or qualification and 39 retained controls. These counts refer to tests, with overlapping causal defects both within and across reviews. All 192 explicit book, spine and paragraph ranges in these three decisions resolve structurally. Shorter references depend on the surrounding row and the independent source reports. Exact paragraph searches in V10.5 and V14.5 returned zero for the four spellings assessed under LEA26-80, a lexical observation only.
 
 A02 remains under critical review. Other downstream publications, everyday conduct, operational inputs, expansion and synthesis remain open. No rule has passed reconstruction acceptance. The sealed main comparison remains unopened.
+
+### Historical scan closure and further source checks
+
+GitHub audit 52047061101 passed the nine-ledger tranche at `d63047ac8fea7816fd9caea62829b122597c0190`. Audit 52049706431 covered the On Parade unit at `ee593bc5f12da56e6836a5a0cb9b269a8dcb8c4b`. Each ran 609 tests with zero failures, errors or skips. The X26 record now includes a [page concordance](A02scan.md) across 306 historical images and ten [comparisons](A02.md#a02vx--controls-across-witnesses-and-stories) with links to the other books. A03 is in progress.
+
+These are further **retrospective** findings, preserved before disposition. Each reviewer recorded independent questions first and received only the named Japanese books, its targets at the frozen baseline and the detached packet and helper. No R/T specialist or validation credit attaches to these reviews.
+
+| Record | Targets and number of tests | SHA-256 before metadata |
+|---|---|---|
+| [SS26](SS26.md) | V2 specialist works 01–04, all 4,934 lines, 45 tests | `c7f616f19ecb93a2b445dac573ceee3a892585176fb5f944be1827a02c5d54f5` |
+| [EL26](EL26.md) | Everyday life, 1,360 lines and 816 rows, 98 tests | `3161433f292c3f4f3fcac8a10822ad4e04c1817aa091e99c495941781bede8a0` |
+
+The [coordinator receipt](CO26.md) gives a reproducible subset of the integrator's own numbered returns through A02. The following table starts with the previously reported subtotal. The union counts each paragraph position once even where the same position occurs in several windows. For each participant the first pair of counts is the size of its own sample including overlaps with earlier work. The second pair gives the running union. All windows resolve to one-based spine positions and raw paragraph indices, including blank positions where shown.
+
+| Intake | Raw | With text | Union raw | Union with text |
+|---|---:|---:|---:|---:|
+| Through LEA26 | 28,006 | 27,494 | 28,006 | 27,494 |
+| CO26a, 175 spines | 8,898 | 8,797 | 28,832 | 28,307 |
+| SS26, 189 merged windows in 145 spines | 8,483 | 8,304 | 30,326 | 29,762 |
+| EL26, 356 merged windows in 181 spines | 14,578 | 14,336 | 38,333 | 37,635 |
+
+This subtotal covers 312 spines in 18 books. **26,418 raw positions, 25,739 with text**, are outside the subtotal. It excludes further analysis, any unlogged windows and separate witnesses. The RC10 returns in [References](References.md) independently reproduce 707 ELP anchors in EL26 windows, 673 distinct positions. The union includes 753 anchors, 718 distinct positions. The 63 remaining rows, and especially the 21 Komachi rows among them, warrant direct searches. Context at a matched address can still contradict the observation. The coordinator has begun comparing the individual rows including their actual evidence labels. No finding is a fresh model test. The sealed packet remains unopened.
+
+Outstanding work includes the remaining X26 units, downstream input audits, disposition and eligibility, synthesis by lane and comparison, the separately staffed workstreams, construction, masked comparison and exact-head acceptance.
