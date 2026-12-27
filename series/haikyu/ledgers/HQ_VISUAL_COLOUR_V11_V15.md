@@ -55,3 +55,39 @@ Arguments are in the [volume reading](../readings/HQ_COL_V11_READING.md); sectio
 | HQ-VX-0067 | i0013–i0015, i0084–i0085, i0096 | Curves of the toss: drawn in play, repeated as a diagram | A diagram shows an idea of the flight, not a measurement | 4.1, 4.5 |
 
 No modality debt.
+
+## Volume 12
+
+Arguments are in the [volume reading](../readings/HQ_COL_V12_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V12 unless marked V01 to V11.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0056 | i0120–i0125 | Tempos explained with balls in play, repeated as 3, 2, 1, then a violet zero at the edge and “minus” after the turn | Principle and use coincide; one step is added to a closed series | Economy; numerals as at V10 i0058–i0059 | 7 |
+| HQ-VF-0057 | i0101–i0103 | The time-out is shown while the next ball is in the air | The plan is learned as it is used | Economy | 4.5, 7 |
+| HQ-VF-0058 | i0140–i0141, i0146 | The last hit from the floor and again from above, with Towada's narration between | The second drawing isolates the fingers and is also his view | A replay, not a second attack | 4.8, 7 |
+| HQ-VF-0059 | i0168–i0169 | A balloon over Kageyama's face belongs to Hinata in another place | Sets two conversations beside each other | None | 4.10 |
+| HQ-VF-0060 | i0084–i0085, i0087 | A law ends a chapter; its condition follows on the first page of the next | For a while the law seems complete | Serial habit | 4.5 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0044 | i0131 | Name of the attack over four runners, without tail | May complete the elder Ukai's sentence of i0130 | 6 |
+| HQ-VR-0045 | i0133–i0134 | Sentences without balloon over Hyakuzawa's chest and swing | His by place and content | 4.7, 6 |
+| HQ-VR-0046 | i0176 | Last sentence of the resolve without tail | Kageyama probable | 4.10 |
+| HQ-VR-0047 | i0202–i0203 | A thought broken off and completed on the facing page over the hands | Tsukishima's | 4.11, 6 |
+| HQ-VR-0048 | i0129 | Remark from the bench without tail | Ukai probable | 4.5 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0041 | i0034–i0037, i0101–i0102, i0113, i0189–i0190 | Dark blue gutters for the past, some entered through a wash; red gutters at i0087 for repeated sentences | Extends HQ-VC-0037 | 7 |
+| HQ-VC-0042 | i0101–i0102, i0113, i0180 | Tinted balloons separate the speakers of the time-out and mark remembered lines | Extends HQ-VC-0038 | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0068 | i0140 | HQ-VX-0064: the hand of the blocker in Hinata's eye before a hit off the fingers | V11 i0042; the same act, so the picture supports an intention without stating it | 4.8 |
+| HQ-VX-0069 | i0032, i0034–i0037 | The news item of V06 i0074–i0075 printed again in dark tones, then the match itself from inside | Quotation certain | 4.2 |
+| HQ-VX-0070 | i0085, i0099, i0124 | Hinata's height against Hyakuzawa's in three arrangements, the last with Hinata above | Bodies are not distorted | 4.4 to 4.6 |
+| HQ-VX-0071 | i0137–i0138 | HQ-VX-0003: 壁 (“wall”) replaced by 皿 (“dish”), drawn behind the hands | Sawamura's own image | 4.8 |
+| HQ-VX-0072 | i0175 | Oikawa as a commander before helmeted soldiers; compare HQ-VX-0042 for Kageyama as king | Kageyama's image, with a word of use | 4.10 |
+| HQ-VX-0073 | i0088–i0089 | HQ-VX-0051: Karasuno with crows on a heap of refuse, painted across facing pages | Title picture, not an event of the story | 7 |
+
+No modality debt.

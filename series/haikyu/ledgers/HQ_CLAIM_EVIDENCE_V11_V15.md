@@ -104,3 +104,86 @@ Frozen on 2026-12-27 before any page of the volume and before its chapter titles
 | HQ-F-0048 | At least one borrowed technique scores in a match | All still fail | Supported, i0008, i0103–i0106 |
 | HQ-F-0049 | Hinata and Kageyama do not talk about the quarrel | An apology, or the threat withdrawn in words | Supported for the pages shown, i0019–i0023, i0138 |
 | HQ-F-0050 | Karasuno enter an official match by the end of the volume | The camp fills the volume | Not supported; the volume ends at sunrise on the day of the matches, i0187 |
+
+## Volume 12
+
+Arguments are in the [volume reading](../readings/HQ_COL_V12_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V12 unless marked V01 to V11.
+
+Evidence rows were checked against the image on 2026-12-27 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0258 | i0009–i0015, i0145 | OBSERVATION, EVALUATION by characters | Reputation of Karasuno; Hinata's aim, Towada's law, and his later correction of himself | 4.1, 4.9 |
+| HQ-E-0259 | i0022, i0148 | Statements of a character | The elder Ukai: no match certain either way; a disadvantage, and a way to fight | 3, 4.1 |
+| HQ-E-0260 | i0027–i0031 | OBSERVATION, INFERENCE by a character | Feint and block read; Ukai on being used to strong teams | 4.2 |
+| HQ-E-0261 | i0033–i0037, i0053–i0058 | SELF_REPORT, OBSERVATION | The ball not chased, Akimiya's dive and tears; the ball chased, the last rally | 4.2, 4.3 |
+| HQ-E-0262 | i0041–i0044, i0061 | OBSERVATION | The teacher's comfort, Akimiya's shout, Towada's answer; three days | 4.2, 4.3 |
+| HQ-E-0263 | i0048–i0049 | EVALUATION by a character | The foundation of second- and third-years | 4.3 |
+| HQ-E-0264 | i0080–i0085, i0087 | OBSERVATION, Statements of characters | Feint over the block pressed down; height as what one is blessed with; the condition “head-on” | 4.4, 4.5 |
+| HQ-E-0265 | i0092–i0093, i0115 | OBSERVATION | Sugawara's call and the lost push; his explanation of a position | 4.5, 5.6 |
+| HQ-E-0266 | i0098–i0099 | EVALUATION by characters | One-man team as a chosen way; “simple”; pity | 4.5 |
+| HQ-E-0267 | i0100–i0104, i0120, i0129, i0134 | OBSERVATION, INFERENCE by characters | Diagnosis, the line left open, dig and push; later hits that still score | 4.5 |
+| HQ-E-0268 | i0105–i0109, i0113, i0118–i0119, i0124–i0125 | OBSERVATION | The new quick in a match; request to the captain; eyes open; a probable miss; Yachi's “a little different” | 4.6 |
+| HQ-E-0269 | i0114, i0126–i0127 | EVALUATION by characters | Misses; “Karasuno of a little while ago”; unfinished, not to be copied, wastefully used | 4.6, 4.7 |
+| HQ-E-0270 | i0070, i0127, i0139 | OBSERVATION | Question, first empty answer, ground, jeer; the words recalled | 4.6, 4.8 |
+| HQ-E-0271 | i0130–i0132 | OBSERVATION | Number instead of the single item; four runners, Hinata off the court; point | 4.7 |
+| HQ-E-0272 | i0136–i0142, i0146 | OBSERVATION, SELF_REPORT | Soft block, two passes, hit off the fingers, “fluke or aimed”, a point without the quick | 4.8 |
+| HQ-E-0273 | i0152–i0157 | OBSERVATION | Hinata steps in, is put aside, leaps; the man's wish to play | 4.9 |
+| HQ-E-0274 | i0161–i0162, i0169–i0171, i0177–i0181 | OBSERVATION, SELF_REPORT | “Natural to lose”; “impossible”; offence, telephone call, four memories, question of method | 4.9, 4.10 |
+| HQ-E-0275 | i0172–i0176 | SELF_REPORT, OBSERVATION | Kageyama on Oikawa; fear asked and admitted; team, chance and resolve | 4.10 |
+| HQ-E-0276 | i0182–i0187 | OBSERVATION, report by a character | Kyōtani's return, Yahaba's account, Oikawa's promise | 4.11 |
+| HQ-E-0277 | i0188–i0193, i0202–i0203 | OBSERVATION | Timing with hands and course; the rule taken from Kuroo; reading and moment in the last block | 4.11 |
+| HQ-E-0278 | i0192, i0196 | OBSERVATION, reports by characters | A miss in practice; seven in ten; nine on one day | 4.11 |
+| HQ-E-0279 | i0199–i0201 | OBSERVATION | Kenma's wish, Hinata's words, Kuroo's last chance | 4.11 |
+
+Earlier pages reopened for these rows: V01 i0188–i0189; V06 i0074–i0075; V09 i0116; V10 i0058–i0059, i0172–i0173; V11 i0018, i0042–i0045, i0072–i0073, i0084–i0085, i0134–i0135, i0138–i0139, i0162–i0163, i0182–i0183, i0186–i0187.
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0010.v8 | Hinata believes in the toss from V02 on; confidence in Kageyama's ability, told to others in V10, is said to him in V11. In V12 Kageyama, asked a second time, gives Hinata a reason not to be afraid, the practice he has done apart from the quick (i0127), and Hinata recalls it at the last ball (i0139). It is a reason and neither praise nor trust; in V01 he had envied and claimed Hinata's ability (V01 i0188). “Partner” is not said to him, and trust in the person is stated by neither | high for the words | HQ-E-0270, 0275; cases in v7 | He explains a question and does not mean to encourage | One of them says it of the person |
+| HQ-C-0018.v7 | Hitting is Hinata's ordinary measure, and not the point alone, as in v6. He values a point won with something other than the quick and names it so (i0142). A chosen feint can be the right idea and fail (i0081–i0083); a pushed ball scores (i0104) | high for the cases | HQ-E-0264, 0267, 0272 | He is glad of the winning point as such; or the feint and the shot off the block are tricks learned from Bokuto, whose words he recalls at the last ball (i0139) | He gives up the choice at the top, or is content with a point that others score |
+| HQ-C-0035.v6 | A setter is measured by what he draws from his hitters, as in v5. In V12 Kageyama applies this measure himself and finds Oikawa ahead (i0173–i0175). That Oikawa would make use even of those who dislike him is his supposition, and speaks of use | high for the statement | HQ-E-0275, 0276 | One practice game, seen through a window | Kyōtani plays well for Oikawa, or does not |
+| HQ-C-0040.v7 | Reckonings of Karasuno's strength as in v6. In the first stage of the qualifiers the parts score beside one another: the quick, four hitters without Hinata, a last point without a toss by the setter. No attack that joins the quick with the others was found on i0070–i0147. The elder Ukai calls the quick a single item used wastefully and answers with number (i0127, i0130). The test of v6 is met only in half | high for the cases, moderate for the relation to the coaches' image | HQ-E-0269, 0271, 0272 | Two weaker opponents prove nothing about engagement | Quick and synchronised attack in one play |
+| HQ-C-0045.v2 | For V10 as in v1: no single occasion is shown to be enough. In V12 the call to his brother follows directly upon Hinata's offer to do what he calls impossible (i0170–i0171); the invitation is older, and the question to Ukai comes after a further defeat and several memories (i0177–i0181), which repeats the pattern of V10. He says what annoys him, and not why he plays | moderate | HQ-E-0274 | One occasion was enough this time | A statement by him |
+| HQ-C-0047.v3 | In place of the freak quick the pair play an attack in which Hinata keeps his eyes open and the toss stops at his highest point. It scores repeatedly in an official match (i0107–i0109, i0113, i0119, i0124–i0125), with misses reported (i0114), probable (i0118) and drawn in practice (i0192). Takeda puts the rate at about seven in ten at the end of August, Yachi at nine for one day in September. The ban is neither lifted nor renewed on the page. No drawn choice between directions was found on i0105–i0147; i0119 comes nearest | high for the cases | HQ-E-0268, 0269, 0278 | The blocker is inexperienced | An opponent who prepares for it, or a drawn choice |
+| HQ-C-0052.v1 | In V12 height is conceded as a real advantage. Karasuno answer it by changing where, when and with how many they meet it, and the answers win enough points, not all | high for the cases, moderate for the generalization | HQ-E-0264, 0267, 0268, 0271, 0272 | They succeed because Hyakuzawa is a beginner (i0101, i0149, i0161). Against it: i0082–i0083, i0093, i0120, i0129, i0134 | A tall opponent with varied technique |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0126 | HQ-C-0010 | REVISE: v7 to v8 | Old: he returns neither praise nor confidence. New: a reason not to be afraid, on the second asking | HQ-E-0270 |
+| HQ-R-0127 | HQ-C-0018 | REVISE: v6 to v7 | Old: a refused point and an enjoyed feint. New: a feint that is stopped, and a point named as won without the quick | HQ-E-0264, 0272 |
+| HQ-R-0128 | HQ-C-0035 | REVISE: v5 to v6 | Old: the measure used by others and against a hitter's will. New: used by Kageyama of Oikawa and himself | HQ-E-0275 |
+| HQ-R-0129 | HQ-C-0040 | REVISE: v6 to v7 | Old: parts under construction; test, one part alone in an official match. New: parts score beside one another; the test is replaced by quick and synchronised attack in one play | HQ-E-0269, 0271 |
+| HQ-R-0130 | HQ-C-0045 | REVISE: v1 to v2 | Old: V10, with V11 i0183 as a case in the root row. New: one nearest occasion for the call, several for the question | HQ-E-0274 |
+| HQ-R-0131 | HQ-C-0047 | REVISE: v2 to v3 | Old: once in a practice set. New: its test, an official match, is met | HQ-E-0268 |
+| HQ-R-0132 | HQ-C-0052 | NEW | Height conceded, and answered by place, time and number | HQ-E-0267, 0271, 0272 |
+| HQ-R-0133 | Proposed in the draft, without a number: several people give a verdict on a contest and withdraw or narrow it themselves | NOT ADMITTED | Four different acts: two retractions, one added sentence, one question of method; kept as an observation in section 8 of the reading | i0143, i0145, i0176, i0181 |
+| HQ-R-0134 | HQ-C-0042.v1, HQ-C-0044.v3, HQ-C-0046.v2 | PRESERVE with additions | 0042: Akimiya distinguishes losers by how long they remember. 0044: dependence on one player as a chosen division of labour (i0098–i0099). 0046: he joins his brother's practice; no page connects this with the brother's reason, so the test stays open | HQ-E-0262, 0266, 0274 |
+| HQ-R-0135 | HQ-C-0038.v2, HQ-C-0008.v6, HQ-C-0012.v11 | PRESERVE with cases | 0038: i0115 for it, i0092–i0093 a counter-case; Akimiya's shout is an appeal, not knowledge. 0008: “never mind” at i0115, a shout at i0118; the hard case untested. 0012: the proposal rests on his own form (i0105), which does not test the condition | HQ-E-0265, 0268 |
+| HQ-R-0136 | HQ-C-0014.v10, HQ-C-0041.v1, HQ-C-0043.v1 | OPEN | Sugawara's idea is not disclosed; the last toss of the summer is not discussed; the cost of staying on is not mentioned for Karasuno's third-years | i0092, i0115, i0172–i0176, i0201 |
+| HQ-R-0137 | HQ-C-0002.v9, HQ-C-0007.v2, HQ-C-0011.v5, HQ-C-0032.v5, HQ-C-0033.v1, HQ-C-0039.v2, HQ-C-0048.v1 | PRESERVE with new cases | 0002: onlookers take the new quick for the old (i0109). 0007: seven players in the last rally against Ōgiminami; Azumane's ace the counter-type. 0011: decoys at i0050 and i0131. 0032: calls at i0055 and i0080. 0033: Kyōtani, a parallel only. 0039: Oikawa's ease with strangers. 0048: the call at i0139 is answered with “yes” | HQ-E-0261, 0268, 0272, 0275, 0276 |
+| HQ-R-0138 | HQ-C-0003.v1, HQ-C-0005.v1, HQ-C-0022.v4, HQ-C-0049.v1, HQ-C-0051.v1 and the settled claims | PRESERVE | Unchanged; HQ-C-0003.v1 corrects a sentence of the draft on Kageyama's earlier words | V01 i0188 |
+
+Propagation: HQ-CS-0116 to HQ-CS-0118, HQ-CS-0127, HQ-REL-0148 to HQ-REL-0153 and HQ-CD-0057 to HQ-CD-0059 follow the new wordings. New versions of HQ-C-0010, 0018 and 0047 meet the trigger of HQ-DEP-0003, which passes to HQ-DEP-0004.
+
+### Disputes
+
+No new dispute. HQ-D-0001: new cases at i0129 (Ukai probable), i0131, i0133–i0134 (Hyakuzawa), i0176 (Kageyama probable) and i0203. HQ-D-0005: for the instrument, the elder Ukai's emphasis on the setter's skill (i0126) and the request made without Hinata (i0105); against it, Hinata's part in the scene about Oikawa (i0172–i0176) and a decisive point without a toss by the setter (i0139–i0141). HQ-D-0002, HQ-D-0003, HQ-D-0006 and HQ-D-0008: no new evidence.
+
+### Forecasts
+
+Frozen on 2026-12-27 before any page of the volume and before its chapter titles were seen. General prior familiarity limits the credit of all five. Graded by the principal and checked by the reviewer; not an independent held-out test.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0051 | Karasuno meet the player of 201 centimetres, and the match is decided by several players and not by the pair alone | The pair beats him alone, or he is only mentioned | Supported, although the quick carries much of the first set, i0101–i0103, i0131–i0132, i0136–i0141 |
+| HQ-F-0052 | The new quick is hit in an official match, and an onlooker or opponent notes the difference from the freak quick | Only the old or the ordinary quick, or the new one fails throughout | Supported, i0107–i0109 |
+| HQ-F-0053 | Karasuno win both matches of the first stage | A defeat, or the volume ends before | Supported, i0059, i0142 |
+| HQ-F-0054 | The first opponents get thoughts or a history of their own | They stay a body and a number | Supported, i0033–i0037, i0053–i0062, i0145 |
+| HQ-F-0055 | Tsukishima uses a lesson of the camp in an official match and still states no reason of his own | He states one, or does not differ from before | Partly supported: he anticipates and blocks, i0029, i0117, without a tie to a particular lesson; no reason, i0181 |

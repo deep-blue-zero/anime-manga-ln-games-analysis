@@ -89,3 +89,77 @@ HQ-K-0050 is unchanged: no page of i0007–i0187 shows Kageyama learning why he 
 | HQ-CD-0053 | What gives Fukurōdani the last point? | Akaashi: attention has left Bokuto. An easy pass after a safe serve; Onaga's jump; a late block | Contributory; the page does not rank them (HQ-C-0051) |
 | HQ-CD-0054 | Why do Karasuno lose 61 sets? | Ukai, Takeda: unfinished gears, by choice. Stronger opponents | Compatible; that the losses were necessary is not shown |
 | HQ-CD-0055 | Does Akiteru's answer move Tsukishima? | He says 「…そうか」 (“…is that so”) | Open; no reason of his own (HQ-C-0045) |
+
+## Volume 12
+
+Arguments are in the [volume reading](../readings/HQ_COL_V12_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V12 unless marked V01 to V11.
+
+### Action movements
+
+Scores are Karasuno first.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0153 | i0023–i0025 | First serve against Ōgiminami: Azumane's jump serve | Untouched, between two receivers | None | 4.1 |
+| HQ-A-0154 | i0027–i0029 | At 16–11 Sawamura reads a feint; Azumane's hit is touched and kept up; Tsukishima leaves the middle and blocks on the other side with Kageyama | Point by the block | End of the first rally | 4.2 |
+| HQ-A-0155 | i0033–i0040 | Set point: Towada hits, Nishinoya digs, Hinata jumps sideways past the block | 25–16 | Towada's memory is set into the rally | 4.2 |
+| HQ-A-0156 | i0034–i0036 | Memory, 6–24 in the second set against Shiratorizawa: Towada stands, Akimiya runs and dives | Ball missed by a hand, 6–25 | None | 4.2 |
+| HQ-A-0157 | i0050–i0058 | 22–13 to 25–13: Kageyama serves an ace; the next reception flies off; Towada saves and lands in the bench; Yokote sends it over; Nishinoya digs, Hinata passes, Tanaka hits, Yokote digs, Towada hits, Azumane receives, Kageyama tosses, Hinata's quick | 25–13 | Who calls “left” at i0055 | 4.3 |
+| HQ-A-0158 | i0077–i0083 | Kakugawa: Hyakuzawa hits over three blockers; Nishinoya gets the next shot up, Tanaka passes to Hinata, who feints; Hyakuzawa presses it down | 0–1, 0–2 | Whether the block touched the second shot | 4.4 |
+| HQ-A-0159 | i0092–i0097 | A touched ball over the net, Sugawara calls for a push, Hyakuzawa wins it against Hinata; one ball out, one point by Asamushi's high pass to him | 0–3, 1–3, 1–4 | None | 4.5 |
+| HQ-A-0160 | i0100–i0104 | After the time-out Karasuno leave the line open, Nishinoya digs; Hinata jumps sideways and pushes the ball over Hyakuzawa's hand | Point | None | 4.5 |
+| HQ-A-0161 | i0105–i0109 | Tanaka serves, Nishinoya digs, Kageyama and Hinata play the new quick; Hyakuzawa looks for the ball | Point, the first in an official match | Permission is not drawn | 4.6 |
+| HQ-A-0162 | i0113–i0119 | The quick scores again; misses reported; Makado past Hinata, 15–15; Hyakuzawa serves into the net; Tsukishima blocks Makado alone, 17–15; a ball drops past Hinata, 23–21; quick between Makado and Hyakuzawa, 24–21 | As stated | That the ball at i0118 is a missed quick is probable | 4.6, 4.7 |
+| HQ-A-0163 | i0120–i0125 | Three tempos in play: Hyakuzawa past Azumane, 24–22; Tanaka dug by Asamushi; Makado dug by Nishinoya; Hinata's quick | 25–22 | None | 4.6 |
+| HQ-A-0164 | i0129–i0132 | Hyakuzawa beats Nishinoya; then Azumane, Tsukishima, Tanaka and Sawamura run at once and Kageyama tosses to Tanaka | 6–3 | Which runner held which blocker | 4.5, 4.7 |
+| HQ-A-0165 | i0133–i0135 | Hyakuzawa hits harder as he tires | Points; match point for Karasuno | Most rallies | 4.7 |
+| HQ-A-0166 | i0136–i0142, i0146 | 24–19: Kageyama serves, Asamushi receives, Komaki sets high, Hyakuzawa hits into the soft block of Sawamura, Hinata and Tanaka; Azumane takes the ball low, Tanaka sends it up, Hinata hits off Hyakuzawa's fingers | Ball lands before Minamida reaches it; 25–19 | Whose hand touched at i0138, probably Hinata's; who called; whether it was aimed, probable | 4.8 |
+| HQ-A-0167 | i0173–i0175 | Practice at Aoba Jōsai: Oikawa sets for a university side that he scarcely knows | Hitters lively after a few rallies | Seen and reported by Kageyama | 4.10 |
+| HQ-A-0168 | i0177–i0179, i0194 | Akiteru's team: Akaizawa hits through Tsukishima's block; later hurts his finger | Beaten twice | None | 4.10, 4.11 |
+| HQ-A-0169 | i0191–i0193 | Tokyo, end of August: Kuroo stops Lev; Bokuto beats Tsukishima; Hinata misses a quick; Kuroo corrects the width of Lev's arms | As stated | None | 4.11 |
+| HQ-A-0170 | i0193–i0198 | September: Yamaguchi's serve ordinary, later dropping before Nishinoya; the quick succeeds nine times in ten on one day; Tanaka's sharp cross-court hit is out | As stated | One good serve only | 4.11 |
+| HQ-A-0171 | i0202–i0203 | Akiteru's team: Tsukishima reads a disturbed reception, a toss off the net and a favourite direction, and stops Akaizawa | Ball falling on the hitter's side | None | 4.11 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0055 | i0009–i0162 | 11 August, first day of the first stage; continues HQ-T-0054 | High |
+| HQ-T-0056 | i0162–i0163 | 12 August, a Sunday, second day; the sixteen teams are complete | High |
+| HQ-T-0057 | i0165–i0187 | A few days after the summer holidays, less than two months before the tournament (i0167) | High for the relation |
+| HQ-T-0058 | i0188–i0192 | A Saturday at the end of August, Nekoma's school in Tokyo; order against HQ-T-0057 follows the page | High for the date |
+| HQ-T-0059 | i0193–i0203 | 3 and 25 September, 1 October, then the eve of 25 October | High |
+| HQ-T-0060 | i0196, i0198 | Small print on two calendars gives 2012. In that year 12 August and 8 July are Sundays, as printed (V09 i0164); 8 June is not a Saturday, so HQ-T-0036 and HQ-T-0042 stay in conflict | High for the print |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0077 | Kageyama sees no reason for Hinata to be afraid, because he has practised other things than the quick | Hinata, from Kageyama | None stated | i0070, i0127 |
+| HQ-K-0078 | Oikawa draws out strangers within a few rallies; Kageyama thinks that he may never beat him | Kageyama, Hinata; others in the gymnasium turn round | Oikawa is not shown noticing that he was watched | i0168, i0172–i0176 |
+| HQ-K-0079 | Kyōtani is back | Aoba Jōsai | Karasuno, so far as shown | i0182–i0187 |
+| HQ-K-0080 | Towada saw Akimiya crying | Towada, the reader | Akimiya is not shown learning it | i0037 |
+| HQ-K-0081 | Hinata's quick is earlier than first tempo, unfinished, and wastefully used | The elder Ukai's company in the stand | The pair and the bench, so far as shown | i0122–i0127 |
+| HQ-K-0082 | Hyakuzawa hits the way his body faces and has little experience | Karasuno | None stated | i0101–i0102 |
+| HQ-K-0083 | Hinata's question, his brother's remark and Bokuto's old answer stand behind Tsukishima's question to Ukai | Tsukishima, the reader | Ukai, Akiteru and Bokuto are not told | i0179–i0181 |
+
+HQ-K-0050, HQ-K-0063, HQ-K-0069 and HQ-K-0076 are unchanged. For HQ-K-0074, Ukai's further point about first tempo: the elder Ukai's explanation may be it; no page of V12 says so.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0051 | Kakugawa | The others receive and keep the ball alive for Hyakuzawa, and call this their way of winning | Komaki and Minamida | i0098–i0099 |
+| HQ-G-0052 | Karasuno | The straight line is left open against Hyakuzawa | Sawamura decides after observations by himself, Nishinoya and Ukai | i0101–i0102 |
+| HQ-G-0053 | Karasuno | The new quick is played in an official match; the ban of HQ-G-0046 is neither lifted nor renewed on the page | Kageyama asks Sawamura | i0105–i0109, i0114 |
+| HQ-G-0054 | Schools of the prefecture | Practice of others is not filmed; official matches may be | Unwritten custom, as Kageyama understands it | i0167 |
+| HQ-G-0055 | Karasuno | About two trips to Kantō before October, that of the end of August included | Coaches | i0189 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0056 | Why does Towada run at i0054? | Akimiya's shout and his back in the stand; the memory of 25–6; his pledge before all | Contributory; the page puts the back last |
+| HQ-CD-0057 | Why does the first new quick beat Hyakuzawa? | Komaki's instruction to follow the ball; the attack is earlier than a block; he is a beginner | Contributory; the instruction explains the first case only |
+| HQ-CD-0058 | What wins the last point? | The soft block, Azumane's reception, Tanaka's pass, Hinata's hit, remembered words of Kageyama and Bokuto | Contributory; the aim is probable, not stated |
+| HQ-CD-0059 | Why does Tsukishima telephone his brother? | Hinata's offer to do it instead; the invitation of 11 August | Hinata's words are the nearest occasion; no reason stated (HQ-C-0045) |

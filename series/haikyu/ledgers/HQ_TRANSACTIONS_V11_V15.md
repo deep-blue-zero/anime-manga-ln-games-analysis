@@ -65,3 +65,51 @@ All other outcomes are unchanged. For Tsukishima (HQ-RG-0040) the awaited scene 
 | HQ-DEP-0003 | HQ-C-0008.v6, HQ-C-0010.v7, HQ-C-0012.v11, HQ-C-0014.v10, HQ-C-0018.v6, HQ-C-0047.v2 | Portraits of Hinata, Kageyama, Sugawara, Azumane, Sawamura and Ukai; relationship study HQ-RG-0050; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
 
 HQ-DEP-0002 is RESOLVED_WITH_ROUTE to HQ-DEP-0003: its trigger is met by the new versions in V11, and no portrait or study had been written from the old ones.
+
+## Volume 12
+
+Arguments are in the [volume reading](../readings/HQ_COL_V12_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V12 unless marked V01 to V11.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0012 | HQ-COL-V12 / HQ-WV-0012 | 2026-12-27 | ACCEPTED |
+
+### Record of transaction 0012
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V11 (`HQ-TX-0011`). Exit: end of V12, i0203 for the story, i0207 with the extra comic and i0211 for the volume. Chapters 99 to 107 |
+| Principal | 211/211 page images as 106 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. Earlier pages opened: V01 i0188–i0189; V06 i0074–i0075; V09 i0116; V10 i0058–i0059, i0172–i0173; V11 i0018, i0042–i0045, i0072–i0073, i0084–i0085, i0134–i0135, i0138–i0139, i0162–i0163, i0182–i0183, i0186–i0187 |
+| Collective-action specialist | All 106 composites, most of i0014 to i0207 twice, with enlarged crops of twenty-seven pages; the current views of two ledgers; no page of an earlier volume. Departure disclosed by the specialist: the first 7,000 bytes of the V11 specialist packet and the file list of its folder were displayed as a model of format. The reviewer found no sign that a reading was taken from it. Did not open the other participants' folders |
+| Critical reviewer | All 106 composites in stage 1, observations frozen before the draft was opened; then reviewed the draft, the freeze, the specialist packet and part of the principal's notes, with i0010–i0015, i0020–i0023, i0028–i0037, i0040–i0063, i0068–i0163, i0166–i0203 and i0206–i0207 reopened; 89 quotations compared with the page, three corrected. Earlier pages opened: V01 i0188–i0189; V11 i0042–i0045, i0162–i0163 |
+| Independence | Three separate contexts of the same model family, all with general prior familiarity. Their agreement is therefore weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, six major and 24 minor findings. The major ones were tested on reopened pages. M1, the main account joined two different series: accepted in substance; the reviewer's restatement was tested against the scenes that fit badly and is used with a table of what is reopened, and with Sawamura's change from wall to dish added to those scenes. M2, one pattern made of four different acts: accepted, the claim is not admitted (HQ-R-0133). M3, the claim on height too wide: accepted, HQ-C-0052 narrowed, with the points that Hyakuzawa still scores. M4, Hinata's joy at the last point: accepted, HQ-C-0018.v7. M5, Kageyama's words in V01: accepted after opening V01 i0188. M6, the scene of the lunch box: accepted, passage rewritten from the page. The minor findings were accepted; some fell away with the passage concerned. Specialist: used for the division of labour behind “one-man”, the limits of Komaki's instruction, the correction of arm width, the rescue by another means than the one first tried, Kenma's wish, and the share of Tanaka and Azumane. Not adopted: nothing of weight; at i0055, i0129 and i0138 the reading keeps “probably”. Details in section 10 of the [reading](../readings/HQ_COL_V12_READING.md) |
+| New claims | HQ-C-0052. The other proposal of the draft is not entered |
+| Corrected after the review | Not seen by the reviewer in the draft: section 3 as rebuilt, with its table and the list of what fits badly; Nishinoya, and not the block, gets the second ball up (i0080); Hinata is struck by a back attack and the ball flies back (i0116); a ball passes Hinata's arm (i0118); Asamushi's reception is not called bad (i0137); Tanaka stretches backward and does not dive (i0138); the landing of the last ball is drawn beside a white line, probably but not certainly the end line (i0141, i0146); what Towada lifts at i0037 is probably a pair of knee supporters, and no throw is drawn; Akaizawa is one who needles others (i0178); the invitation to train dates from before the end of the holidays (i0162, i0167); 「君はとくに」 (“you in particular”) added (i0171); some faces described without a mood (i0015, i0085, i0106, i0143); the year 2012 on two calendars (i0196, i0198); the wording of the seven new or revised claims |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | ACCEPT_WITH_LISTED_FIXES, 2026-12-27, with no second review required. The settlement of M1 to M6, section 3 as rebuilt, the claim not admitted, HQ-C-0010, 0035, 0047 and 0052 as worded, the synopsis, the exit state and the late corrections were examined and upheld; 48 sentences of action were compared with the page, and three were wrong. Fixes F1 to F11, in 22 replacements, entered the same day: F1, the last point is won without a toss, not without a touch, by the setter (HQ-C-0040, HQ-D-0005); F2, the rival that feint and block-out are tricks learned from Bokuto restored (HQ-C-0018); F3, a second case of a small-looking player of Karasuno (i0136); F4, the order at i0155–i0156, and no unshown intention; F5, two of Hinata's encounters, not both; F6, Komaki's judgement is a thought; F7, the white line beside the last ball; F8, no net at i0099; F9, Ukai names Kuroo and does not send Tsukishima to him; F10, why Sawamura's change does not fit; F11, the case of V11 i0183 restored (HQ-C-0045). The principal first reopened i0099, i0136, i0141, i0146, i0155–i0156 and i0190, and the pages agree with F3, F4, F7, F8 and F9. The grounds of HQ-RG-0053 were brought into line with F1. No confidence, score or exit state changed |
+| Outputs | The reading 1.0; Volume 12 rows in the six partitions; current views of the six root registers |
+| Retrieval check | In integration about 79 of the 106 composites were reopened, enlarged where a tail, a hand or the path of the ball matters. About 90 sentences that say who does what were compared with the page, and about 16 changed. Other quotations rest on the checks made while drafting and on the reviewer's sample |
+| Editorial check (contract 15.6) | Sample: synopsis, 3, all of 4, 5 to 11. New full names carry form, reading, locator and transliteration. SOURCE_REQUIRED_ANONYMITY: the blond player and his teammates, the coach of Kakugawa, the teacher of Ōgiminami. AMBIGUOUS_REFERENT left and marked: the speakers at i0012, i0018, i0055, i0129 and i0139, the figure at i0135, the hand at i0138. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation at its first use |
+| Debts | HQ-D-0001 (with i0129, i0131, i0133–i0134, i0176, i0203); whether the last ball was aimed; whose hand touched at i0138; who calls at i0139. None blocks acceptance |
+| Early checkpoint | Not needed: no earlier claim is overturned; two claims whose tests were met, wholly or in half, have been revised |
+| Next operation | HQ-COL-V13, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0053 | Relationship study: Hinata and Kageyama, partner or instrument (replaces HQ-RG-0050) | EARNED, WAITING | Both alternatives of its trigger are met in part: the attack scores in an official match, and Kageyama gives Hinata a reason not to be afraid; the last point is won without a toss by him, and he admits a fear to Hinata | The quarrel is undiscussed; no trust in the person is stated; no drawn choice in the quick | Decision of the coordinator at checkpoint 03, or a statement by either about the other |
+| HQ-RG-0054 | HQ-SUB-070 Tsukishima Akiteru (replaces HQ-RG-0052) | DEFERRED_EVIDENCE, grown | Names his brother's attitude, invites him, boasts of him; his team is seen | The lie in his own words; a match of his own | A talk about the past, or play in a match |
+| HQ-RG-0055 | HQ-SUB-076 Towada with HQ-SUB-077 Akimiya; HQ-SUB-079 Hyakuzawa | DEFERRED_EVIDENCE, first evidence | One match each, with thought, change of opinion and an outlook | One occasion; no ordinary scene | Reappearance |
+
+All other outcomes are unchanged. For Tsukishima (HQ-RG-0040) the question of a method is new, a reason of his own is not given; for Yamaguchi (HQ-RG-0045) one good serve in practice; for Ukai Keishin (HQ-RG-0046) the awaited result of his change of plan in an official match has come, and he stays QUALIFIED_PENDING; Bokuto (HQ-RG-0051) is seen in practice only. The specialist question HQ-RG-0048 gains four runners in an official match (i0131), a last rally planned by the captain (i0136–i0138) and a team that names its own division of labour (i0098–i0099).
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0004 | HQ-C-0008.v6, HQ-C-0010.v8, HQ-C-0012.v11, HQ-C-0014.v10, HQ-C-0018.v7, HQ-C-0047.v3 | Portraits of Hinata, Kageyama, Sugawara, Azumane, Sawamura and Ukai; relationship study HQ-RG-0053; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
+
+HQ-DEP-0003 is RESOLVED_WITH_ROUTE to HQ-DEP-0004: its trigger is met by the new versions in V12, and no portrait or study had been written from the old ones.

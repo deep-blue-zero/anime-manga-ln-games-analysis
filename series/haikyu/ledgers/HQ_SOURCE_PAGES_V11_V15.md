@@ -40,3 +40,27 @@ Witness HQ-WV-0011: identity VERIFIED, admission ADMITTED, all 193 images inspec
 | HQ-PG-0132 | i0190–i0193 | Colophon, jacket flaps, inner cover | REVIEWED_MATERIAL for the publication data; the rest NO_MATERIAL_ADDITION | Paratext |
 
 Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.
+
+## Volume 12
+
+Arguments are in the [volume reading](../readings/HQ_COL_V12_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V12 unless marked V01 to V11.
+
+Witness HQ-WV-0012: identity VERIFIED, admission ADMITTED, all 211 images inspected on 2026-12-27 by the principal and the reviewer, and as composites also by the specialist; closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0133 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring |
+| HQ-PG-0134 | i0007–i0026 | Chapter 99 試合開始!! (“Match Start!!”) | REVIEWED_MATERIAL | Painted opening; i0008 title lettering only; i0026 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0135 | i0027–i0046 | Chapter 100 カッコ (“Looking Good”) | REVIEWED_MATERIAL | i0046 profile of Towada |
+| HQ-PG-0136 | i0047–i0066 | Chapter 101 後悔と原動力 (“Regret and Driving Force”) | REVIEWED_MATERIAL | i0066 profile of Akimiya |
+| HQ-PG-0137 | i0067–i0086 | Chapter 102 シンプルで純粋な力 (“Simple and Pure Strength”) | REVIEWED_MATERIAL | i0086 joke page, NO_MATERIAL_ADDITION |
+| HQ-PG-0138 | i0087–i0109 | Chapter 103 地上戦 (“Ground Battle”) | REVIEWED_MATERIAL | Painted opening; i0090 title lettering only |
+| HQ-PG-0139 | i0110–i0144 | Chapter 104 幼鳥 (“Young Birds”) | REVIEWED_MATERIAL | Painted opening; i0112 profiles of Komaki, Minamida and Asamushi; i0144 profile of Hyakuzawa |
+| HQ-PG-0140 | i0145–i0164 | Chapter 105 同じ土俵 (“The Same Ring”) | REVIEWED_MATERIAL | i0164 profile of Tsukishima Akiteru |
+| HQ-PG-0141 | i0165–i0184 | Chapter 106 それぞれの壁 (“To Each His Wall”) | REVIEWED_MATERIAL | i0184 profile of Akaizawa |
+| HQ-PG-0142 | i0185–i0203 | Chapter 107 育ち盛り (“Growing Years”) | REVIEWED_MATERIAL | Last chapter of the volume |
+| HQ-PG-0143 | i0204–i0205 | Joke page; sketch | NO_MATERIAL_ADDITION | Not placed in the time of the story |
+| HQ-PG-0144 | i0206–i0207 | Extra comic on Nishinoya | REVIEWED_MATERIAL | Comic; not placed in time |
+| HQ-PG-0145 | i0208–i0211 | Colophon, jacket flaps, inner cover | REVIEWED_MATERIAL for the publication data; the rest NO_MATERIAL_ADDITION | Paratext |
+
+Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.

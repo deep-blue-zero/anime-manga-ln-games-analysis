@@ -104,3 +104,101 @@ Other ties: scoped no change.
 |---|---|---|---|---|
 | HQ-MC-0022 | Bokuto, Akaashi (extends HQ-MC-0020) | Teaching, boast, collapse, recovery; for Akaashi also calculation in thought and a sober report | An official match; Bokuto's own account of his slumps | NOT_ASSESSED for modelling |
 | HQ-MC-0023 | Tsukishima (extends HQ-MC-0019) | Present talk with his brother, instruction to a teammate, successful play | His own account of a reason | NOT_ASSESSED for modelling |
+
+## Volume 12
+
+Arguments are in the [volume reading](../readings/HQ_COL_V12_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V12 unless marked V01 to V11.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-076 | 十和田良樹 | とわだ よしき, i0021, i0046 | Towada Yoshiki | i0013; i0021 | Ōgiminami (扇南, おうぎみなみ, i0013), second-year, captain, wing spiker |
+| HQ-SUB-077 | 秋宮昇 | あきみや のぼる, i0034, i0066 | Akimiya Noboru | i0034 | Ōgiminami, third-year, former captain |
+| HQ-SUB-078 | 唐松, 小安, 森岳, 田沢, 夏瀬, 横手 | からまつ, おやす, もりたけ, たざわ, なつせ, よこて, i0021 | Karamatsu, Oyasu, Moritake, Tazawa, Natsuse, Yokote | i0021 | Players of Ōgiminami; Yokote is the libero, number 12 |
+| HQ-SUB-079 | 百沢雄大 | ひゃくざわ ゆうだい, i0065, i0144 | Hyakuzawa Yūdai | V11 i0186; i0065 | Kakugawa (角川学園, かくがわ, i0065), first-year, number 9, 201.2 cm |
+| HQ-SUB-080 | 古牧譲 | こまき ゆずる, i0112 | Komaki Yuzuru | i0065; i0075 | Kakugawa, second-year, captain, setter; not the Komaki of Tokonami |
+| HQ-SUB-081 | 南田大志 | みなみだ たいし, i0112 | Minamida Taishi | i0075 | Kakugawa, second-year, libero |
+| HQ-SUB-082 | 浅虫快人 | あさむし かいと, i0112 | Asamushi Kaito | i0075 | Kakugawa, second-year, wing spiker |
+| HQ-SUB-083 | 温川, 馬門, 稲垣 | ぬるかわ, まかど, いながき, i0075 | Nurukawa, Makado, Inagaki | i0075 | Players of Kakugawa |
+| HQ-SUB-084 | 大野屋 | おおのや, i0091 | Ōnoya | i0022; i0091 | Shopkeeper from the neighbourhood, beside the elder Ukai |
+| HQ-SUB-085 | 美加子 | みかこ, i0091–i0092 | Mikako | i0091 | Teacher in charge of a middle-school team; no family name seen |
+| HQ-SUB-086 | 赤井沢剛 | あかいざわ ごう, i0178 | Akaizawa Gō | i0177; i0178 | 33, wing spiker of the 加持ワイルド・ドッグス (“Kaji Wild Dogs”), 182 cm |
+| HQ-SUB-087 | 京谷賢太郎 | きょうたに けんたろう, i0185 | Kyōtani Kentarō | i0182; i0185 | Aoba Jōsai, second-year; called 狂犬ちゃん (“little Mad Dog”) by Oikawa |
+
+**Name records.** The player of 201 centimetres of V11 is HQ-SUB-079. Unnamed in V12: the blond player who meets Shimizu, his teammates, one with JOHZENJI VBC on the shirt (i0152–i0158), the coach of Kakugawa, the teacher of Ōgiminami, the brown-haired figure at i0135.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0116 | Hinata | Declares his aim without boast; scores with the new quick, a push and a hit off the fingers; is glad of a point without the quick; accepts a match without “once more”, i0015, i0104, i0107, i0141–i0142, i0200 | Dismay at i0100; a stopped feint; no choice shown in the quick | CONDUCT | 4.1, 4.6, 4.8, 4.11 |
+| HQ-CS-0117 | Kageyama | Proposes the quick from good form; tells Hinata why he need not be afraid; says that he may never beat Oikawa, and that the team will win, i0105, i0127, i0172–i0176 | The first sentence is not taken back; silent at i0151 | REVEALED; CONDUCT | 4.6, 4.10 |
+| HQ-CS-0118 | Tsukishima | Reads and blocks in the match; calls defeat natural and Ushijima impossible; resents hearing it; asks for a method; bows to Bokuto; stops Akaizawa, i0029, i0117, i0161, i0169–i0171, i0181, i0188, i0203 | No reason of his own; beaten by Bokuto and Akaizawa before | CONDUCT; KNOWLEDGE | 4.9 to 4.11, 5.3 |
+| HQ-CS-0119 | Sawamura | Finds the giant's direction, decides to leave the line open, turns wall into dish, i0101–i0102, i0136–i0138 | None | CONTINUED | 4.5, 4.8 |
+| HQ-CS-0120 | Azumane | Opens with an ace, receives in both last rallies, i0025, i0057, i0138 | Unwell with nerves before the match, i0012; the fear is not mentioned | CONDUCT | 4.1, 5.6 |
+| HQ-CS-0121 | Nishinoya, Tanaka | Digs the giant's hit and answers Hinata's dismay, i0100, i0103; twice passes the second ball to Hinata, scores in the four-man attack, tries a sharp cross-court hit, i0080, i0131–i0132, i0138, i0195 | The dig does not always hold, i0129; the hit goes out | CONTINUED | 4.4, 4.5, 4.7 |
+| HQ-CS-0122 | Sugawara, Yamaguchi | On the bench with explanations and calls, i0092, i0115; his serve once drops before Nishinoya, i0197–i0198 | Idea not mentioned; no serve in a match | CONTINUED | 4.11, 5.6 |
+| HQ-CS-0123 | Ukai Keishin | Sees experience of strong teams and not technique alone; distinguishes this Karasuno from that of a little while ago; answers Tsukishima with timing, i0031, i0114, i0190 | Says that he cannot demonstrate it | CONTINUED | 4.2, 4.7, 4.11 |
+| HQ-CS-0124 | Ukai Ikkei | Names the foundation of the second- and third-years, height, minus tempo and number, and a way to fight, i0048–i0049, i0083–i0087, i0122–i0131, i0148 | Not shown reaching the bench | CONTINUED | 4.3 to 4.7, 5.7 |
+| HQ-CS-0125 | Towada | Did not chase a ball; pledges aloud; chases one; calls himself the idiot, i0035, i0044, i0054, i0145 | Loses; what he does in training is not shown | CONDUCT; REVEALED | 4.2, 4.3, 4.9 |
+| HQ-CS-0126 | Akimiya | Ran for the lost ball, cried alone, shouts from the stand, warns against forgetting, i0036–i0037, i0041–i0043, i0061 | He has left the club | first evidence | 4.2, 4.3 |
+| HQ-CS-0127 | Hyakuzawa | Finds volleyball simple, pities Hinata, is beaten, wants the ball all the more, takes the word back, i0099, i0113, i0133–i0134, i0143 | Half a year of practice | CONDUCT; KNOWLEDGE | 4.5 to 4.8 |
+| HQ-CS-0128 | Oikawa | Fits himself to strangers; welcomes Kyōtani and promises to win him, i0173–i0175, i0183, i0187 | Seen through Kageyama; the promise is untested | CONTINUED | 4.10, 4.11 |
+| HQ-CS-0129 | Kyōtani | Able, blunt, long absent; returns, and shies from Oikawa, i0182–i0187 | Yahaba's account | first evidence | 4.11 |
+| HQ-CS-0130 | Akiteru | Names his brother's attitude, invites him, boasts of him, i0161–i0162, i0178, i0203 | Does not name the lie | CONTINUED | 4.9, 4.10 |
+| HQ-CS-0131 | Kenma | Would like a match with Hinata's team that ends for the loser, i0199 | Hesitant wording | CONDUCT, against V11 i0095 | 4.11 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0148 | Hinata → Kageyama (updates 0133) | Asks what his question meant; recalls the answer at the last ball; is angry at his doubt, asks for the facts, names the fear | i0127, i0139, i0172–i0176 | 5.2 |
+| HQ-REL-0149 | Kageyama → Hinata (updates 0134) | Gives him, on the second asking, a reason not to be afraid, and jeers; admits his own fear to him | i0070, i0127, i0175 | 5.2 |
+| HQ-REL-0150 | Kageyama → Oikawa (updates 0121) | May never beat him; will beat his team as a team; supposes that he can use even those who dislike him | i0172–i0176 | 4.10 |
+| HQ-REL-0151 | Hinata ↔ Tsukishima (updates 0129) | Asks him to stop Ushijima, offers to do it himself; is told that “impossible” from him in particular is annoying | i0169–i0171 | 4.10 |
+| HQ-REL-0152 | Tsukishima ↔ Akiteru (updates 0141) | Reports, is told that he thinks defeat natural, telephones, comes; is boasted of | i0161–i0162, i0171, i0178 | 5.3 |
+| HQ-REL-0153 | Tsukishima → Ukai; Ukai → Tsukishima | Goes to him of his own accord; Ukai hides his delight, teaches timing and names Kuroo as the model | i0180–i0181, i0189–i0190 | 5.3 |
+| HQ-REL-0154 | Tsukishima ↔ Bokuto (updates 0138), Kuroo | Answers his call to block with “yes, please” and a bow; is still beaten; Bokuto wants him to beat Ushijima; learns from Kuroo by watching | i0188, i0191–i0193, i0200 | 4.11 |
+| HQ-REL-0155 | Towada ↔ Akimiya | Troublesome junior and thankful captain; saw his tears and does not say so; leads the bow | i0034–i0037, i0041–i0043, i0060–i0062 | 5.4 |
+| HQ-REL-0156 | Towada → Hinata | Friendly, scornful, impressed, corrected | i0014–i0015, i0040, i0145 | 4.1, 4.9 |
+| HQ-REL-0157 | Kakugawa ↔ Hyakuzawa | Teach, cover and feed him; he does the one thing he can | i0071, i0098–i0099, i0132 | 5.5 |
+| HQ-REL-0158 | Hyakuzawa → Hinata | Pity, disbelief, rivalry; no word exchanged | i0099, i0113, i0139 | 5.5 |
+| HQ-REL-0159 | Nishinoya → Hinata (updates 0039) | Answers his dismay with the ground | i0100 | 4.5 |
+| HQ-REL-0160 | Hinata → Shimizu; the blond player → Hinata | Steps in for her though afraid; the man takes him for somebody to play with | i0152–i0157 | 4.9 |
+| HQ-REL-0161 | Oikawa → Kyōtani; Kyōtani → Oikawa | Greets him and promises to make him glad of the team; keeps his distance | i0183–i0187 | 4.11 |
+| HQ-REL-0162 | Kenma ↔ Hinata (updates 0145) | Would now like a match that counts, because he is interesting; Hinata accepts | i0199–i0200 | 4.11 |
+| HQ-REL-0163 | Kuroo ↔ Sawamura | A word to meet in Tokyo, for the last chance | i0201 | 4.11 |
+
+Other ties: scoped no change.
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0126 | ビビる, ビビリ (“to be scared”, “scaredy-cat”) | Kageyama to Hinata; Towada of Hinata; Hinata to Kageyama, who admits it | i0070, i0127, i0145, i0175 | 6 |
+| HQ-L-0127 | 単純, シンプル (“simple”) | Hyakuzawa of the game, taken back; the elder Ukai of a strength; the blond player at V11 i0163 | i0084, i0099, i0113, i0143 | 6 |
+| HQ-L-0128 | 無理 (“impossible”) | Komaki, Sawamura, Tsukishima | i0092, i0137, i0169–i0170 | 6 |
+| HQ-L-0129 | 上 (“above”), extends HQ-L-0120 | A place in the air; superiority | i0113, i0181 | 6 |
+| HQ-L-0130 | 恵まれる (“be blessed with”) | The elder Ukai of height; extends HQ-L-0123 | i0083 | 4.4 |
+| HQ-L-0131 | 同じ土俵 (“the same ring”) | Hinata of Oikawa and Ushijima; chapter title | i0145, i0151 | 6 |
+| HQ-L-0132 | 壁, 皿 (“wall”, “dish”) | Sawamura of the block; “walls” in a chapter title | i0137–i0138, i0165 | 4.8 |
+| HQ-L-0133 | 悔しい, 後悔, 原動力 (“bitter at losing”, “regret”, “driving force”) | Akimiya; Towada; chapter title | i0047, i0051, i0061 | 4.3 |
+| HQ-L-0134 | カッコ, 格好悪い (“looks”, “uncool”), extends HQ-L-0100 | Towada, Akimiya | i0027, i0043–i0044 | 4.2 |
+| HQ-L-0135 | もう一回 (“once more”), extends HQ-L-0055 | Hinata of a match that has none | i0200 | 4.11 |
+| HQ-L-0136 | 遊ぶ, アソビ (“play”) | The blond player of a match | i0155–i0156 | 4.9 |
+| HQ-L-0137 | 100%, 使いこなす (“100 per cent”, “make full use of”), extends HQ-L-0099 | Kageyama of Oikawa and his hitters | i0174–i0175 | 4.10 |
+| HQ-L-0138 | 単品, 数 (“single item”, “number”) | The elder Ukai of the quick and of the four-man attack | i0127, i0130 | 4.6, 4.7 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0030 | Tsukishima and Akiteru | Home after the match, living room and entrance | A short report, a guess, an invitation | i0160–i0162 |
+| HQ-O-0031 | Kageyama and Yachi | School yard, a failed disguise | Asks and takes advice about clothes; anxious to go unnoticed | i0166–i0168 |
+| HQ-O-0032 | Karasuno | Extra comic on Nishinoya's popularity | Each answer marks its speaker; comic | i0206–i0207 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0024 | Tsukishima (extends HQ-MC-0023) | Official match, report at home, offence named, request for teaching, play among adults | His own account of a reason | NOT_ASSESSED for modelling |
+| HQ-MC-0025 | Kageyama | A fear admitted and a resolve; advice to Hinata; dealings with Yachi | His view of Hinata as a partner | NOT_ASSESSED for modelling |
