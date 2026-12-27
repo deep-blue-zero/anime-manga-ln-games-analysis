@@ -5,13 +5,13 @@ artifact_type: execution_admission_audit
 series: "Shuukura / 週に一度クラスメイトを買う話"
 series_id: shuukura
 generation: SHUUKURA_V2
-version: "1.67"
+version: "1.71"
 status: active_provisional
 scope: "Verified foundation, bounded source admission, exposure limits and atomic recovery"
-source_boundary: "Accepted LN01–10 witnesses,23 supplements and WEB E0001–E0036 through complete accepted whole transactions; originalI1 continuous,E0037 next after complete E0036/publication with all dependent duties retained; immutable BW/LN10 additions;V1/future releases unopened"
+source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0039 through complete accepted introduction, with method 0.3 from E0037. E0040 next after publication clearance. V1 and later releases excluded."
 canonical_home: series/shuukura/08 Audits and Handoffs/SHUUKURA_V2_RUN_ADMISSION_AND_CHECKPOINT.md
 created: "2026-10-17"
-review_status: E0036_COMPONENTS_AND_WHOLE_INTRODUCTION_AUDITED_SEPARATELY
+review_status: E0039_ACCEPTED_LN_PRIMARY_NEXT_E0040_AFTER_PUBLICATION
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -19,6 +19,63 @@ do_not_use_as_literary_evidence: true
 ---
 
 # Run admission and checkpoint
+
+## E0039 endpoint
+
+This entry supersedes earlier next-step instructions through the complete [E0039 introduction](SHUUKURA_V2_KAK_JP_E0039_TRANSACTION_AUDIT.md). On 27 December 2026 UTC [E0038](SHUUKURA_V2_KAK_JP_E0038_TRANSACTION_AUDIT.md) at `5f0865bf3ff877cf37a81c7432d0391a0dfa897d` passed remote readback and [the exact push audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52073857744), including 609 tests with no failures, errors or skips. Entry for E0039 used that head. The owner removed the former merge hold on [PR 1129](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1129) after the E0038 content decision. Live PR state governs. No self-merge or final release is authorized here.
+
+The [reading](../03%20Web%20and%20Supplemental%20Readings/SHUUKURA_V2_KAK_JP_E0039_DEEP_READING.md) follows Sendai’s answer through a dispute about what she will allow. Miyagi calls a halt. Sendai goes beyond the instruction and causes pain. The end of the task and later release of the collar leave the wrists bound at the last check. Sendai privately distinguishes a person-specific exception from a norm and withholds her reason. Miyagi returns a complaint about how they ask questions. The tie’s removal, the reason for asking and any common future limit remain open. Sendai’s own account, her observations of Miyagi and the latest exchange reach E0039. Miyagi’s private account and her view of Sendai, Maika, Ami and Ibaraki stay at E0037.
+
+- [Coverage](../00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY.md#edition-comparison-and-accounting) includes 10 LN volumes, 23 supplements, 36 earlier full web readings and three mixed episodes. I1 66/458, with the five additions 71/463, combined 72/464. At ordinal 66, the title and all 181 web positions are accounted for against LN02 chapter 2 L124–231 including its illustration at L134. Of 113 written web positions, 95 received direct treatment and 18 bounded reuse. No additional credit for the novel.
+- The [four ledgers](../04%20Longitudinal%20Ledgers/SHUUKURA_CHARACTER_STATE_AND_READINESS_LEDGER_CONTINUATION_01.md#e0039-cumulative-revision-163) at 1.63 retain eleven physical parts. They hold 316 claim IDs and 1,278 versions in 1,785 rows, 2,385 proposition IDs and 3,055 versions in as many rows, and 209 rule IDs and 550 version pairs in 569 rows including 19 repeats. Three new local records add no standing term. The 18 historical forecasts and 13 attempts retain their outcomes and qualifications. M0.13 and S0.14 remain draft, noncurrent, UNTESTED, zero validated domains.
+- The next candidate is KAK-JP-E0040, I1 ordinal 67. Check the complete introducing commit, exact remote tip, trusted push audit, any housekeeping child, inbound changes, live PR and holds before a new freeze and separate assignments. Preserve the 392 remaining Kakuyomu episodes, 0/290 Narō, 51 gap identities with 47 unresolved, 27 overlapping discovery responsibilities, pending portraits, V1 quarantine and G3–G7 obligations. No scope or promotion change.
+
+## E0038 endpoint
+
+This entry supersedes earlier next-step instructions through the complete [E0038 introduction](SHUUKURA_V2_KAK_JP_E0038_TRANSACTION_AUDIT.md). On 27 December 2026 UTC [E0037](SHUUKURA_V2_KAK_JP_E0037_TRANSACTION_AUDIT.md) at `844342df1a77e7f680cf8ac092a8166a80981ed1` passed remote readback and [the exact push audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52067180627), including 609 tests with no failures, errors or skips. Entry for E0038 used `c851798eb10a58e07b84a573fd247d8ee5ff53ba` after incorporating main `a159592bc7c1ff1e21e91b83a96cc7cbd9dbd258` with identical series inputs. PR 1129 retains an owner-controlled merge hold. It confers no release authority.
+
+The [reading](../03%20Web%20and%20Supplemental%20Readings/SHUUKURA_V2_KAK_JP_E0038_DEEP_READING.md) ends with a kick to Sendai’s shoulder after she moves to the floor. A question presupposes familiarity. The next instruction, a reply, any lasting marks and the freeing of her hands remain open. Sendai’s own account, Miyagi through Sendai and their latest exchange reach E0038. Miyagi’s private account and her view of Sendai remain at E0037, as do her observations of Maika, Ami and Ibaraki. Do not backdate the new evidence into the preceding visit.
+
+- [Coverage](../00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY.md#edition-comparison-and-accounting) includes 10 LN volumes, 23 supplements, 36 earlier full web readings and two mixed episodes. I1 65/458, with the five additions 70/463, combined 71/464. At ordinal 65 the complete title and 212 web positions correspond to the opening of LN02 chapter 2 through L123, with three independent web paragraphs. The 132 text positions comprise 96 directly treated and 36 with bounded LN reuse. No additional unit credit for the novel.
+- The [four ledgers](../04%20Longitudinal%20Ledgers/SHUUKURA_CHARACTER_STATE_AND_READINESS_LEDGER_CONTINUATION_01.md#e0038-cumulative-revision-162) at 1.62 retain eleven physical parts, 314 claim IDs and 1,261 distinct versions in 1,768 rows, 2,352 proposition IDs and 3,022 versions in as many rows, and 206 rule IDs and 541 version pairs in 560 rows with 19 repeats. Five new local records create no standing terms. M0.13 and S0.14 remain draft, noncurrent, UNTESTED, with 18 historical forecasts, 13 attempts and zero validated domains. No retrospective tests.
+- The next candidate is KAK-JP-E0039, I1 ordinal 66. First verify the complete introducing commit, exact current remote, trusted push audit, any housekeeping child, series changes and live PR and hold scope. After clearance, freeze entry and separate assignments before the original title and episode. Apply method 0.3 in order. The 393 remaining Kakuyomu episodes, 0/290 Narō correspondence, 51 gap identities with 47 unresolved and 27 overlapping discovery duties remain separate. No change to G3–G7, pending portraits, V1 quarantine, source boundary or owner release authority.
+
+## E0037 recovery and endpoint
+
+The complete introducing transaction closes [Kakuyomu E0037](../03%20Web%20and%20Supplemental%20Readings/SHUUKURA_V2_KAK_JP_E0037_DEEP_READING.md) at its title and paragraphs 1–142. The [transaction record](SHUUKURA_V2_KAK_JP_E0037_TRANSACTION_AUDIT.md) supersedes the unfinished operating instructions in the adoption block below. That block preserves what was known on recovery. The original freeze and subsequent qualified checks keep their dates. There is no new first encounter.
+
+- Current scope is 10 LN volumes and 23 supplemental transactions, 36 earlier full web readings and one recovered mixed unit under 0.3. Original I1 64/458. Including the five additions 69/463. With LN10 70/464. The bounded LN02 comparison adds no unit. See the [inventory](../00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY.md#edition-comparison-and-accounting) for the partition, including the 88 paragraphs directly reinspected and 25 substantive spans. No later web or Narō literary credit. Keep 0/290, 51 gap identities including 47 outstanding and the 27 overlapping discovery obligations.
+- Ledger 1.61 preserves the eleven physical parts. The first-cell counts are 311 claim IDs with 1,243 distinct versions in 1,750 rows, 2,322 proposition IDs with 2,992 versions in 2,992 rows and 201 rule IDs with 532 version pairs in 551 rows. The same 19 repeats remain. No new shared rule. The [character continuation](../04%20Longitudinal%20Ledgers/SHUUKURA_CHARACTER_STATE_AND_READINESS_LEDGER_CONTINUATION_01.md#character-eligibility-at-e0037) records five pending portrait obligations in this partial review. G3–G7 and wider eligibility review remain open.
+- The endpoint is Miyagi’s recollection of a boring festival after a relayed instruction. She has not been shown lining up. Her account, Sendai observed through her and direct observations of Maika, Ami and Ibaraki reach E0037. The latest actual exchange between Miyagi and Sendai remains E0036. Sendai’s own account and her view of Miyagi stay at E0034. Preserve all separate reports, LN and supplemental clocks, M0.13 and S0.14 as noncurrent UNTESTED drafts, 18 forecasts, 13 historical attempts and zero validated domains.
+- The next candidate is KAK-JP-E0038, I1 ordinal 65. Verify the introducing commit and any housekeeping child, exact branch state, trusted integration status, open PR and owner holds before exposing the next witness. A merge hold requires owner release. No automatic merge or release is recorded here. Freeze the preceding state and independent assignments, retrieve the exact admitted title and original body and apply 0.3 in order. Preserve V1 quarantine and exclude releases outside I1 and the two completed additions.
+
+The following recovery record speaks as of the adoption of 0.3, before the complete E0037 introduction.
+
+## LN-primary continuation
+
+**27 December 2026 UTC · recovery and method adoption.** The owner's Shuukura sequential modernization and evidence audit instruction expressly adopts the existing comparison option for both web witnesses. It resumes continuous V2, without a new generation, additional source admission, test cycle or change to prior verdicts. The original I1 bounds and addenda stand. The [method](../00%20Frameworks%20and%20Methods/SHUUKURA_ANALYTICAL_METHOD.md) and [architecture](../00%20Frameworks%20and%20Methods/SHUUKURA_SYNTHESIS_ARCHITECTURE.md#web-coverage-in-v2) at 0.3 apply prospectively. See the [inventory](../00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY.md#edition-comparison-and-accounting) for the partition and retrieval test.
+
+The dated procedures below apply at their own historical boundaries. The instruction at E0036 to open the next encounter was acted on. Recover the E0037 entry and encounter before reinspection and completion.
+
+### Recovery and custody
+
+- Baseline `793a186156ad611d500095bfab0bde5f4e46413c` includes the entire continuing tip `9bdcc9ce06d3164f537c3442d03de2f554974cb9`. [PR 453](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/453) integrated E0036. [PR 656](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/656) added standing assignments. The [E0036 PR head](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/41828624881) and [later series tip](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/44231708701) have successful integration statuses. No open series PR or later committed reading was found at recovery. No claim about the new head follows.
+- A separate recovery reader checked the private E0037 entry against its original parent. Of 23 bound inputs, 22 remained identical and the map acquired the standing assignments. The earlier checkout ends at E0036. Neither E0037 nor E0038 has an accepted transaction. Resolve the older E0035 routing residue in favor of the accepted E0036 endpoint. The October pause was lifted by the recorded resumption. No release of a separate owner hold is inferred.
+- E0037's earlier entry freeze has SHA-256 `9dc8ec9a58997fecdee41e009f321b4189bc9fbc7d3f8dbc3840de7a15623a39`. Its historical team encountered the title and paragraphs 1–142, then LN02 item/xhtml/p-003.xhtml 187–277 including image 235. Preserve the original notes, first account, typed, finite and material returns, superseded attempts and limitations. The later narrowly scoped A4 review followed checkpoint A19 and awaits integrator reception. A component decision cannot advance the unit. The next task is reinspection and completion of this exact transaction, with independent Japanese comparison and critical review. No new blind or prospective credit.
+- Confirmed E0037 identity in I1 at ordinal 64, work 1177354054894027232, episode 1177354054898258004, NATIVE_CAPTURE-20261017-A1, 53,492 bytes, HTML `e16ed0d96291d4325355722abb2a0e5cf72c5b4e2069b8b6f38c08c398dab332`, body `6617e80eef8b1ee700ab923b6568c7725596e4d37be2772c4473897d9b515333`. E0038 onward remains outside the literary frontier. Structural processing earns no coverage.
+- Recount across the eleven parts of the four cumulative ledgers uses explicit first-cell version declarations only. Claims have 311 identities, 1,224 distinct versions and 1,731 rows. Propositions have 2,232 identities and 2,902 versions. The 201 rule identities have 529 distinct pairs and 548 rows including 19 repeats. Protect all historical tests and the input-location defect. M0.13 and S0.14 remain untested, noncurrent and unvalidated.
+
+### Source access at recovery
+
+A separate verifier recovered all 23 supplement routes and checked the 51 historical gaps and 27 notice obligations. The principal subsequently recovered the 290 main-series Narō responses and the seven supplemental candidates. [Inventory records](../00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY.md#external-supplements-and-missing-sources) preserve exact identities and the distinction between acquisition and interpretation. No Narō story or afterword has received literary coverage in this step. All established order, discovery, duplication and admission requirements survive.
+
+### Execution and review
+
+The principal integrates and publishes from an isolated local Codex worktree. Detached contexts receive scoped assignments without inherited interpretations. Private storage holds the exact evidence and return digests. Use SUBSTANTIVE_ANALYSIS for Japanese inspection, claim testing and critical review, DEEP_SYNTHESIS for cross-witness reconciliation, and deterministic checks for custody and carry-forward. The principal verified Japanese text retrieval, ruby separation, filesystem access and Git state. Direct image checks must be recorded for each visual judgment. Audio and continuous video are unverified and outside current narrative work.
+
+At adoption 395 web episodes remain, with 49,356 nonblank candidate nodes before interpretation. No reliable time or allowance estimate follows from that count. Budget independent checking and correction at each unit. Reassess at the existing I1 and web milestones, or sooner on a comparison failure. Reduce duplicated histories by preserving unchanged bytes and judging consequential changes, including new counterevidence to an old explanation. Record inspections and exceptions per witness. No change to commit or publication cadence. Reconcile, preflight and read back each publication and obtain its exact-head audit before the next push.
+
+Current credit at this checkpoint remains original 63/458, combined 69/464, Kakuyomu 36/431, Narō 0/290. G3–G7 and gap reconciliation remain outstanding. This entry adds no narrative transaction.
 
 ## E0036 complete source transaction — 2026-11-04
 
