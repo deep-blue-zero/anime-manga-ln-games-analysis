@@ -248,3 +248,78 @@ Changed rows: HQ-K-0151 stands for Karasuno as to Fukurōdani's victory over Nek
 | HQ-CD-0118 | Why is Fukunaga's ball given out? | The view was hidden, i0081; it looked out, i0080 | Open; no page says where it fell |
 
 HQ-CD-0111 (V22) is touched and stays open: the spectator's account explains why the line judge may have seen badly, not why the referee reversed his signal (i0081).
+
+## Volume 24
+
+Arguments are in the [volume reading](../readings/HQ_COL_V24_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V24 unless marked V01 to V23.
+
+### Action movements
+
+Where the path of a ball is drawn to the floor and up again, the ball is recorded as taken after the bounce.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0379 | i0053–i0056 | Hitting practice at the camp: Hinata runs with the hitters and is sent to the other side; later he stops a rolling ball with one hand under a landing hitter | Balls collected | None | 4, ch. 210 |
+| HQ-A-0380 | i0074–i0076 | Second day: Hinata reaches with one hand for hits of Goshiki and others; Goshiki stops one ball before him with one hand | A ball touched; Hinata admires the straight in thought, Goshiki thinks himself the better | None | 4, ch. 211 |
+| HQ-A-0381 | i0082–i0083 | Practice match of the camp against Shiratorizawa's third-years and former players; Hinata turns the board | Second set 25–14 | The board names no side; by the course of play the older one | 4, ch. 211 |
+| HQ-A-0382 | i0093–i0096 | Seen from the gallery: Kunimi reacts to Ushijima's hit and does not get it up; Yamagata digs Hyakuzawa's; Ushijima digs | Three ways of receiving | None | 4, ch. 212 |
+| HQ-A-0383 | i0098–i0100 | Kuroishi makes a small hop as Semi serves; Hinata takes up his posture behind him | The step is recognized | None | 4, ch. 212 |
+| HQ-A-0384 | i0102–i0105 | Ushijima serves; Kuroishi stretches; Hinata, outside the court, has moved and the ball, still in the air, strikes hands and face | Bleeding nose, “my feet moved” | Whether Kuroishi touches it | 4, ch. 212; 8 |
+| HQ-A-0385 | i0113–i0116 | Free practice: Hinata behind Nagamatsu's block, late three times; expects a cross from Goshiki and stands in its way with a ball in his hands | The ball strikes his head | Probably after a bounce | 4, ch. 213 |
+| HQ-A-0386 | i0122–i0125 | Third day: Hyakuzawa hits, Hinata is in the place and takes the ball in both hands after the bounce; Kindaichi's next ball bounces and hits him between the legs | Place reached, no receive that would count | None | 4, ch. 213 |
+| HQ-A-0387 | i0128–i0132 | Practice match of Karasuno, without three, against Tokonami: Yamaguchi serves out, Tanaka serves into the net | Tokonami 26–24; a yellow 5 on the board, probably the number of the set | The course of the set | 4, ch. 214 |
+| HQ-A-0388 | i0133–i0134 | Kindaichi hits a toss of Koganegawa's that is a little high; Hinata, who has thought so before the hit, takes the ball at the back after the bounce | The ball is in, by his own call | None | 4, ch. 214 |
+| HQ-A-0389 | i0141–i0145 | Tokyo: quick play; Sakusa hits Kageyama's set; Hoshiumi's hand is at the net before Kageyama's; Komori saves; Kageyama sets to a place where nobody comes | The ball falls | For whom the set was meant | 4, ch. 214 |
+| HQ-A-0390 | i0154–i0156 | Tokyo, next day: Kageyama sets for Chigaya and others, asks what is wanted and grants it | Hits, praise by two onlookers | None | 4, ch. 215 |
+| HQ-A-0391 | i0157–i0160 | Hoshiumi runs up, jumps and hits past a block of two to the end line | A point, as the coach calls it | None | 4, ch. 215 |
+| HQ-A-0392 | i0171–i0172 | Free practice: Hinata hits an ordinary set of Yura's past Tsukishima's outer hand | The ball is in | A graze | 4, ch. 216 |
+| HQ-A-0393 | i0174–i0176 | Three blockers against Goshiki, who runs as if for a cross and hits the straight past Koganegawa; Hinata gets one hand to it | The hit passes the block | Whether the ball has bounced | 4, ch. 216 |
+| HQ-A-0394 | i0182 | Kinoshita's jump float against Nishinoya | Nishinoya gets it up with trouble and praises the serve | None | 4, ch. 216 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0116 | i0007–i0021 | The two announcements before 26 November (i0018), a practice match, the first snow, before the camps | High; the days of the announcement and of the snow are not given |
+| HQ-T-0117 | i0022–i0066 | First day of both camps, 5 December, a Wednesday, by the calendar at i0069; five days (i0009, i0065) | High |
+| HQ-T-0118 | i0069–i0120 | Second day: school, the third-years, free practice in the evening, the telephone call | High |
+| HQ-T-0119 | i0121–i0125 | Third day | High |
+| HQ-T-0120 | i0100–i0102 | Tamayama and the split step, a memory of the middle school, when Tamayama was a first-year; blue frame at i0101 | High |
+| HQ-T-0121 | i0127–i0177 | Karasuno against Tokonami, the further days at Shiratorizawa and in Tokyo; in Tokyo a supper lies between i0145 and i0154 | Order high, days not given |
+| HQ-T-0122 | i0178–i0183 | Kageyama's standstill and the news of the match with Date Tech | Placed after i0177 by order of pages only |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0165 | Without Kageyama Washijō feels no value in Hinata | Hinata, Anabara | That anybody else is told the words is not shown | i0041 |
+| HQ-K-0166 | No effort of Hinata's will bring him into the practice | Anabara | Hinata, so far as shown | i0066 |
+| HQ-K-0167 | Ukai thinks that he has limited what Hinata has to do, for the sake of the present team | Takeda | Hinata, so far as shown | i0089–i0090 |
+| HQ-K-0168 | Hinata's movement has changed since the first day, and thought goes with it | Anabara; the reader | Hinata, so far as shown | i0134–i0136 |
+| HQ-K-0169 | Why Tsukishima asked Hinata, that he sees in him a hitter who sees the block, and that he too expected the cross | The reader | Hinata, who gets a “no”; Koganegawa | i0138, i0176–i0177 |
+| HQ-K-0170 | Hoshiumi jumps higher than Hinata | Kageyama, Chigaya | Hinata, so far as shown | i0153 |
+| HQ-K-0171 | Miya has called Kageyama's play that of a good little boy | Kageyama, Chigaya, who sits beside them | The two coaches who see Kageyama standing have no explanation | i0163–i0164, i0180 |
+| HQ-K-0172 | Karasuno will play Date Tech | Takeda, Ukai, Date Tech | The three who are away, so far as shown | i0182–i0183 |
+
+Changed rows: HQ-K-0163, the camp is at the beginning of December, and of Karasuno Tsukishima is called to the other one (i0009, i0013). HQ-K-0144 and HQ-K-0145 stand: neither Hinata nor anybody else is shown to learn of Washijō's refusal or of Tsukishima's wish.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0118 | National youth camp | A few promising fifteen- and sixteen-year-olds are called now, from whom the team of two years later is chosen; strength, room for growth and, as Sawamura has heard, the balance of the whole count | Federation, as explained at Karasuno | i0008, i0011 |
+| HQ-G-0119 | Prefectural camp for first-years | By invitation, on the same days as the other (i0069), at Shiratorizawa; Anabara leads the teaching; two reserves of the house help | Washijō as host, Anabara | i0012–i0013, i0024–i0025, i0053, i0169 |
+| HQ-G-0120 | The same camp, for the uninvited | One more ball collector is accepted; no practice, no food, no bed; about free practice nothing is said to him | Washijō | i0037–i0042, i0066, i0109; Tsukishima's reading of it, i0167 |
+| HQ-G-0121 | National teams | Height and power as an excuse are out of date; every ability is to be brought to bear; a screen shows each play six seconds later; the pass need not be perfect, and the setter stands away from the net | Hibarida, Hitaki | i0060–i0062, i0155 |
+| HQ-G-0122 | Karasuno | The penalty lap is run without order after a lost set, a mere habit | The players' own words | i0131–i0132 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0119 | Why does Hinata go uninvited? | He wants to know what strong players are like outside matches, i0036–i0037; he had to catch up, i0070; Tsukishima's idle suggestion after the toothbrush, i0017 | Joint; the first two are his own words |
+| HQ-CD-0120 | Why does Washijō keep him? | One more ball collector does no harm, i0037; an onlooker supposes a small revenge and is contradicted, i0057; Saitō thinks that he is trying to change, i0169 | Open |
+| HQ-CD-0121 | Why does he not value him? | The missing setter, his own word, i0041; his refusal at eighteen, V21 i0052–i0053 | The first stated, the second a connection (HQ-C-0060) |
+| HQ-CD-0122 | How does Hinata come to the step? | Ushijima's question, i0084; the voices, i0087; a forgotten chore that takes him to the gallery, i0092; a model that his body can use, i0096–i0098; Tamayama's lesson, i0101–i0102 | Joint conditions, in this order |
+| HQ-CD-0123 | Why does nobody hit Kageyama's toss? | His habit, i0145; the others did not expect to have to come in, by the lettering and their faces, i0144–i0145 | Joint |
+| HQ-CD-0124 | Why does Kageyama stand still? | Miya's word beside two older ones, i0179 | An inference from the order of three pictures; no thought of his is printed |

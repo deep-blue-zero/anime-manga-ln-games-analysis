@@ -161,3 +161,53 @@ All other outcomes are unchanged. Evidence has grown for Kenma (HQ-RG-0016), who
 ### Dependencies
 
 HQ-DEP-0012 stays OPEN and as it is: no version named in it changes. HQ-C-0062.v2 and HQ-C-0063.v1 have no portrait or study downstream.
+
+## Volume 24
+
+Arguments are in the [volume reading](../readings/HQ_COL_V24_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V24 unless marked V01 to V23.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0024 | HQ-COL-V24 / HQ-WV-0024 | 2026-12-27 | ACCEPTED |
+
+### Record of transaction 0024
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V23 (`HQ-TX-0023`). Exit: end of V24, i0183 for the main story, i0191 for the vote and i0197 for the volume. Chapters 208 to 216 |
+| Principal | 197/197 page images as 99 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. After the review the pages of the story were opened once more in groups, for the text and then for the ledger rows. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V21_V25.md) |
+| Collective-action specialist | All 99 composites; fifty-six of them a second time; twenty-three pages enlarged. No earlier volume. Did not open the other participants' folders |
+| Critical reviewer | All 99 composites in stage 1, most of i0002 to i0185 twice; then the draft, the freeze and the specialist packet. Sample of twenty-five passages: 21 right, 3 wrong, 1 slightly inaccurate; the three wrong ones concern a contact with the ball. Earlier pages: those behind the comparisons of the draft with V01, V10, V17, V18, V20, V21 and V23 |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, seven major and eighteen minor findings; the major ones were settled on reopened pages, and all are accepted. M1, two balls counted as clean gains have first struck the floor, i0124, i0134; every contact in the text was looked at again. M2, the main account is no longer named after the “lost child” but after judgements passed on each of the pair without the other; “learning to look” leads for Hinata's chapters. M3, what Washijō and Saitō say is kept apart from what the reader supposes, and the older test of HQ-C-0060 is reported as met in its second half. M4, the roots of V17 stand for a slow loss of the way; here an echo of form. M5, HQ-C-0047 is revised. M6, inference and statement are kept apart in the scenes in Tokyo, and Hibarida is named, i0145. M7, Goshiki asks Hinata whether he will not play, i0112. Specialist: section 10 of the reading |
+| New claims | HQ-C-0065, in the narrow form proposed by the reviewer. HQ-C-0066, a proposal of the draft, is not entered (HQ-R-0349) |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 9, 10 and 11 as rewritten, and thirty entries listed by hand, with old and new wording, in the working file `late_changes.md`. None changes a score or the winner of a point |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2026-12-27, ACCEPT_WITH_LISTED_FIXES: eleven fixes, all applied, those on i0060 (the man beside Hibarida is not Hitaki), i0089 (the dots stand beside チームの) and i0176 (a ball probably taken after a bounce) after a new look at the pages. None concerns an event, a score, a speaker in the reading or the wording of a claim. Settlement of M1 to M7, the five revised claims, HQ-C-0065, the synopsis and the exit state were upheld. The reviewer's stage 3 sample, fixed in writing before the pages were opened: 42 passages, 0 wrong, four of them made more exact; 21 ledger and root rows, 1 wrong (HQ-SUB-140). Outside the sample one description in the reading (i0089) and three further ledger rows were corrected (HQ-VR-0093, HQ-CS-0292, HQ-R-0343). Twenty-six of the twenty-seven optional cuts were taken, with the pointers of two ledger rows; the sentence on Kageyama's play without Hinata, a counterexample to the main account, was kept |
+| Outputs | The reading 1.0; the Volume 24 rows of the six partitions for V21 to V25; current views of the six root registers |
+| Retrieval check | Sections 2 and 4 to 8 were compared with the opened pages in groups of about ten pages; then the ledger rows, with most pages from i0008 to i0183 open; then once more most of the changed sentences and most of those that name a speaker. Corrected in these passes: details of i0009 to i0183 listed in the working files, among them the men's talk at i0057, the source of the dates, i0069, and the speaker or thinker of single sentences. The vote figures were compared digit by digit by the critical reviewer at the verdict. Not compared a second time: the pages of the story that the second pass did not need |
+| Editorial check (contract 15.6) | Sample: the whole text. New names carry form, reading, locator and transliteration. SOURCE_REQUIRED_ANONYMITY: the two men at i0057, the two onlookers at i0155, Hitaki's assistant, i0180–i0181, one player of Date Tech, i0183. AMBIGUOUS_REFERENT left and marked: the seven places in the last paragraph of section 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | The entries on Tokonami's defeat in V05 and on the separate practice after the quarrel of V10 were taken from the accepted readings. The critical reviewer opened V05 i0116–i0117 and V10 i0036–i0037, i0067–i0072 for the verdict and found both right. |
+| Debts | HQ-D-0001 (new case, HQ-VR-0092); HQ-DEP-0013; the identifications left open in section 8. None blocks acceptance |
+| Early checkpoint | Not needed. No earlier claim is overturned; five are revised and one is new |
+| Next operation | HQ-COL-V25, after acceptance and the frontier update by the run coordinator; then checkpoint 05 |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0102 | HQ-SUB-113 Washijō, with HQ-SUB-116 Saitō (replaces HQ-RG-0091) | DEFERRED_EVIDENCE, trigger met; near to a change | A judgement to a boy's face, one in private, an address, two orders to look, i0041, i0051, i0056, i0066, i0125; a colleague's opinion on a change since the final, i0169–i0170 | His own thought on Hinata in this volume; what followed the refusal of his youth | A judgement of Hinata after something shown without Kageyama, or checkpoint 05 |
+| HQ-RG-0103 | HQ-SUB-137 Miya, HQ-SUB-138 Hoshiumi, HQ-SUB-075 Sakusa, with HQ-SUB-136 Komori and HQ-SUB-066 Chigaya | DEFERRED_EVIDENCE, new | A camp seen on some twenty pages: play, supper, two talks, i0046, i0141–i0164, i0181 | Their own schools and aims; a match | Reappearance |
+| HQ-RG-0104 | HQ-SUB-093 Anabara | DEFERRED_EVIDENCE, grown | He recommends Hinata, leads the camp, thinks about his movement, is ashamed of a word, i0025, i0039, i0134–i0136, i0169 | Little outside this office | Reappearance, or the final census |
+| HQ-RG-0105 | HQ-SUB-099 Koganegawa (taken out of HQ-RG-0061) and HQ-SUB-103 Goshiki (replaces HQ-RG-0093) | DEFERRED_EVIDENCE, trigger met | Koganegawa among strangers: effort, a fault owned, a request for practice, i0055, i0111, i0134, i0176; Goshiki's hunger for praise and a deceptive run-up, i0112, i0174–i0176 | History; ordinary scenes | Next match of Date Tech; reappearance of Goshiki |
+
+All other outcomes are unchanged. Evidence has grown for Hinata (HQ-RG-0001), Kageyama (HQ-RG-0002), Tsukishima (HQ-RG-0040; an uncompelled act, i0165), Ukai (HQ-RG-0046; a self-reproach, i0089), Takeda (HQ-RG-0047; i0072, i0090), Ushijima (HQ-RG-0089) and Tendō (HQ-RG-0090), whose triggers are met by i0084, i0110 and i0139, and for Kindaichi and Kunimi (HQ-RG-0010, HQ-RG-0035) in a camp apart from their team. The study of Hinata and Kageyama (HQ-RG-0088) gains a volume in which each is judged without the other (i0041, i0140, i0145, i0163).
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0013 | HQ-C-0008.v8, HQ-C-0010.v12, HQ-C-0012.v12, HQ-C-0014.v14, HQ-C-0018.v9, HQ-C-0035.v12, HQ-C-0038.v5, HQ-C-0040.v11, HQ-C-0045.v6, HQ-C-0047.v8, HQ-C-0048.v4, HQ-C-0056.v4, HQ-C-0058.v3, HQ-C-0059.v3, HQ-C-0060.v2 | Portraits of the QUALIFIED_PENDING subjects; specialist question HQ-RG-0087; relationship study HQ-RG-0088; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
+
+HQ-DEP-0012 is RESOLVED_WITH_ROUTE to HQ-DEP-0013: its trigger is met by HQ-C-0018.v9, HQ-C-0035.v12, HQ-C-0045.v6, HQ-C-0047.v8 and HQ-C-0060.v2, and no portrait or study had been written from the old versions.

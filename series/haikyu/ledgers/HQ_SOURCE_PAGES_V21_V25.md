@@ -94,3 +94,28 @@ Witness HQ-WV-0023: identity VERIFIED, admission ADMITTED, SHA-256 `25168c679e12
 | HQ-PG-0321 | i0188–i0189 | Covers of the book body | NO_MATERIAL_ADDITION | None |
 
 One group of three identical images, i0068, i0088 and i0176, SHA-256 `ac1817219535bed3c2b1262f90e4a4c64ef6d5d05296bc21ef590c0406f91ee8`; all three are counted as pages. No exclusion, no unreadable page, no legibility debt. HQ-SG-002 is unchanged: i0002 and i0185 repeat the statement on colouring and name no page. A stated difference from the magazine: chapter 206 has two pages more in the book, and the notice does not say which (i0126).
+
+## Volume 24
+
+Arguments are in the [volume reading](../readings/HQ_COL_V24_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V24 unless marked V01 to V23.
+
+Witness HQ-WV-0024: identity VERIFIED, admission ADMITTED, SHA-256 `a202a4f2a610995547aefacaa804f9079d12be46a8a8ef7618584a6be6ddc979`, 206,029,077 bytes, all 197 images inspected on 2026-12-27 by the principal, the specialist and the reviewer, as 99 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0322 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | Cover: Hinata in snow; title page: Kageyama from behind; i0002 repeats the statement on colouring |
+| HQ-PG-0323 | i0007–i0026 | Chapter 208 「初雪」 (“First Snow”), with a sketch | REVIEWED_MATERIAL | The title is that of the volume |
+| HQ-PG-0324 | i0027–i0048 | Chapter 209 「自己紹介」 (“Introducing Oneself”), with a sketch | REVIEWED_MATERIAL | i0027–i0029 are painted pages |
+| HQ-PG-0325 | i0049–i0068 | Chapter 210 「スタート地点未到達」 (“Starting Point Not Yet Reached”), with a sketch | REVIEWED_MATERIAL | First day of the camp |
+| HQ-PG-0326 | i0069–i0088 | Chapter 211 「迷子」 (“Lost Child”), with a four-panel comic | REVIEWED_MATERIAL | Second day |
+| HQ-PG-0327 | i0089–i0108 | Chapter 212 「視点」 (“Point of View”), with a sketch | REVIEWED_MATERIAL | Second day |
+| HQ-PG-0328 | i0109–i0126 | Chapter 213 「ボール拾いLv.1」 (“Ball Collecting, Level 1”), with profiles of Akakura and Sagae | REVIEWED_MATERIAL | Second and third day |
+| HQ-PG-0329 | i0127–i0146 | Chapter 214 「妖怪たち」 (“The Goblins”), with a four-panel comic | REVIEWED_MATERIAL | Miyagi and Tokyo |
+| HQ-PG-0330 | i0147–i0166 | Chapter 215 「音」 (“Sound”), with a profile of Chigaya | REVIEWED_MATERIAL | Tokyo |
+| HQ-PG-0331 | i0167–i0184 | Chapter 216 「迷子・2」 (“Lost Child 2”), with a notice on the vote | REVIEWED_MATERIAL | Main story ends at i0183 |
+| HQ-PG-0332 | i0185–i0191 | 「ベストメンバー投票結果発表!!」 (“The Results of the Vote for the Best Members!!”) | REVIEWED_MATERIAL | Reception data of 2016 and choices of the authors, kept apart from the story |
+| HQ-PG-0333 | i0192–i0194 | Credits, colophon, logo | REVIEWED_MATERIAL for the publication data; otherwise NO_MATERIAL_ADDITION | None |
+| HQ-PG-0334 | i0195 | Spine and flaps, with the author's note | REVIEWED_MATERIAL | Not used for the story |
+| HQ-PG-0335 | i0196–i0197 | Back cover and cover of the book body | NO_MATERIAL_ADDITION | None |
+
+No two files are identical. No exclusion, no unreadable page, no legibility debt. HQ-SG-002 is unchanged: i0002 and the colophon name no page that the author has painted. The notice at i0184 says that the vote had appeared with chapter 213, and i0189 names number 32 of the magazine for 2016.

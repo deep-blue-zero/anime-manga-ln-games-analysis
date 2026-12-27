@@ -266,3 +266,94 @@ Other ties: scoped no change. Kenma's message to Hinata (HQ-REL-0310) says that 
 | HQ-MC-0055 | Lev, Shibayama (extends HQ-MC-0053) | A fault, an insight in thought, a changed act, an account of it afterwards | Lev with Yaku behind him again; life outside the team | NOT_ASSESSED for modelling |
 | HQ-MC-0056 | Kuroo, Yaku | A first meeting, a match for two, silence and its reasons | Home; school | NOT_ASSESSED for modelling |
 | HQ-MC-0057 | Daishō, Numai, Kuguri (extends HQ-MC-0054) | Aims, a hidden ball and dislike of it, defeat, a talk outside the match | Another match; courtesy at a cost | NOT_ASSESSED for modelling |
+
+## Volume 24
+
+Arguments are in the [volume reading](../readings/HQ_COL_V24_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V24 unless marked V01 to V23.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-136 | 古森元也 | こもり もとや, i0141 | Komori Motoya | i0141; i0141 | Youth camp, second-year, libero, 180 cm |
+| HQ-SUB-137 | 宮侑 | みや あつむ, i0141 | Miya Atsumu | i0141; i0141 | Youth camp, second-year, setter, 183 cm; speaks dialect |
+| HQ-SUB-138 | 星海光来 | ほしうみ こうらい, i0143 | Hoshiumi Kōrai | i0062; i0143 | Youth camp, second-year, wing spiker, 169 cm |
+| HQ-SUB-139 | 雲雀田吹 | ひばりだ ふき, i0061 | Hibarida Fuki | i0060; i0061 | Coach of the men's national team |
+| HQ-SUB-140 | 火焼呼太郎 | ひたき こたろう, i0155 | Hitaki Kotarō | i0155; i0155 | Coach of the national youth team |
+| HQ-SUB-141 | 由良正太 | ゆら しょうた, i0055 | Yura Shōta | i0055; i0055 | Shiratorizawa middle school, third-year, setter, 178 cm |
+| HQ-SUB-142 | 長松夢人 | ながまつ ゆめと, i0077 | Nagamatsu Yumeto | i0076; i0077 | Kōsen Gakuen middle school, third-year, middle blocker, 189 cm; will enter Shiratorizawa, as a reserve supposes (i0077) |
+| HQ-SUB-143 | 黒石純二 | くろいし じゅんじ, i0077 | Kuroishi Junji | i0076; i0077 | Hakusuikan, first-year, libero, 173 cm |
+| HQ-SUB-144 | 赤倉櫂 | あかくら かい, i0109, i0126 | Akakura Kai | i0052; i0109 | Shiratorizawa, first-year reserve, libero, 171.4 cm |
+| HQ-SUB-145 | 玉山純平 | たまやま じゅんぺい, i0101 | Tamayama Junpei | i0100; i0100 | Tennis club of Yukigaoka middle school, a first-year in the memory; called タマやん (“Tama-yan”) |
+
+**Name records.** HQ-SUB-093: 穴原孝昭, あなばら たかあき, Anabara Takaaki (i0025). HQ-SUB-116, the assistant of Shiratorizawa seen at V18 i0096 and i0167, is 斉藤明, さいとう あきら, Saitō Akira (i0169), by face, spectacles and place beside Washijō (i0170). HQ-SUB-075: 佐久早聖臣, さくさ きよおみ, Sakusa Kiyoomi, second-year, wing spiker, 189 cm (i0046, i0142). HQ-SUB-066: 千鹿谷栄吉, ちがや えいきち, Chigaya Eikichi, first-year, middle blocker, 193 cm (i0147, i0166). HQ-SUB-123: 寒河江勇将, さがえ ゆうしょう, Sagae Yūshō, first-year, wing spiker, 177.8 cm (i0109, i0126). **Heights with dates.** HQ-SUB-009, Tsukishima: the 188 cm of earlier rows belong to the spring and summer; 190.1 cm in November (V23 i0159); 190 cm in December (i0024, i0174). V01 i0146, the locator of his name, prints no height. SOURCE_REQUIRED_ANONYMITY: the two men at i0057, the two onlookers at i0155, Hitaki's assistant (i0180–i0181), the third player of Date Tech (i0183), the opponents of i0018.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0286 | Hinata | Goes uninvited, makes a position of the ban, looks for what can be done only there, learns a step, reads two hits, hits again when asked, i0025, i0044, i0087, i0098–i0116, i0133–i0137, i0167–i0178 | No receive in the air that would count; he names the limit of the step himself, i0137 | CONDUCT and new knowledge, in practice only | 3; 4, ch. 209–216; 9 |
+| HQ-CS-0287 | Kageyama | Plays beside the best second-years, sends a toss to nobody by habit, then fits every hitter shown, hears Miya's word, stands still, i0141–i0145, i0154–i0156, i0163, i0178–i0181 | What holds him still is not said | NEW TASK; an open standstill | 3; 4, ch. 214–216 |
+| HQ-CS-0288 | Tsukishima | Would rather not go, is ashamed of Hinata, mocks him, declines extra practice, feels that he has to do something, asks for block practice, i0014, i0032, i0065, i0111, i0138, i0165–i0177 | The reason that he thinks is use | CONDUCT, uncompelled | 4, ch. 208–216; 5; 9 |
+| HQ-CS-0289 | Washijō | Tells Hinata that he sees no value in him without Kageyama, keeps him as a ball collector, tells him twice to look, excludes any effort beforehand, i0037–i0042, i0056, i0066, i0109, i0125 | An assistant thinks that he is trying to change, i0169; he says nothing of height | CONTINUED; judgement on a new ground | 4, ch. 209, 210, 213, 216; 8; 9 |
+| HQ-CS-0290 | Ukai Keishin | Scolds, gives the penalty a purpose, accuses himself of having limited Hinata, answers the question about food, i0035, i0071, i0089, i0119 | He changes nothing yet | Stated self-reproach | 4, ch. 209, 211–213 |
+| HQ-CS-0291 | Ushijima | Asks Hinata what he is doing, says that he came to create a chance that did not exist, smiles at the word goblins, i0084, i0110, i0139 | He grants no result | CONTINUED, after office | 4, ch. 211, 213, 214 |
+| HQ-CS-0292 | Goshiki | Hungry for praise among cold seniors; deceives a block of three by his run-up, i0112, i0174–i0176 | Hinata gets a hand to it | CONTINUED; a scene apart from Ushijima | 4, ch. 213, 216 |
+| HQ-CS-0293 | Koganegawa | Sets with effort, owns to a high toss unasked, asks others to practise with him, blocks in the wrong place, i0055, i0111, i0134, i0176 | Tsukishima thinks that he does not jump blindly, i0176 | CONTINUED | 4, ch. 210, 213, 214, 216 |
+| HQ-CS-0294 | Anabara | Had recommended Hinata, sees thought enter his movement, thinks “empty” and is ashamed of the word, i0039, i0134–i0136 | He does not say it to him | NEW in this office | 4, ch. 209, 214 |
+| HQ-CS-0295 | Miya | Watches Kageyama twice, calls his play that of a good little boy, wonders later whether he said something bad, i0145, i0156, i0163, i0181 | What he means he does not explain | FIRST EVIDENCE | 4, ch. 214–216 |
+| HQ-CS-0296 | Hoshiumi | Small, jumps higher than Hinata, demands to be marvelled at, i0143, i0153, i0157–i0162 | His school is not named | FIRST EVIDENCE | 4, ch. 214, 215 |
+| HQ-CS-0297 | Yamaguchi, Tanaka, Kinoshita | Work at their serves; two of them miss against Tokonami, the third troubles Nishinoya, i0127–i0131, i0182 | One practice set | CONTINUED | 4, ch. 214, 216 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0323 | Kageyama ↔ Hinata (updates 0290, 0322) | “I'm going on ahead”, without an answer; afterwards each speaks or thinks of the other before a third person: the one to be beaten; a height, and in thought a block that was almost a receive | i0014–i0015, i0140, i0149, i0153 | 3; 5 |
+| HQ-REL-0324 | Washijō → Hinata (updates 0294) | No value without Kageyama; a ball collector who is told to look properly; no practice whatever he does | i0041, i0056, i0066, i0109, i0125 | 4, ch. 209–213; 9 |
+| HQ-REL-0325 | Tsukishima ↔ Hinata (updates 0273) | Denies, mocks, watches with discomfort, asks for his help and hides his esteem; Hinata suspects a kindness | i0032, i0065, i0138, i0165–i0168, i0177 | 5 |
+| HQ-REL-0326 | Ukai → Hinata | Twofold advice, look for what can be done only there and do not take ball collecting lightly; is glad to be asked | i0071, i0119–i0120 | 4, ch. 211, 213 |
+| HQ-REL-0327 | Ukai → Washijō (adds to 0267) | Finds his own method the same in a sense, as a fault | i0089 | 3; 4, ch. 212 |
+| HQ-REL-0328 | Ushijima, Tendō ↔ Hinata (updates 0287) | A question that sets him looking; both find him creepy or disagreeable; Tendō calls the pair goblins, and thinks them of Ushijima's kind | i0084, i0091, i0110, i0139 | 4, ch. 211–214 |
+| HQ-REL-0329 | Goshiki ↔ Hinata | Praise of the straight, wanted and meant; asks why he does not play | i0074–i0076, i0112 | 4, ch. 211, 213 |
+| HQ-REL-0330 | Kindaichi ↔ Hinata | Asks why he is so desperate and is told of Kageyama; wants to knock his hit down | i0140, i0173 | 4, ch. 214, 216 |
+| HQ-REL-0331 | Sakusa → Ushijima, Kageyama | Wants to know who stopped the one; is told by the other that he looks more ordinary than expected | i0046, i0148–i0151 | 4, ch. 209, 215 |
+| HQ-REL-0332 | Kageyama ↔ Chigaya | Broccoli No. 2; asks how the toss was and grants the wish; is thought clumsy and seen to make an effort | i0147, i0156 | 4, ch. 215 |
+| HQ-REL-0333 | Miya → Kageyama | “A good little boy”, and a doubt afterwards | i0163–i0164, i0181 | 4, ch. 215, 216 |
+| HQ-REL-0334 | Hoshiumi ↔ Kageyama | Demands surprise; is told that it is there, and is instructive | i0160–i0162 | 4, ch. 215 |
+| HQ-REL-0335 | Hibarida, Hitaki → Kageyama | The one likes a set that nobody hit; the other notices his silence and calls the genius the being farthest from perfect | i0145, i0180–i0181 | 4, ch. 214, 216 |
+| HQ-REL-0336 | Saitō ↔ Anabara, → Washijō | Junior and senior since student days; thinks that the old man is trying to change | i0169–i0171 | 4, ch. 216 |
+| HQ-REL-0337 | Tamayama → Hinata | Help against help in middle school; a remedy that Hinata did not value then | i0100–i0103 | 4, ch. 212 |
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0279 | 迷子 (“lost child”) | Two chapter titles; not found in a balloon | i0069, i0167 | 3; 6 |
+| HQ-L-0280 | ボール拾い, 球拾い (“ball collecting”), 拾う (“pick up”, also of digging a ball) | Washijō as a rank; Hinata as his position, then as an offer; Ukai as something not to be taken lightly | i0037, i0044, i0071, i0112–i0113 | 6 |
+| HQ-L-0281 | 見ろ (“look”), 目線 (“line of sight”), 視点 (“point of view”) | Washijō's order, twice; Hinata's conclusion; a title | i0056, i0087, i0089, i0125 | 4, ch. 210–213 |
+| HQ-L-0282 | 価値 (“worth, value”; extends HQ-L-0274) | Washijō of what he feels in Hinata without Kageyama | i0041 | 4, ch. 209 |
+| HQ-L-0283 | 〝効率的〟 (“‘efficient’”), 〝正解〟 (“‘right answer’”) | Ukai of his own method, with Washijō's word of V18 i0097; Takeda of what a teacher cannot always give | i0089–i0090 | 4, ch. 212 |
+| HQ-L-0284 | 本能 (“instinct”), 〝思考〟 (“‘thought’”), 〝直感〟 (“‘intuition’”) | Anabara of Hinata's movement, in this order | i0135 | 4, ch. 214 |
+| HQ-L-0285 | 情報 (“information”) | Hinata of the inside of the court | i0107 | 3 |
+| HQ-L-0286 | おりこうさん (“good little boy or girl”) | Miya of Kageyama's play | i0163, i0179 | 6 |
+| HQ-L-0287 | 天才 (“genius”; adds to HQ-L-0187) | The assistant of Kageyama in middle school; Hitaki in general, the opposite of perfect | i0181 | 4, ch. 216 |
+| HQ-L-0288 | 妖怪 (“goblin”; extends HQ-L-0232) | Tendō of the pair and of Ushijima, whose “own kind” they are in his thought | i0139 | 4, ch. 214 |
+| HQ-L-0289 | 先に行くぜ (“I'm going on ahead”) | Kageyama to Hinata; returns twice in Hinata's mind or over a picture of Kageyama | i0015, i0019, i0064 | 4, ch. 208 |
+| HQ-L-0290 | 影山 read おうさま (“king”); 日向 read こいつ, アイツ, コイツ (“this one”, “that one”) | Tsukishima of the first; Tsukishima and Kageyama of the second | i0008, i0064; i0138, i0153, i0177 | 6 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0062 | Hinata, Ukai | Hunger on the way home, a telephone call | He asks what he has never thought about; the coach is glad to be asked | i0117–i0120 |
+| HQ-O-0063 | Kageyama, Chigaya, Sakusa, Komori | Supper in Tokyo | Bluntness, broccoli, fear of germs | i0147–i0153 |
+| HQ-O-0064 | Anabara, Saitō | Supper in a tavern, oysters | An opinion on Washijō, cut off by the food | i0169–i0171 |
+| HQ-O-0065 | Hinata, Yamaguchi, Tsukishima | A shop, a travelling toothbrush | A plan before it is said | i0016–i0017, i0120 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0058 | Hinata | Shame, resolve, search, memory, a failure repeated and explained, a request for advice, play without Kageyama | The same in a match; home at this time | NOT_ASSESSED for modelling |
+| HQ-MC-0059 | Kageyama | Play and talk among strangers, habit, bluntness, silence after a remark | His thought at the end | NOT_ASSESSED for modelling |
+| HQ-MC-0060 | Washijō | A judgement to a boy's face, one in private, an address, two orders to look | His thought about Hinata in this volume | NOT_ASSESSED for modelling |
+| HQ-MC-0061 | Tsukishima | Refusal, mockery, unrest, a request, a reason kept to himself | The wish of V21 in words to another | NOT_ASSESSED for modelling |

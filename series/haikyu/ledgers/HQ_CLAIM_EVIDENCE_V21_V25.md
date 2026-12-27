@@ -253,3 +253,92 @@ Frozen before the unit was opened (`freeze.md` of the principal, A to E). Prior 
 | HQ-F-0108 | Shibayama holds a ball that matters by help of the block and not by equalling Yaku | He stays the hole, or equals Yaku | Supported: i0119, i0127; one serve he holds alone, i0031 |
 | HQ-F-0109 | Daishō's provocation loses its effect on Yamamoto or turns against Nohebi | It works to the end, or disappears from the story | Supported for the loss of effect, for a reason not foreseen, fear, i0060 |
 | HQ-F-0110 | The volume returns to Karasuno, and a first-year is asked to go somewhere or to learn something outside | Karasuno only practise, or do not appear | Supported: i0149, i0167 |
+
+## Volume 24
+
+Arguments are in the [volume reading](../readings/HQ_COL_V24_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V24 unless marked V01 to V23.
+
+Quotations are EXACT_VERIFIED on the still image, enlarged where lettering was small, 2026-12-27.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0538 | i0007–i0013 | STATEMENT | Two camps are announced; Hinata asks twice and is not called | 4, ch. 208 |
+| HQ-E-0539 | i0014–i0015 | STATEMENT, OBSERVATION | Tsukishima would rather stay; “I'm going on ahead” | 4, ch. 208 |
+| HQ-E-0540 | i0024–i0025, i0036–i0037, i0070 | OBSERVATION, STATEMENT | Hinata stands among the invited; what he wants to know of strong players; that he had to catch up | 4, ch. 208, 209, 211 |
+| HQ-E-0541 | i0032–i0033, i0065 | thought, STATEMENT | Tsukishima resolves not to know him, scolds him, tells him not to waste five precious days | 4, ch. 209, 210 |
+| HQ-E-0542 | i0037–i0042 | STATEMENT | “One more ball collector”; Ukai on Washijō's taste; no value without Kageyama; “go home whenever you like” | 4, ch. 209; 9 |
+| HQ-E-0543 | i0043–i0045 | STATEMENT, OBSERVATION | “Position: ball collecting”; Anabara suppresses a laugh | 4, ch. 209 |
+| HQ-E-0544 | i0056–i0057, i0125 | STATEMENT | “Look properly”, twice; two onlookers on his reasons | 4, ch. 210, 213; 8 |
+| HQ-E-0545 | i0066 | STATEMENT | No effort or grit will bring Hinata into the practice | 4, ch. 210; 9 |
+| HQ-E-0546 | i0060–i0062 | STATEMENT | Hibarida on height, power and what is brought to bear | 4, ch. 210 |
+| HQ-E-0547 | i0071, i0084–i0092, i0119–i0120 | STATEMENT, thought | Ukai's advice; Ushijima's question; “look for it”; Ukai's self-reproach and Takeda's answer; the call about food | 3; 4, ch. 211–213 |
+| HQ-E-0548 | i0093–i0105 | OBSERVATION, thought | Ways of receiving seen from above; Kuroishi's hop; Tamayama's lesson; the serve strikes hands and face | 4, ch. 212 |
+| HQ-E-0549 | i0106–i0107 | thought | He had only followed the ball; the court is full of information | 3; 4, ch. 212 |
+| HQ-E-0550 | i0110–i0112 | STATEMENT, OBSERVATION | Ushijima on a chance created; Tsukishima declines; Hinata offers to collect, and praises Goshiki's straight | 4, ch. 213; 9 |
+| HQ-E-0551 | i0113–i0116, i0122–i0124 | OBSERVATION, thought | Late three times; the course read, and its grounds confirmed by Goshiki's request; a ball taken in both hands after the bounce | 4, ch. 213; 9 |
+| HQ-E-0552 | i0109 | STATEMENT | No food and no bed for one who was not called | 4, ch. 213 |
+| HQ-E-0553 | i0133–i0137 | thought, STATEMENT, OBSERVATION | The high toss read before the hit and confirmed by Koganegawa; Anabara on instinct, thought and intuition; the limit that Hinata sees | 4, ch. 214; 9 |
+| HQ-E-0554 | i0138–i0140 | thought, STATEMENT | Tsukishima's unrest; goblins; “I've decided that I'm going to beat Kageyama” | 4, ch. 214 |
+| HQ-E-0555 | i0141–i0145 | OBSERVATION, lettering, STATEMENT | The play of the second-years; a set to nobody; a habit; Hibarida's “nice” | 4, ch. 214; 9 |
+| HQ-E-0556 | i0148–i0153 | STATEMENT, thought | Sakusa's questions; “still looks ordinary”; Hoshiumi jumps higher than Hinata | 4, ch. 215 |
+| HQ-E-0557 | i0154–i0156 | OBSERVATION, STATEMENT, thought | Kageyama fits a left-handed hitter, asks Chigaya and grants his wish; two onlookers' praise | 4, ch. 215; 9 |
+| HQ-E-0558 | i0157–i0164 | OBSERVATION, STATEMENT | Hoshiumi's run and hit, his demand; Miya's “good little boy” | 4, ch. 215; 6 |
+| HQ-E-0559 | i0165–i0171 | STATEMENT, OBSERVATION | Tsukishima's request; Saitō on Washijō since the final, cut off by the oysters | 4, ch. 216; 9 |
+| HQ-E-0560 | i0171–i0173, i0178 | OBSERVATION | A look at the hand and a hit past it; delight at being taken for a libero; the next run | 4, ch. 216; 9 |
+| HQ-E-0561 | i0174–i0177 | OBSERVATION, STATEMENT, thought | Goshiki's straight; the fault named aloud and the fault kept back; a hitter who sees the block | 4, ch. 216; 9 |
+| HQ-E-0562 | i0178–i0181 | OBSERVATION, STATEMENT | Kageyama's standstill, three pictures of the past, the two coaches, Miya's doubt | 4, ch. 216; 9; 11 |
+| HQ-E-0563 | i0131–i0132, i0182–i0183 | OBSERVATION, STATEMENT | A set lost without the three; the habit of the lap; serves; the match with Date Tech | 4, ch. 214, 216 |
+| HQ-E-0564 | i0184–i0191 | RECEPTION DATA, PARATEXT | The vote of 2016 | 1; kept apart from the story |
+
+Earlier pages reopened for these rows and for the reading: V01 i0048, i0133; V05 i0074, i0075, i0077, i0079; V10 i0052, i0053; V17 i0093, i0101; V18 i0096, i0097, i0167; V20 i0025, i0141; V21 i0052, i0053, i0058, i0122, i0123, i0166, i0177; V23 i0159, i0167.
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0018.v9 | Hitting is Hinata's ordinary measure, and since V10 it includes deciding for himself at the top of the jump (V10 i0019, i0035). He refuses a point won with a ball other than the agreed one (V11 i0013–i0014), is angrier at being left unblocked than at being blocked (V13 i0142), and enjoys a feint (V11 i0064; V15 i0156). A feint scores on Sawamura's reminder (V13 i0147–i0148), and where he expects a hit to be caught he rebuilds (V14 i0111–i0112). Pleasure in a teammate's point is rarely shown (V05 i0206; V14 i0114); in a won match he says that he could not win his own contest with Nakashima (V14 i0153); in V15 he praises and envies Kageyama's (V15 i0190). In V24, barred from the practice, he takes pleasure in having moved, in a course read and in being taken for a libero (i0105, i0116, i0173). In free practice he offers to collect, and does so also when Goshiki asks whether he will not play (i0111–i0112); at Tsukishima's invitation he hits, with undiminished pleasure (i0167–i0172, i0178). | high for the cases | HQ-E-0550, 0551, 0553, 0560 | Rivals: he is glad of any winning point; feint and rebound are tricks learned from Bokuto, whose words he recalls (V12 i0139); in V24 he thinks that the ban still holds. | He gives up a hit that he expects to win, or is content with a match in which he decides nothing |
+| HQ-C-0035.v12 | Two measures of a setter stand side by side. Ukai, Ennoshita, Oikawa and Kageyama ask what he draws from his hitters (V07 i0052, i0135–i0137; V12 i0173–i0175; V15 i0065). Ushijima, Shirabu and Washijō ask how well he serves the strongest of them (V09 i0114, i0116; V19 i0065–i0067, i0077); Ushijima uses the first measure once, when he tells Shirabu to bring out the spikers (V21 i0196). Consent is no part of either measure as stated, and the cases differ. Kageyama once used his setting against Hinata's will (V10 i0020), and Oikawa uses Kyōtani's anger without asking and postpones Kindaichi's wish without telling him why (V15 i0140–i0165; V16 i0137–i0138). Ushijima has himself asked to be used without mercy, and confirms the limit that Shirabu names, as long as he is of use (V21 i0049, i0102–i0103); Shirabu had chosen this service before (V19 i0062–i0077). In V24 the two measures meet in Kageyama. Two onlookers praise how he fits a left-handed hitter (i0155). Hibarida likes a set that nobody hit and that, by the lettering, demands that hitters come (i0145). Miya calls the accommodating play that of a good little boy, without explaining it (i0163). | high for the statements, moderate for the point on consent | HQ-E-0555 to 0558, 0562 | Unfavourable: Shirabu wants points without Ushijima for a while and uses him once as a lure (V20 i0170; V21 i0140). Rival: the speakers mean different things: the timing of a run, an attitude, a result. | A setter is praised although his hitters do worse (Hibarida's word comes near to it, for one ball in practice), or a hitter refuses to be used |
+| HQ-C-0045.v6 | Tsukishima's devotion to the club is shown by conduct and single sentences, and he gives no reason for belonging to it. He returns to extra practice after several occasions, none shown to be enough (V10 i0109–i0177; V12 i0162, i0170–i0181), means to stop a few of Ushijima's hits (V19 i0032), and reckons whether he can stay with a torn finger (V20 i0130). In V21 he states a wish, to fight to the end, which he calls idiotic and measures by Hinata (V21 i0084–i0085; “for the first time” is the chapter's title), and names a dislike of being outwitted as the ground of his way of blocking (V21 i0142). In V24 he declines extra practice (i0111), feels at the sight of Hinata that he has to do something (i0138), and then asks for block practice himself (i0165–i0168). The reason he thinks is use for the coming matches (i0177); the wish of V21 is not named, and he is not shown telling anybody of it. He corrects Koganegawa aloud and keeps his own error to himself (i0176). He connects devotion with his brother's lie and with later suffering (V10 i0119–i0120, i0159); between the brothers the lie is not named. | moderate; high for the wish and for the uncompelled act | HQ-E-0541, 0550, 0554, 0559, 0561 | Rivals: the wish is the reason, and only the word is missing; or Bokuto's sentence over his face supplies it (V19 i0036–i0037); or a sober estimate of talent (V10 i0117, i0161); in V24 he wants to let Hinata hit, and denies it. | He tells somebody of the wish, or names it as the ground of what he does uncompelled; or a word falls between the brothers about the lie |
+| HQ-C-0047.v8 | The pair play an attack in which Hinata's eyes stay open and the toss stops at his highest point (V11 i0084–i0087). In official matches it scores and is also missed, blocked and dug (V12 i0107–i0125; V13 i0103, i0107, i0140–i0141; V14 i0141–i0142; V15 i0099–i0106; V18 i0044, i0055, i0061–i0065). A choice of place is certain where nobody blocks (V13 i0143–i0144). Against a raised block it is uncertain (V12 i0119; V15 i0104–i0106), dug (V15 i0116–i0117), or made from a toss that had failed (V20 i0060–i0062). In free practice at V24, without Kageyama, an ordinary set and a drawn look at the raised hand are followed by a hit past the outside of one blocker (i0171–i0172), and Tsukishima thinks that he sees the block well (i0177). | high for the cases, moderate at most for choice against a block | HQ-E-0560, 0561 | Rival: free places are accidents of the formation, and repetition explains the success. Limit: the form of the older test is met, its conditions, a match, the pair's attack and a point, are not. | The same in a match: a drawn look or thought chooses a place past a raised block, and the ball scores |
+| HQ-C-0060.v2 | Washijō's wish to negate Hinata has a source in his own refusal at eighteen (V21 i0052–i0053, i0058, i0122–i0123). In V24 he names to Hinata another ground: without Kageyama he feels no value in him (i0041). He keeps him as a ball collector, twice tells him to look, and excludes practice whatever effort he may show (i0056, i0066, i0125). Saitō thinks that he is trying to change (i0169). | high for the statements, low to moderate for the connection, low for a change | HQ-E-0542, 0544, 0545, 0552, 0559 | Rival: his reasons as a coach suffice (V18 i0097; V19 i0068), for a small hitter without that setter is worth less to him; the second half of the older test, that he judges Hinata by something else than height, is met and speaks for it. Bridge, not shown: the setter is what makes up for the height. | The claim gains if he names height as his ground, or refuses after Hinata has shown something without Kageyama; it loses if such a thing is enough for him to admit Hinata or another small player |
+| HQ-C-0065.v1 | What Hinata learns to name as a ball collector (the split step, i0098–i0105; the course from block and toss, i0113–i0116, i0133–i0134) goes with him into matches. So far it is shown in practice, with known hitters: twice he is right on grounds that others confirm (i0116, i0134), and there is no clean receive in the air. The serve strikes hands and face (i0104), one ball his head with his hands full, probably after a bounce (i0116), two are taken after the bounce (i0124, i0134). | high for the practice, low for the match | HQ-E-0548, 0549, 0551, 0553 | Rival: many repetitions in a few days, whatever he looks at. He names the limit himself (i0137). | In a match he gets to a ball by a sign that the pages name, or stands braced as before |
+
+| ID | Proposal | State |
+|---|---|---|
+| HQ-C-0066 | Kageyama fits his tosses to the wishes at the camp because Miya's word and older sentences hold him (draft of this volume) | NOT ENTERED (HQ-R-0349); the number is not used again |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0342 | HQ-C-0060.v1 to v2 | REVISE; the second half of its test is met | Old: the refusal at eighteen as source, a rival in his reasons as a coach. New: the ground that he names in V24 is the missing setter; the connection falls to low or moderate | HQ-E-0542, 0544, 0545, 0559 |
+| HQ-R-0343 | HQ-C-0018.v8 to v9 | REVISE; test not met | Pleasure in moving, in reading a course and in being taken for a libero is added, with his offer to collect and the hit at the first invitation of a teammate | HQ-E-0550, 0551, 0560 |
+| HQ-R-0344 | HQ-C-0045.v5 to v6 | REVISE; test met in part | He acts when nothing compels him; he tells nobody of the wish. The second branch of the test is narrowed accordingly | HQ-E-0554, 0559, 0561 |
+| HQ-R-0345 | HQ-C-0047.v7 to v8 | REVISE; form of the test met, conditions not | A drawn look and a hit past one blocker, in practice and without Kageyama; the test now asks for the same in a match | HQ-E-0560, 0561 |
+| HQ-R-0346 | HQ-C-0035.v11 to v12 | REVISE; test touched, not met | Three judgements of Kageyama from outside are added | HQ-E-0555, 0557, 0558 |
+| HQ-R-0347 | HQ-C-0065.v1 | NEW, in the narrow form proposed by the reviewer | The draft counted two balls as clean gains that have first struck the floor (i0124, i0134) | HQ-E-0548, 0551, 0553 |
+| HQ-R-0348 | HQ-C-0012.v12, 0010.v12, 0033.v2, 0038.v5, 0056.v4, 0057.v7, 0008.v8 | PRESERVE, new cases recorded | 0012: Chigaya's wish is asked for and granted, i0156; the set to nobody is an assumption about hitters, i0145. 0010: neither speaks of trust. 0033: recommended by Anabara and not invited, i0039. 0038: knowledge from tennis and advice on food, in practice only. 0056: Koganegawa asks for practice himself, i0111. 0057: Goshiki's run-up is neither a delayed jump nor a feigned hit, i0175–i0176. 0008: the lap is called a habit, i0132 | HQ-E-0543, 0547, 0557, 0561, 0563 |
+| HQ-R-0349 | HQ-C-0066, proposal of the draft | NOT ENTERED | It could hardly fail as worded; its evidence is in HQ-C-0035.v12 and under HQ-R-0348, and the causal link is an open question | HQ-E-0562 |
+| HQ-R-0350 | HQ-C-0014.v14, 0040.v11, 0048.v4, 0058.v3, 0059.v3; HQ-C-0062.v2, 0063.v1; dormant 0039.v2, 0041.v2, 0043.v2, 0054.v1 | PRESERVE, no test touched | The first five have kindred matter. 0039 is touched at i0179–i0181, where an account of Kageyama's middle-school years is given and no different cause; it stays dormant | HQ-E-0562 |
+| HQ-R-0351 | Questions left by V21 to V23 | ANSWERED | The telephone call at the end of V21 concerned, by inference from i0169, this camp, to which Washijō agreed. Kageyama's absence: Hinata learns to look and hits without him, i0098–i0116, i0171–i0172. Not answered: whether Hinata waits again; Kenma's meeting with Hinata; Lev's arms | HQ-E-0548, 0551, 0559, 0560 |
+| HQ-R-0352 | HQ-SUB-009, height | QUALIFICATION | 188 cm belongs to the spring and summer, 190.1 to November (V23 i0159), 190 to December (i0024, i0174); V01 i0146 prints no height | The pages named |
+
+Propagation: the root view replaces HQ-C-0018.v8, 0035.v11, 0045.v5, 0047.v7 and 0060.v1 by the new versions and gains HQ-C-0065.v1. The trigger of HQ-DEP-0012 is met; see HQ-DEP-0013 in the [transaction partition](HQ_TRANSACTIONS_V21_V25.md).
+
+### Disputes
+
+HQ-D-0001: new case, HQ-VR-0092. HQ-D-0005: two others speak to it, Washijō, who sees no value in Hinata without this setter (i0041), and Tsukishima, who judges him as a hitter and names no setter (i0177); neither of the pair does. The others: no new evidence.
+
+### Forecasts
+
+Frozen before the unit was opened (`freeze.md` of the principal). Prior familiarity makes their credit small.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0111 | The volume follows Kageyama at the camp and Hinata without him, in alternation | The camp is passed over, and the story goes on to January | Supported: chapters 209, 210, 214 to 216 |
+| HQ-F-0112 | Kageyama meets at the camp players at least as able as he is, among them Sakusa | Only new persons, or he is plainly the best | Supported for the meeting, i0141–i0143; no page ranks them |
+| HQ-F-0113 | Hinata gets himself into some practice outside the club without having been invited | He practises at Karasuno only, or is invited | Supported: i0024–i0045 |
+| HQ-F-0114 | Washijō comes before Hinata again, and Hinata's height is the matter between them | Washijō does not appear | Half supported: the scene; the matter that he names is the setter, i0041 |
+| HQ-F-0115 | Another first-year of Karasuno or of a beaten team gets a task outside his own team | Only the pair are concerned | Supported: i0013, i0024–i0025 |

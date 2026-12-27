@@ -122,3 +122,36 @@ Arguments are in the [volume reading](../readings/HQ_COL_V23_READING.md); sectio
 | HQ-VX-0125 | i0030 | The ball mirrored in Shibayama's eyes before the serve that he digs (extends HQ-VX-0107) | None | 4, ch. 201 |
 
 No modality debt.
+
+## Volume 24
+
+Arguments are in the [volume reading](../readings/HQ_COL_V24_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V24 unless marked V01 to V23.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0123 | i0064 | A strip of dark pictures from this and earlier volumes, then roots over Hinata's shoe (takes up HQ-VF-0087) | A fear of standing still gets the form that a loss of the way had in V17 | An echo of form; nobody speaks of it | 4, ch. 210 |
+| HQ-VF-0124 | i0041, i0107 | Hinata from behind, at the judgement and before the full court | At the first the page withholds what he feels, at the second the reader looks where he looks | None | 4, ch. 209, 212 |
+| HQ-VF-0125 | i0047 | Four small pictures, of Kageyama, Washijō, Sakusa and Hinata, and two backs, Kageyama's and Hinata's, close the chapter | Two arrivals set side by side | None | 4, ch. 209 |
+| HQ-VF-0126 | i0020–i0021 | A double page of snow with the sounds of breath alone | The story slows down before the leap to December | None | 4, ch. 208 |
+| HQ-VF-0127 | i0178–i0180 | Hinata running up, Kageyama standing; three pictures of the past in a dark blue frame; his face | The order suggests why he stands still | No thought is printed; HQ-CD-0124 | 4, ch. 216; 9 |
+| HQ-VF-0128 | i0157–i0159 | After a page turn a double page for Hoshiumi's step and jump | The step is heard and seen before the hit | Serial habit | 4, ch. 215 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0092 | i0145 | Words without a tail on what the toss demands, over the faces of three others, Sakusa, Komori and Hoshiumi | Whose judgement it is, is open; HQ-D-0001 | 4, ch. 214; 9 |
+| HQ-VR-0093 | i0037, i0089, i0138, i0163 | Dots beside “ball collector”, “of the team”, “something”, “good little boy” (extends HQ-VR-0091) | Dots stand beside other words too | 6 |
+| HQ-VR-0094 | i0158–i0159 | The sound of a step in letters across two pages, in a chapter called “Sound” | That the title means this step is an inference | 4, ch. 215 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0071 | i0085, i0100, i0157, i0179 | Coloured balloons for remembered speech (extends HQ-VC-0070) | No colour belongs to a person | 7 |
+| HQ-VC-0072 | i0101, i0179 | Blue frames for memories (extends HQ-VC-0069) | None | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0126 | i0098, i0103, i0114, i0123, i0133 | A shaded and a fully coloured figure for the hop before a hit, Kuroishi's and Hinata's (extends HQ-VX-0095, HQ-VX-0121) | Here a change of footing, not speed | 7 |
+| HQ-VX-0127 | i0074, i0077, i0082, i0172 | Goshiki, the ball and a blocker's palm in Hinata's pupils (extends HQ-VX-0107, HQ-VX-0125) | At i0074 to i0082 it accompanies looking, at i0172 a hit | 4, ch. 216 |
+| HQ-VX-0128 | i0064, i0087, i0179 | Sentences of V01 i0048, of this volume and of V10 i0052 return | The last is changed: “the shrimp” has become “the spiker” | 4, ch. 210, 211, 216 |
+| HQ-VX-0129 | i0088, i0146, i0190 | Four-panel comics on the mats and on “goblin”; a comic team of the by-work with Broccoli, a hitter labelled 小鹿野 | Paratext; perhaps the first bearer of Kageyama's nickname, i0147 | 1 |
+
+No modality debt.
