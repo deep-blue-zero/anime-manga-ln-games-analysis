@@ -2,7 +2,7 @@
 title: "Haikyu!! — Visual Form and Colour Register"
 artifact_id: HQ_VISUAL_REGISTER
 artifact_type: visual_form_colour_register
-version: "1.4"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -42,7 +42,7 @@ At checkpoints, test whether formal claims overfit memorable dramatic pages. Inc
 
 ## Current view
 
-Frontier: end of V20; V01 to V05 reconciled in [checkpoint 01](checkpoints/HQ_CP01.md), V06 to V10 in [checkpoint 02](checkpoints/HQ_CP02.md), V11 to V15 in [checkpoint 03](checkpoints/HQ_CP03.md). Page lists for every feature: [V01–V05](ledgers/HQ_VISUAL_COLOUR_V01_V05.md), [V06–V10](ledgers/HQ_VISUAL_COLOUR_V06_V10.md), [V11–V15](ledgers/HQ_VISUAL_COLOUR_V11_V15.md) and [V16–V20](ledgers/HQ_VISUAL_COLOUR_V16_V20.md) partitions.
+Frontier: end of V20; V01 to V05 reconciled in [checkpoint 01](checkpoints/HQ_CP01.md), V06 to V10 in [checkpoint 02](checkpoints/HQ_CP02.md), V11 to V15 in [checkpoint 03](checkpoints/HQ_CP03.md), V16 to V20 in [checkpoint 04](checkpoints/HQ_CP04.md). Page lists for every feature: [V01–V05](ledgers/HQ_VISUAL_COLOUR_V01_V05.md), [V06–V10](ledgers/HQ_VISUAL_COLOUR_V06_V10.md), [V11–V15](ledgers/HQ_VISUAL_COLOUR_V11_V15.md) and [V16–V20](ledgers/HQ_VISUAL_COLOUR_V16_V20.md) partitions.
 
 | Feature to test in later volumes | Pattern so far | Caution |
 |---|---|---|
@@ -72,7 +72,7 @@ Frontier: end of V20; V01 to V05 reconciled in [checkpoint 01](checkpoints/HQ_CP
 | Points left out (HQ-VF-0089) | V18 i0030–i0031: the end of a lost set in two pages almost without words; V19 i0057: the third set shown from 15–20 on, and gaps in the fourth | Lack of room is not excluded; compare other sets |
 | Roots round the legs (HQ-VF-0087) | V17 i0093, i0101: a slow loss of the way, ended by a door that is opened from outside | New entry; no character speaks of them |
 
-Colour identifies schools and separates sides by bibs; V03 i0146 and V11 i0106 show colouring errors, V20 i0084 gives a shirt of V11 another colour (HQ-VC-0060), and V09 i0151 a wrong number, so position, hair and sleeves decide in doubt (HQ-VC-0009, HQ-VC-0030). Remembered speech has tinted balloons; within a scene the tints separate the speakers, but no colour belongs to a person (HQ-VC-0034, HQ-VC-0038, HQ-VC-0042, HQ-VC-0043, HQ-VC-0046, HQ-VC-0059). The ball changes colour between tournament and practice (HQ-VC-0010), and ball and shirt told two matches apart in V05 (HQ-VC-0017). HQ-VA-002 is narrowed by the edition's own statement on colouring; the relation to a monochrome edition stays open. Quiet pages with regular panels carry much of the evidence and should be entered as carefully as the striking ones.
+Colour identifies schools and separates sides by bibs; V03 i0146 and V11 i0106 show colouring errors, V20 i0084 gives a shirt of V11 another colour (HQ-VC-0060), and V09 i0151 a wrong number, so position, hair and sleeves decide in doubt (HQ-VC-0009, HQ-VC-0030). Remembered speech has tinted balloons; within a scene the tints separate the speakers, but no colour belongs to a person (HQ-VC-0034, HQ-VC-0038, HQ-VC-0042, HQ-VC-0043, HQ-VC-0046, HQ-VC-0059). The ball changes colour between tournament and practice (HQ-VC-0010), and ball and shirt told two matches apart in V05 (HQ-VC-0017). HQ-VA-002 is narrowed by the edition's own statement on colouring; the relation to a monochrome edition stays open. Quiet pages with regular panels carry much of the evidence and should be entered as carefully as the striking ones. At checkpoint 04 small panels corrected two claims (HQ-VX-0111).
 
 ## Administrative gaps
 
@@ -88,8 +88,5 @@ Colour identifies schools and separates sides by bibs; V03 i0146 and V11 i0106 s
 | HQ-VH-002 | 2026-12-26 | Opened for run HQ-RUN-20261226-COL-V01-V45 | Accepted rows go to five-volume partitions `ledgers/HQ_VISUAL_COLOUR_Vaa_Vbb.md`; this file keeps schemas, rules and the compact current view |
 | HQ-VH-003 to HQ-VH-019 | 2026-12-26 to 2026-12-27 | Volumes 01 to 15 integrated under `HQ-TX-0001` to `HQ-TX-0015`; checkpoints 01 and 02 (`HQ-CP-01`, `HQ-CP-02`) | Form, lettering, colour and recurrence rows in the three partitions; current view extended each time and compacted at checkpoint 01 |
 | HQ-VH-020 | 2026-12-27 | Checkpoint 03 (`HQ-CP-03`) | One recurrence row in the V11–V15 partition; two cautions added; history rows merged |
-| HQ-VH-021 | 2026-12-27 | Volume 16 integrated under `HQ-TX-0016` | Five form, four lettering, two colour and four recurrence rows in the new V16–V20 partition; two features added to the current view |
-| HQ-VH-022 | 2026-12-27 | Volume 17 integrated under `HQ-TX-0017` | Six form, three lettering, three colour and four recurrence rows in the V16–V20 partition; two features added to the current view |
-| HQ-VH-023 | 2026-12-27 | Volume 18 integrated under `HQ-TX-0018` | Six form, three lettering, three colour and four recurrence rows in the V16–V20 partition; one feature added to the current view |
-| HQ-VH-024 | 2026-12-27 | Volume 19 integrated under `HQ-TX-0019` | Six form, three lettering, two colour and four recurrence rows in the V16–V20 partition; six rows of the current view extended |
-| HQ-VH-025 | 2026-12-27 | Volume 20 integrated under `HQ-TX-0020` | Five form, three lettering, two colour and five recurrence rows in the V16–V20 partition; eight rows of the current view extended |
+| HQ-VH-021 to HQ-VH-025 | 2026-12-27 | Volumes 16 to 20 integrated under `HQ-TX-0016` to `HQ-TX-0020` | Form, lettering, colour and recurrence rows in the V16–V20 partition; the current view extended each time; numbers of each volume in the transaction partition |
+| HQ-VH-026 | 2026-12-27 | Checkpoint 04 (`HQ-CP-04`) | Two recurrence rows in the V16–V20 partition; no row of the current view removed; history rows merged |

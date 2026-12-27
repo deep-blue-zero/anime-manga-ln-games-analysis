@@ -2,7 +2,7 @@
 title: "Haikyu!! — Source and Paratext Register"
 artifact_id: HQ_SOURCE_REGISTER
 artifact_type: source_paratext_register
-version: "1.4"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -173,8 +173,5 @@ The source custodian proposes identity corrections; one series integrator owns t
 | HQ-SH-002 | 2026-12-26 | Opened for run HQ-RUN-20261226-COL-V01-V45 | Accepted rows go to five-volume partitions `ledgers/HQ_SOURCE_PAGES_Vaa_Vbb.md`; this file keeps schemas, rules and the compact current view |
 | HQ-SH-003 to HQ-SH-019 | 2026-12-26 to 2026-12-27 | Volumes 01 to 15 integrated under `HQ-TX-0001` to `HQ-TX-0015`; checkpoints 01 and 02 (`HQ-CP-01`, `HQ-CP-02`) | Page rows HQ-PG-0001 to HQ-PG-0182 in the three partitions; witness key brought into line with the transactions; no change of mapping, component or legibility |
 | HQ-SH-020 | 2026-12-27 | Checkpoint 03 (`HQ-CP-03`) | No change of mapping, component or legibility; the table of the current view and the history rows shortened |
-| HQ-SH-021 | 2026-12-27 | Volume 16 integrated under `HQ-TX-0016` | Page rows HQ-PG-0183 to HQ-PG-0196 in the new V16–V20 partition; one stated difference between book and magazine; no legibility debt |
-| HQ-SH-022 | 2026-12-27 | Volume 17 integrated under `HQ-TX-0017` | Page rows HQ-PG-0197 to HQ-PG-0210 in the V16–V20 partition; an extra chapter counted as part of the story; no legibility debt |
-| HQ-SH-023 | 2026-12-27 | Volume 18 integrated under `HQ-TX-0018` | Page rows HQ-PG-0211 to HQ-PG-0232 in the V16–V20 partition; six profiles, a four-panel comic and an extra kept apart from the story; no legibility debt |
-| HQ-SH-024 | 2026-12-27 | Volume 19 integrated under `HQ-TX-0019` | Page rows HQ-PG-0233 to HQ-PG-0254 in the V16–V20 partition; a profile, a readers' contest and an extra kept apart from the story; no legibility debt |
-| HQ-SH-025 | 2026-12-27 | Volume 20 integrated under `HQ-TX-0020` | Page rows HQ-PG-0255 to HQ-PG-0277 in the V16–V20 partition; a profile and two extras kept apart from the story; no legibility debt |
+| HQ-SH-021 to HQ-SH-025 | 2026-12-27 | Volumes 16 to 20 integrated under `HQ-TX-0016` to `HQ-TX-0020` | Page rows HQ-PG-0183 to HQ-PG-0277 in the V16–V20 partition; one stated difference between book and magazine (V16); no legibility debt |
+| HQ-SH-026 | 2026-12-27 | Checkpoint 04 (`HQ-CP-04`) | No change of mapping, component or legibility; history rows merged |

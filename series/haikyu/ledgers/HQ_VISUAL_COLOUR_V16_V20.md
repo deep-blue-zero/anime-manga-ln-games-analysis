@@ -184,3 +184,14 @@ Arguments are in the [volume reading](../readings/HQ_COL_V20_READING.md); sectio
 | HQ-VX-0110 | i0110–i0111 | A ball let go by two, wrongly (extends HQ-VX-0091) | Compare V17 i0139, right | 4.6 |
 
 No modality debt.
+
+## Checkpoint 04
+
+Arguments are in [checkpoint 04](../checkpoints/HQ_CP04.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0111 | V17 i0020; V18 i0135, i0140; V20 i0064 | Evidence in small balloons or crowded panels that corrects or completes a claim collected from large ones: calls that hold, a count of the block, a word of praise | The boast at V16 i0142 and the stop at V19 i0027–i0037 are prominent pages; search both kinds before a list is called complete | 5 |
+| HQ-VX-0112 | V19 i0007 and i0031–i0032; i0089 and i0093–i0094; i0126 and i0132–i0133; i0188 and i0193–i0195 | A talk is shown, a rally is played, and the content is told when it takes effect; extends HQ-VF-0095 | Each of the four is followed by a play that succeeds at least in part, so the order does not prove that preparation succeeds | 5 |
+
+Pale second figures, dark grounds and the ring have no fixed meaning (V17 i0013, i0058, i0161; V18 i0061, i0080, i0082, i0161; V20 i0058, i0123). The scene of V11 i0142–i0143 is drawn again at V20 i0084 with other shirt colours (HQ-VC-0060). Balloon tints and the other rows: scoped no change.

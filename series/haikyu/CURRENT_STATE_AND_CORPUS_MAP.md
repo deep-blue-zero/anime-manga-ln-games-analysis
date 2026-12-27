@@ -2,7 +2,7 @@
 title: "Haikyu!! — Current State and Corpus Map"
 artifact_id: HQ_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.25"
+version: "1.26"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -100,6 +100,7 @@ Read the [analytical method](HQ_ANALYTICAL_METHOD.md) and [synthesis architectur
 | HQ-COL-V18 | 154–162 | 197/197 | [reading](readings/HQ_COL_V18_READING.md) | [HQ-TX-0018](ledgers/HQ_TRANSACTIONS_V16_V20.md) |
 | HQ-COL-V19 | 163–171 | 205/205 | [reading](readings/HQ_COL_V19_READING.md) | [HQ-TX-0019](ledgers/HQ_TRANSACTIONS_V16_V20.md) |
 | HQ-COL-V20 | 172–180 | 197/197 | [reading](readings/HQ_COL_V20_READING.md) | [HQ-TX-0020](ledgers/HQ_TRANSACTIONS_V16_V20.md) |
+| HQ-CP-04 | V16–V20 | all of the block | [checkpoint 04](checkpoints/HQ_CP04.md) | [HQ-CP-04](ledgers/HQ_TRANSACTIONS_V16_V20.md) |
 
 No monograph, specialist study or synthesis exists.
 

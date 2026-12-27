@@ -2,7 +2,7 @@
 title: "Haikyu!! — Checkpoint and Handoff Register"
 artifact_id: HQ_CHECKPOINT_REGISTER
 artifact_type: checkpoint_handoff_register
-version: "1.5"
+version: "1.6"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -89,17 +89,28 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 | Limits | Partial by construction: 15 of 45 volumes. 190 of the block's 1,037 images and six of V01 to V10 reopened. Readiness outcomes are interim; author and reviewer are contexts of related models |
 | Next permitted action | After an accepting verdict, HQ-COL-V16 |
 
+**HQ-GR-0006, H3 longitudinal and H4 claims, partial at the end of V20, 2026-12-27. Result: ACCEPTED.**
+
+| Item | Record |
+|---|---|
+| Boundary and evidence | HQ-COL-V16 to HQ-COL-V20 with the state of checkpoints 01 to 03; five readings, six partitions, six root registers; 188 images reopened; [checkpoint 04](checkpoints/HQ_CP04.md) |
+| H3 at this boundary | Team, persons, ties, knowledge, language and form reconciled across V16 to V20 and compared with checkpoint 03; the conflict of printed dates stays open |
+| H4 at this boundary | All twenty-two live claims judged: eleven revised, one downgraded, one merged, one closed, eight preserved, four of these as dormant; none new; revisions propagated to the root views |
+| Defects found | No plain slip in a reading; six qualifications (HQ-R-0283 to HQ-R-0288), among them a count that lacked a case, a test already met in its own volume, and a readiness row unreviewed since V02 |
+| Limits | Partial by construction: 20 of 45 volumes. 166 of the block's 1,001 images and 22 of V01 to V15 reopened. The block ends inside a match. Readiness outcomes are interim; author and reviewer are contexts of related models |
+| Next permitted action | After an accepting verdict, HQ-COL-V21 |
+
 ## Current view
 
 | Item | State |
 |---|---|
 | Last transaction | `HQ-TX-0020`, HQ-COL-V20; rows in the [V16–V20 partition](ledgers/HQ_TRANSACTIONS_V16_V20.md), earlier ones in the [V11–V15](ledgers/HQ_TRANSACTIONS_V11_V15.md), [V06–V10](ledgers/HQ_TRANSACTIONS_V06_V10.md) and [V01–V05](ledgers/HQ_TRANSACTIONS_V01_V05.md) partitions |
-| Last checkpoint | [`HQ-CP-03`](checkpoints/HQ_CP03.md), V11 to V15, ACCEPTED; before it [`HQ-CP-02`](checkpoints/HQ_CP02.md), V06 to V10, and [`HQ-CP-01`](checkpoints/HQ_CP01.md), V01 to V05, ACCEPTED |
+| Last checkpoint | [`HQ-CP-04`](checkpoints/HQ_CP04.md), V16 to V20, ACCEPTED; before it [`HQ-CP-03`](checkpoints/HQ_CP03.md), V11 to V15, [`HQ-CP-02`](checkpoints/HQ_CP02.md), V06 to V10, and [`HQ-CP-01`](checkpoints/HQ_CP01.md), V01 to V05, ACCEPTED |
 | Readings | [Volume 01](readings/HQ_COL_V01_READING.md), 1.0; [Volume 02](readings/HQ_COL_V02_READING.md), 1.0; [Volume 03](readings/HQ_COL_V03_READING.md), 1.0; [Volume 04](readings/HQ_COL_V04_READING.md), 1.0; [Volume 05](readings/HQ_COL_V05_READING.md), 1.1; [Volume 06](readings/HQ_COL_V06_READING.md), 1.0; [Volume 07](readings/HQ_COL_V07_READING.md), 1.0; [Volume 08](readings/HQ_COL_V08_READING.md), 1.0; [Volume 09](readings/HQ_COL_V09_READING.md), 1.0; [Volume 10](readings/HQ_COL_V10_READING.md), 1.0; [Volume 11](readings/HQ_COL_V11_READING.md), 1.0; [Volume 12](readings/HQ_COL_V12_READING.md), 1.0; [Volume 13](readings/HQ_COL_V13_READING.md), 1.0; [Volume 14](readings/HQ_COL_V14_READING.md), 1.1; [Volume 15](readings/HQ_COL_V15_READING.md), 1.0; [Volume 16](readings/HQ_COL_V16_READING.md), 1.0; [Volume 17](readings/HQ_COL_V17_READING.md), 1.0; [Volume 18](readings/HQ_COL_V18_READING.md), 1.0; [Volume 19](readings/HQ_COL_V19_READING.md), 1.0; [Volume 20](readings/HQ_COL_V20_READING.md), 1.0 |
-| Character qualification | QUALIFIED_PENDING: Hinata, Kageyama, Sugawara, Azumane, Sawamura, Ikejiri, Oikawa, Yachi, Tsukishima, Yamaguchi, Ukai Keishin, and since checkpoint 03 Ennoshita, Akiteru and Nakashima (HQ-RG-0063 to HQ-RG-0065), since V17 Iwaizumi (HQ-RG-0069). DEFERRED_EVIDENCE: all other subjects with a row; nearest to a change are Bokuto with Akaashi, Takeda, Tanaka and Misaki; Shirabu (HQ-RG-0075), Tendō (HQ-RG-0076) and Ushijima (HQ-RG-0077) are near to a change as well, each by a history told in V19 or V20, and Kyōtani (HQ-RG-0066) has grown; Yahaba (HQ-RG-0068) and Tashiro (HQ-RG-0071) are candidates since V16 and V17. No portrait written |
-| Specialist question | What a call does within a rally, and how a setter is read: earned (HQ-RG-0048). Relationship study of Hinata and Kageyama: earned; that the quarrel be discussed is no longer a condition (HQ-RG-0067). By decision of the coordinator both are commissioned after the main corpus is closed and frozen, with the monographs, because a study at one third of the corpus would have to be redone; both are reassessed at each checkpoint |
-| Debts carried forward | HQ-D-0001 to HQ-D-0003, HQ-D-0005, HQ-D-0006, HQ-D-0008; minor score and paratext debts in the partitions; HQ-DEP-0010, which takes the place of HQ-DEP-0009 |
-| Next | Checkpoint 04 for V16 to V20, then HQ-COL-V21 |
+| Character qualification | QUALIFIED_PENDING: Hinata, Kageyama, Sugawara, Azumane, Sawamura, Ikejiri, Oikawa, Yachi, Tsukishima, Yamaguchi, Ukai Keishin, Ennoshita, Akiteru, Nakashima, Iwaizumi, and since checkpoint 04 Ushijima, Tendō, Tashiro and Nishinoya (HQ-RG-0078, 0079, 0082, 0083). DEFERRED_EVIDENCE: all other subjects with a row; nearest to a change are Shirabu (HQ-RG-0080), Kyōtani (0081), Tanaka (0084), Yahaba (0068), Takeda (0047), Bokuto with Akaashi (0051) and Misaki (0056). No portrait written |
+| Specialist question | What a call does within a rally, and how a setter is read: earned (HQ-RG-0087). Relationship study of Hinata and Kageyama: earned; that the quarrel be discussed is no longer a condition (HQ-RG-0088). By decision of the coordinator both are commissioned after the main corpus is closed and frozen, with the monographs, because a study at one third of the corpus would have to be redone; both are reassessed at each checkpoint, next at checkpoint 05 |
+| Debts carried forward | HQ-D-0001 to HQ-D-0003, HQ-D-0005, HQ-D-0006, HQ-D-0008; minor score and paratext debts in the partitions; HQ-DEP-0011, which takes the place of HQ-DEP-0010 |
+| Next | Review of checkpoint 04, then HQ-COL-V21 |
 
 ## Current gates
 
@@ -108,9 +119,9 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 | H0 foundation | PASSED WITH AMENDMENTS 2026-12-26 (`HQ-GR-0001`) | Independent sixteen-duty/source/schema/depth review |
 | H1 admission | PASSED 2026-12-26 for the main volumes (`HQ-GR-0002`); companions not admitted | Owner-bounded scope, verified source/capability, OPEN precondition |
 | H2 sequential | IN PROGRESS: 20 of 45 volumes accepted (4018 of 8,975 images) | Actual page inspection/full transactions |
-| H3 longitudinal | PARTIAL at V01–V05 (`HQ-GR-0003`), ACCEPTED, and at V06–V10 (`HQ-GR-0004`), ACCEPTED; at V11–V15 (`HQ-GR-0005`), ACCEPTED | Individual/collective/relationship, time/knowledge and form reconciliation |
-| H4 claims | PARTIAL at V01–V05 (`HQ-GR-0003`), ACCEPTED, and at V06–V10 (`HQ-GR-0004`), ACCEPTED; at V11–V15 (`HQ-GR-0005`), ACCEPTED | Central retrieval and propagated revisions |
-| H5 role readiness | NOT_STARTED as a gate; interim outcomes in HQ-RG-0001 to HQ-RG-0077 | Character/specialist coverage and explicit gap decisions |
+| H3 longitudinal | PARTIAL at V01–V05 (`HQ-GR-0003`), ACCEPTED, and at V06–V10 (`HQ-GR-0004`), ACCEPTED; at V11–V15 (`HQ-GR-0005`), ACCEPTED; at V16–V20 (`HQ-GR-0006`), ACCEPTED | Individual/collective/relationship, time/knowledge and form reconciliation |
+| H4 claims | PARTIAL at V01–V05 (`HQ-GR-0003`), ACCEPTED, and at V06–V10 (`HQ-GR-0004`), ACCEPTED; at V11–V15 (`HQ-GR-0005`), ACCEPTED; at V16–V20 (`HQ-GR-0006`), ACCEPTED | Central retrieval and propagated revisions |
+| H5 role readiness | NOT_STARTED as a gate; interim outcomes in HQ-RG-0001 to HQ-RG-0088 | Character/specialist coverage and explicit gap decisions |
 | H6 specialists | NOT_STARTED | Full scoped outputs |
 | H7 convergence | NOT_STARTED | Conflicts/dependencies addressed; justified no-specialist route if applicable |
 | H8 synthesis readiness | NOT_STARTED | Full adequate inputs and stable boundary |
@@ -126,7 +137,7 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 | HQ-DEP-A001 | HQ-SG-004 per-volume legibility and component mapping (bytes and page order verified 2026-12-26) | Every evidence and coverage claim | OPEN for volumes not yet accepted; closed volume by volume in `HQ-TX` |
 | HQ-DEP-A002 | HQ-SG-002 colour provenance/equivalence unknown | Visual/edition arguments and derivatives | OPEN; bound to supplied colour witness until comparative verification |
 | HQ-DEP-A003 | HQ-SG-003 companion boundary unknown | Prospective knowledge and character facts | OPEN; component classification and separate admission |
-| HQ-DEP-A004 | Narrative, ordinary, ensemble and voice evidence complete for V01 to V20 only | All studies/synthesis/models | OPEN; reconciled in checkpoints 01, 02 and 03; school life first seen at length in V08, home life in V09 |
+| HQ-DEP-A004 | Narrative, ordinary, ensemble and voice evidence complete for V01 to V20 only | All studies/synthesis/models | OPEN; reconciled in checkpoints 01 to 04; school life first seen at length in V08, home life in V09 |
 
 Append actual results with their input boundary. Never fabricate hashes, run authorization, model settings or review outcomes. Preserve past holds and displaced reasoning. Git/workflow receipts own volatile publication state; the current entrypoint remains a present router.
 
@@ -157,3 +168,4 @@ Append actual results with their input boundary. Never fabricate hashes, run aut
 | HQ-INT-H023 | 2026-12-27 | Volume 18 reading and register changes prepared as `HQ-TX-0018` | Volume 18 integrated under `HQ-TX-0018`; its disposition is kept in the transaction partition |
 | HQ-INT-H024 | 2026-12-27 | Volume 19 reading and register changes prepared as `HQ-TX-0019` | Volume 19 integrated under `HQ-TX-0019`; its disposition is kept in the transaction partition |
 | HQ-INT-H025 | 2026-12-27 | Volume 20 reading and register changes prepared as `HQ-TX-0020` | Volume 20 integrated under `HQ-TX-0020`; its disposition is kept in the transaction partition |
+| HQ-INT-H026 | 2026-12-27 | Checkpoint 04 prepared as `HQ-CP-04` with gate row `HQ-GR-0006` | ACCEPTED; the frontier stays at HQ-COL-V20 |

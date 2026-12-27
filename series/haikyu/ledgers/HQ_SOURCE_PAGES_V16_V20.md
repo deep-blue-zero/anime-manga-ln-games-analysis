@@ -167,3 +167,7 @@ Witness HQ-WV-0020: identity VERIFIED, admission ADMITTED, SHA-256 `c155305a7e9b
 | HQ-PG-0277 | i0196–i0197 | Book body | NO_MATERIAL_ADDITION | Paratext |
 
 The profile, the sketches and the extras are editorial paratext or comic supplements and carry no claim. No duplicate, exclusion or unreadable page, and no legibility debt. HQ-SG-002 is unchanged: i0002 and i0193 repeat the statement on colouring and name no page.
+
+## Checkpoint 04
+
+Checkpoint 04 reopened 188 images as 94 composites: 166 images of the block and 22 of V09, V10, V13 and V15. By volume V16 5, V17 11, V18 18, V19 19 and V20 30 composites; V09 2, V10 3, V13 3 and V15 3; the list is in [section 1](../checkpoints/HQ_CP04.md#1-receipt). Page mapping, component classes and legibility: scoped no change. Status: ACCEPTED.

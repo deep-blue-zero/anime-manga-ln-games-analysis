@@ -240,3 +240,55 @@ All other outcomes are unchanged. For Sugawara, QUALIFIED_PENDING, this volume h
 | HQ-DEP-0010 | HQ-C-0008.v8, HQ-C-0010.v11, HQ-C-0012.v12, HQ-C-0014.v13, HQ-C-0018.v8, HQ-C-0035.v9, HQ-C-0040.v9, HQ-C-0045.v3, HQ-C-0047.v6, HQ-C-0056.v3, HQ-C-0058.v1 | Portraits of Hinata, Kageyama, Sugawara, Azumane, Sawamura, Yamaguchi, Tsukishima, Ennoshita, Akiteru, Nakashima, Ukai and Oikawa; relationship study HQ-RG-0067; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
 
 HQ-DEP-0009 is RESOLVED_WITH_ROUTE to HQ-DEP-0010: its trigger is met by HQ-C-0010.v11 and HQ-C-0014.v13, and no portrait or study had been written from the old versions.
+
+## Checkpoint 04
+
+Arguments are in [checkpoint 04](../checkpoints/HQ_CP04.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+| ID | Tranche | Date | Disposition |
+|---|---|---|---|
+| HQ-CP-04 | HQ-COL-V16 to HQ-COL-V20, with the state of checkpoints 01 to 03 | 2026-12-27 | ACCEPTED |
+
+### Record of checkpoint 04
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; five-volume cadence under `HQ-GR-0002` |
+| Inputs | Five readings, six partitions, six root registers and checkpoint 03 in the state accepted under `HQ-TX-0020`; paths, versions and digests in [section 1](../checkpoints/HQ_CP04.md#1-receipt). Authority: accepted files of generation HQ-INITIAL |
+| Frozen states | The digests in section 1 fix the individual, collective, relationship, knowledge and visual states at the end of V20. Later rows do not alter the rows under the volume headings |
+| Claims and forecasts | Twenty-two live claims judged: eleven revised, one downgraded, one merged, one closed, eight preserved, four of these as dormant; none new. Sixteen live after the checkpoint. Twenty-five forecasts closed, none open or added |
+| Reconciliation report | [HQ_CP04](../checkpoints/HQ_CP04.md); page returns: 94 composites, 188 images, 166 of them in the block |
+| Contradictions | No plain slip found in a reading; six statements of registers and claims qualified (HQ-R-0283 to HQ-R-0288), among them a test that had been met in its own volume (HQ-C-0014) and a count that lacked a case (HQ-C-0059); the conflict of printed dates stays open (HQ-T-0036, HQ-T-0042, HQ-T-0060) |
+| Register compaction | Root registers of claims, characters, action, form and sources brought to version 1.5, the first three with shorter current views. Replaced wordings are kept word for word in the claim, character and action partitions under “Moved out of the root view” (HQ-R-0304) |
+| Role gaps | Four subjects raised (HQ-RG-0078, 0079, 0082, 0083); five rows of DEFERRED_EVIDENCE revised or new (HQ-RG-0080, 0081, 0084 to 0086); the specialist question and the relationship study stay earned (HQ-RG-0087, HQ-RG-0088), both to be commissioned after the main corpus is closed and frozen |
+| Participants | One author in a separate context; an independent reviewer. General prior familiarity in all contexts |
+| Remaining limits | 835 images of the block not reopened by the author; of V01 to V15 twenty-two images; HQ-D-0001 to 0003, 0005, 0006 and 0008 open |
+| Review | ACCEPTED |
+| Verdict received | ACCEPT_WITH_LISTED_FIXES, 2026-12-27: fifteen fixes in 79 edits, no second review required if they are entered as given. The reviewer upheld the structure, the central argument without its frequency, the merger of HQ-C-0032, the closing of HQ-C-0052, HQ-C-0010.v12, 0014.v14, 0045.v4, 0047.v7, 0056.v4 and 0058.v2, the six qualifications, and the outcomes for all subjects other than Kyōtani. The author reopened the pages behind the substantive fixes: V02 i0086–i0087, V07 i0028–i0029, V08 i0018–i0019, V09 i0184–i0187, V12 i0186–i0187, V15 i0134–i0135, V16 i0114–i0115, i0124–i0125, V18 i0142–i0145, V20 i0066–i0067, i0074–i0075, i0138–i0139. None contradicts the reviewer, and all 79 edits were applied as given: HQ-C-0048.v4 no longer says that calls generally hold; HQ-C-0033 becomes v2, since its test was met in its letter; two dormant claims are touched by V16; “more often” is withdrawn; Kyōtani stays in DEFERRED_EVIDENCE; Shirabu's thought at his dump is entered. On V12 i0186 Kyōtani says that he had thought the third-years retired; this is an expectation and not a reason for playing. Afterwards the author removed what remained of the withdrawn statements in HQ-G-0098, HQ-VX-0111, HQ-RG-0080, sections 6.2, 8.2 and 9 of the checkpoint and the questions of the claim register, extended HQ-E-0478, and gave locators for the second ball in the action register. These openings are not in the count of 94 composites |
+| Next operation | Independent review; the coordinator sets the disposition; then HQ-COL-V21 |
+
+### Character and specialist qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0078 | HQ-SUB-053 Ushijima (replaces HQ-RG-0077) | QUALIFIED_PENDING | Play over a whole match, frankness, home, father, the origin of a wish (V20 i0089–i0092), a new dislike put into words (V20 i0163–i0165) | Doubt; conduct when a match is over | End of the final |
+| HQ-RG-0079 | HQ-SUB-102 Tendō (replaces HQ-RG-0076) | QUALIFIED_PENDING | Childhood, middle school, terms with his coach (V20 i0141–i0145), talk in the canteen, an account of his own failure (V20 i0178) | Life outside volleyball; conduct after the match | End of the final |
+| HQ-RG-0080 | HQ-SUB-104 Shirabu (replaces HQ-RG-0075) | DEFERRED_EVIDENCE, near to a change | A choice against his own habit with its reasons (V19 i0060–i0077); a dump, a failed toss, a plan without Ushijima (V20 i0170) | Almost all personal evidence is one chapter, apart from the thought at his dump (V18 i0143–i0144); no talk with Ushijima about it; no ordinary scene of the present | End of the final |
+| HQ-RG-0081 | HQ-SUB-087 Kyōtani (replaces HQ-RG-0066) | DEFERRED_EVIDENCE, near to a change; sequence closed for the time being | Absence, return, use by others, a duel lost, a plea answered, a ball saved, two scenes in the town gymnasium, an older player's judgement (V12 to V17) | Why and for whom he plays; reasons in his own words; home | Reappearance, or the final census |
+| HQ-RG-0082 | HQ-SUB-107 Tashiro (replaces HQ-RG-0071) | QUALIFIED_PENDING, short closed sequence | Demand, doubt, joy at a dispute, defeat and farewell (V17 i0087–i0105); his words act two years later | Known through Sawamura's memory; the present | Final census |
+| HQ-RG-0083 | HQ-SUB-030 Nishinoya (replaces HQ-RG-0013) | QUALIFIED_PENDING | A refusal with reasons and a return, V03; practice as a setter and an error that he will not have excused, V11; request, claim and failure against Ushijima, V17 to V20; neighbourhood and school corridor | Home; fear; why he is a libero | A failure that he answers for |
+| HQ-RG-0084 | HQ-SUB-007 Tanaka (replaces HQ-RG-0005) | DEFERRED_EVIDENCE, near to a change | Steady conduct in many settings, help to juniors | A thought about his own place | A sustained scene of his own |
+| HQ-RG-0085 | HQ-SUB-113 Washijō | DEFERRED_EVIDENCE, new | A doctrine and its reason, a rival, judgements on two setters, terms with Tendō (V18 to V20) | A failure of his own; any scene without the team | End of the final |
+| HQ-RG-0086 | HQ-SUB-103 Goshiki, 101 Ōhira, 105 Kawanishi, 114 Semi, 048 Narita | DEFERRED_EVIDENCE, first row of their own (Narita taken out of HQ-RG-0027) | One function or one trait each | Aims, history, an ordinary scene | A sustained scene, or the final census |
+| HQ-RG-0087 | Specialist question: what a call does within a rally, and how a setter is read (replaces HQ-RG-0048) | EARNED; by decision of the coordinator commissioned after the main corpus is closed and frozen | A typology to test: calls that stand alone, clash, are missing, or judge the ball (HQ-C-0048.v4); signals that time a common action; announcements to the opponent; Tendō's inferences about Sugawara | Who hears what is often not shown; working calls and silence have not been collected completely | Reassessed at each checkpoint, next at checkpoint 05 |
+| HQ-RG-0088 | Relationship study: Hinata and Kageyama, partner or instrument (replaces HQ-RG-0067) | EARNED; commissioned at the same time and for the same reason | V16 i0142–i0151; V17 i0054–i0062, i0084; V18 i0154–i0155; V20 i0045, i0064, i0159, i0184–i0186 | The quarrel undiscussed; a comparison with other setters and hitters is needed, since reserve is Kageyama's manner with everybody | Reassessed at each checkpoint, next at checkpoint 05 |
+
+Reviewed and unchanged. QUALIFIED_PENDING: HQ-RG-0001 Hinata, 0002 Kageyama, 0028 Sugawara, 0029 Azumane, 0030 Sawamura, 0031 Ikejiri, 0033 Oikawa, 0036 Yachi, 0040 Tsukishima, 0045 Yamaguchi, 0046 Ukai Keishin, 0063 Ennoshita, 0064 Akiteru, 0065 Nakashima, 0069 Iwaizumi. DEFERRED_EVIDENCE and near to a change: 0047 Takeda, 0051 Bokuto with Akaashi, 0068 Yahaba, and Misaki within 0056. DEFERRED_EVIDENCE: 0008, 0010, 0016 to 0023, 0025 to 0027, 0035, 0037, 0039, 0044, 0055, 0056, 0061. No subject is in REASSESS_AFTER_REVISION. No portrait or model is written.
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0011 | HQ-C-0008.v8, HQ-C-0010.v12, HQ-C-0012.v12, HQ-C-0014.v14, HQ-C-0018.v8, HQ-C-0035.v10, HQ-C-0040.v10, HQ-C-0045.v4, HQ-C-0047.v7, HQ-C-0048.v4, HQ-C-0056.v4, HQ-C-0058.v2, HQ-C-0059.v2 | Portraits of the QUALIFIED_PENDING subjects; specialist question HQ-RG-0087; relationship study HQ-RG-0088; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
+
+HQ-DEP-0001 stands in two partitions as one record in two states; the later, RESOLVED_WITH_ROUTE to HQ-DEP-0002 (V06–V10), governs. HQ-DEP-0010 is RESOLVED_WITH_ROUTE to HQ-DEP-0011: its trigger is met by the new versions of this checkpoint, and no portrait or study had been written from the old ones.
