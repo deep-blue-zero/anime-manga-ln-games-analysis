@@ -312,15 +312,20 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `wang-nuonuo-e13-review-and-specialist-11`: ANIME EPISODE TBHX-S01E13, TBHX-S01E16; continuity `to-be-hero-x-animated-series`
   - `wang-nuonuo-episode-sections`: ANIME EPISODE TBHX-S01E13, TBHX-S01E14, TBHX-S01E16, TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `wang-nuonuo-specialist-10`: ANIME EPISODE TBHX-S01E14, TBHX-S01E19; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
+  - [`tbhx-e13-av-rl5` — E13-E14 direct review RL5: who helps whom](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md#rl5--who-helps-whom-e13)
+  - [`tbhx-e13-av-rl8` — E13-E14 direct review RL8: the distance across a table](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md#rl8--the-distance-across-a-table-e13)
+  - [`tbhx-e13-av-rl9` — E13-E14 direct review RL9: learning a line](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md#rl9--learning-a-line-e13)
   - [`tbhx-e13-first-impression` — E13 deep reading §16: first impression and résumé](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E13_DEEP_READING.md#16-wang-nuonuo-when-first-impression-replaces-the-r%C3%A9sum%C3%A9)
   - [`tbhx-e14-solidarity-and-misidentification` — E14 deep reading §5: solidarity and misidentification](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E14_DEEP_READING.md#5-wang-nuonuo-solidarity-does-not-confer-epistemic-immunity)
   - [`tbhx-e16-false-fact-true-absence` — E16 deep reading §6: false fact, true absence](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E16_DEEP_READING.md#6-nuonuo-false-fact-true-absence)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R3, R5, R15](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
   - [`tbhx-e19-exclusion-into-recognition` — E19 deep reading §10: exclusion into recognition](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E19_DEEP_READING.md#10-nuonuo-converts-exclusion-into-recognition)
   - [`tbhx-spec10-father-and-friend` — Specialist 10 §9: what Nuonuo tells a father and a friend](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md#9-what-nuonuo-tells-a-father-and-what-she-tells-a-friend)
+  - [`tbhx-spec11-absent-father` — Specialist 11 §13: the absent and living father](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md#13-nuonuo-the-truth-of-an-absent-father-can-coexist-with-the-fact-of-a-living-one)
 
 <a id="x"></a>
 
