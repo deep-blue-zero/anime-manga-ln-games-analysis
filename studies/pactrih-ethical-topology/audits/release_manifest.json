@@ -147,8 +147,8 @@
       "sha256": "256fb6f5515636d642f17513a1776d6b03fa95537fa346c015878cc27a6ea509"
     },
     "scripts/check_atlas_browser.js": {
-      "bytes": 12996,
-      "sha256": "2b2a1a44d099ff1068239da939af980570bc9e44a8997b76d6dfefcae4fcb182"
+      "bytes": 13179,
+      "sha256": "5de8704f4a42fc1c0c3c1d2b61eea43bce700722de34cd42d59d7c4465a804ee"
     },
     "scripts/publish_release.py": {
       "bytes": 14462,
