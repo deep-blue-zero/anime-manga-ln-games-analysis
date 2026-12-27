@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 10
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register, direct Mandarin WEB E13 and E14 checks in TBHX-AV-E13-001; E20 full-motion audit including Luo Li/Original Nice and Luo Tong sacrifice/rage sequences
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register, direct Mandarin WEB E13 and E14 checks in TBHX-AV-E13-001; E20 full-motion audit including Luo Li/Original Nice and Luo Tong sacrifice/rage sequences, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH07
@@ -69,14 +69,16 @@ primary_episode_artifacts:
 - TBHX_V2_E20_DEEP_READING.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-27
+revision: AV-2026-12-27F
 ---
 
 # Luo Li: Cuteness, Technology, Grief, and Self-Authorship
@@ -566,6 +568,8 @@ Luo Tong supplies an explanation that fits much of what we've just seen. One can
 
 The strongest reading connects the find, the two local exceptions and the account of alien matter. Keep the joints visible. There's no assay tying that strip to the pictured ship, uninterrupted view of installation or test on the same subject with and without the equipment. The later encounter with Nice supplies another case with its own limits (§23).
 
+The renewed report in E18 W610–665 contains a proposal, a question and permission to investigate. Luo Tong has a discovery to his credit. It is remarkably hard to recover Luo Li’s or Nuonuo’s contribution from what he says there ([J13](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md)).
+
 This distinction matters philosophically.
 
 If the thesis were simply “science defeats belief,” Luo Li could be turned into an emblem of rational modernity standing outside everyone else’s social ontology. The source is more interesting. Her technology is itself social:
@@ -667,6 +671,8 @@ Wang Yi’s initial analytical temptation is to classify the new friend as a cau
 
 Luo Li is therefore an unintentional educator of Ghostblade. She does not teach him through a lecture. Her friendship exists as evidence that paternal knowledge cannot be restored simply by collecting data about the child he remembers.
 
+Look at the changes of scale in Wang Yi’s evidence. Two projections in view for barely half a second. A cry repeated in his own voice. A whole crime supplied in time for him to act. Then the suit opens and Luo Li can shout him down. On the board he can write `坏` (“bad”) next to her photograph. At camp her arm is around the shoulders of the daughter he has been trying so hard to understand (E15 W899–988, W1129–1133, E16 W1368–1372, [G9–10, G21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md)).
+
 The formal opposition makes this especially sharp.
 
 ### Ghostblade
@@ -698,18 +704,17 @@ Neither method is pure. Luo Li can misidentify him. Ghostblade’s observation s
 
 > **knowledge gathered without answerability cannot substitute for relationship.**
 
+At camp Luo Li is right to take the following and the calls seriously, right to distrust what she cannot place and in no position to sort out Wang Yi's motives from a nod. Hear the exultant `你看我没瞎说吧` (“See? I wasn’t making it up”) twice. The second edit shows what her vindication does to Little Johnny, who is busily construing the very same evidence as a love story (E16 W549.875, E18 W1138.833–1139.417, G15, J16).
+
 ---
 
 ## 17. E16: family absence cannot be repaired by concentrated attention
 
 The E16 dinner is one of the best scenes for understanding the father-daughter layer because it places several unlike family histories in the same room without declaring them equivalent.
 
-Luo Li accuses Luo Tong of interfering in many matters while failing to know what actually matters to her. Even Da Xiong knows some ordinary preferences better.
+Luo Li accuses Luo Tong of interfering in many matters while failing to know what actually matters to her. Even Da Xiong knows her taste in food better. The comparison is Luo Li's, made across the table from Nuonuo (W812–822, Chinese 158, G16).
 
-Little Johnny then states the practical rule:
-
-> children require time and guidance from childhood;
-> last-minute concentrated instruction cannot replace that time.
+Little Johnny, feeding his son, makes the case for time. No crash course can make up for years without guidance.
 
 The line applies to both Luo Tong and Wang Yi.
 
@@ -732,6 +737,8 @@ It is an adult allocation problem:
 Luo Li’s arc never supplies an easy numeric answer.
 
 It does insist that noble purpose does not make the relational cost unreal.
+
+At E16 W957–964 it is Luo Li envying Little Johnny. He got to be himself and to be a hero so young. He objects, with ample cause as the return to the exchange in his story reveals. Nuonuo's questions about her father came earlier. The lamp changes later still. These are good grounds for separating the grievances even when there is reason to think the crying has become infectious (G17, E18 W1290–1298, J17).
 
 ---
 

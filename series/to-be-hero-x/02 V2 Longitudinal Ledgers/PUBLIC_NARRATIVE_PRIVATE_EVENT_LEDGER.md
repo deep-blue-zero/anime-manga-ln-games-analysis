@@ -4,8 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-27
+revision: AV-2026-12-27F
 ---
 
 # Public Narrative / Private Event Ledger
@@ -768,6 +768,15 @@ Apply [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence
 - **PN-E13-07 and PN-E14-01–02.** Fifteen years back to the ascent. No length of absence established. E14 W363.375 supports Zac on the record, with no number of days. E13 gives us an unanswered demand to speak and laughter in a lobby. E14 gives us an unknown number, the attempted hang-up and a blast. Shindig's much later protest that she started it concerns the present encounter. Good reasons to doubt Nuonuo's attribution independent of his protest (RL10–16, 20).
 - **PN-E14-03–05.** The hero claim comes from a friend who helped win the fight. Distinguish her professional verdict, the warning already in the sound and her qualified claim about what would have happened without Luo Li (RL22–25). Revise the scope of suppression. Zac asks permission to post. Yan Mo cuts him off. Unknown fate of post. No general order established. FOMO's first phase is Zac's retrospective construction, qualified even as he makes it (RL13, RL18).
 
+### AV-2026-12-27F · How much can you tell from a clip?
+
+Apply [G1–23](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J1–19](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) to PN-E15 through PN-E18.
+
+- **E15.** Watch Wang Yi eat, describe him in public and he has the beginning of a career. His account distinguishes the strangers with phones, his uncle, Shang De of MG and the people who want killings done. His file on A-Sheng names the man and alleges disclosure. Refusing inquiry can leave one quite well supplied with reasons. No evidence of the truth of the charge. The reported absence of results is a different matter (G3–5, J14).
+- **E14–16.** Nuonuo can apparently place the masked hero in MG (E14 W1199–1212, RL25). She has had much less opportunity to recognize a father. Giving a nod can reinforce an accusation. The most informative thing he gives her falls out of the clothes he put around her. Keep the response at camp separate from the account of marriage that Zhang Lan is prepared to change. The E15 alley glimpse favours the rabbit suit. Leave NM-052 open (G8–11, G15–21, J16).
+- **E17.** An adult judgment reported by children comes before the sight of teeth and claws. They have already raised a stick. Public praise for Vortex as rescuer is earned. It will not settle his part in a death. Little Johnny has seen a visitor and learned about two heroes from a comic. The audience has seen the killing. The public will be given yet another view (J2–3, J5–8).
+- **E18.** The inset shows Big Johnny shrinking and Little Johnny approaching. The voice of a parent and the earlier lesson in grief are unavailable there. Follow the report of subdual through talk of taming to the prospect of training a summoner. Now compare the earlier intention to train **the animal** to be a hero. Little Johnny can want a career for both of them and still object to delivering smiles on demand (J5, J10–12, J18).
+
 ### Current source qualification — E24 public replacement account
 
 Post-freeze qualification (2026-10-25; [SUB-08](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-08)): the FOCUS post during the live tournament presentation reports that **Nice replaces tenth-ranked E-Soul** and that **Treeman arranged Nice and Lin Ling's dual entry**. The rank glyph `第十` is legible in the retained full-resolution screenshot at **WEB 00:22:26.417** (supplied window mapping: nominal WEB 22:26). Preserve the reporting channel: the post describes a public eligibility/management account, while its explanation of Nice's apparent return invokes experts and **`可能` / possible Fear involvement**. That speculation is not an established private mechanism. The already supported separate presentations of Nice and Lin remain distinct from unresolved continuous Original Nice personhood or literal resurrection. Full current roster/order remains open under `E24-D02`; later promotional voting graphics do not supply a tournament-result table. This adds the source-qualified account to `P2-PN-05`'s E24 cases and `P2-PN-08`'s media distinction while preserving every prospective entry.
@@ -856,8 +865,8 @@ No ethical theory of narrative in *TBHX* can rely on factual accuracy alone.
 | **Lucky Cyan crash myth** | survivor's luck paid by others' misfortune | disaster already underway; passengers urge her to live | rumor produces Fear-confirming harms; recorder reverses Trust | factual fragments become false through causal overconnection |
 | **Queen/Bowa** | genius wave, self-made rival, conspiracy | symbolic precedent and individual effort both real; conspiracy unproven | competition and resentment intensify | causal credit is plural and politically contested |
 | **Glimmer/Ghostblade replay** | one dangerous scientific incident | institutional and family perspectives reveal different causes/relations | same event supports incompatible roles | narrative perspective is itself causal evidence |
-| **A-Sheng/Big Johnny** | unethical creator and artificial monster | rescue, adoption, chosen family, hidden investigation | assassination becomes cleanup | threat narrative removes kinship and authorizes death |
-| **Little Johnny mascot** | smiling hope-delivery hero pair | grief practice, dead original telos, platform labor | visibility protects body and captures career | public story changes protection geometry |
+| **A-Sheng/Big Johnny** | unethical creator and artificial monster | rescue, adoption, chosen family, hidden investigation | contrast the E15 charge of disclosure (G5) with the subsequent case for eliminating the survivors | threat narrative removes kinship and authorizes death |
+| **Little Johnny mascot** | a duo bringing hope through smiles | grief practice, loss of the chance to question Vortex, platform labor | visibility protects body and captures career | public recognition changes who can protect the pair |
 | **Original Nice perfection** | ideal polished hero | genuine Smile faith + Fear engineering + revenge program | public trust becomes legal/economic collateral; self collapses | authentic aspiration and manufactured persona coexist |
 | **Smile as monster** | Liang fights a monstrous attacker | Nice injects Liang; Liang redirects Fear; Smile is corrupted | Liang becomes apparent hero; Nice appears aggressor | locally accurate images compose causally false moral story |
 | **A-Hu hero** | singular hero acted alone | X, Xinya, neighborhood, media and A-Hu all causal | public Trust creates rank-eight hero | incomplete story is protective and metaphysically productive |
