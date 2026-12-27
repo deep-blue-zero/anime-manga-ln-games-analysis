@@ -2,7 +2,7 @@
 series: redo-of-healer
 artifact_id: RH3_MAP
 artifact_type: current_state_and_corpus_map
-version: "1.1"
+version: "1.2"
 authority_generation: V3
 scope: "Series navigation and V3 run state only"
 source_boundary: "Japanese light novels V01–V10, V10 promotional sample excluded"
@@ -29,15 +29,15 @@ project_initialization:
     - V3/ledger/REGISTER.md
     - V3/audit/ORIGINS.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: V02
+  next_permitted_operation: V03
 sequential_execution:
   run_id: RH3-JP-V01-V10
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V10
-  committed_high_water_mark: V01
-  next_candidate_operation: V02
+  committed_high_water_mark: V02
+  next_candidate_operation: V03
   confirmation_between_units: false
   run_state: active
 ---
@@ -54,7 +54,7 @@ Read the [method](V3/METHOD.md), [architecture](V3/ARCHITECTURE.md), [source loc
 
 `SEQUENTIAL_ANALYSIS_LOCK = OPEN`
 
-The verified reading frontier in this commit is V01. The next permitted operation is V02.
+The verified reading frontier in this commit is V02. The next permitted operation is V03.
 
 ## Accepted transactions
 
@@ -63,3 +63,4 @@ The numerical sequence below is the recovery route. Each record binds the readin
 | Unit | Full argument | Evidence | Reconciliation |
 |---|---|---|---|
 | [V01](V3/transactions/V01.md) | [Reading](V3/readings/RH_V01_DEEP_READING.md) | [Occurrences](V3/ledger/V01.tsv) · [State](V3/ledger/V01.md) | [Audit](V3/audit/V01.md) · [Checkpoint](V3/checkpoints/V01.md) |
+| [V02](V3/transactions/V02.md) | [Reading](V3/readings/RH_V02_DEEP_READING.md) | [Occurrences](V3/ledger/V02.tsv) · [State](V3/ledger/V02.md) | [Audit](V3/audit/V02.md) · [Checkpoint](V3/checkpoints/V02.md) |
