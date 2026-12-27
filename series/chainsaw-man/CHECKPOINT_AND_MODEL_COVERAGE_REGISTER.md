@@ -688,6 +688,16 @@ These entries correct the [V13 reading](readings/CM_JP_V13_READING.md), the `CM-
   3. **Cumulative Register, Monograph, & Model-Coverage Synchronization:** Verified **`376` active verified directed edges in `188` reciprocal row pairs** (not a count of distinct dyads), `108` active claim threads, `57` disputes (`100%` of restored Part 1 open limbs preserved), and `48` adjudicated (`32` confirmed [explicitly noting `CM-FC-0048` is confirmed on its `2/2` form limbs ONLY while its identity limb stays `OPEN` under `CM-D-0055`], `1` recurring, `15` partial) + `4` open `RETROSPECTIVE_CONSISTENCY_TEST` forecasts (`CM-FC-0047`'s extended `V13+` horizon preserved); added `CM-DEP-0033`–`0039`, `CM-RG-0027`–`0033` (`15` character monographs + `1` thematic study `QUALIFIED_PENDING`, ALL `NOT_YET_AUTHORED`, **`0` `studies/` files authored**), and `CM-MC-0015`–`0017` (`MITAKA_ASA`, `WAR_DEVIL_YORU`, `YUKO`; updated `CM-MC-0001, 0013` preserving `100%` of restored abstention bounds; explicitly deferred `NAYUTA`, `CM-S-0138`, `ISEUMI_HARUKA`, `CM-S-0144`; `C10 = NOT_ASSESSED`).
 - **Remaining Limits & Cadence:** `PRETRAINING_FAMILIARITY_QUARANTINED` governs all `41` freezes and `CM-FC-0001`–`0052`; `102` open non-blocking `CM-VD` + `1` closed (`CM-VD-0070`); `C10 = NOT_ASSESSED`, zero global capability grade. Next permitted operation: **`V14` (`CM-JP-V14` / `CM-WV-0014`)**, scheduling **`CM_CP07` at or before `V17`** under [CM_CP06.md §9.2](checkpoints/CM_CP06.md) `EARLY_TRIGGER_WATCH`.
 
+### Errata to `CM-CP-06` and the rows it updated (2026-12-27)
+
+These entries correct live rows changed with [CM_CP06](checkpoints/CM_CP06.md). The checkpoint keeps its accepted wording. The corrections rest on the committed records. No page was reinspected for them, and they use no new `CM-R` ID.
+
+| Record corrected | Correction | State |
+|---|---|---|
+| `CM-FC-0048` and `CM-D-0050` in the V12 section of the [claim ledger](EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md) | The checkpoint update replaced both V12 rows with copies of the V13 rows. That removed the forecast's frozen `CM-FREEZE-V12-EXIT` wording and the V12 state of the dispute. Both rows are restored exactly as accepted under `CM-TX-0012`. | RESTORED. The V13 rows still hold the current result: `CM-FC-0048` is confirmed on its form limbs only, and `CM-D-0050` is strongly supported with its limits open. |
+| `CM-D-0054` | The row said that the killing happens "while" Denji sleeps. The pages only place the two side by side, and CP06 §1.4 finds nothing printed that fixes the order. Read "juxtaposed with". | CORRECTED; timing and identity stay OPEN. |
+| `CM-SH-022` | The row counted `6` integrator pixel checks. CP06 §1.3 lists `9`: `V12 / i0120, i0121, i0126, i0134, i0153` and `V13 / i0150, i0151, (i0152, i0153), i0187`. | CORRECTED to `9`. |
+
 ## Cross-Artifact Dependencies (`CM-DEP`)
 
 | Dependency ID | Upstream | Downstream | Trigger | Owner / Review | Disposition |
