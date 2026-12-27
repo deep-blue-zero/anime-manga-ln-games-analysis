@@ -21,7 +21,7 @@ macrp_run:
     main_diagnostics: MACRP-T
   pass_state: active
   accepted_subjects: []
-  next_stage: seal independent probes and collect diagnostics
+  next_stage: collect independent R and bounded T findings
   project_root: series/oregairu
   canonical_entrypoint: series/oregairu/V2 Analysis/07 Archive and Manifests/OREGAIRU_V2_DRIVE_CORPUS_MAP.md
   run_record_path: series/oregairu/Extension 2026/Run.md
@@ -32,8 +32,8 @@ macrp_run:
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
   pull_request: 1114
-  last_audited_head: a4443d601952a1ee5674444a9ef3fa7ec648be60
-  last_verified_checkpoint: 68acf969170d9922d028e578e688c6a0c1b2b93c
+  last_audited_head: 68acf969170d9922d028e578e688c6a0c1b2b93c
+  last_verified_checkpoint: cddb6335db4dbadb22d14286ae85c9f67b0276b0
 ```
 
 ## Mandate, holds and eligibility
@@ -63,3 +63,18 @@ All scope items are REQUIRED. Freeze findings before reconciliation, map occurre
 ## Checkpoint history
 
 Configuration at `81c2f40c1208f0f443f71c82634c67d0bbd4d78b` reached [draft PR 1114](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1114) after integration at `a4443d601952a1ee5674444a9ef3fa7ec648be60` (GitHub audit 52024577118 passed). The E26, M26 and L26 retrospective findings and contribution inventory were committed at `68acf969170d9922d028e578e688c6a0c1b2b93c`. Their body text preserves the independent findings before disposition. Main later advanced through an unrelated series only. No diagnostic finding has yet revised a model. Probe design began in a detached context after configuration. The separate X26 reading record governs K01.
+
+### Main probe custody and audit intake · December 26
+
+GitHub audit 52025823467 passed all 609 tests at the E/M/L freeze. The P26 publication reviewer independently read the Phase 6 audit, Documents 13 and 14 and the reader guide, using the assigned baseline, chronology cues and main Japanese sample. [P26](P26.md) retains that participant's 25 findings before adjudication. Original body SHA-256 `bd0580eaa61b3ac88b1661b94b32e1bba68234e5bbef4b3a39effd816cf4637a` becomes `d7e085752c4965de92deab06d686a1090cf34ed140ce0182747c867a6bd89555` after LF normalization and removal of an empty final line. E, M, L and P are retrospective auditors. Their observations can prompt checks but do not fill the independent R/T assignments.
+
+A detached designer, also the main probe custodian, received only primary access, broad chronology and diagnostic boundaries, subject list, governing test excerpts and packet constraints. The designer has no revision role. Before any model revision the designer returned the following sealed SHA-256 values. A separate binary hash check confirmed all four without exposing the contents to the integrator. Custody uses role and file separation in a shared working plane. No operating-system denial of access is claimed. Recheck before release and disclose any break. Hold the contents until the tested drafts are frozen.
+
+| Object | Cases | SHA-256 |
+|---|---:|---|
+| Q | 44 | `5f736b8a9104ea284339ff9f9bc6076dd9001d2131ff98726f04f9624fc02a58` |
+| F | 6 | `b320ff890dc06b903651a67a71aa293935f24313ce0b4ef249ed94f438fc9105` |
+| R | 50 keyed | `d3572856fb45ff8f45122dd1703d52d179441c10288c7ffd2dcf4efaa9337875` |
+| Raw concatenation Q, F, R | 50 | `12fb884f388684a1f6017ca1309cf9dabf85bbfe9516cdb5e70c0af44607f348` |
+
+Specialists and reviewers must receive no test contents or principal diagnosis. Record exact inputs in each receipt. A further blind packet is due after the extension evidence reviews and before reconstruction against those lanes. The main comparison remains the frozen mainline alone. Each new decision on subject coverage requires matching coverage in testing before model acceptance.

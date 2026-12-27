@@ -21,7 +21,7 @@ next_artifact: OREGAIRU_V2_COMPLETION_AND_EXPANSION_STATUS.md
 
 The [release and edition register](../../Extension%202026/Admission.md) records the completed PR 195 receipt. Older release and acquisition notes below retain their dated scope. The original V2 analytical boundary and checkpoints remain fixed.
 
-**OR26** · MACRP-R and bounded MACRP-T · `pass_state: active`. The [run record](../../Extension%202026/Run.md) holds the assignments and acceptance conditions. The integrator owns this routing section and `series/oregairu/Extension 2026/`. Next seal probes and collect independent diagnostics. No successor is current.
+**OR26** · MACRP-R and bounded MACRP-T · `pass_state: active`. The [run record](../../Extension%202026/Run.md) holds the assignments and acceptance conditions. The integrator owns this routing section and `series/oregairu/Extension 2026/`. Next collect independent R/T findings. No successor is current.
 
 **X26** is the separately authorized sequential extension under the existing V2 analytical method 2.1 and synthesis architecture 2.3 with the [extension amendment](../../Extension%202026/Method.md) and [state index](../../Extension%202026/State.md). Its scope is K01–03, A01–04 and the anniversary mook T only. All new continuity decisions remain confined to the corresponding lane.
 
