@@ -882,11 +882,13 @@ These entries correct [CM_CP09](checkpoints/CM_CP09.md) and the live rows change
 
 ### Errata to `CM-TX-0017` and the V17 records (2026-12-27)
 
-This entry corrects the [V17 reading](readings/CM_JP_V17_READING.md) and the ledger rows that repeat it. The reading and the frozen forecasts keep their accepted wording. The correction is arithmetic from the committed component map. No page was reinspected for it, and it uses no new `CM-R` ID.
+These entries correct the [V17 reading](readings/CM_JP_V17_READING.md) and the ledger rows that repeat it. The reading and the frozen forecasts keep their accepted wording. The corrections rest on the committed records. No page was reinspected for them, and they use no new `CM-R` ID.
 
 | Record corrected | Correction | State |
 |---|---|---|
 | Length of Denji's abstention from transformation, given as "`308` consecutive story pages (`V16 i0007`–`V17 i0138`)": V17 reading §3.2; `CM-R-0180`, `CM-C-0139.v1`, `CM-A-0200` | The span holds `300` story pages: all `170` in `V16`, plus `130` in `V17` (`i0007`–`i0021`, `i0023`–`i0107` and `i0109`–`i0138`, per `CM-COMP-0100`). `308` matches `170 + 138`, which counts the `6` front apparatus leaves and the white Pochita dividers `i0022` and `i0108` as story pages. The break on `i0139` and both readings of it are unaffected. | CORRECTED in the live rows |
+| Total of relationship edges, given as "`530` active verified directed edges": V17 reading §6, `CM-TX-0017`, `CM-INT` and `CM-ST` history rows, the `V17` map row; likewise the earlier totals, such as `486` | The number is a correct count of active rows: `532` rows less the two retracted. It does not mean that each direction has its own evidence. `CM-REL-0455` is kept only as the paired row for `CM-REL-0456` and shows no conduct by Nayuta. | QUALIFIED in the current-state summaries; no row is removed. Read the history rows and frozen files with this limit. |
+| War's fear-scaling as "direct empirical proof" or "empirically verified": V17 reading §7.1; `CM-C-0143.v1`, `CM-C-0009.v16` | The pages cited show the touchless Room 606 weapon and Yoru's new speed. That rising global fear caused them is a strong inference from the Church's plan and the sequence of events, not something the pages show directly. | QUALIFIED in the live rows; the observed feats and the `CM_CP10` trigger stand. |
 
 ## Cross-Artifact Dependencies (`CM-DEP`)
 
