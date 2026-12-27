@@ -53,6 +53,47 @@ Reviewed analysis subjects in the `shuukura` namespace of the [Character Analysi
 - Reviewed current evidence:
   - [`kss10-object-perspective` — KSS-10: territorial rivalry, care and reluctant accommodation](../../series/shuukura/03%20Web%20and%20Supplemental%20Readings/SHUUKURA_V2_KSS_10_DEEP_READING.md) — **active provisional authority**
 
+<a id="hazuki-sendai"></a>
+
+### Hazuki Sendai
+
+- Entity ID: `shuukura:hazuki-sendai`
+- Entity aliases:
+  - 仙台葉月 (ja, ORIGINAL_SCRIPT) — Reading せんだいはづき printed in the source profile paratext, recorded in the V01, V06, V09 and V10 readings.
+  - Sendai Hazuki (ja-latn, TRANSLITERATION) — Japanese name order; project transliteration of the printed reading, no publisher romanization recorded.
+
+#### Subject: Original Japanese light-novel continuity
+
+- Analysis subject ID: `shuukura:hazuki-sendai@original-light-novel`
+- Series: `shuukura`
+- Continuity: `original-light-novel`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `ln01`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 01.; continuity `original-light-novel`
+  - `ln02`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 02.; continuity `original-light-novel`
+  - `ln03`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 03.; continuity `original-light-novel`
+  - `ln04`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 04.; continuity `original-light-novel`
+  - `ln05`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 05.; continuity `original-light-novel`
+  - `ln06`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 06.; continuity `original-light-novel`
+  - `ln07`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 07.; continuity `original-light-novel`
+  - `ln08`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 08.; continuity `original-light-novel`
+  - `ln09`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 09.; continuity `original-light-novel`
+  - `ln10`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 10.; continuity `original-light-novel`
+- Reviewed current evidence:
+  - [`ln01-deep-reading` — LN-JP-V01: movement from permitting commands to soliciting and initiating acts, with a withheld liking](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V01_DEEP_READING.md) — **active provisional authority**
+  - [`ln02-deep-reading` — LN-JP-V02: failed attempts to restore normality and money kept as a reason to come](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V02_DEEP_READING.md) — **active provisional authority**
+  - [`ln03-deep-reading` — LN-JP-V03: need for Miyagi's company in illness, care that turns into pressure, and plans to leave](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V03_DEEP_READING.md) — **active provisional authority**
+  - [`ln04-deep-reading` — LN-JP-V04: bargains, overridden limits and housing arranged before a constrained choice](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V04_DEEP_READING.md) — **active provisional authority**
+  - [`ln05-deep-reading` — LN-JP-V05: earnings and independence, with respected and breached limits](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V05_DEEP_READING.md) — **active provisional authority**
+  - [`ln06-deep-reading` — LN-JP-V06: private recognition of love, withheld, with failures to respect refusals](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V06_DEEP_READING.md) — **active provisional authority**
+  - [`ln07-deep-reading` — LN-JP-V07: independent work and a future after graduation despite Miyagi's veto](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V07_DEEP_READING.md) — **active provisional authority**
+  - [`ln08-deep-reading` — LN-JP-V08: welcome of being claimed, misreading of Miyagi and a breached photo-permission rule](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V08_DEEP_READING.md) — **active provisional authority**
+  - [`ln09-deep-reading` — LN-JP-V09: sincere and partly concealed wants, family history and overridden limits](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V09_DEEP_READING.md) — **active provisional authority**
+  - [`ln10-deep-reading` — LN-JP-V10: voiced desire and preferences, hidden motives and knowingly overridden refusals](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V10_DEEP_READING.md) — **active provisional authority**
+
 <a id="maika-utsunomiya"></a>
 
 ### Maika Utsunomiya
@@ -124,3 +165,44 @@ Reviewed analysis subjects in the `shuukura` namespace of the [Character Analysi
   - `kss09`: LIGHT_NOVEL OTHER: Author-released supplemental story KSS-09, カモノハシの苦悩: the nameless platypus tissue cover narrates rivalry with three cat-shaped chopstick rests, receives Sendai’s care, carries the cats and exchanges greetings. The household frame follows the cat gift, but the exact evening and year are unestablished. Novel purchase, transfer and gift comparisons are context, not continuous novel coverage. Other supplements are outside this coverage.; continuity `original-light-novel`
 - Reviewed current evidence:
   - [`kss09-object-perspective` — KSS-09: affection claims, recognition, material limits and qualified coexistence](../../series/shuukura/03%20Web%20and%20Supplemental%20Readings/SHUUKURA_V2_KSS_09_DEEP_READING.md) — **active provisional authority**
+
+<a id="shiori-miyagi"></a>
+
+### Shiori Miyagi
+
+- Entity ID: `shuukura:shiori-miyagi`
+- Entity aliases:
+  - 宮城志緒理 (ja, ORIGINAL_SCRIPT) — Reading みやぎしおり printed in the source profile paratext, recorded in the V01, V06, V09 and V10 readings.
+  - Miyagi Shiori (ja-latn, TRANSLITERATION) — Japanese name order; project transliteration of the printed reading, no publisher romanization recorded.
+
+#### Subject: Original Japanese light-novel continuity
+
+- Analysis subject ID: `shuukura:shiori-miyagi@original-light-novel`
+- Series: `shuukura`
+- Continuity: `original-light-novel`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `ln01`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 01.; continuity `original-light-novel`
+  - `ln02`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 02.; continuity `original-light-novel`
+  - `ln03`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 03.; continuity `original-light-novel`
+  - `ln04`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 04.; continuity `original-light-novel`
+  - `ln05`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 05.; continuity `original-light-novel`
+  - `ln06`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 06.; continuity `original-light-novel`
+  - `ln07`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 07.; continuity `original-light-novel`
+  - `ln08`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 08.; continuity `original-light-novel`
+  - `ln09`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 09.; continuity `original-light-novel`
+  - `ln10`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 10.; continuity `original-light-novel`
+- Reviewed current evidence:
+  - [`ln01-deep-reading` — LN-JP-V01: payment and command inside her room, with care, fear of losing visits and ignored refusals](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V01_DEEP_READING.md) — **active provisional authority**
+  - [`ln02-deep-reading` — LN-JP-V02: the fee as a route to continued meetings, a search for Sendai's own preference and overridden refusals](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V02_DEEP_READING.md) — **active provisional authority**
+  - [`ln03-deep-reading` — LN-JP-V03: the pendant as a wish to mark and keep Sendai before the deadline, mixed with care](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V03_DEEP_READING.md) — **active provisional authority**
+  - [`ln04-deep-reading` — LN-JP-V04: mistrust and exam fear, the wish to end first and the chosen four-year roommate arrangement](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V04_DEEP_READING.md) — **active provisional authority**
+  - [`ln05-deep-reading` — LN-JP-V05: penalties and piercing as memory devices, jealousy of tutoring and withdrawal to Maika's](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V05_DEEP_READING.md) — **active provisional authority**
+  - [`ln06-deep-reading` — LN-JP-V06: the return after three nights away and a growing wish for Sendai's company](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V06_DEEP_READING.md) — **active provisional authority**
+  - [`ln07-deep-reading` — LN-JP-V07: Sendai's first visit to her room, the birthday and a request for slower change](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V07_DEEP_READING.md) — **active provisional authority**
+  - [`ln08-deep-reading` — LN-JP-V08: possessiveness consciously named and then resisted](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V08_DEEP_READING.md) — **active provisional authority**
+  - [`ln09-deep-reading` — LN-JP-V09: a demand for an authentic Sendai that prescribes what the answer must be](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V09_DEEP_READING.md) — **active provisional authority**
+  - [`ln10-deep-reading` — LN-JP-V10: jealousy voiced, intimacy initiated, the refused date label and childhood waiting](../../series/shuukura/02%20Sequential%20Readings/SHUUKURA_V2_LN_V10_DEEP_READING.md) — **active provisional authority**

@@ -59,7 +59,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`shiboyugi`](characters/index/shiboyugi.md) | 13 |
 | [`shine-post`](characters/index/shine-post.md) | 13 |
 | [`shokugeki-no-soma`](characters/index/shokugeki-no-soma.md) | 17 |
-| [`shuukura`](characters/index/shuukura.md) | 5 |
+| [`shuukura`](characters/index/shuukura.md) | 7 |
 | [`silent-witch`](characters/index/silent-witch.md) | 19 |
 | [`solo-leveling`](characters/index/solo-leveling.md) | 5 |
 | [`sound-euphonium`](characters/index/sound-euphonium.md) | 5 |
@@ -353,6 +353,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hazuki Hana](characters/index/love-live-superstar.md#hazuki-hana) | Love Live! Superstar!! television anime | `love-live-superstar:hazuki-hana@television-anime` | 葉月花 |
 | [Hazuki Ren](characters/index/love-live-superstar.md#hazuki-ren) | Love Live! Superstar!! television anime | `love-live-superstar:hazuki-ren@television-anime` | 葉月恋 |
 | [Hazuki Ren's father](characters/index/love-live-superstar.md#ren-father) | Love Live! Superstar!! television anime | `love-live-superstar:ren-father@television-anime` | — |
+| [Hazuki Sendai](characters/index/shuukura.md#hazuki-sendai) | Original Japanese light-novel continuity | `shuukura:hazuki-sendai@original-light-novel` | 仙台葉月; Sendai Hazuki |
 | [Heanna Sumire](characters/index/love-live-superstar.md#heanna-sumire) | Love Live! Superstar!! television anime | `love-live-superstar:heanna-sumire@television-anime` | 平安名すみれ |
 | [Heidel](characters/index/konosuba.md#heidel) | Original light-novel continuity, scoped cohort monograph | `konosuba:heidel@original-light-novel` | — |
 | [Heinrich von Kümmel](characters/index/legend-of-the-galactic-heroes.md#heinrich-von-kummel) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:heinrich-von-kummel@original-novels` | — |
@@ -826,6 +827,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Shinomiya Kōjirō](characters/index/shokugeki-no-soma.md#shinomiya-kojiro) | Shokugeki no Soma manga | `shokugeki-no-soma:shinomiya-kojiro@manga` | — |
 | [Shinosawa Hiro](characters/index/the-idolmaster.md#shinosawa-hiro) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:shinosawa-hiro@mobile-game-phase-3-core` | 篠澤広 |
 | [Shinso Hitoshi](characters/index/my-hero-academia.md#shinso-hitoshi) | My Hero Academia manga | `my-hero-academia:shinso-hitoshi@manga` | — |
+| [Shiori Miyagi](characters/index/shuukura.md#shiori-miyagi) | Original Japanese light-novel continuity | `shuukura:shiori-miyagi@original-light-novel` | 宮城志緒理; Miyagi Shiori |
 | [Shiraishi Chisa](characters/index/idoly-pride.md#shiraishi-chisa) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:shiraishi-chisa@v2-cross-media` | — |
 | [Shiraishi Saki](characters/index/idoly-pride.md#shiraishi-saki) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:shiraishi-saki@v2-cross-media` | — |
 | [Shiraki Hime](characters/index/watayuri.md#shiraki-hime) | Japanese manga | `watayuri:shiraki-hime@manga` | — |
