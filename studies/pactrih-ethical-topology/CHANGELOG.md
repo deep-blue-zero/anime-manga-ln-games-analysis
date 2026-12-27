@@ -1,5 +1,13 @@
 # PACTRIH Study Changelog
 
+## 2026-12-27 — CSV v36 / Interactive Atlas v4
+
+- Publish Aki Hayakawa (Chainsaw Man manga, V01–V09) with P7 A5 C8 T4 R7 I4 H4.
+- Publish Onitsuka Tomari (Love Live! Superstar!! TV, S3E01–S3E12) with P7 A6 C6 T3 R6 I3 H2.
+- Publish Sakurakoji Kinako (Love Live! Superstar!! TV, S2E01–S3E12) with P8 A6 C7 T5 R5 I2 H1.
+- Publish Luo Li (To Be Hero X, Season 1, E13–E20) with P7 A6 C6 T6 R3 I2 H4.
+- Refit the PCA and Ward projection over 151 profiles. Among profiles already published, the cluster changes for 80 at k=8, 53 at k=10 and 35 at k=12.
+
 ## 2026-12-27 — Dataset v35 / Interactive Atlas v4
 
 - Publish Hazuki Ren (Love Live! Superstar!! TV, S1E01–S3E12) with P7 A6 C7 T7 R7 I3 H2.
