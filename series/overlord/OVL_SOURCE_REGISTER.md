@@ -3,14 +3,14 @@ title: "Overlord — Source register"
 artifact_id: OVL_SOURCE_REGISTER
 artifact_type: source_register
 series: overlord
-version: "1.26"
+version: "1.27"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: OVL-INITIAL
 authority_scope: "C1-verified witness bindings, component classification, exclusions and activation boundaries"
-source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01–V15 closed (OVL-TX-0001/OVL_CP01/OVL-REV-0003, OVL-TX-0002/OVL-REV-0004, OVL-TX-0003/OVL-REV-0005, OVL_CP02/OVL-REV-0006/OVL-REV-0007, OVL-TX-0004/OVL-REV-0008, OVL-TX-0005/OVL-REV-0009, OVL-TX-0006/OVL-REV-0010, OVL_CP03/OVL-REV-0011/OVL-REV-0012, OVL-TX-0007/OVL-REV-0013, OVL-TX-0008/OVL-REV-0014, OVL-REV-0015, OVL-TX-0009/OVL-REV-0016, OVL_CP04/OVL-REV-0017, OVL-TX-0010/OVL-REV-0018, OVL-TX-0011/OVL-REV-0019, OVL-TX-0012/OVL-REV-0020, OVL-TX-0013/OVL-REV-0021, OVL_CP05/OVL-REV-0022, OVL-TX-0014/OVL-REV-0023, OVL_CP06/OVL-REV-0024, OVL-TX-0015/OVL-REV-0025); V16 (OVL-JP-V16-W01, lower) authorized next"
+source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01–V16 closed (OVL-TX-0001/OVL_CP01/OVL-REV-0003, OVL-TX-0002/OVL-REV-0004, OVL-TX-0003/OVL-REV-0005, OVL_CP02/OVL-REV-0006/OVL-REV-0007, OVL-TX-0004/OVL-REV-0008, OVL-TX-0005/OVL-REV-0009, OVL-TX-0006/OVL-REV-0010, OVL_CP03/OVL-REV-0011/OVL-REV-0012, OVL-TX-0007/OVL-REV-0013, OVL-TX-0008/OVL-REV-0014, OVL-REV-0015, OVL-TX-0009/OVL-REV-0016, OVL_CP04/OVL-REV-0017, OVL-TX-0010/OVL-REV-0018, OVL-TX-0011/OVL-REV-0019, OVL-TX-0012/OVL-REV-0020, OVL-TX-0013/OVL-REV-0021, OVL_CP05/OVL-REV-0022, OVL-TX-0014/OVL-REV-0023, OVL_CP06/OVL-REV-0024, OVL-TX-0015/OVL-REV-0025, OVL-TX-0016/OVL-REV-0026); OVL_CP07 (V01–V16 terminal synthesis-handoff reconciliation) authorized next"
 canonical_home: series/overlord/OVL_SOURCE_REGISTER.md
 created: 2026-11-15
 last_updated: 2026-12-27
@@ -70,7 +70,7 @@ On 2026-12-26, deterministic container verification independently recomputed exa
 | `OVL-JP-V13-W01` | オーバーロード13　聖王国の聖騎士 ［下］ | 8,778,463 | `7f791e684a7db7fcc5dd46043840599565adc0ff51a4421998dd57ced75c06f6` | 40 / 36 | `2018-05-27` (`ver.005`); print `2018-04-27` 1st | `ADMITTED_CLOSED` (`OVL-TX-0013`, lower; closed after `V12`) |
 | `OVL-JP-V14-W01` | オーバーロード14　滅国の魔女 | 8,527,669 | `1354d1eebbbe2c7acd006575092b31f019032fb940cf00f6efd85d03fa1395d5` | 41 / 30 | `2020-04-12` (`ver.002`); print `2020-03-12` 1st | `ADMITTED_CLOSED` (`OVL-TX-0014`) |
 | `OVL-JP-V15-W01` | オーバーロード15　半森妖精の神人 ［上］ | 8,522,329 | `04b111709f6acedaa3ad74c6b7e10275b911421c077cd95f33aed95cd9905d69` | 30 / 22 | `2022-07-29` (`ver.002`); print `2022-06-30` 1st | `ADMITTED_CLOSED` (`OVL-TX-0015`, upper; closed before `V16`) |
-| `OVL-JP-V16-W01` | オーバーロード16　半森妖精の神人 ［下］ | 9,765,691 | `d0d2f987ff521f949ff761841511dad8045fb6448fc9ea7ea661d403d2c784b6` | 30 / 23 | `2022-08-31` (`ver.001`); print `2022-07-29` 1st | `VERIFIED_UNADMITTED` (lower; gated on `V15`) |
+| `OVL-JP-V16-W01` | オーバーロード16　半森妖精の神人 ［下］ | 9,765,691 | `d0d2f987ff521f949ff761841511dad8045fb6448fc9ea7ea661d403d2c784b6` | 30 / 23 | `2022-08-31` (`ver.001`); print `2022-07-29` 1st | `ADMITTED_CLOSED` (`OVL-TX-0016`, lower; closes authorized `V01`–`V16` corpus; `OVL_CP07` next) |
 
 **Deterministic locator and extraction contract:** Each admitted EPUB is extracted only when it becomes the active frontier unit, preserving exact UTF-8 base text without Unicode NFKC normalization, 1-based `<p>` ordinals (`P0001`..`Pnnnn`) per spine XHTML member, explicit `[ruby:BASE|RT]` markup (preventing collision with native prose `《...》` brackets), `[em-dot:...]` emphasis spans, and inline gaiji `<img class="gaiji">` `alt` text plus extracted gaiji glyph images for optional `STILL_IMAGE` verification. Public deterministic locators take the form `<SLOT>@sha256:<digest>::spine:Sxx::member:<epub-relative-path>::p:PPPP` (short human form `OVL Vnn Sxx Pnnnn`) and `<SLOT>::Sxx-Iyy` for still images. Narrative opening strings are stripped from per-volume structural spine maps for `V02`–`V16` to prevent pre-freeze disclosure.
 
@@ -279,3 +279,16 @@ KADOKAWA: [Japanese collected V01](https://www.kadokawa.co.jp/product/2012040005
 | `S20`–`S25` | Character profiles section (`キャラクター紹介`) | `POST_FREEZE_PARATEXT_ART` | `6` page images; strictly `PARATEXT_ONLY`, inspected post-prose freeze |
 | `S26`–`S27` | Custodian-cleared full dust-jacket wrap (`S26-I01`, `The world is all yours.`) & unfolded under-jacket black cover board (`S27-I01`) | `POST_FREEZE_PARATEXT_ART` | `2` cleared page images (zero `V16+` spoilers/ads); withheld until post-prose freeze |
 | `S28`–`S29` | Colophon (`奥付`, `18` `<p>`) & design/copyright colophon (`6` `<p>`, `4` non-empty; design `コードデザインスタジオ`) | `BIBLIOGRAPHIC_ONLY` | Edition provenance only (`ver.002`, `2022-06-30` 1st / `2022-07-29` digital, `©Kugane Maruyama 2022`) |
+
+**`OVL-JP-V16-W01` verified component partition (`30/30` spine members; `3,503/3,503` paragraphs round-trip verified; `23` spine image occurrences = `22` page images [`7` in-narrative (`5` standalone spine slots + `2` prose-embedded inline plates `S15-I01`, `S15-I02`) + `14` post-freeze + `1` excluded `BOOK☆WALKER`] + `1` high-resolution Custodian-verified inline gaiji [`!!!` triple exclamation mark in `tate-chū-yoko`, empty HTML `alt`, at `V16 S11 P0481`]; lower half unlocked strictly after `V15` / `OVL-REV-0025` closeout; screened by isolated `V16 Source Custodian` on 2026-12-27):**
+
+| Spine Range | Component | Class | Admission / Boundary |
+| --- | --- | --- | --- |
+| `S01`–`S04`, `S06` | Cover, `2` front color plates (`S02-I01`, `S03-I01`), title page (`OVERLORD [16] The half elf God-kin` (“Overlord [16]: The Half Elf God-Kin”)), illustrated ToC (`S06-I01`, exact 5-entry parity with `S07`, zero printed page numbers) | `POST_FREEZE_PARATEXT_ART` | `5` page images; withheld until post-prose exit freeze (`V16 S17 P0061`) |
+| `S05`, `S07`, `S30` | Caution notice (`4` `<p>`), XHTML text ToC (`10` `<p>`, `6` non-empty; `４章`, `５章`, `Epilogue`, `キャラクター紹介`, `あとがき`), `BOOK☆WALKER` end card | `EXCLUDED_APPARATUS` | `14` non-narrative `<p>` + `1` custodian-verified vendor logo (`S30-I01`); excluded from narrative |
+| `S08`–`S09`, `S12`–`S13`, `S15-I01`, `S15-I02`, `S16` | Ch. 4–5 paired openers (`2` pairs), `2` prose-embedded inline plates inside `S15` (`S15-I01` at `V16 S15 P0174`, `S15-I02` at `V16 S15 P0616`), and Epilogue opener (`S16-I01`) | `ADMITTED_NARRATIVE_ART` | `7` page images inspected strictly in reading order (`2` pre-midpoint `S08`–`S09`; `5` post-midpoint `S12`–`S13`, `S15-I01`, `S15-I02`, `S16`) |
+| `S10`–`S11`, `S14`–`S15`, `S17` | Main narrative prose (Ch. 4 `S10`/`S11` [`670`/`826`], Ch. 5 `S14`/`S15` [`939`/`945`], `Epilogue` `S17` [`61`]) | `ADMITTED_NARRATIVE_TEXT` | **`3,441` admitted narrative `<p>`** (`3,386` non-empty, `55` `<BLANK_SPACER>`), `450` rubies, `1` `[em-dot:...]` span (`V16 S15 P0461`), `0` `[em-sesame:...]` spans, `1` verified inline gaiji `!!!` (`V16 S11 P0481`) |
+| `S18`–`S23` | Character profiles section (`キャラクター紹介`) | `POST_FREEZE_PARATEXT_ART` | `6` page images; strictly `PARATEXT_ONLY`, inspected post-prose freeze |
+| `S24` | Creator afterword (`あとがき`, `24` `<p>`, `15` non-empty, `9` `<BLANK_SPACER>`) | `POST_FREEZE_PARATEXT_TEXT` | Strictly `CREATOR_COMMENTARY`, inspected post-prose freeze (`P0012`–`P0015` external-media notes & `P0017`–`P0018` non-plot `V17+` release-horizon remarks flagged for quarantine) |
+| `S25`–`S27` | Custodian-cleared `so-bin` postscript sketch (`Postscript by So-bin`, `S25-I01`), full dust-jacket wrap (`S26-I01`), & unfolded under-jacket black cover board (`S27-I01`) | `POST_FREEZE_PARATEXT_ART` | `3` cleared page images (zero `V17+` spoilers/ads); withheld until post-prose freeze |
+| `S28`–`S29` | Colophon (`奥付`, `18` `<p>`) & design/copyright colophon (`6` `<p>`, `4` non-empty; design `コードデザインスタジオ`) | `BIBLIOGRAPHIC_ONLY` | Edition provenance only (`ver.001`, `2022-07-29` 1st / `2022-08-31` digital, `©Kugane Maruyama 2022`) |
