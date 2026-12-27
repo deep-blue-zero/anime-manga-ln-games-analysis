@@ -279,3 +279,74 @@ HQ-G-0009 is updated: Ukai goes on as coach beyond the agreed date (i0185, i0191
 | HQ-CD-0019 | Why does Ukai go on coaching? | Nekomata's taunt; wish for a return match; Takeda's persistence recalled | First two shown, third suggested |
 
 HQ-CD-0002, HQ-CD-0005: scoped no change.
+
+## Volume 05
+
+Arguments are in the [volume reading](../readings/HQ_COL_V05_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V05 unless marked V01 to V04.
+
+### Action movements
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0048 | i0095–i0104 | Against Tokonami Kageyama uses Tanaka, then Sawamura puts up a high ball for Azumane, then Hinata scores with the ordinary quick | Three points by three hitters | The contact at i0099 is not drawn; Sawamura by pose, call and rings | 4.4 |
+| HQ-A-0049 | i0109–i0114 | Tokonami's time-out; the girls' match and theirs drawn as one rally; Ikejiri digs, number 9 sets, a teammate scores past Hinata | Point for Tokonami | Hitter probably the captain | 4.4 |
+| HQ-A-0050 | i0115–i0116 | Karasuno's anger at the lost point; last rally, two blockers go with Hinata, Sawamura hits | 25–12, 25–14 | None | 3.1, 4.4 |
+| HQ-A-0051 | i0135–i0138 | Sugawara bows to Hinata and Kageyama and asks them to open the ace's path | They answer with looks only | Azumane is not shown being told | 4.5 |
+| HQ-A-0052 | i0143–i0146 | Nishinoya's dive and promise to guard everybody's back | The team loosens; Ukai smiles | None | 4.5 |
+| HQ-A-0053 | i0152–i0155 | Ordinary quick to Hinata; Aone, shaken off, arrives; Hinata tips past his hand | 1–0 | None | 4.6 |
+| HQ-A-0054 | i0156–i0158 | Kageyama's serve goes to the libero; Nishinoya digs, Tanaka sets, Azumane's back-row hit blocked by three | 1–1; Azumane asks for the next ball | None | 4.6 |
+| HQ-A-0055 | i0159–i0160 | Tanaka blocked, but Aone touches the net; then Azumane hits off two blockers | 2–1, 3–1 | Sawamura as second touch probable | 4.6 |
+| HQ-A-0056 | i0161–i0163 | Hinata aims at a gap below Aone's arm; the arm closes it | 3–2 | None | 4.6 |
+| HQ-A-0057 | i0170–i0173, i0181–i0183, i0191 | Freak quick three times; Aone and Futakuchi on the floor at the first two, Aone's fingers on the ball at the third | Three points | None | 4.7, 4.8 |
+| HQ-A-0058 | i0175–i0176 | Tsukishima asks for a toss off the net and gets it | Point | None | 4.7 |
+| HQ-A-0059 | i0183–i0186 | Oiwake's time-out: mark number 10 himself when he may attack; serve boldly | The order loses its condition as it passes on | None | 4.7 |
+| HQ-A-0060 | i0192–i0193 | Delayed ordinary quick: Futakuchi and Aone jump while Hinata waits | Point | How the choice was shared before the toss | 4.8 |
+| HQ-A-0061 | i0195–i0196 | Hinata changes his approach; Aone jumps twice and blocks the ordinary quick | Point for Date | None | 4.8 |
+| HQ-A-0062 | i0198–i0204 | Serve breaks reception; Hinata blocked by three; Nishinoya saves; Hinata runs and calls again; Azumane hits from the back row | 19–15 | Whether Tanaka holds Moniwa; whether Azumane's missing call is intended | 4.8 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0021 | i0007–i0044 | From mid-May to the eve of 2 June: draw, two weeks before, one week before, last evening | Stated in part, high for the order |
+| HQ-T-0022 | i0044–i0207 | One day, 2 June: first round, girls' defeat, second round in progress | Stated |
+| HQ-T-0023 | i0010–i0011, i0165–i0166 | Two parts of the evening after the Nekoma matches, told later | High |
+| HQ-T-0024 | i0025, i0076–i0079 | Sawamura and Ikejiri at middle school, last match and promise | High |
+| HQ-T-0025 | i0183–i0190 | Scores between 8–6 and 16–13 not shown | Gap recorded |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0031 | Karasuno have a freak quick, an ordinary quick and a back-row attack | Aoba Jōsai; Date from i0172 to i0204 | — | i0082, i0136, i0207 |
+| HQ-K-0032 | The March defeat by Date was the cause of Azumane's absence | Kageyama by inference; Hinata from him | — | i0134 |
+| HQ-K-0033 | Sugawara asked for a path in front of the ace | Hinata, Kageyama | Azumane is not shown being told | i0137–i0139 |
+| HQ-K-0034 | Yamaguchi is learning a jump floater serve, and why | Shimada | Tsukishima, who has only an excuse; the team not shown | i0037–i0038 |
+| HQ-K-0035 | Michimiya cries when alone | Her teammates | Karasuno's boys not shown learning of it or of the defeat | i0119–i0120 |
+| HQ-K-0036 | Tokonami found that only Karasuno took them in earnest | Ikejiri | Karasuno | i0115–i0116 |
+| HQ-K-0037 | Kageyama's tosses once left his hitters behind | A member of Date's staff, who compares | — | i0179 |
+
+HQ-K-0026 is updated: Ukai and Kageyama name familiarity as the reason why the quick was stopped, and Hinata hears it (i0165–i0166). HQ-K-0028 stands: Hinata is not told how the Little Giant began.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0017 | Tournament | One defeat ends it; 23 of 55 teams leave after one round | Ukai; the bracket | i0011, i0128 |
+| HQ-G-0018 | Captains | Must not say before the team that it cannot win | Sawamura; Michimiya completes the sentence | i0029–i0030 |
+| HQ-G-0019 | Date Technical | Read block, hard first serve, points by blocking | Oiwake, Ukai, Sugawara | i0150, i0155, i0161–i0162 |
+| HQ-G-0020 | Libero | Encourages the court from behind as well as receiving | Ukai | i0146 |
+
+HQ-G-0016 is refined: the limit concerns another match, not another attempt within a match (i0110).
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0020 | Why is the freak quick absent from the first round? | Withheld by plan; the ordinary quick was being practised and sufficed | Open; plan at moderate confidence |
+| HQ-CD-0021 | Why does Azumane go on after the blocked ball? | Practice, Nishinoya's words, Kageyama's care for the toss, early stage of the set | Contributory, not ranked |
+| HQ-CD-0022 | Why does the freak quick pass the wall? | A blocker who waits for the toss is late | High |
+| HQ-CD-0023 | Why does the delayed quick score? | Date expect the fast one; the two attacks together | High |
+| HQ-CD-0024 | Why is there no block before Azumane at i0202–i0204? | Oiwake's order; Hinata's run and call; fatigue or lateness after the first block | Contributory; weight of the order moderate |
+
+HQ-CD-0002, HQ-CD-0005, HQ-CD-0014: scoped no change.

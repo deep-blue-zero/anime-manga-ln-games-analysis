@@ -321,3 +321,83 @@ Frozen on 2026-12-26 before any page of the volume and before its chapter titles
 | HQ-F-0013 | Nekoma's strength is receiving, so that Karasuno's attacks are returned | They lead or win by attack | Supported, i0060, i0083–i0084, i0161–i0167; blocking and tricks also score |
 | HQ-F-0014 | When the quick stops working, Hinata is not discouraged and has to change something that he does himself | Kageyama alone solves it by adjusting the toss | Supported, i0104–i0113; Kageyama's adjustment is needed as well |
 | HQ-F-0015 | The recognition of Kenma is comic, he already knew, and the tie stays friendly | Hostility or reproach | Supported, i0044–i0045, i0186–i0187 |
+
+## Volume 05
+
+Arguments are in the [volume reading](../readings/HQ_COL_V05_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V05 unless marked V01 to V04.
+
+Evidence rows were checked against the image on 2026-12-26 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0088 | i0115–i0116 | SELF_REPORT | Ikejiri: nobody pays attention to his team or is on guard against it; only Karasuno are in earnest | 3.1, 4.4 |
+| HQ-E-0089 | i0132–i0133 | SELF_REPORT | Kageyama: attention and caution bring out what Hinata can do; Ukai: the brighter he shines, the more the block is dazzled | 3.1, 4.5 |
+| HQ-E-0090 | i0095–i0104, i0108 | OBSERVATION | Three hitters, three points; ordinary quick scores; Aoba Jōsai's coaches note that the freak quick is not used | 4.4 |
+| HQ-E-0091 | i0136, i0149–i0150, i0165–i0166 | SELF_REPORT | “Trump card” not shown; Oiwake takes the ordinary quick for all; Ukai on familiarity and “where to use it” | 4.6 |
+| HQ-E-0092 | i0171–i0173, i0181–i0183, i0191 | OBSERVATION | Freak quick against a read block: twice untouched, then grazed | 4.7, 4.8 |
+| HQ-E-0093 | i0152–i0155, i0161–i0163, i0192–i0193, i0195–i0196 | OBSERVATION | Ordinary quick: scores past an arriving hand, is blocked, scores by delay, is blocked by a second jump | 4.6, 4.8 |
+| HQ-E-0094 | i0179 | INFERENCE by a character | A member of Date's staff compares Kageyama's middle-school tosses with those that number 10 hits | 4.7 |
+| HQ-E-0095 | i0036, i0175–i0176 | OBSERVATION | Kageyama asks Azumane for corrections; sets as Tsukishima wishes | 4.2, 4.7 |
+| HQ-E-0096 | i0133, i0137–i0138, i0150, i0192, i0198, i0205 | OBSERVATION | Sugawara outside the six: request, scouting, calls, clenched fist | 4.5, 4.8 |
+| HQ-E-0097 | i0156–i0158 | OBSERVATION | Back-row hit blocked and lost; Nishinoya apologises; Azumane asks for the next ball | 4.6 |
+| HQ-E-0098 | i0100, i0160, i0178 | OBSERVATION | Azumane scores against a set block, twice against Date | 3.2, 4.4, 4.6 |
+| HQ-E-0099 | i0184–i0187 | OBSERVATION | Oiwake's conditional order, its shortening, Azumane overlooked | 4.7 |
+| HQ-E-0100 | i0198–i0204 | OBSERVATION | Touches of the last rally; Aone and Obara jump with Hinata; no lettered call by Azumane | 4.8 |
+| HQ-E-0101 | i0137–i0138, i0202–i0203, i0205; V01 i0179–i0180 | OBSERVATION | “Wall” becomes “path”; request cut at a comma, completed by 開く (“opens”), later printed whole | 4.5, 4.8 |
+| HQ-E-0102 | i0206–i0207 | SELF_REPORT | Hinata's thrill at a point he did not hit; “the strongest decoy” | 4.8 |
+| HQ-E-0103 | i0029–i0030, i0077–i0079, i0109–i0110 | SELF_REPORT | The maxim, its history, Ikejiri's remembered relief and envy | 3.3, 4.2–4.4 |
+| HQ-E-0104 | i0119–i0126 | OBSERVATION | Michimiya's team, the regrets, the share handed over, the double page, Hinata's eye | 4.4 |
+| HQ-E-0105 | i0110 | OBSERVATION | “Once more, let's go for the win” in an official match | 4.4 |
+| HQ-E-0106 | i0050–i0054 | SELF_REPORT | Vow to beat Kageyama; “the same stage” | 4.3 |
+| HQ-E-0107 | i0199 | OBSERVATION | A broken reception leads to a readable attack, which is blocked | 4.8 |
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0002.v4 | The attack without looking also beats a block that waits to see the toss, and begins to be reached at its third appearance. The ordinary quick now scores by design, and after the other has been shown its delay is itself deceptive. Aone can stop the ordinary quick | high for the sequence | HQ-E-0090, 0092, 0093 | That practice improved the ordinary quick is inferred | A read block stops the freak quick; or the delayed quick fails against a team that has seen both |
+| HQ-C-0009.v2 | The tosses that left hitters behind in middle school are hit at Karasuno, and now a character, on Date's staff, makes the comparison | moderate | HQ-E-0094 | Nobody at Karasuno makes it | Kageyama or a former teammate compares |
+| HQ-C-0011.v3 | On the last ball of the volume Hinata calls in earnest and wonders at the effect; that he knew it would go to Azumane is not shown | high | HQ-E-0100, 0102 | His call sounds like expectation, which is what a good decoy needs | His own account of the rally |
+| HQ-C-0012.v3 | Kageyama asks a hitter other than Hinata to correct his tosses, and carries out the wish of one he dislikes | high | HQ-E-0095 | Perfection of the toss, not regard for the person | He refuses a hitter's wish |
+| HQ-C-0014.v4 | Sugawara, not playing, asks the pair to open the ace's path, and contributes information and calls; his own quick with Hinata is practised and not used | high | HQ-E-0096 | Resignation | He is sent in, or gives up the claim |
+| HQ-C-0017.v2 | After a blocked ball that nobody saves, Azumane at once asks for the next one and scores off the block two points later, and apparently once more. Practice, Nishinoya's words, Kageyama's care and the early stage of the set are conditions beside the maxim that a block is not the end | high for the sequence, moderate for the causes | HQ-E-0097, 0098 | One lost ball, not a series; no lettered call in the last rally | He falls silent after repeated blocks |
+| HQ-C-0018.v2 | Hinata takes pleasure in a point to which he has contributed as a decoy, without counting it | high as self-report | HQ-E-0102 | Excitement of one moment | He again measures himself by points |
+| HQ-C-0025.v2 | What is limited is the repetition of a match; within an official match a captain uses “once more” for the next rally | high as attributed | HQ-E-0105 | The speaker rests on sequence | None expected |
+| HQ-C-0026.v1 | “Attention” and “being on guard” link Ikejiri's thought and Kageyama's advice: the weak team lacks what is to bring out Hinata's ability and to dazzle the block for others | high for the echo, moderate as organizing idea | HQ-E-0088, 0089, 0099 | Speed and Oiwake's order explain the second match; a decoy works without fame at i0116 | Opponents who divide their attention better take the decoy's use away |
+| HQ-C-0027.v1 | In the first round Karasuno show only the ordinary quick, and Date's coach misjudges Hinata by it; the freak quick was probably, but not demonstrably, withheld by plan | high for the misjudgement, moderate for the plan | HQ-E-0090, 0091 | The ordinary quick was simply being practised | A statement by Ukai or Kageyama |
+| HQ-C-0028.v1 | The point at i0204 is brought about by Sawamura, Tanaka, Hinata, Nishinoya, Kageyama and Azumane, by Ukai's planning after Nekoma's model, by Sugawara's request, and by Oiwake's order to mark number 10 | high for the contributors, moderate for the causal share of the order | HQ-E-0096, 0099, 0100 | Fatigue, or lateness after the first block | An account of the rally by Date |
+| HQ-C-0029.v1 | (a) The maxim that one cannot win without trying to states a necessary condition, and the two teams in which it is remembered, Tokonami and Karasuno's girls, both lose. (b) Ikejiri's regret differs from the relief he remembers, and the maxim is one of several possible causes | (a) high; (b) moderate, for Ikejiri alone | HQ-E-0103, 0104 | Meeting Sawamura again, Karasuno's earnestness, or the defeat itself | A later statement by Ikejiri |
+| HQ-C-0030.v1 | Sugawara's request and Kageyama's action are presented as one sentence, after a quotation in which “wall” has become “path” | high for the form | HQ-E-0101 | Whose voice says 開く (“opens”) is open | None expected |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0023 | HQ-C-0002 | REVISE: v3 to v4 | Old: the old attack beats a blocker who has seldom met it; the new one is unreliable. New: the old one also beats a read block; the new one scores by design and by delay | HQ-E-0092, 0093 |
+| HQ-R-0024 | HQ-C-0009 | REVISE: v1 to v2 | Old: no character compares. New: a member of Date's staff does | HQ-E-0094 |
+| HQ-R-0025 | HQ-C-0017 | REVISE: v1 to v2 | Old: not tested. New: one blocked and lost ball does not silence Azumane | HQ-E-0097 |
+| HQ-R-0026 | HQ-C-0025 | REVISE: v1 to v2 | Old: “once more” limited to matches that are not official. New: the limit concerns another match, not another rally | HQ-E-0105 |
+| HQ-R-0027 | HQ-C-0011, HQ-C-0012, HQ-C-0014, HQ-C-0018 | REVISE by extension: to v3, v3, v4 and v2 | The older wordings stand; V05 adds a new case to each | HQ-E-0095, 0096, 0102 |
+| HQ-R-0028 | HQ-C-0003.v1, HQ-C-0007.v1, HQ-C-0013.v2 | STRENGTHEN | Unchanged. For the third with a limit: a broken reception still leads to a readable attack | HQ-E-0092, 0100, 0106, 0107 |
+| HQ-R-0029 | HQ-C-0023.v1 | OPEN | Unchanged. A comparable thrill is reported before Aone, but at being watched, not at being blocked | HQ-E-0102 |
+| HQ-R-0030 | HQ-C-0001.v4, HQ-C-0004.v1 to HQ-C-0006.v1, HQ-C-0008.v1, HQ-C-0010.v3, HQ-C-0015.v1, HQ-C-0016.v1, HQ-C-0019.v1 to HQ-C-0022.v1, HQ-C-0024.v1 | PRESERVE | Unchanged; Ukai and Kageyama confirm familiarity and Kenma's share, i0165–i0166 | HQ-E-0091 |
+
+Propagation: HQ-CS-0029 to HQ-CS-0033, HQ-REL-0058 to HQ-REL-0062 and HQ-CD-0020 to HQ-CD-0024 follow the new wordings.
+
+### Disputes
+
+No new dispute. HQ-D-0005 is narrowed: Hinata gives the decoy's role his own value, runs back without being told and calls (i0200–i0201, i0206–i0207); Kageyama announces the freak quick (i0165, i0181), and for the delayed quick no order is shown (i0192–i0193). HQ-D-0001: i0118, i0121 and i0203 are added as uncertain voices. HQ-D-0002, HQ-D-0003, HQ-D-0006 and HQ-D-0008: no new evidence.
+
+### Forecasts
+
+Frozen on 2026-12-26 before any page of the volume and before its chapter titles were seen. General prior familiarity limits the credit of all five. Graded by the principal and checked by the reviewer; not an independent held-out test.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0016 | The official qualifiers begin or are drawn, and it is stated or felt that one defeat ends everything | The volume stays with training | Supported, i0011, i0023, i0117–i0128 |
+| HQ-F-0017 | Against teams new to it the freak quick is used first and works, freeing others; the ordinary quick stays secondary | The ordinary quick replaces it | Partly refuted: the ordinary quick comes first in both matches and scores. That the freak quick works and frees others is supported, i0172, i0204 |
+| HQ-F-0018 | Date Technical return; Azumane's test is a blocked ball in earnest; Nishinoya's cover is part of the answer | Another school, no reference to March | Supported, i0158, i0200; the first cover fails, the second saves a ball of Hinata's |
+| HQ-F-0019 | Practice is given to receiving, and receiving is still judged the weak point | Only attack is practised | First half supported, i0009–i0012; no such judgement found |
+| HQ-F-0020 | Sugawara does not start and acts from the bench | He starts, or replaces Kageyama for a sustained period | Supported, i0094, i0133–i0138, i0150–i0151 |

@@ -60,12 +60,12 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 
 | Item | State |
 |---|---|
-| Last transaction | `HQ-TX-0004`, HQ-COL-V04; disposition in the [V01–V05 partition](ledgers/HQ_TRANSACTIONS_V01_V05.md) |
-| Readings | [Volume 01](readings/HQ_COL_V01_READING.md), 1.0; [Volume 02](readings/HQ_COL_V02_READING.md), 1.0; [Volume 03](readings/HQ_COL_V03_READING.md), 1.0; [Volume 04](readings/HQ_COL_V04_READING.md), 1.0 |
-| Participants in V04 | Principal 201 of 201 images; collective-action specialist and critical reviewer all 101 composites each |
-| Character qualification | Hinata and Kageyama QUALIFIED_PENDING; Sawamura, Sugawara, Tanaka, Tsukishima, Yamaguchi, Izumi, Sekimukai, Oikawa, Kindaichi, Takeda, Ennoshita, Nishinoya, Azumane, Ukai Keishin, Kozume, Kuroo, Nekomata, Inuoka, Yamamoto and Yaku DEFERRED_EVIDENCE (HQ-RG-0001 to HQ-RG-0021) |
-| Debts carried forward | V01: partly legible scoreboard, one rally count. V04: one inferred set score, the last touches of the match. All volumes: open voices, motives, one disputed memory and one unexplained word (HQ-D-0001 to HQ-D-0003, HQ-D-0006, HQ-D-0008) |
-| Next checkpoint | After V05 at the latest; no early checkpoint is needed for V04 |
+| Last transaction | `HQ-TX-0005`, HQ-COL-V05; disposition in the [V01–V05 partition](ledgers/HQ_TRANSACTIONS_V01_V05.md) |
+| Readings | [Volume 01](readings/HQ_COL_V01_READING.md), 1.0; [Volume 02](readings/HQ_COL_V02_READING.md), 1.0; [Volume 03](readings/HQ_COL_V03_READING.md), 1.0; [Volume 04](readings/HQ_COL_V04_READING.md), 1.0; [Volume 05](readings/HQ_COL_V05_READING.md), 1.0 |
+| Participants in V05 | Principal 211 of 211 images; collective-action specialist and critical reviewer all 106 composites each |
+| Character qualification | Hinata and Kageyama QUALIFIED_PENDING; Sawamura, Sugawara, Tanaka, Tsukishima, Yamaguchi, Izumi, Sekimukai, Oikawa, Kindaichi, Takeda, Ennoshita, Nishinoya, Azumane, Ukai Keishin, Kozume, Kuroo, Nekomata, Inuoka, Yamamoto, Yaku, Aone, Futakuchi, Moniwa, Ikejiri and Michimiya DEFERRED_EVIDENCE (HQ-RG-0001 to HQ-RG-0025) |
+| Debts carried forward | V01: partly legible scoreboard, one rally count. V04: one inferred set score, the last touches of the match. V05: pages added to chapter 40 not identified, some scores of the second match not shown. All volumes: open voices, motives, one disputed memory and one unexplained word (HQ-D-0001 to HQ-D-0003, HQ-D-0006, HQ-D-0008) |
+| Next checkpoint | Checkpoint 01, due after V05; next: checkpoint 01, then HQ-COL-V06 |
 
 ## Current gates
 
@@ -73,7 +73,7 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 |---|---|---|
 | H0 foundation | PASSED WITH AMENDMENTS 2026-12-26 (`HQ-GR-0001`) | Independent sixteen-duty/source/schema/depth review |
 | H1 admission | PASSED 2026-12-26 for the main volumes (`HQ-GR-0002`); companions not admitted | Owner-bounded scope, verified source/capability, OPEN precondition |
-| H2 sequential | IN PROGRESS: 4 of 45 volumes accepted (800 of 8,975 images) | Actual page inspection/full transactions |
+| H2 sequential | IN PROGRESS: 5 of 45 volumes accepted (1011 of 8,975 images) | Actual page inspection/full transactions |
 | H3 longitudinal | NOT_STARTED | Individual/collective/relationship, time/knowledge and form reconciliation |
 | H4 claims | NOT_STARTED | Central retrieval and propagated revisions |
 | H5 role readiness | NOT_STARTED | Character/specialist coverage and explicit gap decisions |
@@ -104,3 +104,4 @@ Append actual results with their input boundary. Never fabricate hashes, run aut
 | HQ-INT-H004 | 2026-12-26 | Volume 02 reading and register changes prepared as `HQ-TX-0002` | Volume 02 integrated under `HQ-TX-0002`; its disposition is kept in the transaction partition |
 | HQ-INT-H005 | 2026-12-26 | Volume 03 reading and register changes prepared as `HQ-TX-0003` | Volume 03 integrated under `HQ-TX-0003`; its disposition is kept in the transaction partition |
 | HQ-INT-H006 | 2026-12-26 | Volume 04 reading and register changes prepared as `HQ-TX-0004` | Volume 04 integrated under `HQ-TX-0004`; its disposition is kept in the transaction partition |
+| HQ-INT-H007 | 2026-12-26 | Volume 05 reading and register changes prepared as `HQ-TX-0005` | Volume 05 integrated under `HQ-TX-0005`; its disposition is kept in the transaction partition |

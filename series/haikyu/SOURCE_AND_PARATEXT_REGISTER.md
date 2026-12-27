@@ -149,11 +149,12 @@ A page map cannot be guessed from file counts. A duplicated image occurrence and
 | HQ-COL-V02 | HQ-WV-0002 | ADMITTED; 203 of 203 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0002`) | same partition |
 | HQ-COL-V03 | HQ-WV-0003 | ADMITTED; 203 of 203 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0003`) | same partition |
 | HQ-COL-V04 | HQ-WV-0004 | ADMITTED; 201 of 201 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0004`) | same partition |
+| HQ-COL-V05 | HQ-WV-0005 | ADMITTED; 211 of 211 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0005`) | same partition |
 
-- V01 has seven chapters (i0005–i0189), colophon and reproduced cover matter (i0190–i0193). V02 has chapters 8 to 16 (i0007–i0197), an extra comic shown as a dream (i0198–i0199), colophon and cover matter (i0200–i0203). V03 has chapters 17 to 25 (i0007–i0195), an extra comic on the shirts (i0196–i0199), colophon and cover matter (i0200–i0203). V04 has chapters 26 to 34 (i0007–i0191), an extra comic on Kenma's hair (i0196–i0197), colophon and cover matter (i0198–i0201). Facing pages were confirmed by eye on two-page pictures.
-- Profiles between chapters (V01 i0086, i0110, i0130, i0150, i0170; V02 i0026, i0048, i0072, i0092, i0134, i0154, i0174; V03 i0030, i0070, i0094, i0114, i0156; V04 i0050, i0090, i0114, i0134, i0154, i0172, i0192–i0195) are editorial paratext, and their numbers are not known to the characters.
-- HQ-SG-002 is narrowed for V01 to V04. Each volume states that it combines the author's colour originals with digital colouring at Shūeisha from the author's drawings (V01 i0002, i0190; V02 i0002, i0200; V03 i0002, i0200; V04 i0002, i0198). None identifies pages, and the relation to a monochrome edition is still unknown.
-- HQ-SG-004 is closed for V01, apart from partly legible names on a scoreboard (i0153, i0189), and for V02 to V04 without exception.
+- V01 has seven chapters (i0005–i0189), colophon and reproduced cover matter (i0190–i0193). V02 has chapters 8 to 16 (i0007–i0197), an extra comic shown as a dream (i0198–i0199), colophon and cover matter (i0200–i0203). V03 has chapters 17 to 25 (i0007–i0195), an extra comic on the shirts (i0196–i0199), colophon and cover matter (i0200–i0203). V04 has chapters 26 to 34 (i0007–i0191), an extra comic on Kenma's hair (i0196–i0197), colophon and cover matter (i0198–i0201). V05 has chapters 35 to 44 (i0007–i0207), colophon and cover matter (i0208–i0211). Facing pages were confirmed by eye on two-page pictures.
+- Profiles between chapters (V01 i0086, i0110, i0130, i0150, i0170; V02 i0026, i0048, i0072, i0092, i0134, i0154, i0174; V03 i0030, i0070, i0094, i0114, i0156; V04 i0050, i0090, i0114, i0134, i0154, i0172, i0192–i0195; V05 i0046, i0066, i0086, i0148, i0168, i0188) are editorial paratext, and their numbers are not known to the characters.
+- HQ-SG-002 is narrowed for V01 to V05. Each volume states that it combines the author's colour originals with digital colouring at Shūeisha from the author's drawings (V01 i0002, i0190; V02 i0002, i0200; V03 i0002, i0200; V04 i0002, i0198; V05 i0002, i0208). None identifies pages. V05 i0106 adds that chapter 40 has three pages more than its magazine version, without naming them. The relation to a monochrome edition is still unknown.
+- HQ-SG-004 is closed for V01, apart from partly legible names on a scoreboard (i0153, i0189), and for V02 to V05 without exception.
 
 ## Source gaps
 
@@ -175,3 +176,4 @@ The source custodian proposes identity corrections; one series integrator owns t
 | HQ-SH-004 | 2026-12-26 | Volume 02 inspected and integrated under `HQ-TX-0002` | Page rows HQ-PG-0012 to HQ-PG-0023 in the V01–V05 partition |
 | HQ-SH-005 | 2026-12-26 | Volume 03 inspected and integrated under `HQ-TX-0003` | Page rows HQ-PG-0024 to HQ-PG-0035 in the V01–V05 partition |
 | HQ-SH-006 | 2026-12-26 | Volume 04 inspected and integrated under `HQ-TX-0004` | Page rows HQ-PG-0036 to HQ-PG-0048 in the V01–V05 partition |
+| HQ-SH-007 | 2026-12-26 | Volume 05 inspected and integrated under `HQ-TX-0005` | Page rows HQ-PG-0049 to HQ-PG-0060 in the V01–V05 partition |

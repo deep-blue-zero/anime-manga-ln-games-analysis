@@ -109,3 +109,26 @@ Witness HQ-WV-0004: identity VERIFIED, admission ADMITTED, all 201 images inspec
 | HQ-PG-0048 | i0198–i0201 | Colophon, spine and flaps with author's comment, inner cover | REVIEWED_MATERIAL | Paratext |
 
 Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.
+
+## Volume 05
+
+Arguments are in the [volume reading](../readings/HQ_COL_V05_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V05 unless marked V01 to V04.
+
+Witness HQ-WV-0005: identity VERIFIED, admission ADMITTED, all 211 images inspected on 2026-12-26 by three contexts, closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0049 | i0001–i0006 | Cover, notices, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0006 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring |
+| HQ-PG-0050 | i0007–i0026 | Chapter 35 強敵たち (“Strong Opponents”) | REVIEWED_MATERIAL | i0026 sketch of two Aoba Jōsai players |
+| HQ-PG-0051 | i0027–i0046 | Chapter 36 飛行準備 (“Preparing to Fly”) | REVIEWED_MATERIAL | i0027 painted; i0040–i0041 one picture across both pages; i0046 profile of Michimiya |
+| HQ-PG-0052 | i0047–i0066 | Chapter 37 突入 (“Going In”) | REVIEWED_MATERIAL | i0066 profile of Ikejiri |
+| HQ-PG-0053 | i0067–i0086 | Chapter 38 ウォームアップ (“Warm-up”) | REVIEWED_MATERIAL | i0086 profile of Iwaizumi |
+| HQ-PG-0054 | i0087–i0106 | Chapter 39 復活 (“Revival”) | REVIEWED_MATERIAL | i0102–i0103 one picture across both pages; i0106 note that chapter 40 has three pages more than the magazine version |
+| HQ-PG-0055 | i0107–i0128 | Chapter 40 勝者と敗者 (“Winners and Losers”) | REVIEWED_MATERIAL | i0124–i0125 one composition across both pages; the three added pages are not identified |
+| HQ-PG-0056 | i0129–i0148 | Chapter 41 ２回戦突入 (“Into the Second Round”) | REVIEWED_MATERIAL | i0148 profile of Moniwa |
+| HQ-PG-0057 | i0149–i0168 | Chapter 42 鉄壁 (“The Iron Wall”) | REVIEWED_MATERIAL | i0168 profile of Aone |
+| HQ-PG-0058 | i0169–i0188 | Chapter 43 〝変人速攻〟解禁 (“The ‘Freak Quick’ Unsealed”) | REVIEWED_MATERIAL | i0169 painted; i0172–i0173 one picture across both pages; i0188 profile of Futakuchi |
+| HQ-PG-0059 | i0189–i0207 | Chapter 44 〝最強の囮〟 (“‘The Strongest Decoy’”) | REVIEWED_MATERIAL | Story of the volume ends at i0207 |
+| HQ-PG-0060 | i0208–i0211 | Colophon, spine and flaps with author's comment, inner cover | REVIEWED_MATERIAL | Paratext |
+
+Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.

@@ -163,3 +163,39 @@ Arguments are in the [volume reading](../readings/HQ_COL_V04_READING.md); sectio
 | HQ-VX-0024 | i0164 | HQ-VX-0001, the V01 match remembered by Kageyama; here Hinata's presence, not the abandoned toss | One panel | 4.9 |
 
 No modality debt.
+
+## Volume 05
+
+Arguments are in the [volume reading](../readings/HQ_COL_V05_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V05 unless marked V01 to V04.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0023 | i0111–i0112 | Two matches in two halls cut as one rally | Losers joined who do not know of each other | Told apart by ball and shirt colour in this edition | 4.4 |
+| HQ-VF-0024 | i0121, i0124–i0125 | Regrets over pictures now of him, now of her; then twenty-two brown panels between two figures in colour | Two persons made to stand for many | Modest in wording; no claim about reward | 4.4 |
+| HQ-VF-0025 | i0119→i0120, i0171→i0172, i0201→i0202 | Sentence or action broken at the turn: “she cries”; “you can't catch up”; Hinata's empty hand | Delay, then reversal | Serial habit (HQ-VF-0015) | 4.4, 4.7, 4.8 |
+| HQ-VF-0026 | i0185–i0187 | “Number 10” without its verb, larger each time; Azumane almost hidden, then large | The reader is told whom Date overlook | None | 4.7 |
+| HQ-VF-0027 | i0202–i0203 | Sugawara's sentence ends in Kageyama's verb; lane of light from Azumane to the ball | Request and act joined; “path” drawn as a thing | 開く (“opens”) may be thought or commentary | 4.8, 7 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0014 | i0118, i0121, i0203 | Words without a certain speaker, between Hinata and Kageyama, Ikejiri and Michimiya, Kageyama and commentary | HQ-D-0001 | 4.4, 4.8, 6 |
+| HQ-VR-0015 | i0044 | オ (“oh”) of Karasuno's shout runs through the panels of Michimiya and Ikejiri | Whether they hear it is not said | 4.2 |
+| HQ-VR-0016 | i0189 | The iron wall drawn as riveted plates | Figurative | 4.8, 7 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0016 | i0002, i0208 | Same statement on colouring as before | Pages not identified | 1 |
+| HQ-VC-0017 | i0111–i0114 | Yellow and blue ball for the girls, red, green and white for the boys | No inference about the monochrome pages | 4.4, 7 |
+| HQ-VC-0018 | i0027, i0169 | Painted pages | Possibly only the opening of a magazine instalment | no argument |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0025 | i0010–i0011, i0025, i0077, i0165–i0166, i0189; i0022, i0052, i0072, i0124–i0125 | Blue gutters as the usual frame for memory; black beside them (HQ-VX-0019) | The same March defeat is black at i0022 and blue at i0189: no code | 7 |
+| HQ-VX-0026 | i0126 | HQ-VX-0002: a reflection in the pupil, now Hinata's, with Ikejiri's back in it | What he thinks is not given | 4.4, 7 |
+| HQ-VX-0027 | i0104, i0153, i0193, i0203; i0182 | HQ-VX-0022: pale circles for the soft arc, now also for Azumane's ball; compressed rings for the hard toss | No longer tied to the ordinary quick alone | 7 |
+| HQ-VX-0028 | i0162 | HQ-VX-0020, crosshair round a gap; the shot is blocked | One instance here | 4.6, 7 |
+| HQ-VX-0029 | i0189, i0203 | HQ-VX-0003, the view beyond the wall, now asked and answered by Azumane | None | 4.8 |
+| HQ-VX-0030 | i0007, i0101–i0102, i0105, i0169 | HQ-VX-0005, feathers and a crow | None found on the pages of the Date match; i0169 uncertain | 7 |
+| HQ-VX-0031 | i0039–i0041, i0157, i0202 | The banner 飛べ (“fly”), found, hung, then beside Azumane's back-row hits | New; may simply mark the gallery | 4.2, 7 |
+
+No modality debt.

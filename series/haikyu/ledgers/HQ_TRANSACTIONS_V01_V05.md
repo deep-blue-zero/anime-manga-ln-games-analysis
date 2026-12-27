@@ -176,3 +176,42 @@ Arguments are in the [volume reading](../readings/HQ_COL_V04_READING.md); sectio
 | HQ-RG-0021 | HQ-SUB-043 Yaku | DEFERRED_EVIDENCE | Match and two short exchanges | Almost everything else | Reappearance |
 
 HQ-RG-0001 to HQ-RG-0017: outcomes unchanged. The triggers for Sugawara (HQ-RG-0004), Takeda (HQ-RG-0011), Ennoshita (HQ-RG-0012), Nishinoya (HQ-RG-0013), Ukai Keishin (HQ-RG-0015), Kenma (HQ-RG-0016) and Kuroo (HQ-RG-0017) were met at least in part, and their evidence has grown. That for Azumane (HQ-RG-0014) was not met: no blocked and lost ball, no official match. Next review at the V05 checkpoint.
+
+## Volume 05
+
+Arguments are in the [volume reading](../readings/HQ_COL_V05_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V05 unless marked V01 to V04.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0005 | HQ-COL-V05 / HQ-WV-0005 | 2026-12-26 | ACCEPTED |
+
+### Record of transaction 0005
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V04 (`HQ-TX-0004`). Exit: end of V05, i0207 for the story and i0211 for the volume |
+| Principal | 211/211 page images as 106 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers |
+| Collective-action specialist | All 106 composites, with enlarged crops; findings, undetermined points and cautions. Did not open the other participants' folders |
+| Critical reviewer | All 106 composites in stage 1, observations frozen before the draft was opened; then reviewed the draft and the specialist packet |
+| Independence | Three separate contexts of the same model family, all with general prior familiarity. Their agreement is therefore weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, eight major and twenty-two minor findings. All major ones were confirmed on reopened pages and corrected: M1, “attention” and “being on guard” as a comparison of the matches and not a cause; M2, Sawamura's second touch at i0099; M3, the ace's points against a set block; M4, “read block”; M5, Hinata's joy at having won; M6, black gutters without a code; M7, the choice of the delayed quick shared before the toss; M8, HQ-C-0029 split. The minor findings were accepted; some fell away with the passage concerned. Specialist: used for the order that loses its condition, Kageyama's serve to the libero, Sawamura's probable touch at i0160, the overlooked first opponent, the rival for HQ-C-0027 and Azumane's ignorance of the request. Not adopted: the caution against naming the maker of the touch at i0099. Details in section 10 of the [reading](../readings/HQ_COL_V05_READING.md) |
+| Corrected after the review | Not seen by the reviewer in the draft: “number 10” without its verb stands three times on i0186, after the full sentence at i0185, and Futakuchi's shortened version of the order is quoted (4.7); the panel of Azumane after the request, with the note that no page shows him being told (4.5); the equality of points in V03 is given as Kageyama's argument, V03 i0152, no longer as a consolation (4.8); the setter Haga is named as probable for the second touch at i0114 (4.4) |
+| Reviewer's verdict | ACCEPT_WITH_LISTED_FIXES, 2026-12-26: 14 fixes, two of them to an event (Hinata's touch in the last rally in the synopsis; the third small panel at i0112) and six to the wording of HQ-C-0026, HQ-C-0027 and HQ-C-0029. All entered. The principal reopened i0112 and i0199–i0200 first, and both pages agree with the fixes. Entered with them: the wording of the first fix in section 3.2 and of the fifth in the row on two events drawn as one, the reviewer's five optional cuts, the fifth in part, and the two small improvements |
+| Outputs | The reading 1.0 and rows in all six partitions; current views of the six root registers |
+| Retrieval check | In integration the principal reopened, enlarged: i0022, i0033–i0034, i0046, i0052, i0066, i0072, i0077–i0079, i0086, i0094, i0096, i0099–i0101, i0108, i0110–i0114, i0116–i0121, i0124, i0132–i0133, i0137–i0139, i0141–i0142, i0146, i0148–i0150, i0155, i0157–i0158, i0160, i0165–i0168, i0171, i0174–i0176, i0179, i0184–i0188, i0191–i0194, i0198–i0203; V03 i0152. Other quotations rest on the checks made while drafting |
+| Editorial check (contract 15.6) | Sample: synopsis, all of section 4, 5 to 11. New names carry form, reading, locator and transliteration label; three school names are marked as not established. SOURCE_REQUIRED_ANONYMITY: the Little Giant, the number 11 of the girls' team, Oiwake's assistant. INCORRECT_IDENTITY_OR_ATTRIBUTION repaired: second touch at i0099, bench at i0199, genius at i0174. AMBIGUOUS_REFERENT repaired: the subject at i0155. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Debts | HQ-D-0001 (with i0118, i0121, i0203), HQ-D-0003, HQ-D-0006 and HQ-D-0008; pages added to chapter 40 not identified; scores between 8–6 and 16–13 not shown; Tanaka and Moniwa at i0203. None blocks acceptance |
+| Early checkpoint | Not needed as an exception: the regular checkpoint 01 is due after this volume |
+| Next operation | Checkpoint 01, then HQ-COL-V06, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0022 | HQ-SUB-056 Aone | DEFERRED_EVIDENCE | One match, conduct before and during it, Ukai's judgement | Speech and motives | Rest of the match, reappearance |
+| HQ-RG-0023 | HQ-SUB-057 Futakuchi and HQ-SUB-055 Moniwa | DEFERRED_EVIDENCE | One match, one change in their tie | Almost everything else | Rest of the match, reappearance |
+| HQ-RG-0024 | HQ-SUB-049 Ikejiri | DEFERRED_EVIDENCE | Concentrated evidence: memory, match, regret, farewell | Life after the defeat | Reappearance, or the final census |
+| HQ-RG-0025 | HQ-SUB-052 Michimiya | DEFERRED_EVIDENCE | Speech to Sawamura and to her team, seen by them | Her own account | Reappearance, or the final census |
+
+HQ-RG-0001 to HQ-RG-0021: outcomes unchanged. The triggers for Sawamura (HQ-RG-0003), Sugawara (HQ-RG-0004), Yamaguchi (HQ-RG-0007), Nishinoya (HQ-RG-0013) and Azumane (HQ-RG-0014) were met at least in part, and their evidence has grown. Hinata and Kageyama (HQ-RG-0001, HQ-RG-0002) come up for review at checkpoint 01.
