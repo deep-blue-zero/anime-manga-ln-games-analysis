@@ -157,3 +157,42 @@ Arguments are in the [volume reading](../readings/HQ_COL_V09_READING.md); sectio
 | HQ-VX-0054 | i0145, i0171 | The Little Giant and Hinata from behind, number 10, dark haze | Hinata wears a bib in the camp itself | 7 |
 
 No modality debt.
+
+## Volume 10
+
+Arguments are in the [volume reading](../readings/HQ_COL_V10_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V10 unless marked V01 to V09.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0045 | i0025 | Ukai's supposition as a picture: the pair in the crown of a leafless tree among crows | Shows what is only imagined, and shows both boys | It is a panel, not a full page; neither boy hears it | 4.2 |
+| HQ-VF-0046 | i0119→i0120, i0137→i0138 | A thought continued over the page turn: suffering afterwards; the ace | HQ-VF-0044 | i0100–i0101, the one exception, are facing pages | 4.7, 4.8 |
+| HQ-VF-0047 | i0117, i0150 | A silent view of a back before a smiling answer: Tsukishima, Akiteru | The later scene comes first | No sign that the younger copies the elder | 7 |
+| HQ-VF-0048 | i0163, i0169 | Yamaguchi's cry over nearly two pages, then again from farther off | Changes the distance, not the words | One exclamation mark fewer | 3.4 |
+| HQ-VF-0049 | i0162 | A page of moments of several players round the cry | Examples for the reader | Some are inner speech that Yamaguchi cannot know | 4.11 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0034 | i0136, i0162 | 〝俺のボールだ〟 (“‘that's my ball’”) without a tail and in quotation marks, Azumane's mouth closed | HQ-D-0001: bearing put into words, thought, or Hinata's impression | 4.8, 6 |
+| HQ-VR-0035 | i0009, i0063 | Untailed lines on a dark panel, and over Hinata's face | The second very probably the elder Ukai's | 4.4, 6 |
+| HQ-VR-0036 | i0137–i0138 | Captions after the thought of an older man at the side | Most naturally his; not certain | 4.8 |
+| HQ-VR-0037 | i0182–i0183 | Dense hatching on Tsukishima's arms, as on Kuroo's (i0115); none on Sawamura's | None | 4.12 |
+| HQ-VR-0038 | i0135 | ピリッ (a prickle) at Hinata's neck; the ball in his pupils, then not | Cause not stated | 4.8 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0033 | i0124–i0125, i0143–i0145, i0147–i0158 | Navy gutters for the past, dissolved into white at i0158 | Extends HQ-VC-0031 | 7 |
+| HQ-VC-0034 | i0159, i0181 | Tinted balloons for remembered speech, violet and green | Extends HQ-VC-0032; no constant colour | 7 |
+| HQ-VC-0035 | i0136, i0162 | Haze round Azumane red, then violet | No fixed value | 7 |
+| HQ-VC-0036 | i0094 | Ball in the eye blue and yellow, ball in play red and green | Possibly an error of the colouring; not interpreted | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0055 | i0124–i0125, i0178, i0185 | V06 i0015: Tsukishima on a crescent, Hinata before a sun; reprinted in part, set back to back, put into words by Yachi | Other moons mark nights (i0033, i0079, i0107) | 4.8, 4.11, 7 |
+| HQ-VX-0056 | i0082, i0094, i0135 | HQ-VX-0050: the ball in Hinata's eyes | At i0135 it leaves them | 4.8, 7 |
+| HQ-VX-0057 | i0022–i0023 | One person reflected in another's eye: Hinata in Oikawa's, Ukai in Hinata's | None | 4.2, 7 |
+| HQ-VX-0058 | i0025, i0100, i0185 | HQ-VX-0051: crows in a bare tree, crows that eat everything, a chick that breaks its shell | In V09 the chick was Hinata; here probably Tsukishima | 4.6, 4.12 |
+| HQ-VX-0059 | i0161, i0168 | Endless staircase, empty beside Tsukishima's argument, with Sawamura on it beside his own | Neither has heard the other | 4.11 |
+| HQ-VX-0060 | i0134–i0137 | V09 i0185–i0187: the emergency toss between Hinata and Azumane, repeated with another outcome | Named receiver, eyes that leave the ball, a stop | 4.8 |
+| HQ-VX-0061 | i0083, i0095 | Several pairs of arms for the earlier Hinata, in a child's words and in Sugawara's | None | 4.5, 4.6 |
+
+No modality debt.

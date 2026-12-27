@@ -109,3 +109,26 @@ Witness HQ-WV-0009: identity VERIFIED, admission ADMITTED, all 195 images inspec
 | HQ-PG-0108 | i0192–i0195 | Colophon, flaps and spine with author's comment, inner cover | REVIEWED_MATERIAL at i0193; the rest NO_MATERIAL_ADDITION | Paratext |
 
 Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.
+
+## Volume 10
+
+Arguments are in the [volume reading](../readings/HQ_COL_V10_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V10 unless marked V01 to V09.
+
+Witness HQ-WV-0010: identity VERIFIED, admission ADMITTED, all 193 images inspected on 2026-12-27 by the principal and the reviewer, and as composites also by the specialist; closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0109 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring |
+| HQ-PG-0110 | i0007–i0026 | Chapter 81 伸びしろ (“Room to Grow”) | REVIEWED_MATERIAL | i0026 sketch |
+| HQ-PG-0111 | i0027–i0046 | Chapter 82 決裂 (“Rupture”) | REVIEWED_MATERIAL | i0046 joke page |
+| HQ-PG-0112 | i0047–i0066 | Chapter 83 〝テンポ〟 (“‘Tempo’”) | REVIEWED_MATERIAL | i0060 refers to a printed encyclopaedia of volleyball; i0066 profile of the elder Ukai |
+| HQ-PG-0113 | i0067–i0086 | Chapter 84 それぞれの進化 (“Each One's Evolution”) | REVIEWED_MATERIAL | i0086 sketch |
+| HQ-PG-0114 | i0087–i0106 | Chapter 85 雑食 (“Omnivorous”) | REVIEWED_MATERIAL | Painted opening; i0106 sketch |
+| HQ-PG-0115 | i0107–i0126 | Chapter 86 月の出 (“Moonrise”) | REVIEWED_MATERIAL | Painted opening; i0108 title lettering only; i0126 profile of Bokuto |
+| HQ-PG-0116 | i0127–i0146 | Chapter 87 エースの意地 (“The Ace's Pride”) | REVIEWED_MATERIAL | i0146 sketch |
+| HQ-PG-0117 | i0147–i0166 | Chapter 88 幻覚ヒーロー (“Phantom Hero”) | REVIEWED_MATERIAL | i0166 sketch |
+| HQ-PG-0118 | i0167–i0186 | Chapter 89 理由 (“Reasons”) | REVIEWED_MATERIAL | i0186 profile of Akaashi |
+| HQ-PG-0119 | i0187–i0189 | Extra comic on Yamamoto, with a leading sketch | REVIEWED_MATERIAL | Not placed in the time of the story |
+| HQ-PG-0120 | i0190–i0193 | Colophon, jacket flaps, inner cover | REVIEWED_MATERIAL for the publication data; the rest NO_MATERIAL_ADDITION | Paratext |
+
+Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.

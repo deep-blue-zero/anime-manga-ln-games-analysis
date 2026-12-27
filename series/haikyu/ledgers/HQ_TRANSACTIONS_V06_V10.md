@@ -169,3 +169,46 @@ Arguments are in the [volume reading](../readings/HQ_COL_V09_READING.md); sectio
 | HQ-RG-0039 | HQ-SUB-063 Tanaka Saeko and HQ-SUB-065 Yachi's mother | DEFERRED_EVIDENCE | One sustained part each | Anything apart from it | Reappearance |
 
 All other outcomes are unchanged. Triggers met at least in part, with evidence grown: Shimizu, who gives reasons of her own (HQ-RG-0026), Sugawara, who probably sets again (HQ-RG-0028), Tsukishima (HQ-RG-0006), Ukai (HQ-RG-0015), Kenma, Nekomata and Inuoka (HQ-RG-0016, HQ-RG-0018, HQ-RG-0019), and Hinata, whose home is seen for a page (HQ-RG-0001). HQ-RG-0032, information about the ball within a rally, gains a called ball that is given and a called ball that is not heeded.
+
+## Volume 10
+
+Arguments are in the [volume reading](../readings/HQ_COL_V10_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V10 unless marked V01 to V09.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0010 | HQ-COL-V10 / HQ-WV-0010 | 2026-12-27 | ACCEPTED |
+
+### Record of transaction 0010
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V09 (`HQ-TX-0009`). Exit: end of V10, i0189 for story and extra comic and i0193 for the volume |
+| Principal | 193/193 page images as 97 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. Earlier pages opened: V01 i0115, i0145; V02 i0040; V06 i0015, i0172; V07 i0135–i0137; V08 i0139–i0141; V09 i0035, i0185, i0187, i0189 |
+| Disclosure | To find the sources of repeated lines, the principal searched the text of its own working notes for V01 to V09. They lie in folders of other units, which the rules of the run do not open to a participant. No later unit was opened, and no paper by a specialist or reviewer of another unit |
+| Collective-action specialist | All 97 composites, with crops of about 25 pages; no page of an earlier volume, only the current views of two ledgers. Did not open the other participants' folders |
+| Critical reviewer | All 97 composites in stage 1, observations frozen before the draft was opened; then reviewed the draft, the specialist packet, the notes and the freeze, with about sixty pages reopened. Earlier pages opened: V01 i0115, i0145; V02 i0040; V06 i0015, i0172; V07 i0135–i0136; V08 i0139–i0140; V09 i0035, i0185, i0187, i0189 |
+| Independence | Three separate contexts of the same model family, all with general prior familiarity. Their agreement is therefore weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, eight major and 24 minor findings. All major ones were confirmed on reopened pages and corrected: M1, the man at i0137 is not Nekomata; M2, three attempts are drawn at night and many more indicated; M3, 〝俺のボールだ〟 (“‘that's my ball’”) is not a call, and Hinata's eyes leave the ball before he stops; M4, section 3 rebuilt on the trying of what is not yet mastered and two questions; M5, a third drawing of the new toss, and no success as designed; M6, confidence in ability, and the elder Ukai's “partner”; M7, sun and crescent and the first reason for the apology come from V06 and V08; M8, the two calls before the clash of Sawamura and Nishinoya, and HQ-C-0032. The minor findings were accepted; some fell away with the passage concerned. Specialist: used for tempo learned as a failing blocker, the lender of each device, the cost of a trial, the partner in Kuroo's block, the separate knowledge of those who act on Tsukishima, and the hatched arms. Not adopted: Nekomata as the voice at i0098, which the review itself withdrew. Details in section 10 of the [reading](../readings/HQ_COL_V10_READING.md) |
+| New claims | Three were proposed in the draft. The claim on the two advisers is part of HQ-C-0035.v5; the one on urging and compulsion is replaced by HQ-C-0045; the one on the brother's lie is HQ-C-0046, narrowed |
+| Corrected after the review | Not seen by the reviewer in the draft: the whole of 3.1 to 3.3 and 3.5; “Two calls and a look” in 4.8; Akiteru shows his brother how to receive and talks with him every day, i0151 (4.10); Narita taken out of the table of names, since his full name stands in V04; the wording of the ten new or revised claims |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | ACCEPT_WITH_LISTED_FIXES, 2026-12-27, with no second review required. The settlement of M1 to M8, 3.2 and 3.5, the order of events in 4.8, the reading of i0151, HQ-C-0010, 0012, 0022, 0035, 0040 and 0046 as worded, HQ-RG-0040 and the V09 line of the witness key were examined and upheld. Fixes F1 to F14, in 40 replacements, entered the same day: F1, V04 among the stops of the quick (HQ-C-0002); F2, who calls and what (HQ-C-0032, HQ-A-0134); F3, the speaker of the captions at i0137–i0138 only very probably an outsider (HQ-C-0044); F4, the stronger rival of HQ-C-0045, Yamaguchi's cry alone; F5, losses accepted as a practice only from the second camp (3.1, HQ-G-0039); F6, two false page turns; F7, Kageyama had objected before the trial; F8, what Kuroo and Bokuto know; F9, Hinata stops at i0136; F10, the block is made and does not shut the ball out; F11, two findings of the review reported exactly; F12, two unsupported statements in section 8; F13, details of i0060, i0077 and i0079; F14, HQ-L-0103 and HQ-T-0048. The principal first reopened i0028–i0029, i0100–i0101, i0118–i0119, i0124–i0125, i0132–i0137 and i0182–i0183, and the pages agree with F2, F6, F8, F9 and F10. In addition the principal cut five repetitions that the verdict lists (sun and crescent in 4.8 and 4.11, 3.1, 5.2, 5.4) and brought the locator of HQ-CS-0083 into line with F9. No confidence level or exit frontier changed |
+| Outputs | The reading 1.0; Volume 10 rows in six partitions; current views of the six root registers |
+| Retrieval check | In integration the principal reopened i0010–i0011, i0018–i0025, i0034–i0037, i0040–i0041, i0062–i0065, i0076–i0077, i0082–i0085, i0094–i0101, i0110–i0111, i0118–i0121, i0124–i0125, i0130–i0143, i0150–i0155, i0158–i0163, i0166–i0167 and i0182–i0185, enlarged where a tail, a hand or the path of the ball matters. Other quotations rest on the checks made while drafting |
+| Editorial check (contract 15.6) | Sample: synopsis, all of section 4, 5 to 11. New full names carry form, reading, locator and transliteration. SOURCE_REQUIRED_ANONYMITY: the older man at i0137, the two players of Shinzen, the classmate and his brother, the Little Giant. INCORRECT_IDENTITY_OR_ATTRIBUTION repaired: the thought at i0137–i0138. AMBIGUOUS_REFERENT left and marked: the speakers at i0095–i0096, i0098 and i0154–i0155. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation at its first use |
+| Debts | HQ-D-0001 (with i0136), HQ-D-0003, HQ-D-0006 and HQ-D-0008; what makes Hinata stop at i0136; the ball after i0137; the point at i0095. None blocks acceptance |
+| Early checkpoint | Not needed as an early one: no earlier claim is overturned, and checkpoint 02 is due at this boundary in any case |
+| Next operation | Checkpoint 02, then HQ-COL-V11, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0040 | HQ-SUB-009 Tsukishima (replaces HQ-RG-0006) | QUALIFIED_PENDING | Thought, memory, an argument with a friend, a question to strangers and a changed action over four chapters; a history that bears on his talk since V01, with counterevidence in his own words | The brother in the present; his own account of the change | A later statement or scene with the brother |
+| HQ-RG-0041 | HQ-SUB-010 Yamaguchi (replaces HQ-RG-0007) | DEFERRED_EVIDENCE | Evidence grown: childhood, reproach, practice of the serve | A second serve in a match; conduct apart from Tsukishima | His next serve |
+| HQ-RG-0042 | HQ-SUB-067 Bokuto, with HQ-SUB-068 Akaashi | DEFERRED_EVIDENCE | Play, criticism, one narrative of himself; a setter who tells him the truth | Defeat, doubt, his team over time | Rest of the camp, or an official match |
+| HQ-RG-0043 | HQ-SUB-070 Tsukishima Akiteru | DEFERRED_EVIDENCE | One sustained part in memory | Any page in the present, his own account | Reappearance |
+| HQ-RG-0044 | HQ-SUB-027 Ukai Ikkei | DEFERRED_EVIDENCE | One long lesson | His years with the Little Giant | Reappearance |
+
+All other outcomes are unchanged. Evidence has grown for Hinata and Kageyama (HQ-RG-0001, HQ-RG-0002), Azumane, Sugawara (HQ-RG-0028), Ukai (HQ-RG-0015), Kuroo (HQ-RG-0017), Nekomata (HQ-RG-0018) and Oikawa (HQ-RG-0033). HQ-RG-0032, information about the ball within a rally, gains two calls at the same moment that end in a clash, and a receiver named by the player who tosses.

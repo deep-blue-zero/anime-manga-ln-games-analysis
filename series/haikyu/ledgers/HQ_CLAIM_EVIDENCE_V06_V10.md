@@ -336,3 +336,85 @@ Frozen on 2026-12-27 before any page of the volume and before its chapter titles
 | HQ-F-0038 | An obstacle from school stands between some players and the summer practice | The matter ended with the third-years' decision | Supported, i0020–i0023, i0133 |
 | HQ-F-0039 | An ordinary scene outside the gymnasium changes what is known of a person | Only comic use | Supported, i0087–i0089, i0142–i0145 |
 | HQ-F-0040 | The first encounters with strong strangers show Karasuno losing or failing more than winning | Early success | Supported for the camp, i0152 |
+
+## Volume 10
+
+Arguments are in the [volume reading](../readings/HQ_COL_V10_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V10 unless marked V01 to V09.
+
+Evidence rows were checked against the image on 2026-12-27 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0202 | i0007–i0008, i0018–i0020 | OBSERVATION, SELF_REPORT | Hinata's wish and its reason; Kageyama's two refusals and the sentence on the will | 4.1, 4.2 |
+| HQ-E-0203 | i0010, i0130–i0131 | SELF_REPORT | Azumane's fear of being eaten; his credit to Hinata; no intention of losing | 4.1, 4.8 |
+| HQ-E-0204 | i0011, i0085, i0100–i0101 | Interpretation by characters | Takeda on weakness and room; Nekomata on crows, evolution and one exception | 3.1, 4.1, 4.6 |
+| HQ-E-0205 | i0021–i0025, i0028 | SELF_REPORT, HYPOTHESIS of a character | What Hinata says he sees; Ukai's supposition; his change of mind before the players | 4.2, 4.3 |
+| HQ-E-0206 | i0033–i0038 | OBSERVATION | Three drawn attempts, signs of many more, the quarrel, the fight | 4.3 |
+| HQ-E-0207 | i0040, i0064 | SELF_REPORT | “Partner” of the past; the elder Ukai's present use; “an amazing guy” | 4.3, 4.4 |
+| HQ-E-0208 | i0049, i0060–i0061 | Statement of a character | The hitter as absolute leader; definition of tempo | 4.4 |
+| HQ-E-0209 | i0052–i0053, i0070–i0071 | OBSERVATION | Oikawa's question about effort, and its return before Kageyama agrees | 4.4, 4.5 |
+| HQ-E-0210 | i0065, i0084, i0092–i0095, i0121 | OBSERVATION | The toss that is to stop: designed, met once against a bottle, too short, too long, beyond the arm | 4.5, 4.6, 4.8 |
+| HQ-E-0211 | i0072–i0077, i0097–i0099 | OBSERVATION | Work of the others with its lenders, and its failures in a set | 4.5, 4.6 |
+| HQ-E-0212 | i0110–i0118 | OBSERVATION, INFERENCE by a character | Taunt, first session, talent of another kind; Kuroo's reading of it | 4.7 |
+| HQ-E-0213 | i0119–i0120, i0159 | SELF_REPORT in thought | “Just a club”; suffering afterwards; the lie he made his brother tell | 4.7, 4.10 |
+| HQ-E-0214 | i0132–i0133 | OBSERVATION | Two calls at the same moment and a clash | 4.8 |
+| HQ-E-0215 | i0134–i0137 | OBSERVATION | Named receiver; ball in the eyes, sting, eyes turned aside, look back; lettering without tail; hit past three | 4.8 |
+| HQ-E-0216 | i0137–i0138 | INFERENCE by a character | An older man at the side on tension, lawlessness and the ace | 4.8 |
+| HQ-E-0217 | i0141–i0142, i0167–i0168 | OBSERVATION | Hinata would say nothing; Sawamura will not compel | 4.9, 4.11 |
+| HQ-E-0218 | i0143–i0145, i0147–i0158 | Memory | First meeting; the title supplied by the child, the silence, the stand | 4.9, 4.10 |
+| HQ-E-0219 | i0160–i0164, i0169–i0170 | OBSERVATION | Reproach, argument, cry; admiration without assent | 4.11 |
+| HQ-E-0220 | i0171–i0176 | SELF_REPORT | Tsukishima's question; Bokuto's moment, said of himself only | 4.11 |
+| HQ-E-0221 | i0179–i0185 | OBSERVATION | “Is it all right not to stop him?”; hands forward; the tip; Akaashi's remark | 4.12 |
+
+Earlier pages reopened for these rows: V01 i0115, i0145; V02 i0040; V06 i0015, i0172; V07 i0135–i0137; V08 i0139–i0141; V09 i0035, i0185, i0187, i0189.
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0002.v8 | The freak quick with shut eyes beat most blocks and was stopped in V04, V08 and V09. No page was found in V10 on which it is played. The pair replace it by one with a toss that is meant to stop, and no page of V10 shows that toss working in a match as designed: too short, too long and repaired by the hitter, beyond the arm | high for the cases | HQ-E-0206, 0210 | Sets whose rallies are not drawn | The new toss works in a match, or the old attack returns |
+| HQ-C-0010.v6 | Hinata believes in the toss from V02 on. In V10 he says that he had felt Kageyama to be a partner, and that he is an amazing player who will surely manage. Both are said to others; the second gives ability as its ground. Trust in the person is still not stated by either | high for the words | HQ-E-0207 | The unopposed “your partner” of i0064 may count as assent | One of them says it to the other |
+| HQ-C-0012.v9 | A hitter's wish counts in Kageyama's judgement of a toss, but in V10 he first refuses Hinata's stated wish. After Oikawa's question he practises the toss that would meet it. No page was found in V08 to V10 on which he asks a hitter's wish | high for the sequence and the bounded negative | HQ-E-0202, 0209, 0210 | He may work for the attack and not for the wish | He asks Hinata, or drops the toss |
+| HQ-C-0022.v3 | Hinata's decision to look, his own in V04 and V09, is refused by his setter in V10, made a common task by the coach, and worked at by both, first apart. What suggested it to him is still not said | high | HQ-E-0202, 0205, 0206, 0210 | Ukai's design is the more decisive step | A statement on its origin; the attack hit with open eyes and choice |
+| HQ-C-0032.v4 | A call for the ball informs both sides of the net, and is not enough to settle whose ball it is. In V10 two calls at the same moment do not prevent a clash, and Hinata gives way after a call that names Azumane, another for the left, and a look to the side | high for the cases, open for the cause | HQ-E-0214, 0215 | He stops because of the calls | Hinata's own account |
+| HQ-C-0035.v5 | Ukai, Oikawa and Ennoshita measure a setter by what he draws from his hitters; Ushijima also by service to the ace. In V10 Kageyama uses the measure against the hitter's will, and Oikawa turns it to the hitter's wish. Two advisers independently say that the hitter leads in the quick | high for the statements | HQ-E-0202, 0208, 0209 | The advisers mean different things: timing of the run, attitude of the setter | A setter praised for leading against the hitter |
+| HQ-C-0040.v4 | The attack of the pair, on which Karasuno's second step rested, is neither given up nor trusted again. It is being rebuilt, and Kageyama wants it usable by the next month | high | HQ-E-0205, 0210; i0111 | The other new devices may take over the second step | It is used at a decisive point, or left out |
+| HQ-C-0044.v2 | “Ace” has at least five definitions in V09. In V10 Azumane answers Hinata's growth in words and on court, credits him with having set others on fire, and is called the ace, very probably by an outsider, for having restored order. Of the definitions, Saeko's comes nearest to this scene | high for the words, moderate for the effect | HQ-E-0203, 0215, 0216 | The outsider praises discipline, not rousing | The effect of his play on others is stated |
+| HQ-C-0045.v1 | No single invitation, taunt, reproach or story is shown to be enough for Tsukishima's return to the evening practice in V10; it follows several of them and a question of his own | moderate | HQ-E-0212, 0217, 0219, 0220 | The taunt of i0110–i0111 was enough for one session; Yamaguchi's cry precedes the return at once | A later statement by him |
+| HQ-C-0046.v1 | Tsukishima connects devotion to a club with his brother's lie, for which he blames himself, and with later suffering | high that he connects them, moderate that this explains his reserve in general | HQ-E-0213, 0218 | A sober estimate of talent and of the end of every career (i0117, i0161) | A scene with the brother in the present |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0083 | HQ-C-0002 | REVISE: v7 to v8 | Old: one late blocker stops it. New: not played in V10; its successor not shown working in a match | HQ-E-0210 |
+| HQ-R-0084 | HQ-C-0010 | REVISE: v5 to v6 | Old: neither states trust in the person. New: a partnership felt, and confidence in ability, both said to others | HQ-E-0207 |
+| HQ-R-0085 | HQ-C-0012 | REVISE: v8 to v9 | Old: no question found; the announcement unanswered. New: the wish refused, then worked for | HQ-E-0202, 0209 |
+| HQ-R-0086 | HQ-C-0022 | REVISE: v2 to v3 | Old: whether Kageyama makes it possible is open. New: refused, made a task, worked at by both | HQ-E-0202, 0205 |
+| HQ-R-0087 | HQ-C-0032 | REVISE: v3 to v4 | Old: what a call tells both sides. New: it does not settle whose ball it is | HQ-E-0214, 0215 |
+| HQ-R-0088 | HQ-C-0035 | REVISE: v4 to v5 | Old: two measures. New: the first is used for and against the hitter's will | HQ-E-0202, 0209 |
+| HQ-R-0089 | HQ-C-0040 | REVISE: v3 to v4 | Old: revised by its own people. New: being rebuilt | HQ-E-0205, 0210 |
+| HQ-R-0090 | HQ-C-0044 | REVISE: v1 to v2 | Old: five definitions, test open. New: Azumane's answer, and the use of the title in captions that are very probably an outsider's | HQ-E-0203, 0215, 0216 |
+| HQ-R-0091 | HQ-C-0014.v8, HQ-C-0033.v1, HQ-C-0042.v1 | PRESERVE with new cases | 0014: Sugawara sets for the reserves and the synchronised attack and teaches Nishinoya. 0033: Akiteru's years without a place, and Ukai's warning. 0042: Takeda grants weakness and gives it another meaning | HQ-E-0204, 0211, 0218; i0132 |
+| HQ-R-0092 | HQ-C-0041.v1, HQ-C-0043.v1 | OPEN | Nobody tells Kageyama why he was read; no page was found that shows the cost to the third-years | none |
+| HQ-R-0093 | HQ-C-0003.v1, HQ-C-0005.v1, HQ-C-0007.v2, HQ-C-0008.v4, HQ-C-0011.v5, HQ-C-0013.v4, HQ-C-0017.v3, HQ-C-0018.v4, HQ-C-0021.v1, HQ-C-0026.v2, HQ-C-0028.v1, HQ-C-0031.v3, HQ-C-0034.v1, HQ-C-0036.v2, HQ-C-0037.v1, HQ-C-0038.v1, HQ-C-0039.v2 | PRESERVE | Unchanged, without new evidence of weight. For 0018, Tsukishima supposes that Hinata still clings to the title of ace, which is his guess | i0130 |
+
+Propagation: HQ-CS-0083 to HQ-CS-0088, HQ-REL-0118, HQ-REL-0119, HQ-REL-0127 and HQ-CD-0046 to HQ-CD-0048 follow the new wordings. HQ-DEP-0001: the portrait of Kageyama is to be written from HQ-C-0012.v9.
+
+### Disputes
+
+No new dispute. HQ-D-0001: new cases at i0009, i0063 (very probably the elder Ukai), i0136 and i0137–i0138. HQ-D-0005: i0020 is the strongest statement for Hinata as instrument; against it i0028, i0040, i0049 and i0053. HQ-D-0002, HQ-D-0003, HQ-D-0006 and HQ-D-0008: no new evidence.
+
+### Forecasts
+
+Frozen on 2026-12-27 before any page of the volume and before its chapter titles were seen. General prior familiarity limits the credit of all five. Graded by the principal and checked by the reviewer; not an independent held-out test.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0041 | Kageyama does not accept the announcement at once and gives a reason | He consents, as at V09 i0083 | Supported, i0008, i0019–i0020 |
+| HQ-F-0042 | The first attempts at the fast quick with open eyes fail or are not made in play | Immediate success | Supported for the cases drawn, i0034–i0035, i0092–i0095 |
+| HQ-F-0043 | Azumane, Tanaka or Sawamura answers Hinata's jump by his own claim or effort, not by reproof | The matter is dropped, or resentment | Supported, i0010, i0074–i0076, i0131, i0136 |
+| HQ-F-0044 | An adult changes the conditions of practice, and Ukai withdraws part of his caution | He forbids the change | Supported, i0028, i0045–i0065, i0072 |
+| HQ-F-0045 | Several others begin separate work, and results do not improve at once | The volume stays with the pair, or results rise | Supported, i0074–i0101, i0121, i0138 |

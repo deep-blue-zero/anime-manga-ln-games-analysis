@@ -313,3 +313,86 @@ Other ties: scoped no change.
 |---|---|---|---|---|
 | HQ-MC-0017 | Hinata | Question without an answer, defence of others, declaration to a stranger, doubt in thought, announcement; first glimpse of his home | His own account of why the eyes | NOT_ASSESSED for modelling |
 | HQ-MC-0018 | Yachi | Inner comic stories, polite talk, self-judgement, shout, work | Conduct as manager over time | NOT_ASSESSED for modelling |
+
+## Volume 10
+
+Arguments are in the [volume reading](../readings/HQ_COL_V10_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V10 unless marked V01 to V09.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-067 | 木兎光太郎 | ぼくと こうたろう i0105, i0126 | Bokuto Kōtarō | V09 i0138–i0139 unnamed; i0091 | Fukurōdani third-year, captain, ace, wing spiker, number 4, 185.3 cm |
+| HQ-SUB-068 | 赤葦京治 | あかあし けいじ i0109, i0186 | Akaashi Keiji | i0091 (surname); i0109 | Fukurōdani second-year, vice-captain, setter |
+| HQ-SUB-069 | 猿杙, 小見, 尾長, 鷲尾, 木葉 | さるくい, こみ, おなが, わしお, このは i0091 | Sarukui, Komi, Onaga, Washio, Konoha | i0091 | Fukurōdani's other starters; Komi is the libero |
+| HQ-SUB-070 | 月島明光 | つきしま あきてる i0148 | Tsukishima Akiteru | i0120 unnamed, very probably; i0148 | Elder brother of HQ-SUB-009; member of Karasuno's club, never a regular; seen only in memory |
+| HQ-SUB-071 | 川田 | かわだ i0156 | Kawada | i0156 | Third-year regular of Karasuno in Akiteru's time |
+| HQ-SUB-072 | 小笠原優, 小笠原大樹, 小野寺町子, 梅沢道子 | おがさわら ゆう, ひろき, おのでら まちこ i0067; うめざわ みちこ i0079 | Ogasawara Yū and Hiroki, Onodera Machiko, Umezawa Michiko | i0067; i0079 | Neighbours who play at the elder Ukai's |
+| HQ-SUB-073 | 猛 | たける i0051 | Takeru | i0051 | Oikawa's nephew |
+
+**Name records.** HQ-SUB-027: full name 烏養一繋, うかい いっけい, Ukai Ikkei (i0066), 69, grandfather of HQ-SUB-032; teaches children and neighbours in his yard. The Little Giant remains unnamed; the small number 10 of i0156, called 〝小さな大エース〟 (“the little great ace”), is very probably he. Unnamed in V10: the older man at the side of the court (i0137), Tsukishima's classmate and his brother (i0154–i0156), the two players of Shinzen (i0098).
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0083 | Hinata | Wants to fight by himself in the air, takes the lost match on himself, learns tempo, meets misplaced tosses, gives way to Azumane, i0019, i0060, i0095, i0135–i0136 | Repairs of missed tosses; the new quick is not shown working | CONDUCT; KNOWLEDGE | 4.2 to 4.8 |
+| HQ-CS-0084 | Kageyama | Refuses the wish with reasons, asks Oikawa, practises a toss that stops, i0008, i0020, i0052, i0084 | No question to Hinata; threat of i0037 not withdrawn | CONDUCT | 5.2 |
+| HQ-CS-0085 | Tsukishima | Refuses extra practice, explains it by talent and by the end of every career; blames himself for his brother's lie; asks the captains; asks whether he may stop Bokuto, i0117, i0159, i0161, i0171, i0180–i0182 | Not convinced by Yamaguchi; no statement on what moved him | REVEALED; CONDUCT | 4.7 to 4.12 |
+| HQ-CS-0086 | Yamaguchi | Turns from follower to critic of his friend; practises his serve, i0079, i0160–i0163 | Asks advice first; his own serve fails at i0162 | CONDUCT | 4.9, 4.11 |
+| HQ-CS-0087 | Azumane | From a vague fear of being eaten to 「負けるつもりは無い」 (“no intention of losing”), and a hit that restores order, i0010, i0131, i0136–i0137 | His serve still fails | REVEALED; CONDUCT | 4.1, 4.8 |
+| HQ-CS-0088 | Ukai | Joins the opponents of the change, then wants it; says that he does not know how; fetches advice; names the solution, i0021, i0025, i0028, i0065 | His warning about places goes to Takeda only | CONDUCT | 4.2 to 4.4 |
+| HQ-CS-0089 | Sugawara | Advises against the change, sets for the reserves and the synchronised attack, teaches Nishinoya, praises Hinata, i0020, i0072, i0095, i0098 | His toss fails in the set drawn | CONTINUED | 5.4 |
+| HQ-CS-0090 | Oikawa | Turns the measure of a hundred per cent to the hitter's wish, with declared pleasure in Kageyama's trouble, i0052–i0053 | Motive mixed | CONTINUED | 4.4 |
+| HQ-CS-0091 | Bokuto | Direct, tireless, ready to say what is lacking and what gave him pleasure; avoids a block and denies fleeing, i0116, i0172–i0176, i0183–i0184 | Seen for three days | first sustained evidence | 4.7, 4.11, 4.12 |
+| HQ-CS-0092 | Akiteru | Accepts the title of ace that his brother offers, maintains it, is found in the stand, i0150, i0153, i0158 | Known from memories only; his own thoughts are not given | first evidence | 4.10 |
+| HQ-CS-0093 | Ukai Ikkei | Teaches by letting the pupil fail as a blocker; gives the hitter the lead, i0049, i0055–i0061 | Judges the freak quick without having seen it | first sustained evidence | 4.4 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0118 | Hinata → Kageyama (updates 0106) | Hates being apologised to for his own defeat; felt him to be a partner; is sure of his ability | i0019, i0040, i0064 | 4.2 to 4.4 |
+| HQ-REL-0119 | Kageyama → Hinata (updates 0107) | His will is not needed; would not toss to one who misses; then works at the toss he wants; notices that he has changed | i0008, i0020, i0037, i0084, i0095–i0096 | 5.2 |
+| HQ-REL-0120 | Yachi → the pair | Throws the balls, fetches help, starts their practice again | i0034, i0038, i0111–i0112 | 5.2 |
+| HQ-REL-0121 | Oikawa ↔ Kageyama (updates 0096) | Asked for help with a bow; gives it as a rebuke | i0050–i0054 | 4.4 |
+| HQ-REL-0122 | Ukai Ikkei → Ukai; → Hinata | Scolds and enables; teacher of the first tempo | i0047–i0065 | 4.4 |
+| HQ-REL-0123 | Tsukishima → Akiteru, and back | Admiration that supplies the title; a lie kept up for him; guilt | i0150–i0159 | 4.10 |
+| HQ-REL-0124 | Yamaguchi → Tsukishima, and back (updates 0064, 0012) | Envy and admiration since childhood, then a reproach; admiration returned without assent | i0143–i0145, i0160–i0170 | 4.9, 4.11 |
+| HQ-REL-0125 | Kuroo → Tsukishima | Taunts, warns, apologises to Sawamura, instructs | i0110–i0117, i0123, i0181 | 3.3, 4.7 |
+| HQ-REL-0126 | Bokuto ↔ Tsukishima | Wants a blocker; names his weakness; answers his question for himself only; is made to change a hit | i0112–i0116, i0171–i0184 | 4.7, 4.11, 4.12 |
+| HQ-REL-0127 | Azumane ↔ Hinata (updates 0115) | Fear of being eaten, credit for having fired him and others, a claim to the ball; Hinata gives way | i0010, i0130–i0137 | 4.8 |
+| HQ-REL-0128 | Tsukishima ↔ Azumane | Asks him about talent that closes in; is given a sentence that asks nothing of him | i0130–i0131 | 4.8 |
+| HQ-REL-0129 | Hinata ↔ Tsukishima (updates 0021) | Rival who has everything he lacks; talent of another kind; turns away | i0117, i0177, i0185 | 4.11, 4.12 |
+| HQ-REL-0130 | Akaashi → Bokuto | Tells him the truth | i0184 | 4.12 |
+
+Other ties: scoped no change.
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0097 | 打たせてもらう, 打たされてる, つかせた (“be allowed to hit”, “be made to hit”, “made him tell”) | Hinata, Ukai, Tsukishima: who acts and who lets or makes | i0007, i0028, i0159 | 6 |
+| HQ-L-0098 | 意志, 意思 (“will”, “intention”) | Kageyama's prohibition and his report; Sugawara; Hinata | i0020, i0049, i0052, i0063 | 6 |
+| HQ-L-0099 | 100％ (“a hundred per cent”), extends HQ-L-0057 | Kageyama against the wish, Oikawa for it; Bokuto's 120 of his own strength | i0020, i0052, i0175 | 4.2, 4.4 |
+| HQ-L-0100 | カッコ悪い, カッコいい (“uncool”, “cool”) | Tsukishima of boys and in the stand, Yamaguchi of him, he of Yamaguchi, Hinata of skill | i0143–i0144, i0158, i0160, i0164–i0165, i0169 | 6 |
+| HQ-L-0101 | 喰われる, 貪り尽くす, 雑食 (“be eaten”, “devour”, “omnivorous”), extends HQ-L-0086 | Azumane, Takeda, Nekomata | i0010, i0085, i0100 | 4.6, 6 |
+| HQ-L-0102 | 置いてくる, 置いてかれる (“leave it there”, “be left behind”) | Kageyama of the toss; Hinata and Azumane of themselves | i0064, i0076, i0092 | 4.4, 4.5 |
+| HQ-L-0103 | たかが部活 (“just a club”) | V01 to Hinata's face; now to himself, in thought, and in a question to the captains, which Bokuto takes up | V01 i0145; i0119, i0159, i0171, i0175 | 4.7, 4.11 |
+| HQ-L-0104 | 必死 (“desperately”) | Tsukishima of his brother and to the captains | i0159, i0171 | 4.11 |
+| HQ-L-0105 | 伸びしろ (“room to grow”) | Takeda of weakness | i0011 | 4.1 |
+| HQ-L-0106 | 相棒 (“partner”) | Hinata of the past, the elder Ukai in the present | i0040, i0064 | 4.3, 4.4 |
+| HQ-L-0107 | 才能 (“talent”) | Tsukishima of Hinata and of a pressure from below; Sawamura of its limits | i0117, i0130, i0168 | 4.7, 4.11 |
+| HQ-L-0108 | 進化 (“evolution”), extends HQ-L-0092 | Ukai, Azumane, Nekomata | i0028, i0076, i0100 | 4.5, 4.6 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0025 | Tsukishima and Akiteru | Talk and practice between brothers at home | Affection and pride before the discovery | i0147–i0153 |
+| HQ-O-0026 | Kageyama | Gate and hall after the fight, without words | No comment on his mood | i0041 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0019 | Tsukishima | Taunt turned on himself, thought, memory, argument, question, polite talk to seniors, action | His brother in the present; his own account of the change | NOT_ASSESSED for modelling |
+| HQ-MC-0020 | Bokuto | Boast, plain criticism, a narrative of his own career, play | Doubt, defeat, his own team over time | NOT_ASSESSED for modelling |

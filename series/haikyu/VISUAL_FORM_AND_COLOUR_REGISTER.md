@@ -42,28 +42,29 @@ At checkpoints, test whether formal claims overfit memorable dramatic pages. Inc
 
 ## Current view
 
-Frontier: end of V09; V01 to V05 reconciled in [checkpoint 01](checkpoints/HQ_CP01.md). Page lists for every feature: [V01–V05](ledgers/HQ_VISUAL_COLOUR_V01_V05.md) and [V06–V10](ledgers/HQ_VISUAL_COLOUR_V06_V10.md) partitions.
+Frontier: end of V10; V01 to V05 reconciled in [checkpoint 01](checkpoints/HQ_CP01.md). Page lists for every feature: [V01–V05](ledgers/HQ_VISUAL_COLOUR_V01_V05.md) and [V06–V10](ledgers/HQ_VISUAL_COLOUR_V06_V10.md) partitions.
 
 | Feature to test in later volumes | Pattern so far | Caution |
 |---|---|---|
 | The abandoned toss redrawn (HQ-VX-0001, 0006, 0024) | Kageyama's private picture in V01, shared scene at V02 i0163, recalled by a stranger at V05 i0179; rarer from volume to volume | Rarity is no measure of recovery; whose memory V02 i0163 is stays open |
 | The view beyond the net (HQ-VX-0003, 0014, 0029, 0033) | Hinata's in V01 and V02; lost by Azumane, V03 i0044–i0045; a lane of light, V05 i0203, with Hinata's words reprinted; an open lane that closes, V06 i0023–i0024 (HQ-VX-0036) | Azumane had scored without it, V05 i0160 |
-| Pupil reflecting ball or person (HQ-VX-0002, 0007, 0026, 0035) | Kageyama's in V01 and V02; Hinata's, with Ikejiri's back, V05 i0126; Oikawa's, with Hinata, V06 i0124; none in Kenma's eyes, V04 i0060–i0065 | What the one who looks thinks is often not given; at V06 i0130 it is explained |
+| Pupil reflecting ball or person (HQ-VX-0002, 0007, 0026, 0035, 0056, 0057) | Kageyama's in V01 and V02; Hinata's, with Ikejiri's back, V05 i0126; Oikawa's, with Hinata, V06 i0124; none in Kenma's eyes, V04 i0060–i0065; in V10 Ukai in Hinata's, i0023, and the ball in Hinata's, i0082, i0094, i0135, where it leaves them before he stops | What the one who looks thinks is often not given; at V06 i0130 it is explained |
 | Close view of an eye; eyes shut or open (HQ-VX-0021, 0050) | With learning at V04 i0060–i0065 and i0104; in contest at V05 i0201; in V09 shut in the freak quick, open on the ball at i0178 and i0187, and named in words at i0176, i0188 and i0191 | Frequent anyway; count only with a changed action or words |
-| Black or blue gutters and grounds (HQ-VX-0004, 0013, 0019, 0025) | Memory, concentration, defeat; blue usual for memory in V05 and V06 (HQ-VX-0037) | The same defeat has both colours, so no code; blue again for every look back in V07 (HQ-VX-0040) and usual in V08 and V09, with black for remembered blocks |
+| Black or blue gutters and grounds (HQ-VX-0004, 0013, 0019, 0025) | Memory, concentration, defeat; blue usual for memory in V05 and V06 (HQ-VX-0037) | The same defeat has both colours, so no code; blue again for every look back in V07 (HQ-VX-0040) and usual in V08 to V10, with black for remembered blocks in V09 |
 | Ground of a single colour (HQ-VX-0032) | Behind decisive hits, V02 i0156, V03 i0108–i0109, V05 i0204; dark behind a toss or a feint, V06 and V07 (HQ-VC-0024) | Also behind a serve that is received, V05 i0156 |
 | Crosshair or ring with four ticks (HQ-VX-0011, 0020, 0028, 0043) | Round the ball in V02, round gaps and Hinata's body in V04, round a gap at V05 i0162, round Azumane at V06 i0023; at V08 i0077 and i0121 at the intended meeting of hand and ball | At V08 i0077 it is missed and a point won, at i0121 exact and the match lost; no fixed meaning over the volumes |
 | Arc in pale circles (HQ-VX-0022, 0027) | Softer tosses to Hinata, Azumane and others; compressed rings for the hard toss, V05 i0182 | Not tied to the ordinary quick alone |
-| Crows, cats and the banner 飛べ (“fly”) (HQ-VX-0005, 0017, 0023, 0030, 0031, 0048) | Reputation, title pictures, comic scenes; banner beside Azumane's back-row hits and behind the last ball, V08 i0125 | Partly the characters' own images; no crow found in the match with Date. V09 (HQ-VX-0051): crows on refuse beside an eagle, i0124–i0125; a chick, a grown crow and an empty nest, i0190–i0191 |
+| Crows, cats and the banner 飛べ (“fly”) (HQ-VX-0005, 0017, 0023, 0030, 0031, 0048) | Reputation, title pictures, comic scenes; banner beside Azumane's back-row hits and behind the last ball, V08 i0125 | Partly the characters' own images; no crow found in the match with Date. V09 (HQ-VX-0051): crows on refuse beside an eagle, i0124–i0125; a chick, a grown crow and an empty nest, i0190–i0191. V10 (HQ-VX-0058): crows in a bare tree, i0025, crows that eat everything, i0100 |
 | One picture across facing pages (HQ-VF-0036, 0040 to 0042) | Hinata's run along the net, three times in one picture, V07 i0170–i0171; in V09 a poster printed sideways, i0098–i0099, two grounds, i0124–i0125, three strangers, i0138–i0139, and a panel whose fold divides the pair, i0190–i0191 | No one function |
 | Crown and king (HQ-VX-0042, 0046) | Oikawa's image of Kageyama, V06 i0177; set down by a hand, V07 i0145; lifted off or flying away on cover and title page, V08 i0001, i0110 | A character's image in V06 and V07; on V08's cover and title page no character owns it |
 | Hand on an opponent's back (HQ-VX-0045) | Follows the score at V08 i0049, i0057, i0058, i0062, i0065 | First entry; nobody is shown imagining it |
 | An earlier picture repeated (HQ-VX-0044, 0049) | V08 i0121 resembles V02 i0012, with the same word; V09 i0178 prints V08 i0124 p1 again in a black frame | Quotation is certain at V09 i0178, an inference at V08 i0121 |
-| Hands (HQ-VX-0015, 0052) | Knowledge in the body, V03; regret, V05 i0121, i0123; Hinata's own hand looked at, V09 i0164, and Lev's raised after the block, V09 i0179 | Frequent in play |
+| Sun and moon (HQ-VX-0055) | Tsukishima on a crescent, Hinata before a sun, V06 i0015; back to back, V10 i0124–i0125; put into words by Yachi, i0178, and again at the end, i0185 | Other moons mark nights (V10 i0033, i0079, i0107) |
+| Hands (HQ-VX-0015, 0052) | Knowledge in the body, V03; regret, V05 i0121, i0123; Hinata's own hand looked at, V09 i0164, and Lev's raised after the block, V09 i0179; hatched arms in the block, Kuroo's and Tsukishima's, V10 i0115, i0182 (HQ-VR-0037) | Frequent in play |
 | Sentence broken at a page turn (HQ-VF-0001, 0010, 0015, 0019, 0025, 0028, 0033, 0038) | In every volume; at V07 i0013–i0014 and i0181–i0182 the reader is placed with the side deceived; at V08 i0121–i0122 the turn opens on the block | Serial habit; of interest when the turn reverses an expectation or changes the speaker |
 | Effect before its reason (HQ-VF-0034, 0037) | V07 i0015, i0018; V08 i0012–i0015, i0024–i0025, and the order of i0104 given at i0131 | Occurs in earlier volumes too; ask whose surprise is shared |
 | Rallies drawn twice or two drawn as one (HQ-VF-0011, 0014, 0023, 0030) | V02 i0152 and i0155; V03 i0090 and i0096; two halls in one rally, V05 i0111–i0112; one foot save, V06 i0044–i0045 and i0048 | Shirts, numbers and balls decide |
-| Lettering without balloon or tail (HQ-VR-0001 to 0014, 0017, 0022, 0023, 0026) | In every volume; at V07 i0141 two kinds of type divide one train of thought; at V09 i0190–i0191 in the second person, with no face near (HQ-VR-0030) | Never assign a voice without argument (HQ-D-0001); small tails need enlarging (HQ-VR-0019, HQ-VR-0025, HQ-VR-0027) |
+| Lettering without balloon or tail (HQ-VR-0001 to 0014, 0017, 0022, 0023, 0026) | In every volume; at V07 i0141 two kinds of type divide one train of thought; at V09 i0190–i0191 in the second person, with no face near (HQ-VR-0030); at V10 i0136 in quotation marks over a closed mouth (HQ-VR-0034) | Never assign a voice without argument (HQ-D-0001); small tails need enlarging (HQ-VR-0019, HQ-VR-0025, HQ-VR-0027) |
 
 Colour identifies schools and separates sides by bibs; V03 i0146 shows a colouring error and V09 i0151 a wrong number, so position, hair and sleeves decide in doubt (HQ-VC-0009, HQ-VC-0030). The ball changes colour between tournament and practice (HQ-VC-0010), and ball and shirt told two matches apart in V05 (HQ-VC-0017). HQ-VA-002 is narrowed by the edition's own statement on colouring; the relation to a monochrome edition stays open. Quiet pages with regular panels carry much of the evidence and should be entered as carefully as the striking ones.
 
@@ -71,9 +72,9 @@ Colour identifies schools and separates sides by bibs; V03 i0146 shows a colouri
 
 | Administrative ID | Initial condition | State | Required evidence |
 |---|---|---|---|
-| HQ-VA-001 | V01 to V09 inspected in full; later volumes not inspected | CLOSED for V01 to V09 (`HQ-TX-0001` to `HQ-TX-0009`); OPEN beyond | Actual readable STILL_IMAGE evidence and deterministic mapping |
+| HQ-VA-001 | V01 to V10 inspected in full; later volumes not inspected | CLOSED for V01 to V10 (`HQ-TX-0001` to `HQ-TX-0010`); OPEN beyond | Actual readable STILL_IMAGE evidence and deterministic mapping |
 | HQ-VA-002 | Colour provenance and monochrome equivalence unknown | OPEN; linked HQ-SG-002 | Specific authorized comparative/provenance verification |
-| HQ-VA-003 | Facing pages and page turns established for V01 to V09; recurrences known only within these volumes | IN_PROGRESS | Exact facing-page evidence and repeated/counterexample inspection |
+| HQ-VA-003 | Facing pages and page turns established for V01 to V10; recurrences known only within these volumes | IN_PROGRESS | Exact facing-page evidence and repeated/counterexample inspection |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -89,3 +90,4 @@ Colour identifies schools and separates sides by bibs; V03 i0146 shows a colouri
 | HQ-VH-010 | 2026-12-26 | Volume 07 integrated under `HQ-TX-0007` | Form, lettering, colour and recurrence rows in the V06–V10 partition; the run across facing pages and the crown added to the current view |
 | HQ-VH-011 | 2026-12-27 | Volume 08 integrated under `HQ-TX-0008` | Form, lettering, colour and recurrence rows in the V06–V10 partition; the ring at two meetings, the hand on the back, the repeated early picture and effect before reason added to the current view |
 | HQ-VH-012 | 2026-12-27 | Volume 09 integrated under `HQ-TX-0009` | Form, lettering, colour and recurrence rows in the V06–V10 partition; shut and open eyes, the pictures across facing pages and the reprinted block added to the current view |
+| HQ-VH-013 | 2026-12-27 | Volume 10 integrated under `HQ-TX-0010` | Form, lettering, colour and recurrence rows in the V06–V10 partition; sun and moon, the ball that leaves the eyes, hatched arms and lettering in quotation marks added to the current view |
