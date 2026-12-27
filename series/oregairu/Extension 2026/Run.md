@@ -32,8 +32,8 @@ macrp_run:
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
   pull_request: 1114
-  last_audited_head: 184e92ef18904525c8b1c923da2d28ca8a4ebf21
-  last_verified_checkpoint: 184e92ef18904525c8b1c923da2d28ca8a4ebf21
+  last_audited_head: 1e65459244bb790f0242c188d4c001f3a7a8dd6f
+  last_verified_checkpoint: 1e65459244bb790f0242c188d4c001f3a7a8dd6f
 ```
 
 ## Mandate, holds and eligibility
@@ -175,3 +175,11 @@ The coordinator finished a direct Japanese return on every ELP observation. The 
 | SU26, 210 merged windows in 152 spines | 9,682 | 9,516 | 41,029 | 40,267 |
 
 The union covers 316 spines. **23,722 raw positions, 23,107 with text**, remain outside this count. Other windows overlap, and the samples intentionally overrepresent high-consequence decisions. The roster and calendar in V07.5 S8–9 also received SU26 visual attention. No lexical or visual search adds to paragraph counts. The remaining main tasks include model, monograph and suite audit, rulings, synthesis, eligibility, separate R/T findings, candidate construction and independent tests. X26 remains at A03. The sealed packet stays closed. No release status changes.
+
+### Ordinary life in eleven profiles
+
+GitHub audit 52053683066 passed `1e65459244bb790f0242c188d4c001f3a7a8dd6f` with 609 tests. [Everyday](Everyday.md) gives a proposed return on each of the 816 ELP keys, 781 distinct addresses, with eleven separate profiles. [Choices](Choices.md) resolves the 98 EL26 tests. Count 41 major, 42 minor, one editorial and 14 retained, no critical. These are decisions on tests for reuse. Deduplication across layers and the separate reconstruction and verification passes are still due. The vocabulary problem in test 94 has a demonstrated retrieval cost but no demonstrated change in a particular prediction. It is minor here.
+
+The provisional §6.3 codes give 126 explicit preferences or aversions within their stated limits, 31 repeated voluntary choices, 343 situational choices, 98 accommodations, nine instances of imposed conduct and 209 unknowns. These describe rows. A person and an object can recur. [RC10a](References.md#rc10a--after-direct-examination-of-all-816-contexts) distinguishes the lexical hit from the evidentiary return on Komachi's answer. All five cases with multiple candidate positions were reviewed.
+
+[CO26d](CO26.md) adds 29 raw positions, 28 with text, in 2,311 positions checked here. Numbered retrospective union at this checkpoint is 41,058 of 64,751 raw, 40,295 of 63,374 with text, across 316 of 763 spines in 18 books. Outside that union remain 23,693 raw, 23,079 with text. The sampling limitations above still apply. X26 is at A03. No sealed content opened, rule revision or change in authority.
