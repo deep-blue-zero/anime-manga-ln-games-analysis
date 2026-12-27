@@ -363,3 +363,85 @@ Other ties: scoped no change.
 | ID | Subject | Channels present | Missing | State |
 |---|---|---|---|---|
 | HQ-MC-0027 | Ennoshita | Speech to equals, seniors and coach; thought under strain; memory; an evaluation of himself alone; judgements of others | Conduct with the first-years outside play; what he says of the captaincy now; home beyond one memory | NOT_ASSESSED for modelling |
+
+## Volume 15
+
+Arguments are in the [volume reading](../readings/HQ_COL_V15_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V15 unless marked V01 to V14.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-099 | 黄金川貫至 | こがねがわ かんじ, i0015, i0028 | Koganegawa Kanji | i0013; i0015 | Date Technical, first-year, setter, number 7, 191.5 cm (i0015, i0028) |
+
+**Name records.** Full names for members of HQ-SUB-058: 作並浩輔 (さくなみ こうすけ, Sakunami Kōsuke), first-year, libero, number 13 (i0031). Further players and the manager of Date Technical, kept under HQ-SUB-058: 女川太郎 (おながわ たろう, Onagawa Tarō), second-year, wing spiker, 175.2 cm, called パンタロン (“pantaloons”) at i0041 (i0048); 吹上仁悟 (ふきあげ じんご, Fukiage Jingo), first-year, middle blocker, 186.3 cm, and 滑津舞 (なめつ まい, Nametsu Mai), second-year, manager (i0068). HQ-SUB-087 Kyōtani: second-year, wing spiker, number 16, 178.8 cm (i0125, i0136). HQ-SUB-057 Futakuchi is called the new captain (i0056).
+
+**Rows taken out of the root register** (finished, state unchanged since their volume): HQ-SUB-003 Izumi Yukitaka and HQ-SUB-004 Sekimukai Kōji, middle-school friends of Hinata (V01 i0011); HQ-SUB-076 Towada Yoshiki, captain, and HQ-SUB-077 Akimiya Noboru, former captain of Ōgiminami (V12 i0021, i0034, i0046, i0066); HQ-SUB-080 Komaki Yuzuru, captain and setter of Kakugawa (V12 i0112); the ties HQ-REL-0155 to HQ-REL-0157, HQ-REL-0168 to HQ-REL-0171, HQ-REL-0174, HQ-REL-0188 and HQ-REL-0189, whose content stands in the V11 to V14 sections above. The root register keeps the names.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0156 | Koganegawa | Obeys every instruction, sets badly, carries the ball from high to high, closes the wall and opens it on the last ball; promises to stop anybody, i0013–i0026, i0033, i0041–i0042, i0050–i0058 | His smash succeeds at 21–24 | First evidence | 4.1 to 4.3 |
+| HQ-CS-0157 | Futakuchi, Aone | Captain who must find words for an obedient junior and remembers his own insolence; admits that he knew Moniwa's worth. Aone bears the fault of the collision, corrects a promise, vows to stop Hinata, i0017, i0026, i0056–i0059 | The vow is a thought; the revenge has not taken place | CONDUCT | 4.1, 4.3 |
+| HQ-CS-0158 | Yamaguchi | Tells Yachi of the missed serve and his fear, counts it as a possible cause of the defeat, asks to be sent in, i0062–i0064, i0211 | The request is not answered on the page | KNOWLEDGE; CONDUCT | 4.4, 4.11 |
+| HQ-CS-0159 | Kageyama | Admits fear; explains multiplication and places Oikawa above himself; names Hinata's fault and kicks him; hides him, gives him a back-row attack and is read; scores as a hitter, i0064–i0065, i0100–i0101, i0154, i0166–i0170, i0188–i0190 | Calms himself with effort after the block | KNOWLEDGE; CONDUCT | 4.4, 4.5, 4.9, 4.10 |
+| HQ-CS-0160 | Hinata | Afraid too; excepts Karasuno; long without the ball; loses and regains sight of the block; is led into the open line, blocks by waiting, admires Kyōtani, is late when he looks at Matsukawa, i0065–i0066, i0095–i0106, i0112–i0118, i0158, i0199–i0204 | That he chose the direction at i0105 is inferred | CONDUCT | 4.4 to 4.11 |
+| HQ-CS-0161 | Sawamura | Says that he is well; covers with a mixed record; explains Oikawa's risk; is struck by the ace, i0072, i0082, i0098, i0123, i0144, i0146, i0176–i0178 | The words at i0178 have no balloon | CONDUCT | 4.7, 4.10, 5.2 |
+| HQ-CS-0162 | Sugawara | Goes in willing to do all he can, is nervous, serves at one man, digs, sets for Kageyama, and wanted to bring the score level, i0171, i0182–i0190, i0196 | No page connects this with his idea of V11 | CONDUCT | 4.10 |
+| HQ-CS-0163 | Oikawa | Says that Karasuno are strong; misses two serves at raised force and serves an ace; corrects Kindaichi for Kyōtani's sake, uses Kyōtani's anger, deceives, blocks Hinata alone; Iwaizumi refuses his cautious set, i0043, i0076, i0121–i0123, i0138–i0151, i0159–i0170, i0176–i0177, i0201–i0205 | What he planned for the set is not stated | CONDUCT | 4.2, 4.5, 4.7 to 4.11 |
+| HQ-CS-0164 | Kyōtani | Snatches a ball and ends a set; hits fully after failure; blocked, in the net, serves out; then scores four times and serves an ace from 16–17 on, i0125–i0135, i0140–i0160, i0195–i0207 | That he plays for the team is not shown | CONDUCT | 4.7 to 4.11 |
+| HQ-CS-0165 | Iwaizumi | Refuses the cautious set and wins the match; punishes danger first; is the only one whom Kyōtani obeys, i0043–i0052, i0135–i0137 | His own thoughts are few | CONDUCT | 4.2, 4.3, 4.7 |
+| HQ-CS-0166 | Kindaichi | Run down, says that he is well; hesitates, is corrected, scores on the run; learns from Matsukawa, i0117, i0127, i0135, i0145, i0150 | Serves out at i0202 | CONDUCT | 4.7, 4.8, 5.2 |
+| HQ-CS-0167 | Matsukawa, Hanamaki, Watari | Do each other's work: one steers a hitter without touching the ball, one sets and takes over receives, one sets in the air and passes as a lure, i0020, i0113–i0117, i0154, i0163–i0164, i0194–i0198 | Hanamaki names the price of the exemption | REVEALED | 4.1, 4.6, 4.9, 4.11 |
+| HQ-CS-0168 | Ukai, Irihata, Mizoguchi | Ukai sends in a second setter and asks himself what Aoba were doing; Irihata stakes on Kyōtani and postpones correction; Mizoguchi would have used another, i0123, i0156, i0160, i0171, i0207–i0210 | To whom Ukai says that he knows is not shown | CONDUCT | 4.7, 4.9 to 4.11 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0190 | Oikawa → Kyōtani, and back (updates 0161) | Permits within limits, serves his mood, uses his anger, praises his body; is given no answer in words, but calls for the ball | i0136, i0140, i0151, i0159, i0201, i0203 | 5.2 |
+| HQ-REL-0191 | Kyōtani ↔ Iwaizumi | Obeys him alone, after losing every contest; is struck because the play was dangerous | i0135–i0137 | 4.7, 4.8 |
+| HQ-REL-0192 | Iwaizumi → Oikawa (updates 0105) | Asks for the usual set and to be allowed the contest; trusts his first serve and answers a miss with “next” | i0043, i0077, i0122 | 4.2, 4.5, 5.2 |
+| HQ-REL-0193 | Oikawa → Kindaichi (updates 0078) | Corrects him for hesitating beside Kyōtani and gives him the ball on the run | i0145, i0150 | 4.8 |
+| HQ-REL-0194 | Aoba's third-years → Oikawa (updates 0076) | Say his customary sentence to him first, with a price for a miss | i0077–i0081 | 4.5 |
+| HQ-REL-0195 | Kageyama → Oikawa (updates 0150), and back | Places him above himself; Oikawa blocks his surprise and explains that he had the same idea | i0065, i0169–i0170 | 4.4, 4.9 |
+| HQ-REL-0196 | Hinata ↔ Kageyama (updates 0184) | Excepts Karasuno from Oikawa's superiority; is kicked and calmed by a man who needs calming; is hidden and used on a sign; envies his straight hit | i0065–i0066, i0101, i0166–i0170, i0190 | 5.2 |
+| HQ-REL-0197 | Sugawara ↔ Kageyama (updates 0084, 0085) | Confer; one leaves the setting to the other in order to hit | i0182, i0188–i0190 | 5.2 |
+| HQ-REL-0198 | Yamaguchi → Yachi | Tells her what he fears; she advises saying it aloud and is taken ill for him | i0062–i0064 | 4.4 |
+| HQ-REL-0199 | Yamaguchi → Ukai (answers 0180) | Asks to be sent in | i0211 | 4.11 |
+| HQ-REL-0200 | Aone → Koganegawa; Futakuchi → Koganegawa | Bears the fault for him and corrects his promise; scolds, advises and remembers himself | i0017, i0026, i0030, i0058 | 4.1 to 4.3 |
+| HQ-REL-0201 | Date's third-years ↔ second-years (updates 0080) | Scorn and insolence as affection; one plain admission of Moniwa's worth; a demand to come and train | i0056–i0058 | 4.3 |
+| HQ-REL-0202 | Aone → Hinata (updates 0172) | Vows in thought to stop him next time; Hinata looks back | i0059 | 4.3 |
+| HQ-REL-0203 | Hinata → Kyōtani | Envies his name, prepares to meet him, finds him cool, pities him for not knowing the feint | i0140, i0149, i0156, i0158 | 4.8, 4.9 |
+
+Other ties: scoped no change.
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0161 | 〝3枚目〞 (“‘the third one’”) | Of the third blocker, counted like a sheet; also the comic role | i0007, i0040 | 4.1 |
+| HQ-L-0162 | 〝高い場所〟から〝高い場所〟へ (“from the ‘high place’ to the ‘high place’”) | Oiwake of the reduced task | i0033 | 4.2 |
+| HQ-L-0163 | 伸びしろ (“room to grow”) | Kamasaki of Koganegawa: a lack turned into a possession | i0056 | 4.3 |
+| HQ-L-0164 | 〝足し算〟, 〝かけ算〟 (“‘addition’, ‘multiplication’”), extends HQ-L-0137 | Kageyama of what a setter does with six; compare 〝6人〞, HQ-L-0071 | i0065 | 3, 4.4 |
+| HQ-L-0165 | 信じてる (“we believe in you”), extends HQ-L-0052 | Said to Oikawa by his team, of one serve and with a price | i0077 | 4.5 |
+| HQ-L-0166 | 決める, 決まっている (“score”, “it is settled”) | Hanamaki over Oikawa's serve | i0081 | 4.5 |
+| HQ-L-0167 | 歯車 (“gears”) | Takeda of Aoba; then in words without an owner, put out of order | i0114, i0129 | 4.6, 4.7 |
+| HQ-L-0168 | 狂犬ちゃん, 〝狂犬〟 (“little Mad Dog”, “‘mad dog’”), 牙 (“fang”), 狼 (“wolf”) | Oikawa, Hinata, Kunimi of Kyōtani | i0137, i0140, i0145, i0151 | 6 |
+| HQ-L-0169 | 〝諸刃の剣〟 (“‘double-edged sword’”), 生かす (“make live, put to use”) | Ukai and Oikawa, without hearing each other | i0158, i0164 | 6 |
+| HQ-L-0170 | お互い様 (“the same for both sides”) | Of not yielding and of having trained | i0178 | 4.10 |
+| HQ-L-0171 | 〝谷間〟 (“‘valley’”) | Shimada of the weakest rotation | i0186 | 4.10 |
+| HQ-L-0172 | かかる, かける, 手のかかる (“start”, “spend”, “troublesome”) | Oikawa, Ukai and Irihata of Kyōtani | i0201, i0208, i0209 | 4.11 |
+| HQ-L-0173 | クロス read こっち (“cross”, “this way”) | Matsukawa to Hinata | i0116 | 4.6 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0037 | Yachi, Yamaguchi, Shimizu | Before the match: stomach medicine, a confession, a comic illness | Fear is told to a person who is not his friend from childhood | i0062–i0064 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0028 | Oikawa (extends HQ-MC-0016) | Talk to team, rivals and a difficult teammate; thought during play; account of a forecast; serving | Home; an answer to a further defeat | NOT_ASSESSED for modelling |
+| HQ-MC-0029 | Kyōtani | Play, a few blunt sentences, others' accounts | Thought, reasons, any calm scene | NOT_ASSESSED for modelling |

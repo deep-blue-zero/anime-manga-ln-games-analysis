@@ -110,3 +110,27 @@ Witness HQ-WV-0014: identity VERIFIED, admission ADMITTED, all 193 images inspec
 | HQ-PG-0169 | i0190–i0193 | Colophon, spine and flaps, inner covers | REVIEWED_MATERIAL for the publication data; the rest NO_MATERIAL_ADDITION | Paratext |
 
 Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.
+
+## Volume 15
+
+Arguments are in the [volume reading](../readings/HQ_COL_V15_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V15 unless marked V01 to V14.
+
+Witness HQ-WV-0015: identity VERIFIED, admission ADMITTED, all 221 images inspected on 2026-12-27 by the principal and the reviewer, and by the specialist as composites; closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0170 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring |
+| HQ-PG-0171 | i0007–i0028 | Chapter 126 〝3枚目〞 (“‘The Third One’”) | REVIEWED_MATERIAL | i0008 blank but for the logo; i0028 profile of Koganegawa |
+| HQ-PG-0172 | i0029–i0048 | Chapter 127 金の赤子 (“The Golden Baby”) | REVIEWED_MATERIAL | i0048 profile of Onagawa |
+| HQ-PG-0173 | i0049–i0068 | Chapter 128 鉄壁は何度でも築かれる (“The Iron Wall Is Built Again and Again”) | REVIEWED_MATERIAL | i0068 profiles of Fukiage and Nametsu |
+| HQ-PG-0174 | i0069–i0088 | Chapter 129 新生・烏野 (“Karasuno Reborn”) | REVIEWED_MATERIAL | i0088 note by the author on the coin toss: after Sawamura had chosen to receive, Oikawa would strictly have chosen the court |
+| HQ-PG-0175 | i0089–i0108 | Chapter 130 払拭 (“Wiping Away”) | REVIEWED_MATERIAL | i0108 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0176 | i0109–i0130 | Colour picture and chapter 131 青葉城西の歯車 (“The Gears of Aoba Jōsai”) | REVIEWED_MATERIAL | i0130 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0177 | i0131–i0152 | Colour page and chapter 132 壊し屋 (“The Wrecker”) | REVIEWED_MATERIAL | i0132 and i0152 NO_MATERIAL_ADDITION |
+| HQ-PG-0178 | i0153–i0172 | Chapter 133 セッター対決 ROUND2 (“Duel of the Setters, Round 2”) | REVIEWED_MATERIAL | i0172 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0179 | i0173–i0192 | Chapter 134 お互い様 (“The Same for Both Sides”) | REVIEWED_MATERIAL | i0192 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0180 | i0193–i0211 | Chapter 135 スロースターター (“Slow Starter”) | REVIEWED_MATERIAL | Last chapter of the volume |
+| HQ-PG-0181 | i0212–i0215 | Additional comic page to chapter 127, i0212; text by the author, i0213; poster and page of an extra comic, HAIKYU FIGHTER, i0214–i0215 | REVIEWED_MATERIAL, i0213–i0215 kept apart from the main story | i0212: Tsukishima on the skill of Date's block |
+| HQ-PG-0182 | i0216–i0221 | Colophon, logo, spine and flap, back cover, inner covers | REVIEWED_MATERIAL for the publication data; the rest NO_MATERIAL_ADDITION | Paratext |
+
+Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt. One numbering slip: at i0045 a blocker wears 17, although hair and place make him Kindaichi.

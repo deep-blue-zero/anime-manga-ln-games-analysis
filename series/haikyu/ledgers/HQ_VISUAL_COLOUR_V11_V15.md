@@ -161,3 +161,41 @@ Arguments are in the [volume reading](../readings/HQ_COL_V14_READING.md); sectio
 | HQ-VX-0083 | i0145 | One arm drawn twice, dark and light; compare the hatched arms of HQ-VR-0037 | A late change; purpose not shown | 4.7, 7 |
 
 No modality debt.
+
+## Volume 15
+
+Arguments are in the [volume reading](../readings/HQ_COL_V15_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V15 unless marked V01 to V14.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0072 | i0022–i0025, i0051–i0053 | The wall of iron slabs seen from outside as it closes, then from inside as it opens between Koganegawa's arms | The same eagerness fills one gap and makes another | The page does not say that another blocker would have stopped the ball | 4.1, 4.3, 7 |
+| HQ-VF-0073 | i0114 and i0117; i0161 and i0164; i0166 and i0168 | Talk is shown, or only the start of the one addressed; the content comes when it takes effect | Places the reader with the side that does not know | In the third case the plan fails; the form announces no success | 4.6, 4.9, 7 |
+| HQ-VF-0074 | i0120–i0122 | The serve takes a whole left-hand page between two receivers; the turn shows it out | A turn that reverses an expectation | Serial habit | 4.7 |
+| HQ-VF-0075 | i0125–i0129 | A grey figure crosses the panel, then hangs above everybody after the turn | The unnoticed player is noticed too late | None | 4.7, 7 |
+| HQ-VF-0076 | i0175–i0178 | A wide picture of the ace without sound words, then the captain from behind and in profile across the turn | The point is told as a shock to one person | The words have no balloon | 4.10 |
+| HQ-VF-0077 | i0210–i0211 | A player cut off above the shoulders; on the facing page he is Yamaguchi | The request is prepared before the speaker is known | None | 4.11 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0058 | i0102, i0104 | 「もう一回」, 「行け」 (“once more”, “go”) without balloons; 「あの絶望の一本を」 … 「ブッ壊せ」 (“that one ball of despair”, “smash it”), one sentence begun in the black frame and ended over the breaking stone | Open mouths at i0102, but no owner is fixed; that the two parts belong together is an inference from the syntax | 4.5, 6 |
+| HQ-VR-0059 | i0129 | The sentence on gears put out of order, over cogwheels | Takeda is plausible, the narration possible | 4.7 |
+| HQ-VR-0060 | i0082 | One balloon reaching from Sawamura's panel into Oikawa's, 「くっそ相変わらず…!!」 (“damn, as ever…!!”) | A shared line or either man's | 6 |
+| HQ-VR-0061 | i0116, i0158 | Matsukawa's words to Hinata, Oikawa's assent, beside the figures without balloons | Whether they are spoken is not shown | 4.6, 4.9 |
+| HQ-VR-0062 | i0059, i0140, i0151, i0163–i0164, i0207–i0208 | Thoughts without balloon whose owner is certain from face and place | None for the owner | 6 |
+| HQ-VR-0063 | i0177–i0178 | A slap that brings back to reality, across a page turn | Most probably Sawamura's | 4.10 |
+| HQ-VR-0064 | i0188–i0189 | 「烏野の攻撃」 with the reading スパイカー, 「実質5枚!?」 (“Karasuno's attackers”, “in effect five!?”) without a tail, over one picture on two pages | Follows Kindaichi's balloon in the panel before, so that he is a plausible owner; not fixed | 4.10 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0047 | i0097, i0102–i0103, i0118–i0119 | Black for the summer's last ball and for Ukai's look back; blue frame for the four months between | Extends HQ-VC-0045 | 7 |
+| HQ-VC-0048 | i0095, i0147, i0167, i0189 | Navy ground with outlined hitters at the moment of the set | The choice of the setter is shown as a choice; extends HQ-VC-0024 | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0084 | i0023, i0051–i0052 | The ring with four ticks beside Aone and between Koganegawa's own arms | Round a gap in both, as at V05 i0162 (extends HQ-VX-0043) | 4.1, 4.3 |
+| HQ-VX-0085 | i0104–i0105 | The wall before Hinata of stone, without a Date player; i0022–i0025 of iron | The image is detached from its team; or stands for the memory of V08 | 7 |
+| HQ-VX-0086 | i0046–i0052, i0128 and i0133 | The last ball told twice across a chapter break | The second telling changes the sense: the blocker's thought; the ball is out | 4.3, 4.7 |
+| HQ-VX-0087 | i0084–i0086, i0020–i0021, i0197–i0198 | Liberos set in a jump, Nishinoya once and Watari twice; compare V11 i0100–i0101 | The first of Watari's is blocked, the second scores | 4.1, 4.5, 4.11 |
+| HQ-VX-0088 | i0126–i0129 | V10 i0134–i0136 and V13 i0211: two players at one ball | Here no call is printed and the owner is named afterwards | 4.7 |
+
+No modality debt.

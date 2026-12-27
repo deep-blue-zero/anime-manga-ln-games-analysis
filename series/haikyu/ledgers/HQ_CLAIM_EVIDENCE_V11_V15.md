@@ -348,3 +348,87 @@ Frozen on 2026-12-27 before any page of the volume and before its chapter titles
 | HQ-F-0063 | Somebody accuses himself and is limited by a teammate | Open blame, or no word of guilt | Supported, i0012, i0018, i0093 |
 | HQ-F-0064 | Karasuno win; Hinata wins a point off the blockers' hands in the manner discussed by Ukai | Defeat; or speed and feints only | First part supported, i0152. Second part not supported: his failed ball touches nobody (i0077), the last goes off a receiver's arms (i0147, i0151) |
 | HQ-F-0065 | Yamaguchi serves, and it is not an unqualified success | He does not serve, or scores directly at his first attempt | Supported, i0043–i0059 |
+
+## Volume 15
+
+Arguments are in the [volume reading](../readings/HQ_COL_V15_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V15 unless marked V01 to V14.
+
+Evidence rows were checked against the image on 2026-12-27 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0322 | i0013–i0026 | OBSERVATION, EVALUATION by a character | Koganegawa's failures, the second-ball attack read by Watari, the third blocker closes; “that one just now was fine” | 4.1 |
+| HQ-E-0323 | i0030–i0034, i0041–i0042 | OBSERVATION, EVALUATION by a character | Reduced task told by the coach; receive to the high place; advice remembered and carried out | 4.2 |
+| HQ-E-0324 | i0040–i0052 | OBSERVATION, SELF_REPORT | Cautious set refused; heights of blockers and hitter; ball between the arms | 4.2, 4.3 |
+| HQ-E-0325 | i0062–i0066 | SELF_REPORT | Yamaguchi's fear; Kageyama on addition and multiplication; Hinata's exception | 4.4 |
+| HQ-E-0326 | i0072–i0081 | SELF_REPORT, OBSERVATION | Sawamura is lively; Oikawa on Karasuno; trust with a price | 4.5 |
+| HQ-E-0327 | i0082–i0086 | OBSERVATION | Overpass, dig, the libero's set, Azumane's point | 4.5 |
+| HQ-E-0328 | i0095–i0110 | OBSERVATION, EVALUATION by a character | First quick blocked, fault named, second passes the arms | 4.5 |
+| HQ-E-0329 | i0112–i0119 | OBSERVATION, INFERENCE by a character | Choice of course recognised; run steered into an open line; block after waiting; answer over the block | 4.6 |
+| HQ-E-0330 | i0121–i0135 | OBSERVATION, INFERENCE by a character | Serve out and its reading; Kyōtani's entry; the snatched ball; order of the reproaches | 4.7 |
+| HQ-E-0331 | i0136–i0151 | OBSERVATION, SELF_REPORT | Permission and condition; ball for the mood; hesitation; decoy of appetite | 4.8 |
+| HQ-E-0332 | i0154–i0160 | OBSERVATION, EVALUATION by a character | Hanamaki's set, a call not followed, three failures and a point; correction postponed | 4.9 |
+| HQ-E-0333 | i0161–i0165 | OBSERVATION, SELF_REPORT | Arrangement before the serve, pass as a lure, one and a half blockers | 4.9 |
+| HQ-E-0334 | i0162, i0166–i0170 | OBSERVATION, account of a character | Hinata hidden, back-row attack, blocked by Oikawa, his explanation | 4.9 |
+| HQ-E-0335 | i0175–i0181 | OBSERVATION, SELF_REPORT | Ace; “the same for both sides”; the short ball | 4.10 |
+| HQ-E-0336 | i0171–i0174, i0182–i0191 | OBSERVATION, EVALUATION by a character | Sugawara's entry, serve at one man, two setters, five attackers; Shimada on rotation | 4.10 |
+| HQ-E-0337 | i0194–i0207 | OBSERVATION | Kyōtani taken out of the reception; four points and an ace; Watari's set in the air | 4.11 |
+| HQ-E-0338 | i0200–i0201, i0205 | EVALUATION by a character, SELF_REPORT | Onlookers, Oikawa on Kyōtani and on not noticing | 4.11 |
+| HQ-E-0339 | i0207–i0209 | INFERENCE by a character, EVALUATION by a character | Ukai's question about the set; Irihata's description of the player | 4.11 |
+| HQ-E-0340 | i0211 | OBSERVATION | Yamaguchi asks to be sent in | 4.11 |
+| HQ-E-0341 | i0212 | EVALUATION by a character | Tsukishima: Date's block is skill, not size | 9 |
+
+Earlier pages reopened for these rows: V06 i0059; V07 i0038–i0039, i0042–i0043, i0135; V08 i0036–i0041, i0122–i0123; V10 i0052, i0099; V11 i0100–i0101, i0108–i0109, i0142–i0143; V12 i0174–i0177, i0186–i0187; V14 i0163, i0166–i0167.
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0014.v11 | As v10, with this addition. In V15 Sugawara is sent in at 14–17, serves twice at one man, digs, sets, and frees Kageyama as a hitter; two points are won on his serve (i0182–i0190). This is probably the idea of V11 i0109 | high for the events, moderate for the connection | HQ-E-0336 | No line connects the two; in V11 he wanted the hitting side (V11 i0143), here he sets; Ukai calls him in (i0171) | He explains the idea, or it returns with him as a hitter |
+| HQ-C-0035.v7 | As v6, with these additions. Kageyama states the measure as multiplication and places himself below Oikawa (i0065). Kyōtani, a player with a tremendous quirk of the kind he had supposed (V12 i0174–i0175), scores much, by a high first ball, sets after errors, deception and exemption, and by sets of Hanamaki and Watari (i0140–i0165, i0194–i0204) | high for the statements and events | HQ-E-0324, 0325, 0331 to 0333, 0337 | Iwaizumi refuses a considerate set (i0043); Kyōtani snatches a ball, collides twice and looks dark as a decoy (i0127, i0147, i0151). The test of V12 stays open: he scores in the team; that he plays for it is not shown | Kyōtani gives up a ball, or says for whom he plays |
+| HQ-C-0040.v8 | As v7, with this addition. In V15 Hinata is, as far as the searched pages show, for the first time one hitter among several who run at once: from the back row beside Tsukishima and Azumane, blocked (i0167–i0169), and as one of five with Sugawara setting, where Kageyama scores (i0188–i0190) | high for the cases, moderate for the relation to the coaches' image | HQ-E-0334, 0336 | No page calls this a synchronized attack, or his run the new quick; ordinary cases stand beside it (i0085, i0157, i0162) | The quick itself scores while the others run |
+| HQ-C-0041.v2 | Oikawa gives two explanations of his forecasts: in V08 Kageyama's growing trust (V08 i0131, i0137), in V15 a judgement of the moment that both shared (i0169–i0170). The second supports the older rival, that the best attack is predictable for an equal setter | high for both statements, moderate to low for trust as the cause in V08 | HQ-E-0334 | Both are given after the event by the same man; the second does not by itself lower the first; Matsukawa is surprised (i0168) | Kageyama gives a ball that Oikawa himself would not give |
+| HQ-C-0047.v5 | As v4, with these additions. The first of the match is blocked (i0099). The first ball that Hinata visibly directs in answer to a block, on a run along the net, is dug because that line had been left open (i0116–i0117); others are dug by Iwaizumi and Kindaichi (i0146, i0154, i0199). The second quick passes beside the arms that had stopped the first (i0104–i0106), and an opponent finds that his choice of course is no accident (i0112) | high for the cases, moderate for the choice at i0105 | HQ-E-0328, 0329 | The second toss was simply better | He uses the line that a block means to forbid, and scores |
+| HQ-C-0056.v1 | In V15 two players who do not yet fit, Koganegawa and Kyōtani, are made useful by tasks, balls and exemptions that others arrange, and each also costs his team a decisive ball | high for the cases, moderate for the dependence | HQ-E-0322 to 0324, 0330 to 0333, 0337 to 0339 | Kyōtani is arranged for and fails (i0155, i0158); his ace and the angle of his first hit are his own (i0142–i0143, i0206); a slow starter may need time more than teammates (i0209). HQ-C-0055 concerns a changed task, HQ-C-0035 the measure of a setter | A stretch in which Kyōtani scores without such help |
+| HQ-C-0057.v1 | In the V15 match an attack is disguised by what the opponent expects of the setter or the blocker: an open line, a hit by Kyōtani, a bad receive (i0116–i0117, i0149–i0150, i0163–i0165). Where the expectation is shared the disguise fails (i0169–i0170) | high for Oikawa's and Matsukawa's stated purpose, moderate for the cause of the points | HQ-E-0329, 0331, 0333, 0334 | Ordinary speed, position and decoy runs, which are part of all these plays. A different case: the ball that was to be expected comes (i0199–i0205) | The same deception fails against a blocker who only reacts to the set |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0167 | HQ-C-0014 | REVISE: v10 to v11 | Old: the idea about four attackers not mentioned again. New: probably carried out, with him as setter | HQ-E-0336 |
+| HQ-R-0168 | HQ-C-0035 | REVISE: v6 to v7 | Old: whether Oikawa brings Kyōtani to play for the team as the test. New: he scores in it; the test stays open, and the sets come from three players | HQ-E-0325, 0331, 0337 |
+| HQ-R-0169 | HQ-C-0040 | REVISE: v7 to v8 | Old: no attack found that joins Hinata with the others. New: found twice, once blocked, once scoring for another; not called a synchronized attack | HQ-E-0334, 0336 |
+| HQ-R-0170 | HQ-C-0041 | REVISE: v1 to v2 | Old: one explanation of the forecast, by trust. New: a second one without trust, on another occasion | HQ-E-0334 |
+| HQ-R-0171 | HQ-C-0047 | REVISE: v4 to v5 | Old: a choice against a block not shown. New: shown first in a lost ball; inferred in a winning one | HQ-E-0328, 0329 |
+| HQ-R-0172 | HQ-C-0056 | NEW | Narrowed on the reviewer's advice; the first test was already met by i0155 and i0158, which now stand against it | HQ-E-0323, 0332, 0337 |
+| HQ-R-0173 | HQ-C-0057 | NEW | Reworded: “more than by the runs alone” is deleted, since no page compares the two | HQ-E-0329, 0331, 0333 |
+| HQ-R-0174 | HQ-C-0008.v7 | PRESERVE with additions | An error that ends a set is met with anger, first about danger and then about the ball, and its author starts the next set (i0134–i0136); a missed serve that gives set point is praised as an attack (i0122); Yamaguchi counts his miss of the summer as a possible cause of defeat (i0063). The test, an error that costs a match, is not met | HQ-E-0325, 0330 |
+| HQ-R-0175 | HQ-C-0038.v3, HQ-C-0055.v1 | PRESERVE with additions | 0038: against it, a wrong expectation in the stand (i0198–i0200) and a call not followed, with an open result (i0155); for it, Sugawara's hint gives a block (i0118; V07 i0038), Shimada's lesson on rotation, Oikawa's respect from the last match (i0076). 0055: against it, the same full swing finally works; for it, Matsukawa changes stopping into steering (i0116–i0117); Koganegawa's reduced task succeeds in a lost match | HQ-E-0326, 0329, 0332 |
+| HQ-R-0176 | HQ-C-0048.v2, HQ-C-0032.v5 | PRESERVE with additions | 0048: no call is printed, and yet the ball has an owner by the setter's intention (i0126–i0128, i0134); receives assigned in advance (i0194–i0195). 0032: calls that do not divide the block (i0021–i0022) or are not followed (i0155), and arrangements by sign or quiet talk (i0114, i0164, i0168) | HQ-E-0330, 0332, 0337 |
+| HQ-R-0177 | HQ-C-0053.v2, HQ-C-0018.v7 | PRESERVE with additions | 0053: Sawamura is back with a mixed record (i0082, i0144, i0176–i0177; i0098, i0146, i0187); the division of V14 is not mentioned, so the test is not decided. 0018: Hinata names the pleasure of a feint (i0156) and admires a hard hit (i0158) | HQ-E-0327, 0331, 0332 |
+| HQ-R-0178 | HQ-C-0010.v8, HQ-C-0012.v11, HQ-C-0039.v2, HQ-C-0044.v3, HQ-C-0052.v1 | PRESERVE with additions | 0010: Hinata excepts Karasuno from Oikawa's superiority (i0066) and does not say that he trusts Kageyama. 0012: the back-row attack is Kageyama's proposal (i0168). 0039: Kageyama overheard the sentence that changed Oikawa (i0065). 0044: Iwaizumi as ace claims the contest (i0043); Moniwa thinks of Futakuchi as the ace (i0040). 0052: three tall blockers beaten through a fault of closing (i0046–i0052); Tsukishima on skill (i0212) | HQ-E-0324, 0325, 0334, 0341 |
+| HQ-R-0179 | HQ-C-0002.v9, HQ-C-0007.v2, HQ-C-0011.v5, HQ-C-0033.v1, HQ-C-0042.v2, HQ-C-0043.v1 | PRESERVE with cases | 0002: recalled (i0097, i0102), not found in play on i0078–i0211. 0007: exceptions are the two aces (i0177, i0206). 0011: Hinata as decoy without the ball (i0162, i0166). 0033: Kyōtani's return, at another club. 0042: i0055–i0057. 0043: no cost of staying mentioned | HQ-E-0327, 0335 |
+| HQ-R-0180 | HQ-C-0005.v1, HQ-C-0022.v4, HQ-C-0045.v2, HQ-C-0046.v2, HQ-C-0049.v1, HQ-C-0051.v1, HQ-C-0054.v1 and the settled claims | PRESERVE | Unchanged; no new evidence | None |
+
+A third proposal of the draft, that the defeat of the summer is a burden and a store of knowledge for both teams, is not entered; its cases stand under HQ-C-0008 and HQ-C-0038.
+
+Propagation: HQ-CS-0159, HQ-CS-0160, HQ-CS-0162 to HQ-CS-0167, HQ-CD-0069, HQ-CD-0071 to HQ-CD-0073 and HQ-K-0099 to HQ-K-0102 follow the new wordings. The new versions of HQ-C-0014 and HQ-C-0047 meet the trigger of HQ-DEP-0006, which passes to HQ-DEP-0007.
+
+### Disputes
+
+No new dispute. HQ-D-0001: new cases at i0082, i0102, i0104, i0116, i0129, i0158, i0177–i0178 and i0188–i0189; section 6 of the reading separates certain, probable and open owners. HQ-D-0005: for the instrument, the rallies in which Hinata is used without the ball (i0162, i0166); for the partner, his answer to Kageyama's doubt (i0066). The other disputes: no new evidence.
+
+### Forecasts
+
+Frozen on 2026-12-27 before any page of the volume and before its chapter titles were seen. General prior familiarity limits the credit of all five. Graded by the principal and checked by the reviewer; not an independent held-out test.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0066 | The next opponent is Aoba Jōsai | Date Technical | Supported, i0054, i0067 |
+| HQ-F-0067 | Yamaguchi's absence is explained by his serve or by shame, and somebody other than Tsukishima hears of it | It is left open, or Tsukishima finds him | Partly supported, i0063: Yachi hears of the serve and the fear; the absence itself is not explained |
+| HQ-F-0068 | Kyōtani plays, is useful, costs cooperation before he fits, and Oikawa's handling of him is commented on | He stays on the bench, or fits at once | Supported, i0127–i0135, i0147, i0160 |
+| HQ-F-0069 | The new quick surprises Aoba first and is then answered by adjustment | It is scouted and answered at once, or no answer is found | Not supported in this order, i0099, i0105; the adjustment that succeeds concerns the run along the net, i0116–i0117 |
+| HQ-F-0070 | The volume ends with the match undecided | The match is over | Supported, i0207–i0211 |

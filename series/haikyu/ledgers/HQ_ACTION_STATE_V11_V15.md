@@ -300,3 +300,83 @@ Scores are Karasuno first. HQ-A-0190 is completed by HQ-A-0191.
 | HQ-CD-0065 | Why is the second set lost? | Missing receives (Oikawa, who is in another hall); hits from an unaccustomed side, and pressure (Shimada) | Contributory; inferences of characters |
 | HQ-CD-0066 | Why does the ball come up at 8–10? | Ennoshita's division of the court; Ukai's block of two; Hinata's sentence, by its reprint | Contributory; the block of two alone was not enough at i0095 |
 | HQ-CD-0067 | What decides the end of the third set? | Errors in serving on both sides, a call to order, a remembered lesson, a save at the agreed place, a long run | Contributory |
+
+## Volume 15
+
+Arguments are in the [volume reading](../readings/HQ_COL_V15_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V15 unless marked V01 to V14.
+
+### Action movements
+
+Scores are Date first in HQ-A-0209 to HQ-A-0213 and Karasuno first from HQ-A-0214.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0209 | i0013–i0017 | Koganegawa sets once too high for Futakuchi, once over everybody into his coach's hands | Points lost by Date | None | 4.1 |
+| HQ-A-0210 | i0018–i0026 | Koganegawa tips the second ball, Watari digs; Iwaizumi hits, Sakunami digs, Futakuchi off a hand of the block; Oikawa first ball, Watari jump-sets, Oikawa hits into Futakuchi, Aone and Koganegawa; collision in the block | 9–11 | The single touch at i0020: a dark-haired blocker without a visible number | 4.1 |
+| HQ-A-0211 | i0031–i0034 | Sakunami digs Kindaichi high; Koganegawa jump-sets flat to Aone, who hits past the block | 17–19 | None | 4.2 |
+| HQ-A-0212 | i0036–i0042 | Oikawa scores with a second-ball attack; Sakunami sets Futakuchi; Oikawa sets Iwaizumi off the net, the hit is touched and kept in play; Koganegawa smashes the second ball | 20–24, 21–24, 22–24 | None | 4.2 |
+| HQ-A-0213 | i0044–i0054 | Koganegawa flicks a ball crossing the net to Aone, Watari digs; the usual set to Iwaizumi, who hits between the arms of Koganegawa | 22–25; Aoba win 25–19, 25–22 | None | 4.3 |
+| HQ-A-0214 | i0081–i0086 | Oikawa's jump serve; Sawamura's receive flies over the net; Kindaichi strikes it down, Kageyama digs; Nishinoya jump-sets, Azumane from the back past one blocker | 1–0, first set against Aoba | Hinata's touch at i0083 is not drawn | 4.5 |
+| HQ-A-0215 | i0091–i0098 | Kageyama serves out; his one-handed set to Tanaka scores; Tsukishima's quick is dug by Watari; Tsukishima blocks Hanamaki; Sawamura saves | Points for either side | None | 4.5 |
+| HQ-A-0216 | i0098–i0106 | First new quick blocked by Kindaichi; Tsukishima saves the blocked ball; second quick passes the arms and goes off Watari's arm | Point for Karasuno | That Hinata chose the direction is inferred | 4.5 |
+| HQ-A-0217 | i0112–i0114 | Hinata's run along the net without a block, past Watari; Kageyama's serve disturbs the receive, Hanamaki sets, Kunimi scores | One point each | None | 4.6 |
+| HQ-A-0218 | i0114–i0117 | Matsukawa speaks to Hanamaki and Kindaichi; stands alone before Hinata and closes the cross; Hinata hits straight to Kindaichi; Kunimi scores | Point for Aoba | Matsukawa touches nothing | 4.6 |
+| HQ-A-0219 | i0118–i0119 | Hinata waits and blocks Kindaichi; Kindaichi hits over Hinata's block | 23–21, 23–22 | None | 4.6 |
+| HQ-A-0220 | i0121–i0125 | Oikawa's serve out; Iwaizumi scores; Kyōtani for Kunimi | 24–22, 24–23 | None | 4.7 |
+| HQ-A-0221 | i0125–i0134 | Tanaka's hit touched, Watari receives, Oikawa jump-sets for Kindaichi; Kyōtani takes the ball, knocks Kindaichi down and hits out | 25–23, first set to Karasuno | None | 4.7 |
+| HQ-A-0222 | i0137–i0143 | Serves of Azumane and Oikawa out; rally; Oikawa's high ball to the right, Kyōtani across the front of three blockers | 1–1, 1–2 | None | 4.8 |
+| HQ-A-0223 | i0144–i0147 | Iwaizumi's serve flies off Sawamura over the net; double quick, Kyōtani; Iwaizumi digs Hinata; Kindaichi runs, Kyōtani behind him | 1–3 (inferred), 1–4 | Touch on Hinata's hand at i0145 probable | 4.8 |
+| HQ-A-0224 | i0148–i0151 | Iwaizumi serves into the net; Hinata expects Kyōtani, Oikawa sets Kindaichi on the run | 2–4, 2–5 | None | 4.8 |
+| HQ-A-0225 | i0154–i0156 | Iwaizumi digs Hinata; Hanamaki sets too close to the net; Kyōtani swings into three blockers | 3–5 | None | 4.9 |
+| HQ-A-0226 | i0157–i0160 | Azumane behind Hinata's run, Kyōtani's touch, Hanamaki saves; Kyōtani into the net; Kyōtani off Nishinoya; Kyōtani serves out | 4–5 (inferred), 4–6, 5–6 | None | 4.9 |
+| HQ-A-0227 | i0161–i0165 | Oikawa has given Watari a sign (told at i0164); Iwaizumi serves; Azumane's hit off Iwaizumi's body, Hanamaki off the block; Watari's high pass to the left, Matsukawa as decoy, set backwards to Kyōtani | 8–11 | None | 4.9 |
+| HQ-A-0228 | i0166–i0170 | Tanaka and Sawamura score while Matsukawa stays with Hinata; Hinata serves; Tsukishima, Azumane and Hinata run, Hinata from the back row; Oikawa blocks him alone | 11–13, 11–14 | None | 4.9 |
+| HQ-A-0229 | i0175–i0181 | Oikawa's ace past Sawamura; his next serve drops off the tape, Nishinoya saves, Tsukishima sets, Tanaka off Kyōtani's hand | 14–17 | None | 4.10 |
+| HQ-A-0230 | i0182–i0184 | Sugawara for Tsukishima; his serve to Kyōtani; Kindaichi's quick saved by Sugawara; Hinata off Kindaichi's hands | 15–17 | None | 4.10 |
+| HQ-A-0231 | i0187–i0191 | Second serve to Kyōtani; Sawamura digs Iwaizumi; Sugawara sets, Kageyama comes from the back and hits down the line | 16–17 | Past or off Iwaizumi's hand | 4.10 |
+| HQ-A-0232 | i0194–i0198 | Hanamaki takes over Kyōtani's receive, Kyōtani scores; Tsukishima for Sugawara; Tanaka past Kyōtani's block; Azumane stops Kyōtani, Oikawa saves a feint, Watari sets in the air, Kyōtani scores | 16–18, 17–18, 17–19 | The setter at i0195 is not drawn | 4.11 |
+| HQ-A-0233 | i0199–i0206 | Kindaichi digs Hinata; Kyōtani past two; pause; Kindaichi serves out; Hinata looks at Matsukawa and Kyōtani scores; Kyōtani's ace | 17–20, 18–20, 18–21, 18–22 | None | 4.11 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0067 | i0007–i0211 | The second day of the tournament, 26 October; continues HQ-T-0064: the end of Date against Aoba Jōsai, then the semi-final, broken off in the second set | High for the relation |
+| HQ-T-0068 | i0046–i0052, i0128–i0133 | The last ball of each of two sets is told twice, across a chapter break | High |
+| HQ-T-0069 | i0063, i0065, i0097, i0118 | Looks back at the summer match and at Kageyama's middle school; i0103 shows five moments of the four months between | High for the order |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0097 | Yamaguchi fears that he will fail as in the summer | Yachi; Shimizu is present in part | Tsukishima, Hinata and Kageyama, so far as shown | i0062–i0064 |
+| HQ-K-0098 | Kageyama places Oikawa above himself as one who multiplies the hitters' strength (extends HQ-K-0078) | Hinata, who excepts Karasuno | Oikawa, so far as shown | i0065–i0066 |
+| HQ-K-0099 | The new quick, the back-row attack of Hinata and the arrangement with two setters | Aoba Jōsai, from the match | None stated | i0099–i0106, i0167–i0170, i0187–i0191 |
+| HQ-K-0100 | Kyōtani plays for Aoba (closes HQ-K-0079) | Karasuno | None stated | i0125–i0135 |
+| HQ-K-0101 | The bad receive was made on purpose | Oikawa, Watari, the reader | Karasuno are not shown learning it | i0163–i0164 |
+| HQ-K-0102 | Oikawa foresaw the ball to Hinata because he would have given it | Kageyama, whom he tells; Hinata stands by | The bench, so far as shown | i0169–i0170 |
+| HQ-K-0103 | Aone vows to stop Hinata next time | The reader | Hinata, who looks back at him | i0059 |
+| HQ-K-0104 | Aoba may have spent the set on raising Kyōtani's form | Ukai, as a question | His players, so far as shown | i0207–i0208 |
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0065 | Date Technical | The new setter attempts nothing difficult and carries the ball from high to high; the libero brings it there | The coach Oiwake | i0031–i0033 |
+| HQ-G-0066 | Date Technical | The third blocker joins although he collides; the fault is borne by the one who did not hold | Aone | i0025–i0026 |
+| HQ-G-0067 | Aoba Jōsai | A serve at full force is asked for; one merely put in play counts as a miss | The players, in jest | i0077–i0081 |
+| HQ-G-0068 | Aoba Jōsai | Any player sets when the setter cannot | Practice, as others see it | i0020, i0113, i0154, i0198 |
+| HQ-G-0069 | Aoba Jōsai | Danger to a teammate is punished before a lost ball | Iwaizumi, confirmed by Oikawa | i0135 |
+| HQ-G-0070 | Aoba Jōsai | Kyōtani may do as he likes unless he drags the team down; his faults are corrected later | Oikawa; the coach Irihata | i0136, i0156, i0160 |
+| HQ-G-0071 | Karasuno | A substitute may be sent in to win and not only in distress: the second setter at the weakest place of the rotation | Ukai; the distinction is Shimada's | i0171, i0174, i0185–i0186 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0068 | Why do Date lose the last ball? | Koganegawa's open arms (Iwaizumi, and the page); Iwaizumi's refusal of the cautious set | Contributory, i0043, i0051–i0052 |
+| HQ-CD-0069 | Why does the second quick succeed after the first is blocked? | Hinata now sees the block (inferred from Kageyama's diagnosis); a better toss | Contributory; not stated, i0100–i0105 |
+| HQ-CD-0070 | Why does Oikawa's serve at 23–22 go out? | He raised the force on purpose and took the risk (Sawamura's thought) | Inference of a character, i0121–i0123 |
+| HQ-CD-0071 | Why is Kyōtani effective late in the set? | Sets, exemption and decoys arranged by others; he is a slow starter (Irihata); the opponents expect another hitter | Contributory; whether the whole set was planned so stays open, i0140, i0194–i0209 |
+| HQ-CD-0072 | Why is Hinata's back-row attack blocked? | Oikawa judged the moment as Kageyama did (his own account) | Account of a character after the event, i0169–i0170 |
+| HQ-CD-0073 | Why do two points fall on Sugawara's serve? | The serve aimed at Kyōtani (Mizoguchi); Kageyama as an additional hitter | Contributory, i0182–i0190 |
