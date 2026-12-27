@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-27
-revision: AV-2026-12-27F
+revision: AV-2026-12-27G
 ---
 
 # Hero Image, Personhood, and Identity Ledger
@@ -1082,6 +1082,15 @@ Apply [G1–23](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/
 - **A claim of limitless healing.** A-Sheng’s wife opens her eyes and dies. Little Johnny reads the claim for healing, recognizes a visitor and goes home to try to wake a body. Distinguish the description of the healer from what his former colleague still wants from him and what either man has to say about a particular death. Little Johnny thinks Vortex needs A-Sheng to beat Division. His father thought the champion already had a way past his rival. No certainty the two mean the same opponent (J2–3, J6–7, J12).
 - **A family of entertainers.** A lesson from a dead mother, the pressure of fingers on cheeks and the boy's own smile. The news excerpt omits the lesson. By the time the boy is a man there is a shop full of promises of happiness. In public service the private value of the smile survives vividly enough for Little Johnny to be able to measure the distance between what he wanted to do and how he does it. He can still ask his father for advice and take Ghostblade’s choice of music as the answer (J4, J10–13, J18).
 
+### AV-2026-12-27G · Who recognizes the hero?
+
+Current reading of HI-E19-01–04 and HI-E20-01–05 through [R1–30](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md).
+
+- **Correct teacher to pupil in HI-E19-04.** Luo Tong judges Wang Yi cold. Nuonuo shows him how to use the knife and leaves to make coffee. The person about whom she wonders how he has managed to live on his own can produce an astonishing result after her lesson. Little Johnny's doubt belongs over a return to the tree (R3–4).
+- **Cost of a change.** Wang Yi has a blade up behind Little Johnny. Later he returns to stand in front of him and the creature the father holds. Keep the later act as strong evidence against the target story. The decision is hard to date and the debt to the family survives it (R6–9).
+- **Nice and Luo Li.** A familiar face, help imagined, an actual threat. The girl who can expose her own face to ask for trust explains the warning about him. The armour she authored can go on holding him while she hits him with the helmet. The grave and the platform's new image receive very different kinds of attention (R10–13, R21 and R24).
+- **Between markets and roles.** Big Johnny is difficult to hold in his small form, easy to handle as an enormous monster made into a toy. The office scene displays work on Nice, with Lin a plausible worker. The wearer on the airship remains unidentified. A separate reader and a public X are linked by the transition, corroborated by later dialogue. No corresponding control over the distribution of his image is demonstrated for Big Johnny (R25–27).
+
 ## P2-HI-01 — personhood is not identical to public legibility
 
 The series repeatedly separates being a person from being socially recognized as one.
@@ -1307,7 +1316,7 @@ This is a behavioral ethic, not proof that X can never become dangerous.
 | **Qing / Lucky Cyan** | Sacred Maiden; luck singer/hero | sacred utility, service entitlement, provenance suppression | fallibility claim; material exit; Luo relation; crash-recording reclamation; public provenance | **re-authored public identity under persistent mythology** |
 | **Queen / Liu Yuwei** | genius, order icon, female-X challenger | labels claiming causal credit; self-authorship becoming sovereignty | defeat, support, internal plurality, self-binding, revisability | **relational self-rule; legitimacy over others remains bounded** |
 | **Luo Li** | cute girl / FOMO selfhood slogan | appearance capture; platform appropriation | collaborative design to her aim; action-grounded recognition; refusal of self-erasure | **counter-image authorship with contested circulation** |
-| **Ghostblade / Wang Yi** | silent assassin | negative-space essentialization; institutional toolhood | self-authored traces; protective action; MG exit; restrained paternal presence | **partial re-legibility without completed reconciliation** |
+| **Ghostblade / Wang Yi** | silent assassin | negative-space essentialization; institutional toolhood | self-authored traces; protective action; MG exit; possible gift, visit unconfirmed (R24) | **partial re-legibility without completed reconciliation** |
 | **Little Johnny** | smiling mascot / summoner | grief practice commodified; career outlives original telos | family commitment; explicit dissatisfaction; continued protection | **successful image with deep emotional-labor capture** |
 | **Big Johnny** | monster / summon / mascot product | danger made total ontology; kinship erased | chosen sonhood; reciprocal protection; continuity across forms | **personhood secure relationally, public category unstable** |
 | **Original Nice** | perfect smiling hero | Fear-engineered perfection; revenge instrument; no viable exit identity | genuine Smile faith; selective disobedience; grief proves private attachment | **authentic aspiration colonized into uninhabitable persona** |

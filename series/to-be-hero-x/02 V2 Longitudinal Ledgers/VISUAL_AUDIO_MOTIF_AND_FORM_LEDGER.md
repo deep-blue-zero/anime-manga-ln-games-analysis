@@ -11,7 +11,7 @@ status: canonical
 source_boundary: Mandarin-primary audiovisual Season 1 E01-E24; frozen episode readings, frame/contact-sheet evidence, motion/video audits, credits/epilogue audits, and the E24 future-facing credits-coda audit
 visual_status: Full-series formal stabilization complete
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03B preserves verified local audio/performance evidence but does not claim a fresh full-season acoustic audition
-audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §§2A and 2C–2G
+audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §§2A and 2C–2H
 legacy_id_policy: Phase-1 VF identifiers are episode-local and may repeat; current full-series findings use unique P2-VF identifiers
 targeted_av_evidence_ledger: TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 post_t03b_addenda: 5
@@ -19,7 +19,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-27
-revision: AV-2026-12-27F
+revision: AV-2026-12-27G
 ---
 
 # Visual, Audio, Motif, and Form Ledger
@@ -87,7 +87,7 @@ This progression does not mean the season steadily abandons one style for anothe
 | `P2-VF-06` | **Performance can become practice, transmission, coercion, or capture.** | Yang's acting, Qīng's music, Shindig's synchronization, public speeches, tournament | Performance is ethically evaluated through authorship, reciprocity, and exit, not sincerity alone. |
 | `P2-VF-07` | **Public visibility is dual-use: shield and enclosure.** | Lin's confession, FOCUS intervention, FOMO circulation, A-Hu press myth, media targeting | Exposure can interrupt covert violence while creating new totalizing narratives. |
 | `P2-VF-08` | **Ordinary spaces and routines are recurring personhood evidence.** | moving boxes, workshops, meals, kitchens, hospitals, offices, graves, bars, family chores | Warm or domestic space is not automatically morally innocent; Yan Mo's shop and institutions can conceal coercion. |
-| `P2-VF-09` | **Protection is repeatedly visualized as interposition and bounded proximity.** | Firm Man rescue, Ghostblade shielding Big Johnny, Luo Li blocking Nice, parental/family protection, Queen/Cyan convergence | Protective position does not erase prior violence or grant permanent jurisdiction. |
+| `P2-VF-09` | **Protection is repeatedly visualized as interposition and bounded proximity.** | Firm Man rescue, Wang Yi in front of both Johnnies (R9), Luo Li blocking Nice, parental/family protection, Queen/Cyan convergence | Protective position does not erase prior violence or grant permanent jurisdiction. |
 | `P2-VF-10` | **Objects can preserve provenance or convert trauma into property.** | scarf, guitar, recorder, faceplate, notebook, pendant, photographs, coin, merchandise, domino panels | An object's meaning is relational and can change across owners, media, and institutions. |
 | `P2-VF-11` | **Color operates through local relational fields, not a universal dictionary.** | sacred white/gold, Queen gold, Cyan green, Fear purple/black, Shindig magenta, domestic amber | No color has one fixed moral or mechanical meaning across every arc. |
 | `P2-VF-12` | **Verticality repeatedly links rank, monumentality, exposure, and strategic control.** | Hero Tower, Firm Man statue, podiums, elevated city views, X/Zero monumental framing | High/low composition is not automatically hierarchy; local blocking still governs. |
@@ -184,6 +184,17 @@ For current use of VF-E15–18 see [G1–23](../04%20V2%20Evidence%20and%20Revis
 - **E17.** The sound at the bed goes from spaced beeps to a sustained high tone. A view through a gap offers another possible witness. The sounds of mopping, drinking and shrieking establish Big Johnny’s place in the family well before he becomes enormous. Four presentations of changed eyes. No need to make a vow cause what is already happening (J1–8).
 - **E18.** Vortex's voice dwindles as a cut breaks the trajectory. A gap between teeth, then between finger and face. In E17 a bare left hand presses cheeks. The sunlit A-Sheng of E18 raises his gloved right. Back in the dark, Little Johnny spreads his fingers and demonstrates the smile himself. The voices actually coincide in the later telling. Neither lesson makes the news excerpt. The singing that links growing up and coming down is very probably *growL*. The merchandise sequence includes three spaced repetitions of `笑` (“smile”) from Little Johnny himself (J4–5, J9–12, J18).
 - **Cuts and identities.** Compare the superimposed faces with the following cut to a cup. The experiment returns in a different light. Credit for work in the conversation makes the link to Liu Zhen especially persuasive. Another cut introduces a second witness, very likely Shang De, and a second apparatus. In the woods a request for help can recall home, a face and the moment of loss. The son falls before the animal comes back. No continuous view of a resurrection or proof of a common memory (G14, J14–17).
+
+## 2H. The person in the foreground · AV-2026-12-27G
+
+Use [R1–30](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) with the preserved VF rows and the earlier motion audits. W is Mandarin WEB time in seconds. R1 gives the two breaks and local lift exception. R30 indexes the specific channel decisions.
+
+- **VF-E19-01.** Luo Tong singles out Wang Yi as an exception to the effect. Wang Nuonuo shows Wang Yi how to cut. The second rhythm belongs to her father. A board of roses after a troubling phone call. Also distinguish Little Johnny's own moment of doubt from the assessment. The return to a tree puts two quite different family histories beside each other (R2–4).
+- **VF-E19-02.** Correct the holder. Wang Yi, who has the blade up behind Little Johnny, has to fight to stay in front of him later. The creature reaches the panel. The blade is still up. At the ambush a pair of soles leaves the floor amid the blast. The son interrupts pursuit and is enclosed. The axe changes hands and the defence is renewed. **Little Johnny** holds his son. A possibility of interrupted violence, then an uncertain rescue, then repeated interposition. The order matters to the interpretation of refusal (R6–9).
+- **VF-E19-03.** An offer of help is inferred by Nuonuo. Original Nice uses much the same resources of smile and quiet speech for a threat. Luo Li's gauntlet, glare and rising disc answer the lunge. The E20 revision skips the explicit threat on the way to that answer and lets the wearer explain the alarm. Compare the much later call for help at the bag, the cut back to the implements and the five seconds on the phone. Neither sequence gives an elapsed duration for the exchange (R10–13, R17 and R23).
+- **VF-E20-01–02.** A wall already cracking behind a smile. Micky's history of Fear continues over the breaking of Yang Cheng's arm covering. Big Johnny gets between the current and Little Johnny. Matched eyes and cries bring the two family crises close. Distinguish growth from a change of line. Luo Li brings a case down repeatedly towards a prone figure. The arms of her suit can still hold Nice while she hits him with the helmet. Compare the gold reaching different bodies at different times, the crunch of the attack resuming and the persistence of a ring around three people. Preserve uncertainty about the distribution of force at the break (R19–23).
+- **Credits.** Hands lower flowers at one grave. A second bouquet has no visible giver. A fierce creature becomes a toy. A worker brings the head of an enemy to a hero's hand. One finger on an image, a coin disappearing, a later crack and a raised hand against a flash. The transition from a civilian reader to a public figure relies on different work from the movement of an enemy on screen. Neither an exact bodily mechanism nor a date after Lin's succession follows (R24–27).
+- **Listening.** *JEOPARDY* at the E20 rescue, *KONTINUUM* at both endings (R28 for credits and comparative signal checks). A practised introduction to a giant, a breathless promise and an impersonal bulletin about a title that could be conferred without playing a contest. Listen to the room at the end of E20 and then to the same voices with music at E21 W378–399. The added criticism and the changing timing matter more than deciding which version is fuller (R22–23, R29).
 
 
 ## 3. Representational regime taxonomy
@@ -529,7 +540,7 @@ Water is therefore a bounded recurrent device, not a single baptism/rebirth symb
 Protective action is repeatedly staged as one body or object entering the line of force:
 
 - Firm Man and Wolf Girl's origin;
-- Ghostblade placing himself between E-Soul and Big Johnny;
+- Wang Yi returning to the line between Yang Cheng and both Johnnies (R9),
 - Big Johnny counter-intervening for Little Johnny;
 - Luo Li arriving to block the Nice-identified assailant;
 - Luo Tong protecting Nuonuo;
