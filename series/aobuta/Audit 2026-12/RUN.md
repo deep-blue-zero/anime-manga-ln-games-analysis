@@ -16,7 +16,7 @@ macrp_protocol_version: "1.1"
 
 **Owner hold.** The canonical entrypoint and Phase 9 release remain locked. On 2026-12-27 the owner approved a notice here and in the draft PR for this run only. This is the exception to MACRP §13.2. No authority, registry, routing, supersession, completion or publication decision follows from it. The V2 map remains the sole entrypoint.
 
-Volume findings checkpoint. Downstream and still-image examination continues. Preserve the separation between evidence collection, adjudication and testing. Only the principal holds the new draft subtree. Preserve all V2 material and every historical judgment in place.
+Downstream findings checkpoint. Still-image examination continues. Preserve the separation between evidence collection, adjudication and testing. Only the principal holds the new draft subtree. Preserve all V2 material and every historical judgment in place.
 
 ```yaml
 macrp_run:
@@ -26,7 +26,7 @@ macrp_run:
     named_diagnostic_selections: MACRP-T
   pass_state: active
   accepted_subjects: []
-  next_stage: downstream_and_visual_findings
+  next_stage: visual_findings_and_reconciliation
   project_root: series/aobuta
   canonical_entrypoint: series/aobuta/V2 Analysis/05 Continuous Synthesis/00_README_AND_CORPUS_MAP.md
   run_record_path: series/aobuta/Audit 2026-12/RUN.md
@@ -37,8 +37,8 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/aobuta
   pull_request: 1123
-  last_audited_head: c17ebd5a04e4ed56f6fdb968dfb4bfbe5153275d
-  last_verified_checkpoint: c17ebd5a04e4ed56f6fdb968dfb4bfbe5153275d
+  last_audited_head: c7ee42411d2e275cabd16a20524e96807b5153d0
+  last_verified_checkpoint: c7ee42411d2e275cabd16a20524e96807b5153d0
   sealed_probe_sha256: 5afb24d160b0bd1f4aa5e3b65b8c06d76cb969bfefaa13ad57cc8a26fdb440ba
 ```
 
@@ -154,3 +154,9 @@ Draft PR #1123 is held for the owner. Configuration commit `c17ebd5a04e4ed56f6fd
 The separate designer received the original boundary and a battery assignment. A source exclusion took effect at 03:40:25 UTC before the reviser’s direct narrative checks in the selected later volumes. Prior structural and legacy exposure remains relevant. The designer sealed SHA-256 `5afb24d160b0bd1f4aa5e3b65b8c06d76cb969bfefaa13ad57cc8a26fdb440ba` at 04:03:31 UTC. No reviser has received the questions, answers or rubric. An exclusion may leave a visible gap. It does not conceal exposure from a later leakage review. Do not release the set for administration until the model drafts are frozen. The actual exposure class of each result remains to be determined.
 
 The [volume checkpoint](Findings/Volumes.md) records eight independent contexts, all their tested propositions and the precise returns. This is the freeze preceding adjudication. The initial Saki label copied a V2 variant. The corrected project transliteration follows the reading of her name in V01 12.264 and V11 12.974. The identity is unchanged. All 12 workstreams remain assigned. Separate downstream, visual, critical, administration, judgment and exact-head duties remain open. The source lane remains PARTIAL and the admission boundary unchanged.
+
+### Downstream checkpoint
+
+The volume checkpoint passed staged preflight, change scope, authorship and release verification. After synchronization with main at `cb40d123e2752e889a12b19da5844b0f851e83b8`, Repository integration audit 52062195722 succeeded on 2026-12-27 at 05:33:20 UTC for `c7ee42411d2e275cabd16a20524e96807b5153d0`. Subsequent preparation includes main at `a159592bc7c1ff1e21e91b83a96cc7cbd9dbd258`, with no change to this series or its governing methods.
+
+The [downstream returns](Findings/Downstream.md) preserve seven independent examinations of the eight ledgers, Documents 01–21 and continuous synthesis before adjudication. Keep their 1,169 propositions distinct from counts of causal defects, individual events and changes to the draft. Visual work and principal reconciliation continue. The diagnostic samples have been retrieved. Source exclusions, test separation and the owner hold remain in force.
