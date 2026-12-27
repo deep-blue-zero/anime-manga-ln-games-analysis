@@ -40,6 +40,10 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v07`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 07.; continuity `japanese-light-novels`
   - `v08`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 08.; continuity `japanese-light-novels`
   - `v09`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 09.; continuity `japanese-light-novels`
+  - `v10`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 10.; continuity `japanese-light-novels`
+  - `v11`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 11.; continuity `japanese-light-novels`
+  - `v12`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 12.; continuity `japanese-light-novels`
+  - `v13`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 13.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`v01-claim-ledger` — Disclosure and claim ledger: knowledge rows, claims and forecasts on him through Volume 09, with the errata](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0001 with its updates through V09, directed ties, command chains and qualification row OVL-MQ-0001](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
@@ -52,6 +56,10 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - [`v07-deep-reading` — V07 deep reading: the engineered trespass, grief-driven rage, blind trust in Albedo and the register break (sections C, D, E, G-I)](../../series/overlord/readings/OVL_V07_DEEP_READING.md)
   - [`v08-deep-reading` — V08 deep reading: warmth and imposter strain inside Nazarick beside the staged siege and instrumental gratitude outside it (sections C, D, G, H)](../../series/overlord/readings/OVL_V08_DEEP_READING.md)
   - [`v09-deep-reading` — V09 deep reading: improvising sovereign, mass killing and respect for Gazef (sections C, E, G, H)](../../series/overlord/readings/OVL_V09_DEEP_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: home life, pardons and paternal claim beside autocratic premises (sections C, E, H)](../../series/overlord/readings/OVL_V10_DEEP_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: patient mentorship, Runesmith deception and the Quagoa cull (sections C, E, H)](../../series/overlord/readings/OVL_V11_DEEP_READING.md)
+  - [`v12-deep-reading` — V12 deep reading: seen through Neia, then a closing solo viewpoint of exhaustion and the order to thin them out (sections C, E, H)](../../series/overlord/readings/OVL_V12_DEEP_READING.md)
+  - [`v13-deep-reading` — V13 deep reading: managerial improvisation, Neia's revival and unresolved culpability (sections C, E, H)](../../series/overlord/readings/OVL_V13_DEEP_READING.md)
 
 <a id="albedo"></a>
 
@@ -78,6 +86,8 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06: mainly the S12 third section.; continuity `japanese-light-novels`
   - `v07`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 07; a supporting role.; continuity `japanese-light-novels`
   - `v08`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 08; a supporting role.; continuity `japanese-light-novels`
+  - `v10`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 10.; continuity `japanese-light-novels`
+  - `v13`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 13; a smaller role.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`v01-claim-ledger` — Disclosure and claim ledger: claims on her through Volume 09, with the errata](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0002 with its updates through V09, directed ties and command chains](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
@@ -88,6 +98,8 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - [`v06-deep-reading` — V06 deep reading: the discarded guild banner and Momonga-only devotion, with the register break (sections C, D, H, I)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
   - [`v07-deep-reading` — V07 deep reading: the Guardian-excluded Rubedo squad, weighed as covert faction or security measure (sections C, D, G, I); motive held as inference](../../series/overlord/readings/OVL_V07_DEEP_READING.md)
   - [`v08-deep-reading` — V08 deep reading: administration, unease at leisure and possessiveness toward Ainz (sections D, G, H)](../../series/overlord/readings/OVL_V08_DEEP_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: private longing, embassy role and covert agenda (sections B, C, H)](../../series/overlord/readings/OVL_V10_DEEP_READING.md)
+  - [`v13-deep-reading` — V13 deep reading: log house clash with Demiurge and rule of annexed territory (sections B, H)](../../series/overlord/readings/OVL_V13_DEEP_READING.md)
 
 <a id="arche-eeb-rile-furt"></a>
 
@@ -113,6 +125,30 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
 - Reviewed current evidence:
   - [`command-world-ledger` — Command and world ledger: OVL-CHR-0095 with its updates and qualification row OVL-MQ-0050](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v07-deep-reading` — V07 deep reading: family debt, devotion to her sisters and her end in Nazarick (sections C, D, G, H)](../../series/overlord/readings/OVL_V07_DEEP_READING.md)
+
+<a id="aura-bella-fiora"></a>
+
+### Aura Bella Fiora
+
+- Entity ID: `overlord:aura-bella-fiora`
+- Entity aliases:
+  - Aura (en, SPELLING) — Short form used by the project.
+  - アウラ・ベラ・フィオーラ (ja, ORIGINAL_SCRIPT) — Attested script, kana. Name evidence: project ledger OVL-CHR-0004; the Latin form is printed in paratext S31-I01.
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `overlord:aura-bella-fiora@japanese-light-novels`
+- Series: `overlord`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v11`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 11.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`command-world-ledger` — Command and world ledger: OVL-CHR-0004 with its V11 updates and qualification row OVL-MQ-0006](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v11-deep-reading` — V11 deep reading: first sustained solo viewpoint, mentoring Shalltear, devotion to her creator and the operation against the Quagoa (sections C, H)](../../series/overlord/readings/OVL_V11_DEEP_READING.md)
 
 <a id="brain-unglaus"></a>
 
@@ -240,6 +276,9 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v02`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 02; a supporting role.; continuity `japanese-light-novels`
   - `v04`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 04.; continuity `japanese-light-novels`
   - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06.; continuity `japanese-light-novels`
+  - `v10`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 10; supporting scenes.; continuity `japanese-light-novels`
+  - `v12`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 12.; continuity `japanese-light-novels`
+  - `v13`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 13.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`v01-claim-ledger` — Disclosure and claim ledger: claims on him through Volume 06, including OVL-CLM-0050, 0074 and 0075](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0008 with its later updates, directed ties, command chains and qualification row OVL-MQ-0005](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
@@ -247,6 +286,9 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - [`v02-deep-reading` — V02 deep reading: the S16 intermission: counsel to Albedo and the prisoner experiments (section D)](../../series/overlord/readings/OVL_V02_DEEP_READING.md)
   - [`v04-deep-reading` — V04 deep reading: the ranch scene, the governance pitch and their ethics (sections D, G, H)](../../series/overlord/readings/OVL_V04_DEEP_READING.md)
   - [`v06-deep-reading` — V06 deep reading: the Jaldabaoth operation, parallel interiority and the preserved Renner rivals (sections D, G, H)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: Holy Kingdom preparation and reaction to the Baharuth vassalage (sections B, H)](../../series/overlord/readings/OVL_V10_DEEP_READING.md)
+  - [`v12-deep-reading` — V12 deep reading: second solo viewpoint, creator-suit tenderness, tool-management of outsiders and staged invasion (sections C, H)](../../series/overlord/readings/OVL_V12_DEEP_READING.md)
+  - [`v13-deep-reading` — V13 deep reading: orchestration of the Holy Kingdom war and policy friction with Albedo (sections B, H)](../../series/overlord/readings/OVL_V13_DEEP_READING.md)
 
 <a id="enri-emmot"></a>
 
@@ -358,6 +400,30 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - [`v06-deep-reading` — V06 deep reading: trust in Brain and the front-line rescue of King Ramposa III (sections G and H)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
   - [`v09-deep-reading` — V09 deep reading: refusal of vassalage, the witnessed duel and his death, weighed against self-satisfied chivalry (sections C, G, H)](../../series/overlord/readings/OVL_V09_DEEP_READING.md)
 
+<a id="gondo-firebeard"></a>
+
+### Gondo Firebeard
+
+- Entity ID: `overlord:gondo-firebeard`
+- Entity aliases:
+  - Gondo (en, SPELLING) — Short form used by the project.
+  - ゴンド・ファイアビアド (ja, ORIGINAL_SCRIPT) — Attested script, kana. Name evidence: project ledger OVL-CHR-0155; the Latin form is printed in V11 paratext S31.
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `overlord:gondo-firebeard@japanese-light-novels`
+- Series: `overlord`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v11`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 11.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`command-world-ledger` — Command and world ledger: OVL-CHR-0155 and qualification row OVL-MQ-0077](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v11-deep-reading` — V11 deep reading: miner's baseline, register shifts, patronage by Ainz and its competing readings (sections C, E, H)](../../series/overlord/readings/OVL_V11_DEEP_READING.md)
+
 <a id="hekkeran-termite"></a>
 
 ### Hekkeran Termite
@@ -404,9 +470,13 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - _None._
 - Analytical coverage:
   - `v09`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 09.; continuity `japanese-light-novels`
+  - `v10`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 10.; continuity `japanese-light-novels`
+  - `v13`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 13; an intermission.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`command-world-ledger` — Command and world ledger: OVL-CHR-0083 with its updates and qualification row OVL-MQ-0045](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v09-deep-reading` — V09 deep reading: autocrat's statecraft, fear, the Fluder rupture and misreading of Nazarick (sections C, E, G, H)](../../series/overlord/readings/OVL_V09_DEEP_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: paranoia, broken register and pre-emptive vassalage (sections C, E, H)](../../series/overlord/readings/OVL_V10_DEEP_READING.md)
+  - [`v13-deep-reading` — V13 deep reading: intermission showing relief after vassalage and friendship with Pe Riyuro (sections B, H)](../../series/overlord/readings/OVL_V13_DEEP_READING.md)
 
 <a id="mare-bello-fiore"></a>
 
@@ -485,6 +555,32 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - [`v02-deep-reading` — V02 deep reading: undercover conduct, combat, qualitative ethical evidence, states and voice lexicon (sections D, G-I)](../../series/overlord/readings/OVL_V02_DEEP_READING.md)
   - [`v06-deep-reading` — V06 deep reading: backstage Pleiades exchange and the adventurer performance (section D and the S28 focalization inventory)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
 
+<a id="neia-baraja"></a>
+
+### Neia Baraja
+
+- Entity ID: `overlord:neia-baraja`
+- Entity aliases:
+  - Neia (en, SPELLING) — Short form used by the project; not asserted as official.
+  - ネイア・バラハ (ja, ORIGINAL_SCRIPT) — Attested script, kana. Name evidence: project ledger OVL-CHR-0173.
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `overlord:neia-baraja@japanese-light-novels`
+- Series: `overlord`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v12`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 12.; continuity `japanese-light-novels`
+  - `v13`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 13.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`command-world-ledger` — Command and world ledger: OVL-CHR-0173 with its V13 updates and qualification row OVL-MQ-0085](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v12-deep-reading` — V12 deep reading: squire's baseline, wry inner voice, awakening and its competing readings (sections C, E, H)](../../series/overlord/readings/OVL_V12_DEEP_READING.md)
+  - [`v13-deep-reading` — V13 deep reading: death, revival and evangelism, with the radicalization counterreading (sections C, E, H)](../../series/overlord/readings/OVL_V13_DEEP_READING.md)
+
 <a id="nfirea-bareare"></a>
 
 ### Nfirea Bareare
@@ -512,6 +608,32 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - [`v02-deep-reading` — V02 deep reading: love for Enri, shame over his pretext, the Momon deduction and confession (sections D, H)](../../series/overlord/readings/OVL_V02_DEEP_READING.md)
   - [`v08-deep-reading` — V08 deep reading: potion work, political counsel, confession and sense of inadequacy (sections D, H)](../../series/overlord/readings/OVL_V08_DEEP_READING.md)
 
+<a id="remedios-custodio"></a>
+
+### Remedios Custodio
+
+- Entity ID: `overlord:remedios-custodio`
+- Entity aliases:
+  - Remedios (en, SPELLING) — Short form used by the project; not asserted as official.
+  - レメディオス・カストディオ (ja, ORIGINAL_SCRIPT) — Attested script, kana. One misprint レメディアス is recorded at V12 S20. Name evidence: project ledger OVL-CHR-0174.
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `overlord:remedios-custodio@japanese-light-novels`
+- Series: `overlord`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v12`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 12.; continuity `japanese-light-novels`
+  - `v13`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 13.; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`command-world-ledger` — Command and world ledger: OVL-CHR-0174 with its V13 updates and qualification row OVL-MQ-0086](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v12-deep-reading` — V12 deep reading: paladin captain's warm baseline, collapse and competing readings (sections C, E, H)](../../series/overlord/readings/OVL_V12_DEEP_READING.md)
+  - [`v13-deep-reading` — V13 deep reading: rage, a correct intuition without agency and silencing (sections C, E, H)](../../series/overlord/readings/OVL_V13_DEEP_READING.md)
+
 <a id="renner"></a>
 
 ### Renner
@@ -535,11 +657,13 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v03`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 03: brief ledger baseline.; continuity `japanese-light-novels`
   - `v05`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 05.; continuity `japanese-light-novels`
   - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06; the project records no direct viewpoint of hers there.; continuity `japanese-light-novels`
+  - `v10`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 10; short viewpoint sections.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`v01-claim-ledger` — Disclosure and claim ledger: claims on her through Volume 06, including OVL-CLM-0064, 0075 and 0081](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0043 with its later updates, directed ties, command chains and qualification row OVL-MQ-0022](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v05-deep-reading` — V05 deep reading: the political reading of her and the solo unmasking (sections D, G-I)](../../series/overlord/readings/OVL_V05_DEEP_READING.md)
   - [`v06-deep-reading` — V06 deep reading: childhood account, succession pact, bait order and cover-up (sections C, D, G-I)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
+  - [`v10-deep-reading` — V10 deep reading: first direct viewpoint, bond with Albedo and conditional promise (sections B, H)](../../series/overlord/readings/OVL_V10_DEEP_READING.md)
 
 <a id="sebas-tian"></a>
 
@@ -587,7 +711,7 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
 - Series: `overlord`
 - Continuity: `japanese-light-novels`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
@@ -595,12 +719,14 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
   - `v03`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 03, her principal arc. Her brief Volume 02 appearances are not claimed as coverage.; continuity `japanese-light-novels`
   - `v04`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 04; supporting scenes.; continuity `japanese-light-novels`
   - `v06`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 06; a small role.; continuity `japanese-light-novels`
+  - `v11`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 11.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`v01-claim-ledger` — Disclosure and claim ledger: claims on her through Volume 06, with the errata](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0006 with its updates through V06, directed ties and command chains](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v03-deep-reading` — V03 deep reading: hunt, cave, Blood Frenzy, mind control, duel, resurrection and voice collapse (sections D, H, I)](../../series/overlord/readings/OVL_V03_DEEP_READING.md)
   - [`v04-deep-reading` — V04 deep reading: trauma collapse, absolution and the living-chair scene (sections D, H, I)](../../series/overlord/readings/OVL_V04_DEEP_READING.md)
   - [`v06-deep-reading` — V06 deep reading: the encounter with Brain and Climb and the halted pursuit (sections D, G, H)](../../series/overlord/readings/OVL_V06_DEEP_READING.md)
+  - [`v11-deep-reading` — V11 deep reading: notebook-driven rehabilitation, self-control, the Quagoa cull and tearful validation (sections C, H)](../../series/overlord/readings/OVL_V11_DEEP_READING.md)
 
 <a id="zaryusu-shasha"></a>
 
