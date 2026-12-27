@@ -14,7 +14,7 @@ macrp_protocol_version: "1.1"
 
 ## 1. Start here
 
-Independent findings IN_PROGRESS. The numbered and supplemental readings, the five checkpoints, all 21 specialist texts and the continuous argument have separate returns. Longitudinal verification and candidate screening continue. Both localized evidence checks have returned. No subject has been accepted. The test packet remains sealed.
+The 32 independent records contain 1,907 proposals. The principal has preliminary decisions for all 642 numbered and supplementary submissions. Reconciliation with the other 1,265 proposals is in progress. No portrait or model has passed acceptance. Evaluation material remains sealed.
 
 ```yaml
 macrp_run:
@@ -39,7 +39,7 @@ macrp_run:
     additional_subjects_selected_by_section_2: MACRP-R
   pass_state: active
   accepted_subjects: []
-  next_stage: Complete the longitudinal and supporting character comparisons, then reconcile findings in publication order.
+  next_stage: Verify the locator exceptions, reconcile findings and record occurrence, coverage, dependency and qualification decisions.
   project_root: series/monogatari-series
   canonical_entrypoint: series/monogatari-series/V2 Analysis/CURRENT_STATE_AND_CORPUS_MAP.md
   run_record_path: series/monogatari-series/V2 Analysis/06 Archive and Manifests/MO27/RUN.md
@@ -52,8 +52,8 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/monogatari-series
   pull_request: https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1122
-  last_audited_head: e0ad0dc1f6790ca50b5257b73ca4dcf203242c9b
-  last_verified_checkpoint: independent_findings_through_S4
+  last_audited_head: c481260f52d70677ae25910ed0fdde3a8619975f
+  last_verified_checkpoint: independent_findings_through_K9
 ```
 
 ## 2. Authorization and scope
@@ -165,6 +165,21 @@ These are per-reader counts. One occurrence can inform several roles, one claim 
 
 The synthesis review includes the full assigned files with stratified tracing into dependencies. Counts here and above are separate-context receipts. They overlap substantially. They measure selected Japanese blocks read, excluding structure and search previews. Unique coverage, uninspected blocks and the accepted claim register require separate accounting. No proposed judgment at this stage licenses model use. T1 and T2 are local evidence checks, each with its own independent specialist. The principal also examined embedded characters where plain-text retrieval can lose a word or mistake a reply for silence. Full occurrence routes will accompany reconciliation.
 
+| Contributor | Primary prior coverage | Rows | Japanese blocks |
+|---|---|---:|---:|
+| [J1](J1.md) | L01–L03 | 28 | 2,402 |
+| [J2](J2.md) | L04–L06 | 27 | 2,623 |
+| [J3](J3.md) | L07–L09 | 33 | 2,344 |
+| [J4](J4.md) | Historical and Phase 0 controls, provenance, V19 handoff | 22 | 2,776 |
+| [K1](K1.md) | Early cast and continuations, including the school meeting | 86 | 4,589 |
+| [K2](K2.md) | Sports, school, drawn figures, hospital | 64 | 4,741 |
+| [K3](K3.md) | Adult and professional roles including V23 and V30 | 31 | 2,952 |
+| [K7](K7.md) | University cases | 27 | 4,066 |
+| [K8](K8.md) | Vampires, hunters, later conflicts, Black and Kako | 41 | 5,572 |
+| [K9](K9.md) | Households, alternative appearances and omission checks | 60 | 5,890 |
+
+The J readers audit the longitudinal and historical layer. The K readers test person-level sufficiency across existing homes. Their judgments about qualification, severity and independence of a state can conflict. Do not count a vote or convert every proposed model addition into a fault in the original reading. A runtime interruption ended K4–K6 before delivery. K7–K9 repeated the assignments in fresh contexts without access to those fragments. The principal had seen beginnings of the interrupted files including preliminary family proposals. Exclude all three fragments from the evidence, coverage and review counts. The principal has both baseline and specialist exposure.
+
 ## 7–9. Occurrences, reconciliation and outputs
 
 Use the MO27 directory for run records, findings, coverage, review, errata and working candidates. Reconcile by fictional occurrence, including paired witnesses, flashbacks and re-presentations. Follow section 8.1 dispositions separately from PRESERVE, STRENGTHEN, REVISE, DOWNGRADE, REJECT and OPEN. TF records presentation, NR and CD attribute accounts, SI and IT mark inference and interpretation, UA preserves alternatives, RC dates a later correction and VJ requires a stated standard. No unsupported claim receives a fact label.
@@ -176,6 +191,17 @@ D22–D25 target the four filenames in architecture IV under 04 Specialist Synth
 Seal definitions, withheld outcomes and independent grading grounds before model revision. Retain only the digest here until draft freeze. Run E and G on every changed subject, A or B and individuation on a stratified sample spanning focalizers, professional and domestic roles, early and late states. Include ordinary, exceptional, false-knowledge and supplementary traps, D for extended interaction and F for central monographs. Compare with matched unaided answers and available monograph-only controls. There is no old D25 arm. Blind by neutral labels and equal response bounds. Record outcome, latent and reviser exposure separately, confidence, D0–D3, calibration, abstentions and exclusions. No prospective credit from retrospective material. Keep failed tests and label exposed reruns.
 
 PD received the test assignment, method extracts, source-handling contract, baseline identity, subject names, state targets and Japanese retrieval route. No analytical artifact was assigned. On 27 December 2026 at 04:05 UTC the detached designer returned only the private filename and SHA-256. The integrator independently matched the exact bytes using SHA-256 without viewing the content. The sealed digest is `1f6d51a19533993eb97d1bc22e84f6b84e22f16e55fd212c2b82c0ad5b7979c3`. Candidate revisions had not begun. This is a seal on test definitions, with author and respondent outcome exposure still to be assessed separately. Keep the packet outside all reviser inputs through draft freeze.
+
+Additional independent seals on 27 December 2026 UTC followed the same byte-only check. These assignments gave subject and sampling criteria to separate designers. The principal has seen neither questions nor keys. They remain excluded from all draft inputs.
+
+| Designer | Assignment | SHA-256 |
+|---|---|---|
+| PDH | Later numbered encounters with a separate V01–V13 input condition | `cc5cd76cdc6e17b56bbb112fcbb20e4584952a76fc5d389324aff85ad45211e3` |
+| PD2 | Further portrait and comparative checks | `07567774b134aea4221e40336e7c4e9173b44ac0e6cd15d86675532dffb2dd90` |
+| PD3 | Supporting roles and represented selves | `01683e5eb00eb95dbcd835f0e5d8d77abd081c540d090c4a2af3a7b992a56374` |
+| PD4 | Additional supporting cases | `b40eaa4df905ef59b03a059f140f54755e53d75c751a353f81a2073327975dfb` |
+
+AX1 and AX2 have independent assignments to derive a limited comparison input for eight people directly from V01–V13. No later Japanese, analytical material or test content was assigned. This condition tests information limits. Its authors do not supply the main candidate revisions. Prior familiarity remains a separate risk.
 
 ## 12–14. Acceptance and recovery
 
@@ -197,5 +223,11 @@ During the independent evidence tranche, the fetched main advanced to 2160b36249
 - D01–D03, D12–D20 and T2 at e0ad0dc1f6790ca50b5257b73ca4dcf203242c9b passed author preflight and push identity checks. [Repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52066295289) passed 609 checks, none skipped.
 
 At the checkpoint and continuous synthesis return, the remote publication head still matched the verified head. Fetched main a159592bc7c1ff1e21e91b83a96cc7cbd9dbd258 showed no intervening changes to this series, repository instructions, governance or validation tools.
+
+- D21, continuous and checkpoint findings at e77fdd0f3d63d8b87ef8ac3dde12f8efefbba027 passed author preflight and push identity checks. [Repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52069665555) passed 609 checks, none skipped.
+- Longitudinal and provenance findings at adc46cc9f6eacbf1a7444cccdeccd95624407ff5 passed author preflight and push identity checks. [Repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52072222935) passed 609 checks, none skipped.
+- First supporting returns at c481260f52d70677ae25910ed0fdde3a8619975f passed author preflight and push identity checks. [Repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52074891792) passed 609 checks, none skipped.
+
+Through 08:33 UTC on 27 December the branch incorporated main through 163f918d26f853d283331d91b41045cc96ba868e. Changes were outside this series and its governing inputs. The baseline remains fixed. Local integration parent b53fe3a94cd1e507289b44a625db2e830fe6ddc0 carries no remote check claim.
 
 Each publication SHA is recorded after observation. The principal verifies byte identity of independent returns, publication scope and the integrated working tree. A repository check does not supply literary acceptance.
