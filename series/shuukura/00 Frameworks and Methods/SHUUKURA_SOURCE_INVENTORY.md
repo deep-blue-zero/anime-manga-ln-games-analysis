@@ -5,14 +5,14 @@ artifact_type: source_inventory
 series: "Shuukura / 週に一度クラスメイトを買う話"
 series_id: shuukura
 generation: SHUUKURA_V2
-version: "1.70"
+version: "1.75"
 status: active_provisional
 scope: "Exact acquired source identities, edition boundaries, supplemental provenance and future inventory freeze"
-source_boundary: "Accepted LN01–10 witnesses,23 supplements and WEB E0001–E0036 through complete accepted whole transactions; originalI1 continuous,E0037 next after complete E0036/publication with all dependent duties retained; immutable BW/LN10 additions;V1/future releases unopened"
+source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0040 through complete accepted introduction, with method 0.3 from E0037. E0041 next after publication clearance. V1 and later releases excluded."
 canonical_home: series/shuukura/00 Frameworks and Methods/SHUUKURA_SOURCE_INVENTORY.md
 created: "2026-10-17"
 planning_date: "2026-10-16"
-review_status: E0036_COMPONENTS_AND_WHOLE_INTRODUCTION_AUDITED_SEPARATELY
+review_status: E0040_ACCEPTED_LN_PRIMARY_NEXT_E0041_AFTER_PUBLICATION
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -20,6 +20,530 @@ do_not_use_as_literary_evidence: true
 ---
 
 # Source inventory and edition/witness architecture
+
+## Edition comparison and accounting
+
+**27 December 2026 UTC.** [Method 0.3](SHUUKURA_ANALYTICAL_METHOD.md) governs the remaining web responsibility. [I1](SHUUKURA_V2_EXECUTION_INVENTORY_20261017.json), [retailer backfill](SHUUKURA_V2_BW_BACKFILL_INVENTORY_20261022_A1.json) and [LN10](SHUUKURA_V2_LN10_ADMISSION_INVENTORY_20261024_A1.json) remain exact. Historical inspection states in those files are scoped to their freeze. At adoption the accepted counts were 10 novels, 23 external supplements and 36 full Kakuyomu episodes. New mixed, equivalent-only and independent episodes under 0.3 are each zero at adoption. Narō stands at 0/290 reviewed. No change to the 51 historical gap identities, four resolved aliases or 27 overlapping discovery obligations.
+
+The four mixed episodes through E0040 have independent receipts at [ordinal 64, E0037](../08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0037_TRANSACTION_AUDIT.md#occurrence-crosswalk), [65, E0038](../08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0038_TRANSACTION_AUDIT.md#occurrence-crosswalk), [66, E0039](../08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0039_TRANSACTION_AUDIT.md#occurrence-crosswalk) and [67, E0040](../08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0040_TRANSACTION_AUDIT.md#occurrence-crosswalk). The receipts preserve native hashes, occurrence mapping, clause decisions and the specific LN evidence reused. E0040 covers W1–146 against LN02 spine 12, `item/xhtml/p-004.xhtml` L232–318, completing this member after L231 in E0039. The web extent is 40/431 including 36 historical full readings, leaving 391. Original I1 67/458, with the five additions 72/463, with LN10 73/464.
+
+| Through E0040 under 0.3 | Spans | Web prose paragraphs | LN02 prose paragraphs |
+| --- | ---: | ---: | ---: |
+| Meaningful differences including one-sided additions | 74 | 145 | 135 |
+| Equivalent within the stated observation scope | 39 | 97 | 94 |
+| Matching, treated directly for context or insufficient earlier treatment | 68 | 175 | 170 |
+| Independent web narrative | 1 | 3 | 0 |
+| Unresolved within these four episodes | 0 | 0 | 0 |
+| Disjoint correspondence total | 182 | 420 | 399 |
+
+All 420 web prose paragraphs were inspected directly. Of these, 323 received direct analytical treatment, including all three independent paragraphs at E0038, 124–125 and 127. The other 97 reuse defined LN evidence. Unilateral clauses and recut scenes including E0040 W8 and W132–134 count under meaningful differences. No wholly equivalent or wholly independent new episode has been credited. Four web titles, 261 web formatting positions, eight LN framing positions and two LN illustrations sit outside the prose totals. Inspection overlaps the disposition counts. No other lane advances.
+
+### Correspondence record
+
+For each web identity, the unit audit supplies the inventory's exact span crosswalk. Bind the work and episode, revision, full and body hashes, native ordinals and fragment identities. Join the LN volume and edition hash, spine member, paragraph ordinals, observation and claim where applicable. Record both directions. Keep native numbering even across empty nodes. Show split, joined, moved, one-sided or repeated material explicitly. Enumerate each side without omissions or overlapping credit. Tag any comparison-only context beyond a mapped interval. Account for headings, outside-body prose, illustrations and notes separately. Full private fragments and raw matrices stay outside Git.
+
+A complete episode records its directly inspected ranges, substantively different ranges, equivalent ranges including justified presentation changes, independent ranges, and unresolved ranges. Tally fresh direct narrative paragraphs, reviewed material differences by span and paragraph, equivalent spans and paragraphs, independent paragraphs and outstanding units separately at each accepted exit. A span here is one bounded correspondence entry, including an explicit zero on a side with no counterpart. Presentation-only exceptions count within equivalence once accepted. Direct inspection can overlap a disposition. Dispositions partition the native material. Do not add inspections to the partition. Show all units with gaps and distinguish a missing witness from a checked omission. A correspondence record must recover each contribution, exception and coverage decision after a change of session.
+
+### Independent mechanical verification
+
+The ten main EPUBs passed archive integrity, ordered OPF, native spine and paragraph checks. The first nine use the frozen XML serialization rule. LN10 uses the original byte fragments. All 287 spine members, 39,885 paragraphs and 204 image entries matched the relevant manifests. V07 and V08 retain the documented language-tag anomaly. Neither the alternate V02/V03 packages nor later releases entered comparison.
+
+The frozen Kakuyomu archive, its locator manifest, all 431 HTML and body hashes and 88,232 paragraph fragment hashes reproduced. The body check found 53,248 nodes with text after boundary trimming, 34,984 remaining nodes, no visible interstitial residue and no body media tags in the tested classes. This is indexing only. The prior 36 full readings remain distinct from 395 outstanding episodes with 81,927 native paragraphs.
+
+For candidate retrieval, index case-sensitive LN base strings preserving punctuation. Trim only outer ASCII spacing, tabs, line endings and ideographic spaces. Compare each nonblank web base with the complete LN index. If absent, count votes for an LN paragraph from distinct shared 12-character substrings unique to that paragraph in the LN index. Ties and zero votes give no route. Only strings of at least 12 characters seed a candidate member. Rank members by seed count, retaining the competing routes. Audit repetitions and local order separately. No inferred member bound is a source cutoff.
+
+| Mechanical result, all 431 episodes | Paragraphs |
+| --- | ---: |
+| Unique LN paragraph with identical trimmed text and extracted reading string | 19,346 |
+| Unique base match with different reading representation | 2,088 |
+| More than one exact LN base occurrence | 4,091 |
+| Partial candidate only | 10,207 |
+| No unique route under this test | 17,516 |
+
+Every episode has at least one seed, but 52 have only one in their leading member. Common language can create an unrelated hit. No episode consists entirely of unique exact matches by this measure. None of these numbers establishes semantic equivalence, changed meaning or the start of web-only narrative. The [run record](../08%20Audits%20and%20Handoffs/SHUUKURA_V2_RUN_ADMISSION_AND_CHECKPOINT.md#ln-primary-continuation) preserves the accepted boundary.
+
+## External supplements and missing sources
+
+**27 December 2026 UTC.** The files needed to revisit all 23 accepted supplements are recoverable. The [original inventory](SHUUKURA_V2_EXECUTION_INVENTORY_20261017.json) includes 18 of them. The [five later BookWalker supplements](SHUUKURA_V2_BW_BACKFILL_INVENTORY_20261022_A1.json) include four that resolve older gaps and one additional bonus for volume 10. The latter is separate from the [tenth novel](SHUUKURA_V2_LN10_ADMISSION_INVENTORY_20261024_A1.json). Internal extras stay with their parent volumes.
+
+The sizes and SHA-256 values of all 73 files in the designated Shuukura collection match the local copies. The 19 EPUBs, 29 PDFs, 20 archives and five other files include duplicate representations and evidence packages. A separate search of Shuukura source and recovery holdings checked 23,894 filenames and 4,969 member names in 77 ZIP or EPUB containers. Nine names matched the targeted retailer, voice and Narō search. All nine identify metadata or administrative records. Unlabelled files, nested containers and sources elsewhere remain possible. Two alternate local packages for volumes 2 and 3 differ from the admitted files. Neither replaces an admitted edition.
+
+### Recovering the 23 supplements
+
+The tables identify the beginning and end of each source in reading order. The abbreviated SHA-256 values distinguish the files here. The inventories above retain the full values and edition identifiers. These checks establish which bytes and locators survive. They add no fresh literary reading, image interpretation, audio inspection or prediction credit.
+
+**BookWalker.** The four EPUBs from the original inventory use `ACQUIRED-20261017-A1`. Each spine opens with `item/xhtml/p-cover.xhtml`, continues with `item/xhtml/p-001.xhtml` and closes with `item/xhtml/p-colophon.xhtml`. Each outer member contains an image. The middle member contains the numbered paragraphs. The shared navigation file sits outside the spine.
+
+In the other five editions the original page captures govern glyphs and colophons. Page 1 carries the cover and the last page carries the colophon. The numbered paragraphs in the table refer to the middle text member `OEBPS/text/part_002.xhtml`, including its title and narrator labels. Members 001 and 003 contain the remaining text anchors. The two hashes identify the text EPUB and the fixed-layout EPUB respectively. The backfill inventory also identifies each original capture and native page map.
+
+| Supplement | Physical extent | Middle member, p | All spine p | SHA-256 prefixes |
+| --- | --- | --- | --- | --- |
+| `BW-JP-V03` | Cover through colophon | 1–185 | 185 | `418c2c8efc7c` |
+| `BW-JP-V06` | Cover through colophon | 1–132 | 132 | `f33b45be05f3` |
+| `BW-JP-V07` | Cover through colophon | 1–108 | 108 | `1e367715dc5d` |
+| `BW-JP-V09` | Cover through colophon | 1–105 | 105 | `300cf4532f74` |
+| `BW-JP-V02` | Pages 1–16, fiction 2–15 | 1–181 | 213 | `9c352646f8a1` / `9399a10acee5` |
+| `BW-JP-V04` | Pages 1–11, fiction 2–10 | 1–110 | 141 | `422b9e28d38d` / `97094c7238dc` |
+| `BW-JP-V05` | Pages 1–11, fiction 2–10 | 1–103 | 134 | `d88dfb5cc04b` / `5468b535dce6` |
+| `BW-JP-V08` | Pages 1–9, fiction 2–8 | 1–88 | 118 | `b411a7dc9e01` / `8560d0002b65` |
+| `BW-JP-V10` | Pages 1–9, fiction 2–8 | 1–89 | 119 | `272d5efa0069` / `b5f5d87023dc` |
+
+All 56 original page files matched the recorded capture hashes. The 56 image inputs for optical character recognition (960 × 1,280) and the 56 images embedded in the fixed-layout EPUBs (1,920 × 2,560) also matched their own hashes. Each EPUB links its embedded images to the expected page wrappers in spine order. This independently establishes the availability and order of those copies. The transparent text layer still requires a check against the original page wherever exact wording matters. A hash match alone establishes neither legibility nor pixel equality with the original, and cannot certify an unchanged retail edition. The text packages for volumes 2, 4, 5 and 8 match their builds. Volume 10 adds one 220-byte bookmark file. The remaining uncompressed members match.
+
+**Author releases.** Each `KSS` row uses `AUTHOR_RELEASE_CAPTURE-20261017-A1`. Part numbers identify the archived HTML members. Paragraph numbering starts again at `p1` in each part. The order below follows the linked versions, including the two separate releases for volume 5. The hash covers the ordered list of part filenames and hashes under the original inventory rule.
+
+| Supplement | HTML order and extent | Nonempty / all paragraphs | PDF pages | Part-set SHA-256 prefix |
+| --- | --- | --- | --- | --- |
+| `KSS-01` | Part 16, p1–43 then Part 17, p1–52 | 60 / 95 | 8 | `6d5ecea538ed` |
+| `KSS-02` | Part 14, p1–61 then Part 15, p1–67 | 75 / 128 | 9 | `467ac2166e24` |
+| `KSS-03` | Part 13, p1–78 | 45 / 78 | 5 | `835b5f8cca4a` |
+| `KSS-04` | Part 11, p1–49 then Part 12, p1–70 | 68 / 119 | 9 | `e61e5ea57639` |
+| `KSS-05` | Part 09, p1–50 | 29 / 50 | 4 | `5fc4ce96caba` |
+| `KSS-06` | Part 10, p1–69 | 42 / 69 | 5 | `26bd746a629e` |
+| `KSS-07` | Part 07, p1–66 then Part 08, p1–52 | 77 / 118 | 9 | `855d98824fc4` |
+| `KSS-08` | Part 05, p1–62 then Part 06, p1–54 | 73 / 116 | 9 | `e07f242c9b7a` |
+| `KSS-09` | Part 04, p1–60 | 31 / 60 | 5 | `adaedb17ac0c` |
+| `KSS-10` | Part 03, p1–48 | 26 / 48 | 4 | `dc3cc297e7a2` |
+| `KSS-11` | Part 02, p1–68 | 42 / 68 | 5 | `13879ce36569` |
+| `KSS-12` | Part 01, p1–73 | 43 / 73 | 5 | `4ebf9c8b2ec3` |
+
+The release index accounts for 17 links. Each of the 1,022 HTML anchors matched its native locator and serialization hash. Of these, 611 contain text. The 17 part PDFs and 12 assembled PDFs agree page by page across 77 pairs in extracted text and rendered image hashes at 72 dpi. This checks assembly. The HTML remains the source for Japanese wording and paragraph boundaries.
+
+**Publisher stories.** Both use `PUBLISHER_CAPTURE-20261017-A1`. The story begins in the text of `p.spy_ss` and continues in the text following each line break. The original inventory retains the promotional image hashes in its ordered identity digest. The prose route uses `html_member` and `html_sha256` instead. The local evidence archives remain separate from the release captures.
+
+| Supplement | HTML segments | Nonempty | HTML SHA-256 prefix | Promotional PNG SHA-256 prefix |
+| --- | --- | --- | --- | --- |
+| `OFF-JP-SS01` | 1–121 | 63 | `f2fa6851703f` | `287a746a3aa3` |
+| `OFF-JP-SS02` | 1–82 | 47 | `cae90be6fd8d` | `0aee84bd87a6` |
+
+### Which of the 51 gaps remain open?
+
+The order follows `blocked_source_units` in the original inventory. The dispositions reflect accepted transactions through Kakuyomu E0036. Four rows already lead to accepted BookWalker readings. The other 47 comprise 38 retailer offers, seven Narō supplements and two voice records at the accepted boundary. These are source responsibilities. Different offers may contain the same text, and a later capture still requires its own edition check and admission decision.
+
+The first seven records use the corresponding ordinals of `N7483HS`. Their headings come from the contents list. The frozen placement follows the novels and Kakuyomu. The 42 retailer records have 34 supported headings. The original inventory supplies 28, the volume 4 notice supplies five, and the later volume 2 BookWalker reading supplies one. That last reading reduces the count in the earlier [metadata audit](#metadata-discovery-audit-after-off-jp-ss02) from nine missing headings to eight. The remaining eight concern four stores each for volumes 2 and 3.
+
+The N numbers refer to the notice table below. KSS numbers show a shared release context only. None of the 34 known retailer headings or seven Narō candidate headings matches a KSS heading after Unicode NFKC normalization and retention of letters and numbers only. Different headings cannot rule out reused prose. Each open prose record still requires the complete authorized Japanese source, a revision and locator check, and passage-level comparison.
+
+| Row | Frozen identity | Metadata route | KSS context | Evidence through E0036 |
+| --- | --- | --- | --- | --- |
+| 1 | `NAR-SS-JP-E0001` | `N7483HS/1` | — | Open, contents entry in October. See December capture below |
+| 2 | `NAR-SS-JP-E0002` | `N7483HS/2` | — | Open, contents entry in October. See December capture below |
+| 3 | `NAR-SS-JP-E0003` | `N7483HS/3` | — | Open, contents entry in October. See December capture below |
+| 4 | `NAR-SS-JP-E0004` | `N7483HS/4` | — | Open, contents entry in October. See December capture below |
+| 5 | `NAR-SS-JP-E0005` | `N7483HS/5` | — | Open, contents entry in October. See December capture below |
+| 6 | `NAR-SS-JP-E0006` | `N7483HS/6` | — | Open, contents entry in October. See December capture below |
+| 7 | `NAR-SS-JP-E0007` | `N7483HS/7` | — | Open, contents entry in October. See December capture below |
+| 8 | `RETAIL-JP-V09-ANIMATE-SS` | N02 | 11, 12 | Open, heading known |
+| 9 | `RETAIL-JP-V09-GAMERS-SS` | N02 | 11, 12 | Open, heading known |
+| 10 | `RETAIL-JP-V09-GAMERS-FAIR` | N02 | 11, 12 | Open, heading known |
+| 11 | `RETAIL-JP-V09-MELONBOOKS-SS` | N02 | 11, 12 | Open, heading known |
+| 12 | `RETAIL-JP-V09-TORANOANA-SS` | N02 | 11, 12 | Open, heading known |
+| 13 | `RETAIL-JP-V08-ANIMATE-SS` | N07 | 09, 10 | Open, heading known |
+| 14 | `RETAIL-JP-V08-GAMERS-SS` | N07 | 09, 10 | Open, heading known |
+| 15 | `RETAIL-JP-V08-GAMERS-FAIR` | N07 | 09, 10 | Open, heading known |
+| 16 | `RETAIL-JP-V08-MELONBOOKS-SS` | N07 | 09, 10 | Open, heading known |
+| 17 | `RETAIL-JP-V08-TORANOANA-SS` | N07 | 09, 10 | Open, heading known |
+| 18 | `RETAIL-JP-V08-BOOKWALKER-SS` | N07 | 09, 10 | Resolved as `BW-JP-V08` |
+| 19 | `RETAIL-JP-V07-ANIMATE-SS` | N15 | 08 | Open, heading known |
+| 20 | `RETAIL-JP-V07-MELONBOOKS-SS` | N15 | 08 | Open, heading known |
+| 21 | `RETAIL-JP-V07-GAMERS-SS` | N15 | 08 | Open, heading known |
+| 22 | `RETAIL-JP-V07-GAMERS-FAIR` | N15 | 08 | Open, heading known |
+| 23 | `RETAIL-JP-V07-TORANOANA-SS` | N15 | 08 | Open, heading known |
+| 24 | `RETAIL-JP-V06-ANIMATE-SS` | N16 | 07 | Open, heading known |
+| 25 | `RETAIL-JP-V06-GAMERS-SS` | N16 | 07 | Open, heading known |
+| 26 | `RETAIL-JP-V06-MELONBOOKS-SS` | N16 | 07 | Open, heading known |
+| 27 | `RETAIL-JP-V06-TORANOANA-SS` | N16 | 07 | Open, heading known |
+| 28 | `RETAIL-JP-V05-ANIMATE-SS` | N19 | 05, 06 | Open, heading known |
+| 29 | `RETAIL-JP-V05-GAMERS-SS` | N19 | 05, 06 | Open, heading known |
+| 30 | `RETAIL-JP-V05-MELONBOOKS-SS` | N19 | 05, 06 | Open, heading known |
+| 31 | `RETAIL-JP-V05-TORANOANA-SS` | N19 | 05, 06 | Open, heading known |
+| 32 | `RETAIL-JP-V05-BOOKWALKER-SS` | N19 | 05, 06 | Resolved as `BW-JP-V05` |
+| 33 | `RETAIL-JP-V02-ANIMATE-SS` | N26 | 02 | Open, heading and text missing |
+| 34 | `RETAIL-JP-V02-GAMERS-SS` | N26 | 02 | Open, heading and text missing |
+| 35 | `RETAIL-JP-V02-MELONBOOKS-SS` | N26 | 02 | Open, heading and text missing |
+| 36 | `RETAIL-JP-V02-TORANOANA-SS` | N26 | 02 | Open, heading and text missing |
+| 37 | `RETAIL-JP-V02-BOOKWALKER-SS` | N26 | 02 | Resolved as `BW-JP-V02` |
+| 38 | `RETAIL-JP-V03-ANIMATE-SS` | N23 | 03 | Open, heading and text missing |
+| 39 | `RETAIL-JP-V03-GAMERS-SS` | N23 | 03 | Open, heading and text missing |
+| 40 | `RETAIL-JP-V03-MELONBOOKS-SS` | N23 | 03 | Open, heading and text missing |
+| 41 | `RETAIL-JP-V03-TORANOANA-SS` | N23 | 03 | Open, heading and text missing |
+| 42 | `RETAIL-JP-V04-ANIMATE-SS` | N21 | 04 | Open, heading known |
+| 43 | `RETAIL-JP-V04-GAMERS-SS` | N21 | 04 | Open, heading known |
+| 44 | `RETAIL-JP-V04-MELONBOOKS-SS` | N21 | 04 | Open, heading known |
+| 45 | `RETAIL-JP-V04-TORANOANA-SS` | N21 | 04 | Open, heading known |
+| 46 | `RETAIL-JP-V04-BOOKWALKER-SS` | N21 | 04 | Resolved as `BW-JP-V04` |
+| 47 | `RETAIL-JP-V06-GAMERS-FAIR` | N16 | 07 | Open, heading known |
+| 48 | `RETAIL-JP-V08-MELONBOOKS-PAID` | N09 | 09, 10 | Open, heading known |
+| 49 | `RETAIL-JP-V09-MELONBOOKS-PAID` | N05 | 11, 12 | Open, heading known |
+| 50 | `VOICE-JP-V04-01` | Publisher, volume 4 | — | Open, public label only |
+| 51 | `VOICE-JP-V04-02` | Publisher, volume 4 | — | Open, limited preview label only |
+
+An earlier candidate list illustrates the risk of double counting. Of 48 entries, six identify goods or formats without naming stories. The other 42 repeat 24 headings. Twenty-one match historical retailer records above, including the resolved row 18. Three match paragraph 3 in the middle spine members of the volume 6, 7 and 9 BookWalker EPUBs. This reconciles the labels without settling textual identity.
+
+For volume 9 the author places row 9 before row 12 and row 11 before row 8. This specifies reading order within each pair. It leaves their order in story time open. Rows 47–49 concern prose offers despite the generic wording about audio in the older blocker field.
+
+The two voice records still need a complete authorized script or recording and a match between the material and the advertised components. The [voice notice analysis](#v04-and-v07-scriptaudio-mapping-remains-bounded) distinguishes the public item, limited preview and advertised dramatization of volume 4 chapter 9. A shared title leaves the script relationship unresolved. Performance claims require direct listening.
+
+### What the 27 notices establish
+
+The numbers below follow `frozen_discovery_obligations`. Each published identifier is the numeric suffix of `AUTHOR-NEWS-` in that list. The archived records from 19 October 2026 matched all 27 identifiers, titles, account identities, public flags and source hashes. Eight additional release notices support the author-release provenance. They do not increase the 27 duties. The dates below belong to the notices in UTC. Duplicate offers and merchandise are classified only to the extent the named records support.
+
+| Notice | Public record | Date | Finding or remaining check |
+| --- | --- | --- | --- |
+| N01 | `2912051606157837825` | 2026-08-13 | Two fair publications at Gamers and Melonbooks. Verify each contribution and any reuse. |
+| N02 | `2912051600322116180` | 2026-05-22 | Volume 9 retailer titles and both reading-order pairs. The BookWalker bonus already has its own reading. |
+| N03 | `2912051599829460656` | 2026-05-15 | Describes the same volume 9 Gamers backlist fair as N02. Purchase and stock conditions apply. |
+| N04 | `2912051599672446500` | 2026-05-13 | Second ordering period for the paid volume 9 Melonbooks novel in N05. Bundle choices add no verified story. |
+| N05 | `2912051599398591741` | 2026-05-09 | Volume 9 paid novel, with both perspectives advertised. The illustration card is a separate benefit. |
+| N06 | `2912051598917175430` | 2026-05-03 | Early volume 9 packages. N05 identifies the paid novel included in two Melonbooks options. |
+| N07 | `822139841430419042` | 2025-12-16 | Volume 8 repeat offer. Rows 13–18 cover the regular and fair titles. Row 48 covers the paid novel. |
+| N08 | `822139841314536318` | 2025-12-14 | Volume 8 illustration card and reprints. This notice identifies no further original prose. |
+| N09 | `822139840843116397` | 2025-12-06 | Volume 8 retail and paid benefits. The author's prose in comic volume 2 remains a separate lead. |
+| N10 | `822139837719596308` | 2025-10-18 | The anniversary booklet includes one series contribution. Its relationship to KSS-08 remains open. The illustrated print is separate. |
+| N11 | `822139837141345420` | 2025-10-09 | 37th anniversary leaflet. Random distribution, purchase and stock limits affect access. Ebooks were excluded. |
+| N12 | `16818792440321419607` | 2025-09-10 | Memorial merchandise. The stated January 2025 shipment precedes the September 2025 order dates. |
+| N13 | `16818792440042729739` | 2025-09-06 | Describes the same offer as N12. The publisher also gives the conflicting dates. No correction is established. |
+| N14 | `16818792439208674144` | 2025-08-24 | Two volume 7 bookmark dramas. The author recommends the second before the first. Neither has a verified match to the public video. |
+| N15 | `16818792438020642036` | 2025-08-06 | Volume 7 retailer and fair offers, plus the admitted BookWalker bonus. The paid goods identify no additional prose here. |
+| N16 | `16818093093460412869` | 2025-02-04 | Volume 6 retail and fair stories. The author's story in comic volume 1 remains a separate lead. |
+| N17 | `16818093091062608612` | 2024-12-27 | Gamers year-end bulk-purchase benefit. Verify the complete story and duplication. |
+| N18 | `16818093090997994584` | 2024-12-26 | Volume 6 and comic volume 1 publication dates. N16 supplies the offer details. |
+| N19 | `16818093085996832520` | 2024-10-02 | Volume 5 titles including the later BookWalker addition. Separate the goods and illustration card. |
+| N20 | `16818093084818971189` | 2024-09-13 | Gamers story for the November 2024 Dragon Magazine issue. Distinguish the article and N25 wallpaper. |
+| N21 | `16818093074823622359` | 2024-04-02 | Five volume 4 headings. Check the extra Gamers booklet and Melonbooks reissues for volumes 1–3 against earlier offers. |
+| N22 | `16818093074182210026` | 2024-03-22 | Volume 4 paid merchandise and earlier reissues. This notice identifies no further original prose. |
+| N23 | `16817330667762565018` | 2023-12-01 | Volume 3 retailer roles. Four headings remain missing. Check the three conversation cards separately. |
+| N24 | `16817330667301144224` | 2023-11-22 | Volume 3 paid merchandise. Regular story benefits belong to N23. |
+| N25 | `16817330658400155202` | 2023-06-05 | July 2023 electronic Dragon Magazine benefit and reported delivery issue. The offered item was wallpaper. |
+| N26 | `16817330658251278441` | 2023-06-02 | Volume 2 retailer roles. The later BookWalker reading supplies one heading. Four remain missing. |
+| N27 | `16817330657904516009` | 2023-05-26 | Volume 2 goods, a forthcoming notice and the wallpaper in N25. No further story identified here. |
+
+The notices support discovery and attribution. None authorizes access, proves current stock, or establishes a distinct story by itself. The enumerated collection contains no separately identified BookWalker short story for volume 1. The records checked here leave the existence of that offer open. The birthday cards announced for later shipment and releases outside the frozen scope receive no admission here.
+
+### Narō main-series routes at the October recovery
+
+The [original inventory](SHUUKURA_V2_EXECUTION_INVENTORY_20261017.json) lists 290 distinct routes under `naro_mainline_correspondence.exact_source_routes`. For every ordinal from 1 through 290, the list contains the corresponding unpadded path under `N0800GA` in order. The 19 October 2026 recovery records agree on all 290 ordinals and routes. The SHA-256 of the ordered URL strings, each followed by one line feed and encoded in UTF-8 without a byte-order mark, is `bec300f555ac17bb9a9487c4a7b16e65d4df2f29369c1d68a07f30543db822bd`.
+
+That recovery established a work-level count of 290. It contained no individual body hashes, live episode probes or completed correspondences. It cannot establish current availability, episode revisions or equality with the first 290 Kakuyomu episodes. Each later capture needs a separate identity, a dated revision record and reviewed passage correspondence under the current method. The seven `N7483HS` supplements remain outside this count.
+
+### Narō acquisition on 27 December 2026 UTC
+
+All 290 main-series routes and seven supplemental leads now have complete HTML responses. An independent supply reviewer checked the October lists and the supplemental holdings. The principal used the exact frozen URLs for a paced sequence of ordinary public requests. One client had returned HTTP 403. The successful requests returned HTTP 200 without redirects. Neither an earlier refusal nor a present response identifies the October prose revision.
+
+Bind each response to work, ordinal URL, retrieval time and content hashes under revision `PUBLIC-CAPTURE-20261227-A1`. The method's `NAR-JP-E0001` and the October private register's `NARO-JP-E0001` refer to the same N0800GA route. Preserve both forms by ordinal. The two works have independent numbering. Recovery of these bytes adds no narrative admission, change of placement, counted reading, confirmed duplication or completed correspondence. The seven supplemental leads still require comparison and a disposition after the novels and Kakuyomu under the existing placement rule.
+
+The verifier checked exact Open Graph URL, single episode heading, UTF-8, unique HTML and body hashes within each work, native paragraph order and the surrounding body text. It preserved original bytes, including title and ruby markup, ordered source fragments, byte offsets and per-fragment hashes in private custody. In the tables, **page** hashes the complete response body. **Text** hashes the original bytes from the opening tag of the main div with classes `js-novel-text p-novel__text` through its closing tag inclusive. Each entry in **L** starts at native L1 and gives the final local ordinal, followed by the number with nonblank text. A separate **La** entry gives the final afterword ordinal from La1 and its complete div hash, using the additional `p-novel__text--afterword` class. The dash means no such div in this capture. All hashes are SHA-256. Times are UTC on the date above.
+
+#### Supplemental candidates N7483HS
+
+All seven native headings include placement notes omitted from the shorter October descriptions. The last three also mark the second installment typographically. The shorter headings agree after removing those parenthetical notes and dash decoration and applying NFKC to the numeral. Retain the full page for comparison. Placement cues below describe heading metadata only. They do not determine correspondence or authorize earlier reading.
+
+| Route | Time | Page bytes | L final / text | Page SHA-256 | Text SHA-256 | Episode cue |
+| ---: | --- | ---: | ---: | --- | --- | --- |
+| 1 | 04:52:46.3308042 | 33846 | 28 / 17 | `7ed56a2c2ed59f0493cf30eb529db73e68f752f6c3537b9d693b2d7918b9af17` | `f6cec8f8bd166a43abeb980bad662bac0095b7d8f3446465cd42b7bbf96abe79` | From around 196 onward |
+| 2 | 04:52:50.1264824 | 35431 | 43 / 25 | `55ae1dce05596e6219e4ee2476207784f8ee1d6330760731450a60eda6cb33dc` | `f258e279205c80e1c8928bc2e69e0068bfe79aec25c72d896984b9963766d787` | From around 242 onward |
+| 3 | 04:52:53.9122508 | 37700 | 64 / 38 | `04120a2f200feccea42dcd460757eeaa2d7a4007639cb9f1efe8ec49a1df3aca` | `fbb9f0823231a15ca0a1924cab9152113eb9454a984cc4f6ba96d263e4981b23` | Around 268 |
+| 4 | 04:52:57.7221485 | 36326 | 52 / 29 | `a99bf70b71eb59b50dcb79a5b10a338bffffd76eeae19d80c37b8a98501b70ef` | `0fec5b330a4a9ae4362e8bbdbc7c63ad9bb1e95d1bd19f284aecea9316be6cb4` | Through about 25 |
+| 5 | 04:53:01.4001521 | 35390 | 46 / 26 | `7bb032073ed7ea1b65c21f6f4dd3daec7bdfb2886031446b669b60f9be20a1a6` | `0ab04ce24b4642909ef6a059ffd35c889a75f4295e0040cf4eb800e1533631dd` | From 96 onward |
+| 6 | 04:53:05.1297707 | 36009 | 57 / 32 | `bb05bfb503ea7f1da59161aed8dbc4ea051d4903b4253ca6e3c232db83d72aa9` | `50c518317d9394506a6c5c6ab3b1635b64afaf2a69cf1455b3b3040380f8f0cd` | Through roughly 122–140 |
+| 7 | 04:53:09.1158661 | 82558 | 47 / 27 | `fdfce9ef6412aa2f5dd3e866deea2f825957ba4790c1b16cba9d7cc0182d4654` | `35c3ec657440f280e48dfea2e647ee971444130eacab077792567b60e095301a` | From 228 onward |
+
+#### Main series N0800GA
+
+The 290 primary divs contain 57,629 native paragraphs, 35,092 nonblank, with 18 ruby readings. Sixteen pages have separate afterwords totaling 20 paragraphs, 19 nonblank. The seven candidates above contain a further 337 body paragraphs, 194 nonblank. Structural inspection left the literary boundary unchanged. Begin comparison at ordinal 1 and check each occurrence independently. Use the original notes and title in addition to the L and La spans.
+
+| Route | Time | Page bytes | L final / text | Page SHA-256 | Text SHA-256 | La final and SHA-256 |
+| ---: | --- | ---: | ---: | --- | --- | --- |
+| 1 | 04:33:14.9781428 | 44137 | 158 / 96 | `a65b5a52714c8ebb3ef4bb3dc6081724096c407f358626c9d646d839cbb63a0e` | `dfdb8f063f00aa87637dd253fe6b869b33d1dc0f32910dd71998727143dd55ba` | — |
+| 2 | 04:33:18.7048836 | 40347 | 111 / 65 | `12e31e627b8642a7f56d68312e6d7819eac8be89bc05d09de456c08f1b77268c` | `d881b7f054d951bcea68c1b0cdd2be4a89b531dd44bddcc5f803bd86f047dcb0` | — |
+| 3 | 04:33:22.4364830 | 42969 | 161 / 92 | `81cf9ee20866c25554d7b348ffde4502a3b222f2357856746118fd3852db7cfb` | `8ea4aac2de3f3e53651b913183684490fe7c9bb7e8a8c884ddd9cbaa1dd22c04` | — |
+| 4 | 04:33:26.1055864 | 43398 | 165 / 99 | `f7e7ec2ac80bd04ce7e8c25034644fae683eea8a64e09f21cc76d86a104ce14d` | `2d14d4db589a40fe219256511fae99eeee28877e0f31233dd638f3dece6752fe` | — |
+| 5 | 04:33:29.8360950 | 49761 | 235 / 145 | `a5347cfa0295104df1827f37e183de10a063751ef349eaf13c462ba65aa9b583` | `183eb34a491cba936adea123a816d7e64761f7db0783d52daaa92a4a58bc3b86` | — |
+| 6 | 04:33:33.5245229 | 44990 | 173 / 108 | `c7e83634ecc0a0e48292430a344e680a16de16d168af5a0a17875e3af8f037e0` | `b1437a8d7e0622dbffaecd6a2bad48728038fe8686fe522f03bbf7267827ae1e` | — |
+| 7 | 04:33:37.2013906 | 43933 | 165 / 104 | `f0d4f7637b7d43eded8595d0609609364374303f49256157900d8a1a08d7556b` | `90075652a182d1f1fdb20fd5ce7f9c173a9af270fa61e0d44c7c787615702477` | — |
+| 8 | 04:33:40.8837467 | 42355 | 150 / 90 | `f932ca675943c5e63f25fa27d1625cf1a05476de01efc590a19bab0a2620c340` | `63c23139e737b4585ac43c92b4b08a9cdea6e8569c1c0e0a9b069525ebf36932` | — |
+| 9 | 04:33:44.5896606 | 44967 | 181 / 109 | `9a8bed708323c2abba74873c837d210ba06be8855f9d68d074ef2c03d95ca6c0` | `4423a1b091c384e5f0e662e2723273886a1572973503770ea2a56184a3642424` | — |
+| 10 | 04:33:48.2854013 | 47066 | 183 / 110 | `30017490f687e53baa7fc41272d248e3194a0d0c6441f7d6b7bb4148f555d618` | `416f4a8af614b0defe6c974f2a2cce345a90e7869f65b5e82e0abf04c4954359` | — |
+| 11 | 04:33:51.9566156 | 41142 | 103 / 60 | `e3125a6338fdf0b36f0b98cadc3d5aaa44a55a5ac2cde79a57aed639e9091db0` | `42ddd729ef5f57819dc3e54fdc9c4192c4fe89b92ce49b3377c36c0742577a47` | — |
+| 12 | 04:33:55.6333144 | 47356 | 207 / 125 | `383b855aef5e2d705fc7c43fdea95e369e9a87dafa9ab14a3f849d3881c72e75` | `1c741d01556d041698575bfe8b954d2f3094a8ea1801517a1bcf4e1a56eb30f4` | — |
+| 13 | 04:33:59.8943501 | 43950 | 170 / 107 | `c300f22eb248d3c5a6fe856c6b4481ea0434c957a1d8a086b38548ae991bc893` | `409ee4ee42b6f3d2b7b3af370be654d25e5fdf8460d7bda0def98ac3b361009a` | — |
+| 14 | 04:34:03.6111386 | 52207 | 245 / 143 | `0d3c37d35ed9bb1e9ccbbb10ce8d47c905adf3da12e20bc315516ff4636edf93` | `449d69cb890f0d6a0f3380980d9d759760d4784f9238a91092c69ce50b57a903` | — |
+| 15 | 04:34:07.2700841 | 42798 | 111 / 69 | `34db28ad3c65124420612f6e7fea35e675f86632214cdb293923720a0eafaf27` | `69a40576290e3258a7358ed257c4cca6ac622ba9cb4956dddf3c41c5f958aa45` | — |
+| 16 | 04:34:10.9598582 | 46716 | 162 / 102 | `6ccf5d0298d7f6e694a219312cf135b36983607457fccfe91c09f17b1688dcb0` | `151164bb98a6e5f32cf604d00cfd26748137626cc3890acdef683db5a2af0a91` | — |
+| 17 | 04:34:14.6515116 | 46567 | 215 / 135 | `a9bb0fc0165baca0b7b760354db44b8037354c4aa1cfb5d98f87481b3be69631` | `15329daf626bc64c657ec55483dd98d865d43311eccad273d60c11a08f9bfb19` | — |
+| 18 | 04:34:18.3333975 | 45550 | 178 / 114 | `f8bfe3fffd2e3aa7c787a78a0df4008da9310212c015745f3b2ac916e1f31963` | `3dd4b1078876fe6579ed276bf21c59ffdefc969d156e53a44f4d3aee972d2255` | — |
+| 19 | 04:34:22.0927077 | 42793 | 159 / 100 | `e0fc3484ad8af96ea3adf02c56fb11b575f176a992c316067b697d24ff8cbe21` | `6b01ef21fd426f4473b0573073df09216f7a7506bb054edfc20a7b0663c843d9` | — |
+| 20 | 04:34:25.7965805 | 48514 | 232 / 147 | `9043ea90526e6ae356e55eaa6d3cbed0d62d29450dfe49241d555aaa12e336f1` | `a4dce01d53dd60dc0e1c380995a9cf4788895988a21e351e0025e830d17d0d8c` | 1 / `1cbd897c0e56bf4e80689cffae5ecba654d5fc0276f1922193795e41513a00f2` |
+| 21 | 04:34:29.4843034 | 42865 | 147 / 91 | `c18b05519aef8e1a178d661bb0cef8468944aae1de7aba100f226a6e6e6d91bf` | `2ae2b6999aff6434e67ba94a2932655efc892a5d28d04758bfbf3b1fff1fd3e6` | — |
+| 22 | 04:34:33.1722715 | 44422 | 188 / 113 | `cf965b646c23a0ff49bc242c31c725825adabf53464a278da0e75964c20a4251` | `8b4eee64e33120b06092671bf48c4efe24ef00791de8bb752ec1b5595ea8ab14` | — |
+| 23 | 04:34:36.8664763 | 45169 | 200 / 127 | `e56f2613d66f6137d11c6ee57e029ccf7045434aa35d616045caa90253579e3e` | `52bbd556edaf3011053e1a3e70c322eaadbd7363e614e80c5494b5d2581f46a7` | — |
+| 24 | 04:34:40.5255277 | 42933 | 178 / 110 | `6be2a4ee5d59be79398c71cdecea4594dcaba0bba707aafc7fc5f72736d3091a` | `70d512673bb4872e3d42c6eff8400b7c06f26ff840a968dbdd1869e89da4cebd` | — |
+| 25 | 04:34:44.4215487 | 42097 | 154 / 101 | `3b651a06a6dbaf0901cda3a41938cb32e9f767f9a5a062b576d94d8e796f0a37` | `5a7146529c9854b3c0e6339c4d58940d226a800eec02618786780383b6aa5660` | — |
+| 26 | 04:34:48.0924624 | 44733 | 165 / 104 | `458d39762a1bdc156b5dcfcc01dd4eedaaf4f46669e0a9b8d1267ec850fa1d61` | `40027bcd5e58eaf99b511cb39b63cabf8cf57845b05a334538a1457e4fe8138d` | — |
+| 27 | 04:34:51.8906628 | 47268 | 199 / 127 | `9af1f2d6e9f78dfc798923067ac771d26d14220bef8d4f2ea84b509a80c8dacd` | `c15bf2380ecec6d6df07cc39c9625ab244944086071c83f73a94c9819e229325` | — |
+| 28 | 04:34:56.7283075 | 47689 | 210 / 130 | `66726e639b3729ea5461dcae9e9d78e1ece6438fd32359ca848c2e4aeb3aef32` | `df3f86d77704a8419b69384c5b44d24a3ee6dbdde9819210e560cbcdd859fb3a` | 1 / `1cbd897c0e56bf4e80689cffae5ecba654d5fc0276f1922193795e41513a00f2` |
+| 29 | 04:35:02.3668499 | 41401 | 121 / 73 | `3aee0770a5d329ba9a65e206279a5a8ef5897f4d8c4b732b842045ec16d40f41` | `b8a4cd18f8c06f3dd0ad28de8d31431a6b8758d747ee1c02f31e633c784d4ecf` | — |
+| 30 | 04:35:07.1970394 | 44668 | 181 / 114 | `f90a43145d457af84a13d5be12fe3855e4909ff2695ca85a5b92d944ca8bac7c` | `2c2fab1bdc124023b01d6546e35a27262168e9c0524beb8838c5c47f94bf8860` | — |
+| 31 | 04:35:11.8755354 | 42753 | 159 / 100 | `058f9499495aa09f460ece09175a73c0cb3ed2c90f2b43b40fb56a864d7565d6` | `ea8e691dede94e3a53c5fefbd1c5d90bf207062905f82a28f4199a35ea1e55b2` | — |
+| 32 | 04:35:15.6276100 | 42895 | 144 / 92 | `7cb2674025b915d2fe127e7c72b393dcdf73e94e1bba5098ac5f2f7e6018e8fa` | `a474de4b4d362e684c3dec47c2a96ac099b1458d23493db6e2a6f278e3e2b28c` | — |
+| 33 | 04:35:19.7853027 | 44809 | 182 / 114 | `70bc9f958ce1564d24990a5a760cd541051deb0a98a79f1186445e3fa0e9ee4a` | `a006ec78f6e6815fd7fbd5f9e3cd07778bf7d12a7750f9e8f6dd378a65e0376b` | — |
+| 34 | 04:35:23.4937306 | 54891 | 312 / 193 | `3275f26b8d27412f603748bd1d476bed778ef18a19270e9f4cf1aa7a977d72fd` | `edb05872bdd5f74d2ab5c4178e98bd91bc88f5fbd11a748395766ac22b728979` | 1 / `1cbd897c0e56bf4e80689cffae5ecba654d5fc0276f1922193795e41513a00f2` |
+| 35 | 04:35:27.1681266 | 42364 | 142 / 86 | `2b1c4281f9df4151db4e898b0d7830f858878c585d2ec4d58f9095ed2ed40f5b` | `7e4a04302452f2d229fd7d246f95f22252764c40b564b6302ffa3d76a825d292` | — |
+| 36 | 04:35:30.8351799 | 42000 | 153 / 93 | `2f6b6966abc4a8658e05894614ad8daa377a00c7c391104a9bcf2cacf99e712a` | `e70792824445d8424d7d9a8732adf168b5d8024cc75115237e759bbad05cc5ff` | — |
+| 37 | 04:35:34.5136939 | 44108 | 142 / 88 | `344cb9afeae00b8cddb32313e63d66d56cdf66d25ff279a3a889e694e36ed8fe` | `07cbf147181a24fd516b48512d2962c9929dd117e8b67c7b965de90f3327e4e0` | — |
+| 38 | 04:35:38.2018183 | 47134 | 212 / 132 | `b2ea2fbef5259e7325b6e7eec5d472f9df275e381ba4ad5a096ffbada670ae5f` | `383364e2d4aab3145a4247ecf4a8b08ff839e6974ba725104be707547f6b64fd` | — |
+| 39 | 04:35:41.8780829 | 44110 | 181 / 113 | `6d01379fa2dd122e0f0ab20f0c156feb86e8145790e38b3b20022db392cc9f2b` | `ef0a27f5619f31542e1b2642f8d8ddeb0f758d1df71040613c584db9f9e41cb5` | — |
+| 40 | 04:35:45.5450351 | 43366 | 146 / 87 | `b9a0e77fd2fd2a16652e7de61d70dc28f8a937260ee23b1a59d28eaa6377a49d` | `117169f5f22be0b870f8136ee46f1338e9a3851bdb65aabcbc451120acbc8597` | 1 / `1cbd897c0e56bf4e80689cffae5ecba654d5fc0276f1922193795e41513a00f2` |
+| 41 | 04:35:49.2467637 | 45385 | 160 / 102 | `2a62d12333b03595a9be5650a876ff88af9d1fcb81b828c21ebdbe589714125e` | `238b15b3c4afaaeb7de68228e177fdf66c51ba73e9d5c722e495300aae729c22` | — |
+| 42 | 04:35:52.9317451 | 47991 | 234 / 142 | `e738530c0bdd54380104fadad0a2fb6dd91bf086967ab7ae9292fb95e2502373` | `d8b8d694fb2d6864584a730b9afd67eba5539a465dce1aaedf1130b70dc56552` | — |
+| 43 | 04:35:56.8813545 | 42154 | 132 / 76 | `c625ca140523171d218d68b11c8146d76b8f94796b1de06e87e3b36dd2e8f33a` | `0e05c1bf9a3e34c3c6b3e7f54084416045f6fb6009ba35b73dbdfac84a6e7d04` | — |
+| 44 | 04:36:00.5572344 | 49360 | 241 / 144 | `21185ae2b44671ae1be25de2542e117d6e5fd076ed2e694ef155f588018392fa` | `ddc21e3b62ee475213865291b36714d66eccd9a450dcb5fdf8c52eb0b124ebad` | — |
+| 45 | 04:36:05.2965660 | 41518 | 109 / 62 | `e6f27e2aeeee0f1a75e4c1ab7f88a5434dd81f9aa3ec2607e80144377b287fdd` | `b864a56645671f667da5f483de02a73b36daf247e03b640d1b2a6ab070d6943b` | — |
+| 46 | 04:36:09.7354992 | 52094 | 245 / 150 | `b10092f67430b07e092906d47a5d9570ea4e0946d50b1fff87787a392345843a` | `2217454ee40521a4dfae85d6b5edfa72612ce7110566e7e11e89f89edcc492b6` | — |
+| 47 | 04:36:13.4095686 | 43201 | 152 / 89 | `c3c0fa0ed0e80f674e3410056628604129bb9105dbda978d8d61ea537775dd26` | `30e6fcdff77d0e38d3fe67be3a433496874611d44deaa3550b712e2705b2a431` | — |
+| 48 | 04:36:17.0966864 | 49589 | 252 / 148 | `5d09ca96157dfb921afb5386f5a5672034dee7101403b01c58dfba8c2a639709` | `86719774beea8ddfc2d12b45c8ffa5c6f9b741a6fcf3bd8662398c2650f2388e` | 1 / `1cbd897c0e56bf4e80689cffae5ecba654d5fc0276f1922193795e41513a00f2` |
+| 49 | 04:36:20.7622563 | 43257 | 160 / 93 | `af081c3c71e72d3d7a5d36443ff25405f719019166abeff86831470d35c02c47` | `0771a76c2b3a13629708325b4a25a2dbb80da1377c4d38cfef9428d709b78ef2` | — |
+| 50 | 04:36:24.4895167 | 47906 | 226 / 138 | `ffbd2bf11e28c88e94b645e2f03a85bf7b7660786e99ce84b126705ae4b86fae` | `826281956ab29b3e34a253bd52b7298bae0b274a73bfc6474b592d33d20ac36d` | — |
+| 51 | 04:36:28.1847314 | 48049 | 235 / 143 | `6812ce2b0a1761fbcfb5f9e351744f1dcb39106c79c949d832439bd8a909d6bc` | `5e11cc7244f31cda9080b73e6d7890a7233f4dc54538b5b70d6c995bb5ba0026` | — |
+| 52 | 04:36:31.8590649 | 46069 | 168 / 98 | `8679420c975921e7f6b2247de4640cae76ac1a015a635a7e383d0f81f4057e20` | `e421301c7e4f06cf887e209bac4808fbd576a46371d575d19043bfa75feaedf5` | — |
+| 53 | 04:36:35.5568547 | 45268 | 182 / 108 | `7f5949d9ad3ec5fbeee03ba34111878d1ce26b4d953ac0c8d169dab3af3fd0fe` | `abc73368f8dbf3fe2b46b775078bf7951090ae8d92d2c85204737936336a4631` | — |
+| 54 | 04:36:39.2245733 | 54422 | 326 / 196 | `e3e2e14ba68794c3d1a197c1f17ad0d37a7859ee22dd2b4e2e9ba4d2968481c1` | `c35447b57d2bfb6c2358942f94109fbbd811b2e70e55156b0a5867a9ba15e083` | — |
+| 55 | 04:36:42.9181553 | 48846 | 213 / 119 | `85e94a773ef3b8da1c6349df49ec3e63b89aa5c211c1812e9a88dec60f213155` | `3bb249c2e8b7bb69c94f930a85c94aab1453081a1e32a60d464293710cbf5df1` | — |
+| 56 | 04:36:46.6160246 | 45811 | 176 / 105 | `b68acf99c79093d7a94044d1c563b6adffdb76f98aaa739a1744a4f90bb65ebc` | `f6cc7c447e15a857d55d6321761f5a1ef228137544054e6f96e751eb10b58187` | — |
+| 57 | 04:36:50.2988245 | 44377 | 173 / 99 | `0f1aade9485425c765a5c4205c546292e43929f0be5acb130e37e45b182ee952` | `2420a61a32e24b96e0254843f4cf81733a764e69bd426fd580964626f04a0198` | — |
+| 58 | 04:36:53.9718793 | 45790 | 171 / 99 | `23795911e3611fb4b711f83232afcd01833973866296f1250de6f214e2e529ca` | `d1c4e6806cf43b808cd6a71377111ba93759ae03ac2adffd943d067c2df775ae` | 1 / `83c7cb3c9f2c6eb7cbf3d338a7bfec3715eda3fba6d434fbf6a36d111224cf92` |
+| 59 | 04:36:57.6657126 | 44077 | 155 / 90 | `278bd9131b1b9b937358ffb1186898a505ea659c80641ae15df4ccbb9d4f8fe4` | `5f888ea1083d4f54fb335a9d43af2d564bd477c97aee8d1ee8902664c1d1d9d8` | — |
+| 60 | 04:37:01.3824466 | 46164 | 162 / 93 | `ed9582ece23e0aa495f1aba07cbaa9285cf900c90116c517bd00dfb4404929cc` | `e008d1808ae9d3d6e01fa1adda121ebfd6a6a41fe576f678f1db816648c48155` | — |
+| 61 | 04:37:05.8879873 | 46108 | 188 / 109 | `1c78d85eb6a0a12b5c7ded7e369452dfd63f03954249ed3bb517118b255e6ce7` | `92343e8841958b0871031fedf93d27f36419d50c6a3c5ede5e1895534ae93075` | — |
+| 62 | 04:37:09.6207981 | 45697 | 183 / 109 | `e6f45362ac50fae159f903ef7b8bb5f34262f219ddf4cd35ffdce96868195a5b` | `e5bf79a5548d2b7dbab56a9031c8feff705e235f80b3c005c7b8e4385c766450` | — |
+| 63 | 04:37:13.8038941 | 45190 | 167 / 99 | `33d33ea888c354dc9feb6c7eced787e89b2e1dc74d07aaa062336748b82a080b` | `35cca7084a0ddafff4a88f8adf4c3fe628427d3a3e12a7090cace82d5122484b` | — |
+| 64 | 04:37:20.0601432 | 50193 | 242 / 142 | `f6bcd8728c5abd4adc46c807187fba1abc640a5d29902a6d390a825829d3d999` | `5259f3d869ac7d852921afd0f6773b858a233d40a6a0d322363c5eb19aa12c23` | 1 / `83c7cb3c9f2c6eb7cbf3d338a7bfec3715eda3fba6d434fbf6a36d111224cf92` |
+| 65 | 04:37:23.7257339 | 42550 | 152 / 88 | `b2bd5c435ba3a775c270d0c858c482f4e85c0179ec16c0a3805423611de5ee1b` | `e1e236c19984a27b262b7b8873d6ce65fc619d5fdcbb1f7e1fc2d0c0153b236d` | — |
+| 66 | 04:37:27.4086992 | 48332 | 208 / 117 | `1364bb12242fca7ff828210e7cd80abaddcfcefe401c1aec3f12b818bcd4892b` | `e507a0cd42c770d639dab44fc3a41a9f8131abf94af53f92b3467ebad2d9cd81` | — |
+| 67 | 04:37:31.0925231 | 45475 | 178 / 107 | `4132fb89255067dde27b7265cb030900a98ed24f5d7b3927cb281418fa8f8bbf` | `67bbb3d18057953fbbcfb467a1f95fb9928f3a89b278bcfe63ef795d45197abb` | — |
+| 68 | 04:37:34.7583557 | 44536 | 185 / 111 | `b1d66139a9201c268531d9e07471db6d6cfe8e887ef2d1e49590beb08500b77b` | `7d5d93ecfa2b1a75c04c83d17f4515d61d5a65001a90b7422167f6bc2dea7e3e` | — |
+| 69 | 04:37:38.5633445 | 46775 | 183 / 106 | `45d8cdbb31fa5deeb8b011d11a94c334b05770fc501460caf6378844ceebf3f3` | `9d2c503d251d966efc2934c0b4da17030e33f3e61a3a20bb12b40d54ce29f34d` | — |
+| 70 | 04:37:42.2249608 | 43141 | 162 / 94 | `c3672ba2076b88d3373288c97a1e3cc1d050dff454224b4ebea81e65a1cb44b1` | `ba41c40b255b8ec5a146cd08db26178739154c535b169c72467533a211ef5518` | — |
+| 71 | 04:37:45.8970088 | 43021 | 148 / 92 | `1db075c3ebc51a5241c3f96fac3f44805cfcff2edeee1fb40e39ceedd9f3aef9` | `2be330bd19a27263679c7a45d3f308ef973e4120954b106bd08050e25621cb15` | — |
+| 72 | 04:37:49.6268377 | 49142 | 235 / 135 | `dcf808e9138c508535d447e6d9c9824cd854ac6e90832c19864cb759ef132c1e` | `e0120ebd7d5b5b4abedea034d573f3a350afea073e7227cf93d2f0dfe6b67f63` | 1 / `1cbd897c0e56bf4e80689cffae5ecba654d5fc0276f1922193795e41513a00f2` |
+| 73 | 04:37:53.3336246 | 46594 | 193 / 109 | `27ccc54fa04c568161edfaba3d46779250a4f1ef1d664ba8549b4cc165541f62` | `2fd75b7fb1ac598f41ef4ead62ff5c55b5aac91dd8dbddaf70c30282de3c7c1a` | — |
+| 74 | 04:37:57.0084590 | 41503 | 127 / 76 | `bb4a0e64f8f836c39d3db98516227ea93f02587ad931f68b3e13ace8c447ad03` | `ce5c4fb9e907593dd48e290608c60ac2a57d334f1a36e8f12433c735bafddbe8` | — |
+| 75 | 04:38:00.6699670 | 44020 | 140 / 79 | `3eb3b37b7393088169cd7720b038b8964da383bca851de65a860608136e21a16` | `114782445e186b0ce21aeca23368a22d1f08577370b4e162cbfae98131a24708` | — |
+| 76 | 04:38:04.5914019 | 50300 | 230 / 140 | `cd326ee8932c1553338d257e5e9641cf155f0dac15dbf6fa9501a3bf339e5458` | `3a6cd3a64187ba1da4a565754cd5f43ce53ef9a544370744da0f1bb35bfb1bee` | — |
+| 77 | 04:38:08.2755433 | 48976 | 208 / 126 | `cd797aecf13e90fe8669c5ad9be5d9c6dfd370f75cf7b4168dc39d1ddf3ee647` | `1c0df7e50b0be3d3fe023ed1964075db2d9b1f256f5d5e4d1fa82cd01ab2099e` | — |
+| 78 | 04:38:11.9330711 | 41476 | 103 / 55 | `f996a22443141082a643ef6f82a3e2bbfb5b380aacc2abbace5f84a6fb96bcc5` | `b43cc055767474592321f84fd224aad78a784795992ebc27378942d957499185` | — |
+| 79 | 04:38:15.8582642 | 49225 | 218 / 131 | `b3c3d8e7b1e718921f01d236f6e7d087a50ba3bbfc07cf0e2fc8cd0ea3ce66ef` | `ea5110fa839d6b819ed7d2bdd39fc2a66660b7c2ebdba690113bf93b02428f7f` | — |
+| 80 | 04:38:19.5776298 | 54811 | 303 / 186 | `868f6aeee1576b3a9b19c9789d2bffbb2053e86761e09047b850da8ccc6fabf1` | `2eefe865368399ae0be955790e53c4f42fa461a33e9db81e301638688e342946` | 1 / `1cbd897c0e56bf4e80689cffae5ecba654d5fc0276f1922193795e41513a00f2` |
+| 81 | 04:38:23.4619122 | 46945 | 198 / 121 | `b390555f35b64ad5b124b52faa8eb66f0f4516b53bc3c850da876bb9b069bc4b` | `20f23946ad44b38c3eb2ea744c77e13e80e1b8f9fb7e0e086ec810cc2a47599b` | — |
+| 82 | 04:38:27.2119067 | 44047 | 146 / 88 | `ddead4106b66294a1b12225fff6d869045a8d3c2e4a02a39c04114171a22e71c` | `6c20c07e5fe4eb28bf049039ddc6c963ee17cc620cf4df088de839f5afd89fad` | — |
+| 83 | 04:38:30.8621712 | 45793 | 194 / 117 | `9720a7c66c2798ce14f6ea309a8d7d81e0e2a7b21550aaa4395edce41bf591e8` | `e1382330a9f3d19544d52b2b7e78b1a34e248272becbcbcc339c125250a8b4da` | — |
+| 84 | 04:38:34.6765550 | 49439 | 215 / 121 | `a47babf87fbc44b0f3b4a9cd1bf5ef825b7839b3c80a9925c43c78a31ec4e50a` | `3fddf05c49984a5d3201dd97472595fde48a6091fcc3ce4de701c6762caf7541` | — |
+| 85 | 04:38:38.4664181 | 48064 | 200 / 109 | `879979a9e79c745d852817235681a9d290c2161f19b3b31adf49999652a82919` | `7236da74d9d41409873c9a5c112f4faa73079f3ff33faf32b7513894186c88a2` | — |
+| 86 | 04:38:42.1451829 | 48022 | 223 / 137 | `3f073053a12a546f9afe51c2076b13b011c0137321beee07ef993c124dbfc78a` | `63267c6da324d48a71f36226abe50b61d2f24d7ccff381f237ae1df450d12db6` | — |
+| 87 | 04:38:46.2623225 | 46999 | 199 / 112 | `5256dfd7ff43d0dc561790c5c019db80cfe774cb4186e62614d0855c7a2dfcd2` | `2ea901410151ecb43c962fc7f4916a8cfd139e7ada69ad1d0d67f69d7bcb6d5a` | — |
+| 88 | 04:38:50.0848100 | 49531 | 219 / 129 | `df7801d4e3ba41176d1745c04188b00033a1bcce8cdf73ab3ad9d0cc61b9d11e` | `9ecdf9dac16a59537e913562e34cc5aa408aee92c16cb89b2ef8cfe1d7b3efd9` | — |
+| 89 | 04:38:53.8849162 | 48985 | 196 / 111 | `38a2e4e93d12502947fd85146f9deec4aa567664459eeeff7704ac696121e04b` | `2ee6f17b9bee226b8894cff0316d040b57eb77e11675eaffeeadfff6d266d157` | — |
+| 90 | 04:38:57.5932979 | 47155 | 201 / 117 | `0f25584367ecb82c0d3d9ac6fe81a7505c9582bd8a9fdf2fc11fb8a8c14902ed` | `af78571ed9f785d6712f6279eae17f1dcfdc42bef4d6afba85256b2af29f4336` | — |
+| 91 | 04:39:01.4158594 | 45005 | 163 / 87 | `a6b65c4fec213f44ede64d9d8063281f94a9155ebfb15f42d25e234383a0d220` | `a6feadfb5efed8ad7e6fd986befb34cffcc73d1a87a95cc2e6bab432b3f6e9bf` | — |
+| 92 | 04:39:05.4133423 | 49324 | 185 / 107 | `93b0d06dc75f9b4ef25e087b26b8d08c76463e19500b2125a0a2202704fc8595` | `16bc8387baa16a1d1b6dc3daa7ca3b169c8e135f8b6fa692b5d7e8156f4fa674` | — |
+| 93 | 04:39:09.2878577 | 40786 | 107 / 60 | `f045f9901238c9f5669169bb1a5bde8250612ac2145eab44fa60732dffe04d05` | `0be5e3924e610a99c1bed5bf1280ad98164a3192a170b32bb8d1378357ba134a` | — |
+| 94 | 04:39:13.5046810 | 47587 | 214 / 127 | `1c9646dc745d9d45653275d1e6a2de33df481d48b4dbc6577982c5c148413b5a` | `30663e8c77bcb5009c89ab575a5fb982d0eeee32e5a5a9d0fdfb81364b726e1c` | — |
+| 95 | 04:39:17.2139030 | 48892 | 237 / 135 | `c47aa09876b14a8fe5661f5041e377b46ad67b1ee50d54dc485ec41b2d4a708e` | `d72bda54f52832e304f95658e300f4a5016e0e611164c5935a0e4542aec24372` | — |
+| 96 | 04:39:20.9215407 | 46699 | 193 / 112 | `9f6fba18e8fbe9d5486baa90a0e61ca0763e9bbb00e15833a8eae784236f0856` | `cc2dadb8110e6789933d7a44ba2bded63d62962b2443a51c3cbced52e36f08d3` | — |
+| 97 | 04:39:24.6736833 | 42713 | 105 / 56 | `b6356cb3d9ad1ea1d93053a2ef45a1f567828064056f026b6c1c3dadc0aeb644` | `db57d6ccd06ad9c7a99928973873f2ec8b85b3983015109428869df43f4c3e9c` | — |
+| 98 | 04:39:28.4158925 | 50440 | 237 / 138 | `28e63eb3cf5301a9d9c4cfffd8b0fd3083fb1c6e05326f3c803b636be1b4c5db` | `9e4de0f6364840b52736652917ac9e4df9a629f1a274bf45bd8fef94234d6347` | — |
+| 99 | 04:39:32.1541623 | 54864 | 284 / 165 | `5c065ec3ea3986c3bb1bf26e0770ef069c4fba0da3cf4416f669bc4cf65de343` | `22dc19f0d554f7592cf8624a307d4e0bd5d6c757b0071db6ab681016b5730ac7` | — |
+| 100 | 04:39:35.9126176 | 53415 | 267 / 156 | `53b66461bee98d50399221188cabe534fa154fb3acf07172ec831edc00eb37a4` | `4559dc55d364125570af36fc374cb5d4781f2e196e930fcda70e669a38be785c` | — |
+| 101 | 04:39:39.6094072 | 50285 | 240 / 130 | `b5a5bcf577ea7278f6b96252c4a4ca6d118600091f175691cfc63e40ac874828` | `1b8a7b2790d774a2d421d1260ff65e098938b845ae0a3503ce6a6859c4bd045c` | — |
+| 102 | 04:39:43.3131194 | 50025 | 272 / 153 | `ee9d08cd23341f0771baa6f315e4b4b2c6b784a247968cf6fbdfdc23982c2330` | `b711d002e853382fc5867f86b62ffbc961ea9cfa50df98a993480efd5ccfd573` | — |
+| 103 | 04:39:46.9955595 | 44883 | 168 / 95 | `d29ce3ca9e93a60cc7609d5a734387da2056eb28fb1f661f4cca74ef15373b6d` | `53eb64cad0179539c8ceb454ac8cc132f28b61237d7a4ea1b75a891a5768e8e1` | — |
+| 104 | 04:39:50.6789723 | 49806 | 254 / 149 | `3290faebc573bf93e2945d9bc2c1a8818c63a57716a61e7b72a9bac8978290b2` | `eb4c2cf6121c6400a7bf26331a0035078457c8b57268df90e53755abbf3009da` | — |
+| 105 | 04:39:54.3441267 | 44490 | 158 / 96 | `889a8c5ee617cf3f2ae84a8b3c7eb488062fed7fbe70867ed91506ef968aa3cb` | `05e4b9eb0abd90b07694ecd5df932e89f82ac60f8c54a8b3e2bd019941713ee1` | — |
+| 106 | 04:39:58.0523077 | 51703 | 263 / 159 | `1d0fbea26a3389726f2d33369d213768e473c48d9d8b1dca178c210b637e4b8a` | `2938ba8b8c0443331440d46c16827718d6aec1df31b2a0e57fd0b0f428ddacc1` | — |
+| 107 | 04:40:01.7573011 | 50861 | 237 / 141 | `95ab4543a571f4c004f23f562a1a362bd75ff10d55f9f1fbb5e4df8bc38b70e0` | `895682e0ec6febdba341d5489cc433fb890d35fb9723dad2f92660b2ff70e728` | — |
+| 108 | 04:40:05.4846176 | 50295 | 261 / 161 | `2fced0230411badbd965050e8df50f4aae7e33df75a8a947f4aca85af7178199` | `d5e30147e396346cea8289b66f0ef7af432e845d798936c889221c9240d6cead` | — |
+| 109 | 04:40:09.1787590 | 46668 | 202 / 120 | `4e5349a8cc8d81f35d4c47c81dc9e00c88f7c2f8148ce7b7d96480c713fd35b6` | `4e48180ca9fc2cbf451a22ceb7cea1e50ada28974d87bafe7fc794fd4de072c1` | — |
+| 110 | 04:40:15.9550668 | 47136 | 235 / 134 | `3f04c47c1465cdfcf210028dd28508a274589e9ae04b0feea633de1e68af5391` | `eefcf4ce818a8c389fcdd2d44686a47132273892755a3b66393c529adfd7ad3f` | — |
+| 111 | 04:40:21.3900408 | 42474 | 124 / 71 | `9e551617e8eda49f6c64f905d465413e0ae03d83054511e3ba32b0d948e1daf5` | `35b14d11bb140c05e771b637f6c4a929fe3a5473fdf7df0662c3c10c12b2506d` | — |
+| 112 | 04:40:25.5866853 | 44832 | 172 / 103 | `094833f1833a96e0859806fb421f2e8079a748947db96b9375e4a823f97df5c7` | `2ec29e1bfe31031c24346edd87f060cf0fc38be39294700c4fcbdfaf7dfda0b5` | — |
+| 113 | 04:40:29.4368265 | 51729 | 285 / 171 | `0b83535ec4bc5186a2c2696e8e5abef437c41eb017fa8236a1265b380defbea4` | `cc421ae848fa414caaeb2a7c451b96ff2ef876d3b47b048c317ab896b79c15fc` | — |
+| 114 | 04:40:33.1655693 | 49653 | 218 / 125 | `30ae086b72d40bfc508e7f04b992001b38393901388e1322160672c323d8783d` | `de28203a5eac8d070a648872e931f0360cfa25e4411a9cca0866f1a63eafb761` | — |
+| 115 | 04:40:36.9806899 | 46349 | 170 / 105 | `6d4abd13f59ba48dff4cf0eb5b163c571d24d04957a05c87c2d0aef8a6713153` | `742e63ca0cc45a4779c27c7cb0737dbd5c0a54288cc2493401da7fb3e2e4bd0b` | — |
+| 116 | 04:40:41.6684925 | 51285 | 265 / 155 | `ee08af44a08b5e30a5c49cc5dabdadd846a4f9593fb73f55029e2d7849e364bc` | `87c440c2c8fce50f2339ab8aeed4409425dd87cef0a2b3d737ac405ebec5e255` | — |
+| 117 | 04:40:45.3700710 | 51840 | 270 / 164 | `fc5e5b9f6c2ace50b671760199bfa9c443d26f0d39f3e5105bdfac8ec9a636e3` | `422b8e70988916849ee85c6f5e02bb8c5beba46a76499b899a7eaf324e45cf5d` | — |
+| 118 | 04:40:49.0806735 | 58924 | 328 / 203 | `bd98c56a717d3d505f4f130f542ad66b7967184709d8e19f05ebe7a25c97a2c7` | `6d9d5e37c916a311bee3bc7404f8770ed4be7a97c3f7d42766774f3b40c792cc` | — |
+| 119 | 04:40:52.7501255 | 46725 | 177 / 106 | `62cc9d9bcf796865f5786d52bf307c024c2ec5e4089456dd0b1dbc6d2f20bd10` | `770361907fc8ad5df95026e21860b7a54bec4295a05a71defc5e01ad4df4f10d` | — |
+| 120 | 04:40:56.4541688 | 52194 | 248 / 145 | `1ea89e20c2bcc92abb5ea3727bf1c60f03d127b0d9c5eb69ad0d125351176394` | `affde258c7001f9ceb9ecd724eb245cdf5b94b7f5514d60499215878a91fdc91` | — |
+| 121 | 04:41:00.1559961 | 47562 | 193 / 121 | `7e4f2137ce969cb8297874726ac6cf7f40c3e576731e0e2b19a80ac2f0c1f43a` | `da4c6e9a23288202992084ee3682c4f387efff3b93247cc8fb6266ebf71a3bcd` | — |
+| 122 | 04:41:03.8555975 | 54051 | 292 / 180 | `448a9e29fb96e3fbc5a382acc1d68d669f09662201029b488fbacbbe4c0712a4` | `65dc831ba4a8591d52476d8780bae0483dc88cf24385a33a61ab50fc592797f4` | — |
+| 123 | 04:41:07.5316308 | 48240 | 226 / 148 | `e316b4749983f3d8dbff07ddebcd54a88b1f8ed76fddecd8f2965898a5af581a` | `0995cbebb20af8bf1d298c5f46a6875d26c15de5767a466d29e1da6207ff8ab4` | — |
+| 124 | 04:41:11.8376735 | 47132 | 176 / 109 | `11b43dc4af63787052ceb20f7377ee03ca700733ea073afe6067836338e847ec` | `9f2205c3bcbb72a27aab934847a138b2ca214dc65ffd5d46ac4ea127c97012f5` | — |
+| 125 | 04:41:15.5151697 | 44427 | 157 / 95 | `f272fd1d1d288ce39700b32b9a0bb6dbc88284b5a181b36d6e718906ab9cbc7f` | `f937234298264b6346570e94158410d4cd061c142a5f7adf5c2558c3743db7d1` | — |
+| 126 | 04:41:19.1966878 | 50856 | 248 / 150 | `8af097a1c073eaa8c3ca378838f4cc7dedc596971ca82d2984841eb6054b5dd9` | `3769c4299d21c5f0da9e8c0f6f23b8eb44993cf9fe6f6c17cae61acfc7e93910` | — |
+| 127 | 04:41:22.9072827 | 43570 | 127 / 81 | `d334d40f61930842648b5a52aab6aa9a66087d64bdb7bfc06acb0cb53a225c51` | `d0db0c5dacd841efd2dea0468db96dd5c1ee16e3c1c5adc4ef460cac2a8cb412` | — |
+| 128 | 04:41:26.6385485 | 50336 | 229 / 146 | `bcccbf335a8c91237cd3f650e476425c75b078d8e2559ae97c5cbab86903743a` | `8f11ab95733197ed063cd8b353d9fecb9d1ce32862625eee0c89894d787663b2` | — |
+| 129 | 04:41:30.3853025 | 47001 | 205 / 134 | `48e8e4c46a1feac35c2dfe7375d00d02e1591ea3dc0807f554388ed119df2b1d` | `95207168750bcccc4185c0cbcd42b02d41d01dbf8a1f493e5922f7f1d5a3dd0e` | — |
+| 130 | 04:41:34.1402913 | 52695 | 263 / 164 | `7f222730efec2ae3d428ad409fb628393cda7bccf20c74c916d94b3a91b285a7` | `b6019146a6375bf260646d178a75314da375c84664a6369f2a0039256f1ca506` | — |
+| 131 | 04:41:37.8935892 | 49691 | 228 / 143 | `25351a3becca92d8a102318e62cbdc5f44cce07389a61341e883dd6a1609a17a` | `2c315589bdafa00da787c36de26bfc9baf8c9afd7a717212341b1f5a6f4912fa` | — |
+| 132 | 04:41:41.6177755 | 45270 | 171 / 109 | `319e523bc3139aa96b2d669d35c32337fc52ce65e1b2f2dafbe7610b79147a1b` | `563df8b87c2d93f294df45969a3b9268817ae64eb77945625b2219984a64ef4c` | — |
+| 133 | 04:41:45.3037139 | 46875 | 151 / 94 | `513eef76069d0979bb85eb8c944b533b6f7fa51a3a9b3d3437d347b5ea5dae26` | `18f103e680312310fa78eb601a6a2ff8da273c45f6afcfb2e44cfc41c7be726b` | — |
+| 134 | 04:41:49.0196533 | 47052 | 190 / 121 | `e9713ea37c832e0fed9236328f4d41e660b29b308d0e3095582db8ded7ed3699` | `15b36fcc5a0f6fadbd5a88a04fe8244ba84f6ecb09c98fd68db8a9b94b7bc858` | — |
+| 135 | 04:41:52.7039599 | 52888 | 265 / 170 | `1097f4722555d0f0b4189318ff8513caa81a9e5fb8eb844254a085f8e742c633` | `aee8418a374263581a25b4673723a8031d361829ac42173b85b6bdb346366fcb` | — |
+| 136 | 04:41:56.3807647 | 45933 | 161 / 101 | `21d8c055cf7ae71f64f384769cbae621057726d9aa78ed3a61e3c7ca9be43e1b` | `21422aeb22bf116633b0df6276ada29e2729b92cc8e4ee55f71d45f5b5243ec2` | — |
+| 137 | 04:42:00.0801951 | 49166 | 194 / 123 | `5e51b269213ca5502aa6b3b44999dc6c883a2a1f068d9b6dbde062aca4ee14c6` | `ea425ce0ac7ac70e7e8656398b98531a965f05ee7649fa2ac19904c8465f1627` | — |
+| 138 | 04:42:03.7521797 | 46756 | 191 / 125 | `102dc4d8cbc6cc8065265438ef06a1da1f590900d0aa2d61aa2837a1c8dd0076` | `6ea292c669ebb4b49fa1a0854c03c3fd8f16405c0b5492ac903c59cda93264b1` | — |
+| 139 | 04:42:07.4644803 | 44354 | 142 / 90 | `9480a5739310801b20f425939f3353729e240973263226a1470ab050181323ea` | `ce96c7b094d23f03a99f0337f4181f9fb20e3546047f398d2d570cb6eb6d8ece` | — |
+| 140 | 04:42:11.3277681 | 50196 | 190 / 117 | `30b42e952dc711cafd31f03e14b0d8807b270651ab3546e7042e0e0a6606391f` | `31140222330b108d118a79aa3b062c6fc60a142a1dfa42fa0a5e5a366544e9b8` | — |
+| 141 | 04:42:15.0410144 | 53993 | 254 / 153 | `f9dd6c9de6cfa421f35dcc60e6a09049becfc4a9440f703fda912b3970b08a2e` | `0878a857a9ac54375d9e52a3bdf36597102b104a50f7f31dd32e4d01478b8e40` | — |
+| 142 | 04:42:18.9373618 | 58416 | 282 / 173 | `32719397d5822d1e6928a2b09de6ed19c44469210fdd0fce3f1db1ea51e1b8e3` | `f483a9180f8832d92c69101494fdbab3ad05236cb434c9bcc4a42ecec16b1a6d` | 1 / `3a7bc616d742e46667af6ce057625e6cf6eed226f3acf36d86098e3232ba92ee` |
+| 143 | 04:42:22.9218931 | 45093 | 108 / 68 | `91064213755c8206042f8fc3276adde549b4ae8f27c67e0aa8f029947901cd0e` | `64b71fc555f3af38cc7704ab79fc8bf31ea25b93c87b7923bba2802fc14523d0` | — |
+| 144 | 04:42:26.6122699 | 46010 | 144 / 89 | `8640d566ba2e0496125d149f304959b012e553afe1f8f8b13387bb0d098ff164` | `8fb86e669b83d5c8672ec5766ae3428825e92b818f6b9092b0cc5b7ad97c34cc` | — |
+| 145 | 04:42:30.3104813 | 42949 | 97 / 61 | `4f1c4966b52cfa57dfc46447e97d8242908f539c78d51a2b48afda0cb7ca4837` | `f11443a5d73fa19c9bdeee92f584376a12aed4d02b806c948d86e31a9a7b063b` | — |
+| 146 | 04:42:33.9723660 | 50379 | 199 / 128 | `0a71f5a8c267fb05a8f0901bcb1644c6612b0476de8314860734f49b652aaed7` | `dbad6979b114b82da5ad755950d26ef9ad9d9607b32ab4b6daea430eb81a5e54` | — |
+| 147 | 04:42:38.2988897 | 49912 | 209 / 124 | `edbdc3c3f8684a2e335af8f0941f1265c3d0c2380e705e41a5ca22a544e59bd0` | `f39e4c78b78bdc69629c0500690afb69fb0ac9355a60935e982817ec93f7cffb` | — |
+| 148 | 04:42:42.1895881 | 51633 | 215 / 143 | `eb0d6e2b7b74825627804530901e08665f130edd1b7d7e9e71017909e30745b2` | `a7bf81930d3bd4b56dc3bf128567c957d6bde19ea2f449d4426e9dc806a11e7a` | — |
+| 149 | 04:42:45.9833640 | 44232 | 151 / 94 | `66c6eb7e0d0e1fb6125a6a8eba2d0ebf728207132f5592d07bdcc9ba311a8eb5` | `57144a4fc96cad389ecb98b2990e62d48c2b84c12aadcd16baba50788ae1345e` | — |
+| 150 | 04:42:50.0137023 | 47042 | 181 / 113 | `4baad40895d2c9d3486a21b1f484ac92d47d3bba98996f31b908c237a8be30b7` | `23db8f19b8d95f8206e5e44f9c850e634f948c0ddacacbd94956bc7c6e7b5914` | — |
+| 151 | 04:42:53.7671282 | 44355 | 154 / 100 | `667c9c7cb6ed37d7ed8a8d7cf24b029028446cef5e0c960d9fce499c53ef7a99` | `2b78b0f028464af050deae1573e2d00e6bdd74771d6b906a939c60cada10449f` | — |
+| 152 | 04:42:57.6812202 | 50556 | 231 / 142 | `6bba5c7ddacb3232979178ecf0d3346281b69d8310b8c1023b980c6bcd735c16` | `a980bb6f2e313fb5e778beef1cc1eed34eb6d42549c2000c4837b8d9af9cce44` | — |
+| 153 | 04:43:01.3517027 | 48252 | 221 / 135 | `57fe2e50dcf605a0894595bdc5a705b4aed9c459972a0e9ebb311c2dab2b1a67` | `bf1a4b9c9581b81e8ff2bfae37b195bb47d9cc09e34a34c43ffc9845e16e81a9` | — |
+| 154 | 04:43:05.0491666 | 46083 | 161 / 101 | `747a377cbc78ff331218481f16eb0428352c578b47e2875a043f690744ab9c6d` | `9a161a5ea7d777ad3cf209a856b7ad39b83cd1b72ca507089e65fb6fa078aabe` | — |
+| 155 | 04:43:08.7802952 | 45708 | 186 / 120 | `b4141f220cee7af2f669b0c17017f43d40a6837db5e655cfc7ec1e9631666f1b` | `d7109e3ea24d39640a884a6a4c1b2282316b80099ab071dd6084cc4b4509255d` | — |
+| 156 | 04:43:12.4705295 | 49262 | 209 / 132 | `d51b101621f8ff7d15b1e98cd7f4bafd02f6076fcdb400ac21d3af0458609ba3` | `25c22084d4cd89fef1f787e7ee6f6a60e7daf7d750f2e04be5bdae4c374dea99` | — |
+| 157 | 04:43:16.3626544 | 43551 | 158 / 100 | `4522844802ec2fc6110c26b4ac3afdc6095c0f278612a0409f3acb4b8104cbb0` | `8c1933d078ed9c17d960ce9defc74d8f1234b3e2bfc9be37fa0bf7a1bed1c343` | — |
+| 158 | 04:43:20.0907519 | 50559 | 228 / 145 | `9b599b1cb072346dd7852218d53421280a08bdb78ffc92620546ece9b7ca28a8` | `45b824111a7118b7a03c80cabd4a4dd4532a388df4311c099b1c192cb6b4ff40` | — |
+| 159 | 04:43:24.0562618 | 45413 | 154 / 94 | `18e6cadc8494281c95d35dcac7dbd5055c2e36fc20ac5bf578e8b72964343e38` | `2d5c4ae521c90607ae1906f3118ed9cea2f0ac7102ffcb3353a8b67d05d00150` | — |
+| 160 | 04:43:27.8977381 | 45681 | 169 / 107 | `44f5bed94fa9609b0c85f13ee058ac42bd041978bb164d678fa367f39ce4d146` | `82822249c0a804ac980658bc51161eef1e42b3ecd6f9ac3747775a95f97987bc` | — |
+| 161 | 04:43:31.6903871 | 50641 | 208 / 120 | `45eddff1ea21a86ebc1589b340c5be2dd940c11e830ea5cef29574b330bf4c26` | `996dc90f1d7fcd3400c7e1917bbd692f01ede7ec4918138933dc72825470ec12` | — |
+| 162 | 04:43:35.5405579 | 43818 | 158 / 101 | `e51a2ff9379b94b93e4740f4713f89db9646f146e3cfc572837bc8dbd92a0dbd` | `827e39466c26f19a07b4b12a77e4d9efb5c55d2d8f98bb53d05e68cb277d60dd` | — |
+| 163 | 04:43:39.2812771 | 43059 | 142 / 88 | `49493b4ff1930935a818845efdb5e8fc7de146fc0a162f2aa8a97c65f09416b2` | `8c5468a07099470cdc6d8e40411cc23dd56d325d65a7da9a2795e318f9651507` | — |
+| 164 | 04:43:42.9969655 | 51770 | 220 / 131 | `bcc888fa8094b28b44ddd2c113f6cb0a7084d9a11230d872ea060164771d1673` | `4e5474f33a52aacfdf6acf6edb2b4b8c8b34b2be06f3a17746316c8ba4083562` | — |
+| 165 | 04:43:46.7012946 | 51741 | 239 / 143 | `a5ad582abda098e063c4ddeb261f1675404c020eb1ea2a7c09798d75b73268c7` | `ebdfa601c37d2617f1bc071cb5a3612bddc160d78ea8b7ce8aff5a4da3911f11` | — |
+| 166 | 04:43:50.4231289 | 50588 | 209 / 128 | `a63d0d1aae69bbf75d6cf422aacfa6ed30bf1a2f846be1c46ab2fb0a98dcf996` | `0a12aa006eda4a113d5708ea6831a583dcee01fac240aa4c3d3480c9e2a1a72b` | — |
+| 167 | 04:43:54.2828116 | 44099 | 121 / 72 | `d2f2808e2b9efa839153bbf9acf3f98b73c402803cc4bfeaf1bdd6cc9955c18f` | `c5bcd8479e704d1823251e7cf4d54c719de3ec89ec86ddb7adf7a28e31eceabe` | — |
+| 168 | 04:44:00.4747311 | 54103 | 240 / 142 | `efe9da616eaa3f56ee2141496ffd6f9c9d0bf83999b66e38e5e1377296f0f28f` | `8a18210732ad354682042a01bdd8870ef78cb8e1bac6c5b7c0511b04d034a220` | — |
+| 169 | 04:44:04.3053983 | 69595 | 421 / 250 | `d38c9529027a2719400cce40822aee52e56f5cc2c9eaacf6ddcbaa8677c57533` | `3f154dc343bdc01234a5c4749a9db6efc95e94ed4bbbeb38c939aaabcc0a312c` | 1 / `e648463208d7a81f3d29a37e444be3d0c4f25246bb7c8e260e8b8e9127bb65e2` |
+| 170 | 04:44:08.2484241 | 44757 | 104 / 61 | `fa25bb9b142ac53bb287b01a918ede25295d6931af4628aef2ac482cd3758561` | `7c9cc2e8bff963027115a6cf9760afd17d30d40b7ba93176a912bf243d96dbbd` | — |
+| 171 | 04:44:12.3910714 | 50262 | 197 / 122 | `de12b90e306c9174016ed7cbb6ea7c603d92f4c6cbfed98f2bf61bd4792d1083` | `e7228f41162fcec0ebc0a07b1bfa9967fea5e13ec1db4e38f008cd08e1c20539` | — |
+| 172 | 04:44:16.2986659 | 49294 | 182 / 107 | `a5efb4a0f118b7f0d0b5431c8811730d4c2af15be70ebe034a4a0f35fd0a63d1` | `2514aa29dd048f4ba154635f3a7e3ec41653c2906475a7a91eaa4a64781c4e98` | — |
+| 173 | 04:44:19.9820947 | 48027 | 153 / 91 | `275570d407d2bd77d218e0b18fb8db7ede9d13ccb7e042bb02656fdeffadec6f` | `ec626dd9bedce5d8eee63401eac0914b12b3ffa6a20f9b420fccb8f8b91d473c` | — |
+| 174 | 04:44:23.6844164 | 52715 | 226 / 133 | `cf981394dce2bd2f280a50d68e507ca1f62cce900d1caef47173c489ba415977` | `9cf0eb6c6b16ef0182efd1ca1d7192c259146a39b65ec07c566028a52cacd15c` | — |
+| 175 | 04:44:27.3622297 | 49399 | 167 / 100 | `1d8d9328f4033594d65297e58cdf88c40d10679cb42ffbad7242e43666c1b763` | `5d48fcb9eb563a7fb099914aba92e049f1546adba0fe74c432456caec440666d` | — |
+| 176 | 04:44:31.1990033 | 49129 | 202 / 124 | `669484b06183a0e92d8a63f461c530c1003bcbef2053dab1892c41cd2073e5c7` | `d0aa5cdd550ac28f5cdcd08cddec72a37df62b0823b6c1bf6107f21286c03079` | — |
+| 177 | 04:44:34.9098527 | 50389 | 210 / 129 | `56d0f78e725e8566f90315cee7403da79dd90521676de6e84a3f6e5f1ed6bfb8` | `c39d9548e66526c1728f7f03fb14e8528fb2ce74240592ff8c96184145580a43` | — |
+| 178 | 04:44:38.5843493 | 50905 | 230 / 141 | `b335f600d01695dea308965a8b28fabca2eabd5551e24118ec940d80d17e2a5e` | `46e3bc74ad3b2e29423a261660263df7e18ac17a18c783c1be42328705f1fc27` | — |
+| 179 | 04:44:42.2857939 | 48077 | 200 / 124 | `7790ffa834ef14361d48ec434dd884b2d851d8c02dcf3065f3eb4859c19e4246` | `19a3245fb3f6980592a3141580515aea380a3d54dd90c72a71dbc1cf21f64da2` | — |
+| 180 | 04:44:46.1137816 | 47404 | 186 / 114 | `504d9108976fed4b7d8ba9e28820ff6c7a979c534088d9e5ca358cbd0d8bac6b` | `0b7216a83eace361f32e3606eb7d90909dd783de95d618cad164cd3823bf8bba` | — |
+| 181 | 04:44:49.7978840 | 46133 | 154 / 94 | `29ea3384006afc6ab1e20fb59ee8ba1befa37ec61cd3d81f83087a8ecedd1c64` | `d19f61cdf8dba189f9862278a96e11d98ab3053e03effde63b5cd650a4129d8e` | — |
+| 182 | 04:44:53.5034300 | 49584 | 202 / 124 | `5ee19de755e51a83fbb969313d0a77099e3d08e8a7500f8d962a0dff721072fc` | `5c4b34d0fb48761d11ab9edb6a526575173ff2d958eb7352801e23993b189840` | — |
+| 183 | 04:44:57.2674462 | 52688 | 222 / 138 | `79c8287b663c07b33baa5b1c1b203b5c80a9163b0fcaaa0d57cd87f00a481014` | `d15fcbb0afff2132ea4b10d2158975fd30c216842524b7630cf6d9c3300b4896` | — |
+| 184 | 04:45:00.9217020 | 46003 | 168 / 97 | `44227eddf63ef39518280bfa95dfe7692dcb3171398421e3161d479a5191065e` | `70c222d63c5fa2c52a66dee03ccd52722af740286b515dd2373d1ed4ab30a2e8` | — |
+| 185 | 04:45:04.8235420 | 49843 | 224 / 145 | `07fc197bba18788460769b38c0c2b9546bc42d722d6dbcc61fe2111b142d1a88` | `39477dd03f6bf920ec1e792100047d960da4304c181af2eacd6887ecaf0f0e33` | — |
+| 186 | 04:45:08.6915812 | 47235 | 194 / 128 | `0a0cd49fb198fd397f272db38ea5bfeab105d41ba3f62fedb301d9bf398ec8f6` | `065af5385a8037a467906f16173fa76e7e589ac0c36e834c582df8e519ddbd16` | — |
+| 187 | 04:45:12.4698012 | 48372 | 196 / 125 | `9797f604a49db6858e704ce3983e4eef5b204ae611c0d8cac0c9a47cc28d17d6` | `995c628890d5b8a24c68fb842b4aa79f674eb6fc311e062803ed4b85e4fb58c7` | — |
+| 188 | 04:45:16.5967945 | 53499 | 264 / 162 | `d24f0fc2056307ee36ebdd3256bd9ac8a12add3333682bef0b1f9b70bace8dfa` | `85d892624298bf03914035790a413aa2707642d42e3c4867b7d80590fb265e68` | — |
+| 189 | 04:45:20.2735707 | 45835 | 156 / 98 | `76d433e2d862fbee87427a050e92e8b7e59d097cc58415ca9ba8443ca6d2590b` | `a6eadb46d14aef5972488b8b7b2d39416cdc1ecc97638f5708986950301cb1e5` | — |
+| 190 | 04:45:23.9279449 | 44921 | 149 / 89 | `84db851bb4f2fd8a17d72ebb63da3ba52d2c682c322b0422050a6bd683c42e3f` | `cb9f2a116c7cc32dd76f6cbe236babafadff446fd91df3ad4ee2bfe7894ef0c5` | — |
+| 191 | 04:45:27.6087698 | 50172 | 236 / 140 | `e7eaf45816c8549f82e4dab1b4b92fea55584a1821c4443136f7835a60a4570b` | `447de9a1fe4df7799469c2ff7343dc4a00479a3b0c745e1c37242eca44076452` | — |
+| 192 | 04:45:31.2578856 | 43226 | 136 / 88 | `1c1cde5eab6eddabd61f641fe526b3dd9d20aa26437eff1cb837617105b9a8d3` | `dedd558c881707b59ebdd5d333141929fc7e58f2420c897c4b81d0f0e258ebf3` | — |
+| 193 | 04:45:35.0103179 | 51007 | 236 / 147 | `a317984f0eb93c4b0151e325e96fa34574f4d3b94c9895f80bcc40e7f51907b1` | `f61ffdd15eba74d3b2e16599ede594c12400f9c7d0e7711c02f80ee5c92d8dcd` | — |
+| 194 | 04:45:39.0365704 | 48870 | 214 / 131 | `5d38fbcc3c951e09fbea7088f99fb0f59bea56031407f53e2d8e67746396f496` | `b2090901dc79ca9a0e9a0ece6585e7cd3193124b24358a99b7bade3cb55e32a0` | — |
+| 195 | 04:45:42.7221897 | 45639 | 186 / 114 | `0586ce41d64e2c1a60af234fe0c8577c3d641148a0e944f37b5123d4d5269c60` | `7ac4676f19496ec35c620e4f18b8f167b84c6252ab2f4529593ddab8f85db0fc` | — |
+| 196 | 04:45:46.4852064 | 44326 | 146 / 91 | `f524f7db977f2553249b89777d40439f4100e8f9cb72c720017768b14db4f9d7` | `31b8fba2e630a6720326a2aa742b0a281678a6ffbee072996196762249f22ba1` | — |
+| 197 | 04:45:50.1619258 | 46243 | 176 / 112 | `da06b8ec4b095f8fb8daaaf5c4b37d44ea33359aaf4407dfb46a4f99604283b2` | `dd20224b28b72857922669fe9ca540288897e5f7cbdb512b4751a79a115572f6` | — |
+| 198 | 04:45:53.8651955 | 48815 | 222 / 142 | `0a40eb2c86a1aaf525ee323471df590ed3015f762faabd8141fdbb3afb956907` | `c2d87955244e855269de33dba2506f21cb29ad0f95a667c13c123e0a8785eb70` | — |
+| 199 | 04:45:57.5828076 | 46042 | 163 / 97 | `d2405c43c998f44d6c10363e78e4fe4a98e36308af0328288d0640914c1bb01b` | `f3fa4c641131cd52d4a522514edc250a0b81846cea559319187783d2ae882667` | — |
+| 200 | 04:46:01.3092656 | 48970 | 160 / 101 | `47bbfb50c4a41274a3f56453bd1993e5624b723872ec8f1011489881100343f4` | `add19ffd97b5029a2b685a6e36035ca8a4e49b6e13e6f09e9c5da5a01d64550a` | — |
+| 201 | 04:46:04.9947998 | 45629 | 179 / 113 | `bae450312096bf4b97a7a3726a26d67cc9a7abf2e9bcf24d56c70fe575251e21` | `924a1fa3509e6fdeb6ac7adf0105dccbb7d853a7483e4bcec5f4e1bc2eb0ce5e` | — |
+| 202 | 04:46:08.6580822 | 45370 | 142 / 87 | `e36e81cd660b1fce6f368b5e5a3cc01e97fda2bb71928ad0494f5040bb3a3a8d` | `5b4017ff4f87869ec561b6a789d794e85fcd2b00716606e161d63308bd009058` | — |
+| 203 | 04:46:12.3386250 | 45074 | 156 / 96 | `ccd030cba867e9189935224c13511fcdd0f52f0b18f44699529d29a69fb251c6` | `20463ff9815dd4227c5ad82e650c875f5b43e9ca33dc38aa32c3804eb047586f` | — |
+| 204 | 04:46:16.1950332 | 68716 | 477 / 289 | `9dbcdaaad657300f8f54509f6d859e3c59eb44588a633bf84fd1feeb52132adb` | `a99b97639cb722c19c46fe0fdbc90a9eab2bf36a7475d02079e80f264ad6866f` | — |
+| 205 | 04:46:20.0357614 | 47511 | 188 / 112 | `f08e5cd2de352ef90919b8f02dbaed2b457cec9f0baddb0889afc237e01b450c` | `9d493c2ddfb17110d12cc8aa504276cbb33eb108c5ac44b1be97631874bbe8a6` | — |
+| 206 | 04:46:23.7769991 | 43684 | 136 / 86 | `eef5b3b1942c1bc2dee69808d79c371ff22c5b0c72f5f5b2abff6a15ee4c1a6b` | `a92fbf2391a76b76c434578f61d83efc864ed668405ece10f530873600454bc9` | — |
+| 207 | 04:46:27.4899018 | 50917 | 220 / 135 | `9bdd8761b48062b04d747b8cddbe88d4c459003be8015939d1cd6cdb678909a4` | `c9d35bd3b3103e9164b9f25d5ea70a9a8b16d57cd55b211677ad54326a848edc` | — |
+| 208 | 04:46:31.2874206 | 45058 | 140 / 83 | `63e17c45f92fc161832cac3da4d16c7740daa19650dea4bc85be4fbd662c257b` | `6b0d8e9b6bea574a907c71392a2fc44662fdb33753425e6b71d6870ab07d7b61` | — |
+| 209 | 04:46:34.9385711 | 47854 | 186 / 112 | `43e295986f7c383c7e15530eefb868b651e0c18fdd72319d8ddbb447d70d459d` | `de1ae38f0a20d810672c8374a2c8a58cf9d013416965f8bd4bc53bac35462ef5` | — |
+| 210 | 04:46:38.6245733 | 52721 | 253 / 158 | `cf583de1bfa16fb353104b101c722e5074375136474d27854664ec37791cfc6f` | `12ebd227bec7616851e9f45a51fbf36091461e2d99453386cb9b44b4d70893a6` | — |
+| 211 | 04:46:42.3125905 | 53642 | 260 / 158 | `db2ddf720caedbcd576c8d3a698138ea4696bae03b98d98736555d1cf6b3ac31` | `97da342c9489f608378cf6e6e367aae06e3a295debc494a78b75343a3278fa2c` | — |
+| 212 | 04:46:45.9826409 | 48872 | 208 / 128 | `9784f9a60ae2e0b37712d7008ac03be9431ea7441b397f75b5ed126c5ba35bee` | `ab67bbd0dcacab2e62a42745ec36295ffdcc5688fdfd150db5cd6810fb42a3e7` | — |
+| 213 | 04:46:49.6902189 | 50535 | 238 / 147 | `88ec880c5a02e19285e71e86eb65427952e2f0ebc1c8c904474bbddedba2a88b` | `9dfe0dc9a0b76dc0ae128955498d8a26a4e096a86d5bb88b54b3a0bbdabad108` | — |
+| 214 | 04:46:53.3847587 | 53623 | 279 / 173 | `7c22e9337f927d1c73dd8e357de46c16bba29d825dcbe83679a9a6259622988b` | `cccd7329224d425ce2b61652daaf3a8de666853f62c7a46aa9a02d47d69668a0` | — |
+| 215 | 04:46:57.2635114 | 50927 | 221 / 141 | `a1b5d5bebf714104c4c0f8267a5ca501e24b041c068f9f57da89c8784769b204` | `da7dad2224e79edf5450212ce543b239746feddf4f686ce2e323c99f470a0b9d` | — |
+| 216 | 04:47:00.9386087 | 46797 | 148 / 92 | `16514ea85fb3094720b59cf1ac63a1af06f06cb47fcb2bbb181782eefe5e1bbf` | `8f3fa7d2498f443b461083999171006cb7a22fef168347593a65aba8f3030e40` | — |
+| 217 | 04:47:04.5823381 | 44346 | 141 / 87 | `a35c182632d534001c655c788005b4c17cdcb3df02ff37b5e9a11c27bc1ee3b2` | `0a1e3ea0b58cc31c8c872afeeba20905eebc2ba9700e1ec3b6f19bc5d2dd6a88` | — |
+| 218 | 04:47:08.4831062 | 52286 | 291 / 188 | `29972d86a09985df327492ce928b5a045a68fe543c762881e0a3c9b0ed3f5c06` | `3f5b7c3ac09ed28b5b45e3982ebb57d64b24c83989f889514c2872428cb553ea` | — |
+| 219 | 04:47:12.2110798 | 51676 | 259 / 155 | `7baddfb73d44713657aeae16f4c58a97bb385302572c3c3c787418042a356258` | `c280c6cd881ecc1b1d3d1529888d472a7e91b953fe02d51fcc540001419099f0` | — |
+| 220 | 04:47:15.8854454 | 47543 | 194 / 125 | `ae3afe6a6cc0a9eb59ad1d6c98dd5f10d908119c5c3b5f8e78a6bcf414c32470` | `aaa731db5dd44c769ea22d5870cdd62e984104d2d6b1363908039268b089991b` | — |
+| 221 | 04:47:19.5653707 | 50451 | 232 / 145 | `f8059499974210d85c6d473084b725190bd6b94c07eb1235b8df93cf79d61779` | `68cddfdd1a560b190ce6ad2e9e46260a03f72966c273403dd8b9ec6e9cbda271` | — |
+| 222 | 04:47:23.2573451 | 47728 | 215 / 132 | `0f73729b019e51fa97745333915d9319e1672ce39adadf9e31cc24897f4c7c75` | `e636d3dec5c75df7d8822f222f508aa11b77904b27d4bac017c1ab63a751280a` | — |
+| 223 | 04:47:26.8802649 | 44460 | 141 / 93 | `a651a765a646122f7c801e8b6becf317d92bffeacbc90c2e38b670fb2aa018cc` | `cf3b116353abe66bd57bfbe7ee567189b509bc71f865f68165581db823559ac3` | — |
+| 224 | 04:47:30.5641385 | 50199 | 222 / 137 | `0ec5923d3d64a65a5ec96e57ccea5a70132adb17a5b843bd62f677688391e9f0` | `28cf30df79dc8153c8303104ac08d4ff30505d1ff539b33faf095cdf07bc4a97` | — |
+| 225 | 04:47:34.3003053 | 49389 | 205 / 119 | `1d11c74ccd813e164ab991ac528ed2ca95712f41f8bed7c3ebfc7204496b3731` | `208bddebce3e3eafbc8a7b8c57f73fc531122e5e2d64dcfdb23d13970e1e9166` | — |
+| 226 | 04:47:37.9615954 | 53509 | 263 / 163 | `4128ee8938661bfef9f7ff2fa1aec9fcbec062089d651bdce89b91e410d6c962` | `1a6de822fafedfb99680f7729c4b25cc5b64663c557d809249346f8b5db6af7c` | — |
+| 227 | 04:47:41.7281935 | 49291 | 203 / 129 | `851eca1ccdb530a234f0fddaf49b264b6f2e9173b2df14efd9e384ac800fa193` | `e9a9a3e0052d84482ce44389e582f7a4436a0838275b2ceb2af9218a14b32cfd` | — |
+| 228 | 04:47:45.5319265 | 53885 | 253 / 156 | `91e41cf00d47742c0c417535ec695f6d295a96312f038fd60ae3ae47335e7ddb` | `318f46651ebc4e8249533b69079e3a177f09b2adf4e6ed07d6946567c1a44cc5` | — |
+| 229 | 04:47:49.3680654 | 80309 | 638 / 399 | `b718f7c34d001e943e14bfcc8a95babbd541f0ee176e5cbb7367f123d18c50b2` | `5e5e82b957ef3852595a306f6afdeaf3ad6720d12d6b00ca50751dd93884c508` | 1 / `e648463208d7a81f3d29a37e444be3d0c4f25246bb7c8e260e8b8e9127bb65e2` |
+| 230 | 04:47:53.2815953 | 48608 | 217 / 141 | `2923af24a31ffc0a2fd60e5491f84cdd3d98b29e838a75838a6ac3aec8c054d3` | `ca27812c67285d54ed0278773cf04d510194a8f25df30e2798a345ea13d1b71f` | — |
+| 231 | 04:47:56.9831645 | 44232 | 140 / 78 | `4b3d04f21ab03ce8ac8b4051d2f214c154f526a02633b5ce67e5f57b49660d61` | `53d238fc1e3efaec42a1e120460ada3b0edc192bdd64b50a8df6f370435f1095` | — |
+| 232 | 04:48:01.0472151 | 50160 | 201 / 125 | `21b400961068eb80e497604e1ac5fac52a1810aee00677838d92ca4c7e63151d` | `01a074c7b1f5829f2f191b40c018c2b735a0e11f8e28cb3fa519f6ce21652590` | — |
+| 233 | 04:48:04.7186843 | 49925 | 213 / 132 | `1adffc856e3eda82534548a2a7122e2549ccbec9ffd4f6228a7c2f1702c90e2d` | `f500fe4e2eb06448c398b22274173b87b9fb9103b1a50443defa8baf8ca3e0d4` | — |
+| 234 | 04:48:08.3975223 | 45090 | 139 / 89 | `a726c483a92fbed3fa08e687cfa0ddbbb7a62d01c7d7ff312cfc3d0203aace56` | `36a174931869bed5d39a20868b80e83dcc1b3b68a6191ff227bdd11b534e9789` | — |
+| 235 | 04:48:12.0745252 | 47574 | 186 / 113 | `1345050d0010beae82d2db89dbdead8b42f2ada6426fd44fbc66a4febd1bea5b` | `5ed1d797a134554e9c344dac6adf4d9043b8bb3165487695d990d561cdff9b0e` | — |
+| 236 | 04:48:15.7595927 | 47477 | 178 / 110 | `c304c17438d8a26374651c38183685bdf122c7947055c720c1a607b2aa88ab6d` | `c293bf5c52f51e397c9cc8b62400d0cdb4397b3e398187e935a0495f268fdfa2` | — |
+| 237 | 04:48:19.4266208 | 49706 | 222 / 137 | `e1d622e045354a283e867aebcdae6159f2d37d2b6aa60d2051f622aeea044408` | `75566735c6ad5ac360db02f25570e92c47c55cc830660e45eddf4efbf6eddf31` | — |
+| 238 | 04:48:23.0835671 | 43848 | 124 / 77 | `6c073a294ff2fba34844c1fb20289a3d09f72871bf2c85dbeb45ecbef9d26db2` | `64977c49f0959c61f6ae7de9e9d01fced71d60169e533f5c480da2991443d3ac` | — |
+| 239 | 04:48:27.0920481 | 46317 | 183 / 110 | `68f1b9d0b97a716d5ea1d7f5119eceb193b17e248758265b566ef18f2ba0c759` | `e0c600ef7c8f766f267f73ca9f63fca535d88325372431a3e8389de5ce79a2d7` | — |
+| 240 | 04:48:30.7933853 | 51674 | 244 / 152 | `3cee12274a22ba8c13a12abb23c5c3e1d4aa60e1c755e01ad960e851954fb862` | `29ce132c0dc204b96a6f700e20e607c3907b997996f0d887adcde9458bbf61b6` | — |
+| 241 | 04:48:34.6761084 | 47421 | 170 / 102 | `0e77542b683208d0a786ad8c8159a6eb94a10de89bf701360c5913a258063216` | `300f4d7069da41c70254af0b9963f883af3d4f8f7f9dc50235b9961182d942c8` | — |
+| 242 | 04:48:38.4212561 | 46748 | 175 / 101 | `010d5e2b13bfa8710323f90091708e03fbd0896b5bc3ee22289a916904492e07` | `af5e7a2c78f47c59e3086de1326d1bce5194f5cf0ad85b3ff0f2d958c101bf5b` | — |
+| 243 | 04:48:42.1724981 | 49229 | 200 / 118 | `0b11a39e8ce49d3c46b14c58963156aa0844eb6a7b5aa660e2be7a5601fcf7e8` | `ba02358dfdde3632289957ca9eec3c8186fac685e60f9a23085076aea5958d09` | — |
+| 244 | 04:48:45.8564401 | 48970 | 242 / 153 | `3bb9fb1922456239b1444ba28b2de7e1e3aaead3eb2aa16f8f02b466025f13b4` | `4f8393fad9f9872a01e0e3dd2fd3a727621eda6a04ec47a93e55d40e00ab24f7` | — |
+| 245 | 04:48:49.5662339 | 47407 | 190 / 118 | `44dc30b284c0aa98632918802aab110cbd4599415b8badbc84e12c94e3a43503` | `99e753076e08c2b018c9e18ef0b50eb4181bc5cd154df94c8a66000ca9e50d13` | — |
+| 246 | 04:48:53.5152311 | 52715 | 253 / 162 | `47c6656827c2d91ae905bba08e76cdb8de3fa2ca0e80fe9caaace1741382739f` | `5310e0115af57b6f99747c17435558f64d9d032ad85f8d68874f67007e0867b1` | — |
+| 247 | 04:48:57.6616397 | 49823 | 219 / 138 | `4f032358aff82e3ff87a593c26de26c7a632252472df4d582b2d4247ec346e89` | `a65e9bf3ce5d623982cb744d3f1d8385c504ccdd8bd6b7f10a7f6d06f4f21acd` | — |
+| 248 | 04:49:01.4070209 | 45704 | 160 / 106 | `002fb9ed80d6316f77e921f842fd9040f5948b93daef73cdc7d9db4ffd40aaa0` | `8aee18a857e97587579b2213cc6eaf3d535223145172dfa8aeb67ec0d374bf86` | 3 / `6da90aa1073b27449123ccbfaf2208f3ec79b9e6853918cba96a9d2e01e252ca` |
+| 249 | 04:49:05.0914541 | 47461 | 180 / 109 | `a3f79d07810b35a504b153fe97e768b22e784cc9b2e2b19a4f1b3fe90fa45a77` | `7002ed6358b770f5108a5cbc32b15c85134b0d03447d184db01f4a4d97065534` | — |
+| 250 | 04:49:08.7629234 | 49462 | 220 / 139 | `05cc9c3e5e8651fafe8e853b29a6d4c01c01ade8401a7c19cb0b692243eccb66` | `08dd21c24ef758febb3fd10d889cd05a552d9c620009e3387d42e979e9f8f216` | — |
+| 251 | 04:49:12.4789775 | 49283 | 179 / 117 | `cea0f9d1c3e92b961cbb6d97da4f8b78c310a3c0dc06c146cf780045f324f32b` | `7470de45fb1b4ddb4a814d274c7a979b78f8f3f341d5aa1e6b29b4e868ce2b17` | — |
+| 252 | 04:49:16.1509326 | 47510 | 164 / 96 | `61634509b82905676e31c771da5c20a8defed387e3d8f0fd856375c7cfd90b75` | `0728331eaeda8fce8897341efa739478fc877e08450dcb9ee3a12ec4979e6892` | — |
+| 253 | 04:49:19.9492427 | 46618 | 155 / 97 | `d791b27d1cebd604297c5fffb0f6504ab2e0ca41ab9de34c6bf7c1aea8356840` | `d8caa36a3c0fa9fb5593e71161f1bd76e128c09603c3c922c77e5fd706dcc8a9` | — |
+| 254 | 04:49:23.5977121 | 50477 | 217 / 134 | `c09c00486592e0d60e96c05e338a45698e944381e3764ead0329d338832bafb4` | `aadefdce4960d5fd5ff242573641a8024260a66bfb08626fa441e5de6e77c1d9` | — |
+| 255 | 04:49:27.2606816 | 47822 | 188 / 114 | `78e8c276cf425373142abd99c3c5084015226cf36cc71450958a1e24be32dee2` | `ea0cf62f9334beb5625a5ec1d8c7192b098d6cdbd6964ad6b5f7b24a06bff392` | — |
+| 256 | 04:49:30.9055392 | 55228 | 253 / 153 | `3692f3ebfdd12be0a5098fd93bdce99feb9355a275fa9dd8007fe2eb777cf3ca` | `8a49accd428dc40f4dd868b80dc3c16dd41a05c127f52c1f65177a7d3906d115` | — |
+| 257 | 04:49:34.5790100 | 48939 | 179 / 111 | `8e9bfb6560b1ce4121f04c1fef752097d079a55810e3b734d52629cab29d0c2e` | `1a9f75b75665b1751a4514805713aec9e86d6002aa585bc681e2b9d5266425ce` | — |
+| 258 | 04:49:38.2567122 | 50730 | 222 / 137 | `0ffbc22ad8d05075f06157f31079589802ce18595b3f20561a91c5ae84201fb9` | `8573acd104370a678b5ef033c177e2c1247e6c08a34a27ad0db060e9c7a1d096` | — |
+| 259 | 04:49:41.9305888 | 53298 | 273 / 168 | `4880d54b6af8318848062884fa29ab9a91ff66ead1bd46d3888773058b588592` | `575ef1bea452b8a6edfb55a01a6bdf3bd5a8ed4953332c4584fb0d63e72c9fc3` | — |
+| 260 | 04:49:45.6063513 | 57840 | 293 / 182 | `6cb98889029401ac851f122a666ae50748722db79cd3739f33edb24d2d2ed03e` | `5b4794896693468ab1db23581db44b1f346ae41838fbe5f790c0fc6deabb5834` | — |
+| 261 | 04:49:49.2659073 | 50302 | 215 / 139 | `1b1dc940d4995b8a469504488b274cf2d0e50e0e0945936735768f010c1bf9f9` | `4588fd947792b65852ce95b9fc2fc3ae8560dca31b9dd90cf49be23cdd6adfe8` | — |
+| 262 | 04:49:52.9316835 | 51029 | 217 / 138 | `794af27c2ae073c4ec6737852c9670c0251dcad15aa6db72356fadd952d762d0` | `ef89ddaa18948a70ef3a8de68cdcb8561d45b8e2ccbdf0285a1786997806689b` | — |
+| 263 | 04:49:56.5948698 | 50648 | 207 / 129 | `ed0e7cc5cba1177904594cd0dc89ed93bd2c9f3e1140d4e1d0d13c29c59a97dc` | `9487785002b73ecd592efe44b98be7bdff025dda36ececda2c1c02917aacd946` | — |
+| 264 | 04:50:00.5573174 | 54376 | 258 / 157 | `2e0faef7d56b156985542fc12bad89eacb50ddb29c2caf4b663f2c3dbd0e2ea6` | `36fecd3695089c9814ee6e39950ac722879452e5dfd9fd34e878438e239c3775` | — |
+| 265 | 04:50:04.3400696 | 50420 | 204 / 121 | `4167caf212863e4bc6d9733aba3be006ee1537b9b3a028189ee8d3f1a1892aaf` | `cbe83c8bcb3d47005b6c0c1009ffd2c89c370514d9c3cbd9f7cc175905413bed` | — |
+| 266 | 04:50:08.0109270 | 54207 | 260 / 150 | `3afba1441300e6a2e08fcfab15034dcd49e117fe782ae9a91912dfece1045c6a` | `8a50367aec30f5d3bc45ced5b848fed68c3ac51c6366027278f1ce9e37e168fe` | — |
+| 267 | 04:50:11.7836786 | 49094 | 210 / 127 | `13b9663e4dc7b483e52daec2d05a633196f04fa5b9378a759d1faf4640ea54de` | `238feae7363449aa6eaefa4a8bca0e7b11847f746048d0bba47efc7c3bed2fa9` | — |
+| 268 | 04:50:15.4431449 | 48977 | 160 / 96 | `79a07dbbd0bb68c39fd915dffb6abc9e5a98cf178ed2d1abbfe42e823e1a282d` | `44e62dde87cdd11294455dd7e73575e9f3a323f63872216d0fa3ab704bffb785` | — |
+| 269 | 04:50:19.1170351 | 51091 | 234 / 145 | `c79c374344d39f50704a48a414dd23e40021a41a71f5ff48558c7fe28d497db1` | `b12102c9d8c707fa190354c200ff49449957175fbf155e9901e87256715d6206` | — |
+| 270 | 04:50:22.9525945 | 74485 | 566 / 342 | `669ecf31062957ca149ca71fa8fb6cff00bd39c25638af141346548a65dc5c4f` | `2b0abc5584541de79e8d16ff328c138cd8859e72e35300c095397268e16070c5` | 1 / `e648463208d7a81f3d29a37e444be3d0c4f25246bb7c8e260e8b8e9127bb65e2` |
+| 271 | 04:50:26.9758073 | 48801 | 183 / 107 | `68218bd018f0bc07a041ed6def0a6eabbfb78af6c378da1a850c1db4f73735a0` | `16b233275a6585c2da749bb7601792bc81e9a6c7da411f00f301d4d0f59c8f38` | — |
+| 272 | 04:50:31.3701155 | 47500 | 186 / 116 | `c523e95eb30d7e26f9ad7a60bfbff6668e0bdfff8e193a473137d97becc53859` | `ba0da989911cd094bd796dfc21404f5b934aa6a334486822750616caab088a7e` | — |
+| 273 | 04:50:35.2208323 | 46607 | 180 / 105 | `1a37801dc157c52ee18b47f57211bb884a0a5db3c0b31a07ba213f65534d5740` | `641b56cf30c9b591c2bd22c13384d47217002219a6ed36851ad487c43d5ec823` | — |
+| 274 | 04:50:39.4445862 | 51935 | 240 / 146 | `684bb17c233c0ab2e2ad1a8853bc0816249a453ce394fa8b45ca3a62f1fcf920` | `5e53fb495d89f2d4dcd589477cbc4354a04faa5eec53f09cfb53e9bbb754e729` | — |
+| 275 | 04:50:44.0797030 | 44939 | 149 / 89 | `5b98f419b349ade203b0a82d807279dd87b69da91203018a3a262e58c54b698d` | `adb51a999c908eae2d8b0cdc1b73478bf36a87d11db60636eba755db0f978e7b` | — |
+| 276 | 04:50:47.7528826 | 46824 | 169 / 102 | `8ffaeab6434282bcb864538ad5693d63a6ac7078a72a9cdd3c4ebe54d050164e` | `9465102a61b3c3dc04e5a89e845269aa3b2de8aa758eef0bd8f0a0f96a991453` | — |
+| 277 | 04:50:52.1135419 | 45293 | 155 / 95 | `72d716e18a7d05e0f5d46053305e7e2ef06d66228e825d2d7404d5f5b425d986` | `e5a5c73ba8b8d88f37af0ddbd162db7a60e7c506201ff76e820835f69955b340` | 1 / `06b6f2baf2ae96e2b2eaf45f06c193ff7f05d28d3be3e7fb6b01ab0089edb3b4` |
+| 278 | 04:50:55.8362550 | 46873 | 152 / 92 | `30c4804538aec541e23aa95845f980715bd793b457cf507ddfb64b8ddc0fec51` | `a74eb62b26f2e09645711d0956b81c436ae65cc7d9e7c023066b5eba99ed69ef` | — |
+| 279 | 04:50:59.8505669 | 50185 | 205 / 121 | `2d4184cddb1756022f7e89548f2b7e318a6b6a029ade57e00d449acda18750e7` | `f76c93f27165660503559f74cbb8c7b6b5a3d04482284bbc2dbcb3717573f158` | — |
+| 280 | 04:51:03.7001446 | 45146 | 163 / 98 | `fa4271719cab9500386e51ddb986513682503e1151ecb410dd39e962a8f95dcf` | `5cd1dbc2cf9d65171cd10872ea547065f9153c258e8e35c08869bc200fb3006b` | — |
+| 281 | 04:51:08.1179909 | 44420 | 165 / 104 | `91bc81183575ff2cb5fb443eddf17b4da435993434959cedbe33f92f0528b0be` | `74f7aa3e0cb80d75a28fb0597bf144e03977cdb7b89e13978ea1b8bd8e8b9eca` | — |
+| 282 | 04:51:11.9696356 | 47580 | 192 / 119 | `488ff3e1e7cb2788d6f32c204fd7de214580dfd95ca395b249cf97f021e01d3b` | `8509b5510e30a0db85673b262958a12b1611bbf540bb6509b793a175f53d40eb` | — |
+| 283 | 04:51:16.0638917 | 47281 | 197 / 123 | `5791274b93934ac36db37c5688bc957dbf2bf40a67b96de84175df4a8f8e5dd5` | `ff14c1c80afba57b69968de9acf74f5e30511c2301a088d6018ce59e49851ddf` | — |
+| 284 | 04:51:19.7757985 | 47514 | 156 / 96 | `8ca35a4571341473fdc9527cf7b996beb0fb490fcf5c15a575881607b400680e` | `d52c5cc99cf16211c45d7dccdd3e4fa2581509f7ff96fe301bf62d5b52fca646` | — |
+| 285 | 04:51:23.8271209 | 47830 | 179 / 105 | `a45ddf0754e57232ccd3dfd4175919f1bf251995f50d08ca559ae17b6a45f7e8` | `c6ee85f684821a6e345116ce7c0d2aa48a31f21a27cc493dde0da118ed5c685e` | — |
+| 286 | 04:51:27.8663657 | 48063 | 195 / 117 | `48bde36cb8192dbe1dd2629d2ca5f745d7f86351b2ba2ad8acab7a1340254ff3` | `8abe95a5832899b40f234f18385b6feaa15e75b533772cb3a50a8f96a0b3cbff` | — |
+| 287 | 04:51:31.8914932 | 46278 | 148 / 89 | `dd847e64d7374a88d794d36f75c28e300052dec5753405bba0ebe96bb76d9b03` | `1979eb412905348c94384f371ca46a5b5582cd4c1dfc6482c9b85f74abc0b2b7` | — |
+| 288 | 04:51:35.9595677 | 45886 | 197 / 124 | `0f7770cf85e2ae097455076a8bba5cf0220c6d7216d56d01469dade8f9e06ed0` | `6b268ab5a3056e379f74668bb0d27586866e4a2e544ab87ab1bbfba629596864` | — |
+| 289 | 04:51:39.7391510 | 43973 | 149 / 86 | `cb95dc03a529544379023749e1a574c66f50ef7067859acf400865015a5596e8` | `990d35b782aeaeb0f36cc00a0476855d70d85870bd8c088e070a041cc6f3a507` | — |
+| 290 | 04:51:43.7502796 | 91555 | 207 / 126 | `f67d7e8e3b69fdf0e3a9a00fc8a571b288ee126ca788939ad40280d048fb589d` | `f058f78be9346495f273377c7bd61b3204b1f0381ea632519b47be759985bba4` | 3 / `3f9b0a840ee7746c5d185606c7ad2de6638b540a10a6c9dbffcdedcfccc79ce4` |
 
 ## E0036 complete source transaction — 2026-11-04
 
