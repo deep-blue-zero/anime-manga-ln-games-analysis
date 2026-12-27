@@ -19,7 +19,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`azur-lane`](characters/index/azur-lane.md) | 5 |
 | [`birdie-wing`](characters/index/birdie-wing.md) | 27 |
 | [`blue-archive`](characters/index/blue-archive.md) | 47 |
-| [`chainsaw-man`](characters/index/chainsaw-man.md) | 12 |
+| [`chainsaw-man`](characters/index/chainsaw-man.md) | 13 |
 | [`chiramune`](characters/index/chiramune.md) | 10 |
 | [`classroom-of-the-elite`](characters/index/classroom-of-the-elite.md) | 8 |
 | [`cornered-mouse`](characters/index/cornered-mouse.md) | 4 |
@@ -702,6 +702,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Pickles](characters/index/konosuba.md#pickles) | Original light-novel continuity, bounded expanded cohort | `konosuba:pickles@original-light-novel` | トランザム・ルッソ・ピクルス |
 | [Plana](characters/index/blue-archive.md#plana) | Blue Archive game | `blue-archive:plana@game` | — |
 | [Platypus tissue cover](characters/index/shuukura.md#platypus-tissue-cover) | Original Japanese light-novel continuity and author supplements | `shuukura:platypus-tissue-cover@original-light-novel` | — |
+| [Pochita](characters/index/chainsaw-man.md#pochita) | Japanese main manga | `chainsaw-man:pochita@japanese-manga` | チェンソーマン; ポチタ |
 | [Power](characters/index/chainsaw-man.md#power) | Japanese main manga | `chainsaw-man:power@japanese-manga` | パワー |
 | [Prenapates](characters/index/blue-archive.md#prenapates) | Blue Archive game | `blue-archive:prenapates@game` | — |
 | [Priscilla Barielle](characters/index/re-zero.md#priscilla-barielle) | Re:Zero main light novel | `re-zero:priscilla-barielle@light-novel` | プリシラ・バーリエル |
