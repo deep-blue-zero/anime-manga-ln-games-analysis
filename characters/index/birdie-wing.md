@@ -561,9 +561,13 @@ Reviewed analysis subjects in the `birdie-wing` namespace of the [Character Anal
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `bw-e18-reading`: ANIME EPISODE BW-E18; continuity `birdie-wing-television-anime`
   - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her one active episode, BW-E18, an off-screen mention in BW-E19 and a silent BW-E25 appearance. The monograph records her absent from BW-E20–BW-E24. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
 - Reviewed current evidence:
   - [`character-monograph` — Rimelda: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_RIMELDA_CHARACTER_MONOGRAPH.md)
+  - [`directed-relationship-ledger` — Rimelda: directed relationship rows BW-RL-108 and BW-RL-109](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#directed-relationship-state)
+  - [`e18-deep-reading` — BW-E18 deep reading: the B18 match against Eve](../../series/birdie-wing/episodes/e18/BW_E18_DEEP_READING.md)
+  - [`person-level-state-ledger` — Rimelda: person-level state row BW-PS-107](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#person-level-state)
 
 <a id="rose-aleon"></a>
 
