@@ -78,3 +78,21 @@ The force of a warning depends on who hears it and can respond. The case that ex
 Key ranges include E01–E210, K01–K32, P01–P23, S01–S64, R01–R67, A01–A16, B01–B16, F01–F26, V01–V52. The participants’ unique counts and spans are in [Review](M01/REVIEW.md). 3472 explicit locator expressions across the files above resolved against the locked witness records. The union covers 3301 distinct addressed blocks, including any cited predecessors and coverage spans. This count measures retrievability. 405 Japanese corner-bracket spans received literal lookup. All quoted spans resolve in the blocks cited on the corresponding analytical lines, including ruby. Twelve additional script warnings arise from a title split between adjacent readings at C03.108 and the image characters at C04.156 and C05.197. All were checked directly. The other script checks include the book title at COL.1 and Pastore’s name in R11, anchored by C02.3.
 
 The early checkpoint binds those competing accounts at a change of sovereign and two concentrations of command. Follow its references to the full readings, claims and contrary evidence. Reopen the tests of delegated authority, personal access, military restraint, civilian attribution and the two households at the next actual opportunity. P11, P14 and P21 remain open. In P16, evidence of Trunicht’s political calculation leaves open whether he acted from that motive alone.
+
+### M02 · 銀河英雄伝説２　野望篇
+
+Entry after M01 at `d0b185b4f6f291b1eb5633d0bbe808f8b1dec5a7`. Integration of the analysis belongs to the principal. The unit advances only in the commit containing this partition, the present entry and the updated operational fields. The resulting mark is M02. The next authorized reading is M03.
+
+The settling of two civil wars reveals who can turn a victory into an account of its causes. Yang brings his forces home to a ceremony that exposes his political weakness. Reinhard has the means to turn a private catastrophe to public advantage. The two men are divided by what they have won and by the terms on which someone else can question it.
+
+| File | Responsibility | SHA-256 |
+|---|---|---|
+| [Reading](M02/READING.md) | Interpretation, narrative and exit | `c9f4857b7324c0e860fae1dbae036a41ee936406ad610e06fb759bb6a609b9a3` |
+| [Ledger](M02/LEDGER.md) | Cumulative partition and immutable forecasts | `283c952e9d3c4fd5457abe19ef5a2989f45e2e4a113e81439d2dc6cd8128bf4e` |
+| [Findings](M02/FINDINGS.md) | Legacy comparison and dependencies | `ad1bb1da275d362b7ef3ba9afb1452887d67760bc164a52cdea7e2eb7539a7fe` |
+| [Checkpoint](M02/CHECKPOINT.md) | Substantive state reconciliation | `a528362989c2babac19735304635dabac7844f179053c4978e7c38a289d4b209` |
+| [Review](M02/REVIEW.md) | Participation, coverage, revisions and decision | `7795163c7d2a4052567cd2eebd81f600fb7bb6077cfb285935d427195f1a0571` |
+
+Key ranges include E01–E198, K01–K22, P01–P22, S01–S26, R01–R78, F01–F48, V01–V70. The participants’ unique counts and spans are in [Review](M02/REVIEW.md). 3038 explicit locator expressions across the files above resolved against the locked witness records. The union covers 3648 distinct addressed blocks, including any cited predecessors and coverage spans. This count measures retrievability. 305 Japanese corner-bracket spans received literal lookup. Every marked quotation matched a cited position. All 580 groups in Japanese script were linked. F38 in FINDINGS was inspected for length. It keeps a group of related tests together so that a later challenge, a private thought and a warning that could have changed the decision remain distinguishable. No unresolved lookup error or unlinked key was found.
+
+Reopen the conditions for command, criticism and testimony at the next real opportunity. Keep the disputed month at C02.4 unresolved. Follow M01-P11, the second part of M01-P14 and M01-P21, the qualifications on M01-P16 and the open or mixed dispositions here, particularly P05, P09–P10, P14 and P19. Preserve the distinction between outcomes the narrator anticipates and acts already witnessed, and between a fabricated charge and the danger attributed to the person it targets.
