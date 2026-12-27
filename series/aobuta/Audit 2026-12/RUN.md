@@ -16,7 +16,7 @@ macrp_protocol_version: "1.1"
 
 **Owner hold.** The canonical entrypoint and Phase 9 release remain locked. On 2026-12-27 the owner approved a notice here and in the draft PR for this run only. This is the exception to MACRP §13.2. No authority, registry, routing, supersession, completion or publication decision follows from it. The V2 map remains the sole entrypoint.
 
-Configuration tranche. After the exact-head audit, seal the tests and collect independent findings. Only the principal holds the new draft subtree. Preserve all V2 material and every historical judgment in place.
+Volume findings checkpoint. Downstream and still-image examination continues. Preserve the separation between evidence collection, adjudication and testing. Only the principal holds the new draft subtree. Preserve all V2 material and every historical judgment in place.
 
 ```yaml
 macrp_run:
@@ -26,7 +26,7 @@ macrp_run:
     named_diagnostic_selections: MACRP-T
   pass_state: active
   accepted_subjects: []
-  next_stage: independent_findings
+  next_stage: downstream_and_visual_findings
   project_root: series/aobuta
   canonical_entrypoint: series/aobuta/V2 Analysis/05 Continuous Synthesis/00_README_AND_CORPUS_MAP.md
   run_record_path: series/aobuta/Audit 2026-12/RUN.md
@@ -36,9 +36,10 @@ macrp_run:
   reconstruction_method: "governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md (1.3)"
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/aobuta
-  pull_request: null
-  last_audited_head: null
-  last_verified_checkpoint: null
+  pull_request: 1123
+  last_audited_head: c17ebd5a04e4ed56f6fdb968dfb4bfbe5153275d
+  last_verified_checkpoint: c17ebd5a04e4ed56f6fdb968dfb4bfbe5153275d
+  sealed_probe_sha256: 5afb24d160b0bd1f4aa5e3b65b8c06d76cb969bfefaa13ad57cc8a26fdb440ba
 ```
 
 ## 2. Authorization and scope
@@ -55,7 +56,7 @@ The owner's **AOBUTA_CODEX_VOLUME_AUDIT_AND_MACRP_PROMPT.md**, invoked on 2026-1
 | Koga Tomoe, Futaba Rio and Toyohama Nodoka | V01–04 introductions, loops, divided and exchanged states, later school, work and relationships, route variants | D07, D08, D15, L1–5 |
 | Hirokawa Uzuki, Akagi Ikumi and Himeji Sara | early appearances, V10–12 focal conflicts, subsequent choice, counterpart, rewrite and later work where shown | D07, D14, L1–6 |
 | Mito Miori, Kirishima Toko and Iwamizawa Nene | first reported traces, V10–13 appearances and attributions, V14–15 disclosures, adjacent histories, R1 and RF | D07–12, L1–6 |
-| Kunimi Yuma, Uesato Saki, Fukuyama Takumi and Kano Kotomi | each first appearance through the last supported state, distinguishing recovered history, observed change and counterparts | D07, D14, L4–5 |
+| Kunimi Yuma, Kamisato Saki, Fukuyama Takumi and Kano Kotomi | each first appearance through the last supported state, distinguishing recovered history, observed change and counterparts | D07, D14, L4–5 |
 | Parents on both sides of the two families, teachers, colleagues, managers, fellow idols, friends, students and other people including variant selves | screen the whole admitted span, including single-unit variation, reports about absent people and brief endpoint appearances | L4–6, D02–07, D13–15, readings and continuous synthesis |
 
 Treat affiliations and stage names as questions of attribution. Use the map §9 notation with its local ledger qualifications. Index the body, accessible memories, standpoint, audience, knowledge and control independently. Do not transfer an inference across a recorded reset. At each state preserve publication-local reach, the depicted event and subsequent retrospective revision separately. Earlier state selectors remain runnable even after a later disclosure.
@@ -142,6 +143,14 @@ Seal an independent A–G battery before revision. Reserve fresh source windows 
 
 ## 7. Checkpoints and completion
 
-First checkpoint pending. Publish in order and require the exact Repository integration audit before advancing. Record each completed head in the next transaction and the final one in the draft PR. On interruption recover from the branch, main, this record and the latest successful receipt. Do not infer stage completion from file presence.
+Configuration verified. Publish in order and require the exact Repository integration audit before advancing. Record each completed head in the next transaction and the final one in the draft PR. On interruption recover from the branch, main, this record and the latest successful receipt. Do not infer stage completion from file presence.
 
-The remaining checkpoints are independent findings, reconciled drafts, then review, tests, comparison and acceptance accounting. Record all fifteen protocol criteria, per-subject decisions, remaining items and discovery and evaluation leads. No candidate can become current on this branch. A frozen successor requires the separate owner-reviewed transaction under §9.5. If acceptance remains outstanding, leave the run blocked with the affected items and next owner.
+Further checkpoints cover remaining findings, reconciled drafts, then review, tests, comparison and acceptance accounting. Record all fifteen protocol criteria, per-subject decisions, remaining items and discovery and evaluation leads. No candidate can become current on this branch. A frozen successor requires the separate owner-reviewed transaction under §9.5. If acceptance remains outstanding, leave the run blocked with the affected items and next owner.
+
+### Configuration and independent volume work
+
+Draft PR #1123 is held for the owner. Configuration commit `c17ebd5a04e4ed56f6fdb968dfb4bfbe5153275d` passed the staged author preflight and author checks. The Repository integration audit in run 52050686880 for that exact head succeeded on 2026-12-27 at 03:37:52 UTC. The preparation base for the next checkpoint includes main at `2160b36249167ac409ef0c02c360358c1b399019`. The intervening work affected other series and studies. It changed no input in the AoButa release.
+
+The separate designer received the original boundary and a battery assignment. A source exclusion took effect at 03:40:25 UTC before the reviser’s direct narrative checks in the selected later volumes. Prior structural and legacy exposure remains relevant. The designer sealed SHA-256 `5afb24d160b0bd1f4aa5e3b65b8c06d76cb969bfefaa13ad57cc8a26fdb440ba` at 04:03:31 UTC. No reviser has received the questions, answers or rubric. An exclusion may leave a visible gap. It does not conceal exposure from a later leakage review. Do not release the set for administration until the model drafts are frozen. The actual exposure class of each result remains to be determined.
+
+The [volume checkpoint](Findings/Volumes.md) records eight independent contexts, all their tested propositions and the precise returns. This is the freeze preceding adjudication. The initial Saki label copied a V2 variant. The corrected project transliteration follows the reading of her name in V01 12.264 and V11 12.974. The identity is unchanged. All 12 workstreams remain assigned. Separate downstream, visual, critical, administration, judgment and exact-head duties remain open. The source lane remains PARTIAL and the admission boundary unchanged.
