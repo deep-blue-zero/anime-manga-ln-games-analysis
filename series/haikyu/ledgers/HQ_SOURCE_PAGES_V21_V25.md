@@ -119,3 +119,29 @@ Witness HQ-WV-0024: identity VERIFIED, admission ADMITTED, SHA-256 `a202a4f2a610
 | HQ-PG-0335 | i0196–i0197 | Back cover and cover of the book body | NO_MATERIAL_ADDITION | None |
 
 No two files are identical. No exclusion, no unreadable page, no legibility debt. HQ-SG-002 is unchanged: i0002 and the colophon name no page that the author has painted. The notice at i0184 says that the vote had appeared with chapter 213, and i0189 names number 32 of the magazine for 2016.
+
+## Volume 25
+
+Arguments are in the [volume reading](../readings/HQ_COL_V25_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V25 unless marked V01 to V24.
+
+Witness HQ-WV-0025: identity VERIFIED, admission ADMITTED, SHA-256 `c400acb9ef08c4e507c7e7a6d889ed5e3e4ec2d9630fd9f8828cbaf42a4b4fe2`, 193,419,319 bytes, all 187 images inspected on 2026-12-27 by the principal, the specialist and the reviewer, as 94 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0336 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | Cover: Kageyama; title page: Aone and Futakuchi back to back |
+| HQ-PG-0337 | i0007–i0026 | Chapter 217 「〝楽〟」 (“‘Ease’”), with a sketch | REVIEWED_MATERIAL | Camp at Shiratorizawa |
+| HQ-PG-0338 | i0027–i0046 | Chapter 218 「最後まで」 (“To the End”), with a sketch | REVIEWED_MATERIAL | Last day of the camp |
+| HQ-PG-0339 | i0047, i0049–i0066 | Chapter 219 「空腹」 (“Empty Stomach”), with a painted title picture and a sketch | REVIEWED_MATERIAL | Tokyo and Miyagi |
+| HQ-PG-0340 | i0048 | Logo of the series, brown on white | NO_MATERIAL_ADDITION | None |
+| HQ-PG-0341 | i0070, i0154 | The same image file as i0048, byte for byte | DUPLICATE | Each counted as a page |
+| HQ-PG-0342 | i0067–i0069, i0071–i0088 | Chapter 220 「合流」 (“Joining Up”), with three painted pages and a four-panel comic | REVIEWED_MATERIAL | Karasuno |
+| HQ-PG-0343 | i0089–i0106 | Chapter 221 「壁、再び」 (“The Wall, Again”), with a sketch and a note | REVIEWED_MATERIAL | Date Tech from i0096 |
+| HQ-PG-0344 | i0107–i0128 | Chapter 222 「昂揚」 (“Exaltation”), with a joke on a drawing | REVIEWED_MATERIAL | First set |
+| HQ-PG-0345 | i0129–i0150 | Chapter 223 「刺刺」 (“Prickly”), with a joke table | REVIEWED_MATERIAL | First set |
+| HQ-PG-0346 | i0151–i0153, i0155–i0177 | Chapter 224 「返還」 (“Return / giving back”), with an advertisement, a painted double page and two sketches | REVIEWED_MATERIAL | The title is that of the volume; the main story ends at i0175 |
+| HQ-PG-0347 | i0178–i0181 | 「番外編」 (“Extra Story”): announcement, mock film poster, two pages of comic | REVIEWED_MATERIAL | Kept apart from the story |
+| HQ-PG-0348 | i0182–i0184 | Credits, colophon, logo | REVIEWED_MATERIAL for the publication data; otherwise NO_MATERIAL_ADDITION | None |
+| HQ-PG-0349 | i0185 | Spine and flaps, with the author's note | REVIEWED_MATERIAL | Not used for the story |
+| HQ-PG-0350 | i0186–i0187 | Back cover and cover of the book body | NO_MATERIAL_ADDITION | None |
+
+i0048, i0070 and i0154 are identical files; no other two are. No exclusion, no unreadable page, no legibility debt. HQ-SG-002 is unchanged: i0002 and the colophon i0183 name no page that the author has painted. The note at i0106 says that the chapters on the practice match contain here and there matter that had been cut from the magazine.

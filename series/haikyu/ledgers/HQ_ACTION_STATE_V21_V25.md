@@ -323,3 +323,86 @@ Changed rows: HQ-K-0163, the camp is at the beginning of December, and of Karasu
 | HQ-CD-0122 | How does Hinata come to the step? | Ushijima's question, i0084; the voices, i0087; a forgotten chore that takes him to the gallery, i0092; a model that his body can use, i0096–i0098; Tamayama's lesson, i0101–i0102 | Joint conditions, in this order |
 | HQ-CD-0123 | Why does nobody hit Kageyama's toss? | His habit, i0145; the others did not expect to have to come in, by the lettering and their faces, i0144–i0145 | Joint |
 | HQ-CD-0124 | Why does Kageyama stand still? | Miya's word beside two older ones, i0179 | An inference from the order of three pictures; no thought of his is printed |
+
+## Volume 25
+
+Arguments are in the [volume reading](../readings/HQ_COL_V25_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V25 unless marked V01 to V24.
+
+### Action movements
+
+The match with Date Tech is a practice match. Its first set goes to Date 25–19, its second 25–23; most points are not shown.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0395 | i0010–i0012 | Camp: Kunimi receives, as it seems to Hinata, without waste, then lets a ball pass without moving | Koganegawa is angry | None | 4, ch. 217 |
+| HQ-A-0396 | i0013–i0016 | Two against two, first to ten: Hyakuzawa and Oda against Shibata and Yura | Hyakuzawa's pair loses 4–10 | The course | 4, ch. 217 |
+| HQ-A-0397 | i0020–i0025 | Hyakuzawa and Kuroishi, 2–6 behind, against Kunimi and Nagamatsu: high first ball, Kuroishi sets, Hyakuzawa hits over Kunimi's hands | A point, 3 on the board for the pair | The end of the game | 4, ch. 217 |
+| HQ-A-0398 | i0028–i0036 | Last day, Kunimi and Hyakuzawa against Goshiki and Tsukishima: Kunimi's feint from the set is read and dug by Goshiki; later Tsukishima gets his hands to Hyakuzawa's hit, Goshiki digs the deflection, Tsukishima sets in the air, Goshiki hits past the block | A point for Goshiki's pair | Between the two plays Tsukishima's first set is too low | 4, ch. 218 |
+| HQ-A-0399 | i0049–i0051 | Tokyo, positions exchanged: Komori digs a feint and moves aside, Hoshiumi sets, Kageyama hits from behind | A point | None | 4, ch. 219 |
+| HQ-A-0400 | i0054–i0055 | Tokyo: Miya sets, Kageyama hits past two blockers | The hit passes them | None | 4, ch. 219 |
+| HQ-A-0401 | i0080–i0081 | Serving practice at Karasuno: Nishinoya takes Tanaka's jump serve; he meets Kinoshita's floating serve with raised hands | The second ball drops | None | 4, ch. 220 |
+| HQ-A-0402 | i0083–i0085 | Kageyama's jump serve in practice; Hinata hops, moves one step further out and meets the ball on his forearms | The ball comes down on his head | The serve would have gone out, by the server's estimate | 4, ch. 220 |
+| HQ-A-0403 | i0087–i0094 | Kageyama sets high and slow for Hinata and explains the jump | A jump with a heavy sound | Its height | 4, ch. 220 |
+| HQ-A-0404 | i0102–i0104, i0109 | Set 1, first ball: Hinata as lure, Azumane from the back row before three blockers | Blocked; Nishinoya dives too late; 1–0 for Date | None | 4, ch. 221 |
+| HQ-A-0405 | i0112–i0114 | Set 1: quick to Hinata through the centre, Aone and Futakuchi before him; a finger touches the ball | A point for Karasuno, 1–1 as far as it can be counted | Whose finger | 4, ch. 222 |
+| HQ-A-0406 | i0115–i0118, i0121 | Set 1, 9–7 for Date: Tanaka and Hinata dive for a spike, Kageyama sets behind him to Sawamura, Aone and Obara run across | Aone blocks; 10–7 for Date | Hitter, probably Aone; digger, probably Tanaka | 4, ch. 222; 8 |
+| HQ-A-0407 | i0121–i0123 | Set 1: Koganegawa sends the second ball over, Nishinoya gets a hand to it, Kageyama sets to Azumane | Azumane is blocked | None | 4, ch. 222 |
+| HQ-A-0408 | i0124–i0131 | Set 1: Tsukishima touches a spike; Futakuchi feints over Kageyama and Tsukishima; Nishinoya saves with one hand and a roll and stays in the way of a run-up; Kageyama sets, Tanaka hits | A point for Karasuno off Onagawa's hands | None | 4, ch. 222, 223 |
+| HQ-A-0409 | i0135–i0137 | Set 1, 16–14 for Date: Tsukishima's quick is touched by Koganegawa and stays in play; his next passes between Obara and Fukiage | A point for Karasuno | That both belong to one rally | 4, ch. 223 |
+| HQ-A-0410 | i0139–i0141 | Set 1: Kageyama jumps for a distant ball and sets across the whole width; Tanaka aims for the edge of three blockers | Point for Date, 17–15 | Whether the ball strikes a hand or the tape | 4, ch. 223; 8 |
+| HQ-A-0411 | i0143 | Set 1: Azumane is blocked | 20–17 for Date | Once or twice | 4, ch. 223; 8 |
+| HQ-A-0412 | i0144–i0145 | Set 1: Tsukishima jumps with Fukiage, who runs for a quick; Futakuchi, behind him, hits past Kageyama's hands | A point for Date | None | 4, ch. 223 |
+| HQ-A-0413 | i0147–i0148 | Set 1: Azumane hits out | A point for Date | The score | 4, ch. 223 |
+| HQ-A-0414 | i0167–i0168 | Set 2: Kageyama gives Tsukishima a ball one and a half balls higher, as a trial | It drops; 5–4 for Date at the next look at the board | Whether Tsukishima touches it | 4, ch. 224; 8 |
+| HQ-A-0415 | i0169–i0171 | Set 2, 24–23 for Date: Tsukishima touches a spike, takes a full run and hits from higher than before | Out; 25–23 for Date | Whether it brushes Fukiage's hands; why it goes out | 4, ch. 224 |
+
+Of the ten attacks of Karasuno in set 1 that are drawn with hitter and outcome, three are quick balls to the middle blockers, whom Hinata calls the centre at i0167 (i0113 point, i0136 touched and played on, i0137 point). Of the seven others four are blocked (i0103, i0117, i0123, i0143), one ends at the tape or the outer hand (i0141), one is out (i0147) and one scores (i0131). No rate for the set follows.
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0123 | i0008–i0025 | Shiratorizawa, a day of the camp after V24; which one is not said | Order high |
+| HQ-T-0124 | i0027–i0064 | Sunday, 9 December, fifth and last day of both camps; parting, tavern, ride home | High |
+| HQ-T-0125 | i0067–i0094 | Monday, 10 December, from 6.45 in the morning until the evening | High |
+| HQ-T-0126 | i0094–i0096 | One or more later days at Karasuno | High; dates not given |
+| HQ-T-0127 | i0107–i0109 | The talk of Ukai and Kageyama, a memory in a blue frame; an evening before the match | The day is not given |
+| HQ-T-0128 | i0096–i0175 | The match with Date Tech, by V24 i0182–i0183 in the week after | Date not given |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0173 | The high first ball was Hinata's advice to Hyakuzawa | Hyakuzawa; Goshiki credits Hinata, in thought, with the other's calm | That Kunimi knows it is not shown | i0020–i0023, i0033 |
+| HQ-K-0174 | Washijō's words on a hunger for height given “to us” | His companions at table, among them Anabara | Hinata | i0063–i0064 |
+| HQ-K-0175 | Kageyama asks what “good little boy” means (extends HQ-K-0171) | Ukai; Hinata was in the hall | That others at Karasuno know of the word is not shown | i0108 |
+| HQ-K-0176 | Date's block made Kageyama choose “anything but the centre” | The reader | He tells nobody; Hinata notices by himself how few attacks go through the centre | i0119, i0166–i0167 |
+| HQ-K-0177 | Hinata has the impression that Tsukishima hit from higher when Koganegawa set | Tsukishima; Kageyama, who overhears it | Koganegawa, so far as shown | i0095–i0096, i0099 |
+| HQ-K-0178 | Azumane is trying to hit out of time with the block | All on the court after the first set; before that Nishinoya knew that there was something | Kageyama, before the first set had ended | i0097, i0164 |
+| HQ-K-0179 | Kindaichi still carries the matter of middle school | Kunimi, Hinata | That Kageyama is told is not shown | i0060–i0062 |
+
+Changed rows: HQ-K-0172, the match has been played. HQ-K-0165: Hinata does not tell Kageyama whose words he has heard before (i0077). HQ-K-0170 stands: Kageyama tells Hinata of a “Little Giant”, a hundred times better, and not of a higher jump (i0074–i0075).
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0123 | Prefectural camp for first-years | Two against two, to ten points; everybody does everything and is always to think of the next ball | Anabara | i0013 |
+| HQ-G-0124 | National youth camp | Positions are exchanged on the last day; practice here and in one's own team is not to be taken for separate things | Hitaki | i0049–i0053, i0058 |
+| HQ-G-0125 | Karasuno | A week of work on the serve | Ukai | i0078 |
+| HQ-G-0126 | Date Tech | Three blockers stand bunched in the middle and move after the ball has been set; quick balls to the sides are the weakness | Ukai, to Takeda | i0103, i0110–i0111 |
+| HQ-G-0127 | Date Tech | Pressure on the opponent by every means | Futakuchi as captain | i0142 |
+| HQ-G-0128 | Karasuno, among players | Hinata, Tanaka and Tsukishima name what their listening depends on; Azumane names a wish | Their own words | i0161 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0125 | Why does Hyakuzawa score? | Time from the high first ball, for him and for his partner, i0022–i0023; a clear set, i0024; his height, Kunimi's word, i0024 | Joint |
+| HQ-CD-0126 | Why does Date's block stop so much? | Bunch and read block, i0103, i0110–i0111; a setter pressed into choosing, i0119; his expectation that the lure would draw more, i0110 | Joint |
+| HQ-CD-0127 | Why does Kageyama grow sharp? | Pleasure that is cut off, i0155; what he has seen in Tokyo, Ennoshita's account, i0157, which Sugawara allows as one part; Ukai and Sugawara find the earlier silence stranger, i0156–i0157 | Open |
+| HQ-CD-0128 | Why do Azumane's balls fail? | The block, i0103, i0123, i0143; too much force, his own thought, i0148; a trial of timing, his own word, i0164 | Joint; which balls were trials is not said |
+| HQ-CD-0129 | Why does Tsukishima jump higher at the end? | A higher ball and a refusal to adjust, i0167–i0170; a reproach about the run-up, i0157; Hinata's remark, i0095 | Open; he gives no reason |
+| HQ-CD-0130 | Why does the last ball go out? | None is given | Not explained, i0171 |
+
+HQ-CD-0124 is answered in part: Kageyama asks what the word means and denies having a worry (i0057–i0058, i0107–i0108).

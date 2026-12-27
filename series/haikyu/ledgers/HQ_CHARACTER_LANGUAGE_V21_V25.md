@@ -357,3 +357,105 @@ Arguments are in the [volume reading](../readings/HQ_COL_V24_READING.md); sectio
 | HQ-MC-0059 | Kageyama | Play and talk among strangers, habit, bluntness, silence after a remark | His thought at the end | NOT_ASSESSED for modelling |
 | HQ-MC-0060 | Washijō | A judgement to a boy's face, one in private, an address, two orders to look | His thought about Hinata in this volume | NOT_ASSESSED for modelling |
 | HQ-MC-0061 | Tsukishima | Refusal, mockery, unrest, a request, a reason kept to himself | The wish of V21 in words to another | NOT_ASSESSED for modelling |
+
+## Volume 25
+
+Arguments are in the [volume reading](../readings/HQ_COL_V25_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V25 unless marked V01 to V24.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-146 | 小田 | none, i0016 | Oda, reading assumed | i0016; i0016 | First-year at the prefectural camp, partner of Hyakuzawa |
+| HQ-SUB-147 | 芝田 | none, i0016 | Shibata, reading assumed | i0016; i0016 | First-year at the prefectural camp, partner of Yura; another person than 柴田 (HQ-SUB-115) |
+| HQ-SUB-148 | 川下 | none, i0013 | Kawashita, reading assumed | i0013; i0013 | First-year at the prefectural camp, partner of Kunimi |
+| HQ-SUB-149 | 持田 | none, i0051 | Mochida, reading assumed | i0051; i0051 | Youth camp, wing spiker |
+| HQ-SUB-150 | 近藤 | none, i0051 | Kondō, reading assumed | i0051; i0051 | Youth camp, middle blocker |
+
+**Name records.** HQ-SUB-079, Hyakuzawa Yūdai, is given 202 cm (i0013; 201.2 in V11). Date Tech's players are introduced at i0101 with heights in centimetres: Aone 192, Futakuchi 184, Koganegawa 193, Obara 187, Onagawa 176, Fukiage 186, Sakunami 166. The same page gives for Karasuno Tsukishima 190, Hinata 164, Kageyama 181, Azumane 186, Sawamura 176, Tanaka 178, Nishinoya 160.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0298 | Hinata | Gives an opponent advice, reads a feint, asks Ushijima, watches and imitates; at home hops, steps and meets a serve; thinks quarrels normal; says when he will not obey, notices the avoided centre, crowns Kageyama, i0018–i0023, i0029, i0040–i0044, i0062, i0084–i0085, i0160–i0174 | The serve comes down on his head; no use of a sign was found in the match | CONDUCT and new knowledge; in practice only | 3; 4, ch. 217–224; 9 |
+| HQ-CS-0299 | Kageyama | Enjoys hitting, calls himself a setter, asks twice what Miya's word means; is dissatisfied with an easy ball that is blocked and with one that scores; grows sharp, shouts, is aghast at himself; will not adjust to Tsukishima, i0050–i0058, i0108, i0118–i0121, i0126–i0172 | One hitter, two balls, one practice match; “that depends”, i0164 | CONDUCT; a demand made again, and answered | 3; 4, ch. 219–224; 9 |
+| HQ-CS-0300 | Tsukishima | Poor at the overhand set, sets all the same; mocks “His Majesty”; takes a full run for the last ball and hits from higher, i0030–i0036, i0145–i0149, i0169–i0171 | He gives no reason; the ball goes out | CONDUCT, once | 4, ch. 218, 223, 224 |
+| HQ-CS-0301 | Azumane | Is not afraid of Date, tries to hit out of time with the block, is stopped or hits out; says what he is trying and what he wants kept, i0097, i0103, i0123, i0143, i0147–i0148, i0164 | No point of his is drawn | A stated trial without success so far | 4, ch. 221–224 |
+| HQ-CS-0302 | Nishinoya | Strong at a hard serve, weak in the overhand pass; saves a feint, is told that he is in the way, is furious, understands, i0080–i0082, i0126–i0133 | None | CONTINUED, with a new detail of play | 4, ch. 220, 222, 223 |
+| HQ-CS-0303 | Hyakuzawa | Feels left behind and tells Hinata that it would have been better to choose him; takes his advice, scores, and does it without prompting on the last day, i0015–i0017, i0021–i0025, i0028 | One kind of ball | CONDUCT, through an opponent's advice | 4, ch. 217, 218 |
+| HQ-CS-0304 | Washijō | Approves of the games of two; asked about Hinata, is silent and then speaks of a hunger for height given “to us”, i0062–i0064 | He names no player and retracts nothing | A statement near his own case, to colleagues | 4, ch. 219; 9 |
+| HQ-CS-0305 | Kindaichi, Kunimi | The one asks how Kageyama is, and the matter of middle school still weighs on him; the other tells him that he did all he could, i0060–i0062 | Of an agreement to refuse the ball nothing is said | FIRST STATEMENT of remorse | 4, ch. 219; 5 |
+| HQ-CS-0306 | Ukai Keishin | Tells Kageyama not to waver about the easy ball, lets the quarrel run, corrects the use of the maxim, asks about the “reverse”, i0108–i0109, i0146, i0162, i0166 | He does not answer the question about the word | CONTINUED | 4, ch. 222–224 |
+| HQ-CS-0307 | Futakuchi | As captain calls for pressure on the opponent by every means; feints, blocks and scores, i0103, i0125, i0142, i0144 | None | NEW OFFICE seen in play | 4, ch. 222, 223 |
+| HQ-CS-0308 | Koganegawa | Wants everybody to play like mad; finds Kageyama a machine and is moved by the practice behind it, i0011–i0012, i0140 | None | CONTINUED | 4, ch. 217, 223 |
+| HQ-CS-0309 | Miya | Sets with everything he has; one who cannot hit his sets is junk; repeats his word and denies that it is an insult, i0056–i0058 | Dialect and laughter leave his seriousness open | CONTINUED | 4, ch. 219; 6 |
+| HQ-CS-0310 | Sugawara, Ennoshita, Tanaka | The first two explain Kageyama's silence and his fear of repeating middle school; Tanaka objects to the manner, i0134, i0138, i0157, i0165 | Explanations of onlookers | CONTINUED | 4, ch. 223, 224 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0338 | Hinata → Kageyama (updates 0323) | Vouches for him to Kindaichi; does not do what he says unless convinced; calls the few attacks through the centre cold feet; calls “king” cool and crowns him with a towel | i0062, i0157, i0161–i0162, i0166–i0167, i0172–i0174 | 3; 4, ch. 219, 224 |
+| HQ-REL-0339 | Kageyama → Hinata (updates 0323) | “You can jump higher”, and a lesson in it; useless “as a single item”; “an exception” | i0076–i0077, i0087–i0093, i0157 | 4, ch. 220, 224 |
+| HQ-REL-0340 | Kageyama ↔ Tsukishima (updates 0272, 0131) | Demands a second jump and a full run, will not adjust; is told to speak, is mocked as king, is given the jump | i0137–i0138, i0145, i0149, i0157, i0167–i0172 | 5 |
+| HQ-REL-0341 | Kageyama ↔ Azumane (updates 0086) | “Then score with it, please”, then a shout; is told of the trial and asked to leave the toss as it is | i0091, i0148, i0158, i0164 | 4, ch. 220, 223, 224 |
+| HQ-REL-0342 | Kageyama ↔ Nishinoya | “You're in the way”; fury, then “I see” | i0126–i0133 | 4, ch. 222, 223 |
+| HQ-REL-0343 | Hinata ↔ Hyakuzawa (updates 0158) | Advice, because he wants to beat him; it is taken, and they clap hands | i0016–i0025, i0028 | 4, ch. 217 |
+| HQ-REL-0344 | Kindaichi → Kageyama (updates 0023) | Asks a third person how he is; the matter of middle school still weighs on him | i0060–i0062 | 4, ch. 219; 5 |
+| HQ-REL-0345 | Kunimi → Kageyama, Kindaichi (updates 0094) | Does not care about the one and will crush him in the next official match; tells the other that he did all he could | i0061–i0062 | 4, ch. 219; 5 |
+| HQ-REL-0346 | Miya ↔ Kageyama (updates 0333) | Would have him as a hitter; “a serious, obedient, good kid”; Kageyama is a setter, and stares after him | i0056–i0058 | 4, ch. 219 |
+| HQ-REL-0347 | Washijō → Hinata (updates 0324) | Silent at first when asked about him; then “us” and a hunger for height; not said to him | i0063–i0064 | 4, ch. 219; 9 |
+| HQ-REL-0348 | Ukai → Kageyama | Asks about worries, gives him his grandfather's maxim, then sets a limit to it | i0107–i0109, i0162 | 4, ch. 222, 224 |
+| HQ-REL-0349 | Sugawara, Ennoshita → Kageyama (updates 0084, 0185) | Speak of him among themselves: he cannot put everything into words; he knows that he may be wrong | i0138, i0157, i0165 | 4, ch. 223, 224 |
+| HQ-REL-0350 | Hinata → Ushijima (updates 0328) | Asks what he thinks about when he receives; copies his posture; the answer is not printed | i0040–i0044 | 4, ch. 218 |
+| HQ-REL-0351 | Koganegawa → Kageyama | A machine; moved by how much he must have practised | i0140 | 4, ch. 223 |
+
+HQ-REL-0202, Aone's vow to stop Hinata next time: he and Futakuchi close in, the ball is touched and scores (i0113–i0114).
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0291 | 〝楽〟 (“‘ease’”), 楽する (“to take it easy”) | A reproach of Koganegawa's, a slogan of Hinata's, a term of Anabara's | i0012, i0021, i0023 | 3; 6 |
+| HQ-L-0292 | 引っ張る, 引っ張り上げる (“to pull, to pull up”) | Kageyama of others' skill and of Date's strength; Ukai of the high ball | i0051, i0155, i0170 | 3 |
+| HQ-L-0293 | 合わせる, 合う (“to fit, adjust; to be in step”) | Of the missed ball, then of what Kageyama will not do | i0168–i0169; V24 i0155 | 6 |
+| HQ-L-0294 | 王様 (“king”), 横暴 (“tyranny”) written オーボー | Tsukishima as a jibe, Hinata as something cool (extends HQ-L-0082) | i0149, i0160–i0162, i0173–i0174 | 6 |
+| HQ-L-0295 | 切れる (“to snap”), フッ切れる (“to be rid of, to get over”) | Kageyama's pleasure; Ukai of Kageyama at the end | i0155, i0175 | 4, ch. 224 |
+| HQ-L-0296 | 邪魔 (“in the way”) | Kageyama to Nishinoya; explained by the run-up of the back attack | i0127, i0132 | 4, ch. 222, 223 |
+| HQ-L-0297 | 〝餓え〟 (“‘hunger’”) | Washijō of the want of height; beside it Hinata's plain hunger | i0063–i0064 | 4, ch. 219 |
+| HQ-L-0298 | 選ばされた (“was made to choose”) | Kageyama of Date's block | i0119 | 4, ch. 222 |
+| HQ-L-0299 | ピョピョーン, ドン (“boing-boiiing”, “thud”) | Kageyama of Hinata's jump as it is and as it should be | i0087, i0089, i0093 | 4, ch. 220 |
+| HQ-L-0300 | ケンカ (“quarrel”) | Hinata: normal; Ukai: not excluded by communication | i0062, i0162 | 4, ch. 219, 224 |
+| HQ-L-0301 | 刺刺, 刺々しい (“prickly”) | A chapter title; Miya's first impression of Kageyama | i0129; V24 i0163 | 4, ch. 223 |
+| HQ-L-0302 | 良いコ (“good boy”; compare HQ-L-0286) | Hinata of what Kageyama tries to be | i0173 | 4, ch. 224 |
+| HQ-L-0303 | 返還 (“return / giving back”) | Title of the volume and of its last chapter; not found in a balloon | i0001, i0151 | 3; 4, ch. 224 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0066 | Hinata, Kageyama | A race to the club room at a quarter to seven, a quarrel, a welcome | No greeting; each asks what the other has done | i0067–i0077 |
+| HQ-O-0067 | Anabara, Washijō | A tavern in the evening | He speaks among colleagues and names nobody | i0062–i0064 |
+| HQ-O-0068 | Hinata | The ride home, uphill, in the dark | “I'm hungry”, shouted | i0064 |
+| HQ-O-0069 | Three retired third-years of Date Tech | Singing at the railing | High spirits on the winning side | i0141–i0142 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0062 | Kageyama | Pleasure, a question asked twice, a thought on being pressed, silence, outburst, memory, an apology begun | What he makes of the crown | NOT_ASSESSED for modelling |
+| HQ-MC-0063 | Tsukishima | Weakness owned, mockery, a demand to be told, a jump | His reason for the jump | NOT_ASSESSED for modelling |
+| HQ-MC-0064 | Azumane | A doubt noticed, praise, a trial told, a request | A trial that succeeds | NOT_ASSESSED for modelling |
+| HQ-MC-0065 | Kindaichi | A question, a start, silence | His own words on the matter | NOT_ASSESSED for modelling |
+
+### Moved out of the root view
+
+Word for word from the current view of the [character ledger](../CHARACTER_RELATIONSHIP_AND_LANGUAGE_LEDGER.md) as it stood at the end of V24. Bare numbers belong to the series HQ-CS in the paragraph.
+
+**State at the end of V24** (HQ-CS rows). Karasuno have won the final and prepare for the national tournament. Hinata has stopped Ushijima once and scored last by waiting (0250); in November he measures 164.2 cm and reaches 333 cm (0283). In December he goes uninvited to the camp at Shiratorizawa, makes a position of ball collecting, learns to look and to hop before the ball is struck, and hits again when Tsukishima asks him (0286). Kageyama has served, dumped, dug and set the last ball; his thought at it is not given (0251); he reaches 337 cm (0284). At the camp of the national youth team he sends a toss to nobody by habit, then fits every hitter shown, hears Miya's word and stands still, for a reason that is not said (0287). Tsukishima has returned with a bandaged hand, has wished to fight to the end and told nobody, and counts one stopped ball (0252); at the camp he declines extra practice and then asks for it himself (0288). Sawamura, Azumane, Tanaka and Nishinoya have done their work, Sawamura with feet that fail him once (0253 to 0255); Yamaguchi has a serve that brings points and Narita an exit with praise (0256); Yamaguchi, Tanaka and Kinoshita go on working at their serves (0297). Ukai accuses himself of having limited Hinata (0290). Sugawara did not return to the court; his choice of the attack stands from V20 (0231). Ennoshita's knowledge of his flight (0187) stands. Ushijima, defeated, states no doubt, has a wish that he calls childish, and has gone out of office with a word for each junior (0258); he looks on at the camp (0291). Shirabu and Goshiki stay behind with a charge (0259); Tendō will stop playing after school, Semi and Soekawa are out of the club (0260). Goshiki deceives a block of three by his run-up (0292). Washijō wishes to negate Hinata, as only the reader knows (0261); what he tells him is that he sees no value in him without Kageyama (0289). Anabara, Miya, Hoshiumi: 0294 to 0296. Akiteru has given his brother a sentence to believe (0243). At Aoba the third-years' time is over (0196, 0197); Oikawa and Iwaizumi saw the final from the stand (0262), and Kyōtani does not say for whom he plays (0198). Tashiro is known from a memory (0200). In Tokyo Bokuto has lost the cross, been given it back and won the match (0263), and Akaashi has planned for one blocker (0264). Both then lose the final to Itachiyama (V23 i0141). Kenma plans, holds half a reason back and sends Hinata the message (0279); Kuroo has played for two, kept silent about Lev's fault and explained it to Yaku (0276); Lev has swung his arms, seen that the plays are connected and held still in the last rally (0274); Shibayama, who thought his worth too small, has dug the last hit (0275; his former relief 0270); Yamamoto, afraid without Yaku, has taken the serves and scored the last two points (0277); Yaku is hurt and back with the others (0278). Daishō, defeated, hears from Mika that he was cool (0282; his reasons 0271); Numai hates the word “foul play” (0280), and Kuguri weeps (0281). Kai and Fukunaga 0285, Akane and Alisa 0272, Konoha 0273. What checkpoint 04 adds: 0244 to 0249. Others: Kunimi 0069, Ukai Ikkei 0124, Aone 0157, Koganegawa 0293, Matsukawa, Hanamaki and Watari 0167, Kindaichi 0188.
+
+| Tie row | Words taken out |
+|---|---|
+| Hinata → Kageyama | triumphs over a millimetre, loses a wager on the jump, has no answer to “I'm going on ahead” (V24 i0015) |
+| Kageyama → Hinata | goes ahead to Tokyo, where he speaks of him as of a height and thinks of his block at the final (V24 i0149, i0153) |
+| Kageyama ↔ Tsukishima, Tendō | Praise for a dump with the old taunt “king”, a wish granted with a challenge, and he is the first to name his hurt hand; outwits Tendō once |
+| Kindaichi ↔ Hinata | Kindaichi asks Hinata why he is so desperate |

@@ -155,3 +155,39 @@ Arguments are in the [volume reading](../readings/HQ_COL_V24_READING.md); sectio
 | HQ-VX-0129 | i0088, i0146, i0190 | Four-panel comics on the mats and on “goblin”; a comic team of the by-work with Broccoli, a hitter labelled 小鹿野 | Paratext; perhaps the first bearer of Kageyama's nickname, i0147 | 1 |
 
 No modality debt.
+
+## Volume 25
+
+Arguments are in the [volume reading](../readings/HQ_COL_V25_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V25 unless marked V01 to V24.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0129 | i0155 | A white thread runs down through black gutters and panels and frays at the foot | 切れる (“to snap”) is drawn literally | The three attacks beside it are a selection, all of them failures | 4, ch. 224; 7 |
+| HQ-VF-0130 | i0063–i0064 | The second half of Washijō's sentence is lettered over Hinata on his bicycle, after a page turn | The words are referred to the boy who does not hear them | The reference is the layout's and not the speaker's | 4, ch. 219 |
+| HQ-VF-0131 | i0159, i0163 | Three strips of middle school; four pictures of questions asked and of Miya | The two pasts of the setter, one page of each | None | 4, ch. 224 |
+| HQ-VF-0132 | i0160 | A balloon laid over the beginning of an apology | Hinata's question cuts it off before it is said | None | 4, ch. 224 |
+| HQ-VF-0133 | i0173–i0174 | After the page turn the gymnasium is gone: crown, bin, scrap | A joke with a towel becomes an emblem | A fancy; no person in the story is said to see it | 4, ch. 224 |
+| HQ-VF-0134 | i0020–i0023 | Hinata's advice is shown only after it has been carried out | The act comes before its explanation | None | 4, ch. 217 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0095 | i0049–i0050, i0054 | Words without a balloon or tail beside Hitaki, and beside the ball that Miya has set | Whose words they are is open; HQ-D-0001 | 4, ch. 219; 9 |
+| HQ-VR-0096 | i0114 | One balloon with a trail to Hinata and one to Kageyama | HQ-D-0001 | 4, ch. 222; 9 |
+| HQ-VR-0097 | i0119, i0162, i0169 | Dots beside “made to choose”, “quarrel”, “I'm not adjusting” (extends HQ-VR-0093) | Dots stand beside other words too, i0023, i0086 | 4, ch. 222, 224 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0073 | i0107–i0109 | A blue frame for a memory (extends HQ-VC-0072) | None | 7 |
+| HQ-VC-0074 | i0101–i0175 | Yellow bibs for Karasuno and red ones for Date Tech; the black and orange shirt of i0160 and i0174 stands apart from them | Nothing is inferred about the first printing | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0130 | i0084–i0085 | The shoes that leave the floor and the shaded and bright figure of V24 i0103 (extends HQ-VX-0126) | Without a word of explanation, and the ball is now met on the forearms | 4, ch. 220 |
+| HQ-VX-0131 | i0085, i0171 | What lies inside a band of light is drawn in dashes: a boy with a ball, a blocker's hands | No withdrawal of the hands is shown | 7 |
+| HQ-VX-0132 | i0167–i0168, i0170 | Pale discs for the former height of a set | None | 7 |
+| HQ-VX-0133 | i0103, i0105, i0112–i0113, i0116, i0155 | Steel plates for Date Tech's block | The banner calls it a wall as well, i0098–i0099 | 7 |
+| HQ-VX-0134 | i0159 | The crack in the floor of V01 i0162 returns | He is in the blue shirt of middle school | 4, ch. 224 |
+| HQ-VX-0135 | i0174 | The crown of red velvet and gold (V07 i0145, V08 i0001, V16 i0129) | In V11 i0021 Hinata wears another, of plain gold | 4, ch. 224 |
+| HQ-VX-0136 | i0029, i0044 | Kunimi's figure, then a hitter and a blocker at the net, in Hinata's eyes (extends HQ-VX-0127) | He watches and does not play | 4, ch. 218 |
+
+No modality debt.
