@@ -25,20 +25,20 @@ macrp_run:
   project_root: series/oregairu
   canonical_entrypoint: series/oregairu/V2 Analysis/07 Archive and Manifests/OREGAIRU_V2_DRIVE_CORPUS_MAP.md
   run_record_path: series/oregairu/Extension 2026/Run.md
-  held_artifacts: ["series/oregairu/Extension 2026", "series/oregairu/V2 Analysis/07 Archive and Manifests/OREGAIRU_V2_DRIVE_CORPUS_MAP.md"]
+  held_artifacts: ["series/oregairu/Extension 2026", "series/oregairu/V2 Analysis/07 Archive and Manifests/OREGAIRU_V2_DRIVE_CORPUS_MAP.md", "series/oregairu/.repository/completed-run-publication.json"]
   governing_method: OREGAIRU_V2_ANALYTICAL_METHOD.md 2.1
   governing_architecture: OREGAIRU_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md 2.3 with Method.md 1.0
   reconstruction_method: GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md 1.3 and V2 Phase 8.5
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
   pull_request: 1114
-  last_audited_head: 74861a8c8a8da75c1a9d16bda7c69f444a26d10d
-  last_verified_checkpoint: 74861a8c8a8da75c1a9d16bda7c69f444a26d10d
+  last_audited_head: 46127ca0cbc32b92e53257b5daf9b17e1d67bcca
+  last_verified_checkpoint: 46127ca0cbc32b92e53257b5daf9b17e1d67bcca
 ```
 
 ## Mandate, holds and eligibility
 
-The owner’s 2026-12-26 Oregairu volume audit and MACRP execution brief requests a retrospective audit of every V2 reading, synthesis and model, MACRP-R for every eligible subject, bounded T for independently diagnosed gaps, and separate sequential expansion. No F, new adaptation work, registry updates, grading or merger. The integrator alone holds the paths above. Only the operational addition to the mutable map may change outside this directory. The original checkout had staged deletions. An isolated worktree reconciled the preserved PR 195 tip with main, yielding the exact main tree. Five open PRs at acquisition (1112, 1110, 1109, 1083, 1059) showed no competing series operation. No active prior series MACRP was located.
+The owner’s 2026-12-26 Oregairu volume audit and MACRP execution brief requests a retrospective audit of every V2 reading, synthesis and model, MACRP-R for every eligible subject, bounded T for independently diagnosed gaps, and separate sequential expansion. No F, new adaptation work, registry updates, grading or merger. The integrator alone holds the paths above. Only the operational addition to the mutable map and X26's portable publication proof may change outside this directory. The original checkout had staged deletions. An isolated worktree reconciled the preserved PR 195 tip with main, yielding the exact main tree. Five open PRs at acquisition (1112, 1110, 1109, 1083, 1059) showed no competing series operation. No active prior series MACRP was located.
 
 **ELIGIBLE_WITH_LIMITS.** The registry entry is PRESENT_VERIFIED, imported G5, GIT_PRIMARY. The map, [edition and release findings](Admission.md), canonical method and architecture establish a mature legacy route. The separate owner-authorized X transaction uses the existing route under initiation §3.9. No series run closure or terminal seal is registered. The immutable ZIP and analytically frozen release require draft successors under MACRP §9.5. No supersession is effective. A successor promotion needs owner-reviewed atomic routing, with reciprocal changes only where permitted. Byte locks require an external route. Stop the affected work on authority ambiguity, unavailable evidence, conflicting ownership, material baseline drift, missing independent context or any unmet required review. Preserve open work in the record.
 
@@ -255,3 +255,42 @@ The [CO26f](CO26.md) comparisons extend the registered inspection to 49,342 raw 
 | [RA3](RA3.md) | 14 | 38 | 3,719 | 3,675 | 50,116 | 49,186 | `3d17a54b12fbe67549b9fc2da923123b907bb798ff9d77c8463b7252e3861565` |
 
 All 162 fully expressed book, spine and paragraph addresses in these five returns are structurally valid. The five primary range lists were separately expanded, tested and joined by edition, spine and paragraph. As of this receipt 326 spines contribute to the numbered union. **14,635 of 64,751 positions and 14,188 of 63,374 with text remain outside**. No model arm has received questions, and neither an independent critical ruling nor any model acceptance is claimed. Next steps include the remaining independent R work, adjudication of MA26–MC26 and preparation of the cross-source assessments following the mook.
+
+### R returns six to eight · preservation check
+
+GitHub audit 52064812815 at `4c36644734b613b8189160e6a9b2b1af4b09bb09` and 52066258478 at `46127ca0cbc32b92e53257b5daf9b17e1d67bcca` passed, each with 609 tests. [CO26g](CO26.md) records the main overlaps from the mook comparisons. Following the same registration rule, the next two independent R returns have 123 fully expressed book, spine and paragraph anchors, all resolvable, besides their expanded coverage lists. The source positions below exclude every occurrence already counted in the preceding row when extending the union. The two report bodies remain as received before reconciliation.
+
+| Record | Books | Spine entries | Raw | With text | Union raw | Union with text | SHA-256 |
+|---|---:|---:|---:|---:|---:|---:|---|
+| [RB3](RB3.md) | 13 | 41 | 4,471 | 4,392 | 50,805 | 49,857 | `4dd1ab739253f6ec0aa06e91adfb0cfb08f72f2043310f8babd419b6ccc6bf87` |
+| [RA4](RA4.md) | 14 | 49 | 3,609 | 3,552 | 51,101 | 50,149 | `230a9428f294a4eb962b81dc3a08173a3975b35aa3f40bde857d2a2365b8da7c` |
+
+Combined through these two returns, 328 of the 763 numbered spines contribute. There are 13,650 raw and 13,225 text positions outside the combined inspection. The presence of many audits on the same passages accounts for the difference between these increments and the separate coverage totals. The targeted search has not become a new unit sequence.
+
+**Local scope violation and safeguard.** After its comparisons RB3 wrote a 46-line receipt to the end of the isolated worktree copy of the social role ledger by reusing an input path variable. Its report preserves the timeline. Automatic approval review denied that specialist's attempted repair under its single-file mandate. The coordinator found exactly 3,920 added bytes, SHA-256 `14f2216e4c86d4415f482e049cad1d153f2b2df6860c96c89a2fe256ef861919`, after the entire original 68,686 bytes. The prefix, index and committed blob agreed byte for byte, SHA-256 `169326824a4ab2f5b170ee6e59f27789db284a0d6c566f024c11f9bd5a49657a`. The addition contained the receipt alone and did not enter the index, a release or the evidence count. A post-incident inspection by RB3 used the verified prefix alone for its line receipt. RA4 did not have that ledger in its packet. New specialist comparisons use separately materialized, hash-verified baseline analysis outside the worktree with an output function restricted to a named report in the parent directory. Owner permission to remove only the unrelated uncommitted suffix was requested separately. Through the comparison below it remains outside the index in the isolated worktree. Subsequent acceptance checks use the exact index and Git blobs.
+
+**Return eight.** [CO26h](CO26.md) adds two repeat windows without changing totals. The 65 fully specified book, spine and paragraph references in the next report resolve. Its 23 findings and 56 occurrence IDs are the specialist's own allocation. All 18 numbered books were identified, 17 supplied inspected ranges. No additional chapter-level reading or full reread is claimed.
+
+| Record | Books | Spine entries | Raw | With text | Union raw | Union with text | SHA-256 |
+|---|---:|---:|---:|---:|---:|---:|---|
+| [RB4](RB4.md) | 17 | 42 | 3,408 | 3,359 | 51,222 | 50,268 | `c8495da9879281788a1397bf762c36a0344a28dc3fcf8b63a63cace4b7f50e89` |
+
+The distinct inspected set through this receipt comprises 328 spines, leaving 13,529 raw and 13,106 populated positions outside. The integration of unrelated main changes at `d3cbb5244eb336372770cfb39ee7eccd812b16d0` retained the entire committed Oregairu tree. Upstream `0df684fa04e7c5afdec85d18737bc5b3c7df9acc` changed only other titles and discovery records.
+
+### X26 · Last reading transaction and portable evidence
+
+The authorized order ends with [T](T.md). The coordinator, a detached principal section reader, a detached specialist and a detached critical reviewer inspected the Japanese publication separately. The three packet-only assignments concerned this mook exclusively, with access to the two named draft bodies for the reviewer's subsequent comparison. The first section reading and voice record each use 77 keys. They cover 125 leaves including the matter outside the 76 distinct navigation destinations. [Tchecks](Tchecks.md) contains 26 cross-source controls, including all 18 numbered Playback selections and returns to historical A02 page images. Its 199 fully expressed book and spine references cover all 25 prose publications and resolve structurally. No orthographic match alone settles attribution or authority. [State](State.md) records eleven changes in what can be said about the publication. There is no later fictional state here.
+
+| Body | SHA-256 before repository header |
+|---|---|
+| [Treading](Treading.md) | `ad118ba6b77e4e769d0a48f5d81f2d3ac2f09f3575731113e805a1516bd49f4b` |
+| [Tspec](Tspec.md) | `4e7747252eb595c735aebbd4bf1a0881f3b4613b9febefce3c0bec5c7bbddb2f` |
+| [Treview](Treview.md), first 135,870 bytes, independent first inspection | `7ba2ff19947620ff766eabaad43886e913d46caf794555e63af5f307eb2093fb` |
+| Including the first comparison, 206,410 bytes | `9e7041afd2dd82074a7fcc9a68cb0f4d58a58a6efbbc6d6d7f218f2d71925949` |
+| Complete critical record | `3e4413448bf24bd7021d028612fc6f51aae19de6219811c4022970f2f3dd9e4c` |
+
+The integrator reviewed the three accounts in full. The decisions at T include local dissent after direct enlargement and comparison, without silently rewriting the earlier findings. Qualify chronology, names, address and speaker with that reading. This concludes the X26 **reading** sequence only. Subsequent work concerns already reviewed evidence, the main audit and derivative construction and testing. There is no next reading candidate.
+
+**Scope amendment under initiation §3.9.** The owner requested a source-branch publication for this separate extension. Main does not yet hold an active X26. Reserve the project-local `.repository/completed-run-publication.json` solely for the portable proof of this transition. The candidate for proof generation is the staged snapshot. The active first parent must preserve the preceding frontier A04. Reconstruct the entire project Markdown snapshot at completion, accepting only an identical reading set and bytes. This integrity evidence grants no authorization or terminal seal. The earlier V2 release and its separate sequential history remain fixed. No other path is added.
+
+**Recovery.** A runtime change interrupted local helpers during the comparative check and two main specialist assignments. The saved contributions and their distinct contexts survived. Before resumption the active map, branch, earlier files and partial receipts were checked. The third part of the mook review resumed with 821 lines, 257,442 bytes, SHA-256 `c783256716a838c2dfa94df0db41adc31c0e375a98b78cccb396a4c38d738a66`. This is a recovery observation. The final wording of L693 describes the comparison numbering and differs from the working checkpoint, outside both frozen prefixes. The two earlier hashes above still resolve as literal prefixes. The final 977-line, 312,940-byte review and both complete readings are recoverable by dropping the first eleven lines of the corresponding Git documents. No probe was opened, no lost source observation was inferred from a hash and no second inspection was counted as a new leaf.

@@ -23,23 +23,23 @@ The [release and edition register](../../Extension%202026/Admission.md) records 
 
 **OR26** · MACRP-R and bounded MACRP-T · `pass_state: active`. The [run record](../../Extension%202026/Run.md) holds the assignments and acceptance conditions. The integrator owns this routing section and `series/oregairu/Extension 2026/`. Next collect independent R/T findings. No successor is current.
 
-**X26** is the separately authorized sequential extension under the existing V2 analytical method 2.1 and synthesis architecture 2.3 with the [extension amendment](../../Extension%202026/Method.md) and [state index](../../Extension%202026/State.md). Its scope is K01–03, A01–04 and the anniversary mook T only. All new continuity decisions remain confined to the corresponding lane.
+**X26** is the separately authorized sequential extension under the existing V2 analytical method 2.1 and synthesis architecture 2.3 with the [extension amendment](../../Extension%202026/Method.md) and [state index](../../Extension%202026/State.md). Its scope is K01–03, A01–04 and the anniversary mook T only. All new continuity decisions remain confined to the corresponding lane. X26 reached [T](../../Extension%202026/T.md). No further reading is authorized. The X26 integrator holds `series/oregairu/.repository/completed-run-publication.json` solely for the portable proof under initiation §3.9. The next work uses the reviewed evidence for synthesis and separate reconstruction.
 
 `SEQUENTIAL_ANALYSIS_LOCK = OPEN`
 
 ```yaml
 project_initialization:
   sequential_analysis_lock: OPEN
-  next_permitted_operation: T
+  next_permitted_operation: NONE
 sequential_execution:
   mode: continuous_sequential
   unit_type: publication
   authorized_start: K01
   terminal_boundary: T
-  committed_high_water_mark: A04
-  next_candidate_operation: T
+  committed_high_water_mark: T
+  next_candidate_operation: NONE
   confirmation_between_units: false
-  run_state: active
+  run_state: completed
 ```
 
 ## First-read status and authority
