@@ -878,6 +878,14 @@ These entries correct [CM_CP09](checkpoints/CM_CP09.md) and the live rows change
 | `CM-MC-0013` (`YOSHIDA_HIROFUMI`); CP09 §6.2 item 3, "`100%` of steward-restored abstention bounds preserved" | The rewritten row dropped the limit on his long-term allegiance and shortened the one on the white-sneakered donor `CM-S-0160`. | RESTORED in the live row. |
 | `CM-MC-0017` (`YUKO`); CP09 §6, non-returning models preserved "verbatim" | The row lost its `V15` echo locators, "number-neutral" on `親(おや)` (“parent[s]”), "bonfire debris", and "undisclosed" on the Justice Devil's price and identity. | RESTORED; only the `V16` count is added. |
 
+### Errata to `CM-TX-0017` and the V17 records (2026-12-27)
+
+This entry corrects the [V17 reading](readings/CM_JP_V17_READING.md) and the ledger rows that repeat it. The reading and the frozen forecasts keep their accepted wording. The correction is arithmetic from the committed component map. No page was reinspected for it, and it uses no new `CM-R` ID.
+
+| Record corrected | Correction | State |
+|---|---|---|
+| Length of Denji's abstention from transformation, given as "`308` consecutive story pages (`V16 i0007`–`V17 i0138`)": V17 reading §3.2; `CM-R-0180`, `CM-C-0139.v1`, `CM-A-0200` | The span holds `300` story pages: all `170` in `V16`, plus `130` in `V17` (`i0007`–`i0021`, `i0023`–`i0107` and `i0109`–`i0138`, per `CM-COMP-0100`). `308` matches `170 + 138`, which counts the `6` front apparatus leaves and the white Pochita dividers `i0022` and `i0108` as story pages. The break on `i0139` and both readings of it are unaffected. | CORRECTED in the live rows |
+
 ## Cross-Artifact Dependencies (`CM-DEP`)
 
 | Dependency ID | Upstream | Downstream | Trigger | Owner / Review | Disposition |
