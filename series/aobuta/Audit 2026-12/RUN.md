@@ -16,7 +16,7 @@ macrp_protocol_version: "1.1"
 
 **Owner hold.** The canonical entrypoint and Phase 9 release remain locked. On 2026-12-27 the owner approved a notice here and in the draft PR for this run only. This is the exception to MACRP §13.2. No authority, registry, routing, supersession, completion or publication decision follows from it. The V2 map remains the sole entrypoint.
 
-The [volume and synthesis audit](Audit/Audit.md) and [decisions](Audit/Reconciliation.md) are ready for review. Reconstruction work continues. Preserve the separation between evidence collection, adjudication and testing. Only the principal holds the new draft subtree. Preserve all V2 material and every historical judgment in place.
+The [volume and synthesis audit](Audit/Audit.md) and [decisions](Audit/Reconciliation.md) are ready for review. The [qualification record and first candidates](Reconstruction/Qualification.md) open the successor character layer. Reconstruction work continues. Preserve the separation between evidence collection, adjudication and testing. Only the principal holds the new draft subtree. Preserve all V2 material and every historical judgment in place.
 
 ```yaml
 macrp_run:
@@ -26,7 +26,7 @@ macrp_run:
     named_diagnostic_selections: MACRP-T
   pass_state: active
   accepted_subjects: []
-  next_stage: qualification_and_models
+  next_stage: remaining_character_drafts
   project_root: series/aobuta
   canonical_entrypoint: series/aobuta/V2 Analysis/05 Continuous Synthesis/00_README_AND_CORPUS_MAP.md
   run_record_path: series/aobuta/Audit 2026-12/RUN.md
@@ -37,8 +37,8 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/aobuta
   pull_request: 1123
-  last_audited_head: bb65b4673f93c0d0ccaa3b9abe60381b0dfd9dcd
-  last_verified_checkpoint: bb65b4673f93c0d0ccaa3b9abe60381b0dfd9dcd
+  last_audited_head: 00b85e4bd8ed9b973465efdd4cde45a4fae3e33a
+  last_verified_checkpoint: 00b85e4bd8ed9b973465efdd4cde45a4fae3e33a
   sealed_probe_sha256: 5afb24d160b0bd1f4aa5e3b65b8c06d76cb969bfefaa13ad57cc8a26fdb440ba
 ```
 
@@ -190,3 +190,11 @@ Next apply the qualification test without a numerical cap. Route supported liter
 The principal’s audit at `bb65b4673f93c0d0ccaa3b9abe60381b0dfd9dcd` passed staged preflight, change scope, release verification and authorship checks. Repository integration audit 52082071452 passed on that commit at 08:43:25 UTC on 2026-12-27. An isolated branch sync brought in unrelated main changes up to 4335172c64b6b48c7482cdc3e2f93eac36da19cc. The AoButa baseline, release and applicable controls did not change.
 
 Three additional [detached supporting reviews](Findings/Supporting.md) supply 122 threshold checks. The principal held the sealed material apart, prepared central candidate work privately and retained separate responsibility for reconciliation, qualification and all literary and derived drafts. No new source capture target, canonical change or semantic acceptance. The next action is to decide each threshold and complete the candidates before the evaluation release.
+
+### Qualification and first candidates
+
+The 122 supporting checks passed exact-head Repository integration audit 52088601629 at 09:42:44 UTC on 2026-12-27 for `00b85e4bd8ed9b973465efdd4cde45a4fae3e33a` after staged preflight, authorship, byte and scope checks. Main through `a391583f6389e39f8408e322f90d0b32ba048198` brings unrelated Chainsaw Man and registry changes. No target or governing change. Draft PR 1123 and the owner hold continue.
+
+[Qualification and production record](Reconstruction/Qualification.md) · [Occurrence additions](Reconstruction/Supplement.md). The principal applied initiation §5.5.1 and MACRP §2.2 separately at the frozen baseline. All subjects with material existing analysis and qualifying evidence go to R. Thirty such cases and 34 independent portrait obligations emerged. The qualification record is the proposed working successor under the architecture extension request. It carries gaps, review triggers, six threshold revisions, the MEET correction to L4 and the ROSTER limit in B02. Maintain these separately from the earlier totals. The frozen map has no new link.
+
+The principal prepared the literary accounts and individual event records before the operational rules, with the complete audit, direct Japanese checks and, where cited, the supporting returns available. POST_REVEAL, TEXT. No probe, reference answer or scoring key supplied. The first four cases cover Kaede, Hanakaede, Shoko and Tomoe. Their 219 observations support analysis across 49 local intervals and 31 rules, including single-opportunity limits. The next action is to complete the remaining 26 model sets and 34 portrait-only pairs before the evaluation release. No subject has passed independent monograph or model review. The production sequence does not grant authority.
