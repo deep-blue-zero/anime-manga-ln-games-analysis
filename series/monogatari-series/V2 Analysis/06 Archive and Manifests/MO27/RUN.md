@@ -14,20 +14,20 @@ macrp_protocol_version: "1.1"
 
 ## 1. Start here
 
-Independent findings IN_PROGRESS. Numbered, supplementary and bounded T records are frozen on receipt. The first evaluation packet is sealed. Complete specialist comparisons before drafting. No subject has been accepted. No known conflicting owner.
+Independent findings IN_PROGRESS. The first evaluation packet remains sealed. A second localized evidence check has been selected. Complete specialist comparisons before drafting. No subject has been accepted. No known conflicting owner.
 
 ```yaml
 macrp_run:
   run_id: MO27
   modes:
-    monogatari-series:araragi-koyomi@original-light-novels: MACRP-R
+    monogatari-series:araragi-koyomi@original-light-novels: MACRP-T
     monogatari-series:senjogahara-hitagi@original-light-novels: MACRP-T
     monogatari-series:shinobu-oshino@original-light-novels: MACRP-R
     monogatari-series:hanekawa-tsubasa@original-light-novels: MACRP-T
     monogatari-series:sengoku-nadeko@original-light-novels: MACRP-R
     Hachikuji Mayoi: MACRP-R
     Kanbaru Suruga: MACRP-R
-    Oikura Sodachi: MACRP-R
+    Oikura Sodachi: MACRP-T
     Araragi Karen: MACRP-R
     Araragi Tsukihi: MACRP-R
     Oshino Meme: MACRP-R
@@ -52,15 +52,15 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/monogatari-series
   pull_request: https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1122
-  last_audited_head: b324c681f4f7e20da37a3a797937ec5e93442f6e
-  last_verified_checkpoint: independent_findings_numbered_V01_V30
+  last_audited_head: 762fd01cedbb1ebf55a7872355abb1837cbb7fd7
+  last_verified_checkpoint: independent_findings_D04_D08
 ```
 
 ## 2. Authorization and scope
 
 The owner requested execution of MONOGATARI_CODEX_VOLUME_AUDIT_AND_MACRP_PROMPT.md (SHA-256 b94d1522cc67d6aedd3c072d4edca3b641305e671c4bc3bc80c0d1e3a2098b3a) on 27 December 2026 UTC. Audit each V2 analysis in full against risk-selected Japanese passages, test the downstream syntheses, execute R for every eligible subject with T only for localized capture gaps, build the missing joins and submit a source-free draft PR. No merge, admission, sequential restart, global evaluation or adaptation work.
 
-Every subject runs through R. T in the roster denotes an additional diagnostic for the named pair only. Screen all substantial distributed portraits, including single-arc figures and constructed agents. Varying conduct across interlocutors or situations with a discriminating countercondition qualifies a portrait. Operational use also needs state separation, mundane and stress evidence, directed written voice, exceptions and a defensible limit on transfer. Partial states remain explicit. A lack of independent narration alone does not disqualify a subject.
+Every subject runs through R. T in the roster denotes an additional diagnostic for the named participants in section 4 only. Screen all substantial distributed portraits, including single-arc figures and constructed agents. Varying conduct across interlocutors or situations with a discriminating countercondition qualifies a portrait. Operational use also needs state separation, mundane and stress evidence, directed written voice, exceptions and a defensible limit on transfer. Partial states remain explicit. A lack of independent narration alone does not disqualify a subject.
 
 Bounds are first depicted through last supported state, within V01–V30 and locally placed supplements. Compare Koyomi@V04 and @V01 with @V23 and @V30, Hitagi@V01 with @V08, @V18 and @V30, Shinobu@V21 origin with @V04, diminished @V01, renewed @V18 and household @V30, Tsubasa@V04–V08 with travel and mediated @V23, Nadeko@V02, @V11, @V13, @V22 and @V29–V30. Separate Black Hanekawa and the represented Nadekos by controller. For D09–D11 and distributed candidates compare each first, changed and last evidenced state, splitting within units. Unknown intervals stay open. No off-page biography. All observers are retrospective.
 
@@ -79,6 +79,7 @@ All twelve workstreams and protocol section 12.1 are REQUIRED. Also require an a
 | MO27-R3 | Historical references. Crosswalk checks matched all 80 Git hashes, comprising 24 exact copies, 55 authority normalizations and one transcript publication repair. Historical Drive hashes identify earlier bytes. The V19 handoff is the sole baseline archive-directory file. The package ZIPs remain external and the V1 synthesis text is pointer-only. No archive copy substitutes for Git. |
 | MO27-R4 | Major operational gap across subjects, not a refutation of the essays. D21 routes evidence but D22–D25 do not exist. Build bounded candidates in order from L03/D03, L08/D18, L01–L09/D12 and the relevant portraits. D20 and the continuous synthesis cannot originate claims. |
 | MO27-T1 | D07 section 8.3, D05 relationship treatment and E08-017 compress an ordinary exchange into a claim about the ability to prefer. The operational distinction between observed selection, accommodation, a speaker's inference and a stable aversion requires renewed capture. See section 4. |
+| MO27-T2 | V16 §§9, 11 and 15, C233 and L07 531–32 compare injury, protection and treatment. Their account lacks a consequential intervention in the same case, identified by an adverse check on the comparison at Lost §008. Determine the division of knowledge, initiative and effects locally. |
 
 Historical verification on 27 December used the crosswalk's 80 file identifiers. All 80 Drive names, sizes and SHA-256 values agreed with the migration source fields. The map and eight historical V2 folders yielded no additional analytical targets. A search for the missing appendix names and the earlier V1 synthesis located no usable successor. A local copy of the legacy V1 transcript also matched the historical digest 2076d53381aa886af9c139c5fb309ba426aac6be069d9d3fd126b8f397411639. This establishes lineage only. The cleaned Git transcript remains the historical reference.
 
@@ -89,6 +90,8 @@ The versioned chronology closes Final at C344, Off at C444, Monster at C686, Fam
 TEXT is REQUIRED. Identity and structural traversal are COMPLETE_FOR_DECLARED_SCOPE. Semantic checks are PARTIAL. The scenario book permits topic-level conversational evidence. The shorts permit historical local states with independent release horizons. Guide witnesses control release-local wording only. Numbered prose controls material conflicts over hard plot, durable mechanics and mature states. No audio, video, translations or franchise extensions (OUT_OF_SCOPE, zero). Image-only claims require direct STILL_IMAGE review if adjudicated.
 
 T1 selects only V08, the domestic food exchange and immediate response, by kitchen, meal and seasoning terms near E08-017. Test whether Hanekawa expresses a choice, complies with a host or is characterized by Hitagi, and whether reciprocal humor changes the decision. Include contrary turns, identify speaker, audience, exact Japanese and opportunity. Close when the local contrast supports a conditional rule or a documented abstention. Exclude other meals, the tiger climax and later travel because they change the situation and cannot establish what this guest chose here. One exchange, no general reading or advancement. Other ordinary searches verify existing rules and look for exceptions. Volume auditors choose ordinary and consequential samples before consulting each old reading. Reviewer B independently searches beyond cited examples.
+
+At 05:11 UTC on 27 December 2026, before dispatch of T2, the principal recorded an additional diagnostic under the owner's express request for bounded T on independently identified deficiencies. Workstreams 4, 6 and 8–10 for Koyomi, Sodachi and Tsubasa at V16 Lost §008. Search only the visit from entry through the first sustained proposal to talk, using the cheek, document, blood and tea as retrieval cues. Does the text support describing the encounter solely as helping an injured person? Check initiators, bodily constraints, tacit cooperation, response, interest and competing interpretations. Close at a directed account of treatment and knowledge or explicit uncertainty in those dimensions. Do not reopen the whole quarrel, the family reconstruction, other vampire cases or subsequent illness. Those cannot settle what anyone agreed to here. Use one separate source-first specialist, principal and later separate source-aware critical review as for T1. Both T diagnostics concern single encounters, with no run of units, independent deep reading or advance. The T specialist's finding record is provenance. The integrated evidence record carries the targeted scope, observations, decisions and acceptance review.
 
 ```yaml
 execution_profile:
@@ -138,6 +141,17 @@ Total prior lines 44,716 including trailing empty lines in V09, V10, V14 and V23
 
 VAS examined 3,197 prior lines including 545 in the placement audit. Its 3,079 inspected blocks come from 4,635 available blocks. The 164 guide blocks add a wording channel only. T1 is separately sampled and overlaps VA08. The principal will count the union across roles and keep the exchange in one occurrence. The roles' receipts identify initial access, subsequent comparisons and outstanding questions.
 
+| Contributor | Primary prior readings in full | Rows | Japanese blocks |
+|---|---|---:|---:|
+| [R1](R1.md) | D04–D05 | 98 | 4,281 |
+| [R2](R2.md) | D06–D07 | 93 | 7,215 |
+| [R3](R3.md) | D08 | 112 | 7,714 |
+| [R4](R4.md) | D09 | 108 | 6,887 |
+| [R5](R5.md) | D10 | 62 | 5,707 |
+| [R6](R6.md) | D11 | 46 | 3,479 |
+
+These are per-reader counts. One occurrence can inform several roles, one claim can have several manifestations and one reader's submission can be rejected. Preserve the individual judgments as submitted. Each detached R context had access to the admitted Japanese and to the assigned synthesis and its named dependencies after initial selection. They had no model drafts or evaluation material. Use each receipt for the narrower actual access and any passages first read after the synthesis.
+
 ## 7–9. Occurrences, reconciliation and outputs
 
 Use the MO27 directory for run records, findings, coverage, review, errata and working candidates. Reconcile by fictional occurrence, including paired witnesses, flashbacks and re-presentations. Follow section 8.1 dispositions separately from PRESERVE, STRENGTHEN, REVISE, DOWNGRADE, REJECT and OPEN. TF records presentation, NR and CD attribute accounts, SI and IT mark inference and interpretation, UA preserves alternatives, RC dates a later correction and VJ requires a stated standard. No unsupported claim receives a fact label.
@@ -160,5 +174,10 @@ All fifteen criteria and additional owner conditions remain under review. No dis
 - First independent records c0b1b3146bc887b75ad2fd40bc257f1c78fc4c43 passed the author preflight and push identity check. [Repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52051855734) passed 609 checks, none skipped. The fetched publication head and main still matched the expected heads at this checkpoint.
 
 - Numbered returns through V30 at b324c681f4f7e20da37a3a797937ec5e93442f6e passed author preflight and push identity checks. [Repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52053960496) passed 609 checks, none skipped.
+
+- Supplementary findings and T1 at dde63aca3be2a98525ba46b68718d49d7e2b6fb9 passed author preflight and push identity checks. [Repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52056176489) passed 609 checks, none skipped.
+- D04–D08 returns at 762fd01cedbb1ebf55a7872355abb1837cbb7fd7 passed author preflight and push identity checks. [Repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52059401054) passed 609 checks, none skipped.
+
+During the independent evidence tranche, the fetched main advanced to 2160b36249167ac409ef0c02c360358c1b399019. No drift in this series or its controls was found. Refresh main before the reconciliation tranche.
 
 Each publication SHA is recorded after observation. The principal verifies byte identity of independent returns, publication scope and the integrated working tree. A repository check does not supply literary acceptance.
