@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 8
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; targeted AV through TBHX-AV-E11-001; later Qīng evidence through E21; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, with targeted Mandarin WEB returns under TBHX-AV-E08-001 CY1–9 including E12 comparisons, and TBHX-AV-E11-002 QR4–12, with RL1 for the E08 wrist comparison, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; targeted AV through TBHX-AV-E11-001; later Qīng evidence through E21; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, with targeted Mandarin WEB returns under TBHX-AV-E08-001 CY1–9 including E12 comparisons, and TBHX-AV-E11-002 QR4–12, with RL1 for the E08 wrist comparison, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH04
@@ -55,6 +55,7 @@ governing_artifacts:
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 - V1_TO_V2_REVISION_LEDGER.md
 primary_episode_artifacts:
 - TBHX_V2_E08_DEEP_READING.md
@@ -72,7 +73,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-27
-revision: AV-2026-12-27F
+revision: AV-2026-12-27G
 ---
 
 # Lucky Cyan: Hope, Survivorhood, and Public Need
@@ -893,11 +894,13 @@ This matters because it tests whether “hope” remains a symbolic label or bec
 
 ### 24.1 Queen and Qīng as strategically placed but still agentic
 
-E19 shows both heroes operating inside institutional placement. Being positioned by an organization does not mean their actions are unreal. The series repeatedly distinguishes strategic placement from total capture.
+The trip begins with Micky's suggestion. Listen to the two sides of the invitation (E19 W146–181, [R2](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)). Queen reports that she has largely recovered. Qīng's voice drops almost to a whisper as she considers how much the two missed chances to become X may have hurt Queen. Yet when Queen asks for some company the quickest idea Qīng has is to invite someone else too. Her concern leaves room for an ordinary group outing.
 
 ### 24.2 The charm and Little Johnny
 
 Little Johnny later attributes part of his survival from E-Soul's electricity to a charm Qīng gave him because it did not conduct electricity.
+
+He has to ask her to be gentle. He has broken ribs. Even his explanation of the gift takes more than one breath (E20 W1233–1256, R23). In the repeated view of the spilled bag the ornament is distinct from the compass. The cut back illustrates his account without showing exactly how the object intercepted the attack. He can acknowledge help from a friend without claiming to know how she came by the right thing to give him.
 
 The object is almost anti-sacred in its practical function.
 
@@ -911,13 +914,11 @@ The scene does not deny luck. It refuses to make luck the only causal explanatio
 
 ### 24.3 Queen's rule-domain and Cyan's care
 
-In E20 Queen creates a bounded golden rule-domain around catastrophe. Lucky Cyan enters that field with green protective/healing/restorative effects.
+Queen calls Qīng by name and gives her the job of finding Little Johnny. Clicks, a bright spool skipping through gaps. The searcher can be heard announcing a find after the viewer sees the device beside him. Queen is still there to help clear the way. Qīng lays out a ring and has a thumb up by the time the attacks are allowed to finish (W1170–1225, R22–23).
 
-The current safe formulation is:
+Three remain inside when a mass breaks above them. The protection is striking. Its precise source, including any assistance from Big Johnny, is harder to isolate. No healing is required to explain it. When Qīng turns to Wang Yi she has to distinguish being alive from being well. That small piece of information matters to the man who can hardly get through his promise to train with her and Queen.
 
-> **Queen supplies order; Cyan supplies care. Neither alone is sufficient.**
-
-That division is important for Qīng's mature herohood. She does not need to become the sovereign controller of the entire crisis. Her contribution can be partial, relational, and cooperative.
+**She can report where a friend is, keep him company in danger and respond to his concern for Ghostblade.** None of these services requires that Qīng become the sovereign controller of the crisis.
 
 This is almost the opposite of the Sacred Maiden demand that one person embody the whole community's hope.
 
@@ -1186,7 +1187,7 @@ A withheld recording becomes the means by which dead persons regain voice in pub
 
 ### 33.6 Queen/Cyan gold-green cooperation
 
-E20's bounded gold domain and green restorative field visually divide emergency governance from care. The current evidence supports complementary function without requiring a universal color-mechanics code.
+Watch gold recede once Qīng has marked out the shelter. The timing makes cooperation visible. No general theory of what green heals or gold compels follows from it (E20 W1211–1225, R23).
 
 ---
 
@@ -1288,7 +1289,7 @@ Rejected. Shared provenance deepens the relation but does not establish romantic
 | `SP08-07` | The cabin voices restore individual last wishes, weakening the charge of theft. | CY6–7 F-DLG/F-NARR | High | Unanimity, quantified transfer and complete public release unproved. |
 | `SP08-08` | The family performance and the reprise of `My Color` give Qīng and Luo a shared history without a claim on one another. | CY4–6/8 F-DLG/INT | High link | Childhood recall, first composition in the story and future relationship open. |
 | `SP08-09` | Queen recognizes Qīng through her singing even after the loss. | CY7–8 E10/E12 F-DLG/INT | High | Reply gives no title. Keep the precise recovery process separate. |
-| `SP08-10` | Later Lucky Cyan heroism distributes care inside cooperative systems rather than requiring her to embody hope alone. | E19-E20 F-DLG/F-VIS/INT | High broad / Medium-High exact mechanics | Exact healing/shielding mechanics open. |
+| `SP08-10` | Qīng shares responsibility for finding and sheltering people in the wreck. | E19–20 R2, R22–23 | High on actions | Precise contribution of each power open. No demonstrated cure. |
 | `SP08-11` | Visibility is simultaneously capture risk and protection against erasure. | E09-E21 cross-case | High | Effect varies by context. |
 | `SP08-12` | One of the first coins of Qīng's post-escape self-support is an anonymous, unclaimed gift from X in civilian presentation, identified retrospectively by E24 (`TBHX-AV-E09-001`); it stands outside the petition economy of the Sacred Maiden role. | E09 F-VIS/F-DLG + E24 F-VIS/F-DLG/REV + INT | High identity / Medium-High interpretation | Qīng's knowledge of the giver, X's motive and any coin mechanism remain open. |
 
@@ -1344,9 +1345,9 @@ For the passages below use [CY1–9](../../04%20V2%20Evidence%20and%20Revision/T
 
 ### E19–E20
 
-- Queen/Lucky Cyan strategic placement and care relation — E19 relevant relationship sections;
+- E19 W146–181, concern and the invitation, R2.
 - Qīng's charm contributing to Little Johnny's survival — `TBHX_V2_E20_DEEP_READING.md`, §17;
-- Queen golden domain + Lucky Cyan restorative/protective entry — §§19–20;
+- Queen holding the giant's attention while Qīng searches, then the ring and the returning attacks, R22–23,
 - later Little Johnny aspiration toward Queen/Cyan — aftermath sections.
 
 ### E21
@@ -1370,7 +1371,7 @@ The following remain open and must not be resolved by specialist synthesis alone
 - the full acoustic properties and recurring musical mechanics of `My Color` and Qīng's other songs;
 - where the hearing of the song fits in the days indoors, what sustained its effect and what more Queen might have said in the car (QR7, QR11),
 - what more Queen said beyond what can be inferred from Qīng's replies in E16 and what the other call at camp connected to (G21),
-- the exact limits of Lucky Cyan's healing, protection, purification, charm technology, and green field/object;
+- the mechanism of the object and green ring, and whether healing or purification is involved at all,
 - whether Qīng can permanently preserve an ordinary/fallible private sphere at her current hero visibility;
 - whether Qīng ever learns that the E09 nighttime coin came from X, and whether that gift bears on any later relation between them;
 - future relations among Qīng, Queen, Little Johnny, Big Johnny, Liu Zhen, DOS, and the orphanage.

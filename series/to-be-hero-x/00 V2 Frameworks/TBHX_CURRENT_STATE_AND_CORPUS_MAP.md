@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-27
-revision: AV-2026-12-27F
+revision: AV-2026-12-27G
 ---
 
 # To Be Hero X V2 — Current State and Corpus Map
@@ -26,17 +26,17 @@ This is the canonical first-read routing surface for the active *To Be Hero X* V
 - **Future authorized episode readings:** [Architecture §10.8](TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md#standing-team-for-a-future-episode-reading) assigns independent episode work and review. [Method §7](TBHX_V2_ANALYTICAL_METHOD.md#7-canonical-episode-document-structure) records their evidence and the principal’s reconciliation.
 - **Sequential readings:** **E01–E24 canonical / prospectively frozen**.
 - **Current phase:** **Phase 5 — language, audio, visual-form, and character-modeling synthesis; active**.
-- **Phase 5 remains at 1/4.** Document 17 is canonical. Original-speed listening, sampled motion and native frame checks now support the named E01–E18 decisions and comparisons in §14. Documents 18 and 19 still require the remaining selected returns and synthesis. Begin 20 only after both are canonical.
+- **Phase 5 remains at 1/4.** Document 17 is canonical. Original-speed listening, sampled motion and native frame checks now support the named E01–E20 decisions and comparisons in §14. Documents 18 and 19 still require the remaining selected returns and synthesis. Begin 20 only after both are canonical.
 - **Completed Phase-5 synthesis:** **Document 17 — Mandarin dialogue, discourse voice, naming, register, and Japanese-reference audit**.
 - **Phase-4 progress:** **5/5 complete / formally closed**.
 - **Completed Phase-4 systems/thematic syntheses:** **Documents 01–05 canonical** — narrative architecture; Trust/Fear social ontology; heroism/legitimacy/dignity/coercion; institutions/political economy; and public narrative/branding/celebrity/myth/collective belief.
 - **Phase-3 specialist progress:** **11/11 complete / formally closed**.
 - **Phase 2:** **closed** after all longitudinal ledgers, claim-confidence stabilization, the V1→V2 audit, and the canonical closure checkpoint.
-- **Phase 3:** **closed** under `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`; all eleven architecture-defined character/relationship specialists are canonical, totaling 138,820 current whitespace-delimited words.
-- **Phase 4:** **closed** under `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md`; all five architecture-defined system/thematic syntheses are canonical, totaling 58,272 current whitespace-delimited words.
+- **Phase 3:** **closed** under `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`; all eleven architecture-defined character/relationship specialists are canonical, totaling 142,570 current whitespace-delimited words.
+- **Phase 4:** **closed** under `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md`; all five architecture-defined system/thematic syntheses are canonical, totaling 59,517 current whitespace-delimited words.
 - **Current claim authority:** Part I of `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`, containing 145 canonical `P2-CR-*` keys.
-- **Completed Phase-3 specialists:** **06 revision 1.3 + 07 + 08 + 09 + 10 + 11 + 12 + 13 + 14 + 15 + 16**. Specialist 06 separates Lin’s cooperation, the reports of two deaths and the E24 dual entry; 07–15 stabilize the individual and paired character clusters; Specialist 16 closes the sequence by establishing **answerable interdependence** as the cross-arc relational standard across testimony, kinship, mentorship, care, rivalry, alliance, public recognition, and survivable separation.
-- **Next permitted work.** Reconcile the remaining E19–24 movement and sound questions, including the classified coda. Use §14 and its direct review receipts for the earlier arcs and the cross-episode limits. All eleven handoffs are in. Integrate accepted results in 18 and 19 under architecture §10.5.
+- **Completed Phase-3 specialists:** **06 revision 1.4 + 07 + 08 + 09 + 10 + 11 + 12 + 13 + 14 + 15 + 16**. Specialist 06 separates Lin’s cooperation, the reports of two deaths and the E24 dual entry; 07–15 stabilize the individual and paired character clusters; Specialist 16 closes the sequence by establishing **answerable interdependence** as the cross-arc relational standard across testimony, kinship, mentorship, care, rivalry, alliance, public recognition, and survivable separation.
+- **Next permitted work.** Reconcile the remaining E21–24 movement and sound questions, including the classified coda. Use §14 and its direct review receipts for the earlier arcs and the cross-episode limits. All eleven handoffs are in. Integrate accepted results in 18 and 19 under architecture §10.5.
 - **Active evidence intake:** `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` under `04 V2 Evidence and Revision` now indexes 16 permanent packets: existing E11-001 and four E05–E07 entries, ten remaining-arc entries, and the paired E09/E24 coin-donor entry `TBHX-AV-E09-001`. The [remaining-arcs checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md) records ten matrices, seven supplemental reports, exact inputs, current revisions and outstanding source debts; the [E05–E07 checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_GEMINI_AV_INTEGRATION_CHECKPOINT.md) retains its historical tranche receipt.
 - **V1 status:** `historical_legacy`; all forty imported hypotheses have final dispositions in `V1_TO_V2_REVISION_LEDGER.md`.
 - **Later TV source:** none inside the currently supplied 24-episode Season-1 corpus.
@@ -437,18 +437,18 @@ Phases 2, 3, and 4 are closed. Phase 5 is authorized.
 
 ## 12. Phase 3 status — character and relationship specialist synthesis
 
-### Specialist 06 — Lin Ling / Original Nice / Xiao Yueqing (Moon) — complete, revision 1.3 current
+### Specialist 06 — Lin Ling / Original Nice / Xiao Yueqing (Moon) — complete, revision 1.4 current
 
 Canonical artifact:
 
 - `06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md`
 - **Drive ID:** `1KQVaxq9vsJIVdhXy_ImfCFUIB63L8_nG`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
-- **Current revision** `1.3` · [AV-2026-12-21C](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E01-E04_DIRECT_AV_CHECKPOINT.md). Previous revision `1.2` · [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md)
-- **Current SHA-256:** `dacff555b0424a26cdd759463c50bb0c166afabb3ccad3b38d788e4ea2b12ddf`
-- **Bytes:** 132,369
+- **Current revision** `1.4` · [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 06. Previous revision `1.3` · [AV-2026-12-21C](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E01-E04_DIRECT_AV_CHECKPOINT.md)
+- **Current SHA-256:** `eb51afa5475a9cd50fe0060ea6fd1b5b5c6622a2a96d55f3d6787d9fc23fd1f9`
+- **Bytes:** 134,980
 - **Revision 1.0 SHA-256:** `1e9fe87829c5880c1e3c73d034e5d0b7a5ff8295cede91ebb149803436ef4cc3`
-- **Current length:** 19,755 whitespace-delimited words
+- **Current length:** 20,178 whitespace-delimited words
 
 Canonical home:
 
@@ -492,10 +492,10 @@ Canonical artifact:
 - `07_YANG_CHENG_ESOUL_POMELO_AND_INHERITED_HEROISM.md`
 - **Drive ID:** `16AHYbGugXafi5abVAAN4jKf3tNhf8eg8`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/07_YANG_CHENG_ESOUL_POMELO_AND_INHERITED_HEROISM.md
-- **Current revision** [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) for Document 07. Prior `AV-2026-10-24` — E05–E07 AV integration; see [revision receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_GEMINI_AV_INTEGRATION_CHECKPOINT.md#current-specialist-revisions).
-- **SHA-256:** `d0a97dd14e71bd627d699f0381af5a46e6d2f4e543022e9699ea0c3e181a27a7`
-- **Bytes:** 69,989
-- **Current length:** 10,365 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 07. Previous revision [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) for Document 07
+- **SHA-256:** `f073bbb3b3b75a45f8c8ee51261ce4530b1b565efb8d92f07db51c64f638d815`
+- **Bytes:** 71,544
+- **Current length:** 10,618 whitespace-delimited words
 
 Current governing proposition:
 
@@ -509,7 +509,7 @@ Major conclusions:
 - E07 succession is socially and materially real but procedurally contaminated by choice architecture and public-pressure engineering.
 - The veteran E-Soul remains a sincere incumbent rather than a convenient fraudulent predecessor.
 - Distinguish the 34 years attached to the name from publicity for a move unseen in 37. E07 sells a recurrence of the feat against Zero. Yang asks about the cost of promotion. His knowledge of Yan’s coercion remains unestablished.
-- E19-E20 separate inherited legitimacy from permanent moral credit: contemporary E-Soul participates in covert assassination, cites ranking advantage, and nevertheless reaches rank nine.
+- In E19 Yang proposes killing Ghostblade and identifies an advantage in the tournament. The E20 display gives nine and a downward marker. No demonstrated promotion (R8, R25).
 - E-Soul is a trans-bearer historical identity, but exact legal/metaphysical continuity remains open.
 
 ### Specialist 08 — Qīng / Lucky Cyan / Luo — complete
@@ -519,10 +519,10 @@ Canonical artifact:
 - `08_LUCKY_CYAN_HOPE_SURVIVORHOOD_AND_PUBLIC_NEED.md`
 - **Drive ID:** `1-PCA-DU56nUAceUQO__BxRTKsZNVjtOF`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/08_LUCKY_CYAN_HOPE_SURVIVORHOOD_AND_PUBLIC_NEED.md
-- **Current revision** [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 08. Previous revision [AV-2026-12-21E](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E13-E14_DIRECT_AV_CHECKPOINT.md) for Document 08
-- **SHA-256:** `8f71ac99fe5c4eae384ad8feda473b9f99d7c4a7885aefdd53c2152597485e2d`
-- **Bytes:** 74,056
-- **Current length:** 11,115 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 08. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 08
+- **SHA-256:** `64a1d9e581b13e1de5e018c00c00ad5a2e6d94f9ee887d5ff109869185d2acbe`
+- **Bytes:** 75,312
+- **Current length:** 11,356 whitespace-delimited words
 
 Current governing proposition:
 
@@ -552,10 +552,10 @@ Canonical artifact:
 - `09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md`
 - **Drive ID:** `1jX7rSrlery6jHKAD7dgNbYW1w4SX12rn`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md
-- **Current revision** [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 09. Previous revision [AV-2026-12-21E](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E13-E14_DIRECT_AV_CHECKPOINT.md) for Document 09
-- **SHA-256:** `ac7e7fa252e21a10d0059da78af677828b09d797bef09a517bfc05b25087d145`
-- **Bytes:** 84,303
-- **Current length:** 12,472 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 09. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 09
+- **SHA-256:** `c0fc80cb7f90fbbd6a97c80412daf7963ac33943d787be88f6e70b1d9df6eddc`
+- **Bytes:** 85,430
+- **Current length:** 12,721 whitespace-delimited words
 
 Current governing proposition:
 
@@ -571,7 +571,7 @@ Major conclusions:
 - `不破不立`, rule loopholes, and self-directed rule use move Queen toward corrigible and self-binding authority but do not by themselves supply consent, appeal, external review, or rights limits.
 - Attacked on the eve, Queen stops Bowa and misses the tournament. The hospital bulletin is about last week's event. No voluntary withdrawal established.
 - E13 establishes Queen as symbolic precedent for Luo Li without causal ownership of Luo Li’s work.
-- E20 supplies Queen’s most legitimate Season-1 rule form: bounded emergency containment that remains open to Lucky Cyan’s differentiated restorative care.
+- Queen's rule in E20 leaves her in reach of Big Johnny while Qīng finds his father and prepares shelter. The interrupted attacks can finish (R22–23).
 - Queen and X preserve different necessities—public order and personal exit—and neither alone supplies a complete constitutional settlement.
 
 Checkpoint:
@@ -587,10 +587,10 @@ Canonical artifact:
 - `10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md`
 - **Drive ID:** `1NLZRPAVz9hPC-45L-JUTZ0YId4PuYiB5`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md
-- **Current revision** [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 10. Previous revision [AV-2026-12-21E](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E13-E14_DIRECT_AV_CHECKPOINT.md) for Document 10
-- **SHA-256:** `7272b789ea030db37bec5d8714997ea35946c0c1741478230b83129ba9c08ce7`
-- **Bytes:** 96,074
-- **Current length:** 14,400 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 10. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 10
+- **SHA-256:** `f29e0ecad366c1ed9c4a78eef245ad31b09ef541dde741adbe5802775372d63b`
+- **Bytes:** 99,467
+- **Current length:** 15,117 whitespace-delimited words
 
 Current governing proposition:
 
@@ -604,12 +604,12 @@ Major conclusions:
 - Nuonuo's qualified comparison with a résumé, followed by her hiring story, gives an institutional parallel. She helps finish the fight and gives the field test verdict. The alarm is already sounding.
 - Luo Tong combines legitimate safety duties, real love, professional absence, obsolete knowledge of his daughter, and a technocratic theory that mistakes objective control for removal of normative politics.
 - The failure of compulsion and the bead over the glove strongly support a local exception. Alien matter and the extension even to Trust are Luo Tong's account. Medicine is a prospect. The survey wins approval.
-- E19’s transmitter distinguishes consensual relational tracking from Ghostblade’s unilateral surveillance and shows friendship becoming rescue infrastructure.
-- E20 culminates the appearance/evidence thesis when the armor detects intense `敌意` beneath Original Nice’s perfected public hero image.
+- Luo Li explains live tracking to Nuonuo. Compare the surveillance by Wang Yi. The gift may help in the rescue. Its exact role remains open (R5, R11).
+- Luo Li says her system detected Original Nice's intense hostility in E20. The warning is visible, the interpretation hers (R13).
 - Luo Li’s mature armor is organized around interposition, shielding, and reduction rather than sovereign field control.
-- Luo Tong dies shielding Nuonuo from Fear-created/augmented attackers; Original Nice does not directly deliver the fatal blow.
-- The grief-triggered feral sequence is motion-confirmed, while direct Fear amplification of Luo Li remains open. Big Johnny’s parallel is formal/narrative, not proof of identical transformation mechanics.
-- Nice’s clean Fear-manufactured perfection versus Luo Li’s ugly grief establishes that polished legibility is not moral truth and formal breakdown is not lost personhood.
+- Strong evidence that Luo Tong dies shielding Nuonuo in the attack by masked men. No secure single fatal stroke (R15, R21, R24).
+- Luo Li's grief and Big Johnny's alarm precede a visual parallel in their attacks. Distinguish the giant's growth from the change in line. Fear's exact contribution remains open (R21).
+- Shang De boasts of having made Nice's perfect image with Fear. Luo Li has to decide what that perfect image conceals (R12–13).
 - FOMO immediately markets Luo Li through the language of self-authorship, demonstrating that genuine authenticity can be captured through circulation without becoming retroactively fake.
 
 Checkpoint:
@@ -625,14 +625,14 @@ Canonical artifact:
 - `11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md`
 - **Drive ID:** `1_PelyDAPsHSbCz0o6aTLL0OxWdnTvg3n`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md
-- **Current revision** [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 11. Previous revision [AV-2026-12-21E](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E13-E14_DIRECT_AV_CHECKPOINT.md) for Document 11
-- **SHA-256:** `bbfb3150c14e37aa500fa07693120318d966c9e00adbf3fb189257b605b95a48`
-- **Bytes:** 82,788
-- **Current length:** 12,664 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 11. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 11
+- **SHA-256:** `be6d5eed68236cfcf6933e4308c4bd2634fd5d091841d95e544a37e46821e520`
+- **Bytes:** 85,274
+- **Current length:** 13,238 whitespace-delimited words
 
-Governing proposition of the revised study
+Governing proposition in brief
 
-> **Wang Yi's Season-1 development is a change in what he refuses. He begins by refusing noise, disclosure, target biography, emotional legibility, and the burden of testing the reason offered for another person's death. By E19–20 he refuses the institutional story that makes Little Johnny and Big Johnny killable, the order to complete A-Sheng's annihilation, MG's claim on his role, and finally the impulse to force entry into his daughter's hospital room. Silence as insulation has given way to a willingness to answer for particular refusals. He still owes truths his actions alone cannot supply.**
+Wang Yi first refuses to learn about the people he kills. In the wreck he risks his life for two of his assigned targets. His break with MG still leaves debts that only an account of his conduct could discharge.
 
 Major conclusions:
 
@@ -642,9 +642,9 @@ Major conclusions:
 - fatherhood gives Wang Yi belated access to A-Sheng's dying concern without reducing historical responsibility;
 - surveillance improves factual accuracy about Nuonuo while remaining nonreciprocal and nonconsensual; the notebook is important because it supplies a self-authored trace instead;
 - a coat settles on Nuonuo's shoulders. A request for her father to stay goes unanswered. The attempt at comfort, act of protection and reception of either are separate questions,
-- E19 disobedience begins before E-Soul attacks him, so the refusal cannot be reduced to self-defense;
-- E19 motion evidence confirms protective interposition toward the Johnnies;
-- E20 withdrawal from MG and the hospital flowers move Wang Yi toward **presence without jurisdiction** rather than completed reconciliation;
+- Nuonuo teaches Wang Yi to cut. Later his blade is up when Big Johnny finds the way through the door (R3, R6).
+- A blast interrupts an attack. Wang Yi's later return to defend father and son gives the strongest evidence of disobedience (R7–9).
+- He leaves MG. A gift of flowers is plausible. Leave a visit and any recognition by Nuonuo open (R24).
 - protection does not erase A-Sheng's killing, abandonment, or the obligation to disclose truths his actions cannot communicate.
 
 ### Specialist 12 — Little Johnny / Big Johnny — complete
@@ -654,10 +654,10 @@ Canonical artifact:
 - `12_LITTLE_JOHNNY_BIG_JOHNNY_FAMILY_MONSTERHOOD_AND_RECOGNITION.md`
 - **Drive ID:** `1Vq5mBHt9fJT7yBeXCVe_uqaSwm2Od9ha`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/12_LITTLE_JOHNNY_BIG_JOHNNY_FAMILY_MONSTERHOOD_AND_RECOGNITION.md
-- **Current revision** [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 12
-- **SHA-256:** `df555e372be02588de03074b072a337a7766d310725e9ce530d21efe510819fb`
-- **Bytes:** 65,560
-- **Current length:** 9,643 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 12. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 12
+- **SHA-256:** `dba6d0c26e588096fc9d5ff15f689bb8c49b82c7b41a109175ced38675229df4`
+- **Bytes:** 68,625
+- **Current length:** 10,175 whitespace-delimited words
 
 Current governing proposition:
 
@@ -673,10 +673,10 @@ Major conclusions:
 - FOMO visibility is both cage and shield: the Johnnies are narrowed while becoming harder to erase covertly;
 - Big Johnny's unusual wreck navigation makes him a carrier of buried history without proving recovered memory or a defined sensory mechanism;
 - Yan Mo weaponizes true fragments into a false personhood narrative that recodes family as classified security threat;
-- E19 motion evidence establishes reciprocal protection: Big Johnny intervenes for Little Johnny and Ghostblade later shields Big Johnny;
+- Big Johnny intervenes in E19. Later Little Johnny holds his son behind Wang Yi (R7–9).
 - E20 confirms morphological transformation under electrical/family-threat crisis while direct Fear causation remains open;
 - Big Johnny/Luo Li are formal/narrative parallels, not one demonstrated transformation mechanism;
-- Queen/Cyan provide bounded care: preserve the person while constraining dangerous affect;
+- Queen addresses Big Johnny. Qīng searches and shelters. Distinguish the earlier gift from the protection at the break (R22–23).
 - hero rank, fandom, and merchandise do not resolve Big Johnny's legal status, consent, research rights, self-articulation, or survivable exit.
 
 ### Paired Specialist-11/12 checkpoint
@@ -696,9 +696,10 @@ Canonical artifact:
 - `13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md`
 - **Drive ID:** `1IfP0iN7F2UtUz2wAlKXWf71WfYsmjLWJ`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md
-- **SHA-256:** `946c281aa806bbc9be25fc15871f4c998854e4857ec5c29e28a1ac88c8f76ae8`
-- **Bytes:** 82,521
-- **Current length:** 12,188 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 13
+- **SHA-256:** `3bc9f3ef28e597851a70b38f98cfafb5989161d9242dc931f777fea2a2454291`
+- **Bytes:** 83,743
+- **Current length:** 12,367 whitespace-delimited words
 
 Current governing proposition:
 
@@ -773,10 +774,10 @@ Canonical artifact:
 - `15_X_ZERO_GODHOOD_FATE_AND_THE_LIMIT_OF_PUBLIC_WILL.md`
 - **Drive ID:** `1FGR6Qcw7Z0lxebZA_ib0MTXim3cawOpp`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/15_X_ZERO_GODHOOD_FATE_AND_THE_LIMIT_OF_PUBLIC_WILL.md
-- **Current revision** [AV-2026-12-21D](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E11-E12_DIRECT_AV_CHECKPOINT.md) for Document 15. Previous revision `AV-2026-10-25-E09-001` — E09/E24 coin-donor reconciliation; see [revision receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_ARCHITECTURE_V1_5_AND_E09_COIN_RECONCILIATION_CHECKPOINT.md#current-specialist-revisions).
-- **SHA-256:** `f9430ecfcb34d257f2c315fed9fe53d983ca8571ca0e7a9fcd59a2cd0298c4a4`
-- **Bytes:** 83,997
-- **Current length:** 12,222 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 15. Previous revision [AV-2026-12-21D](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E11-E12_DIRECT_AV_CHECKPOINT.md) for Document 15
+- **SHA-256:** `e1b24b1f1d6484e07360a84fc4e85215c93335b173e5c2ee8bcbdb62490f521b`
+- **Bytes:** 86,156
+- **Current length:** 12,566 whitespace-delimited words
 
 Current governing proposition:
 
@@ -813,10 +814,10 @@ Canonical artifact:
 - `16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md`
 - **Drive ID:** `1lnBuyDfhSZgDHkozetKw5sL5O3dTOl_w`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md
-- **Current revision** [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 16. Previous revision [AV-2026-12-21E](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E13-E14_DIRECT_AV_CHECKPOINT.md) for Document 16
-- **SHA-256:** `1ea81bba37ed08617c4ab79d1b4bb0bae550ad11dd0626612e3135088e7bbde1`
-- **Bytes:** 88,283
-- **Current length:** 12,539 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 16. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 16
+- **SHA-256:** `6b5c6c9f31b3b277f533296936eae79fb5b60557f64b2953fe1000e18fc390c4`
+- **Bytes:** 89,724
+- **Current length:** 12,777 whitespace-delimited words
 
 Current governing proposition:
 
@@ -850,7 +851,7 @@ Canonical closure:
 - `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`
 - **Drive ID:** `1m5DrG9PMDsJWd8qNy3W3m8RSBSGsuGd8`
 - **Drive URL:** ../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md
-- **Closed specialist corpus:** 11/11 architecture-defined artifacts, 138,820 current whitespace-delimited words.
+- **Closed specialist corpus:** 11/11 architecture-defined artifacts, 142,570 current whitespace-delimited words.
 
 Phase 3 establishes:
 
@@ -870,10 +871,10 @@ Canonical artifact:
 - **Drive ID:** `10CPoAoLbaC5RSPquqzPRW-6cAhu2BANc`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/01_NARRATIVE_ARCHITECTURE_CHRONOLOGY_PERSPECTIVE_AND_RECONTEXTUALIZATION.md
 - **Canonical home:** `03 V2 Specialist Syntheses/02 Systems Institutions and Themes`
-- **Current revision** [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 01. Previous revision [AV-2026-12-21E](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E13-E14_DIRECT_AV_CHECKPOINT.md) for Document 01
-- **SHA-256:** `1a9eeccb6316cd6e35db96d00f8b64d451d0fa5b5dda566ed02e372ee12d0c14`
-- **Bytes:** 80,868
-- **Current length:** 11,696 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 01. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 01
+- **SHA-256:** `23203aba2ec9458d0e3245c9590754e342eff427bbd9bdb4c2919a4481d8bc31`
+- **Bytes:** 82,102
+- **Current length:** 11,885 whitespace-delimited words
 
 Current governing proposition:
 
@@ -909,10 +910,10 @@ Canonical artifact:
 - **Drive ID:** `1nEbI2j-HR2Qw_Abk-qUlKQc0QKauy-LD`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/02_TRUST_FEAR_POWER_AND_SOCIAL_ONTOLOGY.md
 - **Canonical home:** `03 V2 Specialist Syntheses/02 Systems Institutions and Themes`
-- **Current revision** [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 02. Previous revision [AV-2026-12-21E](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E13-E14_DIRECT_AV_CHECKPOINT.md) for Document 02
-- **SHA-256:** `9b7843fafa143db49df91c2fe5e7be371c413c0f07c399ed90b81ed12d6e86ff`
-- **Bytes:** 88,212
-- **Current length:** 12,561 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 02. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 02
+- **SHA-256:** `df088dbe83f2a165bd34d3776369f8f5535457f377f6f88c7c1008f6e4f3a393`
+- **Bytes:** 89,896
+- **Current length:** 12,824 whitespace-delimited words
 
 Current governing proposition:
 
@@ -951,10 +952,10 @@ Canonical artifact:
 - **Drive ID:** `1tDQxOpFuIf8sJsm0lZ1Xtmt2H2FFTum2`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/03_HEROISM_POWER_LEGITIMACY_DIGNITY_AND_COERCION.md
 - **Canonical home:** `03 V2 Specialist Syntheses/02 Systems Institutions and Themes`
-- **Current revision** [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 03. Previous revision [AV-2026-12-21E](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E13-E14_DIRECT_AV_CHECKPOINT.md) for Document 03
-- **SHA-256:** `f5a1240debc99e7d13e60abebd7180b7c7a95e0a2719114460f8b10853c10bba`
-- **Bytes:** 81,159
-- **Current length:** 11,452 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 03. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 03
+- **SHA-256:** `833d2080a5016188c06f9859ed65b2978e479703c4029c8daa67e42d3a779a2a`
+- **Bytes:** 82,042
+- **Current length:** 11,617 whitespace-delimited words
 
 Current governing proposition:
 
@@ -992,10 +993,10 @@ Canonical artifact:
 - **Drive ID:** `1Ds_krUlv9m8YIegWq49E3sPwyQmGxjbB`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/04_AGENCIES_COMMISSION_RANKINGS_MEDIA_RESEARCH_AND_POLITICAL_ECONOMY.md
 - **Canonical home:** `03 V2 Specialist Syntheses/02 Systems Institutions and Themes`
-- **Current revision** [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 04. Previous revision [AV-2026-12-21E](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E13-E14_DIRECT_AV_CHECKPOINT.md) for Document 04
-- **SHA-256:** `955e04ca37b35ef7e68035d0080c55b96c0df35c4177a63ff5456cdc1a9cb123`
-- **Bytes:** 89,292
-- **Current length:** 12,280 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 04. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 04
+- **SHA-256:** `2024f536352237bc72d7f7716396e7150f353979aa3d208144e5a3ce734f58f0`
+- **Bytes:** 91,678
+- **Current length:** 12,658 whitespace-delimited words
 
 Current governing proposition:
 
@@ -1034,10 +1035,10 @@ Canonical artifact:
 - **Drive ID:** `1A2UikzlVkxNXsqu1H9Z3NweneZq50nLB`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/05_PUBLIC_NARRATIVE_BRANDING_CELEBRITY_MYTH_AND_COLLECTIVE_BELIEF.md
 - **Canonical home:** `03 V2 Specialist Syntheses/02 Systems Institutions and Themes`
-- **Current revision** [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 05. Previous revision [AV-2026-12-21E](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E13-E14_DIRECT_AV_CHECKPOINT.md) for Document 05
-- **SHA-256:** `0e81c57648990da8575650abb777f586e6322a7d4d94292724d65390098f0f1c`
-- **Bytes:** 72,347
-- **Current length:** 10,283 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 05. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 05
+- **SHA-256:** `e4e98a176b53a23ff8ff2f92a16adf7280b2ef16fef9a55454c6babe53f8eb5f`
+- **Bytes:** 73,930
+- **Current length:** 10,533 whitespace-delimited words
 
 Current governing proposition:
 
@@ -1075,7 +1076,7 @@ Canonical closure artifact:
 - `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md`
 - **Drive ID:** `1GwhBN5PBKPO1gZZgKWLhH0yPkb4hP6wC`
 - **Drive URL:** ../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md
-- **Closed system/thematic corpus:** 5/5 architecture-defined artifacts, 58,272 current whitespace-delimited words.
+- **Closed system/thematic corpus:** 5/5 architecture-defined artifacts, 59,517 current whitespace-delimited words.
 
 Phase 4 establishes:
 
@@ -1097,10 +1098,10 @@ Canonical artifact:
 - **Drive ID:** `13z_uNfrjV7GBcO6XaZ5ivn01fdjC6jA7`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md
 - **Canonical home:** `03 V2 Specialist Syntheses/03 Language Audio and Visual Form`
-- **Current revision** [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 17. Previous revision [AV-2026-12-21E](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E13-E14_DIRECT_AV_CHECKPOINT.md) for Document 17
-- **SHA-256:** `61a3f2d20ed8966d0b1e6c6407c36d8c92a057e0fecbca9c614174721ec28939`
-- **Bytes:** 100,521
-- **Current length:** 14,274 whitespace-delimited words
+- **Current revision** [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 17. Previous revision [AV-2026-12-27F](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md) for Document 17
+- **SHA-256:** `61b5abd1c23e0659d4b4eec39995533af02f49e41f441dd18695023acc677d59`
+- **Bytes:** 106,525
+- **Current length:** 15,173 whitespace-delimited words
 - **Claim routing:** 108 resolved `P2-CR-*` keys
 
 Current governing proposition:
@@ -1133,12 +1134,12 @@ Original completion checkpoint (archival):
 
 ### Naming/localization crosswalk — Phase-5 pass complete, not frozen
 
-`TBHX_NAME_LOCALIZATION_CROSSWALK.md` was updated in place to **v2.6**.
+`TBHX_NAME_LOCALIZATION_CROSSWALK.md` was updated in place to **v2.7**.
 
 - **Drive ID:** `1XU_L2r5wsDW9g-lWboaFlw3GvgbKmzb5`
 - **Status:** `active_provisional`
-- **Rows:** 77
-- **SHA-256:** `bfc884bb1267e277d03f7c05b34a61bf9432e3419e13daf26285ea81e78bf31c`
+- **Rows:** 78
+- **SHA-256:** `2ea190e14c4c613f6f8fe141604d7a35534128791e2a6c285d269730ca241662`
 
 The Phase-5 pass preserves all row-level identity separations while formalizing four Japanese-reference functions: semantic completion, interpretive sharpening, independent localization, and source flattening/shift. Japanese remains a secondary semantic/timing witness, not Mandarin lexical authority. Phase 7 must still perform the second claim-to-source/locator audit; Phase 9 alone may freeze the crosswalk as archival `canonical` authority.
 
@@ -1239,7 +1240,16 @@ The [AV-2026-12-27F receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E
 - Distinguish the coat, fight, book, friend's embrace and the phone with Queen's name. Correct the *Because of you* writing credit. Keep the notebook placement stronger than the fight comparison.
 - Vortex describes the limit on what people will grant. A-Sheng answers the later argument from memory with one about self-belief. The direct attack has no sustained success against Big Johnny. No test of his composition. Two voices in the lesson that helps the boy where the champion failed.
 - Probable Liu Zhen at the end of E14 and high confidence for the masked report in E16. Compare the two faces at E18 W978.458, the returning experiment and Micky's address. High visual confidence in Shang De as observer at different apparatus. No settled control, percentage increase, complete chain of command or identified sender of the warning.
-- Continue with E19–24, including `E24-D01/D02/D04`. Keep credits-coda evidence separate and leave the earlier coin finding undisturbed. No phase advance.
+
+### Direct review of E19–20 · 2026-12-27
+
+The [AV-2026-12-27G receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) gives the eleven channel decisions in [R30 and the tests in R1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) under `TBHX-AV-E19-001`. Read the two earlier motion audits with these corrections. See Part I §12 and form §2H. Revised 01–13 and 15–17. Sixteen packets, 145 keys and 78 provisional name entries. NM-078 adds Yan Feng, the man Micky most likely credits with creating Zero.
+
+- Keep the direction of the kitchen lesson, the danger of a second use of the blade, the son's intervention and the father's grip on him behind Wang Yi. One visible placement of flowers, by Luo Li. The other bouquet has no visible giver.
+- Distinguish the official asking for research on regulating Trust Value, the proposal to allocate blame to MG, the history told to Shang De and Yan Mo's promise to Zero. The visitor after the credits is Liang Long. Withdraw this scene as evidence for an alliance with Spotlight.
+- Separate the reduction claimed by Luo Li from cancellation. Queen's exposure and Qīng's search overlap. The injured man's explanation invokes an earlier gift. No secure healing.
+- Correct promotion to the sight of nine with a downward marker. The office cannot date Lin's succession. The crack associated with X can be compared to E11. The earlier clack at the stand is a different sound. Retain the year-end basis for the title during the suspension of the twentieth tournament.
+- 141 of 171 channel questions have decisions within their stated scope. Continue with E21–24, including `E24-D01/D02/D04`. Retain the earlier donor resolution, the separate coda classification and all protected limits. Phase 5 remains at 1/4.
 
 ## 15. Protected full-series questions
 
@@ -1269,7 +1279,7 @@ For current analysis:
 6. for public narrative, branding, celebrity, myth, collective belief, testimony, privacy, or public memory, read `05_PUBLIC_NARRATIVE_BRANDING_CELEBRITY_MYTH_AND_COLLECTIVE_BELIEF.md`;
 7. for Mandarin identity grammar, lexical/discourse voice, address, naming, register, translation discipline, or Japanese-reference comparison, read `17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md`;
 8. for hypothetical or novel-situation reconstruction of character behavior, personality, likely decision-making, and speech, read `TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md` for how models are built and bounded; after Phase-5 completion, read `20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md`, then escalate to Documents 17–19 and direct audiovisual evidence when acoustic/gesture/timing precision matters, and to the relevant Phase-3 specialist for literary authority;
-9. for identity resolution across Mandarin, canonical V2 forms, official English, and Japanese surfaces, use `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.6;
+9. for identity resolution across Mandarin, canonical V2 forms, official English, and Japanese surfaces, use `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.7;
 10. for cross-arc relationship, alliance, mentorship, testimony, or recognition questions, read `16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md`;
 11. use `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md` and `TBHX_V2_PHASE5_17_LANGUAGE_VOICE_NAMING_CHECKPOINT.md` to verify the current transition state;
 12. use `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md` Part I to identify current claim wording and topical home;

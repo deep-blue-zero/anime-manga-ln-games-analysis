@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 7
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E19 motion/video evidence and E20-E24 convergence evidence where relevant; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E19 motion/video evidence and E20-E24 convergence evidence where relevant; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, and E19–20 in TBHX-AV-E19-001 R1–30
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH03
@@ -55,12 +55,13 @@ primary_episode_artifacts:
 supporting_episode_artifacts:
 - TBHX_V2_E21_DEEP_READING.md
 - TBHX_V2_E24_DEEP_READING.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-21
-revision: AV-2026-12-21A
+last_updated: 2026-12-27
+revision: AV-2026-12-27G
 ---
 
 # Yang Cheng, E-Soul, Pomelo, and Inherited Heroism
@@ -139,7 +140,7 @@ E07 then makes that legitimacy dangerous. Shang Chao's death turns grief into vo
 
 The succession is therefore neither free in a vacuum nor puppeteered from outside. It is **engineered agency**.
 
-The later E19–E20 material supplies the final complication. This reading depends on identifying the E19 bearer as Yang, a strong inference from design, cast and affiliation tested in §22. Yang's E-Soul is no longer the excluded claimant fighting a closed system. He is an institutional actor operating inside classified violence. He attacks Ghostblade and the Johnny family and states that Ghostblade's death would remove a ranking rival. Then he becomes rank nine.
+The later E19–E20 material supplies the final complication. This reading depends on identifying the E19 bearer as Yang, a strong inference from design, cast and affiliation tested in §22. Yang's E-Soul is no longer the excluded claimant fighting a closed system. He is an institutional actor operating inside classified violence. He attacks Ghostblade and the Johnny family and states that Ghostblade's death would remove a ranking rival. E20 shows him at nine, with a downward marker.
 
 The mature E-Soul thesis is thus:
 
@@ -673,6 +674,8 @@ E-Soul says Ghostblade's death will remove one ranking rival.
 
 The exchange makes the direction of the suggestion unusually clear. Yan has been talking about the end of a working relationship. The reply proposes putting Ghostblade in the grave with the others. The mask gives way to Yan’s face while the lighter voice adds a reason (E19 W1277–1283). The extra beat gives the man in the mask room to volunteer something. It need not be his only reason or even the one that matters most to him.
 
+The helmet tips. After a pause Yang quietly points out that Ghostblade's death would leave him one fewer opponent. The breathing room that Yan Mo leaves him is important. The older man's suspicion concerns a different event, Ghostblade's unusual volunteering. Attributing both calculations to Yan would lose Yang's contribution to this exchange. No audible ratification of the proposal follows (W1252–1284, [R8](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
+
 The line does not prove ranking ambition is his only motive. It establishes that career advantage is sufficiently real to be spoken as a benefit of covert death.
 
 That marks an extraordinary reversal from the veteran's E07 declaration:
@@ -703,14 +706,9 @@ Ghostblade is an assassin whose career was built on accepting target stories. He
 
 E-Soul is a publicly celebrated hero whose role was built around trust and protective symbolism. He now performs the cleanup violence.
 
-The motion audit makes the contrast bodily:
+The direction of the first rush is much less clear than the roles of the two men might suggest. Wang Yi had a blade up behind Little Johnny earlier. In the blast the father comes off the floor. Yang turns to pursue him. Big Johnny crosses and is caught in electrical restraint. Later his father gets an axe to Wang Yi. When Yang gets through, Wang Yi moves back between him and the pair. Behind that human shield Little Johnny holds his son (E19 W1098–1101, W1174–1207, W1304–1337, R6–9).
 
-- Ghostblade extracts Little Johnny from attack paths;
-- holds a defensive line;
-- shields Big Johnny with his own body;
-- refuses to return to Yan Mo's side.
-
-E-Soul applies forward electrical pressure against them.
+Even a man capable of acting in the interest of a rank has other problems to solve. At E20 W1049–1071 Yang first tumbles, then rushes past Nice and ends up under enormous jaws. There may be an intervention on Nice's behalf. The flash hides their possible contact. A rush at the giant is quite sufficient to explain the path. Leave the rescue open (R22).
 
 The series is not saying “assassins are secretly heroes and heroes are secretly villains.” It is demonstrating that **office labels do not remove the need to evaluate present conduct**.
 
@@ -720,29 +718,11 @@ Heroism remains an activity before it is a permanent moral caste.
 
 ## 21. E20: rank nine and the failure of public moral accounting
 
-E20 makes the institutional irony explicit.
+Ghostblade survives, seriously hurt. The news announces his withdrawal from MG. The opponent whose absence would have benefited Yang is inconveniently still alive.
 
-Ghostblade rejects covert murder, suffers severe injury, and exits MG.
+At W1399.500 Yang is doing push-ups, both hands on the ground. There is sweat. The display supplies the annual rank, nine, beside `E-SOUL` and **a downward triangle**. His training can be hard, his title secure enough to make the ten, and his comparative position quite possibly worse. The display supplies no prior number or explanation of the change. Read R24–25 in correction of the advancement inferred from E20 §26.
 
-E-Soul participates in the attempt, survives, and appears at:
-
-`9. E-SOUL RANKING`
-
-The ranking system has not necessarily “rewarded murder” knowingly. That is precisely the problem. Public legitimacy is operating on incomplete information.
-
-The public sees:
-
-- a surviving hero;
-- demonstrated strength;
-- an established role;
-- rank advancement.
-
-The audience of the series knows:
-
-- classified assassination;
-- willingness to eliminate Ghostblade and the Johnny family;
-- hidden faction strategy;
-- explicit ranking benefit.
+A spectator with this information could quite reasonably congratulate him on maintaining his place among the best. It takes the car conversation to know that he has contemplated a remarkably different way of improving that place. The failure of the number is its silence on that difference. There is no evidence of a reward for the attack.
 
 This establishes a distinction the specialist must preserve:
 
@@ -939,7 +919,7 @@ It is also possible to hear an offer over the sight of someone else wearing a he
 
 ### 28.6 E19 darkness versus public rank card
 
-The covert ship chamber removes public witnesses. E20's rank-nine image restores a clean public surface. The formal cut between hidden violence and visible legitimacy is itself an argument about institutional memory.
+In the ship an electrical attack makes other bodies struggle. On the ranking card the working body is Yang's own. Part of the plausibility of the clean public image comes from the visible effort of training (E20 W1399–1404, R25).
 
 ---
 
@@ -1143,7 +1123,7 @@ For future evidence backfill, use the following canonical routes rather than thi
 
 - E-Soul versus Ghostblade continuation — `TBHX_V2_E20_DEEP_READING.md`, §17;
 - E-Soul rank-nine public aftermath — §26;
-- institutional juxtaposition between Ghostblade exit and E-Soul advancement — §§17, 26.
+- separation of Ghostblade's exit and E-Soul's continued top-ten place, R24–25. The arrow points down.
 
 ### E24
 
@@ -1190,7 +1170,7 @@ Then E19 asks the harder question:
 
 The answer is that authenticity is not a vaccine against capture.
 
-The same hero who once acted before reward can later act in secrecy for an institution. The same identity once justified as a covenant of public Trust can be used where the public cannot see. The same ranking system that once excluded Yang for zero Trust can later elevate him while hiding conduct that would matter to the people supplying that Trust.
+The same hero who once acted before reward can later act in secrecy for an institution. The same identity once justified as a covenant of public Trust can be used where the public cannot see. The same ranking system that once excluded Yang for zero Trust can still place him among the top ten without reporting conduct that would matter to the people supplying that Trust.
 
 This does not make Yang's earlier story a lie. It makes it a history.
 

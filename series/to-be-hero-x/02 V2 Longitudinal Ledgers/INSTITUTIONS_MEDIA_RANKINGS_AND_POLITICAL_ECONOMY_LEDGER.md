@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-27
-revision: AV-2026-12-27F
+revision: AV-2026-12-27G
 ---
 
 # Institutions, Media, Rankings, and Political Economy Ledger
@@ -961,6 +961,15 @@ Use [G1–23](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 - **Research and protection.** A-Sheng is asked to investigate. He fears what other people might do to the living creature. He can hide him. Vortex can stop debris above the village, propose to take Big Johnny to the Commission for research and fail to take him. Little Johnny can still treat the experience as a way into public employment. Compare the warning, press response, invitation, game and contract work (J1–3, J5–6, J8–13). Retain the distinction between a legitimate safety problem and a right of custody.
 - **Who profits?** Approval to survey follows claims of suppression and an official's question about powers. The list of Little Johnny and Ghostblade on a tablet is evidence about assignment, limited by the lock. Micky's call to an official invokes a past investigation and hearsay about missing results. Distinguish his acknowledgment of an opportunity from Liu Zhen’s account of the conflict and from the consent Micky later needs from Liu. No guarantee that Queen knows the plan when she asks where they might go (J12–14, J16).
 - **PE-E16-01–03.** High retrospective confidence in Liu as the masked reporter. Probable at the end of E14. The man on the phone, the yellow glove by a falling readout, the workers he later credits and the unknown party hearing the report are different evidential problems. No recorded completion of the further trials. The claim for the stability of Fear Value is Liu's. J15 supports Shang De as observer at a different apparatus. Even a confirmed completion percentage would not say who operates it, who invested, what is being made or what relation this has to the research over which the men joke (G14, J15).
+
+### AV-2026-12-27G · Making MG answer for an escort's failure
+
+For current use of the E19 and E20 entries see [R4–9, R12, R14–20 and R24–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md).
+
+- **MG.** No audible reply to the call about the earlier night. Yan Mo's account of a controlled creature sits beside two portraits marked for killing. An accident may be arranged. Who will clean up remains implicit. Yang proposes the additional death and sees a competitive benefit. The man he wants removed survives and announces departure from MG. Further retirement remains a question.
+- **Commission.** The room asks for suppression research on Trust Value in addition to the work on Fear Value. An average, no fixed figure, an additional purpose. The request supplies no order for a massacre.
+- **Corporate rivals.** Micky makes the failure of Ghostblade's mission the premise of a possible double gain. The other companies' power over media could help put responsibility on MG. Shang De disputes the ease of that last step. Keep **monetization** as a hypothesis, the plan as talk and the killing of researchers as an event. Neither the masked faces nor the view of the chambers supplies a complete command chain.
+- **Aftermath.** The magazine and toy can circulate a giant as a threat to be fought or a desirable possession. The E-Soul display carries nine and a downward marker. The spoken title defence is X's on year-end standing. Keep the later E24 report of a tenth-ranked E-Soul separate. At E20 W1475–1480 Yan Mo's visitor is Liang Long. Withdraw this ending as evidence of collaboration with Spotlight. The grievance about a place in the ten belongs to the continuation in E21.
 
 ### Current source qualifications — E18 research display and E24 public ranking account
 
