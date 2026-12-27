@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 9
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E20 motion audit; targeted AV evidence through the QR review of TBHX-AV-E11-001 and TBHX-AV-E11-002, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E20 motion audit; targeted AV evidence through the QR review of TBHX-AV-E11-001 and TBHX-AV-E11-002, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH05
@@ -68,6 +68,8 @@ governing_artifacts:
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 - TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
 - V1_TO_V2_REVISION_LEDGER.md
 primary_episode_artifacts:
@@ -84,8 +86,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-27
+revision: AV-2026-12-27F
 ---
 
 # Queen: Order, Governance, Solitude, and Reform
@@ -903,6 +905,8 @@ In Year 39 it is Qīng’s turn to have to wait. She wants to know what that oth
 
 Queen wants to return to assignments and public visibility. Ken relays a summons. We hear about an arranged vacation from Qīng in the car (W1278–1313, QR11).
 
+It matters which side of the door Queen is on when that outing becomes a proposal. She enters an office where Micky and Liu Zhen have been discussing an experiment. Micky, whom she calls `米基叔叔` (“Uncle Micky”), has just credited her father with progress in its first stage. Liu Zhen has credited the staff. His earlier involvement looks much more extensive in the superimposition of his face and the mask (E16 W428–489, E18 W977–1011, [G14](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J15–16](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md)). Nothing here says his daughter heard them.
+
 The arrangement can be read as:
 
 - reasonable medical and psychological recovery;
@@ -916,11 +920,13 @@ The series repeatedly refuses the assumption that care and control occupy separa
 
 DOS can sincerely protect Queen and manage her as an asset at the same time.
 
+Watch her father when Micky invokes a discussion between the two men. The startled intake comes **before** the location by the ruins. Queen wants to know where they would go. Micky leaves it up to her father in front of her (E18 W1241–1289). Liu could have discussed this and still be taken aback by what Micky has just made of that discussion. Neither father nor daughter has yet said yes.
+
 The correct governance question is therefore not “was the vacation benevolent or manipulative?” It is:
 
 > **What standing does Queen possess to know the plan, contest it, revise it, and refuse the institutional use attached to it?**
 
-E19 later preserves her agency within the arrangement. She chooses recuperation, calls Qīng, and turns a potentially solitary placement into shared travel. Institutional positioning does not eliminate personal action.
+Queen makes a social decision of her own. Even before E19's presentation of her side of the call, Qīng's phone names the caller `女王前辈` (“Queen”, marked as a senior, E16 W1353.833, G21). The suggestion to include Little Johnny comes from Qīng. Keep the cut to Luo Li and Nuonuo separate.
 
 But agency inside a designed field is not the same as full control over the field.
 
@@ -962,7 +968,7 @@ This distinction should govern how Queen understands her own political significa
 
 ## 28. E19: positioned by institutions, still capable of choosing relation
 
-E19 begins Queen’s later movement with a strategically arranged vacation near the ruins crisis. A reductive reading would make her only another piece in Micky and Liu Zhen’s plan.
+E19 begins Queen’s later movement with a strategically arranged vacation near the ruins crisis. A reductive reading would make her only another piece in Micky's proposed trip.
 
 The episode resists that reduction.
 

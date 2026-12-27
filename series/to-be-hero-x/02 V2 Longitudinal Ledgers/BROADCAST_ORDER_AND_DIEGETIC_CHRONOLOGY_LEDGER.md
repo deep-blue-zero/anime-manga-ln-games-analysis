@@ -4,8 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-27
+revision: AV-2026-12-27F
 ---
 
 # Broadcast Order and Diegetic Chronology Ledger
@@ -945,6 +945,15 @@ For CH-E13-01 and the following two local sequences use [RL1–29](../04%20V2%20
 - E13 W1322–1382, E14 W34–84, W182–235. The call plays again from the far end and in a new arrangement around the women. Compare the lobby blast. The relative durations and positions of sound matches rule out transplanting the first edit to the second. No general synchronization by phone counter (RL10–11).
 - E14 sequence 4–10. Project Zero begun last year by report. Retain the inference of approximately Year 38. Pressure to control movement and speech precedes discovery of the leak. Ghostblade appears before Luo Tong's second report. The interior is empty where Shindig lay. No picture of departure. W1368.250–.292 and W1375.167–.208 switch petitions. Withdraw a proven simultaneous assignment. The survey gets approval. Luo Tong declares his intention to depart. Another instruction reaches the masked exchange, no content or location specified. Keep preview outside narrative even where it already appears by W1469 (RL14, 24–28).
 
+### Four stories told twice · AV-2026-12-27F
+
+Current corrections for E15–18 including CH-E18-01. Use [G1–23](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J1–19](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md).
+
+- **Killing and discovery.** E15 W90.917 and W93.583. Union Year 22, mission 175 names A-Sheng. W328.833–330.667 adds `泄密者` (“person who divulged a secret”). Withdraw *anonymous* in the earlier E17 chronology. E17 opens on the wreck before going back to the family story. Date the city card and the separate report on MG's dispatch to Year 18 (J1, J14). Three years since a meeting need not measure the stay in the country. The growth sequence cannot tie the move to the last meeting. Leave the exact date of retirement open. Little Johnny finds the body. He misses the killing. His discovery returns in a changed order in E18 (J5–8, J17).
+- **Marriage and separation.** E15 W489–493 dates the room with Zhang Lan. A return to the rescue, 176 days to marriage, the fallen phone showing Saturday August 22 and the discussion of a present at eighteen have different evidential limits. No exact birth year for Nuonuo. Distinguish what each side of a call makes audible, the separate interruption by work, the escort offer and the version which skips it (G6–12).
+- **Expedition.** Year 39 at E16 W37–41. On the drive the music, the introduction of a son and the later selections recur in E18 at different displacements. At camp the answer to the accusations and Luo Li's envy get two presentations each. Wang Yi's account of March 17, May 21 and June 18 supplies no absolute year. Correct the unidentified call in the E16 chronology. Qīng has `女王前辈` (“Queen”, marked as a senior) on her screen, W1353.833. The question after Little Johnny at camp is in another exchange. Destination still uncertain at the cut (G13–17, G20–22, J13, J16–17).
+- **Family and career.** E17 into E18. Repeated encounter with Vortex, brief warning, the bulletin. Residents place the incident at about 18:20. A phone probably reads 19:08 on July 13. No year or secure elapsed time from the two displays. Hospital confrontation, **seventeen years later** at W464.667, game in the room, return to earlier news of Vortex's death. Use Year 23 for that reported disaster. Preserve the two edits of Micky's call. The longer account gives no secure alignment between individual words and Luo Tong’s departure (J8–14).
+
 Phase 2 therefore preserves two distinct maps:
 
 1. **broadcast revelation order** — how the viewer learned the world;
@@ -961,18 +970,18 @@ Where absolute dates remain unsupported, this section deliberately uses relative
 | Union Year 2 | First ranking tournament (E24 W1057). The announcer gives the biennial rule. |
 | Union Year 8 | DOS founding (E24 W1067). |
 | Union Year 16 | Glimmer Lab is already operating as a major multi-field research institution. |
-| Union Year 18 | E17 explicitly displays `联合18年 / YEAR18 AFTER COMMISSION` over the city/Hero Tower establishing shot; the card anchors that framing. |
-| Union Year 19 | Establishment of agencies and rise of FOMO in the presentation (E24 W1076–1088). DOS already exists. No general date of first incorporation follows. |
+| Union Year 18 | E17 explicitly displays `联合18年` (“Union Year 18”, *YEAR18 AFTER COMMISSION* on screen) over the city and Hero Tower. The card anchors that framing (W213.958). Compare Micky on the dispatch of the investigator (E18 W916–935). |
+| Union Year 19 | Wang Yi dates the appearance of the FOMO app (E15 W203.750–206.792, G3). Establishment of agencies and rise of FOMO in the presentation (E24 W1076–1088). DOS already exists. No general date of first incorporation follows. |
 | Union Year 20 | Wang Yi leaves the crowded family setting and adopts Ghostblade / `默杀` after MG recruitment. |
-| Union Year 22 | A-Sheng (阿生, NM-060) is Ghostblade's 175th completed mission; Ghostblade kills him. |
-| Union Year 23 | The crash is reported for that morning at 9:26 (E08 W50.750–57.500). The investigation is open. See also E10 W398.875. |
+| Union Year 22 | Ghostblade identifies the killing of A-Sheng (阿生, NM-060) as his 175th completed mission. A charge of disclosure already accompanies the assignment (G1, G5). |
+| Union Year 23 | The crash is reported for that morning at 9:26 (E08 W50.750–57.500). The investigation is open. See also E10 W398.875 and E18 W571–575 (J12). The room with Wang Yi and Zhang Lan is dated to the same year (G6). |
 | Union Year 26 | Liu Yuwei/Queen is attempting university entrance. |
 | Union Year 28 | Liu Yuwei graduates at fourteen. Queen's speech marks 28 years since the Downfall. Chinese upper captions already give the count in E08 W844.5 and the pledge W885.75, before E11 W315.75 and W357.5. E13 W172.75 sets the count against Year 28 in child Luo Li's story. |
 | Union Year 34 | FOMO and agencies are well established. News covers Shang De leaving MG to start Treeman and Yan Mo leaving FOMO for MG. Giving up shareholder status is reported, terms of divestment unknown (E11 W973–1057). E03 W231–233 and W292.5 place Firm Man's rescue and signing with Treeman in this year. The résumé gives District 27, the bulletin on what looks like that rescue gives 41 (E11 W1066.5–1073). His origin and fire service are in 29. |
 | Union Year 36 | The radio reports that Lucky Cyan’s coming first concert in District 20 has sold out (E09 W1088, W1129.500–1131). Firm Man monument and Shang De on the platform, E03 W362. A post about Queen’s preparation dates her loss in the eighteenth final to this year (E12 W67.500, QR6). Shared year alone cannot order these events. |
 | Union Year 38 | Queen returns (`联合38年 女王复出`, E12 W572.750, CY7). The nineteenth eve carries the same year (QR8). |
 | Approx. Union Year 38 | Project Zero begins “last year” relative to the Year-39 Luo Li/Glimmer sequence. This is a strong inference, not a printed year. |
-| Union Year 39 | Luo Li is sixteen; later Queen recovery/vacation material is also explicitly anchored to Year 39. |
+| Union Year 39 | Luo Li is sixteen. E16 W37–41 opens the expedition in this year (G13). The later Queen recovery/vacation material is also explicitly anchored to Year 39. |
 | Union Year 41 | Smile clipping E24 W93.917–94 (corresponding DB frames at 50.968–51.009 s). Likely also the context of the eve report. |
 
 Post-freeze source qualification (2026-10-25; [SUB-03](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-03)): the supplied E17 1fps window places the printed Year-18 city card at **nominal WEB 00:03:34** (window-local PTS 89 seconds). This recovers the actual card after the earlier failed 03:45/03:05 locators. The source position is a derivative mapping, not a new native-frame onset or a DB Blu-ray offset. The card alone does not date A-Sheng's retirement, the alien discovery, Nuonuo's birth or every adjacent/intercut event. E18 separately reports MG's Year-18 dispatch of A-Sheng to investigate the crash. The earlier near-Year19 estimate depends on the later three-year Vortex interval and cannot jointly date mission, alien recovery and retirement; the exact discovery-to-retirement interval remains open.
@@ -1049,8 +1058,8 @@ This is the order of the account. QR2 does not synchronize the three successes o
 → `DJ Shindig returns / Fear experimentation`
 → `Ghostblade/Nuonuo perspective overlaps the same Glimmer crisis`
 → `secret spacecraft survey`
+→ `the escort assignment and Little Johnny on the expedition with his son (E15–16, E18)`
 → `Shindig Fear experiment collides with expedition`
-→ `the Johnnies join the crisis roughly seventeen years after the family period`
 → `ruins/research-team crisis`
 → `Original Nice, Luo Li, Big Johnny and Fear-network material converge`.
 
