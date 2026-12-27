@@ -5,14 +5,14 @@ artifact_type: longitudinal_ledger
 series: "Shuukura / 週に一度クラスメイトを買う話"
 series_id: shuukura
 generation: SHUUKURA_V2
-version: "1.63"
+version: "1.64"
 status: active_provisional
 scope: "Current logical character-ledger continuation; full master through E0032 retained"
-source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0039 through complete accepted introduction, with method 0.3 from E0037. E0040 next after publication clearance. V1 and later releases excluded."
+source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0040 through complete accepted introduction, with method 0.3 from E0037. E0041 next after publication clearance. V1 and later releases excluded."
 canonical_home: series/shuukura/04 Longitudinal Ledgers/SHUUKURA_CHARACTER_STATE_AND_READINESS_LEDGER_CONTINUATION_01.md
 created: "2026-11-01"
 planning_date: "2026-10-16"
-review_status: E0039_OPERATIVE_ONLY_WITH_ACCEPTED_WHOLE_INTRODUCTION
+review_status: E0040_OPERATIVE_ONLY_WITH_ACCEPTED_WHOLE_INTRODUCTION
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -22,6 +22,14 @@ do_not_use_as_literary_evidence: true
 # Character state and reconstruction readiness — continuation01
 
 This physical part continues the same logical character ledger. The [master through E0032](SHUUKURA_CHARACTER_STATE_AND_READINESS_LEDGER.md) preserves every prior analytical row, source/actor/recipient clock, later novel/supplement projection and readiness/model history. This continuation owns the subsequent logical revision, joint totals and current projection routing through the complete introducing transaction. Physical continuation creates no fifth ledger, source lane, identity, evidence or copied-row version. Component acceptance alone does not certify whole introduction or publication.
+
+## E0040 cumulative revision 1.64
+
+Sendai’s own account and Miyagi through Sendai advance to E0040. The converse channels stay at E0037. All five portrait duties remain. See [the E0040 entries](#e0040-who-needs-an-answer).
+
+The [E0040 transaction](../08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0040_TRANSACTION_AUDIT.md) binds all four decisions. Across eleven parts the first cells identify 317 claims with 1,296 distinct versions in 1,803 rows, 2,408 propositions with 3,078 versions in as many rows and 211 rules with 556 distinct version pairs in 575 rows including 19 inherited repeats. Cross-references create no versions. Earlier totals and instructions remain at their own dates.
+
+## Preserved E0039 and earlier transaction history
 
 ## E0039 cumulative revision 1.63
 
@@ -522,3 +530,39 @@ The [episode account](../03%20Web%20and%20Supplemental%20Readings/SHUUKURA_V2_KA
 Under initiation §5.5.1 both central portraits remain QUALIFIED_PENDING. Test Sendai’s distinction between choosing, falling into a routine and singling out a person (W38–59, 77–88, 173–176). How does the cost of asking change between E0019 W134–159 and W128–146 here? For Miyagi compare the ordinary refusal, insistence on authority, report of pain and attempt to elicit a limit (W11–23, 72–75, 108–112, 148–171) with her private treatment of requests and orders in E0036. The earlier first-person account cannot specify her present purpose.
 
 The [preceding assessment](#character-eligibility-at-e0038) retains Maika, Ami and Umina. An imagined other requester provides no separate subject evidence here. No new candidate or modeled domain. The full eligibility review, monograph-only questions and source checks remain due at G4.
+
+## E0040 Who needs an answer
+
+The [episode account](../03%20Web%20and%20Supplemental%20Readings/SHUUKURA_V2_KAK_JP_E0040_DEEP_READING.md) and the [comparison](../08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0040_TRANSACTION_AUDIT.md#occurrence-crosswalk) distinguish web evidence from novel context. Sendai’s account continues without a change of scene at the web break. Miyagi is present through it and remains at E0037 in her own narration. W identifies the original web paragraph.
+
+### E0040 character events
+
+| Event/version | Subject/boundary | Event/disclosure clock | State lineage | Source-bound formulation | Limits | Kind | Evidence | History |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `CHR-KAK-JP-E0040-SENDAI_HAZUKI-001` / v1 | SENDAI_HAZUKI / own account E0040 | Answering E0039 · W1–8, 10–14 | S-KAK-E0039-WITHHOLDS-EXCEPTION → S-KAK-E0040-COUNTERS | Sendai claims the awkward questions for herself, dodges one and becomes curious about the response to her own. | She decides against pressing. Her inference of a wish remains limited. | Private admission and spoken demand | OBS-E0040-001 · PROP-KAK-JP-E0040-001, PROP-KAK-JP-E0040-002 | From CHR-KAK-JP-E0039-SENDAI_HAZUKI-018 |
+| `CHR-KAK-JP-E0040-MIYAGI_SHIORI-002` / v1 | MIYAGI_SHIORI / through Sendai E0040 | Question returned · W1–8, 10–14 | M-KAK-E0039-RETURNS-THE-CHARGE → M-KAK-E0040-WITHHOLDS | Miyagi refuses to accept that she needs to say what she wants. | The apparent existence of a wish is Sendai’s inference. | Spoken refusal | OBS-E0040-001 · PROP-KAK-JP-E0040-001, PROP-KAK-JP-E0040-002 | From CHR-KAK-JP-E0039-MIYAGI_SHIORI-019 |
+| `CHR-KAK-JP-E0040-SENDAI_HAZUKI-003` / v1 | SENDAI_HAZUKI / own account E0040 | Still bound · W16–18, 20–30 | S-KAK-E0040-COUNTERS → S-KAK-E0040-OBJECTS-TO-STANDING | After a painful attempt to free herself, Sendai objects to the difficulty of standing. She thinks it possible but risky. | Her worry about falling and possible marks is unspoken here. | Action and voiced objection | OBS-E0040-001, OBS-E0040-002 · PROP-KAK-JP-E0040-003, PROP-KAK-JP-E0040-004 | After CHR-KAK-JP-E0040-SENDAI_HAZUKI-001 |
+| `CHR-KAK-JP-E0040-MIYAGI_SHIORI-004` / v1 | MIYAGI_SHIORI / through Sendai E0040 | Before standing · W20–30, 32–34 | M-KAK-E0040-WITHHOLDS → M-KAK-E0040-CHANGES-PROCEDURE | Miyagi drops the instruction to stand and comes around to undo the tie herself. | The reason for allowing release now is unspecified. The earlier demand for a better request lapses here. | Action following objection | OBS-E0040-002 · PROP-KAK-JP-E0040-004, PROP-KAK-JP-E0040-005 | After CHR-KAK-JP-E0040-MIYAGI_SHIORI-002 |
+| `CHR-KAK-JP-E0040-SENDAI_HAZUKI-005` / v1 | SENDAI_HAZUKI / own account E0040 | Floor to bed · W32–34, 36–44 | S-KAK-E0040-OBJECTS-TO-STANDING → S-KAK-E0040-FREE-MOVEMENT-RETURNS | After release she swings her arms, thinks she feels a slight improvement, gets up and sits. Later she shakes off Miyagi’s hand. | Restoration of movement and return of sensation have different markers. No medical inference. | Experience and withdrawal | OBS-E0040-002, OBS-E0040-003 · PROP-KAK-JP-E0040-005, PROP-KAK-JP-E0040-006 | After CHR-KAK-JP-E0040-SENDAI_HAZUKI-003 |
+| `CHR-KAK-JP-E0040-MIYAGI_SHIORI-006` / v1 | MIYAGI_SHIORI / through Sendai E0040 | Beside Sendai · W32–34, 36–44, 46–50, 52–54 | M-KAK-E0040-CHANGES-PROCEDURE → M-KAK-E0040-CHECKS-WRIST | Miyagi grasps before asking, looks without waiting for assent, reports no mark and later describes herself as relieved. | Checking a limit and hoping to see a mark are competing readings. The latter belongs to Sendai. | Observed initiative and self-description | OBS-E0040-002, OBS-E0040-003 · PROP-KAK-JP-E0040-005, PROP-KAK-JP-E0040-006, PROP-KAK-JP-E0040-007, PROP-KAK-JP-E0040-008 | After CHR-KAK-JP-E0040-MIYAGI_SHIORI-004 |
+| `CHR-KAK-JP-E0040-SENDAI_HAZUKI-007` / v1 | SENDAI_HAZUKI / own account E0040 | After inspection · W36–44, 46–50, 52–54 | S-KAK-E0040-FREE-MOVEMENT-RETURNS → S-KAK-E0040-DISPUTES-RELIEF | Sendai judges a tone and touch, questions intent and rejects the suggestion that she wanted a visible trace. | She can emphasize school here while refusing concealment as a general answer in E0038. | Interpretation and protest | OBS-E0040-003 · PROP-KAK-JP-E0040-006, PROP-KAK-JP-E0040-007, PROP-KAK-JP-E0040-008 | After CHR-KAK-JP-E0040-SENDAI_HAZUKI-005 |
+| `CHR-KAK-JP-E0040-MIYAGI_SHIORI-008` / v1 | MIYAGI_SHIORI / through Sendai E0040 | Before recovering the book · W52–54, 56–63, 65–70, 74–81 | M-KAK-E0040-CHECKS-WRIST → M-KAK-E0040-REFUSES-REVERSAL | Miyagi kicks Sendai, reaches for the manga, answers a hypothetical in the negative and denies enjoying the order. | Her answer covers what was asked. Payment is introduced in Sendai’s thoughts. | Speech and movement | OBS-E0040-003, OBS-E0040-004, OBS-E0040-005 · PROP-KAK-JP-E0040-008, PROP-KAK-JP-E0040-009, PROP-KAK-JP-E0040-010, PROP-KAK-JP-E0040-012 | After CHR-KAK-JP-E0040-MIYAGI_SHIORI-006 |
+| `CHR-KAK-JP-E0040-SENDAI_HAZUKI-009` / v1 | SENDAI_HAZUKI / own account E0040 | The interruption · W56–63, 65–70, 72, 74–81 | S-KAK-E0040-DISPUTES-RELIEF → S-KAK-E0040-SECURES-AN-ANSWER | Sendai seizes the book, elicits the refusal she expected and defends her view of Miyagi’s amusement privately. | Memory of an earlier tone cannot prove continuing enjoyment. She invokes her promise even as she resents the inequality. | Action and self-explanation | OBS-E0040-004, OBS-E0040-005 · PROP-KAK-JP-E0040-009, PROP-KAK-JP-E0040-010, PROP-KAK-JP-E0040-011, PROP-KAK-JP-E0040-012 | After CHR-KAK-JP-E0040-SENDAI_HAZUKI-007 |
+| `CHR-KAK-JP-E0040-MIYAGI_SHIORI-010` / v1 | MIYAGI_SHIORI / through Sendai E0040 | Room to living area · W83–92, 94–100, 106–117 | M-KAK-E0040-REFUSES-REVERSAL → M-KAK-E0040-REQUESTS-COOKING | Miyagi changes the subject, takes the book, leaves, asks for food to be made and identifies eggs. | Sendai finds her seated. Convenience could account for the request. Its motive and status within the bargain stay open. | Speech and practical exchange | OBS-E0040-006, OBS-E0040-007 · PROP-KAK-JP-E0040-013, PROP-KAK-JP-E0040-014, PROP-KAK-JP-E0040-016 | After CHR-KAK-JP-E0040-MIYAGI_SHIORI-008 |
+| `CHR-KAK-JP-E0040-SENDAI_HAZUKI-011` / v1 | SENDAI_HAZUKI / own account E0040 | Following Miyagi · W83–92, 94–100, 102–104, 106–117 | S-KAK-E0040-SECURES-AN-ANSWER → S-KAK-E0040-PROTECTS-REQUEST | Sendai minds the abrupt ending but follows. She restricts her questions for fear of losing an unexpected chance to cook. | Her certainty that the request would be withdrawn cannot be tested from her silence. | Private anticipation and practical question | OBS-E0040-006, OBS-E0040-007 · PROP-KAK-JP-E0040-013, PROP-KAK-JP-E0040-014, PROP-KAK-JP-E0040-015, PROP-KAK-JP-E0040-016 | After CHR-KAK-JP-E0040-SENDAI_HAZUKI-009 |
+| `CHR-KAK-JP-E0040-SENDAI_HAZUKI-012` / v1 | SENDAI_HAZUKI / own account E0040 | Kitchen · W106–117, 118, 120–125 | S-KAK-E0040-PROTECTS-REQUEST → S-KAK-E0040-COOKS-AND-SERVES | Sendai makes a dish with limited supplies and no special pan in sight. She chooses sweet without consulting Miyagi and likes the look despite defects. | Neither permanent taste nor perfect technical ability follows. | Deliberation and action | OBS-E0040-007, OBS-E0040-008 · PROP-KAK-JP-E0040-016, PROP-KAK-JP-E0040-017, PROP-KAK-JP-E0040-018 | After CHR-KAK-JP-E0040-SENDAI_HAZUKI-011 |
+| `CHR-KAK-JP-E0040-MIYAGI_SHIORI-013` / v1 | MIYAGI_SHIORI / through Sendai E0040 | At dinner · W127–130, 132–134, 136–137 | M-KAK-E0040-REQUESTS-COOKING → M-KAK-E0040-ALLOWS-A-REPEAT | Miyagi observes the meal courtesy and eats quietly. Asked to evaluate the food, she tells Sendai she may cook again. | No direct taste judgment or explanation of what this offer means to her. | Action and speech | OBS-E0040-009, OBS-E0040-010 · PROP-KAK-JP-E0040-019, PROP-KAK-JP-E0040-020, PROP-KAK-JP-E0040-021 | After CHR-KAK-JP-E0040-MIYAGI_SHIORI-010 |
+| `CHR-KAK-JP-E0040-SENDAI_HAZUKI-014` / v1 | SENDAI_HAZUKI / own account E0040 | At dinner · W127–130, 132–134, 136–137, 139–142, 144–146 | S-KAK-E0040-COOKS-AND-SERVES → S-KAK-E0040-RECONSIDERS-CANDOR | Sendai questions her own participation, seeks an answer about taste and rethinks what frankness might sound like. She makes her own condition sound casual and eats. | She does not commit herself. Miyagi’s reception is unknown. | Evaluation, uncertainty and controlled expression | OBS-E0040-009, OBS-E0040-010 · PROP-KAK-JP-E0040-019, PROP-KAK-JP-E0040-020, PROP-KAK-JP-E0040-021, PROP-KAK-JP-E0040-022, PROP-KAK-JP-E0040-023 | After CHR-KAK-JP-E0040-SENDAI_HAZUKI-012 |
+
+### E0040 latest evidence by channel
+
+| Subject/boundary | State/lineage | Supported basis | Evidence | Direction | Retained uncertainty |
+| --- | --- | --- | --- | --- | --- |
+| SENDAI_HAZUKI / own account E0040 | S-KAK-E0039-WITHHOLDS-EXCEPTION → S-KAK-E0040-RECONSIDERS-CANDOR | Sendai can dodge a question, adapt to a constraint, protect a chance to do something useful and revise what she takes as a candid reply. | CHR-KAK-JP-E0040-SENDAI_HAZUKI-001, CHR-KAK-JP-E0040-SENDAI_HAZUKI-003, CHR-KAK-JP-E0040-SENDAI_HAZUKI-005, CHR-KAK-JP-E0040-SENDAI_HAZUKI-007, CHR-KAK-JP-E0040-SENDAI_HAZUKI-009, CHR-KAK-JP-E0040-SENDAI_HAZUKI-011, CHR-KAK-JP-E0040-SENDAI_HAZUKI-012, CHR-KAK-JP-E0040-SENDAI_HAZUKI-014 | DIR-KAK-JP-E0040-S_TO_M-v1 | The conjecture about forgiveness and her effort to sound offhand stay private. No departure is shown. |
+| MIYAGI_SHIORI / through Sendai E0040 | M-KAK-E0039-RETURNS-THE-CHARGE → M-KAK-E0040-ALLOWS-A-REPEAT | Miyagi withholds an explanation, adjusts a practical demand, checks a wrist and solicits a meal. | CHR-KAK-JP-E0040-MIYAGI_SHIORI-002, CHR-KAK-JP-E0040-MIYAGI_SHIORI-004, CHR-KAK-JP-E0040-MIYAGI_SHIORI-006, CHR-KAK-JP-E0040-MIYAGI_SHIORI-008, CHR-KAK-JP-E0040-MIYAGI_SHIORI-010, CHR-KAK-JP-E0040-MIYAGI_SHIORI-013 | DIR-KAK-JP-E0040-M_TO_S-REPRESENTED-v1 | Her thoughts are last directly accessible in E0037. Desire for a mark and intended force of the last reply remain uncertain. |
+
+### Character eligibility at E0040
+
+Under initiation §5.5.1 both central portraits remain QUALIFIED_PENDING. For Sendai, compare the wish to see a reaction at E0012, 41–51 with the wish to protect a request here (W94–104). How far does the effort to sound casual complicate judgments made by ear (W46–50, 74–81, 139–146)? For Miyagi, compare the private decision at E0010, 167–183 and the company she missed at E0029, 39–45 with the new request and permission to repeat (W96 and W137). Where would practical convenience give the same result?
+
+The [preceding assessment](#character-eligibility-at-e0039) retains Maika, Ami and Umina. No new person or direct third-party disclosure enters here. The full portrait tests and source checks remain due at G4.
