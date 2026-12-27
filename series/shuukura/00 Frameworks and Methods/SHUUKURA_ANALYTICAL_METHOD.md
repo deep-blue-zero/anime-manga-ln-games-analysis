@@ -5,14 +5,14 @@ artifact_type: analytical_method
 series: "Shuukura / 週に一度クラスメイトを買う話"
 series_id: shuukura
 generation: SHUUKURA_V2
-version: "0.2"
+version: "0.3"
 status: active_provisional
 scope: "Prospective Japanese reading, evidence admission and interpretive revision"
-source_boundary: "Governing method for frozen inventory SHUUKURA-V2-20261017-I1; no literary findings in this artifact"
+source_boundary: "Governing method for frozen I1 and its completed BW and LN10 additions. No literary findings."
 canonical_home: series/shuukura/00 Frameworks and Methods/SHUUKURA_ANALYTICAL_METHOD.md
 created: "2026-10-17"
 planning_date: "2026-10-16"
-review_status: OWNER_ADOPTED_FOR_AUTHORIZED_V2_EXECUTION
+review_status: OWNER_APPROVED_LN_PRIMARY_WEB_COMPARISON_WITHIN_I1
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -39,7 +39,7 @@ Before a unit is admitted, verify its identity, source hash, allowed scope, open
 
 ## Atomic units and prospective freezes
 
-One LN volume is the normal atomic transaction, including its narrative interludes and internal extras in the verified spine order. Distinguish cover/front matter/illustrations, main chapters, interludes, afterword and bonus fiction as components; paratext is not narrated story fact. Within each volume read chapters, paragraphs and perspective changes in source order. Keep the first-encounter notes before writing the endpoint interpretation. A web atomic unit is one identified episode, unless the authorized run explicitly defines a bounded, ordered chapter group. A supplemental unit is one complete named story; multipart originals remain ordered under that story's ID.
+One LN volume is the normal atomic transaction, including its narrative interludes and internal extras in the verified spine order. Distinguish cover/front matter/illustrations, main chapters, interludes, afterword and bonus fiction as components; paratext is not narrated story fact. Within each volume read chapters, paragraphs and perspective changes in source order. Keep the first-encounter notes before writing the endpoint interpretation. One web episode remains the atomic unit. The 0.3 amendment below defines the required inspection and form of the reading within it. A supplemental unit is one complete named story; multipart originals remain ordered under that story's ID.
 
 Freeze an entering state **before** narrative exposure: source witness/hash; completed unit boundary; actor identities established so far; relevant character and directional relationship states; known/believed/suspected propositions; unresolved language; live claims and competing hypotheses; registered predictions; excluded later material; observed executor/capabilities. Name the prior endpoint and its Git state in the unit record. V01 enters with no source-derived V2 character facts.
 
@@ -69,7 +69,7 @@ Build paired-account comparisons only after both passages are admitted. Compare 
 
 Use the inventory's stable unit IDs: `LN-JP-V01`, `BW-JP-V03`, `KSS-01`, and future `KAK-JP-E0001` / `NAR-JP-E0001` bound to immutable web episode IDs. The witness/edition revision is a separate required field. A local observation is `<unit>-O001`; a prediction is `PRED-<unit>-001`; a material interpretive claim is `CLM-<unit>-001.v1`, with `.v2` and later versions preserved. The claims ledger uses these same identifiers. Allocate identifiers once, never recycle or renumber them after deletion or correction. IDs identify provenance, not confidence.
 
-An observation record contains source ID/revision/hash; native component and chapter; scene ID; exact start/end locator; source and event ordering; observer/narrator; evidence kind; bounded description; language note where consequential; inspection channel/method; and any uncertainty. A source-local paragraph locator is valid only against a named deterministic extraction with its hash, parser version and paragraph-to-native mapping retained in Drive. For EPUB, retain member path, native fragment if present, and verified paragraph/span anchors. Do not pretend that an electronic display page equals a print page. For PDF use actual PDF page ordinal, crop/region when needed, and original-to-derivative mapping. For web use work ID, immutable episode ID, retrieval revision/time and span anchor. A TOC-derived ordinal alone is not an exact narrative locator.
+An observation record contains source ID/revision/hash; native component and chapter; scene ID; exact start/end locator; source and event ordering; observer/narrator; evidence kind; bounded description; language note where consequential; inspection channel/method; and any uncertainty. A source-local paragraph locator is valid only against a named deterministic extraction with its hash, parser version and paragraph-to-native mapping retained with the authorized private evidence in Drive or verified local custody. For EPUB, retain member path, native fragment if present, and verified paragraph/span anchors. Do not pretend that an electronic display page equals a print page. For PDF use actual PDF page ordinal, crop/region when needed, and original-to-derivative mapping. For web use work ID, immutable episode ID, retrieval revision/time and span anchor. A TOC-derived ordinal alone is not an exact narrative locator.
 
 The sequential reading owns the observation and any short necessary Japanese quotation. Ledgers reference it rather than copying the same passage into four places. Preserve ruby/base text and punctuation where meaning depends on them. Full extracted text, screenshots, audio and deterministic locator files remain in the evidence plane, not the public Git corpus. A mature claim must be retrievable from claim revision to observation to the hashed primary witness without relying on a chat citation.
 
@@ -106,3 +106,31 @@ Illustrations require direct image inspection if used for a visual claim. Text e
 Amend the method when recurring source behavior exposes a real gap. State the evidence, affected responsibilities and targeted backfill, preserving existing freezes and IDs. The architecture owns amendment and synthesis gates. This bootstrap performs no narrative reading and certifies no finished model.
 
 Revision 0.2: owner adoption and exposure-controlled admission. The original fresh-context prescription could not itself certify independence and offered no recovery route on this single-agent execution surface. The source-only packet and explicit exposure audit preserve the substantive prospective boundary without claiming an uncreated session or waiving V1 quarantine. Exact acquired-witness admission is not a retail-binary equivalence certificate; the source inventory records the evidence and limits. No narrative claim is introduced by this amendment.
+
+## Revision 0.3 · Reading the same scene in different editions
+
+On 27 December 2026 UTC the owner adopted the comparison option in architecture 0.2 for the remaining V2 web work. The Japanese light novels are the primary literary witness. Each web text remains authoritative for its own presentation. Apply this rule from the first incomplete transaction, including unfinished comparison and reconciliation in E0037. Keep the original encounter and its actual exposure. E0001–E0036 retain their full readings. An audit can question an earlier mapping without replacing a frozen encounter.
+
+### Establish the occurrence first
+
+Bind exact versions and native coordinates in the [source inventory](SHUUKURA_SOURCE_INVENTORY.md#edition-comparison-and-accounting). Preserve original bytes, native paragraph numbering, headings, breaks, punctuation, ruby, embedded assets, surrounding text and title or note boundaries. For retrieval only, separate base characters from ruby readings and trim outer indentation or line padding, retaining the original and removed spans. Keep internal spaces, character forms, pauses, punctuation and clause order. A score, a title, a normalized line, a chapter number or an upstream classification cannot certify a match.
+
+Read the surroundings on both sides until the occurrence is distinguished from recurrences. Check who speaks, who perceives, who is addressed, what each can know, where an action begins and ends, what an ellipsis can recover and what has already been disclosed. The same reply after a different question can change its force. Distinguish a shifted narrator comment from a changed order of events. A later speaker's explanation cannot become an earlier listener's knowledge.
+
+### Decide each span
+
+| Disposition | Evidence and action |
+| --- | --- |
+| Equivalent | Require exact correspondence or demonstrated nonsemantic variation, the same narrative function and information boundary, an adequate accepted LN observation or claim, and independent review. Cite the LN basis and its limits. Reuse the analysis only within that scope. |
+| Presentation only | Inspect both originals and justify why a particular orthographic, ruby, layout or segmentation change leaves the interpretation intact. Record the exception and both routes. If voice, rhythm, agency or ambiguity changes, treat it as material. |
+| Material difference | Inspect the complete difference and necessary context on both sides. Explain the changed reading and a plausible rival. Distinguish omission, addition, split, merge, reordering and altered attribution. Preserve distinct choices, ordinary exchanges and counterexamples even when the eventual outcome agrees. |
+| Independent narrative | Read every web-only passage in order, including any continuation beyond the acquired novels. Preserve its own local horizon. An LN-only passage is evidence for the novel and a limit on comparison, never a web event by default. |
+| Unresolved | Expand inspection. If correspondence cannot be established, read the affected unit directly in full. Hold any indispensable missing evidence and the dependent conclusion. No presumption of redundancy or exclusivity. |
+
+Every nonidentical passage requires Japanese inspection on both sides where present. Resolve speaker uncertainty and omitted subjects only as far as the text permits. A match with thin novel coverage triggers a targeted check and any necessary attributable correction before reuse. For Narō, a verified link through Kakuyomu may reuse a reviewed LN route only where both links preserve the same identified occurrence, wording, order, access and scope. Record both edges and check the original Narō context. A missing page supports no conclusion about omission.
+
+### Preserve the reading boundary
+
+Freeze entry before the new encounter. For each directly read narrative span, capture first observations in web order before interpreting the parallel novel or consulting another reader. Record prior LN and web familiarity. A comparison exposed to the LN outcome cannot supply held-out evidence. Keep the historical forecast text, reasons for abstention, failed attempts and qualifications. Apply the same distinction to a recovered private draft. Finalize the connected current-unit synopsis only after the eligible first observations are sealed.
+
+A wholly equivalent episode requires an independently checked correspondence receipt in place of duplicate literary prose. A mixed episode requires an integrated comparative reading covering all changes and independent material, with traceable controls for reused spans. An episode requiring direct reading throughout receives the full reading, including a unit made up entirely of consequential differences. Preserve all four ledger decisions, including justified no-change decisions. The [architecture](SHUUKURA_SYNTHESIS_ARCHITECTURE.md#web-coverage-in-v2) governs acceptance.

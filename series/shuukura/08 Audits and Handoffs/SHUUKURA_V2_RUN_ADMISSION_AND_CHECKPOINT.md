@@ -5,13 +5,13 @@ artifact_type: execution_admission_audit
 series: "Shuukura / 週に一度クラスメイトを買う話"
 series_id: shuukura
 generation: SHUUKURA_V2
-version: "1.67"
+version: "1.68"
 status: active_provisional
 scope: "Verified foundation, bounded source admission, exposure limits and atomic recovery"
-source_boundary: "Accepted LN01–10 witnesses,23 supplements and WEB E0001–E0036 through complete accepted whole transactions; originalI1 continuous,E0037 next after complete E0036/publication with all dependent duties retained; immutable BW/LN10 additions;V1/future releases unopened"
+source_boundary: "LN01–10, 23 supplements and Kakuyomu E0001–E0036 accepted. E0037 in recovery. LN-primary comparison governs remaining I1 web work. Frozen additions, gaps and V1 quarantine retained."
 canonical_home: series/shuukura/08 Audits and Handoffs/SHUUKURA_V2_RUN_ADMISSION_AND_CHECKPOINT.md
 created: "2026-10-17"
-review_status: E0036_COMPONENTS_AND_WHOLE_INTRODUCTION_AUDITED_SEPARATELY
+review_status: E0036_ACCEPTED_E0037_RECOVERY_LN_PRIMARY_METHOD_ADOPTED
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -19,6 +19,32 @@ do_not_use_as_literary_evidence: true
 ---
 
 # Run admission and checkpoint
+
+## LN-primary continuation
+
+**27 December 2026 UTC · recovery and method adoption.** The owner's Shuukura sequential modernization and evidence audit instruction expressly adopts the existing comparison option for both web witnesses. It resumes continuous V2, without a new generation, additional source admission, test cycle or change to prior verdicts. The original I1 bounds and addenda stand. The [method](../00%20Frameworks%20and%20Methods/SHUUKURA_ANALYTICAL_METHOD.md) and [architecture](../00%20Frameworks%20and%20Methods/SHUUKURA_SYNTHESIS_ARCHITECTURE.md#web-coverage-in-v2) at 0.3 apply prospectively. See the [inventory](../00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY.md#edition-comparison-and-accounting) for the partition and retrieval test.
+
+The dated procedures below apply at their own historical boundaries. The instruction at E0036 to open the next encounter was acted on. Recover the E0037 entry and encounter before reinspection and completion.
+
+### Recovery and custody
+
+- Baseline `793a186156ad611d500095bfab0bde5f4e46413c` includes the entire continuing tip `9bdcc9ce06d3164f537c3442d03de2f554974cb9`. [PR 453](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/453) integrated E0036. [PR 656](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/656) added standing assignments. The [E0036 PR head](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/41828624881) and [later series tip](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/44231708701) have successful integration statuses. No open series PR or later committed reading was found at recovery. No claim about the new head follows.
+- A separate recovery reader checked the private E0037 entry against its original parent. Of 23 bound inputs, 22 remained identical and the map acquired the standing assignments. The earlier checkout ends at E0036. Neither E0037 nor E0038 has an accepted transaction. Resolve the older E0035 routing residue in favor of the accepted E0036 endpoint. The October pause was lifted by the recorded resumption. No release of a separate owner hold is inferred.
+- E0037's earlier entry freeze has SHA-256 `9dc8ec9a58997fecdee41e009f321b4189bc9fbc7d3f8dbc3840de7a15623a39`. Its historical team encountered the title and paragraphs 1–142, then LN02 item/xhtml/p-003.xhtml 187–277 including image 235. Preserve the original notes, first account, typed, finite and material returns, superseded attempts and limitations. The later narrowly scoped A4 review followed checkpoint A19 and awaits integrator reception. A component decision cannot advance the unit. The next task is reinspection and completion of this exact transaction, with independent Japanese comparison and critical review. No new blind or prospective credit.
+- Confirmed E0037 identity in I1 at ordinal 64, work 1177354054894027232, episode 1177354054898258004, NATIVE_CAPTURE-20261017-A1, 53,492 bytes, HTML `e16ed0d96291d4325355722abb2a0e5cf72c5b4e2069b8b6f38c08c398dab332`, body `6617e80eef8b1ee700ab923b6568c7725596e4d37be2772c4473897d9b515333`. E0038 onward remains outside the literary frontier. Structural processing earns no coverage.
+- Recount across the eleven parts of the four cumulative ledgers uses explicit first-cell version declarations only. Claims have 311 identities, 1,224 distinct versions and 1,731 rows. Propositions have 2,232 identities and 2,902 versions. The 201 rule identities have 529 distinct pairs and 548 rows including 19 repeats. Protect all historical tests and the input-location defect. M0.13 and S0.14 remain untested, noncurrent and unvalidated.
+
+### Source access at recovery
+
+A separate verifier recovered all 23 supplement routes and checked the 51 historical gaps and 27 notice obligations. The principal subsequently recovered the 290 main-series Narō responses and the seven supplemental candidates. [Inventory records](../00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY.md#external-supplements-and-missing-sources) preserve exact identities and the distinction between acquisition and interpretation. No Narō story or afterword has received literary coverage in this step. All established order, discovery, duplication and admission requirements survive.
+
+### Execution and review
+
+The principal integrates and publishes from an isolated local Codex worktree. Detached contexts receive scoped assignments without inherited interpretations. Private storage holds the exact evidence and return digests. Use SUBSTANTIVE_ANALYSIS for Japanese inspection, claim testing and critical review, DEEP_SYNTHESIS for cross-witness reconciliation, and deterministic checks for custody and carry-forward. The principal verified Japanese text retrieval, ruby separation, filesystem access and Git state. Direct image checks must be recorded for each visual judgment. Audio and continuous video are unverified and outside current narrative work.
+
+At adoption 395 web episodes remain, with 49,356 nonblank candidate nodes before interpretation. No reliable time or allowance estimate follows from that count. Budget independent checking and correction at each unit. Reassess at the existing I1 and web milestones, or sooner on a comparison failure. Reduce duplicated histories by preserving unchanged bytes and judging consequential changes, including new counterevidence to an old explanation. Record inspections and exceptions per witness. No change to commit or publication cadence. Reconcile, preflight and read back each publication and obtain its exact-head audit before the next push.
+
+Current credit at this checkpoint remains original 63/458, combined 69/464, Kakuyomu 36/431, Narō 0/290. G3–G7 and gap reconciliation remain outstanding. This entry adds no narrative transaction.
 
 ## E0036 complete source transaction — 2026-11-04
 
