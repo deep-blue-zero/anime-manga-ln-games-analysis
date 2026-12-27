@@ -30,14 +30,14 @@ The [release and edition register](../../Extension%202026/Admission.md) records 
 ```yaml
 project_initialization:
   sequential_analysis_lock: OPEN
-  next_permitted_operation: A01
+  next_permitted_operation: A02
 sequential_execution:
   mode: continuous_sequential
   unit_type: publication
   authorized_start: K01
   terminal_boundary: T
-  committed_high_water_mark: K03
-  next_candidate_operation: A01
+  committed_high_water_mark: A01
+  next_candidate_operation: A02
   confirmation_between_units: false
   run_state: active
 ```
