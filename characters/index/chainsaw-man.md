@@ -441,7 +441,7 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 - Reviewed current evidence:
   - [`cm-claim-ledger` — Claim ledger V16: CM-C-0133.v1](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
   - [`cm-state-ledger` — State ledger V16: CM-S-0116 and directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
-  - [`cm-v16-reading` — V16 deep reading: approaching Denji, recruiting for the Church, the attack staging and death against Quanxi](../../series/chainsaw-man/readings/CM_JP_V16_READING.md)
+  - [`cm-v16-reading` — V16 deep reading: approaching Denji, recruiting for the Church, the attack staging and beheading by Quanxi](../../series/chainsaw-man/readings/CM_JP_V16_READING.md)
   - [`cm-voice-register` — Voice register V16: CM-L-0146](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="nayuta"></a>
@@ -569,7 +569,7 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v08-reading` — V08 deep reading: the weapon-merged form, the chosen-ignorance creed, grief, surrender and execution](../../series/chainsaw-man/readings/CM_JP_V08_READING.md)
   - [`cm-v10-reading` — V10 deep reading: live return in Special Division 5 under Control and renewed defeat](../../series/chainsaw-man/readings/CM_JP_V10_READING.md)
   - [`cm-v11-reading` — V11 deep reading: Special Division 5 cemetery lineup under Control and defeat by the decoy Pochita](../../series/chainsaw-man/readings/CM_JP_V11_READING.md)
-  - [`cm-v16-reading` — V16 deep reading: returning in a Public Safety suit to kill the Church's Weapons in the food court](../../series/chainsaw-man/readings/CM_JP_V16_READING.md)
+  - [`cm-v16-reading` — V16 deep reading: returning in a Public Safety suit to behead the Church's Weapons in the food court](../../series/chainsaw-man/readings/CM_JP_V16_READING.md)
   - [`cm-voice-register` — Voice register V07: CM-L-0059 and CM-L-0061, Quanxi's Chinese orders and ignorance maxim; V16: CM-L-0149](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="reze"></a>
