@@ -656,6 +656,23 @@ These entries correct the [V12 reading](readings/CM_JP_V12_READING.md), the `CM-
 
 **Open for the author; these need the printed page:** who says `バカヤロー！！` (“You idiot!!”, `i0134`): the reading gives it to Asa (§4.3), and `CM-REL-0312` to Yoru; and whether `V12` prints any support for the Bat Devil being a reincarnation distinct from `CM-S-0009`, or whether that is an `INFERENCE`. Also state whether `CM-C-0079.v2` keeps `v1`'s claim that publicity weakens Chainsaw Man.
 
+### Errata to `CM-TX-0013` and the V13 records (2026-12-27)
+
+These entries correct the [V13 reading](readings/CM_JP_V13_READING.md), the `CM-TX-0013` summaries and the register rows that repeat them. The reading and the frozen forecasts keep their accepted wording. The corrections rest on the committed records. No page was reinspected for them. They use no new `CM-R` ID, so `CM_CP06` can continue from the next unused one.
+
+| Record corrected | Correction | State |
+|---|---|---|
+| Guilt-scaling as a proven law: `CM-C-0009.v12`, `0093.v2`, `0102.v1`, `CM-R-0140`, `0146`, `CM-D-0050`, `CM-K-0172`, `CM-A-0142`, `CM-I-0128`, `CM-S-0126`, `CM-E-0198`, `CM-PG-0264`; V13 reading §2, §3.1, §4.2, §9, §10, §12.2; `CM-INT-H023`, `CM-EH-022` | The outcomes are observed: a weak pencil spear, an ordinary Tanaka sword by Yoru's account, and a uniform sword that dices Yūko. The rule itself is Yoru's report. The maker and the object differ along with the guilt, so the comparison strongly supports the qualitative rule but does not isolate guilt as the only cause or measure a proportion. | QUALIFIED. `CM-D-0050` keeps its limits open. |
+| Brittleness "proportional" to strength: `CM-C-0093.v2`, `CM-K-0172`, `CM-I-0128`, `CM-R-0146`; V13 reading §4.3, §9 | The blade snaps (`i0091`–`i0093`). That brittleness goes with strength is Yoru's explanation (`SELF_REPORT`, `i0155` P3). | QUALIFIED. |
+| The uniform as a "parting gift": `CM-C-0102.v1` | Asa says only that her mother bought it for her before she died (`i0095` P2). | CORRECTED. |
+| `CM-FC-0048`; V13 reading §10; the tally in `CM-EA-003` | Two limbs concern form (black margins, Pochita spacers), and both are met. The third names the Justice Devil or a new Horseman. `CM-S-0138` has ringed irises, but she is identified as neither (`CM-D-0055`). Count `0048` as confirmed on its form limbs only. The irises do not prove an identity. | QUALIFIED; IDENTITY LIMB OPEN. |
+| "Horseman" in `CM-C-0099.v1` | `V13` identifies no Horseman. Read "unresolved identities". | CORRECTED. |
+| Denji's "alibi": `CM-C-0003.v9`, `0106.v1`, `CM-R-0138`, `CM-S-0144`, `CM-K-0179`, `CM-A-0147`, `CM-I-0134`, `CM-V-0106`; V13 reading §2, §5.1, §8.2, §10, §12.2 | `i0151` P4 shows him asleep, and `(i0152, i0153)` shows the killing. The cut places them side by side; it does not prove that they happen at once (`CM-D-0054`). `CM-S-0144` is a provisional separate ID, not a finding that the killer is someone other than Denji. | QUALIFIED; OPEN. |
+| `CM-REL-0370`: Yūko "misidentifying her killer" | Her last words are `チェンソーマン…？` (“Chainsaw Man...?”). With the killer unidentified, the records cannot say that she is wrong. | CORRECTED. |
+| "Ignore": `CM-C-0106.v1`, `CM-K-0180`, `CM-REL-0361` | No club officer is shown reacting in words to Yoru's scars, and Yoru is not shown addressing `CM-S-0138` in the club. Whether anyone notices and chooses to say nothing is open (`CM-D-0056`). | QUALIFIED. |
+
+**For `CM_CP06`:** the three V12 questions in the [V12 errata](#errata-to-cm-tx-0012-and-the-v12-records-2026-12-27) are still open. When the pages are reopened, also check whether `i0151`–`i0153` print anything that fixes the order of events.
+
 ## Cross-Artifact Dependencies (`CM-DEP`)
 
 | Dependency ID | Upstream | Downstream | Trigger | Owner / Review | Disposition |
