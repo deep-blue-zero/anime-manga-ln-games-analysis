@@ -225,3 +225,66 @@ HQ-K-0048 is unchanged: no page of i0007–i0187 shows Kageyama telling anybody 
 | HQ-CD-0037 | What changes the air after Yamaguchi's serve? | Sawamura's word (Ukai, i0043); release from tension (Tanaka, i0043) | Not separable on the page; precedes the next point (i0044) |
 | HQ-CD-0038 | Why does Kunimi score at the end? | Strength spared by agreement with Oikawa; Karasuno's fatigue; Iwaizumi as the expected hitter | Contributory |
 | HQ-CD-0039 | Why does the third run score? | Late contact; Iwaizumi's jump; persistence | Contributory; whether the block hid the ball from Watari is not shown |
+
+## Volume 09
+
+Arguments are in the [volume reading](../readings/HQ_COL_V09_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V09 unless marked V01 to V08.
+
+### Action movements
+
+Scores are Karasuno first.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0115 | i0076–i0084 | Practice match with Ōginishi: Tsukishima's reach turns a hard hit into a feint, Nishinoya digs, Azumane scores; Hinata scores by the freak quick | 25–16 in the set shown | End of the first set | 4.4 |
+| HQ-A-0116 | i0119–i0121 | A stray ball outside the hall: Ushijima jumps, Hinata comes round from behind him and takes it first | Hinata has the ball | No contest with rules | 4.7 |
+| HQ-A-0117 | i0140, i0146–i0147 | Training camp, first day, without the pair: sets lost, one to Fukurōdani with Azumane blocked | 16–25 | Eight sets lost in all; which of them with the pair is not said. Sugawara very probably the setter (in the losers' lap, i0147; exhausted, i0148), no toss drawn; Narita is called by name (i0146) | 4.8 |
+| HQ-A-0118 | i0151–i0152 | Freak quick against Shinzen, grazed by a blocker | 25–21, first win, ninth set | The setter wears a 5, probably a slip for Kageyama | 4.9, 8 |
+| HQ-A-0119 | i0164–i0165 | Second day against Ubugawa: freak quick | Point; 5–5 before it | Final score | 4.9 |
+| HQ-A-0120 | i0166–i0168 | Nekoma against Fukurōdani: Fukunaga digs, voices call for the left, Lev runs and shouts for the ball, Kenma tosses, Lev hits | Point for Nekoma | Take-off not drawn | 4.9, 4.10 |
+| HQ-A-0121 | i0175–i0176 | Third set against Nekoma, first with the pair: Hinata scores past Lev with shut eyes | 2–1 | None | 4.10 |
+| HQ-A-0122 | i0177–i0179 | Freak quick with a change of side; Lev starts late, reaches the ball with both hands; Nishinoya dives and misses | Blocked | No instruction to Lev drawn; announced i0164 | 4.10 |
+| HQ-A-0123 | i0180–i0182 | Lev jumps with Hinata, recovers, touches Azumane's hit; Yaku plays the ball up, Kenma at the net; hit past Hinata's block | 2–3; Karasuno's time-out | Hitter very probably Lev | 4.10 |
+| HQ-A-0124 | i0184–i0187 | Yamamoto hits past two blockers, Kageyama digs, Sawamura plays the second ball short, both benches call Azumane, Hinata jumps with his eye on the ball, collision | Not drawn | No hand on the ball, landing or score drawn; no call by Hinata | 4.10 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0039 | i0007–i0045 | From the evening of HQ-T-0036 into June; Hinata's message is dated Saturday, 8 June (i0038, i0041), in agreement with Monday, 3 June, of V08 | High |
+| HQ-T-0040 | i0044–i0128 | Yachi's days from the first visit to the poster, with the match against Ōginishi; the meeting with Ushijima after study at her home | High for the order |
+| HQ-T-0041 | i0131–i0163 | First day of the camp: make-up lesson, drive, arrival in the evening light, last sets, night | High |
+| HQ-T-0042 | i0164–i0191 | Second day, printed as Sunday, 8 July (i0164). 8 June on a Saturday and 8 July on a Sunday cannot fall in one year; HQ-T-0036 records an earlier conflict | High for the print; unexplained |
+| HQ-T-0043 | i0143–i0145 | Saeko's memory of the Little Giant as a pupil, about the same school year as hers (「多分」, “probably”, i0142) | Moderate |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0054 | Hinata will stop shutting his eyes in the fast quick | Kageyama | Anyone else, so far as shown | i0191 |
+| HQ-K-0055 | Hinata shuts his eyes in the freak quick, or does not attend to the ball | Two men of Shinzen, probably coaches | Not shown that Karasuno know of their observation | i0176 |
+| HQ-K-0056 | It looked as if Hinata tried to take Azumane's toss, unconsciously | Ukai, as his impression | The players: he scolds aloud only for the unheeded calls | i0188–i0189 |
+| HQ-K-0057 | The mother wants Yachi to become strong | Her employee | Yachi | i0089 |
+| HQ-K-0058 | The Little Giant was once taken off and beat his head against a locker | Saeko, Hinata | Kageyama sleeps through most of it | i0143–i0146 |
+| HQ-K-0059 | Kageyama failed Shiratorizawa's entrance examination | Hinata, Ushijima | None stated | i0114 |
+
+HQ-K-0050 is unchanged: no page of i0007–i0191 shows Kageyama or Hinata learning why they were read. HQ-K-0028 stands: Saeko does not say how the Little Giant began.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0034 | Fukurōdani training group | Joint practice of schools of the Tokyo region; entry through a connection; a lap of diving for each lost set | Coaches' relations; custom of the camp | i0010–i0011, i0140, i0147 |
+| HQ-G-0035 | Karasuno High School | A failed examination means a make-up lesson at the weekend, before any club trip | School; vice-principal | i0021–i0022 |
+| HQ-G-0036 | Karasuno | Attack signs shown by hand and named by the setter at once | Captain and setter | i0037–i0038 |
+| HQ-G-0037 | Karasuno, means | Contact (Nekomata, Takeda), teaching (Sugawara, Tsukishima, Yamaguchi, Ennoshita, Yachi), donations (Yachi's poster, with Hinata as its figure; Kageyama is asked too, and his part is not shown), transport (Tanaka's idea, Saeko's van) | Several people, most of them not on court for it | i0010–i0011, i0031–i0055, i0096–i0101, i0136–i0137 |
+| HQ-G-0038 | Shiratorizawa | Strangers may watch, since being seen does not weaken; university teams as practice opponents | Ushijima | i0109, i0113 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0040 | Why is the freak quick stopped at i0178? | Lev's height and reaction; Nekoma's practice and watchfulness, by Ukai's supposition (i0179, i0183); Lev's own announcement (i0164) | Recovery after a late start is drawn; preparation is not |
+| HQ-CD-0041 | Why do Hinata and Azumane collide? | Sawamura's short ball; Hinata watches only the ball; calls unheeded; a wish for the ace's ball | The first three are shown or stated; the last is Ukai's impression |
+| HQ-CD-0042 | Why does Hinata decide to open his eyes? | Doubt since the first evening, after a win (i0153, i0157); the block; the collision; the talk about aces | The doubt is older than the block; what suggested the remedy is not said |
+| HQ-CD-0043 | Why do Hinata and Kageyama fail one examination each? | Answers entered one line out of place; reliance on memorising against questions of comprehension | As reported, i0133–i0134 |

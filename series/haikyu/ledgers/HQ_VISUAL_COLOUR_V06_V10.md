@@ -120,3 +120,40 @@ Arguments are in the [volume reading](../readings/HQ_COL_V08_READING.md); sectio
 | HQ-VX-0048 | i0125, i0128, i0148 | HQ-VX-0005: banner 飛べ (“fly”) behind the last ball; black bird huddled, then on its feet, in two sketches | Sketches are paratext | 4.6, 7 |
 
 No modality debt.
+
+## Volume 09
+
+Arguments are in the [volume reading](../readings/HQ_COL_V09_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V09 unless marked V01 to V08.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0040 | i0098–i0099 | Poster printed sideways across both pages, with Hinata's head over a corner | The reader has to turn the book and stops, as the poster is meant to make people stop | Only case so far | 4.6 |
+| HQ-VF-0041 | i0124–i0125, i0138–i0139 | One wordless picture across facing pages: two grounds; three strangers | Extends HQ-VF-0036 to pictures without action | None | 4.7, 7 |
+| HQ-VF-0042 | i0190–i0191 | One narrow panel across the fold, Hinata on one page and Kageyama on the other | The fold separates the two within one panel | Serial habit possible | 4.10, 7 |
+| HQ-VF-0043 | i0185→i0186 | Sugawara's surprise before its reason; the turn shows two players in the air | Extends HQ-VF-0034 | None | 4.10 |
+| HQ-VF-0044 | i0145→i0146, i0162→i0163, i0168→i0169 | Sentence continued on the next page: the ace's pride; “because I'm Nekoma's ace”; “stability, or” | HQ-VF-0015 | i0168–i0169 are facing pages | 4.8, 4.9 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0030 | i0190–i0191 | Untailed lettering in the second person; no face near | HQ-D-0001: Nekomata, narration, or a voice given to Hinata's wish | 6 |
+| HQ-VR-0031 | i0094, i0190 | The same imperative: in a field of rays that fits a thought; bare, larger, over a head seen from behind | The frames differ, so that the repetition is of the word | 3.4, 4.5 |
+| HQ-VR-0032 | i0162, i0168 | Tails and continuations that correct a first impression: Hinata praises Lev's spike; Lev, not Hinata, learns the term “broad” | None | 4.9 |
+| HQ-VR-0033 | i0171 | One sentence in white balloons over four Nekoma players | Same question as at i0168–i0169 | 6 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0029 | i0002, i0192 | Same statement on colouring as before | Pages not identified | 1, 7 |
+| HQ-VC-0030 | i0151–i0191 | Bibs by school: Karasuno orange, Nekoma light green, Fukurōdani purple, Shinzen blue-green, Ubugawa blue | At i0151 number 5 on the setter, probably a slip for 9 | 8 |
+| HQ-VC-0031 | i0133–i0134, i0143–i0144; i0097, i0141, i0153, i0178 | Navy gutters for the past; black frames for the shop window and for remembered blocks | Extends HQ-VX-0040 | 7 |
+| HQ-VC-0032 | i0145, i0168, i0177 | Tinted balloons for remembered speech: Ushijima green, Lev blue-green and ochre | Extends HQ-VC-0027; no constant colour | none |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0049 | i0178 | V08 i0124 p1, the last ball against Aoba Jōsai, printed again in a black frame under the new block | Also recalled at i0157 | 4.10 |
+| HQ-VX-0050 | i0165, i0175; i0178, i0187, i0191 | Shut eyes in the freak quick (V02 i0014–i0015); open eyes with the ball | Tied to words at i0176, i0188 and i0191 | 7 |
+| HQ-VX-0051 | i0124–i0125, i0190–i0191 | HQ-VX-0005: crows on refuse beside an eagle; chick with orange tuft, grown crow, empty nest with a black feather | What becomes of the chick is not drawn | 4.7, 4.10 |
+| HQ-VX-0052 | i0164, i0179 | HQ-VX-0015: Hinata looks at his hand; Lev raises his after the block | None | 7 |
+| HQ-VX-0053 | i0120, i0186 | Hinata in the air beside another who reaches for the same ball, without a call | The parallel is an inference | 4.10 |
+| HQ-VX-0054 | i0145, i0171 | The Little Giant and Hinata from behind, number 10, dark haze | Hinata wears a bib in the camp itself | 7 |
+
+No modality debt.

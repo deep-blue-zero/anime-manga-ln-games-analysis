@@ -71,13 +71,13 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 
 | Item | State |
 |---|---|
-| Last transaction | `HQ-TX-0008`, HQ-COL-V08; rows in the [V06–V10 partition](ledgers/HQ_TRANSACTIONS_V06_V10.md), earlier ones in the [V01–V05 partition](ledgers/HQ_TRANSACTIONS_V01_V05.md) |
+| Last transaction | `HQ-TX-0009`, HQ-COL-V09; rows in the [V06–V10 partition](ledgers/HQ_TRANSACTIONS_V06_V10.md), earlier ones in the [V01–V05 partition](ledgers/HQ_TRANSACTIONS_V01_V05.md) |
 | Last checkpoint | [`HQ-CP-01`](checkpoints/HQ_CP01.md), V01 to V05, ACCEPTED |
-| Readings | [Volume 01](readings/HQ_COL_V01_READING.md), 1.0; [Volume 02](readings/HQ_COL_V02_READING.md), 1.0; [Volume 03](readings/HQ_COL_V03_READING.md), 1.0; [Volume 04](readings/HQ_COL_V04_READING.md), 1.0; [Volume 05](readings/HQ_COL_V05_READING.md), 1.1; [Volume 06](readings/HQ_COL_V06_READING.md), 1.0; [Volume 07](readings/HQ_COL_V07_READING.md), 1.0; [Volume 08](readings/HQ_COL_V08_READING.md), 1.0 |
-| Character qualification | QUALIFIED_PENDING: Hinata, Kageyama, Sugawara, Azumane, Sawamura, Ikejiri, and since V06 Oikawa (HQ-RG-0033). DEFERRED_EVIDENCE: all other subjects with a row, Iwaizumi since V07 and Kunimi since V08 with one of their own (HQ-RG-0001 to HQ-RG-0035). No portrait written |
-| Specialist question | How information about the ball is produced, addressed, withheld and misread within a rally: earned, not commissioned, back at checkpoint 02 (HQ-RG-0032); V07 and V08 add cases |
+| Readings | [Volume 01](readings/HQ_COL_V01_READING.md), 1.0; [Volume 02](readings/HQ_COL_V02_READING.md), 1.0; [Volume 03](readings/HQ_COL_V03_READING.md), 1.0; [Volume 04](readings/HQ_COL_V04_READING.md), 1.0; [Volume 05](readings/HQ_COL_V05_READING.md), 1.1; [Volume 06](readings/HQ_COL_V06_READING.md), 1.0; [Volume 07](readings/HQ_COL_V07_READING.md), 1.0; [Volume 08](readings/HQ_COL_V08_READING.md), 1.0; [Volume 09](readings/HQ_COL_V09_READING.md), 1.0 |
+| Character qualification | QUALIFIED_PENDING: Hinata, Kageyama, Sugawara, Azumane, Sawamura, Ikejiri, since V06 Oikawa (HQ-RG-0033) and since V09 Yachi (HQ-RG-0036). DEFERRED_EVIDENCE: all other subjects with a row, since V09 also Lev, Ushijima, Tanaka Saeko and Yachi's mother (HQ-RG-0001 to HQ-RG-0039). No portrait written |
+| Specialist question | How information about the ball is produced, addressed, withheld and misread within a rally: earned, not commissioned, back at checkpoint 02 (HQ-RG-0032); V07 to V09 add cases |
 | Debts carried forward | HQ-D-0001 to HQ-D-0003, HQ-D-0005, HQ-D-0006, HQ-D-0008; minor score and paratext debts in the partitions; HQ-DEP-0001, whose claims HQ-C-0012 and HQ-C-0014 have new versions |
-| Next | HQ-COL-V09, once `HQ-TX-0008` is accepted; checkpoint 02 due after V10 |
+| Next | HQ-COL-V10, once `HQ-TX-0009` is accepted; checkpoint 02 due after V10 |
 
 ## Current gates
 
@@ -85,10 +85,10 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 |---|---|---|
 | H0 foundation | PASSED WITH AMENDMENTS 2026-12-26 (`HQ-GR-0001`) | Independent sixteen-duty/source/schema/depth review |
 | H1 admission | PASSED 2026-12-26 for the main volumes (`HQ-GR-0002`); companions not admitted | Owner-bounded scope, verified source/capability, OPEN precondition |
-| H2 sequential | IN PROGRESS: 8 of 45 volumes accepted (1592 of 8,975 images) | Actual page inspection/full transactions |
+| H2 sequential | IN PROGRESS: 9 of 45 volumes accepted (1787 of 8,975 images) | Actual page inspection/full transactions |
 | H3 longitudinal | PARTIAL at V01–V05 (`HQ-GR-0003`), ACCEPTED | Individual/collective/relationship, time/knowledge and form reconciliation |
 | H4 claims | PARTIAL at V01–V05 (`HQ-GR-0003`), ACCEPTED | Central retrieval and propagated revisions |
-| H5 role readiness | NOT_STARTED as a gate; interim outcomes in HQ-RG-0001 to HQ-RG-0035 | Character/specialist coverage and explicit gap decisions |
+| H5 role readiness | NOT_STARTED as a gate; interim outcomes in HQ-RG-0001 to HQ-RG-0039 | Character/specialist coverage and explicit gap decisions |
 | H6 specialists | NOT_STARTED | Full scoped outputs |
 | H7 convergence | NOT_STARTED | Conflicts/dependencies addressed; justified no-specialist route if applicable |
 | H8 synthesis readiness | NOT_STARTED | Full adequate inputs and stable boundary |
@@ -104,7 +104,7 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 | HQ-DEP-A001 | HQ-SG-004 per-volume legibility and component mapping (bytes and page order verified 2026-12-26) | Every evidence and coverage claim | OPEN for volumes not yet accepted; closed volume by volume in `HQ-TX` |
 | HQ-DEP-A002 | HQ-SG-002 colour provenance/equivalence unknown | Visual/edition arguments and derivatives | OPEN; bound to supplied colour witness until comparative verification |
 | HQ-DEP-A003 | HQ-SG-003 companion boundary unknown | Prospective knowledge and character facts | OPEN; component classification and separate admission |
-| HQ-DEP-A004 | Narrative, ordinary, ensemble and voice evidence complete for V01 to V08 only | All studies/synthesis/models | OPEN; first reconciliation in checkpoint 01; home life almost absent so far, school life first seen at length in V08 |
+| HQ-DEP-A004 | Narrative, ordinary, ensemble and voice evidence complete for V01 to V09 only | All studies/synthesis/models | OPEN; first reconciliation in checkpoint 01; school life first seen at length in V08, home life in V09 |
 
 Append actual results with their input boundary. Never fabricate hashes, run authorization, model settings or review outcomes. Preserve past holds and displaced reasoning. Git/workflow receipts own volatile publication state; the current entrypoint remains a present router.
 
@@ -121,3 +121,4 @@ Append actual results with their input boundary. Never fabricate hashes, run aut
 | HQ-INT-H009 | 2026-12-26 | Volume 06 reading and register changes prepared as `HQ-TX-0006` | Volume 06 integrated under `HQ-TX-0006`; its disposition is kept in the transaction partition |
 | HQ-INT-H010 | 2026-12-26 | Volume 07 reading and register changes prepared as `HQ-TX-0007` | Volume 07 integrated under `HQ-TX-0007`; its disposition is kept in the transaction partition |
 | HQ-INT-H011 | 2026-12-27 | Volume 08 reading and register changes prepared as `HQ-TX-0008` | Volume 08 integrated under `HQ-TX-0008`; its disposition is kept in the transaction partition |
+| HQ-INT-H012 | 2026-12-27 | Volume 09 reading and register changes prepared as `HQ-TX-0009` | Volume 09 integrated under `HQ-TX-0009`; its disposition is kept in the transaction partition |

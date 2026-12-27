@@ -87,3 +87,25 @@ Witness HQ-WV-0008: identity VERIFIED, admission ADMITTED, all 193 images inspec
 | HQ-PG-0097 | i0190–i0193 | Colophon, flaps and spine with author's comment, inner cover | REVIEWED_MATERIAL | Paratext |
 
 Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.
+
+## Volume 09
+
+Arguments are in the [volume reading](../readings/HQ_COL_V09_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V09 unless marked V01 to V08.
+
+Witness HQ-WV-0009: identity VERIFIED, admission ADMITTED, all 195 images inspected on 2026-12-27 by the principal and the reviewer, and as composites also by the specialist; closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0098 | i0001–i0006 | Cover, notices, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 and i0006 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring |
+| HQ-PG-0099 | i0007–i0026 | Chapter 72 レッツゴートーキョー!! (“Let's Go Tokyo!!”) | REVIEWED_MATERIAL | i0026 sketch |
+| HQ-PG-0100 | i0027–i0046 | Chapter 73 東京遠征への道 (“The Road to the Tokyo Trip”) | REVIEWED_MATERIAL | i0046 profile of Tanaka Saeko |
+| HQ-PG-0101 | i0047–i0066 | Chapter 74 直射日光 (“Direct Sunlight”) | REVIEWED_MATERIAL | i0066 sketch |
+| HQ-PG-0102 | i0067–i0086 | Chapter 75 〝村人B〞 (“‘Villager B’”) | REVIEWED_MATERIAL | i0086 sketch |
+| HQ-PG-0103 | i0087–i0106 | Chapter 76 クリエイター (“Creator”) | REVIEWED_MATERIAL | i0098–i0099 one picture across both pages, printed sideways; i0106 profile of Yachi |
+| HQ-PG-0104 | i0107–i0130 | Chapter 77 王者との対峙 (“Facing the Champion”) | REVIEWED_MATERIAL | i0124–i0125 one picture across both pages; i0130 author's thanks with sketch |
+| HQ-PG-0105 | i0131–i0150 | Chapter 78 レッツゴートーキョー!!本番!! (“Let's Go Tokyo!! For Real!!”) | REVIEWED_MATERIAL | i0138–i0139 one picture across both pages; i0150 sketch |
+| HQ-PG-0106 | i0151–i0170 | Chapter 79 〝センターエース〟 (“‘Centre Ace’”) | REVIEWED_MATERIAL | i0170 profile of Haiba Lev |
+| HQ-PG-0107 | i0171–i0191 | Chapter 80 『欲』 (“Desire”) | REVIEWED_MATERIAL | i0172–i0173 painted picture across both pages; i0174 series logo; i0190–i0191 one panel across the fold |
+| HQ-PG-0108 | i0192–i0195 | Colophon, flaps and spine with author's comment, inner cover | REVIEWED_MATERIAL at i0193; the rest NO_MATERIAL_ADDITION | Paratext |
+
+Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.

@@ -128,3 +128,44 @@ Arguments are in the [volume reading](../readings/HQ_COL_V08_READING.md); sectio
 | HQ-RG-0035 | HQ-SUB-021 Kunimi (taken out of HQ-RG-0027) | DEFERRED_EVIDENCE | A principle of his own, a remembered dispute, an agreement with his setter, decisive play | Own view of Kageyama; life outside the match | A further scene with a reason of his own |
 
 All other outcomes are unchanged. Triggers met at least in part, with evidence grown: Yamaguchi, who serves in a match and states what he wants (HQ-RG-0007), Takeda (HQ-RG-0011), Ukai (HQ-RG-0015), Sugawara, now also seen after a lost match and at school (HQ-RG-0028), Oikawa (HQ-RG-0033) and Iwaizumi (HQ-RG-0034). HQ-RG-0032, information about the ball within a rally, gains a conditional instruction remembered through a rally and carried out on a call.
+
+## Volume 09
+
+Arguments are in the [volume reading](../readings/HQ_COL_V09_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V09 unless marked V01 to V08.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0009 | HQ-COL-V09 / HQ-WV-0009 | 2026-12-27 | ACCEPTED |
+
+### Record of transaction 0009
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V08 (`HQ-TX-0008`). Exit: end of V09, i0191 for the story and i0195 for the volume |
+| Principal | 195/195 page images as 98 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. Earlier pages opened: V02 i0012–i0015, V04 i0104–i0107, V08 i0121–i0124 |
+| Collective-action specialist | All 98 composites, with about sixty enlarged pages; no page of an earlier volume; single rows and lines of earlier ledgers and readings by keyword search. Printed a list of file names of the V07 unit once, and opened none of them. Did not open the other participants' folders |
+| Critical reviewer | All 98 composites in stage 1, observations frozen before the draft was opened; then reviewed the draft, the specialist packet and the freeze, with 109 pages reopened. Earlier pages opened: V02 i0014–i0015, V04 i0106–i0107, V05 i0044–i0045, V08 i0122–i0125, i0150; for the verdict V03 i0168–i0169 and V07 i0180, i0183 |
+| Independence | Three separate contexts of the same model family, all with general prior familiarity. Their agreement is therefore weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, nine major and 24 minor findings. All major ones were confirmed on reopened pages and corrected: R1, the ball at i0185 was short, and no page derives the decision from the wish to be an ace; R2, the repeated command carries a formal link only; R3, Hinata's intent at the collision is Ukai's impression; R4, i0191 is an announcement, not a request; R5, Hinata praises Lev at i0162; R6, Lev speaks at i0168; R7, Lev's announcement and Ukai's supposition stand before the block; R8, the mother did not set a test; R9, new claims cut and HQ-C-0018 lowered. The minor findings were accepted; some fell away with the passage concerned. Specialist: used for the short second ball and the called ball as counter-case, “one step late”, the priority of the doubt, what Saeko says of the others, the ball at Shiratorizawa, the parts of Yamaguchi and Tanaka. Not adopted: the transliteration with -minami for Ōginishi; the called ball of i0166 as an event of the day before the collision. Details in section 10 of the [reading](../readings/HQ_COL_V09_READING.md) |
+| New claims | Four were proposed in the draft. One remains, HQ-C-0044, on the senses of “ace”, numbered 0046 in the draft and in the review. The four accounts of effort are HQ-L-0096, the repeated command HQ-L-0087 and HQ-VR-0031, the means supplied by others HQ-G-0037. The reviewer had allowed a reduced claim on the command; the principal keeps rows only |
+| Corrected after the review | Not seen by the reviewer in the draft: at i0094 the command stands in a field of rays that fits a thought, not outside any frame as at i0190 (3.4, 4.5, HQ-VR-0031); Sugawara as the probable setter of the lost sets (4.8, HQ-A-0117); the rewritten passages 3.1, 3.2 and 3.4, “A corridor” in 4.9, and “Stopped” and “The ace's ball” in 4.10; the wording of the revised claims |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | ACCEPT_WITH_LISTED_FIXES, 2026-12-27, with no second review required. The settlement of R1 to R9, the frame of 言え!! (“say it!!”) at i0094, the rewritten 3.1, 3.2 and 3.4, the wording of the seven new or revised claims, HQ-RG-0036 and the decision to keep 言え (“say it”) in ledger rows were examined and upheld. Fixes F1 to F14 entered the same day: F1 to F3, no page shows Kageyama tossing or posing for the poster, and his part in it is unknown (HQ-G-0037); F4, Tsukishima does not turn his back, and the ruby is at i0103; F5, what Nekomata asks at i0189; F6 and F7, better ground for Sugawara as setter, i0147, with its limit (HQ-A-0117); F8 and F9, the place of Azumane's hit and a speaker's name; F10, “believing”, not “trusting”, in the sentence from V02; F11, Kageyama fails one examination only; F12, Ushijima calls Oikawa an excellent player (HQ-REL-0112); F13, a comma; F14, the grounds for HQ-RG-0036. The principal first reopened i0095–i0103 and i0147, and the pages agree with F1 to F4 and F6. HQ-E-0189 was brought into line with F1 and F4. No claim, confidence level or exit state changed |
+| Outputs | The reading 1.0; Volume 09 rows in six partitions; current views of the six root registers |
+| Retrieval check | In integration the principal reopened i0021, i0031, i0037, i0089, i0094, i0038–i0040, i0112–i0113, i0118, i0120, i0123, i0127, i0136, i0140, i0142, i0146–i0148, i0151–i0153, i0157, i0161–i0168, i0176, i0178–i0179 and i0181–i0191, enlarged where a tail or a frame matters. Other quotations rest on the checks made while drafting |
+| Editorial check (contract 15.6) | Sample: synopsis, all of section 4, 5 to 11. New full names carry form, reading, locator and transliteration. SOURCE_REQUIRED_ANONYMITY: Yachi's mother and her employee, the coach of Ōginishi, the two men of Shinzen, the leading players of three schools of the camp, the Little Giant. INCORRECT_IDENTITY_OR_ATTRIBUTION repaired: speakers at i0162 and i0168, and who asks after Hinata at i0188. AMBIGUOUS_REFERENT repaired: the setter with a 5 at i0151, the hitter at i0182. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation at its first use |
+| Debts | HQ-D-0001 (with i0190–i0191), HQ-D-0003, HQ-D-0006 and HQ-D-0008; the hitter at i0182; whether anyone touched the ball at i0186–i0187; the printed dates (HQ-T-0042). None blocks acceptance |
+| Early checkpoint | Not needed: no earlier claim is overturned, and checkpoint 02 is due after V10 |
+| Next operation | HQ-COL-V10, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0036 | HQ-SUB-061 Yachi | QUALIFIED_PENDING | Thought, talk, home, a decision with its reasons and a piece of work, over five chapters. Speech differs with Shimizu, the boys and her mother, and from her thought. Her account of never having done anything in earnest is limited by the poster, which she drafts before she says that she will join (i0056, i0085, i0094) | Conduct as manager over time; a failure in the work | A sustained scene after her admission |
+| HQ-RG-0037 | HQ-SUB-062 Haiba Lev | DEFERRED_EVIDENCE | Definition of the ace, an announced block, conduct to Kenma and Hinata | Motives and history; an answer to being beaten | Rest of the camp |
+| HQ-RG-0038 | HQ-SUB-053 Ushijima | DEFERRED_EVIDENCE | Two measures of a setter, conduct to strangers, one final in V08 | His team, his history, any doubt | A match, or a scene in his own school |
+| HQ-RG-0039 | HQ-SUB-063 Tanaka Saeko and HQ-SUB-065 Yachi's mother | DEFERRED_EVIDENCE | One sustained part each | Anything apart from it | Reappearance |
+
+All other outcomes are unchanged. Triggers met at least in part, with evidence grown: Shimizu, who gives reasons of her own (HQ-RG-0026), Sugawara, who probably sets again (HQ-RG-0028), Tsukishima (HQ-RG-0006), Ukai (HQ-RG-0015), Kenma, Nekomata and Inuoka (HQ-RG-0016, HQ-RG-0018, HQ-RG-0019), and Hinata, whose home is seen for a page (HQ-RG-0001). HQ-RG-0032, information about the ball within a rally, gains a called ball that is given and a called ball that is not heeded.

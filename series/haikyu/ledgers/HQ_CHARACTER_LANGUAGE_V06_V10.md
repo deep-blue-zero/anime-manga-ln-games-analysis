@@ -234,3 +234,82 @@ Other ties: scoped no change.
 |---|---|---|---|---|
 | HQ-MC-0015 | Kageyama | Orders, questions (V07), apology, quotation of another's words, thought in play and after defeat | Home; a longer account of himself | NOT_ASSESSED for modelling |
 | HQ-MC-0016 | Oikawa | Talk to his team, to Iwaizumi and to Kunimi, thought, analysis, probably a word after defeat | Longer view of him after the final | NOT_ASSESSED for modelling |
+
+## Volume 09
+
+Arguments are in the [volume reading](../readings/HQ_COL_V09_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V09 unless marked V01 to V08.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-061 | 谷地仁花 | やち ひとか i0049, i0106 | Yachi Hitoka | i0003; i0049 | Karasuno first-year, class 5; second manager from i0102 |
+| HQ-SUB-062 | 灰羽リエーフ | はいば りえーふ i0154, i0158, i0170 | Haiba Lev | i0140; i0154 | Nekoma first-year, middle blocker, number 11, 194 cm; began in high school |
+| HQ-SUB-063 | 田中冴子 | たなか さえこ i0040, i0046 | Tanaka Saeko | i0039; i0040 | Elder sister of HQ-SUB-007, 21, former pupil of Karasuno |
+| HQ-SUB-064 | 夏 | なっ, in 夏っちゃん, i0042 | probably Natsu; full reading not printed | i0042 | Hinata's small sister |
+| HQ-SUB-065 | unnamed | none | none | i0087 | Yachi's mother; has the firm 谷地クリエイト (“Yachi Create”); with her a male employee |
+| HQ-SUB-066 | 栄吉 | えいきち i0151 | Eikichi | i0151 | Blocker of Shinzen; only this name |
+
+**Name records.** Schools: 梟谷学園, ふくろうだにがくえん (i0010), Fukurōdani Academy; 生川高校, うぶがわこうこう (i0153, i0166), Ubugawa; 森然, Shinzen, in Latin letters on clothing (i0138, i0176); 井闥山学院, いたちやまがくいん (i0011), Itachiyama Academy; 扇西高校, おうぎにしこうこう (i0064), Ōginishi; 日山高校, ひのやまこうこう (i0019), Hinoyama. Unnamed in V09: the coach of Ōginishi; the leading players of Fukurōdani, Shinzen and Ubugawa (i0138–i0139). HQ-SUB-017 remains unnamed.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0073 | Hinata | Doubts the quick after a win, considers an ace's title by points, will stop shutting his eyes in the fast quick, i0153, i0157, i0164, i0191 | Does not call himself the ace; does not say what suggested the remedy | CONDUCT; GOAL | 3, 4.9, 4.10 |
+| HQ-CS-0074 | Kageyama | Asks to be taught and to watch, names his failed examination, will surpass Oikawa, answers a block by more of the ordinary quick, i0032, i0108, i0114, i0126, i0180 | Not shown asking a hitter or thinking of having been read; no answer to Hinata | CONTINUED | 5.3 |
+| HQ-CS-0075 | Yachi | From one who has done nothing in earnest to manager by her own shout; gives the club a poster, i0056, i0069, i0094, i0096–i0102 | Does not know her mother's wish | first sustained evidence | 4.3 to 4.6 |
+| HQ-CS-0076 | Shimizu | Names her work and its end: a successor; tells of her own beginning, i0033–i0034, i0051, i0090 | Few words on herself beyond this | REVEALED | 4.3, 4.5 |
+| HQ-CS-0077 | Ushijima | Calm at being watched; rates Oikawa and dismisses Kageyama by two measures; denies the beaten a hearing; frowns, glares, then smiles over the two, i0109, i0114–i0118, i0123, i0127 | Seen for one evening | first sustained evidence in speech | 4.7 |
+| HQ-CS-0078 | Lev | Defines the ace by points, announces and carries out the block, asks for a ball and gets it, i0163–i0167, i0178 | Beginner's gaps, by Kenma's account | first evidence | 4.9, 4.10 |
+| HQ-CS-0079 | Tsukishima | Teaches the pair when asked; thinks it impossible to stop Ushijima, i0031–i0037 | Gives no reason | CONTINUED | 4.2 |
+| HQ-CS-0080 | Ukai | Turns to the left side for the moment and suspects himself of timidity, i0183 | Does not say so | REVEALED | 4.10 |
+| HQ-CS-0081 | Nekomata | Wishes Karasuno to change rather than settle, and does not tell them, i0165, i0168–i0169, i0183, i0189 | Ownership of i0190–i0191 open (HQ-D-0001) | CONTINUED | 4.9, 4.10 |
+| HQ-CS-0082 | Azumane | Named for the attack by Ukai; crossed by Hinata's jump, looks hard at him, says that he is unhurt, looks in silence, i0183, i0186, i0188–i0189 | What he thinks is not given | OPEN | 4.10, 5.5 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0106 | Hinata → Kageyama (updates 0098) | One request, for higher contact; one announcement, open eyes | i0083, i0191 | 4.4, 4.10 |
+| HQ-REL-0107 | Kageyama → Hinata (updates 0099) | Agrees with a word; decides on more of the ordinary quick; no answer to the announcement shown | i0083, i0180, i0191 | 4.10, 5.3 |
+| HQ-REL-0108 | Hinata ↔ Yachi | Pupil and teacher; he gives her the word “fight” and the step of saying it, she gives him the poster's title | i0056–i0059, i0091–i0094, i0098–i0100 | 4.3 to 4.6 |
+| HQ-REL-0109 | Shimizu → Yachi | Chooses, reassures and admits her | i0044–i0051, i0090, i0102 | 4.3, 4.5 |
+| HQ-REL-0110 | Mother → Yachi | Warns against half-heartedness, wants her to become strong and says so only to another, then teaches by questions | i0088–i0089, i0095–i0097 | 4.5, 4.6 |
+| HQ-REL-0111 | Ushijima ↔ Hinata | Will not hear a loser; Hinata declares that he will beat him; remembers his name | i0118, i0120–i0123, i0127 | 4.7 |
+| HQ-REL-0112 | Ushijima → Kageyama; Kageyama → Oikawa (updates 0097) | A setter who does not serve him is not needed; will surpass Oikawa, whom Ushijima calls an excellent player | i0114–i0115, i0126 | 4.7 |
+| HQ-REL-0113 | Lev ↔ Hinata | Mutual admiration, then an announced contest | i0161–i0164, i0178 | 4.9 |
+| HQ-REL-0114 | Lev → Kenma | Demands a ball and gets it; careless of forms, which Kenma does not mind | i0166–i0168 | 4.9 |
+| HQ-REL-0115 | Azumane → Hinata (updates 0035) | A hard look in the air, reassurance, a silent look | i0186, i0188–i0189 | 4.10 |
+| HQ-REL-0116 | Saeko → Hinata | Gives him an account of the ace from one bad day of the Little Giant | i0142–i0145 | 4.8 |
+| HQ-REL-0117 | Hinata, Kageyama → Tsukishima (updates 0083) | Have to ask, Kageyama with great effort; are taught | i0031–i0037 | 4.2 |
+
+Other ties: scoped no change.
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0086 | 食欲, 貪欲, 欲 (“appetite”, “greed”, “desire”) | Yachi of the boys' reason; untailed lettering; title | i0073, i0190–i0191 | 6 |
+| HQ-L-0087 | 言え (“say it”) | Yachi's thought to herself; unowned lettering over Hinata; each completes the sentence of the panel before. Two unlike uses; Hinata's 言えば? (“why not tell her?”) prepares the first | i0092, i0094, i0190 | 3.4, 6 |
+| HQ-L-0088 | エース (“ace”), extends HQ-L-0056 | Five definitions; ruby on 俺 (“me”) and on Azumane's name | i0114, i0116, i0145, i0163, i0189 | 4.7 to 4.10 |
+| HQ-L-0089 | 村人B (“villager B”) | Yachi of her part in life; Hinata of its dignity; her shout | i0069, i0084, i0094 | 4.4, 4.5 |
+| HQ-L-0090 | 一歩出遅れ (“one step late”), extends HQ-L-0065 | Shimizu: such a one cannot catch him; Sugawara: even so the block is high | i0082–i0083, i0182 | 4.10 |
+| HQ-L-0091 | 捥ぎ獲る, 奪う (“wrest”, “snatch”) | Lev of points; Ukai of a teammate's ball | i0163–i0164, i0189 | 4.9, 4.10 |
+| HQ-L-0092 | 進化, 安定 (“evolution”, “stability”) | Nekomata's pair; the closing lettering | i0165, i0168–i0169, i0183, i0189–i0191 | 4.9, 4.10 |
+| HQ-L-0093 | 無意識 (“unconscious”) | Sawamura of Hinata's pressure; Ukai of his jump | i0072, i0188 | 4.4, 4.10 |
+| HQ-L-0094 | 本気 (“in earnest”), extends HQ-L-0081 | Yachi of what she has never done; her mother of what is owed | i0056, i0088 | 4.3, 4.5 |
+| HQ-L-0095 | フワッ, ぎゅん! (“floaty”, “zoom”) | The pair's own names for the two quicks | i0180, i0191 | 6 |
+| HQ-L-0096 | Four accounts of effort | No reason needed; like hunger; owed to the earnest; interest comes from doing. They answer different questions | i0072–i0073, i0088, i0090 | 4.5 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0023 | Whole club | Study before examinations, at school and in two homes | Memory, asking and teaching apart from play | i0029–i0045, i0053–i0060 |
+| HQ-O-0024 | Yachi and her mother | A flat, a working evening, a street, a corrected draft | First sustained home life so far | i0085–i0097 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0017 | Hinata | Question without an answer, defence of others, declaration to a stranger, doubt in thought, announcement; first glimpse of his home | His own account of why the eyes | NOT_ASSESSED for modelling |
+| HQ-MC-0018 | Yachi | Inner comic stories, polite talk, self-judgement, shout, work | Conduct as manager over time | NOT_ASSESSED for modelling |

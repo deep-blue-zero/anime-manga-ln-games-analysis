@@ -258,3 +258,81 @@ Frozen on 2026-12-27 before any page of the volume and before its chapter titles
 | HQ-F-0033 | If Karasuno lose, the last error is shared, its owner blames himself, and the first answer comes from outside the pair | Blame or silence | Supported with a change, i0132, i0139: the captain denies that it was an error |
 | HQ-F-0034 | Kageyama speaks to a hitter about a choice or toss, and the longer account comes from another | He explains himself | Supported in part, i0139, i0165, i0131, i0137: he speaks of being read and of a standard, not of why he chose |
 | HQ-F-0035 | Aoba Jōsai answer the decoy by assigning watchers and by reading Kageyama | By reach and reaction alone | Half refuted, i0009–i0015: they leave the runner unblocked; the reading of Kageyama is supported, i0131 |
+
+## Volume 09
+
+Arguments are in the [volume reading](../readings/HQ_COL_V09_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V09 unless marked V01 to V08.
+
+Evidence rows were checked against the image on 2026-12-27 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0182 | i0010–i0011, i0020–i0025 | OBSERVATION | Invitation through a connection; the condition of the examinations; Sawamura on the four | 4.1 |
+| HQ-E-0183 | i0031–i0038, i0133–i0134 | OBSERVATION | Asking and teaching; the signs named at once; two failed papers and their reported reasons | 4.2 |
+| HQ-E-0184 | i0033–i0034, i0051, i0090 | SELF_REPORT | Shimizu on her work, on a successor and on her own beginning | 4.3, 4.5 |
+| HQ-E-0185 | i0071–i0073 | OBSERVATION, SELF_REPORT | Yachi's question, Hinata's counter-question, Kageyama's comparison with hunger | 4.4 |
+| HQ-E-0186 | i0074–i0075 | INFERENCE by a character | Ōginishi's coach takes the lost match as a sign of strength | 4.4 |
+| HQ-E-0187 | i0082–i0083 | OBSERVATION | Freak quick scores; “one step late”; request for a higher contact, granted with a word | 4.4 |
+| HQ-E-0188 | i0085, i0088–i0089, i0092–i0095 | OBSERVATION | First draft of the poster; the mother's sentence and her unheard wish; the command to herself, the shout, the answer | 4.5 |
+| HQ-E-0189 | i0095–i0103 | OBSERVATION | Poster by Yachi, with her mother's advice and Hinata as its figure; telephone; jacket and greeting | 4.6 |
+| HQ-E-0190 | i0109, i0114–i0118 | OBSERVATION | Ushijima on being watched, on the setter who does not serve him, on Oikawa and on the beaten | 4.7 |
+| HQ-E-0191 | i0120–i0123, i0126 | OBSERVATION | Hinata takes the ball and declares; Kageyama will surpass Oikawa | 4.7 |
+| HQ-E-0192 | i0142–i0146 | Testimony of a character | Saeko on the Little Giant's bad day, the ace's pride and its effect on others; what Hinata repeats of it | 4.8 |
+| HQ-E-0193 | i0151–i0153, i0157 | OBSERVATION, SELF_REPORT | The grazed quick, the first win, and Hinata's doubt on the same evening | 4.9 |
+| HQ-E-0194 | i0162–i0164, i0168 | OBSERVATION | Hinata's praise, Lev's claim and definition, Yamamoto's objection, “with my own hand”, Lev's announcement | 4.9 |
+| HQ-E-0195 | i0165, i0168–i0169 | OBSERVATION, lettering without tail | A quick that scores; Naoi's praise; Nekomata's doubt | 4.9 |
+| HQ-E-0196 | i0166–i0168 | OBSERVATION | Lev calls for a ball meant for the left and is given it | 4.9, 4.10 |
+| HQ-E-0197 | i0175–i0179, i0183 | OBSERVATION, INFERENCE by a character | Quick past Lev; observation of the shut eyes; block after a late start; Ukai's two reasons and his supposition of watchfulness | 4.10 |
+| HQ-E-0198 | i0180–i0182 | OBSERVATION | Kageyama's remedy, Kenma's forecast of it, a decoy that works and does not help | 4.10 |
+| HQ-E-0199 | i0183–i0184 | OBSERVATION | Ukai's order for the moment, his doubt; Hinata's shiver and wish to be stronger | 4.10 |
+| HQ-E-0200 | i0185–i0189 | OBSERVATION, SELF_REPORT, INFERENCE by a character | Short second ball, calls, eye on the ball, collision; Hinata's account; Ukai's impression; three looks | 4.10 |
+| HQ-E-0201 | i0190–i0191 | OBSERVATION, lettering without tail | The command, the announcement, no answer, the empty nest | 4.10 |
+
+Earlier pages reopened for these rows: V02 i0012–i0015; V04 i0104–i0107; V08 i0121–i0124.
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0002.v7 | Expecting the freak quick was not enough in V02 to V07; a forecast of the setter's choice, a call and three timely jumps were enough once in V08. In V09 one blocker, beaten by it once, started late and stopped it without a forecast being drawn; he had announced it. It scored four times, once grazed | high for the cases | HQ-E-0187, 0193, 0194, 0195, 0197 | Nekoma may have prepared Lev, as Ukai supposes; no page shows it | It scores regularly against such a blocker, or a changed form of it does |
+| HQ-C-0012.v8 | A hitter's wish counts in Kageyama's judgement of a toss; in V07 he asked two hitters. No page was found in V08 or V09 on which he asks a hitter's wish. In V09 Hinata makes one request, granted with a word, and one announcement, not answered | high for the bounded negative, moderate for the comparison | HQ-E-0187, 0198, 0201 | Hinata's wishes come unasked | He asks again, or ignores or refuses the announcement |
+| HQ-C-0018.v4 | Hitting remains Hinata's measure. He now considers the title of ace on Lev's definition by points, which he quotes without “the most” and to which he adds “with my own hand”. He does not call himself the ace | moderate | HQ-E-0192, 0194, 0199 | A quotation is no acceptance | He claims the title, or returns to the decoy's role by his own word |
+| HQ-C-0022.v2 | Hinata's looking at the ball began with him in V04, where Ukai interpreted it and Kageyama made it possible. In V09 the decision about the fast quick is again his own, after a doubt older than the block and against two other plans of the same day | high for the sequence | HQ-E-0193, 0198, 0199, 0201 | What suggested open eyes is not said. The collision is another act and no step towards it | Kageyama or another makes it possible, refuses it, or proves to have suggested it |
+| HQ-C-0035.v4 | Ukai, Oikawa and Ennoshita measure a setter by what he draws from his hitters, and Sugawara shares the idea. Ushijima uses this measure to praise Oikawa and a second, whether the setter serves the ace, to dismiss Kageyama | high for the statements, moderate for the history | HQ-E-0190 | His judgement of Kageyama rests on a middle-school match | A setter is shown who meets one measure and fails the other |
+| HQ-C-0040.v3 | Karasuno's own people reckoned its strength in two steps, everyone's strength first and the pair beyond it. In V09 they revise the second step: Hinata doubts that the attack will last, Kageyama and Ukai use it less for the moment and against this opponent | high for Hinata, moderate for the others | HQ-E-0193, 0198, 0199 | The first win of the camp comes in a set in which the pair plays | The attack is given up, or trusted again in a new form |
+| HQ-C-0044.v1 | “Ace” is defined in V09 in at least five ways: whom a setter must serve (Ushijima), a pride that rouses the others (Saeko), a wing spiker (Hinata), one who can also defend (Yamamoto, as quoted), whoever takes most points (Lev). Only Saeko's says what an ace does for the others, and no page of i0145–i0191 shows Hinata taking that part up | high for the definitions, moderate for the omission | HQ-E-0190, 0192, 0194 | Jokes and boasts of the moment; the word keeps the sense of V03 | How Azumane or Tanaka answers, and whether Hinata's claim rouses them |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0073 | HQ-C-0002 | REVISE: v6 to v7 | Old: a forecast of the setter, a call and three jumps were enough once. New: its test is met, one late blocker stops it without a forecast drawn | HQ-E-0197 |
+| HQ-R-0074 | HQ-C-0012 | REVISE: v7 to v8 | Old: no question found in V08. New: none in V09 either; one request and one announcement come unasked | HQ-E-0187, 0201 |
+| HQ-R-0075 | HQ-C-0018 | REVISE: v3 to v4 | Old: hitting is his ordinary measure. New: joined to the title of ace, which he considers | HQ-E-0194 |
+| HQ-R-0076 | HQ-C-0022 | REVISE: v1 to v2 | Old: the looking of V04. New: a second beginning, about the fast quick; its possibility open | HQ-E-0201 |
+| HQ-R-0077 | HQ-C-0035 | REVISE: v3 to v4 | Old: one measure. New: Ushijima has two | HQ-E-0190 |
+| HQ-R-0078 | HQ-C-0040 | REVISE: v2 to v3 | Old: the second step has failed once. New: its own people revise it | HQ-E-0193, 0198 |
+| HQ-R-0079 | HQ-C-0021.v1, HQ-C-0042.v1 | PRESERVE with new cases | 0021 describes V04; the stop at i0178 without a drawn assignment favours its rival, reach alone, to a moderate degree. For 0042 the test is not met: Ushijima is an adversary, Nekomata speaks of a method; the Ōginishi coach reads the defeat as strength | HQ-E-0186, 0190, 0195, 0197 |
+| HQ-R-0080 | HQ-C-0010.v5, HQ-C-0011.v5, HQ-C-0014.v8, HQ-C-0031.v3, HQ-C-0033.v1, HQ-C-0038.v1, HQ-C-0039.v2, HQ-C-0043.v1 | PRESERVE | Unchanged. New cases: V02 i0015 as the earlier wording for 0010; Sugawara very probably setting in Kageyama's absence for 0014; a jump that draws Lev, foreknowledge again not shown, for 0011; membership without any question of playing for 0033; Kageyama makes Oikawa his measure in words for 0039; the promise to the school touched once for 0043 | i0023, i0102, i0126, i0148, i0181 |
+| HQ-R-0081 | HQ-C-0041.v1 | OPEN | No use of Oikawa's inference about trust found on i0007–i0191 | none |
+| HQ-R-0082 | HQ-C-0003.v1, HQ-C-0005.v1, HQ-C-0007.v2, HQ-C-0008.v4, HQ-C-0013.v4, HQ-C-0017.v3, HQ-C-0026.v2, HQ-C-0028.v1, HQ-C-0032.v3, HQ-C-0034.v1, HQ-C-0036.v2, HQ-C-0037.v1 | PRESERVE | Unchanged, without new evidence of weight. Lev's call at i0166 is a further case for 0032 | i0166–i0167 |
+
+Propagation: HQ-CS-0073, HQ-CS-0074, HQ-REL-0106, HQ-REL-0107 and HQ-CD-0040 to HQ-CD-0042 follow the new wordings. HQ-DEP-0001: the portrait of Kageyama is to be written from HQ-C-0012.v8.
+
+### Disputes
+
+No new dispute. HQ-D-0001: i0165, i0168–i0169, i0183 and i0189 stand beside Nekomata's face; i0190–i0191 have no such ground. HQ-D-0005: for the instrument, two strangers describe the quick as the setter's technique alone (i0176); against it, Hinata's request (i0083) and announcement (i0191). HQ-D-0002, HQ-D-0003, HQ-D-0006 and HQ-D-0008: no new evidence.
+
+### Forecasts
+
+Frozen on 2026-12-27 before any page of the volume and before its chapter titles were seen. General prior familiarity limits the credit of all five. Graded by the principal and checked by the reviewer; not an independent held-out test.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0036 | Takeda's “Tokyo” is a practice trip that brings Karasuno together with Nekoma | Only the goal, or another host | Supported, i0010–i0014 |
+| HQ-F-0037 | Hinata finds the present form of the pair's attack insufficient and asks for a change; Kageyama does not agree at once | More practice of the same, or Kageyama proposes the change | Supported in part, i0153, i0191: he announces and does not ask; the answer is not shown |
+| HQ-F-0038 | An obstacle from school stands between some players and the summer practice | The matter ended with the third-years' decision | Supported, i0020–i0023, i0133 |
+| HQ-F-0039 | An ordinary scene outside the gymnasium changes what is known of a person | Only comic use | Supported, i0087–i0089, i0142–i0145 |
+| HQ-F-0040 | The first encounters with strong strangers show Karasuno losing or failing more than winning | Early success | Supported for the camp, i0152 |
