@@ -3,14 +3,14 @@ title: "Overlord — Source register"
 artifact_id: OVL_SOURCE_REGISTER
 artifact_type: source_register
 series: overlord
-version: "1.13"
+version: "1.15"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: OVL-INITIAL
 authority_scope: "C1-verified witness bindings, component classification, exclusions and activation boundaries"
-source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01–V07 closed (OVL-TX-0001/OVL_CP01/OVL-REV-0003, OVL-TX-0002/OVL-REV-0004, OVL-TX-0003/OVL-REV-0005, OVL_CP02/OVL-REV-0006/OVL-REV-0007, OVL-TX-0004/OVL-REV-0008, OVL-TX-0005/OVL-REV-0009, OVL-TX-0006/OVL-REV-0010, OVL_CP03/OVL-REV-0011, OVL-TX-0007/OVL-REV-0012)"
+source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01–V08 closed (OVL-TX-0001/OVL_CP01/OVL-REV-0003, OVL-TX-0002/OVL-REV-0004, OVL-TX-0003/OVL-REV-0005, OVL_CP02/OVL-REV-0006/OVL-REV-0007, OVL-TX-0004/OVL-REV-0008, OVL-TX-0005/OVL-REV-0009, OVL-TX-0006/OVL-REV-0010, OVL_CP03/OVL-REV-0011, OVL-TX-0007/OVL-REV-0012, OVL-TX-0008/OVL-REV-0013)"
 canonical_home: series/overlord/OVL_SOURCE_REGISTER.md
 created: 2026-11-15
 last_updated: 2026-12-27
@@ -62,7 +62,7 @@ On 2026-12-26, deterministic container verification independently recomputed exa
 | `OVL-JP-V05-W01` | オーバーロード5　王国の漢たち ［上］ | 6,195,254 | `4dd8eaba8cc467e5779f9c82d7c304397fe5363a88225c3f3e754efad5a74897` | 37 / 33 | `2017-12-01` (`ver.003`); print `2014-01-09` 1st / `2017-04-15` 17th | `ADMITTED_CLOSED` (`OVL-TX-0005`, upper; closed before `V06`) |
 | `OVL-JP-V06-W01` | オーバーロード6　王国の漢たち ［下］ | 9,793,532 | `0f88cecd8bc4e9c743cf402e3947fb70d1c259929e66e134feb6e82592e499dd` | 43 / 37 | `2017-12-01` (`ver.002`); print `2014-02-12` 1st / `2017-04-15` 17th | `ADMITTED_CLOSED` (`OVL-TX-0006`, lower; closed after `V05`) |
 | `OVL-JP-V07-W01` | オーバーロード7　大墳墓の侵入者 | 8,876,088 | `1f11a9b2ea411a3f4be25206c42562a9bdf8243ce592d22b738b2477ffdd2b19` | 39 / 28 | `2017-12-01` (`ver.005`); print `2014-09-11` 1st / `2017-04-15` 16th | `ADMITTED_CLOSED` (`OVL-TX-0007`) |
-| `OVL-JP-V08-W01` | オーバーロード8　二人の指導者 | 10,058,054 | `23289ac84ebcbe23640b6edf1588549944ae83ef31300233cf45f0bb0ab61ba6` | 43 / 26 | `2017-12-01` (`ver.002`); print `2015-01-07` 1st / `2017-04-15` 15th | `VERIFIED_UNADMITTED` |
+| `OVL-JP-V08-W01` | オーバーロード8　二人の指導者 | 10,058,054 | `23289ac84ebcbe23640b6edf1588549944ae83ef31300233cf45f0bb0ab61ba6` | 43 / 26 | `2017-12-01` (`ver.002`); print `2015-01-07` 1st / `2017-04-15` 15th | `ADMITTED_CLOSED` (`OVL-TX-0008`) |
 | `OVL-JP-V09-W01` | オーバーロード9　破軍の魔法詠唱者 | 10,063,118 | `5d8afa71d36d07c7ff71b8c6228e38c74e0840a8985e03537d5562463678e3c1` | 41 / 29 | `2017-12-01` (`ver.004`); print `2015-07-10` 1st / `2017-04-15` 13th | `VERIFIED_UNADMITTED` |
 | `OVL-JP-V10-W01` | オーバーロード10　謀略の統治者 | 9,186,006 | `e0e5a94623a32f23d6a4d6de0047f0b4389f2af00785c502032ee44b0a64e2b3` | 38 / 29 | `2017-12-01` (`ver.003`); print `2016-06-10` 1st / `2017-04-15` 7th | `VERIFIED_UNADMITTED` |
 | `OVL-JP-V11-W01` | オーバーロード11　山小人の工匠 | 7,964,055 | `10e4d1ad8a0ce90cba09ec5c702c4de0958db038b3bde3649cc35854b7b9b968` | 41 / 46 | `2017-12-01` (`ver.004`); print `2016-10-12` 1st / `2017-04-15` 5th | `VERIFIED_UNADMITTED` |
@@ -161,11 +161,24 @@ Independent non-narrative `TEXT` (`S37`, `S05`, `S34`) and `STILL_IMAGE` (`S04`,
 | `S01`–`S04`, `S06` | Cover, `2` front color plates (`kuchie-001`–`002`), title page, illustrated ToC | `POST_FREEZE_PARATEXT_ART` | `5` page images; withheld strictly until V07 prose-end freeze (`S26 P0080`) |
 | `S05`, `S07`, `S37`, `S39` | Caution notice, text ToC (`S07` prints `３章　大噴墓` sic), design credit, retailer watermark (`S39-I01`) | `EXCLUDED_APPARATUS` | `25` non-narrative `<p>` + `1` custodian-verified vendor logo (`S39-I01`); excluded from narrative |
 | `S08`, `S10`–`S11`, `S13`–`S14`, `S16`–`S17`, `S19`, `S22`–`S23`, `S25` | Prologue, Ch. 1–4 paired spreads (incl. Ch. 3 mid-chapter spread `S19`), and Epilogue opener illustration | `ADMITTED_NARRATIVE_ART` | `11` in-position original illustrations (`STILL_IMAGE` lane) |
-| `S09`, `S12`, `S15`, `S18`, `S20`–`S21`, `S24`, `S26` | Main narrative prose (Prologue, Ch. 1, Ch. 2, Ch. 3 split across `S18`/`S20`, `S21` unindexed Intermission, Ch. 4, Epilogue) | `ADMITTED_NARRATIVE_TEXT` | `8` spine XHTMLs; `3,896` `<p>` (`3,808` non-empty); `772` ruby annotations; `2` emphasis spans (`S15 P0263`, `S24 P0136`); `2` inline gaiji (`S15 P0867` `2.0`, `S24 P0879` `!!!`) |
+| `S09`, `S12`, `S15`, `S18`, `S20`–`S21`, `S24`, `S26` | Main narrative prose (Prologue, Ch. 1, Ch. 2, Ch. 3 split across `S18`/`S20`, `S21` unindexed Intermission, Ch. 4, Epilogue) | `ADMITTED_NARRATIVE_TEXT` | `8` spine XHTMLs; `3,896` `<p>` (`3,808` non-empty); `772` ruby annotations; `2` emphasis spans (`V07 S15 P0263`, `V07 S24 P0136`); `2` inline gaiji (`V07 S15 P0867` `2.0`, `V07 S24 P0879` `!!!`) |
 | `S27`–`S33` | Back-of-book character sheets (`キャラクター紹介`, divider + `6` character sheets) | `POST_FREEZE_PARATEXT_ART` | `7` page images; inspected post-prose-freeze strictly as labeled paratext |
 | `S34` | Creator afterword (`あとがき`) | `POST_FREEZE_PARATEXT_TEXT` | `20` `<p>` (`13` non-empty); inspected post-prose-freeze strictly as creator commentary (future-volume remarks quarantined) |
 | `S35`, `S36` | Illustrator postscript sketch (`Postscript by So-bin`) & closing decorative endpiece spread | `POST_FREEZE_PARATEXT_ART` | `2` page images; custodian-screened and cleared of future-volume spoiler/ad risk (`2026-12-27`) |
 | `S38` | Bibliographic colophon (`奥付`) | `BIBLIOGRAPHIC_ONLY` | `19` `<p>`; custodian-verified (`ver.005`, 1st print `2014-09-11`, 16th printing base `2017-04-15`) |
+
+**`OVL-JP-V08-W01` verified component partition (`43/43` spine members; `4,451/4,451` paragraphs round-trip verified; `26` spine image occurrences = `24` page images + `2` inline gaiji occurrences of a single verified tate-chū-yoko glyph `!!!` in `S14` and `S27`; screened by isolated `V08 Quarantined Source Custodian` on 2026-12-27):**
+
+| Spine range | Member class | Admission / disclosure lane | Scope & counts |
+| --- | --- | --- | --- |
+| `S01`–`S04`, `S06` | Cover, `2` front color plates (`kuchie-001`–`002`), title page, illustrated ToC | `POST_FREEZE_PARATEXT_ART` | `5` page images; withheld strictly until V08 prose-end freeze (`S29 P0093`) |
+| `S05`, `S07`, `S41`, `S43` | Caution notice, text ToC (`第１話` / `第２話`), design credit, retailer watermark (`S43-I01`) | `EXCLUDED_APPARATUS` | `19` non-narrative `<p>` + `1` custodian-verified vendor logo (`S43-I01`); excluded from narrative |
+| `S08`–`S09`, `S12`, `S16`, `S19`–`S20`, `S23`, `S28` | Episode 1 paired opener (`S08`–`S09`) + `2` mid-episode plates (`S12`, `S16`) and Episode 2 paired opener (`S19`–`S20`) + `2` mid-episode plates (`S23`, `S28`) | `ADMITTED_NARRATIVE_ART` | `8` in-position original illustrations (`STILL_IMAGE` lane) |
+| `S10`–`S11`, `S13`–`S15`, `S17`–`S18`, `S21`–`S22`, `S24`–`S27`, `S29` | Main narrative prose (Episode 1 across `7` spine files `S10`–`S18` [`2,421` `<p>`]; Episode 2 across `7` spine files `S21`–`S29` [`1,970` `<p>`]) | `ADMITTED_NARRATIVE_TEXT` | `14` spine XHTMLs; `4,391` `<p>` (`4,290` non-empty); `784` ruby annotations; `1` emphasis span (`V08 S13 P0343`); `2` inline gaiji `!!!` (`V08 S14 P0130`, `V08 S27 P0135`) |
+| `S30`–`S37` | Back-of-book character sheets (`キャラクター紹介`, `2` dividers + `6` character sheets) | `POST_FREEZE_PARATEXT_ART` | `8` page images; inspected post-prose-freeze strictly as labeled paratext |
+| `S38` | Creator afterword (`あとがき`) | `POST_FREEZE_PARATEXT_TEXT` | `22` `<p>` (`13` non-empty); inspected post-prose-freeze strictly as creator commentary (future-volume remarks quarantined) |
+| `S39`, `S40` | Illustrator postscript sketch (`Postscript by So-bin`, signed `そうびん`) & closing decorative endpiece spread | `POST_FREEZE_PARATEXT_ART` | `2` page images; custodian-screened and cleared of future-volume spoiler/ad risk (`2026-12-27`) |
+| `S42` | Bibliographic colophon (`奥付`) | `BIBLIOGRAPHIC_ONLY` | `19` `<p>`; custodian-verified (`ver.002`, 1st print `2015-01-07`, 15th printing base `2017-04-15`, `©Kugane Maruyama 2014`) |
 
 ## First-start source and locator gate
 
