@@ -94,3 +94,96 @@ Other ties: scoped no change.
 |---|---|---|---|---|
 | HQ-MC-0032 | Yamaguchi | Apology, request, play, thought, promise, advice taken | Home; talk with Tsukishima about the serve | NOT_ASSESSED for modelling |
 | HQ-MC-0033 | Kyōtani (extends HQ-MC-0029) | As there; and memory, a calm scene, others' appeals | His own reasons in words | NOT_ASSESSED for modelling |
+
+## Volume 17
+
+Arguments are in the [volume reading](../readings/HQ_COL_V17_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V17 unless marked V01 to V16.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-101 | 大平獅音 | おおひら れおん, i0134 | Ōhira Reon | i0129; i0134 | Shiratorizawa third-year, wing spiker, 182 cm |
+| HQ-SUB-102 | 天童覚 | てんどう さとり, i0134 | Tendō Satori | i0131; i0134 | Shiratorizawa third-year, middle blocker, 187 cm |
+| HQ-SUB-103 | 五色工 | ごしき つとむ, i0135 | Goshiki Tsutomu | i0131; i0135 | Shiratorizawa first-year, wing spiker, 181 cm |
+| HQ-SUB-104 | 白布賢二郎 | しらぶ けんじろう, i0135 | Shirabu Kenjirō | V08 i0172; i0135 | Shiratorizawa second-year, setter, number 10, 174 cm; formerly listed as the unnamed fair-haired setter |
+| HQ-SUB-105 | 川西太一 | かわにし たいち, i0135 | Kawanishi Taichi | i0135 | Shiratorizawa second-year, middle blocker, 188 cm |
+| HQ-SUB-106 | 山形隼人 | やまがた はやと, i0135 | Yamagata Hayato | i0135 | Shiratorizawa third-year, libero, 174 cm |
+| HQ-SUB-107 | 田代秀水 | たしろ ひでみ, i0090 | Tashiro Hidemi | i0090 | Captain of Karasuno two years before |
+| HQ-SUB-108 | 温田兼生 | ゆだ かねお, i0188 | Yuda Kaneo | i0188 | Aoba Jōsai third-year, wing spiker |
+| HQ-SUB-109 | 沢内求 | さわうち もとむ, i0188 | Sawauchi Motomu | i0188 | Aoba Jōsai third-year, middle blocker |
+| HQ-SUB-110 | 志戸平介 | しど へいすけ, i0188 | Shido Heisuke | i0188 | Aoba Jōsai third-year, wing spiker |
+| HQ-SUB-111 | Unnamed | None | None | i0029 | The man who speaks to the boy Oikawa; a dark shape, then without a head |
+| HQ-SUB-112 | Unnamed | None | None | i0098 | The man in a cap in the stand, two years before and now (i0098, i0115, i0171) |
+
+**Name records.** HQ-SUB-053 Ushijima: ruby for the full name again at i0134 and in the profile, i0168: 189.5 cm, 84.8 kg, born 13 August, power 5 and thought 3 of 5. HQ-SUB-097 Kurokawa: 黒川広樹, くろかわ ひろき (Kurokawa Hiroki), i0090, there a second-year and wing spiker. HQ-SUB-052 Michimiya: 道宮結, みちみや ゆい (Michimiya Yui), i0111. The opponent of the summer two years before is 新井川 (Araikawa), i0098.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0189 | Hinata | Jumps at a ball in a team-mate's space and apologizes; shouts for the last ball and scores past three blockers off a hand; is overcome before the final, i0009–i0016, i0054–i0062, i0133 | The hand is not shown to be meant; without the change of path Oikawa might have dug it, i0070 | CONDUCT | 4.1, 4.3, 4.7 |
+| HQ-CS-0190 | Kageyama | Scores with one hand on the second touch; gives Hinata the last ball before three blockers; tells Oikawa that he cannot get cocky, i0022–i0024, i0052–i0060, i0071 | He gives no reason; Ukai withdraws the one he had supposed, i0069 | CONDUCT | 4.1, 4.3, 4.4 |
+| HQ-CS-0191 | Sugawara | Serves under the fear of ending the match; saves by a call and later with the face, sets once; loses his composure for the others at the final, i0009, i0020, i0035, i0053, i0141 | He explains nothing; nobody mentions the second save | CONDUCT | 4.1 to 4.3, 4.7 |
+| HQ-CS-0192 | Tsukishima | Finds that he had expected to lose the duel, “as if that were natural”; corrects his place before Ushijima; gives up the first set, i0173–i0177, i0181 | The click of the tongue is all that shows feeling; “anything is fine by me”, i0104 | REVEALED | 4.9 |
+| HQ-CS-0193 | Nishinoya | Offers himself against Ushijima; asks for three balls and names the price; brings up a serve, i0149, i0159–i0163, i0183–i0187 | No spike of Ushijima's is received cleanly | CONDUCT | 4.8, 4.9 |
+| HQ-CS-0194 | Sawamura | Two years before: overhears the captain's doubt, stays to practise, learns while fetching balls; now states the aim of the title, without naming its source, i0089–i0103 | The reform did not win, i0098 | REVEALED | 4.5 |
+| HQ-CS-0195 | Azumane, Tanaka | Azumane hits a third touch from deep in the court; Tanaka saves with one fist and answers a show of strength with another; both stop before one ball, i0044, i0048–i0049, i0125–i0127, i0140 | Nerves or the double call | CONDUCT | 4.2, 4.3, 4.6, 4.7 |
+| HQ-CS-0196 | Oikawa | Jokes with a reserve about talent; sets the length of the net from outside the court; judges the last ball right and loses it; denies that anything is over; thanks his team in one sentence, i0030–i0031, i0038–i0062, i0078–i0083, i0188–i0197 | On Ushijima's measure, winning now, he gives no answer | CONDUCT | 4.2 to 4.4, 4.10 |
+| HQ-CS-0197 | Iwaizumi | Meets the long set exactly and is dug; condemns himself as ace, is struck on the back without a word; tells Oikawa what his life will be like, i0042, i0074–i0075, i0191, i0195–i0197 | The prophecy is his own opinion | REVEALED | 4.2, 4.4, 4.10 |
+| HQ-CS-0198 | Kyōtani, Yahaba, Watari, Kunimi, Kindaichi | Kyōtani saves another's ball, goes home, hits furiously elsewhere; Yahaba hears of talent and later roars in the bath; the others practise, watch or lie awake, i0029–i0031, i0051, i0189, i0198 | Kyōtani does not say for whom he plays | CONDUCT | 4.2, 4.3, 4.10 |
+| HQ-CS-0199 | Ushijima | Advises Oikawa not to mistake the way again; calls the place where he is the strongest; encourages Goshiki seriously; scores over and past every block, i0078–i0081, i0131, i0142–i0180 | One serve goes out, i0178; he shows no doubt | CONDUCT | 4.4, 4.7 to 4.9 |
+| HQ-CS-0200 | Tashiro | Praises a high aim in public, doubts his practice at night; after the defeat tells three first-years to seize a chance if it comes, i0090–i0091, i0097, i0099–i0100 | His own team lost in the second round | First evidence | 4.5 |
+| HQ-CS-0201 | Ukai, Takeda | Ukai credits the practice matches; explains sum and product; builds on what cannot be stopped; praises two lost balls. Takeda wants thanks after the win, i0088, i0120–i0125, i0130–i0131, i0157–i0165 | Insight or encouragement is not decided | CONTINUED | 4.5 to 4.8 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0220 | Oikawa → Kageyama, and back (updates 0195, 0217) | One win and one loss each, “don't get cocky”; calls him strong to a third person, since he is no longer alone, and ranks him below himself; Kageyama: “I can't” | i0070–i0071, i0082 | 4.4, 5.2 |
+| HQ-REL-0221 | Oikawa ↔ Iwaizumi (updates 0192) | A silent blow on the back; each claims the greater regret; “the partner I am proud of”, and the promise to beat him | i0075, i0191, i0195–i0197 | 4.4, 4.10, 5.2 |
+| HQ-REL-0222 | Oikawa → Yahaba | Answers his sigh with a joke and one serious sentence | i0029–i0031 | 4.2 |
+| HQ-REL-0223 | Oikawa ↔ his third-years (updates 0194) | Blows without words after the match; thanks in one sentence, against resistance, and tears | i0075–i0076, i0192–i0194 | 4.4, 4.10 |
+| HQ-REL-0224 | Ushijima ↔ Oikawa | Advice about the way; the refusal, with the insult kept as his own word; a warning of others | i0077–i0083 | 4.4 |
+| HQ-REL-0225 | Hinata, Kageyama → Ushijima (updates 0147) | One sentence spoken by two: they will show him the power of those raised on concrete | i0084 | 4.4 |
+| HQ-REL-0226 | Tashiro → Sawamura, Sugawara, Azumane; Sawamura → Tashiro | Leaves them a condition and no promise; Sawamura keeps the aim and does not name him | i0099–i0103 | 4.5, 5.2 |
+| HQ-REL-0227 | Sawamura ↔ Kurokawa | A rebuke for standing where the ball came, which proves the method | i0091, i0095–i0096 | 4.5 |
+| HQ-REL-0228 | Michimiya → Sawamura (updates 0132) | Hands him an amulet, says that it is for everybody, groans when he has gone | i0112 | 4.6 |
+| HQ-REL-0229 | Nishinoya → Sawamura, Azumane | Asks them to pay three balls for his learning; they nod | i0149 | 4.8 |
+| HQ-REL-0230 | Ukai ↔ Nishinoya | Takes a boast at its word and gives him the open line | i0159–i0160 | 4.8 |
+| HQ-REL-0231 | Akiteru → Tsukishima (updates 0175) | Comes in disguise against his wish, is seen; praises his sobriety to others | i0119, i0172–i0173 | 4.9, 5.2 |
+| HQ-REL-0232 | Kuroo → Tsukishima (updates 0136) | His sentence on one point worth a hundred, contradicted then, returns at 8–17 | i0169–i0170, i0182 | 4.9 |
+| HQ-REL-0233 | Goshiki ↔ Ushijima; Ōhira → Tendō | A challenge answered with a serious “do your best”; told not to lean on one man alone | i0131–i0132 | 4.7 |
+| HQ-REL-0234 | Sugawara → the players; Sawamura → Sugawara | Shouts at them to calm down and is asked to calm down | i0141 | 4.7 |
+
+Other ties: scoped no change. Between Hinata and Kageyama no word of trust, of the quarrel or of the threat was found (HQ-REL-0216).
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0189 | 「才能」, 「センス」 (“talent”, “sense”), extends HQ-L-0107, HQ-L-0123 | Nouns for what one has, with verbs of work: to be made to bloom, to be polished; Yahaba of an endowment, Oikawa of a belief about oneself | i0003, i0029–i0031, i0040–i0041 | 4.2, 6 |
+| HQ-L-0190 | 「止められなくても触れ！」 (“touch it, even if you can't stop it!”) | Aoba's blockers, then Ukai | i0021, i0157 | 4.8 |
+| HQ-L-0191 | 「最強」 (“the strongest”), extends HQ-L-0185 | Oikawa of Kageyama's weapon; Ushijima of his place; Ukai of the spear | i0055, i0079, i0123 | 4.3, 4.4, 6 |
+| HQ-L-0192 | 「道」 (“way”) | Straight road, fork, lost track, road trodden by others | i0030, i0078, i0093, i0136 | 6 |
+| HQ-L-0193 | 「終わる」 (“to end”) | From Sugawara's fear through Oikawa's denial to the last title | i0009, i0080, i0199 | 4.4, 6 |
+| HQ-L-0194 | 「足し算」, 「かけ算」 (“addition”, “multiplication”), extends HQ-L-0164 | Now Ukai's, of two teams; Oikawa adds up the rally | i0121, i0191 | 4.6, 6 |
+| HQ-L-0195 | 「コンクリート育ち」 (“raised on concrete”) | Hinata, against the image of the soil; V09 i0116, i0122 | i0084 | 4.4 |
+| HQ-L-0196 | 「相棒」 (“partner”), extends HQ-L-0175 | Iwaizumi to Oikawa, to his face | i0196 | 4.10 |
+| HQ-L-0197 | 「慣れてみせる」, 「証明してみせます」 (“I will get used to it, you'll see”, “I shall prove it”) | An act with a witness; Nishinoya and Goshiki | i0131, i0149 | 6 |
+| HQ-L-0198 | 「100点の1点」 (“a one-point worth a hundred”) | Kuroo, who gives up his own arithmetic; Tsukishima: one point | i0170 | 4.9 |
+| HQ-L-0199 | 「当然」 (“natural”) | Tsukishima of his expectation to lose | i0177 | 4.9 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0039 | Aoba Jōsai's third-years | The evening after their last match: noodles, a joke, a game among themselves | Regret is handled by quarrelling over it and by playing; it is not dissolved | i0188–i0197 |
+| HQ-O-0040 | Karasuno | Sleep in the bus; names and wishes before the final | The adults talk of what the practice matches gave | i0087–i0088 |
+| HQ-O-0041 | Ushijima | An ordinary answer to a boastful first-year | He takes the boast seriously; no contempt within his team | i0131–i0132 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0034 | Oikawa | To a reserve, to his friend, to a rival, to his team; in thought; after defeat | Life apart from the club; the man of i0029 | NOT_ASSESSED for modelling |
+| HQ-MC-0035 | Ushijima | Advice, a claim, an answer to a team-mate, spikes and serves, a profile | Thought, doubt, history, any defeat | NOT_ASSESSED for modelling |
+| HQ-MC-0036 | Tsukishima | Thought about an expectation of his own; talk at the camp | A reason of his own for practice | NOT_ASSESSED for modelling |

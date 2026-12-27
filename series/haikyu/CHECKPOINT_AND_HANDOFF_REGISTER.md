@@ -93,13 +93,13 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 
 | Item | State |
 |---|---|
-| Last transaction | `HQ-TX-0016`, HQ-COL-V16; rows in the [V16–V20 partition](ledgers/HQ_TRANSACTIONS_V16_V20.md), earlier ones in the [V11–V15](ledgers/HQ_TRANSACTIONS_V11_V15.md), [V06–V10](ledgers/HQ_TRANSACTIONS_V06_V10.md) and [V01–V05](ledgers/HQ_TRANSACTIONS_V01_V05.md) partitions |
+| Last transaction | `HQ-TX-0017`, HQ-COL-V17; rows in the [V16–V20 partition](ledgers/HQ_TRANSACTIONS_V16_V20.md), earlier ones in the [V11–V15](ledgers/HQ_TRANSACTIONS_V11_V15.md), [V06–V10](ledgers/HQ_TRANSACTIONS_V06_V10.md) and [V01–V05](ledgers/HQ_TRANSACTIONS_V01_V05.md) partitions |
 | Last checkpoint | [`HQ-CP-03`](checkpoints/HQ_CP03.md), V11 to V15, ACCEPTED; before it [`HQ-CP-02`](checkpoints/HQ_CP02.md), V06 to V10, and [`HQ-CP-01`](checkpoints/HQ_CP01.md), V01 to V05, ACCEPTED |
-| Readings | [Volume 01](readings/HQ_COL_V01_READING.md), 1.0; [Volume 02](readings/HQ_COL_V02_READING.md), 1.0; [Volume 03](readings/HQ_COL_V03_READING.md), 1.0; [Volume 04](readings/HQ_COL_V04_READING.md), 1.0; [Volume 05](readings/HQ_COL_V05_READING.md), 1.1; [Volume 06](readings/HQ_COL_V06_READING.md), 1.0; [Volume 07](readings/HQ_COL_V07_READING.md), 1.0; [Volume 08](readings/HQ_COL_V08_READING.md), 1.0; [Volume 09](readings/HQ_COL_V09_READING.md), 1.0; [Volume 10](readings/HQ_COL_V10_READING.md), 1.0; [Volume 11](readings/HQ_COL_V11_READING.md), 1.0; [Volume 12](readings/HQ_COL_V12_READING.md), 1.0; [Volume 13](readings/HQ_COL_V13_READING.md), 1.0; [Volume 14](readings/HQ_COL_V14_READING.md), 1.1; [Volume 15](readings/HQ_COL_V15_READING.md), 1.0; [Volume 16](readings/HQ_COL_V16_READING.md), 1.0 |
-| Character qualification | QUALIFIED_PENDING: Hinata, Kageyama, Sugawara, Azumane, Sawamura, Ikejiri, Oikawa, Yachi, Tsukishima, Yamaguchi, Ukai Keishin, and since checkpoint 03 Ennoshita, Akiteru and Nakashima (HQ-RG-0063 to HQ-RG-0065). DEFERRED_EVIDENCE: all other subjects with a row; nearest to a change are Iwaizumi, Bokuto with Akaashi, Takeda, Tanaka and Misaki; Kyōtani has grown (HQ-RG-0066); Yahaba is a new candidate (HQ-RG-0068). No portrait written |
+| Readings | [Volume 01](readings/HQ_COL_V01_READING.md), 1.0; [Volume 02](readings/HQ_COL_V02_READING.md), 1.0; [Volume 03](readings/HQ_COL_V03_READING.md), 1.0; [Volume 04](readings/HQ_COL_V04_READING.md), 1.0; [Volume 05](readings/HQ_COL_V05_READING.md), 1.1; [Volume 06](readings/HQ_COL_V06_READING.md), 1.0; [Volume 07](readings/HQ_COL_V07_READING.md), 1.0; [Volume 08](readings/HQ_COL_V08_READING.md), 1.0; [Volume 09](readings/HQ_COL_V09_READING.md), 1.0; [Volume 10](readings/HQ_COL_V10_READING.md), 1.0; [Volume 11](readings/HQ_COL_V11_READING.md), 1.0; [Volume 12](readings/HQ_COL_V12_READING.md), 1.0; [Volume 13](readings/HQ_COL_V13_READING.md), 1.0; [Volume 14](readings/HQ_COL_V14_READING.md), 1.1; [Volume 15](readings/HQ_COL_V15_READING.md), 1.0; [Volume 16](readings/HQ_COL_V16_READING.md), 1.0; [Volume 17](readings/HQ_COL_V17_READING.md), 1.0 |
+| Character qualification | QUALIFIED_PENDING: Hinata, Kageyama, Sugawara, Azumane, Sawamura, Ikejiri, Oikawa, Yachi, Tsukishima, Yamaguchi, Ukai Keishin, and since checkpoint 03 Ennoshita, Akiteru and Nakashima (HQ-RG-0063 to HQ-RG-0065), since V17 Iwaizumi (HQ-RG-0069). DEFERRED_EVIDENCE: all other subjects with a row; nearest to a change are Bokuto with Akaashi, Takeda, Tanaka and Misaki; Kyōtani (HQ-RG-0066) and Ushijima (HQ-RG-0070) have grown; Yahaba (HQ-RG-0068) and Tashiro (HQ-RG-0071) are candidates since V16 and V17. No portrait written |
 | Specialist question | What a call does within a rally, and how a setter is read: earned (HQ-RG-0048). Relationship study of Hinata and Kageyama: earned; that the quarrel be discussed is no longer a condition (HQ-RG-0067). By decision of the coordinator both are commissioned after the main corpus is closed and frozen, with the monographs, because a study at one third of the corpus would have to be redone; both are reassessed at each checkpoint |
 | Debts carried forward | HQ-D-0001 to HQ-D-0003, HQ-D-0005, HQ-D-0006, HQ-D-0008; minor score and paratext debts in the partitions; HQ-DEP-0009, which takes the place of HQ-DEP-0008 |
-| Next | HQ-COL-V17; checkpoint 04 after HQ-COL-V20 |
+| Next | HQ-COL-V18; checkpoint 04 after HQ-COL-V20 |
 
 ## Current gates
 
@@ -107,10 +107,10 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 |---|---|---|
 | H0 foundation | PASSED WITH AMENDMENTS 2026-12-26 (`HQ-GR-0001`) | Independent sixteen-duty/source/schema/depth review |
 | H1 admission | PASSED 2026-12-26 for the main volumes (`HQ-GR-0002`); companions not admitted | Owner-bounded scope, verified source/capability, OPEN precondition |
-| H2 sequential | IN PROGRESS: 16 of 45 volumes accepted (3214 of 8,975 images) | Actual page inspection/full transactions |
+| H2 sequential | IN PROGRESS: 17 of 45 volumes accepted (3419 of 8,975 images) | Actual page inspection/full transactions |
 | H3 longitudinal | PARTIAL at V01–V05 (`HQ-GR-0003`), ACCEPTED, and at V06–V10 (`HQ-GR-0004`), ACCEPTED; at V11–V15 (`HQ-GR-0005`), ACCEPTED | Individual/collective/relationship, time/knowledge and form reconciliation |
 | H4 claims | PARTIAL at V01–V05 (`HQ-GR-0003`), ACCEPTED, and at V06–V10 (`HQ-GR-0004`), ACCEPTED; at V11–V15 (`HQ-GR-0005`), ACCEPTED | Central retrieval and propagated revisions |
-| H5 role readiness | NOT_STARTED as a gate; interim outcomes in HQ-RG-0001 to HQ-RG-0068 | Character/specialist coverage and explicit gap decisions |
+| H5 role readiness | NOT_STARTED as a gate; interim outcomes in HQ-RG-0001 to HQ-RG-0071 | Character/specialist coverage and explicit gap decisions |
 | H6 specialists | NOT_STARTED | Full scoped outputs |
 | H7 convergence | NOT_STARTED | Conflicts/dependencies addressed; justified no-specialist route if applicable |
 | H8 synthesis readiness | NOT_STARTED | Full adequate inputs and stable boundary |
@@ -126,7 +126,7 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 | HQ-DEP-A001 | HQ-SG-004 per-volume legibility and component mapping (bytes and page order verified 2026-12-26) | Every evidence and coverage claim | OPEN for volumes not yet accepted; closed volume by volume in `HQ-TX` |
 | HQ-DEP-A002 | HQ-SG-002 colour provenance/equivalence unknown | Visual/edition arguments and derivatives | OPEN; bound to supplied colour witness until comparative verification |
 | HQ-DEP-A003 | HQ-SG-003 companion boundary unknown | Prospective knowledge and character facts | OPEN; component classification and separate admission |
-| HQ-DEP-A004 | Narrative, ordinary, ensemble and voice evidence complete for V01 to V16 only | All studies/synthesis/models | OPEN; reconciled in checkpoints 01, 02 and 03; school life first seen at length in V08, home life in V09 |
+| HQ-DEP-A004 | Narrative, ordinary, ensemble and voice evidence complete for V01 to V17 only | All studies/synthesis/models | OPEN; reconciled in checkpoints 01, 02 and 03; school life first seen at length in V08, home life in V09 |
 
 Append actual results with their input boundary. Never fabricate hashes, run authorization, model settings or review outcomes. Preserve past holds and displaced reasoning. Git/workflow receipts own volatile publication state; the current entrypoint remains a present router.
 
@@ -153,3 +153,4 @@ Append actual results with their input boundary. Never fabricate hashes, run aut
 | HQ-INT-H019 | 2026-12-27 | Volume 15 reading and register changes prepared as `HQ-TX-0015` | Volume 15 integrated under `HQ-TX-0015`; its disposition is kept in the transaction partition |
 | HQ-INT-H020 | 2026-12-27 | Checkpoint 03 prepared as `HQ-CP-03` with gate row `HQ-GR-0005` | ACCEPTED; the frontier stays at HQ-COL-V15 |
 | HQ-INT-H021 | 2026-12-27 | Volume 16 reading and register changes prepared as `HQ-TX-0016` | Volume 16 integrated under `HQ-TX-0016`; its disposition is kept in the transaction partition |
+| HQ-INT-H022 | 2026-12-27 | Volume 17 reading and register changes prepared as `HQ-TX-0017` | Volume 17 integrated under `HQ-TX-0017`; its disposition is kept in the transaction partition |

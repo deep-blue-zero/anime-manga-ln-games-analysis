@@ -50,3 +50,37 @@ Arguments are in the [volume reading](../readings/HQ_COL_V16_READING.md); sectio
 | HQ-VX-0093 | i0160–i0161, i0168 | The point of V16 i0161 in two versions, magazine and book | The only stated difference; no general conclusion | 7 |
 
 No modality debt.
+
+## Volume 17
+
+Arguments are in the [volume reading](../readings/HQ_COL_V17_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V17 unless marked V01 to V16.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0083 | i0038–i0039 | The long set drawn across two pages from right to left, circles marking the ball's way | The eye follows the length of the set | Circles are also used for other balls | 4.2, 7 |
+| HQ-VF-0084 | i0054–i0062 | The last ball in many narrow panels: wish, order without balloon, hand in the eye, ring, burst; a page turn between Oikawa's eyes and the ball on the floor | The guess, the aim and the result are kept apart | Serial habit before a decisive ball | 4.3 |
+| HQ-VF-0085 | i0074–i0076 | Three blows on the back without a word, then four players in one row, bowing | Consolation is neither spoken nor denied | None | 4.4 |
+| HQ-VF-0086 | i0082–i0083 | Crows and a white eagle on a blue daytime sky, during a talk indoors | The picture belongs to Oikawa's sentence | The picture could also be the narrator's | 4.4, 7 |
+| HQ-VF-0087 | i0091–i0101 | Roots in a dark hall and on a dark road, until a door opens on light | A slow decline is given a body; its end comes from outside | A drawn metaphor; no character speaks of roots | 4.5, 7 |
+| HQ-VF-0088 | i0183–i0187 | Six calls and one larger, a balloon with a call, then a silent look, a grey double, a dive, the ball rising | The rally is broken off at a success | Serial habit at the end of a volume | 4.9 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0069 | i0034, i0040–i0041, i0045, i0054–i0055, i0093, i0183 | Lettering without balloon or tail: one order, two sentences on talent and sense, the sentence of the six, the words to Kageyama, narration of the first year, “come” | HQ-D-0001; the voice of the first is open, the others have one probable owner | 6 |
+| HQ-VR-0070 | i0140 | One balloon with two tails, to Tanaka and to Azumane; a smaller one from Tsukishima's side | Certain on enlargement | 4.7 |
+| HQ-VR-0071 | i0079, i0160 | 場所 (“place”) read チーム (“team”); 西谷 (“Nishinoya”) read リベロ (“libero”) | None | 4.4, 4.8 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0051 | i0089–i0101; i0169–i0170 | Memories in blue frames or a blue-grey tone, the camp lighter | No code; extends HQ-VC-0049 | 7 |
+| HQ-VC-0052 | i0188–i0199 | The extra chapter lightly coloured over lines like pencil | Sets it apart; the reason is not stated | 7 |
+| HQ-VC-0053 | i0093, i0101 | Roots brown with green leaves on black | Publisher's colouring; conclusions concern this edition | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0094 | i0058, i0161 | Ring with four strokes over an aim, first the hitter's, then the defenders'; extends the row of V08 i0121 | In V08 it marked the meeting of toss and hand | 7 |
+| HQ-VX-0095 | i0013, i0095, i0173, i0185 | A pale second figure in the place just left; one of them in full colour (Nishinoya, i0185) | At i0013 and i0095 it shows speed only; at i0173 a corrected place, at i0185 a drawing back whose motive is open | 4.1, 4.5, 4.9, 7 |
+| HQ-VX-0096 | i0058, i0162 | A hand, then a ball, mirrored in an open eye | Sight does not secure success: the ball at i0163 is lost | 4.3, 4.8 |
+| HQ-VX-0097 | i0082–i0083, i0084 | Crows as a flock; extends HQ-VX-0090 | Here the image is an opponent's | 4.4 |
+
+No modality debt.

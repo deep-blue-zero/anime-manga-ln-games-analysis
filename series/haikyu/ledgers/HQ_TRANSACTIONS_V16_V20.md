@@ -63,3 +63,47 @@ All other outcomes are unchanged. For Yamaguchi (HQ-RG-0045) the trigger, his ne
 | HQ-DEP-0009 | HQ-C-0008.v8, HQ-C-0010.v10, HQ-C-0012.v12, HQ-C-0014.v12, HQ-C-0018.v8, HQ-C-0035.v9, HQ-C-0040.v9, HQ-C-0045.v3, HQ-C-0047.v6, HQ-C-0056.v3, HQ-C-0058.v1 | Portraits of Hinata, Kageyama, Sugawara, Azumane, Sawamura, Yamaguchi, Tsukishima, Ennoshita, Akiteru, Nakashima, Ukai and Oikawa; relationship study HQ-RG-0067; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
 
 HQ-DEP-0008 is RESOLVED_WITH_ROUTE to HQ-DEP-0009: its trigger is met by HQ-C-0010.v10, HQ-C-0035.v9 and HQ-C-0056.v3, and no portrait or study had been written from the old versions.
+
+## Volume 17
+
+Arguments are in the [volume reading](../readings/HQ_COL_V17_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V17 unless marked V01 to V16.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0017 | HQ-COL-V17 / HQ-WV-0017 | 2026-12-27 | ACCEPTED |
+
+### Record of transaction 0017
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V16 (`HQ-TX-0016`) and checkpoint 03. Exit: end of V17, i0187 for the main story, i0199 for the extra chapter and i0205 for the volume. Chapters 145 to 153, the extra chapter 「戦いは終わらない」 (“The Battle Does Not End”), a profile (i0168) and a four-panel comic on the flaps (i0203) |
+| Principal | 205/205 page images as 103 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. After the review all story composites from i0008 to i0199 were opened a second time. Earlier pages opened: V01 i0048; V06 i0050, i0184, i0185; V07 i0135; V08 i0121, i0124–i0126, i0131, i0183; V09 i0116, i0122; V10 i0117, i0161, i0168; V12 i0172; V14 i0029, i0033; V15 i0065, i0116, i0117, i0190 |
+| Collective-action specialist | Composites of i0002 to i0205, the greater part of them twice, and thirteen enlargements; not i0001. No earlier page image; statements on earlier volumes rest on two current views and on what this volume reprints. Did not open the other participants' folders. One slip: a directory listing showed the file names of the V16 specialist folder, none of which was opened |
+| Critical reviewer | All 205 images in stage 1; then the draft, the action check, the freeze and the specialist packet. Sample: twenty passages fixed in writing before their pages were opened, 18 right and two wrong in small points (i0048, i0096); of the late text named by the principal four places were wrong or insufficient (i0019, i0053, i0158, i0170) and one contradicted another section (i0172). Earlier volumes were compared with the accepted readings and not with their pages. Stage 3: the final text and the late passages against the pages; twenty further passages fixed beforehand, all right; earlier pages opened V07 i0134–i0137, V15 i0042–i0043, i0116–i0117, i0136–i0137, i0148–i0151, i0162–i0165, i0168–i0171, V16 i0172–i0173 |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, six major and 21 minor findings; all major ones were settled on reopened pages and accepted. M1, Ushijima gives advice about a way still to be chosen and does not call Oikawa finished (i0078–i0079); four places rewritten. M2, the main account carries the speeches; the last rally and Sawamura's memory stand outside it, and section 3 says so; the dispute at i0097 and Ukai's words at i0130–i0131 are added. M3 and M4, neither proposed claim is entered (HQ-R-0239). M5, the unfavourable case i0020 leads the row of HQ-C-0048 (HQ-R-0224). M6, one revision remains, HQ-C-0057.v3; HQ-C-0041, 0045, 0047 and 0052 keep their wording. The minor findings are accepted; the proposed cuts were made in part elsewhere, and the sentence on the block owed to two men was kept (4.1). Specialist: section 10 of the [reading](../readings/HQ_COL_V17_READING.md) |
+| New claims | None |
+| Corrected after the review | Not seen by the reviewer in the draft: sections 3, 5.2 and 6 to 11 as rewritten; “Whose ball is it?” in section 8; Ushijima's advice and the disagreement that follows from it (4.4); the withdrawn reason (i0069); the dispute on the aim (i0097); the double call (i0140); the lower limit of the block and Nishinoya's inference (4.8); Sawamura's drawing back and the count of three balls (4.9); the wording of HQ-C-0057.v3; and 22 paragraphs corrected in the paragraph check, among them i0012, i0022, i0048, i0054, i0089–i0090, i0095–i0096, i0102–i0103, i0112–i0115, i0121, i0127, i0133, i0142, i0155, i0183 and i0199 |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | ACCEPT_WITH_LISTED_FIXES, 2026-12-27. The reviewer upheld the settlement of all six major findings, HQ-C-0057.v3, the preservation of HQ-C-0048.v2, the 22 corrected paragraphs, and Iwaizumi as QUALIFIED_PENDING (HQ-RG-0069), which the run coordinator confirmed. Twenty further passages, fixed in writing before their pages were opened, were all right. Twelve small fixes, none of them changing an event or the wording of a claim, were entered the same day; those on i0079 and i0185 were first rechecked on the page by the principal. The reviewer asked for no second review |
+| Outputs | The reading 1.0; the Volume 17 rows of the six partitions for V16 to V20; current views of the six root registers |
+| Retrieval check | Before the review the draft was compared with the pages in 98 lines: 52 right, 46 changed. After it 83 paragraphs of sections 4 to 7 were compared with the pages open: 61 agree and 22 were corrected in details, none of them changing an event; two of the 83 were then cut. Japanese quotations were compared with the pages, two of them on an enlargement (i0048, i0054) |
+| Editorial check (contract 15.6) | Sample: the whole text. New names carry form, reading, locator and transliteration. SOURCE_REQUIRED_ANONYMITY: the man of i0029, the man in the cap, spectators, the tall player at i0190. AMBIGUOUS_REFERENT left and marked: the speakers at i0028, i0031, i0037, i0045, i0165 and i0172 and the untailed text at i0034, i0040–i0041, i0045, i0054–i0055, i0093 and i0183. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0069); HQ-D-0005; points of the first set of the final that are not drawn; the uncertain contacts and identities named in section 8. None blocks acceptance |
+| Early checkpoint | Not needed: no earlier claim is overturned; one is revised |
+| Next operation | HQ-COL-V18, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0069 | HQ-SUB-023 Iwaizumi (replaces HQ-RG-0062) | QUALIFIED_PENDING | In junior high school stops Oikawa's arm, argues with him, apologizes, and vows with him to beat Shiratorizawa (V07 i0134–i0137); refuses a cautious set, 「俺に勝負させろ」 (“let me fight it out”) (V15 i0043); is the only one whom Kyōtani obeys, having lost every contest to him, at school events as well (V15 i0136–i0137); wins and loses a match; the trigger, the end of the match against Karasuno, is met: self-reproach as ace (i0074), a quarrel over the greater regret (i0191), a judgement of his friend's life and a promise to beat him (i0195–i0197); remembers that as a child he cared only for spiking, and is glad to have learned the pleasure of digging (V16 i0173) | Few thoughts of his own; almost nothing apart from the club and from Oikawa | Reappearance, or the final census |
+| HQ-RG-0070 | HQ-SUB-053 Ushijima (replaces HQ-RG-0038) | DEFERRED_EVIDENCE, grown | Advice and a claim to Oikawa (i0078–i0079), a serious answer to a first-year (i0131), most of a set in play, a profile (i0168) | Thought, doubt, history; conduct when he is stopped | Rest of the final |
+| HQ-RG-0071 | HQ-SUB-107 Tashiro | DEFERRED_EVIDENCE, new candidate | One chapter: public slogan, private doubt, joy at a dispute, farewell (i0089–i0101) | The present; his own account | Reappearance, or the final census |
+
+All other outcomes are unchanged. For Oikawa (HQ-RG-0033) the match has ended; a portrait can use his words to Yahaba (i0030–i0031), the long set (i0038–i0041), his answer to Ushijima (i0079–i0083) and the evening (i0188–i0197). For Tsukishima (HQ-RG-0040) the expectation that he finds in himself (i0177) is central evidence; a later statement about his change is still missing. Kyōtani (HQ-RG-0066) saves a ball for others (i0051) and is seen once more without a team-mate (i0198–i0199); he names nobody for whom he plays, and stays DEFERRED_EVIDENCE, as does Yahaba (HQ-RG-0068). For the study of Hinata and Kageyama (HQ-RG-0067) the last ball without a stated reason (i0054–i0062, i0069) and the sentence spoken by both (i0084) are evidence. Tanaka, Takeda and Michimiya gain single scenes and no new outcome.
+
+### Dependencies
+
+HQ-DEP-0009 stays OPEN: of the claims that it names none has a new version, and HQ-C-0057.v3 is not among them. No new dependency.

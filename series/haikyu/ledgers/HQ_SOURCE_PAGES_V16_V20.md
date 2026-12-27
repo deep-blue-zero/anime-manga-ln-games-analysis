@@ -42,3 +42,28 @@ Witness HQ-WV-0016: identity VERIFIED, admission ADMITTED, all 197 images inspec
 | HQ-PG-0196 | i0195–i0197 | Spine and flap, book body | REVIEWED_MATERIAL for the flap; otherwise NO_MATERIAL_ADDITION | i0195 gives the reason for the correction: a libero drawn where the rotation excludes him |
 
 Character profiles, the mock entry and the author's notes are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt. HQ-SG-002 gains one stated difference between magazine and book (i0168, i0195); no other page was compared.
+
+## Volume 17
+
+Arguments are in the [volume reading](../readings/HQ_COL_V17_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V17 unless marked V01 to V16.
+
+Witness HQ-WV-0017: identity VERIFIED, admission ADMITTED, all 205 images inspected on 2026-12-27 by the principal and the reviewer; the specialist opened i0002 to i0205 as composites and not i0001; closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0197 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring; five players of Aoba Jōsai on the cover |
+| HQ-PG-0198 | i0007–i0026 | Chapter 145 「極限スイッチ２」 (“The Switch at the Limit, 2”) | REVIEWED_MATERIAL | i0026 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0199 | i0027–i0046 | Colour picture and chapter 146 「才能とセンス」 (“Talent and Sense”) | REVIEWED_MATERIAL | i0046 sketch with a note that the attack from the long set is a second tempo |
+| HQ-PG-0200 | i0047–i0066 | Chapter 147 「真っ向勝負」 (“A Head-On Contest”) | REVIEWED_MATERIAL | i0066 blank but for the logo |
+| HQ-PG-0201 | i0067–i0086 | Chapter 148 「宣戦布告」 (“A Declaration of War”) | REVIEWED_MATERIAL | i0086 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0202 | i0087–i0106 | Chapter 149 「出会いの化学変化」 (“The Chemical Change of an Encounter”) | REVIEWED_MATERIAL | i0106 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0203 | i0107–i0128 | Chapter 150 「ごあいさつ」 (“A Greeting”), with a colour opening | REVIEWED_MATERIAL | Colour picture over two pages, i0108–i0109; i0110 blank but for the logo; i0128 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0204 | i0129–i0148 | Chapter 151 「決勝初心者」 (“Beginners in a Final”) | REVIEWED_MATERIAL | i0148 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0205 | i0149–i0167 | Chapter 152 「〝左〟の脅威」 (“The Threat of the ‘Left’”) | REVIEWED_MATERIAL | i0156 prints 塔載, an unusual writing of 搭載, “equipped with” |
+| HQ-PG-0206 | i0168 | Profile of Ushijima | REVIEWED_MATERIAL | Editorial paratext |
+| HQ-PG-0207 | i0169–i0187 | Chapter 153 「3本目」 (“The Third Ball”) | REVIEWED_MATERIAL | Last chapter of the volume |
+| HQ-PG-0208 | i0188–i0199 | Extra chapter 「戦いは終わらない」 (“The Battle Does Not End”) | REVIEWED_MATERIAL | Part of the story; coloured lightly over lines like pencil; title on its last page |
+| HQ-PG-0209 | i0200–i0202 | Credits, colophon, logo | REVIEWED_MATERIAL for the publication data | i0201: 2015 and 2022 |
+| HQ-PG-0210 | i0203–i0205 | Spine and flaps with a four-panel comic and the author's text; book body | REVIEWED_MATERIAL for i0203, kept apart from the main story; otherwise NO_MATERIAL_ADDITION | Paratext |
+
+The profile, sketches and the author's text are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt. HQ-SG-002 is unchanged: i0002 and i0201 repeat the statement on colouring and name no page.
