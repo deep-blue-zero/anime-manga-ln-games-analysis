@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 381; `STALE` 29; `SUPERSEDED` 69
+- Recorded totals: `CANDIDATE` 381; `STALE` 30; `SUPERSEDED` 69
 
 ## Namespaces
 
@@ -32,7 +32,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
 | [`cornered-mouse`](reconstruction_index/cornered-mouse.md) | 4 | 4 |
 | [`cosmic-princess-kaguya`](reconstruction_index/cosmic-princess-kaguya.md) | 1 | 1 |
-| [`days-with-my-stepsister`](reconstruction_index/days-with-my-stepsister.md) | 3 | 3 |
+| [`days-with-my-stepsister`](reconstruction_index/days-with-my-stepsister.md) | 4 | 4 |
 | [`delicious-in-dungeon`](reconstruction_index/delicious-in-dungeon.md) | 1 | 1 |
 | [`fx-fighter-kurumi-chan`](reconstruction_index/fx-fighter-kurumi-chan.md) | 8 | 9 |
 | [`genocidal-organ`](reconstruction_index/genocidal-organ.md) | 1 | 1 |
@@ -157,6 +157,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `cornered-mouse:natsuki@manga` | [`cornered-mouse-natsuki-manga-monograph-20261031-01`](reconstruction_index/cornered-mouse.md#cornered-mouse-natsuki-manga-monograph-20261031-01) | `CANDIDATE` | `E` | `a19a4f04e45b0b401719ef28bc35496aa34e12e5` |
 | `cornered-mouse:okamura-tamaki@manga` | [`cornered-mouse-okamura-tamaki-manga-u10-monograph-20261031-01`](reconstruction_index/cornered-mouse.md#cornered-mouse-okamura-tamaki-manga-u10-monograph-20261031-01) | `CANDIDATE` | `D` | `a19a4f04e45b0b401719ef28bc35496aa34e12e5` |
 | `cosmic-princess-kaguya:sakayori-iroha@film` | [`cosmic-princess-kaguya-sakayori-iroha-film-cpk-int-distributed-20261115-01`](reconstruction_index/cosmic-princess-kaguya.md#cosmic-princess-kaguya-sakayori-iroha-film-cpk-int-distributed-20261115-01) | `CANDIDATE` | `C` | `37420811a01fed356ae09d34a57531c8a19292d4` |
+| `days-with-my-stepsister:fujinami-kaho@original-light-novels` | [`days-with-my-stepsister-fujinami-kaho-light-novels-monograph-tie-study-ledger-20261227-01`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-fujinami-kaho-light-novels-monograph-tie-study-ledger-20261227-01) | `CANDIDATE` | `C` | `bb2f4ab684b238f1066bab119567ff268a611179` |
 | `days-with-my-stepsister:maru-tomokazu@original-light-novels` | [`days-with-my-stepsister-maru-tomokazu-light-novels-monograph-model-ledger-20261226-02`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-maru-tomokazu-light-novels-monograph-model-ledger-20261226-02) | `CANDIDATE` | `B` | `793a186156ad611d500095bfab0bde5f4e46413c` |
 | `days-with-my-stepsister:narasaka-maaya@original-light-novels` | [`days-with-my-stepsister-narasaka-maaya-light-novels-monograph-model-ledger-20261227-02`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-narasaka-maaya-light-novels-monograph-model-ledger-20261227-02) | `CANDIDATE` | `B` | `163f918d26f853d283331d91b41045cc96ba868e` |
 | `days-with-my-stepsister:yomiuri-shiori@original-light-novels` | [`days-with-my-stepsister-yomiuri-shiori-light-novels-monograph-model-ledger-20261226-02`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-yomiuri-shiori-light-novels-monograph-model-ledger-20261226-02) | `CANDIDATE` | `B` | `b3ea709f8b2261bde1156be015918ef43aaf9a50` |
@@ -504,9 +505,9 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `three-days-of-happiness:miyagi@original-novel` | [`three-days-of-happiness-miyagi-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-miyagi-original-novel-monograph-20261119-01) | `CANDIDATE` | `C` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
 | `three-days-of-happiness:shinbashi@original-novel` | [`three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01) | `CANDIDATE` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
 | `three-days-of-happiness:substitute-watcher@original-novel` | [`three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01) | `CANDIDATE` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
-| `to-be-hero-x:dragon-boy@animated-series` | [`to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01) | `CANDIDATE` | `C` | `7b816be6bcb46277895c1b32064d951527bc2313` |
+| `to-be-hero-x:dragon-boy@animated-series` | [`to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01) | `STALE` | `C` | `7b816be6bcb46277895c1b32064d951527bc2313` |
 | `to-be-hero-x:ghostblade@animated-series` | [`to-be-hero-x-ghostblade-animated-series-specialist-11-readings-20261205-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-ghostblade-animated-series-specialist-11-readings-20261205-01) | `STALE` | `C` | `d141989da13162e13d53a68b87a405e82837dfde` |
-| `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-qr-20261227-03`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-qr-20261227-03) | `CANDIDATE` | `C` | `163f918d26f853d283331d91b41045cc96ba868e` |
+| `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-qr-r-20261227-04`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-qr-r-20261227-04) | `CANDIDATE` | `C` | `bb2f4ab684b238f1066bab119567ff268a611179` |
 | `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-20261122-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-20261122-01) | `SUPERSEDED` | `C` | `38adfd7641eb51ac75f475b3e81edd1f65ab11b8` |
 | `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-qr-20261222-02`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-qr-20261222-02) | `SUPERSEDED` | `C` | `c85de982b7720ddee8a34a5d0b83caad6bb57282` |
 | `to-be-hero-x:x@animated-series` | [`to-be-hero-x-x-anime-s01e11-e24-monograph-20261026-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-x-anime-s01e11-e24-monograph-20261026-01) | `STALE` | `E` | `f79e49071be39667e2fc5d5be5a5f3e9ae503589` |
