@@ -3,18 +3,18 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.9"
+version: "2.10"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: ITEM-LN-01
 authority_scope: "Japanese LN routing, admission and transaction checkpoint"
-source_boundary: "Japanese Dengeki Bunko LN through V06. V07 is the frozen terminal."
+source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen terminal."
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-27
-basis_commit: "b865496c145ba2cf513299324df78ea26c6e7736"
+basis_commit: "bec9aca88d8adc0eedd19c4e4c2ec18966f0d25a"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -31,18 +31,18 @@ project_initialization:
     - ITEM_SOURCE_REGISTER.md
     - ITEM_MISSION_AND_PAGE_LEDGER.md
   sequential_analysis_lock: open
-  next_permitted_operation: V07
-source_admission: V06
+  next_permitted_operation: NONE
+source_admission: V07
 run_authorization: ITEM-LN-20261226
 sequential_execution:
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V07
-  committed_high_water_mark: V06
-  next_candidate_operation: V07
+  committed_high_water_mark: V07
+  next_candidate_operation: NONE
   confirmation_between_units: false
-  run_state: active
+  run_state: completed
 execution_profile:
   inspection_lanes: [TEXT, STILL_IMAGE]
   filesystem_read: VERIFIED
@@ -83,6 +83,7 @@ Each linked reading owns its entry freeze, source verification, synopsis, contri
 | [V04](readings/ITEM_V04.md) | 2026-12-26. Includes both scenes after the afterword. Keep the terms of return, divided service and the alleged hesitation open. Thirty-eight first portraits pending and four due for revision. Next freeze V05. |
 | [V05](readings/ITEM_V05.md) | 2026-12-27. Includes both scenes after the afterword. Keep the custody account, identity across calls and the sixth’s challenge open. Forty-five first portraits pending and four due for revision. Next freeze V06. |
 | [V06](readings/ITEM_V06.md) | 2026-12-27. Includes the scene after the afterword. The carrier of a given message, the broker’s fate and the two seniors’ standing remain open. Fifty-two first portraits pending and four due for revision. Next freeze V07. |
+| [V07](readings/ITEM_V07.md) | 2026-12-27. Includes the scene after the afterword and a separate coda whose prospective action remains open. Keep the return call, the head’s independent action and the outcome at the wall unresolved. Fifty-six first portraits and four successors due at this boundary. No next source unit. |
 
 ## Provisional studies
 
@@ -93,6 +94,14 @@ The four V03 models and their separate evidence ledgers are **provisional resear
 The [interim synthesis](synthesis/ITEM_INTERIM_V03.md) follows the price of doing a friend a favor through V03. The [review and five source corrections at Q03c](ITEM_MISSION_AND_PAGE_LEDGER.md#q03c-questions-and-forecasts) apply to the earlier studies.
 
 For the four V03 models, keep the [independent questions](models/ITEM_V03_QUESTIONS.md), [frozen answers](models/ITEM_V03_PREDICTIONS.md) and [first judgments](models/ITEM_V03_CHECKS.md) separate. The four questions written prospectively at V03 remain fixed. All four scene selections are retrospective. See the [selection record check at Q05](ITEM_MISSION_AND_PAGE_LEDGER.md#q05--person-decisions-at-v05). No first-opportunity or predictive credit, no retries. The other sixteen test interpretation on hypothetical or known material.
+
+## Terminal reconciliation
+
+All seven [registered witnesses](ITEM_SOURCE_REGISTER.md) are admitted through V07. The authorized run is completed at its frozen terminal, with the lock open within the exhausted grant and **both next source operations NONE**. No new acquisition, revision of an edition, V08, manga or other continuity enters on this authority. This is a conclusion about the bounded local corpus. It makes no claim about completion of the published series.
+
+The seven readings account for 193 spine occurrences across the seven editions. Keep the [V02 inspection correction at C02.E2](ITEM_MISSION_AND_PAGE_LEDGER.md#v06--2026-12-27--who-counts-as-a-traitor) with the V06 checkpoint and the provenance limitation on reconstructed V07 with its [coverage record](readings/ITEM_V07.md#coverage-and-decision-record). The present archive matches the reading witness. An older checksum differs for unknown reasons. Each reading separates commentary, the disposition of supplements and the exclusions.
+
+The [terminal qualification record](ITEM_MISSION_AND_PAGE_LEDGER.md#q07--person-decisions-at-v07) carries the production obligations. Further work under the existing commission uses closed snapshots for independently reviewed provisional analysis, with no further sequential admission. The earlier checkpoints and the limit on model comparisons stand.
 
 ## Restart
 
