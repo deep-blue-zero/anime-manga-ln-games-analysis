@@ -32,8 +32,8 @@ macrp_run:
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
   pull_request: 1114
-  last_audited_head: 7188b2bcb97fed71c51ed4456a2c652c692537a2
-  last_verified_checkpoint: 7188b2bcb97fed71c51ed4456a2c652c692537a2
+  last_audited_head: bf093ef7eedffbfe15bb2a3cb907cafe4e9b9666
+  last_verified_checkpoint: bf093ef7eedffbfe15bb2a3cb907cafe4e9b9666
 ```
 
 ## Mandate, holds and eligibility
@@ -84,3 +84,19 @@ Specialists and reviewers must receive no test contents or principal diagnosis. 
 GitHub audit 52027307665 accepted the K01 tranche at `cddb6335db4dbadb22d14286ae85c9f67b0276b0`. The P26 and reference audit intake at `aba0c2aaca5927906601f31efdbb00a476c4d3b4` passed at `d75447aa053af80b751ce201b80a567a705b7d41` after reconciling main (52029476839). K02 at `7188b2bcb97fed71c51ed4456a2c652c692537a2` passed 52031176912. Each ran 609 tests without a failure, error or skip. These are repository controls. The semantic decisions in K01.V and K02.V apply within X26 alone.
 
 [Coverage](Coverage.md) measures the source windows in E, M and L separately from the structural [reference audit](References.md). [Early](Early.md) reconciles the first six mainline books against the independent E record. Those dispositions are retrospective proposals, requiring later downstream review. The middle and late dispositions remain open at this checkpoint. The probes are still sealed.
+
+### Ketsu closure and continued retrospective intake · December 27
+
+[Early](Early.md) and the first coverage reconciliation at `506fd085ab6bda1ff232178a4c2f1aaee0f0fbbf` passed GitHub audit 52033874041. K03 at `bf093ef7eedffbfe15bb2a3cb907cafe4e9b9666` passed 52035006057. Both report 609 tests with no failures, errors or skips. Unrelated updates through main `ae331536231b171fe425264db1222db9ef10a1f4` do not change the series or policy baseline. [State](State.md) governs the extension checkpoint through K03. The 37 retrospective [comparisons](Correspondence.md) follow the three reviewed readings. Next X unit A01 opens without a carried fictional state.
+
+[Middle](Middle.md) rules on 49 tests through V10.5, including the independent return to the Christmas track after V09. [Glyphs](Glyphs.md) records a separate rendered-type check in the 18 numbered books. Neither adds a new sequential reading. The late disposition, supplementary comparisons, downstream review and models remain open. Main probes remain sealed.
+
+The following detached reports are additional **retrospective** findings, frozen before the disposition of their respective targets. The reviewers received the numbered Japanese editions, target records and packet boundaries. They recorded independent questions before target comparison. The SHA-256 values identify the body before repository metadata. These reports do not stand in for MACRP workstreams, definitive severity decisions or exact-head review.
+
+| Report | Baseline targets | Original body |
+|---|---|---|
+| [CP26](CP26.md) | All six checkpoints | `801fe3773c586b6df90fa9ea93ccdcd09a9b6165c5651dad267cb3eb15edf781` |
+| [REV26](REV26.md) | V1 claim audit and V1 to V2 revision ledger | `14aaf0542e311a82154600db07c9b130a26c7bffedb93023ea39cbf2ecd3e722` |
+| [LEN26](LEN26.md) | Character, epistemic, relationship and social ledgers | `9bc5ec772b63be95dfd22950bfa2346f7e26da3d21dd399b90dda6a4f8a5d91a` |
+
+The integrator resolved the reported windows to book, spine and paragraph including blanks. In the order E/M/L including follow-ups, CP26, REV26 and LEN26, the distinct position count rose from 14,077 to 17,810, 19,204 and **21,413** of 64,751. Text-bearing positions rose from 13,830 to 17,487, 18,850 and **21,010** of 63,374. CP26 itself spans 10,268 positions, REV26 4,798 and LEN26 8,357. The remaining 43,338 positions lie outside this union. Other checks including P26, cross-text controls and coordinator verification are excluded from these figures. The targeted samples support attribution and counterexample checks, without estimating a population error rate. REV26 had no transcript. The coordinator has located the exported branch for independent comparison under its stated limitations.
