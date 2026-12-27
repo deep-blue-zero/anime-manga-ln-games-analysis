@@ -133,3 +133,37 @@ Witness HQ-WV-0019: identity VERIFIED, admission ADMITTED, all 205 images inspec
 | HQ-PG-0254 | i0203–i0205 | Spine and flaps with a sketch and the author's text; book body | NO_MATERIAL_ADDITION | Paratext |
 
 The profile, sketches, contest pages and extra are editorial paratext or comic supplements and carry no claim. No duplicate, exclusion or unreadable page, and no legibility debt. HQ-SG-002 is unchanged: i0002 and i0201 repeat the statement on colouring and name no page.
+
+## Volume 20
+
+Arguments are in the [volume reading](../readings/HQ_COL_V20_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V20 unless marked V01 to V19.
+
+Witness HQ-WV-0020: identity VERIFIED, admission ADMITTED, SHA-256 `c155305a7e9bdb0cb5ce6a7a3bd62e5a2f4936771b0b077ff8eb10c33a328525`, 85,938,676 bytes, all 197 images inspected on 2026-12-27 by the principal, the specialist and the reviewer, as 99 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0255 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | Cover: Tendō behind a net; title page: Sugawara; i0002 repeats the statement on colouring |
+| HQ-PG-0256 | i0007–i0025 | Chapter 172 「スタミナ勝負」 (“A Contest of Stamina”) | REVIEWED_MATERIAL | None |
+| HQ-PG-0257 | i0026 | Profile of Washijō | REVIEWED_MATERIAL | Editorial paratext |
+| HQ-PG-0258 | i0027–i0045 | Chapter 173 「断崖絶壁」 (“A Sheer Cliff”) | REVIEWED_MATERIAL | None |
+| HQ-PG-0259 | i0046–i0065 | Chapter 174 「0.数秒の戦い」 (“A Battle of Tenths of a Second”), with a painting over two pages | REVIEWED_MATERIAL | i0048 blank but for the logo |
+| HQ-PG-0260 | i0066 | Sketch of Tendō | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0261 | i0067–i0087 | Chapter 175 「常に新しく」 (“Always New”), with a painting over two pages | REVIEWED_MATERIAL | i0070 blank but for the logo |
+| HQ-PG-0262 | i0088 | Sketch of Sugawara | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0263 | i0089–i0107 | Chapter 176 「新鮮」 (“Fresh”) | REVIEWED_MATERIAL | None |
+| HQ-PG-0264 | i0108 | Sketch on the sea squirt | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0265 | i0109–i0127 | Chapter 177 「不快な壁」 (“The Unpleasant Wall”) | REVIEWED_MATERIAL | None |
+| HQ-PG-0266 | i0128 | Sketch of two players of Date | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0267 | i0129–i0147 | Chapter 178 「こだわり」 (“Insistence”) | REVIEWED_MATERIAL | The title is also that of the volume |
+| HQ-PG-0268 | i0148 | Sketch on Tendō's former hair | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0269 | i0149–i0167 | Chapter 179 「嫌な男」 (“A Disagreeable Man”), with a painting printed sideways | REVIEWED_MATERIAL | i0150 blank but for the logo |
+| HQ-PG-0270 | i0168 | Sketch of Shirabu | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0271 | i0169–i0187 | Chapter 180 「こだわり・2」 (“Insistence, 2”) | REVIEWED_MATERIAL | Last chapter |
+| HQ-PG-0272 | i0188 | Author's note on the two extras, with a sketch | REVIEWED_MATERIAL | The second extra is dated to the early days of the series |
+| HQ-PG-0273 | i0189 | Extra 「番外編」 (“Extra Chapter”), Shiratorizawa in training | REVIEWED_MATERIAL | Kept apart from the main story |
+| HQ-PG-0274 | i0190–i0191 | Extra 「番外編・2」 (“Extra Chapter, 2”), Karasuno and a bread roll | REVIEWED_MATERIAL | Kept apart from the main story |
+| HQ-PG-0275 | i0192–i0194 | Credits, colophon, logo | REVIEWED_MATERIAL for the publication data; otherwise NO_MATERIAL_ADDITION | i0193: 2016 and 2022 |
+| HQ-PG-0276 | i0195 | Spine and flaps with a sketch and the author's text | NO_MATERIAL_ADDITION | Paratext |
+| HQ-PG-0277 | i0196–i0197 | Book body | NO_MATERIAL_ADDITION | Paratext |
+
+The profile, the sketches and the extras are editorial paratext or comic supplements and carry no claim. No duplicate, exclusion or unreadable page, and no legibility debt. HQ-SG-002 is unchanged: i0002 and i0193 repeat the statement on colouring and name no page.

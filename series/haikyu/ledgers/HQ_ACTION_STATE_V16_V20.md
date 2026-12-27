@@ -306,3 +306,76 @@ Scores are Karasuno first.
 | HQ-CD-0092 | Why does Kawanishi stop Azumane? | Sawamura was still on the floor and one side could be left out (Takinoue); reading with an occasional guess (Tendō) | Compatible, i0115–i0120 |
 | HQ-CD-0093 | Why does Hinata's block come into being? | Envy of the tall and Ushijima's sentence; the rule of the run-up from Ennoshita; Tanaka's support for the later one | Each shown for one part, i0083, i0150–i0155, i0162–i0172 |
 | HQ-CD-0094 | Why does Tsukishima score at 22–21? | Yamaguchi's serve, Ushijima on the second ball, Tanaka's save, Kageyama's toss, the feigned jump | All drawn, i0188–i0195 |
+
+## Volume 20
+
+Arguments are in the [volume reading](../readings/HQ_COL_V20_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V20 unless marked V01 to V19.
+
+### Action movements
+
+Scores are Karasuno first.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0309 | i0010–i0011 | Yamaguchi's serve drops off the net; Yamagata reaches it, Ushijima hits past the block | 23–22 | How the hit reaches the floor | 4.1 |
+| HQ-A-0310 | i0013–i0015 | Azumane's hit comes back off Kawanishi; a toss that does not fit; Tsukishima pushes the ball past Kawanishi | 24–22 | None | 4.1 |
+| HQ-A-0311 | i0018–i0023 | Ushijima off Nishinoya's arm; Yamagata saves Azumane's hit, three block together, Ushijima taps the ball over them | 24–23, 24–24 | None | 4.1 |
+| HQ-A-0312 | i0030–i0035 | Azumane; Tendō presses down a reception that flies to the net; Ushijima's serve off the net | 25–24, 25–25, 25–26 | Receiver of Azumane's serve | 4.2 |
+| HQ-A-0313 | i0039–i0042 | Nishinoya digs Ushijima's serve; Tsukishima and Kageyama stop Ōhira | 26–26 | None | 4.2 |
+| HQ-A-0314 | i0049–i0053 | Hinata and Sugawara come in; Sugawara digs Tendō; Tendō blocks Hinata's quick, and the ball falls beyond the line | 27–26 | None | 4.3 |
+| HQ-A-0315 | i0054–i0057 | Ōhira receives, runs and scores himself; his serve off the net is dug, Tanaka scores with Hinata as lure | 27–27, 28–27 | None | 4.3 |
+| HQ-A-0316 | i0058–i0062 | Kageyama's soft serve before a deep defence; Yamagata's dive sends the ball back; a short toss, Hinata's left hand | 29–27, set to Karasuno | None | 4.3 |
+| HQ-A-0317 | i0076–i0080 | Azumane; Ushijima off Tsukishima's hand; Tendō stops the quick and then Azumane, whose ball goes out off the block | 1–0, 1–1, 2–1 | None | 4.4 |
+| HQ-A-0318 | i0082–i0086 | Sugawara digs and calls; Nishinoya tosses backwards, all others run, Sugawara hits past Ōhira | 3–1 | None | 4.4 |
+| HQ-A-0319 | i0096–i0100 | Azumane's serve off the net; Ushijima past three; Ushijima's serve | 4–1, 4–2, 4–3 | None | 4.5 |
+| HQ-A-0320 | i0101–i0105 | Sugawara's return forces Shirabu to take the ball; Tendō swings and tosses, Ushijima hits | 4–4 | None | 4.5 |
+| HQ-A-0321 | i0109–i0116 | Pause; a serve let go as out is in; Ushijima off Tsukishima and Nishinoya | 4–5, 4–6 | Who calls “out” | 4.6 |
+| HQ-A-0322 | i0119–i0126 | Tsukishima touches two hits; Tanaka is dug; Ushijima's hit goes far out off Tsukishima's right hand; the call is corrected | 4–7 | None | 4.6 |
+| HQ-A-0323 | i0130–i0147 | Narita for Tsukishima; Sawamura digs, Narita's quick is touched, Nishinoya sets, all run; Tendō blocks Sugawara | 4–8; change of courts | None | 4.7 |
+| HQ-A-0324 | i0153–i0160 | Ushijima serves into the net; Azumane is blocked by three, the ball rises off Hinata's cheek, Sugawara sets Tanaka away from Tendō | 5–8, 6–8 | None | 4.8 |
+| HQ-A-0325 | i0170–i0179 | Ōhira; long rally: Sugawara closes the cross-court side, Sawamura digs Goshiki; Nishinoya sets, all run, Tanaka scores | 6–9, 7–9 | None | 4.9 |
+| HQ-A-0326 | i0181–i0186 | Kageyama for Sugawara; his serve comes back over the net; he sets the first touch, Hinata hits past Tendō | 8–9 | Whether it was arranged | 4.9 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0090 | i0089–i0092, i0106–i0107 | A talk in the canteen, and within it Ushijima's childhood with his father | High that both are earlier; no date for the talk |
+| HQ-T-0091 | i0084–i0085 | The summer camp of V11 (V11 i0142–i0143), its last sentence finished in the match | High |
+| HQ-T-0092 | i0141–i0145 | Tendō as a child, in his third year at middle school and before Washijō, told between a hit and its fall | High |
+| HQ-T-0093 | i0163–i0164 | Ushijima's pictures of Hinata and Oikawa's sentence after Aoba's defeat (V17 i0082) | High |
+| HQ-T-0094 | i0175–i0177 | Ukai's speech over the run-up | When it was given is not said |
+| HQ-T-0095 | i0007–i0187 | The final on 27 October from 23–21 in the fourth set to 8–9 in the fifth, without a gap in the score | High |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0135 | Tsukishima's little finger is torn and he is in the sick room | Karasuno, Akiteru, the stand; Shiratorizawa know that he is away | Tsukishima does not know what has happened since 4–7 | i0126–i0135, i0170 |
+| HQ-K-0136 | While Tsukishima is away points should be made by others than Ushijima | Shirabu, the reader | Nobody else is shown to know | i0170 |
+| HQ-K-0137 | Ushijima dislikes Hinata and wants to crush him | The reader; the dislike in part Tendō | Hinata and Karasuno; Hinata only shivers | i0095, i0163–i0166 |
+| HQ-K-0138 | Why Ushijima wants every ball: a sentence of his father's about the ace | Tendō, the reader | Karasuno | i0089–i0092 |
+| HQ-K-0139 | Tendō was beaten because he reasoned instead of guessing, with the announcement as the last weight | Tendō, the reader | Sugawara is not shown to know how well it worked | i0152, i0178–i0179 |
+| HQ-K-0140 | Sugawara avoids the attack out of fear | Sugawara, the reader | His team, so far as shown | i0139 |
+| HQ-K-0141 | Hinata turned his face so as not to be taken off for a nosebleed | Sugawara, Tanaka; the faces across the net are shown as if they heard | His taste of blood is told to nobody | i0161–i0162, i0171 |
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0093 | Karasuno, attack with the libero setting | Whoever can attack runs; who gets no ball is a lure; nobody is left for a blocked ball | Sugawara calls it, Nishinoya sets; the rule in Shimada's words | i0082–i0086, i0140, i0169, i0177–i0179 |
+| HQ-G-0094 | Karasuno | The will to attack may not be given up, because the rest is not good enough | Ukai | i0073–i0074, i0175–i0177 |
+| HQ-G-0095 | Shiratorizawa, Tendō | He may block by guessing as long as it brings points; wrong guesses are allowed, idle hands are not | Washijō | i0145, i0180–i0181 |
+| HQ-G-0096 | Any team | A player who bleeds has to leave the court | Practice of the match (V13 i0068–i0076); Hinata's reason | i0130, i0162 |
+| HQ-G-0097 | The house Ushijima | Left-handedness is to be corrected early; the father who has married in obtains one exception | Family custom | i0090 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0095 | How does a toss that is too short win the fourth set? | A misfortune turned to use (Ukai); feet glued to the floor (Washijō); touch the ball always (the elder Ukai's lesson); a sense for the ball (the assistant) | Compatible, i0060–i0063 |
+| HQ-CD-0096 | Why does Ukai begin the fifth set with Sugawara? | Rest for Kageyama and time (spectators); Ukai gives no reason | Probable, not stated, i0067, i0074 |
+| HQ-CD-0097 | Which touch tears Tsukishima's finger? | A hit of Ushijima's (Ukai); the order of the pages points to i0124, on the same hand | Not settled, i0124–i0130 |
+| HQ-CD-0098 | Why does Tendō stop Sugawara? | A hunch (his own word); the same hitter for the second time; the call that could be heard | Only the first is stated, i0140–i0146 |
+| HQ-CD-0099 | Why does Tanaka's hit beat Tendō? | Four runners, Nishinoya's posture, the announcement; thinking as such (Tendō) | Compatible, i0177–i0179 |
+| HQ-CD-0100 | Why does the last ball succeed? | An arrangement (a spectator's question); a hitter who always runs when the setter moves (the elder Ukai); the call that all could hear; Sawamura's giving way | Open for the first, the last is drawn, i0184–i0187 |

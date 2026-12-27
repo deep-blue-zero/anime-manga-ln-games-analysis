@@ -151,3 +151,36 @@ Arguments are in the [volume reading](../readings/HQ_COL_V19_READING.md); sectio
 | HQ-VX-0105 | i0167 | The banner of V05 (V05 i0040–i0041) recalled beside the word “jump” | Only the elder Ukai's sentence joins them | 4.8 |
 
 No modality debt.
+
+## Volume 20
+
+Arguments are in the [volume reading](../readings/HQ_COL_V20_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V20 unless marked V01 to V19.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0101 | i0039–i0040, i0051–i0052, i0161–i0162, i0179–i0180 | Sentence cut by the page turn and finished overleaf (extends HQ-VF-0001 and later rows) | The picture completes or dismisses what was begun | Serial habit | 7 |
+| HQ-VF-0102 | i0038–i0039 | The court drawn on the edge of a cliff over two pages | One point from defeat becomes a place | No person is shown imagining it; the title of the chapter names it | 4.2 |
+| HQ-VF-0103 | i0141–i0146 | Between the contact at the net and the fall of the ball stands the blocker's history from childhood | The block is seen as the act of a person before its result is known | Neighbour of HQ-VF-0079 | 4.7 |
+| HQ-VF-0104 | i0110–i0111 | The cry “out” cut in two between facing pages, beside two faces | A wrong decision belongs to two persons | Both mouths are open, the first almost cut off by the frame; neighbour of HQ-VF-0098 | 4.6 |
+| HQ-VF-0105 | i0117 | Ukai's words on the unpleasant wall beside Ushijima's face | The picture attributes to him what only Shirabu has said | Suggested, not stated | 4.6 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0078 | i0014, i0016, i0022–i0023, i0060, i0080–i0082, i0139–i0140, i0163–i0165, i0175–i0177 | Words without balloon: some with an owner by content or place, some without a sure one | Argued case by case; HQ-D-0001 | 6 |
+| HQ-VR-0079 | i0127, i0172, i0180 | The base text names or numbers a person, the ruby gives “that fellow” or “this fellow” (extends HQ-VR-0076) | None | 6 |
+| HQ-VR-0080 | i0085 | 「打つ、方っ!!!」 (“the *hitting*, / side!!!”): a remembered phrase cut by a comma and set over the jump | The phrase is that of V11 i0143 | 4.4, 7 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0059 | i0084, i0089–i0092, i0106, i0141–i0145 | Deep blue bands round memories, purple balloons for the father within one of them | Extends HQ-VC-0057; no code | 7 |
+| HQ-VC-0060 | i0084 with V11 i0143 | Tanaka's purple shirt of V11 is dark green in one panel and black in the next | Colouring does not prove another scene | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0106 | i0058, i0085, i0123, i0138 | Pale second figures (extends HQ-VX-0098) | At i0058 a man who stands behind the others, no place just left | 7 |
+| HQ-VX-0107 | i0145 | The hitter's face in the pupil of the child Tendō (extends HQ-VX-0104) | Here the one who looks says what it began | 4.7 |
+| HQ-VX-0108 | i0025, i0095, i0141 | Goblin, ghost and sea squirt for a person who is not understood | Tendō uses the images and is their object | 4.1, 4.5, 4.7 |
+| HQ-VX-0109 | i0084 | The scene of V11 i0142–i0143 drawn again before the hit that completes it (extends HQ-VX-0080) | Quotation is certain | 4.4, 7 |
+| HQ-VX-0110 | i0110–i0111 | A ball let go by two, wrongly (extends HQ-VX-0091) | Compare V17 i0139, right | 4.6 |
+
+No modality debt.

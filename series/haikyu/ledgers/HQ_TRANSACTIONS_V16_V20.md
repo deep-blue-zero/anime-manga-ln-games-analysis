@@ -193,3 +193,50 @@ All other outcomes are unchanged. For Tsukishima (HQ-RG-0040, QUALIFIED_PENDING)
 ### Dependencies
 
 HQ-DEP-0009 stays OPEN: of the claims that it names none has a new version, and neither HQ-C-0057 nor HQ-C-0059 is among them. No new dependency.
+
+## Volume 20
+
+Arguments are in the [volume reading](../readings/HQ_COL_V20_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V20 unless marked V01 to V19.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0020 | HQ-COL-V20 / HQ-WV-0020 | 2026-12-27 | ACCEPTED |
+
+### Record of transaction 0020
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V19 (`HQ-TX-0019`) and checkpoint 03. Exit: end of V20, i0187 for the main story, i0191 for the extras and i0197 for the volume. Chapters 172 to 180, one profile (i0026) and two extras (i0189, i0190–i0191) |
+| Principal | 197/197 page images as 99 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. After the review the pages behind the major findings were opened singly and the story pages once more as contact sheets. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V16_V20.md) |
+| Collective-action specialist | All 99 composites; about fifty pages enlarged, others reopened as composites. Earlier pages: V10 i0076–i0077, i0098–i0099; V15 i0082–i0083, i0116–i0117, i0188–i0191. Searches for recurrences in the accepted readings and ledgers. Did not open the other participants' folders |
+| Critical reviewer | All 197 images in stage 1, 16 pages enlarged; then the draft, the action check, the freeze and the specialist packet. Sample of twenty passages fixed beforehand: 18 right, two wrong (i0012 speaker, i0043–i0045 locators). All 41 passages marked as changed in the action check compared with the pages: three wrong (i0043, i0093, i0133), none in the acts of a rally. Earlier pages opened: V01 i0010–i0011; V02 i0096–i0097; V03 i0112–i0113; V10 i0068; V11 i0108–i0109, i0142–i0143; V13 i0068–i0069, i0072–i0075; V15 i0168–i0169; V17 i0082, i0098–i0099, i0171; V18 i0080–i0081, i0094–i0098, i0171; V19 i0115–i0116, i0123, i0132–i0133, i0155 |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, six major and 22 minor findings; all major ones were settled on reopened pages and accepted. M1, the main account of the draft, the refusal to give up, does not fit its first example; it is exchanged with its first rival, and section 3 says what each carries and what neither does. M2, that the last ball was not arranged is not shown; three accounts stand side by side. M3, the coach of Tendō's middle school is not called right on the ground of i0178. M4, neither test of HQ-C-0057 is met in its wording, and the announcement is one weight among several. M5, the new claim of the draft is not entered. M6, HQ-C-0048 is revised. The minor findings are accepted; the proposed cuts were followed in part. Specialist: section 10 of the reading. One point of the packet was not followed: Takinoue as the speaker at i0132 (glasses and hood are Shimada's) |
+| New claims | None. One proposal of the draft is not entered (HQ-R-0282) |
+| Corrected after the review | Not contained in the draft that the reviewer read: section 3 as rewritten; section 10; the entry “Not entered” and the four revised claims in section 9; in section 4 the cry divided between two faces (i0110–i0111), the hand at i0124 and i0130, the last two paragraphs of 4.9 and the sentence on V03 i0112; the paragraph on pale figures in section 7; and 14 paragraphs corrected in the paragraph check: i0017, i0022–i0028 (a locator of V19), i0028, i0036, i0040, i0051, i0072, i0077, i0114, i0119, i0152, i0162, i0166 and i0179 |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | ACCEPT_WITH_LISTED_FIXES, 2026-12-27. The reviewer upheld the settlement of all six major findings, HQ-C-0010.v11, HQ-C-0014.v13, HQ-C-0048.v3, HQ-C-0057.v6, HQ-DEP-0010, HQ-RG-0076, HQ-RG-0077, the exit state and the late text except where a fix is listed. Twenty further passages were fixed in writing before their pages were reopened: 18 right, two with a wrong detail (i0094, i0110–i0111). Thirteen fixes were entered the same day. Three of them correct an event or a count of events: the balls for the set (i0015–i0032), Kageyama's touch (i0185) and his failed tosses (i0014, i0051–i0053, i0060); the principal first rechecked these on the page. None changes a claim, a score in the table of points or a scorer. Because the faulty counts stood in sections 2 and 8, which the paragraph check had not covered, the principal then compared every count, order and score of both with the pages. This added a fourth ball for the set, lost at 27–26 (i0053–i0055), and the point 4–1 (i0096–i0097) to section 2, and corrected three locators and one number of serves (i0030–i0031). Eleven of thirteen optional cuts were followed; the paragraph on colours of memory stays as the only account of them, and the grading of the frozen rival stays complete. The reviewer asked for no second review |
+| Outputs | The reading 1.0; the Volume 20 rows of the six partitions for V16 to V20; current views of the six root registers |
+| Retrieval check | Before the review the draft was compared with the pages in 92 lines: 51 right, 41 changed or added. After it 80 paragraphs of sections 4 to 7 were compared with the pages open: 66 agree and 14 were corrected, none of the corrections changing an event, a score or a scorer. Sections 2 and 8 were compared after the verdict. Japanese quotations were compared with the pages |
+| Editorial check (contract 15.6) | Sample: the whole text. New names carry form, reading, locator and transliteration. SOURCE_REQUIRED_ANONYMITY: the assistant coach of Shiratorizawa, the coach of Tendō's middle school, the man in a cap, spectators. AMBIGUOUS_REFERENT left and marked: the lettering at i0014, i0016, i0060, i0140 and i0177, the caller at i0110–i0111, the player in the picture at i0043 and the two spectators at i0166–i0167. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0078); HQ-D-0005; the uncertain contacts and identities named in section 8. None blocks acceptance |
+| Early checkpoint | Not needed: the regular checkpoint 04 follows this volume. No earlier claim is overturned; four are revised |
+| Next operation | Checkpoint 04 for V16 to V20, then HQ-COL-V21, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0076 | HQ-SUB-102 Tendō (replaces HQ-RG-0073) | DEFERRED_EVIDENCE, near to a change | A history in scenes: refused by other children, at odds with a coach and classmates, the bargain with Washijō (i0141–i0145); a block by a hunch (i0142–i0146); an account of his own failure (i0178); talk with Ushijima (i0089–i0095) | Conduct after the match | Checkpoint 04, or the end of the final |
+| HQ-RG-0077 | HQ-SUB-053 Ushijima (replaces HQ-RG-0072) | DEFERRED_EVIDENCE, near to a change | The former gaps in history and thought are partly filled: home, father and a wish (i0089–i0092, i0106–i0107), a dislike that he puts into words (i0163–i0165) | Conduct when the match is over; doubt | Checkpoint 04, or the end of the final |
+
+All other outcomes are unchanged. For Sugawara, QUALIFIED_PENDING, this volume holds central evidence: the attack that he had wanted (i0084–i0087), the fear (i0139), the choice against his old self (i0175) and the exit (i0181). For Tsukishima there are the hurt hand and the talk with his brother (i0126–i0135), for Kageyama tiredness, rest and return (i0016–i0064, i0181–i0186), for Hinata the turned face (i0157–i0162), for Ukai Keishin the speech on the will to attack (i0175–i0177). Narita, Ōhira, Goshiki, Semi and Washijō have no row. The question of the setter (HQ-RG-0048) gains the way in which Tendō reads Sugawara and is misled by thinking (i0078–i0080, i0178), the study of Hinata and Kageyama (HQ-RG-0067) the short toss, the word of praise and the first touch (i0060–i0064, i0184–i0186).
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0010 | HQ-C-0008.v8, HQ-C-0010.v11, HQ-C-0012.v12, HQ-C-0014.v13, HQ-C-0018.v8, HQ-C-0035.v9, HQ-C-0040.v9, HQ-C-0045.v3, HQ-C-0047.v6, HQ-C-0056.v3, HQ-C-0058.v1 | Portraits of Hinata, Kageyama, Sugawara, Azumane, Sawamura, Yamaguchi, Tsukishima, Ennoshita, Akiteru, Nakashima, Ukai and Oikawa; relationship study HQ-RG-0067; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
+
+HQ-DEP-0009 is RESOLVED_WITH_ROUTE to HQ-DEP-0010: its trigger is met by HQ-C-0010.v11 and HQ-C-0014.v13, and no portrait or study had been written from the old versions.
