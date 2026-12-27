@@ -32,8 +32,8 @@ macrp_run:
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
   pull_request: 1114
-  last_audited_head: 065dcc608c8d1daace281c96d7f653419aceed66
-  last_verified_checkpoint: 065dcc608c8d1daace281c96d7f653419aceed66
+  last_audited_head: 452d19da4832bf0256c71552c7cad2c7f562274c
+  last_verified_checkpoint: 452d19da4832bf0256c71552c7cad2c7f562274c
 ```
 
 ## Mandate, holds and eligibility
@@ -198,3 +198,42 @@ GitHub audit 52056759763 passed the everyday tranche after unrelated main integr
 No critical finding. The integrator reduced SS26-43 to minor because guided recovery works, and raised SU26-17 to major because silence and surprise cannot supply a shared theory. SU26-54a directly tests the extra witness behind the paperwork. It qualifies the same test. The decisions preserve independent IDs and uncertainty. All 117 fully specified book, spine and paragraph references in the three decisions resolve structurally. Shorter references depend on row context and the original reports. These counts neither remove duplicates across publications nor certify the behavior of a model.
 
 The [CO26e receipt](CO26.md) adds 382 positions, 377 with text. Union to date is **41,440 of 64,751 raw, 40,672 of 63,374 with text** in 318 spines of 18 numbered books. Outside the union remain 23,311 raw and 22,702 with text. Later samples are separate until added by address. The original sampling limits apply. Supporting studies, operational inputs and test history still require disposition. No reconstruction rule has been accepted and the blind materials remain sealed.
+
+### Operational models, supporting studies and test history
+
+GitHub audit 52057977337 passed `452d19da4832bf0256c71552c7cad2c7f562274c` with 609 tests. The twelve-study adjudication committed at `e1cb88656d36cc9fbd017112ea44f62630316414` passed local checks including a fresh preflight after joining unrelated main changes at `8ec5578ff5c59476b52ab28878e88978728588e4`. [History](History.md) reproduces the historical version, row and anchor checks, including the changes to eight files and the separate arrival of three further files. It is a comparison of historical objects, independent of the following returns.
+
+Each of the five new retrospective auditors used a detached context with the named assignment, reader, primary editions and respective V2 targets. Each selected source passages before comparison. Exposure, recovery of any interrupted reads and the difference between inspected passages and structural searches are local to each return. Legacy test inspection occurred separately from operational-file inspection. These reviewers received no new blind materials. The receipts bind the analyses as submitted, before discovery headers, under the same line-ending convention as earlier returns. These proposals include rejected suspicions. They have no automatic force as corrections.
+
+| Record | Read in full | Lines | Tests | SHA-256 |
+|---|---|---:|---:|---|
+| [SC26](SC26.md) | Seven studies SC01–07 | 1,288 | 58 | `7883623ce7b930261461fd1a51e3009e965599e5b30ca9703fc9bbff07e46e15` |
+| [MA26](MA26.md) | Hachiman, Yui and Yukino | 6,482 | 37 | `538269d720c0b7ccfc84e166bfcbdab6ecd19cd2f35c5a2d95a4c4ddde085660` |
+| [MB26](MB26.md) | Hiratsuka, Iroha and Komachi | 5,232 | 42 | `0c575d11a38a40c55ebb6c4b6ab9c8f199f2670594d4d3c0db8a5436b3b9034a` |
+| [QA26](QA26.md) | Suite audit, release QA and status | 841 | 39 | `bd0c5e59a366452f620a64ef09f09a4f9406905ecca3d545c7d66fc95f1f2992` |
+| [MC26](MC26.md) | Haruno, Hayama, Totsuka, Miura and Zaimokuza | 3,640 | 58 | `4d940377805a9812dfa211b984fb6e875584ae51d86a9025f9556f5fab9dcdcc` |
+
+| Record | Spines | Raw | With text | Union raw | Union with text |
+|---|---:|---:|---:|---:|---:|
+| SC26 | 121 | 10,580 | 10,439 | 44,470 | 43,666 |
+| MA26 | 70 | 3,550 | 3,502 | 44,631 | 43,827 |
+| MB26 | 105 | 9,013 | 8,886 | 46,201 | 45,367 |
+| QA26 | 136 | 6,234 | 6,140 | 46,604 | 45,763 |
+| MC26 | 150 | 15,274 | 15,011 | 49,254 | 48,341 |
+
+The union of logged primary windows across 18 editions through these returns covers 325 spines. Of 977 fully specified book, spine and paragraph references in the five records, 976 resolve. The only structural exception is an intentionally reported legacy overrun at QA26-05. The inspected-window inventories themselves resolve in full. **15,497 raw positions, 15,033 with text**, are outside the union. Overlap and selection remain material. See [Coverage](Coverage.md) and the separate [coordinator record](CO26.md). The complete analytical files and the selected Japanese passages have different denominators. The five returns give 234 judgments on 17,483 analytical lines. They include a proposed critical finding at MC26-25. Disposition, integration, eligibility and R/T work remain separate. X26 work continues on A04.
+
+### Independent reconstruction specialists
+
+After the configuration, blind seal and retrospective model readings, assignment RA1 opened with the following division. RA participants cover workstreams 1, 2, 3, 6, 8 and 11. RB participants cover 4, 5, 7, 9 and 10. The suffix picks a group. Separate A and B reviewers follow. B retains 12 across all groups. None receives design contents or the current interpretation. The first two specialist packets cover R plus the T1 and T2 approach, exchange, response and closure. Only those two scenes need targeted extraction of recipient knowledge and the terms and uptake of an objection. Earlier and later scenes may test alternatives separately under R. Extended arcs, outcomes and secondary witnesses cannot answer who heard a particular turn. The other groups use R on existing analyses and selective Japanese controls.
+
+| Group | Assigned subjects or eligibility checks |
+|---|---|
+| 1 | Hachiman, Yukino and Yui |
+| 2 | Komachi, Iroha and Hiratsuka |
+| 3 | Haruno, Hayama and Miura |
+| 4 | Totsuka, Zaimokuza, Ebina and Tobe |
+| 5 | Saki, Sagami, Meguri and Yukino's mother |
+| 6 | Rumi, Orimoto, Tamanawa and the search for other materially distinct candidates |
+
+The split follows density, closely coupled choices and different kinds of support in the existing files. It neither decides eligibility nor transfers a knowledge state between characters. T1 and T2 each require specialist evidence and separate critical source review before acceptance. Ketsu, individual anthology lanes, the mook and supplementary evidence outside the numbered editions require their own assessment. Primary observations will be preserved as returned before any ruling.
