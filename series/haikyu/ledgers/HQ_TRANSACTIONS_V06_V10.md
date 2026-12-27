@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V06 to HQ-COL-V10, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V06–V10 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 ---
 
 # Transactions and Checkpoints, volumes 06–10
@@ -91,3 +91,40 @@ Arguments are in the [volume reading](../readings/HQ_COL_V07_READING.md); sectio
 | HQ-RG-0034 | HQ-SUB-023 Iwaizumi (taken out of HQ-RG-0027) | DEFERRED_EVIDENCE | A sustained scene in the past, with act, argument and apology, and his play and talk in the present | Own aims and history apart from Oikawa | Rest of the match |
 
 All other outcomes are unchanged. Triggers met at least in part, with evidence grown: Tsukishima (HQ-RG-0006), Yamaguchi (HQ-RG-0007), Takeda (HQ-RG-0011), Ennoshita, for the first time at length (HQ-RG-0012), Ukai (HQ-RG-0015), Sugawara, whose two gaps, a talk with Kageyama and official play, are now filled in part (HQ-RG-0028), and Oikawa, who now has a history (HQ-RG-0033). HQ-RG-0032, information about the ball within a rally, gains the changed sign, two equal claims and a call that nearly draws its own setter.
+
+## Volume 08
+
+Arguments are in the [volume reading](../readings/HQ_COL_V08_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V08 unless marked V01 to V07.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0008 | HQ-COL-V08 / HQ-WV-0008 | 2026-12-27 | ACCEPTED |
+
+### Record of transaction 0008
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V07 (`HQ-TX-0007`). Exit: end of V08, i0187 for the story and i0193 for the volume |
+| Principal | 193/193 page images as 97 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. Earlier pages opened: V01 i0082–i0083, V02 i0012–i0013, V05 i0010–i0011, i0044–i0045 |
+| Collective-action specialist | Composites of i0006–i0189, with 22 enlarged pages; not i0001–i0005 and i0190–i0193; no page of an earlier volume, and only the current views of two ledgers. Printed a list of file names of the V07 unit once, and opened none of them. Did not open the other participants' folders |
+| Critical reviewer | All 97 composites in stage 1, observations frozen before the draft was opened; then reviewed the draft, the freeze and the specialist packet, with pages of V01 to V05 and V07; opened V05 i0010–i0011, i0044–i0045 and V06 i0077, i0079 for the verdict |
+| Independence | Three separate contexts of the same model family, all with general prior familiarity. Their agreement is therefore weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, eight major and twenty minor findings. All major ones were confirmed on reopened pages and corrected: R1, trust as the cause of the last toss is Oikawa's inference; R2, the last block needed several people and a condition; R3, the speaker at i0174 is probably Oikawa, by the tail, with Shiratorizawa's setter as the rival; R4, the ball at i0021 is Nishinoya's; R5, the hitter at i0062 is Kindaichi; R6, how Hinata and Kageyama answered in V01; R7, Ukai's conclusion on the final and Takinoue's remark; R8, HQ-C-0008 and HQ-C-0040 narrowed. The minor findings were accepted; some fell away with the passage concerned. Specialist: used for the condition of the instruction, the contributors to the last block, the ring with ticks, the question at i0015, the shout at i0018, the limits of both rules on the unblocked run, Watari's part and the rule passed on. Not adopted: Sawamura as the caller at i0052, and 合宿 (“training camp”) at i0187 as legible. Details in section 10 of the [reading](../readings/HQ_COL_V08_READING.md) |
+| Corrected after the review | Not seen by the reviewer in the draft: the printed dates of V05 i0044–i0045 and of i0150 do not agree with the count of days (4.8, HQ-T-0036); the paragraph on the contributors to the last block (4.6); the rewritten passages 3.1, 3.3 and “Force” in 4.8; the wording of the revised claims |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | ACCEPT_WITH_LISTED_FIXES, 2026-12-27, with no second review required. The conflict of the printed dates, the contributors to the last block, the rewritten 3.1 and 3.3, the wording of all twelve new or revised claims, HQ-RG-0035 and the two specialist points not adopted were examined and upheld; the V06 reading needs no erratum. Fixes F1 to F6 entered the same day: F1, the pass at the last ball is off, not poor; F2 and F3, what Sawamura says at i0041 and i0132 and what Shimizu says at i0166; F4, HQ-A-0113 is a quarter-final, and no match between it and the final is drawn; F5, no hit from the back row is shown at i0058 (HQ-A-0106); F6 links HQ-T-0036 to the older rows on the date. The principal first reopened i0135, i0144 and i0160–i0161 for F4, and the pages agree. No claim, confidence level or exit state changed |
+| Outputs | The reading 1.0; Volume 08 rows in six partitions; current views of the six root registers |
+| Retrieval check | In integration the principal reopened i0014–i0015, i0018–i0021, i0032–i0033, i0040–i0041, i0050–i0053, i0058–i0059, i0062, i0076–i0079, i0090–i0091, i0104–i0105, i0108–i0109, i0114–i0123, i0126–i0135, i0138–i0139, i0142–i0143, i0146–i0153, i0160–i0161, i0170–i0175, i0180–i0181 and i0186–i0187, enlarged where a tail or a hand matters. Other quotations rest on the checks made while drafting |
+| Editorial check (contract 15.6) | Sample: synopsis, all of section 4, 5 to 11. New full names carry form, reading, locator and transliteration. SOURCE_REQUIRED_ANONYMITY: Shiratorizawa's setter, the teacher who advises against staying, the two women in the stand. INCORRECT_IDENTITY_OR_ATTRIBUTION repaired: hitter at i0062, speakers at i0153, i0170 and i0174, setter at i0021. AMBIGUOUS_REFERENT repaired: who has scored in the gap between 28–28 and 31–31 is stated as not fully drawn. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Debts | HQ-D-0001 (with i0045, i0049, i0136, i0147), HQ-D-0003, HQ-D-0006 and HQ-D-0008; the scorer at i0058; the caller at i0052; the hand at i0122–i0123; the date of the qualifiers' first day. None blocks acceptance |
+| Early checkpoint | Not needed: no earlier claim is overturned, and checkpoint 02 is due after V10 |
+| Next operation | HQ-COL-V09, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0035 | HQ-SUB-021 Kunimi (taken out of HQ-RG-0027) | DEFERRED_EVIDENCE | A principle of his own, a remembered dispute, an agreement with his setter, decisive play | Own view of Kageyama; life outside the match | A further scene with a reason of his own |
+
+All other outcomes are unchanged. Triggers met at least in part, with evidence grown: Yamaguchi, who serves in a match and states what he wants (HQ-RG-0007), Takeda (HQ-RG-0011), Ukai (HQ-RG-0015), Sugawara, now also seen after a lost match and at school (HQ-RG-0028), Oikawa (HQ-RG-0033) and Iwaizumi (HQ-RG-0034). HQ-RG-0032, information about the ball within a rally, gains a conditional instruction remembered through a rally and carried out on a call.

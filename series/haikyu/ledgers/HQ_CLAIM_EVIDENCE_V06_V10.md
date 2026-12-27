@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V06 to HQ-COL-V10, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V06–V10 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 ---
 
 # Claim and Evidence Rows, volumes 06–10
@@ -176,3 +176,85 @@ Frozen on 2026-12-26 before any page of the volume and before its chapter titles
 | HQ-F-0028 | A toss is fitted to a hitter after an exchange of words | He adjusts by watching alone | Supported, i0109–i0116; watching alone fails first |
 | HQ-F-0029 | The new sign misleads Aoba Jōsai before Oikawa adjusts | They read it at once, or it plays no part | Supported, i0022–i0024, i0097–i0099, i0152 |
 | HQ-F-0030 | Reception answers Oikawa's serve by formation, not by one player's effort | One receiver takes it alone | Supported, i0053–i0063; at i0139–i0140 one player's dig keeps the ball in play |
+
+## Volume 08
+
+Arguments are in the [volume reading](../readings/HQ_COL_V08_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V08 unless marked V01 to V07.
+
+Evidence rows were checked against the image on 2026-12-27 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0163 | i0009–i0015 | OBSERVATION, SELF_REPORT | Hinata's run left unblocked by plan; coach, a player's question, setter, Iwaizumi and Watari each have a part | 4.1 |
+| HQ-E-0164 | i0010–i0011 | OBSERVATION | Kageyama asks after Hinata's condition | 4.4, 5.2 |
+| HQ-E-0165 | i0038–i0045 | OBSERVATION | Yamaguchi's failed serve, Sawamura's demand, Sugawara's refusal to call it a gain | 4.2 |
+| HQ-E-0166 | i0053–i0055, i0061–i0065 | OBSERVATION | Two points saved by foot, hand and body; one-hand toss from a deflected ball | 4.3 |
+| HQ-E-0167 | i0051, i0069–i0079 | OBSERVATION, SELF_REPORT | Ukai's “no block, no risk”; three runs, the last mistimed; Tanaka's remark to Kageyama | 4.3, 4.4 |
+| HQ-E-0168 | i0068–i0069, i0099–i0102 | OBSERVATION | Kunimi's skipped decoy run, met by Kageyama with reproach and by Oikawa with a bargain | 4.4, 4.5 |
+| HQ-E-0169 | i0090–i0091, i0103–i0104 | OBSERVATION, SELF_REPORT | Kunimi scores three times at the end; Kageyama sees him laugh | 4.5 |
+| HQ-E-0170 | i0104, i0130–i0131 | OBSERVATION | The huddle and its words: a condition and a named attack | 4.6 |
+| HQ-E-0171 | i0106–i0107 | OBSERVATION | Sawamura leaves the choice to Kageyama, who completes Sugawara's sentence on strength | 4.5 |
+| HQ-E-0172 | i0109, i0114–i0119 | OBSERVATION | Front row by the box; first attack to the left; saves on both sides; Iwaizumi's call | 4.6 |
+| HQ-E-0173 | i0120–i0125 | OBSERVATION | Kageyama's thought names position, timing and angle; exact toss; three blockers; no touch by Kageyama drawn | 4.6 |
+| HQ-E-0174 | i0131, i0137–i0138 | INFERENCE by a character | Oikawa on trust, exhaustion, certainty and the end of the second set | 3.1, 4.6 |
+| HQ-E-0175 | i0132, i0139 | OBSERVATION | Sawamura and Hinata refuse two apologies; Kageyama says that he was completely read | 4.7 |
+| HQ-E-0176 | i0134–i0136, i0140–i0142 | OBSERVATION, lettering without tail | Strangers' praise; “only the strong”; Takeda on the proof of weakness | 4.7 |
+| HQ-E-0177 | i0154–i0156 | OBSERVATION, SELF_REPORT | Sawamura for stopping, Sugawara's question, the answer | 4.8 |
+| HQ-E-0178 | i0165–i0167 | SELF_REPORT | Kageyama's standard for a toss, and Hinata's limit to it | 4.8 |
+| HQ-E-0179 | i0170–i0174 | OBSERVATION, INFERENCE by a character | The final's last ball; Ukai on worked-out strength and force; the sentence on results, probably Oikawa's | 4.8 |
+| HQ-E-0180 | i0175–i0182 | OBSERVATION | Interview, the teacher's objection, Takeda's motive and statement of the cost, the decision | 4.8 |
+| HQ-E-0181 | i0183–i0185 | OBSERVATION | Ukai on the result as a fact of the present; the captain's aim and one shout | 4.8 |
+
+Earlier pages reopened for these rows: V01 i0082–i0083; V02 i0012–i0013; V05 i0010–i0011, i0044–i0045.
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0002.v6 | Expecting the freak quick was not enough in V02 to V07. Expectation of the setter's choice, a call and three timely jumps were enough once, against an exact toss. Of Hinata's runs along the net in V08, three without a block were dug, and the one that was blocked and mistimed scored | high for the cases | HQ-E-0163, 0167, 0170, 0172, 0173 | Fatigue and a slightly disturbed pass | The attack is stopped again without a forecast of the setter, or scores against one |
+| HQ-C-0008.v4 | Tanaka's rule makes everyone on this side of the net an ally. Errors in official matches are met with help and a limit on regret; an actual error, Yamaguchi's, with a renewed demand. The last ball of the lost match is denied the name of an error, and Kageyama's self-blame is refused. Blame by a teammate was not found in V08 i0126–i0187 | high for the cases, moderate for effect | HQ-E-0165, 0175 | How an error that decides a match is borne stays open, since the captain says that this was none | An error that decides a match is met with blame or loss of place |
+| HQ-C-0010.v5 | Neither of the pair states trust in the other as a person. In V08 the word is used of Kageyama by Oikawa and Iwaizumi; his own words speak of his teammates' strength, and as a quotation | high as attributed | HQ-E-0171, 0174 | The quotation may be his way of saying it | Kageyama or Hinata uses the word of the other |
+| HQ-C-0012.v7 | A hitter's wish counts in Kageyama's judgement of a toss; in V07 he asked two hitters and changed a toss on trial. No page of V08 i0007–i0187 shows him asking a hitter about a toss; he asks after Hinata's condition once | high for the bounded negative, moderate for the comparison | HQ-E-0164, 0167, 0178 | A match near its end leaves little room for talk | He asks again, or a reasoned wish is ignored |
+| HQ-C-0013.v4 | The pair's attack has usually succeeded from poor balls that Kageyama reaches, in V08 from a deflected one. It failed at V02 i0104; the failure at V08 i0119–i0123 proves little about poor passes, since the pass was only a little off, the toss exact and the block forewarned | moderate | HQ-E-0166, 0173 | Few cases | Further attacks from poor passes |
+| HQ-C-0014.v8 | Sugawara accepts Kageyama as first setter and seeks chances to play. Without playing in V08 he decides to stay for the spring championship, although his place is weak and the school advises against it; he had already said that he does not play for a benefit | high | HQ-E-0177, 0180 | Loyalty to his friends | He gives up playing, or claims the first place again |
+| HQ-C-0035.v3 | Ukai, Oikawa and Ennoshita measure a setter by what he draws from his hitters, and Sugawara shares the idea. Oikawa's wording now includes whatever sort of player it may be, and he applies it to one who saves his strength | high for the statements, moderate for the history | HQ-E-0168, 0169 | That he had not acted so before is not shown | Oikawa fails to draw on a player, or gives another measure |
+| HQ-C-0039.v2 | The careers of Oikawa and Kageyama have the same elements. The same omission by the same player is met by them in two ways; each is read through a ball given to his closest partner | high for the cases, moderate for a deliberate arrangement | HQ-E-0168, 0173, 0174; V07 i0141–i0144 | Kageyama is a middle-school pupil in the one memory, Oikawa a third-year in the other; no character draws the comparison | A further account of either that gives a different cause |
+| HQ-C-0040.v2 | Karasuno's own people reckon its strength in two steps, everyone's strength first and the pair with its decoy beyond it. The second step has failed once: an exact attack of the pair was stopped where the opponents had been told to expect it. The pair also contributed to 24–24 and 25–24, each time after saves by others, the second time by a mistimed hit | high as their view and for the event | HQ-E-0166, 0167, 0173 | Whether two exhausted players were at full effect is open | Karasuno's people revise the reckoning |
+| HQ-C-0041.v1 | Oikawa explains his forecast of the last toss by Kageyama's growing trust | high for the statement and the prior instruction, moderate to low that trust was the cause | HQ-E-0170, 0173, 0174 | Fatigue, a slightly disturbed pass, or the best available attack is predictable in itself | Kageyama uses the expectation to deceive, or is read again on the same ground |
+| HQ-C-0042.v1 | The work keeps the result of a match apart from what it proves about the losers, and lets strict statements of the result stand beside this | moderate | HQ-E-0176, 0179, 0181 | Takeda's speech is meant as the answer; the speaker at i0174 is a likelihood | A trusted voice treats a defeat as final proof |
+| HQ-C-0043.v1 | The school's objection to further years in the club is given real weight, and the club's own teacher states the cost without a promise | high | HQ-E-0180 | A formality, since the outcome is reached within one chapter | The cost is later shown, or never mentioned again |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0063 | HQ-C-0002 | REVISE: v5 to v6 | Old: to know that it is coming is not enough. New: expectation of the setter's choice, a call and three jumps were enough once | HQ-E-0172, 0173 |
+| HQ-R-0064 | HQ-C-0008 | REVISE: v3 to v4 | Old: a set lost, no match. New: a match lost on a ball that is denied the name of error; a demand after a real one | HQ-E-0165, 0175 |
+| HQ-R-0065 | HQ-C-0010 | REVISE: v4 to v5 | Old: Nekomata infers trust of Hinata. New: Oikawa and Iwaizumi say it of Kageyama, who does not | HQ-E-0171, 0174 |
+| HQ-R-0066 | HQ-C-0012 | REVISE: v6 to v7 | Old: he asks and tries. New: no such question found in V08 | HQ-E-0164, 0167 |
+| HQ-R-0067 | HQ-C-0013 | REVISE: v3 to v4 | Old: one failure. New: one more success; a second failure that is confounded | HQ-E-0166, 0173 |
+| HQ-R-0068 | HQ-C-0014 | REVISE: v7 to v8 | Old: glad of “next time”. New: stays on against advice | HQ-E-0177, 0180 |
+| HQ-R-0069 | HQ-C-0035 | REVISE: v2 to v3 | Old: the measure and its history. New: extended to any sort of player and applied | HQ-E-0168 |
+| HQ-R-0070 | HQ-C-0039 | REVISE: v1 to v2 | Old: like careers. New: one player met in two ways; each read through his closest partner | HQ-E-0168, 0174 |
+| HQ-R-0071 | HQ-C-0040 | REVISE: v1 to v2 | Old: the reckoning. New: its second step has failed once; no verdict on the reckoning | HQ-E-0173 |
+| HQ-R-0072 | HQ-C-0003.v1, HQ-C-0005.v1, HQ-C-0007.v2, HQ-C-0011.v5, HQ-C-0017.v3, HQ-C-0018.v3, HQ-C-0021.v1, HQ-C-0022.v1, HQ-C-0026.v2, HQ-C-0028.v1, HQ-C-0031.v3, HQ-C-0032.v3, HQ-C-0033.v1, HQ-C-0034.v1, HQ-C-0036.v2, HQ-C-0037.v1, HQ-C-0038.v1 | PRESERVE | Unchanged. New cases: i0053–i0055 and i0115–i0123 for 0007; lack of playing time as an argument against membership for 0033; a skill learned outside that fails, which does not meet the test, for 0038 | i0038–i0039, i0176 |
+
+Propagation: HQ-CS-0062 to HQ-CS-0067, HQ-REL-0094 to HQ-REL-0099 and HQ-CD-0036 to HQ-CD-0039 follow the new wordings. HQ-DEP-0001: portraits of Kageyama and Sugawara are to be written from HQ-C-0012.v7 and HQ-C-0014.v8.
+
+### Disputes
+
+No new dispute. HQ-D-0001: i0045, i0049, i0136 and i0147 are added as lettering without a tail. HQ-D-0003: Kunimi gives his reason for not running in vain (i0099); nothing new on the refused toss. HQ-D-0005: for Hinata as partner, he corrects a mistimed toss (i0077–i0079) and claims his share in the last choice (i0139). HQ-D-0002, HQ-D-0006 and HQ-D-0008: no new evidence.
+
+### Forecasts
+
+Frozen on 2026-12-27 before any page of the volume and before its chapter titles were seen. General prior familiarity limits the credit of all five. Graded by the principal and checked by the reviewer; not an independent held-out test.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0031 | The set goes to or past 25, and one of the last points turns on Aoba Jōsai's having learned to expect the pair's attack | Decided by serve, reception or tiredness | Supported, i0104, i0122–i0123, i0131; tiredness has a share |
+| HQ-F-0032 | Yamaguchi serves at a tight moment, and the serve does not simply win the match | He stays outside, or his serve is the turning point | Supported, i0025–i0041 |
+| HQ-F-0033 | If Karasuno lose, the last error is shared, its owner blames himself, and the first answer comes from outside the pair | Blame or silence | Supported with a change, i0132, i0139: the captain denies that it was an error |
+| HQ-F-0034 | Kageyama speaks to a hitter about a choice or toss, and the longer account comes from another | He explains himself | Supported in part, i0139, i0165, i0131, i0137: he speaks of being read and of a standard, not of why he chose |
+| HQ-F-0035 | Aoba Jōsai answer the decoy by assigning watchers and by reading Kageyama | By reach and reaction alone | Half refuted, i0009–i0015: they leave the runner unblocked; the reading of Kageyama is supported, i0131 |

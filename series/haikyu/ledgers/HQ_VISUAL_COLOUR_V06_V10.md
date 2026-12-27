@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V06 to HQ-COL-V10, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V06–V10 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 ---
 
 # Visual Form and Colour Rows, volumes 06–10
@@ -83,5 +83,40 @@ Arguments are in the [volume reading](../readings/HQ_COL_V07_READING.md); sectio
 | HQ-VX-0040 | i0129–i0137, i0152 | HQ-VX-0025 and HQ-VX-0037: blue borders for the past | None in black found among these pages | 7 |
 | HQ-VX-0041 | i0170–i0171 | Pictures of V02 i0151 and i0152 reprinted in Oikawa's memory | An opponent's memory, not Hinata's | 4.8 |
 | HQ-VX-0042 | i0145 | Crown and king of V06 i0177: now set down by a hand | Oikawa's image | 4.6 |
+
+No modality debt.
+
+## Volume 08
+
+Arguments are in the [volume reading](../readings/HQ_COL_V08_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V08 unless marked V01 to V07.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0037 | i0012–i0015, i0024–i0025, i0104 and i0131 | Effect or signal before its reason: missing block, player's number, order in the huddle | The first two share the surprise of the hall, the third Karasuno's ignorance | Extends HQ-VF-0034 | 7 |
+| HQ-VF-0038 | i0121→i0122–i0123 | Exact hit without a blocker, then, after the turn, a double page of arms | A result is reversed by the turn | Serial habit (HQ-VF-0015) | 4.6, 7 |
+| HQ-VF-0039 | i0036–i0037, i0038–i0039 | A serve filling two pages, then a ball on the tape without a word | Greatest expense for a ball that fails | None | 4.2 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0026 | i0045, i0136, i0147 | White or large lettering without a tail over a group | HQ-D-0001; i0147 may be Ukai's thought | 4.2, 4.7, 6 |
+| HQ-VR-0027 | i0052, i0174 | Tails that decide only by likelihood: nearer to Nishinoya; to the neck of a figure whose head the frame cuts off, probably Oikawa | Rivals: Sawamura; Shiratorizawa's setter | 4.3, 4.8 |
+| HQ-VR-0028 | i0056–i0057 | One phrase continued through three players | One inner voice for three, no shared speech | 4.3 |
+| HQ-VR-0029 | i0100 | A mathematical sign in speech, with its reading | None | 4.5, 6 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0025 | i0002, i0190 | Same statement on colouring as before | Pages not identified | 1, 7 |
+| HQ-VC-0026 | i0007 | Yamaguchi alone in full colour among greyed figures | Publisher's colouring possible | 4.1, 7 |
+| HQ-VC-0027 | i0099–i0101, i0131 | Tinted balloons for remembered speech; the colour is not constant for a speaker | Extends HQ-VC-0023 | 7 |
+| HQ-VC-0028 | i0129–i0130 | Washes that differ from the following pages | That these are the author's own colour pages is an inference | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0043 | i0077, i0121 | HQ-VX-0011: ring with four ticks at the intended meeting of hand and ball; missed, it wins a point, exact, it loses the match | Measures agreement of setter and hitter, not success | 7 |
+| HQ-VX-0044 | i0121 | V02 i0012: high viewpoint, raised arm, setter's hands, the word ドンピシャ (“dead on”) | Ring and closed eyes are new; deliberate quotation is an inference | 7 |
+| HQ-VX-0045 | i0049, i0057, i0058, i0062, i0065 | Hand reaching for the opponent's back: short of it, near, closed on nothing, touching, holding | Nobody is shown imagining it | 4.3 |
+| HQ-VX-0046 | i0001, i0110 | HQ-VX-0042: crown lifted off, robe and crown flying away | Cover and title page, not a character's image here | 4.6 |
+| HQ-VX-0047 | i0017, i0038–i0039, i0055 | Ball on the tape: over, back, over | None of the three is credited to intention | 7 |
+| HQ-VX-0048 | i0125, i0128, i0148 | HQ-VX-0005: banner 飛べ (“fly”) behind the last ball; black bird huddled, then on its feet, in two sketches | Sketches are paratext | 4.6, 7 |
 
 No modality debt.

@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V06 to HQ-COL-V10, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V06–V10 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 ---
 
 # Source and Page Rows, volumes 06–10
@@ -62,5 +62,28 @@ Witness HQ-WV-0007: identity VERIFIED, admission ADMITTED, all 193 images inspec
 | HQ-PG-0083 | i0167–i0185 | Chapter 62 コートの横幅めいっぱい (“The Full Width of the Court”) | REVIEWED_MATERIAL | i0170–i0171 one picture across both pages; story of the volume ends at i0185 |
 | HQ-PG-0084 | i0186–i0189 | Profiles of Matsukawa, Hanamaki, Watari and Kunimi | REVIEWED_MATERIAL | Paratext |
 | HQ-PG-0085 | i0190–i0193 | Colophon, flaps and spine with author's comment, inner cover | REVIEWED_MATERIAL | Paratext |
+
+Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.
+
+## Volume 08
+
+Arguments are in the [volume reading](../readings/HQ_COL_V08_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V08 unless marked V01 to V07.
+
+Witness HQ-WV-0008: identity VERIFIED, admission ADMITTED, all 193 images inspected on 2026-12-27 by the principal and the reviewer, and i0006–i0189 also by the specialist; closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0086 | i0001–i0006 | Cover, notices, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 and i0006 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring |
+| HQ-PG-0087 | i0007–i0026 | Chapter 63 流れを変える一本 (“The One Ball That Changes the Flow”) | REVIEWED_MATERIAL | i0026 profile of Yahaba |
+| HQ-PG-0088 | i0027–i0046 | Chapter 64 流れを変える一本・2 (“The One Ball That Changes the Flow, 2”) | REVIEWED_MATERIAL | i0036–i0037 one picture across both pages; i0046 sketch |
+| HQ-PG-0089 | i0047–i0066 | Chapter 65 背中 (“A Back”) | REVIEWED_MATERIAL | i0047 painted title page; i0066 sketch |
+| HQ-PG-0090 | i0067–i0086 | Chapter 66 〝もう一回〟 (“‘Once More’”) | REVIEWED_MATERIAL | i0086 author's note with sketch |
+| HQ-PG-0091 | i0087–i0108 | Chapter 67 笑顔 (“A Smile”) | REVIEWED_MATERIAL | Painted title page; i0108 sketch |
+| HQ-PG-0092 | i0109–i0128 | Chapter 68 脱・〝孤独の王様〟 (“No Longer the ‘Lonely King’”) | REVIEWED_MATERIAL | i0122–i0123 one picture across both pages; i0128 sketch |
+| HQ-PG-0093 | i0129–i0148 | Chapter 69 敗者 (“The Losers”) | REVIEWED_MATERIAL | i0129–i0130 painted differently from the rest; i0148 sketch |
+| HQ-PG-0094 | i0149–i0168 | Chapter 70 〝3日目〟 (“‘Day Three’”) | REVIEWED_MATERIAL | i0168 sketch |
+| HQ-PG-0095 | i0169–i0187 | Chapter 71 後悔と目標 (“Regrets and Goals”) | REVIEWED_MATERIAL | Story of the volume ends at i0187; one word on the note at i0187 is half covered in the drawing |
+| HQ-PG-0096 | i0188–i0189 | Two one-page extras | REVIEWED_MATERIAL | Comic scenes at school |
+| HQ-PG-0097 | i0190–i0193 | Colophon, flaps and spine with author's comment, inner cover | REVIEWED_MATERIAL | Paratext |
 
 Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.

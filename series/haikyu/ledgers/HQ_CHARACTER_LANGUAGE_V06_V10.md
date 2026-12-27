@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V06 to HQ-COL-V10, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V06–V10 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 ---
 
 # Character, Relationship and Language Rows, volumes 06–10
@@ -162,3 +162,75 @@ Other ties: scoped no change. Kindaichi and Kunimi see Kageyama clap hands with 
 |---|---|---|---|---|
 | HQ-MC-0013 | Sugawara | Speech to every teammate, coach and rival setter; thought; play in an official match | Home, school, conduct after a lost match | NOT_ASSESSED for modelling |
 | HQ-MC-0014 | Tsukishima | Taunt, reasoned request, thought in play, reaction to praise | Reasons for his reserve; home | NOT_ASSESSED for modelling |
+
+## Volume 08
+
+Arguments are in the [volume reading](../readings/HQ_COL_V08_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V08 unless marked V01 to V07.
+
+### Identities
+
+No new subject row is needed.
+
+**Name records.** HQ-SUB-024: 矢巾秀, やはば しげる (i0026), Yahaba Shigeru, setter. Schools: 泉石, せんぜき (i0135), Senzeki; 白鳥沢学園, しらとりざわがくえん (i0161), Shiratorizawa Academy. HQ-SUB-053 Ushijima is seen in play for the first time (i0169–i0174). Shiratorizawa's fair-haired setter, number 10, speaks and is unnamed (i0172). All transliterations are the project's own.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0062 | Kageyama | Says aloud that all are properly strong; is read at the last ball; will not put up a toss for which he would have to apologise, i0107, i0120–i0123, i0139, i0165 | Not shown asking a hitter about a toss; does not know on what ground he was read | CONDUCT; KNOWLEDGE | 3, 4.5, 4.6, 4.8 |
+| HQ-CS-0063 | Hinata | Runs three times, reaches a mistimed ball, refuses Kageyama's apology, expects regrets and goes on, i0069–i0079, i0139, i0163–i0167, i0178–i0179 | Begins to apologise himself, i0132 | CONTINUED | 4.4, 4.7, 4.8 |
+| HQ-CS-0064 | Yamaguchi | First serve in an official match, failed; wants another as an equal of the others, i0023–i0042, i0157–i0160 | The next serve depends on others | first sustained evidence in play | 4.1, 4.2, 4.8 |
+| HQ-CS-0065 | Sawamura | Answers an error and a ball that was none in different ways; thinks of stopping for the club's sake and stays, i0041, i0132, i0154–i0156, i0185 | What he weighed in the end is not shown | REVEALED | 4.2, 4.7, 4.8 |
+| HQ-CS-0066 | Sugawara | Judges what may be said to Yamaguchi; stays although his place is weak and the school advises against it, i0045, i0155, i0175–i0182 | Does not play in this volume | CONTINUED | 4.2, 4.8 |
+| HQ-CS-0067 | Oikawa | Makes a bargain with Kunimi's economy, misses a serve while thinking of Ushijima, foresees the last toss; beaten in the final, i0081–i0085, i0101–i0104, i0131, i0137, i0174 | His account of Kageyama is an inference after success | REVEALED | 4.4 to 4.6, 5.3 |
+| HQ-CS-0068 | Iwaizumi | Equalises, names what distracts Oikawa, calls the two blockers, i0089, i0093, i0119 | None | CONTINUED | 4.5, 4.6 |
+| HQ-CS-0069 | Kunimi | Saves his strength on principle and by agreement; scores at the end and laughs, i0067, i0090–i0091, i0099–i0104 | Not shown noticing Kageyama | first sustained evidence | 4.5 |
+| HQ-CS-0070 | Takeda | Names the unfavourable fact and leaves the next step to the players, on the grass and in the storeroom, i0140–i0141, i0177–i0181 | None | REVEALED | 4.7, 4.8 |
+| HQ-CS-0071 | Ukai | Feeds the team instead of speaking; states defeat as a fact of the present and names the next goal, i0143–i0147, i0170–i0173, i0183 | None | CONTINUED | 4.7, 4.8 |
+| HQ-CS-0072 | Shimizu | Hears the third-years, tells Hinata that the aim is unchanged, is one of the four, i0156, i0166, i0180 | Her own reasons are not given | REVEALED | 5.4 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0094 | Kageyama → Kunimi | Sees an old opinion refuted, remembers a quarrel about being in earnest, sees him laugh for the first time in a match; no word passes | i0050, i0068–i0069, i0099–i0100, i0104 | 4.4, 4.5 |
+| HQ-REL-0095 | Oikawa → Kunimi | Calls his economy a hidden weapon and asks for full work at the end in return | i0067, i0101–i0103 | 4.5 |
+| HQ-REL-0096 | Oikawa → Kageyama (updates 0090) | May lose to him one day, but not today; sees him begin to trust and foresees him by it | i0111–i0112, i0125, i0131, i0137–i0138 | 4.6 |
+| HQ-REL-0097 | Kageyama → Oikawa (updates 0075) | Does not know how to stand up to such a person; afterwards knows only that he was read | i0104–i0105, i0139 | 4.5, 4.7 |
+| HQ-REL-0098 | Hinata → Kageyama (updates 0087) | Mocks and wakes him; will not hear the last toss called a mistake; an apology is owed for a real error | i0105–i0106, i0139, i0167 | 4.5, 4.7, 4.8 |
+| HQ-REL-0099 | Kageyama → Hinata (updates 0088) | Shouts after his condition, misjudges his tired jump, gives him the last ball, apologises, then sets himself a standard | i0010, i0077, i0120–i0121, i0139, i0165 | 4.4, 4.6 to 4.8 |
+| HQ-REL-0100 | Sawamura → Yamaguchi | Cuts off his apology and asks for the next serve | i0041 | 4.2 |
+| HQ-REL-0101 | Shimada ↔ Yamaguchi | Teacher and pupil; passes on the old coach's sentence on strength and enjoyment | i0025, i0043, i0157–i0159 | 4.2, 4.8 |
+| HQ-REL-0102 | Sugawara → Sawamura | Asks whether that is his real feeling, and stays in any case | i0155–i0156 | 4.8 |
+| HQ-REL-0103 | Takeda → the third-years | Will not let adults' words become their excuse; states the cost and leaves the choice | i0177–i0181 | 4.8 |
+| HQ-REL-0104 | Hinata → Sugawara | Wishes him to stay and does not ask it of him | i0177–i0179 | 4.8 |
+| HQ-REL-0105 | Iwaizumi → Oikawa (updates 0091) | Makes his missed serve good, rebukes him for looking past the opponent, asks how he knew | i0089, i0093, i0130, i0137 | 4.5, 4.6 |
+
+Other ties: scoped no change.
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0076 | 次 (“next”), extends HQ-L-0068 | Of a serve, of the right to play on, of a reception, of the next chance for a quick, of a goal | i0041, i0045, i0106, i0131, i0135, i0183 | 6 |
+| HQ-L-0077 | もう一回, もう一度 (“once more”), extends HQ-L-0055 | Hinata in the rally and the second-years at lunch; the captain in the formal wording | i0072, i0075, i0153, i0185 | 6 |
+| HQ-L-0078 | 信頼 (“trust”) | Oikawa and Iwaizumi of Kageyama; Kageyama does not use the word in this volume | i0131, i0137 | 4.6 |
+| HQ-L-0079 | 絶対に and 可能性がある (“definitely” and “possible”) | Oikawa's two grades of forecast | i0137 | 4.6 |
+| HQ-L-0080 | 読む (“read”) | Of tosses and of a person; 完全に読まれた (“was completely read”) is Kageyama's word | i0137, i0139 | 6 |
+| HQ-L-0081 | 本気 (“in earnest”) | Kunimi against the equation with going all out | i0100 | 4.5, 6 |
+| HQ-L-0082 | 孤独な王様, 独裁の王様, マトモな王様, 大王様 (“lonely king”, “dictator king”, “decent king”, “Great King”), extends HQ-L-0070 | The word before the noun changes, the noun stays | i0106, i0109, i0137 | 6 |
+| HQ-L-0083 | 謝る (“apologise”) | Cut off, refused, forsworn, and owed for a real error | i0041, i0132, i0139, i0165–i0167 | 4.2, 4.7, 4.8 |
+| HQ-L-0084 | 弱さの証明 (“proof of weakness”) | Takeda of staying down, not of losing; beside 証明しろ (“prove it”) at Yamaguchi's serve | i0036–i0037, i0140–i0141 | 4.2, 4.7 |
+| HQ-L-0085 | 関係無い (“makes no difference”) | Shiratorizawa's setter of a poor pass; probably Oikawa of the way to a victory | i0172, i0174 | 4.8 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0021 | Karasuno | Meal after the defeat | Tears without a word on the match | i0144–i0147 |
+| HQ-O-0022 | Whole club | School day: lesson, lunch, gymnasium at noon, staff room | First longer view of school life outside practice | i0150–i0156, i0160, i0175–i0181 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0015 | Kageyama | Orders, questions (V07), apology, quotation of another's words, thought in play and after defeat | Home; a longer account of himself | NOT_ASSESSED for modelling |
+| HQ-MC-0016 | Oikawa | Talk to his team, to Iwaizumi and to Kunimi, thought, analysis, probably a word after defeat | Longer view of him after the final | NOT_ASSESSED for modelling |

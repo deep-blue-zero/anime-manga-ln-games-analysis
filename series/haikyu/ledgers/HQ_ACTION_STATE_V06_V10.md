@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V06 to HQ-COL-V10, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V06–V10 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 ---
 
 # Collective Action and State Rows, volumes 06–10
@@ -160,3 +160,68 @@ Bounded case, no claim: of the serves into a gap that are drawn, two equal claim
 | HQ-CD-0033 | What changes Kageyama's conduct? | Hinata, Ennoshita, Sugawara, Azumane, Tsukishima, his own watching; Oikawa names Sugawara alone (i0144) | Contributory; Kageyama gives no account |
 | HQ-CD-0034 | Why do two blockers go with Hinata at i0181? | His run; his call; the wording of the old sign | Not separable on the page |
 | HQ-CD-0035 | Why does the ball go to Azumane at i0182? | A plan formed before the shout; the order to use the width | High for the plan, his own report |
+
+## Volume 08
+
+Arguments are in the [volume reading](../readings/HQ_COL_V08_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V08 unless marked V01 to V07.
+
+### Action movements
+
+Scores are Karasuno first.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0101 | i0009–i0015 | Aoba Jōsai agree not to block Hinata's run; Watari digs, Oikawa plays the second touch over | 16–17 | The plan is shown only afterwards | 4.1 |
+| HQ-A-0102 | i0016–i0022 | Oikawa's serve drops over from the tape; Azumane and Kageyama both check, Sawamura calls one of them; Nishinoya sets Hinata, who is blocked by three | 16–18, 16–19; Karasuno's last time-out | None | 4.1 |
+| HQ-A-0103 | i0024, i0029–i0041 | Kindaichi touches the net; Yamaguchi comes in for one jump floater, which falls back from the tape | 17–19, 17–20 | None | 4.1, 4.2 |
+| HQ-A-0104 | i0044–i0052 | Tanaka scores from the back row, then hits out; Tsukishima scores; Aoba Jōsai serve out | 18–20, 19–22, 20–22, 21–23 | Points between not all drawn | 4.3 |
+| HQ-A-0105 | i0053–i0055 | Kageyama digs, Nishinoya sets, Tanaka is blocked and saves with his own foot, Hinata strikes the ball with one hand, tape | 22–23 | Caller at i0052 uncertain | 4.3 |
+| HQ-A-0106 | i0056–i0058 | Long rally; a hit past the block and Nishinoya | 22–24 | Scorer cannot be read | 4.3 |
+| HQ-A-0107 | i0060–i0065 | Azumane from the back row; Tanaka stops Kindaichi's quick with his body, Kageyama sets with one hand, Hinata hits | 23–24, 24–24 | None | 4.3 |
+| HQ-A-0108 | i0069–i0079 | Three runs of Hinata in one rally: dug, dug, then blocked, mistimed and scored | 25–24 | No Aoba Jōsai touch drawn at i0077–i0078 | 4.4 |
+| HQ-A-0109 | i0080–i0092 | Iwaizumi scores; Nishinoya lets Oikawa's serve go out; Iwaizumi equalises; Kunimi scores twice | 25–25, 26–25, 26–26, 27–27, 28–28, 31–31 | From 28–28 to 31–31 not all drawn | 4.4, 4.5 |
+| HQ-A-0110 | i0094–i0103 | Oikawa's serve, returned directly by Sawamura's reception; Kunimi's hit dug, then his soft ball over the block | 31–32 | No touch drawn | 4.5 |
+| HQ-A-0111 | i0104, i0112–i0118 | Oikawa instructs his team; short serve; Azumane from the left is saved by Watari, Iwaizumi dug by Tanaka, Kindaichi by Nishinoya | Rally continues | Words of the instruction only at i0131 | 4.6 |
+| HQ-A-0112 | i0119–i0126 | Pass a little off; Iwaizumi calls Kindaichi and Kunimi; exact freak quick; three blockers; the ball falls at Kageyama's hand | 31–33, match lost 1–2 | Blocking hand not determined; no Karasuno touch drawn | 4.6 |
+| HQ-A-0113 | i0135, i0144 | Karasuno watch Aoba Jōsai beat Senzeki in the quarter-final | Second set 25–22; Aoba Jōsai go on, and stand in the final on the next day (i0161) | First set, and any match before the final, not shown | 4.7 |
+| HQ-A-0114 | i0161, i0169–i0174 | Final: Shiratorizawa beat Aoba Jōsai; the last ball a high toss to Ushijima, through three blockers | 25–22, 25–23 for Shiratorizawa | First set not drawn in full | 4.8 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0033 | i0007–i0147 | Same day as HQ-T-0030: third set to its end, Aoba Jōsai's next match, meal | High |
+| HQ-T-0034 | i0099–i0101 | Two memories: Kageyama and Kunimi at middle school; Oikawa and Kunimi at Aoba Jōsai's practice, before this tournament | High for the order, date open |
+| HQ-T-0035 | i0131 | Words spoken in the huddle of i0104, given after the match. An overlap of the huddle with i0105–i0107 is possible and not shown | High |
+| HQ-T-0036 | i0149–i0187 | Third and last day, printed as Monday, 3 June (i0150). V05 i0044–i0045 prints 2 June as the first day, as Takeda had announced (V05 i0010), so that the printed dates and the count of days do not agree. HQ-T-0022, HQ-T-0026 and the exit state of the V06 reading (“the day after 2 June”) follow V05; they were right at their boundary and stay unchanged | High for the print; the discrepancy is unexplained |
+| HQ-T-0037 | i0157–i0159 | Yamaguchi and Shimada on the evening of the match, remembered on the next day | High |
+| HQ-T-0038 | i0175–i0176 | Sugawara's interview with a teacher, before the talk with Takeda | High |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0050 | The last attack was foreseen, and why, in Oikawa's account | Oikawa, Iwaizumi; the instruction without the reasons: Aoba Jōsai | Karasuno; Kageyama knows only that he was read | i0104, i0131, i0137, i0139 |
+| HQ-K-0051 | Sawamura thought of stopping | Sugawara, Azumane; Shimizu, who hears them | The younger players, so far as shown | i0154–i0156 |
+| HQ-K-0052 | A teacher objects to the third-years' staying | Takeda, the third-years; Hinata, who overhears it | The other younger players, so far as shown | i0176–i0180 |
+| HQ-K-0053 | Yamaguchi wants to fight strong opponents as an equal | Shimada | His team, so far as shown | i0157–i0160 |
+
+HQ-K-0048 is unchanged: no page of i0007–i0187 shows Kageyama telling anybody that he nearly tossed to Hinata.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0030 | Aoba Jōsai | No block against Hinata's run, but a dig behind it; left once by Iwaizumi, when repetition made the toss certain | Irihata, explained by Oikawa | i0009, i0015, i0075–i0076 |
+| HQ-G-0031 | Match rules | From 24–24 a lead of two points is needed to win a set | Spectators | i0067 |
+| HQ-G-0032 | Third-years at Karasuno | Usual retirement after this tournament; the spring championship is open to them, with a first qualifying round in August | Custom of the school; a teacher; a second-year's recollection of the date | i0153–i0155, i0176, i0184 |
+| HQ-G-0033 | Karasuno, on apology | An apology is refused where the ball was no error (Sawamura, Hinata) and owed where it was (Hinata) | Sawamura; Hinata | i0132, i0139, i0167 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0036 | Why is the last attack stopped? | Oikawa's forecast and its ground in trust; fatigue and a pass a little off; the best attack is predictable; Iwaizumi's call and three early jumps | Contributory; the instruction is certain, trust as the cause is Oikawa's inference |
+| HQ-CD-0037 | What changes the air after Yamaguchi's serve? | Sawamura's word (Ukai, i0043); release from tension (Tanaka, i0043) | Not separable on the page; precedes the next point (i0044) |
+| HQ-CD-0038 | Why does Kunimi score at the end? | Strength spared by agreement with Oikawa; Karasuno's fatigue; Iwaizumi as the expected hitter | Contributory |
+| HQ-CD-0039 | Why does the third run score? | Late contact; Iwaizumi's jump; persistence | Contributory; whether the block hid the ball from Watari is not shown |
