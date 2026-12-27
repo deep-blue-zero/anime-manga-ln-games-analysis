@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 5
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 public-narrative, personhood, institution, mechanics, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-04; targeted and episode-specific audiovisual evidence where circulation, visibility, or performance sequence matters, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 public-narrative, personhood, institution, mechanics, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-04; targeted and episode-specific audiovisual evidence where circulation, visibility, or performance sequence matters, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-N01
@@ -182,6 +182,7 @@ supporting_evidence_artifacts:
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
@@ -193,7 +194,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: '2026-08-17'
 last_updated: 2026-12-27
-revision: AV-2026-12-27F
+revision: AV-2026-12-27G
 ---
 
 # Public Narrative, Branding, Celebrity, Myth, and Collective Belief
@@ -432,6 +433,8 @@ A story can determine:
 - which person becomes disposable.
 
 The story need not be fully true. A-Hu's incomplete sole-credit story produces real rank and capacity. The curse narrative around Qīng produces Fear-confirming harms. Nice's public perfection attracts Trust while hiding Fear engineering. Zero's Demon King story stabilizes institutions built against a danger whose real origin the story obscures.
+
+Look at the size of the correction needed to make an illustration substantiate a headline. At E20 W1406.917 the hand of Nice and his enemy are apart. By W1408.250 the enemy has moved with the pointer until head and fingers overlap. The physical finger that comes in from the left indicates another part of the work. Nobody needs to tell a lie aloud. Ordinary work on an illustration is quite enough to produce a convincing blow. Whether there was a real victory to illustrate remains a separate question ([R26](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
 
 Narrative can thus become self-reinforcing:
 
@@ -797,6 +800,8 @@ The smiling public image has authentic provenance in A-Sheng's teaching and grie
 
 A-Sheng credits his wife with the lesson he demonstrates at her grave (E17, J4). By the time of the rescue Little Johnny has already thought of training his son as a hero like Grandpa. Years later, the work that has worn him down still fits the description of what he once wanted to do. Smile for the appearance, smile for the publicity, smile for the fans. The hopeful words come back to him when he is lying down in the dark (E17 W878–882, E18 W520–551, J5, J12).
 
+Consider the later change in what sells. E20 W1373–1395. Micky and Zac arrive. The little white creature has to be held back. Hands in the next shot can safely pass round the giant as a toy. The difference is control over the reproduction. For the children, fury can be part of what recommends the object. There is no corresponding shot of the family authorizing the use (R25).
+
 ---
 
 ## 25. Smile: celebrity affect becomes bodily infrastructure
@@ -1104,6 +1109,8 @@ A person may need privacy in order to remain more than the public role. An insti
 ## 38. Secrecy and countermemory: monopoly can be official or insurgent
 
 The Commission's historical secrecy creates a monopoly over the causal meaning of Zero. Yan Mo challenges that monopoly with suppressed knowledge.
+
+A different challenge comes in a bar. Micky wants to convince Shang De that they can make an entire company pay for a disaster. The question about the reach of the media is answered with a story connecting the head of MG to the making of a god. The shift from argument to genealogy is itself a demonstration of how blame might travel. Keep the story's power as an argument apart from its standing as history and the separate question of its eventual circulation (E20 W755–882, R18–20).
 
 Neither possession of official memory nor possession of forbidden memory guarantees legitimacy.
 

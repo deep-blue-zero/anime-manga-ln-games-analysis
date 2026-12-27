@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 1
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 chronology, public-narrative, formal, personhood, institution, and claim authorities; canonical Phase-3 Specialists 06-16; motion audits and targeted audiovisual evidence where sequence or continuity matters, including E11–12 WEB QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 chronology, public-narrative, formal, personhood, institution, and claim authorities; canonical Phase-3 Specialists 06-16; motion audits and targeted audiovisual evidence where sequence or continuity matters, including E11–12 WEB QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-C01
@@ -88,6 +88,7 @@ governing_artifacts:
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md
 - TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md
 supporting_specialists:
@@ -107,7 +108,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-27
-revision: AV-2026-12-27F
+revision: AV-2026-12-27G
 ---
 
 # Narrative Architecture, Chronology, Perspective, and Recontextualization
@@ -380,9 +381,9 @@ The two tellings of the telephone call test the spectator’s readiness to suppl
 
 E19 and E20 draw multiple arcs into the same causal zone: Queen and Qīng, Ghostblade and the Johnnies, Luo Li and Luo Tong, Yan Mo, the research team, Original Nice, and the ruins.
 
-Crosscutting makes simultaneous or adjacent pressures comparable without proving identical mechanisms. Luo Li and Big Johnny enter formally parallel rage escalations, but the source does not establish one shared transformation equation. Queen and Qīng later provide differentiated containment and restoration rather than one singular rescue.
+Crosscutting makes simultaneous or adjacent pressures comparable without proving identical mechanisms. Luo Li and Big Johnny enter formally parallel rage escalations, but the source does not establish one shared transformation equation. Queen's restraint of the fighters overlaps Qīng's search and work of shelter (R22–23).
 
-E20's credits extend the convergence across time. The sequence includes mourning, hospital care, career withdrawal, public reassurance, merchandise, ranking changes, tournament delay, X continuity, and hidden conspiracy. These images do not occur on one uninterrupted evening.
+E20's credits extend the convergence across time. The sequence includes mourning, hospital care, withdrawal from MG, public reassurance, merchandise, ranking changes, a report of suspension, X continuity, and hidden conspiracy. These images do not occur on one uninterrupted evening.
 
 The formal achievement is that the season can produce system-level consequence without erasing local histories. Each arc enters the shared crisis with different wounds, institutions, bodies, and relations. Convergence means causal contact, not thematic identity.
 
@@ -689,7 +690,7 @@ The formal ledger identifies several high-pressure examples:
 
 - public anniversary spectacle against ordinary rescue;
 - Luo Li and Big Johnny's parallel rage;
-- Queen's containment alongside Qīng’s restoration;
+- Queen's containment alongside Qīng's search and shelter,
 - the E20 social-afterlife montage;
 - the E24 domino sequence.
 
@@ -806,7 +807,7 @@ The episode therefore begins and ends by refusing clean boundaries between spect
 
 E20 uses credits as a bridge through the social afterlife of catastrophe.
 
-The sequence includes mourning, hospital care, platform capture, career withdrawal, public reassurance, merchandise, ranking movement, tournament suspension, X continuity, and hidden plotting. These are not one uninterrupted temporal block.
+The sequence includes mourning, hospital care, platform capture, withdrawal from MG, public reassurance, merchandise, ranking movement, tournament suspension, X continuity, and hidden plotting. These are not one uninterrupted temporal block.
 
 The sequence demonstrates how institutions metabolize crisis at different speeds:
 
@@ -818,6 +819,10 @@ The sequence demonstrates how institutions metabolize crisis at different speeds
 - conspiracies continue beneath public recovery.
 
 This is narrative compression, but not causal simplification. The credits keep multiple consequence channels visible at once.
+
+One limit matters to the story of the first episode. The worker adjusting Nice's opponent on screen looks very much like Lin Ling. Even a certain identification could place this in his life as the man who worked on the brand before being fired. The image of Nice among microphones on the airship has its own uncertain date and bearer. Withdraw the inference from the office to an interval after Lin takes over (E20 W1404–1422 against E01 W150–191 and W895–934, [R26](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
+
+The news offers a different kind of bridge. A song is already joining the work on the image to the stand, the coin and the gesture. A second voice comes in over the change of scene. It reports suspension of the twentieth contest and another title for X through year-end standing. An official can count a reign without a contest. Across the break into E21 an exchange about another contender returns with music and an extended answer. It gives Liang Long a grievance, without requiring him to have approached Yan Mo twice (W1422–1480, E21 W378–399, R27–29).
 
 ---
 

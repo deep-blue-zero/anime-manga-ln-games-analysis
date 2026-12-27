@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 4
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters, with LL1–3 and LL8 for the opening arc and QR1–2 and QR5–8 for the DOS cases, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters, with LL1–3 and LL8 for the opening arc and QR1–2 and QR5–8 for the DOS cases, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-I01
@@ -166,6 +166,7 @@ supporting_evidence_artifacts:
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
@@ -177,7 +178,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: '2026-08-17'
 last_updated: 2026-12-27
-revision: AV-2026-12-27F
+revision: AV-2026-12-27G
 ---
 # Agencies, Commission, Rankings, Media, Research, and Political Economy
 
@@ -567,6 +568,10 @@ What does Micky know when it comes to the man who defeats Queen? Micky reports a
 
 Consider another exercise of that talent for getting people to supply what he leaves out. As Luo Tong leaves, Micky calls. Only the second telling includes the reference to a failure to submit results. `我听说` (“I heard”). A story offered as hearsay, a question about what was brought back, perhaps one person who knows. It is enough to prompt a question from Liu Zhen about what Yan Mo will think. Then Micky puts a trip to Queen as something discussed with her father. Liu's sharp reaction precedes the specification of the site (E18 W664–696, W896–973 and W1241–1289, [J14–16](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md)). See how little any of this requires of the official's reply or the father's prior assent.
 
+In E20 the car is at the kerb before Shang De has agreed to take a drink. Later he is already walking away when Micky offers to bring MG down. The letters of the name are on screen before Shang comes to a halt. Their sound comes a little too late to explain the stop on its own (W535–589, [R16](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
+
+The substance of the offer is a theory of liability. The escort is Ghostblade's. A failure could interrupt research into Fear Value, destroy MG's reputation and implicate Yan Mo. The drinks and the question about terms take the conversation further. Micky suggests removing the source of the material and wiping out Luo Tong's team. The companies' media holdings, he says, would let them make MG answer for it all. Shang's objection goes to the last step. What makes the public take a corporation to task for the actions of one employee? Even the man considering the bargain doubts the reliability of the instrument put forward to realize it. The proposal is clear. The attribution campaign and its outcome remain unproved (W589–633, W755–773, R16 and R18).
+
 But alignment is not equality.
 
 DOS can curate authenticity, select which parts of a person's history become public, and package a genuine act of self-authorship as a marketable identity. It can support music while suppressing the provenance of the flight disaster. It can preserve a stage while acquiring stakes in how the bearer appears upon it.
@@ -759,6 +764,8 @@ The same tournament that serves succession also concentrates:
 Yan Mo, Shang De, and other actors understand that ranking movement can be produced by altering the field before the official contest. Publicity spending can change expectations. Fear can create or weaken candidates. Covert assassination can remove a rival. Scandal can reprice a role. Intelligence asymmetry can become competitive advantage.
 
 Hear what E-Soul adds at E19 W1277–1283. The proposal to bury Ghostblade with the others already answers Yan. The promise of one less rival is a second argument voiced over the listener's face. A plan to remove witnesses can acquire a collaborator for whom the public rank itself supplies a reason.
+
+The credits show the difficulty with counting on this result. Wang Yi walks away from MG alive. Nine comes with a downward marker on E-Soul's display. The bulletin gives X another title on year-end standing after the twentieth tournament is suspended. At the door Liang Long complains that the man he expected to replace has risen. The upper-left word Spotlight belongs to the song. The visit leaves the possible organizational connection raised in E19 W244–249 unproved (E20 W1326, W1399–1404, W1435–1442 and the return in E21 W378–399, R24–25 and R29).
 
 The terminal contradiction is the anti-X operation. Institutions that defend the tournament as the proper anti-monopoly procedure attack X before he can enter it. They suspend the rule in order to protect the rule system.
 
@@ -981,6 +988,8 @@ Consider the order of questioning in the flashback (E13 W1068–1155, [RL8–9](
 A second comparison, E14 W388–479, W728–777, W1273–1375 (RL13–14, 18, 26–27). Zac invokes the justice of widening entry. Yan Mo wants strict management and control. When the alarm comes, Zac wants permission to post on FOMO. Yan Mo cuts him off. Zac can now point to the distance between management and control while the senior man's call is still going out. This is a glimpse of what it costs to argue about disclosure in an emergency. Leave the eventual fate of the post open.
 
 Count the chairs in the two reports on Project Zero. Nine occupied, then three. The first meeting hears about storage of Fear extracted in connection with the District 70 welfare home. Its members are asked to mobilize heroes. The second hears about an apparent means of suppression, the prospect of producing medicine and the need for secrecy. The smaller group can authorize a survey. The edit also gives us someone else issuing instructions, this time to the man who attacked the lab. Neither simultaneous action nor a common chain of command follows.
+
+At E20 W454–471 the voice addressing Luo Tong begins over a man running for his life. In the room that request sounds remarkably mild. The official hopes the lab will look for a way of suppressing Trust Value alongside the work on Fear Value. Keeping the former at an average is **also** a founding purpose. There is no recorded assent, no fixed figure and no order to eliminate the researchers here (R14). The desire for control could motivate both a survey and a rival effort to wreck it. That shared interest is insufficient to establish common command.
 
 Secrecy may protect dangerous material and prevent premature public amplification. It can also obscure subject treatment, accident responsibility, and the relation between official science and covert Fear experimentation.
 
