@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 8
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; targeted AV through TBHX-AV-E11-001; later Qīng evidence through E21; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, with targeted Mandarin WEB returns under TBHX-AV-E08-001 CY1–9 including E12 comparisons, and TBHX-AV-E11-002 QR4–12, with RL1 for the E08 wrist comparison
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; targeted AV through TBHX-AV-E11-001; later Qīng evidence through E21; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, with targeted Mandarin WEB returns under TBHX-AV-E08-001 CY1–9 including E12 comparisons, and TBHX-AV-E11-002 QR4–12, with RL1 for the E08 wrist comparison, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH04
@@ -53,6 +53,8 @@ governing_artifacts:
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - V1_TO_V2_REVISION_LEDGER.md
 primary_episode_artifacts:
 - TBHX_V2_E08_DEEP_READING.md
@@ -69,8 +71,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-27
+revision: AV-2026-12-27F
 ---
 
 # Lucky Cyan: Hope, Survivorhood, and Public Need
@@ -726,6 +728,8 @@ Public stories can compress Qīng into saint or curse. The song carries a more r
 
 This makes music one of the series' counter-archives: a form through which memory can remain portable without becoming a fixed administrative label.
 
+A comparison from [G13, G20–22](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J13](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) makes that portability audible. Two clicks in a car. Between them, music recognized as Lucky Cyan's, later named as *My Color*. The match to the guitar scene is short. The music after the second click has longer matches and support in two episodes, E08 and the E09 radio. That is *Take Off*. Wang Yi would like a little less conversation. Little Johnny thinks he has received an answer from someone capable of understanding a loss. In the notebook it is Wang Yi himself who explains how he could feel closer to a daughter by listening to her music (E16 W348–426, W568.750, W1308–1320, E18 W864–896). The artist need never have heard of any of these difficulties.
+
 ### 18.2 Acoustic boundary
 
 The question that joins these passages can sound very different the second time even where the voices align closely. In CY8 the E09 room and E10 reprise give a strong signal match. The corresponding test from cabin to E12 performance is weak. The family history can travel further than the same recorded sound. Document 19 has the responsibility to compare arrangements, delivery and audience across the season.
@@ -835,6 +839,8 @@ In the car `让我感受到了` changes the sense to feeling (E12 W1350.875–13
 This is a major relational proposition for both characters.
 
 In the lobby Qīng wonders whether her luck works. Queen says there is no unique standard. Qīng agrees (E11 W1128–1138, QR4). Listen to the renewed offer of luck over the phone. Qīng insists. Queen says thank you. Has luck actually changed hands? What changes is the ease with which one of them can now promise to come back (E12 W710–721, QR8).
+
+E16 W1353.833 shows the name `女王前辈` (“Queen”, marked as a senior) on the incoming call before Qīng appears at the window. Qīng proposes including Little Johnny. Almost the same question recurs on a cut to Luo Li at camp with a phone in hand and her arm around Nuonuo. The question about Little Johnny travels between the two scenes much more readily than the identity of the distant voices does (G21).
 
 Qīng does not replace Queen's judgment with her own.
 
@@ -1334,6 +1340,7 @@ For the passages below use [CY1–9](../../04%20V2%20Evidence%20and%20Revision/T
 ### E16
 
 - `My Color` functioning beyond the originating Qīng/Luo pair — `TBHX_V2_E16_DEEP_READING.md`; preserve exact relation-specific claims from episode authority.
+- For placement in the car, notebook and call see G13 and G20–22, especially WEB W1353.833 for the contact label.
 
 ### E19–E20
 
@@ -1362,7 +1369,7 @@ The following remain open and must not be resolved by specialist synthesis alone
 - the exact contractual terms and exit rights of Qīng's relationship with DOS;
 - the full acoustic properties and recurring musical mechanics of `My Color` and Qīng's other songs;
 - where the hearing of the song fits in the days indoors, what sustained its effect and what more Queen might have said in the car (QR7, QR11),
-- the identity of the E16 closing phone partner unless independently source-secured elsewhere;
+- what more Queen said beyond what can be inferred from Qīng's replies in E16 and what the other call at camp connected to (G21),
 - the exact limits of Lucky Cyan's healing, protection, purification, charm technology, and green field/object;
 - whether Qīng can permanently preserve an ordinary/fallible private sphere at her current hero visibility;
 - whether Qīng ever learns that the E09 nighttime coin came from X, and whether that gift bears on any later relation between them;
