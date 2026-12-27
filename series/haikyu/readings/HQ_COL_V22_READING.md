@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 22 Deep Reading"
 artifact_id: HQ_COL_V22_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2026-12-27: the name of Nohebi's injured player given in full, Numai for the short form Numa, in sections 4, 5, 8 and 11 (HQ-R-0332); nothing else changed. The question in section 8, whether the number 4 of i0178 is he, is answered by the same row"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -184,7 +185,7 @@ Kuroo likes such straightforward foolishness; a block that crashes does feel goo
 
 **The losers of another match.** A women's match ends beside them, and the defeated team, in tears, passes between Nekoma's players. Shibayama understands: 「これが/全国行き/最後のチャンス…!」 (“this is / the last chance / of the nationals…!”) (`i0116`). The three third-years, Kuroo, Yaku and Kai, stand in the doorway with their backs to the reader. A grey strip recalls what is behind them (`i0117`). Then comes 「行くぞ」 (“let's go”), in a balloon without a tail.
 
-**Nohebi introduce themselves.** Daishō greets them, 「まぁ/こうなるわな」 (“well, / so it had to come”). Kuroo claims that they had meant to go to the final, and withdraws it: since they have in fact lost, he will keep quiet (`i0118`). Nohebi's coach, Ōmizu Kiyoshi, has lost a hitter: Numa has dislocated his right thumb. In his place he sends in the first-year Kuguri with fiery words and gets 「あ」「はい」 (“oh”, “yes”) in return (`i0119–i0120`). Daishō finds it useless to ask passion of him.
+**Nohebi introduce themselves.** Daishō greets them, 「まぁ/こうなるわな」 (“well, / so it had to come”). Kuroo claims that they had meant to go to the final, and withdraws it: since they have in fact lost, he will keep quiet (`i0118`). Nohebi's coach, Ōmizu Kiyoshi, has lost a hitter: Numai has dislocated his right thumb. In his place he sends in the first-year Kuguri with fiery words and gets 「あ」「はい」 (“oh”, “yes”) in return (`i0119–i0120`). Daishō finds it useless to ask passion of him.
 
 Kuroo names Daishō as the man to watch, a nasty one: always expect the soft ball; he is also good at hitting out off the block. Kai adds the rebound (`i0120–i0121`). The soft ball and the use of the block, which will hurt them, are thus known beforehand. Daishō tells his own side that Nekoma are persistent little cats, 「でも/しつこさで/負ける気が/しねえよな」 (“but / in persistence / we don't feel / like losing, do we?”), and they shout 「粘り/勝ァつ!!!」 (“we'll win / by holding out!!!”) (`i0121`).
 
@@ -258,7 +259,7 @@ The second discovery concerns himself. A black strip sets two pictures side by s
 | 先島 | さきしま (`i0122`) | Sakishima | Nohebi, third-year, setter, 174 cm, number 7 |
 | 潜 | くぐり (`i0119`, `i0123`) | Kuguri | Nohebi, first-year, wing spiker, 180 cm, number 12 |
 | 赤間 | あかま (`i0123`) | Akama | Nohebi, second-year, libero, 172 cm, number 8 |
-| 沼 | ぬま (`i0119`) | Numa | Nohebi, put out by a dislocated right thumb |
+| 沼 | ぬま (`i0119`) | Numai | Nohebi, put out by a dislocated right thumb; the page prints the short form, the full name is given in V23 (`i0034`) |
 
 **Yaku.** He is praised by Akane, Shibayama and Lev (`i0035`, `i0125`, `i0171`), and is lost. He is sharp-tongued, short-tempered with Lev, pleased when praised, and exact in his judgement of others (`i0054`, `i0112`, `i0125`, `i0155`, `i0179`).
 
@@ -326,7 +327,7 @@ The second discovery concerns himself. A black strip sets two pictures side by s
 
 **Whom the praise leaves out.** Konoha saves a ball that wins a point, makes an easy ball out of a bad one, sets for Sarukui and passes close to the net on request (`i0064`, `i0079`, `i0081`, `i0092`). Kai has the idea of closing the straight, brings up Bokuto's serve, blocks alone and sets the disputed ball (`i0039`, `i0061`, `i0094`, `i0157`).
 
-**Uncertain identifications.** The diver at `i0035` who curses the course has no visible number; Sarukui is likely. The lettering at `i0146` is assigned to Yamamoto by position. The blond number 4 at `i0178` may be Numa, but no page says so. The profile at `i0044` is probably Washio's. The voice at `i0058` that remarks on Kenma's face is not fixed. Whether the block touches the ball is not certain at `i0145` and `i0182`, nor whether Kuroo's fingers do at `i0102`.
+**Uncertain identifications.** The diver at `i0035` who curses the course has no visible number; Sarukui is likely. The lettering at `i0146` is assigned to Yamamoto by position. The blond number 4 at `i0178` may be Numai, but no page says so. The profile at `i0044` is probably Washio's. The voice at `i0058` that remarks on Kenma's face is not fixed. Whether the block touches the ball is not certain at `i0145` and `i0182`, nor whether Kuroo's fingers do at `i0102`.
 
 ## 9. Claims
 
@@ -378,7 +379,7 @@ The full record of findings is in [`HQ-TX-0022`](../ledgers/HQ_TRANSACTIONS_V21_
 
 ## 11. Exit state
 
-**Situation.** Fukurōdani and Itachiyama are qualified for the national tournament; which of them has won the final is not shown. In the match for the last place Nohebi lead Nekoma 22–20 in the first set, Nekoma's second time-out of the set has been taken (`i0183`), and Yaku is out with an injured ankle; which ankle is not certain, and the nature of the injury is only guessed at by a spectator (`i0175`). Shibayama plays in his place. On Nohebi's side Numa is out with a dislocated thumb and Kuguri plays. Karasuno are practising and do not know the result.
+**Situation.** Fukurōdani and Itachiyama are qualified for the national tournament; which of them has won the final is not shown. In the match for the last place Nohebi lead Nekoma 22–20 in the first set, Nekoma's second time-out of the set has been taken (`i0183`), and Yaku is out with an injured ankle; which ankle is not certain, and the nature of the injury is only guessed at by a spectator (`i0175`). Shibayama plays in his place. On Nohebi's side Numai is out with a dislocated thumb and Kuguri plays. Karasuno are practising and do not know the result.
 
 **Who knows what.** Kenma and Kuroo see through Daishō's manner; the referee and the public are not shown to. Daishō's view of Nekoma as kin and his reason for his means are known to the reader only, as is Shibayama's relief. Yaku's worry about Lev has been said to Naoi (`i0179`).
 

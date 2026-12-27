@@ -187,3 +187,82 @@ Other ties: scoped no change. Nishinoya's praise of Yaku (HQ-REL-0054) is repeat
 | HQ-MC-0052 | Kenma (extends HQ-MC-0007) | Plans, teaching, a private reason, encouragement | Home; school | NOT_ASSESSED for modelling |
 | HQ-MC-0053 | Lev, Yaku | Play, quarrel and reliance, a wish to be cheered; for Yaku also an injury | Lev after his senior's exit; Yaku's life outside the team | NOT_ASSESSED for modelling |
 | HQ-MC-0054 | Daishō | Taunt, courtesy, private thought, a profile | A result; talk outside the match | NOT_ASSESSED for modelling |
+
+## Volume 23
+
+Arguments are in the [volume reading](../readings/HQ_COL_V23_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V23 unless marked V01 to V22.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-133 | 美華 | ミカ, i0137 | Mika | i0137; i0137 | Daishō's girlfriend; called ミカちゃん (“Mika-chan”) in Kuroo's jibe, V21 i0208 |
+| HQ-SUB-134 | 勝久 | かつひさ, i0154 | Katsuhisa | Not seen; i0154 | Ukai asks after him on the telephone; former member of the club, by the context |
+| HQ-SUB-135 | 王子山英雄 | おうじやま ひでお, i0180 | Ōjiyama Hideo | i0180; i0180 | Tennis club, in the second extra only |
+
+**Name records.** Nohebi's players are now named in full. HQ-SUB-130: 潜尚保, くぐり なおやす, Kuguri Naoyasu (i0106). HQ-SUB-131: 高千穂恵也, たかちほ よしや, Takachiho Yoshiya, and 先島伊澄, さきしま いすみ, Sakishima Isumi (i0046); 広尾倖児, ひろお こうじ, Hiroo Kōji, and 背黒晃彦, せぐろ あきひこ, Seguro Akihiko (i0026); 赤間颯, あかま そう, Akama Sō (i0066). HQ-SUB-132: 沼井和馬, ぬまい かずま, Numai Kazuma, third-year, wing spiker, 4 (i0034, i0086); 沼 (“Numa”) is a short form (i0034, i0077; HQ-R-0332). HQ-SUB-075, Sakusa, known by name since V11, is seen: Itachiyama, number 10, 佐久早, さくさ (i0142). SOURCE_REQUIRED_ANONYMITY: the player who answers Ōmizu (i0131), the spectators, among them the one in the checked jacket (i0073, i0081, i0135), officials, members of the basketball club (i0161). Atchan, Hinata's friend (i0150), is named by this form only.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0274 | Lev | Stops balls by chance, swings and is hit past, sees that the plays are connected, holds still in the last rally and says what he understood, i0037–i0041, i0070–i0074, i0101–i0105, i0116–i0128 | One ball; that he left a side open on purpose is not shown | CONDUCT and stated insight | 3; 4, ch. 201–206; 9 |
+| HQ-CS-0275 | Shibayama | Thinks that his worth does not suffice, digs a serve alone, offers himself to Lev, apologizes, digs the last hit, i0014, i0029–i0032, i0099–i0103, i0118–i0119, i0124 | What the last ball means for his worth he does not say | CONDUCT in an official match | 4, ch. 200–205; 5 |
+| HQ-CS-0276 | Kuroo | Plays for two, tires, keeps silent about Lev, explains it to Yaku, speaks up for Nohebi, i0014–i0025, i0048–i0049, i0071–i0072, i0098–i0099, i0133–i0135 | His two reasons for the silence differ | CONTINUED | 4, ch. 200–206 |
+| HQ-CS-0277 | Yamamoto Taketora | Called an ace in name only, afraid without Yaku, takes the serves, scores the last two points, i0053–i0065, i0109–i0110, i0121 | Whether he hits straight at i0064 is not decided | CONDUCT; fear stated in thought | 4, ch. 202, 205 |
+| HQ-CS-0278 | Yaku | Off the court; led in, weeps, embraces Shibayama, strikes Lev, tells Kuroo that a bad player should be told, i0129–i0130, i0134 | How bad the injury is, is not said | CONTINUED | 4, ch. 206; 5 |
+| HQ-CS-0279 | Kenma | Plans the back row, keeps half a reason back, drives Kuroo on, tells Lev of Kuguri and not of his arms, sends the message, i0013–i0016, i0025, i0043, i0074, i0147 | Nekomata's view of his words is an inference, i0016 | CONTINUED | 4, ch. 200–203, 206 |
+| HQ-CS-0280 | Numai | Finds Kuguri better, serves with a hurt thumb, hides a ball and hates the word “foul play”, i0034–i0035, i0077–i0085 | That he hid it on purpose rests on a spectator | first sustained evidence | 4, ch. 201, 203 |
+| HQ-CS-0281 | Kuguri | Shows little, sees Lev's fault, says that he was made to hit, weeps, i0034, i0070, i0132–i0133 | Few words | first sustained evidence | 4, ch. 201, 203, 206 |
+| HQ-CS-0282 | Daishō | Aims at the weak, asks why others do not do everything they can, hears from Mika that he was cool, i0018, i0056–i0057, i0082, i0136–i0139 | His courtesy at a cost is not tested | CONTINUED; first sight outside the match | 4, ch. 200–206; 9 |
+| HQ-CS-0283 | Hinata | Has grown to 164.2 cm and reaches 333 cm; looks at Kageyama at the news, i0157–i0167 | His thought at the news is not given | CONDITION; CONTINUED | 4, ch. 207 |
+| HQ-CS-0284 | Kageyama | Wins the wager with 337 cm; is called to the youth camp and is silent, i0163, i0166–i0167 | None | new task | 4, ch. 207 |
+| HQ-CS-0285 | Kai and Fukunaga | Cover, take a serve meant for another, stand beside Lev; score three times and save the last rally twice, i0035, i0072, i0078, i0090–i0091, i0097, i0109, i0112–i0116 | Nekomata applauds a hit of Fukunaga's, i0091 | CONTINUED | 8 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0311 | Shibayama ↔ Lev | Calls that he is behind him and is not understood; apologizes for the lost ball; each tells the other what he saw; “the two of us together Yaku-san's share for one man” | i0100–i0105, i0124, i0127 | 3; 5 |
+| HQ-REL-0312 | Yaku → Shibayama, Lev (updates 0303, 0308) | Taught the one what a libero is, and embraces him; a fist on the other's head | i0028–i0029, i0129–i0130 | 5 |
+| HQ-REL-0313 | Kuroo ↔ Yaku | Contradicted each other as first-years and had one goal; measures himself by him; is told by him to be sure of his receiving | i0007–i0011, i0020, i0133–i0134 | 4, ch. 200, 206 |
+| HQ-REL-0314 | Kuroo, Kai → Lev (updates 0304) | Say nothing of his fault and cover for him | i0071–i0072, i0134 | 4, ch. 203, 206 |
+| HQ-REL-0315 | Kenma ↔ Kuroo (updates 0051); → Lev (updates 0302) | Says that he receives well, if not as well as Yaku, and that he will have to work harder still; warns Lev of Kuguri | i0015–i0016, i0025, i0074 | 4, ch. 200, 203 |
+| HQ-REL-0316 | Numai ↔ Kuguri | Thinks him the better technician and wants it denied; is relieved to see that he minds the defeat; hears that he was made to hit there | i0034–i0035, i0132–i0133 | 4, ch. 201, 206 |
+| HQ-REL-0317 | Numai ↔ Daishō | Dislikes the word that the other takes for praise; the other repeats his cry | i0083, i0085, i0092 | 4, ch. 203, 204 |
+| HQ-REL-0318 | Kuroo → Nohebi (updates 0306) | Before beaten opponents he names a strong defence, serves and the use of the block as their weapons | i0135 | 4, ch. 206 |
+| HQ-REL-0319 | Mika ↔ Daishō | Is sorry to have called him dull because of the club; found him cool; he belittles the result | i0136–i0139 | 4, ch. 206 |
+| HQ-REL-0320 | Ōmizu → his team | Found their means lukewarm and wanted them better used; calls them to a meeting | i0131–i0132 | 4, ch. 206 |
+| HQ-REL-0321 | Nishinoya → Hinata and Kageyama | Explains the jump of the one by his certainty of the other's ball | i0164 | 4, ch. 207; 9 |
+| HQ-REL-0322 | Hinata ↔ Kageyama (updates 0290) | A wager on the jump, a triumph over a millimetre; a look at the news of the camp | i0151, i0157–i0163, i0167 | 4, ch. 207 |
+
+Other ties: scoped no change. Kenma's message to Hinata (HQ-REL-0310) says that they are going, and no more (i0147).
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0270 | 居る (“to be there”) | Of Yaku, who is not behind; of Shibayama, who is; of Lev by himself; of Shibayama past Lev's left | i0060, i0100–i0101, i0124 | 6 |
+| HQ-L-0271 | 絶対 (“always, without fail, certainly”) against 確実 (“certain”) | Lev of Yaku, Shibayama of the ball, Bokuto of the toss, Nishinoya of Hinata's belief; the second word in the denial that anything is certain | i0082, i0105, i0124, i0140, i0164 | 6 |
+| HQ-L-0272 | 〝道〟 (“‘path’”) | Title of chapter and volume | i0001, i0107 | 6 |
+| HQ-L-0273 | チームワーク (“teamwork”), 繋がっている (“are connected”) | Lev turns the first from a thing of the spirit into the literal second | i0104–i0105, i0124–i0125 | 4, ch. 204 |
+| HQ-L-0274 | 価値 (“worth”) | Shibayama of himself; Yaku of a libero | i0014, i0029 | 3 |
+| HQ-L-0275 | 追い風 (“following wind”) | What Nohebi do everything for | i0082 | 3 |
+| HQ-L-0276 | 卑怯 (“foul play”) | A word of praise for Daishō, as Numai thinks, and hated by Numai | i0083 | 4, ch. 203 |
+| HQ-L-0277 | エース (“ace”; extends HQ-L-0264) | Of Yamamoto “in name only”; of Numai by Akane and Ōmizu | i0053, i0069, i0077, i0089 | 4, ch. 202–204 |
+| HQ-L-0278 | 打たされる (“to be made to hit”) | Kuguri of his last hit | i0132 | 4, ch. 206 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0058 | Daishō, Mika and Nohebi's players | After the defeat | He belittles himself, she does not; the others fall on him in envy | i0136–i0139 |
+| HQ-O-0059 | Hinata, Atchan, Kageyama | Second breakfast at school, a wager over curry buns | A friend from outside expected the success | i0149–i0152 |
+| HQ-O-0060 | Karasuno's players | The measuring | Triumph over a millimetre, mockery, a lost wager | i0157–i0163 |
+| HQ-O-0061 | Karasuno's players, in the extras | Presentation of the clubs, relay of the clubs | Comic supplement, not used for the story | i0170–i0183 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0055 | Lev, Shibayama (extends HQ-MC-0053) | A fault, an insight in thought, a changed act, an account of it afterwards | Lev with Yaku behind him again; life outside the team | NOT_ASSESSED for modelling |
+| HQ-MC-0056 | Kuroo, Yaku | A first meeting, a match for two, silence and its reasons | Home; school | NOT_ASSESSED for modelling |
+| HQ-MC-0057 | Daishō, Numai, Kuguri (extends HQ-MC-0054) | Aims, a hidden ball and dislike of it, defeat, a talk outside the match | Another match; courtesy at a cost | NOT_ASSESSED for modelling |

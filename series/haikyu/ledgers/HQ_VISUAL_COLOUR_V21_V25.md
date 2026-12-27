@@ -89,3 +89,36 @@ Arguments are in the [volume reading](../readings/HQ_COL_V22_READING.md); sectio
 | HQ-VX-0120 | i0160 | A giant serpent round the court and the referee's stand | An image of Daishō's thought, not of an effect on the referee | 4, ch. 198 |
 
 No modality debt.
+
+## Volume 23
+
+Arguments are in the [volume reading](../readings/HQ_COL_V23_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V23 unless marked V01 to V22.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0118 | i0071, i0074, i0102, i0118–i0119 | The way of a ball past Lev drawn as light, four times; the last time it ends at a man who is ready | The last case is seen as the answer to the others | Many hits in the series have such a lane | 7 |
+| HQ-VF-0119 | i0118–i0119 | Two pictures across both pages, the same hit from behind the block and from the net | The reader sees first where the lane leads, then where it ends | None | 4, ch. 205 |
+| HQ-VF-0120 | i0016, i0043 | A reason broken off in the time-out and completed as the plan is played (extends HQ-VF-0114) | The surprise is shared with Nohebi | Serial habit | 4, ch. 201 |
+| HQ-VF-0121 | i0028–i0029 | A sentence without speaker, then after the page turn Yaku who says it | The teaching is heard before the teacher is seen | None | 4, ch. 201 |
+| HQ-VF-0122 | i0103–i0105 | A thought of Lev's over three pages, broken by faces and by strips of memory | The insight is followed step by step | None | 4, ch. 204 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0089 | i0043, i0079, i0082, i0116–i0117 | Words without a tail | By sense Nohebi's side, one of the two who dive, Daishō, Kuguri; HQ-D-0001 | 8; 9 |
+| HQ-VR-0090 | i0011, i0079 | One balloon with tails to two mouths, “winning the national title” and “out!!” (extends HQ-VR-0070) | None | 4, ch. 200, 203 |
+| HQ-VR-0091 | i0105, i0124 | Dots beside “are connected” and “here” | Dots stand beside other words too, as at i0053 and i0117 | 4, ch. 204 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0069 | i0007–i0011, i0081–i0082, i0131 | Blue frames for three memories | Yaku's teaching, i0029, has none | 7 |
+| HQ-VC-0070 | i0029, i0104, i0124 | Coloured balloons for remembered speech, green and blue | No colour belongs to a person | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0121 | i0031 | A shaded second figure where Shibayama stood before his step (extends HQ-VX-0095) | A change of place, not speed | 4, ch. 201 |
+| HQ-VX-0122 | i0057, i0117 | Snakes about Yamamoto's feet in Daishō's thought; a lion behind Lev's arms (extends HQ-VX-0120) | Images of a thought | 4, ch. 202, 205 |
+| HQ-VX-0123 | i0105, i0124–i0125 | Lev's answer of V22 i0155 and Kuroo's sentence of V22 i0114 return, the first corrected, the second completed | Quotation is certain | 3; 4, ch. 204–205 |
+| HQ-VX-0124 | i0001 | Lev on the lid of a dustbin among cats (extends HQ-VX-0118) | Cover, not an event | 1 |
+| HQ-VX-0125 | i0030 | The ball mirrored in Shibayama's eyes before the serve that he digs (extends HQ-VX-0107) | None | 4, ch. 201 |
+
+No modality debt.

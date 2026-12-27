@@ -70,3 +70,27 @@ Witness HQ-WV-0022: identity VERIFIED, admission ADMITTED, SHA-256 `40b414fda2fa
 | HQ-PG-0308 | i0196–i0197 | Covers of the book body | NO_MATERIAL_ADDITION | None |
 
 No duplicate, exclusion or unreadable page, and no legibility debt. HQ-SG-002 is unchanged: i0002 and i0193 repeat the statement on colouring and name no page. A slip in the printed text: Nohebi are called 戸美高校 (“Nohebi High School”) in a box at i0136 and 戸美学園 (“Nohebi Academy”) on the shirts and in the bracket.
+
+## Volume 23
+
+Arguments are in the [volume reading](../readings/HQ_COL_V23_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V23 unless marked V01 to V22.
+
+Witness HQ-WV-0023: identity VERIFIED, admission ADMITTED, SHA-256 `25168c679e121468f6fc1a79a58f28078516abfaa56fcf6f2bb02ec72fc0418d`, 207,950,723 bytes, all 189 images inspected on 2026-12-27 by the principal, the specialist and the reviewer, as 95 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0309 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | Cover: Lev; title page: Shibayama; i0002 repeats the statement on colouring |
+| HQ-PG-0310 | i0007–i0026 | Chapter 200 「パイセンの意地」 (“The Seniors' Stubborn Pride”), with profiles of Hiroo and Seguro | REVIEWED_MATERIAL | First set to 22–22 |
+| HQ-PG-0311 | i0027–i0046 | Chapter 201 「ぶっつけ本番」 (“Straight into It Without Rehearsal”), with profiles of Sakishima and Takachiho | REVIEWED_MATERIAL | End of the first set |
+| HQ-PG-0312 | i0047–i0066 | Chapter 202 「音駒のエース」 (“Nekoma's Ace”), with profiles of Akama and Ōmizu | REVIEWED_MATERIAL | Second set, from 8–8 |
+| HQ-PG-0313 | i0067–i0086 | Chapter 203 「風をつくる」 (“Making the Wind”), with a profile of Numai | REVIEWED_MATERIAL; i0068 NO_MATERIAL_ADDITION | i0068: the logo of the series alone |
+| HQ-PG-0314 | i0087–i0106 | Chapter 204 「バカでも解ったバレーボール」 (“Volleyball That Even an Idiot Has Understood”), with a profile of Kuguri | REVIEWED_MATERIAL; i0088 DUPLICATE of i0068 | To 24–24 |
+| HQ-PG-0315 | i0107–i0126 | Chapter 205 「ボールの〝道〟」 (“The ‘Path’ of the Ball”) | REVIEWED_MATERIAL | End of the match; the title is that of the volume; i0126 is a notice on chapter 206 |
+| HQ-PG-0316 | i0127–i0148 | Chapter 206 「報告」 (“Report”), with a sketch | REVIEWED_MATERIAL | After the match, the final, the message to Hinata |
+| HQ-PG-0317 | i0149–i0169 | Chapter 207 「準備」 (“Preparations”), with a sketch and an author's note | REVIEWED_MATERIAL | At Karasuno |
+| HQ-PG-0318 | i0170–i0183 | Extras 「番外編」 and 「番外編・2」 (“Extra Chapter”, “Extra Chapter 2”) | REVIEWED_MATERIAL; i0176 DUPLICATE of i0068 | Comic supplements, kept apart from the main story |
+| HQ-PG-0319 | i0184–i0186 | Credits, colophon, logo | REVIEWED_MATERIAL for the publication data; otherwise NO_MATERIAL_ADDITION | First published 2016, i0185 |
+| HQ-PG-0320 | i0187 | Spine and flaps, with the author's note | REVIEWED_MATERIAL | Not used for the story |
+| HQ-PG-0321 | i0188–i0189 | Covers of the book body | NO_MATERIAL_ADDITION | None |
+
+One group of three identical images, i0068, i0088 and i0176, SHA-256 `ac1817219535bed3c2b1262f90e4a4c64ef6d5d05296bc21ef590c0406f91ee8`; all three are counted as pages. No exclusion, no unreadable page, no legibility debt. HQ-SG-002 is unchanged: i0002 and i0185 repeat the statement on colouring and name no page. A stated difference from the magazine: chapter 206 has two pages more in the book, and the notice does not say which (i0126).

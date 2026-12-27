@@ -115,3 +115,49 @@ All other outcomes are unchanged. Evidence has grown for Kenma (HQ-RG-0016), who
 ### Dependencies
 
 HQ-DEP-0012 stays OPEN and as it is: no version named in it changes. HQ-C-0062.v1 has no portrait or study downstream.
+
+## Volume 23
+
+Arguments are in the [volume reading](../readings/HQ_COL_V23_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V23 unless marked V01 to V22.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0023 | HQ-COL-V23 / HQ-WV-0023 | 2026-12-27 | ACCEPTED |
+
+### Record of transaction 0023
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V22 (`HQ-TX-0022`). Exit: end of V23, i0167 for the main story, i0183 for the extras and i0189 for the volume. Chapters 200 to 207 and two extras (i0170–i0183) |
+| Principal | 189/189 page images as 95 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. After the review the pages behind the major findings and behind each paragraph were opened, and then the story pages once more in strips of four. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V21_V25.md) |
+| Collective-action specialist | All 95 composites; most of the story pages a second time and about thirty at page size or enlarged. Earlier pages: V22 i0158, i0159. Did not open the other participants' folders |
+| Critical reviewer | All 189 images in stage 1; then the draft, the action check, the freeze and the specialist packet. Sample of twenty-five passages: 22 right, 3 wrong. Forty-nine changed sentences of the draft: 8 wrong, 1 that says too much. Twenty-seven scores: none wrong. Earlier pages: V22 i0114–i0115, i0158–i0159, V21 i0208 |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, six major and twenty-two minor findings; the major ones were settled on reopened pages, and all are accepted. M1, Lev holds still before he understands the call, i0104–i0105, i0116–i0119, i0127. M2, “who is behind” would fit any match; the main account is narrowed to a fault in reliance and its unarranged repair, one's own worth leads for chapters 201 to 203, the parallels in V03, V17 to V19, V21 and V22 are named, and section 3 says what neither covers. M3, the words at i0134 are not Kuroo's. M4, Numai's first serve strikes the tape, i0078. M5, the old test of HQ-C-0062 is not met, and a new one is set. M6, HQ-C-0064 is not entered. Specialist: section 10 of the reading. One point of the packet was not followed: that Yamamoto's hit at i0064 goes down the line, which the page does not decide |
+| New claims | HQ-C-0063, in the narrower form proposed by the reviewer; HQ-C-0062 in a second version. HQ-C-0064, a proposal of the draft, is not entered (HQ-R-0335) |
+| Corrected after the review | Not contained in the draft that the reviewer read: section 3 as rewritten; in section 8 the paragraphs on the officials and on those whom the praise leaves out; section 9; section 10; and 71 further entries, listed with old and new wording in the working file `late_changes.md`. None changes a score, a scorer or the winner of a point. Also an erratum to V22: the name Numai (HQ-R-0332), V22 reading 1.0 to 1.1 |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2026-12-27, ACCEPT_WITH_LISTED_FIXES: three fixes in five replacements, all applied: the sentence on Atchan before the banner (i0150) and the order of the coach's words in his memory (i0131), both after a new look at the pages, and in HQ-C-0062.v2 what the coach answers (i0131; reading, partition and root view). None concerns a score, a speaker, a scorer or the main account. Settlement of M1 to M6, the text written after the review, the synopsis, the exit state and HQ-RG-0098 to 0101 were upheld. The reviewer's stage 3 sample, fixed in writing before the pages were opened: 40 passages, 0 wrong, two of them unclear in the wording and now changed; 15 ledger and root rows, 0 wrong. Eleven of the twelve optional cuts were taken, with the pointers of nine ledger rows; the sentence on the dormant claims was kept |
+| Outputs | The reading 1.0; the Volume 23 rows of the six partitions for V21 to V25; current views of the six root registers; the V22 reading 1.1 |
+| Retrieval check | After the review all sections were compared once more, 74 rows for paragraphs and tables, each written when it was compared: 34 agree and 40 were changed. Section 10 was compared with the packet and the review only; for the claims of section 9 the pages opened earlier in the same check were not opened again. Then the changed sentences, the sentences that say who speaks, thinks or acts, and the ledger rows were compared a second time, page by page in strips of four, i0006 to i0183: five places of the reading were changed (i0071, i0105 with i0124, i0131, two locators) and four ledger rows corrected before their entry (HQ-E-0522, HQ-REL-0311, HQ-CS-0274, HQ-VR-0091). Of the 145 Volume 23 rows with a number in the source, action, character and language, visual and claim partitions 136 were compared with pages in this second pass; nine have no pages of their own and were read against the rows they name (HQ-MC-0055 to 0057, HQ-C-0064, HQ-R-0333 to 0335, 0337, 0340). The new entries of the root views and the character qualification above were compared with the pages of Volume 23 as well, which changed four wordings; for the pages of earlier volumes they name, only V22 i0114–i0115 was opened again for this. In the course of it the statement of the collective view that Kenma's reason for the match with Karasuno was told to nobody was brought into line with HQ-K-0152. Japanese quotations were compared with the pages |
+| Editorial check (contract 15.6) | Sample: the whole text. New names carry form, reading, locator and transliteration. SOURCE_REQUIRED_ANONYMITY: the player who answers Ōmizu, i0131, the spectators, officials, members of the basketball club. AMBIGUOUS_REFERENT left and marked: the twelve places in the last paragraph of section 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | The action check of the draft was built afterwards by a script from notes and said of all its 72 lines that a second reading had been made, which was not so; this was corrected at its head before the paragraph check began. In the second comparison fifteen rows, for i0068 to i0127, were logged with the pages open and without the text beside them; they are marked as void, and these pages were compared again with both open |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0089); HQ-CD-0118; the identifications left open in section 8. None blocks acceptance |
+| Early checkpoint | Not needed. No earlier claim is overturned; one is revised and one is new |
+| Next operation | HQ-COL-V24, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0098 | HQ-SUB-062 Haiba Lev, with HQ-SUB-042 Shibayama (replaces HQ-RG-0095 for Lev and HQ-RG-0097 for Shibayama) | DEFERRED_EVIDENCE, trigger met; near to a change | Lev without Yaku: a fault, an insight in thought, a changed block and his own account of it, i0070–i0074, i0101–i0105, i0116–i0119, i0127–i0128; Shibayama on his worth, his call, two digs, i0014, i0029–i0032, i0099–i0103, i0118–i0119 | Motives and history of both; Lev with Yaku behind him again | Nekoma's next match, or checkpoint 05 |
+| HQ-RG-0099 | HQ-SUB-125 Daishō, with HQ-SUB-132 Numai and HQ-SUB-130 Kuguri (replaces HQ-RG-0096) | DEFERRED_EVIDENCE, trigger met; grown | A defeat and a talk outside the match, i0136–i0139; his question why others do not do everything, i0082; Numai's dislike of the word, i0083; Kuguri's tears, i0133 | History; courtesy when it costs something | Reappearance, or the final census |
+| HQ-RG-0100 | HQ-SUB-039 Kuroo, with HQ-SUB-043 Yaku (replaces HQ-RG-0017, and HQ-RG-0095 for Yaku) | DEFERRED_EVIDENCE, grown | Their first meeting, i0007–i0011; Kuroo's part in the back row and its cost, i0014–i0025, i0048–i0049; his silence and two reasons for it, i0071–i0072, i0133–i0134; Yaku's teaching and his return, i0028–i0029, i0129–i0130 | Home and school; what the tournament means to either in his own words | Nekoma's next match, or checkpoint 05 |
+| HQ-RG-0101 | HQ-SUB-040 Yamamoto Taketora with HQ-SUB-126 Akane (replaces HQ-RG-0097 for them) | DEFERRED_EVIDENCE, trigger met | Fear stated in his own thought, i0060; serves taken and the last two points, i0055–i0065, i0110, i0121; Akane explains and cheers, i0049, i0077 | Little beyond this match and the camp | Nekoma's next match |
+
+All other outcomes are unchanged. Evidence has grown for Kenma (HQ-RG-0016), who plans, holds back half a reason and warns Lev (i0013–i0016, i0043, i0074), and for Nekomata (HQ-RG-0018; i0016). The study of Hinata and Kageyama (HQ-RG-0088) gains Nishinoya's explanation, a lost wager and the call to the camp (i0151, i0163–i0164, i0167).
+
+### Dependencies
+
+HQ-DEP-0012 stays OPEN and as it is: no version named in it changes. HQ-C-0062.v2 and HQ-C-0063.v1 have no portrait or study downstream.

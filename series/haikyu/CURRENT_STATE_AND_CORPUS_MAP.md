@@ -2,14 +2,14 @@
 title: "Haikyu!! — Current State and Corpus Map"
 artifact_id: HQ_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.28"
+version: "1.29"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: HQ-INITIAL
-authority_scope: "Accepted INITIAL foundation, byte-verified source inventory, active run HQ-RUN-20261226-COL-V01-V45 and accepted readings of V01–V22"
-source_boundary: "Japanese colour-edition main V01–V22 admitted and closed; V23–V45 byte-verified and authorized, not yet admitted; 10th Chronicle and Final Guidebook byte-verified, held for a separate later admission"
+authority_scope: "Accepted INITIAL foundation, byte-verified source inventory, active run HQ-RUN-20261226-COL-V01-V45 and accepted readings of V01–V23"
+source_boundary: "Japanese colour-edition main V01–V23 admitted and closed; V24–V45 byte-verified and authorized, not yet admitted; 10th Chronicle and Final Guidebook byte-verified, held for a separate later admission"
 created: 2026-11-07
 last_updated: 2026-12-27
 project_initialization:
@@ -30,15 +30,15 @@ project_initialization:
     - CLAIM_EVIDENCE_AND_REVISION_LEDGER.md
     - CHECKPOINT_AND_HANDOFF_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: HQ-COL-V23
+  next_permitted_operation: HQ-COL-V24
 sequential_execution:
   run_id: HQ-RUN-20261226-COL-V01-V45
   mode: continuous_sequential
   unit_type: volume
   authorized_start: HQ-COL-V01
   terminal_boundary: HQ-COL-V45
-  committed_high_water_mark: HQ-COL-V22
-  next_candidate_operation: HQ-COL-V23
+  committed_high_water_mark: HQ-COL-V23
+  next_candidate_operation: HQ-COL-V24
   confirmation_between_units: false
   run_state: active
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
@@ -46,9 +46,9 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 # Haikyu!! current entrypoint
 
-**Haikyu!! / ハイキュー!!**, credited in source metadata to **古舘春一**, has the canonical root `series/haikyu/`. This is its single current retrieval surface. The INITIAL foundation passed independent review (`HQ-GR-0001`), and the source, capability and authorization checks passed (`HQ-GR-0002`). Accepted readings run from V01 to V22.
+**Haikyu!! / ハイキュー!!**, credited in source metadata to **古舘春一**, has the canonical root `series/haikyu/`. This is its single current retrieval surface. The INITIAL foundation passed independent review (`HQ-GR-0001`), and the source, capability and authorization checks passed (`HQ-GR-0002`). Accepted readings run from V01 to V23.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner authorized run `HQ-RUN-20261226-COL-V01-V45`: `continuous_sequential`, HQ-COL-V01 to HQ-COL-V45, no confirmation between volumes, a checkpoint at least every five volumes. Volumes closed: 22 of 45. The next permitted operation is `HQ-COL-V23`. The authorization and its limits are recorded in the [checkpoint register](CHECKPOINT_AND_HANDOFF_REGISTER.md#run-authorization-and-gate-reviews).
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner authorized run `HQ-RUN-20261226-COL-V01-V45`: `continuous_sequential`, HQ-COL-V01 to HQ-COL-V45, no confirmation between volumes, a checkpoint at least every five volumes. Volumes closed: 23 of 45. The next permitted operation is `HQ-COL-V24`. The authorization and its limits are recorded in the [checkpoint register](CHECKPOINT_AND_HANDOFF_REGISTER.md#run-authorization-and-gate-reviews).
 
 ## Source scope and uncertainty
 
@@ -103,6 +103,7 @@ Read the [analytical method](HQ_ANALYTICAL_METHOD.md) and [synthesis architectur
 | HQ-CP-04 | V16–V20 | all of the block | [checkpoint 04](checkpoints/HQ_CP04.md) | [HQ-CP-04](ledgers/HQ_TRANSACTIONS_V16_V20.md) |
 | HQ-COL-V21 | 181–190 | 221/221 | [reading](readings/HQ_COL_V21_READING.md) | [HQ-TX-0021](ledgers/HQ_TRANSACTIONS_V21_V25.md) |
 | HQ-COL-V22 | 191–199 | 197/197 | [reading](readings/HQ_COL_V22_READING.md) | [HQ-TX-0022](ledgers/HQ_TRANSACTIONS_V21_V25.md) |
+| HQ-COL-V23 | 200–207 | 189/189 | [reading](readings/HQ_COL_V23_READING.md) | [HQ-TX-0023](ledgers/HQ_TRANSACTIONS_V21_V25.md) |
 
 No monograph, specialist study or synthesis exists.
 
@@ -110,7 +111,7 @@ The [standing source-reading configuration](HQ_SYNTHESIS_ARCHITECTURE.md#indepen
 
 ## Next operation and resumption
 
-The next operation is the complete `HQ-COL-V23` transaction. Resume from the last accepted `HQ-TX` record. Chronicle and Final Guidebook content stays closed until HQ-COL-V45 and the main-only checkpoint are accepted; that phase needs its own admission record and run state.
+The next operation is the complete `HQ-COL-V24` transaction. Resume from the last accepted `HQ-TX` record. Chronicle and Final Guidebook content stays closed until HQ-COL-V45 and the main-only checkpoint are accepted; that phase needs its own admission record and run state.
 
 Architecture and full-series integration use PREMIUM_QUALITY_FIRST to reduce high-cost propagation of false action order, ensemble-state loss and edition conflation. Sequential interpretation uses SUBSTANTIVE_ANALYSIS; checkpoints, monographs, retrospective specialist studies and reconstruction use DEEP_SYNTHESIS; stable indexing uses BOUNDED_STANDARD; hashes use ROUTINE_FAST. Actual model settings are not invented.
 

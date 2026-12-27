@@ -173,3 +173,78 @@ Changed row: HQ-K-0148 (Nekoma and Fukurōdani among the last four) stands for K
 | HQ-CD-0111 | Why is the line call reversed? | The referee spoke with the judge, i0158; a hidden view and a ball on the line (Akane, i0158); a leaning without knowing it (Daishō, as a possibility, i0160) | Open: what the referee saw is not said |
 | HQ-CD-0112 | Why does Yamamoto hit out at i0162? | Taunts about his straight, i0132–i0133, i0161; a stroke still unsteady (Akane, i0162) | Joint conditions |
 | HQ-CD-0113 | How is Yaku hurt? | He landed on a spectator's foot (a bystander, i0173) | One account; the landing is not drawn at i0164 |
+
+## Volume 23
+
+Arguments are in the [volume reading](../readings/HQ_COL_V23_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V23 unless marked V01 to V22.
+
+### Action movements
+
+Every score names the side that leads. “Counted” marks a score without a board. A table of selected points is in section 8 of the reading.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0362 | i0012–i0021 | Time-out: Shibayama is to be exchanged in the back row for Lev only, Kuroo stays in; Kuroo digs Hiroo's serve, Lev hits past Seguro | Nohebi 22–21 | None | 4, ch. 200 |
+| HQ-A-0363 | i0021–i0025 | Lev serves; Daishō glances at him, Kuroo blocks Daishō | 22–22 | None | 4, ch. 200 |
+| HQ-A-0364 | i0027–i0032 | Daishō serves at Shibayama at set point; Shibayama digs, Kuroo hits | Nohebi 24–23, then 24–24 | None | 4, ch. 201 |
+| HQ-A-0365 | i0033–i0041 | Kuguri scores; Fukunaga equalizes; Lev's hand stops Kuguri; Kuroo serves out; Kenma dumps the ball; Lev's hand pushes back Sakishima's ball | Nohebi 25–24 (counted), 25–25, Nekoma 26–25, 26–26, Nekoma 27–26 | None | 4, ch. 201; 8 |
+| HQ-A-0366 | i0042–i0045 | Lev runs and jumps, Kuroo hits from the back row behind him | Nekoma 28–26, first set | None | 4, ch. 201 |
+| HQ-A-0367 | i0047–i0054 | A toss to Kuroo is off, he pushes the ball over; Lev slows a quick attack, asks for the ball and scores | 8–8, Nekoma 9–8 | The scorer at 10–10, i0054 | 4, ch. 202 |
+| HQ-A-0368 | i0055–i0059 | Hiroo, Sakishima, Daishō and Seguro serve at Yamamoto | He takes the four serves | The points between | 4, ch. 202 |
+| HQ-A-0369 | i0060–i0069 | Hiroo's taunt; Yamamoto digs a ball off Lev's block and scores | Nekoma 15–13 | Whether the hit is the straight | 4, ch. 202 |
+| HQ-A-0370 | i0070–i0075 | Kuguri names Lev's swinging arms, hits past him off Kuroo's arm; net touch by Hiroo; Kuguri hits between Lev and Kai | Nekoma 17–15, 17–16 | Points between | 4, ch. 203 |
+| HQ-A-0371 | i0075–i0081 | Daishō hits off the block; Numai serves the tape; Kuroo and Kai save, Fukunaga hits at the end line; Numai and Akama dive and shout “out” | Nekoma 20–18, 20–19, then 20–20 | Whether the ball was in | 4, ch. 203; 8 |
+| HQ-A-0372 | i0084–i0093 | Numai's serve falls between Yamamoto and Shibayama; Kai digs the next, Yamamoto sets, Fukunaga hits, given in; Shibayama digs Daishō's hit | Nohebi 21–20, then 21–21 | None | 4, ch. 203–204 |
+| HQ-A-0373 | i0094–i0097 | Kuroo delays his jump; Daishō tips; Fukunaga scores | Nekoma 22–21, 22–22, Nekoma 23–22 | None | 4, ch. 204 |
+| HQ-A-0374 | i0098–i0103 | Kuroo tears a nail, Shibayama takes his place behind Lev and calls to him; Lev scores; Lev swings his arms, Kuguri hits past the other side off Shibayama | 23–23, Nekoma 24–23, 24–24 | None | 4, ch. 204 |
+| HQ-A-0375 | i0108–i0111 | Kai takes a serve meant to hold Yamamoto; Lev runs as a decoy, Yamamoto hits | Nekoma 25–24 | None | 4, ch. 205 |
+| HQ-A-0376 | i0111–i0123 | Fukunaga saves twice, Daishō once; Lev holds his arms still, Kuguri hits past his left, Shibayama digs, Kenma sets, Yamamoto hits off the block | Nekoma 26–24; match to Nekoma, 2–0 | That a side was left open on purpose is not shown | 4, ch. 205 |
+| HQ-A-0377 | i0140–i0145 | Final of Tokyo: Bokuto foresees the toss, Sakusa hits out off Akaashi's hand | Itachiyama win 22–25, 25–19, 25–22 | The course of the match | 4, ch. 206 |
+| HQ-A-0378 | i0157–i0163 | Karasuno are measured, height and reach in the jump | Hinata 164.2 and 333 cm, Kageyama 337 cm, Tsukishima 190.1 cm | None | 4, ch. 207 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0110 | i0007–i0011 | Kuroo, Yaku and Kai as first-years, a memory in a blue frame | High |
+| HQ-T-0111 | i0012–i0147 | The day of V22, 17 November by Hinata's telephone, i0146: end of the match with Nohebi, the final, the message at 21:07 | High |
+| HQ-T-0112 | i0028–i0029 | Yaku teaches Shibayama what a libero is, a memory without a date | High that it is earlier |
+| HQ-T-0113 | i0081–i0082, i0131 | Nohebi after an earlier match, and Ōmizu's first questions to them; no dates | High that they are earlier |
+| HQ-T-0114 | i0016, i0043 | The second half of Kenma's sentence in the time-out is given only when its plan is played | High |
+| HQ-T-0115 | i0149–i0167 | At Karasuno after the qualification; the exact days are not given | High for the order |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0158 | What Shibayama's “I am behind you” meant, and how the last ball was dug | Lev, Shibayama; Kuroo from Lev | Nobody else is shown to be told | i0100, i0124, i0127–i0128 |
+| HQ-K-0159 | Lev swings his arms across, and it costs points | Kuguri and those who hear him in the time-out; Kuroo, Kai; the reader | Lev is told by nobody on the court, so far as shown | i0070–i0072, i0133–i0134 |
+| HQ-K-0160 | Yamamoto is afraid because Yaku is not behind him | The reader | The others, so far as shown | i0060 |
+| HQ-K-0161 | Nohebi hid a ball from the line judge | A spectator and those whom he tells | No official is shown to know | i0079–i0081 |
+| HQ-K-0162 | Nekoma go to the national tournament | Everybody in the hall; Hinata from Kenma's message | None | i0123–i0125, i0145–i0147 |
+| HQ-K-0163 | Kageyama is called to the training camp of the national youth team | Those of Karasuno who are present | When he goes, and whether anybody else is called, is not said | i0166–i0167 |
+| HQ-K-0164 | Hinata's certainty of Kageyama's ball as one factor of his jump | Nishinoya and those who hear him | Hinata and Kageyama, so far as shown | i0164 |
+
+Changed rows: HQ-K-0151 stands for Karasuno as to Fukurōdani's victory over Nekoma, of which nothing is said; HQ-K-0156, Yaku's worry about Lev, is now also spoken of with Kuroo (i0134).
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0113 | Nekoma without Yaku | The libero is exchanged for Lev only, and Kuroo stays on the court in the back row | Kenma's plan, Kuroo's own offer | i0013–i0014 |
+| HQ-G-0114 | Nekoma | A libero takes his place by his own worth and makes others think that he is worth having on the court | Yaku's teaching | i0028–i0029 |
+| HQ-G-0115 | Nohebi | Aim at the unskilled, the weak, the fragile; crush one of the wing spikers by the serve | Daishō | i0018, i0056–i0057 |
+| HQ-G-0116 | Nohebi | Everything is done for a following wind that may blow somewhere; provoking opponents and misleading referees is older than the coach's time, and he wants it done better | The lettering after Daishō's question; a player; Ōmizu | i0082, i0131 |
+| HQ-G-0117 | Karasuno and its town | Money is collected in shops, and the coach asks former members by telephone | Ukai, Yachi's poster | i0152–i0155 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0114 | Why is Kuguri's last hit dug? | Lev's still arms, i0116; Kai on the other side, i0116; Shibayama in the lane before the ball, i0118; the threat that the hitter feels, i0117 | Joint conditions; no page weighs them |
+| HQ-CD-0115 | Why does Lev block differently? | His own thought that all plays are connected and that the man behind him is not Yaku, i0104–i0105, after a lost ball, i0102; Shibayama's call and Yaku's old rebuke in his memory, i0104–i0105 | Joint conditions; what the call meant he says that he understood with the last ball, i0127 |
+| HQ-CD-0116 | Why is Yamamoto not provoked? | Fear without Yaku leaves him no room, i0060 | His own account |
+| HQ-CD-0117 | Why do Kuroo and Kai not speak to Lev about his arms? | Not to pour cold water on him, i0071–i0072; one cannot well blame the block after failing to dig, i0134 | Two accounts, both their own |
+| HQ-CD-0118 | Why is Fukunaga's ball given out? | The view was hidden, i0081; it looked out, i0080 | Open; no page says where it fell |
+
+HQ-CD-0111 (V22) is touched and stays open: the spectator's account explains why the line judge may have seen badly, not why the referee reversed his signal (i0081).

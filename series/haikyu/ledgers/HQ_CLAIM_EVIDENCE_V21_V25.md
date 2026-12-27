@@ -177,3 +177,79 @@ Frozen before the unit was opened (`freeze.md` of the principal, A to E). Prior 
 | HQ-F-0103 | What Lev calls different is his block, or serves and attack, not better receiving | The difference lies in Kenma or in the receivers | In part: his attack, i0166–i0167; his block mostly fails |
 | HQ-F-0104 | An opponent plans against Kenma as a person, and he answers with a plan | Kenma is not singled out | Not supported: the taunts choose Lev and Yamamoto, i0132–i0133; Kenma plans against the other setter, i0077 |
 | HQ-F-0105 | Karasuno take up little space but return before the end with a new task or problem for a first-year | Karasuno are absent, or only watch | Only the first half: two short scenes without a new task, i0022–i0025, i0126–i0127 |
+
+## Volume 23
+
+Arguments are in the [volume reading](../readings/HQ_COL_V23_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V23 unless marked V01 to V22.
+
+Quotations are EXACT_VERIFIED on the still image, enlarged where lettering was small, 2026-12-27.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0519 | i0013–i0016 | STATEMENT, thought | Kenma's arrangement for the back row; Shibayama on his worth; Kuroo's joke; Nekomata on words that “have no heat” | 3; 4, ch. 200 |
+| HQ-E-0520 | i0022–i0025 | OBSERVATION, thought | Daishō's glance at Lev, Kuroo's block, his words through the net | 4, ch. 200 |
+| HQ-E-0521 | i0028–i0032 | STATEMENT, OBSERVATION | Yaku on the libero; Shibayama digs Daishō's serve | 3; 4, ch. 201 |
+| HQ-E-0522 | i0037–i0041 | OBSERVATION | Lev's hand stops Kuguri, to his own surprise, and pushes back Sakishima's ball, to Sakishima's | 4, ch. 201 |
+| HQ-E-0523 | i0053–i0065 | EVALUATION by spectators, thought, OBSERVATION | “An ace in name only”; the plan against one wing; Yamamoto's fear without Yaku; five receives and a point | 3; 4, ch. 202 |
+| HQ-E-0524 | i0070–i0074 | STATEMENT, thought, OBSERVATION | Kuguri on the swinging arms; Kuroo and Kai decide to say nothing; two balls past Lev | 3; 4, ch. 203 |
+| HQ-E-0525 | i0072–i0073 | OBSERVATION, STATEMENT by spectators | Hiroo raises his hand after the whistle; the public likes Nohebi | 8; 9 |
+| HQ-E-0526 | i0078–i0081 | OBSERVATION, STATEMENT by spectators | Numai's body between ball and line judge; “out!!” from two mouths; the call; “they hid it from the line judge” | 4, ch. 203; 8; 9 |
+| HQ-E-0527 | i0081–i0083 | STATEMENT, thought | Daishō's question why others do not do everything they can; “there is not one thing that is certain”; Numai on “foul play” | 3; 4, ch. 203; 9 |
+| HQ-E-0528 | i0090–i0091 | OBSERVATION | Akama cries “out” with nobody in the line judge's way; the ball is given in | 4, ch. 204; 8 |
+| HQ-E-0529 | i0099–i0105 | STATEMENT, OBSERVATION, thought | “I am behind you!”; the point, the lost ball, the apology; “all the plays are connected”; “it isn't Yaku-san” | 3; 4, ch. 204 |
+| HQ-E-0530 | i0112–i0113 | OBSERVATION | Fukunaga's two saves, Daishō's dig | 4, ch. 205; 8 |
+| HQ-E-0531 | i0115–i0119 | OBSERVATION, thought | Lev's arms at a dead stop, Kai beside him; “you will be killed”; the ball past his left to Shibayama | 3; 4, ch. 205; 7 |
+| HQ-E-0532 | i0124–i0128 | STATEMENT | “Past my left there's Shibayama”; “the ball will certainly come here”; the sum of two; with that ball he understood | 3; 4, ch. 205–206 |
+| HQ-E-0533 | i0131–i0133 | STATEMENT | Ōmizu's questions, the answer “something we have always done”, his “lukewarm”; Kuguri “was made to hit” | 4, ch. 206; 9 |
+| HQ-E-0534 | i0133–i0136 | STATEMENT | Why Kuroo said nothing to Lev; Yaku's answer; Kuroo on Nohebi's weapons | 4, ch. 206 |
+| HQ-E-0535 | i0140–i0141, i0143 | OBSERVATION, STATEMENT | Bokuto's certainty of the toss, and the point that falls all the same | 3 |
+| HQ-E-0536 | i0162–i0164 | OBSERVATION, STATEMENT | 333 and 337 centimetres; Nishinoya on Hinata's certainty | 4, ch. 207; 9 |
+| HQ-E-0537 | i0166–i0167 | STATEMENT, OBSERVATION | Kageyama is called to the camp of the national youth team; Hinata's look | 4, ch. 207 |
+
+Earlier pages reopened for these rows and for the reading: V03 i0107, i0112; V04 i0067; V17 i0158–i0161; V18 i0120–i0121, i0128; V19 i0092–i0097; V20 i0173; V21 images 200, 201 and 208, and i0152–i0153; V22 i0029, i0033, i0113–i0115, i0118–i0119, i0147, i0154–i0155, i0158–i0160, i0164–i0165, i0178–i0180.
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0062.v2 | Nohebi use provocation, good manners towards officials, and a body between ball and line judge as means for points. Daishō says so in thought (V22 i0160, i0165) and in his question at V23 i0082; a player tells the coach that they have always done it, and the coach says that they can do it better (V23 i0131) | high for the statements, moderate for the intention at V23 i0079, low for an effect on a call | HQ-E-0511 to 0514, 0526, 0527, 0533 | Rival: Daishō likes to humiliate (V22 i0147). Limits: Numai rejects the praise of “foul play” (V23 i0083); that the ball was hidden on purpose rests on a spectator who had it from others (V23 i0081); Akama's cry fails when nobody hides the ball (V23 i0091); no effect on a call is proved | The manners are kept, or opponents are insulted, where nothing can be gained by it; or a means is continued although it is seen to cost points |
+| HQ-C-0063.v1 | Lev, who swung his arms while Yaku dug behind him, holds them still in the last rally after he has seen that the man behind him is not Yaku (V22 i0154–i0155; V23 i0102–i0105, i0116–i0119). What Shibayama's call meant he says that he understood only with that ball (V23 i0127) | high for the sequence, low to moderate for the reason | HQ-E-0515, 0524, 0529, 0531, 0532 | Rivals: he does at last what Yaku had always demanded; the ball was dug as much through Kai, Shibayama's place and Kuguri's fear of the arms. Limit: one ball; his eyes at V23 i0117 do not show a side left open on purpose | With Yaku behind him he swings again, or he holds still where he does not know who is behind him |
+
+| ID | Proposal | State |
+|---|---|---|
+| HQ-C-0064 | Hinata jumps as high as he does because he is certain of Kageyama's ball (draft of this volume) | NOT ENTERED (HQ-R-0335); the number is not used again |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0332 | Erratum to [V22 reading](../readings/HQ_COL_V22_READING.md), sections 4, 5, 8 and 11 | PLAIN SLIP; reading corrected, version 1.0 to 1.1 | Old: Numa, the short form printed at V22 i0119, given as the name. New: Numai (沼井, ぬまい). The open question of its section 8 is settled: the blond number 4 at V22 i0178 is he. The rows HQ-SUB-130, HQ-SUB-132, HQ-A-0353 and HQ-E-0516 stay as they are and are to be read with this row | V23 i0034 |
+| HQ-R-0333 | HQ-C-0062.v1 to v2 | REVISE, in the wording proposed by the reviewer | The subject is the team and its coach, not Daishō alone; a third means is added; the test “manners unseen or dropped at a cost” is replaced, since nothing in V23 meets or refutes it | HQ-E-0526, 0527, 0533 |
+| HQ-R-0334 | HQ-C-0063.v1 | NEW, in the narrower form proposed by the reviewer | The draft gave as cause what Lev says that he understood afterwards; the sequence is now kept apart from the reason | HQ-E-0529, 0531, 0532 |
+| HQ-R-0335 | HQ-C-0064, proposal of the draft | NOT ENTERED | The thought stands in V04 already (V04 i0067); the new speech is evidence for HQ-C-0010 and HQ-D-0005 | HQ-E-0536 |
+| HQ-R-0336 | HQ-C-0010.v12 | PRESERVE, new case recorded | Unfavourable: “is certain” in Nishinoya's mouth comes nearer to trust than what the two have been recorded as saying. Favourable: a third person says it, about a ball. The test is not met | HQ-E-0536 |
+| HQ-R-0337 | HQ-C-0056.v4 | PRESERVE, new case recorded | Unfavourable: what is arranged for Lev includes silence on his fault, and the change is his own insight. Favourable: exchange, use as a decoy, Kai and Shibayama in the last block. One ball is no stretch; the test is not met | HQ-E-0519, 0524, 0529, 0531 |
+| HQ-R-0338 | HQ-C-0048.v4, HQ-C-0038.v5 | PRESERVE, cases recorded | For the first: Kai calls and takes a ball near Yamamoto, i0109, and it is not certain that Yamamoto wanted it; “out” is cried to an official, i0079, i0091. For the second: Kuguri's true observation of Lev's arms, i0070, is out of date at the decisive ball; it was made on the court | HQ-E-0524, 0526, 0528, 0531 |
+| HQ-R-0339 | HQ-C-0035.v11, HQ-C-0059.v3 | PRESERVE | Kenma lets Kuroo work more and says so, i0025. The second is not tested; at Nekoma nobody proposes beforehand which side is closed | HQ-E-0519, 0531 |
+| HQ-R-0340 | HQ-C-0008.v8, 0018.v8, 0033.v2, 0057.v7, 0058.v3; HQ-C-0012.v12, 0014.v14, 0040.v11, 0045.v5, 0047.v7, 0060.v1; dormant 0039.v2, 0041.v2, 0043.v2, 0054.v1 | PRESERVE, no test touched | Karasuno play no match in this volume; the kindred scenes for the first five are at i0014, i0103–i0105, i0127, i0151 and i0159 | None |
+| HQ-R-0341 | Questions left by V22 | ANSWERED | Nekoma get the last place, i0123; Lev's swinging arms cost points without Yaku, i0071, i0102, and in the last rally he blocks otherwise, i0116; Kenma's last sentence of V22 is followed by an arrangement, i0013. Not answered: whether Daishō's courtesy holds at a cost | HQ-E-0519, 0524, 0531 |
+
+Propagation: the root view replaces HQ-C-0062.v1 by v2 and gains HQ-C-0063.v1. No version named in HQ-DEP-0012 changes.
+
+### Disputes
+
+HQ-D-0001: new cases, HQ-VR-0089. HQ-D-0005: Nishinoya makes Kageyama's tossing a cause of what Hinata's body can do, and Hinata's belief a cause as well (i0164); usable for both sides. The others: no new evidence.
+
+### Forecasts
+
+Frozen before the unit was opened (`freeze.md` of the principal, A to E). Prior familiarity makes their credit small. The rival to the whole, that the match fills the volume, fails.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0106 | The match with Nohebi ends in this volume, and Nekoma win the last place | Nohebi win, or the match runs beyond the volume | Supported: 28–26, 26–24, i0123 |
+| HQ-F-0107 | Lev changes the way he blocks, after a word or a sight of Yaku or Shibayama, and a ball is dug or stopped because of it | He goes on as before, or helps only as an attacker | Supported: i0100–i0105, i0116–i0119; the ball is dug after the change, and he names the reason afterwards, i0127 |
+| HQ-F-0108 | Shibayama holds a ball that matters by help of the block and not by equalling Yaku | He stays the hole, or equals Yaku | Supported: i0119, i0127; one serve he holds alone, i0031 |
+| HQ-F-0109 | Daishō's provocation loses its effect on Yamamoto or turns against Nohebi | It works to the end, or disappears from the story | Supported for the loss of effect, for a reason not foreseen, fear, i0060 |
+| HQ-F-0110 | The volume returns to Karasuno, and a first-year is asked to go somewhere or to learn something outside | Karasuno only practise, or do not appear | Supported: i0149, i0167 |
