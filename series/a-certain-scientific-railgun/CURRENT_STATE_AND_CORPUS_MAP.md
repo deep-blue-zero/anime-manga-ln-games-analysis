@@ -3,12 +3,12 @@ title: "A Certain Scientific Railgun — Current entrypoint"
 artifact_id: RG_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-scientific-railgun
-version: "1.95"
+version: "1.96"
 generation: INITIAL_BOOTSTRAP
 status: canonical
 authority_scope: active_sequential_run_entrypoint
 scope: "Current entrypoint"
-source_boundary: "Japanese collected manga witnesses RG-JP-V01 through RG-JP-V20 verified and bound; continuous sequential run authorized for eligible main-narrative chapters V01_CH001 through V20_CH162 with mandatory per-volume reconciliation; RG-JP-V01 through RG-JP-V10 fully reconciled (2,287/2,287 spines accounted for, V01-V10 checkpoints frozen; 115p V03/V05/V06/V07/V08 extras excluded; 62p V01-V10 front/back paratext technically verified; V01-V09 state/claims/form losslessly archived under ledgers/); RG-JP-V11 fully reconciled (248/248 spines accounted for, V11 checkpoint frozen; 14p V11_EXTRA_001 excluded; 6p V11 front/back paratext technically verified; 2,535/2,535 cumulative spines across V01-V11; 2,338 cumulative main-chapter span pages across 79 accepted chapters V01_CH001-V11_CH079); RG-JP-V12 active (V12_PARATEXT_FRONT @1-@4 sealed until V12_RECONCILIATION; V12_EXTRA_001-004 strictly excluded; V12_CH080 accepted & integrated [21/246 spines read; 2,359 cumulative main-chapter span pages across 80 accepted chapters V01_CH001-V12_CH080; skipping excluded 1p V12_EXTRA_001 @26]); V12_CH081 authorized next; V12_CH081-V20_CH162 unread; bonus/omake extras, later local V21 acquisition, and all other franchise works/adaptations excluded"
+source_boundary: "Japanese collected manga witnesses RG-JP-V01 through RG-JP-V20 verified and bound; continuous sequential run authorized for eligible main-narrative chapters V01_CH001 through V20_CH162 with mandatory per-volume reconciliation; RG-JP-V01 through RG-JP-V10 fully reconciled (2,287/2,287 spines accounted for, V01-V10 checkpoints frozen; 115p V03/V05/V06/V07/V08 extras excluded; 62p V01-V10 front/back paratext technically verified; V01-V09 state/claims/form losslessly archived under ledgers/); RG-JP-V11 fully reconciled (248/248 spines accounted for, V11 checkpoint frozen; 14p V11_EXTRA_001 excluded; 6p V11 front/back paratext technically verified; 2,535/2,535 cumulative spines across V01-V11; 2,338 cumulative main-chapter span pages across 79 accepted chapters V01_CH001-V11_CH079); RG-JP-V12 active (V12_PARATEXT_FRONT @1-@4 sealed until V12_RECONCILIATION; V12_EXTRA_001-004 strictly excluded; V12_CH080-V12_CH081 accepted & integrated [46/246 spines read; 2,384 cumulative main-chapter span pages across 81 accepted chapters V01_CH001-V12_CH081; skipping excluded 1p V12_EXTRA_001 @26 & V12_EXTRA_002 @52]); V12_CH082 authorized next; V12_CH082-V20_CH162 unread; bonus/omake extras, later local V21 acquisition, and all other franchise works/adaptations excluded"
 canonical_home: series/a-certain-scientific-railgun/CURRENT_STATE_AND_CORPUS_MAP.md
 supersedes: []
 superseded_by: []
@@ -28,15 +28,15 @@ project_initialization:
     - RG_CLAIMS_AND_FORM.md
     - RG_RECONSTRUCTION_CONTRACT.md
   sequential_analysis_lock: open
-  next_permitted_operation: V12_CH081
+  next_permitted_operation: V12_CH082
 sequential_execution:
   run_id: RG-RUN-20261220-V01-V20
   mode: continuous_sequential
   unit_type: chapter
   authorized_start: V01_CH001
   terminal_boundary: V20_CH162
-  committed_high_water_mark: V12_CH080
-  next_candidate_operation: V12_CH081
+  committed_high_water_mark: V12_CH081
+  next_candidate_operation: V12_CH082
   confirmation_between_units: false
   run_state: active
 supplemental_execution:
@@ -48,7 +48,7 @@ supplemental_execution:
 
 Canonical root and continuing branch: `series/a-certain-scientific-railgun`. Japanese source identity: **とある魔術の禁書目録外伝 とある科学の超電磁砲**. This is a distinct manga project within the A Certain franchise, not an alias for another manga, a global franchise study or authorization to combine their character states.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN**. Active owner-authorized run `RG-RUN-20261220-V01-V20` operates in `continuous_sequential` mode across individual published main-narrative chapter units (`unit_type: chapter`) from `V01_CH001` (`第一話 七月十六日` in `RG-JP-V01`) through `V20_CH162` (`第162話` in `RG-JP-V20`, followed by mandatory `RG-JP-V20` full-volume reconciliation). Current accepted and integrated high-water mark: **`V12_CH080`** (`第80話：奇縁` in `RG-JP-V12`, `@5`–`@25`, `21/246` `RG-JP-V12` spines read [`20`p continuous diegesis `@5`–`@24` + `1`p strictly segregated Lane 2 black logo curtain `@25`], `2,359` cumulative main-chapter span pages across **`80` accepted chapters** `V01_CH001`–`V12_CH080`, `2,535/2,535` cumulative `V01`–`V11` reconciled spines frozen through [checkpoints/RG_V11_CHECKPOINT.md](checkpoints/RG_V11_CHECKPOINT.md); zero same-model acceptance debt `0/80`; PR `#1019` merged `2026-12-23`; Publication Tranche 2 PR `#1145` open awaiting owner review; `V01`–`V09` state/claims/form losslessly sharded under `RG_SYNTHESIS_ARCHITECTURE.md` v1.4, next shard scheduled at `V12_RECONCILIATION`). Next permitted and candidate operation: **`V12_CH081`** (`第81話` in `RG-JP-V12`, `@27`–`@51`, `25`p, `12` spreads; strictly skipping excluded 1-page `V12_EXTRA_001` at `@26`, keeping `V12_PARATEXT_FRONT` `@1`–`@4` sealed until `V12_RECONCILIATION`, and strictly excluding `V12_EXTRA_002`–`004`). Supplemental and cross-franchise narrative admission remains `CLOSED` / `NOT_AUTHORIZED`.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN**. Active owner-authorized run `RG-RUN-20261220-V01-V20` operates in `continuous_sequential` mode across individual published main-narrative chapter units (`unit_type: chapter`) from `V01_CH001` (`第一話 七月十六日` in `RG-JP-V01`) through `V20_CH162` (`第162話` in `RG-JP-V20`, followed by mandatory `RG-JP-V20` full-volume reconciliation). Current accepted and integrated high-water mark: **`V12_CH081`** (`第81話：強襲` in `RG-JP-V12`, `@27`–`@51`, `46/246` `RG-JP-V12` spines read [`25/25`p `100%` continuous diegesis], `2,384` cumulative main-chapter span pages across **`81` accepted chapters** `V01_CH001`–`V12_CH081`, `2,535/2,535` cumulative `V01`–`V11` reconciled spines frozen through [checkpoints/RG_V11_CHECKPOINT.md](checkpoints/RG_V11_CHECKPOINT.md); zero same-model acceptance debt `0/81`; PR `#1019` merged `2026-12-23`; Publication Tranche 2 PR `#1145` open awaiting owner review; `V01`–`V09` state/claims/form losslessly sharded under `RG_SYNTHESIS_ARCHITECTURE.md` v1.4, next shard scheduled at `V12_RECONCILIATION`). Next permitted and candidate operation: **`V12_CH082`** (`第82話` in `RG-JP-V12`, `@53`–`@96`, `44`p, `21` spreads; strictly skipping excluded 1-page `V12_EXTRA_002` at `@52`, keeping `V12_PARATEXT_FRONT` `@1`–`@4` sealed until `V12_RECONCILIATION`, and strictly excluding `V12_EXTRA_003`–`004`). Supplemental and cross-franchise narrative admission remains `CLOSED` / `NOT_AUTHORIZED`.
 
 ## Active run scope, witness verification and boundaries
 
@@ -175,6 +175,7 @@ Pre-activation verification completed on 2026-12-21 satisfied `RG-SRC-01` throug
 
 | [checkpoints/RG_V11_CHECKPOINT.md](checkpoints/RG_V11_CHECKPOINT.md) | Frozen Volume 11 full-container reconciliation, Dream Ranker / `『インディアンポーカー』` opening-arc closeout, cross-model audit (`0/9` same-model debt [`0/79` cumulative], `0` errata), `@4` publisher TOC misprint (`第78話 胸 >>193`), `RG-JP-V12` non-spoiler queueing, and prospective Volume 12 exit freeze (`RG-JP-V11`, `248/248` spines; `2,535/2,535` cumulative) |
 | [readings/RG_V12_CH080_DEEP_READING.md](readings/RG_V12_CH080_DEEP_READING.md) | Accepted canonical deep reading of Volume 12 opener `V12_CH080` (`第80話：奇縁`, `RG-JP-V12` `@5`–`@25`, `20`p continuous diegesis `@5`–`@24` [`101` panels, `28` DF, `7/21` folios `f+2=@`, `0/10` spread merges, `24` rubies `+1 -> 58` ruby-track `っ`] + `1`p strictly segregated Lane 2 black logo curtain `@25`; retroactive Sept->Oct `佐天`–`フレンダ` mackerel-curry/`FUKIDASHI` comradeship & `『ピンセット』` `セキュリティランク A〜D` intercept) |
+| [readings/RG_V12_CH081_DEEP_READING.md](readings/RG_V12_CH081_DEEP_READING.md) | Accepted canonical deep reading of `V12_CH081` (`第81話：強襲`, `RG-JP-V12` `@27`–`@51`, `25/25`p continuous diegesis [`136` panels, `48`/`49`/`52` DF tiers, `8/25` folios `f+2=@`, `0/12` spread merges, `30` rubies `+1 -> 59` ruby-track `っ`, `0` `SO(3)` slips]; `Fチーム` abduction, `浜面` `スキルアウト` reveal, `芳香成分` vault skim, `暗部組織『スクール』 スナイパー 弓箭猟虎` debut & `@51` shoulder-strike cliffhanger) |
 
 The [standing source-reading team](RG_SYNTHESIS_ARCHITECTURE.md#team-for-a-source-reading) applies to every chapter unit (`V01_CH001` onward) under the owner-confirmed cross-model allocation verified via runtime probes on 2026-12-21: Principal Analyst/Integrator (**Gemini Neon, Extra High**), Independent Institutional/Causal/Knowledge Specialist (**Gemini Neon, High**, escalating to **Extra High** on evidence-dense units), Independent Character/Relationship/Japanese-and-Visual-Form Specialist when warranted (**Gemini Carbon, High**), and Independent Source-First Critical Reviewer (**Gemini Carbon, High**), with non-narrative technical work confined to **Gemini Helium** (never used for analytical or review roles). Principal and reviewer run on distinct model families to reduce correlated errors, with Carbon assigned to verification-heavy critical review and Japanese/visual perception. Each unit closes atomically before the next unit opens, and each volume closes with complete-image reconciliation and a frozen `checkpoints/RG_Vnn_CHECKPOINT.md` artifact.
 
