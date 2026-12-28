@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.26"
+version: "2.27"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "f6ad81032776b5102ec3973929612d7295c39556"
+basis_commit: "e9fc02eaeb7eb4a0584dd141954a5411b144e496"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -611,10 +611,10 @@ Sixty-three qualified subjects after the terminal review. Fifty-nine first portr
 
 | Portrait subject | Qualified at | Question to pursue | V07 disposition and acceptance |
 | --- | --- | --- | --- |
-| Mugino Shizuri | [Q01](#q01--person-decisions-at-v01) | Which acts count as betrayal, and when can she actually impose the penalty? | QUALIFIED_PENDING · successor |
+| [Mugino Shizuri](characters/ITEM_MUGINO_V07_MONOGRAPH.md) | [Q01](#q01--person-decisions-at-v01) | Which acts count as betrayal, and when can she actually impose the penalty? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_MUGINO_V07_MONOGRAPH.md#evidence-and-review) |
 | [Takitsubo Rikō](characters/ITEM_TAKITSUBO_V07_MONOGRAPH.md) | [Q01](#q01--person-decisions-at-v01) | Who gets to learn the cost of the assistance she gives? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_TAKITSUBO_V07_MONOGRAPH.md#evidence-and-review) |
-| Frenda Seiverun | [Q01](#q01--person-decisions-at-v01) | When helping one person might cost her another, which danger does she act on? | QUALIFIED_PENDING · successor |
-| Kinuhata Saiai | [Q01](#q01--person-decisions-at-v01) | What does she seek when appointment, membership and being asked back come apart? | QUALIFIED_PENDING · successor |
+| [Frenda Seiverun](characters/ITEM_FRENDA_V07_MONOGRAPH.md) | [Q01](#q01--person-decisions-at-v01) | When helping one person might cost her another, which danger does she act on? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_FRENDA_V07_MONOGRAPH.md#evidence-and-review) |
+| [Kinuhata Saiai](characters/ITEM_KINUHATA_V07_MONOGRAPH.md) | [Q01](#q01--person-decisions-at-v01) | What does she seek when appointment, membership and being asked back come apart? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_KINUHATA_V07_MONOGRAPH.md#evidence-and-review) |
 | [The operator using Hanano Chōbi](characters/ITEM_OPERATOR_MONOGRAPH.md) | [Q01](#q01--person-decisions-at-v01) | What does skill at disguise buy the person who has to keep the job? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_OPERATOR_MONOGRAPH.md#evidence-and-review) |
 | [Ibotanokikōji Kaede](characters/ITEM_KAEDE_MONOGRAPH.md) | [Q01](#q01--person-decisions-at-v01) | What remains of Kaede's claim to lead once she has lost all three colleagues? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_KAEDE_MONOGRAPH.md#evidence-and-review) |
 | [Inoue Rasupetsia](characters/ITEM_RASUPETSIA_MONOGRAPH.md) | [Q01](#q01--person-decisions-at-v01) | Where does the appetite for making things meet a limit set by somebody else? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_RASUPETSIA_MONOGRAPH.md#evidence-and-review) |
@@ -975,3 +975,23 @@ In the V03 accounts of [a warning](characters/ITEM_TAKITSUBO_MONOGRAPH.md#what-a
 ### How the names are read
 
 The full names in the readings at [the factory](characters/ITEM_EXECUTIVE_MONOGRAPH.md#the-privileges-of-a-client), [the cinema](characters/ITEM_KINUHATA_MONOGRAPH.md) and in the accounts of [the table in Yokohama](characters/ITEM_MUJINAYAMA_MONOGRAPH.md#the-cost-of-a-roof) and [Sakuya’s escape](characters/ITEM_MUJINAYAMA_MONOGRAPH.md#a-man-at-the-bottom-of-the-ladder) use the readings given at the first introductions. See V01/02.132 for 絹旗最愛 (きぬはたさいあい, Kinuhata Saiai) and V01/02.21 for 滝壺理后 (たきつぼりこう, Takitsubo Rikō). A local occurrence of a family name need not repeat the entire name or give its pronunciation (V01/05.611–618, V01/07.78–87, V04/05.148–161, V04/06.156–164).
+
+## When the shield can answer
+
+**2026-12-28.** Three separate authors, three separate critics of the Japanese and a fresh reader for each [standalone exercise](#portrait-decisions-at-v07). Each author and critic recorded an initial examination of the Japanese before taking up the earlier readings or the arguments to be tested. The briefs identified known points of dispute. After those first observations the earlier portraits, readings, decisions and relevant parts of the specialist studies were available for comparison, through `29aef40a130ac1d2f0ec76fbfe30b929101f6967` for the first draft on Mugino and `918dcf5e741f6843962a0e98c8f65006ecfff5aa` for the other two authors and the three critics. The principal checked disputed evidence, revised the portraits and brought the revisions back for source review. The last three acceptances complete the sixty-three provisional portraits through V07. The four earlier portraits remain at V03.
+
+- **Mugino Shizuri**
+
+  There is a man she once held by the collar, a traitor she couldn't kill. When nobody from ITEM seems likely to answer her questions she picks up the phone and calls him. She needs to know how to find a traitor. It takes the reader two hearings to get the force of Mujinayama's answer. On the phone he warns that the very act of suspecting a friend amounts to a small betrayal. Only in the recollection in the bedroom does the reader hear what repetition can do to the guilty conscience. Waiting for someone to make a final choice of sides could mean acting too late (V04/06.1053–1093, V04/11.71–76, V06/08.179–202, V06/08.299–345, V06/08.900–916, V06/09.85–112).
+
+- **Kinuhata Saiai**
+
+  In the car at midnight Kinuhata answers a question about her freedom. The alternative to taking up with these girls is barely thinkable. That doesn't mean she wants to compete with Hanano. If they'll feed her and keep her, she'll do odd jobs. The doctor who can prolong her hospital stay gives her at least one genuine choice about going back. Nobody from ITEM needs to hear the answer. She wants to go back to the others. The very danger the doctor offers to spare her for a while is an argument for their needing a shield (V01/02.189–207, V01/05.267–276, V06/09.29–44, V06/09.51–52).
+
+- **Frenda Seiverun**
+
+  Frenda gives Mugino two names. Which girl should they wake? The shield, says Mugino. 「道が分かれた」 (their paths diverged). The words return, emphatic again, when Hanano stumbles over a word and gets the odd jobs. This time Frenda has a test to propose. Let Mugino decide on the evidence of the next job. In October she has a hand in quite a different test. She helps direct Mugino to the place where a transfusion kit might be found. The prose immediately says where the trouble lies. The plan requires Mugino to fail to save Kinuhata. For Takitsubo, the first object of the plan is Kinuhata's survival (V01/02.129–137, V01/05.256–276, V06/06.308–321, V06/08.661–672, V06/08.798–805).
+
+**What the risk proves.** Frenda and Takitsubo warn Kinuhata how a desire for safety might give her away. In Frenda's judgment it takes a willingness to die to fool Mugino. Mugino will give Kinuhata credit for risking her life to tell the truth. How could the danger itself tell Mugino which was which? Even while trying to deceive her leader, Kinuhata means it when she asks Mugino to leave her. She wants Mugino to live. When Kinuhata asks again she has volunteered what could cost her the protection she needs. Even after that declaration she believes she was right to save Sudori. Back in the hotel Frenda has to ask Takitsubo where that leaves the two of them. Of the three, Kinuhata alone has had a verdict from Mugino (V06/08.604–625, V06/08.723–762, V06/08.803–805, V06/08.864–883, V06/08.900–923, V06/09.64–81).
+
+**Reconstruction.** For Mugino distinguish deciding who counts as a traitor from being able to act on the judgment. For Kinuhata look for a chance to take a risk for someone outside the group, including any cost to the people who gave her work. For Frenda ask when she has time to make a case to the person most likely to misunderstand her. In each case vary who can hear the answer.
