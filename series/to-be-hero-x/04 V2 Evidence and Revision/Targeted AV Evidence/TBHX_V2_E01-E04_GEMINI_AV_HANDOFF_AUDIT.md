@@ -5,8 +5,8 @@ generation: V2
 status: canonical
 scope: E01–E04 Gemini handoff acceptance and post-freeze reconciliation
 source_boundary: Original intake, written checks and sampled pictures in the original matrix. FM1–3 add native E03 frames, local DB checks, and E11 and E21 sampled moving image with original-speed Mandarin WEB audio. LL1–11 extend the E01–04 record with original-speed Mandarin WEB audition, timed picture samples, native presentations, captions, signal and credit checks.
-revision: AV-2026-12-21C
-last_updated: 2026-12-21
+revision: AV-2026-12-28I
+last_updated: 2026-12-28
 created: 2026-10-25
 do_not_use_as_current_authority: false
 supersedes: []
@@ -14,6 +14,8 @@ superseded_by: []
 ---
 
 # E01–E04 Gemini handoff audit
+
+> **Current reading · AV-2026-12-28I.** See [E23 U6, U38–39](TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md). Distinguish the two campaigns in LL1. The return reaches the pitch for housing on the building. Lin claims authorship of the airship film. E23 W1482.458–1485.875, a small caped figure on the rim as well as the image on the building. Allow an unmeasured interval after the refusal. For the change of arms, waterline and blue hand at the other end of this arc see E24 Z80–81. For a second version of the opening song see Z123–124.
 
 > **Current amendment.** See FM1–3 for the date of the rescue, contradictory districts, the two printed titles, the company announcements and the E21 name. Keep the original matrix for the October pass.
 
