@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.18"
+version: "2.19"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "518b5bdf024595cec21a83735ea4f4f4341b2604"
+basis_commit: "e875ee6a08582f1d0094badee5bb03df18dadeaa"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -104,6 +104,19 @@ Read [A walk home](readings/ITEM_V07.md#a-walk-home) with [the correction about 
 See [the four decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#four-specialist-decisions-at-v07) and the evidence and review section of each study. Read the ordinary life study with [the correction about the two shop workers](ITEM_MISSION_AND_PAGE_LEDGER.md#the-two-workers-in-the-car). The earlier essay on voice keeps its V03 horizon.
 
 For the account of assignments see [the casino and the roof](ITEM_MISSION_AND_PAGE_LEDGER.md#the-casino-and-the-roof) on the fates of Kawazakana and Kubota, Erina’s escape and the unnamed organizer of Private Gambling.
+
+### Institutions and relationships through V07
+
+| Study | Question and evidence |
+| --- | --- |
+| [The price of somebody else’s life](synthesis/ITEM_ECONOMY.md) | What is an employer buying when the reward is time, a hearing or a reason to live? |
+| [What the four can decide](synthesis/ITEM_TEAM.md) | The work of disagreeing with a friend. When can an objection change a decision and still leave someone responsible for it? |
+| [What can Frenda ask of Fremea?](synthesis/ITEM_SISTERS.md) | Two questions from a child, an errand and the future her sister can offer her. |
+| [Whose side is Mujinayama on?](synthesis/ITEM_HOUSEHOLD.md) | The same promise seen by two generations of heirs and a man who trusts his servant more than himself. |
+
+See [the six pairs within ITEM](ITEM_MISSION_AND_PAGE_LEDGER.md#the-six-pairs) for passages in both directions and [the decisions on these four studies](ITEM_MISSION_AND_PAGE_LEDGER.md#relationship-decisions-at-v07) for review, limits and links to the evidence.
+
+### Individual portraits
 
 **Portraits through V07.** The [portrait directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) links 28 of the 63 qualified subjects to accepted provisional monographs and individual checks. Start with a question there or with [the decisions on the portraits](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07). The four V03 portraits below remain available at the earlier boundary.
 

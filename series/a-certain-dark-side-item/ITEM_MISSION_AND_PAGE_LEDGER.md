@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.20"
+version: "2.21"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "518b5bdf024595cec21a83735ea4f4f4341b2604"
+basis_commit: "e875ee6a08582f1d0094badee5bb03df18dadeaa"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -814,3 +814,32 @@ For fidelity, the principal compares the answers and the full essay with primary
 - **V06 · withdraw an identification.** The masculine references to the organizer of Private Gambling in *The business of a traitor* went beyond both the Japanese and Q06. Mugino calls the organizer by the business. The language of the interrupted plea, Kinuhata’s memory of the death and the distinction between this particular organizer and the next in line settle neither sex nor personal name. Follow [the portrait](characters/ITEM_GAMBLER_MONOGRAPH.md) on both. Mugino proposes to pursue payment from a successor. No transaction is shown (V06/04.181–203, V06/04.211–232, V06/08.90–95).
 
 **§15.6 and dependencies.** The portrait work and the inquiry into the uses of money prompted a return to the Japanese. The independent critic of the study supported both changes, called for greater precision about the corridor, Erina and the two successive decisions that expose others to fire and checked the revision a second time. Adopt those distinctions here and in the comparison with the employees of Nabeyaki. Keep the distinction between Shizuri’s proposal to obtain a fee and the family head’s refusal of an advantage. The principal accepts version 1.1 provisionally on these terms. Use these readings for work on who counts as a bystander and who can commission a killing (KNOWLEDGE_BOUNDARY_REQUIRED, INCORRECT_IDENTITY_OR_ATTRIBUTION, SOURCE_REQUIRED_ANONYMITY, JUSTIFIED_ROLE_REFERENCE, V05/02.97–107, V06/04.224–231, V07/07.81–101).
+
+## Relationship decisions at V07
+
+**2026-12-28 · institutions, the four, the sisters and the household.** The [second and third responsibilities](ITEM_SYNTHESIS_ARCHITECTURE.md#what-depends-on-what) take up the costs of decisions and changes in who may make them. The four essays are accepted provisionally on the seven closed readings at `68d57894b5e927343a6d857333d4106c53174cd4`. The analytical controls through Q07a are at `3f6f647019db2ad691c1c72ef8c3fc485e74cd6b`. Each study has its own limits and conditions for return. As elsewhere the supplement is fiction. The separate invitation at the end of V07 does not establish who goes to the wall or what happens there.
+
+Four separate specialists recorded their diagnostic readings of the Japanese before seeing other arguments. The briefs included topics and some disputed cases. The sisters and household studies subsequently developed earlier work and objections through V05. The team and institutional specialists had access to the four previously accepted studies at `b88ad2b94b24174685ff5afd59c27a15efd414d6`. The principal retained the earlier decisions and rechecked the dependencies affected by [the two workers](#the-two-workers-in-the-car), [the reprieve](#fox-and-the-second-shot), [the mistaken address](#hanano-and-the-empty-train) and [the casino and the roof](#the-casino-and-the-roof). Keep the different moments at which the reader, the person speaking and a witness can know an answer.
+
+For each essay another independent critic framed objections from Japanese passages before seeing the proposed reading, then read the whole argument, checked material claims and returned to the revisions. These are retrospective, selective tests against the same witnesses, including direct inspection of illustrations for claims about the pictures. The dated readings account for full primary coverage. The principal examined the disputed cases, made the revisions and adjudicated each return. Local OpenAI Codex contexts, GPT-6 family per runtime description, serving builds and individual effort unobserved. No inference from a reconstruction trial.
+
+### The six pairs
+
+Start with the linked passages in the team study. In each case both people can affect the choices available to the other. The changes need not be permanent.
+
+| Pair | What changes between the two |
+| --- | --- |
+| Mugino and Takitsubo | [The loan at gunpoint](synthesis/ITEM_TEAM.md#two-ways-of-holding-on) lets Takitsubo act for strangers. Later Mugino asks whether there is any chance of saving Kinuhata. [The figures on Takitsubo’s phone are false](synthesis/ITEM_TEAM.md#the-shield-chooses-the-hostage). A spoken “maybe” is enough to bring Mugino out of cover (V02/08.187–210, V06/08.604–628, V06/08.648–660, V06/08.774–820). |
+| Mugino and Frenda | Mugino’s grief brings [a promise from Frenda](synthesis/ITEM_TEAM.md#two-ways-of-holding-on). The promise cannot keep Mugino from [hunting her](synthesis/ITEM_TEAM.md#can-three-save-the-fourth). In answer to Hanano, Frenda [refuses to betray her companions](synthesis/ITEM_TEAM.md#the-person-who-calls-back) (V02/13.125–147, V02/14.4, V04/03.8–47, V07/08.139–160). |
+| Mugino and Kinuhata | [An appointment](synthesis/ITEM_TEAM.md#the-fifth-member) gives Mugino a shield. Kinuhata [catches Mugino’s wrist just before she can fire](synthesis/ITEM_TEAM.md#the-choice-of-a-hostage). In hospital she can [claim the job herself](synthesis/ITEM_TEAM.md#the-shield-chooses-the-hostage) (V01/02.127–135, V03/08.791–802, V06/08.904–921, V06/09.30–43). |
+| Takitsubo and Frenda | Watching a funeral, Frenda asks Takitsubo [how far she should go to survive](synthesis/ITEM_TEAM.md#what-an-enemy-can-buy). Later [Takitsubo forces a confidence on her](synthesis/ITEM_TEAM.md#being-let-in-on-a-secret) and Frenda questions the plan it serves. Takitsubo can also [keep a day free](synthesis/ITEM_TEAM.md#wearing-frendas-clothes) for her (V01/11.6–31, V06/06.267–321, V07/08.30–33, V07/10.57–82). |
+| Takitsubo and Kinuhata | Kinuhata gets an objection from [the person she is to guard](synthesis/ITEM_TEAM.md#the-choice-of-a-hostage). Kinuhata’s own [objection to simply freeing Sudori](synthesis/ITEM_TEAM.md#being-let-in-on-a-secret) lets Takitsubo propose a much greater risk for the two of them (V03/06.778–805, V06/02.133–178). |
+| Frenda and Kinuhata | [Each has pulled the other to safety](synthesis/ITEM_TEAM.md#can-three-save-the-fourth). Kinuhata’s idea of going first is an early point of contention. [Frenda dresses the wound](synthesis/ITEM_TEAM.md#wearing-frendas-clothes) and Kinuhata goes on to dress as Frenda (V01/08.450–461, V03/04.481–483, V04/08.620–648, V07/04.311–336, V07/06.367–391). |
+
+The last call offers much less evidence of cooperation. Hanano addresses someone as Takitsubo. The reader cannot hear the other person. It remains unclear whether the four had any common purpose in placing the call (V07/12.49–55). A different identification or evidence of advance agreement would require another comparison of the four, the two sisters and the household.
+
+### Four separate judgments
+
+Read the objections about the price of service beside the studies of actual relationships. A worker’s refusal, a younger sister’s response and a retainer’s pledge offer three ways of testing a superior’s story about what someone else wanted. The [portrait directory](#portrait-directory-at-v07) records the separate obligation to examine each qualified individual. Reconsider further relationships and any conflict between these arguments and the portraits at convergence.
+
+[Dark Side institutions and moral economy](synthesis/ITEM_ECONOMY.md#evidence-and-review) · [Collective agency and the six pairs in ITEM](synthesis/ITEM_TEAM.md#evidence-and-review) · [Frenda and Fremea Seiverun](synthesis/ITEM_SISTERS.md#evidence-and-review) · [Affection, service and succession in the Mugino household](synthesis/ITEM_HOUSEHOLD.md#evidence-and-review)
