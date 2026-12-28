@@ -1274,7 +1274,7 @@ The [AV-2026-12-28I receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E
 Do not smooth over:
 
 - exact Trust/Fear equations, thresholds, persistence, and conversion laws;
-- extent of the Downfall, historical E-Soul continuity, calendar conventions, the 34/37-year difference, the printed concert dates and the exact date within Year 41 of the twenty-first tournament,
+- extent of the Downfall, historical E-Soul continuity, calendar conventions, the 34/37-year difference, the printed concert dates and the exact date, including the Union year, of the twenty-first tournament,
 - literal versus structural Zero persistence;
 - exact relationship between X and ordinary Trust/Fear mechanics;
 - exact coin mechanism and literal time-manipulation status;

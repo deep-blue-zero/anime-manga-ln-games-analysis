@@ -700,7 +700,7 @@ These events contain temporal gaps. The sequence is diegetic epilogue and politi
 
 ### 12.3 Season-synthesis credits
 
-Episode 24 overlays production credits, hero-introduction machinery, causal montage, tournament convergence, and the final labor-boundary joke. The credits do analytical work: actual production labor becomes visible while the fiction speaks about hero production and clocking out.
+Episode 24 overlays production credits on the end of X's remark about pieces and on the hero introductions at the tournament convergence (W1246.208–1313.708). The final labor-boundary joke follows after the overlay has gone (Z93, Z114). The credits do analytical work: actual production labor becomes visible while the fiction speaks about hero production, shortly before X speaks of clocking out.
 
 Treat this as metafiction-adjacent rhyme, not proof that characters perceive the staff credits.
 
@@ -747,7 +747,7 @@ The strongest current evidence supports:
 - shared planar-state combat;
 - movement across horizontal and vertical surfaces;
 - X's participation inside the state he creates;
-- multi-target, multi-state combat while in civilian presentation;
+- a capture in civilian dress and multi-target combat across a change of presentation (Z9, Z12–15);
 - spatial transposition;
 - large ordinary object instantiation or transposition;
 - shared didactic history-space;
