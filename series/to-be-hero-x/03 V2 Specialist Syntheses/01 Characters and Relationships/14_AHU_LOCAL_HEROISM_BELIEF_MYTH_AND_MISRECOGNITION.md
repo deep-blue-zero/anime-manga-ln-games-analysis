@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 14
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E23-E24 with E23 targeted motion evidence and E24 full motion audit; E21-E22 used only for causal context around Original Nice, Smile, and X, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in E23 U1–40, E24 Z1–125.
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E23-E24 with E23 targeted motion evidence and E24 full motion audit; E21-E22 used only for causal context around Original Nice, Smile, and X, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in E23 U1–41, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH13
@@ -115,12 +115,14 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: PORTRAITS-2026-12-28M
 ---
 
 # A-Hu: Local Heroism, Belief, Myth, and Misrecognition
 
-> **Current reading · AV-2026-12-28I.** [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) supply the current return to the two episodes. Compare U7 and U31–33 for a father's post, a child's voice and a dog's decision, U34–37 and Z48 for two public stories and an explanation in private, Z8, Z17, Z32–33 and Z109–114 for what each party can know and ask of the other. Use §47 for local identifiers.
+> **Current reading · PORTRAITS-2026-12-28M.** Read §18 with [U41](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#u41--how-often-does-a-neighbour-have-to-ask) on repeated disagreement, an interrupted explanation and a warning that sticks. See [Xinya](TBHX_V2_XINYA_CHARACTER_MONOGRAPH.md) and [Granny Wang](TBHX_V2_GRANNY_WANG_CHARACTER_MONOGRAPH.md) for where their accounts diverge. Keep the source qualifications below.
+
+> **Earlier revision · FORM-2026-12-28J.** [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) supply the current return to the two episodes. Compare U7 and U31–33 for a father's post, a child's voice and a dog's decision, U34–37 and Z48 for two public stories and an explanation in private, Z8, Z17, Z32–33 and Z109–114 for what each party can know and ask of the other. For the distinction between visibility and credit in §15 see U21–23 and U34–35. Use §47 for local identifiers.
 
 ## 0. Authority, scope, and reading rule
 
@@ -650,13 +652,13 @@ The episode does not make that claim universally true. X secretly helps.
 
 But the manner of his help confirms part of the diagnosis.
 
-The central apex hero is present only as an anonymous civilian. The neighborhood cannot formally request, coordinate, or hold him publicly accountable. His aid is benevolent contingency rather than accessible public service.
+The customer who comes for a drink has dark hair. A-Hu gets to see a man in white on the paving and on the shutter, already in X's public colors (§19, U21–23). The publicity for the rescue leaves X out (U34–35). The neighborhood has gained neither a way of calling him out on a job nor a way of holding him publicly to account for what he does on it.
 
 Original Nice is also present, but elite hero labor has been captured by the very corporate operation threatening the residents.
 
 Thus the neighborhood experiences two failures of centralized prestige:
 
-- the good apex hero helps privately and unpredictably;
+- X helps unpredictably and gets no public credit here,
 - the famous managed hero appears publicly on the wrong side.
 
 A-Hu's local hero project answers a real problem:
@@ -731,25 +733,13 @@ The hospital sequence confirms the last point. Xinya matters after the public ev
 
 ## 18. Treeman Group and Nice: predatory myth borrows another person's Trust
 
-Granny Wang tells a story about the power of a name (U12). People approaching the neighbours one by one invoke Treeman and a famous hero. Quite a few residents sign early and hand over deeds. She would have liked to sign too. What holds her back is the contract. She can't read the terms.
+Granny Wang says she would have liked to sign. Quite a few neighbours have signed early and handed over deeds. What holds her back is that she can’t understand what the contract says. At that point a fist comes down across her explanation. Xinya means to defend her, yet she too is in danger of deciding before the old woman can finish speaking (U12, [U41](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#u41--how-often-does-a-neighbour-have-to-ask) W600.708).
 
-The name of the hero never passes her lips. The campaign for homes, the voice on the phone, the insistence on recovering documents and Shang De's anger about the land all point to Nice (U6, U27–28, U37). The people making the offer can borrow a hero's credibility even when the residents have little reason to trust them. Any binding force of the guarantee and the fate of the land remain to be established.
+The new visitors are said to come from Treeman, with a famous hero standing guarantee. Granny Wang gives no name for the guarantor. The campaign for homes, the voice on the phone, the insistence on recovering documents and Shang De's anger about the land all point to Nice (U6, U27–28, U37). The people making the offer can borrow a hero's credibility even when the residents have little reason to trust them. Any binding force of the guarantee and the fate of the land remain to be established.
 
-Granny Wang says others signed and handed over deeds. She wanted to sign but could not understand the contract (U12). A-Hu recognizes Original Nice's voice. The matching recorded line at the phone and in the alley makes the recognition unusually checkable (U27). The earlier condition about `人命` (human life) gives a dog scant protection. Now Nice apologizes, insists on the mission and steps aside after an axe has already come down. `赶紧结束吧` (finish it quickly) leaves both girl and dog exposed to lethal force. The object is missing. Keep that responsibility even on a reading short of an order to kill (U28). The rolls in the struggle need individual identification.
+A-Hu recognizes Original Nice's voice. The matching recorded line at the phone and in the alley makes the recognition unusually checkable (U27). The earlier condition about `人命` (human life) gives a dog scant protection. Now Nice apologizes, insists on the mission and steps aside after an axe has already come down. `赶紧结束吧` (finish it quickly) leaves both girl and dog exposed to lethal force. The object is missing. Keep that responsibility even on a reading short of an order to kill (U28). The rolls in the struggle need individual identification.
 
-The moral contrast is therefore not simply:
-
-`Xinya lies` versus `Treeman tells lies`.
-
-It is:
-
-`Xinya's story seeks to create local protective capacity and remains exposed to the subject/community`
-
-versus
-
-`Treeman's story uses an already trusted hero-image to lower vulnerable people's epistemic defenses and get signatures and deeds`.
-
-> **Predatory myth monopolizes interpretation in order to make refusal harder.**
+Return to the old woman’s `又`, “again,” when she thinks Xinya has angered the gang (W537). She expects trouble even from her champion. Yet she can call the girl over in a hurry and, when Xinya runs off again, follow her to the door with a warning. Xinya repeats the old woman’s words when she sees the men (W559–562, W617–634). She can still be reached. A famous name offered as security for an agreement she has trouble understanding gives the neighbour very little chance to talk back. The guarantee works before the guarantor has to appear.
 
 ---
 

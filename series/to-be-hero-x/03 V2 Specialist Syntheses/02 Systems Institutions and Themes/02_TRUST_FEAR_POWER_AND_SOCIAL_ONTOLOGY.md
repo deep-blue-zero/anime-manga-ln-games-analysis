@@ -156,12 +156,12 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: FORM-2026-12-28J
 ---
 
 # Trust, Fear, Power, and Social Ontology
 
-> **Current reading · AV-2026-12-28I.** Use [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for the limits on a hiring rule, a counter, two exposures, an altered record and a count of gestures.
+> **Current reading · FORM-2026-12-28J.** Use [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for the limits on a hiring rule, a counter, two exposures, an altered record and a count of gestures. For the victims in §43 see Z60.
 
 ## 0. Authority, scope, and reading rule
 
@@ -1143,7 +1143,7 @@ His private role plurality supplies an ethical practice—ordinary work, friends
 
 Zero is the strongest source-grounded case of Trust concentration.
 
-The first hero accumulates effectively limitless Trust. Support becomes `信徒`—believer or adherent language. The bearer becomes godlike. Personal justice becomes the governing law of the world. Dissenters are killed. Mass Fear later reverses the public relation.
+The first hero accumulates effectively limitless Trust. Support becomes `信徒`—believer or adherent language. The bearer becomes godlike. Personal justice becomes the governing law of the world. In X's account Zero kills one hero who defies his will, then more and more heroes. What the others did remains open (E24 Z60 W960.125–968.583). Mass Fear later reverses the public relation.
 
 This is more than an extremely high stat.
 
