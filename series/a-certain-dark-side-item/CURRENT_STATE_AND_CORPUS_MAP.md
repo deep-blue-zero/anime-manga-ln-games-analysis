@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.13"
+version: "2.14"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "a21c5324ea3a6bc7bb9d22da71b5d7864f7ee139"
+basis_commit: "6d6bb3860b8a39703e821291f92a23766d7c41a6"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -85,6 +85,8 @@ Each linked reading owns its entry freeze, source verification, synopsis, contri
 | [V06](readings/ITEM_V06.md) | 2026-12-27. Includes the scene after the afterword. The carrier of a given message, the broker’s fate and the two seniors’ standing remain open. Fifty-two first portraits pending and four due for revision. Next freeze V07. |
 | [V07](readings/ITEM_V07.md) | 2026-12-27. Includes the scene after the afterword and a separate coda whose prospective action remains open. Keep the return call, the head’s independent action and the outcome at the wall unresolved. Fifty-six first portraits and four successors due at this boundary. No next source unit. |
 
+Read [A walk home](readings/ITEM_V07.md#a-walk-home) with [the correction about the empty train](ITEM_MISSION_AND_PAGE_LEDGER.md#hanano-and-the-empty-train). The searchers were mistaken about Hanano’s whereabouts.
+
 ## Provisional studies
 
 **Terminal studies.** The [scope and division of work](ITEM_SYNTHESIS_ARCHITECTURE.md#responsibilities-after-the-seven-readings), [completion audit and claims](ITEM_MISSION_AND_PAGE_LEDGER.md#after-the-seventh-reading) and [person directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) govern the provisional work at V07. The directory connects the sixty-three obligations to their original decisions and distinguishes the four completed V03 portraits from work due through V07. The seven dated readings remain the starting point for the Japanese evidence.
@@ -99,6 +101,8 @@ Each linked reading owns its entry freeze, source verification, synopsis, contri
 | [Who gets a next time?](synthesis/ITEM_ORDINARY.md) | Meals, gifts, games and invitations. Who has the time to lose an evening or to change a plan? |
 
 See [the four decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#four-specialist-decisions-at-v07) and the evidence and review section of each study. Read the ordinary life study with [the correction about the two shop workers](ITEM_MISSION_AND_PAGE_LEDGER.md#the-two-workers-in-the-car). The earlier essay on voice keeps its V03 horizon.
+
+**Portraits through V07.** The [portrait directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) links 7 of the 63 qualified subjects to accepted provisional monographs and individual checks. Start with a question there or with [the decisions on the portraits](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07). The four V03 portraits below remain available at the earlier boundary.
 
 ### The V03 checkpoint
 

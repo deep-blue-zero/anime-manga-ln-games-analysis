@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.16"
+version: "2.17"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "a21c5324ea3a6bc7bb9d22da71b5d7864f7ee139"
+basis_commit: "6d6bb3860b8a39703e821291f92a23766d7c41a6"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -660,13 +660,13 @@ Sixty-three qualified subjects after the terminal review. Fifty-nine first portr
 | A, temporarily Suzunaka | [Q05](#q05--person-decisions-at-v05) | How does A justify her claim on Takitsubo, whom she calls D? | QUALIFIED_PENDING |
 | B, temporary aliases including the discarded Yamakawa | [Q05](#q05--person-decisions-at-v05) | How does the invitation to distrust one’s senses work when she too is surprised? | QUALIFIED_PENDING |
 | C, temporarily Okano | [Q05](#q05--person-decisions-at-v05) | How far does C anticipate what Frenda wants to know? | QUALIFIED_PENDING |
-| Sudori Sayu | [Q06](#q06--person-decisions-at-v06) | What will she risk for her parents even while trying to keep strangers safe? | QUALIFIED_PENDING |
-| Kamigi Ryōichi | [Q06](#q06--person-decisions-at-v06) | What makes a refusal of formal office compatible with an appeal to personal influence? | QUALIFIED_PENDING |
-| Norushitoro Shaterunī, the Information Broker | [Q06](#q06--person-decisions-at-v06) | Who has to hear that she knows the answer? | QUALIFIED_PENDING |
-| Private Gambling, the organizer | [Q06](#q06--person-decisions-at-v06) | What does the admission to taking the bomb add to Mugino's accusation? | QUALIFIED_PENDING |
-| The esthetician | [Q06](#q06--person-decisions-at-v06) | Which demand can still surprise a collector of anatomical models? | QUALIFIED_PENDING |
-| The temporary occupant of the Voice's chair | [Q06](#q06--person-decisions-at-v06) | How much of the challenge to a superior belongs to the person speaking? | QUALIFIED_PENDING |
-| The Board chairman | [Q06](#q06--person-decisions-at-v06) | What changes with the audience if the two distant voices are the same person's? | QUALIFIED_PENDING |
+| [Sudori Sayu](characters/ITEM_SUDORI_MONOGRAPH.md) | [Q06](#q06--person-decisions-at-v06) | What will she risk for her parents even while trying to keep strangers safe? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_SUDORI_MONOGRAPH.md#evidence-and-review) |
+| [Kamigi Ryōichi](characters/ITEM_KAMIGI_MONOGRAPH.md) | [Q06](#q06--person-decisions-at-v06) | What makes a refusal of formal office compatible with an appeal to personal influence? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_KAMIGI_MONOGRAPH.md#evidence-and-review) |
+| [Norushitoro Shaterunī, the Information Broker](characters/ITEM_BROKER_MONOGRAPH.md) | [Q06](#q06--person-decisions-at-v06) | Who has to hear that she knows the answer? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_BROKER_MONOGRAPH.md#evidence-and-review) |
+| [Private Gambling, the organizer](characters/ITEM_GAMBLER_MONOGRAPH.md) | [Q06](#q06--person-decisions-at-v06) | What does the admission to taking the bomb add to Mugino's accusation? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_GAMBLER_MONOGRAPH.md#evidence-and-review) |
+| [The esthetician](characters/ITEM_ESTHETICIAN_MONOGRAPH.md) | [Q06](#q06--person-decisions-at-v06) | Which demand can still surprise a collector of anatomical models? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_ESTHETICIAN_MONOGRAPH.md#evidence-and-review) |
+| [The temporary occupant of the Voice's chair](characters/ITEM_INCUMBENT_MONOGRAPH.md) | [Q06](#q06--person-decisions-at-v06) | How much of the challenge to a superior belongs to the person speaking? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_INCUMBENT_MONOGRAPH.md#evidence-and-review) |
+| [The Board chairman](characters/ITEM_CHAIR_MONOGRAPH.md) | [Q06](#q06--person-decisions-at-v06) | What changes with the audience if the two distant voices are the same person's? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_CHAIR_MONOGRAPH.md#evidence-and-review) |
 | Yumiya Rakko | [Q07](#q07--person-decisions-at-v07) | What is the difference between staying out of sight and failing to be noticed? | QUALIFIED_PENDING |
 | Morning Call | [Q07](#q07--person-decisions-at-v07) | How does Morning Call respond to the gap between her ideal of Frenda and Frenda herself? | QUALIFIED_PENDING |
 | Rafaeri Ozurendo | [Q07](#q07--person-decisions-at-v07) | Whose dependents trouble his account of a fitting cost? | QUALIFIED_PENDING |
@@ -728,3 +728,34 @@ Neither a positive reassignment to Kinuhata nor a claim of impossibility is warr
 **Decision on the correction and §15.6.** An independent reader challenged the attribution in a proposed portrait of Yanagisako Aomi. The principal traced the problem to the two published treatments and the critic checked both. On return to the Japanese, the principal and critic agree to favor Mugino for the recollection, preserve the attribution of the reprieve and qualify what she heard. Even the earlier group call does not supply a demonstrated route of transmission. The same dead classmate can come to mind when Mugino fights on and when she stops. The later suggestion of a legacy comes between the sixth rank’s remarks, outside the quotation marks (V03/08.457–470, V03/08.729–748, V03/08.793–802, V03/12.125–134).
 
 The editorial return covered the opening exchange, the laser, the attribution of the next shot and the failure to fire, the later conversation and the closing argument about a second warning. Cite the earlier threat. Describe the answer to the shout without presuming what pleased Mugino. Name the two groups, the dead officer and the owner of the wrist. Keep the operational name Inoue Fox, the sixth rank as a designation and the subject of the Japanese verb open (JUSTIFIED_ROLE_REFERENCE, AMBIGUOUS_REFERENT, KNOWLEDGE_BOUNDARY_REQUIRED). Accept version 1.1 of the capability study provisionally on these terms. The three studies retain their original reviews of version 1.0. The additional checks on these corrections used separate retrospective readings under the same source boundary, including the images at V02/10.269 and V03/08.630. OpenAI Codex, GPT-6 by runtime description. Exact serving build and individual effort settings unobserved. The principal retains the decisions, final wording and responsibility for propagation.
+
+## Hanano and the empty train
+
+**2026-12-28 · V07 · substantive correction.** In [A walk home](readings/ITEM_V07.md#a-walk-home) at `68d57894b5e927343a6d857333d4106c53174cd4`, the phrase “the actual location of the hostage on the train” mistakes a conclusion of the searchers for the result of the search. Read instead “the train on which ITEM expected to find Hanano and the hideout where she was held, one floor below ITEM’s own apartment.”
+
+The case for the train is exceptionally strong on the page. Mugino has excluded four locations and can explain why the fifth would appeal to a captor. The narration even gives a passenger count. Then Takitsubo reports that no one is aboard. In the next scene Hanano, handcuffed, watches Waniguchi and Inoue Rasupetsia. Waniguchi tells her that her friends attacked the wrong place. Waniguchi could be lying. But the searchers emerge from the tunnel and race towards smoke in the distance. Kaede’s discovery of the wrecked room and her exit from the hideout establish the whereabouts of the prison independently (V01/08.440–449, V01/08.716–734, V01/08.738–750, V01/08.802–815, V01/09.19–32, V01/09.47–51, V01/11.37).
+
+There are three different questions about access. Kaede puts considerable faith in the protection of her school. In the later encounter Takitsubo gets close enough to surprise Yumiya inside the precinct. She says that on the earlier occasion she judged that a disturbance on her approach might endanger a hostage. The risk made sense. The searchers had been collecting information precisely to avoid alerting the captors. But neither a plan for entering the precinct then nor its probable success can be read off this later feat. Even success would leave the question of how to reach a captive held elsewhere (V01/08.261–276, V01/08.398, V01/08.440–444, V07/06.123–144).
+
+The independent Japanese review of Yumiya raised the objection. The principal accepts it after comparison with both scenes, the [V01 account](readings/ITEM_V01.md), [Takitsubo at V03](characters/ITEM_TAKITSUBO_MONOGRAPH.md), [T09](models/ITEM_TAKITSUBO_V03_EVIDENCE.md) and [the account of her power](synthesis/ITEM_CAPABILITY.md). Those four already distinguish the search from the outcome. Retain the original checkpoint with this erratum. Apply it to accounts of the pursuit, the use of a hostage and the limits of the search. On recheck the critic distinguished Waniguchi’s explicit claim from Inoue’s comment and the order of expectation and detection. Accept both qualifications (KNOWLEDGE_BOUNDARY_REQUIRED, UNNECESSARY_GENERICIZATION, V01/08.718–745). No new credit attaches to predictions.
+
+## Portrait decisions at V07
+
+Use the [directory](#portrait-directory-at-v07) for the question, initial obligation, completed essay and review of each person. All acceptances here are provisional within the seven closed Japanese novels. The primary reading basis is `68d57894b5e927343a6d857333d4106c53174cd4`. The [architecture](ITEM_SYNTHESIS_ARCHITECTURE.md#what-depends-on-what) and terminal qualifications through Q07a were established at `3f6f647019db2ad691c1c72ef8c3fc485e74cd6b`. Preserve earlier readings and their corrections at their own dates.
+
+**Two separate questions.** Can someone use this essay on its own? And is the account it gives defensible in the Japanese? A fresh reader received one revised essay, nine questions and a situation devised for that person. Readers followed no links and consulted no other portraits, primary text, prior answers or review section. Each table gives the substance of what a reading could recover, with places in the source supplied or checked by the principal. Lack of evidence can itself be the right answer. The eighth question asks where an analogy holds and where it breaks. It gives no predictive credit.
+
+For fidelity, the principal compares the answers and the full essay with primary evidence and a separate source review, including adverse cases and the returns to disputed passages. The reviews in the essays distinguish corrections from reservations. Read the judgments with the earlier person decisions for missing evidence and reconsider them on a changed attribution, new occasion for choice, material change to a witness or separately authorized continuation. No successful reading exercise establishes a model. No performance of a model counts as literary evidence. The retrospective work uses separate OpenAI Codex contexts described as based on GPT-6. Exact serving builds and reasoning settings were unobserved.
+
+### Seven decisions from Q06
+
+**2026-12-28.** Two detached authors and two independent critics of the Japanese text worked on the following sets, one author and one critic apiece. Each first examined diagnostic passages in Japanese. Assignments, names, scope and some examples in the governing materials were visible. Each author recorded an initial examination before using earlier arguments and developed the essays from the Japanese, the closed readings and relevant qualifications. The second author resumed from the preserved examination after an interruption. Each critic recorded separate questions before reading the assigned essays, checked all fourteen responsibilities, challenged the arguments and returned to the revisions. The principal adjudicated the challenges, revised the articles and checked names, locators and the effects of changes against the original text. All seven essays passed both questions above. Kamigi required a further clarification and a second isolated reading. The first reader’s uncertainty about who declared love remains recorded.
+
+- **Sudori Sayu · Kamigi Ryōichi · Private Gambling, the organizer · The esthetician**
+
+  From the bank to the company and from the interrupted plea to the unexpected result at the salon, the problem was often what one person could have known about another’s purpose. The source work distinguishes the explanation offered in public, the overheard or reported explanation and a guess about what more a speaker might have said (V06/02.97–104, V06/03.280–294, V06/04.196–205, V06/04.294–299).
+- **Norushitoro Shaterunī, the Information Broker · The temporary occupant of the Voice's chair · The Board chairman**
+
+  The second group turns on access to the other side of a conversation. Who is speaking? What answers can the listener receive? The claims about pictures were checked against the plates themselves. A good question can give a broker’s advantage away. A good answer can be the work of the subordinate who asked for it (V04/08.533–556, V06/07.6–21, V06/08.514–523, V06/08.932–953, V06/11.3–28, V06/11.65).
+
+**Reconstruction.** Carry the broker forward for a decision on a limited model. Her private scene with employees tests what carries across from her talk with enemies. Set the other six aside for now. Sudori’s decisions are tightly bound to a single crisis. Kamigi’s ordinary conduct is mostly filtered through publicity. For the organizer and the woman at the desk even a second secure conversation is missing. The esthetician gives a good account of taste with just one customer. The chairman’s ordinary baseline is unknown and the later voice unauthenticated. A different customer, employee, private witness or unguarded exchange might change those decisions. See each essay for more exact limits.
