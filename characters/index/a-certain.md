@@ -90,6 +90,7 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - `item-aihana-etsu-volumes`: LIGHT_NOVEL VOLUME 1, 3, 5, 7; continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
   - [`item-sixth-monograph` — The sixth Level 5: portrait of intervention, warnings, confrontations and revised judgment](../../series/a-certain-dark-side-item/characters/ITEM_SIXTH_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v07-name` — The sixth gives a name and is silenced in the exchange with Hanano](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-name-the-speaker-would-rather-not-use)
   - [`item-v07-two-ways` — Aihana's account of the killing not prevented and of Hanano's impossible knowledge](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#two-ways-to-know-too-much)
 
 <a id="ainame-caroline"></a>
@@ -543,6 +544,9 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-household-flowers` — The grandfather's flower order, his killing in person and the question of who killed the driver](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#judgment-with-flowers) — **active provisional authority**
   - [`item-household-teacher` — The grandfather's arrest gambit with Sobasaka, the call to the chairman and his household](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#the-man-who-taught-the-teacher) — **active provisional authority**
   - [`item-ordinary-shinjuku` — The head with a boy in Shinjuku and what he holds ordinary lives to be worth](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#an-appointment-in-shinjuku) — **active provisional authority**
+  - [`item-v04-arrest` — The head, the maid beside him and the arrest used to stop the attack](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#the-arrest-that-can-stop-an-attack)
+  - [`item-v07-request-to-be-shot` — The head's wish to be shot and Kagyū's objection, with her count of the dead](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-request-to-be-shot)
+  - [`item-v07-shopping` — The head's shopping expedition, his company and his question after the shot](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-shopping-expedition)
 
 <a id="ibotanokikoji-kaede"></a>
 
@@ -725,6 +729,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Reviewed current evidence:
   - [`item-household-teacher` — The maid beside the head: afternoon tea, the telephone handover and an added purpose for a killing](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#the-man-who-taught-the-teacher) — **active provisional authority**
   - [`item-kagyu-monograph` — Kagyū: portrait of her reports, her restraint of the head, bodyguard work and license with her employer](../../series/a-certain-dark-side-item/characters/ITEM_KAGYU_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v04-arrest` — The head, the maid beside him and the arrest used to stop the attack](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#the-arrest-that-can-stop-an-attack)
+  - [`item-v07-request-to-be-shot` — The head's wish to be shot and Kagyū's objection, with her count of the dead](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-request-to-be-shot)
 
 <a id="kamigi-ryoichi"></a>
 
