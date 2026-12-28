@@ -3,17 +3,17 @@ title: "Agents of the Four Seasons — Source register"
 artifact_id: AFS_SOURCE_REGISTER
 artifact_type: source_register
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: AFS-INITIAL
-authority_scope: "Metadata provenance, witness roles and activation boundaries only"
-source_boundary: "Japanese Dengeki Bunko Spring, Summer and Autumn pairs plus two Archer books, metadata only; no admitted narrative"
+authority_scope: "Metadata provenance, verified witness identity, admission sequence and activation boundaries only"
+source_boundary: "Eight verified Japanese Dengeki Bunko witnesses; narrative admitted through AFS-JP-SPR1-W01"
 canonical_home: series/agents-of-the-four-seasons/AFS_SOURCE_REGISTER.md
 created: 2026-11-15
-last_updated: 2026-11-15
+last_updated: 2026-12-28
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 ---
@@ -39,13 +39,48 @@ On 2026-11-15 the exact live Drive folder ancestry and Main Series file identifi
 
 Rows show publisher release grouping (upper before lower where released together), not the order of the live listing, the approved admission sequence or the story chronology. Reported image counts do not establish plate type, legibility, coverage or narrative status.
 
-All entries are available by metadata only: actual source-byte verification, narrative or image inspection and source admission are **pending/none**. A slot is a stable candidate label, not a witness lock or authorization. Availability and folder order do not set the terminal boundary or prove publication completeness.
+At bootstrap on 2026-11-15 all entries were available by metadata only; [run activation verification](#run-activation-verification) records the later byte checks and the authorized sequence. Bootstrap state: actual source-byte verification, narrative or image inspection and source admission are **pending/none**. A slot is a stable candidate label, not a witness lock or authorization. Availability and folder order do not set the terminal boundary or prove publication completeness.
 
 ## First-start source and locator gate
 
 Reconfirm the selected Japanese EPUB edition, exact digest and component map, and record its named part, verified private spine locator and required lanes. Review the candidate release grouping above for a proposed admission sequence, settle Dance and Archer scope explicitly in the run, and withhold spoiler-bearing introductions, marketing recaps, previews, bonuses and color plates outside the authorized exposure horizon. Verify the readable Japanese text and ruby/section retrieval route against a bounded test segment, and confirm actual still-image capability for any included art. Some prose may present in-world documents or narrational myths: technical admission of a section is not a decision that its narrator is reliable.
 
-Record the exact planned scope, verified transport/processing/inspection, and independently recoverable private binding from slot to immutable file digest and extraction/render version. If bytes change, use a new witness revision. Confirm permitted witness access and required inspection capability in each assigned context. A required gap, changed hash, unresolved edition/layout question, or failed inspection capability blocks the affected unit; never fill a gap from an adaptation, preview, summary or translation. The still-closed entrypoint defines the separate first-start run and role-configuration gates.
+Record the exact planned scope, verified transport/processing/inspection, and independently recoverable private binding from slot to immutable file digest and extraction/render version. If bytes change, use a new witness revision. Confirm permitted witness access and required inspection capability in each assigned context. A required gap, changed hash, unresolved edition/layout question, or failed inspection capability blocks the affected unit; never fill a gap from an adaptation, preview, summary or translation. The [entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) defines the separate run and role-configuration gates.
+
+## Run activation verification
+
+On 2026-12-28 the principal hashed all eight owner-supplied Japanese EPUBs. Every byte size matches the slot table above. Each package passed a fresh ZIP integrity test, parsed in spine order, and declares Japanese language, KADOKAWA as publisher and the title recorded for its slot. No unexpected book was present. These are new hashes of the supplied files. They are not a comparison against the Calibre digests, which remain a separately reported check.
+
+| Order | Witness | EPUB SHA-256 | Spine | Numbered paragraphs | Ruby readings | Placed images |
+| ---: | --- | --- | ---: | ---: | ---: | ---: |
+| 1 | AFS-JP-SPR1-W01 | `812740700b1bbc50120af97f0149e0fd61be3ae28ff84e893f16e485db0ca500` | 53 | 4,813 | 6,713 | 23 |
+| 2 | AFS-JP-SPR2-W01 | `aef6cfa8d965b05ac53ccfe5c3156d27adaa87fe08c5803996daf1b59e522739` | 45 | 5,645 | 9,545 | 25 |
+| 3 | AFS-JP-SUM1-W01 | `1c2aecc87a6988a2e074843fc82f1ed38e4889aa705a713efa371c152751a9d7` | 66 | 5,923 | 12,586 | 26 |
+| 4 | AFS-JP-SUM2-W01 | `945c74d02f30f8e3088baec51945574746ba977bbc85583d0c62a52a0a495ade` | 62 | 5,836 | 13,988 | 26 |
+| 5 | AFS-JP-DAWN-W01 | `40d7b4ace27a051d146056396be9986b59be987b30e1f66aa7b3eeb9f25e09a5` | 49 | 4,541 | 9,353 | 25 |
+| 6 | AFS-JP-AUT1-W01 | `7591edb6551783240f75201daddbf4b262f95290d02a3d24cb3d6a6c6b677d5f` | 45 | 5,226 | 11,185 | 23 |
+| 7 | AFS-JP-AUT2-W01 | `a7b582a218cc15744b8ade44e598226273d999d5414d224a60f1cf5ceac6c6cd` | 59 | 5,617 | 9,571 | 27 |
+| 8 | AFS-JP-TWILIGHT-W01 | `2a636261b49db5b36f390babcd0e4fca2314bb0318b3012aa9a3e50e8502130a` | 42 | 6,287 | 14,689 | 25 |
+
+Counts cover every spine member, including notices and back matter. All images in each package are placed in its spine. Extraction version `afs-extract/2` (tool SHA-256 `2a14ef7a68ffe45e86d74d713f6de51df1ec4ce9343f3b45aa3015aec7ebe3de`) keeps wording, ruby with the start of its base, emphasis marks, image positions and blank source paragraphs. An earlier version dropped blank paragraphs, which can mark scene breaks. The independent readiness reviewer found that omission, and the corrected version was checked to have identical wording and paragraph numbers in all eight books. The private manifest binds each slot to its file digest, extracted-text digests, image digests and extraction version, and resolves public locators. Its SHA-256 at activation is `c4fdebfd2dfeff1da0513c13bf6220e4ebf6b99db95b78c1db9f3112fa0428d1`.
+
+**Admission sequence.** The owner's run authorization fixes publisher release order, with upper before lower inside each simultaneous pair: SPR1, SPR2, SUM1, SUM2, DAWN, AUT1, AUT2, TWILIGHT. Nothing in the verified packages contradicts it. It is an admission order only. It establishes neither story chronology nor what any character knows.
+
+**Locators.** `SPR1:s013:p0042` names the unit, the one-based spine position and the numbered nonblank paragraph. `SPR1:s016:i-080-081` names an image in that position.
+
+**Exposure order inside a unit.** The entering state is frozen before the unit's text or art is opened. The cover, color plates and contents page can disclose later events, so the principal inspects them after the prose has been read and its within-unit judgments frozen. Chapter-title art and placed illustrations are inspected at their spine position. Notices, colophons, publisher forms and store pages are not narrative evidence. Afterwords, previews and bonus stories are classified book by book when reached and stay outside narrative evidence. Classification is recorded in the unit checkpoint.
+
+The structural and image checks establish access, not reading. Each unit's checkpoint records actual inspected coverage for every participant.
+
+## Admitted coverage
+
+Admission means that every required participant inspected the listed range and that the unit's checkpoint was accepted. Ranges are spine positions.
+
+| Witness | Narrative range | Placed story art | Classified outside narrative | Checkpoint |
+| --- | --- | ---: | --- | --- |
+| AFS-JP-SPR1-W01 | s010–s047 (4,751 numbered paragraphs) | 13 | s001–s009 cover, color plates, title page, notice, contents; s048 afterword; s049–s053 forms, cover, colophon | [SPR1](checkpoints/AFS_SPR1_CHECKPOINT.md) |
+
+In the contents of `SPR1`, ruby gives the surname 寒月 as かんげつ four times and かんづき once (s045:p0005). The project uses Kangetsu until another witness decides.
 
 ## Publisher identity references
 
