@@ -13,6 +13,10 @@ do_not_use_as_literary_evidence: true
 created: "2026-09-25"
 adoption_basis_commit: "a2a1ab9a5ecd0512a5ac460c1b79655af1bca0bd"
 source_boundary: "Japanese LN V01–V15 inspected; V01–V14 published/audited at preparation, V01–V06 verified on main; V15 content/publication separate; terminal authorized source."
+character_evaluation:
+  state: HOLD
+  reason: 'Analysis still in progress, as the owner confirmed on 2026-12-27'
+  release_when: 'The project records its analysis as complete, and the character files it revises are integrated'
 ---
 
 # Mushoku Tensei — current state and corpus map
