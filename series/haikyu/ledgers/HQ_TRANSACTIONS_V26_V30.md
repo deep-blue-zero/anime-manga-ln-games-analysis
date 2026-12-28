@@ -254,3 +254,97 @@ All other outcomes are unchanged. Evidence has grown for Kenma (HQ-RG-0116): why
 | HQ-DEP-0020 | HQ-C-0008.v9, HQ-C-0010.v14, HQ-C-0012.v15, HQ-C-0014.v14, HQ-C-0018.v9, HQ-C-0035.v14, HQ-C-0038.v5, HQ-C-0040.v13, HQ-C-0045.v6, HQ-C-0047.v9, HQ-C-0048.v6, HQ-C-0056.v5, HQ-C-0058.v3, HQ-C-0060.v3, HQ-C-0062.v3, HQ-C-0063.v1, HQ-C-0065.v4, HQ-C-0067.v2 | Portraits of the QUALIFIED_PENDING subjects; specialist question HQ-RG-0124; relationship study HQ-RG-0125; HQ-D-0005 | A new version of any of these claims | Principal of checkpoint 06 | OPEN |
 
 HQ-DEP-0019 is RESOLVED_WITH_ROUTE to HQ-DEP-0020: its trigger is met by HQ-C-0048.v6, and no portrait or study had been written from the old version. HQ-DEP-0016 is unchanged and OPEN.
+
+## Checkpoint 06
+
+Arguments are in [checkpoint 06](../checkpoints/HQ_CP06.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+| ID | Tranche | Date | Disposition |
+|---|---|---|---|
+| HQ-CP-06 | HQ-COL-V26 to HQ-COL-V30, with the state of checkpoints 01 to 05 | 2026-12-28 | ACCEPTED. Verdict received: ACCEPT_WITH_LISTED_FIXES, 57 replacements, all entered. Sample: 37 statements naming a person, 2 wrong and 1 wrong locator; 20 others, 1 wrong |
+
+### Record of checkpoint 06
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; five-volume cadence under `HQ-GR-0002` |
+| Inputs | Five readings, six partitions, six root registers and checkpoint 05 in the state accepted under `HQ-TX-0030`; paths, versions and digests in [section 1](../checkpoints/HQ_CP06.md#1-receipt). Authority: accepted files of generation HQ-INITIAL |
+| Frozen states | The digests in section 1 fix the individual, collective, relationship, knowledge and visual states at the end of V30. Later rows do not alter the rows under the volume headings |
+| Claims and forecasts | Nineteen live claims judged: three revised, thirteen preserved as live, three preserved and set dormant; four older dormant claims preserved; none new. Sixteen live and seven dormant after the checkpoint. Twenty-five forecasts closed, none open or added |
+| Reconciliation report | [HQ_CP06](../checkpoints/HQ_CP06.md); page returns: 370 images, 354 of them in the block, most as pairs of facing pages, some on sheets of four pairs |
+| Contradictions | No plain slip found in the five readings. One claim contradicted by a page of its own block (HQ-C-0065, HQ-R-0442), one whose wording had become false by accumulation (HQ-C-0018, HQ-R-0443), one settled claim treated as live (HQ-R-0448), one witness list behind its transactions (HQ-R-0451). The conflict of printed dates stays open (HQ-T-0036, HQ-T-0042, HQ-T-0060) |
+| Register compaction | Root registers of claims, characters, action, form and sources brought to version 1.7 with shorter current views, the checkpoint register to 1.8. Every line of an old view that is no longer there in its old wording stands word for word in the partitions under “Moved out of the root view”, with links adapted. A script compared the old and the new views: of 675 lines with content in the six files 444 are unchanged and 231 stand in the partitions; none is in neither. Every identifier cited in an old view of claims, characters, action, form or sources is cited in the new one as well. In the checkpoint register nine rows are replaced by later ones (HQ-DEP-0019; HQ-RG-0111 to 0113, 0124, 0125, 0131, 0135, 0136). Kept in short form: sixteen live claims. Merged: the knowledge rows of Hinata with Kageyama and of Ukai, of Tsukishima with Akiteru, Yamaguchi and Yachi, and of Shiratorizawa with Aoba, Date and others; the paragraph on Shiratorizawa with that on the other teams; several rows of expressions. New in the form table: decisive matter in small panels. Finished or resting: HQ-C-0056, 0060 and 0062, dormant; the course of matches that are over, now in the partitions only. The author checked by script that every replaced line and every identifier is kept, and did not compare the sense systematically. The reviewer read the 150 replaced entries of content in the six registers (26 of claims, 59 of characters, 23 of action, 29 of form, 4 of sources, 9 of the checkpoint register) beside their former wording, and the doubtful ones beside their partition rows; the changes of meaning found were corrected after the verdict. Of the 81 replaced history rows only the numbers were compared, not the sense |
+| Role gaps | Tanaka raised to QUALIFIED_PENDING (HQ-RG-0142); Shimizu confirmed (HQ-RG-0127); Hinata, Kageyama and Tsukishima brought up to date (HQ-RG-0138 to 0140); DEFERRED_EVIDENCE for Akaashi, who lacks an ordinary context (HQ-RG-0141), and for Yamamoto, Amanai, Echigo with Himekawa, and four persons of Inarizaki (HQ-RG-0143 to 0146); the specialist question and the relationship study stay earned (HQ-RG-0147, HQ-RG-0148) |
+| Not compared | 627 images of the block were not reopened. Of V01 to V25 only sixteen images were opened; for the rest calls, tests and counterexamples were searched in checkpoints, registers and partitions. The ledger rows of the block were not compared again one by one; the rows used in an argument were |
+| Participants | One author in a separate context; an independent reviewer. General prior familiarity in all contexts |
+| Remaining limits | HQ-D-0001 to 0003, 0005, 0006 and 0008 open; HQ-DEP-0016 and HQ-DEP-0021. The match with Inarizaki is unfinished |
+| Review | ACCEPTED |
+| Verdict received | ACCEPT_WITH_LISTED_FIXES, 2026-12-28: 57 replacements in seven files, 38 of medium and 19 of low severity. Sample against the pages: 37 statements naming a person, 2 wrong and 1 with a wrong locator; 20 others, 1 wrong. The author reopened V26 i0013–i0014, i0120–i0123; V27 i0068–i0069, i0080–i0081, i0122–i0123, i0164–i0165; V29 i0024–i0025; none contradicts the reviewer. All 57 were entered in the given order. Three on Akaashi are worded without an exception for him, by decision of the coordinator (HQ-RG-0141); the sentence on the history rows is made fuller; the test of HQ-C-0063 follows the partition and not the replacement. Afterwards the test of HQ-C-0048 was made exact in the partition (HQ-R-0452), and all tests of the root view were compared with the current versions (HQ-R-0453) |
+| Next operation | Independent review; the coordinator sets the disposition; then HQ-COL-V31 |
+
+### Character and specialist qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0138 | HQ-SUB-001 Hinata (replaces HQ-RG-0111) | QUALIFIED_PENDING, brought up to date | Proposes to go on as one of the options, V26 i0036–i0037; receives, V27 i0062–i0072, marks and closes a side, V29 i0112–i0143; joy in others' points, V29 i0149, V30 i0058, i0082 | School; Washijō's judgement still untold | The end of the match with Inarizaki, or checkpoint 07 |
+| HQ-RG-0139 | HQ-SUB-002 Kageyama (replaces HQ-RG-0112) | QUALIFIED_PENDING, brought up to date | Lessons in tact, V26 i0009–i0014; a hall fitted, V27 i0007–i0023; a demand in an official match, V29 i0102–i0103 | Home; what he thinks of the higher jump beyond the scolding | The same |
+| HQ-RG-0140 | HQ-SUB-009 Tsukishima (replaces HQ-RG-0113) | QUALIFIED_PENDING, brought up to date | Exhaustion and work, V27 i0159–i0167; a wish to stop one attack, V29 i0087; a refusal with its reason, V30 i0054, i0084 | The brother in the present; whether anybody hears why he plays | The same |
+| HQ-RG-0141 | HQ-SUB-068 Akaashi (replaces HQ-RG-0131) | DEFERRED_EVIDENCE, near to a change | A reason in his own words, V28 i0043–i0044; a list, a speech and a long set, V28 i0029–i0041; request, plan and unseen joy, V22 i0091–i0096; the camps, V10 to V12; judgements that do not concern Bokuto, V29 i0028, i0051. If he qualifies, the portrait is to be written beside Bokuto's, says in its first paragraph how far it knows him, does not present his care for Bokuto as his whole character, and uses the two judgements of V29 as a control | The condition of an ordinary context: home, lessons and plans were not found in V01 to V30 | A scene that shows him outside the game or the team's business |
+| HQ-RG-0142 | HQ-SUB-007 Tanaka (replaces HQ-RG-0135) | QUALIFIED_PENDING, raised | Two days with an old acquaintance, V28 i0072–i0083, i0109–i0113; a bad day from inside, V30 i0014–i0084; his first April in the club, V30 i0027–i0032, i0073–i0075; aimed at before, V06 i0146–i0160 | Home beside his sister; school | A further failure, or the final census |
+| HQ-RG-0143 | HQ-SUB-040 Yamamoto (replaces HQ-RG-0136) | DEFERRED_EVIDENCE, near to a change | Fear without Yaku, V23 i0060; a quarrel with reasons on both sides and its revision, V30 i0111–i0123, i0164–i0165, i0177–i0178 | Why he plays; an ordinary scene of his own; home beside his sister | Nekoma's next match |
+| HQ-RG-0144 | HQ-SUB-159 Amanai | DEFERRED_EVIDENCE, near to a change, short sequence | A debt, a hope, a thought on love in three volumes, V26 i0131–i0132; V28 i0075–i0083, i0112; V30 i0087 | Her own match; whether she tells him | Reappearance, or the final census |
+| HQ-RG-0145 | HQ-SUB-151 Echigo with HQ-SUB-161 Himekawa | DEFERRED_EVIDENCE, short closed sequence | A last year with a history, V27 i0045–i0049; a serve taught and thrown, V27 i0105–i0146 | Known through one match | Final census |
+| HQ-RG-0146 | HQ-SUB-172 Kita, HQ-SUB-176 Kurosu, HQ-SUB-168 Suna, HQ-SUB-167 Ojiro | DEFERRED_EVIDENCE, first evidence | One stance each: a captain who does not start, a coach who orders patience; Suna and Ojiro in single scenes (V28 to V30) | Nearly everything else | The end of the match |
+| HQ-RG-0147 | Specialist question: what a call does within a rally, and how a setter is read (replaces HQ-RG-0124) | EARNED; commissioned after the main corpus is closed and frozen | Two blocks searched with one set of categories (HQ-C-0048.v6); a claim overridden, V28 i0154–i0155; setters who read setters, V29 i0028, i0064–i0066, i0078–i0080; a setter who counts on being read, V30 i0154–i0155 | The same search for V01 to V20; who hears what; what setters know of how they appear | Reassessed at each checkpoint, next at checkpoint 07 |
+| HQ-RG-0148 | Relationship study: Hinata and Kageyama, partner or instrument (replaces HQ-RG-0125) | EARNED; commissioned at the same time and for the same reason | V26 i0036–i0037, i0062; V28 i0116, i0144–i0152; V29 i0024, i0028, i0077; views from outside, V28 i0115, V29 i0051, i0075–i0076 | The quarrel of V10 undiscussed between them; the demand on Tsukishima as a control, V29 i0102 | Reassessed at each checkpoint, next at checkpoint 07 |
+
+Reviewed and unchanged. QUALIFIED_PENDING: HQ-RG-0127 Shimizu, confirmed, and the subjects qualified before (HQ-RG-0028 to 0031, 0033, 0036, 0045, 0046, 0063 to 0065, 0069, 0082, 0083, 0089, 0090, 0114, 0116, 0117, 0119, 0120), of whom Sawamura, Azumane, Sugawara, Nishinoya, Yamaguchi, Ennoshita, Yachi, Ukai Keishin, Ikejiri, Tashiro, Kenma, Kuroo, Bokuto and Daishō have new evidence in the block. DEFERRED_EVIDENCE and near to a change: 0118 Yaku and 0121 Lev with Shibayama, whose trigger has come without filling their gaps; 0129 Takeda; 0133 Kinoshita; 0115 Shirabu; 0123 Kindaichi with Kunimi; 0081 Kyōtani and 0068 Yahaba, not found in the block; Misaki within 0056. DEFERRED_EVIDENCE: 0134 the Miya twins, grown; 0137 Shishio; 0108 Hoshiumi, Sakusa, Komori and Chigaya; 0018 Nekomata, 0101 Akane, 0104 Anabara, 0106 Hyakuzawa, 0109 Futakuchi and Aone, 0122 Koganegawa and Goshiki, and all other subjects with a row. No subject is in REASSESS_AFTER_REVISION, since no portrait exists that a new version could touch. No portrait or model is written.
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0021 | HQ-C-0008.v9, HQ-C-0010.v14, HQ-C-0012.v15, HQ-C-0014.v14, HQ-C-0018.v10, HQ-C-0033.v2, HQ-C-0035.v15, HQ-C-0038.v5, HQ-C-0040.v13, HQ-C-0045.v6, HQ-C-0047.v9, HQ-C-0048.v6, HQ-C-0058.v3, HQ-C-0063.v1, HQ-C-0065.v5, HQ-C-0067.v2; dormant HQ-C-0056.v5, HQ-C-0060.v3, HQ-C-0062.v3 | Portraits of the QUALIFIED_PENDING subjects; specialist question HQ-RG-0147; relationship study HQ-RG-0148; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
+
+HQ-DEP-0020 is RESOLVED_WITH_ROUTE to HQ-DEP-0021: its trigger is met by the new versions of this checkpoint, and no portrait or study had been written from the old ones. HQ-DEP-0016 is unchanged and OPEN.
+
+### Moved out of the root view
+
+The following lines stood in the checkpoint register, version 1.7. They are kept word for word, with links adapted to this folder.
+
+| Item | State |
+|---|---|
+| Last checkpoint | [`HQ-CP-05`](../checkpoints/HQ_CP05.md), V21 to V25, ACCEPTED; before it [`HQ-CP-04`](../checkpoints/HQ_CP04.md), V16 to V20, [`HQ-CP-03`](../checkpoints/HQ_CP03.md), V11 to V15, [`HQ-CP-02`](../checkpoints/HQ_CP02.md), V06 to V10, and [`HQ-CP-01`](../checkpoints/HQ_CP01.md), V01 to V05, ACCEPTED |
+| Character qualification | QUALIFIED_PENDING: Hinata, Kageyama, Tsukishima (HQ-RG-0111 to 0113), Sugawara, Azumane, Sawamura, Ikejiri, Oikawa, Yachi, Yamaguchi, Ukai Keishin, Ennoshita, Akiteru, Nakashima, Iwaizumi, Ushijima, Tendō, Tashiro, Nishinoya (for these four HQ-RG-0089, 0090, 0082, 0083), and since checkpoint 05 Washijō, Kenma, Kuroo, Bokuto and Daishō (HQ-RG-0114, 0116, 0117, 0119, 0120), and since V26 Shimizu (HQ-RG-0127). DEFERRED_EVIDENCE: all other subjects with a row; nearest to a change are Akaashi (0131), whose trigger is met in V28, Tanaka (0135) and Yamamoto (0136), whose triggers are met in V30, Shirabu (HQ-RG-0115), Lev with Shibayama (0121), Yaku (0118), Kindaichi with Kunimi (0123), Kyōtani (0081), Yahaba (0068), Takeda (0129) and Misaki (0056); evidence has grown for Kinoshita (0133), who has served in two official matches and thought about his chances, the Miya twins (0134), Koganegawa and Goshiki (0122), Futakuchi and Aone (0109), Akane (0101), Shishio (0137), Anabara (0104), Hyakuzawa (0106) and the players of the youth camp, above all Hoshiumi (0108). No portrait written |
+| Specialist question | What a call does within a rally, and how a setter is read: earned (HQ-RG-0124). Relationship study of Hinata and Kageyama: earned; that the quarrel be discussed is no longer a condition (HQ-RG-0125). By decision of the coordinator both are commissioned after the main corpus is closed and frozen, with the monographs, because a study at one third of the corpus would have to be redone; both are reassessed at each checkpoint, next at checkpoint 06 |
+| Debts carried forward | HQ-D-0001 to HQ-D-0003, HQ-D-0005, HQ-D-0006, HQ-D-0008; minor score and paratext debts in the partitions; HQ-DEP-0020, which takes the place of HQ-DEP-0019; HQ-DEP-0016, the comparison of the rows of V01 to V21 and of the paragraphs of V01 to V15 with their pages, due before any monograph |
+| Next | Checkpoint 06 for V26 to V30, then HQ-COL-V31 |
+
+| Gate | Current state | Required completion evidence |
+|---|---|---|
+| H3 longitudinal | PARTIAL at V01–V05 (`HQ-GR-0003`), ACCEPTED, and at V06–V10 (`HQ-GR-0004`), ACCEPTED; at V11–V15 (`HQ-GR-0005`), ACCEPTED; at V16–V20 (`HQ-GR-0006`), ACCEPTED; at V21–V25 (`HQ-GR-0007`), ACCEPTED | Individual/collective/relationship, time/knowledge and form reconciliation |
+| H4 claims | PARTIAL at V01–V05 (`HQ-GR-0003`), ACCEPTED, and at V06–V10 (`HQ-GR-0004`), ACCEPTED; at V11–V15 (`HQ-GR-0005`), ACCEPTED; at V16–V20 (`HQ-GR-0006`), ACCEPTED; at V21–V25 (`HQ-GR-0007`), ACCEPTED | Central retrieval and propagated revisions |
+| H5 role readiness | NOT_STARTED as a gate; interim outcomes in HQ-RG-0001 to HQ-RG-0137 | Character/specialist coverage and explicit gap decisions |
+
+| ID | Upstream limitation | Affected responsibilities | State / closure |
+|---|---|---|---|
+| HQ-DEP-A004 | Narrative, ordinary, ensemble and voice evidence complete for V01 to V30 only | All studies/synthesis/models | OPEN; reconciled in checkpoints 01 to 05; school life first seen at length in V08, home life in V09 |
+
+| History ID | Date | Operation | Result |
+|---|---|---|---|
+| HQ-INT-H003 | 2026-12-26 | Volume 01 reading and register changes prepared as `HQ-TX-0001` | ACCEPTED; frontier advanced to HQ-COL-V01 |
+| HQ-INT-H004 to H007 | 2026-12-26 | Volume 02 to 05 readings and register changes prepared as `HQ-TX-0002` to `HQ-TX-0005` | Integrated; the dispositions are kept in the transaction partitions |
+| HQ-INT-H008 | 2026-12-26 | Checkpoint 01 prepared as `HQ-CP-01` with gate row `HQ-GR-0003` | ACCEPTED; the frontier stays at HQ-COL-V05 |
+| HQ-INT-H009 to H013 | 2026-12-26 to 2026-12-27 | Volume 06 to 10 readings and register changes prepared as `HQ-TX-0006` to `HQ-TX-0010` | Integrated; the dispositions are kept in the transaction partitions |
+| HQ-INT-H014 | 2026-12-27 | Checkpoint 02 prepared as `HQ-CP-02` with gate row `HQ-GR-0004` | ACCEPTED; the frontier stays at HQ-COL-V10 |
+| HQ-INT-H015 to H019 | 2026-12-27 | Volume 11 to 15 readings and register changes prepared as `HQ-TX-0011` to `HQ-TX-0015` | Integrated; the dispositions are kept in the transaction partitions |
+| HQ-INT-H020 | 2026-12-27 | Checkpoint 03 prepared as `HQ-CP-03` with gate row `HQ-GR-0005` | ACCEPTED; the frontier stays at HQ-COL-V15 |
+| HQ-INT-H021 to H025 | 2026-12-27 | Volume 16 to 20 readings and register changes prepared as `HQ-TX-0016` to `HQ-TX-0020` | Integrated; the dispositions are kept in the transaction partitions |
+| HQ-INT-H026 | 2026-12-27 | Checkpoint 04 prepared as `HQ-CP-04` with gate row `HQ-GR-0006` | ACCEPTED; the frontier stays at HQ-COL-V20 |
+| HQ-INT-H027 to H031 | 2026-12-27 | Volume 21 to 25 readings and register changes prepared as `HQ-TX-0021` to `HQ-TX-0025` | Integrated; the dispositions are kept in the transaction partitions |
+| HQ-INT-H032 | 2026-12-27 | Checkpoint 05 prepared as `HQ-CP-05` with gate row `HQ-GR-0007` | ACCEPTED; the frontier stays at HQ-COL-V25 |
+| HQ-INT-H033 | 2026-12-27 | Volume 26 reading and register changes prepared as `HQ-TX-0026` | The disposition is kept in the transaction partition |
+| HQ-INT-H034 | 2026-12-27 | Volume 27 reading and register changes prepared as `HQ-TX-0027` | The disposition is kept in the transaction partition |
+| HQ-INT-H035 | 2026-12-27 | Volume 28 reading and register changes prepared as `HQ-TX-0028` | The disposition is kept in the transaction partition |
+| HQ-INT-H036 | 2026-12-27 | Volume 29 reading and register changes prepared as `HQ-TX-0029` | The disposition is kept in the transaction partition |
+| HQ-INT-H037 | 2026-12-28 | Volume 30 reading and register changes prepared as `HQ-TX-0030` | The disposition is kept in the transaction partition |

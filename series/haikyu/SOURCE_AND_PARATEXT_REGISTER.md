@@ -2,7 +2,7 @@
 title: "Haikyu!! — Source and Paratext Register"
 artifact_id: HQ_SOURCE_REGISTER
 artifact_type: source_paratext_register
-version: "1.6"
+version: "1.7"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -52,10 +52,10 @@ Identity is VERIFIED for all 47 witnesses. Admission is AUTHORIZED_NOT_ADMITTED 
 | HQ-COL-V24 | Main colour V24 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0024`) |
 | HQ-COL-V25 | Main colour V25 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0025`) |
 | HQ-COL-V26 | Main colour V26 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0026`) |
-| HQ-COL-V27 | Main colour V27 | Main candidate |
-| HQ-COL-V28 | Main colour V28 | Main candidate |
-| HQ-COL-V29 | Main colour V29 | Main candidate |
-| HQ-COL-V30 | Main colour V30 | Main candidate |
+| HQ-COL-V27 | Main colour V27 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0027`) |
+| HQ-COL-V28 | Main colour V28 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0028`) |
+| HQ-COL-V29 | Main colour V29 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0029`) |
+| HQ-COL-V30 | Main colour V30 | Main; ADMITTED, inspected, ACCEPTED_AT_BOUNDARY (`HQ-TX-0030`) |
 | HQ-COL-V31 | Main colour V31 | Main candidate |
 | HQ-COL-V32 | Main colour V32 | Main candidate |
 | HQ-COL-V33 | Main colour V33 | Main candidate |
@@ -173,18 +173,5 @@ The source custodian proposes identity corrections; one series integrator owns t
 |---|---|---|---|
 | HQ-SH-001 | 2026-11-07 | Initialized metadata inventory and witness/component schemas | Forty-seven reported witnesses; five gaps; no narrative or companion content admitted |
 | HQ-SH-002 | 2026-12-26 | Opened for run HQ-RUN-20261226-COL-V01-V45 | Accepted rows go to five-volume partitions `ledgers/HQ_SOURCE_PAGES_Vaa_Vbb.md`; this file keeps schemas, rules and the compact current view |
-| HQ-SH-003 to HQ-SH-019 | 2026-12-26 to 2026-12-27 | Volumes 01 to 15 integrated under `HQ-TX-0001` to `HQ-TX-0015`; checkpoints 01 and 02 (`HQ-CP-01`, `HQ-CP-02`) | Page rows HQ-PG-0001 to HQ-PG-0182 in the three partitions; witness key brought into line with the transactions; no change of mapping, component or legibility |
-| HQ-SH-020 | 2026-12-27 | Checkpoint 03 (`HQ-CP-03`) | No change of mapping, component or legibility; the table of the current view and the history rows shortened |
-| HQ-SH-021 to HQ-SH-025 | 2026-12-27 | Volumes 16 to 20 integrated under `HQ-TX-0016` to `HQ-TX-0020` | Page rows HQ-PG-0183 to HQ-PG-0277 in the V16–V20 partition; one stated difference between book and magazine (V16); no legibility debt |
-| HQ-SH-026 | 2026-12-27 | Checkpoint 04 (`HQ-CP-04`) | No change of mapping, component or legibility; history rows merged |
-| HQ-SH-027 | 2026-12-27 | Volume 21 integrated under `HQ-TX-0021` | Page rows HQ-PG-0278 to HQ-PG-0293 in the V21–V25 partition; no legibility debt |
-| HQ-SH-028 | 2026-12-27 | Volume 22 integrated under `HQ-TX-0022` | Page rows HQ-PG-0294 to HQ-PG-0308 in the V21–V25 partition; no legibility debt |
-| HQ-SH-029 | 2026-12-27 | Volume 23 integrated under `HQ-TX-0023` | Page rows HQ-PG-0309 to HQ-PG-0321 in the V21–V25 partition; one stated difference in length between book and magazine; no legibility debt |
-| HQ-SH-030 | 2026-12-27 | Volume 24 integrated under `HQ-TX-0024` | Page rows HQ-PG-0322 to HQ-PG-0335 in the V21–V25 partition; the vote kept apart from the story; no legibility debt |
-| HQ-SH-031 | 2026-12-27 | Volume 25 integrated under `HQ-TX-0025` | Page rows HQ-PG-0336 to HQ-PG-0350 in the V21–V25 partition; three identical files; the entries of V21 to V24 in the witness list brought into line with their transactions; no legibility debt |
-| HQ-SH-032 | 2026-12-27 | Checkpoint 05 (`HQ-CP-05`) | No change of mapping, component or legibility; the lists of chapters, extras and profiles moved to the V21–V25 partition |
-| HQ-SH-033 | 2026-12-27 | Volume 26 integrated under `HQ-TX-0026` | Page rows HQ-PG-0351 to HQ-PG-0365 in the V26–V30 partition; no legibility debt |
-| HQ-SH-034 | 2026-12-27 | Volume 27 integrated under `HQ-TX-0027` | Page rows HQ-PG-0366 to HQ-PG-0380 in the V26–V30 partition; no legibility debt |
-| HQ-SH-035 | 2026-12-27 | Volume 28 integrated under `HQ-TX-0028` | Page rows HQ-PG-0381 to HQ-PG-0396 in the V26–V30 partition; no legibility debt |
-| HQ-SH-036 | 2026-12-27 | Volume 29 integrated under `HQ-TX-0029` | Page rows HQ-PG-0397 to HQ-PG-0410 in the V26–V30 partition; no legibility debt |
-| HQ-SH-037 | 2026-12-28 | Volume 30 integrated under `HQ-TX-0030` | Page rows HQ-PG-0411 to HQ-PG-0425 in the V26–V30 partition; no legibility debt |
+| HQ-SH-003 to HQ-SH-037 | 2026-12-26 to 2026-12-28 | Volumes 01 to 30 integrated under `HQ-TX-0001` to `HQ-TX-0030`; checkpoints 01 to 05 (`HQ-CP-01` to `HQ-CP-05`) | Page rows HQ-PG-0001 to HQ-PG-0425 in the six partitions; no legibility debt beyond V01; the single rows in the V26–V30 partition |
+| HQ-SH-038 | 2026-12-28 | Checkpoint 06 (`HQ-CP-06`) | No change of mapping, component or legibility; the entries of V27 to V30 in the witness list brought into line with their transactions; history rows merged |
