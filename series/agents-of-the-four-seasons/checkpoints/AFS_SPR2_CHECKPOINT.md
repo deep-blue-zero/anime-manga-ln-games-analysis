@@ -156,7 +156,7 @@ The accepted reading of Part 1 is not rewritten in the light of this book. Later
 | AFS-SPR2-T12 | s014:p0001 | Kōbai's death will prove connected with losing her claim on Shungetsu, not only with persecution | Partly. The narration names it as one possibility and declines to decide (s016:p0205) |
 | AFS-SPR2-T13 | s014:p0001 | “Endure, and wait” is Shungetsu's and reached Hinagiku through Kōbai | Supported (s016:p0148–0150) |
 | AFS-SPR2-T14 | s014:p0001 | Shungetsu will turn out to have acted for Hinagiku out of sight | **Not supported.** One telephone call (s038:p0267–0268) |
-| AFS-SPR2-T15 | s017:p0001 | Hinagiku's calling herself a sinner has its root in her father's sentence | Supported in part. She takes on the guilt at once (s016:p0216–0218). No later passage draws the line |
+| AFS-SPR2-T15 | s017:p0001 | Hinagiku's calling herself a sinner has its root in her father's sentence | Not supported by anything read after the freeze, and no credit. The passage that suggested it, in which she takes on the guilt at once (s016:p0216–0218), had already been read. No later passage draws the line. It stands as an interpretation only |
 | AFS-SPR2-T16 | s017:p0001 | Her plea not to be left alone will be repeated between her and Sakura | Supported (s020:p0001; s022) |
 | AFS-SPR2-T17 | s022:p0001 | Sakura's wish to die for Hinagiku will be tested in combat | **Not supported** as worded. See T07 |
 | AFS-SPR2-T18 | s029:p1349 | Ishihara is coerced, or belongs to another group, and acts from attachment to Winter | Supported (s030:p0407–0438) |
