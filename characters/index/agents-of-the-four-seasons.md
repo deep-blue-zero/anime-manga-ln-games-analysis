@@ -21,15 +21,17 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Series: `agents-of-the-four-seasons`
 - Continuity: `agents-of-the-four-seasons-japanese-light-novels`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Aragami Tsukihi: person entry, directed bonds through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`bonds-ledger` — Aragami Tsukihi: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`office-ledger` — Aragami Tsukihi: office and season rows including E037](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`sum1-reading` — Aragami Tsukihi: her attachment to the household, the threat of replacement and her response to the suspicion of Eken (E013, E016)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
+  - [`sum2-reading` — Aragami Tsukihi: her first meeting with Kaguya, her orders, the curtains and her confession (AFS-SUM2 E014-017)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
 <a id="azami-rindo"></a>
 
@@ -53,12 +55,66 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Azami Rindō: person entry, directed bonds, knowledge and claim rows through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
-  - [`office-ledger` — Azami Rindō: office and season rows including E034, E038 and E047](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`bonds-ledger` — Azami Rindō: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`office-ledger` — Azami Rindō: office and season rows through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`spr1-reading` — Azami Rindō: the two manners and the care he performs (E015)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Azami Rindō: the retracted contempt, the first killing, the performance Nadeshiko already knew of and the offered life (E005, E017, E019)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Azami Rindō: conduct toward Nadeshiko, the text's own objection to it, and the advice to Sakura (E024, E027)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
+  - [`sum2-reading` — Azami Rindō: teaches Nadeshiko restraint through attachment; the true Rindō against the false voice (AFS-SUM2 E030, E031)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
+
+<a id="fugeki-eisen"></a>
+
+### Fugeki Eisen
+
+- Entity ID: `agents-of-the-four-seasons:fugeki-eisen`
+- Entity aliases:
+  - 巫覡英泉 (ja, ORIGINAL_SCRIPT) — Name as given with its reading (えいせん (given name; surname ふげき recorded for the family)) in the project's bonds and disclosure ledger, People, from the admitted Japanese Dengeki Bunko witnesses.
+  - Fugeki Eisen (ja-latn, TRANSLITERATION) — Project transliteration from that reading; no official Latin-script spelling is asserted or was verified.
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:fugeki-eisen@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `dawn`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`bonds-ledger` — Fugeki Eisen: person entry and directed bonds through DAWN](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`dawn-reading` — Fugeki Eisen: insists on duty, cannot release her from it, then lies so that she can slip away for the night (AFS-DAWN E017, E021, E023)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
+  - [`office-ledger` — Fugeki Eisen: office and season rows naming the subject through DAWN](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+
+<a id="fugeki-eken"></a>
+
+### Fugeki Eken
+
+- Entity ID: `agents-of-the-four-seasons:fugeki-eken`
+- Entity aliases:
+  - 巫覡慧剣 (ja, ORIGINAL_SCRIPT) — Name as given with its reading (ふげき えけん) in the project's bonds and disclosure ledger, People, from the admitted Japanese Dengeki Bunko witnesses.
+  - Fugeki Eken (ja-latn, TRANSLITERATION) — Project transliteration from that reading; no official Latin-script spelling is asserted or was verified.
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:fugeki-eken@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `dawn`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`bonds-ledger` — Fugeki Eken: person entry and directed bonds through DAWN](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`dawn-reading` — Fugeki Eken: his calculation at the conference of the gods and his part in it (AFS-DAWN E019, E022, E025, E028)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
+  - [`office-ledger` — Fugeki Eken: office and season rows naming the subject through DAWN](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`sum2-reading` — Fugeki Eken: his own account of his flight, the illusions, and returning to protect the man who refused to use him (AFS-SUM2 E001, E018-020, E022-025, E029, E036, E037, E042)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
 <a id="fugeki-kaguya"></a>
 
@@ -79,11 +135,115 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `dawn`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Fugeki Kaguya: person entry, directed bonds and knowledge rows through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
-  - [`office-ledger` — Fugeki Kaguya: office and season rows including E035, E043 and E047](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`bonds-ledger` — Fugeki Kaguya: person entry and directed bonds through DAWN](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`dawn-reading` — Fugeki Kaguya: objects to extorting another god, consents knowing it breaks the rule, shoots in Kaya's place (AFS-DAWN E019, E021, E022, E028)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
+  - [`office-ledger` — Fugeki Kaguya: office and season rows through DAWN](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`sum1-reading` — Fugeki Kaguya: the daily duty, his scruple toward Tsukihi, his account of the missing keeper and the confrontation with the wolf (E011–E013, E016, E031)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
+  - [`sum2-reading` — Fugeki Kaguya: shelters the twins, declares the alliance, takes in and recalls Eken, and the limits of his protection of Tōko (AFS-SUM2 E002, E003, E014-017, E019-021, E032, E036, E040, E041)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
+
+<a id="fugeki-kaya"></a>
+
+### Fugeki Kaya
+
+- Entity ID: `agents-of-the-four-seasons:fugeki-kaya`
+- Entity aliases:
+  - 巫覡花矢 (ja, ORIGINAL_SCRIPT) — Name as given with its reading (ふげき かや) in the project's bonds and disclosure ledger, People, from the admitted Japanese Dengeki Bunko witnesses.
+  - Fugeki Kaya (ja-latn, TRANSLITERATION) — Project transliteration from that reading; no official Latin-script spelling is asserted or was verified.
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:fugeki-kaya@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `dawn`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`bonds-ledger` — Fugeki Kaya: person entry and directed bonds through DAWN](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`dawn-reading` — Fugeki Kaya: doubt about her office, guilt, the claim on the other gods, taking responsibility and asking Yuzuru back (AFS-DAWN E004-006, E008-010, E012, E013, E016-018, E021, E023, E024, E026, E027, E029, E030)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
+  - [`office-ledger` — Fugeki Kaya: office and season rows naming the subject through DAWN](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+
+<a id="fugeki-shuri"></a>
+
+### Fugeki Shuri
+
+- Entity ID: `agents-of-the-four-seasons:fugeki-shuri`
+- Entity aliases:
+  - 巫覡朱里 (ja, ORIGINAL_SCRIPT) — Name as given with its reading (しゅり (given name; surname ふげき recorded for the family)) in the project's bonds and disclosure ledger, People, from the admitted Japanese Dengeki Bunko witnesses.
+  - Fugeki Shuri (ja-latn, TRANSLITERATION) — Project transliteration from that reading; no official Latin-script spelling is asserted or was verified.
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:fugeki-shuri@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `dawn`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`bonds-ledger` — Fugeki Shuri: person entry and directed bonds through DAWN](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`dawn-reading` — Fugeki Shuri: lunchboxes as care, "I gave birth to Kaya", offering a choice and turning an official away (AFS-DAWN E007, E014, E017, E027)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
+  - [`office-ledger` — Fugeki Shuri: office and season rows naming the subject through DAWN](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+
+<a id="fugeki-soshi"></a>
+
+### Fugeki Sōshi
+
+- Entity ID: `agents-of-the-four-seasons:fugeki-soshi`
+- Entity aliases:
+  - 巫覡蒼糸 (ja, ORIGINAL_SCRIPT) — Name as given with its reading (そうし (given name; surname ふげき recorded for the family)) in the project's bonds and disclosure ledger, People, from the admitted Japanese Dengeki Bunko witnesses.
+  - Fugeki Sōshi (ja-latn, TRANSLITERATION) — Project transliteration from that reading; no official Latin-script spelling is asserted or was verified.
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:fugeki-soshi@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `dawn`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`bonds-ledger` — Fugeki Sōshi: person entry and directed bonds through DAWN](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`dawn-reading` — Fugeki Sōshi: his appointment, sending Kaya away, claiming the decision about his son as his own and consenting (AFS-DAWN E008, E017, E024)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
+  - [`office-ledger` — Fugeki Sōshi: office and season rows naming the subject through DAWN](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+
+<a id="fugeki-yuzuru"></a>
+
+### Fugeki Yuzuru
+
+- Entity ID: `agents-of-the-four-seasons:fugeki-yuzuru`
+- Entity aliases:
+  - 巫覡弓弦 (ja, ORIGINAL_SCRIPT) — Name as given with its reading (ふげき ゆづる) in the project's bonds and disclosure ledger, People, from the admitted Japanese Dengeki Bunko witnesses.
+  - Fugeki Yuzuru (ja-latn, TRANSLITERATION) — Project transliteration from that reading; no official Latin-script spelling is asserted or was verified.
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:fugeki-yuzuru@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `dawn`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`bonds-ledger` — Fugeki Yuzuru: person entry and directed bonds through DAWN](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`dawn-reading` — Fugeki Yuzuru: devotion against complicity, concealed doubts and the deliberate phantom (AFS-DAWN E002-004, E006, E007, E009, E011-013, E015, E016, E030)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
+  - [`office-ledger` — Fugeki Yuzuru: office and season rows naming the subject through DAWN](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
 
 <a id="hazakura-ayame"></a>
 
@@ -107,12 +267,14 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Hazakura Ayame: person entry, directed bonds, knowledge and claim rows through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
-  - [`office-ledger` — Hazakura Ayame: office and season rows including E032, E034 and E045](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`bonds-ledger` — Hazakura Ayame: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`office-ledger` — Hazakura Ayame: office and season rows through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`spr1-reading` — Hazakura Ayame: managing Ruri, mixed feelings and the wish to leave (E014)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Hazakura Ayame: the order obeyed, selection as Agent beside Ruri's body and the call that brings Ruri back (E016, E018–E019)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Hazakura Ayame: what she conceals behind the summoning sentence, becoming guard, the contract with Renri, the hearing and the dance (E001–E009, E028–E029)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
+  - [`sum2-reading` — Hazakura Ayame: argues for the hunt, resumes the protector role, claims and accepts Renri (AFS-SUM2 E003, E031, E038, E039, E048)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
 <a id="hazakura-ruri"></a>
 
@@ -137,12 +299,14 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Hazakura Ruri: person entry, directed bonds, knowledge and claim rows through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
-  - [`office-ledger` — Hazakura Ruri: office and season rows naming the subject, through SUM1](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`bonds-ledger` — Hazakura Ruri: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`office-ledger` — Hazakura Ruri: office and season rows through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`spr1-reading` — Hazakura Ruri: the strike, the impersonation of Ayame and the bond with Ayame (E010, E012, E014)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Hazakura Ruri: the order to Ayame, death and return (E016, E018–E019)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Hazakura Ruri: selection, the wish to have stayed dead, the telephone call and the flight to Ryūgū (E001–E002, E009–E010, E028–E032)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
+  - [`sum2-reading` — Hazakura Ruri: the courtship with Raichō, the loss of the false voice and the fear of separation (AFS-SUM2 E026, E028, E031, E048)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
 <a id="himedaka-sakura"></a>
 
@@ -167,12 +331,14 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Himedaka Sakura: person entry, directed bonds, knowledge and claim rows through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
-  - [`office-ledger` — Himedaka Sakura: office and season rows naming the subject, through SUM1](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`bonds-ledger` — Himedaka Sakura: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`office-ledger` — Himedaka Sakura: office and season rows through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`spr1-reading` — Himedaka Sakura: guardianship, concealment, the return and the alliance (E001, E003, E008–E011, E013, E017, E020)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Himedaka Sakura: her ten years, the search, the order obeyed, the window and the bridge (E003–E005, E007, E009, E013, E020, E022, E024, E027)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Himedaka Sakura: anger at the slander, bounded trust, obedience with a condition and the proposal (E017–E019, E025, E027)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
+  - [`sum2-reading` — Himedaka Sakura: refuses adoption and Zansetsu, strikes a bound prisoner, keeps the suitor from Hinagiku (AFS-SUM2 E005, E008, E035, E044, E045)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
 <a id="iwaizuki-nadeshiko"></a>
 
@@ -189,19 +355,23 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Series: `agents-of-the-four-seasons`
 - Continuity: `agents-of-the-four-seasons-japanese-light-novels`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `dawn`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Iwaizuki Nadeshiko: person entry, directed bonds, knowledge and claim rows through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
-  - [`office-ledger` — Iwaizuki Nadeshiko: office and season rows naming the subject, through SUM1](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`bonds-ledger` — Iwaizuki Nadeshiko: person entry and directed bonds through DAWN](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`dawn-reading` — Iwaizuki Nadeshiko: turns Kaya's claim into her own debt of gratitude and heals Yuzuru (AFS-DAWN E020, E027)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
+  - [`office-ledger` — Iwaizuki Nadeshiko: office and season rows through DAWN](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`spr1-reading` — Iwaizuki Nadeshiko: the tea party, her attachment to Rindō and the unconscious use of her power (E015–E016)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Iwaizuki Nadeshiko: captivity, what she knew of Rindō's manner and the revival of Ruri (E008, E017, E019)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Iwaizuki Nadeshiko: attachment to Rindō and her decision that Autumn will go (E024–E025)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
+  - [`sum2-reading` — Iwaizuki Nadeshiko: drains armed staff, is taught by Rindō and tips the decision to climb (AFS-SUM2 E030, E032)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
 <a id="kangetsu-itecho"></a>
 
@@ -227,12 +397,14 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Kangetsu Itechō: person entry, directed bonds, knowledge and claim rows through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
-  - [`office-ledger` — Kangetsu Itechō: office and season rows naming the subject, including E028, E034, E048 and E049](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`bonds-ledger` — Kangetsu Itechō: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`office-ledger` — Kangetsu Itechō: office and season rows through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`spr1-reading` — Kangetsu Itechō: care of Rōsei and the account of the abduction years (E004–E006, E017)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Kangetsu Itechō: the telephone, the decision to kill, the call to Sakura, the reunion and the window (E010–E013, E022, E024)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Kangetsu Itechō: advice to Sakura, the notebook for Nadeshiko and his response to the proposal (E019, E025, E027)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
+  - [`sum2-reading` — Kangetsu Itechō: the quarrel with Rōsei, the adoption offer and possessiveness toward Sakura (AFS-SUM2 E006-008, E044)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
 <a id="kantsubaki-rosei"></a>
 
@@ -257,12 +429,14 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Kantsubaki Rōsei: person entry, directed bonds, knowledge and claim rows through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
-  - [`office-ledger` — Kantsubaki Rōsei: office and season rows naming the subject, through SUM1](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`bonds-ledger` — Kantsubaki Rōsei: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`office-ledger` — Kantsubaki Rōsei: office and season rows through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`spr1-reading` — Kantsubaki Rōsei: the rescue on the road, the forest and the telephone call (E004–E006, E017–E020)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Kantsubaki Rōsei: the expressway, Ishihara, the telephone, the acceptance of Hinagiku and the name (E010–E013, E023, E026)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Kantsubaki Rōsei: the boat with Hinagiku, the decision to go to Ryūgū and his account of the gods (E018, E020, E025–E026)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
+  - [`sum2-reading` — Kantsubaki Rōsei: guilt over the god–guard bond, manipulating Itechō for his good, the ice rabbits (AFS-SUM2 E006, E007, E034)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
 <a id="kayo-hinagiku"></a>
 
@@ -288,12 +462,14 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Kayō Hinagiku: person entry, directed bonds, knowledge and claim rows through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
-  - [`office-ledger` — Kayō Hinagiku: office and season rows naming the subject, through SUM1](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`bonds-ledger` — Kayō Hinagiku: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`office-ledger` — Kayō Hinagiku: office and season rows through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`spr1-reading` — Kayō Hinagiku: the graveyard rite, counsel to Ruri, the self-offering, speech and identity (E001–E021)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Kayō Hinagiku: eight years in captivity, the telephone call, the order, the refusal to forgive and the welcome (E002–E004, E006–E007, E010, E015, E020–E021, E023, E025–E027)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Kayō Hinagiku: concern for Sakura, the boat with Rōsei, the decision for Spring and belief in her own fault (E017, E020, E025–E026)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
+  - [`sum2-reading` — Kayō Hinagiku: refuses to be shielded, stops a killing, would give up her village over Sakura (AFS-SUM2 E005, E034, E035, E045)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
 <a id="kayo-zansetsu"></a>
 
@@ -301,6 +477,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 
 - Entity ID: `agents-of-the-four-seasons:kayo-zansetsu`
 - Entity aliases:
+  - 伏竜童子 (ja, ALTERNATIVE) — His alias as an information broker (ふくりょうどうじ), recorded in the bonds and disclosure ledger, People, at SUM2.
   - 花葉残雪 (ja, ORIGINAL_SCRIPT) — Name as given with its reading (かよう ざんせつ) in the project's bonds and disclosure ledger, People, from the admitted Japanese Dengeki Bunko witnesses.
   - Kayō Zansetsu (ja-latn, TRANSLITERATION) — Project transliteration from that reading; no official Latin-script spelling is asserted or was verified.
 
@@ -310,15 +487,67 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Series: `agents-of-the-four-seasons`
 - Continuity: `agents-of-the-four-seasons-japanese-light-novels`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Kayō Zansetsu: person entry, directed bonds and claim rows through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
-  - [`office-ledger` — Kayō Zansetsu: office and season rows including E046 and E048](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`bonds-ledger` — Kayō Zansetsu: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`office-ledger` — Kayō Zansetsu: office and season rows through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`sum1-reading` — Kayō Zansetsu: the visit to the child, the alliance with the other seasons and the proposal reported to Itechō (E021–E023, E027)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
+  - [`sum2-reading` — Kayō Zansetsu: information broker serving both sides, holding Seiran, and his tie to Tsubame (AFS-SUM2 E011, E013, E046)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
+
+<a id="kimikage-raicho"></a>
+
+### Kimikage Raichō
+
+- Entity ID: `agents-of-the-four-seasons:kimikage-raicho`
+- Entity aliases:
+  - 君影雷鳥 (ja, ORIGINAL_SCRIPT) — Name as given with its reading (きみかげ らいちょう) in the project's bonds and disclosure ledger, People, from the admitted Japanese Dengeki Bunko witnesses.
+  - Kimikage Raichō (ja-latn, TRANSLITERATION) — Project transliteration from that reading; no official Latin-script spelling is asserted or was verified.
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:kimikage-raicho@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`bonds-ledger` — Kimikage Raichō: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`office-ledger` — Kimikage Raichō: office and season rows naming the subject through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`sum2-reading` — Kimikage Raichō: courtship, isolation and impersonation of Ruri, using the twins as bait, and violence (AFS-SUM2 E004, E026-029, E033, E035, E047)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
+
+<a id="matsukaze-seiran"></a>
+
+### Matsukaze Seiran
+
+- Entity ID: `agents-of-the-four-seasons:matsukaze-seiran`
+- Entity aliases:
+  - 松風青藍 (ja, ORIGINAL_SCRIPT) — Name as given with its reading (まつかぜ せいらん) in the project's bonds and disclosure ledger, People, from the admitted Japanese Dengeki Bunko witnesses.
+  - Matsukaze Seiran (ja-latn, TRANSLITERATION) — Project transliteration from that reading; no official Latin-script spelling is asserted or was verified.
+
+#### Subject: Agents of the Four Seasons Japanese light novels
+
+- Analysis subject ID: `agents-of-the-four-seasons:matsukaze-seiran@japanese-light-novels`
+- Series: `agents-of-the-four-seasons`
+- Continuity: `agents-of-the-four-seasons-japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
+- Reviewed current evidence:
+  - [`bonds-ledger` — Matsukaze Seiran: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`office-ledger` — Matsukaze Seiran: office and season rows naming the subject through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`sum2-reading` — Matsukaze Seiran: what a father handed on to him, his view of Agents as replaceable, and his moves against the twins (AFS-SUM2 E009-013)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
 <a id="misuzu-henderson"></a>
 
@@ -370,6 +599,9 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - _None._
 - Analytical coverage:
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Rouo Renri: person entry, directed bonds through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`bonds-ledger` — Rouo Renri: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`office-ledger` — Rouo Renri: office and season rows through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`sum1-reading` — Rouo Renri: the contract with Ayame, the part he plays for his family and the pursuit (E005–E007)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
+  - [`sum2-reading` — Rouo Renri: refuses to let a child be used, shields Eken, declines healing, confesses his pretext (AFS-SUM2 E004, E029, E037-039, E047)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
