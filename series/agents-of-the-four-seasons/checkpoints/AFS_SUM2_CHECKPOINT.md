@@ -89,7 +89,7 @@ The principal drafted first, then compared the draft with each report and opened
 | AFS-SUM2-F34 | Reviewer, stage 2 | That Raichō's deceit becomes a proof of devotion is not shown. The plot rewards him; he expects blame | **Adopted.** “What the book argues” |
 | AFS-SUM2-F35 | Reviewer, stage 2 | Raichō wishes that Ruri should next time die at his side. The candidate had reversed the sentence | **Adopted.** Error of the candidate (s042:p0337–0338). E028 |
 | AFS-SUM2-F36 | Reviewer, stage 2 | Sakura does not think that Itechō could not mean it. She hopes, and decides not to ask | **Adopted.** Error of the candidate and of the bonds ledger (s053:p0417–0423). E044 |
-| AFS-SUM2-F37 | Reviewer, stage 2 | Kaguya never concluded that the bond had been cut. He weighs whether the wolf can be Eken's | **Adopted** (SUM1:s048:p0244–0246, p0277). E025 |
+| AFS-SUM2-F37 | Reviewer, stage 2 | In the talk on the morning of July 23 Kaguya does not conclude that the bond has been cut. He weighs whether the wolf can be Eken's | **Adopted,** for that talk only (SUM1:s048:p0244–0246, p0277). In the evening, with the wolf before him, he does say that he and the boy are no longer joined (SUM1:s058:p0214–0222), as the third reading reports. E025 |
 | AFS-SUM2-F38 | Reviewer, stage 2 | Seiran has planned a murder and committed none; both quarrels on the telephone last about an hour; Raichō confesses to Eken and not to Renri | **Adopted.** E016, E040; Narration section |
 | AFS-SUM2-F39 | Reviewer, stage 2 | Raichō chose Rindō's voice because Ruri had praised the man to him, and built it himself. He went on with the plan after hearing her | **Adopted.** The most damaging facts about him had been missing. E027, E028 |
 | AFS-SUM2-F40 | Reviewer, stage 2 | Facts in his favor had been missing too: he learned to consider her feelings, and he fed the boy | **Adopted.** E026, E029 |
@@ -117,10 +117,10 @@ The accepted readings and checkpoints of the first three books are not rewritten
 | AFS-SUM1-E015, E016: why Eken left and what became of Tōko | He was sixteen and hid her fall by an illusion; the clan's elders then ordered him to go on, forged the note and removed him (s032:p0051–0126) |
 | Office ledger: the keeper's disappearance dated by the spring that followed | Dated to the time between the summer and the early autumn of Reimei 19 |
 | Bonds ledger: Kaguya believes that his wife and the boy were lovers | Overtaken (s032:p0121; s053:p0043–0048). The rows have dated notes |
-| Office ledger, opposition: who plans to kill the twins | The Turtles, led by the Summer village head, with hired soldiers and a radical wing of the Horned Hares |
-| AFS-SUM1-E046: how the Kayō family's plots ended | Zansetsu is the broker through whom several of them passed |
+| Office ledger, opposition: who plans to kill the twins | The Turtles, led by the Summer village head, with his private soldiers and men lent by allied houses in several villages (s029:p0003; s045:p0316, p0481; s053:p0069–0074). The Horned Hares work against them (s045:p0190, p0327; s053:p0687) |
+| Office ledger, event AFS-SUM1-E046: how the Kayō family's plots ended | Zansetsu is the broker through whom several of them passed |
 
-**Outcomes left open or stated too strongly at the third checkpoint.** They are recorded here as errata, because that [checkpoint](AFS_SUM1_CHECKPOINT.md) is frozen.
+**Outcomes left open or stated too strongly at the third checkpoint.** They are recorded here as errata, because that [checkpoint](AFS_SUM1_CHECKPOINT.md) is frozen. The entries on T14, T15, T23, T24 and T29 rest on evidence from `SUM2`: they say what later proved true and do not change how the forecasts stood at the end of `SUM1`. The entry on T08 and T32 corrects that score itself.
 
 | Forecast | Outcome now |
 | --- | --- |
@@ -146,7 +146,7 @@ A judgment earns credit only from evidence read after it was frozen.
 | AFS-SUM2-T05 | **Not supported.** The word is not spoken between them |
 | AFS-SUM2-T06 | **Supported,** both parts (s049:p0299–0350) |
 | AFS-SUM2-T07 | **Supported** (s053:p0786–0796) |
-| AFS-SUM2-T08 | **Partly.** The village head does not change his mind. No authority restores the marriages either: they are held while nobody is in a position to object (s053:p0116–0119) |
+| AFS-SUM2-T08 | **Partly.** The village head does not change his mind. No authority restores the marriages either: they go forward while nobody is in a position to object (s053:p0116–0119) |
 | AFS-SUM2-T09 | **Not supported.** He stays hidden from her (s053:p0194–0197, p0457) |
 | AFS-SUM2-T10 | **Supported,** both parts (s053:p0326–0376) |
 | AFS-SUM2-T11 | **Not tested.** No outsider comments on it |
@@ -169,9 +169,9 @@ A judgment earns credit only from evidence read after it was frozen.
 | AFS-SUM2-T23 | s031 | The Tōko in the shrine is Eken's own illusion | Confirmed (s032:p0037–0056) |
 | AFS-SUM2-T24 | s037 | Tōko is alive; Kaguya hears it from Eken and forgives him | Supported (s049:p0221; s053:p0043–0053) |
 | AFS-SUM2-T25 | s037 | Eken uses his power for the defenders | Supported (s047:p0435–0469) |
-| AFS-SUM2-T26 | s043 | Ruri is angry with Raichō and accepts him; the marriages take place | Partly. The marriages, yes. Her anger is not shown |
+| AFS-SUM2-T26 | s043 | Ruri is angry with Raichō and accepts him; the marriages take place | Partly. Both couples are dressed and ready on the day of the wedding (s053:p0672–0720); the ceremony is not shown. Her anger is not shown either |
 | AFS-SUM2-T27 | s043 | The fight reaches Renri, and he has to act | Supported (s047:p0433–0510) |
-| AFS-SUM2-T28 | s051 | Tōko is alive in a place kept by the clan | Partly. She is alive, in an ordinary hospital (s053:p0059–0061) |
+| AFS-SUM2-T28 | s051 | Tōko is alive in a place kept by the clan | Partly. She is alive, first in a hospital nearby and by October in one off the island (s053:p0059–0061) |
 | AFS-SUM2-T29 | s051 | Kaguya makes demands of the clan; Eken returns and Tsukihi stays | Partly. The first two are confirmed; she does not stay (s053:p0028, p0050, p0066) |
 | AFS-SUM2-T30 | s051 | Seiran is caught through Zansetsu | Partly. By him, and for himself (s053:p0607–0618) |
 | AFS-SUM2-T31 | s051 | Ruri is angry about the false voice and he apologizes | **Not tested.** No such scene is given |
@@ -213,3 +213,5 @@ The errors of the principal and of the contributors point the same way. Readers 
 | `JUSTIFIED_ROLE_REFERENCE` | The elders of the clan; the third gunman; the priest's mother; all unnamed in the witness | Kept |
 
 Every Japanese quotation has an English gloss. A claim identifier and a remark about how the front matter was examined were removed from the reading. Tōko's fall, the beating of Unami, the wolf and the treatment of the prisoner are described only as far as the argument requires, and the open question whether Tōko tried to end her life is left open.
+
+**Corrections before the merge.** A review of the pull request compared this checkpoint with the reading and the ledgers and named eight points. The principal opened the source for each. In this checkpoint the row on who plans to kill the twins, finding F37, the outcomes of T08, T26 and T28, the label of `AFS-SUM1-E046` and the introduction to the errata are corrected. The first wording had put a wing of the Horned Hares among the plotters, for which the book gives no evidence, and had denied a sentence that Kaguya speaks. Sections E025, E041 and E043 of the reading, and the office ledger, are brought into line. The contributors have not read these corrections.
