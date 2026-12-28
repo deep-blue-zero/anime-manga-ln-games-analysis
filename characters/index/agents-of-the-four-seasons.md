@@ -12,6 +12,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 
 - Entity ID: `agents-of-the-four-seasons:hazakura-ruri`
 - Entity aliases:
+  - Ruri Hazakura (en, SPELLING) — English form in the anime adaptation's cast announcement by the licensed distributor, 2026-01-20 (https://www.crunchyroll.com/news/latest/2026/1/20/agents-of-the-four-seasons-dance-of-spring-anime-main-cast-theme-song-artist); retrieved through web search, as reported in the owner directive of 2026-12-28; the curating session did not open the page. Adaptation naming evidence: it does not attest the spelling of the English light-novel translation.
   - 葉桜瑠璃 (ja, ORIGINAL_SCRIPT) — Name as printed in the Japanese Dengeki Bunko witness AFS-JP-SPR1-W01, reading はざくら るり from the witness ruby (bonds and disclosure ledger, People).
   - Hazakura Ruri (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order from the witness ruby; no official Latin-script spelling is asserted.
 
@@ -37,6 +38,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 
 - Entity ID: `agents-of-the-four-seasons:himedaka-sakura`
 - Entity aliases:
+  - Sakura Himedaka (en, SPELLING) — Original-light-novel English form: Yen Press's Volume 2 listing (https://yenpress.com/titles/9781975373191-agents-of-the-four-seasons-vol-2), directly inspected on 2026-12-28 as reported in the owner directive; the curating session did not open the page. The same form is in the anime cast announcement of 2026-01-20 (https://www.crunchyroll.com/news/latest/2026/1/20/agents-of-the-four-seasons-dance-of-spring-anime-main-cast-theme-song-artist; web-search retrieval).
   - 姫鷹さくら (ja, ORIGINAL_SCRIPT) — Name as printed in the Japanese Dengeki Bunko witness AFS-JP-SPR1-W01, reading ひめだか さくら from the witness ruby (bonds and disclosure ledger, People).
   - Himedaka Sakura (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order from the witness ruby; no official Latin-script spelling is asserted.
 
@@ -62,6 +64,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 
 - Entity ID: `agents-of-the-four-seasons:kangetsu-itecho`
 - Entity aliases:
+  - Itecho Kangetsu (en, SPELLING) — English form in the anime adaptation's cast announcement by the licensed distributor, 2026-01-20 (https://www.crunchyroll.com/news/latest/2026/1/20/agents-of-the-four-seasons-dance-of-spring-anime-main-cast-theme-song-artist); retrieved through web search, as reported in the owner directive of 2026-12-28; the curating session did not open the page. Adaptation naming evidence: it does not attest the spelling of the English light-novel translation.
   - 寒月凍蝶 (ja, ORIGINAL_SCRIPT) — Name as printed in the Japanese Dengeki Bunko witness AFS-JP-SPR1-W01, reading かんげつ いてちょう from the witness ruby (bonds and disclosure ledger, People).
   - Kanzuki Itechō (ja-latn, ALTERNATIVE) — The ruby reads the surname かんづき once (s045:p0005) against かんげつ four times; the project keeps Kangetsu until another witness decides.
   - Kangetsu Itechō (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order from the witness ruby; no official Latin-script spelling is asserted.
@@ -87,6 +90,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 
 - Entity ID: `agents-of-the-four-seasons:kantsubaki-rosei`
 - Entity aliases:
+  - Rosei Kantsubaki (en, SPELLING) — English form in the anime adaptation's cast announcement by the licensed distributor, 2026-01-20 (https://www.crunchyroll.com/news/latest/2026/1/20/agents-of-the-four-seasons-dance-of-spring-anime-main-cast-theme-song-artist); retrieved through web search, as reported in the owner directive of 2026-12-28; the curating session did not open the page. Adaptation naming evidence: it does not attest the spelling of the English light-novel translation.
   - 寒椿狼星 (ja, ORIGINAL_SCRIPT) — Name as printed in the Japanese Dengeki Bunko witness AFS-JP-SPR1-W01, reading かんつばき ろうせい from the witness ruby (bonds and disclosure ledger, People).
   - Kantsubaki Rōsei (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order from the witness ruby; no official Latin-script spelling is asserted.
 
@@ -112,6 +116,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 
 - Entity ID: `agents-of-the-four-seasons:kayo-hinagiku`
 - Entity aliases:
+  - Hinagiku Kayo (en, SPELLING) — English form in the anime adaptation's cast announcement by the licensed distributor, 2026-01-20 (https://www.crunchyroll.com/news/latest/2026/1/20/agents-of-the-four-seasons-dance-of-spring-anime-main-cast-theme-song-artist); retrieved through web search, as reported in the owner directive of 2026-12-28; the curating session did not open the page. Adaptation naming evidence: it does not attest the spelling of the English light-novel translation.
   - 雪柳雛菊 (ja, ALTERNATIVE) — Birth surname Yukiyanagi (s045:p0264); unit-end spoiler.
   - 花葉雛菊 (ja, ORIGINAL_SCRIPT) — Name as printed in the Japanese Dengeki Bunko witness AFS-JP-SPR1-W01, reading かよう ひなぎく from the witness ruby (bonds and disclosure ledger, People).
   - Kayō Hinagiku (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order from the witness ruby; no official Latin-script spelling is asserted.

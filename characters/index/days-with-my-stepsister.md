@@ -75,99 +75,6 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`v08-reading-person` — Asamura Taichi: V08 deep reading, person section (§6 Taichi Asamura)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#taichi-asamura-the-one-who-acts-and-worries-in-secret)
   - [`voice-study` — Asamura Taichi: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
-<a id="asamura-yuta"></a>
-
-### Asamura Yuta
-
-- Entity ID: `days-with-my-stepsister:asamura-yuta`
-- Entity aliases:
-  - Yuuta Asamura (en, SPELLING) — Spelling in the description text of Yen Press's English light-novel Volume 1 listing (https://yenpress.com/titles/9781975372033-days-with-my-stepsister-vol-1-light-novel), read 2026-12-26 through a web-search excerpt; the page itself was not fetched.
-  - 浅村悠太 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it (row GP-001).
-  - Asamura Yuta (ja-latn, TRANSLITERATION) — Japanese name order, spelled as the project's deep readings spell it.
-
-#### Subject: Days with My Stepsister original Japanese light novels
-
-- Analysis subject ID: `days-with-my-stepsister:asamura-yuta@original-light-novels`
-- Series: `days-with-my-stepsister`
-- Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
-- Subject aliases:
-  - _None._
-- Analytical coverage:
-  - `v01-v18-publications`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-  - `v01-v18-readings-and-ledger`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-- Reviewed current evidence:
-  - [`ledger-agreements` — Yuta: agreements and boundaries rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#agreements-and-boundaries)
-  - [`ledger-directed-ties` — Yuta: directed ties through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
-  - [`ledger-ordinary-life` — Yuta: ordinary life rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
-  - [`ledger-people` — Yuta: cumulative person row GP-001 through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
-  - [`ledger-voice` — Yuta: Japanese voice rows through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
-  - [`model` — Yuta: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_YUTA.md)
-  - [`monograph` — Yuta: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_YUTA_CHARACTER_MONOGRAPH.md)
-  - [`narration-study` — Yuta: narration, focalization and unequal knowledge study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NARRATION_FOCALIZATION_AND_EPISTEMIC_ASYMMETRY.md)
-  - [`negotiation-study` — Asamura Yuta: negotiation, family intimacy and care study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md)
-  - [`ordinary-life-study` — Yuta: ordinary life, material conditions and institutions study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS.md)
-  - [`rel-household` — Asamura Yuta: the household relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_HOUSEHOLD.md)
-  - [`rel-other-ties` — Yuta: other attachments and boundaries study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md)
-  - [`rel-yuta-saki` — Yuta: the Yuta and Saki relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_YUTA_SAKI.md)
-  - [`series-synthesis` — Asamura Yuta: series synthesis](../../series/days-with-my-stepsister/synthesis/GIMAI_SERIES_SYNTHESIS.md)
-  - [`v01-reading-language` — Yuta: V01 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v01-reading-person` — Yuta: V01 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
-  - [`v01-reading-relations` — Yuta: V01 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v02-reading-language` — Yuta: V02 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v02-reading-person` — Yuta: V02 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
-  - [`v02-reading-relations` — Yuta: V02 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v03-reading-language` — Yuta: V03 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v03-reading-person` — Yuta: V03 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
-  - [`v03-reading-relations` — Yuta: V03 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v04-reading-language` — Yuta: V04 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v04-reading-person` — Yuta: V04 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
-  - [`v04-reading-relations` — Yuta: V04 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v05-reading-language` — Yuta: V05 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v05-reading-person` — Yuta: V05 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
-  - [`v05-reading-relations` — Yuta: V05 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v06-reading-language` — Yuta: V06 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v06-reading-person` — Yuta: V06 deep reading, person section (§6 Yuta Asamura: better at seeing the other person's side, still slow to see how he is seen)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#yuta-asamura-better-at-seeing-the-other-persons-side-still-slow-to-see-how-he-is-seen)
-  - [`v06-reading-relations` — Yuta: V06 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v07-reading-language` — Yuta: V07 deep reading, Japanese wording (§9 Japanese wording: how a wish is worded)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#9-japanese-wording-how-a-wish-is-worded)
-  - [`v07-reading-person` — Yuta: V07 deep reading, person section (§6 Yuta Asamura: he mends a message, and loses sight of a silence)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#yuta-asamura-he-mends-a-message-and-loses-sight-of-a-silence)
-  - [`v07-reading-relations` — Yuta: V07 deep reading, directed relationships and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
-  - [`v08-reading-language` — Yuta: V08 deep reading, Japanese wording (§9 Japanese wording: "natural," "adjusting," and the names)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#9-japanese-wording-natural-adjusting-and-the-names)
-  - [`v08-reading-person` — Yuta: V08 deep reading, person section (§6 Yuta Asamura: he asks, and stops at the first answer)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#yuta-asamura-he-asks-and-stops-at-the-first-answer)
-  - [`v08-reading-relations` — Yuta: V08 deep reading, ties and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
-  - [`v09-reading-language` — Yuta: V09 deep reading, Japanese wording (§9 Japanese wording: two words for being on someone's side, two ways of naming)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#9-japanese-wording-two-words-for-being-on-someones-side-two-ways-of-naming)
-  - [`v09-reading-person` — Yuta: V09 deep reading, person section (§6 Yuta Asamura: he does more than his description of himself allows)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#yuta-asamura-he-does-more-than-his-description-of-himself-allows)
-  - [`v09-reading-relations` — Yuta: V09 deep reading, ties and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
-  - [`v10-reading-language` — Yuta: V10 deep reading, Japanese wording (§9 Japanese wording)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#9-japanese-wording)
-  - [`v10-reading-person` — Yuta: V10 deep reading, person section (§6 People, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#6-people)
-  - [`v10-reading-relations` — Yuta: V10 deep reading, ties and agreements (§7 Ties, by direction, and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#7-ties-by-direction-and-agreements)
-  - [`v11-reading-language` — Yuta: V11 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#9-japanese-expression)
-  - [`v11-reading-person` — Yuta: V11 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#6-the-people)
-  - [`v11-reading-relations` — Yuta: V11 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#7-ties-and-agreements)
-  - [`v12-reading-language` — Yuta: V12 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#9-japanese-expression)
-  - [`v12-reading-person` — Yuta: V12 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#6-the-people)
-  - [`v12-reading-relations` — Yuta: V12 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#7-ties-and-agreements)
-  - [`v13-reading-language` — Yuta: V13 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#9-japanese-expression)
-  - [`v13-reading-person` — Yuta: V13 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#6-the-people)
-  - [`v13-reading-relations` — Yuta: V13 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#7-ties-and-agreements)
-  - [`v14-reading-language` — Yuta: V14 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#9-japanese-expression)
-  - [`v14-reading-person` — Yuta: V14 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#6-the-people)
-  - [`v14-reading-relations` — Yuta: V14 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#7-ties-and-agreements)
-  - [`v15-reading-language` — Yuta: V15 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#9-japanese-expression)
-  - [`v15-reading-person` — Yuta: V15 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#6-the-people)
-  - [`v15-reading-relations` — Yuta: V15 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#7-ties-and-agreements)
-  - [`v16-reading-language` — Yuta: V16 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#9-japanese-expression)
-  - [`v16-reading-person` — Yuta: V16 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#6-the-people)
-  - [`v16-reading-relations` — Yuta: V16 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#7-ties-and-agreements)
-  - [`v17-reading-language` — Yuta: V17 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#9-japanese-expression)
-  - [`v17-reading-person` — Yuta: V17 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#6-the-people)
-  - [`v17-reading-relations` — Yuta: V17 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#7-ties-and-agreements)
-  - [`v18-reading-language` — Yuta: V18 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#9-japanese-expression)
-  - [`v18-reading-person` — Yuta: V18 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#6-the-people)
-  - [`v18-reading-relations` — Yuta: V18 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#7-ties-and-agreements)
-  - [`voice-study` — Yuta: Japanese voice and linguistic characterization study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md)
-
 <a id="ayase-akiko"></a>
 
 ### Ayase Akiko
@@ -207,99 +114,6 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`v06-reading-person` — Ayase Akiko: V06 deep reading, person section (§6 Akiko Ayase)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#akiko-ayase-feared-for-what-she-may-be-hiding-remembered-for-what-she-said-frankly)
   - [`v08-reading-person` — Ayase Akiko: V08 deep reading, person section (§6 Akiko Ayase)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#akiko-ayase-a-view-of-people-learned-at-night)
   - [`voice-study` — Ayase Akiko: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
-
-<a id="ayase-saki"></a>
-
-### Ayase Saki
-
-- Entity ID: `days-with-my-stepsister:ayase-saki`
-- Entity aliases:
-  - Saki Ayase (en, SPELLING) — Spelling in the description text of Yen Press's English light-novel Volume 1 listing (https://yenpress.com/titles/9781975372033-days-with-my-stepsister-vol-1-light-novel), read 2026-12-26 through a web-search excerpt; the page itself was not fetched.
-  - 綾瀬沙季 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it (row GP-002).
-  - Ayase Saki (ja-latn, TRANSLITERATION) — Japanese name order, spelled as the project's deep readings spell it.
-
-#### Subject: Days with My Stepsister original Japanese light novels
-
-- Analysis subject ID: `days-with-my-stepsister:ayase-saki@original-light-novels`
-- Series: `days-with-my-stepsister`
-- Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
-- Subject aliases:
-  - Saki Asamura (ja-latn, ALTERNATIVE) — The name on her university papers (character ledger row GP-002; her adoption is first said in V16, without a date 〔V16-012-P197〕). Project transliteration.
-- Analytical coverage:
-  - `v01-v18-publications`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-  - `v01-v18-readings-and-ledger`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-- Reviewed current evidence:
-  - [`ledger-agreements` — Saki: agreements and boundaries rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#agreements-and-boundaries)
-  - [`ledger-directed-ties` — Saki: directed ties through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
-  - [`ledger-ordinary-life` — Saki: ordinary life rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
-  - [`ledger-people` — Saki: cumulative person row GP-002 through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
-  - [`ledger-voice` — Saki: Japanese voice rows through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
-  - [`model` — Saki: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_SAKI.md)
-  - [`monograph` — Saki: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_SAKI_CHARACTER_MONOGRAPH.md)
-  - [`narration-study` — Saki: narration, focalization and unequal knowledge study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NARRATION_FOCALIZATION_AND_EPISTEMIC_ASYMMETRY.md)
-  - [`negotiation-study` — Ayase Saki: negotiation, family intimacy and care study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md)
-  - [`ordinary-life-study` — Saki: ordinary life, material conditions and institutions study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS.md)
-  - [`rel-household` — Ayase Saki: the household relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_HOUSEHOLD.md)
-  - [`rel-other-ties` — Saki: other attachments and boundaries study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md)
-  - [`rel-yuta-saki` — Saki: the Yuta and Saki relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_YUTA_SAKI.md)
-  - [`series-synthesis` — Ayase Saki: series synthesis](../../series/days-with-my-stepsister/synthesis/GIMAI_SERIES_SYNTHESIS.md)
-  - [`v01-reading-language` — Saki: V01 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v01-reading-person` — Saki: V01 deep reading, person section (§6 綾瀬沙季)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E6%B2%99%E5%AD%A3)
-  - [`v01-reading-relations` — Saki: V01 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v02-reading-language` — Saki: V02 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v02-reading-person` — Saki: V02 deep reading, person section (§6 綾瀬沙季)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E6%B2%99%E5%AD%A3)
-  - [`v02-reading-relations` — Saki: V02 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v03-reading-language` — Saki: V03 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v03-reading-person` — Saki: V03 deep reading, person section (§6 綾瀬沙季)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E6%B2%99%E5%AD%A3)
-  - [`v03-reading-relations` — Saki: V03 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v04-reading-language` — Saki: V04 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v04-reading-person` — Saki: V04 deep reading, person section (§6 綾瀬沙季)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E6%B2%99%E5%AD%A3)
-  - [`v04-reading-relations` — Saki: V04 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v05-reading-language` — Saki: V05 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v05-reading-person` — Saki: V05 deep reading, person section (§6 綾瀬沙季)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E6%B2%99%E5%AD%A3)
-  - [`v05-reading-relations` — Saki: V05 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v06-reading-language` — Saki: V06 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v06-reading-person` — Saki: V06 deep reading, person section (§6 Saki Ayase: she prepares for an ending and prays for things to go on)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#saki-ayase-she-prepares-for-an-ending-and-prays-for-things-to-go-on)
-  - [`v06-reading-relations` — Saki: V06 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v07-reading-language` — Saki: V07 deep reading, Japanese wording (§9 Japanese wording: how a wish is worded)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#9-japanese-wording-how-a-wish-is-worded)
-  - [`v07-reading-person` — Saki: V07 deep reading, person section (§6 Saki Ayase: she can begin, and then provides the exit)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#saki-ayase-she-can-begin-and-then-provides-the-exit)
-  - [`v07-reading-relations` — Saki: V07 deep reading, directed relationships and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
-  - [`v08-reading-language` — Saki: V08 deep reading, Japanese wording (§9 Japanese wording: "natural," "adjusting," and the names)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#9-japanese-wording-natural-adjusting-and-the-names)
-  - [`v08-reading-person` — Saki: V08 deep reading, person section (§6 Saki Ayase: she can admit a need and cannot pardon it)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#saki-ayase-she-can-admit-a-need-and-cannot-pardon-it)
-  - [`v08-reading-relations` — Saki: V08 deep reading, ties and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
-  - [`v09-reading-language` — Saki: V09 deep reading, Japanese wording (§9 Japanese wording: two words for being on someone's side, two ways of naming)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#9-japanese-wording-two-words-for-being-on-someones-side-two-ways-of-naming)
-  - [`v09-reading-person` — Saki: V09 deep reading, person section (§6 Saki Ayase: helped in June, she wants in July to be someone who matters)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#saki-ayase-helped-in-june-she-wants-in-july-to-be-someone-who-matters)
-  - [`v09-reading-relations` — Saki: V09 deep reading, ties and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
-  - [`v10-reading-language` — Saki: V10 deep reading, Japanese wording (§9 Japanese wording)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#9-japanese-wording)
-  - [`v10-reading-person` — Saki: V10 deep reading, person section (§6 People, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#6-people)
-  - [`v10-reading-relations` — Saki: V10 deep reading, ties and agreements (§7 Ties, by direction, and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#7-ties-by-direction-and-agreements)
-  - [`v11-reading-language` — Saki: V11 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#9-japanese-expression)
-  - [`v11-reading-person` — Saki: V11 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#6-the-people)
-  - [`v11-reading-relations` — Saki: V11 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#7-ties-and-agreements)
-  - [`v12-reading-language` — Saki: V12 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#9-japanese-expression)
-  - [`v12-reading-person` — Saki: V12 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#6-the-people)
-  - [`v12-reading-relations` — Saki: V12 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#7-ties-and-agreements)
-  - [`v13-reading-language` — Saki: V13 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#9-japanese-expression)
-  - [`v13-reading-person` — Saki: V13 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#6-the-people)
-  - [`v13-reading-relations` — Saki: V13 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#7-ties-and-agreements)
-  - [`v14-reading-language` — Saki: V14 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#9-japanese-expression)
-  - [`v14-reading-person` — Saki: V14 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#6-the-people)
-  - [`v14-reading-relations` — Saki: V14 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#7-ties-and-agreements)
-  - [`v15-reading-language` — Saki: V15 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#9-japanese-expression)
-  - [`v15-reading-person` — Saki: V15 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#6-the-people)
-  - [`v15-reading-relations` — Saki: V15 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#7-ties-and-agreements)
-  - [`v16-reading-language` — Saki: V16 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#9-japanese-expression)
-  - [`v16-reading-person` — Saki: V16 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#6-the-people)
-  - [`v16-reading-relations` — Saki: V16 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#7-ties-and-agreements)
-  - [`v17-reading-language` — Saki: V17 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#9-japanese-expression)
-  - [`v17-reading-person` — Saki: V17 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#6-the-people)
-  - [`v17-reading-relations` — Saki: V17 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#7-ties-and-agreements)
-  - [`v18-reading-language` — Saki: V18 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#9-japanese-expression)
-  - [`v18-reading-person` — Saki: V18 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#6-the-people)
-  - [`v18-reading-relations` — Saki: V18 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#7-ties-and-agreements)
-  - [`voice-study` — Saki: Japanese voice and linguistic characterization study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md)
 
 <a id="fujinami-kaho"></a>
 
@@ -609,6 +423,99 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`v09-reading-person` — Narasaka Maaya: V09 deep reading, person section (§6 Maaya Narasaka)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#maaya-narasaka-she-sees-to-everyone-and-for-once-asks-for-someone)
   - [`voice-study` — Narasaka Maaya: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
+<a id="ayase-saki"></a>
+
+### Saki Ayase
+
+- Entity ID: `days-with-my-stepsister:ayase-saki`
+- Entity aliases:
+  - Saki Ayase (en, SPELLING) — Preferred name by owner decision of 2026-12-28. Official spelling in the description of Yen Press's English light-novel Volume 1 listing (https://yenpress.com/titles/9781975372033-days-with-my-stepsister-vol-1-light-novel). The owner directive reports the page retrieved and inspected on 2026-12-28; the curating session saw only a web-search excerpt (2026-12-26) and did not open the page.
+  - 綾瀬沙季 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it (row GP-002).
+  - Ayase Saki (ja-latn, TRANSLITERATION) — Japanese name order, spelled as the project's deep readings spell it.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:ayase-saki@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - Saki Asamura (ja-latn, ALTERNATIVE) — The name on her university papers (character ledger row GP-002; her adoption is first said in V16, without a date 〔V16-012-P197〕). Project transliteration.
+- Analytical coverage:
+  - `v01-v18-publications`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+  - `v01-v18-readings-and-ledger`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-agreements` — Saki: agreements and boundaries rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#agreements-and-boundaries)
+  - [`ledger-directed-ties` — Saki: directed ties through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Saki: ordinary life rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
+  - [`ledger-people` — Saki: cumulative person row GP-002 through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Saki: Japanese voice rows through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`model` — Saki: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_SAKI.md)
+  - [`monograph` — Saki: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_SAKI_CHARACTER_MONOGRAPH.md)
+  - [`narration-study` — Saki: narration, focalization and unequal knowledge study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NARRATION_FOCALIZATION_AND_EPISTEMIC_ASYMMETRY.md)
+  - [`negotiation-study` — Ayase Saki: negotiation, family intimacy and care study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md)
+  - [`ordinary-life-study` — Saki: ordinary life, material conditions and institutions study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS.md)
+  - [`rel-household` — Ayase Saki: the household relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_HOUSEHOLD.md)
+  - [`rel-other-ties` — Saki: other attachments and boundaries study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md)
+  - [`rel-yuta-saki` — Saki: the Yuta and Saki relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_YUTA_SAKI.md)
+  - [`series-synthesis` — Ayase Saki: series synthesis](../../series/days-with-my-stepsister/synthesis/GIMAI_SERIES_SYNTHESIS.md)
+  - [`v01-reading-language` — Saki: V01 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v01-reading-person` — Saki: V01 deep reading, person section (§6 綾瀬沙季)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E6%B2%99%E5%AD%A3)
+  - [`v01-reading-relations` — Saki: V01 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v02-reading-language` — Saki: V02 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v02-reading-person` — Saki: V02 deep reading, person section (§6 綾瀬沙季)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E6%B2%99%E5%AD%A3)
+  - [`v02-reading-relations` — Saki: V02 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v03-reading-language` — Saki: V03 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v03-reading-person` — Saki: V03 deep reading, person section (§6 綾瀬沙季)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E6%B2%99%E5%AD%A3)
+  - [`v03-reading-relations` — Saki: V03 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v04-reading-language` — Saki: V04 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v04-reading-person` — Saki: V04 deep reading, person section (§6 綾瀬沙季)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E6%B2%99%E5%AD%A3)
+  - [`v04-reading-relations` — Saki: V04 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v05-reading-language` — Saki: V05 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v05-reading-person` — Saki: V05 deep reading, person section (§6 綾瀬沙季)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E6%B2%99%E5%AD%A3)
+  - [`v05-reading-relations` — Saki: V05 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v06-reading-language` — Saki: V06 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v06-reading-person` — Saki: V06 deep reading, person section (§6 Saki Ayase: she prepares for an ending and prays for things to go on)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#saki-ayase-she-prepares-for-an-ending-and-prays-for-things-to-go-on)
+  - [`v06-reading-relations` — Saki: V06 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v07-reading-language` — Saki: V07 deep reading, Japanese wording (§9 Japanese wording: how a wish is worded)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#9-japanese-wording-how-a-wish-is-worded)
+  - [`v07-reading-person` — Saki: V07 deep reading, person section (§6 Saki Ayase: she can begin, and then provides the exit)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#saki-ayase-she-can-begin-and-then-provides-the-exit)
+  - [`v07-reading-relations` — Saki: V07 deep reading, directed relationships and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
+  - [`v08-reading-language` — Saki: V08 deep reading, Japanese wording (§9 Japanese wording: "natural," "adjusting," and the names)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#9-japanese-wording-natural-adjusting-and-the-names)
+  - [`v08-reading-person` — Saki: V08 deep reading, person section (§6 Saki Ayase: she can admit a need and cannot pardon it)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#saki-ayase-she-can-admit-a-need-and-cannot-pardon-it)
+  - [`v08-reading-relations` — Saki: V08 deep reading, ties and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
+  - [`v09-reading-language` — Saki: V09 deep reading, Japanese wording (§9 Japanese wording: two words for being on someone's side, two ways of naming)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#9-japanese-wording-two-words-for-being-on-someones-side-two-ways-of-naming)
+  - [`v09-reading-person` — Saki: V09 deep reading, person section (§6 Saki Ayase: helped in June, she wants in July to be someone who matters)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#saki-ayase-helped-in-june-she-wants-in-july-to-be-someone-who-matters)
+  - [`v09-reading-relations` — Saki: V09 deep reading, ties and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
+  - [`v10-reading-language` — Saki: V10 deep reading, Japanese wording (§9 Japanese wording)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#9-japanese-wording)
+  - [`v10-reading-person` — Saki: V10 deep reading, person section (§6 People, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#6-people)
+  - [`v10-reading-relations` — Saki: V10 deep reading, ties and agreements (§7 Ties, by direction, and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#7-ties-by-direction-and-agreements)
+  - [`v11-reading-language` — Saki: V11 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#9-japanese-expression)
+  - [`v11-reading-person` — Saki: V11 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#6-the-people)
+  - [`v11-reading-relations` — Saki: V11 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#7-ties-and-agreements)
+  - [`v12-reading-language` — Saki: V12 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#9-japanese-expression)
+  - [`v12-reading-person` — Saki: V12 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#6-the-people)
+  - [`v12-reading-relations` — Saki: V12 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#7-ties-and-agreements)
+  - [`v13-reading-language` — Saki: V13 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#9-japanese-expression)
+  - [`v13-reading-person` — Saki: V13 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#6-the-people)
+  - [`v13-reading-relations` — Saki: V13 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#7-ties-and-agreements)
+  - [`v14-reading-language` — Saki: V14 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#9-japanese-expression)
+  - [`v14-reading-person` — Saki: V14 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#6-the-people)
+  - [`v14-reading-relations` — Saki: V14 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#7-ties-and-agreements)
+  - [`v15-reading-language` — Saki: V15 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#9-japanese-expression)
+  - [`v15-reading-person` — Saki: V15 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#6-the-people)
+  - [`v15-reading-relations` — Saki: V15 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#7-ties-and-agreements)
+  - [`v16-reading-language` — Saki: V16 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#9-japanese-expression)
+  - [`v16-reading-person` — Saki: V16 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#6-the-people)
+  - [`v16-reading-relations` — Saki: V16 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#7-ties-and-agreements)
+  - [`v17-reading-language` — Saki: V17 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#9-japanese-expression)
+  - [`v17-reading-person` — Saki: V17 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#6-the-people)
+  - [`v17-reading-relations` — Saki: V17 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#7-ties-and-agreements)
+  - [`v18-reading-language` — Saki: V18 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#9-japanese-expression)
+  - [`v18-reading-person` — Saki: V18 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#6-the-people)
+  - [`v18-reading-relations` — Saki: V18 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#7-ties-and-agreements)
+  - [`voice-study` — Saki: Japanese voice and linguistic characterization study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md)
+
 <a id="yomiuri-shiori"></a>
 
 ### Yomiuri Shiori
@@ -674,3 +581,96 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`ledger-voice` — Yoshida Masaya: voice rows GV-069 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Yoshida Masaya: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_YOSHIDA_CHARACTER_MONOGRAPH.md)
   - [`voice-study` — Yoshida Masaya: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
+
+<a id="asamura-yuta"></a>
+
+### Yuuta Asamura
+
+- Entity ID: `days-with-my-stepsister:asamura-yuta`
+- Entity aliases:
+  - Yuuta Asamura (en, SPELLING) — Preferred name by owner decision of 2026-12-28. Official spelling in the description of Yen Press's English light-novel Volume 1 listing (https://yenpress.com/titles/9781975372033-days-with-my-stepsister-vol-1-light-novel). The owner directive reports the page retrieved and inspected on 2026-12-28; the curating session saw only a web-search excerpt (2026-12-26) and did not open the page.
+  - 浅村悠太 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it (row GP-001).
+  - Asamura Yuta (ja-latn, TRANSLITERATION) — Japanese name order, spelled as the project's deep readings spell it.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:asamura-yuta@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01-v18-publications`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+  - `v01-v18-readings-and-ledger`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-agreements` — Yuta: agreements and boundaries rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#agreements-and-boundaries)
+  - [`ledger-directed-ties` — Yuta: directed ties through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Yuta: ordinary life rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
+  - [`ledger-people` — Yuta: cumulative person row GP-001 through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Yuta: Japanese voice rows through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`model` — Yuta: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_YUTA.md)
+  - [`monograph` — Yuta: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_YUTA_CHARACTER_MONOGRAPH.md)
+  - [`narration-study` — Yuta: narration, focalization and unequal knowledge study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NARRATION_FOCALIZATION_AND_EPISTEMIC_ASYMMETRY.md)
+  - [`negotiation-study` — Asamura Yuta: negotiation, family intimacy and care study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md)
+  - [`ordinary-life-study` — Yuta: ordinary life, material conditions and institutions study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS.md)
+  - [`rel-household` — Asamura Yuta: the household relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_HOUSEHOLD.md)
+  - [`rel-other-ties` — Yuta: other attachments and boundaries study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md)
+  - [`rel-yuta-saki` — Yuta: the Yuta and Saki relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_YUTA_SAKI.md)
+  - [`series-synthesis` — Asamura Yuta: series synthesis](../../series/days-with-my-stepsister/synthesis/GIMAI_SERIES_SYNTHESIS.md)
+  - [`v01-reading-language` — Yuta: V01 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v01-reading-person` — Yuta: V01 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
+  - [`v01-reading-relations` — Yuta: V01 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v02-reading-language` — Yuta: V02 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v02-reading-person` — Yuta: V02 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
+  - [`v02-reading-relations` — Yuta: V02 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v03-reading-language` — Yuta: V03 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v03-reading-person` — Yuta: V03 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
+  - [`v03-reading-relations` — Yuta: V03 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v04-reading-language` — Yuta: V04 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v04-reading-person` — Yuta: V04 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
+  - [`v04-reading-relations` — Yuta: V04 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v05-reading-language` — Yuta: V05 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v05-reading-person` — Yuta: V05 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
+  - [`v05-reading-relations` — Yuta: V05 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v06-reading-language` — Yuta: V06 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v06-reading-person` — Yuta: V06 deep reading, person section (§6 Yuta Asamura: better at seeing the other person's side, still slow to see how he is seen)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#yuta-asamura-better-at-seeing-the-other-persons-side-still-slow-to-see-how-he-is-seen)
+  - [`v06-reading-relations` — Yuta: V06 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v07-reading-language` — Yuta: V07 deep reading, Japanese wording (§9 Japanese wording: how a wish is worded)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#9-japanese-wording-how-a-wish-is-worded)
+  - [`v07-reading-person` — Yuta: V07 deep reading, person section (§6 Yuta Asamura: he mends a message, and loses sight of a silence)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#yuta-asamura-he-mends-a-message-and-loses-sight-of-a-silence)
+  - [`v07-reading-relations` — Yuta: V07 deep reading, directed relationships and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
+  - [`v08-reading-language` — Yuta: V08 deep reading, Japanese wording (§9 Japanese wording: "natural," "adjusting," and the names)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#9-japanese-wording-natural-adjusting-and-the-names)
+  - [`v08-reading-person` — Yuta: V08 deep reading, person section (§6 Yuta Asamura: he asks, and stops at the first answer)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#yuta-asamura-he-asks-and-stops-at-the-first-answer)
+  - [`v08-reading-relations` — Yuta: V08 deep reading, ties and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
+  - [`v09-reading-language` — Yuta: V09 deep reading, Japanese wording (§9 Japanese wording: two words for being on someone's side, two ways of naming)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#9-japanese-wording-two-words-for-being-on-someones-side-two-ways-of-naming)
+  - [`v09-reading-person` — Yuta: V09 deep reading, person section (§6 Yuta Asamura: he does more than his description of himself allows)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#yuta-asamura-he-does-more-than-his-description-of-himself-allows)
+  - [`v09-reading-relations` — Yuta: V09 deep reading, ties and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
+  - [`v10-reading-language` — Yuta: V10 deep reading, Japanese wording (§9 Japanese wording)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#9-japanese-wording)
+  - [`v10-reading-person` — Yuta: V10 deep reading, person section (§6 People, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#6-people)
+  - [`v10-reading-relations` — Yuta: V10 deep reading, ties and agreements (§7 Ties, by direction, and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#7-ties-by-direction-and-agreements)
+  - [`v11-reading-language` — Yuta: V11 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#9-japanese-expression)
+  - [`v11-reading-person` — Yuta: V11 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#6-the-people)
+  - [`v11-reading-relations` — Yuta: V11 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#7-ties-and-agreements)
+  - [`v12-reading-language` — Yuta: V12 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#9-japanese-expression)
+  - [`v12-reading-person` — Yuta: V12 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#6-the-people)
+  - [`v12-reading-relations` — Yuta: V12 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#7-ties-and-agreements)
+  - [`v13-reading-language` — Yuta: V13 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#9-japanese-expression)
+  - [`v13-reading-person` — Yuta: V13 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#6-the-people)
+  - [`v13-reading-relations` — Yuta: V13 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#7-ties-and-agreements)
+  - [`v14-reading-language` — Yuta: V14 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#9-japanese-expression)
+  - [`v14-reading-person` — Yuta: V14 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#6-the-people)
+  - [`v14-reading-relations` — Yuta: V14 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#7-ties-and-agreements)
+  - [`v15-reading-language` — Yuta: V15 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#9-japanese-expression)
+  - [`v15-reading-person` — Yuta: V15 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#6-the-people)
+  - [`v15-reading-relations` — Yuta: V15 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#7-ties-and-agreements)
+  - [`v16-reading-language` — Yuta: V16 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#9-japanese-expression)
+  - [`v16-reading-person` — Yuta: V16 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#6-the-people)
+  - [`v16-reading-relations` — Yuta: V16 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#7-ties-and-agreements)
+  - [`v17-reading-language` — Yuta: V17 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#9-japanese-expression)
+  - [`v17-reading-person` — Yuta: V17 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#6-the-people)
+  - [`v17-reading-relations` — Yuta: V17 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#7-ties-and-agreements)
+  - [`v18-reading-language` — Yuta: V18 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#9-japanese-expression)
+  - [`v18-reading-person` — Yuta: V18 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#6-the-people)
+  - [`v18-reading-relations` — Yuta: V18 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#7-ties-and-agreements)
+  - [`voice-study` — Yuta: Japanese voice and linguistic characterization study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md)
