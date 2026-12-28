@@ -14,6 +14,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | --- | ---: |
 | [`86-eighty-six`](characters/index/86-eighty-six.md) | 16 |
 | [`a-sisters-all-you-need`](characters/index/a-sisters-all-you-need.md) | 3 |
+| [`agents-of-the-four-seasons`](characters/index/agents-of-the-four-seasons.md) | 5 |
 | [`ascendance-of-a-bookworm`](characters/index/ascendance-of-a-bookworm.md) | 9 |
 | [`attack-on-titan`](characters/index/attack-on-titan.md) | 9 |
 | [`azur-lane`](characters/index/azur-lane.md) | 5 |
@@ -358,6 +359,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hayami Kanade](characters/index/the-idolmaster.md#hayami-kanade) | Cinderella Girls mobile games | `the-idolmaster:hayami-kanade@cinderella-girls-mobile-games` | — |
 | [Hayasaka Mei](characters/index/idoly-pride.md#hayasaka-mei) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:hayasaka-mei@v2-cross-media` | — |
 | [Hayashi](characters/index/girls-band-cry.md#hayashi) | Girls Band Cry television anime | `girls-band-cry:hayashi@television-anime` | — |
+| [Hazakura Ruri](characters/index/agents-of-the-four-seasons.md#hazakura-ruri) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:hazakura-ruri@japanese-light-novels` | 葉桜瑠璃; Hazakura Ruri |
 | [Hazuki Hana](characters/index/love-live-superstar.md#hazuki-hana) | Love Live! Superstar!! television anime | `love-live-superstar:hazuki-hana@television-anime` | 葉月花 |
 | [Hazuki Ren](characters/index/love-live-superstar.md#hazuki-ren) | Love Live! Superstar!! television anime | `love-live-superstar:hazuki-ren@television-anime` | 葉月恋 |
 | [Hazuki Ren's father](characters/index/love-live-superstar.md#ren-father) | Love Live! Superstar!! television anime | `love-live-superstar:ren-father@television-anime` | — |
@@ -375,6 +377,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hildegard von Mariendorf](characters/index/legend-of-the-galactic-heroes.md#hildegard-von-mariendorf) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:hildegard-von-mariendorf@original-novels` | Empress Hildegard; Hilda |
 | [Hilma Cygnaeus](characters/index/overlord.md#hilma-cygnaeus) | Japanese light novels | `overlord:hilma-cygnaeus@japanese-light-novels` | Hilma Cygnaeus; ヒルマ・シュグネウス |
 | [Himari](characters/index/blue-archive.md#himari) | Blue Archive game | `blue-archive:himari@game` | 明星ヒマリ |
+| [Himedaka Sakura](characters/index/agents-of-the-four-seasons.md#himedaka-sakura) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:himedaka-sakura@japanese-light-novels` | 姫鷹さくら; Himedaka Sakura |
 | [Himemiya Karen](characters/index/makeine.md#himemiya-karen) | Makeine light novel | `makeine:himemiya-karen@light-novel` | 姫宮 華恋 |
 | [Himeno](characters/index/chainsaw-man.md#himeno) | Japanese main manga | `chainsaw-man:himeno@japanese-manga` | 姫野 |
 | [Himeno](characters/index/three-days-of-happiness.md#himeno) | Three Days of Happiness original novel | `three-days-of-happiness:himeno@original-novel` | ヒメノ |
@@ -458,8 +461,10 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [kana](characters/index/idoly-pride.md#kana) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:kana@v2-cross-media` | — |
 | [Kanade](characters/index/project-sekai.md#kanade) | Project SEKAI game — Nightcord at 25:00 | `project-sekai:kanade@game` | — |
 | [Kaneko Mayu](characters/index/days-with-my-stepsister.md#kaneko-mayu) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:kaneko-mayu@original-light-novels` | 金子麻友; Kaneko Mayu |
+| [Kangetsu Itechō](characters/index/agents-of-the-four-seasons.md#kangetsu-itecho) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:kangetsu-itecho@japanese-light-novels` | 寒月凍蝶; Kanzuki Itechō; Kangetsu Itechō |
 | [Kani Nayuta](characters/index/a-sisters-all-you-need.md#kani-nayuta) | A Sister's All You Need original light novels through Volume 6 | `a-sisters-all-you-need:kani-nayuta@original-light-novels-v01-v06` | 可児那由多 |
 | [Kanna](characters/index/blue-archive.md#kanna) | Blue Archive game | `blue-archive:kanna@game` | — |
+| [Kantsubaki Rōsei](characters/index/agents-of-the-four-seasons.md#kantsubaki-rosei) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:kantsubaki-rosei@japanese-light-novels` | 寒椿狼星; Kantsubaki Rōsei |
 | [Kanzaki Ranko](characters/index/the-idolmaster.md#kanzaki-ranko) | Cinderella Girls mobile games | `the-idolmaster:kanzaki-ranko@cinderella-girls-mobile-games` | — |
 | [Kanzaki Rio](characters/index/idoly-pride.md#kanzaki-rio) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:kanzaki-rio@v2-cross-media` | — |
 | [Kaori Nakaseko](characters/index/sound-euphonium.md#kaori-nakaseko) | Sound! Euphonium original novels | `sound-euphonium:kaori-nakaseko@original-novels` | 中世古香織 |
@@ -479,6 +484,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kaya](characters/index/blue-archive.md#kaya) | Blue Archive game | `blue-archive:kaya@game` | — |
 | [Kaya Rinha](characters/index/the-idolmaster.md#kaya-rinha) | Gakuen Idolmaster mobile-game targeted scene analysis | `the-idolmaster:kaya-rinha@mobile-game` | — |
 | [Kayoko](characters/index/blue-archive.md#kayoko) | Blue Archive game | `blue-archive:kayoko@game` | — |
+| [Kayō Hinagiku](characters/index/agents-of-the-four-seasons.md#kayo-hinagiku) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:kayo-hinagiku@japanese-light-novels` | 雪柳雛菊; 花葉雛菊; Kayō Hinagiku |
 | [Kazuhiko Hodaka](characters/index/birdie-wing.md#kazuhiko-hodaka) | Birdie Wing television anime | `birdie-wing:kazuhiko-hodaka@television-anime` | Kazuhiko Amawashi; カズヒコ・ホダカ; 天鷲一彦; 穂鷹一彦 |
 | [Kazuya Kinoshita](characters/index/rent-a-girlfriend.md#kazuya-kinoshita) | Main manga continuity | `rent-a-girlfriend:kazuya-kinoshita@manga` | — |
 | [Keele](characters/index/konosuba.md#keele) | Original light-novel continuity, scoped cohort monograph | `konosuba:keele@original-light-novel` | — |
