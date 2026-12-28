@@ -186,9 +186,9 @@ Recorded assessments of subjects in the `birdie-wing` namespace of the [Characte
 
 - Registry file: [`characters/reconstruction_capabilities/birdie-wing/anri@television-anime.jsonl`](../reconstruction_capabilities/birdie-wing/anri@television-anime.jsonl)
 
-<a id="birdie-wing-anri-television-anime-monograph-readings-ledger-20261227-03"></a>
+<a id="birdie-wing-anri-television-anime-monograph-readings-ledger-20261227-04"></a>
 
-#### Assessment `birdie-wing-anri-television-anime-monograph-readings-ledger-20261227-03`
+#### Assessment `birdie-wing-anri-television-anime-monograph-readings-ledger-20261227-04`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `birdie-wing:anri`
@@ -203,20 +203,20 @@ Recorded assessments of subjects in the `birdie-wing` namespace of the [Characte
   - `DIALOGUE` condition: Fix the stage and the listener. To Rose: 姐さん, junior speech with 〜んすか or 〜っす, and fuller polite endings after a rebuke or in an appeal. Do not have her use Rose's name.
   - `DIALOGUE` condition: To Eve before the rooftop: short, coarse hostility with てめえ or お前. On the rooftop: the same abuse through tears, and あんた once she is giving the warning.
   - `DIALOGUE` condition: To customers of a street con: cheerful, polite patter, with scorn only in unspoken thought.
-  - `DIALOGUE` condition: Use うち only as sampled in state 2 or 3 and あたし only on the rooftop. Excluded: lines to Catherine, Aoi or Vipère, calm friendly talk, golf advice, and any line after she leaves the city.
+  - `DIALOGUE` condition: Use うち only as sampled in state 2 or 3 and あたし only on the rooftop. Excluded: lines to Catherine, Aoi or Vipère, calm friendly talk, golf advice, and any line after the rooftop scene.
   - `CROSS_SCENARIO` condition: Rose gives her a practical task, legal or not, short of killing: expect a blunt question about what it is for, then competent execution. Moderate confidence for manner, moderate to low for a new task; scouting, driving and the laser are the samples.
   - `CROSS_SCENARIO` condition: Someone insults Rose, or Rose is hurt: expect an immediate outburst or an anxious question, and an apology if Rose snaps at her. Moderate confidence; it recurs from BW-E04 to BW-E08.
   - `CROSS_SCENARIO` condition: A rival breaks up her trick in public: expect the patter to give way to abuse and an appeal to the rules of the trade. Low to moderate confidence; one scene. Do not predict violence.
   - `CROSS_SCENARIO` condition: In state 4 only, she threatens a hated rival who stays calm: expect tears, abuse, the threat abandoned and a grudging useful warning. Low confidence; one scene, with a rival whom Rose favored.
-  - `CROSS_SCENARIO` condition: Excluded: how she answers an order to kill, since none is ever given to her; a rival who panics or strikes first; a choice between Rose's life and her own beyond the one flight shown; and anything after she leaves Nafrece.
-  - `CROSS_SCENARIO` bounds: chronology Declare the stage: service under Rose \(from the scene one year earlier to BW-E06\), the B18 rematch, or the night after Rose's defeat. The old grudge against Eve is known to her at every stage. Catherine's order to kill is known only on the rooftop.; interlocutor Rose as senior and protector; Eve as resented rival; customers as marks. A new senior or a new rival is a separate, lower-confidence transfer, because devotion to Rose in particular drives most of what is shown.; settings Nafrece's underground golf and gambling world, before she leaves the city.; No play with a club in her hands, no sanctioned golf post, and no operational detail about rigging or blinding a player.
+  - `CROSS_SCENARIO` condition: Excluded: how she answers an order to kill, since none is ever given to her; a rival who panics or strikes first; a choice between Rose's life and her own beyond the flight she declares; and anything after the rooftop scene.
+  - `CROSS_SCENARIO` bounds: chronology Declare the stage: service under Rose \(from the scene one year earlier to BW-E06\), the B18 rematch, or the night after Rose's defeat. The old grudge against Eve is known to her at every stage. Catherine's order to kill is known only on the rooftop.; interlocutor Rose as senior and protector; Eve as resented rival; customers as marks. A new senior or a new rival is a separate, lower-confidence transfer, because devotion to Rose in particular drives most of what is shown.; settings Nafrece's underground golf and gambling world, up to the rooftop scene.; No play with a club in her hands, no sanctioned golf post, and no operational detail about rigging or blinding a player.
   - `PROFESSIONAL_CONTEXT` condition: Junior work for Rose: running a rigged stall, scouting a score, covert interference, driving, carrying the bag. Expect grumbling about sense and profit, then obedience. Moderate confidence.
   - `PROFESSIONAL_CONTEXT` condition: Include her located weaknesses: she loses the timing of her trick when startled \(BW-E02 C0252-C0254\), misses what Rose is planning \(BW-E06 C0090-C0094\), and as a caddie offers feeling and no tactics.
   - `PROFESSIONAL_CONTEXT` condition: Excluded: work for anyone else, leading others, lawful employment, and open refusal of Rose's order.
 - Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` C; `VOICE_REGISTER` B; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` C; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` B; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
 - Known limits:
   - `curated-subset-gap` (evidence gap): evidence-gaps at basis\_commit lists 21 eligible files that are not curated on her row, none dedicated to her. Discovery reviewed and declined the BW-E03, BW-E06, BW-E07 and BW-E23 readings and the evidence and competitive-state ledgers as adding nothing beyond the cited items \(PR \#1173\). The rest are checkpoints, other characters' monographs and project records that mention her.
-  - `fate-unknown` (evidence-backed limitation): She leaves Nafrece at the end of the rooftop scene \(BW-E08 C0258-C0262\). Whether she learned what happened to Rose, and what she did next, is not shown.
+  - `fate-unknown` (evidence-backed limitation): On the rooftop she says that she too will leave the city, and she parts from Eve \(BW-E08 C0258-C0262\). No scene shows her leaving Nafrece. The monograph and the ledger speak of her flight as done; this record treats it as a stated intention. Whether she learned what happened to Rose, and what she did next, is not shown.
   - `forearm-knowledge-open` (evidence-backed limitation): Whether she knew of Rose's artificial forearm before BW-E07 Hole 9 is open \(BW-PS-043\). Do not write her as having known or as having been deceived.
   - `marked-items-not-independent` (evidence-backed limitation): Five of the six items are marked do\_not\_use\_as\_literary\_evidence: true and the monograph is built on them. They add no second witness, and no claim here rests on them alone.
   - `no-order-to-kill` (evidence-backed limitation): She lowers the knife against a rival she chose to threaten herself. No one orders her to kill, so a refusal of such an order is an inference and not observed conduct.
