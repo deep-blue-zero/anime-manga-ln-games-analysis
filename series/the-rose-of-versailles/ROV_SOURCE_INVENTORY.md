@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
 source_boundary: "Japanese volumes 01-09 metadata verified; no narrative admission or inspection"
@@ -77,7 +77,31 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 | ROV-SRC-09 | Anime, films, stage, translations, serialization, other editions, outside summaries, reception and general history excluded | New lane or witness and comparison scope required; contamination and boundary checks at every checkpoint |
 | ROV-SRC-10 | Historical accuracy | OUT_OF_SCOPE; named history is page evidence of the depiction only |
 | ROV-SRC-11 | Image and Japanese inspection capability unprobed; smaller packages may have lower resolution | Verify adequate STILL_IMAGE page, lettering, handwritten-text, ruby and katakana inspection for each packaging group |
-| ROV-SRC-12 | No owner run; lock CLOSED | NONE_AWAITING_RUN_AUTHORIZATION |
+| ROV-SRC-12 | Owner run ROV-RUN-20261228-V01-V09 authorized | See the run authorization record |
+
+## Run authorization
+
+`ROV-RUN-20261228-V01-V09`, recorded 2026-12-28 from the owner's instruction of that date. Mode `continuous_sequential`; start V01; terminal boundary V09; no confirmation between ordinary units. The owner authorizes a multi-agent reading of the nine supplied volumes, each a single atomic transaction, then terminal closeout, specialist and integrated studies, qualified character and relationship monographs, bounded reconstruction models with labelled tests, and a frozen handoff for a separate crew that will read the same sources blind. Further volumes, separate side-story collections, other editions, translations, adaptations, reception and outside history stay excluded. An in-volume side story or later episode is a separate `/ side` unit behind the side-story gate and does not move the terminal boundary. No reduced reading configuration is approved. Local copies supplied by the owner are the access route.
+
+## Witness binding and admission records
+
+Each alias is bound in the private evidence plane to one immutable package digest. On 2026-12-28 all nine digests equalled those in the import manifest, every ZIP member passed its CRC, and the spine of every package resolved one image per document in the recorded counts, 1,774 occurrences in all. Every package declares right-to-left progression and facing pages: the cover stands alone, even image numbers are right-hand pages and odd numbers are left-hand pages.
+
+| Alias | Occurrences | Page image size | Admission | Inspected |
+|---|---|---|---|---|
+| ROV-JP-V01-W01 | 198 | 710×1024 | Next in run order | Colophon and one capability-probe spread (i0010–i0011) |
+| ROV-JP-V02-W01 | 194 | 710×1024 | NOT_ADMITTED | Colophon only |
+| ROV-JP-V03-W01 | 211 | 1065×1536 | NOT_ADMITTED | Colophon only |
+| ROV-JP-V04-W01 | 199 | 1065×1536 | NOT_ADMITTED | Colophon only |
+| ROV-JP-V05-W01 | 205 | 1065×1536 | NOT_ADMITTED | Colophon only |
+| ROV-JP-V06-W01 | 165 | 1065×1536 | NOT_ADMITTED | Colophon only |
+| ROV-JP-V07-W01 | 193 | 1065×1536 | NOT_ADMITTED | Colophon only |
+| ROV-JP-V08-W01 | 199 | 1065×1536 | NOT_ADMITTED | Colophon only |
+| ROV-JP-V09-W01 | 210 | 710×1024 | NOT_ADMITTED | Colophon only |
+
+EDITION finding `ROV-ED-01` (2026-12-28, HIGH): all nine colophons carry the same series imprint フェアベルコミックス (“Fairbell Comics”), the same title lettering, author credit 池田理代子 and publisher 株式会社フェアベル, and number the volumes 第1巻 (“Volume 1”) to 第9巻 (“Volume 9”). The colophons of volumes 03–08 add a named publisher and an address; those of volumes 01, 02 and 09 omit both. No colophon prints a date, an original publication history or a relation to another edition. The two packaging groups are therefore two digital preparations of one numbered publisher edition, at different page resolution. Continuity of story across the breaks, and the reason for volume 06's length, are checked only as each volume is admitted.
+
+STILL_IMAGE and Japanese TEXT capability: the 710×1024 group was probed at facing-page scale, where dialogue, captions and ruby were legible. The larger group is probed when volume 03 is bound. Inspection is by a vision-capable model reading page images. OCR is not used as evidence.
 
 ## Update and history
 
@@ -88,5 +112,7 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | Event | Date | Transition | Basis |
 |---|---|---|---|
 | ROV-SRC-E01 | 2026-12-11 | UNRECORDED → METADATA_VERIFIED_CONTENT_UNREVIEWED | 2026-11-22 import record (group 2), Calibre import manifest, propagation manifest and live folder listings |
+| ROV-SRC-E02 | 2026-12-28 | METADATA_VERIFIED_CONTENT_UNREVIEWED → IDENTITY_BOUND (all nine) | Digest, CRC, spine and colophon checks on the owner's local copies |
+| ROV-SRC-E03 | 2026-12-28 | IDENTITY_BOUND → INSPECTION_ROUTE_VERIFIED (V01, V02, V09 packaging group) | Legibility probe of one V01 spread |
 
-No source lock, page map or reading exists.
+Private receipts hold the digests, access paths and full image maps.
