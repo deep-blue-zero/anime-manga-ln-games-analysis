@@ -100,5 +100,5 @@ Two matters were reviewed with special care. In the portraits of Iwaizuki Nadesh
 - Author and reviewers belong to one family of models and used the same prepared Japanese text. No human reader has checked the Japanese.
 - The reviewers opened nearly all cited passages at the first review, and at the closing check only those behind changed or new statements. Sentences that nobody questioned were not all compared again after the revision.
 - The last small corrections were carried out by the principal and have not been read again by the reviewers.
-- Several portraits rest on little: Nazuna on one day, Haoran and Louise on two, Chloe, Teruyuki, Amane Ichizu and Kodachi Taiga on one book. The register names the five decisions to qualify or defer that are least certain.
+- Several portraits rest on little: Nazuna and Louise on one day, Haoran on two, Chloe, Teruyuki, Amane Ichizu and Kodachi Taiga on one book. The register names the five decisions to qualify or defer that are least certain.
 - Self-containment and fidelity say nothing about whether a person can be modeled. No portrait claims a tested model or a grade of reconstruction capability.
