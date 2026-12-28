@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Synthesis architecture"
 artifact_id: AFS_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 series: agents-of-the-four-seasons
-version: "1.4"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -62,7 +62,7 @@ The third review, made after the last book of the run, fixed the order of the cl
 | 6. Convergence | Disagreements between studies, portraits and models listed and settled at the source, or left open by name | The integrated synthesis |
 | 7. Release | The synthesis reviewed; unresolved findings, manifest and handoff written | The second crew |
 
-The study of offices limits what the study of bonds may call a duty, and the study of bonds limits what the study of offices may call power. The study of chronology is a check on both. The three can be written at the same time because all rest on the same audited ledgers; their contradictions are settled at gate 6. Monographs may cite the studies but do not depend on them. A model depends on the monograph and the ledgers. The synthesis comes last.
+The study of offices limits what the study of bonds may call a duty, and the study of bonds limits what the study of offices may call power. The study of chronology is a check on both. The three can be written at the same time because all rest on the same audited ledgers; their contradictions are settled at gate 6. Monographs may cite the studies but do not depend on them. A model is written from the Japanese text and the ledgers by an author who is kept from the monograph, because the monograph retells the scenes reserved for the test; the two are compared afterwards. The synthesis comes last.
 
 ## Convergence and acceptance
 
@@ -80,6 +80,7 @@ Keep the entrypoint and cumulative views mutable; dated claim changes preserve t
 
 ## Revision history
 
+- 1.5, 2026-12-28: the dependency of models is corrected. The pilot of the reconstruction models showed that an author who reads the monograph has seen the reserved scenes.
 - 1.4, 2026-12-28: the third architecture and ledger review, after AFS-JP-TWILIGHT-W01, kept the two ledgers and the method, named the reconstruction specification, and fixed the gates and dependencies of the closeout.
 - 1.3, 2026-12-28: the second architecture and ledger review, at the admission of the first Archer in AFS-JP-SUM1-W01, kept the architecture and added three recording rules for daily offices, attendants and unstated rules. The source boundary was restated.
 - 1.2, 2026-12-28: the first architecture and ledger review, after AFS-JP-SPR2-W01, found the architecture adequate and added two standing duties, dated notes on overtaken knowledge rows and a table of office holders renewed each unit. The source boundary was restated.

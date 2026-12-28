@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 13
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E21-E22 with E21 retrospective and E22 full-motion evidence; E20 prehistory and E23-E24 consequence layers, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in E23 U1–40, E24 Z1–125.
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E21-E22 with E21 retrospective and E22 full-motion evidence; E20 prehistory and E23-E24 consequence layers, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–54. Current Mandarin WEB amendments in E23 U1–40, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH10
@@ -97,12 +97,14 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: PORTRAITS-2026-12-28M
 ---
 
 # Dragon Boy and Smile: Pain, Fear, and Punitive Heroism
 
-> **Current reading · AV-2026-12-28I.** See [E23 U27–39](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [E24 Z11, Z79 and Z100–101](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with S29–30 and S37 for two exposures, a comparison, a possible memory and the public presentation of the winner of the arbitration.
+> **Current reading · PORTRAITS-2026-12-28M.** The E22 cast identifies the role in §7 ([S54](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s54--a-role-above-the-ice)). Compare [Liang Long’s mother](TBHX_V2_WOMAN_ABOVE_THE_ICE_CHARACTER_MONOGRAPH.md) on the two listeners. Preserve the distinctions below between two acts with the same insult and between two exposures.
+
+> **Earlier revision · AV-2026-12-28I.** See [E23 U27–39](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [E24 Z11, Z79 and Z100–101](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with S29–30 and S37 for two exposures, a comparison, a possible memory and the public presentation of the winner of the arbitration.
 
 ## 0. Authority, scope, and reading rule
 
@@ -360,11 +362,11 @@ The promise at E20 W888–891 includes the name Zero after a marked interval. Ya
 
 A woman calls attention to what the boy can do. Then she addresses him directly. He is still short of his limit. Hold on. Disappointment comes in a much quieter voice. Finally `没用的垃圾` (“useless trash”, E22 W915.500). The film lets the boy's hand striking the ice be heard very clearly from above it. Someone in a position to hear the knocks can make his effort to escape into evidence against him (S34).
 
-DB English SDH 201, 205, 209 and 211 identify **his mother**. Family authority has positive support in that version. JA158–163 identifies a woman. The Mandarin gives no kin term and keeps the figures above the ice indistinct. Retain *evaluator* for what she does here. The relationship in the primary edition and the circumstances of the test remain open.
+The Mandarin credits give the voice a place in the family. `梁龙母亲`, “Liang Long’s mother,” appears beside 赵熠彤 at E22 W1416. DB English SDH 201, 205, 209 and 211 repeatedly give the voice to his mother. JA158–163 identifies a woman. With no spoken kin term, the key consideration is how well the part fits. There is a sustained exchange about the boy’s chances and no comparably plausible second part for the credited mother. The role and the attribution in translation converge. **High confidence** in the speaker. The nearer of the two figures is the likely source. No reliable match to visible lips ([S54](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s54--a-role-above-the-ice)).
 
-A person who could take the child's struggle as a reason to help him treats each effort as evidence he can bear more. Her disappointment makes her departure look like a verdict on his failure. Nothing here requires her to have designed it.
+She can show another person how well she knows her son. She can make an example of him. Yet at the moment when his strength fails, she takes the opportunity to revise only her judgment of **him**. The decision to keep asking for more remains beyond criticism in her account. Nothing here requires her to have devised the test or proves she could intervene.
 
-The household reading makes a particular kind of trust vulnerable. The test can hurt the child through the very voice he might hope to hear coming to help. Public encouragement will find a way of repeating the demand even if those calling out want him to live (§21).
+Having his mother in the role of evaluator makes a particular kind of trust vulnerable. The test can hurt the child through the very voice he might hope to hear coming to help. Public encouragement will find a way of repeating the demand even if those calling out want him to live (§21).
 
 ---
 
@@ -1542,7 +1544,7 @@ V2's strongest grammar change is therefore:
 | `SP13-01` | Punitive heroism joins pain-worth, retaliation-as-repayment, causally cropped visibility, and institutional authority. | `INT/F-DLG/F-INST` | High interpretive model |
 | `SP13-02` | Broadcast delay makes public qualification precede restored provenance. | `SRC/INT` | High |
 | `SP13-03` | Men with a phone propose a name for the swimmer. Yan Mo promises to make the name Liang gives him famous. | `F-DLG/F-VIS` | High, actual posting open (S2–4) |
-| `SP13-04` | Liang takes up the position of his childhood judge, repeating her insult against the man he is about to kill. | `F-DLG/F-MOTION/INT` | Strong echo, identification inferred. DB SDH identifies a mother, Mandarin leaves kinship open. |
+| `SP13-04` | Liang takes up the position of his childhood judge, repeating her insult against the man he is about to kill. | `F-DLG/F-MOTION/INT` | Strong echo. E22 cast plus DB SDH support his mother in the memory. In Mandarin he supplies the command and the noun at the fist (S34–36, S54). |
 | `SP13-05` | Yan Mo mistakes pain endurance for fitness to hold godlike sovereignty. | `F-DLG/INT` | High interpretation; final project open |
 | `SP13-06` | Liang's mechanic is bounded damage-return; “pain” is thematic and not a universal numeric stat. | `F-DLG/F-MECH/SRC` | High |
 | `SP13-07` | Liang authors provocations that induce usable violence and moral permission to retaliate. | `F-MOTION/INT` | High |
@@ -1563,7 +1565,7 @@ V2's strongest grammar change is therefore:
 | Domain | Safe mature formulation | Prohibited overreach |
 |---|---|---|
 | **Liang mechanic** | He says he can repay harm double. Fear counts. Nice and Smile are splashed. | Choice of destination, exclusion of reflection, exact equation or cost. |
-| **Liang psychology** | Coercive endurance and the insult over the ice inform his conduct. | Trauma determinism or importing the dub’s mother identification into Mandarin as fact. |
+| **Liang psychology** | Coercive endurance and the insult over the ice inform his conduct. | Trauma determinism or treating the identification in S54 as proof of who devised the ordeal. |
 | **Liang ethics** | He exploits the photograph, provokes violence, taunts Smile, kills him and wants the power to dispose of people. | An involuntary discharge would excuse those choices. |
 | **Smile power** | Smile calls the expression necessary for full power. JA292 gives a percentage. | A meter, total powerlessness or an exact mechanism. |
 | **Smile authenticity** | His pedagogy and public affect can be genuine while becoming compulsory labor. | public smile wholly fake; private self wholly pure |
@@ -1655,7 +1657,7 @@ The following remain open after Specialist 13:
 
 ### Liang Long / Dragon Boy
 
-1. The woman's relationship to Liang in the Mandarin account and the circumstances of the ordeal (§7).
+1. Which figure speaks, the identity of the other observer and the circumstances of the ordeal (§7).
 2. Exact origin of Liang's damage-return ability.
 3. Exact arithmetic, storage, ceiling, cost, and modality rules.
 4. Whether Liang chose a destination for the Fear, and whether any damage permits such a choice.
