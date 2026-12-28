@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-28
-revision: PORTRAITS-2026-12-28L
+revision: PORTRAITS-2026-12-28M
 ---
 
 # Character, Relationship, and Recognition Ledger
@@ -858,6 +858,8 @@ The relationship identity is not named. What is secure is a coercive evaluative 
 
 Do not assign mother/coach/researcher labels without later evidence.
 
+> **Later evidence · PORTRAITS-2026-12-28M.** [S54](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s54--a-role-above-the-ice) supplies the Mandarin cast credit at E22 W1416. Read the mother as the speaker with high confidence. Preserve the limits on matching the figure, setting and profession.
+
 ### Liang ↔ crowd
 
 Present cheering reproduces the same performance-under-suffering architecture that organized Liang's childhood, but now casts him as admired rather than contemptible. This recognition is therefore validating and entrapping at once.
@@ -1144,7 +1146,7 @@ Current E19–20 corrections to the family entries. See [R2–9 and R17–25](..
 
 Current reading of the Nice, Smile, Liang and X entries, including the E24 memorial interpretation. See [S4–23, S25–29, S32–39 and S49–51](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md).
 
-- Yan Mo offers cultivation into a god. Liang asks what power he would have as Zero. Fame is the actual promise. Where a woman judged the boy's failure to endure, Yan makes endurance a reason for choosing him. The English dub captions identify his mother. In Mandarin the woman who speaks can be identified by conduct, with the relationship open (S4, S22, S34–36).
+- Yan Mo offers cultivation into a god. Liang asks what power he would have as Zero. Fame is the actual promise. Where his mother judged the boy's failure to endure, Yan makes endurance a reason for choosing him. The E22 Mandarin cast credit and English dub captions support that attribution. The son takes up her noun himself at the bridge (S4, S22, S34–36 and [S54](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s54--a-role-above-the-ice)).
 - What Nice tells his friend, very likely Wreck, is that Smile has been his idol since childhood. The possessive “my hero” follows Japanese. Smile tells the boy what keeps **Smile** going. The child beams. Nice acts before there is a winner, very likely to spare his teacher. The discharge reaches both. Liang later kills Smile. Even the first blow Nice lands after the killing can be both an answer to a loss and an attempt to get in first (S8–10, S24–29, S36–38).
 - Smile has the gift of making somebody else's child happy. His wife's reproach as he recounts it gives the viewer a reason to look again. Two photographs, almost certainly of the same girl. The second is a counterexample to an absolute reading of that reproach, particularly in Mandarin. English DB SDH 367 restricts it to a solo shot (S15–17).
 - X may have slept through part of this history. He holds a closed disc, very likely retrieved from Smile. Its design favours the one Liang used, probably given to the daughter. Keep friendship, memorial value and bereavement distinct from a handover, ownership or access to the photograph inside. Nothing shown establishes whether either relative received news or who has the object at season's end (S15–18, S49–51).
@@ -1564,7 +1566,7 @@ See Z7–12, Z17, Z32–33, Z42–48, Z54, Z109–114. The cut leaves uncertain 
 | Little Johnny ↔ Big Johnny | chosen family/fatherhood under monster classification | time, care, and mutual attachment resist public othering | long-term public/legal recognition unresolved |
 | Nice ↔ Smile | childhood faith → selective disobedience → catastrophic loss | Smile remains private moral anchor; Nice's grief proves relation | recognition cannot prevent institutional capture or retaliatory collapse |
 | Nice ↔ Shang De | aspiration captured as revenge labor | Shang De knows what standing means to Nice | relation is conditional, projective, and destructive |
-| Liang ↔ woman over the ice | coercive endurance and trash classification | developmental origin of pain-worth logic becomes legible | DB SDH names his mother, Mandarin relationship and setting open |
+| Liang ↔ his mother over the ice | coercive endurance and trash classification | developmental origin of pain-worth logic becomes legible | high confidence in the voice (S54), face match and setting open |
 | Liang ↔ Yan Mo | cultivation toward godhood | Yan Mo recognizes Liang as useful pain-bearer | relation serves project, not Liang's open-ended flourishing |
 | X ↔ Smile | private friendship and memorial relation | X is recognized outside public X; a locket carries family history | final pendant disposition/family connection unresolved |
 | X ↔ Commission | catastrophic-risk confrontation | both sides identify a real power/governance problem | no legitimate constitutional accommodation is found |

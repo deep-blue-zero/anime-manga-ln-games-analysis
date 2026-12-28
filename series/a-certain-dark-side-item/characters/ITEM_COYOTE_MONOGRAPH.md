@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Yamada Coyote through V07"
 artifact_id: ITEM_COYOTE_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -30,7 +30,7 @@ The first gesture attached to 「ヤマダコヨーテ」 (Yamada Coyote) is a h
 
 Judgment is Academy City’s student security organization. Inoue Fox leads Coyote, Satō Rikaon and Tanaka Jackal in its secret Branch 000, the Special Exceptions Unit. Fox introduces all four to the underground group ITEM, whose leader Mugino Shizuri suspects aliases. Coyote later gives her own name in a challenge. There is no verified alternative name for her. The public record can represent the four as exemplary student officers while concealing the very work Coyote finds so frequent. Their practiced deployment fits Coyote’s complaint. No tally of earlier assignments or account of her recruitment accompanies it (V03/08.26–37, V03/08.59–76, V03/08.173–179, V03/08.277–285, V03/08.362–369, V03/09.6–8).
 
-A file left by the detective Shiratori Okibi explains what sets the unit in motion. The death of a student officer, Minamioki Sarusa, has brought the signal Number 000. The hidden rule directs the unit to kill even witnesses and rescuers. The signal stays in force until everyone implicated is dead or at least seven directors supply keys to lift it. The file says Sarusa was dead before ITEM and the assassination group Sadistic Dolls reached the headquarters of the cult that killed her. Failure to get there in time has still put them on the list. That is the account ITEM receives. Coyote’s concern about lost respect fits the unit’s stated purpose of preventing fresh attacks. It gives no direct access to her understanding of the timing of Sarusa’s death or of the possibility of an exception (V03/06.1114–1125, V03/06.1173–1178, V03/06.1205–1216, V03/06.1281–1294, V03/08.19–20, V03/08.26–37, V03/08.780).
+A file left by the detective Shiratori Okibi explains what sets the unit in motion. The death of a student officer, Minamioki Sarusa, has brought the signal Number 000. The hidden rule directs the unit to kill even witnesses and rescuers. The signal stays in force until everyone implicated is dead or at least seven directors supply keys to lift it. The file says Sarusa was dead before ITEM and the assassination group Sadistic Dolls reached the headquarters of the cult that killed her. Failure to get there in time has still put them on the list. That is the account ITEM receives. Coyote’s concern about lost respect fits the unit’s stated purpose of preventing fresh attacks. It gives no direct access to her understanding of the timing of Sarusa’s death or of the possibility of an exception (V03/06.1114–1125, V03/06.1173–1178, V03/06.1205–1216, V03/06.1281–1294, V03/08.19–20, V03/08.26–37, V03/08.776).
 
 Fox has addressed a package to Moe Bells, a tower complex in District Nine with hundreds of shops. In the container is a mutilated captive. Coyote frowns. 「可哀想に」 (what a pity) has no explicit object. For an instant the pity could be for the captive. Her next sentence singles out 「あそこの連中」 (the people over there), who had nothing to do with it. The audience has the better claim to her first expression of pity. The captive, whom Fox’s messages associate with a hacker, was still alive at the last glimpse inside. Fox is already explaining how to make the best use of a corpse to terrorize hackers. Coyote has heard the destination. Her view into the container and the extent of her knowledge of Fox’s messages are unspecified. The account of how a delivery drone would pick it up stops short of confirming receipt (V03/04.345–351, V03/08.13–22, V03/08.38–52, V03/08.67).
 
@@ -77,6 +77,8 @@ The most reliable expectation within a pursuit is that Coyote will ask what the 
 For the surrounding encounter see the [volume three reading](../readings/ITEM_V03.md). The [study of voice](../synthesis/ITEM_VOICE_V07.md) returns to the conflicting names.
 
 ## Evidence and review
+
+**2026-12-28 · 1.1.** The cult's responsibility has a more exact locator (V03/08.776). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
 
 **Standalone · 2026-12-28 · V07.** Pass. The reader recognized two kinds of pity and a test of the second that is interrupted before Coyote can act. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 

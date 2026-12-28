@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mugino Sakuya through V07"
 artifact_id: ITEM_SAKUYA_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -64,7 +64,7 @@ In the car Sakuya has 「余裕」 (room to spare). Thirty paragraphs later, as 
 
 Asked for her next move, she undresses without apparent concern for the butler's presence and enters the small room. Simultaneous voices from countless speakers make her skin vibrate. A weather forecast, a discount offer, the name of a station. The subject that reaches her through the noise should disclose what she needs most. The unspoken command 「常に餓えを意識しろ」 (always be conscious of hunger) has a bluntness quite foreign to her social ease. It reads like a private injunction to resist the stupidity of thinking her forces perfect. A voice in the jumble had just begun to issue a caution about bass fishing. She picks out 「釣り」 (fishing) with a grin. She uses the din to surprise herself. Its reliability as a guide to anyone else's behavior remains untested (V04/06.233–255).
 
-Frenda recognized the sound of a car she had heard in Chinatown and fired on it at the gate. The narration wonders if the same selective attention explains how she picked up useful information in a busy street. The executives' businesses are supposed to let the house hear voices from every walk of life. Sakuya uses listening devices on her own people to prevent defection. Takitsubo Rikō of ITEM predicts particularly close surveillance of friends by someone who has profited from betrayal. She has a disabled device from a maid's collar to show for it. Its fellows supply a trail into the mountains. Shizuri doubts so many wearers could be unaware. Their consent is another question. And Takitsubo's larger claim that Sakuya can open her heart to nobody has to contend with how directly the butler's presence reassures her (V04/05.447–456, V04/06.208–222, V04/06.529–551, V04/06.845–847, V04/07.38–43).
+At the gate Frenda recognized the strain in an armored car’s engine from a sound she had heard in Chinatown. She fired at the passing car. The narration wonders if the same selective attention explains how she picked up useful information in a busy street. The executives' businesses are supposed to let the house hear voices from every walk of life. Sakuya uses listening devices on her own people to prevent defection. Takitsubo Rikō of ITEM predicts particularly close surveillance of friends by someone who has profited from betrayal. She has a disabled device from a maid's collar to show for it. Its fellows supply a trail into the mountains. Shizuri doubts so many wearers could be unaware. Their consent is another question. And Takitsubo's larger claim that Sakuya can open her heart to nobody has to contend with how directly the butler's presence reassures her (V04/05.447–456, V04/06.208–222, V04/06.529–551, V04/06.845–847, V04/07.38–43).
 
 In the mountains Sakuya announces that the fish has taken the hook. With 「釣り上げてちょうだい」 (reel it in for me) she phrases an order to the assembled force as a request. There is good reason to credit her with choosing ground suited to her sniper. Deliberate exposure of every lead would be harder to defend. A radio order relayed in her name gives the negotiator known as Crossword priority in the evacuation. Frenda understands that attacks alone could never deliver an ultimatum to the city. She has reached Uonaka Ichijo, the man behind the name, and kept him alive to use as a hostage. Whether he would have delivered the demands successfully goes untested. The rest of ITEM has followed the surveillance signals without reading the messages. Sakuya has brought her rival within reach at some cost to her own control of events (V04/06.33–37, V04/06.65–83, V04/06.555–561, V04/06.625–628, V04/06.699–719, V04/06.729–769, V04/06.845–847, V04/06.898–906).
 
@@ -107,6 +107,8 @@ Under fresh competitive pressure there is good reason to expect Sakuya to make a
 The pipe, the hum and the listening room offer little purchase on a day free of competition. Neither her ease around Mujinayama nor the intensity of her claim on him establishes sexual or romantic interest. Her ordinary tastes and other intimate attachments are largely inaccessible. What the childhood walk does establish is a particular comfort. He could be the first to find her without her having to come first at anything (V04/05.576, V04/06.205–211, V04/06.233–255, V04/07.22–43).
 
 ## Evidence and review
+
+**2026-12-28 · 1.1.** Frenda recognizes a sound. The identity of the car she heard in Chinatown is uncertain (V04/05.447–456). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
 
 **Standalone · 2026-12-28 · V07.** Pass. The reader worked out why the bargain might touch a particularly sensitive allegiance and then found an occasion on which Sakuya willingly left the butler with her rival. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 

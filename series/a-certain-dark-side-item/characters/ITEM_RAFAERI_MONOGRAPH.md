@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Rafaeri Ozurendo through V07"
 artifact_id: ITEM_RAFAERI_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -32,7 +32,7 @@ Quarterback is said to arrange personal blackmail of a vulnerable employee at a 
 
 When the head offers him a place in the hunt, the boy volunteers for revenge. He wants his parents to feel safe coming home. The household head knocks him out to exclude him from the work, then orders his own people to let the bikers taste hope before they lose it. He calls himself the king of the Mugino house. The first effect of the raids hardly looks like encouragement. The household shells a filling station and garage, then destroys other gathering places. At the highway service area one of the dying bikers wants to know why the police have failed to appear. Only after striking him does the head give his answer. Quarterback itself arranged their absence. That cry for help complicates any assumption that the leader and everyone below him understand their protection in the same way (V07/03.54–79, V07/03.85–91, V07/03.107, V07/05.6–45, V07/05.64–73).
 
-The name 「ラファエリ＝オズレンド」 (Rafaeri Ozurendo) first comes as a question from the head. The answer depends on information from a mobile phone recovered in the rubble. Mujinayama stays to count the dead while the head leaves with a reduced escort still large enough to form a convoy. The maid 火牛 (かぎゆう, normalized Kagyū) hands him the receiver of the car phone. Mujinayama cannot find the apparent ringleader's body at what should have been Quarterback's largest Japanese base. His employer asks about bodies missing their heads. There are too few torsos, Mujinayama replies. His report breaks off at a single Roman letter (V07/05.61–64, V07/05.83–98, V07/05.105–112).
+The name 「ラファエリ＝オズレンド」 (Rafaeri Ozurendo) first comes as a question from the head. The answer depends on information from a mobile phone recovered in the rubble. Mujinayama stays to count the dead while the head leaves with a reduced escort still large enough to form a convoy. The maid 火牛 (かぎゆう, normalized Kagyū) hands him the receiver of the car phone. Mujinayama cannot find the apparent ringleader's body at what should have been Quarterback's largest Japanese base. His employer asks about bodies missing their heads. There are too few torsos. The answer, very likely still Mujinayama's though the quotation mark has changed, breaks off at a single Roman letter (V07/05.61–64, V07/05.83–98, V07/05.105–112).
 
 A truck knocks the car carrying the head out of the middle of the convoy. The vehicle rolls down a slope into a gathering of bikers larger than the force killed at the service area. A face comes into view that should have figured in the advance information. This time the name gets a paragraph to itself. A big man dismounts and draws a shotgun. Rafaeri says that his side deliberately picked out several units to lose. The narration confirms the precision with which the car has been delivered to the very spot. A force this size waiting for it gives the boast real weight. The overwhelming firepower of the household can account for the losses. The bikers have at least seen how to use the victor’s ease against him. How many actions Rafaeri arranged himself, what the sacrificed units knew and whether he could have anticipated the head's own interest in giving hope all remain uncertain (V07/05.47–59, V07/05.112–127, V07/05.173–177).
 
@@ -78,6 +78,8 @@ See also [the difficulty of counting the dead](../readings/ITEM_V07.md#who-will-
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** The change of quotation mark qualifies the identification of the speaker interrupted by the collision (V07/05.105–115). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader noticed that transport would be a different claim from living expenses and that the officer need make no personal accusation. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* At a separate ambush before the loss of command, an officer interrupts a taunt to warn of a loose roof over their men, then asks for transport for a dead comrade’s dependents. What gets a hearing? What cannot be inferred?
@@ -96,4 +98,4 @@ See also [the difficulty of counting the dead](../readings/ITEM_V07.md#who-will-
 
 **Fidelity.** Accept provisionally. The critic’s strongest alternative stands. During a fight a commander might reasonably postpone an accounting. Rafaeri nevertheless takes time to calculate what an outsider owes him. Preserve his subordinate’s small success alongside the continued exposure of the men at the door. No payment or absence of payment is proved (V07/05.130–154).
 
-**§15.6.** At the shop distinguish attribution to the gang from evidence against the leader. In the car scene keep the account of chess with the narrator and the renewal of the complaint only probably with the first objector. At the close it is the head who makes the accusation. Hanano, using an assumed name, makes a different call (KNOWLEDGE_BOUNDARY_REQUIRED, AMBIGUOUS_REFERENT, SOURCE_REQUIRED_ANONYMITY, V07/03.6–39, V07/05.130–140, V07/05.169, V07/06.785–808, V03/10.9–12, V07/10.165–186).
+**§15.6.** At the shop distinguish attribution to the gang from evidence against the leader. Mujinayama is very likely still reporting when the truck hits. In the car scene keep the account of chess with the narrator and the renewal of the complaint only probably with the first objector. At the close it is the head who makes the accusation. Hanano, using an assumed name, makes a different call (KNOWLEDGE_BOUNDARY_REQUIRED, AMBIGUOUS_REFERENT, SOURCE_REQUIRED_ANONYMITY, V07/03.6–39, V07/05.105–115, V07/05.130–140, V07/05.169, V07/06.785–808, V03/10.9–12, V07/10.165–186).

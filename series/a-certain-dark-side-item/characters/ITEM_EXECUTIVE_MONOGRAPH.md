@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — The insurance executive through V07"
 artifact_id: ITEM_EXECUTIVE_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -62,7 +62,7 @@ The consequence is a disaster in which he now has a hand. As soon as he has done
 
 He has good reason to fear a second blackmailer. He never specifies the original charge. What he misses is how easily a half-informed agent can discover where to get the rest of the story. Mugino supposes he has kept secrets from the Voice. He acknowledges withholding information at the time of the request without specifying precisely what or from whom. His interference is a strong candidate. The very last thing he needs in the factory is the reputation of being a man who habitually deceives his own agents. The appeal to family could be perfectly sincere and the best defense he can come up with under torture (V01/05.295–319, V01/05.628–640, V01/06.10–24, V01/07.141–143).
 
-A much harsher view comes with the decision to send Hanano into his office in his place. The unquoted reasoning following Mugino’s brusque answer to the risk of arrest charges him with putting himself first in the knowledge that people would go on dying. By that account he has also told the truth sufficiently to be left alive. There the obligation ends. Mugino suggests an early divorce to shield his loved ones from the cost of his arrest. Yet even the existence of a family is a question in her mouth. Does she doubt him, has she scarcely been listening or is this simply her way of asking how far his problems should concern her? Wife and children are her supposition. The marriage, any domestic conduct and his intimate preferences are unknown. Nothing shows this advice reaching him (V01/07.166–178).
+A much harsher view comes with the decision to send Hanano into his office in his place. The brusque answer to the risk of arrest probably comes from Mugino. The unquoted reasoning that follows charges him with putting himself first in the knowledge that people would go on dying. By that account he has also told the truth sufficiently to be left alive. There the obligation ends. Someone suggests an early divorce to shield his loved ones from the cost of his arrest. Was that Mugino too? If so, even the existence of a family is a question in her mouth. Does she doubt him, has she scarcely been listening or is this simply her way of asking how far his problems should concern her? Wife and children are the speaker’s supposition. The marriage, any domestic conduct and his intimate preferences are unknown. Nothing shows this advice reaching him (V01/06.19, V01/07.166–178, V02/08.187–194).
 
 ## Who can stand in for him?
 
@@ -84,6 +84,8 @@ See the [first reading](../readings/ITEM_V01.md), the [study of instructions and
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** The client's wording remains unknown. The Voice delivers the initials, the prose their interpretation (V01/05.237–241). The advice on divorce has no certain speaker. Mugino's reasoning about a substitute for the executive is now cited in the check (V01/05.590–594, V01/07.166–175, V02/08.187–194). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. As the reader observed, the signed declaration tests only a small extension of the essay’s own closing case. It adds a lasting record to the second approach. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* Before the abduction, another intermediary offers to destroy the Colosseum on condition that he leave a signed account of what happened inside his firm. What is he likely to hesitate over? What makes an answer insecure?
@@ -94,12 +96,12 @@ See the [first reading](../readings/ITEM_V01.md), the [study of instructions and
 | 2 · Choice and exception | He asserts his standing while terrified. Once even his apparent ally has reason to hurt him, he pleads (V01/05.608–631, V01/05.639–660). |
 | 3 · Reasoning | He understands the alert and the risk of a second blackmailer. Mugino sees how little she needs to identify him (V01/05.309–317, V01/06.10–19). |
 | 4 · Speech | A familiar suffix when calling for Kōzaku, the same plural and questioning tone with the girls even as his confidence fails. The record of his explanation has gaps (V01/05.351–381, V01/05.618, V01/05.660, V01/06.6–24). |
-| 5 · Relationships | He calls for one protector by name. Kōzaku wants information. Both she and the organizers might find a substitute. Hanano can pass for him (V01/05.371–381, V01/05.553–576, V01/07.188–204, V01/07.567–584). |
+| 5 · Relationships | He calls for one protector by name. Kōzaku wants information. Both she and the organizers might find a substitute. Hanano can pass for him (V01/05.371–381, V01/05.553–576, V01/05.590–594, V01/07.188–204, V01/07.567–584). |
 | 6 · Ordinary life | Hanano studies his posture, breathing and habits of writing. Her opinions about his upbringing deserve less confidence. Nothing settles his family circumstances (V01/07.121–134, V01/07.166–178). |
-| 7 · Change | The altered alert comes to light under questioning. The return to work belongs to Hanano. Hanayama reports arrest (V01/06.9–19, V01/07.188–204, V01/07.232–266, V01/07.566–570). |
+| 7 · Change | Under questioning he admits altering the alert. The return to work belongs to Hanano. Hanayama reports arrest (V01/06.9–19, V01/07.188–204, V01/07.232–266, V01/07.566–570). |
 | 8 · Comparable case | Anticipate reluctance to tie his name to the interference. Urgent need might prevail. The transcript cannot show whether he would sign (V01/06.10–19). |
 | 9 · Where to stop | An attempt to frame another candidate leaves the first charge against him open. No innocence follows for the acts he admits (V01/06.15–19, V01/07.567–597). |
 
 **Fidelity.** Accept provisionally. The critical challenge restored the several steps in identifying him, Kōzaku’s side of the agreement and the use Mugino makes of the two recruits. Keep the apparent schoolgirl distinct from the operator’s office. On recheck, leave the original blackmail material unspecified. The agreement Kōzaku reports is no proof of delivery (V01/05.175–190, V01/05.309–317, V01/05.371–381, V01/05.611–662, V01/06.15–19, V01/14.42–55).
 
-**§15.6.** At the briefing assign the expansion of the initials to the Voice. At the factory keep the division of harm between the recruits open. At the close distinguish the impersonator, the report of arrest and Mugino’s question about reprisal. Neither executive nor firm needs an invented name (JUSTIFIED_ROLE_REFERENCE, SOURCE_REQUIRED_ANONYMITY, KNOWLEDGE_BOUNDARY_REQUIRED, V01/05.234–240, V01/05.639–667, V01/07.141–143, V01/07.566–570, V01/11.79–88).
+**§15.6.** At the briefing the Voice gives the initials. The narration supplies the two expansions and specifies which applies. At the factory keep the division of harm between the recruits open. At the close distinguish the impersonator, the report of arrest and Mugino’s question about reprisal. Neither executive nor firm needs an invented name (JUSTIFIED_ROLE_REFERENCE, SOURCE_REQUIRED_ANONYMITY, KNOWLEDGE_BOUNDARY_REQUIRED, V01/05.234–240, V01/05.639–667, V01/07.141–143, V01/07.566–570, V01/11.79–88).
