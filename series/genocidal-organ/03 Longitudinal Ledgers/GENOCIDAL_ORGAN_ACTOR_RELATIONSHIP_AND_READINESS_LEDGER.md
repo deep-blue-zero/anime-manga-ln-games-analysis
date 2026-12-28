@@ -15,7 +15,7 @@ review_status: G5_ACCEPTED_AND_POST_G6_INTERACTIVE_BOUNDED_EXTENSION_INDEPENDENT
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-do_not_use_as_literary_evidence: true
+do_not_use_as_literary_evidence: false
 evidence_rows: 156
 subjects_assessed: 51
 relationship_rows: 88
