@@ -68,7 +68,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 8 |
 | [`the-idolmaster`](characters/index/the-idolmaster.md) | 38 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
-| [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 36 |
+| [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 41 |
 | [`tokyo-7th-sisters`](characters/index/tokyo-7th-sisters.md) | 52 |
 | [`tomozaki`](characters/index/tomozaki.md) | 18 |
 | [`uma-musume`](characters/index/uma-musume.md) | 4 |
@@ -83,6 +83,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | --- | --- | --- | --- |
 | [A (experimental subject, A Certain Dark Side ITEM)](characters/index/a-certain.md#item-experimental-subject-a) | A Certain Dark Side ITEM Japanese light novels | `a-certain:item-experimental-subject-a@item-japanese-light-novels` | Ａ子; すずなか; 鈴中; Suzunaka |
 | [A-Hu](characters/index/to-be-hero-x.md#a-hu) | To Be Hero X animated series | `to-be-hero-x:a-hu@animated-series` | — |
+| [A-Sheng](characters/index/to-be-hero-x.md#a-sheng) | To Be Hero X animated series | `to-be-hero-x:a-sheng@animated-series` | アーション; 阿生; Āshēng |
 | [Abe](characters/index/lycoris-recoil.md#abe) | Lycoris Recoil television anime | `lycoris-recoil:abe@television-anime` | — |
 | [Aboshi Tsubame](characters/index/agents-of-the-four-seasons.md#aboshi-tsubame) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:aboshi-tsubame@japanese-light-novels` | 阿星燕; Aboshi Tsubame |
 | [Accelerator](characters/index/a-certain.md#accelerator) | A Certain Scientific Railgun Japanese manga | `a-certain:accelerator@railgun-japanese-manga` | Accelerator; アクセラレータ; 一方通行 |
@@ -372,6 +373,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Gondou Asami](characters/index/makeine.md#gondou-asami) | Makeine light novel | `makeine:gondou-asami@light-novel` | 権藤 アサミ |
 | [Goran](characters/index/konosuba.md#goran) | Edited TRPG replay continuity, bounded character study | `konosuba:goran@trpg-edited-replay` | ウォーリー; ゴラン |
 | [Grace](characters/index/sayonara-lara.md#grace) | Television anime continuity | `sayonara-lara:grace@anime` | Gon |
+| [Granny Wang](characters/index/to-be-hero-x.md#granny-wang) | To Be Hero X animated series | `to-be-hero-x:granny-wang@animated-series` | 王奶奶 |
 | [Grethe Wenzel](characters/index/86-eighty-six.md#grethe-wenzel) | 86 - Eighty-Six original light novels | `86-eighty-six:grethe-wenzel@original-light-novels` | グレーテ・ヴェンツェル |
 | [Gunther](characters/index/ascendance-of-a-bookworm.md#gunther) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:gunther@light-novel` | — |
 | [Gustav](characters/index/ascendance-of-a-bookworm.md#gustav) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:gustav@light-novel` | — |
@@ -656,6 +658,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Levi Ackerman](characters/index/attack-on-titan.md#levi-ackerman) | Attack on Titan manga | `attack-on-titan:levi-ackerman@manga` | — |
 | [Lia](characters/index/konosuba.md#lia) | Fantastic Days novelization, bounded character study | `konosuba:lia@fantastic-days-novelization` | リア |
 | [Liam](characters/index/agents-of-the-four-seasons.md#liam) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:liam@japanese-light-novels` | Liam; Luka Fox; リアム; ルカ・フォックス |
+| [Liang Long's mother](characters/index/to-be-hero-x.md#liang-long-mother) | To Be Hero X animated series | `to-be-hero-x:liang-long-mother@animated-series` | 梁龙母亲 |
 | [Lihaku](characters/index/the-apothecary-diaries.md#lihaku) | Japanese light novels | `the-apothecary-diaries:lihaku@japanese-light-novels` | Lihaku; 李白; リハク |
 | [Lihua](characters/index/the-apothecary-diaries.md#lihua) | Japanese light novels | `the-apothecary-diaries:lihua@japanese-light-novels` | Lihua; 梨花; リファ |
 | [Liliana Masquerade](characters/index/re-zero.md#liliana-masquerade) | Re:Zero main light novel | `re-zero:liliana-masquerade@light-novel` | — |
@@ -1120,6 +1123,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Viktor Idinarohk](characters/index/86-eighty-six.md#viktor-idinarohk) | 86 - Eighty-Six original light novels | `86-eighty-six:viktor-idinarohk@original-light-novels` | Vika; ヴィークトル・イディナローク |
 | [Vipère](characters/index/birdie-wing.md#vipere) | Birdie Wing television anime | `birdie-wing:vipere@television-anime` | 死神ヴィペール; ヴィペール |
 | [Vladilena Milizé](characters/index/86-eighty-six.md#vladilena-milize) | 86 - Eighty-Six original light novels | `86-eighty-six:vladilena-milize@original-light-novels` | ヴラディレーナ・ミリーゼ |
+| [Vortex](characters/index/to-be-hero-x.md#vortex) | To Be Hero X animated series | `to-be-hero-x:vortex@animated-series` | ボルテックス; 旋涡; Xuánwō |
 | [Wakana Shiki](characters/index/love-live-superstar.md#wakana-shiki) | Love Live! Superstar!! television anime | `love-live-superstar:wakana-shiki@television-anime` | 若菜四季 |
 | [Wakaouji Rui](characters/index/tokyo-7th-sisters.md#wakaouji-rui) | Tokyo 7th Sisters game | `tokyo-7th-sisters:wakaouji-rui@game` | — |
 | [Wallet-wager veteran (Yorimichi 1)](characters/index/konosuba.md#yorimichi01-wallet-wager-veteran) | Original light-novel continuity, bounded character study | `konosuba:yorimichi01-wallet-wager-veteran@original-light-novel` | — |
@@ -1143,6 +1147,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Woo Jinchul](characters/index/solo-leveling.md#woo-jinchul) | Solo Leveling original Korean novel | `solo-leveling:woo-jinchul@original-korean-novel` | — |
 | [Wreck](characters/index/to-be-hero-x.md#wreck) | To Be Hero X animated series | `to-be-hero-x:wreck@animated-series` | King Destruction; 破坏王 |
 | [X](characters/index/to-be-hero-x.md#x) | To Be Hero X first season | `to-be-hero-x:x@animated-series` | — |
+| [Xiao Qiang's mother](characters/index/to-be-hero-x.md#xiao-qiang-mother) | To Be Hero X animated series | `to-be-hero-x:xiao-qiang-mother@animated-series` | 小强母亲 |
 | [Xiao Yueqing](characters/index/to-be-hero-x.md#xiao-yueqing-moon) | To Be Hero X animated series | `to-be-hero-x:xiao-yueqing-moon@animated-series` | Moon |
 | [Xinya](characters/index/to-be-hero-x.md#xinya) | To Be Hero X animated series | `to-be-hero-x:xinya@animated-series` | シンヤー; 新芽; Xīnyá |
 | [Yae](characters/index/love-live-superstar.md#yae) | Love Live! Superstar!! television anime | `love-live-superstar:yae@television-anime` | ヤエ |
