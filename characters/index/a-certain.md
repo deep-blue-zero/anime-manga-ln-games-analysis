@@ -310,6 +310,33 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-kaede-monograph` — Ibotanokikōji Kaede: portrait of the rival ITEM leader, her school and arena life, her collection of companions, her speech and her death](../../series/a-certain-dark-side-item/characters/ITEM_KAEDE_MONOGRAPH.md) — **active provisional authority**
   - [`item-v01-second-colosseum` — Kaede: rebuilding her team as a collection, her choices under siege and the last exchange](../../series/a-certain-dark-side-item/readings/ITEM_V01.md#a-second-colosseum)
 
+<a id="inoue-fox"></a>
+
+### Inoue Fox
+
+- Entity ID: `a-certain:inoue-fox`
+- Entity aliases:
+  - フォックス・Ｉ (ja, ALTERNATIVE) — Chat handle printed before the narration introduces the name (V03/08).
+  - イノウエフォックス (ja, ORIGINAL_SCRIPT) — Katakana name as printed in Japanese Dengeki Bunko ITEM V03 (V03/08); the kana is the reading. A field name; no civil identity is established.
+  - Inoue Fox (ja-latn, TRANSLITERATION) — Project working romanization of the reading, in Japanese order. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:inoue-fox@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-fox-v03`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-capability-interval-between-shots` — Inoue Fox: the division of roles in the combined shot and the wait for a second](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#the-interval-between-shots) — **active provisional authority**
+  - [`item-fox-monograph` — Inoue Fox: portrait of the Special Exceptions Unit leader, the killing order, her account of duty, the combined attack and the rescue she says she would have repaid](../../series/a-certain-dark-side-item/characters/ITEM_FOX_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v03-two-ways-of-fighting` — Inoue Fox: the warehouse fight and the four officers' combined attack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
+  - [`item-v03-what-kinuhata-cannot-choose` — Inoue Fox: her argument about law and promises while holding the hostage](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#what-kinuhata-cannot-choose)
+
 <a id="inoue-rasupetsia"></a>
 
 ### Inoue Rasupetsia
@@ -605,6 +632,31 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-v07-v09` — Kouzaku Mitori: deferential reporting, remote puppet conduct with a casual execution order, and risk calculation in person. State ledger V07-V09, rows RG-S435, RG-S451, RG-S457.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
   - [`state-v10` — Kouzaku Mitori: conditional alliance, vengeance that accepts the city's destruction, defeat, childhood history, burnout, voluntary consent and reunion. Active state ledger (V10), rows RG-S481, RG-S508, RG-S513, RG-S526, RG-S540.](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
 
+<a id="minokasago-ryosuke"></a>
+
+### Minokasago Ryōsuke
+
+- Entity ID: `a-certain:minokasago-ryosuke`
+- Entity aliases:
+  - 蓑笠子亮介 (ja, ORIGINAL_SCRIPT) — Name as printed in Japanese Dengeki Bunko ITEM V02 with the reading みのかさごりようすけ (V02 reading).
+  - Minokasago Ryosuke (ja-latn, ALTERNATIVE) — Romanization without the long-vowel mark.
+  - Minokasago Ryōsuke (ja-latn, TRANSLITERATION) — Project working romanization of the reading, in Japanese order. No official Latin-script spelling has been verified. The printed full-sized よ is normalized to the contracted sound.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:minokasago-ryosuke@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-minokasago-v02`: LIGHT_NOVEL VOLUME 2; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-minokasago-monograph` — Minokasago Ryōsuke: portrait recovered from others' memories of his recruitment, household work and request to attempt the burglary alone](../../series/a-certain-dark-side-item/characters/ITEM_MINOKASAGO_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v02-person-the-shutter-killed` — Minokasago Ryōsuke: his name, household role and request to spare the enemy](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#the-person-the-shutter-killed)
+
 <a id="misaka-10031"></a>
 
 ### Misaka 10031
@@ -731,6 +783,31 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-ledger-v04-v06` — Misaka Mikoto state rows naming her as actor. Volumes 4-6 states: denial, grief, creator guilt, solo campaign, sacrificial decisions, her rejection of machine-set policy and ties to the Sisters and Touma (RG-S rows 137, 146, 155, 163, 164, 171, 172, 179, 184, 191, 200, 207, 214, 222, 230, 239, 248, 251, 257, 265, 273, 282, 290).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V04_V06.md)
   - [`state-ledger-v07-v09` — Misaka Mikoto state rows naming her as actor. Volumes 7-9 states: sisterhood and critique of clone imprinting, friendships, restraint, misattribution toward Shokuhou, structural critique and loss of control (RG-S rows 299, 308, 316, 323, 338, 348, 356, 357, 364, 370, 376, 385, 392, 399, 405, 409, 417, 424, 430, 432, 442, 452, 460, 473).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
   - [`state-ledger-v10` — Misaka Mikoto state rows naming her as actor. Volume 10 states: transformed dissociation, suicidal resolve and restoration, reconciliation, reform-and-protect capstone and hospital coda (RG-S rows 480, 490, 500, 509, 520, 532, 542).](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
+
+<a id="mitsuari-ayu"></a>
+
+### Mitsuari Ayu
+
+- Entity ID: `a-certain:mitsuari-ayu`
+- Entity aliases:
+  - みつありあゆ (ja, ALTERNATIVE) — Printed reading (V02/06).
+  - 蜜蟻愛愉 (ja, ORIGINAL_SCRIPT) — Name as printed in Japanese Dengeki Bunko ITEM V02, full reading みつありあゆ (V02 reading, Names and performed identities).
+  - Mitsuari Ayu (ja-latn, TRANSLITERATION) — Project working romanization of the reading, in Japanese order. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:mitsuari-ayu@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-mitsuari-v02`: LIGHT_NOVEL VOLUME 2; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-mitsuari-monograph` — Mitsuari Ayu: portrait of the impersonation of Shokuhō at the stadium, her rivalry, her handling of controlled people and the evacuation she claims](../../series/a-certain-dark-side-item/characters/ITEM_MITSUARI_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v02-person-under-control` — Mitsuari Ayu: the stadium encounter, the unmasking and the question of spectators' safety](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#can-a-person-under-control-still-surprise-the-controller)
 
 <a id="morning-call"></a>
 
@@ -943,6 +1020,32 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-ledger-v07-v09` — Saten Ruiko state rows naming her as actor. Volumes 7-9 states: indirect care, unpowered rescue, memory erasure and cracks in it, lateral deductions and captivity (RG-S rows 329, 333, 349, 371, 377, 384, 391, 399, 410, 420, 428, 434, 438, 441, 446, 448, 454, 458, 467, 476).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
   - [`state-ledger-v10` — Saten Ruiko state rows naming her as actor. Volume 10 states: lateral investigative catches, restored memory and the closing festival (RG-S rows 501, 507, 534).](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
 
+<a id="sato-rikaon"></a>
+
+### Satō Rikaon
+
+- Entity ID: `a-certain:sato-rikaon`
+- Entity aliases:
+  - サトウリカオン (ja, ORIGINAL_SCRIPT) — Katakana name as printed in Japanese Dengeki Bunko ITEM V03 (V03/08); the kana is the reading. A field name; no civil identity is established.
+  - Sato Rikaon (ja-latn, ALTERNATIVE) — Romanization without the long-vowel mark.
+  - Satō Rikaon (ja-latn, TRANSLITERATION) — Project working romanization of the reading, in Japanese order. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:sato-rikaon@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-rikaon-v03`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-capability-interval-between-shots` — Satō Rikaon: the division of roles in the combined shot and the wait for a second](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#the-interval-between-shots) — **active provisional authority**
+  - [`item-rikaon-monograph` — Satō Rikaon: portrait of her information-minded pursuit, excitation-bomb attacks, courteous threats and reach to catch Fox](../../series/a-certain-dark-side-item/characters/ITEM_RIKAON_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v03-two-ways-of-fighting` — Satō Rikaon: the warehouse fight and the four officers' combined attack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
+
 <a id="shirai-kuroko"></a>
 
 ### Shirai Kuroko
@@ -1121,6 +1224,30 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`study-voice-v03` — Takitsubo's bare call of Mugino's name and how different listeners answer it](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE.md#what-one-person-can-ask-of-another) — **active provisional authority**
   - [`study-voice-v07` — Takitsubo recognizing a sniper from phrasing and expenditure of ammunition, and naming her](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md#knowing-the-person) — **active provisional authority**
 
+<a id="tanaka-jackal"></a>
+
+### Tanaka Jackal
+
+- Entity ID: `a-certain:tanaka-jackal`
+- Entity aliases:
+  - タナカジャッカル (ja, ORIGINAL_SCRIPT) — Katakana name as printed in Japanese Dengeki Bunko ITEM V03 (V03/08); the kana is the reading. A field name; no civil identity is established.
+  - Tanaka Jackal (ja-latn, TRANSLITERATION) — Project working romanization of the reading, in Japanese order. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:tanaka-jackal@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-jackal-v03`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-jackal-monograph` — Tanaka Jackal: portrait of the unit's defender, her wish for an individual score, the fight with Frenda and her part in the combined attack](../../series/a-certain-dark-side-item/characters/ITEM_JACKAL_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v03-two-ways-of-fighting` — Tanaka Jackal: the warehouse fight and the four officers' combined attack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
+
 <a id="item-voice-chair-occupant"></a>
 
 ### Temporary occupant of the Voice's chair (A Certain Dark Side ITEM)
@@ -1190,6 +1317,31 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-ledger-v07-v09` — Uiharu Kazari state rows naming her as actor. Volumes 7-9 states: operator self-blame and repair, cyber-forensics and concealment, erasure and accepted blame (RG-S rows 330, 349, 371, 377, 384, 413, 420, 422, 440, 446, 450).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
   - [`state-ledger-v10` — Uiharu Kazari state rows naming her as actor. Volume 10 states: composite-video counter-hack and restored memory with the wingwoman plan (RG-S rows 501, 507, 534).](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
 
+<a id="item-underground-physician"></a>
+
+### Underground physician (A Certain Dark Side ITEM)
+
+- Entity ID: `a-certain:item-underground-physician`
+- Entity aliases:
+  - 闇医者 (ja, ALTERNATIVE, ambiguous) — Occupational term for an underground doctor; the portrait quotes 馴染みの闇医者 from V03, where the consultant is only probably this woman. No personal name or reading is given.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:item-underground-physician@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-physician-v02`: LIGHT_NOVEL VOLUME 2; continuity `a-certain-dark-side-item-japanese-light-novels`
+  - `item-physician-v06`: LIGHT_NOVEL VOLUME 6; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-physician-monograph` — Unnamed underground physician: portrait of her airborne practice, her treatment of ITEM's driver and of Kinuhata, and her offer to extend a stay](../../series/a-certain-dark-side-item/characters/ITEM_PHYSICIAN_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v02-defeated-next-morning` — Underground physician: her fee, lost capacity and reading of Mugino's obligation](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#what-the-defeated-know-next-morning)
+  - [`item-v06-where-the-patient-wants-to-go` — Underground physician: her care of Kinuhata and the paid offer to keep her longer](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#where-the-patient-wants-to-go)
+
 <a id="waniguchi-nokoba"></a>
 
 ### Waniguchi Nokoba
@@ -1215,6 +1367,32 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Reviewed current evidence:
   - [`monograph` — Waniguchi Nokoba: performance, violence, attachment to Kaede, rivalry with Inoue, speech and the prisoner](../../series/a-certain-dark-side-item/characters/ITEM_WANIGUCHI_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v01` — Waniguchi Nokoba: her part in Kaede's team, the library fight, ring name and guarding Hanano](../../series/a-certain-dark-side-item/readings/ITEM_V01.md)
+
+<a id="yamada-coyote"></a>
+
+### Yamada Coyote
+
+- Entity ID: `a-certain:yamada-coyote`
+- Entity aliases:
+  - ヤマダコヨーテ (ja, ORIGINAL_SCRIPT) — Katakana name as printed in Japanese Dengeki Bunko ITEM V03 (V03/08); the kana is the reading. A field name; no civil identity is established.
+  - Yamada Coyote (ja-latn, TRANSLITERATION) — Project working romanization of the reading, in Japanese order. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:yamada-coyote@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-coyote-v03`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-capability-interval-between-shots` — Yamada Coyote: the division of roles in the combined shot and the wait for a second](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#the-interval-between-shots) — **active provisional authority**
+  - [`item-coyote-monograph` — Yamada Coyote: portrait of the unit's driver and aiming specialist, her pity for bystanders and enemies, the duel on the girders and the glance toward the exit](../../series/a-certain-dark-side-item/characters/ITEM_COYOTE_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v03-two-ways-of-fighting` — Yamada Coyote: the warehouse fight and the four officers' combined attack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
+  - [`item-v03-what-kinuhata-cannot-choose` — Yamada Coyote: the freedom to desert she offers Kinuhata and the choice left to her at the end](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#what-kinuhata-cannot-choose)
 
 <a id="yanagisako-aomi"></a>
 

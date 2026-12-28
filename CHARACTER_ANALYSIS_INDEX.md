@@ -13,7 +13,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | Namespace | Reviewed subjects |
 | --- | ---: |
 | [`86-eighty-six`](characters/index/86-eighty-six.md) | 16 |
-| [`a-certain`](characters/index/a-certain.md) | 41 |
+| [`a-certain`](characters/index/a-certain.md) | 48 |
 | [`a-sisters-all-you-need`](characters/index/a-sisters-all-you-need.md) | 3 |
 | [`agents-of-the-four-seasons`](characters/index/agents-of-the-four-seasons.md) | 9 |
 | [`ascendance-of-a-bookworm`](characters/index/ascendance-of-a-bookworm.md) | 9 |
@@ -447,6 +447,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Ikumi Mito](characters/index/shokugeki-no-soma.md#ikumi-mito) | Shokugeki no Soma manga | `shokugeki-no-soma:ikumi-mito@manga` | — |
 | [Imagase](characters/index/cornered-mouse.md#imagase) | Japanese manga continuity | `cornered-mouse:imagase@manga` | 今ヶ瀬渉 |
 | [Inori Yuitsuka](characters/index/medalist.md#inori-yuitsuka) | Japanese manga | `medalist:inori-yuitsuka@manga` | 結束いのり; Yuitsuka Inori |
+| [Inoue Fox](characters/index/a-certain.md#inoue-fox) | A Certain Dark Side ITEM Japanese light novels | `a-certain:inoue-fox@item-japanese-light-novels` | フォックス・Ｉ; イノウエフォックス; Inoue Fox |
 | [Inoue Rasupetsia](characters/index/a-certain.md#inoue-rasupetsia) | A Certain Dark Side ITEM Japanese light novels | `a-certain:inoue-rasupetsia@item-japanese-light-novels` | モデラー; 井上ラスペツィア; Inoue Rasupetsia |
 | [Inoue Takina](characters/index/lycoris-recoil.md#inoue-takina) | Lycoris Recoil television anime | `lycoris-recoil:inoue-takina@television-anime` | 井ノ上たきな |
 | [Insurance executive (A Certain Dark Side ITEM)](characters/index/a-certain.md#item-insurance-executive) | A Certain Dark Side ITEM Japanese light novels | `a-certain:item-insurance-executive@item-japanese-light-novels` | 常務 |
@@ -682,6 +683,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Mimimi](characters/index/tomozaki.md#mimimi) | Bottom-Tier Character Tomozaki light novel | `tomozaki:mimimi@light-novel` | Nanami Minami; 七海みなみ |
 | [Mine](characters/index/girls-band-cry.md#mine) | Girls Band Cry television anime | `girls-band-cry:mine@television-anime` | — |
 | [Mini Yaemori](characters/index/rent-a-girlfriend.md#mini-yaemori) | Main manga continuity | `rent-a-girlfriend:mini-yaemori@manga` | — |
+| [Minokasago Ryōsuke](characters/index/a-certain.md#minokasago-ryosuke) | A Certain Dark Side ITEM Japanese light novels | `a-certain:minokasago-ryosuke@item-japanese-light-novels` | 蓑笠子亮介; Minokasago Ryosuke; Minokasago Ryōsuke |
 | [Minori](characters/index/project-sekai.md#minori) | Project SEKAI game — MORE MORE JUMP! | `project-sekai:minori@game` | — |
 | [Mio Komatsu](characters/index/shuukura.md#mio-komatsu) | Original Japanese light-novel continuity and author supplements | `shuukura:mio-komatsu@original-light-novel` | 小松澪; Komatsu Mio |
 | [Miri Sugo](characters/index/chainsaw-man.md#miri-sugo) | Japanese main manga | `chainsaw-man:miri-sugo@japanese-manga` | ソードマン; 須郷ミリ; Sugō Miri |
@@ -691,6 +693,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Misaki Nagisa](characters/index/chiramune.md#misaki-nagisa) | Chiramune light novel | `chiramune:misaki-nagisa@light-novel` | — |
 | [Misao](characters/index/peach-girl.md#aki-misao) | Japanese manga | `peach-girl:aki-misao@manga` | 安芸操; 操ちゃん; Aki Misao |
 | [Misuzu Henderson](characters/index/agents-of-the-four-seasons.md#misuzu-henderson) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:misuzu-henderson@japanese-light-novels` | 御前; 観鈴・ヘンダーソン; Misuzu Henderson |
+| [Mitsuari Ayu](characters/index/a-certain.md#mitsuari-ayu) | A Certain Dark Side ITEM Japanese light novels | `a-certain:mitsuari-ayu@item-japanese-light-novels` | みつありあゆ; 蜜蟻愛愉; Mitsuari Ayu |
 | [Mitsurugi Kyouya](characters/index/konosuba.md#mitsurugi-kyouya) | Original light-novel continuity, scoped current monograph | `konosuba:mitsurugi-kyouya@original-light-novel` | ミツルギ・キョウヤ; 御剣響夜 |
 | [Miura Shiomi](characters/index/girls-band-cry.md#miura-shiomi) | Girls Band Cry television anime | `girls-band-cry:miura-shiomi@television-anime` | — |
 | [Miyagi](characters/index/three-days-of-happiness.md#miyagi) | Three Days of Happiness original novel | `three-days-of-happiness:miyagi@original-novel` | ミヤギ |
@@ -889,6 +892,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Sato](characters/index/shine-post.md#sato) | SHINE POST television anime | `shine-post:sato@television-anime` | サトウ; 佐藤慎子 |
 | [Satou Kazuma](characters/index/konosuba.md#satou-kazuma) | Original light-novel continuity, main-principal and expanded analysis | `konosuba:satou-kazuma@original-light-novel` | — |
 | [Satō Maya](characters/index/classroom-of-the-elite.md#sato-maya) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:sato-maya@original-light-novels-through-year-3` | 佐藤麻耶; Satō Maya |
+| [Satō Rikaon](characters/index/a-certain.md#sato-rikaon) | A Certain Dark Side ITEM Japanese light novels | `a-certain:sato-rikaon@item-japanese-light-novels` | サトウリカオン; Sato Rikaon; Satō Rikaon |
 | [Saya](characters/index/love-live-superstar.md#saya) | Love Live! Superstar!! television anime | `love-live-superstar:saya@television-anime` | サヤ |
 | [Saya](characters/index/wandering-witch.md#saya) | Wandering Witch Japanese light novels | `wandering-witch:saya@light-novel` | 炭の魔女; サヤ |
 | [Sayuri Ichinose](characters/index/rent-a-girlfriend.md#sayuri-ichinose) | Main manga continuity | `rent-a-girlfriend:sayuri-ichinose@manga` | — |
@@ -983,6 +987,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Tamaki Shintarou](characters/index/makeine.md#tamaki-shintarou) | Makeine light novel | `makeine:tamaki-shintarou@light-novel` | 玉木 慎太郎 |
 | [Tamasaka Makoto](characters/index/tokyo-7th-sisters.md#tamasaka-makoto) | Tokyo 7th Sisters game | `tokyo-7th-sisters:tamasaka-makoto@game` | — |
 | [Tamura Manami](characters/index/oreimo.md#tamura-manami) | Oreimo original light novels | `oreimo:tamura-manami@original-light-novels` | — |
+| [Tanaka Jackal](characters/index/a-certain.md#tanaka-jackal) | A Certain Dark Side ITEM Japanese light novels | `a-certain:tanaka-jackal@item-japanese-light-novels` | タナカジャッカル; Tanaka Jackal |
 | [Tang Keke](characters/index/love-live-superstar.md#tang-keke) | Love Live! Superstar!! television anime | `love-live-superstar:tang-keke@television-anime` | 唐可可 |
 | [Tang Mengmeng](characters/index/love-live-superstar.md#tang-mengmeng) | Love Live! Superstar!! television anime | `love-live-superstar:tang-mengmeng@television-anime` | 唐萌萌 |
 | [Taylor](characters/index/konosuba.md#taylor) | Original light-novel continuity, bounded character study | `konosuba:taylor@original-light-novel` | テイラー |
@@ -1026,6 +1031,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Ulrich Kessler](characters/index/legend-of-the-galactic-heroes.md#ulrich-kessler) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:ulrich-kessler@original-novels` | — |
 | [Umayahara Mitsu](characters/index/tomozaki.md#umayahara-mitsu) | Bottom-Tier Character Tomozaki light novel | `tomozaki:umayahara-mitsu@light-novel` | 馬屋原ミツ |
 | [Umi](characters/index/rent-a-girlfriend.md#umi) | Main manga continuity | `rent-a-girlfriend:umi@manga` | — |
+| [Underground physician (A Certain Dark Side ITEM)](characters/index/a-certain.md#item-underground-physician) | A Certain Dark Side ITEM Japanese light novels | `a-certain:item-underground-physician@item-japanese-light-novels` | 闇医者 |
 | [Uraraka Ochako](characters/index/my-hero-academia.md#uraraka-ochako) | My Hero Academia manga | `my-hero-academia:uraraka-ochako@manga` | — |
 | [Usuta Sumire](characters/index/tokyo-7th-sisters.md#usuta-sumire) | Tokyo 7th Sisters game | `tokyo-7th-sisters:usuta-sumire@game` | — |
 | [Utomiya Riku](characters/index/classroom-of-the-elite.md#utomiya-riku) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:utomiya-riku@original-light-novels-through-year-3` | 宇都宮陸; Utomiya Riku |
@@ -1061,6 +1067,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Yagami Takuya](characters/index/classroom-of-the-elite.md#yagami-takuya) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:yagami-takuya@original-light-novels-through-year-3` | 八神拓也; Yagami Takuya |
 | [Yakishio Lemon](characters/index/makeine.md#yakishio-lemon) | Makeine light novel | `makeine:yakishio-lemon@light-novel` | 焼塩 檸檬 |
 | [Yakishio Lemon](characters/index/makeine.md#yakishio-lemon) | Makeine television anime | `makeine:yakishio-lemon@anime` | 焼塩 檸檬 |
+| [Yamada Coyote](characters/index/a-certain.md#yamada-coyote) | A Certain Dark Side ITEM Japanese light novels | `a-certain:yamada-coyote@item-japanese-light-novels` | ヤマダコヨーテ; Yamada Coyote |
 | [Yamai Saori](characters/index/tokyo-7th-sisters.md#yamai-saori) | Tokyo 7th Sisters game | `tokyo-7th-sisters:yamai-saori@game` | — |
 | [Yamamura Miki](characters/index/classroom-of-the-elite.md#yamamura-miki) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:yamamura-miki@original-light-novels-through-year-3` | 山村美紀; Yamamura Miki |
 | [Yamashi Mebuki](characters/index/fx-fighter-kurumi-chan.md#yamashi-mebuki) | Japanese manga | `fx-fighter-kurumi-chan:yamashi-mebuki@manga` | 山師芽吹; Yamashi Mebuki; 若葉 |
