@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 389; `STALE` 31; `SUPERSEDED` 71
+- Recorded totals: `CANDIDATE` 391; `STALE` 30; `SUPERSEDED` 72
 
 ## Namespaces
 
@@ -24,7 +24,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`86-eighty-six`](reconstruction_index/86-eighty-six.md) | 16 | 17 |
 | [`a-sisters-all-you-need`](reconstruction_index/a-sisters-all-you-need.md) | 1 | 1 |
 | [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 2 | 2 |
-| [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 6 |
+| [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 7 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
 | [`birdie-wing`](reconstruction_index/birdie-wing.md) | 21 | 25 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 6 | 7 |
@@ -45,7 +45,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`konosuba`](reconstruction_index/konosuba.md) | 64 | 64 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 7 | 10 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 25 |
-| [`maebashi-witches`](reconstruction_index/maebashi-witches.md) | 5 | 5 |
+| [`maebashi-witches`](reconstruction_index/maebashi-witches.md) | 6 | 6 |
 | [`makeine`](reconstruction_index/makeine.md) | 4 | 5 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
 | [`medalist`](reconstruction_index/medalist.md) | 2 | 2 |
@@ -106,7 +106,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `attack-on-titan:erwin-smith@manga` | [`attack-on-titan-erwin-smith-manga-command-synthesis-pactrih-20261211-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-erwin-smith-manga-command-synthesis-pactrih-20261211-01) | `CANDIDATE` | `B` | `4becb0cb5eccac324b2df3152de028be08923aee` |
 | `attack-on-titan:erwin-smith@manga` | [`attack-on-titan-erwin-smith-manga-command-synthesis-holdout-20261206-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-erwin-smith-manga-command-synthesis-holdout-20261206-01) | `SUPERSEDED` | `B` | `3850800a290f325b41ad906c1944fbdb0ef5668e` |
 | `attack-on-titan:erwin-smith@manga` | [`attack-on-titan-erwin-smith-manga-v2-shared-ledgers-20261115-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-erwin-smith-manga-v2-shared-ledgers-20261115-01) | `SUPERSEDED` | `C` | `e9f6fda08bd880fbfdc248355bae75d167519627` |
-| `attack-on-titan:hange-zoe@manga` | [`attack-on-titan-hange-zoe-manga-command-ledgers-holdout-register-20261206-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-hange-zoe-manga-command-ledgers-holdout-register-20261206-01) | `STALE` | `B` | `8e753e6f45c1bf86b78945f6e3bfff008851f762` |
+| `attack-on-titan:hange-zoe@manga` | [`attack-on-titan-hange-zoe-manga-command-ledgers-pactrih-20261228-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-hange-zoe-manga-command-ledgers-pactrih-20261228-01) | `CANDIDATE` | `B` | `e9b6180fbd5e465b666edf98149941f46553de3a` |
+| `attack-on-titan:hange-zoe@manga` | [`attack-on-titan-hange-zoe-manga-command-ledgers-holdout-register-20261206-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-hange-zoe-manga-command-ledgers-holdout-register-20261206-01) | `SUPERSEDED` | `B` | `8e753e6f45c1bf86b78945f6e3bfff008851f762` |
 | `attack-on-titan:levi-ackerman@manga` | [`attack-on-titan-levi-ackerman-manga-command-ledgers-pactrih-20261212-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-levi-ackerman-manga-command-ledgers-pactrih-20261212-01) | `CANDIDATE` | `B` | `eeb6e531779c007706886300d9a85b16c96d03e6` |
 | `attack-on-titan:levi-ackerman@manga` | [`attack-on-titan-levi-ackerman-manga-command-ledgers-holdout-register-20261206-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-levi-ackerman-manga-command-ledgers-holdout-register-20261206-01) | `SUPERSEDED` | `B` | `3850800a290f325b41ad906c1944fbdb0ef5668e` |
 | `azur-lane:baltimore@mobile-game` | [`azur-lane-baltimore-mobile-game-character-monograph-20261115-01`](reconstruction_index/azur-lane.md#azur-lane-baltimore-mobile-game-character-monograph-20261115-01) | `CANDIDATE` | `B` | `2fb9e0d724982f17dadd3071d97fe332920caaf7` |
@@ -297,6 +298,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `lycoris-recoil:tokuda-kazuhiko@novels` | [`lycoris-recoil-tokuda-kazuhiko-novels-monograph-20261128-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-tokuda-kazuhiko-novels-monograph-20261128-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:yoshimatsu-shinji@television-anime` | [`lycoris-recoil-yoshimatsu-shinji-tv-shorts-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-yoshimatsu-shinji-tv-shorts-monograph-20261127-01) | `STALE` | `B` | `74cfe228d9e6b56b63c7f0a7225a025c230f5357` |
 | `maebashi-witches:choco-mother@anime` | [`maebashi-witches-choco-mother-anime-v2-portrait-model-20261227-01`](reconstruction_index/maebashi-witches.md#maebashi-witches-choco-mother-anime-v2-portrait-model-20261227-01) | `CANDIDATE` | `E` | `455883e294948f3e76bf833f8183fdbfbc5f06ec` |
+| `maebashi-witches:kyouka-mother@anime` | [`maebashi-witches-kyouka-mother-anime-v2-portrait-model-20261228-01`](reconstruction_index/maebashi-witches.md#maebashi-witches-kyouka-mother-anime-v2-portrait-model-20261228-01) | `CANDIDATE` | `C` | `e9b6180fbd5e465b666edf98149941f46553de3a` |
 | `maebashi-witches:rinko@anime` | [`maebashi-witches-rinko-anime-v2-portrait-model-20261222-02`](reconstruction_index/maebashi-witches.md#maebashi-witches-rinko-anime-v2-portrait-model-20261222-02) | `CANDIDATE` | `E` | `617e18eb75e4d51f05b02d663d76a59cf32e4b04` |
 | `maebashi-witches:tokyo-witch@anime` | [`maebashi-witches-tokyo-witch-anime-v2-portrait-model-20261227-02`](reconstruction_index/maebashi-witches.md#maebashi-witches-tokyo-witch-anime-v2-portrait-model-20261227-02) | `CANDIDATE` | `C` | `e0c7781bec3d2b62dbaecf94337bd27b16a19c34` |
 | `maebashi-witches:tsubaki@anime` | [`maebashi-witches-tsubaki-anime-v2-portrait-model-20261219-01`](reconstruction_index/maebashi-witches.md#maebashi-witches-tsubaki-anime-v2-portrait-model-20261219-01) | `CANDIDATE` | `E` | `07d6c7433c120e2ee7668dac325f66ff0e5faa98` |

@@ -47,6 +47,51 @@ Recorded assessments of subjects in the `maebashi-witches` namespace of the [Cha
   - [`maebashi-witches:choco-mother@anime#choco-mother-v2-character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/455883e294948f3e76bf833f8183fdbfbc5f06ec/series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_CHOKO_MOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md)
   - [`maebashi-witches:choco-mother@anime#choco-mother-v2-reconstruction-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/455883e294948f3e76bf833f8183fdbfbc5f06ec/series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_CHOKO_MOTHER_RECONSTRUCTION_MODEL.md)
 
+### Subject `maebashi-witches:kyouka-mother@anime`
+
+- Registry file: [`characters/reconstruction_capabilities/maebashi-witches/kyouka-mother@anime.jsonl`](../reconstruction_capabilities/maebashi-witches/kyouka-mother@anime.jsonl)
+
+<a id="maebashi-witches-kyouka-mother-anime-v2-portrait-model-20261228-01"></a>
+
+#### Assessment `maebashi-witches-kyouka-mother-anime-v2-portrait-model-20261228-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `maebashi-witches:kyouka-mother`
+- Scope: continuity `maebashi-witches-anime`
+- Source boundary: The two REVIEWED items curated on the discovery row of Kyoka's mother at basis\_commit, both read in full: the canonical V2 portrait \(series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI\_KYOKA\_MOTHER\_TV\_E01-E12\_CHARACTER\_MONOGRAPH.md\) and its canonical companion model, version 0.2 \(series/maebashi-witches/V2 Analysis/05 Reconstruction Models/MAEBASHI\_KYOKA\_MOTHER\_RECONSTRUCTION\_MODEL.md\), both from run MAEBASHI-MACRP-R-2026-12-A. The model rests on the same findings as the portrait and is one line of evidence with it. Their boundary is the Japanese TV broadcast, E01-E12; she is seen in E06 and E07 and represented by a note in E08. The model's inspection covers text and still images, so nothing is claimed about how she sounds. The specialist findings, ledgers, episode readings and Kyoka's own portrait are not curated on this row and were read only to check for conflicts and to bound gaps. The project's acceptance and confidence labels were not adopted as grades. The evaluator inspected no primary source.
+- Temporal boundary: Three scenes in three consecutive episodes. \(1\) E06 16:26-17:24, c683-c706: the living-room talk with Kyoka. \(2\) E07 07:51-08:20, c187-c198: the night talk with her husband. \(3\) E08 00:03-00:15: the note, two banknotes and a tray, with her away on business. She is not seen after that, and what she knows or does in E09-E12 is not shown.
+- Basis commit: `e9b6180fbd5e465b666edf98149941f46553de3a`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `524042e0f74a9082caa12e1437bc61cd50eb8f677f6d9b5493239dab91131072`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards, romantic and relationship readiness by source-supported behavior\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `DIALOGUE` condition: To Kyoka at home, passing on a gift, praise or a family plan: ママ and パパ, キョウカ or あなた, よ / のよ / ね endings, きっと for what Kyoka will like, 〜のよ or 〜なきゃ for what she is to do. In a reconstruction of the E06 talk itself, add no question that asks what Kyoka wants.
+  - `DIALOGUE` condition: To her husband, worried about Kyoka: 私, a proposal in question form, じゃないかしら, and concessions that trail off.
+  - `DIALOGUE` condition: A short written note before a trip: ます / ください, signed 母.
+  - `DIALOGUE` condition: Do not write 私 to Kyoka, ママ to her husband, blunt orders such as 〜しろ, or the line about the Kitahara heir.
+  - `DIALOGUE` condition: Excluded: any reply to an open refusal, any line that shows knowledge of Mogutan, the shop, the witches or the points, and lines to other people.
+  - `CROSS_SCENARIO` condition: Another family plan is to be announced to Kyoka at home, and Kyoka does not object: expect a prediction that she will like it, an appeal to her father or a teacher, and a specific instruction. Moderate to low confidence; one scene. A busy parent keeping things short fits the same conduct, so do not write contempt for Kyoka's view into it.
+  - `CROSS_SCENARIO` condition: She notices another change in Kyoka that she cannot explain and raises it with her husband: expect a hedged explanation from friends or surroundings, perhaps a change of surroundings as the remedy, and partial concessions to his objections. Low to moderate confidence; one scene. She may be asking for reassurance rather than planning.
+  - `CROSS_SCENARIO` condition: She leaves for another business trip: a polite signed note with a return date, money and instructions about food is possible. Low to moderate confidence; ordinary travel logistics explain it equally well.
+  - `CROSS_SCENARIO` condition: Do not predict whether she would soften, punish, listen or forbid when Kyoka says what she wants, or what she would do on learning of the fan goods, the shop or the points.
+  - `CROSS_SCENARIO` bounds: chronology Around E06-E08, before any disclosure by Kyoka. No state after E08 is supported.; interlocutor Her daughter Kyoka or her husband. Teachers, other parents, colleagues and Kyoka's friends are unsampled; the model allows at most low confidence for a parents' evening, and that transfer is excluded here.; settings The family home, in private.; No invented name, occupation, past or reason for the school choice.; State which of the two listeners is present before setting how certain she sounds.
+  - `MUNDANE_SOCIAL` condition: A brief everyday exchange with Kyoka at home that nearly repeats E06: handing on a present, passing on the father's praise or a dinner plan, a remark on Kyoka's looks. Low to moderate confidence.
+  - `MUNDANE_SOCIAL` condition: Her attention may be divided by her phone, but that is seen on one occasion and must not become a fixed habit.
+  - `MUNDANE_SOCIAL` condition: Excluded: meals together, leisure, visitors, and any everyday scene without Kyoka.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `audience-topic-confounded` (evidence-backed limitation): Listener, topic and task all change between E06 and E07. The contrast between certainty and doubt must not be presented as development, or as caused by the listener alone.
+  - `central-test-not-staged` (evidence-backed limitation): Kyoka never tells her what she wants or refuses her. The model declines to predict the response. Her silence about it is not evidence that she would refuse, or that she would understand.
+  - `curated-subset-gap` (evidence gap): Nine current project files that discuss her are not curated on her row: Kyoka's portrait and model, the four character ledgers \(state, behaviour, relationship, voice\), the primary-source locator and claim ledger, the qualification record and the Phase 2 correction record. None is a separate study of her. Some ledger rows are firmer than her portrait: REL-0025 has Kyoka eavesdrop in tears, SPCH-0008 quotes the remark on friends without its hedge, and STATE-E06\_0009 calls the scene a control baseline. The grades rest on the portrait and model alone.
+  - `each-rule-one-scene` (evidence-backed limitation): Three of the model's four rules rest on one scene each, and none is promoted beyond an observed or candidate rule. Only the habit of assuming Kyoka's preferences or influences recurs, in E06 and E07.
+  - `inference-labels` (evidence-backed limitation): That she is the voice outside the door \(E06 16:26\) and that Kyoka hears the E07 talk are inferences from staging. Who prepared the tray in E08 is not shown.
+  - `knowledge-boundary` (evidence-backed limitation): She is never shown learning of Mogutan, the messages, the shop, the witches or the points. That she knows of Kyoka's resistance and is managing it is a rival reading without support in a scene.
+  - `text-and-stills-only` (evidence-backed limitation): The items rest on text and still images. Tone, pace and warmth of voice are not evidenced.
+  - `unsampled-life` (evidence gap): Her name, age, occupation, past, tastes, friends, work conduct and everything after E08 are not shown.
+- Evidence at basis commit:
+  - [`maebashi-witches:kyouka-mother@anime#kyouka-mother-v2-character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/e9b6180fbd5e465b666edf98149941f46553de3a/series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_KYOKA_MOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md)
+  - [`maebashi-witches:kyouka-mother@anime#kyouka-mother-v2-reconstruction-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/e9b6180fbd5e465b666edf98149941f46553de3a/series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_KYOKA_MOTHER_RECONSTRUCTION_MODEL.md)
+
 ### Subject `maebashi-witches:rinko@anime`
 
 - Registry file: [`characters/reconstruction_capabilities/maebashi-witches/rinko@anime.jsonl`](../reconstruction_capabilities/maebashi-witches/rinko@anime.jsonl)
