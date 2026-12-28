@@ -1245,6 +1245,7 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Analytical coverage:
   - `item-jackal-v03`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
+  - [`item-capability-interval-between-shots` — Tanaka Jackal: the defender's observed role on the girders and the shield in the combined shot](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#the-interval-between-shots) — **active provisional authority**
   - [`item-jackal-monograph` — Tanaka Jackal: portrait of the unit's defender, her wish for an individual score, the fight with Frenda and her part in the combined attack](../../series/a-certain-dark-side-item/characters/ITEM_JACKAL_MONOGRAPH.md) — **active provisional authority**
   - [`item-v03-two-ways-of-fighting` — Tanaka Jackal: the warehouse fight and the four officers' combined attack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
 
