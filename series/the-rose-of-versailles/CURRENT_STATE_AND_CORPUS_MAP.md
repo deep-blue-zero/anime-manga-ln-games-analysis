@@ -42,7 +42,7 @@ sequential_execution:
 
 # The Rose of Versailles — current state
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run `ROV-RUN-20261228-V01-V09` is active in `continuous_sequential` mode from V01 to V09, with no confirmation between ordinary units. The table of accepted volumes below shows what is closed. The next unit is V03; its edition-continuity check and entering freeze are committed before its story pages are opened. The [first-volume architecture review](audits/ROV_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261228.md) accepted the architecture with repairs, which are made. The [run authorization](ROV_SOURCE_INVENTORY.md#run-authorization) records the owner's scope.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run `ROV-RUN-20261228-V01-V09` is active in `continuous_sequential` mode from V01 to V09, with no confirmation between ordinary units. The table of accepted volumes below shows what is closed. The next unit is V03; its [entering freeze](checkpoints/ROV_V03_ENTERING_FREEZE.md) and the file-level edition check are committed before its story pages are opened. The [first-volume architecture review](audits/ROV_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261228.md) accepted the architecture with repairs, which are made. The [run authorization](ROV_SOURCE_INVENTORY.md#run-authorization) records the owner's scope.
 
 Canonical root `series/the-rose-of-versailles/`; identity The Rose of Versailles / ベルサイユのばら, creator metadata 池田理代子, publisher metadata フェアベル, import medium `manga`. One source lane exists. ROV-G1 is an INITIAL foundation. An [independent foundation review](audits/ROV_FOUNDATION_REVIEW_20261228.md) accepted it with repairs before the lock opened. Canonical metadata is not owner approval or literary analysis.
 

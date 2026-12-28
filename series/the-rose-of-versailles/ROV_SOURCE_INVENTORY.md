@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: ROV-G1
-version: "1.4"
+version: "1.5"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
 source_boundary: "Japanese volumes 01-09 bound; volumes 01-02 admitted and inspected in full"
@@ -68,7 +68,7 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 |---|---|---|
 | ROV-SRC-01 | Nine packages bound; volumes 01–02 read in full, volumes 03–09 unread | No narrative or completeness claim beyond the accepted volumes |
 | ROV-SRC-02 | Binding and image order done for all nine; volumes 01–02 print no chapter division; later volumes pending | Bind each alias, actual spine order and chapter crosswalk |
-| ROV-SRC-03 | Two packaging groups (V01, V02, V09 against V03–V08) by title form and byte size | Verify edition identity, volume-break continuity, apparatus and resolution across the groups before admitting V03 and again before V09; record a discontinuity as a witness finding, not a narrative one |
+| ROV-SRC-03 | Two packaging groups (V01, V02, V09 against V03–V08) by title form, byte size and page size; compared at file level before V03 (`ROV-ED-03`) | Before V03 and V09 are admitted, compare container, page size, colophon and resolution across the groups. After that volume's entering freeze, check the volume break, apparatus, overlap and gaps on its own pages. Record a discontinuity as a witness finding, not a narrative one |
 | ROV-SRC-04 | The publisher lists the main work as nine volumes and the side stories apart (`ROV-ED-02`); no side story stands in volumes 01–02; relation to print editions and any side story inside volumes 03–09 unverified | Record the supplied edition's relation to print editions and classify any side story or later episode chapter only from inspected apparatus or a separately admitted bibliographic source |
 | ROV-SRC-05 | Volumes 01–02 confirm the court setting, people the pages name from history, narration captions and an assigned gender role; narration names the French Revolution ahead of its time (V02/i0059), and no revolution is shown | First-volume architecture review confirmed, revised or limited the position, presentation, chronology, historical-narration, account and action homes on 2026-12-28 |
 | ROV-SRC-06 | What ばら names is open after volume 02 (ROV-Q-0001) | Establish its referent, if any, from inspected pages; never from the adaptations or outside association |
@@ -76,7 +76,7 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 | ROV-SRC-08 | Volumes 01–02: right to left, facing pages as declared; colour in V01 on i0001–i0004 and i0195 only, in V02 on i0001–i0005 and i0192 only; later volumes pending | Verify layout, facing pages and colour before any spread, page-turn or colour claim |
 | ROV-SRC-09 | Anime, films, stage, translations, serialization, other editions, outside summaries, reception and general history excluded | New lane or witness and comparison scope required; contamination and boundary checks at every checkpoint |
 | ROV-SRC-10 | Historical accuracy | OUT_OF_SCOPE; named history is page evidence of the depiction only |
-| ROV-SRC-11 | 710×1024 group adequate for dialogue, captions and ruby, with some small sound lettering uncertain; the larger group is probed at volume 03 | Verify adequate STILL_IMAGE page, lettering, handwritten-text, ruby and katakana inspection for each packaging group |
+| ROV-SRC-11 | 710×1024 group adequate for dialogue, captions and ruby, with some small sound lettering uncertain; the 1065×1536 group has half as many pixels again in each direction and its colophons are legible; its story lettering is confirmed on the first pages of volume 03, after the freeze | Verify adequate STILL_IMAGE page, lettering, handwritten-text, ruby and katakana inspection for each packaging group |
 | ROV-SRC-12 | Owner run ROV-RUN-20261228-V01-V09 authorized | See the run authorization record |
 
 ## Run authorization
@@ -100,6 +100,8 @@ Each alias is bound in the private evidence plane to one immutable package diges
 | ROV-JP-V09-W01 | 210 | 710×1024 | NOT_ADMITTED | Colophon only |
 
 EDITION finding `ROV-ED-01` (2026-12-28, HIGH): all nine colophons carry the same series imprint フェアベルコミックス (“Fairbell Comics”), the same title lettering, author credit 池田理代子 and publisher 株式会社フェアベル, and number the volumes 第1巻 (“Volume 1”) to 第9巻 (“Volume 9”). The colophons of volumes 03–08 add a named publisher and an address; those of volumes 01, 02 and 09 omit both. No colophon prints a date, an original publication history or a relation to another edition. The two packaging groups are therefore two digital preparations of one numbered publisher edition, at different page resolution. Continuity of story across the breaks, and the reason for volume 06's length, are checked only as each volume is admitted.
+
+EDITION finding `ROV-ED-03` (2026-12-28, HIGH; file level, before the admission of volume 03): every page image of volumes 03–08 measures 1065×1536, without exception, against 710×1024 in volumes 01, 02 and 09, with the same proportions. Colour files stand only at the front: V03 i0001–i0003, V04 i0001–i0004, V05 i0001 and i0003, V06 i0001, V07 and V08 i0001–i0002. Volumes 01, 02 and 09 also have colour files at the end. The numbering of the colophons runs on across the groups (`ROV-ED-01`). Nothing at file level suggests a different edition or a missing part. Whether the story runs on from volume 02 to volume 03 without overlap or gap is checked on the pages after the entering freeze.
 
 STILL_IMAGE and Japanese TEXT capability: the 710×1024 group was probed at facing-page scale, where dialogue, captions and ruby were legible. The larger group is probed when volume 03 is bound. Inspection is by a vision-capable model reading page images. OCR is not used as evidence.
 
@@ -145,5 +147,6 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | ROV-SRC-E03 | 2026-12-28 | IDENTITY_BOUND → INSPECTION_ROUTE_VERIFIED (V01, V02, V09 packaging group) | Legibility probe of one V01 spread |
 | ROV-SRC-E04 | 2026-12-28 | V01 INSPECTION_ROUTE_VERIFIED → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE | [Entering freeze](checkpoints/ROV_V01_ENTERING_FREEZE.md), full inspection and [transaction record](checkpoints/ROV_V01_TRANSACTION.md) |
 | ROV-SRC-E05 | 2026-12-28 | V02 INSPECTION_ROUTE_VERIFIED → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE | [Entering freeze](checkpoints/ROV_V02_ENTERING_FREEZE.md), full inspection and [transaction record](checkpoints/ROV_V02_TRANSACTION.md) |
+| ROV-SRC-E06 | 2026-12-28 | IDENTITY_BOUND → INSPECTION_ROUTE_VERIFIED (V03–V08 packaging group) | File-level comparison across the groups (`ROV-ED-03`); legibility of the colophons |
 
 Private receipts hold the digests, access paths and full image maps.
