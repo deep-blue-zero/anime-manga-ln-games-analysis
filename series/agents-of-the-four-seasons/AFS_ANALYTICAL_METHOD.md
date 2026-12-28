@@ -3,14 +3,14 @@ title: "Agents of the Four Seasons — Analytical method"
 artifact_id: AFS_ANALYTICAL_METHOD
 artifact_type: analytical_method
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: AFS-INITIAL
 authority_scope: "Source inspection and evidentiary judgment for future authorized readings"
-source_boundary: "Japanese Dengeki Bunko Spring, Summer and Autumn pairs plus two Archer books, metadata only; no admitted narrative"
+source_boundary: "Designed from metadata of the eight Japanese Dengeki Bunko books before any narrative was admitted; applied from AFS-JP-SPR1-W01 onward"
 canonical_home: series/agents-of-the-four-seasons/AFS_ANALYTICAL_METHOD.md
 created: 2026-11-15
 last_updated: 2026-12-28
@@ -46,4 +46,5 @@ All analytical prose follows [handoff contract section 15](../../governance/sour
 
 ## Revision history
 
+- 1.2, 2026-12-28: the source boundary records that the method was designed from metadata and is applied from AFS-JP-SPR1-W01 onward. No analytical rule changed.
 - 1.1, 2026-12-28: adopted contract section 15 explicitly and aligned the quotation rule with section 15.8, after independent readiness review and before any narrative exposure.
