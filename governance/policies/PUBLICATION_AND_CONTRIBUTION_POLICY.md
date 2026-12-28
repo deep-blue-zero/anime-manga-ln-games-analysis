@@ -18,7 +18,7 @@ Three workflows are approved:
 
 - `.github/workflows/repository-audit.yml` validates with `contents: read`; its separate reporter has only `statuses: write` and reports the exact audited commit.
 - `.github/workflows/global-index-housekeeping.yml` may append one ordinary commit, containing only the five routing outputs in `AUTOMATED_GLOBAL_INDEX_MAINTENANCE.md`, to a series or study branch.
-- `.github/workflows/nightly-integration.yml` is the owner-dispatched bulk merge under `NIGHTLY_ANALYTICAL_INTEGRATION.md`.
+- `.github/workflows/nightly-integration.yml` is the owner-dispatched bulk merge under `NIGHTLY_ANALYTICAL_INTEGRATION.md`. Its optional train forecast has read access only. The owner credential is confined to serial apply.
 
 Any other automation capability needs a separately reviewed owner amendment.
 

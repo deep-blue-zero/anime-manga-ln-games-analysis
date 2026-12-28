@@ -11,7 +11,9 @@ Named branches isolate concurrent work and keep temporary branches from accumula
 
 These branches remain while their corpus is active. A retired series or study branch is pruned like a temporary branch.
 
-A repository ruleset blocks deleting or force-pushing every `series/` and `studies/` branch, `character-registry`, `character-reconstruction`, `agent/tooling` and `agent/governance`, with no bypass. Retiring one of them is an owner step: lift the rule, prune the branch, restore the rule.
+The continuing-branch ruleset must block deleting or force-pushing every `series/` and `studies/` branch, `character-registry`, `character-reconstruction`, `agent/tooling` and `agent/governance`, with no bypass. Verify enforcement on the provider. Report a disabled or unreadable rule to the owner. Only the owner may retire a protected branch and restore the rule.
+
+The [analytical train preview](NIGHTLY_ANALYTICAL_INTEGRATION.md#analytical-train-preview-only) uses `integration-train/<admission-digest>` only inside a disposable repository. That namespace is reserved. It confers no upstream publication or cleanup authority. Continue the usual author synchronization before a new tranche. During planning, leave every member ref unchanged.
 
 ## Continuing character curation
 

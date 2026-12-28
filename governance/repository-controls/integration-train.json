@@ -1,0 +1,22 @@
+{
+  "schema": "anime-manga-ln-games-analysis/integration-train/v1",
+  "mode": "PREVIEW_ONLY",
+  "staging_prefix": "integration-train/",
+  "batch_size": {
+    "minimum": 2,
+    "default": 3,
+    "maximum": 5
+  },
+  "review_max_age_hours": 24,
+  "author_check": "Analytical author validation",
+  "integration_check": "Repository integration audit",
+  "integration_event": "push",
+  "require_owner_acceptance": true,
+  "allow_post_merge_reuse": false,
+  "allow_remote_writes": false,
+  "workflow_sha256": {
+    ".github/workflows/global-index-housekeeping.yml": "34b2cb9d765a51863fde1ba82aef96a30390247f764af8fd56824a211e405b85",
+    ".github/workflows/nightly-integration.yml": "c39bad016a957d3363711b3a824db2e536e3b6a998e16e1ca51742db429829a3",
+    ".github/workflows/repository-audit.yml": "928e3b61b11ecb30cd8c36c439d63124be117bb7f10f9d0545f66f7d80f9c31d"
+  }
+}

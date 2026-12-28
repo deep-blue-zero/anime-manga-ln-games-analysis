@@ -71,6 +71,7 @@ The machine-readable form of this table is `governance/repository-controls/chang
 | Add or change a Drive-only reference | Update the Drive artifact reference index and verify every referenced anchor. Do not rewrite frozen migration crosswalks. |
 | Initiate or materially restart a substantive analytical project | Declare `project_initiation_gate: REQUIRED` in the root's routing descriptor and satisfy the project-initiation validator. |
 | Change policy, schema, validation, workflow or controls | Run the affected focused tests and the full gate (below). Guardrail paths are merged only by the owner. |
+| Change a bound workflow | Review the exact bytes and update the corresponding SHA-256 in [the train control](../repository-controls/integration-train.json) in the same owner-reviewed change. Run the train regression tests and full gate. |
 
 Ordinary edits inside an existing registered root need no unrelated registry or catalog churn.
 
@@ -104,6 +105,8 @@ Stage only the declared analytical files and any routing descriptor, then run au
 `python tools/validate_repository.py --phase current --snapshot index --routing-preflight series/<stable-slug> --repo .`
 
 Use `studies/<stable-slug>` for a study. Preflight validates a read-only projection of the five routing outputs and confines the branch to its own root, the routing outputs and a character repair that touches only discovery outputs. `AWAITING_SYNCHRONIZATION` means housekeeping will regenerate routing after the push; it is not a failure. A real new root needs its routing descriptor and a current-eligible entrypoint with complete authority metadata. For a noncurrent working draft, use the `draft_noncurrent` template in `../../characters/README.md`; never promote a draft to current authority to pass a check.
+
+The [train preview procedure](NIGHTLY_ANALYTICAL_INTEGRATION.md#operator-procedure) adds an optional review of the committed delta from its unique merge base. It grants no exception to author preflight, publication order, synchronization before authoring or successful exact-head certification for a serial merge. An analytical push awaiting routing may be inspected only under the preview's explicit deferral rules.
 
 ## Local or cross-cutting profile
 

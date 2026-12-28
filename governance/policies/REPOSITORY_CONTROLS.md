@@ -14,7 +14,9 @@ The binding forms of these controls are `tools/validate_repository.py` and `../r
 - Markdown links, registered-root topology, project-initiation and closure seals, and character and reconstruction validation.
 - Closure across the frozen migration ledgers (`crosswalk/drive-to-git.jsonl`, `materialization-results.jsonl`, `path-plan.jsonl`), bound to the archived migration baseline.
 - Native-sheet structure manifests: Draft 2020-12 schema validation plus contiguous ordinals, unique names, declared shapes, exact `.tabs/` containment, rectangular UTF-8/LF TSVs and committed-byte hashes.
-- Workflow permissions and triggers.
+- Workflow permissions, triggers and the preview-only [train contract](../repository-controls/integration-train.json), including SHA-256 bindings for all three approved workflows.
+
+The [check placement table](NIGHTLY_ANALYTICAL_INTEGRATION.md#check-placement) distinguishes local author checks, complete prospective validation and the post-merge audit. Both complete tiers run the entire current validator and every discovered regression. A local receipt never replaces the protected status.
 
 The Git tree or staged index is the only live path inventory; there is no separate path list.
 

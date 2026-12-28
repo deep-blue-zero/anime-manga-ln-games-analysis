@@ -8,10 +8,11 @@ on:
         type: choice
         options:
           - preview
+          - train-preview
           - apply
         default: preview
       branch:
-        description: Optional exact series/study branch; empty selects all
+        description: Optional exact series/study branch for serial mode only
         type: string
         default: ""
 
@@ -43,13 +44,24 @@ jobs:
           git fetch --no-tags origin "${CONTROLLER_SHA}"
           git checkout --detach FETCH_HEAD
           test "$(git rev-parse HEAD)" = "${CONTROLLER_SHA}"
+      - name: Forecast analytical train without review or write credentials
+        if: inputs.mode == 'train-preview'
+        shell: bash
+        env:
+          READ_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check --no-deps --require-hashes -r tools/requirements-validation.txt
+          python tools/nightly_integration.py --train --mode preview --report "${RUNNER_TEMP}/train.json"
       - name: Merge audited analysis branches
+        if: inputs.mode == 'preview' || inputs.mode == 'apply'
         shell: bash
         env:
           REQUESTED_MODE: ${{ inputs.mode }}
           SELECTED_BRANCH: ${{ inputs.branch }}
           READ_TOKEN: ${{ github.token }}
-          OWNER_TOKEN: ${{ secrets.NIGHTLY_INTEGRATION_TOKEN }}
+          OWNER_TOKEN: ${{ inputs.mode == 'apply' && secrets.NIGHTLY_INTEGRATION_TOKEN || '' }}
           PYTHONDONTWRITEBYTECODE: "1"
         run: |
           set -euo pipefail

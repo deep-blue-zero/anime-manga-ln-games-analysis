@@ -60,6 +60,8 @@ GUARDRAIL_ROOTS = (".github/", "crosswalk/", "provenance/", "governance/reposito
                    PACTRIH + "data/", PACTRIH + "interactive/", PACTRIH + "methodology/", PACTRIH + "scripts/",
                    PACTRIH + "maintenance/assessments/")
 GUARDRAIL_FILES = frozenset({"AGENTS.md", "LICENSE.md", "THIRD_PARTY_NOTICES.md", CONTROLLER,
+                             "tools/integration_train.py", "tools/train_author.py",
+                             "tools/train_audit.py", "tools/train_gate.py",
                              "tools/pactrih_scale.py",  # The permitted PACTRIH scores.
                              "governance/policies/NIGHTLY_ANALYTICAL_INTEGRATION.md",
                              PACTRIH + "audits/release_manifest.json",
@@ -125,6 +127,9 @@ def scoped_paths(branch: str, paths: set[str]) -> bool:
 
 
 def eligible_paths(branch: str, paths: set[str]) -> bool:
+    # An aggregate must never be treated as ordinary cross-cutting work.
+    if branch.startswith("integration-train/"):
+        return False
     if any(path in GUARDRAIL_FILES or path.startswith(GUARDRAIL_ROOTS) for path in paths):
         return False
     # Reconstruction outputs come only from the evaluator's branch, which carries nothing else.
@@ -260,7 +265,10 @@ class Graph:
 
     def git(self, *args: str, input_text: str | None = None, extra_env: dict | None = None,
             raw: bool = False) -> str | bytes:
-        environment = {key: value for key, value in os.environ.items() if key not in {"OWNER_TOKEN", "READ_TOKEN", "GH_TOKEN", "GITHUB_TOKEN"}}
+        environment = {key: value for key, value in os.environ.items()
+                       if key not in {"OWNER_TOKEN", "READ_TOKEN", "GH_TOKEN", "GITHUB_TOKEN",
+                                      "GITHUB_PERSONAL_ACCESS_TOKEN", "TRAIN_REVIEW_KEY"}}
+        environment["GIT_NO_REPLACE_OBJECTS"] = "1"
         environment.update(extra_env or {})
         try:
             result = subprocess.run(["git", *args], cwd=self.directory, env=environment,
@@ -778,6 +786,10 @@ def temporary_graph_directory():
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--mode", choices=("preview", "apply"), default="preview")
+    parser.add_argument("--train", action="store_true", help="read-only analytical train preview")
+    parser.add_argument("--batch-size", type=int, choices=range(2, 6))
+    parser.add_argument("--reviews", type=Path, help="external, authenticated steward receipts")
+    parser.add_argument("--audit-train", action="store_true", help="run the complete local prospective audit")
     parser.add_argument("--candidates", choices=CANDIDATES, default="open-prs",
                         help="open-prs: every open owner PR (CI agent); analysis-branches: every series/study branch (bulk merge)")
     parser.add_argument("--branch", default="")
@@ -786,6 +798,15 @@ def main() -> int:
     parser.add_argument("--report", type=Path, default=Path("nightly-integration-report.json"),
                         help="JSON receipt path; keep it outside disposable checkouts")
     args = parser.parse_args()
+    if args.train:
+        if (args.mode != "preview" or args.candidates != "open-prs" or args.branch or args.expect_head
+                or os.environ.get("GITHUB_REPOSITORY", REPOSITORY) != REPOSITORY):
+            parser.error("Train mode is preview-only over open PRs in the canonical repository")
+        from integration_train import cli
+        args.batch_size = args.batch_size or 3
+        return cli(args)
+    if args.batch_size is not None or args.reviews or args.audit_train:
+        parser.error("Train arguments require --train")
     if args.expect_head and (not args.branch or not SHA.fullmatch(args.expect_head)):
         parser.error("--expect-head needs --branch and a full commit SHA")
     if args.mode == "apply" and args.candidates == "open-prs" and not args.expect_head:

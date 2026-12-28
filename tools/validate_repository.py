@@ -159,6 +159,15 @@ AUDIT_COMMIT_EXPRESSION = (
 )
 HOUSEKEEPING_WORKFLOW_PATH = ".github/workflows/global-index-housekeeping.yml"
 NIGHTLY_WORKFLOW_PATH = ".github/workflows/nightly-integration.yml"
+TRAIN_CONTROL_PATH = "governance/repository-controls/integration-train.json"
+TRAIN_POLICY = {
+    "schema": "anime-manga-ln-games-analysis/integration-train/v1",
+    "mode": "PREVIEW_ONLY", "staging_prefix": "integration-train/",
+    "batch_size": {"minimum": 2, "default": 3, "maximum": 5},
+    "review_max_age_hours": 24, "author_check": "Analytical author validation",
+    "integration_check": "Repository integration audit", "integration_event": "push",
+    "require_owner_acceptance": True, "allow_post_merge_reuse": False, "allow_remote_writes": False,
+}
 GLOBAL_AUTOMATION_WRITE_PATHS = set(ROUTING_OUTPUTS)
 DJFW_TSV_WHITESPACE_ATTRIBUTE_RULE = (
     '"studies/doujinshi-fanwork-comparative-taxonomy/01 Project Registry and '
@@ -307,6 +316,7 @@ def validate_audit_workflow(
 
     required_fragments = (
         "name: Repository audit",
+        "run-name: ${{ github.event_name == 'repository_dispatch' && format('Routing audit {0}', github.event.client_payload.commit_sha) || '' }}",
         "  push:",
         "      - main",
         "      - character-registry",
@@ -540,6 +550,31 @@ def validate_global_index_automation(
     return errors
 
 
+def validate_train_controls(snapshot: GitSnapshot) -> list[str]:
+    """No configuration switch can activate aggregate publication."""
+    entry = snapshot.get(TRAIN_CONTROL_PATH)
+    if not entry or not entry.qualifies_as_evidence:
+        return ["missing regular integration train control"]
+    try:
+        policy = decode_json(entry.data, TRAIN_CONTROL_PATH)
+        if not isinstance(policy, dict):
+            return ["integration train control must be an object"]
+        bindings = policy.pop("workflow_sha256", None)
+        if json.dumps(policy, sort_keys=True) != json.dumps(TRAIN_POLICY, sort_keys=True):
+            return ["integration train must retain its exact preview-only contract"]
+        workflows = {AUDIT_WORKFLOW_PATH, HOUSEKEEPING_WORKFLOW_PATH, NIGHTLY_WORKFLOW_PATH}
+        if not isinstance(bindings, dict) or bindings.keys() != workflows:
+            return ["integration train requires all three workflow bindings"]
+        for path in sorted(workflows):
+            target = snapshot.get(path)
+            if (not target or not target.qualifies_as_evidence
+                    or bindings[path] != hashlib.sha256(target.data).hexdigest()):
+                return [f"integration train workflow digest mismatch: {path}"]
+    except (DomainError, ValueError) as exc:
+        return [f"invalid integration train policy: {exc}"]
+    return []
+
+
 def validate_nightly_integration(snapshot: GitSnapshot) -> list[str]:
     """Keep the bulk-merge workflow manual-only, read-only and limited to the merge script."""
     errors: list[str] = []
@@ -571,8 +606,27 @@ def validate_nightly_integration(snapshot: GitSnapshot) -> list[str]:
         if "permissions" in job or "uses" in job or "environment" in job:
             errors.append("nightly integration job may not widen its execution envelope")
         steps = job.get("steps", [])
-        if len(steps) != 2 or any("uses" in step or step.get("shell") != "bash" for step in steps):
+        if len(steps) != 3 or any("uses" in step or step.get("shell") != "bash" for step in steps):
             errors.append("nightly integration may only acquire and run the bound controller")
+        else:
+            acquire, forecast, serial = steps
+            mode = workflow.get("on", {}).get("workflow_dispatch", {}).get("inputs", {}).get("mode", {})
+            if (mode.get("options") != ["preview", "train-preview", "apply"] or mode.get("default") != "preview"
+                    or set(job) != {"if", "runs-on", "timeout-minutes", "steps"}
+                    or set(acquire) != {"name", "shell", "env", "run"}
+                    or set(forecast) != {"name", "if", "shell", "env", "run"}
+                    or set(serial) != {"name", "if", "shell", "env", "run"}
+                    or "secrets" in str([acquire, forecast]).casefold()
+                    or text.count("NIGHTLY_INTEGRATION_TOKEN") != 1
+                    or acquire.get("env") != {"CONTROLLER_SHA": "${{ github.sha }}"}
+                    or forecast.get("if") != "inputs.mode == 'train-preview'"
+                    or forecast.get("env") != {"READ_TOKEN": "${{ github.token }}", "PYTHONDONTWRITEBYTECODE": "1"}
+                    or "--no-deps --require-hashes -r tools/requirements-validation.txt" not in forecast["run"]
+                    or "--train --mode preview" not in forecast["run"]
+                    or serial.get("if") != "inputs.mode == 'preview' || inputs.mode == 'apply'"
+                    or serial.get("env", {}).get("OWNER_TOKEN") !=
+                       "${{ inputs.mode == 'apply' && secrets.NIGHTLY_INTEGRATION_TOKEN || '' }}"):
+                errors.append("train forecast must be isolated from serial apply and every owner credential")
     except (ValueError, TypeError, AttributeError, UnicodeError, DomainError) as exc:
         errors.append(f"invalid nightly integration contract: {exc}")
     return errors
@@ -4629,6 +4683,7 @@ def main() -> int:
             errors.extend(timer.call("audit_workflow", validate_audit_workflow, snapshot, policy))
             errors.extend(timer.call("housekeeping", validate_global_index_automation, snapshot, policy))
             errors.extend(timer.call("nightly_contract", validate_nightly_integration, snapshot))
+            errors.extend(timer.call("train_contract", validate_train_controls, snapshot))
             errors.extend(timer.call("whitespace_exceptions", validate_named_whitespace_exceptions, snapshot, policy))
             # One authority graph serves every consumer of this snapshot; each
             # builds its own only when called outside a validator run.

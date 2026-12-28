@@ -14,6 +14,10 @@ Everything else is read-only to it, including the character registry and index (
 
 The repository audit of a `series/` or `studies/` push validates the authored content against a projection of the five routing outputs, and confines the branch to its own root, those outputs and a separately identifiable character repair that touches only discovery outputs. If the committed routing outputs already match the projection, the audit reports success on that exact commit. Otherwise it reports pending, and housekeeping regenerates the outputs, pushes one ordinary child commit, and dispatches the audit for that commit. The outputs list every root, so housekeeping fails when the branch lacks a commit from `main` that changed any of the five; merge current `main` and push again. Commits on `main` that leave all five unchanged do not block it, because merging them later keeps the regenerated outputs byte for byte. Housekeeping never pushes `main`, force-pushes, writes analysis, deletes registry rows or touches character files.
 
+## Disposable train projection
+
+In [train preview](NIGHTLY_ANALYTICAL_INTEGRATION.md#selection-and-construction), keep the five files from pinned main as the starting projection. Verify the authors' generated children separately. Apply each accepted descriptor through the existing registry synchronizer and render the combined catalogs once. Compare the result by exact bytes. Any other conflict stops the combination. A pending projection or a local success cannot certify a serial merge or replace the final full audit. Existing push housekeeping remains in force.
+
 ## Declaring routing
 
 A change that does not alter routing needs no descriptor. For a new or changed root, commit one complete row in the named root:
