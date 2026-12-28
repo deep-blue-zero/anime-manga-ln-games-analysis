@@ -15,7 +15,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`86-eighty-six`](characters/index/86-eighty-six.md) | 16 |
 | [`a-certain`](characters/index/a-certain.md) | 79 |
 | [`a-sisters-all-you-need`](characters/index/a-sisters-all-you-need.md) | 3 |
-| [`agents-of-the-four-seasons`](characters/index/agents-of-the-four-seasons.md) | 31 |
+| [`agents-of-the-four-seasons`](characters/index/agents-of-the-four-seasons.md) | 34 |
 | [`ascendance-of-a-bookworm`](characters/index/ascendance-of-a-bookworm.md) | 9 |
 | [`attack-on-titan`](characters/index/attack-on-titan.md) | 9 |
 | [`azur-lane`](characters/index/azur-lane.md) | 5 |
@@ -122,7 +122,9 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Aloerina](characters/index/konosuba.md#aloerina) | Original light-novel continuity, scoped current monograph | `konosuba:aloerina@original-light-novel` | アロエリーナ |
 | [Amajiki Tamaki](characters/index/my-hero-academia.md#amajiki-tamaki) | My Hero Academia manga | `my-hero-academia:amajiki-tamaki@manga` | — |
 | [Amanatsu Konami](characters/index/makeine.md#amanatsu-konami) | Makeine light novel | `makeine:amanatsu-konami@light-novel` | 甘夏 古奈美 |
+| [Amane Ichizu](characters/index/agents-of-the-four-seasons.md#amane-ichizu) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:amane-ichizu@japanese-light-novels` | 天音一鶴; Amane Ichizu |
 | [Amane Shinjō](characters/index/birdie-wing.md#amane-shinjo) | Birdie Wing television anime | `birdie-wing:amane-shinjo@television-anime` | 新庄雨音 |
+| [Amane Teruyuki](characters/index/agents-of-the-four-seasons.md#amane-teruyuki) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:amane-teruyuki@japanese-light-novels` | 天音照幸; Amane Teruyuki |
 | [Amaryllis](characters/index/konosuba.md#amaryllis) | Original light-novel continuity, scoped cohort monograph | `konosuba:amaryllis@original-light-novel` | — |
 | [Amasawa Ichika](characters/index/classroom-of-the-elite.md#amasawa-ichika) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:amasawa-ichika@original-light-novels-through-year-3` | 天沢一夏; Amasawa Ichika |
 | [Amaya Tsubame](characters/index/the-idolmaster.md#amaya-tsubame) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:amaya-tsubame@mobile-game-phase-3-core` | 雨夜燕 |
@@ -583,6 +585,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kobayakawa Sae](characters/index/the-idolmaster.md#kobayakawa-sae) | Cinderella Girls mobile games | `the-idolmaster:kobayakawa-sae@cinderella-girls-mobile-games` | — |
 | [Kobayashi Rindō](characters/index/shokugeki-no-soma.md#kobayashi-rindo) | Shokugeki no Soma manga | `shokugeki-no-soma:kobayashi-rindo@manga` | — |
 | [Kobeni Higashiyama](characters/index/chainsaw-man.md#kobeni-higashiyama) | Japanese main manga | `chainsaw-man:kobeni-higashiyama@japanese-manga` | コベニ; 東山コベニ; Higashiyama Kobeni |
+| [Kodachi Taiga](characters/index/agents-of-the-four-seasons.md#kodachi-taiga) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:kodachi-taiga@japanese-light-novels` | 小太刀大河; Kodachi Taiga |
 | [Kogane Mochiko](characters/index/fx-fighter-kurumi-chan.md#kogane-mochiko) | Japanese manga | `fx-fighter-kurumi-chan:kogane-mochiko@manga` | 小金萌智子; Kogane Mochiko; ともこ |
 | [Kohane](characters/index/project-sekai.md#kohane) | Project SEKAI game — Vivid BAD SQUAD | `project-sekai:kohane@game` | — |
 | [Koharu](characters/index/blue-archive.md#koharu) | Blue Archive game | `blue-archive:koharu@game` | — |
