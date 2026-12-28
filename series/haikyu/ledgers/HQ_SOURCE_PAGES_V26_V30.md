@@ -121,3 +121,29 @@ Witness HQ-WV-0029: identity VERIFIED, admission ADMITTED, SHA-256 `ef6566ce51f6
 | HQ-PG-0410 | i0195–i0197 | Spine and flaps with the author's note; covers of the book body | REVIEWED_MATERIAL | Not used for the story |
 
 No two files are identical. No exclusion, no unreadable page, no legibility debt. HQ-SG-002 is unchanged: the notice i0002 and the colophon i0193 name no page that the author has painted.
+
+## Volume 30
+
+Arguments are in the [volume reading](../readings/HQ_COL_V30_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V30 unless marked V01 to V29.
+
+Witness HQ-WV-0030: identity VERIFIED, admission ADMITTED, SHA-256 `0fb62c15e169a01bbc9d4a3f32c56d7caf3a9ba603ba86539cc2803a7f098282`, 217,569,901 bytes, all 197 images inspected on 2026-12-28 by the principal, the specialist and the reviewer, as 99 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0411 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL | Cover: Tanaka running over refuse with a crow; title page: Shimizu from behind |
+| HQ-PG-0412 | i0007–i0026 | Chapter 261 「飛び道具」 (“Projectile”), with a profile of Suna | REVIEWED_MATERIAL | First set to 24–25, Karasuno leading |
+| HQ-PG-0413 | i0027–i0046 | Chapter 262 「いつだって前のめり」 (“Always Leaning Forward”), with a sketch | REVIEWED_MATERIAL | Tanaka's first year; to 25–25 |
+| HQ-PG-0414 | i0047–i0066 | Chapter 263 「パイセンの意地・2」 (“The Seniors' Stubborn Pride, 2”), with a sketch | REVIEWED_MATERIAL | To 25–26, Karasuno leading, and Tanaka's speech |
+| HQ-PG-0415 | i0067–i0069, i0071–i0088 | Chapter 264 「失恋」 (“Disappointed in Love”), painted at i0067–i0069, with a sketch | REVIEWED_MATERIAL | First set 25–27 |
+| HQ-PG-0416 | i0070 | Logo of the series | NO_MATERIAL_ADDITION | None |
+| HQ-PG-0417 | i0089–i0108 | Chapter 265 「一方その頃不活発猫は」 (“Meanwhile, the Sluggish Cat”), with a sketch | REVIEWED_MATERIAL | Nekoma's inn; the match with Sarukawa Kōgyō begins |
+| HQ-PG-0418 | i0109, i0111–i0129 | Chapter 266 「ネコVSサル」 (“Cats versus Monkeys”), painted title picture | REVIEWED_MATERIAL | Kenma and Yamamoto as first-years; second set 19–17, Sarukawa leading |
+| HQ-PG-0419 | i0110, i0130 | Notice on a banner made with readers; apology of the author to readers | NO_MATERIAL_ADDITION | None |
+| HQ-PG-0420 | i0131–i0150 | Chapter 267 「罠」 (“Trap”), with four profiles | REVIEWED_MATERIAL | To 24–24 by the board of i0155; names of Sarukawa's third-years |
+| HQ-PG-0421 | i0151–i0170 | Chapter 268 「孤爪研磨の根性論」 (“Kozume Kenma's Theory of Guts”), with four profiles | REVIEWED_MATERIAL | To the last ball; names of three second-years and the coach |
+| HQ-PG-0422 | i0171–i0189 | Chapter 269 「けものたち」 (“The Beasts”) | REVIEWED_MATERIAL | 30–32; court B, second set, 15–7, Inarizaki leading |
+| HQ-PG-0423 | i0190–i0191 | Comic of two panels, sketch with a greeting | REVIEWED_MATERIAL | Not used for the story |
+| HQ-PG-0424 | i0192–i0194 | Credits, colophon, logo | NO_MATERIAL_ADDITION | None |
+| HQ-PG-0425 | i0195–i0197 | Spine and flaps with the author's note; covers of the book body | REVIEWED_MATERIAL | Not used for the story |
+
+No two files are identical. No exclusion, no unreadable page, no legibility debt; the board at i0099 is too small to be read. HQ-SG-002 is unchanged: the notice i0002 and the colophon i0193 name no page that the author has painted.

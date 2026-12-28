@@ -159,3 +159,38 @@ Arguments are in the [volume reading](../readings/HQ_COL_V29_READING.md); sectio
 | HQ-VX-0158 | i0072, V16 i0142 | Hinata's “if I'm there, you're the strongest” | Kageyama had said the like to him, V03 i0145 | 4.4 |
 
 No modality debt.
+
+## Volume 30
+
+Arguments are in the [volume reading](../readings/HQ_COL_V30_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V30 unless marked V01 to V29.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0157 | i0041–i0043, i0063–i0065 | The ball rests between set and hit while Tanaka asks what he has done today; in the last rally of the set it rests between dig and set, for three pages, while he speaks of himself (extends HQ-VF-0079, HQ-VF-0103) | A judgement on himself stands where the action would be | Serial habit | 4.2; 4.3; 7 |
+| HQ-VF-0158 | i0065, i0067, i0077 | The question to himself is printed again as a painted page; the call is answered only after six pages of an evening and a first day | The hit follows from two years and not from one page | Magazine opening pages are often painted | 4.3; 4.4 |
+| HQ-VF-0159 | i0080–i0081 | Tanaka's hit as one picture across facing pages (extends the row on such pages) | The steepness of the ball can be seen from the block down to the floor | None | 4.4; 7 |
+| HQ-VF-0160 | i0132–i0133, i0143–i0144, i0147–i0148, i0154–i0155 | Earlier panels are printed again under Kenma's explanation (extends HQ-VF-0034 and its companions, effect before its reason) | The reader learns a second account of plays judged before | The explanation is his; the pages do not confirm it for Kuroo's save | 4.7; 4.8; 7 |
+| HQ-VF-0161 | i0161 | Kenma's thoughts in square frames over a rally that goes on | Thought and play run side by side | A common device | 4.8; 7 |
+| HQ-VF-0162 | i0167 | Five receivers in five upright strips, each with a ball, under one sentence | “Everyone” is shown as five persons | None | 4.8 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0117 | i0132, i0143, i0154 | The sound letters キュ (“squeak” of shoes) with strokes that end in black arrowheads, beside Kenma and the blockers, when the pass goes to the side | Whether they show his way or the pull on the block is not said | 4.7; 4.8 |
+| HQ-VR-0118 | i0015, i0123, i0132, i0141, i0145, i0162, i0163, i0186, i0188 | Balloons without a certain tail, among them one with trails to two boys at i0123 | Speakers are inferred from the sequence or left open; HQ-D-0001 | 8 |
+| HQ-VR-0119 | i0086, i0129, i0147, i0175, i0182 | A pronoun or another word printed as the reading of a noun: “this” for height, “that” for a plan, “right” for the other side, “so” for aggressive, “we” for Nekoma (extends the uses at V17 i0079 and earlier) | An ordinary device of the series | 4.4; 4.6; 4.7; 4.9 |
+| HQ-VR-0120 | i0013–i0014 | One sentence in large lettering from Sugawara's face to Kageyama's hands | Whose thought it is stays open | 4.1 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0084 | i0020–i0021, i0027–i0032, i0071–i0076, i0096, i0111–i0123, i0139, i0151–i0153 | Dark blue page ground for the inn, childhood, the first years, the lesson and the time-out that is told later (extends HQ-VC-0082) | The evening at Nekoma's inn stands on white, i0089–i0097 | 7 |
+| HQ-VC-0085 | i0079, i0096, i0139, i0160, i0167 | Violet for Tanaka's practice and for the returning quarrel; blue and pink balloons for two children; green balloons for Nekomata's teaching; blue ground for Hinata at the net | No code: one colour serves different memories | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0159 | i0053, V06 i0159 | Tanaka's confession that he had been scared for an instant printed again as he calls | This time he calls, and is refused | 4.3 |
+| HQ-VX-0160 | i0166–i0167, V04 i0057 | Kenma's answer to Hinata through the net, before he jumps for the last ball | In V04 it is an answer, here the five receivers stand under it | 4.8 |
+| HQ-VX-0161 | i0141, i0146, i0163, i0168 | A darker or paler second figure for a place just left (extends HQ-VX-0155) | At i0146 and i0163 there are several | 4.8 |
+| HQ-VX-0162 | i0001, V09 i0124–i0125 | Tanaka over refuse with a crow, as Kageyama and Hinata stand before refuse under crows on the title pages in V09 | A cover, no part of the story | – |
+| HQ-VX-0163 | i0122, i0168 | The one more stride, refused with arms stretched from below and made with a jump | The link is the reading's; no page names it | 4.6; 4.8 |
+
+No modality debt.
