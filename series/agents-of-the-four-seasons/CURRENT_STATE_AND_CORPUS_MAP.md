@@ -77,7 +77,7 @@ The question that motivates this architecture is how a role that carries a seaso
 | Unit | Reading | Checkpoints |
 | --- | --- | --- |
 | AFS-JP-SPR1-W01, 春の舞 上 | [Dance of Spring, Part 1](readings/AFS_SPR1_DEEP_READING.md) | [Entering state](checkpoints/AFS_SPR1_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_SPR1_CHECKPOINT.md) |
-| AFS-JP-SPR2-W01, 春の舞 下 | [Dance of Spring, Part 2](readings/AFS_SPR2_DEEP_READING.md) | [Entering state](checkpoints/AFS_SPR2_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_SPR2_CHECKPOINT.md) |
+| AFS-JP-SPR2-W01, 春の舞 下 | [Dance of Spring, Part 2](readings/AFS_SPR2_DEEP_READING.md) | [Entering state](checkpoints/AFS_SPR2_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_SPR2_CHECKPOINT.md), with an [erratum on AFS-SPR2-T15](checkpoints/AFS_SUM1_CHECKPOINT.md#exit-state-for-the-next-unit) |
 | AFS-JP-SUM1-W01, 夏の舞 上 | [Dance of Summer, Part 1](readings/AFS_SUM1_DEEP_READING.md) | [Entering state](checkpoints/AFS_SUM1_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_SUM1_CHECKPOINT.md) |
 
 The two ledgers carry the cumulative state through the accepted boundary. The analysis is a first pass by one crew. A separate crew has not yet read the books independently.

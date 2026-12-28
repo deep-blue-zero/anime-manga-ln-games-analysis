@@ -214,7 +214,7 @@ The architecture speaks of the first Archer *book*. The office has arrived earli
 - **Offices.** Entries AFS-SUM1-E033 through E049.
 - **Evidence still owed.** Listed under [Limits and open questions](../readings/AFS_SUM1_DEEP_READING.md#limits-and-open-questions).
 - **No change** to the method or the source order. The architecture gains the three rules stated above.
-- **Correction to an earlier checkpoint.** The outcome of AFS-SPR2-T15 is changed. Its supporting passage had been read before the judgment was frozen, and it now carries no prospective support. The frozen judgment is unchanged.
+- **Erratum to the [SPR2 checkpoint](AFS_SPR2_CHECKPOINT.md), 2026-12-28.** That checkpoint is frozen and keeps its accepted text. Its outcome for AFS-SPR2-T15, “Supported in part”, is withdrawn and replaced by this one: not supported by anything read after the freeze at SPR2:s017:p0001, and no credit. The passage that suggested the judgment, in which Hinagiku takes on the guilt at once (SPR2:s016:p0216–0218), had already been read. No later passage draws the line. The judgment stands as an interpretation only, and its frozen wording is unchanged.
 
 ## Editorial check and source challenge
 
