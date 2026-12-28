@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mitsuari Ayu through V07"
 artifact_id: ITEM_MITSUARI_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -94,6 +94,8 @@ With listeners ready to believe in overwhelming power, Mitsuari may let them wor
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** Caroline's confidence and the danger of an obedient adversary have their own locators here (V02/06.899–906, V02/06.1056–1074). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader could explain why the identity of the person praised would matter so much and why Mitsuari could also welcome the testimony about the buses. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* A spectator has independent evidence that the buses worked perfectly. Another attributes the clever management of the crowd to the wrong girl. Which part of this news might matter most to Mitsuari, and why is there room for doubt?
@@ -102,7 +104,7 @@ With listeners ready to believe in overwhelming power, Mitsuari may let them wor
 | --- | --- |
 | 1 · Motive | She means to damage the reputation of the girl ahead of her. She also wants allies. The claim that she would have helped comes after a possible humiliation (V02/06.1100, V02/06.1133–1156, V02/06.1184–1196). |
 | 2 · Choice and exception | She lets Mugino elaborate on the possible danger. When giving an order leaves her adversary too much room she specifies a simple movement (V02/06.989–1006, V02/06.1056–1074, V02/06.1112–1118). |
-| 3 · Reasoning | She sees the value of isolation, underestimates an obedient adversary and suspects a diversion on learning of the leak. Caroline’s confidence lends some support (V02/06.1095–1118, V02/06.1139–1156, V02/07.108). |
+| 3 · Reasoning | She sees the value of isolation, underestimates an obedient adversary and suspects a diversion on learning of the leak. Caroline’s confidence lends some support (V02/06.899–906, V02/06.1056–1074, V02/06.1095–1118, V02/06.1139–1156, V02/07.108). |
 | 4 · Speech | The plural puts Mugino on notice. The peculiar compounds thin out. The star survives the unmasking but disappears in the emphatic protest (V02/06.970–989, V02/06.1007–1015, V02/06.1095–1108, V02/06.1133–1145). |
 | 5 · Relationships | Shokuhō’s side of the grievance is missing. Kinuhata thinks either recruit would be dangerous. Mitsuari hears an intolerable comparison. Mugino comes to remember Mitsuari’s own name (V02/06.1130–1142, V02/10.123–130, V02/11.37–45). |
 | 6 · Ordinary life | She makes a poor pitch into a good joke. Neither the performance nor the borrowed clothing settles her tastes, school or sporting interests (V02/06.965–984, V02/06.1095–1108). |

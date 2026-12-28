@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Aihana Etsu, the sixth Level 5 through V07"
 artifact_id: ITEM_SIXTH_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -90,7 +90,7 @@ This shot hits. The defense gives way and the shadow swirls away into nothing wi
 
 In a residential street late at night, Aihana's attempt to halt a killing begins with 「待ってください」 (“Please wait”). A wounded man, probably the driver, has fallen out of a car Hanano has riddled with bullets. The missed patrol, the silent cameras and the disabled car have already made the street an excellent place to kill. Nothing identifies Aihana as the arranger of these convenient failures. The little figure coming in from the side calls him an embassy employee who knows nothing of the Dark Side. In Aihana's judgment Hanano has already had her revenge. Nobody else will want to take advantage of the attack on her. Hanano had turned the gun on the man even before the appeal began. She fires three times into his head. The reader has had access to the entire appeal. Hanano switched off noise cancellation after shooting up the car, but her earpieces turn the function back on and off by themselves. Her response makes it very likely she has taken the point. How much she heard is less certain (V05/13.5–13, V05/13.25–55).
 
-The preceding exchange gives good reason to think Hanano obtained [director Shiokishi's approval](../synthesis/ITEM_TASKING.md) to finish the affair with her own resources. There is no corresponding warrant for this particular killing. Nothing establishes that the wounded employee had a part in the sale of information Hanano denounces. Aihana remembers his employment in the seventh novel. Crank, the man who appeals to his embassy position in that volume, meets a different end at the hands of Shizuri's grandfather, head of the Mugino family. Neither man can be identified with a corrupt minister the old man once dragged out of an embassy. In the street the case for sparing a man rests partly on what Aihana claims to know about him. The sixth has also presumed to settle something about the person holding the gun (V05/12.3–24, V05/13.25–30, V05/13.39–55, V06/08.333, V07/07.19–38, V07/07.72–85, V07/10.227–242, V07/11.11–16).
+The preceding exchange very likely gives Hanano [director Shiokishi's approval](../synthesis/ITEM_TASKING.md) to finish the affair. The announcement about using her own resources comes after his assent. He may well accept that condition too. He offers personnel. There is no corresponding warrant for this particular killing. Nothing establishes that the wounded employee had a part in the sale of information Hanano denounces. Aihana remembers his employment in the seventh novel. Crank, the man who appeals to his embassy position in that volume, meets a different end at the hands of Shizuri's grandfather, head of the Mugino family. Neither man can be identified with a corrupt minister the old man once dragged out of an embassy. In the street the case for sparing a man rests partly on what Aihana claims to know about him. The sixth has also presumed to settle something about the person holding the gun (V05/12.3–24, V05/13.25–30, V05/13.39–55, V06/08.333, V07/07.19–38, V07/07.72–85, V07/10.227–242, V07/11.11–16).
 
 Hanano answers gently, as one might address a lost child. Who dies is hers alone to decide. Revenge is a private privilege. She wants to enjoy it to the full, leave no regrets and have a peaceful tomorrow. Mugino had disputed Aihana's right to select victims because she recognized another killer. Hanano disputes even an outsider's right to tell her at what point she can reasonably call the experience complete. With both opponents Aihana has been too ready to decide what a criminal can still care about. The civilian facing the gun gets an advocate without having to speak in his own defense. The woman holding it has just had her most personal desire explained to her by an outsider (V03/12.89–99, V03/12.109–126, V05/13.39–57).
 
@@ -148,18 +148,20 @@ The small comedy of asking to be called by name gives the best glimpse of an ord
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** The joke belongs outside the library (V01/07.456–467). The plea failed. The later account concerns a particular decision (V05/13.39–55, V07/11.11–19). The timing limits what the director explicitly approves (V05/12.7–24). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader could distinguish the appeal to spare an employee, the fear of knowledge deemed impossible and the possible need to defend a particular history. Their relative force in a bargain remains open. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* A gun is trained on an apparently uninvolved bystander. The gun holder knows about a later event Aihana believes no one here can know and offers to explain after one shot. Which pressures on Aihana can be distinguished, and how far would they settle the response?
 
 | Question | What could be recovered from this portrait and where to check it |
 | --- | --- |
-| 1 · Motive | The sixth Level 5 would intervene against a needless death. The same concern can make killing four people of uncertain individual guilt seem worth contemplating (V03/12.104–112, V05/13.39–55, V07/11.11–19). |
+| 1 · Motive | The sixth Level 5 once tried to prevent a needless death. The same concern can make killing four people of uncertain individual guilt seem worth contemplating (V03/12.104–112, V05/13.39–55, V07/11.11–19). |
 | 2 · Choice and exception | Act before the next injury. Mugino draws encouragement tempered by the danger of false hope. Hanano faces a threat after the shooting (V03/12.109–137, V05/13.46–85). |
 | 3 · Reasoning | Aihana moves from the familiar weapon to fear itself. How much is a promise worth under such a rule? Kinuhata’s choice tests the unfavorable answer (V03/12.84–99, V06/08.864–921). |
 | 4 · Speech | Forms of address vary even in the plural. A polite appeal gives way to a challenge after five seconds. Plain and polite forms alternate in the later reproach without a known hearer (V03/12.84–137, V05/13.46–60, V07/11.6–29). |
 | 5 · Relationships | Mugino fears Aihana’s insight and questions the right to select victims. Hanano means to turn a possible aversion to killing against the person who challenged her (V03/12.93–124, V07/10.266–289, V07/12.6–15). |
-| 6 · Ordinary life | A request to use a name could reveal a preference or divert a question. Another person’s joke about a nap gives no routine (V01/05.327–330, V07/10.29–35). |
+| 6 · Ordinary life | A request to use a name could reveal a preference or divert a question. Another person’s joke about a nap gives no routine (V01/05.327–330, V01/07.456–467, V07/10.29–35). |
 | 7 · Change | The introduction comes late. Underestimating Hanano calls for a revision in judgment. The admission implies no withdrawal of the plea for the wounded man (V07/10.29–52, V07/11.6–29). |
 | 8 · Comparable case | A plea to stop the shot and a demand to explain the knowledge each have a precedent. There might be a threat to a whole history. No exchange sets the price of an explanation against a life (V05/13.39–60, V07/10.39–52, V07/11.6–29). |
 | 9 · Where to stop | The prediction of betrayal is an argument about fear. No demonstrated later observation of an outcome turns it into eyewitness testimony (V03/12.84–99, V07/12.38–55). |

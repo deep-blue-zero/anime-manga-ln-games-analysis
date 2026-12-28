@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Rōzeki through V07"
 artifact_id: ITEM_ROZEKI_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -80,6 +80,8 @@ No encounter through V07 securely restores the wolf to view. The final departure
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** The retreat follows two precautions. The admission concerns aptitude (V03/06.804–813, V03/06.846–850). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader could identify what each cue accomplished and why a second caller might have very different success. Neither general obedience nor general aversion to handling followed from the whistle. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* A familiar admirer is offering a toy in a quiet hallway as Shiratori prepares to leave on business. What would Rōzeki likely do? If the admirer whistles, how much difference might that make?
@@ -88,9 +90,9 @@ No encounter through V07 securely restores the wolf to view. The final departure
 | --- | --- |
 | 1 · Motive | The muzzle against Shiratori and the return without another recorded cue make wanting her company plausible even where relief from a crowd plays no part (V03/06.445–453, V03/06.760–768, V03/06.1079–1084). |
 | 2 · Choice and exception | Both short orders start an attack at once. Neither guarantees its completion. The farewell takes two different appeals (V03/06.719–729, V03/06.792–814, V03/06.1086–1095). |
-| 3 · Reasoning | A weapon drawn near the detective calls forth an immediate response. A smell or a change underfoot can interrupt pursuit. The wolf’s view of the man or his captors remains unknown (V03/06.493–520, V03/06.799–814). |
+| 3 · Reasoning | A weapon drawn near the detective calls forth an immediate response. The retreat follows both the smell and a change underfoot. The wolf’s view of the man or his captors remains unknown (V03/06.493–520, V03/06.799–814). |
 | 4 · Speech | The tail, the change of cry and the choice to press close are observable. The plea read in the eyes owes its eloquence to the narrator (V03/06.422–428, V03/06.445–453, V03/06.1079–1084). |
-| 5 · Relationships | Shiratori relies on an ability she lacks and puts her assistant in danger. Mugino goes from target to the person allowed access to the collar, on Shiratori’s instructions (V03/06.719–728, V03/06.842–850, V03/06.1081–1085). |
+| 5 · Relationships | Shiratori relies on Rōzeki’s gift for working with a pack and puts her assistant in danger. She says she has little aptitude for piloting drones. Mugino goes from target to the person allowed access to the collar, on Shiratori’s instructions (V03/06.719–728, V03/06.842–850, V03/06.1081–1085). |
 | 6 · Ordinary life | The missing food and the hidden wrappers are evidence of a raid. The discount store is popular. Which treats or toys might account for that is conjecture (V03/06.409–428). |
 | 7 · Change | The inheritance explains a partnership already in place. Departure takes away almost every familiar condition for the wolf’s behavior (V03/06.409–411, V03/06.1086–1095). |
 | 8 · Comparable case | The best guess is to stay near Shiratori. A quiet approach with a gift might hold some appeal, although even a chew has met with retreat. Only Shiratori’s whistle in a crowd is tested (V03/06.441–453, V03/06.521–524, V03/06.760–768). |

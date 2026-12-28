@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Minokasago Ryōsuke through V07"
 artifact_id: ITEM_MINOKASAGO_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -70,6 +70,8 @@ Give Minokasago a household task within his competence and he would very likely 
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** The proposed delay applies to the team (V02/07.91–94). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader recovered a strong motive for risking the burglary, the interested source of that account and the difference between volunteering at home and asking for a postponement. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* Before the burglary a dangerous errand falls to a companion who insists he should stay home. Could he ask to go instead? What should a reader decline to assume about his response to a refusal?
@@ -77,7 +79,7 @@ Give Minokasago a household task within his competence and he would very likely 
 | Question | What could be recovered from this portrait and where to check it |
 | --- | --- |
 | 1 · Motive | He wants one chance to spare the enemy. That course could also spare him a fight. Going first exposes him to considerable risk (V02/04.41–59, V02/07.89–95). |
-| 2 · Choice and exception | He volunteers for chores with little regard for whether the offer will be welcome. He asks for a delay before attempting the burglary (V02/07.91–94). |
+| 2 · Choice and exception | He volunteers for chores with little regard for whether the offer will be welcome. He asks for one chance to commit the burglary before the group acts (V02/07.91–94). |
 | 3 · Reasoning | Success before the others move might make combat unnecessary. His precise instructions, the extent of his knowledge and any second plan remain unknown (V02/06.1170–1189, V02/07.91–94, V02/07.108). |
 | 4 · Speech | The laugh about leaving salaried work, the bow and the smile are reported. The familiar suffix comes from Caroline. No habitual address or speech under threat is recoverable (V02/07.87–94). |
 | 5 · Relationships | His companions need an adult and see a chance to help him. Caroline feels indebted. Mary speaks of equality. Neither tells how free he thought himself to be (V02/06.908–910, V02/07.77–94, V02/07.162–169, V02/08.561–564). |
