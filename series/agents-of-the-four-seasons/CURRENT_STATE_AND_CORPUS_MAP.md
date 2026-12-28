@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Current state and corpus map"
 artifact_id: AFS_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: agents-of-the-four-seasons
-version: "2.1"
+version: "2.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -61,7 +61,7 @@ execution_profile:
 
 Canonical root and continuing branch: `series/agents-of-the-four-seasons`. **春夏秋冬代行者** is the Japanese light-novel cycle by 暁佳奈. Available metadata covers the two parts of Spring, Summer and Autumn and the separately titled Archer of Dawn and Archer of Twilight. The Japanese novel editions govern this project independently of translations and adaptations.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized continuous run has reached its terminal boundary, **AFS-JP-TWILIGHT-W01**: all eight books are read and accepted, the sequential run is **completed**, and no further reading is authorized. The closeout that the same authorization covers has begun. The [readiness audit](audits/AFS_CLOSEOUT_READINESS_AUDIT.md), the [qualification register](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md) and the three specialist studies are finished; the documents linked under [Closeout](#closeout) exist, and what is not linked there does not exist yet. The front matter holds the exact start, terminal boundary and high-water mark.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized continuous run has reached its terminal boundary, **AFS-JP-TWILIGHT-W01**: all eight books are read and accepted, the sequential run is **completed**, and no further reading is authorized. The closeout that the same authorization covers has begun. The [readiness audit](audits/AFS_CLOSEOUT_READINESS_AUDIT.md), the [qualification register](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md), the three specialist studies and the 44 character monographs are finished; the documents linked under [Closeout](#closeout) exist, and what is not linked there does not exist yet. The front matter holds the exact start, terminal boundary and high-water mark.
 
 The question that motivates this architecture is how a role that carries a season is exercised by a particular person and sustained by other people and institutions. The eight slots are named by book and part. Publisher release, story time, a focalizer's information, and approved admission each require their own mapping; neither directory order nor a familiar seasonal cycle determines them.
 
@@ -83,7 +83,9 @@ The question that motivates this architecture is how a role that carries a seaso
 | [Study of offices, cosmology and institutions](studies/AFS_OFFICES_COSMOLOGY_AND_INSTITUTIONS_STUDY.md) | What the offices do, by what rules and causes, and who in fact decides |
 | [Study of protective and directed bonds](studies/AFS_PROTECTIVE_AND_DIRECTED_BONDS_STUDY.md) | Who protects whom, by what right, at what cost, and what the protected may refuse |
 | [Study of chronology, disclosure and focalization](studies/AFS_CHRONOLOGY_DISCLOSURE_AND_FOCALIZATION_STUDY.md) | Story time, order of telling, who knows what and when, and the crosswalk from release to admission |
-| Monographs, reconstruction models and their validation | To follow |
+| [44 character monographs](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md#documents) | One self-contained portrait for each person who qualifies; the register links them all |
+| [Acceptance record of the monographs](audits/AFS_PORTRAIT_ACCEPTANCE_RECORD.md) | Results of the reviews for self-containment and fidelity, and what these do not show |
+| Reconstruction models and their validation | To follow |
 | Integrated synthesis, closing report and handoff | To follow |
 
 ## Accepted units

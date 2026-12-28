@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Chronology, disclosure and focalization"
 artifact_id: AFS_CHRONOLOGY_DISCLOSURE_AND_FOCALIZATION_STUDY
 artifact_type: specialist_synthesis
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -88,7 +88,7 @@ The table follows the events from the oldest to the latest. In the column “Dat
 | Summer R19 and the weeks after (C) | Tōko falls; an illusion takes her place for some days; Eken is removed; Kaguya finds a note | SUM1:s021 as Kaguya believes it; SUM1:s048:p0198–0230; SUM2:s029; SUM2:s032:p0001–0121 as Eken knows it | Eken, the clan | Kaguya on July 24, R20, from Eken; the passage says only that he was stunned by it (SUM2:s049:p0221). That Tōko lives: Kaguya by October (SUM2:s053:p0053); Eken: time not told |
 | January R20 (S AUT1:s012:p0710–0717; AUT2:s024:p0173–0187) | Noah, Agent of Winter in Kyōkoku, dies after being abducted | AUT1:s012 as foreign news; AUT2:s024 as Jude's loss | Jude | Nadeshiko about April 10, R21 (AUT2:s018:p0487–0495); Liam from an employee of the church, unasked, long before (AUT2:s031:p0006–0014; AUT2:s037:p0160). Jude does not know that Liam knows (AUT2:s037:p0160) |
 | February 10, R20 (S SPR1:s013:p0112) | Spring's first rite after ten years, on Ryūgū | SPR1:s013 to SPR1:s020; SUM1:s024:p0242–0247 | Hinagiku, Sakura; Kaguya and Tsukihi, from a distance | Winter through a guard whom it had sent (SPR1:s025:p0055) |
-| February 28, R20 (S SPR1:s025:p0008) | Winter's convoy is attacked; Itechō tells Ishihara about the raid | SPR1:s025 to SPR1:s029 | Those present | That he leaves something out is seen by the reader when Rōsei's dream is told in full (SPR1:s045) |
+| February 28, R20 (S SPR1:s025:p0008) | Winter's convoy is stopped by a traffic accident, and Rōsei and Itechō rescue a family from a car (SPR1:s025:p0106–0119); Itechō tells Ishihara about the raid | SPR1:s025 to SPR1:s029 | Those present | That he leaves something out is seen by the reader when Rōsei's dream is told in full (SPR1:s045) |
 | Spring R20 (R) | Attack on the Summer villa; then on the Autumn villa, where Nadeshiko is abducted | SPR1:s039; SPR1:s041 | Those present; the raiders | That she is alive is told to the reader at once (SPR1:s041:p0200–0213); Rindō infers it from the absence of a successor (SPR1:s047:p0010) |
 | The same attack | Nadeshiko, unconscious and dying, draws the life out of a raider; whether help could still save him is called doubtful | SPR1:s041:p0188–0199 | The raiders; Rindō and Hinagiku from a recording (SPR2:s029:p0386–0387) | Nadeshiko, that a person died of it: on April 6, R21, by overhearing Kikka (AUT1:s032:p0664–0719). An earlier remark of hers does not fit this (section 6) |
 | The second day after Spring's arrival (R SPR2:s029:p0597–0605) | Agency tower, expressway, Ōme: Nagatsuki exposed, Rindō kills, Ruri dies and is revived, Ayame is chosen, Misuzu is taken | SPR2:s029 to SPR2:s036. The narration gives the order itself (SPR2:s030:p0616–0618; SPR2:s031:p0001–0007; SPR2:s033:p0059, p0648) | Those present | Hinagiku and Rōsei: not told how the codes were obtained (SPR2:s036:p0109). Nadeshiko: that Rindō killed, not shown |

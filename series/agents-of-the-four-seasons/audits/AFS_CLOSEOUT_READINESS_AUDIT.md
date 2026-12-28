@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Closeout readiness audit"
 artifact_id: AFS_CLOSEOUT_READINESS_AUDIT
 artifact_type: audit
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -102,13 +102,19 @@ Accepted readings and checkpoints are not rewritten. The ledgers have been corre
 | [SUM1](../readings/AFS_SUM1_DEEP_READING.md), “What the book argues” | The word “criminals” is cited to a range that does not contain it | SUM1:s034:p0122 |
 | [SPR1](../readings/AFS_SPR1_DEEP_READING.md), synopsis | Nazuna is called “a twelve-year-old” | She turns twelve in this year (SPR1:s013:p0249) |
 | [SPR2](../readings/AFS_SPR2_DEEP_READING.md), on Kōbai and Shungetsu | Shungetsu “carries across his face the scar of the knife meant for Kōbai” | He has a large scar across his face (SPR2:s016:p0096), and Kōbai was once nearly stabbed (SPR2:s016:p0064). That the one comes from the other is an inference |
+| SPR2, on the captor's speech to Nadeshiko | The reading gives the speech and calls it false, without the child's answer | Under it Nadeshiko, who has been struck, can only nod, trembling (SPR2:s029:p0581–0585) |
+| SPR2, on Mikami and the good guards | “Itechō strikes Rōsei for endangering strangers” | The first reason that the narration gives is the standing that Rōsei loses by using his power recklessly; the danger to others comes after it (SPR2:s029:p1238–1254) |
+| SPR2, AFS-SPR2-E024, on the threats at the window | The open threats appear to be mostly Sakura's | Itechō says outright that Mikami will be harmed if the code is withheld, says that no purity is owed to raiders, and says that he would rather show Misuzu hell than let her choose (SPR2:s036:p0078, p0094, p0100) |
 | SPR2, open question 8 | “the people who died at the villa” | No death at the villa is stated. Rindō leaves unanswered whether everybody there is safe (SPR2:s033:p0214–0215) |
 | SUM1, synopsis | Ayame first kills “at thirteen or fourteen” | At twelve or thirteen, counted from SUM1:s012:p0334–0336 and SUM2:s013:p0019 |
 | [DAWN](../readings/AFS_DAWN_DEEP_READING.md), “The end of the year” | The clan “has taken her parents” from Kaya | The parents may not live with her; they have rented a house nearby and visit her (DAWN:s039:p0056–0057) |
 | AUT2, on the gallery, and “Languages” | Leo fetches the interpreting device “under fire” | He leaves the barricaded room for less than a minute, although his comrades fear that he will be shot (AUT2:s033:p0171–0175). No shot at him is told |
 | AUT2, on the gallery | Liam sits “with his face to the wall” | He has curled up and hides his face (AUT2:s033:p0160, p0187, p0244) |
+| AUT2, on the first night at the headquarters | “Jude's own recollections will confirm” that he sold the information | They confirm that he had the branch attacked in the manner of the killers (AUT2:s024:p0329). That he was the seller stays a supposition (AUT2:s016:p0423, p0441–0442) |
+| AUT2, on Chloe and Louise at the ruin | Only Chloe is said to be free to help | Louise leaves with her, and Sakura presents both as helpers (AUT2:s044:p0145–0151, p0208) |
 | AUT2, AFS-AUT2-E032 | “The grown Nadeshiko of this future has not stopped believing what the little one believed” | This holds for the belief that her own feelings do not count (AUT2:s050:p0275–0278). The belief that misfortune comes when she is not good is spoken by the child in the dream (AUT2:s050:p0214–0221) and is not repeated by the grown woman |
 | [SUM2](../readings/AFS_SUM2_DEEP_READING.md), AFS-SUM2-E030 | Nadeshiko “hides behind Sakura”, and Rindō then “assures her that he loves her very much” | Between the two she shakes her head in refusal, and he lifts her up by force to make her look at him (SUM2:s036:p0104–0110) |
+| TWILIGHT, two passages on Ichizu's purpose, and the checkpoint, AFS-TWILIGHT-F42 | She “does not deny” or “admits” that she and Taiga hate “their fathers” or “both fathers” | She says it herself, and of the parents of each: 「うちと大河、それぞれの親を憎む気持ち」 (“the hatred that Taiga and I feel for our own parents”, TWILIGHT:s027:p0269) |
 | [TWILIGHT](../readings/AFS_TWILIGHT_DEEP_READING.md), AFS-TWILIGHT-E001 | “The later chapters give … to Kodachi Taiga the money”, cited to TWILIGHT:s033:p0120–0131 | The passage tells of loans to Nagumo and of a sum promised for success. That Taiga paid for the abduction of Kaguya is what Teruyuki supposes (TWILIGHT:s024:p0133–0136) |
 | TWILIGHT, AFS-TWILIGHT-E026 | Taiga “turns out to be someone who tied a girl's shoelaces” | The girl asks him to, and he objects (TWILIGHT:s029:p0007–0011). That he does it is not told |
 
