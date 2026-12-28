@@ -410,3 +410,106 @@ Text of the current view at the end of V38, replaced there under `HQ-TX-0039`, w
 - HQ-EA-003: graded for V02 to V38 by
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 40
+
+Arguments are in the [volume reading](../readings/HQ_COL_V40_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V40 unless marked V01 to V39.
+
+Quotations are EXACT_VERIFIED on the still image, enlarged where lettering was small, 2026-12-28.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0935 | i0009–i0010 | STATEMENT, THOUGHT | Sugawara's two diagrams of the setter's place; 「俺には頑張ってAパス返してほしい」 (“for me, please try hard to give me an A pass”); Kageyama: 「…ほんの少しの違い」 (“…a very small difference”) | 4.1 |
+| HQ-E-0936 | i0015 | OBSERVATION, THOUGHT, STATEMENT, in this order | Hakuba: 「でもこれなら取れる」 (“but this one I can take”); 「オーライ!」 (“mine!”); Nozawa under the ball too, a flash between the heads; Hakuba: 「いやでもやっぱ俺はバックアタックに専念した方が」 (“no, but after all I had better concentrate on the back attack”); Hoshiumi: 「芽生!!」 (“Gao!!”), the ball down behind them | 4.1; 8; 9 |
+| HQ-E-0937 | i0016–i0017 | STATEMENT | Nozawa apologises; Suwa finds that the ball was Hakuba's; Hoshiumi: 「「オーライ」つったろ」 (“you said ‘mine’, didn't you?”); the expert commentator: 「見事に白馬くんを*レシーブに引っ張り出す*サーブ」 (“a serve that splendidly *drags* Hakuba *out to receive*”) | 4.1; 9 |
+| HQ-E-0938 | i0020 | STATEMENT | Hinata, of Kageyama: 「強いって/自由だ」 (“being strong / is being free”) | 3; 4.1 |
+| HQ-E-0939 | i0024–i0027 | OBSERVATION, STATEMENT | The hands that close the gap; Futakuchi: 「…今鴎台の1番ブロックの隙間作ってやがった」 (“…just now Kamomedai's number 1 left that gap in the block on purpose”); Udai: 「ここはゼッタイ決めたい決めなきゃダメだ」 (“I absolutely want to score here, I must score”) | 3; 4.1 |
+| HQ-E-0940 | i0033, i0039–i0040 | Boxes, THOUGHT, OBSERVATION | The boy Hirugami: 「バレーは全部繋がってる/俺のミスは仲間のミス」 (“in volleyball everything is connected / my mistake is my teammates' mistake”); 「この手がだめだ/ミスをするこの手がわるい」 (“this hand is no good / it's the hand's fault, it makes the mistakes”); a red streak on the wall | 3; 4.2 |
+| HQ-E-0941 | i0041–i0043 | STATEMENT | Hoshiumi: 「…じゃあ/やめればいいんじゃね?」 (“…then / why not just stop?”); Hirugami's view opens when he thinks that he can stop at any time | 3; 4.2 |
+| HQ-E-0942 | i0045–i0046, i0048 | Boxes, THOUGHT | 「でも俺は高校(ここ)から先へは進めない」 (“but I can go no farther than this, than high school”); 「*足枷*は/何もない」 (“of *shackles* / there are none”) | 3; 4.2 |
+| HQ-E-0943 | i0054 | Boxes | 「しってるよ/「決めたい」/「決めなきゃ」」 (“I know. / ‘I want to score.’ / ‘I must score.’”); 「「想い」なんて足枷/割り切れない奴は沈んでいくだけ」 (“‘feelings’ are nothing but shackles / those who cannot draw a line will only sink”) | 3; 4.3 |
+| HQ-E-0944 | i0056–i0059 | STATEMENT | Sugawara: 「調子乗って凹んでんじゃねぇーーっ!!!」 (“don't get so full of yourself that you're down!!!”), and later that nothing beats scoring with one spike; Azumane: 「自分はなんてダメなんだ」 (“how useless I am”), of the past | 4.3; 8 |
+| HQ-E-0945 | i0064–i0065 (V05 i0145) | OBSERVATION, boxes | Nishinoya's hand under the blocked ball; 「〝背中は〞/俺が」 (“‘your back’ / is mine”) | 4.3 |
+| HQ-E-0946 | i0070–i0071 | Boxes | 「でも/ただ一人/信頼してこなかった奴が居る」 (“but / there is just one / whom I have not trusted”); 「ぜんぶ背負って/俺は今日/俺を味方にする」 (“I carry it all / and today / I make myself my ally”) | 3; 4.3 |
+| HQ-E-0947 | i0073–i0074 | THOUGHT, STATEMENT | Sugawara: he could have done 「*しか*」 (“*nothing but*”) a high set; Kageyama wanted to get past number 6 with a quick; Sugawara: 「*疑っていない*」 (“*does not doubt him*”) | 4.4; 9 |
+| HQ-E-0948 | i0076, i0082 | Boxes, lettering | 「とりあえず/一点/は/とれる」 (“for now / one point / at least / I can get”); 「仲間が重荷であった事があるか」 (“have my teammates ever been a burden?”) | 3; 4.4 |
+| HQ-E-0949 | i0088 | Boxes, THOUGHT | Azumane names his mates' protection and the exercise: 「自分の力が抜けたら/周りの*力み*を感じた気がした」 (“when my own strength went out of me, / I seemed to feel the *strain* around me”); Hirugami misses the 「弱腰」 (“faint-heartedness”) | 3; 4.4 |
+| HQ-E-0950 | i0102, i0108, i0110 | OBSERVATION, boxes, THOUGHT | Azumane grins after his hit is dug; 「一本/〝渾身〞を/くれ」 (“one ball, / with ‘all you have’, / give it to me”), 「託す」 (“I entrust it to you”), 「守る」 (“I'll guard”); Hirugami: 「美しい/空中姿勢」 (“a beautiful / posture in the air”) | 3; 4.5 |
+| HQ-E-0951 | i0113, i0117–i0118 | THOUGHT, STATEMENT | Tsukishima: the block gave way a very little earlier; Hoshiumi: the block was good and the hit better; Tendō: the block is drawn in by a hit out of time | 3; 4.5; 4.6 |
+| HQ-E-0952 | i0117, i0131, i0134–i0135 | STATEMENT, boxes | Kageyama's sentence from V28 i0152; 「はやさ/*と*/高さ」 (“speed / *and* / height”); 「ここまでちょうだい」 (“up to here, please”), 「上等!!」 (“you're on!!”) | 4.6; 9 |
+| HQ-E-0953 | i0126–i0128 | OBSERVATION | Hoshiumi's serve on the line between Tanaka and Nishinoya, both moving, no claim drawn | 4.6; 8 |
+| HQ-E-0954 | i0142–i0143 | STATEMENT, THOUGHT | Hirugami: 「嫌なの見ちゃったな…」 (“I've seen something nasty there…”); Atsumu: 「*飛雄くんがセット可能な範囲の最短*」 (“the shortest *within the range in which Tobio can set*”) | 4.7; 9 |
+| HQ-E-0955 | i0145 | STATEMENT | A light-haired man with a pass: 「彼は/胸のすくようなプッシュ以降/何か解放されたような雰囲気だねえ」 (“since that refreshing push / he / seems somehow to have been set free”) | 3; 4.7 |
+| HQ-E-0956 | i0150, i0153 | Boxes | Nozawa: 「けどとくにそんな事はない」 (“but there is nothing of the kind”); 「繋ぐのも断ち切るのも自分ら次第」 (“to join them or to cut them is up to us”) | 3; 4.7 |
+| HQ-E-0957 | i0161–i0164 | OBSERVATION, STATEMENT | 「〝紛れる〞」 (“‘to blend in’”) over five; Hinata starts later; Hakuba and Bessho both jump with him; Hakuba: 「次は捕まえてやる」 (“next time I'll catch you”) | 4.8; 9 |
+| HQ-E-0958 | i0165–i0166 | Boxes | 「身体が小さい*だけ*の/モンスター達」 (“monsters / who are *merely* small in body”); 「でも/人間だって戦える」 (“but / human beings, too, can fight”) | 4.8 |
+| HQ-E-0959 | i0169–i0174 | OBSERVATION, box, THOUGHT | 「視線は雄弁」 (“the gaze is eloquent”); one arm a grey shape where it was; in the camp Tsukishima asks Hinata, and finds 「視線」 (“the gaze”) | 4.8; 9 |
+| HQ-E-0960 | i0165, i0177 | OBSERVATION | The memory of the lie; two fingers beside the hip, and the same sign from Akiteru, without a word | 4.8; 9 |
+| HQ-E-0961 | V36 to V40 | OBSERVATION, count | Claims by the player himself to a first or returned ball. V36 eight, all kept (i0031, i0052, i0055, i0059, i0097, i0134, i0159, i0166); V37 two, kept (i0116, i0122); V38 three, kept (i0033, i0166, i0177); V39 three, two played by the caller (i0143, i0164) and one by another (i0076); V40 seven, six kept (i0010, i0078, i0100, i0103, i0106, i0121; at i0100 the contact is not drawn) and one lost (i0015). Together 23: 21 by the caller, one by another, one by nobody. Untouched on the receivers' side without a claim: V36 i0008, i0127, i0140; V38 i0012–i0013, i0054, i0081, i0102, i0116; V39 i0072–i0073; V40 i0126–i0127 | 8; 9 |
+
+Earlier pages reopened for these rows and for the reading: V03 i0105 to i0107; V05 i0069, i0070, i0145; V10 i0155, i0156, i0184, i0185; V11 i0060, i0061; V14 i0141, i0142, i0163, i0164; V24 i0155; V25 i0087, i0089, i0090; V26 i0036, i0037; V28 i0152, i0154, i0155; V29 i0054, i0055; V34 i0040 to i0042, i0079, i0080, i0145 to i0147; V38 i0063 to i0065; V39 i0076, i0169, i0186; and the pages of V36 to V39 named in HQ-E-0961. Other locators in the wordings are taken over from the former versions and were not opened again.
+
+### Claims
+
+| ID | Wording | Confidence |
+|---|---|---|
+| HQ-C-0048.v8, settled | A single or answered call is as a rule followed by the ball being left to the caller. It does not bind teammates (V28 i0154–i0155; V39 i0076), it does not make sure of the ball, and it is not needed for a disputed ball to be played. Once the claimant himself gives the ball up, after a teammate has come under it too, and it falls untouched (V40 i0015). Two teammates then hold him to his word, although the other man has apologised (V40 i0016–i0017). That a call is a duty of the caller is said in this one case. Rival: the serve between two men explains the loss, with or without a call; so say the watchers. Test, and condition for reopening: after a claim that is given up, the teammates put the ball on the man who had not called, or treat the call as nothing. | high for the cases, low for the duty |
+
+No claim is new.
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0577 | HQ-C-0048.v7 → v8 | REOPENED, REVISED, settled again | Condition of v7: “reopens if a ball that nobody has touched falls between two players after a single audible claim”. It is met at i0015. Old: a call can keep teammates back, does not bind them and is not needed. New: a call is as a rule followed by the ball being left to the caller, does not make sure of it, and is once given up by the caller, who is then held to it. The call did not keep Nozawa away, so that the page does not confirm that part of v7. The counts for V36 to V40 (HQ-E-0961) stand apart from the twelve of v7, which count only claims with a second player near | HQ-E-0936, 0937, 0961 |
+| HQ-R-0578 | HQ-C-0040.v13 | PRESERVE; test met in half | Test: “a further quick scores among two others, and a blocker is held by one of them.” At i0161–i0163 the quick scores while others run, but Hakuba and Bessho both go up with Hinata. At i0131–i0140 no second runner was found. Whether “separate means” still fits is a question for checkpoint 08 | HQ-E-0957 |
+| HQ-R-0579 | HQ-C-0012.v17 | PRESERVE; test not met | Test: “he gives such a ball to another hitter, or repeats it to Tsukishima after this admission, or states himself when he fits and when he demands.” At i0074 he gives a reason for a choice between hitters, anger at the blocker, and no rule | HQ-E-0947 |
+| HQ-R-0580 | HQ-C-0035.v15, HQ-C-0067.v2 | PRESERVE; not met; not touched | 0035: the demand is made and met and not given up (i0117, i0134–i0135). 0067: no page | HQ-E-0952 |
+| HQ-R-0581 | HQ-C-0008.v9, HQ-C-0010.v14, HQ-C-0018.v10 | PRESERVE; tests not met | 0008: after errors “don't mind”, an apology on both sides, and a slap for being dejected and not for the hit (i0026, i0049–i0050, i0056–i0057); no match and no place is lost. 0010: “the hand of God” praises ability (i0141); no word of trust or of the quarrel. 0018: he resents having to go off, and gives up no hit (i0166) | HQ-E-0944 |
+| HQ-R-0582 | HQ-C-0038.v5, HQ-C-0045.v6 | PRESERVE; tests not met | 0038: what was learned in a camp decides the last ball of a set, by the order of the pages; a set is not a match (i0169–i0175). 0045: he thinks of the lie and signs to the brother, the nearest approach so far found; no word is spoken (i0165, i0177) | HQ-E-0959, 0960 |
+| HQ-R-0583 | HQ-C-0047.v11, HQ-C-0065.v6 | PRESERVE; tests not met | 0047: two more points against a block (i0138–i0139, i0163); no aim is stated, and no isolated look at a raised hand is drawn. 0065: it is Tsukishima who reads a gaze, and not Hinata | HQ-E-0952, 0957, 0959 |
+| HQ-R-0584 | HQ-C-0014.v14, HQ-C-0063.v2 | PRESERVE; test not met; not touched | 0014: Sugawara sets Azumane at 18–17, after Kageyama has thrown himself after the ball; he lets no opening pass and gives no account of V15 (i0106–i0108). 0063: no page | HQ-E-0950 |
+| HQ-R-0585 | Dormant HQ-C-0033.v2, 0039.v2, 0041.v2, 0043.v2, 0054.v1, 0056.v5, 0058.v5, 0060.v3, 0062.v3, 0072.v3 | PRESERVE as dormant | 0054: Udai describes Hoshiumi's use of the block and not his own hitting (i0124). 0056: Hyakuzawa watches (i0079). 0058: Sugawara names a limit, and his part beside Kageyama holds (i0073). 0060: Washijō is silent (i0131, i0140). 0062: Daishō speaks of the ace's part and not of Nohebi's means (i0114). 0072: Kenma speaks of Hinata's jump and not of his own pleasure (i0142). 0043: no third-year of Karasuno speaks of the time after school. For 0033, 0039 and 0041 no page was found | HQ-E-0947 |
+| HQ-R-0586 | HQ-C-0051.v1 (settled), HQ-C-0057.v7, HQ-C-0059.v3 (closed) | Stay settled and closed | No feigned hit of the kind that 0057 names, and no page on the other two | None |
+| HQ-R-0587 | A proposal without a number: that Azumane meets a marking block by ending the fight against himself | NOT ENTERED | It states what chapters 352 to 354 show; its first half could fail only on later pages, and his own explanation (i0088) comes near to its test. In its place stand HQ-CS-0534, HQ-REL-0551 and the question for a monograph in the character partition | HQ-E-0946, 0949 |
+| HQ-R-0588 | Questions left by V39 | ANSWERED IN PART | Answered: Azumane finds a way and is helped to it; Daishō calls the part of the ace tasty; Hirugami turns to Hinata. In part: Hinata's functioning, and the two tall blockers. Not taken up: “about time”; why Udai stopped. Section 11 of the reading | HQ-E-0946, 0954 |
+
+Propagation: the paragraph on settled claims in the root view gives v8 and its condition, and the short form of HQ-C-0040 adds the case of V40. HQ-DEP-0028 takes the place of HQ-DEP-0027.
+
+### Disputes
+
+HQ-D-0001: new open cases i0059, i0066, i0097, i0098, i0142, i0146, i0167, i0168 and i0171 (HQ-VR-0151). HQ-D-0005, Hinata as partner or as instrument: Atsumu's sentence makes the jump depend on the setter (i0143), the request in the air makes the set depend on the jump (i0134). It stays open. The others: no new evidence.
+
+### Forecasts
+
+Frozen before the unit was opened (`freeze.md` of the principal). Prior familiarity makes their credit small.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0195 | The second set ends in this volume and Karasuno win it | Kamomedai win it, or the set is still open at the end | Supported: 25–22, i0175 |
+| HQ-F-0196 | Azumane finds a way of dealing with the man before him and scores by it | He is stopped to the end, or scores without any change | Supported: i0070–i0076, i0084–i0086, i0111–i0112 |
+| HQ-F-0197 | Hirugami is given a past or an account of himself of some length | Only play is shown | Supported: i0031–i0046 |
+| HQ-F-0198 | A point is prepared by Hinata's receiving or by his decision not to hit | No such point | Not supported |
+| HQ-F-0199 | Tiredness or bodily state of a named player of Karasuno touches a point or a decision of the bench | Not mentioned, or only in general | Not supported; a general opinion only, i0106, i0110, i0120 |
+| HQ-F-0200 | Kamomedai's answer to breadth is named or explained by a watcher | No term and no explanation | Not supported; the one broad run scores, i0148–i0149 |
+
+### Moved out of the root view
+
+Text of the current view at the end of V39, replaced there under `HQ-TX-0040`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V39;
+- Where the full wordings stand: for HQ-C-0048.v7, HQ-C-0058.v5, HQ-C-0063.v2 and HQ-C-0065.v6 (section of V32)
+- Where the full wordings stand, second place: for HQ-C-0012.v17, HQ-C-0047.v11 and HQ-C-0072.v3 in the
+- HQ-C-0040: who is back in time (i0105–i0108). From V26 on
+- HQ-C-0048: Settled at checkpoint 07: HQ-C-0048.v7, that a single or answered call can keep teammates back, does not bind them and is not needed for a disputed ball to be played; it reopens if a ball that nobody has touched falls between two players after a single audible claim (not met in V36 to V39; HQ-R-0543, 0554, 0566).
+- Proposals: 0540, 0551, 0562, 0575)
+- HQ-D-0001: the cases of V19 to V39 are listed in the partitions, last V39 i0021–i0023, i0098, i0117, i0155, i0171, i0174, i0178;
+- HQ-D-0005: while Kageyama scores by the attention that he draws (i0148).
+- Forecasts: HQ-F-0001 to HQ-F-0194 are closed
+- Questions: **Questions for V40 and after.** Eight, in [section 11 of the V39 reading](../readings/HQ_COL_V39_READING.md#11-exit-state),
+- HQ-EA-001: admitted for V01 to V39 only ¦ CLOSED for each volume on acceptance of `HQ-TX-0001` to `HQ-TX-0039`;
+- HQ-EA-003: graded for V02 to V39 by
+
+The sign ¦ stands for the border of a table cell.

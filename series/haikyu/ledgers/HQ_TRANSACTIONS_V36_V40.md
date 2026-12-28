@@ -244,3 +244,61 @@ Text of the current view at the end of V38, replaced there under `HQ-TX-0039`, w
 - HQ-INT-H045 to H047: ¦ HQ-INT-H045 to H047 ¦ 2026-12-28 ¦ Volume 36 to 38 readings and register changes prepared as `HQ-TX-0036` to `HQ-TX-0038` ¦
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 40
+
+Arguments are in the [volume reading](../readings/HQ_COL_V40_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V40 unless marked V01 to V39.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0040 | HQ-COL-V40 / HQ-WV-0040 | 2026-12-28 | ACCEPTED |
+
+### Record of transaction 0040
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V39 (`HQ-TX-0039`). Exit: end of V40, i0177 for the story and i0187 for the volume. Chapters 350 to 357 |
+| Principal | 187/187 page images as 94 composites, with enlarged single pages; six forecasts frozen before exposure; wrote the reading and the registers. After the review the enlarged pages were opened again. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V36_V40.md) |
+| Collective-action specialist | All 187 images as composites, with enlarged single pages; the list is in section 2 of the packet |
+| Critical reviewer | All 187 images as composites in stage 1; then the draft and the specialist packet, with pages reopened for the findings, earlier volumes included |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, four major and fifteen minor findings; the major ones were settled on reopened pages before the rows were written, and all are adopted. M1: the order of the panels at i0015, thought, call, flash, doubt; Nozawa comes under the ball after the call. M2: Azumane's own account of the push at i0088, which names his mates' protection and the exercise. M3: Hirugami's joy at i0050 and Azumane's grin at i0102. M4: V34 i0145, where Tendō already puts such a sentence into Azumane's mouth, and what volume 40 adds. Rejected: nothing of substance. Left open: the callers at i0097, i0146 and i0168, the shout at i0171, and whether Kageyama aimed at Hakuba |
+| New claims | None. HQ-C-0048.v8 in place of v7, settled again. One proposal is not entered (HQ-R-0587) |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 9, 10 and 11 as rewritten, passages in sections 1, 2 and 4 to 8, all rows of this volume and the changes of the root registers; those with a changed statement are listed by hand in the working file `late_changes.md` |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2026-12-28, ACCEPT_WITH_LISTED_FIXES: four fixes. Enlarged sample of stage 3 against the pages: 48 passages, 1 wrong (i0165, persons listed), and two further errors found beside the sample (i0046, i0059); 26 rows, none wrong. The fourth fix restores to the root state of Azumane the finding of V39 i0169, which shortening had dropped. The coordinator opened i0015 to i0017, i0046, i0059 and i0165, which bear the reviewer out, confirmed in the tool log that the pages were opened after the withdrawn log lines, and entered all fixes |
+| Outputs | The reading 1.0; the Volume 40 sections of the six partitions for V36 to V40; current views of the six root registers |
+| Retrieval check | Sections 2 and 4 of the reading were compared with the enlarged pages sentence by sentence, and the names in both a second time; then sections 3 and 5 to 8 and the new rows. The numbers, the corrections and what was not compared stand in the working file `action_check.md`. A first form of the log lines on section 2 and on the second pass was written before all pages named in it had been reopened; it was withdrawn, the pages were opened, and the lines were written anew |
+| Editorial check (contract 15.6) | Sample: the whole text. One person is newly named (HQ-SUB-209). SOURCE_REQUIRED_ANONYMITY: the light-haired man with the pass, the expert commentator, a schoolmate, onlookers. AMBIGUOUS_REFERENT left and marked: the lists in sections 6 and 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | None beyond the retrieval check |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0151); HQ-DEP-0016; HQ-DEP-0028; the identifications left open in section 8. None blocks acceptance |
+| Early checkpoint | Not needed. The one revised claim, HQ-C-0048, supports no other claim; checkpoint 08 follows this volume by plan |
+| Next operation | Checkpoint 08, for which section 11 of the reading lists five matters; then HQ-COL-V41 |
+
+### Character qualification
+
+No row is added and no outcome changes. Azumane (HQ-RG-0029) has grown most: a decision, a second account of the same point, and play after both (i0070–i0071, i0088, i0091–i0112). Hirugami with Hakuba (HQ-RG-0167): Hirugami's reasons are now told, with childhood and daily practice (i0031–i0046); his talk outside the match today and a test of his lightness are missing, and Hakuba has gained only play and a promise; whether Hirugami should have a row of his own is left to checkpoint 08. Hoshiumi (HQ-RG-0108) is shown as a schoolboy with Hirugami (i0034–i0043). Udai (HQ-RG-0168) speaks for an ace and explains a hitter, and does not say why he stopped (i0027, i0124). Tsukishima (HQ-RG-0157) has a source for one of his skills (i0171–i0174).
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0028 | HQ-C-0008.v9, HQ-C-0010.v14, HQ-C-0012.v17, HQ-C-0014.v14, HQ-C-0018.v10, HQ-C-0035.v15, HQ-C-0038.v5, HQ-C-0040.v13, HQ-C-0045.v6, HQ-C-0047.v11, HQ-C-0063.v2, HQ-C-0065.v6, HQ-C-0067.v2; settled HQ-C-0048.v8, HQ-C-0051.v1; dormant HQ-C-0033.v2, HQ-C-0056.v5, HQ-C-0058.v5, HQ-C-0060.v3, HQ-C-0062.v3, HQ-C-0072.v3 | Portraits of the QUALIFIED_PENDING subjects; specialist question HQ-RG-0164; relationship study HQ-RG-0165; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
+
+HQ-DEP-0027 is RESOLVED_WITH_ROUTE to HQ-DEP-0028: its trigger is met by HQ-C-0048.v8, and no portrait or study had been written from v7. HQ-DEP-0016 stays OPEN and unchanged; sections 2 and 4 of V40 have been compared sentence by sentence.
+
+### Moved out of the root view
+
+Text of the current view at the end of V39, replaced there under `HQ-TX-0040`, word for word, with links adapted to this folder.
+
+- Last transaction: ¦ Last transaction ¦ `HQ-TX-0039`, HQ-COL-V39; rows in the
+- Readings: [Volume 39](../readings/HQ_COL_V39_READING.md), 1.0 ¦
+- Character qualification: Hoshiumi (0108), whose childhood is told in V39, Hirugami with Hakuba and Udai;
+- Debts: HQ-DEP-0027, which takes the place of HQ-DEP-0026;
+- Next: ¦ Next ¦ HQ-COL-V40, after an accepting verdict on HQ-COL-V39 (`HQ-TX-0039`) ¦
+- H2: 39 of 45 volumes accepted (7759 of 8,975 images)
+- HQ-DEP-A004: evidence complete for V01 to V39 only
+- HQ-INT-H045 to H048: ¦ HQ-INT-H045 to H048 ¦ 2026-12-28 ¦ Volume 36 to 39 readings and register changes prepared as `HQ-TX-0036` to `HQ-TX-0039` ¦
+
+The sign ¦ stands for the border of a table cell.

@@ -219,3 +219,59 @@ Text of the current view at the end of V38, replaced there under `HQ-TX-0039`, w
 - HQ-VA-003: established for V01 to V38;
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 40
+
+Arguments are in the [volume reading](../readings/HQ_COL_V40_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V40 unless marked V01 to V39.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0213 | i0027, i0054 | Words that Udai speaks in the stand return in quotation marks beside Hirugami, with Azumane's back behind the net | Two men are joined by one sentence that neither has heard from the other | The agreement is made by the page alone | 3 |
+| HQ-VF-0214 | i0076–i0077 | A jagged pink line runs from Azumane's shoulder through two panels and over the page to his arm | The loosening of the muscles is seen before it is named at i0088 | The same line stands at the exercise in V29 i0054–i0055 | 4.4 |
+| HQ-VF-0215 | i0084–i0085 | Panels fall obliquely across facing pages with a slow ball | The push lasts longer than a full blow | None | 4.4 |
+| HQ-VF-0216 | i0069–i0070, i0081–i0082, i0133–i0134 | Before the turn a wish, a question, the stamp; after it the exception, the counter-question, the height (extends HQ-VF-0210) | The turn answers | Serial habit | 7 |
+| HQ-VF-0217 | i0108 | Five boxes over black and three faces: a request and two answers | Three classmates speak as if in one breath | Nothing is said aloud | 4.5 |
+| HQ-VF-0218 | i0067, i0072 | A raised thumb after a save returns in a sketch as a joke | The extra comments on the chapter | None | 7 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0151 | i0059, i0066, i0097, i0098, i0142, i0146, i0167, i0168, i0171 | Balloons without a certain owner (HQ-D-0001) | Open or probable; lists in sections 6 and 8 of the reading | 6; 8 |
+| HQ-VR-0152 | i0046, i0062, i0120, i0147, i0149, i0159, i0162, i0163 | Another word as the reading beside characters: “here” for high school, crisis and last stage, “time” for distance, “the block” for Kamomedai (extends HQ-VR-0150) | Such readings occur throughout the series | 6 |
+| HQ-VR-0153 | i0048, i0054, i0071 | “Shackles” with dots and without; “guilt” in quotation marks for one man and without them for the other | An effect of the arrangement, no statement | 6 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0102 | i0031–i0043, i0068, i0171–i0174 | Dark blue gutters for three memories, Hirugami's, Azumane's and that of the camp (compare HQ-VC-0100) | The memory of i0165 is only dimmed | 7 |
+| HQ-VC-0103 | i0036, i0040 | A purple panel for a forbidden thought; red on grey stone | No colour belongs to a person | 4.2; 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0197 | i0050–i0051, i0101, i0110–i0111 | The wood closes round six players, sends strands to three, and is torn by Azumane's arm (extends HQ-VF-0208) | On a strip of i0110 the roots stand round Azumane in black, in a past in which Kamomedai had no part | 7 |
+| HQ-VX-0198 | i0110, i0173 | A hitter mirrored in the eye of a blocker: Azumane in Hirugami's, Hinata in Tsukishima's (extends HQ-VX-0194) | The first look comes to nothing, the second leads to a finding | 4.5; 4.8 |
+| HQ-VX-0199 | i0048, i0101, i0127, i0170 | The same man drawn again a moment earlier or later, or only his arm (extends HQ-VX-0195) | None | 7 |
+| HQ-VX-0200 | i0010 (V24 i0155); i0165 (V10 i0155–i0156); i0172 (V14 i0163–i0164) | Scenes of earlier volumes return: a coach's advice, the classroom, a hitter's look | At i0172 the scene is new, and only the match that it speaks of is old | 4.1; 4.8 |
+
+No modality debt.
+
+### Moved out of the root view
+
+Text of the current view at the end of V39, replaced there under `HQ-TX-0040`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V39;
+- Pupil, numbers: 0179, 0181, 0183, 0194) ¦ In every block
+- Pupil, cases: three times before a ball off a hand (i0053, i0103, i0160) ¦
+- Gutters, numbers: 0087 to 0101; HQ-VF-0129, 0136)
+- Gutters, cases: V38 (i0069–i0070, i0076–i0078, i0158–i0159; i0021, i0109, i0186–i0187) and V39 (i0027; dark at the marking of Azumane and Tanaka, i0084, i0094, i0163, i0166) ¦
+- Repeated picture, numbers: 0190 to 0193, 0196; HQ-VF-0111, 0166, 0176, 0185, 0198)
+- Repeated picture, cases: scenes of V10 and V04 in V39 (i0027, i0083) ¦
+- Sentence at a page turn, numbers: 0193, 0199, 0204, 0210) ¦
+- Second figure, numbers: 0161, 0166, 0186, 0195; HQ-VF-0190)
+- Second figure, cases: V35 (i0158, i0171) and V39 (i0106, i0140–i0141);
+- Lettering without tail, numbers: 0145, 0147 to 0149; HQ-VF-0104, 0182, 0191, 0209, 0211)
+- Lettering without tail, cases: white letters that address a marked man, V39 i0084, i0094 ¦
+- Roots, numbers: (HQ-VF-0087, 0123, 0205, 0207, 0208)
+- Roots, cases: (i0104–i0105, i0131, i0140–i0141, i0149) ¦ An echo
+- HQ-VA-001: V01 to V39 inspected in full; later volumes not inspected ¦ CLOSED for V01 to V39 (`HQ-TX-0001` to `HQ-TX-0039`);
+- HQ-VA-003: established for V01 to V39;
+
+The sign ¦ stands for the border of a table cell.

@@ -166,3 +166,42 @@ Text of the current view at the end of V38, replaced there under `HQ-TX-0039`, w
 - HQ-SG-004: and for V02 to V38 without exception
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 40
+
+Arguments are in the [volume reading](../readings/HQ_COL_V40_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V40 unless marked V01 to V39.
+
+Witness HQ-WV-0040: identity VERIFIED, admission ADMITTED, SHA-256 `9730a4340f3383d43040124eba174bf0ead9a57af183ac13aec0cf0cf3a7bc22`, 206,278,830 bytes, all 187 images inspected on 2026-12-28 by the principal, the specialist and the reviewer, as 94 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0549 | i0001–i0006 | Cover, notice, title page, cast, story so far, contents | REVIEWED_MATERIAL | Cover: Azumane in vines; title page: Hirugami now and as a schoolboy |
+| HQ-PG-0550 | i0007–i0027 | Chapter 350 「自由と不自由」 (“Freedom and Unfreedom”) | REVIEWED_MATERIAL | Second set, to 15–15 |
+| HQ-PG-0551 | i0029–i0051 | Chapter 351 「身軽」 (“Unburdened”) | REVIEWED_MATERIAL | To 16–17; Hirugami's middle school |
+| HQ-PG-0552 | i0053–i0071 | Chapter 352 「肯定」 (“Affirmation”) | REVIEWED_MATERIAL | To 17–17; the title is that of the volume |
+| HQ-PG-0553 | i0073–i0091 | Chapter 353 「静かな覚醒」 (“A Quiet Awakening”) | REVIEWED_MATERIAL | To 18–17 |
+| HQ-PG-0554 | i0093–i0095, i0097–i0115 | Chapter 354 「〝仲間のためにがんばる〞」 (“‘Doing Your Best for Your Teammates’”), with a painted title sheet | REVIEWED_MATERIAL | To 19–17 |
+| HQ-PG-0555 | i0117–i0135 | Chapter 355 「再挑戦」 (“Another Try”) | REVIEWED_MATERIAL | To 20–20 and into the next rally |
+| HQ-PG-0556 | i0137–i0155 | Chapter 356 「思考体力」 (“Stamina for Thinking”) | REVIEWED_MATERIAL | To 23–22 |
+| HQ-PG-0557 | i0157, i0159–i0177 | Chapter 357 「導・2」 (“Guide, 2”), with a painted sheet | REVIEWED_MATERIAL | Karasuno win the second set, 25–22 |
+| HQ-PG-0558 | i0096, i0158 | Logo pages inside chapters 354 and 357 | NO_MATERIAL_ADDITION | |
+| HQ-PG-0559 | i0028, i0052, i0116, i0156, i0178 | Humorous extras and sketches | NO_MATERIAL_ADDITION | i0156 settles who prefers the sponge at i0142 |
+| HQ-PG-0560 | i0072, i0092 | Sketches: Hoshiumi and Hirugami with tape; Komaki Yuzuru of Kakugawa | REVIEWED_MATERIAL | |
+| HQ-PG-0561 | i0136 | A misprint corrected before printing (i0129) | REVIEWED_MATERIAL | |
+| HQ-PG-0562 | i0179–i0185 | One-page extra 「夏の昼寝」 (“A Summer Nap”), staff, credits, colophon, logo, spine and flaps | NO_MATERIAL_ADDITION | |
+| HQ-PG-0563 | i0186–i0187 | Covers of the book body: Hirugami and Hoshiumi, each out walking | REVIEWED_MATERIAL | |
+
+No duplicate, no exclusion, no unreadable page, no legibility debt. HQ-SG-002: the notice i0002 and the colophon i0183 name no page that the author has painted.
+
+### Moved out of the root view
+
+Text of the current view at the end of V39, replaced there under `HQ-TX-0040`, word for word, with links adapted to this folder.
+
+- Inventory: ¦ HQ-COL-V40 ¦ Main colour V40 ¦ Main candidate ¦
+- Witnesses: ¦ HQ-COL-V36 to V39 ¦ HQ-WV-0036 to 0039 ¦ ADMITTED; all images inspected: V36 189 (12-28), V37 195 (12-28), V38 197 (12-28), V39 203 (12-28) ¦ ACCEPTED_AT_BOUNDARY (`HQ-TX-0036` to `HQ-TX-0039`) ¦
+- Chapters: V39 341 to 349.
+- HQ-SG-002: HQ-SG-002 is narrowed for V01 to V39.
+- HQ-SG-002, pages: V39 i0002, i0199).
+- HQ-SG-004: and for V02 to V39 without exception
+
+The sign ¦ stands for the border of a table cell.
