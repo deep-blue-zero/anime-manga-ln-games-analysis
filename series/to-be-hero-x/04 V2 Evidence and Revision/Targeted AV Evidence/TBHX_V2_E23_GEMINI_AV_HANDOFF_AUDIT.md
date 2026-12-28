@@ -4,18 +4,20 @@ artifact_type: evidence_audit
 generation: V2
 status: canonical
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: PORTRAITS-2026-12-28M
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 scope: E23 Gemini V1 handoff acceptance, A-Hu rank and identity evidence, and Nice causal-boundary protection
-source_boundary: Supplied reports/OCR/subtitles, current canonical comparison, targeted native WEB stills and metadata; October intake without listening. U1–40 add original-speed WEB Mandarin, timed picture samples, individual frames, credits and audio measurements in E23 with a comparative return to E01.
+source_boundary: Supplied reports/OCR/subtitles, current canonical comparison, targeted native WEB stills and metadata; October intake without listening. U1–41 add original-speed WEB Mandarin, timed picture samples, individual frames, credits and audio measurements in E23 with a comparative return to E01.
 created: 2026-10-25
 ---
 
 # E23 Gemini audiovisual handoff audit
 
-> **Current reading · AV-2026-12-28I.** See §6, U1 and U40 for clocks and decisions and [the review record](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md) for coverage. Compare U13 and U34 for the part of the rescue that reaches the news. U20–23 distinguish X at the machine from X on two surfaces. U33–39 correct the site of exposure, speaker, object, music and reach of the last shot. Sections 1–5 record the earlier intake.
+> **Current reading · PORTRAITS-2026-12-28M.** Use [U41](#u41--how-often-does-a-neighbour-have-to-ask) with U5–13 and U34 for the two women’s history of disagreement and for the warning Xinya takes with her. Retain U40 and the comparisons below.
+
+> **Earlier revision · AV-2026-12-28I.** See §6, U1 and U40 for clocks and decisions and [the review record](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md) for coverage. Compare U13 and U34 for the part of the rescue that reaches the news. U20–23 distinguish X at the machine from X on two surfaces. U33–39 correct the site of exposure, speaker, object, music and reach of the last shot. Sections 1–5 record the earlier intake.
 
 ## 1. Decision
 
@@ -766,3 +768,19 @@ K alignment, V timed pictures, A 1× audition, I inference. Prefix `P2-CR-` for 
 D01 satisfied for the alignments used. D02 satisfied for placement and order. Exact wound and mechanism open. D03 satisfied for the selected contrasts. Keep obscured syllables, the limits of earlier speech, an exact register for each interlocutor and the effect of every snap open. D04 stays open. Withdraw “short” as a measured property of the interval. C01, C05 and C09 travel with U4–14, U26–28 and U34–36. Keep the FOCUS reading, qualify the property allegations, restore Xinya's work and distinguish the press account from the quieter print below the news.
 
 At the circus a cry suggests a child has been hurt. After the press conference A-Hu goes to see how Xinya is doing. This time the girl can ask him what happened and wait for his answer.
+
+### U41 · How often does a neighbour have to ask?
+
+**PORTRAITS-2026-12-28M · `TBHX-AV-E23-001`.** Return to the U1 WEB timings. Mandarin at 1× with pictures at 0.38 Hz for `i23family` W173–239, 0.53 Hz for `i23joke` W519–555 and 0.29 Hz for `i23terms` W553–634. N for detail, lettering and placement, also in U7–9 and U34. The same copies as before. Strengthen R03–05, R12, L04, N02 and CH13. Keep the limits of U12–13 on the contracts, U34 on the media and U36 on the object.
+
+**How long?** N W176.375, W178.375. Xinya and the dog at the crossing, `这片的街里街坊可都是一起住了好多年的`, “The neighbours round here have all lived together for years.” By the vending machine `我家就老跳闸`, “the breaker at my place keeps tripping” (W184.500). Then `抱歉呐` (“sorry”, W190). Granny Wang has a hand up, palm out. Xinya `跟你说了不是这台机器的问题`, “Told you it wasn't this machine” (W194.250). She starts the next sentence `您那么大年纪`, “at your age” with a respectful *you* (W196.625). The two forms in successive captions agree well with the sound. Granny Wang has a finger to her glasses, eyes closed, smiling.
+
+**How much trouble?** `不光咬人还能揍人呢`, “Besides biting people he can beat them up too” (W207.125). `你还想跟他们闹啊`, “You still want to make trouble with them?” (W214.500). `我看呐 要不就算了`, “I think, how about letting it go?” (W216.500). `那怎么行`, “How could that be all right?” (W217.708). The reply is already on its way as the proposal ends. Compare `咱们房子`, “our homes” (W210.375), with U5 W219.667. `修好咯` (“fixed!”, W228.375) with both arms in the air. `对了` (“oh, right”, W237.250), after the girl has gone. Granny Wang reaches out. `帮我看看家里到底啥毛病啊`, “Help me see what's actually wrong at home” (W237.500, W239.083). No answer within earshot.
+
+**Whose dog?** N W285.292, W298.417, W304.958. At the base, boards, stacks of books, a fan, a football and a photo with bunting and an arm extended from between two adults. Open arms again at W326.583. W339.250, W348.500–352.375 and W367.625. Xinya above the street, Granny Wang with her arms out on the paving, `就凭一条狗`, “with just one dog” (W351.125). Among the audience a beard, a white hat, an orange shirt. `新丫的新` over a counter still at zero likes W428.042. Check the two eyeholes in the green lizard suit at W398.833. The girl's own eyes shine through. W392.833 both the lizard's eye and hers, W395.542 the yawn below the red lenses.
+
+**Again.** W530–538. Granny Wang in a patched apron, hands coming together, Xinya already lifting the dog. `你果然是陆地最强生物` (“you really are the strongest creature on land”, W532.875). Granny Wang starts before Xinya has finished laughing. `这是怎么了` (“what’s happened?”, W534.333), the name, `你又惹毛他们了` (“you've got them angry again”, W537.125). Then a double assertion from Xinya, `是阿虎` (“it was A-Hu”), a breath and the full clause in U11. The man in the hat already open-mouthed at W540.917, Granny Wang's mouth open too by W542.833, a bearded man looking on. `我就知道` (“I knew it”, W546.125) addressed to the dog before `你可以的` (“you can do it”). Compare E22 S34. The phrases about vindication and capacity there come before a demand for further endurance.
+
+**Again, after a night's interval on her telling.** W559.125 and W562. Three places at table. A-Hu between them, the fighter in the corner. `您这么着急忙慌地找我干嘛`, “Why did you want me in such a hurry?”, respectful *you* and very familiar *what for*. To the suggestion that it was the gang Granny Wang answers `那帮混混他们怎么会搭理呀` (“those hooligans, why would they pay them any attention?”, W574.500–576). The turn fits an inference that the neighbours would have ignored the gang. Repeated shifts between the two parties in the conversation. No proper noun for either in the second half. A fist against the table at W600.708. The sound cuts right across her words about what she can't understand. W615.500–618.500 Granny Wang in the doorway, one hand lifted as at the machine, calling after Xinya. `新芽你可当心点儿` (“Xinya, do be careful”, W617.042). `今天来的人看着可不一般呐` (“the people who came today look quite out of the ordinary”, W620.333), `果然看着不一般` (“they really do look out of the ordinary”, W633.500). A much quieter voice this time. Not every warning goes unheeded.
+
+**A last return.** W1302.917 clasped hands. W1304.750 index up beside the microphone. W1307–1308.375 `是他把想坑害我们的坏人打败的` (“he’s the one who beat the villains out to cheat us”). Compare W540.917 and the accusation at W604.625. Similar faces, glasses, clothes in the group, the man's hat marked with a smile, a phone going up. He has his own audience. The cut between the barks and Granny Wang’s words makes an exceptionally good case for hearing an answer to a call without evidence that she heard it herself.
