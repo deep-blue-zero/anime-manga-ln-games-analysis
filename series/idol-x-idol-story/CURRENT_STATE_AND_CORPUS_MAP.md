@@ -4,10 +4,10 @@ series: idol-x-idol-story
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
-authority_scope: "Single INITIAL one-lane manga route; no narrative or run authority"
-source_boundary: "Japanese volumes 01-12 metadata verified; no narrative admission or inspection"
+authority_scope: "Single one-lane manga route, source admission and execution state"
+source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
 canonical_home: series/idol-x-idol-story/CURRENT_STATE_AND_CORPUS_MAP.md
 supersedes: []
 superseded_by: []
@@ -26,34 +26,43 @@ project_initialization:
     - IXIS_PERSON_RELATIONSHIP_LEDGER.md
     - IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md
     - IXIS_CLAIM_REVISION_LEDGER.md
-  sequential_analysis_lock: closed
-  next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
+  sequential_analysis_lock: open
+  next_permitted_operation: V01
+sequential_execution:
+  run_id: IXIS-RUN-20261228-V01-V12
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V01
+  terminal_boundary: V12
+  committed_high_water_mark: NONE
+  next_candidate_operation: V01
+  confirmation_between_units: false
+  run_state: active
 ---
 
 # IDOL x IDOL STORY! — current state
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** No run exists or is authorized; next narrative operation **NONE_AWAITING_RUN_AUTHORIZATION**. No sequential-execution block exists.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner's 2026-12-28 instruction authorizes run **IXIS-RUN-20261228-V01-V12**: one `continuous_sequential` run over the Japanese collected volumes, authorized start V01, terminal boundary V12, one collected volume per atomic unit, no confirmation between ordinary units, followed by first-pass closeout (specialist studies, monographs, synthesis and evidence-bounded models). Committed high-water mark: **NONE**. Next candidate operation: **V01**. The first-volume checkpoint of architecture §8 is a gate before V02.
 
-Canonical root `series/idol-x-idol-story/`; identity IDOL x IDOL STORY! / ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！, creator metadata 得能正太郎, publisher metadata 芳文社. One source lane exists. IXIS-G1 is INITIAL procedural authority only; independent foundation review remains required. Canonical metadata is not owner approval or literary analysis.
+Canonical root `series/idol-x-idol-story/`; identity IDOL x IDOL STORY! / ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！, creator metadata 得能正太郎, publisher metadata 芳文社. One source lane exists. The foundation passed an independent review on 2026-12-28 (READY_WITH_LISTED_CHANGES); its required changes are applied in the transaction that opened the lock and are listed in architecture §8. Canonical metadata is not literary analysis.
 
 This is a separate work with its own root. The corpus's other idol projects (for example Gakuen Idolmaster, IDOLY PRIDE and the Cinderella Girls roots) are neither sources nor templates for it; any comparison belongs in a study under `studies/`.
 
-Twelve Japanese EPUBs (volumes 01–12) are metadata-verified and all unadmitted and uninspected. A four-panel strip format, the cause of volume 02's higher image count, colour pages and the reading order are unverified expectations. Witness binding, image and chapter mapping, layout and Japanese inspection capability remain pending. The latest supplied volume is not a claim of series completion.
+Twelve Japanese EPUBs (volumes 01–12) are bound to private digests with verified right-to-left spine order. Volumes are admitted one at a time at the run's frontier; a bound volume is not an inspected one. The cause of volume 02's higher image count is resolved at its own binding step, before its narrative admission. The latest supplied volume is not a claim of series completion.
 
 | Home | Responsibility |
 |---|---|
 | [Method](IXIS_ANALYTICAL_METHOD.md) | Prospective manga reading, causality, page form and any verified strip sequences, stage persona, depicted performance and idol work, Japanese register |
 | [Architecture](IXIS_SYNTHESIS_ARCHITECTURE.md) | Sixteen duties, one lane, distinct gates, reconstruction §7 and ownership |
-| [Source inventory](IXIS_SOURCE_INVENTORY.md) | Twelve witness rows, exclusion controls, gaps |
-| [People/relationships](IXIS_PERSON_RELATIONSHIP_LEDGER.md) | Typed state, knowledge, directed-edge, persona, expression and qualification schemas; zero findings |
-| [Strip form and performance](IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md) | Strip/page form, depicted-performance and idol-work schemas; zero observations |
-| [Claims/revisions](IXIS_CLAIM_REVISION_LEDGER.md) | History, question and prediction schemas; zero claims |
-| [Producer review](IXIS_BOOTSTRAP_REVIEW.md) | Transfer and receiving obligations |
+| [Source inventory](IXIS_SOURCE_INVENTORY.md) | Twelve witness rows, binding and admission events, exclusion controls, gaps |
+| [People/relationships](IXIS_PERSON_RELATIONSHIP_LEDGER.md) | Typed identity, state, knowledge, directed-edge, persona, expression and qualification records |
+| [Strip form and performance](IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md) | Page form, depicted performance, lettering, audience and idol-work records |
+| [Claims/revisions](IXIS_CLAIM_REVISION_LEDGER.md) | Claim, question, prediction and revision history |
+| [Producer review](IXIS_BOOTSTRAP_REVIEW.md) | Bootstrap transfer record (historical) |
+| [Entering freezes](checkpoints/IXIS_ENTERING_FREEZES.md) | What the principal knew and expected before each volume |
 
-Any adaptation, recording, voice drama, translation or serialization is excluded; none was checked for. Genre templates from other idol franchises, web summaries and the creator's other works are the main contamination risks and are disclosed and tested at each unit and checkpoint. No readings, dossiers, models, syntheses or simulations exist; reconstruction is NOT_READY.
+Any adaptation, recording, voice drama, translation or serialization is excluded; none was checked for. Genre templates from other idol franchises, web summaries and the creator's other works are the main contamination risks and are disclosed and tested at each unit and checkpoint. Reconstruction is NOT_READY until the closeout gate.
 
-Next work is independent foundation review and repository validation. A narrative run needs owner-defined units, verified sources and gates, and consistent OPEN fields. Publication does not authorize it.
+For every authorized reading, the [standing configuration](IXIS_SYNTHESIS_ARCHITECTURE.md#independent-strip-and-performance-reading) assigns independent specialist work, critical review and reconciliation within one transaction record.
 
-For future authorized readings, the [standing configuration](IXIS_SYNTHESIS_ARCHITECTURE.md#independent-strip-and-performance-reading) assigns independent specialist work, critical review and reconciliation within one transaction record.
-
-Resume through the method and architecture pair, source controls, the relevant ledgers and live governance. Future inspection requires verified STILL_IMAGE plus Japanese TEXT; only metadata access was used at bootstrap. Reasoning classes and execution ownership are in the architecture.
+Resume through the method and architecture pair, source controls, the relevant ledgers and live governance. Inspection requires verified STILL_IMAGE plus Japanese reading ability in each participant's own context. Reasoning classes and execution ownership are in the architecture.

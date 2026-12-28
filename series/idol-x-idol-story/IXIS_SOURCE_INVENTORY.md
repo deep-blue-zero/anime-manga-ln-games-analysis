@@ -4,10 +4,10 @@ series: idol-x-idol-story
 artifact_id: IXIS_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
-source_boundary: "Japanese volumes 01-12 metadata verified; no narrative admission or inspection"
+source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
 canonical_home: series/idol-x-idol-story/IXIS_SOURCE_INVENTORY.md
 supersedes: []
 superseded_by: []
@@ -26,18 +26,18 @@ The package metadata carries no publication dates. The image counts suggest fixe
 
 | Source alias | Lane | Unit | Witness class | Present | Admitted / inspected |
 |---|---|---|---|---|---|
-| IXIS-JP-V01-W01 | Main | V01 | Japanese tankobon EPUB | LISTED | NONE / NONE |
-| IXIS-JP-V02-W01 | Main | V02 | Japanese tankobon EPUB | LISTED | NONE / NONE |
-| IXIS-JP-V03-W01 | Main | V03 | Japanese tankobon EPUB | LISTED | NONE / NONE |
-| IXIS-JP-V04-W01 | Main | V04 | Japanese tankobon EPUB | LISTED | NONE / NONE |
-| IXIS-JP-V05-W01 | Main | V05 | Japanese tankobon EPUB | LISTED | NONE / NONE |
-| IXIS-JP-V06-W01 | Main | V06 | Japanese tankobon EPUB | LISTED | NONE / NONE |
-| IXIS-JP-V07-W01 | Main | V07 | Japanese tankobon EPUB | LISTED | NONE / NONE |
-| IXIS-JP-V08-W01 | Main | V08 | Japanese tankobon EPUB | LISTED | NONE / NONE |
-| IXIS-JP-V09-W01 | Main | V09 | Japanese tankobon EPUB | LISTED | NONE / NONE |
-| IXIS-JP-V10-W01 | Main | V10 | Japanese tankobon EPUB | LISTED | NONE / NONE |
-| IXIS-JP-V11-W01 | Main | V11 | Japanese tankobon EPUB | LISTED | NONE / NONE |
-| IXIS-JP-V12-W01 | Main | V12 | Japanese tankobon EPUB | LISTED | NONE / NONE |
+| IXIS-JP-V01-W01 | Main | V01 | Japanese tankobon EPUB | IDENTITY_BOUND | ADMITTED / NONE |
+| IXIS-JP-V02-W01 | Main | V02 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
+| IXIS-JP-V03-W01 | Main | V03 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
+| IXIS-JP-V04-W01 | Main | V04 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
+| IXIS-JP-V05-W01 | Main | V05 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
+| IXIS-JP-V06-W01 | Main | V06 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
+| IXIS-JP-V07-W01 | Main | V07 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
+| IXIS-JP-V08-W01 | Main | V08 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
+| IXIS-JP-V09-W01 | Main | V09 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
+| IXIS-JP-V10-W01 | Main | V10 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
+| IXIS-JP-V11-W01 | Main | V11 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
+| IXIS-JP-V12-W01 | Main | V12 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
 
 Volume 12 is the latest supplied volume, not a claim that the series is complete. Whether later volumes exist or are forthcoming, and whether any spin-off or anthology exists, was not checked.
 
@@ -53,14 +53,14 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 
 | ID | Present state | Acceptance duty / consequence |
 |---|---|---|
-| IXIS-SRC-01 | Twelve packages listed, content unreviewed | No narrative or completeness claim |
-| IXIS-SRC-02 | Immutable witness binding, image order and strip/chapter maps pending | Bind each alias, actual spine order and strip/chapter crosswalk |
-| IXIS-SRC-03 | Four-panel strip format is an unverified expectation | Verify panel/strip structure, full-page sequences, colour pages and spreads before any form claim |
+| IXIS-SRC-01 | Twelve packages bound; content reviewed volume by volume | No claim beyond the inspected volumes; no completeness claim |
+| IXIS-SRC-02 | Digest, spine order, facing pages and image occurrences bound for all twelve; chapter maps made at each volume's inspection | Chapter crosswalk recorded in each reading |
+| IXIS-SRC-03 | Probe pages show continuous-page layout; whole-volume format settled at the V01 checkpoint | Verify panel/strip structure, full-page sequences, colour pages and spreads before any form claim |
 | IXIS-SRC-04 | Volume 02 reports 217 images against 203 elsewhere | Identify the extra images at binding; record any edition variant before comparing volumes |
 | IXIS-SRC-05 | Apparatus unclassified | Separate covers, colour inserts, character or unit profiles, afterwords, bonus strips, guest pages and previews, with spoiler horizons |
 | IXIS-SRC-06 | Adaptations, recordings, translations and other idol works excluded | New witness and comparison scope required; contamination check at every checkpoint |
-| IXIS-SRC-07 | Image and Japanese inspection capability unprobed | Verify adequate STILL_IMAGE page, lettering and lyric inspection |
-| IXIS-SRC-08 | No owner run; lock CLOSED | NONE_AWAITING_RUN_AUTHORIZATION |
+| IXIS-SRC-07 | Principal and foundation reviewer each read lettering and furigana on the probe pages; every later participant is probed by its own page transcriptions | Verify adequate STILL_IMAGE page, lettering and lyric inspection |
+| IXIS-SRC-08 | Owner run IXIS-RUN-20261228-V01-V12 active | Scope V01–V12 only |
 
 ## Update and history
 
@@ -72,4 +72,8 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 |---|---|---|---|
 | IXIS-SRC-E01 | 2026-12-11 | UNRECORDED → METADATA_VERIFIED_CONTENT_UNREVIEWED | 2026-12-10 import record, Calibre import manifest, propagation manifest and live folder listings |
 
-No source lock, page map or reading exists.
+| IXIS-SRC-E02 | 2026-12-28 | V01–V12 LISTED → IDENTITY_BOUND | Principal bound each EPUB to a private SHA-256 and archive check; right-to-left progression; ordered spine equals image occurrences (203 per volume, 217 for V02; 2,450 total); all pages 1350×1920; facing-page properties read from the package. Package modified dates are not publication dates |
+| IXIS-SRC-E03 | 2026-12-28 | STILL_IMAGE + Japanese TEXT route verified for principal and foundation reviewer | Probe pages V01 i0001–i0003 and i0010–i0011, read independently in separate contexts |
+| IXIS-SRC-E04 | 2026-12-28 | V01 IDENTITY_BOUND → ADMITTED | Owner run IXIS-RUN-20261228-V01-V12; independent foundation review completed; lock OPEN |
+
+Private digests, renders and paths remain in the evidence plane.
