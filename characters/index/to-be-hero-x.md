@@ -27,10 +27,14 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - `a-hu-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
   - `a-hu-e24-direct-av-review`: ANIME EPISODE TBHX-S01E24; continuity `to-be-hero-x-animated-series`
   - `a-hu-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
+  - `a-hu-uncited-analysis-review`: ANIME EPISODE TBHX-S01E23, TBHX-S01E24; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`14-ahu-local-heroism-belief-myth-and-misrecognition` — 14 AHU LOCAL HEROISM BELIEF MYTH AND MISRECOGNITION](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md)
+  - [`tbhx-e23-deep-reading-s3` — E23 deep reading section 3: A-Hu (with sections 11-13 and 26)](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E23_DEEP_READING.md#3-a-hu--a-dog-named-tiger-a-clown-who-hates-applause)
   - [`tbhx-e23-direct-av-review-u` — E23 direct Mandarin WEB review, U3–U4, U29–U36](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#6-what-a-hu-can-say)
+  - [`tbhx-e24-deep-reading-s5` — E24 deep reading section 5: A-Hu and the anti-X imagination (with sections 10, 11 and 25)](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E24_DEEP_READING.md#5-a-hu-and-the-anti-x-imagination)
   - [`tbhx-e24-direct-av-review-z` — E24 direct Mandarin WEB review, Z7–Z8, Z17, Z32, Z63](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#7-who-gets-to-leave-on-time)
+  - [`tbhx-spec16-s28` — Specialist 16 section 28: X and A-Hu (with sections 11, 15 and 17)](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md#28-x-and-a-hu-adversarial-trust-as-interpersonal-constitutional-prototype)
 
 <a id="big-johnny"></a>
 
@@ -254,11 +258,23 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - `original-nice-e21-e22-direct-av-review`: ANIME EPISODE TBHX-S01E21, TBHX-S01E22; continuity `to-be-hero-x-animated-series`
   - `original-nice-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
   - `original-nice-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
+  - `original-nice-uncited-analysis-review`: ANIME EPISODE TBHX-S01E01, TBHX-S01E19, TBHX-S01E20, TBHX-S01E21, TBHX-S01E22, TBHX-S01E23, TBHX-S01E24; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`06-lin-ling-nice-moon-and-the-replacement-hero` — 06 LIN LING NICE MOON AND THE REPLACEMENT HERO](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md)
+  - [`tbhx-claim-revision-and-confidence-ledger-s79` — Claim ledger 7.9, P2-CR-CH10](../../series/to-be-hero-x/02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#79-mature-character-and-relationship-trajectory-claims)
+  - [`tbhx-e01-e04-av-review` — E01 rooftop gesture and step, LL1](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll1--a-gesture-and-an-advertisement-e01)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R10, R11, R12, R13, R21, R26](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
+  - [`tbhx-e19-nice-identity-chronology-revision-s4` — Scoped adjudication: the E19 assailant is Original Nice](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_E19_NICE_IDENTITY_CHRONOLOGY_REVISION.md#4-claim-transition)
+  - [`tbhx-e20-deep-reading-s4` — E20 deep reading section 4, perfection and Shang De's Fear claim](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E20_DEEP_READING.md#4-original-nices-perfection-was-manufactured-through-fear)
+  - [`tbhx-e21-deep-reading-s5` — E21 deep reading section 5, authentic desire under manufactured perfection](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E21_DEEP_READING.md#5-original-nice--authentic-desire-under-manufactured-perfection)
   - [`tbhx-e21-e22-direct-av-review` — E21-E22 direct Mandarin WEB review, S8–S11, S21–S27, S49–S50](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#6-what-comes-back)
+  - [`tbhx-e22-deep-reading-s7` — E22 deep reading section 7, hero, weapon and perfect image](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E22_DEEP_READING.md#7-the-battle-inside-nice-hero-weapon-perfect-image)
+  - [`tbhx-e23-deep-reading-s9` — E23 deep reading section 9, corporate enforcement and the no-fatalities limit](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E23_DEEP_READING.md#9-original-nice--from-hero-image-to-corporate-enforcement-instrument)
   - [`tbhx-e23-direct-av-review-u` — E23 direct Mandarin WEB review, U33b, U36b–U39](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#6-what-a-hu-can-say)
+  - [`tbhx-spec02-s36` — Synthesis 02 section 36, the claim to have manufactured perfection](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/02_TRUST_FEAR_POWER_AND_SOCIAL_ONTOLOGY.md#36-original-nice-and-the-claim-to-have-manufactured-perfection)
+  - [`tbhx-spec03-s28` — Synthesis 03 section 28, protection sincere and causally harmful](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/03_HEROISM_POWER_LEGITIMACY_DIGNITY_AND_COERCION.md#28-nice-and-smile-protection-can-be-sincere-and-causally-harmful)
+  - [`tbhx-spec13-s31` — 13 section 31, Smile's death as Original Nice's later Fear template](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#31-smiles-death-as-original-nices-later-fear-template)
+  - [`tbhx-spec17-s23` — Synthesis 17 section 23, Original Nice's register](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md#23-lin-ling-and-original-nice-two-opposite-failures-of-the-equation)
 
 <a id="queen"></a>
 
@@ -376,11 +392,26 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - `x-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
   - `x-e24-direct-av-review`: ANIME EPISODE TBHX-S01E24; continuity `to-be-hero-x-animated-series`
   - `x-reviewed-corpus`: ANIME EPISODE: Dedicated subject-specific analysis in a canonical Phase-3 character synthesis over the first-season S01E11–E24 scope declared by the artifact, with the E09/E24 coin-donor audit within its still-frame and text limits. Earlier holders of the X rank, the office itself and Zero are not covered by this row.; continuity `to-be-hero-x-animated-series`
+  - `x-uncited-analysis-review`: ANIME EPISODE TBHX-S01E09, TBHX-S01E11, TBHX-S01E20, TBHX-S01E21, TBHX-S01E22, TBHX-S01E23, TBHX-S01E24; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`15-x-zero-godhood-fate-and-the-limit-of-public-will` — 15 X ZERO GODHOOD FATE AND THE LIMIT OF PUBLIC WILL](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/15_X_ZERO_GODHOOD_FATE_AND_THE_LIMIT_OF_PUBLIC_WILL.md)
+  - [`tbhx-e09-e24-coin-donor-paired-source-audit-s7` — Adjudication: the E09 night-time coin donor is X in civilian presentation](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E09-E24_COIN_DONOR_PAIRED_SOURCE_AUDIT.md#7-adjudication)
+  - [`tbhx-e20-credits-epilogue-ledger-s12` — E20 credits: civilian and public presentations of X](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_E20_CREDITS_EPILOGUE_LEDGER.md#12-crd-e20-11--x-has-civilian-and-hero-presentations-the-credits-show-a-state-transition)
+  - [`tbhx-e21-deep-reading-s7` — E21 reading: X wants to clock out; separation of person and role](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E21_DEEP_READING.md#7-x--the-god-risk-who-wants-to-clock-out)
   - [`tbhx-e21-e22-direct-av-review` — E21-E22 direct Mandarin WEB review, S12–S14, S49–S51](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#6-what-comes-back)
+  - [`tbhx-e22-deep-reading-s19` — E22 reading: X intervenes against Liang without returning the injury (sections 19-23)](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E22_DEEP_READING.md#19-x-arrives-power-that-refuses-reciprocity)
+  - [`tbhx-e22-video-evidence-audit-s1` — E22 motion audit: rescue of Nice and handling of Liang as an image](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md#1-clip-01--x-saves-original-nice-and-defeats-liang-long--dragon-boy)
+  - [`tbhx-e23-deep-reading-s10` — E23 reading: X helps A-Hu without taking the hero-image](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E23_DEEP_READING.md#10-xs-anonymous-intervention--the-clown-recognizes-real-magic)
   - [`tbhx-e23-direct-av-review-u` — E23 direct Mandarin WEB review, U22](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#6-what-a-hu-can-say)
+  - [`tbhx-e24-deep-reading-s23` — E24 reading: Zero risk, X autonomy and the founding lie (sections 23-25)](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E24_DEEP_READING.md#23-x-does-not-deny-the-zero-risk)
   - [`tbhx-e24-direct-av-review-z` — E24 direct Mandarin WEB review, Z6, Z17, Z56, Z63–Z64](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#7-who-gets-to-leave-on-time)
+  - [`tbhx-e24-video-evidence-audit-s3` — E24 motion audit: the shared history-space and X ethics result](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_E24_VIDEO_EVIDENCE_AUDIT.md#3-clip-03--zero-history-shared-world-state)
+  - [`tbhx-spec09-s32` — Queen and X: two responses to concentrated power](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md#32-queen-and-x-two-responses-to-socially-concentrated-power)
+  - [`tbhx-spec13-s25` — X against reciprocal harm and as witness after Smile (sections 25-26)](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#25-x-interrupts-the-account-rather-than-balancing-it)
+  - [`tbhx-spec14-s38` — X and A-Hu: adversarial trust](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md#38-x-and-a-hu-adversarial-trust-not-friendship)
+  - [`tbhx-spec16-s28` — Cross-arc relationship: X and A-Hu](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md#28-x-and-a-hu-adversarial-trust-as-interpersonal-constitutional-prototype)
+  - [`tbhx-spec17-s34` — Mandarin register: X and Zero, bounded work and total role](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md#34-x-and-zero-bounded-work-versus-total-role)
+  - [`tbhx-x-representational-sovereignty-ledger-s4` — X representational and role sovereignty ledger (E20-E24)](../../series/to-be-hero-x/02%20V2%20Longitudinal%20Ledgers/TBHX_X_REPRESENTATIONAL_SOVEREIGNTY_LEDGER.md#4-role-sovereignty-and-power-sovereignty) — **active provisional authority**
 
 <a id="xiao-yueqing-moon"></a>
 
@@ -426,11 +457,15 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Analytical coverage:
   - `xinya-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
   - `xinya-reviewed-corpus`: ANIME EPISODE: Subject-specific sections of the A-Hu and Xinya monograph over S01E23-E24. Not a dedicated monograph of her alone.; continuity `to-be-hero-x-animated-series`
+  - `xinya-uncited-analysis-review`: ANIME EPISODE TBHX-S01E23, TBHX-S01E24; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`14-shared-risk` — Specialist 14 §17: shared risk and Xinya's fiction](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md#17-shared-risk-makes-xinyas-fiction-comparatively-accountable)
   - [`14-xinya-is-a-fallible-co-author` — Specialist 14 §8: Xinya as a fallible co-author](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md#8-xinya-is-a-fallible-co-author-not-a-pure-liberator)
   - [`14-xinya-receives-a-hu-as-family` — Specialist 14 §7: Xinya receives A-Hu as family](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md#7-xinya-receives-a-hu-as-family-before-usefulness)
+  - [`tbhx-e23-deep-reading-s4` — E23 deep reading section 4: Xinya (with sections 5 and 26)](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E23_DEEP_READING.md#4-xinya--family-before-usefulness)
   - [`tbhx-e23-direct-av-review-u` — E23 direct Mandarin WEB review, U4–U7, U31, U36](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#6-what-a-hu-can-say)
+  - [`tbhx-spec16-s17` — Specialist 16 section 17: mentors who open a future (with sections 11 and 15)](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md#17-smile-shang-chao-and-xinya-mentors-who-open-a-future)
+  - [`tbhx-spec17-s33` — Specialist 17 section 33: A-Hu and Xinya address and speech](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md#33-a-hu-and-xinya-from-clown-role-to-relational-telos)
 
 <a id="yang-cheng-e-soul"></a>
 
