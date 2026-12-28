@@ -4,10 +4,10 @@ series: the-rose-of-versailles
 artifact_id: ROV_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: ROV-G1
-version: "1.2"
+version: "1.3"
 status: canonical
-authority_scope: "INITIAL historical shōjo-manga method for one source lane; no narrative findings"
-source_boundary: "Reviewed against accepted Japanese volume 01; the entrypoint records the reading high-water"
+authority_scope: "Historical shōjo-manga method for one source lane; no narrative findings"
+source_boundary: "Reviewed against accepted Japanese volumes 01-03; the entrypoint records the reading high-water"
 canonical_home: series/the-rose-of-versailles/ROV_ANALYTICAL_METHOD.md
 supersedes: []
 superseded_by: []
@@ -19,7 +19,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## Read the supplied edition
 
-The source is the Japanese edition of ベルサイユのばら volumes 1–9 supplied as EPUBs, creator metadata 池田理代子, publisher metadata フェアベル. [The source inventory](ROV_SOURCE_INVENTORY.md) separates what is listed from what has been inspected. The nine packages fall into two packaging groups, so edition identity and volume-break continuity are checked as witness questions before volume 03 and volume 09 are admitted.
+The source is the Japanese edition of ベルサイユのばら volumes 1–9 supplied as EPUBs, creator metadata 池田理代子, publisher metadata フェアベル. [The source inventory](ROV_SOURCE_INVENTORY.md) separates what is listed from what has been inspected. The nine packages fall into two packaging groups, so edition identity is checked as a witness question before volume 03 and volume 09 are admitted, and volume-break continuity on the pages after the entering freeze of each.
 
 This method analyzes the supplied volumes. A television anime, live-action and animated films and stage productions of the work exist; that is outside knowledge, and none is supplied. The method does not import any adaptation, its added, cut or reordered events, its people, lines, costumes, music, voice acting or staging, nor a translation, magazine serialization, another edition, a separately published side-story or episode collection, an outside synopsis, a review, a wiki, an interview or the work's reception. The adaptations are widely known and widely understood to differ from the manga, so an analyst who knows any of them discloses that exposure before each unit and tests the reading against it as a contamination risk, not as evidence. The English title is a routing label; it is not a supplied translation and cannot establish Japanese wording or meaning.
 
@@ -31,7 +31,7 @@ The [architecture](ROV_SYNTHESIS_ARCHITECTURE.md) defines where findings accumul
 
 The title is ベルサイユのばら. ベルサイユ is the katakana rendering of Versailles, a real place; ばら is "rose", written in hiragana. The title names a place and a flower; it does not establish who or what the rose is (a person, an epithet, a flower, an emblem, several of these or something else), whether the story stays at Versailles, or which period it covers. Those are open questions for the pages to answer.
 
-The setting was expected, from outside knowledge only, to be the French royal court before and during the Revolution, with real and fictional people together. Volume 01 confirms a French court setting from 1770, dated historical narration, and a gender role assigned to Oscar by her father. It shows no revolution, so that part stays an expectation. The [first-volume review](audits/ROV_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261228.md) records what follows for the homes. Never treat the title's associations, an adaptation's emphasis or general knowledge of the period as a fact of this work.
+The setting was expected, from outside knowledge only, to be the French royal court before and during the Revolution, with real and fictional people together. Volume 01 confirms a French court setting from 1770, dated historical narration, and a gender role assigned to Oscar by her father. No revolution is shown to V03/i0208, though the narration names one ahead of the story (V02/i0059, V03/i0167), so that part stays an expectation. The [first-volume review](audits/ROV_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261228.md) records what follows for the homes. Never treat the title's associations, an adaptation's emphasis or general knowledge of the period as a fact of this work.
 
 ## Historical-context boundary
 
@@ -118,6 +118,8 @@ Apply the [standing source-reading configuration](ROV_SYNTHESIS_ARCHITECTURE.md#
 A future `readings/ROV_VNN_DEEP_READING.md` carries `artifact_type: deep_reading` only under an authorized run. It contains witness/admission/coverage, exposure and entering state, the current-unit story synopsis, governing and rival theses, connected causal prose for consequential sequences, named character and directed relationship changes, knowledge, rank, title and office, whereabouts and vital-status changes, presentation records, chronology and historical-narration records, depicted-history, account and action records with their channels, framing records with rival readings, open questions and their state, ordinary life and Japanese expression, page form and rendering register, counterreadings, claim and forecast changes, an exact ledger-update manifest and exit uncertainty.
 
 Update source, person/relationship, history/framing/page-form and claim records and the current state together with acceptance. A justified "no material change" stays in the reading manifest rather than filler rows.
+
+Before acceptance the principal makes four closing checks on the finished text and rows, and the transaction records them. Each statement about a turned leaf or a facing page is held against the image numbers. Each sentence that refers to an earlier volume is held against the accepted reading of that volume. The falsifier of every live claim of an earlier volume is read against the new pages, and a claim without a falsifier is given one. Each older pattern row is continued with the new occurrences and counter-instances, or named as not continued.
 
 Write and review under the whole of the handoff contract's §15: English exposition, a parenthetical English translation directly after each Japanese quotation, impersonal third-person analysis, named subjects and recorded name evidence. Apply its §15.6 bounded editorial check across the opening, substantive middle, exit synthesis and each major relationship. Repair genericization, ambiguity and wrong attribution with evidence. Passing repository checks is not semantic acceptance.
 

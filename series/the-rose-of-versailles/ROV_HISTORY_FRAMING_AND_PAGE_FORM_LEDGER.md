@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_HISTORY_FRAMING_AND_PAGE_FORM_LEDGER
 artifact_type: historical_context_and_visual_form_ledger
 generation: ROV-G1
-version: "1.5"
+version: "1.6"
 status: canonical
 authority_scope: "Depicted-history, outside-context, chronology, narration, account, action, framing, disclosure, page-form, monologue, rendering, lettering and pattern schemas, controls, corrections, history and rose tables through volumes 01-03; the records are in ledgers/"
 source_boundary: "Japanese volumes 01-03 accepted; nothing later admitted"
@@ -20,7 +20,7 @@ do_not_use_as_current_authority: false
 
 | Control | Current state | Limit |
 |---|---|---|
-| Setting named by the pages | French royal court from 1770, with Vienna and Paris | No revolution has been shown or named at the volume 01 boundary; dates and names stand as the work presents them |
+| Setting named by the pages | French royal court from 1770, with Vienna and Paris | No revolution is shown to V03/i0208; the narration names the French Revolution ahead of the story (V02/i0059, V03/i0167); dates and names stand as the work presents them |
 | Referent of ばら established | OPEN after volume 03; ばら names no person in volume 03, and V02/i0097, quoted flattery, remains the one place that says it of a person, Antoinette | Open question ROV-Q-0001; the title and adaptations are not evidence |
 | Depicted-history records | 35 | What the pages name or show, by channel |
 | Outside-context notes | 4 | No outside historical knowledge supports a claim |
@@ -29,7 +29,7 @@ do_not_use_as_current_authority: false
 | Action records | 20 | What the page shows, and what it reports |
 | Framing records | 27 | No single work-level stance is claimed |
 | Disclosure and prolepsis records | 25 | Narrated anticipation earns the analyst no credit |
-| Page layout, reading order and colour verified | Volume 01: right to left, facing pages; colour only on i0001–i0004 and i0195 | Edition-specific; volumes 03–08 are checked at admission |
+| Page layout, reading order and colour verified | Volumes 01–03: right to left, facing pages, even images on the right; colour on V01/i0001–i0004 and i0195, V02/i0001–i0005 and i0192, V03/i0001–i0003 | Edition-specific; volumes 04–09 are checked at admission |
 | Inspected form, monologue and rendering instances | 46 | Selected instances, not a census |
 | Motif or imagery patterns, including roses | 17 | Counter-instances recorded with each |
 | Historical accuracy | OUT_OF_SCOPE | No accuracy finding is ever made |
@@ -116,7 +116,7 @@ Append consequential records within the accepted volume transaction. Correct or 
 
 | Administrative ID | Initial condition | State | Closure/limit |
 |---|---|---|---|
-| ROV-HA-001 | No pages, panels, lettering, script or ruby inspected | NOT_INSPECTED at the start; 2026-12-28: V01 INSPECTED, all 198 images; V02 INSPECTED, all 194 images; V03 INSPECTED, all 211 images, i0209 last; V04–V09 NOT_INSPECTED | Actual mapped STILL_IMAGE inspection |
+| ROV-HA-001 | No pages, panels, lettering, script or ruby inspected | NOT_INSPECTED at the start; 2026-12-28: V01 INSPECTED, all 198 images; V02 INSPECTED, all 194 images; V03 INSPECTED, all 211 images, i0209 last, after the exit freeze; V04–V09 NOT_INSPECTED | Actual mapped STILL_IMAGE inspection |
 | ROV-HA-002 | Setting, historical narration, account structure and depicted action unverified | NOT_ASSESSED at the start; 2026-12-28: ASSESSED for V01. Chronology confirmed with an order basis; historical narration and account revised; action limited to armed force, crowds under control, beatings, arrests and deaths | First-volume review confirms, revises or simplifies the chronology, historical-narration, account and action schemas |
 | ROV-HA-003 | Referent of ばら unknown | OPEN_QUESTION; 2026-12-28: still open after V03 (ROV-Q-0001) | Established from inspected pages only, or recorded UNRESOLVED_AT_BOUNDARY |
 | ROV-HA-004 | Layout, facing pages and colour of both packaging groups unverified | NOT_ASSESSED at the start; 2026-12-28: V01 VERIFIED, right to left, facing pages, colour on i0001–i0004 and i0195; V02 VERIFIED, right to left, facing pages, colour on i0001–i0005 and i0192; V03, first volume of the second group, VERIFIED, right to left, even images on the right (i0042–i0043, i0142–i0143; title spread), colour on i0001–i0003; V04–V09 NOT_ASSESSED | Verify before any spread, page-turn or colour claim, separately for each group |
@@ -143,6 +143,7 @@ Append consequential records within the accepted volume transaction. Correct or 
 | ROV-HC-016 | ROV-A-0002, ROV-A-0035 | 2026-12-28 | Continued with V03: ROV-A-0002 Agreement or conflict; ROV-A-0035 Agreement or conflict | ROV-A-0002: i0087; i0153–i0154; ROV-A-0035: i0083–i0087 | ROV-C0064 |
 | ROV-HC-017 | ROV-FP-0001 | 2026-12-28 | Occurrences lacked i0010, i0013 and i0074 and counted i0037 and i0043 as hers; now the 22 pages of the rose tally | Page notes V01 and rose tally | None |
 | ROV-HC-018 | ROV-HA-001, ROV-HA-003, ROV-HA-004 | 2026-12-28 | States stood at V01; now dated through V03 | Transactions and volume maps of V02 and V03 | None |
+| ROV-HC-019 | ROV-FP-0003, ROV-FP-0004 | 2026-12-28 | Continued with V03-checkpoint: ROV-FP-0003 Occurrences, Scope, Counter-instances; ROV-FP-0004 Occurrences, Scope | ROV-FP-0003: V03/i0079, i0094, i0111–i0112 and i0145–i0146: the pattern had been continued only where Antoinette is concerned; for V02 the knowledge and disclosure rows were searched and no further case was found; as in Occurrences; V02/i0061–i0063, i0145–i0146; V03/i0076, i0103–i0104 and i0130: the column stopped at volume 01; ROV-FP-0004: V02/i0088–i0089 and V03/i0057–i0060, i0096–i0097, i0158–i0161 and i0191–i0193: the same device stood in action, account and framing rows and not in this pattern row; as in Occurrences | ROV-C0060 |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -152,3 +153,4 @@ Append consequential records within the accepted volume transaction. Correct or 
 | ROV-HH-004 | 2026-12-28 | V02 records | Records appended through volumes 01–02; totals in the control table |
 | ROV-HH-005 | 2026-12-28 | Division by volume | Rows of volumes 01–02 moved unchanged into `ledgers/`, one file per volume; IDs, wording and horizons as before. Schemas, controls, corrections, history and current state stay here |
 | ROV-HH-006 | 2026-12-28 | V03 records | Records appended through volumes 01–03; totals in the control table |
+| ROV-HH-007 | 2026-12-28 | Semantic checkpoint after V03 | Cells corrected as the checkpoint lists |
