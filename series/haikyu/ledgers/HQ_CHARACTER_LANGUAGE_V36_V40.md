@@ -125,3 +125,124 @@ Text of the current view at the end of V35 (checkpoint 07), replaced there under
 - HQ-CA-001: established for V01 to V35 only
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 37
+
+Arguments are in the [volume reading](../readings/HQ_COL_V37_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V37 unless marked V01 to V36.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-192 | 臼利満 | うすり みちる, i0104 | Usuri Michiru | i0103 | Mujinazaka, second-year, setter, number 9 |
+| HQ-SUB-193 | 雲南恵介 | うんなん けいすけ, i0159 | Unnan Keisuke | i0115 | Mujinazaka, third-year, middle blocker, number 4 |
+| HQ-SUB-194 | 猯 | まみ, i0115 | Mami | i0115 | Mujinazaka, third-year, middle blocker, number 2 |
+| HQ-SUB-195 | 蝦夷田 | えぞた, i0115 | Ezota | i0102 | Mujinazaka, third-year, wing spiker, number 7 |
+| HQ-SUB-196 | 本渡, called 昴 | ほんど, i0114; すばる, i0164 | Hondo Subaru | i0102 | Mujinazaka, second-year, wing spiker, number 10 |
+| HQ-SUB-197 | 尾新 | びしん, i0115 | Bishin | i0115 | Mujinazaka, second-year, libero, number 13 |
+| HQ-SUB-198 | 雀田かおり | すずめだ かおり, i0112 | Suzumeda Kaori | i0112 | Manager of Fukurōdani |
+
+**Name records.** HQ-SUB-074, until now known by name only (V11 i0156), is 桐生八, きりゅう わかつ (Kiryū Wakatsu), i0077, third-year, captain (i0114), 188 cm, of Mujinazaka in Ōita. HQ-SUB-068 赤葦京治, あかあし けいじ (Akaashi Keiji), with his middle school, i0171. Not named: Kiryū's team-mate of middle school with number 2 (i0133, i0138); two boys and an old man at a door (i0060).
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0494 | Kenma | At match point he is worn out and does not want it to end; loses the last ball, finds the match interesting, and thanks Kuroo; in the stand he explains Usuri's plan, i0025, i0037–i0043, i0178–i0179 | Wants to go to bed, i0073–i0074; finds a stranger's way of hitting a bit interesting, i0130 | REVEALED: a judgement on a whole match | 3; 4.1; 4.2; 4.9; 9 |
+| HQ-CS-0495 | Kuroo | Loses his composure at the thanks, and bows with a drop at his chin; from the stand he names what he sees, i0046–i0048, i0060, i0155, i0160–i0163 | What the end of school means to him he does not say | CONTEXT: a defeat, and the end of a team | 4.3; 4.8 |
+| HQ-CS-0496 | Kai, Yaku | The one is glad to have had these three years with the other two; the other forbids him to say so, with his hands before his face, i0063–i0064 | None | REVEALED | 4.3 |
+| HQ-CS-0497 | Teshiro, Lev | The one wants to be on the court properly and to play like that; the other weeps, i0049, i0053 | None | REVEALED | 4.3 |
+| HQ-CS-0498 | Nekomata, Ukai Ikkei | The one thanks his team and puts the faults off; the other stretches a hand toward the screen, i0055–i0059 | That the grandson stands in for him is inferred from the order of the panels | CONTEXT | 4.3 |
+| HQ-CS-0499 | Hinata | Wins the point before the last with an open ball after a clean pass; does not know that it is over; asks Kenma for next year, and takes up Hoshiumi's proposal, i0019–i0022, i0039, i0061, i0090–i0092 | In the last touch he has no part, i0037 | ACTION | 4.1–4.3; 4.5; 9 |
+| HQ-CS-0500 | Kageyama | Scores with the second ball; asks Kenma for another match before Hinata can; explains Bokuto's choice and Akaashi's low set as if from experience, i0018, i0061, i0150, i0181 | None | CONTEXT | 4.1; 4.3; 4.8; 4.9 |
+| HQ-CS-0501 | Daishō | Scorn that may serve as comfort, and an answer to his own question: one does not play because one can win, i0097–i0099 | He is angry at himself for it | REVEALED | 4.5 |
+| HQ-CS-0502 | Bokuto | Speaks to everyone without weighing it, agrees after a failed choice, is shut in, finds two ways out, and will become “simply an ace”, i0072, i0076, i0120, i0157–i0163, i0183–i0187 | A word after a point; whether it lasts is open | REVEALED: a debt and a farewell | 3; 4.4; 4.6; 4.8; 4.9 |
+| HQ-CS-0503 | Akaashi | Chooses against the expected twice and loses both points; calls the second a great crime and says aloud that he hurried, i0116–i0120, i0165–i0167, i0178 | A high and wide set of his gives Bokuto the point at i0183 | REVEALED: his way to the school and to Bokuto, i0169–i0176 | 3; 4.6; 4.8; 4.9 |
+| HQ-CS-0504 | Kiryū | Hits bad balls, broods over what others say, and envies two who come only to play; once he wished, in boxes, that his friends would not apologize, i0102–i0104, i0130–i0145, i0153 | In play nobody is shown to notice it | FIRST ENTRY | 3; 4.5; 4.7; 4.8 |
+| HQ-CS-0505 | Usuri | Cheerful, sure of his captain; aims at the other setter, foresees the second ball, and wishes that the sets may go to pieces, i0104, i0166–i0167, i0179–i0180 | “…ah” after Bokuto's straight, i0184 | FIRST ENTRY | 3; 4.9 |
+| HQ-CS-0506 | Hoshiumi | Finds Hinata's last two matches splendid, and wants to settle which of them is the present “little giant”, i0085, i0089 | None | CONTEXT | 4.4; 4.5 |
+
+### Directed ties
+
+| ID | From → to (updates nnnn) | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0505 | Kenma → Kuroo (updates 0494) | Thanks for having taught him volleyball, before the team | i0043, i0047 | 4.2; 4.3; 5 |
+| HQ-REL-0506 | Kuroo → Kenma (updates 0495) | Cannot bear the thanks and gives none back; in the stand he speaks for both of what they see | i0047–i0048, i0160–i0163 | 4.3; 4.8; 5 |
+| HQ-REL-0507 | Kenma ↔ Hinata, Kageyama (updates 0492, 0493, 0479) | “Let's play again”, “next year”, and a yes with a smile | i0061–i0062 | 4.3 |
+| HQ-REL-0508 | Kai ↔ Yaku, Kuroo (updates 0313) | Glad of three years together; an angry “don't you dare”; arm in arm | i0063–i0064 | 4.3 |
+| HQ-REL-0509 | Kuroo ↔ Tsukishima (updates 0496); ↔ Sawamura (updates 0384) | Runs after the one for a handshake; embraces the other | i0051–i0053 | 4.3 |
+| HQ-REL-0510 | Nekomata ↔ Ukai Ikkei (updates 0460), Ukai Keishin | A handshake with the grandson, and two old faces across two panels | i0055–i0057 | 4.3 |
+| HQ-REL-0511 | Saeko ↔ Akane | Whatever one says would be tactless; a beer against an orange juice | i0093–i0095 | 4.5 |
+| HQ-REL-0512 | Daishō ↔ Kuroo (compare 0306) | “Our side” of the losers; found an amusing fellow, with feeling | i0097–i0100 | 4.5 |
+| HQ-REL-0513 | Yamaka Mika → Daishō (updates 0407) | Knows his other way of talking and does not mind it | i0100, i0188–i0189 | 4.5 |
+| HQ-REL-0514 | Hoshiumi ↔ Hinata (updates 0389) | An opponent of equal title, whom each looks forward to | i0085, i0089–i0092 | 4.4; 4.5 |
+| HQ-REL-0515 | Bokuto → Akaashi (updates 0458) | Unmeasured praise once; agreement after a mistake; silence after the second | i0120, i0171, i0178 | 4.6; 4.9; 5 |
+| HQ-REL-0516 | Akaashi → Bokuto (updates 0458) | A “star”; somebody who makes one answer seriousness with seriousness; not told him | i0170–i0176 | 4.9; 5 |
+| HQ-REL-0517 | Bokuto → Fukurōdani's others (updates 0383) | An ace thanks to them, who will soon take leave and do without | i0187 | 4.9 |
+| HQ-REL-0518 | Bokuto ↔ Kiryū | The one looks forward to him; to the other his chatter is a riddle, and his lightness something to envy and to beat | i0076–i0077, i0102–i0103, i0153 | 4.4; 4.5; 4.8 |
+| HQ-REL-0519 | Kiryū ↔ his team-mates of middle school | “Thanks to Wakatchan”, “we leaned on you too much”; “please don't apologize” stands in boxes | i0132–i0139 | 3; 4.7 |
+| HQ-REL-0520 | Usuri ↔ Kiryū | Loud trust, against which a worry is denied | i0103–i0104 | 4.5 |
+| HQ-REL-0521 | Usuri → Akaashi | A type that relies on making no mistakes, to be crushed with Bokuto | i0179–i0180 | 3; 4.9 |
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0434 | 終わらないでほしい (“I don't want it to end”), 面白かった (“that was interesting”) | Kenma at match point and after it (compare 0422, 0423) | i0025, i0043 | 3; 4.1; 4.2; 9 |
+| HQ-L-0435 | 必死 (“desperate”) | Hinata's word of V04, now Kenma's, of the game in general | V04 i0187; i0042 | 4.2 |
+| HQ-L-0436 | ありがとう (“thank you”) | Kenma to Kuroo, Nekomata to his team, the team in the formal shape to him | i0043, i0047, i0059–i0060 | 3; 4.2; 4.3 |
+| HQ-L-0437 | お陰, おかげ (“thanks to”) | Of Kiryū by his team, of the team by Bokuto; a common word, and no page refers to another | i0132, i0187 | 6 |
+| HQ-L-0438 | ただ, ただの (“just, simply”) | “Just, inside a square of 9 by 18 metres”; “just to play volleyball”; “simply an ace” | i0042, i0153, i0187 | 4.8; 4.9; 6 |
+| HQ-L-0439 | あやまる (“apologize”), ごめん (“sorry”) | Three times to Kiryū, who begs in boxes that it be left off | i0138–i0139 | 4.7 |
+| HQ-L-0440 | 大罪 (“great crime”), 奪う (“to rob”) | Akaashi of a point lost by his own attack | i0178 | 3; 4.9 |
+| HQ-L-0441 | 誘いのサーブ (“luring serve”), 仕向ける (“to steer”), 折る (“to break”) | Kenma and Kuroo of what Mujinazaka do to two players | i0163, i0179 | 4.8; 4.9 |
+| HQ-L-0442 | 1本の指に入る (“be among the one finger”) | Bokuto's rank for himself, from “five” and “three fingers” | i0077, i0111–i0112 | 4.6 |
+| HQ-L-0443 | 敗者側 read コッチがわ (“losers' side”, read “our side”) | Daishō counts himself in | i0097 | 4.5 |
+| HQ-L-0444 | 小さな巨人 (“little giant”) | Hoshiumi: a name for one who does big things out of adversity, not for a size | i0085, i0091 | 4.4; 4.5 |
+| HQ-L-0445 | 魔王 read てき (“demon king”, read “enemy”), 勇者 read じぶん (“hero”, read “oneself”) | Kenma, supposing what Hinata thinks (compare 0408, 0412) | i0011, i0014 | 4.1; 6 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0106 | Saeko, Akane, Alisa, three supporters | A shared table in a full eating-house | Winners and losers without a match between them | i0093–i0095 |
+| HQ-O-0107 | Karasuno | They eat, and some sleep sitting side by side | No celebration is drawn | i0080–i0082 |
+| HQ-O-0108 | Akaashi | Extra practice of a “tiny bit” that lasts into the night, and praise after it | What he feels and what he says differ | i0171–i0172 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0101 | Kenma (extends HQ-MC-0097) | What he feels after a lost match; thanks; analysis from the stand | A choice in which the interest prevails; a match without Hinata of his own | NOT_ASSESSED for modelling |
+| HQ-MC-0102 | Kuroo (extends HQ-MC-0098) | A farewell, and a composure lost | A word of his own on the end of school | NOT_ASSESSED for modelling |
+| HQ-MC-0103 | Akaashi | Long passages of thought against short speech; his way to the school; blame of himself | Home, lessons, plans | NOT_ASSESSED for modelling |
+| HQ-MC-0104 | Bokuto | Ordinary talk, play under pressure, a resolve with a reason | Whether the resolve holds; life outside the game | NOT_ASSESSED for modelling |
+| HQ-MC-0105 | Kiryū | A memory, thought against speech, a promise | A word to his present team | NOT_ASSESSED for modelling |
+
+### Moved out of the root view
+
+Text of the current view at the end of V36, replaced there under `HQ-TX-0037`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V36;
+- Persons, Fukurōdani: ¦ Fukurōdani, Itachiyama ¦ 067 木兎光太郎, Bokuto Kōtarō, captain, ace; 068 赤葦京治, Akaashi Keiji, setter; 069 Sarukui, Komi, Onaga, Washio, Konoha; 128 Yamiji, coach;
+- Persons, other teams: 138 星海光来, Hoshiumi Kōrai of Kamomedai;
+- Persons, others: 071, 072, 074, 084 to 086
+- Bokuto and Akaashi: Akaashi and the others ↔ Bokuto (0300, 0301, 0382, 0383, 0458) ¦
+- Bokuto and Akaashi, state: Akaashi likes to watch Bokuto at his best and does not tell him (V28 i0044), and forbids himself to wonder at his calm (V33 i0090) ¦
+- Ukai Ikkei ↔ Nekomata: Ukai Ikkei ↔ Nekomata (0460) ¦
+- Ukai Ikkei ↔ Nekomata, state: two old men, a promise of boyhood, and no official match on the national stage (V33 i0109–i0115) ¦
+- Hinata ↔ Kenma: ¦ Hinata ↔ Kenma (0310, 0424, 0459, 0467, 0478, 0492, 0493), Lev
+- Hinata ↔ Kenma, state: Hinata calls out to him that this is the match without “once more” (V33 i0146–i0147); Kenma praises his receiving and aims at it, asks him to stay interesting (V34 i0176–i0191), shuts him in and finds his end sad, aims at him on the floor and calls him a friend (V36 i0156–i0157; HQ-C-0072); Hinata is not angry (V35 i0156), and thinks a defeat would leave him cold (V36 i0149); Lev is held by him (V35 i0159); Kenma and Kageyama work each other out without a word (V35 i0115, i0168); between the captains mockery and two grave faces (V28 i0069–i0070) ¦
+- Kenma ↔ Kuroo: ¦ Kenma ↔ Kuroo (0420, 0475, 0481, 0491, 0494, 0495), the team
+- Yaku, Kuroo, Kai: ↔ Kuroo (0313); Kuroo, Kai → Lev
+- Kenma ↔ Kuroo, state: ¦ Has not gone on for Kuroo's sake alone (V30 i0092), and builds his plan on a principle of Kuroo's (V31 i0155; V34 i0180); Kuroo sees his sadness (V35 i0124), and once answered for his will before his father (V36 i0083); quarrelled with Yamamoto over 根性 (“guts”); thinks the receivers' part the harder; the team serves by his numbers (V35 i0098, i0103); shows his dislike of Tsukishima (V33 i0183); pupil bows to teacher; Akane defends Hinata (V35 i0164); Yaku and Nishinoya thank each other across the net (V33 i0165); Yaku fears him, untold (V36 i0106) ¦
+- Hoshiumi: Hoshiumi (0334, 0389; his teammate 0390)
+- Daishō and others: Daishō ↔ Yamaka Mika (0319, 0407), → Tsukishima (0476) ¦
+- Daishō and others, state: Daishō dislikes in Tsukishima the likeness to Kuroo (V34 i0024); the others: the partitions ¦
+- State, heading: **State at the end of V36** (HQ-CS;
+- State of Hinata: he scores in four ways, and roars (0481).
+- State of Nekoma: *Nekoma.* Kenma has come to find out who is better (0439), asks Hinata to stay interesting (0442), hinders him by plan, is sad once, when Hinata seems to have come to an end, and tires (0460); he smiles when a means of his own works, and lying flat he says that it is fun (0480). Kuroo, a little guilty towards him (0352, 0393), was once the silent one (0482); the receivers dig (0453, 0473), Yaku in a gap of the block (0485); Lev carries out a lesson (0488), Inuoka faces his fear (0484), Teshiro says that he is not prepared (0489), Yamamoto is comforted (0493); Nekomata fears that Kenma's thread may snap (0433), and that they feel an end (0492).
+- State of others: Bokuto would have liked to play with everybody for longer (0438); Akaashi knows why he cares for him (0349, 0399).
+- Older states: 0443, 0451, 0452, 0454, 0457, 0458, 0470 to 0472, 0474, 0477 to 0479.
+- Language: ¦ Whether Kenma stands by the word; whether fear is praise ¦
+- HQ-CA-001: established for V01 to V36 only
+
+The sign ¦ stands for the border of a table cell.

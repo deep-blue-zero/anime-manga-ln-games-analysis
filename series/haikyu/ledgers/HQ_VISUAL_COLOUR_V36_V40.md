@@ -63,3 +63,51 @@ Text of the current view at the end of V35 (checkpoint 07), replaced there under
 - HQ-VA-003: established for V01 to V35;
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 37
+
+Arguments are in the [volume reading](../readings/HQ_COL_V37_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V37 unless marked V01 to V36.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0198 | i0032–i0036 | One composition twice: the ball above the hall and above the gymnasium of the summer camp, and the same five spectators in both | A point becomes a memory while it is being played | A simpler explanation is the farewell to a group of characters; no sign makes it anybody's memory | 4.2; 7 |
+| HQ-VF-0199 | i0041–i0042, i0131–i0132 | A sentence broken at the page turn: “whether we” and losing and winning; “he's probably” and “not only that”, with the memory (extends HQ-VF-0192) | The end of a sentence comes with a new matter | Serial habit | 7 |
+| HQ-VF-0200 | i0055–i0057 | A hand toward a screen, a handshake with the grandson, two old faces across two panels | Two who are apart are brought to a handshake | That the one stands in for the other is not said | 4.3 |
+| HQ-VF-0201 | i0167, i0169–i0177 | A ball is blocked; a chapter's opening of memory lies before its explanation (extends HQ-VF-0196) | The loss is read through what has been told of the loser | Serial habit | 4.8; 4.9 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0142 | i0009, i0020, i0039, i0064, i0101, i0125, i0177 | Boxes and balloons without a certain owner (HQ-D-0001) | Open; list in section 6 of the reading | 4.1–4.6; 4.9; 6 |
+| HQ-VR-0143 | i0014, i0097, i0137, i0153, i0176, i0179, i0185 | Another word as the reading beside characters: “enemy” for the demon king, “our side” for the losers, “him” and “this one” for a rival's name, “here” for the school, “cross” for inside (extends HQ-VR-0141) | Such readings occur throughout the series | 6 |
+| HQ-VR-0144 | i0072, i0098, i0150, i0160, i0163, i0179 | Dots of emphasis: “more”, “can or cannot”, “choice”, “an anti-Bokuto shift”, “steer”, “luring serve” (extends HQ-VR-0138) | Examples from this volume, not a full list | 4.4; 4.5; 4.8; 4.9 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0096 | i0132–i0139, i0169–i0176; i0030 | Dark blue gutters for the memories of Kiryū and Akaashi; a dark blue ground behind a hit in play | No code: one colour serves for the past and for the present (compare HQ-VC-0094) | 7 |
+| HQ-VC-0097 | i0117, i0178–i0179 | Black behind Akaashi's choice and his judgement of himself, and behind Kenma's reconstruction | Black also frames other matter (HQ-VC-0095) | 4.6; 4.9; 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0187 | i0007 (V03 i0190), i0083 (V28 i0061) | An earlier conversation or sentence printed again without comment (extends HQ-VX-0184) | The contrast with the present is the reader's | 4.1; 4.4 |
+| HQ-VX-0188 | i0056–i0057 | A cat and a crow before a rubbish heap under two old faces | Here the image belongs to the promise of the two coaches | 4.3 |
+| HQ-VX-0189 | i0001, i0193 | Two muddy boys on the cover, and the note on the flap | Paratext; it is no evidence for the story | 7 |
+
+No modality debt.
+
+### Moved out of the root view
+
+Text of the current view at the end of V36, replaced there under `HQ-TX-0037`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V36;
+- Gutters, numbers: 0084, 0087 to 0095; HQ-VF-0129, 0136)
+- Gutters, cases: V36 (i0014–i0015, i0073–i0083; i0009, i0174) ¦
+- Crows and cats, numbers: 0178, 0180, 0185; HQ-VF-0061, 0086)
+- Repeated picture, numbers: 0176, 0177, 0182, 0184; HQ-VF-0111, 0166, 0176, 0185)
+- Repeated picture, cases: returns without its words after Kenma's sentence, V36 i0181 ¦
+- Sentence at a page turn, numbers: 0183, 0184, 0187, 0192, 0193) ¦
+- Effect before its reason, numbers: 0175, 0177, 0186, 0196) ¦
+- Lettering without tail, numbers: 0133, 0134, 0137, 0140; HQ-VF-0104
+- HQ-VA-001: V01 to V36 inspected in full; later volumes not inspected ¦ CLOSED for V01 to V36 (`HQ-TX-0001` to `HQ-TX-0036`);
+- HQ-VA-003: established for V01 to V36;
+
+The sign ¦ stands for the border of a table cell.

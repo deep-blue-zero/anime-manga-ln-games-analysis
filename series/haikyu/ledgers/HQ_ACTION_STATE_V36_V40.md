@@ -128,3 +128,107 @@ Text of the current view at the end of V35 (checkpoint 07), replaced there under
 - HQ-AA-002: segmentation verified for V01 to V35;
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 37
+
+Arguments are in the [volume reading](../readings/HQ_COL_V37_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V37 unless marked V01 to V36.
+
+### Action movements
+
+Scores are written as on the board: Nekoma first in the first match, Mujinazaka first in the second. “Computed” marks a score that no board or caption shows and that follows from the points before and after.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0662 | i0008–i0010 | Inuoka hits between Tsukishima and Sawamura; Hinata keeps the ball up, lunging; Kageyama sends it steeply up, and Azumane hits off the block and out | 17–20 | None | 4.1 |
+| HQ-A-0663 | i0012–i0016 | Five run up; Tsukishima swings at a ball that passes behind him to Azumane; Kuroo and Inuoka touch it, Yaku saves, Kenma sets high from far back, Yamamoto hits past the block | 18–20 (computed) | None | 4.1; 9 |
+| HQ-A-0664 | i0016 | One hit of Azumane's and one of Kuroo's | 20–22 | Two of the four points are not drawn | 4.1; 8 |
+| HQ-A-0665 | i0018–i0019 | Kageyama plays the second ball over with a closed hand, Kenma the next with both hands | 20–23, 21–23 | None | 4.1 |
+| HQ-A-0666 | i0019–i0022 | Hinata passes Fukunaga's hit with both arms, gets an open ball and hits it off Lev's right hand, far behind the court | 21–24, match point | Who sets, probably Kageyama, and who calls | 4.1; 9 |
+| HQ-A-0667 | i0022–i0040 | Kageyama serves; the ball crosses the net several times, all six of Karasuno and all of Nekoma except Fukunaga touch it; Kai digs Tanaka's hit down the line; the ball slides backwards off Kenma's fingers | 21–25, the match by two sets to one (i0041) | Kai's touch at i0029 is probable | 4.2 |
+| HQ-A-0668 | i0067–i0070 | Bokuto hits down the line past three blockers | Fukurōdani beat Matsuyama Nishi-shō 25–22, 25–18 | Only the end is drawn | 4.4 |
+| HQ-A-0669 | i0116–i0120 | Usuri serves, Konoha claims and passes; Akaashi sets Onaga in the middle, with Bokuto swinging beside him; three are up with Onaga | 1–0, block of Mujinazaka | None | 4.6 |
+| HQ-A-0670 | i0121–i0125 | Usuri's second serve goes out; Kiryū passes Onaga's serve and hits through three | 1–1, 2–1 (both computed) | None | 4.6 |
+| HQ-A-0671 | i0130, i0140–i0145 | Kiryū hits again and again, once a low ball after a single step; Ezota dives for Washio's ball, Usuri sets, Kiryū hits | 3–2; 11–9 (i0141) | From 3–2 to 11–9 only the board; whether Hondo touches the ball at i0144 | 4.7; 8 |
+| HQ-A-0672 | i0146–i0150 | Bokuto, too far forward, takes Kiryū's hit on the chest; Washio scores | 11–10 | None | 4.7; 4.8 |
+| HQ-A-0673 | i0151–i0156 | Kiryū hits through the block; of his three serves at or near Bokuto two score and the third goes out | 12–10, 14–10, 14–11 | 13–10 is computed | 4.8 |
+| HQ-A-0674 | i0157–i0159 | Konoha sets Bokuto a ball with one lane down the line; Unnan's hand is in it | 16–12 | Two points before it are not drawn | 4.8 |
+| HQ-A-0675 | i0161–i0164 | Bokuto hits inside, the libero Bishin digs, and Hondo scores | 17–12 | None | 4.8 |
+| HQ-A-0676 | i0165–i0167 | Sarukui passes overhand, close to the net; Akaashi, both hands up as if to set, turns to a one-handed attack; Ezota's hands are before the ball | 18–12 | None | 4.8 |
+| HQ-A-0677 | i0180–i0183 | A short serve, a quick set that is too low, a hit off the tape; Usuri sets Unnan high, Bokuto helps in the block, Konoha digs; Akaashi sets high and wide, and Bokuto hits down the line outside Unnan's hands | 18–13 (computed) | None | 4.9 |
+| HQ-A-0678 | i0184–i0187 | Konoha digs, Sarukui sets with his forearms, Bokuto hits so steeply across that the ball falls in front of the libero | 18–14 | None | 4.9 |
+
+The calls for a ball stand in the table of section 8 of the reading (HQ-C-0048).
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0192 | i0007–i0065 | Third day, without a break after V36: the third set from 17–19 to 21–25, of whose ten points two are not drawn; then the farewell | High |
+| HQ-T-0193 | i0032–i0035 | The present ball and one in the gymnasium of the summer camp, in one composition twice; the older place is set beside the rally by the page, as nobody's memory | High for the comparison |
+| HQ-T-0194 | i0067–i0189 | The same day: the end of the other third-round matches, the meal, and the quarter-final of Fukurōdani and Mujinazaka to 18–14 in the first set; Karasuno's own quarter-final has not begun | High |
+| HQ-T-0195 | i0132–i0139 | Kiryū's second year of middle school, inside Kuroo's sentence | High that it is earlier |
+| HQ-T-0196 | i0169–i0176 | Akaashi in middle school and in his first year at Fukurōdani, with the training of the straight that Bokuto had told of (V10 i0173) | High |
+| HQ-T-0197 | i0177–i0179 | The chapter returns to the blocked ball of i0166–i0167; a meeting of Mujinazaka before the match is remembered in blue | High |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0274 | Kenma found the match interesting | Kuroo, beside whom he says it | Hinata, who is not shown listening | i0042–i0043 |
+| HQ-K-0275 | The last ball was wet with the sweat of those who had touched it | Kenma, by one word in a box; the commentators and their hearers | Karasuno, so far as shown | i0037–i0039 |
+| HQ-K-0276 | Mujinazaka had jumped with the first hitter and not waited for the set | Kuroo, in thought; Kenma | Akaashi, so far as shown | i0118, i0179 |
+| HQ-K-0277 | The first serve was made easy so that Akaashi should use the middle | Kenma as a probable conclusion, Kuroo and Yamamoto from him; that the setter is to be crushed with Bokuto, Usuri's team | Fukurōdani, so far as shown | i0178–i0180 |
+| HQ-K-0278 | The shift against Bokuto is to steer him inside | Kuroo, Kenma; Bokuto, when he hits the last ball | None named | i0160–i0163, i0185 |
+| HQ-K-0279 | Kiryū promised to call for all balls and to hit them all, and broods over what others say | His team-mate of middle school the promise; he himself the rest | Usuri, to whom he denies any worry | i0102–i0104, i0138–i0139, i0153 |
+| HQ-K-0280 | Akaashi holds the lost second ball to be a great crime against his hitters | He himself; the others hear that he hurried a little | His team | i0178 |
+| HQ-K-0281 | Akaashi came to Fukurōdani because of Bokuto, a “star” | He himself | Bokuto, so far as shown | i0170–i0176 |
+| HQ-K-0282 | Bokuto knows that he has been an ace thanks to everybody, and means to do without | Those of his team near him | Whether the stand hears it is not shown | i0187 |
+
+Changed rows: HQ-K-0263, Kenma's tiredness, ends with the match; at i0025 he names it himself. HQ-K-0272, that he finds it fun, is not told to Hinata here either. HQ-K-0270 is borne out: Kenma sets to the last ball.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0204 | Tournament | The third round and the quarter-finals fall on one day; the winners play again the same afternoon | Akaashi explains it; Tanaka has a name for the day | i0074–i0075 |
+| HQ-G-0205 | Nekoma | After a lost match thanks come first, the faults at another hour | Nekomata | i0059 |
+| HQ-G-0206 | Fukurōdani | Since everybody will be watching Kiryū and Bokuto, the others are to go in as if they would not let him have a hit | Their coach | i0114 |
+| HQ-G-0207 | Mujinazaka | To crush Bokuto the setter is to be crushed at the same time: a first serve easy to take, a block that concentrates on the middle, then serves and pressure that draw out mistakes | Usuri, at a meeting and in the match; the part on the first serve is Kenma's conclusion | i0178–i0180 |
+| HQ-G-0208 | Mujinazaka | Against Bokuto a middle blocker stands on the side to close the straight, and the libero waits inside | Drawn; named by Kuroo | i0157–i0163 |
+| HQ-G-0209 | Mujinazaka | Balls that are low, near or far go to Kiryū, who fits himself to them | Kiryū's promise of middle school; the commentators | i0139–i0145 |
+
+Again in use: the attack of all with the reading シンクロ (“synchro”), i0012 (HQ-G-0093); that one of the others sets when Akaashi cannot, now Konoha and Sarukui, i0157, i0185 (HQ-G-0109).
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0189 | Why does the last ball slip from Kenma's fingers? | The sweat of all who had touched it, a commentator, i0039; “sweat, is it”, Kenma, i0037 | The cause is given and disputed by nobody; that his tiredness had a part is said by no one |
+| HQ-CD-0190 | Why is Fukurōdani's first ball blocked? | Akaashi avoids what is expected, i0116–i0117; the block jumps with the hitter, Kuroo, i0118; the choice had been foreseen and invited, Kenma, i0178–i0179 | Joint; the invitation rests on Kenma's “probably”, the aim on Usuri's own words, i0179–i0180 |
+| HQ-CD-0191 | Why does Akaashi attack with the second ball, and why does it fail? | One point by surprise as a signal, boxes, i0177; haste, as he says himself, i0178; Usuri expects it and calls out, i0166–i0167 | Joint; whose the boxes at i0177 are is open |
+| HQ-CD-0192 | Why does Kiryū promise to hit everything? | To keep the guilt from his friends; to keep his place, i0138–i0139 | Open; the promise serves both |
+| HQ-CD-0193 | What breaks the shift against Bokuto? | A hit outside the hands, from a high and wide set, i0183; a hit steeper than the place of the libero, i0185–i0186; the digs of Konoha and Sarukui's set | Joint: two different means, one after the other |
+
+Answered: HQ-CD-0158, what keeps Kenma going, gets “I don't want it to end” beside “it hurts” (i0025) and stays joint. HQ-CD-0188 stays open. HQ-CD-0144, what had brought Bokuto back in V28, stays open: “everybody” (i0187) does not say what each had done.
+
+### Moved out of the root view
+
+Text of the current view at the end of V36, replaced there under `HQ-TX-0037`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V36;
+- Situation: On the third day the two meet in the third round (V33 i0126); Nekoma have won the first set 27–25 (V34 i0168), Karasuno, in black, the second 24–26, Nekoma's points first (V36 i0067), and in the third Karasuno lead 17–19 (V36 i0179).
+- Attack: and a push under the show of a feint the last (V36 i0174–i0179; HQ-CD-0187).
+- Fukurōdani: Fukurōdani, whose ace Bokuto the others carry through his slumps (HQ-C-0051; HQ-G-0109). Nekoma, whose defence
+- Nekoma against Karasuno: against Karasuno they dig three balls in a row, probe and get used to them, and run up four at once (V33 i0177–i0185; HQ-G-0178, HQ-G-0179); they move back at the second showing of a hit, close one side with Lev's still arms (HQ-C-0063), and turn their order for the serves at Hinata (V34 i0063–i0064, i0121–i0131, i0180–i0184; HQ-G-0184, HQ-G-0185).
+- Kamomedai: Kamomedai with Hoshiumi (V28 i0051–i0057).
+- Hinata does not know: whether he hears that Kenma finds it fun is not shown (0272) ¦
+- Tokyo's teams know: that the open ball needs a late jump (0266); Daishō: why he dislikes Tsukishima (0252) ¦
+- Tokyo's teams do not know: ¦ Bokuto: why Akaashi takes such trouble (0196), with him, the straight left open (0149);
+- Other schools: Osamu the promise to Hinata (0246) ¦
+- Other schools do not know: the reasons for Karasuno's new order (0235) ¦
+- Open, this match: *This match*: whether Kenma lasts (HQ-K-0263); whether Hinata has heard him, and why he roars (HQ-CD-0188);
+- Causes: The causes of the main turns in V06 to V36 that are not named here are contributory, or inferred from one account (rows HQ-CD-0026 to 0188 in the partitions).
+- HQ-AA-001: CLOSED for V01 to V36 (`HQ-TX-0001` to `HQ-TX-0036`);
+- HQ-AA-002: segmentation verified for V01 to V36;
+
+The sign ¦ stands for the border of a table cell.

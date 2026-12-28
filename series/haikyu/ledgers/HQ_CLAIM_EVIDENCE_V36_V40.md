@@ -113,3 +113,101 @@ Text of the current view at the end of V35 (checkpoint 07), replaced there under
 - HQ-EA-003: graded for V02 to V35 by
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 37
+
+Arguments are in the [volume reading](../readings/HQ_COL_V37_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V37 unless marked V01 to V36.
+
+Quotations are EXACT_VERIFIED on the still image, enlarged where lettering was small, 2026-12-28.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0857 | i0007 | STATEMENT | Kenma's old answer: 「うーん…別に…なんとなくやってる…嫌いじゃないけど…/疲れるのとかは好きじゃない」 (“hmm… not particularly… I just do it, somehow… I don't dislike it, but… / I don't like getting tired and all that”; V03 i0190) | 4.1 |
+| HQ-E-0858 | i0012–i0013, i0030 | OBSERVATION | Tsukishima swings at nothing while two blockers are at Azumane; Lev starts late behind Hinata after the flat set, and the ball is dug | 4.1; 4.2; 9 |
+| HQ-E-0859 | i0014 | Boxes | Kenma on what Hinata may think: 「『まだ死なないでよ』」 (“‘don't die yet’”) | 4.1 |
+| HQ-E-0860 | i0019–i0021 | OBSERVATION | A clean pass of Hinata's without a drawn look, an open ball, a hit off Lev's hand | 4.1; 9 |
+| HQ-E-0861 | i0025 | Boxes | Kenma: 「苦しい/しんどい/終わらないでほしい」 (“it hurts / I'm worn out / I don't want it to end”) | 3; 4.1; 9 |
+| HQ-E-0862 | i0037–i0039 | OBSERVATION, boxes, commentary | The wet ball slides off; 「汗か」 (“sweat, is it”); 「ラリー中ボールに触った全員分の汗/ついてますからね」 (“the sweat of everyone who touched it during the rally / is on it, you see”) | 3; 4.2 |
+| HQ-E-0863 | i0042–i0043 | STATEMENT | Kenma: 「ただ9×18mの四角の中で/ボールを落とさない事に必死になるだけ」 (“just, inside a square of 9 by 18 metres, / getting desperate about not letting the ball drop”); 「はあ〜〜〜〜〜〜面白かった!」 (“haah, that was interesting!”); 「おれにバレーボール教えてくれて/ありがとう」 (“for teaching me volleyball: / thank you”) | 3; 4.2; 9 |
+| HQ-E-0864 | i0061–i0063 | STATEMENT | 「またやりましょう」 (“let's play again”); 「うん/やろう」 (“yes, / let's”); Kai: 「この3年間が/黒尾と夜久と一緒で良かった」 (“I'm glad that these three years / were with Kuroo and Yaku”) | 3; 4.3 |
+| HQ-E-0865 | i0059 | STATEMENT | Nekomata: 「具体的な反省はこの後するとして/ナイスゲーム/ありがとう」 (“we'll go through what went wrong later; / nice game. / Thank you”) | 3; 4.3 |
+| HQ-E-0866 | i0074, i0130 | STATEMENT | Kenma: 「イミワカンナイ…」 (“makes no sense…”) to a second match; 「ちょっと面白いよね」 (“a bit interesting, isn't it”) to Kiryū's way of hitting | 4.4; 4.7; 9 |
+| HQ-E-0867 | i0097–i0099 | STATEMENT | Daishō: 「負けるからやらないなんて事は無いし/勝てるからやるわけじゃない」 (“it's not as if you don't do it because you'll lose, / and you don't do it because you can win”) | 3; 4.5; 9 |
+| HQ-E-0868 | i0116–i0120 | THOUGHT, OBSERVATION, STATEMENT | Akaashi: 「その警戒をこそ/利用しろ」 (“it is this very wariness / that you should use”); three at the net; Kuroo: 「コミット」 (“commit”); Akaashi: 「…スミマセン/考え過ぎました」 (“…sorry, / I thought too much”) | 4.6 |
+| HQ-E-0869 | i0116, i0122 | STATEMENT, OBSERVATION | 「ライッ」 (“mine”), Konoha; 「おし」 (“right”), Kiryū: two claims with a second player near, both kept | 8; 9 |
+| HQ-E-0870 | i0132, i0137, i0139 | STATEMENT | 「八っちゃんのお陰」 (“thanks to Wakatchan”); 「…俺ら皆八っちゃんに頼り過ぎちょった…」 (“…all of us leaned on you too much, Wakatchan…”); 「全部呼ぶけん/全部打つけん」 (“I'll call for all of them, / I'll hit all of them”) | 3; 4.7 |
+| HQ-E-0871 | i0153 | Boxes | Kiryū on two who come only to play: 「ただバレーボールをしにくる」 (“they come just to play volleyball”) | 4.8; 6 |
+| HQ-E-0872 | i0157–i0163 | OBSERVATION, STATEMENT | Unnan's hand in the open lane; the libero inside; Kuroo: 「仕向ける」 (“steer”) | 4.8 |
+| HQ-E-0873 | i0174–i0176 | Boxes | Akaashi: 「本気には本気で応えなくては」 (“seriousness must be answered with seriousness”); 「梟谷に来れて良かった」 (“I'm glad I could come to Fukurōdani”) | 4.9 |
+| HQ-E-0874 | i0178 | Boxes, STATEMENT | 「そのチャンスを奪った結果失点/セッターのツーアタックでの失点は/大罪」 (“to rob them of the chance and lose a point by it: / a point lost by a setter's attack on two is / a great crime”); 「スミマセン少し急いでしまいました」 (“sorry, I hurried a little”) | 3; 4.9; 9 |
+| HQ-E-0875 | i0179 | STATEMENT | Kenma's “probably”, and 「誘いのサーブ」 (“luring serve”); Usuri: 「セッターも同時に潰すべきです!!」 (“we should crush the setter at the same time!!”) | 3; 4.9; 9 |
+| HQ-E-0876 | i0179–i0180 | Boxes, THOUGHT | Usuri: 「1、2本のミス引っ張り出しちゃればもういつも通りでは居られん」 (“draw out a mistake or two and he can't stay his usual self”); 「あとはトスが乱れてくれたらバッチリなんやけどなー!」 (“now if only his sets would go to pieces, it'd be perfect!”) | 3; 4.9 |
+| HQ-E-0877 | i0183–i0186 | OBSERVATION, THOUGHT | Bokuto down the line outside the hands, then 「じゃあ超インナーをくれてやる」 (“then I'll give you the super-inside”), in front of the libero | 4.9 |
+| HQ-E-0878 | i0187 | STATEMENT | Bokuto: 「俺は今まで「皆のおかげのエース」だったけど/あと何日かでお前らとはお別れだからいい加減/ただのエースになるよ」 (“up to now I've been an ‘ace thanks to everybody’, but / in a few days it's goodbye to you, so it's about time / I became simply an ace”) | 3; 4.9; 9 |
+
+Earlier pages reopened for these rows and for the reading: V03 i0190; V04 i0186, i0187; V10 i0173; V11 i0132, i0133; V28 i0044, i0061; V33 i0084, i0097, i0109 to i0111, i0114, i0115, i0147; V34 i0191; V35 i0124, i0162, i0163; V36 i0084, i0177, i0180. Other locators in the wordings are taken over from the former versions and were not opened again.
+
+### Claims
+
+No claim is new. One gets a new version and becomes dormant.
+
+| ID | Wording | Confidence |
+|---|---|---|
+| HQ-C-0072.v3 | In the match with Karasuno Kenma follows his plan against Hinata without lightening it (V35, V36), and his pleasure depends neither on the points nor on the result. While the plan works he is sad that “the interesting Shōyō” should come to an end (V35 i0124); he calls it fun after a ball that he could only touch (V36 i0180); at match point against him he does not want it to end (V37 i0025); and he calls it interesting after losing the last ball himself (V37 i0043). At first Hinata is named as the object, in the last two sentences nobody is, and the thanks go to Kuroo. Rival, now of equal weight for the end of the match: his pleasure is in the game, to which Kuroo brought him; against an unlimited liking stands V37 i0074. Test: against it, he answers a question about this match or about playing with the old “nothing special”; for the part about Hinata, he names him, or his absence, as the reason; for the rival, he calls a match without Hinata interesting or fun. DORMANT; reopens when Kenma plays again or speaks of playing. | high for the statements, low for what the pleasure is in |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0542 | HQ-C-0072 | REVISE, v3 for v2; set DORMANT | Test of v2: “against it, he is pleased at a point or a result that puts Hinata out of play, says the same of a game in which Hinata has no part, or lightens a means for him; for it, he regrets an end that he has won, or says himself that it is fun because Hinata answers.” Neither side is met. Near, against it: a stranger's way of hitting is “a bit interesting” (i0130), a movement and not a game; he wants to go to bed (i0073–i0074). Near, for it: he does not want an end, but while he is losing, and without a reason (i0025). The condition “while Hinata still answers” is given up, since the pleasure is stated after the end and of the whole match (i0043) | HQ-E-0861, 0863, 0866 |
+| HQ-R-0543 | HQ-C-0048.v7 (settled) | Stays settled | Its condition, a ball that nobody has touched and that falls between two players after a single audible claim, is not met: two claims with a second player near are kept; the ball between Bokuto and Akaashi comes off Unnan's block, and no claim is drawn (i0158) | HQ-E-0869 |
+| HQ-R-0544 | HQ-C-0051.v1 (settled) | Stays settled; one case that agrees | That Fukurōdani handle their ace's collapse as something known and planned for is now said by the ace himself, of the past: “an ace thanks to everybody” (i0187). His resolve is an announcement and no case yet; “a match in which he does not return in time” is not met. HQ-CD-0144 is not answered | HQ-E-0878 |
+| HQ-R-0545 | HQ-C-0010.v14, HQ-C-0012.v17, HQ-C-0018.v10 | PRESERVE; tests not met | 0010: the same sentence at the same time, and a quarrel over it (i0061). 0012: a very high ball to Azumane after a broken pass (i0009), without a refusal or an order. 0018, unfavourable: he has no part in the last touch and is glad, but does not know that it is over (i0039) | HQ-E-0860, 0864 |
+| HQ-R-0546 | HQ-C-0008.v9, HQ-C-0035.v15, HQ-C-0038.v5 | PRESERVE; tests not met | 0008: outside its scope a slip that costs a match draws no reproach (i0037–i0043). 0035: near, for setters outside Karasuno, who reproaches himself (i0178) or wants the hitter's height used (i0181). 0038: a plan laid before the match wins points (i0179); no set is decided | HQ-E-0862, 0874, 0875 |
+| HQ-R-0547 | HQ-C-0040.v13, HQ-C-0047.v11, HQ-C-0063.v2, HQ-C-0065.v6 | PRESERVE; tests not met | 0040: Tsukishima, one of five, swings at nothing, and two are at Azumane all the same (i0012–i0013); Lev starts late behind Hinata, and the ball is dug (i0030); no quick of the pair is drawn. 0047: off Lev's hand from a high ball, without a word on aim (i0021). 0063: outstretched arms, no swing (i0024, i0028). 0065: a clean pass without a look before it (i0019) | HQ-E-0858, 0860 |
+| HQ-R-0548 | HQ-C-0045.v6 | PRESERVE; test not met | Praised for his jumping, Tsukishima answers with three small words (i0073) | None |
+| HQ-R-0549 | HQ-C-0014.v14, HQ-C-0067.v2 | PRESERVE; not touched | No page bears on them | None |
+| HQ-R-0550 | Dormant HQ-C-0033.v2, 0039.v2, 0041.v2, 0043.v2, 0054.v1, 0056.v5, 0058.v5, 0060.v3, 0062.v3 | PRESERVE as dormant | 0062: Daishō speaks of provoking (i0098), outside a match and not as a means for points; the condition for reopening is not met. 0043: no cost for Karasuno's third-years is shown. The others are not touched | HQ-E-0867 |
+| HQ-R-0551 | A proposal without a number: thanks and trust as a load | NOT ENTERED | It rests on two matches, of which one is unfinished, and no page joins them except by the last sentence; it stays in section 3 of the reading, separately for each match | HQ-E-0870, 0874, 0878 |
+| HQ-R-0552 | Questions left by V36 | ANSWERED IN PART | Answered: who wins and on what ball; whether Kenma stands by his word; whether his body holds out. Open: whether Hinata has heard it. Section 11 of the reading | HQ-E-0861 to 0863 |
+
+Propagation: the short form in the root view names v3 and its test word for word, among the dormant claims. HQ-DEP-0027 takes the place of HQ-DEP-0026.
+
+### Disputes
+
+HQ-D-0001: new open cases i0009, i0020, i0039, i0064, i0101, i0125 and i0177 (HQ-VR-0142); uncertain identifications are listed in section 8 of the reading. The others: no new evidence.
+
+### Forecasts
+
+Frozen before the unit was opened (`freeze.md` of the principal). Prior familiarity makes their credit small.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0177 | The match with Nekoma is decided in this volume | It is stretched over the whole volume | Supported: i0040 |
+| HQ-F-0178 | After the decision Kenma speaks to Hinata or Kuroo of what the match has been, and does not return to “nothing special” | He says it only in thought | Supported: i0043, i0062 |
+| HQ-F-0179 | The last ball is tied to a cause that is no feat of one hitter | None named | Supported: i0037–i0039 |
+| HQ-F-0180 | A named third-year or coach says what the end means for third-years | None named | Supported: i0063 |
+| HQ-F-0181 | The volume leaves Karasuno's match for at least one chapter | None named | Supported: chapters 326 to 331 |
+| HQ-F-0182 | Hinata names an aim or what he looks for against a raised block | None named | Not supported |
+
+### Moved out of the root view
+
+Text of the current view at the end of V36, replaced there under `HQ-TX-0037`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V36;
+- Number of claims: Fourteen claims are live and nine dormant.
+- Wording of HQ-C-0072: HQ-C-0047.v11 and HQ-C-0072.v2 in the
+- HQ-C-0072: ¦ HQ-C-0072.v2 ¦ In the match with Karasuno Kenma follows his plan against Hinata without lightening it, and his pleasure does not go with the points. It is shown while Hinata still answers, on both sides of the score: after means of his own that work (V36 i0098, i0158), after balls that he loses (V36 i0022, i0040, i0065), and as “fun” after one that he had read and could only touch (V36 i0177, i0180). He is sad once, when Hinata seems to have come to an end (V35 i0124; compare V34 i0191). Rivals: his pleasure is in the game as such and older than Hinata (V36 i0081, i0084); Hinata is an object to conquer (V30 i0095). Test: against it, he is pleased at a point or a result that puts Hinata out of play, says the same of a game in which Hinata has no part, or lightens a means for him; for it, he regrets an end that he has won, or says himself that it is fun because Hinata answers. ¦ high for statements and expressions, moderate for the condition, which nobody states ¦
+- Dormant, heading: **Dormant.** Nine claims whose tests no page of several volumes has decided; the wordings are in the V16–V20 partition for the first four, in the V26–V30 partition for the next three and for HQ-C-0033, and in the V31–V35 partition for HQ-C-0058.
+- HQ-C-0048: it reopens if a ball that nobody has touched falls between two players after a single audible claim. Closed
+- HQ-C-0051: 0049, 0051, 0052 (limited to V12)
+- Proposals: 0526, 0527, 0540)
+- HQ-D-0001: the cases of V19 to V36 are listed in the partitions, last V36 i0033, i0089, i0103, i0133, i0142;
+- Forecasts: HQ-F-0001 to HQ-F-0176 are closed
+- Questions: **Questions for V37 and after.** Ten, in [section 11 of the V36 reading](../readings/HQ_COL_V36_READING.md#11-exit-state),
+- HQ-EA-001: admitted for V01 to V36 only ¦ CLOSED for each volume on acceptance of `HQ-TX-0001` to `HQ-TX-0036`;
+- HQ-EA-003: graded for V02 to V36 by
+
+The sign ¦ stands for the border of a table cell.

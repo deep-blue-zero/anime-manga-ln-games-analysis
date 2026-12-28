@@ -49,3 +49,40 @@ Text of the current view at the end of V35 (checkpoint 07), replaced there under
 - HQ-SG-004: and for V02 to V35 without exception
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 37
+
+Arguments are in the [volume reading](../readings/HQ_COL_V37_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V37 unless marked V01 to V36.
+
+Witness HQ-WV-0037: identity VERIFIED, admission ADMITTED, SHA-256 `d235d229941b8540f9deaee3a41dfdeccccececadb375c8e0180ce96623890f3`, 213,340,608 bytes, all 195 images inspected on 2026-12-28 by the principal, the specialist and the reviewer, as 98 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0502 | i0001–i0006 | Cover, notice, title page, cast, story so far, contents | REVIEWED_MATERIAL | Cover: Kuroo and Kenma as boys, stained with mud |
+| HQ-PG-0503 | i0007–i0025 | Chapter 323 「ラストバトル」 (“Last Battle”) | REVIEWED_MATERIAL | Third set, 17–19 to 21–24 for Karasuno |
+| HQ-PG-0504 | i0026–i0043 | Chapter 324 「祭の終わり」 (“The End of the Festival”) | REVIEWED_MATERIAL | The last rally; Karasuno win the match |
+| HQ-PG-0505 | i0044 | Logo page | NO_MATERIAL_ADDITION | |
+| HQ-PG-0506 | i0045–i0066 | Chapter 325 「ゴミ捨て場の約束」 (“The Promise of the Rubbish Dump”), with a sketch | REVIEWED_MATERIAL | Farewell of the teams |
+| HQ-PG-0507 | i0067–i0086 | Chapter 326 「午後」 (“Afternoon”), with a sketch | REVIEWED_MATERIAL | The other courts, and the next pairings |
+| HQ-PG-0508 | i0087–i0106 | Chapter 327 「バレーの虫たち」 (“Those Mad about Volleyball”), with a sketch | REVIEWED_MATERIAL | Between the rounds |
+| HQ-PG-0509 | i0107–i0126 | Chapter 328 「負けられない戦い」 (“A Fight That Can't Be Lost”), with a sketch | REVIEWED_MATERIAL | Quarter-final, 1–0 to 2–1 for Mujinazaka |
+| HQ-PG-0510 | i0127–i0148 | Chapter 329 「全国三大エース」 (“The Nation's Three Great Aces”), with a profile of Kiryū | REVIEWED_MATERIAL | To 11–9; Kiryū in middle school |
+| HQ-PG-0511 | i0128 | Logo page inside chapter 329 | DUPLICATE | Byte for byte i0044 |
+| HQ-PG-0512 | i0149–i0168 | Chapter 330 「エースのさだめ」 (“An Ace's Lot”), with an author's page | REVIEWED_MATERIAL | 11–10 to 18–12 |
+| HQ-PG-0513 | i0169–i0187 | Chapter 331 「エースのめざめ」 (“An Ace's Awakening”) | REVIEWED_MATERIAL | Akaashi's memory; to 18–14 |
+| HQ-PG-0514 | i0188–i0189 | Extra 「カップルたち」 (“Couples”) | REVIEWED_MATERIAL | Mika knows how Daishō speaks |
+| HQ-PG-0515 | i0190–i0192 | Credits, colophon, logo | NO_MATERIAL_ADDITION | |
+| HQ-PG-0516 | i0193–i0195 | Spine and flap with the author's note, covers of the book body | REVIEWED_MATERIAL | The flap: Kenma and Kuroo existed almost unchanged in very early sketches |
+
+i0128 and i0044 are identical and both are counted as pages; no exclusion, no unreadable page, no legibility debt. HQ-SG-002: the notice i0002 and the colophon i0191 name no page that the author has painted.
+
+### Moved out of the root view
+
+Text of the current view at the end of V36, replaced there under `HQ-TX-0037`, word for word, with links adapted to this folder.
+
+- Inventory: | HQ-COL-V37 ¦ Main colour V37 ¦ Main candidate |
+- Witnesses: | HQ-COL-V36 ¦ HQ-WV-0036 ¦ ADMITTED; all images inspected: V36 189 (12-28) ¦ ACCEPTED_AT_BOUNDARY (`HQ-TX-0036`) |
+- HQ-SG-002: HQ-SG-002 is narrowed for V01 to V36.
+- HQ-SG-004: and for V02 to V36 without exception
+
+The sign ¦ stands for the border of a table cell.

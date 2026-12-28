@@ -72,3 +72,64 @@ Text of the current view at the end of V35 (checkpoint 07), replaced there under
 - HQ-DEP-A004: complete for V01 to V35 only
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 37
+
+Arguments are in the [volume reading](../readings/HQ_COL_V37_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V37 unless marked V01 to V36.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0037 | HQ-COL-V37 / HQ-WV-0037 | 2026-12-28 | ACCEPTED |
+
+### Record of transaction 0037
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V36 (`HQ-TX-0036`). Exit: end of V37, i0187 for the story, i0189 with the extra and i0195 for the volume. Chapters 323 to 331 |
+| Principal | 195/195 page images as 98 composites, with enlarged single pages; six forecasts frozen before exposure; wrote the reading and the registers. After the review the enlarged pages were opened again. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V36_V40.md) |
+| Collective-action specialist | All 195 images as 98 composites, with enlarged single pages; the list is in section 2 of the packet |
+| Critical reviewer | All 195 images as 98 composites in stage 1; then the draft, the action check, the freeze and the specialist packet, with pages reopened for the findings, earlier volumes included |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, four major and eighteen minor findings; the major ones were settled on reopened pages before the rows were written, all are adopted and none is rejected. M1, Usuri's plan is told in his own words (i0179–i0180), and guilt and “great crime” are Akaashi's own (i0178). M2, the account of whose a lost ball is was given up; the replacement offered was tested for each match and is not claimed for the volume either, so that each match has its own account. M3, HQ-C-0072 gets the wording v3 and becomes dormant; neither side of the test of v2 is met. M4, the third condition of the promise of V04 was met at V36 i0180; V37 adds the victory, the word “desperate” and the judgement of the whole match. Specialist: section 10 of the reading; one entry of the packet is not followed, the open owner of the sentences at i0041–i0042, who is Kenma by the long tail |
+| New claims | None. HQ-C-0072.v3 takes the place of v2 (HQ-R-0542). One proposal is not entered (HQ-R-0551) |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 9, 10 and 11 as rewritten, passages in sections 2 and 4 to 8, all rows of this volume and the changes of the root registers; those with a changed statement are listed by hand in the working file `late_changes.md` |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2026-12-28, ACCEPT_WITH_LISTED_FIXES: seven fixes and two cuts. Sample of stage 3 against the enlarged pages: 40 passages, none wrong in act, order, count or speaker, one inexact in wording (i0064); 26 rows, 1 wrong (root row Akaashi and Bokuto, a change of sense by shortening). The fixes also move three locators by one page, name a second candidate for the balloon at i0125, and limit a statement on black. The coordinator opened i0064 and V28 i0044, which bear the reviewer out, and entered all fixes and both cuts |
+| Outputs | The reading 1.0; the Volume 37 sections of the six partitions for V36 to V40; current views of the six root registers |
+| Retrieval check | Sections 2 and 4 of the finished text were compared with the enlarged single pages sentence by sentence; then sections 5 to 8, the new rows and the root entries of this volume, mostly with three single pages to a sheet and with crops where lettering or a tail was in doubt. The numbers and corrections stand by subsection in the working file `action_check.md`. Quotations in the rows were also compared by script with the reading. Not compared: sections 9 to 11 as a whole; the front matter, logo, credit and cover pages, except i0193, not opened again after the first comparison; older rows and root text that this volume does not touch; the earlier volumes beyond the pages listed in the evidence partition |
+| Editorial check (contract 15.6) | Sample: the whole text. Seven persons are newly named, and two get a full name record; section 5 of the reading gives form and locator for the players of Mujinazaka and for Akaashi, the character partition for all. SOURCE_REQUIRED_ANONYMITY: Kiryū's team-mate of middle school, the two boys and the old man at a door, three supporters at the table, the commentators. AMBIGUOUS_REFERENT left and marked: the lists in sections 6 and 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | In phase A the principal listed the private root folder of the run, folder names only; no file was opened in it beyond those that the brief names. The colophon i0191 and the notice i0002 are pages of this volume and are used for the source register only |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0142); HQ-DEP-0016; HQ-DEP-0027; the identifications left open in section 8. None blocks acceptance |
+| Early checkpoint | Not needed. One claim is revised and set dormant and none is overturned; checkpoint 08 is due after V40 |
+| Next operation | HQ-COL-V38 |
+
+### Character qualification
+
+One row is added and no outcome changes. The trigger “the end of the match” of Kenma (HQ-RG-0158), Kuroo (0159), Yaku (0161) and Lev (0162) is reached. For Kenma it brings what he feels after a match that he has lost; what the end of school would mean to Kuroo in his own words is still missing; for Yaku and Lev it brings a farewell and tears, and no reason for playing. Akaashi (0141) now has his way to the school and to Bokuto in his own thoughts (i0169–i0176), but no scene outside the game or the team's business, which is his trigger. Evidence has grown for Bokuto (0119), Daishō (0120), Kai (0163) and Hoshiumi (0108).
+
+| ID | Subject | Outcome | Evidence | Missing | Trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0166 | HQ-SUB-074 Kiryū, with HQ-SUB-192 Usuri | DEFERRED_EVIDENCE, first row | Kiryū: worries that he denies, i0102–i0104; a defeat and a promise in middle school, i0132–i0139; an envy in thought, i0153. Usuri: a plan and a wish against another setter, i0179–i0180 | Ordinary life of either; a word of Kiryū's to his present team | The end of the match with Fukurōdani |
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0027 | HQ-C-0008.v9, HQ-C-0010.v14, HQ-C-0012.v17, HQ-C-0014.v14, HQ-C-0018.v10, HQ-C-0035.v15, HQ-C-0038.v5, HQ-C-0040.v13, HQ-C-0045.v6, HQ-C-0047.v11, HQ-C-0063.v2, HQ-C-0065.v6, HQ-C-0067.v2; settled HQ-C-0048.v7, HQ-C-0051.v1; dormant HQ-C-0033.v2, HQ-C-0056.v5, HQ-C-0058.v5, HQ-C-0060.v3, HQ-C-0062.v3, HQ-C-0072.v3 | Portraits of the QUALIFIED_PENDING subjects; specialist question HQ-RG-0164; relationship study HQ-RG-0165; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
+
+HQ-DEP-0026 is RESOLVED_WITH_ROUTE to HQ-DEP-0027: its trigger is met by HQ-C-0072.v3, and no portrait or study had been written from v2. HQ-DEP-0016 stays OPEN and unchanged; sections 2 and 4 of V37 have been compared sentence by sentence.
+
+### Moved out of the root view
+
+Text of the current view at the end of V36, replaced there under `HQ-TX-0037`, word for word, with links adapted to this folder.
+
+- Last transaction: `HQ-TX-0036`, HQ-COL-V36; rows in the
+- Character qualification: near to a change are Akaashi (0141), who lacks an ordinary context,
+- Debts: HQ-DEP-0026, which takes the place of HQ-DEP-0025;
+- Next: ¦ Next ¦ HQ-COL-V37, after an accepting verdict on HQ-COL-V36 (`HQ-TX-0036`) ¦
+- Gate H2: IN PROGRESS: 36 of 45 volumes accepted (7164 of 8,975 images)
+- Gate H5: HQ-RG-0001 to HQ-RG-0165 ¦
+- HQ-DEP-A004: complete for V01 to V36 only
+
+The sign ¦ stands for the border of a table cell.
