@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Suzuran through V07"
 artifact_id: ITEM_SUZURAN_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -70,6 +70,8 @@ Suzuran can still act with very little time. The clearest guide in a comparable 
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** The comparison now points directly to Fox on incurring hatred (V03/08.290–301). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader heard the insult in the invitation to agree, resisted making courtesy a signature and distinguished the problem of finding a way out from the problem of deciding who deserves one. The last paragraph suggests the first analogy. The public accusation complicates it. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* At a public appearance, a rival act is accused of deliberately hurting someone. A bandmate asks Suzuran to help a stranded member of that act leave by a side door, while fans ask online for a statement. Which requests might she take up, and how?
@@ -84,7 +86,7 @@ Suzuran can still act with very little time. The clearest guide in a comparable 
 | 6 · Ordinary life | The bassist’s work extends to how the five look and how to reach them. The case for a shared domestic routine rests on a conjecture about the group and a picture of Megu (V03/04.81–101, V03/04.167–170, V03/04.265–290, V03/04.386–391). |
 | 7 · Change | Sharp changes in means and manner coincide. It is Takitsubo’s estimate of the group that needs revising. When Suzuran acquired the ability remains open (V03/04.108–111, V03/04.436–438, V03/04.502–525). |
 | 8 · Comparable case | She might make a colleague defend the appeal to pity if she believed the charge. She can help a group leave in a hurry, but the precedent is her own band. Neither an escort nor an answer for the fans can be predicted (V03/02.209–219, V03/04.91–93, V03/04.423–438). |
-| 9 · Where to stop | Even the effort to get out of the refrigerator tells little about her willingness to submit to her own accounting. Fox speaks to the cost on her own side. Suzuran leaves it open (V03/04.436–447, V03/04.515–528, V03/08.776–784). |
+| 9 · Where to stop | Even the effort to get out of the refrigerator tells little about her willingness to submit to her own accounting. Fox speaks to the cost on her own side. Suzuran leaves it open (V03/04.436–447, V03/04.515–528, V03/08.290–301, V03/08.776–784). |
 
 **Fidelity.** Accept provisionally. Retain the objection to inferring a shared creed across the five and the evidence of cooperation across the very division that Mugino detects. Keep the distinction between anticipating an end and deserving or suffering it. The timing of the shot is an observation about the telling. No sequence of private decisions to conceal a power follows from it (V03/04.436–447, V03/04.469–501, V03/04.502–525).
 

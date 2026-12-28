@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Ibotanokikōji Kaede through V07"
 artifact_id: ITEM_KAEDE_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -116,6 +116,8 @@ See also [the search and the empty train](../ITEM_MISSION_AND_PAGE_LEDGER.md#han
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** The checks on vacation traffic and the wish for Nice now include the wait at the terminal (V01/10.23–32). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader recovered both the value Kaede sets on a favorite’s company and the extraordinary difficulty of sharing authority with one. The example of coming home early requires a qualification about the cooking below. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* Before the escape, one of her girls asks her to postpone a lucrative performance because it would interfere with the girl’s own private ritual. What considerations should enter Kaede’s decision? Can her answer be known?
@@ -123,11 +125,11 @@ See also [the search and the empty train](../ITEM_MISSION_AND_PAGE_LEDGER.md#han
 | Question | What could be recovered from this portrait and where to check it |
 | --- | --- |
 | 1 · Motive | Money lets her furnish a place of her own and turn adults against her rivals. She fears losing touch with the times and wants the special distinction of wearing other people’s deaths (V01/07.551–559, V01/08.260–266, V01/08.321–324, V01/10.40–55). |
-| 2 · Choice and exception | She relies on school schedules and vacation traffic. When the threat extends to the crowd she hesitates. She loses her chance to fire thinking where to land (V01/08.260–286, V01/10.8–13, V01/10.64–123, V01/10.355–376). |
+| 2 · Choice and exception | She relies on school schedules and vacation traffic. When the threat extends to the crowd she hesitates. She loses her chance to fire thinking where to land (V01/08.260–286, V01/10.8–13, V01/10.28–32, V01/10.64–123, V01/10.355–376). |
 | 3 · Reasoning | She spots opportunities in institutional delay. She reads too much into an absence at school. Fear for the hostage could have kept her pursuers away (V01/07.567–580, V01/08.274–276, V01/08.396–409, V07/06.123–148). |
 | 4 · Speech | She can turn a school greeting into a taunt. Her courtesy to Mugino does little to prepare a listener for her startled question on the bus roof (V01/07.647–658, V01/08.233–247, V01/10.349–357). |
 | 5 · Relationships | Inoue and Waniguchi can each gain her attention. Neither can rely on keeping it. Kaede proposes a replacement for Hanayama. The proposed recruit herself has a use for the rivalry (V01/07.539–561, V01/07.868–891, V01/07.966–993, V01/14.75–87). |
-| 6 · Ordinary life | The film, map and mirror call for privacy or close attention. She works at looking unhurried and longs for Nice. Her physical affection settles little about a romance (V01/07.539–561, V01/08.241–246, V01/08.615–619, V01/10.8–23). |
+| 6 · Ordinary life | The film, map and mirror call for privacy or close attention. She works at looking unhurried and longs for Nice. Her physical affection settles little about a romance (V01/07.539–561, V01/08.241–246, V01/08.615–619, V01/10.8–27). |
 | 7 · Change | She postpones grief to get away. A week later the explanation for rebuilding is fuller. There is no timetable for the end of grief (V01/09.19–47, V01/10.36–55). |
 | 8 · Comparable case | She might hear a practical objection, reassure a favorite or see a threat to the proceeds. Nobody tests whether another girl’s ritual deserves protection at her expense (V01/07.584–597, V01/07.799–814, V01/08.308–326, V01/08.615–619). |
 | 9 · Where to stop | The portrait of the claimant and the later deflection of a shot make a bluff worth questioning. Neither proves Kaede’s rank or a loan of Aihana’s name (V01/07.674–681, V01/07.893–895, V01/11.57–69, V03/12.67–86, V07/10.28–47). |
