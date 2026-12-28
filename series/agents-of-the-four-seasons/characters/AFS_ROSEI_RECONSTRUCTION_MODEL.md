@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Kantsubaki Rōsei: reconstruction model"
 artifact_id: AFS_ROSEI_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -33,7 +33,7 @@ continuity: "the Japanese novels, one continuity"
 source_boundary: "AFS-JP-SPR1-W01 through AFS-JP-TWILIGHT-W01, without the reserved scenes"
 temporal_boundary: "January of Reimei 10, told in retrospect, to June 5 of Reimei 21"
 basis_commit: "297107e9ed3bba46a18f6d80e9f15373285b0ca2"
-model_version: "1.0"
+model_version: "1.1"
 inspection_lanes: [JAPANESE_TEXT]
 excluded_evidence: "three reserved scenes; passages on his wish to die, from which no rule is drawn; imagined futures; afterwords"
 ```
@@ -86,7 +86,7 @@ The rules for Rōsei cite occasions by number; "occasion 2" is R2 in the list of
 
 **R7. An outsider evades him, belittles his side or disregards his rank.** `CANDIDATE_POLICY`; occasions 22, 26, 34, 37. *Response:* he answers coldly in short sentences and says aloud what is meant, with rank or force in view. *Evidence:* a young messenger who has not greeted him is told that this is disrespectful (SUM1:s029:p0958–0969); 「いいからすっこんでろと言いたいわけだ」 (so you want us to shut up and stay out of it) to an evasive Agency official (SUM2:s022:p0347–0349); the sheathed blade of ice on the table (AUT1:s022:p0250–0258); 「我々は侮辱を受けた」 (we have been insulted; AUT1:s036:p0292–0305). *Limits:* he leaves the language to Itechō until it matters (AUT1:s022:p0207), disarms at his word (AUT2:s027:p0522–0529), and takes back what was unfair to a person (SUM2:s022:p0358; SUM1:s029:p0979; SUM1:s039:p0060–0061). *Counterevidence:* in July one look from Rindō makes him leave the answer to him, though the air grows cold (SUM2:s036:p0031–0036). *Another explanation:* a role that Itechō taught him. *Against it would count:* he lets an insult pass without a word or a sign. *Unlikely:* apologetic diplomacy. This wording joins two earlier rules, was made after the comparison, and is itself untested.
 
-**R9. A person has harmed or burdened his side under compulsion.** `CANDIDATE_POLICY`; occasions 13, 37, 38, 42. *Response:* he separates the person from those who compel. *Evidence:* he asks Ishihara whether she is in trouble (SPR2:s030:p0391) and does not blame her (SPR2:s030:p0454); of Liam he says 「あれはつつけば泣き出すようなただの子どもだ」 (that is only a child who would cry if you poked him; AUT1:s036:p0301); he calls the girls from Kashū indoctrinated (AUT2:s027:p0618–0622). *Counterevidence:* he announces no leniency for future traitors (SUM1:s039:p0286), and at the dinner Ruri finds that his manner amounted to a threat (AUT1:s025:p0343). *Another explanation:* he needs what Ishihara knows. *Against it would count:* he punishes the tool and spares the principal. *Unlikely:* demanding an apology from a child.
+**R9. A person has harmed or burdened his side under compulsion.** `CANDIDATE_POLICY`; occasions 13, 37 with 38, and 42. Occasions 37 and 38 are one visit and concern one child, so that three count. *Response:* he separates the person from those who compel. *Evidence:* he asks Ishihara whether she is in trouble (SPR2:s030:p0391) and does not blame her (SPR2:s030:p0454); of Liam he says 「あれはつつけば泣き出すようなただの子どもだ」 (that is only a child who would cry if you poked him; AUT1:s036:p0301), and to Liam himself, in a softened voice, that a child made to speak by adults has nothing to apologize for (AUT1:s036:p0408–0412); he calls the girls from Kashū indoctrinated (AUT2:s027:p0618–0622). *Counterevidence:* he announces no leniency for future traitors (SUM1:s039:p0286), and at the dinner Ruri finds that his manner amounted to a threat (AUT1:s025:p0343). *Another explanation:* he needs what Ishihara knows. *Against it would count:* he punishes the tool and spares the principal. *Unlikely:* demanding an apology from a child.
 
 **R10. Itechō corrects or teases him, and no danger is near.** `CANDIDATE_POLICY`; occasions 1, 32, and 3 in part, where Itechō comforts and does not correct. *Response:* a jab in words, or a light scuffle. *Evidence:* SPR1:s025:p0098–0103; SPR1:s029:p0122–0136; AUT1:s018:p0089–0096. The narration calls this customary in his childhood (SPR1:s045:p0113). *Counterevidence:* a serious quarrel without a scuffle (SUM2:s016:p0163–0203). *Another explanation:* embarrassment at affection. *Against it would count:* formal submission. *Unlikely:* polite thanks for the correction.
 

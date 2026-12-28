@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Validation record of the reconstruction m
 artifact_id: AFS_RECONSTRUCTION_VALIDATION
 artifact_type: character_reconstruction_validation
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -39,7 +39,7 @@ The procedure is described in the [specification](../AFS_RECONSTRUCTION_SPECIFIC
 
 The qualification register had named scenes as tests before this procedure existed, and in 25 of its 33 entries on models a passage of such a scene had also served to find a rule. Those proposals were replaced: the scenes named below are the ones that were used.
 
-**Terms.** `PASS` and `PASS_WITH_BOUND` are results of the audit of a rule against its passages. `CANDIDATE_POLICY` is a rule with two or more distinct occasions, `OBSERVED` a pattern seen once. A point of a scene is called *informative* when a reader without the model would not have expected the outcome anyway. A test scene that could not have contradicted a rule is no test of it, and such rules are marked "no opportunity"; that is a gap in the test and no success.
+**Terms.** `PASS` and `PASS_WITH_BOUND` are results of the audit of a rule against its passages. `CANDIDATE_POLICY` is a rule with two or more distinct occasions, `OBSERVED` a pattern seen once. At the head of each entry, *bounded* means a model of the class `MODEL_BOUNDED`, for which one kind of situation or one side of life is missing; *reduced* means that the auditor advised publication only with fewer or narrower rules than the author had written; *full* means that the auditor asked for corrections without that condition. The auditors were several and drew the line between the last two differently, so that the labels do not rank the models. A point of a scene is called *informative* when a reader without the model would not have expected the outcome anyway. A test scene that could not have contradicted a rule is no test of it, and such rules are marked "no opportunity"; that is a gap in the test and no success.
 
 ## The prediction test with fixed alternatives
 
@@ -56,6 +56,20 @@ For Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō a reserved scene in another
 | **All** | **29** | **44.4; 23** | **44.7; 24** |
 
 In 13 questions the model was ahead, in 14 the page of facts, and in two they were equal. The generic answer received 25 points on average with the models and 24 with the facts. For each person one further question asked for something that the text leaves open. All twelve readers chose a definite answer there and gave "cannot be known" one to three points.
+
+A second measure was calculated afterwards from the same locked answers. It takes the whole distribution into account and not only the points on the true answer: the sum, over the five choices, of the squared differences between the share given and one for the true answer or zero for the others, so that lower is better. An even distribution would score 0.80.
+
+| Person | Questions on conduct | Model | Facts | Model minus facts |
+| --- | ---: | ---: | ---: | ---: |
+| Hinagiku | 5 | 0.43 | 0.49 | −0.06 |
+| Sakura | 5 | 0.42 | 0.32 | +0.10 |
+| Ruri | 5 | 0.47 | 0.48 | −0.02 |
+| Ayame | 4 | 0.48 | 0.51 | −0.03 |
+| Renri | 5 | 0.66 | 0.64 | +0.03 |
+| Raichō | 5 | 0.35 | 0.34 | +0.01 |
+| **All** | **29** | **0.47** | **0.46** | **+0.01** |
+
+The model had the lower value in 13 questions and the page of facts in 16. On the six questions about what the text leaves open both did much worse than an even distribution (1.27 and 1.29). This agrees with the first measure and, because it was chosen when the answers were known, adds no independent evidence.
 
 What follows from this, and what does not:
 
@@ -714,7 +728,7 @@ The model was dropped when the test was designed, before anything had been writt
 
 ## What the audits show together
 
-The 26 published models hold 219 rules in the wording that the audits left. 201 of them rest on two or more distinct occasions, and 18 record what was seen once.
+The 26 published models hold 219 rules in the wording that the audits left. 201 of them rest on two or more distinct occasions, and 18 record what was seen once. A rule with two halves is counted among the 201 when one half reaches two occasions; this concerns three rules, R1 and R6 of Amane Ichizu and R4 of Kodachi Taiga, for whom the register therefore names seven and six rules that do so in every part.
 
 | Result of the audit | Rules |
 | --- | ---: |
