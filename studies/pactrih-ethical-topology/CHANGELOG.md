@@ -1,5 +1,13 @@
 # PACTRIH Study Changelog
 
+## 2026-12-28 — CSV v36 / Interactive Atlas v4
+
+- Publish Clavis Shepherd (Genocidal Organ novel, active service) with P5 A3 C5 T3 R7 I7 H8.
+- Publish Heanna Sumire (Love Live! Superstar!! TV, S1E01–S3E12) with P7 A5 C6 T4 R5 I4 H2.5.
+- Publish Remedios Custodio (Overlord LN, V12–V13) with P5 A3 C7 T6 R2 I6 H6.
+- Publish Sebas Tian (Overlord LN, V01–V06) with P7 A5 C8 T6 R5 I5 H7.
+- Refit the PCA and Ward projection over 155 profiles. Among profiles already published, the cluster changes for 55 at k=8, 55 at k=10 and 46 at k=12.
+
 ## 2026-12-27 — Dataset v35 / Interactive Atlas v4
 
 - Publish Aki Hayakawa (Chainsaw Man manga, V01–V09) with P7 A5 C8 T4 R7 I4 H4.
