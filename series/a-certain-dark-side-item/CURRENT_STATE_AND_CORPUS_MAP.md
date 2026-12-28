@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.25"
+version: "2.26"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "e9fc02eaeb7eb4a0584dd141954a5411b144e496"
+basis_commit: "90002ad151a2572138c097af4dba781875206dd0"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -89,6 +89,8 @@ Each linked reading owns its entry freeze, source verification, synopsis, contri
 Read [A walk home](readings/ITEM_V07.md#a-walk-home) with [the correction about the empty train](ITEM_MISSION_AND_PAGE_LEDGER.md#hanano-and-the-empty-train). The searchers were mistaken about Hanano’s whereabouts.
 
 ## Provisional studies
+
+**Reading the seven accounts together.** Start with [the disputed passages](ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ) for corrections to the readings, portraits and studies. In particular see [why Fox invokes Sarusa and Mugino remembers Shiratori](ITEM_MISSION_AND_PAGE_LEDGER.md#v03--two-debts-and-a-reprieve), [what a confession from Sakuya could have proved](ITEM_MISSION_AND_PAGE_LEDGER.md#v04--proof-and-protection) and [why it is hard to say which shot killed the manager of Invest Graph](ITEM_MISSION_AND_PAGE_LEDGER.md#v05--the-uses-of-a-warning). The earlier readings remain at their dates. These qualifications concern the interpretation of the same Japanese witnesses.
 
 **Terminal studies.** The [scope and division of work](ITEM_SYNTHESIS_ARCHITECTURE.md#responsibilities-after-the-seven-readings), [completion audit and claims](ITEM_MISSION_AND_PAGE_LEDGER.md#after-the-seventh-reading) and [person directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) govern the provisional work at V07. The directory connects the sixty-three obligations to their original decisions and distinguishes the four completed V03 portraits from work due through V07. The seven dated readings remain the starting point for the Japanese evidence.
 
