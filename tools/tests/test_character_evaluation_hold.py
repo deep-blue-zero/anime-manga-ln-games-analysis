@@ -64,6 +64,8 @@ class EvaluationHoldTests(unittest.TestCase):
         self.assertEqual(self.sources(tag), {ALICE: ["MALFORMED_TAG"], BOB: ["MALFORMED_TAG"]})
         unreadable = "```yaml\n  sequential_execution: [\n```\n"
         self.assertEqual(self.sources(unreadable), {ALICE: ["UNREADABLE_RUN_STATE"], BOB: ["UNREADABLE_RUN_STATE"]})
+        misindented = "```yaml\n  note: x\nsequential_execution:\n  run_state: paused\n```\n"
+        self.assertEqual(self.sources(misindented), {ALICE: ["UNREADABLE_RUN_STATE"], BOB: ["UNREADABLE_RUN_STATE"]})
         for prefix in ("", "  "):
             historical = ("```yaml\n" + prefix + "historical:\n" + prefix + "  sequential_execution:\n" +
                           prefix + "    run_state: paused\n" + prefix + "  character_evaluation: [OPEN]\n```\n")

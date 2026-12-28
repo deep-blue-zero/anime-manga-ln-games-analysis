@@ -35,12 +35,14 @@ def _declared_key(text: str, key: str) -> bool:
     # A fenced YAML document may indent its whole root mapping. Determine
     # root indentation from its first content line, not comments, directives
     # or document marker lines. Nested historical keys remain ineligible.
+    # A column-zero key always counts: under an indented first line the block
+    # is malformed, so it must reach the parser and hold as unreadable.
     first = next((line for line in text.splitlines() if line.strip()
                   and not line.lstrip().startswith(("#", "%"))
                   and line.split(" #", 1)[0].strip() not in {"---", "..."}), "")
     indent = len(first) - len(first.lstrip(" "))
     pattern = rf"(?:{key}|\"{key}\"|'{key}')[ \t]*:"
-    return (re.search(rf"(?m)^ {{{indent}}}{pattern}", text) is not None or
+    return (re.search(rf"(?m)^(?: {{{indent}}})?{pattern}", text) is not None or
             (first.lstrip().startswith("{") and re.search(rf"(?:[{{,]\s*){pattern}", text) is not None))
 
 # Entrypoint sections that say whether work which revises the evidence is unfinished.
