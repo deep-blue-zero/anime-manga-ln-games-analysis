@@ -11,7 +11,7 @@ status: canonical
 source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; targeted WEB listening and native caption checks in §14, including E01 and E10 under TBHX-AV-E01-001 and TBHX-AV-E08-001
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
-targeted_revision: AV-2026-12-28H extends AV-2026-12-21A through AV-2026-12-27G, Mandarin WEB listening and native text checks
+targeted_revision: AV-2026-12-28I extends AV-2026-12-21A through AV-2026-12-28H, Mandarin WEB listening and native text checks
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
 naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
 supersedes: []
@@ -136,7 +136,7 @@ The later season adds:
 
 These terms show that apotheosis is not simply “very high popularity.” It is a political-theological transition in which public expectation, institutional organization, and bearer receptivity can produce sovereignty.
 
-The Commission’s founding purpose is described as preventing `造神`. Yet E24 also shows how anti-apotheosis institutions can speak in exterminatory terms—`围剿X`—and construct a founding demon category by `篡改历史`.
+Prevent `造神` (making a god). Zac calls for `围剿X` (encircling and taking down X). Compare the dog's `暗杀` (assassinate), a voice in the Commission room demanding the elimination of risk and the much more specific `追杀X` (hunt down and kill X) on three devices (Z7–8, Z20, Z37). X's own accusation of `篡改历史` (falsifying history) concerns what the Commission wanted people to remember of Zero (Z63–66).
 
 ### 5.3 Fear as contagion and engulfment
 
@@ -187,14 +187,14 @@ The language of governance develops through:
 - `制定规则` — formulate rules;
 - `漏洞` — loophole/gap;
 - `约束` — constrain;
-- `围剿` — encircle and suppress/exterminate;
+- `围剿` — encircle and suppress,
 - `格杀勿论` — kill without exception / summary lethal authorization;
 - `宣战` — declare war;
 - `组织` — organization, sometimes deliberately unnamed;
 - `机密` / confidentiality-zone vocabulary;
 - `篡改历史` — falsify/tamper with history.
 
-Queen’s `不破不立` and rule-making language treats institutions as revisable structures. By contrast, `围剿X` and `格杀勿论` reveal moments when governance abandons answerability and moves toward enemy elimination.
+Queen's `不破不立` and rule-making language treat institutions as revisable. Distinguish Zac's `围剿X` (encircle and take X down), A-Hu's `暗杀` (assassination), the Commission demand to eliminate risk and the written `追杀X` (hunt down and kill X). `格杀勿论` authorizes killing. No single chain of command established (Z7–8, Z20, Z37).
 
 The word `漏洞` is especially important because it can describe exploitable system weakness without resolving whether the “system” is metaphysical, institutional, representational, or all three. Avoid turning it into a universal game-mechanics term unless the local context supports that level of generality.
 
@@ -209,7 +209,7 @@ The season begins with Lin’s exploited creative labor and ends with X’s insi
 - exceptional capacity does not abolish privacy;
 - refusing overtime is not the same as refusing responsibility altogether.
 
-This ordinary register is the strongest linguistic difference between X and Zero. Zero’s vocabulary is total—god, all, sovereignty, destiny. X’s final vocabulary is bounded, mundane, and reversible.
+The ordinary register of the last reply is particularly effective coming from a speaker who can accuse another man of imposing his own justice on the world. The account of sovereignty comes through other voices. There is no comparable sample of Zero speaking in his own defence (Z59–61).
 
 ## 9. Causality, fate, and retrospective correction
 
@@ -274,15 +274,15 @@ Their language turns performance technique into psychological command: smile, pe
 
 ### A-Hu / Ahu
 
-The source name, clown role, media epithet, and later hero identity are distinct. His key movement is from `我不愿当小丑` to `我要成为…`. After awakening, his human speech becomes outwardly audible; Xinya’s reaction confirms a change in communicative state rather than merely a viewer convention.
+A-Hu moves from `我不愿当小丑` (“I don't want to be a clown”) to `我要成为…` (“I want to become…”). He can now answer a question publicly and Xinya can comment on his voice in private. Keep open how much either heard before (U8, U16, U24, U26, U32–36).
 
 ### X and Zero
 
-Zero’s vocabulary moves toward godhood, totality, sovereignty, history, and fate. X speaks in clipped, often ordinary work language, uses identity as switchable presentation, and refuses to let cosmic obligation abolish clock time. Their contrast is linguistic as well as metaphysical: total role versus bounded role plurality.
+X is the person accused of wanting to stand above everything (W482.625–485.375). The threat of absolute power is articulated by an institution as well as its opponents. The speaker who gives an end to his own working day puts himself among the pieces played by fate (Z20, Z93, Z114).
 
 ## 11. Naming and localization policy after the first full audit
 
-Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.7.
+Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.8.
 
 Use one form per semantic responsibility rather than one form per character regardless of context:
 
@@ -327,7 +327,7 @@ Use §14 for the current E01 readings of ALE-001–003. Retain the alignment exc
 - The season’s identity grammar is organized by repeated equations, negations, self-naming, and becoming formulas.
 - `信赖` and `恐惧` are not safely reducible to popularity and dislike.
 - Commercial/production vocabulary and constitutional vocabulary belong to one continuous system of person-management.
-- A-Hu’s E23 speech is newly outwardly audible/legible.
+- In E23 A-Hu's ability to make another person hear his words becomes clear. Keep the moment of acquisition open.
 - The official English surfaces Commission, Dragon Boy, Ahu, Smile, Treeman Group, Zac, and The Johnnies are now routed without displacing Mandarin-primary semantics.
 - X’s personal name remains unresolved; his personhood cannot be equated with legal-name disclosure.
 
@@ -449,6 +449,16 @@ These corrections govern the preserved entries below, including Clip 02. See [S1
 - **E22.** Zero gives hope and faith in Yan's account. Recognition of the burden of pain **also** motivates Yan's choice. The first person in `支持我走下去` (“keeps me going”) belongs to **Smile**. Young Nice is listening. In the other instruction the name of the winner is left open. In the reaction to the injection, restore the name Nice and keep `他` (“him”) for Liang (S21–27).
 - **Repayment.** `加倍奉还` (“repay double”) applies even to `恐惧` (“Fear”). JA102 specifies particles. `轮到你` (“your turn”) comes after the spray has reached Nice and Smile. Withdraw choice of target as an implication of the line. At W954–956 Liang supplies **both** `消失吧` (“disappear”) and `垃圾` (“trash”) after two iterations of the woman's insult. DB SDH 226 identifies the mother again. W1053–1060 changes speaker after Nice's `你` (“you”). The rule about clearing away trash is Liang's. Withhold reconstructed Chinese 121 (S28–29, S34–39).
 - **At the water.** `一边凉快去吧` (“go cool off somewhere else”) at W1261.875. Distinguish `神了` (“incredible!”) and `他就是神` (“he is a god”). DB SDH 320–321 supplies an apology where Mandarin conveys grief without intelligible words. Keep the SUB-07 clauses, likely spoken by Yan Mo with X as the object of the catch. No demonstrated answer (S47–51).
+
+### Names before an audience · AV-2026-12-28I
+
+Use [formal §21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with the following corrections to the preserved readings in §15. See also Specialist 17 §§9, 12, 15–16, 33–35.
+
+- **E05–08.** `尚超` (Shang Chao) from Xia in the room W205–207, from the man presenting the third judge W699.500. Distinguish the repeated dismissal over the tablet from the two versions of the offer of a big order, with `笔` (transaction classifier) and `个` (general classifier) in formal §§21.2–6. The notice gives E-Soul the first X billing. At E08 W407.875 hear the two hero names `分裂` and `旋涡` (Division and Vortex) in a single charge about an air disaster. Neither JA69 nor DB SDH 113–114 retains the names. The dub adds planning (Z85).
+- **E23.** `它` (it) then `他` (him) at W121.458 and W147.375. The adoption gives the dog a different designation in writing with no corresponding change of sound. `生前` (in life), `联合会特派员` (Commission special representative) W305.625. A-Hu's account of Xinya's late father. `FOCUS编辑部` (FOCUS editorial desk) W609.917, `FOCUS的无人机` (FOCUS drones) W1290.458. Keep FOMO with DB SDH. `别搞出人命` (don't get anyone killed) W675.875. Compare the return on Nice and his own `赶紧结束吧` (get it over with quickly) W1111–1114. No object for the last verb (U4, U7, U13, U27–28, U33b).
+- **Promises and answers.** Keep conditional `无限的可能` (limitless possibilities), the girl's change from `能` to `会` (can to will), A-Hu's `深信不疑` (believed without a doubt) and his declaration of purpose distinct. Japanese loses Xinya's name in the declaration. `没错` (that's right) first interprets a bark, later ratifies the reporter's version of the victory. His defence to X names Xinya, his answer to her names Granny Wang and the neighbourhood. `磁性` (magnetic quality) leaves bass to DB SDH. In place of the Japanese question quoted in the preserved E23 entry, use JA293 for mature appeal. Xinya answers him. How early she could understand him remains open. `好像` (it seems) qualifies Nice's claim of infection (U8, U31–37, Z48).
+- **E24.** `老莫` (Lao Mo) is Yan Mo here W454.750, `老默` (Lao Mo) is Ghostblade earlier. Retain `人性` in two senses. Smile allegedly lost his humanity, a reason for suspecting X is that human nature tends to greed. JA121 makes the second about fear. `消灭`, `消亡`, `被打败了`, `从未泯灭` give destruction, demise, defeat and never having been extinguished to the same figure. Keep the simile `就像` (just as) linking the last of them to Fear after a break of about 51 s in X's narration (Z3, Z19–20, Z63–72, Z82).
+- **The work of a little word.** `一枚` (one, with a classifier for small objects) before the name of a piece repeats the classifier for the coin. `信赖` (trust) in the welcome drops the `值` (value) of the historical criterion. `可能` (possibly) before Fear in an expert explanation is absent from a reply citing an interview. `当然是` (why, of course) can make another drink or defiance of fate sound equally inevitable. A man's answer to the question of what he plans to do concludes with four syllables about getting off work (Z45, Z49, Z68, Z91–94, Z106–109, Z112–114).
 
 ## 15. Prospective episode ledger — preserved
 

@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 10
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register, direct Mandarin WEB E13 and E14 checks in TBHX-AV-E13-001; E20 full-motion audit including Luo Li/Original Nice and Luo Tong sacrifice/rage sequences, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register, direct Mandarin WEB E13 and E14 checks in TBHX-AV-E13-001; E20 full-motion audit including Luo Li/Original Nice and Luo Tong sacrifice/rage sequences, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH07
@@ -73,6 +73,7 @@ primary_episode_artifacts:
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md
 supersedes: []
@@ -80,10 +81,12 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-28
-revision: AV-2026-12-28H
+revision: AV-2026-12-28I
 ---
 
 # Luo Li: Cuteness, Technology, Grief, and Self-Authorship
+
+> **Current reading · AV-2026-12-28I.** Read RL2 and RL27–28 with [E24 Z88–89 and Z97](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for the girl watching, Shindig's interlocutor and the role Luo Li can perform in her own name.
 
 ## 0. Authority, scope, and reading rule
 
@@ -221,6 +224,8 @@ In Union Year 28, a child Luo Li watches Queen explain why she intends to become
 > **When I grow up, I want to be a hero too.**
 
 RL2, W170–241. The cut into Luo Li's home keeps the demand for guidance while shortening the explanation of how hard it would be to provide. We hear a stammer, a breath and the girl telling us what she wants to be. At her mother's urging she squares up and does it again for the camera. The earlier certainty that follows the teenager upstairs is already a performance for someone she loves. We can't time the birth of this wish from its repetition.
+
+The earlier audience in E11 W336.125 can now be identified with high confidence. The shirt and toys, clock and furniture return at E13 W175–177 and E24 W1191.125 (Z89). Even before the girl's own story there is someone quite particular on the receiving end of Queen's promise. The cut to **Luo**, the boy with Qīng, gives the two children in succession.
 
 This scene matters after Specialist 09 because it supplies a positive version of symbolic influence.
 
@@ -516,6 +521,8 @@ DJ Shindig and Luo Li are useful to compare because both understand that hero id
 Luo Li builds an image so that **evidence can finally be seen**.
 
 Shindig clings to image because public attention has become **evidence that he exists and matters**.
+
+Shindig wants relief. Someone says there is a way, if he'll do another job. Whose offer is that? In E24 a hood appears over Liu Zhen's glasses at W1187.875. The plate comes into view at W1188.250. This time the green light in the gold rings of the staff comes with it (Z88). Compare the staff at E14 W1356.625, G14 and J15. High retrospective confidence in Liu as the figure answering Shindig. Keep open other wearers, the authority behind this mission and the pronouns in RL27–28. Nothing requires Luo Li to know who's speaking.
 
 He once embodied FOMO’s promise that openness could democratize hero creation. A DJ could gather followers, become a hero, and rise extraordinarily quickly. His historical rank is real. His later moral conduct is separately evaluable.
 
@@ -1691,6 +1698,8 @@ After Luo Tong’s death, the image itself loses control: linework becomes scrat
 ### 41.7 Grave to platform post
 
 The credits move directly from private mourning to public branding. Editing turns grief into a lesson about how quickly social systems metabolize personal crisis into new heroic content.
+
+One later performance makes a useful test. At E24 W1277.167 she lets go of the bat, it spins behind her knees and by W1278 it's in her right hand. A clink and a pink `CLANK` by the shoulder. The shape of the mouth on the visor survives the whole display. The bat and armour identify her far more readily than any name in the roar (Z97). A face made to stay the same can travel with considerable freedom of movement.
 
 ---
 
