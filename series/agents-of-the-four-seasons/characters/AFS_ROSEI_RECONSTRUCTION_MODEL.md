@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Kantsubaki Rōsei: reconstruction model"
 artifact_id: AFS_ROSEI_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # Kantsubaki Rōsei: reconstruction model
 
 Kantsubaki Rōsei (寒椿狼星), Agent of Winter, is modeled here in the state that he has reached in June of Reimei 21. The document states conditional rules under the [reconstruction specification](../AFS_RECONSTRUCTION_SPECIFICATION.md). Its author worked from a copy in which three of his scenes were hidden. No rule is promoted.
-Nothing shows that this model predicts better than a page of facts, because no prediction test with separate readers was made for it. Only a retrospective comparison was made, by a judge who had chosen the hidden scenes and knew them, and an audit of every rule. Of ten informative points the model was wrong on one, because he upholds an improper remark with a reason although Itechō reproves him before guests (TWILIGHT:s018:p0843–0846); it was silent on two, and right only in part on seven, mostly through its dispositions and voice and hardly through a rule. Of eleven rules two were withdrawn, one was reworded and six were bounded. Where separate readers predicted from models of other persons in this series, none did better than a page of facts.
+Nothing shows that this model predicts better than a page of facts, because no prediction test with separate readers was made for it. Only a retrospective comparison was made, by a judge who had chosen the hidden scenes and knew them, and an audit of every rule. Of ten informative points the model was wrong on one, because he upholds an improper remark with a reason although Itechō reproves him before guests (TWILIGHT:s018:p0843–0846); it was silent on two, and right only in part on seven, mostly through its dispositions and voice and hardly through a rule. Of eleven rules two were withdrawn, one was reworded and six were bounded. Where readers predicted from a model, the models as a whole showed no advantage: for Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō the comparison was with a page of facts, for Ichizu and Taiga with readers who had only the openings of the scenes.
 
 ## 1. Header
 

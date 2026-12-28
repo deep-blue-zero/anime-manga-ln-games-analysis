@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Aboshi Tsubame: bounded reconstruction mo
 artifact_id: AFS_TSUBAME_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # Aboshi Tsubame: bounded reconstruction model
 
 Aboshi Tsubame (阿星燕, あぼしつばめ) is a boy of about ten in the service of Kayō Zansetsu, the unknown helper of the Spring Agent Kayō Hinagiku. This bounded model (`MODEL_BOUNDED`) describes his likely conduct at the end of the fourth book, on October 23 of Reimei 20 (`Tsubame@SUM2`). It rests on five short scenes, four of them within about sixteen hours of one journey. Missing are serious pressure on Tsubame himself, lessons, other children, a day without a task, and almost all of his earlier life. The model predicts nothing about these and promotes none of its rules.
-No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with one scene in an amusement park that its author had not seen, and audited the rules against the full text. No rule was supported by the scene. The dispositions, not the rules, led one to expect half of what happens at two of its three informative points: the boy's open joy at Sakura, but not that he overlooks the Agent beside her, and that he speaks for Zansetsu, but not how. The third lies outside the days for which the rule of the guide holds. Two rules that rested on the same sentences were joined. Of the six that remain, two describe good service, and four, just enough, tell something about this boy. Where a prediction test was made, for Ichizu, Taiga, Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō, no model did better than a page of facts.
+No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with one scene in an amusement park that its author had not seen, and audited the rules against the full text. No rule was supported by the scene. The dispositions, not the rules, led one to expect half of what happens at two of its three informative points: the boy's open joy at Sakura, but not that he overlooks the Agent beside her, and that he speaks for Zansetsu, but not how. The third lies outside the days for which the rule of the guide holds. Two rules that rested on the same sentences were joined. Of the six that remain, two describe good service, and four, just enough, tell something about this boy. Where readers predicted from a model, the models as a whole showed no advantage: for Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō the comparison was with a page of facts, for Ichizu and Taiga with readers who had only the openings of the scenes.
 
 ## 1. Header
 

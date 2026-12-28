@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Fugeki Eisen: bounded reconstruction mode
 artifact_id: AFS_EISEN_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # Fugeki Eisen: bounded reconstruction model
 
 Fugeki Eisen is the father of Fugeki Kaya, the Archer of Dawn, and the husband of Shuri. This model is bounded. It rests on twelve occasions, nearly all from November 7 to 9, Reimei 20. Missing are ordinary life with Kaya, his occupation and past, his thoughts outside the crisis, and everything after December, Reimei 20; his last appearance, in the eighth book, was reserved. His daily manner toward his wife is shown once.
-No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with one telephone call of May 31 that its author had not seen, and audited the rules against the full text. The remark that he gives practical care instead of consoling words was contradicted: he asks Kaya gently whether she was afraid and says that he believes in her. Of four informative points one contradicts the model, two fit in part, and one supports R1, his orders and an hourly report. Five rules remain, all but R4 with two shown occasions; they rest almost wholly on November 7 to 9. A bounded model promotes no rule. Where a prediction test was made, for Ichizu, Taiga, Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō, no model did better than a page of facts.
+No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with one telephone call of May 31 that its author had not seen, and audited the rules against the full text. The remark that he gives practical care instead of consoling words was contradicted: he asks Kaya gently whether she was afraid and says that he believes in her. Of four informative points one contradicts the model, two fit in part, and one supports R1, his orders and an hourly report. Five rules remain, all but R4 with two shown occasions; they rest almost wholly on November 7 to 9. A bounded model promotes no rule. Where readers predicted from a model, the models as a whole showed no advantage: for Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō the comparison was with a page of facts, for Ichizu and Taiga with readers who had only the openings of the scenes.
 
 ## 1. Header
 

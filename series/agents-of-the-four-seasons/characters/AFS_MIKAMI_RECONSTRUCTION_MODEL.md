@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Mikami: bounded reconstruction model"
 artifact_id: AFS_MIKAMI_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # Mikami: bounded reconstruction model
 
 Mikami (美上), right hand of Misuzu Henderson in the raider group Kasai, is modeled here as he is on the day in the tower, at the end of the second book. The model is bounded. No ordinary situation of his is told, four of his nine occasions are his own memory, and one scene was hidden from the author. The [reconstruction specification](../AFS_RECONSTRUCTION_SPECIFICATION.md) applies, and no rule is promoted.
-Nothing shows that this model predicts better than a page of facts, because no prediction test with separate readers was made for it. Only a retrospective comparison was made, by a judge who had chosen the hidden scene and knew it, and an audit of every rule. R3 had called an unplanned act unlikely, and in the hidden scene he draws and fires almost without thinking (SPR2:s033:p0973–0975); that exclusion is withdrawn. Of four informative points one was met, by the voice, two in part, and on one the model says nothing. All four rules stand, each bounded, which is the least that a model may have; R1 and R2 rest on the same scenes as R2 and R3 of Misuzu's model. Where separate readers predicted from models of other persons in this series, none did better than a page of facts.
+Nothing shows that this model predicts better than a page of facts, because no prediction test with separate readers was made for it. Only a retrospective comparison was made, by a judge who had chosen the hidden scene and knew it, and an audit of every rule. R3 had called an unplanned act unlikely, and in the hidden scene he draws and fires almost without thinking (SPR2:s033:p0973–0975); that exclusion is withdrawn. Of four informative points one was met, by the voice, two in part, and on one the model says nothing. All four rules stand, each bounded, which is the least that a model may have; R1 and R2 rest on the same scenes as R2 and R3 of Misuzu's model. Where readers predicted from a model, the models as a whole showed no advantage: for Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō the comparison was with a page of facts, for Ichizu and Taiga with readers who had only the openings of the scenes.
 
 ## 1. Header
 

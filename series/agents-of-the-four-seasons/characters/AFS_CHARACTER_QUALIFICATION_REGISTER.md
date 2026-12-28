@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Character qualification register"
 artifact_id: AFS_CHARACTER_QUALIFICATION_REGISTER
 artifact_type: character_qualification_audit
 series: agents-of-the-four-seasons
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -37,7 +37,7 @@ Rank, fame, length of appearance and praise by others were not counted. `QUALIFI
 
 For a model the text must bear at least four rules on two or more distinct occasions each. An occasion is a scene from its beginning to its end; two moments of one uninterrupted scene count once, and so does a moment that is told twice. `MODEL` and `MODEL_BOUNDED` stand here only for published models that kept four such rules after the audit. `MODEL_BOUNDED` means that one kind of situation or one side of life is missing, or that all the evidence comes from one plan or one journey; such a model says nothing about what is missing. `NO_MODEL` among qualified persons means that a portrait is possible and that rules would claim more regularity than has been shown. The first two versions of this register proposed rules and test scenes for 33 persons. The proposals had been made with the whole text in view, and for most persons a passage of the proposed test scene had also served to find a rule. They have been replaced by the rules of the models, which were written by authors who had seen neither this register nor the reserved scenes, and by the scenes named in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
-The state names the last book in which the person acts, or in which the past scenes that show the person are told. All outcomes hold for the eight books and are open to revision by a later one.
+The state names the last book in which the person acts, or in which the past scenes that show the person are told. It is the state of the portrait. A model is bound to the state at its own head, which is the same except for three persons: the models of Sanekazura and Shirahagi end with `AUT2` and that of Eisen with `DAWN`, because their later scenes were reserved for the test. Those models must not be used for `TWILIGHT`. All outcomes hold for the eight books and are open to revision by a later one.
 
 ## Table
 
@@ -65,14 +65,14 @@ The state names the last book in which the person acts, or in which the past sce
 | 20 | Kayō Zansetsu | COMPLETE_AT_BOUNDARY | MODEL | Zansetsu@SUM2 | First-person account, double part before four kinds of listeners, and a break in the pose when his sister is attacked |
 | 21 | Matsukaze Seiran | COMPLETE_AT_BOUNDARY | NO_MODEL | Seiran@SUM2 | History, office, telephone with an equal, and a tender call to his wife in one figure |
 | 22 | Fugeki Sōshi | COMPLETE_AT_BOUNDARY | NO_MODEL | Sōshi@DAWN | The polite refusal of the morning and its explanation in the evening correct each other |
-| 23 | Sanekazura Miyabi | COMPLETE_AT_BOUNDARY | MODEL | Sanekazura@TWILIGHT | The scolding caretaker had come to dislike caring for people, and does it gladly for this one child |
-| 24 | Shirahagi Koyoi | COMPLETE_AT_BOUNDARY | MODEL | Shirahagi@TWILIGHT | The gentle, literal young man wants to kill when the defenseless are attacked |
+| 23 | Sanekazura Miyabi | COMPLETE_AT_BOUNDARY | MODEL | Sanekazura@TWILIGHT; model Sanekazura@AUT2 | The scolding caretaker had come to dislike caring for people, and does it gladly for this one child |
+| 24 | Shirahagi Koyoi | COMPLETE_AT_BOUNDARY | MODEL | Shirahagi@TWILIGHT; model Shirahagi@AUT2 | The gentle, literal young man wants to kill when the defenseless are attacked |
 | 25 | Azami Kikka | COMPLETE_AT_BOUNDARY | NO_MODEL | Kikka@AUT2 | He calls Autumn a frightening god and later joins her guard |
 | 26 | Kodachi Taiga | COMPLETE_AT_BOUNDARY | MODEL_BOUNDED | Taiga@TWILIGHT | He speaks roughly of the person for whom he does everything, and he does not want to die |
 | 27 | Amane Teruyuki | COMPLETE_AT_BOUNDARY | NO_MODEL | Teruyuki@TWILIGHT | A submissive man who sees his daughter as a mission, shouts at a god, and attacks what he takes for a man-eating wolf with bare hands |
 | 28 | Nagayama Kojirō | COMPLETE_AT_BOUNDARY | NO_MODEL | Kojirō@TWILIGHT | The boastful friend feels indispensable and is the source of the leak |
 | 29 | Fugeki Shuri | COMPLETE_AT_BOUNDARY | NO_MODEL | Shuri@TWILIGHT | Five occasions from lunch boxes to the door of the sickroom, with a surprise that the earlier scenes prepare |
-| 30 | Fugeki Eisen | COMPLETE_AT_BOUNDARY | MODEL_BOUNDED | Eisen@TWILIGHT | The same man will not say that the rite may be left and, in the same conference, sends his daughter away and offers to lie for her |
+| 30 | Fugeki Eisen | COMPLETE_AT_BOUNDARY | MODEL_BOUNDED | Eisen@TWILIGHT; model Eisen@DAWN | The same man will not say that the rite may be left and, in the same conference, sends his daughter away and offers to lie for her |
 | 31 | Aboshi Tsubame | COMPLETE_AT_BOUNDARY | MODEL_BOUNDED | Tsubame@SUM2 | The bright helper of Spring reports to his employer that the delay of the travelers has failed, and asks whether he may hurt a prisoner |
 | 32 | Fugeki Tōko | COMPLETE_AT_BOUNDARY | NO_MODEL | Tōko@SUM2 before the fall | Two listeners hear two different women, and both are remembered by one of them |
 | 33 | Yukiyanagi Kōbai | COMPLETE_AT_BOUNDARY | NO_MODEL | Kōbai@SPR2, dead since Hinagiku's early childhood | A passage in her own voice and a farewell to her child show a person who learned feeling by imitation |
@@ -454,7 +454,7 @@ In the hospital he asks Kaya in courteous words to leave; some hours later he re
 
 #### 23. Sanekazura Miyabi
 
-`AFS-P-SANEKAZURA`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL. State: Sanekazura@TWILIGHT.
+`AFS-P-SANEKAZURA`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL. State of the portrait: Sanekazura@TWILIGHT; state of the model: Sanekazura@AUT2.
 
 A picnic under the cherry trees and the afternoon after it, a drive, a whispered talk with Rindō in the hotel about Nadeshiko's sleep and her parents, the shooting, the hospital and the arrival at an inn in May show her from outside, and the hospital chapter also from within. She corrects superiors, comforts the child, is touchy with Rindō about her height, and yields when Shirahagi insists on her rest. A generic motherly attendant is ruled out by what the narration tells of her youth: as a child she ran a large household and was proud of being needed, understood in her middle teens that she was being used, went to work in the main hall against her parents' will, had come to dislike caring for others, and does it gladly for this one person (AUT2:s013:p0013–0056).
 
@@ -466,7 +466,7 @@ A picnic under the cherry trees and the afternoon after it, a drive, a whispered
 
 #### 24. Shirahagi Koyoi
 
-`AFS-P-SHIRAHAGI`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL. State: Shirahagi@TWILIGHT.
+`AFS-P-SHIRAHAGI`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL. State of the portrait: Shirahagi@TWILIGHT; state of the model: Shirahagi@AUT2.
 
 He is shown at a picnic, in a talk about belief while Rindō prepares the journey, reporting a doubt on the road, at a farewell beside the car, during the attack, at the hospital and among the ruins. With seniors he is modest and slow to speak; about their health he is stubborn; with Nadeshiko he is at once a worshipper and a companion over sweets. The mild simpleton is excluded in two ways: he beats a man far beyond need and remembers nothing of it, which the narration connects with the man's likeness to his former father, and he later proposes to kill captured men; and he reports an exact observation although it is inconvenient.
 
@@ -540,7 +540,7 @@ She complains to Yuzuru about her husband's remark on her lunches, quarrels with
 
 #### 30. Fugeki Eisen
 
-`AFS-P-EISEN`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL_BOUNDED. State: Eisen@TWILIGHT.
+`AFS-P-EISEN`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL_BOUNDED. State of the portrait: Eisen@TWILIGHT; state of the model: Eisen@DAWN.
 
 He is ironical with his wife, brisk and exact at the landslide, helpless beside his silent daughter, torn in the conference of the gods, and decisive as soon as a plan exists. His wife hears mockery, his daughter hears tasks, the people at headquarters hear a lie that he has prepared. He weeps when asked whether the rite must take place and still does not say that it may be left; that he breaks the rule in the same conference excludes the simple picture of a dutiful clansman, and that he does not think of danger to Kaya's own life excludes that of an attentive father.
 
@@ -1044,7 +1044,7 @@ He blames her for the abduction in Kashū, enjoys her discomfort about her famil
 
 ## Open points
 
-- **Worth of the models.** No model has been shown to predict better than a page of facts about the same person. They are ordered records of attested conduct and not instruments of prediction.
+- **Worth of the models.** The models have shown no advantage in prediction, neither for six persons against a page of facts nor for two against readers who had only the openings of the scenes. They are ordered records of attested conduct and not instruments of prediction.
 - **Promotion of rules.** No rule is promoted. A second crew that has not read these documents could test the rules prospectively on later books.
 - **Children.** Nadeshiko, Liam and Kaya are bound to their age in the books. Their models should not be used for later years, and the long imagined future in `AUT2` is not evidence for Nadeshiko.
 - **Qualified persons nearest to the line, after the five named above.** Shungetsu, whose conduct after Kōbai's death is known from short remarks and reports, and Louise, whose evidence lies in one day.

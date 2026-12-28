@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Validation record of the reconstruction m
 artifact_id: AFS_RECONSTRUCTION_VALIDATION
 artifact_type: character_reconstruction_validation
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -21,7 +21,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 # Validation record of the reconstruction models
 
-**No model has been shown to predict better than a page of facts about the same person.** In the test with fixed alternatives, for six persons and 29 questions about conduct, readers who had only the model gave the true answer 44.4 of 100 points on average, and readers who had only a page of facts gave it 44.7. Their first choice was right 23 and 24 times. In the pilot with two other persons, whose answers were free and were judged afterward, model and control did equally well. No rule of any model is promoted.
+**No model has been shown to predict better than a page of facts about the same person.** In the test with fixed alternatives, for six persons and 29 questions about conduct, readers who had only the model gave the true answer 44.4 of 100 points on average, and readers who had only a page of facts gave it 44.7. Their first choice was right 23 and 24 times. For single persons the figures differ in both directions: the model was ahead for Hinagiku and Ayame, level for Ruri, and behind for Sakura, Renri and Raichō. Four or five questions for each person cannot show that any of these differences is real. In the pilot with two other persons the control was a different one: its readers had no page of facts and only the openings of the scenes. The answers were free and were judged afterward, and model and control did about equally well. No rule of any model is promoted.
 
 The twenty-six published models are therefore offered as ordered records of attested conduct: each rule says on how many distinct occasions it rests, what speaks against it and where it ends. They are not offered as instruments of prediction. For seven further persons a model had been proposed and none is published. Four were given up when the tests were designed, because too little would have remained outside the reserved scenes: Matsukaze Seiran, Fugeki Sōshi, Nagayama Kojirō and Chloe. Three models were written and withheld after the audit, because fewer than four rules stood: Azami Kikka, Fugeki Shuri and Evan Bell. The reasons stand below and in the [register](../characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md).
 
@@ -714,12 +714,26 @@ The model was dropped when the test was designed, before anything had been writt
 
 ## What the audits show together
 
-The 26 published models hold 215 rules in the wording that the audits left. 201 of them rest on two or more distinct occasions, and 14 record what was seen once. The audits passed 58 as they stood and 151 with a bound. For 152 rules no reserved scene gave an opportunity. In 13 a reserved scene contradicted the rule or a part of its first wording, and in 11 it supported the rule; each of the others was met in part, or the scene did not decide. None of the supported outcomes would have surprised a reader who had only the facts, or it was too small or too dependent on its judge to count, so that no rule is promoted.
+The 26 published models hold 219 rules in the wording that the audits left. 201 of them rest on two or more distinct occasions, and 18 record what was seen once.
+
+| Result of the audit | Rules |
+| --- | ---: |
+| `PASS` | 58 |
+| `PASS_WITH_BOUND` | 151 |
+| `INSUFFICIENT_EVIDENCE` as a rule of habit; three are kept as single observations, and one, Taiga's R6, was narrowed to what two occasions show | 4 |
+| Single reactions that their author had already graded `OBSERVED`, and which the auditor left so: Zansetsu's R10 to R13, Tsubame's R8 and R9 | 6 |
+| **All** | **219** |
+
+For 156 rules no reserved scene gave an opportunity. In 13 a reserved scene contradicted the rule or a part of its first wording, and in 11 it supported the rule, one of them (Renri's R2) in both ways; each of the other 40 was met in part, or the scene did not decide. The first version of this record gave the totals as 215, 14 and 152, because the two rows that hold several single reactions had been counted as one rule each; the results of the rules themselves are unchanged. Shirahagi's table also lists two violent acts that are not rules and are not counted. None of the supported outcomes would have surprised a reader who had only the facts, or it was too small or too dependent on its judge to count, so that no rule is promoted.
 
 - **The rules are sound as descriptions and weak as forecasts.** Most were kept with a bound, because an occasion belonged to one day or one plan, had been counted twice, or did not show the trigger. Few could be put to a test at all: a scene that is withheld seldom repeats the very situation from which a rule was drawn.
 - **Where models and scenes agreed, the agreement came mostly from the dispositions, the relations and the voice**, which the monographs describe as well, and seldom from the numbered rules.
 - **The failures have a pattern.** A rule drawn from conduct in danger was carried into ordinary life; a rule about friends was carried over to strangers; a manner was promised where the text shows several. The corrected wordings name the condition. They were made after the fact and are untested.
 - **The models do not know what they do not know.** In several of them a matter that the text leaves open was missing from the list of what the model declines to answer. These gaps were filled when the audits found them; others will remain.
+
+## Receipts
+
+The redacted texts, the reserved scenes with their fixed outcomes, the questions, every distribution of points and every free answer with its time, the judgments and the lists of corrections are kept privately with the owner, because they contain source text. They are 3,499 files. The list of their SHA-256 digests has itself the digest `d0f336b189f3993ecc26570de71cac530ba38382c399baa40c772be388b22104`, so that it can be shown later that nothing was changed.
 
 ## Limits of this validation
 

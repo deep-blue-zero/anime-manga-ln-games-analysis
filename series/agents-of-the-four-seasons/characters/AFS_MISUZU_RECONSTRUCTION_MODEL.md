@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Misuzu Henderson: bounded reconstruction 
 artifact_id: AFS_MISUZU_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # Misuzu Henderson: bounded reconstruction model
 
 Misuzu Henderson (観鈴), head of the raider group Kasai, is modeled here as she is on the day in the tower, at the end of the second book. The model is bounded. No ordinary situation of hers is told, her youth and marriage are known only from Mikami's memory, and one of her scenes was hidden from the author. The [reconstruction specification](../AFS_RECONSTRUCTION_SPECIFICATION.md) applies, and no rule is promoted.
-Nothing shows that this model predicts better than a page of facts, because no prediction test with separate readers was made for it. Only a retrospective comparison was made, by a judge who had chosen the hidden scene and knew it, and an audit of every rule. Of five informative points three were met only in part: the model did not foresee that she slights Hinagiku's clothes in one breath with her praise, that she goes on bargaining while Mikami fights, or that a smile unsettles her (SPR2:s033:p0920–0944; SPR2:s033:p0994–1003; SPR2:s033:p1081–1088). Two were met: she demands gratitude, and she answers reproaches with her own childhood (SPR2:s033:p1014–1017; SPR2:s033:p1064–1075). All four rules stand, three of them bounded, which is the least that a model may have; R2 and R3 rest on the same scenes as R1 and R2 of Mikami's model. Where separate readers predicted from models of other persons in this series, none did better than a page of facts.
+Nothing shows that this model predicts better than a page of facts, because no prediction test with separate readers was made for it. Only a retrospective comparison was made, by a judge who had chosen the hidden scene and knew it, and an audit of every rule. Of five informative points three were met only in part: the model did not foresee that she slights Hinagiku's clothes in one breath with her praise, that she goes on bargaining while Mikami fights, or that a smile unsettles her (SPR2:s033:p0920–0944; SPR2:s033:p0994–1003; SPR2:s033:p1081–1088). Two were met: she demands gratitude, and she answers reproaches with her own childhood (SPR2:s033:p1014–1017; SPR2:s033:p1064–1075). All four rules stand, three of them bounded, which is the least that a model may have; R2 and R3 rest on the same scenes as R1 and R2 of Mikami's model. Where readers predicted from a model, the models as a whole showed no advantage: for Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō the comparison was with a page of facts, for Ichizu and Taiga with readers who had only the openings of the scenes.
 
 ## 1. Header
 

@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Iwaizuki Nadeshiko: reconstruction model"
 artifact_id: AFS_NADESHIKO_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # Iwaizuki Nadeshiko: reconstruction model
 
 Iwaizuki Nadeshiko (祝月撫子) is the Agent of Autumn, a child who can take life from living things and give it to others. This model covers her from the age of five to the age of eight and extends to no later age. It states what she does in recurring situations, how she speaks and where the visible text gives no answer. It rests on 38 occasions in all eight books; three more were hidden from the author. She is a neglected child on whom adults place the duties of a goddess, and several rules below describe what that has taught her rather than what is good for her.
-No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with two scenes that its author had not seen, the midnight talk by screen (`DAWN:s026:p0200–0370`) and the arrival at the inn (`TWILIGHT:s016:p0219–0351`), and audited every rule against the full text. Of seven informative points five were met only in part and two were supported, one of these a matter of voice. The model had not foreseen that she names the limits of her power unasked, that she counts years of shared mornings as a debt, or that she breaks off an unasked confession. Of eleven rules two were withdrawn and one was joined to another; no rule is promoted. Where a prediction test was made, for Ichizu, Taiga, Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō, no model did better than a page of facts.
+No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with two scenes that its author had not seen, the midnight talk by screen (`DAWN:s026:p0200–0370`) and the arrival at the inn (`TWILIGHT:s016:p0219–0351`), and audited every rule against the full text. Of seven informative points five were met only in part and two were supported, one of these a matter of voice. The model had not foreseen that she names the limits of her power unasked, that she counts years of shared mornings as a debt, or that she breaks off an unasked confession. Of eleven rules two were withdrawn and one was joined to another; no rule is promoted. Where readers predicted from a model, the models as a whole showed no advantage: for Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō the comparison was with a page of facts, for Ichizu and Taiga with readers who had only the openings of the scenes.
 
 ## 1. Header
 

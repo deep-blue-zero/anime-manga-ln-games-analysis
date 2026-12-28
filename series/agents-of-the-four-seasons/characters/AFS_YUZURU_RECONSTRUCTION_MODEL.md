@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Fugeki Yuzuru: reconstruction model"
 artifact_id: AFS_YUZURU_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # Fugeki Yuzuru: reconstruction model
 
 Fugeki Yuzuru is the keeper of Fugeki Kaya, the Archer of Dawn. He took the office from his father Sōshi at seventeen or eighteen and is about twenty in Reimei 20, when Kaya is sixteen. He drives her to school, climbs the mountain with her every night, and can make others see illusions. This model states what he can be expected to do and say under named conditions, and where nothing can be expected. It rests on 22 of his 24 occasions; two were reserved.
-No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with two scenes of May 31 that its author had not seen, at the school gate and in a parking lot, and audited the rules against the full text. No rule was supported. One was contradicted: at the gate a word of Kaya's displeases him and he shows it at once, so that R5 is now confined to one day in early summer. Of seven informative points one contradicts the model, three fit in part, and on three, among them his shout from fear for her, it is silent. No rule was promoted. Where a prediction test was made, for Ichizu, Taiga, Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō, no model did better than a page of facts.
+No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with two scenes of May 31 that its author had not seen, at the school gate and in a parking lot, and audited the rules against the full text. No rule was supported. One was contradicted: at the gate a word of Kaya's displeases him and he shows it at once, so that R5 is now confined to one day in early summer. Of seven informative points one contradicts the model, three fit in part, and on three, among them his shout from fear for her, it is silent. No rule was promoted. Where readers predicted from a model, the models as a whole showed no advantage: for Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō the comparison was with a page of facts, for Ichizu and Taiga with readers who had only the openings of the scenes.
 
 ## 1. Header
 

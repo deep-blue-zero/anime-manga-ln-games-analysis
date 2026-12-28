@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Kayō Hinagiku: reconstruction model"
 artifact_id: AFS_HINAGIKU_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -23,7 +23,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 This model describes how Kayō Hinagiku, Agent of Spring, can be expected to act and speak at the time of the eighth book. It covers the self that speaks after the break under captivity and that calls the earlier girl dead. The girl of six and the years of captivity supply no rule. Numbers such as H33 refer to the neutral list of her occasions, and each section states the period for which it holds.
 
-This model gave no advantage in its test. Two scenes of the eighth book were withheld from its author, and readers who had either the model alone or a page of facts of about 1,000 words distributed 100 points among fixed alternatives. For the two persons of Spring together, the true answer to ten questions about conduct received 48 points on average with the models and 49 with the fact pages; the first choice was right 8 times with the models and 9 times with the fact pages. For Hinagiku alone it was 49 against 43 points and 4 of 5 with both, which is too little to show a difference. Both readers missed what she fears in silence (TWILIGHT:s033:p0133), and neither abstained on the question that the text leaves open. In a later comparison by a judge who knew the outcomes, R6 stood up to a scene that could have refuted it, R2 did so in part, and no rule covered her loud reproach to a friend. The wording has been corrected since then.
+This model showed no dependable advantage in its test. Two scenes of the eighth book were withheld from its author, and readers who had either the model alone or a page of facts of about 1,000 words distributed 100 points among fixed alternatives. For the two persons of Spring together, the true answer to ten questions about conduct received 48 points on average with the models and 49 with the fact pages; the first choice was right 8 times with the models and 9 times with the fact pages. For Hinagiku alone it was 49 against 43 points and 4 of 5 with both, which is too little to show a difference. Both readers missed what she fears in silence (TWILIGHT:s033:p0133), and neither abstained on the question that the text leaves open. In a later comparison by a judge who knew the outcomes, R6 stood up to a scene that could have refuted it, R2 did so in part, and no rule covered her loud reproach to a friend. The wording has been corrected since then.
 
 ## Header
 

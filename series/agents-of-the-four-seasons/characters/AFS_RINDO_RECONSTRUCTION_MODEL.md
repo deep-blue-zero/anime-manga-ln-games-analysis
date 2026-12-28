@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Azami Rindō: reconstruction model"
 artifact_id: AFS_RINDO_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # Azami Rindō: reconstruction model
 
 Azami Rindō (阿左美竜胆) is the attendant guard of the Agent of Autumn, Iwaizuki Nadeshiko, a child of seven in the first book and of eight from AUT1 on. This model states what he does in recurring situations, how he speaks and where the visible text gives no answer. It rests on 44 occasions in all eight books, one of them visible only in part; two more were hidden from the author. His care for the child and his pressure on her are described side by side, because the text shows both.
-No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with two scenes that its author had not seen, the midnight talk by screen (`DAWN:s026:p0200–0370`) and the arrival at the inn (`TWILIGHT:s016:p0219–0351`), and audited every rule against the full text. Of five informative points none was fully supported: three were met in part, one could not be decided because R9 was worded too loosely, and one gave the rules no opportunity. One of ten rules was withdrawn, and R1, R9 and R10 were bounded; no rule is promoted. Where a prediction test was made, for Ichizu, Taiga, Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō, no model did better than a page of facts.
+No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with two scenes that its author had not seen, the midnight talk by screen (`DAWN:s026:p0200–0370`) and the arrival at the inn (`TWILIGHT:s016:p0219–0351`), and audited every rule against the full text. Of five informative points none was fully supported: three were met in part, one could not be decided because R9 was worded too loosely, and one gave the rules no opportunity. One of ten rules was withdrawn, and R1, R9 and R10 were bounded; no rule is promoted. Where readers predicted from a model, the models as a whole showed no advantage: for Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō the comparison was with a page of facts, for Ichizu and Taiga with readers who had only the openings of the scenes.
 
 ## 1. Header
 

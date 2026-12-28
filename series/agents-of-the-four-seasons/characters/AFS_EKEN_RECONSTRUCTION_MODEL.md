@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Fugeki Eken: reconstruction model"
 artifact_id: AFS_EKEN_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # Fugeki Eken: reconstruction model
 
 Fugeki Eken (巫覡慧剣) is the keeper of Kaguya, the Archer of Dusk. He came to him at fourteen and is seventeen in the eighth book. The model describes how he acts when Kaguya is absent, displeased, praised or in need, and how he meets people whom he has harmed. Much of the evidence comes from one troubled summer, the affair of the wolf and one day of abduction; ordinary days are fewer. Occasions are cited as E1 to E30 after the project's list. Two of them, E16 (DAWN:s026:p0001–0202) and E20 (AUT1:s018:p0443–0515), were withheld from the author and are cited below only as learned from the test.
-A validator who knew these two scenes afterward compared the finished model with them and audited every rule against its passages; this was no blind prediction, and no test with separate readers was made. Of five informative points the model foresaw none fully and three in part. One goes against a rule as it was first worded: when Kaguya warns him in an ordinary hour, he does not ask whether he is disliked but contradicts cheerfully and is glad to be worried about (AUT1:s018:p0503–0512). It also missed that he cuts off the thought of Kaguya's death (DAWN:s026:p0135–0141). No rule was confirmed. Where such a test with readers was made, for eight other persons of the series, no model was shown to predict better than a page of facts. This model is therefore an ordered record of attested conduct and has not been shown to add anything to prediction. The audit left six of eleven rules; their present wording is untested.
+A validator who knew these two scenes afterward compared the finished model with them and audited every rule against its passages; this was no blind prediction, and no test with separate readers was made. Of five informative points the model foresaw none fully and three in part. One goes against a rule as it was first worded: when Kaguya warns him in an ordinary hour, he does not ask whether he is disliked but contradicts cheerfully and is glad to be worried about (AUT1:s018:p0503–0512). It also missed that he cuts off the thought of Kaguya's death (DAWN:s026:p0135–0141). No rule was confirmed. Where readers predicted from a model, the models as a whole showed no advantage: for Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō the comparison was with a page of facts, for Ichizu and Taiga with readers who had only the openings of the scenes. This model is therefore an ordered record of attested conduct and has not been shown to add anything to prediction. The audit left six of eleven rules; their present wording is untested.
 
 ## 1. Header
 

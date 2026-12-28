@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Kayō Zansetsu: reconstruction model"
 artifact_id: AFS_ZANSETSU_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # Kayō Zansetsu: reconstruction model
 
 Kayō Zansetsu (花葉残雪, かようざんせつ) is the elder half-brother of the Spring Agent Kayō Hinagiku and, under the name Fukuryō Dōji (伏竜童子), an information broker. This model says how he is likely to act and speak at the end of the fourth book, on October 23 of Reimei 20 (`Zansetsu@SUM2`). Scenes with him occur only in `SUM1` and `SUM2`, the two volumes of one story. The scenes used are one from his childhood, four from July 22 to 24 and two from October 23, so that five of the nine rules are shown only on July 22 to 24, the days of one plan.
-No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with one telephone call that its author had not seen, and audited the rules against the full text. No rule was supported by the call. Of its three informative points the model is silent on one, leaves the second open (whether Zansetsu admits a double game to an ally who finds him out), and fits the third only in its remarks on attachment. Another hidden passage limits the rule that he refuses to answer for others. Nine rules keep two occasions, seven of them with limits. Where a prediction test was made, for Ichizu, Taiga, Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō, no model did better than a page of facts.
+No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with one telephone call that its author had not seen, and audited the rules against the full text. No rule was supported by the call. Of its three informative points the model is silent on one, leaves the second open (whether Zansetsu admits a double game to an ally who finds him out), and fits the third only in its remarks on attachment. Another hidden passage limits the rule that he refuses to answer for others. Nine rules keep two occasions, seven of them with limits. Where readers predicted from a model, the models as a whole showed no advantage: for Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō the comparison was with a page of facts, for Ichizu and Taiga with readers who had only the openings of the scenes.
 
 ## 1. Header
 

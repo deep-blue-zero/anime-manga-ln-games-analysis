@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Fugeki Kaguya: reconstruction model"
 artifact_id: AFS_KAGUYA_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # Fugeki Kaguya: reconstruction model
 
 Fugeki Kaguya (巫覡輝矢), a man in his thirties, brings the night to Yamato as Archer of Dusk and is bound to the island Ryūgū. The model describes how he acts in the situations in which the books show him: with younger people in need, with the institutions that manage him, under threat, and at home. Occasions are cited as K1 to K36 after the project's list of occasions. Two of them, K19 (DAWN:s026:p0001–0202) and K23 (AUT1:s018:p0443–0515), were withheld from the author and are cited below only as learned from the test.
-A validator who knew these two scenes afterward compared the finished model with them and audited every rule against its passages; this was no blind prediction, and no test with separate readers was made. Of nine informative points the model foresaw none fully and five in part. It missed that he first asks himself whether his own upbringing of Eken is at fault (AUT1:s018:p0496–0500), and that he tells Eken his doubt aloud and lets Kaya overhear it (DAWN:s026:p0092–0114). No rule was confirmed. Where such a test with readers was made, for eight other persons of the series, no model was shown to predict better than a page of facts. This model is therefore an ordered record of attested conduct and has not been shown to add anything to prediction. The audit left seven of eleven rules; their present wording is untested.
+A validator who knew these two scenes afterward compared the finished model with them and audited every rule against its passages; this was no blind prediction, and no test with separate readers was made. Of nine informative points the model foresaw none fully and five in part. It missed that he first asks himself whether his own upbringing of Eken is at fault (AUT1:s018:p0496–0500), and that he tells Eken his doubt aloud and lets Kaya overhear it (DAWN:s026:p0092–0114). No rule was confirmed. Where readers predicted from a model, the models as a whole showed no advantage: for Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō the comparison was with a page of facts, for Ichizu and Taiga with readers who had only the openings of the scenes. This model is therefore an ordered record of attested conduct and has not been shown to add anything to prediction. The audit left seven of eleven rules; their present wording is untested.
 
 ## 1. Header
 

@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Shirahagi Koyoi: reconstruction model"
 artifact_id: AFS_SHIRAHAGI_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # Shirahagi Koyoi: reconstruction model
 
 Shirahagi Koyoi (白萩今宵) is a guard in the household of the Agent of Autumn, Iwaizuki Nadeshiko, twenty years old and regularly taken for thirty. This model states what he does in recurring situations of his service, how he speaks and where the visible text gives no answer. It rests on fourteen occasions in AUT1 and AUT2, nine of them in one week of April; one more was hidden from the author. No scene shows him off duty or with his mother.
-No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with the one scene that its author had not seen, the arrival at the inn (`TWILIGHT:s016:p0253–0263`), and audited every rule against the full text. The scene is a trifle about luggage. Of two informative points one was met only in part, because the model had called a remark about the load unlikely, and one was supported: he takes the luggage over although he has been told to go ahead, which a reader with the facts alone would also expect. Of seven rules two were withdrawn: R1 described a guard's duty, and R5 joined two unlike acts of violence, which are now stated as facts. The model is a small one; no rule is promoted. Where a prediction test was made, for Ichizu, Taiga, Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō, no model did better than a page of facts.
+No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with the one scene that its author had not seen, the arrival at the inn (`TWILIGHT:s016:p0253–0263`), and audited every rule against the full text. The scene is a trifle about luggage. Of two informative points one was met only in part, because the model had called a remark about the load unlikely, and one was supported: he takes the luggage over although he has been told to go ahead, which a reader with the facts alone would also expect. Of seven rules two were withdrawn: R1 described a guard's duty, and R5 joined two unlike acts of violence, which are now stated as facts. The model is a small one; no rule is promoted. Where readers predicted from a model, the models as a whole showed no advantage: for Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō the comparison was with a page of facts, for Ichizu and Taiga with readers who had only the openings of the scenes.
 
 ## 1. Header
 

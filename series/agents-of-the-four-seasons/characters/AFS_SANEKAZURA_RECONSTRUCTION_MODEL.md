@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Sanekazura Miyabi: reconstruction model"
 artifact_id: AFS_SANEKAZURA_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # Sanekazura Miyabi: reconstruction model
 
 Sanekazura Miyabi (真葛美夜日) is head of the maids in the household of the Agent of Autumn, Iwaizuki Nadeshiko, and a woman in her thirties whom strangers take for younger. This model states what she does in recurring situations of her service, how she speaks and where the visible text gives no answer. It rests on eleven occasions in AUT1 and AUT2, seven of them on three consecutive days in April; one more was hidden from the author. All show her at work or with colleagues; no scene shows her with her family.
-No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with the one scene that its author had not seen, the arrival at the inn (`TWILIGHT:s016:p0253–0263`), and audited every rule against the full text. The scene is a trifle about luggage. All three informative points were met only in part: she gives in at the second word, where the model had called quick consent unlikely. Of six rules one was withdrawn and five were bounded, so that the model is a small one; no rule is promoted. Where a prediction test was made, for Ichizu, Taiga, Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō, no model did better than a page of facts.
+No prediction test with separate readers was made. A validator who knew the outcome compared the model afterward with the one scene that its author had not seen, the arrival at the inn (`TWILIGHT:s016:p0253–0263`), and audited every rule against the full text. The scene is a trifle about luggage. All three informative points were met only in part: she gives in at the second word, where the model had called quick consent unlikely. Of six rules one was withdrawn and five were bounded, so that the model is a small one; no rule is promoted. Where readers predicted from a model, the models as a whole showed no advantage: for Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō the comparison was with a page of facts, for Ichizu and Taiga with readers who had only the openings of the scenes.
 
 ## 1. Header
 

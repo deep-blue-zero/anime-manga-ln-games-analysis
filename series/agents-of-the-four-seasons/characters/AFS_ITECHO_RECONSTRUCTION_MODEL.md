@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Kangetsu Itechō: reconstruction model"
 artifact_id: AFS_ITECHO_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 # Kangetsu Itechō: reconstruction model
 
 Kangetsu Itechō (寒月凍蝶), attendant guard of the Agent of Winter, is modeled here in the state that he has reached in June of Reimei 21. The document states conditional rules under the [reconstruction specification](../AFS_RECONSTRUCTION_SPECIFICATION.md). Its author worked from a copy in which two of his scenes were hidden, among them his only scene in the fifth book. No rule is promoted.
-Nothing shows that this model predicts better than a page of facts, because no prediction test with separate readers was made for it. Only a retrospective comparison was made, by a judge who had chosen the hidden scenes and knew them, and an audit of every rule. No rule foresaw a point fully. Of ten informative points the model was silent on three, among them that he promises Winter's help before he tells Rōsei (DAWN:s033:p0003; DAWN:s033:p0021–0028); six were met in part; one was met fully, by the dispositions and the ordinary life described here and not by a rule. Two of eleven rules rest on a single day each and are now only observations; five others were bounded. Where separate readers predicted from models of other persons in this series, none did better than a page of facts.
+Nothing shows that this model predicts better than a page of facts, because no prediction test with separate readers was made for it. Only a retrospective comparison was made, by a judge who had chosen the hidden scenes and knew them, and an audit of every rule. No rule foresaw a point fully. Of ten informative points the model was silent on three, among them that he promises Winter's help before he tells Rōsei (DAWN:s033:p0003; DAWN:s033:p0021–0028); six were met in part; one was met fully, by the dispositions and the ordinary life described here and not by a rule. Two of eleven rules rest on a single day each and are now only observations; five others were bounded. Where readers predicted from a model, the models as a whole showed no advantage: for Hinagiku, Sakura, Ruri, Ayame, Renri and Raichō the comparison was with a page of facts, for Ichizu and Taiga with readers who had only the openings of the scenes.
 
 ## 1. Header
 
