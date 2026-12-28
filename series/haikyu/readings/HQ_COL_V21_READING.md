@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 21 Deep Reading"
 artifact_id: HQ_COL_V21_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2026-12-27: the name of Jōzenji's coach corrected, Anabara for Anahara, in sections 4, 8 and 11 (HQ-R-0380); nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -229,7 +230,7 @@ The evening of the same day belongs to the adults. Ukai says that the boys have 
 
 At Shiratorizawa the third-years resign. The vice-captain Soekawa Jin, named here for the first time, thinks the handover complete when Ushijima asks for a word (`i0194`). He goes from one to the next. Kawanishi is to be the heart of the block 「天童/なき後」 (“after Tendō / is no more”), at which Tendō protests that this is how one speaks of the dead (`i0195`). Of Shirabu he says that the shape of the team now depends on him, 「うちに弱い/スパイカーは居ない/きっちり/生かしてやれ」 (“we have no weak / spikers. / see that you / bring them out properly”) (`i0196`). He had once asked this setter to use *him*; now the setter is to bring out the others. Then he goes on from junior to junior until Semi asks whether he means to do them all. The friends are astonished: 「ていうか/よく見てたね!?」 (“or rather, / you've been watching / closely!?”) (`i0197`).
 
-Goshiki waits. He counts up his own failings and is ashamed of having talked so big about being the ace. What he gets is no fault to correct: 「五色」 (“Goshiki”), 「頼むぞ」 (“I'm counting on you”) (`i0197`). It is the everyday word of the court, the same that Narita had called to Tsukishima (`i0075`); its weight here comes from what precedes it. He answers 「―はいっ!!!」 (“—yes!!!”) in tears (`i0198`). After the juniors' thanks Ushijima takes off his jacket: 「…じゃあ/100本サーブだな」 (“...well then, / a hundred serves”) (`i0199–i0200`). A telephone call interrupts Washijō; it is Coach Anahara of Jōzenji, and the page does not say what he wants (`i0200`).
+Goshiki waits. He counts up his own failings and is ashamed of having talked so big about being the ace. What he gets is no fault to correct: 「五色」 (“Goshiki”), 「頼むぞ」 (“I'm counting on you”) (`i0197`). It is the everyday word of the court, the same that Narita had called to Tsukishima (`i0075`); its weight here comes from what precedes it. He answers 「―はいっ!!!」 (“—yes!!!”) in tears (`i0198`). After the juniors' thanks Ushijima takes off his jacket: 「…じゃあ/100本サーブだな」 (“...well then, / a hundred serves”) (`i0199–i0200`). A telephone call interrupts Washijō; it is Coach Anabara of Jōzenji, and the page does not say what he wants (`i0200`).
 
 At Karasuno a classmate supposes that Hinata will be allowed to carry the bags (`i0202`). Yachi draws a poster for the club in the break. One classmate finds it hard that this, too, should be a manager's work. The other, who has been watching her, answers 「さぁ…/―でも」 (“who knows... / —but”), 「なんか/楽しそうだ」 (“somehow / it looks like fun”) (`i0203`). In the club room Hinata vows to beat Nekoma, and Kageyama points out that Nekoma would first have to win a place (`i0204–i0205`).
 
@@ -325,7 +326,7 @@ These are thirteen points for Karasuno and ten for Shiratorizawa. In this volume
 
 **Counterexamples.** Words do not always help. Tanaka's advice, recalled, is followed by the one serve of Yamaguchi's that is received perfectly, and Tsukishima's 「ストレートを!!」 (“the straight!!”) reaches Azumane too late (`i0038–i0039`, `i0149`).
 
-**Limits of identification.** Not settled are: which blocker beside Azumane jumps at `i0060`; whose words stand beside Ōhira at `i0038` and over the three runners at `i0093–i0094`; how much Hinata intends when the ball strikes him at `i0149`; whether his 「全然」 (“not at all” or “perfectly”) at `i0177` complains or reassures; who the second diver at `i0167` is; what Anahara wants (`i0200`).
+**Limits of identification.** Not settled are: which blocker beside Azumane jumps at `i0060`; whose words stand beside Ōhira at `i0038` and over the three runners at `i0093–i0094`; how much Hinata intends when the ball strikes him at `i0149`; whether his 「全然」 (“not at all” or “perfectly”) at `i0177` complains or reassures; who the second diver at `i0167` is; what Anabara wants (`i0200`).
 
 ## 9. Claims
 
@@ -386,7 +387,7 @@ The full record of findings is in [`HQ-TX-0021`](../ledgers/HQ_TRANSACTIONS_V21_
 **Open questions.**
 
 1. Do Nekoma or Fukurōdani, or both by some way, reach the national tournament, and does the match that Karasuno and Nekoma wish for take place?
-2. What does Anahara want of Washijō, and does Washijō's judgement of Hinata have consequences?
+2. What does Anabara want of Washijō, and does Washijō's judgement of Hinata have consequences?
 3. Does Tsukishima go on wanting, and does he say so to anybody?
 4. Will Hinata wait again, and does the pair speak of it?
 5. What does the journey cost the third-years, and what becomes of Goshiki and Shirabu without Ushijima?

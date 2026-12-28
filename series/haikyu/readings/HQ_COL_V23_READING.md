@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 23 Deep Reading"
 artifact_id: HQ_COL_V23_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2026-12-27: the name of Jōzenji's coach corrected, Anabara for Anahara, in section 11 (HQ-R-0380); nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -350,7 +351,7 @@ The full record of findings is in [`HQ-TX-0023`](../ledgers/HQ_TRANSACTIONS_V21_
 1. What does Kageyama's absence, or what he brings back, do to Hinata, who is certain of his ball?
 2. Does Lev hold his arms still when Yaku is behind him again?
 3. What does Kenma do with his wish, now that the meeting is possible?
-4. Was Takeda's telephone call the only one? What Anahara wants of Washijō (V21, image 200) is not taken up here.
+4. Was Takeda's telephone call the only one? What Anabara wants of Washijō (V21, image 200) is not taken up here.
 5. The questions of V21 on Tsukishima's wish and on Karasuno's third-years are untouched.
 
 **Limits and completion.** One edition; prior familiarity of the principal; the uncertain identifications of section 8. The match, begun in V22, is complete. The next unit is HQ-COL-V24.
