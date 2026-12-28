@@ -141,12 +141,12 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: FORM-2026-12-28J
 ---
 
 # X and Zero: Godhood, Fate, and the Limit of Public Will
 
-> **Current reading · AV-2026-12-28I.** See [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for the working day, pursuit, history, coin and tournament. Compare [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) on the customer and the man in white and [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) on the dates and the monument. §§15–20 distinguish what X, A-Hu and the voices in the square each contribute. §§22, 24 and 45 test their images against the sound of the snap.
+> **Current reading · FORM-2026-12-28J.** See [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for the working day, pursuit, history, coin and tournament. Compare [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) on the customer and the man in white and [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) on the dates and the monument. §§15–20 distinguish what X, A-Hu and the voices in the square each contribute. §§22, 24 and 45 test their images against the sound of the snap. See §29 on the cost of remaining anonymous.
 
 ## 0. Authority, scope, and reading rule
 
@@ -998,6 +998,10 @@ Dark customer to white figure in the pavement. The tile seam goes through X's fa
 A-Hu accepts sole credit for destroying an organization. FOCUS had given the media a large part in stopping the property abuses. X appears smiling by the sign in the pause before the answer, this time in public colours. The audience gets a reminder of what will go missing. The dog may very well be thinking of him too (U34–35).
 
 If X has asked for silence, the audience never sees it. Even his opinion of the lie becomes available only after he has taken A-Hu to task for it. In the argument that follows A-Hu names Xinya as the person he wanted to protect (Z48). X helps without an audience assembled to thank him. That is already a considerable difference from needing to be the visible cause of every good in the world. The difference survives uncertainty about whether he wanted credit.
+
+What that freedom can cost is easier to see from the lectern. If X can go home without his name attached to the rescue, the question of what he did goes home with him. A-Hu has to answer in public for the work of several people. By staying out of the picture X helps to make sole credit plausible. Later he leans across a table and tells the dog that the moment he lied to the camera he gave up the initiative. The charge has some force. The man who makes it has had the luxury of staying clear of the microphone.
+
+Anonymity can be a refusal to cash in on a good deed and still help distort its history. The distortions matter to somebody else again. Shang De uses the dog's rise to eighth place against Nice when Nice asks for help. That gives the mistaken allocation of credit real stakes. How much the lie contributed to the rise remains unknown. There is no reason to suppose X anticipated this use of the story, or even that coming forward would have freed A-Hu of it (E23 U34–37, E24 Z48).
 
 ---
 

@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: PORTRAITS-2026-12-28L
 ---
 
 # Institutions, Media, Rankings, and Political Economy Ledger
@@ -578,6 +578,8 @@ Vortex says he will capture Da Qiang and take him back to `联合会研究`. Thi
 
 ## PE-E17-04 — Vortex uses rank authority and strategic recruitment
 
+> **Current correction · PORTRAITS-2026-12-28K · PE-E17-04.** Vortex won. The rank holder seeks help. His past win supplies A-Sheng with a reason for declining it. Withdraw the claim about specialized knowledge. The earlier wording below is preserved as history. See [J6 and J12](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) and [Part I §12](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#a-reason-to-decline--form-2026-12-28j).
+
 Vortex, current X, seeks A-Sheng's return because A-Sheng defeated an unnamed opponent in a previous ranking tournament. Hero rank therefore produces not only prestige but strategic demand for specialized embodied knowledge.
 
 ## PE-E17-05 — public hero media absolutizes abilities
@@ -927,6 +929,8 @@ Read IM-032–037 and IP-E10-01–07 under [CY1–9](../04%20V2%20Evidence%20and
 - Ken is the one selling independence as desirable to an audience (E10 W93–108). She also reports a Trust low, the risk of dropping off the rankings and ticket refunds (W576–594). No secure exact rank on the tablet. The risk of seeming guilty counts against cancellation for Micky. He tests what a press conference could prove. Ken proposes sending someone else. Micky endorses the trip and sees an opening for recovery (W725–744). Keep their positions distinct from Qīng's purpose in making it.
 - An earlier request for discretion gives the director power over what he tells Luo. The return to the private approach at W361–387 is the best source for the charge. The radio scene alone supplies no words at the mouth close-up. After the crisis Micky's warning carries across a cut. Comparison with E03, E11 and E24 identifies Shang De at the warehouse. The pictured visitor neither delivers the warning nor discloses the extent of his interest. Keep any specific operation open.
 
+- **PORTRAITS-2026-12-28L · IMR-033 and IM-035.** At the gate Zhao takes a parcel. Banknotes scatter when the director intervenes. Five years later the speaker offering free blessings is very likely Zhao herself. Treat the sale as his accusation about a particular act. Micky’s expression “selling luck” makes Qīng responsible in language for an economy adults have built around her. Micky already knows the rescue story when he sounds Liu out. No proof Liu arranged the recruitment. Compare the journalist’s direct knowledge of Glimmer Lab by name with what his friend thinks about the complexity of his story ([CY10](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs), E08 W417–455, W686–806, E09 W929–957, E10 W624).
+
 ### AV-2026-12-21C · Who is in a position to act?
 
 Read IN-019–024 with [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md), especially LL8. W counts seconds on the Mandarin WEB clock.
@@ -957,10 +961,14 @@ Use [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/T
 
 Use [G1–23](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J1–19](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) with the E15 additions, PE-E16 and PE-E17 and the E18 research entries.
 
+**PORTRAITS-2026-12-28L · [J20](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#j20--what-the-man-in-pink-calls-it).** Keep Zac as the speaker for “openness” (E18 W727). His response to Yan Mo has a history in their disagreement about selection and control (E14 W388–424, W753–772). An executive’s preference for one account of the firm does not establish its actual conduct.
+
 - **Employment and discretion.** FOMO emerges in Wang Yi's account in Year 19. The invitation to join MG comes from Shang De. A plate and the sound of cutlery take the place of a reply. Departure in Year 20. Mission 175 in Year 22 comes with a charge of disclosure and an urgent instruction. No recoverable commissioning principal. Later Wang Yi volunteers within a conversation restricting knowledge. Distinguish his offer from Yan Mo's proposal and the later account of the decision (G1, G3–5, G11–13).
 - **Research and protection.** A-Sheng is asked to investigate. He fears what other people might do to the living creature. He can hide him. Vortex can stop debris above the village, propose to take Big Johnny to the Commission for research and fail to take him. Little Johnny can still treat the experience as a way into public employment. Compare the warning, press response, invitation, game and contract work (J1–3, J5–6, J8–13). Retain the distinction between a legitimate safety problem and a right of custody.
 - **Who profits?** Approval to survey follows claims of suppression and an official's question about powers. The list of Little Johnny and Ghostblade on a tablet is evidence about assignment, limited by the lock. Micky's call to an official invokes a past investigation and hearsay about missing results. Distinguish his acknowledgment of an opportunity from Liu Zhen’s account of the conflict and from the consent Micky later needs from Liu. No guarantee that Queen knows the plan when she asks where they might go (J12–14, J16).
 - **PE-E16-01–03.** High retrospective confidence in Liu as the masked reporter. Probable at the end of E14. The man on the phone, the yellow glove by a falling readout, the workers he later credits and the unknown party hearing the report are different evidential problems. No recorded completion of the further trials. The claim for the stability of Fear Value is Liu's. J15 supports Shang De as observer at a different apparatus. Even a confirmed completion percentage would not say who operates it, who invested, what is being made or what relation this has to the research over which the men joke (G14, J15).
+
+**FORM-2026-12-28J · PE-E17-04.** Preserve the recruitment. Withdraw the proposed reason. A-Sheng cites his visitor's victory as a reason why Vortex can manage without him (J6, E17 W1002 and W1004.250). Little Johnny argues the opposite where Division is concerned (J12, E18 W411.125). A champion can want help even after a win. There is no proof of two different contests or of a single opponent across the conversations.
 
 ### AV-2026-12-27G · Making MG answer for an escort's failure
 
