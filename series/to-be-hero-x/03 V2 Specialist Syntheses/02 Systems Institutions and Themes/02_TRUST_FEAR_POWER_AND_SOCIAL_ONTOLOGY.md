@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 2
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, public-narrative, institution, relationship, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Document 01; motion audits where local mechanics depend on sequence or continuity, with selected Mandarin WEB returns in LL2–9 and QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, public-narrative, institution, relationship, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Document 01; motion audits where local mechanics depend on sequence or continuity, with selected Mandarin WEB returns in LL2–9 and QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in formal §21, E23 U1–40, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-M01
@@ -145,6 +145,9 @@ supporting_evidence_artifacts:
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md
+- TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E23_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E24_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E24_VISUAL_MICROSEQUENCE_LEDGER.md
@@ -153,10 +156,12 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-28
-revision: AV-2026-12-28H
+revision: FORM-2026-12-28J
 ---
 
 # Trust, Fear, Power, and Social Ontology
+
+> **Current reading · FORM-2026-12-28J.** Use [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for the limits on a hiring rule, a counter, two exposures, an altered record and a count of gestures. For the victims in §43 see Z60.
 
 ## 0. Authority, scope, and reading rule
 
@@ -261,6 +266,8 @@ But the source repeatedly shows cases in which the number is informative and inc
 
 Yang's zero Trust is operationally relevant at the MG audition. It is also the result of a recognition economy that denies low-status people access to the visibility required to build Trust. Queen finds Bowa formidably strong in spite of what she believes has happened to Trust (§26). A-Hu's cyan `01` appears at an awakening threshold but does not prove one believer equals one point. Rank combines public standing, market value, office, and constitutional position rather than reporting raw combat power.
 
+Number four tied for first before the dismissal. No Trust minimum in the legible part of the audition notice. Yan's decision and the remembered requirement for interns are different tests (formal §§21.4, 21.6, 21.8). One excluded actor can later appear as a zero in a FOMO record alongside another zero (Z75). An institution can find a use for even that score.
+
 Quantification therefore performs two functions:
 
 1. it detects and coordinates a real causal resource;
@@ -339,7 +346,7 @@ The analytical danger is treating every anxious crowd, dark color field, or host
 
 The season repeatedly creates roles and narratives that work.
 
-Lin can be transformed into Nice. Xiao Yueqing's mobility can become Nice-centered. A-Hu's incomplete public story can produce real Trust and rank. Original Nice can work as a public embodiment of perfection. Zero's mass Trust can produce godlike sovereignty.
+Lin can be transformed into Nice. Xiao Yueqing's mobility can become Nice-centered. A-Hu can achieve rank amid competing accounts of his work. Original Nice can work as a public embodiment of perfection. Zero's mass Trust can produce godlike sovereignty.
 
 None of those facts settles whether the relevant story is true, complete, consensual, or legitimate.
 
@@ -472,7 +479,7 @@ The model remains bounded. The source does not define how self-relation interact
 
 The season gives unusual weight to small-scale recognition.
 
-Yòuzi believes in Yang after observing his low-status labor, failed aspiration, vulnerability, pursuit, and rescue attempt. Xinya believes A-Hu can become a neighborhood protector after first receiving him as family. In both cases, the relation precedes broad public recognition.
+Yòuzi believes in Yang after observing his low-status labor, failed aspiration, vulnerability, pursuit, and rescue attempt. As a child Xinya already hears that A-Hu might one day protect her. As an organizer she offers him a family before she offers him a job (U4, U31). In both cases, the relation precedes broad public recognition.
 
 This does not prove one believer equals one point. It shows that **quality, provenance, and bearer receptivity can matter before scale**.
 
@@ -500,6 +507,8 @@ The difference leaves several questions open.
 - whether a role persists independently of a bearer.
 
 The E-Soul office and the E24 cracked Nice reappearance further complicate continuity. Hero identities can outlast one body, migrate between persons, fork, or return in altered form. The source does not yet supply one ontology for all such cases.
+
+Z96, Z104 and Z106–108. Lin brings his hand to his buckle. The light spreads from there. The other entrant comes into the light already marked. Fissures remain visible in a FOCUS picture. A **possible** origin for his revival in Fear becomes an assertion in a reply citing an interview. No evidence of the interview itself. Public availability of a symptom can run far ahead of knowledge of its cause.
 
 **A public can keep a role alive and expect to recover an ability.** The survival of an office across bearers gives little assurance that a particular man, called back from retirement, will still be able to heal. Institutions already have reason to curate history, monuments, signature moves and public narratives. The possibility that suppression could interfere with a person's future powers gives the politics of memory an additional stake.
 
@@ -581,7 +590,7 @@ This fragmentation also weakens any claim that power produced by the public is d
 
 A public story can produce Trust even when its causal account is false or incomplete.
 
-A-Hu accepts sole credit for a distributed neighborhood victory in high-confidence part to protect X's civilian identity. The story omits Xinya, the neighborhood, X, FOCUS, and inherited Trust knowledge. It nevertheless helps create a real public hero and rank.
+The reporter supplies the word for unaided effort. A-Hu accepts the claim. FOCUS had credited the media themselves as well as the dog. In the pause before his answer X fills the picture. Asked later about the lie, A-Hu says he wanted to protect Xinya (U34–35, Z48). His rank is real enough for Shang De to use it against Nice (U37). Nobody can recover the Trust gained from this answer in isolation.
 
 Lin's Nice substitution works because the public accepts continuity. Treeman Group can borrow Nice's reputation as collateral for development legitimacy. The E-Soul contest is shaped by genuine spectatorship inside a manipulated field. The public can rely on a role for reasons that do not preserve the bearer's complete history.
 
@@ -681,7 +690,7 @@ The case establishes several ontological rules at once:
 - recognition can be redirected toward the bearer rather than the inherited image;
 - bodily reality does not settle identity equivalence.
 
-E24 complicates succession further by presenting Lin Ling and Nice separately, alongside the cracked Nice-like entrant. Linear transfer may have become forked continuity. The exact ontology remains open, but the social office has clearly exceeded one body.
+E24 presents Lin Ling and a visibly cracked Nice separately among ten competitive units (Z96–116). Two places for an apparent succession. A different voting list in the coda. No demonstrated mechanism for the fork.
 
 ---
 
@@ -804,9 +813,9 @@ The ontology therefore includes what society expects a person **not** to do, say
 
 A-Hu proves that Trust responsiveness is not exclusively human.
 
-He possesses memory, shame, resentment, judgment, attachment, and choice before heroization. The circus audience's praise makes the tiger-sign mechanically effective while failing to recognize the dog's experience. Xinya's later belief operates through family, local need, costume, publicity, and reciprocal commitment.
+He possesses memory, shame, resentment, judgment, attachment, and choice before heroization. He feels stronger amid praise for a clever dog. The children fail to recognize his misery. His trainer is the one with a stake in making him a tiger. Xinya's later belief operates through family, local need, costume, publicity, and reciprocal commitment.
 
-After awakening, A-Hu's outward communicative affordance changes. Humans can hear intelligible speech. The event is secure; the exact mechanism is not.
+The eyes change, dark `01` already legible out of line, alignment, cyan light, effort and a declaration (U32 W1223–1254). The charge in defence of Xinya was earlier. No readable starting value or demonstration of who hears him at the change. Xinya could translate a bark into `没错` (that's right, U8). Later he can say it himself (U35). The decisive difference is that she can now tell him what she thinks of his voice (U36).
 
 This distinction matters:
 
@@ -814,7 +823,7 @@ This distinction matters:
 
 The cyan `01` remains an awakening-associated threshold rather than arithmetic proof. The source does not establish that every animal can become a hero, that all non-human persons respond identically, or that one believer universally supplies one unit.
 
-A-Hu also shows that an imposed representation can be powerful without being person-compatible. Circus applause strengthens a role he hates. Xinya's constructed hero future becomes more legitimate only when A-Hu answers it through `我要成为`—I will become.
+A-Hu also shows that an imposed representation can be powerful without being person-compatible. Circus applause strengthens a role he hates. Xinya's constructed hero future becomes more legitimate only when A-Hu answers it through `我要成为` (I want to become).
 
 **SP02-13 - A-Hu separates personhood from public legibility: non-human subjecthood precedes heroization, while Trust changes bodily and communicative affordances rather than creating the whole person from nothing.**
 
@@ -851,7 +860,7 @@ At the E16 dinner, different family losses, anxieties, and unresolved griefs alr
 
 At W934.333 Wang Yi finds the tears on his own cheek. Listen for Little Johnny's injunction to cherish present happiness coming apart in his mouth. Luo Tong's defence of his work and Luo Li's envy both precede the thud and the change of light. The lamp is a very late candidate for a clock on first exposure (G16–17).
 
-Smile's corruption occupies the identity axis already built around smiling, public reassurance, family asymmetry, and full-power performance. Original Nice's contamination attacks a self already organized around hero perfection, Smile's death, humiliation, and fear of ceasing to be Nice. Shindig's later Fear register preserves spectacle while changing its emotional substrate.
+Smile's corruption occupies the identity axis already built around smiling, public reassurance, family asymmetry, and full-power performance. Original Nice suspects an infection which would attack a self already organized around hero perfection, Smile's death, humiliation, and fear of ceasing to be Nice. Shindig's later Fear register preserves spectacle while changing its emotional substrate.
 
 This model is stronger than saying Fear merely reveals a hidden “true self.” The intensified state can distort, narrow, and externalize. It is also stronger than saying Fear simply mind-controls an otherwise unrelated person.
 
@@ -870,6 +879,8 @@ Fear enters laboratories, covert programs, weapons, and institutional doctrine.
 The E01 amplifier makes Fear technologically actionable. Glimmer Lab and Project Zero treat Fear as a research object. Shindig's altered state is experimentally mediated. Shang De claims to have fashioned Nice's perfect image with Fear. Nice uses the weapon Shang De provides against Liang before the appointed moment (E22 S26–29). Alien suppressor material becomes a possible counter-power technology.
 
 E16 W449–467 gives a masked man's qualified assessment over a control whose number falls. He is waiting for results. At E18 W991–1012 Liu Zhen credits experimental personnel with having proved the necessity of Fear Value. The case for identifying the speaker across those scenes is strong. The later assertion about stability and control would need its own demonstration. Neither set of figures in the two laboratories will do that work (G14, J15).
+
+The transition at W1187.792–1189.292 in E24 adds the staff to the case for Liu Zhen as the man addressing Shindig (Z88). Strong on the man. A different question from whether the instruction, the substance offered and the later measurements belong to one successful experiment.
 
 This changes the political stakes. Fear is not only a spontaneous social reaction that institutions must manage. Institutions and private actors can shape the conditions under which it appears, circulates, and affects bodies.
 
@@ -969,18 +980,20 @@ Take the employer at his word for a moment. The result would be a vicious circle
 → `polished perfection`
 → `public Trust and usable brand`
 → `greater dependence on the perfect role`
-→ `later Fear contamination attacks the same identity axis`.
+→ `fear of contamination attacks the same identity axis`.
 
 This possibility matters because it would give the same force a share in both the making and the destruction of the image. There is also a simpler use for the claim. By taking credit for the whole of Nice's perfection, Shang De can make a very gifted employee feel replaceable (E22 W440–465, S26).
 
 In the conversation with Wreck, Nice wants a smile like his childhood idol's. That wish has a history of its own. Whatever the date of Shang De's first involvement, the pressure to embody perfection gives him power over it (E21 W595–620, S8).
+
+Three evidentiary steps belong between the making and the loss of that image. The material on the suit in E22 S29. A mark on Nice's cheek after Liang kills Smile, particularly clear in E24 W1137 (Z79). Deposits on both folded arms after A-Hu turns the axe back (E23 U33). The last of these is followed almost at once by a denial that Fear could touch him. To Shang De he admits he **seems** to have been infected. After the refusal he declares that fear has weakened him. Testimony at three different pressures, with no independent measure of lost power, identification of the material or unique moment of entry (U33b, U36b–38).
 
 This prevents two reductions:
 
 - public Trust did not create Nice's entire desire from nothing;
 - sincere desire did not protect him from technological and institutional capture.
 
-Even if Shang De exaggerates his role, the very image that earns Nice recognition makes failure terrifying. The later contamination has a point of purchase in a role that other people's Trust continues to sustain.
+Even if Shang De exaggerates his role, the very image that earns Nice recognition makes failure terrifying. Even the suspicion of infection has a point of purchase in a role that other people's Trust continues to sustain.
 
 ---
 
@@ -1108,6 +1121,8 @@ The unresolved relation between his biology and alien suppressor material must r
 
 X demonstrates authority across image-object, planar, spatial, object-state, multi-subject, and shared-history conditions. Identity persists across several substrate changes. Some objects also remain continuous.
 
+In E23 the change from customer to man in white on the paving is elided. At home in E24 the first response to the breach gives him the white jacket before he raises his foot. Three earlier snaps in work clothes, a way into the tournament tunnel with two written exclamations for one clear snap, and a change in Nice's rendering accompanied by the signature sound alone each test a different claim. No required costume, safe count of operations from lettering or proof of an operator from sound alone (U20–22, U38 and Z2, Z9–14, Z92).
+
 The umbrella term **representational/world-state sovereignty** is more precise than generic “reality warping.” It names demonstrated control over conditions of representation and spatial state without claiming omnipotence.
 
 X's relation to ordinary Trust/Fear remains unsolved.
@@ -1128,7 +1143,7 @@ His private role plurality supplies an ethical practice—ordinary work, friends
 
 Zero is the strongest source-grounded case of Trust concentration.
 
-The first hero accumulates effectively limitless Trust. Support becomes `信徒`—believer or adherent language. The bearer becomes godlike. Personal justice becomes the governing law of the world. Dissenters are killed. Mass Fear later reverses the public relation.
+The first hero accumulates effectively limitless Trust. Support becomes `信徒`—believer or adherent language. The bearer becomes godlike. Personal justice becomes the governing law of the world. In X's account Zero kills one hero who defies his will, then more and more heroes. What the others did remains open (E24 Z60 W960.125–968.583). Mass Fear later reverses the public relation.
 
 This is more than an extremely high stat.
 
@@ -1151,7 +1166,7 @@ Zero's failure is not simply that he had too much power. It is that person, hero
 
 ## 44. Trust and Fear make the anthology causally social
 
-E24 explicitly presents Trust and Fear as forces that move people into one another's worlds. The domino montage then visualizes biographies as linked antecedents.
+X calls Trust and Fear the forces that topple the dominoes and send people into one another's worlds. He begins placing the comparison with Fear a good fifty seconds after the claim about Zero. The parade of lives begins even before this account can tell an audience how they connect (Z72–83).
 
 This is the full-series social ontology at narrative scale.
 
@@ -1213,7 +1228,7 @@ Who has authority to measure, distribute, regulate, suppress, or act upon the po
 
 The domains can produce different answers.
 
-A-Hu's public story can be mechanically effective, ethically protective toward X, and politically distortive toward the neighborhood's distributed causality. The Commission's anti-apotheosis mission can address a real mechanical danger while using illegitimate preventive violence. Luo Li's technology can be mechanically independent of raw Trust in one local operation while remaining socially and institutionally produced. Zero's mass Trust can be mechanically real and politically catastrophic.
+A-Hu's public story can accompany a real rank, protect X's anonymity and cost his neighbors public credit. The Commission's anti-apotheosis mission can address a real mechanical danger while using illegitimate preventive violence. Luo Li's technology can be mechanically independent of raw Trust in one local operation while remaining socially and institutionally produced. Zero's mass Trust can be mechanically real and politically catastrophic.
 
 Document 03 will address legitimacy, dignity, and coercion directly. Document 04 will treat institutional design and political economy. This document establishes the prerequisite:
 

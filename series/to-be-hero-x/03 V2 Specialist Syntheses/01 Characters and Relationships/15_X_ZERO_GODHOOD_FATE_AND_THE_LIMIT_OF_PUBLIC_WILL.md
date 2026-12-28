@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 15
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; X-specific sovereignty ledger; primary close reading E20-E24 with E24 full-motion audit, and E11-E12 for X's first institutional/Queen encounter; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, E11–12 Mandarin WEB QR5–8 with E22–24 sound controls, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; X-specific sovereignty ledger; primary close reading E20-E24 with E24 full-motion audit, and E11-E12 for X's first institutional/Queen encounter; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, E11–12 Mandarin WEB QR5–8 with E22–24 sound controls, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in formal §21, E23 U1–40, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH14
@@ -122,6 +122,9 @@ supporting_evidence_artifacts:
 - TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md
+- TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E21_RETROSPECTIVE_MOTION_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E23_VIDEO_EVIDENCE_AUDIT.md
@@ -138,10 +141,12 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-28
-revision: AV-2026-12-28H
+revision: FORM-2026-12-28J
 ---
 
 # X and Zero: Godhood, Fate, and the Limit of Public Will
+
+> **Current reading · FORM-2026-12-28J.** See [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for the working day, pursuit, history, coin and tournament. Compare [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) on the customer and the man in white and [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) on the dates and the monument. §§15–20 distinguish what X, A-Hu and the voices in the square each contribute. §§22, 24 and 45 test their images against the sound of the snap. See §29 on the cost of remaining anonymous.
 
 ## 0. Authority, scope, and reading rule
 
@@ -196,9 +201,9 @@ X offers another answer. He does not renounce power. He does not submit to custo
 - a sleepy man in glasses and pajamas;
 - Smile's private friend;
 - an anonymous civilian helper;
-- a bar patron who buys A-Hu a drink;
+- a bar patron with a guest and two cans from which he drinks,
 - the public apex hero;
-- a witness and author of forbidden historical representation;
+- a teller of forbidden history who can also supply the illustrations,
 - someone who can leave the scene.
 
 The ethical force of this plurality is not that it makes X harmless. It prevents the hero office from becoming the whole ontology of the bearer.
@@ -247,7 +252,7 @@ A controlled open category. At minimum, the Trust/Fear pattern, institutional ar
 
 ### Yan Mo
 
-A social engineer, hidden author, direct child witness or high-confidence historical participant, fanatical Zero adherent, and cultivator of future godhood. His exact restoration objective remains open.
+A social engineer and cultivator of future godhood. Very likely the fanatical child admirer whom X calls a witness. Both the witness's standing and his precise goal in adulthood need separate tests.
 
 ### The Commission
 
@@ -265,13 +270,13 @@ Collapsing these entities creates predictable errors. The ranked office is not i
 
 The season reveals X in layers.
 
-E11 gives the reigning X a striking public debut as a problem of identification. In the eighteenth final he defeats a woman who can neither describe the act nor explain the result. A name is already in public use by the time we hear how little the investigators have found.
+E11 gives the reigning X a striking public debut as a problem of identification. In the eighteenth final he defeats a woman who can neither describe the act nor explain the result. A name is already in public use by the time the investigators report how little they have found.
 
 E20-E21 then demythologize the bearer. X appears as a black-haired office worker and later at home in sleepwear and glasses. Smile treats him as a friend rather than a theological object. The finger snap is linked to changing identity; X refuses because he does not work overtime.
 
 In E22 a spectator asks how Liang got into the river. Before an answer about means can be given, another voice has called X a god. The demand for an explanation and the willingness to do without one coexist at the rail (§28).
 
-E23 presents X as anonymous civilian help. He intervenes without claiming credit and remains legible to A-Hu partly because circus experience has trained A-Hu to distinguish ordinary stage trick from an impossible transformation of the representational field.
+In E23 a dark-haired customer quietly helps people who have already helped him. He wears his public design on paving and shutter, in plain view of an animal with considerable experience of stage tricks. He can be recognizable without receiving credit (§29).
 
 E24 finally makes X political and historiographic. Institutions attack the private person before he commits tyranny. He escapes, explains the managed hero order, carries A-Hu into a shared history-space, reveals Zero's origin, reinterprets the coin and fate, and enters the tournament.
 
@@ -399,6 +404,8 @@ A Commission member argues from a Trust Value above a certain level to the concl
 
 Smile reports a plan to unseat X. The man opposite him says he already wanted out last time. He wants an ordinary life and is ready to leave hero work to anyone who wants it. Compare the member's demand to prevent a fourth victory. Agreement in the immediate outcome each desires would make a strange basis for accusing the bearer of plotting to keep power (W801.625 and W936–962, S11, S13). A plan of succession agreed between them would need quite different evidence.
 
+One voice at the office gives the public a particularly good reason to resist letting him go. She can feel safe with X around (Z3 W149.875–151.125). The person who could answer her has his head down on the desk. A man objects to his walking out. The woman who has just told everyone to get back to work has to ask who left (Z4). The alarm and departure give his ordinary life an awkward cost. Who stays to finish the work? The FOMO feed in Z46 gives overtime a second sting. A witness to the impossible suspects overwork. Keep open any link between these two workplaces.
+
 Godhood in this world is thus partly an **assigned social condition**.
 
 The bearer can be:
@@ -439,7 +446,7 @@ The field includes:
 
 Trust and Fear can materially respond to these processes. That does not make the aggregate morally infallible.
 
-A-Hu receives real Trust from a causally incomplete sole-credit story. Smile's public sign remains powerful while private family provenance disappears. Liang becomes rank three after a public emergency whose hidden causal chain is far more distributed. Zero becomes god through mass Trust and then the object of mass Fear.
+A-Hu's rise to eighth gives very good evidence of effective Trust alongside a false story of sole credit (U34–37). Smile's public sign remains powerful while private family provenance disappears. Liang becomes rank three after a public emergency whose hidden causal chain is far more distributed. Zero becomes god through mass Trust and then the object of mass Fear.
 
 Public will therefore possesses **productive force** without possessing automatic **normative authority**.
 
@@ -506,7 +513,9 @@ The tournament:
 - makes power publicly comparable;
 - channels rivalry away from private war.
 
-This is why E24's anti-X coalition is politically revealing. The institution suspends or violates the very contest rules through which it claims legitimacy because it fears the current bearer may win again.
+At the memorial the warning about unrestrained trust is categorical. At the tower a new voice promises a biennial contest for the top ten by `信赖值` (Trust Value). The heading dates the first contest to Year 2. The E05 anniversary makes an early ascent by E-Soul in that year very plausible. No result announced in the square. A strict extension of the interval would put the twenty-first in Year 42. Keep that pressure on the Year 41 evidence for its eve (Z18, Z67–69 and formal §21.9). A public rule and a record of observance are different kinds of evidence.
+
+A-Hu's outrage in the club is particularly telling. He says the Commission forbids pre-contest fighting (Z43). Common purpose between agencies and Commission looks very strong. The rule's precise scope and any claim to an exception are missing. The strongest political objection survives the legal uncertainty. These institutions are willing to forestall the succession they ask a public to trust.
 
 The system therefore says:
 
@@ -537,24 +546,11 @@ X accepts the dragon judgment. Zero:
 - killed more;
 - became the object of public Fear.
 
-The suppressed truth changes **where the catastrophe comes from**, not whether it was catastrophic.
+A-Hu knows that the heroes brought down a Demon King. The voice reporting the victory even gives the last blow to one of them. The Commission will be founded later (Z63, Z66–68). It inherits a story with an impressive victory and a vacancy at the beginning. Where could a being like that have come from?
 
-The public Demon King story says:
+X supplies an origin inside the same order. A hero raised up by public belief acquires the power to impose his own justice. A hero who defies him dies. Others die too. Fear can settle on the very figure public Trust created. The danger of a successor gives the new institution a reason to exist.
 
-`external evil threatens humanity`
-→ `heroes unite`
-→ `hero institution saves the world`.
-
-The forbidden history says:
-
-`hero is produced by Trust`
-→ `hero becomes god`
-→ `personal justice becomes sovereign`
-→ `dissent becomes treason/death`
-→ `Trust turns into Fear`
-→ `later heroes build an institution to contain what heroism produced`.
-
-> **Zero is not secretly innocent. The public order is secretly implicated.**
+**The force of the accusation against the Commission depends on how much of this story could be told quite truthfully while leaving that origin out.**
 
 **SP15-07 — Restoring Zero's heroic origin relocates responsibility from an external Demon King to the Trust–hero–sovereignty mechanism without absolving Zero's killings.**
 
@@ -625,22 +621,17 @@ The problem is not strong moral commitment. It is the disappearance of a standin
 
 ## 15. Dissent and sovereign murder
 
-Zero kills the hero who resists him, then more heroes.
+X says Zero killed a hero who defied him, then more heroes (Z60). One act of defiance is all he specifies. The bodies coming apart don't tell which to pick out as the first, what the others did or how Zero decided whom to kill.
 
 This is the moment at which apotheosis becomes politically legible as tyranny.
 
 A sovereign system can tolerate praise while remaining deeply unfree. Its real test is what happens to refusal.
 
-Zero's response establishes:
-
-- dissent is interpreted as obstruction;
-- obstruction is interpreted as evil or disorder;
-- divine self-certainty supplies both verdict and punishment;
-- no appeal survives outside the sovereign's will.
+The first case alone gives a terrifying answer. Refusal and execution fit into a single sentence. X needs to give no charge, verdict or appeal to explain the transition. There is good reason to fear a sovereign who can dispense with those things. The brevity of the account also has a cost. It leaves little access to the killer's reasoning.
 
 The later Commission reproduces a weaker but structurally related move when it decides that X's refusal of management proves a future intention to dominate. In both cases, another person's noncompliance becomes evidence that irreversible force is already justified.
 
-The analogy is bounded. The Commission is polycentric and institutionally differentiated; Zero is a totalized singular sovereign. But the proverb `屠龙者终成恶龙` works because methods can reproduce the logic of the enemy without reproducing the exact institutional form.
+The Commission distributes power among several parties. The proverb `屠龙者终成恶龙` (the dragon slayer in the end becomes an evil dragon) catches a danger even this arrangement can reproduce. At W976.167 X begins it over the disintegrating image of Zero. By the time the dragon arrives the face on the screen has yellow lenses, a white X at the throat and a smile (Z61). Include **the storyteller** among those at risk.
 
 ---
 
@@ -674,35 +665,20 @@ It is:
 
 ## 17. Demon King Zero: the founding lie as political legitimation
 
-The Commission's public history changes the category of the catastrophe.
+Listen first to the dog (Z62–63). He can give the name `魔王Zero` (Demon King Zero), the alliance, its dependence on people's trust and its victory. X has been explaining how a hero became a monster. A-Hu wants to know if that can possibly belong to the history he knows.
 
-Zero becomes `魔王Zero`, Demon King Zero. Heroes rely on people's Trust, unite, defeat him, and found the order that protects humanity.
+X says discussion is forbidden and accuses the Commission of falsification. In JA213–215 it made the Demon King up. In Mandarin X leaves the specific edits unnamed. Even the report in his own presentation uses the title. A-Hu says the heroes **destroyed** Zero. X speaks of his **demise**. A voice in the square credits E-Soul with the last blow and says the heroes together **defeated** him (Z65–66). Keep those three verbs apart when asking what remains of Zero.
 
-This history legitimizes the institution by separating:
-
-- heroism from tyranny;
-- public Trust from the production of the tyrant;
-- the new order from the causal mechanism it continues to administer.
-
-The lie is selective rather than total.
-
-It preserves:
-
-- Zero's danger;
-- the need for collective resistance;
-- the role of heroes in defeating him;
-- the necessity of later safeguards.
-
-It conceals:
+How much could be true in both accounts? A terrible danger, the allies and the outcome of the fight, even the part played by public trust. All could survive an alteration at the beginning of the story. The institutional advantage of beginning with a Demon King is considerable. Without changing a word about the last blow the received story could leave out
 
 - that Zero was the first hero;
 - that mass Trust made him godlike;
 - that hero society produced its own founding catastrophe;
 - that current rankings and institutions remain inside the same social ontology.
 
-The mature judgment is therefore neither “the Commission invented everything” nor “the historical edit is harmless because the danger was real.”
+This is a reconstruction of how the accusation could work. It requires neither a demonstrated act of erasure in a particular archive nor a Commission monopoly on everything that anyone remembers. A memorial speaker already warns of the dangers of unrestrained trust (Z67).
 
-> **The institution tells enough truth to coordinate fear while hiding enough cause to monopolize legitimacy.**
+> **The detail of the victory can make it harder to ask who had the power to create the enemy.**
 
 ---
 
@@ -712,11 +688,11 @@ In this world, historical memory is not politically inert.
 
 Trust and Fear respond to recognition, narrative, circulation, and collective affect. To suppress the original hero-Zero from public memory may therefore reduce the possibility that mass belief, cult, or Fear reconcentrates around him.
 
-The stated aim is to bury Zero forever in people's memory.
+X says the aim was to bury Zero forever **in** people's memory (W995.667–997.042). The object can be there and still be buried. Compare the explicit effort to remove him from memory in Japanese and the buried truth of the English dub. The distinction is especially consequential for a child who could have grown up remembering him.
 
 The founding lie can consequently serve two functions:
 
-1. **political legitimation** — the Commission becomes the savior from an external Demon King;
+1. **Political legitimacy.** An institution founded after the heroes' victory can claim to be their successor and the public's protector.
 2. **affective/metaphysical containment** — prevent the original hero-god from remaining a socially concentrated object of Trust/Fear.
 
 This makes the policy more intelligible and more dangerous.
@@ -746,7 +722,7 @@ X says:
 >
 > **Zero never truly perished.**
 
-The motion sequence immediately links this to Fear never disappearing and to Trust/Fear pushing people into one another's worlds.
+The voice stops about W1096.3. A crack at W1098.005. A tall man in the place of a little figure. It takes about **51 seconds** to reach `就像恐惧从未消失过` (just as Fear has never disappeared, W1147.542). The two parts of the comparison have room between them for Yan Mo's career, a file, a hand left outstretched, two men at a death and the change of an arm at the water (Z72–82). A likeness to Fear can account for survival in many lives. The cut gives one man's persistence an unusually prominent place.
 
 The strongest current reading is therefore structural.
 
@@ -781,7 +757,7 @@ The source does not settle them.
 
 Yan Mo's late-season role changes the interpretation of his earlier social engineering.
 
-He is not merely a strategist seeking leverage. The forbidden history presents a child/fanatic who witnessed Zero's disappearance and hoped to reshape the world with him. The direct naming inside the shared history passage remains source-sensitive, but cross-evidence identification is high confidence.
+X calls a little figure a fanatical admirer who witnessed the demise of Zero and the establishment of the hero world (Z64–65). X never says how **he** knows this. He can put a listener in a very good position to see a reconstruction. That is also what makes an apparent sightline a poor guarantee of eyewitness testimony. After a tour of the new order, a snap and a cut give A-Hu a face for the figure. High confidence in Yan Mo (Z73). The long hair, beard and brows answer a question without anyone having to say his name. Leave open a continuous biography or transfer of consciousness.
 
 Yan Mo's adult project combines:
 
@@ -796,6 +772,8 @@ Yan Mo's adult project combines:
 In the snow Yan speaks of someone who can be cultivated into a god. Liang answers with a question about the power he would have on becoming Zero. Yan promises recognition, without answering that question. In the later disclosure the teacher strokes a hand and the next shot puts a hand on a fighter's glove. Yan calls pain a necessary trial and offers this as one more reason for choosing Liang. The alternative to avoiding another catastrophe is to train someone who might survive it (E21 W245–285, E22 W145–177, S4, S22).
 
 There is also a direct promise. After Micky's four motive words, a low, rougher voice undertakes to bring someone back to life. The name after the pause is Zero. The speaker is Yan Mo. Micky's voice has stopped. Attributing the pledge to the storyteller or making the listener in the bar privy to it would give the history a quite different evidentiary force (E20 W875–891, R20).
+
+Then there is the problem of what survives in a memory that can be put to work. The FOMO display singles out Yang Cheng. The step from that card to a particular intervention is shorter after the return to the job form, the audition tablet and the dossier (Z75–77, formal §21). The step to **when** Yan had access remains substantial. Compare the armour at his side in the room with the disc, Z101. In both cases the image makes a relation visible without dating its beginning.
 
 Yet the exact objective remains open. He may seek:
 
@@ -858,7 +836,9 @@ Smile asks for a snap and a change of identity. X answers `绝不加班` (“abs
 
 Compare the sound itself. The burst under E11's whitening at WEB 20:30 recurs at the E22 rescue, four times in the descent and again as Liang charges. S45 gives six separate 150 ms matches to E11 with correlations from .750 to .822. They accompany at least three different sorts of event. The rescue gives no view of the hand. One visible opening of the fingers in the fall carries through five distinct renderings. At the approach of the fist the cut precedes release (E22 W1164–1248, S42–46). There is no stable exchange rate between a sound, a gesture and a change of image.
 
-QR5 supplies comparisons at E23 near 15:24 and 16:07 and E24 on the stairs, at the wall, by the monument and on the approach to the tournament. In E11 the blow, finger movement and exact operation remain unavailable. The recurrence even outside the story in E22 advertising (S45) is a reason to keep recognition of a cue separate from a prerequisite for the power.
+W923.960, W966.942 and W1018.360 in E23 bring that same crack into a dog's efforts to get through the street. A particularly strong test comes at the microphones, where a hand and a zigzag at W1344.011 precede a face (U20, U35). At W1476.802 the effect returns over a change in the presentation of Nice. It can identify an association without proving that X acts from outside the shot (U38).
+
+E24 gives 42 strong or probable story placements of the signature sound, 41 counting the repeated door action once (Z2). Compare W299.930, W304.563 and W356.863 with W391.374. Ordinary clothes through the paper and dog tricks. Then **before** the opening kicks of the home defence, dark tie and round glasses to red tie and tinted lenses across a single pair of frames (Z9–14). A change of costume can accompany a change of drawing. Either can occur on its own. Compare the advertisements in E22–24 and the hand in the coda (Z120). Keep the counts with the recording.
 
 In E20 the closest match is at W1429.754. The burst obscures the very finger contact one might have hoped the shared crack could confirm. What can be compared is a sudden change in the sound and the interruption of a visible configuration. The E18 ending supplies a useful control with much the same music under a similar break in the singing. The acoustic match there is poor (R27–28).
 
@@ -898,7 +878,7 @@ E22 uses the capacity to interrupt punitive violence. The beneficial outcome doe
 
 E24 broadens X's authority beyond combat surfaces.
 
-He relocates scenes, produces or transposes a car, changes the conditions of pursuit, enters a bar, and carries A-Hu into a shared historical environment. The drink can persists across representational regimes, supplying object continuity.
+The best small test is a can above a table (Z56–58). Leaving his hand at W911.958, it turns through a change in the drawing. `ROSE CLUB` has given way to `TOBEHERO BAR X`. The men coming through the wreckage drop out of the picture, the can outlasts them. A change in X, a change around him, then the light. Two clear snap matches at W915.853 and W921.817. What looks like another at W918.151 sounds like an explosion. A component is shared even with the crash behind A-Hu in E23 W995.636. Keep open the third gesture, the fate of the can and what happens to the men he has left behind.
 
 The exact mechanics remain open. “Teleportation,” “object instantiation,” “simulation,” and “dimension creation” each capture part of the phenomenology without settling the substrate.
 
@@ -915,7 +895,7 @@ This makes X powerful not only because he can win fights but because he can deci
 
 One of the most important E24 findings is that representational change does not automatically erase the person.
 
-X and A-Hu move through render states on the way to the tournament. The drink can and other objects retain continuity. Formerly segregated visual worlds enter a common volumetric arena.
+Continuity of a person is easier to establish here than continuity of every object. A-Hu and X look up from one representation into another. The dog can turn to address the man who took him in. At the far end he has to get his breath back. No need to carry the can or the crowd with them (Z56–58, Z63, Z92–93).
 
 The motion evidence supports:
 
@@ -948,6 +928,8 @@ than:
 > **submit to my belief**.
 
 That distinction matters because X does not simply deliver doctrine from above. A-Hu asks where they are, cites the official Demon King history, and remains capable of disagreement. The shared environment gives the interlocutor material to answer.
+
+The limit is audible. Successive speakers take the two through a memorial, the Commission, the tower, DOS, other agencies and FOMO. A paw on wet paving or a head tilted towards lettering is better evidence of presence in the display than of hearing every word. Even the spectators who can hear the words have work to do. The DOS voice announces another first place under a heading for the company's foundation (Z69). The picture can't safely date that victory. A-Hu gets a closer view than most people. The fullest record still belongs to the audience (Z66–71).
 
 Yet the operation is not politically neutral. X selects:
 
@@ -1007,28 +989,19 @@ Liang makes no visible use of his power in reply. Immunity to his power and perm
 
 ---
 
-## 29. E23: anonymous heroism and refusal of public credit
+## 29. Who wants credit?
 
-In E23, X helps A-Hu and the neighborhood without making the public X identity the center of the event.
+In the neighborhood X first needs somebody to get a vending machine working. A-Hu sees him waiting. Xinya gets the lights back on (U5). When the men come for the dog the customer gets a warning from him, a pull on the clothes (U21). It would be difficult to assign either party a permanent role as the rescued one.
 
-This matters for the character thesis.
+Dark customer to white figure in the pavement. The tile seam goes through X's face. The dog is close enough to have his own shadow beside it. White figure again on the shutter, upside down. A-Hu has seen many tricks and can tell his audience that this is magic. Whether he can name the man yet is quite another matter (U22–23).
 
-X demonstrates that enormous capacity can be used without requiring:
+A-Hu accepts sole credit for destroying an organization. FOCUS had given the media a large part in stopping the property abuses. X appears smiling by the sign in the pause before the answer, this time in public colours. The audience gets a reminder of what will go missing. The dog may very well be thinking of him too (U34–35).
 
-- announcement;
-- rank confirmation;
-- sole public credit;
-- a spectacle of personal sovereignty;
-- the permanent activation of the public office.
+If X has asked for silence, the audience never sees it. Even his opinion of the lie becomes available only after he has taken A-Hu to task for it. In the argument that follows A-Hu names Xinya as the person he wanted to protect (Z48). X helps without an audience assembled to thank him. That is already a considerable difference from needing to be the visible cause of every good in the world. The difference survives uncertainty about whether he wanted credit.
 
-A-Hu remembers the anonymous helper. FOCUS and the press later singularize the event around A-Hu. X permits the public misattribution rather than forcing his own name into the story.
+What that freedom can cost is easier to see from the lectern. If X can go home without his name attached to the rescue, the question of what he did goes home with him. A-Hu has to answer in public for the work of several people. By staying out of the picture X helps to make sole credit plausible. Later he leans across a table and tells the dog that the moment he lied to the camera he gave up the initiative. The charge has some force. The man who makes it has had the luxury of staying clear of the microphone.
 
-This is not pure moral innocence. The incomplete story creates rank and changes A-Hu's future. X's anonymity contributes to the causal distortion. But it is still a meaningful refusal of celebrity ownership.
-
-The contrast with Zero is direct:
-
-- Zero becomes the world-defining center of justice;
-- X can act while declining to become the visible cause around which every relation must orbit.
+Anonymity can be a refusal to cash in on a good deed and still help distort its history. The distortions matter to somebody else again. Shang De uses the dog's rise to eighth place against Nice when Nice asks for help. That gives the mistaken allocation of credit real stakes. How much the lie contributed to the rise remains unknown. There is no reason to suppose X anticipated this use of the story, or even that coming forward would have freed A-Hu of it (E23 U34–37, E24 Z48).
 
 ---
 
@@ -1057,7 +1030,7 @@ They know or partially know that:
 - human intention can change;
 - Fear exists inside persons and publics;
 - X hides his identity;
-- X refuses managed succession;
+- the holder of the title for three consecutive contests has evaded management, whatever his willingness to give it up (Z20, Z38 and S13),
 - X possesses abilities the institution cannot fully classify or counter.
 
 A government that ignored such a risk would be irresponsible.
@@ -1086,7 +1059,7 @@ The reasoning is:
 → `unmanaged autonomy is future sovereignty`
 → `preventive elimination is justified`.
 
-The first three observations contain real risk information. The fourth is an inference. The fifth turns the inference into an irreversible sentence.
+The first three observations contain real risk information. The fourth is an inference. The fifth turns the inference into an irreversible sentence. Compare the accusation of wanting to stand above **everything** at W482.625–485.375 with the instruction to remove **risk** tonight at W495.375–497.708 (Z20). The written messages remove the last ambiguity about the lethal aim of the pursuit. `追杀X` (hunt down and kill X) on all three displays, DOS, MG and FOMO (Z37 W677.500). Their common wording suggests coordination. It leaves the authorship of individual orders open.
 
 This is one of the season's broadest political patterns. Systems repeatedly interpret refusal as proof of danger:
 
@@ -1108,6 +1081,8 @@ The private home and ordinary worker identity are not irrelevant cover. They are
 
 By invading that sphere before established wrongdoing, the institution attacks the exact plurality that distinguishes the current bearer from Zero.
 
+At the street machine A-Hu denies telling anyone. The Commission interface begins to show even before the denial disappears. The man in white fills a screen while an official congratulates the room on identifying the private person. Zac credits Yan Mo, who knows where X works (Z17–19). High confidence in the intelligence link, low in any account that requires an informant to have supplied a personal name, let alone the dog.
+
 This does not mean private space is immune from law. Catastrophic actors cannot create absolute sanctuary merely by calling a location home.
 
 The proportionality problem is temporal and procedural:
@@ -1125,7 +1100,7 @@ The proportionality problem is temporal and procedural:
 
 ## 34. Rooftop, car, and bar: power used to leave rather than rule
 
-The motion audit clarifies X's objective during the pursuit.
+He keeps leaving, sometimes at considerable risk to those in his way.
 
 He repeatedly uses extraordinary authority to terminate or relocate the encounter:
 
@@ -1137,12 +1112,12 @@ He repeatedly uses extraordinary authority to terminate or relocate the encounte
 
 The car is particularly revealing. An ordinary vehicle introduces:
 
-- speed without apocalyptic spectacle;
-- dependence on a mundane object;
+- the spectacle of six men in the air, their landings withheld (Z35),
+- a change of scale to driver and passenger,
 - a bounded direction of travel;
 - a way to leave rather than remake the city.
 
-The bar also matters. X buys A-Hu a drink and explains the political economy of hero society. He uses overwhelming capacity to create an ordinary conversational interval.
+The drink X offers A-Hu also lets him take the measure of a conversational opponent. He drinks from both cans. When A-Hu insists he won't be manipulated **so easily**, X stacks one on the other. A double clank. He can speak very quietly to this one guest with the whole room moving around them (Z43–48). The club fight will cost the room considerably more than this conversation costs him (Z51–55).
 
 This is not proof of permanent benevolence. It is evidence of current telos.
 
@@ -1226,15 +1201,15 @@ Season 1 supplies no completed design. That absence is a controlled open problem
 
 ## 37. X and A-Hu: adversarial trust as an interpersonal prototype
 
-A-Hu enters E24 prepared to support preventive assassination. He preserves X's civilian secret, confronts him, and remains capable of protest when the Commission violates its own rules.
+A-Hu promises to stop X. The words for an advance assassination fall on two sides of the cut from Zac to a ledge. No reason to give X knowledge of them. He catches the dog following him and hears a demand that he withdraw on pain of exposure. A-Hu later denies disclosing his identity and protests at a breach of the Commission's own rule (Z7–12, Z17, Z43).
 
-X responds by trusting A-Hu with the forbidden Zero history.
+In the street A-Hu bites an opponent without prompting. X then **throws** A-Hu at a man (Z32–33). His willingness to share a dangerous history with the same dog is remarkable in both directions. He can entertain the objections of someone who just threatened him. He can also treat a living interlocutor as a thing to hand.
 
 Their relationship includes:
 
 - threat;
 - dissent;
-- preserved anonymity;
+- A-Hu omitting X from the public account,
 - shared danger;
 - evidence of restraint;
 - political testimony;
@@ -1280,7 +1255,7 @@ The same public world can:
 - fear Zero as demon;
 - call X god because an operation is incomprehensible;
 - support Liang against a real threat without knowing his causal role;
-- give A-Hu rank through an incomplete story;
+- applaud A-Hu on several different understandings of the rescue,
 - demand that Smile keep smiling.
 
 Public will is therefore causally powerful and internally contradictory.
@@ -1301,7 +1276,7 @@ The coin is an attractive origin object because it compresses contingency into a
 
 E24 revises that autobiographical convenience.
 
-X tosses the coin, but does not inspect the result or branch according to heads/tails. He says that all causes and consequences had already been sown.
+The coin lies triangle up for about two and a quarter seconds. The giver is already turning away before the landing. Neither metallic ping has the sound of his snap. The gift is on its way before the signature sound returns at W1223.157 on the appearance of X in white (Z90–91). The timing permits the history to return to its teller. It cannot establish the first use of his powers on the night of the gift.
 
 The coin therefore remains:
 
@@ -1319,7 +1294,7 @@ It is not established as:
 
 **SP15-16 — The coin is the event X mistook for origin: a memorable threshold inside a causal field whose antecedents exceed the story a person tells about beginning.**
 
-**Current revision (`TBHX-AV-E09-001`, 2026-10-25): the coin was given, not merely tossed.** Native E24 frames (WEB 20:02–20:25) show that the coin in this montage leaves X's civilian hand — black hair, glasses, dark suit — toward young Qīng, who sits busking with her guitar at night. The sequence re-stages E09's nighttime encounter (WEB 11:44–12:03): the same square and fountain, the same coin, and the same compositions of the coin landing and of the departing man's backward wave. The departing figure then snaps and becomes the white-suited public X while X says the coin was where he thought his hero path began. The E09 donor is therefore X, identified retrospectively. E09 itself withholds his face, and its prospective reading stands; the frozen E24 reading's description of a toss remains its historical record.
+**Current revision (`TBHX-AV-E09-001`, 2026-10-25): the coin was given, not merely tossed.** Native E24 frames (WEB 20:02–20:25) show that the coin in this montage leaves X's civilian hand — black hair, glasses, dark suit — toward young Qīng, who sits busking with her guitar at night. The sequence re-stages E09's nighttime encounter (WEB 11:44–12:03): the same square and fountain, the same coin, and the same compositions of the coin landing and of the departing man's backward wave. In the presentation a snap accompanies the change from the departing man to X in white. The coin has already come to rest before X resumes speaking about where he thought his hero path began (Z90–91). The E09 donor is therefore X, identified retrospectively. E09 itself withholds his face, and its prospective reading stands; the frozen E24 reading's description of a toss remains its historical record.
 
 The revision sharpens SP15-16 rather than overturning it. The event X once mistook for his origin was not a private gamble with chance but an anonymous, unclaimed gift to a runaway child whose own history — the crash, the orphanage, Luo, a family song — was already in motion. His remembered beginning was an entry into someone else's story. That is the grammar of `都早已被种下` in miniature: causes already sown, lives already pushing into one another's worlds, before anyone calls the result a hero path. It also carries SP15-03 backward. In X's own account, the path he dated to that night starts with an ordinary act performed outside any hero role and credited to no one, as his later anonymous help to A-Hu is.
 
@@ -1332,6 +1307,8 @@ The revision establishes no mechanism. Nothing shown makes the coin activate X's
 The E24 montage turns the season's omnibus form into an in-world theory.
 
 Panels bearing images from multiple lives behave as dominoes. Trust and Fear are said to push them and send people into one another's worlds.
+
+X and A-Hu can appear between the pieces even as A-Sheng and Ghostblade fall in the same direction. As X says the two forces send people into one another's worlds, Little Johnny reaches his father. The next question is who put them in danger. The cut that gives Vortex a place with the aircraft makes the naming of Vortex and Division by the E08 activist much harder to dismiss. An allegation gains weight without the montage having to establish who made the aircraft come apart (Z82–85).
 
 This is stronger than thematic recap. The series asserts that its arcs are causally connected through:
 
@@ -1384,7 +1361,7 @@ The same causal world permits preservation, revision, and repetition.
 
 X's line `违抗命运的安排` does not require metaphysical escape from all prior cause.
 
-He has just explained that causes were already sown. He and A-Hu stand inside the domino field.
+In the tunnel he calls himself a piece at fate's disposal. At the club `棋子` (piece) belonged to the institutions. Now even the man lecturing a dog on his loss of initiative takes a place among the pieces (Z45, Z48, Z93). The view from above still leaves him a very special place. What can he do from there?
 
 Defiance therefore means something more grounded:
 
@@ -1405,9 +1382,9 @@ Fate is not disproved by transcendence. It is resisted by non-repetition.
 
 The final joke completes the philosophical claim.
 
-A-Hu asks what X will do next. X answers that he will defy fate's arrangement. The sequence delays, inviting an epic declaration.
+A-Hu asks what X will do next. About 11.7 seconds after the written question disappears the man in white says he will defy fate's arrangement. A hand rises, a crack at W1377.109, already a dark head and tie above the rim by W1377.833. Five quick looks from other people. A second turn over the right shoulder. About 10.8 seconds between halves of the answer (Z109–114).
 
-Then:
+The man in work clothes finishes it.
 
 > `准点下班`
 >
@@ -1417,7 +1394,7 @@ The phrase operates at several levels.
 
 ### Literal labor
 
-X has an ordinary job and a schedule. The line refers to leaving work at the proper time.
+The earlier alarm gave him his departure from work. Here the pips come in three groups of four, with a watch showing `08:00` after the countdown (Z111). Eight in the morning fits the news. An eight-hour shift, a change in public time and a departure from hero duty are all unproved. He is still there when the story ends.
 
 ### Role boundary
 
@@ -1435,7 +1412,7 @@ Hero offices, rankings, publics, and risk managers do not acquire unlimited juri
 
 Defying fate does not require becoming causally omnipotent. It can mean preserving one bounded ordinary action against the grand narrative that says history must consume the person.
 
-Production credits already overlay the sequence. Real production workers' names appear while the character rejects infinite labor claims. This is a strong formal rhyme, not proof of fourth-wall awareness.
+The credits have already put real workers' names beside X's claim that even he is a piece. They disappear by W1313.750. His answer about going home is for once free of that very long list of other people's jobs (Z93, Z114). The juxtaposition need mean nothing to X himself.
 
 > **The right to be finished is X's smallest and strongest defense against godhood.**
 
@@ -1480,7 +1457,9 @@ This does not create moral symmetry. Zero's tyranny is historical fact; X's tyra
 
 The season ends by moving formerly separated hero worlds into one common tournament.
 
-A-Hu and X pass through render states into a shared volumetric arena. The top-ten introductions make formerly episodic biographies simultaneous social facts.
+The approaching dominoes break apart with a snap. Nineteen pictures, two separate `PA` graphics and one clear instance of the sound (Z92). A-Hu hits the ground. X can keep his footing. His name is visible behind him at the threshold. The considerable labour of leaving one world and entering another shows unevenly even on the pair who make the journey together.
+
+Ten competitive units are presented. Two Johnnies can share a place. E-Soul is seen with Yan Mo. FOCUS reports his displacement later in the sequence (Z101, Z106). The best reconstruction has eight outer platforms up, a gap and a triangular centre. The tunnel gives an excellent reason for a missing dog. X is already in dark clothes before he dips below the rim. His reappearance fits an entrance. No ten-place occupied tableau, settled final order or result follows (Z94–116).
 
 The tournament performs several operations:
 
@@ -1522,7 +1501,7 @@ No. It proves a current anti-totalization practice. Public belief, future trauma
 
 ### “The forbidden Zero history proves the Commission is only a conspiracy”
 
-No. The institution suppresses a genuine heroic origin and monopolizes memory, but Zero's catastrophe, the need for coordination, and anti-apotheosis risk are real. The system is a polycentric constitutional market with legitimate functions and illegitimate ordinary incentives.
+No. X's charge of falsification is serious. The danger to which the Commission owes its authority is also serious. It has good reason to coordinate resistance to a single ruler even as its own conduct gives good reason to resist a monopoly over memory.
 
 ### “X's history-space is objective truth because the episode calls it truth”
 
@@ -1582,7 +1561,7 @@ The phrase is repeatedly prepared through identity change, overtime refusal, ord
 | Representational sovereignty | `P2-CR-M15`, `M16`, `F02`, `F03`, `F12`, `F13` | Use bounded world-state model; snap not universally required; identity can persist across substrate. |
 | Coin and fate | `P2-CR-M17`, `X04`, `X05`, `X06`, `X07`, `X08`; `TBHX-AV-E09-001` | Coin is non-origin; the remembered coin event is X's civilian gift to young Qīng (E09); dominoes encode networked causality; seed causality preserves choice. |
 | Public will | `P2-CR-M01`, `M03`, `N01`, `N03`, `N07`, `N08` | Trust/Fear are causal but not truth-sensitive or morally sovereign. |
-| Commission legitimacy | `P2-CR-X02`, `X10`, `X11`, `I01`, `I03`, `I11`, `I12` | Anti-apotheosis purpose is legitimate; historical monopoly and preventive execution fail reciprocal legitimacy. |
+| Commission legitimacy | `P2-CR-X02`, `X10`, `X11`, `I01`, `I03`, `I11`, `I12` | The attempt to prevent another god has a public rationale. A monopoly over history or a preventive killing would need a defence of its own. |
 | X/A-Hu | `P2-CR-X09`, `R14`, `R15` | Adversarial trust preserves dissent and testimony without solving institutional governance. |
 | Formal endpoint | `P2-CR-X12`, `C11`, `F15`, `F16` | Domino network becomes common tournament; commensuration is both constitutional and flattening. |
 
@@ -1596,10 +1575,10 @@ The phrase is repeatedly prepared through identity change, overtime refusal, ord
 6. **X against Liang.** E22 W1162–1283, S42–48. Six strong matches, held composition, grip, interval afloat and change of speakers.
 7. **Locket, grief and discovery.** E21 W1043–1085, W1115–1211, S15–17. E22 W1292–1397, S49–51, qualifying frozen §§38.2–6.
 8. **Anonymous X and A-Hu recognition** — `TBHX_V2_E23_DEEP_READING.md`; `TBHX_V2_E23_VIDEO_EVIDENCE_AUDIT.md`, especially `00:14:30.231–00:17:00.573`.
-9. **Anti-X recruitment, A-Hu's assassination proposal, and home/city assault** — `TBHX_V2_E24_DEEP_READING.md`, Movements III–V; E24 video audit Clip 01 (`00:06:19.916–00:09:01.919`) and Clip 02 (`00:09:01.919–00:12:25.625`).
+9. **Anti-X recruitment, A-Hu's assassination proposal, and home/city assault** — `TBHX_V2_E24_DEEP_READING.md`, Movements III–V; Z7–12 for the earlier proposal, then E24 video audit Clip 01 (`00:06:19.916–00:09:01.919`) and Clip 02 (`00:09:01.919–00:12:25.625`).
 10. **Heroes as jointly managed pieces and anti-X political economy** — E24 Sections 8–11.
 11. **Zero origin, killings, Trust-to-Fear reversal, and founding falsification** — E24 Sections 12–18; E24 video audit Clip 03 (`00:15:10.834–00:18:49.625`); visual microsequence ledger.
-12. **Shared history-space and `come see` pedagogy** — E24 video audit Clip 05 (`00:18:53.634–00:20:34.765`) and motion-audit Sections 32.2–32.10.
+12. **Shared history-space and `come see` pedagogy** — Z58 W930–938 in Clip 03 for the invitation. Compare E24 video audit Clip 05 (`00:18:53.634–00:20:34.765`) and motion-audit Sections 32.2–32.10.
 13. **Zero persistence and domino causal theory** — E24 motion-audit Sections 34.2–34.4.
 14. **Coin non-origin and `都早已被种下`** — E24 Sections 34.5–34.8.
 15. **2D→3D transition and tournament convergence** — E24 video audit Clip 04 (`00:20:32.956–00:23:10.637`); Sections 33.2–33.7.
@@ -1617,7 +1596,7 @@ Season 1 does not resolve:
 - whether the coin has any mechanical function beyond memory/fate symbolism;
 - whether X can alter minds, memories, causality, or history directly;
 - whether the shared Zero environment is replay, simulation, world-state archive, reconstruction, or another category;
-- how X knows the complete history and what independent corroboration exists;
+- how much X knows about this history, how he knows it and what independent corroboration exists,
 - whether Zero's original body, consciousness, spirit, or information survives;
 - whether Yan Mo seeks literal resurrection, a successor state, historical restoration, or multiple objectives;
 - exact Trust threshold for godhood;
@@ -1652,6 +1631,8 @@ Specialist 15 confirms several important V1 intuitions while replacing their ear
 `TBHX_V2_E24_CREDITS_CODA_MOTION_AUDIT.md` classifies the final montage as a future-facing opening-form coda.
 
 It is canonical supplemental paratext, but non-diegetic for current chronology. Its voting interfaces, faceless crowds, unstable faces, ruined city imagery, unexplained figures, and visible `THE FOOL` tarot card keep public selection, fate, beginnings, and representational instability active after X's final line.
+
+Z117–124 extend the comparison to the Chariot, Wheel of Fortune and Devil. The ballot can offer E-Soul and Nice together and omit Lin Ling. The hand by X's face across a costume change has no separate clear signature sound. Both are reasons to keep the coda on its own terms. The story's last exchange runs well beyond the last white production overlay at W1313.708 and precedes the cut to this coda.
 
 The coda does not establish:
 
@@ -1693,7 +1674,7 @@ But X does something Zero did not.
 
 He preserves the difference between role and person.
 
-He lets Smile know him privately. He refuses identity change when the shift would be overtime. He works beside people who do not know they sit next to X. He helps A-Hu without demanding public credit. He holds a locket that carries a family history the hero image could hardly convey. He buys a drink. He invites an adversary to look at history rather than demanding worship. He uses enormous power to leave scenes instead of installing himself permanently inside them.
+He lets Smile know him privately. He refuses a change when it would mean overtime. His colleagues can talk about X in front of him with no sign of recognition. He helps A-Hu without demanding public credit. He holds a locket that carries a family history the hero image could hardly convey. He offers a drink. He invites an adversary to look at history. He uses enormous power to leave scenes other people will have to put back together.
 
 These actions do not make X safe.
 

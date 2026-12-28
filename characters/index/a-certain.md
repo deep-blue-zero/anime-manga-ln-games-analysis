@@ -6,6 +6,33 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 
 ## Reviewed entries
 
+<a id="item-experimental-subject-a"></a>
+
+### A (experimental subject, A Certain Dark Side ITEM)
+
+- Entity ID: `a-certain:item-experimental-subject-a`
+- Entity aliases:
+  - Ａ子 (ja, ORIGINAL_SCRIPT) — Laboratory letter designation with no pronunciation supplied (ITEM_ALAB_MONOGRAPH.md). Not a civil name.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:item-experimental-subject-a@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - すずなか (ja, ALTERNATIVE, ambiguous) — Reading of the temporary alias as given in the monograph.
+  - 鈴中 (ja, ALTERNATIVE, ambiguous) — Temporary, replaceable alias taken on the day of the hunt (V05/05.311-319, V05/07.40-50); the girls swap identities, so it does not identify a person outside that occasion.
+  - Suzunaka (ja-latn, TRANSLITERATION, ambiguous) — Project transliteration of the temporary alias.
+- Analytical coverage:
+  - `item-alab-v05`: LIGHT_NOVEL VOLUME 5; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-alab-monograph` — A: portrait of her borrowed identities, choice of the strongest opponent, claim on Takitsubo and collapse of composure](../../series/a-certain-dark-side-item/characters/ITEM_ALAB_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v05-a-returns-a-stone` — A: the ambush behind the stage and the failed reliance on a reflex](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#a-returns-a-stone)
+  - [`item-v05-girl-dressed-as-suzunaka` — The three former subjects' diversion plan, allocation of opponents and borrowed names](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#a-girl-dressed-as-suzunaka)
+  - [`item-v05-odds-of-surviving` — A: her camera, victory claim and claim to Takitsubo](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#the-odds-of-surviving-a-victory)
+
 <a id="accelerator"></a>
 
 ### Accelerator
@@ -39,6 +66,33 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-v04-v06` — Accelerator from the named debut to the plasma sphere: motive of invincibility, contempt for the clones, standing down when warned, alley violence, the yard fight, first pain and fear, and the recruitment and first-experiment flashback. State ledger V04-V06, rows RG-S185, RG-S189, RG-S259, RG-S275, RG-S281, RG-S289.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V04_V06.md)
   - [`state-v07-v09` — Accelerator: two arrested advances, childhood siege flashback and defeat; later crutch-and-choker alley assault on a former operative. State ledger V07-V09, rows RG-S298, RG-S337.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
 
+<a id="aihana-etsu"></a>
+
+### Aihana Etsu
+
+- Entity ID: `a-certain:aihana-etsu`
+- Entity aliases:
+  - あいはなえつ (ja, ALTERNATIVE) — Printed reading.
+  - 第六位 (ja, ALTERNATIVE, ambiguous) — Rank title, the sixth Level 5; another character also claims it in V01.
+  - 藍花悦 (ja, ORIGINAL_SCRIPT) — Name the sixth-ranked Level 5 gives (ITEM_SIXTH_MONOGRAPH.md, which leaves open how uniquely it identifies its bearer).
+  - Aihana Etsu (ja-latn, TRANSLITERATION) — Project transliteration. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:aihana-etsu@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-aihana-etsu-volumes`: LIGHT_NOVEL VOLUME 1, 3, 5, 7; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-sixth-monograph` — The sixth Level 5: portrait of intervention, warnings, confrontations and revised judgment](../../series/a-certain-dark-side-item/characters/ITEM_SIXTH_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v07-name` — The sixth gives a name and is silenced in the exchange with Hanano](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-name-the-speaker-would-rather-not-use)
+  - [`item-v07-two-ways` — Aihana's account of the killing not prevented and of Hanano's impossible knowledge](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#two-ways-to-know-too-much)
+
 <a id="ainame-caroline"></a>
 
 ### Ainame Caroline
@@ -63,11 +117,38 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Reviewed current evidence:
   - [`item-capability-light-goes-straight` — Caroline: her staged trick, psychic photography and the limits of her claimed foreknowledge](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#a-light-that-goes-straight) — **active provisional authority**
   - [`item-caroline-monograph` — Ainame Caroline: portrait of the child researcher, her deceptions, her relations with Mary and Terejia, her account of persons as functions and her last fight](../../series/a-certain-dark-side-item/characters/ITEM_CAROLINE_MONOGRAPH.md) — **active provisional authority**
+  - [`item-economy-finishing-a-sentence-for-a-dead-man` — Caroline: the store shootings, her defense of Mary, the value she places on function and the question about her sister](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#finishing-a-sentence-for-a-dead-man) — **active provisional authority**
   - [`item-interim-limits-of-knowing` — Caroline: her reasons for war over Minokasago, her debt to Terejia and the act against Mary (V02 material)](../../series/a-certain-dark-side-item/synthesis/ITEM_INTERIM_V03.md#the-limits-of-knowing-another-persons-mind) — **active provisional authority**
   - [`item-ordinary-other-household` — Caroline: household conduct, the convenience-store retaliation, the shooting in the car and her debt to her sister](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#the-other-household) — **active provisional authority**
   - [`item-ordinary-second-mary` — Caroline: the attack on Mary, the replaceable experiment and the unresolved question about her own conviction](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#what-a-second-mary-could-replace) — **active provisional authority**
   - [`item-v02-solving-the-puzzle` — Caroline: the staged solution, her claimed foresight, the researcher's privilege she asserts and her death](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#solving-the-puzzle-on-the-enemys-schedule)
   - [`item-v02-what-counts-as-good` — Caroline: the attack on Mary, her definition of a person and the question of her sister's goodness](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#what-would-count-as-doing-good)
+
+<a id="item-experimental-subject-b"></a>
+
+### B (experimental subject, A Certain Dark Side ITEM)
+
+- Entity ID: `a-certain:item-experimental-subject-b`
+- Entity aliases:
+  - Ｂ子 (ja, ORIGINAL_SCRIPT) — Laboratory letter designation with no pronunciation supplied (ITEM_BLAB_MONOGRAPH.md). Not a civil name.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:item-experimental-subject-b@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - やまかわ (ja, ALTERNATIVE, ambiguous) — Reading of the temporary alias as given in the monograph.
+  - 山川 (ja, ALTERNATIVE, ambiguous) — Temporary, replaceable alias taken on the day of the hunt (V05/05.311-319, V05/07.40-50); the girls swap identities, so it does not identify a person outside that occasion.
+  - Yamakawa (ja-latn, TRANSLITERATION, ambiguous) — Project transliteration of the temporary alias.
+- Analytical coverage:
+  - `item-blab-v05`: LIGHT_NOVEL VOLUME 5; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-blab-monograph` — B: portrait of her name choices, taunting explanations, technical curiosity and last change of aim](../../series/a-certain-dark-side-item/characters/ITEM_BLAB_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v05-b-asks` — B: the confrontation with Kinuhata, her riddle and her boast about the light weapon](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#b-asks-what-it-could-be)
+  - [`item-v05-girl-dressed-as-suzunaka` — The three former subjects' diversion plan, allocation of opponents and borrowed names](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#a-girl-dressed-as-suzunaka)
 
 <a id="baba"></a>
 
@@ -96,6 +177,58 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`reading-v08-ch052` — Baba: performed poise, drowning panic, grovelling, sadistic turn once armored, relationship shifts and idiolect](../../series/a-certain-scientific-railgun/readings/RG_V08_CH052_DEEP_READING.md#5-character-behavior-capacity-vs-willingness-directed-relationships--japanese-register)
   - [`state-v07-v09` — Baba: modest public manner over private contempt, contracted capture mission, violence, panic, grovelling and retaliation, and permanent withdrawal. State ledger V07-V09, rows RG-S362, RG-S390, RG-S398, RG-S404.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
 
+<a id="bakyaku"></a>
+
+### Bakyaku
+
+- Entity ID: `a-certain:bakyaku`
+- Entity aliases:
+  - ばきゃく (ja, ALTERNATIVE) — Project normalization of the full-size printed reading (ITEM_BAKYAKU_MONOGRAPH.md).
+  - ばきやく (ja, ALTERNATIVE) — Printed reading (ITEM_BAKYAKU_MONOGRAPH.md).
+  - 馬脚 (ja, ORIGINAL_SCRIPT) — Printed form (ITEM_BAKYAKU_MONOGRAPH.md).
+  - Bakyaku (ja-latn, TRANSLITERATION) — Project transliteration of the printed form. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:bakyaku@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-bakyaku-v4`: LIGHT_NOVEL VOLUME 4; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-bakyaku-monograph` — Bakyaku: portrait of the rider butler, his partner and his professed love of the house](../../series/a-certain-dark-side-item/characters/ITEM_BAKYAKU_MONOGRAPH.md) — **active provisional authority**
+  - [`item-household-serve-the-house` — Bakyaku: businesses, thanks to Kinuhata and covering fire for Sakuya](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#to-serve-the-house-as-a-whole) — **active provisional authority**
+
+<a id="item-experimental-subject-c"></a>
+
+### C (experimental subject, A Certain Dark Side ITEM)
+
+- Entity ID: `a-certain:item-experimental-subject-c`
+- Entity aliases:
+  - Ｃ子 (ja, ORIGINAL_SCRIPT) — Laboratory letter designation with no pronunciation supplied (ITEM_CLAB_MONOGRAPH.md). Not a civil name.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:item-experimental-subject-c@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - おかの (ja, ALTERNATIVE, ambiguous) — Reading of the temporary alias as given in the monograph.
+  - 岡野 (ja, ALTERNATIVE, ambiguous) — Temporary, replaceable alias taken on the day of the hunt (V05/05.311-319, V05/07.40-50); the girls swap identities, so it does not identify a person outside that occasion.
+  - Okano (ja-latn, TRANSLITERATION, ambiguous) — Project transliteration of the temporary alias.
+- Analytical coverage:
+  - `item-clab-v05`: LIGHT_NOVEL VOLUME 5; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-clab-monograph` — C: portrait of her reminder to B, her anticipation of Frenda, her explanations and refusal to give a motive](../../series/a-certain-dark-side-item/characters/ITEM_CLAB_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v05-c-asks` — C: the bridge confrontation with Frenda, her method and her refusal to explain](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#c-asks-what-sort-of-power-would-merit-the-rating)
+  - [`item-v05-girl-dressed-as-suzunaka` — The three former subjects' diversion plan, allocation of opponents and borrowed names](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#a-girl-dressed-as-suzunaka)
+
 <a id="crank-service-ace"></a>
 
 ### Crank Service Ace
@@ -118,6 +251,7 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - `item-crank-v07`: LIGHT_NOVEL VOLUME 7; continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
   - [`item-crank-monograph` — Crank Service Ace: portrait of the dismissed embassy employee, his fear, his bargaining over safety and his shifting speech in the warehouse](../../series/a-certain-dark-side-item/characters/ITEM_CRANK_MONOGRAPH.md) — **active provisional authority**
+  - [`item-economy-ten-million-yen` — Crank: the offer of escape, his interest in profit and his burial under coins](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#ten-million-yen) — **active provisional authority**
   - [`item-v07-what-a-promise-can-mean` — Crank Service Ace: his reliance on his country, the offer of flight he tests and his death](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#what-a-promise-can-mean)
 
 <a id="item-district-5-esthetician"></a>
@@ -173,6 +307,33 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-v07-v09` — Dolly: confinement, kana-only speech, loss of her only friend, discernment of the impersonation by scent, and farewell. State ledger V07-V09, rows RG-S461, RG-S465, RG-S470.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
   - [`state-v10` — Dolly: the two experimental functions later disclosed for her and the transfer of her memories to a second clone. Active state ledger (V10), rows RG-S528.](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
 
+<a id="fremea-seiverun"></a>
+
+### Fremea Seiverun
+
+- Entity ID: `a-certain:fremea-seiverun`
+- Entity aliases:
+  - フレメア＝セイヴェルン (ja, ORIGINAL_SCRIPT) — Full name as given in the novels (ITEM_SISTER_MONOGRAPH.md).
+  - Fremea Seiverun (ja-latn, TRANSLITERATION) — Project transliteration. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:fremea-seiverun@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-fremea-seiverun-volumes`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 5, 6, 7; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-ordinary-sisters` — Fremea's taste, independence at a shop and going on an errand alone](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#what-the-sisters-have-time-for) — **active provisional authority**
+  - [`item-sister-monograph` — Fremea: portrait of her bargaining, play, school friendships, sister and errands](../../series/a-certain-dark-side-item/characters/ITEM_SISTER_MONOGRAPH.md) — **active provisional authority**
+  - [`item-sisters-interest` — Fremea's hopes for a school contest, her rivalry with Azumi and her sister's stake in it](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#an-interest-in-the-result) — **active provisional authority**
+  - [`item-sisters-proposals` — Fremea's constellation offer, dinner wishes and the errand she takes on](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#two-proposals-for-the-future) — **active provisional authority**
+  - [`item-v07-job-for-fremea` — Fremea's declarations at the festival and the task her sister gives her](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-job-for-fremea)
+
 <a id="frenda-seiverun"></a>
 
 ### Frenda Seiverun
@@ -198,12 +359,34 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - `item-frenda-v04-v07`: LIGHT_NOVEL VOLUME 4–7 (inclusive); continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
   - [`item-capability-scratched-lens` — Frenda: the judgments of cost and taste that separate her from her imitator, and team assistance (V07)](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#the-scratched-lens) — **active provisional authority**
+  - [`item-economy-a-driver-gets-a-hearing` — Frenda: the interrogation of the truck driver, his death, the refused payment as the head reads it and the gift of fish](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#a-driver-gets-a-hearing) — **active provisional authority**
+  - [`item-economy-a-job-without-a-fee` — Frenda: the safe-dial account of the gang's goods, her lack of interest in money and her refusal of Hanano's offer](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#a-job-without-a-fee) — **active provisional authority**
+  - [`item-economy-finishing-a-sentence-for-a-dead-man` — Frenda: her judgment that the illegal casino leaves everyone inside open to covering fire, and her question about the captive officer](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#finishing-a-sentence-for-a-dead-man) — **active provisional authority**
   - [`item-frenda-monograph` — Frenda Seiverun at V03: motives, ways of helping and taking charge, ties to her sister and teammates, and written speech](../../series/a-certain-dark-side-item/characters/ITEM_FRENDA_MONOGRAPH.md) — **active provisional authority**
   - [`item-frenda-v03-evidence-ledger` — Frenda at V03: dated occasions F01-F37 with situation, action, limit and Japanese locators](../../series/a-certain-dark-side-item/models/ITEM_FRENDA_V03_EVIDENCE.md) — **active provisional authority**
   - [`item-frenda-v03-model` — Frenda at V03: state limits, candidate decision rules, listener-specific speech and open cases](../../series/a-certain-dark-side-item/models/ITEM_FRENDA_V03_MODEL.md) — **active provisional authority**
+  - [`item-household-frenda-papers` — Frenda: the captured draft, the trap at the house, her ear for information and the choice to pursue the negotiator](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#sakuyas-one-certain-advantage) — **active provisional authority**
+  - [`item-household-frenda-service` — Frenda: her aims while saving Sakuya, cooperation with Hanagai and her own account of surviving Mugino](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#to-serve-the-house-as-a-whole) — **active provisional authority**
   - [`item-ordinary-place-to-watch` — Frenda: ordinary time with her sister, shared growth with Mugino and her promise (V01-V04)](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#who-gets-a-place-to-watch) — **active provisional authority**
   - [`item-ordinary-sisters-time` — Frenda: her sister's independence, the invented errand and the refused offer (V06-V07)](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#what-the-sisters-have-time-for) — **active provisional authority**
+  - [`item-sisters-company` — Frenda: thanking Kano, her claim of being a useless big sister, soothing Mugino and the pledge not to betray her](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#two-meanings-of-company) — **active provisional authority**
+  - [`item-sisters-crying` — Frenda: the role she enjoys, the independence she sustains and being left alone after the bus departs](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#who-will-come-crying) — **active provisional authority**
+  - [`item-sisters-fails-to-call` — Frenda: the homework refusal and rescue, automatic protection arranged for Fremea and the Army Ants at the festival](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#what-to-do-if-frenda-fails-to-call) — **active provisional authority**
+  - [`item-sisters-future` — Frenda: recognizing Hanano, the invented errand that sends Fremea away and refusing survival by betrayal](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#two-proposals-for-the-future) — **active provisional authority**
+  - [`item-sisters-help` — Frenda: drawn into Kinuhata's deception, counting who is forgiven and ruling out seeking help from a seven-year-old](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#who-can-be-asked-for-help) — **active provisional authority**
+  - [`item-sisters-result` — Frenda: protecting a whole environment, a selfish purpose, the blank-pistol threat and the festival day with Fremea](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#an-interest-in-the-result) — **active provisional authority**
+  - [`item-sisters-stairs` — Frenda: the lesson in praise and take away, Fremea's question about a friend and her misjudgment of Hanano](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#a-consultation-on-the-stairs) — **active provisional authority**
+  - [`item-sisters-taste` — Frenda: her taste refused as childish, Fremea's own choosing and the echo of a clipped prohibition](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#a-question-of-taste) — **active provisional authority**
+  - [`item-sisters-worst` — Frenda: the victims in the laboratory, explaining the fireworks danger and ranking the worst case as abandoning her comrades](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#the-worst-that-could-happen) — **active provisional authority**
   - [`item-tasking-which-business` — Frenda: her room for choice in the family intrigue, the child she protects and the hostage she saves (V04)](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md#which-business-did-frenda-disturb) — **active provisional authority**
+  - [`item-team-being-let-in-on-a-secret` — Frenda: the balcony camping dinner, the shopping game and her being forced into the conspiracy](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#being-let-in-on-a-secret) — **active provisional authority**
+  - [`item-team-can-three-save-the-fourth` — Frenda: the hunt for her as a traitor, her rescue of Sakuya, the fight against Mugino and her account of friendship as a weapon](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#can-three-save-the-fourth) — **active provisional authority**
+  - [`item-team-the-fifth-member` — Frenda: her part in admitting new members, the search plans for Hanano and her grief over the apparent loss](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-fifth-member) — **active provisional authority**
+  - [`item-team-the-person-who-calls-back` — Frenda: the choice to die before betraying ITEM, her doubt about its timing and her silence at the return call](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-person-who-calls-back) — **active provisional authority**
+  - [`item-team-two-ways-of-holding-on` — Frenda: her reading of growth and loss after Caroline's death and the pledge never to betray Mugino](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#two-ways-of-holding-on) — **active provisional authority**
+  - [`item-team-wearing-frendas-clothes` — Frenda: the decoy substitution, the minefield, her vote against a search and the fight with Morning Call](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#wearing-frendas-clothes) — **active provisional authority**
+  - [`item-team-what-an-enemy-can-buy` — Frenda: the grief she might leave behind, her question how far to go to survive and her pledge to Mugino](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#what-an-enemy-can-buy) — **active provisional authority**
+  - [`item-team-what-the-others-cannot-hear` — Frenda: her decision to stay for the others at the fireworks display and her claim on the bombs and on Kinuhata's help](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#what-the-others-cannot-hear) — **active provisional authority**
   - [`item-v02-rescue-for-victim` — Frenda: flight rigs, mid-air rescue, protecting her sister from a killing scene and the forgotten casing (V02)](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#a-rescue-performed-for-the-victim)
   - [`item-v03-two-ways-as-four` — Frenda: combat role, diagnosis under fire and her escape from a specialist opponent (V03)](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
   - [`item-v04-change-of-objective` — Frenda: putting a child's whole environment before clearing her own name (V04)](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#a-change-of-objective)
@@ -215,6 +398,7 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-voice-one-person-can-ask` — Frenda and Kinuhata: address, seniority and care in written speech (V01-V03)](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE.md#what-one-person-can-ask-of-another) — **active provisional authority**
   - [`item-voice-v07-corrected` — Frenda: how she warns, instructs and jokes with Kinuhata in writing (V02-V07)](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md#the-privilege-of-being-corrected) — **active provisional authority**
   - [`item-voice-v07-right-thing` — Frenda: her pledge to Mugino, attachment and the offer she refuses (V01-V07)](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md#the-right-thing-at-the-wrong-time) — **active provisional authority**
+  - [`monograph-v07` — Frenda Seiverun through V07: immediate help and the claims of acquaintances, loyalty to her sister and teammates, fear and professional precision, printed speech, and the limits of predicting a choice between ITEM and Fremea](../../series/a-certain-dark-side-item/characters/ITEM_FRENDA_V07_MONOGRAPH.md) — **active provisional authority**
 
 #### Subject: A Certain Scientific Railgun Japanese manga
 
@@ -234,6 +418,105 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`reading-v05-ch028` — Frenda: instant sell-out attempt under fear, deflation under a pay-cut threat, borrowed swagger and relations with her squad](../../series/a-certain-scientific-railgun/readings/RG_V05_CH028_DEEP_READING.md#4-character-ordinary-life--directed-relationship-deltas-a---b-vs-b---a)
   - [`reading-v05-ch030` — Frenda: tender wish for Takitsubo to find another place to belong, forgetfulness and fear of Mugino](../../series/a-certain-scientific-railgun/readings/RG_V05_CH030_DEEP_READING.md#4-character-ordinary-life--directed-relationship-deltas-a---b-vs-b---a)
   - [`state-v04-v06` — Frenda: bounty motive, lethal trap tactics, self-preservation limit, capitulation under threat, squad relations and concern for Takitsubo. State ledger V04-V06, rows RG-S201, RG-S208, RG-S215, RG-S220, RG-S233, RG-S237.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V04_V06.md)
+
+<a id="hanagai"></a>
+
+### Hanagai
+
+- Entity ID: `a-certain:hanagai`
+- Entity aliases:
+  - はながい (ja, ALTERNATIVE) — Printed reading (ITEM_HANAGAI_MONOGRAPH.md).
+  - 花貝 (ja, ORIGINAL_SCRIPT) — Printed form (ITEM_HANAGAI_MONOGRAPH.md).
+  - Hanagai (ja-latn, TRANSLITERATION) — Project transliteration of the printed form. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:hanagai@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-hanagai-v4-v5`: LIGHT_NOVEL VOLUME 4, 5; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-hanagai-monograph` — Hanagai: portrait of the Mugino maid's service, discretion and advice](../../series/a-certain-dark-side-item/characters/ITEM_HANAGAI_MONOGRAPH.md) — **active provisional authority**
+  - [`item-household-serve-the-house` — Hanagai: the reason given for saving both heirs and the alliance with ITEM](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#to-serve-the-house-as-a-whole) — **active provisional authority**
+  - [`item-household-substitute-on-line` — Hanagai: taking over the butler's calls and advising on the counterfeit](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#a-substitute-on-the-line) — **active provisional authority**
+
+<a id="hanano-chobi"></a>
+
+### Hanano Chōbi
+
+- Entity ID: `a-certain:hanano-chobi`
+- Entity aliases:
+  - 電話の声 (ja, ALTERNATIVE, ambiguous) — Office she holds (Voice on the Phone); several operators hold it, so the title alone does not identify her.
+  - 華野超美 (ja, ORIGINAL_SCRIPT) — Operating alias with printed ruby はなのちようび (normalized はなのちょうび in the project portrait, ITEM_OPERATOR_MONOGRAPH.md). Her civil name is unknown.
+  - Hanano Chōbi (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order. No official Latin-script form has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:hanano-chobi@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01-v07`: LIGHT_NOVEL VOLUME 1–7 (inclusive); continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`operator-monograph` — The operator using Hanano Chōbi through V07: disguise, the Voice on the Phone office, speech registers, ties to ITEM, the killings and the unsettled limits of identification](../../series/a-certain-dark-side-item/characters/ITEM_OPERATOR_MONOGRAPH.md) — **active provisional authority**
+  - [`reading-v01-debut` — V01: her arrival at ITEM in character and how Mugino assigns her the lesser role](../../series/a-certain-dark-side-item/readings/ITEM_V01.md#the-fifth-place-and-the-manufacture-of-assent)
+  - [`reading-v05-beyond-the-ending` — V05: the calls and the shooting after the ending, and the challenge to her identity](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#the-two-scenes-beyond-the-ending)
+  - [`reading-v06-indispensable` — V06: her wish to be irreplaceable and the killing as theatre for an absent listener](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#an-indispensable-person)
+  - [`reading-v06-occupied-chair` — V06: taking back the chair by killing its occupant](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#an-occupied-chair)
+  - [`reading-v07-after-afterword` — V07: the captive grandfather left alive and her reasons for wanting to win alive](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#what-comes-after-the-afterword)
+  - [`reading-v07-day-off` — V07: the meeting with Frenda, the forecast of death and the offer](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-day-off)
+  - [`reading-v07-name` — V07: the confrontation with the sixth and her argument about proof, survival and substitution](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-name-the-speaker-would-rather-not-use)
+  - [`reading-v07-two-ways` — V07: her aims toward the sixth, the reach of the office and the return call](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#two-ways-to-know-too-much)
+  - [`reading-v07-unheard` — V07: the video call to Mugino, the staged killing and the invitation to hunt her](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#the-thing-nobody-heard)
+  - [`study-capability-forecast` — What her disguise, office and access to prediction allow her to do and not do](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#the-forecast) — **active provisional authority**
+  - [`study-economy-fee` — Her replacement anxieties, substitution and the terms offered to Mugino](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#a-job-without-a-fee) — **active provisional authority**
+  - [`study-economy-yen` — Her calculations as intermediary: reporting to a superior and the value of isolated agents](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#what-one-yen-buys) — **active provisional authority**
+  - [`study-household-precious` — Her exchange with the surviving head and why she leaves him free](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#how-many-things-more-precious-than-life) — **active provisional authority**
+  - [`study-household-trusted` — Her use of the family bond and the rule against traitors against Mugino](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#the-person-trusted-with-his-back) — **active provisional authority**
+  - [`study-interim-intermediary` — Through V03: what her apparent loss bought the intermediary](../../series/a-certain-dark-side-item/synthesis/ITEM_INTERIM_V03.md#what-the-intermediary-buys) — **active provisional authority**
+  - [`study-ordinary-cheap` — Her tastes for cheap food, drink and tobacco across disguises](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#a-taste-for-the-cheap-stuff) — **active provisional authority**
+  - [`study-sisters-proposals` — Her approach to Frenda and the offer made through Fremea](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#two-proposals-for-the-future) — **active provisional authority**
+  - [`study-tasking-contract` — Her placement with ITEM, the trial terms and what the intermediary stands to gain](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md#opening-a-contract) — **active provisional authority**
+  - [`study-tasking-without-client` — Her October proposals and demands as jobs without a client](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md#a-killing-without-a-client) — **active provisional authority**
+  - [`study-team-calls-back` — Her irreplaceability argument, the meeting with Frenda and the reversed call](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-person-who-calls-back) — **active provisional authority**
+  - [`study-team-fifth` — Her placement as fifth member, her work with ITEM and the wish she left behind](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-fifth-member) — **active provisional authority**
+  - [`study-voice-expected` — Her printed speech toward the sixth, Frenda and Mugino](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md#the-person-expected-to-call) — **active provisional authority**
+  - [`study-voice-phone` — Her printed voice: recognisable tags, masked calls and the limits of identifying a speaker](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md#the-reader-who-answers-the-phone) — **active provisional authority**
+
+<a id="hanatsuyu-kuchikusa"></a>
+
+### Hanatsuyu Kuchikusa
+
+- Entity ID: `a-certain:hanatsuyu-kuchikusa`
+- Entity aliases:
+  - はなつゆくちくさ (ja, ALTERNATIVE) — Kana reading.
+  - 花露腐草 (ja, ORIGINAL_SCRIPT) — Name printed with the reading はなつゆくちくさ in Japanese Dengeki Bunko ITEM V02/04.73 (ITEM_HANATSUYU_MONOGRAPH.md; V02 reading, Names and performed identities).
+  - Hanatsuyu Kuchikusa (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:hanatsuyu-kuchikusa@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-hanatsuyu-ln`: LIGHT_NOVEL VOLUME 1, 2, 4; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-hanatsuyu-monograph` — Hanatsuyu Kuchikusa: portrait of the body-disposal specialist and parent, the DJ pastime, the household visit and the protection of Fremea](../../series/a-certain-dark-side-item/characters/ITEM_HANATSUYU_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v02-home-from-outside` — Hanatsuyu: recognition by her mask, pride in the twin apprentices, the open question of parental role and the disposal](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#a-home-read-from-the-outside)
+  - [`item-v04-protection-chain` — Hanatsuyu: the intervention against the Army Ants, her remark on family and the prearranged paid commission](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#how-far-down-the-chain-can-protection-travel)
 
 <a id="hanayama-kamitsu"></a>
 
@@ -284,6 +567,35 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-harusawa-monograph` — Harusawa Meruhen: portrait of the store clerk, her refusal and ridicule of a customer, her alarm at exposure and her death as strongly implied](../../series/a-certain-dark-side-item/characters/ITEM_HARUSAWA_MONOGRAPH.md) — **active provisional authority**
   - [`item-ordinary-other-household` — Harusawa Meruhen: the refund quarrel, the reversal under threat of publicity and the strong implication of her killing](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#the-other-household) — **active provisional authority**
 
+<a id="item-mugino-house-head"></a>
+
+### Head of the Mugino house (A Certain Dark Side ITEM)
+
+- Entity ID: `a-certain:item-mugino-house-head`
+- Entity aliases:
+  - 麦野本家の当主 (ja, ALTERNATIVE, ambiguous) — Descriptive title for the head of the Mugino main house (麦野本家), Mugino Shizuri's grandfather. The novels supply no personal name (ITEM_HEAD_MONOGRAPH.md).
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:item-mugino-house-head@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-item-mugino-house-head-volumes`: LIGHT_NOVEL VOLUME 4, 5, 6, 7; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-head-monograph` — Head of the Mugino house: portrait of defeats, debts, family authority, violence and the terms he sets](../../series/a-certain-dark-side-item/characters/ITEM_HEAD_MONOGRAPH.md) — **active provisional authority**
+  - [`item-household-back` — The head's last outing, the company he wants and the shot in the back](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#the-person-trusted-with-his-back) — **active provisional authority**
+  - [`item-household-flowers` — The grandfather's flower order, his killing in person and the question of who killed the driver](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#judgment-with-flowers) — **active provisional authority**
+  - [`item-household-teacher` — The grandfather's arrest gambit with Sobasaka, the call to the chairman and his household](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#the-man-who-taught-the-teacher) — **active provisional authority**
+  - [`item-ordinary-shinjuku` — The head with a boy in Shinjuku and what he holds ordinary lives to be worth](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#an-appointment-in-shinjuku) — **active provisional authority**
+  - [`item-v04-arrest` — The head, the maid beside him and the arrest used to stop the attack](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#the-arrest-that-can-stop-an-attack)
+  - [`item-v07-request-to-be-shot` — The head's wish to be shot and Kagyū's objection, with her count of the dead](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-request-to-be-shot)
+  - [`item-v07-shopping` — The head's shopping expedition, his company and his question after the shot](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-shopping-expedition)
+
 <a id="ibotanokikoji-kaede"></a>
 
 ### Ibotanokikōji Kaede
@@ -307,7 +619,9 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - `item-kaede-v01`: LIGHT_NOVEL VOLUME 1; continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
   - [`item-capability-knowledge-attack` — Kaede: what she infers about a tracker, the reach of her pressure power and her steering claim](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#when-knowledge-makes-an-attack-possible) — **active provisional authority**
+  - [`item-economy-what-one-yen-buys` — Kaede: the advance to Waniguchi, the prepaid card and the strategy of making Mugino an investment](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#what-one-yen-buys) — **active provisional authority**
   - [`item-kaede-monograph` — Ibotanokikōji Kaede: portrait of the rival ITEM leader, her school and arena life, her collection of companions, her speech and her death](../../series/a-certain-dark-side-item/characters/ITEM_KAEDE_MONOGRAPH.md) — **active provisional authority**
+  - [`item-team-the-fifth-member` — Kaede: her attachment to her own members and the chorus that waited on her reaction](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-fifth-member) — **active provisional authority**
   - [`item-v01-second-colosseum` — Kaede: rebuilding her team as a collection, her choices under siege and the last exchange](../../series/a-certain-dark-side-item/readings/ITEM_V01.md#a-second-colosseum)
 
 <a id="inoue-fox"></a>
@@ -333,7 +647,9 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - `item-fox-v03`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
   - [`item-capability-interval-between-shots` — Inoue Fox: the division of roles in the combined shot and the wait for a second](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#the-interval-between-shots) — **active provisional authority**
+  - [`item-economy-when-the-standard-holds` — Fox: the public duty of death, the debt she professes, Number 000 and the choice she forces on Kinuhata](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#when-the-standard-holds) — **active provisional authority**
   - [`item-fox-monograph` — Inoue Fox: portrait of the Special Exceptions Unit leader, the killing order, her account of duty, the combined attack and the rescue she says she would have repaid](../../series/a-certain-dark-side-item/characters/ITEM_FOX_MONOGRAPH.md) — **active provisional authority**
+  - [`item-team-the-choice-of-a-hostage` — Fox: the unit's combined attack and the choice she puts to Kinuhata with a blade at Takitsubo's throat](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-choice-of-a-hostage) — **active provisional authority**
   - [`item-v03-two-ways-of-fighting` — Inoue Fox: the warehouse fight and the four officers' combined attack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
   - [`item-v03-what-kinuhata-cannot-choose` — Inoue Fox: her argument about law and promises while holding the hostage](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#what-kinuhata-cannot-choose)
 
@@ -384,6 +700,85 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Reviewed current evidence:
   - [`item-executive-monograph` — Unnamed insurance executive: portrait of his dependence on covert help, his confession under torture, his register under fear and what he withheld](../../series/a-certain-dark-side-item/characters/ITEM_EXECUTIVE_MONOGRAPH.md) — **active provisional authority**
   - [`item-tasking-contractor-small-print` — Insurance executive: the commission attributed to him, his threat to complain and the part of the story he withheld](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md#the-contractor-reads-the-small-print) — **active provisional authority**
+
+<a id="john-doom"></a>
+
+### John Doom
+
+- Entity ID: `a-certain:john-doom`
+- Entity aliases:
+  - John Doom (en, TRANSLITERATION) — Project spelling and word division; interpretive per the monograph, not an official spelling.
+  - ジョンドゥーム (ja, ORIGINAL_SCRIPT) — Online nickname in circulation; no personal name emerges (ITEM_DOOM_MONOGRAPH.md).
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:john-doom@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-doom-v05`: LIGHT_NOVEL VOLUME 5; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-doom-monograph` — John Doom: portrait of his chosen weapon, escape, fight in the alley and delight in a new method](../../series/a-certain-dark-side-item/characters/ITEM_DOOM_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v05-two-reports` — John Doom: the killings of executives, the alley fight and his last remarks](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#two-reports-five-deaths-and-the-price-of-silence)
+
+<a id="kagiyama-sasuke"></a>
+
+### Kagiyama Sasuke
+
+- Entity ID: `a-certain:kagiyama-sasuke`
+- Entity aliases:
+  - かぎやまさすけ (ja, ALTERNATIVE) — Printed reading (same monograph section).
+  - 鉤山佐助 (ja, ORIGINAL_SCRIPT) — Name as printed in Japanese Dengeki Bunko ITEM V03 (ITEM_KAGIYAMA_MONOGRAPH.md, Who may speak for whom; ITEM_V03.md names table, V03/05.22 and following).
+  - Kagiyama Sasuke (ja-latn, TRANSLITERATION) — Project transliteration of the printed reading. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:kagiyama-sasuke@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-kagiyama-v03`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-capability-receptive-audience` — Kagiyama Sasuke: the conditions of his photographic ability and the hold it gives him over Saetani](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#the-most-receptive-audience) — **active provisional authority**
+  - [`item-kagiyama-monograph` — Kagiyama Sasuke: portrait of the student photographer, his professional creed, his justification of revenge, his partnership with Saetani and his exposure](../../series/a-certain-dark-side-item/characters/ITEM_KAGIYAMA_MONOGRAPH.md) — **active provisional authority**
+  - [`item-tasking-family-declines` — Kagiyama Sasuke: the information commission, its excess and the reconstruction of a father's refusal as authorization](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md#a-family-declines-a-service) — **active provisional authority**
+  - [`item-v03-investigators` — Kagiyama Sasuke: the buried knife, Freeze's refused mandate, his ability, the café encounter and the failed inference](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#the-investigators-who-cannot-afford-an-investigation)
+  - [`item-voice-v07-without-mouth` — Kagiyama Sasuke: finger-written exchange with Saetani and the reading of the recorded refusal](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md#a-voice-without-a-mouth) — **active provisional authority**
+
+<a id="kagyu"></a>
+
+### Kagyū
+
+- Entity ID: `a-certain:kagyu`
+- Entity aliases:
+  - かぎゆう (ja, ALTERNATIVE) — Printed reading with a full-size ゆ; the project normalizes it to a contracted sound.
+  - 火牛 (ja, ORIGINAL_SCRIPT) — Name as given (ITEM_KAGYU_MONOGRAPH.md); no fuller personal name.
+  - Kagyū (ja-latn, TRANSLITERATION) — Project transliteration. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:kagyu@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-kagyu-volumes`: LIGHT_NOVEL VOLUME 4, 5, 6, 7; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-household-teacher` — The maid beside the head: afternoon tea, the telephone handover and an added purpose for a killing](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#the-man-who-taught-the-teacher) — **active provisional authority**
+  - [`item-kagyu-monograph` — Kagyū: portrait of her reports, her restraint of the head, bodyguard work and license with her employer](../../series/a-certain-dark-side-item/characters/ITEM_KAGYU_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v04-arrest` — The head, the maid beside him and the arrest used to stop the attack](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#the-arrest-that-can-stop-an-attack)
+  - [`item-v07-request-to-be-shot` — The head's wish to be shot and Kagyū's objection, with her count of the dead](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-request-to-be-shot)
 
 <a id="kamigi-ryoichi"></a>
 
@@ -450,6 +845,31 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-v07-v09` — Kamijou: rising from collapse, absolution of Mikoto in hospital, everyday encounters, the lent charm and the rescue sprint. State ledger V07-V09, rows RG-S297, RG-S304, RG-S307, RG-S312, RG-S369, RG-S449, RG-S468, RG-S476.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
   - [`state-v10` — Kamijou: plaza intervention, admitted limits, alliance with Sogiita, collective-reform position and closing-night reconciliation. Active state ledger (V10), rows RG-S484, RG-S489, RG-S498, RG-S509, RG-S519, RG-S536.](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
 
+<a id="kawazakana"></a>
+
+### Kawazakana
+
+- Entity ID: `a-certain:kawazakana`
+- Entity aliases:
+  - かわざかな (ja, ALTERNATIVE) — Printed reading (same monograph; ITEM_V02.md, Names and performed identities).
+  - 川魚 (ja, ORIGINAL_SCRIPT) — Casino floor alias, not a legal name (V02/06.366-390; ITEM_KAWAZAKANA_MONOGRAPH.md).
+  - Kawazakana (ja-latn, TRANSLITERATION) — Project transliteration of the printed reading. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:kawazakana@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-kawazakana-v02`: LIGHT_NOVEL VOLUME 2; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-kawazakana-monograph` — Kawazakana: portrait of the casino adviser, his interview of a recruit, his use of disposable staff and his armed interception](../../series/a-certain-dark-side-item/characters/ITEM_KAWAZAKANA_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v02-casino-employment` — Kawazakana: the hiring interview, the invitation to be accomplices, the new working name and the order to dispose of a captive](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#employment-inside-the-casino)
+
 <a id="kihara-gensei"></a>
 
 ### Kihara Gensei
@@ -479,6 +899,30 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-v07-v09` — Kihara Gensei: attributed institutional record, first live appearance with compartmentalized handling of a subordinate, and the takeover operation. State ledger V07-V09, rows RG-S428, RG-S436, RG-S474.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
   - [`state-v10` — Kihara Gensei: conduct of the experiment, stated indifference to destroying the city, feints, lucid concession and earlier supervision. Active state ledger (V10), rows RG-S482, RG-S496, RG-S504, RG-S514, RG-S529.](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
 
+<a id="kihara-nokan"></a>
+
+### Kihara Nōkan
+
+- Entity ID: `a-certain:kihara-nokan`
+- Entity aliases:
+  - Kihara Nokan (en, ALTERNATIVE) — ASCII form of the project transliteration. No official Latin-script spelling has been verified.
+  - きはらのうかん (ja, ALTERNATIVE) — Printed reading (same monograph).
+  - 木原脳幹 (ja, ORIGINAL_SCRIPT) — ITEM_NOKAN_MONOGRAPH.md; Volume 3 epilogue.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:kihara-nokan@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-nokan-v03`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-nokan-monograph` — Kihara Nōkan: portrait of the talking retriever's shared smoke, offers of protection and pursuit of a quarry](../../series/a-certain-dark-side-item/characters/ITEM_NOKAN_MONOGRAPH.md) — **active provisional authority**
+
 <a id="kinuhata-saiai"></a>
 
 ### Kinuhata Saiai
@@ -500,9 +944,20 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Analytical coverage:
   - `v01-v07`: LIGHT_NOVEL VOLUME 1–7 (inclusive); continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
+  - [`item-economy-finishing-a-sentence-for-a-dead-man` — Kinuhata: the casino assault, the price she sets on Erina's escape, Kubota's unfinished plea and Uikawa's victims](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#finishing-a-sentence-for-a-dead-man) — **active provisional authority**
+  - [`item-economy-the-agreement-button` — Kinuhata: the robber, the restraint on killing subordinates, the confession and her return as the shield](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#the-agreement-button) — **active provisional authority**
+  - [`item-economy-when-the-standard-holds` — Kinuhata: the grip on Mugino's wrist and her possible part in the reprieve](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#when-the-standard-holds) — **active provisional authority**
+  - [`item-team-being-let-in-on-a-secret` — Kinuhata: protecting the robber, the unwitting sabotage, the shopping game and joining the ambush of Mugino's trust](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#being-let-in-on-a-secret) — **active provisional authority**
+  - [`item-team-can-three-save-the-fourth` — Kinuhata: her siding with the fugitive Frenda, the check on Mugino's landing and the use made of her armour](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#can-three-save-the-fourth) — **active provisional authority**
+  - [`item-team-the-choice-of-a-hostage` — Kinuhata: the impossible choice between Mugino and Takitsubo, her refusal to betray and the debt she reckons](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-choice-of-a-hostage) — **active provisional authority**
+  - [`item-team-the-fifth-member` — Kinuhata: her selection as the shield, her account of freedom and kindness and her offer to draw the traps](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-fifth-member) — **active provisional authority**
+  - [`item-team-the-shield-chooses-the-hostage` — Kinuhata: the staged injury, her plea to be left and the confession that undoes the plan](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-shield-chooses-the-hostage) — **active provisional authority**
+  - [`item-team-wearing-frendas-clothes` — Kinuhata: following Mugino or Takitsubo, the proposed retreat and the decoy substitution](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#wearing-frendas-clothes) — **active provisional authority**
+  - [`item-team-what-the-others-cannot-hear` — Kinuhata: the hunt for the truck, her obligations to ITEM and to the crowd and her dispute with Frenda over help](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#what-the-others-cannot-hear) — **active provisional authority**
   - [`model-evidence-v03` — Kinuhata at V03: dated occasions K01-K33 with her conduct, attributable reasons and limits](../../series/a-certain-dark-side-item/models/ITEM_KINUHATA_V03_EVIDENCE.md) — **active provisional authority**
   - [`model-v03` — Kinuhata at V03: state changes, conditional decision rules (rescue, seniority, choosing a victim, outsiders, unexplained details, returned favors, films), listener-dependent address and limits](../../series/a-certain-dark-side-item/models/ITEM_KINUHATA_V03_MODEL.md) — **active provisional authority**
   - [`monograph` — Kinuhata Saiai: portrait through V03: freedom and the guard role, film taste, laboratory history, ties with the other three, refusing to choose and speech registers](../../series/a-certain-dark-side-item/characters/ITEM_KINUHATA_MONOGRAPH.md) — **active provisional authority**
+  - [`monograph-v07` — Kinuhata Saiai through V07: wanting to matter to those who took her in, interposing herself and failing to strike back, initiative in obedience and defiance, speech and ordinary tastes](../../series/a-certain-dark-side-item/characters/ITEM_KINUHATA_V07_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v01` — V01: staying away after the loss, what films then fail to do for her, and turning back toward home](../../series/a-certain-dark-side-item/readings/ITEM_V01.md#four-different-reasons-to-return)
   - [`reading-v02` — V02: deception at the casino, insisting on privacy, and helping a captive she is meant to dispose of](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#employment-inside-the-casino)
   - [`reading-v03` — V03: the refusal to betray anyone in ITEM, its debt and tactical cost, and the change in her speech](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#what-kinuhata-cannot-choose)
@@ -511,6 +966,7 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`reading-v06` — V06: gratitude to the three, the wish to be abandoned and her attempt to make them leave](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#a-find)
   - [`reading-v07` — V07: how she follows the older two, then puts herself in front to shield Takitsubo](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#the-cost-of-following)
   - [`study-capability` — Kinuhata's armor, the history behind it, speech under strain and choosing where to stand](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#a-guard-is-a-person-in-one-place) — **active provisional authority**
+  - [`study-household-confession` — Kinuhata: confessing the rescue and lies at risk to herself, still holding the rescue right and expecting to be killed](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#the-cost-of-asking-about-a-traitor) — **active provisional authority**
   - [`study-interim-v03` — Kinuhata through V03: the captive officer she releases, the massacre she presses for and her refusal under Fox's choice](../../series/a-certain-dark-side-item/synthesis/ITEM_INTERIM_V03.md#what-a-rescued-student-can-set-in-motion) — **active provisional authority**
   - [`study-ordinary` — Kinuhata's film taste and what films do for her, from captivity through V07](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#what-movies-are-good-for) — **active provisional authority**
   - [`study-tasking` — Kinuhata switching off her armor, the deception and confession, and choosing to return as a shield](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md#when-mugino-has-to-answer) — **active provisional authority**
@@ -631,6 +1087,56 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`reading-v10-ch070` — Kouzaku Mitori: refuting the staff smear aimed at Dolly; the passage mainly concerns Shokuhou and the younger clone](../../series/a-certain-scientific-railgun/readings/RG_V10_CH070_DEEP_READING.md#31-epistemic-resolution-of-the-dolly-impersonation--symmetric-staff-smears-257270)
   - [`state-v07-v09` — Kouzaku Mitori: deferential reporting, remote puppet conduct with a casual execution order, and risk calculation in person. State ledger V07-V09, rows RG-S435, RG-S451, RG-S457.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
   - [`state-v10` — Kouzaku Mitori: conditional alliance, vengeance that accepts the city's destruction, defeat, childhood history, burnout, voluntary consent and reunion. Active state ledger (V10), rows RG-S481, RG-S508, RG-S513, RG-S526, RG-S540.](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
+
+<a id="item-invest-graph-manager"></a>
+
+### Manager of Invest Graph (A Certain Dark Side ITEM)
+
+- Entity ID: `a-certain:item-invest-graph-manager`
+- Entity aliases:
+  - 支配人 (ja, ALTERNATIVE, ambiguous) — Narrative designation for the unnamed man in charge (ITEM_MANAGER_MONOGRAPH.md).
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:item-invest-graph-manager@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-manager-v05`: LIGHT_NOVEL VOLUME 5; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-economy-salary` — Invest Graph manager: admission about Matsuba, last offer and reach for a weapon](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#what-a-salary-proves) — **active provisional authority**
+  - [`item-manager-monograph` — Unnamed manager of Invest Graph: portrait of his surrender, welcome, defense of the business, bargaining and resistance](../../series/a-certain-dark-side-item/characters/ITEM_MANAGER_MONOGRAPH.md) — **active provisional authority**
+  - [`item-tasking-speak-for-dead` — Invest Graph manager: how far his testimony is supplied by his questioners](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md#who-can-speak-for-the-dead) — **active provisional authority**
+  - [`item-v05-market-in-results` — Invest Graph manager: welcome of the intruders, account of Matsuba and offer of profit](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#a-market-in-results)
+
+<a id="megu-sadistic-dolls"></a>
+
+### Megu
+
+- Entity ID: `a-certain:megu-sadistic-dolls`
+- Entity aliases:
+  - メグ (ja, ORIGINAL_SCRIPT) — Stage name of the Sadistic Dolls guitarist as printed in Japanese Dengeki Bunko ITEM V03 (ITEM_MEGU_MONOGRAPH.md, A girl who can work a room; V03 reading, Names, abilities and address). No civil name is given.
+  - Megu (ja-latn, TRANSLITERATION) — Project transliteration of the katakana stage name. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:megu-sadistic-dolls@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-megu-ln`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-megu-monograph` — Megu: portrait of the guitarist and contract killer, her band, her café job, her courtesy to customers, her orders in the kitchen fight and her death](../../series/a-certain-dark-side-item/characters/ITEM_MEGU_MONOGRAPH.md) — **active provisional authority**
+  - [`item-ordinary-buying-an-hour` — Megu: the recognition at the café, her estimate of time to success and the work that pays her way](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#buying-an-hour) — **active provisional authority**
+  - [`item-v03-what-the-band-shares` — Megu: her leadership in the band, her living costs and estimate of a month, her doubt about being classed as good and her request for cover](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#what-the-band-actually-shares)
 
 <a id="minokasago-ryosuke"></a>
 
@@ -831,11 +1337,40 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Analytical coverage:
   - `v07`: LIGHT_NOVEL VOLUME 7–7 (inclusive); continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
+  - [`item-economy-a-job-without-a-fee` — Morning Call: her interest in Frenda rather than the fee, the possible payment from Quarterback and her contingency plans](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#a-job-without-a-fee) — **active provisional authority**
+  - [`item-team-wearing-frendas-clothes` — Morning Call: the duel with Frenda, her disregard of the other three and her death](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#wearing-frendas-clothes) — **active provisional authority**
   - [`monograph` — Morning Call: self-taught imitation of Frenda, decisions under attack, written voice, admiration and the fight](../../series/a-certain-dark-side-item/characters/ITEM_MORNING_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v07` — Morning Call: the bomber hunt, her apprenticeship account, the deception and the duel](../../series/a-certain-dark-side-item/readings/ITEM_V07.md)
   - [`study-capability` — Morning Call: accumulation of technique, predictable habits, errors of calculation and the duel with Frenda](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md) — **active provisional authority**
   - [`study-tasking` — Morning Call: the business account against the apprenticeship account, and her plans to displace blame](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md) — **active provisional authority**
   - [`study-voice-v07` — Morning Call: written performance of Frenda's voice, address and the collapse of deference](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md) — **active provisional authority**
+
+<a id="mugino-sakuya"></a>
+
+### Mugino Sakuya
+
+- Entity ID: `a-certain:mugino-sakuya`
+- Entity aliases:
+  - むぎのさくや (ja, ALTERNATIVE) — Printed reading (ITEM_SAKUYA_MONOGRAPH.md).
+  - 麦野炸夜 (ja, ORIGINAL_SCRIPT) — Printed form (ITEM_SAKUYA_MONOGRAPH.md).
+  - Mugino Sakuya (ja-latn, TRANSLITERATION) — Project transliteration of the printed form. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:mugino-sakuya@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-mugino-sakuya-v4`: LIGHT_NOVEL VOLUME 4; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-household-came-first` — Mugino Sakuya: the shot, the lost-child question and the childhood with Mujinayama](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#the-person-who-came-first) — **active provisional authority**
+  - [`item-household-sakuyas-advantage` — Mugino Sakuya: the case against Shizuri, the order to dispose of her and the advantage Sakuya counts on](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#sakuyas-one-certain-advantage) — **active provisional authority**
+  - [`item-mugino-sakuya-monograph` — Mugino Sakuya: portrait of the succession bid, the childhood promise and the shot](../../series/a-certain-dark-side-item/characters/ITEM_SAKUYA_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v04-voices-sakuya-hears` — Mugino Sakuya: the self-assessment in the car and the listening room](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#the-voices-sakuya-wants-to-hear)
 
 <a id="mugino-shizuri"></a>
 
@@ -858,9 +1393,28 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Analytical coverage:
   - `v01-v07`: LIGHT_NOVEL VOLUME 1–7 (inclusive); continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
+  - [`item-economy-a-driver-gets-a-hearing` — Mugino: the order against the traitor, her grievance against Mujinayama and the house's claims on its members](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#a-driver-gets-a-hearing) — **active provisional authority**
+  - [`item-economy-a-job-without-a-fee` — Mugino: her judgment of Morning Call, the attack on the head, the question of who is a traitor and her stated reasons for killing](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#a-job-without-a-fee) — **active provisional authority**
+  - [`item-economy-finishing-a-sentence-for-a-dead-man` — Mugino: her revenge on Caroline for Mary, the line against wasting subordinates and the decision to fire on Uikawa's victims](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#finishing-a-sentence-for-a-dead-man) — **active provisional authority**
+  - [`item-economy-ten-million-yen` — Mugino: her account of the direction in which emergency food moves and her own place as heir](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#ten-million-yen) — **active provisional authority**
+  - [`item-economy-the-cost-of-keeping-people` — Mugino: her theory of how protection pays, the limit on full members and the question of who pays for the dead](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#the-cost-of-keeping-people) — **active provisional authority**
+  - [`item-economy-what-a-salary-proves` — Mugino: her charge against a whole workforce, the unfinished offer at Invest Graph and the execution on the roof](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#what-a-salary-proves) — **active provisional authority**
+  - [`item-economy-what-one-yen-buys` — Mugino: the frozen account, taking Hanano on approval, the marking of work for credit and her reading of Kaede](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#what-one-yen-buys) — **active provisional authority**
+  - [`item-economy-when-the-standard-holds` — Mugino: the interrupted death sentence in the warehouse, the list of dead and the reprieve](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#when-the-standard-holds) — **active provisional authority**
+  - [`item-team-being-let-in-on-a-secret` — Mugino: the sabotage against Kamigi, the dinner and shopping games and the execution of Private Gambling](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#being-let-in-on-a-secret) — **active provisional authority**
+  - [`item-team-can-three-save-the-fourth` — Mugino: the pursuit of Frenda, her household conflict and the other three's fight to stop her](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#can-three-save-the-fourth) — **active provisional authority**
+  - [`item-team-the-choice-of-a-hostage` — Mugino: the agreed plan against Shiratori, the warehouse fight and the hand that stops her second shot](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-choice-of-a-hostage) — **active provisional authority**
+  - [`item-team-the-fifth-member` — Mugino: the choice of which subject to wake, the terms of membership and the search for Hanano](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-fifth-member) — **active provisional authority**
+  - [`item-team-the-person-who-calls-back` — Mugino: forced to watch her grandfather shot, Hanano's accusation and the uncertain limits of her judgment of betrayal](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-person-who-calls-back) — **active provisional authority**
+  - [`item-team-the-shield-chooses-the-hostage` — Mugino: deceived into shielding Kinuhata, her declaration that she will not betray and her acceptance of the confession](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-shield-chooses-the-hostage) — **active provisional authority**
+  - [`item-team-two-ways-of-holding-on` — Mugino: the dispute at gunpoint over helping stranded students and the decision to kill Caroline](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#two-ways-of-holding-on) — **active provisional authority**
+  - [`item-team-wearing-frendas-clothes` — Mugino: clearing the mines at others' direction, taking the team's advice over Morning Call's phone and the call from her grandfather](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#wearing-frendas-clothes) — **active provisional authority**
+  - [`item-team-what-an-enemy-can-buy` — Mugino: the hunt for Kaede in the name of all ITEM, her account of her own survival and the sixth's prediction of betrayal](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#what-an-enemy-can-buy) — **active provisional authority**
+  - [`item-team-what-the-others-cannot-hear` — Mugino: her claim that Takitsubo belongs to ITEM, the death sentence agreed with Takitsubo and the race afterwards](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#what-the-others-cannot-hear) — **active provisional authority**
   - [`model-evidence-v03` — Mugino at V03: dated occasions M01-M30 with her conduct, attributable reasons and limits](../../series/a-certain-dark-side-item/models/ITEM_MUGINO_V03_EVIDENCE.md) — **active provisional authority**
   - [`model-v03` — Mugino at V03: state changes, standing priorities, conditional decision rules (incursion, costly obedience, competent warning, betrayal), listener-dependent address and stated limits](../../series/a-certain-dark-side-item/models/ITEM_MUGINO_V03_MODEL.md) — **active provisional authority**
   - [`monograph` — Mugino Shizuri: portrait of the leader of ITEM through V03: the obligation an order creates, how she defines what to protect or destroy, ties to Takitsubo, Frenda, Kinuhata and a school friend, address and limits of prediction](../../series/a-certain-dark-side-item/characters/ITEM_MUGINO_MONOGRAPH.md) — **active provisional authority**
+  - [`monograph-v07` — Mugino Shizuri through V07: judging who has betrayed her and being able to act on it, restraint and lethal reflex, reasoning, ties within ITEM and her family, and changing registers of address](../../series/a-certain-dark-side-item/characters/ITEM_MUGINO_V07_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v01` — V01: her reading of the client, the ambush, and how she reduces two recruits' choice to torturing a captive](../../series/a-certain-dark-side-item/readings/ITEM_V01.md#a-job-against-a-client)
   - [`reading-v02` — V02: her objection to Takitsubo's demand for a rescue call at gunpoint, and her acting on Takitsubo's advice moments later](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#an-intervention-defined-as-support)
   - [`reading-v03` — V03: the broken threat, the three possible restraints and her decision that ITEM has no reason to kill](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#a-sentence-she-cannot-finish)
@@ -869,6 +1423,13 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`reading-v06` — V06: her judgment that Kinuhata is not a traitor, and the shift of address inside it](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#a-ruling-on-membership)
   - [`reading-v07` — V07: the private telephone address to the head of her house and what the other three make of it](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#what-the-others-see)
   - [`study-capability` — Mugino in the V06 fight: her guard, her first questions and her staying beside the wounded Kinuhata](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#two-weapons) — **active provisional authority**
+  - [`study-household-calls` — Mugino: the butler's calls, her reading of Mary's wish to stay, and the kindness she hears inside an insult](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#who-is-allowed-to-call) — **active provisional authority**
+  - [`study-household-came-first` — Mugino: unable to kill the teacher who turned traitor, her grievance at his silence and the shot at Sakuya](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#the-person-who-came-first) — **active provisional authority**
+  - [`study-household-following` — Mugino: the followers who recall her help, the charge that she never gathered them and the pause at Mujinayama's touch](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#to-serve-the-house-as-a-whole) — **active provisional authority**
+  - [`study-household-grandfather` — Mugino's private address to her grandfather and the request she cannot imagine refused](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#a-name-for-a-grandfather) — **active provisional authority**
+  - [`study-household-learned` — Mugino fighting Mujinayama: the lesson of multiple choices, the subtraction she taught herself and his praise](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#what-shizuri-learned-without-him) — **active provisional authority**
+  - [`study-household-screen` — Mugino before the screen: distance, the grandfather she cannot help and the cry after the shot](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#the-person-trusted-with-his-back) — **active provisional authority**
+  - [`study-household-traitor` — Mugino: asking how to find a traitor, staying with Kinuhata, her ruling after the confession and her unease at being read](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#the-cost-of-asking-about-a-traitor) — **active provisional authority**
   - [`study-interim-v03` — Mugino through V03: reading Takitsubo's unspoken worry, her claims about others' intentions and the grounds of her fight with Caroline](../../series/a-certain-dark-side-item/synthesis/ITEM_INTERIM_V03.md#the-limits-of-knowing-another-persons-mind) — **active provisional authority**
   - [`study-ordinary` — Mugino's laundromat game, the school friend it recalls, and her ruling after Kinuhata's confession](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#the-first-one-out) — **active provisional authority**
   - [`study-tasking` — Mugino faced with defining betrayal: the consultation with Mujinayama, the search for supplies and the decision that Kinuhata is no traitor](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md#when-mugino-has-to-answer) — **active provisional authority**
@@ -894,6 +1455,32 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`reading-v07-ch043` — Mugino: refusal of a public appearance on security grounds and violent enforcement](../../series/a-certain-scientific-railgun/readings/RG_V07_CH043_DEEP_READING.md#rg-s341--case-4-%E9%BA%A6%E9%87%8E%E6%B2%88%E5%88%A9--%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0-poolside--explicit-%E6%9A%97%E9%83%A8-operational-security-181p1182p4)
   - [`state-v04-v06` — Mugino: squad command, tactical preparation and foresight, rank-driven fury with register break, protective and prideful choices and abandoning the hunt. State ledger V04-V06, rows RG-S195, RG-S202, RG-S216, RG-S225, RG-S231.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V04_V06.md)
   - [`state-v07-v09` — Mugino: operational-security refusal and violent discipline of Frenda. State ledger V07-V09, rows RG-S340, RG-S344.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
+
+<a id="mujinayama"></a>
+
+### Mujinayama
+
+- Entity ID: `a-certain:mujinayama`
+- Entity aliases:
+  - むじなやま (ja, ALTERNATIVE) — Reading.
+  - 貉山 (ja, ORIGINAL_SCRIPT) — Surname or household name as given; reading むじなやま recorded in ITEM_MUJINAYAMA_MONOGRAPH.md. No fuller name supplied.
+  - Mujinayama (ja-latn, TRANSLITERATION) — Project transliteration. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:mujinayama@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-mujinayama-volumes`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 5, 6, 7; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-household-call` — Mujinayama's telephone etiquette and family history lesson to Shizuri](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#who-is-allowed-to-call) — **active provisional authority**
+  - [`item-household-without-him` — Mujinayama in service against his former pupil: principle, office and the defense of the residence](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#what-shizuri-learned-without-him) — **active provisional authority**
+  - [`item-mujinayama-monograph` — Mujinayama: portrait of service, teaching, divided loyalty and the wish to be found](../../series/a-certain-dark-side-item/characters/ITEM_MUJINAYAMA_MONOGRAPH.md) — **active provisional authority**
 
 <a id="norushitoro-shateruni"></a>
 
@@ -921,6 +1508,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-broker-monograph` — Norushitoro Shaterunī (the Information Broker): portrait of her threats, her motives of income, concealment and survival, her speech to targets and employees, and the Level 0 disclosure](../../series/a-certain-dark-side-item/characters/ITEM_BROKER_MONOGRAPH.md) — **active provisional authority**
   - [`item-capability-falls-out-of-sky` — Information Broker: the failure of her drones, her Level 0 status and her account of abandonment](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#what-falls-out-of-the-sky) — **active provisional authority**
   - [`item-capability-two-weapons` — Information Broker: the swarm, the apparent second power and what she chooses to show opponents](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#two-weapons) — **active provisional authority**
+  - [`item-economy-ten-million-yen` — Norushitoro: the extortion of families and her own account of how she came to want power](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#ten-million-yen) — **active provisional authority**
+  - [`item-economy-the-agreement-button` — Norushitoro: the call ordering Kinuhata to kill Mugino and the risk the broker runs by making it](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#the-agreement-button) — **active provisional authority**
   - [`item-tasking-business-of-traitor` — Information Broker: her business, what she asks of employees and the leverage she holds over Kinuhata](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md#the-business-of-a-traitor) — **active provisional authority**
   - [`item-v06-allowed-to-pay` — Information Broker: the threat to inform, its retraction and the repayment terms put to Kinuhata](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#the-price-of-being-allowed-to-pay)
   - [`item-v06-counting-the-opposition` — Information Broker: her account of the swarm and her demonstration of how she would blackmail parents](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#counting-the-opposition)
@@ -954,6 +1543,30 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`reading-v05-ch029` — Nunotaba: broken resignation, active atonement and non-lethal aim at the cost of capture](../../series/a-certain-scientific-railgun/readings/RG_V05_CH029_DEEP_READING.md#4-character-ordinary-life--directed-relationship-deltas-a---b-vs-b---a)
   - [`state-v04-v06` — Nunotaba: counter-surveillance sabotage, confession of complicity, conversion through a Sister, infiltration, upload attempt and capture, with directed relations. State ledger V04-V06, rows RG-S147, RG-S152, RG-S192, RG-S198, RG-S209, RG-S212, RG-S217, RG-S223.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V04_V06.md)
 
+<a id="item-army-ants-queen"></a>
+
+### Queen of the Army Ants
+
+- Entity ID: `a-certain:item-army-ants-queen`
+- Entity aliases:
+  - 女王アリ (ja, ALTERNATIVE) — Office by which the woman identifies herself (V05/04.288-296; ITEM_QUEEN_MONOGRAPH.md). No personal name is given.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:item-army-ants-queen@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-item-army-ants-queen-v5`: LIGHT_NOVEL VOLUME 5; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-item-army-ants-queen-monograph` — Queen of the Army Ants: portrait of the collectors' leader under interrogation](../../series/a-certain-dark-side-item/characters/ITEM_QUEEN_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v05-queen-debtors` — Queen: surrender, the disputed debt, the claim of perception and the discarded spray](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#the-debtors)
+  - [`item-v05-queen-names` — Queen: the tattooed names, the pouch, the terms of the contract and the file](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#names-one-can-wear)
+
 <a id="rafaeri-ozurendo"></a>
 
 ### Rafaeri Ozurendo
@@ -977,6 +1590,62 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Reviewed current evidence:
   - [`monograph` — Rafaeri Ozurendo: the Quarterback boss at war, rules of retaliation, subordinates, speech and loss of command](../../series/a-certain-dark-side-item/characters/ITEM_RAFAERI_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v07` — Rafaeri Ozurendo: the ambush, the dispute over dependents and his defeat](../../series/a-certain-dark-side-item/readings/ITEM_V07.md)
+
+<a id="rozeki"></a>
+
+### Rōzeki
+
+- Entity ID: `a-certain:rozeki`
+- Entity aliases:
+  - Rozeki (en, ALTERNATIVE) — Project spelling without the macron, as in the monograph file name; not an official form.
+  - ロウゼキ (ja, ORIGINAL_SCRIPT) — Name supplied in katakana only in Japanese Dengeki Bunko ITEM V03 (ITEM_ROZEKI_MONOGRAPH.md, The case of the missing ham; V03/06.422).
+  - Rōzeki (ja-latn, TRANSLITERATION) — Project transliteration. No official Latin-script spelling or kanji form has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:rozeki@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-rozeki-v03`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-capability-receptive-audience` — Rōzeki: Takitsubo's inference from the wolf's survival, the pack attack and the wolf's later exposure of its throat](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#the-most-receptive-audience) — **active provisional authority**
+  - [`item-rozeki-monograph` — Rōzeki: portrait of Shiratori's Japanese wolf, its responses to cues, attachment, part in the fighting and the parting](../../series/a-certain-dark-side-item/characters/ITEM_ROZEKI_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v03-detective-hearing` — Rōzeki: inheritance, life in Shiratori's office, recall by whistle and disarming a debtor](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#how-the-detective-secures-a-hearing)
+  - [`item-v03-two-releases` — Rōzeki: offering the key, resisting the order to go free and leaving](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-releases)
+  - [`item-v03-uncounted-assistant` — Rōzeki: attacks on Mugino and Kinuhata, being driven off and directing the mechanical pack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#the-uncounted-assistant)
+
+<a id="saetani-meryujinu"></a>
+
+### Saetani Meryujīnu
+
+- Entity ID: `a-certain:saetani-meryujinu`
+- Entity aliases:
+  - さえたにメリュジーヌ (ja, ALTERNATIVE) — Kana reading.
+  - 冴谷メリュジーヌ (ja, ORIGINAL_SCRIPT) — Surname read さえたに with a katakana given name, Japanese Dengeki Bunko ITEM V03 (ITEM_SAETANI_MONOGRAPH.md, What she can pick up; V03 reading, Names, abilities and address).
+  - Saetani Meryujīnu (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order. No French or official Latin-script spelling is given or verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:saetani-meryujinu@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-saetani-ln`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-capability-receptive-audience` — Saetani: the secret signals that expose her to control and the close-range use of her ability](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#the-most-receptive-audience) — **active provisional authority**
+  - [`item-saetani-monograph` — Saetani Meryujīnu: portrait of the Freeze reporter, her listening ability, her handling of an interrogation, her partner and the reporters' idea of kindness](../../series/a-certain-dark-side-item/characters/ITEM_SAETANI_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v03-clue-inference` — Saetani: using the pace of an overheard conversation to delay the investigation](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#a-good-clue-and-a-bad-inference)
+  - [`item-v03-reading-bodies` — Saetani: her ability, the finger-written exchange and her coaching of Kagiyama's body](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#reading-each-others-bodies)
+  - [`item-voice-v07-without-mouth` — Saetani: the silent finger conversation and the reporters' reading of a father's refusal](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md#a-voice-without-a-mouth) — **active provisional authority**
 
 <a id="saten-ruiko"></a>
 
@@ -1046,6 +1715,31 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-rikaon-monograph` — Satō Rikaon: portrait of her information-minded pursuit, excitation-bomb attacks, courteous threats and reach to catch Fox](../../series/a-certain-dark-side-item/characters/ITEM_RIKAON_MONOGRAPH.md) — **active provisional authority**
   - [`item-v03-two-ways-of-fighting` — Satō Rikaon: the warehouse fight and the four officers' combined attack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
 
+<a id="item-shinjuku-truck-driver"></a>
+
+### Shinjuku truck driver (A Certain Dark Side ITEM)
+
+- Entity ID: `a-certain:item-shinjuku-truck-driver`
+- Entity aliases:
+  - _None._
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:item-shinjuku-truck-driver@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-driver-v04`: LIGHT_NOVEL VOLUME 4; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-driver-monograph` — Unnamed Shinjuku truck driver: portrait of his interrogation, account of the bargain and death](../../series/a-certain-dark-side-item/characters/ITEM_DRIVER_MONOGRAPH.md) — **active provisional authority**
+  - [`item-economy-driver-hearing` — Truck driver: his objection as a driver and the price he accepted](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#a-driver-gets-a-hearing) — **active provisional authority**
+  - [`item-ordinary-buying-an-hour` — Truck driver: what he wanted time for](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#buying-an-hour) — **active provisional authority**
+  - [`item-v04-time-to-buy` — Truck driver: the trail to him, Frenda's threats and his account of wanting time](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#the-time-a-driver-wanted-to-buy)
+
 <a id="shirai-kuroko"></a>
 
 ### Shirai Kuroko
@@ -1101,6 +1795,37 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-ledger-v07-v09` — Shirai Kuroko state rows naming her as actor. Volumes 7-9 states: injury-constrained Judgment work, memory erasure, deductions and renewed trust (RG-S rows 317, 334, 349, 357, 370, 377, 384, 410, 418, 422, 428, 430, 434, 438, 441, 446, 450).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
   - [`state-ledger-v10` — Shirai Kuroko state rows naming her as actor. Volume 10 states: combat decisions, restraint from lethal force, erasure and memory restoration (RG-S rows 485, 491, 501, 506, 512, 534).](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
 
+<a id="shiratori-okibi"></a>
+
+### Shiratori Okibi
+
+- Entity ID: `a-certain:shiratori-okibi`
+- Entity aliases:
+  - しらとりおきび (ja, ALTERNATIVE) — Kana reading.
+  - 白鳥熾媚 (ja, ORIGINAL_SCRIPT) — Name printed with the reading しらとりおきび in Japanese Dengeki Bunko ITEM V03/04.237 (ITEM_SHIRATORI_MONOGRAPH.md).
+  - Shiratori Okibi (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:shiratori-okibi@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-shiratori-ln`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-capability-receptive-audience` — Shiratori: how Trick Lab depends on shared certainty and how she builds it](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#the-most-receptive-audience) — **active provisional authority**
+  - [`item-interim-rescued-student` — Shiratori: the promised information, the handover of the notebook and the debated intention to die for a friend](../../series/a-certain-dark-side-item/synthesis/ITEM_INTERIM_V03.md#what-a-rescued-student-can-set-in-motion) — **active provisional authority**
+  - [`item-shiratori-monograph` — Shiratori Okibi: portrait of the class representative and detective, her friendship with Mugino, her account of detection and justice, her power, her death and the file she leaves](../../series/a-certain-dark-side-item/characters/ITEM_SHIRATORI_MONOGRAPH.md) — **active provisional authority**
+  - [`item-tasking-family-declines` — Shiratori: her work returning debtors, her disclaimer of responsibility and the warning file](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md#a-family-declines-a-service) — **active provisional authority**
+  - [`item-v03-cost-of-a-name` — Shiratori: the classroom friendship, the same voice as detective and her effect on ITEM's cooperation](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#the-cost-of-a-name)
+  - [`item-v03-detective-hearing` — Shiratori: her office, her wolf assistant and the debtor she returns to coercion](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#how-the-detective-secures-a-hearing)
+  - [`item-v03-solving-a-case` — Shiratori: her case for seizing control of a crime, the permissible victim and the conditions of Trick Lab](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#what-counts-as-solving-a-case)
+  - [`item-v03-two-releases` — Shiratori: the assurance she leaves unverifiable, the release of the wolf, her envy of Mugino and her last request](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-releases)
+
 <a id="shokuhou-misaki"></a>
 
 ### Shokuhō Misaki
@@ -1136,6 +1861,31 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-v07-v09` — Shokuhou: coercive mind control and turf deterrence, erasure operations, distrust epistemology, alliance and rift with Mikoto, childhood with Dolly and loss of her weapon. State ledger V07-V09, rows RG-S324, RG-S341, RG-S346, RG-S352, RG-S366, RG-S374, RG-S378, RG-S425, RG-S430, RG-S433, RG-S438, RG-S443, RG-S446, RG-S452, RG-S459, RG-S464, RG-S472.](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
   - [`state-v10` — Shokuhou: pursuit, self-targeted code swap, choice not to coerce, memory restoration with cover story and confession over Dolly. Active state ledger (V10), rows RG-S483, RG-S492, RG-S497, RG-S505, RG-S515, RG-S527, RG-S535, RG-S539.](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
 
+<a id="sobasaka-michio"></a>
+
+### Sobasaka Michio
+
+- Entity ID: `a-certain:sobasaka-michio`
+- Entity aliases:
+  - そばさかみちお (ja, ALTERNATIVE) — Printed reading (ITEM_SOBASAKA_MONOGRAPH.md).
+  - 蕎麦坂道夫 (ja, ORIGINAL_SCRIPT) — Printed form (ITEM_SOBASAKA_MONOGRAPH.md).
+  - Sobasaka Michio (ja-latn, TRANSLITERATION) — Project transliteration of the printed form. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:sobasaka-michio@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-sobasaka-michio-v4`: LIGHT_NOVEL VOLUME 4; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-sobasaka-michio-monograph` — Sobasaka Michio: portrait of the detective, his lost friend and the arrest](../../series/a-certain-dark-side-item/characters/ITEM_SOBASAKA_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v04-policeman` — Sobasaka: the wreck, the talk with the head and the arrest request](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#what-a-policeman-can-still-do)
+
 <a id="sudori-sayu"></a>
 
 ### Sudori Sayu
@@ -1157,8 +1907,33 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Analytical coverage:
   - `v06`: LIGHT_NOVEL VOLUME 6–6 (inclusive); continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
+  - [`item-economy-the-agreement-button` — Sudori: the bank robbery, her family's debts, how she was recruited and whether she chose it](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#the-agreement-button) — **active provisional authority**
   - [`monograph` — Sudori Sayu: the forced bank robbery, family concern, concern for strangers, speech registers and accepting help](../../series/a-certain-dark-side-item/characters/ITEM_SUDORI_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v06` — Sudori Sayu: recruitment by threat, her family's money, the rescue and return home](../../series/a-certain-dark-side-item/readings/ITEM_V06.md)
+
+<a id="suzuran-sadistic-dolls"></a>
+
+### Suzuran
+
+- Entity ID: `a-certain:suzuran-sadistic-dolls`
+- Entity aliases:
+  - スズラン (ja, ORIGINAL_SCRIPT) — Stage name (ITEM_SUZURAN_MONOGRAPH.md). No legal name is given.
+  - Suzuran (ja-latn, TRANSLITERATION) — Project transliteration. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:suzuran-sadistic-dolls@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-suzuran-v03`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-suzuran-monograph` — Suzuran: portrait of the bassist's public role, escape work, judgment of ITEM and last fight](../../series/a-certain-dark-side-item/characters/ITEM_SUZURAN_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v03-band-shares` — Suzuran: her place among the band's leaders, her calculation of an ugly end and her last fight](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#what-the-band-actually-shares)
 
 <a id="tachiuo-mary"></a>
 
@@ -1181,6 +1956,7 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Analytical coverage:
   - `v02`: LIGHT_NOVEL VOLUME 2–2 (inclusive); continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
+  - [`item-economy-finishing-a-sentence-for-a-dead-man` — Mary: the store confrontation, what Caroline gave her and the bounds of what is known about her loyalty](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#finishing-a-sentence-for-a-dead-man) — **active provisional authority**
   - [`monograph` — Tachiuo Mary: school exclusion, the Honey Queen household, bodily alteration, loyalty, speech and her last fight](../../series/a-certain-dark-side-item/characters/ITEM_MARY_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v02` — Tachiuo Mary: the shop dispute, household with Caroline, the laboratory fight and her death](../../series/a-certain-dark-side-item/readings/ITEM_V02.md)
   - [`study-capability` — Tachiuo Mary: her account of disrupting Mugino and the shot that went straight](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md) — **active provisional authority**
@@ -1207,9 +1983,21 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Analytical coverage:
   - `v01-v07`: LIGHT_NOVEL VOLUME 1–7 (inclusive); continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
+  - [`item-economy-the-agreement-button` — Takitsubo: the fire extinguisher at the bank, protecting Sudori and Kinuhata, the coercion of Frenda and the flood rescue](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#the-agreement-button) — **active provisional authority**
+  - [`item-economy-the-cost-of-keeping-people` — Takitsubo: the tracing of a contractor's payments, credit given to the support crew and the refusal of a risky proposal](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#the-cost-of-keeping-people) — **active provisional authority**
+  - [`item-team-being-let-in-on-a-secret` — Takitsubo: covering the robber's escape, the unknowing sabotage, the dinner and shopping games and drafting Frenda](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#being-let-in-on-a-secret) — **active provisional authority**
+  - [`item-team-can-three-save-the-fourth` — Takitsubo: changing sides in the pursuit of Frenda, raising tactics with Mugino and directing the fight to stop her](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#can-three-save-the-fourth) — **active provisional authority**
+  - [`item-team-the-choice-of-a-hostage` — Takitsubo: the refusal that serves the plan, the reading of the opponents' interval and her place under Fox's blade](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-choice-of-a-hostage) — **active provisional authority**
+  - [`item-team-the-fifth-member` — Takitsubo: placing Hanano and Kinuhata, proposing the rescue and taking Body Crystal to find her](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-fifth-member) — **active provisional authority**
+  - [`item-team-the-person-who-calls-back` — Takitsubo: the limits of her knowledge of Mugino and the unanswered call in which Hanano calls her traitor](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-person-who-calls-back) — **active provisional authority**
+  - [`item-team-the-shield-chooses-the-hostage` — Takitsubo: managing the deception of Mugino and forcing a decision from the leader](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-shield-chooses-the-hostage) — **active provisional authority**
+  - [`item-team-two-ways-of-holding-on` — Takitsubo: the pistol at Mugino's back for stranded students and the use of her friend's body against Caroline](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#two-ways-of-holding-on) — **active provisional authority**
+  - [`item-team-wearing-frendas-clothes` — Takitsubo: the blow that decides the fight with Morning Call and the pursuit of the bomber's hideouts](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#wearing-frendas-clothes) — **active provisional authority**
+  - [`item-team-what-the-others-cannot-hear` — Takitsubo: her fear that her own acts catch up with her, assigning the attackers and guiding Mugino's fire](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#what-the-others-cannot-hear) — **active provisional authority**
   - [`model-evidence-v03` — Takitsubo at V03: dated occasions T01-T32 with her conduct, attributable reasons and limits](../../series/a-certain-dark-side-item/models/ITEM_TAKITSUBO_V03_EVIDENCE.md) — **active provisional authority**
   - [`model-v03` — Takitsubo at V03: state changes, conditional decision rules (urgent warning, unspoken obligation, stranded person, missing effect, a junior's discomfort), listener-dependent address and limits](../../series/a-certain-dark-side-item/models/ITEM_TAKITSUBO_V03_MODEL.md) — **active provisional authority**
   - [`monograph` — Takitsubo Rikō: portrait through V03: the targeting specialist's idea of support, her account of the freedom Mugino gave her, names and address, ability and cost, initiative against Mugino and limits of prediction](../../series/a-certain-dark-side-item/characters/ITEM_TAKITSUBO_MONOGRAPH.md) — **active provisional authority**
+  - [`monograph-v07` — Takitsubo Rikō through V07: explaining and persuading, care and coercion, her pupil, defiance of Mugino, voice, ordinary tastes and the unanswered call](../../series/a-certain-dark-side-item/characters/ITEM_TAKITSUBO_V07_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v01` — V01: her account of a wrongful arrest and Mugino's rescue, and the tension between her initiative and her deference](../../series/a-certain-dark-side-item/readings/ITEM_V01.md#four-different-reasons-to-return)
   - [`reading-v02` — V02: the gun at Mugino's back to secure a call for stranded students, and what it does not establish](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#an-intervention-defined-as-support)
   - [`reading-v03` — V03: reading the missing second shot, placing cover and using a high position to study and coordinate](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
@@ -1218,11 +2006,38 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`reading-v06` — V06: her single unpunctuated account that makes Frenda an accomplice and the threat that holds her there](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#three-lines)
   - [`reading-v07` — V07: the threat made to Yumiya, what it depends on and how she keeps the sniper in view](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-judgment-in-advance-of-the-evidence)
   - [`study-capability` — Takitsubo's tracking ability, her self-reproach, the practice of not recording allies, recognizing a disguise and one misjudgment](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#a-search-for-a-friend) — **active provisional authority**
+  - [`study-household-anticipation` — Takitsubo: her rival claim to know Mugino's movements, reading the field and countering premature victory](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#to-serve-the-house-as-a-whole) — **active provisional authority**
   - [`study-interim-v03` — Takitsubo through V03: the gun at Mugino's back, the wish she attributes to Mugino and her risky interventions with the drug](../../series/a-certain-dark-side-item/synthesis/ITEM_INTERIM_V03.md#the-limits-of-knowing-another-persons-mind) — **active provisional authority**
   - [`study-ordinary` — Takitsubo's account of what Mugino gave her, her later account of her ambition and capture, and the liberties she takes with the junior](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#who-decides-what-fits) — **active provisional authority**
+  - [`study-sisters-help` — Takitsubo: forcing knowledge on Frenda, leaving the decision to Mugino alone and securing Frenda's day with family](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#who-can-be-asked-for-help) — **active provisional authority**
   - [`study-tasking` — Takitsubo obtaining the sniper's advice by threat and probing questions, V07](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md#the-cost-of-the-right-question) — **active provisional authority**
   - [`study-voice-v03` — Takitsubo's bare call of Mugino's name and how different listeners answer it](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE.md#what-one-person-can-ask-of-another) — **active provisional authority**
   - [`study-voice-v07` — Takitsubo recognizing a sniper from phrasing and expenditure of ammunition, and naming her](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md#knowing-the-person) — **active provisional authority**
+
+<a id="item-taku"></a>
+
+### Taku
+
+- Entity ID: `a-certain:item-taku`
+- Entity aliases:
+  - タクさん (ja, ALTERNATIVE, ambiguous) — Form of address used by another man in the park (V04/05.239-249); whether Taku is a given name or nickname is unknown.
+  - Taku (ja-latn, TRANSLITERATION) — Project transliteration. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:item-taku@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-taku-v04`: LIGHT_NOVEL VOLUME 4; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-ordinary-buying-an-hour` — Taku: the return he offers for Frenda's intervention](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#buying-an-hour) — **active provisional authority**
+  - [`item-taku-monograph` — Taku: portrait of the homeless man who shelters Frenda, his warnings, radio and sense of debt](../../series/a-certain-dark-side-item/characters/ITEM_TAKU_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v04-guest-can-accept` — Taku: shelter, escape advice and shared radio](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#what-a-guest-can-accept)
 
 <a id="tanaka-jackal"></a>
 
@@ -1318,6 +2133,34 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`state-ledger-v07-v09` — Uiharu Kazari state rows naming her as actor. Volumes 7-9 states: operator self-blame and repair, cyber-forensics and concealment, erasure and accepted blame (RG-S rows 330, 349, 371, 377, 384, 413, 420, 422, 440, 446, 450).](../../series/a-certain-scientific-railgun/ledgers/RG_STATE_LEDGER_V07_V09.md)
   - [`state-ledger-v10` — Uiharu Kazari state rows naming her as actor. Volume 10 states: composite-video counter-hack and restored memory with the wingwoman plan (RG-S rows 501, 507, 534).](../../series/a-certain-scientific-railgun/RG_STATE_LEDGER.md)
 
+<a id="uikawa-kyusaku"></a>
+
+### Uikawa Kyūsaku
+
+- Entity ID: `a-certain:uikawa-kyusaku`
+- Entity aliases:
+  - ういかわきゅうさく (ja, ALTERNATIVE) — Project normalization of the full-size printed reading (ITEM_UIKAWA_MONOGRAPH.md).
+  - ういかわきゆうさく (ja, ALTERNATIVE) — Printed reading (ITEM_UIKAWA_MONOGRAPH.md).
+  - ＤＩＹガレージ (ja, ALTERNATIVE) — Trade alias in the file (ITEM_UIKAWA_MONOGRAPH.md).
+  - 初河九作 (ja, ORIGINAL_SCRIPT) — Printed form (ITEM_UIKAWA_MONOGRAPH.md).
+  - Uikawa Kyūsaku (ja-latn, TRANSLITERATION) — Project transliteration of the printed form. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:uikawa-kyusaku@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-uikawa-kyusaku-v5`: LIGHT_NOVEL VOLUME 5; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-uikawa-kyusaku-monograph` — Uikawa Kyūsaku (DIY Garage): portrait of the maker, his explanations and the people built into his weapons](../../series/a-certain-dark-side-item/characters/ITEM_UIKAWA_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v05-uikawa-people` — Uikawa: the last request for feedback, the beating and the sniper's shot](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#the-people-who-cannot-answer)
+  - [`item-v05-uikawa-questions` — Uikawa: the request for criticism, the account of the sniper units and the denial of abduction](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#questions-one-can-answer)
+
 <a id="item-underground-physician"></a>
 
 ### Underground physician (A Certain Dark Side ITEM)
@@ -1339,9 +2182,34 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - `item-physician-v02`: LIGHT_NOVEL VOLUME 2; continuity `a-certain-dark-side-item-japanese-light-novels`
   - `item-physician-v06`: LIGHT_NOVEL VOLUME 6; continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
+  - [`item-economy-the-cost-of-keeping-people` — The physician: the expensive bed, the credit she declines and offers Mugino and her judgment about Caroline](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#the-cost-of-keeping-people) — **active provisional authority**
   - [`item-physician-monograph` — Unnamed underground physician: portrait of her airborne practice, her treatment of ITEM's driver and of Kinuhata, and her offer to extend a stay](../../series/a-certain-dark-side-item/characters/ITEM_PHYSICIAN_MONOGRAPH.md) — **active provisional authority**
   - [`item-v02-defeated-next-morning` — Underground physician: her fee, lost capacity and reading of Mugino's obligation](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#what-the-defeated-know-next-morning)
   - [`item-v06-where-the-patient-wants-to-go` — Underground physician: her care of Kinuhata and the paid offer to keep her longer](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#where-the-patient-wants-to-go)
+
+<a id="item-video-searcher-choreographer"></a>
+
+### Video searcher and choreographer (A Certain Dark Side ITEM)
+
+- Entity ID: `a-certain:item-video-searcher-choreographer`
+- Entity aliases:
+  - 動画捜索屋 (ja, ALTERNATIVE, ambiguous) — Occupational self-description (video searcher) quoted from V03 (ITEM_CHOREOGRAPHER_MONOGRAPH.md). No personal name is given.
+  - 振りつけ師 (ja, ALTERNATIVE, ambiguous) — Occupational self-description (choreographer) quoted from V03 (ITEM_CHOREOGRAPHER_MONOGRAPH.md, A poster and a prospect). No personal name is given.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:item-video-searcher-choreographer@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-item-ln`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-choreographer-monograph` — Unnamed video searcher and choreographer: portrait of his two trades, his correction of a junior, his identification attempt and his change of approach](../../series/a-certain-dark-side-item/characters/ITEM_CHOREOGRAPHER_MONOGRAPH.md) — **active provisional authority**
+  - [`item-v03-expertise-for-sale` — Unnamed choreographer: his studio work, its use for identification by gait and bone structure and his report on the footage](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#expertise-for-sale)
 
 <a id="waniguchi-nokoba"></a>
 
@@ -1395,6 +2263,34 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-v03-two-ways-of-fighting` — Yamada Coyote: the warehouse fight and the four officers' combined attack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
   - [`item-v03-what-kinuhata-cannot-choose` — Yamada Coyote: the freedom to desert she offers Kinuhata and the choice left to her at the end](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#what-kinuhata-cannot-choose)
 
+<a id="yamagami-erina"></a>
+
+### Yamagami Erina
+
+- Entity ID: `a-certain:yamagami-erina`
+- Entity aliases:
+  - やまがみえりな (ja, ALTERNATIVE) — Printed reading (same locations).
+  - 山上絵里名 (ja, ORIGINAL_SCRIPT) — Name as printed in Japanese Dengeki Bunko ITEM V02 (ITEM_YAMAGAMI_MONOGRAPH.md opening; ITEM_V02.md, Names and performed identities, V02/06.541).
+  - Yamagami Erina (ja-latn, TRANSLITERATION) — Project transliteration of the printed reading. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:yamagami-erina@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-yamagami-v02`: LIGHT_NOVEL VOLUME 2; continuity `a-certain-dark-side-item-japanese-light-novels`
+  - `item-yamagami-v03`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-interim-rescued-student` — Yamagami Erina: what her rescue and data set in motion, and how it became a precedent in her friend's argument](../../series/a-certain-dark-side-item/synthesis/ITEM_INTERIM_V03.md#what-a-rescued-student-can-set-in-motion) — **active provisional authority**
+  - [`item-v02-casino-employment` — Yamagami Erina: her captivity, the tax inquiry, the copied data and the violent price of the rescue](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#employment-inside-the-casino)
+  - [`item-v03-file-puts-back` — Yamagami Erina: Sarusa's argument from her example and Erina's refusal to treat a blank prediction as assurance](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#what-the-file-puts-back-into-view)
+  - [`item-yamagami-monograph` — Yamagami Erina: portrait of the student officer, her investigation and captivity, the limits of her precognition and her friend's use of her answer](../../series/a-certain-dark-side-item/characters/ITEM_YAMAGAMI_MONOGRAPH.md) — **active provisional authority**
+
 <a id="yanagisako-aomi"></a>
 
 ### Yanagisako Aomi
@@ -1445,3 +2341,28 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`study-ordinary` — Yumiya Rakko: wish for company, the invitation to walk home, mahjong and lonely nights](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md) — **active provisional authority**
   - [`study-tasking` — Yumiya Rakko: the pressure used to get professional advice and the value of the right question](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md) — **active provisional authority**
   - [`study-voice-v07` — Yumiya Rakko: her recognizable phrasing, formal first person and narration that takes up her sentence](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md) — **active provisional authority**
+
+<a id="ogigumo"></a>
+
+### Ōgigumo
+
+- Entity ID: `a-certain:ogigumo`
+- Entity aliases:
+  - おうぎぐも (ja, ALTERNATIVE) — Printed reading (ITEM_OGIGUMO_MONOGRAPH.md).
+  - 扇蜘蛛 (ja, ORIGINAL_SCRIPT) — Printed form (ITEM_OGIGUMO_MONOGRAPH.md).
+  - Ōgigumo (ja-latn, TRANSLITERATION) — Project transliteration of the printed form. No official Latin-script spelling has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:ogigumo@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `item-ogigumo-v4`: LIGHT_NOVEL VOLUME 4; continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`item-household-serve-the-house` — Ōgigumo: businesses, the contest proposed to Bakyaku and the chance at the strongest opponent](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#to-serve-the-house-as-a-whole) — **active provisional authority**
+  - [`item-ogigumo-monograph` — Ōgigumo: portrait of the young butler who wants a contest](../../series/a-certain-dark-side-item/characters/ITEM_OGIGUMO_MONOGRAPH.md) — **active provisional authority**

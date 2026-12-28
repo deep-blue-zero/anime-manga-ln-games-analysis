@@ -5,7 +5,7 @@ scope: E22
 generation: V2
 status: canonical
 last_updated: 2026-12-28
-revision: AV-2026-12-28H
+revision: AV-2026-12-28I
 source_boundary: Episode 22 supplemental motion evidence; Clip 01 covers X intervention and Liang defeat; Episode 23 excluded
 supersedes: []
 superseded_by: []
@@ -14,6 +14,8 @@ audit_clip_count: 1
 ---
 
 # To Be Hero X V2 — Episode 22 Motion-Dependent Video Evidence Audit
+
+> **Current reading · AV-2026-12-28I.** See [E24 Z79](Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Compare E22 S29–30, S37–38 with the mark on Nice’s cheek after Liang’s blow in this later presentation and the separate exposure of the folded arms in E23 U33. No exclusive origin proved.
 
 > **Current reading · AV-2026-12-28H.** See [the direct review, S23–51](Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) and [its receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E21-E22_DIRECT_AV_CHECKPOINT.md). Nice already holds the device. Nice and Smile are both splashed. The scene leaves the direction of return open. In §4.2 Smile speaks the first person in the lesson. In §§7.2–3 grief precedes the reach. The removal is elided. X probably holds the second locket. Six strong snaps, no secure seventh at the river. The wad floats between two splashes. Liang returns still drawn. The earlier audit below retains its own evidence boundary.
 
