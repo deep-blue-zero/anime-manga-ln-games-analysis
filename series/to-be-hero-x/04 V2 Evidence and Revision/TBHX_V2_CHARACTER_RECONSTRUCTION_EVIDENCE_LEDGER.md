@@ -20,12 +20,14 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-12-28
 last_updated: 2026-12-28
-revision: MODEL-2026-12-28N
+revision: CALL-2026-12-28N2
 ---
 
 # Where a decision is visible
 
 This is the source side of [Document 20](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md). Follow a subject to a state and a row. Read the row for the **extent** of the observation before using the rule or the [test](Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md). An event can be evidence for several people at quite different resolutions. The 1,093 rows count uses across 50 people. They do not count independent events.
+
+**P41-B8 and B9** separate the cut away from Nuonuo in E13 from the sound of breathing on the return in E14. See the [correction and its limits](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_TELEPHONE_EVIDENCE_CHECKPOINT.md).
 
 ## Reading a row
 
@@ -2194,8 +2196,8 @@ Also bound here by reference · D7
 | P41-B5 | E13 · 1022–1075 · 17:02.000 / +16:29.750 | W1023.125 N1044.958 W1051.708 N1068.792 · RL7–8 · p13w | OL · ordinary work · Luo Li | DBRV | Interest in a material. Credit from Luo Li for the new design. Calls it returning a favor. Qualifies the observation on first impressions before the interview story. | CH07 P13 F10 · 10.7 10.8 17.29 18.8 |
 | P41-B6 | E13 · 1156–1199 · 19:16.000 / +18:43.750 | W1166.458 W1173.917 W1192 · RL8 · p13job p13call | OL · ordinary private · Luo Li | DSA | Defends professor. Quiet answer to a question about her own father. Gone at three. Offers water and a plan for winding down. Luo Li asks for a drink. | R03 R13 CH07 · 10.8 11.14 17.29 19.1 |
 | P41-B7 | E13 · 1200–1342 · 20:00.000 / +19:27.750 | W1243.458 W1272.292 W1335 · RL9 · p13call p13night | OL · ordinary recreation · Luo Li | DBA | Cola for the minor. Enough beer for the adviser to need help. Hesitant then louder practice of the dismissal, declaration against prejudice now in the plural. | R03 P13 CH07 · 10.8 17.29 19.1 |
-| P41-B8 | E13 · 1342–1382 · 22:22.000 / +21:49.750 | W1348 · RL10 · p13night p13ed | Δ · private call · Luo Li near | DBA | Wants the caller to speak. Panting. No usable identity from the answer. | F11 R13 · 11.17 19.11 |
-| P41-B9 | E14 · 210.917–226.75 · 03:30.917 / +02:56.917 | N218.292 N223.833 N225.500 · RL11 · p14open | Δ · same call · return | DRA | Presses for speech. Both evaluative turns at the end are Luo Li’s. Unknown how much reaches the man. | R13 N03 · 11.17 17.29 19.11 |
+| P41-B8 | E13 · 1342–1382 · 22:22.000 / +21:49.750 | W1348 · RL10 · p13night p13ed | Δ · private call · Luo Li near | DBA | Wants the caller to speak. Steps and clicks. Cut to a guard without an intelligible reply. | F11 R13 · 11.17 19.11 |
+| P41-B9 | E14 · 210.917–226.75 · 03:30.917 / +02:56.917 | N218.292 N223.833 N225.500 · RL11 · p14open | Δ · same call · return | DRA | Presses for speech. Thin, repeated breaths in place of an answer. Both evaluative turns at the end are Luo Li’s. Unknown how much reaches the man. | R13 N03 · 11.17 17.29 19.11 |
 | P41-B10 | E15 · 1068–1272 · 17:48.000 / +17:06.250 | N1106.625 N1211.833 W1266.917 · G10–11 · p15page e155 | OL · Wang Yi’s account · observer and caller · same events | BRVA | Her father condemns the company she has found. Strong evidence he makes the call. Unknown number for her. No independent sight of his working record from her side. | R13 F11 N05 · 10.16 11.14 11.17 17.30 18.9 19.11 |
 | P41-B11 | E15 · 804–866.792 · 13:24.000 / +12:42.250 | W804 W850 W866.792 · G8–9 · p15wait · +p15part | OL · Wang Yi’s account · father watching · childhood | BR | Telescope and glimpses of childhood from a distance. Candle marked eight. No first date for the watching. | CH08 R13 · 11.14 17.30 |
 | P41-B12 | E15 · 898–988 · 14:58.000 / +14:16.250 | N898.958 N899.458 W987.292 · G9 · p15hunt e154 | CL · Wang Yi’s account · father watching · same alley as B1 | BR | He looks for a follower while himself following. Silhouette likely the rabbit suit. He intervenes against the wrong woman. No secure extra pursuer. | N05 R13 · 11.16 17.30 |

@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-28
-revision: MODEL-2026-12-28N
+revision: CALL-2026-12-28N2
 character_evaluation:
   state: HOLD
   reason: The Season 1 V2 audiovisual review, synthesis and reconstruction are still revising the evidence for character assessments.
@@ -1445,8 +1445,10 @@ Under the [reconstruction method](TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md) v1
 | Text | Bytes | Words | SHA-256 |
 | --- | --- | --- | --- |
 | [20 · Behavioral reference](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md) | 721,546 | 109,038 | `f64876dc96f91432f68b4155a9f0d459e9d754e084aec0166715c9df8fcfcd29` |
-| [Reconstruction evidence](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md) | 456,093 | 81,348 | `7df2a1e7ea79483cf25e5dcdfd11e3d46c724de76af1bd470bf4a947327b04c5` |
+| [Reconstruction evidence](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md) | 456,395 | 81,387 | `c0afc6ff8ce09abcbdf223b7fb34aaff7b4ef034217c7314996b6eb76136ac22` |
 | [Retrospective validation](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md) | 234,035 | 30,896 | `60b2b3bc39808bf32887e24487486301899a32ed3d3923408da9d93d015262b3` |
+
+[Correction to P41-B8 and B9](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_TELEPHONE_EVIDENCE_CHECKPOINT.md). E13 cuts to the guard. The breathing at Nuonuo’s end is audible on the E14 return. Read the two rows together for [her accusation](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p41-r3) and the [test of it](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p41-v3).
 
 **50 subjects** across 176 states. P01–16 start with the dedicated studies. P17–23 extend those relations. P24–50 also have individual portraits. The 35 full and 14 bounded profiles have differing reach even within each group. Only Zero remains underdetermined. The 41 identifiers in the headers link to existing discovery entries. For P05, P16–23 the identifier is empty at this revision. No enrollment or assessment follows.
 
