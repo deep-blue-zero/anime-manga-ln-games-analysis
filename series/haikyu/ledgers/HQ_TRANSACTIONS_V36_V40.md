@@ -1,0 +1,74 @@
+---
+title: "Haikyu!! — Transactions and Checkpoints, Volumes 36–40"
+artifact_id: HQ_TRANSACTIONS_V36_V40
+artifact_type: checkpoint_handoff_register
+version: "1.0"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+authority_generation: HQ-INITIAL
+authority_scope: "Detailed rows accepted for HQ-COL-V36 to HQ-COL-V40, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
+source_boundary: "Japanese colour-edition main V36–V40 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
+created: 2026-12-28
+last_updated: 2026-12-28
+---
+
+# Transactions and Checkpoints, volumes 36–40
+
+This partition holds the detailed rows of the [checkpoint and handoff register](../CHECKPOINT_AND_HANDOFF_REGISTER.md), which keeps the schemas and the current view.
+
+## Volume 36
+
+Arguments are in the [volume reading](../readings/HQ_COL_V36_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V36 unless marked V01 to V35.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0036 | HQ-COL-V36 / HQ-WV-0036 | 2026-12-28 | ACCEPTED |
+
+### Record of transaction 0036
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V35 (`HQ-TX-0035`) and checkpoint 07. Exit: end of V36, i0183 for the story and i0189 for the volume. Chapters 315 to 322 |
+| Principal | 189/189 page images as 95 composites, with enlarged single pages; six forecasts frozen before exposure; wrote the reading and the registers. After the review the enlarged pages were opened again. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V36_V40.md) |
+| Collective-action specialist | All 189 images as 95 composites, thirty-five of them enlarged as single pages; the list is in section 2 of the packet |
+| Critical reviewer | All 189 images as 95 composites in stage 1; then the draft, the action check, the freeze and the specialist packet, with pages reopened for the findings, earlier volumes included |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, five major and eighteen minor findings; the major ones were settled on reopened pages before the rows were written, all are adopted and none is rejected. M1, Kenma also smiles when his own means work (i0098, i0158), and HQ-C-0072 gets another wording. M2, the ball of i0137–i0138 belongs to HQ-C-0012; the reopened page shows besides that it is Tsukishima's hand which grazes the ball. M3, Kenma probably sets for Kuroo at i0170; the other reading stands beside it. M4, the ball at i0132 goes over off Hinata's head. M5, no confirmation is claimed for HQ-C-0047. Specialist: section 10 of the reading; two entries of the packet are not followed, the scorers of i0093 and i0107 |
+| New claims | None. HQ-C-0012.v17, HQ-C-0047.v11 and HQ-C-0072.v2 take the place of v16, v10 and v1 (HQ-R-0531 to HQ-R-0533). One proposal is not entered (HQ-R-0540) |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 9, 10 and 11 as rewritten, passages in sections 2 and 4 to 8, all rows of this volume and the changes of the root registers; those with a changed statement are listed by hand in the working file `late_changes.md` |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2026-12-28, ACCEPT_WITH_LISTED_FIXES: seven fixes and thirty-two cuts. Sample of stage 3 against the enlarged pages: 45 passages, none wrong in act, order, count or speaker; 25 rows, 1 wrong (HQ-K-0266, a hearer missing). The fixes correct a phrase on a ball that Kenma touches (i0177), a remnant of HQ-C-0072.v1 in the root state of Kenma, a thought entered as a statement, and one wrong reference of a pronoun of possession. The coordinator opened i0177, which bears the reviewer out, and entered all fixes and cuts |
+| Outputs | The reading 1.0; the six partitions for V36 to V40, opened with their Volume 36 sections; current views of the six root registers |
+| Retrieval check | Sections 2 and 4 of the finished text were compared with the enlarged pages sentence by sentence, two pages to a sheet, with crops where lettering, a tail or a contact was in doubt; then sections 5 to 8, the facts of section 3, the new rows, and the root entries of this volume. The numbers and corrections stand by subsection in the working file `action_check.md`. Quotations in the rows were compared by script with the reading. Not compared: sections 9 to 11 as a whole; i0184 to i0186, seen as composites only; the other pages outside the story, except i0048, i0068, i0128, i0187 and i0188, not opened again after the first comparison; older rows and root text that this volume does not touch; the earlier volumes beyond the pages listed in the evidence partition |
+| Editorial check (contract 15.6) | Sample: the whole text. No new person is named; two given names carry form and locator. SOURCE_REQUIRED_ANONYMITY: Hinata's earlier tossers without a name, spectators in the stands and in the eating-house. AMBIGUOUS_REFERENT left and marked: the list at the end of section 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | In phase A the principal listed the file names of the folder of working papers, of the folder of checkpoint 07 and of the principal's folder of V35; no file in them was opened, and the listing showed that a folder for the next volume exists. The specialist read two paragraphs of the current view of the claim ledger, which the task names with HQ-C-0048 but which the specialist's instructions do not list. The flap i0187, a page of this volume, announces the next one; it is not used |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0137); HQ-DEP-0016; HQ-DEP-0026; the identifications left open in section 8. None blocks acceptance |
+| Early checkpoint | Not needed. Three claims are revised and none is overturned; checkpoint 08 is due after V40 |
+| Next operation | HQ-COL-V37 |
+
+### Character qualification
+
+No outcome changes and no row is added. Evidence has grown for Kenma (HQ-RG-0158), with a childhood at home and in a hall and two sentences of his own on playing; for Kuroo (HQ-RG-0159), with the same childhood and a question out of fear; for Tsukishima (HQ-RG-0157), who measures himself against his teacher; for Hinata (HQ-RG-0155) and Kageyama (HQ-RG-0156); for Yaku (HQ-RG-0161), Lev (HQ-RG-0162) and Yamamoto (HQ-RG-0160); and for Inuoka and Teshiro, who have no row of their own. The triggers that name the end of the match are not reached.
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0026 | HQ-C-0008.v9, HQ-C-0010.v14, HQ-C-0012.v17, HQ-C-0014.v14, HQ-C-0018.v10, HQ-C-0035.v15, HQ-C-0038.v5, HQ-C-0040.v13, HQ-C-0045.v6, HQ-C-0047.v11, HQ-C-0063.v2, HQ-C-0065.v6, HQ-C-0067.v2, HQ-C-0072.v2; settled HQ-C-0048.v7; dormant HQ-C-0033.v2, HQ-C-0056.v5, HQ-C-0058.v5, HQ-C-0060.v3, HQ-C-0062.v3 | Portraits of the QUALIFIED_PENDING subjects; specialist question HQ-RG-0164; relationship study HQ-RG-0165; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
+
+HQ-DEP-0025 is RESOLVED_WITH_ROUTE to HQ-DEP-0026: its trigger is met by the three new versions, and no portrait or study had been written from the old ones. HQ-DEP-0016 stays OPEN and unchanged; sections 2 and 4 of V36 have been compared sentence by sentence.
+
+### Moved out of the root view
+
+Text of the current view at the end of V35 (checkpoint 07), replaced there under `HQ-TX-0036`, word for word, with links adapted to this folder.
+
+- Last transaction: `HQ-TX-0035`, HQ-COL-V35; rows in the [V31–V35 partition](HQ_TRANSACTIONS_V31_V35.md), earlier ones in the [V26–V30]
+- Debts: HQ-DEP-0025, which takes the place of HQ-DEP-0024;
+- Next: HQ-COL-V36, after an accepting verdict on checkpoint 07 (`HQ-CP-07`)
+- Gate H2: IN PROGRESS: 35 of 45 volumes accepted (6975 of 8,975 images)
+- HQ-DEP-A004: complete for V01 to V35 only
+
+The sign ¦ stands for the border of a table cell.

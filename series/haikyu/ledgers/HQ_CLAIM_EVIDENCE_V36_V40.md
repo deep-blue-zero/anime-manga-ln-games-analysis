@@ -1,0 +1,115 @@
+---
+title: "Haikyu!! — Claim and Evidence Rows, Volumes 36–40"
+artifact_id: HQ_CLAIM_EVIDENCE_V36_V40
+artifact_type: claim_evidence_revision_ledger
+version: "1.0"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+authority_generation: HQ-INITIAL
+authority_scope: "Detailed rows accepted for HQ-COL-V36 to HQ-COL-V40, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
+source_boundary: "Japanese colour-edition main V36–V40 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
+created: 2026-12-28
+last_updated: 2026-12-28
+---
+
+# Claim and Evidence Rows, volumes 36–40
+
+This partition holds the detailed rows of the [claim, evidence and revision ledger](../CLAIM_EVIDENCE_AND_REVISION_LEDGER.md), which keeps the schemas and the current view.
+
+## Volume 36
+
+Arguments are in the [volume reading](../readings/HQ_COL_V36_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V36 unless marked V01 to V35.
+
+Quotations are EXACT_VERIFIED on the still image, enlarged where lettering was small, 2026-12-28.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0837 | i0007–i0009 | OBSERVATION, STATEMENT | The clipped open ball falls between two receivers; Kageyama: 「クソションベンスパイク!!」 (“a crap piss of a spike!!”) | 4.1; 8 |
+| HQ-E-0838 | i0018–i0021 | OBSERVATION, THOUGHT, STATEMENT | The second open ball scores; Sugawara on the setter's courage; Kageyama: 「でも/ひとつ/手は増えた」 (“but / by one / our means have grown”) | 4.1; 9 |
+| HQ-E-0839 | i0022, i0030 | THOUGHT, STATEMENT | Kenma: 「…そうだよね」 (“…right, isn't it”); his order to wait, 「翔陽はおれ達より長く空中に居るから」 (“Shōyō is in the air longer than we are”) | 3; 4.1; 4.2; 9 |
+| HQ-E-0840 | i0036–i0039 | OBSERVATION, STATEMENT | A hand in Hinata's pupil, a hit off the fingers of a late block from Tanaka's set; the commentator: 「今日向君多分ブロックの指先狙って行きましたね…!」 (“just now Hinata probably went for the block's fingertips…!”) | 4.2; 9 |
+| HQ-E-0841 | i0038–i0040 | Lettering, boxes, THOUGHT | 「鬼と鬼だな」 (“ogre and ogre”); 「でも違った」 (“but I was wrong”); 「次は何が起こるかな」 (“I wonder what happens next”) | 3; 4.2; 9 |
+| HQ-E-0842 | i0042–i0044, i0163–i0164 | Boxes, THOUGHT, STATEMENT | Inuoka's fear and what follows from it; Kai: 「まだナイスレシーブとは言わないよ」 (“I won't say ‘nice receive’ yet”), and at last 「ナイスレシーブ」 (“nice receive”) | 4.2; 4.8 |
+| HQ-E-0843 | i0064–i0067 | OBSERVATION, THOUGHT | Yamamoto's ball in Hinata's pupil and off his shoulder and arm, over the net and down; Kenma: 「…やっぱり/翔陽は/戦う度新しい」 (“as I thought / Shōyō is / new each time we fight”) | 3; 4.3; 9 |
+| HQ-E-0844 | i0076, i0081–i0083 | STATEMENT, OBSERVATION | 「ただの内出血だよ」 (“just bleeding under the skin”); Kenma pointing at a setter's glance, 「―今っ/見たの見た!?」 (“just now / did you see him look!?”); Kuroo's refusal to Kenma's father | 3; 4.4 |
+| HQ-E-0845 | i0084 | STATEMENT | Kenma: 「でも/「さてとやらなくちゃ」って思うのは/悪くないよ」 (“but / thinking ‘well then, I'd better get to it’ / isn't bad”) | 3; 4.4; 9 |
+| HQ-E-0846 | i0097–i0102 | OBSERVATION, THOUGHT, boxes | Kenma smiles after his serve; 「かんぺき」 (“perfect”); Hinata's hit through the gap and Yaku's dig; Kageyama: 「いや/作らせていたのか」 (“no / he had them make it?”) | 4.5; 9 |
+| HQ-E-0847 | i0102–i0107 | STATEMENT, THOUGHT, boxes | Nishinoya: 「クッッソかっけえっ…!!」 (“so damn cool…!!”); Yaku: 「あれからずっとお前は怖えな/夕」 (“ever since then you've scared me / Yū”); 「互いが/互いの/〝師〟」 (“each / the other's / ‘teacher’”) | 3; 4.5 |
+| HQ-E-0848 | i0113–i0127 | OBSERVATION, THOUGHT | The push at one ball; Tsukishima: 「ああ/クソ/勝てない」 (“ah / damn / I can't win”) and 「競えるとしたらネット際だけ」 (“if there's anywhere I can compete, it's only at the net”); his quick | 4.6 |
+| HQ-E-0849 | i0131–i0133 | OBSERVATION, boxes | Nishinoya's foot, Hinata's head, the ball on Nekoma's floor | 4.7; 8 |
+| HQ-E-0850 | i0137–i0138 | OBSERVATION, STATEMENT, lettering | 「来い」 (“come”) at a very high ball to Tsukishima, who only grazes it; a point; Kageyama, palms together: 「やりすぎた」 (“overdid it”) | 4.7; 9 |
+| HQ-E-0851 | i0142–i0147 | OBSERVATION, STATEMENT | Sugawara's run, Sawamura's ball off the tape; Saeko: 「攻めた結果のネットイン」 (“a net-in that comes of attacking”); the elder Ukai: 「強さが要る」 (“strength is needed”) | 4.7; 9 |
+| HQ-E-0852 | i0149, i0157 | STATEMENT | Kuroo's prophecy, with dots beside 「お前に」 (“against you”); Kenma: 「意味わかんない」 (“I don't get it”); 「え/普通に/ともだちだけど」 (“huh? / just / friends, though”) | 3; 4.8; 5 |
+| HQ-E-0853 | i0155–i0158 | OBSERVATION | Two balls of Kenma's at the running and the fallen Hinata; his smile after the point | 3; 4.8; 9 |
+| HQ-E-0854 | i0160–i0161 | OBSERVATION, THOUGHT | The net and two raised arms in Hinata's pupil; a hit between Inuoka's arms; 「おれの身体が/おれの言う事をきいてる」 (“my body / is doing what I tell it”) | 4.8; 9 |
+| HQ-E-0855 | i0173–i0179 | OBSERVATION, lettering, THOUGHT | Bokuto's feint remembered; 「前」 (“in front”), read フェイント (“feint”); 「殺った」 (“got him”); the long push; Takeda: 「今のは椿原高校の…!」 (“that was Tsubakihara's…!”) | 4.8; 9 |
+| HQ-E-0856 | i0179–i0183 | STATEMENT, OBSERVATION | Kenma flat on the floor: 「たーのしー」 (“this is fun”); the evening of V04 without its words; Hinata's roar; Kuroo's laugh | 3; 4.8; 9 |
+
+Earlier pages reopened for these rows and for the reading: V04 i0122, i0123, i0182, i0183, i0186, i0187; V10 i0040, i0041, i0116, i0117; V11 i0042, i0043, i0060 to i0065; V12 i0138 to i0141; V13 i0142 to i0145; V22 i0138, i0139; V25 i0166 to i0171; V27 i0070 to i0073, i0082, i0083; V29 i0076 to i0081, i0102, i0103; V30 i0094, i0095; V32 i0094 to i0097, i0128, i0129, i0138, i0139; V33 i0104, i0105, i0142, i0143; V34 i0044 to i0049, i0060, i0061, i0078 to i0081, i0190, i0191; V35 i0028, i0029, i0036, i0037, i0084, i0085, i0096 to i0105, i0124, i0125, i0146, i0147, i0154, i0155, i0170 to i0177. Other locators in the wordings below are taken over from the former versions and were not opened again.
+
+### Claims
+
+No claim is new. Three get new versions.
+
+| ID | Wording | Confidence |
+|---|---|---|
+| HQ-C-0012.v17 | Kageyama's answers to what hitters want form a sequence, for which one condition was not found. Up to V24 he asks after their wishes (V05 i0036), offers to fit them unasked (V21 i0026) and asks a stranger how a ball was (V24 i0156). He grants wishes also in doubt (V07 i0115; V11 i0081–i0084; V13 i0142–i0144). He refuses what he holds to be impossible or useless (V04 i0138; V10 i0018–i0020), and works at the refused wish once Oikawa has turned it into a demand on his skill (V10 i0052, i0084). In V25 he says that he will not adjust, and gives Tsukishima higher balls that nobody has asked for (V25 i0164, i0167–i0171); in V29 he sets him higher than usual on purpose in an official match, and it scores (V29 i0102–i0103). In V32 a ball too high for Tsukishima is his own misjudgement (V32 i0095–i0097); he refuses Tanaka's wish for fewer balls because his attack is needed, and says that what is best is not for him to decide (V32 i0129, i0138–i0139). In V34 he asks less of Tanaka as a receiver than before (V34 i0079–i0080). In V35 he apologizes to him for a low ball (V35 i0163), asks himself whether something is dangerous, worth trying, and whether Hinata is in a usable state (V35 i0170), and gives Hinata an open ball that nobody has asked for, because he lacks time, with the order to jump (V35 i0175–i0177). In this ball fitting and demanding are one act. That there is a turn from the one to the other since V25 is no longer claimed. In V36 he thinks of the open ball as one more means, no invincible one (V36 i0021), gives one at Hinata's call (V36 i0098), and pulls Tsukishima up unasked with 「来い」 (“come”, V36 i0137); the ball wins the point, and he admits of his own accord 「やりすぎた」 (“overdid it”, V36 i0138). Higher balls that nobody asked for, announced as a refusal to adjust or pressed with an order, have thus gone to Tsukishima three times (V25 i0167–i0171; V29 i0102–i0103; V36 i0137); whether his late run explains the last is open. Rival: he serves the attack throughout, and only his estimate of a ball and of the hitter's state changes. Test: he gives such a ball to another hitter, or repeats it to Tsukishima after this admission, or states himself when he fits and when he demands. | high for the cases, low for any order in them |
+| HQ-C-0047.v11 | The pair play an attack in which Hinata's eyes stay open and the toss stops at his highest point (V11 i0084–i0087). In official matches it scores and is also missed, blocked and dug (V12 i0107–i0125; V13 i0103, i0107, i0140–i0141; V14 i0141–i0142; V15 i0099–i0106; V18 i0044, i0055, i0061–i0065). A choice of place is certain where nobody blocks (V13 i0143–i0144); against a raised block it is uncertain (V12 i0119; V15 i0104–i0106), dug (V15 i0116–i0117), or made from a toss that had failed (V20 i0060–i0062). In free practice, without Kageyama, an ordinary set and a drawn look at the raised hand are followed by a hit past one blocker (V24 i0171–i0172, i0177). In V29, in an official match, after an isolated look with a hand drawn in his pupil, he scores off the hands of two raised blockers (V29 i0077–i0080); the ball does not go past them, no thought is given, and that he could see is an onlooker's word. In the same match the attack is shut by three (V29 i0066) and touched and lost (V29 i0121). In official matches the isolated look at a raised block has led, from Kageyama's set, to two points (V29 i0077–i0080, off the hands; V36 i0160, between the arms), one dug ball (V34 i0060–i0061) and one ball out (V35 i0084–i0085); from Tanaka's high set to a further point off the hands (V36 i0036–i0038), as in the qualifier of V12, likewise from Tanaka (V12 i0140); the case of V11 (V11 i0042) belongs to practice. What the look serves is not said by him. Rival: free places are accidents of the formation, and repetition explains the success; Atsumu had foreseen the attack; the ball that goes out comes from haste after the serves, as Kenma says, or from fear, as Lev says, which Hinata denies (V35 i0087, i0101–i0102). Test: he says what he looks for or aims at; or two further looks against a raised block in a row bring no point, and the part on choice is withdrawn. | high for the cases, low to moderate for choice |
+| HQ-C-0072.v2 | In the match with Karasuno Kenma follows his plan against Hinata without lightening it (V35 i0097–i0104, i0147, i0155; V36 i0030, i0098, i0156), and his pleasure does not go with the points. It is shown while Hinata still answers, on both sides of the score: he smiles after means of his own that work (V36 i0098, i0158), is curious after balls that he loses (V36 i0022, i0040, i0065), and calls it fun after one that he had read and could only touch (V36 i0177, i0180). He is sad once, when Hinata seems to have come to an end (V35 i0124; compare the wish that he stay interesting, V34 i0191). Rivals: his pleasure is in the game as such and older than Hinata (V36 i0081, i0084); Hinata is an object that he would like to conquer (V30 i0095). Test: against it, he is pleased at a point or a result that puts Hinata out of play, says the same of a game in which Hinata has no part, or lightens a means for him; for it, he regrets an end that he has won, or says himself that it is fun because Hinata answers. | high for statements and expressions, moderate for the condition, which nobody states |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0531 | HQ-C-0072 | REVISE, v2 for v1; not closed | The test of v1 is met by no page. Unfavourable to v1: no means is lightened, and he smiles after means of his own that work (i0098, i0158), so that success as such does not make him sad. New is the condition: his pleasure is shown while Hinata still answers, on both sides of the score. Both branches of the new test can be met by pages to come | HQ-E-0839, 0843, 0845, 0846, 0853, 0856 |
+| HQ-R-0532 | HQ-C-0047 | REVISE, v11 for v10; no confirmation claimed | Test of v10: “the next such look … again brings no point” is not met, since that of i0160 brings one; “scores off it” is met in its words only at i0037–i0038, where Tanaka had set and not Kageyama; a hit between two arms had no branch; that he names an aim is not met. The count is replaced, the case from Tanaka stands apart, and the new test names what would withdraw the part on choice | HQ-E-0840, 0854 |
+| HQ-R-0533 | HQ-C-0012 | REVISE, v17 for v16 | Three branches of the test of v16. He states when he fits and when he demands: not met. The open ball explained as help only or demand only: not met; courage and means speak rather for the rival (i0021). A higher ball unasked, without a want of time, height or run-up: its positive half is met at i0137, its excluding half is disputed, because a hurried run is drawn; this branch cannot decide the case and is replaced. Unfavourable to a mere demand: the admission after a point won (i0138), beside that after a point lost (V32 i0095–i0097) | HQ-E-0838, 0850 |
+| HQ-R-0534 | HQ-C-0048.v7 (settled), HQ-C-0057.v7 (closed) | Stay settled and closed | 0048: eight claims are drawn and all kept; the three balls that fall between two players had none (i0008, i0127, i0140). 0057: no page touches it | HQ-E-0837 |
+| HQ-R-0535 | HQ-C-0010.v14, HQ-C-0018.v10, HQ-C-0038.v5 | PRESERVE; tests not met | 0010: ability praised to the face (i0020), no word of trust. 0018: he gives up the hard hit and not the hit (i0174–i0178). 0038: the last ball resembles what he had suffered on the court (V27 i0071–i0072); it decides a point, no set | HQ-E-0855 |
+| HQ-R-0536 | HQ-C-0035.v15, HQ-C-0040.v13, HQ-C-0067.v2 | PRESERVE; tests not met | 0035: near is i0138, an admission after a point won. 0040, unfavourable: Hinata draws two blockers for a hit of Tanaka's that is no quick (i0093), and Sugawara holds Lev for a ball from the back row (i0144–i0146). 0067: Hinata's calls for the ball are met or not without dispute | HQ-E-0850, 0851 |
+| HQ-R-0537 | HQ-C-0045.v6, HQ-C-0063.v2, HQ-C-0065.v6 | PRESERVE; tests not met | 0045: Tsukishima speaks of talent in a memory only (i0126). 0063: Lev spreads his arms before the jump (i0121); the arms flung up at i0161 are Inuoka's. 0065: one unfavourable case, the ball in his pupil and no clean reception (i0064–i0065) | HQ-E-0843, 0848 |
+| HQ-R-0538 | HQ-C-0008.v9, HQ-C-0014.v14 | PRESERVE; tests not met | 0008: an insult for a hit that wins a point (i0009), and apologies of Tanaka's without an answer. 0014: Sugawara uses his serve for a run and does not get the ball (i0143–i0144) | HQ-E-0837, 0851 |
+| HQ-R-0539 | Dormant HQ-C-0033.v2, 0039.v2, 0041.v2, 0043.v2, 0054.v1, 0056.v5, 0058.v5, 0060.v3, 0062.v3 | PRESERVE as dormant | 0058 is near i0031, where Sawamura takes over a zone; nobody names a limit or refuses. 0062: Daishō is present (i0116, i0135, i0156) and speaks of Kenma's means, not of his own | None |
+| HQ-R-0540 | A proposal without a number: opponents arm each other | NOT ENTERED | The boxes say it of the liberos (i0106–i0107), and the volume shows it of three other pairs. Near the proposals refused in HQ-R-0121 and HQ-R-0502; it stays in section 3 of the reading as its second account | HQ-E-0847, 0855 |
+| HQ-R-0541 | Questions left by V35 | ANSWERED IN PART | Answered: what becomes of the open ball, and Nekoma's reply (i0008, i0018, i0030); who takes the serves beside Hinata (i0031); Kenma lasts to 17–19 and lies on the floor. Open: why Hinata and Azumane had hit out, whether the last ball of the first set was aimed. Section 9 of the reading | HQ-E-0837 to 0839, 0856 |
+
+Propagation: the short forms of the three claims in the root view are those of the new versions, and their tests stand there word for word. HQ-DEP-0026 takes the place of HQ-DEP-0025.
+
+### Disputes
+
+HQ-D-0001: new open cases i0033, i0089, i0103, i0133 and i0142 (HQ-VR-0137); callers without a certain tail are listed in section 8 of the reading. HQ-D-0005, partner or instrument: for the partner the title 「相棒」 (“partner”) over Kenma and Kuroo (i0069) and Kenma's “ogre and ogre” in place of ogre and club (i0038–i0039); not decided. The others: no new evidence.
+
+### Forecasts
+
+Frozen before the unit was opened (`freeze.md` of the principal). Prior familiarity makes their credit small.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0171 | The open set is given to Hinata again, and Nekoma try a named or visible answer | A single emergency ball | Supported: i0016, i0030, i0036 |
+| HQ-F-0172 | Kenma's tiredness changes a play or his place on the court | Tiredness as colour | Not supported in its main point: he stays (i0165); he lies flat after the last point (i0179) |
+| HQ-F-0173 | The second set is decided in the first half of the volume, and Karasuno win it | The match ends in two sets | Supported: i0066–i0067 |
+| HQ-F-0174 | Kenma says in his own words what the game or Hinata is to him, and it shifts the test of HQ-C-0072 | He goes on playing and nobody comments | Supported: i0084, i0157, i0180 |
+| HQ-F-0175 | A chapter or long passage leaves the match for the past of Nekoma's players | The match is told without interruption | Supported: i0041–i0043, i0073–i0083 |
+| HQ-F-0176 | A page joins the two senses of time | Only one sense is used | Not supported: both occur, on no page together |
+
+### Moved out of the root view
+
+Text of the current view at the end of V35 (checkpoint 07), replaced there under `HQ-TX-0036`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V35;
+- Where the full wordings stand: for HQ-C-0012.v16, HQ-C-0047.v10 (section of V35), HQ-C-0048.v7, HQ-C-0058.v5, HQ-C-0063.v2, HQ-C-0065.v6 (section of V32) and HQ-C-0072.v1 in the [V31–V35 partition](HQ_CLAIM_EVIDENCE_V31_V35.md#checkpoint-07), and decides in case of doubt.
+- HQ-C-0012: | HQ-C-0012.v16 ¦ Kageyama's answers to what hitters want form a sequence without one condition: he asks, fits, grants also in doubt, and refuses what he holds to be impossible; he refuses to adjust to Tsukishima (V25 i0167–i0171) and sets him higher than usual on purpose in an official match (V29 i0102–i0103); he refuses Tanaka fewer balls (V32 i0129, i0138–i0139), eases the pass that he needs (V34 i0079–i0080), and gives Hinata an open ball, unasked, because he lacks time, with an order to jump (V35 i0170–i0177). In that ball fitting and demanding are one act; a turn since V25 is no longer claimed. Rival: he serves the attack throughout, and only his estimate of a ball and of the hitter's state changes. Test: he states himself when he fits a hitter and when he demands something of one; or he or a teammate explains the open ball of V35 as a help only or as a demand only; or a further case shows the condition of V25 and V29, a higher ball that nobody has asked for and for which no want of time, of height or of a run-up is drawn or said. ¦ high for the cases, low for any order in them |
+- HQ-C-0047: | HQ-C-0047.v10 ¦ The pair play an attack in which Hinata's eyes stay open and the toss stops at his highest point. It scores and is also missed, blocked and dug. A choice of place is certain where nobody blocks (V13 i0143–i0144) and uncertain against a raised block. In the pair's attack in official matches the look at a raised hand has led to one point (V29 i0077–i0080), one dug ball (V34 i0060–i0061) and one ball out (V35 i0084–i0085); earlier successes came from balls that Kageyama had not set (V11 i0042, V12 i0140). Rival: free places are accidents, and repetition explains the success; the ball out comes from haste after the serves, or from fear, which Hinata denies. Test: If the next such look against a raised block in an official match again brings no point, the part on choice is withdrawn; if he names the hand as his aim, or scores off it, the part is confirmed. ¦ high for the cases, moderate for sight at V29 i0078, low for choice against a raised block |
+- HQ-C-0072: | HQ-C-0072.v1 ¦ In the match with Karasuno Kenma has an interest in Hinata that his own plan works against, and where the two part he follows the plan (V33 i0103–i0104; V34 i0176, i0180, i0191; V35 i0097–i0105, i0114–i0115, i0124, i0147, i0155). Rival: there is no conflict; to solve an opponent completely is his interest, and what is sad is that a solved game is over (V30 i0095; V34 i0173). Test: Against it: he lightens or changes a means so that Hinata can play, or says that nothing in him was against the plan. For it: he says what the plan cost him, or that he would rather have had Hinata play while he keeps to it. That he goes on closing ways decides nothing, because the rival expects it too. ¦ high for the statements, moderate for the order of the two |
+- HQ-D-0001: the cases of V19 to V35 are listed in the partitions, last V34 i0087–i0089, i0131, i0150–i0151, i0177 and V35 i0047–i0049, i0093, i0129–i0130, i0149–i0150;
+- HQ-D-0005: in V35 Kageyama asks in thought whether Hinata can be used, and gives him a ball that makes time for him (i0170, i0175–i0177).
+- Forecasts: HQ-F-0001 to HQ-F-0170 are closed
+- Questions: **Questions for V36 and after.** Fourteen, in [section 9 of checkpoint 07](../checkpoints/HQ_CP07.md#9-open-debts-and-questions);
+- HQ-EA-001: admitted for V01 to V35 only ¦ CLOSED for each volume on acceptance of `HQ-TX-0001` to `HQ-TX-0035`;
+- HQ-EA-003: graded for V02 to V35 by
+
+The sign ¦ stands for the border of a table cell.
