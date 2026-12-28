@@ -4,10 +4,10 @@ series: the-rose-of-versailles
 artifact_id: ROV_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: ROV-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "INITIAL historical shōjo-manga method for one source lane; no narrative findings"
-source_boundary: "Japanese volumes 01-09 metadata verified; no narrative admission or inspection"
+source_boundary: "Reviewed against accepted Japanese volume 01; the entrypoint records the reading high-water"
 canonical_home: series/the-rose-of-versailles/ROV_ANALYTICAL_METHOD.md
 supersedes: []
 superseded_by: []
@@ -31,7 +31,7 @@ The [architecture](ROV_SYNTHESIS_ARCHITECTURE.md) defines where findings accumul
 
 The title is ベルサイユのばら. ベルサイユ is the katakana rendering of Versailles, a real place; ばら is "rose", written in hiragana. The title names a place and a flower; it does not establish who or what the rose is (a person, an epithet, a flower, an emblem, several of these or something else), whether the story stays at Versailles, or which period it covers. Those are open questions for the pages to answer.
 
-The setting is expected, from outside knowledge only, to be the French royal court before and during the Revolution, with real and fictional people together. The first-volume review confirms, revises or retires the homes that serve that expectation. Never treat the title's associations, an adaptation's emphasis or general knowledge of the period as a fact of this work.
+The setting was expected, from outside knowledge only, to be the French royal court before and during the Revolution, with real and fictional people together. Volume 01 confirms a French court setting from 1770, dated historical narration, and a gender role assigned to Oscar by her father. It shows no revolution, so that part stays an expectation. The [first-volume review](audits/ROV_FIRST_VOLUME_ARCHITECTURE_REVIEW_20261228.md) records what follows for the homes. Never treat the title's associations, an adaptation's emphasis or general knowledge of the period as a fact of this work.
 
 ## Historical-context boundary
 
@@ -45,7 +45,7 @@ The fates of real people are often general knowledge. An analyst who knows how a
 
 ### Names in English prose
 
-The page gives French names in katakana. Each first use in a reading gives the printed form and the project's Latin form together, and the identity record keeps the printed form, its ruby or kana reading, the Latin form, the basis of that form and a locator. A Latin form is labelled `PRINTED` where the witness itself prints it, or `PROJECT_FORM` where the project uses a conventional Latin spelling so that English prose can name the person. A `PROJECT_FORM` is a routing convention. It never counts as the page's wording, an official localization, evidence of who the person is, or a reason to import anything known about a historical bearer of the name.
+The page gives French names in katakana. Each first use in a reading gives the printed form and the project's Latin form together, and the identity record keeps the printed form, its ruby or kana reading, the Latin form, the basis of that form and a locator. A Latin form is labelled `PRINTED` where the witness itself prints it, or `PROJECT_FORM` where the project uses a conventional Latin spelling so that English prose can name the person. The English pronoun “she” for Oscar is likewise a PROJECT_FORM. It follows the narration's 末娘 (“youngest daughter”), Noailles's 彼女 (“she”) and Oscar's own statement on V01/i0087, and makes no claim about identity; the father's むすこ (“son”) and other people's terms are recorded with their speakers. A `PROJECT_FORM` is a routing convention. It never counts as the page's wording, an official localization, evidence of who the person is, or a reason to import anything known about a historical bearer of the name.
 
 ## Neutral framing and depicted ethics
 
@@ -63,9 +63,9 @@ Describe presentation and role in the pages' own terms. Do not impose a modern i
 
 ## Prospective units and source mapping
 
-The default unit is one supplied volume, read in order. Inside a volume, map the actual chapters, instalments or headed parts the pages present, using their printed labels. Do not derive chapter boundaries from an adaptation, from outside listings or from memory of another edition. Keep chapter-level disclosure frontiers inside the volume.
+The default unit is one supplied volume, read in order. Inside a volume, map the actual chapters, instalments or headed parts the pages present, using their printed labels. Do not derive chapter boundaries from an adaptation, from outside listings or from memory of another edition. Keep chapter-level disclosure frontiers inside the volume. Where the inspected volume prints no chapter division, as in volume 01, the frontier inside it is an image number such as `V01/i0097`, and a reading's numbered sections are the project's own: cite them as “V01 reading, section 12” and never inside a source locator. At each volume break record whether the next volume resumes the same scene.
 
-Classify covers, colour inserts, title pages, tables of contents, maps, genealogies, character introductions, epigraphs, author's notes, afterwords, bonus pages, publisher material and previews, keeping their spoiler horizons. A map, genealogy or historical note is apparatus unless it appears inside a scene: record what it asserts, the horizon at which it appears and that it is a presentation layer. If a volume contains a side story or a later-produced episode chapter, map it as its own unit with its own horizon, record whether it is set before, during or after the main story's frontier, and keep it out of main continuity until the architecture's side-story gate is passed. Volume 06's smaller image count and the two packaging groups are recorded on inspection, not assumed.
+Classify covers, colour inserts, title pages, tables of contents, maps, genealogies, character introductions, epigraphs, author's notes, afterwords, bonus pages, publisher material and previews, keeping their spoiler horizons. Use the classes COVER, TITLE_SPREAD, CONTENTS, CHARACTER_INTRODUCTIONS, MAP_OR_GENEALOGY, AUTHOR_NOTE, PREVIEW, ADVERTISEMENT, BACKLIST and COLOPHON. Character introductions state later events: their claims carry the horizon “beyond this volume”, and their labels for a person are the edition's wording, not a story voice. A map, genealogy or historical note is apparatus unless it appears inside a scene: record what it asserts, the horizon at which it appears and that it is a presentation layer. If a volume contains a side story or a later-produced episode chapter, map it as its own unit with its own horizon, record whether it is set before, during or after the main story's frontier, and keep it out of main continuity until the architecture's side-story gate is passed. Volume 06's smaller image count and the two packaging groups are recorded on inspection, not assumed.
 
 Before each unit, commit an entering freeze at `checkpoints/ROV_VNN_ENTERING_FREEZE.md`, before the unit's story pages are opened. In it, disclose prior exposure (including any adaptation, the side stories, general history of the period and knowledge of the ending) and freeze entering knowledge, open questions and forecasts. A forecast by an analyst who already knows the work's outcome earns no prospective credit and is labelled accordingly. Chapter mapping and volume-break comparison need story pages, so they happen after the freeze. Separate what a participant knows inside a scene, what the completed volume establishes, and the project horizon. A later volume cannot resolve an earlier prospective ambiguity or create foreshadowing by hindsight. A newly disclosed fact about the past is REVEALED_NOT_NEW, not development.
 
@@ -103,7 +103,7 @@ For page form, record panel shape, count and order, reading order (expected righ
 
 ## Locators, inspection and claim revision
 
-Use `ROV-JP-V01-W01 / V01 / Ch.<verified label or UNKNOWN> / i0001 / p<visible label or NONE> / panel <n> / balloon-or-caption <n>`. One-based image occurrence follows the bound EPUB order, including apparatus. Panel numbers follow inspected reading order, with ambiguity stated. Floating monologue, narration captions and letter text take a caption number in reading order with their layer named. Apparatus pages carry the suffix `/ apparatus` and side-story units the suffix `/ side` after their image occurrence. Crops retain the full-page parent and coordinates.
+Use `ROV-JP-V01-W01 / V01 / Ch.<printed label, NONE or UNKNOWN> / i0001 / p<visible label or NONE> / panel <n> / balloon-or-caption <n>`. `Ch.NONE` means that the whole volume was inspected and prints no chapter division; `Ch.UNKNOWN` is used only before inspection. Volume 01 is `Ch.NONE`. Expression samples, narration captions and disputed wording give panel and balloon or caption numbers. One-based image occurrence follows the bound EPUB order, including apparatus. Panel numbers follow inspected reading order, with ambiguity stated. Floating monologue, narration captions and letter text take a caption number in reading order with their layer named. Apparatus pages carry the suffix `/ apparatus` and side-story units the suffix `/ side` after their image occurrence. Crops retain the full-page parent and coordinates.
 
 L1 exact image/panel/balloon or caption supports disputed wording or form; L2 bounded sequence; L3 volume navigation; L4 pattern with representative L1 support and declared checked scope. A range is written `i0040–i0043`; a facing-page image is `i0040–i0041 / spread`; `b` numbers balloons and `c` numbers captions, floating monologue and in-panel documents; a sign or sound effect is `/ panel <n> / sfx`. Within a volume's own reading the short form `i0042 p3 b2` stands for the full locator. Pending locators cannot support mature claims. OCR or search is retrieval, not inspection.
 

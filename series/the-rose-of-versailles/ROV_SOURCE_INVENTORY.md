@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: ROV-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
 source_boundary: "Japanese volumes 01-09 bound; volume 01 admitted and inspected in full"
@@ -70,7 +70,7 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 | ROV-SRC-02 | Binding and image order done for all nine; volume 01 prints no chapter division; later volumes pending | Bind each alias, actual spine order and chapter crosswalk |
 | ROV-SRC-03 | Two packaging groups (V01, V02, V09 against V03–V08) by title form and byte size | Verify edition identity, volume-break continuity, apparatus and resolution across the groups before admitting V03 and again before V09; record a discontinuity as a witness finding, not a narrative one |
 | ROV-SRC-04 | The publisher lists the main work as nine volumes and the side stories apart (`ROV-ED-02`); relation to print editions and any side story inside volumes 02–09 unverified | Record the supplied edition's relation to print editions and classify any side story or later episode chapter only from inspected apparatus or a separately admitted bibliographic source |
-| ROV-SRC-05 | Volume 01 confirms the court setting, people the pages name from history, narration captions and an assigned gender role; a revolution is not yet shown | First-volume architecture review confirms, revises or simplifies the affiliation, presentation, chronology, historical-narration and action homes |
+| ROV-SRC-05 | Volume 01 confirms the court setting, people the pages name from history, narration captions and an assigned gender role; a revolution is not yet shown | First-volume architecture review confirmed, revised or limited the position, presentation, chronology, historical-narration, account and action homes on 2026-12-28 |
 | ROV-SRC-06 | What ばら names is open after volume 01 (ROV-Q-0001) | Establish its referent, if any, from inspected pages; never from the adaptations or outside association |
 | ROV-SRC-07 | Volume 01 apparatus classified in the volume map; later volumes pending; volume 06's smaller image count unexplained | Separate covers, colour inserts, tables of contents, maps, genealogies, character introductions, author's notes, afterwords, publisher material and previews, with spoiler horizons |
 | ROV-SRC-08 | Volume 01: right to left, facing pages as declared, colour on i0001–i0004 and i0195 only; later volumes pending | Verify layout, facing pages and colour before any spread, page-turn or colour claim |
@@ -107,11 +107,13 @@ STILL_IMAGE and Japanese TEXT capability: the 710×1024 group was probed at faci
 
 | Images | Class | Content and horizon |
 |---|---|---|
-| i0001–i0004 | Front apparatus | Cover; colour spread with the printed French title “Les Roses de Versailles I”; character introductions that announce later events of the volume and beyond it |
+| i0001 | COVER | Colour |
+| i0002–i0003 | TITLE_SPREAD | Colour; printed French title “Les Roses de Versailles I” |
+| i0004 | CHARACTER_INTRODUCTIONS | Colour; four entries whose claims reach beyond volume 01 |
 | i0005–i0193 | Main story | 189 page images. No contents list, chapter number, chapter title or instalment title page is printed anywhere in the volume, so section names in the reading are the project's own |
-| i0194 | End apparatus: preview of volume 02 | Shows volume 02 panels and announces the accession; excluded from volume 01 claims and disclosed as an exposure in the volume 02 entering freeze |
-| i0195–i0197 | End apparatus: advertisements and publisher's backlist | i0195 dates a bookshop opening to November 2023, the only date in the end matter. i0196 lists ベルサイユのばら (“The Rose of Versailles”) as complete in nine volumes and lists side-story collections separately. i0197 shows another work and is excluded |
-| i0198 | Colophon | As in `ROV-ED-01` |
+| i0194 | PREVIEW | Volume 02; excluded from volume 01 claims, content held in the volume 02 entering freeze |
+| i0195–i0197 | ADVERTISEMENT, BACKLIST, ADVERTISEMENT | i0195 dates a bookshop opening to November 2023, the only date in the end matter. i0196 lists ベルサイユのばら (“The Rose of Versailles”) as complete in nine volumes and lists side-story collections separately. i0197 shows another work and is excluded |
+| i0198 | COLOPHON | As in `ROV-ED-01` |
 
 EDITION finding `ROV-ED-02` (2026-12-28, HIGH): the publisher's own backlist (i0196) counts the main work as nine volumes and sells the side stories apart. That supports treating volumes 01–09 as this publisher's complete main series. It does not show that volume 09 holds no side story; its own pages decide that. The advertisement date suggests a packaging date near November 2023 for this file (INFERENCE, MODERATE) and dates neither the edition nor the work.
 
