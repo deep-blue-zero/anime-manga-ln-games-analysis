@@ -118,6 +118,11 @@ Reviewed analysis subjects in the `birdie-wing` namespace of the [Character Anal
   - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her six episodes, BW-E02–BW-E04 and BW-E06–BW-E08. The monograph records her absent and unmentioned in BW-E01, BW-E05 and BW-E09–BW-E25. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
 - Reviewed current evidence:
   - [`character-monograph` — Anri: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_ANRI_CHARACTER_MONOGRAPH.md)
+  - [`e02-deep-reading` — BW-E02 episode reading: Anri's rigged putting hustle and its defeat](../../series/birdie-wing/episodes/e02/BW_E02_DEEP_READING.md)
+  - [`e04-deep-reading` — BW-E04 episode reading: Anri's laser sabotage and driving for Rose](../../series/birdie-wing/episodes/e04/BW_E04_DEEP_READING.md)
+  - [`e08-deep-reading` — BW-E08 episode reading: Anri's rooftop knife, warning and departure](../../series/birdie-wing/episodes/e08/BW_E08_DEEP_READING.md)
+  - [`ledger-person-state` — Person-level state entries BW-PS-012, 016, 022, 032, 043 and 049](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#person-level-state)
+  - [`ledger-relationships` — Directed relationship entries BW-RL-011, 019, 041 and 047](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#directed-relationship-state)
 
 <a id="aoi-amawashi"></a>
 
