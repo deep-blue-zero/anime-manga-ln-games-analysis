@@ -8,7 +8,7 @@ generation: V2
 phase: 2
 status: canonical
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: PORTRAITS-2026-12-28K
 source_boundary: Historical V1 synthesis `To Be Hero X Understanding.txt`; frozen Mandarin-primary E01-E24 deep readings; stabilized Phase-2 ledgers; 145-key V2 claim register; motion audits and targeted AV evidence through TBHX-AV-E11-001 at audit, with QR amendment in TBHX-AV-E11-002 and later targeted reviews including G1–23 and J1–19 in TBHX-AV-E15-001 and TBHX-AV-E17-001, with S, U and Z amendments and formal §21
 v1_source_file: To Be Hero X Understanding.txt
 v1_source_sha256: ab35123ddeab7a222d561c438441f56fa07ea845e0c91f93ca7efcf9fc8e527a
@@ -125,7 +125,7 @@ The disposition listed here is the **primary** transition. A row may contain sec
 | `HYP-016` | **Yan Mo / Rock** | `STRENGTHEN` | Yan Mo repeatedly designs conditions, incentives, publicity, and apparent choice rather than issuing only direct commands. V2 also expands him beyond the social-engineer model into a historically motivated cultivator of a Zero-like future, while refusing to make him the sole author of every outcome. The E20 visitor is Liang Long. Withdraw this meeting as evidence of an alliance with Spotlight (R29). Yan Mo offers a path to divinity and promises recognition. Liang raises the prospect of becoming Zero (S4). | `P2-CR-I13; CH16; X04-X05` |
 | `HYP-017` | **Institutional capture of inheritance** | `STRENGTHEN` | Yang's inherited heroic conduct and covenant are genuine before institutional recognition, while succession is later engineered under hidden coercion and made investable. V2 rejects inevitability: institutional support can also enable practice, equipment, and public coordination without automatically nullifying personhood. | `P2-CR-P10; I03, I08-I09; CH03` |
 | `HYP-018` | **Qīng / Lucky Cyan** | `STRENGTHEN` | Qīng is indeed unusually resistant to treating others as instruments. V2 replaces the purity formulation with contested re-authoring: fallibility, material exit, musical provenance, public mythology, care, and institutional recapture coexist, and she gains greater capacity to answer the role rather than escaping social authorship entirely. | `P2-CR-P11; CH04; R01-R07; N09` |
-| `HYP-019` | **Qīng songs** | `REVISE` | The songs and guitar securely function as provenance, memory, self-articulation, and relational transmission, especially around Qīng and Luo. Exact title provenance, lyrics, instrumentation, vocal technique, mix, and cross-scene musical recurrence are not all equally source-verified and remain reserved for the later acoustic specialist pass. | `P2-CR-F06, F09, F16; CH04` |
+| `HYP-019` | **Qīng songs** | `REVISE` | The songs and guitar securely function as provenance, memory, self-articulation, and relational transmission, especially around Qīng and Luo. Use 19 §§6–9 for the evidence of return, changes of accompaniment and the limits of the credit cards. Open questions include the division of voices, exact insert boundaries and recording identity. | `P2-CR-F06, F09, F16; CH04` |
 | `HYP-020` | **Queen** | `STRENGTHEN` | Queen's diagnosis of volatile socially authored power is serious, and her development does not require abandoning ambition. V2 sharpens the danger: self-authorship can scale into sovereign authorship. X destabilizes her confidence in total legibility, while later relation and self-applicable rule move her toward revisable, de-escalatory power. | `P2-CR-P12; CH05-CH06; F17-F18` |
 | `HYP-021` | **Queen + Qīng complementarity** | `PRESERVE` | The sequence in which Queen interrupts attacks that can resume and Qīng locates and shelters people remains a strong local ethical and formal pairing of constraint and care. V2 does not yet promote it into a universal or repeatedly proven two-person constitutional model. Keep healing and the distribution of force at the break open (R22–23). Stronger evidence for an earlier meeting, no assurance of later recollection (Z87). | `P2-CR-CH04-CH06; F08; R06` |
 | `HYP-022` | **Luo Li** | `STRENGTHEN` | Luo Li's conflict is not femininity versus strength but evidentiary override by a reductive cute/young image. Her suit and the design she credits to Nuonuo preserve her chosen aesthetics and give her work a hearing. V2 adds grief, institutional research, and later violence so that 'cute strength' does not become another flattening slogan. | `P2-CR-P13; CH07; F05-F06` |
@@ -310,7 +310,7 @@ V1 correctly saw the E-Soul mask as covenant rather than mere concealment. V2 st
 
 ### 10.3 Qīng
 
-V1's praise of Qīng's non-instrumental care survives. V2 adds fallibility, material exit, contested re-authoring, and institutional recapture. Her songs and guitar are strong provenance carriers, but the full acoustic interpretation remains later work.
+V1's praise of Qīng's non-instrumental care survives. V2 adds fallibility, material exit, contested re-authoring, and institutional recapture. Her songs and guitar let the listener trace what she owes to Luo. See [19 §§6–9](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md) for the limits of that claim.
 
 ### 10.4 Queen
 
@@ -342,6 +342,8 @@ V1's chosen-family thesis is among the most strongly confirmed. V2 improves it b
 
 - **107–112.** The risk of research and harm is A-Sheng's expectation. Vortex's proposal, made during a genuine emergency, gives it weight. The wife's account of how a child arrives precedes Little Johnny's confident identification of a son. The child's use of an inherited lesson in grief depends on leaving the other party room to move. The news can report success with hardly a trace of the lesson.
 - **113–117.** The eyes first change before the vow and the child misses the attack he suspects. Vortex on collective limits, Vortex again on being remembered and the healer on belief in oneself offer three different tests of the claim that a man can heal anything. A-Sheng’s wife opens her eyes and dies. The offer to treat a cut is declined. Even after the failure to make Big Johnny vanish, leave the material explanation open. The hospital confrontation adds a name to the son's case about why Vortex needed A-Sheng. It cannot establish the cause of the killing.
+
+**FORM-2026-12-28J · C-V1-116.** Withdraw the reason given in the historical row. At E17 W1002 and W1004.250 A-Sheng credits Vortex with knowing how to win. Vortex has asked him back. The past victory is the healer’s argument **against** returning (J6). Little Johnny’s objection at E18 W411.125 concerns Division (J12). Keep the later interest in studying Big Johnny distinct and the larger motive open.
 
 **AV-2026-12-27G.** [R6–9, R17 and R21–25](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) test the later use of these propositions. Little Johnny's knowledge of his father's death still falls short of identifying the killer. Little Johnny offers to cover Wang Yi. The viewer knows that Wang Yi killed A-Sheng. Little Johnny's knowledge remains open. A son in danger grows into a threat to his rescuers, a threat that will soon be small enough to pass from hand to hand as a toy. Keep this extension of HYP-025–026 separate from the historical episode judgments.
 
@@ -481,6 +483,8 @@ V2's contribution is not simply more detail. It changes the epistemic and ethica
 That formulation preserves V1's central warning while allowing for self-authored performance, inherited roles, genuine public recognition, necessary institutions, material risk, and revision under evidence.
 
 The V1 corpus therefore moves to `historical_legacy` status. It remains available for provenance and comparative intellectual history, but current claims route through the stabilized V2 ledgers and the 145-key claim register.
+
+> **Before consulting Part II · PORTRAITS-2026-12-28K.** The historical row **C-V1-116** in the E17 tranche gives a superseded reason for bringing A-Sheng back. Vortex was the winner. The healer makes that victory an argument for staying home. The rival is unnamed. See [the current disposition in §10.7](#107-the-johnnies), [J6 and J12](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) and [Part I §12](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#a-reason-to-decline--form-2026-12-28j). The later proposal to study Big Johnny is a separate matter.
 
 ---
 
