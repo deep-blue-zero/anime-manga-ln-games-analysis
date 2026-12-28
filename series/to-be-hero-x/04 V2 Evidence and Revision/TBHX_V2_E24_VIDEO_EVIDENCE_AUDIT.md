@@ -4,6 +4,8 @@ artifact_type: evidence_audit
 scope: E24
 generation: V2
 status: canonical
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 source_boundary: Episode 24 supplemental motion evidence only; no post-E24 source
 supersedes:
 - series/to-be-hero-x/04 V2 Evidence and Revision/TBHX_V2_E24_VIDEO_AUDIT_PLAN.md
@@ -13,6 +15,8 @@ title: To Be Hero X V2 — Episode 24 Video Evidence Audit
 ---
 
 # To Be Hero X V2 — Episode 24 Video Evidence Audit
+
+> **Current reading · AV-2026-12-28I.** See [E24 §§6–7](Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Use Z9–16 with §1.2. X changes his clothes **before** the opening kicks. Read the Commission discussion with three notices to hunt him down (Z17–20, Z37). Amend §2.2. They land outside. The pursuit resumes inside (Z41–43, Z50). Read §§5.2–3 with Z72, Z82–83 and Z90–91. About 51 seconds separate X's claim of persistence and the comparison with Fear. There is another long pause before he speaks about the coin. See Z94–116 for ten units presented, the FOCUS report and the limits of the configuration. Correct §§4.2–4.3. The production overlay ends at W1313.708–1313.750 before the final exchange. Both parts of X’s answer belong to the story.
 
 # 1. Clip 01 — home-phase anti-X assault
 
