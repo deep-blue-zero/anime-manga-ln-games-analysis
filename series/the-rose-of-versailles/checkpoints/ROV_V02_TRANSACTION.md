@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_V02_TRANSACTION
 artifact_type: transaction_record
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Participants, coverage, contributions, challenges, dispositions, ledger manifest, editorial check and exit freeze for volume 02"
 source_boundary: "ROV-JP-V02-W01, i0001-i0194, i0191 opened by the scout, and by the principal after the exit freeze; nothing later admitted"
@@ -21,6 +21,8 @@ do_not_use_as_current_authority: false
 ## Participants, separation and pages
 
 All participants are Claude models with general prior knowledge of this work, its adaptations and the period. No participant opened another volume, an adaptation, an outside summary or a web page for this volume. Each context held at most fifteen images.
+
+**Note, 2026-12-28.** The image counts in this record are counts of opened files. In 34 of 51 contexts some of these files were sheets with several enlarged details pasted together, each counted as one image. No context opened more than fifteen files. The details on the sheets were not counted separately.
 
 | Role | Contexts | Pages opened | Separation |
 |---|---|---|---|

@@ -4,10 +4,10 @@ series: the-rose-of-versailles
 artifact_id: ROV_PERSON_RELATIONSHIP_LEDGER
 artifact_type: character_relationship_ledger
 generation: ROV-G1
-version: "1.5"
+version: "1.6"
 status: canonical
-authority_scope: "Typed identity, position, state, knowledge, whereabouts, presentation, directed-edge, address, expression and qualification schemas, controls, corrections, history and current index through volumes 01-02; the records are in ledgers/"
-source_boundary: "Japanese volumes 01-02 accepted; nothing later admitted"
+authority_scope: "Typed identity, position, state, knowledge, whereabouts, presentation, directed-edge, address, expression and qualification schemas, controls, corrections, history and current index through volumes 01-03; the records are in ledgers/"
+source_boundary: "Japanese volumes 01-03 accepted; nothing later admitted"
 canonical_home: series/the-rose-of-versailles/ROV_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -18,9 +18,9 @@ do_not_use_as_current_authority: false
 
 | Control | Present state |
 |---|---|
-| Admitted / inspected volumes | 2 / 2 |
-| Established people / position / state / knowledge / whereabouts and vital-status events | 53 / 43 / 62 / 57 / 22 |
-| Presentation records / directed edges / address records / Japanese or ordinary samples | 24 / 109 / 27 / 114 |
+| Admitted / inspected volumes | 3 / 3 |
+| Established people / position / state / knowledge / whereabouts and vital-status events | 67 / 57 / 110 / 94 / 33 |
+| Presentation records / directed edges / address records / Japanese or ordinary samples | 30 / 146 / 34 / 154 |
 | Reconstruction | NOT_READY; no model or test |
 
 Each record links full causal prose and exact witness support. Decorative rendering, a rumour, a letter's claim, a title or uniform, an adaptation's version of a person, outside biography of a real person or an outside summary cannot substitute for person-level evidence.
@@ -53,19 +53,19 @@ Each record links full causal prose and exact witness support. Decorative render
 
 Record counts stand in the control table above. Records stand in one file per volume, listed under [Partitions](#partitions), in the order of these schemas; each row keeps the horizon at which it was written.
 
-## Current index at V02/i0190
+## Current index at V03/i0208
 
 Rebuilt from the rows with each volume; IDs only, and no source for a claim. Position, state, whereabouts and presentation give the row with the latest horizon. Knowledge gives every row that no later row continues. Edges give the latest row for each counterpart; earlier ones are reached through its prior. Claims and open questions are those that name the person or are cited by one of the person's rows, so an empty cell means only that no such row was found.
 
 | Person | Position | State | Knowledge | Whereabouts | Presentation | Edges out | Edges in | Samples | Claims | Open questions |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Marie Antoinette (ROV-P0001) | ROV-PO-0043 | ROV-S-0045 | ROV-K-0001, ROV-K-0002, ROV-K-0004, ROV-K-0008, ROV-K-0009, ROV-K-0011, ROV-K-0027, ROV-K-0033, ROV-K-0036, ROV-K-0041, ROV-K-0052 | ROV-V-0001 | ROV-PR-0024 | ROV-E-0015, ROV-E-0028, ROV-E-0029, ROV-E-0035, ROV-E-0044, ROV-E-0053, ROV-E-0055, ROV-E-0071, ROV-E-0073, ROV-E-0081, ROV-E-0084, ROV-E-0085, ROV-E-0103, ROV-E-0108, ROV-E-0109 | ROV-E-0016, ROV-E-0027, ROV-E-0034, ROV-E-0045, ROV-E-0052, ROV-E-0054, ROV-E-0057, ROV-E-0068, ROV-E-0070, ROV-E-0072, ROV-E-0082, ROV-E-0083, ROV-E-0086 | ROV-O-0001, ROV-O-0002, ROV-O-0003, ROV-O-0004, ROV-O-0013, ROV-O-0020, ROV-O-0026, ROV-O-0027, ROV-O-0028, ROV-O-0029, ROV-O-0030, ROV-O-0049, ROV-O-0050, ROV-O-0051, ROV-O-0052, ROV-O-0053, ROV-O-0054, ROV-O-0080, ROV-O-0081, ROV-O-0082, ROV-O-0083, ROV-O-0084, ROV-O-0085, ROV-O-0086, ROV-O-0087, ROV-O-0088 | ROV-C0002, ROV-C0003, ROV-C0005, ROV-C0006, ROV-C0007, ROV-C0009, ROV-C0010, ROV-C0012, ROV-C0013, ROV-C0014, ROV-C0015, ROV-C0016, ROV-C0018, ROV-C0019, ROV-C0020, ROV-C0022, ROV-C0025, ROV-C0027, ROV-C0028, ROV-C0029, ROV-C0030, ROV-C0031, ROV-C0034, ROV-C0036, ROV-C0037, ROV-C0038, ROV-C0039, ROV-C0040, ROV-C0041, ROV-C0047, ROV-C0050 | ROV-Q-0001, ROV-Q-0002, ROV-Q-0004, ROV-Q-0007, ROV-Q-0009, ROV-Q-0010, ROV-Q-0014, ROV-Q-0015, ROV-Q-0017, ROV-Q-0018, ROV-Q-0022, ROV-Q-0024, ROV-Q-0028 |
-| Oscar (ROV-P0002) | ROV-PO-0027 | ROV-S-0051 | ROV-K-0003, ROV-K-0005, ROV-K-0014, ROV-K-0015, ROV-K-0021, ROV-K-0035, ROV-K-0049, ROV-K-0054, ROV-K-0057 | ROV-V-0018 | ROV-PR-0020 | ROV-E-0032, ROV-E-0043, ROV-E-0066, ROV-E-0070, ROV-E-0074, ROV-E-0076, ROV-E-0078, ROV-E-0080, ROV-E-0089, ROV-E-0097 | ROV-E-0033, ROV-E-0042, ROV-E-0071, ROV-E-0075, ROV-E-0077, ROV-E-0079, ROV-E-0088, ROV-E-0090, ROV-E-0096, ROV-E-0102, ROV-E-0105, ROV-E-0106 | ROV-O-0005, ROV-O-0006, ROV-O-0007, ROV-O-0008, ROV-O-0015, ROV-O-0016, ROV-O-0017, ROV-O-0018, ROV-O-0019, ROV-O-0031, ROV-O-0032, ROV-O-0033, ROV-O-0040, ROV-O-0041, ROV-O-0042, ROV-O-0043, ROV-O-0044, ROV-O-0045, ROV-O-0046, ROV-O-0047, ROV-O-0048, ROV-O-0069, ROV-O-0070, ROV-O-0071, ROV-O-0072, ROV-O-0073, ROV-O-0074, ROV-O-0075, ROV-O-0076, ROV-O-0077, ROV-O-0078, ROV-O-0079 | ROV-C0001, ROV-C0002, ROV-C0006, ROV-C0007, ROV-C0008, ROV-C0015, ROV-C0016, ROV-C0017, ROV-C0018, ROV-C0026, ROV-C0029, ROV-C0030, ROV-C0032, ROV-C0033, ROV-C0035, ROV-C0042, ROV-C0043, ROV-C0044, ROV-C0045, ROV-C0046, ROV-C0047 | ROV-Q-0002, ROV-Q-0004, ROV-Q-0010, ROV-Q-0016, ROV-Q-0017, ROV-Q-0018, ROV-Q-0020, ROV-Q-0021, ROV-Q-0028 |
-| Fersen (ROV-P0003) | ROV-PO-0018 | ROV-S-0033 | ROV-K-0017, ROV-K-0018, ROV-K-0032 | ROV-V-0009 | — | ROV-E-0042, ROV-E-0045 | ROV-E-0043, ROV-E-0044 | ROV-O-0055, ROV-O-0056, ROV-O-0057 | ROV-C0010, ROV-C0022, ROV-C0024, ROV-C0026, ROV-C0028, ROV-C0030, ROV-C0032 | ROV-Q-0002, ROV-Q-0004, ROV-Q-0017 |
-| André (ROV-P0004) | — | ROV-S-0052 | ROV-K-0044 | — | — | ROV-E-0079 | ROV-E-0080 | ROV-O-0009, ROV-O-0058, ROV-O-0059, ROV-O-0090, ROV-O-0091 | ROV-C0031, ROV-C0035, ROV-C0045, ROV-C0047 | ROV-Q-0016 |
-| Maria Theresa (ROV-P0005) | — | ROV-S-0036 | — | — | — | ROV-E-0054 | ROV-E-0055 | ROV-O-0034, ROV-O-0035, ROV-O-0066 | ROV-C0004, ROV-C0013, ROV-C0029, ROV-C0047 | ROV-Q-0001, ROV-Q-0007, ROV-Q-0009, ROV-Q-0014, ROV-Q-0015 |
-| Louis (the Dauphin; King from V02/i0048) (ROV-P0006) | ROV-PO-0020 | ROV-S-0053 | ROV-K-0043 | — | — | ROV-E-0082 | ROV-E-0081 | ROV-O-0014, ROV-O-0021, ROV-O-0060, ROV-O-0061, ROV-O-0089 | ROV-C0018, ROV-C0019, ROV-C0039, ROV-C0040 | ROV-Q-0001, ROV-Q-0022, ROV-Q-0025 |
-| Louis XV (ROV-P0007) | — | ROV-S-0023 | — | ROV-V-0007 | — | ROV-E-0031, ROV-E-0052 | ROV-E-0030, ROV-E-0053 | ROV-O-0037 | ROV-C0012, ROV-C0017, ROV-C0023, ROV-C0027, ROV-C0031 | — |
+| Marie Antoinette (ROV-P0001) | ROV-PO-0054 | ROV-S-0092 | ROV-K-0001, ROV-K-0002, ROV-K-0004, ROV-K-0008, ROV-K-0009, ROV-K-0011, ROV-K-0027, ROV-K-0033, ROV-K-0041, ROV-K-0052, ROV-K-0062, ROV-K-0073, ROV-K-0080, ROV-K-0088, ROV-K-0090 | ROV-V-0030 | ROV-PR-0028 | ROV-E-0015, ROV-E-0028, ROV-E-0029, ROV-E-0035, ROV-E-0053, ROV-E-0084, ROV-E-0103, ROV-E-0108, ROV-E-0113, ROV-E-0114, ROV-E-0119, ROV-E-0140, ROV-E-0142, ROV-E-0143, ROV-E-0145, ROV-E-0146 | ROV-E-0016, ROV-E-0027, ROV-E-0034, ROV-E-0052, ROV-E-0057, ROV-E-0068, ROV-E-0083, ROV-E-0112, ROV-E-0115, ROV-E-0118, ROV-E-0131, ROV-E-0134, ROV-E-0139, ROV-E-0141 | ROV-O-0001, ROV-O-0002, ROV-O-0003, ROV-O-0004, ROV-O-0013, ROV-O-0020, ROV-O-0026, ROV-O-0027, ROV-O-0028, ROV-O-0029, ROV-O-0030, ROV-O-0049, ROV-O-0050, ROV-O-0051, ROV-O-0052, ROV-O-0053, ROV-O-0054, ROV-O-0080, ROV-O-0081, ROV-O-0082, ROV-O-0083, ROV-O-0084, ROV-O-0085, ROV-O-0086, ROV-O-0087, ROV-O-0088, ROV-O-0120, ROV-O-0121, ROV-O-0122, ROV-O-0123, ROV-O-0139, ROV-O-0140 | ROV-C0002, ROV-C0003, ROV-C0005, ROV-C0006, ROV-C0007, ROV-C0009, ROV-C0010, ROV-C0012, ROV-C0013, ROV-C0014, ROV-C0015, ROV-C0016, ROV-C0018, ROV-C0019, ROV-C0020, ROV-C0022, ROV-C0025, ROV-C0027, ROV-C0028, ROV-C0029, ROV-C0030, ROV-C0031, ROV-C0034, ROV-C0036, ROV-C0037, ROV-C0038, ROV-C0039, ROV-C0040, ROV-C0041, ROV-C0047, ROV-C0050, ROV-C0054, ROV-C0055, ROV-C0056, ROV-C0057, ROV-C0060, ROV-C0063, ROV-C0065, ROV-C0067, ROV-C0069, ROV-C0070 | ROV-Q-0001, ROV-Q-0002, ROV-Q-0004, ROV-Q-0007, ROV-Q-0009, ROV-Q-0010, ROV-Q-0014, ROV-Q-0015, ROV-Q-0017, ROV-Q-0018, ROV-Q-0022, ROV-Q-0024, ROV-Q-0028, ROV-Q-0029, ROV-Q-0032, ROV-Q-0033 |
+| Oscar (ROV-P0002) | ROV-PO-0027 | ROV-S-0100 | ROV-K-0003, ROV-K-0005, ROV-K-0014, ROV-K-0015, ROV-K-0021, ROV-K-0054, ROV-K-0057, ROV-K-0059, ROV-K-0060, ROV-K-0065, ROV-K-0070, ROV-K-0081, ROV-K-0082, ROV-K-0087, ROV-K-0094 | ROV-V-0031 | ROV-PR-0025 | ROV-E-0032, ROV-E-0066, ROV-E-0076, ROV-E-0078, ROV-E-0089, ROV-E-0110, ROV-E-0112, ROV-E-0116, ROV-E-0121, ROV-E-0137 | ROV-E-0033, ROV-E-0075, ROV-E-0077, ROV-E-0088, ROV-E-0090, ROV-E-0102, ROV-E-0105, ROV-E-0106, ROV-E-0111, ROV-E-0113, ROV-E-0117, ROV-E-0120, ROV-E-0126, ROV-E-0136 | ROV-O-0005, ROV-O-0006, ROV-O-0007, ROV-O-0008, ROV-O-0015, ROV-O-0016, ROV-O-0017, ROV-O-0018, ROV-O-0019, ROV-O-0031, ROV-O-0032, ROV-O-0033, ROV-O-0040, ROV-O-0041, ROV-O-0042, ROV-O-0043, ROV-O-0044, ROV-O-0045, ROV-O-0046, ROV-O-0047, ROV-O-0048, ROV-O-0069, ROV-O-0070, ROV-O-0071, ROV-O-0072, ROV-O-0073, ROV-O-0074, ROV-O-0075, ROV-O-0076, ROV-O-0077, ROV-O-0078, ROV-O-0079, ROV-O-0115, ROV-O-0116, ROV-O-0117, ROV-O-0118, ROV-O-0119, ROV-O-0136, ROV-O-0137, ROV-O-0138, ROV-O-0152 | ROV-C0001, ROV-C0002, ROV-C0006, ROV-C0007, ROV-C0008, ROV-C0015, ROV-C0016, ROV-C0017, ROV-C0018, ROV-C0026, ROV-C0029, ROV-C0030, ROV-C0032, ROV-C0033, ROV-C0035, ROV-C0042, ROV-C0043, ROV-C0044, ROV-C0045, ROV-C0046, ROV-C0047, ROV-C0053, ROV-C0054, ROV-C0056, ROV-C0058, ROV-C0061, ROV-C0062, ROV-C0063, ROV-C0068, ROV-C0069 | ROV-Q-0002, ROV-Q-0004, ROV-Q-0010, ROV-Q-0015, ROV-Q-0016, ROV-Q-0017, ROV-Q-0018, ROV-Q-0022, ROV-Q-0026, ROV-Q-0028, ROV-Q-0029, ROV-Q-0031, ROV-Q-0033 |
+| Fersen (ROV-P0003) | ROV-PO-0053 | ROV-S-0098 | ROV-K-0017, ROV-K-0018, ROV-K-0032 | ROV-V-0028 | — | ROV-E-0115, ROV-E-0117 | ROV-E-0114, ROV-E-0116 | ROV-O-0055, ROV-O-0056, ROV-O-0057, ROV-O-0124, ROV-O-0141, ROV-O-0142 | ROV-C0010, ROV-C0022, ROV-C0024, ROV-C0026, ROV-C0028, ROV-C0030, ROV-C0032, ROV-C0056, ROV-C0057, ROV-C0065, ROV-C0069, ROV-C0070 | ROV-Q-0002, ROV-Q-0004, ROV-Q-0017, ROV-Q-0018, ROV-Q-0030 |
+| André (ROV-P0004) | — | ROV-S-0101 | ROV-K-0086, ROV-K-0092 | — | ROV-PR-0030 | ROV-E-0136, ROV-E-0138 | ROV-E-0137 | ROV-O-0009, ROV-O-0058, ROV-O-0059, ROV-O-0090, ROV-O-0091, ROV-O-0135, ROV-O-0143, ROV-O-0144, ROV-O-0153 | ROV-C0031, ROV-C0035, ROV-C0045, ROV-C0047, ROV-C0052, ROV-C0068 | ROV-Q-0002, ROV-Q-0004, ROV-Q-0016, ROV-Q-0018, ROV-Q-0031 |
+| Maria Theresa (ROV-P0005) | — | ROV-S-0109 | — | ROV-V-0029 | — | ROV-E-0141 | ROV-E-0142 | ROV-O-0034, ROV-O-0035, ROV-O-0066, ROV-O-0149 | ROV-C0004, ROV-C0013, ROV-C0029, ROV-C0047, ROV-C0067 | ROV-Q-0001, ROV-Q-0007, ROV-Q-0009, ROV-Q-0014, ROV-Q-0015, ROV-Q-0026 |
+| Louis (the Dauphin; King from V02/i0048) (ROV-P0006) | ROV-PO-0020 | ROV-S-0110 | ROV-K-0043, ROV-K-0091 | — | — | ROV-E-0139 | ROV-E-0140 | ROV-O-0014, ROV-O-0021, ROV-O-0060, ROV-O-0061, ROV-O-0089, ROV-O-0154 | ROV-C0018, ROV-C0019, ROV-C0039, ROV-C0040, ROV-C0057 | ROV-Q-0001, ROV-Q-0022 |
+| Louis XV (ROV-P0007) | — | ROV-S-0023 | — | ROV-V-0007 | — | ROV-E-0031, ROV-E-0052 | ROV-E-0030, ROV-E-0053 | ROV-O-0037 | ROV-C0012, ROV-C0017, ROV-C0023, ROV-C0027, ROV-C0031, ROV-C0063 | — |
 | Madame du Barry (ROV-P0008) | ROV-PO-0019 | ROV-S-0035 | — | ROV-V-0008 | — | ROV-E-0016, ROV-E-0030, ROV-E-0033 | ROV-E-0015, ROV-E-0031, ROV-E-0032 | ROV-O-0010, ROV-O-0022, ROV-O-0023, ROV-O-0067 | ROV-C0006, ROV-C0007, ROV-C0009, ROV-C0011, ROV-C0012, ROV-C0017 | ROV-Q-0001, ROV-Q-0006, ROV-Q-0010 |
 | General Jarjayes (ROV-P0009) | — | — | ROV-K-0048 | — | — | ROV-E-0077 | ROV-E-0078 | ROV-O-0038, ROV-O-0092, ROV-O-0093 | ROV-C0001 | ROV-Q-0004 |
 | Oscar's mother (ROV-P0010) | ROV-PO-0013 | — | ROV-K-0055 | ROV-V-0021 | — | ROV-E-0090, ROV-E-0101 | ROV-E-0089, ROV-E-0108 | ROV-O-0113 | — | — |
@@ -74,11 +74,11 @@ Rebuilt from the rows with each volume; IDs only, and no source for a claim. Pos
 | Noailles (ROV-P0013) | — | — | — | — | — | ROV-E-0057 | — | — | ROV-C0030 | — |
 | Kaunitz (ROV-P0014) | ROV-PO-0016 | — | — | — | — | — | — | — | ROV-C0013 | ROV-Q-0009 |
 | The King's daughters (ROV-P0015) | — | — | — | — | — | ROV-E-0034 | ROV-E-0035 | — | ROV-C0006, ROV-C0009, ROV-C0011, ROV-C0014 | ROV-Q-0006 |
-| Rosalie (ROV-P0016) | ROV-PO-0041 | ROV-S-0058 | ROV-K-0023, ROV-K-0039, ROV-K-0040, ROV-K-0050, ROV-K-0056 | ROV-V-0016 | ROV-PR-0021 | ROV-E-0025, ROV-E-0094, ROV-E-0096, ROV-E-0098 | ROV-E-0024, ROV-E-0095, ROV-E-0097, ROV-E-0099, ROV-E-0100, ROV-E-0101 | ROV-O-0012, ROV-O-0024, ROV-O-0064, ROV-O-0065, ROV-O-0096, ROV-O-0097, ROV-O-0098, ROV-O-0099, ROV-O-0100 | ROV-C0021, ROV-C0022, ROV-C0033, ROV-C0042, ROV-C0043, ROV-C0044, ROV-C0048, ROV-C0051 | ROV-Q-0002, ROV-Q-0004, ROV-Q-0011, ROV-Q-0019, ROV-Q-0020, ROV-Q-0021 |
-| Jeanne (ROV-P0017) | ROV-PO-0035 | ROV-S-0059 | ROV-K-0042, ROV-K-0051 | ROV-V-0004 | ROV-PR-0023 | ROV-E-0024, ROV-E-0038, ROV-E-0062, ROV-E-0087, ROV-E-0092 | ROV-E-0025, ROV-E-0039, ROV-E-0063, ROV-E-0066, ROV-E-0091, ROV-E-0093, ROV-E-0107 | ROV-O-0011, ROV-O-0039, ROV-O-0062, ROV-O-0063, ROV-O-0101, ROV-O-0102, ROV-O-0103, ROV-O-0104 | ROV-C0007, ROV-C0020, ROV-C0021, ROV-C0022, ROV-C0033, ROV-C0048, ROV-C0049 | ROV-Q-0001, ROV-Q-0002, ROV-Q-0004, ROV-Q-0011, ROV-Q-0023 |
-| The mother of Rosalie and Jeanne (ROV-P0018) | — | — | ROV-K-0024, ROV-K-0025 | ROV-V-0015 | — | ROV-E-0039, ROV-E-0095 | ROV-E-0038, ROV-E-0094 | — | — | — |
+| Rosalie (ROV-P0016) | ROV-PO-0055 | ROV-S-0104 | ROV-K-0023, ROV-K-0040, ROV-K-0056, ROV-K-0058, ROV-K-0066, ROV-K-0076, ROV-K-0093 | ROV-V-0016 | ROV-PR-0026 | ROV-E-0111, ROV-E-0123, ROV-E-0128, ROV-E-0129, ROV-E-0131, ROV-E-0132 | ROV-E-0095, ROV-E-0100, ROV-E-0101, ROV-E-0110, ROV-E-0122, ROV-E-0127, ROV-E-0130, ROV-E-0138 | ROV-O-0012, ROV-O-0024, ROV-O-0064, ROV-O-0065, ROV-O-0096, ROV-O-0097, ROV-O-0098, ROV-O-0099, ROV-O-0100, ROV-O-0125, ROV-O-0126, ROV-O-0127, ROV-O-0128, ROV-O-0145, ROV-O-0146 | ROV-C0021, ROV-C0022, ROV-C0033, ROV-C0042, ROV-C0043, ROV-C0044, ROV-C0048, ROV-C0051, ROV-C0052, ROV-C0053, ROV-C0054, ROV-C0058, ROV-C0062, ROV-C0064, ROV-C0066, ROV-C0068, ROV-C0070 | ROV-Q-0002, ROV-Q-0004, ROV-Q-0011, ROV-Q-0016, ROV-Q-0024, ROV-Q-0027, ROV-Q-0031, ROV-Q-0034 |
+| Jeanne (ROV-P0017) | ROV-PO-0035 | ROV-S-0108 | ROV-K-0063, ROV-K-0064, ROV-K-0078, ROV-K-0079 | ROV-V-0004 | ROV-PR-0023 | ROV-E-0038, ROV-E-0062, ROV-E-0087, ROV-E-0130, ROV-E-0133 | ROV-E-0039, ROV-E-0063, ROV-E-0066, ROV-E-0107, ROV-E-0129, ROV-E-0135, ROV-E-0144 | ROV-O-0011, ROV-O-0039, ROV-O-0062, ROV-O-0063, ROV-O-0101, ROV-O-0102, ROV-O-0103, ROV-O-0104, ROV-O-0129, ROV-O-0130, ROV-O-0147, ROV-O-0148, ROV-O-0150 | ROV-C0007, ROV-C0020, ROV-C0021, ROV-C0022, ROV-C0033, ROV-C0048, ROV-C0049, ROV-C0059, ROV-C0064, ROV-C0070 | ROV-Q-0001, ROV-Q-0002, ROV-Q-0004, ROV-Q-0011, ROV-Q-0032, ROV-Q-0034 |
+| The mother of Rosalie and Jeanne (ROV-P0018) | ROV-PO-0051 | — | ROV-K-0024, ROV-K-0025 | ROV-V-0015 | — | ROV-E-0039, ROV-E-0095 | ROV-E-0038, ROV-E-0132 | — | — | — |
 | The Marquise de Boulainvilliers (ROV-P0019) | ROV-PO-0012 | — | ROV-K-0006 | ROV-V-0011 | — | ROV-E-0063 | ROV-E-0062 | — | ROV-C0033 | ROV-Q-0011 |
-| Nicolas de La Motte (ROV-P0020) | ROV-PO-0036 | ROV-S-0062 | ROV-K-0012 | — | — | ROV-E-0088, ROV-E-0091 | ROV-E-0087 | ROV-O-0025, ROV-O-0105, ROV-O-0106 | ROV-C0021 | ROV-Q-0002, ROV-Q-0004, ROV-Q-0011 |
+| Nicolas de La Motte (ROV-P0020) | ROV-PO-0036 | ROV-S-0081 | ROV-K-0012 | ROV-V-0032 | — | ROV-E-0088, ROV-E-0135 | ROV-E-0087 | ROV-O-0025, ROV-O-0105, ROV-O-0106 | ROV-C0021, ROV-C0059, ROV-C0060 | ROV-Q-0002, ROV-Q-0004, ROV-Q-0011 |
 | The candle girl (ROV-P0021) | — | — | — | ROV-V-0005 | — | — | — | — | ROV-C0017 | ROV-Q-0010 |
 | The elderly attendant of i0154 (ROV-P0022) | — | — | — | — | — | — | — | — | — | — |
 | The Vienna governess (ROV-P0023) | — | — | — | — | — | — | — | — | — | — |
@@ -88,30 +88,44 @@ Rebuilt from the rows with each volume; IDs only, and no source for a claim. Pos
 | The late Queen (ROV-P0027) | — | — | — | ROV-V-0002 | — | — | — | — | — | — |
 | The father of Jeanne and Rosalie (ROV-P0028) | — | — | — | ROV-V-0003 | — | — | — | — | — | — |
 | The unmasked man (ROV-P0029) | — | — | ROV-K-0013 | — | — | ROV-E-0027 | ROV-E-0028 | — | ROV-C0024, ROV-C0026 | — |
-| Rétaux (ROV-P0030) | ROV-PO-0037 | — | — | — | — | ROV-E-0107 | — | — | — | ROV-Q-0011 |
-| Robespierre (ROV-P0031) | ROV-PO-0032 | — | — | ROV-V-0020 | — | ROV-E-0105 | — | ROV-O-0112 | ROV-C0035, ROV-C0047 | — |
+| Rétaux (ROV-P0030) | ROV-PO-0037 | — | — | ROV-V-0033 | — | ROV-E-0107 | — | — | — | ROV-Q-0011 |
+| Robespierre (ROV-P0031) | ROV-PO-0056 | — | — | ROV-V-0020 | — | ROV-E-0105 | — | ROV-O-0112 | ROV-C0035, ROV-C0047 | ROV-Q-0004 |
 | Mirabeau (ROV-P0032) | — | — | — | — | — | — | — | — | — | — |
 | The Duke de Guéméné (ROV-P0033) | — | — | — | — | — | ROV-E-0075 | ROV-E-0076 | — | — | — |
 | Pierre’s mother (ROV-P0034) | — | — | — | — | — | — | — | — | — | — |
-| Archbishop Rohan (ROV-P0035) | ROV-PO-0033 | — | ROV-K-0046, ROV-K-0047 | — | — | ROV-E-0086, ROV-E-0093 | ROV-E-0085, ROV-E-0092 | ROV-O-0110 | — | — |
+| Archbishop Rohan (ROV-P0035) | ROV-PO-0057 | — | ROV-K-0047, ROV-K-0089 | — | — | ROV-E-0134, ROV-E-0144 | ROV-E-0133, ROV-E-0143 | ROV-O-0110 | — | — |
 | Bertin (ROV-P0036) | ROV-PO-0026 | — | — | — | — | ROV-E-0068 | — | — | — | ROV-Q-0001 |
 | The Count of Artois (ROV-P0037) | — | — | — | — | — | — | — | — | — | — |
 | The Count of Provence (ROV-P0038) | — | — | — | — | — | — | — | — | — | — |
 | Princess Elisabeth (ROV-P0039) | — | — | — | — | — | — | — | — | — | — |
 | The attendant of the candle (i0039–i0040) (ROV-P0040) | — | — | — | — | — | — | — | — | — | — |
 | The young chief lady-in-waiting (ROV-P0041) | — | — | — | — | — | — | — | — | — | — |
-| The Countess de Polignac (ROV-P0042) | ROV-PO-0030 | ROV-S-0061 | ROV-K-0037, ROV-K-0038 | ROV-V-0019 | ROV-PR-0022 | ROV-E-0072, ROV-E-0099, ROV-E-0104 | ROV-E-0073, ROV-E-0074, ROV-E-0098 | ROV-O-0107, ROV-O-0108, ROV-O-0109 | ROV-C0051 | ROV-Q-0001, ROV-Q-0002, ROV-Q-0024 |
+| The Countess de Polignac (ROV-P0042) | ROV-PO-0050 | ROV-S-0107 | ROV-K-0038, ROV-K-0061, ROV-K-0071, ROV-K-0083, ROV-K-0084, ROV-K-0085 | ROV-V-0019 | ROV-PR-0027 | ROV-E-0118, ROV-E-0120, ROV-E-0122, ROV-E-0124 | ROV-E-0119, ROV-E-0121, ROV-E-0123, ROV-E-0125 | ROV-O-0107, ROV-O-0108, ROV-O-0109, ROV-O-0131, ROV-O-0132, ROV-O-0133, ROV-O-0151 | ROV-C0051, ROV-C0052, ROV-C0053, ROV-C0055, ROV-C0064, ROV-C0066 | ROV-Q-0001, ROV-Q-0002, ROV-Q-0024 |
 | Count de Polignac (ROV-P0043) | ROV-PO-0029 | — | — | — | — | — | — | — | — | — |
-| Charlotte (ROV-P0044) | — | — | — | — | — | — | ROV-E-0104 | — | — | ROV-Q-0024 |
+| Charlotte (ROV-P0044) | ROV-PO-0049 | ROV-S-0105 | ROV-K-0072, ROV-K-0077 | ROV-V-0027 | — | ROV-E-0125, ROV-E-0126, ROV-E-0127 | ROV-E-0124, ROV-E-0128 | ROV-O-0134 | ROV-C0056, ROV-C0061 | ROV-Q-0002, ROV-Q-0004, ROV-Q-0024, ROV-Q-0029 |
 | The innkeeper at Arras (ROV-P0045) | — | — | — | — | — | ROV-E-0106 | — | — | — | — |
 | Necker (ROV-P0046) | ROV-PO-0042 | — | — | — | — | — | — | — | — | — |
-| Martine Gabrielle (ROV-P0047) | — | — | — | — | — | — | — | — | — | ROV-Q-0019 |
-| Bernard Châtelet (ROV-P0048) | — | — | — | — | — | ROV-E-0100 | — | ROV-O-0111 | — | — |
+| Martine Gabrielle (ROV-P0047) | — | — | — | — | — | — | — | — | ROV-C0052 | — |
+| Bernard Châtelet (ROV-P0048) | — | — | — | — | — | ROV-E-0100 | — | ROV-O-0111 | — | ROV-Q-0033 |
 | Vigée-Lebrun (ROV-P0049) | — | — | — | — | — | — | ROV-E-0103 | — | ROV-C0040 | — |
 | The Countess de Polignac’s younger brother (ROV-P0050) | ROV-PO-0031 | — | — | — | — | — | — | — | — | — |
 | The neighbour in the cap (i0141) (ROV-P0051) | — | — | — | — | — | — | — | — | — | — |
 | Madame Elisabeth of the ball (ROV-P0052) | — | — | — | — | — | — | — | — | — | — |
 | The Minister of Finance (i0176–i0177) (ROV-P0053) | — | — | — | — | — | — | — | — | — | — |
+| The Duke de Guiche (ROV-P0054) | — | — | — | — | — | — | — | — | — | — |
+| Charlotte’s uncle (ROV-P0055) | — | — | — | — | — | — | — | — | — | — |
+| Mademoiselle Riegel (ROV-P0056) | — | — | — | — | — | — | — | — | — | — |
+| The masked attackers of the coach (ROV-P0057) | — | — | — | ROV-V-0026 | — | — | — | — | — | — |
+| Oliva (ROV-P0058) | — | — | — | — | ROV-PR-0029 | — | — | — | — | — |
+| La Fayette (ROV-P0059) | — | — | — | — | — | — | — | — | — | — |
+| Marie Thérèse (ROV-P0060) | — | — | — | — | — | — | ROV-E-0146 | — | — | — |
+| Boehmer (ROV-P0061) | — | — | — | — | — | — | — | — | ROV-C0070 | ROV-Q-0032 |
+| Joseph (ROV-P0062) | — | — | — | — | — | — | — | — | — | — |
+| Louis Joseph Xavier (ROV-P0063) | — | — | — | — | — | — | — | — | — | — |
+| Amelia (ROV-P0064) | — | — | — | — | — | — | — | — | — | — |
+| Leopold (ROV-P0065) | — | — | — | — | — | — | — | — | — | — |
+| Maria Christina (ROV-P0066) | — | — | — | — | — | — | — | — | — | — |
+| Maria Carolina (ROV-P0067) | — | — | — | — | — | — | — | — | — | — |
 
 ## Partitions
 
@@ -121,6 +135,7 @@ The records stand in one file per volume. A row stays in the file of the volume 
 |---|---|---|
 | [V01](ledgers/ROV_PERSON_RELATIONSHIP_LEDGER_V01.md) | 190 | identity 29 (ROV-P0001 to ROV-P0029); position 17 (ROV-PO-0001 to ROV-PO-0017); state 23 (ROV-S-0001 to ROV-S-0023); knowledge 16 (ROV-K-0001 to ROV-K-0016); whereabouts and vital status 6 (ROV-V-0001 to ROV-V-0006); presentation 10 (ROV-PR-0001 to ROV-PR-0010); directed relationship 41 (ROV-E-0001 to ROV-E-0041); address 9 (ROV-AD-0001 to ROV-AD-0009); ordinary and expression sample 39 (ROV-O-0001 to ROV-O-0039) |
 | [V02](ledgers/ROV_PERSON_RELATIONSHIP_LEDGER_V02.md) | 321 | identity 24 (ROV-P0030 to ROV-P0053); position 26 (ROV-PO-0018 to ROV-PO-0043); state 39 (ROV-S-0024 to ROV-S-0062); knowledge 41 (ROV-K-0017 to ROV-K-0057); whereabouts and vital status 16 (ROV-V-0007 to ROV-V-0022); presentation 14 (ROV-PR-0011 to ROV-PR-0024); directed relationship 68 (ROV-E-0042 to ROV-E-0109); address 18 (ROV-AD-0010 to ROV-AD-0027); ordinary and expression sample 75 (ROV-O-0040 to ROV-O-0114) |
+| [V03](ledgers/ROV_PERSON_RELATIONSHIP_LEDGER_V03.md) | 214 | identity 14 (ROV-P0054 to ROV-P0067); position 14 (ROV-PO-0044 to ROV-PO-0057); state 48 (ROV-S-0063 to ROV-S-0110); knowledge 37 (ROV-K-0058 to ROV-K-0094); whereabouts and vital status 11 (ROV-V-0023 to ROV-V-0033); presentation 6 (ROV-PR-0025 to ROV-PR-0030); directed relationship 37 (ROV-E-0110 to ROV-E-0146); address 7 (ROV-AD-0028 to ROV-AD-0034); ordinary and expression sample 40 (ROV-O-0115 to ROV-O-0154) |
 
 ## Updates, corrections and coverage
 
@@ -152,6 +167,7 @@ Coverage controls change only with `event_id | date | old/new | unit_scope | evi
 | ROV-PC-020 | ROV-E-0024, ROV-E-0029 | 2026-12-28 | Purpose of the embrace now INFERENCE, MODERATE, with a first impulse as the rival; the crowd's hope now given to one voice | Supplementary review, V01 (B3 to B5); i0177, i0181–i0183 | ROV-C0022 |
 | ROV-PC-021 | ROV-P0026 | 2026-12-28 | “Crying on a step”; now “rubbing his eyes”, as the reading has it. The page note has a step, the reviewer a bench; the seat is not settled | Closing confirmation, V01 (8); page note i0171 | None |
 | ROV-PC-022 | ROV-P0001, ROV-P0002, ROV-P0003, ROV-P0004, ROV-P0006, ROV-P0007, ROV-P0009, ROV-P0010, ROV-P0012, ROV-P0016, ROV-P0017, ROV-P0018, ROV-P0019, ROV-P0020, ROV-P0025, ROV-P0029 | 2026-12-28 | Continued with V02: ROV-P0001 Ages shown, Titles, epithets, disclosure; ROV-P0002 Ages shown, Titles, epithets, disclosure; ROV-P0003 Ages shown, Titles, epithets, disclosure; ROV-P0004 Source name, Titles, epithets, disclosure; ROV-P0006 Ages shown, Titles, epithets, disclosure, Preferred name “Louis, the Dauphin”, now “Louis (the Dauphin; King from V02/i0048)”; ROV-P0007 Titles, epithets, disclosure; ROV-P0009 Titles, epithets, disclosure; ROV-P0010 Titles, epithets, disclosure; ROV-P0012 Titles, epithets, disclosure; ROV-P0016 Titles, epithets, disclosure; ROV-P0017 Titles, epithets, disclosure; ROV-P0018 Titles, epithets, disclosure; ROV-P0019 Titles, epithets, disclosure; ROV-P0020 Titles, epithets, disclosure; ROV-P0025 Identity uncertainty; ROV-P0029 Identity uncertainty | ROV-P0001: i0011; i0051; i0049–i0051; i0072; i0116; i0124; i0151; ROV-P0002: i0069; i0068; i0104; i0106; i0127; i0161; ROV-P0003: i0011; i0007; ROV-P0004: i0004, introduction of the characters; i0004; ROV-P0006: i0046; i0051; i0048; ROV-P0007: i0046; ROV-P0009: i0106; i0117; i0127; ROV-P0010: i0156–i0157; i0162–i0163; ROV-P0012: i0135; ROV-P0016: ROV-A-0035; ROV-PO-0039; ROV-PO-0041; ROV-P0017: i0089; i0132; ROV-PO-0035; ROV-P0018: i0145–i0147; ROV-P0019: i0084; i0088; ROV-P0020: i0132; i0161; ROV-PO-0034; ROV-PO-0036; ROV-P0025: i0111–i0112; ROV-P0029: i0007; ROV-RV-0008 | ROV-C0024 |
+| ROV-PC-023 | ROV-P0001, ROV-P0002, ROV-P0003, ROV-P0005, ROV-P0016, ROV-P0017, ROV-P0018, ROV-P0020, ROV-P0028, ROV-P0031, ROV-P0035, ROV-P0039, ROV-P0042, ROV-P0044, ROV-P0046, ROV-P0047, ROV-P0048, ROV-P0052 | 2026-12-28 | Continued with V03: ROV-P0001 Ages shown, Titles, epithets, disclosure; ROV-P0002 Titles, epithets, disclosure; ROV-P0003 Titles, epithets, disclosure; ROV-P0005 Ages shown, Titles, epithets, disclosure; ROV-P0016 Titles, epithets, disclosure, Identity uncertainty; ROV-P0017 Titles, epithets, disclosure, Identity uncertainty; ROV-P0018 Source name, Latin form, Name status “UNRESOLVED”, now “VERIFIED as to the surname (V03/i0087 p1); no given name”, Titles, epithets, disclosure, Identity uncertainty; ROV-P0020 Titles, epithets, disclosure; ROV-P0028 Source name, Latin form, Name status “UNRESOLVED”, now “VERIFIED as to the title (V03/i0153 p2); no given name”, Titles, epithets, disclosure, Identity uncertainty; ROV-P0031 Titles, epithets, disclosure; ROV-P0035 Titles, epithets, disclosure; ROV-P0039 Identity uncertainty; ROV-P0042 Titles, epithets, disclosure; ROV-P0044 Ages shown, Titles, epithets, disclosure; ROV-P0046 Titles, epithets, disclosure; ROV-P0047 Identity uncertainty; ROV-P0048 Titles, epithets, disclosure; ROV-P0052 Presence, Handle before naming, Identity uncertainty | ROV-P0001: i0027; i0135; i0137; i0172; i0188; ROV-P0002: i0131; i0176; i0200–i0203; ROV-P0003: i0024; i0162; i0166–i0167; ROV-P0005: i0185; ROV-P0016: i0006; i0083–i0087; i0128–i0129; i0151–i0154; i0153–i0154; ROV-P0017: i0153; i0190; i0153; ROV-P0018: i0086–i0087; i0090; i0087; i0086–i0090; ROV-P0020: i0010; ROV-P0028: i0153; i0153–i0154; ROV-P0031: i0203; ROV-P0035: i0160; i0193; ROV-P0039: i0006; ROV-P0042: i0050; i0083–i0087; ROV-P0044: i0067; i0072; i0008; i0067; i0093; i0123–i0126; i0138; ROV-P0046: i0025; ROV-P0047: i0083–i0087; ROV-P0048: i0203; i0205; ROV-P0052: i0006; i0006; i0009 | ROV-C0052, ROV-C0064 |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -160,3 +176,4 @@ Coverage controls change only with `event_id | date | old/new | unit_scope | evi
 | ROV-PH-003 | 2026-12-28 | Architecture review repairs | Halves of V01 joined; position, whereabouts, identity and sample schemas revised; 33 rows added; current index built; rows aligned with the supplementary review. Corrections ROV-PC-001 to ROV-PC-021 |
 | ROV-PH-004 | 2026-12-28 | V02 records | Records appended through volumes 01–02; totals in the control table |
 | ROV-PH-005 | 2026-12-28 | Division by volume | Rows of volumes 01–02 moved unchanged into `ledgers/`, one file per volume; IDs, wording and horizons as before. Schemas, controls, corrections, history and current state stay here |
+| ROV-PH-006 | 2026-12-28 | V03 records | Records appended through volumes 01–03; totals in the control table |
