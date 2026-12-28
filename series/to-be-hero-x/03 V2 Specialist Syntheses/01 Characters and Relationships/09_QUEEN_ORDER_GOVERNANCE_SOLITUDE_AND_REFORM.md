@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 9
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E20 motion audit; targeted AV evidence through the QR review of TBHX-AV-E11-001 and TBHX-AV-E11-002, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E20 motion audit; targeted AV evidence through the QR review of TBHX-AV-E11-001 and TBHX-AV-E11-002, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30. Current Mandarin WEB amendments in E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH05
@@ -70,6 +70,8 @@ governing_artifacts:
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
 - V1_TO_V2_REVISION_LEDGER.md
 primary_episode_artifacts:
@@ -86,11 +88,13 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-27
-revision: AV-2026-12-27F
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 ---
 
 # Queen: Order, Governance, Solitude, and Reform
+
+> **Current reading · AV-2026-12-28I.** Use [E24 Z87–89 and Z102–103](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with QR1, QR7, RL2, G14 and J15. Qīng touches fingers with the girl who becomes Queen. Luo Li watches Queen address an audience.
 
 ## 0. Authority, scope, and reading rule
 
@@ -107,7 +111,7 @@ The source spine is deliberately broad but controlled:
 - **E12** governs Queen’s isolation, Qīng’s non-instrumental intervention, Bowa’s assault, `不破不立`, self-directed rule use, the missed tournament, hospital support, and Queen’s explicit account of childhood self-reliance.
 - **E13** governs Queen’s later role as symbolic precedent for Luo Li while preserving the distinction between influence and ownership of another person’s achievement.
 - **E19** governs Queen’s continued vulnerability, active choice to seek companionship, and the distinction between strategic placement and personal agency.
-- **E20 plus its motion audit** governs the mature emergency form of her rule-authority: bounded containment preceding Lucky Cyan’s restorative intervention.
+- **E20** tests local emergency rule when Qīng needs time and room to search and protect. See [R22–23](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) with the motion audit.
 - **E24** governs the current Season-1 endpoint, where Queen remains part of the common tournament field rather than standing above it.
 
 This document does not replace the source, frozen episode readings, motion audits, topical ledgers, or claim register. It organizes their current conclusions into a continuous argument. Where the evidence distinguishes fact, inference, and interpretation, this synthesis preserves those boundaries.
@@ -606,6 +610,8 @@ E12 eventually makes Queen’s childhood lesson explicit:
 
 Queen says she had no friends before Little Johnny and Qīng.
 
+One reason to take the word *friends* seriously is the sight of her as a child with Qīng (Z87). The young Liu Yuwei points. Qīng, held by Liu Zhen, reaches back. Touch W1186–1186.833. The furnishings and clothes match the Liu home in E08 W913–937. Very good evidence for meeting as children. Nothing about adoption, sustained friendship or later memory of the meeting follows. The two can have shared a room without either having someone she could count on.
+
 This explains the continuity among her personal and political commitments:
 
 - dependence is unsafe;
@@ -907,6 +913,8 @@ Queen wants to return to assignments and public visibility. Ken relays a summons
 
 It matters which side of the door Queen is on when that outing becomes a proposal. She enters an office where Micky and Liu Zhen have been discussing an experiment. Micky, whom she calls `米基叔叔` (“Uncle Micky”), has just credited her father with progress in its first stage. Liu Zhen has credited the staff. His earlier involvement looks much more extensive in the superimposition of his face and the mask (E16 W428–489, E18 W977–1011, [G14](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J15–16](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md)). Nothing here says his daughter heard them.
 
+A second change from spectacles to faceplate comes directly after the little girls touch. This one supplies the green head of a staff inside its gold rings (Z88 W1187.792–1189.292, compare E14 W1356.625). In retrospect Liu is very likely the man who answers Shindig. A shared costume remains possible. Neither cut gives Queen the audience's view. The cloak clears to reveal his daughter at the lectern.
+
 The arrangement can be read as:
 
 - reasonable medical and psychological recovery;
@@ -935,6 +943,8 @@ But agency inside a designed field is not the same as full control over the fiel
 ## 27. E13: symbolic precedent without possession
 
 A child watches. E13 W170–194 cuts Queen’s account of how to give people direction down to a problem and the promise of better order. Compare E11 W315–350. The breathless leap from spectator to future hero happens **twice**. Her mother wants a second take (W194.500 and W214.542). There is good reason to think that second declaration is what we hear again at W239 as the sixteen-year-old is trying to get away ([RL2](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)).
+
+Z89 resolves the identity of the earlier spectator with high confidence. The shirt, toys, clock and room in E11 W336.125 return in E13 W175–177 and E24 W1191.125. Luo Li watches an address. The next child seen beside Qīng is **Luo**. He will have to decide whether to listen to someone who is right there with him.
 
 `S01E13 | WEB 00:02:50.750–00:04:07 | programme +00:02:18.500–00:03:34.750 | P2-CR-CH07 | Mandarin sound at 1× and sampled pictures`
 
@@ -972,7 +982,7 @@ E19 begins Queen’s later movement with a strategically arranged vacation near 
 
 The episode resists that reduction.
 
-Queen acknowledges that her body has nearly recovered while the emotional wound of missing X twice remains. She calls Lucky Cyan. She invites Qīng to join her. Qīng suggests the Johnnies. Queen knows Little Johnny is on a secret mission.
+Queen reports that her body has largely recovered. The voice that worries about the blow of twice missing the chance to become X belongs to **Qīng**. Even the hushed ending heard over a picture of Queen belongs with that concern. Queen's reply begins with `所以` (“so”). This is why she is going on holiday. She hesitates over the invitation, Qīng accepts and suggests asking Little Johnny too. Queen has heard about a secret mission (W146–181, R2).
 
 The scene preserves two truths:
 
@@ -983,7 +993,7 @@ This is a recurring *TBHX* model of agency:
 
 > **designed conditions matter without making the person inside them unreal.**
 
-For Queen specifically, the scene is evidence that she no longer treats recovery as a solitary project. She names emotional injury and actively seeks relation.
+Queen lets her friend's interpretation stand and asks her to come along. The invitation says more for Queen's willingness to share recovery than an isolated admission of injury would.
 
 That does not prove the childhood lesson has disappeared. It proves it is no longer the only available voice.
 
@@ -995,17 +1005,11 @@ The E20 climax gives Queen’s rule power its most ethically defensible form.
 
 Uncontrolled combat, transformed Big Johnny, Original Nice, E-Soul’s violence, and broader sabotage have created a field in which grief, protection, rage, and institutional violence are escalating beyond individual control.
 
-Queen enters and establishes a persistent golden rule-space through rings, floor geometry, floating panels, and a luminous boundary. The motion audit confirms that this is not a generic blast. It reorganizes the battlefield.
+The apparent hold starts before the gold reaches the fighters. Yang can change stride. A hand, a handle, a beam by the foot. Rings, floating stones and luminous columns. Gold travels across the field, reaching the giant after Luo Li and Nice. There is no common frame in which the world can safely be said to stop (E20 W1071–1097, R22).
 
-The sequence is:
+Listen to the steps. Queen has time to walk between unfinished attacks. She walks into danger. The jaws open again. The hat goes flying even before contact with the muzzle can be established. Her voice is quiet against the song. First she identifies herself, then she calls Big Johnny by name (W1152–1154). There is room for his pupils to change and for him to come the last little way to her hand.
 
-1. uncontrolled crisis;
-2. Queen establishes bounded spatial control;
-3. the crisis becomes more legible and containable;
-4. Lucky Cyan enters with restorative/protective effects;
-5. downed bodies become recoverable persons rather than collateral objects.
-
-The domain does not erase all agency. Characters continue moving, resisting, and acting. It constrains and orders rather than simply freezing time or nullifying every power.
+Recognition can do something force alone has not finished doing. The interval between them matters. Her rule can make time to recognize him. It does not make his response redundant. A sustained effect of the field remains possible alongside that response.
 
 This is the strongest practical revision of Queen’s politics.
 
@@ -1016,7 +1020,7 @@ Her order is:
 - embodied rather than abstract;
 - directed toward preventing immediate harm;
 - open to another actor’s different form of power;
-- incomplete without restoration and care.
+- incomplete without the work others do inside the boundary.
 
 Queen does not remake the world according to one rule.
 
@@ -1026,16 +1030,11 @@ She creates a boundary in which the world can survive long enough for relation t
 
 ## 30. Queen and Lucky Cyan: containment and care
 
-The E20 motion audit establishes that containment precedes restorative intervention.
+A hand stays on Big Johnny while Queen entrusts Little Johnny to Qīng. Qīng's search locates him. Queen helps open the rubble. Qīng marks out shelter. The gold withdraws and the unfinished actions of Luo Li, Nice and Yang become visible again. A mass splits over Qīng and the two fallen men (W1170–1225, R23).
 
-Queen’s gold and Cyan’s green are not simple moral color codes. They are local visual systems organizing different tasks:
+The common description of order followed by care misses the extent to which they overlap. Queen is already caring for a dangerous being. Qīng raises her thumb while the field is still active. It looks like a signal of readiness. Whether Queen needs it in order to withdraw the field remains open. Her ring keeps a place open for the injured when movement resumes. Little Johnny remains in considerable pain. Recovery is a much longer project.
 
-- **Queen:** boundary, legibility, spatial order, interruption of escalation;
-- **Lucky Cyan:** restoration, protection, relational return, care for survivors.
-
-The successful response depends on both.
-
-> **Containment makes care possible; care gives containment a humane purpose.**
+> **The practical test of an order is what another person can do in the time it holds.**
 
 This is not a formula that every crisis requires these exact two heroes. It is a mature image of plural governance.
 
@@ -1188,7 +1187,7 @@ What the source securely establishes:
 - Big Johnny evokes noncompetitive affection;
 - Qīng’s song changes Queen without claiming authorship;
 - Qīng and the Johnnies remain physically and emotionally present after injury;
-- Queen later invites Qīng into travel and acknowledges emotional wounds;
+- Qīng names the risk of disappointment and Queen invites her to come along,
 - Queen and Qīng cooperate in a high-stakes crisis;
 - Queen entrusts Little Johnny’s immediate care to Qīng.
 
@@ -1291,11 +1290,11 @@ Gold geometry first constrains others, then becomes part of Queen’s self-stren
 
 ### 37.9 Gold and green in E20
 
-The successful emergency response is formally plural: boundary and restoration remain distinguishable and cooperative.
+The boundary retreats after the raised thumb inside the ring. Timing distinguishes the jobs much better than colour could do by itself.
 
 ### 37.10 Tournament convergence
 
-E24 places Queen back inside the common ranked field. She remains a participant in public order, not its transcendent author.
+At W1306.708 a heel touches down. One frame later a ring of light. Queen's approach gets two such accents. Then Micky smiles, glass in hand. The crowd's cheers carry over the cut. The scene gives him a place in her entrance while leaving open where he is and what he sees. A sweep of her hand. Gold blocks rising, a dome of fine lines. Control can appear quite effortless when nobody is contesting it. No rule spoken, no opponent or test of passage. Nine outer positions and a centre put Queen back inside a common order (Z102–103, Z109, Z116).
 
 ---
 
@@ -1326,7 +1325,7 @@ Queen’s authorship mirror. Her demand for recognition of labor is valid; her p
 
 ### 39.3 Qīng / Lucky Cyan
 
-The relation through which Queen learns that influence can disclose an internal possibility rather than replace the self. Later cooperation gives Queen’s order a restorative partner and gives Qīng’s care a bounded field.
+The relation through which Queen learns that influence can disclose an internal possibility rather than replace the self. Later cooperation allows Qīng to organize a search while Queen is still exposed to the giant.
 
 ### 39.4 Little Johnny
 
@@ -1417,7 +1416,7 @@ Rejected. She continues seeking frontline work, remains in the tournament field,
 | `SP09-09` | `不破不立` and self-directed rules revise Queen toward self-binding, corrigible authority. | `F-DLG/F-MECH/INT` | High | `P2-CR-P12` |
 | `SP09-10` | Injuries in the fight cost Queen her chance to compete for X at the nineteenth tournament. Leave a voluntary choice between distinct courses of action open. | `F-DLG/F-INST/INT` | High on absence, moderate on the ethical test | character/institutions, QR8–11 |
 | `SP09-11` | E13 establishes symbolic precedent without causal ownership of Luo Li’s achievement. | `F-DLG/F-VIS/INT` | High | public/personhood |
-| `SP09-12` | E20 gives Queen’s most legitimate rule form: bounded emergency containment open to restorative cooperation. | `F-MOTION/F-VIS/INT` | High | form/institutions |
+| `SP09-12` | Queen's strongest emergency rule makes room for a second person's work while exposing her to danger. | `F-MOTION/F-VIS/INT` | High on sequence | R22–23 |
 | `SP09-13` | Queen/Cyan’s E20 cooperation models distributed functions rather than one sovereign solution. | `F-MOTION/INT` | Medium-High | `R16`, form ledger |
 | `SP09-14` | Queen remains politically unfinished; Season 1 does not establish consent, appeal, external review, or durable constraints on her authority. | `UNR/INT` | High source-control confidence | protected question |
 
@@ -1464,14 +1463,14 @@ Rejected. She continues seeking frontline work, remains in the tournament field,
 
 ### E19 — strategic placement and chosen relation
 
-- Queen/Lucky Cyan vacation call and emotional-recovery distinction: CN 9–28;
-- route through `TBHX_V2_E19_DEEP_READING.md`, section 4.
+- E19 W146–181. For the call, two missed chances and the invitation use R2.
+- Preserve `TBHX_V2_E19_DEEP_READING.md` §4 as the earlier reading.
 
 ### E20 — mature emergency rule
 
 - Queen/Cyan intervention clip: source `00:17:34.654–00:20:44.489`;
 - canonical motion authority: `TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md`;
-- motion-secure order: uncontrolled crisis → golden bounded rule-space → Lucky Cyan restorative/protective intervention.
+- use R22–23 for the staggered onset, address, search, signal, withdrawal and protection. Healing and literal time control remain open.
 
 ### E24 — current endpoint
 
@@ -1518,7 +1517,7 @@ Bowa reveals that rule encounters embodied labor, unequal opportunity, grievance
 
 Recovery does not restore the old Queen.
 
-Little Johnny leaves food outside a closed door. Qīng’s song reaches Queen without claiming her. Liu Zhen gives her concealed knowledge. Queen tells Qīng where to look for cabin audio without taking over Qīng’s act. Bowa argues that all rules have loopholes. Queen accepts `不破不立` and turns rules inward. She stops Bowa. Injuries in the fight keep her from competing for X. The hospital scene distinguishes authorship from carrying everything alone. E13 shows that Queen can inspire another girl without owning her future. E20 finally gives rule-authority a mature practical form: not world-remaking sovereignty, but a bounded golden space that interrupts catastrophic escalation and remains open to Lucky Cyan’s restorative green.
+Little Johnny leaves food outside a closed door. Qīng’s song reaches Queen without claiming her. Liu Zhen gives her concealed knowledge. Queen tells Qīng where to look for cabin audio without taking over Qīng’s act. Bowa argues that all rules have loopholes. Queen accepts `不破不立` (“without breaking, no establishing”) and turns rules inward. She stops Bowa. Injuries in the fight keep her from competing for X. The hospital scene distinguishes authorship from carrying everything alone. E13 shows that Queen can inspire another girl without owning her future. In E20 the space her rule creates lasts long enough for her to be at risk, for Big Johnny to respond to an address and for Qīng to find and shelter other people.
 
 The image suggests the best constitutional metaphor available for Queen at the end of Season 1:
 

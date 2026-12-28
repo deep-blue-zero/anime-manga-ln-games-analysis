@@ -29,6 +29,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - `v13-v18`: LIGHT_NOVEL VOLUME 13–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Akihiro Ruka: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Akihiro Ruka: ordinary life rows GL-127](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Akihiro Ruka: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Akihiro Ruka: rows in the cumulative ledger through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Akihiro Ruka: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_RUKA_CHARACTER_MONOGRAPH.md)
@@ -55,7 +56,9 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Analytical coverage:
   - `v01-v18`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
+  - [`ledger-agreements` — Asamura Taichi: agreement and boundary rows GA-038, GA-044](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#agreements-and-boundaries)
   - [`ledger-directed-ties` — Asamura Taichi: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Asamura Taichi: ordinary life rows GL-002, GL-019, GL-037, GL-048, GL-105, GL-136](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Asamura Taichi: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Asamura Taichi: voice rows GV-030, GV-076 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`model` — Asamura Taichi: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_TAICHI.md)
@@ -71,99 +74,6 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`v06-reading-person` — Asamura Taichi: V06 deep reading, person section (§6 Taichi Asamura)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#taichi-asamura-he-watches-and-leaves-things-without-a-word)
   - [`v08-reading-person` — Asamura Taichi: V08 deep reading, person section (§6 Taichi Asamura)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#taichi-asamura-the-one-who-acts-and-worries-in-secret)
   - [`voice-study` — Asamura Taichi: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
-
-<a id="asamura-yuta"></a>
-
-### Asamura Yuta
-
-- Entity ID: `days-with-my-stepsister:asamura-yuta`
-- Entity aliases:
-  - Yuuta Asamura (en, SPELLING) — Spelling in the description text of Yen Press's English light-novel Volume 1 listing (https://yenpress.com/titles/9781975372033-days-with-my-stepsister-vol-1-light-novel), read 2026-12-26 through a web-search excerpt; the page itself was not fetched.
-  - 浅村悠太 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it (row GP-001).
-  - Asamura Yuta (ja-latn, TRANSLITERATION) — Japanese name order, spelled as the project's deep readings spell it.
-
-#### Subject: Days with My Stepsister original Japanese light novels
-
-- Analysis subject ID: `days-with-my-stepsister:asamura-yuta@original-light-novels`
-- Series: `days-with-my-stepsister`
-- Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
-- Subject aliases:
-  - _None._
-- Analytical coverage:
-  - `v01-v18-publications`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-  - `v01-v18-readings-and-ledger`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-- Reviewed current evidence:
-  - [`ledger-agreements` — Yuta: agreements and boundaries rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#agreements-and-boundaries)
-  - [`ledger-directed-ties` — Yuta: directed ties through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
-  - [`ledger-ordinary-life` — Yuta: ordinary life rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
-  - [`ledger-people` — Yuta: cumulative person row GP-001 through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
-  - [`ledger-voice` — Yuta: Japanese voice rows through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
-  - [`model` — Yuta: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_YUTA.md)
-  - [`monograph` — Yuta: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_YUTA_CHARACTER_MONOGRAPH.md)
-  - [`narration-study` — Yuta: narration, focalization and unequal knowledge study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NARRATION_FOCALIZATION_AND_EPISTEMIC_ASYMMETRY.md)
-  - [`negotiation-study` — Asamura Yuta: negotiation, family intimacy and care study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md)
-  - [`ordinary-life-study` — Yuta: ordinary life, material conditions and institutions study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS.md)
-  - [`rel-household` — Asamura Yuta: the household relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_HOUSEHOLD.md)
-  - [`rel-other-ties` — Yuta: other attachments and boundaries study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md)
-  - [`rel-yuta-saki` — Yuta: the Yuta and Saki relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_YUTA_SAKI.md)
-  - [`series-synthesis` — Asamura Yuta: series synthesis](../../series/days-with-my-stepsister/synthesis/GIMAI_SERIES_SYNTHESIS.md)
-  - [`v01-reading-language` — Yuta: V01 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v01-reading-person` — Yuta: V01 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
-  - [`v01-reading-relations` — Yuta: V01 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v02-reading-language` — Yuta: V02 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v02-reading-person` — Yuta: V02 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
-  - [`v02-reading-relations` — Yuta: V02 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v03-reading-language` — Yuta: V03 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v03-reading-person` — Yuta: V03 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
-  - [`v03-reading-relations` — Yuta: V03 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v04-reading-language` — Yuta: V04 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v04-reading-person` — Yuta: V04 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
-  - [`v04-reading-relations` — Yuta: V04 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v05-reading-language` — Yuta: V05 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v05-reading-person` — Yuta: V05 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
-  - [`v05-reading-relations` — Yuta: V05 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v06-reading-language` — Yuta: V06 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
-  - [`v06-reading-person` — Yuta: V06 deep reading, person section (§6 Yuta Asamura: better at seeing the other person's side, still slow to see how he is seen)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#yuta-asamura-better-at-seeing-the-other-persons-side-still-slow-to-see-how-he-is-seen)
-  - [`v06-reading-relations` — Yuta: V06 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
-  - [`v07-reading-language` — Yuta: V07 deep reading, Japanese wording (§9 Japanese wording: how a wish is worded)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#9-japanese-wording-how-a-wish-is-worded)
-  - [`v07-reading-person` — Yuta: V07 deep reading, person section (§6 Yuta Asamura: he mends a message, and loses sight of a silence)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#yuta-asamura-he-mends-a-message-and-loses-sight-of-a-silence)
-  - [`v07-reading-relations` — Yuta: V07 deep reading, directed relationships and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
-  - [`v08-reading-language` — Yuta: V08 deep reading, Japanese wording (§9 Japanese wording: "natural," "adjusting," and the names)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#9-japanese-wording-natural-adjusting-and-the-names)
-  - [`v08-reading-person` — Yuta: V08 deep reading, person section (§6 Yuta Asamura: he asks, and stops at the first answer)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#yuta-asamura-he-asks-and-stops-at-the-first-answer)
-  - [`v08-reading-relations` — Yuta: V08 deep reading, ties and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
-  - [`v09-reading-language` — Yuta: V09 deep reading, Japanese wording (§9 Japanese wording: two words for being on someone's side, two ways of naming)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#9-japanese-wording-two-words-for-being-on-someones-side-two-ways-of-naming)
-  - [`v09-reading-person` — Yuta: V09 deep reading, person section (§6 Yuta Asamura: he does more than his description of himself allows)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#yuta-asamura-he-does-more-than-his-description-of-himself-allows)
-  - [`v09-reading-relations` — Yuta: V09 deep reading, ties and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
-  - [`v10-reading-language` — Yuta: V10 deep reading, Japanese wording (§9 Japanese wording)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#9-japanese-wording)
-  - [`v10-reading-person` — Yuta: V10 deep reading, person section (§6 People, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#6-people)
-  - [`v10-reading-relations` — Yuta: V10 deep reading, ties and agreements (§7 Ties, by direction, and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#7-ties-by-direction-and-agreements)
-  - [`v11-reading-language` — Yuta: V11 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#9-japanese-expression)
-  - [`v11-reading-person` — Yuta: V11 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#6-the-people)
-  - [`v11-reading-relations` — Yuta: V11 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#7-ties-and-agreements)
-  - [`v12-reading-language` — Yuta: V12 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#9-japanese-expression)
-  - [`v12-reading-person` — Yuta: V12 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#6-the-people)
-  - [`v12-reading-relations` — Yuta: V12 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#7-ties-and-agreements)
-  - [`v13-reading-language` — Yuta: V13 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#9-japanese-expression)
-  - [`v13-reading-person` — Yuta: V13 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#6-the-people)
-  - [`v13-reading-relations` — Yuta: V13 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#7-ties-and-agreements)
-  - [`v14-reading-language` — Yuta: V14 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#9-japanese-expression)
-  - [`v14-reading-person` — Yuta: V14 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#6-the-people)
-  - [`v14-reading-relations` — Yuta: V14 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#7-ties-and-agreements)
-  - [`v15-reading-language` — Yuta: V15 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#9-japanese-expression)
-  - [`v15-reading-person` — Yuta: V15 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#6-the-people)
-  - [`v15-reading-relations` — Yuta: V15 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#7-ties-and-agreements)
-  - [`v16-reading-language` — Yuta: V16 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#9-japanese-expression)
-  - [`v16-reading-person` — Yuta: V16 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#6-the-people)
-  - [`v16-reading-relations` — Yuta: V16 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#7-ties-and-agreements)
-  - [`v17-reading-language` — Yuta: V17 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#9-japanese-expression)
-  - [`v17-reading-person` — Yuta: V17 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#6-the-people)
-  - [`v17-reading-relations` — Yuta: V17 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#7-ties-and-agreements)
-  - [`v18-reading-language` — Yuta: V18 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#9-japanese-expression)
-  - [`v18-reading-person` — Yuta: V18 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#6-the-people)
-  - [`v18-reading-relations` — Yuta: V18 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#7-ties-and-agreements)
-  - [`voice-study` — Yuta: Japanese voice and linguistic characterization study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md)
 
 <a id="ayase-akiko"></a>
 
@@ -186,7 +96,9 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Analytical coverage:
   - `v01-v18`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
+  - [`ledger-agreements` — Ayase Akiko: agreement and boundary rows GA-014, GA-017, GA-048, GA-055, GA-062, GA-063](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#agreements-and-boundaries)
   - [`ledger-directed-ties` — Ayase Akiko: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Ayase Akiko: ordinary life rows GL-001, GL-018, GL-038, GL-049, GL-081, GL-100, GL-103, GL-104, GL-117](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Ayase Akiko: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Ayase Akiko: rows in the cumulative ledger through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`model` — Ayase Akiko: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_AKIKO.md)
@@ -203,13 +115,321 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`v08-reading-person` — Ayase Akiko: V08 deep reading, person section (§6 Akiko Ayase)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#akiko-ayase-a-view-of-people-learned-at-night)
   - [`voice-study` — Ayase Akiko: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
+<a id="fujinami-kaho"></a>
+
+### Fujinami Kaho
+
+- Entity ID: `days-with-my-stepsister:fujinami-kaho`
+- Entity aliases:
+  - 藤波夏帆 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read ふじなみかほ (藤波夏帆, V04-007-P232; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Fujinami Kaho (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:fujinami-kaho@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v03-v14`: LIGHT_NOVEL VOLUME 3–14 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Fujinami Kaho: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Fujinami Kaho: ordinary life rows GL-024, GL-025, GL-026, GL-044, GL-055, GL-126](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
+  - [`ledger-people` — Fujinami Kaho: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Fujinami Kaho: voice rows GV-013, GV-014, GV-066 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`monograph` — Fujinami Kaho: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_FUJINAMI_CHARACTER_MONOGRAPH.md)
+  - [`rel-other-ties` — Other ties §5: Fujinami and Yuta](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md#5-fujinami-and-yuta-the-declared-excuse)
+  - [`v04-reading-person` — Fujinami Kaho: V04 deep reading, person section (§6 藤波夏帆)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E8%97%A4%E6%B3%A2%E5%A4%8F%E5%B8%86)
+  - [`voice-study` — Fujinami Kaho: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
+
+<a id="kaneko-mayu"></a>
+
+### Kaneko Mayu
+
+- Entity ID: `days-with-my-stepsister:kaneko-mayu`
+- Entity aliases:
+  - 金子麻友 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read かねこまゆ (金子麻友, V14-014-P97; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Kaneko Mayu (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:kaneko-mayu@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v14-v18`: LIGHT_NOVEL VOLUME 14–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Kaneko Mayu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Kaneko Mayu: ordinary life rows GL-129](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
+  - [`ledger-people` — Kaneko Mayu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Kaneko Mayu: voice rows GV-072 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`monograph` — Kaneko Mayu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MAYU_CHARACTER_MONOGRAPH.md)
+  - [`voice-study` — Kaneko Mayu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
+
+<a id="kikuchi-yuma"></a>
+
+### Kikuchi Yuma
+
+- Entity ID: `days-with-my-stepsister:kikuchi-yuma`
+- Entity aliases:
+  - 菊池優馬 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read きくちゆうま (菊池優馬, V14-013-P131; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Kikuchi Yuma (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:kikuchi-yuma@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v14-v18`: LIGHT_NOVEL VOLUME 14–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Kikuchi Yuma: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Kikuchi Yuma: ordinary life rows GL-123](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
+  - [`ledger-people` — Kikuchi Yuma: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Kikuchi Yuma: voice rows GV-067 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`monograph` — Kikuchi Yuma: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KIKUCHI_CHARACTER_MONOGRAPH.md)
+  - [`voice-study` — Kikuchi Yuma: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
+
+<a id="kozono-erina"></a>
+
+### Kozono Erina
+
+- Entity ID: `days-with-my-stepsister:kozono-erina`
+- Entity aliases:
+  - 小園絵里奈 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read こぞのえりな (小園絵里奈, V09-002-P177; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Kozono Erina (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:kozono-erina@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v09-v16`: LIGHT_NOVEL VOLUME 9–16 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Kozono Erina: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Kozono Erina: ordinary life rows GL-122](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
+  - [`ledger-people` — Kozono Erina: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Kozono Erina: voice rows GV-064, GV-065 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`monograph` — Kozono Erina: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KOZONO_CHARACTER_MONOGRAPH.md)
+  - [`rel-other-ties` — Other ties §7: Kozono and Yuta](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md#7-kozono-an-honest-dislike-and-a-wish-not-taken-up)
+  - [`v09-reading-person` — Kozono Erina: V09 deep reading, person section (§6 Erina Kozono)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#erina-kozono-quick-to-come-close-quick-to-withdraw)
+  - [`voice-study` — Kozono Erina: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
+
+<a id="kudo-eiha"></a>
+
+### Kudo Eiha
+
+- Entity ID: `days-with-my-stepsister:kudo-eiha`
+- Entity aliases:
+  - 工藤英葉 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read くどうえいは (工藤英葉, V04-011-P126; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Kudo Eiha (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:kudo-eiha@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `another-days-s14-s16`: LIGHT_NOVEL STORY_CHAPTER AD-S14, AD-S16; continuity `days-with-my-stepsister-japanese-light-novels`
+  - `v03-v08`: LIGHT_NOVEL VOLUME 3–8 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+  - `v10-v11`: LIGHT_NOVEL VOLUME 10–11 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+  - `v14-v16`: LIGHT_NOVEL VOLUME 14–16 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ad-s14-reading` — Kudo Eiha: reading of the side story (S14) in another days, including the first ethics lecture (AD-029)](../../series/days-with-my-stepsister/readings/GIMAI_AD_S14_SUPPLEMENTAL_READING.md)
+  - [`ad-s16-reading` — Kudo Eiha: reading of the side story (S16) in another days](../../series/days-with-my-stepsister/readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md)
+  - [`ledger-directed-ties` — Kudo Eiha: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Kudo Eiha: ordinary life rows GL-023, GL-132](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
+  - [`ledger-people` — Kudo Eiha: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Kudo Eiha: voice rows GV-010, GV-079 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`monograph` — Kudo Eiha: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KUDO_CHARACTER_MONOGRAPH.md)
+  - [`v04-reading-person` — Kudo Eiha: V04 deep reading, person section (§6 Eiha Kudo)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#eiha-kudo-honest-in-thought-careless-of-boundaries)
+  - [`v08-reading-person` — Kudo Eiha: V08 deep reading, person section (§6 Eiha Kudo)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#eiha-kudo-careful-about-knowledge-careless-about-persons)
+  - [`voice-study` — Kudo Eiha: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
+
+<a id="maru-tomokazu"></a>
+
+### Maru Tomokazu
+
+- Entity ID: `days-with-my-stepsister:maru-tomokazu`
+- Entity aliases:
+  - 丸友和 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read まるともかず (丸友和, V01-005-P23 and V12-001-P1; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Maru Tomokazu (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:maru-tomokazu@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01-v18`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Maru Tomokazu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Maru Tomokazu: ordinary life rows GL-004, GL-020, GL-041, GL-057, GL-134](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
+  - [`ledger-people` — Maru Tomokazu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Maru Tomokazu: voice rows GV-012, GV-020, GV-077 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`model` — Maru Tomokazu: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_MARU.md)
+  - [`monograph` — Maru Tomokazu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MARU_CHARACTER_MONOGRAPH.md)
+  - [`rel-maaya-maru` — Maaya and Maru: relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_MAAYA_MARU.md)
+  - [`v04-reading-person` — Maru Tomokazu: V04 deep reading, person section (§6 丸友和)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E4%B8%B8%E5%8F%8B%E5%92%8C)
+  - [`v07-reading-person` — Maru Tomokazu: V07 deep reading, person section (§6 Tomokazu Maru)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#tomokazu-maru-rules-wit-and-an-unnamed-client)
+  - [`v09-reading-person` — Maru Tomokazu: V09 deep reading, person section (§6 Tomokazu Maru)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#tomokazu-maru-a-wish-that-travels-by-a-long-road)
+  - [`voice-study` — Maru Tomokazu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
+
+<a id="melissa-wu"></a>
+
+### Melissa Wu
+
+- Entity ID: `days-with-my-stepsister:melissa-wu`
+- Entity aliases:
+  - Melissa Wu (en, TRANSLITERATION) — Project rendering of the name; the character states that Melissa is her English name (V07-010-P276–P279). No official localization is asserted.
+  - メリッサ・ウー (ja, ORIGINAL_SCRIPT) — Name as printed in katakana (project character ledger, row GP-022); her birth name 无美生 has the printed ruby ウー・メイシエン (V07-010-P276); its Latin spelling is recorded in the ledger as unverified.
+  - 无美生 (ja, ORIGINAL_SCRIPT) — Birth name, printed ruby ウー・メイシエン (V07-010-P276; ledger row GP-022). She prefers to be called Melissa (V07-010-P279).
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:melissa-wu@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v07-v07`: LIGHT_NOVEL VOLUME 7–7 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+  - `v11-v11`: LIGHT_NOVEL VOLUME 11–11 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Melissa Wu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Melissa Wu: ordinary life rows GL-128](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
+  - [`ledger-people` — Melissa Wu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Melissa Wu: voice rows GV-070 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`monograph` — Melissa Wu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MELISSA_CHARACTER_MONOGRAPH.md)
+  - [`v07-reading-person` — Melissa Wu: V07 deep reading, person section (§6 Melissa Wu)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#melissa-wu-frank-fair-and-not-simply-free)
+  - [`voice-study` — Melissa Wu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
+
+<a id="mizukami-kyoka"></a>
+
+### Mizukami Kyoka
+
+- Entity ID: `days-with-my-stepsister:mizukami-kyoka`
+- Entity aliases:
+  - 水上鏡花 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it; ruby みずかみきようか (V16-012-P156), her own introduction gives きょうか (V14-014-P35).
+  - Mizukami Kyoka (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:mizukami-kyoka@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v14-v18`: LIGHT_NOVEL VOLUME 14–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Mizukami Kyoka: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Mizukami Kyoka: ordinary life rows GL-130](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
+  - [`ledger-people` — Mizukami Kyoka: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Mizukami Kyoka: voice rows GV-073 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`monograph` — Mizukami Kyoka: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KYOKA_CHARACTER_MONOGRAPH.md)
+  - [`voice-study` — Mizukami Kyoka: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
+
+<a id="nakamura-hironobu"></a>
+
+### Nakamura Hironobu
+
+- Entity ID: `days-with-my-stepsister:nakamura-hironobu`
+- Entity aliases:
+  - 中村広宣 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read なかむらひろのぶ (中村広宣, V14-017-P95; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Nakamura Hironobu (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:nakamura-hironobu@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v14-v17`: LIGHT_NOVEL VOLUME 14–17 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Nakamura Hironobu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Nakamura Hironobu: ordinary life rows GL-124](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
+  - [`ledger-people` — Nakamura Hironobu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Nakamura Hironobu: voice rows GV-068 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`monograph` — Nakamura Hironobu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_NAKAMURA_CHARACTER_MONOGRAPH.md)
+  - [`voice-study` — Nakamura Hironobu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
+
+<a id="narasaka-maaya"></a>
+
+### Narasaka Maaya
+
+- Entity ID: `days-with-my-stepsister:narasaka-maaya`
+- Entity aliases:
+  - 奈良坂真綾 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read ならさかまあや (奈良坂真綾, V01-005-P170 and V12-001-P1; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Narasaka Maaya (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:narasaka-maaya@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01-v18`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Narasaka Maaya: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Narasaka Maaya: ordinary life rows GL-005, GL-021, GL-039, GL-040, GL-133](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
+  - [`ledger-people` — Narasaka Maaya: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Narasaka Maaya: voice rows GV-019, GV-029, GV-078 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`model` — Narasaka Maaya: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_MAAYA.md)
+  - [`monograph` — Narasaka Maaya: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MAAYA_CHARACTER_MONOGRAPH.md)
+  - [`rel-maaya-maru` — Maaya and Maru: relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_MAAYA_MARU.md)
+  - [`v01-reading-person` — Narasaka Maaya: V01 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
+  - [`v02-reading-person` — Narasaka Maaya: V02 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
+  - [`v03-reading-person` — Narasaka Maaya: V03 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
+  - [`v04-reading-person` — Narasaka Maaya: V04 deep reading, person section (§6 Maaya Narasaka)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#maaya-narasaka-asks-before-she-acts)
+  - [`v05-reading-person` — Narasaka Maaya: V05 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
+  - [`v07-reading-person` — Narasaka Maaya: V07 deep reading, person section (§6 Maaya Narasaka)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#maaya-narasaka-she-makes-room-for-others-and-does-not-ask-first)
+  - [`v09-reading-person` — Narasaka Maaya: V09 deep reading, person section (§6 Maaya Narasaka)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#maaya-narasaka-she-sees-to-everyone-and-for-once-asks-for-someone)
+  - [`voice-study` — Narasaka Maaya: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
+
 <a id="ayase-saki"></a>
 
-### Ayase Saki
+### Saki Ayase
 
 - Entity ID: `days-with-my-stepsister:ayase-saki`
 - Entity aliases:
-  - Saki Ayase (en, SPELLING) — Spelling in the description text of Yen Press's English light-novel Volume 1 listing (https://yenpress.com/titles/9781975372033-days-with-my-stepsister-vol-1-light-novel), read 2026-12-26 through a web-search excerpt; the page itself was not fetched.
+  - Saki Ayase (en, SPELLING) — Preferred name by owner decision of 2026-12-28. Official spelling in the description of Yen Press's English light-novel Volume 1 listing (https://yenpress.com/titles/9781975372033-days-with-my-stepsister-vol-1-light-novel). The owner directive reports the page retrieved and inspected on 2026-12-28; the curating session saw only a web-search excerpt (2026-12-26) and did not open the page.
   - 綾瀬沙季 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it (row GP-002).
   - Ayase Saki (ja-latn, TRANSLITERATION) — Japanese name order, spelled as the project's deep readings spell it.
 
@@ -296,304 +516,6 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`v18-reading-relations` — Saki: V18 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#7-ties-and-agreements)
   - [`voice-study` — Saki: Japanese voice and linguistic characterization study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md)
 
-<a id="fujinami-kaho"></a>
-
-### Fujinami Kaho
-
-- Entity ID: `days-with-my-stepsister:fujinami-kaho`
-- Entity aliases:
-  - 藤波夏帆 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read ふじなみかほ (藤波夏帆, V04-007-P232; table 'Name evidence for the cross-model revision' of the character ledger).
-  - Fujinami Kaho (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
-
-#### Subject: Days with My Stepsister original Japanese light novels
-
-- Analysis subject ID: `days-with-my-stepsister:fujinami-kaho@original-light-novels`
-- Series: `days-with-my-stepsister`
-- Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
-- Subject aliases:
-  - _None._
-- Analytical coverage:
-  - `v03-v14`: LIGHT_NOVEL VOLUME 3–14 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-- Reviewed current evidence:
-  - [`ledger-directed-ties` — Fujinami Kaho: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
-  - [`ledger-people` — Fujinami Kaho: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
-  - [`ledger-voice` — Fujinami Kaho: voice rows GV-013, GV-014, GV-066 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
-  - [`monograph` — Fujinami Kaho: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_FUJINAMI_CHARACTER_MONOGRAPH.md)
-  - [`rel-other-ties` — Other ties §5: Fujinami and Yuta](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md#5-fujinami-and-yuta-the-declared-excuse)
-  - [`v04-reading-person` — Fujinami Kaho: V04 deep reading, person section (§6 藤波夏帆)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E8%97%A4%E6%B3%A2%E5%A4%8F%E5%B8%86)
-  - [`voice-study` — Fujinami Kaho: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
-
-<a id="kaneko-mayu"></a>
-
-### Kaneko Mayu
-
-- Entity ID: `days-with-my-stepsister:kaneko-mayu`
-- Entity aliases:
-  - 金子麻友 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read かねこまゆ (金子麻友, V14-014-P97; table 'Name evidence for the cross-model revision' of the character ledger).
-  - Kaneko Mayu (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
-
-#### Subject: Days with My Stepsister original Japanese light novels
-
-- Analysis subject ID: `days-with-my-stepsister:kaneko-mayu@original-light-novels`
-- Series: `days-with-my-stepsister`
-- Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
-- Subject aliases:
-  - _None._
-- Analytical coverage:
-  - `v14-v18`: LIGHT_NOVEL VOLUME 14–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-- Reviewed current evidence:
-  - [`ledger-directed-ties` — Kaneko Mayu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
-  - [`ledger-people` — Kaneko Mayu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
-  - [`ledger-voice` — Kaneko Mayu: voice rows GV-072 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
-  - [`monograph` — Kaneko Mayu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MAYU_CHARACTER_MONOGRAPH.md)
-  - [`voice-study` — Kaneko Mayu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
-
-<a id="kikuchi-yuma"></a>
-
-### Kikuchi Yuma
-
-- Entity ID: `days-with-my-stepsister:kikuchi-yuma`
-- Entity aliases:
-  - 菊池優馬 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read きくちゆうま (菊池優馬, V14-013-P131; table 'Name evidence for the cross-model revision' of the character ledger).
-  - Kikuchi Yuma (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
-
-#### Subject: Days with My Stepsister original Japanese light novels
-
-- Analysis subject ID: `days-with-my-stepsister:kikuchi-yuma@original-light-novels`
-- Series: `days-with-my-stepsister`
-- Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
-- Subject aliases:
-  - _None._
-- Analytical coverage:
-  - `v14-v18`: LIGHT_NOVEL VOLUME 14–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-- Reviewed current evidence:
-  - [`ledger-directed-ties` — Kikuchi Yuma: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
-  - [`ledger-people` — Kikuchi Yuma: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
-  - [`ledger-voice` — Kikuchi Yuma: voice rows GV-067 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
-  - [`monograph` — Kikuchi Yuma: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KIKUCHI_CHARACTER_MONOGRAPH.md)
-  - [`voice-study` — Kikuchi Yuma: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
-
-<a id="kozono-erina"></a>
-
-### Kozono Erina
-
-- Entity ID: `days-with-my-stepsister:kozono-erina`
-- Entity aliases:
-  - 小園絵里奈 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read こぞのえりな (小園絵里奈, V09-002-P177; table 'Name evidence for the cross-model revision' of the character ledger).
-  - Kozono Erina (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
-
-#### Subject: Days with My Stepsister original Japanese light novels
-
-- Analysis subject ID: `days-with-my-stepsister:kozono-erina@original-light-novels`
-- Series: `days-with-my-stepsister`
-- Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
-- Subject aliases:
-  - _None._
-- Analytical coverage:
-  - `v09-v16`: LIGHT_NOVEL VOLUME 9–16 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-- Reviewed current evidence:
-  - [`ledger-directed-ties` — Kozono Erina: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
-  - [`ledger-people` — Kozono Erina: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
-  - [`ledger-voice` — Kozono Erina: voice rows GV-064, GV-065 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
-  - [`monograph` — Kozono Erina: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KOZONO_CHARACTER_MONOGRAPH.md)
-  - [`rel-other-ties` — Other ties §7: Kozono and Yuta](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md#7-kozono-an-honest-dislike-and-a-wish-not-taken-up)
-  - [`v09-reading-person` — Kozono Erina: V09 deep reading, person section (§6 Erina Kozono)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#erina-kozono-quick-to-come-close-quick-to-withdraw)
-  - [`voice-study` — Kozono Erina: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
-
-<a id="kudo-eiha"></a>
-
-### Kudo Eiha
-
-- Entity ID: `days-with-my-stepsister:kudo-eiha`
-- Entity aliases:
-  - 工藤英葉 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read くどうえいは (工藤英葉, V04-011-P126; table 'Name evidence for the cross-model revision' of the character ledger).
-  - Kudo Eiha (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
-
-#### Subject: Days with My Stepsister original Japanese light novels
-
-- Analysis subject ID: `days-with-my-stepsister:kudo-eiha@original-light-novels`
-- Series: `days-with-my-stepsister`
-- Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
-- Subject aliases:
-  - _None._
-- Analytical coverage:
-  - `another-days-s14-s16`: LIGHT_NOVEL STORY_CHAPTER AD-S14, AD-S16; continuity `days-with-my-stepsister-japanese-light-novels`
-  - `v03-v08`: LIGHT_NOVEL VOLUME 3–8 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-  - `v10-v11`: LIGHT_NOVEL VOLUME 10–11 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-  - `v14-v16`: LIGHT_NOVEL VOLUME 14–16 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-- Reviewed current evidence:
-  - [`ad-s14-reading` — Kudo Eiha: reading of the side story (S14) in another days, including the first ethics lecture (AD-029)](../../series/days-with-my-stepsister/readings/GIMAI_AD_S14_SUPPLEMENTAL_READING.md)
-  - [`ad-s16-reading` — Kudo Eiha: reading of the side story (S16) in another days](../../series/days-with-my-stepsister/readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md)
-  - [`ledger-directed-ties` — Kudo Eiha: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
-  - [`ledger-people` — Kudo Eiha: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
-  - [`ledger-voice` — Kudo Eiha: voice rows GV-010, GV-079 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
-  - [`monograph` — Kudo Eiha: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KUDO_CHARACTER_MONOGRAPH.md)
-  - [`v04-reading-person` — Kudo Eiha: V04 deep reading, person section (§6 Eiha Kudo)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#eiha-kudo-honest-in-thought-careless-of-boundaries)
-  - [`v08-reading-person` — Kudo Eiha: V08 deep reading, person section (§6 Eiha Kudo)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#eiha-kudo-careful-about-knowledge-careless-about-persons)
-  - [`voice-study` — Kudo Eiha: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
-
-<a id="maru-tomokazu"></a>
-
-### Maru Tomokazu
-
-- Entity ID: `days-with-my-stepsister:maru-tomokazu`
-- Entity aliases:
-  - 丸友和 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read まるともかず (丸友和, V01-005-P23 and V12-001-P1; table 'Name evidence for the cross-model revision' of the character ledger).
-  - Maru Tomokazu (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
-
-#### Subject: Days with My Stepsister original Japanese light novels
-
-- Analysis subject ID: `days-with-my-stepsister:maru-tomokazu@original-light-novels`
-- Series: `days-with-my-stepsister`
-- Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
-- Subject aliases:
-  - _None._
-- Analytical coverage:
-  - `v01-v18`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-- Reviewed current evidence:
-  - [`ledger-directed-ties` — Maru Tomokazu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
-  - [`ledger-people` — Maru Tomokazu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
-  - [`ledger-voice` — Maru Tomokazu: voice rows GV-012, GV-020, GV-077 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
-  - [`model` — Maru Tomokazu: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_MARU.md)
-  - [`monograph` — Maru Tomokazu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MARU_CHARACTER_MONOGRAPH.md)
-  - [`rel-maaya-maru` — Maaya and Maru: relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_MAAYA_MARU.md)
-  - [`v04-reading-person` — Maru Tomokazu: V04 deep reading, person section (§6 丸友和)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E4%B8%B8%E5%8F%8B%E5%92%8C)
-  - [`v07-reading-person` — Maru Tomokazu: V07 deep reading, person section (§6 Tomokazu Maru)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#tomokazu-maru-rules-wit-and-an-unnamed-client)
-  - [`v09-reading-person` — Maru Tomokazu: V09 deep reading, person section (§6 Tomokazu Maru)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#tomokazu-maru-a-wish-that-travels-by-a-long-road)
-  - [`voice-study` — Maru Tomokazu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
-
-<a id="melissa-wu"></a>
-
-### Melissa Wu
-
-- Entity ID: `days-with-my-stepsister:melissa-wu`
-- Entity aliases:
-  - Melissa Wu (en, TRANSLITERATION) — Project rendering of the name; the character states that Melissa is her English name (V07-010-P276–P279). No official localization is asserted.
-  - メリッサ・ウー (ja, ORIGINAL_SCRIPT) — Name as printed in katakana (project character ledger, row GP-022); her birth name 无美生 has the printed ruby ウー・メイシエン (V07-010-P276); its Latin spelling is recorded in the ledger as unverified.
-  - 无美生 (ja, ORIGINAL_SCRIPT) — Birth name, printed ruby ウー・メイシエン (V07-010-P276; ledger row GP-022). She prefers to be called Melissa (V07-010-P279).
-
-#### Subject: Days with My Stepsister original Japanese light novels
-
-- Analysis subject ID: `days-with-my-stepsister:melissa-wu@original-light-novels`
-- Series: `days-with-my-stepsister`
-- Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
-- Subject aliases:
-  - _None._
-- Analytical coverage:
-  - `v07-v07`: LIGHT_NOVEL VOLUME 7–7 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-  - `v11-v11`: LIGHT_NOVEL VOLUME 11–11 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-- Reviewed current evidence:
-  - [`ledger-directed-ties` — Melissa Wu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
-  - [`ledger-people` — Melissa Wu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
-  - [`ledger-voice` — Melissa Wu: voice rows GV-070 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
-  - [`monograph` — Melissa Wu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MELISSA_CHARACTER_MONOGRAPH.md)
-  - [`v07-reading-person` — Melissa Wu: V07 deep reading, person section (§6 Melissa Wu)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#melissa-wu-frank-fair-and-not-simply-free)
-  - [`voice-study` — Melissa Wu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
-
-<a id="mizukami-kyoka"></a>
-
-### Mizukami Kyoka
-
-- Entity ID: `days-with-my-stepsister:mizukami-kyoka`
-- Entity aliases:
-  - 水上鏡花 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it; ruby みずかみきようか (V16-012-P156), her own introduction gives きょうか (V14-014-P35).
-  - Mizukami Kyoka (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
-
-#### Subject: Days with My Stepsister original Japanese light novels
-
-- Analysis subject ID: `days-with-my-stepsister:mizukami-kyoka@original-light-novels`
-- Series: `days-with-my-stepsister`
-- Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
-- Subject aliases:
-  - _None._
-- Analytical coverage:
-  - `v14-v18`: LIGHT_NOVEL VOLUME 14–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-- Reviewed current evidence:
-  - [`ledger-directed-ties` — Mizukami Kyoka: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
-  - [`ledger-people` — Mizukami Kyoka: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
-  - [`ledger-voice` — Mizukami Kyoka: voice rows GV-073 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
-  - [`monograph` — Mizukami Kyoka: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KYOKA_CHARACTER_MONOGRAPH.md)
-  - [`voice-study` — Mizukami Kyoka: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
-
-<a id="nakamura-hironobu"></a>
-
-### Nakamura Hironobu
-
-- Entity ID: `days-with-my-stepsister:nakamura-hironobu`
-- Entity aliases:
-  - 中村広宣 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read なかむらひろのぶ (中村広宣, V14-017-P95; table 'Name evidence for the cross-model revision' of the character ledger).
-  - Nakamura Hironobu (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
-
-#### Subject: Days with My Stepsister original Japanese light novels
-
-- Analysis subject ID: `days-with-my-stepsister:nakamura-hironobu@original-light-novels`
-- Series: `days-with-my-stepsister`
-- Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
-- Subject aliases:
-  - _None._
-- Analytical coverage:
-  - `v14-v17`: LIGHT_NOVEL VOLUME 14–17 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-- Reviewed current evidence:
-  - [`ledger-directed-ties` — Nakamura Hironobu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
-  - [`ledger-people` — Nakamura Hironobu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
-  - [`ledger-voice` — Nakamura Hironobu: voice rows GV-068 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
-  - [`monograph` — Nakamura Hironobu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_NAKAMURA_CHARACTER_MONOGRAPH.md)
-  - [`voice-study` — Nakamura Hironobu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
-
-<a id="narasaka-maaya"></a>
-
-### Narasaka Maaya
-
-- Entity ID: `days-with-my-stepsister:narasaka-maaya`
-- Entity aliases:
-  - 奈良坂真綾 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read ならさかまあや (奈良坂真綾, V01-005-P170 and V12-001-P1; table 'Name evidence for the cross-model revision' of the character ledger).
-  - Narasaka Maaya (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
-
-#### Subject: Days with My Stepsister original Japanese light novels
-
-- Analysis subject ID: `days-with-my-stepsister:narasaka-maaya@original-light-novels`
-- Series: `days-with-my-stepsister`
-- Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
-- Subject aliases:
-  - _None._
-- Analytical coverage:
-  - `v01-v18`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
-- Reviewed current evidence:
-  - [`ledger-directed-ties` — Narasaka Maaya: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
-  - [`ledger-people` — Narasaka Maaya: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
-  - [`ledger-voice` — Narasaka Maaya: voice rows GV-019, GV-029, GV-078 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
-  - [`model` — Narasaka Maaya: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_MAAYA.md)
-  - [`monograph` — Narasaka Maaya: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MAAYA_CHARACTER_MONOGRAPH.md)
-  - [`rel-maaya-maru` — Maaya and Maru: relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_MAAYA_MARU.md)
-  - [`v01-reading-person` — Narasaka Maaya: V01 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
-  - [`v02-reading-person` — Narasaka Maaya: V02 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
-  - [`v03-reading-person` — Narasaka Maaya: V03 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
-  - [`v04-reading-person` — Narasaka Maaya: V04 deep reading, person section (§6 Maaya Narasaka)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#maaya-narasaka-asks-before-she-acts)
-  - [`v05-reading-person` — Narasaka Maaya: V05 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
-  - [`v07-reading-person` — Narasaka Maaya: V07 deep reading, person section (§6 Maaya Narasaka)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#maaya-narasaka-she-makes-room-for-others-and-does-not-ask-first)
-  - [`v09-reading-person` — Narasaka Maaya: V09 deep reading, person section (§6 Maaya Narasaka)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#maaya-narasaka-she-sees-to-everyone-and-for-once-asks-for-someone)
-  - [`voice-study` — Narasaka Maaya: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
-
 <a id="yomiuri-shiori"></a>
 
 ### Yomiuri Shiori
@@ -619,6 +541,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`ad-s14-reading` — Yomiuri Shiori: reading of the side story (S14) in another days](../../series/days-with-my-stepsister/readings/GIMAI_AD_S14_SUPPLEMENTAL_READING.md)
   - [`ad-s16-reading` — Yomiuri Shiori: reading of the side story (S16) in another days](../../series/days-with-my-stepsister/readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md)
   - [`ledger-directed-ties` — Yomiuri Shiori: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Yomiuri Shiori: ordinary life rows GL-003, GL-022, GL-043, GL-056, GL-070, GL-135](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Yomiuri Shiori: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Yomiuri Shiori: rows in the cumulative ledger through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`model` — Yomiuri Shiori: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_SHIORI.md)
@@ -653,7 +576,101 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - `v07-v13`: LIGHT_NOVEL VOLUME 7–13 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Yoshida Masaya: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Yoshida Masaya: ordinary life rows GL-125](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Yoshida Masaya: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Yoshida Masaya: voice rows GV-069 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Yoshida Masaya: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_YOSHIDA_CHARACTER_MONOGRAPH.md)
   - [`voice-study` — Yoshida Masaya: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
+
+<a id="asamura-yuta"></a>
+
+### Yuuta Asamura
+
+- Entity ID: `days-with-my-stepsister:asamura-yuta`
+- Entity aliases:
+  - Yuuta Asamura (en, SPELLING) — Preferred name by owner decision of 2026-12-28. Official spelling in the description of Yen Press's English light-novel Volume 1 listing (https://yenpress.com/titles/9781975372033-days-with-my-stepsister-vol-1-light-novel). The owner directive reports the page retrieved and inspected on 2026-12-28; the curating session saw only a web-search excerpt (2026-12-26) and did not open the page.
+  - 浅村悠太 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it (row GP-001).
+  - Asamura Yuta (ja-latn, TRANSLITERATION) — Japanese name order, spelled as the project's deep readings spell it.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:asamura-yuta@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01-v18-publications`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+  - `v01-v18-readings-and-ledger`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-agreements` — Yuta: agreements and boundaries rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#agreements-and-boundaries)
+  - [`ledger-directed-ties` — Yuta: directed ties through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Yuta: ordinary life rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
+  - [`ledger-people` — Yuta: cumulative person row GP-001 through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Yuta: Japanese voice rows through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`model` — Yuta: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_YUTA.md)
+  - [`monograph` — Yuta: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_YUTA_CHARACTER_MONOGRAPH.md)
+  - [`narration-study` — Yuta: narration, focalization and unequal knowledge study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NARRATION_FOCALIZATION_AND_EPISTEMIC_ASYMMETRY.md)
+  - [`negotiation-study` — Asamura Yuta: negotiation, family intimacy and care study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md)
+  - [`ordinary-life-study` — Yuta: ordinary life, material conditions and institutions study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS.md)
+  - [`rel-household` — Asamura Yuta: the household relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_HOUSEHOLD.md)
+  - [`rel-other-ties` — Yuta: other attachments and boundaries study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md)
+  - [`rel-yuta-saki` — Yuta: the Yuta and Saki relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_YUTA_SAKI.md)
+  - [`series-synthesis` — Asamura Yuta: series synthesis](../../series/days-with-my-stepsister/synthesis/GIMAI_SERIES_SYNTHESIS.md)
+  - [`v01-reading-language` — Yuta: V01 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v01-reading-person` — Yuta: V01 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
+  - [`v01-reading-relations` — Yuta: V01 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v02-reading-language` — Yuta: V02 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v02-reading-person` — Yuta: V02 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
+  - [`v02-reading-relations` — Yuta: V02 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v03-reading-language` — Yuta: V03 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v03-reading-person` — Yuta: V03 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
+  - [`v03-reading-relations` — Yuta: V03 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v04-reading-language` — Yuta: V04 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v04-reading-person` — Yuta: V04 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
+  - [`v04-reading-relations` — Yuta: V04 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v05-reading-language` — Yuta: V05 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v05-reading-person` — Yuta: V05 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
+  - [`v05-reading-relations` — Yuta: V05 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v06-reading-language` — Yuta: V06 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+  - [`v06-reading-person` — Yuta: V06 deep reading, person section (§6 Yuta Asamura: better at seeing the other person's side, still slow to see how he is seen)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#yuta-asamura-better-at-seeing-the-other-persons-side-still-slow-to-see-how-he-is-seen)
+  - [`v06-reading-relations` — Yuta: V06 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
+  - [`v07-reading-language` — Yuta: V07 deep reading, Japanese wording (§9 Japanese wording: how a wish is worded)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#9-japanese-wording-how-a-wish-is-worded)
+  - [`v07-reading-person` — Yuta: V07 deep reading, person section (§6 Yuta Asamura: he mends a message, and loses sight of a silence)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#yuta-asamura-he-mends-a-message-and-loses-sight-of-a-silence)
+  - [`v07-reading-relations` — Yuta: V07 deep reading, directed relationships and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
+  - [`v08-reading-language` — Yuta: V08 deep reading, Japanese wording (§9 Japanese wording: "natural," "adjusting," and the names)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#9-japanese-wording-natural-adjusting-and-the-names)
+  - [`v08-reading-person` — Yuta: V08 deep reading, person section (§6 Yuta Asamura: he asks, and stops at the first answer)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#yuta-asamura-he-asks-and-stops-at-the-first-answer)
+  - [`v08-reading-relations` — Yuta: V08 deep reading, ties and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
+  - [`v09-reading-language` — Yuta: V09 deep reading, Japanese wording (§9 Japanese wording: two words for being on someone's side, two ways of naming)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#9-japanese-wording-two-words-for-being-on-someones-side-two-ways-of-naming)
+  - [`v09-reading-person` — Yuta: V09 deep reading, person section (§6 Yuta Asamura: he does more than his description of himself allows)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#yuta-asamura-he-does-more-than-his-description-of-himself-allows)
+  - [`v09-reading-relations` — Yuta: V09 deep reading, ties and agreements (§7 Ties that differ by direction, and what became of each agreement)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#7-ties-that-differ-by-direction-and-what-became-of-each-agreement)
+  - [`v10-reading-language` — Yuta: V10 deep reading, Japanese wording (§9 Japanese wording)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#9-japanese-wording)
+  - [`v10-reading-person` — Yuta: V10 deep reading, person section (§6 People, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#6-people)
+  - [`v10-reading-relations` — Yuta: V10 deep reading, ties and agreements (§7 Ties, by direction, and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V10_DEEP_READING.md#7-ties-by-direction-and-agreements)
+  - [`v11-reading-language` — Yuta: V11 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#9-japanese-expression)
+  - [`v11-reading-person` — Yuta: V11 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#6-the-people)
+  - [`v11-reading-relations` — Yuta: V11 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V11_DEEP_READING.md#7-ties-and-agreements)
+  - [`v12-reading-language` — Yuta: V12 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#9-japanese-expression)
+  - [`v12-reading-person` — Yuta: V12 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#6-the-people)
+  - [`v12-reading-relations` — Yuta: V12 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V12_DEEP_READING.md#7-ties-and-agreements)
+  - [`v13-reading-language` — Yuta: V13 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#9-japanese-expression)
+  - [`v13-reading-person` — Yuta: V13 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#6-the-people)
+  - [`v13-reading-relations` — Yuta: V13 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V13_DEEP_READING.md#7-ties-and-agreements)
+  - [`v14-reading-language` — Yuta: V14 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#9-japanese-expression)
+  - [`v14-reading-person` — Yuta: V14 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#6-the-people)
+  - [`v14-reading-relations` — Yuta: V14 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V14_DEEP_READING.md#7-ties-and-agreements)
+  - [`v15-reading-language` — Yuta: V15 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#9-japanese-expression)
+  - [`v15-reading-person` — Yuta: V15 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#6-the-people)
+  - [`v15-reading-relations` — Yuta: V15 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V15_DEEP_READING.md#7-ties-and-agreements)
+  - [`v16-reading-language` — Yuta: V16 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#9-japanese-expression)
+  - [`v16-reading-person` — Yuta: V16 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#6-the-people)
+  - [`v16-reading-relations` — Yuta: V16 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V16_DEEP_READING.md#7-ties-and-agreements)
+  - [`v17-reading-language` — Yuta: V17 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#9-japanese-expression)
+  - [`v17-reading-person` — Yuta: V17 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#6-the-people)
+  - [`v17-reading-relations` — Yuta: V17 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V17_DEEP_READING.md#7-ties-and-agreements)
+  - [`v18-reading-language` — Yuta: V18 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#9-japanese-expression)
+  - [`v18-reading-person` — Yuta: V18 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#6-the-people)
+  - [`v18-reading-relations` — Yuta: V18 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#7-ties-and-agreements)
+  - [`voice-study` — Yuta: Japanese voice and linguistic characterization study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md)

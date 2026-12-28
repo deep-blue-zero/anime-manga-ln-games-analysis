@@ -15,7 +15,7 @@ review_status: G3_INDEPENDENT_SEMANTIC_ACCEPTED_EXACT_PUBLICATION_SEPARATE
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-do_not_use_as_literary_evidence: true
+do_not_use_as_literary_evidence: false
 recommended_reasoning_class: DEEP_SYNTHESIS
 drafted_against_commit: 79dcf0c099e94441ad8d22ee4abf21e72a3bf310
 ---

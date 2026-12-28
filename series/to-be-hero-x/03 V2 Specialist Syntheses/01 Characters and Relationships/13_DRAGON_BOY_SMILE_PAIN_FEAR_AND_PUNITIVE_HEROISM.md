@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 13
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E21-E22 with E21 retrospective and E22 full-motion evidence; E20 prehistory and E23-E24 consequence layers
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E21-E22 with E21 retrospective and E22 full-motion evidence; E20 prehistory and E23-E24 consequence layers, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in E23 U1–40, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH10
@@ -86,18 +86,27 @@ supporting_evidence_artifacts:
 - TBHX_V2_E21_RETROSPECTIVE_MOTION_AUDIT.md
 - TBHX_V2_E22_VISUAL_MICROSEQUENCE_LEDGER.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-08-17
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 ---
 
 # Dragon Boy and Smile: Pain, Fear, and Punitive Heroism
 
+> **Current reading · AV-2026-12-28I.** See [E23 U27–39](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [E24 Z11, Z79 and Z100–101](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with S29–30 and S37 for two exposures, a comparison, a possible memory and the public presentation of the winner of the arbitration.
+
 ## 0. Authority, scope, and reading rule
+
+**Revision AV-2026-12-28H.** [S1–53](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) governs the use of the frozen readings and earlier motion audits. In particular, see §§7–8 on the woman and the destination of harm, §§10–17 on the two photographs and who speaks to Nice, §§20–26 on the spectator, the killing and the return from the water. The locators in §47 use absolute Bilibili seconds W. Translations here are analytical except where a track is specified.
 
 This is the eighth numbered Phase-3 character and relationship specialist synthesis in the *To Be Hero X* V2 corpus. Its central subjects are **Liang Long / Dragon Boy** and **Smile**, but its actual problem is the conversion of suffering into authority.
 
@@ -111,15 +120,15 @@ The paired arc asks several questions at once:
 
 The source spine is concentrated.
 
-- **E20** establishes the institutional field: Fear-engineered Original Nice, the Commission's affect-regulation purpose, Yan Mo's Zero project, and a hero economy capable of converting hidden Fear into public Trust.
+- **E20** establishes Shang De's claim to have produced perfection with Fear, the Commission's interest in regulating Trust Value and Yan Mo's project for Zero (R12, R14, R20).
 - **E21** introduces Liang through platform spectatorship, group violence, Yan Mo's god-cultivation offer, and a deliberate attack on Smile's private family relation. It also establishes Smile's authentic pedagogy, compulsory smiling, family asymmetry, local power condition, and private friendship with X.
-- **E22** resolves Liang's damage-return rule, childhood endurance conditioning, third-party Fear redirection, Smile's progressive corruption and death, Nice's compromised attempt to spare him, Nice's retaliatory grief, and X's interruption of the reciprocal violence structure.
-- **E23** shows Smile's death becoming one of the decisive causes of Original Nice's later Fear panic and identity collapse.
+- **E22** gives Liang's account of doubled return and shows Nice and Smile splashed. It joins a boy’s ordeal to Smile's corruption and death, Nice's compromised attempt to spare him, his apparent retaliation and X's interruption of the violence.
+- **E23** gives good reason to hear a fear of dying as Smile did in Nice's panic. No name given (U33b).
 - **E24** converts the crisis into institutional continuity: Smile is publicly described as a hero swallowed by Fear, Liang passes Commission arbitration, enters at rank three, and is made administratively usable as a top hero.
 
 The terminology requires discipline.
 
-The source mechanic uses `伤害`—damage or harm—not a narrow universal “pain” variable. Pain is central to Yan Mo's doctrine, Liang's conditioning, and the arc's moral structure, but `P2-CR-M12` forbids turning the local ability into a general pain-to-power law.
+Liang's word `伤害` (“harm”, E22 S28) includes Fear. Pain is central to Yan Mo's doctrine and the adult fighter’s account of himself. The relation between the two gives `P2-CR-M12` its force and its limit.
 
 The document also distinguishes **Liang Long** as the Mandarin-primary person/source form from **Dragon Boy** as the official English hero surface. Smile has no source-confirmed separate legal name. “Smile's daughter” and “Smile's wife” remain unnamed, and their current status remains unresolved.
 
@@ -148,27 +157,21 @@ Liang embodies all six stages.
 
 As a child, he is told to endure beyond fear and bodily limit. Encouragement is conditional. When he fails, it becomes `没用的垃圾`—useless trash.
 
-As an adult, `垃圾` becomes his own evaluative category. The people who mock and beat him are trash. Smile becomes trash when Fear corrupts him. Nice becomes trash when he attacks Liang. Godhood becomes attractive because it would let Liang `清理掉所有碍眼的垃圾`—clean away all the trash that offends him.
+Liang uses the same noun for the men who attack him, for Smile and for Nice. He uses it of Smile even before the injection, when Smile loses the grin (E21 W1311.750, S19). When offered godhood he asks whether becoming Zero would let him clear away everyone who offends him (S4).
 
-His power literalizes the moral grammar:
+In the account of his power, the promise to return harm double also carries the sense of paying someone back (E22 W623.750–633.208, S28). Liang has a use for the injury and a way to make another person answer for it. He can invite a blow and still protest at being hit.
 
-> `无论什么伤害 / 都能加倍奉还`
->
-> **Whatever damage I receive, I can return it doubled.**
-
-The phrase `加倍奉还` is not neutral technical diction. It carries repayment and retaliation. Harm enters the bearer, becomes an account, and returns as a larger claim upon someone else.
-
-Smile's death is the point where this private grammar becomes public heroism. The spectators see a monstrous Fear-corrupted hero attacking Liang. They urge Liang to stand, endure, and defeat the apparent monster. Liang does so. That visible fact matters.
+Someone at the rail knows Liang as a hero before he has done anything to stop the attack. Another sees him being beaten. The calls for him to get up will give his answer a ready audience. Stopping a real danger gives that prior recognition a basis even a stranger could see (S32–37).
 
 But the complete causal field is different:
 
-- Liang and Yan Mo deliberately attack Smile through his daughter;
+- Yan Mo supplies a box to attack a particular veteran. Liang uses a picture very likely to show Smile’s daughter. What was in the box remains an inference (S7, S17).
 - Liang solicits Smile's violence because incoming damage is useful;
 - Nice injects Liang with Fear in a compromised attempt to spare Smile;
-- Liang knowingly redirects returned Fear to Smile;
+- Liang discharges Fear. Nice and Smile are splashed. He taunts Smile after the change has begun (S29).
 - Fear turns Smile's smile into terror of ridicule;
-- Liang kills the corrupted Smile and calls him trash;
-- Nice retaliates from grief;
+- Liang calls Smile trash and kills him,
+- Nice strikes first in the next exchange. Grief and the possibility of an imminent threat both matter (S38).
 - public spectators interpret the cropped sequence through what they can see;
 - E24 later converts the killing into Commission-approved rank three.
 
@@ -190,7 +193,7 @@ The person shaped by coercive endurance, humiliation, unusual durability, anger,
 
 ### Dragon Boy
 
-The official English hero surface and ranked public identity through which Liang becomes institutionally legible after the Smile crisis.
+Dragon Boy is the official English form of the hero's name. Smile already knows Liang's rank. The crisis gives this existing hero a route to the top ten (S19, S32).
 
 ### Smile
 
@@ -210,7 +213,7 @@ The cultivator who treats pain as preparation for godhood and Liang as a candida
 
 ### The crowd and Commission
 
-Two different public institutions of judgment. The crowd interprets a live mediated crop; the Commission later arbitrates conduct and ranks the result. Neither has the complete private history available in the moment of judgment.
+The crowd at the rail, viewers of a stream and the Commission can each judge conduct on different evidence. The film gives the audience a history missing from their public accounts. How much any of them knows beyond that record remains open.
 
 These distinctions prevent two opposite errors.
 
@@ -226,7 +229,9 @@ The mature reading must hold biography, culpability, danger, protection, and ins
 
 The audience encounters the consequences of the Smile/Liang crisis before it receives the full cause.
 
-E20 establishes the ruins, conspiracies, and Fear-engineered hero system. E21 introduces Liang as an already-directed candidate and Smile as a veteran target. E22 reveals the decisive confrontation. E23 shows how Smile's death becomes part of Original Nice's breakdown. E24 begins with institutional processing rather than private mourning.
+The name Liang gives in the snow and the markings on his chest resolve an earlier error. The word Spotlight at the door belongs to a song caption. The low question, steps and lighter answer first heard when the door opens in E20 W1475–1480 come back with music at E21 W378–386. The intervals differ slightly. The continuation through W399 explains Liang Long's dissatisfaction. He expected to take Ghostblade's place and has seen the opposite movement in rank. Count one approach. A lost prospect for Liang helps explain his grievance. The suggestion that Ghostblade should die comes from Yang in a different conversation ([R8, R25 and R29](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
+
+E20 establishes the ruins, conspiracies, and the part Shang De claims for Fear in producing perfection. E20 ends with Liang walking in. E21 introduces his history as a candidate for cultivation and Smile as a veteran target. E22 reveals the decisive confrontation. E23 shows how Smile's death becomes part of Original Nice's breakdown. E24 begins with institutional processing rather than private mourning.
 
 This order matters because the series repeatedly places viewers in the same epistemic position as its public institutions.
 
@@ -239,7 +244,7 @@ We first see:
 
 Only the earlier-later structure reveals:
 
-- the missing pendant;
+- the two family photographs and the bargain Liang offers,
 - the family wound;
 - Yan Mo's cultivation;
 - Shang De's sabotage;
@@ -258,41 +263,17 @@ The Dragon Boy/Smile cluster is one of its strongest examples because **the late
 
 ## 4. Liang before Dragon Boy: a body turned into content before it becomes a name
 
-E21 first grants Liang public visibility through other people's phones.
-
-Winter swimmers observe him in frozen water. They do not know his name, history, or purpose. They decide he must be performing for attention, invent `冬泳英雄`—a winter-swimming hero—and plan to upload the footage to FOMO.
-
-This is not yet elite hero production. It is platform play.
-
-The important sequence is:
-
-`distant body`
-→ `spectator interpretation`
-→ `phone capture`
-→ `joke hero label`
-→ `circulation plan`
-→ `conflict`.
-
-Liang's first hero identity therefore exists before his own name is socially established.
+Other people’s phone footage supplies the viewer’s first image of Liang. A timer is already running when the men on the bank start commenting. They propose putting the swimmer on FOMO and supplying a hero name, `冬泳英雄` (“winter swimming hero”, E21 W85.667). The order matters. The recording precedes their invention. The joke gives a viewer a role to recognize in a distant swimmer before he gives his own name. There is no assurance that the image ever reaches the platform (S2).
 
 The scene also refuses to make the spectators harmless. They mock, objectify, demand an apology after Liang knocks away a phone, and escalate into group violence.
 
 Liang's grievance has real provenance.
 
-But the cold open already shows that grievance becoming categorical. He does not merely stop the assault. He calls the men trash. The pale snow becomes marked by blood; the comic phone-content register collapses into bodily punishment; Liang keeps rising as his attackers become frightened by his durability.
+He calls them trash before the group closes in. Twice the picture leaves the blows for a branch. After the first interval the men are still standing. After the second there is blood on the snow and five trails radiating from the swimmer. The repeated cut makes retaliation intelligible while withholding the mechanics (S2–4).
 
-Yan Mo arrives at the point where the platform has failed to give Liang the kind of recognition he wants.
+A question about endurance precedes the first change on his wrist. A comparison with stone comes between the two. Read in the orientation of the comparable numerals on Luo Li and Qīng, the display very likely runs 14 → 15 → 16. Trust is the leading reading. A count of blows fits the timing poorly. A delayed register of damage would remain possible. Yan Mo arrives after the change in advantage. His offer can work even if the young man wants nothing to do with an audience (S3–4).
 
-FOMO offers visibility without authority.
-
-Yan Mo offers name permanence and jurisdiction:
-
-> someone who can be cultivated into a god;
-> someone everyone will remember.
-
-Liang chooses the second project because it promises not merely to be seen but to decide who may remain.
-
-**SP13-03 — Liang's public origin moves from platform-authored joke hero to top-down god candidate; both are external image projects, but only Yan Mo's offers punitive authority.**
+**SP13-03.** The men can propose a name for a joke. Yan promises to make the world remember a name Liang gives him. In between, the swimmer has a question of his own about who gets to decide which people the world can do without. It is possible to hear ambition in the question before there is any reason to think he has agreed to Yan’s project in full.
 
 ---
 
@@ -327,9 +308,7 @@ The sequence is direct character evidence:
 
 This is more precise than saying that trauma made Liang cruel.
 
-He has **identified with the evaluator**.
-
-The child who once had to prove he was not waste becomes the adult who secures himself by determining who is waste. That shift supplies psychological stability because it eliminates the most threatening possibility: being judged helplessly by someone else.
+There is a strong case for identification with the evaluator. A child’s struggle continues underneath a description of his worth. As an adult Liang can pronounce that verdict himself. Less clear is whether this gives him security. He keeps arranging new tests.
 
 The godhood offer intensifies this structure. Liang does not ask whether becoming Zero would let him protect more people, understand the world, or escape his pain. He asks whether it would let him remove every obstructive piece of trash.
 
@@ -353,24 +332,9 @@ The category therefore preemptively removes standing, explanation, and proportio
 
 Yan Mo and the Commission draw opposite lessons from the same historical catastrophe.
 
-The Commission's lesson is preventive:
+A Commission member reads a high enough Trust Value as evidence that most people have become believers. Divinity becomes possible. The danger of another Downfall is a reason to prevent a fourth victory by X. Shang De reports an execution order. Keep those statements separate (E21 W760–802, S11). The member grants that a god can bring good to the world. Creation of a world belongs to the Japanese witness.
 
-- concentrated Trust can turn followers into believers;
-- a hero can become a god;
-- godhood can become sovereignty and mass Fear;
-- therefore apotheosis must be prevented.
-
-Yan Mo's lesson is developmental:
-
-- Zero carried jealousy, suspicion, fear, and other negative affect inside mass adoration;
-- Zero failed because no individual should have had to bear that burden;
-- therefore a future god must be trained to withstand pain.
-
-His proposition is explicit:
-
-> `感受疼痛是必经的历练`
->
-> **Experiencing pain is a necessary trial.**
+In Yan Mo's telling Zero gave people much of what they wanted. With their acclaim came envy, suspicion and fear. Yan blames a failure to bear the pain. `感受疼痛是必经的历练` (“experiencing pain is a necessary trial”, E22 W163.250). A hand strokes the boy’s arm. Cut to a hand locked on Smile’s glove. The adult fight supplies the force of a demonstration before Yan’s conclusion about selecting Liang has even been heard (S21–22).
 
 This turns trauma into qualification.
 
@@ -378,7 +342,7 @@ The person most injured becomes the person imagined as most fit to hold unlimite
 
 That is a perverse political theology because it mistakes capacity to survive pain for capacity to govern justly.
 
-Liang's history makes him attractive not despite his punitive psychology but partly because of it. He has already converted humiliation into durability, injury into fuel, and failure anxiety into contempt for weakness.
+Liang has already got up in the face of a group attack and asked about the reach of his authority. His endurance attracts Yan. How much Yan knows about the childhood ordeal is another question.
 
 Yan Mo does not cure the wound.
 
@@ -386,52 +350,27 @@ He gives the wound a cosmic job description.
 
 `P2-CR-CH16` requires a boundary: Yan Mo's exact final objective, literal resurrection component, and full historical plan remain open. The secure result is narrower. His Zero project includes cultivating a new bearer toward a god-state, and Liang is selected through a pain-worth logic.
 
+The promise at E20 W888–891 includes the name Zero after a marked interval. Yan Mo says he will bring the addressee back to life (R20). That is a stronger commitment than merely hoping to restore a reputation. Nothing in the promise shows that Liang knows how an offer of godhood to him might serve that purpose.
+
 **SP13-05 — Yan Mo treats pain tolerance as political-theological fitness, confusing survival of suffering with moral capacity to bear sovereign power.**
 
 ---
 
-## 7. The unnamed evaluator: source control against convenient psychology
+## 7. Who calls the boy trash?
 
-The woman in Liang's E22 memory urges him to continue underwater, praises endurance, expresses disappointment, and calls him useless trash after failure.
+A woman calls attention to what the boy can do. Then she addresses him directly. He is still short of his limit. Hold on. Disappointment comes in a much quieter voice. Finally `没用的垃圾` (“useless trash”, E22 W915.500). The film lets the boy's hand striking the ice be heard very clearly from above it. Someone in a position to hear the knocks can make his effort to escape into evidence against him (S34).
 
-The source does not securely identify her as:
+DB English SDH 201, 205, 209 and 211 identify **his mother**. Family authority has positive support in that version. JA158–163 identifies a woman. The Mandarin gives no kin term and keeps the figures above the ice indistinct. Retain *evaluator* for what she does here. The relationship in the primary edition and the circumstances of the test remain open.
 
-- mother;
-- coach;
-- researcher;
-- caretaker;
-- relative;
-- institutional official.
+A person who could take the child's struggle as a reason to help him treats each effort as evidence he can bear more. Her disappointment makes her departure look like a verdict on his failure. Nothing here requires her to have designed it.
 
-The scene supports coercive conditioning. It does not support a settled family biography.
-
-This uncertainty matters because a familiar “abusive mother creates villain” interpretation would narrow the political problem unnecessarily. The evaluator may be familial or institutional; Season 1 does not decide.
-
-What the scene does establish is a structure that can operate in either setting:
-
-- an authority controls the test;
-- the child is denied authority over bodily limit;
-- encouragement continues until failure;
-- affection/approval is conditional on endurance;
-- failure produces ontological degradation.
-
-The document therefore uses **evaluator** rather than inventing a relation.
-
-The protected uncertainty is not an analytical weakness. It prevents the arc from being reduced to one bad household when the same pain-worth logic later reappears in audience cheering, hero competition, god-cultivation, and institutional arbitration.
+The household reading makes a particular kind of trust vulnerable. The test can hurt the child through the very voice he might hope to hear coming to help. Public encouragement will find a way of repeating the demand even if those calling out want him to live (§21).
 
 ---
 
 ## 8. Damage, not a universal pain meter
 
-Liang defines his local mechanic with `伤害`:
-
-> `无论什么伤害 / 都能加倍奉还`
->
-> **Whatever damage I receive, I can return it doubled.**
-
-He then adds that Fear is included.
-
-This resolves several E21 uncertainties and protects several others.
+`我的能力是无论什么伤害 / 都能加倍奉还` (“my ability is that whatever the harm / I can repay it double”, E22 W623.750–627.125). The addition of Fear runs across the expulsion. The noun lands on the view of **Nice** with his arms over his face. Mandarin gives the kind of harm and leaves the recipient implicit. The dub captions add a second person (S28–29).
 
 ### Secure
 
@@ -439,7 +378,7 @@ This resolves several E21 uncertainties and protects several others.
 - returned harm is described as doubled;
 - Fear qualifies as harm;
 - Liang deliberately solicits damage;
-- he can redirect returned Fear to a third party rather than automatically reflecting it to its source.
+- the discharge reaches a third person, Smile, as well as the injector, Nice (§17).
 
 ### Open
 
@@ -447,9 +386,9 @@ This resolves several E21 uncertainties and protects several others.
 - storage duration;
 - ceiling;
 - physiological cost;
-- whether every modality can be redirected;
+- whether Liang can choose where any returned harm goes,
 - whether the original modality is preserved;
-- targeting rule;
+- the possibility of automatic return towards the source, a broad discharge or an interception,
 - whether accumulated damage is discharged once or in segments;
 - whether “double” is exact measurement or character-level description.
 
@@ -504,20 +443,9 @@ Against Smile, Liang uses the same structure deliberately.
 
 He does not merely wait for Smile to attack. He authors the conditions under which the veteran will attack with maximum emotional intensity.
 
-He arrives holding a private pendant Smile is already searching for. He proves access to Smile's daughter without proving her condition. He escalates from accident to `遗物`—relic of the dead—to `骨灰`—ashes—and offers information only if Smile continues hitting him.
+Liang needs only to show evidence that Smile has reason to recognize. The father hits him with the helmet **before** Liang refers to something left by the dead. The first question is about the girl's whereabouts. By the time the second locket drops onto the yellow jacket the threat has a different tense (E21 W1179–1211, S17).
 
-The sequence is:
-
-`private object`
-→ `credible access`
-→ `unverified death claim`
-→ `grief/fear`
-→ `violence`
-→ `usable damage`.
-
-This is a sophisticated form of coercion because the lie need not become fact to become causal.
-
-Smile only needs to believe that his daughter may be dead or endangered.
+Liang makes the price of a location explicit. Beat him into submission and he will say where the ashes are buried. He actually raises his guard as he sets the condition. He has already whispered that he is a little short. A defence can both extend the beating and keep him in a position to answer it. Neither the claim about ashes nor the English version’s added role for Liang in the burial establishes the daughter's death (W1238–1250, S18).
 
 Liang is therefore more than a durable target. He is a **director of retaliatory scenes**. He creates an opponent whose violence will both feed his mechanic and make the opponent publicly easier to condemn.
 
@@ -544,7 +472,7 @@ His advice to Original Nice is exact:
 
 The advice works.
 
-Young Nice remembers practicing Smile's expression and identifying Smile as `我的英雄` / `僕のヒーロー`—his hero. The memory allows him to produce a more convincing smile than the commercial photoshoot can command directly.
+Asked by Wreck where he learned it, Nice calls Smile his childhood idol. “My hero” follows JA117. The Chinese has `我从小的偶像英雄微笑` (“my idol since I was little, the hero Smile”, E21 W608.750). In the mirror the practice looks ludicrous to his friend. The same wish lets Nice answer a request the photographer cannot make precise. In between, the teacher lets him stop smiling (S7–9).
 
 This matters because *To Be Hero X* repeatedly refuses the binary:
 
@@ -568,6 +496,8 @@ Smile has smiled publicly for decades.
 
 X remarks that the work must be exhausting. Smile says he has forgotten what tired feels like.
 
+One answer becomes two across a table covered first with food and then with empty cans. The quiet satisfaction when someone smiles back survives alongside the high, almost crying denial of happiness. Smile stretches his own cheeks and complains of being unable to cry. The joke allows him to say both things to X without requiring either man to retract anything in the morning (E21 W980–1023, S14).
+
 Liang later notices that Smile even threatens while smiling.
 
 These details do not prove hypocrisy. They show incorporation.
@@ -583,13 +513,7 @@ The smile has become:
 
 The distinction between spontaneous expression and occupational performance can no longer be cleanly located.
 
-That is the deeper meaning of Smile's local rule:
-
-> `只有保持微笑 / 我的力量才能被全部唤醒`
->
-> **Only while maintaining a smile can my power be fully awakened.**
-
-The Japanese witness specifies 100 percent output.
+`只有保持微笑 / 我的力量才能被全部唤醒` (“only by keeping a smile / can my strength be fully awakened”, E21 W1369.875–1371.875). JA292 specifies a hundred per cent. The forearm block at W1346.375 and an attempted counter precede the grin. A wrist bends further as it returns. What Smile claims about full strength makes room for defence in its absence (S19).
 
 The source does not settle whether the gate is:
 
@@ -611,17 +535,13 @@ Smile therefore becomes a limiting case of `P2-CR-F06`: performance can be since
 
 ---
 
-## 13. Family asymmetry: public warmth and the unsmiling daughter
+## 13. The photograph Smile shows X
 
-Smile's wife bought matching pendants for Smile and their daughter. The pendant he carries contains the daughter's photograph.
+A green disc swings in front of X's eyes. A photograph inside shows a girl by a Ferris wheel, her mouth almost straight. Smile says his wife bought two necklaces, one for him and one for their daughter. She reproached him for smiling at other people's children and scarcely looking at his own. The film gives her point a face. A child in yellow beams up at the younger Smile. The white hair and the earlier memory of practice make Original Nice a very strong candidate (E21 W1043–1067, S8, S15).
 
-The photograph is not smiling.
+Why choose this picture? According to Smile she said there was no photograph of the girl smiling. The dub captions specify a solo picture. The distinction will matter when Liang opens a second case. Even a reader inclined to take the reproach literally has to hear it through two people. Smile can tell X what she said. He cannot give him the inventory of pictures that existed at the time.
 
-Smile explains why his wife chose it:
-
-> because he was always smiling at other people's children, while there was not a single photograph of his own daughter smiling.
-
-This establishes a family-recognized asymmetry.
+The story establishes a wound in the household.
 
 It does **not** establish:
 
@@ -645,35 +565,23 @@ First, public warmth is not necessarily false. Children may genuinely receive co
 
 Second, real public benefit does not settle the cost imposed on the intimate relations expected to absorb the bearer's absence, fatigue, or continuous public availability.
 
-Smile's family wound resembles Qīng's public-need problem and Little Johnny's emotional-labor capture, but the cases should not be collapsed. Smile is an adult veteran with agency and decades of incorporation; the full employment/contract history is not supplied.
+Qīng’s vigilance and Little Johnny’s work of keeping other people happy also cost time that someone close might have needed. In Smile’s case there is a long career and a child now grown. Its duration in decades is an estimate in conversation (S6, S13). No employment history accounts for every absence.
 
 ---
 
-## 14. The pendant: private provenance, weaponized evidence, memorial trace
+## 14. The photograph Liang shows Smile
 
-The pendant is the arc's principal object because its meaning changes with relational use.
+A single missing locket would make the ambush very easy to explain. The film takes a more disturbing route.
 
-### State one — family object
+**Before the offer.** Smile drops a bag in a bin, looks about for witnesses and takes off a stifling helmet. His hands are occupied. Withdraw the finding of a search in the earlier E21 motion account. The sequence starts earlier than that clip and supplies another object of anxiety. He has just gone to some lengths to protect his friend's anonymity (S12, S16).
 
-A wife/daughter relation carried close to Smile's body.
+**What Liang knows.** The disc he dangles is purple. He shows a picture of a younger Smile with a grinning girl in a sunhat. A change of light could alter the colour of one case. It could hardly supply the man, the hat and the grin. The distribution in §13 makes the daughter's matching piece the strong reading. That identification would give Liang a way to make his account of the child's fate credible without ever having to put himself in her presence (E21 W1159–1211, S17).
 
-### State two — missing object
+**What Smile can hold.** The loop rises above his head. When the shot changes, a purple case drops onto yellow. The cut hides the passage of the loop. The locket does more than make a threat convincing. It gives Smile a likeness of himself as a father at precisely the moment he can do least with that power. By the time his hands are free to use the strength the smile allows him, he is fighting a man who wants to be hit.
 
-The E21 retrospective motion audit shows Smile already searching for it before Liang appears. Its absence has causal force before the adversary speaks.
+**What X takes away.** After Smile's death X reaches down. Across a cut a cord is already over his fingers. The design, colour and placement favour the second piece. The palm opens, the case stays closed. His friendship with Smile gives the recovery the weight of a memorial. Even if he heard the whole family story, X has no demonstrated access to the photograph that Liang showed Smile (E22 W1345–1358, W1388.125, S49–51).
 
-### State three — weaponized evidence
-
-Liang's possession proves access. He uses the photograph to make unverified catastrophe believable.
-
-### State four — residue within death
-
-After Smile's body is catastrophically destroyed, the object remains in the Fear-stained remains.
-
-### State five — recovered memorial
-
-X reaches into the remains and retrieves it. E21 has already established X and Smile as private friends, making memorial/provenance interpretation stronger than a generic evidence-collection reading.
-
-The object therefore demonstrates `P2-CR-N09` and `P2-CR-F09`:
+The pair of lockets gives `P2-CR-N09` and `P2-CR-F09` a precise test.
 
 > **A small indexed object can preserve a private causal person against the enormous public sign that outlives him.**
 
@@ -685,7 +593,7 @@ X interrupts violence and leaves relation materially recoverable.
 
 The source does not show X's final disposition of the pendant. It does not show a handoff to Nice or Smile's family. That remains open.
 
-**SP13-09 — The pendant survives Smile's public sign and body as a provenance-bearing object whose ethics depend on whether relation is weaponized or preserved.**
+**SP13-09.** Family evidence passes through two encounters. Liang uses one photograph to incite violence. X probably holds the case in which Liang showed the picture. Its contents now are unseen. What preserves the family relation for the viewer could remain unread by its holder.
 
 ---
 
@@ -730,11 +638,9 @@ X's answer is a precarious yes at the personal level and an unresolved problem a
 
 Specialist 06 is the canonical full treatment of Original Nice. This document uses him only where the Smile/Liang collision makes his role unavoidable.
 
-Young Nice describes Smile's lesson as `信仰`—faith, belief, or sustaining conviction:
+Smile explains what a hero needs. To become an object of faith carries a risk of forgetting what one believes in oneself. Even a simple smile can be that object. The first person in the last clause belongs to **Smile**, speaking of what sustains him. The film gives the place where his answer lands to the smiling face of the child (E22 W386.875–409.250, S25).
 
-> even if that faith is only a simple smile, it is what keeps him going.
-
-Smile therefore supplies an alternative heroic lineage to Shang De.
+Nice did name his childhood idol in the exchange with Wreck. The remembered lesson can do the work of a profession of faith in Smile without supplying a second such declaration by Nice. Two adults who have put their hands on him offer him different accounts of what he might become (E21 S8–10, E22 S25–26).
 
 Smile says:
 
@@ -744,14 +650,14 @@ Smile says:
 
 Shang De says:
 
-- the natural smile is cheap;
-- Nice exists as revenge weapon/machine;
+- the smile on offer is cheap,
+- a weapon for revenge is needed,
 - he is not being raised to become a hero;
 - Smile and other people may become stepping stones.
 
 E22 places Nice between those lineages.
 
-The motion audit confirms that Nice violates Shang De's literal timing order. He acts before Smile and Liang produce a winner and injects Liang, not Smile.
+A grip on a tube survives the excursion into memory and the ordeal in the spotlight. Nice activates a weapon he already holds. The fight is still undecided. He injects Liang while both the man's hands are at Smile's gloves. Shang De had told him to wait and inject the winner (S23–27).
 
 The immediately preceding faith montage makes sparing Smile a high-confidence motive.
 
@@ -759,27 +665,17 @@ But Nice uses Shang De's Fear injector. His partial rebellion remains inside the
 
 This is why the result is tragedy rather than clean emancipation.
 
-> **Nice acts from authentic attachment with an instrument whose mechanics and political consequences he does not understand.**
+> **His attachment gives Nice a reason to act early. His employer has supplied the means for a different end.**
 
 ---
 
 ## 17. Agency without omniscience: protective disobedience causes catastrophe
 
-Liang can return received Fear and direct it to a third party.
+Liang declares that he can return harm double. A jet crosses Nice's cape, chest and boot. The word Fear sounds as Nice shields his face. He checks his hands and looks up. Smile is in front of him with a stain already on his arm. His collar is turning purple before Liang tells him that it is his turn to taste the pain of Fear (E22 W623.750–660.375, S28–29).
 
-Nice does not appear to know this.
+That order overturns an important inference. The satisfaction with which Liang addresses Smile can be a response to an outcome he sees. It cannot show by itself that he chose a target in advance. A directed hit, a broad discharge and a return towards Nice that Smile partly intercepts all remain possible. The order of **revelation** is secure. The order of contact stays hidden.
 
-The motion sequence shows surprise after Liang explains the rule. It rejects the darker claim that Nice knowingly chose Liang in order to corrupt Smile.
-
-The stronger model is:
-
-`private faith survives`
-→ `Nice selectively disobeys Shang De`
-→ `Nice still uses covert Fear violence`
-→ `Liang receives Fear`
-→ `hidden return rule redirects Fear`
-→ `Smile is corrupted`
-→ `protective choice helps kill the person protected`.
+Nice has seen enough to know the device can do harm. Surprise, the question to Smile and the preceding memory make a plan to cause this particular result very unlikely. A hope of sparing Smile fits the choice of target. An attempt to exploit a vulnerable opponent fits the timing too. Both can be true.
 
 This is **agency without omniscience**.
 
@@ -787,10 +683,10 @@ Nice remains responsible for deploying Fear. Constrained agency is not innocence
 
 But moral evaluation must distinguish:
 
-- intended protection;
+- the likely intention to protect,
 - chosen unethical means;
-- unavailable mechanical knowledge;
-- catastrophic unforeseen result.
+- what Nice may have known about the return,
+- the apparent shock at the result.
 
 The sequence also proves that good motive cannot make a coercive infrastructure safe. Nice attempts to use Shang De's weapon against Shang De's preferred target logic. The weapon remains embedded in a larger affective system that exceeds his control.
 
@@ -798,7 +694,7 @@ The sequence also proves that good motive cannot make a coercive infrastructure 
 
 ## 18. Fear returns to the identity axis
 
-Liang says that Fear counts as damage. He redirects the returned Fear toward Smile.
+Returned Fear reaches Smile. At first he treats the dark stain as a little dirty water. His laugh reassures the younger man just as the stain reaches his neck (S29–30).
 
 The transformation is progressive.
 
@@ -812,21 +708,9 @@ Fear does not assign Smile an unrelated monster identity.
 
 It occupies the structure already organizing him.
 
-The man whose public function is smiling becomes terrified of laughter:
+`刚才是谁在嘲笑我` (“who was laughing at me just now?”, E22 W689.875–692.250). The face extends beyond the body, the teeth on a helmet supply a mouth, the voice has a rough second edge. Smile attacks Nice. Liang applauds and laughs. The helmet turns and the next attack is on Liang (S30–31).
 
-> `刚才是谁在嘲笑我`
->
-> **Who was mocking me?**
-
-> `不许笑`
->
-> **Don't laugh.**
-
-> `不许嘲笑我`
->
-> **Don't mock me.**
-
-The distinction between smiling with and being laughed at collapses.
+`不许笑 / 不许嘲笑我` (“no laughing / don't laugh at me”, W822.625–824.625, S33). The demand to know who was laughing matters because the answer can change. Someone can bring the blows down on himself by treating the spectacle as a good performance. A smile returned by someone else used to tell the teacher his own smile had worked. He can now take the same response as derision.
 
 This strengthens `P2-CR-M08` and the affect-axis corruption model:
 
@@ -866,27 +750,13 @@ It is the occupational sign surviving as alienated residue.
 
 ---
 
-## 20. The crowd is not irrational; it is causally cropped
+## 20. The evidence available at the rail
 
-The spectators see a sequence that supports a plausible immediate judgment:
+The first cry of recognition gives Liang a title, *hero*, before anyone can be confident he is winning. Then comes the correction. It looks as though he is taking a one-sided beating. A woman spots Nice. A man wants to know why he is standing there when someone needs help (E22 W768–810, S32). A little earlier the man in white was down in a hollow struggling to see straight.
 
-- a monstrous black/red Smile-form attacks Liang;
-- Liang is visibly suffering;
-- Nice stands nearby without clearly explaining himself;
-- Nice later attacks Liang;
-- X intervenes.
+After the killing, someone makes those two views into a case against Nice. First he stood by and left someone to die. Now he has attacked someone himself. On a phone the live picture already has questions moving across it about whether that second event happened. A woman cheers Nice even as men call for his death (W1042–1054, W1103–1121, S39–41).
 
-They do not see:
-
-- Yan Mo's cultivation;
-- the missing pendant strategy;
-- Liang's deliberate solicitation of damage;
-- Shang De's plan;
-- Nice's selective disobedience;
-- the Fear injection;
-- the third-party return mechanic;
-- Smile's private family wound;
-- Nice's childhood faith.
+A spectator can have a very good view of the blow and very little idea of the provocation. No public account here supplies the family bargain, the instruction to wait, the injection and the return together. There is no need to presume a single audience, a single recording or complete ignorance of every earlier event.
 
 The crowd's judgment is therefore not evidence-free.
 
@@ -914,31 +784,11 @@ The child hears:
 - disappointment;
 - useless trash.
 
-The adult hears:
+The calls from the rail ask the adult to get up and take his opponent out. The callers have good reason to want him to survive. Like the woman above the ice, they take continued effort as the answer to visible suffering.
 
-- come on, Liang Long;
-- get up;
-- take him down.
+**The timing limits the analogy.** By W925.500 Liang’s eyes are lit. At W937.500 his back is already dark. The cut to the rail comes at W939.708, the first call caption at W939.917 and the hands part at W945.125. The calls could help him break the hold. They arrive too late to explain the onset of the change (S35).
 
-The emotional valence is different.
-
-The present crowd wants Liang to survive and defeat an apparent threat. Their support is not equivalent to the evaluator's cruelty.
-
-The formal grammar is nevertheless continuous:
-
-> **worth is demonstrated by continuing through pain.**
-
-The crowd's affirmation therefore feels familiar enough to activate rather than revise Liang's pain-worth system.
-
-He succeeds, then applies the old verdict outward:
-
-> `消失吧垃圾`
->
-> **Disappear, trash.**
-
-The difference between childhood and adulthood is not that the evaluative structure has ended.
-
-It is that adult Liang can now return the verdict.
+`消失吧 垃圾` (“disappear, trash”, E22 W954.375–955.500). The adult's voice can now give the judgment the child received. DB SDH 226–227 labels a third maternal insult, then gives “Die!” in a separate cue. Use the two parts of Liang’s own shout in Mandarin for the claim that he turns her words against Smile (S36).
 
 The edit makes his mechanic, psychology, and public heroization converge:
 
@@ -952,7 +802,7 @@ The edit makes his mechanic, psychology, and public heroization converge:
 
 Liang kills Smile.
 
-The motion audit confirms catastrophic bodily dismemberment, not uncertain incapacitation.
+At the impact the picture cuts to a fist breaking the ice from underneath. In the fight a huge luminous grin comes apart. Masses fall, a dark covering recedes and a recognisable body remains. The death is strongly established. The composition of each falling piece and extent of bodily separation are much harder to tell (S36–37, S49).
 
 A morally adequate account must state two facts together.
 
@@ -962,7 +812,7 @@ The corrupted form attacks. Public emergency is real. Stopping him is not merely
 
 ### Fact two — Liang helped manufacture the conditions of killability
 
-He weaponized the daughter relation, solicited violence, redirected Fear, publicly recoded Smile as trash, and delivered the terminal attack.
+He used a picture very likely to be of Smile’s daughter, invited the blows, taunted Smile as the returned Fear spread, called him trash and delivered the fatal attack. This case stands even if the discharge had no chosen destination.
 
 This is why “Liang saved everyone from a monster” and “Liang murdered Smile” each become incomplete when used alone.
 
@@ -985,24 +835,15 @@ It denies that emergency efficacy alone settles responsibility for the emergency
 
 Smile's death produces explicit bereavement in Nice.
 
-He freezes before the remains, initiates the subsequent attack on Liang, and later collapses crying beside the body. X retrieves the pendant while Nice's perfect posture fails completely.
+After the death he closes the distance to Liang and lands the first blow of their new exchange. A raised fist isolated against red and Liang’s advance leave room for anticipation of danger. In the wider view there is still space between them. Nice has to cross it (W1006–1024, S38).
 
-This establishes the depth of the attachment.
+The later collapse beside Smile lends considerable force to a reading of the blow as revenge. The English captions give Nice a broken apology. In the Mandarin performance there are gasps, sobs, a long wail and no clear words of apology (S49–50). Attachment is easier to establish than the apportionment of guilt.
 
 It also establishes the limit of recognition.
 
 Smile had recognized the aspiring hero beneath Shang De's weapon. Nice's faith in Smile had altered his conduct. Yet neither fact supplies an exit structure after Smile dies.
 
-Nice responds through the revenge grammar Shang De installed:
-
-> the person I love has been killed;
-> therefore I must return the injury.
-
-Liang immediately replies:
-
-> `谢谢你给了我还手的理由`
->
-> **Thank you for giving me a reason to hit back.**
+Taking revenge would bring him painfully close to the purpose for which Shang De claims to have shaped him. Liang needs no access to that history to make use of the punch. First a soft insult, then `谢谢你给了我还手的理由` (“thank you for giving me a reason to hit back”, W1038.375).
 
 One revenge becomes authorization for another.
 
@@ -1014,11 +855,9 @@ Recognition can alter action.
 
 Neither is sufficient to defeat institutional capture.
 
-The same attachment that initially helps Nice resist Shang De later becomes the channel through which Shang De's revenge identity reasserts itself.
+The possibility matters precisely because the attachment which gave him reason to resist Shang De is genuine.
 
-This is not because the attachment was false.
-
-It is because bereavement removes the person who gave the attachment an alternative ethical direction.
+Bereavement takes away the very person who had given that attachment another direction.
 
 ---
 
@@ -1043,7 +882,7 @@ This shows that the punitive structure is not automatic reflex.
 
 Liang narrates violence into a form he experiences as repayment.
 
-The distinction matters because it marks responsibility at the level of interpretation. He does not merely discharge stored energy. He decides what the other's act means and what it entitles him to return.
+The distinction matters because it marks responsibility at the level of interpretation. He decides what the other's act means and what it entitles him to return.
 
 The adult evaluator therefore lives inside his moral language:
 
@@ -1060,7 +899,7 @@ Punitive heroism depends on this interpretive step. Public applause and later Co
 
 Liang's structure is reciprocal:
 
-`damage in → double damage out`.
+`injury → claim to repayment at twice the cost`.
 
 Nice's grief enters the same structure:
 
@@ -1070,17 +909,15 @@ X does not win by returning a still greater equivalent injury.
 
 He changes the representational category of the encounter.
 
-Continuous E22 motion shows Liang reduced from ordinary embodied combat into a manipulable image-object/cel-like state that X can handle, crumple, and discard before Liang reconstitutes in water.
+The snap heard when Nice vanishes matches four in X’s descent and a sixth in the attack on X. There is no visible triggering hand at the rescue. In the last attack the moving hand that takes hold of the image comes well after the sound. A drawing holds for 42 frames. X folds it, carries it to the rail and throws it away. The wad floats until a second disturbance. Liang comes up gasping, restored to a body and still drawn (E22 W1164–1271, S42–47).
 
 The exact metaphysical description remains bounded. `P2-CR-M15` uses **representational sovereignty** because X demonstrates authority across multiple image, planar, spatial, object, and shared-history states. E22 does not prove fourth-wall awareness or omnipotence.
 
-The formal contrast is nevertheless exact:
-
-> **X does not beat the retaliation loop at its own arithmetic. He exits the ontology in which Liang can demand reciprocal damage.**
+Liang gets no visible purchase on a person who can handle the image of a punch without receiving the punch. That leaves the status of an injury to the image open. No arithmetic in the scene establishes an exemption from the rule of return.
 
 That is why X's ordinary annoyance matters. He does not require Liang's suffering to validate his own injury, status, or moral seriousness.
 
-But the interruption creates another danger. The crowd immediately calls X `神`—god. The anti-retaliatory figure becomes the object of apotheotic language.
+At the rail one person asks how Liang ended up in the water. Praise for X gives way to `他就是神` (“he is a god”, W1280.500). This is a particular speaker's answer to the spectacle. Another voice appreciates his looks or style (S48).
 
 The season therefore refuses an easy solution:
 
@@ -1094,7 +931,7 @@ The season therefore refuses an easy solution:
 
 After stopping Liang, X returns to Smile's remains.
 
-He retrieves the pendant.
+He reaches down and is next seen holding the corded disc discussed in §14.
 
 He remains near Nice's grief.
 
@@ -1106,7 +943,7 @@ This limited action matters because the arc is saturated with actors who appropr
 
 - Yan Mo uses Liang's pain as god-cultivation material;
 - Liang uses Smile's family pain as combat fuel;
-- Shang De uses Nice's grief as revenge infrastructure;
+- Nice's own loss can give him a reason to become the weapon Shang De wanted,
 - the crowd uses visible injury to produce a moral story;
 - the Commission later uses the event to produce ranking continuity.
 
@@ -1128,7 +965,7 @@ The distinction becomes analytically useful after E22.
 
 Liang Long is the child and adult shaped by endurance, humiliation, punitive classification, and Yan Mo's cultivation.
 
-Dragon Boy is the public figure produced when the hero system makes that history legible through one usable event:
+By the time the people on the bridge see him win, they already have a name for the fighter. What the system gains is one event that can stand for the whole career.
 
 > he defeated the Fear-consumed Smile.
 
@@ -1152,7 +989,7 @@ It leaves largely invisible:
 - Yan Mo's project;
 - the pendant strategy;
 - deliberate damage solicitation;
-- Fear redirection;
+- the discharge that reaches Nice and Smile,
 - trash/cleanup ideology;
 - responsibility for producing Smile's state.
 
@@ -1180,7 +1017,7 @@ The excluded chain includes:
 - Yan Mo's cultivation;
 - Shang De's sabotage order;
 - Nice's Fear injection;
-- Liang's third-party return;
+- how Fear reaches both Smile and Nice,
 - the family attack;
 - deliberate killing;
 - Nice's grief.
@@ -1201,17 +1038,19 @@ What the source does establish is the result: Smile's death becomes compatible w
 
 ## 29. Rank three: endurance becomes elite authority
 
-Liang begins E21 at rank twelve.
+Smile places Liang twelfth during the confrontation in E21 (S19). The opening gives no such rank.
 
 He enters E24 at rank three.
+
+In front of the microphones that result needed defending. At the entrance it can look effortless. One bare foot over the knee, hands behind his head, stretching even as he rises. The audience can find him taking his ease on either side of 128 pictures in which the sound of the crowd falls away. Yan bends before a disc of light. E-Soul behind him. The interruption brings Liang's sponsor back to his triumph in a position of supplication, without dating the act or giving E-Soul a place in the welcome (Z100–101).
 
 The rise is extraordinary not only numerically but symbolically.
 
 Yan Mo promised to make everyone remember Liang's name. The system fulfills that promise through the very event Yan Mo helped engineer.
 
-The public and institutional chain becomes:
+The sequence visible to the viewer runs across several audiences.
 
-`viral stranger`
+`stranger filmed for a proposed post`
 → `god candidate`
 → `attacked apparent victim`
 → `fighter against Fear-monster`
@@ -1274,9 +1113,9 @@ X's intervention demonstrates a nonlethal asymmetric alternative in that moment,
 
 ## 31. Smile's death as Original Nice's later Fear template
 
-E23 confirms that Smile's death remains active inside Original Nice's subsequent contamination.
+In the later view of Liang's blow the helmet is off to one side and Smile's own grin in view. At W1136.750 Nice's face is clear. By W1137 a purple mark on the cheek, others at the brow and hair. His face is clear again as he takes the pose from an advertisement (Z79). E22 had shown streaks past the eye. A stronger case now for material actually reaching Nice when Smile died.
 
-Nice panics that he does not want to die “like that.” The motion context strongly anchors `那个样子` to the recently witnessed Fear-corrupted death of Smile.
+A different view after the axe comes back in E23 (U33–33b). Dark material on both the arms he folded when he left the dog and the girl to their fate. His face comes back into view after contact. He denies that Fear can eat away at him. Then the panic about dying `那个样子` (like that). Smile is a compelling referent. A name would settle it. At W1423 Nice can still only tell Shang De he **seems** to be infected (U36b). Strong evidence of exposure on separate occasions. No exclusive point of infection or measure of the part each played.
 
 His deeper fear becomes:
 
@@ -1296,7 +1135,9 @@ After death:
 
 This is one reason Smile's death belongs inside the multicausal account of Original Nice's suicide. It does not provide the sole cause. It gives Nice a concrete image of what role collapse can do.
 
-`P2-CR-C06` protects the weighting question. Shang De, Fear engineering, perfection pressure, grief, contamination, prior violence, public judgment, and identity foreclosure all remain relevant.
+E24 even puts two slippers into the argument about becoming a devil (Z11). Compare the empty place at supper (Z6). Both men had bear slippers in E21. The association with the dead friend is very strong. No identification of a wearer's feet or certainty that the pictures are X's own recollection. Smile remains someone whose absence from dinner matters before the conversation can make him an example of anything.
+
+`P2-CR-C06` protects the weighting question. Shang De's claim to have engineered perfection with Fear, perfection pressure, grief, probable contamination, prior violence, public judgment, and identity foreclosure all remain relevant.
 
 ---
 
@@ -1314,7 +1155,7 @@ But private provenance survives in three routes:
 
 1. **Nice's faith and bereavement** — evidence that Smile mattered as a chosen heroic model rather than only a celebrity.
 2. **X's friendship and pendant recovery** — evidence that Smile existed outside public affective labor.
-3. **the family photograph** — evidence of a relation whose asymmetry the hero image could not contain.
+3. **Two photographs** preserve different moments of a relation whose cost was real enough for Smile to bring up with a friend.
 
 This is posthumous recognition, not restoration.
 
@@ -1332,17 +1173,17 @@ It is:
 
 ## 33. Smile's family is not evidence for a simple neglect verdict
 
-The unsmiling daughter photograph and wife's reproach invite moral judgment.
+The first photograph and the reported reproach invite moral judgment. The second is a check on its reach.
 
 A responsible synthesis must resist overcompletion.
 
 The source establishes:
 
 - wife/daughter relation;
-- matching pendants;
+- two gifts, likely a pair,
 - a photograph chosen deliberately;
-- no smiling photograph of the daughter;
-- family awareness of the asymmetry between public smiling and private memory.
+- a second image of a smiling child with her likely father (§§13–14),
+- his wife's reproach about the difference between public smiling and private memory as Smile reports it.
 
 It does not establish:
 
@@ -1375,12 +1216,12 @@ His endurance conditioning helps explain:
 - internalized trash vocabulary;
 - attraction to Yan Mo's promise;
 - need to return injury;
-- response to public cheering.
+- the resonance between encouragement at the rail and the childhood demand.
 
 It does not excuse:
 
 - weaponizing Smile's daughter;
-- deliberate Fear redirection;
+- taunting Smile as Fear spreads,
 - dehumanizing target language;
 - terminal violence;
 - willingness to seek godhood as universal cleanup authority.
@@ -1401,7 +1242,7 @@ This is especially important because hero society rewards the result. Without th
 |---|---|---|---|---|
 | **Liang Long / Dragon Boy** | credential, stored debt, proof of worth | return it doubled; classify opponent as trash | punitive purification and endless escalation | biography can be known; no mature self-revision yet established |
 | **Smile** | exhaustion and private cost hidden beneath public affect | rebuild the smile and continue functioning | authentic gift becomes compulsory labor and attack surface | private friendship, family object, genuine pedagogy |
-| **Original Nice** | capture, grief, perfection pressure, failed protection | selective disobedience, then revenge, then identity foreclosure | attachment becomes channel for imposed revenge script | ability to remember Smile and act from relation, but no exit structure |
+| **Original Nice** | capture, grief, perfection pressure, failed protection | selective disobedience, then apparent retaliation, then identity foreclosure | attachment becomes channel for imposed revenge script | ability to remember Smile and act from relation, but no exit structure |
 | **X** | inconvenience and risk not treated as moral debt | interrupt the exchange, preserve private role boundary | asymmetric sovereignty and apotheosis risk | ordinary labor, friendship, refusal of total role |
 
 The table does not make X morally superior in every domain or imply that his power is scalable governance.
@@ -1432,10 +1273,10 @@ The arc frequently places pain and Fear together, but they should remain analyti
 ### Fear
 
 - socially generated but materially consequential affect;
-- hidden engineering substrate for Nice;
+- the material Shang De claims to have used to build Nice’s persona (E20 R12, E22 S26),
 - transferable damage for Liang;
 - corruption of Smile's existing identity axis;
-- later contamination of Nice;
+- probable contamination of Nice,
 - historical residue linked to Zero.
 
 Liang's ability links them locally because Fear can count as damage.
@@ -1493,7 +1334,7 @@ Shang De's strategy assumes the same opening can become a stepping stone for Nic
 
 The battle is therefore economically and politically overdetermined before either man attacks.
 
-Smile is not targeted only because Liang hates him or because Nice wants revenge. He is a **position** in a ranked market whose deeply rooted image is stable while his body is comparatively accessible.
+Smile occupies a valuable position, and the person who holds it is relatively easy to reach. That combination makes him useful to two different projects without any need to attribute prior hatred to Liang or Shang De's grievance to Nice.
 
 Liang's pain becomes rankable capital when:
 
@@ -1508,15 +1349,9 @@ This is why the tournament can function simultaneously as constitutional safety 
 
 ## 39. The visibility gradient: why Smile is vulnerable despite durable Trust
 
-Yan Mo does not choose the most hated or weakest target.
+Yan Mo and Liang compare what an attack on each person would cost and what it might achieve (E21 W390–526, S5–7).
 
-He maps different forms of visibility:
-
-- Luo Li and Little Johnny are too hot in current public attention;
-- Queen and Lucky Cyan move through crowds;
-- X is difficult to locate;
-- Commission symbols carry institutional retaliation risk;
-- Smile possesses entrenched reputation but low current salience.
+Liang wants to remove a pair of newcomers. Yan thinks the very excitement that got Luo Li and Little Johnny noticed will consume them. Going after the tenth-ranked Firm Man would alert the Commission. Liang complains of crowds around the other two, very likely Queen and Qīng, and of being unable even to locate X. Smile still has an entrenched place and little of the immediate protection that a crowd might supply.
 
 Smile's image is too deeply rooted for shallow scandal.
 
@@ -1532,7 +1367,7 @@ This is another sense in which the sign exceeds the person before Fear makes the
 
 ---
 
-## 40. Formal grammar: marked body, polished face, red grin, white glove
+## 40. The marked body, the polished face, the red grin and the pale hand
 
 The arc organizes its ethical argument through bodies and surfaces.
 
@@ -1564,7 +1399,7 @@ The arc organizes its ethical argument through bodies and surfaces.
 ### X
 
 - saturated pop-art/planar authority;
-- white glove reaching into black residue;
+- nails visible as the hand closes round a link to Smile’s family (S50),
 - casual body refusing the emotional arithmetic of the others.
 
 These are not universal color codes. `P2-CR-F10` protects local context.
@@ -1620,7 +1455,7 @@ The source-language contrast makes the philosophical field legible without requi
 
 > return damage; maintain affect; instrumentalize affect; clock out.
 
-Fine acoustic analysis remains deferred under `P2-CR-F16`. This specialist does not claim systematic pitch, timbre, breath, or score findings beyond the motion/evidence audits already stabilized.
+For the constriction of Smile’s voice as he pulls his cheeks, Liang's mock thanks and X’s almost breathed dismissal see S14, S38 and S46. `P2-CR-F16` still limits generalization beyond directly heard samples.
 
 ---
 
@@ -1632,9 +1467,9 @@ The motion evidence allows the title to operate at several levels.
 
 - Smile performs one final heroic reassembly of the expression required for full power.
 - Fear preserves the grin after the affective correspondence has collapsed.
-- Liang destroys the body while the sign remains visually dominant.
+- as the dark mass recedes a human face comes back with the corners of the mouth already raised (S49),
 - Nice's sustaining private faith loses its living bearer.
-- the pendant preserves a different, unsmiling family image.
+- one family photograph offers a counterexample to the reported absence of a smile. X never opens the locket on screen in this passage.
 
 The “last smile” is therefore not simply the last time a happy man smiles.
 
@@ -1673,7 +1508,7 @@ The punitive thesis survives and becomes more precise through:
 - Yan Mo's pain-as-godhood doctrine;
 - local `伤害 / 加倍奉还` mechanic;
 - deliberate provocation;
-- Fear redirection;
+- the return of Fear to the scene through Liang,
 - E24 arbitration and rank three.
 
 The required revision is mechanical and institutional. Liang does not have a universal pain-to-power law. His ability returns received damage, with Fear locally qualifying as damage. Public legitimacy is not merely “people liked him”; it is produced through strategically incomplete visibility followed by Commission arbitration.
@@ -1706,18 +1541,18 @@ V2's strongest grammar change is therefore:
 |---|---|---|---|
 | `SP13-01` | Punitive heroism joins pain-worth, retaliation-as-repayment, causally cropped visibility, and institutional authority. | `INT/F-DLG/F-INST` | High interpretive model |
 | `SP13-02` | Broadcast delay makes public qualification precede restored provenance. | `SRC/INT` | High |
-| `SP13-03` | Liang moves from platform-authored joke hero to Yan Mo's top-down god candidate. | `F-DLG/F-VIS` | High |
-| `SP13-04` | Adult trash/cleanup language is identification with the evaluator who degraded child Liang. | `F-DLG/F-MOTION/INT` | High developmental link; evaluator identity open |
+| `SP13-03` | Men with a phone propose a name for the swimmer. Yan Mo promises to make the name Liang gives him famous. | `F-DLG/F-VIS` | High, actual posting open (S2–4) |
+| `SP13-04` | Liang takes up the position of his childhood judge, repeating her insult against the man he is about to kill. | `F-DLG/F-MOTION/INT` | Strong echo, identification inferred. DB SDH identifies a mother, Mandarin leaves kinship open. |
 | `SP13-05` | Yan Mo mistakes pain endurance for fitness to hold godlike sovereignty. | `F-DLG/INT` | High interpretation; final project open |
 | `SP13-06` | Liang's mechanic is bounded damage-return; “pain” is thematic and not a universal numeric stat. | `F-DLG/F-MECH/SRC` | High |
 | `SP13-07` | Liang authors provocations that induce usable violence and moral permission to retaliate. | `F-MOTION/INT` | High |
 | `SP13-08` | Smile's authentic affect becomes compulsory labor without becoming retroactively fake. | `F-DLG/F-VIS/INT` | High |
-| `SP13-09` | The pendant changes from family object to weaponized evidence to memorial provenance. | `F-VIS/F-MOTION/INT` | High; final disposition open |
+| `SP13-09` | The paired lockets preserve a history that helps Liang elicit violence and gives X’s recovery the weight of a memorial. | `F-VIS/F-MOTION/INT` | Strong relation, probable second piece, contents and disposition open. |
 | `SP13-10` | Fear progressively occupies Smile's existing sign until the grin exceeds bearer legibility. | `F-MOTION/F-MECH/INT` | High locally; not universal law |
 | `SP13-11` | The crowd's moral error is structured by incomplete visibility rather than simple irrationality. | `F-VIS/F-DLG/INT` | High |
 | `SP13-12` | Smile's killing stops a real threat that Liang substantially helped manufacture. | `F-MOTION/INT` | High event/causal judgment |
 | `SP13-13` | E24 converts distributed catastrophe into administratively usable rank-three qualification. | `F-DLG/F-INST/INT` | High result; review procedure open |
-| `SP13-14` | Liang's biography explains punitive repetition without absolving adult provocation, Fear redirection, dehumanization, and killing. | `INT` | High ethical distinction |
+| `SP13-14` | Liang's biography explains punitive repetition without absolving the provocation, dehumanization or killing. | `INT` | High ethical distinction even with the aim of the discharge open. |
 | `SP13-15` | Smile's public generosity, compulsory labor, family cost, danger, death, and private provenance must be held together rather than purified into one verdict. | `INT/F-DLG/F-VIS` | High synthesis |
 | `SP13-16` | X interrupts the retaliation loop by changing representational category, but the crowd's god-language transfers the problem from retaliation to sovereignty. | `F-MOTION/F-DLG/INT` | High contrast; X ontology/constitution open |
 
@@ -1727,17 +1562,17 @@ V2's strongest grammar change is therefore:
 
 | Domain | Safe mature formulation | Prohibited overreach |
 |---|---|---|
-| **Liang mechanic** | Received `伤害` can be returned doubled; Fear qualifies; third-party Fear targeting is demonstrated. | universal pain-to-power law; exact equation, ceiling, storage, or cost |
-| **Liang psychology** | Coercive endurance and trash classification form a pain-worth logic later cultivated by Yan Mo. | trauma determinism; evaluator identified as mother/coach without source |
-| **Liang ethics** | He weaponizes private grief, provokes violence, redirects Fear, kills Smile, and seeks godhood as cleanup authority. | biography as exculpation; every action reduced to involuntary mechanic |
-| **Smile power** | Maintaining a smile is required for full/100-percent output. | exact facial/affective/Trust sub-mechanism |
+| **Liang mechanic** | He says he can repay harm double. Fear counts. Nice and Smile are splashed. | Choice of destination, exclusion of reflection, exact equation or cost. |
+| **Liang psychology** | Coercive endurance and the insult over the ice inform his conduct. | Trauma determinism or importing the dub’s mother identification into Mandarin as fact. |
+| **Liang ethics** | He exploits the photograph, provokes violence, taunts Smile, kills him and wants the power to dispose of people. | An involuntary discharge would excuse those choices. |
+| **Smile power** | Smile calls the expression necessary for full power. JA292 gives a percentage. | A meter, total powerlessness or an exact mechanism. |
 | **Smile authenticity** | His pedagogy and public affect can be genuine while becoming compulsory labor. | public smile wholly fake; private self wholly pure |
-| **Smile family** | Family recognized asymmetry between smiles distributed publicly and the unsmiling daughter photograph. | confirmed neglect, abuse, divorce, death, or total family history |
+| **Smile family** | His wife’s reproach as he recounts it, tested against two pictures. | Absence of any smiling picture, neglect, divorce or death. |
 | **Fear-Smile** | Returned Fear progressively occupies Smile's existing identity axis and makes ridicule terror central. | unrelated monster replacing Smile; universal affect-corruption formula |
-| **Nice relation** | Smile is sustaining faith; Nice acts early against Liang with high-confidence protective motive, then grieves and retaliates. | Nice knowingly planned Smile's corruption; Smile attachment superficial |
+| **Nice relation** | Smile tells the boy what sustains him. Nice acts early, very likely to protect him. Bereavement supports a reading of revenge. | Verbatim profession of faith by Nice, plan to corrupt Smile, revenge as only motive. |
 | **Public narrative** | Real visible fragments create an incomplete moral story in which Liang appears protector and Smile monster. | crowd wholly irrational; public story wholly invented |
 | **E24 arbitration** | Commission approval converts the event into rank-three legitimacy. | sham process or complete due process asserted without evidence |
-| **Pendant** | Private provenance survives as object; Liang weaponizes it, X recovers it. | final handoff/disposition claimed |
+| **Pendant** | Liang likely displays the daughter’s piece. X likely retrieves it. | Earlier search, exact removal or final transfer. |
 | **X contrast** | X interrupts rather than doubles retaliation through representational authority. | moral perfection, omnipotence, or scalable constitutional solution |
 
 ---
@@ -1754,11 +1589,11 @@ This erases the public emergency. The corrupted Smile-form was dangerous, and Li
 
 ### 46.3 “Trauma excuses Liang because he only returns what the world did to him”
 
-Explanation does not remove agency. Liang selects targets, engineers provocation, redirects Fear, and seeks sovereign cleanup authority.
+Liang engineers the provocation. He seeks the power to remove anyone he judges disposable. Those choices would survive even the discovery that he had no choice at all about the path of the jet.
 
 ### 46.4 “Smile's public kindness was fake because his daughter did not smile”
 
-The source does not support this reversal. Smile's pedagogy is sincere and public benefit can be real. The family photograph demonstrates cost and asymmetry, not retroactive falsity.
+Liang’s photograph challenges the premise. The child in the crowd also has reason to smile. Neither smile cancels the wife’s claim on her husband’s time.
 
 ### 46.5 “Smile's family proves he was simply a bad father”
 
@@ -1766,7 +1601,7 @@ The evidence is insufficient for a total parenting verdict. The scene establishe
 
 ### 46.6 “Nice killed Smile by injecting Liang”
 
-Nice's action causally contributes, but Liang chooses to redirect returned Fear and later delivers the killing blow. Nice lacks knowledge of the full mechanic and acts with high-confidence protective motive while using an unethical tool.
+The injection helps cause the catastrophe. The return splashes Nice and Smile. What follows gives a particularly clear occasion to distinguish responsibility. The direction of the jet is in doubt. The direction of Liang’s fist is plain (S29, S36–37).
 
 ### 46.7 “Nice's protective motive absolves the injection”
 
@@ -1790,27 +1625,27 @@ X solves this immediate exchange by exiting its representational ontology. His u
 
 | Claim / sequence | Primary locator | Evidence routed |
 |---|---|---|
-| Liang first made into FOMO content / `冬泳英雄` | `S01E21 | source approx. 00:01:01.500–00:01:36.000 | CN 1–15 | E21-VIS-01–02` | platform-authored identity before name |
-| group beating / marked durability | `S01E21 | approx. 00:01:39.250–00:03:18.880 | CN 16–48 | E21-VIS-03` | grievance provenance; abnormal endurance |
-| Yan Mo god-cultivation offer / cleanup desire | `S01E21 | approx. 00:04:00.620–00:04:44.250 | CN 49–57 | E21-VIS-04` | `培育成为神`; `垃圾 / 清理` |
-| visibility-gradient target selection | `S01E21 | approx. 00:06:20.120–00:08:44.880 | CN 58–102 | E21-VIS-05` | why Smile is selected |
-| Smile teaches Nice authentic smile | `S01E21 | approx. 00:08:52–00:10:15 | CN 103–123 | E21-VIS-06–08` | genuine pedagogy / childhood lineage |
-| Shang De grips Nice's face / revenge instrument | `S01E21 | approx. 00:11:05–00:12:35 | CN 140–160 | E21-VIS-09` | identity capture |
-| X and Smile private friendship / no overtime | `S01E21 | 00:14:17–00:17:23.880 | CN 180–231 | E21-VIS-11` | incorporation vs separation |
-| family pendant / unsmiling daughter | `S01E21 | 00:17:25.750–00:17:54.000 | CN 232–239 | E21-VIS-12` | public/private affective asymmetry |
-| Liang weaponizes missing pendant | `S01E21 | 00:18:46.120–00:23:12.532 motion audit` | real access; death claims unverified |
-| Liang solicits damage / Smile rebuilds smile | `S01E21 | same motion clip; CN 265–292 | E21-VIS-14–16` | damage accumulation and smile gate |
-| Liang calls out hidden Nice | `S01E21 | retrospective motion audit ending` | speaker correction; Liang knows Nice is present |
-| Yan Mo pain-initiation doctrine | `S01E22 | opening cold sequence | VM-E22-01` | pain as god-cultivation credential |
-| Liang childhood endurance / trash verdict | `S01E22 | motion Clip 03 source 00:13:56.885–00:18:43.324` | coercive conditioning and evaluative recurrence |
-| Nice faith and early injection of Liang | `S01E22 | motion Clip 02 source 00:05:40.368–00:11:25.378` | protective disobedience; agency without omniscience |
-| Liang defines doubled damage / redirects Fear | `S01E22 | same Clip 02; 伤害 / 加倍奉还 / 也包括恐惧` | bounded local mechanic; third-party targeting |
-| Smile progressive Fear corruption | `S01E22 | same Clip 02 | VM-E22-M02-04` | grin outlives face legibility |
-| Liang kills Smile / Nice retaliates | `S01E22 | motion Clip 03 source 00:13:56.885–00:18:43.324` | death, punitive killing, grief loop |
-| X representational interruption | `S01E22 | video audit X/Liang sequence approx. 00:19:10–00:21:15` | image-object manipulation; non-return contrast |
-| X retrieves pendant / Nice mourns | `S01E22 | aftermath clip source 00:21:33.532–00:22:56.199` | memorial provenance / explicit bereavement |
-| Nice fears Smile-like death and loss of hero identity | `S01E23 | motion audit combined Clip 02+03, approx. 00:18:55.712–00:23:31.042` | Smile death as later contamination template |
-| Smile death becomes Liang qualification | `S01E24 | opening media/admin sequence, §3.3` | Commission arbitration; rank-three entry |
+| Proposed identity on FOMO | E21 W47–101, S2 | Name proposed before the swimmer identifies himself |
+| Assault and wrist | E21 W99–218, S2–4 | Two advances between blows, likely Trust |
+| Offer and reply | E21 W229–284, S4 | Cultivation and the desired authority to remove |
+| Target selection | E21 W378–527, S5–7 | Access to the person and effect on the rank |
+| Smile teaches Nice | E21 W529–650, S7–9 | Remembered practice and the friend’s response |
+| Shang De holds Nice’s head | E21 W672–768, S9–11 | Revenge, replacement and a reported order |
+| Supper in the flat | E21 W837–1043, S12–14 | Off-duty presentation and an answer about fatigue |
+| First photograph | E21 W1043–1085, S15 | Reproach reported by Smile |
+| Second photograph | E21 W1115–1211, S16–17 | No established search or demonstrated custody of a child |
+| Invitation, counter and grip | E21 W1211–1375, S18–19 | Solicited injury and the full-power condition |
+| Liang names Nice | E21 W1378–1397, S20 | Glimpse precedes name |
+| Yan’s account | E22 W50–177, S21–22 | Endurance as credential |
+| Smile’s lesson, Nice’s act | E22 W302–564, S23–27 | Acting before a winner |
+| Doubled return | E22 W619–661, S28–29 | Nice and Smile exposed, destination rule open |
+| Smile changes | E22 W654–836, S30–33 | Grin and charges of ridicule |
+| Voices across the ice | E22 W836–958, S33–36 | Repeated insult, change before cheering |
+| Killing and first answer | E22 W958–1060, S37–39 | Different grounds for expecting retaliation |
+| Audience dispute and X | E22 W1050–1284, S39–48 | Competing voices and the grip on the image |
+| Pendant and grief | E22 W1292–1397, S49–51 | Paired gestures and surveillance |
+| Nice may fear a death like Smile’s | E22 S29, S37, E23 U33–33b, U36b–38 and E24 Z79 | Two exposures. A template for a later fear. |
+| Smile’s death in Liang’s qualification | E24 opening, motion audit §3.3 | Arbitration and rank three |
 
 ---
 
@@ -1820,11 +1655,11 @@ The following remain open after Specialist 13:
 
 ### Liang Long / Dragon Boy
 
-1. Identity and institutional relationship of the woman in the childhood endurance memory.
+1. The woman's relationship to Liang in the Mandarin account and the circumstances of the ordeal (§7).
 2. Exact origin of Liang's damage-return ability.
 3. Exact arithmetic, storage, ceiling, cost, and modality rules.
-4. Whether every returned damage type can be redirected to a third party.
-5. Exact meaning of Yan Mo's promise to cultivate him into Zero/god.
+4. Whether Liang chose a destination for the Fear, and whether any damage permits such a choice.
+5. How Yan Mo's proposal to cultivate a god relates to Liang's question about becoming Zero.
 6. Degree of Liang's current knowledge of Zero's full history.
 7. Full Commission arbitration procedure and evidence record.
 8. Whether Dragon Boy accepts, resists, or privately understands the official public account.
@@ -1835,10 +1670,10 @@ The following remain open after Specialist 13:
 
 11. Separate legal/personal name.
 12. Current status and location of wife and daughter.
-13. Whether Liang harmed, abducted, or only accessed the daughter/family object.
+13. Where Liang got the second piece and whether he ever had access to the child herself.
 14. Exact mechanism connecting maintained smile to full power.
 15. Exact degree of free choice, contract pressure, and occupational compulsion across Smile's career.
-16. Final disposition of the pendant.
+16. Final disposition of both pieces, and exact continuity to X's hand.
 17. Whether Smile's family receives the complete causal truth.
 18. How public history apportions his death among Fear, Liang, Nice, and hidden sabotage.
 
@@ -1866,7 +1701,7 @@ Smile repeats the expression that once carried genuine joy.
 
 Both repetitions become power.
 
-Liang's body makes received harm return at doubled magnitude.
+Liang describes his return as doubled.
 
 Smile's body reaches full output only when the smile is maintained.
 
@@ -1880,7 +1715,7 @@ Yan Mo sees Liang's trap as qualification.
 
 Hero society sees Smile's trap as reliable veteran service.
 
-Shang De sees Nice's attachment to Smile as an obstacle to revenge and then as a channel through which revenge can return.
+Shang De wants a weapon for revenge. The first person Nice strikes after the killing is the one who has taken his teacher away. How much Shang De understands of that possible connection is open.
 
 The crowd sees a monster and a defender.
 
@@ -1910,7 +1745,7 @@ Their collision therefore defines two deformations of heroism.
 > The public sign becomes my name, power, and duty.  
 > When the sign fails, the person becomes illegible.
 
-X interrupts the collision, but the crowd calls him a god. The series therefore leaves no clean sovereign outside the problem.
+X interrupts the collision. A voice at the rail calls him a god. The danger of sovereignty is audible even here.
 
 The mature conclusion is not that pain should never produce strength, that smiling in public is false, that institutions should refuse to rank dangerous heroes, or that emergency force is illegitimate.
 
@@ -1918,7 +1753,7 @@ It is more exact:
 
 > **Pain does not confer jurisdiction over other persons. Authentic affect does not create an unlimited public claim upon its bearer. Protective efficacy does not erase causal responsibility. Institutional judgment does not become moral truth merely because it stabilizes a crisis. A legitimate hero order would have to recognize suffering without enthroning it, preserve emotional gifts without making them compulsory, stop dangerous states without totalizing the person inside them, and keep every act of punishment answerable to the full provenance of the harm it claims to return.**
 
-Smile's body is destroyed, but his private provenance survives.
+Smile is dead. The story of his household survives in what he told X, in a photograph the audience has seen and in a closed locket that may yet tell someone more.
 
 Liang's pain is recognized, but the season does not yet show him revising what that recognition is for.
 

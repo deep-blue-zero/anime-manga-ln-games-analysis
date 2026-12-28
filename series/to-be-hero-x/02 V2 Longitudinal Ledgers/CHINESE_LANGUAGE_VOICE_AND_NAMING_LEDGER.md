@@ -11,13 +11,13 @@ status: canonical
 source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; targeted WEB listening and native caption checks in §14, including E01 and E10 under TBHX-AV-E01-001 and TBHX-AV-E08-001
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
-targeted_revision: AV-2026-12-27F extends AV-2026-12-21A through E, Mandarin WEB listening and native text checks
+targeted_revision: AV-2026-12-28I extends AV-2026-12-21A through AV-2026-12-28H, Mandarin WEB listening and native text checks
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
 naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 ---
 
 # Chinese Language, Voice, and Naming Ledger
@@ -136,7 +136,7 @@ The later season adds:
 
 These terms show that apotheosis is not simply “very high popularity.” It is a political-theological transition in which public expectation, institutional organization, and bearer receptivity can produce sovereignty.
 
-The Commission’s founding purpose is described as preventing `造神`. Yet E24 also shows how anti-apotheosis institutions can speak in exterminatory terms—`围剿X`—and construct a founding demon category by `篡改历史`.
+Prevent `造神` (making a god). Zac calls for `围剿X` (encircling and taking down X). Compare the dog's `暗杀` (assassinate), a voice in the Commission room demanding the elimination of risk and the much more specific `追杀X` (hunt down and kill X) on three devices (Z7–8, Z20, Z37). X's own accusation of `篡改历史` (falsifying history) concerns what the Commission wanted people to remember of Zero (Z63–66).
 
 ### 5.3 Fear as contagion and engulfment
 
@@ -187,14 +187,14 @@ The language of governance develops through:
 - `制定规则` — formulate rules;
 - `漏洞` — loophole/gap;
 - `约束` — constrain;
-- `围剿` — encircle and suppress/exterminate;
+- `围剿` — encircle and suppress,
 - `格杀勿论` — kill without exception / summary lethal authorization;
 - `宣战` — declare war;
 - `组织` — organization, sometimes deliberately unnamed;
 - `机密` / confidentiality-zone vocabulary;
 - `篡改历史` — falsify/tamper with history.
 
-Queen’s `不破不立` and rule-making language treats institutions as revisable structures. By contrast, `围剿X` and `格杀勿论` reveal moments when governance abandons answerability and moves toward enemy elimination.
+Queen's `不破不立` and rule-making language treat institutions as revisable. Distinguish Zac's `围剿X` (encircle and take X down), A-Hu's `暗杀` (assassination), the Commission demand to eliminate risk and the written `追杀X` (hunt down and kill X). `格杀勿论` authorizes killing. No single chain of command established (Z7–8, Z20, Z37).
 
 The word `漏洞` is especially important because it can describe exploitable system weakness without resolving whether the “system” is metaphysical, institutional, representational, or all three. Avoid turning it into a universal game-mechanics term unless the local context supports that level of generality.
 
@@ -209,7 +209,7 @@ The season begins with Lin’s exploited creative labor and ends with X’s insi
 - exceptional capacity does not abolish privacy;
 - refusing overtime is not the same as refusing responsibility altogether.
 
-This ordinary register is the strongest linguistic difference between X and Zero. Zero’s vocabulary is total—god, all, sovereignty, destiny. X’s final vocabulary is bounded, mundane, and reversible.
+The ordinary register of the last reply is particularly effective coming from a speaker who can accuse another man of imposing his own justice on the world. The account of sovereignty comes through other voices. There is no comparable sample of Zero speaking in his own defence (Z59–61).
 
 ## 9. Causality, fate, and retrospective correction
 
@@ -270,19 +270,19 @@ This network depends heavily on chosen kinship and familiar address. `小强 / �
 
 ### Smile, Liang Long / Dragon Boy, and Nice
 
-Their language turns performance technique into psychological command: smile, perfection, cheapness, fear, pain, garbage, cleanup. Smile’s imposed smile and Nice’s perfect image reveal how a professional instruction can become a condition of continued selfhood. Liang Long’s punitive language converts injury into doubled repayment and treats Fear as the only damage that counts.
+Their language turns performance technique into psychological command: smile, perfection, cheapness, fear, pain, garbage, cleanup. Smile’s imposed smile and Nice’s perfect image reveal how a professional instruction can become a condition of continued selfhood. Liang Long’s punitive language converts injury into doubled repayment and counts even Fear as damage (S28).
 
 ### A-Hu / Ahu
 
-The source name, clown role, media epithet, and later hero identity are distinct. His key movement is from `我不愿当小丑` to `我要成为…`. After awakening, his human speech becomes outwardly audible; Xinya’s reaction confirms a change in communicative state rather than merely a viewer convention.
+A-Hu moves from `我不愿当小丑` (“I don't want to be a clown”) to `我要成为…` (“I want to become…”). He can now answer a question publicly and Xinya can comment on his voice in private. Keep open how much either heard before (U8, U16, U24, U26, U32–36).
 
 ### X and Zero
 
-Zero’s vocabulary moves toward godhood, totality, sovereignty, history, and fate. X speaks in clipped, often ordinary work language, uses identity as switchable presentation, and refuses to let cosmic obligation abolish clock time. Their contrast is linguistic as well as metaphysical: total role versus bounded role plurality.
+X is the person accused of wanting to stand above everything (W482.625–485.375). The threat of absolute power is articulated by an institution as well as its opponents. The speaker who gives an end to his own working day puts himself among the pieces played by fate (Z20, Z93, Z114).
 
 ## 11. Naming and localization policy after the first full audit
 
-Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.6.
+Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.8.
 
 Use one form per semantic responsibility rather than one form per character regardless of context:
 
@@ -327,7 +327,7 @@ Use §14 for the current E01 readings of ALE-001–003. Retain the alignment exc
 - The season’s identity grammar is organized by repeated equations, negations, self-naming, and becoming formulas.
 - `信赖` and `恐惧` are not safely reducible to popularity and dislike.
 - Commercial/production vocabulary and constitutional vocabulary belong to one continuous system of person-management.
-- A-Hu’s E23 speech is newly outwardly audible/legible.
+- In E23 A-Hu's ability to make another person hear his words becomes clear. Keep the moment of acquisition open.
 - The official English surfaces Commission, Dragon Boy, Ahu, Smile, Treeman Group, Zac, and The Johnnies are now routed without displacing Mandarin-primary semantics.
 - X’s personal name remains unresolved; his personhood cannot be equated with legal-name disclosure.
 
@@ -427,6 +427,38 @@ Current corrections to the prospective language notes. See [G1–23](../04%20V2%
 - **E16.** Luo Tong asks `他们说的都是真的` (“Is everything they said true?”, male or mixed pronoun) (W540.125), `她们说的都是真的` (“Is everything they said true?”, female pronoun) (E18 W1131.625). Different spelling over very closely matching speech. Luo Li twice exclaims `你看我没瞎说吧` (“See? I wasn’t making it up”) in these accounts. Distinguish an answer about single status from Wang Yi’s `我是她爸` (“I’m her dad”) and the second-person intimacy of `你当然是我最爱的人了` (“Of course you’re the person I love most”). No clear hearing by Luo Tong. Preserve the caution about harassment. Read the assertion of influence and the words about coercion through G14–19. At W1319.542 the page has `又更近了些` (“a little closer again”), speech and caption `又更近了一些` (“a little closer again”, with an expanded quantifier). The incoming screen identifies `女王前辈` (“Queen”, marked as a senior) (W1353.833, G20–21).
 - **E17.** Little Johnny’s `他是我的儿子` (“He’s my son”) (W461.375), `他是我儿子` (“He’s my son”, possessive particle omitted) (W811.375). Household usage already permits `逆子` (“unfilial son”). Reject the reading of `超越神` (“surpass a god”) as the healer's own account of failure. Vortex says this while still including him in `我们` (“us”). Give A-Sheng the later condition `如果自己不相信自己的话` (“if you don’t believe in yourself”). The assurance `有我在` (“I’m here”) passes from the bedside to the village in another voice (J2–8).
 - **E18.** Vortex’s `消失` (“Disappear”) can be directed at an enormous threat or a small visitor to a hospital. Neither target disappears for good. `制服` (“bring under control”), `降服` (“subdue”), `驯服` (“tame”) and the possibility of summoning are different formulations of the public achievement. Restore the hero `分裂` (“Division”) (W411.125), Little Johnny’s address to his driver `默杀前辈` (“Ghostblade”, marked as a senior) (W746.625), the manager's designation `六哥` (“Brother Six”) (W792.833), Micky’s hearsay `我听说` (“I heard”) (W924–928), `刘大记者` (“our great reporter Liu”) (W999.833) and Queen’s `米基叔叔` (“Uncle Micky”) (W1241.833). Keep a familiar form distinct from a legal relation (J9–16).
+
+### E19–20 · AV-2026-12-27G
+
+Use [R1–30](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) to qualify the entries below. W gives WEB seconds, B the DB clock for the English dub captions. Parentheses supply analytical translations unless a witness is specified.
+
+- **E19.** Qīng's concern at W158–163, Queen's `所以` (“so”) at W164.375. Luo Tong's `看来` (“it looks as if”) before judging Wang Yi cold, then the voice of Nuonuo teaching her father to cut (W297–346). At W738–744 it is Nuonuo again. `罗莉 你真的很棒` (“Luo Li, you're really wonderful”), then the good fortune of having Luo Li as a friend. The hero and the treasure in this exchange belong to Japanese 169–170. For Mandarin hero language addressed to Luo Tong see E14 RL25 (R2–5).
+- **The car and the attack.** At W1261–1284 separate Yan Mo's `很可能` (“very likely”) from Yang Cheng's `少一个对手` (“one fewer opponent”). The knower in Yan Mo's suspicion is very probably Ghostblade. The parties to the ending partnership remain implicit. Original Nice threatens to `杀光他们` (“kill them all”) at W1360–1363. Shang's requirement as heard in E20 W218–222 is `完美无瑕` (“flawless”). Luo Li calls the detected state `敌意` (“hostility”) and predicts `削减` (“reduction”) of Nice's strength (W249–251 and W439, R8, R10–13).
+- **Administration and conspiracy.** The official asks for research, `抑制信赖值` (“suppress Trust Value”). Preserve `平均水平` (“an average level”) and `也` (“also”) at W454–471. Micky's `如果任务失败` (“if the mission fails”) comes before the insert, his talk of using the media to make MG answer for the deaths after it. Micky names `岩风` (Yan Feng). The next pronoun most likely credits him with creating Zero. Compare Japanese 122 and DB 258 *Yan Fung* at B714.789. Yan Mo addresses Zero in the undertaking to revive him, W888–891 (R14, R16–20, NM-078).
+- **Familiarity.** Little Johnny calls the man he offers to cover `老默` (“Lao Mo”, familiar form of Ghostblade) at W719–721. Preserve this spelling at the rescue too. The claim `正巧不导电` (“happened not to conduct electricity”) concerns the gift made before departure, W1241–1250 (R17, R23).
+- **Public language.** `第20届排位赛暂停` (“the twentieth ranking tournament is suspended”), W1435.625. The title continues on year-end standing. `聚光灯` (“spotlight”) at W1472 belongs to the song. The organization provisionally called Spotlight is `探照灯` (“searchlight”). Liang Long answers Yan Mo in the doorway. Use E21 W277.250 and W378–399 for identification (R29).
+
+### E21–22 · AV-2026-12-28H
+
+These corrections govern the preserved entries below, including Clip 02. See [S1–53](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) for W in seconds of the Mandarin WEB, separate Japanese (JA) timings, local alignment of DB dub captions and the omissions in reconstructed Chinese. Translations here are analytical unless otherwise identified.
+
+- **E21.** A name proposed in jest before the name Liang gives. Yan offers cultivation into a god. Liang supplies Zero and asks about removing every eyesore. Yan promises everyone will remember Liang's name. Keep the alternatives in the argument about frenzy. In Mandarin the frenzy can bring the newcomers popularity and will eventually swallow them up. DB SDH 109 gives the work to the addressee (S2–5).
+- **At the studio.** `王老师` (Wáng lǎoshī, “Mr Wang”) is respectful professional address to the photographer (W553.875). Nice speaks to his friend, very likely Wreck, of a childhood idol. “My hero” is Japanese 117. The question at W625.500 lets `微笑` (Smile) function as a verb, to smile. Shang De wants a weapon, rejects a vase. Distinguish `干掉魂电` (“take out E-Soul”) from `扳倒岩莫` (“bring down Yan Mo”) and both from replacing Smile at any cost (S7–10).
+- **Three rooms.** Shang De reports `诛杀令` (“an order to put [X] to death”, W766.375). JA158 has encirclement. The member treats a high value as evidence of believers. Keep `有可能` (“could”) before divinity, `造福天下` (“bring good to all under heaven”, JA162 gives creation), and the explicit fourth ascent. Smile's `听说` (“I hear”) concerns unseating X in the match. X wants ordinary life. The emphatic refusal of overtime answers a request to change identities, before the news (S11–13).
+- **Family and threat.** Smile repeats `开心` (“happy”) to take back his answer. His wife's reproach as he tells it covers every photograph. The restriction to a solo picture comes from DB SDH 367. Liang uses `遗物` (“what she left behind in death”) after the helmet blow. Compare the condition for locating the ashes. In the next bargain Liang offers to take Smile to see `她` (“her”). Smile asks about `她们` (“them”, feminine). Neither claim proves a death. The fisherman accusation is Liang's. A view of hair and shoulder precedes the name Nice (S14–20).
+- **E22.** Zero gives hope and faith in Yan's account. Recognition of the burden of pain **also** motivates Yan's choice. The first person in `支持我走下去` (“keeps me going”) belongs to **Smile**. Young Nice is listening. In the other instruction the name of the winner is left open. In the reaction to the injection, restore the name Nice and keep `他` (“him”) for Liang (S21–27).
+- **Repayment.** `加倍奉还` (“repay double”) applies even to `恐惧` (“Fear”). JA102 specifies particles. `轮到你` (“your turn”) comes after the spray has reached Nice and Smile. Withdraw choice of target as an implication of the line. At W954–956 Liang supplies **both** `消失吧` (“disappear”) and `垃圾` (“trash”) after two iterations of the woman's insult. DB SDH 226 identifies the mother again. W1053–1060 changes speaker after Nice's `你` (“you”). The rule about clearing away trash is Liang's. Withhold reconstructed Chinese 121 (S28–29, S34–39).
+- **At the water.** `一边凉快去吧` (“go cool off somewhere else”) at W1261.875. Distinguish `神了` (“incredible!”) and `他就是神` (“he is a god”). DB SDH 320–321 supplies an apology where Mandarin conveys grief without intelligible words. Keep the SUB-07 clauses, likely spoken by Yan Mo with X as the object of the catch. No demonstrated answer (S47–51).
+
+### Names before an audience · AV-2026-12-28I
+
+Use [formal §21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with the following corrections to the preserved readings in §15. See also Specialist 17 §§9, 12, 15–16, 33–35.
+
+- **E05–08.** `尚超` (Shang Chao) from Xia in the room W205–207, from the man presenting the third judge W699.500. Distinguish the repeated dismissal over the tablet from the two versions of the offer of a big order, with `笔` (transaction classifier) and `个` (general classifier) in formal §§21.2–6. The notice gives E-Soul the first X billing. At E08 W407.875 hear the two hero names `分裂` and `旋涡` (Division and Vortex) in a single charge about an air disaster. Neither JA69 nor DB SDH 113–114 retains the names. The dub adds planning (Z85).
+- **E23.** `它` (it) then `他` (him) at W121.458 and W147.375. The adoption gives the dog a different designation in writing with no corresponding change of sound. `生前` (in life), `联合会特派员` (Commission special representative) W305.625. A-Hu's account of Xinya's late father. `FOCUS编辑部` (FOCUS editorial desk) W609.917, `FOCUS的无人机` (FOCUS drones) W1290.458. Keep FOMO with DB SDH. `别搞出人命` (don't get anyone killed) W675.875. Compare the return on Nice and his own `赶紧结束吧` (get it over with quickly) W1111–1114. No object for the last verb (U4, U7, U13, U27–28, U33b).
+- **Promises and answers.** Keep conditional `无限的可能` (limitless possibilities), the girl's change from `能` to `会` (can to will), A-Hu's `深信不疑` (believed without a doubt) and his declaration of purpose distinct. Japanese loses Xinya's name in the declaration. `没错` (that's right) first interprets a bark, later ratifies the reporter's version of the victory. His defence to X names Xinya, his answer to her names Granny Wang and the neighbourhood. `磁性` (magnetic quality) leaves bass to DB SDH. In place of the Japanese question quoted in the preserved E23 entry, use JA293 for mature appeal. Xinya answers him. How early she could understand him remains open. `好像` (it seems) qualifies Nice's claim of infection (U8, U31–37, Z48).
+- **E24.** `老莫` (Lao Mo) is Yan Mo here W454.750, `老默` (Lao Mo) is Ghostblade earlier. Retain `人性` in two senses. Smile allegedly lost his humanity, a reason for suspecting X is that human nature tends to greed. JA121 makes the second about fear. `消灭`, `消亡`, `被打败了`, `从未泯灭` give destruction, demise, defeat and never having been extinguished to the same figure. Keep the simile `就像` (just as) linking the last of them to Fear after a break of about 51 s in X's narration (Z3, Z19–20, Z63–72, Z82).
+- **The work of a little word.** `一枚` (one, with a classifier for small objects) before the name of a piece repeats the classifier for the coin. `信赖` (trust) in the welcome drops the `值` (value) of the historical criterion. `可能` (possibly) before Fear in an expert explanation is absent from a reply citing an interview. `当然是` (why, of course) can make another drink or defiance of fate sound equally inevitable. A man's answer to the question of what he plans to do concludes with four syllables about getting off work (Z45, Z49, Z68, Z91–94, Z106–109, Z112–114).
 
 ## 15. Prospective episode ledger — preserved
 
