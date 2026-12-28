@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 386; `STALE` 32; `SUPERSEDED` 70
+- Recorded totals: `CANDIDATE` 388; `STALE` 31; `SUPERSEDED` 71
 
 ## Namespaces
 
@@ -26,7 +26,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 2 | 2 |
 | [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 6 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
-| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 20 | 24 |
+| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 21 | 25 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 6 | 7 |
 | [`chiramune`](reconstruction_index/chiramune.md) | 7 | 7 |
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
@@ -40,7 +40,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`girls-band-cry`](reconstruction_index/girls-band-cry.md) | 3 | 3 |
 | [`harmony`](reconstruction_index/harmony.md) | 1 | 1 |
 | [`idoly-pride`](reconstruction_index/idoly-pride.md) | 5 | 5 |
-| [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
+| [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 6 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
 | [`konosuba`](reconstruction_index/konosuba.md) | 64 | 64 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 7 | 10 |
@@ -127,6 +127,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `birdie-wing:kaoruko-iijima@television-anime` | [`birdie-wing-kaoruko-iijima-television-anime-monograph-20261217-01`](reconstruction_index/birdie-wing.md#birdie-wing-kaoruko-iijima-television-anime-monograph-20261217-01) | `SUPERSEDED` | `B` | `2e68b268656b0903919050016acc447ccf2d383b` |
 | `birdie-wing:kazuhiko-hodaka@television-anime` | [`birdie-wing-kazuhiko-hodaka-television-anime-monograph-20261215-02`](reconstruction_index/birdie-wing.md#birdie-wing-kazuhiko-hodaka-television-anime-monograph-20261215-02) | `CANDIDATE` | `C` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
 | `birdie-wing:kinue-jinguji@television-anime` | [`birdie-wing-kinue-jinguji-television-anime-monograph-20261217-03`](reconstruction_index/birdie-wing.md#birdie-wing-kinue-jinguji-television-anime-monograph-20261217-03) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
+| `birdie-wing:klein-clara@television-anime` | [`birdie-wing-klein-clara-television-anime-monograph-20261228-01`](reconstruction_index/birdie-wing.md#birdie-wing-klein-clara-television-anime-monograph-20261228-01) | `CANDIDATE` | `C` | `40df1480ec36103fb87db5e82ad0b554ef8a33c0` |
 | `birdie-wing:leo-millafoden@television-anime` | [`birdie-wing-leo-millafoden-television-anime-monograph-20261216-03`](reconstruction_index/birdie-wing.md#birdie-wing-leo-millafoden-television-anime-monograph-20261216-03) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
 | `birdie-wing:makoto-kutsugi@television-anime` | [`birdie-wing-makoto-kutsugi-television-anime-monograph-20261226-02`](reconstruction_index/birdie-wing.md#birdie-wing-makoto-kutsugi-television-anime-monograph-20261226-02) | `CANDIDATE` | `C` | `77d525b738d486e834e9d4acd8fd16f513195578` |
 | `birdie-wing:michael-barton@television-anime` | [`birdie-wing-michael-barton-television-anime-monograph-ledgers-20261221-02`](reconstruction_index/birdie-wing.md#birdie-wing-michael-barton-television-anime-monograph-ledgers-20261221-02) | `CANDIDATE` | `C` | `4f7ca02121bff15f9e81ee3b7e252ca155b16cbe` |
@@ -189,8 +190,9 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `kamakura-sho:asumi-ogasawara@original-novel` | [`kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-02`](reconstruction_index/kamakura-sho.md#kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-02) | `STALE` | `B` | `58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a` |
 | `kamakura-sho:asumi-ogasawara@original-novel` | [`kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-studies-20261114-01`](reconstruction_index/kamakura-sho.md#kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-studies-20261114-01) | `SUPERSEDED` | `C` | `ba293c95436e3ebba51e57b144dedb59b802d19d` |
 | `kamakura-sho:asumi-ogasawara@original-novel` | [`kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-01`](reconstruction_index/kamakura-sho.md#kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-01) | `SUPERSEDED` | `B` | `6fca4fab304d77d2c3d448e67b995fea480c37b0` |
-| `kamakura-sho:motoya-kitsukawa@original-novel` | [`kamakura-sho-motoya-kitsukawa-original-novel-ksoa-g1-v2-monograph-20261116-01`](reconstruction_index/kamakura-sho.md#kamakura-sho-motoya-kitsukawa-original-novel-ksoa-g1-v2-monograph-20261116-01) | `STALE` | `B` | `f979bbe513c5013ec494c6268aca5168ff39296b` |
+| `kamakura-sho:motoya-kitsukawa@original-novel` | [`kamakura-sho-motoya-kitsukawa-original-novel-ksoa-g1-v2-monograph-20261228-01`](reconstruction_index/kamakura-sho.md#kamakura-sho-motoya-kitsukawa-original-novel-ksoa-g1-v2-monograph-20261228-01) | `CANDIDATE` | `B` | `40df1480ec36103fb87db5e82ad0b554ef8a33c0` |
 | `kamakura-sho:motoya-kitsukawa@original-novel` | [`kamakura-sho-motoya-kitsukawa-original-novel-ksoa-g1-studies-20261114-01`](reconstruction_index/kamakura-sho.md#kamakura-sho-motoya-kitsukawa-original-novel-ksoa-g1-studies-20261114-01) | `SUPERSEDED` | `C` | `6238b9e49be575ab682092ce353940d194b9c6c3` |
+| `kamakura-sho:motoya-kitsukawa@original-novel` | [`kamakura-sho-motoya-kitsukawa-original-novel-ksoa-g1-v2-monograph-20261116-01`](reconstruction_index/kamakura-sho.md#kamakura-sho-motoya-kitsukawa-original-novel-ksoa-g1-v2-monograph-20261116-01) | `SUPERSEDED` | `B` | `f979bbe513c5013ec494c6268aca5168ff39296b` |
 | `kimishinu:gagari-mimi@manga-v09-side-stories` | [`kimishinu-gagari-mimi-manga-v09-side-stories-monograph-20261122-01`](reconstruction_index/kimishinu.md#kimishinu-gagari-mimi-manga-v09-side-stories-monograph-20261122-01) | `CANDIDATE` | `B` | `38adfd7641eb51ac75f475b3e81edd1f65ab11b8` |
 | `kimishinu:haru@manga-v09-side-stories` | [`kimishinu-haru-manga-v09-side-stories-monograph-20261116-01`](reconstruction_index/kimishinu.md#kimishinu-haru-manga-v09-side-stories-monograph-20261116-01) | `CANDIDATE` | `B` | `51d0e99d78a1f60d8d1551a03c58f8e7291e2b27` |
 | `kimishinu:totsuki-sheena@manga-v09-side-stories` | [`kimishinu-totsuki-sheena-manga-v09-side-stories-monograph-20261122-01`](reconstruction_index/kimishinu.md#kimishinu-totsuki-sheena-manga-v09-side-stories-monograph-20261122-01) | `CANDIDATE` | `B` | `e3571eb717f06a2fbe17b02c4a3f508a79573ede` |
