@@ -877,6 +877,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Plana](characters/index/blue-archive.md#plana) | Blue Archive game | `blue-archive:plana@game` | — |
 | [Platypus tissue cover](characters/index/shuukura.md#platypus-tissue-cover) | Original Japanese light-novel continuity and author supplements | `shuukura:platypus-tissue-cover@original-light-novel` | — |
 | [Pochita](characters/index/chainsaw-man.md#pochita) | Japanese main manga | `chainsaw-man:pochita@japanese-manga` | チェンソーマン; ポチタ |
+| [Pomelo](characters/index/to-be-hero-x.md#pomelo) | To Be Hero X animated series | `to-be-hero-x:pomelo@animated-series` | ユズ; 小柚子; Yòuzi; Xiǎo Yòuzi |
 | [Power](characters/index/chainsaw-man.md#power) | Japanese main manga | `chainsaw-man:power@japanese-manga` | パワー |
 | [Prenapates](characters/index/blue-archive.md#prenapates) | Blue Archive game | `blue-archive:prenapates@game` | — |
 | [Priscilla Barielle](characters/index/re-zero.md#priscilla-barielle) | Re:Zero main light novel | `re-zero:priscilla-barielle@light-novel` | プリシラ・バーリエル |
@@ -1211,7 +1212,6 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Yuuta Asamura](characters/index/days-with-my-stepsister.md#asamura-yuta) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:asamura-yuta@original-light-novels` | Yuuta Asamura; 浅村悠太; Asamura Yuta |
 | [Yuzu](characters/index/blue-archive.md#yuzu) | Blue Archive game | `blue-archive:yuzu@game` | — |
 | [Yuzuki Nanase](characters/index/chiramune.md#yuzuki-nanase) | Chiramune light novel | `chiramune:yuzuki-nanase@light-novel` | — |
-| [Yòuzi](characters/index/to-be-hero-x.md#youzi) | To Be Hero X animated series | `to-be-hero-x:youzi@animated-series` | Pomelo; ユズ; 小柚子; Xiǎo Yòuzi |
 | [Yūki](characters/index/shiboyugi.md#yuuki) | Japanese light-novel continuity | `shiboyugi:yuuki@light-novel` | 反町友樹; 幽鬼; Sorimachi Yūki |
 | [Yūko](characters/index/chainsaw-man.md#yuko) | Japanese main manga | `chainsaw-man:yuko@japanese-manga` | ユウコ |
 | [Zac](characters/index/to-be-hero-x.md#zac) | To Be Hero X animated series | `to-be-hero-x:zac@animated-series` | 扎总; 阿扎先生; 阿扎 |

@@ -749,6 +749,32 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-recon-ledger-p36` — Character reconstruction evidence ledger, P36 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p36-orphanage-director)
   - [`tbhx-spec20-p36` — 20 behaviour, personality and speech modelling reference, profile P36](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p36-orphanage-director)
 
+<a id="pomelo"></a>
+
+### Pomelo
+
+- Entity ID: `to-be-hero-x:pomelo`
+- Entity aliases:
+  - ユズ (ja, TRANSLITERATION) — NM-016.
+  - 小柚子 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-016.
+  - Yòuzi (zh-latn, ALTERNATIVE) — Project canonical analytical form, crosswalk NM-016; keep 小柚子 in address-sensitive analysis.
+  - Xiǎo Yòuzi (zh-latn, TRANSLITERATION) — NM-016.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:pomelo@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `youzi-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-recon-ledger-p17` — Character reconstruction evidence ledger, P17 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p17-y%C3%B2uzi)
+  - [`tbhx-spec20-p17` — 20 behaviour, personality and speech modelling reference, profile P17](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p17-y%C3%B2uzi)
+
 <a id="qishi-god-eye"></a>
 
 ### Qishi
@@ -1330,32 +1356,6 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R7, R8, R9, R22, R25](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
   - [`tbhx-recon-ledger-p04` — Character reconstruction evidence ledger, P04 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p04-yang-cheng--e-soul)
   - [`tbhx-spec20-p04` — 20 behaviour, personality and speech modelling reference, profile P04](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p04-yang-cheng--e-soul)
-
-<a id="youzi"></a>
-
-### Yòuzi
-
-- Entity ID: `to-be-hero-x:youzi`
-- Entity aliases:
-  - Pomelo (en, ALTERNATIVE) — Official English localization, NM-016.
-  - ユズ (ja, TRANSLITERATION) — NM-016.
-  - 小柚子 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-016.
-  - Xiǎo Yòuzi (zh-latn, TRANSLITERATION) — NM-016.
-
-#### Subject: To Be Hero X animated series
-
-- Analysis subject ID: `to-be-hero-x:youzi@animated-series`
-- Series: `to-be-hero-x`
-- Continuity: `to-be-hero-x-animated-series`
-- Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
-- Subject aliases:
-  - _None._
-- Analytical coverage:
-  - `youzi-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
-- Reviewed current evidence:
-  - [`tbhx-recon-ledger-p17` — Character reconstruction evidence ledger, P17 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p17-y%C3%B2uzi)
-  - [`tbhx-spec20-p17` — 20 behaviour, personality and speech modelling reference, profile P17](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p17-y%C3%B2uzi)
 
 <a id="zac"></a>
 
