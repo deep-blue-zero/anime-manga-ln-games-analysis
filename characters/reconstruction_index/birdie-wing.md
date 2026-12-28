@@ -186,16 +186,16 @@ Recorded assessments of subjects in the `birdie-wing` namespace of the [Characte
 
 - Registry file: [`characters/reconstruction_capabilities/birdie-wing/anri@television-anime.jsonl`](../reconstruction_capabilities/birdie-wing/anri@television-anime.jsonl)
 
-<a id="birdie-wing-anri-television-anime-monograph-20261227-01"></a>
+<a id="birdie-wing-anri-television-anime-monograph-20261227-02"></a>
 
-#### Assessment `birdie-wing-anri-television-anime-monograph-20261227-01`
+#### Assessment `birdie-wing-anri-television-anime-monograph-20261227-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `birdie-wing:anri`
 - Scope: continuity `birdie-wing-television-anime`
 - Source boundary: The one REVIEWED item curated on Anri's discovery row at basis\_commit, read in full: the canonical character monograph \(series/birdie-wing/synthesis/characters/BW\_ANRI\_CHARACTER\_MONOGRAPH.md, version 1.0, complete authority quartet\), whose boundary is the 25 admitted episodes of the Japanese television anime, BW-E01-BW-E25. The monograph states that its behavioral profile is a literary forecast and not a reconstruction model, and its confidence labels were not adopted. The passages on her in the E02, E03, E04, E06, E07 and E08 readings and her rows in the project ledgers are not curated on her row; they were read only to check for conflicts, and none was found. The evaluator inspected no primary source.
 - Temporal boundary: Japanese television anime, BW-E02 to BW-E08 without BW-E05; she is absent from every other episode. \(1\) One year before the story \(BW-E07 00:00:00-00:01:12, C0001-C0022\): already in Rose Aleon's GOLF SHOP and hostile to Eve. Disclosed late, it is her own knowledge from BW-E02 on. \(2\) Service under Rose: the street con \(BW-E02 C0238-C0260\), scouting \(BW-E03\), the laser and the drive \(BW-E04\), the shop \(BW-E06\). \(3\) The B18 rematch as Rose's caddie, from BW-E07 to Rose's last stroke \(BW-E08 C0163\). \(4\) The rooftop after Rose's defeat \(BW-E08 C0241-C0262\), where she knows that Catherine has sent killers. She never learns the terms Rose made with Catherine, and whether she knew of Rose's artificial forearm before it broke is open.
-- Basis commit: `25c3f0e0d744dd969070206eab11b9029412f9a7`
+- Basis commit: `7c67bb36215964db7cdb4c43bb022f6c3b85320b`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `c361b14836c5f877ea72289493d076b09f866d7c0908e55e2d20d7a02c55d646`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards, romantic and relationship readiness by source-supported behavior\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
 - Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
@@ -224,7 +224,7 @@ Recorded assessments of subjects in the `birdie-wing` namespace of the [Characte
   - `rooftop-motives-unranked` (evidence-backed limitation): Conscience, regard for the person Rose favored and spite toward Catherine are all possible reasons for the warning \(monograph section 9\). None may be asserted as the deciding motive.
   - `unsampled-life` (evidence gap): Surname, age, origins, home, friends, romantic life and golf skill are not shown.
 - Evidence at basis commit:
-  - [`birdie-wing:anri@television-anime#character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/25c3f0e0d744dd969070206eab11b9029412f9a7/series/birdie-wing/synthesis/characters/BW_ANRI_CHARACTER_MONOGRAPH.md)
+  - [`birdie-wing:anri@television-anime#character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/7c67bb36215964db7cdb4c43bb022f6c3b85320b/series/birdie-wing/synthesis/characters/BW_ANRI_CHARACTER_MONOGRAPH.md)
 
 ### Subject `birdie-wing:aoi-amawashi@television-anime`
 
