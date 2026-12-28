@@ -11,6 +11,10 @@ superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-28
 revision: AV-2026-12-28H
+character_evaluation:
+  state: HOLD
+  reason: The Season 1 V2 audiovisual review, synthesis and reconstruction are still revising the evidence for character assessments.
+  release_when: The Season 1 V2 character evidence, dependent synthesis, corrections and discovery checks have passed the required reviews and the owner has accepted closeout.
 ---
 
 # To Be Hero X V2 — Current State and Corpus Map
