@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mujinayama through V07"
 artifact_id: ITEM_MUJINAYAMA_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 At ten on the morning of July 1, Mugino Shizuri (麦野沈利, むぎのしずり) is on her way to bed. A television comes on of its own accord and gives her the news, an extraordinary guess at her tastes. Has something gone wrong with its learning? The delay is just enough for her to notice a blinking light. She picks up the house phone knowing very well whom to expect. Why does Mujinayama (貉山, むじなやま) keep calling a number where she never checks the messages? He could reach her so much more easily on her mobile. 「滅相もない」 (“Out of the question”), says the man whose business is to oblige her (V01/05.8–26).
 
-Much later she calls him to ask how to find a traitor. This time she has good grounds for thinking that none of her three partners will answer. In the interval the two have exchanged fire at the risk of their lives. He can still be counted on to answer. Somewhere in most traitors, he tells her, there is a wish to be found out. It is an arresting piece of criminal psychology from someone with a particular gift for finding a child. Shizuri’s aunt Sakuya, in his care before the niece, remembers how he always found her when she went away to cry. When his own allegiance comes into question, each can be left waiting for an answer from him. Shizuri is perfectly capable of protecting him. Getting him to ask for her protection is another matter (V02/06.217–220, V04/05.577–585, V04/06.941–970, V04/06.997–1005, V04/06.1076–1098, V04/06.1109–1119, V04/07.6–29, V06/08.189–202, V06/08.326–345).
+Much later she calls him to ask how to find a traitor. This time she has good grounds for thinking that none of her three partners will answer. In the interval the two have exchanged fire at the risk of their lives. He can still be counted on to answer. Somewhere in most traitors, he tells her, there is a wish to be found out. It is an arresting piece of criminal psychology from someone with a particular gift for finding a child. Shizuri’s aunt Sakuya, in his care before the niece, remembers how he always found her when she went away to cry. When his own allegiance comes into question, each can be left waiting for an answer from him. Shizuri believes she could have protected him. Getting him to ask for her protection is another matter (V02/06.217–220, V04/05.577–585, V04/06.941–970, V04/06.997–1005, V04/06.1076–1098, V04/06.1109–1119, V04/07.6–29, V06/08.189–202, V06/08.326–345).
 
 *Scope and spoilers.* The Japanese Dengeki Bunko ITEM light novels alone, V01–07 through the supplementary fiction. The reconstructed V07 witness differs in checksum from the earlier record for reasons unknown. V06/03.36 means volume six, p-003.xhtml, paragraph 36, counting from one and including breaks and illustrations. English renderings are supplied here. Latin names are working transliterations or reconstructions from kana, with Japanese family names first and conventional long vowels and small kana normalized where appropriate. Printed readings are retained alongside. See the [source register](../ITEM_SOURCE_REGISTER.md) and the study of [the Mugino household](../synthesis/ITEM_HOUSEHOLD.md).
 
@@ -167,6 +167,8 @@ He asks again after the apparent execution shown to Shizuri. The supplementary f
 The word *now* matters. The sixth-ranked esper, who later gives the name [Aihana Etsu](ITEM_SIXTH_MONOGRAPH.md) (藍花悦, あいはなえつ), once pleaded for a wounded embassy employee. The earpiece’s automatic noise cancellation leaves it unclear how much of the plea Hanano heard. She shot the employee. He is the man Aihana remembers as having died for so little reason, a likely driver distinct from Crank. Hanano may well know more now, but she has reserved for herself the decision about whose death is necessary. How much comfort can the grandfather take from her answer about the butler? It would take a reliable account or the sight of the man himself to settle his fate. For once it is the head of the household who is trying to find Mujinayama. The one person there to answer is the woman who could pass for the missing man (V05/13.36–60, V07/07.68–95, V07/10.29–35, V07/11.11–29, V07/14.27–32).
 
 ## Evidence and review
+
+**2026-12-28 · 1.1.** Shizuri knows her duty. The outcome of an appeal for protection remains untested (V04/06.1080–1098). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
 
 **Standalone · 2026-12-28 · V07.** Pass. The reader could apply the distinction between a wish to be found and a deliberate show of strength without assigning either motive to him as a fact. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 

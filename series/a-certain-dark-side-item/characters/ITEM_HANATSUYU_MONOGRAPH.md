@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Hanatsuyu Kuchikusa through V07"
 artifact_id: ITEM_HANATSUYU_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -48,7 +48,7 @@ The description on departure is simply 「親御さん」 (parent, said with res
 
 Hanatsuyu explains the specialty in much the tone someone might use to explain making stock for miso soup. An excursion into classification leads to 「餅は餅屋」 (leave the rice cakes to the rice cake maker). There is a small pleasure in hearing this expert take time to teach the customers exactly why they should feel free to leave the matter to a professional. There is time for the customer to see a spray of colored liquid from containers like perfume bottles. In minutes the remains, clothes and equipment are all gone. The floor stays intact. Even an observer within reach can only guess what was in those bottles. At 「はい完了っ」 (there, all done!) Hanatsuyu offers a concession to anybody who feels uneasy. They can rinse the balcony. Scientifically, the expert says, it will make no difference (V02/04.86–90, V02/04.96–99).
 
-Kinuhata needs more. What if something is still crawling about down there? Hanatsuyu professes bafflement at her fear and affectionately calls the supposed agents of disposal 「幼虫さん」 (the little larvae, given a polite suffix). Hanatsuyu says they have already been destroyed and could only have fed on the dead in any case. And for the larvae just destroyed the expert uses exactly the same endearment as for the twins, 「この子達」 (these little ones). The warmth of the expression is a remarkably poor guide to what the speaker will spare. The last part of the job, the killing of the invisible agents, is precisely the one the customers cannot see. The standard applied to the children matches the standard the client might reasonably apply to the expert. The apparent boast about destructive power can now be heard as an admission of how far short the twins still fall. Even in this apparently successful case, the customers must take the worker’s word for their complete safety and the removal of every trace (V02/04.76–79, V02/04.90, V02/04.97–103).
+Kinuhata needs more. What if something is still crawling about down there? Hanatsuyu professes bafflement at her fear and affectionately calls the supposed agents of disposal 「幼虫さん」 (the little larvae, given a polite suffix). Hanatsuyu says they have already been destroyed and could only have fed on the dead in any case. For these same larvae the expert uses exactly the same endearment as for the twins, 「この子達」 (these little ones). The warmth of the expression is a remarkably poor guide to what the speaker will spare. The last part of the job as the expert describes it, the killing of the invisible agents, is precisely the one the customers cannot see. The standard applied to the children matches the standard the client might reasonably apply to the expert. The apparent boast about destructive power can now be heard as an admission of how far short the twins still fall. Even in this apparently successful case, the customers must take the worker’s word for their complete safety and the removal of every trace (V02/04.76–79, V02/04.90, V02/04.97–103).
 
 The little laugh 「うふふ」 (a soft chuckle), the repetitions and the honorifics can make the work sound domestic. In the apparent call to the twins 「今日は何食べよっか」 (what shall we eat today?) gives way almost immediately to a proposal for churrasco near the station. The polite 「いかがでしょうー？」 (how would that be?) manages to sound as solicitous as the offer to the customers a moment earlier. The question lets the children into the decision, at least in principle. The reader hears no reply. There is no evidence of a standing favorite meal. The guess about ITEM’s own dinner proves excellent, although the later suggestion of an exceptionally acute sense of smell remains conjecture. Even the willingness to eat so soon after the job has a local parallel in Mugino. The written exchanges supply neither a performed voice nor direct access to Hanatsuyu’s unspoken thoughts (V02/04.76–78, V02/04.85–90, V02/04.99–111, V02/04.114–124).
 
@@ -70,6 +70,8 @@ If a customer doubts that a familiar job is finished, a cheerful lesson in how t
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** Both assurances in the comparison come from the parent (V02/04.78, V02/04.97–103). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader could explain what the contractor thinks is still missing in the twins’ education and where a customer might encounter a limit to the open manner. The closing paragraph already suggests reassurance. The separate question of sending an apprentice needed the earlier account of training. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* A regular customer doubts that a job is finished and wants an apprentice to come back alone on a second visit. What would Hanatsuyu likely say or do? What if the customer also asks who the other parent is?
@@ -77,7 +79,7 @@ If a customer doubts that a familiar job is finished, a cheerful lesson in how t
 | Question | What could be recovered from this portrait and where to check it |
 | --- | --- |
 | 1 · Motive | Family provides a reason to do the job well. Pay and concern for a child are both in play at the van (V02/04.76–79, V04/06.345–368). |
-| 2 · Choice and exception | The expert can stop what the apprentices cannot. The affection in an address tells very little about who or what will be spared (V02/04.78, V02/04.97–103). |
+| 2 · Choice and exception | The parent who says the children's power is still quite out of control also assures the customers that the flesh-eating larvae have been destroyed. The affection in an address tells very little about who or what will be spared (V02/04.78, V02/04.97–103). |
 | 3 · Reasoning | Hanatsuyu distinguishes what can be harmed from what is still there to harm it. Kinuhata can see the intact floor. She has to believe the rest (V02/04.96–103). |
 | 4 · Speech | The modest introduction solicits a reply. A question about dinner turns into a decorous suggestion. The little laugh will be heard again in the encounter at the van (V02/04.71–76, V02/04.104, V04/06.341–355). |
 | 5 · Relationships | Frenda keeps her sister out of her own work and sees a use for the contractor who trains both children. It remains unclear what Fremea saw or knew of the arrangement (V02/04.76–79, V04/06.307–318, V04/06.362–368). |
