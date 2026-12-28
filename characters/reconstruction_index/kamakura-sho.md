@@ -14,7 +14,7 @@ Recorded assessments of subjects in the `kamakura-sho` namespace of the [Charact
 
 #### Assessment `kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-02`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `kamakura-sho:asumi-ogasawara`
 - Scope: continuity `original-novel`
 - Source boundary: Only the subject's two curated REVIEWED items at basis\_commit, each read in full with its front matter: the canonical v2.0 self-contained character monograph KSOA\_ASUMI\_OGASAWARA.md \(reconciled on 2026-11-15 with the independent KSOA-CB1 baseline, every Japanese quotation checked against its witness line\) and the canonical v1.1 relationship study KSOA\_PARTNERSHIP.md. Both analyse the seven accepted Japanese publisher EPUB witnesses \(V01-V07, through V07 EPI p\[0151\] and KSOA-V07-H-0015\) and both mark themselves do\_not\_use\_as\_literary\_evidence: they are analysis, not quotation sources. Outside the reader-only prologues, narration is focalized through Motoya except for the opening concert scene of V02 C01 \[p0014-p0170\], focalized through station chief Takanashi Hideo with Asumi absent. No passage is focalized through Asumi. The items keep her acts, self-reports and Motoya's readings of her apart; this record does the same. The ledgers, deep readings, CB1 adjudication records, qualification record and project reconstruction specification they link were read only as method context; none is curated on this subject and no claim rests on them. Motoya's monograph and capability state are not borrowed. No primary source was inspected.
@@ -22,7 +22,7 @@ Recorded assessments of subjects in the `kamakura-sho` namespace of the [Charact
 - Basis commit: `58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `8b38b3bffe2175217098f3cf47150a6e757974681a09f283cdbff145dfeaf8b7`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation; choose the action first, then the register.
   - `DIALOGUE` condition: Bind wording to the located volume, recipient, function and mood, preserving exceptions: キミ to Motoya is frequent in V01-V03, occurs once in V04 and twice in V07, and is absent in V05-V06; V03 also has a separate キミ to a young patrol officer. To Motoya, あんた occurs once in V01 asserting seniority and is concentrated in V05-V06 anger. The sugary register is sampled in V01-V03. These are observed distributions, not categorical period prohibitions. Keep other recipients separate: あんた to Sayaka is also attested in V06-V07.
@@ -56,6 +56,7 @@ Recorded assessments of subjects in the `kamakura-sho` namespace of the [Charact
   - [`kamakura-sho:asumi-ogasawara@original-novel#ksoa-g1-character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a/series/kamakura-sho/studies/KSOA_ASUMI_OGASAWARA.md)
   - [`kamakura-sho:asumi-ogasawara@original-novel#ksoa-g1-partnership-study`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a/series/kamakura-sho/studies/KSOA_PARTNERSHIP.md)
 - Supersedes: `kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-01`
+- Stale reason: reconstruction\_status.py work-queue and currentness at main c01325aa6351d9d06ffa52df81a01188ed13aeef report EFFECTIVELY\_STALE with reason EVIDENCE\_BYTES\_CHANGED. PR \#1168 \(series/kamakura-sho\) changed one front-matter line, do\_not\_use\_as\_literary\_evidence from true to false, in both cited evidence items, ksoa-g1-character-monograph \(series/kamakura-sho/studies/KSOA\_ASUMI\_OGASAWARA.md\) and ksoa-g1-partnership-study \(series/kamakura-sho/studies/KSOA\_PARTNERSHIP.md\); no other line differs from basis\_commit. The claims are unchanged and remain historical at basis\_commit; the subject returns for reassessment.
 
 <a id="kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-studies-20261114-01"></a>
 
@@ -152,7 +153,7 @@ Recorded assessments of subjects in the `kamakura-sho` namespace of the [Charact
 
 #### Assessment `kamakura-sho-motoya-kitsukawa-original-novel-ksoa-g1-v2-monograph-20261116-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `kamakura-sho:motoya-kitsukawa`
 - Scope: continuity `original-novel`
 - Source boundary: Only the subject's two curated REVIEWED items at basis\_commit, each read in full with its front matter: the canonical v2.0 self-contained character monograph KSOA\_MOTOYA\_KITSUKAWA.md \(general revision of 2026-11-15 reconciled with the independent KSOA-CB1 baseline; every Japanese quotation checked against its witness line; acceptance review self-containment PASS and fidelity PASS after fourteen recorded fixes\) and the canonical v1.1 relationship study KSOA\_PARTNERSHIP.md. Both analyse the seven accepted Japanese publisher EPUB witnesses \(V01-V07, through V07 EPI p\[0151\] and KSOA-V07-H-0015\) and both mark themselves do\_not\_use\_as\_literary\_evidence: they are analysis, not quotation sources. Motoya is the close-third focalizer outside the reader-only prologues and the opening concert scene of V02 C01 \[p0014-p0170\], which is focalized through station chief Takanashi Hideo. The monograph keeps his narrated interiority \(INT\), his speech and acts \(OBS\), narratorial exposition \(NARR\), testimony \(TEST\), its own inference \(INF\) and speculation \(SPEC\) apart; this record does the same. The ledgers, deep readings, CB1 adjudication records, qualification record and project reconstruction specification they link were read only as method context; none is curated on this subject and no claim rests on them. Asumi Ogasawara's monograph and capability state are not borrowed. The monograph's section 15 profile is, by its own statement, untested and ungraded. No primary source was inspected.
@@ -160,7 +161,7 @@ Recorded assessments of subjects in the `kamakura-sho` namespace of the [Charact
 - Basis commit: `f979bbe513c5013ec494c6268aca5168ff39296b`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `d0fa0c0208ce63da79270d5dac785091596e008c774bdadf1ddbd54ea987073c`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` CONDITIONAL; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation; choose the action family first, then the register.
   - `DIALOGUE` condition: Bind wording to the located volume and recipient: 俺, 小笠原 and plain speech with Asumi, with おまえ only in V01-V03 or as a single angry use \(V05\); わたし and です/ます with witnesses and superiors; 僕 and a soft polite register with civilians from V05 on, never to Asumi; blunt plain speech with exposed suspects. These are observed distributions, not categorical rules.
@@ -198,6 +199,7 @@ Recorded assessments of subjects in the `kamakura-sho` namespace of the [Charact
   - [`kamakura-sho:motoya-kitsukawa@original-novel#ksoa-g1-character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/f979bbe513c5013ec494c6268aca5168ff39296b/series/kamakura-sho/studies/KSOA_MOTOYA_KITSUKAWA.md)
   - [`kamakura-sho:motoya-kitsukawa@original-novel#ksoa-g1-partnership-study`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/f979bbe513c5013ec494c6268aca5168ff39296b/series/kamakura-sho/studies/KSOA_PARTNERSHIP.md)
 - Supersedes: `kamakura-sho-motoya-kitsukawa-original-novel-ksoa-g1-studies-20261114-01`
+- Stale reason: reconstruction\_status.py work-queue and currentness at main c01325aa6351d9d06ffa52df81a01188ed13aeef report EFFECTIVELY\_STALE with reason EVIDENCE\_BYTES\_CHANGED. PR \#1168 \(series/kamakura-sho\) changed one front-matter line, do\_not\_use\_as\_literary\_evidence from true to false, in both cited evidence items, ksoa-g1-character-monograph \(series/kamakura-sho/studies/KSOA\_MOTOYA\_KITSUKAWA.md\) and ksoa-g1-partnership-study \(series/kamakura-sho/studies/KSOA\_PARTNERSHIP.md\); no other line differs from basis\_commit. The claims are unchanged and remain historical at basis\_commit; the subject returns for reassessment.
 
 <a id="kamakura-sho-motoya-kitsukawa-original-novel-ksoa-g1-studies-20261114-01"></a>
 
