@@ -69,3 +69,30 @@ Witness HQ-WV-0027: identity VERIFIED, admission ADMITTED, SHA-256 `72823ebabeef
 | HQ-PG-0380 | i0194–i0195 | Covers of the book body | NO_MATERIAL_ADDITION | None |
 
 No two files are identical. No exclusion, no unreadable page, no legibility debt. HQ-SG-002 is unchanged: the notice i0002 and the colophon i0191 name no page that the author has painted.
+
+## Volume 28
+
+Arguments are in the [volume reading](../readings/HQ_COL_V28_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V28 unless marked V01 to V27.
+
+Witness HQ-WV-0028: identity VERIFIED, admission ADMITTED, SHA-256 `621270428f6018cbbbaef27dc2fcd24c261ede453a810439c1c1dde10098237e`, 204,878,749 bytes, all 197 images inspected on 2026-12-27 by the principal, the specialist and the reviewer, as 99 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0381 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL | Cover: Kageyama and Hinata before Miya, Sakusa and Hoshiumi; title page: Amanai; the schools of the tournament at i0005 |
+| HQ-PG-0382 | i0007–i0026 | Chapter 243 「それぞれの初戦」 (“Each One's First Match”), with a small picture | REVIEWED_MATERIAL | After the first match; Nekoma against Kiyokawa; Fukurōdani against Eiwa |
+| HQ-PG-0383 | i0027–i0046 | Chapter 244 「弱点その6」 (“Weakness No. 6”), with a sketch | REVIEWED_MATERIAL | Fukurōdani against Eiwa; the stall |
+| HQ-PG-0384 | i0047–i0066 | Chapter 245 「鮮烈」 (“Vivid”), with a profile of Hoshiumi | REVIEWED_MATERIAL | Kamomedai; the interview |
+| HQ-PG-0385 | i0067, i0069–i0086 | Chapter 246 「夜」 (“Night”), with a painted title picture and a profile of Amanai | REVIEWED_MATERIAL | Evening of 5 January |
+| HQ-PG-0386 | i0068 | Logo of the series | NO_MATERIAL_ADDITION | None |
+| HQ-PG-0387 | i0087–i0106 | Chapter 247 「２日目」 (“Day Two”), with a sketch | REVIEWED_MATERIAL | Memory of October; the meeting; the morning of 6 January |
+| HQ-PG-0388 | i0107–i0126 | Chapter 248 「格差」 (“Disparity”), with a sketch | REVIEWED_MATERIAL | Before the second match |
+| HQ-PG-0389 | i0127–i0146 | Chapter 249 「喧噪と静寂」 (“Din and Silence”), with a sketch | REVIEWED_MATERIAL | First set against Inarizaki |
+| HQ-PG-0390 | i0147–i0149, i0151–i0168 | Chapter 250 「挑戦者」 (“Challengers”), with a painted double page and a sketch | REVIEWED_MATERIAL | First set; i0147 has a drawn greeting for the fifth anniversary of the series |
+| HQ-PG-0391 | i0150 | Logo of the series | NO_MATERIAL_ADDITION | None |
+| HQ-PG-0392 | i0169–i0187 | Chapter 251 「リズム」 (“Rhythm”) | REVIEWED_MATERIAL | First set to 7–4 for Inarizaki; the main story ends at i0187 |
+| HQ-PG-0393 | i0188–i0189 | Introduction of the author's staff | NO_MATERIAL_ADDITION | None |
+| HQ-PG-0394 | i0190–i0191 | Extra: an invented film poster and its scene | REVIEWED_MATERIAL | Not used for the story |
+| HQ-PG-0395 | i0192–i0194 | Credits, colophon, logo | NO_MATERIAL_ADDITION | None |
+| HQ-PG-0396 | i0195–i0197 | Spine and flaps with the author's note; covers of the book body | REVIEWED_MATERIAL | Not used for the story |
+
+No two files are identical. No exclusion, no unreadable page, no legibility debt. HQ-SG-002 is unchanged: the notice i0002 and the colophon i0193 name no page that the author has painted.

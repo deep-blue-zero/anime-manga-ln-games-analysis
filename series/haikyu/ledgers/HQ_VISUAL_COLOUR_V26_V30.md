@@ -86,3 +86,40 @@ Arguments are in the [volume reading](../readings/HQ_COL_V27_READING.md); sectio
 | HQ-VX-0148 | i0180 | The three as boys before Tashiro, after V17 i0089–i0090 | In V17 Sawamura remembers it, here probably Tashiro | 4.7 |
 
 No modality debt.
+
+## Volume 28
+
+Arguments are in the [volume reading](../readings/HQ_COL_V28_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V28 unless marked V01 to V27.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0145 | i0043–i0044, i0063–i0064, i0111–i0112 | A speaker stops at the foot of an odd page and finishes after the turn: Akaashi, Hinata, Amanai | The turn replaces an expectation of duty, shock, a declaration of love | Serial habit (extends HQ-VF-0142 and earlier rows) | 7 |
+| HQ-VF-0146 | i0053–i0057 | Hoshiumi's skills one after another, and then a large picture with the name 「小さな巨人!!!!」 (“the little giant!!!!”) and Hinata small beneath it | A list that ends in a name which belonged to another | None | 4.3 |
+| HQ-VF-0147 | i0156–i0157 | A double page whose panels all lean, for the hit after the set at the first touch | Haste; the order of the match is out of joint | A common device for hits | 4.8 |
+| HQ-VF-0148 | i0162 | Hinata three times in one picture as he runs along the net (compare V07 i0170–i0171, HQ-VF-0036, and HQ-VF-0141) | The run is seen as one way | None | 4.8 |
+| HQ-VF-0149 | i0162–i0163, i0167 | Faces of watching players from other teams beside Takeda's words | That all are equally challengers is lettered over those who are counted as great | The words stand without a balloon and are given to Takeda by his picture | 4.8 |
+| HQ-VF-0150 | i0077, i0093 | One sentence of Ukai's drawn twice, from inside the room and after the telephone call | The second drawing gives the first its reason (extends HQ-VF-0138) | None | 4.5 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0107 | i0141, i0170–i0171, i0181 | Booing as a jagged balloon that cuts into Sugawara's, then as a long violet bar; at the later serves violet again | None | 4.7; 6 |
+| HQ-VR-0108 | i0135, i0173, i0181 | 「ピタ」 (“stop”) for the silence; the drum 「ダン」 (“boom”), cut short to 「ダッ」 (“bam”) as it quickens | That the strokes disturb the server is not said by the drawing | 4.7; 4.9; 6 |
+| HQ-VR-0109 | i0012, i0100, i0138, i0162–i0163 | Sentences without balloon or tail: Sawamura on his tension, Ukai on his lie, Atsumu's insult, Takeda on the challengers | Given by the face beside them; whether the insult is spoken is open; HQ-D-0001 | 4.1; 4.5; 4.7; 4.8; 9 |
+| HQ-VR-0110 | i0036, i0093, i0171 | Dots beside “everybody”, “if we win through” and “with everybody” (extends HQ-VR-0104) | No count | 4.2; 4.5; 4.9 |
+| HQ-VR-0111 | i0173 | A 「!」 over Kageyama as the ball leaves his hand under the beat | He names no cause, i0174 | 3; 4.9 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0079 | i0117–i0187 | Karasuno in the orange second uniform against black Inarizaki | The change is explained, since both have black | 4.6; 7 |
+| HQ-VC-0080 | i0122–i0124 | Dark red of Inarizaki's banners, skirts and jackets | None | 7 |
+| HQ-VC-0081 | i0075, i0110, i0088–i0100 | Dark blue page ground for Amanai's childhood, for the visit to the grandfather and for the evening after the call (extends HQ-VC-0077) | The evening of i0092–i0100 is no memory | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0149 | i0143–i0144 | Shoe and first sound of the jump, as in the talk of December, V25 i0090, i0093 | There the jump is Hoshiumi's as Kageyama tells of it; here Hinata's own | 4.7 |
+| HQ-VX-0150 | i0155 | A set at the first touch, as in the final, V20 i0184–i0186 | There a second, louder call; here none | 4.8 |
+| HQ-VX-0151 | i0161 | A ball played against the block to begin again, as Bokuto taught it, V11 i0038–i0039 | Here by a setter | 4.8 |
+| HQ-VX-0152 | i0178 | The eight seconds of V16 i0014–i0015 | There they calm the server, here they press on the receivers | 4.9 |
+| HQ-VX-0153 | i0121, i0171–i0172 | Sawamura's 「燃える…!」 (“that fires me up…!”) and Hinata's shiver with a grin, each at what should weigh on them | Azumane is only afraid, i0098 | 4.6; 4.9 |
+
+No modality debt.

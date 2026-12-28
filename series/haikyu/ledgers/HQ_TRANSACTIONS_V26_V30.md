@@ -113,3 +113,47 @@ All other outcomes are unchanged. Evidence has grown for Hinata (HQ-RG-0111), Ka
 | HQ-DEP-0018 | HQ-C-0008.v9, HQ-C-0010.v14, HQ-C-0012.v14, HQ-C-0014.v14, HQ-C-0018.v9, HQ-C-0035.v14, HQ-C-0038.v5, HQ-C-0040.v13, HQ-C-0045.v6, HQ-C-0047.v8, HQ-C-0048.v5, HQ-C-0056.v5, HQ-C-0058.v3, HQ-C-0060.v3, HQ-C-0062.v3, HQ-C-0063.v1, HQ-C-0065.v4, HQ-C-0067.v2 | Portraits of the QUALIFIED_PENDING subjects; specialist question HQ-RG-0124; relationship study HQ-RG-0125; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
 
 HQ-DEP-0017 is RESOLVED_WITH_ROUTE to HQ-DEP-0018: its trigger is met by HQ-C-0040.v13 and HQ-C-0065.v4, and no portrait or study had been written from the old versions. HQ-DEP-0016 is unchanged and OPEN.
+
+## Volume 28
+
+Arguments are in the [volume reading](../readings/HQ_COL_V28_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V28 unless marked V01 to V27.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0028 | HQ-COL-V28 / HQ-WV-0028 | 2026-12-27 | ACCEPTED |
+
+### Record of transaction 0028
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V27 (`HQ-TX-0027`) and checkpoint 05 (`HQ-CP-05`). Exit: end of V28, i0187 for the main story and i0197 for the volume. Chapters 243 to 251 |
+| Principal | 197/197 page images as 99 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. After the review the pages i0006 to i0187 were opened once more in groups for the text. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V26_V30.md) |
+| Collective-action specialist | All 99 composites, some thirty pages enlarged; of earlier volumes V20 i0184–i0185, V21 i0162–i0163 and one composite of V27. Did not open the other participants' folders |
+| Critical reviewer | All pages as composites in stage 1; then the draft, the freeze, the notes, the action check and the specialist packet, with the pages reopened for the findings. Sample of twenty-five passages: 19 right, 5 with an error, 1 not fully decidable; fourteen rows of the specialist's table of calls, all right. Earlier pages opened in V05, V11, V12, V16, V17, V20, V22, V24, V25 and V27 |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, seven major and twenty-one minor findings; the major ones were settled on reopened pages, and none is rejected. M1, the main account is limited to chapters 244, 245, 248, 249 and 251; the wider sentence proposed by the reviewer was tested and is kept as background only, since it fits V24 and V27 as well. M2, the score before Akaashi's speech is 15–15 (i0035). M3, HQ-C-0048 stays at v5 with an unfavourable case. M4, the table of calls is corrected. M5, silence is stated for Atsumu and Osamu only. M6, HQ-C-0071 is not entered. M7, the sound is said to cause faults and not shown to. Specialist: section 10 of the reading |
+| New claims | None. HQ-C-0071 is not entered (HQ-R-0409) |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 9, 10 and 11 as rewritten, the table of calls in section 8, and the entries listed by hand, with old and new wording, in the working file `late_changes.md` |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2026-12-27, ACCEPT_WITH_LISTED_FIXES: ten replacements, six in the reading, one each in HQ-L-0335 and HQ-G-0144, two in this record. Stage 3 sample: forty passages, 1 wrong, in the speaker (i0131, Takeda and not Ukai; two checks had passed it); fifteen rows, 1 with a wrong page (HQ-L-0335), none wrong in an act, order, count or speaker. Earlier pages opened for the verdict: V12 i0200, i0201; V21 i0052, i0053; V24 i0162, i0163; V25 i0090, i0092; V27 i0012. The author reopened i0131, i0132, i0149, i0151, i0035 and i0159, which bear the reviewer out, and applied the fixes and all eleven optional cuts. The speakers named on pages that had been compared once were then compared again; two sentences were changed: the first retort to Kuroo is Sugawara's and not Sawamura's (i0069), and Hinata's remark on his jump is spoken and not thought (i0129). The root register of persons was shortened as proposed, with pointers added; the replaced tie rows stand word for word in the character partition |
+| Outputs | The reading 1.0; the Volume 28 sections of the six partitions for V26 to V30; current views of the six root registers |
+| Retrieval check | Sections 2 and 4 to 8 of the reading were compared with the opened pages in groups of about ten; ball contacts, sentences that name a speaker and sentences changed after the review a second time. For the new rows and the changed root entries the pages listed in the action check of the principal were opened again; the other rows and entries rest on the compared reading. Quotations in them were compared with the reading by program. Not compared: sections 9 to 11 sentence by sentence; the wording of older rows and of the root text that this volume does not touch; the earlier volumes beyond the pages listed in the evidence partition |
+| Editorial check (contract 15.6) | Sample: the whole text. New names carry form, locator and transliteration; for 筑井田, the school that Kamomedai beat, no reading was found. SOURCE_REQUIRED_ANONYMITY: Hoshiumi's teammate, Amanai's friend, announcers, spectators and supporters without a caption. AMBIGUOUS_REFERENT left and marked: the list at the end of section 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | At stage 1 a command of the reviewer displayed the opening of the working notes of the reviewer of V27, an earlier volume, to about i0043 there; the file was not opened again, and no note on V28 rests on it. Scores that no page prints are inferred from those before and after and marked so (25–20 in Kamomedai's first set; 2–2, 3–2 and 4–2 for Inarizaki). The wording of older claims rests on the partitions |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0109); HQ-DEP-0016; HQ-DEP-0018; the identifications left open in section 8. None blocks acceptance |
+| Early checkpoint | Not needed. No earlier claim is overturned or revised, and none is new. The next regular checkpoint follows V30 |
+| Next operation | HQ-COL-V29 |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0131 | HQ-SUB-068 Akaashi (replaces HQ-RG-0126) | DEFERRED_EVIDENCE, trigger met | A reason in his own words, i0043–i0044; a list, a speech and a long set, i0029–i0041; the request, plan and joy of V22 i0091–i0096; the camps, V10 to V12. If he qualifies, the portrait is to be written beside Bokuto's | Life outside the game | Checkpoint 06, or a scene that does not concern Bokuto |
+| HQ-RG-0132 | HQ-SUB-007 Tanaka (replaces HQ-RG-0084) | DEFERRED_EVIDENCE, trigger met | A sustained scene of his own over two days, i0072–i0083, i0109–i0113; a thought about his own place, i0112–i0113; steady conduct and help to juniors in earlier volumes | Home; how he bears a failure of his own over more than a rally | Checkpoint 06, or a stretch in which he fails |
+
+All other outcomes are unchanged. Evidence has grown for Hinata (HQ-RG-0111), Kageyama (HQ-RG-0112), Bokuto (HQ-RG-0119), Ukai, Sawamura, Miya and Hoshiumi (HQ-RG-0108). The study of Hinata and Kageyama (HQ-RG-0125) gains i0116, i0145, i0151–i0152 and i0161–i0167; the question of calls and of how a setter is read (HQ-RG-0124) gains the table in section 8 of the reading and the set at the first touch, i0153–i0158.
+
+### Dependencies
+
+No claim version changes, and no new dependency is opened. HQ-DEP-0018 stays OPEN with the versions listed under Volume 27. HQ-DEP-0016 is unchanged and OPEN.
