@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.15"
+version: "2.16"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "a52e0d904a73006ae3346d3b63278f8b4615c276"
+basis_commit: "07626212dde8e077a8d44ae621809539879cd796"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -43,6 +43,7 @@ sequential_execution:
   next_candidate_operation: NONE
   confirmation_between_units: false
   run_state: completed
+  evaluation_readiness: PENDING_ANALYSIS
 execution_profile:
   inspection_lanes: [TEXT, STILL_IMAGE]
   filesystem_read: VERIFIED
