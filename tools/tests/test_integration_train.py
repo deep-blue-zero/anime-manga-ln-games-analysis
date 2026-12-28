@@ -263,6 +263,19 @@ class TrainTests(unittest.TestCase):
             with self.assertRaises(author.Refusal):
                 preview(self.api, self.graph, {}, self.key, limit)
 
+    def test_stale_controller_cannot_report_a_forecast_without_reviews(self):
+        for path in ("tools/train_gate.py", gate.CONTROLLER):
+            source = author.snapshot(self.graph, self.base, paths={path}).entries[path].data
+            api = copy.deepcopy(self.api)
+            api.base = self.graph.commit(self.base, {path: source + b"# Moved main\n"})
+            api.certify(api.base, "main")
+            report = {}
+            with self.subTest(path=path), self.assertRaises(gate.Halt):
+                train.plan_train(api, self.graph, report, {}, self.key, 3, time.monotonic() + 120)
+            self.assertNotIn("dispositions", report)
+            self.assertNotIn("forecast", report)
+            self.assertNotEqual(report["outcome"], "insufficient_reviewed_members")
+
     def test_forecast_retains_author_evidence_but_blocks_failed_push(self):
         self.api.statuses[self.head]["state"] = "failure"
         report = preview(self.api, self.graph, {}, self.key)

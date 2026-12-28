@@ -218,6 +218,8 @@ def inventory(api, graph, report: dict, reviews: dict, key: bytes, limit: int, d
         raise Refusal("Batch size must be between two and five")
     base = api.head("main")
     graph.fetch(base)
+    # Bind every forecast, reviewed or not, to the controller on this exact main.
+    verify_runtime(graph, base)
     report.update(base=base, controls=controls(graph, base), limit=limit, base_audit=None,
                   dispositions=[], forecast=[], members=[])
     try:
