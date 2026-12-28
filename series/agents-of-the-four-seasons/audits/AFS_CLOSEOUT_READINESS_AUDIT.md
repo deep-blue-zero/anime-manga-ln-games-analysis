@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Closeout readiness audit"
 artifact_id: AFS_CLOSEOUT_READINESS_AUDIT
 artifact_type: audit
 series: agents-of-the-four-seasons
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -116,6 +116,7 @@ Accepted readings and checkpoints are not rewritten. The ledgers have been corre
 | [SUM2](../readings/AFS_SUM2_DEEP_READING.md), AFS-SUM2-E030 | Nadeshiko “hides behind Sakura”, and Rindō then “assures her that he loves her very much” | Between the two she shakes her head in refusal, and he lifts her up by force to make her look at him (SUM2:s036:p0104–0110) |
 | TWILIGHT, two passages on Ichizu's purpose, and the checkpoint, AFS-TWILIGHT-F42 | She “does not deny” or “admits” that she and Taiga hate “their fathers” or “both fathers” | She says it herself, and of the parents of each: 「うちと大河、それぞれの親を憎む気持ち」 (“the hatred that Taiga and I feel for our own parents”, TWILIGHT:s027:p0269) |
 | [TWILIGHT](../readings/AFS_TWILIGHT_DEEP_READING.md), AFS-TWILIGHT-E001 | “The later chapters give … to Kodachi Taiga the money”, cited to TWILIGHT:s033:p0120–0131 | The passage tells of loans to Nagumo and of a sum promised for success. That Taiga paid for the abduction of Kaguya is what Teruyuki supposes (TWILIGHT:s024:p0133–0136) |
+| TWILIGHT, on what Kaguya does about Ichizu in the end | “Her aim is still spoken of on June 5” | The narration names the aim as Taiga's, for Ichizu's sake: 「彼の目的は天音一鶴の為に射手の権威を貶めること」 (“His aim is to degrade the authority of the Archers for the sake of Amane Ichizu”, TWILIGHT:s033:p0120). Her own reason is not discussed again |
 | TWILIGHT, AFS-TWILIGHT-E026 | Taiga “turns out to be someone who tied a girl's shoelaces” | The girl asks him to, and he objects (TWILIGHT:s029:p0007–0011). That he does it is not told |
 
 ### What had been read by the principal alone
@@ -161,7 +162,7 @@ The [architecture](../AFS_SYNTHESIS_ARCHITECTURE.md) provides for a review when 
 | Study of protective and directed bonds | READY | AFS-C013 only in its lowered wording. Knowledge must be kept apart from ignorance: “is not shown to know” |
 | Study of chronology, disclosure and focalization | READY | Dates obtained by calculation must be marked as such. The conflicts between the books stay unrepaired |
 | Monographs | READY for the 44 persons marked `QUALIFIED_PENDING` in the register | Each within the state and the gaps that the register names |
-| Reconstruction models | READY WITH BOUNDS after the monographs, for 33 persons, seven of them only within a named bound | Eight books, no performance, no translation. An author who reads the ledgers has seen every scene. A test therefore needs an author who works from a copy without the reserved scenes, and in 25 of the 33 entries a passage of the scene named as a test had also served to find a rule. Five persons are known from one book only |
+| Reconstruction models | READY WITH BOUNDS after the monographs, for 33 persons, seven of them only within a named bound. *Outcome:* 26 were published after the audits, six of them bounded, and seven were not ([validation record](AFS_RECONSTRUCTION_VALIDATION.md)) | Eight books, no performance, no translation. An author who reads the ledgers has seen every scene. A test therefore needs an author who works from a copy without the reserved scenes, and in 25 of the 33 entries a passage of the scene named as a test had also served to find a rule. Five persons are known from one book only |
 | Integrated synthesis | NOT YET | Waits for the reviewed studies, the portraits and the record of convergence |
 
 ## What a later author must know
