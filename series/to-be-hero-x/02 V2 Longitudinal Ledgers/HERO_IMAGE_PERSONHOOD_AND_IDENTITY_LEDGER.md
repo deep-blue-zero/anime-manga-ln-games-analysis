@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-28
-revision: AV-2026-12-28H
+revision: AV-2026-12-28I
 ---
 
 # Hero Image, Personhood, and Identity Ledger
@@ -1101,12 +1101,21 @@ Current reading of HI-E21-01–04 and HI-E22-01–05 through [S1–53](../04%20V
 - Nice acts early. The resulting loss makes revenge against Liang a compelling reading of the new blow, though Liang is also advancing. Leave the relative weight open. Nice has been told he was made to exact revenge. There is no evidence that Shang De chose this particular occasion or that Nice recognised it as such (S10, S24–29, S38).
 - Liang takes over a judgment once passed on him. He can call Smile trash even before the Fear begins to change Smile. When X throws him away the chronology of his body and the style of the image diverge. He is back gasping for air while the water is still drawn (S19, S34–37, S45–47).
 
+### AV-2026-12-28I · A name is hardly ever enough
+
+Use [formal §21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for current use of HI-E23-01–05, HI-E24-01–06 and comparisons.
+
+- **The actor.** Xia wants the person whose work the boy likes. The vote puts Yang in a tie for first before a man already involved in marketing his choices decides the value of a zero. The file can tell someone how badly Yang needs to belong. There is no assurance that the author of the file knows him better than Xia (formal §§21.4–8, Z75–76).
+- **The customer.** The problem with an advertisement for himself is much older than A-Hu's first taste of fame. At the circus a spectator could believe more of him than he believed of himself. The girl gets the person right and practically every detail of his first filmed victory wrong. While she repairs the machine a customer waits for his drink. He'll meet that customer in the street and in a likeness on the paving. Making the likeness work starts to look like something one can do for another person (U2–9, U20–24, U31–32).
+- **The return.** Nice's limited condition for involvement in the operation offers little protection when he is there. The marks on his folded arms come before he reaches towards Shang De. The time between the scenes is uncertain. What he asks for is help. Compare his customary response when he sees somebody else in trouble here. Keep the earlier exposure and the interval before the roof open when applying the model of a breakdown. He becomes someone with a claim to a place again under his own image in E24. The audience can see Lin Ling initiating his own change of appearance and still hear Lin's name. No such test of the experience of the man called Nice (U26–39, Z79, Z96, Z104–108).
+- **The worker.** X turns down overtime. He helps Nice after the killing. He catches the dog in his work clothes and receives the attackers in white. He is still at the tournament when he finishes his answer. He can treat his own time as something that belongs to him while wasting a good deal of other people's. His treatment of A-Hu in the fight is a particularly good test of the limits of the claim on his behalf (Z4, Z9–13, Z32–33, Z43–48, Z109–114).
+
 ## P2-HI-01 — personhood is not identical to public legibility
 
 The series repeatedly separates being a person from being socially recognized as one.
 
 - Big Johnny is family before the public has an adequate category for him.
-- A-Hu possesses reflective interiority before humans can hear his speech.
+- The audience hears A-Hu thinking long before Xinya comments on the sound of his speaking voice. She can already answer a bark (U8, U36).
 - Lin's personal memory survives inside the Nice morphology.
 - Ghostblade's silence makes his interiority less legible without eliminating it.
 - X is a full private person while coworkers know only the public abstraction X.
@@ -1332,7 +1341,7 @@ This is a behavioral ethic, not proof that X can never become dangerous.
 | **Original Nice** | perfect smiling hero | perfection attributed to Fear by Shang De, revenge demanded, no viable exit identity | childhood admiration, selective disobedience and grief support private attachment | **authentic aspiration colonized into uninhabitable persona** |
 | **Smile** | endless public joy / veteran stability | authentic affect becomes compulsory face and power condition | private friendship, paired lockets, original pedagogy | **public sign outlives and finally consumes bearer control** |
 | **Liang Long** | swimmer filmed by strangers, god candidate, rank-three hero | childhood dehumanization becomes evaluator identity; retaliation as selfhood | biography explains but does not absolve | **personhood retained with severe culpability and punitive totalization risk** |
-| **A-Hu** | tiger substitute/clown; Civilian Hero | imposed spectacle and public causal simplification | family acceptance; reciprocal belief; chosen protective telos; private redistribution of credit | **constructed role becomes person-compatible through answerable choice** |
+| **A-Hu** | tiger substitute/clown; Civilian Hero | imposed spectacle and public causal simplification | family acceptance, reciprocal belief, a choice to protect, telling Xinya people are waiting for her | **constructed role becomes person-compatible through answerable choice** |
 | **X** | unknowable top hero / potential god | public apotheosis; institutional refusal to recognize autonomy; exposure of private identity | civilian work, friendship, privacy, role switching, exit, bounded ends | **strongest anti-totalization model; constitutional risk remains real** |
 | **Zero** | first hero → god → Demon King | universal belief collapses role and sovereign judgment | restored causal history does not restore moral legitimacy | **terminal apotheotic totalization** |
 

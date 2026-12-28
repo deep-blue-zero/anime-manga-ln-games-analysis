@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-28
-targeted_revision: AV-2026-12-28H
+targeted_revision: AV-2026-12-28I
 ---
 
 # Trust, Fear, and Power Mechanics Ledger
@@ -1371,6 +1371,15 @@ Use [S1–53](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 - **Withdraw selection of a third party as established.** Nice injects Liang, against orders as to timing. Streaks on Nice's cape, chest and boot, then a view of Smile already splashed. The taunt about whose turn it is follows the start of the discharge by about 28 seconds. A return towards the injector, an attempted interception, a broad spray and an aimed attack on Smile remain in play. Staining gives no common measure of exposure or assurance of immunity. The grin persists through the change. Liang kills Smile with a subsequent directed attack. His own change begins before the spectators urge him on (S29–37).
 - **X.** Strong evidence of the snap cue in six places, including the disappearance of Nice. No secure repeat with either splash. Liang floats as a wad before he resurfaces bodily, still drawn. No demonstration that X would be immune to retaliation. The move from praise to the assertion of divinity takes more than one voice (S42–48).
 
+### AV-2026-12-28I · A number, a claim and a conversion
+
+Use [formal §21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for current application of the episode evidence and the tables below.
+
+- **P2-TF-05/08–10/20, TF-E23-01–13.** Yang gets votes and loses an audition with a zero. After the first point, even a handshake can make money for someone else (formal §§21.6–8). The boy, the assessment and the later crowd are different constituencies. A-Hu had a believer in the audience even at the circus (U31). Keep the father's condition and the girl's guarantee separate. By the time the split 01 is legible the dog has already acted to protect her. A change in the eyes precedes the number. Then alignment while he is speaking, light, exertion, choice and the throw. He can answer a reporter and Xinya can ask to hear his story. The first measurement in this sequence is of screen time. No units for the digits, no assay of capacity before the light, no award of strength heard or seen at the podium (U14–16, U29–36).
+- **P2-TF-11/15–16.** Nice grants a conditional permission, then withholds protection before an axe. Drops on his folded arms, his own qualified report, a refusal of help. Different marks on the suit earlier in the fight with Smile and a mark on the face at the return to the killing. No secure date, amount or unique cause of infection. A FOCUS post attributes a possibility to experts. A viewer can remove that qualification by citing an interview. Keep the return of a man called Nice apart from proof of revival by Fear (S29, S37, U27–28, U33–39, Z79, Z104–108).
+- **TF-E24-01–09, 15–18, P2-TF-16–18.** `人性` (human nature) at W488.875. Fear here is Japanese. Keep X's account of a reversal of public feeling in an instant separate from any numerical conversion. To decide what he means by persistence compare the question about destruction, X's own reference to a demise, the announcement of defeat, the carving and the delayed simile. The sweeping claims most in need of a test here come from a man with a powerful interest in preventing another attack on himself (Z20, Z59–73, Z82–83).
+- **TF-E24-X07–16.** The visitor is caught before X changes his clothes. The room is in depth again before the dog becomes a block figure. At the breach the first kicks follow the change to white. X can let one group of people recover volume while he moves to the wall. The billboard supplies a source design for a car. A coin or its image helps him resist the beam. The landing with the dog is outdoors. The party can continue after the name on the sign changes. At the arena the dog has to pick himself up. Well-supported selectivity, even in a shared state. No required radius, coin, costume, gesture count, destination rule or arrested clock (Z9, Z12–15, Z22–31, Z34–43, Z56–58, Z71, Z90–94, Z109–114).
+
 ## P2-TF master rule table
 
 | ID | Stabilized rule | Authority | Important limits / exceptions |
@@ -1384,25 +1393,25 @@ Use [S1–53](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 | P2-TF-07 | **Trust quantity is not a simple monotonic combat-power scale.** | Queen's question about Bowa (QR9), equipment-mediated Luo Li, multiple specialist cases | Rank/Trust can correlate with capability and public success without determining every matchup. |
 | P2-TF-08 | **Trust can be redistributed, contested, or reassigned across competing bearers or disclosed identities.** | E-Soul succession, Lin/Nice, public-revelation cases | No universal transfer percentage or conservation law is established. |
 | P2-TF-09 | **Relational recognition can seed hero manifestation before mass recognition.** | Yang Cheng/Pomelo; A-Hu/Xinya | Do not convert this into “one believer = one Trust point.” |
-| P2-TF-10 | **Public belief can be mechanically effective even when the public causal story is false or incomplete.** | A-Hu E23; Lin/Nice image manufacture | Trust is not truth-sensitive in the ordinary epistemic sense. This does not imply any lie automatically produces Trust. |
+| P2-TF-10 | **Public belief can be mechanically effective even when the public causal story is false or incomplete.** | Lin/Nice image manufacture. For an apparent parallel with no measured gain from the story see U35 | Trust is not truth-sensitive in the ordinary epistemic sense. This does not imply any lie automatically produces Trust. |
 | P2-TF-11 | **Fear is a real causal substrate distinct from ordinary dislike or bad reputation.** | E01, E10, E14, E16, E20–E23 | Fear may be represented socially, psychologically, and materially; do not collapse every anxious crowd into confirmed Fear particles. |
 | P2-TF-12 | **Fear can be technologically amplified, extracted, stored, administered, and experimentally engineered.** | E01 amplifier; Glimmer/Project Zero; Shindig; Nice injection | Exact engineering protocols and dose-response curves remain mostly unknown. |
 | P2-TF-13 | **Fear can intensify, synchronize, or externalize pre-existing wounds/negative affect.** | Shindig; Smile; Nice | Current evidence favors amplification/occupation of an existing identity axis rather than creation of an unrelated wound ex nihilo. |
 | P2-TF-14 | **In particular engineered cases Fear can become a source of power.** | Shindig | Liang shows another use, the return of a harm. The Fear in his case need never have replaced Trust (S28–29). |
 | P2-TF-15 | **Liang says he can repay harm double. Fear counts. The return reaches both Nice and Smile.** | E21–22 S18–19, S27–30 | The multiplier is stated. Measurement, targeting, range, storage, ceiling, cost and wider application remain open. |
-| P2-TF-16 | **Trust can reverse into Fear under catastrophic public moral reinterpretation.** | Zero history | E24 demonstrates rapid reversal at historical scale; it does not establish a universal numeric conversion equation or conservation law. |
+| P2-TF-16 | **Trust can reverse into Fear under catastrophic public moral reinterpretation.** | Zero history | X describes a rapid reversal at historical scale. This cannot establish a universal numeric conversion equation or conservation law. |
 | P2-TF-17 | **Extremely concentrated Trust can produce godlike/apotheotic capability.** | E21 doctrine + Zero history | Exact threshold and whether all bearers could become godlike under identical Trust remain open. |
 | P2-TF-18 | **Trust and Fear coexist as cross-person causal forces that move consequences among people's lives/worlds.** | E24 X explanation + domino montage | This is explicit in-world explanation. It does not make every montage adjacency a literal one-step causal edge. |
 | P2-TF-19 | **The possibility of material protection puts a real limit on confident generalization about Trust and Fear.** | E14 W896–990, W1126–1132 and W1248–1319 (RL20–26), compare E18 W161–200, W610–665 (J9, J13) | Strong fit to the proposed material explanation. Preserve the breadth of Luo Tong's claim as his. Range, mechanism and relevance to Big Johnny open. |
 | P2-TF-20 | **Non-human personhood does not exclude Trust responsiveness.** | A-Hu | A-Hu proves at least one non-human bearer can receive mechanically effective social belief. Do not generalize all animals or extraterrestrial beings. |
 | P2-TF-21 | **Media/institutional systems are part of the mechanics environment because they allocate attention, expectation, reputation, and fear.** | FOMO, agencies, rankings, Tree Man/Nice, Association | Media does not “create power from nothing”; it changes the social conditions under which Trust/Fear accumulate. |
-| P2-TF-22 | **Visibility can constrain covert violence through anticipated public judgment.** | FOCUS/FOMO interventions, E23–E24 | This is a social-operational constraint, not a supernatural shield. |
+| P2-TF-22 | **Visibility can constrain covert violence through anticipated public judgment.** | FOCUS drones, U13 and U33b. DB SDH has FOMO | This is a social-operational constraint, not a supernatural shield. |
 | P2-TF-23 | **Hero-image manufacture can produce real metaphysical consequences without making the manufactured identity ethically legitimate.** | Nice, A-Hu, E-Soul, Lucky Cyan | Separate mechanical efficacy from consent, personhood, and legitimacy. |
 | P2-TF-24 | **X demonstrates representational/world-state authority whose exact relation to Trust/Fear remains unsolved.** | E22–E24 motion | Do not force X into a standard Trust-scaling formula absent direct evidence. |
 | P2-TF-25 | **X can preserve subject identity across changes of representational dimensionality and world-state.** | Liang image-object; E23 planarization; E24 history-space/tournament transition | Exact metaphysical substrate and resistance limits remain open. |
-| P2-TF-26 | **Finger snaps are recurrent execution/transition cues, not proven universal prerequisites.** | E11 QR5, E20 R27, E21–22 S12 and S42–47, E23–24 motion | Some major X transitions occur without a clearly necessary snap. |
+| P2-TF-26 | **Finger snaps are recurrent execution/transition cues, not proven universal prerequisites.** | E11 QR5, E20 R27, E21–22 S12 and S42–47, E23 U20, U35, U38 and E24 Z2, Z57, Z92 | Some major X transitions occur without a clearly necessary snap. |
 | P2-TF-27 | **The coin is not established as the ultimate origin of X's hero path or as a binary selector.** | E24 coin/fate sequence | Mechanical/power interfacing remains open; origin/fate symbolism is strong. |
-| P2-TF-28 | **X's private-role boundary is an ethical/psychological anti-totalization practice, not a proven numeric mechanics limiter.** | E21–E24 | “I am not your God. I am going home” is a character-philosophy model, not a Trust equation. |
+| P2-TF-28 | **X's private-role boundary is an ethical/psychological anti-totalization practice, not a proven numeric mechanics limiter.** | E21–E24 | His office exit and his arrival at the arena use the same verb. No corresponding quantity (Z4, Z114). |
 
 ## Phase-2 exception matrix
 
@@ -1421,7 +1430,7 @@ The following cases prevent an overly simple “more Trust = more power = better
 | Big Johnny / alien material | Compare the reported properties of recovered material to later biological questions. Shared origin and identical properties are unproved. |
 | Smile | Fear can occupy the very identity sign that previously sustained heroic function. |
 | Liang | Fear itself can be received and returned as harm. |
-| A-Hu | One relational believer can be narratively/mechanically decisive; mass scale is not the only relevant dimension. |
+| A-Hu | Recognizing how deeply he believed Xinya matters even after he has acted on the belief. The single relationship is legible. Its numerical weight is unknown (U31–32). |
 | X | Higher-order world-state authority is demonstrated without a solved ordinary Trust dependency. |
 | Zero | Maximum social belief can become catastrophic sovereignty rather than ideal heroism. |
 
