@@ -27,7 +27,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Hazakura Ruri: person entry, directed bonds and recall rows at the SPR1 boundary](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md#people)
+  - [`bonds-ledger` — Hazakura Ruri: person entry, directed bonds and recall rows at the SPR1 boundary](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`office-ledger` — Hazakura Ruri: office and season row E026](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`spr1-reading` — Hazakura Ruri: the strike, the impersonation of Ayame and the bond with Ayame (E010, E012, E014)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
 
@@ -52,7 +52,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Himedaka Sakura: person entry, directed bonds and recall rows at the SPR1 boundary](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md#people)
+  - [`bonds-ledger` — Himedaka Sakura: person entry, directed bonds and recall rows at the SPR1 boundary](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`office-ledger` — Himedaka Sakura: office and season rows on the attendant guard of Spring](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`spr1-reading` — Himedaka Sakura: guardianship, concealment, the return and the alliance (E001, E003, E008–E011, E013, E017, E020)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
 
@@ -78,7 +78,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Kangetsu Itechō: person entry, directed bonds and recall rows at the SPR1 boundary](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md#people)
+  - [`bonds-ledger` — Kangetsu Itechō: person entry, directed bonds and recall rows at the SPR1 boundary](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`spr1-reading` — Kangetsu Itechō: care of Rōsei and the account of the abduction years (E004–E006, E017)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
 
 <a id="kantsubaki-rosei"></a>
@@ -102,7 +102,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Kantsubaki Rōsei: person entry, directed bonds and recall rows at the SPR1 boundary](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md#people)
+  - [`bonds-ledger` — Kantsubaki Rōsei: person entry, directed bonds and recall rows at the SPR1 boundary](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`office-ledger` — Kantsubaki Rōsei: office and season rows including E025](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`spr1-reading` — Kantsubaki Rōsei: the rescue on the road, the forest and the telephone call (E004–E006, E017–E020)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
 
@@ -128,6 +128,6 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Kayō Hinagiku: person entry, directed bonds and recall rows at the SPR1 boundary](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md#people)
+  - [`bonds-ledger` — Kayō Hinagiku: person entry, directed bonds and recall rows at the SPR1 boundary](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`office-ledger` — Kayō Hinagiku: office and season rows including E024](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`spr1-reading` — Kayō Hinagiku: the graveyard rite, counsel to Ruri, the self-offering, speech and identity (E001–E021)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
