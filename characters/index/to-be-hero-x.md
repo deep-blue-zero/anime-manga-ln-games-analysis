@@ -47,11 +47,13 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `big-johnny-e17-e18-reviews`: ANIME EPISODE TBHX-S01E17, TBHX-S01E18; continuity `to-be-hero-x-animated-series`
+  - `big-johnny-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `big-johnny-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`12-little-johnny-big-johnny-family-monsterhood-and-recognition` — 12 LITTLE JOHNNY BIG JOHNNY FAMILY MONSTERHOOD AND RECOGNITION](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/12_LITTLE_JOHNNY_BIG_JOHNNY_FAMILY_MONSTERHOOD_AND_RECOGNITION.md)
   - [`tbhx-e17-e18-direct-av-review-j` — E17-E18 direct Mandarin WEB review, J1-J19](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#the-shape-of-a-smile--mandarin-web-review-2026-12-21)
   - [`tbhx-e18-monster-and-son` — E18 deep reading: monster to the crowd and son to Little Johnny](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E18_DEEP_READING.md#4-big-johnny-is-a-monster-to-the-crowd-and-a-son-to-little-johnny)
+  - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R9, R21, R22, R23](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
 
 <a id="dragon-boy"></a>
 
@@ -94,6 +96,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `ghostblade-e15-e16-direct-av-review`: ANIME EPISODE TBHX-S01E15, TBHX-S01E16; continuity `to-be-hero-x-animated-series`
+  - `ghostblade-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `ghostblade-episode-readings`: ANIME EPISODE TBHX-S01E15, TBHX-S01E16, TBHX-S01E18, TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `ghostblade-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
@@ -106,6 +109,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e18-opposite-communication-failures` — TBHX V2 E18 §24: Ghostblade and Little Johnny as communication foils](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E18_DEEP_READING.md#24-ghostblade-and-little-johnny-opposite-communication-failures)
   - [`tbhx-e18-two-fathers` — TBHX V2 E18 §27: Little Johnny and Ghostblade as two fathers](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E18_DEEP_READING.md#27-little-johnny-and-ghostblade-are-also-two-fathers)
   - [`tbhx-e19-combat-evacuates-and-protects` — TBHX V2 E19 §23: Ghostblade evacuates and protects](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E19_DEEP_READING.md#23-frame-by-frame-combat-finding-ghostblade-evacuates-and-protects)
+  - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R3, R6, R7, R9](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
   - [`tbhx-e19-kitchen-assassins-hand` — TBHX V2 E19 §6: Ghostblade in the kitchen](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E19_DEEP_READING.md#6-ghostblade-in-the-kitchen-the-assassins-hand-is-not-morally-fixed)
   - [`tbhx-e19-unfinished-mission` — TBHX V2 E19 §26: Ghostblade’s unfinished mission](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E19_DEEP_READING.md#26-ghostblades-unfinished-mission-changes-meaning)
   - [`tbhx-e19-video-claim-transitions` — TBHX V2 E19 video audit §12: Clip 01 claim transitions](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md#12-claim-transition-summary) — **active provisional authority**
@@ -154,12 +158,14 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `little-johnny-e17-e18-reviews`: ANIME EPISODE TBHX-S01E17, TBHX-S01E18; continuity `to-be-hero-x-animated-series`
+  - `little-johnny-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `little-johnny-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`12-little-johnny-big-johnny-family-monsterhood-and-recognition` — 12 LITTLE JOHNNY BIG JOHNNY FAMILY MONSTERHOOD AND RECOGNITION](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/12_LITTLE_JOHNNY_BIG_JOHNNY_FAMILY_MONSTERHOOD_AND_RECOGNITION.md)
   - [`tbhx-e17-e18-direct-av-review-j` — E17-E18 direct Mandarin WEB review, J1-J19](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#the-shape-of-a-smile--mandarin-web-review-2026-12-21)
   - [`tbhx-e18-inherited-grief-doctrine` — E18 deep reading: the inherited grief doctrine at de-escalation](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E18_DEEP_READING.md#5-the-inherited-grief-doctrine-returns-at-the-exact-moment-of-de-escalation)
   - [`tbhx-e18-original-heroic-telos` — E18 deep reading: Vortex's death and the original heroic purpose](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E18_DEEP_READING.md#14-vortexs-death-destroys-little-johnnys-original-heroic-telos)
+  - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R2, R6, R7, R9, R23](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
 
 <a id="lucky-cyan"></a>
 
@@ -179,9 +185,11 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `lucky-cyan-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `lucky-cyan-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`08-lucky-cyan-hope-survivorhood-and-public-need` — 08 LUCKY CYAN HOPE SURVIVORHOOD AND PUBLIC NEED](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/08_LUCKY_CYAN_HOPE_SURVIVORHOOD_AND_PUBLIC_NEED.md)
+  - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R2, R23](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
 
 <a id="luo-li"></a>
 
@@ -203,12 +211,14 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Analytical coverage:
   - `luo-li-e13-e14-direct-av-review`: ANIME EPISODE TBHX-S01E13, TBHX-S01E14; continuity `to-be-hero-x-animated-series`
   - `luo-li-e16-direct-av-review`: ANIME EPISODE TBHX-S01E16; continuity `to-be-hero-x-animated-series`
+  - `luo-li-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `luo-li-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`10-luo-li-cuteness-technology-grief-and-self-authorship` — 10 LUO LI CUTENESS TECHNOLOGY GRIEF AND SELF AUTHORSHIP](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md)
   - [`tbhx-e13-e14-direct-av-review-rl` — TBHX V2 E13–E14 AV audit RL1–29: What the equipment can make you do (Mandarin WEB review)](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md#what-the-equipment-can-make-you-do--mandarin-web-review-2026-12-21)
   - [`tbhx-e16-envy-of-little-johnny-g17` — E15-E16 direct review G17: how late the lamp changes](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md#g17--how-late-the-lamp-changes)
   - [`tbhx-e16-family-dispute-g16` — E15-E16 direct review G16: the two daughters](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md#g16--the-two-daughters)
+  - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R5, R11, R13, R21](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
 
 <a id="original-nice"></a>
 
@@ -228,9 +238,11 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `original-nice-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `original-nice-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`06-lin-ling-nice-moon-and-the-replacement-hero` — 06 LIN LING NICE MOON AND THE REPLACEMENT HERO](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md)
+  - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R10, R11, R12, R13, R21, R26](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
 
 <a id="queen"></a>
 
@@ -251,10 +263,19 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `queen-e11-e12-direct-av-review`: ANIME EPISODE TBHX-S01E11, TBHX-S01E12; continuity `to-be-hero-x-animated-series`
+  - `queen-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
+  - `queen-qing-bowa-sections`: ANIME EPISODE TBHX-S01E10, TBHX-S01E11, TBHX-S01E12; continuity `to-be-hero-x-animated-series`
   - `queen-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
+  - [`08-lucky-cyan-another-voice` — Specialist 08 §22: the other voice Queen hears through Qīng's singing](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/08_LUCKY_CYAN_HOPE_SURVIVORHOOD_AND_PUBLIC_NEED.md#22-another-voice-inside-q%C4%ABng-changes-queen-without-authoring-queen)
   - [`09-queen-order-governance-solitude-and-reform` — 09 QUEEN ORDER GOVERNANCE SOLITUDE AND REFORM](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md)
+  - [`16-cross-arc-queen-bowa` — Specialist 16 §24: Queen and Bowa as mirror rivals](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md#24-queen-and-bowa-mirror-rivalry-without-simple-opposition)
+  - [`16-cross-arc-queen-support-circle` — Specialist 16 §31: the support circle outside command](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md#31-queen-q%C4%ABng-and-the-johnnies-a-support-circle-outside-command)
+  - [`e10-deep-reading-recognition` — E10 deep reading §14: Queen credits Qīng's singing, not her luck](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E10_DEEP_READING.md#14-queen-recognizes-q%C4%ABng-outside-the-luck-function)
+  - [`e11-deep-reading` — E11 deep reading: her graduation speech, political programme, confrontation with Bowa and character assessment](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E11_DEEP_READING.md)
+  - [`e12-deep-reading` — E12 deep reading: her isolation, recovery, revision of rule into self-rule and revised character model](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E12_DEEP_READING.md)
   - [`tbhx-e11-e12-direct-av-review-qr` — TBHX V2 E11–E12 AV audit QR1–13: What Queen can stop (Mandarin WEB review)](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md#what-queen-can-stop--mandarin-web-review-2026-12-21)
+  - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R2, R22, R23](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
 
 <a id="smile"></a>
 
@@ -277,6 +298,41 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - `smile-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`13-dragon-boy-smile-pain-fear-and-punitive-heroism` — 13 DRAGON BOY SMILE PAIN FEAR AND PUNITIVE HEROISM](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md)
+
+<a id="wang-nuonuo"></a>
+
+### Wang Nuonuo
+
+- Entity ID: `to-be-hero-x:wang-nuonuo`
+- Entity aliases:
+  - ワン・ノノ (ja, ORIGINAL_SCRIPT) — Japanese form from NM-047.
+  - 王诺诺 (zh, ORIGINAL_SCRIPT) — Project name crosswalk NM-047: she names herself at E13; marked official-English verified there.
+  - Wáng Nuònuò (zh-latn, TRANSLITERATION) — Pinyin from NM-047.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:wang-nuonuo@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `wang-nuonuo-e13-review-and-specialist-11`: ANIME EPISODE TBHX-S01E13, TBHX-S01E16; continuity `to-be-hero-x-animated-series`
+  - `wang-nuonuo-episode-sections`: ANIME EPISODE TBHX-S01E13, TBHX-S01E14, TBHX-S01E16, TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
+  - `wang-nuonuo-specialist-10`: ANIME EPISODE TBHX-S01E14, TBHX-S01E19; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-e13-av-rl5` — E13-E14 direct review RL5: who helps whom](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md#rl5--who-helps-whom-e13)
+  - [`tbhx-e13-av-rl8` — E13-E14 direct review RL8: the distance across a table](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md#rl8--the-distance-across-a-table-e13)
+  - [`tbhx-e13-av-rl9` — E13-E14 direct review RL9: learning a line](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md#rl9--learning-a-line-e13)
+  - [`tbhx-e13-first-impression` — E13 deep reading §16: first impression and résumé](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E13_DEEP_READING.md#16-wang-nuonuo-when-first-impression-replaces-the-r%C3%A9sum%C3%A9)
+  - [`tbhx-e14-solidarity-and-misidentification` — E14 deep reading §5: solidarity and misidentification](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E14_DEEP_READING.md#5-wang-nuonuo-solidarity-does-not-confer-epistemic-immunity)
+  - [`tbhx-e16-false-fact-true-absence` — E16 deep reading §6: false fact, true absence](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E16_DEEP_READING.md#6-nuonuo-false-fact-true-absence)
+  - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R3, R5, R15](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
+  - [`tbhx-e19-exclusion-into-recognition` — E19 deep reading §10: exclusion into recognition](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E19_DEEP_READING.md#10-nuonuo-converts-exclusion-into-recognition)
+  - [`tbhx-spec10-father-and-friend` — Specialist 10 §9: what Nuonuo tells a father and a friend](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md#9-what-nuonuo-tells-a-father-and-what-she-tells-a-friend)
+  - [`tbhx-spec11-absent-father` — Specialist 11 §13: the absent and living father](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md#13-nuonuo-the-truth-of-an-absent-father-can-coexist-with-the-fact-of-a-living-one)
 
 <a id="x"></a>
 
@@ -340,6 +396,8 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `yang-cheng-e-soul-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `yang-cheng-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`07-yang-cheng-esoul-pomelo-and-inherited-heroism` — 07 YANG CHENG ESOUL POMELO AND INHERITED HEROISM](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/07_YANG_CHENG_ESOUL_POMELO_AND_INHERITED_HEROISM.md)
+  - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R7, R8, R9, R22, R25](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)

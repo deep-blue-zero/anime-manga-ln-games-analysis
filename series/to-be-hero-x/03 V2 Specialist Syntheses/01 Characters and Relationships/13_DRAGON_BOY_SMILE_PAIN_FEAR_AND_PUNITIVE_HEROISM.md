@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 13
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E21-E22 with E21 retrospective and E22 full-motion evidence; E20 prehistory and E23-E24 consequence layers
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E21-E22 with E21 retrospective and E22 full-motion evidence; E20 prehistory and E23-E24 consequence layers, and E19–20 in TBHX-AV-E19-001 R1–30
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH10
@@ -86,13 +86,15 @@ supporting_evidence_artifacts:
 - TBHX_V2_E21_RETROSPECTIVE_MOTION_AUDIT.md
 - TBHX_V2_E22_VISUAL_MICROSEQUENCE_LEDGER.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-08-17
+last_updated: 2026-12-27
+revision: AV-2026-12-27G
 ---
 
 # Dragon Boy and Smile: Pain, Fear, and Punitive Heroism
@@ -226,7 +228,9 @@ The mature reading must hold biography, culpability, danger, protection, and ins
 
 The audience encounters the consequences of the Smile/Liang crisis before it receives the full cause.
 
-E20 establishes the ruins, conspiracies, and Fear-engineered hero system. E21 introduces Liang as an already-directed candidate and Smile as a veteran target. E22 reveals the decisive confrontation. E23 shows how Smile's death becomes part of Original Nice's breakdown. E24 begins with institutional processing rather than private mourning.
+The name Liang gives in the snow and the markings on his chest resolve an earlier error. The word Spotlight at the door belongs to a song caption. The low question, steps and lighter answer first heard when the door opens in E20 W1475–1480 come back with music at E21 W378–386. The intervals differ slightly. The continuation through W399 explains Liang Long's dissatisfaction. He expected to take Ghostblade's place and has seen the opposite movement in rank. Count one approach. A lost prospect for Liang helps explain his grievance. The suggestion that Ghostblade should die comes from Yang in a different conversation ([R8, R25 and R29](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
+
+E20 establishes the ruins, conspiracies, and Fear-engineered hero system. E20 ends with Liang walking in. E21 introduces his history as a candidate for cultivation and Smile as a veteran target. E22 reveals the decisive confrontation. E23 shows how Smile's death becomes part of Original Nice's breakdown. E24 begins with institutional processing rather than private mourning.
 
 This order matters because the series repeatedly places viewers in the same epistemic position as its public institutions.
 
@@ -385,6 +389,8 @@ Yan Mo does not cure the wound.
 He gives the wound a cosmic job description.
 
 `P2-CR-CH16` requires a boundary: Yan Mo's exact final objective, literal resurrection component, and full historical plan remain open. The secure result is narrower. His Zero project includes cultivating a new bearer toward a god-state, and Liang is selected through a pain-worth logic.
+
+The promise at E20 W888–891 includes the name Zero after a marked interval. Yan Mo says he will bring the addressee back to life (R20). That is a stronger commitment than merely hoping to restore a reputation. Nothing in the promise shows that Liang knows how an offer of godhood to him might serve that purpose.
 
 **SP13-05 — Yan Mo treats pain tolerance as political-theological fitness, confusing survival of suffering with moral capacity to bear sovereign power.**
 

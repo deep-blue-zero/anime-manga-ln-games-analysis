@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 2
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, public-narrative, institution, relationship, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Document 01; motion audits where local mechanics depend on sequence or continuity, with selected Mandarin WEB returns in LL2–9 and QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, public-narrative, institution, relationship, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Document 01; motion audits where local mechanics depend on sequence or continuity, with selected Mandarin WEB returns in LL2–9 and QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-M01
@@ -143,6 +143,7 @@ supporting_evidence_artifacts:
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E23_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E24_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E24_VISUAL_MICROSEQUENCE_LEDGER.md
@@ -151,7 +152,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-27
-revision: AV-2026-12-27F
+revision: AV-2026-12-27G
 ---
 
 # Trust, Fear, Power, and Social Ontology
@@ -761,7 +762,7 @@ The suit lets other people see what she can do before they see her face. Even th
 
 That work has distinct contributors. Luo Li chooses the aim before she meets Nuonuo. She thanks her new friend for the design. Nuonuo can arrange for a bat to arrive at just the right time. Luo Li can catch and use it. It would take quite a theory of Trust to dispense with either skill (RL3, RL7, RL21–23).
 
-The cold-open system that detects intense hostility beneath Original Nice's polished surface is equally important. Technology does not abolish subjectivity; it can make a hidden affective state legible. The device becomes ethically valuable when it supplements rather than claims sovereign replacement of human judgment.
+Luo Li's account of the system raises a similar question. She says it detected intense hostility. The warning is visible. Neither the measurement nor a decision to block the attack automatically can be recovered from the display. A technical alert can give a user good reason to reconsider the evidence of a smile (E20 W249–251, R13).
 
 Luo Li therefore supports a broader principle:
 
@@ -955,6 +956,8 @@ Liang's case shows why mechanics must be read through social ontology without be
 
 Original Nice's perfect hero surface is not merely advertised. Shang De states that the persona was built through Fear.
 
+The claim comes from a man reminding a subordinate how much he owes and how easily he could be replaced. Listen to the change of promise from next year to this year. Nice himself is trying to put a deadline on the delivery of a ranking. The subordinate's dependence is much easier to establish than the production method (E20 W110–150, [R12](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
+
 This produces a paradoxical structure:
 
 `fear of failure / engineered pressure`
@@ -1050,6 +1053,10 @@ The scientist claims complete suppression of Fear by a material he connects to a
 
 E18 W610–665 returns to the claim and the question. The explanation has an immediate practical consequence. Luo Tong gets permission for a secret survey (J13).
 
+The later request to look for a way to suppress Trust **alongside** the work on Fear shows why the distinction persists. Research still has a job to do. The official asks for Trust Value between people to stay at an average, identifying this as **also** a founding purpose. No arithmetic definition is given (E20 W454–471, R14).
+
+Luo Li makes a smaller claim for equipment in use. She predicts a reduction in Nice's strength. He can break the adhesive hold. Later the arm pieces restrain him even apart from the wearer. A report of hostility, the first block, the restraint and the predicted reduction of power remain different kinds of evidence. Add the electricity still coursing inside the wreck and Little Johnny's attribution of protection to the nonconductivity of a gift. There is ample reason to take local differences seriously and very little to support uniform cancellation inside the ship (W241–251, W350–445, W845, W1038 and W1249, R13, R19, R21, R23).
+
 Put the failure to move Luo Li by command alongside the difference in what happens to the drops. An exception with a material basis is a strong explanation. Other possibilities include a limitation of Shindig's particular ability, other properties of the equipment or simply the conditions of exposure. There is no control on the same wearer, no view of pickup and no reason to extend a finding about one material to an entire class of beings. Retain the larger proposition as a challenge to any complete theory of power.
 
 Consider how many different kinds of things that theory would have to account for.
@@ -1075,6 +1082,8 @@ He is extraterrestrial or extraterrestrial-linked, capable of major bodily trans
 W846 in E17 shows teeth and light after a net and a raised stick. The eyes change briefly at W1230.250 after the discovery of a body and before the spoken vow of revenge. In the larger state the animal can still be driven down by air and hurt by flying material. Even a very well directed `消失` (“Disappear”) from Vortex produces no sustained disappearance. No uninterrupted view establishes that an effect reached Big Johnny. Convergence with the proposed material exception is striking. A test of his composition is still missing (E17 J5, J8, E18 W54–200, J9).
 
 The secure evidence does not establish that Trust creates his personhood or every bodily state. In E20 his giant transformation is associated with electrical and family-threat crisis. Fear may be present in the wider causal field, but direct universal Fear causation is not proven.
+
+The alternating eyes and cries make it particularly tempting to attribute Luo Li's change to the same trigger. Only one body grows (W969–983, R21).
 
 His case exposes the limits of institutional ontology. Research actors need safety knowledge. Villagers experience real danger. Hero media prefers a controllable story. Little Johnny insists upon a family relation that precedes all of those classifications.
 
