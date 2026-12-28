@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 15
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; X-specific sovereignty ledger; primary close reading E20-E24 with E24 full-motion audit, and E11-E12 for X's first institutional/Queen encounter; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, E11–12 Mandarin WEB QR5–8 with E22–24 sound controls, and E19–20 in TBHX-AV-E19-001 R1–30
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; X-specific sovereignty ledger; primary close reading E20-E24 with E24 full-motion audit, and E11-E12 for X's first institutional/Queen encounter; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, E11–12 Mandarin WEB QR5–8 with E22–24 sound controls, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH14
@@ -121,6 +121,7 @@ supporting_evidence_artifacts:
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 - TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E21_RETROSPECTIVE_MOTION_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E23_VIDEO_EVIDENCE_AUDIT.md
@@ -136,13 +137,15 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 ---
 
 # X and Zero: Godhood, Fate, and the Limit of Public Will
 
 ## 0. Authority, scope, and reading rule
+
+**Revision AV-2026-12-28H.** [S4, S11–17, S21–23 and S42–52](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) distinguish the speakers in the anti-apotheosis argument, a wish from a succession plan, a recurring sound from a visible operation and what X holds from what Yan Mo can see. See §§7–8, 22, 28 and 30. Translations of these passages are analytical unless attributed.
 
 This is the tenth numbered Phase-3 character and relationship specialist synthesis in the *To Be Hero X* V2 corpus. Its named subjects are **X** and **Zero**, but its actual problem is the point at which socially generated authority ceases to be answerable.
 
@@ -266,7 +269,7 @@ E11 gives the reigning X a striking public debut as a problem of identification.
 
 E20-E21 then demythologize the bearer. X appears as a black-haired office worker and later at home in sleepwear and glasses. Smile treats him as a friend rather than a theological object. The finger snap is linked to changing identity; X refuses because he does not work overtime.
 
-E22 makes his authority formally incomprehensible to the crowd. He interrupts Liang's damage-return logic by changing the representational category of the encounter. Spectators answer the unexplained event with god-language.
+In E22 a spectator asks how Liang got into the river. Before an answer about means can be given, another voice has called X a god. The demand for an explanation and the willingness to do without one coexist at the rail (§28).
 
 E23 presents X as anonymous civilian help. He intervenes without claiming credit and remains legible to A-Hu partly because circus experience has trained A-Hu to distinguish ordinary stage trick from an impossible transformation of the representational field.
 
@@ -384,11 +387,7 @@ That makes Smile's recognition comparatively person-preserving:
 - X can answer no;
 - refusal survives the relation.
 
-The importance of this friendship becomes clearer after E22. X retrieves Smile's pendant after death. The gesture does not solve Nice's grief, revive Smile, or claim ownership over the bereaved relation. X acts as witness to private provenance that the public monster narrative could otherwise erase.
-
-The pendant also disciplines the analysis of X. World-state sovereignty does not make him emotionally omnipotent. He can interrupt Liang's violence and recover an object. He cannot restore the dead friend or supply Nice with an easy reconciliation.
-
-> **X's most human relation is not evidence that he is secretly powerless; it is evidence that power does not eliminate the need to witness what it cannot repair.**
+The intimacy has limits. X is curious about the stern picture in the locket. By the time Smile asks him to judge how much he has suffered, his listener appears to be asleep (E21 W1043–1085). He can be a close friend and still miss the most important thing Smile has to tell him. The film allows just that possibility before it puts what is probably another locket in his hand (§30).
 
 ---
 
@@ -396,9 +395,9 @@ The pendant also disciplines the analysis of X. World-state sovereignty does not
 
 The Commission's E21 doctrine introduces a central paradox.
 
-If Trust crosses a threshold, an overwhelming number of people become the hero's `信徒`—believers or adherents, not merely fans. The hero may become a god. The anti-apotheosis problem therefore does not require the bearer to seek worship.
+A Commission member argues from a Trust Value above a certain level to the conclusion that the great majority have become `信徒` (“believers”). Then, with another pause, comes the possibility of divinity. The argument makes the number diagnostic. It gives neither its value nor an automatic transition. And it gives no place at all to the bearer’s wish in the matter (E21 W776–785, S11).
 
-X explicitly does not want a fourth term. He wants someone else to take the job. Yet public and institutional processes continue to concentrate attention around him.
+Smile reports a plan to unseat X. The man opposite him says he already wanted out last time. He wants an ordinary life and is ready to leave hero work to anyone who wants it. Compare the member's demand to prevent a fourth victory. Agreement in the immediate outcome each desires would make a strange basis for accusing the bearer of plotting to keep power (W801.625 and W936–962, S11, S13). A plan of succession agreed between them would need quite different evidence.
 
 Godhood in this world is thus partly an **assigned social condition**.
 
@@ -563,7 +562,7 @@ The forbidden history says:
 
 ## 13. Mass Trust and `信徒`: support becomes theological incorporation
 
-E21's use of `信徒` is critical.
+In E21 the Commission member speaks of `信徒` (“believers”, W780.250). Compare Smile on becoming an object of faith and remembering one's own in E22 W396–409 (S25).
 
 The word means believers or adherents and carries religious force. It is not ordinary fandom vocabulary.
 
@@ -794,7 +793,7 @@ Yan Mo's adult project combines:
 - willingness to manufacture crises;
 - a politics of restoration or recurrence.
 
-His phrase `培育成为神`—cultivate into a god—shows that he treats apotheosis as a developmental project rather than an accidental threshold.
+In the snow Yan speaks of someone who can be cultivated into a god. Liang answers with a question about the power he would have on becoming Zero. Yan promises recognition, without answering that question. In the later disclosure the teacher strokes a hand and the next shot puts a hand on a fighter's glove. Yan calls pain a necessary trial and offers this as one more reason for choosing Liang. The alternative to avoiding another catastrophe is to train someone who might survive it (E21 W245–285, E22 W145–177, S4, S22).
 
 There is also a direct promise. After Micky's four motive words, a low, rougher voice undertakes to bring someone back to life. The name after the pause is Zero. The speaker is Yan Mo. Micky's voice has stopped. Attributing the pledge to the storyteller or making the listener in the bar privy to it would give the history a quite different evidentiary force (E20 W875–891, R20).
 
@@ -855,14 +854,11 @@ X's first ethically important use of representational authority is directed at h
 
 He can change presentation. More importantly, he can refuse.
 
-Smile asks him to `换个身份`, change identity. X answers `绝不加班`.
+Smile asks for a snap and a change of identity. X answers `绝不加班` (“absolutely no overtime”). The pop close to the request belongs most naturally to the tab on the beer. The change can be proposed, recognised and refused without a demonstration (E21 W920–926, S12).
 
-This gives the finger snap a double meaning:
+Compare the sound itself. The burst under E11's whitening at WEB 20:30 recurs at the E22 rescue, four times in the descent and again as Liang charges. S45 gives six separate 150 ms matches to E11 with correlations from .750 to .822. They accompany at least three different sorts of event. The rescue gives no view of the hand. One visible opening of the fingers in the fall carries through five distinct renderings. At the approach of the fist the cut precedes release (E22 W1164–1248, S42–46). There is no stable exchange rate between a sound, a gesture and a change of image.
 
-- an execution/interface cue for some world-state operations;
-- a symbol of voluntary movement among socially legible selves.
-
-The sound itself recurs. Compare the burst under E11's whitening at WEB 20:30 with E23 around 15:24 and 16:07 and E24 on the stairs, at the wall, by the monument and on the approach to the tournament (QR5, including the E22 control). In E11 the blow, the finger movement and the exact operation are all missing from the account we can give. We can recognize a sound without being able to specify a mechanism. Keep the cue distinct from a prerequisite.
+QR5 supplies comparisons at E23 near 15:24 and 16:07 and E24 on the stairs, at the wall, by the monument and on the approach to the tournament. In E11 the blow, finger movement and exact operation remain unavailable. The recurrence even outside the story in E22 advertising (S45) is a reason to keep recognition of a cue separate from a prerequisite for the power.
 
 In E20 the closest match is at W1429.754. The burst obscures the very finger contact one might have hoped the shared crack could confirm. What can be compared is a sudden change in the sound and the interruption of a visible configuration. The E18 ending supplies a useful control with much the same music under a similar break in the singing. The acoustic match there is poor (R27–28).
 
@@ -997,24 +993,15 @@ X's willingness to expose the mechanism of official myth does not place his own 
 
 ---
 
-## 28. X versus Liang: exiting the retaliation ontology
+## 28. What can Liang return?
 
-Liang's ability and moral grammar are organized around returned damage.
+Liang claims he can repay harm double. There is good evidence for his cultivation of injuries he can use. A choice of destination for returned Fear is much less clear (E21 S18, E22 S28–29). At the bridge X stops the punch. Whether even this use of Liang's image might count as an injury is open.
 
-Harm arrives, becomes an account, and is returned doubled. The logic easily becomes punitive sovereignty: the sufferer claims jurisdiction to determine who deserves repayment.
+**A grip on a picture.** The charge slows. The composition holds for 42 frames. Then the rounded knuckles come across it. A visible nail, a hooking motion, a crease. The picture itself can be grasped where the punch was about to land. Even the empty view gives time to hear the crumpling before the wad is visible in X's palm (E22 W1244–1253, S46).
 
-X does not defeat this grammar by supplying an even larger conventional injury.
+**A body back.** The wad floats after the first splash. Only after about 1.7 seconds does the light start breaking the surface. A second eruption and Liang comes up gasping. He is still drawn. Returning a body to him and returning the scene to its previous style are quite different propositions. The resemblance to a snap in part of the sound of that second splash is weak (W1263–1271, S47).
 
-He changes the category of the encounter.
-
-This is both a mechanics and ethical event:
-
-- the retaliation loop expects commensurable damage;
-- X's representational intervention exits the accounting structure;
-- Liang cannot convert the same ontology into an endless larger return;
-- the crowd responds to the incomprehensible interruption with `他就是神`.
-
-The success therefore contains a new risk. X avoids punitive reciprocity but becomes the public object of theological projection precisely because he seems causally outside the rules.
+Liang makes no visible use of his power in reply. Immunity to his power and permanent loss of it both remain untested. Someone asks whether the others saw clearly. Praise for X turns into `他就是神` (“he is a god”, W1280.500). Another voice celebrates his looks or style. This is a live example of the political danger in §8 even if the speaker is exaggerating and the listeners think they can explain the trick (S48).
 
 > **To escape one violent grammar is not automatically to acquire legitimate jurisdiction over the world that remains inside it.**
 
@@ -1045,35 +1032,23 @@ The contrast with Zero is direct:
 
 ---
 
-## 30. Smile's pendant: provenance at the limit of power
+## 30. The locket X holds
 
-After Smile's death, X recovers the pendant.
+X reaches down towards Smile. When the angle changes there is already a cord over his fingers. The hand opens. The case stays closed. He shuts his fist and then his eyes. The film cuts to Nice’s fists against the ground. The grief has started before the reach and continues after it. The man who can move Nice out of a fist's path leaves him to weep (E22 W1329–1372, S49–50).
 
-Motion confirms that the extended hand is directed toward the object rather than a medical intervention. The object changes function:
+The distinction between **two** lockets matters. X has seen the green one on his friend. Liang showed Smile a purple one with a very different photograph inside. The latter is the better match to what X now has. It might be the daughter’s piece. Even the person best placed to preserve a record of the family might know less than the audience does about what is inside (E21 S15–17).
 
-`family trace`
-→ `Liang's weaponized evidence`
-→ `Smile's private vulnerability`
-→ `memorial provenance retrieved by X`.
+The composition behind the title returns in blue on screens before Yan Mo, without the title or foreground rail. The view he is shown watching is wide. A close view of the locket belongs to the edit. A low voice, very likely Yan's, claims discovery. X starts to turn before the final boast. His mouth stays shut. That gives an extraordinary force to the idea that someone's access to X's relationships might be a means of reaching him. There is no verification of what Yan discovered, the channel, a shared look, an audible exchange or the efficacy of the threat (E22 W1377–1397, S51).
 
-The action places a limit on the fantasy of omnipotence.
-
-X cannot:
-
-- reverse the complete causal chain;
-- restore Smile;
-- erase Nice's grief;
-- make the public understand the private person immediately.
-
-He can preserve an object that carries a relation omitted by the public monster image.
-
-> **World-state authority remains ethically dependent on small acts of provenance because power cannot substitute for the particular person who was lost.**
+No act here restores Smile. Even authority over the presentation of another body gives X no evident means of answering Nice's loss. Whether he could have acted earlier, or differently, remains open.
 
 ---
 
 ## 31. The anti-X coalition's fear is historically rational
 
 The Commission, hero offices, FOMO interests, and aligned actors do not invent the danger of an unconstrained X.
+
+The threat also has interested interpreters. Shang De reports an order to kill the current X. The member heard in the meeting gives a prohibition on a fourth victory. Neither line tells X what to expect. Smile tells him much less. The grounds for fearing a god and the authority to have someone killed need separate arguments (S11, S13).
 
 They know or partially know that:
 
@@ -1578,7 +1553,7 @@ The phrase is repeatedly prepared through identity change, overtime refusal, ord
 | `SP15-01` | X is the strongest current anti-totalization practice, not a permanently certified good god. | `F-DLG/F-VIS/INT` | High practice / Open durability | Canonical |
 | `SP15-02` | Broadcast order deifies and de-mythologizes X in stages so neither worship nor banality resolves the constitutional problem. | `F-CHRON/INT` | High | Canonical |
 | `SP15-03` | Ordinary labor, home, and friendship are constitutive alternative roles that limit public-X totalization. | `F-DLG/F-VIS/INT` | High | Canonical |
-| `SP15-04` | Godhood can be socially imposed against bearer desire through attention, rank, belief, and causal incomprehensibility. | `F-DLG/F-INST/INT` | High | Canonical |
+| `SP15-04` | The social route to godhood described by a Commission member can operate against the bearer’s wishes. E22 supplies the public language. | `F-DLG/F-INST/INT` | High risk argument, causal sufficiency open | Canonical |
 | `SP15-05` | Collective belief produces capacity without automatically producing moral or constitutional jurisdiction. | `F-MECH/F-INST/INT` | High | Canonical |
 | `SP15-06` | Tournament succession is a genuine anti-monopoly constitution whose legitimacy is damaged when institutions bypass it preventively. | `F-INST/INT` | High | Canonical |
 | `SP15-07` | Restoring Zero's heroic origin relocates the catastrophe inside hero society without absolving sovereign murder. | `F-DLG/F-VIS/INT` | High | Canonical |
@@ -1616,10 +1591,10 @@ The phrase is repeatedly prepared through identity change, overtime refusal, ord
 1. **E11 final, bulletin and identification problem.** `TBHX_V2_E11_DEEP_READING.md` §§16–18 as frozen. For current use see QR5–8 and Specialist 09 §§13–17.
 2. **Queen's relational response to the X-induced crisis** — `TBHX_V2_E12_DEEP_READING.md`, especially §§11–12 and §§27–28 on Qīng, the second inner voice, and revision of solitary authorship.
 3. **Commission affective homeostasis and Zero prehistory setup** — `TBHX_V2_E20_DEEP_READING.md`, Trust/Fear and institution sections.
-4. **X/Smile private identity scene, `换个身份`, and `绝不加班`** — `TBHX_V2_E21_DEEP_READING.md`, Section 7 and language audit §18.8.
-5. **Commission `信徒 / 造神` doctrine and tournament risk** — E21 §7.3 and §9, language audit §§18.4–18.5, and formal audit §19.5.
-6. **X versus Liang and crowd `他就是神`** — `TBHX_V2_E22_DEEP_READING.md`, X sections; `TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md`, `00:19:08.209–00:21:12.952`.
-7. **Pendant retrieval and Nice's bereavement** — E22 motion-audit Sections 38.2–38.6.
+4. **X and Smile at home.** E21 W837–1085, S12–15. The proposal, refusal and question about the photograph.
+5. **Commission doctrine and tournament risk.** E21 W760–802, S11. Reported order and the member’s conditional. Compare E22 W70–177, S21–22.
+6. **X against Liang.** E22 W1162–1283, S42–48. Six strong matches, held composition, grip, interval afloat and change of speakers.
+7. **Locket, grief and discovery.** E21 W1043–1085, W1115–1211, S15–17. E22 W1292–1397, S49–51, qualifying frozen §§38.2–6.
 8. **Anonymous X and A-Hu recognition** — `TBHX_V2_E23_DEEP_READING.md`; `TBHX_V2_E23_VIDEO_EVIDENCE_AUDIT.md`, especially `00:14:30.231–00:17:00.573`.
 9. **Anti-X recruitment, A-Hu's assassination proposal, and home/city assault** — `TBHX_V2_E24_DEEP_READING.md`, Movements III–V; E24 video audit Clip 01 (`00:06:19.916–00:09:01.919`) and Clip 02 (`00:09:01.919–00:12:25.625`).
 10. **Heroes as jointly managed pieces and anti-X political economy** — E24 Sections 8–11.
@@ -1718,7 +1693,7 @@ But X does something Zero did not.
 
 He preserves the difference between role and person.
 
-He lets Smile know him privately. He refuses identity change when the shift would be overtime. He works beside people who do not know they sit next to X. He helps A-Hu without demanding public credit. He retrieves a friend's pendant because the dead person exceeds the public image. He buys a drink. He invites an adversary to look at history rather than demanding worship. He uses enormous power to leave scenes instead of installing himself permanently inside them.
+He lets Smile know him privately. He refuses identity change when the shift would be overtime. He works beside people who do not know they sit next to X. He helps A-Hu without demanding public credit. He holds a locket that carries a family history the hero image could hardly convey. He buys a drink. He invites an adversary to look at history rather than demanding worship. He uses enormous power to leave scenes instead of installing himself permanently inside them.
 
 These actions do not make X safe.
 
@@ -1735,7 +1710,7 @@ Plurality is the practical form of his freedom because it leaves places from whi
 
 Zero never truly disappears because the structure that made Zero remains.
 
-It remains in public singularization, god-language, institutional secrecy, restoration cults, ranking concentration, Fear cascades, and the temptation to turn protection into jurisdiction over other people's futures. It remains in the Commission when the dragon-slayer authorizes preventive killing. It remains as a possibility inside X whenever world-state authority lacks reciprocal limit.
+It remains in public singularization, god-language, institutional secrecy, restoration cults, ranking concentration, Fear cascades, and the temptation to turn protection into jurisdiction over other people's futures. It remains in the preventive killing Shang De says the Commission has ordered. It remains as a possibility inside X whenever world-state authority lacks reciprocal limit.
 
 X's answer to fate is therefore deliberately small.
 

@@ -4,6 +4,8 @@ artifact_type: evidence_audit
 scope: E21_retrospective_motion
 generation: V2
 status: canonical
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 source_boundary: Frozen E21 prospective reading plus supplemental E21 motion clip reviewed after E22; E21 frozen body remains immutable
 supersedes: []
 superseded_by: []
@@ -12,6 +14,8 @@ title: To Be Hero X V2 — Episode 21 Retrospective Motion Audit
 ---
 
 # To Be Hero X V2 — Episode 21 Retrospective Motion Audit
+
+> **Current reading · AV-2026-12-28H.** See [the direct review, S15–20, S49–50](Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) and [its receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E21-E22_DIRECT_AV_CHECKPOINT.md). Smile checks for witnesses. Withdraw the search for his own missing object. Smile can resist before recovering his grin. The condition in §4 applies to full strength. Compare the two photographs and the glimpse at the tree before the name. The earlier audit below retains its own evidence boundary.
 
 ## 0. Purpose and authority rule
 
