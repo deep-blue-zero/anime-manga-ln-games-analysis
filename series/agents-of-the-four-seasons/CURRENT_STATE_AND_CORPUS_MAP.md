@@ -3,14 +3,14 @@ title: "Agents of the Four Seasons — Current state and corpus map"
 artifact_id: AFS_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: agents-of-the-four-seasons
-version: "1.7"
+version: "1.8"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: AFS-INITIAL
 authority_scope: "Canonical routing, run state and corpus map"
-source_boundary: "Eight verified Japanese Dengeki Bunko witnesses authorized in sequence from AFS-JP-SPR1-W01 through AFS-JP-TWILIGHT-W01; accepted through AFS-JP-AUT1-W01"
+source_boundary: "Eight verified Japanese Dengeki Bunko witnesses authorized in sequence from AFS-JP-SPR1-W01 through AFS-JP-TWILIGHT-W01; accepted through AFS-JP-AUT2-W01"
 canonical_home: series/agents-of-the-four-seasons/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-28
@@ -31,18 +31,18 @@ project_initialization:
     - AFS_OFFICE_AND_SEASON_LEDGER.md
     - AFS_BONDS_AND_DISCLOSURE_LEDGER.md
   sequential_analysis_lock: open
-  next_permitted_operation: AFS-JP-AUT2-W01
+  next_permitted_operation: AFS-JP-TWILIGHT-W01
 sequential_execution:
   run_id: AFS-RUN-20261228-SPR1-TWILIGHT
   mode: continuous_sequential
   unit_type: book_part
   authorized_start: AFS-JP-SPR1-W01
   terminal_boundary: AFS-JP-TWILIGHT-W01
-  committed_high_water_mark: AFS-JP-AUT1-W01
-  next_candidate_operation: AFS-JP-AUT2-W01
+  committed_high_water_mark: AFS-JP-AUT2-W01
+  next_candidate_operation: AFS-JP-TWILIGHT-W01
   confirmation_between_units: false
   run_state: active
-source_admission: ACCEPTED_THROUGH_AFS-JP-AUT1-W01
+source_admission: ACCEPTED_THROUGH_AFS-JP-AUT2-W01
 run_authorization: OWNER_AUTHORIZED_20261228
 execution_profile:
   product_surface: "Claude Code CLI with native subagents"
@@ -60,7 +60,7 @@ execution_profile:
 
 Canonical root and continuing branch: `series/agents-of-the-four-seasons`. **春夏秋冬代行者** is the Japanese light-novel cycle by 暁佳奈. Available metadata covers the two parts of Spring, Summer and Autumn and the separately titled Archer of Dawn and Archer of Twilight. The Japanese novel editions govern this project independently of translations and adaptations.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized continuous run is **active**. The accepted boundary is **AFS-JP-AUT1-W01**, and the next permitted operation is **AFS-JP-AUT2-W01**. No synthesis, monograph or reconstruction model exists yet. The front matter holds the exact start, terminal boundary and high-water mark.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized continuous run is **active**. The accepted boundary is **AFS-JP-AUT2-W01**, and the next permitted operation is **AFS-JP-TWILIGHT-W01**, the last book of the run. No synthesis, monograph or reconstruction model exists yet. The front matter holds the exact start, terminal boundary and high-water mark.
 
 The question that motivates this architecture is how a role that carries a season is exercised by a particular person and sustained by other people and institutions. The eight slots are named by book and part. Publisher release, story time, a focalizer's information, and approved admission each require their own mapping; neither directory order nor a familiar seasonal cycle determines them.
 
@@ -81,7 +81,8 @@ The question that motivates this architecture is how a role that carries a seaso
 | AFS-JP-SUM1-W01, 夏の舞 上 | [Dance of Summer, Part 1](readings/AFS_SUM1_DEEP_READING.md) | [Entering state](checkpoints/AFS_SUM1_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_SUM1_CHECKPOINT.md), with [errata on seven forecasts](checkpoints/AFS_SUM2_CHECKPOINT.md#effect-on-the-earlier-books-record); [one score corrected later](checkpoints/AFS_AUT1_CHECKPOINT.md#effect-on-the-earlier-books-record) |
 | AFS-JP-SUM2-W01, 夏の舞 下 | [Dance of Summer, Part 2](readings/AFS_SUM2_DEEP_READING.md) | [Entering state](checkpoints/AFS_SUM2_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_SUM2_CHECKPOINT.md), with [two clarifications](checkpoints/AFS_DAWN_CHECKPOINT.md#effect-on-the-earlier-books-record) |
 | AFS-JP-DAWN-W01, 暁の射手 | [Archer of Dawn](readings/AFS_DAWN_DEEP_READING.md) | [Entering state](checkpoints/AFS_DAWN_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_DAWN_CHECKPOINT.md), with [one corrected score](checkpoints/AFS_AUT1_CHECKPOINT.md#effect-on-the-earlier-books-record) |
-| AFS-JP-AUT1-W01, 秋の舞 上 | [Dance of Autumn, Part 1](readings/AFS_AUT1_DEEP_READING.md) | [Entering state](checkpoints/AFS_AUT1_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_AUT1_CHECKPOINT.md) |
+| AFS-JP-AUT1-W01, 秋の舞 上 | [Dance of Autumn, Part 1](readings/AFS_AUT1_DEEP_READING.md) | [Entering state](checkpoints/AFS_AUT1_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_AUT1_CHECKPOINT.md), with [errata and three clarifications](checkpoints/AFS_AUT2_CHECKPOINT.md#effect-on-the-earlier-books-record) |
+| AFS-JP-AUT2-W01, 秋の舞 下 | [Dance of Autumn, Part 2](readings/AFS_AUT2_DEEP_READING.md) | [Entering state](checkpoints/AFS_AUT2_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_AUT2_CHECKPOINT.md) |
 
 The two ledgers carry the cumulative state through the accepted boundary. The analysis is a first pass by one crew. A separate crew has not yet read the books independently.
 
