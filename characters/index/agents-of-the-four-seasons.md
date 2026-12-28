@@ -229,6 +229,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`bonds-ledger` — Kangetsu Itechō: person entry, directed bonds, knowledge and claim rows through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`office-ledger` — Kangetsu Itechō: office and season rows naming the subject, including E028, E034, E048 and E049](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`spr1-reading` — Kangetsu Itechō: care of Rōsei and the account of the abduction years (E004–E006, E017)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Kangetsu Itechō: the telephone, the decision to kill, the call to Sakura, the reunion and the window (E010–E013, E022, E024)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Kangetsu Itechō: advice to Sakura, the notebook for Nadeshiko and his response to the proposal (E019, E025, E027)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
