@@ -4,7 +4,7 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_CLAIM_REVISION_LEDGER_V06_V10
 artifact_type: claim_revision_ledger
 generation: HNL-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Claims, revisions, questions and forecasts for V06 to V10, with the schemas and the state in force at the end of V05"
 source_boundary: "HNL-JP-V06-W01 through HNL-JP-V10-W01; admission state is owned by the entrypoint"
@@ -20,10 +20,10 @@ Rows for V01 to V05 are in [the earlier ledger](HNL_CLAIM_REVISION_LEDGER.md). T
 
 | Control | Current value |
 |---|---|
-| Claims | 20, six of them tested in every volume |
+| Claims | 21, six of them tested in every volume |
 | Questions | 18, twelve open |
-| Forecasts | 43, one open |
-| Volumes entered | 0 of 5 |
+| Forecasts | 43, none open |
+| Volumes entered | 1 of 5 (V06) |
 | Intertext claims accepted | 0 |
 | Parent-work, adaptation or outside restaurant claims | OUT_OF_SCOPE |
 
@@ -125,7 +125,7 @@ Carried forward from the [semantic checkpoint after V05](checkpoints/HNL_SEMANTI
 
 ## Live forecast
 
-HNL-PD0043 is carried forward in the wording frozen after chapter 42 of V05 ([V06 entering state](checkpoints/HNL_V06_ENTERING_STATE.md#frozen-forecasts)). In that wording F43 is this forecast and Q16 is HNL-Q0016.
+Closed with V06; the result stands in the [V06 block](#v06-predictions), and the text below is unchanged. HNL-PD0043 is carried forward in the wording frozen after chapter 42 of V05 ([V06 entering state](checkpoints/HNL_V06_ENTERING_STATE.md#frozen-forecasts)). In that wording F43 is this forecast and Q16 is HNL-Q0016.
 
 **HNL-PD0043, F43**
 
@@ -134,6 +134,66 @@ HNL-PD0043 is carried forward in the wording frozen after chapter 42 of V05 ([V0
 Note of the reviewer of V05, without change of wording: a line about "his filming" or "the blown kiss" must refer to chapter 42 and not to a new incident of the same kind.
 
 The block of each volume, headed `## VNN records`, is inserted here when the volume is entered, with its witness stated once.
+
+## V06 records
+
+Witness for bare locators in this section: HNL-JP-V06-W01. Locators of other volumes are written out. Dispositions are in the [V06 checkpoint](checkpoints/HNL_V06_CHECKPOINT.md), arguments in the [V06 deep reading](readings/HNL_V06_DEEP_READING.md).
+
+### V06 new claim
+
+The draft made the reason printed in 48 the reason of the volume. It was narrowed after the review (`V06/C-01` to `V06/C-07`): two silences with other grounds were added, the cases were counted by a stated rule, and the test of the reason was separated from the test of the conduct. The closure review replaced "nor lets it be seen", which the drawing contradicts, and completed the rules of counting (`V06/R8-01`, `V06/R8-02`, `V06/R8-04`, `V06/R8-05`, `V06/R8-07`, `V06/R8-19`).
+
+| Claim | Proposition | Domain | Unit; horizon | Label; confidence | Warrant and locators | Counterevidence | Strongest alternative | Falsifier | Reading | Status; latest revision |
+|---|---|---|---|---|---|---|---|---|---|---|
+| HNL-C0021 | Where Hiroshi's displeasure or judgement could be felt as criticism by somebody present, he does not voice it, and nobody is shown noticing it; V06 has four such cases (47, 48, 49, 53). In two of them he gives, for the first time in the volumes read, a reason that names the other people: a preference is nothing to force on others (47), and a coat or a mask would look like a reproach (48). He keeps to this at a cost, while in the same volume a plan and a budget for his own lunch give way easily (i0098 P2, i0115 P2) | CHARACTER | V06; volume end | INFERENCE; MODERATE for 47 and 48, LOW for the volume and as a trait | A case is a wish, preference or demand that Hiroshi words on the page and that somebody present could grant or take amiss, ordinary orders of food apart; a dish or extra that he wants counts if the page shows him holding the wish back in front of the person who serves it: nine in seven chapters. Kept back: the grilling (i0026 P3, i0030 P5), coat and mask as one case joined by それも ("that too", i0044 P6, i0045 P3), leaving the pub (i0059 P5–P6), Masa's going home (i0127 P3, i0128 P5). Harmless and voiced: leaflet (i0019 P3), tongs, borderline (i0032 P4), recommendation (i0073 P3), staying (i0070 P5). Harmless and not voiced: the extra (i0115 P5). Doubtful: tissue (i0061 P1–P4), wait (i0044 P1–P3), the meal put off (i0126 P4), the good wish (i0138 P3). His dismay is drawn openly (i0028 P6), so that only another person's reaction counts as noticing | He has criticised a junior's work to his face (V05 i0074 P3–P4). In 49 he presses his own choice on Kawaguchi (i0070 P5–P6). In 51 a coughing man whom he delays gets no thought (i0096 P2–P4). In 52 a harmless wish stays unspoken. Of the three kept-back cases with a printed ground 47 and 48 name the other person, 47 beside his own pettiness, and 49 gives awkwardness, as the meal of 53 would if it counted. How often he gives such a reason is not claimed | Ordinary good manners, which explain all four silences; then shame (i0027 P5); that whatever leads to the wanted meal prevails, resisted by the coat and by i0032 P6–P7; the comic form | Conduct: a later volume with at least two such cases in which he voices the displeasure, or somebody present is shown noticing it, in half or more; reproof of a junior's work counts as voiced. Reason: claimed is that a reason naming the other person stands beside the older grounds, not that it is the usual one. This part fails, and the reason stays a fact of V06 alone, if, counted from V07, the first kept-back cases that have a printed ground, at least two and taken to the end of the volume in which the second falls, contain none that names the other person. The thought names that person if it gives his or her freedom, feelings or intentions as the ground, even beside another ground, as in 47, or says whom the act would hit, as in 48; that others are present is not enough. A harmless wish such as that of 52 is no kept-back case here. Rule of the cases: a volume with at least three harmless wishes of which he keeps back half or more | [section 4](readings/HNL_V06_DEEP_READING.md#4-thesis-a-silence-with-a-reason) | PROVISIONAL |
+
+### V06 tests of the six standing claims
+
+| Claim | For, in V06 | Best counterexample in V06 | Decision |
+|---|---|---|---|
+| HNL-C0003, dependable about the body, undependable about other people | two hedged surmises prove wrong (the song, i0130 P1 against i0135 P3–P5; the plan for the leek, i0030 P5 against i0031 P1–P2); a third, the dream as an excuse, is not refuted (i0127 P3); none is counted | right that the old man in front never raises his eyes (i0062 P8). On untasted food and his own powers one right (i0043 P5) and one wrong (i0093 P1, i0097 P5) | PRESERVE. One firm assertion about others is tested, so that the condition of failure has no occasion. Untested: i0022 P5, i0027 P4, i0063 P1, i0064 P2. Running lists: others, right also in 49; food or his own capacity, right also in 48, wrong also in 51 |
+| HNL-C0004, general norms only to juniors | no norm to superior, client, staff or stranger; the admonition to Masa stays a thought (i0127 P3) | 47, the third chapter with a junior in extended company and no norm, after 13 and 21; the scene at the pub door is too short to count | PRESERVE; eight of eleven (HNL-R0033) |
+| HNL-C0005, attachment on both sides of the marriage | none; Misae does not appear | none | No case |
+| HNL-C0010, how others see him | 48, a threat (i0044 P6, i0045 P3) | the colleague credits him with the strength that he had shown off (i0054 P4); his thought confesses an old vanity and asks for nothing now (i0054 P3) | PRESERVE; sixteen of fifty-four (HNL-R0034). The looks in 46 (i0020 P6) prompt no thought, and the greeting of 54 (i0153 P5) is the shop's formula, graded by visits for every guest; neither is counted |
+| HNL-C0015, the upshot and seldom the whole ground | 47, 48 and 49 NONE (i0036 P3, i0054 P4, i0070 P5–P6); 46 PART, weak (i0019 P5). Another person's lack: plain in 49 (i0070 P6), doubtful in 47 and 48 | none given in full; 50 is not admitted, since nothing was shown before he spoke (i0073 P3) | PRESERVE; thirty-one chapters (HNL-R0035). In 48 his words are contrary to his thought, not merely incomplete |
+| HNL-C0017, someone elsewhere who counts on him | none; nobody absent is shown waiting for him, his work or his answer | none | No case |
+
+Chapters added to the rule for HNL-C0015: PART 46, weak; NONE 47, 48 and 49; not admitted 50 to 54. In 50 the reason for his question is given before anything has been shown (i0073 P3), and the remark that his mouth waters repeats to the adviser what the adviser has just described (i0075 P6); if it were admitted, one of five chapters would be FULL, which meets no condition of failure either. Of nine answers to questions about himself, five are now evasive (3, 18, 31, 41, 47). He keeps the ground back knowingly in 47 (INFERENCE, MODERATE, since surprise would look alike), in 48 and in 49.
+
+No reopening event of a closed claim occurs. Chapter 54 tells a lunch of Haruka's and not of Hiroshi's; it has a lunch, so that HNL-Q0001 stays closed as well.
+
+### V06 revisions
+
+Totals and horizon change, the claims do not.
+
+| Revision | Claim | Date | Predecessor | Old formulation | Transition | New formulation | Horizon | Reason | Affected | Live alternative |
+|---|---|---|---|---|---|---|---|---|---|---|
+| HNL-R0033 | HNL-C0004 | 2026-12-28 | HNL-R0031 | the row of HNL-C0004 [above](#claims-tested-in-every-volume) | PRESERVE; totals and horizon | He voices a general norm only downwards, to juniors at work: in eight of the eleven chapters with a junior in extended company (7, 20, 32, 33, 36, 37, 41, 45; not in 13, 21 and 47). To superiors, clients, staff, strangers and his family he states none in fifty-four chapters. The boy at home hears blunt replies and reproofs. With staff he is brief and polite | V01 to V06 | 47: a dinner with two juniors and no norm; no norm to anyone else in V06 | HNL-D-0055, HNL-D-0059 | Ordinary manners between ranks |
+| HNL-R0034 | HNL-C0010 | 2026-12-28 | HNL-R0029 | the row of HNL-C0010 [above](#claims-tested-in-every-volume) | PRESERVE; totals and horizon | How other people see him enters Hiroshi's thoughts in sixteen of fifty-four chapters, ten times as a threat (1, 3, 7, 8, 13, 19, 23, 25, 44, 48) and six times as a hope (2, 6, 21, 35, 36, 43). It is no constant of a volume: V02 and V06 have one case each. Where a thought asks recognition of a particular person, that person has not given it by the end of the chapter (2, 21, 35, 36). Recognition that he did not look for comes in 26, 33, 35, 36, 43 and 48, not always to his knowledge | V01 to V06 | 48: coat and mask (i0044 P6, i0045 P3); the colleague's credit (i0054 P4) | HNL-C0021 | Comic self-consciousness |
+| HNL-R0035 | HNL-C0015 | 2026-12-28 | HNL-R0027 | the row of HNL-C0015 [above](#claims-tested-in-every-volume) | PRESERVE; totals and horizon | When Hiroshi says something to another person that a printed thought or panel has prepared, he usually gives the upshot, a pleasure, a wish, a decision, praise or an excuse, and seldom the whole of what led him to it. Of thirty-one such chapters (twenty-six without five weak ones) he gives the whole ground in two or three, part of it in six to twelve and none in seventeen to twenty-two. In thirteen, at most nineteen, the other person's reply, question or thought shows that something is missing | V01 to V06 | 46 weak PART; 47, 48 and 49 NONE; a lack plain in 49, doubtful in 47 and 48 (`V06/C-08`, `V06/C-27`) | HNL-Q0009; HNL-K-0035 to HNL-K-0038 | The format; the closing joke; ordinary reserve |
+
+### V06 questions
+
+Only answers that gain or lose are entered. The other open questions stand unchanged.
+
+| Question | What V06 adds | Disposition |
+|---|---|---|
+| HNL-Q0008, appetite supplied by others | An adviser causes the wish and settles the dish in 50; a tale in a stranger's book causes it in 46, notices in 52 and 53. The outing starts in himself in 47, 48, 49 and 51 | OPEN. Something outside him names the dish more often than it causes the outing. 50 joins both lists of chapters |
+| HNL-Q0009, which ground he gives when he speaks or is asked | Asked about his suit, he answers with a question (i0036 P3); told that the load was easy, he agrees (i0054 P4); at the pub door the ground is only thought (i0070 P6–P7) | OPEN. "None" gains; the others take his words at face value or object once |
+| HNL-Q0010, credit to those who cook and serve | Highest praise in thought only (i0069 P1); one spoken acknowledgement, for a leaflet (i0019 P5) | OPEN. No chapter of V06 joins the list of heard thanks for food; 49 joins the list of thanks in thought |
+| HNL-Q0011, voice of the closing captions | 48: his name in the third person and knowledge of what follows two days later (i0054 P4). 46: a storyteller's patter unlike his own retelling (i0005 P2, i0020 P6) | OPEN. A narrator gains: HIGH for 48, MODERATE for 46 |
+| HNL-Q0014, eating alone as lack or choice | 47: grilling alone is best (i0036 P1), the day after he was overjoyed at an invitation (i0022 P5) | OPEN. Choice gains for grilled meat and not as a general preference |
+| HNL-Q0015, promises and unfinished matters | None of the listed matters returns. New: other ways of eating Tokushima ramen (i0088 P3); Masa's promise (i0137 P3) | OPEN |
+| HNL-Q0016, what has changed on each side | Haruka carries forward how often he comes and her dread, and nothing particular of 42 (i0154 P2–P3). Kawaguchi receives neither confidence nor lesson. The light-haired colleague speaks for the first time (HNL-P0012) | OPEN. A third answer gains for Haruka: neither a fresh start nor a store of events, but a count and a dread (HNL-PD0043) |
+| HNL-Q0017, whether he takes in what he is told | 46: he follows a leaflet against his habit and rereads it (i0011 P6, i0020 P3). 50: he takes over an adviser's rule and keeps his list (i0082 P6, i0088 P3) | OPEN. Taking in gains for food. His own discovery of waiting is not recalled in 48 (i0044 P1–P3) |
+
+### V06 predictions
+
+The forecast was judged by the independent reviewer of V06 on its frozen wording, and the principal adopts the judgement. No forecast is open and none is frozen for V07: regard, good manners and shame predict the same silence, and no event likely in the next volume is known on which they, or two answers to another open question, would differ.
+
+| Prediction | Freeze | Forecast | Later grounding | Falsifier | Test scope | Adjudication |
+|---|---|---|---|---|---|---|
+| HNL-PD0043 | F43, after ch. 42 | full text [above](#live-forecast) | HNL-Q0016 | the chapter ends without a line that refers to something particular to ch. 42 | first chapter after 42 in which Haruka sees Hiroshi: ch. 54 | CONTRADICTED (a miss). After seeing him she thinks that he always comes to where she works, that he is a "demon regular" here and that the job is impossible (i0154 P2–P3). The first line is the general one that the wording excludes, the others belong to the new scene. Weight small: confidence was LOW, and two panels of a closing joke leave little room. It counts against a recall of ch. 42, not against memory of him |
 
 ## Safeguards
 
@@ -146,3 +206,4 @@ Append material changes with the accepted volume, never automatic confirmations.
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | HNL-CH-011 | 2026-12-28 | Opened at the semantic checkpoint after V05 | Schemas and state in force entered from the checkpoint; no record of V06 |
+| HNL-CH-012 | 2026-12-28 | V06 entered | HNL-C0021 added (20 to 21 claims); HNL-R0033 to HNL-R0035; six test rows; dispositions of eight questions, still 18 with twelve open; HNL-PD0043 judged, 43 forecasts with none open |

@@ -4,7 +4,7 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_PERSON_RELATIONSHIP_LEDGER_V06_V10
 artifact_type: character_relationship_ledger
 generation: HNL-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Person, state, knowledge, directed-edge, expression and qualification records for V06 to V10, with the schemas and the state in force at the end of V05; no reconstruction finding"
 source_boundary: "HNL-JP-V06-W01 through HNL-JP-V10-W01; admission state is owned by the entrypoint"
@@ -20,10 +20,10 @@ Rows for V01 to V05 are in [the earlier ledger](HNL_PERSON_RELATIONSHIP_LEDGER.m
 
 | Control | Present state |
 |---|---|
-| Volumes entered | 0 of 5 |
-| Established people / state / knowledge events | 11 / 76 / 34 |
-| Directed edges / Japanese or ordinary samples | 54 / 57 |
-| Qualification | 3 QUALIFIED_PENDING, 8 DEFERRED_EVIDENCE |
+| Volumes entered | 1 of 5 (V06) |
+| Established people / state / knowledge events | 12 / 80 / 39 |
+| Directed edges / Japanese or ordinary samples | 62 / 62 |
+| Qualification | 3 QUALIFIED_PENDING, 9 DEFERRED_EVIDENCE |
 | Reconstruction | NOT_READY; no model or test |
 
 Each record links full causal prose and exact witness support. Comic rendering, a monologue's self-description, a running gag, or anything remembered from クレヨンしんちゃん or an adaptation cannot substitute for person-level evidence. A person known from the parent work is recorded only from the supplied pages, with names, relations and circumstances as those pages establish them.
@@ -102,6 +102,9 @@ The eleven records are carried forward from the [semantic checkpoint after V05](
 | HNL-P0009 the owner of the coffee shop | V01–V05, ch. 1–45 | DEFERRED_EVIDENCE | Two visits (V01 ch. 6, V02 ch. 18): courteous, alone at work, a trembling hand that Hiroshi thinks has grown worse. A condition and a service, both seen through Hiroshi | Name, thoughts, whether he knows his guest | A third visit in which he says more than an order requires | NONE | NONE | NONE | NONE |
 | HNL-P0010 Takagiri | V01–V05, ch. 1–45 | DEFERRED_EVIDENCE | One concentrated chapter (V03 ch. 21): courteous answers without a question of his own (i0043), a gourmet hobby and a habit of photographs (i0044 P3–P4, i0047), small services (i0052), a refusal and a warm post on one evening (i0054 P3, P6). The last pair is real differentiation; the rest is an interview | His thoughts; whether the post is feeling or manners; conduct towards equals; any second situation | Any chapter in which he speaks again, or learns that Hiroshi read the post | NONE | NONE | NONE | NONE |
 | HNL-P0011 Wakai | V01–V05, ch. 1–45 | DEFERRED_EVIDENCE | The most differentiated of the one-chapter people (V04 ch. 36): wit on demand (i0146 P8, i0147 P5–P6), curiosity that looks things up (i0145 P4–P6), a joker who falls silent before he performs (i0147 P4), turns to plain speech for what he wants (i0148 P1) and hesitates before a confession (i0152 P2–i0153 P2). One lunch, nearly all of it to a superior | Conduct among equals beyond one group scene; any printed thought; whether his admiration survives; the project | A second chapter with speech; the outcome of the project; news of the rivalry. Reassess at once, without waiting for V10 | NONE | NONE | NONE | NONE |
+| HNL-P0001 Hiroshi Nohara, second record | V01–V06, ch. 1–54 | QUALIFIED_PENDING | The trigger "a volume in which he explains his silence" is met in part: twice he gives a reason for keeping back displeasure (V06 i0026 P3, V06 i0044 P6–i0045 P3). It covers two silences of a kind and not why he leaves out what moves him. The outcome is unchanged | As before; also whether regard, manners or shame keeps him quiet | V10 checkpoint; or the other triggers of the first record | NONE | NONE | NONE | first record above |
+| HNL-P0006 Haruka, second record | V01–V06, ch. 1–54 | QUALIFIED_PENDING | Both triggers are met: a next meeting and fourteen pages without him. The scene confirms from another situation that she observes exactly, corrects an impression by evidence and keeps her reasons to herself (V06 i0141 P2–P3, V06 i0144 P5–i0146 P5, V06 i0153 P1–P3). The one-situation limit is loosened: she is also seen with a friend and as a guest | Surname, age, home, course of study; whether she still believes in the letter; conduct in a longer conversation | V10 checkpoint; a conversation about him or with him outside service; a new job | NONE | NONE | NONE | first record above |
+| HNL-P0012 the light-haired colleague | V01–V06, ch. 1–54 | DEFERRED_EVIDENCE | New key. Two chapters with speech and conduct: initiative and method at the grill, courtesy, reliance, an apology and a question before she adds a box (V06 i0024 P2–P6, V06 i0053 P6–i0054 P4). Nothing yet excludes the general sketch of a willing junior | Name, rank, any thought, conduct without Hiroshi, whether she notices his silences | Watch note: a third chapter with speech, a scene without Hiroshi, or her learning what he had wanted; at the latest V10 | NONE | NONE | NONE | NONE |
 
 ### Watch list
 
@@ -117,6 +120,62 @@ These people have no key. A second chapter in which one of them speaks or acts b
 
 The block of each volume, headed `## VNN records`, is inserted here when the volume is entered, with its witness stated once.
 
+## V06 records
+
+Witness for every bare locator: HNL-JP-V06-W01. Arguments are in the [V06 deep reading](readings/HNL_V06_DEEP_READING.md). The passengers and the shop woman of ch. 46, the shop woman and guests of ch. 48, the two cooks and guests of ch. 49, the client of ch. 50, the people in the queue of ch. 51, the sellers and guests of ch. 52, Masa (マサ) and Mayu (マユ) of ch. 53, and the server, the guests and Sayaka (さやか) of ch. 54 stay local to their chapters.
+
+### V06 identity and forms of address
+
+| Key | Name and forms of address | First locator | Basis; confidence |
+|---|---|---|---|
+| HNL-P0012, new | Unnamed: the light-haired colleague of Hiroshi's section. Calls him 野原係長 ("Subsection Chief Nohara") and says あたし ("I") | first with words i0022 P2; before that without a line V04 i0101 P3, V04 i0140 P4, V05 i0126 P3 | Face, long straight light hair, fringe and thin plaits at the temples in 47 and 48, the same form of address (i0029 P3, i0053 P6): INFERENCE HIGH. With the silent woman of V05 i0126 P3 and V04 i0101 P3 HIGH, of V04 i0140 P4 MODERATE to HIGH. Clothes prove little: vest and ribbon tie at the office, a pullover at the dinner |
+
+She replaces the first half of the last item of the [watch list](#watch-list); the man with curled hair and glasses stays there. Kawaguchi is named with ruby in 47 (i0033 P7) and again in 48, where he telephones (i0039 P2); in 49 he is recognised by face, forelock and tie (i0070 P2, compare i0027 P3): INFERENCE HIGH. The department head has his title (部長, i0022 P2) and the hair, nose and fold beside the mouth of V04 ch. 32 and 33: INFERENCE MODERATE to HIGH. Haruka is named by a friend, with ruby (i0139 P3). Misae and the children do not appear.
+
+### V06 state
+
+| Event | Subject | Horizon; event time | Proposition | Type; change cause | Trigger, stakes, constraints | Evidence and flags | Counterevidence or alternative | Claims; reading |
+|---|---|---|---|---|---|---|---|---|
+| HNL-E-0077 | HNL-P0001 | V06 end; ch. 47, 48, 49, 53 | Keeps back displeasure that somebody present could feel as criticism; twice gives a reason that names the others. Prior event HNL-E-0067 | candidate DISPOSITION; REVEALED_NOT_NEW | a shared grill, a cold shop, a worn pub, a stranger's quarrel | SELF_REPORT HIGH for the reasons (i0026 P3, i0044 P6, i0045 P3); INFERENCE LOW as a trait; monologue-only flag | ordinary good manners; reproof of a junior's work (V05 i0074 P3–P4) | HNL-C0021; [section 4](readings/HNL_V06_DEEP_READING.md#4-thesis-a-silence-with-a-reason) |
+| HNL-E-0078 | HNL-P0001 | V06 ch. 54; standing | Is a frequent guest of one rice-ball shop, known there at sight | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | the server greets him as 「鬼常連」 ("demon regular") | server's speech HIGH (i0153 P5, with i0151 P6); number of visits not given | comic slang | HNL-Q0010; [section 7](readings/HNL_V06_DEEP_READING.md#7-haruka-as-a-guest-and-hiroshi-from-outside) |
+| HNL-E-0079 | HNL-P0006 | V06 ch. 54; end of first-term exams | Is a student with a friend, Sayaka; looks for part-time work, decides to apply and gives it up on seeing Hiroshi. Prior event HNL-E-0072 | CIRCUMSTANCE and TEMPORARY; CONTEXT | a staff notice; a good lunch; his arrival | speech HIGH (i0139 P2–P3); SELF_REPORT HIGH in thought (i0140 P2, i0153 P3, i0154 P3) | what became of Henorega is not said | HNL-Q0016; [section 7](readings/HNL_V06_DEEP_READING.md#7-haruka-as-a-guest-and-hiroshi-from-outside) |
+| HNL-E-0080 | HNL-P0012 | V06 ch. 47, 48 | Takes on the grilling for the table by a method of her own; carries boxes at the office and accepts help | CIRCUMSTANCE; CONTEXT | a dinner with superiors; a heavy load | OBSERVATION HIGH (i0024 P2–P6, i0053 P4–i0054 P4) | a stock junior needed by two jokes | HNL-C0021; [section 6](readings/HNL_V06_DEEP_READING.md#6-two-juniors-who-are-not-told) |
+
+### V06 knowledge
+
+| Event | Subject | Proposition | State | How acquired | Time; reader horizon | Layer and confidence | Locators; claims |
+|---|---|---|---|---|---|---|---|
+| HNL-K-0035 | HNL-P0012 | That Hiroshi disliked her order and timing at the grill and had one slice of his own | UNAWARE | he asks for the tongs without a reason and says nothing else | ch. 47; the reader knows | INFERENCE HIGH from her conduct | i0026 P3, i0028 P6, i0032 P4, i0033 P2–P5; HNL-C0021 |
+| HNL-K-0036 | HNL-P0012 | That the first load strained his arm | UNAWARE; BELIEVES that it was easy | his boast of two days before | ch. 48; the reader learns it one panel earlier | speech HIGH | i0054 P3–P4; HNL-C0015 |
+| HNL-K-0037 | HNL-P0004 | That the slice was Hiroshi's own, and that he grilled alone the next noon | UNAWARE; blames yesterday's suit for the smell | infers from what he sees and smells | ch. 47; the reader knows both | speech HIGH | i0033 P6, i0036 P3; HNL-C0015 |
+| HNL-K-0038 | HNL-P0004 | That Hiroshi ate at the pub at noon and trusts its cooks | UNAWARE; objects | not told | ch. 49; the reader knows | speech HIGH | i0070 P5–P7; HNL-C0015, HNL-Q0009 |
+| HNL-K-0039 | HNL-P0006 | That Hiroshi is a regular of this shop too. Prior event HNL-K-0031 | KNOWS from the greeting; whether she still believes in the letter is UNKNOWN | hears the server, sees him | ch. 54; with the reader | thought HIGH | i0153 P5–i0154 P3; HNL-Q0016 |
+
+### V06 directed relationships
+
+One row for each direction of a recurring pair, with the prior edge in the first cell.
+
+| Event | From → to | Horizon; setting | Expressed position and shown conduct | Recipient response | Inferred state; confidence | Asymmetry | Counterevidence or alternative | Locators; claims |
+|---|---|---|---|---|---|---|---|---|
+| HNL-D-0055; prior HNL-D-0047 | HNL-P0001 → HNL-P0004 | ch. 47–49; WORK, MEAL | Orders rest and a test by telephone; blames him in thought for the slice; evades a question; overrules him at the pub door with a slap on the shoulder | acts on what he sees; objects once | care and command without explanation; no confidence and no lesson, unlike V04 and V05; HIGH for conduct | seniority | tact towards his disappointment is possible (i0070 P2) | i0033 P7, i0036 P3, i0039 P2–P3, i0070 P5–P7; HNL-C0015, HNL-C0021 |
+| HNL-D-0056; prior HNL-D-0048 | HNL-P0004 → HNL-P0001 | ch. 47–49; WORK, MEAL | Takes the free side by a polite inference; tells him that he smells; reports sick; leads him to a talked-about pub and objects to going in | evasion; an order; an override | trust with plain speech; HIGH | junior; lacks two pieces of knowledge | none seen | i0033 P6, i0036 P3, i0039 P2, i0069 P3–i0070 P6; HNL-K-0037, HNL-K-0038 |
+| HNL-D-0057; prior HNL-D-0049 | HNL-P0001 → HNL-P0006 | ch. 54; MEAL, two guests | Stands in the door with a faint smile; no word, thought or look at her is drawn | she recoils | NOT_SHOWN; whether he notices her is unknown | he does not know what she fears | none | i0154 P1; HNL-Q0016 |
+| HNL-D-0058; prior HNL-D-0050 | HNL-P0006 → HNL-P0001 | ch. 54; MEAL, two guests | Knows him at once as the guest who always comes to her workplaces; gives up the job | none | dread carried forward as a count, without an event of ch. 42; HIGH for the dread, MODERATE for the count | she can stay away, being a guest | a workplace includes its guests, so that the refusal may be prudent | i0154 P2–P3; HNL-PD0043, HNL-K-0039 |
+| HNL-D-0059; new | HNL-P0001 → HNL-P0012 | ch. 47, 48; MEAL, WORK | Approves of her tongs, objects to the rest in thought only, allows once that she may have something in mind (i0030 P5), asks for one pair without a reason; carries her boxes twice and boasts | she serves him; trusts his strength | goodwill, with a wish to look good (i0054 P3); silent criticism; HIGH | rank | he offers help before he remembers any boast | i0024 P4, i0026 P3, i0032 P4, i0053 P5, i0054 P3–P4; HNL-C0021 |
+| HNL-D-0060; new | HNL-P0012 → HNL-P0001 | ch. 47, 48; MEAL, WORK | Serves him after the superior; answers a request at once; apologises for an earlier load; asks before adding a box | silence; a boast | respect and reliance; HIGH | addresses him by rank | politeness of office | i0029 P3, i0032 P4, i0033 P2, i0053 P6–i0054 P4; HNL-K-0035, HNL-K-0036 |
+| HNL-D-0061; prior HNL-D-0037 | HNL-P0001 → HNL-P0005 | ch. 47; WORK, MEAL | Accepts the invitation in humble form; is overjoyed at a treat that he only assumes | none beyond the invitation | deference and pleasure; MODERATE | superior | whether his presence restrains Hiroshi is not said | i0022 P3–P5, i0027 P2–P3; HNL-C0021 |
+| HNL-D-0062; prior HNL-D-0038 | HNL-P0005 → HNL-P0001 | ch. 47; WORK, MEAL | Invites the staff after hours and asks Hiroshi by name | assent | goodwill; MODERATE | superior | general sociability | i0022 P2–P3, i0031 P3; none |
+
+### V06 ordinary and expression samples
+
+| Sample | Subject | Audience | Horizon; situation | Layer; attribution | Japanese form and gloss | Register or pragmatic feature | Baseline or exception | Locators; claims |
+|---|---|---|---|---|---|---|---|---|
+| HNL-X-0058 | HNL-P0012 | Hiroshi | ch. 48; WORK | speech; HIGH | 「これもいいですかぁ?」 ("Is this one all right too?") | polite question with a drawn-out, light ending | asks before she loads | i0054 P4; HNL-D-0060 |
+| HNL-X-0059 | HNL-P0001 | the colleague | ch. 47; MEAL | speech; HIGH | 「裏返し用のトングをもらえるかな」 ("Could I have the tongs for turning?") | request softened by かな ("I wonder if") | names the tool and not the reason | i0032 P4; HNL-C0021 |
+| HNL-X-0060 | HNL-P0001 | Kawaguchi | ch. 47; WORK | speech; HIGH | 「え? そ…そうか〜?」 ("Eh? D-do I?") | question in answer to a question, with a stammer | evasive, like four earlier answers about himself | i0036 P3; HNL-C0015 |
+| HNL-X-0061 | HNL-P0004 | Hiroshi | ch. 47; WORK | speech; HIGH | 「焼肉くさいっすよ」 ("You reek of yakiniku") | casual polite form for a blunt remark on his person | with superiors present he says 僕 ("I") and polite forms (i0033 P6) | i0036 P3; HNL-D-0056 |
+| HNL-X-0062 | HNL-P0006 | self | ch. 54; ORDINARY | speech alone or thought; HIGH | 「いいお店だったら応募してみようかな」 ("If it's a good shop, maybe I'll apply") | relaxed plan in plain form | the first sample of hers outside work | i0140 P2; HNL-E-0079 |
+
 ## Updates, corrections and coverage
 
 Append material records with each accepted volume. Stable IDs and first disclosure horizons survive. Current indexes route latest IDs by subject, direction and horizon without replacing history. Correct through `correction_id | prior_record | date | old/new | source_basis | affected_claims`; interpretive changes enter claim history.
@@ -126,3 +185,4 @@ Coverage controls change only with `event_id | date | old/new | unit_scope | evi
 | Event | Date | Old → new | Unit scope | Evidence routes | Remaining gap | Role |
 |---|---|---|---|---|---|---|
 | HNL-PH-010 | 2026-12-28 | Opened at the semantic checkpoint after V05. Schemas and state in force entered from the checkpoint; no record of V06 | V06 to V10, none entered | semantic checkpoint after V05 | the gaps named in the qualification records | semantic checkpoint |
+| HNL-PH-011 | 2026-12-28 | V06 entered: people 11 → 12, state events 76 → 80, knowledge 34 → 39, directed edges 54 → 62, samples 57 → 62; three qualification records appended. No earlier row changed | V06, ch. 46–54 | [V06 checkpoint](checkpoints/HNL_V06_CHECKPOINT.md) | names and rank of HNL-P0012; what Hiroshi sees at V06 i0154 | principal, closing session |
