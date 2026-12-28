@@ -4,18 +4,20 @@ artifact_type: evidence_audit
 generation: V2
 status: canonical
 last_updated: 2026-12-28
-revision: PORTRAITS-2026-12-28K
+revision: PORTRAITS-2026-12-28M
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 scope: E21–E22 Gemini V1 handoff acceptance and bounded Dragon Boy–Smile–Nice–X reconciliation
-source_boundary: Candidate reports, OCR/subtitle records, exact copied-reading comparison, current claim/motion-audit counterevidence, and static inspection of the supplied 1-fps E22 ending window; October intake without direct listening. S1–53 add timed Mandarin WEB 1× listening with sampled picture sequences, native images, measurements and separate witness comparisons
+source_boundary: Candidate reports, OCR/subtitle records, exact copied-reading comparison, current claim/motion-audit counterevidence, and static inspection of the supplied 1-fps E22 ending window; October intake without direct listening. S1–54 add timed Mandarin WEB 1× listening with sampled picture sequences, native images, measurements and separate witness comparisons
 created: 2026-10-25
 ---
 
 # E21–E22 Gemini audiovisual handoff audit
 
-> **Current reading · AV-2026-12-28I.** See [E24 Z79, Z101 and Z109–114](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Extend S29, S37 and S42–47. A cheek marked in the return to Smile’s death. Compare the deposits on the arms in E23 U33. See E23 U20 and E24 Z2 for the finger-snap sound through the end of the season, including uses without a visible operator.
+> **Current reading · PORTRAITS-2026-12-28M.** [S54](#s54--a-role-above-the-ice) adds the E22 cast credit to S34. Assign the voice in the memory to Liang’s mother with high confidence. S36 stands for the voice as he strikes. Use the E24 comparisons below.
+
+> **Earlier revision · AV-2026-12-28I.** See [E24 Z79, Z101 and Z109–114](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Extend S29, S37 and S42–47. A cheek marked in the return to Smile’s death. Compare the deposits on the arms in E23 U33. See E23 U20 and E24 Z2 for the finger-snap sound through the end of the season, including uses without a visible operator.
 
 ## 1. Decision
 
@@ -561,6 +563,8 @@ A palm spread on the left and a fist drawn back on the right. Hollow knocks with
 
 The voice speaks as if the boy's exertion vindicated the speaker. It turns his failure to keep exerting himself into a judgment of worth. JA158–163 identifies a woman. DB SDH 201, 205, 209 and 211 **identify his mother** (B820.149–851.009). Preserve that family reading as affirmative English evidence. The Chinese exchange gives no kin term. The nearer figure is a plausible source. The other figure's relation, the exact place, who put the boy there, the circumstances of survival and the historical accuracy of this recollection remain open. No sound here requires a spectator at the bridge to hear the voice.
 
+**Attribution revised in [S54](#s54--a-role-above-the-ice).** The primary edition also names his mother, in the cast at W1416. The limits on matching a face, reconstructing the scene and assigning the words at the bridge still apply.
+
 ### S35 · When does Liang change?
 
 A hand against the ice at W919.250, a much brighter hand splayed over Smile's arm at W919.292. A harsh buzz, a high squeak, an impact (AM as S3, W920.790 −8, −25). By W924.375 the mark on Liang's forehead is purple, the eyes lit by W925.500. Back under the ice W925.542. The boy's contorted face again, the light in the eye stronger this time.
@@ -831,3 +835,13 @@ T marks the native text and object check, V timed pictures, A 1× sound, K align
 D01 is satisfied for the correspondences used. D02 has a positive answer on the recipient and good grounds for the reading of the numerals. Keep the unit, multiplier as measurement, exact point of contact, trajectory and rule for the destination open. D03 is satisfied for the selected contrasts. Keep untested voices, exact cue assignments and synchronization outside the tested events open. D04 remains open on knowledge, diagnosis and causal weight. Adjacent corrections to C02, the employment history, the Commission's speech, Zero's gifts and the remembered lesson travel with S5–11, S21–26 and the current claim register.
 
 Liang wants Smile's place. He offers Nice a chance at the top ten if Nice kills Smile. What breaks the symmetry is a lesson in how much it can mean to see somebody smile back. Nice has reason to feel a debt no one has told him how to repay. He puts himself in the fight before there is a winner. The cost is paid in part by the man he has such good reason to save.
+
+### S54 · A role above the ice
+
+**PORTRAITS-2026-12-28M · `TBHX-AV-E21-001`.** Extend S34–36 and CH12. On the Mandarin WEB cast card for **E22**, read `配音演员` (“voice cast”), then **`梁龙母亲` (“Liang Long's mother”)** beside 赵熠彤 (Zhao Yitong). N W1416, full picture and separate detail, also W1415.625 and W1416.500. The next role is `幼年奈斯` (“young Nice”). Remember the earlier exchange with Smile in S25. There is no reason to give the boy under the ice to that row.
+
+Return to `f223`, W874–921 and W923–958 in the S1 clock. Mandarin 1×, pictures sampled at 0.4 and 0.45 Hz respectively, with individual native checks from S34. A very distinct voice addressing a witness, then a child. The two efforts at `你可以的` (“you can do it”), separated by a sharp intake, are quite different from the long tail of the voice on the opening appeal to look. The sigh before the expression of disappointment could belong to a person exhausted with trying. It comes when the hands below are losing their purchase. Compare W884.875, W896.250, W902.375, W908.750 and W911.625. Very clear that someone keeps trying below after the turn above.
+
+**Accept the mother as speaker in S34 with high confidence.** An explicit role in the primary edition, an extraordinary exchange about what this particular boy is capable of, the sustained part of one woman with him in the remembered scene, and a separate witness naming precisely that speaker at several points (DB SDH 201, 205, 209, 211). No comparably plausible competing occasion for the role in the episode. JA158–163 and the absence of a spoken kin term in Mandarin remain true. The card alone gives no cue numbers and the view from below no readable lips. Keep the nearer figure as the likely one, the other observer unidentified. No personal name for the mother, evidence of her profession, certain account of who put the boy there or secure measure of what reached either side of the ice in the event.
+
+**Retain S35–36.** A recurrence of the mother's insult in the mix, then the son yelling a command and using her noun himself. DB SDH 226–227 assigns the speakers differently at the fist. Agreement on the woman in the memory cannot resolve a disagreement about who speaks over the blow. This strengthens the family reading of CH12, R03–04 and L04. It adds no causal finding about M12.

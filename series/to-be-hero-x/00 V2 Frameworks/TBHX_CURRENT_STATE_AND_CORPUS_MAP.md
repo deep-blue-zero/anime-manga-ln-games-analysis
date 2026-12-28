@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-28
-revision: PORTRAITS-2026-12-28L
+revision: PORTRAITS-2026-12-28M
 character_evaluation:
   state: HOLD
   reason: The Season 1 V2 audiovisual review, synthesis and reconstruction are still revising the evidence for character assessments.
@@ -34,13 +34,13 @@ This is the canonical first-read routing surface for the active *To Be Hero X* V
 - **Completed in Phase 5.** Document 17 on Mandarin wording, address and Japanese reference, [18 on visual form](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/18_VISUAL_FORM_ANIMATION_MODES_COLOR_EDITING_SCREENS_AND_SPECTACLE.md) and [19 on music, sound and delivery](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md). For intervals and exclusions see 19 §16 and [the acceptance record](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_18_19_VISUAL_AND_ACOUSTIC_FORM_CHECKPOINT.md).
 - **Phase-4 progress:** **5/5 complete / formally closed**.
 - **Completed Phase-4 systems/thematic syntheses:** **Documents 01–05 canonical** — narrative architecture; Trust/Fear social ontology; heroism/legitimacy/dignity/coercion; institutions/political economy; and public narrative/branding/celebrity/myth/collective belief.
-- **Phase-3 specialist progress:** **11/11 complete / formally closed**. The additional literary review in §14 records 21 of 27 [individual portraits complete at the Season 1 boundary](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_FROM_DOS_GLIMMER_AND_FOMO_CHECKPOINT.md) and 6 outstanding.
+- **Phase-3 specialist progress:** **11/11 complete / formally closed**. The additional literary review in §14 records 27 of 27 [individual portraits complete at the Season 1 boundary](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md). The next role review can reopen a decision.
 - **Phase 2:** **closed** after all longitudinal ledgers, claim-confidence stabilization, the V1→V2 audit, and the canonical closure checkpoint.
-- **Phase 3:** **closed** under `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`; all eleven architecture-defined character/relationship specialists are canonical, totaling 156,176 current whitespace-delimited words.
+- **Phase 3:** **closed** under `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`; all eleven architecture-defined character/relationship specialists are canonical, totaling 156,860 current whitespace-delimited words.
 - **Phase 4:** **closed** under `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md`; all five architecture-defined system/thematic syntheses are canonical, totaling 63,981 current whitespace-delimited words.
 - **Current claim authority:** Part I of `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`, containing 145 canonical `P2-CR-*` keys.
 - **Completed Phase-3 specialists:** **06 revision 1.6 + 07 + 08 + 09 + 10 + 11 + 12 + 13 + 14 + 15 + 16**. Specialist 06 separates Lin’s cooperation, the reports of two deaths and the E24 dual entry; 07–15 stabilize the individual and paired character clusters; Specialist 16 closes the sequence by establishing **answerable interdependence** as the cross-arc relational standard across testimony, kinship, mentorship, care, rivalry, alliance, public recognition, and survivable separation.
-- **Next permitted work.** Architecture §10.5 permits Document 20 now that 18 and 19 are canonical. Continue the remaining portraits in §14 first as an editorial choice so that their evidence can inform the models. This order adds no prerequisite to §10.5. At the start of 20 review the reconstruction method against 18 and 19 before substantive modeling, then initialize its evidence ledger with drafting. Open channel limits carry forward. Phase 5 closure and the comparison matrices remain ahead.
+- **Next permitted work.** Architecture §10.5 permits Document 20 now that 18 and 19 are canonical. Begin the lifecycle review with the completed portraits available for comparison. This order adds no prerequisite to §10.5. At the start of 20 review the reconstruction method against 18 and 19 before substantive modeling, then initialize its evidence ledger with drafting. Open channel limits carry forward. Phase 5 closure and the comparison matrices remain ahead.
 - **Active evidence intake:** `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` under `04 V2 Evidence and Revision` now indexes 16 permanent packets: existing E11-001 and four E05–E07 entries, ten remaining-arc entries, and the paired E09/E24 coin-donor entry `TBHX-AV-E09-001`. The [remaining-arcs checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md) records ten matrices, seven supplemental reports, exact inputs, current revisions and outstanding source debts; the [E05–E07 checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_GEMINI_AV_INTEGRATION_CHECKPOINT.md) retains its historical tranche receipt.
 - **V1 status:** `historical_legacy`; all forty imported hypotheses have final dispositions in `V1_TO_V2_REVISION_LEDGER.md`.
 - **Later TV source:** none inside the currently supplied 24-episode Season-1 corpus.
@@ -661,10 +661,10 @@ Canonical artifact:
 - `12_LITTLE_JOHNNY_BIG_JOHNNY_FAMILY_MONSTERHOOD_AND_RECOGNITION.md`
 - **Drive ID:** `1Vq5mBHt9fJT7yBeXCVe_uqaSwm2Od9ha`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/12_LITTLE_JOHNNY_BIG_JOHNNY_FAMILY_MONSTERHOOD_AND_RECOGNITION.md
-- **Current revision** [AV-2026-12-28I](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md) for Document 12. Previous revision [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 12
-- **SHA-256:** `4da93bff5ca7ac085fa966ce87ccf3e68adbba513181a120cbbb56fe5ab16ddb`
-- **Bytes:** 70,543
-- **Current length:** 10,477 whitespace-delimited words
+- **Current revision** [PORTRAITS-2026-12-28M](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md) for Document 12. Previous revision [AV-2026-12-28I](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md) for Document 12
+- **SHA-256:** `43a00167c3fb44f86a1d1b6e5495dbce874384b248ad7c8e7f49947c673d3345`
+- **Bytes:** 71,707
+- **Current length:** 10,618 whitespace-delimited words
 
 Current governing proposition:
 
@@ -703,10 +703,10 @@ Canonical artifact:
 - `13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md`
 - **Drive ID:** `1IfP0iN7F2UtUz2wAlKXWf71WfYsmjLWJ`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md
-- **Current revision** [AV-2026-12-28I](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md) for Document 13. Previous revision [AV-2026-12-28H](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E21-E22_DIRECT_AV_CHECKPOINT.md) for Document 13
-- **SHA-256:** `3dcdf0c7d879674e786b779b4e7662f5ec38074ba5239421c2e6a5b53ff6fb79`
-- **Bytes:** 93,326
-- **Current length:** 14,476 whitespace-delimited words
+- **Current revision** [PORTRAITS-2026-12-28M](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md) for Document 13. Previous revision [AV-2026-12-28I](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md) for Document 13
+- **SHA-256:** `562fecb7af539a1be078efe47b50a79ae90910af7143ae5814a6d72372d3d956`
+- **Bytes:** 94,374
+- **Current length:** 14,601 whitespace-delimited words
 
 Current governing proposition:
 
@@ -714,7 +714,7 @@ Current governing proposition:
 
 Major conclusions:
 
-- Liang reuses the word for trash from the insult over the ice before he kills Smile. English DB SDH names his mother. Kinship remains open in Mandarin (S34–37).
+- E22 W1416 credits Liang Long’s mother. High confidence in her voice in the memory. Liang himself shouts both halves of the command before he kills Smile (S34–37 and S54).
 - Liang says he can repay harm double. Fear qualifies. Both Nice and Smile are splashed. Choice of destination remains open. No measured doubling (S28–29).
 - The provocation with a photograph, demand for more blows and satisfaction in the change in Smile stand even if the spray was involuntary (S17–19, S29).
 - Yan Mo treats pain endurance as fitness for godlike sovereignty, confusing survival of coercion with capacity for legitimate rule.
@@ -743,10 +743,10 @@ Canonical artifact:
 - `14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md`
 - **Drive ID:** `1p6aDGiqsLUkG_kGJxMsiW29_vmlUY-xc`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md
-- **Current revision** [FORM-2026-12-28J](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_18_19_VISUAL_AND_ACOUSTIC_FORM_CHECKPOINT.md) for Document 14. Previous revision [AV-2026-12-28I](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md) for Document 14
-- **SHA-256:** `14de8103620bfefc8f4b0f34db808b6d8250db6b40b3525f5d1565907b148e8b`
-- **Bytes:** 90,200
-- **Current length:** 13,656 whitespace-delimited words
+- **Current revision** [PORTRAITS-2026-12-28M](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md) for Document 14. Previous revision [FORM-2026-12-28J](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_18_19_VISUAL_AND_ACOUSTIC_FORM_CHECKPOINT.md) for Document 14
+- **SHA-256:** `2717040e38d141cbd011e22dfcc906b55bdd18563b0b9a79cdb1e28b6e5f86bc`
+- **Bytes:** 91,030
+- **Current length:** 13,734 whitespace-delimited words
 
 Current governing proposition:
 
@@ -851,7 +851,7 @@ Canonical closure:
 - `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`
 - **Drive ID:** `1m5DrG9PMDsJWd8qNy3W3m8RSBSGsuGd8`
 - **Drive URL:** ../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md
-- **Closed specialist corpus:** 11/11 architecture-defined artifacts, 156,176 current whitespace-delimited words.
+- **Closed specialist corpus:** 11/11 architecture-defined artifacts, 156,860 current whitespace-delimited words.
 
 Phase 3 establishes:
 
@@ -1098,10 +1098,10 @@ Canonical artifact:
 - **Drive ID:** `13z_uNfrjV7GBcO6XaZ5ivn01fdjC6jA7`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md
 - **Canonical home:** `03 V2 Specialist Syntheses/03 Language Audio and Visual Form`
-- **Current revision** [PORTRAITS-2026-12-28L](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_FROM_DOS_GLIMMER_AND_FOMO_CHECKPOINT.md) for Document 17. Previous revision [AV-2026-12-28I](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md) for Document 17
-- **SHA-256:** `6b01dbdcafe2681633f5c9e0f23aac526d7e3bb0bc6667bd02a2d0a9e8394477`
-- **Bytes:** 121,660
-- **Current length:** 17,491 whitespace-delimited words
+- **Current revision** [PORTRAITS-2026-12-28M](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md) for Document 17. Previous revision [PORTRAITS-2026-12-28L](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_FROM_DOS_GLIMMER_AND_FOMO_CHECKPOINT.md) for Document 17
+- **SHA-256:** `b02513227e8b775de7d110dbfa14f347befc9765d11c7ea905761a298963dc96`
+- **Bytes:** 123,709
+- **Current length:** 17,683 whitespace-delimited words
 - **Claim routing:** 108 resolved `P2-CR-*` keys
 
 Current governing proposition:
@@ -1150,10 +1150,10 @@ Begin with the edit that takes Lin from a captive to a man apparently greeting h
 
 Begin with the answer a television gives for Lin. For song returns and voices lost under music see §§3–9. For the trouble Wang Yi has getting an answer to somebody else and the competing promises of safety around the Johnnies see §§11–12. For the sound of a snap, including the six matches late in E22, see §§14–15. §16 lists the listening intervals by episode, 29,693 distinct WEB seconds across assignments. These include incidental material within selections. Story claims exclude insertions. No single-listener or uninterrupted-season claim.
 
-- **Current revision** [FORM-2026-12-28J](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_18_19_VISUAL_AND_ACOUSTIC_FORM_CHECKPOINT.md)
-- **SHA-256:** `61df057508dfee29119970c6ee759c07610c1c27a504cb46ee08c7a1343e76c4`
-- **Bytes:** 137,775
-- **Current length:** 22,606 whitespace-delimited words
+- **Current revision** [PORTRAITS-2026-12-28M](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md) for Document 19. Previous revision [FORM-2026-12-28J](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_18_19_VISUAL_AND_ACOUSTIC_FORM_CHECKPOINT.md) for Document 19
+- **SHA-256:** `656cbd1acbe6e54ec7248e094a65badc55c8f7d61e5a36f162600a4bb39d78e2`
+- **Bytes:** 138,333
+- **Current length:** 22,675 whitespace-delimited words
 - **Claim routing:** 104 resolved `P2-CR-*` keys
 
 ### Naming/localization crosswalk — Phase-5 pass complete, not frozen
@@ -1305,6 +1305,10 @@ The earlier winner is Vortex. The assertion that he cannot beat Division without
 
 In [CY10](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs) the director reads Liu Zhen’s distraction. He refuses the money Zhao took after granting a minute with Qīng. Five years later a visitor hears that blessings are free, very probably from Zhao. Keep the extent of the change open. In E09 it is Micky who already knows the story of the rescue. In [J20](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#j20--what-the-man-in-pink-calls-it) it is Zac who answers Yan Mo. Use [08](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/08_LUCKY_CYAN_HOPE_SURVIVORHOOD_AND_PUBLIC_NEED.md) and [17](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md) with the provisional naming crosswalk v2.9 and [the second portrait review](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_FROM_DOS_GLIMMER_AND_FOMO_CHECKPOINT.md). The scope of the 18 and 19 reviews remains as recorded there.
 
+### A place in a family and a voice in public
+
+In [J21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#j21--who-was-fooled) a father admits what he missed in his wife’s smile. Vortex supplies an accusation after a surprise. The E22 Mandarin cast gives Liang Long’s mother a role. See [S54](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s54--a-role-above-the-ice) for the witness comparison and the distinct attribution at the blow. In [U41](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#u41--how-often-does-a-neighbour-have-to-ask) Granny Wang’s warning reaches Xinya and the girl’s account of A-Hu’s victory reaches the microphone. Read the changes in 12–14, 17 and 19 with [the final six portrait tests](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md). The review of 19 keeps its original intervals and measurements.
+
 ### Who has a portrait? · Season 1 through the E24 coda
 
 At the specialist review of 28 December 2026 the question for each person was whether an account of **their own choices** would do more than describe a job, a power or an effect on a lead. Compare what they do with different people or when an expectation fails. Look for an instance that would embarrass a plausible first account. One encounter can suffice. A second edit of it supplies another view, never a second occasion.
@@ -1315,7 +1319,7 @@ This is the mutable record for the project under the repository's self-contained
 
 #### Existing literary portraits
 
-These 23 people already have sustained portraits, several within paired works. Retain the earlier literary authority. A portrait can share a book when the book explains the person's own conduct and its limits. A revealing paragraph about a colleague seldom does that. This finding leaves the eleven original assignments closed and awards no retroactive acceptance under a newer standard. The additional work below remains due.
+These 23 people already have sustained portraits, several within paired works. Retain the earlier literary authority. A portrait can share a book when the book explains the person's own conduct and its limits. A revealing paragraph about a colleague seldom does that. This finding leaves the eleven original assignments closed and awards no retroactive acceptance under a newer standard. The following 27 portraits have their own tests and measurements.
 
 | Home and person | What the book already explains | Revisit on evidence concerning |
 |---|---|---|
@@ -1345,7 +1349,7 @@ These 23 people already have sustained portraits, several within paired works. R
 
 #### Individual portraits · `COMPLETE_AT_BOUNDARY`
 
-These additional Season 1 works carry their own evidence and limits. They leave the eleven earlier assignments and their Phase 3 totals intact. Read each alongside the review of its standalone account and its fidelity to the source. Bytes and whitespace words include the header. The last column identifies the principal uncertainty and the reason to return. No inference about simulation or assessment follows.
+These additional Season 1 works carry their own evidence and limits. Count them separately from the eleven earlier assignments. The current total in §12 includes the latest revisions to those eleven studies. Read each alongside the review of its standalone account and its fidelity to the source. Bytes and whitespace words include the header. The last column identifies the principal uncertainty and the reason to return. No inference about simulation or assessment follows.
 
 ##### The first two arcs and their later disclosures
 
@@ -1382,18 +1386,18 @@ See [PORTRAITS-2026-12-28L · individual tests and source corrections](../99%20V
 | [DJ Shindig · 049](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_DJ_SHINDIG_CHARACTER_MONOGRAPH.md) | 28,796 | 4,373 | `9fc8034574c34c6476b21d1e6852d315009f751501f1d80779375bdf844ac51d` | He stages amusement at being forgotten, disputes a nickname, begs for relief, pleads for his life and attacks again invoking rank (RL10, 13–16, 19–21, 24, 27, G14, 17–19). | Role of coercion, who instructed him and his fate after the fight. |
 | [Glimmer Lab supervisor · ponytail and chin tuft, E14](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_GLIMMER_LAB_SUPERVISOR_CHARACTER_MONOGRAPH.md) | 13,620 | 1,990 | `0a368b0d292d8be6321b6a518c2ac4baec8fbcaca5cb44631c06f04155495e0f` | He warns even an assailant, pleads, taunts, restrains a would-be rescuer and orders flight. His expression puts pressure on his words (RL14–16, 19, 24–25). | Extent of compulsion, match to the Lab Zero credit and whose voice reports to Luo Tong. |
 
-#### Portraits due · `QUALIFIED_PENDING`
+##### A family, two competitors and a neighborhood
 
-6 separate portraits remain due. Continue in the same directory and assign a path when each work exists. Record both tests before moving an entry.
+See [PORTRAITS-2026-12-28M · individual tests and source corrections](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md). 6 portraits, 21,611 words.
 
-| Person | Why an individual account is needed | Limit and specific reason to return |
-|---|---|---|
-| A-Sheng · 060 | A family future, a rescued stranger, a refusal to resume practice and an offer to treat the hand that has just broken a cup. He has his own criterion for being able to help (G1, 5, J1–6, 14, 17). | Actual capacity, earlier professional obligations and the allegations in the file. |
-| Vortex · 061 | He argues both for a limit on healing and for what one memory could sustain. He does protect strangers, loses command and turns on a child who names his need (J3, 6–9, 12, Z84–85). | The rival and method of the earlier win, cause of the crash and responsibility for the death. |
-| Xiao Qiang's mother · 062 | She makes her child the chooser in a story and uses scarce breath to have him taken away. Her wish for a future excludes herself before her husband can accept the exclusion (J1–4, 10). | Her own words about grief and the limits of the surviving father's lesson. |
-| Woman above the ice · E22 | She claims vindication to a witness, moves the limit for the boy, presses him on and turns disappointment into condemnation. Two audiences and a failed test in one memory suffice (S34 W884–916, S36). | Mother in DB SDH. Reassess on Mandarin kinship evidence or a different attribution. The first return of the insult reuses the sound. Liang then says it himself. |
-| Xinya · 066 | 14 explains her faith in a dog. Her choices as a neighbor need their own account. She solves a customer's problem, challenges an elder, seeks publicity, delegates protection and discovers what her interpreter’s role has missed (U5–17, 23–34). | What she knows of the papers, the rescue and A-Hu’s answers. |
-| Granny Wang · 067 | She apologizes over a failed repair, would sign yet balks at unreadable terms, carefully limits a report about a deadline and later tells a sweeping story on camera (U5, 8, 10–13, 34, 36). | What she saw herself and how much of the story came from Xinya. |
+| Person and portrait | Bytes | Words | SHA-256 | Why a separate account | Limit and trigger |
+|---|---:|---:|---|---|---|
+| [A-Sheng · 060](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_A_SHENG_CHARACTER_MONOGRAPH.md) | 28,783 | 4,600 | `f3121cc07149bdea8a0d6b819e2b48810d54dbffe760d2ac4e59cb321ea2e9ba` | A family future, a rescued stranger, a refusal to resume practice and an offer to treat the hand that has just broken a cup. He has his own criterion for being able to help (G1, 5, J1–6, 14, 17). | Actual capacity, earlier professional obligations and the allegations in the file. |
+| [Vortex · 061](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_VORTEX_CHARACTER_MONOGRAPH.md) | 26,793 | 4,114 | `d95084abfad9de63e4a6b1b3158e8bee6382606aeb4bd2389f871ea902bd2172` | He argues both for a limit on healing and for what one memory could sustain. He does protect strangers, loses command and turns on a child who names his need (J3, 6–9, 12, Z84–85). | The rival and method of the earlier win, cause of the crash and responsibility for the death. |
+| [Xiao Qiang's mother · 062](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_XIAO_QIANGS_MOTHER_CHARACTER_MONOGRAPH.md) | 15,618 | 2,381 | `5a04b2267b94858281afe8304edd8057d41f27e230a5ef6b372dc59017c09169` | She makes her child the chooser in a story and uses scarce breath to have him taken away. Her wish for a future excludes herself before her husband can accept the exclusion (J1–4, 10). | Her own words about grief and the limits of the surviving father's lesson. |
+| [Woman above the ice · E22](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_WOMAN_ABOVE_THE_ICE_CHARACTER_MONOGRAPH.md) | 14,554 | 2,225 | `d95e0f77c9e637547b7b3fec4962cde4c5b154b058b48f39b97674ba33e5e2cc` | Liang Long’s mother claims vindication, sets the limit for the boy, presses him on and turns disappointment into condemnation. Two audiences and a failed test in one memory suffice (S34 W884–916, S36). | E22 W1416 credits Liang Long’s mother. Retain face and setting limits (S54). The first return of the insult reuses the sound. Liang then says it himself. |
+| [Xinya · 066](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_XINYA_CHARACTER_MONOGRAPH.md) | 34,001 | 5,516 | `f8cb3e55dc737ffa070b3f7330ec5ab9958048fda8ecadeaf131fcd389001dff` | 14 explains her faith in a dog. Her choices as a neighbor need their own account. She solves a customer's problem, challenges an elder, seeks publicity, delegates protection and discovers what her interpreter’s role has missed (U5–17, 23–34). | What she knows of the papers, the rescue and A-Hu’s answers. |
+| [Granny Wang · 067](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_GRANNY_WANG_CHARACTER_MONOGRAPH.md) | 18,367 | 2,775 | `14db2012cb06d7fad0624255c0f2fe4ac6353fce3fc12f132c9bfe792c5ec22d` | She apologizes over a failed repair, would sign yet balks at unreadable terms, carefully limits a report about a deadline and later tells a sweeping story on camera (U5, 8, 10–13, 34, 36). | What she saw herself and how much of the story came from Xinya. |
 
 #### Evidence held in the existing studies · `DEFERRED_EVIDENCE`
 
