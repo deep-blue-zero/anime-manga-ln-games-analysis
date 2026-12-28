@@ -15,7 +15,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`86-eighty-six`](characters/index/86-eighty-six.md) | 16 |
 | [`a-certain`](characters/index/a-certain.md) | 78 |
 | [`a-sisters-all-you-need`](characters/index/a-sisters-all-you-need.md) | 3 |
-| [`agents-of-the-four-seasons`](characters/index/agents-of-the-four-seasons.md) | 21 |
+| [`agents-of-the-four-seasons`](characters/index/agents-of-the-four-seasons.md) | 26 |
 | [`ascendance-of-a-bookworm`](characters/index/ascendance-of-a-bookworm.md) | 9 |
 | [`attack-on-titan`](characters/index/attack-on-titan.md) | 9 |
 | [`azur-lane`](characters/index/azur-lane.md) | 5 |
@@ -176,6 +176,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Ayanokōji Kiyotaka](characters/index/classroom-of-the-elite.md#ayanokoji-kiyotaka) | Classroom of the Elite original light novels through Year 2 | `classroom-of-the-elite:ayanokoji-kiyotaka@original-light-novels-through-year-2` | きよぽん; 綾小路清隆; Ayanokōji Kiyotaka |
 | [Ayanokōji Kiyotaka](characters/index/classroom-of-the-elite.md#ayanokoji-kiyotaka) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:ayanokoji-kiyotaka@original-light-novels-through-year-3` | きよぽん; 綾小路清隆; Ayanokōji Kiyotaka |
 | [Ayase Akiko](characters/index/days-with-my-stepsister.md#ayase-akiko) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:ayase-akiko@original-light-novels` | 綾瀬亜季子; Ayase Akiko |
+| [Azami Kikka](characters/index/agents-of-the-four-seasons.md#azami-kikka) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:azami-kikka@japanese-light-novels` | 阿左美菊花; Azami Kikka |
 | [Azami Rindō](characters/index/agents-of-the-four-seasons.md#azami-rindo) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:azami-rindo@japanese-light-novels` | 阿左美竜胆; Azami Rindō |
 | [Azu](characters/index/maebashi-witches.md#azu) | Maebashi Witches anime | `maebashi-witches:azu@anime` | 新里アズ; Niisato Azu |
 | [Azusa](characters/index/blue-archive.md#azusa) | Blue Archive game | `blue-archive:azusa@game` | — |
@@ -498,6 +499,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Jougasaki Mika](characters/index/the-idolmaster.md#jougasaki-mika) | Cinderella Girls mobile games | `the-idolmaster:jougasaki-mika@cinderella-girls-mobile-games` | — |
 | [Jougasaki Rika](characters/index/the-idolmaster.md#jougasaki-rika) | Cinderella Girls mobile games | `the-idolmaster:jougasaki-rika@cinderella-girls-mobile-games` | — |
 | [João Lebello](characters/index/legend-of-the-galactic-heroes.md#joao-lebello) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:joao-lebello@original-novels` | — |
+| [Jude](characters/index/agents-of-the-four-seasons.md#jude) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:jude@japanese-light-novels` | Jude; ジュード |
 | [Juha Hamilail](characters/index/birdie-wing.md#juha-hamilail) | Birdie Wing television anime | `birdie-wing:juha-hamilail@television-anime` | ユーハ・ハミライル |
 | [Julian Mintz](characters/index/legend-of-the-galactic-heroes.md#julian-mintz) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:julian-mintz@original-novels` | — |
 | [Julius Juukulius](characters/index/re-zero.md#julius-juukulius) | Re:Zero main light novel | `re-zero:julius-juukulius@light-novel` | ユリウス・ユークリウス |
@@ -558,7 +560,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kihara Nōkan](characters/index/a-certain.md#kihara-nokan) | A Certain Dark Side ITEM Japanese light novels | `a-certain:kihara-nokan@item-japanese-light-novels` | Kihara Nokan; きはらのうかん; 木原脳幹 |
 | [Kikuchi Fuka](characters/index/tomozaki.md#kikuchi-fuka) | Bottom-Tier Character Tomozaki light novel | `tomozaki:kikuchi-fuka@light-novel` | — |
 | [Kikuchi Yuma](characters/index/days-with-my-stepsister.md#kikuchi-yuma) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:kikuchi-yuma@original-light-novels` | 菊池優馬; Kikuchi Yuma |
-| [Kimikage Raichō](characters/index/agents-of-the-four-seasons.md#kimikage-raicho) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:kimikage-raicho@japanese-light-novels` | 君影雷鳥; Kimikage Raichō |
+| [Kimikage Raichō](characters/index/agents-of-the-four-seasons.md#kimikage-raicho) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:kimikage-raicho@japanese-light-novels` | 君影雷鳥; Hazakura Raichō; Kimikage Raichō |
 | [King of Bridol](characters/index/konosuba.md#bridol-king) | Original light-novel continuity, bounded character study | `konosuba:bridol-king@original-light-novel` | — |
 | [Kinko](characters/index/shiboyugi.md#kinko) | Japanese light-novel continuity | `shiboyugi:kinko@light-novel` | 金子 |
 | [Kinue Jingūji](characters/index/birdie-wing.md#kinue-jinguji) | Birdie Wing television anime | `birdie-wing:kinue-jinguji@television-anime` | 神宮寺絹江 |
@@ -633,6 +635,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Levi](characters/index/konosuba.md#levi) | Original light-novel continuity, bounded character study | `konosuba:levi@original-light-novel` | Revi; レヴィ |
 | [Levi Ackerman](characters/index/attack-on-titan.md#levi-ackerman) | Attack on Titan manga | `attack-on-titan:levi-ackerman@manga` | — |
 | [Lia](characters/index/konosuba.md#lia) | Fantastic Days novelization, bounded character study | `konosuba:lia@fantastic-days-novelization` | リア |
+| [Liam](characters/index/agents-of-the-four-seasons.md#liam) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:liam@japanese-light-novels` | Liam; Luka Fox; リアム; ルカ・フォックス |
 | [Lihaku](characters/index/the-apothecary-diaries.md#lihaku) | Japanese light novels | `the-apothecary-diaries:lihaku@japanese-light-novels` | Lihaku; 李白; リハク |
 | [Lihua](characters/index/the-apothecary-diaries.md#lihua) | Japanese light novels | `the-apothecary-diaries:lihua@japanese-light-novels` | Lihua; 梨花; リファ |
 | [Liliana Masquerade](characters/index/re-zero.md#liliana-masquerade) | Re:Zero main light novel | `re-zero:liliana-masquerade@light-novel` | — |
@@ -918,6 +921,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Sakurai Hiroto](characters/index/makeine.md#sakurai-hiroto) | Makeine light novel | `makeine:sakurai-hiroto@light-novel` | 桜井 弘人 |
 | [Sakurakoji Kinako](characters/index/love-live-superstar.md#sakurakoji-kinako) | Love Live! Superstar!! television anime | `love-live-superstar:sakurakoji-kinako@television-anime` | 桜小路きな子 |
 | [Samurai Sword](characters/index/chainsaw-man.md#samurai-sword) | Japanese main manga | `chainsaw-man:samurai-sword@japanese-manga` | サムライ; モミアゲマン; 若; サムライソード |
+| [Sanekazura Miyabi](characters/index/agents-of-the-four-seasons.md#sanekazura-miyabi) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:sanekazura-miyabi@japanese-light-novels` | 真葛美夜日; Sanekazura Miyabi |
 | [Santa Claus](characters/index/chainsaw-man.md#santa-claus) | Japanese main manga | `chainsaw-man:santa-claus@japanese-manga` | 師匠; サンタクロース |
 | [Saori](characters/index/blue-archive.md#saori) | Blue Archive game | `blue-archive:saori@game` | — |
 | [Sara](characters/index/mushoku-tensei.md#sara) | Japanese light-novel continuity | `mushoku-tensei:sara@light-novel` | — |
@@ -964,6 +968,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Shinosawa Hiro](characters/index/the-idolmaster.md#shinosawa-hiro) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:shinosawa-hiro@mobile-game-phase-3-core` | 篠澤広 |
 | [Shinso Hitoshi](characters/index/my-hero-academia.md#shinso-hitoshi) | My Hero Academia manga | `my-hero-academia:shinso-hitoshi@manga` | — |
 | [Shiori Miyagi](characters/index/shuukura.md#shiori-miyagi) | Original Japanese light-novel continuity | `shuukura:shiori-miyagi@original-light-novel` | 宮城志緒理; Miyagi Shiori |
+| [Shirahagi Koyoi](characters/index/agents-of-the-four-seasons.md#shirahagi-koyoi) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:shirahagi-koyoi@japanese-light-novels` | 白萩今宵; Shirahagi Koyoi |
 | [Shirai Kuroko](characters/index/a-certain.md#shirai-kuroko) | A Certain Scientific Railgun Japanese manga | `a-certain:shirai-kuroko@railgun-japanese-manga` | 白井黒子; Shirai Kuroko |
 | [Shiraishi Chisa](characters/index/idoly-pride.md#shiraishi-chisa) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:shiraishi-chisa@v2-cross-media` | — |
 | [Shiraishi Saki](characters/index/idoly-pride.md#shiraishi-saki) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:shiraishi-saki@v2-cross-media` | — |
