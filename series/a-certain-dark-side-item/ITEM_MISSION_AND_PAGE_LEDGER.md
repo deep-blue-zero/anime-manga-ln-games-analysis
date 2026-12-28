@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.22"
+version: "2.23"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "dde4e3d9ea94206964f1ee2ecab04f94e0fb1612"
+basis_commit: "5065ab4374de4badd11440cc7d55a9b83088648d"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -633,7 +633,7 @@ Sixty-three qualified subjects after the terminal review. Fifty-nine first portr
 | [Yamagami Erina](characters/ITEM_YAMAGAMI_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | Why does Sarusa take comfort despite Erina's objections? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_YAMAGAMI_MONOGRAPH.md#evidence-and-review) |
 | Aihana Etsu, the sixth Level 5 | [Q03](#q03--person-decisions-at-v03) | What changes after the attempt to save an embassy employee, and which doubts predate it? | QUALIFIED_PENDING |
 | [Megu](characters/ITEM_MEGU_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | How does the address to a potential customer work against an opponent? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_MEGU_MONOGRAPH.md#evidence-and-review) |
-| Suzuran | [Q03](#q03--person-decisions-at-v03) | What becomes of the discipline she enforces when escape is cut off? | QUALIFIED_PENDING |
+| [Suzuran](characters/ITEM_SUZURAN_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | What becomes of the discipline she enforces when escape is cut off? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_SUZURAN_MONOGRAPH.md#evidence-and-review) |
 | [Kagiyama Sasuke](characters/ITEM_KAGIYAMA_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | What limits does the need for a colleague put on a desire for revenge? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_KAGIYAMA_MONOGRAPH.md#evidence-and-review) |
 | [Saetani Meryujīnu](characters/ITEM_SAETANI_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | Which acts of interpretation give her an advantage even against her colleague? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_SAETANI_MONOGRAPH.md#evidence-and-review) |
 | [Shiratori Okibi](characters/ITEM_SHIRATORI_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | What does the appeal at the end establish about earlier complicity? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_SHIRATORI_MONOGRAPH.md#evidence-and-review) |
@@ -643,19 +643,19 @@ Sixty-three qualified subjects after the terminal review. Fifty-nine first portr
 | [Yamada Coyote](characters/ITEM_COYOTE_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | Why mock Kinuhata for staying, then look from fallen companions to the exit? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_COYOTE_MONOGRAPH.md#evidence-and-review) |
 | [Satō Rikaon](characters/ITEM_RIKAON_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | What price of mutual aid is she actually seen to pay? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_RIKAON_MONOGRAPH.md#evidence-and-review) |
 | [Tanaka Jackal](characters/ITEM_JACKAL_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | Where is the preference for individual credit compatible with protecting a colleague? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_JACKAL_MONOGRAPH.md#evidence-and-review) |
-| Kihara Nōkan | [Q03](#q03--person-decisions-at-v03) | What does shared pleasure explain about assistance offered across an uncertain alliance? | QUALIFIED_PENDING |
+| [Kihara Nōkan](characters/ITEM_NOKAN_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | What does shared pleasure explain about assistance offered across an uncertain alliance? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_NOKAN_MONOGRAPH.md#evidence-and-review) |
 | Head of the Mugino house, Shizuri's grandfather | [Q04](#q04--person-decisions-at-v04) | What can the grandfather's account of his authority explain about the people who refuse him? | QUALIFIED_PENDING |
 | Mugino Sakuya | [Q04](#q04--person-decisions-at-v04) | How does Mujinayama's old promise bear on Sakuya's reaction to his smile at Shizuri? | QUALIFIED_PENDING |
-| Sobasaka Michio | [Q04](#q04--person-decisions-at-v04) | What can Sobasaka's admiration for a criminal change about his own pursuit of justice? | QUALIFIED_PENDING |
+| [Sobasaka Michio](characters/ITEM_SOBASAKA_MONOGRAPH.md) | [Q04](#q04--person-decisions-at-v04) | What can Sobasaka's admiration for a criminal change about his own pursuit of justice? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_SOBASAKA_MONOGRAPH.md#evidence-and-review) |
 | Hanagai | [Q04](#q04--person-decisions-at-v04) | Where does instruction end and authority to choose the means begin? | QUALIFIED_PENDING |
 | Kagyū | [Q04](#q04--person-decisions-at-v04) | How does a lesson for the head of the house end in a surprise about his ancestry? | QUALIFIED_PENDING |
-| Bakyaku | [Q04](#q04--person-decisions-at-v04) | How far can gratitude to an opponent coexist with a claim to be serving the house? | QUALIFIED_PENDING |
-| Ōgigumo | [Q04](#q04--person-decisions-at-v04) | What can interrupt his pursuit of a good fight? | QUALIFIED_PENDING |
-| The Shinjuku truck driver | [Q04](#q04--person-decisions-at-v04) | What does he hope someone else can obtain from his employer? | QUALIFIED_PENDING |
-| Taku, the host in the park | [Q04](#q04--person-decisions-at-v04) | Who owes whom after Taku offers shelter? | QUALIFIED_PENDING |
+| [Bakyaku](characters/ITEM_BAKYAKU_MONOGRAPH.md) | [Q04](#q04--person-decisions-at-v04) | How far can gratitude to an opponent coexist with a claim to be serving the house? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_BAKYAKU_MONOGRAPH.md#evidence-and-review) |
+| [Ōgigumo](characters/ITEM_OGIGUMO_MONOGRAPH.md) | [Q04](#q04--person-decisions-at-v04) | What can interrupt his pursuit of a good fight? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_OGIGUMO_MONOGRAPH.md#evidence-and-review) |
+| [The Shinjuku truck driver](characters/ITEM_DRIVER_MONOGRAPH.md) | [Q04](#q04--person-decisions-at-v04) | What does he hope someone else can obtain from his employer? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_DRIVER_MONOGRAPH.md#evidence-and-review) |
+| [Taku, the host in the park](characters/ITEM_TAKU_MONOGRAPH.md) | [Q04](#q04--person-decisions-at-v04) | Who owes whom after Taku offers shelter? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_TAKU_MONOGRAPH.md#evidence-and-review) |
 | Boy known as John Doom | [Q05](#q05--person-decisions-at-v05) | What can surprise someone who sets out to stage a spectacle? | QUALIFIED_PENDING |
-| Manager of Invest Graph | [Q05](#q05--person-decisions-at-v05) | What does the manager protect when his answer becomes a price for his life? | QUALIFIED_PENDING |
-| Queen of the Army Ants | [Q05](#q05--person-decisions-at-v05) | What possession warrants closer attention than the promise of replacements? | QUALIFIED_PENDING |
+| [Manager of Invest Graph](characters/ITEM_MANAGER_MONOGRAPH.md) | [Q05](#q05--person-decisions-at-v05) | What does the manager protect when his answer becomes a price for his life? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_MANAGER_MONOGRAPH.md#evidence-and-review) |
+| [Queen of the Army Ants](characters/ITEM_QUEEN_MONOGRAPH.md) | [Q05](#q05--person-decisions-at-v05) | What possession warrants closer attention than the promise of replacements? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_QUEEN_MONOGRAPH.md#evidence-and-review) |
 | Uikawa Kyūsaku, DIY Garage | [Q05](#q05--person-decisions-at-v05) | How does a request for criticism divide responsibility for an invention? | QUALIFIED_PENDING |
 | A, temporarily Suzunaka | [Q05](#q05--person-decisions-at-v05) | How does A justify her claim on Takitsubo, whom she calls D? | QUALIFIED_PENDING |
 | B, temporary aliases including the discarded Yamakawa | [Q05](#q05--person-decisions-at-v05) | How does the invitation to distrust one’s senses work when she too is surprised? | QUALIFIED_PENDING |
@@ -861,3 +861,21 @@ Read the objections about the price of service beside the studies of actual rela
   An offer of employment gives the two reporters at the pavilion an opening to mislead the people investigating their crime. The talk at the store helps Saetani slow down and gives the reader reason to doubt a proposed identification. The detective’s file and the customer’s complaint agree on what Freeze was meant to do. Whose wishes could warrant a departure from those terms? The reader hears the recording of a father’s refusal after the burial of the knife. That order leaves open when the reporters first heard it. Megu’s own account of her supplier leaves a similar problem of discretion unsolved (V03/04.443–447, V03/05.22–30, V03/05.72–88, V03/05.219–246, V03/05.455–470, V03/05.554–566, V03/05.613–658, V03/06.1225–1230, V03/08.63–66).
 
 **Reconstruction.** Examine Shiratori, Yamagami and Hanatsuyu again for contrasting situations. Review separately what could be tested for Rōzeki without attributing human speech or purposes, and for Megu across the appeal to an audience, the café encounter and the ambush. Defer generalization from one interview and its consequences, one studio visit or the reporters’ single morning of danger. A further encounter with the same speaker in a different position, new evidence of a choice to withhold aid or a change in attribution could alter those decisions.
+
+## What can be asked of a guest
+
+**2026-12-28.** Nine first monographs through V07. Three authors and three separate critics undertook the groups indicated below, each beginning with questions from the Japanese. The critics returned to the revisions. The principal checked the disputed passages and made further local clarifications about the proposed threat to the termite control firm, the phone, the timing of the inquiry into the gold, a repeated ending and the part of a device that Frenda recognizes. Separate readers used one portrait apiece. A further reader tested the driver after a correction distinguishing his spoken replies in the novel from a sample of his writing. The principal accepts all nine provisionally under the [review conditions](#portrait-decisions-at-v07). The individual records include the new cases and the limits on each answer.
+
+- **Suzuran · Kihara Nōkan · Bakyaku**
+
+  Suzuran can speak about four people in front of them as if their choice has already been made. The invitation to agree goes to Saki and Yuami. Nōkan makes the offer of a service sound like a plea. Hanano declines the precaution at the hatch and accepts a light inside the aircraft. Bakyaku goes to the trouble of telling a girl he means to fight what a service she has done the house. An acknowledgment can leave the other party very little room to answer. Kinuhata does answer. Her later intervention gives Bakyaku another service to reckon with, this time without a recorded reply (V03/04.423–447, V03/10.22–29, V03/10.48–55, V03/10.64–66, V04/06.820–836, V04/08.374–408).
+
+- **Taku, the host in the park · The Shinjuku truck driver · Queen of the Army Ants**
+
+  Taku’s companion invokes the debt Taku owes the guest who saved him. Frenda risks becoming indebted simply by accepting a kindness. As C04.E1 observes, sharing earphones gives the host little chance to test his guess about the music she likes. Earlier, the killing at the truck cost her what she takes to be her privilege as a victim, the chance to forgive. The head of the Mugino house elicits an admission about the killing and affirms the value of the driver’s life. According to the driver he was offered a chance of a hearing at work. He wanted time with the whole family together. The queen of the Ants has her own idea of how to convert an offer into an obligation. She proposes to collect from her two uninvited guests for a service they exact by force. Whether anything will ever be collected remains open (V04/03.394–405, V04/03.435–473, V04/05.119–132, V04/05.218–251, V04/08.891–935, V05/04.258–275, V05/04.303–336, V05/05.582–589).
+
+- **Manager of Invest Graph · Ōgigumo · Sobasaka Michio**
+
+  The manager receives armed intruders as customers. He defends fairness on the ground that his firm cannot afford to lose the confidence of so many clients. The Mugino house values the opportunity to hear from people of every trade and class. Its executive in the spinning business uses confinement to compel people to work. The delight Ōgigumo takes in a chance to face someone who can fight back sits uneasily beside that arrangement. Sobasaka can recognize an appeal to public duty in a criminal who needs his help, and still be slow to value the protests of his own junior. That junior is the person whose safety he invokes in explaining why he broke off pursuit. Leave the missing interval at the car open (V05/03.327–339, V05/03.385–399, V04/06.212–217, V04/06.773–789, V04/08.119–126, V04/06.647–662, V04/08.178–209, V04/08.802–834, V04/08.950–965).
+
+**Reconstruction.** Examine the detective across changing audiences and the two young butlers separately and together. Assess whether Suzuran’s evidence outside the café can support more than a single contrast. The walk on the runway, the brief stay in the park, the interrogation by the truck and the two confrontations with armed visitors offer particularly good tests of how to limit inference from an encounter. A second encounter with a different distribution of leverage or a reliably attributed return in another register could change those limits.
