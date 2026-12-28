@@ -42,7 +42,7 @@ supporting_specialists:
 - 19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md
 created: 2026-12-28
 last_updated: 2026-12-28
-revision: PORTRAITS-2026-12-28K
+revision: READBACK-2026-12-28N4
 ---
 
 # The Boss takes a call
@@ -69,9 +69,9 @@ Lin raises a finger. He starts to remind his employer who asked for the submissi
 
 ## His turn at the microphone
 
-The firm has lost its business with Treeman. On the programme hosted by Qishi a ruined contractor can confront the apparent beneficiary of years of work. He claims that his team made the public image advertisement by advertisement, that repeated revisions cost the company money and that promised extra payment never came. His language moves from the account to the charge of exploiting cheap labor. Juān jiě contests the balance at termination. There is a real business relationship behind these incompatible versions. Nobody supplies a set of books (E01 §4.7, cues 261–268, R26 W895–934).
+On television Qishi gives the firm credit for making Nice look like a hero. He can make his case sound devastating. He blames the man before him for driving the Boss into bankruptcy and an employee to his death. The Boss himself has a question. When is he going to get paid? Juān jiě wants to know how there can be a balance after termination. Revisions cost the firm money, he says, and the client never paid the extra amount promised. Even if no installment remained due, there could still be an argument about who should pay for the changes. Nobody produces the books (E01 [LL12](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll12--the-bill-and-the-appointment) W895–940, correcting §4.7 and E01-E012).
 
-Even a fully meritorious claim would leave the distribution of sympathy in that speech remarkable. He can see all the way down the chain to the labor on which another man's image depends. He can say what that dependency ought to be worth to his firm. He has already shown what he will let the actual maker of an advertisement say in his own defense. Lin recognizes the accuser. It is unsafe to assume the recognition goes both ways.
+It takes a second hearing to appreciate what happens to the argument. Qishi gets as far as cheap labor, fame and profit when the Boss knocks him aside. What would such a speech sound like from this employer? He has already shown how long he will let the maker of an advertisement speak in his own defense. In the studio the worker whom Qishi has declared dead recognizes his old employer. It is unsafe to assume the recognition goes both ways.
 
 As he takes up overtime, wage cuts and dismissals, the relation between the power to give an order and the power he gets out of giving it becomes brutally direct. His cry of dismissal deepens. Letters fly. Xiao Yueqing, the heroine Moon, connects the threats to the gathering of Fear. The weapon draws on the very dependency that made a quiet command to get out so effective in the office. An actual amplifier is reported afterward. OBTV reports suspected association with Spotlight and previous use of such equipment in its attacks (E01 §4.8, cues 289–308, LL3 W1041–1090, 1243–1254).
 

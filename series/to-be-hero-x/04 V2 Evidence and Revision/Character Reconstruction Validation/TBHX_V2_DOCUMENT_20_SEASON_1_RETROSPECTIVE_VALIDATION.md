@@ -20,7 +20,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-12-28
 last_updated: 2026-12-28
-revision: MODEL-2026-12-28N
+revision: READBACK-2026-12-28N4
 ---
 
 # Where the fit breaks
@@ -1668,7 +1668,7 @@ One **retrospective** application of [§12](../../00%20V2%20Frameworks/TBHX_V2_C
 
 [P27-R2](../../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p27-r2) · Leaving · displacement, private exchange with successor · [A1 B1 B5 C1 C2 C3](../TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p27-firm-man)
 
-**SUPPORTED** · First the older man offers his own case. If Lin stopped after his complaint there would be room for an answer about the choice of a profession. The denial draws an answer that can allow even a change of identity. The man’s apparent confidence that his successor chose the floor is a check on how much he understands.
+**SUPPORTED** · First the older man offers his own case. If Lin stopped after his complaint there would be room for an answer about the choice of a profession. Between Lin’s two starts Firm Man takes his leave. If the meal appointment is enough to make the reply brief, it would be enough to let him walk away. The completed denial draws an answer that can allow even a change of identity. The man’s apparent confidence that his successor chose the floor is a check on how much he understands.
 
 **Decoy and voice.** Demanding proof of fraud fails. An invitation to keep a self fits. Even the close alternative with the inserted pronoun would misquote this exchange.
 
@@ -1746,7 +1746,7 @@ One **retrospective** application of [§12](../../00%20V2%20Frameworks/TBHX_V2_C
 
 **PARTLY_SUPPORTED** · Remove the prospect of future orders and give him the microphone. The earlier accommodations give way to accusation. The first dismissal resists attributing all his conduct to the equipment. It supplies no evidence of the device at work in the office.
 
-**Decoy and voice.** A disinterested appeal to pay workers more fails. A claim on behalf of the firm fits. Technical vocabulary for the device alone would lose the employment terms by which the threat comes home.
+**Decoy and voice.** The cheap labor charge would give the Boss the host’s argument. The Boss's repeated question and claim on behalf of the firm survive that test. Technical vocabulary for the device alone would lose the employment terms by which the threat comes home.
 
 | Voice test | Retained move or boundary | Fit |
 | --- | --- | --- |
