@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 12
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E17-E18 with E19-E20 retrospective resolution and E19-E20 motion evidence, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30. Current Mandarin WEB amendments in E24 Z1–125.
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E17-E18 with E19-E20 retrospective resolution and E19-E20 motion evidence, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30. Current Mandarin WEB amendments in E17–18 J21 and E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH09
@@ -81,12 +81,14 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: PORTRAITS-2026-12-28M
 ---
 
 # Little Johnny and Big Johnny: Family, Monsterhood, and Recognition
 
-> **Current reading · AV-2026-12-28I.** Use [E24 Z82–85, Z98, Z105 and Z113–116](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with J7–12 on two falls, two bodies, the meeting in the air and the new place on the platform.
+> **Current reading · PORTRAITS-2026-12-28M.** For the argument over who belongs in the family, see the boy’s choice below and [J21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#j21--who-was-fooled). Compare [A-Sheng](TBHX_V2_A_SHENG_CHARACTER_MONOGRAPH.md), [Vortex](TBHX_V2_VORTEX_CHARACTER_MONOGRAPH.md) and [Xiao Qiang’s mother](TBHX_V2_XIAO_QIANGS_MOTHER_CHARACTER_MONOGRAPH.md). Retain the E24 comparison.
+
+> **Earlier revision · AV-2026-12-28I.** Use [E24 Z82–85, Z98, Z105 and Z113–116](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with J7–12 on two falls, two bodies, the meeting in the air and the new place on the platform.
 
 ## 0. Authority, scope, and reading rule
 
@@ -169,13 +171,9 @@ Little Johnny's first family logic is deliberately childish.
 
 His mother has told him a story about babies choosing their parents and coming down from the sky. A-Sheng then brings home an extraterrestrial infant from a crashed craft. Xiao Qiang connects the two and declares the infant his son.
 
-First Little Johnny’s mother thanks **him** for choosing his parents. A puzzle for a boy who is having trouble following the story. Later his own hand comes back after a recoil from the teeth. He announces who the creature is before explaining why. The descent he can account for. The choice he has to take on trust. By the time he gets round to `叫大强吧` (“Let’s call him Da Qiang”) he has turned an uncertain physical resemblance into a good reason for their names to sound alike, Xiao Qiang and Da Qiang (Little Johnny and Big Johnny) (E17 W234.708, W418–481, J1–3).
+First Little Johnny’s mother thanks **him** for coming and being her child. A puzzle for a boy who is having trouble following the story. Later his own hand comes back after a recoil from the teeth. He announces who the creature is before explaining why. The descent he can account for. The choice he has to take on trust. By the time he gets round to `叫大强吧` (“Let’s call him Da Qiang”) he has turned an uncertain physical resemblance into a good reason for their names to sound alike, Xiao Qiang and Da Qiang (Little Johnny and Big Johnny) (E17 W234.708, W418–481, J1–3).
 
-If the analysis asks whether this is a scientifically sophisticated inference, the answer is obviously no.
-
-That is not the point.
-
-The series tests the statement behaviorally.
+A-Sheng will quarrel with his wife’s arithmetic before his son takes the story literally. When she wishes the two of them happiness he answers `是我们`, pressing her to count herself in. Later he can tell his son how often he made his mother angry and admit in almost the same breath that her smile fooled him too. He has no such difficulty when the boy adds a member to the household. At dinner he can take Xiao Qiang to task for setting his child a poor example. The food disappears too fast. The line gives him an answer to what might have seemed the hard part of the story. The boy gets to be a father. Now he has to try to be a good one (E17 W327–329, W722–750, W926–932, [J21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#j21--who-was-fooled)).
 
 Little Johnny:
 
