@@ -4,7 +4,7 @@ artifact_type: evidence_audit
 generation: V2
 status: canonical
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: PORTRAITS-2026-12-28K
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -475,7 +475,7 @@ No voiced decision. The grip is still there (W475). Smile closes his own hand. `
 
 **Three indices to the recipient.** Liang, `原来在算计我呢` (“so it was me you were scheming against”, W541.375). DB SDH 126 adds duration. Smile, `这是什么` (“what's this?”, W544.125). Liang turns a hand to his side. Nice still has the device as Liang staggers. Over the fall, `奈斯 / 你给他注射了什么` (“Nice / what did you inject him with?”, W559.375, W561). Restore the name at Chinese 073. Likely Smile by register, address and the preceding question. The faces are distant. JA90 names Smile but asks what Nice did. DB SDH 131–132 at B513.299–516.220 asks what's wrong and what's in the vial. At W563.583 the device is already airborne. A hard clack (W563.760 −12, −15), rattle and roll. The points still project. How it left the hand is elided.
 
-**Accept the injection.** The order, object, action, reaction and third-person question converge. S28 identifies the substance with high confidence. F identified the recipient without the order (`f221` R1–10, J1, also `f222` R1, R4–5 for the substance). **Revise compliance.** Nice uses Shang's instrument and spares Smile the direct attack Liang wanted. He moves while Smile holds Liang in a fight neither has won. The memory and the risk to Smile give protection considerable weight as a motive. Even an opportunist could exploit the two occupied hands. Nice supplies no verbal explanation. The immediate good of sparing Smile and the terrible consequence of putting Fear into Liang both matter.
+**Accept the injection.** The order, object, action, reaction and third-person question converge. S28 identifies the substance with high confidence. F identified the recipient without the order (`f221` R1–10, J1, also `f222` R1, R4–5 for the substance). **Revise compliance.** Nice uses Shang's instrument and spares Smile the direct attack Liang wanted. He moves before either has won. Liang has both hands occupied holding Smile’s gloves (W512–524, W529.875–536.250, W552.583). The memory and the risk to Smile give protection considerable weight as a motive. Even an opportunist could exploit the two occupied hands. Nice supplies no verbal explanation. The immediate good of sparing Smile and the terrible consequence of putting Fear into Liang both matter.
 
 ### S28 · Return is a verb before it's a rule
 

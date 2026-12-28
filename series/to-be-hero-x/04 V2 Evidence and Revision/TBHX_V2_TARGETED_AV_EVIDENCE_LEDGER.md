@@ -17,7 +17,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-16
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: PORTRAITS-2026-12-28K
 ---
 
 # To Be Hero X V2 — Targeted Audiovisual Evidence Ledger
@@ -391,6 +391,8 @@ The [integration checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAI
 
 **AV-2026-12-28H · `TBHX-AV-E21-001`.** [S1–53](Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) and [the receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E21-E22_DIRECT_AV_CHECKPOINT.md). Eight tests T094–101, twelve channel decisions and four debt dispositions D01–04 in S53. S1 replaces the retirement projection and runtime. Use the measured segments in each file. W is absolute WEB time in seconds.
 
+**PORTRAITS-2026-12-28K · S27 wording.** The timed table locates Liang’s pale hands on Smile’s brown gloves. Read the grapple that way when Nice commits to the injection (E22 W512–553). Neither has won. The table and observations stand. See [the portrait review](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_FROM_THE_FIRST_TWO_ARCS_CHECKPOINT.md) and T095–098 in Part I §12.
+
 - **E21.** Two increases between blows, likely Trust. Yan proposes cultivating a god, Liang asks about becoming Zero. Separate Shang De's execution report, the Commission speech and the news Smile brings to supper. Two lockets. Smile checks for witnesses. The helmet blow precedes the insinuation of death. Smile can block and counter before recovering the grin. A glimpse before Liang calls Nice by name (S2–20).
 - **E22.** Smile is the speaker in the lesson. Nice uses a weapon he already holds, before there is a winner. The discharge reaches both Nice and Smile. Revise the earlier redirection claim. The cut hides the hit on Smile. The taunt comes about 28 seconds after the start of the return. Liang's eyes light up before the cheers. After the replay of the woman's insult Liang uses its noun in his own command before he kills Smile. Nice hits Liang. Keep retaliation and possible pre-emption in view (S21–41).
 - **X.** Strong acoustic matches at Nice's disappearance, four times in the fall and as Liang approaches. A held drawing before the grip. An interval afloat before Liang returns, still drawn. A spectator calls X a god. The Mandarin track gives grief where English DB SDH adds an apology. The case in X's hand stays closed. Yan Mo likely claims to have caught X. What he knows and how remain open. Use S42–52 for the limits, including credits and the earlier music at the tree.
@@ -402,6 +404,8 @@ The [integration checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAI
 - **E24.** A worker leaves on time, is followed and takes the questioner with him. Separate the disclosure threat, the elimination of risk and explicit orders to kill. Compare the story of Zero in the square with X's argument. Stop on the plane with Vortex and hear Division and Vortex in E08, on the touch in Liu's home, the light in the staff and two children looking in different directions. Use Z106–108 with SUB-08 and Z116 to distinguish the ten from any final order. Credit, placement and acoustic tests at U11, U36c, Z16, Z55, Z123–124. No promotion of the coda to current chronology.
 
 **Scope.** The working review now records dispositions for all 171 questions about claims and channels. An open extension is a restriction on use, including gaps in hearing, attribution, contact, disclosure, count or causation. This is a route to comparative work in 18 and 19. Only those syntheses can make the comparative decisions.
+
+**FORM-2026-12-28J.** See [18](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/18_VISUAL_FORM_ANIMATION_MODES_COLOR_EDITING_SCREENS_AND_SPECTACLE.md) and [19](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md) for the comparisons. In `TBHX-AV-E17-001`, the check on J6 (T082) corrects the winner in the older E17 account. A-Sheng points to Vortex's victory at W1002. Keep the rival unnamed there, Division in J12. See Part I §12 in the claim register, PE-E17-04 and C-V1-116 as corrected. The return stays inside the earlier listening interval.
 
 ## TBHX-AV-E09-001 — E09 nighttime coin donor and the E24 retrospective coin montage (2026-10-25)
 
