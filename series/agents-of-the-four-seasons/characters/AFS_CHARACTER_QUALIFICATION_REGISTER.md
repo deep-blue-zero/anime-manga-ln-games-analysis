@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Character qualification register"
 artifact_id: AFS_CHARACTER_QUALIFICATION_REGISTER
 artifact_type: character_qualification_audit
 series: agents-of-the-four-seasons
-version: "1.2"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 This register assesses every person listed under [People](../AFS_BONDS_AND_DISCLOSURE_LEDGER.md#people) in the bonds ledger, and the few persons without an entry of their own about whom the books give anything that could be weighed. The assessment was made from the Japanese text by an assessor who had taken no part in the reading, and was then [reviewed](#review). It names scenes from all eight books. A locator gives book, spine member and paragraph, as the [source register](../AFS_SOURCE_REGISTER.md) explains.
 
-**Counts.** 67 entries: COMPLETE_AT_BOUNDARY 44, DEFERRED_EVIDENCE 23; MODEL 26, MODEL_BOUNDED 7, NO_MODEL 34. The counts are counts of entries and not of heads. Some entries take together persons who appear only as a pair or a family, and the False Rindō is assessed with Raichō, because he is Raichō in disguise.
+**Counts.** 67 entries: COMPLETE_AT_BOUNDARY 44, DEFERRED_EVIDENCE 23; MODEL 20, MODEL_BOUNDED 6, NO_MODEL 41. The counts are counts of entries and not of heads. Some entries take together persons who appear only as a pair or a family, and the False Rindō is assessed with Raichō, because he is Raichō in disguise.
 
 ## The measure
 
@@ -35,9 +35,9 @@ The standard is [section 5.5.1 of the initiation policy](../../../governance/sou
 
 Rank, fame, length of appearance and praise by others were not counted. `QUALIFIED_PENDING` says that a portrait is warranted and that its document has still to be written and accepted; an accepted portrait changes the entry to `COMPLETE_AT_BOUNDARY`. `DEFERRED_EVIDENCE` is not a judgment on the quality of the figure; it says that a portrait would have to supply what the books do not give.
 
-For a model the text must bear at least four rules on two or more independent occasions each, and an ordinary situation and one of pressure must both be attested. An occasion is a scene with its own time or its own listener; two moments of one conversation count once. For every `MODEL`, four rules keep two occasions each when the held-out scenes named in the entry are set aside. Where a further rule has only one other occasion, the held-out scene is its test. In 25 of the 33 entries with a model a passage of the held-out scene is also cited under a rule, because the assessor found the rules with the whole text in view. Such a locator is marked †. It shows where the rule was noticed, and it may not be used when the model is built. `MODEL_BOUNDED` means that the four rules are there but that one kind of situation or one side of life is missing. Such a model says nothing about what is missing. A test scene can be named, but it may take one of the four rules down to a single occasion. `NO_MODEL` among qualified persons means that a portrait is possible and that rules would claim more regularity than has been shown.
+For a model the text must bear at least four rules on two or more distinct occasions each. An occasion is a scene from its beginning to its end; two moments of one uninterrupted scene count once, and so does a moment that is told twice. `MODEL` and `MODEL_BOUNDED` stand here only for published models that kept four such rules after the audit. `MODEL_BOUNDED` means that one kind of situation or one side of life is missing, or that all the evidence comes from one plan or one journey; such a model says nothing about what is missing. `NO_MODEL` among qualified persons means that a portrait is possible and that rules would claim more regularity than has been shown. The first two versions of this register proposed rules and test scenes for 33 persons. The proposals had been made with the whole text in view, and for most persons a passage of the proposed test scene had also served to find a rule. They have been replaced by the rules of the models, which were written by authors who had seen neither this register nor the reserved scenes, and by the scenes named in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
-The state names the last book in which the person acts, or in which the past scenes that show the person are told. All outcomes hold for the eight books and are open to revision by a later one.
+The state names the last book in which the person acts, or in which the past scenes that show the person are told. It is the state of the portrait. A model is bound to the state at its own head, which is the same except for three persons: the models of Sanekazura and Shirahagi end with `AUT2` and that of Eisen with `DAWN`, because their later scenes were reserved for the test. Those models must not be used for `TWILIGHT`. All outcomes hold for the eight books and are open to revision by a later one.
 
 ## Table
 
@@ -63,17 +63,17 @@ The state names the last book in which the person acts, or in which the past sce
 | 18 | Amane Ichizu | COMPLETE_AT_BOUNDARY | MODEL_BOUNDED | Ichizu@TWILIGHT | The devoted bride is a performance, and the plan behind it is her own and carefully thought out |
 | 19 | Misuzu Henderson | COMPLETE_AT_BOUNDARY | MODEL_BOUNDED | Misuzu@SPR2 | Interior view, several listeners, and doubts that contradict the simple picture of a cruel leader; no day outside the raids |
 | 20 | Kayō Zansetsu | COMPLETE_AT_BOUNDARY | MODEL | Zansetsu@SUM2 | First-person account, double part before four kinds of listeners, and a break in the pose when his sister is attacked |
-| 21 | Matsukaze Seiran | COMPLETE_AT_BOUNDARY | MODEL | Seiran@SUM2 | History, office, telephone with an equal, and a tender call to his wife in one figure |
-| 22 | Fugeki Sōshi | COMPLETE_AT_BOUNDARY | MODEL | Sōshi@DAWN | The polite refusal of the morning and its explanation in the evening correct each other |
-| 23 | Sanekazura Miyabi | COMPLETE_AT_BOUNDARY | MODEL | Sanekazura@TWILIGHT | The scolding caretaker had come to dislike caring for people, and does it gladly for this one child |
-| 24 | Shirahagi Koyoi | COMPLETE_AT_BOUNDARY | MODEL | Shirahagi@TWILIGHT | The gentle, literal young man wants to kill when the defenseless are attacked |
-| 25 | Azami Kikka | COMPLETE_AT_BOUNDARY | MODEL | Kikka@AUT2 | He calls Autumn a frightening god and later joins her guard |
+| 21 | Matsukaze Seiran | COMPLETE_AT_BOUNDARY | NO_MODEL | Seiran@SUM2 | History, office, telephone with an equal, and a tender call to his wife in one figure |
+| 22 | Fugeki Sōshi | COMPLETE_AT_BOUNDARY | NO_MODEL | Sōshi@DAWN | The polite refusal of the morning and its explanation in the evening correct each other |
+| 23 | Sanekazura Miyabi | COMPLETE_AT_BOUNDARY | MODEL | Sanekazura@TWILIGHT; model Sanekazura@AUT2 | The scolding caretaker had come to dislike caring for people, and does it gladly for this one child |
+| 24 | Shirahagi Koyoi | COMPLETE_AT_BOUNDARY | MODEL | Shirahagi@TWILIGHT; model Shirahagi@AUT2 | The gentle, literal young man wants to kill when the defenseless are attacked |
+| 25 | Azami Kikka | COMPLETE_AT_BOUNDARY | NO_MODEL | Kikka@AUT2 | He calls Autumn a frightening god and later joins her guard |
 | 26 | Kodachi Taiga | COMPLETE_AT_BOUNDARY | MODEL_BOUNDED | Taiga@TWILIGHT | He speaks roughly of the person for whom he does everything, and he does not want to die |
 | 27 | Amane Teruyuki | COMPLETE_AT_BOUNDARY | NO_MODEL | Teruyuki@TWILIGHT | A submissive man who sees his daughter as a mission, shouts at a god, and attacks what he takes for a man-eating wolf with bare hands |
-| 28 | Nagayama Kojirō | COMPLETE_AT_BOUNDARY | MODEL_BOUNDED | Kojirō@TWILIGHT | The boastful friend feels indispensable and is the source of the leak |
-| 29 | Fugeki Shuri | COMPLETE_AT_BOUNDARY | MODEL | Shuri@TWILIGHT | Five occasions from lunch boxes to the door of the sickroom, with a surprise that the earlier scenes prepare |
-| 30 | Fugeki Eisen | COMPLETE_AT_BOUNDARY | MODEL | Eisen@TWILIGHT | The same man will not say that the rite may be left and, in the same conference, sends his daughter away and offers to lie for her |
-| 31 | Aboshi Tsubame | COMPLETE_AT_BOUNDARY | MODEL | Tsubame@SUM2 | The bright helper of Spring delays the travelers for his employer and asks whether he may hurt a prisoner |
+| 28 | Nagayama Kojirō | COMPLETE_AT_BOUNDARY | NO_MODEL | Kojirō@TWILIGHT | The boastful friend feels indispensable and is the source of the leak |
+| 29 | Fugeki Shuri | COMPLETE_AT_BOUNDARY | NO_MODEL | Shuri@TWILIGHT | Five occasions from lunch boxes to the door of the sickroom, with a surprise that the earlier scenes prepare |
+| 30 | Fugeki Eisen | COMPLETE_AT_BOUNDARY | MODEL_BOUNDED | Eisen@TWILIGHT; model Eisen@DAWN | The same man will not say that the rite may be left and, in the same conference, sends his daughter away and offers to lie for her |
+| 31 | Aboshi Tsubame | COMPLETE_AT_BOUNDARY | MODEL_BOUNDED | Tsubame@SUM2 | The bright helper of Spring reports to his employer that the delay of the travelers has failed, and asks whether he may hurt a prisoner |
 | 32 | Fugeki Tōko | COMPLETE_AT_BOUNDARY | NO_MODEL | Tōko@SUM2 before the fall | Two listeners hear two different women, and both are remembered by one of them |
 | 33 | Yukiyanagi Kōbai | COMPLETE_AT_BOUNDARY | NO_MODEL | Kōbai@SPR2, dead since Hinagiku's early childhood | A passage in her own voice and a farewell to her child show a person who learned feeling by imitation |
 | 34 | Mikami | COMPLETE_AT_BOUNDARY | MODEL_BOUNDED | Mikami@SPR2 | His own view of Misuzu's life, objections that he hides behind reasons of cost, and guilt without consequence |
@@ -84,10 +84,10 @@ The state names the last book in which the person acts, or in which the past sce
 | 39 | Nazuna | COMPLETE_AT_BOUNDARY | NO_MODEL | Nazuna@SPR1 | One long sequence shows her distrust, a grief that she defends as a practical duty, and the change of both |
 | 40 | Unami | DEFERRED_EVIDENCE | NO_MODEL | Unami@SUM2 | One telephone order and one fight |
 | 41 | Fugeki Reiko | DEFERRED_EVIDENCE | NO_MODEL | Reiko@DAWN | One conversation at the back door, preceded by a look |
-| 42 | Evan Bell | COMPLETE_AT_BOUNDARY | MODEL_BOUNDED | Evan Bell@AUT2 | He keeps the promises by which he binds children, and wants his own son erased |
+| 42 | Evan Bell | COMPLETE_AT_BOUNDARY | NO_MODEL | Evan Bell@AUT2 | He keeps the promises by which he binds children, and wants his own son erased |
 | 43 | Yijun | COMPLETE_AT_BOUNDARY | NO_MODEL | Yijun@AUT2 | The composed senior who had looked away decides, teaches, and then attacks a man with insects and trembles |
 | 44 | Haoran | COMPLETE_AT_BOUNDARY | NO_MODEL | Haoran@AUT2 | Contemptuous of the powerful, he obeys them for Yijun's sake and says so |
-| 45 | Chloe | COMPLETE_AT_BOUNDARY | MODEL_BOUNDED | Chloe@AUT2 | The boastful child contradicts Evan, yields when he names her friend and her duty, and then takes the blame alone |
+| 45 | Chloe | COMPLETE_AT_BOUNDARY | NO_MODEL | Chloe@AUT2 | The boastful child contradicts Evan, yields when he names her friend and her duty, and then takes the blame alone |
 | 46 | Louise | COMPLETE_AT_BOUNDARY | NO_MODEL | Louise@AUT2 | She foresees the outcome, calculates, and has no words when it matters |
 | 47 | Leo | COMPLETE_AT_BOUNDARY | NO_MODEL | Leo@AUT2 | He shot Rindō, complains of it at once, and dies shielding the child whom he helped to abduct |
 | 48 | Noah | DEFERRED_EVIDENCE | NO_MODEL | Noah, known until his death, told in AUT2 | A vivid figure, but every trait comes through Jude's grief |
@@ -117,48 +117,48 @@ A path stands here only when the document exists. Self-containment and fidelity 
 
 | No. | Person | Monograph | Self-containment | Fidelity | Model | Validation |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Kayō Hinagiku | [AFS_HINAGIKU_MONOGRAPH.md](AFS_HINAGIKU_MONOGRAPH.md) | PASS | PASS | — | — |
-| 2 | Himedaka Sakura | [AFS_SAKURA_MONOGRAPH.md](AFS_SAKURA_MONOGRAPH.md) | PASS | PASS | — | — |
-| 3 | Kantsubaki Rōsei | [AFS_ROSEI_MONOGRAPH.md](AFS_ROSEI_MONOGRAPH.md) | PASS | PASS | — | — |
-| 4 | Kangetsu Itechō | [AFS_ITECHO_MONOGRAPH.md](AFS_ITECHO_MONOGRAPH.md) | PASS | PASS | — | — |
-| 5 | Hazakura Ruri | [AFS_RURI_MONOGRAPH.md](AFS_RURI_MONOGRAPH.md) | PASS | PASS | — | — |
-| 6 | Hazakura Ayame | [AFS_AYAME_MONOGRAPH.md](AFS_AYAME_MONOGRAPH.md) | PASS | PASS | — | — |
-| 7 | Rōō Renri | [AFS_RENRI_MONOGRAPH.md](AFS_RENRI_MONOGRAPH.md) | PASS | PASS | — | — |
-| 8 | Hazakura Raichō, formerly Kimikage, also as the False Rindō | [AFS_RAICHO_MONOGRAPH.md](AFS_RAICHO_MONOGRAPH.md) | PASS | PASS | — | — |
-| 9 | Iwaizuki Nadeshiko | [AFS_NADESHIKO_MONOGRAPH.md](AFS_NADESHIKO_MONOGRAPH.md) | PASS | PASS | — | — |
-| 10 | Azami Rindō | [AFS_RINDO_MONOGRAPH.md](AFS_RINDO_MONOGRAPH.md) | PASS | PASS | — | — |
-| 11 | Fugeki Kaguya | [AFS_KAGUYA_MONOGRAPH.md](AFS_KAGUYA_MONOGRAPH.md) | PASS | PASS | — | — |
-| 12 | Aragami Tsukihi | [AFS_TSUKIHI_MONOGRAPH.md](AFS_TSUKIHI_MONOGRAPH.md) | PASS | PASS | — | — |
-| 13 | Fugeki Eken | [AFS_EKEN_MONOGRAPH.md](AFS_EKEN_MONOGRAPH.md) | PASS | PASS | — | — |
-| 14 | Fugeki Kaya | [AFS_KAYA_MONOGRAPH.md](AFS_KAYA_MONOGRAPH.md) | PASS | PASS | — | — |
-| 15 | Fugeki Yuzuru | [AFS_YUZURU_MONOGRAPH.md](AFS_YUZURU_MONOGRAPH.md) | PASS | PASS | — | — |
-| 16 | Liam | [AFS_LIAM_MONOGRAPH.md](AFS_LIAM_MONOGRAPH.md) | PASS | PASS | — | — |
-| 17 | Jude | [AFS_JUDE_MONOGRAPH.md](AFS_JUDE_MONOGRAPH.md) | PASS | PASS | — | — |
-| 18 | Amane Ichizu | [AFS_ICHIZU_MONOGRAPH.md](AFS_ICHIZU_MONOGRAPH.md) | PASS | PASS | — | — |
-| 19 | Misuzu Henderson | [AFS_MISUZU_MONOGRAPH.md](AFS_MISUZU_MONOGRAPH.md) | PASS | PASS | — | — |
-| 20 | Kayō Zansetsu | [AFS_ZANSETSU_MONOGRAPH.md](AFS_ZANSETSU_MONOGRAPH.md) | PASS | PASS | — | — |
-| 21 | Matsukaze Seiran | [AFS_SEIRAN_MONOGRAPH.md](AFS_SEIRAN_MONOGRAPH.md) | PASS | PASS | — | — |
-| 22 | Fugeki Sōshi | [AFS_SOSHI_MONOGRAPH.md](AFS_SOSHI_MONOGRAPH.md) | PASS | PASS | — | — |
-| 23 | Sanekazura Miyabi | [AFS_SANEKAZURA_MONOGRAPH.md](AFS_SANEKAZURA_MONOGRAPH.md) | PASS | PASS | — | — |
-| 24 | Shirahagi Koyoi | [AFS_SHIRAHAGI_MONOGRAPH.md](AFS_SHIRAHAGI_MONOGRAPH.md) | PASS | PASS | — | — |
-| 25 | Azami Kikka | [AFS_KIKKA_MONOGRAPH.md](AFS_KIKKA_MONOGRAPH.md) | PASS | PASS | — | — |
-| 26 | Kodachi Taiga | [AFS_TAIGA_MONOGRAPH.md](AFS_TAIGA_MONOGRAPH.md) | PASS | PASS | — | — |
+| 1 | Kayō Hinagiku | [AFS_HINAGIKU_MONOGRAPH.md](AFS_HINAGIKU_MONOGRAPH.md) | PASS | PASS | [model](AFS_HINAGIKU_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 2 | Himedaka Sakura | [AFS_SAKURA_MONOGRAPH.md](AFS_SAKURA_MONOGRAPH.md) | PASS | PASS | [model](AFS_SAKURA_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 3 | Kantsubaki Rōsei | [AFS_ROSEI_MONOGRAPH.md](AFS_ROSEI_MONOGRAPH.md) | PASS | PASS | [model](AFS_ROSEI_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 4 | Kangetsu Itechō | [AFS_ITECHO_MONOGRAPH.md](AFS_ITECHO_MONOGRAPH.md) | PASS | PASS | [model](AFS_ITECHO_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 5 | Hazakura Ruri | [AFS_RURI_MONOGRAPH.md](AFS_RURI_MONOGRAPH.md) | PASS | PASS | [model](AFS_RURI_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 6 | Hazakura Ayame | [AFS_AYAME_MONOGRAPH.md](AFS_AYAME_MONOGRAPH.md) | PASS | PASS | [model](AFS_AYAME_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 7 | Rōō Renri | [AFS_RENRI_MONOGRAPH.md](AFS_RENRI_MONOGRAPH.md) | PASS | PASS | [model](AFS_RENRI_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 8 | Hazakura Raichō, formerly Kimikage, also as the False Rindō | [AFS_RAICHO_MONOGRAPH.md](AFS_RAICHO_MONOGRAPH.md) | PASS | PASS | [model](AFS_RAICHO_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 9 | Iwaizuki Nadeshiko | [AFS_NADESHIKO_MONOGRAPH.md](AFS_NADESHIKO_MONOGRAPH.md) | PASS | PASS | [model](AFS_NADESHIKO_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 10 | Azami Rindō | [AFS_RINDO_MONOGRAPH.md](AFS_RINDO_MONOGRAPH.md) | PASS | PASS | [model](AFS_RINDO_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 11 | Fugeki Kaguya | [AFS_KAGUYA_MONOGRAPH.md](AFS_KAGUYA_MONOGRAPH.md) | PASS | PASS | [model](AFS_KAGUYA_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 12 | Aragami Tsukihi | [AFS_TSUKIHI_MONOGRAPH.md](AFS_TSUKIHI_MONOGRAPH.md) | PASS | PASS | [model](AFS_TSUKIHI_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 13 | Fugeki Eken | [AFS_EKEN_MONOGRAPH.md](AFS_EKEN_MONOGRAPH.md) | PASS | PASS | [model](AFS_EKEN_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 14 | Fugeki Kaya | [AFS_KAYA_MONOGRAPH.md](AFS_KAYA_MONOGRAPH.md) | PASS | PASS | [model](AFS_KAYA_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 15 | Fugeki Yuzuru | [AFS_YUZURU_MONOGRAPH.md](AFS_YUZURU_MONOGRAPH.md) | PASS | PASS | [model](AFS_YUZURU_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 16 | Liam | [AFS_LIAM_MONOGRAPH.md](AFS_LIAM_MONOGRAPH.md) | PASS | PASS | [model](AFS_LIAM_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 17 | Jude | [AFS_JUDE_MONOGRAPH.md](AFS_JUDE_MONOGRAPH.md) | PASS | PASS | [model](AFS_JUDE_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 18 | Amane Ichizu | [AFS_ICHIZU_MONOGRAPH.md](AFS_ICHIZU_MONOGRAPH.md) | PASS | PASS | [model](AFS_ICHIZU_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 19 | Misuzu Henderson | [AFS_MISUZU_MONOGRAPH.md](AFS_MISUZU_MONOGRAPH.md) | PASS | PASS | [model](AFS_MISUZU_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 20 | Kayō Zansetsu | [AFS_ZANSETSU_MONOGRAPH.md](AFS_ZANSETSU_MONOGRAPH.md) | PASS | PASS | [model](AFS_ZANSETSU_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 21 | Matsukaze Seiran | [AFS_SEIRAN_MONOGRAPH.md](AFS_SEIRAN_MONOGRAPH.md) | PASS | PASS | none, see entry | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 22 | Fugeki Sōshi | [AFS_SOSHI_MONOGRAPH.md](AFS_SOSHI_MONOGRAPH.md) | PASS | PASS | none, see entry | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 23 | Sanekazura Miyabi | [AFS_SANEKAZURA_MONOGRAPH.md](AFS_SANEKAZURA_MONOGRAPH.md) | PASS | PASS | [model](AFS_SANEKAZURA_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 24 | Shirahagi Koyoi | [AFS_SHIRAHAGI_MONOGRAPH.md](AFS_SHIRAHAGI_MONOGRAPH.md) | PASS | PASS | [model](AFS_SHIRAHAGI_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 25 | Azami Kikka | [AFS_KIKKA_MONOGRAPH.md](AFS_KIKKA_MONOGRAPH.md) | PASS | PASS | dropped after the audit | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 26 | Kodachi Taiga | [AFS_TAIGA_MONOGRAPH.md](AFS_TAIGA_MONOGRAPH.md) | PASS | PASS | [model](AFS_TAIGA_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
 | 27 | Amane Teruyuki | [AFS_TERUYUKI_MONOGRAPH.md](AFS_TERUYUKI_MONOGRAPH.md) | PASS | PASS | none planned | — |
-| 28 | Nagayama Kojirō | [AFS_KOJIRO_MONOGRAPH.md](AFS_KOJIRO_MONOGRAPH.md) | PASS | PASS | — | — |
-| 29 | Fugeki Shuri | [AFS_SHURI_MONOGRAPH.md](AFS_SHURI_MONOGRAPH.md) | PASS | PASS | — | — |
-| 30 | Fugeki Eisen | [AFS_EISEN_MONOGRAPH.md](AFS_EISEN_MONOGRAPH.md) | PASS | PASS | — | — |
-| 31 | Aboshi Tsubame | [AFS_TSUBAME_MONOGRAPH.md](AFS_TSUBAME_MONOGRAPH.md) | PASS | PASS | — | — |
+| 28 | Nagayama Kojirō | [AFS_KOJIRO_MONOGRAPH.md](AFS_KOJIRO_MONOGRAPH.md) | PASS | PASS | none, see entry | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 29 | Fugeki Shuri | [AFS_SHURI_MONOGRAPH.md](AFS_SHURI_MONOGRAPH.md) | PASS | PASS | dropped after the audit | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 30 | Fugeki Eisen | [AFS_EISEN_MONOGRAPH.md](AFS_EISEN_MONOGRAPH.md) | PASS | PASS | [model](AFS_EISEN_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
+| 31 | Aboshi Tsubame | [AFS_TSUBAME_MONOGRAPH.md](AFS_TSUBAME_MONOGRAPH.md) | PASS | PASS | [model](AFS_TSUBAME_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
 | 32 | Fugeki Tōko | [AFS_TOKO_MONOGRAPH.md](AFS_TOKO_MONOGRAPH.md) | PASS | PASS | none planned | — |
 | 33 | Yukiyanagi Kōbai | [AFS_KOBAI_MONOGRAPH.md](AFS_KOBAI_MONOGRAPH.md) | PASS | PASS | none planned | — |
-| 34 | Mikami | [AFS_MIKAMI_MONOGRAPH.md](AFS_MIKAMI_MONOGRAPH.md) | PASS | PASS | — | — |
+| 34 | Mikami | [AFS_MIKAMI_MONOGRAPH.md](AFS_MIKAMI_MONOGRAPH.md) | PASS | PASS | [model](AFS_MIKAMI_RECONSTRUCTION_MODEL.md) | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
 | 35 | Nagatsuki Reiko | [AFS_NAGATSUKI_MONOGRAPH.md](AFS_NAGATSUKI_MONOGRAPH.md) | PASS | PASS | none planned | — |
 | 36 | Ishihara | [AFS_ISHIHARA_MONOGRAPH.md](AFS_ISHIHARA_MONOGRAPH.md) | PASS | PASS | none planned | — |
 | 37 | Kayō Shungetsu | [AFS_SHUNGETSU_MONOGRAPH.md](AFS_SHUNGETSU_MONOGRAPH.md) | PASS | PASS | none planned | — |
 | 39 | Nazuna | [AFS_NAZUNA_MONOGRAPH.md](AFS_NAZUNA_MONOGRAPH.md) | PASS | PASS | none planned | — |
-| 42 | Evan Bell | [AFS_EVAN_BELL_MONOGRAPH.md](AFS_EVAN_BELL_MONOGRAPH.md) | PASS | PASS | — | — |
+| 42 | Evan Bell | [AFS_EVAN_BELL_MONOGRAPH.md](AFS_EVAN_BELL_MONOGRAPH.md) | PASS | PASS | dropped after the audit | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
 | 43 | Yijun | [AFS_YIJUN_MONOGRAPH.md](AFS_YIJUN_MONOGRAPH.md) | PASS | PASS | none planned | — |
 | 44 | Haoran | [AFS_HAORAN_MONOGRAPH.md](AFS_HAORAN_MONOGRAPH.md) | PASS | PASS | none planned | — |
-| 45 | Chloe | [AFS_CHLOE_MONOGRAPH.md](AFS_CHLOE_MONOGRAPH.md) | PASS | PASS | — | — |
+| 45 | Chloe | [AFS_CHLOE_MONOGRAPH.md](AFS_CHLOE_MONOGRAPH.md) | PASS | PASS | none, see entry | [record](../audits/AFS_RECONSTRUCTION_VALIDATION.md) |
 | 46 | Louise | [AFS_LOUISE_MONOGRAPH.md](AFS_LOUISE_MONOGRAPH.md) | PASS | PASS | none planned | — |
 | 47 | Leo | [AFS_LEO_MONOGRAPH.md](AFS_LEO_MONOGRAPH.md) | PASS | PASS | none planned | — |
 
@@ -178,11 +178,11 @@ A path stands here only when the document exists. Self-containment and fidelity 
 
 A second assessor, who had taken no part in the reading or in the first assessment, checked twenty-four of the sixty-seven entries against the Japanese text, among them every contested one, and wrote down decisions on ten contested persons before reading their entries. The second assessor agrees with every outcome, *qualified* or *deferred*, that was checked, and with Ishihara, Nazuna, Shungetsu and Haoran only narrowly. The first inclination in the case of Nazuna had been to defer.
 
-The review changed three models from `MODEL` to `MODEL_BOUNDED` (Amane Ichizu, Kodachi Taiga, Evan Bell), corrected the reasons given for Nagatsuki, Evan Bell, Tōko, Kōbai and Shungetsu and three rules proposed for Hinagiku and Sakura, and showed that most of the scenes named as tests had also served to find the rules. The entries now mark this. Rules were checked against the text for seven persons (Hinagiku, Sakura, Itechō, Ichizu, Taiga, Evan Bell, Kojirō). For the others they are proposals that nobody but the first assessor has tested, and the author of each model has to test them.
+The review changed three models from `MODEL` to `MODEL_BOUNDED` (Amane Ichizu, Kodachi Taiga, Evan Bell), corrected the reasons given for Nagatsuki, Evan Bell, Tōko, Kōbai and Shungetsu and three rules proposed for Hinagiku and Sakura, and showed that most of the scenes named as tests had also served to find the rules. The proposed rules have since been replaced by those of the models, whose audit covered every rule; seven persons for whom a model had been proposed have none (Matsukaze Seiran, Fugeki Sōshi, Azami Kikka, Nagayama Kojirō, Fugeki Shuri, Evan Bell and Chloe).
 
 ## Entries
 
-"Passages opened" lists the evidence for the decision about the portrait. The rules under "Model" have their own locators, and these were opened as well.
+"Passages opened" lists the evidence for the decision about the portrait. The rules of a published model and their locators stand in the model.
 
 ### Persons with a leading part
 
@@ -196,7 +196,7 @@ She is shown with a hostile child, with her captor, with Rōsei, with the messen
 
 *Largest gaps and what would reopen the question:* How much of the earlier self remains is left open, and she has not yet been told of her brother's help. A scene with Zansetsu, with her father, or with her grandmother would reopen the assessment.
 
-*Model:* Rules: before somebody who is wary, shut in or shy she makes herself small and turns what she wants into a request (SPR1:s013:p0258–0294; SUM2:s016:p0038–0056; AUT2:s044:p0220–0227†); pressed by somebody to whom she is bound, she asks first and refuses late (SPR2:s033:p1022–1060; SUM1:s029:p0687–0697), and in the first of these scenes her hardest words are spoken on behalf of others; she does not accept being shielded and kept in ignorance (SUM2:s045:p0511–0532; AUT2:s044:p0064–0066†); when Sakura doubts her own place, she answers with open affection (SPR2:s038:p0287–0304; AUT1:s018:p0262–0273); she names her own weak position without complaint (SUM2:s016:p0040–0043; SUM1:s029:p0691). Held-out scenes: the journey to Kashū, AUT2:s044:p0046–0067, and the invitation to Daphne, AUT2:s044:p0220–0235.
+*Model:* Published as [reconstruction model](AFS_HINAGIKU_RECONSTRUCTION_MODEL.md). Eleven rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 2. Himedaka Sakura
 
@@ -208,7 +208,7 @@ She insults the head of the village, collapses before the girl whom she has foun
 
 *Largest gaps and what would reopen the question:* She knows that Zansetsu supports Spring and conceals it, but not what he did in the matter of the twins. Learning of it, or a quarrel with Hinagiku that is not play, would reopen the assessment.
 
-*Model:* Rules: she meets those whom she holds to be a danger to Hinagiku, or guilty toward her, with insult and force (SPR1:s035:p0411–0464; SPR2:s029:p0799–0874), and what keeps her from killing is in several scenes an order, the use that a prisoner still has, or, with the head of her village, that he is one of the few links to Hinagiku (SPR1:s035:p0503; SPR2:s033:p0982–0992; SPR2:s033:p1235; SUM2:s047:p0294); she turns soft or sulky as soon as Hinagiku corrects or neglects her (SPR1:s013:p0258–0259; AUT1:s018:p0241–0272); she secures doors, exits and transport first (TWILIGHT:s016:p0157–0187†; AUT2:s044:p0068–0078); she acknowledges what Winter has done in a deliberately blunt sentence (SUM1:s029:p0252–0262), which rests on this one occasion, since she thanks Tsukihi politely and at length (TWILIGHT:s016:p0155–0175†); praise and open attachment from Winter embarrass her, and she answers gruffly (TWILIGHT:s033:p0053–0089; AUT2:s044:p0187–0195); she tells Hinagiku a part and keeps the rest (SUM2:s016:p0034–0037; SPR2:s036:p0035–0038). Held-out scene: the preparations for the night at the inn, TWILIGHT:s016:p0137–0187.
+*Model:* Published as [reconstruction model](AFS_SAKURA_RECONSTRUCTION_MODEL.md). Ten rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 3. Kantsubaki Rōsei
 
@@ -220,7 +220,7 @@ He is shown giving orders at an accident, winning over a woman with a gun, silen
 
 *Largest gaps and what would reopen the question:* His years without Hinagiku are told mainly through others, and he has not acted on what he says about the future. A decision against the wish of the villages would reopen the assessment.
 
-*Model:* Rules: he is cold and uses his rank toward those who are not close (SUM1:s029:p0960–0971; AUT1:s036:p0292–0306; AUT1:s018:p0050–0053); after a rebuke he corrects himself, above all toward children (SUM1:s029:p0974–0979; AUT2:s027:p0600–0622; AUT1:s036:p0410–0416); he takes guilt on himself before it is offered (SUM1:s029:p0675–0684; AUT2:s016:p0200–0208); he persuades by a question, an interpretation and an offer (SPR2:s030:p0387–0456; SPR1:s025:p0178–0196); with Hinagiku he loses his certainty (SUM1:s029:p0664–0684; AUT2:s044:p0157–0168). Held-out scene: the walk with Nadeshiko, TWILIGHT:s033:p0187–0401.
+*Model:* Published as [reconstruction model](AFS_ROSEI_RECONSTRUCTION_MODEL.md). Nine rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 4. Kangetsu Itechō
 
@@ -232,7 +232,7 @@ At night he tells a new colleague that he failed two children; he objects to a r
 
 *Largest gaps and what would reopen the question:* He seldom speaks of himself after `SPR1`, except to Sakura, whom he tells that he nearly lost his mind with guilt after the abduction and that she kept him alive (SUM2:s022:p0154–0163). His family is hardly mentioned. A refusal toward Rōsei that he does not take back, or a conversation in which he tells Sakura what he feels for her, would reopen the assessment.
 
-*Model:* Rules: he puts his own condition behind a joke or a denial (SPR1:s029:p0155–0173; SUM2:s016:p0066–0074); he counts what happened to the children as his failure (SPR1:s029:p0179–0193; AUT2:s016:p0258–0259); he objects by reason of safety and then carries out what Rōsei decides (SPR1:s025:p0170–0204; AUT1:s018:p0068–0080); he makes a hard decision or a hard word bearable by a chair, a reason or a milder phrase (AUT2:s016:p0177–0186†; AUT2:s027:p0624–0636; TWILIGHT:s033:p0147–0148); he shows Sakura praise and attachment openly and does not notice the effect (TWILIGHT:s033:p0049–0068; AUT2:s044:p0185–0196). How he treats enemies is shown in one night only and is no rule: he strikes Rōsei for a reckless use of power and threatens a prisoner calmly and in earnest (SPR2:s029:p1238–1254; SPR2:s036:p0064–0105). Held-out scenes: AUT2:s016:p0162–0186, and in the lodge of Winter TWILIGHT:s018:p0901–0969. The second rule has its other occasion in the same meeting as the first of these scenes and would be tested by it; the remaining four keep two occasions.
+*Model:* Published as [reconstruction model](AFS_ITECHO_RECONSTRUCTION_MODEL.md). Nine rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 5. Hazakura Ruri
 
@@ -244,7 +244,7 @@ As a child she refuses to become a god; as a girl she flees from a suitor on a d
 
 *Largest gaps and what would reopen the question:* She does not speak with Ayame about what her own death means to her; she begins once and is stopped (SUM1:s019:p0127–0139), while the reader and the supposed Rindō learn it at length (SUM1:s031:p0002–0036; SUM1:s034:p0355–0466). A conflict with Ayame in which neither gives way, or a serious talk about her death, would reopen the assessment.
 
-*Model:* Rules: she draws in the shy person by hand, food or seat (AUT1:s036:p0356–0360; AUT2:s027:p0546–0549); she protests aloud before higher authority when those she loves are accused or endangered (SUM1:s034:p0100–0106; AUT1:s036:p0308–0325); she judges by asking how it would be for herself (SUM2:s013:p0212–0220; AUT1:s025:p0345–0349; AUT2:s022:p0164–0177); she refuses with her whole body, by hiding, shouting or running (SUM1:s012:p0183–0207; SUM2:s042:p0070–0081); she plays down what a decision costs her (AUT1:s018:p0022–0026; AUT1:s018:p0133–0138). Both locators of the last rule belong to one scene. Held-out scene: the command at the ruins, AUT2:s040:p0278–0294.
+*Model:* Published as [reconstruction model](AFS_RURI_RECONSTRUCTION_MODEL.md). Nine rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 6. Hazakura Ayame
 
@@ -256,7 +256,7 @@ Her thoughts are open in childhood, at the hearing, and on the walk with Renri; 
 
 *Largest gaps and what would reopen the question:* Her married life and her work as an Agent are hardly shown. Scenes at home, or a decision about her future that differs from Ruri's, would reopen the assessment.
 
-*Model:* Rules: she looks for her own fault first (SUM1:s012:p0224–0259; SUM1:s034:p0042–0047; SUM2:s013:p0146–0147); before she speaks she counts who might suffer for it (SUM1:s034:p0053–0064; SUM1:s034:p0146–0148); she declines what she wishes for in the name of the other person (SUM1:s016:p0216–0226; SUM1:s016:p0358–0363; SUM1:s019:p0142–0151; SUM2:s013:p0028–0076); when a loved person is hurt, her control ends (SPR2:s033:p0309–0326; SPR2:s033:p0422–0475; SUM2:s049:p0104–0129), though while Ruri is only in danger she obeys the order to leave her and save the child (SPR2:s030:p1101–1117); she steers Ruri by correction and lists (SUM2:s053:p0723–0733; TWILIGHT:s033:p0033–0037). Held-out scene: the telephone call with Sakura, the journey to Kashū and the arrival, AUT2:s044:p0070–0094; AUT2:s044:p0176–0185; AUT2:s044:p0213–0214.
+*Model:* Published as [reconstruction model](AFS_AYAME_RECONSTRUCTION_MODEL.md). Ten rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 7. Rōō Renri
 
@@ -268,7 +268,7 @@ With Ayame he jokes and conceals that he loves her; with his family he accepts i
 
 *Largest gaps and what would reopen the question:* What became of his family after the wedding, and how he fares as a member of the guard, is not told. A meeting with his father or brother would reopen the assessment.
 
-*Model:* Rules: he lowers himself, usually with a laugh (SUM1:s016:p0318–0331; SUM2:s049:p0028–0047; SUM2:s047:p0363–0370); he contradicts stronger people when a weaker one is at risk or a rule protects others (SUM2:s042:p0441–0472; SUM2:s049:p0178–0197); he offers his wish as a practical arrangement (the sham engagement, told from both sides, SUM1:s016:p0206–0210; SUM1:s043:p0098–0122; the wedding only by Raichō's remark, SUM2:s053:p0657–0661); he calms people with food, explanation and a steady voice (SUM2:s042:p0385–0427; wounded himself, SUM2:s049:p0028–0036). Ordinary situation: the garden walk and the dressing room. Pressure: the mountain. Held-out scene: AUT2:s044:p0090–0135.
+*Model:* Published as [reconstruction model](AFS_RENRI_RECONSTRUCTION_MODEL.md). Nine rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 8. Hazakura Raichō, formerly Kimikage, also as the False Rindō
 
@@ -280,7 +280,7 @@ He appears as a rejected suitor, as the voice that borrows Rindō's name, as a r
 
 *Largest gaps and what would reopen the question:* His family and his time in secret work are only touched on. A scene with his parents, or an operation in which Ruri forbids what he thinks necessary, would reopen the assessment. The False Rindō needs no portrait of his own: he is Raichō in disguise (SUM2:s042:p0346; AUT2:s022:p0168–0172).
 
-*Model:* Rules: he begins with force, deception or illegal means and finds it unremarkable (SUM1:s043:p0197–0217; SUM2:s042:p0352–0369; SUM2:s042:p0341–0346; the broker supplied the recordings for the borrowed voice and proposed the use of Ruri as bait, SUM2:s042:p0259–0260; SUM2:s042:p0278); he gives way when Ruri or Renri gives him a reason that touches Ruri (SUM2:s042:p0454–0482; AUT1:s018:p0129–0138), but not against her plea for peace where he believes that the lives of two children are at stake (AUT2:s027:p0070–0082); he praises his own ability (SUM1:s043:p0180–0183; SUM2:s042:p0479–0482); he does not foresee how frightening he is (SUM1:s043:p0180–0217; SUM2:s042:p0352–0363; AUT2:s027:p0550–0566†). That he loses measure when somebody denies Ruri the right to live is shown in one fight only (SUM2:s045:p0442–0469; SUM2:s047:p0115–0155) and is supplementary. Held-out scenes: AUT2:s022:p0106–0180 and AUT2:s027:p0531–0566.
+*Model:* Published as [reconstruction model](AFS_RAICHO_RECONSTRUCTION_MODEL.md). Seven rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 9. Iwaizuki Nadeshiko
 
@@ -292,7 +292,7 @@ She refuses to call a captor mother and is beaten; she decides to fly north befo
 
 *Largest gaps and what would reopen the question:* She has not told Rindō what she overheard. The conversation about it, a scene with her parents in which they speak, or later years would each reopen the assessment. The long dream of `AUT2` is not evidence for what she will be.
 
-*Model:* For the child of the books, seven at first; it does not extend to later ages. Rules: she apologizes for the trouble that others cause or suffer around her (AUT1:s012:p0819–0853; AUT2:s033:p0060–0062; TWILIGHT:s016:p0287–0318); when she heals, she speaks and commands as a god (DAWN:s026:p0219–0256; AUT2:s011:p0331–0344); she conceals fear and knowledge so as not to burden adults (AUT1:s018:p0150–0183; TWILIGHT:s016:p0315–0321); she tries to stop violence with her own body or power (AUT2:s033:p0279–0281; AUT2:s033:p0470–0501), attested on one day only and therefore supplementary; she holds to a moral claim before the person who has power over her (SPR2:s029:p0549–0570; AUT2:s033:p0274–0277), until she is beaten, when she nods, trembling (SPR2:s029:p0581–0585). Held-out scene: the walk with Rōsei, TWILIGHT:s033:p0187–0401.
+*Model:* Published as [reconstruction model](AFS_NADESHIKO_RECONSTRUCTION_MODEL.md). Eight rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 10. Azami Rindō
 
@@ -304,7 +304,7 @@ He is seen at a picnic, before a foreign delegation, in two quarrels with his fa
 
 *Largest gaps and what would reopen the question:* He does not know that Nadeshiko overheard the quarrel, and what the killing does to him later is not told. Either conversation would reopen the assessment.
 
-*Model:* Rules: he attacks whoever hurts Nadeshiko, without regard to rank (AUT1:s025:p0080–0155; AUT1:s032:p0726–0740; AUT2:s037:p0039–0080); he hides exhaustion until subordinates force him to give in (AUT1:s012:p0257–0282; AUT2:s016:p0045–0085); after an outburst or an accusation he concedes his own part (AUT2:s016:p0112–0121; AUT1:s032:p0132–0136); he treats Nadeshiko with playful gallantry and does not notice how seriously she takes it (AUT1:s012:p0859–0880; TWILIGHT:s016:p0334–0339†); when she withdraws from him he presses her, and twice he overrides her refusal by force (SUM2:s036:p0104–0113; AUT1:s036:p0720–0736; AUT1:s036:p0928–0939); he is curt with his father and accepts his help (AUT2:s016:p0155–0162; AUT2:s050:p0036–0042; AUT2:s050:p0130–0136). Held-out scene: the arrival at the inn with Nadeshiko, TWILIGHT:s016:p0230–0344.
+*Model:* Published as [reconstruction model](AFS_RINDO_RECONSTRUCTION_MODEL.md). Nine rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 11. Fugeki Kaguya
 
@@ -316,7 +316,7 @@ He is shown with Tsukihi, with his vanished keeper, with the wife whom he failed
 
 *Largest gaps and what would reopen the question:* The meeting with his mother breaks off after a few sentences (TWILIGHT:s033:p0875–0911), and his marriage to Tōko is known through memories. A conversation with his mother about the years of silence, or a public decision about Tsukihi, would reopen the assessment.
 
-*Model:* Rules: he uses rank and safety for others and little for himself (DAWN:s028:p0107–0146†; SUM2:s053:p0062–0066; TWILIGHT:s033:p0640–0652), though he tells strangers of Tōko's private history to make Taiga speak and brings Ichizu to his house partly by force (TWILIGHT:s022:p0352–0358; TWILIGHT:s033:p0645–0646); he looks for his own fault and apologizes (SUM1:s048:p0181–0196; SUM2:s029:p0315–0344; TWILIGHT:s022:p0161–0172); he asks and listens, though he has often decided already (DAWN:s028:p0107–0118†; TWILIGHT:s033:p0497–0515); he takes the side of young people whose lives are decided by others (SUM2:s053:p0033–0038; TWILIGHT:s022:p0161; TWILIGHT:s033:p0640–0692), for which his own childhood is a probable reason (inference from TWILIGHT:s020:p0195–0211); when cornered he becomes calm and hard and takes others at their word (TWILIGHT:s014:p0737–0787; TWILIGHT:s027:p0024–0140). Held-out scenes: the decision about the exchange of posts, DAWN:s028:p0104–0146, and as the ordinary one the way to the hall of worship with Eken, AUT1:s018:p0454–0514.
+*Model:* Published as [reconstruction model](AFS_KAGUYA_RECONSTRUCTION_MODEL.md). Seven rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 12. Aragami Tsukihi
 
@@ -328,7 +328,7 @@ She reproves Kaguya for a careless word about the gods and is then dejected; she
 
 *Largest gaps and what would reopen the question:* Her family is mostly reported, and the relation with Kaguya remains unspoken before others. A scene with her father, or a conflict between her oath and Kaguya's wish, would reopen the assessment.
 
-*Model:* Rules: she takes criticism and failure on herself and asks to make good (SUM1:s024:p0091–0150; SUM1:s048:p0050–0059; TWILIGHT:s016:p0045–0053); she treats living gods with solemn reverence and apologizes for her institution (SUM1:s024:p0029–0062; SUM2:s013:p0190–0197; TWILIGHT:s016:p0272–0295†); she conceals her descent and is ashamed of an advantage drawn from it (AUT1:s036:p0117–0124; TWILIGHT:s016:p0054–0097); she attends to small bodily needs of others, a seat, a guard of the same sex, a ride (SUM2:s049:p0200–0212; TWILIGHT:s016:p0158–0186). A fifth rule: in danger she gives short commands (SUM1:s026:p0042–0062; SUM1:s058:p0223–0232; AUT1:s036:p0839–0853; TWILIGHT:s016:p0498–0505), while the bodily risk that she takes herself is shown on one occasion (SUM1:s026:p0042–0062); at the church she stays with the group that draws the attackers, by an order that is not hers (AUT1:s036:p0887–0911). Held-out scene: the meeting with Nadeshiko, TWILIGHT:s016:p0272–0345.
+*Model:* Published as [reconstruction model](AFS_TSUKIHI_RECONSTRUCTION_MODEL.md). Eight rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 13. Fugeki Eken
 
@@ -340,7 +340,7 @@ He is seen from inside when he hides Tōko's fall in order to spare Kaguya, when
 
 *Largest gaps and what would reopen the question:* His parents and the time before Kaguya are known only in outline, and school is hardly mentioned. A scene with his family, or a serious disagreement with Kaguya about the use of the illusions, would reopen the assessment.
 
-*Model:* Rules: he accuses himself and asks what he should do (SUM2:s042:p0395–0425; SUM2:s049:p0022–0026; SUM2:s049:p0140–0142); Kaguya's welfare outweighs truth, rules and his own interest (SUM2:s029:p0364–0384; SUM2:s032:p0024–0025; SUM2:s032:p0059–0069; TWILIGHT:s033:p0406–0437†); when a loved person is threatened he uses the wolf beyond need, and what holds him back is that person's word, or a task and a limit that somebody whom he trusts has set beforehand (TWILIGHT:s027:p0421–0450; TWILIGHT:s027:p0474–0477) (SUM2:s047:p0450–0469†; SUM2:s049:p0005–0017; TWILIGHT:s027:p0489–0544; TWILIGHT:s031:p0115–0150); he contradicts Kaguya openly in small matters and then gives way or is generous (TWILIGHT:s027:p0624–0630; TWILIGHT:s033:p0412–0437†; TWILIGHT:s033:p0672–0699). Held-out scenes: TWILIGHT:s033:p0406–0510 as the ordinary one, SUM2:s047:p0406–0469 for pressure.
+*Model:* Published as [reconstruction model](AFS_EKEN_RECONSTRUCTION_MODEL.md). Six rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 14. Fugeki Kaya
 
@@ -352,7 +352,7 @@ She has hidden from Yuzuru for years that she remembers nothing of her rite (DAW
 
 *Largest gaps and what would reopen the question:* Friends of her own age hardly appear, and what becomes of school and study is open. A scene among schoolmates, or a refusal by Yuzuru, would reopen the assessment. The passages in which she wishes to die belong to the hours after the accident and are not a trait.
 
-*Model:* Rules: she offers herself or accepts punishment when Yuzuru is concerned (DAWN:s026:p0257–0265; DAWN:s031:p0076–0088; DAWN:s033:p0363–0383); she takes the blame before anybody assigns it and goes on when it is declined (DAWN:s014:p0164–0176; DAWN:s023:p0070–0085; DAWN:s033:p0261–0303; TWILIGHT:s018:p0422–0438†); to those who worry she plays her burden down (DAWN:s031:p0056–0087; DAWN:s039:p0027–0062); she looks for the good reason of a person who injures or threatens her (DAWN:s033:p0299–0303; TWILIGHT:s018:p0921–0929); she tells Yuzuru her affection directly and disarms him with it (DAWN:s041:p0032–0037; TWILIGHT:s018:p0109–0118†; TWILIGHT:s018:p0893–0898). Held-out scenes: at school, TWILIGHT:s018:p0034–0134, and for pressure TWILIGHT:s018:p0335–0438.
+*Model:* Published as [reconstruction model](AFS_KAYA_RECONSTRUCTION_MODEL.md). Ten rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 15. Fugeki Yuzuru
 
@@ -364,7 +364,7 @@ He soothes Kaya's mother in the yard and both parents before a climb; he is hurt
 
 *Largest gaps and what would reopen the question:* His brothers and his life before Kaya are reported in a few lines. A scene in which his wish and Kaya's safety point in different directions, or one with his mother, would reopen the assessment.
 
-*Model:* Rules: he puts his own hurt aside and speaks first to Kaya's state (DAWN:s014:p0155–0222; TWILIGHT:s018:p0425–0438†); he is smooth and polite with third parties, for her sake (DAWN:s012:p0446–0523; DAWN:s019:p0458–0470; TWILIGHT:s018:p0080–0090†); he hides from her what would frighten her (DAWN:s017:p0013–0018; DAWN:s021:p0001–0038); he thinks himself insufficient (DAWN:s014:p0170; DAWN:s014:p0203; DAWN:s017:p0016–0018; TWILIGHT:s018:p0799–0802; TWILIGHT:s018:p0875–0878); he gives up pride and asks for help when her safety requires it (TWILIGHT:s018:p0799–0805; TWILIGHT:s018:p0949). Held-out scenes: TWILIGHT:s018:p0072–0134 as the ordinary one, TWILIGHT:s018:p0376–0533 for pressure.
+*Model:* Published as [reconstruction model](AFS_YUZURU_RECONSTRUCTION_MODEL.md). Ten rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 16. Liam
 
@@ -376,7 +376,7 @@ With Jude he curses, sulks and listens for proof that he is loved; at the dinner
 
 *Largest gaps and what would reopen the question:* His family is remembered and never seen with him, and how he lives with what he did in the temple is barely begun. A meeting with his parents, or life in the house with Jude, would reopen the assessment.
 
-*Model:* For the child of seven only. Rules: he insults and tests the person whom he needs (AUT1:s018:p0613–0675; AUT1:s028:p0061–0062; AUT1:s028:p0118–0124); he expects to come second (AUT1:s018:p0620–0623; AUT2:s031:p0020–0025; AUT2:s033:p0375–0411); when somebody for whom he cares is in need, or his affection is at stake, he offers what he has (AUT1:s028:p0138–0142; AUT2:s011:p0157–0168; AUT2:s048:p0147–0149†); he claims his own part in a wrong, and on two occasions asks about those who were harmed (AUT1:s036:p0400–0414; AUT2:s033:p0100–0105; AUT2:s048:p0157†); with strangers he is timid and formal, and thaws at a small kindness (AUT1:s025:p0086–0107; AUT2:s016:p0282–0326; AUT1:s036:p0359–0400; AUT1:s036:p0524–0530). Held-out scene: the reunion, AUT2:s048:p0133–0188.
+*Model:* Published as [reconstruction model](AFS_LIAM_RECONSTRUCTION_MODEL.md). Seven rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 17. Jude
 
@@ -388,7 +388,7 @@ He lifts Liam up almost to the ceiling and falls silent at the door; he lets him
 
 *Largest gaps and what would reopen the question:* Nothing is told of life with Liam after the reunion, and he does not know who Fukuryō Dōji was, who advised him by e-mail (AUT2:s048:p0085–0100); the reader can infer Zansetsu from the name (SUM2:s020:p0002–0003; SUM2:s053:p0624). He does not know what his father intended with his appointment (AUT2:s048:p0115–0120), and learning of it would reopen the assessment, as would a scene of ordinary life in the house. The act by which he ends his life belongs to the temple and to what he believes about Liam's death. The wish is older and returns: after Noah's death he put it off for the sake of revenge, and in prison he has it again (AUT2:s018:p0497–0509; AUT2:s048:p0069–0073; AUT2:s048:p0124).
 
-*Model:* Rules: he turns silent and blank before drivers and employees and when he is called to account, and is agreeable before guests (AUT1:s018:p0683–0697; AUT1:s022:p0140–0171; AUT1:s025:p0084–0096; AUT1:s025:p0141–0154); he shows affection and withholds the reason, or says that it is for Liam's good (AUT1:s018:p0716–0733; AUT1:s028:p0126–0145; AUT2:s033:p0085–0099); he treats the kindness and attention of others as a means (AUT1:s028:p0126–0128; AUT2:s011:p0405–0431); he claims punishment for himself (AUT2:s033:p0108–0135; AUT2:s048:p0104–0128), and once thinks his own tears inadmissible (AUT2:s048:p0125–0128); he answers objections with calm argument and dry humor (AUT1:s036:p0368–0386†; AUT2:s011:p0403–0438). Held-out scenes: AUT1:s036:p0368–0535 as the ordinary one, AUT2:s048:p0129–0177 for pressure.
+*Model:* Published as [reconstruction model](AFS_JUDE_RECONSTRUCTION_MODEL.md). Eight rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 18. Amane Ichizu
 
@@ -400,7 +400,7 @@ She is polite and happy with Eken at the park, plays the bride in the car, tells
 
 *Largest gaps and what would reopen the question:* Everything lies in one book and, apart from Taiga's memories, within a few days; those memories are his and favor her. Her life under Kaguya's protection, a talk with her father, or a scene without Taiga and Kaguya would reopen the assessment.
 
-*Model:* Bounded to one book, and there to one plan, its collapse and the days after. Ordinary life appears in what Taiga and her father remember (TWILIGHT:s029:p0006–0020; TWILIGHT:s031:p0026–0029) and in one short scene in June. Rules: she overplays devotion when she wants something (TWILIGHT:s012:p0076–0113; TWILIGHT:s022:p0036–0128; TWILIGHT:s024:p0413–0419); she argues from the injury to her family and makes Kaguya answerable for it (TWILIGHT:s022:p0375–0469†; TWILIGHT:s024:p0427–0430); with Taiga she commands and abuses, and relies on him (TWILIGHT:s029:p0006–0020; TWILIGHT:s029:p0142–0154; TWILIGHT:s022:p0179–0181); taken at her word she loses the part (one occasion, TWILIGHT:s027:p0020–0131); shown kindness she often falls silent or withdraws (TWILIGHT:s022:p0161–0172; TWILIGHT:s027:p0369–0380; TWILIGHT:s022:p0391–0412†), but not in the upper room, where she answers with the same devotion (TWILIGHT:s012:p0105–0115); under shame she turns against herself (TWILIGHT:s029:p0059–0063; TWILIGHT:s029:p0136–0139; TWILIGHT:s033:p0665–0667†). Held-out scenes, as fixed by the designer of the test: TWILIGHT:s022:p0209–0476 for pressure, TWILIGHT:s033:p0654–0781 with the reports at TWILIGHT:s033:p0485–0491 and TWILIGHT:s033:p0645–0649 as the ordinary one. The hall, which this entry first proposed, is one uninterrupted scene with most of the evidence for her rules.
+*Model:* Published as [reconstruction model](AFS_ICHIZU_RECONSTRUCTION_MODEL.md), bounded. Seven rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 ### Persons with broad evidence on one side
 
@@ -414,7 +414,7 @@ She is shown in the raid on the villa of Autumn, in the three-minute talk with N
 
 *Largest gaps and what would reopen the question:* No scene shows her with her followers apart from Mikami or on a day without an operation, and what she is after her capture is not told. A later book in which she speaks as a prisoner, or in which Hinagiku speaks about her at length, would reopen both decisions.
 
-*Model:* The state is that of the leader during and just before an attack. Rules that hold on two or more occasions: she answers a refusal with a demand for gratitude, blows or a threat to third persons (SPR2:s029:p0549–0584; SPR2:s033:p1003–1016†); she takes a child who recalls her daughter and calls herself the mother (SPR1:s041:p0206–0211; SPR2:s029:p0511–0525; for Hinagiku, SPR2:s033:p1010–1012†); she overrules Mikami in what she wants, though not in tactics, and clings to him (SPR2:s031:p0248–0274; SPR2:s036:p0021–0107); she measures the pain of others by what she herself endured (SPR2:s031:p0259–0262; SPR2:s030:p0827–0829; SPR2:s033:p0870). An ordinary situation is lacking, and so the model stays bounded. Held-out scene: the garden on the twentieth floor, SPR2:s033:p0994–1060.
+*Model:* Published as [reconstruction model](AFS_MISUZU_RECONSTRUCTION_MODEL.md), bounded. Four rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 20. Kayō Zansetsu
 
@@ -426,11 +426,11 @@ He tells of his first sight of his sister in his own voice, presents himself to 
 
 *Largest gaps and what would reopen the question:* He never speaks with Hinagiku, and no scene shows him with his mother, his father or his grandmother. A scene between brother and sister, or one in which Winter or the twins learn of his double part, would call for a new assessment. After `SUM2` he acts only at a distance: somebody under his trade name writes to Jude, hears his plan and recommends it (AUT2:s048:p0085–0100) and books the inn for the conference in secret (TWILIGHT:s016:p0123–0125). The state is therefore that of `SUM2`, the last book in which he is seen.
 
-*Model:* Rules: he tells a true part and leaves out the deciding one (SUM2:s019:p0180–0188; SUM2:s053:p0600–0603; SUM1:s039:p0080–0091† against what is told at SUM1:s036:p0065–0073); he helps his sister from a distance and declines to be known (SUM2:s019:p0306–0331; SUM2:s053:p0564–0603; SUM1:s039:p0084–0088†); he is gentle with Tsubame and distrusts his own gentleness (SUM2:s019:p0293–0304; SUM2:s053:p0616–0623); he quiets an angry partner with a flat voice and an account of the situation (SUM2:s019:p0198–0241; SUM2:s026:p0196–0221); his calm gives way when the injury done to Hinagiku is named (SUM1:s039:p0113–0129†; SUM2:s026:p0214–0218). Ordinary situations: the night call with Tsubame and the car. Pressure: the calls with Seiran. Held-out scene, in the other book: the first meeting with Winter, SUM1:s039:p0059–0151. The first four rules keep two occasions without it; the last one does not and would be tested by it.
+*Model:* Published as [reconstruction model](AFS_ZANSETSU_RECONSTRUCTION_MODEL.md). Nine rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 21. Matsukaze Seiran
 
-`AFS-P-SEIRAN`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL. State: Seiran@SUM2.
+`AFS-P-SEIRAN`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Seiran@SUM2.
 
 The hearing of the twins' family shows him as an official who means to subdue; the telephone calls with the unknown informer show him with somebody whom he cannot subdue; the call to his wife shows him gentle; the narration gives his childhood, his father's conditional interest and his tears at the grave. The generic picture of a tyrant is ruled out by his son, who gives him his own teaching back as an excuse and whom he then tries to free, and by the gentle call to his wife, which he makes directly after ordering a killing. That killing had been intended from the first, under cover of a false report (SUM2:s019:p0223).
 
@@ -438,11 +438,11 @@ The hearing of the twins' family shows him as an official who means to subdue; t
 
 *Largest gaps and what would reopen the question:* As a prisoner he is only reported, as arrogant and spitting. His other children and the wife's side are missing. A scene in captivity, or one with his son, would reopen the assessment.
 
-*Model:* Rules: he meets contradiction with a raised voice or anger at objects (SUM1:s034:p0115–0122; SUM2:s019:p0209–0218); he denies the Agents the standing of persons (SUM1:s034:p0107–0112; SUM2:s019:p0100–0109; quoted by his son, SUM2:s019:p0122–0125); he turns blame on a chosen culprit (SUM1:s034:p0116–0131; SUM2:s019:p0151–0158); he justifies everything by house and son (SUM2:s019:p0144–0150; SUM2:s026:p0191–0199); he prefers the fast and violent way to the safe one (SUM2:s019:p0198–0199; SUM2:s026:p0225–0233†). The ordinary situation is the call to his wife (SUM2:s026:p0237–0241). Held-out scene: the order to his men, SUM2:s026:p0225–0233. The hearing, SUM1:s034:p0066–0135, would be the better test because it lies in another book, but three of the rules need it.
+*Model:* No model is built. When the test was designed, no more than three rules rested on two shown scenes from different days, and all of them describe him in one crisis, from the hearing of the twins to July 24. Three patterns recur there: he meets contradiction with a raised voice or anger at objects (SUM1:s034:p0115–0122; SUM2:s019:p0209–0218), he denies the Agents the standing of persons (SUM1:s034:p0107–0112; SUM2:s019:p0100–0109, p0122–0125), and he justifies what he does by house and son (SUM2:s019:p0144–0150; SUM2:s026:p0191–0199). Nothing can be said in the form of a rule about an ordinary day, about the work of his office apart from the plan, or about his conduct as a prisoner. A second gentle scene, or one in captivity, would reopen the question.
 
 #### 22. Fugeki Sōshi
 
-`AFS-P-SOSHI`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL. State: Sōshi@DAWN.
+`AFS-P-SOSHI`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Sōshi@DAWN.
 
 In the hospital he asks Kaya in courteous words to leave; some hours later he resists her plan, although it could save his son, asks whether he drove her to it, and explains that he had wanted to hide her from his family. A daily telephone call at the end of December shows him in calm, angry about her punishment and anxious about bread and juice. That he hesitates before the rescue of his own child, admits a remaining grudge about her request for that child, and insists that the decision was his, rules out both the kind servant and the injured father as sufficient descriptions.
 
@@ -450,11 +450,11 @@ In the hospital he asks Kaya in courteous words to leave; some hours later he re
 
 *Largest gaps and what would reopen the question:* He is seen almost only with Kaya. His work at headquarters, his years on the mountain and his talks with Yuzuru are reported. A scene with his son or with the elders would call for a new assessment.
 
-*Model:* Rules: he gives a courteous reason and keeps the real one until he is asked or shaken (DAWN:s023:p0120–0153; DAWN:s031:p0161–0187); he counts the consequences for Kaya before his own advantage (DAWN:s023:p0091–0098; DAWN:s031:p0063; DAWN:s031:p0115–0121; DAWN:s039:p0034–0039†); he claims responsibility as the adult (DAWN:s023:p0139; DAWN:s031:p0241–0251; DAWN:s039:p0086†); after consenting he goes the whole way (DAWN:s031:p0303–0313; DAWN:s033:p0399–0407; DAWN:s039:p0029†). Held-out scene: the call of December 31, DAWN:s039:p0022–0090, the ordinary situation; no other book has him acting.
+*Model:* No model is built. Outside the crisis of November 8 and 9 only one scene shows him, the telephone call of December 31 (DAWN:s039:p0021–0090). It is at once his only ordinary situation and the only possible test. If it is set aside, three rules keep two occasions, all of one day: he counts the consequences for Kaya before his own advantage, he claims responsibility as the adult, and he contradicts her when she accuses herself (DAWN:s023:p0091–0145; DAWN:s031:p0055–0128, p0238–0251). His only listener is Kaya. One scene with Yuzuru or at headquarters would reopen the question.
 
 #### 23. Sanekazura Miyabi
 
-`AFS-P-SANEKAZURA`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL. State: Sanekazura@TWILIGHT.
+`AFS-P-SANEKAZURA`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL. State of the portrait: Sanekazura@TWILIGHT; state of the model: Sanekazura@AUT2.
 
 A picnic under the cherry trees and the afternoon after it, a drive, a whispered talk with Rindō in the hotel about Nadeshiko's sleep and her parents, the shooting, the hospital and the arrival at an inn in May show her from outside, and the hospital chapter also from within. She corrects superiors, comforts the child, is touchy with Rindō about her height, and yields when Shirahagi insists on her rest. A generic motherly attendant is ruled out by what the narration tells of her youth: as a child she ran a large household and was proud of being needed, understood in her middle teens that she was being used, went to work in the main hall against her parents' will, had come to dislike caring for others, and does it gladly for this one person (AUT2:s013:p0013–0056).
 
@@ -462,11 +462,11 @@ A picnic under the cherry trees and the afternoon after it, a drive, a whispered
 
 *Largest gaps and what would reopen the question:* Her own reaction to having been dead and brought back is hardly told, and her family is known only from her account. A scene with her parents or a conversation about the shooting would call for a new assessment.
 
-*Model:* Rules: she shows care by feeding and correcting people, superiors included (AUT1:s012:p0251–0273; AUT1:s032:p0072–0075; AUT2:s013:p0089); she speaks up for Nadeshiko against rank and circumstance (AUT1:s032:p0084–0134; AUT2:s013:p0181–0192); she is proud of work that she chose and sharp about home and marriage (AUT1:s012:p0888–0934; AUT2:s013:p0046–0048); in danger she forgets her own condition (AUT2:s011:p0033–0034; AUT2:s013:p0160–0199). Ordinary situation: the picnic and the afternoon after it. Pressure: the shooting and the hospital. Held-out scene: the luggage at the inn, TWILIGHT:s016:p0253–0264.
+*Model:* Published as [reconstruction model](AFS_SANEKAZURA_RECONSTRUCTION_MODEL.md). Five rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 24. Shirahagi Koyoi
 
-`AFS-P-SHIRAHAGI`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL. State: Shirahagi@TWILIGHT.
+`AFS-P-SHIRAHAGI`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL. State of the portrait: Shirahagi@TWILIGHT; state of the model: Shirahagi@AUT2.
 
 He is shown at a picnic, in a talk about belief while Rindō prepares the journey, reporting a doubt on the road, at a farewell beside the car, during the attack, at the hospital and among the ruins. With seniors he is modest and slow to speak; about their health he is stubborn; with Nadeshiko he is at once a worshipper and a companion over sweets. The mild simpleton is excluded in two ways: he beats a man far beyond need and remembers nothing of it, which the narration connects with the man's likeness to his former father, and he later proposes to kill captured men; and he reports an exact observation although it is inconvenient.
 
@@ -474,11 +474,11 @@ He is shown at a picnic, in a talk about belief while Rindō prepares the journe
 
 *Largest gaps and what would reopen the question:* The violence in his childhood home is only indicated, and he does not say what he thinks of his own violence. A scene with his mother or a talk about the father would call for a new assessment.
 
-*Model:* Rules: he answers literally and modestly (AUT1:s012:p0086–0105; AUT2:s016:p0432–0440); he takes the blame when something goes wrong, even where none falls on him (AUT1:s020:p0231–0233; AUT2:s016:p0095–0110); he insists on the rest and health of seniors from experience (AUT2:s013:p0160–0231; AUT2:s016:p0076–0084); he loses measure when the defenseless are attacked (AUT2:s013:p0121–0150; AUT2:s037:p0076–0078). Ordinary situation: the picnic and the afternoon after it. Pressure: the attack, the hospital and the ruins. Held-out scene: the luggage at the inn, TWILIGHT:s016:p0253–0263.
+*Model:* Published as [reconstruction model](AFS_SHIRAHAGI_RECONSTRUCTION_MODEL.md). Five rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 25. Azami Kikka
 
-`AFS-P-KIKKA`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL. State: Kikka@AUT2.
+`AFS-P-KIKKA`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Kikka@AUT2.
 
 Four occasions show him: the reception, the history lesson, the evening talk with his son that Nadeshiko overhears, and the visit after the return. Before strangers he is formally perfect, before his son mocking, and when the matter is the son's life he is plain to the point of cruelty. The witty scholar and the cold father are both insufficient, because he speaks tenderly of the child whose power he fears, and in the end takes a post beside her.
 
@@ -486,7 +486,7 @@ Four occasions show him: the reception, the history lesson, the evening talk wit
 
 *Largest gaps and what would reopen the question:* He does not know that Nadeshiko overheard him, and he is never seen with his wife. A scene in which he learns of it, or service in the guard, would call for a new assessment.
 
-*Model:* Rules: he teases his son before others and is correct toward everyone else (AUT1:s022:p0002–0038; AUT1:s025:p0263–0293); he gives knowledge as supposition, with a reservation and practical advice (AUT1:s025:p0204–0330; AUT2:s016:p0416–0439; AUT2:s050:p0098–0128†); he puts his son's welfare before the Agent and says so (AUT1:s032:p0635–0792; AUT2:s016:p0156–0197); he turns worry into arrangements by the family (AUT1:s032:p0781–0783; AUT2:s016:p0190–0193; AUT2:s050:p0126–0132†). Ordinary situation: reception and lesson. Pressure: the days of the abduction. Held-out scene: AUT2:s050:p0034–0136, which the text presents as present events and not as dream.
+*Model:* No model is published. One was written and dropped after the audit, because only three rules kept two distinct occasions. Three patterns recur in the four scenes that show him: needed as an expert, he gives an inside account, marks what is supposition and adds practical advice (AUT1:s025:p0204–0329; AUT2:s016:p0431–0439; AUT2:s016:p0505–0512); when his son is overburdened or in danger he offers relief and repeats the offer (AUT1:s032:p0635–0647; AUT1:s032:p0781–0783; AUT2:s016:p0153–0192); and when his son rebuffs him he stays, jokes or pouts (AUT1:s022:p0037–0038; AUT1:s032:p0623–0626; AUT2:s050:p0036–0042). That he takes Nadeshiko's part is shown once (AUT2:s050:p0056–0068); in the earlier talk he calls her a frightening god (AUT1:s032:p0770). Three of the four scenes are consecutive evenings of one journey, and nothing can be said of an ordinary day, of his service in the guard or of his marriage.
 
 #### 26. Kodachi Taiga
 
@@ -498,7 +498,7 @@ He is shown at the amusement park, in the car, in the palace and at the cliff, a
 
 *Largest gaps and what would reopen the question:* What he feels about the blows, about Nagumo and about Kaya is not told, and after the cliff he is only reported to be in custody. A scene in custody, or with his father, would call for a new assessment.
 
-*Model:* Bounded to one book and to his conduct toward Ichizu and those who come near her. Rules: he hides care behind abuse and small services (TWILIGHT:s022:p0175–0181; TWILIGHT:s022:p0307†; in the childhood scenes only her request and his grumbling are told, TWILIGHT:s029:p0007–0020); he breaks in when Kaguya's words hurt or corner Ichizu, by a click of the tongue and sudden braking, by stepping between them, and finally by disparaging her and her ancestors (TWILIGHT:s022:p0125–0130; TWILIGHT:s022:p0163–0169; TWILIGHT:s027:p0040–0091); he promises to put things right later (TWILIGHT:s029:p0051–0053; TWILIGHT:s029:p0070; TWILIGHT:s029:p0160–0165); he gives up his own judgment when he fears her dislike (TWILIGHT:s029:p0088–0091; TWILIGHT:s029:p0198–0223). Ordinary situation: the childhood scenes in his own account. Pressure: palace and cliff. No other book contains him. Held-out scene, as fixed by the designer of the test: TWILIGHT:s022:p0209–0476, which can contradict the first two rules; nothing outside the training scenes can test the last two. The amusement park (TWILIGHT:s014:p0655–0796), which this entry first proposed, reaches none of the four rules and serves for a rule on his manner toward Kaguya.
+*Model:* Published as [reconstruction model](AFS_TAIGA_RECONSTRUCTION_MODEL.md), bounded. Six rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 27. Amane Teruyuki
 
@@ -514,7 +514,7 @@ As a polite attendant, in the quarrel in the corridor, beside the man whose hous
 
 #### 28. Nagayama Kojirō
 
-`AFS-P-KOJIRO`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL_BOUNDED. State: Kojirō@TWILIGHT.
+`AFS-P-KOJIRO`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Kojirō@TWILIGHT.
 
 The farewell at the shrine, the dinner on the same day and the apology in June show him with Kaguya, with his mother and with Eken. He jokes about his own importance, breaks off when he touches Tōko's fall, is meek before Eken and cannot remember what he gave away. The jovial companion is excluded by the inner view of June: he swallows a strong objection to the adoption, thinks that Kaguya is in danger without him, and then puts the objection in the form of a question.
 
@@ -522,13 +522,13 @@ The farewell at the shrine, the dinner on the same day and the apology in June s
 
 *Largest gaps and what would reopen the question:* That adults had told him to befriend the child god is Kaguya's assumption, and he is not asked. His life outside this friendship is known from jokes. A scene without Kaguya, or his own memory of their first meeting, would call for a new assessment.
 
-*Model:* Bounded to his part as a friend of the household. Rules: he plays up his own importance and is laughed at (TWILIGHT:s014:p0066–0088; TWILIGHT:s014:p0313–0323; TWILIGHT:s033:p0429–0431); he offers practical help and brings something (TWILIGHT:s014:p0081–0082; TWILIGHT:s014:p0126; TWILIGHT:s014:p0319–0322; TWILIGHT:s033:p0425–0442; TWILIGHT:s033:p0635†); he stops short of painful subjects (TWILIGHT:s014:p0088–0089; TWILIGHT:s014:p0125; TWILIGHT:s033:p0626–0636†); in the matter of drink he is careless (TWILIGHT:s014:p0316–0318; TWILIGHT:s033:p0408–0423). Test scene: TWILIGHT:s033:p0620–0659.
+*Model:* No model is built. All that is shown of him is a farewell and a supper on one day in May and a visit on June 5 (TWILIGHT:s014:p0067–0140, p0299–0411; TWILIGHT:s033:p0408–0442, p0626–0636). If any one of the three is set aside as a test, only two rules keep two occasions. A further scene, above all one without Kaguya, would reopen the question.
 
 ### Persons known through a few scenes
 
 #### 29. Fugeki Shuri
 
-`AFS-P-SHURI`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL. State: Shuri@TWILIGHT.
+`AFS-P-SHURI`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Shuri@TWILIGHT.
 
 She complains to Yuzuru about her husband's remark on her lunches, quarrels with that husband about the bear, tells her daughter to run rather than bring the morning, chooses to stay with the other family because he is poor with words, wants to take the blame, and drives off an official with a rank that she does not normally use. With Yuzuru she seeks approval, with her husband she is quickly hurt, with Kaya she is direct. The easy picture of a sheltered, noisy mother is contradicted by the hospital, where she is the one who judges people correctly, and by her telling Kaya what Yuzuru would wish although she herself will not tell her to climb.
 
@@ -536,11 +536,11 @@ She complains to Yuzuru about her husband's remark on her lunches, quarrels with
 
 *Largest gaps and what would reopen the question:* She is never seen alone or with her own family of elders, and there is no interior passage of any length. A scene with her relatives, or one after a decision of hers has harmed Kaya, would reopen the question.
 
-*Model:* Rules: she sets the child before the office and says so, although on the one day on which Kaya was unhurt and in despair she said both, that she could not tell her to climb and that Yuzuru would wish it (DAWN:s023:p0171–0183) (DAWN:s019:p0480–0488; TWILIGHT:s018:p0808–0813†); she takes her husband's remarks to heart and turns to a third person (DAWN:s012:p0459–0481; DAWN:s019:p0404–0412; TWILIGHT:s018:p0813–0819†); she offers herself, and if necessary her family's name, as a shield (DAWN:s019:p0486; DAWN:s031:p0098–0112; DAWN:s033:p0407–0436); she turns care into food, baths and practical errands (DAWN:s012:p0449–0516; DAWN:s023:p0176–0188). Held-out scene: the telephone call from the lodge of Winter, TWILIGHT:s018:p0807–0826.
+*Model:* No model is published. One was written and withheld after the audit. Three patterns say something about her: to shield Kaya she offers to have given the order herself, her family's rank or a played scene (DAWN:s019:p0486; DAWN:s031:p0098–0112; DAWN:s033:p0407–0436); belittled by Eisen, she takes her case to Yuzuru (DAWN:s012:p0458–0516; DAWN:s019:p0404–0412); and she takes it on herself to face a grieving family and an official (DAWN:s023:p0162–0168; DAWN:s033:p0405–0410). That Kaya comes before the rite (DAWN:s019:p0480–0488; DAWN:s023:p0171–0183) would be said by almost any worried mother and does not count, so that one rule is lacking. The telephone call of May 31 (TWILIGHT:s018:p0807–0826) supported no rule. An ordinary scene with Kaya, a scene with her own family, or one after a decision of hers has harmed Kaya would reopen the question.
 
 #### 30. Fugeki Eisen
 
-`AFS-P-EISEN`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL. State: Eisen@TWILIGHT.
+`AFS-P-EISEN`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL_BOUNDED. State of the portrait: Eisen@TWILIGHT; state of the model: Eisen@DAWN.
 
 He is ironical with his wife, brisk and exact at the landslide, helpless beside his silent daughter, torn in the conference of the gods, and decisive as soon as a plan exists. His wife hears mockery, his daughter hears tasks, the people at headquarters hear a lie that he has prepared. He weeps when asked whether the rite must take place and still does not say that it may be left; that he breaks the rule in the same conference excludes the simple picture of a dutiful clansman, and that he does not think of danger to Kaya's own life excludes that of an attentive father.
 
@@ -548,11 +548,11 @@ He is ironical with his wife, brisk and exact at the landslide, helpless beside 
 
 *Largest gaps and what would reopen the question:* His occupation, his past and his talks with his wife when nobody listens are missing. A scene of the couple by themselves, or his answer to learning what Kaya thought on November 8, would call for a new assessment.
 
-*Model:* Rules: he answers distress with instructions, equipment and a timetable (DAWN:s019:p0401; DAWN:s021:p0040–0046; DAWN:s028:p0123–0136; TWILIGHT:s018:p0815–0822†); he answers his wife with mockery or contradiction, which Yuzuru and Kaya take for a wish to be noticed (DAWN:s014:p0308; DAWN:s039:p0070) and on which he never comments (DAWN:s019:p0406–0411; DAWN:s019:p0444–0453; reported by her for another day, DAWN:s012:p0459–0470); he holds to the rite as long as no workable way around it exists (DAWN:s023:p0219–0221; DAWN:s026:p0354–0372) and lets Kaya stay away from it when another Archer performs it or when there is danger (DAWN:s028:p0123–0136; TWILIGHT:s018:p0820†); tenderness comes late, in a short sentence (DAWN:s023:p0206; DAWN:s026:p0367–0370; TWILIGHT:s018:p0828–0831†). Held-out scene: TWILIGHT:s018:p0814–0831.
+*Model:* Published as [reconstruction model](AFS_EISEN_RECONSTRUCTION_MODEL.md), bounded. Five rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 31. Aboshi Tsubame
 
-`AFS-P-TSUBAME`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL. State: Tsubame@SUM2.
+`AFS-P-TSUBAME`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL_BOUNDED. State: Tsubame@SUM2.
 
 The boy appears in the café with Sakura and the angry Rōsei, as a guide on Ryūgū who hesitates to eat with Hinagiku and then does, on the telephone and in the car with Zansetsu, and among the cars in front of the hotel, where he reports that the delay has failed. He is formal and quick with adults, happy and unguarded with Sakura, scolding and dependent with Zansetsu. The simple picture of a good child is excluded by the message in the hotel's parking lot and by the pleasure with which he hears that he may hurt Seiran; the opposite picture is excluded by his wish to go to an amusement park with the man he serves.
 
@@ -560,7 +560,7 @@ The boy appears in the café with Sakura and the angry Rōsei, as a guide on Ry�
 
 *Largest gaps and what would reopen the question:* Everything he does is for Zansetsu; what he did in the orphanage and what he wants for himself, apart from one outing, is not told. A scene in which Sakura learns of his double part, or in which Zansetsu fails him, would reopen the question.
 
-*Model:* Rules: he meets adults with trained courtesy and complete arrangements (SUM1:s029:p0939–0955†; SUM2:s016:p0020–0022; SUM2:s036:p0145–0147); he protests that he is not entitled to kindness and accepts it at once (SUM2:s016:p0028–0059; SUM2:s019:p0266–0294); he scolds Zansetsu about food and rest because he wants to be needed (SUM2:s019:p0259–0264; SUM2:s053:p0577–0585); he is silent about what serves Zansetsu (before Hinagiku, SUM2:s016:p0029–0037; before all the travelers, SUM2:s036:p0145–0149). His cruelty is attested once (SUM2:s053:p0607–0617) and is not a rule. Held-out scene: the café, SUM1:s029:p0937–0976.
+*Model:* Published as [reconstruction model](AFS_TSUBAME_RECONSTRUCTION_MODEL.md), bounded. Six rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 32. Fugeki Tōko
 
@@ -596,7 +596,7 @@ He is seen in the raid, in the elevator, in the waiting talk, with Hinagiku in h
 
 *Largest gaps and what would reopen the question:* Almost everything concerns one person. How he leads others and what he says after the defeat is missing. An interrogation or a scene with a former companion would reopen the decision.
 
-*Model:* Bounded to his attendance on Misuzu during operations. Rules: he objects on grounds of risk or money (SPR1:s041:p0208–0212; SPR2:s031:p0250–0274); he goes along once overruled (SPR1:s041:p0208–0213; SPR2:s030:p0817–0840); he keeps the real reproach silent (SPR2:s030:p0775–0832; SPR2:s033:p0850–0870†); he uses deadly violence for Misuzu's sake (SPR2:s030:p0741–0764) and against a taunt in the fight (SPR2:s033:p0972–0979). No ordinary situation is told. Held-out scene: SPR2:s033:p0844–0876.
+*Model:* Published as [reconstruction model](AFS_MIKAMI_RECONSTRUCTION_MODEL.md), bounded. Four rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 35. Nagatsuki Reiko
 
@@ -690,7 +690,7 @@ On the day of the accident she weeps, looks at Kaya with resentment and does not
 
 #### 42. Evan Bell
 
-`AFS-P-EVAN-BELL`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL_BOUNDED. State: Evan Bell@AUT2.
+`AFS-P-EVAN-BELL`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Evan Bell@AUT2.
 
 He is shown receiving the visitors in his branch of the church and during the attack on it, at home on the telephone and with his secretary, and in the forest before the village in which Jude's group hides, twice with a view from within. He is unctuous to those he needs, violent to a secretary who cannot answer back, gentle to his dog, and proud of keeping his word to the two girls. No regret is shown. What speaks against the plain villain is narrower. By his own word and Chloe's he keeps his promises and repays obedience (AUT2:s027:p0390, p0399–0401), though the narration calls this a way of binding a child whose innocence he has used (AUT2:s027:p0396–0398), and he explains his hatred by the wife and child who left him, for which he blames Jude alone (AUT2:s027:p0036).
 
@@ -698,7 +698,7 @@ He is shown receiving the visitors in his branch of the church and during the at
 
 *Largest gaps and what would reopen the question:* His beginnings and the first sale of an Agent's route are known from Jude's inquiries only. His conduct as a prisoner is not told; a trial would call for a new assessment.
 
-*Model:* Rules: he shifts the burden in respectful words onto someone else, even where he grants that the responsibility is his (AUT1:s036:p0280–0335; AUT2:s027:p0381–0405); he flatters and repays those whom he needs (AUT2:s022:p0300–0322; AUT2:s027:p0334–0344; AUT2:s027:p0395–0405); he strikes or bullies those below him when he is balked (AUT2:s022:p0333–0339; AUT2:s027:p0378; AUT2:s027:p0469–0473); he counts his son as a cost (AUT2:s022:p0340–0347; AUT2:s027:p0034–0054). An ordinary situation is lacking: the evening at home is the night on which he passes on the order to set out (AUT2:s022:p0285–0347), and so the model stays bounded. Pressure: the forest. Held-out scene: the raid on the branch of the church, AUT1:s036:p0859–0868.
+*Model:* No model is published. One was written and dropped after the audit, because only three rules kept two distinct occasions. Three patterns recur in what is told of him: made answerable, he brings another person into the guilt (AUT1:s036:p0294–0311; AUT2:s027:p0383–0405); he agrees politely with Chloe, whose power he needs, and has his way (AUT2:s022:p0295–0319; AUT2:s027:p0379–0417); and he gave his son two dangerous posts in the hope that he would die (AUT2:s027:p0037–0041; AUT2:s048:p0116–0117). The first two need the same forenoon in the forest, and nothing can be said of an ordinary day, of his conduct toward equals or his former family, or of his behavior as a prisoner.
 
 #### 43. Yijun
 
@@ -726,7 +726,7 @@ On the mountain he speaks with open anger about the officials, falls silent when
 
 #### 45. Chloe
 
-`AFS-P-CHLOE`. Portrait: COMPLETE_AT_BOUNDARY. Model: MODEL_BOUNDED. State: Chloe@AUT2.
+`AFS-P-CHLOE`. Portrait: COMPLETE_AT_BOUNDARY. Model: NO_MODEL. State: Chloe@AUT2.
 
 By telephone, in the forest and at the second meeting she is boastful with Yijun, quick to admit a fault when Louise is hurt by it, outspoken toward Evan until he turns her friend and her rank against her, and in tears before the visitors. The spoiled child is excluded by the question whether heroes do such things, by the public promise to take responsibility, and by her pleading for Louise.
 
@@ -734,7 +734,7 @@ By telephone, in the forest and at the second meeting she is boastful with Yijun
 
 *Largest gaps and what would reopen the question:* Her parents appear in one report by Louise, and her power is seen only in this conflict. Any later scene, especially with a new adviser in place of Evan, would call for a new assessment, since she is a child and will change.
 
-*Model:* Bounded to one night and the following day, when she has been under Evan's influence; the occasions are separate scenes but close together. Rules: she claims rank first and thinks afterward (AUT2:s027:p0103–0149; AUT2:s027:p0183–0196; in small, AUT2:s044:p0088†); she corrects herself when Louise, or the result itself, shows her whom she has hurt (AUT2:s027:p0272–0281; AUT2:s027:p0458–0467; but to the reproach about Daphne she answers with an excuse, AUT2:s044:p0114–0117†); fear for Louise weighs more than anything else (AUT2:s027:p0390–0419; AUT2:s027:p0553–0556); she wants to be the hero who takes the risk (AUT2:s022:p0300–0320; AUT2:s027:p0461–0467; AUT2:s027:p0595). With Louise she then leaves her post and goes to the ruin to help (AUT2:s044:p0145–0151†). Test scene: AUT2:s044:p0087–0151.
+*Model:* No model is built. All her conduct that is shown belongs to one night and the following day. With the only possible test scene set aside, three rules keep two occasions each: her fear for Louise, the hero who takes the risk upon herself, and the objection that ends in obedience (AUT2:s022:p0300–0320; AUT2:s027:p0103–0149, p0272–0281, p0390–0419, p0458–0467, p0553–0595). A scene in her own country on an ordinary day would reopen the question.
 
 #### 46. Louise
 
@@ -1044,12 +1044,9 @@ He blames her for the abduction in Kashū, enjoys her discomfort about her famil
 
 ## Open points
 
-- **Held-out scenes.** They test a model only if they are not used to form its rules. The portraits do discuss them, because a portrait without them would leave out a part of the person. The author of a model and the person who predicts from it are therefore given neither the portrait nor this register. Where a held-out scene is also cited in an entry as evidence for the portrait or for a rule, the model has to be built without it.
-- **Test scenes with a short reach.** The luggage at the inn (Sanekazura and Shirahagi) is ten lines long. The order to Seiran's men is nine paragraphs, all of them evidence for one of his rules. The first proposals for Ichizu and Taiga lay in the middle of one long scene or could reach none of the rules. The scenes named in the entries are therefore first proposals. Before a model is written, somebody who does not write it fixes the reserved scenes, counts the occasions that remain, and says which rules a scene cannot reach. For Ichizu and Taiga this has been done, and the entries give the result.
-- **Promotion of rules.** A retrospective test can promote a rule only where the scene lies in another book than the evidence. That holds for Rōsei, Ayame, Renri, Sanekazura and Shirahagi, and for one of the two scenes of Kaguya. With the scenes proposed here no promoted rule is to be expected for the others.
-- **Models that rest on little material.** Ichizu and Taiga are known from one book, and so are Sōshi, Kojirō and Chloe. Seiran's best test, the hearing in `SUM1`, is needed for three of his rules. The fifth rule for Zansetsu is supported only once outside its test scene. All these models should state the limit at the beginning.
-- **Children.** Nadeshiko, Liam and Chloe are bound to their age in the books. Their models should not be used for later years, and the long imagined future in `AUT2` is not evidence for Nadeshiko.
-- **Bounded models.** For Misuzu, Mikami and Evan Bell the ordinary day is missing, for Ichizu and Taiga everything outside one plan and its collapse, for Kojirō everything outside the friendship with Kaguya, and for Chloe everything outside one night and the following day.
+- **Worth of the models.** The models have shown no advantage in prediction, neither for six persons against a page of facts nor for two against readers who had only the openings of the scenes. They are ordered records of attested conduct and not instruments of prediction.
+- **Promotion of rules.** No rule is promoted. A second crew that has not read these documents could test the rules prospectively on later books.
+- **Children.** Nadeshiko, Liam and Kaya are bound to their age in the books. Their models should not be used for later years, and the long imagined future in `AUT2` is not evidence for Nadeshiko.
 - **Qualified persons nearest to the line, after the five named above.** Shungetsu, whose conduct after Kōbai's death is known from short remarks and reports, and Louise, whose evidence lies in one day.
 
 ## Limits of the assessment

@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Source register"
 artifact_id: AFS_SOURCE_REGISTER
 artifact_type: source_register
 series: agents-of-the-four-seasons
-version: "1.9"
+version: "1.10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -87,7 +87,7 @@ Admission means that every required participant inspected the listed range and t
 | AFS-JP-AUT2-W01 | s009–s052 (5,544 numbered paragraphs) | 17 | s001–s008 cover, color plates, title page, notice, contents; s053 afterword; s054–s059 forms, cover, colophon | [AUT2](checkpoints/AFS_AUT2_CHECKPOINT.md) |
 | AFS-JP-TWILIGHT-W01 | s009–s035 (6,220 numbered paragraphs) | 15 | s001–s008 cover, color plates, title page, notice, contents; s036 afterword; s037–s042 forms, cover, colophon | [TWILIGHT](checkpoints/AFS_TWILIGHT_CHECKPOINT.md) |
 
-In the contents of `SPR1`, ruby gives the surname 寒月 as かんげつ four times and かんづき once (s045:p0005). `SPR2` glosses it かんげつ again (s029:p0018). The project uses Kangetsu.
+The ruby gives the surname 寒月 as かんげつ 111 times in the eight books and as かんづき once (SPR1:s045:p0005). The project uses Kangetsu.
 
 ## Publisher identity references
 

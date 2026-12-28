@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Himedaka Sakura, character monograph"
 artifact_id: AFS_SAKURA_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -203,7 +203,7 @@ The table draws together what the scenes support. It has not been tested against
 | A person who harmed Hinagiku is in her power | She humiliates or terrifies him, and keeps the worst from Hinagiku; so far orders and the prisoner's usefulness have kept her from killing | Hinagiku is present and forbids it; then she holds back, with threats | `SPR2:s036:p0034–0109`; `SPR2:s033:p0982–0992`, `SPR2:s033:p1235`; `SUM2:s047:p0270–0294` |
 | Help is offered by people she distrusts | She takes it, keeps them at a distance and calls it using them | The helper has acted for Hinagiku at his own cost; then respect grows. One official who used Hinagiku's case as an argument is reported to have been shown her blade | `SPR1:s035:p0108`; `SPR1:s039:p0321–0324`; `SUM1:s029:p0246–0263`; `AUT1:s012:p1082` |
 | Hinagiku might be hurt by a piece of news | She holds it back or gives most of it | Hinagiku asks directly, or the matter becomes urgent | `SPR1:s045:p0788–0789`; `SPR1:s039:p0720`; `SUM2:s016:p0034–0037` |
-| She is praised or courted | She turns red, denies, scolds | The praise comes from Hinagiku; then she is embarrassed and pleased | `SUM1:s029:p0044–0046`, `SUM1:s029:p0197–0205`; `TWILIGHT:s033:p0054–0068` |
+| She is praised or courted | Before Itechō she turns red, denies or falls silent; Rōsei she scolds | The praise comes from Hinagiku; then she is embarrassed and pleased | `SUM1:s029:p0044–0046`, `SUM1:s029:p0197–0205`; `TWILIGHT:s033:p0054–0089` |
 | Her own future is at stake | She calculates its use to Hinagiku and leaves herself out | Hinagiku or Itechō says plainly that they do not want it | `SUM1:s050:p0590–0609`; `SUM2:s022:p0114–0119`; `SUM2:s053:p0326–0398`, `SUM2:s053:p0511–0529` |
 | She has wounded somebody she likes | Shortly afterwards she sees it and apologizes, briefly and awkwardly | The person belongs to those who gave up Hinagiku | `SPR1:s015:p0123–0126`; `SUM2:s022:p0197–0222`; `TWILIGHT:s018:p0704–0705` |
 

@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Reconstruction specification"
 artifact_id: AFS_RECONSTRUCTION_SPECIFICATION
 artifact_type: character_reconstruction_specification
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -84,7 +84,7 @@ Outcomes are `SUPPORTED`, `PARTLY_SUPPORTED`, `CONTRADICTED`, `NO_DIAGNOSTIC_OPP
 5. **Audit.** Every rule is compared with its passages in the complete text and with passages that the author has not cited. Triggers and acts are judged separately.
 6. **After the test.** A rule that fails is bounded, marked or withdrawn, and the failure stays in the record. What a reserved scene shows may be added only as "learned from the test".
 
-A model may be published without a demonstrated gain in prediction. It then says so in its first paragraph and is offered as an ordered record of attested conduct with its limits. A model that keeps fewer than four rules with two occasions after the audit is not published.
+A model may be published without a demonstrated gain in prediction. It then says so in its first paragraph and is offered as an ordered record of attested conduct with its limits. A model that keeps fewer than four rules with two occasions after the audit is not published. A rule that almost anybody in the same place would follow does not count toward the four. An occasion that is only reported counts and is named as a report.
 
 ## Distance
 
@@ -104,3 +104,4 @@ A prediction states how far it goes from the text: D0 for a situation that is sh
 
 - 1.0, 2026-12-28: first version, made at the third architecture and ledger review after the last book of the run.
 - 1.1, 2026-12-28: the held-out test is described step by step, after a pilot with two models in which the author was kept from the reserved scenes and separate readers answered questions with and without the model. Neither model predicted better than its control. The rule for promotion is narrowed, and publication without a demonstrated gain is regulated.
+- 1.2, 2026-12-28: after the audits, what counts toward the four rules is stated: no rule that almost anybody would follow, and a reported occasion only if it is named as one. One finished model was not published for the first reason.
