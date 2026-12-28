@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: READBACK-2026-12-28N4
 ---
 
 # Public Narrative / Private Event Ledger
@@ -23,7 +23,7 @@ Track the difference among what happened, what institutions say happened, what m
 | PN-003 | The figure publicly seen is Nice. | Lin is abducted, trained, styled, and transformed through public Trust. | Public belief helps make the substitution physically real. | High |
 | PN-004 | Nice and Xiao Yueqing are a perfect couple. | Lin truthfully says she is not his girlfriend; he sincerely admires her as an inspirational public figure. | Audience rewrites truth into “Nice became hero to protect her.” | High |
 | PN-005 | Nice knows Xiao Yueqing's career intimately. | Lin knows 134 ads / 285m48s because he worked on the advertising. | Invisible labor authenticates the false public identity. | High |
-| PN-006 | Former boss is a ruined attacker blaming Nice. | His company has credible unpaid-revision/subcontracting grievances; he had also scapegoated Lin and later terrorizes workers. | Public story compresses distributed responsibility. | High |
+| PN-006 | Qishi blames Nice for the supplier's bankruptcy, the reported suicide of Lin and the exploitation of cheap labor. | Lin is in front of him. The Boss claims losses and unpaid compensation for changes. Juān jiě disputes a balance. His dismissal of Lin and his threats to workers stand. | Publicity gives a disputed account an audience and the living man a part in a story of his death. E01 [LL12](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll12--the-bill-and-the-appointment) corrects §4.7 and E01-E012. | High on attribution, liability open |
 | PN-007 | Live incident is organized terrorism. | Fear amplifier linked to `探照灯` is real; local labor grievance and boss's personal choices also remain causal. | Security frame is true but incomplete. | High |
 | PN-008 | Nice makes a spectacular comeback/new battle performance. | Lin is a novice replacement who nearly fails and recovers through personal conviction. | Authentic action is absorbed into brand continuity. | High |
 | PN-009 | Lin Ling has died by suicide (story used around former employer). | Lin is alive as Nice; his supposed death has almost no public attention. | Shows asymmetry between value of person and hero brand. | High |
