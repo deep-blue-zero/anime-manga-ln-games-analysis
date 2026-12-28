@@ -209,6 +209,51 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v08-reading` — V08 deep reading: rescuing Denji, the plea for 'our wish' and death in Hell](../../series/chainsaw-man/readings/CM_JP_V08_READING.md)
   - [`cm-voice-register` — Voice register V05–V06: CM-L-0035, 0049, Beam](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
+<a id="death-devil"></a>
+
+### Death Devil
+
+- Entity ID: `chainsaw-man:death-devil`
+- Entity aliases:
+  - Fami (en, ALTERNATIVE, ambiguous) — Former preferred name of this record. VIZ's Volume 18 listing uses Fami for the participant the story then names キガ (https://www.viz.com/manga-books/manga/chainsaw-man-volume-18/product/8310, web-search excerpt checked 2026-12-27; page not opened). Borrowed identity: a historical, ambiguous alias of the Death Devil, not the actual Famine Devil.
+  - Death Devil (en, TRANSLATION) — Project English rendering of 死の悪魔; not a checked publisher spelling.
+  - 死ーちゃん (ja, ALTERNATIVE) — Nickname she asks Denji to use, printed with ruby し on 死 at V22 i0188, per the V22 reading.
+  - キガ (ja, ORIGINAL_SCRIPT, ambiguous) — Katakana as printed, in the form キガちゃん (V14 i0020 and i0169–i0170; V14 reading). Borrowed name: V21 reveals it belongs to her younger sister, a different character. Kept as a historical, ambiguous alias of the Death Devil (V13-V20 usage).
+  - 死の悪魔 (ja, ORIGINAL_SCRIPT) — Devil title as printed in V21 (i0188 P1, ruby し, あく, ま), per the V21 reading.
+  - Kiga (ja-latn, TRANSLITERATION, ambiguous) — Project transliteration of キガ, the name the project's records use. Borrowed name: V21 reveals it belongs to her younger sister, a different character. Kept as a historical, ambiguous alias of the Death Devil (V13-V20 usage).
+  - chainsaw-man:fami (und, ALTERNATIVE) — Retired character_entity_id. Maps to chainsaw-man:death-devil by the owner's identity correction of 2026-12-28. Never reuse it for another individual.
+
+#### Subject: Japanese main manga (named Kiga in the story until V21 reveals her as the Death Devil)
+
+- Analysis subject ID: `chainsaw-man:death-devil@japanese-manga`
+- Series: `chainsaw-man`
+- Continuity: `japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - chainsaw-man:fami@japanese-manga (und, ALTERNATIVE) — Retired analysis_subject_id. Maps to chainsaw-man:death-devil@japanese-manga by the owner's identity correction of 2026-12-28.
+- Analytical coverage:
+  - `volume-13`: MANGA VOLUME: Volume 13: the then-unnamed student; conduct and speech.; continuity `japanese-manga`
+  - `volume-14`: MANGA VOLUME: Volume 14: conduct and speech; no interiority.; continuity `japanese-manga`
+  - `volume-15`: MANGA VOLUME: Volume 15: conduct and speech; her motives are self-report.; continuity `japanese-manga`
+  - `volume-16`: MANGA VOLUME: Volume 16: conduct and speech; her alignment with the massacre plan is open (CM-D-0069).; continuity `japanese-manga`
+  - `volume-18`: MANGA VOLUME: Volume 18: conduct and speech; no interiority. Her summoning limits are self-report.; continuity `japanese-manga`
+  - `volume-19`: MANGA VOLUME: Volume 19: conduct and speech; no interiority. Her alignment with Barem is open (CM-D-0085) and her contract account is unverified.; continuity `japanese-manga`
+  - `volume-21`: MANGA VOLUME: Volume 21 (Chapters 187–198): conduct and speech; no interiority. The reading identifies her as the Death Devil; her motive and aim stay open (CM-D-0091).; continuity `japanese-manga`
+  - `volume-22`: MANGA VOLUME: Volume 22: conduct and speech; no interiority. Her account of her successor and involuntary awakening is self-report; her stated care for civilization against her terror order is open (CM-D-0094).; continuity `japanese-manga`
+- Reviewed current evidence:
+  - [`cm-claim-ledger` — Claim ledger: CM-C-0103.v1 to v4; V15: CM-C-0123.v1; V18: CM-C-0103.v6 and 0159.v1; V19: CM-C-0103.v7 and dispute CM-D-0085; V21: CM-C-0103.v9 and 0196.v1, and dispute CM-D-0091; V22: CM-C-0103.v10, 0196.v2, 0199.v1 and 0207.v1, and disputes CM-D-0094 and 0099](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V13–V16: CM-S-0138 and directed ties, including CM-REL-0379 and 0421–0424; V18: CM-K-0251, 0252 and 0260, CM-REL-0549, 0550, 0571, 0572, 0583 and 0584; V19: CM-S-0138 update and CM-K-0261, 0262 and CM-REL-0667, 0668, 0673, 0674 and returning dyads CM-REL-0357, 0358, 0423, 0424, 0487, 0488, 0583, 0584; V21: CM-S-0138 (= CM-S-0191) update; V22: CM-S-0138 (= CM-S-0191) update, CM-K-0311, 0312 and 0320 and returning dyads CM-REL-0421, 0422, 0583, 0584 and 0765 to 0768](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-v13-reading` — V13 deep reading: the unnamed ringed-eye student around Yūko's revival and the Devil Hunter Club](../../series/chainsaw-man/readings/CM_JP_V13_READING.md)
+  - [`cm-v14-reading` — V14 deep reading: self-introduction as Kiga, plotting, the café probe by Yoshida](../../series/chainsaw-man/readings/CM_JP_V14_READING.md)
+  - [`cm-v15-reading` — V15 deep reading: recalling the Falling Devil, the pitch to Nayuta and steering Haruka Iseumi's association](../../series/chainsaw-man/readings/CM_JP_V15_READING.md)
+  - [`cm-v16-reading` — V16 deep reading: recruiting Asa and Yoru together inside Asa's apartment](../../series/chainsaw-man/readings/CM_JP_V16_READING.md)
+  - [`cm-v18-reading` — V18 deep reading: the figurine summoning and its limits, first injury, the safehouse binge and steering Denji through hunger](../../series/chainsaw-man/readings/CM_JP_V18_READING.md)
+  - [`cm-v19-reading` — V19 deep reading: telling Denji the contract terms and leading the group to the restaurant where the trap is sprung](../../series/chainsaw-man/readings/CM_JP_V19_READING.md)
+  - [`cm-v21-reading` — V21 deep reading: the café and park scenes, summoning the Falling Devil and the reveal that she is the Death Devil](../../series/chainsaw-man/readings/CM_JP_V21_READING.md)
+  - [`cm-v22-reading` — V22 deep reading: her account of her successor and awakening, eating and commanding the Famine Devil and the impostor, and telling Denji to call her Shī-chan](../../series/chainsaw-man/readings/CM_JP_V22_READING.md)
+  - [`cm-voice-register` — Voice register: CM-L-0114, 0117, 0131 and 0142; V18: CM-L-0169, 0171 and 0174; V19: CM-L-0180; V21: CM-L-0212; V22: CM-L-0219](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+
 <a id="denji"></a>
 
 ### Denji
@@ -297,21 +342,19 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v22-reading` — V22 deep reading: teaching the Famine Devil what fear is, the gravity shift, the trauma attack on Denji, the fight with Yoru and being turned into her clothes](../../series/chainsaw-man/readings/CM_JP_V22_READING.md)
   - [`cm-voice-register` — Voice register V15: CM-L-0125 and 0126; V21: CM-L-0215; V22: CM-L-0220](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
-<a id="fami"></a>
+<a id="famine-devil"></a>
 
-### Fami
+### Famine Devil
 
-- Entity ID: `chainsaw-man:fami`
+- Entity ID: `chainsaw-man:famine-devil`
 - Entity aliases:
-  - Death Devil (en, TRANSLATION) — Project English rendering of 死の悪魔; not a checked publisher spelling.
-  - 死ーちゃん (ja, ALTERNATIVE) — Nickname she asks Denji to use, printed with ruby し on 死 at V22 i0188, per the V22 reading.
-  - キガ (ja, ORIGINAL_SCRIPT, ambiguous) — Katakana as printed, in the form キガちゃん (V14 i0020 and i0169–i0170; V14 reading). Borrowed name: V21 reveals it belongs to her younger sister, a different character.
-  - 死の悪魔 (ja, ORIGINAL_SCRIPT) — Devil title as printed in V21 (i0188 P1, ruby し, あく, ま), per the V21 reading.
-  - Kiga (ja-latn, TRANSLITERATION, ambiguous) — Project transliteration of キガ, the name the project's records use. Borrowed name: V21 reveals it belongs to her younger sister, a different character.
+  - キガちゃん (ja, ALTERNATIVE, ambiguous) — The form of address she asks for at V21 i0182, per the V21 reading and the state ledger. Ambiguous: the Death Devil used it until V22 and confesses at V21 i0188 that she was borrowing it.
+  - 飢餓の悪魔 (ja, ORIGINAL_SCRIPT, ambiguous) — Self-introduction at V21 i0182, reading きがのあくま, per the V21 reading and the state ledger (CM-S-0232). Ambiguous because the V13-V20 story and project records apply this title to the Death Devil, who had borrowed the identity. The Latin preferred name Famine Devil is the project's English rendering, not a checked publisher form.
+  - Kiga-chan (ja-latn, TRANSLITERATION, ambiguous) — Project transliteration of キガちゃん, not an official spelling. Ambiguous for the same reason as the original.
 
-#### Subject: Japanese main manga (named Kiga in the story until V21 reveals her as the Death Devil)
+#### Subject: Japanese main manga (the actual Famine Devil, first shown in V21; not the Death Devil who borrowed her name)
 
-- Analysis subject ID: `chainsaw-man:fami@japanese-manga`
+- Analysis subject ID: `chainsaw-man:famine-devil@japanese-manga`
 - Series: `chainsaw-man`
 - Continuity: `japanese-manga`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
@@ -319,26 +362,14 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `volume-13`: MANGA VOLUME: Volume 13: the then-unnamed student; conduct and speech.; continuity `japanese-manga`
-  - `volume-14`: MANGA VOLUME: Volume 14: conduct and speech; no interiority.; continuity `japanese-manga`
-  - `volume-15`: MANGA VOLUME: Volume 15: conduct and speech; her motives are self-report.; continuity `japanese-manga`
-  - `volume-16`: MANGA VOLUME: Volume 16: conduct and speech; her alignment with the massacre plan is open (CM-D-0069).; continuity `japanese-manga`
-  - `volume-18`: MANGA VOLUME: Volume 18: conduct and speech; no interiority. Her summoning limits are self-report.; continuity `japanese-manga`
-  - `volume-19`: MANGA VOLUME: Volume 19: conduct and speech; no interiority. Her alignment with Barem is open (CM-D-0085) and her contract account is unverified.; continuity `japanese-manga`
-  - `volume-21`: MANGA VOLUME: Volume 21 (Chapters 187–198): conduct and speech; no interiority. The reading identifies her as the Death Devil; her motive and aim stay open (CM-D-0091).; continuity `japanese-manga`
-  - `volume-22`: MANGA VOLUME: Volume 22: conduct and speech; no interiority. Her account of her successor and involuntary awakening is self-report; her stated care for civilization against her terror order is open (CM-D-0094).; continuity `japanese-manga`
+  - `volume-21`: MANGA VOLUME: Volume 21, from her arrival in Chapter 195 to the end of the volume: conduct, speech and relationships; no interiority.; continuity `japanese-manga`
+  - `volume-22`: MANGA VOLUME: Volume 22: her consumption and subjugation by the Death Devil and her conduct under that command; thinner than Volume 21; no interiority.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger: CM-C-0103.v1 to v4; V15: CM-C-0123.v1; V18: CM-C-0103.v6 and 0159.v1; V19: CM-C-0103.v7 and dispute CM-D-0085; V21: CM-C-0103.v9 and 0196.v1, and dispute CM-D-0091; V22: CM-C-0103.v10, 0196.v2, 0199.v1 and 0207.v1, and disputes CM-D-0094 and 0099](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V13–V16: CM-S-0138 and directed ties, including CM-REL-0379 and 0421–0424; V18: CM-K-0251, 0252 and 0260, CM-REL-0549, 0550, 0571, 0572, 0583 and 0584; V19: CM-S-0138 update and CM-K-0261, 0262 and CM-REL-0667, 0668, 0673, 0674 and returning dyads CM-REL-0357, 0358, 0423, 0424, 0487, 0488, 0583, 0584; V21: CM-S-0138 (= CM-S-0191) update; V22: CM-S-0138 (= CM-S-0191) update, CM-K-0311, 0312 and 0320 and returning dyads CM-REL-0421, 0422, 0583, 0584 and 0765 to 0768](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
-  - [`cm-v13-reading` — V13 deep reading: the unnamed ringed-eye student around Yūko's revival and the Devil Hunter Club](../../series/chainsaw-man/readings/CM_JP_V13_READING.md)
-  - [`cm-v14-reading` — V14 deep reading: self-introduction as Kiga, plotting, the café probe by Yoshida](../../series/chainsaw-man/readings/CM_JP_V14_READING.md)
-  - [`cm-v15-reading` — V15 deep reading: recalling the Falling Devil, the pitch to Nayuta and steering Haruka Iseumi's association](../../series/chainsaw-man/readings/CM_JP_V15_READING.md)
-  - [`cm-v16-reading` — V16 deep reading: recruiting Asa and Yoru together inside Asa's apartment](../../series/chainsaw-man/readings/CM_JP_V16_READING.md)
-  - [`cm-v18-reading` — V18 deep reading: the figurine summoning and its limits, first injury, the safehouse binge and steering Denji through hunger](../../series/chainsaw-man/readings/CM_JP_V18_READING.md)
-  - [`cm-v19-reading` — V19 deep reading: telling Denji the contract terms and leading the group to the restaurant where the trap is sprung](../../series/chainsaw-man/readings/CM_JP_V19_READING.md)
-  - [`cm-v21-reading` — V21 deep reading: the café and park scenes, summoning the Falling Devil and the reveal that she is the Death Devil](../../series/chainsaw-man/readings/CM_JP_V21_READING.md)
-  - [`cm-v22-reading` — V22 deep reading: her account of her successor and awakening, eating and commanding the Famine Devil and the impostor, and telling Denji to call her Shī-chan](../../series/chainsaw-man/readings/CM_JP_V22_READING.md)
-  - [`cm-voice-register` — Voice register: CM-L-0114, 0117, 0131 and 0142; V18: CM-L-0169, 0171 and 0174; V19: CM-L-0180; V21: CM-L-0212; V22: CM-L-0219](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-claim-ledger` — Claim ledger V21: CM-C-0195.v1 on her debut, melee weakness and life-draining recovery; V22: CM-C-0195.v2 on her subjugation, pebble-throwing and survival](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V21: CM-S-0232, CM-K-0306 to 0309, CM-A-0270 to 0273 and 0275, CM-REL-0757 to 0762, 0765, 0766, 0769 and 0770; V22: CM-S-0232 update, CM-K-0311 and 0312, CM-A-0276 and 0277, CM-REL-0817 and 0818 and returning dyads CM-REL-0761, 0762, 0765, 0766, 0769 and 0770](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-v21-reading` — V21 deep reading: arriving as a transfer student to save her classmates, draining a classmate and ants to rebuild her body, the losing fight with the self-styled Chainsaw Man, naming herself the Famine Devil and confronting the Death Devil](../../series/chainsaw-man/readings/CM_JP_V21_READING.md)
+  - [`cm-v22-reading` — V22 deep reading: eaten and brought back under the Death Devil's command, slapping her before obeying, and the failed attempt to frighten passers-by with pebbles](../../series/chainsaw-man/readings/CM_JP_V22_READING.md)
+  - [`cm-voice-register` — Voice register V21: CM-L-0213, her pompous formal register breaking into panic and bribery; V22: CM-L-0225, her swings between comic whining and stiff obedience](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="fumiko-mifune"></a>
 
