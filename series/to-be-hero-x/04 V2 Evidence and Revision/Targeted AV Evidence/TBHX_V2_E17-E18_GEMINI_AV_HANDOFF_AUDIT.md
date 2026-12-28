@@ -7,16 +7,18 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 scope: E17–E18 Gemini V1 receipt, Johnnies/alien-material reconciliation, chronology, and bounded formal evidence
-source_boundary: Supplied reports, duplicated frozen analysis and derived witnesses; targeted native Bilibili stills; additional supplied 1 fps window pixels for cards, UI, notification and written music-credit evidence; current claim authority; initial intake without direct playback or audition. J1–19 add Mandarin WEB 1× listening, sampled sequences, native images, signal tests, credits and local translation checks
+source_boundary: Supplied reports, duplicated frozen analysis and derived witnesses; targeted native Bilibili stills; additional supplied 1 fps window pixels for cards, UI, notification and written music-credit evidence; current claim authority; initial intake without direct playback or audition. J1–20 add Mandarin WEB 1× listening, sampled sequences, native images, signal tests, credits and local translation checks
 created: 2026-10-25
 last_updated: 2026-12-28
-revision: FORM-2026-12-28J
+revision: PORTRAITS-2026-12-28L
 evidence_id: TBHX-AV-E17-001
 ---
 
 # E17–E18 Gemini handoff audit
 
-> **Current reading · FORM-2026-12-28J.** See [E24 Z83–88](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Use J6 to correct the attribution of the previous win in E17. Use J7–9 with the cuts between Ah Sheng, Little Johnny and Big Johnny. Use J12 with the activist naming Division and Vortex in E08 W407.875 and the aircraft visible with Vortex W1167.750 in E24. Raise the J15 identification of Shindig’s interlocutor to high retrospective confidence in Liu Zhen. Keep the possibility of other wearers.
+> **Current reading · PORTRAITS-2026-12-28L.** Read J13 with [J20](#j20--what-the-man-in-pink-calls-it) for Zac’s answer to Yan Mo. Retain J19 and the ruling on Vortex below.
+
+> **Earlier revision · FORM-2026-12-28J.** See [E24 Z83–88](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Use J6 to correct the attribution of the previous win in E17. Use J7–9 with the cuts between Ah Sheng, Little Johnny and Big Johnny. Use J12 with the activist naming Division and Vortex in E08 W407.875 and the aircraft visible with Vortex W1167.750 in E24. Raise the J15 identification of Shindig’s interlocutor to high retrospective confidence in Liu Zhen. Keep the possibility of other wearers.
 
 > **AV-2026-12-27F.** For current decisions use J1–19 below and [the direct review checkpoint](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md). The October intake and its matrix remain for comparison. J3 corrects the speaker of the historical claim about power. J11 distinguishes the notification, clock and public account. J19 records the twelve decisions.
 
@@ -457,3 +459,7 @@ Twelve checks. Use the short keys with `P2-CR-`. V picture sequence, A original-
 | T086 | M17-16, SUB-09 | G STRENGTHEN | J13, 17–18 | F16 | Confirm credits, relate the versions of the family song and the ending and distinguish the selections in the car. |
 
 The father who could not bring someone back to life knew that a smile sometimes needs a little help. The great achievement of his son is to get near enough to that enormous mouth to offer help and leave the other party room to answer.
+
+### J20 · What the man in pink calls it
+
+**PORTRAITS-2026-12-28L · `TBHX-AV-E17-001`.** Qualify J13. The issue is who answers Yan Mo. The correction is **Zac's**, in his executive role. Avoid inferring a separate manager from the earlier reference to an employee. Principal return to E18 `p18meet` as indexed above. WEB W716–733, Mandarin 1× with pictures at 1 Hz and individual native returns. Compare E14 W296–331 and E24 W454–462. W717 Zac, headband, pink and white, shorts. Big Johnny breaks away. Little Johnny calls after him. Yan Mo chuckles. N W722.125 the two executives flank the silent Ghostblade. `自由奔放`, freewheeling, says Yan Mo (W725.875). Pause. Three much lighter syllables, `是开放`, “it's openness.” Zac at the left edge, eyes half shut and mouth now open (W727.625, 727.958). Yan Mo's laughing apology, `记错了 记错了`, “remembered it wrong, remembered it wrong” (W731.500), comes over the shift in focus to Ghostblade. The held mouth at left extends beyond the reply. High confidence from the grouping, voices, expression change and continuity of this argument with RL13. This makes a policy dispute personal. It leaves open what his clients make of that promise. No change to J19's action count or to the earlier listening totals.

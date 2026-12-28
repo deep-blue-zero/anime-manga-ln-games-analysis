@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: PORTRAITS-2026-12-28L
 ---
 
 # Broadcast Order and Diegetic Chronology Ledger
@@ -913,6 +913,8 @@ The earlier episode sections remain valuable because they preserve what could be
 ### When the audience is told · AV-2026-12-21B
 
 Use [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) for these corrections to the earlier episode records. The October naming erratum stands, with speech now also checked.
+
+**PORTRAITS-2026-12-28L · [CY10](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs).** E08 items 4–9 compress the director’s conversation with Liu across the reporter’s story. Give the estimate of complexity at W434 to the director. The activist says “Glimmer Lab” to Liu at W417.375. In the home, guessing game with closed fists, luck or misfortune, naming and then the card game. The director intervenes over the money before `5年后` (five years later, W756.500). The rejection of payment at the counter follows. Another interval, six years at W1170.625, follows Luo’s proposal below. Keep the director’s estimate separate from Liu’s plans and both intervals separate from the count since the Downfall.
 
 - **E08 items 12–19, CH-E08-A/C/D.** Keep the childhood comparison qualitative. The proposal to break the spell precedes `6年后` (W1170.625). Performance follows. The outcome of the game comes back into view during the escape. The director’s threat falls *under* the credits (W1431–1455). Use the Mandarin dates in P2-CH-01 below over the Japanese-only caution.
 - **E09 items 5–18.** The driver startles awake before Luo invokes his own bad luck. During her first street performance the warm room interrupts Qīng's solitude. Use the paired E09/E24 audit for civilian X's coin. Qīng asks Ken to help find someone in Mandarin (W1080.875). Ken agrees (W1081.5–1083). The year card follows their discussion. **Withdraw item 18.** The radio introduces Lucky Cyan's music before her first concert (W1129–1131). It cannot establish that Luo hears the arena or the address. Between radio and arena the director leans in. Reserve the words at W1174.250–1177.042. The courtyard begins at W1329.667 with two further arena inserts. The red-eyed man at W1365.750 is the director.
