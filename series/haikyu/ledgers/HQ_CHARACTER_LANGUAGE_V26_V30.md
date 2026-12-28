@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V26 to HQ-COL-V30, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V26–V30 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 ---
 
 # Character, Relationship and Language Rows, volumes 26–30
@@ -323,3 +323,104 @@ Tie rows:
 | Washijō ↔ Ukai Ikkei, Ukai (0248, 0267), → Hinata (0294, 0324, 0347), Goshiki (0249), Shirabu (0263), Kageyama (0264), Tendō (0279); Tendō ↔ Sugawara (0278), → the pair (0328); Ōhira → Goshiki (0265); Semi ↔ Shirabu (0245); Saitō → Washijō (0336); Goshiki ↔ Hinata (0329) | Two schools and a contest of concepts; wishes to negate Hinata, who does not know it, and later speaks of a path of thorns for him; tells him to his face that without Kageyama he feels no value in him, keeps him as a ball collector and orders him to look (V24 i0041, i0056); asked about him, speaks of a hunger for height given “to us” (V25 i0063–i0064); scolds Goshiki most, because, says Ōhira, most is expected of him; finds Shirabu crafty and right for the school; would not have made Kageyama happy; lets Tendō guess for points; Tendō reads Sugawara, tells him so, and is undone by his announcement as the last of several doubts; the reserve admonishes the first setter and praises his dump; Tendō calls the pair goblins, as he was called; Saitō thinks that Washijō is trying to change; Goshiki enjoys Hinata's praise and asks why he does not play |
 | Ushijima ↔ Hinata, Kageyama (0225, 0275, 0287 to 0289, 0328, 0350), → Kageyama (0112), ↔ Oikawa (0224), Goshiki (0247, 0292), Tendō (0277, 0293), → his father (0276), ↔ Shirabu (0262, 0291) | Disliked Hinata's confidence, wanted to say “I am stronger than you” with one hit, and tells the pair by name that he will beat them next time; Hinata admires him and swears to reach the same stage, Kageyama to be called better than Oikawa; finds Hinata at the camp and asks what he is doing there (V24 i0084); is asked by him what he thinks when he receives (V25 i0040); has no use for a setter who does not serve him; is contradicted by Oikawa; takes Goshiki's ability for granted and counts on him; is asked by Tendō what nobody asks, and answers; took from his father the wish to be one in whom others believe; asked Shirabu to use him without mercy, confirms the limit, and charges him to bring out the others |
 | Kuroo ↔ Daishō (0306), → Nohebi (0318); Daishō → Nekoma and the men he provokes (0307); Numai ↔ Kuguri (0316), Daishō (0317); Ōmizu → his team (0320); Mika ↔ Daishō (0319) | Know each other's ways, and he defends Nohebi's strength before beaten opponents; counts Nekoma as of one kind with his team, which only the reader hears; thinks the younger man the better technician and is relieved that he minds the defeat, dislikes the word “foul play” that the captain takes for praise; wanted their means better used; is sorry to have called him dull, and found him cool |
+
+## Volume 29
+
+Arguments are in the [volume reading](../readings/HQ_COL_V29_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V29 unless marked V01 to V28.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-176 | 黒須法宗 | くろす のりむね i0008 | Kurosu Norimune | i0008; i0008 | Head coach (監督) of Inarizaki, 41 (i0152) |
+| HQ-SUB-177 | 小作裕渡 | こさく ゆうと i0184 | Kosaku Yūto | i0184; i0184 | Inarizaki, second-year, hitter, number 13, 181 cm; serves for Ōmimi |
+
+**Name records.** Given names now read, all at i0005: HQ-SUB-169 大耳練, おおみみ れん (Ōmimi Ren); HQ-SUB-170 銀島結, ぎんじま ひとし (Ginjima Hitoshi); HQ-SUB-171 赤木路成, あかぎ みちなり (Akagi Michinari). HQ-SUB-133 Mika is 山架美華, やまか みか (Yamaka Mika), third-year of Nohebi (i0189, profile). HQ-SUB-139 Hibarida is not named here; the man with goatee and teal tie is he by likeness (i0074; V24 i0061). Matsukawa Issei of Aoba Jōsai is named again, 松川一静, まつかわ いっせい (i0147). A school, 鬼田女学院, おにたじょがくいん (Onita Girls' School, i0167), owns the banner before the lamp. Not named: Hibarida's companion; two spectators, she in a white sweater and he in a navy jacket, who are not Mika and Daishō (i0106, i0155, i0157, i0167, i0178); two boys who laugh at Tanaka (i0095).
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0360 | Hinata | Is stirred by the twins' quick, not shown doubting himself; stopped, then scores off the block; stops Osamu once under orders and closes one side by a block remembered from Matsukawa; claims a share in a point he did not score; weeps at being taken off, i0050, i0066, i0077–i0080, i0117, i0138–i0149, i0164 | His thoughts on the copy are not told; he had forgotten his own plan, i0132 | CONTINUED, with one means of defence found by himself | 4.4; 4.6; 4.7; 5 |
+| HQ-CS-0361 | Kageyama | Uses Hinata as a lure without telling him; says that he is normal after the stopped quick; demands a higher ball of Tsukishima in the match; runs round the post for the last ball, i0024–i0028, i0071, i0102, i0185–i0186 | What he thinks of the copy is Ukai's reading, i0081 | CONTINUED; the demand of V25 in an official match | 4.1; 4.4; 4.5; 4.9 |
+| HQ-CS-0362 | Tsukishima | Had wanted to stop this quick and stops it; calls it easy to read; jumps for the higher ball and glares; names what Hinata lacks and what it costs him, i0085–i0087, i0098, i0102–i0105, i0131 | He tells Yamaguchi and not Hinata | CONTINUED | 4.4; 4.5; 4.7 |
+| HQ-CS-0363 | Azumane | Stiff when it matters, by his own word; an ace after the remembered exercise; one serve into the net; tries the held arm again and scores by a mistake, i0053–i0058, i0099, i0156–i0162 | He holds hits above three blockers to be impossible for him, i0155 | CONTINUED | 4.3; 4.8 |
+| HQ-CS-0364 | Sawamura, Nishinoya | The captain scores twice when others are watched, claps his team calm and digs lying down; the libero praises the place and not the contact, digs the hit down the line, i0022, i0024, i0038, i0122, i0142–i0146 | Nishinoya loses Atsumu's serve off his hands, i0036–i0037 | CONTINUED | 4.1; 4.2; 4.7 |
+| HQ-CS-0365 | Tanaka | Laughed at, blocked, and gets the point by letting the ball go; ends upside down against a wall for a lost ball, i0095–i0097, i0182 | He is not shown hearing the laughter | CONTINUED | 4.5; 4.9 |
+| HQ-CS-0366 | Yamaguchi | Loses his point to look at, reproaches himself, sees the bag, serves an ace, i0165–i0177 | The second serve is dug, i0181 | CONTINUED; the calm of V27 is shown to need its object | 4.8; 4.9 |
+| HQ-CS-0367 | Kinoshita | Serves well enough to bring the libero down, and is dissatisfied; thinks that chances are not equal; clenches his teeth in a smile at Yamaguchi's ace, i0109–i0112, i0121–i0124, i0179 | Whether the fist is his is only probable | CONDUCT; a thought about his own place | 4.6; 4.9 |
+| HQ-CS-0368 | Ukai, Takeda | The coach finds the steps, lends Hinata a part, lifts his own restriction; his estimate of the twins is overtaken while he speaks; he keeps his doubts to himself, i0033, i0058–i0060, i0113–i0115, i0119, i0131–i0133 | Kageyama's calm is read kindly by him, i0081 | CONTINUED | 4.2; 4.3; 4.6; 4.7 |
+| HQ-CS-0369 | Sugawara, Ennoshita, Shimizu, Yachi | Sugawara sees that Hinata is keen on receiving; Ennoshita reads two faces; Shimizu sees where the ball touched and what the quick resembles; Yachi fears for Hinata, i0021, i0044, i0072, i0105, i0163–i0164 | Yachi's fear is not borne out so far | CONTINUED | 4.1; 4.2; 4.4; 4.5; 4.8 |
+| HQ-CS-0370 | Tanaka Saeko, Shimada, Takinoue | She was vexed by the final and asks little of her drums; Shimada knows his pupil's routine and restores it, i0015–i0016, i0169–i0174 | An effect of the drums is not proved, HQ-CD-0145 | CONDUCT | 3; 4.1; 4.9 |
+| HQ-CS-0371 | Miya Atsumu | Imitates what he finds cool, thinks in Kageyama's place, scolds his brother for sparing himself, i0050, i0064–i0067, i0078, i0137 | Foresees the pair a second time and loses the point, i0078–i0080 | REVEALED | 4.2–4.4; 4.7; 5 |
+| HQ-CS-0372 | Miya Osamu | Puts knowledge in the place of trust; hits the quick four times with success; is stopped twice, made to hit the straight once; says that a match is long, i0035, i0045, i0052, i0117, i0137, i0142–i0144 | His “really did come” is less certain than his later words | REVEALED | 4.2; 4.3; 4.6; 4.7 |
+| HQ-CS-0373 | Ojiro, Suna, Ōmimi, Akagi, Ginjima | The ace hits above three blockers and cannot hold two serves that become aces; Suna measures Tsukishima by the match with Shiratorizawa; Ōmimi half sees through the lure, i0027, i0057, i0103, i0155, i0176 | Ojiro touches the net, i0136 | CONTINUED | 4.1; 4.5; 4.8; 5 |
+| HQ-CS-0374 | Kurosu | Teases Atsumu for being distracted; forbids his team to react to number 10, i0008, i0152 | None | NEW | 4.1; 4.8 |
+| HQ-CS-0375 | Akaashi, Bokuto | The one explains the lure and the copy and is envious; the other notices Tsukishima's run and the held arm, i0028, i0050–i0051, i0101, i0160–i0163 | The speaker at the foot of i0162 is probable only | CONTINUED | 4.2; 4.3; 4.5; 4.8 |
+| HQ-CS-0376 | Daishō, Yamaka Mika | He explains with hedges; she asks, and at last sees for herself, i0090, i0122, i0181–i0183, i0187 | None | CONTINUED | 4.5; 4.9 |
+| HQ-CS-0377 | Hibarida | Holds the copy for possibly good news, laughs at Kageyama's partner, sees Karasuno making the other side respond, i0074–i0076, i0151 | Identified by likeness | CONTINUED | 4.4; 4.8 |
+| HQ-CS-0378 | Hoshiumi and his teammate | Watch the smile, the ordinary serve and Hinata's hit, i0017–i0018, i0080 | Which of the two thinks what at i0017 is open | CONTINUED | 4.1; 4.4 |
+| HQ-CS-0379 | Kindaichi, Matsukawa | The one recognises the block and grumbles that Hinata had been a child of nature; the other sneezes in a train, i0126, i0142, i0147 | None | CONTINUED | 4.6; 4.7 |
+| HQ-CS-0380 | Amanai | Stands behind the mockers without a word, i0095–i0097 | Her match is not shown | CONTINUED | 4.5 |
+
+### Directed ties
+
+| ID | From → to (updates nnnn) | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0394 | Hinata → Kageyama (updates 0380) | Calls him an idiot in thought for passing over him; expects his praise for the block | i0028, i0118 | 4.1; 4.6; 5 |
+| HQ-REL-0395 | Kageyama → Hinata (updates 0381) | Hides him behind Sawamura and behind the runners without a word; calls the block and the pass flukes; sets to him in Karasuno's first attack drawn after the stop | i0024, i0077, i0118, i0145, i0149, i0159 | 4.1; 4.4; 5 |
+| HQ-REL-0396 | Kageyama ↔ Tsukishima (updates 0367) | A demand in large letters, a hit, a mutual stare instead of slapped hands | i0102–i0105 | 4.5; 5 |
+| HQ-REL-0397 | Tsukishima → Hinata (updates 0325) | Stops the ball that is also his; sees how he is worn down, and tells Yamaguchi; tells Ukai that Hinata thinks of nothing but speed | i0087, i0131, i0133 | 4.4; 4.7 |
+| HQ-REL-0398 | Ukai → Hinata (updates 0326) | Tells him that he can do it, gives him one of the twins, lifts the restriction, tells him not to get heated | i0070, i0107, i0113, i0132–i0133 | 4.4–4.7 |
+| HQ-REL-0399 | Ukai → Kinoshita (updates 0371) | Calls out his name and age and those of the receivers | i0110 | 4.6 |
+| HQ-REL-0400 | Ukai → Azumane (updates 0143) | Teaches him to make a fist and let go | i0054–i0055 | 4.3 |
+| HQ-REL-0401 | Yamaguchi ↔ Shimada (updates 0372) | Told him of the lamp out of joy; is given back his point to look at | i0169–i0174 | 4.9 |
+| HQ-REL-0402 | Miya Atsumu ↔ Osamu (updates 0388) | Tells him that the moment to attack must not be missed, is told that he is creepy, scolds him for slacking; is trusted as a fact and not as a person, by Osamu's own account | i0039, i0052, i0060, i0137 | 4.2; 4.3; 4.7; 5 |
+| HQ-REL-0403 | Miya Atsumu → Kageyama, Hinata (updates 0387) | Knows the one as a type and predicts him twice, once with success; finds the other's face disquieting and his spring terrific, nothing more | i0050, i0064–i0066, i0076, i0078, i0105, i0124–i0125 | 4.3; 4.4; 4.5; 4.6 |
+| HQ-REL-0404 | Hinata ↔ Miya Osamu | Stares at him, marks him, is found to give little resistance, and makes him hit the straight | i0062, i0117–i0127, i0141–i0144 | 4.3; 4.6; 4.7 |
+| HQ-REL-0405 | Nishinoya ↔ Hinata (updates 0373) | Praises his place; digs behind his block and asks whether it was meant | i0022, i0142, i0147 | 4.1; 4.7 |
+| HQ-REL-0406 | Hinata → Yamaguchi (updates 0209) | Asks him with tears in his eyes for ten points | i0164 | 4.8 |
+| HQ-REL-0407 | Daishō ↔ Yamaka Mika (updates 0319) | Explains the match to her; she repeats his words when she sees them come true | i0090, i0122, i0183, i0187 | 4.9 |
+| HQ-REL-0408 | Hibarida → Hinata | Sees another future for him than beside Kageyama, and calls him Kageyama's partner | i0075–i0076 | 4.4; 9 |
+| HQ-REL-0409 | Yachi → Hinata (updates 0108) | Fears that he will lose heart when his own quick is used against him | i0072 | 4.4 |
+| HQ-REL-0410 | Hinata → Matsukawa; Kindaichi → Hinata (updates 0330) | Hated his block most and uses it; the other recognises it with annoyance | i0139–i0142, i0147 | 4.7 |
+| HQ-REL-0411 | Tanaka Saeko → the players (updates 0116) | Holds that they go forward on their own | i0016 | 3; 4.1 |
+| HQ-REL-0412 | Kurosu → his team | Teases, forbids, compares opponents with dogs; Atsumu notes to himself that dogs come up often of late | i0008, i0152 | 4.1; 4.8 |
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0344 | 必殺技 (“certain-kill technique”), 〝本家〟 (“‘original house’”) | Yachi and a spectator of the pair's quick; an announcer when it is stopped | i0067, i0072, i0106 | 4.3; 4.4; 6 |
+| HQ-L-0345 | 空気を整える (“to put the air in order”); 後ろ盾 (“backing”) | Saeko of the drums; title of chapter 252 | i0007, i0016 | 4.1 |
+| HQ-L-0346 | 見つける (“to find”) | Takeda of Ukai's step count; title of volume and of chapter 255 | i0033, i0069 | 3; 4.2 |
+| HQ-L-0347 | スタートライン (“starting line”) | Osamu of what the step count gives | i0035 | 3; 4.2 |
+| HQ-L-0348 | マネする (“to imitate”) | Atsumu of the pair's quick | i0050 | 3; 4.3 |
+| HQ-L-0349 | 経験値 (“experience points”) | Tsukishima of what Hinata lacks; title of chapter 258 | i0129, i0131 | 3; 4.7 |
+| HQ-L-0350 | 等しくない (“not equal”); 宇宙人 (“men from space”) | Kinoshita of chances and of opponents | i0111, i0123 | 4.6 |
+| HQ-L-0351 | 打たないでね, 打てないよね (“you won't hit, will you”, “you can't hit, can you”) | Matsukawa's words, as Hinata remembers them | i0141, i0147; V15 i0116 | 4.7; 6 |
+| HQ-L-0352 | ここまで来い (“come up to here”) | Lettering beside Kageyama as he sets Tsukishima | i0102 | 4.5; 6 |
+| HQ-L-0353 | 〝対応〟 (“‘respond’”), 飛び道具 (“projectiles”) | Hibarida, of who is made to respond and with what | i0151 | 4.8 |
+| HQ-L-0354 | 余裕 (“leisure, room to spare”) (extends the use at V28 i0158) | Daishō of what is lacking to those who run for a lost ball; Mika after him | i0183, i0187 | 4.9; 6 |
+| HQ-L-0355 | リセットの視点 (“viewpoint for resetting”) | Shimada and Yamaguchi | i0166, i0169 | 4.8; 4.9 |
+| HQ-L-0356 | 相棒 (“partner”) (extends HQ-L-0052 and its companions) | Hibarida of Hinata as Kageyama's | i0076 | 4.4; 9 |
+| HQ-L-0357 | 〝紛れる〟を解禁 (“lift the ban on ‘slipping in among them’”) (extends HQ-L-0305) | Ukai in the time-out; the verb over the runners | i0132, i0145 | 4.7 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0082 | Aoba Jōsai's players | A match on a small screen in a school room | Annoyance at a rival's fault, recognition of their own block | i0070, i0126, i0142, i0147 |
+| HQ-O-0083 | The Miya twins | A borrowed jacket, eaten food and a missed waking in Osamu's memory | Quarrels over small things beside a ball that arrives | i0052 |
+| HQ-O-0084 | Yamaguchi, Shimada | The day of the first match, in the hall, and nights in the car park | Praise, a detail told with pride | i0169, i0173–i0174 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0076 | Kinoshita | A serve, two thoughts on opponents and chances, a face at another's success | Home, reasons for playing | NOT_ASSESSED for modelling |
+| HQ-MC-0077 | Miya Osamu | Thought, memory of daily quarrels, defence of his economy, play under marking | His own aims | NOT_ASSESSED for modelling |
+
+### Moved out of the root view
+
+Text of the current view at the end of V28, replaced there in part under `HQ-TX-0029`, word for word.
+
+**State at the end of V28** (HQ-CS rows; the fuller paragraphs are in the V21–V25 and V26–V30 partitions). Karasuno have won their first match at the national tournament and are three points behind Inarizaki in the first set of the second. Hinata, 164.2 cm, reaching 333 cm (0283), slips in among the runners by his own proposal (0311), frees others by his early run and has reached two hits with the body (0326); he sees a small hitter who can do more, jumps higher than the opponents had thought him able to and forgets to hit, and scores after a swerve (0342). Kageyama, reaching 337 cm (0284), says that he does not get others' feelings (0312), measures each ball (0327), vouches for Hinata, and thinks that the sets will not fit his higher jump (0343). Tsukishima wished to fight to the end and told nobody (0252), asked for block practice himself (0288), sets with care and was exhausted late in the first match (0328); the booing leaves him amused (0346). Azumane served an ace at a chosen eighty per cent (0329) and serves into the net under booing (0346). Nishinoya practises the overhand pass (0302, 0315) and uses it for a returned ball (0332); Kinoshita, who feared to serve, served out in his first official match found and is not content (0333). Yamaguchi calms himself by a chosen sign (0334). Tanaka works at his serve (0256), wants tact (0325), thinks that Amanai has left him behind, and will not lose (0345). Sugawara stands by the attack since V20 (0231) and served, set and saved in the last rally against Tsubakihara (0331); he and Ennoshita (0187) look after the others' calm (0320). Sawamura has dreamt that he is the club alone (0319), was tenser than he knew, and is woken by the hall's indifference (0344). Shimizu meets the fear that it all ends abruptly with “so what” and claims the front line for one hour (0317); Yachi catches the bag that she throws (0318). Ukai accuses himself of having limited Hinata (0290) and hides that he wants the match with Nekoma for his grandfather (0347), who is not very well (0348); Takeda holds all to be equally challengers (0347). Tashiro and Kurokawa have met the third-years (0357). Tsubakihara are beaten (0337 to 0340, 0359). Miya Atsumu is friendly to Kageyama and contemptuous of Hinata until the run (0353); Osamu, Ojiro and Suna each keep a time of their own at the serve (0354); Kita is captain off the court (0358). Hoshiumi rejects “although he is small” and is corrected by a teammate (0355). Amanai stands straight and means to win everything (0356). Bokuto has come back from a slump (0350); Akaashi, who found the words, tells teammates why (0349), and others scored without the ace (0351). Kuroo hides how grave the second day is (0352). Ushijima and Tendō are out of office (0258, 0260, 0291). Others: 0069, 0124, 0157, 0167, 0196 to 0198, 0200, 0243 to 0249, 0253 to 0255, 0259, 0262 to 0264, 0272 to 0282, 0285, 0289, 0292, 0294, 0296, 0298 to 0301, 0303 to 0309, 0323, 0330, 0335, 0336, 0341.

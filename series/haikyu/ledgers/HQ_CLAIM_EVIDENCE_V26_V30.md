@@ -285,3 +285,94 @@ Frozen before the unit was opened (`freeze.md` of the principal). Prior familiar
 Text of the current view at the end of V27, replaced there under `HQ-TX-0028`, word for word.
 
 **Questions for V28 and after.** The list with reasons is in [section 9 of checkpoint 05](../checkpoints/HQ_CP05.md#9-open-debts-and-questions); the test of each claim stands in its row. By situation: whether Azumane's delayed hit and Hinata's new jump come about in an official match; whether the high ball for Tsukishima was a slip (V27 i0164); whether a drawn look brings Hinata a clean pass, and whether anybody tells him what they saw (HQ-C-0065); whether the quick among several runners is repeated on purpose (HQ-C-0040); what Kinoshita does with his next serve; whether Hinata waits again and the pair speak of it; whether attacks with everybody go on; why Kageyama was rested in the final; what the school year costs the third-years; whether the match with Nekoma comes about; whether the answers to height hold against another tall team (0052). From before: Kyōtani's reason, Ennoshita's ambition.
+
+## Volume 29
+
+Arguments are in the [volume reading](../readings/HQ_COL_V29_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V29 unless marked V01 to V28.
+
+Quotations are EXACT_VERIFIED on the still image, enlarged where lettering was small, 2026-12-27.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0679 | i0010–i0018, i0025 | STATEMENT, thought, OBSERVATION | The drums and what they are for; Hinata's faint smile and an ordinary serve; 「だって奴らは勝手に進む」 (“because that lot go forward on their own”) | 3; 4.1; 8 |
+| HQ-E-0680 | i0019–i0022 | thought, OBSERVATION, STATEMENT | Hinata's place behind the block, the arms that miss, the foot; Nishinoya's praise of the place | 4.1; 9 |
+| HQ-E-0681 | i0023–i0028 | OBSERVATION, thought, STATEMENT | The set over Hinata to Sawamura; Ōmimi on the lure; Akaashi's explanation | 4.1; 4.2; 9 |
+| HQ-E-0682 | i0032–i0038 | STATEMENT, thought, OBSERVATION | Four and six steps; 「それは単なるスタートラインに過ぎないんやで」 (“that's no more than the starting line, you know”); the ace | 3; 4.2; 9 |
+| HQ-E-0683 | i0042–i0052 | OBSERVATION, thought, STATEMENT | The twins' quick; 「マネしたいやんか」 (“you want to imitate it, don't you”); Osamu on knowing and trust | 3; 4.2; 4.3 |
+| HQ-E-0684 | i0053–i0060 | OBSERVATION, STATEMENT | Exercise and ace; Ukai's estimate and the point that overtakes it | 4.3; 9 |
+| HQ-E-0685 | i0062–i0071 | thought, OBSERVATION, STATEMENT | Atsumu in Kageyama's place; the triple block; Kageyama: normal | 3; 4.3; 4.4; 9 |
+| HQ-E-0686 | i0072–i0076 | thought, STATEMENT | Yachi's fear; Hibarida's “good news”; 「ナルホドあれが影山の相棒かあ〜はっは!」 (“I see, so that's Kageyama's partner, ha ha!”) | 4.4; 9 |
+| HQ-E-0687 | i0077–i0080 | OBSERVATION, STATEMENT | A hand in Hinata's pupil; the ball off the block; 「見えてたな」 (“he could see, couldn't he”) | 4.4; 9 |
+| HQ-E-0688 | i0081–i0087, i0090, i0098 | thought, STATEMENT, OBSERVATION | Ukai on Kageyama's calm; Tsukishima's stop and three explanations of it | 3; 4.4; 4.5; 9 |
+| HQ-E-0689 | i0092–i0099 | OBSERVATION, STATEMENT | Tanaka laughed at, blocked, and the point; Amanai silent; Azumane's serve into the net | 4.5; 9 |
+| HQ-E-0690 | i0100–i0105 | OBSERVATION, STATEMENT | The higher set, 「ここまで来い」 (“come up to here”); Suna's judgement; the stare and its translation | 4.5; 5; 9 |
+| HQ-E-0691 | i0106–i0117 | STATEMENT, thought, OBSERVATION | Opinions on Hinata's block; “doing Inuoka”; the block of 18–18 | 3; 4.5; 4.6; 9 |
+| HQ-E-0692 | i0110–i0112, i0121–i0124, i0179 | STATEMENT, thought, OBSERVATION | Names and ages; 「チャンスは等しくない」 (“chances are not equal”); Kinoshita's face at the ace | 4.6; 4.9 |
+| HQ-E-0693 | i0118–i0127, i0131 | OBSERVATION, STATEMENT, thought | A ball past Hinata, another, a lost push; Tsukishima on experience | 3; 4.6; 4.7; 8 |
+| HQ-E-0694 | i0132–i0137 | STATEMENT, OBSERVATION | “Slipping in” allowed again; the net touch; the twins' quarrel | 4.7; 5; 9 |
+| HQ-E-0695 | i0138–i0149 | thought, OBSERVATION, STATEMENT | The search for the most hated block; the closed side; the attack of four; a share claimed | 3; 4.7; 9 |
+| HQ-E-0696 | i0151–i0152 | STATEMENT | Hibarida on projectiles; Kurosu: 「無視が一番応えんねん」 (“being ignored hits them hardest”) | 3; 4.8; 9 |
+| HQ-E-0697 | i0153–i0163 | OBSERVATION, STATEMENT | Ojiro above three; Azumane's held arm, 「ヤベッ」 (“oh no”), 22–22 | 4.8; 9 |
+| HQ-E-0698 | i0163–i0174 | STATEMENT, thought, OBSERVATION | Hinata keen on receiving, and taken off; lamp, banner and bag | 3; 4.8; 4.9; 9 |
+| HQ-E-0699 | i0175–i0187 | OBSERVATION, STATEMENT | Ace; the wall; Daishō on perseverance; Kageyama outside the antenna | 4.9; 8 |
+| HQ-E-0700 | i0026, i0046–i0047, i0068, i0088, i0108, i0128, i0148, i0168, i0188–i0191, i0196 | PARATEXT | Thanks, sketches, profiles, title picture, extra, author's note | 1; the facts used from them are named in 5 |
+
+Earlier pages reopened for these rows and for the reading: V03 i0145; V04 i0075; V11 i0061 to i0063; V15 i0116, i0117; V16 i0142, i0143; V19 i0193 to i0195; V21 i0162; V24 i0061, i0163; V25 i0164, i0167 to i0169, i0171; V26 i0027, i0036, i0037; V27 i0014, i0164; V28 i0158, i0169.
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0012.v15 | Kageyama's answers to what hitters want form a sequence, for which one condition was not found. Up to V24 he asks after their wishes (V05 i0036), offers to fit them unasked (V21 i0026) and asks a stranger how a ball was (V24 i0156). He grants wishes also in doubt: Tsukishima's, since one cannot tell which is better without trying (V07 i0115), a repeated one of Hinata's without a word (V13 i0142–i0144), and Hinata's run, although he had just decided to wait with the new quick (V11 i0081–i0084). He refuses what he holds to be impossible or useless (V04 i0138; V10 i0018–i0020), and works at the refused wish once Oikawa has turned it into a demand on his skill (V10 i0052, i0084). In V25, for the first time found, he says that he will not adjust, and gives Tsukishima higher balls that nobody has asked for; one is missed, one hit out (V25 i0164, i0167–i0171). In V29, in an official match, he sets him higher than usual on purpose, beside the lettering 「ここまで来い」 (“come up to here”), and Tsukishima hits above the block (V29 i0102–i0103); the attack is Tsukishima's own, the height is what nobody asked for. For the others he gives the ball that he thinks best, by Ukai's reading (V29 i0081). | high for the cases, moderate for a turn since V25 | HQ-E-0690, HQ-E-0688; rows of the versions before | He serves the attack throughout, and only his estimate of a ball changes; one hitter, one ball; the purpose rests on lettering without a balloon, and that the ball is higher is Suna's and an announcer's word | He makes such a demand of a second hitter, or after a demanded ball has failed in an official match he returns to fitting that hitter |
+| HQ-C-0047.v9 | The pair play an attack in which Hinata's eyes stay open and the toss stops at his highest point (V11 i0084–i0087). In official matches it scores and is also missed, blocked and dug (V12 i0107–i0125; V13 i0103, i0107, i0140–i0141; V14 i0141–i0142; V15 i0099–i0106; V18 i0044, i0055, i0061–i0065). A choice of place is certain where nobody blocks (V13 i0143–i0144); against a raised block it is uncertain (V12 i0119; V15 i0104–i0106), dug (V15 i0116–i0117), or made from a toss that had failed (V20 i0060–i0062). In free practice, without Kageyama, an ordinary set and a drawn look at the raised hand are followed by a hit past one blocker (V24 i0171–i0172, i0177). In V29, in an official match, after an isolated look with a hand drawn in his pupil, he scores off the hands of two raised blockers (V29 i0077–i0080); the ball does not go past them, no thought is given, and that he could see is an onlooker's word. In the same match the attack is shut by three (V29 i0066) and touched and lost (V29 i0121). | high for the cases, moderate for sight at V29 i0078, low to moderate for a choice of place against a block | HQ-E-0687, HQ-E-0685, HQ-E-0693 | Free places are accidents of the formation, and repetition explains the success; that he could see is an onlooker's word; Atsumu had foreseen the attack | He himself names the hand as his aim, or a series of such looks fails |
+
+No claim is new. Two proposals of the draft were considered and not entered; they have no number (HQ-R-0430).
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0419 | HQ-C-0012.v14 to v15 | REVISE; test met by its first alternative | From one practice match to an official one: a ball above Tsukishima's habit, on purpose. What nobody had asked for is the height; the attack is his own, and the demand had been announced in December and had failed (V25 i0167–i0171) | HQ-E-0690 |
+| HQ-R-0420 | HQ-C-0047.v8 to v9 | REVISE; test met in part | Added: match, isolated look with a hand in the pupil, two raised blockers, a point. Not met: a place chosen past the block, for the ball goes off the hands and no thought is given | HQ-E-0687 |
+| HQ-R-0421 | HQ-C-0065.v4 | PRESERVE; test touched, not met | He stands rightly before the hit and before a call, his arms miss, the foot saves; his thought names block and course, not an isolated look; Sugawara finds his receiving a little different and does not tell him | HQ-E-0680, 0698 |
+| HQ-R-0422 | HQ-C-0038.v5 | PRESERVE; cases on both sides | Unfavourable: the known steps do not save the point, Ukai's estimate is overtaken, the marking fails after one ball. Favourable: that ball. Kurosu refuses to answer what his players have noticed; it is near the test and does not meet it, since he keeps his read block for reasons of knowledge | HQ-E-0682, 0684, 0691, 0693, 0696 |
+| HQ-R-0423 | HQ-C-0040.v13 | PRESERVE; a case for each half | The quick alone is shut and touched, i0066, i0121; the attack of four scores with Sawamura, i0145–i0146; the run as a lure frees him, i0024, though Ōmimi half sees through it | HQ-E-0681, 0685, 0695 |
+| HQ-R-0424 | HQ-C-0018.v9 | PRESERVE; test touched, not met | Delight at a rally in which he neither scored nor touched the ball; but he claims a share in it, and he weeps at being taken off | HQ-E-0695, 0698 |
+| HQ-R-0425 | HQ-C-0010.v14, HQ-C-0035.v14, HQ-C-0067.v2 | PRESERVE; tests not met | 0010: no word of trust, no confidence withdrawn after the shut quick; “partner” is an outsider's word, i0076. 0035, 0067: i0102 is a case of the demand; Tsukishima glares and jumps | HQ-E-0685, 0686, 0690 |
+| HQ-R-0426 | HQ-C-0008.v9, HQ-C-0045.v6 | PRESERVE; tests not met | A serve into the net and a mishit meet no reproach; at Inarizaki a brother is scolded for sparing himself. Tsukishima names a wish to stop one attack and nothing about the club | HQ-E-0688, 0689, 0694, 0697 |
+| HQ-R-0427 | HQ-C-0048.v5 | PRESERVE; test for V26 to V30 not met in V29 | No failure of a call was found; six balls are played without a drawn call, two fall between two players. Table in section 8 of the reading | HQ-E-0697 |
+| HQ-R-0428 | HQ-C-0033.v2, HQ-C-0058.v3 | PRESERVE; touched, no test | Two substitutes for one serving turn each; Hinata's limited part is ordered and not chosen | HQ-E-0691, 0692 |
+| HQ-R-0429 | HQ-C-0002.v9, 0014.v14, 0056.v5, 0060.v3, 0062.v3, 0063.v1; dormant 0039.v2, 0041.v2, 0043.v2, 0054.v1 | PRESERVE, no test touched | None | None |
+| HQ-R-0430 | Two proposals of the draft without a number | NOT ENTERED | That Hinata finds his means in what others have done to him: one clear case without instruction; the marking is an order, the feint was taught to him (V11 i0062–i0063). That helpers from outside can only arrange conditions: as worded for all helpers it fails at Ukai's two orders | HQ-E-0691, 0694, 0695 |
+| HQ-R-0431 | Questions left by V28 | ANSWERED IN PART | The purpose of the drums is told and their effect is open; the higher jump and the idea of the rotation are not taken up; Atsumu's sets are answered three times, each once; a high ball for Tsukishima is demanded and succeeds | HQ-E-0679, 0688, 0690, 0691, 0695 |
+
+Propagation: the root view replaces HQ-C-0012.v14 by v15 and HQ-C-0047.v8 by v9. The trigger of HQ-DEP-0018 is met; see HQ-DEP-0019 in the [transaction partition](HQ_TRANSACTIONS_V26_V30.md).
+
+### Disputes
+
+HQ-D-0001: new cases, the sentences without a certain tail at i0071, i0080, i0132 and i0162 (HQ-VR-0114). HQ-D-0005: for Hibarida another setter can bring Hinata the ball, so that the setter, too, may be replaceable, and Hinata is Kageyama's partner (i0075–i0076); an outsider's words, open. The others: no new evidence.
+
+### Forecasts
+
+Frozen before the unit was opened (`freeze.md` of the principal). Prior familiarity makes their credit small.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0136 | The drums change something for Karasuno's servers, by the pages' own account | They are decoration, or the beat goes on working | Mixed: the aim is named and Hinata feels stronger, i0015–i0017; his serve is ordinary, and before the aces the pages put other things |
+| HQ-F-0137 | The first set ends in this volume and the match does not | The match ends, or the first set does not | Refuted: 23–23 in the first set, inferred, rally open, i0187 |
+| HQ-F-0138 | Hinata jumps in the new way and hits a ball in the match | The jump is put aside, or fails again | Not supported: no hit of his is called higher |
+| HQ-F-0139 | Inarizaki's twins use a combination in which Osamu sets or Atsumu hits | It stays a piece of practice | Refuted as worded: Atsumu sets and Osamu hits |
+| HQ-F-0140 | Tanaka has a scene of his own with a point, seen or tied to Amanai | The volume leaves him among others | Supported: i0095–i0097 |
+
+### Moved out of the root view
+
+Text of the current view at the end of V28, replaced there under `HQ-TX-0029`, word for word.
+
+| Live claim | Wording | Confidence |
+|---|---|---|
+| HQ-C-0012.v14 | Kageyama's answers to what hitters want form a sequence, for which one condition was not found. Up to V24 he asks after their wishes (V05 i0036), offers to fit them unasked (V21 i0026) and asks a stranger how a ball was (V24 i0156). He grants wishes also in doubt: Tsukishima's, since one cannot tell which is better without trying (V07 i0115), a repeated one of Hinata's without a word (V13 i0142–i0144), and Hinata's run, although he had just decided to wait with the new quick (V11 i0081–i0084). He refuses what he holds to be impossible or useless (V04 i0138; V10 i0018–i0020), and works at the refused wish once Oikawa has turned it into a demand on his skill (V10 i0052, i0084). In V25, for the first time found, he says that he will not adjust, and gives Tsukishima a ball that nobody has asked for (V25 i0164, i0167–i0169). Rival: he serves the attack throughout, and only his estimate of a ball changes. Test: in an official match he gives a hitter on purpose and unasked a ball above his habit, or he returns to fitting the habits. | high for the cases, moderate for a turn at V25 |
+| HQ-C-0047.v8 | The pair play an attack in which Hinata's eyes stay open and the toss stops at his highest point (V11 i0084–i0087). In official matches it scores and is also missed, blocked and dug (V12 i0107–i0125; V13 i0103, i0107, i0140–i0141; V14 i0141–i0142; V15 i0099–i0106; V18 i0044, i0055, i0061–i0065). A choice of place is certain where nobody blocks (V13 i0143–i0144); against a raised block it is uncertain (V12 i0119; V15 i0104–i0106), dug (V15 i0116–i0117), or made from a toss that had failed (V20 i0060–i0062). In free practice, without Kageyama, an ordinary set and a drawn look at the raised hand are followed by a hit past one blocker (V24 i0171–i0172, i0177). Rival: free places are accidents of the formation, and repetition explains the success. Test: the same in a match: a drawn look or thought chooses a place past a raised block, and the ball scores. | high for the cases, moderate at most for choice against a block |
+
+**Questions for V29 and after.** The list with reasons is in [section 9 of checkpoint 05](../checkpoints/HQ_CP05.md#9-open-debts-and-questions); the test of each claim stands in its row. By situation: whether Hinata jumps in the new way and hits, and what Kageyama does with his measure (V28 i0152; HQ-C-0012, HQ-C-0018); whether the supporters' beat disturbs Karasuno's next servers, Hinata first if the order holds, and whether Saeko's drums change anything (HQ-CD-0145); what Ukai's idea of the rotation is (V28 i0098); whether a call is passed over again (HQ-C-0048); whether Azumane's delayed hit succeeds; whether the high ball for Tsukishima was a slip (V27 i0164); whether a drawn look brings Hinata a clean pass, and whether anybody tells him what they saw (HQ-C-0065); whether the quick among several runners is repeated on purpose (HQ-C-0040); what Kinoshita does with his next serve; whether Hinata waits again and the pair speak of it; whether attacks with everybody go on; why Kageyama was rested in the final; what the school year costs the third-years; whether the match with Nekoma comes about; whether the answers to height hold against another tall team (0052). From before: Kyōtani's reason, Ennoshita's ambition.

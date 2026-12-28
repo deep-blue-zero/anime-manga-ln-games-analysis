@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V26 to HQ-COL-V30, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V26–V30 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 ---
 
 # Visual Form and Colour Rows, volumes 26–30
@@ -121,5 +121,41 @@ Arguments are in the [volume reading](../readings/HQ_COL_V28_READING.md); sectio
 | HQ-VX-0151 | i0161 | A ball played against the block to begin again, as Bokuto taught it, V11 i0038–i0039 | Here by a setter | 4.8 |
 | HQ-VX-0152 | i0178 | The eight seconds of V16 i0014–i0015 | There they calm the server, here they press on the receivers | 4.9 |
 | HQ-VX-0153 | i0121, i0171–i0172 | Sawamura's 「燃える…!」 (“that fires me up…!”) and Hinata's shiver with a grin, each at what should weigh on them | Azumane is only afraid, i0098 | 4.6; 4.9 |
+
+No modality debt.
+
+## Volume 29
+
+Arguments are in the [volume reading](../readings/HQ_COL_V29_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V29 unless marked V01 to V28.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0151 | i0107, i0112–i0115 | Ukai's order to mark Osamu is hinted at in a memory, and its content told only after the serve of the rally that it concerns | What Hinata has been told stays open for six pages | Serial habit (extends HQ-VF-0150 and earlier rows) | 4.6; 7 |
+| HQ-VF-0152 | i0042–i0045 | Place, moment and angle of Atsumu's set in separate panels; at i0045 four faces in strips of like width, Osamu, Atsumu, Kageyama, Hinata | The twins and the pair stand as equals beside each other | None | 4.2 |
+| HQ-VF-0153 | i0084 | Tsukishima in three nearly equal frames in which little but the eyes moves | His waiting takes time while the set is made | A common device | 7 |
+| HQ-VF-0154 | i0141–i0147 | The words of the remembered blocker stand on black, his name follows only at i0147 | The reader looks for the owner while the block works | Kindaichi's sound at i0142 gives a hint | 4.7 |
+| HQ-VF-0155 | i0030, i0082, i0156 | Points left out: three before 9–7, given by cheering only, four of the five before 17–14, two before 22–21, in each gap points of both sides, and Inarizaki ahead after it (extends HQ-VF-0089, HQ-VF-0144) | The set is told by its turns | Lack of room is not excluded | 2 |
+| HQ-VF-0156 | i0186–i0187 | The volume ends with a ball in the air while Shimada runs below | The ball that has not dropped yet, of which Daishō spoke at i0183, becomes the end | Serial habit | 4.9 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0112 | i0009–i0010, i0016–i0017 | Karasuno's drums in black brush strokes, 「どん」 (“boom”), 「たかたっ」 (“rat-a-tat”); Inarizaki's band and drum in outlined blocks | Neither covers the other; an effect on play is not drawn | 4.1; 7 |
+| HQ-VR-0113 | i0102 | 「ここまで来い」 (“come up to here”) in large letters without a balloon beside Kageyama's face | Whether it is spoken is open; it is given to him by the picture | 4.5; 6 |
+| HQ-VR-0114 | i0071, i0080, i0132, i0162 | Balloons without a certain tail: relief at a human setter, “he could see”, “you'd forgotten”, “something new” | Speakers are inferred from the sequence; HQ-D-0001 | 4.4; 4.7; 4.8; 8 |
+| HQ-VR-0115 | i0028, i0052, i0080, i0144 | Emphasis dots over “how it looks”, “know”, “could see”, “was made to hit” (extends HQ-VR-0110) | They stand elsewhere too, i0075, i0123, i0131 | 6 |
+| HQ-VR-0116 | i0167, i0171 | The sounds of the hall fill the picture when the lamp is missing | The booing is Inarizaki's custom in any case | 4.8; 4.9 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0082 | i0032–i0033, i0054–i0055, i0112–i0114, i0169 | Dark blue page ground for the inn, the night practice, the talks on the bench and in the time-out, and the day before (extends HQ-VC-0081) | Black stands beside it, i0165–i0167 | 7 |
+| HQ-VC-0083 | i0009–i0010, i0016–i0017 | Black for one side's sounds; red, pink or turquoise for the other's | Within these pages only | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0154 | i0078 | A palm in Hinata's pupil, as at V24 i0172 | There an ordinary set in practice, one blocker, and a hit past the hand; here a match, two blockers, and a ball off the hands | 4.4; 7 |
+| HQ-VX-0155 | i0020, i0034, i0094 | A darker second figure for a place just left (extends HQ-VX-0137) | A second figure is not a second person | – |
+| HQ-VX-0156 | i0141–i0142, V15 i0116–i0117 | Matsukawa's sentence and block again, now with Hinata's hands | Matsukawa had posted a man on the line; here no agreement is drawn | 4.7 |
+| HQ-VX-0157 | i0173–i0174, V27 i0014 | The carrier bag under a lamp in the car park | At V27 it is told as a lesson, here it comes into the hall | 4.9 |
+| HQ-VX-0158 | i0072, V16 i0142 | Hinata's “if I'm there, you're the strongest” | Kageyama had said the like to him, V03 i0145 | 4.4 |
 
 No modality debt.

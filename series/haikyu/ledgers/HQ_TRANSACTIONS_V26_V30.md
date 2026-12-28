@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V26 to HQ-COL-V30, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V26–V30 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 ---
 
 # Transactions and Checkpoints, volumes 26–30
@@ -157,3 +157,51 @@ All other outcomes are unchanged. Evidence has grown for Hinata (HQ-RG-0111), Ka
 ### Dependencies
 
 No claim version changes, and no new dependency is opened. HQ-DEP-0018 stays OPEN with the versions listed under Volume 27. HQ-DEP-0016 is unchanged and OPEN.
+
+## Volume 29
+
+Arguments are in the [volume reading](../readings/HQ_COL_V29_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V29 unless marked V01 to V28.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0029 | HQ-COL-V29 / HQ-WV-0029 | 2026-12-28 | ACCEPTED |
+
+### Record of transaction 0029
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V28 (`HQ-TX-0028`). Exit: end of V29, i0187 for the main story and i0197 for the volume. Chapters 252 to 260 |
+| Principal | 197/197 page images as 99 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. After the review the pages i0001 to i0191 and i0195 to i0197 were opened once more in groups for the text. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V26_V30.md) |
+| Collective-action specialist | All 99 composites, some fifty pages enlarged; searched the accepted readings and ledgers for Matsukawa and for the commit block, without opening earlier page images. Did not open the other participants' folders |
+| Critical reviewer | All pages as composites in stage 1, some thirty enlarged; then the draft, the freeze, the action check and the specialist packet, with the pages reopened for the findings; the notes were not read. Sample of twenty-five passages: 16 right, 5 clearly wrong, 3 imprecise, 1 with an omission; a sixth error outside the sample (i0072). Twenty-three rows of the specialist's table of calls, all right. Earlier pages opened in V04, V11, V15, V21, V24, V25, V26, V27 and V28 |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, seven major and twenty-one minor findings; the major ones were settled on reopened pages, and none is rejected. M1, no touch of Hinata's is shown at i0122. M2, Ōmimi and not Ojiro hits at i0135. M3, Azumane holds back his arm on purpose at i0160, and the contact fails after it. M4, three speakers corrected: Takeda (i0049), Hinata (i0072), Yachi (i0174). M5, Tanaka ends at a wall (i0182). M6, the main account is worded as a start and not the point, with the cases separated and the rival that novelty holds once. M7, help from outside is described in two forms, so that Ukai's orders fit; that Hinata left the line on purpose is not claimed. Qualified: the reviewer had not found to whom the sentence remembered at i0072 was said; it is to Kageyama (V16 i0142–i0143). Specialist: section 10 of the reading |
+| New claims | None. New versions: HQ-C-0012.v15, HQ-C-0047.v9 |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 9, 10 and 11 as rewritten, the paragraph on knowledge and points in section 8, Hibarida's word “partner” (i0076), and the entries listed by hand, with old and new wording, in the working file `late_changes.md` |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2026-12-28, ACCEPT_WITH_LISTED_FIXES: seventeen replacements, ten in the reading, two in the character partition, one each in HQ-T-0152, HQ-PG-0397 and the root register of persons, two in this record. Stage 3 sample: forty passages, 1 wrong in the speaker (i0039, Atsumu and not Sawamura) and 1 with a wrong page (the cast, i0005 and not i0004); fifteen rows, 1 wrong in the order (HQ-T-0152) and 1 with an hour that no page gives (HQ-O-0084). Earlier pages opened for the verdict: V03 i0144, i0145; V15 i0116, i0117; V16 i0142, i0143; V25 i0167 to i0171; V28 i0168, i0169. The author reopened i0005, i0039, i0091, i0107, i0112 and i0113, which bear the reviewer out, and applied the fixes and all nine optional cuts, with the pointers of five rows. The new rows on actions, time, customs, expressions, ties and ordinary scenes that state an order, a time or a place in the match were then compared with their pages again. Beside HQ-T-0152 and HQ-O-0084 four rows were changed: HQ-T-0154 (that Matsukawa's train is in Miyagi and in the same hour is not given), HQ-G-0150 (the steps are counted in lettering without a balloon, not aloud), HQ-REL-0402 (Atsumu states that the moment to attack must not be missed, he does not ask for it) and HQ-VC-0082 (the dark ground also stands behind the talk on the bench), the last with its sentence in section 7 |
+| Outputs | The reading 1.0; the Volume 29 sections of the six partitions for V26 to V30; current views of the six root registers |
+| Retrieval check | Sections 2 and 4 to 8 of the reading were compared with the opened pages in groups of about ten; sentences that name a speaker, a hitter, a receiver or a blocker once more in the final text. For the new rows and the changed root entries the pages listed in the action check of the principal were opened again; the other rows and entries rest on the compared reading. Quotations in them were compared with the reading by program, and the longer quotations of the reading once more with the pages for wording and balloon breaks. Not compared: sections 9 to 11 sentence by sentence; the searches behind the table of calls; the wording of older rows and of the root text that this volume does not touch; the earlier volumes beyond the pages listed in the evidence partition |
+| Editorial check (contract 15.6) | Sample: the whole text. New names carry form, locator and transliteration; for かけす荘, the inn, no reading is printed. SOURCE_REQUIRED_ANONYMITY: Hibarida's companion, Hoshiumi's teammate, announcers, spectators and supporters without a caption. AMBIGUOUS_REFERENT left and marked: the list at the end of section 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | Scores that no page prints are inferred from those before and after and marked so (11–7, 11–8, 12–9, 13–11, 14–12, 21–20, 23–23). The wording of older claims rests on the partitions |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0114); HQ-DEP-0016; HQ-DEP-0019; the identifications left open in section 8. None blocks acceptance |
+| Early checkpoint | Not needed. Two claims get a new version, none is overturned, and none is new. The next regular checkpoint follows V30 |
+| Next operation | HQ-COL-V30 |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0133 | HQ-SUB-047 Kinoshita (replaces HQ-RG-0130) | DEFERRED_EVIDENCE, trigger met | He serves again in an official match, i0111–i0112, and thinks about opponents and chances, i0111, i0121–i0124; his face at Yamaguchi's ace, i0179 | Why he plays; home and lessons | A reason for playing, or an answer to Yamaguchi's ace in word or deed |
+| HQ-RG-0134 | HQ-SUB-137 Miya Atsumu with HQ-SUB-166 Miya Osamu (Atsumu taken out of HQ-RG-0108) | DEFERRED_EVIDENCE, grown | A match seen from near: imitation, forecast, scolding, i0050, i0064–i0066, i0137; Osamu on trust and on sparing himself, i0052, i0137 | Aims of their own; defeat or victory; life outside the game | The end of this match |
+
+All other outcomes are unchanged. Evidence has grown for Hinata (HQ-RG-0111), Kageyama (HQ-RG-0112), Tsukishima (HQ-RG-0113), Azumane, Yamaguchi, Ukai, Sawamura, Nishinoya, Tanaka (HQ-RG-0132) and Daishō (HQ-RG-0120). The study of Hinata and Kageyama (HQ-RG-0125) gains i0024–i0028, i0071–i0081, i0118 and i0149; the question of calls and of how a setter is read (HQ-RG-0124) gains the table in section 8 of the reading and Atsumu's two forecasts, i0064–i0066 and i0078–i0080.
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0019 | HQ-C-0008.v9, HQ-C-0010.v14, HQ-C-0012.v15, HQ-C-0014.v14, HQ-C-0018.v9, HQ-C-0035.v14, HQ-C-0038.v5, HQ-C-0040.v13, HQ-C-0045.v6, HQ-C-0047.v9, HQ-C-0048.v5, HQ-C-0056.v5, HQ-C-0058.v3, HQ-C-0060.v3, HQ-C-0062.v3, HQ-C-0063.v1, HQ-C-0065.v4, HQ-C-0067.v2 | Portraits of the QUALIFIED_PENDING subjects; specialist question HQ-RG-0124; relationship study HQ-RG-0125; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
+
+HQ-DEP-0018 is RESOLVED_WITH_ROUTE to HQ-DEP-0019: its trigger is met by HQ-C-0012.v15 and HQ-C-0047.v9, and no portrait or study had been written from the old versions. HQ-DEP-0016 is unchanged and OPEN.

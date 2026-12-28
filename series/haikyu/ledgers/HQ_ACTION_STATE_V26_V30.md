@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V26 to HQ-COL-V30, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V26–V30 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 ---
 
 # Collective Action and State Rows, volumes 26–30
@@ -308,3 +308,106 @@ Text of the current view at the end of V27, replaced there in part under `HQ-TX-
 **Attack.** *The new quick*, with Hinata's eyes open and a toss that stops at his highest point (V10 i0060–i0065), called minus tempo by the elder Ukai (V12 i0122–i0124), has won and lost points against every opponent since V12; Ukai's ban of V11 (V11 i0018) is neither lifted nor renewed. In the final it was stopped by Tendō and touched by Kawanishi in the fifth set (V21 i0121–i0122, i0144–i0147); against Date it scores once through the centre, touched, with two blockers keeping up (V25 i0112–i0114), once past two late ones and once it is touched and comes back (V26 i0043–i0044, i0058). The first at the national tournament is missed off Hinata's wrist (V26 i0186), others are too long and too high, and from 15–12 for Tsubakihara in the first set on the sets fit the hall (V27 i0007–i0011, i0020–i0023; HQ-CD-0139). From the back row it scores between two other hitters (V27 i0089–i0090). Choice of place and other runners: HQ-C-0047, HQ-C-0040. *The older quicks*: the 普通の速攻 (“ordinary quick”), told apart by a hand sign (V07 i0020–i0024), and the 変人速攻 (“freak quick”), last found played in V09 (V09 i0177). *The 同時多発位置差攻撃* (“simultaneous attack from several positions”, “synchro”) is used in V12 to V21 and also dug or blocked; Karasuno go on with it after a stop (HQ-G-0101), the libero may set it (HQ-G-0093), and the last point of the final is Hinata's, who slows his run from minus to first tempo and is one of five (V21 i0161–i0167). In V25 Hinata as a lure does not draw Date's block from Azumane (V25 i0102–i0104); of the ten attacks of the first set drawn with hitter and outcome three score, two of them quick balls to the middle blockers (HQ-A-0404 to 0413). In V26 he starts by his own proposal with the others or before them (HQ-G-0132), and the block comes late or goes with him: three such attacks score through Azumane and Sawamura (V26 i0030–i0031, i0038–i0041, i0059–i0061; HQ-CD-0133, HQ-CD-0134), and in V27 five more (V27 i0010, i0051–i0052, i0115, i0143, i0154). Kageyama then sets two balls higher than Tsukishima is used to; one is missed, one hit out (V25 i0167–i0171; HQ-C-0012, HQ-C-0035). *Also in use*: a ball tapped against the block to rebuild the attack (V14 i0111–i0113); hits off the blockers' fingers (V12 i0138–i0141); Nishinoya's jump toss (V11 i0100–i0102; V15 i0084–i0086); Kageyama's one-handed set, second-touch attack and jump serve (V15 i0093–i0094; V17 i0022–i0024; V20 i0058; V21 i0073–i0074); Azumane's jump serve (V12 i0025; an ace at a chosen eighty per cent, V27 i0159–i0160) and delayed hit (V25 i0164), of which no success is certain (V26 i0066–i0067; HQ-CD-0135); Tsukishima's delayed jump and feigned runs (V19 i0193–i0195; V21 i0094–i0098, i0145); Tanaka's sharp cross-court hit, only practised so far (V12 i0195).
 
 **Open.** Does the match with Nekoma come about? Why does Kageyama grow sharp (HQ-CD-0127; for his standstill, HQ-CD-0124)? Will his hitters come up to him in an official match (HQ-C-0012)? Does Azumane's delayed hit succeed (HQ-CD-0128, HQ-CD-0135)? Was the high set for Tsukishima a slip, and how does his exhaustion go on (HQ-CD-0142)? What does Kinoshita do with his next serve? Does Nishinoya use the overhand pass against a serve? What did Ushijima answer Hinata (V25 i0040)? Why does Washijō keep Hinata (HQ-CD-0120), and how would Saitō's sentence on him have ended (V24 i0170)? Does a drawn look bring Hinata a clean pass (HQ-C-0065)? Does Lev hold his arms still with Yaku behind him (HQ-C-0063)? Does Daishō's courtesy hold when it costs him something? Does Hinata wait again, and do the pair speak of it? Is the delayed run the cause of the last point beside the five runners (HQ-CD-0102, HQ-CD-0131)? Is the quick among other runners repeated on purpose (HQ-C-0040), and does it score past a raised block by a drawn choice (HQ-C-0047)? Does Hinata take over Nakashima's way of hitting? What is said at Karasuno after an error that costs an official match? Does Tsukishima find a reason (HQ-CD-0055, HQ-CD-0059)? Does Kyōtani play for the team, and what brought his return (HQ-CD-0077)? Are the costs named by Takeda felt later? Left open by past matches: why Kageyama changed places, which only Oikawa explains (HQ-CD-0103), and why he was rested (HQ-CD-0096); which touch tore Tsukishima's finger (HQ-CD-0097); whether Fukunaga's ball at 20–19 for Nekoma was out (HQ-CD-0118) and why a line call at 20–18 for Nohebi was reversed (HQ-CD-0111); and the older cases HQ-CD-0002, 0020, 0040, 0046, 0053, 0089, 0090 and 0091. The causes of the main turns in V06 to V27 that are not named here are contributory, or inferred from one account (rows HQ-CD-0026 to 0143 in the partitions).
+
+## Volume 29
+
+Arguments are in the [volume reading](../readings/HQ_COL_V29_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V29 unless marked V01 to V28.
+
+### Action movements
+
+The first set against Inarizaki from 7–4 on. Scores are written as on the board, Inarizaki first; “I” leads for Inarizaki, “K” for Karasuno.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0490 | i0013–i0014, i0018 | Ojiro serves; Tanaka receives with arm and shoulder; Kageyama sets in the jump, Hinata hits the quick | 7–5 I | None | 4.1 |
+| HQ-A-0491 | i0018–i0025 | Hinata serves; Ginjima hits; the ball passes Hinata's arms and jumps up from his foot; he runs forward, Kageyama sets past him | Sawamura scores on the right; 7–6 I | None | 4.1 |
+| HQ-A-0492 | i0030 | Three points in pictures of cheering | 9–7 I | The rallies | 2 |
+| HQ-A-0493 | i0031–i0038 | Atsumu takes four steps and serves; the receivers move forward; the ball flies off Nishinoya's hands | Ace; 10–7 I | None | 4.2 |
+| HQ-A-0494 | i0039–i0045 | Four steps again; Nishinoya gets under it; Azumane is touched by the block and dug by Akagi; Atsumu sets in the jump | Osamu scores past Azumane; 11–7 I, inferred | None | 4.2 |
+| HQ-A-0495 | i0053 | Atsumu serves hard; Sawamura digs, Nishinoya plays the second ball | Azumane scores past two; 11–8 I, inferred | None | 4.3 |
+| HQ-A-0496 | i0054–i0058 | Azumane serves after a remembered exercise | Ace off Ojiro's arms; 11–9 I | What brought it about, HQ-CD-0152 | 4.3 |
+| HQ-A-0497 | i0058–i0060 | Azumane serves; the ball is brought up with trouble; Atsumu sets in a leap | Osamu scores between Nishinoya and Azumane; 12–9 I, inferred | None | 4.3 |
+| HQ-A-0498 | i0061 | Tanaka hits off the block | 12–10 I | The rally before | 4.3 |
+| HQ-A-0499 | i0062–i0069 | Suna is blocked by Kageyama alone and Sawamura saves; from a bad pass Kageyama sets the quick; Ojiro, Suna and Osamu wait for it | Hinata is stopped; 13–10 I | Whether Kageyama was provoked, HQ-CD-0151 | 4.3 |
+| HQ-A-0500 | i0071 | The twins' quick; hand and ball miss each other | 13–11 I, inferred | The reason | 4.4 |
+| HQ-A-0501 | i0072–i0073 | The twins' quick again | Osamu scores past Tanaka and Hinata; 14–11 I | None | 4.4 |
+| HQ-A-0502 | i0077–i0080 | Ojiro hits, Nishinoya digs; Kageyama sets Hinata, Atsumu and Ōmimi are up | Off the block and beyond the end line; 14–12 I, inferred | Whether he aimed, HQ-C-0047 | 4.4 |
+| HQ-A-0503 | i0082–i0087 | At 17–14 I Atsumu's serve clips the net; Sawamura saves; the ball goes over, Ginjima gets under it; Atsumu sets Osamu | Tsukishima stops it; 17–15 I | Four of the five points before i0082 | 4.4 |
+| HQ-A-0504 | i0092–i0097 | Azumane serves; Tsukishima touches Ginjima's hit; Kageyama sends the ball to the far left; Tanaka hits against the block and twists out of the way of the returning ball | It falls outside; 17–16 I | None | 4.5 |
+| HQ-A-0505 | i0099 | After Inarizaki's time-out Azumane serves | Net; 18–16 I | None | 4.5 |
+| HQ-A-0506 | i0100–i0105 | Ginjima serves, Sawamura digs; Kageyama, nearly lying in the air, sets higher than usual | Tsukishima scores above Suna's hands; 18–17 I | That it was higher is the opponents' and an announcer's word | 4.5 |
+| HQ-A-0507 | i0109–i0118 | Kinoshita serves; Akagi goes down to it; Hinata jumps with Osamu before the set | Hinata's block; 18–18 | None | 4.6 |
+| HQ-A-0508 | i0120 | The twins' quick past Hinata's hands | 19–18 I | The beginning of the rally | 4.6 |
+| HQ-A-0509 | i0121–i0126 | Hinata's quick is touched by Ōmimi; Osamu hits past Hinata, Sawamura digs, Nishinoya leaps for the ball; Hinata and Osamu push at the net | Osamu presses it down; 20–18 I | Whether Hinata grazed the hit: not shown | 4.6 |
+| HQ-A-0510 | i0133–i0137 | Azumane blocked, Hinata plays the ball up; a second hit dug by Ginjima; Ōmimi off Kageyama's block; Sawamura's ball too near the net; Tanaka against Ojiro | The ball falls on Karasuno's side, but Ojiro has touched the net; 20–19 I | The second hitter, by his hair Tanaka | 4.7 |
+| HQ-A-0511 | i0138–i0146 | Kageyama serves; Hinata closes one side against Osamu, Nishinoya digs the hit down the line; Tanaka, Hinata, Azumane and Sawamura run together | Sawamura scores on the right; 20–20 | Whether Hinata counted on Nishinoya | 4.7 |
+| HQ-A-0512 | i0153–i0155 | Kageyama serves; Osamu digs, Akagi sends the ball up | Ojiro scores above Sawamura, Tanaka and Hinata; 21–20 I, inferred | None | 4.8 |
+| HQ-A-0513 | i0156–i0162 | At 22–21 I Tanaka receives Ojiro's serve; Hinata sets Azumane from below; Azumane holds back his arm and mistimes the hit | It falls between Ojiro and Akagi; 22–22 | Two points before it | 4.8 |
+| HQ-A-0514 | i0164–i0177 | Yamaguchi for Hinata; the lamp is hidden; Shimada holds up his bag; the serve turns away from Ojiro | Ace; 22–23 K | None | 4.8; 4.9 |
+| HQ-A-0515 | i0181–i0182 | Yamaguchi's second serve; a hit off the block of Tsukishima and Sawamura; Yamaguchi gets under it; Tanaka runs into the wall | 23–23, inferred | The hitter, probably Ōmimi | 4.9 |
+| HQ-A-0516 | i0184–i0187 | Kosaku serves for Ōmimi; Sawamura's reception flies far to the side; Kageyama plays it back from outside the antenna | Open; the volume ends with the ball in the air | The rest of the rally | 4.9 |
+
+The calls for a ball and the balls without a call are in the table of section 8 of the reading (HQ-C-0048).
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0149 | i0008–i0187 | The first set of the second-round match of 6 January from 7–4 I to an open rally at 23–23; boards from 7–4 to 22–23, the scores without a board are named in the rows above | High; 11–7, 11–8, 12–9, 13–11, 14–12, 21–20 and 23–23 are inferred |
+| HQ-T-0150 | i0032–i0034 | Ukai's explanation of Atsumu's steps, at the inn before this match; the hour is not printed | High for the order |
+| HQ-T-0151 | i0054–i0055 | Practice of Azumane's serve on an earlier night, date not given | High for the order |
+| HQ-T-0152 | i0106–i0107, i0112–i0115 | The order to mark Osamu is given to Hinata on the bench, where Ukai had called him (i0091, i0107, i0112), and the plan to the whole team at Inarizaki's first time-out (i0098, i0113–i0114); it is hinted at i0107 and told only after Kinoshita's serve | High for the bench; that this comes before the time-out is inferred from i0091 |
+| HQ-T-0153 | i0169, i0173–i0174 | The day before, on the first day of the tournament, Yamaguchi tells Shimada of the lamp; earlier nights with the bag on the pole and the net with green marks | High for the order |
+| HQ-T-0154 | i0070, i0126, i0142, i0147 | During the match Aoba Jōsai's players watch it in a room of their school; Matsukawa is drawn in a train, place and hour not given | High for the school room; the train by the order of the pages only |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0207 | What the drums are for: another sound beside the beat, a little order in the air, no push | Saeko, Shimada, Takinoue; the reader | That a player is told is not shown | i0015–i0016 |
+| HQ-K-0208 | Four steps for the floating serve, six for the hard one | Karasuno; Osamu, that they count | None | i0032–i0035 |
+| HQ-K-0209 | The set to Sawamura was made to look like one to Hinata | Kageyama; Ōmimi in part; Akaashi, as an inference | Hinata, before it was hit | i0024, i0027–i0028 |
+| HQ-K-0210 | The marking of Osamu is a makeshift for two rotations | Ukai, in thought; the reader | The team, which is told the plan with its reasons | i0113–i0115 |
+| HQ-K-0211 | The closed side is Matsukawa's block | Hinata; Kindaichi recognises it; the reader | Matsukawa; Nishinoya, who hears only of a block that Hinata hated | i0139–i0142, i0147 |
+| HQ-K-0212 | Osamu spares himself on some runs | Atsumu, who says so; Hinata hears the quarrel | None | i0137 |
+| HQ-K-0213 | Inarizaki are not to react to number 10 | Inarizaki | Karasuno, so far as shown | i0152 |
+| HQ-K-0214 | Hinata's receptions have changed a little since the camp | Sugawara; the teammates in reserve | Hinata is not told | i0163–i0164 |
+| HQ-K-0215 | Shimada saw that the lamp was hidden and held up the bag in its place | Shimada; Yamaguchi, who sees the bag | That the team knows is not shown | i0167–i0174 |
+| HQ-K-0216 | Spectators laugh at Tanaka as the one with the “energy” | Amanai; the reader | Tanaka, so far as shown | i0095–i0097 |
+| HQ-K-0217 | That a second setter can bring him such a ball might be good news for Hinata | Hibarida, by likeness, and his companion | Hinata | i0074–i0076 |
+| HQ-K-0218 | Kinoshita thinks that chances are not equal, and that there are more for the oddball first-years | The reader | The team, so far as shown | i0123–i0124 |
+
+Changed rows: HQ-K-0200 rests: Ukai's idea of the rotation is not explained. HQ-K-0201 rests: the higher jump is not named again. HQ-K-0188 is not altered by HQ-K-0214: Hinata still is not told what others saw.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0149 | Karasuno's supporters | Drums against the band; a chant with the scorer's name, 「いいぞいいぞ」 (“good, good”), 「押せ押せ」 (“push, push”) | Saeko's group; the title of chapter 259 | i0010, i0015, i0025, i0149 |
+| HQ-G-0150 | Karasuno | The receivers count the server's steps, in lettering without a balloon, and move forward at four | Ukai's search in recordings | i0033–i0040 |
+| HQ-G-0151 | Karasuno | One man marks Osamu alone (commit block); against the others two always block; ends when Osamu goes to the back row | Ukai's order | i0112–i0117 |
+| HQ-G-0152 | Karasuno | Hinata may again slip in among the runners (takes up HQ-G-0132) | Ukai's permission in the second time-out | i0132, i0145 |
+| HQ-G-0153 | Inarizaki | What number 10 does is to be ignored; the read block is kept because it pays late | Kurosu | i0152 |
+| HQ-G-0154 | The game | A ball off the foot counts; touching the net costs the point; a ball outside the antenna may be brought back on one's own side; each team has two time-outs in the set, and all four are used | Referee, spectators, Daishō's diagram, captions | i0021–i0022, i0136, i0187; i0008, i0098, i0131, i0149 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0149 | Why does Tsukishima stop the twins' quick? | He sees the pair's every day, and probably hates it, Ukai, i0086–i0087; Ginjima was late for the attack, so that he could narrow his attention, Daishō, i0090; it was easy to read, his own word, i0098 | Joint; the last two are supported by i0084, the first is a guess |
+| HQ-CD-0150 | Why does Hinata's block hold once and not again? | Quick reaction and reach, Ukai, i0113–i0114; a fluke, Kageyama, i0118; luck and too little experience, Tsukishima, i0131; the announcers, height, Kindaichi, no skill at the net, i0126; less resistance than expected, Osamu, i0127 | Joint; the surprise is used up |
+| HQ-CD-0151 | Why are three blockers ready for Hinata at i0066? | Atsumu's inference from Kageyama's habit after a bad pass, and from a provocation, i0064–i0065; Kageyama says that he was normal, i0070–i0071 | The first is borne out by the block, the second is contradicted |
+| HQ-CD-0152 | What brings Azumane's ace? | The exercise of fist and open hand, placed before it, i0054–i0055; the drums, which are beating, i0054; chance | Open; nobody in the pages gives a cause |
+| HQ-CD-0153 | What brings Yamaguchi's ace? | The calm sequence with its point to look at, restored by Shimada, i0165–i0174; the practice with marks on the net, i0174 | Joint, by the order of the pages |
+
+HQ-CD-0128 and HQ-CD-0135 (Azumane's hit out of time with the block): a further attempt; the arm is held back over three raised blockers, then the contact fails and the ball scores (i0160–i0162). Open. HQ-CD-0142 (the high set of V27): not explained; a high set that is demanded now succeeds (i0102–i0103). HQ-CD-0145 (the supporters' sound): open; after the drums' arrival two points are won by a serve, i0057 and i0176, and no server names the sound as a cause. HQ-CD-0148 (Atsumu's set at the first touch): not repeated.
+
+### Moved out of the root view
+
+Text of the current view at the end of V28, replaced there in part under `HQ-TX-0029`, word for word.
+
+The last sentences of the paragraph on the situation:
+
+On 6 January, in the second round, Karasuno in orange play Inarizaki of Hyōgo, second at the summer championship, who lead 7–4 in the first set (V28 i0125, i0184); if Karasuno and Nekoma both win, they meet in the third round (V28 i0092–i0093). Two calendars print the year 2012; the printed dates of June still conflict with it (HQ-T-0060).
+
+**Open.** Does the match with Nekoma come about? Does the beat disturb Karasuno's servers, and do Saeko's drums change anything (HQ-CD-0145)? Can Hinata jump in the new way and hit, and what does Kageyama do with his measure (HQ-K-0201)? What is Ukai's idea of the rotation (HQ-K-0200)? Does anybody answer Atsumu's first step and his set at the first touch, and why does he make it (HQ-CD-0148)? What brought Bokuto back (HQ-CD-0144)? Why does Kageyama grow sharp (HQ-CD-0127; for his standstill, HQ-CD-0124)? Will his hitters come up to him in an official match (HQ-C-0012)? Does Azumane's delayed hit succeed (HQ-CD-0128, HQ-CD-0135)? Was the high set for Tsukishima a slip, and how does his exhaustion go on (HQ-CD-0142)? What does Kinoshita do with his next serve? Does Nishinoya use the overhand pass against a serve? What did Ushijima answer Hinata (V25 i0040)? Why does Washijō keep Hinata (HQ-CD-0120), and how would Saitō's sentence on him have ended (V24 i0170)? Does a drawn look bring Hinata a clean pass (HQ-C-0065)? Does Lev hold his arms still with Yaku behind him (HQ-C-0063)? Does Daishō's courtesy hold when it costs him something? Does Hinata wait again, and do the pair speak of it? Is the delayed run the cause of the last point beside the five runners (HQ-CD-0102, HQ-CD-0131)? Is the quick among other runners repeated on purpose (HQ-C-0040), and does it score past a raised block by a drawn choice (HQ-C-0047)? Does Hinata take over Nakashima's way of hitting? What is said at Karasuno after an error that costs an official match? Does Tsukishima find a reason (HQ-CD-0055, HQ-CD-0059)? Does Kyōtani play for the team, and what brought his return (HQ-CD-0077)? Are the costs named by Takeda felt later? Left open by past matches: why Kageyama changed places, which only Oikawa explains (HQ-CD-0103), and why he was rested (HQ-CD-0096); which touch tore Tsukishima's finger (HQ-CD-0097); whether Fukunaga's ball at 20–19 for Nekoma was out (HQ-CD-0118) and why a line call at 20–18 for Nohebi was reversed (HQ-CD-0111); and the older cases HQ-CD-0002, 0020, 0040, 0046, 0053, 0089, 0090 and 0091. The causes of the main turns in V06 to V28 that are not named here are contributory, or inferred from one account (rows HQ-CD-0026 to 0148 in the partitions).

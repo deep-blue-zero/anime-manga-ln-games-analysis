@@ -11,7 +11,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Detailed rows accepted for HQ-COL-V26 to HQ-COL-V30, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
 source_boundary: "Japanese colour-edition main V26–V30 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 ---
 
 # Source and Page Rows, volumes 26–30
@@ -94,5 +94,30 @@ Witness HQ-WV-0028: identity VERIFIED, admission ADMITTED, SHA-256 `621270428f60
 | HQ-PG-0394 | i0190–i0191 | Extra: an invented film poster and its scene | REVIEWED_MATERIAL | Not used for the story |
 | HQ-PG-0395 | i0192–i0194 | Credits, colophon, logo | NO_MATERIAL_ADDITION | None |
 | HQ-PG-0396 | i0195–i0197 | Spine and flaps with the author's note; covers of the book body | REVIEWED_MATERIAL | Not used for the story |
+
+No two files are identical. No exclusion, no unreadable page, no legibility debt. HQ-SG-002 is unchanged: the notice i0002 and the colophon i0193 name no page that the author has painted.
+
+## Volume 29
+
+Arguments are in the [volume reading](../readings/HQ_COL_V29_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V29 unless marked V01 to V28.
+
+Witness HQ-WV-0029: identity VERIFIED, admission ADMITTED, SHA-256 `ef6566ce51f617e933287bf2519df510ebc10fa3f6fe0383a5c0bfd155714043`, 215,694,953 bytes, all 197 images inspected on 2026-12-27 by the principal, the specialist and the reviewer, as 99 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0397 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL | Cover: the Miya twins face each other; title page: Tanaka Saeko; the full names of Inarizaki's players at i0005 |
+| HQ-PG-0398 | i0007–i0026 | Chapter 252 「後ろ盾」 (“Backing”), with a note of thanks | REVIEWED_MATERIAL | i0026 thanks a school drum club that the author had visited. The drums; first set from 7–4 to 7–6 for Inarizaki |
+| HQ-PG-0399 | i0027–i0046 | Chapter 253 「追い打ち」 (“Blow upon Blow”), with a profile of Miya Atsumu | REVIEWED_MATERIAL | Atsumu's steps and serve; the twins' quick |
+| HQ-PG-0400 | i0047, i0049–i0068 | Chapter 254 「変人・妖怪・魑魅魍魎」 (“Oddballs, Goblins, Spirits of Hill and Stream”), with a painted title picture and a sketch | REVIEWED_MATERIAL | To 13–10 for Inarizaki |
+| HQ-PG-0401 | i0048 | Logo of the series | NO_MATERIAL_ADDITION | None |
+| HQ-PG-0402 | i0069–i0088 | Chapter 255 「見つける」 (“To Find”), with a sketch | REVIEWED_MATERIAL | To 17–15 for Inarizaki |
+| HQ-PG-0403 | i0089–i0108 | Chapter 256 「月夕」 (“Moonlit Evening”), with a sketch | REVIEWED_MATERIAL | To 18–17 for Inarizaki |
+| HQ-PG-0404 | i0109–i0128 | Chapter 257 「正当」 (“Legitimate”), with a profile of Miya Osamu | REVIEWED_MATERIAL | To 20–18 for Inarizaki |
+| HQ-PG-0405 | i0129–i0148 | Chapter 258 「経験値」 (“Experience Points”), with a sketch | REVIEWED_MATERIAL | To 20–20 |
+| HQ-PG-0406 | i0149–i0168 | Chapter 259 「押せ押せドンドン」 (“Push, Push, Don-Don”), with a profile of Ojiro | REVIEWED_MATERIAL | To 22–22 and the beginning of Yamaguchi's serve |
+| HQ-PG-0407 | i0169–i0189 | Chapter 260 「必死」 (“Desperate”), with a sketch and a profile of Yamaka Mika | REVIEWED_MATERIAL | To 23–23, inferred; the main story ends at i0187 with the ball in the air |
+| HQ-PG-0408 | i0190–i0191 | Extra: an invented film poster and its scene | REVIEWED_MATERIAL | Not used for the story |
+| HQ-PG-0409 | i0192–i0194 | Credits, colophon, logo | NO_MATERIAL_ADDITION | None |
+| HQ-PG-0410 | i0195–i0197 | Spine and flaps with the author's note; covers of the book body | REVIEWED_MATERIAL | Not used for the story |
 
 No two files are identical. No exclusion, no unreadable page, no legibility debt. HQ-SG-002 is unchanged: the notice i0002 and the colophon i0193 name no page that the author has painted.
