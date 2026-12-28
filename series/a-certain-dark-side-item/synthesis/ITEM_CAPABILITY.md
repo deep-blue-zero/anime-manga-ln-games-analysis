@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Why Mugino needs a second warning"
 artifact_id: ITEM_CAPABILITY
 artifact_type: specialist_synthesis
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN V01 through V07 only. See ITEM_SOURC
 basis_commit: "68d57894b5e927343a6d857333d4106c53174cd4"
 canonical_home: series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -118,7 +118,9 @@ Bringing the officers together ought to pin their defender down. Mugino expects 
 
 「光が、世界を埋め尽くした。」 (“Light filled the world.”) That sentence takes up a section of its own. The next follows the beam outside before returning to the body of the girl it has thrown. Takitsubo asks why there has been no second shot. A desire to leave recognizable bodies or to enjoy a confrontation might account for delay. Her inference that someone needs time to recover gets a prompt answer when Satō asks for cover until she can concentrate again. Satō can still intercept Frenda’s attack with a battery. The interval concerns the combined laser. Even here the text gives no precise duration. For once the most informative thing a power can do is nothing (V03/08.506–520, V03/08.531–558, V03/08.575–588).
 
-When the second shot comes, Kinuhata hears the skin of Mugino’s palm burning. The injury comes from Meltdowner itself. The collision sends the officers’ laser off course through the wall. Mugino’s beam passes close enough to Fox for the shock wave to send her flying. Now another shot fails to come, this time from Mugino. She is still capable of firing. Mugino remembers what Fox said about a debt they would have honored. Did Kinuhata’s hand on her wrist influence the decision? Or the memory of the dead class representative Shiratori? The question about Shiratori will return when the sixth rank recalls the stay of the killing hand. Two superficially similar pauses have almost opposite implications for what a person can do (V03/08.705–735, V03/08.748–772, V03/08.778–802, V03/12.125–134).
+When the second shot comes, Kinuhata hears the skin of Mugino’s palm burning. The injury comes from Meltdowner itself. The collision sends the officers’ laser off course through the wall. Mugino’s beam passes close enough to Fox for the shock wave to send her flying. Now another shot fails to come, this time from Mugino. She is still capable of firing. The light fades in her hand. Only then do Fox’s words return on the page. Had ITEM saved her colleague, Fox said, the officers would have staked their lives and their justice to repay the debt. The phrase 「思い出す」 (recalls) leaves its subject unstated. Mugino’s familiar threat breaks up in thought and it is Mugino who finally speaks. There is good reason to take the memory as hers. How much could she have heard? Mugino seems to answer Kinuhata’s shout. But Kinuhata was holding her. Fox had spoken quietly across a gap of ten meters, just after the account counted Mugino among the unconscious. The point at which she could hear again remains open (V03/02.220–225, V03/08.563–570, V03/08.592–603, V03/08.625–630, V03/08.666–668, V03/08.679–699, V03/08.705–736, V03/08.748–802, V03/12.76–80).
+
+The reader who heard Fox has more than one explanation for the reprieve. Did Kinuhata’s grip on Mugino’s wrist influence the decision? Or the memory of the dead class representative Shiratori? The sixth rank later remarks on the restraint. Outside the quotation marks the question about Shiratori returns. Two superficially similar pauses have almost opposite implications for what a person can do (V03/08.705–735, V03/08.748–802, V03/12.125–134).
 
 ## One card and two bullfighters
 
@@ -394,7 +396,9 @@ Familiarity has had every advantage a hostile reader of Mugino could ask for. He
 
 ## Evidence and review
 
-**Accepted provisionally through V07 · 2026-12-27.** The [production record](../ITEM_MISSION_AND_PAGE_LEDGER.md#four-specialist-decisions-at-v07) gives the shared basis and the sequence of review. The specialist argued that Morning Call has already made a decisive mistake before Takitsubo intervenes. The independent critic asked what exactly the arithmetic of the fight was supposed to predict. In the principal’s reading, two errors stand even if Morning Call could have finished the job alone. The conditional claim about the building goes untested. The critic also found Mugino herself making the argument about a single card. Her estimate of a particular defense is far narrower than the account the sixth offered of a person’s prospects. Her old teacher makes the case for the dangers of familiarity especially well. The principal and critic examined the six illustrations used here in their original positions and returned to the Japanese for the revisions. The second warning may simply be more urgent. What Mugino says the first time gives the stronger reading its chance (V01/02.48–56, V03/12.84–99, V04/06.939–955, V04/06.1023–1053, V06/08.1040–1061, V07/06.548–575, V07/06.586–590, V07/06.607–636).
+**Qualification · 2026-12-28.** Read the account of the laser with [the return to Fox’s words](../ITEM_MISSION_AND_PAGE_LEDGER.md#fox-and-the-second-shot). Version 1.0 gave the recollection to Mugino without explaining the difficulty with what she could hear (V03/08.592–603, V03/08.793–802).
+
+**Version 1.0 accepted provisionally through V07 · 2026-12-27.** The [production record](../ITEM_MISSION_AND_PAGE_LEDGER.md#four-specialist-decisions-at-v07) gives the shared basis and the sequence of review. The specialist argued that Morning Call has already made a decisive mistake before Takitsubo intervenes. The independent critic asked what exactly the arithmetic of the fight was supposed to predict. In the principal’s reading, two errors stand even if Morning Call could have finished the job alone. The conditional claim about the building goes untested. The critic also found Mugino herself making the argument about a single card. Her estimate of a particular defense is far narrower than the account the sixth offered of a person’s prospects. Her old teacher makes the case for the dangers of familiarity especially well. The principal and critic examined the six illustrations used here in their original positions and returned to the Japanese for the revisions. The second warning may simply be more urgent. What Mugino says the first time gives the stronger reading its chance (V01/02.48–56, V03/12.84–99, V04/06.939–955, V04/06.1023–1053, V06/08.1040–1061, V07/06.548–575, V07/06.586–590, V07/06.607–636).
 
 **§15.6.** Review from the opening misunderstanding through the exchanges among friends, teachers and opponents to the last question about reception covered speaker, hearer, target, observer, translation, ruby, emphasis and the names used at each point. Mugino speaks to the person exercising control (INCORRECT_IDENTITY_OR_ATTRIBUTION). Preserve the conflict between タナカジャッカル (Tanaka Jackal) and ヤマダコヨーテ (Yamada Coyote) on the girders. Favor Yamada for the aiming contest, name both on the way down and keep Takitsubo’s descent separate (AMBIGUOUS_REFERENT). Retain 漣 (Sazanami, printed さざなみ) as a particular schoolmate whose invitation matters. No further UNNECESSARY_GENERICIZATION found. Latin spellings are project renderings (V02/06.1065–1069, V03/08.363–368, V03/08.445–455, V03/08.490–502, V07/06.205–248).
 

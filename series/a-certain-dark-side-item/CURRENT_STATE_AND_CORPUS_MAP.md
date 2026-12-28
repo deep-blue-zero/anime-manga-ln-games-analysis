@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.12"
+version: "2.13"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,8 +13,8 @@ authority_scope: "Japanese LN routing, admission and transaction checkpoint"
 source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen terminal."
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
-last_updated: 2026-12-27
-basis_commit: "3f6f647019db2ad691c1c72ef8c3fc485e74cd6b"
+last_updated: 2026-12-28
+basis_commit: "a21c5324ea3a6bc7bb9d22da71b5d7864f7ee139"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -98,9 +98,11 @@ Each linked reading owns its entry freeze, source verification, synopsis, contri
 | [Why Mugino needs a second warning](synthesis/ITEM_CAPABILITY.md) | From the mistake at the laboratory to the two bombers. What can be learned from an attack that misses? |
 | [Who gets a next time?](synthesis/ITEM_ORDINARY.md) | Meals, gifts, games and invitations. Who has the time to lose an evening or to change a plan? |
 
-See [the four decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#four-specialist-decisions-at-v07) and the evidence and review section of each study. The earlier essay on voice keeps its V03 horizon.
+See [the four decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#four-specialist-decisions-at-v07) and the evidence and review section of each study. Read the ordinary life study with [the correction about the two shop workers](ITEM_MISSION_AND_PAGE_LEDGER.md#the-two-workers-in-the-car). The earlier essay on voice keeps its V03 horizon.
 
 ### The V03 checkpoint
+
+For both the V03 portrait of Mugino and the study of capability at V07, read the qualification of what she could hear in [Fox and the second shot](ITEM_MISSION_AND_PAGE_LEDGER.md#fox-and-the-second-shot).
 
 At the V03 checkpoint the provisional portraits of [Mugino](characters/ITEM_MUGINO_MONOGRAPH.md), [Takitsubo](characters/ITEM_TAKITSUBO_MONOGRAPH.md), [Frenda](characters/ITEM_FRENDA_MONOGRAPH.md) and [Kinuhata](characters/ITEM_KINUHATA_MONOGRAPH.md) and the study of [voice and narrative access](synthesis/ITEM_VOICE.md) draw on closed V01–V03. See [production decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#q03a-first-portraits-and-voice) for independent checks, remaining obligations and update triggers.
 

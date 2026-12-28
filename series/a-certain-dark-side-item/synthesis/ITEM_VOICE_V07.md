@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Who can finish Mugino’s sentence?"
 artifact_id: ITEM_VOICE_V07
 artifact_type: specialist_synthesis
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN V01 through V07 only. See ITEM_SOURC
 basis_commit: "68d57894b5e927343a6d857333d4106c53174cd4"
 canonical_home: series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -32,7 +32,7 @@ This study follows the seven Japanese Dengeki Bunko novels from March 2023 throu
 
 At the end of the first novel Mugino could hardly do more to make her rule clear. Three times she tells the woman she has cornered that she will never forgive a traitor. The last time, the marks of emphasis divide up the sentence for the slow learner, into herself, the traitor and the refusal to forgive. The woman identifies herself by her office, the Voice on the Phone, and argues that to kill a superior would be rebellion. Mugino answers that she has other reasons for fighting than staying alive. The narrative now announces the words of a 「優しいお姉さん」 (“kind big sister”). Beyond the break comes 「ブ・チ・コ・ロ・シ・か・く・て・い・ね」 (“That settles it, you’re dead”). The centered dots allot five beats to a coarse expression for killing, four to the word for certainty, one to a familiar little appeal for agreement. The person best placed to appreciate the joke may be the one who later reads a death report and remarks on Mugino’s solicitude for her friends. Hanano counts the loss as one decoy (V01/11.119–132, V01/12.4–5, V01/14.68–77).
 
-The picture following those words gives Mugino the page to herself. A bright disc in her outstretched palm sits to the left of her eyes, her fingers spread around it. Her slight smile and the converging paths of gaze and weapon leave a formidable vacancy on the reader’s side of the page. When the threat returns in volume two, the researcher Ainame Caroline is smiling too. She and Mugino make their attacks and their words coincide. A single line without quotation marks serves for both. The illustration promptly splits it apart. A heavy diagonal rules off Mugino in profile above from Caroline looking up below. Both women bear marks of violence. They can claim the same last word from very different positions in the fight. The account has already declared that Caroline is beyond saving (V01/12.4–5, i-327.jpg, V02/10.258–269, i-321.jpg).
+The picture following those words gives Mugino the page to herself. A bright disc in her outstretched palm sits to the left of her eyes, her fingers spread around it. Her slight smile and the converging paths of gaze and weapon leave a formidable vacancy on the reader’s side of the page. When the threat returns in volume two, the researcher Ainame Caroline is smiling too. She and Mugino make their attacks and their words coincide. A single line without quotation marks serves for both. The illustration promptly splits it apart. A heavy diagonal rules off Mugino in profile above from Caroline looking up below. Both combatants bear marks of violence. They can claim the same last word from very different positions in the fight. The account has already declared that Caroline is beyond saving (V01/12.4–5, i-327.jpg, V02/10.258–269, i-321.jpg).
 
 Mugino tries a different ending when others take her quarry and leave her the clearing up. A lone 「ブ」 (“bu”, the first beat of the threat), two paragraphs and a fresh start lead to 「だッ」 (“that’s final!”) in place of the little invitation to agree. The blasts go in every direction. The first sound and two paragraphs recur when she descends from a roof in pursuit of her aunt Mugino Sakuya. This time the narration has already said 「炸夜を殺すのは確定」 (“killing Sakuya is settled”) by the time Mugino gets through the killing part of the phrase and trails off. Frenda and Kinuhata Saiai take over the separated beats. One turn consists of 「く」 (the opening of *kuru*, “to come”), the next of 「る!!」 (completing “she’s coming!”). The order of the names suggests who has which half. The two nearly simultaneous cries have no individual tags. The girls have barely a verb between them, and everyone knows who its subject is. Kinuhata strikes the ground, throwing off Mugino’s landing and her aim (V03/02.216–225, V04/05.577–584, V04/08.54–78).
 
