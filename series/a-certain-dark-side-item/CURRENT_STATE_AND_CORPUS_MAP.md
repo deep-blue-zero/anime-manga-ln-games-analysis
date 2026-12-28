@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.27"
+version: "2.28"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "ae1bcdc617402a8cb223cdee30b96879390754da"
+basis_commit: "953248b16177824f14783eba00a615948aaddcb3"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -57,6 +57,8 @@ Canonical root and branch `series/a-certain-dark-side-item`. The sole narrative 
 
 **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** No narrative was admitted at initialization. The independent reviewer examined the method, architecture, routing and day-one records against initiation. The principal accepted the review conditions and corrected title attribution, separated publication history from this map, specified occurrence coverage, independent passage selection and model sequencing. The paired foundation is accepted for this bounded run only.
 
+**Read the seven novels together in [Nothing left](synthesis/ITEM_SYNTHESIS_V07.md).** Four girls get rid of a man's body before dinner. He was a good cook. What else comes back after a perfectly finished job? This provisional reading through V07 contains spoilers, including the fiction after the afterwords. For individual studies and the corrections to the earlier readings, see [Provisional studies](#provisional-studies).
+
 ## Run ITEM-LN-20261226
 
 One volume per transaction, with internal chapter boundaries and no routine confirmation. The frozen terminal is V07. Stop there, on owner interruption, exhaustion of execution allowance, or unresolved access, witness, authority, capability, review or integration failure. Do not advance on an uncommitted result. Recover from the last verified Git checkpoint and reconcile the branch and any interrupted work first.
@@ -90,9 +92,11 @@ Read [A walk home](readings/ITEM_V07.md#a-walk-home) with [the correction about 
 
 ## Provisional studies
 
+**[Nothing left](synthesis/ITEM_SYNTHESIS_V07.md) · An integrated reading through V07.** The argument returns to a single problem. ITEM can arrange what a witness will see. How far can the four settle what that person will do about it? Try [what a family photograph can prove](synthesis/ITEM_SYNTHESIS_V07.md#what-the-driver-wanted), [a confession that defeats a plan](synthesis/ITEM_SYNTHESIS_V07.md#a-find), or [the case for putting the work first](synthesis/ITEM_SYNTHESIS_V07.md#the-time-left). The [decision on the integrated reading](ITEM_MISSION_AND_PAGE_LEDGER.md#what-a-witness-can-do) records the competing accounts, checks and conditions for reopening. The earlier synthesis keeps its own horizon.
+
 **Reading the seven accounts together.** Start with [the disputed passages](ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ) for corrections to the readings, portraits and studies. In particular see [why Fox invokes Sarusa and Mugino remembers Shiratori](ITEM_MISSION_AND_PAGE_LEDGER.md#v03--two-debts-and-a-reprieve), [what a confession from Sakuya could have proved](ITEM_MISSION_AND_PAGE_LEDGER.md#v04--proof-and-protection) and [why it is hard to say which shot killed the manager of Invest Graph](ITEM_MISSION_AND_PAGE_LEDGER.md#v05--the-uses-of-a-warning). The earlier readings remain at their dates. These qualifications concern the interpretation of the same Japanese witnesses.
 
-**Terminal studies.** The [scope and division of work](ITEM_SYNTHESIS_ARCHITECTURE.md#responsibilities-after-the-seven-readings), [completion audit and claims](ITEM_MISSION_AND_PAGE_LEDGER.md#after-the-seventh-reading) and [person directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) govern the provisional work at V07. The directory connects the sixty-three obligations to their original decisions and distinguishes the four completed V03 portraits from work due through V07. The seven dated readings remain the starting point for the Japanese evidence.
+**Terminal studies.** The [scope and division of work](ITEM_SYNTHESIS_ARCHITECTURE.md#responsibilities-after-the-seven-readings), [completion audit and claims](ITEM_MISSION_AND_PAGE_LEDGER.md#after-the-seventh-reading) and [person directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) govern the provisional work at V07. The directory connects the sixty-three obligations to their original decisions and distinguishes the four V03 portraits from the accepted work through V07. The seven dated readings remain the starting point for the Japanese evidence.
 
 ### Four readings through V07
 
