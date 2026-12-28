@@ -114,7 +114,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`bonds-ledger` — Fugeki Eken: person entry and directed bonds through DAWN](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`dawn-reading` — Fugeki Eken: his calculation at the conference of the gods and his part in it (AFS-DAWN E019, E022, E025, E028)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
   - [`office-ledger` — Fugeki Eken: office and season rows naming the subject through DAWN](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
-  - [`sum2-reading` — Fugeki Eken: his own account of his flight, the illusions, and returning to protect the man who refused to use him (AFS-SUM2 E001, E018-020, E022-025, E029, E036, E037, E042)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
+  - [`sum2-reading` — Fugeki Eken: his own account of his flight, the illusions, and staying to protect the man who refused to use him (AFS-SUM2 E001, E018-020, E022-025, E029, E036, E037, E042)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
 <a id="fugeki-kaguya"></a>
 
@@ -522,7 +522,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Reviewed current evidence:
   - [`bonds-ledger` — Kimikage Raichō: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`office-ledger` — Kimikage Raichō: office and season rows naming the subject through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
-  - [`sum2-reading` — Kimikage Raichō: courtship, isolation and impersonation of Ruri, using the twins as bait, and violence (AFS-SUM2 E004, E026-029, E033, E035, E047)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
+  - [`sum2-reading` — Kimikage Raichō: courtship and isolation of Ruri, impersonation of Rindō, using the twins as bait, and violence (AFS-SUM2 E004, E026-029, E033, E035, E047)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
 <a id="matsukaze-seiran"></a>
 
