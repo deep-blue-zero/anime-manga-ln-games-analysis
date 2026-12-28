@@ -67,7 +67,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Entity ID: `agents-of-the-four-seasons:fugeki-kaguya`
 - Entity aliases:
   - 巫覡輝矢 (ja, ORIGINAL_SCRIPT) — Name as given with its reading (ふげき かぐや) in the project's bonds and disclosure ledger, People, from the admitted Japanese Dengeki Bunko witnesses.
-  - Fugeki Kaguya (ja-latn, TRANSLITERATION) — Project transliteration from that reading; no official Latin-script spelling is asserted or was verified.
+  - Fugeki Kaguya (ja-latn, TRANSLITERATION) — Project transliteration from that reading; provisional. A review comment reports the licensed Yen Press spelling as Kaguya Fugeki (Vol. 8 listing); the curation agent could not reach or find that listing, so no official spelling is asserted.
 
 #### Subject: Agents of the Four Seasons Japanese light novels
 
@@ -348,18 +348,20 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`spr1-reading` — Misuzu Henderson: the decision to keep Nadeshiko, as Gozen (E016)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Misuzu Henderson: mothering by force, her history as Mikami sees it, the captivity, the roof garden and the window (E008, E014–E015, E021, E024)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
 
-<a id="roo-renri"></a>
+<a id="rouo-renri"></a>
 
-### Rōō Renri
+### Rouo Renri
 
-- Entity ID: `agents-of-the-four-seasons:roo-renri`
+- Entity ID: `agents-of-the-four-seasons:rouo-renri`
 - Entity aliases:
+  - Renri Rouo (en, SPELLING) — Official licensed English light-novel spelling: Yen Press listing for Agents of the Four Seasons, Vol. 4: Dance of Summer, Part II (https://yenpress.com/titles/9781975373238-agents-of-the-four-seasons-vol-4). Read through a web search restricted to yenpress.com on 2026-12-28; the page itself could not be opened from this session. Naming fact only, not analytical evidence.
+  - Rouo Renri (en, SPELLING) — The same licensed spelling in the family-given order this namespace uses.
   - 老鶯連理 (ja, ORIGINAL_SCRIPT) — Name as given with its reading (ろうおう れんり) in the project's bonds and disclosure ledger, People, from the admitted Japanese Dengeki Bunko witnesses.
-  - Rōō Renri (ja-latn, TRANSLITERATION) — Project transliteration from that reading; no official Latin-script spelling is asserted or was verified.
+  - Rōō Renri (ja-latn, TRANSLITERATION) — Project transliteration from that reading, used by the project's readings and ledgers; not the licensed English spelling.
 
 #### Subject: Agents of the Four Seasons Japanese light novels
 
-- Analysis subject ID: `agents-of-the-four-seasons:roo-renri@japanese-light-novels`
+- Analysis subject ID: `agents-of-the-four-seasons:rouo-renri@japanese-light-novels`
 - Series: `agents-of-the-four-seasons`
 - Continuity: `agents-of-the-four-seasons-japanese-light-novels`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
@@ -369,5 +371,5 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
-  - [`bonds-ledger` — Rōō Renri: person entry, directed bonds through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
-  - [`sum1-reading` — Rōō Renri: the contract with Ayame, the part he plays for his family and the pursuit (E005–E007)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
+  - [`bonds-ledger` — Rouo Renri: person entry, directed bonds through SUM1](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
+  - [`sum1-reading` — Rouo Renri: the contract with Ayame, the part he plays for his family and the pursuit (E005–E007)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)

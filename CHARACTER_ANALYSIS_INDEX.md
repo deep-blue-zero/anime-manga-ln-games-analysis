@@ -862,6 +862,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Rosary](characters/index/konosuba.md#rosary) | Original light-novel continuity, bounded expanded cohort | `konosuba:rosary@original-light-novel` | ロザリー |
 | [Rose Aleon](characters/index/birdie-wing.md#rose-aleon) | Birdie Wing television anime | `birdie-wing:rose-aleon@television-anime` | ローズ・アレオン |
 | [Roswaal](characters/index/re-zero.md#roswaal) | Re:Zero main light novel | `re-zero:roswaal@light-novel` | — |
+| [Rouo Renri](characters/index/agents-of-the-four-seasons.md#rouo-renri) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:rouo-renri@japanese-light-novels` | Renri Rouo; Rouo Renri; 老鶯連理; Rōō Renri |
 | [Rouzeri](characters/index/konosuba.md#rouzeri) | Original light-novel continuity, bounded expanded cohort | `konosuba:rouzeri@original-light-novel` | ルーゼリ |
 | [Rowan](characters/index/sayonara-lara.md#rowan) | Television anime continuity | `sayonara-lara:rowan@anime` | — |
 | [Roxy](characters/index/mushoku-tensei.md#roxy) | Japanese light-novel continuity | `mushoku-tensei:roxy@light-novel` | — |
@@ -875,7 +876,6 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Ryūen Kakeru](characters/index/classroom-of-the-elite.md#ryuen-kakeru) | Classroom of the Elite original light novels through Year 2 | `classroom-of-the-elite:ryuen-kakeru@original-light-novels-through-year-2` | 龍園翔; Ryūen Kakeru |
 | [Ryūen Kakeru](characters/index/classroom-of-the-elite.md#ryuen-kakeru) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:ryuen-kakeru@original-light-novels-through-year-3` | 龍園翔; Ryūen Kakeru |
 | [Rōzeki](characters/index/a-certain.md#rozeki) | A Certain Dark Side ITEM Japanese light novels | `a-certain:rozeki@item-japanese-light-novels` | Rozeki; ロウゼキ; Rōzeki |
-| [Rōō Renri](characters/index/agents-of-the-four-seasons.md#roo-renri) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:roo-renri@japanese-light-novels` | 老鶯連理; Rōō Renri |
 | [Sae Kashiwagi](characters/index/peach-girl.md#kashiwagi-sae) | Japanese manga | `peach-girl:kashiwagi-sae@manga` | 柏木沙絵; Kashiwagi Sae |
 | [Saeki Haruko](characters/index/idoly-pride.md#saeki-haruko) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:saeki-haruko@v2-cross-media` | — |
 | [Saeki Hina](characters/index/tokyo-7th-sisters.md#saeki-hina) | Tokyo 7th Sisters game | `tokyo-7th-sisters:saeki-hina@game` | — |
