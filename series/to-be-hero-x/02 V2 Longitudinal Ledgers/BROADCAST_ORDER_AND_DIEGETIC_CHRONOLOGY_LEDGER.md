@@ -4,8 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 ---
 
 # Broadcast Order and Diegetic Chronology Ledger
@@ -964,6 +964,16 @@ Use [R1, R6–13 and R24–29](../04%20V2%20Evidence%20and%20Revision/Targeted%2
 - The last exchange is with **Liang Long**. Replace the identification of Spotlight at this cut. A door opens, Yan Mo questions, Liang answers. The question and answer return at different relative offsets in E21. Use the continuation for the reason he gives. No independent second visit (R29).
 - Read the earlier Yan Feng chronology through R19. Micky's attribution of creation precedes the viewer's access to the history shown by X. These are separate claims to knowledge.
 
+### Before the name, after the attack · AV-2026-12-28H
+
+Use [S1–53](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) for the following corrections to CH-E21-01–05, CH-E22-01–03 and the object and awareness entry. WEB seconds W include both insertions in their respective files. S1 gives different steps at E21 W819–838 and E22 W593–611.
+
+- Keep the boy's ordeal distinct from the later assault in the snow. A proposed post precedes Yan's approach. No elapsed time or ranking on the day of recruitment. The meeting at the end of E20 continues with the consequences of the ruins. By the bridge Smile can already place Liang twelfth. X says the incident in the ruins led to a year's suspension. The spaceship is explicit in Japanese 196 (S2–5, S13, S16, S19, S33–36).
+- The edit brings two plans together without requiring simultaneous instructions. Shang De's report of a lethal order precedes the Commission speech. Smile reports a plan to unseat X at supper. Keep prior visits and the family memories undated (S9–15).
+- **Withdraw a single locked object history.** Serious girl in the photograph at supper, check for witnesses before taking off the helmet, second picture in a different case. Liang lifts a loop. A purple disc settles on Smile's jacket. Its absence from several later views leaves an interval of uncertain custody. X's fingers already have a cord across them when the camera changes position. The case probably matches the second. Nice is already in tears (S15–18, S49–50).
+- **Before a winner.** Pale hair behind the tree, the name Nice spoken by Liang, a better view, the device. In E22 the cylinder is in hand before the cut to the boy's lesson. Nice injects Liang. After the insert, Fear on Nice's costume before the first view of a stain on Smile. The relative order of impacts is missing. Liang's taunt follows the expulsion. His later attack kills Smile. Nice strikes Liang, very likely in retaliation, though pre-emption remains possible (S20, S23–29, S36–39).
+- **CH-E24-04.** Separate what the later report credits to Yan from what he has proved to have discovered at the desk. The viewer has a closer view of the locket than the wide shot on his screens. X is turning before Yan finishes the boast. Keep the act of discovery distinct from the moment, route and full content of any identification (S51).
+
 Phase 2 therefore preserves two distinct maps:
 
 1. **broadcast revelation order** — how the viewer learned the world;
@@ -1077,13 +1087,13 @@ The disclosure of A-Sheng's family life in E17 enters between these blocks in br
 
 ### F. Original Nice / Smile / A-Hu pre-E01 chain
 
-In the aftermath of the ruins, Yan cultivates Liang Long. The pendant's family history, Original Nice's childhood encounter with Smile and Shang De's use of him in that history are antecedents disclosed later. X and Smile are already friends at the confrontation. Precise interleaving stays open.
+In the aftermath of the ruins Yan and Liang discuss a new target. The earlier recruitment, Smile's family history and Nice's admiration for Smile all have retrospective support. The first involvement of Shang De with Nice is hard to date, as is the beginning of X's friendship with Smile (S2–8, S12–15, S21–26).
 
 `Liang seeks a place in the ten. Yan cites Firm Man’s political protection (E21 W443–450)`
 → `E21–E22 Liang/Smile/Nice confrontation`
 → `Liang kills Smile`
-→ `Nice retaliates`
-→ `X defeats Liang and recovers Smile's pendant`
+→ `Nice strikes Liang`
+→ `X defeats Liang and holds a locket, probably the second`
 → `E23 A-Hu / Treeman incident`
 → `Nice receives visible Fear contamination`
 → `Nice's identity collapse intensifies`
@@ -1136,7 +1146,7 @@ The E24 credits-coda montage is **prospective paratext**, not later diegetic chr
 
 | Event / node | First meaningful broadcast presentation | Later recontextualization | Phase-2 stabilized significance |
 |---|---|---|---|
-| Original Nice's destabilization and death | E01: unnamed prior incident; suicide occurs with motive/history largely unknown | E20–E23: Smile as sustaining faith, Shang De weaponization, Fear engineering, Smile's death, Nice contamination/identity collapse | E01 is the endpoint of a long pre-E01 causal chain, not an isolated perfection breakdown. |
+| Original Nice's destabilization and death | E01: unnamed prior incident; suicide occurs with motive/history largely unknown | E20–E23: Smile as sustaining faith, Shang De's demands and claim of producing perfection with Fear, Smile's death, Nice contamination/identity collapse | E01 is the endpoint of a long pre-E01 causal chain, not an isolated perfection breakdown. |
 | Lin/Nice identity manufacture | E01–E04 | Later institutional/Trust cases across whole season | Becomes the prototype for the broader rule that public images can be materially real while ethically/personally contested. |
 | E-Soul succession | E05–07, publicity already invokes the defeat of Zero | E19 bearer comparison, E24 history names E-Soul | Very likely Yang at the ruins and thus an earlier succession than Lin's. Identity at the Downfall OPEN. |
 | Lucky Cyan crash / orphanage | E08–E10 | Later Trust/Fear institutional findings | The crash is simultaneously personal origin, suppressed public history, and later Fear/Trust evidence. |
@@ -1146,7 +1156,7 @@ The E24 credits-coda montage is **prospective paratext**, not later diegetic chr
 | A-Sheng death | E15: Ghostblade's 175th target, biography withheld | E17: family life, retirement, alien child, village aftermath | Recontextualizes a completed “mission” into destruction of a chosen-family center. |
 | Spacecraft/alien material | E14–E16 science expedition | E17–E18 Big Johnny family origin | Science/institution and kinship perspectives remain connected but not fully collapsed into one solved material ontology. |
 | Ruins/Fear research crisis | E18–E20 | E20–E23 links to Original Nice/Smile/Liang chain | Institutional experimentation, family grief, and hero-brand trauma converge in one pre-E01 causal zone. |
-| Smile pendant | E21 family/private story | E22 X retrieves it after Smile's death | Object changes from family/private token → coercive leverage → memorial object of X's dead friend. |
+| Family lockets | E21 supper and threat | E22 X holds a closed locket | Two gifts reported, two photographs, likely retrieval of the piece Liang used (S15–18, S50). |
 | X's identity and power | E11–E12 mysterious challenger | E21 private life; E22–E24 representational/world-state authority | Reveal order deliberately moves from illegible opponent → private person → near-authorial world-state actor. |
 | Commission founding history | E07 publicity on Zero, E08 address on the Downfall | E20 Zero lore, E24 public calendar and suppressed history | A response to a catastrophe can itself falsify the origin of the danger. |
 | Trust/Fear as arc-linking forces | Mechanics learned case by case | E24 domino explanation | The season's anthology structure becomes an explicit in-world causal network. |
@@ -1181,7 +1191,7 @@ The montage connects different consequences. The FOMO item has a year. The adver
 
 **Disposition:** `REVISE`.
 
-E22 supplies the psychological wound/template. E23 provides the visible contamination sequence immediately preceding Nice's symptom cascade.
+E22 supplies both a psychological wound and visible staining on Nice's costume. Neither stain nor fear dates infection. Compare the visible contamination sequence immediately preceding the symptoms in E23 (S29, S37).
 
 ## P2-CH-05 — protected chronology unknowns
 
