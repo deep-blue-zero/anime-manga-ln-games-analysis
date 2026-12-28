@@ -139,7 +139,7 @@ No rule is promoted. "Against" names the observation that would count against th
 | Listener | Address and form | Example or locator |
 | --- | --- | --- |
 | Ayame | あやめ; お姉ちゃん in fear, pleading or tenderness, but also in anger and accusation and when she speaks of her to others | SUM2:s045:p0114, p0124; SPR1:s039:p0784; SPR1:s035:p0175, p0185; SUM2:s042:p0024 |
-| Raichō | 雷鳥さん; of him うちの雷鳥さん, あたしの旦那様; plain form, teasing threats | AUT2:s016:p0301; TWILIGHT:s033:p0028; AUT2:s027:p0560 |
+| Raichō | 雷鳥さん; of him うちの雷鳥さん ("our Raichō"), あたしの旦那様 ("my husband"); plain form, teasing threats | AUT2:s016:p0301; TWILIGHT:s033:p0028; AUT2:s027:p0560 |
 | Rōsei | ジメジメブリザードマン (damp, gloomy blizzard man) and 君; 狼星 when it is serious | SPR2:s030:p0492–0521; AUT1:s025:p0402; AUT2:s040:p0283; AUT2:s027:p0602 |
 | Agents and attendants | given name with さま; Nadeshiko ちゃん; Tsukihi 隊長さん; polite openings slide into plain speech | SPR1:s039:p0641–0668; SUM2:s013:p0143–0148; AUT2:s020:p0143 |
 | Opponents | plain, short, insulting: ばーか (stupid), あんた | SUM2:s042:p0064; SUM1:s034:p0103 |

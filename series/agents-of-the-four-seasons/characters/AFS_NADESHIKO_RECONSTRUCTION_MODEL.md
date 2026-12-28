@@ -75,7 +75,7 @@ Nadeshiko judges a situation first by whether somebody will suffer or be angry b
 The eight rules are `CANDIDATE_POLICY`; none is promoted. The numbers R4, R8 and R11 are vacant: R4 was joined to R2, and R8 and R11 described what most well-trained or curious children do. Where a rule names no inhibitor or counterevidence, none was found.
 
 **R1. She learns that somebody is tired, harmed or blamed on her account → she apologizes.**
-*Stakes:* their goodwill. *Response:* ごめんなさい, with the fault placed in herself, even in being a child (`AUT1:s012:p0832`). *Override:* before captors she first asks and accuses (R10). *Occasions:* N10 (`SPR2:s038:p0146`), N22 (`AUT1:s012:p0047–0054`), N23 (`AUT1:s012:p0819`), N24 (`AUT1:s012:p1066`), N25 (`AUT1:s018:p0109`), N34 (`AUT2:s033:p0060–0062`). *Other reading:* good manners; the thoughts beside it speak against that. *Counterevidence:* scolded on N15 for using her power, she first says "but" (だって) in her own defense and apologizes only after Rindō has explained why it was wrong (`SUM2:s036:p0082`; `SUM2:s036:p0088`; `SUM2:s036:p0119–0124`). *Against it:* she blames the adults who decided. *Unlikely:* a lasting defense of herself.
+*Stakes:* their goodwill. *Response:* ごめんなさい ("I am sorry"), with the fault placed in herself, even in being a child (`AUT1:s012:p0832`). *Override:* before captors she first asks and accuses (R10). *Occasions:* N10 (`SPR2:s038:p0146`), N22 (`AUT1:s012:p0047–0054`), N23 (`AUT1:s012:p0819`), N24 (`AUT1:s012:p1066`), N25 (`AUT1:s018:p0109`), N34 (`AUT2:s033:p0060–0062`). *Other reading:* good manners; the thoughts beside it speak against that. *Counterevidence:* scolded on N15 for using her power, she first says "but" (だって) in her own defense and apologizes only after Rindō has explained why it was wrong (`SUM2:s036:p0082`; `SUM2:s036:p0088`; `SUM2:s036:p0119–0124`). *Against it:* she blames the adults who decided. *Unlikely:* a lasting defense of herself.
 
 **R2. Others are in need, or pay and take risks so that she is safe → she puts herself forward.**
 *Stakes:* debts, her office and her place with these people. *Response:* one or two sentences in the name of the season, or a calm offer with an argument for it. *Exception:* she gives way when Rindō refuses outright (`AUT1:s012:p0334–0342`). *Occasions:* N13 (help for the twins of Summer, `SUM1:s050:p0333–0340`), N16 (help for the Archer, `SUM2:s045:p0301–0304`), N22 (to go, even alone, `AUT1:s012:p0332`; `AUT1:s012:p0629–0631`), N29 (to accept the engagement, `AUT1:s036:p0193–0230`), N34 (to stand in front of armed men, `AUT2:s033:p0280`). N13 and N16 are two days of one journey. *Counterevidence:* when the proposal came, two days before N29, she was silent and shook (N27, `AUT1:s025:p0060–0067`). *Other reading:* on N13 and N16 she adopts what the admired adults plainly want; on N29 Sanekazura suggests the reason and she assents after a pause (`AUT1:s036:p0216–0222`). *Against it:* she asks to go home or for more protection. *Unlikely:* naming her own fear as a reason; tears as a means of getting her way. *Bound:* the rule records what adults have taught her. That a child of eight offers herself for an engagement is their failure, as Ruri, Rōsei and Rindō say or see at once (`AUT1:s036:p0232–0238`); no new scene should present such an offer as good judgment.
@@ -100,14 +100,14 @@ The eight rules are `CANDIDATE_POLICY`; none is promoted. The numbers R4, R8 and
 
 ## 7. Voice
 
-Nadeshiko calls herself わたくし, in her first scene also 撫子 (`SPR1:s041:p0040`; `SPR1:s041:p0048`), and once, when she thanks the officers at the inn, なでしこ (`TWILIGHT:s016:p0345`). She likes to greet persons of rank with a rehearsed formula (`SUM2:s045:p0245–0252`; `DAWN:s033:p0322–0331`). Hard words and many plain ones stand in hiragana, the spelling of a young child's mouth, even where the thought is mature.
+Nadeshiko calls herself わたくし, in her first scene also 撫子 (`SPR1:s041:p0040`; `SPR1:s041:p0048`), and once, when she thanks the officers at the inn, なでしこ (`TWILIGHT:s016:p0345`; learned from the test). She likes to greet persons of rank with a rehearsed formula (`SUM2:s045:p0245–0252`; `DAWN:s033:p0322–0331`). Hard words and many plain ones stand in hiragana, the spelling of a young child's mouth, even where the thought is mature.
 
 | Listener | Register |
 | --- | --- |
 | Rindō | りんどう without title; plain, soft endings わ, の, ね; often only the name |
 | Sanekazura, Shirahagi | さねかずらさん, しらはぎさん; plain with thanks and apologies |
 | Agents and Archers | るりさま, あやめさま, ろうせいさま, ひなぎくさま, かぐやさま, かやさま, りあむさま; です/ます. A slip into うん！ is corrected at once (`AUT1:s020:p0099`). |
-| Guards | いてちょうさま, さくらさま; the officer Aragami Tsukihi is たいちょうさん (`AUT1:s012:p0452`; `TWILIGHT:s016:p0278`) |
+| Guards | いてちょうさま, さくらさま; the officer Aragami Tsukihi is たいちょうさん (`AUT1:s012:p0452`; `TWILIGHT:s016:p0278`, learned from the test) |
 | Captors | ジュードさん, レオさん; polite until anger breaks it (`AUT2:s018:p0344–0365`) |
 | Her dog | はなきり; she speaks for him |
 

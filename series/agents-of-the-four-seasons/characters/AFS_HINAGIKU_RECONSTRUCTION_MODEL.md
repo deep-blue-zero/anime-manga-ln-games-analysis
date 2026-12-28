@@ -28,7 +28,8 @@ This model showed no dependable advantage in its test. Two scenes of the eighth 
 ## Header
 
 ```yaml
-subject: Kayō Hinagiku (AFS-P-HINAGIKU); discovery_id: null
+subject: Kayō Hinagiku (AFS-P-HINAGIKU)
+discovery_id: null
 state: Hinagiku@TWILIGHT
 continuity: novels only
 source_boundary: AFS-JP-SPR1-W01 to AFS-JP-TWILIGHT-W01
@@ -150,13 +151,13 @@ Her sentences are broken by commas, short and mostly in hiragana. The narration 
 | Autumn | 阿左美さま, once 竜胆さま (SPR2:s029:p0260); 撫子さま, in July 撫子ちゃん (SUM1:s050:p0130, p0367) | です/ます |
 | A foreign Agent; the Archers | ダフネさま (AUT2:s044:p0220); learned from the test: 花矢さま, 弓弦さま (TWILIGHT:s018:p0650, p0676), 輝矢さま (TWILIGHT:s033:p0117) | です/ます, broken off when alarmed |
 | A boy, a girl | 燕くん, なずなちゃん | soft です mixed with plain |
-| Guards, strangers | 月燈さん, 長月さん; full office and name, bow | formula どうぞよろしくお願いいたします |
+| Guards, strangers | 月燈さん, 長月さん; full office and name, bow | formula どうぞよろしくお願いいたします ("I ask for your kind favor") |
 | Captors | 観鈴さん, 美上さん | です, then bare 〜ないで |
 
 - *Self-reference:* 雛菊. 『わたし』 is the earlier girl (SPR1:s035:p0352) and, in the command, the Agent under attack (SPR2:s033:p0823).
 - *Habits:* asks いい？ or “is this selfish?” before a wish (SPR1:s035:p0763); doubles words, すごく、すごく; takes a hand while speaking.
 - *Silence:* she waits when Sakura covers her tears with an excuse (SPR2:s031:p0149–0151); she falls silent when Rōsei overrules her self-blame (SUM1:s050:p0454–0471).
-- *Would sound wrong:* わたし in talk; a long unbroken sentence; Rōsei without さま; an insult; 命令 in daily life, since she corrects the word (SUM1:s029:p0106).
+- *Would sound wrong:* わたし in talk; a long unbroken sentence; Rōsei without さま; an insult; 命令 ("order") in daily life, since she corrects the word (SUM1:s029:p0106).
 
 ## Conduct toward particular persons
 

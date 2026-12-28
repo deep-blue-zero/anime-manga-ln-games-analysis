@@ -94,7 +94,7 @@ The five rules are `CANDIDATE_POLICY`; none is promoted. The number R4 is vacant
 
 | Listener | Register |
 | --- | --- |
-| Nadeshiko | 撫子様, 御身; です/ます with くださいな; she calls herself 真葛 as well as 私 (`AUT1:s012:p0222–0226`; `AUT1:s012:p0911`). Praise, small jokes, food. |
+| Nadeshiko | 撫子様, 御身; です/ます with くださいな ("please do"); she calls herself 真葛 as well as 私 (`AUT1:s012:p0222–0226`; `AUT1:s012:p0911`). Praise, small jokes, food. |
 | Rindō | 阿左美様; polite, with a reproof inside the politeness (`AUT1:s012:p0260–0266`) |
 | Shirahagi | 白萩くん; plain and motherly; in the hospital pleading and childish: ずるいわ ("that's not fair", `AUT2:s013:p0225`) |
 

@@ -105,7 +105,7 @@ The nine rules are `CANDIDATE_POLICY`; none is promoted. The number R5 is vacant
 
 | Listener | Register |
 | --- | --- |
-| Nadeshiko | 俺; です/ます; 撫子 without title, 貴女 or 貴方 for "you"; 俺のお姫様, 俺の秋. When shaken he drops to plain speech, お前 and ごめんな (`SPR2:s033:p0117–0142`), and returns to form when she notices (`SPR2:s033:p0148`). |
+| Nadeshiko | 俺; です/ます; 撫子 without title, 貴女 or 貴方 for "you"; 俺のお姫様 ("my princess"), 俺の秋 ("my Autumn"). When shaken he drops to plain speech, お前 and ごめんな ("sorry"; `SPR2:s033:p0117–0142`), and returns to form when she notices (`SPR2:s033:p0148`). |
 | Shirahagi | Plain, お前, commands and rough reassurance: 馬鹿言え。当然の対応だ ("Nonsense. That was the right thing to do", `AUT1:s020:p0233`). |
 | Sanekazura | 真葛さん, 貴方; plain but softened, polite when she corrects him (`AUT1:s012:p0261–0265`). |
 | Kikka | 父さん, in anger あんた; plain and brusque. |

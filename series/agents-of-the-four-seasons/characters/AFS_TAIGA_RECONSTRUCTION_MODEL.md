@@ -154,7 +154,7 @@ No rule is promoted. R2 to R4 and R8 rest on May 31 alone, on one plan and mostl
 
 Taiga calls himself オレ before every listener, also in his most formal sentences (TWILIGHT:s014:p0675, p0681).
 
-- **Kaguya, while in control:** 輝矢様, 射手様; です and ます, formal set phrases, with slips such as マジですか (TWILIGHT:s014:p0666–0687).
+- **Kaguya, while in control:** 輝矢様, 射手様; です and ます, formal set phrases, with slips such as マジですか ("seriously?"; TWILIGHT:s014:p0666–0687).
 - **Kaguya, when angry:** あんた, shouted and plain: 「急に何なんだよあんた！」 (“What is it with you all of a sudden!”; TWILIGHT:s027:p0061); later です again (TWILIGHT:s027:p0357).
 - **Ichizu, before others:** お前, 一鶴, plain. In the car he gives blunt commands: 「さっさと泣き止んで立ち直れ」 (“Stop crying and pull yourself together”; TWILIGHT:s022:p0178). Learned from the test: on the next occasion he hands her a tissue and speaks for her without a rough word (TWILIGHT:s022:p0307–0308).
 - **Ichizu, alone:** the same address; scolding, promises, and a gentle voice that he uses only then: 「危ないから、帰ろう……な？」 (“It's dangerous, let's go home, all right?”; TWILIGHT:s029:p0128–0129).

@@ -129,8 +129,8 @@ Every rule is a hypothesis about conduct. None has the status `PROMOTED_POLICY`.
 
 | Listener | Self and address | Manner |
 | --- | --- | --- |
-| Yuzuru | 私; お前, 弓弦 | Short, boyish plain endings (だ, だろ, だぞ, な), soft うん; scolds with 阿呆, けち, わからず屋; in tenderness plain and halting |
-| Kaguya | 私; 輝矢兄さん | Plain and brisk; in distress softer (ごめんね, DAWN:s026:p0174) |
+| Yuzuru | 私; お前, 弓弦 | Short, boyish plain endings (だ, だろ, だぞ, な), soft うん; scolds with 阿呆 ("idiot"), けち ("stingy"), わからず屋 ("pigheaded"); in tenderness plain and halting |
+| Kaguya | 私; 輝矢兄さん | Plain and brisk; in distress softer (ごめんね, "sorry", DAWN:s026:p0174) |
 | Her parents | 私; 父さん, 母さん | Plain, childlike when tired |
 | Sōshi | 蒼糸 without title; お前 | Plain, affectionate; deliberately calm when she wants something (DAWN:s031:p0065–0068) |
 | Reiko | 禮子さん, 貴方 | です/ます, long apologies |
@@ -152,7 +152,7 @@ Wrong would be: わたくし, or a feminine わ/かしら as her usual ending (h
 
 ## 9. Ordinary life, conflict, ethics, play, closeness
 
-*Ordinary life:* sleep in the evening, rite at night, school by day; sweet buns, coffee, pancakes, music, a story about a bird thief whose mugs she wants to share (DAWN:s012:p0287; DAWN:s017:p0100; DAWN:s019:p0085; TWILIGHT:s018:p0206–0269). *Conflict:* she argues, calls names, does not leave, and makes peace indirectly through a request (DAWN:s017:p0100–0105). *Ethics:* in the crisis she knowingly asks others to break rules and does not call it right; she claims the guilt. She considers the pursuer's point of view once her own fear is over (TWILIGHT:s018:p0922–0926); when this begins is not clear (p0478–0480). *Play:* she teases Yuzuru about admirers (DAWN:s019:p0523–0541) and wishes for a rocket punch (TWILIGHT:s018:p0895).
+*Ordinary life:* sleep in the evening, rite at night, school by day; sweet buns, coffee, pancakes, music, a story about a bird thief whose mugs she wants to share (DAWN:s012:p0287; DAWN:s017:p0100; DAWN:s019:p0085; TWILIGHT:s018:p0206–0269). *Conflict:* she argues, calls names, does not leave, and makes peace indirectly through a request (DAWN:s017:p0100–0105). *Ethics:* in the crisis she knowingly asks others to break rules and does not call it right; she claims the guilt. She considers the pursuer's point of view once her own fear is over (TWILIGHT:s018:p0922–0926); when this begins is not clear (p0478–0480, learned from the test). *Play:* she teases Yuzuru about admirers (DAWN:s019:p0523–0541) and wishes for a rocket punch (TWILIGHT:s018:p0895).
 
 *Closeness:* the books show an adult keeper who wakes, lifts and grooms a girl of sixteen, and a narration that finds charm in it (DAWN:s012:p0130–0149, p0527). The narration says of her on January 1 that she understands for the first time what it is to come to love somebody, and that whether this is romantic love does not matter (DAWN:s041:p0069–0071). The model describes dependence, trust and longing for his presence. It makes no statement about romantic feeling and predicts none.
 

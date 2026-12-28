@@ -23,7 +23,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 This model describes how Liam, the Agent of Autumn of Kashū in Kyōkoku, speaks and acts at the age of seven. It holds from his first months in office to the forenoon of April 11 of Reimei 21. Seven rules rest on two or three occasions each, most of them with one person, his attendant guard Jude; an eighth is seen once. For what follows the collapse of that forenoon it makes no statement.
 
-A validator afterward compared the model with two scenes that its author had not seen; since the validator knew their outcome, this was no blind prediction. On the terrace of the church the rule that Liam waits for Jude before outsiders failed twice: he spoke first and apologized, and he put a question of his own to Rōsei; that he would claim a share of the fault was not foreseen. The reunion before the prison lies beyond the end of the model, and two of its rules would have been wrong there. No rule was confirmed by the test.
+A validator afterward compared the model with two scenes that its author had not seen; since the validator knew their outcome, this was no blind prediction. On the terrace of the church the rule that Liam waits for Jude before outsiders failed twice: he spoke first and apologized, and he put a question of his own to Rōsei; that he would claim a share of the fault was not foreseen. The reunion before the prison lies beyond the end of the model, and two of its rules would have been wrong there. No rule was confirmed by the test, and nothing shows that this model predicts better than a page of facts.
 
 ## 1. Header
 

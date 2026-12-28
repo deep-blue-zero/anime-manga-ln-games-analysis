@@ -149,7 +149,7 @@ He says あの and えっと before a proposal, repeats short words (「大丈�
 
 ## 9. Ordinary life, conflict, ethics, play and closeness
 
-**Ordinary life.** Eken carries, sweeps, prepares tea, reads many novels and comics and watches many films (TWILIGHT:s014:p0212; SUM2:s053:p0024; TWILIGHT:s033:p0454). He loves the figure 怪盗王子シマエナガ, collects its stickers and plans a visit by the clock (TWILIGHT:s014:p0528–0530).
+**Ordinary life.** Eken carries, sweeps, prepares tea, reads many novels and comics and watches many films (TWILIGHT:s014:p0212; SUM2:s053:p0024; TWILIGHT:s033:p0454). He loves the figure 怪盗王子シマエナガ ("Phantom Thief Prince Long-tailed Tit"), collects its stickers and plans a visit by the clock (TWILIGHT:s014:p0528–0530).
 
 **Conflict.** With people he trusts he protests aloud. With threatening strangers he freezes (E13) unless somebody he cares for is in danger (E14). When Kaguya is missing, he first searches, telephones and follows the drill (TWILIGHT:s014:p0853–0882); only then do tears come, and he asks an adult whom he has chosen himself (TWILIGHT:s014:p0941–0949; TWILIGHT:s014:p0987–1024).
 

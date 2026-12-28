@@ -28,7 +28,8 @@ This model showed no dependable advantage in its test. Two scenes of the eighth 
 ## Header
 
 ```yaml
-subject: Himedaka Sakura (AFS-P-SAKURA); discovery_id: null
+subject: Himedaka Sakura (AFS-P-SAKURA)
+discovery_id: null
 state: Sakura@TWILIGHT
 continuity: novels only
 source_boundary: AFS-JP-SPR1-W01 to AFS-JP-TWILIGHT-W01

@@ -132,7 +132,7 @@ She calls herself わたし, usually in kana; 私 stands in a few places of weig
 | Kaguya | 輝矢様, 御身, in admonition あなた (SUM1:s024:p0057–0063); 巫覡輝矢さん in one conversation, as a private person to a private person (SUM2:s026:p0055; SUM2:s026:p0068; SUM2:s026:p0080); ends in 〜のです and 〜なのです |
 | Her men in danger | clipped imperatives: 「敵！三時方向！」 ("enemy, three o'clock!", SUM1:s026:p0045); surnames (TWILIGHT:s016:p0503); お前達 when she scolds (SUM2:s013:p0229) |
 | Superiors | 「はっ、了解です」 ("yes, understood", TWILIGHT:s016:p0035); few words |
-| Agents and their guards | family name with 様, 秋の代行者様; 拝命いたしました; warm to Sakura, 「いつでも頼って欲しいのです！」 ("please rely on me at any time!", TWILIGHT:s016:p0182) |
+| Agents and their guards | family name with 様, 秋の代行者様; 拝命いたしました ("I have been given the honor of this duty"); warm to Sakura, 「いつでも頼って欲しいのです！」 ("please rely on me at any time!", TWILIGHT:s016:p0182) |
 | Eken | 慧剣くん, あなた, 君; clear steps, a teacher's 「約束出来ますか？」 ("can you promise?", TWILIGHT:s027:p0447) |
 | Opposing officials | exact, formal, with a named consequence (AUT1:s036:p0327; AUT2:s027:p0015) |
 

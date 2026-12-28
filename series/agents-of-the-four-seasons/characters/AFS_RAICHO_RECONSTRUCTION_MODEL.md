@@ -127,7 +127,7 @@ No rule is promoted. "Against" names the observation that would count against th
 | Listener | Address and form | Example or locator |
 | --- | --- | --- |
 | Ruri | 瑠璃 without suffix; です and ます, teasing praise, instructions softened by 良い子に (be good) | SUM2:s042:p0117–0119; AUT2:s016:p0280; AUT1:s025:p0404–0414 |
-| Of Ruri | うちの奥さん, 僕の妻; 僕の瑠璃 calmly, in defiance and in distress | AUT1:s018:p0129; AUT2:s016:p0305; SUM1:s043:p0151; SUM2:s043:p0002; SUM2:s047:p0266 |
+| Of Ruri | うちの奥さん, 僕の妻 (both "my wife"); 僕の瑠璃 ("my Ruri") calmly, in defiance and in distress | AUT1:s018:p0129; AUT2:s016:p0305; SUM1:s043:p0151; SUM2:s043:p0002; SUM2:s047:p0266 |
 | Renri | 連理くん; です and ます, mock surprise, blunt diagnoses, praise | SUM2:s013:p0388–0423; SUM2:s042:p0511 |
 | Senior guards | 寒月先輩, 阿左美先輩 | AUT2:s011:p0538; AUT2:s027:p0079 |
 | Enemies | polite form even in killing rage; shouts of 退けろ (move it) | SUM2:s045:p0392–0407; SUM2:s047:p0129–0171 |

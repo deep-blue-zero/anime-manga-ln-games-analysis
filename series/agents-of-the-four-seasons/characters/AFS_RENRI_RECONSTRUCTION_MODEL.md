@@ -128,10 +128,10 @@ No rule is promoted. "Against" names the observation that would count against th
 
 | Listener | Address and form | Example or locator |
 | --- | --- | --- |
-| Ayame | あやめちゃん; soft plain form, questions with どう思う and いい, teasing, quick apologies ごめんって | SUM1:s016:p0029–0048; SUM1:s043:p0104–0109; TWILIGHT:s033:p0038 |
+| Ayame | あやめちゃん; soft plain form, questions with どう思う and いい, teasing, quick apologies ごめんって ("I said I'm sorry") | SUM1:s016:p0029–0048; SUM1:s043:p0104–0109; TWILIGHT:s033:p0038 |
 | Raichō | 雷鳥さん, at first 君影さん; です and ます, breaking into short shouts: 悪魔ですか (are you a devil), 仮定 (hypothetically) | SUM1:s043:p0240; SUM2:s042:p0359, p0464 |
-| Eken | 慧剣君; plain, slow, with praise: 偉かったね | SUM2:s042:p0389–0427; SUM2:s047:p0472–0474 |
-| Kaguya, Agents | 射手様, 代行者様; formal, precise, なりません when he forbids | SUM2:s047:p0052, p0077–0083; SUM2:s049:p0180–0189 |
+| Eken | 慧剣君; plain, slow, with praise: 偉かったね ("you did well") | SUM2:s042:p0389–0427; SUM2:s047:p0472–0474 |
+| Kaguya, Agents | 射手様, 代行者様; formal, precise, なりません ("you must not") when he forbids | SUM2:s047:p0052, p0077–0083; SUM2:s049:p0180–0189 |
 | Raichō's men | です and ます | SUM2:s049:p0051–0054 |
 | Of others | 瑠璃ちゃん, 竜胆さん | SUM1:s016:p0117; SUM2:s053:p0704 |
 

@@ -101,7 +101,7 @@ Rōsei says 俺 and uses plain forms with だ, ろ and bare imperatives. No poli
 | Listener or occasion | Form |
 | --- | --- |
 | Itechō | お前, bare name, short retorts; 「君命だ」 (an order) when he ends a discussion (SPR1:s045:p0410; SPR2:s029:p1055) |
-| Hinagiku | 君 and ひな, softer endings: 「俺もしたい」 (I want to, too; TWILIGHT:s033:p0098); to allies mostly ひな too after the reunion (SUM1:s029:p0313; SUM2:s053:p0205; TWILIGHT:s033:p0270), 雛菊 in formal talk with Zansetsu and in the quarrel with Itechō (SUM1:s039:p0074; SUM2:s016:p0165); he asks others not to use ひな (TWILIGHT:s018:p1040) |
+| Hinagiku | 君 and ひな, softer endings: 「俺もしたい」 (I want to, too; TWILIGHT:s033:p0098); to allies mostly ひな too after the reunion (SUM1:s029:p0313; SUM2:s053:p0205; TWILIGHT:s033:p0270, learned from the test), 雛菊 in formal talk with Zansetsu and in the quarrel with Itechō (SUM1:s039:p0074; SUM2:s016:p0165); he asks others not to use ひな (TWILIGHT:s018:p1040, learned from the test) |
 | Sakura | お前, mockery among equals: 「褒めろよ、俺を。この俺だぞ」 (praise me; this is me; TWILIGHT:s033:p0084) |
 | Ruri | 葉桜妹 (younger Hazakura), later 瑠璃 (AUT1:s022:p0205; AUT2:s027:p0607) |
 | Rindō, Zansetsu | 阿左美殿, 残雪殿, 貴殿 with plain verbs (AUT2:s016:p0254; SUM1:s039:p0061) |
@@ -133,7 +133,7 @@ Hinagiku is sixteen in Reimei 20, and the narration says that her mind stayed th
 
 Rōsei's strongest counterexamples are his first unwillingness to help Nadeshiko (SPR1:s045:p0740) and his silence about Liam's isolation, which he had noticed (AUT1:s025:p0383–0385). They limit R1 and R9. The main rival to R1, R3 and R4 is guilt over Hinagiku, which the evidence cannot separate from care for others.
 
-The model declines to say whether he wishes to die, what he did to the man who had pursued Kaya (TWILIGHT:s018:p0902; TWILIGHT:s018:p0912), what his family or the elders of Winter think of his attachment (TWILIGHT:s033:p0299), when he will declare his love, how he would act without his office, and anything after June 5 of Reimei 21.
+The model declines to say whether he wishes to die, what he did to the man who had pursued Kaya (TWILIGHT:s018:p0902; TWILIGHT:s018:p0912; learned from the test), what his family or the elders of Winter think of his attachment (TWILIGHT:s033:p0299, learned from the test), when he will declare his love, how he would act without his office, and anything after June 5 of Reimei 21.
 
 ## 11. Limits
 

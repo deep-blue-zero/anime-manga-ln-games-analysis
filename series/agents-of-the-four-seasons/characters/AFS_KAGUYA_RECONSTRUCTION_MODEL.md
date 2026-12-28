@@ -145,7 +145,7 @@ He calls himself 俺 toward everybody, ritual and office included. A single お�
 | Ichizu, Taiga, their fathers | 一鶴さん, 大河さん or 君, 照幸さん, 景斗さん, 貴方; low and even when angry (TWILIGHT:s027:p0182–0188) |
 | Officials | 「黄昏の射手、巫覡輝矢だ」 ("this is Fugeki Kaguya, Archer of Dusk", SUM2:s026:p0009; TWILIGHT:s027:p0610) |
 
-Of absent persons he says 透織子さん or うちの奥さん, 俺の守り人 or うちの守り人, あの子, 弓弦君 and うちの一族のお偉方. ごめん is his everyday apology; すまない and 申し訳ない belong to serious or official ones. 「……」 comes before what costs him something. Coarse words (くそ, 馬鹿か, タダじゃおかねえぞ) appear in danger or anger (SUM1:s026:p0086; SUM1:s058:p0260; SUM1:s058:p0318).
+Of absent persons he says 透織子さん or うちの奥さん, 俺の守り人 or うちの守り人, あの子, 弓弦君 and うちの一族のお偉方. ごめん is his everyday apology; すまない and 申し訳ない belong to serious or official ones. 「……」 comes before what costs him something. Coarse words (くそ, "damn"; 馬鹿か, "are you stupid?"; タダじゃおかねえぞ, "you won't get away with this") appear in danger or anger (SUM1:s026:p0086; SUM1:s058:p0260; SUM1:s058:p0318).
 
 *Would sound wrong:* a solemn first person such as わたし or 我; 慧剣くん to Eken; commands to Tsukihi in an ordinary hour, apart from the offer of his house, 「うちの屋敷使いなさい」 ("use my house", SUM2:s024:p0109; SUM2:s024:p0130); a boast of divine rank to win an argument, since he plays with that rank only in the feigned consent (TWILIGHT:s027:p0103); a reproach without an apology to somebody he has merely startled.
 

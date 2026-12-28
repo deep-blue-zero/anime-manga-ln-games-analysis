@@ -133,7 +133,7 @@ Sakura was nine when he first taught her, and she lived with him and Rōsei in t
 
 Itechō's strongest counterexample is the threat to the prisoners' lives in the cafeteria, carried out with Sakura (SPR2:s036:p0064–0107). It ends when the codes are given. Whether he would have done it stays open; the narration says that both meant it and somewhat enjoyed it (SPR2:s036:p0097–0098, near Misuzu). A rival to R3, R4 and R8 is one need to be useful, which would make kindness a means of settling himself. The evidence supports both.
 
-The model declines to say when his affection for Sakura became love, whether he wishes to die for others beyond the narration's remark (SPR1:s029:p0325), whether the danger was really over when Rindō telephoned (DAWN:s033:p0009), what he went through in quarrels about profit (TWILIGHT:s018:p0962), what he wants for himself outside service, and anything after June 5 of Reimei 21.
+The model declines to say when his affection for Sakura became love, whether he wishes to die for others beyond the narration's remark (SPR1:s029:p0325), whether the danger was really over when Rindō telephoned (DAWN:s033:p0009), what he went through in quarrels about profit (TWILIGHT:s018:p0962, learned from the test), what he wants for himself outside service, and anything after June 5 of Reimei 21.
 
 ## 11. Limits
 
