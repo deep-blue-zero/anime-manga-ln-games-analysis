@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: IXIS-G1
-version: "1.8"
+version: "1.9"
 status: canonical
 authority_scope: "Single one-lane manga route, source admission and execution state"
 source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
@@ -27,28 +27,28 @@ project_initialization:
     - IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md
     - IXIS_CLAIM_REVISION_LEDGER.md
   sequential_analysis_lock: open
-  next_permitted_operation: V07
+  next_permitted_operation: V08
 sequential_execution:
   run_id: IXIS-RUN-20261228-V01-V12
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V12
-  committed_high_water_mark: V06
-  next_candidate_operation: V07
+  committed_high_water_mark: V07
+  next_candidate_operation: V08
   confirmation_between_units: false
   run_state: active
 ---
 
 # IDOL x IDOL STORY! — current state
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner's 2026-12-28 instruction authorizes run **IXIS-RUN-20261228-V01-V12**: one `continuous_sequential` run over the Japanese collected volumes, authorized start V01, terminal boundary V12, one collected volume per atomic unit, no confirmation between ordinary units, followed by first-pass closeout (specialist studies, monographs, synthesis and evidence-bounded models). Committed high-water mark: **V06**. Next candidate operation: **V07**. The first-volume gate of architecture §8 is passed ([V01 checkpoint](checkpoints/IXIS_V01_CHECKPOINT.md#first-volume-gate)). The first test of the camp ends in V04, and the state at that boundary is summed up in a [semantic checkpoint](checkpoints/IXIS_V04_CHECKPOINT.md#semantic-checkpoint). The second assessment is prepared in V05 and begins in V06, which ends after four of its five bouts, at two stars each.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner's 2026-12-28 instruction authorizes run **IXIS-RUN-20261228-V01-V12**: one `continuous_sequential` run over the Japanese collected volumes, authorized start V01, terminal boundary V12, one collected volume per atomic unit, no confirmation between ordinary units, followed by first-pass closeout (specialist studies, monographs, synthesis and evidence-bounded models). Committed high-water mark: **V07**. Next candidate operation: **V08**. The first-volume gate of architecture §8 is passed ([V01 checkpoint](checkpoints/IXIS_V01_CHECKPOINT.md#first-volume-gate)). The first test of the camp ends in V04, and the state at that boundary is summed up in a [semantic checkpoint](checkpoints/IXIS_V04_CHECKPOINT.md#semantic-checkpoint). The second assessment is prepared in V05, begins in V06 and ends in V07, and the state at that boundary is summed up in a second [semantic checkpoint](checkpoints/IXIS_V07_CHECKPOINT.md#semantic-checkpoint). The third assessment, in mixed teams, is announced and begun in V07.
 
 Canonical root `series/idol-x-idol-story/`; identity IDOL x IDOL STORY! / ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！, creator metadata 得能正太郎, publisher metadata 芳文社. One source lane exists. The foundation passed an independent review on 2026-12-28 (READY_WITH_LISTED_CHANGES); its required changes are applied in the transaction that opened the lock and are listed in architecture §8. Canonical metadata is not literary analysis.
 
 This is a separate work with its own root. The corpus's other idol projects (for example Gakuen Idolmaster, IDOLY PRIDE and the Cinderella Girls roots) are neither sources nor templates for it; any comparison belongs in a study under `studies/`.
 
-Twelve Japanese EPUBs (volumes 01–12) are bound to private digests with verified right-to-left spine order. Volumes are admitted one at a time at the run's frontier; a bound volume is not an inspected one. V01 to V06 are inspected and V07 is admitted; V08–V12 are bound only. Volume 02's higher image count is due to digital-only character sheets, which are held as paratext ([IXIS-SRC-04](IXIS_SOURCE_INVENTORY.md)). The latest supplied volume is not a claim of series completion.
+Twelve Japanese EPUBs (volumes 01–12) are bound to private digests with verified right-to-left spine order. Volumes are admitted one at a time at the run's frontier; a bound volume is not an inspected one. V01 to V07 are inspected and V08 is admitted; V09–V12 are bound only. Volume 02's higher image count is due to digital-only character sheets, which are held as paratext ([IXIS-SRC-04](IXIS_SOURCE_INVENTORY.md)). The latest supplied volume is not a claim of series completion.
 
 | Home | Responsibility |
 |---|---|
@@ -70,6 +70,8 @@ Twelve Japanese EPUBs (volumes 01–12) are bound to private digests with verifi
 | [V05 checkpoint](checkpoints/IXIS_V05_CHECKPOINT.md) | Participation, context history, review dispositions, acceptance and exit freeze |
 | [V06 deep reading](readings/IXIS_V06_DEEP_READING.md) | Full argument for volume 06, with synopsis, rivals and exit state |
 | [V06 checkpoint](checkpoints/IXIS_V06_CHECKPOINT.md) | Participation, context history, review dispositions, recheck of the repairs, acceptance and exit freeze |
+| [V07 deep reading](readings/IXIS_V07_DEEP_READING.md) | Full argument for volume 07, with synopsis, rivals and exit state |
+| [V07 checkpoint](checkpoints/IXIS_V07_CHECKPOINT.md) | Participation, context history, review dispositions, recheck of the repairs, semantic checkpoint for the second assessment, acceptance and exit freeze |
 | [Producer review](IXIS_BOOTSTRAP_REVIEW.md) | Bootstrap transfer record (historical) |
 | [Entering freezes](checkpoints/IXIS_ENTERING_FREEZES.md) | What the principal knew and expected before each volume |
 
