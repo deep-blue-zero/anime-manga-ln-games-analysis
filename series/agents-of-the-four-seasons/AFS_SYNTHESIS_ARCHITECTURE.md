@@ -64,4 +64,5 @@ Keep the entrypoint and cumulative views mutable; dated claim changes preserve t
 
 ## Revision history
 
+- 1.2, 2026-12-28: the first architecture and ledger review, after AFS-JP-SPR2-W01, found the architecture adequate and added two standing duties, dated notes on overtaken knowledge rows and a table of office holders renewed each unit. The source boundary was restated.
 - 1.1, 2026-12-28: before any narrative exposure, an independent readiness review found no home for person-level state and no defined record paths or identifiers. Both were added, the reading topology was adopted for the authorized run, and reviewer sampling outside the principal's claim list was made explicit.

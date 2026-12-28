@@ -33,7 +33,7 @@ The unit's narrative runs from s010 through s039: 5,582 numbered paragraphs and 
 | Specialist A, offices and institutions | s010–s039 in full; fifteen pictures | One context reset, inside s031. One judgment and half of another were saved late, before the text that decides them was opened |
 | Specialist B, language and knowledge | s010–s039 in full; fifteen pictures | A search displayed one cut-off line of the first book's afterword; excluded |
 | Specialist C, persons and bonds | s010–s039 in full; fifteen pictures | One context reset after s031, which was then read again in full |
-| Critical reviewer | s010–s039 in full; fifteen pictures; then the complete candidate reading and ledger changes, and every line changed afterward | At least two context resets, after s032 and after the reading; s031–s032 were read again |
+| Critical reviewer | s010–s039 in full; fifteen pictures; then the complete candidate reading and ledger changes, and every line changed afterward except the final 25 corrections | At least two context resets, after s032 and after the reading; s031–s032 were read again |
 
 No participant opened the afterword of this book. All five recognized the series from training and excluded what they recalled. The four contributors were new contexts, separate from those used for the first book and from one another. Each read the accepted record of the first book, including the principal's entering forecasts, before starting, so none is independent of the questions that those forecasts ask. No one used another book, a translation, an adaptation or outside commentary. The backend model and its settings were not observable to the participants and are not claimed.
 
@@ -44,7 +44,7 @@ No participant opened the afterword of this book. All five recognized the series
 | Presentation | The Agency door; Kōbai on the hill; the parting; the peach tree; Sakura's ten years; the Agency; expressway, tower and Ōme in alternation; Misuzu's history; Hinagiku's eight years; the roof garden; the eighteenth floor; a dream; the summer council; the myth again |
 | Disclosure | Shungetsu's authorship of “endure, and wait” at s013; the father's sentence at s016; Misuzu's name at s029:p0323; Nagatsuki's sect at s029:p0859; Sakura's love for Itechō at s030; the owner of the imposed name by inference at s030:p0782 and in words at s031:p0222; the exchange between the two selves at s031; Ruri's death at s033:p0299 |
 | Events | From before Hinagiku's birth to the summer of Reimei 20. See the [office and season ledger](../AFS_OFFICE_AND_SEASON_LEDGER.md#boundary-crosswalk-and-event-time) |
-| Knowledge | Hinagiku does not know how the bomb codes were obtained, or that Rōsei heard her apology by telephone. Rōsei and Itechō are not shown learning what was done to her in the eighth year. Itechō does not know that Sakura loved him. Nadeshiko has not been told of the killing, of Nagatsuki or of the dead at the villa |
+| Knowledge | Hinagiku does not know how the bomb codes were obtained, and is not shown to know that Rōsei heard her apology by telephone. Rōsei and Itechō are not shown learning what was done to her in the eighth year. Itechō does not know that Sakura loved him. Nadeshiko has not been told of the killing, of Nagatsuki or of the dead at the villa |
 | Admission | Units one and two are admitted. The next is AFS-JP-SUM1-W01 |
 
 ## Reconciliation
@@ -115,6 +115,7 @@ The principal drafted first, then compared the draft with each report and opened
 | AFS-SPR2-F60 | Reviewer, stage 3 | Fifteen new errors came in with the rewriting, six of them of some weight, among them “two people who lost the same person” for Rōsei's “share”, a wrong place for Nadeshiko's rescue in the order of the last day, and an overstatement about Hinagiku's earlier use of the power | **Adopted.** E004, E011–E013, E015, E021, E023; Narration; both ledgers |
 | AFS-SPR2-F61 | Reviewer, stage 3 | At ten Rōsei ordered Itechō to leave him, and Itechō refused. The command does not always bind | **Adopted.** Corrects a correction. E020; office ledger E030; the Rōsei–Itechō row in the bonds ledger |
 | AFS-SPR2-F62 | Reviewer, stage 3 | Eight more of the reviewer's own stage-2 proposals were too strong, among them that Higannishi's grievance is against an Agent's own violence | **Adopted.** E020, E023, E024, E028; both ledgers |
+
 **Corrections made by the principal before opening any report.** Forty-three statements in the first draft were corrected against the source. The most material: Ruri and Nadeshiko had met before; Misuzu's appointment as head of Kasai is Mikami's supposition; Hinagiku bows from the waist and does not kneel; and the picture of the telephone call shows both speakers.
 
 **Left as a difference in the source.** The time since Nadeshiko's abduction is “a few days” at s029:p0030 and a week at s029:p0060. The reading uses a week.
@@ -127,7 +128,7 @@ The accepted reading of Part 1 is not rewritten in the light of this book. Later
 | --- | --- |
 | E019 and AFS-SPR1-F45: “endure, and wait” probably came from Kōbai; whether Sakura knew was open | It was Shungetsu's first. Sakura knew it as the mother's |
 | E015, thesis and AFS-C005: Nagatsuki as a dissenting voice inside the institution | She was an infiltrator. Her argument stands and her testimony about the staff does not |
-| E014 and the synopsis: Kōbai's death followed from persecution | Illness is added and the motive is unknown |
+| E018: Kōbai's death followed from persecution | Illness is added and the motive is unknown |
 | Bonds ledger: Sakura calls her love for Itechō finished | Suppressed and not finished (s030:p0293–0320, p0341) |
 
 ## Forecast outcomes

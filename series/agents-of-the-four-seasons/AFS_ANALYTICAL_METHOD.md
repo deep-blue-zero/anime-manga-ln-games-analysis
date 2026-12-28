@@ -46,4 +46,5 @@ All analytical prose follows [handoff contract section 15](../../governance/sour
 
 ## Revision history
 
+- 1.2, 2026-12-28: the source boundary records that the method was designed from metadata and is applied from AFS-JP-SPR1-W01 onward. No analytical rule changed.
 - 1.1, 2026-12-28: adopted contract section 15 explicitly and aligned the quotation rule with section 15.8, after independent readiness review and before any narrative exposure.
