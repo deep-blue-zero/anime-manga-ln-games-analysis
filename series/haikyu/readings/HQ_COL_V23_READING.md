@@ -2,8 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 23 Deep Reading"
 artifact_id: HQ_COL_V23_READING
 artifact_type: deep_reading
-version: "1.1"
-version_note: "1.1, 2026-12-27: the name of Jōzenji's coach corrected, Anabara for Anahara, in section 11 (HQ-R-0380); nothing else changed"
+version: "1.2"
+version_note: "1.2, 2026-12-27: statements on the page turn corrected, since an even page and the odd page after it face each other, in section 4, chapters 201 and 205 (HQ-R-0407); nothing else changed. 1.1, 2026-12-27: the name of Jōzenji's coach corrected, Anabara for Anahara, in section 11 (HQ-R-0380); nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -112,7 +112,7 @@ This holds for chapters 200, 204, 205 and the opening of 206. For chapters 201 t
 
 ### Chapter 201: without rehearsal (`i0027–i0045`)
 
-**Why a libero stands on the court.** Nohebi lead 24–23 and Daishō has the serve. Before he hits it, white letters say that the libero is not a position so that 「〝小さい奴でも活躍できる〟」 (“‘even small ones can shine’”) (`i0028`). The page turns, and the speaker is Yaku, in a gym, with Shibayama beside him. The place is to be seized by one's own worth; one makes people think that a man without the weapon of attack is still worth having on the court; and to be libero at 〝護りの音駒〟 (“‘Nekoma, the defenders’”) is a great honour (`i0029`). Shibayama breathes, hops and stands ready, and the ball is mirrored in his eyes (`i0029–i0030`). He takes one step aside, a shaded second figure marks where he had stood, and the ball rises from his arms. Kuroo hits past Seguro, 24–24 (`i0031–i0032`).
+**Why a libero stands on the court.** Nohebi lead 24–23 and Daishō has the serve. Before he hits it, white letters say that the libero is not a position so that 「〝小さい奴でも活躍できる〟」 (“‘even small ones can shine’”) (`i0028`). On the facing page the speaker is seen, Yaku, in a gym, with Shibayama beside him. The place is to be seized by one's own worth; one makes people think that a man without the weapon of attack is still worth having on the court; and to be libero at 〝護りの音駒〟 (“‘Nekoma, the defenders’”) is a great honour (`i0029`). Shibayama breathes, hops and stands ready, and the ball is mirrored in his eyes (`i0029–i0030`). He takes one step aside, a shaded second figure marks where he had stood, and the ball rises from his arms. Kuroo hits past Seguro, 24–24 (`i0031–i0032`).
 
 The answer of the others is the hands of Yamamoto and Kai on Shibayama's back and Fukunaga's raised thumb (`i0032`). He has done alone what he had thought he must do alone. The scene therefore belongs to the thread of worth. It also limits what the end shows: Shibayama can hold a ball without help when it is a serve that comes from far off.
 
@@ -178,7 +178,7 @@ In the first set Shibayama dug a serve (`i0030–i0031`). There he had to read t
 
 **The end.** The dug ball hangs high, Nekomata smiles, Kenma sets, and Yamamoto hits off the block, Sakishima's hand nearest. Daishō and Akama run after the ball over the boards to the first row, where Yaku too had followed one (V22 `i0164`; `i0120–i0121`). It falls. Inuoka, who has been taping Kuroo's finger, lets scissors and roll drop, 「ぽろっ」 (sound of something dropping), and his voice is small, 「――よっ」 (“――yes”) (`i0122`). The board shows 26–24 for Nekoma (`i0123`).
 
-**“Got it!!?”** Lev and Shibayama turn to each other, each pointing with both hands, and shout the same question, 「わかった!!?」 (“got it!!?”). Lev: 「俺の左 抜けたら/芝山が居るって」 (“that past my left / there's Shibayama”). Shibayama: that the ball will certainly come here. Together: 「見えた!!!」 (“I saw it!!!”) (`i0124`). The one has understood where the other stands, the other where the ball will go. Kuroo's sentence from the bench returns in blue balloons and is completed over the page: the moment when teamwork fits is probably, more than Lev supposes, 「ずっと気持ちいいぞ」 (“far more delightful”) (`i0124–i0125`; V22 `i0114`). Then Lev had answered with a question mark.
+**“Got it!!?”** Lev and Shibayama turn to each other, each pointing with both hands, and shout the same question, 「わかった!!?」 (“got it!!?”). Lev: 「俺の左 抜けたら/芝山が居るって」 (“that past my left / there's Shibayama”). Shibayama: that the ball will certainly come here. Together: 「見えた!!!」 (“I saw it!!!”) (`i0124`). The one has understood where the other stands, the other where the ball will go. Kuroo's sentence from the bench returns in blue balloons and is completed on the facing page: the moment when teamwork fits is probably, more than Lev supposes, 「ずっと気持ちいいぞ」 (“far more delightful”) (`i0124–i0125`; V22 `i0114`). Then Lev had answered with a question mark.
 
 ### Chapter 206: reports (`i0127–i0147`)
 

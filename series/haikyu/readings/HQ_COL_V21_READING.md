@@ -2,8 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 21 Deep Reading"
 artifact_id: HQ_COL_V21_READING
 artifact_type: deep_reading
-version: "1.1"
-version_note: "1.1, 2026-12-27: the name of Jōzenji's coach corrected, Anabara for Anahara, in sections 4, 8 and 11 (HQ-R-0380); nothing else changed"
+version: "1.2"
+version_note: "1.2, 2026-12-27: statements on the page turn corrected, since an even page and the odd page after it face each other, in section 4.6 (HQ-R-0407); nothing else changed. 1.1, 2026-12-27: the name of Jōzenji's coach corrected, Anabara for Anahara, in sections 4, 8 and 11 (HQ-R-0380); nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -177,7 +177,7 @@ Ukai weighs the arrangement. No substitutions are left. With the setter behind t
 
 Hinata's serve goes in. Kageyama is silent for a panel, then says 「日向/位置/代われ」 (“Hinata, / change / places”) and pushes him aside, with no reason given (`i0139`). Yamagata receives. Shirabu thinks it through in half a second: Tsukishima cannot be deceived by delayed attacks, so he must be passed by speed, through the middle; 「優秀なエースは/存在自体が/優秀な〝囮〟!」 (“an excellent ace / is by his mere existence / an excellent ‘decoy’!”) (`i0140`). In the first ball of the last rally he thus does not set to the man who had asked for every ball. One may call it merciless use, or a departure from the promise; his words favour the first. Tsukishima, on the wrong foot, watches the ball, and with his arm stretched out behind him he brushes Kawanishi's quick with the fingers of the bandaged hand (`i0141`).
 
-At this touch the page turns blue. Outside the gymnasium of the summer camp Haiba Lev complains that Kuroo Tetsurō has scolded him again and told him to use the 「リード・ブロック」 (“read block”), in which one jumps only after seeing the toss, although it feels better to stop a ball outright, be it by luck or by instinct. Tsukishima replies that a clean stop is pleasant, 「僕はそれ以上に/出し抜かれるのが/嫌なんで。」 (“but more than that / I hate / to be outwitted.”). Kuroo hears them. The read block is one of patience and tenacity, and at the same time, overleaf and in the present, 「最後に咲(わら)う/ブロックだ」 (“the block / that has the last laugh”) (`i0142–i0143`). For “laugh” the page uses the character for “bloom”. The scene was not found in the accepted record. It does not say why Tsukishima plays, but it says why he plays as he does.
+At this touch the page turns blue. Outside the gymnasium of the summer camp Haiba Lev complains that Kuroo Tetsurō has scolded him again and told him to use the 「リード・ブロック」 (“read block”), in which one jumps only after seeing the toss, although it feels better to stop a ball outright, be it by luck or by instinct. Tsukishima replies that a clean stop is pleasant, 「僕はそれ以上に/出し抜かれるのが/嫌なんで。」 (“but more than that / I hate / to be outwitted.”). Kuroo hears them. The read block is one of patience and tenacity, and at the same time, on the facing page and in the present, 「最後に咲(わら)う/ブロックだ」 (“the block / that has the last laugh”) (`i0142–i0143`). For “laugh” the page uses the character for “bloom”. The scene was not found in the accepted record. It does not say why Tsukishima plays, but it says why he plays as he does.
 
 The elder Ukai explains that this block does not aim at stopping a quick but at touching it, and that the boy, who has kept to following the ball, may well be getting used to it (`i0143`). Tanaka passes up the chance ball, and Kageyama tosses to Hinata, who is already in the air behind Tsukishima's feigned hit (`i0144–i0145`). The chapter's title is left to the reader. Yachi had once set Hinata as sun against Tsukishima as moon by the characters in their names (V10 `i0178`); that the moon by day is the blocker whom nobody looks for is an inference.
 

@@ -43,3 +43,29 @@ Witness HQ-WV-0026: identity VERIFIED, admission ADMITTED, SHA-256 `3f73b4fa30cd
 | HQ-PG-0365 | i0194–i0195 | Covers of the book body | NO_MATERIAL_ADDITION | None |
 
 No two files are identical. No exclusion, no unreadable page, no legibility debt. HQ-SG-002 is unchanged: the notice i0002 and the colophon i0191 name no page that the author has painted.
+
+## Volume 27
+
+Arguments are in the [volume reading](../readings/HQ_COL_V27_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V27 unless marked V01 to V26.
+
+Witness HQ-WV-0027: identity VERIFIED, admission ADMITTED, SHA-256 `72823ebabeef4f8dd16e01c73a6dd83d3ecdff723da6e7b6ceff7766bd47db07`, 218,940,691 bytes, all 195 images inspected on 2026-12-27 by the principal, the specialist and the reviewer, as 98 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0366 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | Cover: Sugawara reaching up to a ball; title page: Maruyama, Echigo, Teradomari; full names of Tsubakihara's players at i0005 |
+| HQ-PG-0367 | i0007–i0024 | Chapter 234 「アジャスト」 (“Adjust”), with a sketch | REVIEWED_MATERIAL | First set |
+| HQ-PG-0368 | i0025–i0044 | Chapter 235 「解放」 (“Release”), with a sketch | REVIEWED_MATERIAL | First set |
+| HQ-PG-0369 | i0045–i0064 | Chapter 236 「アジャスト・2」 (“Adjust, 2”), with a sketch | REVIEWED_MATERIAL | Last year's defeat of Tsubakihara; first set |
+| HQ-PG-0370 | i0065–i0084 | Chapter 237 「成長期」 (“Growing Years”), with a title picture of a meal and a sketch | REVIEWED_MATERIAL | First set |
+| HQ-PG-0371 | i0085, i0087–i0106 | Chapter 238 「攻防」 (“Attack and Defence”), with a title picture of a street and sketches | REVIEWED_MATERIAL | First set |
+| HQ-PG-0372 | i0086 | Logo of the series | NO_MATERIAL_ADDITION | None |
+| HQ-PG-0373 | i0107–i0126 | Chapter 239 「味方」 (“Ally”), with sketches | REVIEWED_MATERIAL | End of the first set; second set |
+| HQ-PG-0374 | i0127–i0146 | Chapter 240 「洗礼」 (“Baptism”), with a sketch | REVIEWED_MATERIAL | Second set |
+| HQ-PG-0375 | i0147, i0149–i0168 | Chapter 241 「託されたチャンス」 (“An Entrusted Chance”), with a painted title picture and a sketch | REVIEWED_MATERIAL | Second set |
+| HQ-PG-0376 | i0148 | Logo of the series | NO_MATERIAL_ADDITION | None |
+| HQ-PG-0377 | i0169–i0189 | Chapter 242 「繋がれるチャンス」 (“A Chance Kept Alive”), with sketches | REVIEWED_MATERIAL | The title is that of the volume; the main story ends at i0187 |
+| HQ-PG-0378 | i0190–i0192 | Credits, colophon, logo | REVIEWED_MATERIAL for the publication data; otherwise NO_MATERIAL_ADDITION | None |
+| HQ-PG-0379 | i0193 | Spine and flaps, with the author's note | REVIEWED_MATERIAL | Not used for the story |
+| HQ-PG-0380 | i0194–i0195 | Covers of the book body | NO_MATERIAL_ADDITION | None |
+
+No two files are identical. No exclusion, no unreadable page, no legibility debt. HQ-SG-002 is unchanged: the notice i0002 and the colophon i0191 name no page that the author has painted.

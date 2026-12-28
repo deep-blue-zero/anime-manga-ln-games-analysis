@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 20 Deep Reading"
 artifact_id: HQ_COL_V20_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2026-12-27: statements on the page turn corrected, since an even page and the odd page after it face each other, in section 10 (HQ-R-0407); nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -352,7 +353,7 @@ Before reading the draft the collective-action specialist submitted a packet fro
 
 **From the reviewer.** The exchange of the main account and its first rival (section 3); the limits of the announcement (4.9); the withdrawal of the new claim; Ukai's older sentence on cover (V03 `i0112`); the speaker at `i0012`; Akiteru's answer at `i0133`; the condition in Oikawa's warning.
 
-**Where the accounts differed.** The specialist gave the remark at `i0132`, on why Sugawara stays, to Takinoue; the glasses and the violet hood are Shimada's. The reviewer first gave 「ウシワカ君/止まりませんね…」 (“Ushiwaka-kun / won't be stopped, will he...”) at `i0116` to Tsukishima; the polite form and Ukai's answer overleaf point to Takeda.
+**Where the accounts differed.** The specialist gave the remark at `i0132`, on why Sugawara stays, to Takinoue; the glasses and the violet hood are Shimada's. The reviewer first gave 「ウシワカ君/止まりませんね…」 (“Ushiwaka-kun / won't be stopped, will he...”) at `i0116` to Tsukishima; the polite form and Ukai's answer on the facing page point to Takeda.
 
 The full record of findings is in [`HQ-TX-0020`](../ledgers/HQ_TRANSACTIONS_V16_V20.md).
 

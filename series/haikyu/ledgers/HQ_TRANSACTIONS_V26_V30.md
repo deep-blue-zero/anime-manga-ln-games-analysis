@@ -66,3 +66,50 @@ All other outcomes are unchanged. Evidence has grown for Hinata (HQ-RG-0111), Ka
 | HQ-DEP-0017 | HQ-C-0008.v9, HQ-C-0010.v14, HQ-C-0012.v14, HQ-C-0014.v14, HQ-C-0018.v9, HQ-C-0035.v14, HQ-C-0038.v5, HQ-C-0040.v12, HQ-C-0045.v6, HQ-C-0047.v8, HQ-C-0048.v5, HQ-C-0056.v5, HQ-C-0058.v3, HQ-C-0060.v3, HQ-C-0062.v3, HQ-C-0063.v1, HQ-C-0065.v3, HQ-C-0067.v2 | Portraits of the QUALIFIED_PENDING subjects; specialist question HQ-RG-0124; relationship study HQ-RG-0125; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
 
 HQ-DEP-0015 is RESOLVED_WITH_ROUTE to HQ-DEP-0017: its trigger is met by HQ-C-0040.v12, and no portrait or study had been written from the old version. HQ-DEP-0016 is unchanged and OPEN.
+
+## Volume 27
+
+Arguments are in the [volume reading](../readings/HQ_COL_V27_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V27 unless marked V01 to V26.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0027 | HQ-COL-V27 / HQ-WV-0027 | 2026-12-27 | ACCEPTED |
+
+### Record of transaction 0027
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V26 (`HQ-TX-0026`) and checkpoint 05 (`HQ-CP-05`). Exit: end of V27, i0187 for the main story and i0195 for the volume. Chapters 234 to 242 |
+| Principal | 195/195 page images as 98 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. After the review the pages i0002 to i0195 were opened once more in groups for the text. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V26_V30.md) |
+| Collective-action specialist | All 98 composites; most of the pages of the story a second time, some forty enlarged. Did not open the other participants' folders |
+| Critical reviewer | All pages as composites in stage 1, most of the pages of the story enlarged; then the draft, the freeze, the action check and the specialist packet. Sample of twenty-five passages: 18 right, 3 inexact, 4 wrong (i0011, i0063, i0076, i0100). Earlier pages opened in V04, V11, V15 to V17, V19, V20 and V24 to V26 |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, eight major and twenty-two minor findings; the major ones were settled on reopened pages, and none is rejected. M1, the main account is changed to fitting, with moderate confidence, and a second frame stands beside it. M2, the back-row quick is known since V15 and V19. M3, 「オブ!!」 (“oof!!”) is Hinata's own cry. M4, 「プッシュ!」 (“push!”) at i0071 is added as a rival. M5, the caller at i0076 is Sawamura. M6, the table of calls is completed. M7, HQ-C-0069 and HQ-C-0070 are not entered. M8, HQ-C-0059 stays closed. Specialist: section 10 of the reading |
+| New claims | None. HQ-C-0069 and HQ-C-0070 are not entered (HQ-R-0397, HQ-R-0398) |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 9, 10 and 11 as rewritten, the table of calls in section 8, and the entries listed by hand, with old and new wording, in the working file `late_changes.md` |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2026-12-27, ACCEPT_WITH_LISTED_FIXES: nine fixes, six in the reading, two in ledger rows (HQ-VF-0142, HQ-CS-0337), one in the root view of form. Stage 3 sample: forty passages, 0 wrong, one of them with a thought given as speech (i0053); fifteen rows, 0 wrong in substance. No event, score, claim or status is changed. The author reopened i0026 and i0053, which bear the reviewer out, and applied all nine fixes as given. All thirteen optional cuts were taken, and the pointers of HQ-L-0318 to 0320 adjusted. The reviewer found the same slip on facing pages in V23 and V26; all readings, checkpoints, partitions and root registers were then searched for it, and seven earlier readings corrected (HQ-R-0407) |
+| Outputs | The reading 1.0; the Volume 27 sections of the six partitions for V26 to V30; current views of the six root registers |
+| Retrieval check | Sections 2 and 4 to 8 of the reading were compared with the opened pages in groups of about ten; every ball contact, every sentence that names a speaker and every sentence changed after the review a second time. Quotations in the new rows were compared with the checked reading by program and by eye; pages opened for the rows, and corrections, are in the action check of the principal. Not compared: sections 9 to 11 sentence by sentence; the wording of older rows and of the root text that this volume does not touch; the earlier volumes beyond the pages listed in the evidence partition |
+| Editorial check (contract 15.6) | Sample: the whole text. New names carry form, locator and transliteration. SOURCE_REQUIRED_ANONYMITY: the announcers' colleagues, spectators and players without a caption. AMBIGUOUS_REFERENT left and marked: the list at the end of section 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | Scores that no page prints are inferred from those before and after and marked so (22–20 in the first set; 19–17, 21–20, 21–21 and 22–22 in the second). The wording of older claims rests on the partitions |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0102); HQ-DEP-0016; HQ-DEP-0018; the identifications left open in section 8. None blocks acceptance |
+| Early checkpoint | Not needed. No earlier claim is overturned; two are revised and none is new. The next regular checkpoint follows V30 |
+| Next operation | HQ-COL-V28 |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0130 | HQ-SUB-047 Kinoshita (replaces HQ-RG-0128) | DEFERRED_EVIDENCE, trigger met | A serve in an official match with thought before and after it, i0097–i0100; the fear and resolve of V26 i0054–i0056, i0076–i0081 | Why he plays; home and lessons; the next serve | He serves again in an official match, or gives a reason for playing |
+
+All other outcomes are unchanged. Evidence has grown for Hinata (HQ-RG-0111), Kageyama (HQ-RG-0112), Tsukishima (HQ-RG-0113), Tanaka (HQ-RG-0084), Ukai, Sawamura, Azumane, Nishinoya, Sugawara, Yamaguchi and Tashiro, whose words are now shown in the present. The persons of Tsubakihara have one match; Himekawa and Echigo come nearest to a row. The study of Hinata and Kageyama (HQ-RG-0125) gains i0007–i0023, i0040 and i0092–i0093; the question of calls and of how a setter is read (HQ-RG-0124) gains the table in section 8 of the reading.
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0018 | HQ-C-0008.v9, HQ-C-0010.v14, HQ-C-0012.v14, HQ-C-0014.v14, HQ-C-0018.v9, HQ-C-0035.v14, HQ-C-0038.v5, HQ-C-0040.v13, HQ-C-0045.v6, HQ-C-0047.v8, HQ-C-0048.v5, HQ-C-0056.v5, HQ-C-0058.v3, HQ-C-0060.v3, HQ-C-0062.v3, HQ-C-0063.v1, HQ-C-0065.v4, HQ-C-0067.v2 | Portraits of the QUALIFIED_PENDING subjects; specialist question HQ-RG-0124; relationship study HQ-RG-0125; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
+
+HQ-DEP-0017 is RESOLVED_WITH_ROUTE to HQ-DEP-0018: its trigger is met by HQ-C-0040.v13 and HQ-C-0065.v4, and no portrait or study had been written from the old versions. HQ-DEP-0016 is unchanged and OPEN.

@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 09 Deep Reading"
 artifact_id: HQ_COL_V09_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2026-12-27: statements on the page turn corrected, since an even page and the odd page after it face each other, in section 4.9 (HQ-R-0407); nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -203,7 +204,7 @@ Hinata does not answer. He puts beside her words Ushijima's calm about being wat
 
 **Lev.** Nekoma's new middle blocker has a swing like 鞭 (“a whip”), drawn as a bent arm with no joint (`i0154–i0155`). Inuoka, who stopped the quick in volume 4, now stands in reserve and shouts for him; he finds Lev too richly endowed and adds that he will not lose (`i0158`). By Kenma's account Lev began in high school, plays almost only on physical gifts and feeling, and is worse than Hinata at receiving and serving (`i0158–i0159`).
 
-**A corridor.** The two meet at the door of the toilets. Lev shows with a hand above his own head how high Hinata jumped; he himself, he says, will jump from there. Hinata jumps on the spot, strikes his skull on the door frame, and says that he will be first at the top (`i0160–i0162`). Still holding his head, he tells Lev that his spike was amazing, as if a block made no difference. Lev agrees, and gives the reason over the page turn: 「俺は」「音駒のエースだからな」 (“because I'm Nekoma's ace”) (`i0162–i0163`). His claim to the title is thus his answer to Hinata's admiration.
+**A corridor.** The two meet at the door of the toilets. Lev shows with a hand above his own head how high Hinata jumped; he himself, he says, will jump from there. Hinata jumps on the spot, strikes his skull on the door frame, and says that he will be first at the top (`i0160–i0162`). Still holding his head, he tells Lev that his spike was amazing, as if a block made no difference. Lev agrees, and gives the reason on the facing page: 「俺は」「音駒のエースだからな」 (“because I'm Nekoma's ace”) (`i0162–i0163`). His claim to the title is thus his answer to Hinata's admiration.
 
 Hinata objects by position: aces are wing spikers, like Azumane, Tanaka and Nekoma's Yamamoto; they two are centres. 「ポジションの名前って関係ある?」 (“has the name of a position got anything to do with it?”), 「一番沢山 点を捥ぎ獲った奴が エースだろ」「単純」 (“the ace is whoever has *wrested* the most points. Simple”) (`i0163`). The page has already printed an objection: Yamamoto does not call anyone an ace who cannot defend.
 

@@ -50,3 +50,39 @@ Arguments are in the [volume reading](../readings/HQ_COL_V26_READING.md); sectio
 | HQ-VX-0142 | i0165, i0173 | The banner 飛べ (“fly”) beside Shimizu, who throws down the bag | One of many views of the banner | 4, ch. 232 |
 
 No modality debt.
+
+## Volume 27
+
+Arguments are in the [volume reading](../readings/HQ_COL_V27_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V27 unless marked V01 to V26.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0140 | i0022 and i0025–i0026; i0062–i0063 and i0066 | Two events drawn twice across a chapter break: the quick, the reception | The second drawing of the reception shows the block, the line and the free lane, the ground of a judgement already given | Serial publication (extends HQ-VF-0058) | 7 |
+| HQ-VF-0141 | i0038–i0039 | One picture across facing pages: Kageyama four times in one run under Nishinoya's high ball | The time that a high ball gives is seen as a way | None | 4.1 |
+| HQ-VF-0142 | i0165–i0166, i0186–i0187 | Sentences divided between pages: over the page turn, Sawamura's face and the falling ball; on facing pages, 「チャンスは」 (“chance”) and its predicate | An answer completed by the act; a maxim in two steps | Serial habit (extends HQ-VF-0137 and earlier rows) | 4.6; 4.7 |
+| HQ-VF-0143 | i0181–i0184 | Faces of the hall set into the flight of the last ball, among them Aone, Futakuchi, Shimizu and Ōsado | The last hit is waited for by many | None | 4.7 |
+| HQ-VF-0144 | i0149–i0166 | Fourteen points in eighteen pages, several in one picture; scores before 14–12 K in the second set left out, i0114–i0116 | Haste before one long rally | Lack of room is not excluded (extends HQ-VF-0089) | 4.6; 7 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0102 | i0008, i0020, i0100, i0129 | Sentences without a tail: holding out until the sights are set; what the pair fear; “go on and be greedy”; who has the gymnasium on his side | Given to Sawamura, Sawamura and Ukai as probable, the last open; HQ-D-0001 | 4.1; 4.4; 6; 8 |
+| HQ-VR-0103 | i0131 | One balloon with two tails for 「オーライッ」 (“mine”) | The two speakers are drawn (compare HQ-VR-0096) | 4.5 |
+| HQ-VR-0104 | i0029, i0063, i0069, i0082, i0180 | Dots beside words for an intention or a presence (extends HQ-VR-0099) | Dots stand beside other words too, i0081; no count | 6 |
+| HQ-VR-0105 | i0020–i0021 | White lines from Kageyama's shoe over court and stand, with two pale opponents in them | A picture of measuring; no words explain it | 4.1; 7 |
+| HQ-VR-0106 | i0129–i0131 | A black caption in the manner of an encyclopaedia on the ceiling serve and its inventor | Its facts were not tested outside the volume | 4.5 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0077 | i0013, i0045–i0046, i0073–i0074 | Blue grounds for memory (extends HQ-VC-0075) | Tashiro's scene in the gymnasium is brown and dark, i0186 | 7 |
+| HQ-VC-0078 | i0187 | The three third-years in full colour among shaded teammates | None | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0143 | i0071, i0087 | A hitter's hand and ball in Hinata's pupils; at i0071 as at V24 i0133 | At i0087 the ball goes to Tanaka | 4.3; 4.4; 9 |
+| HQ-VX-0144 | i0014, i0021–i0022 | Marks of aiming: three points on the tape in Yamaguchi's eye, a gunsight in Kageyama's pupil and round the ball (extends HQ-VX-0094) | Here the aimed balls score | 7 |
+| HQ-VX-0145 | i0007, i0012, i0121–i0125, i0130–i0131, i0144–i0145, i0167 | The roof with its lamps: disturbance, then instrument, then a place to look at | In V26 a sign of size | 7 |
+| HQ-VX-0146 | i0090 | Hinata's hit from behind between two raised arms, as at V15 i0167–i0168 | There Oikawa blocks it | 4.4; 9 |
+| HQ-VX-0147 | i0159, i0167 | Tsukishima with hanging arms, repeated in small as Sawamura's ground | None | 4.6 |
+| HQ-VX-0148 | i0180 | The three as boys before Tashiro, after V17 i0089–i0090 | In V17 Sawamura remembers it, here probably Tashiro | 4.7 |
+
+No modality debt.

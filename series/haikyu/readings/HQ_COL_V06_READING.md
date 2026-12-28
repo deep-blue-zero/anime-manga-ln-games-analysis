@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 06 Deep Reading"
 artifact_id: HQ_COL_V06_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2026-12-27: statements on the page turn corrected, since an even page and the odd page after it face each other, in section 4.5 (HQ-R-0407); nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Edition-bounded sequential reading of Japanese colour-edition Volume 06 (HQ-COL-V06 / HQ-WV-0006) at its own frontier"
 source_boundary: "HQ-COL-V06 / HQ-WV-0006, image occurrences i0001–i0195, read after accepted HQ-COL-V01 to HQ-COL-V05; no later volume or companion publication admitted"
 created: 2026-12-26
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
 
@@ -171,7 +172,7 @@ In that extra the juniors hear what they were not meant to hear. Someone says th
 
 ### 4.5 Between two matches (i0062–i0086)
 
-**The sign.** From the stand Shimada and Takinoue wonder how the pair distinguish between the two quicks, since the one without looking must be settled in advance and they have seen no signal. Kageyama and Hinata pass below, content: 「相手 合図(サイン)に気づかなかったな!」 (“the other side didn't notice our *sign*!”), 「おう」「当分 有効に使えそうだ」 (“yeah. / Looks like it'll serve us for a good while”) (`i0062`). Tsukishima guesses that somebody cleverer thought of it, and over the page Sugawara is named (`i0063`).
+**The sign.** From the stand Shimada and Takinoue wonder how the pair distinguish between the two quicks, since the one without looking must be settled in advance and they have seen no signal. Kageyama and Hinata pass below, content: 「相手 合図(サイン)に気づかなかったな!」 (“the other side didn't notice our *sign*!”), 「おう」「当分 有効に使えそうだ」 (“yeah. / Looks like it'll serve us for a good while”) (`i0062`). Tsukishima guesses that somebody cleverer thought of it, and on the facing page Sugawara is named (`i0063`).
 
 **Sugawara's wish.** The two third-years congratulate each other on having taken revenge for March. Then Sugawara begins: 「…でも」 (“...but”), and Sawamura completes: 「もちろん」 (“of course”). Sugawara: 「自分のトスで勝てたら良かったと」「思うよ」 (“I do think / it would have been good if we could have won with *my* toss”) (`i0063`). He apologises at once for saying it just after a victory. Sawamura's face relaxes: 「お前がまだ 戦うつもりで居て」「よかった」 (“I'm glad / that you still mean to fight”) (`i0064`). In volume 3 Sugawara confessed that some part of him had been relieved at Kageyama's arrival (V03 `i0066–i0067`); the captain now hears that the wish to play is alive. Four things of his are at work in Karasuno's victory: his request before the match, his sign, his advice on Azumane's toss and his shout. All of them are put into effect by somebody else.
 

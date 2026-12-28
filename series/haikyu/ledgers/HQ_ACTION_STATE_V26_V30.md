@@ -112,3 +112,108 @@ HQ-CD-0128 (Azumane's balls): see HQ-CD-0135; a drawn success that answers the d
 Text of the current view at the end of V25, replaced there in part under `HQ-TX-0026`, word for word.
 
 **Situation.** Karasuno are champions of the prefecture. On 27 October in Sendai (V17 i0111) they beat Shiratorizawa 16–25, 31–29, 20–25, 29–27, 21–19 (V21 i0167), after Aoba Jōsai (V17 i0064), Wakutani South (V14 i0152) and Jōzenji (V13 i0151). They will play in the national tournament in Tokyo in January (V21 i0188). In the middle of November Tokyo's three places go to Itachiyama, Fukurōdani and Nekoma: Fukurōdani beat Nekoma 25–21, 30–28 (V22 i0072–i0073, i0107), Nekoma beat Nohebi 28–26, 26–24 (V23 i0045, i0123), from late in the first set on without Yaku, who has hurt his ankle (V22 i0172–i0187), and Itachiyama beat Fukurōdani 22–25, 25–19, 25–22 (V23 i0141, i0145). In December Kageyama is at the camp of the national youth team in Tokyo (V23 i0167; V24 i0069), and Tsukishima, invited, and Hinata, uninvited and kept as a ball collector to the end, are at Shiratorizawa at the camp of the prefecture's first-years (V24 i0022–i0025, i0044; V25 i0063). Without the three Karasuno lose a practice set to Tokonami 24–26 (V24 i0131–i0132). Both camps end on Sunday, 9 December, and on Monday all are back (V25 i0027, i0067). In a practice match at Date Technical Karasuno lose the two sets shown 19–25 and 23–25 (V25 i0157, i0171). Next is the national tournament. Two calendars print the year 2012; the printed dates of June still conflict with it (HQ-T-0060).
+
+## Volume 27
+
+Arguments are in the [volume reading](../readings/HQ_COL_V27_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V27 unless marked V01 to V26.
+
+### Action movements
+
+The match with Tsubakihara: Karasuno win 25–23, 25–23 (i0185). “K” leads for Karasuno, “T” for Tsubakihara. The second set is drawn from 14–12 K on.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0440 | i0007–i0008 | Set 1: the quick is too long for Hinata; Tanaka, jumping behind him, pushes the ball over | Point; 3–1 T | None | 4.1 |
+| HQ-A-0441 | i0009 | Teradomari tips down past the block | 4–1 T | None | 4.1 |
+| HQ-A-0442 | i0009–i0010 | After Atema's call Hinata jumps, Kageyama sets backwards to Azumane | Point for Karasuno | Whether Hinata's answer was meant to hold Atema | 4.1 |
+| HQ-A-0443 | i0011–i0012 | A toss too high; Hinata, falling, plays it over with the top of his head | Point for Karasuno; 11–7 T before Yamaguchi's serve | None | 4.1 |
+| HQ-A-0444 | i0012–i0018 | Yamaguchi serves three times: Maiko and Kaikake hesitate; the ball springs from Maiko's hands; Maiko takes the third from below | Two points, then Atema scores | Who calls Maiko, most probably Maruyama | 4.1; 8 |
+| HQ-A-0445 | i0018–i0023 | 15–12 T: Sawamura digs Maruyama's hit; the quick comes into Hinata's palm | Point, between two blockers | None | 4.1 |
+| HQ-A-0446 | i0030 | Maruyama hits the answer | 16–13 T | None | 4.1 |
+| HQ-A-0447 | i0033–i0035 | Kageyama tips the second ball while the others run | 16–14 T | None | 4.1 |
+| HQ-A-0448 | i0036–i0040 | Kageyama's serve comes straight back; Nishinoya plays it on overhand; Kageyama runs in and sets across to Hinata | Hinata scores; 16–15 T | That Nishinoya's feet leave the floor is probable | 4.1 |
+| HQ-A-0449 | i0048–i0050 | Maruyama digs Kageyama's next serve; Echigo sets the fast parallel ball to Teradomari | 17–15 T | None | 4.2 |
+| HQ-A-0450 | i0051–i0052 | Hinata jumps early, Atema stays, Azumane hits from the back row | 17–16 T | None | 4.2 |
+| HQ-A-0451 | i0054–i0068 | 18–17 T, a rally of about ten pages; Tsukishima touches twice; Teradomari hits down the line past a block of three; Hinata takes the ball on the shoulder; Tanaka saves, Azumane pushes the ball past one blocker | 18–18 | Whether anybody had told Hinata to stand there | 4.2; 4.3 |
+| HQ-A-0452 | i0069–i0080 | Maruyama's soft push strikes Hinata beside the neck; Sawamura saves, Tanaka pushes, Kaikake saves; Echigo plays the ball at Kageyama; Tsukishima sets, Azumane hits off three blockers | 19–18 K | None | 4.3 |
+| HQ-A-0453 | i0087–i0091 | Tsukishima touches Atema's quick, Tanaka takes the ball, Hinata hits from the back row between Tsukishima and Sawamura | 20–18 K | None | 4.4; 9 |
+| HQ-A-0454 | i0092–i0093 | Hinata serves after the time-out | Out | None | 4.4 |
+| HQ-A-0455 | i0093–i0095 | Mikawa's serve; Sawamura receives badly, Nishinoya sets from below, Azumane is blocked by two, Nishinoya saves, Kageyama sets | Tsukishima scores past Iwamuro; 22–20 K, inferred | None | 4.4 |
+| HQ-A-0456 | i0096 | Two hits that land outside, one for each side | 22–21 K, 23–21 K | Whose the first is, probably Azumane's | 4.4; 8 |
+| HQ-A-0457 | i0097–i0100 | Kinoshita serves for Tsukishima | Just behind the line | Who tells him to get the next one in | 4.4 |
+| HQ-A-0458 | i0100–i0103 | Nishinoya digs Maruyama's serve, Tanaka scores past Teradomari; Kageyama serves | 24–22 K; then into the net, 24–23 K | None | 4.4 |
+| HQ-A-0459 | i0104–i0113 | Himekawa serves underhand | The ball hits Teradomari on the back of the head; 25–23 K | None | 4.5 |
+| HQ-A-0460 | i0116–i0123 | Set 2, 15–14 K: Himekawa's ceiling serve; it slips off Sawamura's hands | 15–15 | None | 4.5 |
+| HQ-A-0461 | i0128–i0132 | Second ceiling serve; Azumane and Sawamura both call and both stop | 16–15 T | None | 4.5; 8 |
+| HQ-A-0462 | i0134–i0136 | Third: Azumane passes too short, Kageyama digs, Sawamura tips, Himekawa dives and saves | Teradomari scores; 17–15 T | None | 4.5 |
+| HQ-A-0463 | i0138–i0145 | Fourth: Nishinoya receives from below, high; four run; Azumane hits from the back row past Maiko and Atema | 17–16 T; Himekawa goes off | None | 4.5 |
+| HQ-A-0464 | i0149–i0150 | Tanaka's serve runs along the net and falls over | 17–17 | None | 4.6 |
+| HQ-A-0465 | i0151–i0152 | Maiko hits | Out; 18–17 K | None | 4.6 |
+| HQ-A-0466 | i0152–i0154 | Tanaka hits his serve with the fist; Nishinoya digs Teradomari; Atema follows Hinata | Azumane scores past one blocker in time; 19–17 K, inferred | None | 4.6 |
+| HQ-A-0467 | i0155–i0157 | Maruyama scores off the block; Hinata makes it 20–18 K; Yamaguchi serves into the net; Teradomari's ace | 20–20 | Where the ace lands and whose ball it was | 4.6; 8 |
+| HQ-A-0468 | i0157–i0159 | Teradomari's next serve is received by Nishinoya; points by turns | 21–20 K and 21–21, inferred; 22–21 T; 22–22, inferred, by Tsukishima | How Tsubakihara make their 22nd point | 4.6 |
+| HQ-A-0469 | i0159–i0160 | Azumane serves at eighty per cent | Ace beside Maiko and Iwamuro; 23–22 K | None | 4.6; 8 |
+| HQ-A-0470 | i0161–i0163 | Maruyama receives Azumane's next serve, Echigo tips the second ball over Tsukishima's reach | 23–23 | None | 4.6 |
+| HQ-A-0471 | i0164–i0166 | The set passes over Tsukishima's hand; Sawamura knocks the ball over the net with one hand | 24–23 K; Echigo dives in vain | Back of the hand or fist; whether the ball was too high or the hitter too tired | 4.6; 8 |
+| HQ-A-0472 | i0172–i0185 | Last rally: Sugawara serves short, sets Tanaka, saves Maruyama's ball off the block far behind the court; Kageyama sets left | Azumane scores past Echigo; 25–23 K | Echigo's second set is not drawn | 4.7 |
+
+The calls for a ball and the balls without a call are in the table of section 8 of the reading (HQ-C-0048).
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0137 | i0007–i0187 | One match on 5 January, begun in V26; no break in the first set that is not marked by a score | High |
+| HQ-T-0138 | i0045–i0046 | The year before: Tsubakihara's first national tournament, lost 16–25, 15–25 | High |
+| HQ-T-0139 | i0013 | Shimada's lesson to Yamaguchi, at night; no date | Before the match; more is not shown |
+| HQ-T-0140 | i0073–i0074 | Tanaka on trial with the club, in his last year of middle school | High |
+| HQ-T-0141 | i0180, i0186 | The third-years as first-years with Tashiro; the first scene is that of V17 i0089–i0090, the second goes with V17 i0098–i0100 | High for the first, inferred for the second |
+| HQ-T-0142 | i0114–i0116 | The break between the sets, then 14–12 K; of the points before one of Sawamura's is seen, after a run of Hinata's, i0115, and one of Hinata's named, i0116 | High |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0188 | Hinata read the hits that he received | Ukai, Nishinoya, Sawamura and Takeda, as their judgement; Yamaguchi, from Nishinoya | Hinata is not told that they saw it; he hears the laughter | i0063, i0069, i0081–i0083 |
+| HQ-K-0189 | Hinata had concluded that a ball not hit hard would drop in front | Hinata; the reader | That he says it to anybody is not shown | i0083 |
+| HQ-K-0190 | Tsukishima is exhausted | Sawamura, who saw it; Kageyama supposes it | That Sawamura tells Kageyama is not shown | i0159, i0164, i0167 |
+| HQ-K-0191 | Kageyama finds Sugawara's set perfect | Kageyama; the reader | Sugawara | i0174 |
+| HQ-K-0192 | Kageyama needs time to fit his sets to the hall | Kageyama, who says it to Sawamura; Ukai; Takeda | None shown | i0007–i0008, i0023 |
+| HQ-K-0193 | A server who misses is not forgiven by himself | Ōsado, in thought | Himekawa hears only that nobody will blame him | i0117–i0119 |
+| HQ-K-0194 | Tashiro and Kurokawa have watched the match | The reader | That the three third-years know it is not shown | i0073–i0074, i0185–i0187 |
+| HQ-K-0195 | Kinoshita is not content with his serve | Kinoshita; Ukai has seen his face | None shown | i0099–i0100 |
+
+Changed rows: HQ-K-0187 is overtaken by HQ-K-0192, since Kageyama himself asks for time. HQ-K-0182 rests.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0138 | Tsubakihara | Not to chase number 10: wait with the block for the toss, and leave what one cannot do | Ōsado | i0047–i0048 |
+| HQ-G-0139 | Tsubakihara | A substitute who misses his serve is not blamed, at least in this team | Ōsado, who thinks of its limit | i0117–i0119 |
+| HQ-G-0140 | Tsubakihara | A second-year tells a third-year that his serve was half-hearted; an attack with the serve is expected | The younger player, probably Tsukioka | i0112 |
+| HQ-G-0141 | Tsubakihara | The serving substitute at the end of a set had been Tsukioka; in this match it is Himekawa | Ōsado, Tsukioka | i0108, i0116 |
+| HQ-G-0142 | Karasuno | A ceiling serve is taken with the hands without fear of a whistle, and with the voice, because one sees nothing around one | Ukai | i0128 |
+| HQ-G-0143 | Karasuno | First balls higher, even if they are short | Kageyama asks, the seniors assent | i0138 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0139 | Why do Kageyama's sets fit from 15–12 T on? | His own measuring of the hall, drawn as a grid, i0020–i0021; time granted and points won by others, i0007–i0018; a good reception, i0020 | Joint; the first shown, the share of the others open |
+| HQ-CD-0140 | How does Hinata come to the two balls? | A look at the hitter's hand, drawn for the second, i0071; the line left free by the block, i0060–i0062; the cry 「プッシュ!」 (“push!”), i0071 | Joint; for the first ball no sign is named |
+| HQ-CD-0141 | Why do the ceiling serves score? | Want of habit in the serve and in the roof together, Ōsado, i0124; two equal claims, i0131–i0132 | Joint; the second for the second ball only |
+| HQ-CD-0142 | Why does the set to Tsukishima go wrong? | A tired hitter, Kageyama, i0164; a ball higher than usual, Tsukishima, i0164; a “time when things don't fit”, Sawamura, i0167 | Open |
+| HQ-CD-0143 | Why does Azumane's last ball score? | Sugawara had gone back before the hit and saved it, i0180; Hinata jumps for the same ball, i0181; the hit itself, i0184 | Joint; the share of each open |
+
+HQ-CD-0138 (the first quick in the hall) is answered in part: Ukai names the missing trial before the match (i0008), Takeda the hall (i0007); Kageyama gives no cause. HQ-CD-0128 and HQ-CD-0135 (Azumane's delayed hit): not taken up.
+
+### Moved out of the root view
+
+Text of the current view at the end of V26, replaced there in part under `HQ-TX-0027`, word for word.
+
+**Situation.** Karasuno are champions of the prefecture. On 27 October in Sendai (V17 i0111) they beat Shiratorizawa 16–25, 31–29, 20–25, 29–27, 21–19 (V21 i0167), after Aoba Jōsai (V17 i0064), Wakutani South (V14 i0152) and Jōzenji (V13 i0151). In the middle of November Tokyo's three places go to Itachiyama, Fukurōdani and Nekoma: Fukurōdani beat Nekoma 25–21, 30–28 (V22 i0072–i0073, i0107), Nekoma beat Nohebi 28–26, 26–24 (V23 i0045, i0123), from late in the first set on without Yaku, who has hurt his ankle (V22 i0172–i0187), and Itachiyama beat Fukurōdani 22–25, 25–19, 25–22 (V23 i0141, i0145). In December Kageyama is at the camp of the national youth team in Tokyo (V23 i0167; V24 i0069), and Tsukishima, invited, and Hinata, uninvited and kept as a ball collector to the end, are at Shiratorizawa at the camp of the prefecture's first-years (V24 i0022–i0025, i0044; V25 i0063). Without the three Karasuno lose a practice set to Tokonami 24–26 (V24 i0131–i0132). Both camps end on Sunday, 9 December, and on Monday all are back (V25 i0027, i0067). On a later day in December, at Date Technical, Karasuno lose the first two sets 19–25 and 23–25 (V25 i0157, i0171) and win the fourth 25–23 and the eighth 25–21; by the final count they have four sets each (V26 i0032, i0067). On 4 January they travel to Tokyo, and on 5 January, in the first round of the national tournament, they play Tsubakihara Academy of Kanagawa (V26 i0109, i0167); V26 ends at 3–0 for Tsubakihara in the first set (V26 i0187). Two calendars print the year 2012; the printed dates of June still conflict with it (HQ-T-0060).
+
+**Attack.** *The new quick*, with Hinata's eyes open and a toss that stops at his highest point (V10 i0060–i0065), called minus tempo by the elder Ukai (V12 i0122–i0124), has won and lost points against every opponent since V12; Ukai's ban of V11 (V11 i0018) is neither lifted nor renewed. In the final it was stopped by Tendō and touched by Kawanishi in the fifth set (V21 i0121–i0122, i0144–i0147); against Date it scores once through the centre, touched, with two blockers keeping up (V25 i0112–i0114), once past two late ones and once it is touched and comes back (V26 i0043–i0044, i0058). The first one at the national tournament is missed off Hinata's wrist (V26 i0186). Choice of place and other runners: HQ-C-0047, HQ-C-0040. *The older quicks*: the 普通の速攻 (“ordinary quick”), told apart by a hand sign (V07 i0020–i0024), and the 変人速攻 (“freak quick”), last found played in V09 (V09 i0177). *The 同時多発位置差攻撃* (“simultaneous attack from several positions”, “synchro”) is used in V12 to V21 and also dug or blocked; Karasuno go on with it after a stop (HQ-G-0101), the libero may set it (HQ-G-0093), and the last point of the final is Hinata's, who slows his run from minus to first tempo and is one of five (V21 i0161–i0167). In V25 Hinata as a lure does not draw Date's block from Azumane (V25 i0102–i0104); of the ten attacks of the first set drawn with hitter and outcome three score, two of them quick balls to the middle blockers (HQ-A-0404 to 0413). In V26 he starts by his own proposal with the others or before them (HQ-G-0132), and the block comes late or goes with him: three such attacks score through Azumane and Sawamura (V26 i0030–i0031, i0038–i0041, i0059–i0061; HQ-CD-0133, HQ-CD-0134). Kageyama then sets two balls higher than Tsukishima is used to; one is missed, one hit out (V25 i0167–i0171; HQ-C-0012, HQ-C-0035). *Also in use*: a ball tapped against the block to rebuild the attack (V14 i0111–i0113); hits off the blockers' fingers (V12 i0138–i0141); Nishinoya's jump toss (V11 i0100–i0102; V15 i0084–i0086); Kageyama's one-handed set, second-touch attack and jump serve (V15 i0093–i0094; V17 i0022–i0024; V20 i0058; V21 i0073–i0074); Azumane's jump serve (V12 i0025) and delayed hit (V25 i0164), of which no success is certain (V26 i0066–i0067; HQ-CD-0135); Tsukishima's delayed jump and feigned runs (V19 i0193–i0195; V21 i0094–i0098, i0145); Tanaka's sharp cross-court hit, only practised so far (V12 i0195).
+
+**Open.** Does the match with Nekoma come about? Why does Kageyama grow sharp (HQ-CD-0127; for his standstill, HQ-CD-0124)? Will his hitters come up to him in an official match (HQ-C-0012)? Does Azumane's delayed hit succeed (HQ-CD-0128, HQ-CD-0135)? How soon do Kageyama's sets fit the large hall (HQ-CD-0138)? Do Hinata's changing runs work on blockers in an official match? Is Kinoshita sent in to serve there, and does Nishinoya use the overhand pass? What did Ushijima answer Hinata (V25 i0040)? Why does Washijō keep Hinata (HQ-CD-0120), and how would Saitō's sentence on him have ended (V24 i0170)? Does what Hinata has learned at the camp hold in a match (HQ-C-0065)? Does Lev hold his arms still with Yaku behind him (HQ-C-0063)? Does Daishō's courtesy hold when it costs him something? Does Hinata wait again, and do the pair speak of it? Is the delayed run the cause of the last point beside the five runners (HQ-CD-0102, HQ-CD-0131)? Does the quick at its own tempo score while others run (HQ-C-0040), and past a raised block by a drawn choice (HQ-C-0047)? Does Hinata take over Nakashima's way of hitting? What is said at Karasuno after an error that costs an official match? Does Tsukishima find a reason (HQ-CD-0055, HQ-CD-0059)? Does Kyōtani play for the team, and what brought his return (HQ-CD-0077)? Are the costs named by Takeda felt later? Left open by past matches: why Kageyama changed places, which only Oikawa explains (HQ-CD-0103), and why he was rested (HQ-CD-0096); which touch tore Tsukishima's finger (HQ-CD-0097); whether Fukunaga's ball at 20–19 for Nekoma was out (HQ-CD-0118) and why a line call at 20–18 for Nohebi was reversed (HQ-CD-0111); and the older cases HQ-CD-0002, 0020, 0040, 0046, 0053, 0089, 0090 and 0091. The causes of the main turns in V06 to V26 that are not named here are contributory, or inferred from one account (rows HQ-CD-0026 to 0138 in the partitions).

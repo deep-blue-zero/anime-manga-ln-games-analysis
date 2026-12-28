@@ -116,3 +116,97 @@ Arguments are in the [volume reading](../readings/HQ_COL_V26_READING.md); sectio
 Text of the current view at the end of V25, replaced there under `HQ-TX-0026`, word for word.
 
 **State at the end of V25** (HQ-CS rows; the fuller paragraph is in the V21–V25 partition). Karasuno go to the national tournament and have lost two practice sets to Date Tech. Hinata, 164.2 cm, reaching 333 cm (0283), has collected balls to the end of the camp, meets a serve after a hop and a step, has had one lesson in jumping, and says when he will not obey (0298). Kageyama, reaching 337 cm (0284), has grown sharp and been aghast at himself; he will not adjust to Tsukishima and has been told on what terms he is heard (0299). Tsukishima wished to fight to the end and told nobody (0252), asked for block practice himself (0288), and hits the last ball of the second set from higher than before, out (0300). Azumane tries to hit out of time with the block, so far without success (0301). Nishinoya is weak in the overhand pass (0302). Yamaguchi has a serve that brings points; Tanaka and Kinoshita work at theirs (0256, 0297). Sugawara stands by the attack since V20 (0231); he and Ennoshita (0187) explain Kageyama to each other (0310). Ukai accuses himself of having limited Hinata (0290) and lets the quarrel run (0306). Ushijima and Tendō are out of office (0258, 0260, 0291), Shirabu and Goshiki have a charge (0259, 0292). Washijō sees no value in Hinata without Kageyama (0289) and speaks to colleagues of a hunger for height (0304). Hyakuzawa has made Hinata's advice his own (0303). Kindaichi still carries the matter of middle school, too much for Kunimi (0305). Futakuchi leads Date (0307) with Koganegawa (0308). Bokuto (0263) and Akaashi (0264) lost the final to Itachiyama; Kenma holds half a reason back (0279), Kuroo has explained Lev's fault to Yaku (0276), who is hurt and back (0278), Lev has held still (0274), Shibayama has dug the last hit (0275), Yamamoto scored the last points (0277); Daishō is defeated (0282), Numai hates the word “foul play” (0280), Kuguri weeps (0281). Others: 0069, 0124, 0157, 0167, 0196 to 0198, 0200, 0243 to 0249, 0253 to 0255, 0262, 0272, 0273, 0285, 0294, 0296, 0309.
+
+## Volume 27
+
+Arguments are in the [volume reading](../readings/HQ_COL_V27_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V27 unless marked V01 to V26.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-161 | 姫川葵 | ひめかわ あおい i0105, i0146 | Himekawa Aoi | i0096; i0105 | Tsubakihara, first-year, wing spiker, number 14, 173 cm |
+| HQ-SUB-162 | 月岡千春 | つきおか ちはる i0108 | Tsukioka Chiharu | i0108; i0108 | Tsubakihara, second-year, number 3, the usual serving substitute |
+| HQ-SUB-163 | 三川大 | みかわ だい i0094 | Mikawa Dai | i0094; i0094 | Tsubakihara, second-year, number 5, 180 cm |
+| HQ-SUB-164 | 奥田元太 | おくだ げんた i0189 | Okuda Genta | i0012; i0189 | Spectator, second-year at a high school, played until middle school |
+| HQ-SUB-165 | 高梨ひろみ | たかなし ひろみ i0189 | Takanashi Hiromi | i0012; i0189 | Spectator beside him, second-year, played until middle school |
+
+**Name records.** Full names of Tsubakihara's players, ruby at i0005: HQ-SUB-153 丸山一喜, まるやま かずき (Maruyama Kazuki), number 1; HQ-SUB-154 寺泊基希, てらどまり もとき (Teradomari Motoki); HQ-SUB-155 舞子侑志, まいこ ゆうし (Maiko Yūshi); HQ-SUB-156 岩室橙吾, いわむろ とうご (Iwamuro Tōgo), number 8; HQ-SUB-157 当間義友, あてま よしとも (Atema Yoshitomo); HQ-SUB-158 貝掛亮文, かいかけ あきふみ (Kaikake Akifumi), number 12. HQ-SUB-152 Ōsado is 38 (i0188). HQ-SUB-153 is called マル (“Maru”) in calls (i0155, i0158). A caption names 猫田勝敏, ねこだ かつとし (Nekoda Katsutoshi), as the inventor of the ceiling serve (i0130); he is no person of the story.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0326 | Hinata | Asks for the next toss after each bad one; scores with the first exact quick and from the back row; reaches two hits and thinks himself too far forward; knows why; his jumps free Azumane, i0009–i0010, i0020–i0023, i0062–i0063, i0071–i0072, i0083, i0089–i0090, i0143, i0154, i0181 | Shoulder and chest, not the arms; a serve out after a warning, i0093; dug in the last rally, i0177 | CONTINUED; the use of a look in a match is new | 4.1–4.4; 5; 9 |
+| HQ-CS-0327 | Kageyama | Asks for time, measures his own balls, fits his sets to the hall and apologises for the delay; tips a ball himself; asks the seniors for higher first balls; finds Sugawara's set perfect, i0007–i0010, i0020–i0023, i0033–i0036, i0138, i0174 | A serve into the net at set point, i0102; a set over Tsukishima's hand, i0164 | CONDUCT; the correction announced in V26 is carried out | 4.1; 4.6; 5 |
+| HQ-CS-0328 | Tsukishima | Touches several hits; counts for a block of three; sets with care when the setter cannot, and calls half of it luck; is exhausted towards the end, i0054–i0060, i0076–i0081, i0088, i0113, i0159, i0164 | He gives no reason for his effort | CONTINUED | 4.2–4.4; 4.6; 5 |
+| HQ-CS-0329 | Azumane | Scores from both wings and the back row, serves an ace at a chosen eighty per cent, hits the last ball; still cannot get the feel of the hall in the break, i0010, i0052, i0114, i0143, i0159–i0160, i0184 | Blocked once, i0095; the double call, i0131 | CONTINUED; compare the timid serve of V11 i0134 | 4.5–4.7 |
+| HQ-CS-0330 | Sawamura | Holds out until the setter's sights are set; sees that Hinata read the hit; sees Tsukishima's exhaustion and stands where the set falls, i0007–i0008, i0082, i0159, i0165–i0167 | A bad reception, i0094; the double call, i0131 | CONTINUED | 4.1; 4.3; 4.6 |
+| HQ-CS-0331 | Sugawara | Names the back-row quick; comes in for the last serve with a clear head, uses what he knows of two opponents, sets one ball and saves another, i0089, i0170–i0174, i0180 | Neither touch leads directly to the point | CONTINUED; tried at a match point | 4.7; 5 |
+| HQ-CS-0332 | Nishinoya | Plays a returned ball overhand, sets Azumane from below and later apologises, takes the ceiling serve cleanly, i0037–i0038, i0094–i0095, i0114, i0141–i0142 | The overhand pass was not tried on a serve | CONTINUED | 4.1; 4.4; 4.5 |
+| HQ-CS-0333 | Kinoshita | Serves for the first time found in an official match, out by little; consoles himself and is not consoled, i0097–i0100 | None | CONDUCT; the fear of V26 i0079 is still there | 4.4 |
+| HQ-CS-0334 | Yamaguchi | Resets himself by a chosen sign, serves two points and judges the first critically; later serves into the net, i0012–i0018, i0156 | None | CONTINUED; a method is shown | 4.1; 4.6 |
+| HQ-CS-0335 | Tanaka | Saves the first long quick and Hinata's first reception; two mishaps with the serve, one of which scores, i0008, i0066, i0150, i0152–i0153; a memory of him as a boy on trial, i0073–i0074 | His hit in the last rally is dug, i0175 | CONTINUED | 4.1; 4.3; 4.6 |
+| HQ-CS-0336 | Ukai, Takeda | The one sends in servers, values a quick that is seen, approves of Kinoshita's displeasure; the other thinks that the world will find Kageyama, i0008, i0012, i0029, i0042, i0100, i0128 | The advice to call is followed, and the ball falls, i0131 | CONTINUED | 4.1; 4.4; 4.5 |
+| HQ-CS-0337 | Echigo | Calms his team with jokes, plays the ball at Kageyama, digs, and tips a ball at 23–22 for Karasuno to stay in the match, i0053, i0075, i0112, i0161–i0163, i0177 | Beaten | CONTINUED; defeated | 4.2; 4.3; 4.6 |
+| HQ-CS-0338 | Maruyama, Teradomari, Atema | Last year they did nothing and had no tears; this year they answer with hits; Atema is held by Hinata's run and called close by Echigo, i0009–i0010, i0045–i0050, i0091, i0154 | Beaten | CONTINUED; a ground of their own | 4.1; 4.2; 4.6 |
+| HQ-CS-0339 | Himekawa | Hits his own ace in the first set; scores twice with the ceiling serve, saves a ball, is answered, looks up at what the nationals are, i0104–i0113, i0116–i0125, i0131–i0145 | Whether he will play again is not shown | NEW | 4.5 |
+| HQ-CS-0340 | Ōsado | Turns his team from number 10 to winning; frees a substitute from blame and thinks otherwise, i0047–i0048, i0116–i0119, i0124 | None | CONTINUED | 4.2; 4.5 |
+| HQ-CS-0341 | Tashiro | In the stand; repeats his sentence of two years before with a reddened face, i0073–i0074, i0180, i0185–i0187 | His doubt of V17 i0100 is left out | CONTINUED after V17 | 4.7 |
+
+### Directed ties
+
+| ID | From → to (updates nnnn) | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0365 | Hinata → Kageyama (updates 0352) | Asks for the next toss without a break; quarrels after a point; a cheerful “don't mind” for a missed serve | i0019, i0040, i0103 | 4.1; 4.4; 5 |
+| HQ-REL-0366 | Kageyama → Hinata (updates 0353) | Grins at his answer to Atema; corrects his choice; warns him before a serve and looks darkly when it goes out | i0009, i0040, i0092–i0093 | 4.1; 4.4; 5 |
+| HQ-REL-0367 | Kageyama ↔ Tsukishima (updates 0355) | Each thinks the missed set the other's; neither says so | i0164 | 4.6; 5 |
+| HQ-REL-0368 | Kageyama ↔ Sawamura, Azumane (updates 0282; for Azumane 0354) | Asks for time and is told “I know”; asks for higher balls and is told “sorry” | i0007, i0138 | 4.1; 4.5; 5 |
+| HQ-REL-0369 | Kageyama ↔ Sugawara (updates 0349 for Sugawara) | 「完璧…!」 (“perfect…!”), in thought; the other quotes his word of a point on the way and sets his own beside it | i0170, i0174 | 4.7; 5 |
+| HQ-REL-0370 | Sawamura → Tsukishima | Calls him to set; sees him exhausted and saves the ball behind him | i0076, i0159, i0165–i0167 | 4.3; 4.6 |
+| HQ-REL-0371 | Ukai → Kinoshita | Watches him with the trace of a smile; probably his is the thought 「そうだ欲出してけよ」 (“that's it, go on and be greedy”) | i0100 | 4.4 |
+| HQ-REL-0372 | Shimada → Yamaguchi (updates 0211) | Teaches him to practise calming himself | i0013–i0014 | 4.1 |
+| HQ-REL-0373 | Nishinoya → Hinata (updates 0159), Azumane (updates 0142) | Tells Yamaguchi that Hinata was there because he knew; apologises to the other for a set too near the net | i0069, i0114 | 4.3; 4.4 |
+| HQ-REL-0374 | Sugawara ↔ Tsukishima | Admires the care of his set; imitates his voice and is asked to stop | i0076–i0077, i0113 | 4.3; 5 |
+| HQ-REL-0375 | Tsukioka ↔ Himekawa | Forbids him in the tone of a threat to be considerate; a towel, “one more”; the other looks at him before he goes in | i0116–i0117, i0138 | 4.5; 5 |
+| HQ-REL-0376 | Ōsado → Himekawa | Gives him an ally and the promise that nobody will blame him; thinks that the server is alone; smiles at his save | i0117–i0119, i0135 | 4.5 |
+| HQ-REL-0377 | Echigo ↔ Maruyama, Teradomari, Atema | Laughs at them and with them; consoles Atema; would have liked an “I'll take it” from Maruyama | i0091, i0112, i0161 | 4.4–4.6; 5 |
+| HQ-REL-0378 | Tashiro → Sawamura, Sugawara, Azumane (updates 0226) | Sees what he had not had, and repeats the sentence | i0180, i0186–i0187 | 4.7 |
+| HQ-REL-0379 | Miya → Kageyama (updates 0346), Hinata | Finds the first other than at the camp; wonders what number 10 is | i0043 | 5 |
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0318 | アジャスト (“adjust”) | Two chapter titles; not found in a mouth | i0007, i0045 | 3 |
+| HQ-L-0319 | 照準 (“sights”) | Of Kageyama's sets and of Yamaguchi's serve | i0008, i0014 | 3 |
+| HQ-L-0320 | 合わせる, 合わない時間 (“to fit”, “time when things don't fit”); extends HQ-L-0293, HQ-L-0304 | Ukai of the pair before the match; Sawamura of a phase of play | i0008, i0167 | 3 |
+| HQ-L-0321 | 味方 (“ally”) | Of the roof: Ōsado, Himekawa, a voice without a tail; the title of chapter 239 | i0107, i0118, i0125, i0129 | 4.5; 6 |
+| HQ-L-0322 | チャンス (“chance”), 託された, 繋がれる (“entrusted”, “linked, kept alive”) | Titles of chapters 241 and 242; Tsukioka of the few chances of a substitute; Tashiro's sentence | i0117, i0147, i0169, i0186–i0187; V17 i0099 | 4.7; 6 |
+| HQ-L-0323 | 居る (“to be there”); extends HQ-L-0270 | Hinata, by Nishinoya; Sugawara, by the announcer, with dots | i0069, i0180; V20 i0173 | 4.3; 4.7; 6 |
+| HQ-L-0324 | 育つ, 成長期 (“to grow”, “growing years”) | Sawamura of Hinata; a title over a meal | i0065, i0083 | 4.3 |
+| HQ-L-0325 | 〝リセットの視点〟 (“‘a point of view for resetting’”) | Shimada to Yamaguchi | i0013 | 4.1 |
+| HQ-L-0326 | 〝丁寧〟 (“‘care’”) | Sugawara of Tsukishima's set | i0077 | 4.3 |
+| HQ-L-0327 | 〝ウシロ・マイナス〟 (“‘Back Minus’”) | Sugawara's name for the back-row quick | i0089, i0092 | 4.4; 6 |
+| HQ-L-0328 | 欲 (“greed”), 俺のわりには (“for someone like me”) | Of and by Kinoshita | i0099–i0100 | 4.4 |
+| HQ-L-0329 | 〝流れ〟 (“‘flow’”) | Himekawa feels it on Tsubakihara's side, without a ground | i0139 | 4.5 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0075 | Okuda, Takanashi | Two spectators with a magazine | They judge by the result and take it back as a reproach to each other | i0012, i0041 |
+| HQ-O-0076 | Himekawa, Tsukioka and their team | The bench after a ridiculous fault | Laughter, a mock protest, a sober criticism of another | i0110–i0112, i0116–i0117 |
+| HQ-O-0077 | Sugawara, Tsukishima | The break and the bench | A joke about tiredness that is true | i0113 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0069 | Himekawa | Thought, a recited rule, talk with a senior and the coach, serves, a save, a profile | Home; practice; what he makes of the defeat | NOT_ASSESSED for modelling |
+| HQ-MC-0070 | Sugawara | Thought before and in a rally, tactical knowledge, a joke, a name for a stroke | What he feels after the win | NOT_ASSESSED for modelling |
+| HQ-MC-0071 | Kinoshita | Thought, a serve, self-consolation, a face | Why he plays; the next serve | NOT_ASSESSED for modelling |
+
+### Moved out of the root view
+
+Text of the current view at the end of V26, replaced there under `HQ-TX-0027`, word for word.
+
+**State at the end of V26** (HQ-CS rows; the fuller paragraphs are in the V21–V25 and V26–V30 partitions). Karasuno have four sets of eight at Date Tech and are three points behind Tsubakihara in the first set of the national tournament. Hinata, 164.2 cm, reaching 333 cm (0283), slips in among the runners by his own proposal, because he will not be ignored by the block, practises passes, and lets easy ones slip in Tokyo (0311). Kageyama, reaching 337 cm (0284), says that he does not get others' feelings and will make an effort to become the best setter, collects opposite wishes, misses the state of an exhausted hitter and the first quick in the large hall, and announces a correction (0312). Tsukishima wished to fight to the end and told nobody (0252), asked for block practice himself (0288), hits from higher (0300), explains Date's calm and runs out of stamina (0313). Azumane scores the last point at Date and is visibly nervous in Tokyo (0314). Nishinoya practises the overhand pass that he does badly (0302, 0315); Kinoshita, who feared to serve, wants a serve that Nishinoya cannot get (0316). Yamaguchi has a serve that brings points; Tanaka works at his (0256, 0297) and wants tact (0325). Sugawara stands by the attack since V20 (0231); he and Ennoshita (0187) explain Kageyama to each other (0310) and look after the others' calm (0320). Sawamura has dreamt that he is the club alone and admits his fear in part (0319). Shimizu, once a hurdler, meets the fear that it all ends abruptly with “so what” and claims the front line for this hour (0317); Yachi catches the bag that she throws (0318). Ukai accuses himself of having limited Hinata (0290) and foresees the trouble with the hall (0321); Takeda wants to remove every worry but the match (0322). Echigo and Ōsado of Tsubakihara have a plan against Karasuno (0324). Ushijima and Tendō are out of office (0258, 0260, 0291), Shirabu and Goshiki have a charge (0259, 0292). Washijō sees no value in Hinata without Kageyama (0289) and speaks to colleagues of a hunger for height (0304). Hyakuzawa has made Hinata's advice his own (0303). Kindaichi still carries the matter of middle school, too much for Kunimi (0305). Futakuchi leads Date (0307) with Koganegawa, who still starts too late or too far (0308, 0323). Bokuto (0263) and Akaashi (0264) lost the final to Itachiyama; Kenma holds half a reason back (0279), Kuroo has explained Lev's fault to Yaku (0276), who is hurt and back (0278), Lev has held still (0274), Shibayama has dug the last hit (0275), Yamamoto scored the last points (0277); Daishō is defeated (0282), Numai hates the word “foul play” (0280), Kuguri weeps (0281). Others: 0069, 0124, 0157, 0167, 0196 to 0198, 0200, 0243 to 0249, 0253 to 0255, 0262, 0272, 0273, 0285, 0294, 0296, 0298, 0299, 0301, 0306, 0309.

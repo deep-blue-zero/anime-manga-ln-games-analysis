@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 19 Deep Reading"
 artifact_id: HQ_COL_V19_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2026-12-27: statements on the page turn corrected, since an even page and the odd page after it face each other, in section 4.7 (HQ-R-0407); nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -183,7 +184,7 @@ Ushijima then serves. The first ball goes off Azumane's arms, 11–9 for Shirato
 
 On the bench Yamaguchi reports what Ushijima is said to have told Hinata: 「下手くそなチビに生きる資格はない」 (“a clumsy shorty has no right to live”) (`i0148`). Sugawara doubts it, and Yamaguchi says that he had doubted it as well, but that this is the sense in which Hinata took it. The report is harsher than the sentence of `i0083`. Sugawara laughs. A person whose spirit really broke at that would not be here now (`i0148–i0149`).
 
-Tsukishima is to aim his serve at number four, Ōhira, and cannot. It drops between Yamagata and Goshiki, whose pass is short; Tsukishima thinks that the result is all right (`i0149–i0150`). So Shirabu sends the ball up to Ōhira, and Hinata sees it. Ushijima's sentence sounds in his ear, 「ああ/くそ、」 (“ah, / damn,”), and over the page turn 「でっけえのうらやましいっ!!/うらやましい/けども!!!」 (“I envy the big ones!! / I envy them, / but!!!”) (`i0150–i0151`). He draws back from the net. He runs along the net and swings his arms: 「ブロックなのに」「まるでスパイクの/助走!!?」 (“though it's a block” / “just like the run-up / of a spike!!?”) (`i0152–i0153`). The first half stands beside Ukai's face. The next words, 「―助走こそ/人工の翼」 (“—the run-up itself / is a man-made wing”), begin beside the face of the elder Ukai, their likeliest owner, and end over Hinata's swinging arm (`i0152–i0153`).
+Tsukishima is to aim his serve at number four, Ōhira, and cannot. It drops between Yamagata and Goshiki, whose pass is short; Tsukishima thinks that the result is all right (`i0149–i0150`). So Shirabu sends the ball up to Ōhira, and Hinata sees it. Ushijima's sentence sounds in his ear, 「ああ/くそ、」 (“ah, / damn,”), and on the facing page 「でっけえのうらやましいっ!!/うらやましい/けども!!!」 (“I envy the big ones!! / I envy them, / but!!!”) (`i0150–i0151`). He draws back from the net. He runs along the net and swings his arms: 「ブロックなのに」「まるでスパイクの/助走!!?」 (“though it's a block” / “just like the run-up / of a spike!!?”) (`i0152–i0153`). The first half stands beside Ukai's face. The next words, 「―助走こそ/人工の翼」 (“—the run-up itself / is a man-made wing”), begin beside the face of the elder Ukai, their likeliest owner, and end over Hinata's swinging arm (`i0152–i0153`).
 
 He jumps beside Tanaka, Ōhira's hit strikes his hand, and the ball falls on Shiratorizawa's side beside Yamagata, who dives for it, 11–11 (`i0154`, `i0159`). The page ends with two words without a balloon, 「羨ましい」 (“I envy them”) over the crouching Ushijima and 「けども」 (“but”) over Hinata's back; they repeat Hinata's sentence, and the envy is his. Then he turns to Ushijima: 「高さで勝負しないとは/言ってないっ!!!」 (“I never said / that I wouldn't compete in height!!!”) (`i0155`). He answers what was said to him and not the version that he had spread. Ushijima had said できない (“cannot”); he replies with しない (“will not”), and so moves the matter from ability to consent. The title 「義翼」 (“artificial wings”), read *giyoku*, is formed like 義足 (“artificial leg”) and names something made for a person who lacks the natural part.
 
