@@ -68,7 +68,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 8 |
 | [`the-idolmaster`](characters/index/the-idolmaster.md) | 38 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
-| [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 15 |
+| [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 16 |
 | [`tokyo-7th-sisters`](characters/index/tokyo-7th-sisters.md) | 52 |
 | [`tomozaki`](characters/index/tomozaki.md) | 18 |
 | [`uma-musume`](characters/index/uma-musume.md) | 4 |
@@ -1108,6 +1108,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Woo Jinchul](characters/index/solo-leveling.md#woo-jinchul) | Solo Leveling original Korean novel | `solo-leveling:woo-jinchul@original-korean-novel` | — |
 | [X](characters/index/to-be-hero-x.md#x) | To Be Hero X first season | `to-be-hero-x:x@animated-series` | — |
 | [Xiao Yueqing](characters/index/to-be-hero-x.md#xiao-yueqing-moon) | To Be Hero X animated series | `to-be-hero-x:xiao-yueqing-moon@animated-series` | Moon |
+| [Xinya](characters/index/to-be-hero-x.md#xinya) | To Be Hero X animated series | `to-be-hero-x:xinya@animated-series` | シンヤー; 新芽; Xīnyá |
 | [Yae](characters/index/love-live-superstar.md#yae) | Love Live! Superstar!! television anime | `love-live-superstar:yae@television-anime` | ヤエ |
 | [Yagami Takuya](characters/index/classroom-of-the-elite.md#yagami-takuya) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:yagami-takuya@original-light-novels-through-year-3` | 八神拓也; Yagami Takuya |
 | [Yakishio Lemon](characters/index/makeine.md#yakishio-lemon) | Makeine light novel | `makeine:yakishio-lemon@light-novel` | 焼塩 檸檬 |

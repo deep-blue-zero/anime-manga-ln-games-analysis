@@ -24,9 +24,13 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `a-hu-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
+  - `a-hu-e24-direct-av-review`: ANIME EPISODE TBHX-S01E24; continuity `to-be-hero-x-animated-series`
   - `a-hu-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`14-ahu-local-heroism-belief-myth-and-misrecognition` — 14 AHU LOCAL HEROISM BELIEF MYTH AND MISRECOGNITION](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md)
+  - [`tbhx-e23-direct-av-review-u` — E23 direct Mandarin WEB review, U3–U4, U29–U36](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#6-what-a-hu-can-say)
+  - [`tbhx-e24-direct-av-review-z` — E24 direct Mandarin WEB review, Z7–Z8, Z17, Z32, Z63](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#7-who-gets-to-leave-on-time)
 
 <a id="big-johnny"></a>
 
@@ -137,9 +141,13 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `lin-ling-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
+  - `lin-ling-e24-direct-av-review`: ANIME EPISODE TBHX-S01E24; continuity `to-be-hero-x-animated-series`
   - `lin-ling-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`06-lin-ling-nice-moon-and-the-replacement-hero` — 06 LIN LING NICE MOON AND THE REPLACEMENT HERO](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md)
+  - [`tbhx-e23-direct-av-review-u` — E23 direct Mandarin WEB review, U39](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#6-what-a-hu-can-say)
+  - [`tbhx-e24-direct-av-review-z` — E24 direct Mandarin WEB review, Z80](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#7-who-gets-to-leave-on-time)
 
 <a id="little-johnny"></a>
 
@@ -188,10 +196,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `lucky-cyan-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
+  - `lucky-cyan-e24-direct-av-review`: ANIME EPISODE TBHX-S01E24; continuity `to-be-hero-x-animated-series`
   - `lucky-cyan-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`08-lucky-cyan-hope-survivorhood-and-public-need` — 08 LUCKY CYAN HOPE SURVIVORHOOD AND PUBLIC NEED](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/08_LUCKY_CYAN_HOPE_SURVIVORHOOD_AND_PUBLIC_NEED.md)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R2, R23](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
+  - [`tbhx-e24-direct-av-review-z` — E24 direct Mandarin WEB review, Z86–Z87](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#7-who-gets-to-leave-on-time)
 
 <a id="luo-li"></a>
 
@@ -242,11 +252,13 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Analytical coverage:
   - `original-nice-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `original-nice-e21-e22-direct-av-review`: ANIME EPISODE TBHX-S01E21, TBHX-S01E22; continuity `to-be-hero-x-animated-series`
+  - `original-nice-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
   - `original-nice-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`06-lin-ling-nice-moon-and-the-replacement-hero` — 06 LIN LING NICE MOON AND THE REPLACEMENT HERO](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R10, R11, R12, R13, R21, R26](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
   - [`tbhx-e21-e22-direct-av-review` — E21-E22 direct Mandarin WEB review, S8–S11, S21–S27, S49–S50](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#6-what-comes-back)
+  - [`tbhx-e23-direct-av-review-u` — E23 direct Mandarin WEB review, U33b, U36b–U39](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#6-what-a-hu-can-say)
 
 <a id="queen"></a>
 
@@ -268,6 +280,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Analytical coverage:
   - `queen-e11-e12-direct-av-review`: ANIME EPISODE TBHX-S01E11, TBHX-S01E12; continuity `to-be-hero-x-animated-series`
   - `queen-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
+  - `queen-e24-direct-av-review`: ANIME EPISODE TBHX-S01E24; continuity `to-be-hero-x-animated-series`
   - `queen-qing-bowa-sections`: ANIME EPISODE TBHX-S01E10, TBHX-S01E11, TBHX-S01E12; continuity `to-be-hero-x-animated-series`
   - `queen-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
@@ -280,6 +293,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`e12-deep-reading` — E12 deep reading: her isolation, recovery, revision of rule into self-rule and revised character model](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E12_DEEP_READING.md)
   - [`tbhx-e11-e12-direct-av-review-qr` — TBHX V2 E11–E12 AV audit QR1–13: What Queen can stop (Mandarin WEB review)](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md#what-queen-can-stop--mandarin-web-review-2026-12-21)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R2, R22, R23](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
+  - [`tbhx-e24-direct-av-review-z` — E24 direct Mandarin WEB review, Z87](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#7-who-gets-to-leave-on-time)
 
 <a id="smile"></a>
 
@@ -359,10 +373,14 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `x-e21-e22-direct-av-review`: ANIME EPISODE TBHX-S01E21, TBHX-S01E22; continuity `to-be-hero-x-animated-series`
+  - `x-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
+  - `x-e24-direct-av-review`: ANIME EPISODE TBHX-S01E24; continuity `to-be-hero-x-animated-series`
   - `x-reviewed-corpus`: ANIME EPISODE: Dedicated subject-specific analysis in a canonical Phase-3 character synthesis over the first-season S01E11–E24 scope declared by the artifact, with the E09/E24 coin-donor audit within its still-frame and text limits. Earlier holders of the X rank, the office itself and Zero are not covered by this row.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`15-x-zero-godhood-fate-and-the-limit-of-public-will` — 15 X ZERO GODHOOD FATE AND THE LIMIT OF PUBLIC WILL](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/15_X_ZERO_GODHOOD_FATE_AND_THE_LIMIT_OF_PUBLIC_WILL.md)
   - [`tbhx-e21-e22-direct-av-review` — E21-E22 direct Mandarin WEB review, S12–S14, S49–S51](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#6-what-comes-back)
+  - [`tbhx-e23-direct-av-review-u` — E23 direct Mandarin WEB review, U22](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#6-what-a-hu-can-say)
+  - [`tbhx-e24-direct-av-review-z` — E24 direct Mandarin WEB review, Z6, Z17, Z56, Z63–Z64](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#7-who-gets-to-leave-on-time)
 
 <a id="xiao-yueqing-moon"></a>
 
@@ -385,6 +403,34 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - `xiao-yueqing-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`06-lin-ling-nice-moon-and-the-replacement-hero` — 06 LIN LING NICE MOON AND THE REPLACEMENT HERO](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md)
+
+<a id="xinya"></a>
+
+### Xinya
+
+- Entity ID: `to-be-hero-x:xinya`
+- Entity aliases:
+  - シンヤー (ja, TRANSLITERATION) — Japanese witness form, crosswalk NM-066.
+  - 新芽 (zh, ORIGINAL_SCRIPT) — Name crosswalk NM-066 (episode-primary and official-JP verified); no official English spelling verified.
+  - Xīnyá (zh, TRANSLITERATION) — Pinyin of the Mandarin name, crosswalk NM-066.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:xinya@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `xinya-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
+  - `xinya-reviewed-corpus`: ANIME EPISODE: Subject-specific sections of the A-Hu and Xinya monograph over S01E23-E24. Not a dedicated monograph of her alone.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`14-shared-risk` — Specialist 14 §17: shared risk and Xinya's fiction](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md#17-shared-risk-makes-xinyas-fiction-comparatively-accountable)
+  - [`14-xinya-is-a-fallible-co-author` — Specialist 14 §8: Xinya as a fallible co-author](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md#8-xinya-is-a-fallible-co-author-not-a-pure-liberator)
+  - [`14-xinya-receives-a-hu-as-family` — Specialist 14 §7: Xinya receives A-Hu as family](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md#7-xinya-receives-a-hu-as-family-before-usefulness)
+  - [`tbhx-e23-direct-av-review-u` — E23 direct Mandarin WEB review, U4–U7, U31, U36](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#6-what-a-hu-can-say)
 
 <a id="yang-cheng-e-soul"></a>
 
