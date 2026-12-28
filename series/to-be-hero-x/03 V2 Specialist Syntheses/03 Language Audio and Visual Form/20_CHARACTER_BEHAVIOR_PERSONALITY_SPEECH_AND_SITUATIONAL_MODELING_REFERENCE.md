@@ -1361,7 +1361,7 @@ Complaints that she has failed somebody have a particular hold on her. Even afte
 | Player, Claimant | Ken and Micky | Needs a search, can contest the job attached to it. Can take a commission and still insist on going herself. Micky can agree for his own reasons. | `能不能` (could you) to the agent. From a proposal to give her story to the press to `必须` (must) about getting the truth back herself. Keep the warning about Trust with Ken. | B5 C1 C3 C4 |
 | Claimant, Friend | Luo | She has reason to fear the man in front of her and a reason to put the old game within his reach. He must still be able to answer. | A denial and an appeal to shared history. Call him by name. `讨厌` (a protest at the tease) comes high and quiet. No intervening explanation of years apart by her. | C7 D1 D2 |
 | Friend, Claimant | Queen | A senior can reject a service, receive a song, find evidence on her behalf and need company in turn. Their history need never be a subject of the conversation. | `女王前辈` (Queen as senior). Assent on the difficulty of measurement. A renewed offer. Apology before contradiction. The plural by the hospital bed makes room for others to help. A repeated stop for a friend in too much of a hurry. | A6 C4 C5 D4 D5 D6 D7 D10 |
-| Friend | Little Johnny and Wang Yi | A colleague can suggest an approach to Queen, be included in a holiday and ask for care to be adjusted. The second injured man gets shelter too. | From senior to older brother when asking for the son. Quick assent to Queen in the wreck. Give the account of a charm to the boy. Qīng answers the narrower question of life. No assurance of complete recovery. | D4 D5 D7 D8 |
+| Friend | Little Johnny and Wang Yi | A colleague can suggest an approach to Queen, be included in a holiday and ask for care to be adjusted. The second injured man gets shelter too. | From senior to older brother when asking for the son. Quick assent to Queen in the wreck. Give the account of a charm to Little Johnny. Qīng answers the narrower question of life. No assurance of complete recovery. | D4 D5 D7 D8 |
 
 | Performance · P06 | Rows admitting local constraints, including the other side |
 | --- | --- |
@@ -3217,7 +3217,7 @@ In danger he can still arrange a lesson at someone else's expense. The dog matte
 
 | State | Toward | What can be asked or expected | Act and register | Evidence |
 | --- | --- | --- | --- | --- |
-| Entrant | Queen and the contest public | Can take the place of the man she expected and win. She has no explanation and a long future of living with it. No sign of what he asked of the victory. | Retain the absence of intelligible explanation to her here. The later readiness to expound on a very different defeat to A-Hu supplies none. | A1 A2 F2 F3 |
+| Entrant | Queen and the contest public | Can take the place of the woman she expected and win. She has no explanation and a long future of living with it. No sign of what he asked of the victory. | Retain the absence of intelligible explanation to her here. The later readiness to expound on a very different defeat to A-Hu supplies none. | A1 A2 F2 F3 |
 | Off, Late, Neighbor | Smile | A guest allowed past an objection at the door, entitled to curiosity and a degree of attention. The concern his question elicits may outlast the listener. A closed object later makes it possible to remember a look inside another. | An easy `老哥` (old pal, older brother) with the name. Contradict the premise of the invitation. Separate `我的原则是` (my principle is) from `绝不加班` (absolutely no overtime). Later a question about the choice of picture. No need for an elegy on the road or an answer from the other chair. | B2 B3 B4 B5 C7 D7 |
 | Late | Nice and Liang | Enough regard for the man at the receiving end to give him another chance to stand. Refuses the other a contest on his terms. Liang knows something about getting into first place that the man in it shows no need to debate. | Reassurance with the near loss right next to it. Sigh, complaint in the vocabulary of labor. Permit the complaint about noise at far lower volume than the challenge. No basis for speech about Liang's childhood or a technique for defeating him indefinitely. | C1 C2 C3 C4 C5 C6 |
 | Neighbor, Teller | Xinya, Qīng and other people working for a living | Benefits from a repair, gives something to a player and expects the liberty of going home at the hour. His colleagues have a stake in an imminent contest that he too will attend. No promise to take them with him. | A glance, an answering hand in the distance. Save the joyous announcement of an ending for the office. `时间到` (time’s up) has more weight than the part about leaving. Keep the drink order out of his mouth. | D1 D5 D6 F6 F7 F10 |
@@ -8726,7 +8726,7 @@ Evidence [A1 A2 A4 B1 B2 B3 B4](../../04%20V2%20Evidence%20and%20Revision/TBHX_V
 
 #### P50-R2
 
-**Reader** · asked how the negotiations went
+**Reader** · asked why the call was so urgent
 
 ordinary company · institutional pressure · `OBSERVED` · D0 · High
 

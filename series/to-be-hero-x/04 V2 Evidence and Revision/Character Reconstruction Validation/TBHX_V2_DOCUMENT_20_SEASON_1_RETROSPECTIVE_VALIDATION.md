@@ -1129,7 +1129,7 @@ One **retrospective** application of [§12](../../00%20V2%20Frameworks/TBHX_V2_C
 
 [Model](../../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p15-x--present-bearer) · [Evidence](../TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p15-x--present-bearer) · [Index](#index)
 
-**Test against a sketch.** An omnipotent protector could rescue Nice. A reluctant employee could go home. What takes more explaining is the need to tell a guest, the person just saved and the man who threatened him essentially the same thing about working late, in each case with a very different practical result. Keep the boundary and the pleasure he can take in marking it. `B3` `C2` `D5` `F10`
+**Test against a sketch.** An omnipotent protector could rescue Nice. A reluctant employee could go home. What takes more explaining is the need to tell a guest, the person just saved and the dog who threatened him essentially the same thing about working late, in each case with a very different practical result. Keep the boundary and the pleasure he can take in marking it. `B3` `C2` `D5` `F10`
 
 **Negative control.** A single cut from palm to palm does not make a train journey an exercise of power. A match to the snap in the distress of Nice by itself supplies no further rescue. `D4` `D6`
 
@@ -2858,7 +2858,7 @@ One **retrospective** application of [§12](../../00%20V2%20Frameworks/TBHX_V2_C
 
 **Test against a sketch.** A successful publicist would need a very generous estimate of the return on the lizard. The combination of private certainty and experimental salesmanship will sustain another attempt with the dog despite the single comment and let her change tactics with the newsroom. `B7` `B8` `B9` `B10` `C2` `C4`
 
-**Negative control.** Her role in creating a hero gives no sample of her response to his proposal at Zac's office or what she knows of his later defense to X. `E2` `E5`
+**Negative control.** Her role in creating a hero gives no sample of her response to his proposal in the exchange with Zac or what she knows of his later defense to X. `E2` `E5`
 
 ### P49-V1
 
@@ -2945,7 +2945,7 @@ One **retrospective** application of [§12](../../00%20V2%20Frameworks/TBHX_V2_C
 
 ### P50-V2
 
-[P50-R2](../../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p50-r2) · Reader · asked how the negotiations went · [B1 B2 B3 B4 B5](../TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p50-granny-wang)
+[P50-R2](../../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p50-r2) · Reader · asked why the call was so urgent · [B1 B2 B3 B4 B5](../TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p50-granny-wang)
 
 **SUPPORTED** · Give the callers an impressive affiliation. The old dismissal of the gang no longer predicts the account she gives. The warning at the door makes simple acceptance too strong. Retain the separation of reports and personal stake.
 

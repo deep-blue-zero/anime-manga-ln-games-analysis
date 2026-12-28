@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-28
-revision: CALL-2026-12-28N2
+revision: READBACK-2026-12-28N3
 character_evaluation:
   state: HOLD
   reason: The Season 1 V2 audiovisual review, synthesis and reconstruction are still revising the evidence for character assessments.
@@ -1444,9 +1444,11 @@ Under the [reconstruction method](TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md) v1
 
 | Text | Bytes | Words | SHA-256 |
 | --- | --- | --- | --- |
-| [20 · Behavioral reference](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md) | 721,546 | 109,038 | `f64876dc96f91432f68b4155a9f0d459e9d754e084aec0166715c9df8fcfcd29` |
-| [Reconstruction evidence](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md) | 456,395 | 81,387 | `c0afc6ff8ce09abcbdf223b7fb34aaff7b4ef034217c7314996b6eb76136ac22` |
-| [Retrospective validation](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md) | 234,035 | 30,896 | `60b2b3bc39808bf32887e24487486301899a32ed3d3923408da9d93d015262b3` |
+| [20 · Behavioral reference](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md) | 721,555 | 109,040 | `b7f25711e0022232d4afdfaad195c237c7daf19dceb51d2559296d2259377d7e` |
+| [Reconstruction evidence](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md) | 456,403 | 81,387 | `3fa332bb585861e4895879bd0891af8475e7d449356629dbbbf70d0b31830d98` |
+| [Retrospective validation](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md) | 234,045 | 30,900 | `b912a45ea39395b5f4b1125d584eaefb407d20bf1bd7e2d66ead9154372ae64a` |
+
+**Integration readback, `READBACK-2026-12-28N3`.** Wording corrected in seven places against the existing records. In [P15](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p15-x--present-bearer) the entrant Queen expected is Bowa, a woman (E11 reading). In the [P15 tests](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p15-x--present-bearer) the listener at F10 who had threatened X is the dog, A-Hu. In [P06](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p06-qīng--lucky-cyan) and [P06-D8](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p06-qīng--lucky-cyan) the injured speaker is the adult Little Johnny (12 §16, E20 R23). [P50-R2](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p50-r2) and its test take their trigger from Xinya’s question at E23 U41. The [P49](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p49-xinya) negative control no longer gives the exchange with Zac at E24 Z7–8 a location the record lacks. No row, rule or test was added or removed, and no claim route, count, state, grade or test result changed. The table gives the current digests. The two checkpoints keep those of their own revisions.
 
 [Correction to P41-B8 and B9](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_TELEPHONE_EVIDENCE_CHECKPOINT.md). E13 cuts to the guard. The breathing at Nuonuo’s end is audible on the E14 return. Read the two rows together for [her accusation](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p41-r3) and the [test of it](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p41-v3).
 
