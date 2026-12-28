@@ -189,3 +189,85 @@ Text of the current view at the end of V31, replaced there under `HQ-TX-0032`, w
 - Questions: What V31 answers and leaves open: section 11 of its [reading](../readings/HQ_COL_V31_READING.md).
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 33
+
+Arguments are in the [volume reading](../readings/HQ_COL_V33_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V33 unless marked V01 to V32.
+
+Quotations are EXACT_VERIFIED on the still image, enlarged where lettering was small, 2026-12-28.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0771 | i0038, i0041 | STATEMENT, THOUGHT by position | Ukai's 「ゆっくり!!/ゆっくり!!!」 (“slowly!! / slowly!!!”); boxes: 「はやさは魔性だ」 (“speed is bewitching”); it makes the opponent suffer and tightens round one's own neck | 3; 4.2 |
+| HQ-E-0772 | i0041–i0045 | OBSERVATION, THOUGHT, STATEMENT | Hinata's 「オーライッッ」 (“mine!!”), his high pass, Hyakuzawa's memory of the camp, Sugawara's 「ただのパス」 (“just a pass”), Anabara on a first touch that lets one's teammates breathe, a run-up for four | 3; 4.2; 9 |
+| HQ-E-0773 | i0048, i0050–i0051 | THOUGHT by position, OBSERVATION | 「味方に余裕(じかん)を作る事は相手にも同じ事」 (“to make leeway [read: time] for one's own side is the same for the opponents”); the block of Atsumu and Ōmimi stops Tanaka | 3; 4.3 |
+| HQ-E-0774 | i0057–i0062, i0072 | OBSERVATION, STATEMENT | The twins' quick from the back row; the hands of Hinata and Kageyama on the ball; each claims the block for himself | 4.3; 4.4 |
+| HQ-E-0775 | i0066–i0067, i0082 | THOUGHT, STATEMENT | Tsukishima on speed, which is strong and splendid and not invincible, and on two who know that a little better than others; Osamu's 「燥ぎすぎたなあ侑」 (“we got too carried away, Atsumu”); Kita on opponents who were on just as much of a high | 3; 4.3; 4.4; 9 |
+| HQ-E-0776 | i0008–i0009 | STATEMENT, THOUGHT | The commentator praises Hinata's position; Hinata thinks 「ブロック上手えんだなあ」 (“he is good at blocking”) of Tsukishima | 4.1; 9 |
+| HQ-E-0777 | i0017–i0024 | THOUGHT, OBSERVATION, STATEMENT | Azumane on those who will go on hitting this toss; his delayed hit; what Aone and Futakuchi say of it | 4.1; 9 |
+| HQ-E-0778 | i0028–i0029 | THOUGHT, STATEMENT | Atsumu uses his brother as a decoy; Kurosu's 「うまい具合に我慢しとるわ」 (“he's holding back nicely”) | 3; 4.2 |
+| HQ-E-0779 | i0079–i0085 | STATEMENT | Kurosu's 「私のミスです」 (“it is my mistake”); Kita refuses an apology that is meant to ease, and says 「もっと言いたかったわ」 (“I'd have liked to say that for longer”) | 3; 4.4 |
+| HQ-E-0780 | i0087, i0096–i0098 | THOUGHT, STATEMENT | Tsukishima has seen “that moment” in another; Bokuto's 「やっぱもっと皆とやりたかったなー!」 (“I'd have liked to play with everybody for longer after all!”) | 3; 4.4; 4.5 |
+| HQ-E-0781 | i0103–i0105, i0146–i0147 | STATEMENT | Kenma: they have come in order to find out which of them is better; Hinata: this match has no “once more” | 3; 4.5; 4.7 |
+| HQ-E-0782 | i0109–i0117, i0123–i0125 | OBSERVATION, STATEMENT, THOUGHT | Two boys, a promise, the years as coaches; Nekomata's 「俺も含めてな」 (“myself included”); the old Ukai in a hospital bed; the younger Ukai's wish | 3; 4.6 |
+| HQ-E-0783 | i0142–i0145, i0151–i0153 | OBSERVATION, STATEMENT | Hinata's quick past Lev and off Kenma's arm; the commentary “left behind”; the joke that being early isn't everything | 3; 4.7; 4.8 |
+| HQ-E-0784 | i0159–i0160 | STATEMENT | Kuroo asks whether the very existence of the earliest attack is becoming a decoy | 3; 4.8; 9 |
+| HQ-E-0785 | i0162–i0164, i0170–i0171 | OBSERVATION, STATEMENT | Kuroo pushes the ball at the setter; Nishinoya sets from a jump behind the line; the rule explained | 4.8; 4.9 |
+| HQ-E-0786 | i0172–i0176 | OBSERVATION, STATEMENT | Kenma's glance, Hinata's start and stop, Kageyama's warning, Akaashi's explanation | 4.9; 9 |
+| HQ-E-0787 | i0177–i0185 | OBSERVATION, THOUGHT | Three digs in a row; 「探って/慣れて/見極めろ」 (“probe, / get used to it, / see through it”); four of Nekoma run up at once | 3; 4.9 |
+| HQ-E-0788 | i0029; the pages named in the table of section 8 | OBSERVATION | Balls claimed or called, none of them lost; one ball between two men without a call, which falls | 8; 9 |
+
+Earlier pages reopened for these rows and for the reading: V03 i0144; V04 i0054, i0074, i0170, i0187; V06 i0179; V10 i0077, i0174; V12 i0131; V19 i0036, i0037, i0070; V22 i0115; V25 i0021 to i0023; V26 i0067; V27 i0138; V28 i0100, i0169; V29 i0160 to i0162; V31 i0103, i0120, i0121; V32 i0188.
+
+### Claims
+
+No claim is new or gets a new version. Two proposals were considered and not entered; they have no number (HQ-R-0489).
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0479 | HQ-C-0065.v6 | PRESERVE with a note; tests not met | Unfavourable: after the ball of V32 i0188 Hinata thinks of how good Tsukishima's block is; no look at a hitter is lettered in this volume. Favourable: the commentator praises his position, and Sawamura dates a change from the camp. The high pass was talked over there, not learned by looking | HQ-E-0772, 0776 |
+| HQ-R-0480 | HQ-C-0048.v6 | PRESERVE; tests not met. Third volume of the block V31 to V35 | Hinata's own claim holds with Tanaka beside him, and Tanaka gives way (i0041–i0042). The ball at i0029 falls between Azumane and Hinata without any call. The ball at i0157 passes the block and is no case | HQ-E-0772, 0788 |
+| HQ-R-0481 | HQ-C-0038.v5 | PRESERVE with a note; test not met | A near case: two players know speed a little better than others, and stop it. The knowledge was won on the court with their own quick, it is one player's judgement, and Osamu and Kita explain the end otherwise. Kageyama's warning is right, is followed and is of no use (i0173–i0175) | HQ-E-0775, 0786 |
+| HQ-R-0482 | HQ-C-0058.v4 | PRESERVE with a note; test not touched | Azumane's promise to score without a perfect pass (V31 i0120–i0121) holds three times more (i0017–i0024, i0163–i0164, i0181); “I haven't the nerve for that” is a jest (i0100) | HQ-E-0777 |
+| HQ-R-0483 | HQ-C-0040.v13, HQ-C-0047.v9 | PRESERVE; tests not met | 0040: with four runners Tanaka is blocked (i0051), with Hinata as a second runner Azumane is dug (i0010–i0012); the earliest attack is named as the decoy, and that a blocker is held is not shown. 0047: Hinata's quicks are dug (i0038, i0178), one scores off Kenma's arm, and no aim is named (i0144) | HQ-E-0773, 0783, 0784 |
+| HQ-R-0484 | HQ-C-0010.v14, HQ-C-0018.v10 | PRESERVE; tests not met | 0010: a quarrel after a joint success, and no word of trust. 0018: with the match won Hinata claims the last block, which speaks against the rival; he wants to play again at once (i0102) | HQ-E-0774 |
+| HQ-R-0485 | HQ-C-0008.v9 | PRESERVE; test not met | The test asks for a match lost by Karasuno. Inarizaki answer the case with a coach who takes the blame and a captain who refuses the apology | HQ-E-0779 |
+| HQ-R-0486 | HQ-C-0035.v15, HQ-C-0012.v15 | PRESERVE; tests not met | 0035: Atsumu's pleasure lies in the pressure of his hitters (i0028); nobody blames a setter for an easy set. 0012: a long set makes a second hitter feel a demand, and Kageyama states none (i0017–i0018) | HQ-E-0777, 0778 |
+| HQ-R-0487 | HQ-C-0045.v6, HQ-C-0063.v1, HQ-C-0014.v14, HQ-C-0033.v2, HQ-C-0067.v2 | PRESERVE; tests not met | 0045: “we aren't surprised” is the plural of a member, in boxes again; no reason, no word between the brothers. 0063: with Yaku off the court Lev digs badly (i0161). The others are not touched | HQ-E-0775 |
+| HQ-R-0488 | Dormant HQ-C-0039.v2, 0041.v2, 0043.v2, 0054.v1, 0056.v5, 0060.v3, 0062.v3 | PRESERVE as dormant; not touched | None | None |
+| HQ-R-0489 | Two proposals without a number | NOT ENTERED | That haste harms one's own side and a high ball gives time to both sides: a trail through V06, V19, V25 and V27 for the next checkpoint. That whoever owns a weapon knows its limits: one judgement about one ball | HQ-E-0771, 0773, 0775 |
+| HQ-R-0490 | Questions left by V32 | ANSWERED IN PART | Answered: Karasuno win; Atsumu says what he wants, to set for Hinata some day. Not taken up: Kita's dislike of the banner, the demand on Tanaka, a word of Tsukishima to Hinata. Section 11 of the reading | HQ-E-0775, 0779 |
+
+Propagation: the rows of HQ-C-0038, 0058 and 0065 in the root view name the new cases; versions, tests and confidence are unchanged. HQ-DEP-0023 stays as it is.
+
+### Disputes
+
+HQ-D-0001: new open cases i0025, i0041, i0048, i0058, i0134, i0180 and i0183 (HQ-VR-0130). HQ-D-0005: the quarrel over the last touch (i0072) serves neither side; not decided. The others: no new evidence.
+
+### Forecasts
+
+Frozen before the unit was opened (`freeze.md` of the principal). Prior familiarity makes their credit small.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0156 | The match with Inarizaki ends in the first third of the volume, not by an unforced error | The set is stretched to the end, or a serve or net fault decides | Supported: by a block, i0062–i0065 |
+| HQ-F-0157 | The losing side is shown at length, and one of them speaks of what counts beside the result | A short bow, and the volume turns to the winner | Supported: Kurosu and Kita, i0071–i0085 |
+| HQ-F-0158 | Hinata's receiving is taken up again in words | Attack alone is spoken of | Supported: the commentator (i0008), Sawamura (i0044), the third-years (i0099–i0100) |
+| HQ-F-0159 | The match with Nekoma begins or is prepared, and Kenma's or Kuroo's interest in it gets a reason | Other courts, or another day | Supported (i0104, i0146–i0147) |
+| HQ-F-0160 | The deciding means has been used before in this match, and somebody foresees it | A new means decides | Supported in the first half only: the twins' quick, new from the back row (i0057); nobody foresees it in words (i0058) |
+
+### Moved out of the root view
+
+Text of the current view at the end of V32, replaced there under `HQ-TX-0033`, word for word, with links adapted to this folder.
+
+- Row of HQ-C-0058.v4: which holds three times and fails once (V31 i0141).
+- Proposals not entered: (HQ-R-0360, 0377, 0430, 0440, 0449, 0465, 0477)
+- Open disputes, HQ-D-0001: the cases of V19 to V32 are listed in the partitions, last V31 i0118, i0175 and V32 i0040, i0050, i0067, i0118, i0166, i0176–i0177;
+- Forecasts: HQ-F-0001 to HQ-F-0155 are closed and none is open.
+- Questions: What V31 and V32 answer and leave open: section 11 of their readings ([V31](../readings/HQ_COL_V31_READING.md), [V32](../readings/HQ_COL_V32_READING.md)).
+
+The sign ¦ stands for the border of a table cell.

@@ -141,3 +141,58 @@ Text of the current view at the end of V31, replaced there under `HQ-TX-0032`, w
 - Gate H2: IN PROGRESS: 31 of 45 volumes accepted (6185 of 8,975 images)
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 33
+
+Arguments are in the [volume reading](../readings/HQ_COL_V33_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V33 unless marked V01 to V32.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0033 | HQ-COL-V33 / HQ-WV-0033 | 2026-12-28 | ACCEPTED |
+
+### Record of transaction 0033
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V32 (`HQ-TX-0032`). Exit: end of V33, i0190 for the story and its extras and i0195 for the volume. Chapters 288 to 296 |
+| Principal | 195/195 page images as 98 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. After the review the enlarged single pages were opened again. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V31_V35.md) |
+| Collective-action specialist | All 98 composites, i0001 to i0195; reopened i0008 to i0085, i0098 to i0103, i0136 to i0145, i0154 to i0167 and i0170 to i0187. Used, beyond the brief and the procedure, the ledgers and the reading of V32 |
+| Critical reviewer | All 98 composites, i0001 to i0195, in stage 1; then the draft, the first sixty lines of the freeze, the action check and the specialist packet, with pages reopened for the findings, earlier volumes included |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, four major and fourteen minor findings; the major ones were settled on reopened pages, all are adopted and none is rejected. M1, the main account on haste and leeway is narrowed to chapters 288 to 290 with an echo in 295 and 296, and the evening and the old coaches become a second theme; V19 i0070 and V27 i0138 are added as forerunners. M2, the claim for the ball at i0041 is Hinata's. M3, the contacts at i0164, i0175 and i0177. M4, “I don't want to lose” at i0100 is Sawamura's. Specialist: section 10 of the reading |
+| New claims | None, and no new version. Two proposals are not entered (HQ-R-0489). HQ-CD-0128 and HQ-CD-0135 are closed as answered |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 9, 10 and 11 as rewritten, passages in sections 2 and 4 to 8, all rows of this volume and the changes of the root registers; those with a changed statement are listed by hand in the working file `late_changes.md` |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2026-12-28, ACCEPT_WITH_LISTED_FIXES: five fixes, one in the reading and four in the partitions. Sample of stage 3 against the enlarged pages: 40 passages, 1 wrong (section 4.9, what the schoolmates say of Kenma, i0131); 20 rows, 1 wrong (HQ-CS-0432, i0123). HQ-RG-0153 and HQ-RG-0154 confirmed on condition that their rows name the pages of V31 and V32 on which the ordinary context rests. The coordinator opened V33 i0123 and i0131, V31 i0100 and V32 i0016, which bear the reviewer out, and entered all five fixes |
+| Outputs | The reading 1.0; the Volume 33 sections of the six partitions for V31 to V35; current views of the six root registers |
+| Retrieval check | Sections 2 and 4 of the finished text were compared with the enlarged single pages sentence by sentence, the page open beside the sentence, and logged by subsection; then sections 3, 5 to 8 and 11, the pages named in section 9, the new rows and the root entries of this volume. Not compared: sections 1 and 10; the wording of older rows and of root text that this volume does not touch; the earlier volumes beyond the pages listed in the evidence partition |
+| Editorial check (contract 15.6) | Sample: the whole text. New names carry form and locator; for the schools 長虫南, 白水館 and 守川 no reading is printed. SOURCE_REQUIRED_ANONYMITY: spectators, a boy in the hospital, patients. AMBIGUOUS_REFERENT left and marked: the list at the end of section 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | In stage 1 one command of the reviewer contained a wrong repository path: its `cd` failed, and two searches for file names ran over the private folder, the closed role folders of other volumes included; they printed nothing, and no file was opened. In stage 2 one search of the readings ran from the repository folder and not with a full path only; nothing outside the repository was touched. The order of the three points between 28–28 and 29–30 is inferred from the order of the servers |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0130); HQ-DEP-0016; HQ-DEP-0023; the identifications left open in section 8. None blocks acceptance |
+| Early checkpoint | Not needed. No claim is new, revised or overturned |
+| Next operation | HQ-COL-V34 |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0153 | HQ-SUB-137 Miya Atsumu with HQ-SUB-166 Miya Osamu (replaces HQ-RG-0152) | QUALIFIED_PENDING, short sequence; trigger met | Ordinary context: childhood, a quarrel at school, and the evening of it in their room at home, V32 i0007–i0017; hunger and food, V32 i0086–i0089. Reasons: the origin of Atsumu's idea of a setter, V32 i0009–i0010; Osamu's measure of the two, V32 i0017; a wish in Atsumu's own words, i0075. Tested: a set held back and a brother as lure, i0028–i0029; a defeat, a fault named and agreed, i0067; applause refused, i0078; an apology and what follows it, i0081–i0085. A day in the club, i0187. The sequence is closed for the time being | What Atsumu wants beyond a set for Hinata. Osamu alone: the outcome is for a joint portrait only | Checkpoint 07 |
+| HQ-RG-0154 | HQ-SUB-172 Kita (replaces HQ-RG-0151) | QUALIFIED_PENDING, short sequence; trigger met | Ordinary context: at home beside his grandmother as a child, V31 i0087, i0100; care for a sick teammate, V31 i0098–i0099; the way home with a friend, V31 i0102–i0104. Reasons: why he is not nervous, V31 i0095; why he does the same things every day, V31 i0100; a shirt, tears and the question whether this too is a result, V31 i0101–i0103. A constancy that is tested: after the defeat he refuses an apology, finds the quick no mistake, and is vexed nevertheless, i0081–i0085. Also a smile during the match, i0024–i0025, and a photograph, i0188–i0190. The sequence is closed for the time being | A failure of his own; his life after school | Checkpoint 07 |
+
+Both outcomes rest on the unchanged criterion of checkpoint 01 (section 8.1), and the condition of an ordinary context is met by pages, not waived: home in V31 and V32. In this they differ from Akaashi (HQ-RG-0141), for whom no home was found, and from Echigo with Himekawa (HQ-RG-0145) and Shishio (HQ-RG-0137), who are known through one match only. All other outcomes are unchanged. For Kurosu, Suna and Ojiro (HQ-RG-0146) the trigger, the end of the match, is met without filling their gaps; the next trigger is checkpoint 07. For Kenma (HQ-RG-0116) the match with Karasuno has begun. Evidence has grown for Bokuto and Akaashi, Sawamura, Sugawara and Azumane, Ukai Ikkei and Nekomata.
+
+### Dependencies
+
+No new row. HQ-DEP-0023 stays OPEN: none of its claims has a new version. HQ-DEP-0016 stays OPEN and unchanged, with section 4 of the readings V01 to V31; section 4 of V33 has been compared sentence by sentence.
+
+### Moved out of the root view
+
+Text of the current view at the end of V32, replaced there under `HQ-TX-0033`, word for word, with links adapted to this folder.
+
+- Last transaction: `HQ-TX-0032`, HQ-COL-V32; rows in the
+- Character qualification, near to a change: Kinoshita (0150), whose trigger is met in V31, Kita (0151), the Miya twins (0152), Kyōtani (0081)
+- Next: HQ-COL-V33, after an accepting verdict on HQ-COL-V32 (`HQ-TX-0032`)
+- Gate H2: IN PROGRESS: 32 of 45 volumes accepted (6382 of 8,975 images)
+
+The sign ¦ stands for the border of a table cell.

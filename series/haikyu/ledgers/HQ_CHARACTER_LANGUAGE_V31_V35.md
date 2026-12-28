@@ -219,3 +219,98 @@ Text of the current view at the end of V31, replaced there under `HQ-TX-0032`, w
 - Genius: 天才 (“genius”) is said of others, and in V30 by Tanaka of himself (i0063, i0084); see 0187 and 0287.
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 33
+
+Arguments are in the [volume reading](../readings/HQ_COL_V33_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V33 unless marked V01 to V32.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-190 | 強羅昌己 | ごうら まさき i0150 | Gōra Masaki | i0150; i0150 | Third-year of Ubugawa, one of the schools of the Tokyo camp; the reprinted panels of this page show him at the camp, the older pages were not opened |
+
+**Name records.** Schools first named here, readings not printed: 長虫南 and 白水館, the middle schools of Ukai and of Nekomata, i0110; 守川, beaten by Fukurōdani, i0089. Full names that return with ruby: HQ-SUB-176 黒須法宗, i0088; 千鹿谷栄吉 (Chigaya Eikichi, HQ-SUB-066) of Shinzen, i0150. 小鹿野大樹 (おがの だいき, Ogano Daiki), third-year of Shinzen, i0150, has here his full name; the registers have only his family name, as a label in the pages of HQ-VX-0129. The old coaches HQ-SUB-027 and HQ-SUB-037 are named in full again, i0109.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0424 | Hinata | Sees from behind how good Tsukishima's block is; claims the ball at match point and passes it high; claims the last block; is awake when others sleep, wants to play again, and calls out to Kenma that this match has no “once more”, i0008–i0009, i0041–i0042, i0072, i0086, i0102, i0147 | Why he passes so high he does not say; he is held by a glance, i0172–i0175 | KNOWLEDGE in use | 4.1; 4.2; 4.4; 4.5; 4.7; 4.9 |
+| HQ-CS-0425 | Kageyama | Runs down a lost pass and sets it across the court; pushes a ball over himself; claims the last block and kicks; had warned Hinata of Kenma's eyes, i0016–i0017, i0033–i0034, i0072, i0173 | At match point his thoughts are only orders, i0041 | CONTINUED | 4.1; 4.2; 4.4; 4.9 |
+| HQ-CS-0426 | Tsukishima | Clear head, late legs; explains the last block by what two others know; sees Hinata's “moment”; is honoured by Kenma's dislike, i0014, i0066–i0067, i0087, i0183 | He says none of it aloud | CONTINUED: he looks at others more than at himself | 4.1; 4.3; 4.4; 4.9 |
+| HQ-CS-0427 | Azumane | Envies and pities those who will go on hitting this toss; waits in the air and scores; jokes that he lacks the nerve; scores twice off or past Nekoma's block, i0017–i0024, i0100, i0164, i0181 | One hit is dug by Akagi, one by Kenma, i0012, i0177 | CONTINUED | 4.1; 4.5; 4.8; 4.9 |
+| HQ-CS-0428 | Tanaka | Finds his run-up too short and plays the ball off the block to his own side; is blocked with a full run-up; nobody blames him, i0040–i0041, i0051, i0099 | None | CONTINUED | 4.2; 4.3; 4.5 |
+| HQ-CS-0429 | Sugawara, Sawamura | The one sees how small Hinata's pass is, and that he cried over it; the other does not want to lose, to opponents or to the younger, i0044, i0099–i0100 | None | CONTINUED | 4.2; 4.5 |
+| HQ-CS-0430 | Nishinoya | Falls asleep after the match; sets with his fingers from a jump behind the line, i0086, i0162–i0165 | None | ACTION | 4.8; 4.9 |
+| HQ-CS-0431 | Ukai Keishin | Warns at match point, and is not seen to be answered; wants his grandfather to enjoy what is the players' match, i0038, i0041, i0124–i0125 | The boxes at i0041 are his by position | REVEALED | 4.2; 4.6 |
+| HQ-CS-0432 | Ukai Ikkei | As a boy promised to beat Nekomata; never met him in an official match on the national stage; watches from a hospital bed and has nothing to complain of, i0109–i0115, i0122–i0127, i0146 | Asked whether he would not have liked to be there himself, he hesitates and says “not so much” (i0123); whether that is the whole truth is left open | REVEALED | 4.6 |
+| HQ-CS-0433 | Nekomata | Accepts, as a boy and again when beaten; says that they have not come in order to fight Karasuno, and that he too looks forward to it; fears that Kenma's thread may snap, i0111, i0114, i0116–i0117, i0177 | None | REVEALED | 4.6; 4.9 |
+| HQ-CS-0434 | Miya Atsumu | Holds back with the new quick; uses his brother as a lure; mutters that a loser needs no applause; will set for Hinata some day, and first crush him, i0028–i0029, i0075–i0076, i0078 | At the last ball he plays the quick, i0057–i0059 | CONDUCT; a wish spoken | 4.2; 4.3; 4.4 |
+| HQ-CS-0435 | Miya Osamu | Finds after the defeat that they got too carried away; with his brother says sorry to Kita, i0067, i0081, i0085 | The order of the two at i0085 is by position | CONDUCT | 4.3; 4.4 |
+| HQ-CS-0436 | Kita | Smiles during the match; refuses an apology that is meant to ease; judges the quick no mistake; is vexed nevertheless, and would have liked to say for longer how good his comrades are, i0024–i0025, i0081–i0085, i0189 | He dislikes doing what has not been practised | REVEALED: his creed holds and is not enough | 4.1; 4.4; 4.9 |
+| HQ-CS-0437 | Kurosu | Praises Atsumu's restraint; takes the defeat upon himself and speaks of a leap of his players, i0029, i0079–i0080 | None | CONDUCT | 4.2; 4.4 |
+| HQ-CS-0438 | Bokuto | Concentrated; had thought that this tournament would be nothing special, and would have liked to play with everybody for longer; will win them all, i0089–i0090, i0096–i0098 | His past tense puts Akaashi off | REVEALED | 4.5 |
+| HQ-CS-0439 | Kenma | Calls Karasuno favourites and laughs softly; comes to find out who is better; “I don't know”; digs, saves and deceives with a glance; finds Yamamoto's praise noisy, i0103–i0104, i0127, i0172–i0177, i0180 | The sentences about him at i0126–i0127 stand in quotation marks | REVEALED: he gives a reason for playing | 4.5–4.7; 4.9 |
+| HQ-CS-0440 | Kuroo | Answers the forecast with a children's game; sees the quick itself as a decoy; pushes a ball at the setter; likes the name of defence, which does not mean passive, i0103, i0160, i0162, i0183 | That he aimed is the commentator's word | CONTINUED | 4.5; 4.8; 4.9 |
+| HQ-CS-0441 | Futakuchi, Aone | See from a canteen what Azumane does, and are annoyed and silent, i0007, i0022–i0024 | None | CONTINUED | 4.1 |
+
+### Directed ties
+
+| ID | From → to (updates nnnn) | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0450 | Hinata ↔ Tsukishima (updates 0443) | Each thinks better of the other than he says: the one of a block, the other of a “moment”; aloud only disgust | i0008–i0009, i0087, i0102 | 4.1; 4.4; 5 |
+| HQ-REL-0451 | Hinata ↔ Kageyama (updates 0441, 0442) | Stop the last ball together and quarrel over whose hand it was; the one had warned the other of Kenma's eyes and is snapped at | i0061–i0062, i0072, i0173–i0176 | 4.3; 4.4; 4.9; 5 |
+| HQ-REL-0452 | Azumane → Kageyama and those after him (updates 0341) | Envy and pity for those who will go on hitting this toss, unspoken | i0017–i0018 | 4.1; 5 |
+| HQ-REL-0453 | The three third-years → the younger | Go through what they have seen of Tanaka, Tsukishima and Hinata, and do not want to lose to them | i0099–i0100 | 4.5 |
+| HQ-REL-0454 | Miya Atsumu → Hinata, Kageyama (updates 0447) | Calls them by their first names; promises the one a set some day, after crushing them | i0075–i0076 | 4.4; 5 |
+| HQ-REL-0455 | Miya Atsumu ↔ Osamu (updates 0438) | One names their fault, the other agrees; the one calls the other's threat the howling of a beaten dog | i0067, i0076 | 4.3; 4.4 |
+| HQ-REL-0456 | Kita ↔ the twins (updates 0429) | Refuses their apology, envies them such a match, would have liked to show them for longer; they will be juniors of whom he can boast to his grandchildren's generation | i0081–i0085 | 4.4 |
+| HQ-REL-0457 | Kurosu → his team (updates 0412) | Answers for the result and defends their leap | i0079–i0080 | 4.4 |
+| HQ-REL-0458 | Akaashi ↔ Bokuto (updates 0382) | Forbids himself to dwell on the other's calm; asks whether he is going to die | i0089–i0090, i0097–i0098 | 4.5 |
+| HQ-REL-0459 | Kenma ↔ Hinata (updates 0310, 0424) | The one speaks of the newest Shōyō, the other expects “nothing special” even after a defeat; across the net a call and a smile | i0105, i0142–i0143, i0146–i0147, i0159 | 4.5; 4.7; 5 |
+| HQ-REL-0460 | Ukai Ikkei ↔ Nekomata | “Next time I'll beat you” and “I accept”, twice; practice matches, a bar, a handshake each year; the same match now watched from two places | i0111, i0113–i0115, i0123–i0127, i0146 | 4.6 |
+| HQ-REL-0461 | Ukai → Ukai Ikkei (updates 0386) | Wishes in thought that he may enjoy it to the full | i0124–i0125 | 4.6 |
+| HQ-REL-0462 | Yaku ↔ Nishinoya (updates 0054) | First names, praise and thanks across the net | i0165 | 4.8; 5 |
+| HQ-REL-0463 | Kenma ↔ Tsukishima | An evident dislike, and a thought that it is an honour | i0183 | 4.9 |
+| HQ-REL-0464 | Futakuchi → Azumane | Praise in the form of annoyance | i0023–i0024 | 4.1 |
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0387 | はやさ (“speed”), はやい (“fast”) | Lettering in the rally, the announcer, the boxes round Ukai and Tsukishima; bewitching, strong, not invincible | i0037–i0038, i0041, i0066 | 3; 4.2; 4.3; 6 |
+| HQ-L-0388 | ゆっくり (“slowly”) | Ukai at match point (compare V06 i0179) | i0038 | 3; 4.2 |
+| HQ-L-0389 | 〝楽〟, 楽してこうぜ (“‘ease’”, “let's take it easy”), extends HQ-L-0291 | The title of chapter 289; words of the camp in Hyakuzawa's memory | i0027, i0043 | 4.2 |
+| HQ-L-0390 | 余裕, read じかん (“leeway”, read “time”), extends HQ-L-0354 | Boxes over the painted page: made for one's own side it is made for the others | i0048 | 3; 6 |
+| HQ-L-0391 | 置いていかれる, おいてきぼり, 置き去り (“be left behind”, “left standing”, “abandoned”), extends HQ-L-0102 | A spectator, Kita, the announcer | i0013, i0082, i0145, i0151 | 3; 6 |
+| HQ-L-0392 | ヒーロー (“hero”), extends HQ-L-0373 | By position Kita's, for both teams | i0025 | 4.1 |
+| HQ-L-0393 | 〝その瞬間〟 (“‘that moment’”) | Bokuto's phrase (V10 i0174), used by Tsukishima of Hinata | i0087 | 4.4 |
+| HQ-L-0394 | もう一回 (“once more”), extends HQ-L-0135 | Hinata, of a match that has none | i0147 | 4.7 |
+| HQ-L-0395 | 猫背, 化け猫, 化け烏 (“bent back”, literally “cat's back”; “monster cat”; “monster crow”), extends HQ-L-0266 | Narration of Ukai Ikkei; his shout as a boy and visitors of Nekomata; the title of chapter 295 | i0109, i0113, i0123, i0127, i0149 | 6 |
+| HQ-L-0396 | 雑食 (“omnivorous”), extends HQ-L-0101 | Nekomata of Karasuno | i0166 | 4.8 |
+| HQ-L-0397 | 〝専門外〟 (“‘outside one's speciality’”) | The commentator, of a libero who goes a step higher | i0171 | 4.9 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0094 | Karasuno | An evening at the inn: television, bath, terrace | They see themselves at their worst; three elders praise the younger behind their backs | i0093–i0102 |
+| HQ-O-0095 | Nekoma | Television in the lodging | One is indignant at the forecast, Kenma repeats it coolly and laughs | i0103–i0104 |
+| HQ-O-0096 | Inarizaki | A day on which Ojiro will not answer the twins' jokes; a photograph under the banner | He gives in after thirty seconds; Kita keeps a picture in which several look elsewhere | i0187–i0190 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0086 | Kita (extends HQ-MC-0083) | A defeat, a refusal, envy, a regret said aloud, a joke with a photograph | Life after school | NOT_ASSESSED for modelling |
+| HQ-MC-0087 | Miya Atsumu and Osamu (extends HQ-MC-0084) | A defeat, an apology, a wish for a hitter | What Atsumu wants beyond that | NOT_ASSESSED for modelling |
+| HQ-MC-0088 | Kenma | A reason for playing, a deceit explained, zeal that others notice | What he feels when he wins or loses | NOT_ASSESSED for modelling |
+| HQ-MC-0089 | Ukai Ikkei and Nekomata | Boyhood, defeat, years as coaches, the present match | Their own accounts of the years between | NOT_ASSESSED for modelling |
+
+### Moved out of the root view
+
+Text of the current view at the end of V32, replaced there under `HQ-TX-0033`, word for word, with links adapted to this folder.
+
+- Row of Hinata ↔ Kenma: Kenma wants a match that ends for the loser, and tells nobody;
+- State, opening: **State at the end of V32** (numbers of the series HQ-CS; fuller text in the V26–V30 and V31–V35 partitions). Karasuno and Inarizaki have a set each, and the third stands at 27–27 with the ball in the air.
+
+The sign ¦ stands for the border of a table cell.

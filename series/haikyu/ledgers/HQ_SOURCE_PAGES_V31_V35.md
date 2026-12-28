@@ -65,3 +65,35 @@ Witness HQ-WV-0032: identity VERIFIED, admission ADMITTED, SHA-256 `376a51de1c63
 | HQ-PG-0451 | i0195–i0197 | Spine, flaps with the author's note, covers of the book body | REVIEWED_MATERIAL | |
 
 No two files are identical; no exclusion, no unreadable page, no legibility debt. HQ-SG-002: the notice i0002 and the colophon i0193 name no page that the author has painted. The author's note i0070 says that chapter 281 had been short of pages in the magazine, and that parts cut or crammed there have been redrawn; it names no page.
+
+## Volume 33
+
+Arguments are in the [volume reading](../readings/HQ_COL_V33_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V33 unless marked V01 to V32.
+
+Witness HQ-WV-0033: identity VERIFIED, admission ADMITTED, SHA-256 `1fcab086a448945fad748e4d09610f6fc27c61bad927adb48b0a285f1d661de8`, 214,356,373 bytes, all 195 images inspected on 2026-12-28 by the principal, the specialist and the reviewer, as 98 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0452 | i0001–i0006 | Cover, notice, title page, cast, story so far, contents | REVIEWED_MATERIAL | Cover: Hinata with joined forearms and the ball; title page: Kageyama |
+| HQ-PG-0453 | i0007–i0026 | Chapter 288 「空腹の伝染」 (“Contagion of Hunger”) | REVIEWED_MATERIAL; i0026 NO_MATERIAL_ADDITION | Third set against Inarizaki, to 27–28 for Karasuno; i0026 logo page |
+| HQ-PG-0454 | i0027–i0045 | Chapter 289 「〝楽〟・2」 (“‘Ease’, 2”) | REVIEWED_MATERIAL | To 30–31 for Karasuno and into the last rally |
+| HQ-PG-0455 | i0046–i0068 | Chapter 290 「バケモンたちの宴」 (“The Monsters' Feast”) | REVIEWED_MATERIAL; i0068 NO_MATERIAL_ADDITION | i0046–i0048 painted; the match ends 30–32 for Karasuno; i0068 logo page |
+| HQ-PG-0456 | i0069–i0088 | Chapter 291 「変化の日」 (“Day of Change”), with the profile of Kurosu | REVIEWED_MATERIAL | After the match |
+| HQ-PG-0457 | i0089–i0108 | Chapter 292 「いつの夜も二度と無い」 (“No Night Comes Twice”), with a sketch | REVIEWED_MATERIAL | Evening of the second day |
+| HQ-PG-0458 | i0109–i0128 | Chapter 293 「約束の地」 (“The Promised Land”), with a birthday picture by the staff | REVIEWED_MATERIAL | Ukai Ikkei and Nekomata, then and now; i0128 is paratext |
+| HQ-PG-0459 | i0129–i0148 | Chapter 294 「ゴミ捨て場の決戦」 (“Decisive Battle at the Rubbish Dump”), with a sketch | REVIEWED_MATERIAL; i0130 NO_MATERIAL_ADDITION | First point against Nekoma; i0130 logo page |
+| HQ-PG-0460 | i0149–i0168 | Chapter 295 「化け烏」 (“Monster Crow”), with a sketch | REVIEWED_MATERIAL | To 1–2 for Karasuno |
+| HQ-PG-0461 | i0169–i0186 | Chapter 296 「同時進行」 (“Simultaneous Progress”), with a sketch | REVIEWED_MATERIAL | To 2–3 for Karasuno, with the ball in the air; i0186 announces the extras |
+| HQ-PG-0462 | i0187–i0190 | Two extra chapters on Inarizaki | REVIEWED_MATERIAL | By i0186 the first had appeared in the magazine, the second was drawn for the book |
+| HQ-PG-0463 | i0191–i0192 | Credits, colophon | NO_MATERIAL_ADDITION | |
+| HQ-PG-0464 | i0193–i0195 | Spine, flaps with the author's note, covers of the book body | REVIEWED_MATERIAL | |
+
+No two files are identical; no exclusion, no unreadable page, no legibility debt. HQ-SG-002: the notice i0002 and the colophon i0192 name no page that the author has painted.
+
+### Moved out of the root view
+
+Text of the current view at the end of V32, replaced there under `HQ-TX-0033`, word for word, with links adapted to this folder.
+
+- Row of V31 to V32: HQ-COL-V31 to V32 ¦ HQ-WV-0031 to 0032 ¦ ADMITTED; all images inspected: V31 195 (12-28), V32 197 (12-28) ¦ ACCEPTED_AT_BOUNDARY (`HQ-TX-0031` to `HQ-TX-0032`)
+
+The sign ¦ stands for the border of a table cell.

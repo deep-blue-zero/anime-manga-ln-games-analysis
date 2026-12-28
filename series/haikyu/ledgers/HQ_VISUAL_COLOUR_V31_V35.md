@@ -107,3 +107,45 @@ Text of the current view at the end of V31, replaced there under `HQ-TX-0032`, w
 - Lettering without balloon: 0114, 0118, 0120, 0121, 0123, 0124;
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 33
+
+Arguments are in the [volume reading](../readings/HQ_COL_V33_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V33 unless marked V01 to V32.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0172 | i0042 | The ball of Hinata's pass is drawn several times above one another under the roof | A ball that needs a long time takes a page | The convention is used for other balls too, i0017 | 4.2; 7 |
+| HQ-VF-0173 | i0060–i0064 | Five pages with almost no words; hands, ball, flag and eyes each have a panel | A ball that is over in a moment takes long to read | None | 4.3; 7 |
+| HQ-VF-0174 | i0041, i0048 | The thought on speed is laid in boxes round the coach's back, and its price in boxes over the painted title pages, before the ball that proves both | The reader has the measure before the block | The voice is given by position | 3; 4.2; 4.3 |
+| HQ-VF-0175 | i0089, i0092; i0109, i0115 | Two chapters begin with the number and give their title pages later (extends HQ-VF-0169) | The title names something already told | None | 7 |
+| HQ-VF-0176 | i0109, i0127 | The sentence about the bent back opens the chapter beside the boy Nekomata, and closes it beside the old one, below a large picture of Kenma | It fits both, and is followed by a warning | None | 4.6; 7 |
+| HQ-VF-0177 | i0142–i0144 | While Hinata is in the air before a quick, a memory of a page and a half is laid in (extends HQ-VF-0163) | The hit answers a word of May | Serial habit of explaining late | 4.7 |
+| HQ-VF-0178 | i0083–i0084 | Kita's question to himself is broken at the turn of the page, and what he misses stands on the next (extends HQ-VF-0164) | The hesitation is held | Serial habit | 4.4 |
+| HQ-VF-0179 | i0046–i0047, i0184–i0185 | Two pictures of many bodies across facing pages, a brawl of both teams round the ball and four men of Nekoma running up | Both are crowds round one ball | The first is a painted title picture outside the story | 4.3; 4.9 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0128 | i0041, i0048, i0123 | Readings that change the word: “one's own side” read “ourselves”, “leeway” read “time”, “court” read “there” | Such readings occur throughout the series | 6 |
+| HQ-VR-0129 | i0041, i0066 | “Speed” is written in kana, so that being fast and being early stay together | The reason is not told | 6 |
+| HQ-VR-0130 | i0025, i0041, i0048, i0058, i0180, i0183 | Boxes and lettering without a tail, assigned by position (HQ-D-0001); at i0134 one balloon between two shouting captains | Open | 8 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0089 | i0109–i0115, i0142–i0143, i0146, i0159–i0160; i0124–i0125, i0127, i0147, i0150 | Dark blue paper under memories, black frames round reprinted panels; at i0124 old and new stand side by side | Black also stands behind panels of the present, i0017–i0018, i0020 | 7 |
+| HQ-VC-0090 | i0172–i0173 | Kenma's glance is drawn on a dark ground that ends when Hinata brakes | None | 4.9; 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0173 | i0045, i0185 | The name of the same attack of several runners stands in large letters, once over Karasuno and once over Nekoma | Nobody remarks on the likeness | 4.2; 4.9 |
+| HQ-VX-0174 | i0023 (V26 i0067); i0143 (V04 i0187, reworded); i0147 (V04) | Earlier panels or words return; the older page stands in brackets | Other reprinted panels, i0124–i0125 and i0150, are not traced one by one | 4.1; 4.7; 7 |
+| HQ-VX-0175 | i0061–i0062, i0072 | Hands of both on one ball in the drawing; in the words each claims it for himself | The drawing does not settle whose hand decides | 4.3; 4.4 |
+
+No modality debt.
+
+### Moved out of the root view
+
+Text of the current view at the end of V32, replaced there under `HQ-TX-0033`, word for word, with links adapted to this folder.
+
+- One picture across facing pages: last the girl over the hurdle, V26 i0160–i0163, and Tanaka's hit, V30 i0080–i0081
+
+The sign ¦ stands for the border of a table cell.

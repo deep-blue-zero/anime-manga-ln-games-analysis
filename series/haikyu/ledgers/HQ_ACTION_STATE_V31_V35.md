@@ -220,3 +220,90 @@ Text of the current view at the end of V31, replaced there under `HQ-TX-0032`, w
 - Open questions of this match: whether a received float sets Atsumu on fire, as Kita expects (HQ-K-0234); what Suna does now that his line is occupied (HQ-CD-0160);
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 33
+
+Arguments are in the [volume reading](../readings/HQ_COL_V33_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V33 unless marked V01 to V32.
+
+### Action movements
+
+Scores are written as on the board. Second round: Inarizaki first; “I” leads for Inarizaki, “K” for Karasuno. Third round: Nekoma first; “N” leads for Nekoma, “K” for Karasuno.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0578 | i0008–i0015 | Hinata's receive (V32 i0188) keeps the rally alive; Hinata jumps early behind Kageyama, the ball goes on to Azumane, and Akagi digs the hit; Atsumu sets Ginjima while Osamu goes up in the middle; the hit glances off Tsukishima's hand and flies far back | The rally goes on | None | 4.1 |
+| HQ-A-0579 | i0016–i0024 | Tanaka digs falling and calls Kageyama, who runs after the ball and sets it high across the court; Azumane waits in the air and hits off three blockers; Akagi, Ojiro and Atsumu chase the ball toward the next court | 27–28 K | Whether Akagi touches the ball at i0021 | 4.1 |
+| HQ-A-0580 | i0027–i0029 | Hinata's serve is received; Osamu runs in as a lure, Atsumu sets Suna, whose hit falls between Azumane and Hinata | 28–28 | The receiver, probably Ojiro | 4.2 |
+| HQ-A-0581 | i0030–i0032 | Tsukishima's hit is touched by Ōmimi in the block; Atsumu keeps it up with one hand, Osamu sets, Ojiro hits over three blockers | 30–30 | The three points between 28–28 and 29–30 K are not drawn | 4.2 |
+| HQ-A-0582 | i0033–i0035 | Osamu serves, Azumane's pass is too long; Kageyama jumps as if to set and pushes the ball over the net | 30–31 K | None | 4.2 |
+| HQ-A-0583 | i0036–i0041 | Tsukishima's short serve is saved by Ojiro; Ginjima pushes an easy ball over; Akagi digs Hinata's quick, Sawamura digs Ojiro's hit; Kageyama, down on the floor, sets Tanaka, who plays the ball off the block back to his own side | The rally goes on | The second blocker at i0040 | 4.2 |
+| HQ-A-0584 | i0041–i0051 | Hinata claims the ball and passes it very high; Sawamura, Azumane, Tanaka and Hinata run up; Kageyama sets Tanaka, whom Atsumu and Ōmimi block | The rally goes on | None | 4.2; 4.3 |
+| HQ-A-0585 | i0052–i0055 | Kageyama throws himself under the blocked ball, Tsukishima reaches it with one hand, Sawamura sends it back over his head with both arms | The ball goes over the net | None | 4.3 |
+| HQ-A-0586 | i0055–i0065 | The ball is got up, and Atsumu sets Osamu, who starts from the back row, with a quick behind him; Hinata and Kageyama block it, and Ginjima and Akagi run after it in vain | 30–32 K; Karasuno win by two sets to one | Akagi, probably, gets the ball up; whose hand decides is left open by the words | 4.3 |
+| HQ-A-0587 | i0109–i0111 | A match of middle schools: Nekomata, sent in, digs Ukai Ikkei's hits one after another | Ukai's side trail, 12–15 | The end of the match | 4.6 |
+| HQ-A-0588 | i0137–i0145 | Kai receives Kageyama's serve; Nishinoya digs Lev's quick; Yamamoto digs Tanaka's hit too long; Hinata and Lev meet above the net, Sawamura saves; Hinata hits past Lev and off Kenma's arm | 0–1 K | None | 4.7 |
+| HQ-A-0589 | i0154–i0157 | Kai receives the second serve; Kenma sets Lev, who hits high past the hands of Hinata and Tanaka | 1–1 | None | 4.8 |
+| HQ-A-0590 | i0161–i0165 | Lev's serve drops in from the net, Hinata gets under it; Lev digs Sawamura's hit badly; Kuroo pushes the ball at Kageyama, who must play the first ball; Nishinoya sets with his fingers from a jump behind the line, Azumane hits off the block | 1–2 K | That Kuroo aims at the setter is the commentator's opinion | 4.8 |
+| HQ-A-0591 | i0172–i0175 | Kai receives Tanaka's serve a little short; Kenma glances to one side, Hinata starts and brakes; Kuroo hits off Sawamura's hand | 2–2 | None | 4.9 |
+| HQ-A-0592 | i0177–i0181 | Kenma digs Azumane, Yaku digs Hinata, Yamamoto keeps up Azumane's next hit; Kenma saves, and the ball goes over; Azumane scores | 2–3 K | Fukunaga, probably, sends the ball over | 4.9 |
+| HQ-A-0593 | i0182–i0185 | Tsukishima comes in for Nishinoya; Fukunaga receives Hinata's serve; Kuroo, Yamamoto, Kai and Fukunaga run up at once | Open, the ball above Kenma | To whom he sets | 4.9 |
+
+The calls for a ball and the balls without a call are in the table of section 8 of the reading (HQ-C-0048).
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0173 | i0007–i0065 | Third set, 6 January, from 27–27 to 30–32 K; three points between 28–28 and 29–30 are not drawn, and that Karasuno, Inarizaki and Karasuno made them follows from the order of the servers | High; the order of the three is an inference |
+| HQ-T-0174 | i0069–i0107 | From the end of the match to the evening of the same day, the second of the tournament | High |
+| HQ-T-0175 | i0109–i0115 | Youth of the two old coaches: second year of middle school, last tournament of middle school, second year of high school; then their years as coaches, and five years after them Takeda's call | High for the order; without dates |
+| HQ-T-0176 | i0116–i0185 | Third day: before the match, and the first set of the third round from 0–0 to 2–3 K; no point is left out | High |
+| HQ-T-0177 | i0142–i0143; i0146–i0147; i0159–i0160 | Three memories laid into the match: the talk of May (V04 i0187), reworded; a talk at the summer camp; Nekoma before a screen in their lodging | High that they are earlier; the last, by its place, the evening before |
+| HQ-T-0178 | i0187–i0190 | Two extra chapters on Inarizaki without a date | Open |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0243 | Why only Hinata and Kageyama were not shaken by the last quick, as Tsukishima judges | Tsukishima | The two of them, so far as shown | i0066–i0067 |
+| HQ-K-0244 | Hinata finds Tsukishima really good at blocking | Hinata | Tsukishima | i0008–i0009 |
+| HQ-K-0245 | Tsukishima thinks that he has seen “that moment” in Hinata | Tsukishima | Hinata; Bokuto, from whom the phrase comes | i0087 |
+| HQ-K-0246 | Atsumu will set for Hinata some day | Hinata, Kageyama, Osamu | Karasuno's others, so far as shown | i0075–i0076 |
+| HQ-K-0247 | Kita would have liked to say for longer how good his comrades are | The twins; Suna and Ojiro are near | Karasuno | i0083–i0085 |
+| HQ-K-0248 | They have come to a match in order to find out who is better, Kenma says | Nekoma | Hinata, who supposes that defeat would mean nothing to him | i0103–i0105 |
+| HQ-K-0249 | The mere existence of Hinata's earliest attack is becoming a decoy | Kuroo, Kenma, those of Nekoma before the screen | That Karasuno know of this judgement is not shown | i0159–i0160 |
+| HQ-K-0250 | Kenma mixes in feints with the eyes | Kageyama; Hinata, who was warned | None named | i0173–i0174 |
+
+Changed rows: HQ-K-0152, why Kenma wants this match: Hinata was told at the summer camp, and calls it across the net (i0146–i0147). HQ-K-0199: the grandfather watches the match from a hospital bed (i0122–i0124), and Ukai's wish that he enjoy it stays a thought (i0125). HQ-K-0238: that Tsukishima counted on him Hinata does not learn, but he sees what the block was worth (i0008–i0009). HQ-K-0154 to 0160 and 0225: no change.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0174 | Karasuno, at match point | Slowly: the will to finish it quickens the rhythm and tightens round one's own neck | Ukai's shout; boxes, by position his | i0038–i0041 |
+| HQ-G-0175 | Match | The libero may not set with his fingers in front of the line for an attack, unless he has jumped from behind it (extends HQ-G-0028) | The commentator, with two drawings | i0170 |
+| HQ-G-0176 | Inarizaki | One apologizes when one truly thinks that one was in the wrong; what has not been practised is disliked in a match | Kita, the second for himself | i0081–i0082 |
+| HQ-G-0177 | Inarizaki | The result is the coach's to answer for; the attempt is not taken back | Kurosu, to reporters | i0079–i0080 |
+| HQ-G-0178 | Nekoma | Probe an opponent, get used to him, see through him, as always (extends HQ-G-0107) | Boxes over the players' faces | i0180 |
+| HQ-G-0179 | Nekoma | To be known for defence does not mean to be passive | Boxes, by position Kuroo's | i0183 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0169 | Why do Hinata and Kageyama stop the last quick? | They know a little better than others that speed is not invincible, Tsukishima, i0066–i0067; the twins got too carried away, Osamu, i0067; it had not been practised, and Karasuno were on just as much of a high, Kita, i0082; the opponents, Ojiro, i0082 | Joint; no page shows that either of the two foresaw the ball |
+| HQ-CD-0170 | What does Hinata's high pass bring about? | A run-up for four, i0045; time for the opponents as well, i0048; the block that stops Tanaka, i0051 | It restores the attack and does not win the point |
+| HQ-CD-0171 | How does Hinata come to pass so high? | The camp, by the pictures of Hyakuzawa and Koganegawa and by Sawamura's question, i0043–i0044; Ukai's shout, which nobody is seen to answer, i0038; that he needs a run-up himself, i0045 | Contributory; his own reason is not printed |
+| HQ-CD-0172 | Why is Hinata late at 1–2? | Kenma's glance, i0172–i0174; Kageyama's warning, which makes him brake, i0173; that Kenma otherwise moves so little, Akaashi, i0175–i0176 | Joint, as Kenma and Akaashi explain it |
+
+HQ-CD-0128 and HQ-CD-0135 are closed as answered: a delayed hit with a clean contact scores, and Aone and Futakuchi say what it is (i0019–i0023); that Azumane had meant it in V26 is Futakuchi's memory, and Azumane himself says nothing. HQ-CD-0168 stays open: Hinata thinks of how good Tsukishima's block is, not of a way left open (i0008–i0009). HQ-CD-0154: Tanaka's cross is not used for a point here. HQ-CD-0145, 0148, 0161, 0162 and 0164 remain as they are; the match that asked them is over.
+
+### Moved out of the root view
+
+Text of the current view at the end of V32, replaced there under `HQ-TX-0033`, word for word, with links adapted to this folder.
+
+- Situation: On 6 January, in the second round, Karasuno, in orange, have won the first set against Inarizaki of Hyōgo 27–25 (V30 i0083), have lost the second 16–25 (V31 i0116) and stand at 27–27 in the third, with the ball in the air (V32 i0189). Nekoma have beaten Sarukawa Kōgyō 25–23, 32–30 (V30 i0126, i0172); if Karasuno win, the two meet in the third round (V28 i0092–i0093).
+- Attack: Azumane's delayed hit scores by a failed contact (V29 i0160–i0162; HQ-CD-0135)
+- Open, this match: *This match*: who wins the third set; what becomes of the ball that Hinata has brought up (HQ-A-0577); whether the reaching over the net was provoked (HQ-CD-0164); whether Tsukishima leaves a way open (HQ-CD-0168); whether Nishinoya repeats the pass with raised hands without a shout (HQ-CD-0162); whether Ojiro's irritation counts (HQ-CD-0161); Kurosu's patience (HQ-G-0153); whether beat or drums act on any server (HQ-CD-0145); why Atsumu set the first touch (HQ-CD-0148); what Kageyama does with the measure of the higher jump (HQ-K-0201); whether Tsukishima's exhaustion returns (HQ-CD-0142); Azumane's delay with a clean contact (HQ-CD-0128, HQ-CD-0135).
+
+The sign ¦ stands for the border of a table cell.
