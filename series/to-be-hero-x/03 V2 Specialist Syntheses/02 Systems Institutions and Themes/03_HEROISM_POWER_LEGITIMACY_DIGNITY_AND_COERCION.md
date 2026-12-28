@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 3
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, institution, relationship, public-narrative, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-02; targeted and episode-specific motion evidence where coercion or causation depends on sequence, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, institution, relationship, public-narrative, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-02; targeted and episode-specific motion evidence where coercion or causation depends on sequence, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-P01
@@ -163,6 +163,7 @@ supporting_evidence_artifacts:
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
@@ -172,12 +173,14 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 ---
 # Heroism, Power, Legitimacy, Dignity, and Coercion
 
 ## 0. Authority, scope, and reading rule
+
+**Revision AV-2026-12-28H.** [S4, S17, S19, S25–29 and S32–39](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) qualify the argument about responsibility in §§27–31. The differences between the two attacks matter even under the strongest reading for the defence.
 
 This is the third Phase-4 system and thematic synthesis in the *To Be Hero X* V2 corpus. Document 01 stabilized the season's narrative architecture as a sequence of provisional classifications. Document 02 established a layered social-material ontology in which Trust, Fear, identity, technology, institutions, and material substrate can produce real bodily and political effects. This document asks the next question:
 
@@ -354,7 +357,7 @@ Any major intervention in the season can be evaluated along five independent axe
 | Institutional legitimacy | Did the actor possess standing, procedure, review, and bounded jurisdiction? | law, office, contestability, evidence |
 | Dignity impact | Did the affected person retain voice, provenance, privacy, revision, and exit? | treatment of bearer as subject or object |
 
-Liang's killing of Fear-Smile scores differently on each axis. It is causally effective and protectively significant. It is morally compromised because Liang helped produce the danger and converted harm into punitive authorization. Its institutional transformation into rank three is procedurally opaque. Smile's dignity is compressed when the catastrophe becomes a usable ranking story.
+Liang's killing of Fear-Smile scores differently on each axis. It is causally effective and protectively significant. It is morally compromised because Liang solicited the attack on himself by threatening Smile through his daughter and claimed the right to dispose of people he despised. Its institutional transformation into rank three is procedurally opaque. Smile's dignity is compressed when the catastrophe becomes a usable ranking story.
 
 The anti-X coalition also divides across axes. Its diagnosis addresses a real catastrophic capacity. Its protective purpose is intelligible. Its preventive death sentence lacks public evidence, standing, proportional procedure, and contestability. The attack violates X's civilian boundary and treats autonomy itself as proof of future tyranny.
 
@@ -427,7 +430,7 @@ An action is comparatively legitimate when the affected person can:
 
 Answerability does not require symmetry of power. A child, patient, detainee, employee, dangerous bearer, or person in crisis may lack equal capacity. It requires that asymmetry not become self-validating.
 
-The orphanage director's project fails this test because Qīng's utility answers for her. Shang De fails because Nice's aspiration and grief become inputs to a project whose true design he cannot contest. Yan Mo fails because engineered games convert apparently voluntary choices into hidden cultivation. The Commission fails in E24 because its classification of X as catastrophic risk preempts any forum in which X could answer.
+The orphanage director's project fails this test because Qīng's utility answers for her. Shang De fails because the employer takes a hero’s aspiration as permission to direct him towards a private revenge. Yan Mo fails because engineered games convert apparently voluntary choices into hidden cultivation. The Commission fails in E24 because its classification of X as catastrophic risk preempts any forum in which X could answer.
 
 By contrast, Xia Qing can ask whether E-Soul is what Yang wants. Little Johnny can tell Big Johnny to stop while continuing to recognize him as family. Qīng can help Queen hear another internal voice without dictating the answer. These relations remain imperfect, but they preserve a speaking position for the other person.
 
@@ -865,7 +868,7 @@ The smile is simultaneously:
 
 Hero culture does not need to fabricate his generosity in order to exploit it. It needs only to make the generosity continuously available and increasingly inseparable from the bearer.
 
-This is a crucial form of soft coercion. The institution may never say, “You are forbidden to feel differently.” It can instead organize rank, audience expectation, performance, income, identity, and power so that unsmiling becomes materially and socially catastrophic.
+This is a crucial form of soft coercion. The institution may never say, “You are forbidden to feel differently.” It can instead organize rank, audience expectation, performance, income, identity, and power so that even a moment's unhappiness carries a cost. Smile can still stop a blow before he recovers the expression (E21 W1346–1375, S19).
 
 Smile's dignity requires a right to withhold the gift without ceasing to count as the person who once gave it.
 
@@ -877,11 +880,11 @@ Original Nice's intervention against Liang is motivated, with high confidence, b
 
 The action remains ethically compromised.
 
-Nice uses an engineered Fear instrument without Liang's consent. He lacks full knowledge of Liang's damage-return mechanism. His attempt to protect Smile supplies the Fear that Liang redirects into Smile.
+Nice injects Liang without his consent, while both of Liang's hands are occupied. His surprise and horror at what happens next are good grounds to infer a miscalculation. How much he knew of the risk is harder to recover. Even a man who knew he might be hit by the return could be caught unprepared by the sight of Smile covered in Fear (E22 W510–563 and W630–661, S27–29).
 
 The case resists intention-centered moral judgment.
 
-Nice did not intend Smile's corruption. His intervention still belongs to the causal chain. Genuine attachment explains why he acted; it does not make the method informed, proportionate, or harmless.
+There is little reason to think Nice intended Smile's corruption. His intervention still belongs to the causal chain. Genuine attachment explains why he acted; it does not make the method informed, proportionate, or harmless.
 
 This becomes a general principle for heroic intervention:
 
@@ -910,20 +913,22 @@ The mature distinction is:
 
 Liang's arc is therefore a study of how victimization can be politically cultivated without erasing adult agency. Yan Mo exploits the wound. Liang remains responsible for the theory and acts he embraces.
 
+Allow Liang the possibility that the spray goes where it must. That still leaves him showing the photograph, relishing what happens to Smile and addressing him in the language of the woman who judged him through the ice. The next blow goes straight to Smile's face. That matters to the accusation of punishment even if this is a moment in which Liang also has to fight for his life (E21 W1159–1211, E22 W658–661 and W914–974, S17, S29, S34–37).
+
 ---
 
 ## 30. Punitive heroism: manufacturing the reason to retaliate
 
 Liang's conduct repeatedly creates or solicits the injury that will later authorize counterviolence.
 
-The sequence is:
+The recurring pattern can be divided into elements whose order varies. Liang has already called Smile trash during their first fight (S19).
 
-`provoke or solicit damage`
-→ `convert damage into moral account`
-→ `return more than received`
-→ `classify the target as trash`
-→ `frame retaliation as repayment`
-→ `receive public recognition for defeating the visible threat`.
+- provoke or solicit damage,
+- treat the injury as a debt,
+- claim the right to return it double,
+- dismiss the target as trash,
+- make retaliation look like repayment,
+- receive public recognition for defeating a visible threat.
 
 This is punitive heroism: protection and punishment become fused so that the actor's injury supplies both power and public authorization.
 
@@ -935,18 +940,11 @@ The structure matters beyond Liang. Institutions can also cultivate crises that 
 
 ## 31. The crowd: locally intelligible judgment under cropped causality
 
-The crowd that recognizes Liang is not irrational.
+At the rail someone calls Liang a hero before anyone there has seen him win. A correction comes within seconds. What looks like a fight is a one-sided beating. The correction leaves the title standing. The same vantage makes it quite reasonable to ask why Nice is leaving the hero unaided (E22 W765–810, S32).
 
-It sees a corrupted Smile, destructive attacks, Liang repeatedly standing, and Liang ultimately stopping the dangerous body. Under the available evidence, the protective story is plausible.
+The viewer has reason to fear what another intervention might cost. When Nice moves again he hits the hero, Liang. For someone who knows the history, the blow can look like revenge, perhaps even an attempt to get in first. A voice joins the earlier inaction and the present attack into an indictment on two counts (W1006–1053, S38–39).
 
-What the crowd does not see includes:
-
-- Yan Mo's cultivation project;
-- Liang's attack through Smile's family wound;
-- Nice's hidden Fear injection;
-- the exact damage-return rule;
-- the redistribution of Fear;
-- the full distinction among Smile, Fear-Smile, and the private person.
+The positions differ even within the audience. A person giving an eyewitness report of the blow, a phone user asking whether it happened and the people who have just cried out for Liang to get up need share very little knowledge. None of those reactions requires a view of Yan Mo's plans, access to the earlier conversation about Smile's daughter or an understanding of the weapon.
 
 Public judgment is therefore **locally intelligible and causally incomplete**.
 
@@ -1409,7 +1407,7 @@ Season 1 does not resolve:
 9. Wang Yi's confession, accountability for A-Sheng, and reciprocal reconciliation with Nuonuo;
 10. Big Johnny's legal personhood, consent rights, custody status, and long-term risk protocol;
 11. Smile's surviving family and the complete institutional adjudication of his death;
-12. Liang's childhood institution, adult legal accountability, and complete damage-return limits;
+12. the circumstances of Liang's childhood ordeal, adult legal accountability, and complete damage-return limits;
 13. A-Hu's legal, labor, medical, species, representation, and exit status;
 14. the exact evidentiary and procedural basis of the Commission's anti-X action;
 15. a legitimate reciprocal constitutional mechanism capable of constraining X;

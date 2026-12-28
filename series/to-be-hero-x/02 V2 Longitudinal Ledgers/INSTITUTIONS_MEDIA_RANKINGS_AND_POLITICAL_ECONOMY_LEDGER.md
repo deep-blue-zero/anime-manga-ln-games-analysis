@@ -4,8 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 ---
 
 # Institutions, Media, Rankings, and Political Economy Ledger
@@ -970,6 +970,14 @@ For current use of the E19 and E20 entries see [R4–9, R12, R14–20 and R24–
 - **Commission.** The room asks for suppression research on Trust Value in addition to the work on Fear Value. An average, no fixed figure, an additional purpose. The request supplies no order for a massacre.
 - **Corporate rivals.** Micky makes the failure of Ghostblade's mission the premise of a possible double gain. The other companies' power over media could help put responsibility on MG. Shang De disputes the ease of that last step. Keep **monetization** as a hypothesis, the plan as talk and the killing of researchers as an event. Neither the masked faces nor the view of the chambers supplies a complete command chain.
 - **Aftermath.** The magazine and toy can circulate a giant as a threat to be fought or a desirable possession. The E-Soul display carries nine and a downward marker. The spoken title defence is X's on year-end standing. Keep the later E24 report of a tenth-ranked E-Soul separate. At E20 W1475–1480 Yan Mo's visitor is Liang Long. Withdraw this ending as evidence of collaboration with Spotlight. The grievance about a place in the ten belongs to the continuation in E21.
+
+### AV-2026-12-28H · Three accounts of the threat to X
+
+Use [S4–13, S21–24, S27–29, S32–41 and S48–51](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) for the E21 doctrine and IN-E22-01–05.
+
+- **Three speakers.** Shang De tells Nice of an order to kill. Japanese 158 gives encirclement. The Commission member whose speech follows describes the risk of godhood and insists X must be kept from the summit a fourth time. Smile tells X he has heard the Commission wants to unseat him at the match. Claim of a means, demand for a result and hearsay about competition all have different recipients. The wording of the first in Mandarin is secure. The procedure and the speaker's interests require separate treatment (S11–13).
+- **Two projects.** In Liang's account the rise of Ghostblade has cost him an opening. In Yan's, frenzy may consume two newcomers, an attack on Firm Man could alert the Commission and a challenge to Smile might have an impact like the ruins. The teacher who treats the Downfall as a lesson in the value of endurance can offer a box and a chance. Shang De can offer another aspirant a weapon. He requires Nice to inject the winner and then eliminate him. Nice moves earlier (S4–7, S10, S21–24, S27).
+- **Several audiences.** A man at the rail knows Liang by name as a hero before the victory. No measured increase in Trust follows from the cheers. Nice is still being defended while others demand his punishment. One voice calls X a god. The range of responses strengthens the institutional argument for risk while limiting any estimate of its size. The monitors give Yan a wide view, the edit gives the audience a close one. Leave his precise discovery open here (S32, S35, S39–41, S48, S51).
 
 ### Current source qualifications — E18 research display and E24 public ranking account
 

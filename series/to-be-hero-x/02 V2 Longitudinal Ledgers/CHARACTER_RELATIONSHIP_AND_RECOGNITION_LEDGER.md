@@ -4,8 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 ---
 
 # Character, Relationship, and Recognition Ledger
@@ -1134,6 +1134,15 @@ Current E19–20 corrections to the family entries. See [R2–9 and R17–25](..
 - Qīng names her worry about Queen's double disappointment. Queen invites her along. At the jaws Queen first identifies herself, then addresses Big Johnny. Qīng finds his father and shelters two injured men. Little Johnny credits a prior gift as well as the person he calls Lao Mo, Ghostblade. This is a demanding friendship to describe as simply lucky (R2 and R22–23).
 - For the earlier account of Yan Mo's filial history use R19. Kinship and the production of Zero are claims made by Micky in an argument with Shang De. Preserve the evidence of childhood witness separately.
 
+### AV-2026-12-28H · What to give a child
+
+Current reading of the Nice, Smile, Liang and X entries, including the E24 memorial interpretation. See [S4–23, S25–29, S32–39 and S49–51](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md).
+
+- Yan Mo offers cultivation into a god. Liang asks what power he would have as Zero. Fame is the actual promise. Where a woman judged the boy's failure to endure, Yan makes endurance a reason for choosing him. The English dub captions identify his mother. In Mandarin the woman who speaks can be identified by conduct, with the relationship open (S4, S22, S34–36).
+- What Nice tells his friend, very likely Wreck, is that Smile has been his idol since childhood. The possessive “my hero” follows Japanese. Smile tells the boy what keeps **Smile** going. The child beams. Nice acts before there is a winner, very likely to spare his teacher. The discharge reaches both. Liang later kills Smile. Even the first blow Nice lands after the killing can be both an answer to a loss and an attempt to get in first (S8–10, S24–29, S36–38).
+- Smile has the gift of making somebody else's child happy. His wife's reproach as he recounts it gives the viewer a reason to look again. Two photographs, almost certainly of the same girl. The second is a counterexample to an absolute reading of that reproach, particularly in Mandarin. English DB SDH 367 restricts it to a solo shot (S15–17).
+- X may have slept through part of this history. He holds a closed disc, very likely retrieved from Smile. Its design favours the one Liang used, probably given to the daughter. Keep friendship, memorial value and bereavement distinct from a handover, ownership or access to the photograph inside. Nothing shown establishes whether either relative received news or who has the object at season's end (S15–18, S49–51).
+
 ## P2-RR-01 — recognition is not the same as accurate identification
 
 A person may know someone's legal name and still fail to recognize them as a person.
@@ -1213,7 +1222,7 @@ Qing's wish to be able to make mistakes is the clearest statement.
 
 The relation preserves who acted, cared, suffered, or taught.
 
-Smile's pendant preserves private family provenance after public Smile is destroyed.
+The pair of lockets carries the history of a family past the loss of Smile (S15–17, S50).
 
 ### 5. Consent and boundary
 
@@ -1241,7 +1250,7 @@ That relation matters. It does not automatically overcome institutions, Fear, pu
 
 ### Nice and Smile
 
-Smile is Original Nice's sustaining `信仰`. Nice's attachment is strong enough to alter his execution of Shang De's order. Yet Nice still uses Shang De's Fear weapon; Smile dies; grief drives retaliation; Nice returns to institutional dependence and later collapses.
+Nice's conduct strongly supports the reading that Smile sustains his faith. Nice breaks the instruction on timing, uses the weapon supplied by Shang De, loses Smile and strikes Liang. Grief is a powerful explanation of that last blow. The lesson about what sustains the speaker is in Smile's voice (S25–29, S38).
 
 Private recognition remains causally real but insufficient.
 
@@ -1255,7 +1264,7 @@ Paternal love motivates observation and protection. Without reciprocal communica
 
 ### X and Smile
 
-Their friendship humanizes X and makes the pendant recovery legible as memorial action. It does not prevent Smile's death or settle X's future political danger.
+Their friendship humanizes X and makes holding the locket legible as an act of remembrance. It does not prevent Smile's death or settle X's future political danger.
 
 The stabilized principle is:
 
@@ -1428,7 +1437,7 @@ Grief is one of the series' strongest relationship transitions.
 ### Constructive/preserving possibilities
 
 - A-Sheng credits his wife and teaches Xiao Qiang that grief should not be denied.
-- X recovers Smile's pendant, preserving private provenance.
+- X holds a locket linking his friend to a private family history.
 - Nice's grief confirms Smile's real place in his inner life.
 - Qing's art/song preserve Luo without making Luo only a wound.
 
@@ -1543,10 +1552,10 @@ This is one of the strongest counter-models to both hero worship and institution
 | Xiao Qiang ↔ Da Qiang | chosen fatherhood | kinship precedes public legitimacy | Da Qiang's own verbal self-understanding remains inaccessible |
 | Little Johnny ↔ Big Johnny | chosen family/fatherhood under monster classification | time, care, and mutual attachment resist public othering | long-term public/legal recognition unresolved |
 | Nice ↔ Smile | childhood faith → selective disobedience → catastrophic loss | Smile remains private moral anchor; Nice's grief proves relation | recognition cannot prevent institutional capture or retaliatory collapse |
-| Nice ↔ Shang De | aspiration captured as revenge labor | Shang De understands Nice's wounds/desires | relation is conditional, projective, and destructive |
-| Liang ↔ unnamed evaluators | coercive endurance and trash classification | developmental origin of pain-worth logic becomes legible | identities and institutional setting remain open |
+| Nice ↔ Shang De | aspiration captured as revenge labor | Shang De knows what standing means to Nice | relation is conditional, projective, and destructive |
+| Liang ↔ woman over the ice | coercive endurance and trash classification | developmental origin of pain-worth logic becomes legible | DB SDH names his mother, Mandarin relationship and setting open |
 | Liang ↔ Yan Mo | cultivation toward godhood | Yan Mo recognizes Liang as useful pain-bearer | relation serves project, not Liang's open-ended flourishing |
-| X ↔ Smile | private friendship and memorial relation | X is recognized outside public X; pendant recovery preserves provenance | final pendant disposition/family connection unresolved |
+| X ↔ Smile | private friendship and memorial relation | X is recognized outside public X; a locket carries family history | final pendant disposition/family connection unresolved |
 | X ↔ Commission | catastrophic-risk confrontation | both sides identify a real power/governance problem | no legitimate constitutional accommodation is found |
 | X ↔ ordinary coworkers | anonymous reciprocal labor relation | X exists outside hero role in common social life | intimacy is limited; protection of this sphere remains precarious |
 | X ↔ A-Hu | adversarial trust / forbidden confidant | dissent and discretion coexist | future allegiance and disclosure consequences open |
@@ -1655,11 +1664,11 @@ The completed source does not resolve:
 9. Nuonuo's final medical and relational state after the ruins;
 10. Luo Li's grief and long-term relation to Nuonuo after Luo Tong's death;
 11. long-term public/legal recognition of Little Johnny and Big Johnny's chosen family;
-12. X's intended use of Smile's pendant and contact with Smile's surviving family;
+12. the fate of the two lockets, the family and any contact with X,
 13. A-Hu's future allegiance to X, the Commission, or the local community;
 14. whether X's civilian coworkers ever learn his identity;
 15. whether X and the Commission can develop a legitimate reciprocal constraint;
-16. identities of Liang's childhood evaluators and exact relation to Yan Mo's later cultivation;
+16. who stood over Liang on the ice in the Mandarin account and how much Yan Mo knows,
 17. whether Yan Mo's relation to Zero includes literal survival/resurrection or only structural/ideological continuity;
 18. which E24 coda figures/relations belong to future literal continuity;
 19. the surviving relationship network around Original Nice after his suicide;
