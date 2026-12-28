@@ -10,9 +10,9 @@ Recorded assessments of subjects in the `kamakura-sho` namespace of the [Charact
 
 - Registry file: [`characters/reconstruction_capabilities/kamakura-sho/asumi-ogasawara@original-novel.jsonl`](../reconstruction_capabilities/kamakura-sho/asumi-ogasawara@original-novel.jsonl)
 
-<a id="kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261228-01"></a>
+<a id="kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261228-02"></a>
 
-#### Assessment `kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261228-01`
+#### Assessment `kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261228-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `kamakura-sho:asumi-ogasawara`
@@ -23,7 +23,7 @@ Recorded assessments of subjects in the `kamakura-sho` namespace of the [Charact
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `2c8f4cdc51e1489f55d246be32b128fee90d705bffd2d23d044ed82f73e423ee`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards, romantic and relationship readiness by source-supported behavior\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
 - Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
-- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` CONDITIONAL; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation; choose the action first, then the register.
   - `DIALOGUE` condition: Bind wording to the volume, recipient and mood. To Motoya: キミ is frequent in V01-V03, occurs once in V04 and twice in V07, and is absent in V05-V06; あんた is for anger in V05-V06, apart from one V01 line that asserts seniority. To Sayaka: あなた when sober in V05-V06, あんた when drunk in the V06 epilogue and from their first exchange in V07. The sugary register is sampled only in V01-V03, and わたくし in V01-V04. These are observed distributions, not prohibitions.
   - `DIALOGUE` condition: Recipients limited to the sampled classes: Motoya, witnesses, high-status interviewees, lying suspects, superiors, juniors, the drunk celebration setting.
@@ -40,6 +40,12 @@ Recorded assessments of subjects in the `kamakura-sho` namespace of the [Charact
   - `MUNDANE_SOCIAL` condition: Retain located life and home facts as background: the Zaimokuza apartment, sleeping at home during investigations, reported furnishings, regular venues and Motoya's hedged arrival estimate. Do not turn that estimate into a fixed schedule or the imagined wine-and-music evening into a habit; do not invent further domestic activities, outside-work friendships or family scenes.
   - `ETHICAL_DELIBERATION` condition: Only her located positions: lawful means, deception of suspects accepted, no perjury, no publication, no gifts, honest warnings about testimony.
   - `ETHICAL_DELIBERATION` condition: Treat promised discretion as a weak limit, and give its use and its keeping as alternatives. Do not write a scene in which she weighs the choice aloud; none is shown.
+  - `ROMANCE_RELATIONSHIP` condition: Observable conduct only, in situations the evidence samples. Never state that she is in love, that she is not, or that Motoya returns a feeling.
+  - `ROMANCE_RELATIONSHIP` condition: With Motoya, sober: expect teasing about his having no girlfriend, a joke at being a couple that she takes back at once \(V01 C01 p0776; V01 C02 p0508-p0512; V04 C01 p0726\), and mockery when he admires a woman. Moderate confidence.
+  - `ROMANCE_RELATIONSHIP` condition: When Sayaka or Emiri draws his attention, V05 until the V07 truce: expect a turned face, barbed remarks or questions about where he was, sharper toward Sayaka \(V05 C02 p0711-p0899; V06 C03 p0315-p0338; V07 C02 p0077-p0080\). Moderate confidence for the conduct. Its motive stays open among the monograph's four readings.
+  - `ROMANCE_RELATIONSHIP` condition: Drunk at a case-end celebration: complaints about men and about being taken for strong, the word date accepted as a taunt, or a claim to special standing with him \(V03 EPI p0053-p0078; V06 EPI p0011-p0019\). Moderate to low confidence, and never carried into sober conduct.
+  - `ROMANCE_RELATIONSHIP` condition: Before a handsome man in V01-V03: a sugary or tongue-tied manner, denied afterward, while she goes on investigating him \(V01 C01 p0892-p0899; V02 C02 p0751-p0757; V03 C02 p0724\). Moderate to low confidence; the trait is Motoya's view and is not to be used after V03.
+  - `ROMANCE_RELATIONSHIP` condition: Abstain on her response to an advance or confession, on courtship, a partnership or intimacy, on a new woman around Motoya, and on anything after the truce. Her one past relationship is a drunk report and gives no pattern of conduct.
   - `PROFESSIONAL_CONTEXT` condition: Police investigative work in the Kamakura frame, with Motoya, at a stated period.
   - `PROFESSIONAL_CONTEXT` condition: Supported: interviews \(soft opening, apologetic alibi formula, graded escalation, softening when the person yields\), bluffs within her limits, framing gaps for superiors, staged disclosures, debriefs with Motoya.
   - `PROFESSIONAL_CONTEXT` condition: Not supported: interviews in a foreign language \(she says she is hopeless at English \[V07 C03 p0517\]\), her conduct while a superior watches an interview, what follows a superior's flat refusal, and career or rank outcomes.
@@ -195,7 +201,7 @@ Recorded assessments of subjects in the `kamakura-sho` namespace of the [Charact
   - [`kamakura-sho:asumi-ogasawara@original-novel#ksoa-g1-character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a/series/kamakura-sho/studies/KSOA_ASUMI_OGASAWARA.md)
   - [`kamakura-sho:asumi-ogasawara@original-novel#ksoa-g1-partnership-study`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a/series/kamakura-sho/studies/KSOA_PARTNERSHIP.md)
 - Supersedes: `kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-01`
-- Superseded by: `kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261228-01`
+- Superseded by: `kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261228-02`
 - Stale reason: reconstruction\_status.py work-queue and currentness at main c01325aa6351d9d06ffa52df81a01188ed13aeef report EFFECTIVELY\_STALE with reason EVIDENCE\_BYTES\_CHANGED. PR \#1168 \(series/kamakura-sho\) changed one front-matter line, do\_not\_use\_as\_literary\_evidence from true to false, in both cited evidence items, ksoa-g1-character-monograph \(series/kamakura-sho/studies/KSOA\_ASUMI\_OGASAWARA.md\) and ksoa-g1-partnership-study \(series/kamakura-sho/studies/KSOA\_PARTNERSHIP.md\); no other line differs from basis\_commit. The claims are unchanged and remain historical at basis\_commit; the subject returns for reassessment.
 
 ### Subject `kamakura-sho:motoya-kitsukawa@original-novel`
