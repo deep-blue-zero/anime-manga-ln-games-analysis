@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_CLAIM_REVISION_LEDGER
 artifact_type: claim_revision_ledger
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Claim, open-question and forecast history schemas and controls; no literary conclusion"
 source_boundary: "Japanese volumes 01-09 metadata verified; no narrative admission or inspection"
@@ -26,6 +26,8 @@ do_not_use_as_current_authority: false
 | Claims from `series/dear-brother/` | NOT_ADMISSIBLE; related project only |
 
 ## Schemas
+
+**Record IDs:** claims `ROV-Cnnnn`; revisions `ROV-RV-nnnn`; questions `ROV-Q-nnnn`; predictions `ROV-FC-nnnn`. IDs are never reused.
 
 Claim: `claim_id | proposition | domain | witness/packaging_group | unit/chapter/horizon | evidence_label/confidence | warrant_summary | supporting_locators/record_ids | counterevidence | strongest_alternative | falsifier | full_reading_anchor | status | latest_revision`. Use ROV-C0001 onward; domains CHARACTER, KNOWLEDGE, POSITION, VITAL_STATUS, PRESENTATION, RELATIONSHIP, ADDRESS, REGISTER, FORM, CHRONOLOGY, HISTORICAL_NARRATION, ACCOUNT, DEPICTED_HISTORY, ACTION, FRAMING, DISCLOSURE, INSTITUTION, CONTEXT, ETHICS, EDITION. Status SUPPORTED/CONTESTABLE/PROVISIONAL/OPEN/CONTRADICTED.
 
