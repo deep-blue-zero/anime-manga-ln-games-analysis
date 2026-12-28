@@ -15,7 +15,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`86-eighty-six`](characters/index/86-eighty-six.md) | 16 |
 | [`a-certain`](characters/index/a-certain.md) | 79 |
 | [`a-sisters-all-you-need`](characters/index/a-sisters-all-you-need.md) | 3 |
-| [`agents-of-the-four-seasons`](characters/index/agents-of-the-four-seasons.md) | 26 |
+| [`agents-of-the-four-seasons`](characters/index/agents-of-the-four-seasons.md) | 31 |
 | [`ascendance-of-a-bookworm`](characters/index/ascendance-of-a-bookworm.md) | 9 |
 | [`attack-on-titan`](characters/index/attack-on-titan.md) | 9 |
 | [`azur-lane`](characters/index/azur-lane.md) | 5 |
@@ -226,6 +226,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Chisaki / Overhaul](characters/index/my-hero-academia.md#chisaki) | My Hero Academia manga | `my-hero-academia:chisaki@manga` | — |
 | [Chizuru](characters/index/tokyo-7th-sisters.md#chizuru-model) | Tokyo 7th Sisters game | `tokyo-7th-sisters:chizuru-model@game` | — |
 | [Chizuru Ichinose](characters/index/rent-a-girlfriend.md#chizuru-ichinose) | Main manga continuity | `rent-a-girlfriend:chizuru-ichinose@manga` | Chizuru Mizuhara; 水原千鶴 |
+| [Chloe](characters/index/agents-of-the-four-seasons.md#chloe) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:chloe@japanese-light-novels` | Chloe; クロエ |
 | [Choco](characters/index/maebashi-witches.md#choco) | Maebashi Witches anime | `maebashi-witches:choco@anime` | 三俣チョコ; 知代子; Choko; Chiyoko; Mitsumata Choko |
 | [Choko's grandmother](characters/index/maebashi-witches.md#choco-grandmother) | Maebashi Witches anime | `maebashi-witches:choco-grandmother@anime` | チョコの祖母 |
 | [Choko's mother](characters/index/maebashi-witches.md#choco-mother) | Maebashi Witches anime | `maebashi-witches:choco-mother@anime` | チョコの母 |
@@ -300,6 +301,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Ernst Zimmerman](characters/index/86-eighty-six.md#ernst-zimmerman) | 86 - Eighty-Six original light novels | `86-eighty-six:ernst-zimmerman@original-light-novels` | エルンスト・ツィマーマン |
 | [Erwin Marcel](characters/index/86-eighty-six.md#erwin-marcel) | 86 - Eighty-Six original light novels | `86-eighty-six:erwin-marcel@original-light-novels` | Marcel; エルウィン・マルセル |
 | [Erwin Smith](characters/index/attack-on-titan.md#erwin-smith) | Attack on Titan manga | `attack-on-titan:erwin-smith@manga` | — |
+| [Evan Bell](characters/index/agents-of-the-four-seasons.md#evan-bell) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:evan-bell@japanese-light-novels` | Evan Bell; エヴァン・ベル |
 | [Eve](characters/index/birdie-wing.md#eve) | Birdie Wing television anime | `birdie-wing:eve@television-anime` | Evangeline F. Kimishima; Eve Aleon; Evangeline Barton; イヴァンジェリン・バートン; イヴ |
 | [Evileye](characters/index/overlord.md#evileye) | Japanese light novels | `overlord:evileye@japanese-light-novels` | イビルアイ |
 | [Falling Devil](characters/index/chainsaw-man.md#falling-devil) | Japanese main manga | `chainsaw-man:falling-devil@japanese-manga` | 落下の悪魔 |
@@ -500,7 +502,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Jougasaki Mika](characters/index/the-idolmaster.md#jougasaki-mika) | Cinderella Girls mobile games | `the-idolmaster:jougasaki-mika@cinderella-girls-mobile-games` | — |
 | [Jougasaki Rika](characters/index/the-idolmaster.md#jougasaki-rika) | Cinderella Girls mobile games | `the-idolmaster:jougasaki-rika@cinderella-girls-mobile-games` | — |
 | [João Lebello](characters/index/legend-of-the-galactic-heroes.md#joao-lebello) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:joao-lebello@original-novels` | — |
-| [Jude](characters/index/agents-of-the-four-seasons.md#jude) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:jude@japanese-light-novels` | Jude; ジュード |
+| [Jude](characters/index/agents-of-the-four-seasons.md#jude) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:jude@japanese-light-novels` | Jack Bell; Jude; ジャック・ベル; ジュード |
 | [Juha Hamilail](characters/index/birdie-wing.md#juha-hamilail) | Birdie Wing television anime | `birdie-wing:juha-hamilail@television-anime` | ユーハ・ハミライル |
 | [Julian Mintz](characters/index/legend-of-the-galactic-heroes.md#julian-mintz) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:julian-mintz@original-novels` | — |
 | [Julius Juukulius](characters/index/re-zero.md#julius-juukulius) | Re:Zero main light novel | `re-zero:julius-juukulius@light-novel` | ユリウス・ユークリウス |
@@ -631,6 +633,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Lara](characters/index/sayonara-lara.md#lara) | Television anime continuity | `sayonara-lara:lara@anime` | — |
 | [Leen](characters/index/konosuba.md#leen) | Original light-novel continuity, bounded character study | `konosuba:leen@original-light-novel` | Lean; リーン |
 | [Leland](characters/index/genocidal-organ.md#leland) | Original novel | `genocidal-organ:leland@original-novel` | リーランド |
+| [Leo](characters/index/agents-of-the-four-seasons.md#leo) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:leo@japanese-light-novels` | Leo; レオ |
 | [Leo Millafoden](characters/index/birdie-wing.md#leo-millafoden) | Birdie Wing television anime | `birdie-wing:leo-millafoden@television-anime` | レオ・ミラフォーデン |
 | [Lerche](characters/index/86-eighty-six.md#lerche) | 86 - Eighty-Six original light novels | `86-eighty-six:lerche@original-light-novels` | レルヒェ |
 | [Levi](characters/index/konosuba.md#levi) | Original light-novel continuity, bounded character study | `konosuba:levi@original-light-novel` | Revi; レヴィ |
@@ -799,6 +802,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Nishikigi Chisato](characters/index/lycoris-recoil.md#nishikigi-chisato) | Lycoris Recoil television anime | `lycoris-recoil:nishikigi-chisato@television-anime` | 錦木千束 |
 | [Nishino Takeko](characters/index/classroom-of-the-elite.md#nishino-takeko) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:nishino-takeko@original-light-novels-through-year-3` | 西野武子; Nishino Takeko |
 | [Nitta Minami](characters/index/the-idolmaster.md#nitta-minami) | Cinderella Girls mobile games | `the-idolmaster:nitta-minami@cinderella-girls-mobile-games` | — |
+| [Noah](characters/index/agents-of-the-four-seasons.md#noah) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:noah@japanese-light-novels` | Noah; ノア |
 | [Nomasa Rei](characters/index/blue-archive.md#nomasa-rei) | Blue Archive game | `blue-archive:nomasa-rei@game` | 野正レイ |
 | [Nonohara Hime](characters/index/tokyo-7th-sisters.md#nonohara-hime) | Tokyo 7th Sisters game | `tokyo-7th-sisters:nonohara-hime@game` | — |
 | [Nonomi](characters/index/blue-archive.md#nonomi) | Blue Archive game | `blue-archive:nonomi@game` | — |
@@ -1128,6 +1132,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Yano Mitsuki](characters/index/watayuri.md#yano-mitsuki) | Japanese manga | `watayuri:yano-mitsuki@manga` | — |
 | [Yaoyorozu Momo](characters/index/my-hero-academia.md#yaoyorozu-momo) | My Hero Academia manga | `my-hero-academia:yaoyorozu-momo@manga` | — |
 | [Yayoi](characters/index/maebashi-witches.md#yayoi) | Maebashi Witches anime | `maebashi-witches:yayoi@anime` | 三俣弥生; Mitsumata Yayoi |
+| [Yijun](characters/index/agents-of-the-four-seasons.md#yijun) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:yijun@japanese-light-novels` | Yijun; イージュン |
 | [Yinlin](characters/index/wuthering-waves.md#yinlin) | Wuthering Waves game | `wuthering-waves:yinlin@game` | — |
 | [Yomiuri Shiori](characters/index/days-with-my-stepsister.md#yomiuri-shiori) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:yomiuri-shiori@original-light-novels` | 読売栞; Yomiuri Shiori |
 | [YonaiP (U149 Producer)](characters/index/the-idolmaster.md#yonai-p) | U149 anime Producer | `the-idolmaster:yonai-p@u149-anime` | 米内P; YonaiP; U149P; プロデューサー; 471P |
