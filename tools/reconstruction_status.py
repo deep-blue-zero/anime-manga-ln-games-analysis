@@ -10,7 +10,8 @@ by discovery and the evaluator: for each included subject it lists uncited
 analysis that names the subject often, is linked from the row's cited
 evidence, or is named after the subject, split into files discovery could
 enroll and files whose authority metadata must first be completed by their
-project, and the files the row cites only at an anchor. No mode writes files,
+project, and the files the row cites only at an anchor. ``work-queue`` lists
+subjects on an evaluation hold separately, under ``held``. No mode writes files,
 and none depends on another agent's private checkpoint or on advisory
 referrals.
 """
@@ -27,6 +28,7 @@ from pathlib import Path
 from typing import Any, Mapping, Sequence
 from urllib.parse import unquote
 
+from character_evaluation_hold import evaluation_holds, holds_by_project
 from character_index_core import (
     ABSENT_LAYOUT,
     AUTHORITY_KEYS,
@@ -684,6 +686,7 @@ def work_queue(
     deferred_changes: Mapping[str, Sequence[str]] | None = None,
     hints: Sequence[str] = (),
     frontier: Mapping[str, Sequence[Mapping[str, Any]]] | None = None,
+    holds: Mapping[str, Sequence[Mapping[str, Any]]] | None = None,
 ) -> dict[str, Any]:
     """Prioritize evaluator work by exact subject from Git-derived state only.
 
@@ -694,7 +697,10 @@ def work_queue(
     change since ``since_records`` or an evidence change in ``deferred_changes``
     (see ``deferred_evidence_changes``). ``frontier`` (see
     ``analysis_frontier``) queues a subject whose claims all still apply at the
-    lowest tier, without changing its state.
+    lowest tier, without changing its state. A subject in ``holds`` (see
+    ``evaluation_holds``) waits under ``held`` instead of ``items``, unless a
+    claim must be reconciled to ``STALE``; that item carries the hold, because
+    its successor waits too.
     """
 
     by_subject: dict[str, list[int]] = {}
@@ -773,11 +779,24 @@ def work_queue(
             else:
                 add(subject, "BACKFILL_UNASSESSED")
                 states[subject] = "ELIGIBLE_UNASSESSED"
+    held = []
+    for subject in [subject for subject in items if subject in (holds or {})]:
+        if items[subject]["kind"] == "EFFECTIVELY_STALE_ASSESSMENT":
+            items[subject]["evaluation_hold"] = [dict(hold) for hold in holds[subject]]
+        else:
+            item = items.pop(subject)
+            held.append({
+                "analysis_subject_id": subject,
+                "kind": item["kind"],
+                "projects": sorted({hold["project"] for hold in holds[subject]}),
+            })
     ordered = sorted(items.values(), key=lambda item: (item["tier"], item["analysis_subject_id"].encode("ascii")))
     counts: dict[str, int] = {}
     for state in states.values():
         counts[state] = counts.get(state, 0) + 1
     return {
+        "evaluation_holds": holds_by_project(holds or {}),
+        "held": held,
         "items": ordered,
         "subject_state_counts": dict(sorted(counts.items())),
         "unenrolled_hints": sorted(
@@ -924,6 +943,14 @@ def main(argv: Sequence[str] | None = None) -> int:
                 since=args.since,
                 deferred=args.deferred,
                 min_mentions=args.frontier_min_mentions,
+            ),
+            holds=evaluation_holds(
+                snapshot,
+                {
+                    record["analysis_subject_id"]: evidence_roots(record)
+                    for record in discovery
+                    if record.get("curation_status") == "INCLUDED"
+                },
             ),
         )
     )
