@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.14"
+version: "2.15"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-27
-basis_commit: "68d57894b5e927343a6d857333d4106c53174cd4"
+basis_commit: "3f6f647019db2ad691c1c72ef8c3fc485e74cd6b"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -688,3 +688,15 @@ The same readers examined the proposed changes and selected further passages. Th
 **§15.6.** Review of openings, central disputes, changed roles and questions, end decisions, links, short Japanese, translations and name readings. Correct the direction of reassurance between Erina and Sarusa and the unsupported attribution of a preference to the head (INCORRECT_IDENTITY_OR_ATTRIBUTION). Identify the earlier investigation and leave the recipient of the executive's partial account open (AMBIGUOUS_REFERENT). Name Frenda and Takitsubo when their identities are clear (UNNECESSARY_GENERICIZATION). Preserve the difference between speaker, officeholder and name on a screen (KNOWLEDGE_BOUNDARY_REQUIRED). Keep titles where the office matters (JUSTIFIED_ROLE_REFERENCE) and withhold names where the novels do (SOURCE_REQUIRED_ANONYMITY). Kōzaku's loss at V01/05.510 remains concealed. Even calling it a name would add something.
 
 **Decision · 2026-12-27.** All three independent readers rechecked the changes against the earlier version and the Japanese after resuming their respective reviews. The reader of persons verified the nineteen revised questions, the decision on Aomi and the account of the initial objection. The reader of claims checked the household, custody and the limits on attribution in the two food scenes. The reader of responsibilities verified the amendments and the unchanged text of the historical adjudication. All three recommended acceptance. The principal made one last clarification to the question about Morning Call. The ideal is hers (V07/06.468–479, V07/06.586–599). Accept the transition and the historical report within its stated limits. The seven readings, correction record and role decisions support specialist work and the sixty-three portraits. Acceptance of those arguments and readiness for integration remain distinct decisions.
+
+## Four specialist decisions at V07
+
+The seven dated readings and their Japanese witnesses remain the basis for all four studies. Reading boundary `68d57894b5e927343a6d857333d4106c53174cd4`. The working map, architecture and decisions through Q07a were fixed at `3f6f647019db2ad691c1c72ef8c3fc485e74cd6b`. The essays develop earlier work through V03, V04 and V05, including objections and corrections at those boundaries. Only the [earlier voice essay](synthesis/ITEM_VOICE.md) was itself admitted as a study in that sequence. Read it with the [earlier decisions](#q03c-questions-and-forecasts). Its horizon is unchanged.
+
+**Contributions.** Separate specialists on voice, capability and ordinary conduct first selected problems from the Japanese, especially V06–07. They recorded their readings before taking up earlier arguments on their subjects. They then had access to the closed controls and relevant older drafts and reviews. Some earlier reports cover neighboring subjects. None used another of the four new essays to produce a reading. The principal, already familiar with the sequence, earlier reviews and tests, developed tasking separately and retained responsibility for the decisions and revisions across the four essays. No inference from model performance enters these arguments.
+
+A different independent critic for each essay recorded questions and diagnostic readings of the Japanese before opening the essay. The remit and some indications of difficult passages were known in advance. Each critic read the entire assigned argument, expanded the source sample, raised substantive objections and examined the resulting revisions. A return by the same critic takes account of the original objections and the principal's decisions. These reviews are retrospective and selective. Primary coverage remains with the [volume readings](CURRENT_STATE_AND_CORPUS_MAP.md#volume-checkpoints). The local OpenAI Codex contexts identify the GPT-6 family. Exact serving builds and reasoning settings for this work were unobserved.
+
+**Scope of acceptance.** The principal read the studies and the critical findings, compared the language and attributions against the Japanese across all seven books and inspected the cited illustrations in context. Each essay carries its own findings, editorial decision, limits and conditions for reconsideration. Revisit any dependent interpretation after a correction to the witness or a change in the attribution, order or reach of a disclosure. In particular, an assignment can establish what the worker was led to believe when its ultimate sponsor is still unknown. Evidence that a warning changed someone's action need not identify the power that made the warning possible. The [next responsibilities](ITEM_SYNTHESIS_ARCHITECTURE.md#what-depends-on-what) require independent judgments about institutions, the team, persons and relationships. These four decisions leave the portrait directory unchanged.
+
+[Orders, credit and the distribution of knowledge](synthesis/ITEM_TASKING.md#evidence-and-review) · [Printed voices, point of view and illustration](synthesis/ITEM_VOICE_V07.md#evidence-and-review) · [Abilities, expertise and the conditions of success](synthesis/ITEM_CAPABILITY.md#evidence-and-review) · [Ordinary life and personhood](synthesis/ITEM_ORDINARY.md#evidence-and-review)
