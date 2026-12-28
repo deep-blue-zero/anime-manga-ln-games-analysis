@@ -3,8 +3,8 @@ series: TBHX
 artifact_type: evidence_audit
 generation: V2
 status: canonical
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -15,6 +15,8 @@ evidence_id: TBHX-AV-E13-001
 ---
 
 # E13–E14 Gemini handoff audit
+
+> **Current reading · AV-2026-12-28I.** See [E24 Z87–89 and Z97](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Amend RL2 and RL27–28 for retrospective use. High confidence in the child watching Queen in E11. Two transitions from Liu’s face and glasses to the plate and the view of the staff under the cloak in E24 strengthen the identification of the figure answering Shindig. Keep the local pronouns and commissions open.
 
 ## 1. Decision and responsibility
 

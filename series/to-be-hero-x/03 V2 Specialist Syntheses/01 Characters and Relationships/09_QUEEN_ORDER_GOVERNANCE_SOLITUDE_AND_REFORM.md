@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 9
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E20 motion audit; targeted AV evidence through the QR review of TBHX-AV-E11-001 and TBHX-AV-E11-002, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E20 motion audit; targeted AV evidence through the QR review of TBHX-AV-E11-001 and TBHX-AV-E11-002, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30. Current Mandarin WEB amendments in E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH05
@@ -71,6 +71,7 @@ governing_artifacts:
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
 - V1_TO_V2_REVISION_LEDGER.md
 primary_episode_artifacts:
@@ -87,11 +88,13 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 ---
 
 # Queen: Order, Governance, Solitude, and Reform
+
+> **Current reading · AV-2026-12-28I.** Use [E24 Z87–89 and Z102–103](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with QR1, QR7, RL2, G14 and J15. Qīng touches fingers with the girl who becomes Queen. Luo Li watches Queen address an audience.
 
 ## 0. Authority, scope, and reading rule
 
@@ -607,6 +610,8 @@ E12 eventually makes Queen’s childhood lesson explicit:
 
 Queen says she had no friends before Little Johnny and Qīng.
 
+One reason to take the word *friends* seriously is the sight of her as a child with Qīng (Z87). The young Liu Yuwei points. Qīng, held by Liu Zhen, reaches back. Touch W1186–1186.833. The furnishings and clothes match the Liu home in E08 W913–937. Very good evidence for meeting as children. Nothing about adoption, sustained friendship or later memory of the meeting follows. The two can have shared a room without either having someone she could count on.
+
 This explains the continuity among her personal and political commitments:
 
 - dependence is unsafe;
@@ -908,6 +913,8 @@ Queen wants to return to assignments and public visibility. Ken relays a summons
 
 It matters which side of the door Queen is on when that outing becomes a proposal. She enters an office where Micky and Liu Zhen have been discussing an experiment. Micky, whom she calls `米基叔叔` (“Uncle Micky”), has just credited her father with progress in its first stage. Liu Zhen has credited the staff. His earlier involvement looks much more extensive in the superimposition of his face and the mask (E16 W428–489, E18 W977–1011, [G14](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J15–16](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md)). Nothing here says his daughter heard them.
 
+A second change from spectacles to faceplate comes directly after the little girls touch. This one supplies the green head of a staff inside its gold rings (Z88 W1187.792–1189.292, compare E14 W1356.625). In retrospect Liu is very likely the man who answers Shindig. A shared costume remains possible. Neither cut gives Queen the audience's view. The cloak clears to reveal his daughter at the lectern.
+
 The arrangement can be read as:
 
 - reasonable medical and psychological recovery;
@@ -936,6 +943,8 @@ But agency inside a designed field is not the same as full control over the fiel
 ## 27. E13: symbolic precedent without possession
 
 A child watches. E13 W170–194 cuts Queen’s account of how to give people direction down to a problem and the promise of better order. Compare E11 W315–350. The breathless leap from spectator to future hero happens **twice**. Her mother wants a second take (W194.500 and W214.542). There is good reason to think that second declaration is what we hear again at W239 as the sixteen-year-old is trying to get away ([RL2](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)).
+
+Z89 resolves the identity of the earlier spectator with high confidence. The shirt, toys, clock and room in E11 W336.125 return in E13 W175–177 and E24 W1191.125. Luo Li watches an address. The next child seen beside Qīng is **Luo**. He will have to decide whether to listen to someone who is right there with him.
 
 `S01E13 | WEB 00:02:50.750–00:04:07 | programme +00:02:18.500–00:03:34.750 | P2-CR-CH07 | Mandarin sound at 1× and sampled pictures`
 
@@ -1285,7 +1294,7 @@ The boundary retreats after the raised thumb inside the ring. Timing distinguish
 
 ### 37.10 Tournament convergence
 
-E24 places Queen back inside the common ranked field. She remains a participant in public order, not its transcendent author.
+At W1306.708 a heel touches down. One frame later a ring of light. Queen's approach gets two such accents. Then Micky smiles, glass in hand. The crowd's cheers carry over the cut. The scene gives him a place in her entrance while leaving open where he is and what he sees. A sweep of her hand. Gold blocks rising, a dome of fine lines. Control can appear quite effortless when nobody is contesting it. No rule spoken, no opponent or test of passage. Nine outer positions and a centre put Queen back inside a common order (Z102–103, Z109, Z116).
 
 ---
 
