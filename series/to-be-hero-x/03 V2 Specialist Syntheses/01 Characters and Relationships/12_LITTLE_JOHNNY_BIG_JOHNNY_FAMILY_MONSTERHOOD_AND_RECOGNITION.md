@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 12
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E17-E18 with E19-E20 retrospective resolution and E19-E20 motion evidence, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E17-E18 with E19-E20 retrospective resolution and E19-E20 motion evidence, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30. Current Mandarin WEB amendments in E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH09
@@ -72,6 +72,7 @@ supporting_episode_artifacts:
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md
 - 11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md
@@ -79,11 +80,13 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 ---
 
 # Little Johnny and Big Johnny: Family, Monsterhood, and Recognition
+
+> **Current reading · AV-2026-12-28I.** Use [E24 Z82–85, Z98, Z105 and Z113–116](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with J7–12 on two falls, two bodies, the meeting in the air and the new place on the platform.
 
 ## 0. Authority, scope, and reading rule
 
@@ -522,6 +525,10 @@ That structure explains why the career can become hollow after Vortex dies.
 ## 15. The death of Vortex destroys `初心` without ending the career
 
 An engine roar carries Little Johnny's account back to the news of Vortex's death. A younger figure faces the set. Back in the room the adult can say where the answers are buried. The `17年后` (“17 years later”) cut led from the hospital years into his working life. The report of the passenger-plane disaster is a return within that later frame (E18 W464.667, W551–609, J12, `P2-CR-C04`).
+
+**Who had already accused Vortex before Little Johnny could tell his story?** In E08 W404–410 the activist speaking to Liu Zhen blames the disaster on a fight between `分裂` (Division) and `旋涡` (Vortex). JA69 loses the names. DB SDH 113–114 adds planning. In E24 the cut from a child's face to an animal's jaws takes Big Johnny straight to the attempt on Vortex. Then Vortex is among funnels, sweating, hands at his head. W1167.750–1167.833 an entire aircraft at lower right with him. Only after a wipe does it appear on fire (Z84–85).
+
+The death report now has company. The activist's naming of Vortex gains considerable weight. The rivalry with Division that Little Johnny alleges in J12 would give the activist's charge a history. Still no secure second combatant on that flight, act of sabotage, rescue attempt, causal chain or intention. The boy can have been right to ask what Vortex knew about one death and know as little about the circumstances of another as the rest of the public.
 
 Little Johnny's original `初心` — initial purpose — loses its destination.
 
@@ -1010,6 +1017,8 @@ That is important for the full-series personhood framework:
 > **A person's most socially manageable presentation is not automatically more authentic than the presentation that makes others afraid.**
 
 The ethical task is to govern risk without selecting the comfortable body as the only body entitled to personhood.
+
+Look again at how they take a place together. A tongue shows. A hand opens. Big Johnny springs onto it. He can peer over his father's shoulder as Little Johnny puts on a much longer face. A short cry and several calls of `小强` (Little Johnny) through the crowd (Z98). The later sweeps and the looks towards the centre place the two together on one point (Z105, Z113, Z116). A particularly strong case for a single competitive place. The earlier argument about who can be trusted to introduce Big Johnny survives the welcome.
 
 ---
 

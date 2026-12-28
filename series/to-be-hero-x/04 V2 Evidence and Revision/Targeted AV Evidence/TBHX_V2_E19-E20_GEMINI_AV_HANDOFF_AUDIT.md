@@ -3,8 +3,8 @@ series: TBHX
 artifact_type: evidence_audit
 generation: V2
 status: canonical
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -14,6 +14,8 @@ created: 2026-10-25
 ---
 
 # E19–E20 Gemini audiovisual handoff audit
+
+> **Current reading · AV-2026-12-28I.** See [E24 Z81 and Z101–102](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Read the beach and red room images with R7, R17–20. The blade meets the armour. Read the waterline as a possible bridge to another fight. The armoured man appears with Yan Mo in the room with the disc. No fresh vow, certification of where either man was at the time of the welcome or proof of tournament admission.
 
 ## 1. Decision and evidence boundary
 

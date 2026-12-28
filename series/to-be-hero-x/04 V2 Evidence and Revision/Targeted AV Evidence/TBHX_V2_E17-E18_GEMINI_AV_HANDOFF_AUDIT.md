@@ -9,12 +9,14 @@ do_not_use_as_current_authority: false
 scope: E17–E18 Gemini V1 receipt, Johnnies/alien-material reconciliation, chronology, and bounded formal evidence
 source_boundary: Supplied reports, duplicated frozen analysis and derived witnesses; targeted native Bilibili stills; additional supplied 1 fps window pixels for cards, UI, notification and written music-credit evidence; current claim authority; initial intake without direct playback or audition. J1–19 add Mandarin WEB 1× listening, sampled sequences, native images, signal tests, credits and local translation checks
 created: 2026-10-25
-last_updated: 2026-12-27
-revision: AV-2026-12-27F
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 evidence_id: TBHX-AV-E17-001
 ---
 
 # E17–E18 Gemini handoff audit
+
+> **Current reading · AV-2026-12-28I.** See [E24 Z83–88](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Use J7–9 with the cuts between Ah Sheng, Little Johnny and Big Johnny. Use J12 with the activist naming Division and Vortex in E08 W407.875 and the aircraft visible with Vortex W1167.750 in E24. Raise the J15 identification of Shindig’s interlocutor to high retrospective confidence in Liu Zhen. Keep the possibility of other wearers.
 
 > **AV-2026-12-27F.** For current decisions use J1–19 below and [the direct review checkpoint](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E15-E18_DIRECT_AV_CHECKPOINT.md). The October intake and its matrix remain for comparison. J3 corrects the speaker of the historical claim about power. J11 distinguishes the notification, clock and public account. J19 records the twelve decisions.
 

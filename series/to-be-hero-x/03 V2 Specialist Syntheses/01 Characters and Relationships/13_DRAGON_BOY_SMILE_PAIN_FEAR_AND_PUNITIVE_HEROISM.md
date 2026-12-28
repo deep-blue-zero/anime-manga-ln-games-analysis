@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 13
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E21-E22 with E21 retrospective and E22 full-motion evidence; E20 prehistory and E23-E24 consequence layers, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E21-E22 with E21 retrospective and E22 full-motion evidence; E20 prehistory and E23-E24 consequence layers, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in E23 U1–40, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH10
@@ -88,6 +88,8 @@ supporting_evidence_artifacts:
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
 supersedes: []
@@ -95,10 +97,12 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-28
-revision: AV-2026-12-28H
+revision: AV-2026-12-28I
 ---
 
 # Dragon Boy and Smile: Pain, Fear, and Punitive Heroism
+
+> **Current reading · AV-2026-12-28I.** See [E23 U27–39](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [E24 Z11, Z79 and Z100–101](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with S29–30 and S37 for two exposures, a comparison, a possible memory and the public presentation of the winner of the arbitration.
 
 ## 0. Authority, scope, and reading rule
 
@@ -119,7 +123,7 @@ The source spine is concentrated.
 - **E20** establishes Shang De's claim to have produced perfection with Fear, the Commission's interest in regulating Trust Value and Yan Mo's project for Zero (R12, R14, R20).
 - **E21** introduces Liang through platform spectatorship, group violence, Yan Mo's god-cultivation offer, and a deliberate attack on Smile's private family relation. It also establishes Smile's authentic pedagogy, compulsory smiling, family asymmetry, local power condition, and private friendship with X.
 - **E22** gives Liang's account of doubled return and shows Nice and Smile splashed. It joins a boy’s ordeal to Smile's corruption and death, Nice's compromised attempt to spare him, his apparent retaliation and X's interruption of the violence.
-- **E23** shows Smile's death becoming one of the decisive causes of Original Nice's later Fear panic and identity collapse.
+- **E23** gives good reason to hear a fear of dying as Smile did in Nice's panic. No name given (U33b).
 - **E24** converts the crisis into institutional continuity: Smile is publicly described as a hero swallowed by Fear, Liang passes Commission arbitration, enters at rank three, and is made administratively usable as a top hero.
 
 The terminology requires discipline.
@@ -1038,6 +1042,8 @@ Smile places Liang twelfth during the confrontation in E21 (S19). The opening gi
 
 He enters E24 at rank three.
 
+In front of the microphones that result needed defending. At the entrance it can look effortless. One bare foot over the knee, hands behind his head, stretching even as he rises. The audience can find him taking his ease on either side of 128 pictures in which the sound of the crowd falls away. Yan bends before a disc of light. E-Soul behind him. The interruption brings Liang's sponsor back to his triumph in a position of supplication, without dating the act or giving E-Soul a place in the welcome (Z100–101).
+
 The rise is extraordinary not only numerically but symbolically.
 
 Yan Mo promised to make everyone remember Liang's name. The system fulfills that promise through the very event Yan Mo helped engineer.
@@ -1107,9 +1113,9 @@ X's intervention demonstrates a nonlethal asymmetric alternative in that moment,
 
 ## 31. Smile's death as Original Nice's later Fear template
 
-E23 confirms that Smile's death remains active inside Original Nice's subsequent contamination.
+In the later view of Liang's blow the helmet is off to one side and Smile's own grin in view. At W1136.750 Nice's face is clear. By W1137 a purple mark on the cheek, others at the brow and hair. His face is clear again as he takes the pose from an advertisement (Z79). E22 had shown streaks past the eye. A stronger case now for material actually reaching Nice when Smile died.
 
-Nice panics that he does not want to die “like that.” The motion context strongly anchors `那个样子` to the recently witnessed Fear-corrupted death of Smile.
+A different view after the axe comes back in E23 (U33–33b). Dark material on both the arms he folded when he left the dog and the girl to their fate. His face comes back into view after contact. He denies that Fear can eat away at him. Then the panic about dying `那个样子` (like that). Smile is a compelling referent. A name would settle it. At W1423 Nice can still only tell Shang De he **seems** to be infected (U36b). Strong evidence of exposure on separate occasions. No exclusive point of infection or measure of the part each played.
 
 His deeper fear becomes:
 
@@ -1129,7 +1135,9 @@ After death:
 
 This is one reason Smile's death belongs inside the multicausal account of Original Nice's suicide. It does not provide the sole cause. It gives Nice a concrete image of what role collapse can do.
 
-`P2-CR-C06` protects the weighting question. Shang De's claim to have engineered perfection with Fear, perfection pressure, grief, contamination, prior violence, public judgment, and identity foreclosure all remain relevant.
+E24 even puts two slippers into the argument about becoming a devil (Z11). Compare the empty place at supper (Z6). Both men had bear slippers in E21. The association with the dead friend is very strong. No identification of a wearer's feet or certainty that the pictures are X's own recollection. Smile remains someone whose absence from dinner matters before the conversation can make him an example of anything.
+
+`P2-CR-C06` protects the weighting question. Shang De's claim to have engineered perfection with Fear, perfection pressure, grief, probable contamination, prior violence, public judgment, and identity foreclosure all remain relevant.
 
 ---
 
@@ -1268,7 +1276,7 @@ The arc frequently places pain and Fear together, but they should remain analyti
 - the material Shang De claims to have used to build Nice’s persona (E20 R12, E22 S26),
 - transferable damage for Liang;
 - corruption of Smile's existing identity axis;
-- later contamination of Nice;
+- probable contamination of Nice,
 - historical residue linked to Zero.
 
 Liang's ability links them locally because Fear can count as damage.
@@ -1636,7 +1644,7 @@ X solves this immediate exchange by exiting its representational ontology. His u
 | Killing and first answer | E22 W958–1060, S37–39 | Different grounds for expecting retaliation |
 | Audience dispute and X | E22 W1050–1284, S39–48 | Competing voices and the grip on the image |
 | Pendant and grief | E22 W1292–1397, S49–51 | Paired gestures and surveillance |
-| Nice fears a death like Smile’s | E23 motion audit, clips 02–03, approx. W1136–1411 | Template for a later fear |
+| Nice may fear a death like Smile’s | E22 S29, S37, E23 U33–33b, U36b–38 and E24 Z79 | Two exposures. A template for a later fear. |
 | Smile’s death in Liang’s qualification | E24 opening, motion audit §3.3 | Arbitration and rank three |
 
 ---
