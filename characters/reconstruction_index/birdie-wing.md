@@ -886,6 +886,56 @@ Recorded assessments of subjects in the `birdie-wing` namespace of the [Characte
 - Evidence at basis commit:
   - [`birdie-wing:mizuho-himekawa@television-anime#character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/6c516cccdec62b8cd2be116b556f645d5a664760/series/birdie-wing/synthesis/characters/BW_MIZUHO_HIMEKAWA_CHARACTER_MONOGRAPH.md)
 
+### Subject `birdie-wing:reika-shikishima@television-anime`
+
+- Registry file: [`characters/reconstruction_capabilities/birdie-wing/reika-shikishima@television-anime.jsonl`](../reconstruction_capabilities/birdie-wing/reika-shikishima@television-anime.jsonl)
+
+<a id="birdie-wing-reika-shikishima-television-anime-monograph-20261228-01"></a>
+
+#### Assessment `birdie-wing-reika-shikishima-television-anime-monograph-20261228-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `birdie-wing:reika-shikishima`
+- Scope: continuity `birdie-wing-television-anime`
+- Source boundary: The one REVIEWED item curated on Reika Shikishima's discovery row at basis\_commit, read in full: the canonical character monograph \(series/birdie-wing/synthesis/characters/BW\_REIKA\_SHIKISHIMA\_CHARACTER\_MONOGRAPH.md, version 1.0, complete authority quartet, no literary-evidence marker\). Its boundary is the 25 admitted episodes of the Japanese television anime, BW-E01-BW-E25. It finds her on screen only in BW-E17, BW-E19, BW-E20 and BW-E24, and in one spoken report in BW-E25. Its behavioral profile states that it is not a reconstruction model and has not been tested, and its confidence labels were not adopted. The episode readings and the project ledgers are not curated on her row; passages on her were read only to look for conflicts and to bound gaps, and no claim rests on them. The evaluator inspected no primary source.
+- Temporal boundary: BW-E17-BW-E25, in located stages. \(1\) BW-E17 and BW-E19: the twenty-year-old money queen, before and during the first two rounds of the Japan Women's Open; she learns the terms of Amane's contract in BW-E19 and does not hear the sponsor's plan to drop her. \(2\) BW-E20: a remark during the second round, then mainly the last round, in which rain breaks her rhythm, and the press conference after her defeat. \(3\) BW-E24: the missed cut at the British Open in the following year. \(4\) BW-E25: Ichina's report, three years later, that she is money queen and offered Ichina a post. The death of Amane's father, five years before BW-E19, is known to her at every stage. The time between stages is not shown.
+- Basis commit: `5e926ac52eda9de26a468f977c07079cf3a86dba`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `f163ded25e9b1e3314d8151baa8677333e0fea4a9564821690a051e0662125c8`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards, romantic and relationship readiness by source-supported behavior\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: State the stage and the listener: family talk \(BW-E19\), tournament day and press \(BW-E20\), or the day of the missed cut \(BW-E24\).
+  - `DIALOGUE` condition: To Amane: plain, warm and teasing, with 雨音 and casual feminine endings. To the press: です/ます, credit to the winner and no excuses. To a rival: friendly, with ちゃん.
+  - `DIALOGUE` condition: First person is わたし. うち is attested only for her family's household. Do not use あたし or わたくし.
+  - `DIALOGUE` condition: Keep worry about sponsors in thought and out of speech. 何よ 気持ち悪い \(BW-E20 C0090\) shows that unease can still slip out aloud under strain.
+  - `DIALOGUE` condition: Excluded: any talk of Aoi's illness or parentage or of Amane's forecasting license as something she was told, and lines for the BW-E25 offer, which is only reported.
+  - `CROSS_SCENARIO` condition: A much-praised newcomer threatens her title on a course she knows, and data on the newcomer is at hand: expect her to study the figures, weigh the course and the newcomer's pressure, and keep to her own plan with friendly manners \(BW-E19 C0106-C0114; BW-E20 C0052\). Moderate confidence; one tournament. She may underrate the newcomer, as she did after the first round \(BW-E19 C0196-C0198\).
+  - `CROSS_SCENARIO` condition: Weather or bad ground breaks her rhythm while she leads: expect safer club choices, unease she cannot wholly hide, and thought about whether the officials will stop play \(BW-E20 C0090-C0092, C0121, C0140-C0146\). Moderate to low confidence; one round. Do not predict that she would accept a penalty or that she would refuse to delay.
+  - `CROSS_SCENARIO` condition: She loses in public to someone who could take her sponsor: expect generous praise before the cameras and worry about money kept inside \(BW-E20 C0193-C0201\). Moderate confidence; one press conference, supported by the same split on 4H \(C0065-C0067\).
+  - `CROSS_SCENARIO` condition: She meets a junior with rare skill as a caddie: expect a direct and generous offer \(BW-E19 C0068-C0070\). Moderate to low confidence; the second case is only reported \(BW-E25 C0300-C0303\). How she takes a plain refusal is not shown.
+  - `CROSS_SCENARIO` condition: Abstain on how she would face a sponsor who dismisses her, on her play on an unfamiliar links course, and on conflict outside golf.
+  - `CROSS_SCENARIO` bounds: chronology Name the stage: before the Open \(BW-E17, BW-E19\), its last day \(BW-E20\) or the British Open of the next year \(BW-E24\). Her knowledge is limited to what she holds then. Nothing is modeled for the unseen years or after Ichina's report.; interlocutor Amane as a younger relative, Aoi as a younger rival she likes, a tour peer, her caddie or the press. A sponsor, a coach, an elder of her family or a stranger outside golf is not sampled.; settings A professional tournament, its range and press room, or a quiet private talk during tournament weeks.; No underworld golf, no business dispute, and no contact with Eve, whom she never meets on screen.
+  - `MUNDANE_SOCIAL` condition: Settings shown: a hotel meeting with Amane \(BW-E19\) and small talk with a peer or a rival at the range or on the tee \(BW-E17, BW-E20\).
+  - `MUNDANE_SOCIAL` condition: Expect easy teasing and interest in how a younger person is enjoying life. Moderate to low confidence for the manner, low for any particular topic.
+  - `MUNDANE_SOCIAL` condition: Do not invent food, hobbies, a home, friends or romance. The monograph records them as untested.
+  - `PROFESSIONAL_CONTEXT` condition: Preparation: she reads a rival's figures and compares them with the course \(BW-E19 C0106-C0114\).
+  - `PROFESSIONAL_CONTEXT` condition: Play: she repeats a scoring plan in good conditions and lowers risk in bad ones \(BW-E20 C0026-C0029, C0091-C0121\).
+  - `PROFESSIONAL_CONTEXT` condition: Press: polite, brief and generous to the winner \(C0193-C0199\).
+  - `PROFESSIONAL_CONTEXT` condition: Excluded: contract talks with sponsors, practice routine, dealings with a coach, and any claim that she lost or kept the beverage contract, which the series leaves open.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` C; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` C; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `curated-subset-gap` (evidence gap): Current project files that treat her scenes are not curated on her row, chiefly BW\_EVIDENCE\_AND\_CLAIM\_LEDGER.md, BW\_CHARACTER\_AND\_RELATIONSHIP\_LEDGER.md, BW\_COMPETITIVE\_STATE\_LEDGER.md and the BW-E19 and BW-E20 deep readings. evidence-gaps at basis\_commit lists ten eligible files and no metadata debt; none is a separate study of her. The grades rest on the one curated item.
+  - `knowledge-firewalls` (evidence-backed limitation): She is never shown learning of Aoi's illness, of Aoi's father, of Eve's family or of the sponsor's plan as such. Her fear for her trade in BW-E20 \(C0200-C0201\) is her own inference.
+  - `missed-cut-two-readings` (evidence-backed limitation): The missed cut in BW-E24 is explained either by the difficulty of the links course or by the loss of heart when a rival pulls out of sight \(C0045, C0047-C0050\). Both come from other characters, and the monograph leaves them balanced.
+  - `offer-motive-open` (evidence-backed limitation): Her offer of 30 percent to Amane may be amends for the past or recruitment of talent \(BW-E19 C0058-C0070\). The reported later offer to Ichina fits recruitment but does not settle the first case.
+  - `one-synthesis` (evidence-backed limitation): Every grade rests on one compressed monograph by one project. Its behavioral profile is untested, and its High and Medium-High confidence labels rest mostly on one tournament.
+  - `one-tournament` (evidence-backed limitation): Almost all detailed conduct comes from the weeks around one Japan Women's Open \(BW-E19, BW-E20\). BW-E17 and BW-E24 add a few lines each, and BW-E25 adds none of her own.
+  - `reported-later-state` (evidence-backed limitation): Her position and her offer three years later are known only from Ichina's narration \(BW-E25 C0299-C0303\). Her own reaction to Ichina's refusal is not reported, and whether she kept or regained the title is open.
+  - `stall-untested` (evidence-backed limitation): She plans to delay her putt until play is suspended, but the rain stops first \(BW-E20 C0140-C0154\). The monograph concludes that she refuses to cheat. The scene shows only that she incurred no penalty, so neither refusal nor willingness to go further is established.
+  - `unsampled-life` (evidence gap): Her parents and siblings, exact kinship with Amane's mother, start as a professional, coach, friends, home, tastes and romantic life are not shown, nor is any meeting with a sponsor.
+- Evidence at basis commit:
+  - [`birdie-wing:reika-shikishima@television-anime#character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5e926ac52eda9de26a468f977c07079cf3a86dba/series/birdie-wing/synthesis/characters/BW_REIKA_SHIKISHIMA_CHARACTER_MONOGRAPH.md)
+
 ### Subject `birdie-wing:reiya-amuro@television-anime`
 
 - Registry file: [`characters/reconstruction_capabilities/birdie-wing/reiya-amuro@television-anime.jsonl`](../reconstruction_capabilities/birdie-wing/reiya-amuro@television-anime.jsonl)

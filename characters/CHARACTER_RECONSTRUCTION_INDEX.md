@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 391; `STALE` 30; `SUPERSEDED` 72
+- Recorded totals: `CANDIDATE` 393; `STALE` 30; `SUPERSEDED` 72
 
 ## Namespaces
 
@@ -26,9 +26,9 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 2 | 2 |
 | [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 7 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
-| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 21 | 25 |
+| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 22 | 26 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 6 | 7 |
-| [`chiramune`](reconstruction_index/chiramune.md) | 7 | 7 |
+| [`chiramune`](reconstruction_index/chiramune.md) | 8 | 8 |
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
 | [`cornered-mouse`](reconstruction_index/cornered-mouse.md) | 4 | 4 |
 | [`cosmic-princess-kaguya`](reconstruction_index/cosmic-princess-kaguya.md) | 1 | 1 |
@@ -134,6 +134,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `birdie-wing:michael-barton@television-anime` | [`birdie-wing-michael-barton-television-anime-monograph-ledgers-20261221-02`](reconstruction_index/birdie-wing.md#birdie-wing-michael-barton-television-anime-monograph-ledgers-20261221-02) | `CANDIDATE` | `C` | `4f7ca02121bff15f9e81ee3b7e252ca155b16cbe` |
 | `birdie-wing:michael-barton@television-anime` | [`birdie-wing-michael-barton-television-anime-monograph-20261217-01`](reconstruction_index/birdie-wing.md#birdie-wing-michael-barton-television-anime-monograph-20261217-01) | `SUPERSEDED` | `C` | `2e68b268656b0903919050016acc447ccf2d383b` |
 | `birdie-wing:mizuho-himekawa@television-anime` | [`birdie-wing-mizuho-himekawa-television-anime-monograph-20261216-02`](reconstruction_index/birdie-wing.md#birdie-wing-mizuho-himekawa-television-anime-monograph-20261216-02) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
+| `birdie-wing:reika-shikishima@television-anime` | [`birdie-wing-reika-shikishima-television-anime-monograph-20261228-01`](reconstruction_index/birdie-wing.md#birdie-wing-reika-shikishima-television-anime-monograph-20261228-01) | `CANDIDATE` | `C` | `5e926ac52eda9de26a468f977c07079cf3a86dba` |
 | `birdie-wing:reiya-amuro@television-anime` | [`birdie-wing-reiya-amuro-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-reiya-amuro-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `0404760285ae41535718094dd2030ea0ab617288` |
 | `birdie-wing:rimelda@television-anime` | [`birdie-wing-rimelda-television-anime-monograph-20261227-03`](reconstruction_index/birdie-wing.md#birdie-wing-rimelda-television-anime-monograph-20261227-03) | `CANDIDATE` | `C` | `951404ef267ee972de4d42ade8aadae6c36f19dd` |
 | `birdie-wing:rose-aleon@television-anime` | [`birdie-wing-rose-aleon-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-rose-aleon-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `0404760285ae41535718094dd2030ea0ab617288` |
@@ -150,6 +151,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `chiramune:asuka-nishino@light-novel` | [`chiramune-asuka-nishino-light-novel-asuka-monograph-20261117-01`](reconstruction_index/chiramune.md#chiramune-asuka-nishino-light-novel-asuka-monograph-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
 | `chiramune:haru-aomi@light-novel` | [`chiramune-haru-aomi-light-novel-haru-monograph-20261117-01`](reconstruction_index/chiramune.md#chiramune-haru-aomi-light-novel-haru-monograph-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
 | `chiramune:kuranosuke-iwanami@light-novel` | [`chiramune-kuranosuke-iwanami-light-novel-monograph-20261214-01`](reconstruction_index/chiramune.md#chiramune-kuranosuke-iwanami-light-novel-monograph-20261214-01) | `CANDIDATE` | `C` | `a1297b8eb7090d2c79a360eeb567fd8df9d64233` |
+| `chiramune:misaki-nagisa@light-novel` | [`chiramune-misaki-nagisa-light-novel-monograph-v09-5-reading-20261228-01`](reconstruction_index/chiramune.md#chiramune-misaki-nagisa-light-novel-monograph-v09-5-reading-20261228-01) | `CANDIDATE` | `C` | `5e926ac52eda9de26a468f977c07079cf3a86dba` |
 | `chiramune:nazuna-ayase@light-novel` | [`chiramune-nazuna-ayase-light-novel-monograph-20261221-01`](reconstruction_index/chiramune.md#chiramune-nazuna-ayase-light-novel-monograph-20261221-01) | `CANDIDATE` | `C` | `b9533107a57f7a7f235e87e1294d190256e32beb` |
 | `chiramune:saku-chitose@light-novel` | [`chiramune-saku-chitose-light-novel-saku-monograph-20261206-01`](reconstruction_index/chiramune.md#chiramune-saku-chitose-light-novel-saku-monograph-20261206-01) | `CANDIDATE` | `B` | `187888be19066e5ddb410ba432364d65520603e9` |
 | `chiramune:yua-uchida@light-novel` | [`chiramune-yua-uchida-light-novel-yua-monograph-20261115-01`](reconstruction_index/chiramune.md#chiramune-yua-uchida-light-novel-yua-monograph-20261115-01) | `CANDIDATE` | `C` | `7d8ece76cbefeea3eb1d7cd02d4ca99e41966d4a` |
