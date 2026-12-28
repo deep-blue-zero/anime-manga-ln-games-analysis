@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.18"
+version: "2.19"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "a52e0d904a73006ae3346d3b63278f8b4615c276"
+basis_commit: "9e1662dee0f88cb5ea7cef51edc930ce88d6aa5e"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -616,13 +616,13 @@ Sixty-three qualified subjects after the terminal review. Fifty-nine first portr
 | Frenda Seiverun | [Q01](#q01--person-decisions-at-v01) | When helping one person might cost her another, which danger does she act on? | QUALIFIED_PENDING · successor |
 | Kinuhata Saiai | [Q01](#q01--person-decisions-at-v01) | What does she seek when appointment, membership and being asked back come apart? | QUALIFIED_PENDING · successor |
 | The operator using Hanano Chōbi | [Q01](#q01--person-decisions-at-v01) | What does skill at disguise buy the person who has to keep the job? | QUALIFIED_PENDING |
-| Ibotanokikōji Kaede | [Q01](#q01--person-decisions-at-v01) | What remains of Kaede's claim to lead once she has lost all three colleagues? | QUALIFIED_PENDING |
-| Inoue Rasupetsia | [Q01](#q01--person-decisions-at-v01) | Where does the appetite for making things meet a limit set by somebody else? | QUALIFIED_PENDING |
-| Waniguchi Nokoba / Aiyose Hiyoko | [Q01](#q01--person-decisions-at-v01) | What survives the gap between the name at work and a name she minds hearing? | QUALIFIED_PENDING |
-| Hanayama Kamitsu | [Q01](#q01--person-decisions-at-v01) | Which parts of the account of destruction are hers to give? | QUALIFIED_PENDING |
-| Kōzaku Mitori | [Q01](#q01--person-decisions-at-v01) | What accounts for Kōzaku's anger when the object of her loss remains concealed? | QUALIFIED_PENDING |
-| Ainame Caroline | [Q02](#q02--person-decisions-at-v02) | Can the offer of a chance for someone else survive a real loss to herself? | QUALIFIED_PENDING |
-| Tachiuo Mary | [Q02](#q02--person-decisions-at-v02) | What does her account of equality explain under contested physical control? | QUALIFIED_PENDING |
+| [Ibotanokikōji Kaede](characters/ITEM_KAEDE_MONOGRAPH.md) | [Q01](#q01--person-decisions-at-v01) | What remains of Kaede's claim to lead once she has lost all three colleagues? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_KAEDE_MONOGRAPH.md#evidence-and-review) |
+| [Inoue Rasupetsia](characters/ITEM_RASUPETSIA_MONOGRAPH.md) | [Q01](#q01--person-decisions-at-v01) | Where does the appetite for making things meet a limit set by somebody else? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_RASUPETSIA_MONOGRAPH.md#evidence-and-review) |
+| [Waniguchi Nokoba / Aiyose Hiyoko](characters/ITEM_WANIGUCHI_MONOGRAPH.md) | [Q01](#q01--person-decisions-at-v01) | What survives the gap between the name at work and a name she minds hearing? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_WANIGUCHI_MONOGRAPH.md#evidence-and-review) |
+| [Hanayama Kamitsu](characters/ITEM_HANAYAMA_MONOGRAPH.md) | [Q01](#q01--person-decisions-at-v01) | Which parts of the account of destruction are hers to give? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_HANAYAMA_MONOGRAPH.md#evidence-and-review) |
+| [Kōzaku Mitori](characters/ITEM_KOZAKU_MONOGRAPH.md) | [Q01](#q01--person-decisions-at-v01) | What accounts for Kōzaku's anger when the object of her loss remains concealed? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_KOZAKU_MONOGRAPH.md#evidence-and-review) |
+| [Ainame Caroline](characters/ITEM_CAROLINE_MONOGRAPH.md) | [Q02](#q02--person-decisions-at-v02) | Can the offer of a chance for someone else survive a real loss to herself? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_CAROLINE_MONOGRAPH.md#evidence-and-review) |
+| [Tachiuo Mary](characters/ITEM_MARY_MONOGRAPH.md) | [Q02](#q02--person-decisions-at-v02) | What does her account of equality explain under contested physical control? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_MARY_MONOGRAPH.md#evidence-and-review) |
 | Mitsuari Ayu | [Q02](#q02--person-decisions-at-v02) | Whose reputation is at stake when she has to account for evacuation? | QUALIFIED_PENDING |
 | Fremea Seiverun | [Q02](#q02--person-decisions-at-v02) | Which of her decisions remain her own when the danger is kept from her? | QUALIFIED_PENDING |
 | Mujinayama | [Q02](#q02--person-decisions-at-v02) | Which obligations to the household conflict, and who may have spoken in his place? | QUALIFIED_PENDING |
@@ -775,3 +775,19 @@ For fidelity, the principal compares the answers and the full essay with primary
   An interruption can bring an old habit of going first into question. A joke about the trouble of making change can hold up a whole queue. A complaint about points can be an attempt at authority by someone with no demonstrated power to deduct them. The corrections concerning Fox and the shop workers apply. The earlier dates of qualification and deferral remain visible (V03/09.6–24, V03/08.789–802, V02/07.8–19, V02/07.170–182, V01/05.608–631, V01/04.20–24).
 
 **Reconstruction.** Retain Yumiya and Morning Call for a decision on whether a restricted account of professional rivalry could bear operational use. An unforced invitation or a trusted teacher would open a different question. Defer the other five. The defeat allows Rafaeri no second command. There is no genuine offer of escape for Crank. Only fragments survive of the executive’s explanation of how he came to ask for help. Aomi’s answer to a fresh appeal is missing. Nothing tests the clerk’s conduct with a customer on an ordinary shift. Reopen on such evidence or on a firmer attribution of the earlier actions discussed in each essay.
+
+### Kaede’s company, Kōzaku and Honey Queen
+
+**2026-12-28.** Seven further first monographs at the same closed V07 boundary. Three authors and three critics worked in separate contexts, one author and one critic for each group below. Both roles recorded independent Japanese observations before writing or reading the new essays. Authors could then draw on earlier work. Each critic examined the articles, raised objections and checked the repairs. The principal adjudicated against W01. Each article went separately to a reader with no other study. Waniguchi’s went to a second such reader after the first located a gap in the train sequence. All seven pass both checks. Read the [correction to the train episode](#hanano-and-the-empty-train) and [the finding on the workers](#the-two-workers-in-the-car) with these decisions.
+
+- **Ibotanokikōji Kaede · Waniguchi Nokoba / Aiyose Hiyoko · Inoue Rasupetsia**
+
+  A delay before three girls join a vote makes an instructive contrast with the end of the week. Waniguchi, who proposed the vote, now refuses to consult Kaede about a killing. She would like Kaede fetched to witness it. Inoue can refuse the request and still leave the choice with Waniguchi. Kaede understands that she could lose her recruit this way. Her readiness to replace anyone lost to the team invites a more searching question about whom she can ever trust out of her sight (V01/07.590–597, V01/07.990–993, V01/08.330–335, V01/08.763–780, V01/10.36–51).
+- **Hanayama Kamitsu · Kōzaku Mitori**
+
+  The courier who keeps out of a contest for affection dies covering a colleague’s retreat. The guard who can muster an army has nobody to cover hers. The client’s safety during Kōzaku’s own barrage and his subsequent capture matter equally in judging how far Kōzaku carried out her undertaking (V01/07.550–561, V01/07.755–772, V01/07.940–962, V01/05.421–449, V01/05.548–576, V01/05.589–598).
+- **Ainame Caroline · Tachiuo Mary**
+
+  The researcher’s affectionate praise and the subject’s declaration of equality survive in the record alongside a taunt that becomes a condition Mary imposes on herself. Mary can overrule Caroline at dinner. Mary’s last answer at the laboratory gives Caroline no authority to dispose of her (V02/05.68–89, V02/06.908–910, V02/07.65–83, V02/08.559–572, V02/08.627–634, V02/08.708–744).
+
+**Reconstruction.** Carry the first three and the last two forward for decisions on the reach of their conduct across settings. Each affords some test of a request from a companion and a challenge from outside, with different stakes. Defer Hanayama and Kōzaku. The former has yet to be seen doing business with a customer or choosing between a friend and a profit. The latter has little speech outside the ambush and no comparable decision concerning someone dear to her. Revisit if an overlooked encounter, firmer attribution or changed witness permits those tests.
