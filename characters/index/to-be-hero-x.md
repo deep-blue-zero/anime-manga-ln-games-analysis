@@ -110,6 +110,56 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Reviewed current evidence:
   - [`tbhx-portrait-da-hu` — Literary portrait at the end of Season 1: The abduction, the false account and the armed assignment under threat](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_DA_HU_CHARACTER_MONOGRAPH.md)
 
+<a id="da-xiong"></a>
+
+### Da Xiong
+
+- Entity ID: `to-be-hero-x:da-xiong`
+- Entity aliases:
+  - 大雄 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-048; official English Da Xiong verified there.
+  - Dàxióng (zh-latn, TRANSLITERATION) — Pinyin from NM-048.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:da-xiong@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `da-xiong-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-portrait-da-xiong` — Literary portrait at the end of Season 1: what he makes and offers Luo Li, the rejection and the last warning](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_DA_XIONG_CHARACTER_MONOGRAPH.md)
+
+<a id="dj-shindig"></a>
+
+### DJ Shindig
+
+- Entity ID: `to-be-hero-x:dj-shindig`
+- Entity aliases:
+  - 英雄狂欢 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-049; hero and stage identity.
+  - Yīngxióng Kuánghuān (zh-latn, TRANSLITERATION) — Pinyin from NM-049.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:dj-shindig@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `dj-shindig-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
+  - `tbhx-e14-shindig-public-image`: ANIME EPISODE TBHX-S01E14; continuity `to-be-hero-x-animated-series`
+  - `tbhx-e16-shindig-sorrow`: ANIME EPISODE TBHX-S01E16; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-e14-shindig-public-image` — E14 deep reading §6: public image as the last proof of self](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E14_DEEP_READING.md#6-dj-shindig-when-public-image-becomes-the-last-remaining-proof-of-self)
+  - [`tbhx-e16-shindig-sorrow` — E16 deep reading §8: from attention to sorrow dependence](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E16_DEEP_READING.md#8-dj-shindig-from-attention-dependence-to-sorrow-dependence)
+  - [`tbhx-portrait-dj-shindig` — Literary portrait at the end of Season 1: rank, performance, coercion and pleading](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_DJ_SHINDIG_CHARACTER_MONOGRAPH.md)
+
 <a id="dragon-boy"></a>
 
 ### Dragon Boy
@@ -199,6 +249,28 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e20-withdraws-from-mg` — TBHX V2 E20 §25: Ghostblade withdraws from MG](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E20_DEEP_READING.md#25-ghostblade-withdraws-from-mg--and-learns-a-less-possessive-form-of-paternal-presence)
   - [`tbhx-spec19-s11-wang-yi` — 19 sound study §11: Wang Yi's speech, silence and passenger conversations](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#11-a-man-who-has-a-great-deal-to-say)
 
+<a id="glimmer-lab-supervisor"></a>
+
+### Glimmer Lab supervisor
+
+- Entity ID: `to-be-hero-x:glimmer-lab-supervisor`
+- Entity aliases:
+  - _None._
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:glimmer-lab-supervisor@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `ETHICS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `glimmer-lab-supervisor-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-portrait-glimmer-lab-supervisor` — Literary portrait at the end of Season 1: containment, evacuation and refusal under influence during the attack on the lab](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_GLIMMER_LAB_SUPERVISOR_CHARACTER_MONOGRAPH.md)
+
 <a id="juan-jie"></a>
 
 ### Juān jiě
@@ -221,6 +293,29 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - `juan-jie-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-juan-jie` — Literary portrait at the end of Season 1: Her management of Nice, Xiao and Lin and her dealings with Shang De](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_JUAN_JIE_CHARACTER_MONOGRAPH.md)
+
+<a id="ken"></a>
+
+### Ken
+
+- Entity ID: `to-be-hero-x:ken`
+- Entity aliases:
+  - 肯 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-026; agent card at E09.
+  - Kěn (zh-latn, TRANSLITERATION) — Phonetic source form from NM-026.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:ken@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `ken-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-portrait-ken` — Literary portrait at the end of Season 1: the DOS agent's advocacy, recruitment of Qing and dealings with Micky and Queen](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_KEN_CHARACTER_MONOGRAPH.md)
 
 <a id="lin-ling"></a>
 
@@ -275,6 +370,29 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e18-inherited-grief-doctrine` — E18 deep reading: the inherited grief doctrine at de-escalation](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E18_DEEP_READING.md#5-the-inherited-grief-doctrine-returns-at-the-exact-moment-of-de-escalation)
   - [`tbhx-e18-original-heroic-telos` — E18 deep reading: Vortex's death and the original heroic purpose](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E18_DEEP_READING.md#14-vortexs-death-destroys-little-johnnys-original-heroic-telos)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R2, R6, R7, R9, R23](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
+
+<a id="liu-zhen"></a>
+
+### Liu Zhen
+
+- Entity ID: `to-be-hero-x:liu-zhen`
+- Entity aliases:
+  - 刘真 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-021.
+  - Liú Zhēn (zh-latn, TRANSLITERATION) — Pinyin from NM-021.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:liu-zhen@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `liu-zhen-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-portrait-liu-zhen` — Literary portrait at the end of Season 1: reporting, managed access, his daughter and what he withholds](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_LIU_ZHEN_CHARACTER_MONOGRAPH.md)
 
 <a id="lucky-cyan"></a>
 
@@ -333,6 +451,29 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R5, R11, R13, R21](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
   - [`tbhx-spec19-s10-luo-li` — 19 sound study §10: her childhood take, Shindig's invitation and the exchange with Nuonuo](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#10-two-ways-to-get-luo-li-to-raise-a-hand)
 
+<a id="micky"></a>
+
+### Micky
+
+- Entity ID: `to-be-hero-x:micky`
+- Entity aliases:
+  - 米基 (zh, ORIGINAL_SCRIPT) — Crosswalk NM-025; official English Micky verified there.
+  - Mǐjī (zh-latn, TRANSLITERATION) — Phonetic source form from NM-025.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:micky@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `micky-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-portrait-micky` — Literary portrait at the end of Season 1: DOS business, patronage, bargaining and responsibility](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_MICKY_CHARACTER_MONOGRAPH.md)
+
 <a id="original-nice"></a>
 
 ### Original Nice
@@ -372,6 +513,29 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-spec03-s28` — Synthesis 03 section 28, protection sincere and causally harmful](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/03_HEROISM_POWER_LEGITIMACY_DIGNITY_AND_COERCION.md#28-nice-and-smile-protection-can-be-sincere-and-causally-harmful)
   - [`tbhx-spec13-s31` — 13 section 31, Smile's death as Original Nice's later Fear template](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#31-smiles-death-as-original-nices-later-fear-template)
   - [`tbhx-spec17-s23` — Synthesis 17 section 23, Original Nice's register](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md#23-lin-ling-and-original-nice-two-opposite-failures-of-the-equation)
+
+<a id="orphanage-director"></a>
+
+### Orphanage Director
+
+- Entity ID: `to-be-hero-x:orphanage-director`
+- Entity aliases:
+  - Dean (en, ALTERNATIVE, ambiguous) — Official English localization recorded in NM-022.
+  - 院长 (zh, ORIGINAL_SCRIPT, ambiguous) — Office title; crosswalk NM-022. No personal name is established.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:orphanage-director@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `orphanage-director-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-portrait-orphanage-director` — Literary portrait at the end of Season 1: the home, dependence, control of the children's accounts and the final assault](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_ORPHANAGE_DIRECTOR_CHARACTER_MONOGRAPH.md)
 
 <a id="qishi-god-eye"></a>
 
@@ -480,6 +644,30 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`13-dragon-boy-smile-pain-fear-and-punitive-heroism` — 13 DRAGON BOY SMILE PAIN FEAR AND PUNITIVE HEROISM](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md)
   - [`tbhx-e21-e22-direct-av-review` — E21-E22 direct Mandarin WEB review, S7–S9, S13–S19, S30](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#6-what-comes-back)
 
+<a id="supervisor-zhao"></a>
+
+### Supervisor Zhao
+
+- Entity ID: `to-be-hero-x:supervisor-zhao`
+- Entity aliases:
+  - 赵阿姨 (zh, ALTERNATIVE) — Familiar address; crosswalk NM-023.
+  - 赵主任 (zh, ORIGINAL_SCRIPT) — Title form; crosswalk NM-023, official localization provisional.
+  - Zhào zhǔrèn (zh-latn, TRANSLITERATION) — Pinyin from NM-023.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:supervisor-zhao@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `supervisor-zhao-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-portrait-supervisor-zhao` — Literary portrait at the end of Season 1: protection, luck attribution, secrecy and her dealings with the director](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_SUPERVISOR_ZHAO_CHARACTER_MONOGRAPH.md)
+
 <a id="tablet-spectator-in-purple"></a>
 
 ### The spectator in purple with the tablet
@@ -539,13 +727,15 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Analysis subject ID: `to-be-hero-x:wang-nuonuo@animated-series`
 - Series: `to-be-hero-x`
 - Continuity: `to-be-hero-x-animated-series`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `tbhx-e15-fatherhood-as-surveillance`: ANIME EPISODE TBHX-S01E15; continuity `to-be-hero-x-animated-series`
   - `wang-nuonuo-e13-review-and-specialist-11`: ANIME EPISODE TBHX-S01E13, TBHX-S01E16; continuity `to-be-hero-x-animated-series`
   - `wang-nuonuo-episode-sections`: ANIME EPISODE TBHX-S01E13, TBHX-S01E14, TBHX-S01E16, TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
+  - `wang-nuonuo-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
   - `wang-nuonuo-specialist-10`: ANIME EPISODE TBHX-S01E14, TBHX-S01E19; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-e13-av-rl5` — E13-E14 direct review RL5: who helps whom](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md#rl5--who-helps-whom-e13)
@@ -553,9 +743,11 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-e13-av-rl9` — E13-E14 direct review RL9: learning a line](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md#rl9--learning-a-line-e13)
   - [`tbhx-e13-first-impression` — E13 deep reading §16: first impression and résumé](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E13_DEEP_READING.md#16-wang-nuonuo-when-first-impression-replaces-the-r%C3%A9sum%C3%A9)
   - [`tbhx-e14-solidarity-and-misidentification` — E14 deep reading §5: solidarity and misidentification](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E14_DEEP_READING.md#5-wang-nuonuo-solidarity-does-not-confer-epistemic-immunity)
+  - [`tbhx-e15-fatherhood-as-surveillance` — E15 deep reading §8: fatherhood as surveillance before recognition](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E15_DEEP_READING.md#8-nuonuo-fatherhood-as-surveillance-before-recognition)
   - [`tbhx-e16-false-fact-true-absence` — E16 deep reading §6: false fact, true absence](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E16_DEEP_READING.md#6-nuonuo-false-fact-true-absence)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R3, R5, R15](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
   - [`tbhx-e19-exclusion-into-recognition` — E19 deep reading §10: exclusion into recognition](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E19_DEEP_READING.md#10-nuonuo-converts-exclusion-into-recognition)
+  - [`tbhx-portrait-wang-nuonuo` — Literary portrait at the end of Season 1: work, friendship, mistaken judgment and teaching](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_WANG_NUONUO_CHARACTER_MONOGRAPH.md)
   - [`tbhx-spec10-father-and-friend` — Specialist 10 §9: what Nuonuo tells a father and a friend](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md#9-what-nuonuo-tells-a-father-and-what-she-tells-a-friend)
   - [`tbhx-spec11-absent-father` — Specialist 11 §13: the absent and living father](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md#13-nuonuo-the-truth-of-an-absent-father-can-coexist-with-the-fact-of-a-living-one)
 
@@ -751,3 +943,27 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Reviewed current evidence:
   - [`07-yang-cheng-esoul-pomelo-and-inherited-heroism` — 07 YANG CHENG ESOUL POMELO AND INHERITED HEROISM](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/07_YANG_CHENG_ESOUL_POMELO_AND_INHERITED_HEROISM.md)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R7, R8, R9, R22, R25](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
+
+<a id="zac"></a>
+
+### Zac
+
+- Entity ID: `to-be-hero-x:zac`
+- Entity aliases:
+  - 扎总 (zh, ALTERNATIVE) — Executive address; crosswalk NM-054.
+  - 阿扎先生 (zh, ALTERNATIVE) — Source address; crosswalk NM-037.
+  - 阿扎 (zh, ORIGINAL_SCRIPT) — FOMO handle and cast form; crosswalk NM-037. Legal name not established.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:zac@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `zac-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-portrait-zac` — Literary portrait at the end of Season 1: FOMO recruitment, open entry, supervision and the pursuit of X](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_ZAC_CHARACTER_MONOGRAPH.md)
