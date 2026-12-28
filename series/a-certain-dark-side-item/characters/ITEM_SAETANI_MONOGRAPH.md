@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Saetani Meryujīnu through V07"
 artifact_id: ITEM_SAETANI_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -54,7 +54,7 @@ Another reprieve nearly brings Saetani to tears. The Voice doubts the investigat
 
 Moments later the Voice mentions bones. Saetani's spoken reply trips over its first word even before the explanation of how the pressure of a gloved hand on the grip might give its owner's bone structure away. The writing gives her faltering sounds here as clearly as it gave Kagiyama a silent stammer. Neither supplies a vocal performance (V03/05.143–147, V03/05.444–453).
 
-Saetani knows that the knife Kagiyama buried is biodegradable. She suggests a painstaking search through refuse facilities or along riverbeds. Taking time, she argues, is the surest shortcut. The reader has access to the prayer that accompanies the suggestion and the hope that the investigators will waste the time the knife needs to disintegrate. The narration, close to her here, cites online services that cost nothing to start using. A sufficiently clever design can take its profit in time. Hence the interest in the breakfast conversation. The danger at the table makes it easy to rush. How long could an ordinary person take over something quite inconsequential? She can make use of a conversation simply by attending to its pace. Later in the exchange at the store, Frenda actually scolds Kinuhata for buying magazines. To hear Frenda tell it, the contest was to see how long they could get by on what was free (V03/05.22–29, V03/05.40–46, V03/05.54–59, V03/05.455–470, V03/05.613–616).
+Saetani knows that the knife Kagiyama buried is biodegradable. She suggests a painstaking search through refuse facilities or along riverbeds. Taking time, she argues, is the surest shortcut. The reader has access to the prayer that accompanies the suggestion and the hope that the investigators will waste the time the knife needs to disintegrate. The narration, close to her here, cites online services that cost nothing to start using. A sufficiently clever design can take its profit in time. Hence the interest in the breakfast conversation. The danger at the table makes it easy to rush. How long could an ordinary person take over something quite inconsequential? She can make use of a conversation simply by attending to its pace. Later in the exchange at the store, Frenda actually scolds Kinuhata for buying books from the magazine section. To hear Frenda tell it, the contest was to see how long they could get by on what was free (V03/05.22–29, V03/05.40–46, V03/05.54–59, V03/05.455–470, V03/05.613–616).
 
 ## Two ways to help
 
@@ -72,7 +72,7 @@ Shiratori's file later says an execution unit within Judgment, the student disci
 
 At the table, Saetani and Kagiyama reach for equipment and their hands collide. Saetani reminds Kagiyama of an apparent accident with her bra clasp while signaling and asks whether he is in love with her. She registered an intrusion to which she initially gave no sign of reacting. By the time he answers, an opening has slipped away. The quarrel may have cost them precious seconds. It supplies no answer about either person's attraction. Even her best glimpse of ordinary leisure belongs to other people. Coffee is a comparison suggested by her clothes and equipment, the steamed bun someone else's breakfast. Her tastes, upbringing and life outside the partnership remain largely unknown (V03/05.51–55, V03/05.194–197, V03/05.464–470, V03/05.569–574).
 
-The joke about testing the pork for its advertised origin prepares a second use for the chatter from the store. In Kinuhata's magazine quiz a man who stayed home is arrested over a killing in a drinking establishment. What mistake have the authorities made? Frenda's answer is that he ate grilled meat. Then the scene returns to the pavilion. Tapping the knife with a twig, Takitsubo identifies possible traces of leather on its grip. Animal cells can give up DNA. Now Saetani hears Kinuhata protest that Frenda's answer is missing from the book. Frenda explains. Cuts from one cow in both places could have led the authorities to put the innocent man at the scene (V03/05.464–470, V03/05.581–594, V03/05.613–624, V03/05.628–644).
+The joke about testing the pork for its advertised origin prepares a second use for the chatter from the store. In Kinuhata's quiz a man who stayed home is arrested over a killing in a drinking establishment. What mistake have the authorities made? Frenda's answer is that he ate grilled meat. Then the scene returns to the pavilion. Tapping the knife with a twig, Takitsubo identifies possible traces of leather on its grip. Animal cells can give up DNA. Now Saetani hears Kinuhata protest that Frenda's answer is missing from the book. Frenda explains. Cuts from one cow in both places could have led the authorities to put the innocent man at the scene (V03/05.464–470, V03/05.581–594, V03/05.613–624, V03/05.628–644).
 
 Only now does Takitsubo contend that matching animal DNA on a person's hands would identify the very glove that held the knife. She assumes the leather inside and out comes from one animal. What about two articles made from the same hide? The reader has just heard the objection in another form. The prose leaves open whether Takitsubo has thought of it. No answer from Saetani shows whether she recognized it in time (V03/05.641–658).
 
@@ -81,6 +81,8 @@ One last echo connects the two conversations. When Kinuhata has trouble scoring 
 The strongest expectation is that Saetani will answer a suspicious silence with a carefully limited question or a real qualification. A sudden change in what the other side knows can reduce her to a glance for help. With a frightened partner she knows well and a plausible reason for close contact, she can identify a sign of distress and suggest a small correction. The one example gives less confidence in extending that judgment to a stranger. The morning shows her recovering her initiative repeatedly. When the reader first hears the father, the two reporters still think themselves safe and the killing is over. What would she do on her own if he said it again while she could still prevent another death? That would test her faith in their idea of kindness more severely than any question Mugino put to her (V03/05.72–89, V03/05.104–112, V03/05.189–192, V03/05.323–346, V03/05.396–404, V03/05.445–462, V03/05.479–490, V03/05.554–567).
 
 ## Evidence and review
+
+**2026-12-28 · 1.1.** The magazine section is known. The kind of book is uncertain (V03/05.613–616, V03/05.643). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
 
 **Standalone · 2026-12-28 · V07.** Pass. The reader was able to separate a microphone’s reach from Saetani’s ability to read someone beside her and to explain why a person she understands can still give her away. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 

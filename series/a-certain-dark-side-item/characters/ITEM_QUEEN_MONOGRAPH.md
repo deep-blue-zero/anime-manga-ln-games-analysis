@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Queen of the Army Ants through V07"
 artifact_id: ITEM_QUEEN_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -82,6 +82,8 @@ Faced with a demand backed by superior force, the queen has good reason to keep 
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** The queen speaks the alias. Its appearance in the papers is unconfirmed (V05/04.319–325, V05/04.444–453). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader could explain why the queen might make an exchange look different in front of her followers and still have the same terms in mind. The ending invites a comparison with bargaining under duress. The rival’s share of responsibility for the disappearance is an additional difficulty. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* A known rival offers a private exchange, returning a missing Ant and asking for a lead on another person. What response is plausible? What changes if the exchange must happen in front of her followers?
@@ -100,4 +102,4 @@ Faced with a demand backed by superior force, the queen has good reason to keep 
 
 **Fidelity.** Accept provisionally. Keep the distinction between the visible rows of names and her account of the deaths. The sentry’s phone limits an inference from what the Ants at the casino carried. In the comparison with Takitsubo, the proposed threat concerns a firm accused of helping burglars. The queen’s claim about replacement faces a real refusal by Takitsubo to put subordinates at risk (V05/03.458–464, V05/04.173–180, V05/04.291–296, V05/04.314–320, V05/04.390–404).
 
-**§15.6.** Use the title she confirms. Leave the blade’s target open and its attribution probable. Separate the queen’s click of the tongue from Mugino’s, the guard who produces the papers from the woman who tosses them and the alias in the file from the name reported later. No tattoo identifies a particular casino casualty (JUSTIFIED_ROLE_REFERENCE, SOURCE_REQUIRED_ANONYMITY, AMBIGUOUS_REFERENT, KNOWLEDGE_BOUNDARY_REQUIRED, V05/03.441–454, V05/04.269–296, V05/04.303–336, V05/04.434–455).
+**§15.6.** Use the title she confirms. Leave the blade’s target open and its attribution probable. Separate the queen’s click of the tongue from Mugino’s, the guard who produces the papers from the woman who tosses them and the alias supplied with the file from the name reported later. No tattoo identifies a particular casino casualty (JUSTIFIED_ROLE_REFERENCE, SOURCE_REQUIRED_ANONYMITY, AMBIGUOUS_REFERENT, KNOWLEDGE_BOUNDARY_REQUIRED, V05/03.441–454, V05/04.269–296, V05/04.303–336, V05/04.434–455).

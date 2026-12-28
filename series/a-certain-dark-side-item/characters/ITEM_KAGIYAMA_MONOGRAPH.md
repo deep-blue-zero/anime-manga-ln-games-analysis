@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Kagiyama Sasuke through V07"
 artifact_id: ITEM_KAGIYAMA_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -86,13 +86,15 @@ Given time to manage an encounter, Kagiyama can be expected to offer a useful tr
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** The service to the bereaved and the projected demonstration concern separate targets (V03/05.72–103). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader could say why a questioner might get a lively defense of the trade while still learning little about the provenance of a particular photograph. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* A hostile official who cannot yet identify him dismisses his trade as obsolete and asks for his help authenticating a damaging picture of a colleague. What might draw him out or hold him back? What changes if that official can identify him?
 
 | Question | What could be recovered from this portrait and where to check it |
 | --- | --- |
-| 1 · Motive | Serving the bereaved would let him pursue his own demonstration of the power of the press. The intended beneficiary in the recording objects (V03/05.72–103). |
+| 1 · Motive | The claim to serve the bereaved survives an intended beneficiary’s objection. Pursuing ITEM offers a chance to demonstrate the power of the press (V03/05.72–103). |
 | 2 · Choice and exception | He asks what his opponents know before deciding on retreat or a blade. Saetani doubts his readiness to disappear quietly (V03/05.97–112). |
 | 3 · Reasoning | He invites an inference about the knife rather than try to impose it. He underestimates Mugino’s eye for the signs of his occupation (V03/05.219–246, V03/05.491–510). |
 | 4 · Speech | Politeness to the caller gives way to private sarcasm. At the pavilion he warms to his trade. His panic gets a rhythm even in the signals between colleagues (V03/05.25–49, V03/05.141–148, V03/05.273–296). |

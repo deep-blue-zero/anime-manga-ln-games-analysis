@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Hanagai through V07"
 artifact_id: ITEM_HANAGAI_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -86,6 +86,8 @@ Given a new piece of suspect work, there is good reason to expect Hanagai to loo
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** The passage names no particular smokers or drinkers and gives no count (V04/08.412–413). The warning about alloys depends on a report (V05/04.375). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader could explain why a mistress might welcome Hanagai’s professional advice and still have to ask a separate question about the stranger’s safety. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* After the encounter at the house, a young mistress shows Hanagai a suspect piece of work that a stranger might have to deliver. How far could the mistress rely on Hanagai to identify its maker’s intentions and to keep the stranger safe?
@@ -102,6 +104,6 @@ Given a new piece of suspect work, there is good reason to expect Hanagai to loo
 | 8 · Comparable case | Ask for a precaution and the signs that suggested it. A trade explanation can rival a moral reading of the missing mark. Clearing a crowd could also help Shizuri fight. There is little warrant for a promise about the courier (V04/08.903–936, V05/04.367–375, V05/04.523–551). |
 | 9 · Where to stop | Withhold the assignment of the two final effects to the two throwers. The earlier suggestions make one division plausible (V04/08.435–440, V04/08.774–798). |
 
-**Fidelity.** Accept provisionally. The account of the driver has to hold together three different things. Frenda arrives at an explanation, a set of papers establishes a commission for imitations and Hanagai admits a killing. The divided knowledge matters again when she reads the character of another professional. His account of his specialty differs from the report she uses (V04/05.365–370, V04/05.530–539, V04/05.555–560, V04/08.903–905, V05/04.353–356, V05/04.523–551).
+**Fidelity.** Accept provisionally. The account of the driver has to hold together three different things. Frenda arrives at an explanation, a set of papers establishes a commission for imitations and Hanagai admits a killing. The divided knowledge matters again when she reads the character of another professional. His account of his specialty differs from the report she uses (V04/05.365–370, V04/05.530–539, V04/05.555–560, V04/08.903–905, V05/04.353–356, V05/04.375, V05/04.523–551).
 
-**§15.6.** Retain Hanagai as given and qualify Frenda’s impressions. Distinguish the request to continue from the unobserved first order. Specify the likely speaker on sewers, the narrator on obedience and the later caller and respondent. Keep the two servants’ refreshments unassigned (SOURCE_REQUIRED_ANONYMITY, AMBIGUOUS_REFERENT, KNOWLEDGE_BOUNDARY_REQUIRED, V04/05.344–357, V04/05.420–425, V04/05.490–494, V04/08.399–425, V04/08.927–936, V05/04.339–351).
+**§15.6.** Retain Hanagai as given and qualify Frenda’s impressions. Distinguish the request to continue from the unobserved first order. Specify the likely speaker on sewers, the narrator on obedience and the later caller and respondent. Leave the tobacco and brandy with unnamed members of the staff (SOURCE_REQUIRED_ANONYMITY, AMBIGUOUS_REFERENT, KNOWLEDGE_BOUNDARY_REQUIRED, V04/05.344–357, V04/05.420–425, V04/05.490–494, V04/08.399–425, V04/08.927–936, V05/04.339–351).

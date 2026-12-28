@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Morning Call through V07"
 artifact_id: ITEM_MORNING_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -116,6 +116,8 @@ See also [the two calls](../readings/ITEM_V07.md#two-phones) and [the decision o
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** The check on everyday life now points to the private complaint. The answer about returning distinguishes alarm, action and possible motive (V07/04.202–211, V07/04.292–294). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The first reader flagged a local ambiguity about who was arguing from supply and who from taste. Both claims are Frenda’s. A fresh reading after clarification distinguished the revision of a tactic from a new appraisal of Frenda. An unfamiliar detail alone would hardly predict an attack. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* After she has decided she knows all she needs to know about Frenda, an unfamiliar choice in a piece of Frenda’s work unsettles one of her predictions. How might she treat the anomaly? Would the same expectation extend to a teacher she still wants to learn from?
@@ -123,11 +125,11 @@ See also [the two calls](../readings/ITEM_V07.md#two-phones) and [the decision o
 | Question | What could be recovered from this portrait and where to check it |
 | --- | --- |
 | 1 · Motive | Even in private she wants a senior to admire. The business with Quarterback gives another reason to keep working. No fee for killing her idol is shown (V07/06.331–340, V07/06.691–720). |
-| 2 · Choice and exception | She presses for the same outcome even at the cost of precision. Fear for the laboratory can send her running and concern for equipment can bring her back (V07/04.215–257, V07/06.552–575, V07/06.605–608). |
+| 2 · Choice and exception | She presses for the same outcome even at the cost of precision. The alarm is palpable, the return reported. Reluctance to abandon equipment would help explain the second (V07/04.202–211, V07/04.215–257, V07/04.292–294, V07/06.552–575, V07/06.605–608). |
 | 3 · Reasoning | She tests her workmanship by hand. A second check of the blonde girl leaves the crucial first assumption intact (V07/06.323–334, V07/06.385–398). |
 | 4 · Speech | The question about the imitation may go unheard. Deference can contain abuse, and the rougher address comes just as Frenda denies her mastery (V07/02.282–294, V07/06.525, V07/06.594–607). |
 | 5 · Relationships | Frenda knows very little about her pupil. She can still tell her work from her own. The rival Morning Call thinks she can discount is Takitsubo (V07/06.458–474, V07/06.579–599, V07/06.609–627). |
-| 6 · Ordinary life | The irritation with weather forecasts and the possible superstition about clothes are unusually intimate details. The private endearment leaves love an open question (V07/04.215–230, V07/06.77–104). |
+| 6 · Ordinary life | The irritation with weather forecasts and the possible superstition about clothes are unusually intimate details. The private endearment leaves love an open question (V07/04.202–211, V07/06.77–104). |
 | 7 · Change | The later history of study looks back. A change in her business is plausible. Neither the first sale nor the point at which study became sufficient to her can be dated (V07/04.141–151, V07/06.331–340, V07/06.702–720). |
 | 8 · Comparable case | She might count the variation against Frenda while revising her own procedure. Gaps once invited experiment. Nothing shows a comparable confrontation with a teacher whose authority still holds (V07/06.331–340, V07/06.473, V07/06.550–599). |
 | 9 · Where to stop | Decline to infer a personal apprenticeship or a romance from the solitary endearment and the first meeting. The use of her name on a screen is poor evidence for survival (V07/06.93–104, V07/06.463–473, V07/06.636–645, V07/10.152–154). |

@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Satō Rikaon through V07"
 artifact_id: ITEM_RIKAON_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -66,7 +66,7 @@ The flash of the second shot precedes any clear sign that Mugino can oppose it. 
 
 ## A limit to the boast
 
-Before the officers ever got out of the tank, Takitsubo had tried to reach one of ITEM’s support crew caught in the bombardment. Mugino pulled her to safety instead. Rikaon has no known access to that glimpse of how the enemy works. The reader has seen the instinct to reach out cost Rikaon her footing and imperil Takitsubo’s escape. An impulse on which Rikaon might pride herself is shared even by a member of the team she dismisses as individualists (V03/08.108–117, V03/08.173–175, V03/08.525–531, V03/08.763).
+Before the officers ever got out of the tank, Takitsubo had tried to reach one of ITEM’s support crew caught in the bombardment. Mugino pulled her to safety instead. Rikaon has no known access to that glimpse of how the enemy works. The reader has seen the instinct to reach out cost Rikaon her footing and imperil Takitsubo’s escape. An impulse on which Rikaon might pride herself is shared even by a member of the team she very likely dismissed as individualists (V03/08.108–117, V03/08.173–175, V03/08.525–531, V03/08.763).
 
 Mugino lets the light in her hand go out and spares the four. Nobody dies inside the warehouse. The earlier bombardment has killed people outside it. The notice of the unit’s defeat tells other students little about the duties that have called for this solidarity. There is no secure later account through V07 of how Rikaon felt about the outcome, of a life before these deployments, or of a friendship outside them. Her response to Fox warrants no inference about romantic attachment or intimate preferences (V03/08.108–115, V03/08.752–767, V03/08.791–802, V03/09.6–24, V03/12.42).
 
@@ -76,6 +76,8 @@ The [volume three reading](../readings/ITEM_V03.md) follows the encounter. The [
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** The untagged charge of individual play very likely comes from Rikaon. The question about expendability has its own citation (V03/08.343, V03/08.528, V03/08.551). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader recovered both the appetite for a demonstration and the limit it encounters when Fox needs help. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* A contractor who stayed within an intelligence assignment is pinned down. Fox asks Rikaon to get the contractor out, at some risk to the unit’s next move. What in her behavior travels to this case, and what does not?
@@ -84,9 +86,9 @@ The [volume three reading](../readings/ITEM_V03.md) follows the encounter. The [
 | --- | --- |
 | 1 · Motive | She wants usable intelligence and the pleasure of making an enemy understand her advantage. She can also act at once to help a colleague (V03/08.63–66, V03/08.388–395, V03/08.763). |
 | 2 · Choice and exception | She saves a particularly good opportunity to hurt an opponent. The delay gives the enemy time to communicate. Danger to Fox can draw an immediate warning (V03/08.455–471, V03/08.550–564). |
-| 3 · Reasoning | She knows where to find moving hazards. She is late to understand the call and may give Frenda warning herself. She still discounts the enemies’ teamwork (V03/08.373–394, V03/08.427–441, V03/08.464–471, V03/08.528). |
+| 3 · Reasoning | She knows where to find moving hazards. She is late to understand the call and may give Frenda warning herself. She very likely still discounts the enemies’ teamwork (V03/08.373–394, V03/08.427–441, V03/08.464–471, V03/08.528). |
 | 4 · Speech | Her elaborate courtesy persists through a shouted threat and falters when she has to face two opponents. With Fox a short acknowledgment can suffice (V03/08.388–395, V03/08.437–440, V03/08.579–585). |
-| 5 · Relationships | She gives Fox’s light energy, depends on Coyote for cover and has to ask for time. She treats Kinuhata as possibly expendable. Frenda’s intervention changes the terms of their encounter (V03/08.373–380, V03/08.427–441, V03/08.503–524, V03/08.550–553). |
+| 5 · Relationships | She gives Fox’s light energy, depends on Coyote for cover and has to ask for time. She treats Kinuhata as possibly expendable. Frenda’s intervention changes the terms of their encounter (V03/08.343, V03/08.373–380, V03/08.427–441, V03/08.503–524, V03/08.550–553). |
 | 6 · Ordinary life | A shoulder rub might mean weariness. The kiss on a battery suggests play. Neither gesture establishes a habit, and a period of recovery still leaves her able to act (V03/08.24–30, V03/08.550–564, V03/08.579–585). |
 | 7 · Change | The reach for Fox comes before the reader learns that Jackal was already down. The timing of Rikaon’s discovery remains unknown (V03/08.610–618, V03/08.750–767). |
 | 8 · Comparable case | She is likely to take Fox’s cue seriously. Staying within the brief removes her complaint about Freeze. No duty to a contractor or willingness to accept a known cost follows (V03/08.63–66, V03/08.579–588, V03/08.763). |
