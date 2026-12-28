@@ -4,7 +4,7 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER_V06_V10
 artifact_type: meal_venue_and_visual_form_ledger
 generation: HNL-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Meal, comparison, venue, principle, page-form and pattern records for V06 to V10, with the schemas in force and the cumulative tables"
 source_boundary: "HNL-JP-V06-W01 through HNL-JP-V10-W01; admission state is owned by the entrypoint"
@@ -195,7 +195,7 @@ The rows HNL-MA-001 to HNL-MA-006 are carried forward in the wording of the earl
 |---|---|---|---|
 | HNL-MA-001 | No pages, panels, lettering or menu text inspected | V01–V06 INSPECTED; V07–V15 NOT_INSPECTED | Actual mapped STILL_IMAGE inspection |
 | HNL-MA-002 | Episodic format, lunch premise and stated code unverified | CONFIRMED FOR V01 TO V06 as to format and premise; in ch. 54 the lunch told is not Hiroshi's. Whether a code or a competence underlies the statements is HNL-Q0012 | First-volume review confirms, narrows or retires the meal, venue, principle and price/time schemas |
-| HNL-MA-003 | Image-count change at volume 07 unexplained | NOT_ASSESSED; the integrating session checks it before V07 is admitted | Classify before any volume 07 form record rests on it |
+| HNL-MA-003 | Image-count change at volume 07 unexplained | CLASSIFIED FOR V07: six colour pages of a cover gallery, no story; larger page raster in the same proportions (HNL-SRC-04) | Classify before any volume 07 form record rests on it |
 | HNL-MA-004 | Layout, facing pages and colour of the digital edition unverified | VERIFIED FOR V01 TO V06 | Verify before any spread, page-turn or colour claim |
 | HNL-MA-005 | Real-world venues, products and dishes not verified externally | SOURCE_SCOPE_LIMIT | Page evidence only; no outside lookup, review or recommendation |
 | HNL-MA-006 | Parent work and adaptations not admitted | SOURCE_SCOPE_LIMIT | No external fact or event claim; any expansion separately governed |
@@ -206,3 +206,4 @@ The rows HNL-MA-001 to HNL-MA-006 are carried forward in the wording of the earl
 |---|---|---|---|
 | HNL-MH-015 | 2026-12-28 | Opened at the semantic checkpoint after V05 | Schemas and state in force entered from the checkpoint; no record of V06 |
 | HNL-MH-016 | 2026-12-28 | V06 entered | Meals and comparisons HNL-M-0046 to HNL-M-0054; HNL-SP-0056, HNL-SP-0057; HNL-F-0036; occasions and pattern chapters 46 to 54 added to the cumulative tables. No depicted-food row and no venue row |
+| HNL-MH-017 | 2026-12-28 | Image-count check before V07 | HNL-MA-003: NOT_ASSESSED → CLASSIFIED FOR V07; no record of V07 |

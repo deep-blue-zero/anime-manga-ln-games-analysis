@@ -4,7 +4,7 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: HNL-G1
-version: "1.8"
+version: "1.9"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
 source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01 identity-bound; V01 to V06 inspected; per-volume admission below"
@@ -42,7 +42,7 @@ Creator metadata names 塚原洋一 and 臼井儀人 in every package, but the o
 
 On 2026-12-28 a supplied local copy of all fifteen packages was opened for binding. Every digest and byte size equals the import manifest's record, every archive passes its integrity test, every spine document resolves to exactly one distinct page image, page progression is right to left, and each package names 双葉社 as publisher. The first image is declared as a centred single page and the rest alternate right and left, which fixes the facing pairs (i0002–i0003, i0004–i0005 and so on). Page rasters measure 844×1200 pixels in V01–V06 (one V01 page is 843 wide) and 1125×1600 in V07–V15.
 
-The package metadata carries no publication dates. The image counts suggest fixed-layout comic volumes. Page completeness, apparatus, colour pages, chapter structure and reading order are verified for V01 to V06 and remain unverified for V07–V15. The step from 162 to 168 images at volume 07 is unexplained: it may reflect pagination, apparatus, colour or a different edition design. The integrating session checks it before volume 07 is admitted. No embedded title carries a digital-bonus or special-edition label.
+The package metadata carries no publication dates. The image counts suggest fixed-layout comic volumes. Page completeness, apparatus, colour pages, chapter structure and reading order are verified for V01 to V06 and remain unverified for V07–V15. The step from 162 to 168 images at volume 07 is apparatus: volume 07 adds a colour gallery of its own covers, i0162–i0167, before the colophon (HNL-SRC-E11). For volumes 08–15 the same cause is likely from their equal count and is confirmed volume by volume. No embedded title carries a digital-bonus or special-edition label.
 
 The work is understood bibliographically to be a spin-off of クレヨンしんちゃん, built around lunches eaten out by its title character during the working day. That understanding comes from general bibliographic knowledge and from the title's own words, not from the supplied pages; the episodic one-meal-per-chapter format and the weight of inner monologue were expectations for the first inspection. V01 to V06 confirm both for their fifty-four chapters, except that the meal and the monologue of chapter 54 belong to Haruka; later volumes are unread.
 
@@ -167,13 +167,13 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 | HNL-SRC-01 | V01 to V06 content inspected in full; V07–V15 unreviewed | No narrative or completeness claim beyond V06 |
 | HNL-SRC-02 | Digest binding, spine order and right-to-left direction verified for all fifteen packages; V01 to V06 chapter maps confirmed from title pages, contents and folios | Confirm each volume's printed chapter boundaries against its pages |
 | HNL-SRC-03 | Episodic one-lunch-per-chapter format and the lunch premise confirmed for V01 to V06; unverified for V07–V15 | The [first-volume architecture review](audits/HNL_V01_ARCHITECTURE_REVIEW.md) passed with amendments on 2026-12-28: it confirmed the meal home and narrowed the venue and stated-principle homes. Check format and premise in each later volume |
-| HNL-SRC-04 | Image count changes from 162 (V01–06) to 168 (V07–15), and page raster size changes at the same volume; cause unresolved | The integrating session classifies the cause before volume 07 is admitted; no interpretation in advance |
+| HNL-SRC-04 | Image count changes from 162 (V01–06) to 168 (V07–15), and page raster size changes at the same volume. CLASSIFIED FOR V07: the six additional images are the publisher's colour gallery of the covers (i0162–i0167) and hold no story; the pages are 1125x1600 and no longer 844x1200, in the same proportions | V07 may be admitted. The gallery and the end matter are opened only after the last chapter, because i0156–i0157 preview volume 08 and i0164 shows matter of volume 07. Confirm the gallery in each of V08–V15 |
 | HNL-SRC-05 | Verified from the V01 cover and title page and unchanged in V02 to V06: キャラクター原作 臼井儀人 (original characters), 漫画 塚原洋一 (manga), アクションコミックス / ACTION COMICS, 双葉社 | Record any later change of credit |
 | HNL-SRC-06 | V01 to V06 apparatus classified above; V07–V15 unclassified | Separate covers, colour inserts, tables of contents, character introductions, printed menus or maps, author's notes, afterwords, bonus pages and previews, with spoiler horizons |
 | HNL-SRC-07 | Reading order and facing pages verified from package page-spread metadata and printed folios; V01 to V06 have colour on the cover only | Facing-page claims refer to this digital edition's landscape pairing |
 | HNL-SRC-08 | Parent work, adaptations, translations, serialization and outside restaurant information excluded | New witness and comparison scope required; contamination check at every checkpoint |
 | HNL-SRC-09 | Native-resolution route used for every page of V01 to V06 | Each participant checks dialogue, ruby, handwriting and menu text; illegible regions are recorded as gaps |
-| HNL-SRC-10 | Owner run HNL-RUN-20261228-V01-V15 authorized 2026-12-28; lock OPEN; V01 to V06 closed, V07 next after the image-count check of HNL-SRC-04 | Admit one volume at a time through V15 |
+| HNL-SRC-10 | Owner run HNL-RUN-20261228-V01-V15 authorized 2026-12-28; lock OPEN; V01 to V06 closed, image-count check of HNL-SRC-04 done; V07 next | Admit one volume at a time through V15 |
 
 ## Update and history
 
@@ -193,3 +193,4 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | HNL-SRC-E08 | 2026-12-28 | HNL-JP-V04-W01 IDENTITY_BOUND → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE | All 162 images opened by successive sessions of the principal analyst: i0001–i0005 by the mapping session, i0005–i0154 in chapter order, i0155–i0162 by a session that takes no part in V05; image map, apparatus and colour recorded above; participation and exposure in the [V04 checkpoint](checkpoints/HNL_V04_CHECKPOINT.md) |
 | HNL-SRC-E09 | 2026-12-28 | HNL-JP-V05-W01 IDENTITY_BOUND → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE | All 162 images opened by successive sessions of the principal analyst: i0001–i0005 by the mapping session, i0005–i0154 in chapter order, i0155–i0162 by a session that takes no part in V06; image map, apparatus and colour recorded above; participation and exposure in the [V05 checkpoint](checkpoints/HNL_V05_CHECKPOINT.md) |
 | HNL-SRC-E10 | 2026-12-28 | HNL-JP-V06-W01 IDENTITY_BOUND → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE | All 162 images opened by successive sessions of the principal analyst: i0001–i0005 by the mapping session, i0005–i0154 in chapter order, i0155–i0162 by a session that takes no part in V07; image map, apparatus and colour recorded above; participation and exposure in the [V06 checkpoint](checkpoints/HNL_V06_CHECKPOINT.md) |
+| HNL-SRC-E11 | 2026-12-28 | HNL-SRC-04: cause unresolved → CLASSIFIED FOR V07 | Package metadata shows the chapters of V06 and V07 opening at the same images. One separate session opened V07 i0155–i0168 once each and no story page: end card, preview of volume 08 (SPOILER), four advertisement pages, six colour pages of the cover gallery, colophon. That session takes no other part in V07 or V08. The witness stays IDENTITY_BOUND; no chapter was read |
