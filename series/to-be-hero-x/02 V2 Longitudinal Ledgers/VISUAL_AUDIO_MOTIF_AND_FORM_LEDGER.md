@@ -11,7 +11,7 @@ status: canonical
 source_boundary: Mandarin-primary audiovisual Season 1 E01-E24; frozen episode readings, frame/contact-sheet evidence, motion/video audits, credits/epilogue audits, and the E24 future-facing credits-coda audit
 visual_status: Full-series formal stabilization complete
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03B preserves verified local audio/performance evidence but does not claim a fresh full-season acoustic audition
-audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §§2A and 2C–2I
+audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §§2A and 2C–2J
 legacy_id_policy: Phase-1 VF identifiers are episode-local and may repeat; current full-series findings use unique P2-VF identifiers
 targeted_av_evidence_ledger: TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 post_t03b_addenda: 5
@@ -19,7 +19,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-28
-revision: AV-2026-12-28H
+revision: AV-2026-12-28I
 ---
 
 # Visual, Audio, Motif, and Form Ledger
@@ -208,6 +208,17 @@ Current reading of the preserved episode entries and motion audits. See [S1–53
 - **VF-E22-05–06.** Replace the simple snap into water. Six strong matches to the E11 sound. At the last the approach is already slowing. A hold, a hand of a different order, a crinkle, an empty view, sounds of paper and a wad in X's hands. About 1.7 seconds afloat between the first splash and the beginning of the change. Liang returns still drawn. The rhyme of two fights for air stands without requiring X to know of the first (S42–47).
 - **Sound.** Separate the gift of a smile from Smile's later parody of happiness, the threatening use of a familiar insult by Liang from the voice he remembers, and cries of grief from the apology in the captions for the English dub. Compare *Light in the Shadows* in the lesson and *KONTINUUM* at both discoveries, in each case credited and heard. Keep *Scar* as a candidate for the river song. Evidence of musical recurrence across the fights does not securely identify both with the song (S14, S25–26, S34–36, S49–52).
 
+## 2J. Who can see the same picture? · AV-2026-12-28I
+
+Current amendments to the episode observations below. Use [formal §21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for the timed passages and the limits on each.
+
+- **E05–08.** The vote to predict a victory follows the announcement of the closure of the plaza and surrounding area. The star and the two cut stones in the light with Yang and the veteran give E24's warning about excessive Trust a place. The application, the record about the orphan, the tablet remembered from another side of the desk, the outline of the man against the FOMO screen with Yang picked out. No guarantee of one database, date of access or reader (§§21.2–10, Z67, Z75–76). Return to the activist's answer for the names of both men accused in the crash (Z85).
+- **VF-E23-01–05/09–11/13–15.** The same child's delight twice, the second time with her eyes visible. A real chance to watch someone assemble a false victory in a phone editor. One jeer. The repairer of the vending machine is Xinya. The waiting customer wears black. On the paving and shutter X is already in white. At the microphones the view of a man by the sign combines the place of the civilian and the appearance of the champion. A snap sounds within the picture of the white zigzag. Treat a memory of his helper as a strong reading of A-Hu's delay and an exact replay as considerably less likely (U2–9, U20–24, U31–32, U35).
+- **VF-E23-06–08/12.** A hand opens for the dog under the axe. In the hospital one small finger moves and he can put something into her palm. The tie is absent, the roll short. Neither a title deed nor a tie established. Use S15–16 and S50 for the other pieces kept in memory. Amend VF-E23-11–12. The dark digits can be read before they align. The attacker is defeated. Destruction stays open. Nice catches a spray on his arms here. See Z79 for drops on his face in the return to Smile's death. A snap accompanies the change in depth of Nice's face in E23. The housing pitch joins the two episodes. No comparable snap match on the roof in E01. Nothing dates the refusal by the night on the roof (U30–39).
+- **VF-E24-01–04, X05–08.** The worker turns his visitor into a blocky figure against his wall in the privacy of his home. He changes clothes and depth in answer to the intrusion. The Commission screen can show the two appearances together, show X at a vending machine and give a grade, yet leave field after field on the same person unanswered. The vehicle comes out of a billboard. The design on a coin takes the force of a beam. The road escape ends outside. The pursuit resumes inside. The opening of the drink inside is separated by an advertisement with the same sound at both edges (Z9–21, Z34, Z40–43).
+- **VF-E24-05–09, X09–11 and Clip 05 X12–15.** The darkening god becomes a smiling X. The date panels can change without another audible snap. Yan takes the place of the carving by a substitution, the following handshake puts him in front of FOMO. The child and the company both acquire a history. The change dates neither the handshake nor the study of Yang's file (Z61–76). Keep the waterline under the blade, the aircraft by Vortex, the fingers of the two girls, the light on the staff and the robe passing from one occasion in Qīng's childhood to another. They warrant different strengths of connection (Z80–89). Amend X14 for Clip 05. The coin has come to rest before X resumes speaking (Z90–91).
+- **VF-E24-10–11 and Clip 04 X12–15.** Two PA flashes at the end of the dominoes. One clear match to the sound. Compare the two halves of the answer at the arena. Ten units presented, eight platforms strongly supported in the lift, A-Hu still in the tunnel. Both Treeman entrants can be seen before the six unobscured pictures of the report about them. Keep the change of programme at the ballot. The new ten belong to a vote (Z92–124). Amend X15 for Clip 04. The credit overlay is gone at W1313.750, well before both parts of X's answer (Z114).
+
 
 ## 3. Representational regime taxonomy
 
@@ -268,7 +279,7 @@ Ordinary space is one of the season's strongest counterweights to public totaliz
 
 These spaces do not reveal an untouched essence. They show persons inside repeatable obligations, habits, limits, care work, and material dependencies that public hero images omit.
 
-The formal movement from spectacle to ordinary space often marks ethical clarification. Firm Man becomes legible after the statue crisis gives way to moving boxes. Xiao's autonomy is restored through luggage and a practical destination rather than a final romantic tableau. E24's city-scale conflict ends in a bar, and the season's metaphysical challenge ends with clocking out.
+The formal movement from spectacle to ordinary space often marks ethical clarification. Firm Man becomes legible after the statue crisis gives way to moving boxes. Xiao's autonomy is restored through luggage and a practical destination rather than a final romantic tableau. In E24 the conflict reaches the bar too. The promise of clocking out comes at the beginning of a public engagement.
 
 This is not a simple claim that domesticity is good. The orphanage, Yan Mo's shop, and family relations can contain control, secrecy, and misrecognition. Ordinary space matters because it restores plurality and consequence, not because it is pure.
 
@@ -305,7 +316,7 @@ E22-E24 establish several states as diegetically operative rather than merely ex
 - reduction of Liang to a manipulable image-object;
 - shared planar combat on horizontal and vertical surfaces;
 - X's entry into the state he authors;
-- multi-subject, multi-state combat in civilian presentation;
+- a capture in civilian dress and multi-subject combat across a change of presentation (Z9, Z12–15),
 - spatial transposition and large-object instantiation/transposition;
 - shared history-space with information-bearing environments;
 - 2D-to-3D tournament transition;
@@ -323,7 +334,7 @@ The season repeatedly breaks the assumption that realistic or polished represent
 
 ### 4.1 Amateur falsity can preserve relation
 
-Xinya's homemade A-Hu hero video is visibly fabricated. It uses CG, captions, music, and improvised spectacle. Its factual surface is false, yet it carries a relational recognition that later becomes causally important. Xinya sees A-Hu as capable of becoming more than the circus role imposed on him.
+Xinya films a bark and a fall, adds rings and a flare, checks off effects, music and title. The sole commenter she attracts is a poor judge of the effort it took. Keep the child's investment and the failed impersonation in view together (U9).
 
 The ethical value does not come from amateurism itself. It comes from provenance, reciprocity, and the possibility that A-Hu can later answer and inhabit the projected identity.
 
@@ -341,7 +352,7 @@ Wolf Girl's books, childhood flashbacks, photographs, recordings, notebooks, and
 
 E24 gives X extraordinary epistemic and formal authority. He brings A-Hu into a shared environment where forbidden Zero history becomes observable. This is stronger than ordinary exposition, but it does not justify calling the environment unmediated reality.
 
-The scene's ethical strength lies in X saying, in effect, **come look**, rather than demanding belief. A-Hu becomes a witness inside the representation. X remains the author or organizer of the world-state, so provenance and verification still matter.
+X invites A-Hu to look, having already told him to expect the truth. The dog can contest what he sees. In the telling, X has the further advantage of arranging a world for him to see it in (Z58–63).
 
 ### 4.5 Stable rule
 
@@ -485,7 +496,7 @@ The Qīng/Shindig comparison is therefore useful but bounded:
 
 ### 7.5 Public speech as role production
 
-Podiums, press conferences, hero introductions, and manifesto broadcasts make singular speakers stand for distributed causes. A-Hu's podium solitude is the clearest example: the form simplifies the event before the speech explicitly claims sole credit.
+A-Hu stands alone in front of writing about his single-handed victory. The reporter can ask him for confirmation almost as if reading it off the board. The decisive simplification is complete before the question. A-Hu accepts it after a long pause (U35).
 
 ### 7.6 Tournament as total stage
 
@@ -603,7 +614,7 @@ Objects repeatedly carry information that public moving images omit. Their signi
 | **Merchandise / miniaturized Big Johnny** | FOMO and public recovery | trauma made ownable, legible, and economically circulable |
 | **Coin** | X | remembered threshold and contingency/fate emblem; explicitly demoted from ultimate origin or binary decision device |
 | **Domino/image panels** | E24 | biographies become the material surface of causality; separate arcs become one moving archive |
-| **Beverage can, car, bar objects** | E24 X sequences | ordinary object continuity inside higher-order world-state transitions; power does not abolish shared material life |
+| **Beverage can, car, bar objects** | E24 X sequences | the car from an advertisement, the blade exchanged for a can and a second can tumbling as the sign changes (Z31, Z34, Z52–56); power does not abolish shared material life |
 
 ### 10.1 Still image versus continuous performance
 
@@ -689,7 +700,7 @@ These events contain temporal gaps. The sequence is diegetic epilogue and politi
 
 ### 12.3 Season-synthesis credits
 
-Episode 24 overlays production credits, hero-introduction machinery, causal montage, tournament convergence, and the final labor-boundary joke. The credits do analytical work: actual production labor becomes visible while the fiction speaks about hero production and clocking out.
+Episode 24 overlays production credits on the end of X's remark about pieces and on the hero introductions at the tournament convergence (W1246.208–1313.708). The final labor-boundary joke follows after the overlay has gone (Z93, Z114). The credits do analytical work: actual production labor becomes visible while the fiction speaks about hero production, shortly before X speaks of clocking out.
 
 Treat this as metafiction-adjacent rhyme, not proof that characters perceive the staff credits.
 
@@ -706,7 +717,7 @@ It reinforces:
 - adjacency of ordinary and spectacular space;
 - free movement among graphic, digital, comic, and abstract styles.
 
-It does **not** advance current chronology or establish that X causes its style transitions. `THE FOOL` remains an open motif associated plausibly, but not conclusively, with beginnings, risk, contingency, or fate.
+Keep X's status in the ballot and the cards in the coda separate from his actions in the story. THE FOOL belongs with THE CHARIOT, WHEEL of FORTUNE and THE DEVIL (Z117–122). No reading of those cards decides the tournament.
 
 ### 12.5 Preview and sponsor quarantine
 
@@ -736,7 +747,7 @@ The strongest current evidence supports:
 - shared planar-state combat;
 - movement across horizontal and vertical surfaces;
 - X's participation inside the state he creates;
-- multi-target, multi-state combat while in civilian presentation;
+- a capture in civilian dress and multi-target combat across a change of presentation (Z9, Z12–15);
 - spatial transposition;
 - large ordinary object instantiation or transposition;
 - shared didactic history-space;
@@ -850,7 +861,7 @@ Episode 20's credits-song lexical field includes promise, destiny, selfhood, dec
 
 ### Timing can carry philosophy
 
-Motion confirms the pause between X's epic claim to defy fate and the mundane completion, `clock out on time`. The delay is part of the meaning. This is a directly verified delivery/timing claim even though it is not a full vocal-profile analysis.
+Between the two printed parts of X's answer about 10.8 seconds, including the transformation and five almost equal looks. The speaker can complete one syntactic unit even if a viewer cannot track him across space (Z112–114).
 
 ## 14.3 Music and performance case matrix
 
@@ -862,7 +873,7 @@ Motion confirms the pause between X's epic claim to defy fate and the mundane co
 | DJ Shindig | rhythm/performance and coercive synchronization are structurally continuous | precise musical syntax, processing, motif recurrence |
 | Ghostblade | silence has social and formal effects. Music offers another way to reach someone | comparative reach of the local findings in §2G |
 | E20 credits | aspirational song language is set against mixed ethical consequences | full lyric, melody, harmonic and mix analysis |
-| E24 finale | delivery pause and credits overlap close the labor/anti-apotheosis thesis | score architecture of the history-space, tournament, and coda |
+| E24 finale | introductions share the frame with credits, last question and answer clear of them | compare the long breaks in the telling with the welcome, the snap in the answer and the duet in the coda (Z72–94, Z112–124) |
 
 ## 14.4 Current audio synthesis
 
