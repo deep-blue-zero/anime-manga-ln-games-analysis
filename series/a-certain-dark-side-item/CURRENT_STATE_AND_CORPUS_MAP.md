@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.24"
+version: "2.25"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "f6ad81032776b5102ec3973929612d7295c39556"
+basis_commit: "e9fc02eaeb7eb4a0584dd141954a5411b144e496"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -118,7 +118,14 @@ See [the six pairs within ITEM](ITEM_MISSION_AND_PAGE_LEDGER.md#the-six-pairs) f
 
 ### Individual portraits
 
-**Portraits through V07.** The [portrait directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) links 60 of the 63 qualified subjects to accepted provisional monographs and individual checks. Start with a question there or with [the decisions on the portraits](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07). The four V03 portraits below remain available at the earlier boundary.
+**Portraits through V07.** The [portrait directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) links all 63 qualified subjects to accepted provisional monographs and individual checks. Start with a question there or with [the decisions on the portraits](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07). The four V03 portraits below remain available at the earlier boundary.
+
+| The four at V07 | A question for the portrait |
+| --- | --- |
+| [Mugino Shizuri](characters/ITEM_MUGINO_V07_MONOGRAPH.md) | Who can make her reconsider a sentence of death? |
+| [Takitsubo Rikō](characters/ITEM_TAKITSUBO_V07_MONOGRAPH.md) | Who gets to learn the cost of her help? |
+| [Frenda Seiverun](characters/ITEM_FRENDA_V07_MONOGRAPH.md) | How long can she wait before she has to explain? |
+| [Kinuhata Saiai](characters/ITEM_KINUHATA_V07_MONOGRAPH.md) | How much can the girl assigned to be the shield choose for herself? |
 
 ### The V03 checkpoint
 

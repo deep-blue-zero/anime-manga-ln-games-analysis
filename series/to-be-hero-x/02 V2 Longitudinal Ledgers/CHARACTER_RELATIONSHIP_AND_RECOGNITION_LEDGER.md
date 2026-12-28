@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: PORTRAITS-2026-12-28M
 ---
 
 # Character, Relationship, and Recognition Ledger
@@ -693,6 +693,8 @@ Little Johnny's excessive speech and non-biological fatherhood create a delibera
 
 ## A-Sheng ↔ Vortex
 
+> **Current correction · PORTRAITS-2026-12-28K · A-Sheng and Vortex.** Vortex won. A-Sheng credits his visitor with beating the unnamed rival. Keep the request and the refusal. Reverse the attribution in the second historical bullet. The earlier wording below is preserved as history. See [J6 and J12](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) and [Part I §12](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#a-reason-to-decline--form-2026-12-28j).
+
 - Familiarity is longstanding enough for direct banter and mistrust.
 - Vortex says A-Sheng beat an unnamed male opponent in the previous ranking tournament and seeks his strategic return.
 - A-Sheng suspects Vortex's concern may be self-interest and refuses.
@@ -855,6 +857,8 @@ The relationship identity is not named. What is secure is a coercive evaluative 
 → `没用的垃圾`.
 
 Do not assign mother/coach/researcher labels without later evidence.
+
+> **Later evidence · PORTRAITS-2026-12-28M.** [S54](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s54--a-role-above-the-ice) supplies the Mandarin cast credit at E22 W1416. Read the mother as the speaker with high confidence. Preserve the limits on matching the figure, setting and profession.
 
 ### Liang ↔ crowd
 
@@ -1087,6 +1091,8 @@ Use [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 - **CRR-E10-01/02/04.** The director tries to finish Qīng's sentence for her. She disputes Luo's death. Luo is inside. The following accusation most likely returns to the earlier approach by the radio (W325–387). Do not let the director decide how much each knew. In the hall Qīng says she sought clues. A family practice of singing and the farewell make the couple's connection to Luo clear. The old room returns. The recognition question is old too. We hear a fresh exchange after the stand falls, when Luo teases and she replies `讨厌` (W1334–1396). Their trust in one another here leaves permanent recovery open.
 - **CRR-E10-03/05/06 and E12 CRR-053.** Queen’s reply reads `带我走出了阴霾` (E10 W676.750 and E12 W471.667). She identifies a route to surviving sound. In E12 she asks Liu Zhen about the copy he obtained (W430–434). He is her likely source for its location. No answer is heard before the cut. She names the custodian at W563–568. Ken warns Qīng against the trip. Micky permits it. Qīng has already volunteered.
 
+- **PORTRAITS-2026-12-28L · CRR-037–041.** Liu and the director measure ten years since they met. It is the director who reads the distraction, Liu who wonders about misfortune before he names the child. Zhao can stop an assault on Qīng and invite her to use the same gift for an adult in the space of one conversation. A new home and a revived marriage are her account of the benefit. Leave the extent of brokerage open. Her defense of the visitor as a relative and her later reply about free blessings require separate judgments. Nor can the skeptic at the truck put a direct confession in Zhao’s mouth. Compare the director’s even-handed instruction about Luo with the personal grievance he brings to his assault on Qīng. In the office the report of the rescue goes from Micky to Liu for confirmation ([CY10](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs), E08 W210–281, W416–806, W982–1033, E09 W217–271, W929–957, E10 W950–1002).
+
 ### AV-2026-12-21C · Who can answer?
 
 See [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) and 06 §§8–10, 16 §§20–21 and 26. W counts Mandarin WEB seconds.
@@ -1124,6 +1130,8 @@ Use [G1–23](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 - **Passing on a lesson.** A-Sheng credits his wife. The father can make his son smile with his fingers. Later the son can spread his fingers and let an enormous creature see him smile. Compare the effort of holding the creature back after the net breaks. Different responses to the different risks to a family. Little Johnny had his own plans for making his son a hero before anybody marketed the pair (J1–5, J8–12).
 - **Answers from the dead.** Little Johnny asks his late father for guidance in the car and thanks his driver for giving it. Later an ordinary request for help turns into the occasion to offer a rescue. Big Johnny returns to him after he falls. The arrangement of faces, flowers, marks and blood recalls E17. The editing leaves the boundaries of each character’s memory uncertain (G13, J13, J17).
 
+**FORM-2026-12-28J · E17, A-Sheng and Vortex.** Correct the earlier relationship entry. A-Sheng tells Vortex that **Vortex** beat the unnamed opponent (J6 W1002–1004.250). The refusal credits the visitor with a way to win. It leaves him to explain what he needs from the healer. Little Johnny has his own answer, naming Division in E18 (J12 W411.125). Keep his suspicion about his father's death separate from this argument about need.
+
 ### AV-2026-12-27G · A daughter at the cutting board
 
 Current E19–20 corrections to the family entries. See [R2–9 and R17–25](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md).
@@ -1138,7 +1146,7 @@ Current E19–20 corrections to the family entries. See [R2–9 and R17–25](..
 
 Current reading of the Nice, Smile, Liang and X entries, including the E24 memorial interpretation. See [S4–23, S25–29, S32–39 and S49–51](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md).
 
-- Yan Mo offers cultivation into a god. Liang asks what power he would have as Zero. Fame is the actual promise. Where a woman judged the boy's failure to endure, Yan makes endurance a reason for choosing him. The English dub captions identify his mother. In Mandarin the woman who speaks can be identified by conduct, with the relationship open (S4, S22, S34–36).
+- Yan Mo offers cultivation into a god. Liang asks what power he would have as Zero. Fame is the actual promise. Where his mother judged the boy's failure to endure, Yan makes endurance a reason for choosing him. The E22 Mandarin cast credit and English dub captions support that attribution. The son takes up her noun himself at the bridge (S4, S22, S34–36 and [S54](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s54--a-role-above-the-ice)).
 - What Nice tells his friend, very likely Wreck, is that Smile has been his idol since childhood. The possessive “my hero” follows Japanese. Smile tells the boy what keeps **Smile** going. The child beams. Nice acts before there is a winner, very likely to spare his teacher. The discharge reaches both. Liang later kills Smile. Even the first blow Nice lands after the killing can be both an answer to a loss and an attempt to get in first (S8–10, S24–29, S36–38).
 - Smile has the gift of making somebody else's child happy. His wife's reproach as he recounts it gives the viewer a reason to look again. Two photographs, almost certainly of the same girl. The second is a counterexample to an absolute reading of that reproach, particularly in Mandarin. English DB SDH 367 restricts it to a solo shot (S15–17).
 - X may have slept through part of this history. He holds a closed disc, very likely retrieved from Smile. Its design favours the one Liang used, probably given to the daughter. Keep friendship, memorial value and bereavement distinct from a handover, ownership or access to the photograph inside. Nothing shown establishes whether either relative received news or who has the object at season's end (S15–18, S49–51).
@@ -1558,7 +1566,7 @@ See Z7–12, Z17, Z32–33, Z42–48, Z54, Z109–114. The cut leaves uncertain 
 | Little Johnny ↔ Big Johnny | chosen family/fatherhood under monster classification | time, care, and mutual attachment resist public othering | long-term public/legal recognition unresolved |
 | Nice ↔ Smile | childhood faith → selective disobedience → catastrophic loss | Smile remains private moral anchor; Nice's grief proves relation | recognition cannot prevent institutional capture or retaliatory collapse |
 | Nice ↔ Shang De | aspiration captured as revenge labor | Shang De knows what standing means to Nice | relation is conditional, projective, and destructive |
-| Liang ↔ woman over the ice | coercive endurance and trash classification | developmental origin of pain-worth logic becomes legible | DB SDH names his mother, Mandarin relationship and setting open |
+| Liang ↔ his mother over the ice | coercive endurance and trash classification | developmental origin of pain-worth logic becomes legible | high confidence in the voice (S54), face match and setting open |
 | Liang ↔ Yan Mo | cultivation toward godhood | Yan Mo recognizes Liang as useful pain-bearer | relation serves project, not Liang's open-ended flourishing |
 | X ↔ Smile | private friendship and memorial relation | X is recognized outside public X; a locket carries family history | final pendant disposition/family connection unresolved |
 | X ↔ Commission | catastrophic-risk confrontation | both sides identify a real power/governance problem | no legitimate constitutional accommodation is found |
