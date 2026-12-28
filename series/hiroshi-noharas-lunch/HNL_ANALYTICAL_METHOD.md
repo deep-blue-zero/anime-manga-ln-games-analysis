@@ -4,9 +4,9 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: HNL-G1
-version: "1.2"
+version: "1.3"
 status: canonical
-authority_scope: "Episodic food-manga method for one source lane, amended after the first-volume architecture review; no narrative findings"
+authority_scope: "Episodic food-manga method for one source lane, amended after the first-volume architecture review and the semantic checkpoint after V05; no narrative findings"
 source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01; admission state is owned by the entrypoint"
 canonical_home: series/hiroshi-noharas-lunch/HNL_ANALYTICAL_METHOD.md
 supersedes: []
@@ -55,7 +55,7 @@ V01 presents many stated standards and no code cited from lunch to lunch. The [f
 
 - **Sort by wording before looking at the outcome.** Decide whether a statement commits its speaker to an act, and how far it reaches: any meal or conduct (GENERAL), one kind of dish, shop or company (KIND), or this meal only. GENERAL and KIND statements are stated principles. A decision about one meal belongs to that meal's record.
 - **Grade every commitment on one scale.** It is followed, followed after nearly lapsing or with help, or broken.
-- **Judge return only where there was an occasion.** A principle has failed to carry forward only when a later chapter presents a situation that its own words cover. Without such an occasion, its absence is not evidence.
+- **Judge return only where there was an occasion.** A principle has failed to carry forward only when a later chapter presents a situation that its own words cover. Without such an occasion, its absence is not evidence. A rule is recalled when the speaker mentions it as one that he holds or has stated. It is restated when he states it again, or makes the resolve that applies it, without referring to the earlier occasion. An occasion counts only if the opposite conduct was possible.
 
 ## Depicted food, venues and real-world references
 
@@ -75,7 +75,7 @@ Name the layer of any wording that supports a claim: THOUGHT, FIRST_PERSON_CAPTI
 
 Address terms, self-reference, politeness toward superiors, colleagues and staff, sentence endings and food vocabulary need brief source-verified examples, labeled glosses and comparison across interlocutors. Private thought cannot become public speech habit; a translation cannot establish Japanese voice, and remembered anime voice performance is not evidence.
 
-For page form, record panel order on every cited page and a panel count only where density supports a claim. Record the arrival of the dish, close-ups and reveal panels, reaction panels, silent eating panels, monologue placement, before-and-after compositions, repeated layouts across chapters and any break from routine. Describe feature → proposed effect → plausible rival account. Confirm facing pages before claiming a spread or page-turn effect. Colour pages are edition-specific; record where colour actually appears before interpreting it. Eating sound effects can describe manner rather than audible events.
+For page form, record panel order on every cited page and a panel count only where density supports a claim. Record the arrival of the dish, close-ups and reveal panels, reaction panels, silent eating panels, monologue placement, before-and-after compositions, repeated layouts across chapters and any break from routine. Describe feature → proposed effect → plausible rival account. Confirm facing pages before claiming a spread or page-turn effect. Colour pages are edition-specific; record where colour actually appears before interpreting it. Eating sound effects can describe manner rather than audible events. A page-form record is opened only for a form that the reading argues, and the reading cites the record.
 
 ## Locators, inspection and claim revision
 
@@ -85,7 +85,7 @@ L1 exact image/panel/balloon supports disputed wording or form; L2 bounded seque
 
 Raw pages, derivatives and private access data stay in the evidence plane. Git carries safe aliases, actual coverage and exclusions, limits and brief quotations only.
 
-Each major thesis records support, inferential warrant, strongest counterreading and falsifier. A falsifier names evidence that is still to come. A chapter reading closes on its strongest counterreading and on what the pages offer for and against it; a condition already known to be unmet is not a test. Freeze a forecast only where a live question gives it a real occasion, preferably over a whole volume. No number is fixed per chapter, and the mere absence of any reference to an earlier lunch is not worth a forecast. Revisions use PRESERVE/STRENGTHEN/REVISE/DOWNGRADE/REJECT/OPEN, keeping earlier formulations and freezes.
+Each major thesis records support, inferential warrant, strongest counterreading and falsifier. A falsifier names evidence that is still to come. A chapter reading closes on its strongest counterreading and on what the pages offer for and against it; a condition already known to be unmet is not a test. No forecast is frozen as a routine. One is written only when two live explanations of the same evidence predict different things about an event that the coming volume is likely to contain. It names the volume at whose end it lapses and is frozen before any page that could decide it is opened. A volume without a new forecast says so in its exit freeze, with the reason. Revisions use PRESERVE/STRENGTHEN/REVISE/DOWNGRADE/REJECT/OPEN, keeping earlier formulations and freezes.
 
 ## Complete volume and acceptance
 
@@ -110,3 +110,5 @@ The synopsis is unit-end, spoiler-bearing orientation. Compose it after the pros
 ## Change history
 
 Version 1.2 (2026-12-28) follows the first-volume architecture review: V01 grammar as a baseline, narrower stated principles, named evidence layers, volume-prefixed locators, falsifiers and forecasts limited to evidence still to come. The paired history is in the [architecture](HNL_SYNTHESIS_ARCHITECTURE.md#8-lifecycle-and-preserved-history).
+
+Version 1.3 (2026-12-28) follows the [semantic checkpoint after V05](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md): no routine forecasts, restated rules told apart from recalled ones, form rows tied to an argument in the reading.

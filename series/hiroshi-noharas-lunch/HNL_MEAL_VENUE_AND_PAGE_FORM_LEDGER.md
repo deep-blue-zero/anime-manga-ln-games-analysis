@@ -4,9 +4,9 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER
 artifact_type: meal_venue_and_visual_form_ledger
 generation: HNL-G1
-version: "1.6"
+version: "1.7"
 status: canonical
-authority_scope: "Meal-episode, chapter-comparison, depicted-food, taste-assertion, venue, stated-principle, price/time, page-form, lettering and pattern records through V05, with their schemas"
+authority_scope: "Meal-episode, chapter-comparison, depicted-food, taste-assertion, venue, stated-principle, price/time, page-form, lettering and pattern records through V05, with their schemas; closed to later volumes"
 source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01; admission state is owned by the entrypoint"
 canonical_home: series/hiroshi-noharas-lunch/HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER.md
 supersedes: []
@@ -15,6 +15,8 @@ do_not_use_as_current_authority: false
 ---
 
 # Meals, venues and page form
+
+Rows for V01 to V05. The schemas in force from V06 and all later rows are in [the ledger for V06 to V10](HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER_V06_V10.md). After the records of the [semantic checkpoint](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md) this file changes no further; a correction to one of its rows is entered there under the row's ID.
 
 ## Control state and responsibility
 
@@ -25,8 +27,8 @@ do_not_use_as_current_authority: false
 | Chapter-comparison rows | 45 | V01 to V05, one per chapter; HNL-SP-0003 undecided in chapters 4 to 8 |
 | Depicted-food and taste-assertion records | 35 / 11 | Depiction and assertion only; no flavour is certified |
 | Venue records | 26 | As named or shown; no real-world verification by rule |
-| Stated-principle records | 55 | V01 to V05 state many occasional standards; a self-title and the lunch budget return in V02, neither returns in V03 to V05, and no general maxim of an earlier volume is repeated in V02 to V05 |
-| Principles with reach and present status | 55 of 55 | 26 GENERAL, 23 KIND, 6 for one meal only |
+| Stated-principle records | 55 | V01 to V05 state many occasional standards. A self-title and the lunch budget return in V02. No rule stated at one lunch is mentioned at a later one as already held; the vow to leave nothing of what is served (HNL-SP-0003) is made again in V04 ch. 29 in nearly the words of V01, as if new |
+| Principles with reach and present status | 55 of 55 | 26 GENERAL, 22 KIND, 7 for one meal only |
 | Price/time records | 9 | As printed or asserted |
 | Page layout, reading order and colour verified | V01, V02, V03, V04, V05 | This digital edition: right to left, facing pairs, only the cover in colour |
 | Inspected form instances | 35 form, 5 lettering | V01 to V05 |
@@ -667,6 +669,20 @@ The frame of HNL-F-0001 continues in all nine chapters. The blacked-out eyes (HN
 | HNL-FP-0008/V05 | Outside, after the meal, he says that it was good, with nobody near | ch. 39 (i0054 P3), 40 (i0070 P1), 41 (i0088 P1), 42 (i0104 P6) | ch. 43: said to the owner (i0121 P2); ch. 37, 38, 44, 45: not said outside | joined to an apology in ch. 41 | a stock ending of the series | returns, four of nine | HNL-Q0010 |
 | HNL-FP-0009/V05 | オレも ("me too") follows the sight of another's conduct | ch. 41 (i0087 P2) | ch. 45: he wants Kawaguchi's dish, without the phrase (i0151 P5) | copies a guest | common phrase | OPEN; a selection of cases | HNL-C0017 |
 
+## Semantic checkpoint records after V05
+
+Reclassification rows, dated 2026-12-28:
+
+| Revision | Prior record | Old → new | Basis | Affected |
+|---|---|---|---|---|
+| HNL-MR-002 | HNL-SP-0003 | CONTESTED → SUPPORTED where finishing is hard; later occasion in ch. 29 RESTATED | V01 i0019 P3; V02 i0044 P4; V04 i0035 P5; ch. 1, 2, 12, 19 and 29. Ramen soup excepted (V01 i0049 P5) | HNL-C0001, HNL-Q0006 |
+| HNL-MR-003 | HNL-SP-0044 | KIND → one meal only | It speaks of one croquette (V04 i0133 P1) | control table |
+| HNL-MR-004 | HNL-SP-0024; HNL-SP-0034 | no occasion in V04 ch. 33 → APPLIED_UNSTATED; no occasion in V05 ch. 41 → APPLIED_UNSTATED | V04 i0104 P3; V05 i0081 P4–P5 | none |
+| HNL-MR-005 | Comparison rows of HNL-M-0037 and HNL-M-0018 | Price NO_EFFECT → GROUND, because the money not spent on Kawaguchi makes the bowl affordable; first cause OTHER → OWN_STATE, a remembered shop | V05 i0008 P5; V02 i0139 P2 | HNL-SP-0001, HNL-Q0008 |
+| HNL-MR-006 | Field "Close" of the comparison rows of HNL-M-0005, HNL-M-0015, HNL-M-0026, HNL-M-0041 and HNL-M-0042 | INTACT or PUNCTURED → spoiled for another person or for the reader only | The one rule of [table 7.1 of the checkpoint](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md#71-patterns): he does not notice | HNL-C0009, HNL-FP-0003 |
+
+Later occasions, statuses and pattern counts are continued in the cumulative tables of the ledger for V06 to V10.
+
 ## Channel and update rules
 
 Every claim separates what the page shows, what a participant asserts and what the analyst infers. No record can certify how a dish tastes, whether it is good value or how it is made. A real establishment or product named on the page is recorded in its exact on-page form; it is not looked up, verified, compared with the real business, reviewed or recommended. A stated principle is that person's account; it becomes a demonstrated pattern only when checked conduct supports it, and exceptions stay attached. Patterns start only after recurrence; a familiar food-manga device may be routine design rather than meaning specific to this work.
@@ -697,3 +713,4 @@ Append consequential records within the accepted volume transaction. Reclassify 
 | HNL-MH-011 | 2026-12-28 | Correction from the closure review of V04 (`V04/K-06`, `V04/K-16`), made before acceptance | first cause and credit in the comparison row of HNL-M-0036 corrected; no count changed |
 | HNL-MH-012 | 2026-12-28 | V05 records added after the independent review of V05 | 9 meals and comparison rows, 8 depicted-food rows, 2 venues and 2 continued, 10 principles, 7 forms, no new pattern and 9 continued; no status of an earlier principle changed; no V01, V02, V03 or V04 row changed |
 | HNL-MH-013 | 2026-12-28 | Corrections from the closure review of V05 (`V05/R8-01`, `V05/R8-09`), made before acceptance | credit in the comparison row of HNL-M-0045 corrected; locators of ch. 43 and 44 added for HNL-F-0003; no count changed |
+| HNL-MH-014 | 2026-12-28 | Semantic checkpoint after V05 | HNL-MR-002 to HNL-MR-006 added; two control limits corrected; HNL-FP-0010 opened and HNL-FP-0002, HNL-FP-0004, HNL-FP-0006 and HNL-FP-0009 closed in the new ledger; no earlier row changed; ledger closed at V05 |

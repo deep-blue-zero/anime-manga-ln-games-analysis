@@ -4,7 +4,7 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: HNL-G1
-version: "1.6"
+version: "1.7"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
 source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01 identity-bound; V01 to V05 inspected; per-volume admission below"
@@ -20,7 +20,7 @@ The 2026-12-11 bootstrap read the 2026-11-17 Calibre import record, the Calibre 
 
 One lane is present: fifteen Japanese EPUBs, 野原ひろし 昼メシの流儀 1–15, language metadata `ja`, import medium `manga`, edition field empty for every package. The import manifest reports a passed ZIP CRC test and present spine and image resources for each package, and states that interior image text was not audited page by page.
 
-Creator metadata names 塚原洋一 and 臼井儀人 in every package, but the order and separator vary: volumes 1–3 read 塚原洋一：臼井儀人, volume 4 臼井儀人/塚原洋一, volumes 5–8 塚原洋一/臼井儀人, volumes 9–14 塚原洋一;臼井儀人 and volume 15 臼井儀人;塚原洋一. The metadata states no roles; which name is the original-work credit and which the artist is unverified here. The manifest says publisher metadata was checked but does not record its value; the import record's catalog reference points to 双葉社 (Futabasha), so the publisher is recorded as indicated, not verified.
+Creator metadata names 塚原洋一 and 臼井儀人 in every package, but the order and separator vary: volumes 1–3 read 塚原洋一：臼井儀人, volume 4 臼井儀人/塚原洋一, volumes 5–8 塚原洋一/臼井儀人, volumes 9–14 塚原洋一;臼井儀人 and volume 15 臼井儀人;塚原洋一. The metadata states no roles; which name is the original-work credit and which the artist is unverified here. The manifest says publisher metadata was checked but does not record its value; the import record's catalog reference points to 双葉社 (Futabasha), so the publisher is recorded as indicated, not verified. Both points were settled on 2026-12-28; see HNL-SRC-05.
 
 | Volume | Embedded title | Spine images |
 |---|---|---|
@@ -145,6 +145,8 @@ The colophon states first publication in 月刊まんがタウン, December 2017
 | i0162 | Colophon | Bibliographic only |
 
 The colophon states first publication in 月刊まんがタウン, August 2018 to January 2019 issues, and in 月刊アクション, August 2018, January 2019 and February 2019 issues, without assigning chapters. It gives a first printing of 12 February 2019 and a second printing of 26 August 2025, which is therefore the state of the images; whether anything was altered between them is not stated. It prints ISBN 978-4-575-85271-4, the same credits and publisher as the earlier volumes, and a notice that the work is fiction. Six issues of the first magazine and three of the second would fit nine chapters; the page does not say so. There is no bonus story and no erratum. Only i0001 is in colour, and image number and printed folio agree wherever a folio is printed.
+
+**Image maps from V06.** If the apparatus of a volume agrees in kind with V05, one sentence and the opening images of the chapters replace the table. Every preview is still marked SPOILER.
 
 Volume 15 is the latest supplied volume, not a claim that the series is complete. Whether later volumes exist or are forthcoming was not checked.
 

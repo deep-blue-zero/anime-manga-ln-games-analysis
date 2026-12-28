@@ -4,9 +4,9 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_PERSON_RELATIONSHIP_LEDGER
 artifact_type: character_relationship_ledger
 generation: HNL-G1
-version: "1.6"
+version: "1.7"
 status: canonical
-authority_scope: "Typed person, state, knowledge, directed-edge and expression records through V05, with their schemas; no qualification or reconstruction finding"
+authority_scope: "Typed person, state, knowledge, directed-edge and expression records through V05, with their schemas; first qualification records at the semantic checkpoint after V05; no reconstruction finding; closed to later volumes"
 source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01; admission state is owned by the entrypoint"
 canonical_home: series/hiroshi-noharas-lunch/HNL_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
@@ -16,12 +16,15 @@ do_not_use_as_current_authority: false
 
 # People, relationships and expression
 
+Rows for V01 to V05. The state in force from V06 and all later rows are in [the ledger for V06 to V10](HNL_PERSON_RELATIONSHIP_LEDGER_V06_V10.md). After the records of the [semantic checkpoint](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md) this file changes no further; a correction to one of its rows is entered there under the row's ID.
+
 | Control | Present state |
 |---|---|
 | Admitted / inspected volumes | 5 / 5 (V01, V02, V03, V04, V05) |
-| Established people / state / knowledge events | 11 / 72 / 34 |
+| Established people / state / knowledge events | 11 / 76 / 34 |
 | People with name evidence | 11 of 11 |
-| Directed edges / Japanese or ordinary samples | 52 / 56 |
+| Directed edges / Japanese or ordinary samples | 54 / 57 |
+| Qualification | 3 QUALIFIED_PENDING, 8 DEFERRED_EVIDENCE |
 | Reconstruction | NOT_READY; no model or test |
 
 Each record links full causal prose and exact witness support. Comic rendering, a monologue's self-description, a running gag, or anything remembered from クレヨンしんちゃん or an adaptation cannot substitute for person-level evidence. A person known from the parent work is recorded only from the supplied pages, with names, relations and circumstances as those pages establish them.
@@ -142,7 +145,7 @@ GAP after V01: no work conversation in ordinary conditions, no sustained speech 
 
 **Qualification:** `subject_key | assessment_boundary | QUALIFIED_PENDING/COMPLETE_AT_BOUNDARY/DEFERRED_EVIDENCE/REASSESS_AFTER_REVISION | source_grounded_rationale | largest_gaps | next_review_trigger | monograph_path_or_NONE | self_containment_review_ref | fidelity_review_ref | prior_record`. A changed outcome appends a new record; the monograph path is added only once a real document exists. The V05 semantic checkpoint makes the first assessment.
 
-The qualification table has no rows, because no person has been assessed after V01 or V02. The other tables of this section hold V01 records; V02 rows are in [V02 records](#v02-records). Arguments are in the [V01](readings/HNL_V01_DEEP_READING.md) and [V02](readings/HNL_V02_DEEP_READING.md) deep readings.
+The first assessment was made at the semantic checkpoint after V05; its rows are in [Semantic checkpoint records after V05](#semantic-checkpoint-records-after-v05). The other tables of this section hold V01 records; V02 rows are in [V02 records](#v02-records). Arguments are in the [V01](readings/HNL_V01_DEEP_READING.md) and [V02](readings/HNL_V02_DEEP_READING.md) deep readings.
 
 ## V02 records
 
@@ -452,6 +455,71 @@ One row for each direction of a recurring pair, with the prior edge in the first
 
 GAP after V05: a longer conversation with Misae (a shared evening is shown on one page only, i0154); a colleague of his own rank; Haruka speaking about him to someone else; Kawaguchi with other colleagues when Hiroshi is absent; a superior other than the department head of V04.
 
+## Semantic checkpoint records after V05
+
+### First qualification records
+
+| subject_key | assessment_boundary | Outcome | Source-grounded rationale | Largest gaps | Next review trigger | Monograph path | Self-containment ref | Fidelity ref | Prior record |
+|---|---|---|---|---|---|---|---|---|---|
+| HNL-P0001 Hiroshi Nohara | V01–V05, ch. 1–45 | QUALIFIED_PENDING | Thought, speech, writing and conduct in all forty-five chapters, before his wife, children, junior, superior, clients, staff, strangers and alone. His account of himself is repeatedly tested by the pages (V01 i0140 P1–P3, V02 i0070 P6, V05 i0036 P5). Counterexamples exclude a sketch of the boastful eater: remorse (V04 i0153 P3), an apology that names the fault (V05 i0088 P4), thanks across years (V05 i0121 P4) | Why he does not tell others what moves him; any work task followed to its result; a long conversation with Misae; parents, siblings and friends; how he acts in serious trouble | V10 checkpoint; or a volume in which he explains his silence, suffers a lasting change of work or home, or a trait held since V01 fails | NONE | NONE | NONE | NONE |
+| HNL-P0002 Misae | V01–V05, ch. 1–45 | DEFERRED_EVIDENCE | Convergent evidence exists: in ten chapters her own words show warmth and penalty (V01 i0020 P5–P8, i0052 P6), authority and yielding (V02 i0020 P6, V01 i0136 P3), direct questions (V02 i0154 P6, V04 i0036 P6, V05 i0070 P5) and pleasure under mock protest (V05 i0154 P6). Variation across contexts and interlocutors is small: nearly every line is addressed to Hiroshi, a few to the boy, and nine of the ten chapters show her on food. The pages do not yet supply constraints that exclude the general sketch of a capable wife who runs the dinner table with affection and firmness. The part being small, the missing face and the absence of printed thought are not reasons for this outcome | Conduct towards anyone outside the house; a scene in which she decides something other than food; aims of her own beyond a diet; her past; what she makes of his unexplained moods | A scene of more than a page that she carries; a decision outside meals; a meeting with someone from Hiroshi's work; an answer of hers that contradicts the present sketch; at the latest the V10 checkpoint | NONE | NONE | NONE | NONE |
+| HNL-P0003 Shinnosuke | V01–V05, ch. 1–45 | DEFERRED_EVIDENCE | A recognisable voice in seven chapters or reports: appetite and envy (V01 i0044, i0052 P2), notice of his father's mood (V01 i0136 P4), teasing (V02 i0154 P6–P7, V05 i0154 P6), the excuse 「よかれと思って」 ("I meant well", V04 i0154 P4). One or two lines each time, always as a reply to his father or as the cause of a scolding | Face, age, any scene of his own, conduct towards anyone outside the family, what he had "meant well" | A chapter in which he is present at a meal and speaks through several panels | NONE | NONE | NONE | NONE |
+| HNL-P0004 Kawaguchi | V01–V05, ch. 1–45 | QUALIFIED_PENDING | Speech and conduct in fifteen chapters, in office, restaurant and on the telephone, in dejection, success, reproof, play and coaching. Convergent: his own taste without quarrel (V02 i0056 P6, V04 i0076 P2), new and talked-about places (V01 i0105 P1–P2, V04 i0056 P2), relish and discrimination aloud (V02 i0068 P3–P4, V05 i0147–i0149). Constraints: deferent and blunt to the same man (V05 i0006 P3, i0020 P3), dutiful assent beside bargaining (V03 i0030 P1–P2, i0033 P7), yielding under insistence (V05 i0145 P1) | No printed thought; hardly seen without Hiroshi; given name, age, home and family; whether his work succeeds; whether his frankness has grown | V10 checkpoint; or a scene without Hiroshi, a printed thought, the result of a presentation, or an unwelcome order that he refuses | NONE | NONE | NONE | NONE |
+| HNL-P0005 the department head | V01–V05, ch. 1–45 | DEFERRED_EVIDENCE | Two manners in two situations: a shouted order (V01 i0068 P4–P5), a request with an apology and generous credit (V04 i0100, i0102 P1–P5). Mostly a function in the plot; the identity of voice and drawn man is itself MODERATE | Name, aims, judgement of Hiroshi over time, conduct when he learns that he was wrong | A third scene with speech; discovery of the truth about the takoyaki | NONE | NONE | NONE | NONE |
+| HNL-P0006 Haruka | V01–V05, ch. 1–45 | QUALIFIED_PENDING | The only recurring person besides Hiroshi whose thoughts are printed, in five chapters and five workplaces. Convergent: she observes exactly and refers what she sees to herself (V02 i0097–i0101, V05 i0097–i0099); she does her work under fear (V02 i0104 P3, V05 i0093 P2). Constraints exclude the silly waitress: she doubts her own inference (V03 i0136 P6, V05 i0103 P4), reasons from evidence (V05 i0093 P1), is moved (V04 i0133 P3) and scrupulous (V04 i0133 P4). Conduct varies between customer, managers and herself | Surname, age, life outside work, why she changes jobs; whether other guests frighten her; whether her experience of him ever accumulates. All her evidence is one situation repeated, so that the portrait will be short and bounded | Her next meeting with Hiroshi (HNL-PD0043); any scene without him; a conversation about him; V10 checkpoint | NONE | NONE | NONE | NONE |
+| HNL-P0007 the waitress of the school-days coffee shop | V01–V05, ch. 1–45 | DEFERRED_EVIDENCE | Seen in one memory only (V01 i0097–i0099): friendly, notices his books and his usual order, has a boyfriend. All of it is what a boy in love recalled | Name, eyes, any act or word outside his memory; whether she noticed his feeling | A second memory or a meeting in the present | NONE | NONE | NONE | NONE |
+| HNL-P0008 Himawari | V01–V05, ch. 1–45 | DEFERRED_EVIDENCE | One infant sound, three times (V02 i0154 P7, V04 i0154 P4, V05 i0154 P6), and the inference that she is a girl (V03 i0068 P4) | Everything beyond existence, name and infancy | An act or preference of her own | NONE | NONE | NONE | NONE |
+| HNL-P0009 the owner of the coffee shop | V01–V05, ch. 1–45 | DEFERRED_EVIDENCE | Two visits (V01 ch. 6, V02 ch. 18): courteous, alone at work, a trembling hand that Hiroshi thinks has grown worse. A condition and a service, both seen through Hiroshi | Name, thoughts, whether he knows his guest | A third visit in which he says more than an order requires | NONE | NONE | NONE | NONE |
+| HNL-P0010 Takagiri | V01–V05, ch. 1–45 | DEFERRED_EVIDENCE | One concentrated chapter (V03 ch. 21): courteous answers without a question of his own (i0043), a gourmet hobby and a habit of photographs (i0044 P3–P4, i0047), small services (i0052), a refusal and a warm post on one evening (i0054 P3, P6). The last pair is real differentiation; the rest is an interview | His thoughts; whether the post is feeling or manners; conduct towards equals; any second situation | Any chapter in which he speaks again, or learns that Hiroshi read the post | NONE | NONE | NONE | NONE |
+| HNL-P0011 Wakai | V01–V05, ch. 1–45 | DEFERRED_EVIDENCE | The most differentiated of the one-chapter people (V04 ch. 36): wit on demand (i0146 P8, i0147 P5–P6), curiosity that looks things up (i0145 P4–P6), a joker who falls silent before he performs (i0147 P4), turns to plain speech for what he wants (i0148 P1) and hesitates before a confession (i0152 P2–i0153 P2). One lunch, nearly all of it to a superior | Conduct among equals beyond one group scene; any printed thought; whether his admiration survives; the project | A second chapter with speech; the outcome of the project; news of the rivalry. Reassess at once, without waiting for V10 | NONE | NONE | NONE | NONE |
+
+### Watch list
+
+These people have no key. A second chapter in which one of them speaks or acts brings a key and a record.
+
+| Person | Why watched | Rank |
+|---|---|---|
+| Owner of the Okinawa soba shop, V05 ch. 43 | Remembers an order over years, enlarges the bowl, gives his reason, returns thanks in the guest's words, is embarrassed about the bill (V05 i0109 P2, i0111 P1, i0121 P4, i0122 P4). His shop closes, so a return is unlikely | after Wakai and Takagiri |
+| Kebab vendor, V03 ch. 22 | Quiz, lesson, pride in his work and a frank word about his children and his custom (V03 i0063–i0069). Partly salesmanship | next |
+| The remembered senior, V04 ch. 35 | One generous act with a tactful pretext (V04 i0129 P5–i0130 P6); known only through Hiroshi's memory | low |
+| The woman of general affairs, V04 ch. 28 | A purpose of her own and a clear refusal (V04 i0018 P6–i0020); one scene | low |
+| The light-haired woman and the man with curled hair and glasses | The same two people beside Kawaguchi at V04 i0140 P4 and V05 i0126 P3; a light-haired woman also at the tasting (V04 i0101); no line is attributed to either in the records | recurrence only |
+
+### Corrections
+
+| correction_id | Prior record | Date | Old → new | Source basis | Affected claims |
+|---|---|---|---|---|---|
+| HNL-PC-0001 | V05 identity paragraph | 2026-12-28 | "the unnamed second child … INFERENCE MODERATE, and no record is entered for them" → the voices at V05 i0154 P6 are Shinnosuke's (「ラブラブ〜」, "Lovey-dovey!") and Himawari's (「たーい」, "'ome!"): INFERENCE HIGH | V02 i0154 P7, V04 i0154 P4 and V05 i0154 P6 print the same infant sound; she is named in the first | HNL-C0005 |
+| HNL-PC-0002 | HNL-P0003, HNL-D-0010, HNL-D-0022 | 2026-12-28 | Child's voice possibly the other child, or not assigned → Shinnosuke, INFERENCE HIGH, at V01 i0036 P5, i0051 P5–i0052 P2, i0136 P4 and V02 i0154 P6–P7 | The second child utters only an infant's echo as late as V05 | HNL-C0005 |
+| HNL-PC-0003 | HNL-P0002, HNL-P0008 | 2026-12-28 | Misae "never fully drawn" → face never drawn; full-length silhouette from behind at V04 i0153 P1, as Wakai saw her. Himawari "never drawn" → possibly carried on her arm there: INFERENCE LOW to MODERATE | V04 i0153 P1 and an enlarged crop | none |
+| HNL-PC-0004 | HNL-P0002 | 2026-12-28 | Wife: INFERENCE HIGH → SELF_REPORT HIGH of Hiroshi | V02 i0020 P3, 「亭主」 ("husband") beside her name | HNL-C0005 |
+| HNL-PC-0005 | HNL-P0005, HNL-D-0038 | 2026-12-28 | Introducer of V04 ch. 32 "probably" the department head → INFERENCE HIGH. Identity with the voice of V01 ch. 4 stays MODERATE | Hair, nose, fold beside the mouth, suit and profile at V04 i0088 P5, P7 and i0102 P1, P3, P5 | none |
+| HNL-PC-0006 | HNL-P0003 | 2026-12-28 | Added form of address: しんちゃん ("Shin-chan") from Misae | V04 i0154 P4 | none |
+| HNL-PC-0007 | HNL-D-0035 | 2026-12-28 | Added: Hiroshi remembers an earlier lunch at the hamburg shop with Kawaguchi and others | V04 i0040 | none |
+| HNL-PC-0008 | HNL-P0004, HNL-D-0013, HNL-D-0014, HNL-D-0023, HNL-D-0024, HNL-D-0030, HNL-D-0036, HNL-D-0048, HNL-X-0052 | 2026-12-28 | Identity of the unnamed junior confirmed in ch. 9, 17, 21, 31, 36 and 44: INFERENCE HIGH. The pattern of his tie is no mark of identity across volumes | V01 i0102, i0137; V02 i0123; V03 i0054; V04 i0056, i0088, i0140; V05 i0126 | HNL-C0007 |
+
+### State over several volumes
+
+| Event | Subject | Horizon; event time | Proposition | Type; change cause | Trigger, stakes, constraints | Evidence and flags | Counterevidence or alternative | Claims; reading |
+|---|---|---|---|---|---|---|---|---|
+| HNL-E-0073 | HNL-P0004 | V01–V05; standing | Is drawn to new, talked-about or limited offers, and goes to lunch with colleagues | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | television, a queue, a limited offer | his own speech HIGH: V01 i0105 P1–P2, V01 i0137 P3, V04 i0056 P2, V05 i0143 P1–i0144 P1, V05 i0126 P3 | "the usual family restaurant" (V05 i0126 P3) | HNL-C0007; [checkpoint, section 4](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md#4-people-and-qualification) |
+| HNL-E-0074 | HNL-P0004 | V02–V05; ch. 13, 20, 32, 45 | Eats in his own way, stands by it when asked, and speaks his relish aloud with distinctions | candidate DISPOSITION; REVEALED_NOT_NEW | a shared meal | OBSERVATION HIGH: V02 i0062 P1, i0068 P3–P4; V03 i0031 P5–P8; V04 i0076 P1–P2, i0083 P3; V05 i0147 P1–i0149 P3 | in ch. 20 he does not defend his cooking, because he is not told that it is being judged | HNL-C0007; [checkpoint, section 4](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md#4-people-and-qualification) |
+| HNL-E-0075 | HNL-P0002 | V01, V02, V04, V05; ch. 3, 6, 18, 29, 40, 45 | Asks when he puzzles her; is not shown receiving a reason that she can use | candidate DISPOSITION; REVEALED_NOT_NEW | an absence, an early return, a declaration, a refusal | speech and writing HIGH: V01 i0052 P2, i0100 P7; V02 i0154 P6; V04 i0036 P6; V05 i0070 P5, i0154 P6 | the questions of ch. 6 and 45 are half play; an answer may follow unseen | HNL-C0005; [checkpoint, section 4](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md#4-people-and-qualification) |
+| HNL-E-0076 | HNL-P0006 | V05 end; five meetings | Carries recognition and suspicion of Hiroshi forward; none of her doubts or better opinions is recalled at the next meeting. Works more steadily from place to place. Prior events HNL-E-0061, HNL-E-0072 | candidate DISPOSITION; the steadier work UNRESOLVED between DEVELOPMENT and CONTEXT | the same guest in a new job | thought HIGH: V02 i0094 P4, V03 i0126 P5, V04 i0127 P4–P5, V05 i0092 P5; INFERENCE MODERATE for the whole | the comic form needs a new fright each time | HNL-C0006; [checkpoint, section 4](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md#4-people-and-qualification) |
+
+### Misae and Shinnosuke, both directions
+
+| Event | From → to | Horizon; setting | Expressed position and shown conduct | Recipient response | Inferred state; confidence | Asymmetry | Counterevidence or alternative | Locators; claims |
+|---|---|---|---|---|---|---|---|---|
+| HNL-D-0053; no prior row | HNL-P0002 → HNL-P0003 | V01 ch. 9, V02 ch. 10, V04 ch. 36; DOMESTIC | Lets his clamour decide a dinner; assigns him a share of the bread; calls him to order | hamburger steak; an excuse | care that yields and corrects; MODERATE | mother and child: INFERENCE HIGH | voices and one report; three short moments | V01 i0136 P3, V02 i0020 P6, V04 i0152 P5, i0154 P4; HNL-C0005; [checkpoint, section 4](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md#4-people-and-qualification) |
+| HNL-D-0054; no prior row | HNL-P0003 → HNL-P0002 | V01 ch. 9; DOMESTIC, by her report | Clamours for hamburger steak | she gives way | confidence that insisting helps; LOW to MODERATE | child and mother | her account only | V01 i0136 P3; HNL-C0005; [checkpoint, section 4](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md#4-people-and-qualification) |
+
+### Added expression sample
+
+| Sample | Subject | Audience | Horizon; situation | Layer; attribution | Japanese form and gloss | Register or pragmatic feature | Baseline or exception | Locators; claims |
+|---|---|---|---|---|---|---|---|---|
+| HNL-X-0057 | HNL-P0002 | Shinnosuke | V04 ch. 36; DOMESTIC | speech; INFERENCE HIGH | 「ちょっとしんちゃん!!」 ("Hey, Shin-chan!!") | pet name in reproof | with the voices in the park (V04 i0152 P5) and the call to dinner (V02 i0154 P7), her only recorded words to anyone but Hiroshi | V04 i0154 P4; none; [checkpoint, section 4](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md#4-people-and-qualification) |
+
 ## Updates, corrections and coverage
 
 Append material records with each accepted volume. Stable IDs and first disclosure horizons survive. Current indexes route latest IDs by subject, direction and horizon without replacing history. Correct through `correction_id | prior_record | date | old/new | source_basis | affected_claims`; interpretive changes enter claim history.
@@ -468,3 +536,4 @@ Coverage controls change only with `event_id | date | old/new | unit_scope | evi
 | HNL-PH-006 | 2026-12-28 | No count changed; HNL-D-0036, HNL-D-0039 and HNL-D-0040 corrected; Kawaguchi identified in ch. 36 | V04 | closure review of V04 (`V04/K-08`, `V04/K-16`), before acceptance | as in the row above | V04 principal |
 | HNL-PH-007 | 2026-12-28 | State events 63 → 72; knowledge 27 → 34; directed edges 46 → 52; samples 44 → 56; people unchanged at 11; no earlier row changed | V05 | V05 reading, page records, specialist and reviewer findings and the pages reopened at the close | department, budget, given names of Kawaguchi and Wakai, any full face of Misae or the children, the content of any work task, the results of Kawaguchi's presentations | V05 principal |
 | HNL-PH-008 | 2026-12-28 | No count changed; one locator of HNL-D-0048 corrected | V05 | closure review of V05 (`V05/R8-06`), before acceptance | as in the row above | V05 principal |
+| HNL-PH-009 | 2026-12-28 | State events 72 → 76; directed edges 52 → 54; samples 56 → 57; eleven qualification records and eight corrections entered; no earlier row changed; ledger closed at V05 | V01 to V05 | semantic checkpoint after V05, with thirteen pages and one crop | the gaps named in the qualification records | semantic checkpoint |
