@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 5
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 public-narrative, personhood, institution, mechanics, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-04; targeted and episode-specific audiovisual evidence where circulation, visibility, or performance sequence matters, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 public-narrative, personhood, institution, mechanics, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-04; targeted and episode-specific audiovisual evidence where circulation, visibility, or performance sequence matters, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-N01
@@ -183,6 +183,7 @@ supporting_evidence_artifacts:
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
@@ -193,13 +194,15 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: '2026-08-17'
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 ---
 
 # Public Narrative, Branding, Celebrity, Myth, and Collective Belief
 
 ## 0. Authority, scope, and reading rule
+
+**Revision AV-2026-12-28H.** [S12, S15–17, S26, S29, S32–41 and S48–50](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) distinguish two photographs and several audiences. In §§25–26 the order in which people recognise a hero and witness a victory has consequences for both Nice and Liang.
 
 This is the fifth and final Phase-4 system and thematic synthesis in the *To Be Hero X* V2 corpus. Document 01 established broadcast order as an ethics of provisional classification. Document 02 established a layered social-material ontology in which representation can become materially effective. Document 03 separated power, protection, heroism, dignity, legitimacy, and coercion. Document 04 mapped the polycentric institutions that organize, price, circulate, and govern socially generated power. This document asks what happens when those institutions and publics turn events and persons into stories that can be remembered, desired, feared, bought, worshiped, and acted upon.
 
@@ -432,7 +435,7 @@ A story can determine:
 - which action is legible as heroic;
 - which person becomes disposable.
 
-The story need not be fully true. A-Hu's incomplete sole-credit story produces real rank and capacity. The curse narrative around Qīng produces Fear-confirming harms. Nice's public perfection attracts Trust while hiding Fear engineering. Zero's Demon King story stabilizes institutions built against a danger whose real origin the story obscures.
+The story need not be fully true. A-Hu's incomplete sole-credit story produces real rank and capacity. The curse narrative around Qīng produces Fear-confirming harms. Nice's public perfection attracts Trust while his employer privately claims to have made it with Fear (E22 W440–465, S26). Zero's Demon King story stabilizes institutions built against a danger whose real origin the story obscures.
 
 Look at the size of the correction needed to make an illustration substantiate a headline. At E20 W1406.917 the hand of Nice and his enemy are apart. By W1408.250 the enemy has moved with the pointer until head and fingers overlap. The physical finger that comes in from the left indicates another part of the work. Nobody needs to tell a lie aloud. Ordinary work on an illustration is quite enough to produce a convincing blow. Whether there was a real victory to illustrate remains a separate question ([R26](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
 
@@ -819,7 +822,7 @@ The smile becomes:
 - brand recognition;
 - channel through which Fear later corrupts the bearer.
 
-The public knows the smile more reliably than it knows the family behind the unsmiling photograph. The affective sign becomes so central that Fear can occupy it and reverse its direction without needing to invent an unrelated monster identity.
+One photograph shows a serious little girl on her own. The next shows a child very likely to be the same girl beaming on Smile's arm. The second image has the power to hurt precisely because it restores a happiness the first leaves out. That is one way Liang can use the same bond that made the first picture worth carrying (E21 W1066–1074 and W1179–1211, S15, S17).
 
 Smile's case demonstrates that public authenticity can be extracted until it becomes compulsory infrastructure. The problem is not that audiences valued something false. It is that a valuable truth became the bearer’s only permitted public function.
 
@@ -827,23 +830,11 @@ Smile's case demonstrates that public authenticity can be extracted until it bec
 
 ## 26. Dragon Boy: a visible emergency becomes moral certification
 
-The crowd sees real facts during the Smile catastrophe:
+A first voice asks what the monster is. Another can already name the hero, Liang Long. The objection that follows concerns the fight. It looks as though only one of them is landing blows, and the hero is on the receiving end. All this before the result that will make Liang's reputation (E22 W765–777, S32).
 
-- a corrupted and dangerous Smile-form;
-- Liang being attacked;
-- Liang enduring;
-- Liang ultimately stopping the visible threat.
+Nice comes to public notice twice in this sequence. A spectator points him out after he has already intervened, been splashed with Fear and suffered injury. A question about his failure to act seems reasonable from that distance. The second time, a man has seen him strike Liang. Now someone remembers how passive he was before. The act and the apparent omission each make the other worse (W630–654, W781–810 and W1016–1049, S29, S32, S38–39).
 
-It does not see the whole causal field:
-
-- Liang's provocation through the family wound;
-- Nice's hidden Fear injection;
-- Liang's damage-return rule;
-- Fear redirection;
-- Yan Mo's cultivation project;
-- the difference between Smile and the corrupted form.
-
-The public story is powerful because its visible fragments are genuine. Liang can become the apparent hero without the crowd being wholly irrational.
+On the phone Nice gets up. Hearts rise. One comment asks whether Nice hit Liang. Another already has the explanation in his status as a celebrity. A single view can accommodate curiosity, scorn and approval without identifying whose conduct the hearts reward (W1050–1053, S39). The film gives unusually good evidence for the construction of a verdict and very little for the reach of any particular recording.
 
 Administrative arbitration later converts the event into rank-three standing. The result is **narrative laundering** without requiring total fabrication: a distributed catastrophe becomes one legible hero's qualification.
 
@@ -898,7 +889,7 @@ The answer is not choosing local intimacy over mass visibility in every case. It
 
 X becomes publicly legible through discontinuity.
 
-He defeats Queen before the event can be understood, defeats Liang by changing the representational terms of conflict, and occupies the apex title while institutions cannot easily classify his identity or power. The public reaches for `神`—god—because ordinary causal vocabulary fails.
+After X intervenes in the fight, a voice from the rail asks how Liang got into the river. Another moves from praising X by name to an exclamation that invokes divinity. A lower voice makes a much stronger claim. He **is** a god. The question of means stays unanswered. The leap from bewilderment to deification takes seconds, but it takes several voices to make it (E22 W1274–1283, S48).
 
 God-language is not only praise. It compresses uncertainty into a role with political implications:
 
@@ -1144,13 +1135,13 @@ Several objects repeatedly resist total public narration:
 - Qīng and Luo's guitar;
 - the crash recorder;
 - Ghostblade's notebook;
-- Smile's pendant;
+- the two lockets,
 - family photographs;
 - X's coin.
 
 They preserve traces that institutions and public stories omit. Their value lies less in being perfect evidence than in keeping another causal person or relation available for later interpretation.
 
-The recorder carries the passengers' agency. The pendant carries Smile's family wound beneath the public grin. The notebook carries paternal interiority that Wang Yi never made publicly legible. The coin preserves X's subjective threshold while E24 recontextualizes it inside prior causes.
+The recorder carries the passengers' agency. The two images of the child survive in the viewer's memory even when the disc in X's hand is closed (S15, S17, S50). The notebook carries paternal interiority that Wang Yi never made publicly legible. The coin preserves X's subjective threshold while E24 recontextualizes it inside prior causes.
 
 The notebook has a particularly unruly route to its reader. It falls when Nuonuo moves. Wang Yi, who thinks of listening to a song as reducing a distance, has no control over whether she will think it has done that. As the song ends it is Luo Li who stays beside Nuonuo, the friend of whom he has so emphatically disapproved (E15 W1129–1133, E16 W1261–1372, G10, G20–22).
 

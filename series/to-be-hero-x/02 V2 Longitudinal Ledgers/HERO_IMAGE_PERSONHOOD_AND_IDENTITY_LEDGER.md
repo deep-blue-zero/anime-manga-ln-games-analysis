@@ -4,8 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 ---
 
 # Hero Image, Personhood, and Identity Ledger
@@ -1091,6 +1091,16 @@ Current reading of HI-E19-01–04 and HI-E20-01–05 through [R1–30](../04%20V
 - **Nice and Luo Li.** A familiar face, help imagined, an actual threat. The girl who can expose her own face to ask for trust explains the warning about him. The armour she authored can go on holding him while she hits him with the helmet. The grave and the platform's new image receive very different kinds of attention (R10–13, R21 and R24).
 - **Between markets and roles.** Big Johnny is difficult to hold in his small form, easy to handle as an enormous monster made into a toy. The office scene displays work on Nice, with Lin a plausible worker. The wearer on the airship remains unidentified. A separate reader and a public X are linked by the transition, corroborated by later dialogue. No corresponding control over the distribution of his image is demonstrated for Big Johnny (R25–27).
 
+### AV-2026-12-28H · A face worth paying for
+
+Current reading of HI-E21-01–04 and HI-E22-01–05 through [S1–53](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md).
+
+- Smile asks for a reason to be happy and the smile disappears. When he asks again the new expression is so good that the photographer wants Nice to hold it. The practice with Wreck and the rebuke from Shang De leave room for both the desire for a career like Smile's and the appropriation of what made it possible (S7–10).
+- X can decline a change of face as overtime. Smile can give him a very full account of unhappiness and still be wearing the expression X finds so funny. The two pictures of a child do for the domestic story what the two answers about happiness do for the public one. A genuine benefit and a lasting cost can coexist (S12–17).
+- The power condition concerns **full** strength. Smile can defend himself before he recovers the expression. Corruption leaves a grin even when it is hard to say what has happened to the face. The coating is already receding when the recognisable human smile comes back into view. No new decision to smile at death follows (S19, S29–31, S49).
+- Nice acts early. The resulting loss makes revenge against Liang a compelling reading of the new blow, though Liang is also advancing. Leave the relative weight open. Nice has been told he was made to exact revenge. There is no evidence that Shang De chose this particular occasion or that Nice recognised it as such (S10, S24–29, S38).
+- Liang takes over a judgment once passed on him. He can call Smile trash even before the Fear begins to change Smile. When X throws him away the chronology of his body and the style of the image diverge. He is back gasping for air while the water is still drawn (S19, S34–37, S45–47).
+
 ## P2-HI-01 — personhood is not identical to public legibility
 
 The series repeatedly separates being a person from being socially recognized as one.
@@ -1115,7 +1125,7 @@ A hero image can be:
 - sacred service identity;
 - emotional labor;
 - public threat category;
-- engineered perfection;
+- enforced perfection,
 - or self-authored aspiration.
 
 The ethically decisive question is not whether the image is constructed. Every public identity is constructed to some degree.
@@ -1164,7 +1174,7 @@ It excludes identities where the person is treated only as replaceable substrate
 - Lin under `你是谁不重要`;
 - Xiao Yueqing as Nice's accessory;
 - Ghostblade as assassin-tool;
-- Smile's face as compulsory output condition;
+- Smile's expression as a requirement for full strength (S19),
 - Zero as unquestionable sovereign.
 
 ## P2-HI-05 — fallibility is a core personhood right
@@ -1192,7 +1202,7 @@ Healthy provenance:
 - Yang inherits E-Soul while being told to revise it;
 - A-Hu accepts Xinya's belief without becoming her property;
 - X recognizes that the coin was not the sole origin of his path;
-- Smile remains Nice's private faith even when the public persona is engineered.
+- Nice appears to believe in Smile even when his employer lays claim to his image.
 
 Unhealthy provenance becomes ownership:
 - the orphanage director treats Qing as fulfillment of his missed hero dream;
@@ -1283,7 +1293,7 @@ Original Nice approaches psychological totalization:
 `if I am no longer Nice, who am I?`
 
 Smile approaches affective totalization:
-`if the smile stops, the hero body stops functioning`.
+`loss of a smile → access to full power in doubt, some defence still possible` (S19).
 
 X's current counter-practice is anti-totalization:
 `hero role + private person + right to clock out`.
@@ -1319,9 +1329,9 @@ This is a behavioral ethic, not proof that X can never become dangerous.
 | **Ghostblade / Wang Yi** | silent assassin | negative-space essentialization; institutional toolhood | self-authored traces; protective action; MG exit; possible gift, visit unconfirmed (R24) | **partial re-legibility without completed reconciliation** |
 | **Little Johnny** | smiling mascot / summoner | grief practice commodified; career outlives original telos | family commitment; explicit dissatisfaction; continued protection | **successful image with deep emotional-labor capture** |
 | **Big Johnny** | monster / summon / mascot product | danger made total ontology; kinship erased | chosen sonhood; reciprocal protection; continuity across forms | **personhood secure relationally, public category unstable** |
-| **Original Nice** | perfect smiling hero | Fear-engineered perfection; revenge instrument; no viable exit identity | genuine Smile faith; selective disobedience; grief proves private attachment | **authentic aspiration colonized into uninhabitable persona** |
-| **Smile** | endless public joy / veteran stability | authentic affect becomes compulsory face and power condition | private friendship, family pendant, original pedagogy | **public sign outlives and finally consumes bearer control** |
-| **Liang Long** | viral oddity, god candidate, rank-three hero | childhood dehumanization becomes evaluator identity; retaliation as selfhood | biography explains but does not absolve | **personhood retained with severe culpability and punitive totalization risk** |
+| **Original Nice** | perfect smiling hero | perfection attributed to Fear by Shang De, revenge demanded, no viable exit identity | childhood admiration, selective disobedience and grief support private attachment | **authentic aspiration colonized into uninhabitable persona** |
+| **Smile** | endless public joy / veteran stability | authentic affect becomes compulsory face and power condition | private friendship, paired lockets, original pedagogy | **public sign outlives and finally consumes bearer control** |
+| **Liang Long** | swimmer filmed by strangers, god candidate, rank-three hero | childhood dehumanization becomes evaluator identity; retaliation as selfhood | biography explains but does not absolve | **personhood retained with severe culpability and punitive totalization risk** |
 | **A-Hu** | tiger substitute/clown; Civilian Hero | imposed spectacle and public causal simplification | family acceptance; reciprocal belief; chosen protective telos; private redistribution of credit | **constructed role becomes person-compatible through answerable choice** |
 | **X** | unknowable top hero / potential god | public apotheosis; institutional refusal to recognize autonomy; exposure of private identity | civilian work, friendship, privacy, role switching, exit, bounded ends | **strongest anti-totalization model; constitutional risk remains real** |
 | **Zero** | first hero → god → Demon King | universal belief collapses role and sovereign judgment | restored causal history does not restore moral legitimacy | **terminal apotheotic totalization** |
@@ -1337,7 +1347,7 @@ This is a behavioral ethic, not proof that X can never become dangerous.
 | **Appearance capture** | Luo Li, Nuonuo | body presentation replaces evidence of competence/personhood |
 | **Emotional-labor capture** | Little Johnny, Smile | coping/authentic affect becomes required public output |
 | **Threat totalization** | Big Johnny, A-Sheng cleanup narrative, X coalition | danger/suspicion replaces biography and licenses coercion |
-| **Engineered perfection** | Original Nice | socially desired image is technically imposed and made self-defining |
+| **Enforced perfection** | Original Nice | admirers demand the image, Shang De claims its production and Nice can scarcely imagine another identity |
 | **Evaluator identification** | Liang | victim escapes dehumanized category by becoming classifier of others |
 | **Apotheotic totalization** | Zero | hero identity becomes unanswerable sovereign reality |
 
@@ -1417,7 +1427,7 @@ The 24-episode source leaves open:
 6. whether Ghostblade and Nuonuo ever achieve reciprocal reconciliation;
 7. whether Little Johnny can exit mascot labor without losing material/social support;
 8. how the public ultimately classifies Big Johnny after the ruins;
-9. the exact final disposition of Smile's pendant and surviving family relations;
+9. the fate of both lockets and the family,
 10. whether Liang can develop identity outside retaliation, pain, and purgative judgment;
 11. whether A-Hu's public hero image remains answerable to the neighborhood relation that produced it;
 12. whether X's private-role boundary can function as a durable anti-apotheosis safeguard;
