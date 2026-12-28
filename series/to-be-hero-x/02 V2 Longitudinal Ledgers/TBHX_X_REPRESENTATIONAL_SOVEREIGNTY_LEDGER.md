@@ -5,10 +5,10 @@ scope: X_E20-E24
 scale: longitudinal_specialist
 responsibility: x_representational_world_state_mechanics
 status: active_provisional
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 generation: V2
-source_boundary: Chinese-original audiovisual evidence through complete Episode 24 targeted motion audit; E01-E24 sequential pass frozen, E11 and E22–24 WEB comparison in QR5, E20 return with E11 and E18 controls in R27–28
+source_boundary: Chinese-original audiovisual evidence through complete Episode 24 targeted motion audit; E01-E24 sequential pass frozen, E11 and E22–24 WEB comparison in QR5, E20 return with E11 and E18 controls in R27–28, E21–22 direct WEB listening and picture sequences in S1–53
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -99,13 +99,25 @@ Liang:
 - ceases ordinary embodied participation;
 - becomes cel/paper-like representation;
 - is handled/crumpled/discarded by X;
-- reconstitutes bodily in water.
+- reconstitutes bodily in the water while still drawn (S47).
 
 **State:** `CONFIRMED MOTION PHENOMENOLOGY / HIGH`.
 
 Preferred term: **diegetic metalepsis / representational-layer manipulation**.
 
 Protected limit: no proof X knows he is fictional or perceives an extradiegetic audience.
+
+**AV-2026-12-28H · X-RS-01–04.** [S12–15, S42–51](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) places the recurring sound, the handling and the spectators in relation. W gives absolute Mandarin WEB seconds.
+
+| E | W | Observation and limit |
+|---|---|---|
+| 21 | 920–926 | A can opens. Smile asks for a snap and an identity change. X declines. A positive witness to the association, a poor acoustic match to the snap. |
+| 22 | 1164.397 | The E11 sound as Nice disappears. No visible hand establishes contact. |
+| 22 | 1204.218, 1208.213, 1212.416, 1216.754 | Four strong acoustic matches in the fall. More changes of drawing than sounds. Compare the fingers against the bridge and the gesture held through several treatments (S44–45). |
+| 22 | 1241–1248 | Fingers poised, cut away. Liang already slowing at the sixth strong match, W1245.783. Forty-two nearly still presentations. The hand enters at W1247.875, then a crinkle. A glove and a literal arrest of time are both uncertain. |
+| 22 | 1261–1271 | Throw, first splash, interval afloat, change and second splash. No secure seventh match. Liang comes up gasping. The return of bodily agency and a return to the previous way of drawing him would be different events. |
+| 22 | 1274–1283 | A question about what just happened. Praise, then an assertion of godhood. A social risk even if some of the audience saw quite clearly. |
+| 22 | 1345–1397 | Cord across fingers after a cut. X opens his palm and closes it on a closed locket. Yan Mo has a wide view. The audience gets a closer one. Neither the contents nor an exchange of looks through the screen is secured. Keep the later account in E24 separate. |
 
 ### X-RS-05 — shared planar-state transposition
 
