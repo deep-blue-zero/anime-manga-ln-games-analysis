@@ -4,10 +4,10 @@ series: idol-x-idol-story
 artifact_id: IXIS_CLAIM_REVISION_LEDGER
 artifact_type: claim_revision_ledger
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Claim, question and forecast history schemas and controls; no literary conclusion"
-source_boundary: "Japanese volumes 01-12 metadata verified; no narrative admission or inspection"
+source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
 canonical_home: series/idol-x-idol-story/IXIS_CLAIM_REVISION_LEDGER.md
 supersedes: []
 superseded_by: []
