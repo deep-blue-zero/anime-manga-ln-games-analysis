@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "INITIAL one-lane idol-manga longitudinal architecture and derived-use contract"
 source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
@@ -151,6 +151,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 1.0 | 2026-12-11 | INITIAL one-lane short-form idol-manga architecture; adaptations, recordings and other idol works excluded; no narrative claims |
 | 1.1 | 2026-12-12 | Made strip and comedy analysis conditional on page evidence; clarified the first-volume format review. No source admission. |
 | 1.2 | 2026-12-28 | Opening transaction after an independent foundation review (READY_WITH_LISTED_CHANGES): run state moved to the entrypoint; name-evidence fields, mandatory quotation translation, a spread locator and contributor writing requirements added; checkpoint home named. No duty changed. |
+| 1.3 | 2026-12-28 | First-volume gate passed ([V01 checkpoint](checkpoints/IXIS_V01_CHECKPOINT.md#first-volume-gate)). Volume 01 is continuous-page manga: strip fields stay empty and the form ledger continues as a page-form ledger; locators and schemas need no change. For the rest of the run, two specialists (form/performance; character/register) and two critical reviewers work on each volume, participants return no findings by message, and quoted arguments are checked balloon by balloon on the cited page and the pages beside it. No duty changed. |
 
 ## 9. Execution and retrieval
 

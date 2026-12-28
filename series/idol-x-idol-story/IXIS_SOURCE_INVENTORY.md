@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
 source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
@@ -20,14 +20,14 @@ The 2026-12-11 bootstrap read the 2026-12-10 Calibre import record, the Calibre 
 
 One lane is present: twelve Japanese EPUBs, ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！ volumes 1–12 (package titles in full-width characters with a 巻 volume number), creator metadata 得能正太郎, publisher metadata 芳文社 (Houbunsha), language metadata `ja`. The manifest records no packaging warnings for any package. It reports 217 package images for volume 2 and 203 for each of the other eleven volumes.
 
-The package metadata carries no publication dates. The image counts suggest fixed-layout comic volumes, but page completeness, apparatus, colour pages and reading order are unverified. Volume 2's fourteen extra images are unexplained; they may be apparatus, colour pages or an edition variant, and are not interpreted until binding. Many works from this publisher are four-panel strip manga; whether these volumes use that format, and whether they mix strips with full-page sequences, has **not** been verified. The title makes idol work the declared subject; nothing else about the story was checked.
+The package metadata carries no publication dates. Reading order and image occurrences are bound for all twelve volumes (IXIS-SRC-E02). Page completeness, apparatus, colour pages and format are verified for V01, which is continuous-page manga without four-panel strips, and remain unverified for V02–V12, except that V02's apparatus is classified by type (IXIS-SRC-04, IXIS-SRC-05). V02's narrative is unread. The title makes idol work the declared subject; nothing else about the story was checked.
 
 ## Witness rows
 
 | Source alias | Lane | Unit | Witness class | Present | Admitted / inspected |
 |---|---|---|---|---|---|
-| IXIS-JP-V01-W01 | Main | V01 | Japanese tankobon EPUB | IDENTITY_BOUND | ADMITTED / NONE |
-| IXIS-JP-V02-W01 | Main | V02 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
+| IXIS-JP-V01-W01 | Main | V01 | Japanese tankobon EPUB | IDENTITY_BOUND | ADMITTED / INSPECTED_FOR_DECLARED_SCOPE (i0001–i0203) |
+| IXIS-JP-V02-W01 | Main | V02 | Japanese tankobon EPUB | IDENTITY_BOUND | ADMITTED / NONE |
 | IXIS-JP-V03-W01 | Main | V03 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
 | IXIS-JP-V04-W01 | Main | V04 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
 | IXIS-JP-V05-W01 | Main | V05 | Japanese tankobon EPUB | IDENTITY_BOUND | NONE / NONE |
@@ -54,12 +54,12 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 | ID | Present state | Acceptance duty / consequence |
 |---|---|---|
 | IXIS-SRC-01 | Twelve packages bound; content reviewed volume by volume | No claim beyond the inspected volumes; no completeness claim |
-| IXIS-SRC-02 | Digest, spine order, facing pages and image occurrences bound for all twelve; chapter maps made at each volume's inspection | Chapter crosswalk recorded in each reading |
-| IXIS-SRC-03 | Probe pages show continuous-page layout; whole-volume format settled at the V01 checkpoint | Verify panel/strip structure, full-page sequences, colour pages and spreads before any form claim |
-| IXIS-SRC-04 | Volume 02 reports 217 images against 203 elsewhere | Identify the extra images at binding; record any edition variant before comparing volumes |
-| IXIS-SRC-05 | Apparatus unclassified | Separate covers, colour inserts, character or unit profiles, afterwords, bonus strips, guest pages and previews, with spoiler horizons |
+| IXIS-SRC-02 | Digest, spine order, facing pages and image occurrences bound for all twelve; chapter maps made at each volume's inspection; V01 mapped | Chapter crosswalk recorded in each reading ([V01](readings/IXIS_V01_DEEP_READING.md#s1)) |
+| IXIS-SRC-03 | V01 settled: continuous pages of one to ten panels, no strips, two verified spreads, colour pages listed in the form ledger; V02–V12 unverified | Verify panel/strip structure, full-page sequences, colour pages and spreads before any form claim |
+| IXIS-SRC-04 | RESOLVED by class: V02 adds seventeen digital-only bonus images (i0196–i0212) and has two body pages and one filler fewer than V01, a net difference of fourteen. No edition variant is indicated | The bonus images and jacket may disclose V02 events; the principal opens i0192–i0217 only after the last story page (i0191) |
+| IXIS-SRC-05 | V01 classified: covers, contents page, fillers, first-publication note, colophon, jacket and boards; no afterword, preview, bonus strip or guest page. V02 classified by type only. V03–V12 unclassified | Separate covers, colour inserts, character or unit profiles, afterwords, bonus strips, guest pages and previews, with spoiler horizons |
 | IXIS-SRC-06 | Adaptations, recordings, translations and other idol works excluded | New witness and comparison scope required; contamination check at every checkpoint |
-| IXIS-SRC-07 | Principal and foundation reviewer each read lettering and furigana on the probe pages; every later participant is probed by its own page transcriptions | Verify adequate STILL_IMAGE page, lettering and lyric inspection |
+| IXIS-SRC-07 | Principal and foundation reviewer each read lettering and furigana on the probe pages; for V01, two specialists and two reviewers confirmed the route by their own transcriptions | Verify adequate STILL_IMAGE page, lettering and lyric inspection |
 | IXIS-SRC-08 | Owner run IXIS-RUN-20261228-V01-V12 active | Scope V01–V12 only |
 
 ## Update and history
@@ -71,9 +71,11 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | Event | Date | Transition | Basis |
 |---|---|---|---|
 | IXIS-SRC-E01 | 2026-12-11 | UNRECORDED → METADATA_VERIFIED_CONTENT_UNREVIEWED | 2026-12-10 import record, Calibre import manifest, propagation manifest and live folder listings |
-
 | IXIS-SRC-E02 | 2026-12-28 | V01–V12 LISTED → IDENTITY_BOUND | Principal bound each EPUB to a private SHA-256 and archive check; right-to-left progression; ordered spine equals image occurrences (203 per volume, 217 for V02; 2,450 total); all pages 1350×1920; facing-page properties read from the package. Package modified dates are not publication dates |
 | IXIS-SRC-E03 | 2026-12-28 | STILL_IMAGE + Japanese TEXT route verified for principal and foundation reviewer | Probe pages V01 i0001–i0003 and i0010–i0011, read independently in separate contexts |
 | IXIS-SRC-E04 | 2026-12-28 | V01 IDENTITY_BOUND → ADMITTED | Owner run IXIS-RUN-20261228-V01-V12; independent foundation review completed; lock OPEN |
+| IXIS-SRC-E05 | 2026-12-28 | V01 ADMITTED → INSPECTED_FOR_DECLARED_SCOPE | All 203 images read at native size by the principal in page order; diagnostic pages read independently by S1, S2, RV1 and RV2; [V01 checkpoint](checkpoints/IXIS_V01_CHECKPOINT.md) |
+| IXIS-SRC-E06 | 2026-12-28 | IXIS-SRC-04 OPEN → RESOLVED (class level) | A separate context opened nine V02 apparatus images and returned classes and image numbers only; the principal has seen no V02 page |
+| IXIS-SRC-E07 | 2026-12-28 | V02 IDENTITY_BOUND → ADMITTED | V01 accepted and first-volume gate passed; owner run IXIS-RUN-20261228-V01-V12 |
 
 Private digests, renders and paths remain in the evidence plane.
