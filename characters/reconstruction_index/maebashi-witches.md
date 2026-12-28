@@ -51,9 +51,9 @@ Recorded assessments of subjects in the `maebashi-witches` namespace of the [Cha
 
 - Registry file: [`characters/reconstruction_capabilities/maebashi-witches/kyouka-mother@anime.jsonl`](../reconstruction_capabilities/maebashi-witches/kyouka-mother@anime.jsonl)
 
-<a id="maebashi-witches-kyouka-mother-anime-v2-portrait-model-20261228-01"></a>
+<a id="maebashi-witches-kyouka-mother-anime-v2-portrait-model-20261228-02"></a>
 
-#### Assessment `maebashi-witches-kyouka-mother-anime-v2-portrait-model-20261228-01`
+#### Assessment `maebashi-witches-kyouka-mother-anime-v2-portrait-model-20261228-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `maebashi-witches:kyouka-mother`
