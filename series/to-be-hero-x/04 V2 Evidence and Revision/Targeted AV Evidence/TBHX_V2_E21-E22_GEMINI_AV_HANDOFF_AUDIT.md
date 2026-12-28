@@ -4,7 +4,7 @@ artifact_type: evidence_audit
 generation: V2
 status: canonical
 last_updated: 2026-12-28
-revision: AV-2026-12-28H
+revision: AV-2026-12-28I
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -14,6 +14,8 @@ created: 2026-10-25
 ---
 
 # E21–E22 Gemini audiovisual handoff audit
+
+> **Current reading · AV-2026-12-28I.** See [E24 Z79, Z101 and Z109–114](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Extend S29, S37 and S42–47. A cheek marked in the return to Smile’s death. Compare the deposits on the arms in E23 U33. See E23 U20 and E24 Z2 for the finger-snap sound through the end of the season, including uses without a visible operator.
 
 ## 1. Decision
 

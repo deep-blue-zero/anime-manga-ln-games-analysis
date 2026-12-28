@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 14
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E23-E24 with E23 targeted motion evidence and E24 full motion audit; E21-E22 used only for causal context around Original Nice, Smile, and X, and E21–22 in TBHX-AV-E21-001 S1–53
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E23-E24 with E23 targeted motion evidence and E24 full motion audit; E21-E22 used only for causal context around Original Nice, Smile, and X, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in E23 U1–40, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH13
@@ -104,6 +104,8 @@ supporting_evidence_artifacts:
 - TBHX_V2_E24_VISUAL_MICROSEQUENCE_LEDGER.md
 - TBHX_V2_E24_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
 - 12_LITTLE_JOHNNY_BIG_JOHNNY_FAMILY_MONSTERHOOD_AND_RECOGNITION.md
@@ -113,10 +115,12 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-28
-revision: AV-2026-12-28H
+revision: AV-2026-12-28I
 ---
 
 # A-Hu: Local Heroism, Belief, Myth, and Misrecognition
+
+> **Current reading · AV-2026-12-28I.** [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) supply the current return to the two episodes. Compare U7 and U31–33 for a father's post, a child's voice and a dog's decision, U34–37 and Z48 for two public stories and an explanation in private, Z8, Z17, Z32–33 and Z109–114 for what each party can know and ask of the other. Use §47 for local identifiers.
 
 ## 0. Authority, scope, and reading rule
 
@@ -126,9 +130,9 @@ A-Hu begins as a dog forced into a human fantasy. A circus trainer who can no lo
 
 Xinya later constructs another story around the same dog. She gives him costume, publicity, exaggerated powers, a fake debut video, and the claim that he can become the hero who protects their neighborhood. This story is also factually premature. It differs because Xinya first receives A-Hu as family, shares the danger, remains answerable to him, and offers a future he can eventually choose rather than a script whose success requires his replacement.
 
-The public then constructs a third A-Hu. FOCUS compresses a distributed neighborhood defense—Xinya's organizing, X's hidden intervention, local mutual aid, and A-Hu's awakening—into the image of one singular `平民英雄`, a Civilian Hero. A-Hu knowingly accepts sole credit at the press conference, in high-confidence part to protect the anonymous civilian who helped him. That protective lie creates real Trust and rank.
+The public then constructs a third A-Hu. FOCUS credits media exposure and a stray dog's help in settling a property scandal. At the microphones a different story is already in circulation. One `平民英雄` (Civilian Hero) apparently wiped out an entire organization. A-Hu lets the claim stand. He later says he wanted to protect Xinya. The answer also leaves X out. The dog reaches eighth place. The contribution of that one answer to his rise can't be measured.
 
-Episode 24 immediately tests what follows. A-Hu is recruited into an anti-X project, proposes preventive assassination, preserves X's civilian secret, confronts rather than ambushes him, survives an institutional assault beside him, and becomes the recipient of the Commission's forbidden Zero history. By the finale he is neither X's friend nor his follower. Their relation is **adversarial trust**: dissent, threat, withheld information, shared exposure, forbidden testimony, and a bounded confidence that the other can still answer.
+Episode 24 immediately tests what follows. A-Hu is recruited into an anti-X project, proposes preventive assassination, apparently keeps X's secret, demands his withdrawal after being caught following him, survives an institutional assault beside him, and becomes the recipient of X's challenge to the history of Zero. By the finale he is neither X's friend nor his follower. Their relation is **adversarial trust**: dissent, threat, withheld information, shared exposure, forbidden testimony, and a bounded confidence that the other can still answer.
 
 The specialist must therefore preserve several distinctions:
 
@@ -155,16 +159,15 @@ The governing thesis is:
 
 The usual opposition between truth and fiction is too weak for A-Hu's arc.
 
-Every important identity around him is constructed:
+Almost everyone has a hand in giving someone else an identity.
 
-- `阿虎` carries a tiger-sign on a dog's body;
-- the circus stages him as tiger substitute and clown;
-- Xinya creates a homemade hero persona before its powers exist;
-- Treeman Group borrows Nice's image as commercial/legal reassurance;
-- FOCUS turns a distributed intervention into singular hero causality;
-- the Commission converts the result into rank;
-- E24's anti-X coalition turns X from a civilian person into a catastrophic-risk target;
-- the Commission's founding history turns the first hero-god into an external Demon King.
+- The trainer puts a tiger's name on a dog and makes him play the clown.
+- Xinya gives him the part of a hero before he has the powers.
+- The people collecting deeds trade on the reputation of a hero, very likely Nice.
+- The story that reaches the microphones concentrates the credit FOCUS had divided.
+- Shang De can put a number to the dog's success.
+- In Zac's account X is a danger to be headed off.
+- A-Hu knows the story of the Demon King. X has to tell him about the first hero.
 
 The moral difference cannot be “real identity versus fake identity.”
 
@@ -176,7 +179,7 @@ The circus myth strengthens A-Hu while making him hate himself. It is materially
 
 Xinya's myth is also manipulative. She uses costume, staging, edited video, family knowledge of Trust, and A-Hu's body in a political project. But the story begins after family recognition; Xinya shares the threatened neighborhood's risk; A-Hu can resist, ridicule, and finally reinterpret the offer; his answer changes the meaning of the role.
 
-The public myth produces rank and protection but removes Xinya, X, and the neighborhood from visible causality. A-Hu's private hospital speech partially restores them.
+The public myth goes with real rank. The question about the men in black leaves little room for Xinya, X or the neighborhood. A-Hu tells Xinya who is waiting for her. She has asked him a much harder question about what happened. The hospital scene ends before he tells her.
 
 Thus the mature standard is not factual purity.
 
@@ -208,7 +211,7 @@ An aspirational role offered through family, local need, inherited Trust literac
 
 ### Public A-Hu / Ahu
 
-The singular hero produced through FOCUS coverage, sole-credit narration, rank eight, top-ten commensuration, and later FOMO/Commission interest.
+The singular hero produced through successive news stories, sole-credit narration, rank eight, top-ten commensuration, and later FOMO/Commission interest.
 
 ### `平民英雄` / Civilian Hero
 
@@ -224,7 +227,7 @@ A place-based mutual-aid community whose ordinary reciprocity precedes the hero 
 
 ### FOCUS
 
-The media actor whose visibility constrains hidden coercion while simplifying causality into a singular hero story.
+The media actor whose visibility constrains hidden coercion and whose story gives the media themselves a large part in stopping it.
 
 ### FOMO / the Commission / hero offices
 
@@ -232,7 +235,7 @@ Institutions that convert visibility into platform value, rank, tournament eligi
 
 ### X
 
-The anonymous helper first recognized by A-Hu as a real magician, later identified as the apex hero, then engaged as threat, combat companion, political interlocutor, and source of forbidden history.
+A returning customer whose feats convince A-Hu that magic is real. The man the viewer recognizes as X becomes a target, a companion in combat and a source of contested history (U21–26, Z7–12, Z32–33, Z63).
 
 Keeping these entities separate prevents two opposite errors.
 
@@ -261,7 +264,7 @@ Episode 24 immediately adds:
 
 `FOMO anti-X recruitment`
 → `preventive-assassination proposal`
-→ `preserved civilian secret`
+→ `X unnamed in the public answer`
 → `institutional anti-X attack`
 → `managed-hero political economy`
 → `forbidden Zero history`
@@ -363,7 +366,7 @@ Before public heroization, he already possesses:
 - loyalty to Xinya;
 - the capacity to choose a future.
 
-After awakening, he becomes outwardly capable of intelligible human speech. Xinya explicitly reacts with surprise that A-Hu is talking and comments on his deep/cool voice.
+After awakening he speaks intelligibly to people. Xinya expresses surprise and calls his voice `有磁性` (magnetic, U36). Keep the praise. Bass belongs to the English witness.
 
 The correct sequence is:
 
@@ -391,11 +394,13 @@ Exact mechanism remains open: altered anatomy, Trust-mediated translation, repre
 
 Xinya's first decisive act is relational rather than heroic.
 
-She is warned that A-Hu is aggressive, difficult, and at risk of euthanasia if treatment fails. She pays the required money, crosses into his enclosed space, places the pink neckcloth on him, and declares:
+The men discuss putting A-Hu to sleep if he keeps refusing treatment. Xinya arrives asking for him by name. She crosses the threshold despite warnings, lifts him, hugs him, asks to adopt him and offers money. No stated price. The objections about temper and collar come after the embrace. She fits a pink necktie.
 
-`我们就是一家人啦`
+`以后我们就是一家人啦` (from now on we're family, W161.250).
 
-> **Now we're family.**
+Cut to a masked man with notes in hand. A sigh and an assent. Hard to tell who gives way. It could even be A-Hu (U4).
+
+The man with the clipboard uses `它` (it). The girl uses `他` (him). They sound exactly alike. The writing alone makes that part of her answer legible (U4, W121.458, W147.375). She squeezes quite hard herself. He still has a case against being made a spectacle.
 
 The order is morally central:
 
@@ -426,7 +431,7 @@ She also:
 - uses inherited knowledge of Trust;
 - makes exaggerated claims about his abilities;
 - stages public performance;
-- edits CG, music, and captions around him;
+- works on effects, music and a title for his video,
 - ties his future to neighborhood need.
 
 A-Hu finds parts of the project embarrassing and absurd.
@@ -454,9 +459,9 @@ The mature judgment is therefore comparative, not absolute:
 
 Xinya's understanding of Trust has a genealogy.
 
-Evidence in her base/home connects her father to the Commission/Association; the Japanese witness identifies him as an employee. The exact role remains open.
+Over the photograph A-Hu says `她爸生前是联合会特派员` (before he died her dad was a special representative of the Commission, U7 W305.625). His title goes beyond JA72 and DB SDH 123. His grounds and the man's remit are open. Compare the pink tie in that picture with the one on A-Hu at W333.583. A resemblance is quite enough to raise the question of a second inheritance.
 
-In memory, he tells Xinya that as long as she believes in A-Hu, A-Hu possesses enormous possibility and may someday become the hero who protects her.
+A small voice twice over, E23 W81.542 and W1191.458. The same exclamation with the same very local pattern of sound. The gap in the teeth, pink coat and man beside her match. Here he calls the child Xinya. The girl who answers the circus is one of its delighted customers. Her father tells her that as long as she believes in A-Hu he has limitless possibilities. Perhaps one day he can protect her (U31). The father's confidence in what she can do matters as much as hers in the dog.
 
 Xinya's project is therefore not simply childish fantasy.
 
@@ -464,13 +469,13 @@ She is operationalizing inherited knowledge:
 
 > **belief can create the conditions under which a hero identity becomes materially possible.**
 
-But she translates centralized institutional knowledge into one-to-one and neighborhood scale.
+She brings a lesson from a man with a Commission post to one dog and one neighborhood. The lesson reaches her as parental encouragement. Its status as institutional doctrine is unproved.
 
 The Commission manages Trust through towers, ranks, tournaments, offices, media, and anti-apotheosis controls.
 
 Xinya begins with one relation.
 
-That difference becomes the basis of A-Hu's local heroism, but it should not be overstated into an anti-institutional purity claim. Xinya's knowledge itself comes from the hero system, and her later success depends on FOCUS and ranking infrastructure.
+Xinya learnt about belief from her father. A-Hu identifies him as a special representative of the Commission (U7, U31). Her work with the dog has a family history with a connection to the very institution the pair will have occasion to distrust.
 
 ---
 
@@ -478,15 +483,15 @@ That difference becomes the basis of A-Hu's local heroism, but it should not be 
 
 During A-Hu's awakening, a cracked dark block or counter marked `01` becomes cyan-lit.
 
-Motion fixes the order:
+Follow the eyes before reading the number (U29–33).
 
-1. A-Hu remembers Xinya and her father's explanation.
-2. He realizes `从一开始 / 我就对她的话深信不疑`.
-3. The `01` sign becomes visible and lights cyan.
-4. His posture and eyes sharpen.
-5. He declares that he refuses clownhood and wants to become Xinya's protector.
+1. A-Hu charges in defence of Xinya **before** the change. She in turn lets him go under the descending weapon. He asks when he began to believe her.
+2. An older Xinya advertises his future to him. A little girl sees it in the circus. A-Hu was blindfolded in the earlier view. The audience can hear both sides of a conversation he may never have heard.
+3. The eyes change before the stone splits. While he says `从一开始 / 我就对她的话深信不疑` (from the beginning I believed her words without a doubt), a dark, displaced `01` is legible at W1234.375. It lines up by W1236.208 and shines cyan at W1238.625.
+4. Eyes open again. He has to put weight on the foreleg and draw breath. He refuses clownhood and wants to become the hero who protects Xinya.
+5. The mouth takes the shaft, W1255.708. The axe spins free. The man goes down. The dog who worked with an axe under a blindfold at the circus can turn one back on an attacker. Keep the defeat, leave destruction open.
 
-The image is therefore causally/formally linked to the threshold.
+The image gives weight to the recognition of a commitment already at work. It leaves a real interval for effort and decision.
 
 It does **not** establish:
 
@@ -501,7 +506,7 @@ The strongest supported proposition is:
 
 This is a qualitative correction to crowd-centered models of Trust, not a quantitative equation.
 
-**SP14-05 — The `01` sequence marks a minimal relational threshold of inhabitable recognition; its arithmetic and ontology remain open.**
+**SP14-07 — The `01` sequence marks a minimal relational threshold of inhabitable recognition; its arithmetic and ontology remain open.**
 
 ---
 
@@ -633,7 +638,7 @@ Yet local memory alone cannot stop corporate force. The neighborhood ultimately 
 
 That dependence prevents the arc from becoming a romantic rejection of scale.
 
-**SP14-07 — A-Hu's herohood arises from a place-based legitimacy that precedes rank but still requires larger media and power infrastructures to survive.**
+**SP14-05 — A-Hu's herohood arises from a place-based legitimacy that precedes rank but still requires larger media and power infrastructures to survive.**
 
 ---
 
@@ -664,7 +669,7 @@ The limitation is equally clear. A-Hu's later rise into the top ten begins remov
 
 ## 16. Homemade hero theater: visible artificiality as political method
 
-Xinya's first hero campaign is deliberately unconvincing.
+Xinya intends to convince. A-Hu nearly sleeps through his big scene.
 
 She supplies:
 
@@ -672,13 +677,13 @@ She supplies:
 - exaggerated ability claims;
 - megaphone presentation;
 - a staged debut battle;
-- CG;
+- rings and a glow added in the editor,
 - background music;
-- captions and edited footage.
+- a title for the post.
 
-The public mocks it.
+The phone counter jumps while she is trying to get him to move. She gets her image of a kill by working on the file. One comment mocks the effects, recommends AI and suspects a swindle. Her dismay makes an intentionally bad production very unlikely (U9 W386–433). The song heard across the workshop and the editing desk need never have reached the phone audience.
 
-The visible cheapness matters because Xinya is not successfully disguising a finished hero product. She is declaring a future before the world agrees it exists.
+The cheapness hurts because she has put work into selling an image of the future. Her own faith in that future survives an unusually poor first response.
 
 This makes the campaign a form of **aspirational counter-rhetoric**.
 
@@ -726,24 +731,11 @@ The hospital sequence confirms the last point. Xinya matters after the public ev
 
 ## 18. Treeman Group and Nice: predatory myth borrows another person's Trust
 
-Treeman Group's deception is structurally more sophisticated than Xinya's homemade fabrication.
+Granny Wang tells a story about the power of a name (U12). People approaching the neighbours one by one invoke Treeman and a famous hero. Quite a few residents sign early and hand over deeds. She would have liked to sign too. What holds her back is the contract. She can't read the terms.
 
-The company:
+The name of the hero never passes her lips. The campaign for homes, the voice on the phone, the insistence on recovering documents and Shang De's anger about the land all point to Nice (U6, U27–28, U37). The people making the offer can borrow a hero's credibility even when the residents have little reason to trust them. Any binding force of the guarantee and the fate of the land remain to be established.
 
-- advertises development before securing the land;
-- approaches residents individually;
-- places opaque contracts before elderly people;
-- extracts property documents;
-- uses the public image of Nice as guarantor;
-- backs the process with intimidation and covert violence.
-
-The residents do not need to trust the company.
-
-They need to trust the hero whose image tells them the transaction is safe.
-
-Hero reputation becomes transferable financial and legal collateral.
-
-Original Nice's role is not merely accidental endorsement. A-Hu recognizes his voice in the coercive operation; Nice later prioritizes recovering the relevant documents over helping people endangered by the mission and says the mission cannot fail again.
+Granny Wang says others signed and handed over deeds. She wanted to sign but could not understand the contract (U12). A-Hu recognizes Original Nice's voice. The matching recorded line at the phone and in the alley makes the recognition unusually checkable (U27). The earlier condition about `人命` (human life) gives a dog scant protection. Now Nice apologizes, insists on the mission and steps aside after an axe has already come down. `赶紧结束吧` (finish it quickly) leaves both girl and dog exposed to lethal force. The object is missing. Keep that responsibility even on a reading short of an order to kill (U28). The rolls in the struggle need individual identification.
 
 The moral contrast is therefore not simply:
 
@@ -755,41 +747,23 @@ It is:
 
 versus
 
-`Treeman's story uses an already trusted hero-image to lower vulnerable people's epistemic defenses and transfer property upward`.
+`Treeman's story uses an already trusted hero-image to lower vulnerable people's epistemic defenses and get signatures and deeds`.
 
 > **Predatory myth monopolizes interpretation in order to make refusal harder.**
 
 ---
 
-## 19. X's anonymous intervention: the circus performer recognizes real magic
+## 19. Who the dog can see
 
-A-Hu repeatedly sees impossible events around an ordinary black-haired man near a vending machine.
+A-Hu and the waiting customer have already exchanged a glance at the machine Xinya got running (U5). From nearby he gets a better view than most of the powers of the man who comes for a drink (U20–23).
 
-Motion resolves the phenomenon:
+- A dark-haired customer in dark clothes. A snap. No view of him changing.
+- Light hair, white suit and yellow lenses on the pavement. A seam runs through the face at W984.833. A-Hu stays rounded beside him.
+- On the shutter an X at the throat above the red tie (W990.792). The man in white works on the same plane as the men he is fighting.
 
-- A-Hu remains volumetric;
-- X and attackers become flat graphic figures on the pavement;
-- the active fight moves onto a vertical shutter/wall plane;
-- X enters the same planar state he imposes on others.
+The distinction A-Hu makes between `魔术` (conjuring) and `魔法` (magic) carries the weight of a working life. Having seen countless conjuring acts, he can now say that magic exists. Later he will ask for the man who was just here (U23, U26).
 
-A-Hu remembers a finger snap and compares what he has seen with a lifetime of circus tricks.
-
-His conclusion—this is **real magic**—carries unusual in-world evidentiary weight because he is not an innocent spectator impressed by stagecraft. He has professionalized experience of illusion and forced performance.
-
-The scene also gives A-Hu his first relation with X under conditions of asymmetrical knowledge.
-
-He recognizes:
-
-- extraordinary capacity;
-- restraint;
-- anonymous intervention;
-- refusal to take the public hero image.
-
-He does not yet securely know that the civilian is the publicly ranked X.
-
-This becomes the moral basis of the later protective lie.
-
-**SP14-08 — A-Hu's circus literacy makes him a privileged witness to X's representational impossibility and to heroism performed without public authorship.**
+X can wear his public likeness in front of this dog without presenting himself for public thanks. When A-Hu calls for the man again it is **Nice** who appears (U26). The danger of calling for help is a matter of which hero answers. Leave open the precise moment A-Hu joins the customer, the image on the ground and the name at the top of the rankings. By E24 he knows quite enough to follow the customer home.
 
 ---
 
@@ -801,10 +775,10 @@ The neighborhood defense succeeds through multiple causal actors:
 - her father supplies Trust literacy;
 - the neighborhood provides the place and mutual-aid purpose;
 - Xinya organizes resistance and contacts FOCUS;
-- X secretly removes attackers and changes the balance of force;
-- A-Hu accepts the hero telos and defeats a Fear-created attacker;
+- X changes the balance of force in the street,
+- A-Hu takes a stand, then chooses the role and defeats the axe wielder,
 - FOCUS visibility constrains Nice's continued covert action;
-- public narration converts the event into Trust.
+- competing public accounts help make a ranked hero imaginable.
 
 The later singular hero story does not come from nowhere. A-Hu contributes decisively.
 
@@ -822,28 +796,21 @@ That simplification creates power and loses provenance at the same time.
 
 ## 21. FOCUS: visibility as shield and distortion
 
-Xinya contacts FOCUS because private coercion favors Treeman.
+Xinya asks for the FOCUS editorial desk and offers an exclusive (U13 W609.917). Nice later names FOCUS as the drones arrive (U33b W1290.458). DB SDH 252 and 487 give FOMO in both places. No answer from the desk or order to dispatch the machines within earshot.
 
-The strategy works.
+There is a better test of what the press can do than the answer to the call. Watch the man on the ground when he looks up.
 
-When FOCUS drones arrive, Nice recognizes the public eyes and disengages. The media organization does not physically defeat him. It changes the expected cost of continuing hidden violence.
+At W1262.958 a first fleck reaches the edge. By W1263.167–1263.208 dark drops have struck both folded arms. Nice has been shouting that Fear can't eat away at him and pulling at his arms. He recognizes the drones with a curse and leaves. Very good reason to think visibility changes the cost of staying. Panic gives him a second reason to go. No view through a recording lens at the blow. Compare Z79 for a mark on his cheek after Smile's death.
 
 > **Visibility becomes operational armor.**
 
 This is a legitimate public function. Vulnerable residents gain leverage because the coercive actor can no longer assume narrative invisibility.
 
-FOCUS then performs the opposite operation.
+The question is who gets to say what that visibility accomplished.
 
-Its coverage converts distributed causality into A-Hu's singular public hero story.
+Granny Wang remembers Xinya's patter and credits the dog with defeating the cheats. A man on the phone is certain Xinya will be safe with him. FOCUS itself credits a stray dog's ‘assistance’ and claims media exposure settled the trouble (U34 W1302–1329). Only in the next scene does one name seem quite sufficient to explain the defeat of a whole organization.
 
-The same apparatus therefore:
-
-- exposes hidden coercion;
-- protects local actors;
-- increases accountability;
-- simplifies the event;
-- concentrates credit;
-- accelerates Trust and rank.
+Publicity exposes coercion and offers people some protection. It also gives the person who asks the next question a chance to decide whom the audience should thank.
 
 The mature media judgment is dual-use:
 
@@ -853,7 +820,7 @@ The mature media judgment is dual-use:
 
 ## 22. Podium solitude: the form creates the singular hero before the answer does
 
-At the press conference, A-Hu stands alone at microphones before a mass audience.
+At the microphones A-Hu has to answer a reporter for himself.
 
 The framing has already removed:
 
@@ -862,7 +829,7 @@ The framing has already removed:
 - X's anonymous intervention;
 - the distributed history of the crisis.
 
-The reporter then asks whether A-Hu accomplished the feat alone.
+The reporter asks him to verify a story already going round. Did he wipe out the entire organization alone? `一己之力` (his own unaided strength) is on the board at W1331.500. The man asking for confirmation has a printed answer behind the person he asks.
 
 The public singularization is therefore not produced only by his words. The institutional form has preselected one body as the event's author.
 
@@ -886,67 +853,43 @@ Asked whether he acted alone, A-Hu answers:
 
 > **That's right. It was me.**
 
-The Japanese witness is even more explicit: `俺一人で`—by myself.
+In JA287 and DB SDH 512 the dog says he did it alone. In Mandarin the reporter supplies the exclusive. A-Hu ratifies it. The first two syllables are the very ones Xinya once supplied to translate a bark (U8). Now he can answer for himself.
 
-Motion inserts A-Hu's memory of the anonymous civilian helper and finger snap immediately before the answer.
+The pause gives him nearly twelve seconds (U35). Shutters, a sigh, the returning drum figure. The snap at W1344.011 falls within the frame of the white zigzag. Then X in white smiling down by the sign. At that spot the customer was in black. The memory reading is strong, the idea of a literal replay much weaker. A second possibility is that the audience gets the picture it needs to judge his answer.
 
-Thus concealment of X is a high-confidence motive.
+A-Hu gives his own reason in Z48 (E24 W823.958–828.708). X says he lost the initiative when he lied to the camera. A-Hu shouts that he wanted to protect **Xinya**. This is the leading explanation and a very interested defence. He doesn't tell X what would have happened to her if he had answered differently.
 
-Other motives may coexist:
-
-- protecting Xinya from further attention;
-- accepting the role she wanted him to inhabit;
-- pride;
-- uncertainty about how to explain impossible intervention;
-- fear that revealing X would endanger the civilian.
-
-The source does not rank them conclusively.
-
-The lie is ethically better than Treeman's deception in several respects:
-
-- it preserves another person's privacy;
-- the omitted helper has deliberately avoided credit;
-- A-Hu does not privately forget the helper;
-- he later redistributes attention toward Xinya and the neighborhood.
+Silence about X protects him too. That may be deliberate. A-Hu could also enjoy credit, want to live up to Xinya's picture or draw back from explaining what he saw. No prior agreement or request for secrecy in view. His visit to the hospital gives a better test of whose good opinion he still wants.
 
 It still has costs:
 
 - public provenance is lost;
 - Xinya's organizing disappears;
 - the neighborhood's mutual aid disappears;
-- A-Hu acquires mechanically effective Trust from false causal attribution;
+- the strongest claims circulate under the name of a dog now capable of contesting them,
 - institutions gain a simplified hero asset.
 
 > **Protective purpose does not erase the public record's distortion.**
 
-**SP14-09 — A-Hu's sole-credit answer is a bounded protective lie whose relational motive is strong, whose public provenance cost is real, and whose mechanical Trust effect is source-secure.**
+**SP14-08 — A-Hu accepts sole credit for a collective achievement. He says he wanted to protect Xinya. His answer also protects X's anonymity.**
 
 ---
 
 ## 24. Rank eight: institutional recognition arrives after hero formation
 
-By the story-bearing credits, A-Hu has rapidly become rank eight.
+At W1450 Shang De reports a rapid rise to eighth in the Commission rankings. He blames Nice for making the dog famous (U37). E24 Z109 shows A-Hu's name at gate 08. A second connection to eight, short of a second announcement of rank.
 
-The order of legitimacy is:
+An interpretive sequence, with some overlap
 
 `family recognition`
 → `local protective aspiration`
 → `reciprocal belief`
 → `chosen hero action`
 → `public narrative`
-→ `Trust accumulation`
+→ `evidence of mass recognition`
 → `institutional rank`.
 
-The Commission does not create the first ethical basis of A-Hu's herohood. It certifies a social fact formed elsewhere.
-
-That distinction is important because ranking can be treated too easily as proof of merit.
-
-Rank eight establishes:
-
-- public Trust;
-- institutional eligibility;
-- top-ten status;
-- market and political relevance.
+A-Hu has already made and acted on his commitment before anyone reports his rank. The eighth place Shang De announces to Nice is also there at the gate (U37, Z109). It puts the dog in the top ten, makes him a political prospect and gives good reason to infer extensive public Trust. It leaves open how that Trust was earned.
 
 It does not settle:
 
@@ -965,11 +908,13 @@ It does not settle:
 
 At the press conference A-Hu can answer human reporters in intelligible language.
 
-At the hospital he says Xinya's name. She reacts in surprise that he is speaking and comments on his voice.
+At Xinya's bedside he licks her and waits. Her little finger moves. A gasp from A-Hu, recognition in her eyes (U36). Her `阿虎` (A-Hu) draws a breaking, high answer on her name. She asks him what happened. A short roll passes from mouth to palm. Much shorter than the roll in the alley. His neck is bare. A rolled tie is possible. Nobody unrolls it. Withhold identification as either the tie or recovered deeds. He tells her Granny Wang and the neighbors are waiting. He gives her a future in a place she might fear losing.
+
+**SP14-09 — She can answer him about the sound of his voice. He can tell her where she belongs. The accounting for the rescue is still to come, even in private.**
 
 The scene makes a philosophical distinction audible.
 
-Before heroization, viewers already know A-Hu possesses interior language and reflective judgment. Humans do not share that access.
+Before heroization the audience can follow A-Hu's negotiations with himself. Xinya can answer a bark. Her surprise when he actually speaks is the best evidence of a change in what gets through to her.
 
 After heroization, the person becomes publicly communicable.
 
@@ -991,7 +936,7 @@ A-Hu's new voice enlarges his capacity to answer institutions. Season 1 does not
 
 A-Hu's rise above Original Nice creates an explicit species/status inversion.
 
-Nice initially recoils from him as a dog and participates in a human hero system that treats A-Hu as socially inferior.
+Nice chuckles over the poor little dog and puts the documents first (U27). Pity costs him very little. Then he has to find out what it costs to lose to a dog (U37–38).
 
 After the crisis A-Hu reaches rank eight while Nice collapses.
 
@@ -1047,7 +992,7 @@ By E24, A-Hu is already being managed as a rank, top-ten entrant, FOMO object, a
 
 > **The same hero identity can move toward or away from answerability over time.**
 
-**SP14-10 — A-Hu and Original Nice demonstrate that manufactured hero identities must be judged dynamically by answerability, not by whether their origins were authentic or artificial.**
+**A-Hu and Original Nice demonstrate that manufactured hero identities must be judged dynamically by answerability, not by whether their origins were authentic or artificial.**
 
 ## 28. A-Hu's myth taxonomy: five stories, five ethical structures
 
@@ -1079,21 +1024,21 @@ Treeman uses Nice's hero credibility to make opaque property extraction appear t
 
 **Bearer relation:** Nice is captured as institutional labor; residents cannot answer the story on equal terms.
 
-**Public effect:** lowered resistance and dispossession.
+The residents risk losing their homes. Some have already handed over deeds.
 
 ### 4. Protective public myth
 
-A-Hu accepts sole credit while remembering the anonymous helper.
+A-Hu accepts sole credit just after the insert of the helper.
 
 **Bearer relation:** chosen but causally incomplete.
 
-**Public effect:** Trust, rank, visibility, protection, capture.
+Eighth place and publicity. The effect of any particular statement on Trust remains open.
 
 ### 5. Founding constitutional myth
 
-The Commission turns the first hero-god into an external Demon King and suppresses hero-origin causality.
+In X's telling, a received account of the Demon King's defeat can hide the hero's origins. The two versions can agree on the defeat (Z59–63).
 
-**Bearer/public relation:** monopolized by institutional history.
+In accepting X's accusation the reader has reason to suspect an effort to control public memory.
 
 **Public effect:** constitutional legitimacy, historical containment, anti-apotheosis governance.
 
@@ -1105,9 +1050,9 @@ They differ in scale, coercion, revisability, provenance, and who can contest th
 
 ## 29. Protective lie and founding lie: analogy without equivalence
 
-Episode 24 explicitly places A-Hu's lie beside the Commission's founding lie.
+Episode 24 makes X the author of the analogy. Use Z47–48 beside Z59–65. The founding purpose comes first. The accusation of falsified history comes later.
 
-A-Hu says he lied for Xinya. The Commission was created to protect everyone after Zero's catastrophe.
+A-Hu says he lied for Xinya. X takes up the verb. The Commission too was originally set up to protect everyone.
 
 The analogy is real:
 
@@ -1120,13 +1065,13 @@ The equivalence is false.
 
 A-Hu's lie:
 
-- protects a particular anonymous helper who does not seek public credit;
-- preserves private memory of the omitted person;
+- is defended in Xinya's name and leaves X out of public view,
+- is punctuated by a reminder to the audience of the missing helper,
 - grows from a local relation;
 - can still be corrected by witnesses and later testimony;
 - does not grant A-Hu sovereign control over public history.
 
-The Commission's lie:
+On a strong reading of X's charge, institutional history
 
 - suppresses Zero's origin as the first hero;
 - externalizes a systemic danger into an exceptional Demon King;
@@ -1140,7 +1085,7 @@ Once a protector decides that another person's omission is acceptable because th
 
 > **Protective lies differ in legitimacy, but none should be exempt from provenance, revision, and the right of affected persons to answer.**
 
-**SP14-11 — The A-Hu/Commission analogy is structural rather than moral equivalence: both use protective concealment, but they differ radically in scale, monopoly, contestability, and preserved agency.**
+**SP14-12 — Two appeals to protection open up a question of responsibility at very different scales. Power over the record and the means of contesting it differ greatly.**
 
 ---
 
@@ -1148,9 +1093,11 @@ Once a protector decides that another person's omission is acceptable because th
 
 A-Hu's rank is one of Season 1's strongest epistemic findings.
 
-The public believes a causally incomplete story.
+A-Hu has been praised on more than one account of his role. He ratifies the strongest.
 
-The resulting Trust is nevertheless materially effective.
+His rank gives very good reason to infer effective Trust despite that record. Neither a counter at the podium nor the amount he would have won for a full account is available. The earlier `01` precedes public thanks.
+
+**SP14-10 — Effective belief can survive serious gaps in a public story. Even a real rise in rank cannot price the lie.**
 
 This means Trust is not truth in the ordinary epistemic sense.
 
@@ -1251,19 +1198,19 @@ The fact that heroization makes his personhood publicly audible raises the stake
 
 No such loss is established. The possibility explains why survivable exit must remain open rather than assumed.
 
-**SP14-12 — A-Hu's origin is comparatively answerable, but Season 1 leaves the material and communicative conditions of exit unresolved.**
+**A-Hu's origin is comparatively answerable, but Season 1 leaves the material and communicative conditions of exit unresolved.**
 
 ---
 
 ## 33. E24 recruitment: the local protector enters catastrophic-risk politics
 
-The FOMO representative frames the tournament as an encirclement of X designed to prevent deification.
+Zac frames the tournament as an encirclement of X to prevent deification. He also tells A-Hu he expects little of him. The answer comes loudly from the dog, who promises to stop X (Z7).
 
-A-Hu understands a central mechanics contradiction: a mass tournament focused on X may intensify the very attention that produces the risk.
+A-Hu sees a difficulty with the plan. Wouldn't the competition give X a stage? His question challenges Zac without committing the dog to a theory of how attention works (Z7).
 
 He is not politically naïve.
 
-Yet he accepts the anti-X premise enough to propose secret elimination before the tournament.
+He entertains assassination without a personal order to do it. Zac's slight might have been calculated. It could as easily have been reassurance.
 
 This is the first major test of whether local heroism generalizes into legitimate public ethics.
 
@@ -1292,11 +1239,11 @@ A-Hu's own history should have made him suspicious of totalizing categories. Ins
 
 ## 34. Preventive assassination is moral regression, not proof the prior arc was false
 
-A-Hu's proposal to kill X before the tournament is serious.
+`提前` (beforehand) still over Zac's listening face. `将他暗杀` (assassinate him) on a ledge beneath an enormous advertisement for A-Hu's dog food endorsement (Z8 W287.708–290.167). The dog publicly sells strength at the very moment he proposes secret killing. One answer across a cut, no certainty Zac hears the verb. No evidence of assent or a contract for either task.
 
 It should not be softened into rhetorical bluff merely because he later converses with X.
 
-The reasoning is:
+The argument implicit in the proposal runs like this
 
 - X may become a demon;
 - prevention must occur before the transformation;
@@ -1321,7 +1268,7 @@ The stronger reading is developmental:
 
 This is precisely why X/A-Hu becomes adversarial trust rather than simple fellowship.
 
-**SP14-13 — A-Hu's assassination proposal reveals the limit of particularistic protection: genuine care can be captured by preemptive violence when risk is narrated abstractly and procedure disappears.**
+**SP14-11 — A-Hu's assassination proposal reveals the limit of particularistic protection: genuine care can be captured by preemptive violence when risk is narrated abstractly and procedure disappears.**
 
 ---
 
@@ -1335,7 +1282,7 @@ Yet when the coalition arrives, he says:
 
 > **I haven't told anyone your identity.**
 
-This fact does not absolve the assassination proposal.
+Take the denial seriously as his word (Z17). It suits him to deny a betrayal. Keeping the identity to himself would also preserve a means of pressure.
 
 It demonstrates that A-Hu has not fully converted X into an abstract target.
 
@@ -1346,11 +1293,11 @@ He still recognizes:
 - the person whose privacy may deserve protection;
 - the possibility that X can answer before force is used.
 
-His behavior moves from covert threat toward direct encounter.
+X has caught him. He asks X to withdraw before he becomes everyone's target and threatens disclosure if he refuses (Z10, Z12). The warning can still do the target good. Leave open what A-Hu would have done if undetected.
 
-The preserved secret is a relational residue that catastrophic-risk logic has not eliminated.
+His apparent discretion survives his willingness to threaten. That small remainder of the relationship counts even if others have their own means of finding X.
 
-That residue matters because institutions have already acquired the identity through Yan Mo. A-Hu's non-disclosure is not operationally decisive to the coalition, but it is morally diagnostic of A-Hu.
+The last of the denial stays on the screen as the Commission feed appears. An official credits intelligence. Zac compliments Yan Mo, who knows where X works (Z18–19). The link to Yan is strong. A complete account of his sources, or of anything the people in the room could hear, is missing. A-Hu could have been followed without ever speaking.
 
 > **He remains capable of holding information without immediately converting it into institutional leverage.**
 
@@ -1358,11 +1305,11 @@ That residue matters because institutions have already acquired the identity thr
 
 ## 36. The anti-X assault teaches a valid lesson through an illegitimate method
 
-The Commission and hero-industry coalition attacks X despite publicly prohibiting pre-tournament violence.
+A-Hu says the Commission forbids heroes to fight before the tournament (Z43). The rule reaches the audience through an outraged participant. Its legal scope and exceptions are missing. He has seen Commission people. X tells him the Commission sent them (Z17, Z44).
 
-It accepts collateral property damage and preventive killing in order to preserve the system that claims authority to manage apotheosis risk.
+The Commission voice demands elimination of risk tonight (Z20). The instructions bearing the separate marks of DOS, MG and FOMO explicitly order the pursuit and killing of X (Z37 W677.500). Very strong evidence for coordination. Neither the author of each notice nor the orders under which each man entered the apartment are given.
 
-X asks A-Hu whether he now knows who the real demon is.
+X asks whether the dog now knows who the real demon is (Z36). The accusation changes hands even as the word changes from `魔鬼` (devil, Z11) to `恶魔` (demon).
 
 The lesson is partly valid:
 
@@ -1370,7 +1317,7 @@ The lesson is partly valid:
 
 The lesson is not complete exoneration of X.
 
-E24 also reveals that Zero's fall was real. A hero-god can become tyrant. X's power, opacity, and institutional independence create a genuine constitutional problem.
+X's charge can coexist with the defeat described in the report (Z63–66). A hero-god can become tyrant. X's power, opacity, and institutional independence create a genuine constitutional problem.
 
 Thus A-Hu is placed between two errors:
 
@@ -1387,9 +1334,9 @@ Season 1 does not show him formulating that settlement.
 
 ## 37. The drink conversation: A-Hu sees himself as a managed piece
 
-After the assault, X buys A-Hu a drink and explains the hero political economy.
+After the assault X offers A-Hu a drink and drinks from both cans (Z41–47). No view of payment. When he stacks one on the other, a double clank makes an excellent substitute for the expected snap. The man can show his command of the table while talking about other people's command of the world.
 
-The Commission and offices cooperate and constrain one another. Heroes are:
+In X's account the Commission and offices cooperate and constrain one another. He calls heroes
 
 `他们共同经营的棋子`
 
@@ -1408,9 +1355,9 @@ A-Hu's herohood emerged through:
 - ranking;
 - institutional use.
 
-A-Hu insists he will not be manipulated.
+A-Hu insists he won't be manipulated **so easily** (`轻易`, Z47). He still has the institutions in mind.
 
-X points to the press lie as evidence that he already participates in narrative management.
+X says the lie to camera already cost him the initiative. A-Hu has a reply (Z48). X has seen another answer on the street. A-Hu bites on his own initiative. Later X throws him at a man (Z32–33 W628.750, W645.208). The dog who intervenes on his own account can be a projectile moments later.
 
 This is one of the specialist's most important corrections to a purity reading.
 
@@ -1428,11 +1375,11 @@ By the end of E24, X and A-Hu share too much for “strangers” and too much co
 
 The relation includes:
 
-- A-Hu's assassination proposal;
-- preserved secrecy;
+- an assassination proposal the audience hears,
+- A-Hu's denial of disclosure,
 - direct confrontation;
 - shared exposure to the anti-X attack;
-- X carrying/protecting A-Hu through representational states;
+- A-Hu biting one man before X throws him at another (Z32–33),
 - political explanation;
 - forbidden history;
 - disagreement about lies and protection;
@@ -1450,13 +1397,13 @@ X does not require allegiance before revealing information.
 Both retain reasons to be wary:
 
 - A-Hu knows X's ungoverned power is real;
-- X knows A-Hu accepted preemptive assassination logic;
+- X has heard the threat of exposure, with no evidence he heard the earlier proposal to kill him,
 - A-Hu knows X can author the environment in which testimony is delivered;
 - X knows A-Hu can carry information back into institutional/public fields.
 
 > **Their relation preserves conflict inside recognition.**
 
-**SP14-14 — X/A-Hu is adversarial trust: a relation that permits forbidden testimony and shared action without resolving dissent, threat, or allegiance.**
+**SP14-13 — X/A-Hu is adversarial trust: a relation that permits forbidden testimony and shared action without resolving dissent, threat, or allegiance.**
 
 ---
 
@@ -1478,7 +1425,7 @@ A-Hu is:
 
 These properties make him unusually suited to hear the argument.
 
-X does not treat him as mascot, pet, or disposable subordinate.
+X has just treated A-Hu as ammunition. He now takes considerable trouble to win him as a critical listener. Whatever the intention, the invitation can be another way of placing a piece (Z45, Z93). X's reasons for selecting him remain an inference.
 
 He treats him as someone capable of understanding:
 
@@ -1490,7 +1437,7 @@ He treats him as someone capable of understanding:
 - causal embeddedness;
 - the difference between role and person.
 
-This is recognition in a strong sense.
+There is real recognition here even from someone quite capable of belittling his listener in the next breath (Z93).
 
 > **X makes A-Hu a participant in forbidden political knowledge, not merely a beneficiary of protection.**
 
@@ -1549,7 +1496,7 @@ Their scales and political structures differ radically.
 - followers become believers;
 - hero identity becomes godhood;
 - personal justice becomes world law;
-- dissent is killed;
+- Zero kills a hero who defies him, then other heroes whose actions go unspecified (Z60),
 - role, person, judge, and sovereign totalize.
 
 The comparison explains why local heroism is not merely smaller fame.
@@ -1590,13 +1537,13 @@ The tournament gathers heroes from radically different visual worlds, histories,
 - one ranking scale;
 - one public spectacle.
 
-A-Hu's local history enters as rank eight.
+The local hero enters the account as number eight. At gate 08 he still wants to know what X plans to do. X will take nearly twelve seconds to begin answering and nearly eleven more between defying fate and clocking off on time (Z109–114). A-Hu gets to ask a question that holds the last word of the story in suspense. The answer reaches across the cut. How much of it reaches him is open.
 
 > **The common field coordinates difference by compressing it.**
 
 The formal question for his future is whether the neighborhood relation survives that commensuration or becomes merely the marketable origin story of a top-ten hero.
 
-**SP14-15 — The E24 transition preserves A-Hu's identity across render states while the tournament converts his heterogeneous local history into a common ranked body.**
+**The E24 transition preserves A-Hu's identity across render states while the tournament converts his heterogeneous local history into a common ranked body.**
 
 ## 43. Misrecognition is not one mistake but a sequence of socially useful reductions
 
@@ -1620,7 +1567,7 @@ Xinya's recognition is generous but still projects a role before A-Hu explicitly
 
 ### Local protector as singular savior
 
-Media removes distributed causes.
+The question at the microphones leaves out the division of labor.
 
 ### Non-human person as ranking novelty
 
@@ -1644,7 +1591,7 @@ Some categories empower A-Hu.
 
 Some protect him.
 
-Some give him speech and rank.
+The dog who can now answer a reporter can also be ranked against other heroes.
 
 The danger arises when a useful partial description becomes exhaustive and acquires jurisdiction over his future.
 
@@ -1715,17 +1662,17 @@ The shelter/confinement frame presents him as danger managed from outside. Xinya
 
 The circus and fake hero debut use warm light, props, costume, screens, and edited imagery to arrange his body for an audience.
 
-### Xinya in A-Hu's eye
+### A-Hu in Xinya's eye
 
-During the crisis, Xinya's image occupies the enlarged field of his eye. The shot makes relation the content through which the hero future becomes internally visible.
+In the older girl's wet eye a child appears. In the child's eye the dog with the tie. Then his own eyes and lifting brow (U32 W1218.375–1226.167). For an instant the viewer can see how long she has seen him this way.
 
 ### `01`
 
-The dark cracked unit lights cyan between reciprocal-belief recognition and chosen action.
+The eyes change before the dark digits line up and light cyan. Protective action precedes the number. The declaration follows it.
 
 ### Dimensional coexistence
 
-A-Hu remains volumetric while civilian X and attackers become active planar figures. A-Hu's circus literacy lets the episode distinguish stage trick from diegetic representational manipulation.
+A-Hu remains volumetric beside graphic attackers and X in his public design. A-Hu's circus experience supplies the distinction between stage trick and magic.
 
 ### Microphones
 
@@ -1733,11 +1680,11 @@ The podium isolates A-Hu and visually erases distributed causality at the moment
 
 ### Hospital warmth
 
-Close proximity, touch, tears, and the neighborhood reference restore relational scale.
+The brim that hides his eyes from the press lets the camera underneath. Contact and names restore the relation. The neighbors are still waiting.
 
 ### Anti-X screens
 
-E24 first recruits A-Hu through a clean strategic target-image of X before he encounters the civilian person.
+Zac presents a target. A-Hu has already met the man and now follows him. The public A-Hu on the dog food sign is quite as available for use as the public X.
 
 ### Shared history-space
 
@@ -1767,7 +1714,7 @@ V2 **revises** the formulation:
 - her belief is not sufficient as unilateral projection;
 - A-Hu's reciprocal belief and chosen telos are decisive;
 - `01` does not prove one believer equals one Trust point;
-- public singularization produces real rank;
+- competing stories of a rescue accompany a real rise in rank,
 - E24 preventive-assassination reasoning complicates moral innocence.
 
 ### HYP-030 — protective lies
@@ -1777,8 +1724,8 @@ V1 correctly distinguished A-Hu's lie from Commission secrecy while linking them
 V2 **strengthens** the comparison and specifies the limits:
 
 - both select stories for protective ends;
-- A-Hu's lie protects anonymity and chosen relation while concentrating credit;
-- the Commission monopolizes history, externalizes systemic risk, and authorizes governance;
+- A-Hu invokes Xinya's protection for an answer that leaves a helper anonymous,
+- X accuses the Commission of falsifying history. What could be lost is the origin of a public danger in the institution's own ideal of heroism (Z62–67).
 - scale, authority, contestability, proportionality, provenance, and survivable exit prevent equivalence.
 
 The larger V2 correction is methodological:
@@ -1788,6 +1735,8 @@ The larger V2 correction is methodological:
 ---
 
 ## 47. Specialist-local claim register
+
+Use the register numbers here for earlier passages with colliding labels. The threshold is 07 (§10), local legitimacy 05 (§§13–14), sole credit 08 (§§22–23), the comparison of lies 12 (§29), assassination 11 (§34), adversarial trust 13 (§38), choice of listener 14 (§39) and classification 15 (§§42–43).
 
 | ID | Specialist claim | Evidence class | Confidence | Current disposition |
 |---|---|---|---|---|
@@ -1799,12 +1748,12 @@ The larger V2 correction is methodological:
 | `SP14-06` | A-Hu makes an offered image person-compatible by converting it into a relationally testable promise. | `F-DLG/INT` | High | Canonical |
 | `SP14-07` | `01` is an awakening threshold, not settled Trust arithmetic. | `F-MOTION/F-VIS/SRC` | High event / Open ontology | Preserve boundary |
 | `SP14-08` | Public singularization is jointly produced by media framing and A-Hu's own incomplete answer. | `F-MOTION/F-INST/INT` | High | Canonical |
-| `SP14-09` | The hospital scene restores distributed provenance without publicly correcting the sole-credit story. | `F-DLG/F-VIS/INT` | High | Canonical |
-| `SP14-10` | Trust is not truth-sensitive, but myth requires selective legibility, circulation, and visible efficacy. | `F-MECH/F-INST/INT` | High | Canonical |
+| `SP14-09` | The hospital scene restores a relationship and a place. The full account of the rescue still waits. | `F-DLG/F-VIS/INT` | High | Canonical |
+| `SP14-10` | Effective Trust can coexist with a false account of authorship. The marginal gain is unknown. | `F-MECH/F-INST/INT` | High coexistence / Open contribution | Canonical within bounds |
 | `SP14-11` | Preventive assassination captures A-Hu's protective telos through catastrophic-risk reasoning. | `F-DLG/INT` | High | Canonical complication |
 | `SP14-12` | A-Hu's lie and Commission falsification are analogous but not morally equivalent. | `F-DLG/F-INST/INT` | High | Canonical bounded comparison |
 | `SP14-13` | X/A-Hu is adversarial trust, not friendship or allegiance. | `F-DLG/F-MOTION/INT` | High | Canonical relationship state |
-| `SP14-14` | A-Hu is selected as forbidden confidant because his biography combines manufacture, reciprocity, secrecy, institutional entry, and dissent. | `INT` | High | Canonical character inference |
+| `SP14-14` | Manufacture, reciprocity, secrecy, institutional entry and dissent make A-Hu a particularly telling choice of listener. X's precise reasons are open. | `INT` | High suitability / Open intention | Interpretive |
 | `SP14-15` | A-Hu passes through empowering and dehumanizing partial classifications; capture occurs when one role becomes exhaustive. | `INT` | High | Canonical identity synthesis |
 | `SP14-16` | A-Hu's unresolved future turns on whether local relations remain capable of answering elite rank, institutional mission, and public myth. | `INT/UNR` | High open-question framing | OPEN |
 
@@ -1820,7 +1769,7 @@ The larger V2 correction is methodological:
 | Role/personhood | `P2-CR-P01`, `P02`, `P03`, `P05`, `P08` | Constructed hero identity can be legitimate when answerable; species, danger, and artifice do not cancel dignity. |
 | Local kinship and recognition | `P2-CR-R01`, `R02`, `R12`, `R15` | Family and reciprocal belief precede rank and make the role inhabitable. |
 | X/A-Hu endpoint | `P2-CR-R14`, `X09`, `X10`, `X11` | Preventive violence and discretion coexist; the relation ends as adversarial trust without constitutional settlement. |
-| Public narrative | `P2-CR-N01`, `N02`, `N03`, `N06`, `N07`, `N08` | Media protects the neighborhood and singularizes causality; false attribution produces real Trust. |
+| Public narrative | `P2-CR-N01`, `N02`, `N03`, `N06`, `N07`, `N08` | Public eyes protect. The microphone concentrates credit. False attribution and effective Trust coexist. |
 | Institutional capture | `P2-CR-I01`, `I02`, `I03`, `I09`, `I11`, `I12`, `I15` | Rank formalizes local herohood while making A-Hu governable, marketable, and recruitable. |
 | Myth/history | `P2-CR-N10`, `N11`, `X01`, `X02` | A-Hu's protective lie becomes the epistemic bridge through which X teaches the difference between bounded opacity and sovereign historical control. |
 | Formal representation | `P2-CR-F01`, `F03`, `F04`, `F05`, `F06`, `F14`, `F15` | Costume, screens, 2D/3D coexistence, microphones, history-space, and tournament staging materially structure identity and authority. |
@@ -1841,7 +1790,7 @@ The larger V2 correction is methodological:
 
 #### “A-Hu's lie is morally harmless because it protects X”
 
-**Counterpressure:** It also erases Xinya and community causality and concentrates rank in A-Hu. Protective motive does not remove appropriation or historical incompleteness.
+**Counterpressure:** It also erases Xinya and community causality and concentrates credit in A-Hu. Protective motive does not remove appropriation or historical incompleteness.
 
 #### “A-Hu's assassination proposal proves the E23 heroism was fake”
 
@@ -1866,10 +1815,10 @@ The following routes are preferred for final evidence verification:
 1. **E23 circus and imposed identity** — `TBHX_V2_E23_DEEP_READING.md`, Movement I and Sections 3–4; `TBHX_V2_E23_VISUAL_MICROSEQUENCE_LEDGER.md`, `VM-E23-01`.
 2. **Xinya adoption/family declaration** — E23 Movement II; visual `VM-E23-02`.
 3. **Neighborhood and Xinya's father/Trust literacy** — E23 Movement III and Sections 5–7; visual `VM-E23-03`–`VM-E23-06`.
-4. **Civilian X/selective planarization** — `TBHX_V2_E23_VIDEO_EVIDENCE_AUDIT.md`, Clip 01; visual motion claims `VM-E23-M01` onward.
+4. **X on the street** — E23 U5 and U20–23 amend the motion audit §1.2. Compare U35, E24 Z8 and Z12–13.
 5. **Reciprocal-belief realization, `01`, and hero declaration** — E23 Movement V and Sections 11–13; video audit Combined Clip 02+03, especially `2.2`; visual `VM-E23-M04`.
 6. **New outward speech** — E23 video audit `2.7`; hospital sequence in E23 Section 20; language ledger E23 motion-final additions.
-7. **Press sole-credit lie and helper memory** — E23 video audit `2.6`; public narrative `PN-E23-05` and `PN-E23-07`; visual `VM-E23-17` and `VM-E23-M08`.
+7. **Sole-credit claim** — E23 U34–35, E24 Z47–48. Compare `PN-E23-05` and `PN-E23-07`. Use U36 for the hospital.
 8. **Rank eight and Nice comparison** — E23 credits/Sections 17 and 21; institutions `IN-E23-05`–`IN-E23-08`.
 9. **Anti-X recruitment and assassination proposal** — `TBHX_V2_E24_DEEP_READING.md`, Movement III and Section 5; visual `VM-E24-03`–`VM-E24-04`.
 10. **Preservation of X's identity** — E24 Section 5.1 and relationship ledger E24 additions.
@@ -1884,10 +1833,10 @@ The following routes are preferred for final evidence verification:
 Season 1 does not resolve:
 
 - the exact biological basis of A-Hu's pre-awakening reflective personhood;
-- the exact mechanism by which Trust changes his body and outward speech;
+- what makes A-Hu's speech intelligible to human listeners and how this relates to Trust and his bodily changes,
 - the arithmetic or ontology of `01`;
 - whether one relational believer is universally sufficient for hero manifestation;
-- Xinya's father's exact Commission role;
+- Xinya's father's duties as special representative and A-Hu's grounds for giving him that title,
 - A-Hu's legal status as a non-human person and professional hero;
 - the formal registered hero name, office affiliation, contract, compensation, or manager structure behind official Ahu;
 - the exact mixture of motives behind the press lie;
@@ -1897,7 +1846,7 @@ Season 1 does not resolve:
 - A-Hu's future allegiance among X, the Commission, FOMO, and the local community;
 - how A-Hu will use or disclose the forbidden Zero history;
 - whether X's history-space account is independently verifiable and how A-Hu evaluates it after the episode;
-- whether A-Hu continues to support preventive violence after learning the true history;
+- whether A-Hu continues to support preventive violence after hearing X's rival history;
 - whether adversarial trust with X survives future institutional conflict;
 - whether his top-ten visibility strengthens local protection or removes him from local availability.
 
@@ -1907,7 +1856,7 @@ Season 1 does not resolve:
 
 A-Hu begins as a body placed inside someone else's sign.
 
-He is a dog named Tiger because a human performer needs a substitute. Children cheer the result. Their belief makes him stronger. None of this makes the role his.
+He is a dog named A-Hu, with a tiger in his name, because a human performer needs a substitute. Children cheer the result. Their belief makes him stronger. None of this makes the role his.
 
 The circus teaches him the central cruelty of the world before he enters hero society:
 
@@ -1927,17 +1876,17 @@ That promise is real before rank.
 
 Then visibility arrives.
 
-FOCUS shields the neighborhood from hidden coercion. The press removes distributed causality. A-Hu protects the anonymous helper by claiming sole credit. Public belief makes the incomplete story materially effective. The Commission grants rank eight. The dog becomes Ahu, Civilian Hero, top-ten political actor.
+Xinya offers FOCUS an exclusive. The drones arrive later. The next report claims a victory for the media. The press leave much of its work out of the question. A-Hu claims sole credit and later offers Xinya's protection as his reason. X stays anonymous too. The new hero has an effective public existence before anyone has to account for the gaps in that story. Shang De reports him eighth, a top-ten political actor.
 
 The public success does not falsify the local origin.
 
 It changes the field in which the origin must survive.
 
-E24 shows the new danger immediately. A-Hu's sincere desire to protect is recruited into a story about X as future Demon King. He proposes preventive assassination. The person who once needed someone to see beyond an imposed category is prepared to kill another person according to a future category supplied by institutions.
+E24 shows the new danger immediately. Zac wants to prevent another god. A-Hu wonders if X too fears becoming a devil (Z7–11). He proposes preventive assassination. The person who once needed someone to see beyond an imposed category is prepared to kill another person according to a future category supplied by institutions.
 
 Yet the conversion is incomplete.
 
-He preserves X's civilian secret. He confronts instead of silently betraying. He protests when the Commission violates its rules. He hears X's challenge without surrendering judgment. He is carried into forbidden history and remains capable of asking where he is and invoking the public account he knows.
+He apparently keeps X's secret. Caught following X, he threatens disclosure. He protests about the very rule the Commission might have violated and hears X's challenge without surrendering judgment. Even inside the history X tells him he can ask where he is and invoke the account he knows.
 
 X does not make him a follower.
 
