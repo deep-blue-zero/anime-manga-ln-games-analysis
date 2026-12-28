@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: ROV-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Single INITIAL one-lane manga route and state of the authorized V01-V09 run"
 source_boundary: "Japanese volumes 01-09 metadata verified; no narrative admission or inspection"
@@ -64,6 +64,6 @@ The television anime, the films, the stage productions, translations, separately
 
 ## Execution profile
 
-The run is local and multi-agent. The principal reads every page of each volume and integrates; a specialist and a critical reviewer work in separate contexts with their own access to the pages, under the [standing configuration](ROV_SYNTHESIS_ARCHITECTURE.md#independent-history-and-page-reading). Further specialists join when a volume needs them. Page images are inspected directly by a vision-capable model; OCR is not evidence. Every participant is a Claude model with prior general knowledge of this work, its adaptations and the period, so no forecast in this run earns prospective credit for an outcome the model could have known. Each transaction record states what its participants opened and disclosed.
+The run is local and multi-agent. The principal reads every page of each volume and integrates; a specialist and a critical reviewer work in separate contexts with their own access to the pages, under the [standing configuration](ROV_SYNTHESIS_ARCHITECTURE.md#independent-history-and-page-reading). Further specialists join when a volume needs them. Page images are inspected directly by a vision-capable model; OCR is not evidence. The execution host limits one context to about fifteen page images, so every participant reads in successive contexts. The principal reads each volume in disclosure order through contexts that each start from the principal's full working state and earlier page notes and that write durable page notes before closing. These contexts are one role: they are never counted as independent participation, and each transaction record lists the pages each context opened. Every participant is a Claude model with prior general knowledge of this work, its adaptations and the period, so no forecast in this run earns prospective credit for an outcome the model could have known. Each transaction record states what its participants opened and disclosed.
 
 Resume through the method and architecture pair, source controls, the relevant ledgers and live governance. Reasoning classes and execution ownership are in the architecture.
