@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Fugeki Yuzuru: reconstruction model"
 artifact_id: AFS_YUZURU_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -33,7 +33,7 @@ continuity: "Japanese novels; no other medium"
 source_boundary: "DAWN, AUT1, TWILIGHT; in SUM1 and SUM2 he is only spoken of"
 temporal_boundary: "From his father's departure for Enishi to June 1, Reimei 21"
 basis_commit: "297107e9ed3bba46a18f6d80e9f15373285b0ca2"
-model_version: "1.0"
+model_version: "1.1"
 inspection_lanes: "Japanese text of every visible occasion; two ledgers in a reduced copy"
 excluded_evidence: "Reserved occasions Y18, Y20 and TWILIGHT:s018:p0771"
 ```
@@ -101,7 +101,7 @@ Every rule is a hypothesis about conduct. None has the status `PROMOTED_POLICY`.
 - *Other explanation:* the rank of a keeper. *Would count against it:* he explains his hurt calmly at once. *Unlikely:* tears before her on an ordinary day.
 
 **R6. His own injury or fear might alarm her → he conceals it or its extent.** `CANDIDATE_POLICY`
-- *Stakes:* she would stay, or lose heart. *Occasions:* Y9, Y13; Y21 weakly. DAWN:s017:p0007–0025, p0083–0094; DAWN:s019:p0654, p0666–0671, p0698–0700; TWILIGHT:s018:p0769–0778. *Against:* in Y13 he admits to bruises and pain, which makes the lie credible (DAWN:s019:p0666–0668, p0682). Shame is not covered: before her he calls himself inadequate (TWILIGHT:s018:p0875–0878; learned from the test, p0436).
+- *Stakes:* she would stay, or lose heart. *Occasions:* Y9, Y13; Y21 weakly. DAWN:s017:p0007–0025, p0083–0094; DAWN:s019:p0654, p0666–0671, p0698–0700; TWILIGHT:s018:p0769–0770, p0772–0778. *Against:* in Y13 he admits to bruises and pain, which makes the lie credible (DAWN:s019:p0666–0668, p0682). Shame is not covered: before her he calls himself inadequate (TWILIGHT:s018:p0875–0878; learned from the test, p0436).
 - *Override:* she is safe, or others must act on the facts; then he tells them exactly (DAWN:s019:p0745–0780; DAWN:s021:p0030–0034). *Exception:* worry about her is said openly (TWILIGHT:s018:p0189).
 - *Other explanation for Y21:* absorption, not concealment. *Would count against it:* he asks her for comfort in danger. *Unlikely:* stating the full extent unasked.
 
