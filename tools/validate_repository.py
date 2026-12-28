@@ -50,6 +50,7 @@ from generate_reconstruction_index import (
     render_outputs as render_reconstruction_outputs,
 )
 from completed_run_publication import CompletionProof, PROOF_NAME
+from character_evaluation_hold import completion_transition_errors
 from audit_timing import AuditTimer, report_path, write_report
 from frozen_publication import frozen_publication_paths, publication_grants
 from pactrih_maintenance import validate_pactrih_domain
@@ -2373,6 +2374,8 @@ def validate_project_initiation_gate(
     baseline_paths: set[str],
     control: Mapping[str, Any] | None = None,
     authority: AuthorityGraph | None = None,
+    *,
+    check_evaluation_closeout: bool = False,
 ) -> list[str]:
     """Enforce the prospective project-initiation gate without rewriting legacy roots."""
 
@@ -2568,7 +2571,7 @@ def validate_project_initiation_gate(
             or git_native or closure is not None or reopened is not None
         )
         entrypoint = row.get("canonical_entrypoint")
-        if closure is None and _valid_nonempty_string(entrypoint) and history is not None:
+        if (closure is None or check_evaluation_closeout) and _valid_nonempty_string(entrypoint) and history is not None:
             # A moved/repointed entrypoint cannot erase a root's recorded run.
             # Match its prior registry identity or root, never just its new path.
             registry_path = label.split(":", 1)[0]
@@ -2585,40 +2588,47 @@ def validate_project_initiation_gate(
                 previous = history.get(previous_path) if _valid_nonempty_string(previous_path) else None
                 if admissions and (previous is None or not previous.qualifies_as_evidence):
                     errors.append(f"{entrypoint}: admission history prior canonical entrypoint is unavailable")
-            # A first publication may batch an actually completed local run.
-            # A self-contained proof survives squash integration and requires
-            # the exact completed reading set, never merely an active ancestor.
-            # It replaces only main with no recorded run or a consistently
-            # completed one: main's active run keeps the ordinary closing route
-            # without consulting a stale proof, and its blocked, interrupted or
-            # malformed state is never bypassed.
             current_entry = snapshot.get(entrypoint)
-            state, _ = _execution_state(current_entry.data, entrypoint) if current_entry else ({}, [])
-            run_state = state.get("run_state")
-            prior_state, prior_errors = (
-                _execution_state(previous.data, entrypoint) if previous else ({}, [])
-            )
-            prior_run = prior_state.get("run_state")
-            # Main's completion must itself pass the ordinary consistency rules
-            # (for example, both next operations NONE) before a proof replaces it.
-            prior_inconsistent = _validate_run_admission(
-                GitSnapshot(snapshot.root, "MAIN_RUN_STATE", {entrypoint: previous}),
-                entrypoint, None, admission=False, strict=True,
-            ) if previous else []
-            if (admissions and isinstance(run_state, str) and run_state in TERMINAL_RUN_STATES
-                    and not prior_errors and not prior_inconsistent
-                    and ("run_state" not in prior_state or (
-                        isinstance(prior_run, str) and prior_run in TERMINAL_RUN_STATES))):
-                proved_previous, proof_errors = _completed_publication_previous(
-                    snapshot, project_prefix, entrypoint, classification,
+            if check_evaluation_closeout and current_entry is not None and (
+                previous is None or current_entry.data != previous.data
+            ):
+                errors.extend(completion_transition_errors(
+                    previous.data if previous is not None else None, current_entry.data, entrypoint
+                ))
+            if closure is None:
+                # A first publication may batch an actually completed local run.
+                # A self-contained proof survives squash integration and requires
+                # the exact completed reading set, never merely an active ancestor.
+                # It replaces only main with no recorded run or a consistently
+                # completed one: main's active run keeps the ordinary closing route
+                # without consulting a stale proof, and its blocked, interrupted or
+                # malformed state is never bypassed.
+                state, _ = _execution_state(current_entry.data, entrypoint) if current_entry else ({}, [])
+                run_state = state.get("run_state")
+                prior_state, prior_errors = (
+                    _execution_state(previous.data, entrypoint) if previous else ({}, [])
                 )
-                errors.extend(proof_errors)
-                if proved_previous is not None:
-                    previous = proved_previous
-            errors.extend(_validate_run_admission(
-                snapshot, entrypoint, previous,
-                admission=bool(admissions), strict=strict,
-            ))
+                prior_run = prior_state.get("run_state")
+                # Main's completion must itself pass the ordinary consistency rules
+                # (for example, both next operations NONE) before a proof replaces it.
+                prior_inconsistent = _validate_run_admission(
+                    GitSnapshot(snapshot.root, "MAIN_RUN_STATE", {entrypoint: previous}),
+                    entrypoint, None, admission=False, strict=True,
+                ) if previous else []
+                if (admissions and isinstance(run_state, str) and run_state in TERMINAL_RUN_STATES
+                        and not prior_errors and not prior_inconsistent
+                        and ("run_state" not in prior_state or (
+                            isinstance(prior_run, str) and prior_run in TERMINAL_RUN_STATES))):
+                    proved_previous, proof_errors = _completed_publication_previous(
+                        snapshot, project_prefix, entrypoint, classification,
+                    )
+                    errors.extend(proof_errors)
+                    if proved_previous is not None:
+                        previous = proved_previous
+                errors.extend(_validate_run_admission(
+                    snapshot, entrypoint, previous,
+                    admission=bool(admissions), strict=strict,
+                ))
         # A closure covers every reading under its root, including readings of
         # nested registered roots, exactly as the OPEN gate scan does.
         if closure is not None:
@@ -4648,6 +4658,7 @@ def main() -> int:
                             ),
                             project_gate_control,
                             authority,
+                            check_evaluation_closeout=args.phase == "current",
                         )
                     )
                 except DomainError as exc:
