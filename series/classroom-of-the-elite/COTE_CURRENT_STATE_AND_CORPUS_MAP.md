@@ -25,6 +25,10 @@ project_initialization:
   synthesis_architecture_status: canonical
   required_ledgers_initialized: true
   sequential_analysis_lock: OPEN
+character_evaluation:
+  state: HOLD
+  reason: 'Independent evidence and character reconstruction audit through Y3V05, draft PR #1124'
+  release_when: 'The audit is reconciled and accepted or closed, and the character files it revises are integrated'
 character_monographs:
   architecture_status: ADOPTED
   eligibility_review_status: PERFORMED_THROUGH_Y3V05

@@ -202,6 +202,37 @@ do_not_use_as_current_authority: true
 
 For compatibility with imported legacy metadata, an incomplete or absent quartet is classified as `UNCLASSIFIED_LEGACY`: useful as provenance but ineligible for `INCLUDED` or reviewed reconstruction. Newly authored or deliberately revised authority metadata must supply all four fields. A complete but malformed, contradictory, dangling, or cyclic authority surface is invalid, not legacy. A missing target is `MISSING`, not unclassified. Free text, filenames, timestamps, and recency cannot override these outcomes, and a validator never silently substitutes a successor for the named evidence path.
 
+### Literary-evidence marker
+
+`do_not_use_as_literary_evidence: true` says what kind of file this is. It marks a file that applies, tests or manages analysis instead of making the literary observations: a reconstruction model, method, validation record, checkpoint, audit or entrypoint. It is separate from the authority quartet, so a `canonical` file can carry it.
+
+The marker says nothing about whether a project is finished, and it holds nothing back. A project that wants scoring to wait uses an [evaluation hold](#evaluation-holds). A discovery row may cite a marked file if its provenance note says what the file is.
+
+A monograph, close reading, relationship study or evidence ledger normally should not carry the marker, because it makes the observations that other files cite. Only its project can tell whether the marker is a mistake, so an agent that meets one records a lead for the project. It neither edits the marker nor ignores it.
+
+### Evaluation holds
+
+The reconstruction evaluator and the PACTRIH assessor bind each judgment to the exact bytes of its evidence. When a project is still writing that evidence, every new unit can cost a reassessment. An evaluation hold asks both agents to wait. Discovery is unaffected: it enrolls and extends characters as usual.
+
+A project declares a hold in its canonical entrypoint, in the front matter or one fenced YAML block:
+
+```yaml
+character_evaluation:
+  state: HOLD        # HOLD or OPEN
+  reason: Independent Japanese reread in progress
+  release_when: The reread is integrated and the character files are revised
+  subjects:          # optional; without it the tag covers every subject
+    - example:alice@original-light-novels
+```
+
+- **Default.** For a subject the tag does not cover, the work declared in the same entrypoint decides: a reading run (`sequential_execution.run_state`) or a multi-agent character pass (`macrp_run.pass_state`). Either one holds while it is active, blocked or interrupted. Completed or undeclared work does not hold. Ordinary runs and passes therefore need no tag, and their characters are released when the entrypoint records completion.
+- **When to set `HOLD`.** Use it for work that neither state shows and that will revise existing character files, such as an audit, or a revision after a completed run. The agents read only `main`. If the work lives on an unmerged branch, land the tag on `main` first.
+- **When to set `OPEN`.** Use it when a run is unfinished on paper but the evidence for these characters is settled, for example a run that is idle until the next volume, or characters already accepted in a pass that is still blocked on others. `release_when` is then unnecessary.
+- **Who sets it.** The project's analysis author or the owner. The scoring agents never change it.
+- **Errors.** A malformed tag holds the whole project, and both queues report it as `MALFORMED_TAG`.
+
+A hold stops new judgments. It withdraws nothing that is published or already in an open PR, and it does not stop the checks that keep published records truthful. The tag lives in the entrypoint and never in an evidence file, because changing an evidence file would itself make every assessment that cites it stale.
+
 ## Deterministic generation
 
 All v2 implementations use canonicalization profile `CHARACTER_INDEX_V2_C14N_1`:

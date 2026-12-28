@@ -10,6 +10,10 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 primary_corpus: 田中芳樹『銀河英雄伝説』本伝1–10・外伝1–5
+character_evaluation:
+  state: HOLD
+  reason: 'Independent Japanese reread of the main and gaiden volumes, draft PR #1130'
+  release_when: 'The reread is integrated or closed, and the character references it affects are settled'
 character_reconstruction_runs:
 - run_id: LOGH-MACRP-01
   protocol: governance/source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md
