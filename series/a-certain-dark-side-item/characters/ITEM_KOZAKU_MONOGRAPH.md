@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Kōzaku Mitori through V07"
 artifact_id: ITEM_KOZAKU_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -98,6 +98,8 @@ See also [the ambush](../readings/ITEM_V01.md#a-job-against-a-client), [Kinuhata
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** Her voice drops as she condemns the ranking (V01/05.463–466). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. The reader could separate the use of a hostage from the particular value a hostage might have as a commander and give reasons to doubt that Kōzaku would understand an act of protection. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* During another escort before July 14, a much stronger attacker leaves an opening to protect a wounded subordinate. What might Kōzaku infer and do with that opportunity? What might change if her own escape were cut off?
@@ -107,7 +109,7 @@ See also [the ambush](../readings/ITEM_V01.md#a-job-against-a-client), [Kinuhata
 | 1 · Motive | She says she wants the plans before destroying the building. Contempt for the ranking of human rights does little to protect others on the road (V01/05.378–395, V01/05.411–430, V01/05.463–466). |
 | 2 · Choice and exception | Practiced at saving herself when nobody will come for her, she leaves a useful charge behind. Taking him with her may have been impossible (V01/05.551–576, V01/05.589–598). |
 | 3 · Reasoning | She can attack the ground under an armored foe. She counts out two opponents too soon. One explains the failure of her metal. The other gets up out of stage blood (V01/05.467–491, V01/05.519–576). |
-| 4 · Speech | She jokes about her work, goes quiet to condemn a ranking and turns a guess about command into a form of address. Frenda gets no chance to hear the compliment (V01/05.376–381, V01/05.463–466, V01/05.478–492, V01/05.514–520). |
+| 4 · Speech | She jokes about her work, drops her voice to condemn a ranking and turns a guess about command into a form of address. Frenda gets no chance to hear the compliment (V01/05.376–381, V01/05.463–466, V01/05.478–492, V01/05.514–520). |
 | 5 · Relationships | The executive calls for her. He makes his plea concerning his family after her departure. Mugino can appreciate the object of her attack and withhold a warning for another girl’s sake (V01/05.361–380, V01/06.6–19, V01/08.369–398). |
 | 6 · Ordinary life | She takes pleasure in the fit of material to task. Vanity fits the riposte over weight, as does competitive banter. A comparison to a game yields no certain hobby (V01/05.376–380, V01/05.463–466, V01/05.499–503). |
 | 7 · Change | She changes tactics on July 1. July 14 and July 28 supply reports. Neither gives access to her later judgment or fate (V01/05.8, V01/05.506–576, V01/08.14, V01/08.751–759, V01/11.6, V01/11.76–95). |

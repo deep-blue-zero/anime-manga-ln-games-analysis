@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Inoue Fox through V07"
 artifact_id: ITEM_FOX_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -60,7 +60,7 @@ Mugino has particular grounds to recognize the logic of retaliation. She herself
 
 Fox’s power, 「光剣試合」 (light sword match), carries the reading イルミネートフエンサー (Illuminate Fencer). When Mugino pursues her, Fox has to bring down cover to deflect the approaching beams a little. Jackal’s shield is a much better explanation for the deflection at the entrance. Forced together, the four can do something else. Fox murmurs a series of confirmations and then roars the order. Her light, Rikaon’s added energy, Coyote’s aim and Jackal’s protection against heat and shock produce a laser that punches through the refrigerated warehouse and destroys two or three government offices. Its wake alone fells Mugino. Fox bares bloody teeth in delight at what they can do together. She concedes that none is a Level 5. Mugino’s taunting guesses about the lower ranks settle none of their individual ratings (V03/08.267–276, V03/08.481–489, V03/08.490–506, V03/08.510–524).
 
-The cost is time. The fourth member of ITEM, Takitsubo Rikō, notices the missing follow-up shot. Rikaon needs to recover concentration and asks for support. When Takitsubo drops a container between the officers and Mugino, Fox cuts away the cover in less than ten seconds. Against Frenda’s grenade she merely whispers Rikaon’s name. Rikaon throws a battery to meet it and Frenda goes down. Fox can dispense with an order in full when she knows whom she is addressing and what the other person can see. Rikaon has already called to Fox to get back. She saw the danger of Takitsubo’s move before the specialist in aiming did. The dependence works both ways. As with Mugino and Frenda in the bank, the brevity owes something to the initiative of the girl who answers (V03/08.531–564, V03/08.568–588, V06/02.69–73).
+The cost is time. Takitsubo Rikō of ITEM notices the missing follow-up shot. Rikaon needs to recover concentration and asks for support. When Takitsubo drops a container between the officers and Mugino, Fox cuts away the cover in less than ten seconds. Against Frenda’s grenade she merely whispers Rikaon’s name. Rikaon throws a battery to meet it and Frenda goes down. Fox can dispense with an order in full when she knows whom she is addressing and what the other person can see. Rikaon has already called to Fox to get back. She saw the danger of Takitsubo’s move before the specialist in aiming did. The dependence works both ways. As with Mugino and Frenda in the bank, the brevity owes something to the initiative of the girl who answers (V03/08.531–564, V03/08.568–588, V06/02.69–73).
 
 ## The debt Fox could have owed
 
@@ -87,6 +87,8 @@ Within this one deployment the strongest expectation is that Fox will turn an in
 The [volume three reading](../readings/ITEM_V03.md) follows the original disclosure. The [return to Fox’s words](../ITEM_MISSION_AND_PAGE_LEDGER.md#fox-and-the-second-shot) examines the uncertainty about hearing them.
 
 ## Evidence and review
+
+**2026-12-28 · 1.1.** The account avoids a suggestion of rank or date of entry for Takitsubo (V03/08.646, V03/08.688). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
 
 **Standalone · 2026-12-28 · V07.** Pass. The reader distinguished an obligation Fox can imagine from one she has the authority to discharge. The exact count at the interruption called for the earlier passage, supplied below. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 

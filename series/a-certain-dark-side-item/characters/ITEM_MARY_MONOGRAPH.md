@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Tachiuo Mary through V07"
 artifact_id: ITEM_MARY_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -28,7 +28,7 @@ Tachiuo Mary can tell when she is playing a game for somebody else. She has spen
 
 ## A receipt at the counter
 
-The clearest occasion to watch Mary deal with a stranger is the loss of a boxed meal. She says she has paid and handed it over on the clerk’s recommendation that it be warmed up. Now the clerk says there is nothing in the microwave. Mary keeps trying. First she asks what happened to her purchase. Then she reminds the clerk that she handed it over. Finally she asks for her money back. 「これがレシートで」 (and here’s the receipt…) leaves the sentence open for the clerk to do something with the evidence. Even at the point of contradicting the clerk, Mary keeps the polite ending in 「預けましたし」 (I did leave it with you, and…). The clerk would find the transaction inconvenient (V02/07.6–15).
+The clearest occasion to watch Mary deal with a stranger is the loss of a boxed meal. She says she paid and handed it over after a recommendation to have it warmed up. The clerk now facing her says there is nothing in the microwave. The account leaves open whether this clerk took the meal or suggested heating it. Mary keeps trying. First she asks what happened to her purchase. Then she insists that she handed it over. Finally she asks for her money back. 「これがレシートで」 (and here’s the receipt…) leaves the sentence open for the clerk to do something with the evidence. Even at the point of contradicting the clerk, Mary keeps the polite ending in 「預けましたし」 (I did hand it over, though…). The clerk would find the transaction inconvenient (V02/07.6–15).
 
 The queue changes the terms. People who have nothing to contribute to the dispute can cough or click their tongues. Mary begins to feel as though she has done something wrong. Later, with Caroline, she admits she was even beginning to agree. With what exactly, she leaves unsaid. The painful detail is how little the witnesses need to agree on. The customers may simply be in a hurry before a storm. Their impatience gives the clerk confidence and Mary a reason to doubt herself. Mary can persist through a flat contradiction more readily than through a roomful of bystanders whose verdict she has to imagine (V02/07.15–21, V02/07.62–70).
 
@@ -105,6 +105,8 @@ The strongest expectation is practical initiative where Caroline’s welfare is 
 See also [the shop workers](../ITEM_MISSION_AND_PAGE_LEDGER.md#the-two-workers-in-the-car), [the dinner in the hotel](../synthesis/ITEM_ORDINARY.md#the-other-household), [the shot that went straight](../synthesis/ITEM_CAPABILITY.md#a-light-that-goes-straight) and [the early decision on Mary](../ITEM_MISSION_AND_PAGE_LEDGER.md#q02--person-decisions-at-v02).
 
 ## Evidence and review
+
+**2026-12-28 · 1.1.** The clerk who refuses the refund need not have taken the meal. The gloss leaves the recipient open (V02/07.8–15). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
 
 **Standalone · 2026-12-28 · V07.** Pass. The reader recovered both Mary’s confidence in her account of the purchase and her unease in front of the queue. The question of speaking up for a companion proved appreciably harder than that of insisting on her own money. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
