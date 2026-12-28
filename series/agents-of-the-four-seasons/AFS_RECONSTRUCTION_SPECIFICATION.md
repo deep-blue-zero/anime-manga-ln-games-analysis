@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Reconstruction specification"
 artifact_id: AFS_RECONSTRUCTION_SPECIFICATION
 artifact_type: character_reconstruction_specification
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -31,7 +31,7 @@ This document adapts the [generic reconstruction method](../../governance/analyt
 | Monograph | `characters/AFS_<SUBJECT>_MONOGRAPH.md` | The portrait of the person, readable by itself |
 | Validation record | `audits/AFS_RECONSTRUCTION_VALIDATION.md` | Tests, failures and the result of the rule audit |
 
-A model is built only for a person with a monograph. It is built when the evidence allows at least four rules that rest on two or more independent occasions each, and when at least one ordinary situation and one situation of pressure are attested. A bounded model (`MODEL_BOUNDED` in the register) may be built where the four rules hold but one kind of situation or one side of life is missing. It names what is missing in its first paragraph, says nothing about it, and promotes none of its rules. For other persons the [qualification register](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md) records why no model exists.
+A model is built only for a person with a monograph. It is built when the evidence allows at least four rules that rest on two or more distinct occasions each, and when at least one ordinary situation and one situation of pressure are attested. A bounded model (`MODEL_BOUNDED` in the register) may be built where the four rules hold but one kind of situation or one side of life is missing. It names what is missing in its first paragraph, says nothing about it, and promotes none of its rules. For other persons the [qualification register](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md) records why no model exists.
 
 ## State binding
 
@@ -70,10 +70,21 @@ There is no performed voice. The narration enters several heads in one scene and
 Three kinds of test are used and are never added together.
 
 - **Prospective.** Before the seventh and the eighth book the principal froze conditional judgments about named persons (AFS-AUT2-M01 through M15 and AFS-TWILIGHT-M01 through M13). Their outcomes stand in the checkpoints of [the seventh](checkpoints/AFS_AUT2_CHECKPOINT.md) and [the eighth book](checkpoints/AFS_TWILIGHT_CHECKPOINT.md). They tested judgments of the running analysis and not the finished models, and are cited with that limit.
-- **Held out, retrospective.** The author of a model names, before writing the rules, one or two diagnostic scenes and does not use them as evidence for any rule. The register proposes such scenes and marks the locators of its own rules that fall inside them; these locators are not used. Where a scene cannot reach a rule, the author says so beforehand and the outcome for that rule is `NO_DIAGNOSTIC_OPPORTUNITY`. A validator who did not write the model derives what the model predicts for the opening situation of each scene, and compares it with the text. The author had read the ledgers and perhaps the scene; the validator has access to the text. The test is therefore labeled retrospective and weighs less than a prospective one.
+- **Held out, retrospective.** One or two whole scenes for each person, from entry to exit, are taken out of the evidence before a model exists. The procedure is described in the next section. The test is retrospective, because the books were already read when the scenes were chosen, and weighs less than a prospective one.
 - **Adversarial.** For each model the validator uses one changed condition, one plausible response that a rule excludes, one question on which the model must abstain, and one wording that would sound wrong.
 
-Outcomes are `SUPPORTED`, `PARTLY_SUPPORTED`, `CONTRADICTED`, `NO_DIAGNOSTIC_OPPORTUNITY`, `CONFOUNDED` or `UNRESOLVED`. Counts are given with denominators and never as percentages. A rule becomes `PROMOTED_POLICY` only if it recurs and has survived a test that could have refuted it; a retrospective test alone promotes a rule to that status only where the held-out scene lies in another book than the evidence. After validation each rule is marked `PASS`, `PASS_WITH_BOUND`, `NEEDS_TARGETED_SOURCE_REVIEW` or `INSUFFICIENT_EVIDENCE`.
+Outcomes are `SUPPORTED`, `PARTLY_SUPPORTED`, `CONTRADICTED`, `NO_DIAGNOSTIC_OPPORTUNITY`, `CONFOUNDED` or `UNRESOLVED`. Counts are given with denominators and never as percentages. A rule becomes `PROMOTED_POLICY` only if it recurs and has survived a test that could have refuted it; a retrospective test alone promotes a rule to that status only where the held-out scene lies in another book than the evidence. The two volumes of one continuous story do not count as different books for this purpose, and an outcome that any attentive reader would have expected without the model promotes nothing. After validation each rule is marked `PASS`, `PASS_WITH_BOUND`, `NEEDS_TARGETED_SOURCE_REVIEW` or `INSUFFICIENT_EVIDENCE`.
+
+## Procedure of the held-out test
+
+1. **Designer.** Somebody who will not write the model maps the evidence onto occasions, reserves the scenes, writes for each rule proposed in the register which occasions remain and which reserved scene could contradict it (`NO_DIAGNOSTIC_OPPORTUNITY` where none can), and fixes the outcomes and the standard of judgment. All this is recorded before the model is written and is not changed afterwards.
+2. **Occasions.** Two moments of one uninterrupted scene are one occasion, however far apart their locators are. A chapter break is no interruption, and a moment told twice is one occasion. A rule whose occasions all lie in one day or one plan is bound to that day or plan.
+3. **Author.** The author of the model works from a copy of the Japanese text and of the two ledgers in which the reserved scenes, the ledger lines that report them and later passages that give their outcome away are removed. The register, the monographs, the readings and the studies are closed, because they retell the scenes. The commands of the author are searched for closed files.
+4. **Comparison.** The designer derives from the finished model what it predicts for the opening of each scene and compares it with the text. For selected persons, where a scene in a book of another story reaches at least two central rules, separate readers who have seen neither text nor receipt answer questions with fixed alternatives, one group from the model and one from a page that gives the facts of the same evidence without rules. Their answers are locked one at a time. The difference between the two groups measures what the rules add to the facts.
+5. **Audit.** Every rule is compared with its passages in the complete text and with passages that the author has not cited. Triggers and acts are judged separately.
+6. **After the test.** A rule that fails is bounded, marked or withdrawn, and the failure stays in the record. What a reserved scene shows may be added only as "learned from the test".
+
+A model may be published without a demonstrated gain in prediction. It then says so in its first paragraph and is offered as an ordered record of attested conduct with its limits. A model that keeps fewer than four rules with two occasions after the audit is not published. A rule that almost anybody in the same place would follow does not count toward the four. An occasion that is only reported counts and is named as a report.
 
 ## Distance
 
@@ -92,3 +103,5 @@ A prediction states how far it goes from the text: D0 for a situation that is sh
 ## Revision history
 
 - 1.0, 2026-12-28: first version, made at the third architecture and ledger review after the last book of the run.
+- 1.1, 2026-12-28: the held-out test is described step by step, after a pilot with two models in which the author was kept from the reserved scenes and separate readers answered questions with and without the model. Neither model predicted better than its control. The rule for promotion is narrowed, and publication without a demonstrated gain is regulated.
+- 1.2, 2026-12-28: after the audits, what counts toward the four rules is stated: no rule that almost anybody would follow, and a reported occasion only if it is named as one. One finished model was not published for the first reason.
