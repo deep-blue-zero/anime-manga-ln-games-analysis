@@ -790,6 +790,15 @@ class MethodChangeTests(PactrihCase):
         changed = queue("active", self.screening(), self.assessment(), reading=TEXT.replace("She keeps", "She breaks"))
         self.assertEqual(self.reasons(changed), [(1, "EXISTING_ASSESSMENT_EVIDENCE_CHANGED")])
         self.assertEqual(changed["items"][0]["evaluation_hold"][0]["source"], "RUN_STATE")
+        # ITEM-like case: reading complete, but downstream synthesis and audit are pending.
+        # The only change across these states is the canonical entrypoint, not evidence or discovery.
+        for pending in ("PENDING_ANALYSIS", "PENDING_AUDIT", "PENDING_CORRECTIONS"):
+            state = f"completed\n  evaluation_readiness: {pending}"
+            pending_queue = queue(state)
+            self.assertEqual((pending_queue["items"], pending_queue["suppressed"]), ([], {"EVALUATION_HOLD": 1}))
+            self.assertEqual(pending_queue["evaluation_holds"][0]["source"], "EVIDENCE_READINESS")
+        self.assertEqual(self.reasons(queue("completed\n  evaluation_readiness: ACCEPTED")),
+                         [(5, "BACKFILL_NEVER_SCREENED")])
 
     def test_outcomes_are_counted_by_method_and_axis(self):
         records = [("a", 1, deferred(self.screening()))]
