@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Liam, Agent of Autumn of Kashū"
 artifact_id: AFS_LIAM_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -121,7 +121,7 @@ His own estimate of the price is sober. He will know only the house and the desc
 The following statements hold for the boy shown in April and at the reunion. Each combines conduct seen in more than one scene with an inference about a comparable situation.
 
 - If a person he is attached to is about to leave and gives an evasive reason, he will probably answer first with something rude or dismissive and then obey. If the leaving is final or he is told so openly, the rudeness will drop away and he will plead. A plain explanation is likely to turn his attention to practical questions about other people's safety. *Support: strong for Jude, weak for anybody else.*
-- If a stranger does something friendly for him, by taking his hand, offering a seat or showing him an animal, he will probably be shy for a few minutes and then talk freely, unless church staff are watching. Friendly words without an action may leave him looking at the ground. *Support: good, from one afternoon and one gift.*
+- If a stranger does something friendly for him, by taking his hand, offering a seat or showing him an animal, he will probably be shy for a few minutes and then talk freely. Church staff looking on make him stiff and quiet at first, and he talks all the same (AUT1:s036:p0355, p0415–0425). Friendly words without an action may leave him looking at the ground. *Support: good, from one afternoon and one gift.*
 - If words he has spoken have hurt somebody, he will want to apologize in a way the other can understand and will not take refuge in having been told to do it. *Support: good, though the occasions are connected.*
 - If somebody he likes is in bodily danger, he is likely to act immediately and at his own cost. *Support: two moments within one journey.*
 - If he discovers that something has been hidden from him, he will probably say nothing, find an explanation that makes him unimportant, and carry it with him. After the reunion he may ask sooner. *Support: strong before the catastrophe, a single scene after it.*

@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Kodachi Taiga, heir of the guardians of H
 artifact_id: AFS_TAIGA_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -108,7 +108,7 @@ What may be expected of Taiga is inferred here from few and extreme scenes. It i
 
 - *Ichizu is unhappy in his presence.* He will do something about it immediately, sometimes scolding as he does so. He will ask what she wants more readily than whether it is good for her. Exception: when what she wants is to be left to die, he at first refuses with all his strength (TWILIGHT:s022:p0175–0181; TWILIGHT:s029:p0067–0068; TWILIGHT:s029:p0143–0148).
 - *She threatens to leave him or to think badly of him.* His judgment gives way. He has described this himself, and it happened again on the cliff (TWILIGHT:s029:p0088–0091; TWILIGHT:s029:p0199–0223). Whether a third person at his side could have prevented it is unknown, for there was none.
-- *An adult insults her.* He shouts, and he is prepared to strike; his strength makes this dangerous (TWILIGHT:s022:p0539; TWILIGHT:s024:p0452–0461).
+- *An adult insults her.* He shouts at him (TWILIGHT:s024:p0452–0461). He had beaten the same man earlier, by report because he did not obey (TWILIGHT:s022:p0539).
 - *An adult speaks to him frankly and without contempt.* He resists for a few sentences and then becomes reasonable (TWILIGHT:s022:p0346–0369; TWILIGHT:s027:p0354–0367). He does not act on it as long as Ichizu objects.
 - *There is time to plan.* He is patient, makes use of connections and money, and is not scrupulous about those who are far away (TWILIGHT:s033:p0120–0128).
 
