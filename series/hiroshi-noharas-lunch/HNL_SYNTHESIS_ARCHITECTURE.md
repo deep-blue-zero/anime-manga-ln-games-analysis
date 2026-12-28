@@ -4,10 +4,10 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: HNL-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "INITIAL one-lane episodic food-manga longitudinal architecture and derived-use contract"
-source_boundary: "Japanese volumes 01-15 metadata verified; no narrative admission or inspection"
+source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01; admission state is owned by the entrypoint"
 canonical_home: series/hiroshi-noharas-lunch/HNL_SYNTHESIS_ARCHITECTURE.md
 supersedes: []
 superseded_by: []
@@ -23,9 +23,9 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 HNL-G1 is the single project at `series/hiroshi-noharas-lunch/`, routed by [the current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md). It pairs [the analytical method](HNL_ANALYTICAL_METHOD.md) with this architecture; no earlier architecture exists or is superseded.
 
-The source is the Japanese collected edition of 野原ひろし 昼メシの流儀 volumes 1–15. None has been inspected. The intended corpus explains character and choice, ordinary working life, directed relationships, any stated code of eating out against actual conduct, Japanese expression and monologue, depicted food and venues, and episodic page form, without importing the parent work クレヨンしんちゃん, its adaptations, any adaptation of this work, or outside information about real restaurants and foods.
+The source is the Japanese collected edition of 野原ひろし 昼メシの流儀 volumes 1–15; the entrypoint states which are admitted. The intended corpus explains character and choice, ordinary working life, directed relationships, any stated code of eating out against actual conduct, Japanese expression and monologue, depicted food and venues, and episodic page form, without importing the parent work クレヨンしんちゃん, its adaptations, any adaptation of this work, or outside information about real restaurants and foods.
 
-Canonical authority is INITIAL procedure only. No literary finding, character model, owner run or independent review approval is claimed.
+Canonical authority is INITIAL procedure only. Run authorization and review state are recorded at the entrypoint; this document makes no literary finding.
 
 ## 2. Evidence topology and artifact homes
 
@@ -35,7 +35,7 @@ The parent work is a boundary, not a second lane. This repository holds no ク�
 
 Day-one homes: method, architecture, source inventory, [person/relationship ledger](HNL_PERSON_RELATIONSHIP_LEDGER.md), [meal, venue and page-form ledger](HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER.md), [claim ledger](HNL_CLAIM_REVISION_LEDGER.md), entrypoint, [producer review](HNL_BOOTSTRAP_REVIEW.md) and routing descriptor. The person ledger holds typed identity, state, knowledge, directed-edge, expression and qualification schemas. The meal/venue/page-form ledger exists because, on the title's premise, every chapter is expected to carry a choice, a venue, a dish, taste assertions and food-centred page devices that need their own retrieval; it also holds stated principles so they can be tested against conduct across chapters. Neither replaces full prose.
 
-Future `readings/` holds each volume's full argument. `checkpoints/` freezes actual tranches; `studies/` holds earned character, relationship, code-of-conduct and formal arguments; `reconstruction/` holds evidence maps, models and tests; `audits/` holds real reviews. Create each folder with its first artifact.
+Future `readings/` holds each volume's full argument. `checkpoints/` holds each volume's transaction record and the V05, V10 and V15 semantic checkpoints; `studies/` holds earned character, relationship, code-of-conduct and formal arguments; `reconstruction/` holds evidence maps, models and tests; `audits/` holds real reviews. Create each folder with its first artifact.
 
 ## 3. Sixteen-duty contract
 
@@ -87,7 +87,9 @@ The independent specialist receives the same witness and full page context and w
 
 A separate critical reviewer reopens the marked sequence and a diagnostic comparison. The reviewer tests whether comic exaggeration is being read as literal state or as proof of the food's quality, whether a taste or value claim exceeds what the page shows, whether memory of the parent work or an adaptation has entered the reading, whether outside knowledge of a real restaurant, product or dish has entered it, and whether Japanese wording, the monologue's reliability or another character's conduct limits the inference. Beyond that sequence, the reviewer challenges representative material claims across the reading: attribution, locators, horizons, character states, missing counterexamples and substance lost during integration. Where practicable the reviewer inspects the evidence before seeing either account. Record prior exposure, freeze predictions before revealing outcomes and identify findings that lose independent or prospective credit after exposure.
 
-The volume's ledger-update manifest is the transaction record. It lists participants, assignments, the actual separation of their contexts, access and horizon, pages each participant inspected, located observations, alternatives, review challenges and each participant's open obligations. The principal records whether each material finding is adopted, qualified, rejected or left open and reconciles the shared records once.
+The volume's checkpoint, `checkpoints/HNL_VNN_CHECKPOINT.md`, is the transaction record and contains the exact ledger-update manifest; the pre-exposure freeze is `checkpoints/HNL_VNN_ENTERING_STATE.md`. The checkpoint lists participants, assignments, the actual separation of their contexts, access and horizon, pages each participant inspected, located observations, alternatives, review challenges and each participant's open obligations. The principal records whether each material finding is adopted, qualified, rejected or left open and reconciles the shared records once.
+
+**Successive sessions within one role.** Page images accumulate in an execution context and cannot be released, so each context opens at most about fifteen pages. The principal therefore reads a volume over successive sessions, in disclosure order, each covering a contiguous range that together include every image occurrence. Each session writes its page record and its close reading of the chapters it inspected to durable notes, and the next session receives those notes. A final principal session reopens decisive pages, reconciles the independent findings and completes the reading. Specialist and reviewer work may likewise span sessions, but no session serves two roles, and no specialist or first-stage reviewer session receives principal notes. The checkpoint records the page range of every session. This bounds images per context; it does not reduce required inspection.
 
 A reduced configuration is not pre-approved for any unit type, including chapters that appear routine. Interpretive roles start at `SUBSTANTIVE_ANALYSIS` and escalate individually for difficult or propagation-sensitive judgments. If the required access or independence is unavailable, record a capability blocker at the entrypoint and hold acceptance and frontier advance. [Source-reading policy](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading)
 
@@ -153,6 +155,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-11 | INITIAL one-lane episodic food-manga architecture; parent work, adaptations and outside restaurant data excluded; no narrative claims |
+| 1.1 | 2026-12-28 | Receiver foundation review accepted the design; owner run opened; admission state routed to the entrypoint; unit transaction records homed in `checkpoints/`; successive sessions within one role defined |
 
 ## 9. Execution and retrieval
 

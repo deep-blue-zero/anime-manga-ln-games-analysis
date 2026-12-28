@@ -4,10 +4,10 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: HNL-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "INITIAL episodic food-manga method for one source lane; no narrative findings"
-source_boundary: "Japanese volumes 01-15 metadata verified; no narrative admission or inspection"
+source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01; admission state is owned by the entrypoint"
 canonical_home: series/hiroshi-noharas-lunch/HNL_ANALYTICAL_METHOD.md
 supersedes: []
 superseded_by: []
@@ -19,11 +19,11 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## Read the supplied edition
 
-The source is the Japanese collected edition of 野原ひろし 昼メシの流儀 volumes 1–15, creator metadata 塚原洋一 and 臼井儀人. [The source inventory](HNL_SOURCE_INVENTORY.md) separates what is listed from what has been inspected; nothing has been inspected.
+The source is the Japanese collected edition of 野原ひろし 昼メシの流儀 volumes 1–15, creator metadata 塚原洋一 and 臼井儀人. [The source inventory](HNL_SOURCE_INVENTORY.md) separates what is listed from what has been inspected.
 
 This method analyzes the supplied collected volumes only. The work is bibliographically a spin-off of クレヨンしんちゃん. It does not import the parent manga, its television anime, its films, other spin-offs, any adaptation of this work, voice acting, or anything an analyst remembers from those sources about the title character or that character's family, workplace, finances or habits. Each such fact must be established again from the supplied pages, at the horizon where the pages establish it. Where an analyst knows the parent work or an adaptation, they disclose that exposure before each unit and test the reading against it as a contamination risk, not as evidence.
 
-The [architecture](HNL_SYNTHESIS_ARCHITECTURE.md) defines where findings accumulate. This method adapts the [generic manga method](../../governance/analytical-methods/GENERIC_MANGA_ANALYTICAL_METHOD.md). All narrative sources are unadmitted and the lock is CLOSED. A future reading needs owner-defined units, bound witnesses, verified STILL_IMAGE and Japanese TEXT access and consistent OPEN state.
+The [architecture](HNL_SYNTHESIS_ARCHITECTURE.md) defines where findings accumulate. This method adapts the [generic manga method](../../governance/analytical-methods/GENERIC_MANGA_ANALYTICAL_METHOD.md). The [entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) owns lock and admission state. A reading needs owner-defined units, bound witnesses, verified STILL_IMAGE and Japanese TEXT access and consistent OPEN state.
 
 ## Prospective units and source mapping
 
@@ -81,9 +81,9 @@ Each major thesis records support, inferential warrant, strongest counterreading
 
 Apply the [standing source-reading configuration](HNL_SYNTHESIS_ARCHITECTURE.md#independent-meal-and-page-reading) at the authorized frontier. Its transaction records the independent findings and the principal's adjudication alongside coverage, claim revisions and remaining gaps.
 
-A future `readings/HNL_VNN_DEEP_READING.md` carries `artifact_type: deep_reading` only under an authorized run. It contains witness/admission/coverage, exposure and entering state, the current-unit story synopsis, governing and rival theses, connected causal prose for consequential sequences, named character and directed relationship changes, ordinary and working life, stated principles against conduct, depicted food and venues, Japanese expression and monologue, page form, counterreadings, claim and forecast changes, an exact ledger-update manifest and exit uncertainty.
+A future `readings/HNL_VNN_DEEP_READING.md` carries `artifact_type: deep_reading` only under an authorized run. It contains witness/admission/coverage, exposure and entering state, the current-unit story synopsis, governing and rival theses, connected causal prose for consequential sequences, named character and directed relationship changes, ordinary and working life, stated principles against conduct, depicted food and venues, Japanese expression and monologue, page form, counterreadings, claim and forecast changes and exit uncertainty. Its checkpoint carries participation, page coverage, the adjudication of independent findings and the exact ledger-update manifest.
 
-Update source, person/relationship, meal/venue/page-form and claim records and the current state together with acceptance. A justified "no material change" stays in the reading manifest rather than filler rows.
+Update source, person/relationship, meal/venue/page-form and claim records and the current state together with acceptance. A justified "no material change" stays in the checkpoint manifest rather than filler rows.
 
 Apply the handoff contract's §15.6 bounded name-and-reference check across the opening, substantive middle, exit synthesis and each major relationship. Repair genericization, ambiguity and wrong attribution with evidence. Passing repository checks is not semantic acceptance.
 

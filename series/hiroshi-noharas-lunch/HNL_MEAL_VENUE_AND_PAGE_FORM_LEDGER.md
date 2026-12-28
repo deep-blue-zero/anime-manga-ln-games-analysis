@@ -7,7 +7,7 @@ generation: HNL-G1
 version: "1.0"
 status: canonical
 authority_scope: "Meal-episode, depicted-food, taste-assertion, venue, stated-principle, price/time, page-form, lettering and pattern schemas; zero observations"
-source_boundary: "Japanese volumes 01-15 metadata verified; no narrative admission or inspection"
+source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01; admission state is owned by the entrypoint"
 canonical_home: series/hiroshi-noharas-lunch/HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []

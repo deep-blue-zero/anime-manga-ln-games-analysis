@@ -4,10 +4,10 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: HNL-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
-source_boundary: "Japanese volumes 01-15 metadata verified; no narrative admission or inspection"
+source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01 identity-bound; per-volume admission below"
 canonical_home: series/hiroshi-noharas-lunch/HNL_SOURCE_INVENTORY.md
 supersedes: []
 superseded_by: []
@@ -40,6 +40,8 @@ Creator metadata names 塚原洋一 and 臼井儀人 in every package, but the o
 | V14 | 野原ひろし 昼メシの流儀 ： 14 | 168 |
 | V15 | 野原ひろし 昼メシの流儀 ： 15 | 168 |
 
+On 2026-12-28 a supplied local copy of all fifteen packages was opened for binding. Every digest and byte size equals the import manifest's record, every archive passes its integrity test, every spine document resolves to exactly one distinct page image, page progression is right to left, and each package names 双葉社 as publisher. The first image is declared as a centred single page and the rest alternate right and left, which fixes the facing pairs (i0002–i0003, i0004–i0005 and so on). Page rasters measure 844×1200 pixels in V01–V06 (one V01 page is 843 wide) and 1125×1600 in V07–V15.
+
 The package metadata carries no publication dates. The image counts suggest fixed-layout comic volumes, but page completeness, apparatus, colour pages, chapter structure and reading order are unverified. The step from 162 to 168 images at volume 07 is unexplained: it may reflect pagination, apparatus, colour or a different edition design, and is checked before volume 07 is read. No embedded title carries a digital-bonus or special-edition label.
 
 The work is understood bibliographically to be a spin-off of クレヨンしんちゃん, built around lunches eaten out by its title character during the working day. That understanding comes from general bibliographic knowledge and from the title's own words, not from the supplied pages; the episodic one-meal-per-chapter format and the weight of inner monologue are expectations for the first inspection to confirm or revise.
@@ -48,21 +50,21 @@ The work is understood bibliographically to be a spin-off of クレヨンしん�
 
 | Source alias | Lane | Unit | Witness class | Present | Admitted / inspected |
 |---|---|---|---|---|---|
-| HNL-JP-V01-W01 | Main | V01 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
-| HNL-JP-V02-W01 | Main | V02 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
-| HNL-JP-V03-W01 | Main | V03 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
-| HNL-JP-V04-W01 | Main | V04 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
-| HNL-JP-V05-W01 | Main | V05 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
-| HNL-JP-V06-W01 | Main | V06 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
-| HNL-JP-V07-W01 | Main | V07 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
-| HNL-JP-V08-W01 | Main | V08 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
-| HNL-JP-V09-W01 | Main | V09 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
-| HNL-JP-V10-W01 | Main | V10 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
-| HNL-JP-V11-W01 | Main | V11 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
-| HNL-JP-V12-W01 | Main | V12 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
-| HNL-JP-V13-W01 | Main | V13 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
-| HNL-JP-V14-W01 | Main | V14 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
-| HNL-JP-V15-W01 | Main | V15 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
+| HNL-JP-V01-W01 | Main | V01 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V02-W01 | Main | V02 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V03-W01 | Main | V03 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V04-W01 | Main | V04 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V05-W01 | Main | V05 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V06-W01 | Main | V06 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V07-W01 | Main | V07 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V08-W01 | Main | V08 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V09-W01 | Main | V09 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V10-W01 | Main | V10 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V11-W01 | Main | V11 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V12-W01 | Main | V12 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V13-W01 | Main | V13 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V14-W01 | Main | V14 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V15-W01 | Main | V15 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
 
 Volume 15 is the latest supplied volume, not a claim that the series is complete. Whether later volumes exist or are forthcoming was not checked.
 
@@ -79,15 +81,15 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 | ID | Present state | Acceptance duty / consequence |
 |---|---|---|
 | HNL-SRC-01 | Fifteen packages listed, content unreviewed | No narrative or completeness claim |
-| HNL-SRC-02 | Immutable witness binding, image order and chapter maps pending | Bind each alias, actual spine order and chapter crosswalk |
+| HNL-SRC-02 | Digest binding, spine order and right-to-left direction verified for all fifteen packages; chapter maps confirmed at each reading | Confirm each volume's printed chapter boundaries against its pages |
 | HNL-SRC-03 | Episodic one-meal-per-chapter format and the lunch premise are unverified expectations | First-volume architecture review confirms, narrows or retires the meal, venue and stated-principle homes |
-| HNL-SRC-04 | Image count changes from 162 (V01–06) to 168 (V07–15) without explanation | Classify the cause before volume 07 is read; no interpretation in advance |
-| HNL-SRC-05 | Creator roles and publisher value not recorded in metadata | Verify credits and imprint from inspected apparatus before citing either as a role or imprint fact |
+| HNL-SRC-04 | Image count changes from 162 (V01–06) to 168 (V07–15), and page raster size changes at the same volume; cause unresolved | Classify the cause before volume 07 is read; no interpretation in advance |
+| HNL-SRC-05 | Verified from V01 cover and title page: キャラクター原作 臼井儀人 (original characters), 漫画 塚原洋一 (manga), アクションコミックス / ACTION COMICS, 双葉社 | Record any later change of credit |
 | HNL-SRC-06 | Apparatus unclassified | Separate covers, colour inserts, tables of contents, character introductions, printed menus or maps, author's notes, afterwords, bonus pages and previews, with spoiler horizons |
-| HNL-SRC-07 | Colour pages, spreads and reading order unverified | Verify layout, facing pages and colour before any page-turn, spread or colour claim |
+| HNL-SRC-07 | Reading order and facing pages verified from package page-spread metadata and printed folios; colour recorded per volume | Facing-page claims refer to this digital edition's landscape pairing |
 | HNL-SRC-08 | Parent work, adaptations, translations, serialization and outside restaurant information excluded | New witness and comparison scope required; contamination check at every checkpoint |
-| HNL-SRC-09 | Image and Japanese inspection capability unprobed | Verify adequate STILL_IMAGE page, lettering, menu-text, ruby and handwritten-text inspection |
-| HNL-SRC-10 | No owner run; lock CLOSED | NONE_AWAITING_RUN_AUTHORIZATION |
+| HNL-SRC-09 | Native-resolution route verified on the V01 cover and inner title | Each participant checks dialogue, ruby, handwriting and menu text; illegible regions are recorded as gaps |
+| HNL-SRC-10 | Owner run HNL-RUN-20261228-V01-V15 authorized 2026-12-28; lock OPEN | Admit one volume at a time through V15 |
 
 ## Update and history
 
@@ -98,5 +100,5 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | Event | Date | Transition | Basis |
 |---|---|---|---|
 | HNL-SRC-E01 | 2026-12-11 | UNRECORDED → METADATA_VERIFIED_CONTENT_UNREVIEWED | 2026-11-17 import record, import manifest, propagation manifest and live folder listings |
-
-No source lock, page map or reading exists.
+| HNL-SRC-E02 | 2026-12-28 | V01–V15 METADATA_VERIFIED → IDENTITY_BOUND | All fifteen packages re-hashed against the import manifest with matching digests and sizes, archive integrity test passed, single-image spine documents and right-to-left progression confirmed; digests and paths retained in the private evidence plane |
+| HNL-SRC-E03 | 2026-12-28 | Inspection route UNPROBED → VERIFIED | Facing-page composites generated from the bound images without resampling, with a locator strip outside the page area; the V01 cover and inner title were read at native resolution, including the small vertical credits. Each reading session repeats the check on dialogue, ruby and handwriting |

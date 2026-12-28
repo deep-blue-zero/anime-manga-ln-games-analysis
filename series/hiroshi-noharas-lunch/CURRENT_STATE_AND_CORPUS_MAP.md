@@ -4,10 +4,10 @@ series: hiroshi-noharas-lunch
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: HNL-G1
-version: "1.0"
+version: "1.1"
 status: canonical
-authority_scope: "Single INITIAL one-lane manga route; no narrative or run authority"
-source_boundary: "Japanese volumes 01-15 metadata verified; no narrative admission or inspection"
+authority_scope: "Single INITIAL one-lane manga route and current run state"
+source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01 identity-bound; narrative admission advances one volume at a time and is stated below"
 canonical_home: series/hiroshi-noharas-lunch/CURRENT_STATE_AND_CORPUS_MAP.md
 supersedes: []
 superseded_by: []
@@ -26,17 +26,27 @@ project_initialization:
     - HNL_PERSON_RELATIONSHIP_LEDGER.md
     - HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER.md
     - HNL_CLAIM_REVISION_LEDGER.md
-  sequential_analysis_lock: closed
-  next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
+  sequential_analysis_lock: open
+  next_permitted_operation: V01
+sequential_execution:
+  run_id: HNL-RUN-20261228-V01-V15
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V01
+  terminal_boundary: V15
+  committed_high_water_mark: NONE
+  next_candidate_operation: V01
+  confirmation_between_units: false
+  run_state: active
 ---
 
 # Style of Hiroshi Nohara's Lunch — current state
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** No run exists or is authorized; next narrative operation **NONE_AWAITING_RUN_AUTHORIZATION**. No sequential-execution block exists.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** On 2026-12-28 the owner authorized run `HNL-RUN-20261228-V01-V15`: `continuous_sequential` reading of the fifteen Japanese collected volumes in order, one volume per atomic transaction, with no confirmation between volumes, followed by first-pass closeout, synthesis, monographs and reconstruction models. Verified committed high-water mark: **NONE**. Next operation: **V01**. The [foundation review](audits/HNL_FOUNDATION_REVIEW.md) records the first-start verification.
 
-Canonical root `series/hiroshi-noharas-lunch/`; identity Style of Hiroshi Nohara's Lunch / 野原ひろし 昼メシの流儀, creator metadata 塚原洋一 and 臼井儀人 (order and separator vary between packages; the metadata states no roles). The package publisher value was not recorded by the import; the import record's catalog reference points to 双葉社 (Futabasha). One source lane exists. HNL-G1 is INITIAL procedural authority only; independent foundation review remains required. Canonical metadata is not owner approval or literary analysis.
+Canonical root `series/hiroshi-noharas-lunch/`; identity Style of Hiroshi Nohara's Lunch / 野原ひろし 昼メシの流儀, creator metadata 塚原洋一 and 臼井儀人 (order and separator vary between packages; the metadata states no roles). Package metadata and the inspected V01 title page name 双葉社 (Futabasha) as publisher; the V01 cover credits 臼井儀人 with キャラクター原作 (original characters) and 塚原洋一 with 漫画 (manga). One source lane exists. HNL-G1 remains INITIAL until the first-volume architecture review.
 
-Fifteen Japanese EPUBs (volumes 01–15) are metadata-verified and all unadmitted and uninspected. Volumes 01–06 report 162 spine images each and volumes 07–15 report 168; the cause of the change is unverified. The work is bibliographically a spin-off of クレヨンしんちゃん centred on lunches eaten out; that premise, the episodic one-meal-per-chapter format, the weight of inner monologue, chapter structure, colour pages and reading order are unverified expectations. Witness binding, image and chapter mapping, layout and Japanese inspection capability remain pending. Fifteen supplied volumes are not a claim that the series is complete.
+Fifteen Japanese EPUBs (volumes 01–15) are bound to their witness aliases by digest and spine order; admission proceeds one volume at a time. Volumes 01–06 report 162 spine images each and volumes 07–15 report 168; the cause of the change is unverified. The work is bibliographically a spin-off of クレヨンしんちゃん centred on lunches eaten out; that premise, the episodic one-meal-per-chapter format, the weight of inner monologue, chapter structure, colour pages and reading order are unverified expectations. Witness binding, right-to-left spine order, facing-page metadata and the image and Japanese-text inspection route are verified; chapter and page maps are confirmed volume by volume. Fifteen supplied volumes are not a claim that the series is complete.
 
 | Home | Responsibility |
 |---|---|
@@ -47,11 +57,13 @@ Fifteen Japanese EPUBs (volumes 01–15) are metadata-verified and all unadmitte
 | [Meals, venues and page form](HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER.md) | Meal-episode, depicted-food, taste-assertion, venue, stated-principle, price/time, page-form and lettering schemas; zero observations |
 | [Claims/revisions](HNL_CLAIM_REVISION_LEDGER.md) | History, intertext, question and prediction schemas; zero claims |
 | [Producer review](HNL_BOOTSTRAP_REVIEW.md) | Transfer and receiving obligations |
+| [V01 entering state](checkpoints/HNL_V01_ENTERING_STATE.md) | Pre-exposure freeze for the next unit |
+| [Foundation review](audits/HNL_FOUNDATION_REVIEW.md) | Receiver review of the bootstrap, first-start verification, execution profile and exposure record |
 
 The parent manga クレヨンしんちゃん, its television anime and films, other spin-offs, any adaptation of this work (whether one exists was not checked), translations and serialization are excluded. No クレヨンしんちゃん root exists in this repository; if one is created it is related context only, never a source. Memory of the parent work and its anime is the main contamination risk, followed by outside knowledge of real restaurants, chains, products and dishes; both are disclosed and tested at every unit and checkpoint. Real establishments and foods that the pages name or show are page evidence only. No readings, dossiers, models, syntheses or simulations exist; reconstruction is NOT_READY.
 
-Next work is independent foundation review and repository validation. A narrative run needs owner-defined units, verified sources and gates, and consistent OPEN fields. Publication does not authorize it.
+The run stops only at V15, on an owner instruction, or at a genuine blocker. Each volume closes with its reading, transaction record, ledgers and this entrypoint before the next is admitted.
 
 For future authorized readings, the [standing configuration](HNL_SYNTHESIS_ARCHITECTURE.md#independent-meal-and-page-reading) assigns independent specialist work, critical review and reconciliation within one transaction record.
 
-Resume through the method and architecture pair, source controls, the relevant ledgers and live governance. Future inspection requires verified STILL_IMAGE plus Japanese TEXT; only metadata access was used at bootstrap. Reasoning classes and execution ownership are in the architecture.
+Resume through the method and architecture pair, source controls, the relevant ledgers and live governance. Inspection uses the verified STILL_IMAGE and Japanese TEXT lanes. Each execution context opens at most about fifteen page images, so every role works through [successive sessions](HNL_SYNTHESIS_ARCHITECTURE.md#independent-meal-and-page-reading) with durable notes. Reasoning classes and execution ownership are in the architecture.
