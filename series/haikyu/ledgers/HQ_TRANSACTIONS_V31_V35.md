@@ -196,3 +196,53 @@ Text of the current view at the end of V32, replaced there under `HQ-TX-0033`, w
 - Gate H2: IN PROGRESS: 32 of 45 volumes accepted (6382 of 8,975 images)
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 34
+
+Arguments are in the [volume reading](../readings/HQ_COL_V34_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V34 unless marked V01 to V33.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0034 | HQ-COL-V34 / HQ-WV-0034 | 2026-12-28 | ACCEPTED |
+
+### Record of transaction 0034
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V33 (`HQ-TX-0033`). Exit: end of V34, i0191 for the story and i0203 for the volume. Chapters 297 to 305 |
+| Principal | 203/203 page images as 102 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. After the review the enlarged single pages were opened again. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V31_V35.md) |
+| Collective-action specialist | All 203 images as composites, about 115 of them enlarged or reopened as single pages; V33 i0176 to i0177, i0180 to i0181 and i0184 to i0185 as composites. Used the collective-action ledger, the current view of the character ledger, the rows of HQ-C-0048 and the exit state of the reading of V33; a search of the repository led to V07 i0029 to i0030, V18 i0092, V30 i0056, V32 i0055 to i0056 and V33 i0029 |
+| Critical reviewer | All 203 images as 102 composites in stage 1; then the draft, the action check and the specialist packet, with about 115 pages reopened and pages of V10, V19, V22, V23, V24, V28, V30, V31, V32 and V33 opened for the findings |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, five major and twenty-one minor findings; the major ones were settled on reopened pages, all are adopted and none is rejected. M1, the main account is narrowed: one real return, Kuroo's lesson, and four uses of what an opponent can do; it carries chapters 298 and 302 to 305, the reading of V29 is named, and what stands outside is listed. M2, the longest rallies are counted anew: the longest is Karasuno's, the two of six pages that decide the set are Nekoma's. M3, the new claim is refused (HQ-R-0502). M4, at the fault and at the last ball what is drawn, thought and said is kept apart. M5, the slow ball that Nishinoya takes at i0163 stands beside the last one. Specialist: section 10 of the reading |
+| New claims | None, and no new version. One proposal is not entered (HQ-R-0502) |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 9, 10 and 11 as rewritten, passages in sections 2 and 4 to 8, all rows of this volume and the changes of the root registers; those with a changed statement are listed by hand in the working file `late_changes.md` |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2026-12-28, ACCEPT_WITH_LISTED_FIXES: nineteen fixes, two of content, three of a locator or verb, ten in the shortened character root and four that only free room there. Sample of stage 3 against the enlarged pages: 40 passages, 1 inexact (i0054, where the ace lands); 20 rows, 1 wrong (HQ-CS-0455, i0170); outside the sample HQ-A-0599 wrong in an act (i0059). The coordinator opened i0054 and i0059, which bear the reviewer out, and entered all fixes |
+| Outputs | The reading 1.0; the Volume 34 sections of the six partitions for V31 to V35; current views of the six root registers |
+| Retrieval check | Sections 2 and 4 of the finished text were compared with the enlarged single pages sentence by sentence, the page open beside the sentence, and logged by subsection; then sections 1, 3, 5 to 9 and 11, the new rows, and the root entries of this volume with those pages. Quotations in the rows were compared by script with the reading. Not compared: section 10; the wording of older rows and of root text that this volume does not touch; the earlier volumes beyond the pages listed in the evidence partition |
+| Editorial check (contract 15.6) | Sample: the whole text. New names carry form and locator. SOURCE_REQUIRED_ANONYMITY: pupils and other spectators, two boys beside Fumi-chan, children in the hospital. AMBIGUOUS_REFERENT left and marked: the list at the end of section 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | In phase A, on 2026-12-28 before the own freeze was written, the principal opened `freeze.md` of the accepted volume V33 in the closed role folder with three commands (10:55:01, 10:55:25 and 10:55:36 UTC). PRINCIPAL.md allowed the preceding freeze as a model of form, COMMON.md closes it. The layout was taken from it and no forecast; the own freeze names it as opened. It was not opened again |
+| Run-wide correction | Entered by the coordinator on 2026-12-28, after the tool logs of all participants for V01 to V34 had been read by script; until then the transactions rested on what the participants reported. **Within a volume** the separation held: no specialist opened a folder of another participant, and no reviewer opened the draft or the packet before its own stage 1 was finished. **Between volumes** the logs show openings that the transactions of those volumes disclose only in part. Principals searched the working notes of earlier principals, which the rules allow as an index. From V18 on they were also allowed the preceding `freeze.md` as a model of form; those of V03, V05, V06, V11 to V14 and V17 opened it before that permission. Not allowed were: other files of the preceding principal (drafts, action checks, lists of changes: V03, V05, V17 to V21, V25, V27, V30); files of the preceding reviewer opened by the next one (V04, V06, V07, V09, V11, V12, V14, V15, V18, V19, V28, V29); working notes of earlier principals searched by a reviewer (V10, V11, V14, V15); the preceding specialist's packet (V11, V30). Several participants also listed such folders. All these files belong to volumes already accepted or under acceptance, and most were opened as models of form; whether single judgements were influenced cannot be shown from the logs. A recurrence is claimed in the readings with its page as evidence and not from such notes. The script finds paths that are written out in a command and can miss a relative one. From V35 on the logs are read before each acceptance |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0131); HQ-DEP-0016; HQ-DEP-0023; the identifications left open in section 8. None blocks acceptance |
+| Early checkpoint | Not needed. No claim is new, revised or overturned |
+| Next operation | HQ-COL-V35, which closes the block; checkpoint 07 after it |
+
+### Character qualification
+
+No outcome changes and no row is added. Evidence has grown for Kenma (HQ-RG-0116), with a page of his childhood, an account of what moves him, and what he asks of Hinata; for Kuroo (HQ-RG-0117) and Tsukishima (HQ-RG-0140), as teacher and pupil across the net; and for Azumane, Lev, Daishō, Akane and Tendō with Goshiki. The next trigger for all is checkpoint 07.
+
+### Dependencies
+
+No new row. HQ-DEP-0023 stays OPEN: none of its claims has a new version. HQ-DEP-0016 stays OPEN and unchanged; sections 2 and 4 of V34 have been compared sentence by sentence.
+
+### Moved out of the root view
+
+Text of the current view at the end of V33, replaced there under `HQ-TX-0034`, word for word, with links adapted to this folder.
+
+- Last transaction: `HQ-TX-0033`, HQ-COL-V33
+- Next: HQ-COL-V34, after an accepting verdict on HQ-COL-V33 (`HQ-TX-0033`)
+- Gate H2: IN PROGRESS: 33 of 45 volumes accepted (6577 of 8,975 images)
+
+The sign ¦ stands for the border of a table cell.

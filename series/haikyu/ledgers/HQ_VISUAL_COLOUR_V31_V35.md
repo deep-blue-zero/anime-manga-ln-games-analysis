@@ -149,3 +149,35 @@ Text of the current view at the end of V32, replaced there under `HQ-TX-0033`, w
 - One picture across facing pages: last the girl over the hurdle, V26 i0160–i0163, and Tanaka's hit, V30 i0080–i0081
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 34
+
+Arguments are in the [volume reading](../readings/HQ_COL_V34_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V34 unless marked V01 to V33.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0180 | i0122, i0186 | On black, three runners are lit and Hinata, bent after the receive, is dimmed; later he alone has full colour and the hall is grey-green | The first page draws whom a blocker may leave out, the second takes it back | No character speaks of the light | 4.6; 7 |
+| HQ-VF-0181 | i0129, i0131 | Behind the shoe of a running player Kenma and Yamamoto are drawn twice, dimmed in the old place and bright a step further back; the ball is dug two pages later | The reader has the reason before the event (reverses HQ-VF-0171) | None | 4.6; 7 |
+| HQ-VF-0182 | i0155, i0166 | One sentence is divided over several players without balloons, once 「俺が/決める」 (“I will / finish it”), once four words that secure the next run-up | Unity, which at the second place leaves a ball out | The words do not say who thinks which | 4.8; 7 |
+| HQ-VF-0183 | i0167–i0168 | After the ball has fallen five small silent panels follow; the announcer's cry begins beside Kenma's smile and ends after the turn (extends HQ-VF-0178) | The event is named only after it has been looked at | Serial habit | 4.8; 7 |
+| HQ-VF-0184 | i0185–i0186 | 「じゃあ」 (“then”) stands before the turn, 「前」 (“forward”) after it (extends HQ-VF-0178) | A decision takes the time of a page | Serial habit | 4.9; 7 |
+| HQ-VF-0185 | i0173, i0191 | The chapter begins with a finished game and a sad boy, and ends with a request to remain interesting | The first page explains the last sentence | No word on the page joins them | 4.9 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0131 | i0087–i0089, i0131, i0150–i0151, i0177 | Boxes, a balloon and lines without a certain tail (HQ-D-0001): on Kenma and the crow's feathers, 「届いた」 (“it reached”), the boxes over both teams, the first two lines on the serves | Open | 4.4; 4.6; 4.7; 8 |
+| HQ-VR-0132 | i0069, i0081, i0111 | Readings that change the word: Kageyama read “this fellow”, Karasuno “other people”, Nekoma “our house” and “these fellows” (extends HQ-VR-0128) | Such readings occur throughout the series | 4.3–4.5; 6 |
+| HQ-VR-0133 | i0170 | One balloon with two tails, 「俺だった」 (“it was mine”), for Sawamura and Tanaka | None | 4.8 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0091 | i0045, i0173; i0041, i0138–i0139 | Dark blue paper under scenes of the past; darkened reprinted panels on black | Black also stands behind panels of the present, i0122 | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0176 | i0011, i0013, i0061; i0155, i0162–i0163 | The name of the attack of several runners stands over both teams in turn (extends HQ-VX-0173) | Nobody remarks on the likeness | 4.1; 4.3; 4.8 |
+| HQ-VX-0177 | i0040–i0041 (i0021); i0138 (V19 i0133–i0134); i0160 (V32); i0170 (i0163); i0178 (V31); i0185 (i0179) | Earlier panels return beside a thought or an explanation (extends HQ-VX-0174) | The panels of the camp, i0048–i0049, are not traced one by one | 4.2; 4.7–4.9 |
+| HQ-VX-0178 | i0015, i0113 | Kuroo's fingers drawn as claws; “the claws” in Ukai Ikkei's mouth; the title of chapter 302 | The claws stand once in the drawing of a hand; the cat's pupil at i0011 is a further case | 4.1; 4.6 |
+| HQ-VX-0179 | i0060 | A hand in the hitter's pupil before he turns the ball away (extends HQ-VX-0154) | Here the look is right and the ball is dug | 4.3; 9 |
+
+No modality debt.

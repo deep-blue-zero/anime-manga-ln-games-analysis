@@ -97,3 +97,36 @@ Text of the current view at the end of V32, replaced there under `HQ-TX-0033`, w
 - Row of V31 to V32: HQ-COL-V31 to V32 ¦ HQ-WV-0031 to 0032 ¦ ADMITTED; all images inspected: V31 195 (12-28), V32 197 (12-28) ¦ ACCEPTED_AT_BOUNDARY (`HQ-TX-0031` to `HQ-TX-0032`)
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 34
+
+Arguments are in the [volume reading](../readings/HQ_COL_V34_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V34 unless marked V01 to V33.
+
+Witness HQ-WV-0034: identity VERIFIED, admission ADMITTED, SHA-256 `da231db3cb11694d74cd0aac972b1c2aad40f8421a5fda90534d6fa73a7bb0c0`, 220,585,050 bytes, all 203 images inspected on 2026-12-28 by the principal, the specialist and the reviewer, as 102 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0465 | i0001–i0006 | Cover, notice, title page, cast, story so far, contents | REVIEWED_MATERIAL | Cover: Kuroo with a red banner; title page: Yamaguchi and Tsukishima from behind |
+| HQ-PG-0466 | i0007–i0030 | Chapter 297 「師弟」 (“Master and Pupil”), with a sketch | REVIEWED_MATERIAL | First set against Nekoma, from 2–3 to 8–10 for Karasuno |
+| HQ-PG-0467 | i0031–i0050 | Chapter 298 「導」, read しるべ (“Guide”), with a sketch | REVIEWED_MATERIAL | Yamaguchi's first two serves; 8–11 for Karasuno on the board |
+| HQ-PG-0468 | i0051–i0070 | Chapter 299 「秩序と無秩序」 (“Order and Disorder”), with a sketch | REVIEWED_MATERIAL | To 14–16 for Karasuno |
+| HQ-PG-0469 | i0071–i0090 | Chapter 300 「わくわく」 (“Thrilled”) | REVIEWED_MATERIAL | To 16–19 for Karasuno; i0090 is a page of the author's on a misprint corrected before publication |
+| HQ-PG-0470 | i0091–i0112 | Chapter 301 「じわじわ」 (“Little by Little”), with a sketch | REVIEWED_MATERIAL | To 19–20 for Karasuno |
+| HQ-PG-0471 | i0113–i0132 | Chapter 302 「猫の爪」 (“The Cat's Claws”), with a sketch | REVIEWED_MATERIAL | To 24–24 and into the longest rally |
+| HQ-PG-0472 | i0133–i0152 | Chapter 303 「嫌い」 (“Dislike”), with a sketch | REVIEWED_MATERIAL | Set point for Karasuno |
+| HQ-PG-0473 | i0153–i0172 | Chapter 304 「点のとりかた」 (“How to Take a Point”), with a sketch | REVIEWED_MATERIAL | Nekoma win the first set 27–25 |
+| HQ-PG-0474 | i0173–i0193 | Chapter 305 「1歩進んで2歩ダッシュ」 (“One Step Forward, Two Steps Dash”), with a sketch and the author's note on the extra | REVIEWED_MATERIAL | Change of ends; second set, 0–1 for Karasuno |
+| HQ-PG-0475 | i0194–i0197 | Comic extra made with the author of the parody series 『れっつ!ハイキュー!?』 (“Let's! Haikyu!?”) | REVIEWED_MATERIAL | Outside the story; no evidence for the characters |
+| HQ-PG-0476 | i0198–i0200 | Credits, colophon, publisher's mark | NO_MATERIAL_ADDITION | |
+| HQ-PG-0477 | i0201–i0203 | Spine, flaps with the author's note, covers of the book body | REVIEWED_MATERIAL | |
+
+No two files are identical; no exclusion, no unreadable page, no legibility debt. There is no profile between the chapters. HQ-SG-002: the notice i0002 and the colophon i0199 name no page that the author has painted.
+
+### Moved out of the root view
+
+Text of the current view at the end of V33, replaced there under `HQ-TX-0034`, word for word, with links adapted to this folder.
+
+- Row of V31 to V33: HQ-COL-V31 to V33 ¦ HQ-WV-0031 to 0033 ¦ ADMITTED; all images inspected: V31 195 (12-28), V32 197 (12-28), V33 195 (12-28) ¦ ACCEPTED_AT_BOUNDARY (`HQ-TX-0031` to `HQ-TX-0033`)
+- Profiles: Profiles between chapters stand in every volume except V21, V25, V26 and V32
+
+The sign ¦ stands for the border of a table cell.

@@ -307,3 +307,95 @@ Text of the current view at the end of V32, replaced there under `HQ-TX-0033`, w
 - Open, this match: *This match*: who wins the third set; what becomes of the ball that Hinata has brought up (HQ-A-0577); whether the reaching over the net was provoked (HQ-CD-0164); whether Tsukishima leaves a way open (HQ-CD-0168); whether Nishinoya repeats the pass with raised hands without a shout (HQ-CD-0162); whether Ojiro's irritation counts (HQ-CD-0161); Kurosu's patience (HQ-G-0153); whether beat or drums act on any server (HQ-CD-0145); why Atsumu set the first touch (HQ-CD-0148); what Kageyama does with the measure of the higher jump (HQ-K-0201); whether Tsukishima's exhaustion returns (HQ-CD-0142); Azumane's delay with a clean contact (HQ-CD-0128, HQ-CD-0135).
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 34
+
+Arguments are in the [volume reading](../readings/HQ_COL_V34_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V34 unless marked V01 to V33.
+
+### Action movements
+
+Scores are written as on the board, Nekoma first; “N” leads for Nekoma, “K” for Karasuno. A score marked “no board” follows from the points before and after.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0594 | i0011–i0017 | Kenma sets Kai, Tsukishima's right hand touches the hit, Hinata plays the ball up; five of Karasuno run, Kageyama sets Sawamura, Kuroo blocks him with Fukunaga beside him | Point for Nekoma, 3–3 (no board) | Who calls for cover | 4.1 |
+| HQ-A-0595 | i0022–i0023 | Azumane hits past Kuroo's block, Yaku stands where the ball comes; Fukunaga hits deep into Karasuno's court | 4–4 | Who calls Azumane, probably Tsukishima | 4.1 |
+| HQ-A-0596 | i0033–i0035 | Yamaguchi's first serve is claimed by Yamamoto, drifts and flies off his arm | 8–11 K; time-out of Nekoma | None | 4.2 |
+| HQ-A-0597 | i0036–i0043 | Yamaguchi's second serve is passed by Kai, falling, with Yamamoto low beside him; Kenma sets Fukunaga; Tsukishima, with Sawamura, blocks | 8–12 K (no board) | None | 4.2 |
+| HQ-A-0598 | i0051–i0055 | Yaku takes the third serve, Kai scores past the block; Kuroo hits, then serves an ace | 11–13 K; time-out of Karasuno | Karasuno's thirteenth point is not drawn; whether the ace is touched | 4.3 |
+| HQ-A-0599 | i0058–i0062 | Lev and Kai block with still arms, Yaku digs Tanaka's hit, Kenma reaches it with one hand, and Kai can only send it over; Hinata sees a hand and turns the ball to the other side of Lev, Fukunaga gets it up, Yamamoto scores through the block of Kageyama and Hinata | 14–15 K | None | 4.3 |
+| HQ-A-0600 | i0063–i0069 | Lev and Kai close the straight, Yaku digs Tanaka's hit; Nishinoya saves the counter; Kageyama, running back from the net, sets Hinata in the jump | 14–16 K | Whether Yaku touches the ball | 4.3 |
+| HQ-A-0601 | i0072–i0076 | Kageyama's serve goes out, Kai lets it pass; Lev's serve catches on the net; Fukunaga receives Tanaka's serve, and Nekoma score at the net | 16–17 K | The hitter, Kuroo by the cheers | 4.4 |
+| HQ-A-0602 | i0077–i0079 | Tanaka's receive flies to the net; Kageyama plays it with one hand to Hinata; Yaku digs the hit too long, Azumane pushes the ball down past Kai's hands | 16–18 K (no board) | None | 4.4 |
+| HQ-A-0603 | i0081–i0086 | Tanaka gets Kuroo's hit up with his body; Kageyama sets across the whole net to Azumane; Yaku and Fukunaga keep the ball alive, Kuroo's last contact sends it against the top of the net | 16–19 K | None | 4.4 |
+| HQ-A-0604 | i0096–i0100 | Kuroo touches Tsukishima's hit; Kageyama gets the counter up from the back, Nishinoya sets, Azumane hits late off the hands of Kuroo and Kenma | 17–20 K | None | 4.5 |
+| HQ-A-0605 | i0102–i0108 | Sawamura's pass of Kuroo's serve flies to the net; Kageyama pushes the ball past Lev, Yamamoto saves it with his fist; Kenma runs, jumps and sets high; Lev hits over two blockers | 19–20 K | None | 4.5 |
+| HQ-A-0606 | i0114–i0116 | Sawamura receives Kuroo's serve; four attackers; Sawamura himself scores from the back right | 19–21 K (no board) | None | 4.6 |
+| HQ-A-0607 | i0118–i0119 | Kenma serves softly at Hinata, who receives high; Tanaka scores against three blockers | 21–23 K (no board) | Whether the block touches | 4.6 |
+| HQ-A-0608 | i0120–i0123 | Kageyama's serve catches the net and drops over, Lev scores; Lev serves short, Hinata receives cleanly and is out of the attack; Kuroo and Kai block Tanaka | 23–23 | None | 4.6 |
+| HQ-A-0609 | i0125 | Lev serves into the net, Tanaka serves out | 24–24 | Who calls “out” | 4.6 |
+| HQ-A-0610 | i0126–i0131 | Yaku digs Hinata's quick; Kuroo and Hinata push at the net, Sawamura dives; Azumane hits off the block, and Yamamoto, who has moved back, gets the ball up behind the end line | The rally goes on | Whose word 「届いた」 (“it reached”) is | 4.6 |
+| HQ-A-0611 | i0134–i0141 | Three blockers touch Fukunaga's hit, Sawamura gets the ball up; Kageyama sets Azumane with his forearms; Azumane pushes the ball softly over the block, Fukunaga digs it | The rally goes on | None | 4.7 |
+| HQ-A-0612 | i0142–i0148 | Kenma sets Kai, whose hit Kageyama digs with both hands before his face; Tanaka sets Azumane short with his forearms; Azumane swings late, the ball falls between block and net | 24–25 K, set point | How far the late hit is chosen | 4.7 |
+| HQ-A-0613 | i0153 | Kuroo's hit flies off Hinata's arms | 25–25 | None | 4.8 |
+| HQ-A-0614 | i0155–i0161 | Kuroo touches Tsukishima's hit, Kai saves it; Yaku digs Azumane's next hit with one arm; Kenma reaches for the ball with one hand, Tsukishima presses it down on Nekoma's side of the net | Fault of Karasuno, 26–25 N; time-out of Karasuno | Whether the fault was provoked (HQ-CD-0174) | 4.8 |
+| HQ-A-0615 | i0162–i0168 | Yamamoto digs Azumane, Yaku and Kuroo send the ball over; Nishinoya takes this slow ball without a call, Sawamura hits, Yamamoto and Kuroo dig; Kenma plays the third contact over with both hands, and the ball falls between Sawamura and Tanaka, Nishinoya diving | 27–25 N; Nekoma win the first set | Whether Kenma aimed (HQ-CD-0173) | 4.8 |
+| HQ-A-0616 | i0184–i0189 | Second set: Fukunaga serves short, Hinata receives on one knee, runs on along the net to the right and hits Kageyama's set past one late hand | 0–1 K | The number of the blocker | 4.9 |
+
+The calls for a ball and the balls without a call are in the table of section 8 of the reading (HQ-C-0048).
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0179 | i0007–i0191 | Third day of the tournament, without a break after V33: the first set from 2–3 to 27–25, the change of ends and the first point of the second set; some points are not drawn (section 8) | High |
+| HQ-T-0180 | i0021, i0040–i0041, i0045, i0048–i0049, i0056, i0138–i0139, i0154, i0160, i0178 | Short memories inside the match: the summer camp, childhood, training with Ukai, Shimada at night, the match with Shiratorizawa, the practice match of May, the day before | High that they are earlier; the training at i0041 has no date |
+| HQ-T-0181 | i0173 | Kenma, with black hair, and Kuroo in a room, after a game that is finished | Before the story; no date |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0251 | Tsukishima calls Yamaguchi a man who goes ahead of him | Kuroo | Yamaguchi, so far as shown | i0032 |
+| HQ-K-0252 | Daishō dislikes Tsukishima because he resembles Kuroo | Daishō | Mika; it is a thought | i0024 |
+| HQ-K-0253 | Serves are aimed at Hinata in order to keep him out of the attack | Nekoma; Akane and Alisa; Sugawara from the first such serve; all of Karasuno from the change of ends | None named | i0118, i0124–i0125, i0177–i0180, i0184 |
+| HQ-K-0254 | The fault at 26–25 was provoked, as Kageyama and Tendō judge | Kageyama; Tendō and Goshiki before their screen | That Kageyama tells Tsukishima is not shown | i0160–i0161 |
+| HQ-K-0255 | All of Karasuno are becoming like Hinata, as Kenma says | Kenma, Kuroo | Karasuno | i0171 |
+| HQ-K-0256 | A finished game is sadder for Kenma than a lost one | Kenma; Kuroo heard it once and did not understand | Karasuno, so far as shown | i0173 |
+| HQ-K-0257 | Two or three points fewer out of Hinata's ten are enough | Nekoma | Karasuno | i0180 |
+
+Changed rows: HQ-K-0152 and 0248, why Kenma wants the match and for what Nekoma have come: no new word; Hinata is asked to stay interesting (i0191). HQ-K-0250: the feint with the eyes is not used for a point here. HQ-K-0199: no change.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0180 | Karasuno | Break the pass by the serve, then block the attack that is left: the best form after the ace | Ukai, in training; boxes over Yamaguchi's and Tsukishima's play | i0041–i0042 |
+| HQ-G-0181 | Karasuno | If the ball threatens to cross the net, no perfect pass is needed; near the attack line is enough | Kageyama to Tanaka, before all | i0079–i0080 |
+| HQ-G-0182 | Karasuno | A short ball belongs to those at the back unless only Hinata can reach it | Nishinoya, at the change of ends | i0179 |
+| HQ-G-0183 | Nekoma | Simply dig and attack back, but in perfect readiness (extends HQ-G-0179) | Boxes beside Daishō | i0064 |
+| HQ-G-0184 | Nekoma | For no play is there a complete solution; to take a part of it away is enough; who can score by the serve may do so (extends HQ-G-0178) | Kenma, who ascribes the principle to Kuroo | i0180 |
+| HQ-G-0185 | Nekoma | The order, usually begun with the setter at the back right, is turned a little for the second set | The commentators; for the aim, Ukai's thought | i0182, i0184 |
+| HQ-G-0186 | Match | To touch a ball on the opponent's side of the net is a fault, except when a hit is being blocked | Box on the page; a pupil who explains | i0160 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0173 | Why does the last ball of the set fall? | It is left to one another, the announcer, i0168; Kenma aims at the gap and wrong-foots the libero, the commentator, i0169; all minds are on attack, the same, i0170; “it was mine”, Sawamura and Tanaka, i0170 | Joint; the place is seen, the aim is told by others; two pages earlier the same shout and no call lead to an attack, i0163 |
+| HQ-CD-0174 | Did Kenma provoke the fault above the net? | He lured them, Kageyama, i0160, and Tendō, i0161; a narrow escape, a pupil, i0160; “I might be good at this”, Kenma's thought, which does not say what “this” is, i0161 | Open; moderate to high for intention |
+| HQ-CD-0175 | Why does Kenma run and set in the jump? | He now creates the situations himself, Ukai, i0109; stronger opponents, and this opponent who pulls him along, Nekomata, i0109; something amazing moves the line of what one thinks possible, Kenma, i0110 | Joint; the accounts agree in the direction and differ in the cause |
+| HQ-CD-0176 | Why is Azumane's late hit dug at the second showing, and his soft ball too? | Kenma and Yamamoto stand a step further back, i0129; Nekoma had sensed it, the commentator, Tendō, i0134; Fukunaga had been waiting for the soft ball, the commentator, i0141 | Answered as told; what Azumane infers is right and of no use |
+| HQ-CD-0177 | Why does Lev hold his arms still? | A calm that was not there before, Tsukishima, i0059; the order to close the straight with two, i0063; Yaku's word not to show off, i0053 | Open; HQ-C-0063 |
+
+HQ-CD-0164 stays open: Kageyama's thought at i0160 is a second statement of the same witness, and Atsumu says nothing. HQ-CD-0170: Hinata's receptions are used; a high ball as a means to gain time was not found. HQ-CD-0146: the run along the net scores again, this time straight from a reception. HQ-CD-0158 gains the page of the finished game (i0173) and the wish to pluck the crow's feathers, which boxes ascribe to him (i0089).
+
+### Moved out of the root view
+
+Text of the current view at the end of V33, replaced there under `HQ-TX-0034`, word for word, with links adapted to this folder.
+
+- Situation: in the first set Karasuno, now in black, lead 2–3, Nekoma's points first, and the ball is above Kenma (V33 i0181–i0185).
+- Yamaguchi's serve: has scored in V16, V21, V27 and V29, the last after his teacher has restored his point to look at (V29 i0166–i0181; HQ-CD-0153).
+- Open, this match: *This match*: to whom Kenma sets, and whether Karasuno's block knows its own attack when it comes back (V33 i0185); whether Kenma's zeal lasts (V33 i0177); whether getting used to an opponent keeps up with the score (HQ-G-0178); whether Hinata's high first ball returns and wins a point (HQ-CD-0170).
+
+The sign ¦ stands for the border of a table cell.

@@ -314,3 +314,109 @@ Text of the current view at the end of V32, replaced there under `HQ-TX-0033`, w
 - State, opening: **State at the end of V32** (numbers of the series HQ-CS; fuller text in the V26–V30 and V31–V35 partitions). Karasuno and Inarizaki have a set each, and the third stands at 27–27 with the ball in the air.
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 34
+
+Arguments are in the [volume reading](../readings/HQ_COL_V34_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V34 unless marked V01 to V33.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-191 | 文ちゃん | ふみ i0160 | Fumi-chan (given name or short form; no family name) | i0160; i0160 | Pupil of Nekoma, of the girls' volleyball team by the label; explains the net fault to boys in the stand |
+
+**Name records.** HQ-SUB-188 羽深 is named again with はぶか, i0088, i0182. HQ-SUB-186 手白球彦 is named again in full with てしろ たまひこ, i0053.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0442 | Kenma | Thinks the first set hard to win, runs and sets in the jump, reaches for a ball above the net, plays the last one over; praises Hinata; is content to take a part of his points; asks him to stay interesting, i0102, i0105–i0110, i0158–i0161, i0165–i0171, i0176, i0180, i0191 | That he aimed and provoked is said by others | REVEALED: what he finds interesting moves him | 4.5; 4.8; 4.9 |
+| HQ-CS-0443 | Kuroo | Blocks Sawamura and Tanaka, serves an ace; calls himself Tsukishima's teacher; is accused of his pupil's block and defends it; laughs at Hinata's run, i0016–i0021, i0044, i0055, i0123, i0189 | None | CONTINUED | 4.1; 4.2; 4.9 |
+| HQ-CS-0444 | Tsukishima | Does not mean to win alone; blocks Fukunaga with what Kuroo taught him; finds volleyball interesting once in a while; notices Lev's calm; commits the fault above the net, i0028–i0029, i0040–i0049, i0059, i0159–i0160 | What he thinks of the fault is not given | REVEALED: a judgement that he had refused in the summer | 4.1; 4.2; 4.8 |
+| HQ-CS-0445 | Yamaguchi | Two serves as he had imagined them, the third to the libero; a clear head and a beating heart, i0033–i0038, i0051, i0055–i0056 | He notes with regret that the third went to the libero | CONTINUED | 4.2; 4.3 |
+| HQ-CS-0446 | Hinata | Receives two serves cleanly and is put out of the attack by the second; cannot hold Kuroo's hit; runs on from a third and scores; shivers at Kenma's request, i0118–i0124, i0153, i0184–i0191 | Several quicks are dug, i0061, i0078, i0126 | ACTION: a reception becomes a run-up | 4.6; 4.8; 4.9 |
+| HQ-CS-0447 | Kageyama | Sets in the jump out of a run and across the whole net; needs no perfect pass; thinks that he understands Kenma's lure; tells Hinata not to be content with receiving, i0066–i0067, i0079–i0084, i0119, i0160 | His own thought during the last serve is not given | CONTINUED | 4.3; 4.4; 4.6; 4.8 |
+| HQ-CS-0448 | Azumane | Scores twice with the late hit, is dug behind the end line and at the soft ball; admits that he was frightened; will not promise not to tire, i0098–i0100, i0126–i0150 | How far the last late hit was chosen is open | REVEALED: a fear named on the day itself | 4.5–4.7 |
+| HQ-CS-0449 | Sawamura | Scores from the back row; warns that a ball is not yet down; one of the two under the last ball, which he takes upon himself, i0086, i0116, i0167, i0170 | None | CONTINUED | 4.4; 4.6; 4.8 |
+| HQ-CS-0450 | Tanaka | Is relieved of the perfect pass; is blocked; misses a serve; takes the last ball upon himself, i0079–i0082, i0123, i0125, i0170 | None | CONTINUED | 4.4; 4.6; 4.8 |
+| HQ-CS-0451 | Nishinoya | Takes the first slow ball overhand and dives in vain for the second; gives a rule for short serves, i0163, i0166–i0167, i0179 | None | CONDUCT | 4.8; 4.9 |
+| HQ-CS-0452 | Lev | Holds his arms still; hits over two blockers; serves short with an intention and is praised for the place, i0058, i0064, i0107, i0121, i0125 | Misses two serves, i0074, i0125; Tsukishima alone speaks of calm | CONTINUED | 4.3–4.6 |
+| HQ-CS-0453 | Yaku, Yamamoto, Fukunaga, Kai | Dig ball after ball; Yamamoto behind the end line, Fukunaga under the soft hit, i0058, i0078, i0131, i0140, i0156–i0158, i0162–i0164 | Yamamoto loses the first serve of Yamaguchi, i0034 | CONTINUED | 4.3–4.8 |
+| HQ-CS-0454 | Nekomata, Naoi | See Kenma grow with his opponents and be active, i0109, i0180 | None | CONTINUED | 4.5; 4.9 |
+| HQ-CS-0455 | Ukai Keishin | Is shaken that one showing sufficed; smiles at a shared error; reads Kageyama's set as a message, i0135, i0170, i0190 | The message is his reading | CONTINUED | 4.7–4.9 |
+| HQ-CS-0456 | Shimizu | Thinks that her team attack because they like it, and then that even this pride is used, i0142, i0171 | Both are thoughts | REVEALED | 4.7; 4.8 |
+| HQ-CS-0457 | Daishō | Knows why he dislikes Tsukishima; explains Nekoma to Mika, i0024, i0026 | None | KNOWLEDGE | 4.1; 4.3 |
+| HQ-CS-0458 | Tendō, Goshiki | Watch on a tablet and explain the late hit and the lure, i0093–i0101, i0134, i0145–i0148, i0161 | Tendō's certainty about Kenma is that of a spectator | CONTINUED | 4.5; 4.7; 4.8 |
+| HQ-CS-0459 | Ukai Ikkei | Warns that the claws arrive if one dawdles; picks out Kenma as the brain, i0113, i0175 | None | CONTINUED | 4.6; 4.9 |
+
+### Directed ties
+
+| ID | From → to (updates nnnn) | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0465 | Kuroo ↔ Tsukishima (updates 0435) | “I am his teacher”; advice called provocation; credit given to the pupil; two times thanks and an answer about volleyball | i0020–i0021, i0028–i0029, i0044, i0048–i0049 | 4.1; 4.2; 5 |
+| HQ-REL-0466 | Tsukishima → Yamaguchi (updates 0296) | A man who goes ahead of him, said to Kuroo; raised hands that meet | i0032, i0047 | 4.2; 5 |
+| HQ-REL-0467 | Kenma ↔ Hinata (updates 0459) | Praise and a shared experience; to his own team a sum of points to be reduced; “stay interesting”, and a shiver | i0176–i0177, i0180, i0191 | 4.9; 5 |
+| HQ-REL-0468 | Kageyama → Tanaka (updates 0418) | Relief as a receiver, in rough words | i0079–i0080 | 4.4; 5 |
+| HQ-REL-0469 | Kageyama ↔ Hinata (updates 0451) | A clean reception is a matter of course; a warning; a set that is there when the other runs | i0118–i0119, i0178, i0187, i0190 | 4.6; 4.9 |
+| HQ-REL-0470 | Kageyama ↔ Kenma (updates 0053) | “You do move, then”, and a dry answer; the one understands the other's lure in thought and looks down at him | i0108, i0160, i0190 | 4.5; 4.8; 4.9 |
+| HQ-REL-0471 | Yamamoto ↔ Kenma (updates 0419) | Is told by the one not to lose to Kageyama; the other refuses the comparison and speaks of a line that moves, and is not understood | i0110 | 4.5; 5 |
+| HQ-REL-0472 | Kenma ↔ Lev (updates 0315) | Accepts that the ball was a little low; “a good place” | i0108, i0125 | 4.5; 4.6 |
+| HQ-REL-0473 | Yaku → Lev (updates 0312) | Tells him in plain words not to show off; digs behind him | i0053–i0054, i0058, i0064 | 4.3; 5 |
+| HQ-REL-0474 | Azumane ↔ Sawamura (updates 0392) | A fear admitted; a dry comfort: dug in either case | i0149–i0150 | 4.7; 5 |
+| HQ-REL-0475 | Kenma ↔ Kuroo (updates 0420) | The one says that Karasuno are becoming like Hinata, the other only “hmm”; a sadness once told and not understood | i0171, i0173, i0180 | 4.8; 4.9 |
+| HQ-REL-0476 | Daishō → Tsukishima | Dislike explained by a likeness | i0024 | 4.1 |
+| HQ-REL-0477 | Akane → Alisa (updates 0309) | Teaches her to watch those without the ball | i0019, i0124 | 4.1; 4.6 |
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0398 | 師匠, 師弟 (“teacher”, “master and pupil”); 導, read しるべ (“guide”) | Kuroo of himself; titles of chapters 297 and 298 | i0008, i0020, i0032 | 4.1; 6 |
+| HQ-L-0399 | 面白い (“interesting”) | Akane of all on the court; Tsukishima of volleyball, very rarely; Ukai Ikkei of the match; Kenma of Hinata | i0019, i0049, i0175, i0191 | 4.2; 4.9; 6 |
+| HQ-L-0400 | 僕一人で (“by myself alone”) | Tsukishima, with dots | i0029 | 4.1 |
+| HQ-L-0401 | Aパス (“A pass”) | Kageyama: not needed if the ball would cross the net | i0079 | 4.4 |
+| HQ-L-0402 | お見合い (“a matchmaking meeting”) | The announcer, of a ball that nobody takes (V07 i0030: two claims) | i0168 | 4.8; 6 |
+| HQ-L-0403 | 長所, 利用 (“strong point”, “use”) | The commentator; “use” again in Shimizu's thought, of pride | i0170, i0171 | 4.8; 6 |
+| HQ-L-0404 | 翔陽化 (“turning into Shōyō”) | Kenma, of all Karasuno | i0171, i0172 | 4.8 |
+| HQ-L-0405 | 嫌い, きらい (“dislike, cannot stand”) | Tendō of a hit; boxes over both teams; the title of chapter 303 | i0128, i0133, i0151 | 4.7; 6 |
+| HQ-L-0406 | 来い (“come”) | Lettering over Nekoma's defenders, three times in one rally | i0127, i0137, i0144 | 4.6; 7 |
+| HQ-L-0407 | 秩序, 無秩序 (“order”, “disorder”) | The title of chapter 299; a camp guest gives the sense in other words | i0051, i0068 | 4.3 |
+| HQ-L-0408 | ゲームクリア (“game clear”) | Kenma as a boy: sadder than “game over” | i0173 | 4.9 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0097 | Kenma, Kuroo | A room, a finished game, shrimp crackers | The one lies face down and is sad, the other wants to play another game | i0173 |
+| HQ-O-0098 | Akane, Alisa | Two spectators, one of whom teaches the other to watch | Attention to those without the ball as a pleasure | i0019, i0124 |
+| HQ-O-0099 | Karasuno | A break in which a task is divided | Six speak in turn, nobody mentions the lost ball | i0177–i0179 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0090 | Kenma (extends HQ-MC-0088) | Calculation, a run, a comparison refused, praise, a request, a childhood sadness | What he feels after a match | NOT_ASSESSED for modelling |
+| HQ-MC-0091 | Kuroo | Teaching across the net, mockery, a boy who does not understand | What defeat or retirement would mean to him, in his own words | NOT_ASSESSED for modelling |
+| HQ-MC-0092 | Tsukishima | A judgement on volleyball, thanks, a sentence about a friend | A reason of his own; his thought about the fault | NOT_ASSESSED for modelling |
+
+### Moved out of the root view
+
+Text of the current view at the end of V33, replaced there under `HQ-TX-0034`, word for word, with links adapted to this folder.
+
+- Tie of Atsumu: scolds his brother, who trusts the ball and not the man (V29 i0052), teases him before a serve that goes out (V31 i0079), and serves at the libero's weakness;
+- Tie of Nishinoya: explains Hinata's jump by his certainty, which the two are not shown to hear; credits the block with a dig of his own, and Hinata with having known where to stand (V27 i0069); is told his old habit and the step by Kinoshita and points at him after the point (V31 i0119, i0177, i0183); is not told that Kinoshita wants to beat him, nor what he had hoped for
+- State of Kinoshita: Kinoshita, who was not content (0333, 0367), is received again, calls his hope to be a hero a mistake, shouts the step
+- State of Ukai: hides his wish for his grandfather (0347), who is not very well (0348), turns the order once more for the third set (0387, 0411),
+- State of Osamu: Osamu puts knowledge in the place of trust (0372) and measures his love for the game as a little less (0414), and finds after
+- State of Riseki: Riseki, booed and then sent in to try something, serves an ace
+- Head of the view: with the page of the ruby for each full name and the pages behind each tie, are kept word for word
+- State of Sugawara and Ennoshita: he and Ennoshita (0187) look after the others' calm (0320, 0369), and Ennoshita trusts Tanaka (0386).
+- State, opening: Karasuno have beaten Inarizaki and lead 2–3 in the first set against Nekoma.
+- State of Tanaka: Tanaka calls himself ordinary, calls again and wins the first set (0381); wary of his good form he asks for fewer balls, is refused, and scores down the line (0417); at the end he is blocked, and nobody blames him (0428).
+- State of Nishinoya: Nishinoya, aimed at by Atsumu, loses points to his float (0382), finds that he is afraid, tells the team, and passes one cleanly with raised hands (0400); in V29 he had dug a hit down the line (0364); against Nekoma he sets from a jump (0430).
+- State of Sawamura and Azumane: Sawamura, who dreamt that he was the club alone (0319), has scored from the back row and Azumane from far behind the net (0383); the one digs Suna at the second try (0412), the other says what he cannot do and scores three times after it (0402); in the third set the one finds that he is there to take points (0421), the other serves at a hundred per cent, once out and once an ace (0422); Azumane waits in the air and scores (0427), Sawamura does not want to lose to the younger either (0429).
+- State of Hinata: has reached two hits with the body (0326), jumped higher and forgotten to hit (0342), found a means in the block that he had hated most (0360), is glad of others' points (0385), reads a short toss (0410), and receives a hard hit cleanly, plays a ball over with his foot and brings up Suna's hit (0419), passes one very high at match point, stops the last quick with Kageyama, and calls out to Kenma that this match has no “once more” (0424).
+- State of Kageyama: Kageyama, reaching 337 cm (0284), says that he does not get others' feelings (0312), measures each ball (0327), thinks that the sets will not fit the higher jump (0343), demands a ball of Tsukishima (0361) gives Tanaka the last one (0385), serves, sets a first touch and stops Ojiro alone (0409), and refuses Tanaka relief and leaves him the choice of course (0418); he runs down a lost pass and pushes a ball over himself (0425).
+- State of Shimizu and Yachi: Shimizu has claimed the front line for one hour (0317), and Yachi caught her bag (0318).
+- State of Atsumu: Atsumu imitates what he finds cool (0371), finds the libero's weakness (0389) is held to the float by Kita (0407), and has wanted to let others hit since he was a boy (0413), and will set for Hinata some day (0434);
+
+The sign ¦ stands for the border of a table cell.

@@ -271,3 +271,85 @@ Text of the current view at the end of V32, replaced there under `HQ-TX-0033`, w
 - Questions: What V31 and V32 answer and leave open: section 11 of their readings ([V31](../readings/HQ_COL_V31_READING.md), [V32](../readings/HQ_COL_V32_READING.md)).
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 34
+
+Arguments are in the [volume reading](../readings/HQ_COL_V34_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V34 unless marked V01 to V33.
+
+Quotations are EXACT_VERIFIED on the still image, enlarged where lettering was small, 2026-12-28.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0789 | i0020–i0021, i0040–i0044 | STATEMENT, OBSERVATION | Kuroo's 「師匠ですから…」 (“I am his teacher, after all…”) and 「手は前っつったでしょ/ノブカツくん」 (“I told you, hands forward, / Nobukatsu-kun”); the advice stands in the panel when Tsukishima blocks Fukunaga; Yaku blames Kuroo | 3; 4.1; 4.2 |
+| HQ-E-0790 | i0028–i0029, i0032 | STATEMENT | Tsukishima: 「僕一人で勝とうなんて1mmも思ってません」 (“I don't think for one millimetre of winning by myself alone”); of Yamaguchi: 「あいつは僕の先を行く男なんで」 (“because he is a man who goes ahead of me”) | 4.1; 4.2 |
+| HQ-E-0791 | i0033–i0034, i0037–i0038 | OBSERVATION, THOUGHT by position | A claimed serve flies off Yamamoto's arm; the second is passed, 「十分」 (“that is enough”) for the blocker | 4.2; 8 |
+| HQ-E-0792 | i0048–i0049 | STATEMENT | Kuroo asks how volleyball is these days; 「極/たまに/面白いです」 (“extremely / once in a while / interesting”) | 4.2 |
+| HQ-E-0793 | i0058–i0064 | OBSERVATION, THOUGHT | Lev's still arms; 「以前とは違う落ち着きがある」 (“there is a calm in him that was not there before”); Hinata's 「―だめだ/こっちは/だめだ」 (“– no good / this side / is no good”) and the dig on the other side; 「ストレートを/2枚で/締めろ…!!」 (“the straight / with two / close it…!!”) | 4.3; 9 |
+| HQ-E-0794 | i0066–i0069, i0079–i0087 | OBSERVATION, STATEMENT | Kageyama's sets out of a run; 「アタックライン近辺に上げてもらえれば十分です」 (“If you get it up somewhere near the attack line, that's plenty”) | 4.3; 4.4 |
+| HQ-E-0795 | i0087–i0089 | Boxes, speaker open | Kenma cannot help wanting to pluck off the crow's feathers | 4.4 |
+| HQ-E-0796 | i0102–i0110 | THOUGHT, OBSERVATION, STATEMENT | Kenma's cool estimate, his run, and three explanations, among them his own of a line that 「少し更新されるよね」 (“gets updated a little, doesn't it”) | 4.5 |
+| HQ-E-0797 | i0118–i0125 | OBSERVATION, THOUGHT, STATEMENT | Two serves at Hinata, both received; the second keeps him out of the attack; Akane explains it, Kenma praises the place | 3; 4.6; 9 |
+| HQ-E-0798 | i0098–i0100, i0129–i0135 | OBSERVATION, STATEMENT | Azumane's late hit scores once; at the next Kenma and Yamamoto stand a step deeper; Ukai is shaken that one showing was enough | 3; 4.5–4.7 |
+| HQ-E-0799 | i0138–i0150 | THOUGHT, OBSERVATION, STATEMENT | 「でも〝後ろを守れば〟/〝前が空く〟」 (“but ‘if you guard the back’ / ‘the front is open’”), the soft ball dug, the third ball down; Azumane admits that he 「ビビった」 (“got scared”) | 4.7 |
+| HQ-E-0800 | i0158–i0161 | OBSERVATION, THOUGHT, STATEMENT | Kenma's one hand, Tsukishima's press, the fault; Kageyama's 「昨日の宮さんと同じ」 (“the same as Miya-san yesterday”); Tendō's judgement; 「これとくいかも」 (“I might be good at this”) | 4.8; 9 |
+| HQ-E-0801 | i0162–i0168 | OBSERVATION | Nishinoya takes a slow ball without a call after 「チャンスボォール!!!」 (“free ball!!!”); after the same shout the next falls between Sawamura and Tanaka | 4.8; 8; 9 |
+| HQ-E-0802 | i0168–i0171 | STATEMENT, THOUGHT | 「お見合い」 (“a matchmaking meeting”); 「孤爪君に/長所を利用された」 (“by Kozume / their strong point was used”); 「俺だった」 (“it was mine”); Shimizu on pride as an object of use; Kenma: Karasuno are 「翔陽化してきてるよね」 (“turning into Shōyō, aren't they”) | 3; 4.8 |
+| HQ-E-0803 | i0173, i0191 | OBSERVATION, STATEMENT | 「…ゲームオーバーより/ゲームクリアの方が悲しい…」 (“Worse than ‘game over’ / is ‘game clear’, that's sadder…”); 「面白いままで居てね」 (“stay interesting, won't you”) | 4.9 |
+| HQ-E-0804 | i0176–i0180 | STATEMENT | Kenma praises Hinata's receiving; Karasuno name the aim and divide the work; Kenma: 「翔陽がいつも10点決めてるところから/2・3点でも削れればいいんだ」 (“from the ten points Shōyō always makes / it's enough if we can shave off even two or three”) | 3; 4.9; 9 |
+| HQ-E-0805 | i0184–i0190 | OBSERVATION, STATEMENT | Hinata receives a short serve, runs on along the net and scores; Ukai reads Kageyama's set as a wordless message | 3; 4.9; 9 |
+| HQ-E-0806 | the pages named in the table of section 8 | OBSERVATION | Of five own claims one fails and four hold; no named player is crossed by another; the slow ball at i0167 falls without a call | 8; 9 |
+
+Earlier pages reopened for these rows and for the reading: V04 i0165 to i0167, i0186; V07 i0029, i0030; V10 i0163, i0171 to i0174; V19 i0133, i0134; V22 i0040, i0153, i0154; V23 i0071, i0102; V24 i0154 to i0156; V28 i0017; V29 i0035; V30 i0024, i0154; V31 i0024, i0054, i0055; V32 i0056, i0107 to i0109; V33 i0042, i0105, i0150, i0182, i0185.
+
+### Claims
+
+No claim is new or gets a new version. One proposal was considered and refused; it has no number (HQ-R-0502).
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0491 | HQ-C-0048.v6 | PRESERVE with an addition; tests not met. Fourth volume of the block V31 to V35 | Principal, specialist and reviewer agree on one table, section 8 of the reading: of five own claims with a second player near, one fails (i0033–i0034) and four hold (i0082, i0097, i0118, i0121). The ball at i0167 falls between two without any claim. A shout that announces a slow ball names nobody; after it such a ball is once taken (i0163) and once falls | HQ-E-0801, 0806 |
+| HQ-R-0492 | HQ-C-0047.v9, HQ-C-0040.v13 | PRESERVE; tests not met | 0047: unfavourable, a side is given up because of a hand, and the ball is dug on the other (i0060–i0061); one failure is no series, and no hand is named as an aim. 0040: quicks are kept up or touched at i0025, i0061, i0078 and i0126; the run along the net scores with Tanaka on the way to the left, and nobody is shown held by him (i0185–i0188) | HQ-E-0793, 0805 |
+| HQ-R-0493 | HQ-C-0065.v6 | PRESERVE; tests not met | Mixed: he is in the line of Kuroo's hit, and the ball flies off his arms (i0153–i0154). The serves he receives test no look at a hitter. Kenma confirms the progress (i0176) | HQ-E-0797, 0804 |
+| HQ-R-0494 | HQ-C-0038.v5 | PRESERVE with a note; test not met | The nearest case so far: Kenma had seen Miya's ball above the net from the stand (V32 i0056), and one like it gives set point, not the set; his hand decides, not the knowledge alone. Beside it Azumane's knowledge of the step to the rear, right and of no use (i0138–i0141) | HQ-E-0799, 0800 |
+| HQ-R-0495 | HQ-C-0063.v1 | PRESERVE; test not met | With Yaku behind him Lev's arms are still (i0058, i0063–i0064); the order to close one side favours the rival. V28 i0017 is weak evidence, for that ball scores | HQ-E-0793 |
+| HQ-R-0496 | HQ-C-0058.v4 | PRESERVE with a note; test not touched | Azumane's hits from imperfect passes score at i0099 and i0147 and are dug at i0084, i0130, i0140 and i0157; “I am unable to promise that” is a joke (i0150) | HQ-E-0798, 0799 |
+| HQ-R-0497 | HQ-C-0018.v10, HQ-C-0010.v14 | PRESERVE; tests not met | 0018: touched. He waits for praise for a reception, repeats the warning against being content with it, and makes a hit of the third (i0118, i0178, i0184–i0188). 0010: only scolding, no word of trust | HQ-E-0797, 0805 |
+| HQ-R-0498 | HQ-C-0008.v9 | PRESERVE; test not met | A shared error costs a set and no match; two claim it, and Ukai smiles (i0170) | HQ-E-0802 |
+| HQ-R-0499 | HQ-C-0012.v15, 0014.v14, 0033.v2, 0035.v15, 0067.v2 | PRESERVE; tests not met | 0012: Kageyama lowers his demand on Tanaka as a receiver; no demand on a second hitter is stated (i0079–i0080). The others are not touched | HQ-E-0794 |
+| HQ-R-0500 | HQ-C-0045.v6 | PRESERVE; test not met | “Once in a while interesting” is a judgement on volleyball; the wish of V21 is told to nobody, and no word falls between the brothers | HQ-E-0792 |
+| HQ-R-0501 | Dormant HQ-C-0039.v2, 0041.v2, 0043.v2, 0054.v1, 0056.v5, 0060.v3, 0062.v3 | PRESERVE as dormant; not touched | Daishō speaks as a judge of the game, not of provocation (i0024, i0026) | None |
+| HQ-R-0502 | A proposal without a number: Nekoma win the turning points by making use of what Karasuno do well | NOT ENTERED | It could hardly fail, since every error of a strong side can be put down to a strength; it is the plot of one set; only the serves are Kenma's own stated aim. HQ-C-0061 was the same thought and was refused in V22 (HQ-R-0323). A trail for checkpoint 07: V04 i0166–i0167, V22 i0040, V30 i0154, V34 | HQ-E-0797, 0800, 0802 |
+| HQ-R-0503 | Questions left by V33 | ANSWERED IN PART | Answered: whom Kenma sets, and that his zeal lasts; who dislikes Tsukishima, and why, Daishō (i0024). Open: a high ball of Hinata's as a means to gain time, and Kenma's word after the match. Section 11 of the reading | HQ-E-0796, 0804 |
+
+Propagation: the short forms of HQ-C-0038, 0047, 0048, 0058 and 0063 in the root view name the new cases; versions, tests and confidence are unchanged. HQ-DEP-0023 stays as it is.
+
+### Disputes
+
+HQ-D-0001: new open cases i0087–i0089, i0131, i0150–i0151 and i0177 (HQ-VR-0131); callers without a tail are listed in section 8 of the reading. The others: no new evidence.
+
+### Forecasts
+
+Frozen before the unit was opened (`freeze.md` of the principal). Prior familiarity makes their credit small.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0161 | Nekoma find an arrangement against Hinata that is explained on the page, and his attack is held for a stretch | He scores freely, and Nekoma's gain lies elsewhere | In part: the serves at him are explained (i0124, i0178, i0180); the hold is shown for one rally, and the next serve of the kind fails (i0184–i0188) |
+| HQ-F-0162 | The first set is finished in this volume, with a rally of more than ten pages | Several short points and jumps in the score | Supported: i0168; i0126–i0148 |
+| HQ-F-0163 | Kenma's staying power or interest is made a subject again by somebody of Nekoma | The subject rests until the end of the match | Supported for the interest (i0109–i0110, i0180); staying power is not mentioned |
+| HQ-F-0164 | Tsukishima and Kuroo are brought face to face as pupil and teacher | Tsukishima's matter with Kenma goes on instead | Supported: i0020–i0021, i0040–i0049 |
+| HQ-F-0165 | Hinata's receiving or his high first ball leads to a point of Karasuno's | It is used without a point, or not found | Supported for the receiving: i0118–i0119, i0184–i0188; the same means also costs a point (i0121–i0123) |
+
+### Moved out of the root view
+
+Text of the current view at the end of V33, replaced there under `HQ-TX-0034`, word for word, with links adapted to this folder.
+
+- Proposals without a number: (HQ-R-0360, 0377, 0430, 0440, 0449, 0465, 0477, 0489)
+- Open disputes, HQ-D-0001: the cases of V19 to V33 are listed in the partitions, last V32 i0040, i0050, i0067, i0118, i0166, i0176–i0177 and V33 i0025, i0041, i0048, i0058, i0134, i0180, i0183;
+- Forecasts: HQ-F-0001 to HQ-F-0160 are closed and none is open.
+- Questions: What V31 to V33 answer and leave open: section 11 of their readings ([V31](../readings/HQ_COL_V31_READING.md), [V32](../readings/HQ_COL_V32_READING.md), [V33](../readings/HQ_COL_V33_READING.md)).
+
+The sign ¦ stands for the border of a table cell.
