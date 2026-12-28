@@ -283,7 +283,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Erwin Smith](characters/index/attack-on-titan.md#erwin-smith) | Attack on Titan manga | `attack-on-titan:erwin-smith@manga` | — |
 | [Eve](characters/index/birdie-wing.md#eve) | Birdie Wing television anime | `birdie-wing:eve@television-anime` | Evangeline F. Kimishima; Eve Aleon; Evangeline Barton; イヴァンジェリン・バートン; イヴ |
 | [Evileye](characters/index/overlord.md#evileye) | Japanese light novels | `overlord:evileye@japanese-light-novels` | イビルアイ |
-| [Fami](characters/index/chainsaw-man.md#fami) | Japanese main manga | `chainsaw-man:fami@japanese-manga` | キガ; Kiga |
+| [Fami](characters/index/chainsaw-man.md#fami) | Japanese main manga (named Kiga in the story until V21 reveals her as the Death Devil) | `chainsaw-man:fami@japanese-manga` | Death Devil; キガ; 死の悪魔; Kiga |
 | [Fanbook Medusa dungeon owner](characters/index/konosuba.md#fanbook-medusa-dungeon-owner) | Original light-novel continuity, bounded source-specific study | `konosuba:fanbook-medusa-dungeon-owner@original-light-novel` | — |
 | [Feit](characters/index/konosuba.md#feit) | Original light-novel continuity, bounded character study | `konosuba:feit@original-light-novel` | Faitifore; ふぇいとふぉー; フェイトフォー |
 | [Felt](characters/index/re-zero.md#felt) | Re:Zero main light novel | `re-zero:felt@light-novel` | — |
