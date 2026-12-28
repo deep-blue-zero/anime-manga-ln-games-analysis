@@ -43,6 +43,10 @@ sequential_execution:
   confirmation_between_units: false
   run_state: completed
   evaluation_readiness: ACCEPTED
+character_evaluation:
+  state: HOLD
+  reason: Independent blind sequential reread, comparative audit and final authorship in progress.
+  release_when: Independent audit, material corrections, final analytical products and dependent character evidence are accepted and integrated into main.
 source_admission: ACCEPTED_THROUGH_AFS-JP-TWILIGHT-W01
 run_authorization: OWNER_AUTHORIZED_20261228
 execution_profile:
