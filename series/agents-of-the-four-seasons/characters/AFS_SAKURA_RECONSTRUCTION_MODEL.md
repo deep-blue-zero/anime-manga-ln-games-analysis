@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Himedaka Sakura: reconstruction model"
 artifact_id: AFS_SAKURA_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -21,7 +21,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 # Himedaka Sakura: reconstruction model
 
-This model describes how Himedaka Sakura, attendant guard of the Agent of Spring, can be expected to act and speak at the time of the eighth book. Most of its evidence comes from the ten months between February and October of Reimei 20, when she is nineteen and then twenty. The two latest books show her in few of the scenes read, mostly at work. Numbers such as S22 refer to the neutral list of her occasions, and rules that lost ground over time carry their period.
+This model describes how Himedaka Sakura, attendant guard of the Agent of Spring, can be expected to act and speak at the time of the eighth book. Most of its evidence comes from the nine months from February to October of Reimei 20, when she is nineteen and then twenty. The two latest books show her in few of the scenes read, mostly at work. Numbers such as S22 refer to the neutral list of her occasions, and rules that lost ground over time carry their period.
 
 This model showed no dependable advantage in its test. Two scenes of the eighth book were withheld from its author, and readers who had either the model alone or a page of facts of about 1,000 words distributed 100 points among fixed alternatives. For the two persons of Spring together, the true answer to ten questions about conduct received 48 points on average with the models and 49 with the fact pages; the first choice was right 8 times with the models and 9 times with the fact pages. For Sakura alone the model did worse, with 48 against 54 points and 4 of 5 first choices against 5 of 5, too few to show a difference; neither reader abstained on the question that the text leaves open. In a later comparison by a judge who knew the outcomes, no rule earned promotion. R6 had expected a rough word where she hides her face and says nothing, and it has been reworded from the visible text; R2 and R3 have been narrowed. What agreed with the two scenes came from her states and dispositions and not from a numbered rule.
 
