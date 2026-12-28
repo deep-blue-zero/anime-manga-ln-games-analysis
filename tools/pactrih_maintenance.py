@@ -29,6 +29,7 @@ from typing import Any, Iterable, Mapping, MutableMapping, Sequence
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pactrih_scale as scale  # noqa: E402
 import pactrih_successors as successors  # noqa: E402
+from character_evaluation_hold import evaluation_holds, holds_by_project  # noqa: E402
 from character_index_core import (  # noqa: E402
     FULL_COMMIT_RE,
     UNICODE_VERSION,
@@ -1308,6 +1309,19 @@ def work_queue(state: State, since: str | None, today: dt.date, policy: Mapping[
                 for item in row["evidence"] if item["review_state"] == "REVIEWED"),
             "namespace_profiles": represented[subject.split(":")[0]],
         })
+    # A project still writing its evidence asks scoring to wait. The check that a
+    # published score survives changed evidence goes on; new judgments do not.
+    held = evaluation_holds(state.snapshot, {
+        subject: evidence_roots(row) for subject, row in state.discovery.items()})
+    waiting, items = items, []
+    for item in waiting:
+        holds = held.get(item.get("analysis_subject_id") or (item.get("profile_id") or "").split("~")[0])
+        if not holds:
+            items.append(item)
+        elif item.get("evidence_state") == "EVIDENCE_CHANGED" and item["recorded_state"] != "REASSESSMENT_REQUIRED":
+            items.append({**item, "evaluation_hold": holds})
+        else:
+            suppressed["EVALUATION_HOLD"] += 1
     leads = unenrolled_leads(state, since) if since else []
     bank = (decode_json(state.maintenance[ANCHOR_BANK_PATH], ANCHOR_BANK_PATH)
             if ANCHOR_BANK_PATH in state.maintenance else {"anchors": []})
@@ -1323,6 +1337,7 @@ def work_queue(state: State, since: str | None, today: dt.date, policy: Mapping[
         "schema": "pactrih/work-queue/v1", "commit": commit, "since": since, "method": state.method,
         "counts": dict(sorted(Counter(item["reason"] for item in items).items())),
         "suppressed": dict(sorted(suppressed.items())),
+        "evaluation_holds": holds_by_project(held),
         "calibration": due, "unenrolled_leads": leads, "items": items,
     }
 
