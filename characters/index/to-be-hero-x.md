@@ -73,9 +73,11 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `dragon-boy-e21-e22-direct-av-review`: ANIME EPISODE TBHX-S01E21, TBHX-S01E22; continuity `to-be-hero-x-animated-series`
   - `dragon-boy-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`13-dragon-boy-smile-pain-fear-and-punitive-heroism` — 13 DRAGON BOY SMILE PAIN FEAR AND PUNITIVE HEROISM](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md)
+  - [`tbhx-e21-e22-direct-av-review` — E21-E22 direct Mandarin WEB review, S2–S6, S17–S19, S28–S41](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#6-what-comes-back)
 
 <a id="ghostblade"></a>
 
@@ -239,10 +241,12 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `original-nice-e19-e20-direct-av-review`: ANIME EPISODE TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
+  - `original-nice-e21-e22-direct-av-review`: ANIME EPISODE TBHX-S01E21, TBHX-S01E22; continuity `to-be-hero-x-animated-series`
   - `original-nice-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`06-lin-ling-nice-moon-and-the-replacement-hero` — 06 LIN LING NICE MOON AND THE REPLACEMENT HERO](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R10, R11, R12, R13, R21, R26](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
+  - [`tbhx-e21-e22-direct-av-review` — E21-E22 direct Mandarin WEB review, S8–S11, S21–S27, S49–S50](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#6-what-comes-back)
 
 <a id="queen"></a>
 
@@ -295,9 +299,11 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `smile-e21-e22-direct-av-review`: ANIME EPISODE TBHX-S01E21, TBHX-S01E22; continuity `to-be-hero-x-animated-series`
   - `smile-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`13-dragon-boy-smile-pain-fear-and-punitive-heroism` — 13 DRAGON BOY SMILE PAIN FEAR AND PUNITIVE HEROISM](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md)
+  - [`tbhx-e21-e22-direct-av-review` — E21-E22 direct Mandarin WEB review, S7–S9, S13–S19, S30](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#6-what-comes-back)
 
 <a id="wang-nuonuo"></a>
 
@@ -352,9 +358,11 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `x-e21-e22-direct-av-review`: ANIME EPISODE TBHX-S01E21, TBHX-S01E22; continuity `to-be-hero-x-animated-series`
   - `x-reviewed-corpus`: ANIME EPISODE: Dedicated subject-specific analysis in a canonical Phase-3 character synthesis over the first-season S01E11–E24 scope declared by the artifact, with the E09/E24 coin-donor audit within its still-frame and text limits. Earlier holders of the X rank, the office itself and Zero are not covered by this row.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`15-x-zero-godhood-fate-and-the-limit-of-public-will` — 15 X ZERO GODHOOD FATE AND THE LIMIT OF PUBLIC WILL](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/15_X_ZERO_GODHOOD_FATE_AND_THE_LIMIT_OF_PUBLIC_WILL.md)
+  - [`tbhx-e21-e22-direct-av-review` — E21-E22 direct Mandarin WEB review, S12–S14, S49–S51](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#6-what-comes-back)
 
 <a id="xiao-yueqing-moon"></a>
 
