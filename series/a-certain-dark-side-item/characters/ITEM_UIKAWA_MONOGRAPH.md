@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Uikawa Kyūsaku, DIY Garage through V07"
 artifact_id: ITEM_UIKAWA_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -96,6 +96,8 @@ The soundest expectation in a comparable dispute over a failed invention is that
 
 ## Evidence and review
 
+**2026-12-28 · 1.1.** The groceries occupy both hands. The later recollection very likely concerns the researcher who has already appalled Kinuhata (V05/04.518–529, V05/04.625–646, V07/04.45–49). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
+
 **Standalone · 2026-12-28 · V07.** Pass. One reader caught an ambiguity between Mugino and the Voice about whose survival is in doubt. A fresh reading after naming the lost contact, and another after a sentence repair about the next trial, recovered all nine answers. The observers agreed on the limits of an analogy from armed intruders to customers. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
 *New case for question 8.* At the laboratory, a potential customer objects that a demonstration has harmed a bystander, then identifies a flaw in the comparison of two designs. Which parts of the objection would Uikawa be likeliest to pursue?
@@ -107,8 +109,8 @@ The soundest expectation in a comparable dispute over a failed invention is that
 | 3 · Reasoning | He broadens the explanation from sight to sensation. Scores might help him select among versions without explaining the contribution of the human subjects (V05/04.560–565, V05/04.575–580, V05/04.607). |
 | 4 · Speech | He asks permission, gives thanks and readily adopts the manner of an instructor explaining something to juniors. He returns Kinuhata’s own question with a change of subject. The last threat has a curiously conventional air (V05/04.529–557, V05/04.625–631, V05/04.735–740). |
 | 5 · Relationships | Frenda asks about procurement and he refers her elsewhere. Mugino answers his implied claim to another trial on behalf of those he has used up. The customers who apparently wanted him dead bought different equipment (V05/04.598–624, V05/04.731–756, V05/05.457–470). |
-| 6 · Ordinary life | Repair work, bags of food, news of a divorce and a cleaner. The comparisons to ordinary occupations do little to fill the gaps in his home life (V05/04.450–455, V05/04.525–529, V05/04.557–560). |
-| 7 · Change | An explanation changes and a request persists. It is probably Kinuhata’s opinion of him that changes so strikingly in the later recollection (V05/04.518–529, V05/04.575–580, V05/04.731, V07/04.44–50). |
+| 6 · Ordinary life | Repair work, groceries, news of a divorce and a cleaner. The comparisons to ordinary occupations do little to fill the gaps in his home life (V05/04.450–455, V05/04.525–529, V05/04.557–560). |
+| 7 · Change | An explanation changes and a request persists. Kinuhata entertains the idea of technical greatness and recoils from his work in the same visit. The revulsion persists in a later recollection very probably of him (V05/04.518–529, V05/04.575–580, V05/04.625–646, V05/04.731, V07/04.44–50). |
 | 8 · Comparable case | An injury that exposed the flaw might hold his attention on both counts. Expect a stronger interest in physical consequences than in redress. His response to an ordinary customer is unknown (V05/04.529–543, V05/04.607–631, V05/04.640–653, V05/04.731). |
 | 9 · Where to stop | Composure does not settle his experience of fear. The last judgment of his death as a release from suffering belongs to Mugino (V05/04.535–543, V05/04.735–756). |
 
