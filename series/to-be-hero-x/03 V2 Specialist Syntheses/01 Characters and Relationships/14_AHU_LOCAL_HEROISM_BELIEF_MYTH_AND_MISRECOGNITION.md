@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 14
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E23-E24 with E23 targeted motion evidence and E24 full motion audit; E21-E22 used only for causal context around Original Nice, Smile, and X
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E23-E24 with E23 targeted motion evidence and E24 full motion audit; E21-E22 used only for causal context around Original Nice, Smile, and X, and E21–22 in TBHX-AV-E21-001 S1–53
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH13
@@ -103,6 +103,7 @@ supporting_evidence_artifacts:
 - TBHX_V2_E23_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E24_VISUAL_MICROSEQUENCE_LEDGER.md
 - TBHX_V2_E24_VIDEO_EVIDENCE_AUDIT.md
+- TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
 - 12_LITTLE_JOHNNY_BIG_JOHNNY_FAMILY_MONSTERHOOD_AND_RECOGNITION.md
@@ -111,7 +112,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-08-17
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 ---
 
 # A-Hu: Local Heroism, Belief, Myth, and Misrecognition
@@ -1013,11 +1015,13 @@ The Commission can rank A-Hu while the surrounding culture continues to treat do
 
 E23 deliberately places two manufactured hero identities in the same crisis.
 
+**Revision AV-2026-12-28H.** In [E22 S26](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) Shang De claims to have made Nice’s perfect persona with Fear. His insistence on authorship matters to the contrast with the neighbours’ project. The means of production remain his account.
+
 ### Original Nice
 
 `authentic aspiration`
 → `managerial colonization`
-→ `Fear-engineered perfection`
+→ `an employer's claim of engineered perfection`
 → `corporate enforcement labor`
 → `identity defense`
 → `uninhabitable role`.

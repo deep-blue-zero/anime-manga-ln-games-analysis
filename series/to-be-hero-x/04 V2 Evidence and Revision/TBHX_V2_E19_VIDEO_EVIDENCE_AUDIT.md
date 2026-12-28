@@ -4,6 +4,8 @@ artifact_type: evidence_audit
 scope: E19
 generation: V2
 status: active_provisional
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 source_boundary: Episode 19 supplemental video evidence only; Clip 01 covers the E-Soul vs. Ghostblade pod-chamber fight; E20 excluded
 supersedes: []
 superseded_by: []
@@ -15,6 +17,8 @@ audit_clip_count: 4
 ---
 
 # To Be Hero X V2 — Episode 19 Motion-Dependent Video Evidence Audit
+
+> **Current reading · AV-2026-12-28H.** For later corrections see [the direct review, R2–11](Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) and [its receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md). Wang Yi learns from Nuonuo. Separate the raised blade and early displacement from the later act of protection. Little Johnny holds his son. The earlier audit below retains its own evidence boundary.
 
 ## 0. Responsibility
 

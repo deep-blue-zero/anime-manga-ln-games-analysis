@@ -11,13 +11,13 @@ status: canonical
 source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; targeted WEB listening and native caption checks in §14, including E01 and E10 under TBHX-AV-E01-001 and TBHX-AV-E08-001
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
-targeted_revision: AV-2026-12-27G extends AV-2026-12-21A through AV-2026-12-27F, Mandarin WEB listening and native text checks
+targeted_revision: AV-2026-12-28H extends AV-2026-12-21A through AV-2026-12-27G, Mandarin WEB listening and native text checks
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
 naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 ---
 
 # Chinese Language, Voice, and Naming Ledger
@@ -270,7 +270,7 @@ This network depends heavily on chosen kinship and familiar address. `小强 / �
 
 ### Smile, Liang Long / Dragon Boy, and Nice
 
-Their language turns performance technique into psychological command: smile, perfection, cheapness, fear, pain, garbage, cleanup. Smile’s imposed smile and Nice’s perfect image reveal how a professional instruction can become a condition of continued selfhood. Liang Long’s punitive language converts injury into doubled repayment and treats Fear as the only damage that counts.
+Their language turns performance technique into psychological command: smile, perfection, cheapness, fear, pain, garbage, cleanup. Smile’s imposed smile and Nice’s perfect image reveal how a professional instruction can become a condition of continued selfhood. Liang Long’s punitive language converts injury into doubled repayment and counts even Fear as damage (S28).
 
 ### A-Hu / Ahu
 
@@ -437,6 +437,18 @@ Use [R1–30](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 - **Administration and conspiracy.** The official asks for research, `抑制信赖值` (“suppress Trust Value”). Preserve `平均水平` (“an average level”) and `也` (“also”) at W454–471. Micky's `如果任务失败` (“if the mission fails”) comes before the insert, his talk of using the media to make MG answer for the deaths after it. Micky names `岩风` (Yan Feng). The next pronoun most likely credits him with creating Zero. Compare Japanese 122 and DB 258 *Yan Fung* at B714.789. Yan Mo addresses Zero in the undertaking to revive him, W888–891 (R14, R16–20, NM-078).
 - **Familiarity.** Little Johnny calls the man he offers to cover `老默` (“Lao Mo”, familiar form of Ghostblade) at W719–721. Preserve this spelling at the rescue too. The claim `正巧不导电` (“happened not to conduct electricity”) concerns the gift made before departure, W1241–1250 (R17, R23).
 - **Public language.** `第20届排位赛暂停` (“the twentieth ranking tournament is suspended”), W1435.625. The title continues on year-end standing. `聚光灯` (“spotlight”) at W1472 belongs to the song. The organization provisionally called Spotlight is `探照灯` (“searchlight”). Liang Long answers Yan Mo in the doorway. Use E21 W277.250 and W378–399 for identification (R29).
+
+### E21–22 · AV-2026-12-28H
+
+These corrections govern the preserved entries below, including Clip 02. See [S1–53](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) for W in seconds of the Mandarin WEB, separate Japanese (JA) timings, local alignment of DB dub captions and the omissions in reconstructed Chinese. Translations here are analytical unless otherwise identified.
+
+- **E21.** A name proposed in jest before the name Liang gives. Yan offers cultivation into a god. Liang supplies Zero and asks about removing every eyesore. Yan promises everyone will remember Liang's name. Keep the alternatives in the argument about frenzy. In Mandarin the frenzy can bring the newcomers popularity and will eventually swallow them up. DB SDH 109 gives the work to the addressee (S2–5).
+- **At the studio.** `王老师` (Wáng lǎoshī, “Mr Wang”) is respectful professional address to the photographer (W553.875). Nice speaks to his friend, very likely Wreck, of a childhood idol. “My hero” is Japanese 117. The question at W625.500 lets `微笑` (Smile) function as a verb, to smile. Shang De wants a weapon, rejects a vase. Distinguish `干掉魂电` (“take out E-Soul”) from `扳倒岩莫` (“bring down Yan Mo”) and both from replacing Smile at any cost (S7–10).
+- **Three rooms.** Shang De reports `诛杀令` (“an order to put [X] to death”, W766.375). JA158 has encirclement. The member treats a high value as evidence of believers. Keep `有可能` (“could”) before divinity, `造福天下` (“bring good to all under heaven”, JA162 gives creation), and the explicit fourth ascent. Smile's `听说` (“I hear”) concerns unseating X in the match. X wants ordinary life. The emphatic refusal of overtime answers a request to change identities, before the news (S11–13).
+- **Family and threat.** Smile repeats `开心` (“happy”) to take back his answer. His wife's reproach as he tells it covers every photograph. The restriction to a solo picture comes from DB SDH 367. Liang uses `遗物` (“what she left behind in death”) after the helmet blow. Compare the condition for locating the ashes. In the next bargain Liang offers to take Smile to see `她` (“her”). Smile asks about `她们` (“them”, feminine). Neither claim proves a death. The fisherman accusation is Liang's. A view of hair and shoulder precedes the name Nice (S14–20).
+- **E22.** Zero gives hope and faith in Yan's account. Recognition of the burden of pain **also** motivates Yan's choice. The first person in `支持我走下去` (“keeps me going”) belongs to **Smile**. Young Nice is listening. In the other instruction the name of the winner is left open. In the reaction to the injection, restore the name Nice and keep `他` (“him”) for Liang (S21–27).
+- **Repayment.** `加倍奉还` (“repay double”) applies even to `恐惧` (“Fear”). JA102 specifies particles. `轮到你` (“your turn”) comes after the spray has reached Nice and Smile. Withdraw choice of target as an implication of the line. At W954–956 Liang supplies **both** `消失吧` (“disappear”) and `垃圾` (“trash”) after two iterations of the woman's insult. DB SDH 226 identifies the mother again. W1053–1060 changes speaker after Nice's `你` (“you”). The rule about clearing away trash is Liang's. Withhold reconstructed Chinese 121 (S28–29, S34–39).
+- **At the water.** `一边凉快去吧` (“go cool off somewhere else”) at W1261.875. Distinguish `神了` (“incredible!”) and `他就是神` (“he is a god”). DB SDH 320–321 supplies an apology where Mandarin conveys grief without intelligible words. Keep the SUB-07 clauses, likely spoken by Yan Mo with X as the object of the catch. No demonstrated answer (S47–51).
 
 ## 15. Prospective episode ledger — preserved
 

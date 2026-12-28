@@ -3,14 +3,14 @@ title: "Agents of the Four Seasons — Source register"
 artifact_id: AFS_SOURCE_REGISTER
 artifact_type: source_register
 series: agents-of-the-four-seasons
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: AFS-INITIAL
 authority_scope: "Metadata provenance, verified witness identity, admission sequence and activation boundaries only"
-source_boundary: "Eight verified Japanese Dengeki Bunko witnesses; narrative admitted through AFS-JP-SPR1-W01"
+source_boundary: "Eight verified Japanese Dengeki Bunko witnesses; narrative admitted through AFS-JP-SPR2-W01"
 canonical_home: series/agents-of-the-four-seasons/AFS_SOURCE_REGISTER.md
 created: 2026-11-15
 last_updated: 2026-12-28
@@ -79,8 +79,9 @@ Admission means that every required participant inspected the listed range and t
 | Witness | Narrative range | Placed story art | Classified outside narrative | Checkpoint |
 | --- | --- | ---: | --- | --- |
 | AFS-JP-SPR1-W01 | s010–s047 (4,751 numbered paragraphs) | 13 | s001–s009 cover, color plates, title page, notice, contents; s048 afterword; s049–s053 forms, cover, colophon | [SPR1](checkpoints/AFS_SPR1_CHECKPOINT.md) |
+| AFS-JP-SPR2-W01 | s010–s039 (5,582 numbered paragraphs) | 15 | s001–s009 cover, color plates, title page, notice, contents; s040 afterword; s041–s045 forms, cover, colophon | [SPR2](checkpoints/AFS_SPR2_CHECKPOINT.md) |
 
-In the contents of `SPR1`, ruby gives the surname 寒月 as かんげつ four times and かんづき once (s045:p0005). The project uses Kangetsu until another witness decides.
+In the contents of `SPR1`, ruby gives the surname 寒月 as かんげつ four times and かんづき once (s045:p0005). `SPR2` glosses it かんげつ again (s029:p0018). The project uses Kangetsu.
 
 ## Publisher identity references
 
