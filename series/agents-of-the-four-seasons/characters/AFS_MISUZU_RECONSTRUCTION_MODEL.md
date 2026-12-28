@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Misuzu Henderson: bounded reconstruction 
 artifact_id: AFS_MISUZU_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -40,7 +40,7 @@ excluded_evidence: "one reserved scene; Hinagiku's testimony in a conference; th
 
 ## 2. Access to the inner life
 
-Misuzu's own thoughts are given only in the cafeteria, when she is a prisoner (SPR2:s036:p0007–0023; SPR2:s036:p0086–0088). Elsewhere she is seen by Nadeshiko, Hinagiku or Mikami. The harshest sentences about her, that she is self-centered in everything and knows no understanding of others (SPR2:s030:p0695–0698), stand among Mikami's thoughts.
+In the visible scenes Misuzu's own thoughts are given only in the cafeteria, when she is a prisoner (SPR2:s036:p0007–0023; SPR2:s036:p0086–0088). Elsewhere she is seen by Nadeshiko, Hinagiku or Mikami. The harshest sentences about her, that she is self-centered in everything and knows no understanding of others (SPR2:s030:p0695–0698), stand among Mikami's thoughts.
 
 ## 3. Stable dispositions
 
