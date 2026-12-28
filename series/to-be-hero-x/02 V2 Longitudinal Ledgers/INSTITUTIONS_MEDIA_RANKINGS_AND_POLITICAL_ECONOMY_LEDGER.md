@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: FORM-2026-12-28J
 ---
 
 # Institutions, Media, Rankings, and Political Economy Ledger
@@ -961,6 +961,8 @@ Use [G1–23](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 - **Research and protection.** A-Sheng is asked to investigate. He fears what other people might do to the living creature. He can hide him. Vortex can stop debris above the village, propose to take Big Johnny to the Commission for research and fail to take him. Little Johnny can still treat the experience as a way into public employment. Compare the warning, press response, invitation, game and contract work (J1–3, J5–6, J8–13). Retain the distinction between a legitimate safety problem and a right of custody.
 - **Who profits?** Approval to survey follows claims of suppression and an official's question about powers. The list of Little Johnny and Ghostblade on a tablet is evidence about assignment, limited by the lock. Micky's call to an official invokes a past investigation and hearsay about missing results. Distinguish his acknowledgment of an opportunity from Liu Zhen’s account of the conflict and from the consent Micky later needs from Liu. No guarantee that Queen knows the plan when she asks where they might go (J12–14, J16).
 - **PE-E16-01–03.** High retrospective confidence in Liu as the masked reporter. Probable at the end of E14. The man on the phone, the yellow glove by a falling readout, the workers he later credits and the unknown party hearing the report are different evidential problems. No recorded completion of the further trials. The claim for the stability of Fear Value is Liu's. J15 supports Shang De as observer at a different apparatus. Even a confirmed completion percentage would not say who operates it, who invested, what is being made or what relation this has to the research over which the men joke (G14, J15).
+
+**FORM-2026-12-28J · PE-E17-04.** Preserve the recruitment. Withdraw the proposed reason. A-Sheng cites his visitor's victory as a reason why Vortex can manage without him (J6, E17 W1002 and W1004.250). Little Johnny argues the opposite where Division is concerned (J12, E18 W411.125). A champion can want help even after a win. There is no proof of two different contests or of a single opponent across the conversations.
 
 ### AV-2026-12-27G · Making MG answer for an escort's failure
 

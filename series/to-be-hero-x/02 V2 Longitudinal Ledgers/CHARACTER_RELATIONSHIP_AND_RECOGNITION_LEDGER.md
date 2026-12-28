@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: FORM-2026-12-28J
 ---
 
 # Character, Relationship, and Recognition Ledger
@@ -1123,6 +1123,8 @@ Use [G1–23](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 - **Two interpreters.** At camp Luo Li can use a nod to support the charge of following and harassment. Little Johnny tries to make an inarticulate affection legible. Neither can claim a confession about motive. Luo Tong takes a much smaller dip for an answer to his question about being single. He warns against coercion. Nothing gives him authority to consent on Nuonuo's behalf (G9, G11, G15, J16).
 - **Passing on a lesson.** A-Sheng credits his wife. The father can make his son smile with his fingers. Later the son can spread his fingers and let an enormous creature see him smile. Compare the effort of holding the creature back after the net breaks. Different responses to the different risks to a family. Little Johnny had his own plans for making his son a hero before anybody marketed the pair (J1–5, J8–12).
 - **Answers from the dead.** Little Johnny asks his late father for guidance in the car and thanks his driver for giving it. Later an ordinary request for help turns into the occasion to offer a rescue. Big Johnny returns to him after he falls. The arrangement of faces, flowers, marks and blood recalls E17. The editing leaves the boundaries of each character’s memory uncertain (G13, J13, J17).
+
+**FORM-2026-12-28J · E17, A-Sheng and Vortex.** Correct the earlier relationship entry. A-Sheng tells Vortex that **Vortex** beat the unnamed opponent (J6 W1002–1004.250). The refusal credits the visitor with a way to win. It leaves him to explain what he needs from the healer. Little Johnny has his own answer, naming Division in E18 (J12 W411.125). Keep his suspicion about his father's death separate from this argument about need.
 
 ### AV-2026-12-27G · A daughter at the cutting board
 

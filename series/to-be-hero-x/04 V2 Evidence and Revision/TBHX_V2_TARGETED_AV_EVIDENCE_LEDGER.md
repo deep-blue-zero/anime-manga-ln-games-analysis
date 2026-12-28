@@ -17,7 +17,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-16
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: FORM-2026-12-28J
 ---
 
 # To Be Hero X V2 — Targeted Audiovisual Evidence Ledger
@@ -402,6 +402,8 @@ The [integration checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAI
 - **E24.** A worker leaves on time, is followed and takes the questioner with him. Separate the disclosure threat, the elimination of risk and explicit orders to kill. Compare the story of Zero in the square with X's argument. Stop on the plane with Vortex and hear Division and Vortex in E08, on the touch in Liu's home, the light in the staff and two children looking in different directions. Use Z106–108 with SUB-08 and Z116 to distinguish the ten from any final order. Credit, placement and acoustic tests at U11, U36c, Z16, Z55, Z123–124. No promotion of the coda to current chronology.
 
 **Scope.** The working review now records dispositions for all 171 questions about claims and channels. An open extension is a restriction on use, including gaps in hearing, attribution, contact, disclosure, count or causation. This is a route to comparative work in 18 and 19. Only those syntheses can make the comparative decisions.
+
+**FORM-2026-12-28J.** See [18](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/18_VISUAL_FORM_ANIMATION_MODES_COLOR_EDITING_SCREENS_AND_SPECTACLE.md) and [19](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md) for the comparisons. In `TBHX-AV-E17-001`, the check on J6 (T082) corrects the winner in the older E17 account. A-Sheng points to Vortex's victory at W1002. Keep the rival unnamed there, Division in J12. See Part I §12 in the claim register, PE-E17-04 and C-V1-116 as corrected. The return stays inside the earlier listening interval.
 
 ## TBHX-AV-E09-001 — E09 nighttime coin donor and the E24 retrospective coin montage (2026-10-25)
 
