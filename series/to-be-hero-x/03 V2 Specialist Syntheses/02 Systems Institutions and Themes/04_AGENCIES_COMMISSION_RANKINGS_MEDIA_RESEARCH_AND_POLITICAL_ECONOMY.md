@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 4
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters, with LL1–3 and LL8 for the opening arc and QR1–2 and QR5–8 for the DOS cases, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters, with LL1–3 and LL8 for the opening arc and QR1–2 and QR5–8 for the DOS cases, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-I01
@@ -167,6 +167,7 @@ supporting_evidence_artifacts:
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
@@ -177,12 +178,14 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: '2026-08-17'
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 ---
 # Agencies, Commission, Rankings, Media, Research, and Political Economy
 
 ## 0. Authority, scope, and reading rule
+
+**Revision AV-2026-12-28H.** [S4–7, S10–13, S21–22 and S48](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) distinguish the meeting from accounts of its policy, and eligibility for the match from the risks of attacking a rival in public.
 
 This is the fourth Phase-4 system and thematic synthesis in the *To Be Hero X* V2 corpus. Document 01 established the season's narrative architecture as a sequence of provisional classifications. Document 02 established a layered social-material ontology in which Trust, Fear, bearer identity, technology, institutions, and material substrate interact. Document 03 separated mechanical efficacy, protection, heroism, dignity, moral legitimacy, institutional legitimacy, and constitutional authority. This document asks how those relations are organized and reproduced at institutional scale.
 
@@ -391,6 +394,10 @@ Zero demonstrates that concentrated public Trust can produce a hero whose power 
 - maintain procedures for succession.
 
 The Commission is therefore not merely a villainous bureaucracy jealous of independent heroes. Its constitutional problem is real: X's current personality cannot serve as the only safeguard against X's capacity.
+
+In E21 W760–802 three statements of very different force belong to two different rooms. A member at the meeting says that a high enough Trust Value implies a great majority of believers. That makes divinity possible. He insists X must be kept from the summit a fourth time. The report of an order to kill comes earlier, from Shang De to Nice (S11). The edit takes the viewer into the meeting just after that report and back to Shang De listening. It gives him excellent credentials as an informant without showing who issued the order or with what authority.
+
+What reaches X at supper is different again. Smile has heard that the Commission wants X unseated in the match. The man who welcomes the news has yet to be told, in this conversation, that anyone wants him dead (W936–957, S13). The difference matters to any account of his consent to the risks of succession.
 
 The error lies in moving from a valid institutional purpose to an unanswerable method. The Commission's anti-X operation treats capacity, concealment, and non-affiliation as sufficient proof of future sovereign intent. It uses a secret preemptive attack before the tournament procedure that supposedly exists to manage apex succession.
 
@@ -766,6 +773,8 @@ Yan Mo, Shang De, and other actors understand that ranking movement can be produ
 Hear what E-Soul adds at E19 W1277–1283. The proposal to bury Ghostblade with the others already answers Yan. The promise of one less rival is a second argument voiced over the listener's face. A plan to remove witnesses can acquire a collaborator for whom the public rank itself supplies a reason.
 
 The credits show the difficulty with counting on this result. Wang Yi walks away from MG alive. Nine comes with a downward marker on E-Soul's display. The bulletin gives X another title on year-end standing after the twentieth tournament is suspended. At the door Liang Long complains that the man he expected to replace has risen. The upper-left word Spotlight belongs to the song. The visit leaves the possible organizational connection raised in E19 W244–249 unproved (E20 W1326, W1399–1404, W1435–1442 and the return in E21 W378–399, R24–25 and R29).
+
+Watch Yan and Liang work back from the failure. Public interest in Luo Li and Little Johnny makes it risky to touch them. An attack on Firm Man would alert the Commission. Liang thinks two other contenders are surrounded, and he cannot even locate X. The attractive combination turns out to be a reputation people have held for a very long time and a person they are seldom watching. A move against Smile could have an effect on opinion comparable to the battle in the ruins. The box Yan throws Liang may contain the means. The use of the photograph comes much later (E21 W398–527 and W1159–1211, S5–7 and S17).
 
 The terminal contradiction is the anti-X operation. Institutions that defend the tournament as the proper anti-monopoly procedure attack X before he can enter it. They suspend the rule in order to protect the rule system.
 
@@ -1263,7 +1272,7 @@ Original Nice is shaped by:
 - Smile's death;
 - ranking incentives;
 - media attention;
-- the inherited Nice brand;
+- the Nice brand that Lin will inherit,
 - Original Nice's own choices.
 
 Yang's succession involves:

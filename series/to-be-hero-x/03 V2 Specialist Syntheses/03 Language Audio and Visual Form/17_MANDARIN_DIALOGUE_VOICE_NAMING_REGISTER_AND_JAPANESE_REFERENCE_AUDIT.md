@@ -7,7 +7,7 @@ generation: V2
 phase: 5
 specialist_number: 17
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; selected original-speed Mandarin WEB returns and native text checks under TBHX-AV-E01-001 LL1–11 and TBHX-AV-E08-001 CY1–9 and TBHX-AV-E11-002 QR1–12, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; selected original-speed Mandarin WEB returns and native text checks under TBHX-AV-E01-001 LL1–11 and TBHX-AV-E08-001 CY1–9 and TBHX-AV-E11-002 QR1–12, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53
 canonical_home: 03 V2 Specialist Syntheses/03 Language Audio and Visual Form
 acoustic_scope: Lexical/discourse voice is canonical; pitch, timbre, breath, tempo, vocal placement, laughter, singing technique, and complete character-acoustic profiles remain outside this document unless directly auditioned in a cited local evidence artifact
 primary_claim_keys:
@@ -137,6 +137,7 @@ governing_artifacts:
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
 - 01_NARRATIVE_ARCHITECTURE_CHRONOLOGY_PERSPECTIVE_AND_RECONTEXTUALIZATION.md
 - 02_TRUST_FEAR_POWER_AND_SOCIAL_ONTOLOGY.md
 - 03_HEROISM_POWER_LEGITIMACY_DIGNITY_AND_COERCION.md
@@ -158,13 +159,15 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-18
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 ---
 
 # Mandarin Dialogue, Voice, Naming, Register, and Japanese Reference Audit
 
 ## 0. Authority, scope, and evidentiary boundary
+
+**Revision AV-2026-12-28H.** [S4, S8–15, S21, S25–29, S32–39 and S48–51](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) supply the returns in §§9, 12 and 32. W is absolute Mandarin WEB time. The glosses are analytical unless attributed. DB SDH designates captions for the English dub.
 
 This is the first Phase-5 synthesis in the *To Be Hero X* V2 corpus. It consolidates the season’s Mandarin dialogue system, character-specific discourse voices, relational address, naming architecture, English-facing house style, and the proper use of the aligned Japanese track.
 
@@ -412,7 +415,7 @@ Lin’s early world is built from:
 - client direction;
 - managerial contempt.
 
-X’s endpoint is `绝不加班` and `准点下班`.
+At supper Smile proposes a change of identity with a snap of the fingers. X answers `我的原则是 / 绝不加班` (“my principle is / absolutely no overtime”). The two halves allow him the solemnity of a declaration and the smallness of an employee's demand. He takes the drink. The business he declines is changing who he is to oblige his guest. Compare `准点下班` (“finish work on time”) at the end of the season (E21 W920–926, S12, and E24 §33.9 via Specialist 15 §43).
 
 The comedy works because cosmic responsibility is translated into ordinary labor rights. The line does not deny responsibility; it denies the inference that exceptional capacity creates infinite availability.
 
@@ -491,6 +494,12 @@ The late season escalates from social valuation into religion and sovereignty:
 `信徒` is stronger than “fans.” `造神` describes active production rather than accidental celebrity growth. `培育` frames godhood as a developmental project subject to institutional design.
 
 Preventing `造神` (“making a god”) is a stated purpose. The institution concerned with that danger can speak of `围剿` (“encircling and suppressing”) X and infer sovereign ambition from his refusal of subordination. The vocabulary of the disaster itself deserves care. Micky allows `Zero就此成神` (“Zero thereby became a god”) to stand briefly before `死神` (“a god of death”). The second noun changes the value of the first without withdrawing the achievement (E20 W829–833, R19).
+
+Even the strongest vocabulary can carry a qualification. A Commission member takes a high enough Trust Value as evidence that the great majority have become `信徒` (“believers”). Listen for `有可能` (“there is a possibility”) before `成为神` (“become a god”). The absolute prohibition concerns a fourth ascent. Earlier Shang De speaks to Nice of `诛杀令` (“an order to put [X] to death”). Later Smile gives X an account marked `听说` (“I hear”), and the fate he names is removal from the top (E21 W764–802 and W936–940, S11, S13). Three ways of speaking about succession give three different estimates of what each listener knows.
+
+Yan Mo can tell Liang he wants someone who can be cultivated into a god. The boy asks if being Zero will allow him to clear away the people he despises. Yan promises him fame. In the hall with the great eye, Yan gives Zero an active verb. He bestowed hope and faith on people. Envy, suspicion and fear are among the gifts they gave him back (E21 W245–283 and E22 W114–139, S4 and S21).
+
+At the rail the leap from praise to naming a god takes one change of syntax. `神了` (“incredible!”) is an exclamation. `他就是神` (“he is a god”) supplies both a subject and an identity. Keep the speakers separate. The second takes a step that the first need never take (E22 W1278–1281, S48).
 
 Language thus reveals the recurrent danger: anti-theological institutions can reproduce theological totalization by seeing only god or demon, never a private person with extraordinary capacity.
 
@@ -907,11 +916,19 @@ Their shared register turns performance and pain into instruments:
 - trash;
 - cleanup.
 
-Shang De calls Original Nice’s natural smile `廉价的笑容`: a cheap or low-value smile. The contempt is economic and aesthetic.
+Nice answers his friend, very likely Wreck, with `我从小的偶像英雄微笑` (“my idol since I was little, the hero Smile”). The shorter possessive “my hero” comes from Japanese 117. To the hero himself, the question is whether Nice has found `自己微笑的理由` (“his own reason to smile”). An idol's name becomes something his admirer might do for reasons of his own. Shang De dismisses the result as `廉价的笑容` (“a cheap smile”, E21 W608–687, S8–9).
 
-Mandarin calls Nice a revenge `武器` and a useless `花瓶`. Japanese uses `マシン` and `人形`: machine and doll. Both deny personhood, but the metaphors are not identical. English analysis should preserve the source object language when discussing the exact form of dehumanization.
+Shang De wants a `武器` (“weapon”) for revenge. What he rejects as useless is a `花瓶` (“vase”). Japanese 141 has `マシン` (“machine”) and `人形` (“doll”). The dehumanization works through different objects (E21 W689–693, S9). Compare Yan's own `武器` (“weapon”) at W514.375, before he throws Liang the box. For one applicant to the top ten the weapon seems to be something he can hold. For the other the job is to be one.
 
-Liang’s `加倍奉还` is idiomatic doubled repayment. His mechanic and his moral theory share the same retaliatory grammar.
+Smile can answer a question about happiness with `还挺开心的` (“quite a joy”) and, a few drinks later, `我开心个屁啊` (“happy my ass”). He keeps the word and withdraws the endorsement. Listen too for `宝宝我` (“poor little me”), the ageing hero casting himself as the baby in a complaint about being shut out of domestic happiness (E21 W982–1013, S14).
+
+In the lesson `信仰` (“faith”) names first what a hero becomes for others, then what the hero needs for himself. The `我` (“I”) in the clause about a smile keeping him going belongs to Smile even as the image shows the listening child. Nice gives his answer with his face (E22 W386–410, S25).
+
+Liang's `加倍奉还` (“repay double”) makes the courteous language of repayment serve as both explanation and threat. He extends `伤害` (“harm”) to Fear, leaving an indirect object unstated. The threat about whose turn it is comes well after he expels the Fear. DB SDH 139–142 supplies an explicit “you” in the explanation. Neither text shows who can choose the destination (E22 W619–661, S28–29).
+
+Four turns on `垃圾` (“trash”). A woman's `没用的垃圾` (“useless trash”) sounds twice over the ordeal on the ice. Liang shouts `消失吧 垃圾` (“disappear, trash”) before striking Smile. DB SDH 226 labels the insult as his mother’s once more. The next cue gives “Die!” (S36). Mandarin gives the noun to Liang here and leaves kinship open. Later, keep Nice's `你` (“you”) apart from Liang's `垃圾 / 就该被清理掉` (“trash / ought to be cleared away”). Joining the two would give the first speaker a completed accusation and lose the second speaker's general rule (W914–958, W1053–1060, S34–36 and S39).
+
+One last limit on the interpreter. Nice makes sounds of grief, with no intelligible apology in the Mandarin where the English captions supply one. Yan Mo most likely addresses X as `你` (“you”) over the last turn of the head. The cut allows a viewer to supply an exchange neither man has been shown to hear (W1329–1334, W1389–1397, S49 and S51).
 
 ---
 

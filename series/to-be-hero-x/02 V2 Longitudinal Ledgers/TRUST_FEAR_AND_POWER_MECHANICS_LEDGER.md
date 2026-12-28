@@ -4,8 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-last_updated: 2026-12-27
-targeted_revision: AV-2026-12-27G
+last_updated: 2026-12-28
+targeted_revision: AV-2026-12-28H
 ---
 
 # Trust, Fear, and Power Mechanics Ledger
@@ -1361,6 +1361,16 @@ Apply [R1–30](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/
 - **04–06.** Strong temporal case for threat to family. Only Big Johnny grows. Gold arrives in stages. The eyes change before contact is clear. Queen is still touching the giant as she asks Qīng for help. Search and protection are visible. Leave healing, exact contributor at the break and literal time manipulation open. Nonconductivity is the father's account of a charm given before departure (R21–23).
 - **07 and H01.** The coin goes out of sight at the stand. The loud crack belongs with a later graphic change. Use R27 with X-RS-01–02 for the match to E11 and the masking of finger contact.
 
+### AV-2026-12-28H · What can be returned?
+
+Use [S1–53](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) for the following corrections to TF-E21-01–07, TF-E22-01–07 and M10–12. They supersede the provisional entries, including the confirmation label in E22-M10.
+
+- **Trust and belief.** The Commission member treats a sufficiently large Trust Value as evidence for a vast majority of believers. Becoming a god is then possible. Benefit to all and destruction of the world in an instant are the capacities in Mandarin. Creation of the world comes from Japanese 162. The member opposes a fourth ascent. Shang De reports an order to kill (S11). Smile proposes a snap to change identities. X declines the work. A can opens (S12–13).
+- **What can be counted.** Liang's wrist reads 14, 15, 16 on the best comparison with Qīng's E10 fall from 327,766 to 318,305 and the shortening of the E13 display. Both changes between blows. Trust likely, no conversion, one-to-one credit, secure damage meter or consequence for the coin (S3). Smile can block a blow before he has recovered the grin. He himself gives the condition for full power. Japanese 292 gives a percentage (S19).
+- **Harm.** Liang solicits further punishment but also defends himself. He describes a doubled repayment. Fear counts. His immediate reaction to injection, the discharge from his mouth and the changes in Smile strongly support return of the substance. No instrument for quantifying that return is in view. The wrist in the other fight cannot supply it (S18–19, S27–30).
+- **Withdraw selection of a third party as established.** Nice injects Liang, against orders as to timing. Streaks on Nice's cape, chest and boot, then a view of Smile already splashed. The taunt about whose turn it is follows the start of the discharge by about 28 seconds. A return towards the injector, an attempted interception, a broad spray and an aimed attack on Smile remain in play. Staining gives no common measure of exposure or assurance of immunity. The grin persists through the change. Liang kills Smile with a subsequent directed attack. His own change begins before the spectators urge him on (S29–37).
+- **X.** Strong evidence of the snap cue in six places, including the disappearance of Nice. No secure repeat with either splash. Liang floats as a wad before he resurfaces bodily, still drawn. No demonstration that X would be immune to retaliation. The move from praise to the assertion of divinity takes more than one voice (S42–48).
+
 ## P2-TF master rule table
 
 | ID | Stabilized rule | Authority | Important limits / exceptions |
@@ -1378,8 +1388,8 @@ Apply [R1–30](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/
 | P2-TF-11 | **Fear is a real causal substrate distinct from ordinary dislike or bad reputation.** | E01, E10, E14, E16, E20–E23 | Fear may be represented socially, psychologically, and materially; do not collapse every anxious crowd into confirmed Fear particles. |
 | P2-TF-12 | **Fear can be technologically amplified, extracted, stored, administered, and experimentally engineered.** | E01 amplifier; Glimmer/Project Zero; Shindig; Nice injection | Exact engineering protocols and dose-response curves remain mostly unknown. |
 | P2-TF-13 | **Fear can intensify, synchronize, or externalize pre-existing wounds/negative affect.** | Shindig; Smile; Nice | Current evidence favors amplification/occupation of an existing identity axis rather than creation of an unrelated wound ex nihilo. |
-| P2-TF-14 | **Fear can function as an alternative power substrate in at least some engineered/bearer-specific cases.** | Shindig; Liang | Do not universalize Fear substitution to every hero. |
-| P2-TF-15 | **Received harm can itself become a returnable mechanic; Liang can return received harm doubled, and Fear explicitly qualifies.** | E22 | Target selection, range, storage, ceiling, and whether all modalities generalize remain open. |
+| P2-TF-14 | **In particular engineered cases Fear can become a source of power.** | Shindig | Liang shows another use, the return of a harm. The Fear in his case need never have replaced Trust (S28–29). |
+| P2-TF-15 | **Liang says he can repay harm double. Fear counts. The return reaches both Nice and Smile.** | E21–22 S18–19, S27–30 | The multiplier is stated. Measurement, targeting, range, storage, ceiling, cost and wider application remain open. |
 | P2-TF-16 | **Trust can reverse into Fear under catastrophic public moral reinterpretation.** | Zero history | E24 demonstrates rapid reversal at historical scale; it does not establish a universal numeric conversion equation or conservation law. |
 | P2-TF-17 | **Extremely concentrated Trust can produce godlike/apotheotic capability.** | E21 doctrine + Zero history | Exact threshold and whether all bearers could become godlike under identical Trust remain open. |
 | P2-TF-18 | **Trust and Fear coexist as cross-person causal forces that move consequences among people's lives/worlds.** | E24 X explanation + domino montage | This is explicit in-world explanation. It does not make every montage adjacency a literal one-step causal edge. |
@@ -1390,7 +1400,7 @@ Apply [R1–30](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/
 | P2-TF-23 | **Hero-image manufacture can produce real metaphysical consequences without making the manufactured identity ethically legitimate.** | Nice, A-Hu, E-Soul, Lucky Cyan | Separate mechanical efficacy from consent, personhood, and legitimacy. |
 | P2-TF-24 | **X demonstrates representational/world-state authority whose exact relation to Trust/Fear remains unsolved.** | E22–E24 motion | Do not force X into a standard Trust-scaling formula absent direct evidence. |
 | P2-TF-25 | **X can preserve subject identity across changes of representational dimensionality and world-state.** | Liang image-object; E23 planarization; E24 history-space/tournament transition | Exact metaphysical substrate and resistance limits remain open. |
-| P2-TF-26 | **Finger snaps are recurrent execution/transition cues, not proven universal prerequisites.** | E21–E24 motion | Some major X transitions occur without a clearly necessary snap. |
+| P2-TF-26 | **Finger snaps are recurrent execution/transition cues, not proven universal prerequisites.** | E11 QR5, E20 R27, E21–22 S12 and S42–47, E23–24 motion | Some major X transitions occur without a clearly necessary snap. |
 | P2-TF-27 | **The coin is not established as the ultimate origin of X's hero path or as a binary selector.** | E24 coin/fate sequence | Mechanical/power interfacing remains open; origin/fate symbolism is strong. |
 | P2-TF-28 | **X's private-role boundary is an ethical/psychological anti-totalization practice, not a proven numeric mechanics limiter.** | E21–E24 | “I am not your God. I am going home” is a character-philosophy model, not a Trust equation. |
 
@@ -1468,7 +1478,7 @@ The completed 24-episode source does **not** solve:
 3. exact decay/persistence law for social memory after retirement/disappearance;
 4. whether all human bearers are in principle Trust-responsive in the same way;
 5. exact Fear-particle dose, transfer, and contamination rules;
-6. whether Fear can always be redirected to third parties or this is Liang-specific;
+6. whether even Liang can deliberately send Fear to someone other than the person who inflicted it (S29),
 7. exact origin and physical ontology of Trust/Fear;
 8. exact alien-material nullification mechanism;
 9. whether Big Johnny's biology and E14 nullifying material share one extraterrestrial source;
