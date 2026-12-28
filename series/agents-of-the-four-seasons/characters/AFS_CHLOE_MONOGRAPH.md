@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Chloe, Agent of Winter of Kashū"
 artifact_id: AFS_CHLOE_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -34,7 +34,7 @@ In these two minutes there is nearly everything that the next day will show on a
 
 ## In Bell's service
 
-Chloe has been the Agent of Winter of Kashū, a state of Kyōkoku, for only a short time. An Agent is a human being whom a season chooses to carry it through the land each year. Winter is considered the eldest and highest of the seasons and has the strongest weapons, cold and ice; its Agents are also hunted most (AUT2:s027:p0122; AUT2:s027:p0143; AUT2:s027:p0359). She has made her first yearly journey the year before (AUT2:s027:p0360). In the months when she has no duty she goes out with the security forces to fight raiders, armed groups that attack the Agents. Jude, a colleague's guard, searches for a word for her and arrives at a blizzard that has become a person (AUT1:s036:p0445–0450).
+Chloe has been the Agent of Winter of Kashū, a state of Kyōkoku, for only a short time. An Agent is a human being whom a season chooses to carry it through the land each year. Winter is considered the eldest and highest of the seasons and has the strongest weapons, cold and ice; its Agents are said to die most easily, although in Kyōkoku, as Yijun has noticed, the deaths are spread over all the seasons (AUT2:s027:p0122; AUT2:s027:p0143; AUT2:s027:p0359; AUT2:s022:p0143–0145). She has made her first yearly journey the year before (AUT2:s027:p0360). In the months when she has no duty she goes out with the security forces to fight raiders, armed groups that attack the Agents. Jude, a colleague's guard, searches for a word for her and arrives at a blizzard that has become a person (AUT1:s036:p0445–0450).
 
 Her parents, whom she loves, live apart from her; why, is not said (AUT2:s027:p0284). When a guard was to be chosen, she asked for someone who could be a friend, and promised to do anything in return. Bell found her Louise. He sent her soldiers for her protection, and he put an end to her isolation. The narration counts this up for the moment when she has to decide against him: the friend, the soldiers, the end of being alone, all of it came from this man (AUT2:s027:p0397–0401; AUT2:s027:p0415–0416). He has made a weapon of her, and he has at the same time provided for her when no one else is shown to have done so.
 

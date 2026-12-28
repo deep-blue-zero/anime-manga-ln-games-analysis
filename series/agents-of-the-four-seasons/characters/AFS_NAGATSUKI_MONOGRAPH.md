@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Nagatsuki Reiko: The Colleague and the Be
 artifact_id: AFS_NAGATSUKI_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -38,7 +38,7 @@ In the first spring book this is the voice of a sensible colleague. The argument
 
 A week after the abduction of Nadeshiko, Hinagiku and Sakura arrive at the headquarters to help. Nagatsuki, unwashed and worn out, stumbles toward them, begins with the wrong pronoun, and bursts into tears of gratitude (SPR2:s029:p0020–0033). In the following hours she is the most effective person in the room. She hands over the recordings, obtains the files, organizes a meeting, and reminds the distracted Rindō of his duties (SPR2:s029:p0092, p0215–0217, p0274–0281).
 
-On the day after, a fire alarm sounds, and she urges the two women toward the emergency stairs. Sakura sees that what she wears under the coat is too thick. At the question why she has a protective vest on, Nagatsuki at once drops the face that she has been wearing, as the narration puts it, that of a warm-hearted Autumn employee (SPR2:s029:p0762–0798). Sakura cuts at her with the sword, with a force meant to kill. The vest saves her; she falls to the floor without breath, is kicked aside, and later tries to crawl away (SPR2:s029:p0800–0805, p0836–0842). What then appears is neither a murderer nor a paid informer. She looks at Hinagiku in ecstasy, tells her that the world needs her, and answers Sakura, at whom she looks with the same reverence: 「いいえ、ぼくらは春を至上とする信徒。【彼岸西】でございますので」 (“No. We are believers who hold Spring to be supreme. We are Higannishi”) (SPR2:s029:p0848–0859).
+Two days after the arrival, on the day after the negotiation has failed, a fire alarm sounds (SPR2:s029:p0597–0607, p0755–0762), and she urges the two women toward the emergency stairs. Sakura sees that what she wears under the coat is too thick. At the question why she has a protective vest on, Nagatsuki at once drops the face that she has been wearing, as the narration puts it, that of a warm-hearted Autumn employee (SPR2:s029:p0762–0798). Sakura cuts at her with the sword, with a force meant to kill. The vest saves her; she falls to the floor without breath, is kicked aside, and later tries to crawl away (SPR2:s029:p0800–0805, p0836–0842). What then appears is neither a murderer nor a paid informer. She looks at Hinagiku in ecstasy, tells her that the world needs her, and answers Sakura, at whom she looks with the same reverence: 「いいえ、ぼくらは春を至上とする信徒。【彼岸西】でございますので」 (“No. We are believers who hold Spring to be supreme. We are Higannishi”) (SPR2:s029:p0848–0859).
 
 Hinagiku finds that something is wrong with her and hides (SPR2:s029:p0851). This response deserves as much weight as the devotion. Nagatsuki is adoring somebody who is afraid of her. She had intended to use the confusion in order to bring Hinagiku, and Hinagiku alone, to her group's own place, and admits it: 「引き離すのは無理ですね」 (“Separating you is impossible, I see”) (SPR2:s029:p0867; SPR2:s030:p0176).
 

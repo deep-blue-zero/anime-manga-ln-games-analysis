@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Rōō Renri, a character monograph"
 artifact_id: AFS_RENRI_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -154,7 +154,7 @@ There is no scene in which Renri faces his father or his brother after the store
 
 Renri is an internist, by his own account an ordinary one (SUM2:s047:p0359). His medical knowledge is seen in small, sure actions: he judges his own wound, moves his fingers to demonstrate that the nerves are intact, recognizes hyperventilation, and feeds a person before he questions him (SUM2:s049:p0127; SUM2:s047:p0471–0472; SUM2:s042:p0389). He has a good memory for faces and numbers. He is quick at drawing conclusions from little, as with the birds and with the vacant post of the keeper. He speaks and reads Ōgo, the language of Kyōkoku, fluently and interprets for a whole party without preparation (AUT1:s012:p1069; AUT2:s044:p0090–0094). In doing so he watches the people; he notices a tangle of ill feeling among the foreign Agents, and changes the subject (AUT2:s044:p0124–0126). He can cook, make wreaths, and tie a tie.
 
-His limits are bodily strength, fighting and stamina, and he names them so often that one is inclined to discount them; they are nevertheless real. He gave up the clinic and is employed by the Agency of the Four Seasons, in the section that guards Summer (SUM2:s053:p0695–0698). After the wedding he trains at the dōjō of the Azami family for the sake of his wife (AUT1:s012:p0347). In April of the following year he introduces himself as a kind of apprentice guard (AUT2:s044:p0092). In the Agency he is described as a mainstay, chiefly in the office, and as struggling with the preparations for the journey of Summer (AUT1:s018:p0143). How good he has become as a guard is not shown.
+His limits are bodily strength, fighting and stamina, and he names them so often that one is inclined to discount them; they are nevertheless real. He gave up the clinic and is employed by the Four Seasons Agency, in the section that guards Summer (SUM2:s053:p0695–0698). After the wedding he trains at the dōjō of the Azami family for the sake of his wife (AUT1:s012:p0347). In April of the following year he introduces himself as a kind of apprentice guard (AUT2:s044:p0092). In the Agency he is described as a mainstay, chiefly in the office, and as struggling with the preparations for the journey of Summer (AUT1:s018:p0143). How good he has become as a guard is not shown.
 
 A less visible limit is that he can be pushed. He joined an armed operation about whose legality and sense he had doubts, after a short speech by a more determined man (SUM2:s013:p0398–0424). He gave way to the women when they decided to fly to Kyōkoku, and apologizes to the others because he ought to have stopped them (AUT2:s044:p0182). He can resist when a third person is at risk. In questions that concern only himself he yields quickly.
 

@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Leo, former guard and Jude's driver"
 artifact_id: AFS_LEO_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -28,7 +28,7 @@ Leo first appears as the driver of the car in which Jude abducts Nadeshiko, the 
 
 The skill gives a poor idea of his state of mind. During much of the drive he shouts. He asks whether this is really going to be all right, calls out that people will die, and demands that Jude stop the girl whose power is turning the street to autumn (AUT2:s011:p0120; AUT2:s011:p0147). Told to drive carefully, he roars that Jude can drive himself (AUT2:s011:p0178–0180). In the middle of it he grows quiet at the sight of what Nadeshiko can do and murmurs that this is the power of a god (AUT2:s011:p0188–0189). Then he asks about Liam, Jude's own young Agent, who has lost consciousness, and asks again when no answer comes (AUT2:s011:p0190–0193).
 
-When Nadeshiko has collapsed he wipes off his sweat with the church robe he is wearing. The rear seat looks like the scene of a murder, he says, and it is a good thing that nobody died. Was there really no other way? He has shot a guard (AUT2:s011:p0399–0407). In fact Sanekazura, Nadeshiko's lady-in-waiting, whom Jude had shot, had died and been called back by the child (AUT2:s011:p0037–0040; AUT2:s018:p0347). Whether Leo knows this is not said; Jude, who sits beside him, does not correct him. Jude reminds him that he agreed to the plan in many meetings. Leo has no answer to that and claims at least the right to complain, considering the condition in which he is driving. Jude praises his driving. "Of course," he answers, with a curse (AUT2:s011:p0409–0416). A little later he brings the wild ride back to a safe speed and asks for the third time whether Liam is all right (AUT2:s011:p0439–0441).
+When Nadeshiko has collapsed he wipes off his sweat with the church robe he is wearing. The rear seat looks like the scene of a murder, he says, and it is a good thing that nobody died. Was there really no other way? He has shot a guard (AUT2:s011:p0399–0407). In fact Sanekazura, Nadeshiko's head of maids, whom Jude had shot, had died and been called back by the child (AUT2:s011:p0037–0040; AUT2:s018:p0347). Whether Leo knows this is not said; Jude, who sits beside him, does not correct him. Jude reminds him that he agreed to the plan in many meetings. Leo has no answer to that and claims at least the right to complain, considering the condition in which he is driving. Jude praises his driving. "Of course," he answers, with a curse (AUT2:s011:p0409–0416). A little later he brings the wild ride back to a safe speed and asks for the third time whether Liam is all right (AUT2:s011:p0439–0441).
 
 He is in his late teens or early twenties and would, says the narration, be taken for a pleasant young man if he were not doing such things (AUT2:s011:p0401).
 

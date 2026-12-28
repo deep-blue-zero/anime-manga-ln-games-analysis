@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Matsukaze Seiran: The Head of the House"
 artifact_id: AFS_SEIRAN_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -58,7 +58,7 @@ In the spring one of Seiran's sons helped raiders into the headquarters of the F
 
 This is the moment at which Seiran comes closest to understanding himself. He thinks that he has made a monster. He recognizes that what parents say to a child can become a curse or a blessing (SUM2:s019:p0126, p0141–0142). The narration goes further than he does. It says that he had thought this son inadequate and therefore placed him in the Agency instead of the village government, that he had other children on whom to rely, and that he had forgotten how it feels to want a father's eyes (SUM2:s019:p0137–0139). He had never given the boy a kind word because he himself had not received one from his own father and had succeeded all the same (SUM2:s019:p0131–0134).
 
-What he does with the insight decides the rest of his life. It extends to the son, for whom he now feels responsible, and it does not reach the sentence from which the harm came. Agents remain tools. He bribes and threatens until the charge is lighter, and when voices in the village demand that he resign, he needs another guilty party (SUM2:s019:p0145–0152). The twins Hazakura Ruri and Hazakura Ayame, who had both become Agents of Summer after Ruri was brought back from death, are suitable. He has them declared an ill omen. In anger he himself calls the theories that he has spread about them 「絵空事」 (“fantasies”) (SUM2:s019:p0156, p0209). So he does not act out of a mistaken belief that the twins are dangerous. He knows what the accusation is worth.
+What he does with the insight decides the rest of his life. It extends to the son, for whom he now feels responsible, and it does not reach the sentence from which the harm came. Agents remain tools. He bribes and threatens until the charge is lighter, and when voices in the village demand that he resign, he needs another guilty party (SUM2:s019:p0145–0152). The twins Hazakura Ruri and Hazakura Ayame, who had both become Agents of Summer after Ruri was brought back from death, are suitable. He has them declared an evil omen. In anger he himself calls the theories that he has spread about them 「絵空事」 (“fantasies”) (SUM2:s019:p0156, p0209). So he does not act out of a mistaken belief that the twins are dangerous. He knows what the accusation is worth.
 
 ## The hearing
 

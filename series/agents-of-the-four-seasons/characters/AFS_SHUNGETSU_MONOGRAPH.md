@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Kayō Shungetsu, character monograph"
 artifact_id: AFS_SHUNGETSU_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -89,7 +89,7 @@ He is careful about his audience. Kōbai notices that he shows his hatred to sel
 
 ## Politics
 
-The plan he reveals to Kōbai is more than ambition. The old men of the village are too closely entangled with the Agency of the Four Seasons, and he expects to be able to act when they are gone; he wants her to live to see the village he will make (`SPR2:s013:p0059`). She hopes that it will be a decent one (`SPR2:s013:p0058`). He does not take up the word. When she asks what comes after the headship of the house and of the village, he says that this will be all, and that life will be over as soon as he has done what can be done in his time (`SPR2:s013:p0056–0057`).
+The plan he reveals to Kōbai is more than ambition. The old men of the village are too closely entangled with the Four Seasons Agency, and he expects to be able to act when they are gone; he wants her to live to see the village he will make (`SPR2:s013:p0059`). She hopes that it will be a decent one (`SPR2:s013:p0058`). He does not take up the word. When she asks what comes after the headship of the house and of the village, he says that this will be all, and that life will be over as soon as he has done what can be done in his time (`SPR2:s013:p0056–0057`).
 
 No passage shows him carrying out a reform. What appears under the eyes of his mother and himself is a village in which, according to Zansetsu, many would have been content if the abducted Agent had died (`SUM1:s039:p0120`). His power to act is attested in small things, a hiding place, a house, the transfer of suspicious staff by the Kayō (`SUM1:s039:p0165`). Whether he lacked the power for larger ones, waited as he had announced, or no longer wanted them cannot be said.
 

@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Fugeki Eken: Being Needed"
 artifact_id: AFS_EKEN_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -24,9 +24,9 @@ The basis of this study is the Japanese text of eight books, and it reveals the 
 
 ## Flight times
 
-In November of Reimei 20 several adults are talking on a screen about a dying man and find no way to help him. Fugeki Eken, sixteen, sits beside his Archer and has said almost nothing. Nobody expects a proposal from him (DAWN:s026:p0392–0395). He speaks to Fugeki Kaguya, is told to wait, shakes his arm, and suggests that Kaguya could simply go to the other end of the country and bring the morning there himself (DAWN:s026:p0386–0391, p0425).
+In November of Reimei 20 several adults are talking on a screen about a dying man and find no way to help him. Fugeki Eken, sixteen or seventeen, sits beside his Archer and has said almost nothing. Nobody expects a proposal from him (DAWN:s026:p0392–0395). He speaks to Fugeki Kaguya, is told to wait, shakes his arm, and suggests that Kaguya could simply go to the other end of the country and bring the morning there himself (DAWN:s026:p0386–0391, p0425).
 
-Kaguya is the Archer of Dusk. Every day he climbs a sacred mountain on the southern island of Ryūgū, shoots an arrow of light into the sky, brings the night by it, and faints; another Archer, Fugeki Kaya, does the same for the morning in the far north, and the dying man is her keeper. Eken is Kaguya's keeper. He attends the ritual, watches over the unconscious Archer, helps him in daily life, and has received from him a power by which he can make people see, hear and feel what is not there (SUM1:s026:p0007–0009; TWILIGHT:s014:p0166–0168). The power has a history. In the summer of Reimei 20 an illusion of Eken's, known as "the wolf", terrorized the mountain. And on 31 May of Reimei 21 two young people, Amane Ichizu and Kodachi Taiga, will abduct Kaguya from an amusement park on Ryūgū and take him to a mountain in Sōshi, from which he returns.
+Kaguya is the Archer of Dusk. Every day he climbs a sacred mountain on the southern island of Ryūgū, shoots an arrow of light into the sky, brings the night by it, and faints; another Archer, Fugeki Kaya, does the same for the morning in the far north, and the dying man is her keeper. Eken is Kaguya's keeper. He attends the ritual, watches over the unconscious Archer, helps him in daily life, and has received from him a power by which he can make people see, hear and feel what is not there (SUM1:s026:p0007–0009; TWILIGHT:s014:p0166–0168). The power has a history. In the summer of Reimei 20 an illusion of Eken's, known as "the wolf", terrorized the mountain. And on 31 May of Reimei 21 two young people, Amane Ichizu and Kodachi Taiga, will abduct Kaguya from an amusement park on Ryūgū and take him to a mountain in Tsukushi, from which he returns.
 
 Eken has already worked out his plan. He lists the hour of the ritual if it were moved forward, the length of Kaguya's unconsciousness, the way down the mountain, the taxi, the last airplane, a private jet somebody mentioned earlier, the time of sunrise in Enishi and the first flight back (DAWN:s028:p0002–0010). He offers to carry Kaguya wherever Kaguya cannot walk. The idea is good enough that experienced officials adopt it with changes. It also ignores the rule that fixes the hour of nightfall, and it contains a cheerful remark about having once stowed away on an airplane, which horrifies Kaguya (DAWN:s028:p0041–0048). The narration says that Eken left risks and rules out of the calculation because the goal came first, and that he smiles as if to say that he should be praised (DAWN:s028:p0023–0025).
 
@@ -48,7 +48,7 @@ It would be a mistake to see in him from the beginning only a wounded child. The
 
 ## A lie to protect somebody
 
-One morning Eken finds Fugeki Tōko, Kaguya's wife, lying injured at the foot of the stairs. He believes that she is dead (SUM2:s032:p0001). He wonders whether it was an accident, an attempt on her own life, or a flight that went wrong. He remembers that he had put off her troubles until morning. Then he thinks that Kaguya will weep, and that an Archer in despair may be unable to bring the night (SUM2:s032:p0010–0025, p0060–0064). At this moment his power acts. Kaguya comes in, sees a wife who is standing there, and goes out to buy eggs and milk for her (SUM2:s032:p0033–0055).
+One morning Eken finds Fugeki Tōko, Kaguya's wife, lying injured at the foot of the stairs. He takes her for dead, and a doubt remains (SUM2:s032:p0001–0002, p0077). He wonders whether it was an accident, an attempt on her own life, or a flight that went wrong. He remembers that he had put off her troubles until morning. Then he thinks that Kaguya will weep, and that an Archer in despair may be unable to bring the night (SUM2:s032:p0010–0025, p0060–0064). At this moment his power acts. Kaguya comes in, sees a wife who is standing there, and goes out to buy eggs and milk for her (SUM2:s032:p0033–0055).
 
 The power acted without a conscious decision, and yet the narration says that he chose, in an instant, to conceal (SUM2:s032:p0065–0067). He shudders at once at what he has made, because it is his crime that stands there and smiles (SUM2:s032:p0056–0057). The elders of the clan had Tōko removed and ordered him to continue the deception, which he did for days, talking with a figure of his own making (SUM2:s032:p0090–0098). By then he was sleepless and had thoughts of death (SUM2:s032:p0104).
 

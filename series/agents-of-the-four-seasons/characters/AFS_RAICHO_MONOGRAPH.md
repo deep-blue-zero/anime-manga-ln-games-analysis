@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Hazakura Raichō, formerly Kimikage, a ch
 artifact_id: AFS_RAICHO_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -114,7 +114,7 @@ Whether the two of them have ever talked in earnest about the borrowed voice is 
 
 In the spring of Reimei 21 Raichō breaks more rules than his companions know of at the time, and is needed because of it. He hides microphones and a transmitter in the presents that Ruri has chosen with love for the little Agent of Autumn in Kyōkoku. He does it while she sleeps, before there is any quarrel, because one might need an advantage some day (AUT2:s016:p0303–0309). The narration calls his ethical standards extremely low in this field, and remarks that this very lack can save people now and then (AUT2:s016:p0310–0311). It saves people. He sees the attack on the church coming from a tree, telephones Rindō, whom he ordinarily pesters with jokes, and speaks in short, toneless sentences (AUT1:s036:p0777–0790). If it turns out to be a joke, Rindō may kill him. He sets off an alarm, shoots from his hiding place, joins the others, embraces his wife, and hears through his receiver that Autumn is being abducted (AUT2:s016:p0336–0367).
 
-He knocks aside a security officer who has just dismounted, takes his motorcycle and pursues the car (AUT2:s016:p0376–0380). He draws level and aims, the kidnapper holds a weapon to the children, and he falters and keeps to warning shots. In the traffic he loses them (AUT2:s011:p0495–0526). When he finds the abandoned car with Rindō and Sanekazura Miyabi, the head of Nadeshiko's ladies-in-waiting, lying in it as if dead, he dashes his helmet to the ground, calls an ambulance, feels for a pulse, and then reports to Itechō, beginning with an apology (AUT2:s011:p0527–0538).
+He knocks aside a security officer who has just dismounted, takes his motorcycle and pursues the car (AUT2:s016:p0376–0380). He draws level and aims, the kidnapper holds a weapon to the children, and he falters and keeps to warning shots. In the traffic he loses them (AUT2:s011:p0495–0526). When he finds the abandoned car with Rindō and Sanekazura Miyabi, the head of Nadeshiko's maids, lying in it as if dead, he dashes his helmet to the ground, calls an ambulance, feels for a pulse, and then reports to Itechō, beginning with an apology (AUT2:s011:p0527–0538).
 
 This failure weighs on him heavily. He says that everything is his fault, that Ruri had to be guarded by others because he had gone off, and that he had been a step ahead of everybody and had bungled it (AUT2:s020:p0109–0120). He cries out that he should have thrown himself in front of the car (AUT2:s020:p0122). Even so he makes distinctions. The guards acted correctly, he says, and measured as a defense the result was good, since nobody died; the culprit is he (AUT2:s020:p0116–0118). There is honesty in this, and also the old idea that things depend on him. After the collapse on the mountain he sums up to Renri that he has once more been able to do nothing and is incompetent. Renri replies that this is not like him (AUT2:s044:p0215–0216).
 

@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Yukiyanagi Kōbai, character monograph"
 artifact_id: AFS_KOBAI_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -20,7 +20,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 # Yukiyanagi Kōbai (雪柳紅梅), Agent of Spring before Hinagiku
 
-The eight Japanese books are the source of this portrait, and it speaks openly about deaths and disclosures in them. A reference such as `SPR2:s013:p0033` leads to a paragraph: book, spine member of the electronic text, paragraph number. SPR1 and SPR2 are the two Spring books, SUM1 and SUM2 the Summer books. The translations were made for this project; the portrait describes her voice and does not speak in it. The subject dies by her own decision; the text mentions this where it is needed and gives no details.
+The eight Japanese books are the source of this portrait, and it speaks openly about deaths and disclosures in them. A reference such as `SPR2:s013:p0033` leads to a paragraph: book, spine member of the electronic text, paragraph number. SPR1 and SPR2 are the two Spring books, SUM1 and SUM2 the Summer books. The translations were made for this project; the portrait describes her voice and does not speak in it. The subject's death is ruled a suicide; the text mentions this where it is needed and gives no details.
 
 ## An evening and a spring day
 

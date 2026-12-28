@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Kodachi Taiga, heir of the guardians of H
 artifact_id: AFS_TAIGA_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -34,7 +34,7 @@ This is how he cares for somebody. He notices immediately when Ichizu is unwell,
 
 ## The son of the first house
 
-Taiga is the heir of the Kodachi, the priestly family of the shrine on Mount Hōtō in Hagata, a small and closed place in the province of Tsukushi. The Kodachi lead the guardians, a union of local families who look after the mountain (TWILIGHT:s022:p0321–0324). His parents had waited long for a child, there was money, and he was pampered from the beginning; so says Ichizu's father Teruyuki, who is explaining to himself where the money for the abduction came from (TWILIGHT:s024:p0133–0136). He boxes as a hobby and is tall and strong. He has light hair, sharp eyes and more pierced earrings than Kaguya likes to look at, and Kaguya would not have taken him for the son of a priest (TWILIGHT:s014:p0660–0663; TWILIGHT:s022:p0323; TWILIGHT:s022:p0534). He is Ichizu's age and not yet eighteen (TWILIGHT:s029:p0005; TWILIGHT:s033:p0640).
+Taiga is the heir of the Kodachi, the priestly family of the shrine on Mount Hōtō in Hagata, a small and closed place in the region of Tsukushi. The Kodachi lead the guardians, a union of local families who look after the mountain (TWILIGHT:s022:p0321–0324). His parents had waited long for a child, there was money, and he was pampered from the beginning; so says Ichizu's father Teruyuki, who is explaining to himself where the money for the abduction came from (TWILIGHT:s024:p0133–0136). He boxes as a hobby and is tall and strong. He has light hair, sharp eyes and more pierced earrings than Kaguya likes to look at, and Kaguya would not have taken him for the son of a priest (TWILIGHT:s014:p0660–0663; TWILIGHT:s022:p0323; TWILIGHT:s022:p0534). He is Ichizu's age and not yet eighteen (TWILIGHT:s029:p0005; TWILIGHT:s033:p0640).
 
 Since childhood he had been taken along to the yearly meetings of all the guardians of the country, where there was drinking and exchanging of presents (TWILIGHT:s024:p0117–0120). He was at home in the order that he later attacked. As soon as he was qualified as a priest and had succeeded his father, he told Ichizu, he would change everything that was wrong with the guardians. 「ここじゃ小太刀が一番なんだ」 ("Here the Kodachi come first"), he says to comfort her, and that because she is on good terms with him everything is solved (TWILIGHT:s029:p0051–0053). He means it well. It is nevertheless the thought of a boy who expects that the place will one day belong to him, and it asks of her that she should wait.
 
@@ -44,7 +44,7 @@ What is wrong with Hagata he knows exactly. The Amane, Ichizu's family, have bee
 
 For some pages the book lets Taiga speak alone (TWILIGHT:s029:p0001–0095). He addresses first nobody in particular, then Ichizu, who cannot hear him, and at the end a god.
 
-He begins with the girl who was always by herself. He felt sorry for her and spoke to her, and she attached herself to him. At nine she wanted him to tie her shoelaces, at thirteen to take her on his bicycle to buy ice cream; he grumbled, and he does not say whether he did it. He wondered why she obeyed all the adults and was willful only with him. He found the answer as he grew older: at home there was nobody by whom she could be spoiled. So he had to look after her (TWILIGHT:s029:p0005–0029). For years he watched her being prepared for marriage to a god. When news came that the god had married, he was delighted. 「オレの物に出来るかも」 ("Maybe I can make her mine") was his thought, by his own account (TWILIGHT:s029:p0030–0035).
+He begins with the girl who was always by herself. He felt sorry for her and spoke to her, and she attached herself to him. At nine she wanted him to tie her shoelaces, at thirteen to take her on his bicycle to buy ice cream; he grumbled, and he does not say whether he did it. He wondered why she obeyed all the adults and was willful only with him. He found the answer as he grew older: at home there was nobody by whom she could be spoiled. So he had to look after her (TWILIGHT:s029:p0005–0029). For years he watched her being prepared for marriage to a god. In his account the news that the god had married comes only after this, although by the other books Ichizu was then about six (SUM2:s029:p0404; TWILIGHT:s022:p0087, p0090). He was delighted. 「オレの物に出来るかも」 ("Maybe I can make her mine") was his thought, by his own account (TWILIGHT:s029:p0030–0035).
 
 She was not delighted, and this he did not understand. He told her to be glad. He told her to ignore the old people who sighed at supper (TWILIGHT:s029:p0036–0055). He admits that he took the situation too lightly then. Afterwards he saw what nobody else saw, that she had begun to go to a certain cliff and no longer wanted to live, and he did not leave her alone any more. He did whatever she asked, and in the course of it he told her that he loved her and would, if need be, run away with her (TWILIGHT:s029:p0064–0071). They became a couple in secret.
 

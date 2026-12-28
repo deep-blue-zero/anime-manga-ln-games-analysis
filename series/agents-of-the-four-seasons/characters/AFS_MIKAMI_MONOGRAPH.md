@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Mikami: A Character Monograph"
 artifact_id: AFS_MIKAMI_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -78,7 +78,7 @@ When Misuzu moved abroad for a year or two, Mikami was left in charge of Kasai. 
 
 In action he is good at reading a situation. The lift opens on a floor that Hinagiku has turned into a jungle. He is as amazed as Misuzu, but at once concludes that the plan has been betrayed, considers by whom, and sees that they are expected on ground that belongs to the enemy (SPR2:s033:p0664–0682). While Misuzu is hurt that the girl should be hostile to her, he tells her soberly that all of them must be deeply hated, and that no normal person would recognize her affection as affection. In thought he adds that he is probably the one person in the world who can (SPR2:s033:p0685–0691). He holds Misuzu back, sends scouts ahead, considers calling in the second team, and refuses to shoot blindly into the leaves (SPR2:s033:p0693–0702, p0844–0850). In the garden on the top floor he concludes correctly that Himedaka Sakura, Hinagiku's guard, is the more promising target and probably the author of the ambush (SPR2:s033:p0955–0956).
 
-Once his caution fails him, and the cause is anger. Sakura insults him. He is a dog, serving a madwoman. He answers in kind, and remains in control. Then he mentions that Hinagiku left them half dead when she broke out, and Sakura replies cheerfully that in that case nobody died; how merciful of her. ──こいつ、やはり俺が殺す ("This one I will kill after all"), he thinks, and draws and fires, "half automatically", as the narration says (SPR2:s033:p0967–0974). Somebody had in fact died: the cook was crushed (SPR2:s031:p0446). Whether he fires because of that or because of the tone is not said. The shot misses and gives Sakura the opening she wants. With two men to help him he does not manage to defeat her, and he does not notice how cold it is getting (SPR2:s033:p0977–0981, p1103).
+Once his caution fails him, and the cause is anger. Sakura insults him. He is a dog, serving a madwoman. He answers in kind, and remains in control. Then he mentions that Hinagiku left them half dead when she broke out, and Sakura replies cheerfully that in that case nobody died; how merciful of her. ──こいつ、やはり俺が殺す ("This one I will kill after all"), he thinks, and draws and fires, "half automatically", as the narration says (SPR2:s033:p0967–0974). Whether that is true is left open. The narration says that the cook was crushed and does not mention a death (SPR2:s031:p0446). Whether he fires because of what he remembers or because of the tone is not said. The shot misses and gives Sakura the opening she wants. With two men to help him he does not manage to defeat her, and he does not notice how cold it is getting (SPR2:s033:p0977–0981, p1103).
 
 ## Whether it is love
 

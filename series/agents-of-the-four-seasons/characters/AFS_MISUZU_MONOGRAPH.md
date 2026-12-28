@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Misuzu Henderson: A Character Monograph"
 artifact_id: AFS_MISUZU_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -34,7 +34,7 @@ Much of what is known about Misuzu's behavior toward children is contained in th
 
 Misuzu is the head of Kasai (華歳), which in the second book is counted among the most violent groups of raiders and later called the largest of the reform faction (SPR2:s029:p0344; SUM1:s050:p0406). Raiders are armed opponents of the present order of the seasons; the reform faction wants the powers of the four Agents to be used for the country (SUM1:s050:p0393). Her people address her as 御前 (Gozen, roughly "Her Ladyship"), and this is also the name by which the authorities know her (SPR2:s029:p0323). A photograph taken secretly shows a woman of perhaps thirty to thirty-five with long, wavy black hair and large sunglasses; the Four Seasons Agency doubts that the name is her real one, because no records of her school years can be found (SPR2:s029:p0324–0325, p0344).
 
-Her path crosses that of the Agents three times. Ten years before the first book she led the raid on the village of Winter from which Hinagiku, then six, was carried off. Hinagiku escaped in the eighth year, two years before the present action. In the spring of the first two books Misuzu has Nadeshiko abducted, and when the government refuses to negotiate she attacks the office tower of the Four Seasons Agency, in order to blow it up and to take Hinagiku back before that (SPR2:s030:p0424). There she is captured.
+Her path crosses that of the Agents three times. Ten years before the first book she led the raid on the village of Winter from which Hinagiku, then six, was carried off. Hinagiku escaped in the eighth year, two years before the present action. In the spring of the first two books Misuzu has Nadeshiko abducted, and when the Agency grants the ransom and refuses her other terms, her side breaks off the talks, and she attacks the office tower of the Four Seasons Agency, in order to blow it up and to take Hinagiku back before that (SPR2:s029:p0598–0602; SPR2:s030:p0424). There she is captured.
 
 She was born into both of her trades. Her father, a businessman with several companies, led Kasai as his father had before him (SPR2:s030:p0705; SPR2:s031:p0187). Her mother's side traded in weapons, and Misuzu was intended for that trade. Mikami asked her at their first meeting whether she liked weapons. She answered with one word, 『きらい』 ("I hate them", SPR2:s030:p0709–0711). She became an arms dealer nevertheless. When her father made her head of Kasai she took over an association that protested against the government without much of a doctrine, and it grew greatly under her (SPR2:s030:p0774, p0796; SPR2:s031:p0187). After her mother's death she ran the arms business abroad for a year or two, with Hinagiku beside her, then left it to a younger sister and came home (SPR2:s029:p0418, p0429–0431).
 

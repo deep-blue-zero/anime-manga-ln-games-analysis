@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Kayō Zansetsu: A Brother Who Stays Out o
 artifact_id: AFS_ZANSETSU_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -108,7 +108,7 @@ Toward **Kangetsu Itechō**, Sakura's former teacher, Zansetsu behaves with an i
 
 **Seiran and Raichō** both receive what they ask for, but on different terms. Seiran is met with a flat voice, a sigh, a demand for respect, and the threat to break off relations (SUM2:s019:p0188–0193, p0216). With Raichō the broker laughs, takes pleasure in the other man's intelligence, and expresses concern for his life (SUM2:s042:p0277–0286, p0310). Raichō neither likes nor dislikes him, and is grateful for a moment when the information proves good (SUM2:s042:p0506–0508). It is Seiran who tells him, over the telephone, what he takes him for. He concludes from the broker's question that the unknown man is young, has no family of his own and no real tie to his parents (SUM2:s026:p0182–0191). The broker is silent three times. Seiran knows nothing of the facts and is right about much of it.
 
-Of his **parents** Zansetsu speaks with bitterness and in few words. His mother is said to have been kept under treatment for years (SUM1:s036:p0012; SUM2:s016:p0134). When her attack on Kōbai and Hinagiku is mentioned he laughs, says that he is ashamed, and at once assigns the atonement to his father (SUM1:s039:p0093–0100). He warns Sakura to expect nothing good of his father or grandmother. He does concede that these two did more than he to prevent the replacement of Hinagiku, and attributes it to concern for the family's name (SUM1:s039:p0168, p0171). To Seiran he mentions somebody close to him who clung to power, could be neither quite bad nor quite good, and ruined himself by pursuing too many things at once; the description fits Shungetsu, whom he does not name (SUM2:s026:p0178–0180).
+Of his **parents** Zansetsu speaks with bitterness and in few words. His mother is said to have been kept under treatment for years (SUM1:s036:p0012; SUM2:s016:p0134). When her attack on Kōbai and Hinagiku is mentioned he laughs, says that he is ashamed, and at once assigns the atonement to his father (SUM1:s039:p0093–0100). He warns Sakura to expect nothing good of his father or grandmother. He says that these two did more than he to prevent the replacement of Hinagiku, and attributes it to concern for the family's name; there is no second witness for this (SUM1:s039:p0168, p0171). To Seiran he mentions somebody close to him who clung to power, could be neither quite bad nor quite good, and ruined himself by pursuing too many things at once; the description fits Shungetsu, whom he does not name (SUM2:s026:p0178–0180).
 
 ## Speech
 

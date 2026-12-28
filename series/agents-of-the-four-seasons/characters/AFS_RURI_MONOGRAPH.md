@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Hazakura Ruri"
 artifact_id: AFS_RURI_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -32,7 +32,7 @@ These two scenes contain most of what makes Ruri difficult to describe. She is l
 
 ## What was laid on her at ten
 
-Ruri is the younger of twin daughters of the Hazakura, an old and landed house in the village of Summer (SUM2:s042:p0010). An Agent brings a season into the country by song and dance and holds the power that belongs to that season. In Summer's case this is command over living creatures. The office falls to a new person when the last holder dies, and it is held until death. Since the spring of Reimei 20 Ayame has held the same office with the same power, because it passed to her when Ruri was killed and did not leave her when Ruri was revived (SUM1:s019:p0107–0114). Ruri was chosen in the early autumn of Reimei 11, at the age of ten (SUM1:s012:p0062; SUM1:s012:p0160). Her first question was why it was she and what about Ayame (SUM1:s012:p0165). She refused, was scolded, and hid under a quilt (SUM1:s012:p0168–0183; SUM1:s012:p0205). When Ayame offered to become her guard, Ruri hesitated because it would be hard on Ayame, and wanted it all the same (SUM1:s012:p0292–0299).
+Ruri is the younger of twin daughters of the Hazakura, an old and landed house in the village of Summer (SUM2:s042:p0010). An Agent brings a season into the country by song and dance and holds the power that belongs to that season. In Summer's case this is command over living creatures. The office falls to a new person when the last holder dies or can no longer use the power in old age (SPR1:s035:p0452). Since the spring of Reimei 20 Ayame has held the same office with the same power, because it passed to her when Ruri was killed and did not leave her when Ruri was revived (SUM1:s019:p0107–0114). Ruri was chosen in the early autumn of Reimei 11, at the age of ten (SUM1:s012:p0062; SUM1:s012:p0160). Her first question was why it was she and what about Ayame (SUM1:s012:p0165). She refused, was scolded, and hid under a quilt (SUM1:s012:p0168–0183; SUM1:s012:p0205). When Ayame offered to become her guard, Ruri hesitated because it would be hard on Ayame, and wanted it all the same (SUM1:s012:p0292–0299).
 
 The later chapters add what she thought about it. As a child Ruri asked one person after another why the choice had fallen on her. Her parents praised her sunny nature, the officials spoke of the god's will and of sacrifice, and a bird told her how long it would last: 『しぬまでつづくよ。しんだらおわるよ』 ("It goes on until you die. When you die, it ends") (SUM1:s053:p0012). Ayame, whom she asked last, looked down and said that she was sorry. From this Ruri understood that her suffering would not change as long as she lived (SUM1:s053:p0014–0017). At Ryūgū she wonders whether she was chosen by mistake, and thinks that otherwise she would have become Ayame's guard (SUM1:s056:p0250–0254).
 
