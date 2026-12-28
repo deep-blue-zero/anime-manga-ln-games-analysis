@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_ENTERING_FREEZES
 artifact_type: prospective_freeze_register
 generation: IXIS-G1
-version: "1.4"
+version: "1.5"
 status: canonical
 authority_scope: "Append-only record of what the principal knew and expected before each volume; no findings"
 source_boundary: "Run IXIS-RUN-20261228-V01-V12; each section is bounded by the volume before it"
@@ -123,3 +123,27 @@ If V05 ends before the bout concerned is sung, YY1, YY2 and YY4 have had no diag
 **Base rate from earlier volumes.** Of twenty-two forecasts frozen at the exits of V01, V02 and V03, nine were supported, four partly supported, seven contradicted, one was left unresolved and one had no diagnostic opportunity. At V04 four of nine held, two of them by absence only. The recurrent failure at V04 was to expect that a feeling would be told to the person whom it concerns; YY3 is exposed to the same error.
 
 **Assigned to V05's independent readers.** IXIS-C0042, IXIS-C0047, IXIS-C0061, IXIS-C0064, IXIS-C0065 and IXIS-C0070, whose reviewed wording has had no second independent check.
+
+## V06 (frozen 2026-12-28, before any V06 page was opened by the principal)
+
+**Prior exposure of the principal.** V01 to V05 have been read in full. No page, cover, contents page or overview sheet of V06 has been seen, and nothing is known of its image classes beyond the total of 203. V05 has no afterword, no preview and no character sheets; its colophon, jacket and case cover (V05 i0198–i0203) disclose nothing about later events. The general exposures listed for V01 are unchanged.
+
+**Disclosures that still limit credit.** The list in the V03 section remains in force. V05 has since dramatised Ibuki's own awareness of her difficulty with people, Hibana's history of things begun and dropped, and the reason why Urara marks time, and it has touched the vagueness of Karin's aim, Shiori's growth and Yuri's seriousness. Still undramatised, or only touched, and therefore without prospective or discovery credit, are the coldness that Aria notices in Michiru, of which the mask of V05 i0108 may be a part, and how far Anon's performance falls when her interest wanders. A V06 finding on one of these points must rest on a story page alone. The story itself has announced the second assessment with five bouts, the dismissal of one person from the losing group, and a day ashore on which White and Black may join for the graduations of Mimi and Koyuki (V04 i0097–i0111, V05 i0161–i0163); that these take place earns nothing.
+
+**Entering state (from V05 i0197).** Fifteen contestants are left, on the eve of the two graduations; the second assessment has not begun. White: Mimi leads; Hibana, Shiori, Michiru and Mimi hold the first four seats, the fifth is empty, and Ritsu, Karin, Suzu and Yuri are substitutes (IXIS-Q0049). Ritsu must beat Hibana at the first song. Black: Ibuki leads; Hitoe, Urara, Koyuki, Anon and Ibuki hold the seats, and Tsumugi and Shuri are substitutes. Aria sang against all fifteen in one day. She had Karin broken by placing her mother in the room; Kaede has understood it, and Karin does not know it (IXIS-C0074, IXIS-Q0047). Karin has a doubt about her mother, planted by a journalist on Tsubasa's order, and has told nobody (IXIS-C0064, IXIS-C0073, IXIS-Q0052). Kaede has told Aria, not Karin, that she believes Karin sings to please her (IXIS-C0075, IXIS-Q0048). Aria has named anger and sadness in Yuri's singing before the White Stars; Yuri has granted it to Ritsu without an object, and Ritsu has told her, not Mimi, that Mimi's defeats had relieved her (IXIS-C0063, IXIS-C0079). Mimi has not told Ibuki of her seat. She has thanked a girl who had once given her courage; that girl was Ibuki, who has not said so, and whether Mimi knows is open (IXIS-C0078, IXIS-Q0050). Anon has wept over a memory of her mother, and nobody on the ship is shown to know why (IXIS-C0076, IXIS-Q0051). Koyuki has been warned that she will be dropped if she collapses on the stage, and has thanked Mimi as if at a parting (IXIS-C0066, IXIS-Q0046).
+
+**Forecasts.** Six were written after V05 i0197 and before the colophon; they stand as IXIS-PR-0087 to IXIS-PR-0092 in the claim ledger. The five that rest on claims are carried here. Independent review afterwards changed the wording or lowered the confidence of IXIS-C0072, IXIS-C0073, IXIS-C0074 and IXIS-C0078 without changing the forecasts that rest on them. The sixth, IXIS-PR-0087 (at least one bout of the second assessment is sung; HIGH), repeats a fixture of the institution and rests on no claim. It will be adjudicated in the ledger and is not counted as grounded. The labels are distinct from those of the V04 section.
+
+| ID | Forecast | Grounds | Confidence | Falsifier | Base-rate and exposure note |
+|---|---|---|---|---|---|
+| V05-ZZ2, IXIS-PR-0088 | If the fourth bout is sung, Mimi sings it for White | IXIS-C0062 | HIGH | Another White sings it | She has the seat (V05 i0164): weak credit |
+| V05-ZZ3, IXIS-PR-0089 | Karin takes a seat among the White five, on a board or by singing | IXIS-C0073, IXIS-C0074 | MODERATE | All five are named or sung without her | Rests on the empty seat and on the convention that a broken character rises; Aria has said nothing of a rise |
+| V05-ZZ4, IXIS-PR-0090 | Yuri tells Mimi or Tsumugi in words the object or cause of her anger | IXIS-C0063, IXIS-C0072 | MODERATE | Only a third person or the reader hears it; the kind of feeling alone does not count | A like forecast failed at V05 (IXIS-PR-0082) and two about the sisters at V04; IXIS-C0072 speaks against it |
+| V05-ZZ5, IXIS-PR-0091 | Koyuki's strain tells by the page's own word (fall, illness, bench or a song spoilt by it) | IXIS-C0066 | MODERATE | She sings unharmed, or nothing happens | A like forecast failed at V05 (IXIS-PR-0084); a warning by the judge is a set-up that usually returns |
+| V05-ZZ6, IXIS-PR-0092 | Ibuki says to Mimi that the girl in glasses was she | IXIS-C0078 | LOW to MODERATE | It stays unsaid | The scene is complete without it |
+
+If the fourth bout is not sung in V06, V05-ZZ2 has had no diagnostic opportunity. No forecast is made about which group wins or who leaves.
+
+**Base rate from earlier volumes.** Of twenty-eight forecasts frozen at the exits of V01 to V04, ten were supported, four partly supported, nine contradicted, one was left unresolved and four had no diagnostic opportunity. None of the six for V05 earned credit: three supposed that the assessment would be sung, two repeated errors of V04, and one had been announced. Things that the institution has fixed do come, but later than expected. What one person feels about another reaches the person concerned late, veiled or not at all; V05-ZZ4 and V05-ZZ6 are exposed to this.
+
+**Assigned to V06's independent readers.** IXIS-C0071, IXIS-C0072, IXIS-C0073, IXIS-C0074, IXIS-C0075 and IXIS-C0078, whose reviewed wording has had no second independent check, and again IXIS-C0042 and IXIS-C0047, which V05 did not test in their core.
