@@ -4,9 +4,9 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_PERSON_RELATIONSHIP_LEDGER
 artifact_type: character_relationship_ledger
 generation: HNL-G1
-version: "1.2"
+version: "1.3"
 status: canonical
-authority_scope: "Typed person, state, knowledge, directed-edge and expression records through V01, with their schemas; no qualification or reconstruction finding"
+authority_scope: "Typed person, state, knowledge, directed-edge and expression records through V02, with their schemas; no qualification or reconstruction finding"
 source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01; admission state is owned by the entrypoint"
 canonical_home: series/hiroshi-noharas-lunch/HNL_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
@@ -18,9 +18,10 @@ do_not_use_as_current_authority: false
 
 | Control | Present state |
 |---|---|
-| Admitted / inspected volumes | 1 / 1 (V01) |
-| Established people / state / knowledge events | 7 / 11 / 8 |
-| Directed edges / Japanese or ordinary samples | 18 / 11 |
+| Admitted / inspected volumes | 2 / 2 (V01, V02) |
+| Established people / state / knowledge events | 9 / 37 / 12 |
+| People with name evidence | 9 of 9 |
+| Directed edges / Japanese or ordinary samples | 28 / 20 |
 | Reconstruction | NOT_READY; no model or test |
 
 Each record links full causal prose and exact witness support. Comic rendering, a monologue's self-description, a running gag, or anything remembered from クレヨンしんちゃん or an adaptation cannot substitute for person-level evidence. A person known from the parent work is recorded only from the supplied pages, with names, relations and circumstances as those pages establish them.
@@ -41,6 +42,18 @@ The schemas apply from V02 in the form amended by the [first-volume review](audi
 | HNL-P0006 | 遥 (はるか) | Haruka | Names herself in thought (i0071 P3); surname not given; Hiroshi never learns her name on the page | none | i0071 P1 | HIGH (name) |
 | HNL-P0007 | not named | the waitress of the school-days coffee shop | Seen only in Hiroshi's memory; older than he was; attended a university in Akita City, by his report (i0097 P7); eyes never drawn | none | i0097 P3 | HIGH (distinct person) |
 
+**Name evidence:** the reading locator and the basis of the Latin form for each person above. PROJECT_TRANSLITERATION means that no Latin form of the name is recorded in chapters 1 to 9; no official romanisation was looked up.
+
+| Key | Source name | Kana reading and locator | Latin form and basis |
+|---|---|---|---|
+| HNL-P0001 | 野原ひろし | のはら: ruby, V01 i0005 P2, again V01 i0068 P4 and V01 i0100 P7. ひろし: printed in kana, V01 i0005 P2 | Hiroshi Nohara: PRINTED in the title roundel of every chapter, first at V01 i0005 P1 |
+| HNL-P0002 | みさえ | printed in kana, V01 i0006 P3; as sender, V01 i0020 P6 | Misae: PROJECT_TRANSLITERATION |
+| HNL-P0003 | しんのすけ | printed in kana, V01 i0044 P3 | Shinnosuke: PROJECT_TRANSLITERATION |
+| HNL-P0004 | 川口 | かわぐち: ruby, V01 i0102 P2 | Kawaguchi: PROJECT_TRANSLITERATION |
+| HNL-P0005 | 部長 (title only) | NOT RECORDED for the title; no personal name (V01 i0068 P3) | none: "the department head" is an English role label |
+| HNL-P0006 | 遥 | はるか: ruby, V01 i0071 P3 | Haruka: PROJECT_TRANSLITERATION |
+| HNL-P0007 | not named | none: no name is given (V01 i0097 P3) | none: "the waitress" is an English role label |
+
 **State:** `event_id | subject | unit/chapter/horizon | event_time | valid_from/until | prior_event | proposition | type | trigger/stakes/constraints (time, money, company, work) | evidence_layer/confidence | comic_presentation_flag | monologue_only_flag | change_cause | supporting_locators | counterevidence/alternative | claims/full_reading_anchor`. Change cause: DISPOSITION, KNOWLEDGE, RELATIONSHIP, CONTEXT, ROLE, RESOURCE, REVEALED_NOT_NEW, UNRESOLVED. Type: DISPOSITION, PREFERENCE_OR_HABIT (a stated usual choice, restraint, liking or aversion, with the person who reports it), CIRCUMSTANCE (work, household, origin, means), DEVELOPMENT or TEMPORARY. A mood or need that belongs to one meal stays in the meal row. A disposition receives a new row only when a volume changes its scope, confidence or main exception. The V02 transaction adds the habits, preferences and occupation that V01 states and no row yet holds. The comic-presentation flag marks states shown only through exaggerated rendering; the monologue-only flag marks states asserted only in the subject's own monologue.
 
 | Event | Subject | Horizon; event time | Proposition | Type; change cause | Trigger, stakes, constraints | Evidence and flags | Counterevidence or alternative | Claims; reading |
@@ -56,8 +69,20 @@ The schemas apply from V02 in the form amended by the [first-volume review](audi
 | HNL-E-0009 | HNL-P0001 | V01 ch. 4; one afternoon | Celebrates a large deal, forgets how late his lunch is, and lets an important meeting slip his mind | TEMPORARY; CONTEXT | long negotiation, late lunch (i0053 P3, i0054 P2, i0068 P5–P6) | SELF_REPORT HIGH for the hour; that he had known of the meeting is INFERENCE HIGH (i0068 P5); that elation caused the lapse is INFERENCE MODERATE | he blames only the negotiation | HNL-C0009; [ch. 4](readings/HNL_V01_DEEP_READING.md#ch4-第4話-ステーキの流儀-i0053i0068) |
 | HNL-E-0010 | HNL-P0004 | V01 ch. 7; the day after his mistake | Dejected and without confidence although already forgiven; later laughs and praises the food | TEMPORARY; CONTEXT, RELATIONSHIP | an angered client (i0102 P3–P4); treat, role and plates (i0114–i0115) | SELF_REPORT HIGH for the loss; recovery rests on drawing and on Hiroshi's conclusion (i0116 P3) | he says nothing about his confidence afterwards | HNL-C0005; [ch. 7](readings/HNL_V01_DEEP_READING.md#ch7-第7話-パンケーキの流儀-i0101i0116) |
 | HNL-E-0011 | HNL-P0006 | V01 ch. 5; one shift | Embarrassed by her uniform; took the job to change herself; keeps serving while afraid | TEMPORARY fear on a stated self-view; UNRESOLVED | male customers' looks (i0071 P2–P4); Hiroshi's behaviour | SELF_REPORT HIGH in thought; comic-presentation flag | calls herself too self-conscious (i0071 P3) | HNL-C0006; [ch. 5](readings/HNL_V01_DEEP_READING.md#ch5-第5話-ハンバーガーの流儀-i0069i0084) |
+| HNL-E-0012 | HNL-P0001 | V01 ch. 1, 3, 4; standing | A salesman often out on calls, who therefore often has lunch out; calls himself an ordinary salaryman | CIRCUMSTANCE; REVEALED_NOT_NEW | under a department head (i0068 P3–P5), senior to Kawaguchi (i0102 P3) | Reported by Hiroshi: SELF_REPORT HIGH (i0005 P2–P3, i0037 P2, i0053 P3) | no work task is shown; employer, rank and goods are not given | none; [section 7](readings/HNL_V01_DEEP_READING.md#7-the-working-day-and-ordinary-life) |
+| HNL-E-0013 | HNL-P0001 | V01 ch. 1, 3, 6; standing | Has a wife and two children; lives near くるりん寿司 (Kururin Sushi), where the family has eaten and he usually sits in a booth | CIRCUMSTANCE; REVEALED_NOT_NEW | none stated | Reported by Hiroshi: SELF_REPORT HIGH (i0005 P2, i0037 P2, i0038 P2, P6); caption 野原家 ("Nohara household") (i0100 P7) | he does not name the wife or the children where he mentions them | HNL-C0005; [section 8](readings/HNL_V01_DEEP_READING.md#8-people-and-directed-relationships) |
+| HNL-E-0014 | HNL-P0001 | V01 ch. 4; standing | Has a lunch budget that 1,200 yen exceeds | CIRCUMSTANCE; REVEALED_NOT_NEW | the excess is to be balanced later (i0055 P6) | Reported by Hiroshi: SELF_REPORT HIGH (i0055 P5); monologue-only flag | neither the amount nor who sets it is stated | HNL-C0001; [ch. 4](readings/HNL_V01_DEEP_READING.md#ch4-第4話-ステーキの流儀-i0053i0068) |
+| HNL-E-0015 | HNL-P0001 | V01 ch. 1; standing | Loves katsudon | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | her announcement of dinner | Reported by Misae: WRITTEN_MESSAGE, HIGH as her report (i0020 P8) | he never says so and gives hunger as his reason (i0006 P4–P5) | none; [ch. 1](readings/HNL_V01_DEEP_READING.md#ch1-第1話-カツ丼の流儀-i0005i0020) |
+| HNL-E-0016 | HNL-P0001 | V01 ch. 2; standing | Often eats curry at home, sweet and made for children, and has grown used to it | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | household with children | Reported by Hiroshi: SELF_REPORT HIGH (i0022 P3–P4) | that day he wants something properly spiced (i0022 P4) | none; [ch. 2](readings/HNL_V01_DEEP_READING.md#ch2-第2話-カレーの流儀-i0021i0036) |
+| HNL-E-0017 | HNL-P0001 | V01 ch. 3; standing | At conveyor-belt sushi usually takes ordinary fatty tuna and does not pour soy directly onto a piece | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | the premium piece is a luxury at 200 yen (i0043 P3) | Reported by Hiroshi: SELF_REPORT HIGH (i0040 P6, i0043 P2); monologue-only flag | orders the premium piece that day | none; [ch. 3](readings/HNL_V01_DEEP_READING.md#ch3-第3話-回転寿司の流儀-i0037i0052) |
+| HNL-E-0018 | HNL-P0001 | V01 ch. 3; standing | Usually leaves ramen soup because of the salt | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | salt | Reported by Hiroshi: SELF_REPORT HIGH (i0049 P5); monologue-only flag | drinks it that day; the habit limits HNL-SP-0003 | HNL-C0002; [ch. 3](readings/HNL_V01_DEEP_READING.md#ch3-第3話-回転寿司の流儀-i0037i0052) |
+| HNL-E-0019 | HNL-P0001 | V01 ch. 4; standing | Ordinarily cuts steak into mouthfuls | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | none stated | Reported by Hiroshi: SELF_REPORT MODERATE (i0063 P1); monologue-only flag | 普通なら ("ordinarily") may state a custom and not his own habit; cuts large pieces that day (i0063 P2–P3) | none; [ch. 4](readings/HNL_V01_DEEP_READING.md#ch4-第4話-ステーキの流儀-i0053i0068) |
+| HNL-E-0020 | HNL-P0001 | V01 ch. 5; standing | Usually eats hamburgers of another kind than the large one served here | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | none stated | Reported by Hiroshi: SELF_REPORT HIGH (i0078 P2); monologue-only flag | how often, and of what kind, is not stated | none; [ch. 5](readings/HNL_V01_DEEP_READING.md#ch5-第5話-ハンバーガーの流儀-i0069i0084) |
+| HNL-E-0021 | HNL-P0001 | V01 ch. 6; high-school years | Spent weekends in one coffee shop with dry curry, coffee and a book | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | a wish to be noticed by the waitress (i0098 P1) | Reported by Hiroshi: SELF_REPORT HIGH (i0096 P6 to i0097 P1); the waitress calls the order his usual set, REMEMBERED_SPEECH (i0098 P2) | past only: he thinks that he has not eaten the dish since moving to Tokyo (i0096 P2) | HNL-C0008; [ch. 6](readings/HNL_V01_DEEP_READING.md#ch6-第6話-ドライカレーの流儀-i0085i0100) |
+| HNL-E-0022 | HNL-P0003 | V01 ch. 3 and 9; recurrent | Likes hamburger: often ate it as sushi and clamours for hamburger steak at dinner | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | family meals | Reported by Hiroshi (i0044 P3) and by a voice evidently Misae's (i0136 P3); HIGH as reports | he is not shown eating either | HNL-C0005; [section 8](readings/HNL_V01_DEEP_READING.md#8-people-and-directed-relationships) |
+| HNL-E-0023 | HNL-P0004 | V01 ch. 7; standing | Works in Hiroshi's office, deals with a client and goes out on calls | CIRCUMSTANCE; REVEALED_NOT_NEW | his mistake with the client (i0102 P3) | Reported by Kawaguchi: speech, HIGH (i0102 P3, i0116 P2); office drawn (i0101–i0103) | rank and duties are not given | none; [ch. 7](readings/HNL_V01_DEEP_READING.md#ch7-第7話-パンケーキの流儀-i0101i0116) |
 
-Dispositions marked "candidate" rest on one volume. HNL-E-0002 to HNL-E-0005 have no prior event; each is open to revision by the next volume.
+Dispositions marked "candidate" rest on one volume. HNL-E-0002 to HNL-E-0005 have no prior event; each is open to revision by the next volume. HNL-E-0012 to HNL-E-0023 were added by the V01 backfill (HNL-PH-001); each gives what the named person reports, and none has a prior event.
 
 **Knowledge:** `event_id | subject | proposition | KNOWS/BELIEVES/SUSPECTS/UNAWARE/UNKNOWN | how_acquired | event_time | disclosure_unit | reader_horizon | source_layer/confidence | prior_event | locators/claims`. UNAWARE requires diagnostic evidence; silence is not proof. A row is needed only where a belief outlives its chapter, is never corrected or keeps two people apart; an error corrected within the chapter is counted in the chapter comparison, together with the beliefs that prove right.
 
@@ -117,10 +142,94 @@ GAP after V01: no work conversation in ordinary conditions, no sustained speech 
 
 **Qualification:** `subject_key | assessment_boundary | QUALIFIED_PENDING/COMPLETE_AT_BOUNDARY/DEFERRED_EVIDENCE/REASSESS_AFTER_REVISION | source_grounded_rationale | largest_gaps | next_review_trigger | monograph_path_or_NONE | self_containment_review_ref | fidelity_review_ref | prior_record`. A changed outcome appends a new record; the monograph path is added only once a real document exists. The V05 semantic checkpoint makes the first assessment.
 
-The qualification table has no rows, because no person has been assessed after V01. The other tables hold V01 records only; their arguments are in the [V01 deep reading](readings/HNL_V01_DEEP_READING.md).
+The qualification table has no rows, because no person has been assessed after V01 or V02. The other tables of this section hold V01 records; V02 rows are in [V02 records](#v02-records). Arguments are in the [V01](readings/HNL_V01_DEEP_READING.md) and [V02](readings/HNL_V02_DEEP_READING.md) deep readings.
+
+## V02 records
+
+Witness for every bare locator: HNL-JP-V02-W01. Arguments are in the [V02 deep reading](readings/HNL_V02_DEEP_READING.md).
+
+### V02 identity and forms of address
+
+| Key | Source name (reading) | Preferred name | Forms of address and disclosure | First paratext | First narrative locator | Confidence |
+|---|---|---|---|---|---|---|
+| HNL-P0008 | ひまわり (printed in kana) | Himawari | Greeted by Hiroshi on coming home; answers with an infant's echo of the greeting, 「たーい」 ("'ome!"). Presumably the second of his two children (V01 i0005 P2): INFERENCE HIGH; never drawn; age and sex not stated | none | i0154 P7 | HIGH (name) |
+| HNL-P0009 | 店主 (role only, "owner") | the owner of the coffee shop | Called the owner by Hiroshi in thought (i0142 P2). An elderly man whose hand trembles; the server of V01 ch. 6 by INFERENCE HIGH (HNL-C0014) | none | V01 i0090; named by role at i0142 P2 | HIGH (distinct person) |
+
+Additions for people already recorded: Hiroshi calls himself ひろし in thought (i0058 P5, i0080 P6); clients call him 野原さん ("Mr Nohara", i0088 P4); Kawaguchi and the junior of ch. 17 say センパイ ("senpai", i0058 P6, i0123 P3); Misae says あなた ("dear", i0154 P6); the child says 父ちゃん ("Dad", i0154 P6). 俺 for the usual オレ stands at i0042 P2. Kawaguchi is named at i0055 P3 and i0154 P2 and Shinnosuke by Misae at i0020 P6. Haruka is named with ruby at i0093 P2 and called 遥ちゃん ("Haruka", familiar) by her manager.
+
+| Key | Source name | Kana reading and locator | Latin form and basis |
+|---|---|---|---|
+| HNL-P0008 | ひまわり | printed in kana, i0154 P7 | Himawari: PROJECT_TRANSLITERATION |
+| HNL-P0009 | not named | none: role only | none: "the owner" is an English role label |
+
+### V02 state
+
+| Event | Subject | Horizon; event time | Proposition | Type; change cause | Trigger, stakes, constraints | Evidence and flags | Counterevidence or alternative | Claims; reading |
+|---|---|---|---|---|---|---|---|---|
+| HNL-E-0024 | HNL-P0001 | V02 end; ch. 13, 16 | Takes over other people's wishes less often than in V01: one dish, and one wish for next time. Prior event HNL-E-0003 | candidate DISPOSITION; UNRESOLVED | four strangers' orders (i0109 P4–i0110 P4); Kawaguchi's bowl (i0060 P4, i0070 P6) | INFERENCE MODERATE | own grounds in the other seven chapters; plots may simply bring fewer companions | HNL-C0001; [section 6](readings/HNL_V02_DEEP_READING.md#6-choice-and-conduct) |
+| HNL-E-0025 | HNL-P0001 | V02 end; ch. 12, 17 | Repairs a meal in trouble in two chapters. Prior event HNL-E-0004 | candidate DISPOSITION; CONTEXT | too much food (i0047 P6–i0049 P6); Tabasco (i0135 P1–P5) | OBSERVATION of acts HIGH | ch. 10 is repaired by the shop, ch. 13 by Kawaguchi's praise; few meals go wrong | HNL-C0001; [section 8](readings/HNL_V02_DEEP_READING.md#8-people-and-directed-relationships) |
+| HNL-E-0026 | HNL-P0001 | V02 end; ch. 12, 14, 17 | Recovers quickly after disappointment. Prior event HNL-E-0005 | candidate DISPOSITION, two volumes | no train fare (i0054 P6–P7); cold (i0088); a slip (i0138 P5) | INFERENCE MODERATE | in ch. 17 the slip itself is not taken up again, so relief may be postponement | HNL-C0001; [section 8](readings/HNL_V02_DEEP_READING.md#8-people-and-directed-relationships) |
+| HNL-E-0027 | HNL-P0001 | V02 end; ch. 13, 14, 17, 18 | Does not tell other people what is on his mind | candidate DISPOSITION; REVEALED_NOT_NEW | anger (i0058 P4–P6), cold (i0076 P2), low spirits (i0123 P4), gratitude (i0154 P6) | INFERENCE MODERATE; his own reason only in ch. 13, SELF_REPORT HIGH | courtesy to a client; ordinary reserve | HNL-C0015; [section 8](readings/HNL_V02_DEEP_READING.md#8-people-and-directed-relationships) |
+| HNL-E-0028 | HNL-P0001 | V02 ch. 11; standing | Middle manager. Prior event HNL-E-0012 | CIRCUMSTANCE; REVEALED_NOT_NEW | a decision between two methods | Reported by Hiroshi: first-person caption, SELF_REPORT HIGH (i0021 P2) | employer, department and the matter decided are not given | none; [section 7](readings/HNL_V02_DEEP_READING.md#7-the-working-day-and-ordinary-life) |
+| HNL-E-0029 | HNL-P0001 | V02 ch. 18; about a year after he came from Akita | Was poor, lived alone and cooked for himself; found eating alone lonely. Prior event HNL-E-0008 | CIRCUMSTANCE; REVEALED_NOT_NEW | little money (i0144 P3) | drawn memory with SELF_REPORT HIGH (i0143 P1, i0151 P3–P5) | own memory only | HNL-Q0014; [ch. 18](readings/HNL_V02_DEEP_READING.md#ch18-第18話-ナポリタンの流儀-i0139i0154) |
+| HNL-E-0030 | HNL-P0001 | V02 ch. 18; those years | Napolitan became part of his cooking and served him often | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | ketchup alone seasons it (i0145 P1) | SELF_REPORT HIGH (i0152 P1) | a finished habit | HNL-C0014; [ch. 18](readings/HNL_V02_DEEP_READING.md#ch18-第18話-ナポリタンの流儀-i0139i0154) |
+| HNL-E-0031 | HNL-P0001 | V02 ch. 18; standing | Often eats lunch alone, thinking about all sorts of things | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | working day | SELF_REPORT HIGH (i0153 P7) | does not say whether he likes it; asks for it once (i0123 P4) | HNL-Q0014; [section 7](readings/HNL_V02_DEEP_READING.md#7-the-working-day-and-ordinary-life) |
+| HNL-E-0032 | HNL-P0001 | V02 ch. 10; standing | Regularly takes a sausage doughnut, ranks curry bread first, wants melon bread moist inside, drinks milk tea with savoury bread | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | bakery | SELF_REPORT HIGH (i0008 P4, i0009 P3, i0015 P4, i0018 P5–P6); monologue-only flag | other shops only; not shown before | HNL-SP-0021; [ch. 10](readings/HNL_V02_DEEP_READING.md#ch10-第10話-惣菜パンの流儀-i0005i0020) |
+| HNL-E-0033 | HNL-P0001 | V02 ch. 13; standing | Mixes wasabi and soy sauce in a small dish and pours the mixture over a tuna bowl. Related: HNL-E-0017 | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | Kawaguchi pours soy sauce directly (i0062 P1) | SELF_REPORT HIGH (i0062 P2–P6) | grants that people differ (i0061 P6) | HNL-SP-0019; [ch. 13](readings/HNL_V02_DEEP_READING.md#ch13-第13話-マグロ丼の流儀-i0055i0070) |
+| HNL-E-0034 | HNL-P0001 | V02 ch. 18; since V01 ch. 6 | Likes faded coffee shops of the Shōwa era, and this one in particular | PREFERENCE_OR_HABIT; KNOWLEDGE of a good first lunch, or REVEALED_NOT_NEW as nostalgia | V01 doubt about samples in the window (V01 i0087 P3); fondness on leaving (V01 i0100 P2) | SELF_REPORT HIGH for the liking (i0139 P3); its cause INFERENCE MODERATE | nostalgia for the period, named in the same breath | HNL-C0014; [section 8](readings/HNL_V02_DEEP_READING.md#8-people-and-directed-relationships) |
+| HNL-E-0035 | HNL-P0002 | V02 ch. 10; from that day or shortly before | On a diet without carbohydrates | TEMPORARY; UNRESOLVED | the present of bread | Reported by Misae: speech HIGH (i0020 P6) | duration and reason not stated | HNL-C0005; [ch. 10](readings/HNL_V02_DEEP_READING.md#ch10-第10話-惣菜パンの流儀-i0005i0020) |
+| HNL-E-0036 | HNL-P0004 | V02 ch. 13; that morning | Has won a large contract and is cheerful. Prior event HNL-E-0010 | DEVELOPMENT; CONTEXT | work with a client | Reported by Kawaguchi: speech HIGH (i0055 P2–P3) | one success; whether his confidence has changed is not said | none; [ch. 13](readings/HNL_V02_DEEP_READING.md#ch13-第13話-マグロ丼の流儀-i0055i0070) |
+| HNL-E-0037 | HNL-P0006 | V02 ch. 15; first day in a new job | Has left the hamburger shop, works at an omurice shop, matches a lipstick to the uniform and is pleased when it is praised; keeps serving while afraid. Prior event HNL-E-0011 | UNRESOLVED between DEVELOPMENT and CONTEXT | a kind manager (i0093 P2, i0095 P4) | speech and thought HIGH (i0093 P4, i0100 P5–P6) | a different uniform and workplace, against her stated wish to change (V01 i0071 P3) | HNL-C0006; [ch. 15](readings/HNL_V02_DEEP_READING.md#ch15-第15話-オムライスの流儀-i0089i0104) |
+
+### V02 knowledge
+
+| Event | Subject | Proposition | State | How acquired | Time; reader horizon | Layer and confidence | Locators; claims |
+|---|---|---|---|---|---|---|---|
+| HNL-K-0009 | HNL-P0006 | That Hiroshi has tracked her down and is after her. Prior event HNL-K-0005 | BELIEVES; never corrected | recognition, then thirst, haste and overheard words | ch. 15; the reader knows each innocent cause | thought HIGH | i0094 P4–P5, i0096 P6, i0097 P6, i0098 P5, i0100 P4, i0101 P3, i0104 P6; HNL-C0006 |
+| HNL-K-0010 | HNL-P0001 | That the waitress knows and fears him. Prior event HNL-K-0006 | UNAWARE; no sign that he recognises her | no disclosure | ch. 15; the reader knows throughout | INFERENCE HIGH: polite orders and farewell (i0096 P2, i0104 P5) | HNL-C0006 |
+| HNL-K-0011 | HNL-P0004 | Why Hiroshi's face is stiff | SUSPECTS a bad tooth; never learns of the anger | sees his face, asks, gets no true answer | ch. 13; the reader knows | speech HIGH; that he never learns is INFERENCE HIGH | i0058 P4–P6, i0070 P2; HNL-C0015 |
+| HNL-K-0012 | HNL-P0002 | Why Hiroshi came home instead of drinking | UNAWARE of the memory behind it; the message gives no reason. Compare HNL-K-0007 | asks, and is put off | ch. 18; the reader knows | speech HIGH | i0154 P3, P6; HNL-C0005, HNL-C0015 |
+
+### V02 directed relationships
+
+One row for each direction of a recurring pair, with the prior edge in the first cell.
+
+| Event | From → to | Horizon; setting | Expressed position and shown conduct | Recipient response | Inferred state; confidence | Asymmetry | Counterevidence or alternative | Locators; claims |
+|---|---|---|---|---|---|---|---|---|
+| HNL-D-0019; prior HNL-D-0007 | HNL-P0002 → HNL-P0001 | ch. 10, 18; DOMESTIC | Thanks him, declines the bread because of her diet and gives it to him and the child; welcomes him home, asks why he is early; very probably calls everyone to dinner | cry of dismay; evasion | goodwill with her own decisions; HIGH | she decides what is eaten at home | voices and one hand; the dinner call is hers by INFERENCE HIGH | i0020 P5–P6, i0154 P5–P7; HNL-C0005 |
+| HNL-D-0020; prior HNL-D-0008 | HNL-P0001 → HNL-P0002 | ch. 10, 18; DOMESTIC, partly by message | Remembers and buys what she once wanted, expecting renewed love; gives up an evening for home, asks for dinner, evades her question | thanks and refusal; a question; dinner | attachment shown in acts; HIGH | he keeps the reason to himself | the present also flatters him (i0020 P3) | i0006 P2, i0020 P3, i0154 P2–P3, P6; HNL-C0005, HNL-C0015 |
+| HNL-D-0021; prior HNL-D-0009 | HNL-P0001 → HNL-P0003 | ch. 18; DOMESTIC | Denies twice, in rough speech, that he has been laid off | the taunt is repeated | familiar irritation; MODERATE to HIGH | father and child | the speaker of the taunt is inferred | i0154 P6–P7; HNL-C0004 |
+| HNL-D-0022; prior HNL-D-0010 | HNL-P0003 → HNL-P0001 | ch. 18; DOMESTIC | Guesses that he has been laid off and chants the word | denial | teasing, perhaps notice of something unusual; MODERATE | child and father | the voice could be another child, though ひまわり answers separately | i0154 P6–P7; HNL-C0005 |
+| HNL-D-0023; prior HNL-D-0013 | HNL-P0001 → HNL-P0004 | ch. 13, 18, probably 17; WORK, MEAL | Treats him, resents the dearer order in thought, says nothing, enjoys his praise; declines lunch with an apology; drops a promised drink | thanks; none shown to the last | generosity with hidden resentment; HIGH | seniority; he pays | ch. 17 identity INFERENCE HIGH; whether he cancels the drink is not shown | i0055 P4, i0057 P1–i0058 P5, i0068 P6, i0070 P4, i0123 P4, i0154 P2; HNL-C0015 |
+| HNL-D-0024; prior HNL-D-0014 | HNL-P0004 → HNL-P0001 | ch. 13, probably 17; WORK, MEAL | Reports his contract, orders freely, invites him to look, notices his face and asks, praises the tuna, thanks him; offers lunch when he is low; has a drinking appointment with him | silence, then pleasure; refusal | trust and liking; HIGH | junior; does not know the norm he breaks | ch. 17 identity INFERENCE HIGH, from face, tie and speech | i0055 P2–P3, i0056 P6, i0058 P6, i0061 P1–P2, i0068 P3–P5, i0070 P2, i0123 P3, i0154 P2; HNL-K-0011 |
+| HNL-D-0025; prior HNL-D-0015 | HNL-P0006 → HNL-P0001 | ch. 15; MEAL, staff and customer | Recognises and fears him; serves correctly; relieved at the till, then horrified | he does not perceive it | fear; HIGH, never corrected | customer role; she cannot hear his thoughts | she reads his indifference to the size rightly | i0094 P4–i0101 P4, i0104 P2–P6; HNL-C0006 |
+| HNL-D-0026; prior HNL-D-0016 | HNL-P0001 → HNL-P0006 | ch. 15; MEAL, staff and customer | Orders politely, accepts her offer, asks for water, promises to come again | alarm | goodwill without recognition; HIGH | he does not know that they have met | none seen | i0096 P2–P4, i0097 P3–P5, i0104 P5; HNL-C0006 |
+| HNL-D-0027; no prior row (V01 i0090–V01 i0091 stayed local) | HNL-P0001 → HNL-P0009 | V01 ch. 6, V02 ch. 18; MEAL, customer and owner | In V01 doubts his cooking because of the trembling hand; in V02 notes that it is worse and worries, without doubting the food; says nothing to him | service as usual | silent concern; MODERATE | customer; the owner works alone | the object of the worry is not printed (i0140 P7) | i0140 P5–P7, i0142 P2; HNL-C0014 |
+| HNL-D-0028; no prior row | HNL-P0009 → HNL-P0001 | V02 ch. 18; MEAL, owner and customer | Serves coffee and napolitan courteously | none beyond the order | no evidence that he recognises him; UNKNOWN | none stated | a shop with few visitors might know him | i0140–i0142, i0152 P2; HNL-C0014 |
+
+### V02 ordinary and expression samples
+
+| Sample | Subject | Audience | Horizon; situation | Layer; attribution | Japanese form and gloss | Register or pragmatic feature | Baseline or exception | Locators; claims |
+|---|---|---|---|---|---|---|---|---|
+| HNL-X-0012 | HNL-P0001 | the child | ch. 18; DOMESTIC | speech; HIGH | 「ちげーよ!」 ("No, I haven't!") | rough plain denial | first spoken answer to a child in the work | i0154 P6; HNL-C0004 |
+| HNL-X-0013 | HNL-P0001 | Misae | ch. 18; DOMESTIC | speech; HIGH | 「うんちょっとな」 ("Yeah, well…") | evasive, unfinished | continues HNL-X-0004 | i0154 P6; HNL-C0004, HNL-C0015 |
+| HNL-X-0014 | HNL-P0001 | Misae | ch. 18; DOMESTIC | written message; HIGH | 「今日はやっぱりまっすぐ帰るよ。晩メシよろしくな。」 ("I'm coming straight home today after all. Dinner, please.") | plain announcement and request | against HNL-X-0008: no word of affection, no reason | i0154 P3; HNL-C0005 |
+| HNL-X-0015 | HNL-P0001 | a junior, very probably Kawaguchi | ch. 17; WORK | speech; HIGH | 「悪いな」 ("Sorry") and 「今日は1人にさせてくれ」 ("Let me be alone today") | short apology, request without a reason | milder than HNL-X-0006 | i0123 P4; HNL-C0015 |
+| HNL-X-0016 | HNL-P0001 | a client on the telephone | ch. 14; WORK | speech; HIGH | 「すぐに伺います!!」 ("I'll come at once!!") | humble verb | baseline towards clients; answers the gap noted after V01 in part | i0073 P2; HNL-SP-0024 |
+| HNL-X-0017 | HNL-P0001 | self, about Kawaguchi | ch. 13; MEAL | thought; HIGH | 「てめー」 ("you bastard") | insult kept in thought | contrast with silence and a smile | i0057 P1, i0058 P5; HNL-C0004 |
+| HNL-X-0018 | HNL-P0001 | self | ch. 15, 16; MEAL | thought; HIGH | 「どうだこの決断力!!」 ("How's that for decisiveness!!") and 「どうだ!このチャレンジ精神!!」 ("How's that! This spirit of challenge!!") | addresses an imagined audience | HNL-FP-0006 | i0092 P4, i0110 P6; HNL-C0013 |
+| HNL-X-0019 | HNL-P0004 | Hiroshi | ch. 13; MEAL | speech; HIGH | 「センパイどーしたんすか?」 ("Senpai, what's wrong?") | clipped polite form, direct question | continues HNL-X-0010 | i0058 P6; HNL-K-0011 |
+| HNL-X-0020 | HNL-P0006 | self | ch. 15; WORK | thought; HIGH | 「やっと帰っていただける…」 ("At last he will be good enough to leave…") | deference kept in private | repeats HNL-X-0011 with another spelling | i0104 P3; HNL-C0006 |
+
+GAP after V02: a sustained conversation between Hiroshi and Misae, a meal at home, and ordinary talk with colleagues about work. The gaps noted after V01 are closed for a spoken answer to a child and partly for work talk (i0073 P2, i0076).
 
 ## Updates, corrections and coverage
 
 Append material records with each accepted volume. Stable IDs and first disclosure horizons survive. Current indexes route latest IDs by subject, direction and horizon without replacing history. Correct through `correction_id | prior_record | date | old/new | source_basis | affected_claims`; interpretive changes enter claim history.
 
 Coverage controls change only with `event_id | date | old/new | unit_scope | evidence_routes | remaining_gap | role`. No-change belongs in the checkpoint manifest unless the absence itself matters. At checkpoints, check ordinary, work, meal and domestic contexts, interlocutor variety across hierarchy, source layers including monologue against conduct, contradictory cases, and whether any record rests on parent-work memory rather than the pages.
+
+| Event | Date | Old → new | Unit scope | Evidence routes | Remaining gap | Role |
+|---|---|---|---|---|---|---|
+| HNL-PH-001 | 2026-12-28 | State events 11 → 23; name evidence for 0 → 7 people; no earlier row changed | V01 backfill assigned to the V02 transaction by the [first-volume review](audits/HNL_V01_ARCHITECTURE_REVIEW.md#deferred-items), because no row held occupation, habits, preferences or the basis of the names | accepted V01 reading and the principal's page records; no page image reopened | employer, rank, home town and the amount of the lunch budget are not given; the reading of 部長 ("department head") is not recorded | V02 principal |
+| HNL-PH-002 | 2026-12-28 | People 7 → 9; state events 23 → 37; knowledge 8 → 12; directed edges 18 → 28; samples 11 → 20; no V01 row changed | V02 | accepted V02 reading, page records and the pages reopened at the close | employer, department, home town, budget, the owner's name, any face of Misae or the children | V02 principal |
