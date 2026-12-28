@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Fremea Seiverun through V07"
 artifact_id: ITEM_SISTER_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -156,7 +156,7 @@ It is tempting to hear an answer to a much graver pronouncement earlier in the v
 
 Hanano offers Frenda a future numbered in birthdays. Be there the moment Fremea turns eight. Walk beside her at nine and ten. Otherwise, on the prescribed course, Frenda will die before this time next year, Hanano says. Frenda would sooner die than betray ITEM to live. There is more than one loyalty in that answer. After Fremea went off to dance in August, Frenda promised Mugino she would never betray her. During the emergency at the fireworks she thought that abandoning the team could cost her the means to protect Fremea. Neither memory is explicit here. Left alone, Frenda is certain of her answer and unsure whether this was the time to give it. The reader has had every reason to take seriously the pleasure of two sisters walking together and every reason to doubt that either of them can arrange it at will. The choice and the anxiety are Frenda’s. Fremea has no part in authorizing a sacrifice in either direction (V02/13.41–55, V02/13.138–147, V02/14.4, V03/06.170–172, V05/04.114–136, V05/05.530–543, V06/06.128–151, V07/08.118–144, V07/08.152–160, V07/08.167–183).
 
-The operator using the name Hanano is an adult and one of several Voices. In the September supplement a speaker introduces herself as Hanano, takes credit for goading ITEM into leaving the city and uses 「こいつときたら」 (“honestly, this one”), just as the Voice who named Fremea did. Even in disguise in October Hanano uses the expression. She is very likely the speaker who named Fremea in September. The difficulty of proving identity from a call and the actual seizure of her office by another woman tell against extending that confidence to every conversation. Neither the identity of the kidnappers’ employer nor the use of Hanano’s name by a substitute is established (V01/14.79–87, V04/03.27–45, V04/06.310–331, V04/11.5–8, V05/13.65–74, V06/11.32–43, V07/10.123–141, V07/12.17–23).
+The operator using the name Hanano is an adult and one of several Voices. In the September supplement a speaker introduces herself as Hanano, takes credit for goading ITEM into leaving the city and uses 「こいつときたら」 (“honestly, this one”), just as the Voice who named Fremea did. Even in disguise in October Hanano uses the expression. She is very likely the speaker who named Fremea in September. The difficulty of proving identity from a call and the occupation of her chair by another woman acting under orders tell against extending that confidence to every conversation. Neither the identity of the kidnappers’ employer nor the use of Hanano’s name by a substitute is established (V01/14.79–87, V04/03.27–45, V04/06.310–331, V04/11.5–8, V05/13.65–74, V06/11.32–48, V07/10.123–141, V07/12.17–23).
 
 In Hanano’s October calculations Fremea’s survival is supposed to be assured. Her death could therefore disrupt the future. Hanano wants to kill a particular adversary, the sixth among Academy City’s most powerful ability users, who gives the name [Aihana Etsu](ITEM_SIXTH_MONOGRAPH.md) (藍花悦, あいはなえつ). There is a price to choosing so vulnerable a victim as Fremea. An attempt on her life could draw in unpredictable heroes. That estimate establishes neither a power Fremea can exercise nor a guarantee of safety. Hanano’s own account of prediction involves privileged access to a supercomputer. When the telephone rings, the narration records a lost bet. Hanano expresses her surprise at who has called. She had worked hard to have Frenda 「泣きついてくる」 (“come crying for help”) to her. She addresses the caller as Takitsubo. The identification and her accusation of treachery go unanswered here (V07/10.29–45, V07/12.6–13, V07/12.17–23, V07/12.30–37, V07/12.49–55, V07/14.15–17).
 
@@ -169,6 +169,8 @@ With Frenda there is particular license to sound grand, to protest, to be reassu
 It is still quite possible that what Fremea wants from the future is dinner. The fate of the eggs goes unreported. What she offered Frenda before the emergency is harder to dismiss. She wanted something for herself. At Frenda’s first objection she extended the benefit to the very person who objected. On Fremea’s understanding of a sufficiently generous sky there is room for her sister to have a constellation of her own (V07/08.37–57, V07/08.94–107, V07/08.139–144).
 
 ## Evidence and review
+
+**2026-12-28 · 1.1.** Hanano knows the woman who took her place was acting on orders (V06/11.38–48). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
 
 **Standalone · 2026-12-28 · V07.** Pass. The reader recovered three different audiences, the limits of the child’s knowledge and the difference between her sister’s suggestion and the commission Fremea believes she has received. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 

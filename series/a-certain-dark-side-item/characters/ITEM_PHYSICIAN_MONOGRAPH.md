@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — The underground physician treating the driv
 artifact_id: ITEM_PHYSICIAN_MONOGRAPH
 artifact_type: character_monograph
 series: a-certain-dark-side-item
-version: "1.0"
+version: "1.1"
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -72,7 +72,7 @@ In Volume 6 the identification is much stronger. The same unusual conjunction of
 
 ## A good enough reason to leave
 
-Kinuhata is recovering downstairs. The doctor opens with a joke perilously close to the truth. If Kinuhata meant to get hurt while sparing her major vessels and organs, she has a career ahead of her staging accidents for compensation. When Kinuhata objects that cars have dashboard cameras, the doctor promptly expands the market to insured skaters. In fact Kinuhata turned off her defensive power during an attack to make a deception credible to Mugino. The readings on the health app Takitsubo showed Mugino were faked. The bleeding was real enough for Kinuhata to fear she had gone too far. Kinuhata confessed to lying to Mugino about helping outsiders. There is no indication that the physician heard the confession, or that Kinuhata could have controlled the path of a fragment (V06/08.605–633, V06/08.650–653, V06/08.726–743, V06/08.864–870, V06/09.12–17, V06/09.30).
+Kinuhata is recovering downstairs. The doctor opens with a joke perilously close to the truth. If Kinuhata meant to get hurt while sparing her major vessels and organs, she has a career ahead of her staging accidents for compensation. When Kinuhata objects that cars have dashboard cameras, the doctor promptly expands the market to insured skaters. In fact Kinuhata turned off her defensive power during an attack to make a deception credible to Mugino. The readings on the health app Takitsubo showed Mugino were faked. The bleeding was real enough for Kinuhata to fear she had gone too far. Kinuhata confessed to lying to Mugino about helping a civilian forced to rob a bank. There is no indication that the physician heard the confession, or that Kinuhata could have controlled the path of a fragment (V06/08.605–633, V06/08.650–653, V06/08.726–743, V06/08.864–870, V06/09.12–17, V06/09.30).
 
 This time professional pride gets an explicit declaration. The doctor promises to leave no scar. She gives a timetable for removing stitches and warns Kinuhata against worrying about changes around the end of a course of antibiotics. Kinuhata questions the prescription. The physician replies that disinfection is both fundamental and troublesome, then asks if Kinuhata distrusts every word a doctor says. Kinuhata replies that it depends on the kind of doctor. An underground one might tell any lie to scare money out of a patient. The physician laughs softly in agreement. To a suggestion of kindness she had answered with a command to be quiet. The suggestion that she might be a crook lets the consultation proceed quite comfortably (V02/06.125–126, V06/09.20–25).
 
@@ -87,6 +87,8 @@ Kinuhata declines with a child’s smile that the narration doubts she would sho
 With a patient already in her care and danger likely to resume, the physician may take the initiative in changing where or for how long that patient stays. There is strong evidence for practical explanation in informal language, occasionally so compressed that it needs a second try. These shifts in register survive on the page. No performed voice is available. With someone who can still choose, she may offer an additional margin of safety in terms that leave her free to make money out of it. Confidence is lower about the offer than about the explanation. It has been heard once, with a bed available downstairs. Competing claims on the flying theater, a patient unable to pay or an appeal from the person whose hospital she left would each put a different pressure on her account of herself. Her priorities in those cases remain open (V02/06.122–127, V02/06.151–168, V06/09.8–14, V06/09.20–43).
 
 ## Evidence and review
+
+**2026-12-28 · 1.1.** Kinuhata's admission concerns the coerced bank robber (V06/08.864–870). [Judgments across the studies](../ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ).
 
 **Standalone · 2026-12-28 · V07.** Pass. The reader weighed a fee against a cost in capacity and distinguished the two kinds of bed. The physician’s limits as an observer of events outside the hospital came through clearly. See the [review conditions](../ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07).
 
