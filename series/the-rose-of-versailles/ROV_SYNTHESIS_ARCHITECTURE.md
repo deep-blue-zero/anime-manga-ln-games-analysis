@@ -4,7 +4,7 @@ series: the-rose-of-versailles
 artifact_id: ROV_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: ROV-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "INITIAL one-lane historical shōjo-manga longitudinal architecture and derived-use contract"
 source_boundary: "Reviewed against accepted Japanese volume 01; the entrypoint records the reading high-water"
@@ -177,7 +177,7 @@ Generated dialogue, letters, scenes and predictions remain synthetic outputs, ne
 
 INITIAL. A first-volume architecture review is mandatory: after volume 01 is accepted, confirm or revise the setting-dependent homes (position, presentation, chronology, historical narration, account, action), the chapter grammar of the locator, the apparatus classes, the court and period register controls, the ばら question and the specialist default before volume 02 is admitted. Review again at the edition-continuity checks, at the side-story gate, at source-earned structural boundaries, on any new source or edition (including a supplied side-story lane), at sequential completion, before specialists and synthesis, and before release.
 
-Role-gap results use SATISFIED/PARTIALLY_SATISFIED/MISSING/MISROUTED/TOO_THIN/NOT_APPLICABLE with exact home, evidence, impact and repair owner. Extend only for independent recurring evidence or retrieval need; backfill material gaps, not cosmetic symmetry. In the ledgers one lead row describes an event and other rows give its ID with only what their own schema adds. At the volume 03 checkpoint, or once the person ledger passes 150 KB, records move into one file per volume while schemas, controls and the current index stay in the present files and IDs stay unchanged.
+Role-gap results use SATISFIED/PARTIALLY_SATISFIED/MISSING/MISROUTED/TOO_THIN/NOT_APPLICABLE with exact home, evidence, impact and repair owner. Extend only for independent recurring evidence or retrieval need; backfill material gaps, not cosmetic symmetry. In the ledgers one lead row describes an event and other rows give its ID with only what their own schema adds. The records of all three ledgers stand in `ledgers/`, one file for each ledger and volume (`ROV_…_LEDGER_VNN.md`). Schemas, controls, corrections, cumulative tables and the current index stay in the parent files. A row stays in the volume that wrote it, a revision goes into the volume that makes it, and IDs never change.
 
 The entrypoint, method, architecture and current indexes change by targeted edits with history. Witness bindings, observation events, account records, outside-context notes, open questions, forecasts and prospective freezes are append-preserving. Frozen readings receive errata and revisions, not rewrites. No fictitious run closure is created.
 
@@ -186,6 +186,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 1.0 | 2026-12-11 | INITIAL one-lane historical shōjo-manga architecture; historical-context and neutrality boundaries; position, presentation, chronology, narration, account and action homes conditional on first-volume review; edition-continuity checks across two packaging groups; side-story gate and future side-story lane defined; ばら held as an open question; anime, films, stage, general history, reception and outside summaries excluded; related project kept separate; no narrative claims |
 | 1.1 | 2026-12-28 | Independent foundation review repairs at run opening: entering-freeze and transaction homes, specialist self-selection, reviewer selection outside cited evidence, and an edition check split so that no unadmitted story page is opened early |
 | 1.2 | 2026-12-28 | First-volume architecture review after volume 01: homes confirmed, revised or limited; `Ch.NONE` for volumes without printed chapters; apparatus scout; reviewer coverage by claim support and a check of repairs; one lead row per event; current index in the person ledger; ledger partition by volume when the person ledger passes 150 KB or at the volume 03 checkpoint |
+| 1.3 | 2026-12-28 | Ledger records divided by volume at the close of volume 02, when the person ledger passed 150 KB; no record changed |
 
 ## 9. Execution and retrieval
 
