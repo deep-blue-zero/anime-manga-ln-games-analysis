@@ -211,3 +211,103 @@ Text of the current view at the end of V36, replaced there under `HQ-TX-0037`, w
 - HQ-EA-003: graded for V02 to V36 by
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 38
+
+Arguments are in the [volume reading](../readings/HQ_COL_V38_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V38 unless marked V01 to V37.
+
+Quotations are EXACT_VERIFIED on the still image, enlarged where lettering was small, 2026-12-28.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0879 | i0019–i0021 | Boxes, THOUGHT | 「乗り遅れるな」 (“don't get left behind”); Akaashi: 「繋げ/なんとしても…!」 (“keep it alive, / whatever it takes…!”), 「…俺が影山や宮侑のようであれば」 (“…if I were like Kageyama or Miya Atsumu”) | 3; 4.1 |
+| HQ-E-0880 | i0022 | STATEMENT | Yamamoto: 「練習試合やってるみたいな感覚になった」 (“it felt as if we were playing a practice match”), 「1点とる事だけ考えてた」 (“I was thinking only of taking one point”) | 4.1 |
+| HQ-E-0881 | i0023–i0025 | STATEMENT | Bokuto: 「お前/「絶対に負けられない戦い」とか思ってない?」 (“you / aren't thinking of this as a ‘fight we absolutely can't lose’, are you?”), 「じゃあさ/今まで負けてもいい戦いはあった?」 (“well then, / has there ever been a fight you could afford to lose?”), 「だって赤葦だもん」 (“because he's Akaashi”) | 3; 4.1 |
+| HQ-E-0882 | i0029–i0030 | STATEMENT | Yamiji: 「でもあれは/もっと理性的な言葉だ」 (“but that is / a more rational word”), 「今18点…あ 19点になったけど次重要なのは/20点目じゃねえの?」 (“18 points now… ah, it's become 19, but isn't the important thing next / the 20th?”) | 3; 4.2 |
+| HQ-E-0883 | i0033, i0166, i0177 | STATEMENT, OBSERVATION | 「ライッ!」 (“mine!”), Konoha; 「ライッ」 (“mine”), Sawamura; 「オーライ」 (“mine”), Suwa: three claims, each played by the caller | 8; 9 |
+| HQ-E-0884 | i0035–i0036 | THOUGHT, STATEMENT | Akaashi: 「木兎さんをコントロールした気になっていた」 (“I'd come to fancy that I was controlling Bokuto-san”); aloud 「なんて烏滸がましい…!」 (“how presumptuous…!”); 「俺ごときが/試合をどうこうしようなど」 (“that the likes of me / should want to do something with the match”) | 3; 4.2 |
+| HQ-E-0885 | i0038–i0040 | STATEMENT, boxes | Akaashi: 「スターを前にして俺にできる事は/〝いつも通り〟の供給だけです」 (“what I can do, faced with a star, is only / to supply him ‘as always’”); 「自分がコントロールできるのは/自分の思考と行動だけ」 (“What one can control / is only one's own thoughts and actions”) | 3; 4.2 |
+| HQ-E-0886 | i0041–i0042 | THOUGHT, OBSERVATION | 「嫉妬も憧れも/試合中は不要」 (“envy and admiration / are not needed now”); a soft ball against Unnan's hand that comes back | 4.2 |
+| HQ-E-0887 | i0059–i0060 | STATEMENT | Kiryū: 「「楽しい」/こそが/「最強」なんや」 (“‘fun’ / is what / is ‘strongest’”); Mami: 「「楽しい」は作れる!!/きっちい筋トレと練習次第で!!!」 (“‘fun’ can be made!! / It all depends on brutal weight training and practice!!!”) | 4.3 |
+| HQ-E-0888 | i0061, i0063–i0065 | Boxes | Kiryū: 「木兎光太郎/俺はお前がこわい」 (“Bokuto Kōtarō, / I am afraid of you”), 「仲間に恵まれた自信はある」 (“I am confident that I've been blessed with comrades”), 「逃げ出すくらいなら/自惚れろ」 (“rather than run away, / be conceited”) | 3; 4.3 |
+| HQ-E-0889 | i0069–i0070 | STATEMENT, OBSERVATION | 「〝楽〟じゃなく/〝楽しい〟を考えて」 (“think not of ‘easy’ / but of ‘fun’”); the boy alone on the road, without a word | 3; 4.4 |
+| HQ-E-0890 | i0074, i0091 | THOUGHT, STATEMENT | Kuzuri: 「〝引っ張られる〟のもあるか」 (“perhaps ‘being pulled along’ comes into it too”); Kuroo on Bokuto's form, 「敵も」 (“the opponents'”), 「味方も」 (“and his own side's”) | 3; 4.4; 4.5 |
+| HQ-E-0891 | i0078 | STATEMENT, box | Bokuto: 「全部決めたい 全部拾いたい 全部勝ちたい」 (“I want to put them all away, dig them all, win them all”); Akaashi hears in “fun” something tremendously difficult | 3; 4.4 |
+| HQ-E-0892 | i0085–i0087 | Boxes | Kiryū: 「敗北の恐怖/他人の評価」 (“the dread of defeat, / other people's judgement”); 「こん男に付いて行く事で精一杯/バレーボールをすることで精一杯」 (“it takes all I have to keep up with this man, / it takes all I have to play volleyball”) | 3; 4.4 |
+| HQ-E-0893 | i0095–i0096 | STATEMENT | Sarukui: 「めっちゃ打ち易かった」 (“so easy to hit”); Akaashi: 「俺にできる事以外はできないですから」 (“I can't do anything except what I can do, after all”); Bokuto: 「でも知ってる?/試合で100%出すって皆ができる事じゃないよ」 (“but do you know? / Giving 100% in a match isn't something that everybody can do”) | 4.5; 9 |
+| HQ-E-0894 | i0107, i0109 | Boxes, THOUGHT | 「でもね赤葦/俺には/120%をちょうだい」 (“But you know, Akaashi, / to me / give 120%”); Akaashi: 「ちょっとやってみたい」 (“I'd rather like to try it”) | 3; 4.5; 4.6; 9 |
+| HQ-E-0895 | i0115–i0116 | OBSERVATION | Konoha overhand, Akaashi in the air with both hands at the ball, a middle blocker, most probably Onaga, hits past Unnan; Bokuto has jumped in the back row | 4.6; 8; 9 |
+| HQ-E-0896 | i0118 | STATEMENT | Bokuto: 「この先セッター以外の奴にも「もっと良い球寄越せ」って言っていいと思う/無理を承知でも」 (“from now on I think you may say ‘give me a better ball’ to people other than the setter as well, / even if you know it's asking too much”) | 4.6; 9 |
+| HQ-E-0897 | i0119–i0120 | STATEMENT | Usuri: 「上げてえけん/上げました…!!」 (“because I wanted to, / I set to you…!!”); Kiryū: 「俺は期待されるんが怖かった/やけんど今日改めち分かった」 (“I was afraid of having hopes placed on me. / But today I understood it anew”), 「トスが上がるけん/がんばれたんや」 (“because the sets came, / I could keep trying”) | 3; 4.6 |
+| HQ-E-0898 | i0121–i0122 | THOUGHT, STATEMENT | Akaashi: 「怖かった──」 (“I was afraid—”); aloud 「…試合中に…余計な事を考えました…!」 (“…during the match… I thought of things that had no place there…!”) | 3; 4.6 |
+| HQ-E-0899 | i0123–i0125 | STATEMENT, box | Bokuto: 「〝ムリ〟ではなく/〝ムズカシイ〟である!!」 (“not ‘impossible’ / but ‘difficult’!!”); Akaashi: 「フィードバック/怖いが楽しいに変わるように」 (“feedback, / so that afraid turns into fun”) | 4.6 |
+| HQ-E-0900 | i0138, i0142 | STATEMENT | Sawamura, by the run of the speech: 「ぶっちゃけキツイ!/音駒の後ぶっ続けの準々決勝はキッツイ!!」 (“frankly, it's tough! / A quarter-final straight after Nekoma is really tough!!”); Hinata: 「1日100試合イケるぜええ」 (“I could do a hundred matches a day”) | 4.7; 9 |
+| HQ-E-0901 | i0140–i0142 | STATEMENT, THOUGHT | Hinata: 「影山はアホで凶暴だけど/バレーにだけはそうじゃない」 (“Kageyama is stupid and violent, but / with volleyball alone he isn't”), 「今までを知らなくてもわかる」 (“I can tell without knowing what came before”); in thought 「だからずっと〝先〟に居る」 (“that's why he's always ‘ahead’”) | 4.7; 9 |
+| HQ-E-0902 | i0147–i0151 | STATEMENT, boxes | Udai: 「俺もうバレーやってないんだ」 (“I don't play volleyball any more”), 「がんばれ/新小さな巨人!」 (“good luck, / new Little Giant!”); Hinata: 「あんまがっかりしてない」 (“am not all that disappointed”) | 4.7; 9 |
+| HQ-E-0903 | i0155, i0157, i0171 | STATEMENT | Hoshiumi: 「ここまで来るともう誰も俺をナメねえ…」 (“now that we've got this far, nobody looks down on me any more…”); Tsukishima: 「見えなかったんだよ認識してないものには謝れないデショ」 (“he didn't see you; you can't apologize to something you haven't registered, can you”); Hakuba: 「いや知ってっけど/さっきビデオ見たし」 (“well, I do know you, / we watched the video just now”) | 3; 4.8; 9 |
+| HQ-E-0904 | i0168–i0169 | OBSERVATION | Azumane and Tanaka run with the rest; Hoshiumi, Hirugami and Hakuba are all up at Hinata; his wide eyes; the ball is past them | 4.8; 9 |
+| HQ-E-0905 | i0175 | STATEMENT | Hirugami: 「やっぱ初っ端真ん中!/わかっててもはやいねー!」 (“the middle first, just as I thought! / Fast, even when you know it!”); Kenma: 「見せつけるための一発だね」 (“that one was to rub it in”) | 4.9; 9 |
+| HQ-E-0906 | i0185–i0188 | OBSERVATION | Hinata up first, Sawamura and Tanaka behind him; Hirugami far below him and not yet up; the set goes to Tanaka, and Hirugami and Hakuba are up before him | 3; 4.9; 9 |
+| HQ-E-0907 | i0189–i0191 | STATEMENT, THOUGHT | Kenma: 「翔陽には目もくれずってかんじ」 (“not so much as a glance for Shōyō, it seems”); Kageyama: 「まだ「日向びっくりタイム」で居ろよ」 (“stay in ‘Hinata surprise time’ a little longer”); Hirugami: 「俺達の前でチョロチョロしても/無駄だよ〜」 (“dashing about in front of us / is no use, you know”) | 3; 4.9; 9 |
+
+Earlier pages reopened for these rows and for the reading: V01 i0009; V09 i0142 to i0145; V11 i0038; V24 i0162; V26 i0037, i0126; V28 i0043, i0059 to i0061; V37 i0004 to i0006, i0034, i0035, i0091, i0092, i0096, i0097, i0107, i0132, i0138, i0139, i0166, i0170 to i0176, i0178 to i0180, i0187. Other locators in the wordings are taken over from the former versions and were not opened again.
+
+### Claims
+
+No claim is new, and none gets a new version.
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0553 | HQ-C-0040.v13 | PRESERVE; half of the test met | Test: “a further quick scores among two others, and a blocker is held by one of them.” The first half is met: the quick scores while Azumane and Tanaka are running in (i0168–i0169). The second is not: all three blockers are up at Hinata. Unfavourable: in the second attack drawn the quick is waited out and the block stands before Tanaka (i0185–i0188), against “each working on the block for the other”; and both attacks combine the two means that the claim calls separate. No v14: the wording speaks of most of what is drawn since V11, and two rallies do not make that untrue. Whether “separate” is still the right word is left to checkpoint 08 | HQ-E-0904, 0906 |
+| HQ-R-0554 | HQ-C-0048.v7 (settled) | Stays settled | Its condition, a ball that nobody has touched and that falls between two players after a single audible claim, is not met: three claims, each played by the caller; no claim is drawn at the five balls that fall untouched on the receivers' side (i0012–i0013, i0054, i0081, i0102, i0116) | HQ-E-0883 |
+| HQ-R-0555 | HQ-C-0051.v1 (settled) | Stays settled; two pages that touch it | That Fukurōdani handle their ace's collapse as something known and planned for is not tested here: it is the setter who fails. What the ace does after “simply an ace” (V37 i0187) is to ask for 120 per cent (i0107) and to be, at the last ball, one runner who gets nothing (i0116). “A match in which he does not return in time” is not shown | HQ-E-0894, 0895 |
+| HQ-R-0556 | HQ-C-0047.v11 | PRESERVE; test not met | One more point against a raised block, from Kageyama's set, with Hinata's wide eyes drawn before the hit (i0169); the count of the wording ends with V36 and is to be carried on at the next version. He names no aim, and no second look follows | HQ-E-0904 |
+| HQ-R-0557 | HQ-C-0010.v14, HQ-C-0012.v17, HQ-C-0018.v10 | PRESERVE; tests not met | 0010, near: he explains why Kageyama is so good, and calls it praise himself, to Shimizu and Yachi (i0140–i0142); of trust or the quarrel nothing is said between them. 0012: a set in the jump to Hinata and one behind the back to Tanaka, no unasked higher ball and no statement (i0168, i0186). 0018: a point, and then a lure's part that he has not chosen (i0168–i0188) | HQ-E-0901, 0904, 0906 |
+| HQ-R-0558 | HQ-C-0008.v9, HQ-C-0035.v15, HQ-C-0038.v5 | PRESERVE; tests not met | 0008: no error of Karasuno's costs a point in the three points drawn. 0035, near, outside Karasuno: praise for an easy set, and an ace who hears a demand in the supply and advises another to demand (i0095, i0107, i0118); nobody is blamed for an easy set. 0038, unfavourable for its use: Kamomedai know the quick from a video and are beaten by it (i0171, i0175); no set is ascribed to such knowledge | HQ-E-0893, 0894, 0896, 0903, 0905 |
+| HQ-R-0559 | HQ-C-0045.v6, HQ-C-0067.v2 | PRESERVE; tests not met | 0045: the brother calls him strong, to another (i0149); no word falls between the two. 0067: “at least get it in”, before the match, about a serve (i0157); no demand is refused | HQ-E-0903 |
+| HQ-R-0560 | HQ-C-0014.v14, HQ-C-0063.v2, HQ-C-0065.v6 | PRESERVE; not touched | No page bears on them | None |
+| HQ-R-0561 | Dormant HQ-C-0033.v2, 0039.v2, 0041.v2, 0043.v2, 0054.v1, 0056.v5, 0058.v5, 0060.v3, 0062.v3, 0072.v3 | PRESERVE as dormant | 0054: the former “Little Giant” appears, but how he used to score is not described, and Hinata takes over no angle (i0145–i0154). 0062: Daishō, by looks, thinks of another school's clapping (i0053), not of Nohebi's means. 0072: Kenma says that a “good match” does not come along all that often (i0023), and names nobody. The others are not touched | HQ-E-0902 |
+| HQ-R-0562 | Two proposals without a number: a load believed to be one's own is carried by others; Hinata's wish to be known is answered by disregard | NOT ENTERED | The first rests on two men and one match, the second on three points and is sufficiently explained by tactics; both stay in section 3 of the reading | HQ-E-0884, 0897, 0906, 0907 |
+| HQ-R-0563 | Questions left by V37 | ANSWERED IN PART | Answered: how Akaashi gets over his “crime”; in part Kiryū's worries, and the meeting of Hinata and Hoshiumi. Not taken up: “simply an ace”, Usuri's plan. Section 11 of the reading | HQ-E-0884, 0897, 0898 |
+
+Propagation: the short forms in the root view add the cases of V38 to HQ-C-0040, HQ-C-0047 and HQ-C-0051 and change no version. HQ-DEP-0027 stays as it is.
+
+### Disputes
+
+HQ-D-0001: new open cases i0018, i0032, i0072, i0095, i0107 and i0190 (HQ-VR-0145); uncertain identifications are listed in section 8 of the reading. HQ-D-0008: Kiryū uses the word 非情 (“merciless”) with gratitude (i0120); that shows a possible sense and settles nothing about Ukai's. The others: no new evidence.
+
+### Forecasts
+
+Frozen before the unit was opened (`freeze.md` of the principal). Prior familiarity makes their credit small.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0183 | The match of Fukurōdani and Mujinazaka is decided in this volume | The volume holds only the middle of the match | Supported: i0116–i0117 |
+| HQ-F-0184 | Akaashi gets over his “crime” with a part played by another person | Rest or time alone | Supported: i0023–i0030; the fear comes back after the match and is answered again, i0121–i0122 |
+| HQ-F-0185 | “Simply an ace” is answered or taken up by somebody of Fukurōdani | It stays the mood of one point | Not supported |
+| HQ-F-0186 | Kiryū's promise to hit everything returns, and somebody of his team answers it | His thread ends with V37 | Supported: i0094, i0119–i0120 |
+| HQ-F-0187 | The match with Kamomedai begins, and Hoshiumi and Hinata meet at the net | The whole volume stays with the first match | Supported: i0166–i0180 |
+| HQ-F-0188 | Tiredness of the third day is stated of a named player of Karasuno | The tiredness is only a condition named in general | Supported weakly: i0138; against it i0142 |
+
+### Moved out of the root view
+
+Text of the current view at the end of V37, replaced there under `HQ-TX-0038`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V37;
+- HQ-C-0040: from the back row it scores with two others in V27 (i0089–i0090).
+- HQ-C-0047: V36 i0160, between the arms), one dug ball
+- HQ-C-0048: (not met in V36 and V37; HQ-R-0543)
+- HQ-C-0051: 0051 (touched by V37 i0187, HQ-R-0544)
+- Proposals: 0527, 0540, 0551)
+- HQ-D-0001: the cases of V19 to V37 are listed in the partitions, last V37 i0009, i0020, i0039, i0064, i0101, i0125, i0177;
+- HQ-D-0008: HQ-D-0008, Ukai's 非情 (“heartless”).
+- Forecasts: HQ-F-0001 to HQ-F-0182 are closed
+- Questions: **Questions for V38 and after.** Nine, in [section 11 of the V37 reading](../readings/HQ_COL_V37_READING.md#11-exit-state),
+- HQ-EA-001: admitted for V01 to V37 only ¦ CLOSED for each volume on acceptance of `HQ-TX-0001` to `HQ-TX-0037`;
+- HQ-EA-003: graded for V02 to V37 by
+
+The sign ¦ stands for the border of a table cell.

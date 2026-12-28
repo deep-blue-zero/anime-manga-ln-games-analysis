@@ -246,3 +246,122 @@ Text of the current view at the end of V36, replaced there under `HQ-TX-0037`, w
 - HQ-CA-001: established for V01 to V36 only
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 38
+
+Arguments are in the [volume reading](../readings/HQ_COL_V38_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V38 unless marked V01 to V37.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-199 | 九刷みち子 | くずり みちこ, i0058 | Kuzuri Michiko | named i0058 | Coach of Mujinazaka, 42 (i0128); “Mit-chan-sensei” to her players |
+| HQ-SUB-200 | 穴掘秀一 | あなほり, i0024; しゅういち, i0028 | Anahori Shūichi | named i0024 | Fukurōdani, first-year, setter, number 10, 177 cm |
+| HQ-SUB-201 | 宇内天満 | うだい てんま, i0154 | Udai Tenma | on television, V01 i0009 | 21, once number 10 of Karasuno (i0147); the former “Little Giant”, until now without a name |
+| HQ-SUB-202 | 諏訪 | すわ, i0164 | Suwa | named i0164 | Kamomedai, third-year, setter, captain, number 1, 177 cm |
+| HQ-SUB-203 | 野沢 | のざわ, i0164 | Nozawa | named i0164 | Kamomedai, third-year, wing spiker, number 4, 181 cm |
+| HQ-SUB-204 | 白馬芽生 | はくば がお, i0156 | Hakuba Gao | V26 i0126 | Kamomedai, second-year, wing spiker, number 10, 203 cm |
+| HQ-SUB-205 | 昼神幸郎 | ひるがみ, i0164; さちろう, i0189 | Hirugami Sachirō | V28 i0059 | Kamomedai, second-year, middle blocker, number 6, 190 cm; the team-mate of HQ-REL-0390, by hair and number |
+| HQ-SUB-206 | 別所 | べっしょ, i0165 | Bessho | named i0165 | Kamomedai, first-year, middle blocker, number 8, 186 cm |
+| HQ-SUB-207 | 上林 | かんばやし, i0165 | Kanbayashi | named i0165 | Kamomedai, third-year, libero, number 13, 173 cm |
+
+**Name records.** HQ-SUB-194 is 猯望, まみ のぞむ (Mami Nozomu), i0059; HQ-SUB-195 蝦夷田尚陽, えぞた なおはる (Ezota Naoharu), i0088; HQ-SUB-196 本渡昴, ほんど すばる (Hondo Subaru), in one piece i0088; HQ-SUB-197 尾新春馬, びしん はるま (Bishin Haruma), i0128. By looks and talk, without a name on the page: HQ-SUB-003 Izumi and 004 Sekimukai (i0160–i0162), Daishō and Mika (i0053, i0117).
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0507 | Bokuto | In form and pulling others along; tired, he helps himself with a rebound and a soft push; praises Akaashi and finds an answer to his “impossible”, i0007–i0014, i0071–i0082, i0122–i0125 | As a boy he ran ahead and found nobody beside him, i0069–i0070; what he thought of it is not given | REVEALED: his youth, and where his word “fun” comes from | 3; 4.1; 4.4; 4.6 |
+| HQ-CS-0508 | Akaashi | Loses a ball by holding it, is taken off, finds that he had been presumptuous, and returns with “as always”; sets a daring ball because he would like to try it; weeps afterwards, for he had been afraid, i0019–i0021, i0035–i0045, i0109–i0110, i0121–i0125 | He ends by insisting on what can be done from practice, i0123 | REVEALED | 3; 4.1; 4.2; 4.6 |
+| HQ-CS-0509 | Kiryū | Afraid of Bokuto, orders himself to be conceited because his comrades are strong; in the third set has no room for fear; after the defeat tells his team what he had been afraid of, and thanks them for the sets, i0059–i0065, i0085–i0087, i0118–i0120 | The old “sorry” rises once more, i0119 | REVEALED: a fear said aloud | 3; 4.3; 4.4; 4.6 |
+| HQ-CS-0510 | Usuri | Uses the attention for his ace and gives him the credit; weeps because he had gone on setting to him, i0102, i0119 | None | REVEALED | 4.5; 4.6 |
+| HQ-CS-0511 | Kuzuri | Demands that her team create the choice of the ace, and judges in thought what has freed him, i0058, i0073–i0074, i0094 | Her judgement is not told him | FIRST ENTRY | 4.3; 4.5; 5 |
+| HQ-CS-0512 | Fukurōdani's others and their coach | Konoha refuses Bokuto a ball, Sarukui and Komi keep balls up that seem lost, Anahori saves his own bad set; Yamiji explains the motto; five come after Akaashi, i0029–i0034, i0073, i0090, i0122 | Anahori thinks of the chance for himself, i0028 | ACTION | 3; 4.2; 4.4–4.6 |
+| HQ-CS-0513 | Yamamoto | At the last rally with Karasuno the hall and the fear had vanished for a moment, and he calls that luck, i0022 | None | REVEALED | 4.1 |
+| HQ-CS-0514 | Hinata | Explains Kageyama to two others; learns that his model has stopped, and is not all that disappointed; scores the first ball and introduces himself; is waited out at the third point, i0140–i0142, i0145–i0151, i0168–i0171, i0185–i0191 | Why he is not disappointed he asks himself, and gives no answer | REVEALED | 3; 4.7–4.9 |
+| HQ-CS-0515 | Kageyama | Writes a diary of volleyball; “about time” to Hinata; sends the first ball straight through the middle, and finds it too soon that the block lets Hinata go, i0139–i0140, i0153, i0168, i0189 | What “about time” means is not said | CONTEXT | 4.7–4.9 |
+| HQ-CS-0516 | Sawamura, Sugawara, Azumane | Hard, says Sawamura in jest, to play straight after Nekoma; the three talk of supper and agree on winning, i0138, i0144 | Speaker by the run of the speech | CONTEXT | 4.7; 8 |
+| HQ-CS-0517 | Hoshiumi | Misses being underrated; hits over a block of three, i0155, i0177–i0181 | Tries to match Kageyama's serve and touches the tape, i0184 | CONTEXT | 4.8; 4.9 |
+| HQ-CS-0518 | Hirugami, Hakuba | The one waits, stops a hit and tells Hinata that dashing about before them is no use; the other finds large creatures superior and is told that Hinata exists, i0155–i0157, i0171, i0175, i0185–i0191 | Both had jumped with Hinata on the first ball, i0169 | FIRST ENTRY | 3; 4.8; 4.9 |
+| HQ-CS-0519 | Udai | Has given up volleyball for other things and because nobody particularly asked him; is friendly, and calls Hinata the new “Little Giant”, i0145–i0149, i0154 | He names neither injury nor bitterness, nor what the other things are | FIRST ENTRY | 4.7; 4.8 |
+
+### Directed ties
+
+| ID | From → to (updates nnnn) | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0522 | Bokuto → Akaashi (updates 0515) | Suggests that he come off, asks him two questions, trusts him behind his back, demands 120 per cent and good sets, finds him after the match | i0023–i0025, i0079, i0107, i0122–i0125 | 3; 4.1; 4.4–4.6 |
+| HQ-REL-0523 | Akaashi → Bokuto (updates 0516) | No longer fancies that he controls him; supplies the star “as always”; weeps before him, and tells him to find a routine | i0035–i0038, i0122–i0123 | 3; 4.2; 4.6 |
+| HQ-REL-0524 | Yamiji → Akaashi | A question about the motto, a sum, and whether he can go on | i0029–i0030, i0038 | 4.2 |
+| HQ-REL-0525 | Fukurōdani's others ↔ Akaashi, Bokuto (updates 0517) | No reproach for the held ball; Konoha's “nope” to Bokuto; praise for easy sets; five round a corner | i0020, i0033, i0095, i0122 | 4.1; 4.2; 4.5; 4.6 |
+| HQ-REL-0526 | Kiryū ↔ Bokuto (updates 0518) | Fear, not told; the effort to keep up; thanks at the net; from Bokuto the advice to demand better balls of others too | i0061, i0086–i0087, i0117–i0118 | 3; 4.3; 4.4; 4.6; 5 |
+| HQ-REL-0527 | Usuri ↔ Kiryū (updates 0520) | He set to him because he wanted to; these sets had kept the other going | i0102, i0119–i0120 | 3; 4.5; 4.6 |
+| HQ-REL-0528 | Mami, Unnan ↔ Kiryū | Jokes with an argument: fun can be made, and he has done the work; “you lot are strong” | i0059–i0061, i0119 | 4.3; 4.6 |
+| HQ-REL-0529 | Kuzuri → Kiryū | Precise thoughts of his state, of which she tells him little | i0073–i0074, i0094 | 5 |
+| HQ-REL-0530 | Akaashi → Kageyama, Miya Atsumu; Kageyama → Akaashi | Measures himself by them, then puts envy and admiration aside for the match; “he's good”, thinks Kageyama | i0021, i0041, i0043 | 4.1; 4.2 |
+| HQ-REL-0531 | Hinata → Kageyama (updates 0501) | Said to Shimizu and Yachi: stupid and violent, but not with volleyball, and at it all along; to be brought down some day | i0140–i0142 | 4.7; 9 |
+| HQ-REL-0532 | Hinata ↔ Udai | Began because of him, and is wished luck as the new one | i0146–i0151 | 4.7 |
+| HQ-REL-0533 | Hakuba, Hirugami ↔ Hinata | Once run into and not noticed; an introduction by name; told that dashing about before them is no use | V26 i0126; i0157, i0171, i0191 | 3; 4.8; 4.9 |
+| HQ-REL-0534 | Hirugami, Hakuba ↔ Hoshiumi (updates 0390) | He is offered an insult, and stays calm; the set goes to him | i0155–i0157, i0177 | 4.8; 4.9 |
+| HQ-REL-0535 | Hoshiumi ↔ Hinata (updates 0514) | On two sides of the net; joined in one sentence by a commentator, without a word to each other | i0127, i0180–i0183 | 4.9; 11 |
+| HQ-REL-0536 | Udai ↔ Akiteru; Akiteru → Tsukishima | An old acquaintance greeted; “he's strong”, not to the brother | i0134, i0149, i0154 | 4.7; 4.8; 9 |
+| HQ-REL-0537 | Two friends of middle school → Hinata | Do not expect to see him except in the background, and find that he meant it | i0160–i0162 | 4.8 |
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0446 | 一球入魂 (“one ball, put your soul in”) | Banner of Fukurōdani; by the coach a rational word, of the next point | i0029, i0113 | 4.2 |
+| HQ-L-0447 | いつも通り (“as always”) | Usuri's word for what is to be broken, Akaashi's for what he can give | V37 i0179; i0038 | 4.2 |
+| HQ-L-0448 | タスクフォーカス (“task focus”), コントロール (“control”) | A doctrine from a named book, prepared by Akaashi's word about Bokuto | i0035, i0039 | 4.2 |
+| HQ-L-0449 | 俺ごとき (“the likes of me”), 自惚れろ (“be conceited”) | Akaashi puts himself down with relief; Kiryū orders himself up | i0036, i0065 | 3; 4.2; 4.3 |
+| HQ-L-0450 | 楽しい (“fun”), 楽 (“easy”) | Two words with one character; from the coach of a childhood club to the corridor | i0059, i0069, i0077–i0078, i0124 | 3; 4.4; 4.6; 6 |
+| HQ-L-0451 | ムリ, ムズカシイ (“impossible”, “difficult”) | Bokuto's prepared answer to Akaashi | i0125 | 4.6; 6 |
+| HQ-L-0452 | 怖かった (“I was afraid”), こわい (“frightening”) | Akaashi in thought, Kiryū aloud and earlier in boxes (compare 0427) | i0061, i0120–i0121 | 3; 4.3; 4.6 |
+| HQ-L-0453 | 引っ張られる (“to be pulled along”) | In the stand of Akaashi, by the coach of Kiryū; near it Kuroo of friend and opponent | i0018, i0074, i0091 | 3; 4.1; 4.4; 4.5 |
+| HQ-L-0454 | 非情 (“merciless”) | Kiryū with gratitude of strong opponents or comrades (HQ-D-0008) | i0120 | 4.6; 6 |
+| HQ-L-0455 | 120% | Bokuto's claim after Akaashi's hundred | i0096, i0107 | 4.5 |
+| HQ-L-0456 | 認知, 認識 (“recognition”, “registering”), お見知り置き (“have me known by sight”) | Title of chapter 339; Tsukishima of one who has not seen; Hinata to Hakuba | i0153, i0157, i0171 | 3; 4.8 |
+| HQ-L-0457 | 目もくれず (“not so much as a glance”), 排除 (“strike out”) | Kenma of Hirugami; Ukai of the early runner | i0189 | 3; 4.9 |
+| HQ-L-0458 | 不動 (“immovable”) | A name for Hirugami, which he does not like | i0190 | 4.9 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0109 | Karasuno's third-years | Supper is discussed with solemn faces while the younger admire their backs | No talk of an end | i0144 |
+| HQ-O-0110 | Kageyama; Hinata, Shimizu, Yachi | A diary, and talk about the absent writer | What Hinata says of him he does not say to him | i0139–i0142 |
+| HQ-O-0111 | Mujinazaka | Jokes in the break after a lost set | An argument comes in through them | i0059–i0060 |
+| HQ-O-0112 | Two friends of Hinata's | They stop before a television in a shop window | How he is seen by those who do not play | i0160–i0162 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0106 | Akaashi (extends HQ-MC-0103) | A mistake from inside, a judgement of himself, tears, criticism of the ace | Home, lessons, plans | NOT_ASSESSED for modelling |
+| HQ-MC-0107 | Bokuto (extends HQ-MC-0104) | His youth, drawn without his words; tiredness; an argument prepared | What the lonely run meant to him; life outside the game | NOT_ASSESSED for modelling |
+| HQ-MC-0108 | Kiryū (extends HQ-MC-0105) | Fear in boxes and then aloud; a farewell to his team | Ordinary life | NOT_ASSESSED for modelling |
+| HQ-MC-0109 | Udai | Talk with an admirer, with an acquaintance, of Saeko | What he does now, how he played, how he sees his height | NOT_ASSESSED for modelling |
+| HQ-MC-0110 | Hirugami | Speech with opponents and team-mates, one block | His reasons; more than three points | NOT_ASSESSED for modelling |
+
+### Moved out of the root view
+
+Text of the current view at the end of V37, replaced there under `HQ-TX-0038`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V37;
+- Persons, around Karasuno: earlier captains; the neighbours
+- Persons, Fukurōdani: Washio, Konoha; 128 Yamiji, coach; 198
+- Persons, Mujinazaka and Kamomedai: 197 Bishin (V37 i0114–i0115). 138 星海光来, Hoshiumi Kōrai of Kamomedai;
+- Persons, unnamed: Unnamed: the former player called 〝小さな巨人〟 (“the Little Giant”), and 111, 112.
+- Hinata → Kageyama: 0469, 0501) ¦ Sure of his tossing
+- Hinata → Kageyama, state: quarrels with him over the last block (V33 i0072, i0176);
+- Tsukishima ↔ Akiteru: (0141, 0152, 0175, 0231, 0274), Ukai (0153
+- Bokuto and Akaashi: 0458, 0515 to 0517) ¦
+- Bokuto and Akaashi, state: Akaashi came to the school because of Bokuto, a “star”, and is not shown telling him so (V37 i0170–i0176); to two team-mates he says how good it is to watch him in form (V28 i0044); Bokuto has been an ace “thanks to everybody” and will do without (V37 i0187) ¦
+- Hoshiumi: Hoshiumi (0334, 0389; ↔ Hinata 0514; his teammate 0390), Hibarida
+- Kiryū, Usuri: Kiryū ↔ Bokuto, his old team-mates, Usuri (0518 to 0520); Usuri → Akaashi (0521); Saeko
+- Kiryū, Usuri, state: Kiryū once wished that his team-mates would not apologize for leaning on him (V37 i0137–i0139), and envies Bokuto a lightness (V37 i0153); Usuri wants Akaashi crushed with Bokuto (V37 i0179); the others
+- State, heading: **State at the end of V37** (HQ-CS;
+- State of Hinata: and wins match point (0499). Kageyama
+- State of others: Bokuto, who would have liked to play with everybody for longer (0438), finds two ways out of a shift and will be “simply an ace” (0502); Akaashi (0349, 0399) calls a lost ball a great crime against his hitters (0503); Kiryū broods, and hits bad balls (0504); Usuri aims at the other setter (0505); Hoshiumi (0506); Daishō (0501).
+- HQ-CA-001: established for V01 to V37 only
+- HQ-CH-045, HQ-CH-046: ¦ HQ-CH-045, HQ-CH-046 ¦ 2026-12-28 ¦ Volumes 36 and 37 integrated under `HQ-TX-0036` and `HQ-TX-0037` ¦ Rows in the V36–V40 partition; seven new persons in V37 ¦
+
+The sign ¦ stands for the border of a table cell.

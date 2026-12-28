@@ -232,3 +232,109 @@ Text of the current view at the end of V36, replaced there under `HQ-TX-0037`, w
 - HQ-AA-002: segmentation verified for V01 to V36;
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 38
+
+Arguments are in the [volume reading](../readings/HQ_COL_V38_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V38 unless marked V01 to V37.
+
+### Action movements
+
+Mujinazaka's points stand first in the first match, Karasuno's in the second. “Computed” marks a score that no board or caption shows and that follows from the points before and after.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0679 | i0007–i0010 | Unnan stops a hit of Bokuto's; later Konoha sets him, and he hits past the inside of three blockers; the ball flies off the libero's arms | 19–14 (computed); 19–16 | The point to 19–15 is not drawn | 4.1 |
+| HQ-A-0680 | i0011–i0015 | Two points in small inserts; Bokuto's serve curves round a receiver in the foreground to the line | 20–16, 20–17, 20–18 | None | 4.1 |
+| HQ-A-0681 | i0015–i0016 | Kiryū hits past three blockers and off a dark-haired receiver | 21–18 | The receiver, most probably Akaashi | 4.1; 8 |
+| HQ-A-0682 | i0017–i0020 | Komi gets Kiryū's hit up close to the net; Akaashi holds the ball in one hand; Washio hits it over; the whistle | 22–18, a held ball | None | 3; 4.1 |
+| HQ-A-0683 | i0021–i0025 | The coach raises a hand, the substitute stands ready, Bokuto suggests a break; Anahori comes on for Akaashi | Exchange at 22–18 | The coach's sign is drawn first (i0021), Bokuto's suggestion after it (i0023); neither is said to cause the other | 4.1 |
+| HQ-A-0684 | i0030–i0034 | Three jump on one count and touch Kiryū's hit; Sarukui, set low, is blocked; Anahori gets the ball up; Konoha claims it, refuses Bokuto, and sets Sarukui | 22–20 | Fukurōdani's first contact after the block | 4.2; 8 |
+| HQ-A-0685 | i0037 | Fragments of the last points, among them a ball that Konoha judges out and leaves | Mujinazaka win the set 25–23 | Six points before it are not drawn in order | 8 |
+| HQ-A-0686 | i0040–i0045 | Konoha's dig is too long; Akaashi plays it softly against Unnan's hand and gets it back; Konoha passes; Akaashi sets backwards past Onaga, and Bokuto scores between two blockers | A point in the second set | The score is not printed | 4.2 |
+| HQ-A-0687 | i0047–i0050 | Konoha tips over the block, Kiryū dives for it; Washio touches Mami's quick, and Akaashi stands behind him; a ball that comes back over the net is hit down by Bokuto | A point in the second set | The score is not printed | 4.3 |
+| HQ-A-0688 | i0052–i0058 | The hall claps; Bokuto's serve goes past Hondo; in the next rally three stop Kiryū | 22–24; Fukurōdani win the set, 22–25 | None | 4.3 |
+| HQ-A-0689 | i0071–i0082 | Sarukui keeps Kiryū's hit up with one fist, Komi sets from behind, Bokuto taps the ball into the block and gets it back; Akaashi sets, and Bokuto pushes it softly over three | 12–12; 19–20 | The points from 12–12 to 19–19 | 4.4 |
+| HQ-A-0690 | i0083–i0093 | Bokuto's serve spoils the pass; Kiryū hits a poor high ball between two blockers; Komi digs on his knees; Akaashi sets high, and Sarukui hits down the line | 19–21 | None | 4.4; 4.5 |
+| HQ-A-0691 | i0097–i0102 | A short serve after a full swing, Bishin's save goes over the net, Washio hits it down; after a hard serve Usuri plays the second ball over while the block looks to Kiryū | 19–22, 20–22 | None | 4.5 |
+| HQ-A-0692 | i0104–i0113 | Bokuto digs Kiryū's serve, rolls over, and jumps from the back row; Akaashi sets him; the hit goes off Kiryū's arm, over the net and past Komi out | 20–23 | None | 4.5; 4.6 |
+| HQ-A-0693 | i0114–i0117 | Three points on one page; then Usuri's one-handed ball, Konoha's overhand pass, Akaashi in the jump, and a hit past Unnan's hands by a middle blocker | 21–23, 21–24, 22–24; 22–25, the match by two sets to one | The hitter: Onaga by hair, number and position; no caption names him | 4.6; 8 |
+| HQ-A-0694 | i0166–i0170, i0174 | Suwa's serve wobbles between Sawamura and Azumane, Sawamura claims it; Kageyama sets in the jump, Azumane and Tanaka run with the rest; Hinata hits past three blockers | 1–0 | None | 4.8; 9 |
+| HQ-A-0695 | i0176–i0181 | Nozawa digs Kageyama's serve, Suwa runs and sets high; Hoshiumi hits down over the hands of Sawamura, Hinata and Tanaka | 1–1 | None | 4.9 |
+| HQ-A-0696 | i0184–i0188 | Hoshiumi's serve drops over the tape; Hinata is up before Sawamura and Tanaka; Kageyama sets behind himself to Tanaka; Hirugami has waited, and with Hakuba he stops the hit | 1–2 | Karasuno's first contact is not drawn | 3; 4.9; 9 |
+
+The calls for a ball stand in the table of section 8 of the reading (HQ-C-0048).
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0198 | i0007–i0126 | The quarter-final from 18–14 in the first set to its end, and the corridor after it; the points left out are listed in section 8 of the reading | High |
+| HQ-T-0199 | i0069–i0070, i0076–i0078 | Two earlier times in blue margins: Bokuto in middle school, and a practice in Akaashi's first year | High |
+| HQ-T-0200 | i0022 (V37 i0034–i0035) | The gymnasium that V37 drew during the last rally with Nekoma is Yamamoto's impression of that moment | High, by his words |
+| HQ-T-0201 | i0127, i0133 | The two at the net close the chapter of the finished match; the next chapter goes back to three hours before the match with Kamomedai. In the order of the story that picture belongs after i0144 | High |
+| HQ-T-0202 | i0158–i0159, i0166–i0168 | A talk of Takeda's with Ukai and a speech to the team, both before the match, printed beside the warming-up and the first rally | High |
+| HQ-T-0203 | i0133–i0191 | The same day, from three hours before the match to 1–2 in the first set | High |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0283 | Akaashi had come to fancy that he was controlling Bokuto | He himself; coach and manager hear only an exclamation | Bokuto, so far as shown | i0035–i0036 |
+| HQ-K-0284 | Akaashi was afraid that he might become the occasion of a defeat | He himself; Bokuto and five others see him weep and hear that he thought of things that had no place there | What the thoughts were is not told them | i0121–i0122 |
+| HQ-K-0285 | Kiryū was afraid of Bokuto | He himself | Bokuto, so far as shown | i0061–i0062 |
+| HQ-K-0286 | Kiryū was afraid of having hopes placed on him | His team, from him | None named | i0120 |
+| HQ-K-0287 | The rebound that Bokuto plays was once a failed ball of Akaashi's | The two | None named | i0076–i0078 |
+| HQ-K-0288 | The former “Little Giant” does not play any more and calls Hinata the new one | Hinata, Kageyama, Saeko | Hoshiumi is not shown to know that he is in the hall | i0145–i0149 |
+| HQ-K-0289 | What Hinata thinks of Kageyama's years of work | Shimizu, Yachi | Whether Kageyama has heard it is not shown | i0140–i0142 |
+| HQ-K-0290 | The block is what is most troublesome about Kamomedai | Karasuno, from Ukai | None named | i0135–i0137 |
+| HQ-K-0291 | The quick of Hinata and Kageyama | Kamomedai, from a video | None named | i0171, i0175 |
+
+Changed rows: HQ-K-0277, that the setter was to be crushed, is not told to Fukurōdani here either. HQ-K-0279, Kiryū's worries: he denies nothing now and tells his team of a fear (i0120). HQ-K-0280, Akaashi's “crime”, is not taken up in words.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0210 | Fukurōdani | The motto on the banner, one ball with the whole soul, means the next point and no more | Their coach, to Akaashi | i0029–i0030, i0113 |
+| HQ-G-0211 | Fukurōdani, Akaashi | To attend to one's own thoughts and actions and to leave result, referee and opponents alone; what is new in a match is made sure in practice | Boxes with a note that names a book; Bokuto for the second part, as what they always do | i0039–i0040, i0123–i0124 |
+| HQ-G-0212 | Mujinazaka | The situation in which the others must choose their ace is to be created by oneself; an ace is not in form every day, and the setter has then to find the leading man of the day; senseless exertions are not allowed | Their coach; the last by a voice of the team | i0058, i0094, i0120 |
+| HQ-G-0213 | Kamomedai | Block and serve are trained since the present coach came some years ago | Ukai, as he has heard | i0158–i0159 |
+| HQ-G-0214 | Kamomedai | Hirugami waits for the set and follows the ball, not the first runner | Drawn once; named by a commentator and by Kenma, explained by what Ukai had said in V26 | i0185–i0190 |
+| HQ-G-0215 | Tournament | The semi-finals are played on a single centre court | The third-years and Hinata | i0138–i0139 |
+
+Again in use: that one of the others sets when the setter cannot, now Konoha and Komi, i0033, i0074 (HQ-G-0109); balls that are low, near or far go to Kiryū, i0085–i0087 (HQ-G-0209); a ball played against the block to rebuild the attack, i0042, i0075.
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0194 | Why does Akaashi hold the ball too long? | He tells himself not to be left behind by Bokuto, i0014, i0019; he may carry a pressure that he does not need, Kuroo, i0021; he measures himself by two other setters, i0021 | Joint; the last is printed after the ball |
+| HQ-CD-0195 | What gives Akaashi back his calm? | The coach's sum, i0029–i0030; Bokuto's questions, i0024, i0030; the view from outside on a team that scores without him, i0033–i0036; the rest, as Bokuto foretells, i0025 | Joint; that rest alone was enough is not excluded, and he states before his return what he has understood, i0038 |
+| HQ-CD-0196 | What frees Kiryū in the third set? | His comrades' praise, i0060, i0063–i0065; Bokuto, whom he is busy to keep up with, i0086–i0087; the type that suits him least, or being pulled along, his coach, i0073–i0074 | Joint |
+| HQ-CD-0197 | Why is Tanaka's hit stopped? | Hirugami waits for the set and lets the first runner go, i0185–i0188; a method, by the commentator, i0189; that he learned from the first ball, on which he had jumped, i0169, i0175 | Open; one case |
+
+Not taken up: HQ-CD-0144, what had brought Bokuto back in V28.
+
+### Moved out of the root view
+
+Text of the current view at the end of V37, replaced there under `HQ-TX-0038`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V37;
+- Situation: Karasuno are to meet Kamomedai; Fukurōdani play Mujinazaka of Ōita, who lead 18–14 in the first set (V37 i0187); Itachiyama are through (V37 i0104).
+- Attack: and an open ball off Lev's hand match point (V37 i0020–i0022).
+- Fukurōdani and Mujinazaka: he finds two ways out of a shift (V37 i0183–i0186; HQ-CD-0193). Mujinazaka, whose ace Kiryū hits bad balls (HQ-G-0209), and whose setter Usuri aims at Akaashi together with Bokuto (HQ-G-0207, HQ-G-0208; HQ-CD-0190, HQ-CD-0191).
+- Kamomedai: Kamomedai with Hoshiumi, the next opponents (V28 i0051–i0057; V37 i0083).
+- Karasuno know: and that receptions by others close his way too (0258) ¦
+- Hinata knows: and whose the balls toward the left are (0267) ¦
+- Kageyama does not know: what Kenma says of his interest (0261) ¦
+- Tokyo's teams know: Daishō: why he dislikes Tsukishima (0252) ¦
+- Tokyo's teams do not know: and came to the school (0281), with him, the straight left open (0149); Akaashi: that his choice was foreseen (0276, 0277); his team: how he judges the lost ball (0280);
+- Other schools know: that the setter is to be crushed with Bokuto (0277) ¦
+- Other schools do not know: Usuri: Kiryū's worries and promise (0279) ¦
+- Open: *Fukurōdani and Mujinazaka*: whether Bokuto keeps to his resolve, how Akaashi gets over the lost ball (V37 i0178–i0187).
+- Causes: in V06 to V37 that are not named here are contributory, or inferred from one account (rows HQ-CD-0026 to 0193 in the partitions)
+- HQ-AA-001: CLOSED for V01 to V37 (`HQ-TX-0001` to `HQ-TX-0037`)
+- HQ-AA-002: segmentation verified for V01 to V37;
+- HQ-AH-045, HQ-AH-046: ¦ HQ-AH-045, HQ-AH-046 ¦ 2026-12-28 ¦ Volumes 36 and 37 integrated under `HQ-TX-0036` and `HQ-TX-0037` ¦
+
+The sign ¦ stands for the border of a table cell.

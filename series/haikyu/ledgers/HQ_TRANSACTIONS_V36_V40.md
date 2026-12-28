@@ -133,3 +133,62 @@ Text of the current view at the end of V36, replaced there under `HQ-TX-0037`, w
 - HQ-DEP-A004: complete for V01 to V36 only
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 38
+
+Arguments are in the [volume reading](../readings/HQ_COL_V38_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V38 unless marked V01 to V37.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0038 | HQ-COL-V38 / HQ-WV-0038 | 2026-12-28 | ACCEPTED |
+
+### Record of transaction 0038
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V37 (`HQ-TX-0037`). Exit: end of V38, i0191 for the story and i0197 for the volume. Chapters 332 to 340 |
+| Principal | 197/197 page images as 99 composites, with enlarged single pages; six forecasts frozen before exposure; wrote the reading and the registers. After the review the enlarged pages were opened again. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V36_V40.md) |
+| Collective-action specialist | All 197 images as 99 composites, with enlarged single pages; the list is in section 2 of the packet |
+| Critical reviewer | All 197 images as 99 composites in stage 1; then the draft and the specialist packet, with pages reopened for the findings, earlier volumes included |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, three major and twenty-four minor findings; the major ones were settled on reopened pages before the rows were written, and all are adopted. M1, the last ball: Konoha takes the first contact, Akaashi sets in the jump, a middle blocker hits, by hair, number and position Onaga (i0115–i0116); the parallel with i0033 is removed. M2, at i0185 Sawamura and Tanaka run in behind Hinata: the combined attack is waited out. M3, what the pages set side by side is the fear of both men (i0120–i0121); the account is that each had thought something lay on him alone while others were carrying it too. One reason given for M3 is not taken over, that the coach forbids Kiryū to take the defeat upon himself; the page speaks of senseless exertions and of bad sets (i0120). Specialist: section 10 of the reading; two entries of the packet are not followed, Sarukui as speaker at i0023, who is Bokuto by Konoha's scolding at i0025, and the doubt on the score 19–14 |
+| New claims | None, and no new version. Two proposals are not entered (HQ-R-0562) |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 9, 10 and 11 as rewritten, passages in sections 2 and 4 to 8, all rows of this volume and the changes of the root registers; those with a changed statement are listed by hand in the working file `late_changes.md` |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2026-12-28, ACCEPT_WITH_LISTED_FIXES: four fixes, all in root registers, and one cut. Sample of stage 3 against the enlarged pages: 40 passages and 20 rows, none wrong. The fixes restore Bokuto's announcement of V37 i0187 to the root view, from which shortening had removed it, and correct two short forms that had changed the sense of a claim's evidence and of a feature. The coordinator opened V37 i0187 and V38 i0115, i0116 and i0169, which bear the reviewer out, and entered all fixes and the cut |
+| Outputs | The reading 1.0; the Volume 38 sections of the six partitions for V36 to V40; current views of the six root registers |
+| Retrieval check | Sections 2 and 4 of the finished text were compared with the enlarged single pages sentence by sentence; then sections 5 to 9, the new rows and the root entries of this volume, with three single pages to a sheet. The numbers and corrections stand by subsection in the working file `action_check.md`. Quotations in the rows were also compared by script with the reading. Not compared: sections 1, 10 and 11 as a whole; the front matter, logo, credit and cover pages, except those named in the log; older rows and root text that this volume does not touch; the earlier volumes beyond the pages listed in the evidence partition |
+| Editorial check (contract 15.6) | Sample: the whole text. Nine persons are newly named, and four get a fuller name record; section 5 of the reading gives form and locator for ten names, the character partition for all. SOURCE_REQUIRED_ANONYMITY: the boys of Bokuto's middle school, the coach of his childhood club, onlookers and commentators, the companion of Saeko. AMBIGUOUS_REFERENT left and marked: the lists in sections 6 and 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | The flap i0195 announces the next volume; it was seen because it belongs to this volume, and is not used |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0145); HQ-DEP-0016; HQ-DEP-0027; the identifications left open in section 8. None blocks acceptance |
+| Early checkpoint | Not needed. No claim is revised or overturned; whether “separate” still fits HQ-C-0040 is a question for checkpoint 08, which is due after V40 |
+| Next operation | HQ-COL-V39 |
+
+### Character qualification
+
+Two rows are added and no outcome changes. The trigger “the end of the match with Fukurōdani” of Kiryū with Usuri (HQ-RG-0166) is reached: it brings a word of Kiryū's to his present team (i0120) and Usuri's confession (i0119), and no ordinary life of either. Akaashi (0141) has a mistake seen from inside, a judgement of himself and tears after the match (i0035–i0036, i0121–i0122), all of them the team's business; his trigger, a scene outside it, is not met. For Bokuto (0119) a scene of his middle school is drawn without a word of his (i0069–i0070); a match that counts and is lost is not shown. Evidence has grown for Hoshiumi (0108).
+
+| ID | Subject | Outcome | Evidence | Missing | Trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0167 | HQ-SUB-205 Hirugami, with HQ-SUB-204 Hakuba | DEFERRED_EVIDENCE, first row | Hirugami: a remark on the first ball, a hit stopped after waiting, a dislike of his nickname, a word to Hinata, i0175, i0185–i0191. Hakuba: talk about size, and a meeting of two sentences with Hinata, i0155–i0157, i0171 | Reasons; more than three points; ordinary life | The course of the match with Karasuno |
+| HQ-RG-0168 | HQ-SUB-201 Udai | DEFERRED_EVIDENCE, first row | He has stopped, and says why in two sentences; a wish for Hinata, i0145–i0149, i0154 | What he does now, how he played, how he sees his height | A further talk with him or about him |
+
+### Dependencies
+
+HQ-DEP-0027 stays OPEN and unchanged, since no claim has a new version. HQ-DEP-0016 stays OPEN and unchanged; sections 2 and 4 of V38 have been compared sentence by sentence.
+
+### Moved out of the root view
+
+Text of the current view at the end of V37, replaced there under `HQ-TX-0038`, word for word, with links adapted to this folder.
+
+- Last transaction: `HQ-TX-0037`, HQ-COL-V37; rows in the
+- Readings: [Volume 37](../readings/HQ_COL_V37_READING.md), 1.0 ¦
+- Character qualification: first row for Kiryū with Usuri (0166); near to a change are Akaashi (0141), who has now a memory of his own and still lacks an ordinary context,
+- Next: ¦ Next ¦ HQ-COL-V38, after an accepting verdict on HQ-COL-V37 (`HQ-TX-0037`) ¦
+- Gate H2: IN PROGRESS: 37 of 45 volumes accepted (7359 of 8,975 images)
+- Gate H5: HQ-RG-0001 to HQ-RG-0166 ¦
+- HQ-DEP-A004: complete for V01 to V37 only
+- HQ-INT-H045, H046: ¦ HQ-INT-H045, H046 ¦ 2026-12-28 ¦ Volume 36 and 37 readings and register changes prepared as `HQ-TX-0036` and `HQ-TX-0037` ¦
+
+The sign ¦ stands for the border of a table cell.

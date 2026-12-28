@@ -86,3 +86,43 @@ Text of the current view at the end of V36, replaced there under `HQ-TX-0037`, w
 - HQ-SG-004: and for V02 to V36 without exception
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 38
+
+Arguments are in the [volume reading](../readings/HQ_COL_V38_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V38 unless marked V01 to V37.
+
+Witness HQ-WV-0038: identity VERIFIED, admission ADMITTED, SHA-256 `30aecdfb60041b42e5cde0c52de9cbf1ebf6e4e358354f1696a165fc75704b90`, 211,647,716 bytes, all 197 images inspected on 2026-12-28 by the principal, the specialist and the reviewer, as 99 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0517 | i0001–i0006 | Cover, notice, title page, cast, story so far, contents | REVIEWED_MATERIAL | Cover: seven players of Fukurōdani; title page: Kiryū |
+| HQ-PG-0518 | i0007–i0025 | Chapter 332 「スター」 (“Star”) | REVIEWED_MATERIAL | First set, to 22–18 for Mujinazaka |
+| HQ-PG-0519 | i0026, i0046, i0066, i0088, i0128 | Profiles: Usuri; Unnan; Mami; Ezota and Hondo; Bishin and Kuzuri | REVIEWED_MATERIAL | Editorial paratext; the numbers are not known to the characters |
+| HQ-PG-0520 | i0027–i0045 | Chapter 333 「タスクフォーカス」 (“Task Focus”) | REVIEWED_MATERIAL | Mujinazaka win the first set; the second begins |
+| HQ-PG-0521 | i0047–i0065 | Chapter 334 「ネガティヴ限界突破」 (“Negative, Past the Limit”) | REVIEWED_MATERIAL | Fukurōdani win the second set |
+| HQ-PG-0522 | i0067, i0069–i0087 | Chapter 335 「夢中」 (“Absorbed”), with a colour title page | REVIEWED_MATERIAL | Third set, 12–12 to 19–20 |
+| HQ-PG-0523 | i0089–i0107 | Chapter 336 「バケモノたちの行くところ」 (“Where the Monsters Go”) | REVIEWED_MATERIAL | To 20–22 |
+| HQ-PG-0524 | i0109–i0127 | Chapter 337 「次」 (“Next”) | REVIEWED_MATERIAL | Fukurōdani win the match |
+| HQ-PG-0525 | i0129–i0131, i0133–i0151 | Chapter 338 「小さな巨人決定戦」 (“The Match to Decide the Little Giant”), with colour pages for the seventh anniversary | REVIEWED_MATERIAL | Three hours before the match with Kamomedai, and the entry |
+| HQ-PG-0526 | i0153–i0171 | Chapter 339 「認知」 (“Recognition”) | REVIEWED_MATERIAL | To 1–0 for Karasuno |
+| HQ-PG-0527 | i0173–i0191 | Chapter 340 「メラメラ」 (“Ablaze”) | REVIEWED_MATERIAL | To 1–2 |
+| HQ-PG-0528 | i0068, i0132 | Logo pages inside chapters 335 and 338 | NO_MATERIAL_ADDITION | |
+| HQ-PG-0529 | i0152 | Sketch: the three third-years and supper | REVIEWED_MATERIAL | |
+| HQ-PG-0530 | i0108, i0172 | Humorous sketches | NO_MATERIAL_ADDITION | |
+| HQ-PG-0531 | i0192–i0194, i0196–i0197 | Credits, colophon, logo; covers of the book body | NO_MATERIAL_ADDITION | |
+| HQ-PG-0532 | i0195 | Spine and flaps | REVIEWED_MATERIAL | The author's note on the speech of Ōita; the announcement of the next volume is not used |
+
+No duplicate, no exclusion, no unreadable page, no legibility debt. HQ-SG-002: the notice i0002 and the colophon i0193 name no page that the author has painted.
+
+### Moved out of the root view
+
+Text of the current view at the end of V37, replaced there under `HQ-TX-0038`, word for word, with links adapted to this folder.
+
+- Inventory: ¦ HQ-COL-V38 ¦ Main colour V38 ¦ Main candidate ¦
+- Witnesses: ¦ HQ-COL-V36 to V37 ¦ HQ-WV-0036 to 0037 ¦ ADMITTED; all images inspected: V36 189 (12-28), V37 195 (12-28) ¦ ACCEPTED_AT_BOUNDARY (`HQ-TX-0036` to `HQ-TX-0037`) ¦
+- Chapters: V37 323 to 331.
+- HQ-SG-002: HQ-SG-002 is narrowed for V01 to V37.
+- HQ-SG-002, pages: V37 i0002, i0191).
+- HQ-SG-004: and for V02 to V37 without exception
+
+The sign ¦ stands for the border of a table cell.

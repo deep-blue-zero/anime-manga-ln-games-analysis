@@ -111,3 +111,56 @@ Text of the current view at the end of V36, replaced there under `HQ-TX-0037`, w
 - HQ-VA-003: established for V01 to V36;
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 38
+
+Arguments are in the [volume reading](../readings/HQ_COL_V38_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V38 unless marked V01 to V37.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0202 | i0120–i0121 | On two facing pages two players of opposite teams say or think that they were afraid | The one fear is set beside the other | That the load was shared is the reading's inference and stands on other pages | 3; 4.6; 7 |
+| HQ-VF-0203 | i0150–i0151, i0182–i0183 | One sentence over two facing pages: “I” and “am not all that disappointed”; the commentator's sentence on the smallest spikers, with a profile on either page | The second half is seen together with the first | No page turn lies between | 4.7; 4.9; 7 |
+| HQ-VF-0204 | i0085–i0086 | From the dread of defeat to “for such things there's no room” at a page turn (extends HQ-VF-0199) | The turn does what the sentence says | Serial habit | 4.4; 7 |
+| HQ-VF-0205 | i0186–i0187 (V17 i0093, i0101; V24 i0064) | Roots spread through the black while a blocker has not yet jumped, and grow along the net as he moves (extends HQ-VF-0087, 0123) | Waiting is drawn as a hold on the ground | He himself objects to the name that the picture suits, i0190 | 4.9; 7 |
+| HQ-VF-0206 | i0127, i0133 | A picture from a later hour ends the chapter of a finished match, and the next goes back three hours | The next match stands beside the last before it is prepared | Serial habit | 4.6; 4.7 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0145 | i0018, i0032, i0072, i0095, i0107, i0190 | Balloons and boxes without a certain owner (HQ-D-0001) | Open; list in section 6 of the reading | 4.1; 4.2; 4.4; 4.5; 4.9; 6 |
+| HQ-VR-0146 | i0020, i0022, i0028, i0036–i0038, i0041, i0058, i0154 | Another word as the reading beside characters: “face” for the expression, “this one” for a team-mate's name, “that” for “as always”, “now” for “during the match”, “over there” and “the opponent” for schools (extends HQ-VR-0143) | Such readings occur throughout the series | 4.2; 6 |
+| HQ-VR-0147 | i0109 | A list of possible sets in white on black, broken by a wish in red | No voice is heard; the thoughts are Akaashi's | 4.6; 7 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0098 | i0069–i0070, i0076–i0078; i0120, i0158–i0159, i0166, i0189 | Blue margins for two earlier times and for a talk before the match (i0158–i0159); tinted balloons, pink, blue, green and turquoise, for words said at another time (compare HQ-VC-0096) | No colour belongs to a person | 7 |
+| HQ-VC-0099 | i0021, i0109, i0186–i0187 | Black behind Akaashi's comparison and his choice, black and blue behind the roots (compare HQ-VC-0097) | Black also frames other matter | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0190 | i0022 (V37 i0034–i0035) | The gymnasium of the summer camp once more, now as one player's impression (extends HQ-VF-0198) | In V37 no sign made it anybody's | 4.1 |
+| HQ-VX-0191 | i0070, i0125 | A road at dusk with a single runner, in Bokuto's youth and after the match | Who the runner of i0125 is follows from his hair; on the next page seven are together | 4.4; 4.6 |
+| HQ-VX-0192 | i0160–i0162 (V01 i0009), i0150 | A television at an electrical shop: once the boy stops before it, now he is on it | The friends are not named | 4.7; 4.8 |
+| HQ-VX-0193 | i0157 (V26 i0126), i0189 (V26 i0037), i0119 (V37 i0138) | Earlier scenes in small pictures or tinted balloons: the collision, Ukai's warning, the old “sorry” | None | 4.6; 4.8; 4.9 |
+
+No modality debt.
+
+### Moved out of the root view
+
+Text of the current view at the end of V37, replaced there under `HQ-TX-0038`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V37;
+- Gutters, numbers: 0084, 0087 to 0097; HQ-VF-0129, 0136)
+- Gutters, cases: i0009, i0174) and V37 (i0132–i0139, i0169–i0176; i0030) ¦
+- Facing pages, numbers: 0179, 0188, 0189, 0194; HQ-VX-0114)
+- Facing pages, cases: and Hinata's jump, V35 i0182–i0183 ¦
+- Repeated picture, numbers: 0182, 0184, 0187; HQ-VF-0111, 0166, 0176, 0185, 0198)
+- Repeated picture, cases: in one composition twice, V37 i0032–i0035 ¦
+- Sentence at a page turn, numbers: 0192, 0193, 0199) ¦
+- Effect before its reason, numbers: 0186, 0196, 0201) ¦
+- Lettering without tail, numbers: 0137, 0140, 0142; HQ-VF-0104
+- Roots: ¦ Roots round the legs (HQ-VF-0087, 0123) ¦ V17 i0093, i0101; V24 i0064 ¦ An echo of form; no character speaks of them ¦
+- Tints: 0071, 0086, 0093).
+- HQ-VA-001: V01 to V37 inspected in full; later volumes not inspected ¦ CLOSED for V01 to V37 (`HQ-TX-0001` to `HQ-TX-0037`);
+- HQ-VA-003: established for V01 to V37;
+
+The sign ¦ stands for the border of a table cell.
