@@ -2,12 +2,12 @@
 title: Manga / Anime Sequential Execution Scope and Continuation Policy
 artifact_id: MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY
 artifact_type: sequential_execution_scope_policy
-version: 1.4
+version: 1.6
 status: canonical
 generation: V1
 scope: corpus-wide sequential analytical execution authorization, continuation, checkpointing, recovery, and stop semantics
 created: 2026-08-27
-last_updated: 2026-11-15
+last_updated: 2026-12-28
 maintainer: ChatGPT + user
 source_boundary: "Operational governance for sequential volume, episode, chapter, event, route, commu, movement, and comparable analytical units across the Manga / Anime corpus"
 supersedes: null
@@ -296,6 +296,10 @@ sequential_execution:
 ```
 
 Projects do not need to reproduce these exact key names if an established architecture already stores equivalent state. Semantic recoverability matters more than identical YAML.
+
+The reconstruction evaluator and the PACTRIH assessor read the current `sequential_execution.run_state` or `macrp_run.pass_state` from the entrypoint on `main`. While active, blocked, interrupted or paused, they start no new judgment of the affected characters. Source completion does not release an unfinished analytical scope. When recording a new or changed completed run, declare `evaluation_readiness` in its run block: `PENDING_ANALYSIS` for remaining synthesis, portraits or reconstruction of the evidence, `PENDING_AUDIT` for outstanding acceptance review, `PENDING_CORRECTIONS` for unresolved material repairs, or `ACCEPTED` only once the declared evidence boundary and required dependencies are accepted. This routing field is separate from source admission and the sequential lock.
+
+For work the run state does not show, such as a reread on an unmerged branch, set the scoped `character_evaluation` tag on main before the work begins. Preserve legacy completed runs with unchanged scope; a project already source-complete but still analytically unfinished must declare its pending state. In the accepted closeout transaction itself, record `evaluation_readiness: ACCEPTED` and remove or narrow any fulfilled explicit hold, after outstanding source/correction/acceptance obligations are reconciled. The existing exact-head integration audit and owner decision still govern publication; the scoring agents consume the integrated receipt rather than independently certify completion. See [Evaluation holds](../../characters/README.md#evaluation-holds) for scope overrides, errors and automatic reopening.
 
 After each successful continuous transaction, advance `committed_high_water_mark` only after required canonical state has actually been written and verified.
 
@@ -590,6 +594,10 @@ This preserves user control for ordinary deep readings while making large sequen
 ---
 
 # Changelog
+
+## v1.5 — 2026-12-27 — Run state and character scoring
+
+- States that the reconstruction evaluator and the PACTRIH assessor wait while a run is unfinished, and links the `character_evaluation` tag that overrides this default. Execution modes, authorization and recovery are unchanged.
 
 ## v1.4 — 2026-11-15 — Multi-agent source reading
 

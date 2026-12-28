@@ -9,7 +9,7 @@ status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-do_not_use_as_literary_evidence: true
+do_not_use_as_literary_evidence: false
 created: "2026-09-27"
 basis_commit: "992e696dabd6acf5646e3498a5fd20c46267c580"
 source_boundary: "Published Japanese LN V01–V15 only; cumulative character argument; V15 candidate/publication separate."
