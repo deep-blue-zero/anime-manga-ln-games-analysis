@@ -3,14 +3,14 @@ title: "Agents of the Four Seasons — Source register"
 artifact_id: AFS_SOURCE_REGISTER
 artifact_type: source_register
 series: agents-of-the-four-seasons
-version: "1.7"
+version: "1.8"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: AFS-INITIAL
 authority_scope: "Metadata provenance, verified witness identity, admission sequence and activation boundaries only"
-source_boundary: "Eight verified Japanese Dengeki Bunko witnesses; narrative admitted through AFS-JP-AUT1-W01"
+source_boundary: "Eight verified Japanese Dengeki Bunko witnesses; narrative admitted through AFS-JP-AUT2-W01"
 canonical_home: series/agents-of-the-four-seasons/AFS_SOURCE_REGISTER.md
 created: 2026-11-15
 last_updated: 2026-12-28
@@ -84,6 +84,7 @@ Admission means that every required participant inspected the listed range and t
 | AFS-JP-SUM2-W01 | s010–s056 (5,770 numbered paragraphs) | 16 | s001–s009 cover, color plates, title page, notice, contents; s057 afterword; s058–s062 forms, cover, colophon | [SUM2](checkpoints/AFS_SUM2_CHECKPOINT.md) |
 | AFS-JP-DAWN-W01 | s009–s042 (4,476 numbered paragraphs) | 15 | s001–s008 cover, color plates, title page, notice, contents; s043 afterword; s044–s049 forms, cover, colophon | [DAWN](checkpoints/AFS_DAWN_CHECKPOINT.md) |
 | AFS-JP-AUT1-W01 | s009–s038 (5,159 numbered paragraphs) | 13 | s001–s008 cover, color plates, title page, notice, contents; s039 afterword; s040–s045 forms, cover, colophon | [AUT1](checkpoints/AFS_AUT1_CHECKPOINT.md) |
+| AFS-JP-AUT2-W01 | s009–s052 (5,544 numbered paragraphs) | 17 | s001–s008 cover, color plates, title page, notice, contents; s053 afterword; s054–s059 forms, cover, colophon | [AUT2](checkpoints/AFS_AUT2_CHECKPOINT.md) |
 
 In the contents of `SPR1`, ruby gives the surname 寒月 as かんげつ four times and かんづき once (s045:p0005). `SPR2` glosses it かんげつ again (s029:p0018). The project uses Kangetsu.
 
