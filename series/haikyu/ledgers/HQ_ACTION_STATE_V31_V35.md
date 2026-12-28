@@ -116,3 +116,107 @@ Text of the current view at the end of V30, replaced there under `HQ-TX-0031`, w
 - Knowledge of Inarizaki: Inarizaki: number 10 is to be ignored (0213), Ōmimi, in part, the lure (0209)
 - What Inarizaki do not know: Kindaichi: what Oikawa expects of his reach (0107)
 - Open questions of this match: *This match*: the serve aimed at Nishinoya (HQ-CD-0157); Kurosu's patience (HQ-G-0153);
+
+## Volume 32
+
+Arguments are in the [volume reading](../readings/HQ_COL_V32_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V32 unless marked V01 to V31.
+
+### Action movements
+
+Scores are written as on the board, Inarizaki first; “I” leads for Inarizaki, “K” for Karasuno.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0556 | i0018–i0023 | Yamaguchi's serve flies far off Ojiro's arms, Osamu flings it back, Suna puts it over; Akagi digs Karasuno's attack; Atsumu, in a low squat and leaning far back, sets with his fingers; Osamu hits past Azumane and Tsukishima | 8–10 K | Who hits for Karasuno at i0019 | 4.1 |
+| HQ-A-0557 | i0028–i0032 | Suna scores; Riseki's serve falls untouched between Tanaka and Nishinoya; Tanaka digs the second falling, and Ojiro strikes the ball down at the net | 9–11 K; 10–11 K; 11–11 | Karasuno's eleventh point | 4.2 |
+| HQ-A-0558 | i0034–i0037 | Sawamura receives Riseki's third serve, Tsukishima scores with a quick; Azumane serves out; Azumane receives Osamu's serve, Ōmimi stops Tanaka's cross | 11–12 K; 12–12; 13–12 I, change of sides | None | 4.2 |
+| HQ-A-0559 | i0040–i0045 | Azumane's pass goes astray, Tanaka keeps the ball up, Kageyama strikes the last ball at Atsumu, who digs it; Osamu sets, Atsumu hits | 14–12 I | None | 4.2 |
+| HQ-A-0560 | i0050–i0053 | Azumane is blocked, but Atsumu has touched the net; Tanaka's hit is touched and his tip dug by Akagi, Ojiro scores; Hinata scores | 14–13 I; 15–13 I; 15–14 I | None | 4.3 |
+| HQ-A-0561 | i0054–i0056 | Kageyama serves; Sawamura's hit is dug too long; Atsumu goes up at the net with one hand; Hinata and Tanaka reach over the net | Fault, 16–14 I | Whether Atsumu meant it (HQ-CD-0164) | 4.3 |
+| HQ-A-0562 | i0057–i0058 | Atsumu's hard serve strikes Sawamura's arms, flies back over the net and falls | 17–15 I before it, 17–16 I after it | The two balls between 16–14 and 17–15 | 4.3 |
+| HQ-A-0563 | i0058–i0081 | Tsukishima stops Ginjima; Atsumu sets the first touch, Osamu sets it again, Ojiro hits past Sawamura; Hinata receives cleanly; Azumane's hit is dug by Atsumu, Ginjima's flies off three blockers, Hinata saves it far out; Tanaka's hit is dug by Ojiro and kept up by Akagi's foot; Atsumu strikes it over, and it drops from the top of the net between Azumane and Sawamura | 18–16 I | What Hinata sees before the hit is lettered only at i0071 | 4.3; 4.4 |
+| HQ-A-0564 | i0088–i0095 | Tanaka hits a steep cross past Osamu and Suna; Kita comes in for Ginjima; Sawamura digs Suna's hit back over the net, Suna hits again; Kageyama's quick is too high for Tsukishima | 18–17 I; 19–17 I; 20–17 I | None | 4.4; 4.5 |
+| HQ-A-0565 | i0097–i0100 | Tsukishima's next quick; Azumane's serve, which nobody touches | 20–18 I; 20–19 I | How high the second quick was set | 4.5 |
+| HQ-A-0566 | i0101–i0109 | Atsumu digs Azumane's hit and runs up; the quick that Osamu sets drops past his raised hand, and Kita saves the ball; Sawamura receives, runs and hits from the back row behind Tsukishima's jump; the ball flies off Kita's arm against the banner | 20–20 | Whether it would have gone out without Kita | 4.5 |
+| HQ-A-0567 | i0112–i0116 | Azumane's serve comes down between Osamu and Akagi, who dives and gets it up; Tsukishima presses the ball down before Atsumu; Ōmimi scores with a quick | 20–21 K; 21–21 | None | 4.6 |
+| HQ-A-0568 | i0116–i0123 | Kageyama pushes the last ball at Atsumu, who plays it and runs; Osamu sets Ojiro past Kageyama; Tanaka hits off the block; Atsumu puts the second ball down | 22–21 I; 22–22; 23–22 I | None | 4.6 |
+| HQ-A-0569 | i0124–i0127 | Ginjima returns for Kita; Ojiro's serve flies straight back off Azumane, Ginjima hits it down past Kageyama | 24–22 I | None | 4.6 |
+| HQ-A-0570 | i0128–i0143 | Tanaka's first hit is stopped, Nishinoya saves; Ojiro digs Hinata's quick; Atsumu sets Ginjima over half the court, Nishinoya digs; Kageyama sets Tanaka as far as the antenna, and he hits down the line | 24–23 I | None | 4.6; 4.7 |
+| HQ-A-0571 | i0151–i0157 | Kageyama's serve flies off Osamu's arms; the second drops short, Osamu puts it over; Hinata receives, runs and scores through the middle | 24–24; 24–25 K | None | 4.8 |
+| HQ-A-0572 | i0158–i0159 | Ojiro receives the third serve; Atsumu sets Ginjima, who hits past two blockers | 25–25 | None | 4.8 |
+| HQ-A-0573 | i0161–i0165 | Tanaka receives; Osamu digs Hinata's quick; after further attacks Nishinoya digs too long, Kageyama reaches the ball with one hand too short; Hinata lifts it over with his foot | 25–26 K | None | 4.8 |
+| HQ-A-0574 | i0167 | Suna scores through the middle | 26–26 | The rally before it | 4.8 |
+| HQ-A-0575 | i0171–i0173 | Sawamura takes a step toward Atsumu's float with raised hands; it flies up off his fingers and falls behind him | 27–26 I | None | 4.9 |
+| HQ-A-0576 | i0177–i0183 | Sawamura digs the hard serve; the ball flies to the top of the net; Kageyama takes it before Suna with both hands and sets it to Hinata, who hits | 27–27 | None | 4.9 |
+| HQ-A-0577 | i0185–i0189 | Hinata's short serve is got up by Osamu; Atsumu sets Suna in the middle; the ball passes Tsukishima's raised arms, and Hinata brings it up | Open, the ball in the air | With what part of the arm he meets it | 4.9 |
+
+The calls for a ball and the balls without a call are in the table of section 8 of the reading (HQ-C-0048).
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0167 | i0007–i0017 | Ojiro's memory: the twins in the fourth grade and he in the fifth, middle school, high school until the invitation to the youth camp | High for the order; without dates |
+| HQ-T-0168 | i0018–i0189 | Third set, 6 January, from 7–10 for Karasuno to 27–27; not drawn are Karasuno's eleventh point and the two balls between 16–14 and 17–15 | High |
+| HQ-T-0169 | i0053, i0112, i0129, i0137–i0138, i0141 | One talk of Tanaka and Kageyama at 15–13 for Inarizaki, told in pieces | High |
+| HQ-T-0170 | i0063–i0067, i0071–i0074 | The same reception twice, the second time from the moment before the hit | High |
+| HQ-T-0171 | i0083–i0085, i0106 | The time-out at 18–16, and what Sawamura made of it, told at the ball for 20–20 | High |
+| HQ-T-0172 | i0090–i0091 | Kita's talk with Kurosu, shown as a memory at his entry at 18–17 | High that it is before; how long is not told |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0236 | Tanaka asked for fewer balls, and Kageyama refused because his attack is needed | Tanaka, Kageyama; Hinata, who hears the request; Atsumu turns his head | The others, so far as shown | i0112, i0129, i0138 |
+| HQ-K-0237 | Kageyama finds Hinata's reception perfect | Kageyama | Hinata, who has heard only the “nice receive” | i0068, i0074, i0084 |
+| HQ-K-0238 | Tsukishima expects Hinata to be behind his block | Tsukishima | Hinata, so far as shown | i0187–i0188 |
+| HQ-K-0239 | Kita does not like the words of the banner, and they stir him nevertheless | Kita | His team, so far as shown | i0091 |
+| HQ-K-0240 | Osamu holds that Atsumu loves volleyball a little more than he does | Atsumu, to whom he says it; Suna and Ojiro, who are in the room | Karasuno | i0017 |
+| HQ-K-0241 | What Kita thinks of the word “genius” | The younger reserves of Inarizaki | The twins, so far as shown | i0160–i0163, i0168 |
+| HQ-K-0242 | Kita is sent in so that the twins need not brake | Kurosu, Kita | The commentator, who assumes a strengthening of the defence | i0090–i0091 |
+
+Changed rows: HQ-K-0234, Kita's reason for the float: in V32 Atsumu is roused (i0101–i0104), and no page names the float as the cause.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0169 | Inarizaki | Who protects last year or yesterday becomes nothing tomorrow; one thing tried today is enough | Kurosu, to Riseki | i0028, i0045 |
+| HQ-G-0170 | Karasuno | A mistake is to be regretted, an opponent's tenacity to be praised | Ukai | i0083 |
+| HQ-G-0171 | Match | A ball that is being attacked may be blocked over the net; one that the setter is still about to set on his own side may not | Takinoue's explanation, with drawings | i0056 |
+| HQ-G-0172 | Inarizaki, supporters | They cheer what they find good and abuse what they do not, their own side included | Sawamura's thought | i0031 |
+| HQ-G-0173 | Inarizaki | Kita is also sent in as an attack: he guards the rear so that the twins need not brake (extends HQ-G-0167) | Kurosu | i0090–i0091 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0164 | Why do Hinata and Tanaka reach over the net at 15–14? | Atsumu enticed them, in the thought of Kenma and Kageyama, i0056; he put up one hand to save a long pass; two blockers eager to stop him, i0055 | Open; Atsumu does not mention it |
+| HQ-CD-0165 | Why does Hinata receive Ojiro's hit cleanly? | Three signs read before it, i0071; Sawamura's block, which closes the straight, i0063, i0071; the days as a ball collector, by the row of hitters, i0071; a fluke, Anabara's first word, which he does not keep, i0073–i0074, i0189 | Joint; the camp as cause stays an inference |
+| HQ-CD-0166 | Why does Tanaka's hit down the line succeed? | The block drawn to his cross, Ukai, i0140; the set as far as the antenna, i0139–i0140; a body that looks like a cross, the commentator, i0144 | Joint |
+| HQ-CD-0167 | What changes in Karasuno after the lost rally? | Hinata's boast and the laughter, i0083–i0085; Ukai's rule, i0083; the pause itself. Anabara sees something blown away, i0115 | Contributory; the shares are not told |
+| HQ-CD-0168 | Why does Suna's hit reach Hinata at i0188? | Tsukishima gives up the stop and counts on him, by 「だから」 (“so”), i0187–i0188, and V31 i0156; he is simply beaten; Hinata has chosen his place himself | Open; no sign passes, and what Hinata thinks is not printed |
+
+HQ-CD-0154 (Tanaka's cross) goes on: stopped at i0037, it scores at i0088 and draws the block at i0140. HQ-CD-0162: no further float at Nishinoya was found.
+
+### Moved out of the root view
+
+Text of the current view at the end of V31, replaced there under `HQ-TX-0032`, word for word, with links adapted to this folder.
+
+- Situation: and lead 10–7 in the third (V31 i0181).
+- Attack, back row: Sawamura scores from the back row (V30 i0021–i0025; HQ-G-0157);
+- Attack, Tanaka's cross: *Practised for long*: Tanaka's sharp cross-court hit, the last ball of the first set (V30 i0079–i0081; HQ-CD-0154).
+- Attack, first touch: by Atsumu (V28 i0155), and by Osamu, who jumps as if to hit (V31 i0141–i0142).
+- Information: a call for the toss may be refused for a likelier scorer (V30 i0054, i0084; HQ-A-0523).
+- Defence, Hinata: What Hinata learned to look at appears in matches (HQ-A-0383 to 0388, HQ-A-0402; HQ-C-0065; causes, HQ-CD-0159).
+- Defence, raised hands: until he takes one of Atsumu's in this way after Kinoshita's shout (V31 i0177–i0180; HQ-CD-0162).
+- Defence, Suna: by Kuroo's account because Tsukishima had closed the other side (HQ-CD-0160; HQ-G-0168).
+- Other teams, Inarizaki, Kita: also to keep the second-years from haste and slackness (V31 i0083–i0116; HQ-G-0167; HQ-CD-0163):
+- Other teams, the twins: in V31 one is touched (i0138).
+- Knowledge, Karasuno: The turned order (0220)
+- Knowledge, Hinata: that teammates saw him read hits (0188); Hibarida's good news (0217)
+- Knowledge, Inarizaki: Kita and Ōmimi why Atsumu is held to the float (0234)
+- Knowledge, reader: the purpose of the drums (0207), Kinoshita on chances (0218)
+- Open questions of this match: whether a received float sets Atsumu on fire, as Kita expects (HQ-K-0234); what Suna does now that his line is occupied (HQ-CD-0160);
+
+The sign ¦ stands for the border of a table cell.

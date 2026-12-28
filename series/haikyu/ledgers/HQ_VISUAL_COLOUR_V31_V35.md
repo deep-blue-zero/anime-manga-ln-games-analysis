@@ -62,3 +62,48 @@ Text of the current view at the end of V30, replaced there under `HQ-TX-0031`, w
 - Sound that covers speech: (HQ-VR-0107, 0108, 0111, 0112, 0116) ¦ V28, booing cuts into a balloon, and silence has a word of its own; V29, two sets of drums side by side
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 32
+
+Arguments are in the [volume reading](../readings/HQ_COL_V32_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V32 unless marked V01 to V31.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0167 | i0053, i0112, i0129, i0137–i0138, i0141 | One short talk is cut into a first word, a request, a “no”, a reason and an echo over nearly ninety pages (extends HQ-VF-0163) | The refusal is read when the ball comes that depends on it | Serial habit of explaining late | 4.6; 4.7; 7 |
+| HQ-VF-0168 | i0063–i0067, i0071–i0074 | A reception is drawn first from outside and in silence, then again from the moment before the hit, with lettering | Admiration comes before the grounds | The chapter break asks for a repetition | 4.3; 4.4 |
+| HQ-VF-0169 | i0071, i0073; i0090, i0092; i0111, i0115 | Three chapters begin with the number only and give their title two or four pages later (extends HQ-VF-0165) | The title names something already seen | None | 7 |
+| HQ-VF-0170 | i0045, i0109 | The banner, of which earlier pages show parts, can be read in full at the end of chapter 280, and Sawamura's ball strikes it | The motto becomes a thing that can be hit | The ball lands where it lands; nobody comments on it | 4.2; 4.5 |
+| HQ-VF-0171 | i0187–i0188 | The ball passes the block, the page is turned, and only then comes the box beside Tsukishima | The expectation is read after it has been met | It does not show an arrangement | 4.9 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0125 | i0141, i0151 | The characters for “threat” with the small syllables for “trust” beside them: eye and ear receive different words | The sentence begins beside Tanaka and ends at his leap; the box with this word lies on a picture of Kageyama | 4.7; 6 |
+| HQ-VR-0126 | i0040, i0050, i0067, i0118, i0166, i0176–i0177 | Boxes without a tail beside several persons in turn (HQ-D-0001) | Open | 8 |
+| HQ-VR-0127 | i0074 | The word “perfect” is half covered by the balloon that takes it back | None | 4.4 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0088 | i0007, i0090, i0112, i0129, i0138; i0027, i0068, i0129, i0139, i0181 | Dark blue paper under the memories of Ojiro, Kita and Tanaka, black frames round reprinted panels | Black also stands behind decisive words, i0041, i0103; no rule for the volume | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0170 | i0111, i0141, i0144, i0176 | Tanaka at the edge of a cliff, leaping, and landed; Sawamura on such a rock, who does not leap | The figures belong to thoughts, nobody speaks of them | 4.6; 4.7; 4.9; 7 |
+| HQ-VX-0171 | i0068 (V24 i0041, i0072, i0084); i0085 (V01 i0123–i0127); i0087 (V29 i0149); i0129 (V26 i0014); i0139 (V07 i0083); i0165 (V11 i0014); i0181 (V11 i0082) | Earlier panels or sentences printed again; the older page stands in brackets | The sheet at i0068 has more pictures than those named | 4.3; 4.4; 4.6–4.9 |
+| HQ-VX-0172 | i0095, i0104 | A quick misses its hitter's hand, once on each side, above it at i0095, dropping past the fingers at i0104; the first ball falls, the second is saved by Kita | The likeness is not named by anybody | 4.5; 10 |
+
+No modality debt.
+
+### Moved out of the root view
+
+Text of the current view at the end of V31, replaced there under `HQ-TX-0032`, word for word, with links adapted to this folder.
+
+- Black or blue gutters: HQ-VC-0044, 0045, 0047, 0049, 0051, 0054, 0059, 0061, 0068, 0069, 0072, 0073, 0075, 0077, 0081, 0082, 0084, 0087;
+- Black or blue gutters, pattern: blue is the usual sign of memory from V05 on
+- Repeated pictures: 0159, 0160, 0164, 0166 to 0168; HQ-VF-0111, 0166)
+- Repeated pictures, pattern: is drawn, printed again and then named (i0018, i0119, i0177);
+- Effect before its reason: 0154, 0160, 0163, 0165)
+- Effect before its reason, pattern: and a talk laid between the strokes that it explains, V31 i0138–i0145
+- Rallies drawn twice: (HQ-VF-0011, 0014, 0023, 0030, 0058, 0140; HQ-VX-0086) ¦ In V02 to V06, V11, V12, V14, V15 and across two chapter breaks of V27
+- Lettering without balloon: 0114, 0118, 0120, 0121, 0123, 0124;
+
+The sign ¦ stands for the border of a table cell.

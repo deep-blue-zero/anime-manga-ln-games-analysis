@@ -80,3 +80,64 @@ Text of the current view at the end of V30, replaced there under `HQ-TX-0031`, w
 - Gate H2: IN PROGRESS: 30 of 45 volumes accepted (5990 of 8,975 images)
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 32
+
+Arguments are in the [volume reading](../readings/HQ_COL_V32_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V32 unless marked V01 to V31.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0032 | HQ-COL-V32 / HQ-WV-0032 | 2026-12-28 | ACCEPTED |
+
+### Record of transaction 0032
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V31 (`HQ-TX-0031`). Exit: end of V32, i0189 for the main story and i0197 for the volume. Chapters 279 to 287 |
+| Principal | 197/197 page images as 99 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. After the review the enlarged single pages were viewed again. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V31_V35.md) |
+| Collective-action specialist | All 99 composites, i0001 to i0197; reopened i0008 to i0147 and i0152 to i0189. Read, beyond the brief and the procedure, the views of the action and character ledgers, section 11 of the reading of V31 and the ledger rows on HQ-C-0048 |
+| Critical reviewer | All 99 composites, i0001 to i0197, in stage 1; then the draft, the freeze, the action check and the specialist packet, with pages reopened for the findings, earlier volumes included |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, eight major and twenty-two minor findings; the major ones were settled on reopened pages, and none is rejected. M1, the last rally (i0186–i0189) is told with a thought, without a sign between the two and without a fixed point of contact. M2, V31 i0156 stands as spoken by Tsukishima to Suna. M3, the main account is new: more is asked of the ball after a failed one; the names given to results come second. M4, the refusal of the miracle has its earlier places at V19 i0135 and V21 i0104. M5, the woman at i0144 is Tanaka Saeko. M6, the fault at the net (i0055–i0056) is enticed only in the judgement of Kenma and Kageyama. M7 and M8, HQ-C-0012 and HQ-C-0058 keep their versions, each with a note. Specialist: section 10 of the reading |
+| New claims | None. New version: HQ-C-0065.v6. Two proposals are not entered (HQ-R-0477) |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 9, 10 and 11 as rewritten, passages in sections 2 and 4 to 8, all rows of this volume and the changes of the root registers; those with a changed statement are listed by hand in the working file `late_changes.md`; also the corrections made after the verdict |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | Stage 3, 2026-12-28: HOLD, limited to sections 4.1, 4.5, 4.6 and 4.9 of the reading. Sample of 40 passages, 4 wrong (i0016 posture, i0104 path of a ball, i0122 server, i0181 count of older pictures); of 24 rows 2 wrong (HQ-REL-0439, HQ-VR-0125). Returned and corrected; the four sections were then compared with the enlarged single pages sentence by sentence, the other sections and the rows for posture, path of the ball, server and count |
+| Second test | 2026-12-28, ACCEPT_WITH_LISTED_FIXES: 24 new passages (14 from the four returned sections, 13 of them corrected sentences), none wrong, one incomplete (i0007); 8 corrected rows, none wrong; the V25 pages behind HQ-C-0065 were not opened. The two listed fixes (i0007, i0008) are entered by the coordinator |
+| Outputs | The reading 1.0; the Volume 32 sections of the six partitions for V31 to V35; current views of the six root registers |
+| Retrieval check | Sections 2 and 4 to 8 were compared with the enlarged single pages twice, as a draft and as finished text, in groups of about ten pages. That check had passed the errors named under “Verdict received”; after the verdict all pages from i0001 to i0197 were opened again at large size and sections 4.1 to 4.9 compared with them, and about sixty sentences changed. The new rows were compared with the pages for action, order, place and count. Not compared: sections 9 to 11 sentence by sentence; the wording of older rows and of root text that this volume does not touch; the passages of V24, V25, V27 and V29 that the row of HQ-C-0065 takes over from its older version |
+| Editorial check (contract 15.6) | Sample: the whole text. New names carry form and locator; for 犬畑昌彦 no reading is printed, and the transliteration of the family name is marked as assumed. SOURCE_REQUIRED_ANONYMITY: the boy of i0009, a reserve of Inarizaki, spectators. AMBIGUOUS_REFERENT left and marked: the list at the end of section 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | Scores that no board or caption shows are inferred from the order of the points. The small board at i0109 gives Karasuno 19 points for the first two sets against 16 elsewhere |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0126); HQ-DEP-0016; HQ-DEP-0023; the identifications left open in section 8. None blocks acceptance |
+| Early checkpoint | Not needed. One claim gets a new version, none is overturned, and none is new |
+| Next operation | HQ-COL-V33 |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0152 | HQ-SUB-137 Miya Atsumu with HQ-SUB-166 Miya Osamu (replaces HQ-RG-0134) | DEFERRED_EVIDENCE, near to a change | Childhood, middle school, a quarrel and an evening at home, i0007–i0017; what a setter does, i0024; hunger and food, i0086–i0089, i0101; a miss, i0104; two views of a partner, i0184 | What Atsumu wants, in his own words; victory or defeat | The end of this match |
+
+All other outcomes are unchanged. Evidence has grown for Kita (HQ-RG-0151), whose trigger, the end of the match, is not met; Tanaka, Riseki, Anabara, Sawamura, Azumane, Tsukishima; and Kurosu, Suna and Ojiro (HQ-RG-0146).
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0023 | HQ-C-0008.v9, HQ-C-0010.v14, HQ-C-0012.v15, HQ-C-0014.v14, HQ-C-0018.v10, HQ-C-0033.v2, HQ-C-0035.v15, HQ-C-0038.v5, HQ-C-0040.v13, HQ-C-0045.v6, HQ-C-0047.v9, HQ-C-0048.v6, HQ-C-0058.v4, HQ-C-0063.v1, HQ-C-0065.v6, HQ-C-0067.v2; dormant HQ-C-0056.v5, HQ-C-0060.v3, HQ-C-0062.v3 | Portraits of the QUALIFIED_PENDING subjects; specialist question HQ-RG-0147; relationship study HQ-RG-0148; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
+
+HQ-DEP-0022 is RESOLVED_WITH_ROUTE to HQ-DEP-0023: its trigger is met by HQ-C-0065.v6, and no portrait or study had been written from the old version. HQ-DEP-0016 stays OPEN and is widened. In V32 a comparison of section 4, sentence by sentence with the enlarged page open, corrected about 63 of 489 sentences that two comparisons made from notes had passed; most concern posture, the path of a ball, the server, a count or the order of panels, none a score or the winner of a rally. The readings of V01 to V31 have not had this comparison, and errors of these kinds must be expected in them. The debt therefore now covers section 4 of the readings V01 to V31, beside the rows of V01 to V21; it is due before any monograph or study uses them.
+
+### Moved out of the root view
+
+Text of the current view at the end of V31, replaced there under `HQ-TX-0032`, word for word, with links adapted to this folder.
+
+- Last transaction: Last transaction ¦ `HQ-TX-0031`, HQ-COL-V31;
+- Character qualification, near to a change: Kinoshita (0150), whose trigger is met in V31, Kita (0151),
+- Character qualification, the twins: evidence has grown for the Miya twins (0134), Koganegawa
+- Debts: HQ-DEP-0022, which takes the place of HQ-DEP-0021;
+- Next: Next ¦ HQ-COL-V32, after an accepting verdict on HQ-COL-V31 (`HQ-TX-0031`)
+- Gate H2: IN PROGRESS: 31 of 45 volumes accepted (6185 of 8,975 images)
+
+The sign ¦ stands for the border of a table cell.

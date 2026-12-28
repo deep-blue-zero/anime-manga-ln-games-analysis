@@ -115,3 +115,107 @@ Text of the current view at the end of V30, replaced there under `HQ-TX-0031`, w
 - States, Inarizaki: Atsumu imitates what he finds cool (0371) and finds the libero's weakness (0389); Osamu puts knowledge in the place of trust (0372); others of Inarizaki 0358, 0373, 0374, 0390.
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 32
+
+Arguments are in the [volume reading](../readings/HQ_COL_V32_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V32 unless marked V01 to V31.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-189 | 犬畑昌彦 | not printed | Inubata (assumed; the given name is not transliterated) | i0007; i0007 | Former setter of the national team, holds the class of Ojiro's memory |
+
+**Name records.** The middle school of the twins stands on their shirts as 野狐 and YAKO JHS, i0012. Full names that return with ruby: HQ-SUB-093 穴原孝昭, i0039 (known since V24 i0025); HQ-SUB-048 成田一仁, i0004 (known since V04 i0050).
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0413 | Miya Atsumu | Has wanted to let others hit since he saw a frightened boy do it; asked hitters why they could not score; sets with ten fingers; feels terrific and misses; is moved by Hinata, i0009–i0014, i0023–i0024, i0101–i0104, i0167 | What he wants from the game he does not say | REVEALED: the origin of his idea of a setter | 4.1; 4.5; 4.8 |
+| HQ-CS-0414 | Miya Osamu | Finds his brother equal in ability and a little richer in love for the game; sets several times in his brother's place; compares Hinata's playing with eating; is fond of the eight seconds before a serve, i0017, i0041, i0062, i0076, i0086–i0087, i0104, i0116, i0119 | That he loves it less is his own measure | REVEALED | 4.1; 4.2; 4.4 |
+| HQ-CS-0415 | Kita | Dislikes the motto and is stirred by those who live it; protects their backs; tells reserves why “genius” from the start is a rude word; calls himself lucky, i0090–i0092, i0161–i0163, i0168 | Touches Sawamura's ball and does not hold it, i0108 | REVEALED | 4.5; 4.8 |
+| HQ-CS-0416 | Riseki | Ashamed of a timid serve, is sent in again, told to try one thing, and serves an ace, i0027–i0034 | The second and third serve are kept up | ACTION | 4.2 |
+| HQ-CS-0417 | Tanaka | In good form and wary of it; asks for fewer balls and swallows his shame for it; is refused, takes the refusal as a threat that is trust, and scores down the line, i0111–i0112, i0129, i0138–i0143 | Stopped once more before the point, i0133 | RELATIONSHIP | 3; 4.6; 4.7 |
+| HQ-CS-0418 | Kageyama | Judges form and situation, refuses relief and leaves the choice of course to the hitter; serves an ace; fails to reach a ball by five centimetres; does not want to lose to Hinata, i0129, i0138–i0140, i0152, i0163–i0165, i0181 | “King” stands in the chapter title only | CONTINUED | 4.7–4.9 |
+| HQ-CS-0419 | Hinata | Receives a hard hit cleanly and boasts of it after the lost rally; saves a ball far out; plays one over with his foot and asks for the next; brings up Suna's hit, i0065, i0078, i0084, i0164–i0166, i0188–i0189 | One of the three signs before the reception is a teammate's block; his quicks are dug at i0135 and i0161 | KNOWLEDGE in use | 4.3; 4.4; 4.8; 4.9 |
+| HQ-CS-0420 | Tsukishima | Blames his own height for a missed quick; is tired of run-ups and jumps; gives up a stop and expects Hinata behind him, i0096, i0185, i0187–i0188 | He tells nobody | CONTINUED | 4.5; 4.9 |
+| HQ-CS-0421 | Sawamura | Finds that he is there to take points and not to protect; scores from the back row; loses one float and digs the next serve; laughs at the edge, i0106–i0109, i0173–i0179 | He receives before he hits | CONTINUED | 4.5; 4.9 |
+| HQ-CS-0422 | Azumane | Serves at a hundred per cent, once out, once an ace; blames himself in thought for a ball kept up, i0035, i0083, i0098–i0100 | Atsumu's account of his force is a guess | CONTINUED | 4.2; 4.4; 4.5 |
+| HQ-CS-0423 | Anabara | Doubts the word “fluke” and gives it up for Hinata, i0073–i0074, i0189 | He watches a screen, and nobody at the match hears him | KNOWLEDGE | 4.4; 4.9 |
+
+### Directed ties
+
+| ID | From → to (updates nnnn) | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0438 | Miya Atsumu ↔ Osamu (updates 0433) | Each keeps up with the other, by Ojiro; Osamu tells him that he is hated and that he loves the game a little more; hunger is their common word; they disagree over what a partner is | i0013, i0016–i0017, i0101, i0184 | 4.1; 5 |
+| HQ-REL-0439 | Ojiro → the twins | Finds one of the names that the twins make up for themselves odd; suspects more than hatred of losing in Atsumu and was at times afraid of him | i0008–i0013 | 4.1 |
+| HQ-REL-0440 | Kageyama ↔ Tanaka (updates 0418) | Refuses the elder's request and gives a reason in one clause; Tanaka takes it as a demand and praises the toss | i0112, i0129, i0138–i0141, i0147 | 4.7; 5 |
+| HQ-REL-0441 | Kageyama → Hinata (updates 0395) | Says “nice receive” and denies it; thinks “perfect” and takes the word back; expects a complaint; will not lose to him | i0068, i0074, i0084, i0165, i0181, i0185 | 4.4; 4.8; 4.9; 5 |
+| HQ-REL-0442 | Hinata → Kageyama (updates 0437) | Wants to be watched at the next receive; has no complaint about the low set and asks for the next one too | i0084, i0165–i0166 | 4.4; 4.8 |
+| HQ-REL-0443 | Tsukishima → Hinata (updates 0397) | Measures his own jump by Hinata's; expects him behind the block; tells him neither | i0096, i0187–i0188 | 4.5; 4.9; 5 |
+| HQ-REL-0444 | Kageyama ↔ Tsukishima (updates 0396) | Each claims the missed quick as his own fault; a question and an assent instead of an apology | i0095–i0097 | 4.5; 5 |
+| HQ-REL-0445 | Kita → Sawamura | Takes him for a protector like himself, and is contradicted by the next ball; no word passes between them | i0092, i0107–i0109 | 4.5; 5 |
+| HQ-REL-0446 | Kurosu → Riseki, Kita | Sends the one back to try something, calls the entry of the other his greatest attack | i0028, i0090–i0091 | 4.2; 4.5 |
+| HQ-REL-0447 | Miya Atsumu → Kageyama, Hinata (updates 0403) | Asks where the “good little boy” has gone; is moved by Hinata; says of him that he does not trust the setter but simply thinks that the ball will come; pities Kageyama for such a partner | i0147, i0167, i0184 | 4.7–4.9 |
+| HQ-REL-0448 | Miya Osamu → Hinata (updates 0404) | Finds that he plays as if he were eating | i0086–i0087 | 4.4 |
+| HQ-REL-0449 | Anabara → Hinata | Ends by begging his pardon for the word “fluke” | i0073–i0074, i0189 | 4.4; 4.9 |
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0378 | 脅迫, read しんらい (“threat”, read “trust”) | In boxes that begin beside Tanaka, on Kageyama's refusal; the title of chapter 286 | i0141, i0151 | 4.7; 6 |
+| HQ-L-0379 | 奇蹟, マグレ (“miracle”, “fluke”) | The first refused by the boxes beside Hibarida, by Ukai and by a strip of boxes that begins beside Sawamura; the second used by Kita and given up by Anabara | i0049, i0067, i0073, i0175–i0176, i0189 | 3; 4.9; 6 |
+| HQ-L-0380 | 昨日, 思い出 (“yesterday”, “memories”) | Kurosu of what must not be protected; lettering over a rally, on a page that begins with the twins, digested; the banner; the boxes beside Hibarida, one ball that stirs when remembered | i0028, i0040, i0045, i0066 | 3; 4.2; 6 |
+| HQ-L-0381 | 飯食うみたいに, 腹減る (“as if he were eating”, “getting hungry”) | Osamu of Hinata; the twins of themselves | i0086–i0087, i0101 | 4.4; 4.5 |
+| HQ-L-0382 | 次もくれ (“give me the next one too”) | Hinata after a failed set; printed again under Kageyama's thought | i0166–i0167, i0181 | 4.8; 4.9 |
+| HQ-L-0383 | 打たしたる (“I'll let you hit”) | A former national setter to a frightened boy; what Atsumu finds cool | i0009–i0010 | 4.1; 6 |
+| HQ-L-0384 | 天才, 才能, バケモン (“genius”, “talent”, “monster”) (extends HQ-L-0287) | Reserves of the twins; Kita, no insult, but excellence from the start is a rude thought; he grants monsters | i0161–i0163, i0168 | 4.8 |
+| HQ-L-0385 | 愛 (“love”) | The title of chapter 279 and Osamu's measure of the difference between equals | i0007, i0017 | 4.1 |
+| HQ-L-0386 | 居ろよ (“be there”) (extends HQ-L-0181) | Beside Tsukishima, of Hinata, unspoken | i0188 | 4.9 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0092 | The Miya twins | At table and in bunk beds after a fight | One tells the other that he is hated; then a game instead of an apology | i0013, i0016 |
+| HQ-O-0093 | Karasuno | The time-out after the lost rally | Self-reproach, a rule, a boast, a denial, laughter | i0083–i0085 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0084 | Miya Atsumu and Osamu | Childhood, school, home, quarrel, thought in a match, comparison | Atsumu's own word on what he wants; a defeat | NOT_ASSESSED for modelling |
+| HQ-MC-0085 | Tanaka | Thought on his own form, a request, its refusal and what he makes of it | What he does when he fails after it | NOT_ASSESSED for modelling |
+
+### Moved out of the root view
+
+Text of the current view at the end of V31, replaced there under `HQ-TX-0032`, word for word, with links adapted to this folder.
+
+- Reading status: every named person except HQ-SUB-146 to 150, whose readings are assumed.
+- Persons, others: 134, 188 (the commentator Habuka, V31 i0024).
+- Tie Hinata → Kageyama: 0365, 0380, 0394, 0437) ¦ Sure of his tossing and says so;
+- Tie Kageyama → Hinata: (0216, 0270, 0290, 0323, 0339, 0353, 0366, 0381, 0395) ¦ Facts, reasons, insults, once praise;
+- Tie Kageyama ↔ Tsukishima, Tanaka: (0272, 0340, 0355, 0367, 0396); ↔ Sawamura (0368), Azumane and Tanaka (0086, 0341, 0354),
+- Tie Kageyama ↔ Tsukishima, state: after which they stare at each other (V29 i0102–i0105);
+- Tie Hinata ↔ Tsukishima: Hinata ↔ Tsukishima (0021, 0273, 0325, 0397),
+- Tie Hinata ↔ Tsukishima, state: and tells Yamaguchi, not him, how he is worn down;
+- Tie of Atsumu: Miya (0333, 0346, 0379, 0387, 0403; with Osamu 0388, 0402, 0433;
+- Tie of Atsumu, state: teases him before a serve that goes out (V31 i0079), and serves at the libero's weakness;
+- Tie Hinata ↔ Osamu: Hinata ↔ Miya Osamu (0404);
+- Tie Hinata ↔ Osamu, state: Marks him and stops him once;
+- Tie of Kita: Kurosu, his grandmother → Kita (0431, 0432);
+- Tie of Kita, state: told by the other that somebody is always watching (V31 i0087, i0101);
+- States, heading: **State at the end of V31**
+- States, the match: Karasuno and Inarizaki have a set each, and Karasuno lead 10–7 in the third.
+- States, Tanaka: Tanaka calls himself ordinary, calls again and wins the set (0381).
+- States, Sawamura and Azumane: the other says what he cannot do and scores three times after it (0402).
+- States, Tsukishima: and calls a block that counts only when it stops out of date (0403).
+- States, Hinata: and reads a short toss (0410).
+- States, Kageyama: and serves, sets a first touch and stops Ojiro alone (0409).
+- States, Inarizaki: and is held to the float by Kita (0407); Osamu puts knowledge in the place of trust (0372); Kita does the same things every day because they feel good, and wept over a shirt (0404);
+- States, Ojiro and Riseki: Ojiro, Riseki 0406, 0408;
+- Expressions, certainty: and others (0181, 0198, 0200, 0201, 0203, 0219, 0270 to 0273, 0323)
+- Expressions, last row: 妖怪 (“goblin”) (0288);
+- Genius: 天才 (“genius”) is said of others, and in V30 by Tanaka of himself (i0063, i0084); see 0187 and 0287.
+
+The sign ¦ stands for the border of a table cell.

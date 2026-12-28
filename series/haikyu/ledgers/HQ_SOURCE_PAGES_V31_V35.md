@@ -41,3 +41,27 @@ Witness HQ-WV-0031: identity VERIFIED, admission ADMITTED, SHA-256 `c789a191c37d
 | HQ-PG-0438 | i0193–i0195 | Spine, flaps with the author's note, covers of the book body | REVIEWED_MATERIAL | |
 
 No two files are identical; no exclusion, no unreadable page, no legibility debt. HQ-SG-002 is unchanged: the notice i0002 and the colophon i0191 name no page that the author has painted.
+
+## Volume 32
+
+Arguments are in the [volume reading](../readings/HQ_COL_V32_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V32 unless marked V01 to V31.
+
+Witness HQ-WV-0032: identity VERIFIED, admission ADMITTED, SHA-256 `376a51de1c63f6082d670f40aa3958170e301f9c6236d95f5d8a31bd723201af`, 219,722,406 bytes, all 197 images inspected on 2026-12-28 by the principal, the specialist and the reviewer, as 99 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0439 | i0001–i0006 | Cover, notice, title page, cast, story so far, contents | REVIEWED_MATERIAL | Cover: Kita before his team, with a lantern that bears the school's name; title page: Hinata and Kageyama from behind |
+| HQ-PG-0440 | i0007–i0026 | Chapter 279 「愛」 (“Love”), with a sketch | REVIEWED_MATERIAL | Ojiro's memory of the twins; third set, 7–10 to 8–10 for Karasuno |
+| HQ-PG-0441 | i0027–i0045 | Chapter 280 「コンセプト」 (“Concept”) | REVIEWED_MATERIAL | To 14–12 for Inarizaki |
+| HQ-PG-0442 | i0046–i0070 | Chapter 281 「ハーケン」 (“Piton”), with a note by the author | REVIEWED_MATERIAL | i0046–i0047 painted; to 17–16 for Inarizaki and into the next rally; i0070: parts of the chapter redrawn for the book |
+| HQ-PG-0443 | i0071–i0089 | Chapter 282 「メシ」 (“Food”) | REVIEWED_MATERIAL | To 18–17 for Inarizaki |
+| HQ-PG-0444 | i0090–i0110 | Chapter 283 「信条」 (“Creed”), with a sketch | REVIEWED_MATERIAL | To 20–20 |
+| HQ-PG-0445 | i0111–i0130 | Chapter 284 「ツナグ」 (“Connecting”), with a sketch | REVIEWED_MATERIAL | To 24–22 for Inarizaki |
+| HQ-PG-0446 | i0131–i0150 | Chapter 285 「静かなる王の誕生」 (“Birth of a Quiet King”), with a sketch | REVIEWED_MATERIAL | 24–23 for Inarizaki |
+| HQ-PG-0447 | i0151–i0170 | Chapter 286 「脅迫」 (“Threat”, with the reading しんらい, “trust”) | REVIEWED_MATERIAL; i0170 NO_MATERIAL_ADDITION | To 26–26; i0170 logo page |
+| HQ-PG-0448 | i0171–i0189 | Chapter 287 「アンチ奇蹟」 (“Anti-Miracle”) | REVIEWED_MATERIAL | To 27–27, with the ball in the air |
+| HQ-PG-0449 | i0190–i0191 | Sketch; announcement of volume 33 with a sketch | REVIEWED_MATERIAL | |
+| HQ-PG-0450 | i0192–i0194 | Credits, colophon, logo | NO_MATERIAL_ADDITION | |
+| HQ-PG-0451 | i0195–i0197 | Spine, flaps with the author's note, covers of the book body | REVIEWED_MATERIAL | |
+
+No two files are identical; no exclusion, no unreadable page, no legibility debt. HQ-SG-002: the notice i0002 and the colophon i0193 name no page that the author has painted. The author's note i0070 says that chapter 281 had been short of pages in the magazine, and that parts cut or crammed there have been redrawn; it names no page.
