@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.21"
+version: "2.22"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "e875ee6a08582f1d0094badee5bb03df18dadeaa"
+basis_commit: "dde4e3d9ea94206964f1ee2ecab04f94e0fb1612"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -626,19 +626,19 @@ Sixty-three qualified subjects after the terminal review. Fifty-nine first portr
 | [Mitsuari Ayu](characters/ITEM_MITSUARI_MONOGRAPH.md) | [Q02](#q02--person-decisions-at-v02) | Whose reputation is at stake when she has to account for evacuation? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_MITSUARI_MONOGRAPH.md#evidence-and-review) |
 | Fremea Seiverun | [Q02](#q02--person-decisions-at-v02) | Which of her decisions remain her own when the danger is kept from her? | QUALIFIED_PENDING |
 | Mujinayama | [Q02](#q02--person-decisions-at-v02) | Which obligations to the household conflict, and who may have spoken in his place? | QUALIFIED_PENDING |
-| Hanatsuyu Kuchikusa | [Q02](#q02--person-decisions-at-v02) | Which questions does the apparent openness of a performance allow the contractor to avoid? | QUALIFIED_PENDING |
-| Kawazakana | [Q02](#q02--person-decisions-at-v02) | How far does his confidence in hiring others extend when he attends in person? | QUALIFIED_PENDING |
+| [Hanatsuyu Kuchikusa](characters/ITEM_HANATSUYU_MONOGRAPH.md) | [Q02](#q02--person-decisions-at-v02) | Which questions does the apparent openness of a performance allow the contractor to avoid? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_HANATSUYU_MONOGRAPH.md#evidence-and-review) |
+| [Kawazakana](characters/ITEM_KAWAZAKANA_MONOGRAPH.md) | [Q02](#q02--person-decisions-at-v02) | How far does his confidence in hiring others extend when he attends in person? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_KAWAZAKANA_MONOGRAPH.md#evidence-and-review) |
 | [The underground physician treating the driver](characters/ITEM_PHYSICIAN_MONOGRAPH.md) | [Q02](#q02--person-decisions-at-v02) | When do professional necessity and self-interest pull apart? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_PHYSICIAN_MONOGRAPH.md#evidence-and-review) |
 | [Minokasago Ryōsuke](characters/ITEM_MINOKASAGO_MONOGRAPH.md) | [Q02](#q02--person-decisions-at-v02) | What dispositions can be recovered through other people's memories alone? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_MINOKASAGO_MONOGRAPH.md#evidence-and-review) |
-| Yamagami Erina | [Q03](#q03--person-decisions-at-v03) | Why does Sarusa take comfort despite Erina's objections? | QUALIFIED_PENDING |
+| [Yamagami Erina](characters/ITEM_YAMAGAMI_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | Why does Sarusa take comfort despite Erina's objections? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_YAMAGAMI_MONOGRAPH.md#evidence-and-review) |
 | Aihana Etsu, the sixth Level 5 | [Q03](#q03--person-decisions-at-v03) | What changes after the attempt to save an embassy employee, and which doubts predate it? | QUALIFIED_PENDING |
-| Megu | [Q03](#q03--person-decisions-at-v03) | How does the address to a potential customer work against an opponent? | QUALIFIED_PENDING |
+| [Megu](characters/ITEM_MEGU_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | How does the address to a potential customer work against an opponent? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_MEGU_MONOGRAPH.md#evidence-and-review) |
 | Suzuran | [Q03](#q03--person-decisions-at-v03) | What becomes of the discipline she enforces when escape is cut off? | QUALIFIED_PENDING |
-| Kagiyama Sasuke | [Q03](#q03--person-decisions-at-v03) | What limits does the need for a colleague put on a desire for revenge? | QUALIFIED_PENDING |
-| Saetani Meryujīnu | [Q03](#q03--person-decisions-at-v03) | Which acts of interpretation give her an advantage even against her colleague? | QUALIFIED_PENDING |
-| Shiratori Okibi | [Q03](#q03--person-decisions-at-v03) | What does the appeal at the end establish about earlier complicity? | QUALIFIED_PENDING |
-| Rōzeki | [Q03](#q03--person-decisions-at-v03) | How far do the animal's actions support the human account of their purpose? | QUALIFIED_PENDING |
-| The video searcher and choreographer | [Q03](#q03--person-decisions-at-v03) | How does the study of movement inform a performance and the search for a recorded individual? | QUALIFIED_PENDING |
+| [Kagiyama Sasuke](characters/ITEM_KAGIYAMA_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | What limits does the need for a colleague put on a desire for revenge? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_KAGIYAMA_MONOGRAPH.md#evidence-and-review) |
+| [Saetani Meryujīnu](characters/ITEM_SAETANI_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | Which acts of interpretation give her an advantage even against her colleague? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_SAETANI_MONOGRAPH.md#evidence-and-review) |
+| [Shiratori Okibi](characters/ITEM_SHIRATORI_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | What does the appeal at the end establish about earlier complicity? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_SHIRATORI_MONOGRAPH.md#evidence-and-review) |
+| [Rōzeki](characters/ITEM_ROZEKI_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | How far do the animal's actions support the human account of their purpose? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_ROZEKI_MONOGRAPH.md#evidence-and-review) |
+| [The video searcher and choreographer](characters/ITEM_CHOREOGRAPHER_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | How does the study of movement inform a performance and the search for a recorded individual? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_CHOREOGRAPHER_MONOGRAPH.md#evidence-and-review) |
 | [Inoue Fox](characters/ITEM_FOX_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | What debt does Fox say she would have repaid? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_FOX_MONOGRAPH.md#evidence-and-review) |
 | [Yamada Coyote](characters/ITEM_COYOTE_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | Why mock Kinuhata for staying, then look from fallen companions to the exit? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_COYOTE_MONOGRAPH.md#evidence-and-review) |
 | [Satō Rikaon](characters/ITEM_RIKAON_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | What price of mutual aid is she actually seen to pay? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_RIKAON_MONOGRAPH.md#evidence-and-review) |
@@ -843,3 +843,21 @@ The last call offers much less evidence of cooperation. Hanano addresses someone
 Read the objections about the price of service beside the studies of actual relationships. A worker’s refusal, a younger sister’s response and a retainer’s pledge offer three ways of testing a superior’s story about what someone else wanted. The [portrait directory](#portrait-directory-at-v07) records the separate obligation to examine each qualified individual. Reconsider further relationships and any conflict between these arguments and the portraits at convergence.
 
 [Dark Side institutions and moral economy](synthesis/ITEM_ECONOMY.md#evidence-and-review) · [Collective agency and the six pairs in ITEM](synthesis/ITEM_TEAM.md#evidence-and-review) · [Frenda and Fremea Seiverun](synthesis/ITEM_SISTERS.md#evidence-and-review) · [Affection, service and succession in the Mugino household](synthesis/ITEM_HOUSEHOLD.md#evidence-and-review)
+
+## Who can answer for a helper
+
+**2026-12-28.** Nine first monographs through V07. Each of the three groups below had a separate author and a separate Japanese critic. The authors made initial primary observations before working with the unpublished studies. The critics began from the Japanese before reading the proposals and returned to the revisions. A separate reader tested each monograph on its own. There were two further readings of Shiratori and one of the choreographer in fresh contexts after local repairs. The principal checked the answers against the evidence, resolved the remaining differences and accepts all nine provisionally. See the [review conditions](#portrait-decisions-at-v07) and the individual records for the questions, decisions and limits. The readings and corrections at their earlier horizons stand.
+
+- **Hanatsuyu Kuchikusa · Kawazakana · Yamagami Erina**
+
+  The contractor proudly shows a phone picture of two apprentices still too dangerous to let out of the laboratory on a job. The adviser can tell a new employee just whom the house can afford to lose. The student officer tries to keep a friend from counting on her foresight. In each case the listener has only a partial check on the expert’s assurances. Kinuhata sees the intact floor and has to take the contractor’s word about the larvae. What the casino adviser missed about his applicant leaves the immediate cause of the later armed confrontation open. Erina’s warning to Sarusa, heard late, changes how the reader can understand the earlier pages about the search (V02/04.71–79, V02/04.96–103, V02/06.429–451, V02/06.516–520, V02/06.743–761, V03/06.280–284, V03/06.541–544, V03/07.6–27). For the casino see also [the amended account of costs and casualties](#the-casino-and-the-roof).
+
+- **Shiratori Okibi · Rōzeki · The video searcher and choreographer**
+
+  A failed identification can still lead to a useful question about a gesture. An arm around the assistant can be a punishment, a throat offered to an enemy can help convey a warning and a smile after a disguise comes off can carry the force of a reply. The one schoolmate Mugino can identify without trouble poses the hardest question of intention. At the ice palace even the wording of her earlier offer has changed. The two offers of information help explain the final gift of the locked notebook. They give no assurance that Shiratori planned to lose (V03/06.8–36, V03/06.71, V03/06.110, V03/06.311–329, V03/06.371–384, V03/06.422–428, V03/06.636–660, V03/06.889–926, V03/06.1043–1052, V03/06.1079–1097, V03/06.1154–1168). The [dispute about the reprieve](#fox-and-the-second-shot) concerns the survivors.
+
+- **Kagiyama Sasuke · Saetani Meryujīnu · Megu**
+
+  An offer of employment gives the two reporters at the pavilion an opening to mislead the people investigating their crime. The talk at the store helps Saetani slow down and gives the reader reason to doubt a proposed identification. The detective’s file and the customer’s complaint agree on what Freeze was meant to do. Whose wishes could warrant a departure from those terms? The reader hears the recording of a father’s refusal after the burial of the knife. That order leaves open when the reporters first heard it. Megu’s own account of her supplier leaves a similar problem of discretion unsolved (V03/04.443–447, V03/05.22–30, V03/05.72–88, V03/05.219–246, V03/05.455–470, V03/05.554–566, V03/05.613–658, V03/06.1225–1230, V03/08.63–66).
+
+**Reconstruction.** Examine Shiratori, Yamagami and Hanatsuyu again for contrasting situations. Review separately what could be tested for Rōzeki without attributing human speech or purposes, and for Megu across the appeal to an audience, the café encounter and the ambush. Defer generalization from one interview and its consequences, one studio visit or the reporters’ single morning of danger. A further encounter with the same speaker in a different position, new evidence of a choice to withhold aid or a change in attribution could alter those decisions.
