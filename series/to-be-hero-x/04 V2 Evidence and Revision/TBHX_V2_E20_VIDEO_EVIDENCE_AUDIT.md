@@ -3,6 +3,8 @@ series: TBHX
 artifact_type: evidence_audit
 scope: E20
 status: canonical
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 generation: V2
 source_boundary: "Episode 20 supplemental video and user-supplied high-resolution frames; E21 excluded"
 source_clip: "TO.BE.HERO.X.S01E20.2160p.HC.BILI.WEB-DL.AAC2.0.H.265-ZigZag-00.17.34.654-00.20.44.489.mp4"
@@ -15,6 +17,8 @@ canonical_parent: "TBHX_V2_E20_DEEP_READING.md"
 ---
 
 # To Be Hero X V2 — Episode 20 Supplemental Video Evidence Audit
+
+> **Current reading · AV-2026-12-28H.** For later corrections see [the direct review, R12–29](Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) and [its receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md). Separate the warning from Luo Li’s interpretation. Qīng searches and offers shelter. The white text at the door belongs to a song. The earlier audit below retains its own evidence boundary.
 
 ## 1. Purpose
 

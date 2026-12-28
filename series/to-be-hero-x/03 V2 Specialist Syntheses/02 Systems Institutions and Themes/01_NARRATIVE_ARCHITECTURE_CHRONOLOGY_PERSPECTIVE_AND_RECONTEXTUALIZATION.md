@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 1
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 chronology, public-narrative, formal, personhood, institution, and claim authorities; canonical Phase-3 Specialists 06-16; motion audits and targeted audiovisual evidence where sequence or continuity matters, including E11–12 WEB QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 chronology, public-narrative, formal, personhood, institution, and claim authorities; canonical Phase-3 Specialists 06-16; motion audits and targeted audiovisual evidence where sequence or continuity matters, including E11–12 WEB QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-C01
@@ -89,6 +89,7 @@ governing_artifacts:
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md
 - TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md
 supporting_specialists:
@@ -107,13 +108,15 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 ---
 
 # Narrative Architecture, Chronology, Perspective, and Recontextualization
 
 ## 0. Authority, scope, and reading rule
+
+**Revision AV-2026-12-28H.** [S15–17, S20, S25–29, S32, S38–39 and S49–50](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) revise the order of disclosure, the two photographs and the limits of an inference about motive.
 
 This is the first Phase-4 system and thematic synthesis in the *To Be Hero X* V2 corpus. It asks how the season tells its story, not merely what happens in the reconstructed timeline.
 
@@ -157,7 +160,7 @@ The recurring sequence is:
 -> `causal revision`
 -> `material consequences that cannot be undone by better knowledge`.
 
-Original Nice appears first as a perfect hero whose unexplained collapse initiates Lin's substitution. Only near the end does the season disclose Smile's importance, Shang De's Fear engineering, Liang's role, the A-Hu incident, and the short pre-E01 chain leading into the suicide. A-Sheng is named in Ghostblade's E15 mission account before the E17 return supplies his fuller family biography as father, retired hero, caregiver, and center of a chosen family. A-Hu appears publicly as a singular local savior even though Xinya, the neighborhood, X, FOCUS, inherited Trust knowledge, and A-Hu himself all contribute.
+Original Nice appears first as a perfect hero whose unexplained collapse initiates Lin's substitution. Only near the end does the season disclose Smile's importance, Shang De's claim to have fashioned perfection with Fear, Liang's role, the A-Hu incident, and the short pre-E01 chain leading into the suicide. A-Sheng is named in Ghostblade's E15 mission account before the E17 return supplies his fuller family biography as father, retired hero, caregiver, and center of a chosen family. A-Hu appears publicly as a singular local savior even though Xinya, the neighborhood, X, FOCUS, inherited Trust knowledge, and A-Hu himself all contribute.
 
 These are not three versions of the same twist. They are three demonstrations that **classification tends to arrive before provenance because institutions need usable categories faster than persons can be fully known**.
 
@@ -202,7 +205,7 @@ The viewer first encounters God Eye as someone exposing a genuine fraud. The epi
 
 The viewer first sees Ghostblade's 175th mission through A-Sheng’s broken appeal, Wang Yi’s assured account and a file accusing A-Sheng of disclosure. E17 later restores the biography that the assassin's code excluded. The audience experiences how easily a completed mission becomes morally manageable when the target is not allowed to appear as father, caregiver, and relational center.
 
-The viewer first sees Liang confront a corrupted Smile through a public emergency frame. Later and adjacent evidence restores the provocation, the Fear injection, the damage-return rule, the family wound, and the causal participation of multiple agents. Liang really stops a danger. The visible hero story is still ethically incomplete.
+E22 lets the viewer get ahead of the witnesses. The provocation with the photograph, the injection, Liang's account of his power and the sight of the Fear on both Nice and Smile all precede the first cries at the rail. It takes a spectator only seconds to sort hero from monster. For the viewer there is the harder question of how either came to occupy the part (E21 W1179–1211, E22 W510–661 and W765–777, S17, S27–29, S32).
 
 The season thus makes information distribution part of moral form. A viewer's judgment may be reasonable at one boundary and inadequate at a later one. Mature interpretation requires the ability to say both.
 
@@ -398,12 +401,12 @@ The most consequential chronological revision occurs near the end.
 E21-E23 belong causally before E01 even though they are broadcast after most of the season. They reveal:
 
 - X and Smile's private friendship;
-- Smile's family wound and pendant;
+- Smile's family wound and the paired lockets,
 - Liang's recruitment and punitive formation;
 - Shang De's weaponization of Original Nice;
 - the Smile/Liang/Nice confrontation;
 - Smile's corruption and death;
-- Nice's retaliation;
+- Nice's apparent retaliation,
 - X's intervention;
 - A-Hu's local hero formation;
 - coercion by Treeman Group;
@@ -580,7 +583,7 @@ A perspective determines:
 
 The Luo Li/Ghostblade overlap demonstrates this. A research-space perspective emphasizes technical hazard, surveillance, and institutional experiment. The family perspective emphasizes paternal absence, observation without participation, and the same incident as a test of communication. Neither can replace the other.
 
-The public Smile/Liang view captures a real emergency. The private and retrospective view captures the hidden production of that emergency. The public view is not useless because it is incomplete; the private view is not omniscient because it is intimate.
+The public view catches a real emergency. The people asking what is keeping Nice from helping are seeing someone they have only just noticed. The viewer has already seen him hurt and has reason to believe that he tried to help before they saw him. Even the film withholds the instant the spray reached Smile (E22 S29, S32).
 
 **SP01-09 - Perspective is a causal evidence filter: what a character, public, or institution can see determines not only interpretation but which actions become available and socially legitimate.**
 
@@ -592,7 +595,7 @@ The season resists a simple hierarchy in which private memory always defeats pub
 
 Private accounts may preserve intimacy and provenance. They may also be mistaken, projective, self-protective, or coercive.
 
-Bowa interprets unresolved evidence through a grievance structure and converts suspicion into certainty. Shang De knows private causes that the public does not, but uses that knowledge to engineer Original Nice. Yan Mo possesses suppressed historical knowledge and turns it into a restoration/cultivation project. X's history-space is powerful testimony, yet it is authored through X's world-state capacity and does not become a neutral archive merely because the Commission lied.
+Bowa interprets unresolved evidence through a grievance structure and converts suspicion into certainty. Shang De knows private causes that the public does not, but uses that knowledge to direct Original Nice. Yan Mo possesses suppressed historical knowledge and turns it into a restoration/cultivation project. X's history-space is powerful testimony, yet it is authored through X's world-state capacity and does not become a neutral archive merely because the Commission lied.
 
 The mature hierarchy is therefore evidentiary rather than spatial:
 
@@ -610,7 +613,7 @@ The strongest accounts are provenance-rich, answerable, and open to correction b
 
 The season often moves history through objects rather than omniscient exposition.
 
-The red scarf reconnects Firm Man's public myth to the rescued girl and the situational origin of courage. Qīng’s guitar carries Luo, work, music, and relational self-authorship into later public life. The flight recorder restores the passengers' voices. Ghostblade's notebook gives Nuonuo a trace different from surveillance. Smile's pendant passes from family object to coercive leverage to memorial provenance. Photographs preserve family asymmetry against public abundance. The coin becomes a remembered origin later displaced inside a larger causal chain.
+The red scarf reconnects Firm Man's public myth to the rescued girl and the situational origin of courage. Qīng’s guitar carries Luo, work, music, and relational self-authorship into later public life. The flight recorder restores the passengers' voices. Ghostblade's notebook gives Nuonuo a trace different from surveillance. Smile's photograph of his daughter brings out the cost of all those smiling children in the crowd. Then Liang turns up with a picture of a smiling child who is very likely the same girl. The closed locket in X's hand can recall both images without showing either one again (S15–17, S50). The coin becomes a remembered origin later displaced inside a larger causal chain.
 
 Objects are not automatically truthful. They require interpreters and can be appropriated, marketed, or strategically displayed. Their narrative strength is different: they preserve a material trace that resists total dependence on institutional memory.
 
@@ -656,7 +659,7 @@ The season therefore contrasts two temporal forms:
 - **calendar time**, which coordinates events across institutions;
 - **affective/relational time**, which explains why an old event remains active in a present body or decision.
 
-Queen's political formation spans years, but X's incomprehensible victory activates the childhood structure of solitary self-reliance in one moment. Smile's pendant carries a family history that public chronology cannot summarize. Original Nice's E01 death is temporally brief and causally long.
+Queen's political formation spans years, but X's incomprehensible victory activates the childhood structure of solitary self-reliance in one moment. The pair of lockets carries a family history that public chronology cannot summarize. Original Nice's E01 death is temporally brief and causally long.
 
 ---
 
@@ -1012,7 +1015,7 @@ This is not accusation for its own sake. The series demonstrates why compression
 
 Better interpretation cannot restore every loss.
 
-The recorder cannot undo the crash. A-Sheng's biography cannot reverse the assassination. Smile's pendant cannot bring him back or repair Original Nice. X's counter-history cannot resurrect those killed by Zero. Lin's confession cannot make the substitution unhappen. Queen's new relational openness cannot eliminate the system's volatility.
+The recorder cannot undo the crash. A-Sheng's biography cannot reverse the assassination. The locket cannot bring Smile back or repair Original Nice. X's counter-history cannot resurrect those killed by Zero. Lin's confession cannot make the substitution unhappen. Queen's new relational openness cannot eliminate the system's volatility.
 
 The narrative therefore refuses a hermeneutic fantasy in which understanding is equivalent to repair.
 
@@ -1072,7 +1075,7 @@ This matrix is also a retrieval protocol. It prevents the largest or latest docu
 
 | Initial broadcast understanding | Later evidence | Mature formulation |
 |---|---|---|
-| Original Nice collapses under perfection pressure | Smile, Shang De, Liang, Fear engineering, A-Hu, E23 contamination | multicausal pre-E01 chain; exact final weighting open |
+| Original Nice collapses under perfection pressure | Smile, Shang De's claim about Fear, Liang, A-Hu, E23 contamination | several causes before E01, relative weight open |
 | Lin is merely fake Nice | coercion, enjoyment, confession, action, public reattribution, E24 forked continuity | Lin becomes answerable without inheriting all of Original Nice |
 | E-Soul is a winner-take-all identity | testimony, equipment, veteran sincerity, founding memory | role can transmit practice while remaining bearer-contestable |
 | Qīng’s luck cost others their lives | flight recorder and passenger wishes | public causal overconnection revised; survival remains traumatic |
