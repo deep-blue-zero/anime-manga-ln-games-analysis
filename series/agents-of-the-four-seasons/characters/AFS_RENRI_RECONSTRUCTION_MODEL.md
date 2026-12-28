@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Rōō (later Hazakura) Renri: reconstruct
 artifact_id: AFS_RENRI_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -65,7 +65,7 @@ Whether his low opinion of himself ended with the third or fourth state is `UNRE
 
 ## 5. Values and appraisal
 
-Renri attends to fear in another person before he attends to right and wrong in the matter. He wants to be useful and expects to be used (SUM2:s049:p0312). The safety of Ayame outweighs his scruples about means, but the harm of a third person who stands before him does not become acceptable through it (R1, R8). The strongest passage against a picture of pure kindness is his own thought in N3: that one must not entice a grieving person, that his arguments are sophistry, and that he wants her (SUM1:s043:p0084–0096). Ayame was sixteen and in distress; he was the older and made the offer knowing that she did not know his motive. He names this himself as deception two years later (SUM2:s049:p0304–0313).
+Renri attends to fear in another person before he attends to right and wrong in the matter. He wants to be useful and expects to be used (SUM2:s049:p0312). The safety of Ayame outweighs his scruples about means, but the harm of a third person who stands before him does not become acceptable through it (R1, R8). The strongest passage against a picture of pure kindness is his own thought in N3: that one must not entice a grieving person, that his arguments are sophistry, and that he wants her (SUM1:s043:p0084–0096). Ayame was sixteen and in distress; he was the older and made the offer knowing that she did not know his motive. He names this himself as deception between two and three years later (SUM2:s049:p0304–0313).
 
 ## 6. Decision rules
 
@@ -120,7 +120,7 @@ No rule is promoted. "Against" names the observation that would count against th
 
 **R9. He has acted behind Ayame's back → he tells her himself and expects anger.** `CANDIDATE_POLICY`, two occasions on one day, July 24.
 - Evidence: N9, the account on the way down (SUM2:s049:p0225–0227); N10 (SUM2:s049:p0299–0317). His first answers in N9 are not counted, because she has found him and asks (SUM2:s049:p0082–0097).
-- Counterevidence: he had kept silent about the pretext of the engagement for some three years.
+- Counterevidence: he had kept silent about the pretext of the engagement for between two and three years: she was sixteen when he proposed it and already eighteen in the summer of Reimei 19 (SUM1:s016:p0001–0008; SUM1:s016:p0053), and he tells her in July of Reimei 20.
 - Another explanation: in N9 she has found him there, so that hiding is no longer possible; this does not cover N10.
 - Against: she learns of such an act from somebody else although he had the chance to speak. Unlikely: a defense before the account.
 
