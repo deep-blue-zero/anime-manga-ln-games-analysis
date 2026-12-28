@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Register of unresolved findings"
 artifact_id: AFS_UNRESOLVED_FINDING_REGISTER
 artifact_type: audit
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -877,7 +877,7 @@ This part summarizes the [closeout readiness audit](AFS_CLOSEOUT_READINESS_AUDIT
 - All documents rest on one Japanese text of each book and on readers of one model family. No human reader has checked the Japanese.
 - Statements that something is not told rest on the full reading and on searches. An independent second full reading of all eight books has not been made.
 - What follows if a season, a day or a night fails is believed in the books and not shown ([AFS-U001](#afs-u001)). Kyōkoku is known from a few weeks and largely through Jude ([AFS-U057](#afs-u057)).
-- The reconstruction models have shown no advantage in prediction, neither for six persons against a page of facts nor for two against readers who had only the openings of the scenes. Most rules met no withheld scene that could have refuted them, every comparison with such a scene was made afterwards by somebody who knew it, and the corrected wordings have not been tested again ([validation record](AFS_RECONSTRUCTION_VALIDATION.md)). A test on a later book, by a crew that has not read these documents, would be the first real one.
+- The reconstruction models have shown no advantage in prediction, neither for six persons against a page of facts nor for two against readers who had only the openings of the scenes. Most rules met no withheld scene that could have refuted them, every comparison with such a scene was made afterwards by somebody who knew it, and the corrected wordings have not been tested again ([validation record](AFS_RECONSTRUCTION_VALIDATION.md)). A test on a later book, by a crew that has not read these documents, would be the first prospective test that is independent of this project.
 - Dates that were obtained by calculation are marked as such, and the conflicts between the books have not been repaired ([part B](#b-contradictions-that-remain)).
 - The series continues after the eighth book. Nothing here speaks for later volumes.
 
