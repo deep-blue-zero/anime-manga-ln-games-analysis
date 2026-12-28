@@ -182,6 +182,50 @@ Recorded assessments of subjects in the `birdie-wing` namespace of the [Characte
 - Evidence at basis commit:
   - [`birdie-wing:amane-shinjo@television-anime#character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/702deeb3714391c243030224a4420a6d5f09a25a/series/birdie-wing/synthesis/characters/BW_AMANE_SHINJO_CHARACTER_MONOGRAPH.md)
 
+### Subject `birdie-wing:anri@television-anime`
+
+- Registry file: [`characters/reconstruction_capabilities/birdie-wing/anri@television-anime.jsonl`](../reconstruction_capabilities/birdie-wing/anri@television-anime.jsonl)
+
+<a id="birdie-wing-anri-television-anime-monograph-20261227-01"></a>
+
+#### Assessment `birdie-wing-anri-television-anime-monograph-20261227-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `birdie-wing:anri`
+- Scope: continuity `birdie-wing-television-anime`
+- Source boundary: The one REVIEWED item curated on Anri's discovery row at basis\_commit, read in full: the canonical character monograph \(series/birdie-wing/synthesis/characters/BW\_ANRI\_CHARACTER\_MONOGRAPH.md, version 1.0, complete authority quartet\), whose boundary is the 25 admitted episodes of the Japanese television anime, BW-E01-BW-E25. The monograph states that its behavioral profile is a literary forecast and not a reconstruction model, and its confidence labels were not adopted. The passages on her in the E02, E03, E04, E06, E07 and E08 readings and her rows in the project ledgers are not curated on her row; they were read only to check for conflicts, and none was found. The evaluator inspected no primary source.
+- Temporal boundary: Japanese television anime, BW-E02 to BW-E08 without BW-E05; she is absent from every other episode. \(1\) One year before the story \(BW-E07 00:00:00-00:01:12, C0001-C0022\): already in Rose Aleon's GOLF SHOP and hostile to Eve. Disclosed late, it is her own knowledge from BW-E02 on. \(2\) Service under Rose: the street con \(BW-E02 C0238-C0260\), scouting \(BW-E03\), the laser and the drive \(BW-E04\), the shop \(BW-E06\). \(3\) The B18 rematch as Rose's caddie, from BW-E07 to Rose's last stroke \(BW-E08 C0163\). \(4\) The rooftop after Rose's defeat \(BW-E08 C0241-C0262\), where she knows that Catherine has sent killers. She never learns the terms Rose made with Catherine, and whether she knew of Rose's artificial forearm before it broke is open.
+- Basis commit: `25c3f0e0d744dd969070206eab11b9029412f9a7`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `c361b14836c5f877ea72289493d076b09f866d7c0908e55e2d20d7a02c55d646`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards, romantic and relationship readiness by source-supported behavior\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_ASSESSED; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Fix the stage and the listener. To Rose: 姐さん, junior speech with 〜んすか or 〜っす, and fuller polite endings after a rebuke or in an appeal. Do not have her use Rose's name.
+  - `DIALOGUE` condition: To Eve before the rooftop: short, coarse hostility with てめえ or お前. On the rooftop: the same abuse through tears, and あんた once she is giving the warning.
+  - `DIALOGUE` condition: To customers of a street con: cheerful, polite patter, with scorn only in unspoken thought.
+  - `DIALOGUE` condition: Use うち only as sampled in state 2 or 3 and あたし only on the rooftop. Excluded: lines to Catherine, Aoi or Vipère, calm friendly talk, golf advice, and any line after she leaves the city.
+  - `CROSS_SCENARIO` condition: Rose gives her a practical task, legal or not, short of killing: expect a blunt question about what it is for, then competent execution. Moderate confidence for manner, moderate to low for a new task; scouting, driving and the laser are the samples.
+  - `CROSS_SCENARIO` condition: Someone insults Rose, or Rose is hurt: expect an immediate outburst or an anxious question, and an apology if Rose snaps at her. Moderate confidence; it recurs from BW-E04 to BW-E08.
+  - `CROSS_SCENARIO` condition: A rival breaks up her trick in public: expect the patter to give way to abuse and an appeal to the rules of the trade. Low to moderate confidence; one scene. Do not predict violence.
+  - `CROSS_SCENARIO` condition: In state 4 only, she threatens a hated rival who stays calm: expect tears, abuse, the threat abandoned and a grudging useful warning. Low confidence; one scene, with a rival whom Rose favored.
+  - `CROSS_SCENARIO` condition: Excluded: how she answers an order to kill, since none is ever given to her; a rival who panics or strikes first; a choice between Rose's life and her own beyond the one flight shown; and anything after she leaves Nafrece.
+  - `CROSS_SCENARIO` bounds: chronology Declare the stage: service under Rose \(from the scene one year earlier to BW-E06\), the B18 rematch, or the night after Rose's defeat. The old grudge against Eve is known to her at every stage. Catherine's order to kill is known only on the rooftop.; interlocutor Rose as senior and protector; Eve as resented rival; customers as marks. A new senior or a new rival is a separate, lower-confidence transfer, because devotion to Rose in particular drives most of what is shown.; settings Nafrece's underground golf and gambling world, before she leaves the city.; No play with a club in her hands, no sanctioned golf post, and no operational detail about rigging or blinding a player.
+  - `PROFESSIONAL_CONTEXT` condition: Junior work for Rose: running a rigged stall, scouting a score, covert interference, driving, carrying the bag. Expect grumbling about sense and profit, then obedience. Moderate confidence.
+  - `PROFESSIONAL_CONTEXT` condition: Include her located weaknesses: she loses the timing of her trick when startled \(BW-E02 C0252-C0254\), misses what Rose is planning \(BW-E06 C0090-C0094\), and as a caddie offers feeling and no tactics.
+  - `PROFESSIONAL_CONTEXT` condition: Excluded: work for anyone else, leading others, lawful employment, and open refusal of Rose's order.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` C; `VOICE_REGISTER` B; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` C; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `curated-subset-gap` (evidence gap): evidence-gaps at basis\_commit lists ten eligible files that treat her and are not curated on her row, none dedicated to her: the character and relationship, evidence and claim, and competitive-state ledgers \(48, 41 and 25 mentions\) and the E02, E03, E04, E06, E07, E08 and E23 readings. All three ledgers are flagged against literary use. The grades rest on the monograph alone.
+  - `fate-unknown` (evidence-backed limitation): She leaves Nafrece at the end of the rooftop scene \(BW-E08 C0258-C0262\). Whether she learned what happened to Rose, and what she did next, is not shown.
+  - `forearm-knowledge-open` (evidence-backed limitation): Whether she knew of Rose's artificial forearm before BW-E07 Hole 9 is open \(BW-PS-043\). Do not write her as having known or as having been deceived.
+  - `no-order-to-kill` (evidence-backed limitation): She lowers the knife against a rival she chose to threaten herself. No one orders her to kill, so a refusal of such an order is an inference and not observed conduct.
+  - `no-validation` (evidence gap): No reconstruction model, countertest or validation of her exists. The monograph says that its forecasts are not one.
+  - `pronoun-shift-thin` (evidence-backed limitation): うち is attested twice, once for the group, and あたし once. The change fits the rooftop, but it is not a rule about how she speaks when shaken.
+  - `rooftop-motives-unranked` (evidence-backed limitation): Conscience, regard for the person Rose favored and spite toward Catherine are all possible reasons for the warning \(monograph section 9\). None may be asserted as the deciding motive.
+  - `unsampled-life` (evidence gap): Surname, age, origins, home, friends, romantic life and golf skill are not shown.
+- Evidence at basis commit:
+  - [`birdie-wing:anri@television-anime#character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/25c3f0e0d744dd969070206eab11b9029412f9a7/series/birdie-wing/synthesis/characters/BW_ANRI_CHARACTER_MONOGRAPH.md)
+
 ### Subject `birdie-wing:aoi-amawashi@television-anime`
 
 - Registry file: [`characters/reconstruction_capabilities/birdie-wing/aoi-amawashi@television-anime.jsonl`](../reconstruction_capabilities/birdie-wing/aoi-amawashi@television-anime.jsonl)

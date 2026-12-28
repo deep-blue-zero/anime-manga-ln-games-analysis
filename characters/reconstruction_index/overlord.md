@@ -6,6 +6,44 @@ Recorded assessments of subjects in the `overlord` namespace of the [Character R
 
 ## Recorded assessments
 
+### Subject `overlord:philip@japanese-light-novels`
+
+- Registry file: [`characters/reconstruction_capabilities/overlord/philip@japanese-light-novels.jsonl`](../reconstruction_capabilities/overlord/philip@japanese-light-novels.jsonl)
+
+<a id="overlord-philip-japanese-light-novels-v10-v14-readings-ledger-20261227-01"></a>
+
+#### Assessment `overlord-philip-japanese-light-novels-v10-v14-readings-ledger-20261227-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `overlord:philip`
+- Scope: continuity `japanese-light-novels`
+- Source boundary: The three REVIEWED items curated on Philip's discovery row at basis\_commit, all canonical and all from one project: the V10 and V14 deep readings \(series/overlord/readings/OVL\_V10\_DEEP\_READING.md and OVL\_V14\_DEEP\_READING.md\) and the command and world ledger \(series/overlord/OVL\_COMMAND\_AND\_WORLD\_LEDGER.md\). They were read in every passage and row that names him, not end to end. They are one line of evidence. No portrait or reconstruction model of him exists; the project lists a monograph as pending. The disclosure and claim ledger, which has rows on what he does not know, is not curated on his row; it and its integration-review errata were read only to check for conflicts, and no erratum changes a claim made here. The evaluator inspected no primary source.
+- Temporal boundary: Japanese light novels, V10 and V14, with one V13 passage in which others discuss him without naming him. \(1\) At home as the new heir, before the ball \(V10 S15 P0451-P0683\). \(2\) The ball and the talk with Hilma after it \(V10 S15 P0684-P0871\). \(3\) As baron, the drinking session that produces the convoy plan and the raid \(V14 S12 P0003-P0678\), told before the war but disclosed after it has begun. \(4\) Capture by Albedo in his own house \(V14 S27 P0117-P0211\). The time between the ball and the raid, including how he became baron, is not described in the cited passages. He never learns that Hilma and Albedo are using him before stage 4.
+- Basis commit: `25c3f0e0d744dd969070206eab11b9029412f9a7`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `e3294a9c2356731ef71da3c838dc1db32d5753f0317ae037dd85391f4a56236b`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards, romantic and relationship readiness by source-supported behavior\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` condition: Stages 1 to 3, someone below or beside him warns him of a danger or flatters him: expect him to pass over the warning, take the flattery as true and go on with the plan that makes him look important. Low to moderate confidence; one long warning, several flattering scenes.
+  - `CROSS_SCENARIO` condition: Stage 3, he is short of money and sees an easy, showy gain: expect a hasty plan, no attempt to hide who he is and no thought of reprisal. Low confidence; one occasion.
+  - `CROSS_SCENARIO` condition: Stage 4 only, power he cannot answer turns on him: expect terror and the complaint that he did nothing wrong. Low confidence; one scene.
+  - `CROSS_SCENARIO` condition: Excluded: what he does when someone he respects opposes him openly, any success that depends on his skill, and his exact words.
+  - `CROSS_SCENARIO` bounds: chronology Declare the stage. Before the ball he is the heir; at the raid he is baron. Until his capture he does not know that Hilma and Albedo steer him.; interlocutor His father, a patron who flatters him, a highborn woman he wants, or minor nobles he thinks beneath him. A true superior who speaks plainly to him before stage 4 is not sampled.; settings Re-Estize noble society between the Katze defeat and the fall of the kingdom: his estate, a ball, a tavern, a country road.; No war command, no magic, and no setting in which others do not have reasons to indulge him.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` D; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `curated-subset-gap` (evidence gap): OVL\_DISCLOSURE\_AND\_CLAIM\_LEDGER.md \(33 mentions\) is not curated on his row, although OVL-DK-0110 and OVL-DK-0158 set out what he does not know. The V10 and V14 checkpoints and the V13 reading, which discusses him unnamed, are not curated either. None is dedicated to him. evidence-gaps at basis\_commit also lists a single mention in the V16 reading.
+  - `last-stage-forced` (evidence-backed limitation): His terror and self-pity follow the severed heads and impaled villagers he is shown and his seizure for torture \(V14 S27 P0159-P0208\). They are not a pattern for ordinary setbacks.
+  - `motive-for-pride-unexplained` (evidence-backed limitation): His start as a neglected third son is given as background \(V10 S15 P0472-P0480\). The project does not say that it causes his vanity.
+  - `no-dedicated-model` (evidence gap): No portrait, rule set, countertest or validation of him exists. The project lists a monograph as pending and logs a rival view that the evidence is not yet enough for one \(OVL-MQ-0072\).
+  - `no-hidden-depth` (evidence-backed limitation): The deep schemer whom Viane and Īgu see in him does not exist, and neither does the rival mind that Albedo and Demiurge suspect behind the raid. The V14 reading takes petty greed as the cause, as in Ainz's guess that he acted without thinking \(V14 S12 P0983\). A clever Philip contradicts the evidence.
+  - `success-arranged-by-others` (evidence-backed limitation): His standing is not his own work. Hilma's organization pays for the ball, Albedo orders that he be made more arrogant \(OVL-CMD-0193\), and the convoy yields because its merchant misreads him \(OVL-CMD-0201\). Do not write him as able.
+  - `surname-by-volume` (evidence-backed limitation): V10 gives only the name Philip. The full name appears in V14 \(S12 P0007\), and its Latin spelling is the project's own transliteration.
+  - `unsampled-life` (evidence gap): His age, schooling, daily life, friendships without advantage, conduct toward his peasants outside the raid, and fate after Albedo takes him are not described in the cited passages.
+- Evidence at basis commit:
+  - [`overlord:philip@japanese-light-novels#command-world-ledger`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/25c3f0e0d744dd969070206eab11b9029412f9a7/series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`overlord:philip@japanese-light-novels#v10-deep-reading`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/25c3f0e0d744dd969070206eab11b9029412f9a7/series/overlord/readings/OVL_V10_DEEP_READING.md)
+  - [`overlord:philip@japanese-light-novels#v14-deep-reading`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/25c3f0e0d744dd969070206eab11b9029412f9a7/series/overlord/readings/OVL_V14_DEEP_READING.md)
+
 ### Subject `overlord:zesshi@japanese-light-novels`
 
 - Registry file: [`characters/reconstruction_capabilities/overlord/zesshi@japanese-light-novels.jsonl`](../reconstruction_capabilities/overlord/zesshi@japanese-light-novels.jsonl)

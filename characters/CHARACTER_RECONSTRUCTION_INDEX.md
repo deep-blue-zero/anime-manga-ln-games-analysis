@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 385; `STALE` 30; `SUPERSEDED` 69
+- Recorded totals: `CANDIDATE` 387; `STALE` 30; `SUPERSEDED` 69
 
 ## Namespaces
 
@@ -26,7 +26,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 2 | 2 |
 | [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 6 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
-| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 19 | 23 |
+| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 20 | 24 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 6 | 7 |
 | [`chiramune`](reconstruction_index/chiramune.md) | 7 | 7 |
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
@@ -55,7 +55,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`ntr-netsuzou-trap`](reconstruction_index/ntr-netsuzou-trap.md) | 4 | 5 |
 | [`one-punch-man`](reconstruction_index/one-punch-man.md) | 4 | 4 |
 | [`oreimo`](reconstruction_index/oreimo.md) | 5 | 5 |
-| [`overlord`](reconstruction_index/overlord.md) | 1 | 1 |
+| [`overlord`](reconstruction_index/overlord.md) | 2 | 2 |
 | [`peach-girl`](reconstruction_index/peach-girl.md) | 6 | 7 |
 | [`project-sekai`](reconstruction_index/project-sekai.md) | 9 | 10 |
 | [`psycho-pass`](reconstruction_index/psycho-pass.md) | 5 | 6 |
@@ -118,6 +118,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `birdie-wing:aisha-kanbatta@television-anime` | [`birdie-wing-aisha-kanbatta-television-anime-monograph-20261219-01`](reconstruction_index/birdie-wing.md#birdie-wing-aisha-kanbatta-television-anime-monograph-20261219-01) | `SUPERSEDED` | `C` | `c189ed261eb3a39e62b60b977d0880321f918b16` |
 | `birdie-wing:alan-harvey@television-anime` | [`birdie-wing-alan-harvey-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-alan-harvey-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `c495777c8b936ec84f794a68d89248fb6cd10d04` |
 | `birdie-wing:amane-shinjo@television-anime` | [`birdie-wing-amane-shinjo-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-amane-shinjo-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `702deeb3714391c243030224a4420a6d5f09a25a` |
+| `birdie-wing:anri@television-anime` | [`birdie-wing-anri-television-anime-monograph-20261227-01`](reconstruction_index/birdie-wing.md#birdie-wing-anri-television-anime-monograph-20261227-01) | `CANDIDATE` | `C` | `25c3f0e0d744dd969070206eab11b9029412f9a7` |
 | `birdie-wing:aoi-amawashi@television-anime` | [`birdie-wing-aoi-amawashi-television-anime-monograph-ledgers-dyad-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-aoi-amawashi-television-anime-monograph-ledgers-dyad-20261215-01) | `CANDIDATE` | `B` | `0b4946733f1fafdf009e85b3d6b41b48ed8df615` |
 | `birdie-wing:eve@television-anime` | [`birdie-wing-eve-television-anime-monograph-ledgers-dyad-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-eve-television-anime-monograph-ledgers-dyad-20261215-01) | `CANDIDATE` | `B` | `d1988a06b8528269bd9a7b23320a38a46f22eb35` |
 | `birdie-wing:ichina-saotome@television-anime` | [`birdie-wing-ichina-saotome-television-anime-monograph-20261214-01`](reconstruction_index/birdie-wing.md#birdie-wing-ichina-saotome-television-anime-monograph-20261214-01) | `CANDIDATE` | `B` | `2a8585d08c2cab3b06a12143098d300b9e0d08eb` |
@@ -379,6 +380,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `oreimo:kosaka-kirino@original-light-novels` | [`oreimo-kosaka-kirino-original-light-novels-v1-core-deep-dive-20261121-01`](reconstruction_index/oreimo.md#oreimo-kosaka-kirino-original-light-novels-v1-core-deep-dive-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `oreimo:kosaka-kyousuke@original-light-novels` | [`oreimo-kosaka-kyousuke-original-light-novels-v1-core-deep-dive-20261121-01`](reconstruction_index/oreimo.md#oreimo-kosaka-kyousuke-original-light-novels-v1-core-deep-dive-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `oreimo:kurusu-kanako@original-light-novels` | [`oreimo-kurusu-kanako-original-light-novels-core-volume-readings-20261205-01`](reconstruction_index/oreimo.md#oreimo-kurusu-kanako-original-light-novels-core-volume-readings-20261205-01) | `CANDIDATE` | `C` | `2902d4bc808ed96681ee3aed9c2702e35b26cd5c` |
+| `overlord:philip@japanese-light-novels` | [`overlord-philip-japanese-light-novels-v10-v14-readings-ledger-20261227-01`](reconstruction_index/overlord.md#overlord-philip-japanese-light-novels-v10-v14-readings-ledger-20261227-01) | `CANDIDATE` | `D` | `25c3f0e0d744dd969070206eab11b9029412f9a7` |
 | `overlord:zesshi@japanese-light-novels` | [`overlord-zesshi-japanese-light-novels-v15-v16-readings-ledgers-20261227-02`](reconstruction_index/overlord.md#overlord-zesshi-japanese-light-novels-v15-v16-readings-ledgers-20261227-02) | `CANDIDATE` | `D` | `455883e294948f3e76bf833f8183fdbfbc5f06ec` |
 | `peach-girl:adachi-momo@manga` | [`peach-girl-adachi-momo-manga-v01-v18-dossier-20261025-01`](reconstruction_index/peach-girl.md#peach-girl-adachi-momo-manga-v01-v18-dossier-20261025-01) | `CANDIDATE` | `D` | `7a78b2072ed6a322d3c90cf0cedf511685d3e1e8` |
 | `peach-girl:aki-misao@manga` | [`peach-girl-aki-misao-manga-v01-v18-dossier-20261113-01`](reconstruction_index/peach-girl.md#peach-girl-aki-misao-manga-v01-v18-dossier-20261113-01) | `CANDIDATE` | `D` | `0bae19f328c3fdef82047e5753568fbb8478daed` |
@@ -512,7 +514,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `three-days-of-happiness:substitute-watcher@original-novel` | [`three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01) | `CANDIDATE` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
 | `to-be-hero-x:dragon-boy@animated-series` | [`to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01) | `STALE` | `C` | `7b816be6bcb46277895c1b32064d951527bc2313` |
 | `to-be-hero-x:ghostblade@animated-series` | [`to-be-hero-x-ghostblade-animated-series-specialist-11-readings-20261205-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-ghostblade-animated-series-specialist-11-readings-20261205-01) | `STALE` | `C` | `d141989da13162e13d53a68b87a405e82837dfde` |
-| `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-qr-r-readings-20261227-05`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-qr-r-readings-20261227-05) | `CANDIDATE` | `C` | `951404ef267ee972de4d42ade8aadae6c36f19dd` |
+| `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-qr-r-readings-20261227-06`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-qr-r-readings-20261227-06) | `CANDIDATE` | `C` | `25c3f0e0d744dd969070206eab11b9029412f9a7` |
 | `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-20261122-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-20261122-01) | `SUPERSEDED` | `C` | `38adfd7641eb51ac75f475b3e81edd1f65ab11b8` |
 | `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-qr-20261222-02`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-qr-20261222-02) | `SUPERSEDED` | `C` | `c85de982b7720ddee8a34a5d0b83caad6bb57282` |
 | `to-be-hero-x:x@animated-series` | [`to-be-hero-x-x-anime-s01e11-e24-monograph-20261026-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-x-anime-s01e11-e24-monograph-20261026-01) | `STALE` | `E` | `f79e49071be39667e2fc5d5be5a5f3e9ae503589` |
