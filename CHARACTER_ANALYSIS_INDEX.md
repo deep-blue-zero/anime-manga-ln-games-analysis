@@ -13,7 +13,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | Namespace | Reviewed subjects |
 | --- | ---: |
 | [`86-eighty-six`](characters/index/86-eighty-six.md) | 16 |
-| [`a-certain`](characters/index/a-certain.md) | 73 |
+| [`a-certain`](characters/index/a-certain.md) | 78 |
 | [`a-sisters-all-you-need`](characters/index/a-sisters-all-you-need.md) | 3 |
 | [`agents-of-the-four-seasons`](characters/index/agents-of-the-four-seasons.md) | 21 |
 | [`ascendance-of-a-bookworm`](characters/index/ascendance-of-a-bookworm.md) | 9 |
@@ -91,6 +91,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Aemeath](characters/index/wuthering-waves.md#aemeath) | Wuthering Waves game | `wuthering-waves:aemeath@game` | — |
 | [Aging Devil](characters/index/chainsaw-man.md#aging-devil) | Japanese main manga | `chainsaw-man:aging-devil@japanese-manga` | 老いの悪魔 |
 | [Aigis](characters/index/konosuba.md#aigis) | Original light-novel continuity, scoped current monograph | `konosuba:aigis@original-light-novel` | アイギス |
+| [Aihana Etsu](characters/index/a-certain.md#aihana-etsu) | A Certain Dark Side ITEM Japanese light novels | `a-certain:aihana-etsu@item-japanese-light-novels` | あいはなえつ; 第六位; 藍花悦; Aihana Etsu |
 | [Ainame Caroline](characters/index/a-certain.md#ainame-caroline) | A Certain Dark Side ITEM Japanese light novels | `a-certain:ainame-caroline@item-japanese-light-novels` | Caroline; 鮎魚女キャロライン; Ainame Kyarorain |
 | [Ainz Ooal Gown](characters/index/overlord.md#ainz-ooal-gown) | Japanese light novels | `overlord:ainz-ooal-gown@japanese-light-novels` | Ainz; Momon; Momonga; アインズ・ウール・ゴウン; モモン; モモンガ; 鈴木悟; Suzuki Satoru |
 | [Airi](characters/index/shiboyugi.md#airi) | Japanese light-novel continuity | `shiboyugi:airi@light-novel` | 一瀬藍里; 藍里; Hitose Airi |
@@ -313,6 +314,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Franz von Mariendorf](characters/index/legend-of-the-galactic-heroes.md#franz-von-mariendorf) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:franz-von-mariendorf@original-novels` | — |
 | [Frederica Greenhill Yang](characters/index/legend-of-the-galactic-heroes.md#frederica-greenhill-yang) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:frederica-greenhill-yang@original-novels` | Frederica Greenhill |
 | [Frederica Rosenfort](characters/index/86-eighty-six.md#frederica-rosenfort) | 86 - Eighty-Six original light novels | `86-eighty-six:frederica-rosenfort@original-light-novels` | フレデリカ・ローゼンフォルト |
+| [Fremea Seiverun](characters/index/a-certain.md#fremea-seiverun) | A Certain Dark Side ITEM Japanese light novels | `a-certain:fremea-seiverun@item-japanese-light-novels` | フレメア＝セイヴェルン; Fremea Seiverun |
 | [Frenda Seiverun](characters/index/a-certain.md#frenda-seiverun) | A Certain Dark Side ITEM Japanese light novels | `a-certain:frenda-seiverun@item-japanese-light-novels` | Frenda; フレンダ; フレンダ＝セイヴェルン; Furenda Seiverun |
 | [Frenda Seiverun](characters/index/a-certain.md#frenda-seiverun) | A Certain Scientific Railgun Japanese manga | `a-certain:frenda-seiverun@railgun-japanese-manga` | Frenda; フレンダ; フレンダ＝セイヴェルン; Furenda Seiverun |
 | [Frieda](characters/index/ascendance-of-a-bookworm.md#frieda) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:frieda@light-novel` | — |
@@ -396,6 +398,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hazuki Ren](characters/index/love-live-superstar.md#hazuki-ren) | Love Live! Superstar!! television anime | `love-live-superstar:hazuki-ren@television-anime` | 葉月恋 |
 | [Hazuki Ren's father](characters/index/love-live-superstar.md#ren-father) | Love Live! Superstar!! television anime | `love-live-superstar:ren-father@television-anime` | — |
 | [Hazuki Sendai](characters/index/shuukura.md#hazuki-sendai) | Original Japanese light-novel continuity | `shuukura:hazuki-sendai@original-light-novel` | 仙台葉月; Sendai Hazuki |
+| [Head of the Mugino house (A Certain Dark Side ITEM)](characters/index/a-certain.md#item-mugino-house-head) | A Certain Dark Side ITEM Japanese light novels | `a-certain:item-mugino-house-head@item-japanese-light-novels` | 麦野本家の当主 |
 | [Heanna Sumire](characters/index/love-live-superstar.md#heanna-sumire) | Love Live! Superstar!! television anime | `love-live-superstar:heanna-sumire@television-anime` | 平安名すみれ |
 | [Heidel](characters/index/konosuba.md#heidel) | Original light-novel continuity, scoped cohort monograph | `konosuba:heidel@original-light-novel` | — |
 | [Heinrich von Kümmel](characters/index/legend-of-the-galactic-heroes.md#heinrich-von-kummel) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:heinrich-von-kummel@original-novels` | — |
@@ -504,6 +507,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kagamihara Nadeshiko](characters/index/yuru-camp.md#kagamihara-nadeshiko) | Japanese manga | `yuru-camp:kagamihara-nadeshiko@manga` | 各務原なでしこ |
 | [Kagamihara Sakura](characters/index/yuru-camp.md#kagamihara-sakura) | Japanese manga | `yuru-camp:kagamihara-sakura@manga` | 各務原桜 |
 | [Kagiyama Sasuke](characters/index/a-certain.md#kagiyama-sasuke) | A Certain Dark Side ITEM Japanese light novels | `a-certain:kagiyama-sasuke@item-japanese-light-novels` | かぎやまさすけ; 鉤山佐助; Kagiyama Sasuke |
+| [Kagyū](characters/index/a-certain.md#kagyu) | A Certain Dark Side ITEM Japanese light novels | `a-certain:kagyu@item-japanese-light-novels` | かぎゆう; 火牛; Kagyū |
 | [Kairi Okayasu](characters/index/peach-girl.md#okayasu-kairi) | Japanese manga | `peach-girl:okayasu-kairi@manga` | 岡安浬; Okayasu Kairi |
 | [Kaiser director](characters/index/blue-archive.md#kaiser-director) | Blue Archive game | `blue-archive:kaiser-director@game` | — |
 | [Kamigi Ryōichi](characters/index/a-certain.md#kamigi-ryoichi) | A Certain Dark Side ITEM Japanese light novels | `a-certain:kamigi-ryoichi@item-japanese-light-novels` | 紙喜諒一; Kamigi Ryōichi |
@@ -743,6 +747,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Mugino Sakuya](characters/index/a-certain.md#mugino-sakuya) | A Certain Dark Side ITEM Japanese light novels | `a-certain:mugino-sakuya@item-japanese-light-novels` | むぎのさくや; 麦野炸夜; Mugino Sakuya |
 | [Mugino Shizuri](characters/index/a-certain.md#mugino-shizuri) | A Certain Dark Side ITEM Japanese light novels | `a-certain:mugino-shizuri@item-japanese-light-novels` | 麦野沈利; Mugino Shizuri |
 | [Mugino Shizuri](characters/index/a-certain.md#mugino-shizuri) | A Certain Scientific Railgun Japanese manga | `a-certain:mugino-shizuri@railgun-japanese-manga` | 麦野沈利; Mugino Shizuri |
+| [Mujinayama](characters/index/a-certain.md#mujinayama) | A Certain Dark Side ITEM Japanese light novels | `a-certain:mujinayama@item-japanese-light-novels` | むじなやま; 貉山; Mujinayama |
 | [Murai](characters/index/legend-of-the-galactic-heroes.md#murai) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:murai@original-novels` | — |
 | [Murasame Shuka](characters/index/the-idolmaster.md#murasame-shuka) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:murasame-shuka@mobile-game` | 村雨愁佳 |
 | [Mutsuki](characters/index/blue-archive.md#mutsuki) | Blue Archive game | `blue-archive:mutsuki@game` | — |
