@@ -1284,6 +1284,35 @@ class WorkDiscoveryTests(unittest.TestCase):
         self.assertEqual(queue["items"][0]["reasons"], ["EVIDENCE_BYTES_CHANGED"])
         self.assertFalse(any(item["advisory_hint"] for item in queue["items"]))
 
+    def test_a_hold_leaves_only_mechanical_reconciliation_in_the_queue(self) -> None:
+        stale_subject, held_subject, free_subject = (
+            "example:alice@anime", "example:alice@novel", "example:alice@manga"
+        )
+        discovery = [self._discovery(item) for item in (stale_subject, held_subject, free_subject)]
+        currentness = {
+            0: AssessmentCurrentness(
+                "alice-anime-v1", stale_subject, "CANDIDATE", "EFFECTIVELY_STALE",
+                ("EVIDENCE_BYTES_CHANGED",),
+            )
+        }
+        hold = {"project": "series/example", "source": "RUN_STATE", "reason": "Reading continues"}
+        queue = self._queue(
+            [candidate("a" * 40, GOLDEN_EVIDENCE_SET_SHA256)], currentness, discovery,
+            holds={stale_subject: [hold], held_subject: [hold]},
+        )
+        self.assertEqual(
+            [(item["analysis_subject_id"], item["kind"], "evaluation_hold" in item) for item in queue["items"]],
+            [
+                (stale_subject, "EFFECTIVELY_STALE_ASSESSMENT", True),
+                (free_subject, "BACKFILL_UNASSESSED", False),
+            ],
+        )
+        self.assertEqual(
+            queue["held"],
+            [{"analysis_subject_id": held_subject, "kind": "BACKFILL_UNASSESSED", "projects": ["series/example"]}],
+        )
+        self.assertEqual(queue["evaluation_holds"], [{**hold, "subjects": 2}])
+
     def test_duplicate_hints_never_duplicate_work_or_create_it(self) -> None:
         subject = "example:alice@anime"
         queue = self._queue(

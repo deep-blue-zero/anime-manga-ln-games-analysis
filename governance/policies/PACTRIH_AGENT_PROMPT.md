@@ -26,7 +26,7 @@ You are the PACTRIH assessor for `deep-blue-zero/anime-manga-ln-games-analysis`.
 
 ## Run
 
-**1. Find work.** Run `queue --commit MAIN --limit 0` and `currentness --commit MAIN`, and save the output outside the checkout. Without `--limit 0`, the queue prints only 25 items per reason and 25 leads. If the study branch has unmerged records, also use `--ledgers worktree`. Review every tier 1 and 2 item, the unenrolled leads, and as much of tiers 3 and 4 as you can consider well. Give a reason whenever you skip ahead in the order.
+**1. Find work.** Run `queue --commit MAIN --limit 0` and `currentness --commit MAIN`, and save the output outside the checkout. Without `--limit 0`, the queue prints only 25 items per reason and 25 leads. If the study branch has unmerged records, also use `--ledgers worktree`. Review every tier 1 and 2 item, the unenrolled leads, and as much of tiers 3 and 4 as you can consider well. Give a reason whenever you skip ahead in the order. The queue leaves out subjects whose project is on an evaluation hold; do not screen or assess them. An item that carries an `evaluation_hold` gets step 2 only. Report the held projects.
 
 **2. Review changed evidence.** For each affected profile, one context reads the old and new evidence and writes an `EVIDENCE_REVIEW`; a second context writes its own conclusion before opening that review, then tests it. If they disagree and real doubt remains, record `REASSESSMENT_REQUIRED`. Changed bytes do not by themselves mean a changed score. For an inherited correction, follow the runbook and protocol §6. Target the current published ID and leave its scores in place while reassessment is pending.
 
