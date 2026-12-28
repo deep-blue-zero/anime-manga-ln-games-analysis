@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Iwaizuki Nadeshiko: reconstruction model"
 artifact_id: AFS_NADESHIKO_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -35,7 +35,7 @@ continuity: Japanese novels only
 source_boundary: SPR1, SPR2, SUM1, SUM2, DAWN, AUT1, AUT2, TWILIGHT
 temporal_boundary: age five (told later) to age eight; no older self
 basis_commit: "297107e9ed3bba46a18f6d80e9f15373285b0ca2"
-model_version: "1.0"
+model_version: "1.1"
 inspection_lanes: Japanese text of every visible occasion; two ledgers with lines removed
 excluded_evidence: afterwords, translations, adaptations, her dreams, the imagined future in AUT2
 ```
@@ -90,7 +90,7 @@ The eight rules are `CANDIDATE_POLICY`; none is promoted. The numbers R4, R8 and
 *Response:* "Rindō" without a request, or his hand, sleeve or knee. *Exception:* after N28 she swallows the name (`AUT1:s036:p0918–0923`). *Occasions:* N13 (`SUM1:s050:p0223–0227`), N15 (`SUM2:s036:p0059–0064`), N26 (`AUT1:s020:p0225`; `AUT1:s020:p0254`), N27 (`AUT1:s022:p0136`; `AUT1:s025:p0060–0067`). *Other reading:* a habit of affection as well as fear. *Against it:* she turns to a nearer adult while he is there. *Unlikely:* a scream for help in general.
 
 **R7. Armed people threaten or attack those near her → she turns her power on them unasked.**
-*Stakes:* a death. *Response:* they lose consciousness. On N15 Rindō had already thrown his man and held a gun to his head (`SUM2:s036:p0065–0067`), and the narration leaves open whether she acted on purpose (`SUM2:s036:p0085`). *Inhibitor:* she knows that she may kill by accident; when Rindō can be asked, she asks, and he refuses (N30, `AUT1:s036:p0875–0877`). *Occasions:* N15 (`SUM2:s036:p0064–0082`), N34 (`AUT2:s033:p0470–0491`), where the men go on firing as they fall and people die. *Counterevidence:* in the car she spares passers-by and does not feed on her enemies in her hunger (`AUT2:s011:p0148–0151`; `AUT2:s011:p0369–0397`). *Other reading:* terror for Rindō on N15, whom she names in tears (`SUM2:s036:p0082`). *Against it:* she stands still although nobody restrains her. *Unlikely:* a wish to punish.
+*Stakes:* a death. *Response:* they lose consciousness. On N15 Rindō had already thrown his man and held a gun to his head (`SUM2:s036:p0065–0067`), and the narration leaves open whether she acted on purpose (`SUM2:s036:p0085`). *Inhibitor:* she knows that she may kill by accident; when Rindō can be asked, she asks, and he refuses (N30, `AUT1:s036:p0875–0877`). *Occasions:* N15 (`SUM2:s036:p0064–0082`), N34 (`AUT2:s033:p0470–0491`), where the men go on firing as they fall and people die. *Counterevidence:* in the car she spares passers-by and does not feed on her enemies in her hunger (`AUT2:s011:p0148–0151`; `AUT2:s011:p0369–0397`). *Other reading:* terror for Rindō on N15, whom she names in tears (`SUM2:s036:p0082`). *Against it:* she stands still although nobody restrains her. *Unlikely:* a wish to punish as the reason for such an act; that she can wish her captors dead is shown on N31, where Rindō has already been shot (R3).
 
 **R9. She is offered something or invited to wish → she hesitates and takes little.**
 *Stakes:* to be thought selfish (わがまま). *Response:* she asks whether it is too much, or gives up the larger half. *Exception:* on the day of the attack she makes small demands freely (`SPR1:s041:p0056`). *Occasions:* N2 (`AUT1:s032:p0229–0242`), N22 (`AUT1:s012:p0192–0205`), N40 (`TWILIGHT:s016:p0386–0391`); weaker on N4, where she hides a drawing made for him and wants to tear it up (`AUT1:s032:p0383–0415`). *Other reading:* on N40 plain thrift. *Against it:* she asks for both. *Unlikely:* bargaining.
