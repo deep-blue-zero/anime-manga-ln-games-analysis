@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Convergence record of studies, monographs
 artifact_id: AFS_CONVERGENCE_RECORD
 artifact_type: audit
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -21,7 +21,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 # Convergence record
 
-The three specialist studies and the 44 monographs had each been reviewed against the Japanese text, but nobody had read them against each other. Two readers who had written none of them did this before the synthesis was begun. They found 59 contradictions and proposed 62 corrections for them: 16 graded *must*, 26 *should* and 20 *consider*. For every one the Japanese passage was opened. It supports one side, or limits both, or shows that a document had given as certain what the books leave open. The documents have been corrected accordingly. Fifteen disagreements remain because the books do not decide them; they are named below.
+The three specialist studies and the 44 monographs had each been reviewed against the Japanese text, but nobody had read them against each other. Two readers who had written none of them did this before the synthesis was begun. They found 59 contradictions and proposed 62 corrections for them: 16 graded *must*, 26 *should* and 20 *consider*. For every one the Japanese passage was opened. It supports one side, or limits both, or shows that a document had given as certain what the books leave open. The documents have been corrected accordingly. The later comparison of 26 models with the monographs of the same persons settled 24 further points, listed [below](#models). Fifteen disagreements remain because the books do not decide them; they are named below.
 
 ## How the comparison was made
 
@@ -112,4 +112,35 @@ No document is to state one side of these as settled. Where a portrait or study 
 
 ## Models
 
-The reconstruction models are still being written and tested, by authors who are kept from the monographs. When a model has been validated, it will be compared with the monograph of the same person, and contradictions will be entered here.
+The models were written by authors who were kept from the monographs. After each audit the auditor compared the model with the monograph of the same person and opened the text where they differed. The text mostly supported the monograph. That was to be expected, since the author of a model had not seen the reserved scenes and drew rules from single occasions. The corrected models follow the settled reading. Where the model was right, the monograph has been corrected.
+
+| Person | Question | Settled as | Text |
+| --- | --- | --- | --- |
+| Zansetsu | Does a later chapter show who his partner on the telephone is? | The model is right: no passage names him, and Raichō is an inference. The monograph and the office ledger now say so | SUM2:s019:p0256–0331; SUM2:s042:p0348; SUM2:s045:p0317 |
+| Taiga | Did he beat his father because the father had insulted Ichizu? | The model is right: he beat him, by report, because he had not obeyed. Corrected in the monograph | TWILIGHT:s022:p0539; TWILIGHT:s024:p0452–0461 |
+| Tsubame | Does he delay the travelers for his employer? | The model is right: only his report that the delay has failed is shown. Corrected in the register | SUM2:s036:p0149 |
+| Sakura | What does she do when she is praised? | Neither was: before Itechō she blushes and denies or falls silent, Rōsei she scolds. Both corrected | TWILIGHT:s033:p0053–0089 |
+| Liam | Does the presence of church staff keep him from talking to strangers? | Neither was: it makes him stiff and quiet at first, and he talks all the same. Both corrected | AUT1:s036:p0355, p0413–0425 |
+| Ayame | Does she keep polite forms with Renri after the wedding? | Yes, as the monograph says, with one exception that it had missed | AUT1:s018:p0543–0548; TWILIGHT:s033:p0037 |
+| Raichō | Is he unmoved by the reminder of the borrowed voice? | No, his shoulders sink. The monograph has it; the model and the first register did not | AUT2:s022:p0167–0172 |
+| Ruri | How does she judge other people? | By putting herself in their place. The monograph and the register have the rule, the model had not found it | SUM2:s013:p0212–0222; AUT1:s025:p0345–0349 |
+| Renri | Does he laugh only to make himself smaller? | He also laughs for joy, as the monograph says | SUM2:s049:p0045 |
+| Hinagiku | Does she let herself be carried? | She refuses it for her own comfort and accepts it for a child's sake | SPR1:s013:p0164–0178, p0242 |
+| Jude | Does he give outsiders no reasons? | He admits the act and defends the reason when he is accused | AUT1:s036:p0497–0506 |
+| Kaya | Does she say her affection outright? | Yes | DAWN:s041:p0032–0037; TWILIGHT:s018:p0893–0897 |
+| Yuzuru | Does he go on hiding hurt after November? | He lets more be seen | AUT1:s018:p0432–0434 |
+| Eisen | Does he offer practical care in place of tender words? | Usually; late and in a short sentence he is tender | DAWN:s026:p0367–0370; TWILIGHT:s018:p0827–0831 |
+| Kaguya | Is he angry only for others? | No, also on his own account | SUM2:s013:p0327–0328; SUM2:s026:p0042 |
+| Eken | Does he conceal nothing more from Kaguya after his return? | He denies the wish to punish at the cliff | TWILIGHT:s031:p0120–0139 |
+| Tsukihi | Does she fall silent when her father is mentioned? | Before her superior yes; before foreigners she corrects the remark and uses it | TWILIGHT:s016:p0055–0063; AUT2:s022:p0055–0060 |
+| Nadeshiko, Rindō | Does it calm Nadeshiko when Rindō lifts her by force? | No, she is frightened and weeps. The monograph names both occasions on which he uses force against her | SUM2:s036:p0104–0136; AUT1:s036:p0932–0938 |
+| Rindō | Does he spare two wounded men? | He knocks them unconscious because he has no time, as the monograph says | AUT2:s037:p0077–0083 |
+| Sanekazura | Is caring for the child her nature? | Caring for people had become distasteful to her, and she makes an exception for this child | AUT2:s013:p0056 |
+| Rōsei | Does he take back harsh words when he is reproached? | Usually, and at home as well as abroad; toward Itechō he is less ready. The limit was missing in both, and is now in both | SUM2:s022:p0347–0358; TWILIGHT:s018:p0841–0846 |
+| Itechō | How does he speak to prisoners, and does he always withhold bad news? | In mostly plain forms; he tells what he withheld when he is afraid for Sakura. Both as in the monograph | SPR2:s036:p0078, p0100; SUM2:s022:p0062–0069 |
+| Misuzu | Was her husband killed? | Not told. The monograph leaves it open | SPR2:s030:p0793–0794; SPR2:s033:p0873–0876 |
+| Mikami | Is he the milder of the two? | Toward Misuzu, not toward the girl, whose arm he twists on an order | SPR2:s030:p0669–0683; SPR2:s031:p0333–0334 |
+
+Two differences are matters of judgment and stay as they are. The monograph of Amane Ichizu thinks her pleasure in the park probably genuine, and the model leaves it open; the text does not decide it (TWILIGHT:s014:p0825–0839; TWILIGHT:s033:p0685–0693). The monograph of Kodachi Taiga lets frank words calm him and the model firmness; the text shows both (TWILIGHT:s014:p0743–0748; TWILIGHT:s022:p0346–0369).
+
+What this comparison cannot show: model and monograph rest on the same text and on readers of the same kind. Agreement between them is no independent confirmation.

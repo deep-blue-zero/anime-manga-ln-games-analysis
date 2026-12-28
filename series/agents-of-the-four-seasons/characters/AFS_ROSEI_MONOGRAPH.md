@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Kantsubaki Rōsei: A Character Monograph"
 artifact_id: AFS_ROSEI_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -84,7 +84,7 @@ Rōsei once says 「俺は誰にでもこうだ」 ("I am like this with everyon
 
 The severity is partly taught. Itechō brought him up to be a man on whom nobody can look down, because contempt for Winter would fall on the other seasons too; he adds that much of it was there from birth (SUM1:s029:p0478–0488). Rōsei has made the reason his own. When Ruri complains about his treatment of a foreign child, he answers that the rest of them will be taken lightly unless he behaves as someone important, and asks her to understand it (AUT1:s025:p0365–0367). It is a real reason and also a convenient one. When a boy who runs errands for Hinagiku's half-brother greets Sakura first, Rōsei rebukes him. Sakura pleads that he is only a messenger; that makes it worse, Rōsei says, because a servant's rudeness falls on the one he serves. The boy flees. Told that he was only happy to see Sakura, Rōsei concedes that he was the inconsiderate one and later apologizes to the boy's employer (SUM1:s029:p0958–0979; SUM1:s039:p0060–0061).
 
-In small matters he apologizes readily. The same man who freezes a room takes back a clumsy sentence about Ruri's possible death (SUM1:s050:p0238–0243), tells a minor official that he had meant the institution and not him (SUM2:s022:p0349–0358), and withdraws a joke at Sakura's expense because Hinagiku objects (TWILIGHT:s033:p0098–0100). He is embarrassed by his own kindness when others see it. He takes up Nadeshiko's child's word for a wolf, notices that everybody is smiling, and announces that he will not use it again (SUM1:s050:p0166–0177). He gives her a translating machine that has caught her fancy with the single word 『やる』 ("Yours"), and he turns his face away from Ruri, who would like one too and is plainly hurt, and then whispers to Itechō to give her one (AUT1:s020:p0089–0101, p0116–0127).
+In small matters he apologizes readily. The same man who freezes a room takes back a clumsy sentence about Ruri's possible death (SUM1:s050:p0238–0243), tells a minor official that he had meant the institution and not him (SUM2:s022:p0349–0358), and withdraws a joke at Sakura's expense because Hinagiku objects (TWILIGHT:s033:p0098–0100). Toward Itechō he is less ready: reproved in front of guests for speaking of providence at such a moment, he upholds the remark with a reason (TWILIGHT:s018:p0841–0846). He is embarrassed by his own kindness when others see it. He takes up Nadeshiko's child's word for a wolf, notices that everybody is smiling, and announces that he will not use it again (SUM1:s050:p0166–0177). He gives her a translating machine that has caught her fancy with the single word 『やる』 ("Yours"), and he turns his face away from Ruri, who would like one too and is plainly hurt, and then whispers to Itechō to give her one (AUT1:s020:p0089–0101, p0116–0127).
 
 ## His way of speaking
 
