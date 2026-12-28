@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_ENTERING_FREEZES
 artifact_type: prospective_freeze_register
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Append-only record of what the principal knew and expected before each volume; no findings"
 source_boundary: "Run IXIS-RUN-20261228-V01-V12; each section is bounded by the volume before it"
@@ -72,3 +72,30 @@ No sheet says who will be eliminated or which team will win, and no forecast is 
 | Y9, IXIS-PR-0042 | If Mimi's team does well, Mimi credits the others or the song and does not name her own part | IXIS-C0001 | MODERATE | She names her own contribution unprompted | Untested if no result is given |
 
 **Assigned to V03's independent readers.** IXIS-C0001, IXIS-C0031, IXIS-C0032, IXIS-C0040 and IXIS-C0042, whose reviewed wording has had no second independent check.
+
+## V04 (frozen 2026-12-28, before any V04 page was opened by the principal)
+
+**Prior exposure of the principal.** V01, V02 and V03 have been read in full. No page, cover, contents page or overview sheet of V04 has been seen, and nothing is known of its image classes beyond the total of 203. V03 has no preview, no afterword and no character sheets, and its closing apparatus (V03 i0197–i0203) discloses nothing about later events. The general exposures listed for V01 are unchanged.
+
+**Disclosures that still limit credit.** The list in the V03 section remains in force. V03 has since dramatised Suzu's stage fright and Aria's ground for passing her, the talent heard in Tsumugi's voice, Mei's mould and Koyuki's search. Still undramatised, or only touched, and therefore without prospective or discovery credit, are Hitoe's excess of earnestness, Ibuki's own awareness of her difficulty with people, Shuri's weaker singing, the effect of Anon's moods, the vagueness of Karin's aim, whether Hibana has ever carried a thing through, Urara's possible slump, Ritsu's many missed debuts for reasons other than ability, Shiori's growth, the coldness that Aria notices in Michiru, and how far Yuri can become serious. A V04 finding on one of these points must rest on a story page alone. No sheet names a winner or a contestant who leaves.
+
+**Entering state (from V03 i0195).** All four teams have sung before the public at Kobe on a Sunday, in the order Karin, Hitoe, Mimi, Ritsu. The vote, the order of the teams, the individual order and the name of the contestant who leaves by the day's result are not told; that somebody leaves was announced (V03 i0053) and earns nothing. The first team is exempt from elimination (V02 i0084). Aria expects Ritsu's team to win and had expected Koyuki to be the first to fall if she found no answer of her own on the stage (IXIS-C0057, IXIS-Q0032). Koyuki has found one, that she simply likes singing and dancing and wants the moment with these three, and has told nobody; a post awaits her in April (IXIS-C0051, IXIS-Q0035). Tsumugi has sung in the centre without a mask and has coughed once beside the microphone, unnoticed as far as shown (IXIS-C0052). Yuri does not know the voice that she heard, nor of the attack, as far as shown (IXIS-C0042, IXIS-Q0034). Suzu has looked at the hall for herself; only Aria knows of the classroom and of Sendai (IXIS-C0050). Mimi has wept without knowing why and has been thanked for leading (IXIS-C0047, IXIS-Q0033). Karin has owned her mistake and hides her mother's verdict from her team; she is not shown to know that her mother watched, or that Mimi heard their quarrel (IXIS-C0055, IXIS-Q0036). Mei has not said that she had blamed Karin, nor Hitoe that she had regretted choosing Anon and had first offered the centre to Ibuki (IXIS-Q0038). No contestant is shown to know of the hidden condition of V02, of the undisclosed criterion of V03, or that four of them were passed by Aria's wilfulness (IXIS-C0034, IXIS-C0057, IXIS-Q0037). Of Ritsu's team almost nothing is known (IXIS-Q0039).
+
+**Forecasts.** Nine were written after V03 i0196 and before the paratext; they stand as IXIS-PR-0070 to IXIS-PR-0078 in the claim ledger. The eight that rest on claims are carried here. Independent review afterwards changed the wording or confidence of IXIS-C0042 and IXIS-C0047 without changing the forecasts. The ninth, IXIS-PR-0070 (Ritsu's team is placed first; MODERATE), repeats the staff's own expectation and rests on no claim. It will be adjudicated in the ledger and is not counted as grounded.
+
+| ID | Forecast | Grounds | Confidence | Falsifier | Base-rate and exposure note |
+|---|---|---|---|---|---|
+| ZZ2, IXIS-PR-0071 | Koyuki is not the first to be eliminated | IXIS-C0051; the threatened condition of V03 i0167 has not come about | MODERATE | She is | Aria promised no safety, and Koyuki ranks last; stories also drop a character who has just found joy |
+| ZZ3, IXIS-PR-0072 | Yuri and Tsumugi meet after the show, and it is not plain joy | IXIS-C0042 | MODERATE to HIGH | No scene of the two in V04, or unmixed joy | Prepared since V02; the meeting itself earns little |
+| ZZ4, IXIS-PR-0073 | Tsumugi tells Yuri in words that she is not, or is no longer, the child who can do nothing alone | IXIS-C0042, IXIS-C0052 | MODERATE | She assents or is silent through V04 | Convention of the younger sibling's independence |
+| ZZ5, IXIS-PR-0074 | Koyuki brings up the company's offer and turns it down or puts it off for singing | IXIS-C0051 | MODERATE | She takes the post, or it is not mentioned | None |
+| ZZ6, IXIS-PR-0075 | Mimi, praised or asked about her share, passes the credit on and leaves her gift as a singer in doubt | IXIS-C0001, IXIS-C0047 | MODERATE to HIGH | She claims her share or her gift unprompted | Continues IXIS-PR-0042, which had no diagnostic opportunity |
+| ZZ7, IXIS-PR-0076 | Karin's mother does not tell her that she watched; if Karin learns it, it is through another | IXIS-C0035 | MODERATE | The mother says so | In part a forecast of absence |
+| ZZ8, IXIS-PR-0077 | The contestants learn neither of the hidden condition and the undisclosed criterion nor of Aria's forecast of the first to fall | IXIS-C0034, IXIS-C0057 | MODERATE to HIGH | A slip or a confession | Forecast of absence: weak credit |
+| ZZ9, IXIS-PR-0078 | The cough of V03 i0182 is brought up by somebody | IXIS-C0052 | LOW to MODERATE | Not mentioned in V04 | A like forecast failed in V03 (IXIS-PR-0068) |
+
+No forecast is made about who leaves.
+
+**Base rate from earlier volumes.** Of thirteen forecasts frozen at the exits of V01 and V02, five were supported, four partly supported, two contradicted, one was left unresolved and one had no diagnostic opportunity. The recurrent failure at V02 was to expect a hidden thing to come out soon; at V03 it was to expect help from the leader or a team-mate where it came from outside the team.
+
+**Assigned to V04's independent readers.** IXIS-C0042, IXIS-C0046, IXIS-C0047 and IXIS-C0054, whose reviewed wording has had no second independent check.
