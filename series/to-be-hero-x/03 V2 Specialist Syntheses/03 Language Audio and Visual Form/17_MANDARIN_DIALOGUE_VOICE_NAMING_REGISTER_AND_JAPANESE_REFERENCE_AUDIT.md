@@ -7,7 +7,7 @@ generation: V2
 phase: 5
 specialist_number: 17
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; selected original-speed Mandarin WEB returns and native text checks under TBHX-AV-E01-001 LL1–11 and TBHX-AV-E08-001 CY1–10 and TBHX-AV-E11-002 QR1–12, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–54. Current Mandarin WEB amendments in formal §21, E17–18 J21, E23 U1–41, E24 Z1–125.
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; selected original-speed Mandarin WEB returns and native text checks under TBHX-AV-E01-001 LL1–12 and TBHX-AV-E08-001 CY1–10 and TBHX-AV-E11-002 QR1–12, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–54. Current Mandarin WEB amendments in formal §21, E17–18 J21, E23 U1–41, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/03 Language Audio and Visual Form
 acoustic_scope: Lexical/discourse voice is canonical; pitch, timbre, breath, tempo, vocal placement, laughter, singing technique, and complete character-acoustic profiles remain outside this document unless directly auditioned in a cited local evidence artifact
 primary_claim_keys:
@@ -163,7 +163,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-18
 last_updated: 2026-12-28
-revision: PORTRAITS-2026-12-28M
+revision: READBACK-2026-12-28N4
 ---
 
 # Mandarin Dialogue, Voice, Naming, Register, and Japanese Reference Audit
@@ -427,6 +427,8 @@ Lin’s early world is built from:
 - cheap labor;
 - client direction;
 - managerial contempt.
+
+Three words for payment make it worth keeping the speakers apart. At E01 W918–934 the Boss asks for `结款` (settlement). Juān jiě questions the `尾款` (outstanding balance). He answers with `补款` (a promised additional payment). A quarrel about the price of changes can survive termination in a way the manager's rhetorical question barely allows. It takes Qishi to make the further charge about cheap labor. The employer soon finds a very different use for a worker’s fear of dismissal ([LL12](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll12--the-bill-and-the-appointment), LL3).
 
 At supper Smile proposes a change of identity with a snap of the fingers. X answers `我的原则是 / 绝不加班` (“my principle is / absolutely no overtime”). The two halves allow him the solemnity of a declaration and the smallness of an employee's demand. He takes the drink. The business he declines is changing who he is to oblige his guest. Compare `准点下班` (“finish work on time”) at the end of the season (E21 W920–926, S12, and E24 W1385.750–1387, Z112–114).
 
