@@ -19,7 +19,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: FORM-2026-12-28J
 ---
 
 # Visual, Audio, Motif, and Form Ledger
@@ -42,7 +42,7 @@ Evidence is divided into five levels:
 4. **Interpretive** - a literary or formal conclusion supported by recurrent evidence across more than one arc.
 5. **Protected/open** - a plausible pattern that the supplied Season-1 corpus does not yet settle.
 
-The ledger does not claim a fresh end-to-end acoustic audition of all twenty-four episodes. Complete synchronized Mandarin audio exists in the episode bundles, and some local observations were directly verified during episode work. T03B stabilizes only what the current evidence supports: audiovisual placement, diegetic or mediated function, recurrence, formal contrast, and already verified motion-dependent claims. Detailed timbre, instrumentation, mix, pitch, breath, vocal placement, sung technique, and leitmotif analysis remain later specialist work.
+The ledger does not claim a fresh end-to-end acoustic audition of all twenty-four episodes. Complete synchronized Mandarin audio exists in the episode bundles, and some local observations were directly verified during episode work. T03B stabilizes only what the current evidence supports: audiovisual placement, diegetic or mediated function, recurrence, formal contrast, and already verified motion-dependent claims. For the heard contrasts in timbre, breath, pitch, tempo, music and placement use [Document 19](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md) within its §16 intervals. Exhaustive instrumentation, vocal technique and attribution of recurring themes remain open.
 
 ## P2-VF-00 - governing full-series thesis
 
@@ -98,7 +98,7 @@ This progression does not mean the season steadily abandons one style for anothe
 | `P2-VF-17` | **X's representational sovereignty is bounded by role sovereignty in character terms.** | civilian/public separation, refusal of overtime, bar exit, final clock-out line | The private-role boundary is an ethical practice, not a proven numeric power limiter. |
 | `P2-VF-18` | **Zero and X are formally opposed as totalized world-image versus revisable plurality.** | Zero's monumental/cruciform god form; X's multiple states and ordinary exits | The Commission cannot rely on personality alone as constitutional control. |
 | `P2-VF-19` | **The tournament converts heterogeneous lives and visual worlds into one commensurable ranked field.** | E24 common volumetric arena after causal montage | Do not infer that X causes every entrant's rendering or that commensuration is wholly illegitimate. |
-| `P2-VF-20` | **Sound and music can carry relation, role, synchronization, and public affect even where fine acoustic analysis remains deferred.** | Qīng/Luo songs, Shindig performance, broadcast sound, Ghostblade listening, credits-song structures | Full leitmotif, vocal, instrumentation, and mix claims remain for the later specialist pass. |
+| `P2-VF-20` | **Sound and music can carry relation, role, synchronization, and public affect even where fine acoustic analysis remains deferred.** | Qīng/Luo songs, Shindig performance, broadcast sound, Ghostblade listening, credits-song structures | See 19 §§3, 6–12 and 14–16. Keep recurring passages distinct from claims about a complete system of themes, isolated tracks or technique. |
 | `P2-VF-21` | **Queen’s difficulty in making sense of her defeat changes how she occupies space.** | E11 regalia, unexplained defeat, sofa and remote. E12 face hidden at floor level, answering a visitor, reaching for Qīng. | Distinguish the two episodes, the two visits to the door and two credits given to song. Withdraw the drinking inference. See §2A. |
 
 
@@ -287,7 +287,7 @@ This is not a simple claim that domesticity is good. The orphanage, Yan Mo's sho
 
 Fear is repeatedly associated with deformation, dark residue, purple/black or black/red fields, face loss, roughened line, particulate contamination, and instability of public signs.
 
-The strongest motion-confirmed cases are Smile and Original Nice. Smile's grin remains legible as his face becomes less humanly readable. Original Nice's contamination follows material contact (see S29 before dating any transfer) and intensifies an already unstable identity axis.
+Smile's grin remains legible as his face becomes less humanly readable. With Original Nice the picture establishes exposure. Compare the return on white cloth before Smile changes (E22 S29), the streaks at his death (S37), the deposit on Nice's face in the later account (E24 Z79) and the marks on his arms in the alley (E23 U33). The suspicion that he has been infected gives Nice another reason to fear what he is becoming. The material, its effects and its share in his collapse remain uncertain (U37–39).
 
 The visual rule is bounded:
 
@@ -819,7 +819,7 @@ The current audio model therefore separates:
 | `TEXT-WITNESS` | subtitle, visible lyric, dialogue naming, or Japanese alignment supports a bounded claim about musical/verbal form |
 | `DEFERRED-ACOUSTIC` | timbre, pitch, instrumentation, mix, breath, vocal placement, recurring leitmotif, or precise silence/noise design still requires specialist audition |
 
-This distinction is mandatory. The later music/sound specialist synthesis should not inherit Phase-1 suggestions as if they were laboratory findings.
+Document 19 takes up this distinction. Require the listening record for any change from `DEFERRED-ACOUSTIC` to an account of how something sounds. Earlier suggestions can identify a question to test.
 
 ## 14.2 Secure audiovisual sound functions
 
