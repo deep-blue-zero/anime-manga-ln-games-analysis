@@ -212,3 +212,29 @@ Arguments are in the [volume reading](../readings/HQ_COL_V35_READING.md); sectio
 | HQ-VX-0182 | i0100, i0102, i0104, i0107 (V25 i0126–i0127), i0114 (V34 i0176), i0125 (the words of V34 i0191), i0145, i0148, i0168, i0181 (V25 i0076, i0087–i0093) | Earlier panels return beside a thought or an explanation (extends HQ-VX-0177) | The small panels of i0104 and i0114 are not traced one by one | 4.5; 4.6; 4.8; 4.9 |
 
 No modality debt.
+
+## Checkpoint 07
+
+Arguments are in [checkpoint 07](../checkpoints/HQ_CP07.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0191 | V33 i0045; V34 i0166; V35 i0152, i0180 | The same words, 助走距離 and 確保 (“run-up distance”, “secured”), stand as one cry beside four starters with three marks of exclamation, then in pieces over four heads, then beside Hinata alone, at the last place without a mark | A gain of all becomes a gap between them and then the need of one; at the last place, where the run-up is really given, the shout is gone | The words are a phrase of the sport and occur before (V06 i0049; V32 i0096); that the reader remembers the earlier form cannot be shown | 2.3; 5 |
+
+Lettering, colour and recurrence rows: scoped no change at the checkpoint.
+
+### Moved out of the root view
+
+The following lines stood in the root register, version 1.7. They are kept word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V35; reconciled in checkpoints [01](../checkpoints/HQ_CP01.md), [02](../checkpoints/HQ_CP02.md), [03](../checkpoints/HQ_CP03.md), [04](../checkpoints/HQ_CP04.md), [05](../checkpoints/HQ_CP05.md) and [06](../checkpoints/HQ_CP06.md). Page lists for every feature: [V01–V05](HQ_VISUAL_COLOUR_V01_V05.md), [V06–V10](HQ_VISUAL_COLOUR_V06_V10.md), [V11–V15](HQ_VISUAL_COLOUR_V11_V15.md), [V16–V20](HQ_VISUAL_COLOUR_V16_V20.md), [V21–V25](HQ_VISUAL_COLOUR_V21_V25.md), [V26–V30](HQ_VISUAL_COLOUR_V26_V30.md) and [V31–V35](HQ_VISUAL_COLOUR_V31_V35.md) partitions; the table of version 1.6 with its full lists of cases is kept word for word in the [V26–V30 partition](HQ_VISUAL_COLOUR_V26_V30.md#checkpoint-06). The table below names the feature, what the cases have shown, and what must not be concluded.
+- Lettering without balloon or tail: Lettering without balloon or tail (HQ-VR-0001 to 0014, 0017, 0022, 0023, 0026, 0030, 0034, 0040, 0041, 0045 to 0047, 0049, 0055, 0056, 0058, 0059, 0064, 0065, 0069, 0070, 0072, 0075, 0078, 0081, 0085, 0086, 0089, 0090, 0092, 0095, 0096, 0098, 0102, 0103, 0109, 0113, 0114, 0118, 0120, 0121, 0123, 0124, 0126, 0130, 0131, 0133, 0134; HQ-VF-0104, 0182) ¦ In every volume, by function instruction, shared thought, summary, or comment on an image; balloons with two trails, V23 i0011, V25 i0114, V27 i0131; an order beside the setter, V29 i0102; one sentence divided over four players, V34 i0155, i0166 ¦ Never assign a voice without argument (HQ-D-0001); small tails need enlarging (HQ-VR-0019, 0025, 0027)
+- Decisive matter in small panels: Decisive matter in small panels (HQ-VX-0111, 0138, 0165) ¦ At checkpoints 04 to 06 small panels corrected or carried claims ¦ Reduced sheets miss them
+- HQ-VH-038: HQ-VH-038 ¦ 2026-12-28 ¦ Checkpoint 06 (`HQ-CP-06`) ¦ Two recurrence rows; the table of the current view shortened, one feature added, the table of version 1.6 kept in the V26–V30 partition; disposition in the transaction partition
+- HQ-VH-039: HQ-VH-039 ¦ 2026-12-28 ¦ Volume 31 integrated under `HQ-TX-0031` ¦ Four form, four lettering, two colour and four recurrence rows in the new V31–V35 partition; cases added to the table of the current view; disposition in the transaction partition
+- HQ-VH-040: HQ-VH-040 ¦ 2026-12-28 ¦ Volume 32 integrated under `HQ-TX-0032` ¦ Five form, three lettering, one colour and three recurrence rows in the V31–V35 partition; cases added to the table of the current view; disposition in the transaction partition
+- HQ-VH-041: HQ-VH-041 ¦ 2026-12-28 ¦ Volume 33 integrated under `HQ-TX-0033` ¦ Eight form, three lettering, two colour and three recurrence rows in the V31–V35 partition; cases added to the table of the current view; disposition in the transaction partition
+- HQ-VH-042: HQ-VH-042 ¦ 2026-12-28 ¦ Volume 34 integrated under `HQ-TX-0034` ¦ Six form, three lettering, one colour and four recurrence rows in the V31–V35 partition; cases added to the table of the current view; disposition in the transaction partition
+- HQ-VH-043: HQ-VH-043 ¦ 2026-12-28 ¦ Volume 35 integrated under `HQ-TX-0035` ¦ Five form, three lettering, two colour and three recurrence rows in the V31–V35 partition; cases added to the table of the current view; disposition in the transaction partition
+
+The sign ¦ stands for the border of a table cell.

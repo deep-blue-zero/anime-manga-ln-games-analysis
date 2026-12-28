@@ -164,3 +164,20 @@ Text of the current view at the end of V34, replaced there under `HQ-TX-0035`, w
 - Profiles: Profiles between chapters stand in every volume except V21, V25, V26, V32 and V34
 
 The sign ¦ stands for the border of a table cell.
+
+## Checkpoint 07
+
+Checkpoint 07 reopened 188 of the block's 985 images as pairs of facing pages: V31 26, V32 30, V33 32, V34 46 and V35 54. Of earlier volumes six images were opened: V04 i0166–i0167, V22 i0040–i0041, V30 i0154–i0155. The list is in [section 1](../checkpoints/HQ_CP07.md#1-receipt). Page mapping, component classes and legibility: scoped no change. Status: ACCEPTED.
+
+### Moved out of the root view
+
+The following lines stood in the root register, version 1.7. They are kept word for word.
+
+- HQ-SH-038: HQ-SH-038 ¦ 2026-12-28 ¦ Checkpoint 06 (`HQ-CP-06`) ¦ No change of mapping, component or legibility; the entries of V27 to V30 in the witness list brought into line with their transactions; history rows merged
+- HQ-SH-039: HQ-SH-039 ¦ 2026-12-28 ¦ Volume 31 integrated under `HQ-TX-0031` ¦ Page rows HQ-PG-0426 to HQ-PG-0438 in the new V31–V35 partition; no duplicate, no exclusion, no legibility debt
+- HQ-SH-040: HQ-SH-040 ¦ 2026-12-28 ¦ Volume 32 integrated under `HQ-TX-0032` ¦ Page rows HQ-PG-0439 to HQ-PG-0451 in the V31–V35 partition; no duplicate, no exclusion, no legibility debt
+- HQ-SH-041: HQ-SH-041 ¦ 2026-12-28 ¦ Volume 33 integrated under `HQ-TX-0033` ¦ Page rows HQ-PG-0452 to HQ-PG-0464 in the V31–V35 partition; no duplicate, no exclusion, no legibility debt
+- HQ-SH-042: HQ-SH-042 ¦ 2026-12-28 ¦ Volume 34 integrated under `HQ-TX-0034` ¦ Page rows HQ-PG-0465 to HQ-PG-0477 in the V31–V35 partition; no duplicate, no exclusion, no legibility debt
+- HQ-SH-043: HQ-SH-043 ¦ 2026-12-28 ¦ Volume 35 integrated under `HQ-TX-0035` ¦ Page rows HQ-PG-0478 to HQ-PG-0490 in the V31–V35 partition; no duplicate, no exclusion, no legibility debt
+
+The sign ¦ stands for the border of a table cell.
