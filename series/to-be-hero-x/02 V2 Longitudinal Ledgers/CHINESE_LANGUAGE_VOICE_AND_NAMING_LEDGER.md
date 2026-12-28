@@ -11,7 +11,8 @@ status: canonical
 source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; targeted WEB listening and native caption checks in §14, including E01 and E10 under TBHX-AV-E01-001 and TBHX-AV-E08-001
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
-targeted_revision: FORM-2026-12-28J links the comparisons in 19 to Mandarin WEB listening and native text checks in AV-2026-12-21A through AV-2026-12-28I
+revision: PORTRAITS-2026-12-28L
+targeted_revision: PORTRAITS-2026-12-28L adds CY10 and J20. FORM-2026-12-28J links the comparisons in 19 to Mandarin WEB listening and native text checks in AV-2026-12-21A through AV-2026-12-28I
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
 naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
 supersedes: []
@@ -282,7 +283,7 @@ X is the person accused of wanting to stand above everything (W482.625–485.375
 
 ## 11. Naming and localization policy after the first full audit
 
-Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.8.
+Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.9.
 
 Use one form per semantic responsibility rather than one form per character regardless of context:
 
@@ -384,6 +385,8 @@ Source hashes, actual witness identities, rejected report claims, and cue-number
 ### E08–10 · AV-2026-12-21B
 
 Apply these corrections to the preserved entries below and to the October limits for the cited passages. W is Mandarin WEB seconds. See [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) and Document 17 §§27–28, 36, 39–40.
+
+**PORTRAITS-2026-12-28L · [CY10](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs) and [J20](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#j20--what-the-man-in-pink-calls-it).** The director is the one to say `看来事情比我想的还要复杂` (“looks even more complicated than I thought”, E08 W434). Compare the direction of the second person when Micky asks Liu about the survivor (E09 W939.5). At E08 W987–995 keep `灾星`, Luo’s term for himself, apart from `扫把星` in Zhao’s warning. The same Japanese `疫病神` can translate both. CL-094 still concerns Bowa and Qīng. Read the restored spelling of Luo and the address forms for Zhao in NM-023–024. At E18 W725–732, Zac answers Yan Mo’s `自由奔放` with `是开放`. The dispute concerns how to describe a policy. The speaker is one of the people responsible for it.
 
 - **E08, NM-E08-05/06.** `爸` overlaps `我们` at W934.667. The correction of the timetable belongs to the graduate. `小青` already occurs at W1121.417. Recover `能穿想穿的衣服` at W1116.542 within Qīng's account of what she wants to be able to do. Keep `能犯错` (W1136.500–1138.250) where Japanese 259 generalizes. For the later spelling of Luo, Micky's name and Ken's agency see NM-024–026. Qīng tells Luo the director has compared her to a hero. It is Qīng who asks `为什么一定要是我` at W1108.375. Luo hopes to be a hero (W1095.750).
 - **E09 CL-062, 065–066.** Correct the pronoun for Ken. Her card at W1057.625 prints `肯`. E09 W1078.958–1082.5 gives `但我有个条件 / 能不能帮我找个人` in Mandarin, sound and picture. The Japanese question confirms it. Ken agrees. The person sought is unnamed, probably Luo. `联合36年` dates the succeeding tower and radio (W1088). `不久之后` puts the first concert ahead. Restore the last `运` in the earlier hearing rumor (W921.625). Treat `虽然他已经不在了` (W1257.500) as compatible with mourning. At the gate it is Qīng who reports `洛不在了` as something she has been told and says `我不相信他已经死了` (E10 W325.667–333).

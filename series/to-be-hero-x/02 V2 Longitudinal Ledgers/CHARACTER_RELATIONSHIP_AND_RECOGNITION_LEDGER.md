@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-28
-revision: PORTRAITS-2026-12-28K
+revision: PORTRAITS-2026-12-28L
 ---
 
 # Character, Relationship, and Recognition Ledger
@@ -1088,6 +1088,8 @@ Use [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 - **E09 CR-036–041.** Luo's grip and injunction to run give Qīng a chance to get away. The director's hand on Luo's head before the vehicle hides them and his bent arm afterwards are compatible with protection and restraint (W505–547). No specific shielding load. At the fountain Qīng plays a song Luo claims. At the concert she credits an unnamed friend. The radio has already announced that concert as forthcoming. Withdraw any claim that Luo heard her address. Ken agrees to help find someone (W1080–1083). She and Qīng name no one.
 - **CRR-E10-01/02/04.** The director tries to finish Qīng's sentence for her. She disputes Luo's death. Luo is inside. The following accusation most likely returns to the earlier approach by the radio (W325–387). Do not let the director decide how much each knew. In the hall Qīng says she sought clues. A family practice of singing and the farewell make the couple's connection to Luo clear. The old room returns. The recognition question is old too. We hear a fresh exchange after the stand falls, when Luo teases and she replies `讨厌` (W1334–1396). Their trust in one another here leaves permanent recovery open.
 - **CRR-E10-03/05/06 and E12 CRR-053.** Queen’s reply reads `带我走出了阴霾` (E10 W676.750 and E12 W471.667). She identifies a route to surviving sound. In E12 she asks Liu Zhen about the copy he obtained (W430–434). He is her likely source for its location. No answer is heard before the cut. She names the custodian at W563–568. Ken warns Qīng against the trip. Micky permits it. Qīng has already volunteered.
+
+- **PORTRAITS-2026-12-28L · CRR-037–041.** Liu and the director measure ten years since they met. It is the director who reads the distraction, Liu who wonders about misfortune before he names the child. Zhao can stop an assault on Qīng and invite her to use the same gift for an adult in the space of one conversation. A new home and a revived marriage are her account of the benefit. Leave the extent of brokerage open. Her defense of the visitor as a relative and her later reply about free blessings require separate judgments. Nor can the skeptic at the truck put a direct confession in Zhao’s mouth. Compare the director’s even-handed instruction about Luo with the personal grievance he brings to his assault on Qīng. In the office the report of the rescue goes from Micky to Liu for confirmation ([CY10](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs), E08 W210–281, W416–806, W982–1033, E09 W217–271, W929–957, E10 W950–1002).
 
 ### AV-2026-12-21C · Who can answer?
 
