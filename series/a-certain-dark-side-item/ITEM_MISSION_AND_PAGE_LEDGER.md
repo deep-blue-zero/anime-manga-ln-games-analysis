@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.19"
+version: "2.20"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "9e1662dee0f88cb5ea7cef51edc930ce88d6aa5e"
+basis_commit: "518b5bdf024595cec21a83735ea4f4f4341b2604"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -623,13 +623,13 @@ Sixty-three qualified subjects after the terminal review. Fifty-nine first portr
 | [Kōzaku Mitori](characters/ITEM_KOZAKU_MONOGRAPH.md) | [Q01](#q01--person-decisions-at-v01) | What accounts for Kōzaku's anger when the object of her loss remains concealed? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_KOZAKU_MONOGRAPH.md#evidence-and-review) |
 | [Ainame Caroline](characters/ITEM_CAROLINE_MONOGRAPH.md) | [Q02](#q02--person-decisions-at-v02) | Can the offer of a chance for someone else survive a real loss to herself? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_CAROLINE_MONOGRAPH.md#evidence-and-review) |
 | [Tachiuo Mary](characters/ITEM_MARY_MONOGRAPH.md) | [Q02](#q02--person-decisions-at-v02) | What does her account of equality explain under contested physical control? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_MARY_MONOGRAPH.md#evidence-and-review) |
-| Mitsuari Ayu | [Q02](#q02--person-decisions-at-v02) | Whose reputation is at stake when she has to account for evacuation? | QUALIFIED_PENDING |
+| [Mitsuari Ayu](characters/ITEM_MITSUARI_MONOGRAPH.md) | [Q02](#q02--person-decisions-at-v02) | Whose reputation is at stake when she has to account for evacuation? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_MITSUARI_MONOGRAPH.md#evidence-and-review) |
 | Fremea Seiverun | [Q02](#q02--person-decisions-at-v02) | Which of her decisions remain her own when the danger is kept from her? | QUALIFIED_PENDING |
 | Mujinayama | [Q02](#q02--person-decisions-at-v02) | Which obligations to the household conflict, and who may have spoken in his place? | QUALIFIED_PENDING |
 | Hanatsuyu Kuchikusa | [Q02](#q02--person-decisions-at-v02) | Which questions does the apparent openness of a performance allow the contractor to avoid? | QUALIFIED_PENDING |
 | Kawazakana | [Q02](#q02--person-decisions-at-v02) | How far does his confidence in hiring others extend when he attends in person? | QUALIFIED_PENDING |
-| The underground physician treating the driver | [Q02](#q02--person-decisions-at-v02) | When do professional necessity and self-interest pull apart? | QUALIFIED_PENDING |
-| Minokasago Ryōsuke | [Q02](#q02--person-decisions-at-v02) | What dispositions can be recovered through other people's memories alone? | QUALIFIED_PENDING |
+| [The underground physician treating the driver](characters/ITEM_PHYSICIAN_MONOGRAPH.md) | [Q02](#q02--person-decisions-at-v02) | When do professional necessity and self-interest pull apart? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_PHYSICIAN_MONOGRAPH.md#evidence-and-review) |
+| [Minokasago Ryōsuke](characters/ITEM_MINOKASAGO_MONOGRAPH.md) | [Q02](#q02--person-decisions-at-v02) | What dispositions can be recovered through other people's memories alone? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_MINOKASAGO_MONOGRAPH.md#evidence-and-review) |
 | Yamagami Erina | [Q03](#q03--person-decisions-at-v03) | Why does Sarusa take comfort despite Erina's objections? | QUALIFIED_PENDING |
 | Aihana Etsu, the sixth Level 5 | [Q03](#q03--person-decisions-at-v03) | What changes after the attempt to save an embassy employee, and which doubts predate it? | QUALIFIED_PENDING |
 | Megu | [Q03](#q03--person-decisions-at-v03) | How does the address to a potential customer work against an opponent? | QUALIFIED_PENDING |
@@ -639,10 +639,10 @@ Sixty-three qualified subjects after the terminal review. Fifty-nine first portr
 | Shiratori Okibi | [Q03](#q03--person-decisions-at-v03) | What does the appeal at the end establish about earlier complicity? | QUALIFIED_PENDING |
 | Rōzeki | [Q03](#q03--person-decisions-at-v03) | How far do the animal's actions support the human account of their purpose? | QUALIFIED_PENDING |
 | The video searcher and choreographer | [Q03](#q03--person-decisions-at-v03) | How does the study of movement inform a performance and the search for a recorded individual? | QUALIFIED_PENDING |
-| Inoue Fox | [Q03](#q03--person-decisions-at-v03) | What debt does Fox say she would have repaid? | QUALIFIED_PENDING |
-| Yamada Coyote | [Q03](#q03--person-decisions-at-v03) | Why mock Kinuhata for staying, then look from fallen companions to the exit? | QUALIFIED_PENDING |
-| Satō Rikaon | [Q03](#q03--person-decisions-at-v03) | What price of mutual aid is she actually seen to pay? | QUALIFIED_PENDING |
-| Tanaka Jackal | [Q03](#q03--person-decisions-at-v03) | Where is the preference for individual credit compatible with protecting a colleague? | QUALIFIED_PENDING |
+| [Inoue Fox](characters/ITEM_FOX_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | What debt does Fox say she would have repaid? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_FOX_MONOGRAPH.md#evidence-and-review) |
+| [Yamada Coyote](characters/ITEM_COYOTE_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | Why mock Kinuhata for staying, then look from fallen companions to the exit? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_COYOTE_MONOGRAPH.md#evidence-and-review) |
+| [Satō Rikaon](characters/ITEM_RIKAON_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | What price of mutual aid is she actually seen to pay? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_RIKAON_MONOGRAPH.md#evidence-and-review) |
+| [Tanaka Jackal](characters/ITEM_JACKAL_MONOGRAPH.md) | [Q03](#q03--person-decisions-at-v03) | Where is the preference for individual credit compatible with protecting a colleague? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_JACKAL_MONOGRAPH.md#evidence-and-review) |
 | Kihara Nōkan | [Q03](#q03--person-decisions-at-v03) | What does shared pleasure explain about assistance offered across an uncertain alliance? | QUALIFIED_PENDING |
 | Head of the Mugino house, Shizuri's grandfather | [Q04](#q04--person-decisions-at-v04) | What can the grandfather's account of his authority explain about the people who refuse him? | QUALIFIED_PENDING |
 | Mugino Sakuya | [Q04](#q04--person-decisions-at-v04) | How does Mujinayama's old promise bear on Sakuya's reaction to his smile at Shizuri? | QUALIFIED_PENDING |
@@ -791,3 +791,26 @@ For fidelity, the principal compares the answers and the full essay with primary
   The researcher’s affectionate praise and the subject’s declaration of equality survive in the record alongside a taunt that becomes a condition Mary imposes on herself. Mary can overrule Caroline at dinner. Mary’s last answer at the laboratory gives Caroline no authority to dispose of her (V02/05.68–89, V02/06.908–910, V02/07.65–83, V02/08.559–572, V02/08.627–634, V02/08.708–744).
 
 **Reconstruction.** Carry the first three and the last two forward for decisions on the reach of their conduct across settings. Each affords some test of a request from a companion and a challenge from outside, with different stakes. Defer Hanayama and Kōzaku. The former has yet to be seen doing business with a customer or choosing between a friend and a profit. The latter has little speech outside the ambush and no comparable decision concerning someone dear to her. Revisit if an overlooked encounter, firmer attribution or changed witness permits those tests.
+
+### How much time a rescue takes
+
+**2026-12-28.** Seven first monographs through V07. Separate authors and independent Japanese critics for the three people in the first group and the four in the second. Each role began with primary observations before comparison. For the officers the principal took responsibility for comparing the earlier drafts and critical readings. The new author worked independently of those drafts. The critics returned to the revised essays. The principal checked the disputed passages, adjudicated and made the final corrections. Seven separate readings of single essays, with a further reading after clarification of Mugino’s estimate in the portrait of Jackal. Accept all seven provisionally on the terms given in each essay.
+
+- **Mitsuari Ayu · Minokasago Ryōsuke · The underground physician treating the driver**
+
+  By her own account the girl with the remote can put thousands of people on the way to safety with an order to a few. She cannot assure Kinuhata that everyone has escaped harm. The burglar asks for a delay to save the enemy. The physician offers a delay to a patient who wants to leave precisely because of the danger the physician invites her to avoid. In the burglary, the very act of asking comes to count as a favor in the memory of the people he left behind (V02/06.1119–1128, V02/07.89–94, V06/09.32–43). Read the [qualification on the workers](#the-two-workers-in-the-car) with the evidence of what Caroline means by a debt.
+
+- **Inoue Fox · Yamada Coyote · Tanaka Jackal · Satō Rikaon**
+
+  Fox says there would have been a debt to repay had ITEM been in time. The delay in the second shot gives each officer an occasion to judge the price of Kinuhata’s loyalty. Keep three likely voices distinct after Fox demands a choice. Pity for a criminal who could have escaped, the limited worth of a last good deed and the outright denial of credit are different verdicts. Coyote’s own chance to escape is interrupted. Rikaon goes down trying to catch Fox. The reader learns only then that Jackal was out of the fight before Fox fell. Keep [the earlier qualification on the reprieve](#fox-and-the-second-shot) and the disputed name in the rafters (V03/06.1281–1285, V03/08.445–460, V03/08.537–553, V03/08.598–608, V03/08.637–642, V03/08.763, V03/08.791–802).
+
+**Reconstruction.** Retain the physician for further consideration across two consultations. Defer generalization for the others. The burglar has no sustained direct dialogue. The mental controller has one evening, much of it in disguise. The four officers have one deployment each, rich in changes of register and too poor in independent occasions to test what any one of them would do when a new duty conflicts with the old. Revisit on a further attributable exchange outside these circumstances, a revised account of the disguise or better evidence of a refusal or a favor repaid.
+
+### The casino and the roof
+
+**2026-12-28 · W01 through V07.** Two corrections to the [study of assignments](synthesis/ITEM_TASKING.md) at the same source boundary. The 1.0 text belongs to `b88ad2b94b24174685ff5afd59c27a15efd414d6`. Keep the earlier date of its argument and review.
+
+- **V02 · qualify a death.** The time Kawazakana gives Frenda is time Kinuhata can use. The wound to his abdomen, Frenda’s automatic fire, the massacre and the explosion make the adviser’s death overwhelmingly likely. Kubota’s is directly described. When Frenda asks about the captive, Yamagami Erina, Kinuhata thinks she should already be out. No independent confirmation reaches Frenda in the exchange. Erina’s survival is secure in retrospect. The request for covering fire specifies a minimum of two people to spare and permits other casualties. Kinuhata then proposes taking the fight to the people in the hall. Mugino’s earlier warning about the chefs helps explain why Kubota’s plea might have done little good even if heard (V02/06.541–545, V02/06.585–590, V02/06.608–616, V02/06.686–687, V02/06.737–781, V02/06.784–800, V02/06.830–840, V03/04.211–216).
+- **V06 · withdraw an identification.** The masculine references to the organizer of Private Gambling in *The business of a traitor* went beyond both the Japanese and Q06. Mugino calls the organizer by the business. The language of the interrupted plea, Kinuhata’s memory of the death and the distinction between this particular organizer and the next in line settle neither sex nor personal name. Follow [the portrait](characters/ITEM_GAMBLER_MONOGRAPH.md) on both. Mugino proposes to pursue payment from a successor. No transaction is shown (V06/04.181–203, V06/04.211–232, V06/08.90–95).
+
+**§15.6 and dependencies.** The portrait work and the inquiry into the uses of money prompted a return to the Japanese. The independent critic of the study supported both changes, called for greater precision about the corridor, Erina and the two successive decisions that expose others to fire and checked the revision a second time. Adopt those distinctions here and in the comparison with the employees of Nabeyaki. Keep the distinction between Shizuri’s proposal to obtain a fee and the family head’s refusal of an advantage. The principal accepts version 1.1 provisionally on these terms. Use these readings for work on who counts as a bystander and who can commission a killing (KNOWLEDGE_BOUNDARY_REQUIRED, INCORRECT_IDENTITY_OR_ATTRIBUTION, SOURCE_REQUIRED_ANONYMITY, JUSTIFIED_ROLE_REFERENCE, V05/02.97–107, V06/04.224–231, V07/07.81–101).
