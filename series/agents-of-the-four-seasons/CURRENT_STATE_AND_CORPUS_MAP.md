@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Current state and corpus map"
 artifact_id: AFS_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: agents-of-the-four-seasons
-version: "2.0"
+version: "2.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -61,7 +61,7 @@ execution_profile:
 
 Canonical root and continuing branch: `series/agents-of-the-four-seasons`. **春夏秋冬代行者** is the Japanese light-novel cycle by 暁佳奈. Available metadata covers the two parts of Spring, Summer and Autumn and the separately titled Archer of Dawn and Archer of Twilight. The Japanese novel editions govern this project independently of translations and adaptations.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized continuous run has reached its terminal boundary, **AFS-JP-TWILIGHT-W01**: all eight books are read and accepted, the sequential run is **completed**, and no further reading is authorized. The closeout that the same authorization covers has begun. The [readiness audit](audits/AFS_CLOSEOUT_READINESS_AUDIT.md) and the [qualification register](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md) are finished; the documents linked under [Closeout](#closeout) exist, and what is not linked there does not exist yet. The front matter holds the exact start, terminal boundary and high-water mark.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized continuous run has reached its terminal boundary, **AFS-JP-TWILIGHT-W01**: all eight books are read and accepted, the sequential run is **completed**, and no further reading is authorized. The closeout that the same authorization covers has begun. The [readiness audit](audits/AFS_CLOSEOUT_READINESS_AUDIT.md), the [qualification register](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md) and the three specialist studies are finished; the documents linked under [Closeout](#closeout) exist, and what is not linked there does not exist yet. The front matter holds the exact start, terminal boundary and high-water mark.
 
 The question that motivates this architecture is how a role that carries a season is exercised by a particular person and sustained by other people and institutions. The eight slots are named by book and part. Publisher release, story time, a focalizer's information, and approved admission each require their own mapping; neither directory order nor a familiar seasonal cycle determines them.
 
@@ -80,7 +80,9 @@ The question that motivates this architecture is how a role that carries a seaso
 | --- | --- |
 | [Readiness audit](audits/AFS_CLOSEOUT_READINESS_AUDIT.md) | Completion of the run, third review of the architecture, audit of claims and evidence, errata to earlier documents |
 | [Character qualification register](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md) | Which persons receive a portrait and a model, and why others do not |
-| Studies of offices, of bonds, and of chronology and narration | To follow |
+| [Study of offices, cosmology and institutions](studies/AFS_OFFICES_COSMOLOGY_AND_INSTITUTIONS_STUDY.md) | What the offices do, by what rules and causes, and who in fact decides |
+| [Study of protective and directed bonds](studies/AFS_PROTECTIVE_AND_DIRECTED_BONDS_STUDY.md) | Who protects whom, by what right, at what cost, and what the protected may refuse |
+| [Study of chronology, disclosure and focalization](studies/AFS_CHRONOLOGY_DISCLOSURE_AND_FOCALIZATION_STUDY.md) | Story time, order of telling, who knows what and when, and the crosswalk from release to admission |
 | Monographs, reconstruction models and their validation | To follow |
 | Integrated synthesis, closing report and handoff | To follow |
 
@@ -88,14 +90,14 @@ The question that motivates this architecture is how a role that carries a seaso
 
 | Unit | Reading | Checkpoints |
 | --- | --- | --- |
-| AFS-JP-SPR1-W01, 春の舞 上 | [Dance of Spring, Part 1](readings/AFS_SPR1_DEEP_READING.md) | [Entering state](checkpoints/AFS_SPR1_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_SPR1_CHECKPOINT.md), with an [erratum on AFS-SPR1-T06](audits/AFS_CLOSEOUT_READINESS_AUDIT.md#errata-to-the-accepted-readings-and-checkpoints) |
+| AFS-JP-SPR1-W01, 春の舞 上 | [Dance of Spring, Part 1](readings/AFS_SPR1_DEEP_READING.md), with an [erratum](audits/AFS_CLOSEOUT_READINESS_AUDIT.md#errata-to-the-accepted-readings-and-checkpoints) | [Entering state](checkpoints/AFS_SPR1_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_SPR1_CHECKPOINT.md), with an [erratum on AFS-SPR1-T06](audits/AFS_CLOSEOUT_READINESS_AUDIT.md#errata-to-the-accepted-readings-and-checkpoints) |
 | AFS-JP-SPR2-W01, 春の舞 下 | [Dance of Spring, Part 2](readings/AFS_SPR2_DEEP_READING.md), with an [erratum](audits/AFS_CLOSEOUT_READINESS_AUDIT.md#errata-to-the-accepted-readings-and-checkpoints) | [Entering state](checkpoints/AFS_SPR2_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_SPR2_CHECKPOINT.md), with an [erratum on AFS-SPR2-T15](checkpoints/AFS_SUM1_CHECKPOINT.md#exit-state-for-the-next-unit) |
 | AFS-JP-SUM1-W01, 夏の舞 上 | [Dance of Summer, Part 1](readings/AFS_SUM1_DEEP_READING.md), with an [erratum](audits/AFS_CLOSEOUT_READINESS_AUDIT.md#errata-to-the-accepted-readings-and-checkpoints) | [Entering state](checkpoints/AFS_SUM1_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_SUM1_CHECKPOINT.md), with [errata on seven forecasts](checkpoints/AFS_SUM2_CHECKPOINT.md#effect-on-the-earlier-books-record); [one score corrected later](checkpoints/AFS_AUT1_CHECKPOINT.md#effect-on-the-earlier-books-record) |
 | AFS-JP-SUM2-W01, 夏の舞 下 | [Dance of Summer, Part 2](readings/AFS_SUM2_DEEP_READING.md) | [Entering state](checkpoints/AFS_SUM2_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_SUM2_CHECKPOINT.md), with [two clarifications](checkpoints/AFS_DAWN_CHECKPOINT.md#effect-on-the-earlier-books-record) |
 | AFS-JP-DAWN-W01, 暁の射手 | [Archer of Dawn](readings/AFS_DAWN_DEEP_READING.md), with an [erratum](audits/AFS_CLOSEOUT_READINESS_AUDIT.md#errata-to-the-accepted-readings-and-checkpoints) | [Entering state](checkpoints/AFS_DAWN_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_DAWN_CHECKPOINT.md), with [one corrected score](checkpoints/AFS_AUT1_CHECKPOINT.md#effect-on-the-earlier-books-record) |
 | AFS-JP-AUT1-W01, 秋の舞 上 | [Dance of Autumn, Part 1](readings/AFS_AUT1_DEEP_READING.md), with an [erratum](audits/AFS_CLOSEOUT_READINESS_AUDIT.md#errata-to-the-accepted-readings-and-checkpoints) | [Entering state](checkpoints/AFS_AUT1_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_AUT1_CHECKPOINT.md), with [errata and three clarifications](checkpoints/AFS_AUT2_CHECKPOINT.md#effect-on-the-earlier-books-record) |
 | AFS-JP-AUT2-W01, 秋の舞 下 | [Dance of Autumn, Part 2](readings/AFS_AUT2_DEEP_READING.md), with [errata](audits/AFS_CLOSEOUT_READINESS_AUDIT.md#errata-to-the-accepted-readings-and-checkpoints) | [Entering state](checkpoints/AFS_AUT2_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_AUT2_CHECKPOINT.md), with [errata and clarifications](checkpoints/AFS_TWILIGHT_CHECKPOINT.md#effect-on-the-earlier-books-record) |
-| AFS-JP-TWILIGHT-W01, 黄昏の射手 | [Archer of Twilight](readings/AFS_TWILIGHT_DEEP_READING.md) | [Entering state](checkpoints/AFS_TWILIGHT_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_TWILIGHT_CHECKPOINT.md) |
+| AFS-JP-TWILIGHT-W01, 黄昏の射手 | [Archer of Twilight](readings/AFS_TWILIGHT_DEEP_READING.md), with an [erratum](audits/AFS_CLOSEOUT_READINESS_AUDIT.md#errata-to-the-accepted-readings-and-checkpoints) | [Entering state](checkpoints/AFS_TWILIGHT_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_TWILIGHT_CHECKPOINT.md) |
 
 The two ledgers carry the cumulative state through the accepted boundary. The analysis is a first pass by one crew. A separate crew has not yet read the books independently.
 
