@@ -4,8 +4,8 @@ artifact_type: evidence_audit
 generation: V2
 status: canonical
 scope: E01–E04 Gemini handoff acceptance and post-freeze reconciliation
-source_boundary: Original intake, written checks and sampled pictures in the original matrix. FM1–3 add native E03 frames, local DB checks, and E11 and E21 sampled moving image with original-speed Mandarin WEB audio. LL1–11 extend the E01–04 record with original-speed Mandarin WEB audition, timed picture samples, native presentations, captions, signal and credit checks.
-revision: AV-2026-12-28I
+source_boundary: Original intake, written checks and sampled pictures in the original matrix. FM1–3 add native E03 frames, local DB checks, and E11 and E21 sampled moving image with original-speed Mandarin WEB audio. LL1–11 extend the E01–04 record with original-speed Mandarin WEB audition, timed picture samples, native presentations, captions, signal and credit checks. LL12 returns to the Mandarin voices, individual pictures and native captions in E01 and E03.
+revision: READBACK-2026-12-28N4
 last_updated: 2026-12-28
 created: 2026-10-25
 do_not_use_as_current_authority: false
@@ -20,6 +20,8 @@ superseded_by: []
 > **Current amendment.** See FM1–3 for the date of the rescue, contradictory districts, the two printed titles, the company announcements and the E21 name. Keep the original matrix for the October pass.
 
 > **AV-2026-12-21C.** For the opening arc use the direct review LL1–11 at the end of this file with [its checkpoint](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E01-E04_DIRECT_AV_CHECKPOINT.md). This includes the speaker corrections, wedding, island, and local replacements for the two collapsed E01 cues. Keep the producer proposals and earlier limits below in their original roles.
+
+> **READBACK-2026-12-28N4** · [LL12](#ll12--the-bill-and-the-appointment) corrects the assignment of E01 §4.7 and E01-E012 and fills out the leave-taking at the lift in E03 LL7.
 
 ## Responsibility and receipt
 
@@ -492,3 +494,24 @@ Nineteen channel decisions in `TBHX-AV-E01-001`. Eighteen here (twelve revisions
 - **E01A-D1** narrows to the unresolved agency, trajectory and outcome in LL9. **D2** is satisfied for the native caption lists in LL2 and the local audition, with the stated speaker limits. **D3** covers only the particular witnesses in FM1–3 and LL1–9. Preserve the geography question, the limits on legal names and the separate surfaces of the advertisement.
 - **D4** supports targeted returns, with the E03 picture gap, role and performance limits, montage contingencies and absence of causal measurements stated above. For AV §7 priority 6 withdraw the premise of a live reaction from Xiao to the self-disclosure. She uses his name in E02, a different woman calls it in E04, an apparent captive proves to be a dummy and Xiao answers an entirely different question by the sea. Exposure comes before naming. The choice to keep fighting outlasts ridicule. His reasons become audible before an answering cheer could make that choice look safe.
 - Apply these qualifications also to E01A-09–12, 14–18 and 20–24 within the cited intervals. E01A-13 stays rejected. See FM for 19. Nothing here endorses all the proposed quotations, a universal truth value of drawn images or a complete roster of people who have recognized Lin. **D5** remains optional. **D6** goes to the revision receipt and publication checks.
+
+### LL12 · The bill and the appointment
+
+`TBHX-AV-E01-001` · **REVISE** E01 §4.7 and E01-E012 for speaker and precision of allegation. **STRENGTHEN** E03 LL7 for the occasion of the reply. [Source checks and disposition](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_SPEAKERS_AND_STATE_BOUNDARIES_CHECKPOINT.md). W gives Bilibili WEB seconds. Picture points below locate visible text or action. CN counts the dialogue entries in the existing Chinese extraction for the episode, starting at one. Its times can span more than one speaker. The WEB voices and burned-in lines govern. Read JA and DB English SDH as secondary checks on wording or division of turns, subject to differences of adaptation.
+
+**E01 W892–940 · the television studio.** Qishi has invited an accuser who will interrupt him. That makes a difference to the case for each man.
+
+| Turn | Mandarin and picture | Limit |
+| --- | --- | --- |
+| Identification, CN255 | W895.250. Staff give a tentative identification of the advertising supplier following termination. | Preserve the qualification. |
+| Qishi to Nice, CN256–259 | W898.500 `你的英雄形象都是他的团队` (“that heroic image of yours, his team…”) continues at W900.750 with `用一条条广告片粉饰出来的` (“…dressed it up one commercial at a time”). Restore that second caption. The host gestures to the armored man, accuses Nice of driving him to bankruptcy and adds `他的年轻员工林凌也因此而跳楼自杀` (“his young employee Lin Ling also jumped to his death because of this”, W905.750). Cut to Lin himself as Nice, W907.500. | The third person, direction of address and voice agree. The host can assign blame for a death that never took place. His later discovery in E02 supplies no knowledge of substitution here. |
+| The Boss to Nice, CN261–263 | W918–925. A deeper, rougher voice asks when payment will be made, then asks again with more force. | A demand for settlement. No sum or judgment. |
+| Juān jiě in reply | W925.875 and W926.500. Restore `都已经解约了 / 哪还有尾款` (“the contract’s already been terminated / what balance could there be?”). CN263 runs into the reply. | Her challenge concerns a balance remaining on termination. |
+| The Boss, CN264–265 | W929.750 and W932.250. He says repeated requests for changes have caused losses over the years and a promised `补款` (“additional payment”) never came. | A promise to make good the losses could itself be in dispute. Asking about the final balance and asking about extra compensation need not produce the same bill. |
+| Qishi, CN266–268, interrupted | His hand at the glasses W934.625, then pointing. The accusing voice returns. `压榨廉价劳动力` (“exploit cheap labor”, W935.708), `为自己赚取名利` (“gain fame and profit for yourselves”, W937.625). The caption switches to `让开` (“move”, W938.500). The lower command most likely comes from the Boss. The swing at W938.583 sends the host out of the way by W939. | Leave the accusation unfinished. Neither man's access to an audience establishes an agreement on the attack. |
+
+JA264–267 mark Qishi’s entrance and restore the advertising connection. JA269, 272–276 distinguish payment, termination, added cost and the Boss’s interruption. DB SDH 415–420, 426–437 preserve the general sequence while changing the force of the accusation. The division above rests on the Mandarin and the bodies in the room. **High** on the allocation of the allegations, open on the ultimate debt. The claim that the firm worked for the brand also has the E21 shoot behind it. The speech about cheap labor cannot establish the Boss’s concern for a worker. Compare [I08 and N04](../../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md), [Qishi](../../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_QISHI_AND_GOD_EYE_CHARACTER_MONOGRAPH.md) and [the Boss](../../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_BOSS_CHARACTER_MONOGRAPH.md).
+
+**E03 W1290–1319 · on the way to the lift.** Firm Man reads resolve into the move. Lin begins `我其实` (“I actually…”, W1301.875). The deeper voice answers with `好啦` (“all right”, W1303.708). CN264, W1304.38–1305.50 in the extraction, reads `我还约了人吃饭` (“I’ve also arranged to meet someone for a meal”, visible W1304.542 and W1305.250). He invites Lin to look round his new home (W1306.500, W1308.208). Lin starts again at W1310.333 and gets to `不是奈斯` (“am not Nice”, W1312.250). The departing man answers with a wave at the lift. `不管是谁 / 做自己就好` (“whoever it is / just be yourself”, W1314.583 and W1316.125). Compare the extra pronoun in LL8.
+
+JA289–293 abbreviate the appointment and the restart. DB SDH 483–489 make the meal dinner and substitute an address for the second start. Prefer the two starts in Mandarin. A listener with somewhere else to be can still give Lin an answer. Neither the identity of his companion nor his attendance follows. Even a reply that accommodates the literal truth leaves open what [Firm Man](../../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_FIRM_MAN_CHARACTER_MONOGRAPH.md) understood. **High** on the sequence, limited on the reason for brevity. Use P04, P09 and L02 for the boundary between vacancy, name and identity.

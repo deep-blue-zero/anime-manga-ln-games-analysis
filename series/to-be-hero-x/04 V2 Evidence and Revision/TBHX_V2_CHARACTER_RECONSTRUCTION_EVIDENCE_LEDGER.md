@@ -20,14 +20,16 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-12-28
 last_updated: 2026-12-28
-revision: CALL-2026-12-28N2
+revision: READBACK-2026-12-28N4
 ---
 
 # Where a decision is visible
 
-This is the source side of [Document 20](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md). Follow a subject to a state and a row. Read the row for the **extent** of the observation before using the rule or the [test](Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md). An event can be evidence for several people at quite different resolutions. The 1,093 rows count uses across 50 people. They do not count independent events.
+This is the source side of [Document 20](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md). Follow a subject to a state and a row. Read the row for the **extent** of the observation before using the rule or the [test](Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md). An event can be evidence for several people at quite different resolutions. The 1,094 rows count uses across 50 people. They do not count independent events.
 
 **P41-B8 and B9** separate the cut away from Nuonuo in E13 from the sound of breathing on the return in E14. See the [correction and its limits](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_TELEPHONE_EVIDENCE_CHECKPOINT.md).
+
+For the speakers on the studio floor, the appointment at the lift and the missing cues use [LL12](Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll12--the-bill-and-the-appointment). For the two phones use [RL18](Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md#rl18--the-busy-signal-e14) with [04 §30](../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/04_AGENCIES_COMMISSION_RANKINGS_MEDIA_RESEARCH_AND_POLITICAL_ECONOMY.md). For the difference between the first view of a state and the earliest episode in its evidence see [the dating rule](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#when-a-state-first-appears). [Record of this revision](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_SPEAKERS_AND_STATE_BOUNDARIES_CHECKPOINT.md).
 
 ## Reading a row
 
@@ -94,7 +96,7 @@ A number preceded simply by § goes to the [E05–07 formal audit](Targeted%20AV
 | [E18](../01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E18_DEEP_READING.md) | 47.5 | [J](Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) | 57 |
 | [E19](../01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E19_DEEP_READING.md) | 32.25 | [R](Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) | 45 |
 | [E20](../01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E20_DEEP_READING.md) | 47 | [R](Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) | 62 |
-| [E21](../01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E21_DEEP_READING.md) | 46.75 | [S](Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) | 39 |
+| [E21](../01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E21_DEEP_READING.md) | 46.75 | [S](Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) | 40 |
 | [E22](../01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E22_DEEP_READING.md) | 51.5 | [S](Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) | 52 |
 | [E23](../01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E23_DEEP_READING.md) | 48 | [U](Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) | 79 |
 | [E24](../01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E24_DEEP_READING.md) | 43.75 | [Z](Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) | 97 |
@@ -128,7 +130,7 @@ A number preceded simply by § goes to the [E05–07 formal audit](Targeted%20AV
 | Subject | Model | Rows | Boundaries |
 | --- | --- | --- | --- |
 | [P01 Lin Ling](#p01-lin-ling) | [Model](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p01-lin-ling) | 21 | [Pitch](#p01-a) [Borrowed](#p01-b) [Named](#p01-c) |
-| [P02 Original Nice](#p02-original-nice) | [Model](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p02-original-nice) | 24 | [Practice](#p02-a) [Perfect](#p02-b) [Winner](#p02-c) [Chance](#p02-d) [Return](#p02-e) |
+| [P02 Original Nice](#p02-original-nice) | [Model](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p02-original-nice) | 25 | [Practice](#p02-a) [Perfect](#p02-b) [Winner](#p02-c) [Chance](#p02-d) [Return](#p02-e) |
 | [P03 Xiao Yueqing / Moon](#p03-xiao-yueqing--moon) | [Model](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p03-xiao-yueqing--moon) | 17 | [Attached](#p03-a) [Partners](#p03-b) [Away](#p03-c) |
 | [P04 Yang Cheng / E-Soul](#p04-yang-cheng--e-soul) | [Model](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p04-yang-cheng--e-soul) | 34 | [Actor](#p04-a) [Called](#p04-b) [Weight](#p04-c) [Successor](#p04-d) |
 | [P05 Veteran E-Soul](#p05-veteran-e-soul) | [Model](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p05-veteran-e-soul) | 13 | [Bearer](#p05-a) [Challenged](#p05-b) |
@@ -253,7 +255,7 @@ A number preceded simply by § goes to the [E05–07 formal audit](Targeted%20AV
 
 ### P02-C
 
-`Original Nice@Winner` · E22 · order and demonstration recalled during the contest → grief at the body after X intervenes
+`Original Nice@Winner` · E21 · order and demonstration recalled during the contest → grief at the body after X intervenes
 
 | ID | WEB · start / program | Point · route · excerpts | Access · frame and company | Kind | Observation or reported act with limits | Claim · study |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -264,6 +266,7 @@ A number preceded simply by § goes to the [E05–07 formal audit](Targeted%20AV
 | P02-C5 | E22 · 954–1060.708 · 15:54.000 / +15:02.500 | N1016.958 W1038.375 · S36–39 · +f224 | CP · crisis public · Liang after Smile’s death | DBA | Nice closes the distance, strikes and pants in pairs. A start on the second person. Liang gets the completed accusation and a pretext to retaliate. | CH10 R07 F16 · 6.6 13.23 17.32 19.13 |
 | P02-C6 | E22 · 1320.667–1378 · 22:00.667 / +21:09.167 | W1329.083 W1341.042 · S49–50 · +f227 | CP · crisis public · body of Smile, X and people at the rail | BA | Collapse and pitched sobs. No intelligible Mandarin apology established. X approaches. No handover of the locket. | CH10 R07 F16 · 6.6 13.32 19.13 |
 | P02-C7 | E24 · 1136.75–1138 · 18:56.750 / +18:13.000 | N1137 · Z79 · +f243 | M · X’s display · crisis public · Nice at the death · later montage inside a history lesson | BV | Marks visible on the face around the destruction of Smile. Exposure is better evidenced than onset. | C06 CH10 M12 · 6.6 13.31 18.14 |
+| P02-C8 | E21 · 1378.75–1396.625 · 22:58.750 / +22:12.000 | W1384.042 W1386.875 N1387.833 W1393.625 W1396.500 · S20 · p21limit | CP · crisis · Liang and Smile at the ice | DB | Liang calls him by name. Original Nice waits behind a tree with the purple tube in hand. No proof Liang sees the tube or knows the order. | CH10 CH12 · 6.6 13.16 |
 
 ### P02-D
 
@@ -1410,7 +1413,7 @@ Also bound here by reference · D7
 | P24-B6 | E02 · 1090–1225 · 18:10.000 / +17:16.750 | W1109.375 · LL6+FR4.23 · p2turn p2exit p2voice | CP · public crisis · Xiao to Lin and memorial | BR | Xiao credits her with the blood bag. Publicity orders and praise for the acting. After Lin’s appeal a destination outside the pair becomes possible. | P07 R09 M04 · 6.9 6.13 18.3 |
 | P24-B7 | E03 · 177–219.5 · 02:57.000 / +02:02.500 | CN1–16 · FR4.1 | OL · ordinary work · Lin | D | Points to his distraction, turns sacrifice into a demand for his best and corrects his guess at the objective. | I08 P09 · 6.10 6.13 17.25 |
 | P24-B8 | E03 · 1067–1192 · 17:47.000 / +16:52.500 | W1177.375 W1191.583 CN222 · LL7+FR4 · d31 p3rank | Δ · public crisis then work report · Lin and Firm Man | DBI | A rescue from a shared load. First the announcement of the top ten, later confirmation of tenth. | R06 I09 · 6.13 6.14 18.3 |
-| P24-B9 | E01 · 895–934 · 14:55.000 / +14:01.500 | W918 CN261 · R26 · +p1firm | CP · public dispute · Boss | DR | Her side contests what is owed after termination. He wants payment for revisions. No settlement shown. | I08 N04 · 6.22 17.9 |
+| P24-B9 | E01 · 895–934 · 14:55.000 / +14:01.500 | N925.875 N926.500 CN261–263 · LL12+R26 · +p1firm | CP · public dispute · Boss | DR | Juān jiě disputes a balance after termination. The Boss claims unpaid compensation for changes. No settlement shown. | I08 N04 · 6.22 17.9 |
 | P24-B10 | E02 · 612–656 · 10:12.000 / +09:18.750 | N632.875 · LL4 · p2making | OL · private conversation · Lin to Xiao | R | Lin identifies a client and an apparently impossible demand. His work on the ads explains the quiz. No direct account from the client here. | I08 F06 · 6.7 6.13 |
 
 ### P24-C
@@ -1450,7 +1453,7 @@ Also bound here by reference · D7
 | P25-B1 | E01 · 592–638 · 09:52.000 / +08:58.500 | N615.833 · LL3 · p1sub | OP · ordinary studio · viewers and manager | DBIP | Change of host. Qishi in two forms of print at once. Report of trouble for the man he replaces. | L07 N06 · 6.14 17.38 17.40 |
 | P25-B2 | E01 · 651–718 · 10:51.000 / +09:57.500 | CN187–210 W658.250 · FR4.6 | OP · ordinary studio · public test of couple | D | Suspects a performance in the romance, asks about the quantity and duration of ads. An excellent answer can pass the test without establishing a romance. | I08 N03 · 6.8 6.14 17.20 |
 | P25-B3 | E01 · 781–854 · 13:01.000 / +12:07.500 | N812.833 · LL4 · p1idol | OP · ordinary studio · Lin and viewers | DBA | Laugh on the denial. Lin takes the next word away from him, gives an account of devotion. Concession, approval from the room. | N03 F03 · 6.8 6.14 17.23 19.2 |
-| P25-B4 | E01 · 895–934 · 14:55.000 / +14:01.500 | W895 · FR4.7 · +p1firm | CP · escalation on air · Boss and agency | DBR | Brings out a man who can speak about his history with the client. No secure extent of coordination of the attack. | I08 N04 · 6.7 6.14 |
+| P25-B4 | E01 · 895–940 · 14:55.000 / +14:01.500 | N898.500 N900.750 N905.750 N935.708 N938.583 CN256–259 CN266–268 · LL12+FR4.7 · +p1firm | CP · escalation on air · Boss and agency | DBR | Credits the Boss’s team. Blames Nice for bankruptcy and the supposed suicide of Lin. Accuses Nice and his team of exploiting cheap labor. The Boss knocks him aside. No secure extent of coordination of the attack. | I08 N04 · 6.7 6.14 |
 | P25-B5 | E02 · 1287–1332 · 21:27.000 / +20:33.750 | N1295.667 W1307.875 · LL3+FR4.27 · p2id | Δ · private investigation and loss of standing · record of Lin | DSBV | Heartbeat anomaly, question of a connection, picture of employee set against Nice, recognition addressed to a record. Reports that Trust has bottomed out. | N03 N06 F04 · 6.8 6.14 17.20 18.2 |
 
 ### P25-C
@@ -1537,7 +1540,7 @@ Also bound here by reference · D7
 | ID | WEB · start / program | Point · route · excerpts | Access · frame and company | Kind | Observation or reported act with limits | Claim · study |
 | --- | --- | --- | --- | --- | --- | --- |
 | P27-C1 | E03 · 1177.375–1272 · 19:37.375 / +18:42.875 | N1203.125 W1254.750 CN249 · LL7 · p3rank d32 | OL · ordinary move · Lin · includes account of domestic life | DSBV | Bends over a box. Upright bed, straps, eyes open. Judges his earlier acceptance foolish. Intends to spend half a month lying down. | M04 F07 I05 · 6.14 18.3 |
-| P27-C2 | E03 · 1272–1328 · 21:12.000 / +20:17.500 | N1316.125 CN258–270 · LL7+FR4.16 · d32 | OL · ordinary private · Lin | DB | Takes seriously the resolve it took to move in. A denial from his successor and advice at the lift. No request for a name. | P04 P09 L02 · 6.10 6.14 17.23 17.40 |
+| P27-C2 | E03 · 1272–1328 · 21:12.000 / +20:17.500 | N1301.875 N1304.542 N1310.333 N1312.250 N1316.125 CN258–270 · LL7+12+FR4.16 · d32 | OL · ordinary private · Lin | DB | Takes seriously the resolve it took to move in. Between Lin’s two starts he mentions a meal arranged with someone and invites Lin to look round. A denial, then advice at the lift. No request for a name. | P04 P09 L02 · 6.10 6.14 17.23 17.40 |
 | P27-C3 | E04 · 697–705 · 11:37.000 / +10:44.000 | W700.667 · LL8 · +p4ref | M · return · Lin | R | The advice comes back with another syllable. No second instance of the older man giving it. | P09 L02 · 6.10 17.40 |
 | P27-C4 | E24 · 48–53 · 00:48.000 / +00:04.250 | W48 · §6.4 · +i24start | OP · public record · report after departure | RIP | Retirement news over material from an earlier edition. Do not date retirement from the paper. | N06 I05 · 6.14 |
 
@@ -1600,7 +1603,7 @@ Also bound here by reference · D7
 
 | ID | WEB · start / program | Point · route · excerpts | Access · frame and company | Kind | Observation or reported act with limits | Claim · study |
 | --- | --- | --- | --- | --- | --- | --- |
-| P29-C1 | E01 · 895–940 · 14:55.000 / +14:01.500 | W895.250 CN256 CN259 CN261–268 · R26+FR4.7 · +p1firm | CP · public dispute · apparent Nice and client | DSR | The introduction credits his team and alleges a worker’s death. His complaints concern revision losses, money owed and exploitation. Liability disputed. | I08 N04 · 6.22 17.9 |
+| P29-C1 | E01 · 895–940 · 14:55.000 / +14:01.500 | N898.500 N900.750 N905.750 W918 N929.750 N932.250 N937.625 CN256 CN259 CN261–268 · LL12+R26+FR4.7 · +p1firm | CP · public dispute · apparent Nice and client | DSR | Qishi credits the team and alleges bankruptcy and Lin’s death. The Boss demands payment, claims losses on revisions and says extra compensation never came. Juān jiě disputes a balance. The exploitation charge is Qishi’s. | I08 N04 · 6.22 17.9 |
 | P29-C2 | E01 · 1004–1111 · 16:44.000 / +15:50.500 | N1054.375 N1094.750 CN289–308 · LL3+FR4.8 · p1cause p1fight | CP · public attack · workforce as audience | DBR | Labor threats, dismissal letters and equipment. Xiao links Fear to the letters. No calibrated contribution from anyone present. | M03 M10 L01 · 6.22 17.9 19.1 |
 | P29-C3 | E01 · 1124–1227 · 18:44.000 / +17:50.500 | N1124.250 N1158.875 · LL4 · p1fight | CP · public attack into remembered rebuke · Lin | DBVA | Deadline, belt weapon. Breakup of the face. Earlier insult with changed spacing and echo. No need to give the attacker a second delivery of it live. | N05 CH01 F16 · 6.7 17.9 18.2 19.2 |
 | P29-C4 | E01 · 1243–1254 · 20:43.000 / +19:49.500 | W1243.917 W1249.833 · LL3 · p1car | OP · news · reported affiliation | RI | Amplification equipment reported, Spotlight association suspected. Neither fixes degree of control. | M09 M10 · 6.22 17.11 |
@@ -2056,7 +2059,7 @@ Also bound here by reference · D7
 
 | ID | WEB · start / program | Point · route · excerpts | Access · frame and company | Kind | Observation or reported act with limits | Claim · study |
 | --- | --- | --- | --- | --- | --- | --- |
-| P38-C1 | E14 · 748–751 · 12:28.000 / +11:54.000 | W748.583 W750.917 · RL18 · c144 | CL · reaction to alarm · montage | B | Phones out. No evidence each is calling the other. | I10 I13 · 10.25 |
+| P38-C1 | E14 · 748–751 · 12:28.000 / +11:54.000 | N748.583 N750.917 · RL18 · c144 | CL · reaction to alarm · montage | B | Micky looks down at the lit phone. Shang De raises his own to his ear. No secure recipient for either or evidence of a call between them. | I10 I13 · 4.30 |
 | P38-C2 | E18 · 664–696 · 11:04.000 / +10:16.500 | W675 · J13–14 · p18appeal | OL · work · other end of call | R | A question of access to the Commission side of the call. No guarantee the departing scientist hears the desk side. | I10 N05 · 4.14 12.28 17.30 |
 | P38-C3 | E18 · 896–973 · 14:56.000 / +14:08.500 | W916 W924 W936.833 W960.667 · J14 · p18news | OL · private work · call and Liu | DRI | Hearsay about investigation results. Perhaps one person knows. Expects Yan to turn on Zac. Liu infers an intention to aggravate conflict. Claimed invitation to a special guest. | I10 I13 N03 · 4.14 12.28 17.30 |
 | P38-C4 | E18 · 977–1029 · 16:17.000 / +15:29.500 | W978.458 N999.833 W1012 · J15 · e183 | OL · ordinary coffee · Liu | DR | Associates the reporter with the success of a first stage in amplifying Fear Value. Liu makes the comparison with Trust Value. Micky can see an advantage even in more players. | I08 I10 M19 · 8.29 17.11 |
