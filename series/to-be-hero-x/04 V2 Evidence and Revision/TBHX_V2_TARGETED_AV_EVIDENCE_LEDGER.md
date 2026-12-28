@@ -17,7 +17,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-16
 last_updated: 2026-12-28
-revision: FORM-2026-12-28J
+revision: PORTRAITS-2026-12-28K
 ---
 
 # To Be Hero X V2 — Targeted Audiovisual Evidence Ledger
@@ -390,6 +390,8 @@ The [integration checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAI
 - **Aftermath.** Two bouquets, one visible placement. Rank nine with a downward indicator. An opponent moved on a screen. The change cannot date Lin's succession. Distinct sounds at the coin and later burst. Suspended twentieth tournament, year-end basis for X retaining the title. The word *Spotlight* belongs to the song. Liang Long answers Yan Mo. No alliance with the organization established by that cut. R24–29 return to E01, E04, E11, E18 and E21 for tests of chronology, music, sound and identity.
 
 **AV-2026-12-28H · `TBHX-AV-E21-001`.** [S1–53](Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) and [the receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E21-E22_DIRECT_AV_CHECKPOINT.md). Eight tests T094–101, twelve channel decisions and four debt dispositions D01–04 in S53. S1 replaces the retirement projection and runtime. Use the measured segments in each file. W is absolute WEB time in seconds.
+
+**PORTRAITS-2026-12-28K · S27 wording.** The timed table locates Liang’s pale hands on Smile’s brown gloves. Read the grapple that way when Nice commits to the injection (E22 W512–553). Neither has won. The table and observations stand. See [the portrait review](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_FROM_THE_FIRST_TWO_ARCS_CHECKPOINT.md) and T095–098 in Part I §12.
 
 - **E21.** Two increases between blows, likely Trust. Yan proposes cultivating a god, Liang asks about becoming Zero. Separate Shang De's execution report, the Commission speech and the news Smile brings to supper. Two lockets. Smile checks for witnesses. The helmet blow precedes the insinuation of death. Smile can block and counter before recovering the grin. A glimpse before Liang calls Nice by name (S2–20).
 - **E22.** Smile is the speaker in the lesson. Nice uses a weapon he already holds, before there is a winner. The discharge reaches both Nice and Smile. Revise the earlier redirection claim. The cut hides the hit on Smile. The taunt comes about 28 seconds after the start of the return. Liang's eyes light up before the cheers. After the replay of the woman's insult Liang uses its noun in his own command before he kills Smile. Nice hits Liang. Keep retaliation and possible pre-emption in view (S21–41).

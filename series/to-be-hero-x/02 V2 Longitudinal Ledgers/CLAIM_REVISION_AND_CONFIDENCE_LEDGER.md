@@ -16,7 +16,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-28
-revision: FORM-2026-12-28J
+revision: PORTRAITS-2026-12-28K
 ---
 
 # To Be Hero X V2 — Claim Revision and Confidence Ledger
@@ -737,7 +737,7 @@ Use [S1–53](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 
 - **C05, CH11–12, CH14, M13, M19, N09, F09, L05.** T094/098. Read the increases on the wrist against E10 and E13. X turns down an identity change inside the flat. He wants ordinary life. Preserve both of Smile's answers about happiness. Withdraw the search in CL-E21-RETRO-01. A serious child alone, Smile with a smiling child very likely his daughter, a closed disc in X's hand. Do not turn the change of picture into proof of kidnapping or the daughter's death. Smile can defend himself before recovering the grin (S1–4, S12–19, S50).
 - **M18, I02/06, R07, CH10, CH15–16.** T094–096/100–101. Competing plans for the same place. Yan does not answer Liang's question about clearing people away. Shang De's demands concern revenge, overthrow and replacement. Revise CL-E21-09. Shang De reports an order to kill. Keep that account apart from the language of the meeting. Yan's account of what people gave Zero is a lesson in the qualifications of a successor. Keep the grammar of SUB-07 and use Yan as the strongly supported speaker. Withhold exact knowledge, reciprocal perception and common command (S4–11, S21–22, S51).
-- **M07/12, R08, C06, CH10–12, N07.** T095–098/101. Smile says what sustains him. Nice listens (CL-E22-M18). Nice already holds the device. The order concerns the winner. He acts before there is one. See Nice's cape, chest and boot before the first view of the stain on Smile. The taunt follows the discharge by about 28 seconds. Withdraw free redirection as well as the exclusion of reflection (CL-E22-M16). Keep Liang's directed lethal blow, the change before cheering, the replay of the woman's insult and Liang's reuse of its noun in his command and Nice's first blow of the next exchange. Avoid attributing every fragment, a single motive, an apology in Mandarin or common knowledge to the audience (S20, S23–41 and S49–50).
+- **M07/12, R08, C06, CH10–12, N07.** T095–098/101. Smile says what sustains him. Nice listens (CL-E22-M18). Nice already holds the device. The order concerns the winner. He acts before there is one. In the grapple both of Liang’s hands are at Smile’s gloves as Nice moves in (S27 W512–553). See Nice's cape, chest and boot before the first view of the stain on Smile. The taunt follows the discharge by about 28 seconds. Withdraw free redirection as well as the exclusion of reflection (CL-E22-M16). Keep Liang's directed lethal blow, the change before cheering, the replay of the woman's insult and Liang's reuse of its noun in his command and Nice's first blow of the next exchange. Avoid attributing every fragment, a single motive, an apology in Mandarin or common knowledge to the audience (S20, S23–41 and S49–50).
 - **F13/16, M15–16, N07, CH14.** T095/099–100. Distinguish six matched snap sounds from visible hand movements. X can take hold of the image. The splash precedes the return of the drawn figure. A question about how Liang got into the river, praise and a claim that X is a god come in different voices. No verified arrest of time or seventh snap. X probably retrieves the second locket. The removal is elided (CL-E22-M19). Separate the song credits, repeating passages and the two final exchanges before the credits (S42–52).
 
 ### Two ways to answer the public · AV-2026-12-28I
@@ -753,6 +753,8 @@ Use [formal §21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidenc
 ### A reason to decline · FORM-2026-12-28J
 
 **`REVISE` the winner and the inference, `PRESERVE` M05, R07 and CH09.** In the E17 Movement F, §9.1, C-V1-116 and §19 entries read the ranking claim in reverse. A-Sheng credits Vortex with the win. He uses it to refuse a request. Withdraw the claim that Vortex recruited the healer for his knowledge of beating this rival. See [J6 at W1002 and W1004.250, then J12 at W411.125 in E18](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md), PE-E17-04 and the relationship ledger with their current amendments. `OPEN` whether Division is that rival, whether the healer is still needed, why and what Little Johnny heard. Distinguish competitive dependence from responsibility for a killing. For C-V1-116 retain the separate later proposal to take Big Johnny for study.
+
+**PORTRAITS-2026-12-28K · extend the qualification to E18.** `REVISE` the “earlier opponent” answer in [the frozen E18 reading](../01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E18_DEEP_READING.md) (search for “earlier opponent A-Sheng helped against”). J12 names Division as the man Little Johnny says Vortex cannot beat **without** A-Sheng. The boy can be right about dependence even if Vortex won. His wording establishes neither a common opponent with E17 nor the fact or method of help in that earlier match. Read the historical C-V1-116 through [Part I §10.7](V1_TO_V2_REVISION_LEDGER.md#107-the-johnnies).
 
 ### Other qualifications and scope
 

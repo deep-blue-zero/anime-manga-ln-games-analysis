@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-28
-revision: FORM-2026-12-28J
+revision: PORTRAITS-2026-12-28K
 ---
 
 # Institutions, Media, Rankings, and Political Economy Ledger
@@ -577,6 +577,8 @@ A-Sheng's concealment is humane, but Da Qiang's later destructive transformation
 Vortex says he will capture Da Qiang and take him back to `联合会研究`. This directly realizes A-Sheng's earlier fear of research capture, while occurring in the context of a legitimate emergency response.
 
 ## PE-E17-04 — Vortex uses rank authority and strategic recruitment
+
+> **Current correction · PORTRAITS-2026-12-28K · PE-E17-04.** Vortex won. The rank holder seeks help. His past win supplies A-Sheng with a reason for declining it. Withdraw the claim about specialized knowledge. The earlier wording below is preserved as history. See [J6 and J12](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) and [Part I §12](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#a-reason-to-decline--form-2026-12-28j).
 
 Vortex, current X, seeks A-Sheng's return because A-Sheng defeated an unnamed opponent in a previous ranking tournament. Hero rank therefore produces not only prestige but strategic demand for specialized embodied knowledge.
 

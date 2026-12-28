@@ -8,7 +8,7 @@ generation: V2
 phase: 2
 status: canonical
 last_updated: 2026-12-28
-revision: FORM-2026-12-28J
+revision: PORTRAITS-2026-12-28K
 source_boundary: Historical V1 synthesis `To Be Hero X Understanding.txt`; frozen Mandarin-primary E01-E24 deep readings; stabilized Phase-2 ledgers; 145-key V2 claim register; motion audits and targeted AV evidence through TBHX-AV-E11-001 at audit, with QR amendment in TBHX-AV-E11-002 and later targeted reviews including G1–23 and J1–19 in TBHX-AV-E15-001 and TBHX-AV-E17-001, with S, U and Z amendments and formal §21
 v1_source_file: To Be Hero X Understanding.txt
 v1_source_sha256: ab35123ddeab7a222d561c438441f56fa07ea845e0c91f93ca7efcf9fc8e527a
@@ -483,6 +483,8 @@ V2's contribution is not simply more detail. It changes the epistemic and ethica
 That formulation preserves V1's central warning while allowing for self-authored performance, inherited roles, genuine public recognition, necessary institutions, material risk, and revision under evidence.
 
 The V1 corpus therefore moves to `historical_legacy` status. It remains available for provenance and comparative intellectual history, but current claims route through the stabilized V2 ledgers and the 145-key claim register.
+
+> **Before consulting Part II · PORTRAITS-2026-12-28K.** The historical row **C-V1-116** in the E17 tranche gives a superseded reason for bringing A-Sheng back. Vortex was the winner. The healer makes that victory an argument for staying home. The rival is unnamed. See [the current disposition in §10.7](#107-the-johnnies), [J6 and J12](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) and [Part I §12](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#a-reason-to-decline--form-2026-12-28j). The later proposal to study Big Johnny is a separate matter.
 
 ---
 
