@@ -11,7 +11,7 @@ status: canonical
 source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; targeted WEB listening and native caption checks in §14, including E01 and E10 under TBHX-AV-E01-001 and TBHX-AV-E08-001
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
-targeted_revision: AV-2026-12-28I extends AV-2026-12-21A through AV-2026-12-28H, Mandarin WEB listening and native text checks
+targeted_revision: FORM-2026-12-28J links the comparisons in 19 to Mandarin WEB listening and native text checks in AV-2026-12-21A through AV-2026-12-28I
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
 naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
 supersedes: []
@@ -26,7 +26,7 @@ last_updated: 2026-12-28
 
 This ledger is now the stabilized full-series authority for **Mandarin lexical choice, written dialogue structure, register, self-reference, address, naming, and translation-sensitive formulation** through Episode 24.
 
-It does **not** claim that every vocal-performance dimension has been re-auditioned in one continuous Phase-2 pass. Complete Mandarin audio exists in the episode bundles, and episode readings sometimes contain directly verified audio observations, but the present stabilization is primarily text/register based. Claims about pitch contour, timbre, breath, tempo, vocal placement, sung technique, or acoustic recurrence remain bounded to previously verified local evidence or deferred to the later Mandarin-voice and sound specialist phases.
+It does **not** claim that every vocal-performance dimension has been re-auditioned in one continuous Phase-2 pass. Complete Mandarin audio exists in the episode bundles, and episode readings sometimes contain directly verified audio observations, but the present stabilization is primarily text/register based. Read [17](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md) for lexical voice and [19](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md) for delivery, spacing and recurrence in the intervals specified there. Leave unexamined performances and singing technique open.
 
 The source hierarchy is:
 
@@ -228,7 +228,7 @@ The coin is therefore linguistically demoted from ultimate origin to remembered 
 
 ## 10. Character and role register profiles
 
-These profiles concern lexical choice, address, self-reference, and discourse position. They are not substitutes for a later full acoustic voice study.
+These profiles concern lexical choice, address, self-reference, and discourse position. For comparisons of delivery and possible hearing use Document 19 within its stated listening limits.
 
 ### Lin Ling / Nice
 
