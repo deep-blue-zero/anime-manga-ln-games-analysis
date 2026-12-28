@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Closeout readiness audit"
 artifact_id: AFS_CLOSEOUT_READINESS_AUDIT
 artifact_type: audit
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -100,6 +100,23 @@ Accepted readings and checkpoints are not rewritten. The ledgers have been corre
 | [DAWN](../readings/AFS_DAWN_DEEP_READING.md), picture i-392-393 | In the prose “the first word that she speaks to him, once she knows him, is the welcome” | Her first words are his name and the welcome together, “Yuzuru, welcome back” (DAWN:s041:p0006) |
 | [SPR1 checkpoint](../checkpoints/AFS_SPR1_CHECKPOINT.md), AFS-SPR1-T06 | Nazuna's father “is not shown”, with a locator that points to the myth | He is only spoken of (SPR1:s020:p0007, p0031, p0041). The outcome, not supported, stands |
 | [SUM1](../readings/AFS_SUM1_DEEP_READING.md), “What the book argues” | The word “criminals” is cited to a range that does not contain it | SUM1:s034:p0122 |
+| [SPR1](../readings/AFS_SPR1_DEEP_READING.md), synopsis | Nazuna is called “a twelve-year-old” | She turns twelve in this year (SPR1:s013:p0249) |
+| [SPR2](../readings/AFS_SPR2_DEEP_READING.md), on Kōbai and Shungetsu | Shungetsu “carries across his face the scar of the knife meant for Kōbai” | He has a large scar across his face (SPR2:s016:p0096), and Kōbai was once nearly stabbed (SPR2:s016:p0064). That the one comes from the other is an inference |
+| SPR2, on the captor's speech to Nadeshiko | The reading gives the speech and calls it false, without the child's answer | Under it Nadeshiko, who has been struck, can only nod, trembling (SPR2:s029:p0581–0585) |
+| SPR2, on Mikami and the good guards | “Itechō strikes Rōsei for endangering strangers” | The first reason that the narration gives is the standing that Rōsei loses by using his power recklessly; the danger to others comes after it (SPR2:s029:p1238–1254) |
+| SPR2, AFS-SPR2-E024, on the threats at the window | The open threats appear to be mostly Sakura's | Itechō says outright that Mikami will be harmed if the code is withheld, says that no purity is owed to raiders, and says that he would rather show Misuzu hell than let her choose (SPR2:s036:p0078, p0094, p0100) |
+| SPR2, open question 8 | “the people who died at the villa” | No death at the villa is stated. Rindō leaves unanswered whether everybody there is safe (SPR2:s033:p0214–0215) |
+| SUM1, synopsis | Ayame first kills “at thirteen or fourteen” | At twelve or thirteen, counted from SUM1:s012:p0334–0336 and SUM2:s013:p0019 |
+| [DAWN](../readings/AFS_DAWN_DEEP_READING.md), “The end of the year” | The clan “has taken her parents” from Kaya | The parents may not live with her; they have rented a house nearby and visit her (DAWN:s039:p0056–0057) |
+| AUT2, on the gallery, and “Languages” | Leo fetches the interpreting device “under fire” | He leaves the barricaded room for less than a minute, although his comrades fear that he will be shot (AUT2:s033:p0171–0175). No shot at him is told |
+| AUT2, on the gallery | Liam sits “with his face to the wall” | He has curled up and hides his face (AUT2:s033:p0160, p0187, p0244) |
+| AUT2, on the first night at the headquarters | “Jude's own recollections will confirm” that he sold the information | They confirm that he had the branch attacked in the manner of the killers (AUT2:s024:p0329). That he was the seller stays a supposition (AUT2:s016:p0423, p0441–0442) |
+| AUT2, on Chloe and Louise at the ruin | Only Chloe is said to be free to help | Louise leaves with her, and Sakura presents both as helpers (AUT2:s044:p0145–0151, p0208) |
+| AUT2, AFS-AUT2-E032 | “The grown Nadeshiko of this future has not stopped believing what the little one believed” | This holds for the belief that her own feelings do not count (AUT2:s050:p0275–0278). The belief that misfortune comes when she is not good is spoken by the child in the dream (AUT2:s050:p0214–0221) and is not repeated by the grown woman |
+| [SUM2](../readings/AFS_SUM2_DEEP_READING.md), AFS-SUM2-E030 | Nadeshiko “hides behind Sakura”, and Rindō then “assures her that he loves her very much” | Between the two she shakes her head in refusal, and he lifts her up by force to make her look at him (SUM2:s036:p0104–0110) |
+| TWILIGHT, two passages on Ichizu's purpose, and the checkpoint, AFS-TWILIGHT-F42 | She “does not deny” or “admits” that she and Taiga hate “their fathers” or “both fathers” | She says it herself, and of the parents of each: 「うちと大河、それぞれの親を憎む気持ち」 (“the hatred that Taiga and I feel for our own parents”, TWILIGHT:s027:p0269) |
+| [TWILIGHT](../readings/AFS_TWILIGHT_DEEP_READING.md), AFS-TWILIGHT-E001 | “The later chapters give … to Kodachi Taiga the money”, cited to TWILIGHT:s033:p0120–0131 | The passage tells of loans to Nagumo and of a sum promised for success. That Taiga paid for the abduction of Kaguya is what Teruyuki supposes (TWILIGHT:s024:p0133–0136) |
+| TWILIGHT, AFS-TWILIGHT-E026 | Taiga “turns out to be someone who tied a girl's shoelaces” | The girl asks him to, and he objects (TWILIGHT:s029:p0007–0011). That he does it is not told |
 
 ### What had been read by the principal alone
 
@@ -144,7 +161,7 @@ The [architecture](../AFS_SYNTHESIS_ARCHITECTURE.md) provides for a review when 
 | Study of protective and directed bonds | READY | AFS-C013 only in its lowered wording. Knowledge must be kept apart from ignorance: “is not shown to know” |
 | Study of chronology, disclosure and focalization | READY | Dates obtained by calculation must be marked as such. The conflicts between the books stay unrepaired |
 | Monographs | READY for the 44 persons marked `QUALIFIED_PENDING` in the register | Each within the state and the gaps that the register names |
-| Reconstruction models | READY WITH BOUNDS after the monographs, for 33 persons, seven of them only within a named bound | Eight books, no performance, no translation. Tests cannot be blind, since the ledgers show every scene to an author who reads them, and in 24 of the 33 entries a passage of the scene named as a test had also served to find a rule. Five persons are known from one book only |
+| Reconstruction models | READY WITH BOUNDS after the monographs, for 33 persons, seven of them only within a named bound | Eight books, no performance, no translation. An author who reads the ledgers has seen every scene. A test therefore needs an author who works from a copy without the reserved scenes, and in 25 of the 33 entries a passage of the scene named as a test had also served to find a rule. Five persons are known from one book only |
 | Integrated synthesis | NOT YET | Waits for the reviewed studies, the portraits and the record of convergence |
 
 ## What a later author must know
@@ -165,3 +182,15 @@ A reviewer who had taken no part in the reading or in either check read this aud
 - The register changed the label of three models (Amane Ichizu, Kodachi Taiga, Evan Bell) and one of its reasons (Nagatsuki Reiko).
 
 The reviewer counted again the paragraphs, pictures, findings, words and pairs named here and found them right. The reviewer did not check the digests of the source files, the single results of the sample, or the statements on how the two earlier checks were carried out. The corrections made after this review were carried out by the principal and have had no second reader.
+
+## Acceptance of the three studies
+
+Each study was written in a context of its own and then reviewed by somebody who had written none of the three. The reviewer opened the Japanese text behind the statements and gave every finding a number. The author compared each finding with the text before changing anything and recorded the decision. The verdict on each first version was that it could be accepted after correction, and none was accepted as it stood.
+
+| Study | Findings: must / should / consider | Decision of the author | What changed most |
+| --- | --- | --- | --- |
+| Offices, cosmology and institutions | 12 / 24 / 14 | None rejected; three carried out in another form | The count of the conditions that the work needs, and the grounds for preferring one of the two readings |
+| Protective and directed bonds | 14 / 25 / 14 | None rejected; six in another form | The division of the ways in which people do harm, and the account of Nadeshiko and Rindō, to which the scenes in which he overrides her refusal were added |
+| Chronology, disclosure and focalization | 19 / 14 / 7 | None rejected; two in another form | The central argument. It had preferred one account of the form without counting; the count leaves that account a small advantage on one question only |
+
+The principal read the three corrected versions from beginning to end, compared them with each other and opened a selection of the passages behind the changes. No second independent review of the corrected versions has been made. The corrections to the two ledgers and the errata above that came out of these reviews and out of the reviews of the portraits were each checked in the Japanese text by the principal before they were entered.
