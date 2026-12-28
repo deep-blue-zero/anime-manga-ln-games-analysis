@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.26"
+version: "2.27"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "90002ad151a2572138c097af4dba781875206dd0"
+basis_commit: "ae1bcdc617402a8cb223cdee30b96879390754da"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -115,8 +115,9 @@ For the account of assignments see [the casino and the roof](ITEM_MISSION_AND_PA
 | [What the four can decide](synthesis/ITEM_TEAM.md) | The work of disagreeing with a friend. When can an objection change a decision and still leave someone responsible for it? |
 | [What can Frenda ask of Fremea?](synthesis/ITEM_SISTERS.md) | Two questions from a child, an errand and the future her sister can offer her. |
 | [Whose side is Mujinayama on?](synthesis/ITEM_HOUSEHOLD.md) | The same promise seen by two generations of heirs and a man who trusts his servant more than himself. |
+| [How many people does it take to speak for four?](synthesis/ITEM_GROUPS.md) | Two guards look at a door. Four officers fire one shot. Which of them can promise a life in return? |
 
-See [the six pairs within ITEM](ITEM_MISSION_AND_PAGE_LEDGER.md#the-six-pairs) for passages in both directions and [the decisions on these four studies](ITEM_MISSION_AND_PAGE_LEDGER.md#relationship-decisions-at-v07) for review, limits and links to the evidence.
+See [the six pairs within ITEM](ITEM_MISSION_AND_PAGE_LEDGER.md#the-six-pairs) for passages in both directions. Read [the decisions on the first four studies](ITEM_MISSION_AND_PAGE_LEDGER.md#relationship-decisions-at-v07) and [the further decisions on groups and other pairs](ITEM_MISSION_AND_PAGE_LEDGER.md#who-can-answer-for-a-friend) for review, limits and links to the evidence.
 
 ### Individual portraits
 
@@ -131,7 +132,7 @@ See [the six pairs within ITEM](ITEM_MISSION_AND_PAGE_LEDGER.md#the-six-pairs) f
 
 ### The V03 checkpoint
 
-For both the V03 portrait of Mugino and the study of capability at V07, read the qualification of what she could hear in [Fox and the second shot](ITEM_MISSION_AND_PAGE_LEDGER.md#fox-and-the-second-shot).
+For both the V03 portrait of Mugino and the study of capability at V07, read the qualification of what she could hear in [Fox and the second shot](ITEM_MISSION_AND_PAGE_LEDGER.md#fox-and-the-second-shot). For the opening of the V03 synthesis and later accounts of this scene, see [how many lives Fox offers](ITEM_MISSION_AND_PAGE_LEDGER.md#how-many-lives-does-fox-offer).
 
 At the V03 checkpoint the provisional portraits of [Mugino](characters/ITEM_MUGINO_MONOGRAPH.md), [Takitsubo](characters/ITEM_TAKITSUBO_MONOGRAPH.md), [Frenda](characters/ITEM_FRENDA_MONOGRAPH.md) and [Kinuhata](characters/ITEM_KINUHATA_MONOGRAPH.md) and the study of [voice and narrative access](synthesis/ITEM_VOICE.md) draw on closed V01–V03. See [production decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#q03a-first-portraits-and-voice) for independent checks, remaining obligations and update triggers.
 
