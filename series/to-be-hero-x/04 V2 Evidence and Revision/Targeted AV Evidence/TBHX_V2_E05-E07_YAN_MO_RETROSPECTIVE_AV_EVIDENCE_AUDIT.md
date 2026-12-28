@@ -4,13 +4,15 @@ artifact_type: evidence_audit
 generation: V2
 status: canonical
 scope: E05–E07 Yan Mo retrospective causal and institutional adjudication
-source_boundary: Targeted Mandarin WEB, original-speed sound with sampled moving image, native stills and signal tests per the companion formal audit §§15–20. Earlier written, still and attributed witnesses retain their stated limits.
-revision: AV-2026-12-21A
-last_updated: 2026-12-21
+source_boundary: Targeted Mandarin WEB, original-speed sound with sampled moving image, native stills and signal tests per the companion formal audit §§15–21 and E24 Z73–77. Earlier written, still and attributed witnesses retain their stated limits.
+revision: AV-2026-12-28I
+last_updated: 2026-12-28
 created: 2026-10-24
 ---
 
 # E05–E07 Yan Mo retrospective audiovisual evidence audit
+
+> **Current reading · AV-2026-12-28I.** Use §10 with §9 on Yan, MG and the excluded actor. The E24 return strengthens the evidence for access while leaving advance selection open.
 
 > **Current amendment AV-2026-12-21A.** Read the current causal decisions in §9. §§1–8 below record the 2026-10-24 assessment, including its then-current source limits and outstanding requests. Where evidence has changed, the amendment governs.
 
@@ -115,3 +117,12 @@ Use the [formal audit](TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§15–
 | Defining the result | E07 W1338–1362, §18.6 | **REVISE** the scope of institutional attestation. The report attributes consolidation to the Commission. The broadcaster then draws the death inference. This second step needs the evidence of who survives. Neither clause concerns the brothers. |
 
 **Why preserve adaptation?** Consider the difference between the circuit, the introduction of a weapon, and the demand for a signature move. Xia names Shang as designer of a circuit. At the car we can tie a weapon to a threat from inside it. At the contest it takes other people to discover, repeat and enforce an expectation. The first distributes credit. The second concentrates responsibility without giving the instigator control over recognition at the scene. The third turns many people into effective participants without giving them a common intention. Treating all three as the realization of one will would erase precisely the differences that let us place the responsibility (`P2-CR-CH16/I13/CH03/I05/M05`, GAV-09–19, AV-D02/04/07).
+
+## 10. A chance Yan could see
+
+**[Formal §§21.2–8](TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) and [E24 Z73–77](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md).** Compare four views of the same candidate. E05 W177.500 what he is prepared to put on a form. W740.750 a tablet and a voice striking off the zero. E06 W1030.500 a file extending as far as the death of his parents, his means of support and an opinion of his character. E24 W1112.875 a name, birthday, district, height, score and the very job missing from the first document. The man looking up at the display has already been shown taking an interest in this very candidate.
+
+- **Strengthen exclusion.** The same words heard over the tablet match E07 W1290.288 in six consecutive comparisons. The returning view supplies Yan Mo. The announced vote delivered a tie for first to 2, 4 and 14. When the lights go down it is 4, Yang, who is out. Three invited judges, including Shang Chao, four people visible at the table, a quite different exercise of influence from another room. Keep Yan’s precise office, Shang's vote and the identity of the fourth sitter open.
+- **Separate two offers.** The stage notice makes an exception for some of the work. It also sells the prospect of sharing a stage with the man billed as the first hero to win the title X. The caller speaking to a man newly out of work offers to pay well and asks him to deliver a person. The later exchange with Yan on the phone differs by a classifier. Preserve the identification by context. No measured repeat of the dismissal's kind here. No name for the intended victim on that call. Retain §9 on the threat, weapon and ultimate disposal.
+- **Keep the other people's part in it.** At the shop the shock comes before the price in cups. Shang says it was he who asked Yan for the meeting (E06 W353–403). Xia asks for help with her brother well before any commercial use of an apparent power. The Commission closes the memorial plaza and its surroundings. The broadcast invites a prediction. Neither establishes that either institution can decide the contest. Compare the warning about excessive Trust attributed to E-Soul at that very memorial (E24 W1035.500, Z67, formal §21.10). The role alone can be identified.
+- **Revise the scale of the opportunity.** A score of zero is a reason for exclusion and an excellent way of knowing whose desperation to cultivate. Yan has the means to use it in both ways. He knows Yang wants to meet his rescuer. No dated access log, proof of who submitted a search, control over the number, guaranteed victim or unbroken plan from founding FOMO to the duel. Even the handshake by its sign is undated. See P2-CR-I05/I07/I13/CH03/CH16/R10.
