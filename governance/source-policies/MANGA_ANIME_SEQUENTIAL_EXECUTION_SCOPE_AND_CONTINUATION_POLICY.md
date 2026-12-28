@@ -2,12 +2,12 @@
 title: Manga / Anime Sequential Execution Scope and Continuation Policy
 artifact_id: MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY
 artifact_type: sequential_execution_scope_policy
-version: 1.4
+version: 1.5
 status: canonical
 generation: V1
 scope: corpus-wide sequential analytical execution authorization, continuation, checkpointing, recovery, and stop semantics
 created: 2026-08-27
-last_updated: 2026-11-15
+last_updated: 2026-12-27
 maintainer: ChatGPT + user
 source_boundary: "Operational governance for sequential volume, episode, chapter, event, route, commu, movement, and comparable analytical units across the Manga / Anime corpus"
 supersedes: null
@@ -296,6 +296,8 @@ sequential_execution:
 ```
 
 Projects do not need to reproduce these exact key names if an established architecture already stores equivalent state. Semantic recoverability matters more than identical YAML.
+
+The reconstruction evaluator and the PACTRIH assessor read `sequential_execution.run_state` from the entrypoint on `main`. While it is active, blocked or interrupted, they start no new judgment of the project's characters, so record completion promptly. For work the run state does not show, such as a reread on an unmerged branch, or to release characters whose evidence is settled, set the `character_evaluation` tag described in [Evaluation holds](../../characters/README.md#evaluation-holds).
 
 After each successful continuous transaction, advance `committed_high_water_mark` only after required canonical state has actually been written and verified.
 
@@ -590,6 +592,10 @@ This preserves user control for ordinary deep readings while making large sequen
 ---
 
 # Changelog
+
+## v1.5 — 2026-12-27 — Run state and character scoring
+
+- States that the reconstruction evaluator and the PACTRIH assessor wait while a run is unfinished, and links the `character_evaluation` tag that overrides this default. Execution modes, authorization and recovery are unchanged.
 
 ## v1.4 — 2026-11-15 — Multi-agent source reading
 
