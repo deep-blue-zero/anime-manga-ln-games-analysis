@@ -120,7 +120,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - `boss-document-20`: ANIME EPISODE: Subject-specific profile and observation ledger across Season 1 (E01-E24, E24 credits coda excluded), bounded by the states and limits each section declares.; continuity `to-be-hero-x-animated-series`
   - `boss-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
-  - [`tbhx-portrait-boss` — Literary portrait at the end of Season 1: His firm's account, the firing of Lin Ling, the broadcast accusation and attack](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_BOSS_CHARACTER_MONOGRAPH.md)
+  - [`tbhx-portrait-boss` — Literary portrait at the end of Season 1: His firm's account, the firing of Lin Ling, the payment claim on air and the attack](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_BOSS_CHARACTER_MONOGRAPH.md)
   - [`tbhx-recon-ledger-p29` — Character reconstruction evidence ledger, P29 observations](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p29-boss)
   - [`tbhx-spec20-p29` — 20 behaviour, personality and speech modelling reference, profile P29](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p29-boss)
 
