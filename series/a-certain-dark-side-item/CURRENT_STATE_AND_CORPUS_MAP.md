@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.11"
+version: "2.28"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,8 +13,8 @@ authority_scope: "Japanese LN routing, admission and transaction checkpoint"
 source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen terminal."
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
-last_updated: 2026-12-27
-basis_commit: "68d57894b5e927343a6d857333d4106c53174cd4"
+last_updated: 2026-12-28
+basis_commit: "953248b16177824f14783eba00a615948aaddcb3"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -43,6 +43,7 @@ sequential_execution:
   next_candidate_operation: NONE
   confirmation_between_units: false
   run_state: completed
+  evaluation_readiness: PENDING_ANALYSIS
 execution_profile:
   inspection_lanes: [TEXT, STILL_IMAGE]
   filesystem_read: VERIFIED
@@ -55,6 +56,8 @@ execution_profile:
 Canonical root and branch `series/a-certain-dark-side-item`. The sole narrative route is the original Japanese Dengeki Bunko light novel とある暗部の少女共棲 (A Certain Dark Side ITEM). On 2026-12-26 the owner commissioned an in-place migration, initiation, continuous V01–V07 reading and independently reviewed provisional products from closed units. The earlier strelka manga V01–V02 plan had no admitted narrative. Its provenance stays in the register. The page ledger keeps its ID and now indexes prose disclosure. No manga, franchise comparison, capability grade or cross-title ethical release is authorized.
 
 **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** No narrative was admitted at initialization. The independent reviewer examined the method, architecture, routing and day-one records against initiation. The principal accepted the review conditions and corrected title attribution, separated publication history from this map, specified occurrence coverage, independent passage selection and model sequencing. The paired foundation is accepted for this bounded run only.
+
+**Read the seven novels together in [Nothing left](synthesis/ITEM_SYNTHESIS_V07.md).** Four girls get rid of a man's body before dinner. He was a good cook. What else comes back after a perfectly finished job? This provisional reading through V07 contains spoilers, including the fiction after the afterwords. For individual studies and the corrections to the earlier readings, see [Provisional studies](#provisional-studies).
 
 ## Run ITEM-LN-20261226
 
@@ -85,11 +88,55 @@ Each linked reading owns its entry freeze, source verification, synopsis, contri
 | [V06](readings/ITEM_V06.md) | 2026-12-27. Includes the scene after the afterword. The carrier of a given message, the broker’s fate and the two seniors’ standing remain open. Fifty-two first portraits pending and four due for revision. Next freeze V07. |
 | [V07](readings/ITEM_V07.md) | 2026-12-27. Includes the scene after the afterword and a separate coda whose prospective action remains open. Keep the return call, the head’s independent action and the outcome at the wall unresolved. Fifty-six first portraits and four successors due at this boundary. No next source unit. |
 
+Read [A walk home](readings/ITEM_V07.md#a-walk-home) with [the correction about the empty train](ITEM_MISSION_AND_PAGE_LEDGER.md#hanano-and-the-empty-train). The searchers were mistaken about Hanano’s whereabouts.
+
 ## Provisional studies
 
-**Terminal studies.** The [scope and division of work](ITEM_SYNTHESIS_ARCHITECTURE.md#responsibilities-after-the-seven-readings), [completion audit and claims](ITEM_MISSION_AND_PAGE_LEDGER.md#after-the-seventh-reading) and [person directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) govern the provisional work at V07. The directory connects the sixty-three obligations to their original decisions and distinguishes the four completed V03 portraits from work due through V07. The seven dated readings remain the starting point for the Japanese evidence.
+**[Nothing left](synthesis/ITEM_SYNTHESIS_V07.md) · An integrated reading through V07.** The argument returns to a single problem. ITEM can arrange what a witness will see. How far can the four settle what that person will do about it? Try [what a family photograph can prove](synthesis/ITEM_SYNTHESIS_V07.md#what-the-driver-wanted), [a confession that defeats a plan](synthesis/ITEM_SYNTHESIS_V07.md#a-find), or [the case for putting the work first](synthesis/ITEM_SYNTHESIS_V07.md#the-time-left). The [decision on the integrated reading](ITEM_MISSION_AND_PAGE_LEDGER.md#what-a-witness-can-do) records the competing accounts, checks and conditions for reopening. The earlier synthesis keeps its own horizon.
+
+**Reading the seven accounts together.** Start with [the disputed passages](ITEM_MISSION_AND_PAGE_LEDGER.md#when-the-accounts-differ) for corrections to the readings, portraits and studies. In particular see [why Fox invokes Sarusa and Mugino remembers Shiratori](ITEM_MISSION_AND_PAGE_LEDGER.md#v03--two-debts-and-a-reprieve), [what a confession from Sakuya could have proved](ITEM_MISSION_AND_PAGE_LEDGER.md#v04--proof-and-protection) and [why it is hard to say which shot killed the manager of Invest Graph](ITEM_MISSION_AND_PAGE_LEDGER.md#v05--the-uses-of-a-warning). The earlier readings remain at their dates. These qualifications concern the interpretation of the same Japanese witnesses.
+
+**Terminal studies.** The [scope and division of work](ITEM_SYNTHESIS_ARCHITECTURE.md#responsibilities-after-the-seven-readings), [completion audit and claims](ITEM_MISSION_AND_PAGE_LEDGER.md#after-the-seventh-reading) and [person directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) govern the provisional work at V07. The directory connects the sixty-three obligations to their original decisions and distinguishes the four V03 portraits from the accepted work through V07. The seven dated readings remain the starting point for the Japanese evidence.
+
+### Four readings through V07
+
+| Study | Question and evidence |
+| --- | --- |
+| [Who can say the job is done?](synthesis/ITEM_TASKING.md) | A signature on a floor, a balance withheld and a killing arranged for its witness. |
+| [Who can finish Mugino’s sentence?](synthesis/ITEM_VOICE_V07.md) | Who speaks a familiar threat, what the next turn proves and what survives the loss of one syllable. |
+| [Why Mugino needs a second warning](synthesis/ITEM_CAPABILITY.md) | From the mistake at the laboratory to the two bombers. What can be learned from an attack that misses? |
+| [Who gets a next time?](synthesis/ITEM_ORDINARY.md) | Meals, gifts, games and invitations. Who has the time to lose an evening or to change a plan? |
+
+See [the four decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#four-specialist-decisions-at-v07) and the evidence and review section of each study. Read the ordinary life study with [the correction about the two shop workers](ITEM_MISSION_AND_PAGE_LEDGER.md#the-two-workers-in-the-car). The earlier essay on voice keeps its V03 horizon.
+
+For the account of assignments see [the casino and the roof](ITEM_MISSION_AND_PAGE_LEDGER.md#the-casino-and-the-roof) on the fates of Kawazakana and Kubota, Erina’s escape and the unnamed organizer of Private Gambling.
+
+### Institutions and relationships through V07
+
+| Study | Question and evidence |
+| --- | --- |
+| [The price of somebody else’s life](synthesis/ITEM_ECONOMY.md) | What is an employer buying when the reward is time, a hearing or a reason to live? |
+| [What the four can decide](synthesis/ITEM_TEAM.md) | The work of disagreeing with a friend. When can an objection change a decision and still leave someone responsible for it? |
+| [What can Frenda ask of Fremea?](synthesis/ITEM_SISTERS.md) | Two questions from a child, an errand and the future her sister can offer her. |
+| [Whose side is Mujinayama on?](synthesis/ITEM_HOUSEHOLD.md) | The same promise seen by two generations of heirs and a man who trusts his servant more than himself. |
+| [How many people does it take to speak for four?](synthesis/ITEM_GROUPS.md) | Two guards look at a door. Four officers fire one shot. Which of them can promise a life in return? |
+
+See [the six pairs within ITEM](ITEM_MISSION_AND_PAGE_LEDGER.md#the-six-pairs) for passages in both directions. Read [the decisions on the first four studies](ITEM_MISSION_AND_PAGE_LEDGER.md#relationship-decisions-at-v07) and [the further decisions on groups and other pairs](ITEM_MISSION_AND_PAGE_LEDGER.md#who-can-answer-for-a-friend) for review, limits and links to the evidence.
+
+### Individual portraits
+
+**Portraits through V07.** The [portrait directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) links all 63 qualified subjects to accepted provisional monographs and individual checks. Start with a question there or with [the decisions on the portraits](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07). The four V03 portraits below remain available at the earlier boundary.
+
+| The four at V07 | A question for the portrait |
+| --- | --- |
+| [Mugino Shizuri](characters/ITEM_MUGINO_V07_MONOGRAPH.md) | Who can make her reconsider a sentence of death? |
+| [Takitsubo Rikō](characters/ITEM_TAKITSUBO_V07_MONOGRAPH.md) | Who gets to learn the cost of her help? |
+| [Frenda Seiverun](characters/ITEM_FRENDA_V07_MONOGRAPH.md) | How long can she wait before she has to explain? |
+| [Kinuhata Saiai](characters/ITEM_KINUHATA_V07_MONOGRAPH.md) | How much can the girl assigned to be the shield choose for herself? |
 
 ### The V03 checkpoint
+
+For both the V03 portrait of Mugino and the study of capability at V07, read the qualification of what she could hear in [Fox and the second shot](ITEM_MISSION_AND_PAGE_LEDGER.md#fox-and-the-second-shot). For the opening of the V03 synthesis and later accounts of this scene, see [how many lives Fox offers](ITEM_MISSION_AND_PAGE_LEDGER.md#how-many-lives-does-fox-offer).
 
 At the V03 checkpoint the provisional portraits of [Mugino](characters/ITEM_MUGINO_MONOGRAPH.md), [Takitsubo](characters/ITEM_TAKITSUBO_MONOGRAPH.md), [Frenda](characters/ITEM_FRENDA_MONOGRAPH.md) and [Kinuhata](characters/ITEM_KINUHATA_MONOGRAPH.md) and the study of [voice and narrative access](synthesis/ITEM_VOICE.md) draw on closed V01–V03. See [production decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#q03a-first-portraits-and-voice) for independent checks, remaining obligations and update triggers.
 

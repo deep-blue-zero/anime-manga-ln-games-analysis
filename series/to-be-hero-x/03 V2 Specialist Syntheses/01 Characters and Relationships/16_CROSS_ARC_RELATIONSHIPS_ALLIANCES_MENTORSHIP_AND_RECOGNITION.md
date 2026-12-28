@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 16
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; canonical Specialists 06-15; targeted audiovisual and episode-specific motion evidence where those layers revise relationship interpretation; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, with E01–04 direct returns in LL4–9 and E11–12 returns in QR2–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; canonical Specialists 06-15; targeted audiovisual and episode-specific motion evidence where those layers revise relationship interpretation; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, with E01–04 direct returns in LL4–9 and E11–12 returns in QR2–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in formal §21, E23 U1–40, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-R01
@@ -126,6 +126,11 @@ governing_artifacts:
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md
+- TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
 - 07_YANG_CHENG_ESOUL_POMELO_AND_INHERITED_HEROISM.md
@@ -141,11 +146,13 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-27
-revision: AV-2026-12-27F
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 ---
 
 # Cross-Arc Relationships, Alliances, Mentorship, and Recognition
+
+> **Current reading · AV-2026-12-28I.** See [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) on a shared workplace, an earlier visit, two arms, two public accounts of a rescue, and what X and the dog can hear of one another.
 
 ## 0. Authority, scope, and reading rule
 
@@ -153,13 +160,15 @@ This is the final numbered Phase-3 character and relationship specialist synthes
 
 **Revision AV-2026-12-21C.** Read the opening arc with [LL1–11](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) and Specialist 06 revision 1.3, especially §§8–10 there. W counts seconds from Mandarin WEB start.
 
+**Revision AV-2026-12-28H.** [S4, S7–22, S25–29, S36–38 and S49–51](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) distinguish an offer to cultivate a god, a lesson, the private exchange between the veterans and the two photographs. See §§17, 37 and the account of search and shelter in the ruins.
+
 Its subject is not a hidden friendship network in which every important character secretly knows every other character. The source is more structurally interesting. It repeatedly shows that heroes are constituted through relations that may never become intimate:
 
 - a child believing an actor before the actor has power;
 - a rival preserving embodied memory against institutional substitution;
 - a singer giving a ruler access to another voice within herself;
 - a daughter reading a father through a notebook he never meant as public confession;
-- a dog recognizing a civilian's impossible intervention while the public recognizes only a new hero;
+- a dog recognizing a customer and then seeing the public likeness of the man who intervenes,
 - a crowd, platform, office, or Commission turning distributed action into one usable name;
 - a dead mentor, parent, friend, or predecessor continuing to shape the living after reciprocal revision is no longer possible.
 
@@ -255,9 +264,9 @@ The later episodes reveal that the isolation is partly formal and partly politic
 
 The cross-arc relation is often not direct friendship. It is causal inheritance.
 
-Smile teaches Original Nice how to understand a genuine smile. Shang De weaponizes Nice's aspiration. Smile's death becomes part of Nice's collapse. Lin later inherits the office without inheriting the friendship. X preserves Smile's pendant. A-Hu witnesses X's counter-history. The tournament then places these heterogeneous causal histories into one ranked space.
+Smile teaches Original Nice how to understand a genuine smile. Shang De weaponizes Nice's aspiration. Smile's death becomes part of Nice's collapse. Lin later inherits the office without inheriting the friendship. X holds a locket linking Smile to his family. A-Hu witnesses X's counter-history. The tournament then places these heterogeneous causal histories into one ranked space.
 
-Likewise, Queen inspires Luo Li without meeting her as mentor in the ordinary sense. Qīng later helps Queen revise her model of solitary authorship. Queen and Qīng then provide differentiated containment and restoration during the E20 catastrophe affecting Luo Li and Big Johnny.
+Likewise, Queen inspires Luo Li without meeting her as mentor in the ordinary sense. Qīng later helps Queen revise her model of solitary authorship. Queen and Qīng then share the work of restraint, search and protection during the E20 catastrophe affecting Luo Li and Big Johnny.
 
 The season's social ontology is therefore relational at two levels:
 
@@ -292,7 +301,7 @@ The relation preserves who acted, taught, suffered, cared, or was harmed. The re
 
 ### Consent and boundary
 
-Concern does not create unlimited access. Moon's exit, Luo Li's consensual transmitter, and Wang Yi's hospital restraint show different forms of boundary.
+Concern does not create unlimited access. Compare Moon's exit and Luo Li's explanation of the transmitter with the possibility of a gift at the hospital (R5, R24).
 
 ### Non-totalization
 
@@ -392,9 +401,9 @@ This is why the source's best relations often move between scales rather than ch
 
 Many characters cannot become socially legible alone. Another person acts as witness.
 
-Moon distinguishes Lin from Original Nice and restores his personal name. For Wreck both talk and the feel of a punch can betray a break beneath an apparently continuous exterior. Wolf Girl preserves Firm Man's vulnerability against monument myth. Xia Qing grounds Yang's E-Soul claim in conduct that predates fame. Luo preserves Qīng's ordinary fallibility; Qīng later acknowledges Luo's provenance. Nuonuo carries Luo Li's heroism and competence to Luo Tong. Little Johnny carries Big Johnny's family standing against monster classification. A-Hu preserves X's civilian anonymity while later receiving forbidden history. X carries counter-testimony about Zero into a field structured by the Commission's founding narrative.
+Moon distinguishes Lin from Original Nice and restores his personal name. For Wreck both talk and the feel of a punch can betray a break beneath an apparently continuous exterior. Wolf Girl preserves Firm Man's vulnerability against monument myth. Xia Qing grounds Yang's E-Soul claim in conduct that predates fame. Luo preserves Qīng's ordinary fallibility; Qīng later acknowledges Luo's provenance. Nuonuo carries Luo Li's heroism and competence to Luo Tong. Little Johnny carries Big Johnny's family standing against monster classification. A-Hu apparently keeps X's secret before being entrusted with a history he has reason to challenge. X carries counter-testimony about Zero into a field structured by the Commission's founding narrative.
 
-Testimony is not infallible. Witnesses can misunderstand, omit, protect through deception, or become part of a new simplification. A-Hu's podium answer protects X while erasing the neighborhood's distributed causality. X's history-space gives A-Hu unusually strong witness standing while remaining authored through X's power.
+A-Hu accepts sole credit. In the interval before the answer a hand and a snap give way to X in white by the vending machine. His anonymity survives too. Yet when challenged A-Hu says he wanted to protect Xinya (U35, Z48). A witness can have several people to answer to. X can give him another perspective on the history of Zero while retaining control of what he sees (Z58–65).
 
 Still, testimony performs a distinct relational function:
 
@@ -471,6 +480,8 @@ The Johnnies and Xinya/A-Hu provide two of the season's strongest personhood cla
 
 Little Johnny calls Da Qiang `我的儿子` before species, mechanics, legal status, or hero value are known. Xinya says `我们就是一家人啦` before A-Hu can protect the neighborhood, speak intelligibly to human institutions, or acquire rank.
 
+Xinya was also the delighted child in the circus seats (U3, U31). Even the sound of the exclamation returns. A spectator can have been part of the demand that kept the dog performing and a source of recognition larger than his act. She is the one whose father tells her what belief could do for him. Keep open what A-Hu could hear under the blindfold.
+
 Neither statement settles law. Xiao Qiang is a child when Da Qiang enters A-Sheng's household; he does not become an unsupported sole legal guardian. Xinya's taking in A-Hu does not establish a complete adoption or ownership structure. The ethical force lies elsewhere:
 
 > **Uncertainty about what a being is does not cancel the obligation to treat that being as someone.**
@@ -533,6 +544,8 @@ The cross-arc result is:
 
 This distinction prevents protective action from functioning as automatic moral absolution. Ghostblade's interposition changes his current trajectory; it does not complete accountability. Luo Tong's sacrifice confirms love; it does not erase the conflict over Luo Li's future. Institutions that protect society from catastrophic heroes do not thereby acquire unlimited jurisdiction over those heroes.
 
+Look again at the work being done behind Ghostblade. Little Johnny has his son in his arms. He helped arm his protector and he has also tried to get Big Johnny out of a restraint. A dependency on the man who killed his father can arise through cooperation in which Little Johnny already has a considerable part (E19 W1223–1249 and W1304–1337, [R8–9](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
+
 ---
 
 ## 14. Wang Yi/Nuonuo and Luo Tong/Luo Li: two paternal failures that should not be collapsed
@@ -550,6 +563,8 @@ Luo Tong is more publicly and institutionally present. He knows Luo Li as daught
 In E13 he names the failure himself. She would like to take his admission as grounds for continued nonintervention. When the same man turns up in Nuonuo's story he can apparently see right through another bad assignment. He can picture the young woman at reception in a technical post more readily than he can picture his daughter in a suit of armour. Nuonuo then defends him to the one person who can tell her how rarely she sees him (W775–784, W1118–1178, [RL6, RL8](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)).
 
 The reversal in E14 is expensive. Following Luo Li's example, Nuonuo has challenged a man with the power to get others to do what he wants. She has helped Luo Li beat him. She can now make a case for the girl to her father on the authority of a field test she questioned on the grounds that the tuning was unfinished. Listen for the one qualification. They **might** still be in danger. She has no such hesitation over whether Luo Li is a real hero (W528–547, W718, W1084–1119, W1227–1246, RL14, 17, 22–25).
+
+E19 W738–747 adds a relationship that runs the other way. For Nuonuo it was extraordinarily good fortune to find a friend who could recognize **her**. The Japanese captions supply hero and treasure. The Mandarin of this exchange praises Luo Li and names the luck of being her friend. It is to Luo Tong in E14 that Nuonuo actually makes the case for a hero (R5, RL25).
 
 Listen to Nuonuo speak over Luo Tong's `但是我` (“but I…”) at dinner. Luo Tong and Luo Li can dispute the food and talk about all the time he hasn't spent with her. What Nuonuo envies for an instant is the very opportunity to have this argument. Then Luo Li envies Little Johnny, who can say how little of the life she imagines has actually been his (E16 W812–880, W957–964, E18 W1290–1298, G16–17, J17).
 
@@ -571,7 +586,7 @@ The comparison blocks the generic category “overprotective father.”
 
 Several relationships begin when one party saves another.
 
-Liu Zhen rescues Qīng. The orphanage protects children. A-Sheng protects Da Qiang. Wang Yi rescues Zhang Lan and later tries to protect Nuonuo. Luo Tong manages risk around Luo Li. X intervenes for Nice, Smile, A-Hu, and others. Xinya takes A-Hu into her family.
+Liu Zhen rescues Qīng. The orphanage protects children. A-Sheng protects Da Qiang. Wang Yi rescues Zhang Lan and later tries to protect Nuonuo. Luo Tong manages risk around Luo Li. X intervenes for Nice and A-Hu. By the time the film shows him beside Smile the lethal blow has fallen (E22 S36–37, S42–43, S49). Xinya takes A-Hu into her family.
 
 Rescue creates genuine obligation. It can require material support, medical care, safety planning, or temporary unequal authority.
 
@@ -582,6 +597,8 @@ The orphanage director crosses the line because Qīng's continued sacred utility
 A-Sheng's guardianship of Big Johnny is comparatively person-preserving because concealment from research capture enlarges the child's time and relational world. Yet even this case does not prove that private family should possess final authority over public risk.
 
 Xinya's guardianship is mixed. She offers family before utility but also recruits A-Hu into a local political project using costume, media, and inherited Trust knowledge.
+
+Liu, too, must be seen from more than one direction. His face gives way to a mask above a green light in gold rings (Z88, compare J15, G14, RL27–28). He very likely answers Shindig in E14. His bargain with one desperate entertainer can stand beside his record with two girls. Neither girl's knowledge of this other role is established.
 
 The guardianship test is therefore:
 
@@ -619,17 +636,21 @@ Smile, Shang Chao, and Xinya differ greatly in maturity and method, but each off
 
 ### Smile and Original Nice
 
-Smile's pedagogy gives young Nice a criterion of affective truth. The later public Smile role becomes extracted labor, yet the original teaching remains genuine. Nice's attachment becomes destructive only when Smile is made the whole foundation of identity and grief is returned through institutional violence.
+Smile asks Nice to find his own reason to smile. Then he leaves. The photographer Wang, who has quite a different reason to want that expression, asks Nice to hold it for the picture. That brief overlap gives the teacher's departure its value. What Nice has learned can serve a public performance even where the performance is only a job (E21 W622–649, S9).
 
 ### Shang Chao and Yang
 
 Shang Chao makes infrastructure visible: suit, financing, networking, public strategy, technical support, and reinterpretation of the E-Soul role. He does not merely demand that Yang copy the veteran. He helps construct a role capable of becoming Yang's.
+
+This offer means more coming from one of the three judges. Shang's reported placements with the teams of both E-Soul and Cyan give some weight to his claim to know the business. Number four tied for first. The voice disqualifying a zero was Yan's. A hand outstretched at the table does little to settle Shang's vote. In the tea shop Shang Chao says he asked Yan to arrange the meeting (formal §§21.3, 21.6–7).
 
 His death complicates this openness. Support becomes posthumous obligation; Yang must decide whether continuing the role honors Shang Chao or lets the dead prescribe the future.
 
 ### Xinya and A-Hu
 
 Xinya's homemade hero theater is intrusive and aspirational. Its comparative legitimacy comes from family-before-utility, shared local risk, and A-Hu's ability to answer. The role becomes chosen when his reciprocal belief changes what her story means.
+
+The two already take turns exposing themselves to danger in the search for papers (U14–16). A-Hu charges before `01` lights up. Her hand opens as the axe fills the foreground (U29–32). Compare her little finger stirring and his gasp in the hospital. She asks for an account. He tells her who is waiting for her. Between them passes a short roll, hard to identify even as his gift of a place to go back to is unmistakable (U36).
 
 The common positive feature is not lack of influence. It is **future-opening influence**.
 
@@ -641,9 +662,9 @@ These mentors or co-authors create a possibility that the learner can inhabit di
 
 The season's destructive mentors are often emotionally sincere and diagnostically accurate.
 
-Shang De understands Original Nice's heroic aspiration, grief, insecurity, and relationship to Smile. He does not need to invent those traits. He narrows their acceptable outcome until Nice's flourishing means becoming the revenge instrument and perfect hero Shang De requires.
+Shang De is an astute reader of Nice’s insecurity about his place. The sight of him lifting Nice’s head to deliver a rebuke makes it hard to separate his knowledge of aspiration from his command of its rewards. Just how much he knows of Nice’s debt to Smile or the grief to come is open (E20 R12, E21 S9–10).
 
-Yan Mo recognizes Liang's extraordinary endurance and pain-bearing capacity. He offers godhood as the answer to humiliation. The recognition is precise and projective: Liang is valuable because his wound can carry Yan Mo's Zero politics.
+Yan Mo recognises extraordinary endurance. Liang asks if becoming Zero will give him authority to clear out everyone he despises. What he receives is a promise to make his name known. Teacher and pupil can have different projects for the same capacity (E21 W245–285, E22 W145–177, S4, S22).
 
 The orphanage director recognizes Qīng's capacity to inspire hope and genuinely values helping children. His care becomes possession when Qīng's refusal threatens his self-concept and institution.
 
@@ -673,7 +694,7 @@ They provide:
 - crisis response;
 - access to public recognition.
 
-Those are real goods. Yang cannot become E-Soul through private sincerity alone. Luo Li's technology depends on laboratory infrastructure and material very likely connected to the wreck (RL7, RL26). Qīng's public re-authoring uses DOS resources. A-Hu's rank creates protection and social audibility.
+Those are real goods. Yang cannot become E-Soul through private sincerity alone. Luo Li's technology depends on laboratory infrastructure and material very likely connected to the wreck (RL7, RL26). Qīng's public re-authoring uses DOS resources. A-Hu can speak to the press before the report of his rank. He can also be photographed there with the answer already on the wall.
 
 The danger is that opportunity becomes debt.
 
@@ -724,9 +745,11 @@ Many stories treat separation as proof that love failed. *To Be Hero X* repeated
 
 Xiao leaves with her luggage. The transmitter stays behind. At the beach Lin holds it out. The attack comes while they are still apart and the overhead view leaves it with him (E02 W1232–1278, E04 W1432–1455, LL6, LL9). The offer matters because he might put a choice in her hands. Her ability to exercise it matters just as much. Calling the return complete would make his willingness to help the end of her story.
 
+The final montage lets a hand close. Lin reaches for a falling Nice and comes up holding Moon's hand. Xiao's hand is empty above her bracelet. Red on Lin, then the blue palm of the successor's E-Soul armour at the water's edge. Its wearer is now the strongest candidate for the blow. The armoured hand could be reacting to the injury. A blade meets the arm over the same surf. As with the hand on the roof, the episode could be using a gesture to get from one place to another. Withhold an eyewitness role for Wang Yi (Z80–81). A FOMO reader will use Xiao's name to joke about a fourth death. Trust that voice on the difficulty of believing these stories again, never on a number of deaths (Z108).
+
 Qīng's escape from sacred utility does not require denying that people cared for her or that her gift helped. It requires separation from the structure that made care conditional on continued service.
 
-Wang Yi's hospital withdrawal is a modest late example. He approaches, leaves flowers, and does not force entry. The act is incomplete, but it accepts that paternal motive does not automatically grant access.
+Consider a less certain case. The cut from Wang Yi passing flowers to Wang Nuonuo with Zhang Lan suggests that the bouquet on a cart might be from him. It never puts him in the room. The scene allows the possibility that concern might find expression without claiming access. It cannot establish that he stood at the door and chose separation (E20 W1328–1346, R24).
 
 X repeatedly uses enormous power to terminate encounters and leave rather than install permanent jurisdiction.
 
@@ -754,7 +777,7 @@ Rescue becomes technical collaboration, testimony, solidarity, and mutual risk. 
 
 ### X and Smile
 
-Smile recognizes X privately, asks for identity change, and can receive refusal. The friendship gives X an existence outside worship and makes the pendant a memorial object rather than generic evidence.
+Smile can ask X to change identities and get a flat refusal. They go on eating. By the time Smile asks his friend to judge his unhappiness the listener appears to have fallen asleep. The refusal of overtime is easy for the friendship to absorb. Finding out just how much the job has cost the visitor proves harder (E21 W920–1085, S12–15).
 
 Friendship is not automatically equal or sufficient. Wreck's derivative dream becomes debt. Shang Chao's death burdens Yang. Nuonuo's future remains uncertain. Smile's recognition cannot prevent catastrophe.
 
@@ -854,7 +877,7 @@ Queen and Bowa expose one another's blind spots without resolving rivalry.
 
 The Commission correctly recognizes a catastrophic-risk problem around X but collapses capacity into future guilt.
 
-A-Hu threatens X, preserves his secret, confronts rather than silently disposes of him, shares danger, and receives forbidden testimony.
+A-Hu wants X to withdraw, threatens to expose him and denies disclosing his identity. He can still hear a case from someone he was prepared to kill.
 
 The positive feature is not niceness. It is preservation of answer.
 
@@ -868,9 +891,9 @@ This form matters in a world where friendship can become worship and care can be
 
 The X/A-Hu relation contains threat, secrecy, political disagreement, shared exposure, and selective disclosure.
 
-A-Hu begins E24 willing to support preventive assassination. X challenges the institutional narrative and A-Hu's public singularization. A-Hu preserves the civilian identity. He protests procedural violation. X buys him a drink and later chooses him as witness to suppressed history.
+Zac asks how A-Hu will win. The word for assassination comes after the cut back to the ledge. The answer begins over Zac with “beforehand”. He may have heard the rest. No evidence that X knows of the plan. X catches A-Hu following him. A threat, a breach and very soon a protest about the identity of their assailants (Z8–17). The dog can be useful on his own terms when he bites and on X's when X throws him at another man (Z32–33). He has very good reason to ask who is entitled to use whom.
 
-Neither yields complete authority.
+X offers him a drink and drinks from both cans. X accuses him of losing the initiative. A-Hu says he lied to protect Xinya. His account of the history of Zero prompts A-Hu to try the history he already knows against it (Z42–48, Z63). And X, in the end, is prepared to name himself among the pieces moved about by fate (Z93).
 
 A-Hu does not become a follower. X does not become safe merely because A-Hu hears him. The relation remains asymmetric because X possesses overwhelming world-state capacity and authors the historical environment A-Hu experiences.
 
@@ -910,24 +933,17 @@ An alliance becomes dangerous when strategic necessity suspends the standing of 
 
 The strongest emergency collaborations do not require every participant to perform the same function.
 
-Queen creates a bounded rule-domain. Lucky Cyan supplies restorative protection. The Johnnies contribute family-centered care and bodily intervention. X may interrupt representational conditions rather than overpowering through equivalent force. Luo Li contributes engineering and interposition. Nuonuo contributes technical collaboration and testimony.
+Queen creates a bounded rule-domain. Lucky Cyan searches and gives shelter. The Johnnies contribute family-centered care and bodily intervention. X may interrupt representational conditions rather than overpowering through equivalent force. Luo Li contributes engineering and interposition. Nuonuo contributes technical collaboration and testimony.
 
 These scenes model **differentiated alliance**.
 
+Some of the work crosses these categories. Queen still has a hand on Big Johnny while she gives Qīng the task of finding his father. Qīng raises her thumb from the shelter before the field recedes. If that is a signal to Queen, the power to impose a rule and information about when to end it reside in different hands (E20 W1161–1225, R22–23).
+
 A weak coalition narrative reduces everyone to one metric: who delivered the final blow, generated the greatest Trust, or held the highest rank.
 
-A stronger model preserves contribution types:
+A stronger account distinguishes containment and protection, search and shelter, testimony, technical support, route-finding, public exposure and ordinary presence.
 
-- containment;
-- protection;
-- restoration;
-- testimony;
-- technical support;
-- route-finding;
-- public exposure;
-- ordinary presence.
-
-This matters because singular hero narratives repeatedly erase distributed action. FOCUS turns A-Hu's neighborhood victory into one heroic body. Rankings convert heterogeneous labor into one ladder.
+This matters because singular hero narratives repeatedly erase distributed action. FOCUS credits media exposure and a dog's help. At the podium the defeat of an entire organization has already been made the work of one hero (U34–35). Rankings convert heterogeneous labor into one ladder.
 
 A legitimate alliance must preserve provenance well enough that coordination does not become appropriation.
 
@@ -951,6 +967,8 @@ The circle therefore differs from both hierarchy and therapy-as-authorship.
 
 The timing of care matters. Little Johnny can leave the parcel without getting an answer. Liu Zhen can get a hearing before we know what he will tell her. The door opens when Queen calls him back. In the hospital it takes several cuts for us to see her return the embrace. And on the road she has barely begun to tell Qīng what the other voice said when the journey is interrupted (QR7 and QR11). It is possible to respond late, partially, or in a form the other person cannot yet use. Lasting repair remains open.
 
+Qīng and the girl who will be Queen touch fingertips as children in what is very likely the Liu home (Z87). The brief contact adds a shared past without requiring either to remember it. Even what the two do together now, before Queen finishes speaking, exceeds what she could tell anyone about Qīng from her father's report.
+
 ---
 
 ## 32. Distributed care prevents the savior from becoming sovereign
@@ -961,7 +979,7 @@ The orphanage director's helper identity depends on Qīng's continued sacred rol
 
 Distributed care weakens that monopoly.
 
-Queen/Qīng/Johnnies is one example. Glimmer Lab's technical network is another. Yang's hero formation involves Yòuzi, Xia Qing, Shang Chao, equipment, and public support rather than one master. A-Hu's local victory belongs to Xinya, neighbors, X, FOCUS, and A-Hu.
+Queen/Qīng/Johnnies is one example. Glimmer Lab's technical network is another. Yang's hero formation involves Yòuzi, Xia Qing, Shang Chao, equipment, and public support rather than one master. Compare what the neighbours, Xinya, X and A-Hu do with the credit FOCUS claims for the media (U34–35).
 
 When care is distributed:
 
@@ -984,12 +1002,12 @@ Several objects preserve relations when public narrative or death would otherwis
 - Qīng and Luo's guitar/music carry shared work, aspiration, and ordinary life.
 - The crash recorder returns anonymous passengers to particular voices.
 - Ghostblade's notebook gives Nuonuo an authored trace that surveillance alone could not provide.
-- Smile's pendant preserves family provenance beneath public Smile and Fear-Smile.
+- two lockets bring Smile's household into view, first at supper and then in a bargain over rank,
 - Wreck's embodied memory functions almost like a living archive of Original Nice.
 - Photographs preserve family asymmetry and ordinary history.
 - X's coin preserves a remembered origin story that later becomes revisable.
 
-Objects are not inherently truthful. They can be stolen, marketed, edited, or made into evidence for someone else's project. Liang weaponizes the pendant. FOMO turns authentic traits into brand property. The coin can become a false beginning.
+Objects are not inherently truthful. They can be stolen, marketed, edited, or made into evidence for someone else's project. Liang uses the second photograph to make a threat credible (S17). FOMO turns authentic traits into brand property. The coin can become a false beginning.
 
 Their positive function depends on relational interpretation.
 
@@ -1009,7 +1027,7 @@ The minimal request for a nod meets a rush of family imagery. The effort at soun
 
 Nuonuo experiences an absent father whose motives must be reconstructed from surveillance, protection, and traces. Little Johnny's talkativeness functions as a foil because it exposes how much relational meaning depends on interpretable standing.
 
-X's secrecy is more strategic. It preserves civilian space and protects against public totalization, yet it also leaves institutions and publics to imagine catastrophic intent. A-Hu's preservation of that secrecy becomes a meaningful trust act.
+X's secrecy is more strategic. It preserves civilian space and protects against public totalization, yet it also leaves institutions and publics to imagine catastrophic intent. A-Hu's apparent discretion matters even with something to gain from keeping control of a secret. A picture of him with X appears on a Commission screen under the denial. No guarantee of live surveillance (Z17–19).
 
 The season does not prescribe maximum transparency.
 
@@ -1030,8 +1048,8 @@ Several decisive identity acts are also relational speech acts:
 - Little Johnny says `我的儿子` before classification.
 - Xinya says `我们就是一家人啦` before utility.
 - A-Hu says `我要成为`, choosing a future rather than declaring total essence.
-- X says `来看看`, inviting witness rather than demanding belief.
-- X's `准点下班` marks the boundary where public role stops.
+- X says `来看看` (come and see), inviting A-Hu to witness a different history (Z58–65).
+- In two parts X answers him about defying fate and `准点下班` (clocking off on time). He is still on the platform. He can set a limit even where the viewer cannot see him leave (Z109–114).
 
 Language can assign role and preserve answer at once. The relevant contrast is not role-name versus legal name. It is fixed equation versus revisable relation.
 
@@ -1048,7 +1066,7 @@ It preserves:
 - A-Sheng's teaching that sorrow need not be denied;
 - Qīng's musical and testimonial relation to Luo and the passengers;
 - Nice's genuine attachment to Smile;
-- X's recovery of Smile's pendant;
+- the cord and closed disc in X's hand, probably the piece Liang placed on Smile (S50),
 - Luo Li's continuing relation to Luo Tong's science and sacrifice;
 - Yang's memory of Shang Chao.
 
@@ -1073,17 +1091,17 @@ The question is whether the dead remain recognizable or become a command that ca
 
 Nice and Smile form the decisive counterexample to any claim that being truly seen will save the person.
 
-Smile is Nice's `信仰`. The attachment alters Nice's conduct. Nice disobeys Shang De's timing in an attempt to protect Smile. Smile's death produces unmistakable grief.
+Smile tells a boy that even a simple smile can sustain him. The teacher is talking about his own faith. The boy answers with his face. The adult Nice breaks the order to wait and injects Liang, very likely in an attempt to spare his teacher (S8, S25–27).
 
 None of this defeats the surrounding system.
 
-Nice still uses the Fear weapon. Liang redirects it. Smile dies. Grief becomes retaliation. Nice returns to institutional capture and later collapses.
+The weapon remains Shang De’s. The Fear that Liang returns splashes Nice and Smile. The cut hides whether Smile stepped into its path. Liang kills Smile. One spectator reports seeing Nice hit Liang. Another accusation pairs the blow with Nice’s earlier apparent inaction. What can look like revenge to a viewer who knows the history looks like unprovoked violence to someone at the rail (S28–29, S32, S36–39).
 
 The same limit appears elsewhere:
 
 - Luo helps Qīng but cannot remove DOS, public need, or the crash.
 - paternal love motivates Wang Yi but does not provide Nuonuo a father.
-- X's friendship with Smile preserves memorial provenance but cannot restore him.
+- X holds a family object without restoring Smile or answering Nice's grief (S49–50),
 - Xinya's family relation cannot prevent A-Hu's rapid institutional recruitment.
 
 Recognition is therefore a condition of personhood, not an omnipotent rescue technology.
@@ -1112,7 +1130,7 @@ It totalizes when:
 - Ghostblade becomes silence;
 - A-Hu becomes singular Civilian Hero;
 - X becomes god or catastrophic target;
-- Zero becomes Demon King without heroic origin.
+- the Demon King's defeat remains easier to tell than the hero's rise (Z63–67).
 
 The public is not one moral subject. It receives selected images through institutions and then feeds material power back into bodies and roles.
 
@@ -1157,7 +1175,7 @@ The cross-arc institutional standard is therefore relational:
 
 Hero images repeatedly conceal the people whose work makes the visible bearer possible.
 
-Wreck supplies antagonistic labor to Nice. Xiao supplies romantic labor. Juān jiě supplies management and coercive continuity. Shang Chao supplies technical, financial, and narrative infrastructure to Yang. Nuonuo supplies engineering and testimony to Luo Li. Luo and music supply Qīng's counter-history. Neighborhood mutual aid, Xinya, X, and FOCUS supply A-Hu's local victory. Public rankings compress all of this into one hero body.
+Wreck supplies antagonistic labor to Nice. Xiao supplies romantic labor. Juān jiě supplies management and coercive continuity. Shang Chao supplies technical, financial, and narrative infrastructure to Yang. Nuonuo supplies engineering and testimony to Luo Li. Luo and music supply Qīng's counter-history. A-Hu owes much to the neighbours, Xinya and X. FOCUS credits exposure in the media with stopping the abuse (U34). Public rankings compress all of this into one hero body.
 
 When hidden labor disappears, relationship disappears with it.
 
@@ -1179,7 +1197,7 @@ Trust can arise from sincere care, false attribution, public spectacle, inherite
 
 Neither metric directly measures whether a relationship is reciprocal or ethical.
 
-Circus children strengthen A-Hu without recognizing him. Public Trust stabilizes Nice while Original Nice becomes less able to answer the role. Qīng's helpfulness produces sacred obligation. Smile's affective gift becomes compulsory labor. A-Hu's protective lie creates real Trust from incomplete causality. Zero's believers create godhood without constitutional legitimacy.
+The children who praise the clever dog seem to give A-Hu strength without recognizing his misery. Public Trust stabilizes Nice while Original Nice becomes less able to answer the role. Qīng's helpfulness produces sacred obligation. Smile's affective gift becomes compulsory labor. A-Hu accepts sole credit on camera. How much Trust, if any, the lie brings him remains open (U35–37, Z48). Zero's believers create godhood without constitutional legitimacy.
 
 Relationships nevertheless shape the mechanics.
 
@@ -1302,7 +1320,7 @@ The most destructive relations are not always based on hatred or deception.
 
 ### Shang De / Original Nice
 
-Shang De recognizes aspiration and grief, then defines flourishing as successful revenge labor.
+Shang De takes charge of a career. The use he has for a successful hero is revenge.
 
 ### Director / Qīng
 
@@ -1440,7 +1458,7 @@ Season 1 does not resolve:
 9. Nuonuo's medical and relational status after the ruins;
 10. Luo Li's grief, career, and continuing relation to Nuonuo;
 11. Big Johnny's legal status, self-articulation, and chosen-family recognition;
-12. Smile's surviving family and X's disposition of the pendant;
+12. The fate of Smile's family, the paths of the two lockets and what X does with the one in his possession,
 13. A-Hu's future accountability to Xinya, neighborhood, Commission, and X;
 14. whether X's coworkers learn his identity;
 15. a legitimate reciprocal constitutional relation between X and the Commission;
@@ -1458,11 +1476,11 @@ Season 1 spends twenty-four episodes asking what kind of relationship that belie
 
 Sometimes belief recognizes conduct before institutions do.
 
-Yòuzi sees Yang's heroism before E-Soul is secure. Luo sees Qīng beneath blessing and jinx. Nuonuo sees Luo Li's competence before formal authority. Xinya sees family and possibility before A-Hu can speak. Little Johnny sees a son before science sees a species.
+Yòuzi sees Yang's heroism before E-Soul is secure. Luo sees Qīng beneath blessing and jinx. Nuonuo sees Luo Li's competence before formal authority. Xinya sees family and possibility before she hears A-Hu speak. Little Johnny sees a son before science sees a species.
 
 Sometimes belief makes the wrong thing real.
 
-The circus strengthens a humiliating tiger-sign. The public stabilizes Nice while the bearer disappears. Smile's genuine warmth becomes compulsory output. A-Hu receives rank through an incomplete causal story. Zero becomes god because social efficacy outruns political judgment.
+The circus children cheer a clever dog. The man training him gets to play at taming a tiger (U2–3). The public stabilizes Nice while the bearer disappears. Smile's genuine warmth becomes compulsory output. A-Hu rises in rank amid competing public stories. Zero becomes god because social efficacy outruns political judgment.
 
 The decisive question is therefore not whether another person, mentor, family, public, or institution helped make the hero.
 

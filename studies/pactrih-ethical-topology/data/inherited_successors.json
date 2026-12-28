@@ -160,6 +160,38 @@
         "H": 3
       },
       "description": "Advertising worker abducted into a dead hero's role; helps steer public grief to free his partner, then gives up the role to act under his own name, for one person more than for the public (S1 E01–E04)"
+    },
+    {
+      "baseline_id": "baseline:kanon-shibuya",
+      "predecessor_id": "baseline:kanon-shibuya",
+      "assessment_id": "assessment:love-live-superstar:shibuya-kanon@television-anime~inherited-v12.r1",
+      "csv_character": "Kanon Shibuya",
+      "scores": {
+        "P": 8,
+        "A": 6,
+        "C": 7,
+        "T": 5,
+        "R": 6,
+        "I": 2,
+        "H": 1
+      },
+      "description": "Singer who sees people apart from their use and holds to fair play and to her teammates even against her oldest friends, yet presses past refusals she thinks mistaken and rarely examines her certainty about what others want (S1E01–S3E12)"
+    },
+    {
+      "baseline_id": "baseline:queen-to-be-hero-x",
+      "predecessor_id": "baseline:queen-to-be-hero-x",
+      "assessment_id": "assessment:to-be-hero-x:queen@animated-series~inherited-v12.r1",
+      "csv_character": "Queen (To Be Hero X)",
+      "scores": {
+        "P": 7,
+        "A": 6,
+        "C": 6,
+        "T": 8,
+        "R": 5,
+        "I": 2,
+        "H": 3
+      },
+      "description": "Reformer who means to write new rules for everyone and never governs; leaves friends' choices with them, wants no title handed to her and injures gravely only when attacked (Union Year 28 to the ruins)"
     }
   ]
 }

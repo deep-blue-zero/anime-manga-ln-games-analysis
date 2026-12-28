@@ -3,18 +3,20 @@ series: TBHX
 artifact_type: evidence_audit
 generation: V2
 status: canonical
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-28
+revision: READBACK-2026-12-28N4
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 scope: E13–E14 Gemini V1 receipt, claim adjudication, source-text corrections, and bounded formal evidence
-source_boundary: Supplied Gemini reports and derived Chinese/English witnesses, targeted native Bilibili stills, current claim authority, and separately supplied quote/name scans; initial intake without direct playback or audition. RL1–29 add Mandarin WEB 1× listening, sampled sequences, native images, signal tests, credits and local translation checks
+source_boundary: Supplied Gemini reports and derived Chinese/English witnesses, targeted native Bilibili stills, current claim authority, and separately supplied quote/name scans; initial intake without direct playback or audition. RL1–29 add Mandarin WEB 1× listening, sampled sequences, native images, signal tests, credits and local translation checks. RL18 includes the E11 and E18 identification controls at N4
 created: 2026-10-25
 evidence_id: TBHX-AV-E13-001
 ---
 
 # E13–E14 Gemini handoff audit
+
+> **Current reading · AV-2026-12-28I.** See [E24 Z87–89 and Z97](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Amend RL2 and RL27–28 for retrospective use. High confidence in the child watching Queen in E11. Two transitions from Liu’s face and glasses to the plate and the view of the staff under the cloak in E24 strengthen the identification of the figure answering Shindig. Keep the local pronouns and commissions open.
 
 ## 1. Decision and responsibility
 
@@ -436,12 +438,14 @@ Nuonuo is on the floor, free. She names Luo Li (W713.333), asks when she got the
 `c144` W724–770, `c145` W766–778. Running feet over the music of the field test take the news straight into the meeting.
 
 1. The man at the door is breathless, barely able to link the attack on Glimmer Lab to the multiple explosions (W728.583, 731.958). Luo Tong wants to know who and what about Lab Zero (`那零号实验室`, W737.667). The reply runs right across his last syllables. Their people are on the way. There's still little information. The official in white cuts in very evenly. Recover `事态紧急` (W742.417) before the request to those present to send heroes (W744.708).
-2. `偏偏这个时候出问题`, of all times for something to go wrong. The line sounds like a continuation by the official (JA166–168, DB B710.96–716.38). It runs over **Shang De** receiving a lit phone from a hand just inside the frame (W747.917), then both him and **Micky**, with the latter lifting his own phone as the tempo picks up (W748.583–750.917). Neither man's lips establish that reaction as his. No evidence in this shot for whom either calls.
+2. `偏偏这个时候出问题` (“of all times for something to go wrong”). The line sounds like a continuation by the official (JA166–168, DB B710.96–716.38). It runs over **Micky**, with a lit phone entering the picture at W747.917. The wider view puts him on the left, looking down, and **Shang De** on the right in red with a second phone (W748.583). It is Shang De who raises his to his ear (W750.917–751.250). Neither man's lips securely identify the speaker. The cut also allows the line to be taken as a reaction by Micky. No established handoff from another person, call direction, connection or recipient.
 3. **Zac** stands, raises an open hand and asks for permission to post on FOMO (W753.667). A brusque `省省吧` from beside him as he finishes the brand name. **Yan Mo**, phone already at his ear, wants less disorder, offers to contact Ghostblade and have him go over (`我联系默杀 / 让他跑一趟`, restore the second clause W760.167). Hearing a man in a position to intervene dismiss disclosure is valuable evidence. It falls short of a formal Commission ban or the fate of the post.
 4. The pause after the offer gives Zac a second chance. A buzzy pulse, a click. Restore the break after his light `看来`. `严格的管理还是做不到完美的控制` (W767.917, 769.458–771.625). Strict management still falls short of perfect control. Word for word back to the terms Yan Mo coupled in RL13, now driven apart. DB B736.57–742.53 loses that particular return.
 5. Music ebbs, a little tone and a very low, breathy voice stretched out over several seconds. Yan Mo's question is **why** Ghostblade would be talking to anyone else (`他为什么会跟其他人通话`, W773.917–776.125). His mouth looks shut as he looks down. Allow for inner speech. JA172–175 and DB B732.9 name a busy tone. The WEB phone at W774.958 and W776.875 shows `默杀`, `呼叫中…`, calling. It doesn't tell us who else might be on the line. Keep Nuonuo's earlier encounter and any later identification distinct.
 
 An emergency changes the price of the silence we heard at the start. It also lets the younger man come up with his retort. The problem of having people at one's disposal runs through both rooms.
+
+**Identification correction · N4.** Reverse the earlier assignment of the men in point 2. At E11 W986 the news names Shang De at the microphones. Compare hairline, strip of beard, tie and radiating pin. At E18 W1241.833–1244.500 Queen asks for Uncle Micky. The response belongs to the blond man with round lenses, dark high neck and chained pin beside Liu Zhen in rectangular glasses. Compare [J14–16](TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) for the independent distinctions and [04 §30](../../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/04_AGENCIES_COMMISSION_RANKINGS_MEDIA_RESEARCH_AND_POLITICAL_ECONOMY.md) for the meeting at E14 W728–777. High confidence in the two designs. A shared alarm provides ample reason to check separate phones. The later negotiation in E20 provides no record of a call here. See [the correction record](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_SPEAKERS_AND_STATE_BOUNDARIES_CHECKPOINT.md).
 
 ### RL19 · One success won't do (E14)
 

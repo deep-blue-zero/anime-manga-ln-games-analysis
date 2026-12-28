@@ -202,6 +202,39 @@ do_not_use_as_current_authority: true
 
 For compatibility with imported legacy metadata, an incomplete or absent quartet is classified as `UNCLASSIFIED_LEGACY`: useful as provenance but ineligible for `INCLUDED` or reviewed reconstruction. Newly authored or deliberately revised authority metadata must supply all four fields. A complete but malformed, contradictory, dangling, or cyclic authority surface is invalid, not legacy. A missing target is `MISSING`, not unclassified. Free text, filenames, timestamps, and recency cannot override these outcomes, and a validator never silently substitutes a successor for the named evidence path.
 
+### Literary-evidence marker
+
+`do_not_use_as_literary_evidence: true` says what kind of file this is. It marks a file that applies, tests or manages analysis instead of making the literary observations: a reconstruction model, method, validation record, checkpoint, audit or entrypoint. It is separate from the authority quartet, so a `canonical` file can carry it.
+
+The marker says nothing about whether a project is finished, and it holds nothing back. A project that wants scoring to wait uses an [evaluation hold](#evaluation-holds). A discovery row may cite a marked file if its provenance note says what the file is.
+
+A monograph, close reading, relationship study or evidence ledger normally should not carry the marker, because it makes the observations that other files cite. Only its project can tell whether the marker is a mistake, so an agent that meets one records a lead for the project. It neither edits the marker nor ignores it.
+
+### Evaluation holds
+
+The reconstruction evaluator and the PACTRIH assessor bind each judgment to the exact bytes of its evidence. When a project is still writing that evidence, every new unit can cost a reassessment. An evaluation hold asks both agents to wait. Discovery is unaffected: it enrolls and extends characters as usual.
+
+A project declares a hold in its canonical entrypoint, in the front matter or one fenced YAML block:
+
+```yaml
+character_evaluation:
+  state: HOLD        # HOLD or OPEN
+  reason: Independent Japanese reread in progress
+  release_when: The reread is integrated and the character files are revised
+  subjects:          # optional; without it the tag covers every subject
+    - example:alice@original-light-novels
+```
+
+- **Default.** For a subject the tag does not cover, the current reading run (`sequential_execution.run_state`) or multi-agent character pass (`macrp_run.pass_state`) decides. Active, blocked, interrupted and paused unfinished runs hold. Historical pause records are not current runs. The completion of source reading alone is not acceptance of downstream analytical evidence.
+- **Closeout receipt.** Set `evaluation_readiness` in the current `sequential_execution` or `macrp_run` block. The values are `PENDING_ANALYSIS` (including provisional synthesis or portrait work), `PENDING_AUDIT`, `PENDING_CORRECTIONS`, and `ACCEPTED`. The three pending values hold even when `run_state` or `pass_state` says completed. `ACCEPTED` does not override an unfinished current run. A changed or newly completed run must declare readiness; the repository integration audit checks the transition from the prior canonical entrypoint on main, including a relocated entrypoint. Already-completed legacy runs with the same run identity/boundary remain compatible. On any ongoing legacy audit/synthesis, the project's author must declare a pending readiness or explicit hold before new scoring; the queue does not guess status from prose or a draft PR.
+- **When to set `HOLD`.** Use it for work that neither run block shows and that will revise existing character evidence, such as an audit or revision after a completed run. The agents read only `main`. If the work lives on an unmerged branch, land the tag on `main` first. `release_when` is a human-readable, scoped acceptance condition, not executable text.
+- **When to set `OPEN`.** Use only for a deliberately bounded exception whose evidence is settled even though other work is unfinished; state the accepted evidence boundary and the reason, and list subject IDs when only those subjects qualify. It overrides ordinary run/readiness holds for its scope, not malformed declarations. `release_when` is then unnecessary.
+- **Release on accepted closeout.** The author records `ACCEPTED` in the same canonical routing update that records accepted analytical completion, dependent evidence and discovery reconciliation and the required audit/owner decisions. Clear or narrow any explicit `HOLD` whose `release_when` condition is satisfied in that same transaction; do not wait for a later character-file change or keep a stale tag. The PR must pass the existing integration gate before the updated declaration becomes visible on main. Both queues reread main and restore affected subjects to their ordinary priorities without a new evidence edit. Neither a green mechanical audit by itself nor the end of the source reading establishes analytical acceptance. The receipt is not evidence, a grade, an authorization of further work or an automatic publication decision.
+- **Who sets it.** The project's analysis author or the owner; not the scoring agents. Do not remove an unfinished current run or pending readiness declaration to release the hold; preserve it through accepted closeout, then it may be archived under the existing lifecycle.
+- **Errors.** A malformed tag holds the whole project (`MALFORMED_TAG`). A malformed or unrecognized present run/receipt, including a nonmapping block, nonstring state or duplicate current declaration, holds as `UNREADABLE_RUN_STATE`. A scoped `OPEN` never masks either error. Correct the declaration, not the grade.
+
+A hold stops new judgments. It withdraws nothing that is published or already in an open PR, and it does not stop the checks that keep published records truthful. The tag lives in the entrypoint and never in an evidence file, because changing an evidence file would itself make every assessment that cites it stale.
+
 ## Deterministic generation
 
 All v2 implementations use canonicalization profile `CHARACTER_INDEX_V2_C14N_1`:

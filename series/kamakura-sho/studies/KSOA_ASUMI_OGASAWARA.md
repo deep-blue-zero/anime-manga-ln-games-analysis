@@ -16,7 +16,7 @@ canonical_home: series/kamakura-sho/studies/KSOA_ASUMI_OGASAWARA.md
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-do_not_use_as_literary_evidence: true
+do_not_use_as_literary_evidence: false
 source_snapshot_commit: 9fee95813a8df8c19621001ae7cb1c9bc02f76bc
 reconciliation_commit: 089a2222e3147391a0d34471412b03c919803027
 previous_version_blob: fcce3dbf50210b83521d150de62fde386fdb352c
