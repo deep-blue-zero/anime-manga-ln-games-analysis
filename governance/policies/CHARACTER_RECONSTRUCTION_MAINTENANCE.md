@@ -120,9 +120,9 @@ The evaluator never depends on the discovery agent's private memory, checkpoint,
 A project can ask scoring to wait while it is still writing its evidence ([Evaluation holds](../../characters/README.md#evaluation-holds)). The queue applies this. It lists waiting subjects under `held` and the reason per project under `evaluation_holds`. Prepare no candidate, successor or backfill for a held subject, including a directed supersession.
 
 - Reconciling a claim to `STALE` goes on during a hold. That item carries an `evaluation_hold`, and its successor waits.
-- Drop a held subject from the deferred list. Changes are measured from the checkpoint, so a deferral kept through a hold could miss what changed meanwhile. The subject returns at its ordinary tier when the hold ends.
+- Drop a held subject from the deferred list. Changes are measured from the checkpoint, so a deferral kept through a hold could miss what changed meanwhile. The subject returns at its ordinary tier when the hold ends. If a held subject remains in an older deferred checkpoint, the queue derives `EVALUATION_HOLD_RELEASED_SINCE_CHECKPOINT` and reopens its work without relying on a changed evidence file.
 - A candidate already in the open PR when a hold begins stays there for the owner. Say in the PR description that its project is on hold.
-- Report the held projects and subject counts in the checkpoint. Report a `MALFORMED_TAG` as a lead for its project.
+- Report the held projects and subject counts in the checkpoint. Report `MALFORMED_TAG` or `UNREADABLE_RUN_STATE` as a lead for its project. A source-completed run with pending `evaluation_readiness` remains held. The accepted closeout routing transaction releases it to its normal queue priority; no new character-evidence edit is required.
 
 ## Standing selection authorization
 

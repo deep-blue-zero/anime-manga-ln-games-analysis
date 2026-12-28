@@ -169,6 +169,8 @@ def deferred_evidence_changes(
     row, at the checkpoint or now, are compared. A changed blob or a changed
     authority classification (including one caused by another artifact's
     supersession edge) returns the subject to the queue; unrelated files never do.
+    The release of a hold since the saved checkpoint is also a trigger even
+    if the cited files and discovery row are byte-identical.
     """
 
     now = {
@@ -176,8 +178,15 @@ def deferred_evidence_changes(
         for record in discovery
         if isinstance(record.get("analysis_subject_id"), str)
     }
+    deferred_subjects = set(deferred)
+    previous_holds = evaluation_holds(since_snapshot, {
+        subject: evidence_roots(since_records[subject]) for subject in deferred_subjects if subject in since_records
+    })
+    current_holds = evaluation_holds(snapshot, {
+        subject: evidence_roots(now[subject]) for subject in deferred_subjects if subject in now
+    })
     result: dict[str, list[str]] = {}
-    for subject in sorted(set(deferred), key=lambda value: value.encode("utf-8")):
+    for subject in sorted(deferred_subjects, key=lambda value: value.encode("utf-8")):
         current, before = now.get(subject), since_records.get(subject)
         if current is None or before is None:
             continue
@@ -190,6 +199,8 @@ def deferred_evidence_changes(
             and isinstance(item.get("repository_path"), str)
         }
         reasons: set[str] = set()
+        if subject in previous_holds and subject not in current_holds:
+            reasons.add("EVALUATION_HOLD_RELEASED_SINCE_CHECKPOINT")
         for path in sorted(paths):
             if _blob_fingerprint(since_snapshot, path) != _blob_fingerprint(snapshot, path):
                 reasons.add("EVIDENCE_BYTES_CHANGED_SINCE_CHECKPOINT")
