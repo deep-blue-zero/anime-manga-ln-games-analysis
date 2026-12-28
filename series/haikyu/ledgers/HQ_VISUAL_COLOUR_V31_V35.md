@@ -181,3 +181,34 @@ Arguments are in the [volume reading](../readings/HQ_COL_V34_READING.md); sectio
 | HQ-VX-0179 | i0060 | A hand in the hitter's pupil before he turns the ball away (extends HQ-VX-0154) | Here the look is right and the ball is dug | 4.3; 9 |
 
 No modality debt.
+
+## Volume 35
+
+Arguments are in the [volume reading](../readings/HQ_COL_V35_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V35 unless marked V01 to V34.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0186 | i0027–i0028; i0088, i0096; i0114–i0116; i0165 | Talks are printed later than they were held: Ukai's between the sets, Kenma's order, more of Kenma's time-out, Ukai's word to Kageyama | The reason comes after the play; at i0165 before it | Serial habit | 4.2; 4.5; 4.6; 4.9; 7 |
+| HQ-VF-0187 | i0047–i0048, i0175–i0176, i0181–i0182 | A sentence or a sound is completed after the turn: “but we know” and “even harder for you”, “make time” and “open”, the sound of the kick and the take-off (extends HQ-VF-0184) | The turn changes the side, the speaker, or word into act | Serial habit | 4.3; 4.9; 7 |
+| HQ-VF-0188 | i0092–i0093 | Kageyama's set and Hinata's jump on the right page, three blockers in the air on the left | Attack and answer are seen at one opening, without the delay of a turn | None | 4.5; 7 |
+| HQ-VF-0189 | i0182–i0183 | Two panels of shoes, then Hinata's body rising across two pages, with Kageyama's face at the edge; of the sound word only two white strokes in black frames are seen (extends HQ-VF-0179) | The height is larger than page and word | None | 4.9 |
+| HQ-VF-0190 | i0154, i0158, i0171, i0175 | Three pictures of Washijō, Kenma and Kageyama interrupt a run; Hinata getting up and running back is drawn several times in one panel | A thought costs a step; effort is shown as number | A second figure is the same person a moment earlier | 4.8; 4.9 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0134 | i0047–i0049, i0093, i0129–i0130, i0149–i0150 | Boxes and a balloon without a certain owner (HQ-D-0001): the text that passes from Nekoma to Karasuno, “caught”, the feathers plucked, the way to be made for Hinata | Open | 4.3; 4.5; 4.7; 4.8; 8 |
+| HQ-VR-0135 | i0092, i0120, i0137, i0147, i0149, i0157, i0158, i0164, i0175 | Readings that change the word: Karasuno read “those fellows” and “the team”, Hinata “the little one”, Sawamura slurred, “reception” read “this”, “attack” read “move”, Nekoma “our side”, “time” read “way” (extends HQ-VR-0132) | Such readings occur throughout the series | 6 |
+| HQ-VR-0136 | i0152, i0154, i0158, i0161, i0180 | 「助走距離/確保」 (“run-up distance / secured”) in heavy lettering five times, with one, two, three and four exclamation marks and at last with none | None | 4.8; 4.9 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0092 | i0078–i0079, i0084, i0178–i0179 | Black grounds under Yamaguchi's serve and its reception, Hinata's hit out, and the flight of the open set | Black also stands under reprinted panels and pictures of thought, i0105, i0115 | 4.4; 4.9; 7 |
+| HQ-VC-0093 | i0027–i0028, i0073, i0097, i0114–i0115, i0165–i0171; i0116, i0124, i0154, i0165 | Dark blue ground under what is not present; tinted balloons for remembered speech, violet, blue, red, yellow and green, one tint to a speaker within a scene | Grey ground does the same work at i0098, i0100, i0102 and i0104 | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0180 | i0001, i0103–i0105, i0127, i0129–i0130, i0147, i0169, i0184, i0186 | Cage and black feathers: bars on the cover, falling feathers, Hinata in the cage, an empty one in Kenma's hand, a bird beating in it, Kageyama in it, the cage burst with a crow above it, one feather (the words since V34 i0089) | The images belong to no one person; Kageyama's cage is a picture beside his own thought | 4.5; 4.7–4.9; 7 |
+| HQ-VX-0181 | i0084 | A hand in Hinata's pupil before he hits past it and out (extends HQ-VX-0179) | What he makes of the look is not given | 4.4; 9 |
+| HQ-VX-0182 | i0100, i0102, i0104, i0107 (V25 i0126–i0127), i0114 (V34 i0176), i0125 (the words of V34 i0191), i0145, i0148, i0168, i0181 (V25 i0076, i0087–i0093) | Earlier panels return beside a thought or an explanation (extends HQ-VX-0177) | The small panels of i0104 and i0114 are not traced one by one | 4.5; 4.6; 4.8; 4.9 |
+
+No modality debt.

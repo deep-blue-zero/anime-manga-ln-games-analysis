@@ -130,3 +130,37 @@ Text of the current view at the end of V33, replaced there under `HQ-TX-0034`, w
 - Profiles: Profiles between chapters stand in every volume except V21, V25, V26 and V32
 
 The sign ¦ stands for the border of a table cell.
+
+
+## Volume 35
+
+Arguments are in the [volume reading](../readings/HQ_COL_V35_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V35 unless marked V01 to V34.
+
+Witness HQ-WV-0035: identity VERIFIED, admission ADMITTED, SHA-256 `c8e98796f81077b66a3980ed317c1386266eb27edbf1cc464b511377ff46cb3c`, 213,654,103 bytes, all 195 images inspected on 2026-12-28 by the principal, the specialist and the reviewer, as 98 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0478 | i0001–i0006 | Cover, notice, title page, cast, story so far, contents | REVIEWED_MATERIAL | Cover: Kenma between two bars; title page: Kageyama |
+| HQ-PG-0479 | i0007–i0026 | Chapter 306 「照準」 (“Taking Aim”), with a sketch | REVIEWED_MATERIAL | Second set against Nekoma, from 0–1 to 4–6 for Karasuno |
+| HQ-PG-0480 | i0027–i0046 | Chapter 307 「粘り」 (“Persistence”), with a sketch | REVIEWED_MATERIAL | To 6–7 for Karasuno and into a long rally |
+| HQ-PG-0481 | i0047–i0066 | Chapter 308 「針と大剣」 (“Needle and Great Sword”), with a sketch | REVIEWED_MATERIAL | To 6–9 for Karasuno and a block that will not count |
+| HQ-PG-0482 | i0067–i0086 | Chapter 309 「誘発」 (“Induction”), with a sketch | REVIEWED_MATERIAL | To 11–15 for Karasuno and a hit that goes out |
+| HQ-PG-0483 | i0087–i0106 | Chapter 310 「鳥籠」 (“Birdcage”), with a sketch | REVIEWED_MATERIAL | To 13–15 for Karasuno; Karasuno's first time-out of the set |
+| HQ-PG-0484 | i0107–i0126 | Chapter 311 「おしまいの悲しみ」 (“The Sadness of the End”), with a sketch | REVIEWED_MATERIAL | To 16–18 for Karasuno |
+| HQ-PG-0485 | i0127–i0146 | Chapter 312 「照準・2」 (“Taking Aim, 2”), with a sketch | REVIEWED_MATERIAL | To 20–19 for Nekoma |
+| HQ-PG-0486 | i0147–i0166 | Chapter 313 「「諦めない」って口で言う程簡単な事じゃない」 (“‘Not giving up’ isn't as easy as it is to say”), with a sketch | REVIEWED_MATERIAL | From 21–21 to 22–21 for Nekoma |
+| HQ-PG-0487 | i0167–i0186 | Chapter 314 「最強の味方・2」 (“The Strongest Ally, 2”), with a drawn feather | REVIEWED_MATERIAL | 22–21 for Nekoma; the ball is in the air |
+| HQ-PG-0488 | i0187–i0189 | Two short comic extras | REVIEWED_MATERIAL | Outside the story; no evidence for the characters |
+| HQ-PG-0489 | i0190–i0192 | Credits, colophon, publisher's mark | NO_MATERIAL_ADDITION | |
+| HQ-PG-0490 | i0193–i0195 | Spine, flap with the author's note, covers of the book body | REVIEWED_MATERIAL | |
+
+No two files are identical; no exclusion, no unreadable page, no legibility debt. HQ-SG-002: the notice i0002 and the colophon i0191 name no page that the author has painted.
+
+### Moved out of the root view
+
+Text of the current view at the end of V34, replaced there under `HQ-TX-0035`, word for word, with links adapted to this folder.
+
+- Row of V31 to V34: HQ-COL-V31 to V34 ¦ HQ-WV-0031 to 0034 ¦ ADMITTED; all images inspected: V31 195 (12-28), V32 197 (12-28), V33 195 (12-28), V34 203 (12-28) ¦ ACCEPTED_AT_BOUNDARY (`HQ-TX-0031` to `HQ-TX-0034`)
+- Profiles: Profiles between chapters stand in every volume except V21, V25, V26, V32 and V34
+
+The sign ¦ stands for the border of a table cell.

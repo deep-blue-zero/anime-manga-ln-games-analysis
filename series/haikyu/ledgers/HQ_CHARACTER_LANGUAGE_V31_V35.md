@@ -420,3 +420,139 @@ Text of the current view at the end of V33, replaced there under `HQ-TX-0034`, w
 - State of Atsumu: Atsumu imitates what he finds cool (0371), finds the libero's weakness (0389) is held to the float by Kita (0407), and has wanted to let others hit since he was a boy (0413), and will set for Hinata some day (0434);
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 35
+
+Arguments are in the [volume reading](../readings/HQ_COL_V35_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V35 unless marked V01 to V34.
+
+### Identities
+
+No new person is named.
+
+**Name records.** HQ-SUB-125 Daishō is called 優, すぐる (Suguru), by a companion in the stand, i0055. HQ-SUB-186 Teshiro is called 球彦, たまひこ (Tamahiko), i0135; the balloon stands at Naoi.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0460 | Kenma | Sets out the evening before how Hinata's run-up can be hindered, orders a block of three, and says that hesitation is enough; is sad at the success; tires, sets on his way to the floor and goes on, i0096–i0104, i0114–i0115, i0124, i0133–i0135, i0147, i0155 | That he does not want what he does is the boxes' word (i0129); he plans willingly | REVEALED: success and sadness are said together | 3; 4.5–4.8 |
+| HQ-CS-0461 | Hinata | Runs out of the court and in again and scores; touches the net, hits out, is blocked by three; claims a serve and passes it; will not choose between receiving and hitting; slips on sweat, smiles, and rises alone at the end, i0019, i0065–i0067, i0085, i0093, i0109, i0125, i0156–i0164, i0180–i0185 | His face at i0125 is not explained; the last ball is not hit | REVEALED: the refusal to choose, in thought | 4.1; 4.3–4.6; 4.8; 4.9 |
+| HQ-CS-0462 | Kageyama | Serves an ace; finds Kenma's plan amazing and interesting; sees himself in a cage; asks whether Hinata can be used, and gives him time with an open set, i0056–i0058, i0167–i0178, i0183 | Which part of the thought belongs to the time-out is not marked | ACTION: his first own answer to the plan | 4.3; 4.9 |
+| HQ-CS-0463 | Nishinoya | Takes three claimed serves; finds that his receptions in front of Hinata serve Nekoma, and says it to all, i0015, i0037, i0088–i0089, i0099–i0101 | At first he had thought it chance (i0100) | KNOWLEDGE | 4.1; 4.2; 4.5 |
+| HQ-CS-0464 | Tanaka | Scores from the back row, past and off the block, and by an ace; swears in thought at how good Yamamoto is; hits in Hinata's place in the last rally and is blocked, i0022, i0035, i0052–i0053, i0071–i0074, i0116, i0159–i0163 | None | CONTINUED | 4.1–4.4; 4.8 |
+| HQ-CS-0465 | Azumane | Scores with an ace and two hits; is made to receive, is dug again and again and hits out, i0024, i0076, i0110, i0131–i0132, i0135, i0140–i0144 | His own reason for the last hit is not given | CONTINUED | 4.1; 4.4; 4.7 |
+| HQ-CS-0466 | Sawamura | Calls the ball that fell his own; passes high and gently; takes two claimed serves; finds himself cornered by Nekoma without despair; hits from the back row and is dug, i0028, i0033–i0034, i0054, i0069, i0113, i0136–i0137 | None | CONTINUED | 4.2; 4.3; 4.7 |
+| HQ-CS-0467 | Sugawara | Judges from beside the court; comes on to serve and sets for five hitters; thinks of how often Hinata's receiving has saved the team, i0016, i0034, i0149–i0153, i0156 | He sees Hinata free and does not use him (i0152) | ACTION | 4.8 |
+| HQ-CS-0468 | Tsukishima | Blocks the tired Kenma's attack; is stopped by Kuroo, whom he feels as big, i0134, i0139 | None | REVEALED | 4.7 |
+| HQ-CS-0469 | Yamaguchi | Calls himself a scaredy-cat and feels a start of joy at being sent in; his serve is passed by Fukunaga, i0077–i0080 | No point | CONTINUED | 4.4 |
+| HQ-CS-0470 | Kuroo | Jokes about Kenma, sees his sadness and his tiredness; calls the block back against Sawamura; equalizes, and stops Tsukishima, i0059, i0116, i0124, i0129, i0134–i0139 | None | CONTINUED | 4.6; 4.7 |
+| HQ-CS-0471 | Lev | Aims at the empty depth, and Hinata is free; crows at Hinata's miss; carries out a number and then hits unannounced from the back row; is held by Hinata against his knowledge, i0017–i0020, i0087, i0117–i0123, i0159 | Misses a hit and a serve, i0070, i0123 | CONTINUED | 4.1; 4.5; 4.6; 4.8 |
+| HQ-CS-0472 | Yamamoto, Fukunaga | Yamamoto must beat two, Tanaka and Fukunaga; Fukunaga turns his arm late, passes the floater, and serves by number, i0072–i0080, i0088, i0098, i0109, i0113 | What Fukunaga thinks of it is not given | REVEALED: Yamamoto's two rivals | 4.4 |
+| HQ-CS-0473 | Yaku, Kai | Yaku digs Azumane twice, and once stands where the ball goes out; Kai digs Tanaka and Sawamura, i0089, i0131–i0132, i0137, i0143–i0144 | That Yaku's place causes the miss is Bokuto's word | CONTINUED | 4.7 |
+| HQ-CS-0474 | Nekomata, Naoi | Credits a failed thought against mere doing; one suggests a change of setter, the other finds it early to be disappointed, i0020, i0036, i0135 | The answer “wait and see” has no certain speaker | CONTINUED | 4.1; 4.7 |
+| HQ-CS-0475 | Ukai Keishin | Gives a rule for serves in trouble; asks whether being marked is an ace's fate; tells Kageyama to have courage, i0027–i0028, i0108, i0165 | What the courage is for is not said | CONTINUED | 4.2; 4.6; 4.9 |
+| HQ-CS-0476 | Yachi, Shimizu | The one fears the lost set and is told to watch; the other sees in Hinata a face that she has not seen in a match, i0009–i0012, i0124 | None | CONTINUED | 4.1; 4.6 |
+| HQ-CS-0477 | Akane | Reckons for Nekoma and defends Hinata against two spectators, i0135, i0151, i0164 | None | CONTINUED | 4.7; 4.8 |
+| HQ-CS-0478 | Tendō, Goshiki | Divide persistence between defence and attack; Goshiki wants Hinata to do something and denies cheering, i0044, i0092, i0129–i0130, i0142, i0145 | That he is the speaker at i0129 is inferred from i0130 | CONTINUED | 4.2; 4.7 |
+| HQ-CS-0479 | Daishō, Bokuto | Daishō thinks that it may be Karasuno who will have to endure, and sees two men checked at once; Bokuto stops Yachi's fear and warns her of Yaku, i0010–i0011, i0045, i0055, i0144, i0156 | None | CONTINUED | 4.1–4.3; 4.7; 4.8 |
+
+### Directed ties
+
+| ID | From → to (updates nnnn) | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0478 | Kenma ↔ Hinata (updates 0467) | A bird in a cage whose end is sad; the other knows who shuts him in, says the name without anger, and remembers him turning away | i0104–i0105, i0124, i0148, i0154, i0156, i0164 | 4.5–4.8; 5 |
+| HQ-REL-0479 | Kenma ↔ Kageyama (updates 0470) | No word passes. The one infers what the other wants of Hinata; the other works out his plan and finds it interesting | i0102, i0115, i0167–i0169 | 4.5; 4.6; 4.9 |
+| HQ-REL-0480 | Kageyama → Hinata (updates 0469) | “Calm down more”; whether he can be used; a ball that gives him time; a grin | i0088, i0170–i0177, i0183 | 4.5; 4.9; 5 |
+| HQ-REL-0481 | Kuroo ↔ Kenma (updates 0475) | Demon king and nuisance in jest; a question about a face, and an answer | i0116, i0124, i0129, i0134 | 4.6; 4.7 |
+| HQ-REL-0482 | The team, Lev first → Kenma (updates 0472) | Fear said to his face; they carry out his numbers, and Lev does what the numbers do not provide for and is reproved | i0098, i0103, i0122 | 4.5; 4.6; 5 |
+| HQ-REL-0483 | Nishinoya → Hinata (updates 0405) | Receptions meant as help, found to close the other's way | i0015, i0088, i0099–i0100 | 4.1; 4.5; 5 |
+| HQ-REL-0484 | Sugawara, Sawamura, Tanaka → Hinata | A debt for many receptions; a free ball won for him; a scolding for a modest face | i0108, i0149–i0150, i0156, i0161 | 4.6; 4.8; 5 |
+| HQ-REL-0485 | Kageyama → Tanaka (updates 0468) | An apology for a low ball | i0163 | 4.8; 5 |
+| HQ-REL-0486 | Tsukishima → Kuroo (updates 0465) | The taller finds the other bigger, in thought | i0139 | 4.7; 5 |
+| HQ-REL-0487 | Yamamoto ↔ Tanaka (updates 0055) | One of his own kind at first sight, and so not to be lost to; each admires the other's play | i0072–i0074 | 4.4 |
+| HQ-REL-0488 | Yamamoto → Fukunaga | A second one whom he must beat, on his own side | i0075–i0076 | 4.4 |
+| HQ-REL-0489 | Lev ↔ Hinata (updates 0113) | Admires a block that does not count; “you got scared of me”, denied; is held by him against his own judgement | i0068, i0087, i0159 | 4.4; 4.5; 4.8 |
+| HQ-REL-0490 | Akane → Hinata | Defends an opponent: Nekoma work so that he cannot do his job | i0164 | 4.8; 5 |
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0409 | 道 (“way”), 助走路 (“run-up lane”), 近道 (“short cut”), 時間, read みち (“time”, read “way”) | Of effort; of the space of a run; Kenma's and Hinata's short cuts; Kageyama's time | i0049, i0100, i0118, i0147, i0150, i0157, i0175 | 3; 6 |
+| HQ-L-0410 | 籠 (“cage”), きゅうくつ (“cramped”) | Kenma of what Hinata should want to leave; Kageyama of the play | i0147, i0169 | 4.8; 4.9; 7 |
+| HQ-L-0411 | 羽, 翼, 捥ぐ (“feather”, “wing”, “pluck off”) | Boxes beside Kenma and over Nekoma; Kenma of the run-up (V34 i0089) | i0104, i0129, i0130 | 4.5; 4.7; 6 |
+| HQ-L-0412 | 面白い, 面白え (“interesting”) (extends 0399) | Kenma of Hinata, whose end would be sad; Kageyama of Kenma's plan | i0124, i0168 | 4.6; 4.9 |
+| HQ-L-0413 | 使う, 使える (“use”, “can use”) | Nishinoya: they use him too; Sugawara and Kageyama of Hinata | i0099, i0152, i0170 | 4.5; 4.8; 4.9 |
+| HQ-L-0414 | がんばる (“try hard”) | Hinata of what he can do; Kenma of what trying cannot do; dots at i0108 and i0115 | i0108, i0114, i0115 | 4.6; 6 |
+| HQ-L-0415 | 助走距離, 確保 (“run-up distance”, “secured”) | In V34 divided over several players (i0166), now Hinata's alone, five times | i0152, i0154, i0158, i0161, i0180 | 4.8; 4.9 |
+| HQ-L-0416 | 粘り (“persistence”) | The title of chapter 307; Goshiki gives it to both sides; the announcer of Nekoma | i0028, i0044, i0153 | 4.2 |
+| HQ-L-0417 | コミット (“commit”) | Kenma's order to three blockers | i0096 | 4.5 |
+| HQ-L-0418 | オープン (“open”) | Kageyama's call; Goshiki's name for the set; Yachi's memo | i0176, i0178 | 4.9 |
+| HQ-L-0419 | 魔王 (“demon king”) | Kuroo of Kenma's side, against his wish to fight strong bosses | i0116 | 4.6 |
+| HQ-L-0420 | 不可抗力 (“force majeure”) | Said to Hinata of the slip; he does not know the word | i0164, i0172 | 8 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0100 | Kenma and his team | An evening at the inn, with a board | A plan put to teammates as a wish; zones with numbers | i0097–i0098 |
+| HQ-O-0101 | Daishō, Mika | A seat in the stand | She sides with those who endure, he shows her the other side | i0045 |
+| HQ-O-0102 | Hinata | Wiping the floor with two helpers after a lost point | Does what is at hand, and smiles a little | i0163–i0164 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0093 | Kenma (extends HQ-MC-0090) | A plan explained, inferences about two others, sadness at a success, tiredness, a thank-you in the form of a reproach | What he feels after a match | NOT_ASSESSED for modelling |
+| HQ-MC-0094 | Kageyama | A chain of thought from the opponent's plan to a decision; interest; an apology | What he thinks of the unsuccessful quick at i0093 | NOT_ASSESSED for modelling |
+| HQ-MC-0095 | Hinata | A refusal in thought, two remembered rejections, a silent face, a joke, a smile after a slip | A word to a teammate about the plan | NOT_ASSESSED for modelling |
+
+### Moved out of the root view
+
+Text of the current view at the end of V34, replaced there under `HQ-TX-0035`, word for word, with links adapted to this folder.
+
+- Tie of Hinata to Kageyama: means to beat him;
+- Tie of Hinata to Kageyama: tells Kindaichi that he is all right (V25 i0062); does what he says only if convinced; finds “king” cool; asks him for his judgement and for the next ball;
+- Tie of Kageyama to Hinata: told him his fear, his rank below Oikawa and how to jump higher;
+- Tie of Kageyama to Azumane and Tanaka: once asked Azumane what to correct, now shouts at him; hears from him and Tanaka opposite wishes about being told;
+- Tie of Sugawara to Kageyama: signs and advice; asked for his real feeling;
+- Ties of Sawamura: blocks for Nishinoya's sake; sees Tsukishima exhausted and saves the ball behind him; wins in front of Tashiro, whose aim he kept; Ikejiri expects much of him;
+- Ties of Ennoshita: condemns his own relief;
+- Ties of Ennoshita: explains Kageyama
+- Tie of Nishinoya to Hinata: explains Hinata's jump by his certainty, which the two are not shown to hear;
+- Ties of Yamaguchi: Vouched for, spurs him on, takes back the word “uncool”; Tsukishima calls him, to Kuroo, a man who goes ahead of him (V34 i0032); a request for another chance, granted; Shimada gives him back his point to look at (V29 i0169–i0174); a contest of ten points
+- Ties of Tsukishima: asks Ukai for a method and to be put on again; a plan for Azumane; a cleared view, unannounced; “system” against “reading”
+- Ties of Tanaka, Aone, Koganegawa and Hyakuzawa, heads: Tanaka ↔ Amanai (0362, 0385, 0416), Shimizu (0415), Kageyama (0418); Aone → Hinata (0202); Koganegawa ↔ Kageyama (0351, 0359); Hinata ↔ Hyakuzawa (0343)
+- Ties of Tanaka, Aone, Koganegawa and Hyakuzawa, states: a proposal and a no on the first day; the last ball of the set; vowed to stop him; admiration for a machine; advice given to an opponent
+- Ties of Ushijima: Ushijima ↔ Hinata, Kageyama (0225, 0275, 0287 to 0289, 0328, 0350), → Kageyama (0112), ↔ Oikawa (0224) ¦ Means to beat the pair next time; is asked by Hinata what he thinks when he receives (V25 i0040); no use for a setter who does not serve him
+- Ties of Kageyama and Kenma, Nekomata and Ukai: an unspoken wish to learn; rivals at one table
+- Ties of Yaku, Shibayama and Lev: what a libero is; a fault not told during the match; “behind you”, understood late;
+- State, heading: **State at the end of V34** (HQ-CS; more in the partitions since V26).
+- State of Azumane: is dug, and admits a fear (0448).
+- State of Tsukishima: Tsukishima wished to fight to the end and told nobody (0252), asked for block practice (0288), was exhausted (0328),
+- State of Sugawara and Ennoshita: Sugawara stands by the attack (0231); he and Ennoshita, who trusts Tanaka (0187, 0386), look after the others' calm (0320, 0369).
+- State of Ukai: accuses himself (0290),
+- State of Kenma: and now runs, plays the last ball of the set over and asks Hinata to stay interesting (0442);
+- State of Ushijima and Tendō: Ushijima and Tendō, out of office, 0258, 0260, 0291, 0458.
+- Expressions, row: 使う, 生かす, 引き出す (“use”, “bring out”, “draw out”) and their kin (0057, 0099, 0110, 0137, 0141, 0152, 0164, 0167, 0174, 0194, 0226, 0247, 0278) ¦ Who uses which word of whom; consent of the hitter; a limit put by the setter himself
+- Expressions, row: 信頼, 相棒, 相手, 最強 (“trust”, “partner”, “opponent, partner”, “the strongest”) (0052, 0061, 0078, 0106, 0165, 0175, 0184, 0185, 0191, 0196, 0237, 0356) ¦ Between the pair only strength is spoken of; “partner” is told by Hinata to Yachi only (V10 i0040), and otherwise said by others
+- Expressions, row: 居る, 絶対, 〝道〟, 繋ぐ (“to be there”, “certainly”, “‘path’”, “to connect”) and others (0181, 0198, 0200, 0201, 0203, 0219, 0270 to 0273, 0323, 0386) ¦ Whether a person, a place or a ball is what is certain
+- Expressions, row: 価値, 才能, 本気, 〝餓え〟 (“worth”, “talent”, “in earnest”, “‘hunger’”) and others (0081, 0094, 0103, 0104, 0107, 0120, 0123, 0129, 0130, 0189, 0192, 0193, 0199, 0212, 0274, 0282, 0297) ¦ Whether height, rank or a present result settles what can become of someone; whether Tsukishima gives a reason
+- Expressions, row: 次, 悔しい, こだわり, いつも通り (“next”, “bitter at losing”, “insistence”, “as always”) and others (0055, 0068, 0077, 0133, 0160, 0163, 0170, 0180, 0202, 0204, 0206, 0215, 0216, 0222, 0229, 0233, 0235, 0249, 0252, 0257) ¦ What can be repeated; whose the insistence is
+- Expressions, row: 整える, 目立つ, 〝煽り〟, 卑怯 (“put in order”, “stand out”, “‘provoking’”, “foul play”) and others (0259 to 0262, 0266, 0267, 0275, 0276, 0345) ¦ Order of a team or of a person; names for one's own means
+- Expressions, row: 見ろ, 見える, 囮, 紛れる, 選択肢 (“look”, “can see”, “decoy”, “be lost among them”, “option”) and others (0056, 0071, 0088, 0093, 0146, 0248, 0254, 0277, 0280, 0281, 0283 to 0285, 0305, 0310, 0357) ¦ Sight and decision of the hitter; whether slipping in stays his own choice
+- Expressions, row: 妖怪 (“goblin”) (0288); 迷子 (“lost child”) (0279); 先に行くぜ (“I'm going on ahead”) (0289) ¦ Whether anybody uses or answers the word
+- Expressions, row: 逃げる, 怖い, 狙われる (“run away”, “afraid”, “be aimed at”) and others (0069, 0083, 0109, 0126, 0149 to 0151, 0157, 0176, 0178, 0179, 0230, 0231, 0365, 0371) ¦ Said to another or of oneself; written without its character by Nishinoya (V31 i0133)
+- Ties of Kindaichi, Kunimi and Oikawa: Kindaichi, Kunimi ↔ Kageyama (0023, 0024, 0094, 0344, 0345), Kindaichi ↔ Hinata (0330, 0410); Oikawa ↔ Kageyama (0220), → the pair (0217) ¦ A refused reconciliation, still carried by Kindaichi; he recognises Matsukawa's block in Hinata's; one win and one loss each
+- Ties of Shimizu and Yachi: speaks to Yachi as to no junior before and trusts her to be alone; Yachi fears that the copied quick will discourage Hinata
+- Ties of Atsumu and Kageyama: Atsumu calls his play that of a good little boy, would have him as a hitter, foresees him
+- Ties of Hoshiumi, Hibarida and Hitaki: Hoshiumi finds fear neither in Hinata nor in him; the coaches notice a set and a silence
+- Tie of Saeko: teases and forbids;
+- Ties of Washijō: Two schools;
+- Ties of Hinata and Tsukishima: A rival who hides that he thinks him a hitter who sees the block, and tells Yamaguchi, not him, how he is worn down;
+- Ties of Azumane and Nishinoya: admiration without the will to lose;
+- Tie of Kageyama and Tsukishima: From a granted wish to a refusal to adjust and a higher ball demanded in the match, after which
+- Ties of Takeda and Ukai: Persistence and consent; the cost of staying stated, the choice left; Ukai blames himself for having limited Hinata,
+- Resting ties: Kyōtani with Iwaizumi and Yahaba (0095, 0191, 0193, 0194, 0212 to 0215, 0221 to 0223); 0013, 0014, 0160 (Hinata with Izumi, Sekimukai, Shimizu), 0047, 0113 (with Inuoka, Lev), 0183 (Nakashima), 0203 (Hinata → Kyōtani), 0055 (Tanaka with Yamamoto), 0093, 0110, 0200, 0201; 0247, 0262, 0276, 0277, 0291 to 0293 (Ushijima with Goshiki, Shirabu, Tendō, his father); 0245, 0249, 0263 to 0265, 0279, 0336 (Washijō with his players, Kageyama and Saitō); 0278, 0329; 0306, 0307, 0316 to 0320 (Nohebi among themselves and with Nekoma).
+- Forms of address: 大王様 (“Great King”) for Oikawa in Hinata's mouth; school names read as おまえら, ウチ or アイツら in the ruby (0040, 0082, 0177).
+- Other persons: Hinata's family and friends (003, 004, 064, 145), Yachi's mother (065), Ushijima's father (119), Oikawa's nephew (073), Nakashima Takeru of Wakutani South and his kin (098), Ikejiri, Towada, Terushima, Misaki and the players of beaten teams (049 to 051, 054, 076 to 083, 088 to 096), 071, 072, 074, 084 to 086, 100, 117, 118, 134,
+
+The sign ¦ stands for the border of a table cell.

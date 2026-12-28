@@ -246,3 +246,57 @@ Text of the current view at the end of V33, replaced there under `HQ-TX-0034`, w
 - Gate H2: IN PROGRESS: 33 of 45 volumes accepted (6577 of 8,975 images)
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 35
+
+Arguments are in the [volume reading](../readings/HQ_COL_V35_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V35 unless marked V01 to V34.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0035 | HQ-COL-V35 / HQ-WV-0035 | 2026-12-28 | ACCEPTED |
+
+### Record of transaction 0035
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V34 (`HQ-TX-0034`). Exit: end of V35, i0185 for the story and i0195 for the volume. Chapters 306 to 314 |
+| Principal | 195/195 page images as 98 composites, with enlarged single pages; five forecasts frozen before exposure; wrote the reading and the registers. After the review the enlarged single pages were opened again. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V31_V35.md) |
+| Collective-action specialist | All 195 images as 98 composites; the pages enlarged, and those read once only on the composite, are listed in section 2 of the packet. Used the current views of the registers; opened no folder of another participant or unit, by its own statement |
+| Critical reviewer | All 195 images as 98 composites in stage 1, 59 of them enlarged as single pages, with V25 i0076 to i0077 and i0086 to i0093; then the draft, the action check, the freeze and the specialist packet, with pages reopened for the findings, earlier volumes included |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, four major and sixteen minor findings; the major ones were settled on reopened pages, all are adopted and none is rejected. M1, the second time-out lies between 20–19 and 21–21, only Ukai's word surely belongs to it, and no plan for the open set is shown being made there. M2, the open set is taken up from V25 i0086 to i0093. M3, the count in HQ-C-0047 is limited to the pair's attack in official matches, with V11 i0042 and V12 i0140 beside it. M4, the main account holds for Hinata and the two setters and not for the score; the count of the points stands beside it, with V33 i0048. Specialist: section 10 of the reading |
+| New claims | None. HQ-C-0047.v10 takes the place of v9 (HQ-R-0504). One proposal is not entered (HQ-R-0514) |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 9, 10 and 11 as rewritten, passages in sections 2 and 4 to 8, all rows of this volume and the changes of the root registers; those with a changed statement are listed by hand in the working file `late_changes.md` |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2026-12-28, ACCEPT_WITH_LISTED_FIXES: sixteen fixes. Sample of stage 3 against the enlarged pages: 40 passages, 2 wrong (i0070, order of panels; i0129, for whom Nishinoya comes on), which is the limit; 20 rows, 3 wrong (HQ-C-0047.v10 in its evidence, HQ-CS-0467, and two entries of the character root), which is the limit. The coordinator opened i0070 and i0129, V11 i0040 to i0042 and V12 i0137 to i0140, which bear the reviewer out, and entered all fixes |
+| Outputs | The reading 1.0; the Volume 35 sections of the six partitions for V31 to V35; current views of the six root registers, in which the character register is shortened |
+| Retrieval check | Sections 2 and 4 of the finished text were compared with the enlarged single pages sentence by sentence, the page open beside the sentence, and logged by subsection; then sections 5 to 8, section 3 as far as it states facts, and the new rows; the root entries of this volume were compared with the rows on which they rest. Quotations in the rows were compared by script with the reading. Not compared: section 10; the wording of older rows and of root text that this volume does not touch; the earlier volumes beyond the pages listed in the evidence partition |
+| Editorial check (contract 15.6) | Sample: the whole text. No new person is named; two given names carry form and locator. SOURCE_REQUIRED_ANONYMITY: spectators in the stands and beside the courts. AMBIGUOUS_REFERENT left and marked: the list at the end of section 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | In phase B three lines of the check log were first written too early: one on section 4.1 before the text had been laid beside the pages, two on 4.7 and 4.8 while doubts were open. The pages were opened again and the text was corrected; the log says for 4.1 that the first line was replaced, and lists for 4.7 and 4.8 what a second opening changed, without naming the early lines |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0134); HQ-DEP-0016; HQ-DEP-0024; the identifications left open in section 8. None blocks acceptance |
+| Early checkpoint | Not needed. One claim is revised and none is overturned; checkpoint 07 is due with the end of this block |
+| Next operation | Checkpoint 07, V31 to V35 |
+
+### Character qualification
+
+No outcome changes and no row is added. Evidence has grown for Kenma (HQ-RG-0116), with a plan explained, a sadness at its success and a tiredness; for Kageyama, with a chain of thought from the opponent's plan to a decision; for Kuroo (HQ-RG-0117) and Tsukishima (HQ-RG-0140); and for Azumane, Lev, Yamamoto, Akane, and Tendō with Goshiki. The next trigger for all is checkpoint 07.
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0024 | HQ-C-0008.v9, HQ-C-0010.v14, HQ-C-0012.v15, HQ-C-0014.v14, HQ-C-0018.v10, HQ-C-0033.v2, HQ-C-0035.v15, HQ-C-0038.v5, HQ-C-0040.v13, HQ-C-0045.v6, HQ-C-0047.v10, HQ-C-0048.v6, HQ-C-0058.v4, HQ-C-0063.v1, HQ-C-0065.v6, HQ-C-0067.v2; dormant HQ-C-0056.v5, HQ-C-0060.v3, HQ-C-0062.v3 | Portraits of the QUALIFIED_PENDING subjects; specialist question HQ-RG-0147; relationship study HQ-RG-0148; HQ-D-0005 | A new version of any of these claims | Principal of checkpoint 07 | OPEN |
+
+HQ-DEP-0023 is RESOLVED_WITH_ROUTE to HQ-DEP-0024: its trigger is met by HQ-C-0047.v10, and no portrait or study had been written from the old version. HQ-DEP-0016 stays OPEN and unchanged; sections 2 and 4 of V35 have been compared sentence by sentence.
+
+### Moved out of the root view
+
+Text of the current view at the end of V34, replaced there under `HQ-TX-0035`, word for word, with links adapted to this folder.
+
+- Last transaction: `HQ-TX-0034`, HQ-COL-V34
+- Debts: HQ-DEP-0023, which takes the place of HQ-DEP-0022;
+- Next: HQ-COL-V35, after an accepting verdict on HQ-COL-V34 (`HQ-TX-0034`); then checkpoint 07
+- Gate H2: IN PROGRESS: 34 of 45 volumes accepted (6780 of 8,975 images)
+
+The sign ¦ stands for the border of a table cell.

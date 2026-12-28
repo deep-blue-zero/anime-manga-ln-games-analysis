@@ -399,3 +399,98 @@ Text of the current view at the end of V33, replaced there under `HQ-TX-0034`, w
 - Open, this match: *This match*: to whom Kenma sets, and whether Karasuno's block knows its own attack when it comes back (V33 i0185); whether Kenma's zeal lasts (V33 i0177); whether getting used to an opponent keeps up with the score (HQ-G-0178); whether Hinata's high first ball returns and wins a point (HQ-CD-0170).
 
 The sign ¦ stands for the border of a table cell.
+
+
+## Volume 35
+
+Arguments are in the [volume reading](../readings/HQ_COL_V35_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V35 unless marked V01 to V34.
+
+### Action movements
+
+Second set. Scores are written as on the board, Nekoma first; “N” leads for Nekoma, “K” for Karasuno. A score marked “no board” follows from the points before and after.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0617 | i0013–i0016 | Yamamoto equalizes; Kenma serves short toward Hinata at once after the whistle, Nishinoya claims the ball and passes it in front of him with his forearms, Sawamura scores | 1–2 K | None | 4.1 |
+| HQ-A-0618 | i0017–i0019 | Lev scores with a quick; his deep serve passes over Hinata, Nishinoya takes it overhand; Hinata runs out beyond the side line and in again and hits between Kuroo and Kai | 2–3 K (no board) | None | 4.1 |
+| HQ-A-0619 | i0021–i0024 | After a long exchange Tanaka scores from the back row; Azumane's serve strikes the floor untouched | 4–6 K | Two points of Nekoma and one of Karasuno between 2–3 and 4–5 are not drawn | 4.1 |
+| HQ-A-0620 | i0030–i0035 | Azumane's next serve is long; he keeps up Kuroo's serve, Sawamura and Nishinoya diving behind him; Tsukishima's quick strikes Yamamoto, Yaku keeps it alive; Sawamura passes high and gently, Tanaka hits past Lev and Kenma, off Yamamoto | 5–7 K | None | 4.2 |
+| HQ-A-0621 | i0036–i0053 | Lev hits past Hinata, 6–7; Fukunaga serves short toward Hinata, Nishinoya takes the ball; long rally with digs of Fukunaga's and Yaku's; all of Karasuno run, Tanaka hits through Kenma and Lev | 6–8 K | None | 4.2; 4.3 |
+| HQ-A-0622 | i0056–i0060 | Kageyama's serve falls on the side line between Yamamoto and Kai | 6–9 K; time-out of Nekoma | None | 4.3 |
+| HQ-A-0623 | i0061–i0067 | Kenma places the ball into the gap at the front, Hinata gets it up in a dive with joined hands; Lev and Kenma touch Tanaka's hit; Hinata and Sawamura block Yamamoto, and Hinata has touched the net | 7–9 K | None | 4.3 |
+| HQ-A-0624 | i0069–i0072 | Sawamura claims Kenma's serve; Lev's fast hit is long; Tanaka's serve beats Fukunaga | 7–10 K; 7–11 K (no board) | None | 4.4 |
+| HQ-A-0625 | i0074–i0080 | Fukunaga scores with an arm turned at the last moment; Azumane scores; Fukunaga takes Yamaguchi's floating serve overhand, moving backward, and Yamamoto hits past Tsukishima | 9–12 K | None | 4.4 |
+| HQ-A-0626 | i0082–i0085 | Fukunaga receives Tsukishima's serve, Hinata gets a hand on Lev's hit; then Hinata hits past the hands of Lev and Yamamoto and out | 12–15 K | Why the ball goes out (HQ-CD-0179) | 4.4 |
+| HQ-A-0627 | i0088–i0095 | Fukunaga serves short, Nishinoya runs in and takes the ball beside Hinata, who is about to start; Kai digs Tanaka's hit; Yamamoto pushes the ball at three blockers, Nishinoya dives for the rebound; Hinata has a full run-up, and Yamamoto, Lev and Kenma block him | 13–15 K; first time-out of Karasuno | Who says 「捕まった」 (“caught”) | 4.5 |
+| HQ-A-0628 | i0109–i0110 | Hinata claims and passes Fukunaga's serve himself and runs; Azumane scores from the back row | 13–16 K (no board) | None | 4.6 |
+| HQ-A-0629 | i0111–i0116 | Nekoma put four receivers against Kageyama's serve, Yamamoto scores; Sawamura claims Kenma's serve, Tanaka hits off the block and out | 14–17 K (no board) | None | 4.6 |
+| HQ-A-0630 | i0117–i0123 | After a sign Lev serves at Tanaka, whose movement cuts the way of Hinata; Kuroo and Kai touch Azumane's hit, Lev scores from the back row; the next serve goes out, and Hinata leaves the net | 16–18 K | The hitter of the fifteenth point, probably Lev | 4.6 |
+| HQ-A-0631 | i0129–i0135 | Yamamoto scores; Yaku digs Azumane twice; Kenma sets on his way to the floor, and Tsukishima blocks Yamamoto; Nekoma score while the bench talks | 17–19 K, then 18–19 K (both no board) | None | 4.7 |
+| HQ-A-0632 | i0135–i0138 | Azumane has to receive, Sawamura rises behind Tsukishima; Kuroo calls his blockers back, nobody jumps, and Kai digs; Kuroo hits off Tsukishima's hand | 19–19 | None | 4.7 |
+| HQ-A-0633 | i0139–i0144 | Kuroo stops Tsukishima, Nishinoya keeps the ball alive; Yamamoto saves Azumane's next hit outside the court; Azumane hits once more, with Yaku before him, and out | 20–19 N | Azumane's own reason (HQ-CD-0181) | 4.7 |
+| HQ-A-0634 | i0147–i0153 | Hinata enters for Nishinoya, Sugawara for Tsukishima to serve; Sawamura digs, Sugawara and Kageyama change places, Sugawara sets Kageyama over his head; Yamamoto and Yaku save the hit | From 21–21 the rally goes on | The points from 20–19 to 21–21 are not drawn | 4.8 |
+| HQ-A-0635 | i0154–i0160 | Hinata runs back once more; Kenma sends the ball between Kageyama and Sugawara, Hinata dives and gets it up; he runs a third time, Lev is held by him, Tanaka hits, Yaku digs, and the ball flies straight back over the net | The rally goes on | None | 4.8 |
+| HQ-A-0636 | i0161–i0163 | Free ball for Karasuno; Hinata starts a fourth time and slips on sweat; Kageyama gives Tanaka a low ball, Lev and Kenma block him | 22–21 N | None | 4.8 |
+| HQ-A-0637 | i0172–i0185 | Fukunaga's serve touches the net and drops short, Tanaka throws himself under it; Kageyama calls an open set and sends the ball high above the middle of the net; Hinata has a full run-up and jumps, and no blocker has left the floor | None: no contact, landing or point is shown | Whether the ball succeeds | 4.9 |
+| HQ-A-0638 | i0015, i0037, i0069, i0088, i0109, i0113, i0118 | The seven serves of the set that are claimed aloud with Hinata on the court: Nishinoya three times, Sawamura twice, Hinata himself once, Tanaka once, probably. All seven are passed; the first attack after them is never Hinata's: Sawamura, Tanaka four times, Azumane twice | Five of the rallies for Karasuno, after i0088 and i0118 for Nekoma | The cost of a claim that holds: the ball stays up, and the opponent has reckoned with the claim, which closes Hinata's way or takes his step. Kenma's plan says so (i0096–i0104, i0118–i0119), Nishinoya finds it out (i0099–i0100); for i0015, i0037 and i0069 it is told only afterwards. Trail for checkpoint 07: what does a held claim cost? | 3; 4.5; 8 |
+
+The calls for a ball and the balls without a call are in the table of section 8 of the reading (HQ-C-0048).
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0182 | i0007–i0185 | Third day of the tournament, without a break after V34: the second set from 0–1 to 22–21; of Nekoma's points five are not drawn, of Karasuno's six (section 8) | High |
+| HQ-T-0183 | i0027–i0028, i0096, i0114–i0116 | Talks told later than they were held: Ukai's between the sets; Kenma's order after 12–15 and before the serve of i0088; Kenma's words in the time-out at 13–15 | High |
+| HQ-T-0184 | i0165–i0171 | Karasuno's second time-out lies between 20–19 and 21–21, by the marks on the board (i0144, i0147), and is told after 22–21; how much of Kageyama's thought belongs to it is not marked, and its end follows Hinata's dive of i0155 | High for the time-out, open for the thought |
+| HQ-T-0185 | i0097–i0098 | The evening before the match, at Nekoma's inn | High |
+| HQ-T-0186 | i0073, i0107, i0124, i0148, i0154, i0181 | Short memories inside the match: Yamamoto's first sight of Tanaka, a collision in training, Kenma in spring, Washijō, the first spring with Kageyama, the lesson of the winter | High that they are earlier |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0258 | Receptions by others close Hinata's way too, and Nekoma reckon with them | Nekoma; Nishinoya, who tells it to all of Karasuno | None named | i0096–i0101 |
+| HQ-K-0259 | A number given before the serve names one of nine zones | Nekoma | Karasuno, so far as shown | i0098, i0117 |
+| HQ-K-0260 | It is enough if Hinata hesitates | Nekoma; Kageyama by inference | That Kageyama tells it to anyone is not shown | i0114, i0168 |
+| HQ-K-0261 | A Shōyō who cannot jump at a hundred per cent is of no interest to Kageyama, as Kenma judges | Nekoma | Kageyama and Hinata | i0115 |
+| HQ-K-0262 | The end of the interesting Shōyō is sad for Kenma | Kuroo | Hinata | i0124 |
+| HQ-K-0263 | Kenma is tiring | Kenma, Kuroo, Naoi, Nekomata | Karasuno, so far as shown | i0133–i0135 |
+| HQ-K-0264 | Hinata knows that Kenma shuts him in with his own receiving, and will not choose between receiving and hitting | Hinata | Told to nobody | i0156–i0157 |
+
+Changed rows: HQ-K-0253, the aim of the serves: Karasuno now know the second half of it (HQ-K-0258). HQ-K-0257, two or three points are enough: Kageyama infers as much (i0170). HQ-K-0256 and 0248: no new word on what a match with an end means to Kenma, only HQ-K-0262.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0187 | Karasuno | In trouble do not choose between a strong serve and a safe one; the right answer is not to miss the strong one | Ukai, between the sets | i0027 |
+| HQ-G-0188 | Karasuno | Every hitter runs every time; if one leaves it out, Nekoma will dig perfectly the next time | Ukai and Sawamura, between the sets; boxes that belong to no one person | i0028, i0048–i0050 |
+| HQ-G-0189 | Nekoma | The servers of the floating ball hinder Hinata as far as they can; Kenma gives each a number for the zone | Kenma, the evening before | i0097–i0098 |
+| HQ-G-0190 | Nekoma | If Hinata nevertheless comes to a full run-up, all three blockers jump with him alone (extends HQ-G-0185) | Kenma's order before the serve | i0093, i0096 |
+| HQ-G-0191 | Nekoma | A little is enough: shave off a few points; small strain may lead to one mistake, then to two or three (extends HQ-G-0184) | Kenma, in the time-out | i0103, i0114 |
+| HQ-G-0192 | Nekoma | Against Sawamura's hit from the back row leave the block out and dig | Kuroo's shout; boxes | i0136–i0137 |
+| HQ-G-0193 | Karasuno | Sugawara, sent in to serve, sets, so that Kageyama can attack as well and five can hit | Practised before (V15 i0190–i0191); Akane counts | i0149–i0153 |
+| HQ-G-0194 | Match | During a rally nobody may wipe the floor | The commentators | i0163 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0178 | What keeps Hinata from scoring after 2–3? | Serves that close his way or take his step, Kenma, i0103–i0104, i0114, i0118; receptions that others play well, Nishinoya, i0099–i0100; the block of three, i0093, i0096; his own hit out and touched net, i0067, i0085; other hitters are set, i0110, i0119, i0159; sweat, i0162 | Joint; the slip is no part of the plan |
+| HQ-CD-0179 | Why does Hinata hit out at 11–15? | He was scared, Lev, i0087, and Kageyama, i0088; Hinata denies it, i0087; irritation and haste after the serves, Kenma, i0101–i0102 | Open; his look at a hand is drawn, i0084 |
+| HQ-CD-0180 | Why does Kageyama set him against the three? | A setter does not like to leave a hitter with a mistake, Kenma's inference, i0102; Hinata had his full run-up, i0092 | Open; nobody of Karasuno gives a reason |
+| HQ-CD-0181 | Why does Azumane hit out at 19–19? | Yaku kills hitters without touching the ball, Bokuto, i0144; the stress of being dug again and again, boxes and Goshiki, i0145 | Open; Azumane gives no reason |
+| HQ-CD-0182 | What opens Hinata's last run? | The net and Tanaka's dig, i0173–i0174; Kageyama's high set, which makes time, i0175–i0177; the runs before, which had held Lev, i0159 | Joint; the pages do not rank them |
+
+HQ-CD-0170 is answered further: the high first ball returns from Sawamura's arms and wins a point (i0033–i0035); Hinata's own does not return. HQ-CD-0158 gains Kenma's sadness at a success (i0124), his tiredness, and Nekomata's word that it is early to be disappointed (i0135). HQ-CD-0173 and 0174: no new word; the next ball between two players is got up by Hinata (i0155).
+
+### Moved out of the root view
+
+Text of the current view at the end of V34, replaced there under `HQ-TX-0035`, word for word, with links adapted to this folder.
+
+- Situation: and in the second Karasuno, now in black, lead 0–1, Nekoma's points first (V34 i0189).
+- Karasuno do not know: All: that Kenma finds them becoming like Hinata (0255) and how much he means to take from Hinata (0257)
+- Open, this match: whether Hinata's run from the reception holds or is answered (HQ-A-0616); whether the next ball between two attackers is called, and Nishinoya's rule works (HQ-G-0182); whether Kenma aimed the last ball and provoked the fault (HQ-CD-0173, HQ-CD-0174); what he does when Hinata is no longer “interesting” (V34 i0191); whether Hinata's high first ball returns and wins a point (HQ-CD-0170).
+
+The sign ¦ stands for the border of a table cell.
