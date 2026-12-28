@@ -192,3 +192,55 @@ Text of the current view at the end of V37, replaced there under `HQ-TX-0038`, w
 - HQ-INT-H045, H046: ¦ HQ-INT-H045, H046 ¦ 2026-12-28 ¦ Volume 36 and 37 readings and register changes prepared as `HQ-TX-0036` and `HQ-TX-0037` ¦
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 39
+
+Arguments are in the [volume reading](../readings/HQ_COL_V39_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V39 unless marked V01 to V38.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0039 | HQ-COL-V39 / HQ-WV-0039 | 2026-12-28 | ACCEPTED |
+
+### Record of transaction 0039
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V38 (`HQ-TX-0038`). Exit: end of V39, i0191 for the story and i0203 for the volume. Chapters 341 to 349 |
+| Principal | 203/203 page images as 102 composites, with enlarged single pages; six forecasts frozen before exposure; wrote the reading and the registers. After the review the enlarged pages were opened again. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V36_V40.md) |
+| Collective-action specialist | All 203 images as composites, with enlarged single pages; the list is in section 2 of the packet |
+| Critical reviewer | All 203 images as composites in stage 1; then the draft and the specialist packet, with pages reopened for the findings, earlier volumes included |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, four major and twenty-four minor findings; the major ones were settled on reopened pages before the rows were written, and all are adopted. M1: the main account holds for chapters 344 and 345, the end of 347, the second half of 348 and 349; the serve stands beside the block; i0149 and i0171 are counterevidence, and i0166 is an onlooker's remark. M2: that each solution becomes the other side's next task is a rival of equal rank for chapters 342 and 346 and the first half of 348. M3: persons at i0099, i0115 and i0176. M4: 「知ってる」 (“I know”), i0067. Not followed: the scores of the specialist packet at i0031–i0036, one too high for Karasuno against the board of i0037; its caller of 「旭さん!」 (“Asahi-san!”) at i0176, who is Tanaka. Left open: the caller of 「頼む!」 (“please!”) at i0178, probably Tanaka by the tail, Sawamura in the packet and in the reviewer's stage 1 |
+| New claims | None, and no new version. One proposal is not entered (HQ-R-0575) |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 9, 10 and 11 as rewritten, passages in sections 1, 2 and 4 to 8, all rows of this volume and the changes of the root registers; those with a changed statement are listed by hand in the working file `late_changes.md` |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | 2026-12-28, ACCEPT_WITH_LISTED_FIXES: eleven fixes. Because eight of 25 passages had been wrong or partly wrong in the draft, the sample of stage 3 was enlarged: 48 passages against the enlarged pages, 3 wrong (i0088 speaker, i0136 path of the ball, i0176 posture); 24 rows, 1 wrong (HQ-A-0718); both within the limits. The coordinator opened i0088, i0093, i0136 and i0176, which bear the reviewer out, and entered all fixes, the ninth with the volumes named from the tool log in place of the reviewer's wording |
+| Outputs | The reading 1.0; the Volume 39 sections of the six partitions for V36 to V40; current views of the six root registers |
+| Retrieval check | Section 4 and the new part of section 2 were compared with the enlarged single pages sentence by sentence, and the names in both a second time; then sections 3 and 5 to 9 and the new rows, two pages at a time, and the main statements of the root entries on 32 reduced pages. The numbers and corrections stand by subsection in the working file `action_check.md`. Quotations in the rows were also compared by script with the reading. Not compared: the paragraph “Inherited” of section 2, sections 1, 10 and 11 as a whole; the poll, credit and logo pages; older rows and root text that this volume does not touch; the earlier volumes beyond the pages listed in the evidence partition |
+| Editorial check (contract 15.6) | Sample: the whole text. One person is newly named, and four get a fuller name record; section 5 of the reading gives form and locator for five names, the character partition for all. SOURCE_REQUIRED_ANONYMITY: the coach of Kamomedai, Hoshiumi's mother, onlookers, shopkeepers and commentators. AMBIGUOUS_REFERENT left and marked: the lists in sections 6 and 8. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Disclosures | In phase A one text search used a wildcard over the folders of all volumes, limited to the files `principal/notes.md`; it returned lines from the page notes of volumes 4 to 6, 10 to 12, 25, 32 and 33, which are open to the principal as an index, and from none after volume 39; no such file was opened as a whole, and no file of another kind was searched (checked by the coordinator in the tool log). The story so far (i0005) and the drawn pages of V38 differ on who was blocked; the reading follows the pages |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0149); HQ-DEP-0016; HQ-DEP-0027; the identifications left open in section 8. None blocks acceptance |
+| Early checkpoint | Not needed. No claim is revised or overturned; whether “separate” still fits HQ-C-0040 remains a question for checkpoint 08, which is due after V40 |
+| Next operation | HQ-COL-V40 |
+
+### Character qualification
+
+No row is added and no outcome changes. Hirugami with Hakuba (HQ-RG-0167): the course of the match gives both more play and a few words (i0012, i0065–i0067, i0107–i0108, i0115, i0169, i0184); reasons and ordinary life are still missing, and the match goes on. Udai (HQ-RG-0168): the trigger, a further talk, is met; he tells what he had believed of himself, what he found, and how he would have hit one ball (i0050, i0066–i0067, i0119). What he does now and why he stopped are still missing, so that he stays deferred. Hoshiumi (HQ-RG-0108) has a childhood with mother and brother and a sentence about himself (i0055–i0060, i0067–i0069); his life beside the game today is not shown. For Azumane (HQ-RG-0029) the evidence has grown: what a marked man thinks, during play and between points (i0169, i0181).
+
+### Dependencies
+
+HQ-DEP-0027 stays OPEN and unchanged, since no claim has a new version. HQ-DEP-0016 stays OPEN and unchanged; section 4 and the new part of section 2 of V39 have been compared sentence by sentence.
+
+### Moved out of the root view
+
+Text of the current view at the end of V38, replaced there under `HQ-TX-0039`, word for word, with links adapted to this folder.
+
+- Last transaction: ¦ Last transaction ¦ `HQ-TX-0038`, HQ-COL-V38; rows in the
+- Character qualification: Hyakuzawa (0106) and Hoshiumi (0108);
+- Next: ¦ Next ¦ HQ-COL-V39, after an accepting verdict on HQ-COL-V38 (`HQ-TX-0038`) ¦
+- H2: 38 of 45 volumes accepted (7556 of 8,975 images)
+- HQ-DEP-A004: evidence complete for V01 to V38 only
+- HQ-INT-H045 to H047: ¦ HQ-INT-H045 to H047 ¦ 2026-12-28 ¦ Volume 36 to 38 readings and register changes prepared as `HQ-TX-0036` to `HQ-TX-0038` ¦
+
+The sign ¦ stands for the border of a table cell.

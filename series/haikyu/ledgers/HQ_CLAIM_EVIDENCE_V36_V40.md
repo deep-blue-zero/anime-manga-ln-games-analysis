@@ -311,3 +311,102 @@ Text of the current view at the end of V37, replaced there under `HQ-TX-0038`, w
 - HQ-EA-003: graded for V02 to V37 by
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 39
+
+Arguments are in the [volume reading](../readings/HQ_COL_V39_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V39 unless marked V01 to V38.
+
+Quotations are EXACT_VERIFIED on the still image, enlarged where lettering was small, 2026-12-28.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0908 | i0010, i0021 | STATEMENT, boxes | Futakuchi and Tsukishima, one sentence: 「たとえどんな優秀なブロッカーが一人居ても」 (“however excellent a blocker you have,”), 「訓練された〝組織〟には敵わない」 (“he's no match for a trained ‘organisation’”) | 3; 4.1 |
+| HQ-E-0909 | i0011–i0013 | THOUGHT, STATEMENT | Sawamura: 「サーブで崩されないこと」 (“not to be broken by the serve”); Hirugami: 「うわ/早速「テンポ」変えてきたな日向翔陽」 (“wow, / he's changed his ‘tempo’ at once, Hinata Shōyō”); Hinata: 「打つのはおれ/おれだぞ」 (“the one who'll hit is me, / it's me”) | 4.1 |
+| HQ-E-0910 | i0025 | STATEMENT | Tsukishima: 「…鴎台のブロックは/全員が伊達工の青根さんだと思った方がいい」 (“…Kamomedai's block: / you'd better take *all of them* for Aone-san of Date Tech”) | 4.1 |
+| HQ-E-0911 | i0028 | STATEMENT | Daishō: 「「10番にトス上がった!」って見て瞬時に反応してるんだよ」 (“they see ‘the set's gone up to number ten!’ and react that instant”) | 3; 4.2 |
+| HQ-E-0912 | i0040–i0043 | STATEMENT, boxes | Ukai: 「タイミングだ」 (“it's the timing”); 「ブロック完成のタイミングを/誤るな」 (“the moment when the block is complete: / don't mistake it”); Tsukishima: 「小学生だって田中さんのスパイクを止められる」 (“even a primary-school pupil can stop Tanaka-san's spike”) | 4.2; 9 |
+| HQ-E-0913 | i0050, i0066–i0067 | STATEMENT | Udai: 「俺も/自分が強いと思ってました」 (“I too / thought that I was strong”), 「小さかろうが大きかろうが技術を磨いた奴が技術を持っている」 (“small or large, the one who has polished his skill has the skill”), 「世界は平等じゃなくて/平等だ」 (“the world is not equal, / and it is equal”) | 3; 4.3 |
+| HQ-E-0914 | i0060 | STATEMENT | His mother: 「大きくなる確かな方法は多分無いけど/強くなる方法はたくさんあるよ」 (“there's probably no sure way of getting big, but / there are lots of ways of getting strong”) | 3; 4.3 |
+| HQ-E-0915 | i0067–i0069 | STATEMENT | Hoshiumi: 「練習してるからな」 (“because I practise”); Hirugami: 「知ってる」 (“I know”); Hoshiumi: 「俺は/俺が弱い事を/とうの昔にしっている」 (“I / have known that I am weak / since long ago”) | 3; 4.3 |
+| HQ-E-0916 | i0075 | THOUGHT, OBSERVATION | Hinata, behind Hirugami: 「絶対振り向かす…!」 (“I'll make you turn round, I swear…!”); Hirugami, who has stayed down for him, goes up before Tanaka | 3; 4.4 |
+| HQ-E-0917 | i0084, i0094 | Lettering without a voice | 「あなたをマークすることにしました」 (“we have decided to mark you”), before Azumane; 「今度はあなたをマークします」 (“this time we shall mark you”), before Tanaka | 3; 4.4; 4.5 |
+| HQ-E-0918 | i0086, i0089, i0092 | THOUGHT, STATEMENT, OBSERVATION | Tsukishima: 「わ/2枚くる/いや、/3枚」 (“oh, / two are coming, / no, / three”); 「…王様/逃げんなよ」 (“…Your Majesty, / don't you run away”); the next ball in the middle goes past three | 4.4; 4.5; 9 |
+| HQ-E-0919 | i0099–i0100 | THOUGHT, STATEMENT | Tanaka: 「3枚ブロック上等ォッ」 (“a triple block? Bring it on!”); Udai: 「名差しでマークされてる様なモン」 (“as good as being marked *by name*”) | 3; 4.5 |
+| HQ-E-0920 | i0105–i0109 | OBSERVATION | Hinata stands before Hirugami, leaps and takes Hakuba with him into the air; Azumane hits behind him; Hakuba comes down, jumps again and stops the ball | 3; 4.5; 9 |
+| HQ-E-0921 | i0117–i0119 | STATEMENT | Kageyama: 「同じ位置(スロット)からの攻撃は危険てことだな」 (“that attacks out of the same slot are dangerous, that is”); Ukai: 「でも/少なくとも/今/そんな事は/無いです」 (“but / at least / now / that / is not so”), 「でも 反復(リピート)するわけいかねえから」 (“but we can't go repeating it”) | 4.6 |
+| HQ-E-0922 | i0119 | STATEMENT | Udai: 「打ち下ろして蛍くんに捕まってました」 (“I'd have hit downward and been caught by Kei-kun”) | 4.6; 9 |
+| HQ-E-0923 | i0126, i0156–i0157 | Boxes, THOUGHT | 「コートの全てを守れないのと同じように/ローテにも山と谷がある/何を強化し/何を捨てるか」 (“just as the whole court cannot be guarded, / the rotation too has its peaks and valleys; / what to strengthen, / what to throw away”); 「でも/これは選択」 (“but / this is *a choice*”) | 3; 4.6; 4.8 |
+| HQ-E-0924 | i0138–i0141 | THOUGHT, OBSERVATION | Hinata: 「ブロックを躱す手段/高さ/はやさ/数/あとは/〝幅〟」 (“ways to dodge the block / height / speed / number / and then / ‘breadth’”); the run along the net, Hirugami and Hoshiumi leaning after him | 3; 4.7 |
+| HQ-E-0925 | i0146–i0148 | OBSERVATION, STATEMENT | Kageyama has hit the second ball himself; Hinata: 「なんかおれが打つ感じの空気」 (“a sort of feeling in the air that I'd be the one to hit”); Kageyama: 「だからだろうが。」 (“*that's exactly why*, isn't it”) | 3; 4.7; 9 |
+| HQ-E-0926 | i0149 | STATEMENT | Kenma: 「烏野〝強矛ローテ〟VS/鴎台〝強盾ローテ〟」 (“Karasuno's ‘strong-spear rotation’ versus / Kamomedai's ‘strong-shield rotation’”) | 3; 4.7 |
+| HQ-E-0927 | i0160–i0162 | OBSERVATION, STATEMENT | A hand in Hoshiumi's eye, the ball off Tsukishima's hand; 「上手いブロックだから狙い易いぜ!!」 (“because it's a good block, it's easy to aim at!!”), 「どうも。」 (“thanks”) | 3; 4.8 |
+| HQ-E-0928 | i0166 | STATEMENT | Futakuchi: 「日向翔陽が引っ掻き回そうが/あくまで標的はエースですよってアピールか」 (“however much Hinata Shōyō stirs things up, / ‘our target remains the ace’, is that what they're declaring?”) | 3; 4.8 |
+| HQ-E-0929 | i0168–i0169 | OBSERVATION, boxes | Azumane has looked at Nozawa, and Hirugami is beside him; 「正面の壁(ブロック)を/注視しすぎた」 (“the wall in front of me: / I looked at it too hard”) | 3; 4.8 |
+| HQ-E-0930 | i0171, i0174 | Boxes without an owner | 「烏野の攻撃強化装置/日向翔陽を機能させるな」 (“Karasuno's device for strengthening the attack: / don't let Hinata Shōyō function”); 「サーブで崩し/攻撃を単調にさせ/ブロックで仕留める/単純にして最善の戦術」 (“break them with the serve, / make the attack monotonous, / finish it with the block: / simple, and the best tactics”) | 3; 4.8; 4.9 |
+| HQ-E-0931 | i0181, i0184, i0187 | THOUGHT, box | Azumane: 「やべ〜〜〜/俺役立ってねえ〜…」 (“oh dear, / I'm no use at all…”); 「追い打ちサーブ」 (“a serve that *kicks the man who is down*”); Kuroo: 「やっぱ旭くん狙い」 (“so they are aiming at Asahi-kun after all”) | 3; 4.9 |
+| HQ-E-0932 | i0186, i0191 | STATEMENT | Sawamura: 「励まさねえぞ」 (“I'm not going to encourage you”); Mika: 「エース/めっちゃ損。」 (“the ace: / what a rotten deal.”); Daishō: 「損/か」 (“a rotten deal, / is it”) | 3; 4.9 |
+| HQ-E-0933 | i0076, i0143, i0164 | STATEMENT, OBSERVATION | 「オーライッ」 (“mine”), probably Hakuba, and Nozawa plays the ball; 「任せろ!」 (“leave it to me!”), Nozawa; 「ライッ」 (“mine”), Tanaka: three claims to a first ball, two played by the caller | 8; 9 |
+| HQ-E-0934 | i0189–i0190 | OBSERVATION | Tsukishima has jumped in the middle and Tanaka runs on the left when Hinata scores from the back on the right; Bessho and Hakuba stand beside Tsukishima | 4.9; 9 |
+
+Earlier pages reopened for these rows and for the reading: V03 i0146, i0147; V04 i0074, i0075; V05 i0069, i0070, i0137, i0203; V07 i0168, i0169; V09 i0167, i0168; V10 i0156; V11 i0040; V24 i0162; V25 i0162; V26 i0037; V28 i0059; V31 i0017 to i0023; V32 i0067, i0068; V36 i0137, i0138; V38 i0053, i0117, i0148, i0153 to i0156, i0168, i0170, i0180, i0181, i0185 to i0189, i0191. Other locators in the wordings are taken over from the former versions and were not opened again.
+
+### Claims
+
+No claim is new, and none gets a new version.
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0564 | HQ-C-0040.v13 | PRESERVE; test approached and not met | Test: “a further quick scores among two others, and a blocker is held by one of them.” Unfavourable to “separate means”: Tsukishima has jumped in the middle and Tanaka is running when Hinata scores from the back (i0189–i0190); but no jump at Tsukishima is drawn, and the page calls the ball a back attack. In the last rally of the first set the lure holds the blocker, and the blocker is there again (i0105–i0109). Whether “separate” is still the right word is left to checkpoint 08 | HQ-E-0920, 0934 |
+| HQ-R-0565 | HQ-C-0012.v17 | PRESERVE; test not met | Test: “he gives such a ball to another hitter, or repeats it to Tsukishima after this admission, or states himself when he fits and when he demands.” At i0092 he gives again, at once and in anger, what a hitter has demanded; no higher ball is named, and he states no rule. Hinata's two calls for a high ball go unanswered (i0164, i0167) | HQ-E-0918 |
+| HQ-R-0566 | HQ-C-0048.v7 (settled) | Stays settled; one more case for “does not bind” | Its condition, a ball that nobody has touched and that falls between two players after a single audible claim, is not met. At i0076 a claim, probably Hakuba's by the tail, does not bind Nozawa, who plays the ball, and nothing falls; the two other claimants play (i0143, i0164). Eight times a team-mate names the receiver, who plays (section 8 of the reading). Hoshiumi's serve at i0072–i0073 falls beside Azumane, and no claim is drawn | HQ-E-0933 |
+| HQ-R-0567 | HQ-C-0051.v1 (settled), HQ-C-0057.v7 (closed) | Stay settled and closed | 0051: only the victory of Fukurōdani (i0111). 0057: Tsukishima, up in time, is aimed at (i0160–i0161); that is not a hit before which he has stayed down | HQ-E-0927 |
+| HQ-R-0568 | HQ-C-0008.v9 | PRESERVE; test not met | Errors that cost a point: Tanaka's serve (i0018), Yamaguchi's serve (i0093), Nishinoya's dig (i0136), probably Hinata's serve (i0158), Azumane's serve (i0182) and pass (i0184). The answers are approval of the will to attack, “don't mind”, “fine, fine”, and a refusal to encourage; no reproach was found. Neither match nor place is lost | HQ-E-0932 |
+| HQ-R-0569 | HQ-C-0010.v14, HQ-C-0018.v10 | PRESERVE; tests not met | 0010: a dispute over one ball, with no word of trust or of the quarrel of V10 (i0148). 0018: he is annoyed when a point is made through him and not by him (i0147–i0148); no hit is given up | HQ-E-0925 |
+| HQ-R-0570 | HQ-C-0035.v15, HQ-C-0067.v2 | PRESERVE; tests not met | 0035: a hitter makes the demand on the setter after a lost point, and the setter meets it (i0089–i0092); Hakuba finds a set easy to hit, and that is praise (i0065). 0067: “Your Majesty” in an official match; Kageyama is furious about “run away” and does not react to the name | HQ-E-0918 |
+| HQ-R-0571 | HQ-C-0038.v5, HQ-C-0045.v6 | PRESERVE; tests not met | 0038: the remembered talk on the moment of the jump leads to a block (i0040–i0043), and the next ball goes off the same block (i0053); it neither decides nor costs a set. 0045: the memory of the stand returns without a word (i0027); nothing passes between the brothers | HQ-E-0912 |
+| HQ-R-0572 | HQ-C-0047.v11, HQ-C-0065.v6 | PRESERVE; tests not met | 0047: he names means of dodging the block and no place he aims at (i0138); he scores off a finger (i0024), past the block (i0157) and past two from the back (i0190). 0065: wide-eyed, he throws himself with both arms at Hoshiumi's hit from the back row and does not get it up (i0077–i0078); what he has read, if anything, is not said | HQ-E-0924, 0934 |
+| HQ-R-0573 | HQ-C-0014.v14, HQ-C-0063.v2 | PRESERVE; not touched | No page bears on them | None |
+| HQ-R-0574 | Dormant HQ-C-0033.v2, 0039.v2, 0041.v2, 0043.v2, 0054.v1, 0056.v5, 0058.v5, 0060.v3, 0062.v3, 0072.v3 | PRESERVE as dormant | 0054, test: “how the former player usually scored is described, or Hinata takes over the angle.” Udai says of one ball that he would have hit it downward and been caught (i0119), and of himself that he had meant to compete with skill (i0066); neither describes how he usually scored. 0058: none of the three is asked for his part and refuses it; Azumane, whose promise it names, scores once from a poor pass (i0165) and is touched or stopped at i0082, i0108, i0169 and i0177. 0062: Daishō speaks of how Nohebi block, not of their means of provocation (i0035). The others are not touched | HQ-E-0922, 0929 |
+| HQ-R-0575 | A proposal without a number: that a mark on a player changes how he plays | NOT ENTERED | It rests on Azumane's own finding and on the opinion of two watchers about Tanaka, in one match that is still going on; it stays in section 3 of the reading | HQ-E-0919, 0929 |
+| HQ-R-0576 | Questions left by V38 | ANSWERED IN PART | Answered: how Karasuno make Hirugami take notice, by breadth; in part what being ignored does to Hinata. Not taken up: “about time”, the brothers, the name between Hinata and Hoshiumi. Section 11 of the reading | HQ-E-0916, 0924, 0925 |
+
+Propagation: the short form of HQ-C-0040 in the root view adds the case of V39, and the lines on HQ-C-0048 and HQ-C-0051 are carried on; no version changes. HQ-DEP-0027 stays as it is.
+
+### Disputes
+
+HQ-D-0001: new open cases i0021–i0023, i0098, i0117, i0155, i0171, i0174 and i0178 (HQ-VR-0149). HQ-D-0005, Hinata as partner or as instrument: for the instrument the box 「攻撃強化装置」 (“device for strengthening the attack”, i0171), with no owner, and Kageyama's answer (i0148); for the partner the common talk between the sets (i0116–i0117). It stays open. The others: no new evidence.
+
+### Forecasts
+
+Frozen before the unit was opened (`freeze.md` of the principal). Prior familiarity makes their credit small.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0189 | The manner of Kamomedai's block is explained with a named method | Only its effect is shown | Supported: i0022–i0023, i0081–i0084, i0163–i0165 |
+| HQ-F-0190 | Karasuno bring the block to react to Hinata, or use it that it does not | Another hitter carries the attack | Supported: i0125–i0129, i0140–i0147 |
+| HQ-F-0191 | The first set ends in this volume, and Karasuno lose it | None stated | Supported: 20–25, i0109 |
+| HQ-F-0192 | Tsukishima's block is set beside Hirugami's | The comparison is between Hinata and Hoshiumi alone | Supported in part: Kuroo's “duel of blocks”, i0030; no judgement which is better |
+| HQ-F-0193 | The name “little giant” is taken up between Hinata and Hoshiumi, or by Udai about them | None stated | Supported in part: in the titles, and as “little big ace”, i0050, i0073; between Hinata and Hoshiumi not found |
+| HQ-F-0194 | The tiredness of a named player of Karasuno touches a point | Nobody is tired, or it is only said | Not supported: i0131, i0185 |
+
+### Moved out of the root view
+
+Text of the current view at the end of V38, replaced there under `HQ-TX-0039`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V38;
+- HQ-C-0040: the block stands before Tanaka (i0185–i0188). From V26
+- HQ-C-0048: (not met in V36 to V38; HQ-R-0543, 0554)
+- HQ-C-0051: 0051 (touched by V37 and V38; HQ-R-0544, 0555)
+- Proposals: 0540, 0551, 0562)
+- HQ-D-0001: the cases of V19 to V38 are listed in the partitions, last V38 i0018, i0032, i0072, i0095, i0107, i0190;
+- HQ-D-0005: in V36 Kenma takes back the “iron club” (i0039).
+- Forecasts: HQ-F-0001 to HQ-F-0188 are closed
+- Questions: **Questions for V39 and after.** Seven, in [section 11 of the V38 reading](../readings/HQ_COL_V38_READING.md#11-exit-state),
+- HQ-EA-001: admitted for V01 to V38 only ¦ CLOSED for each volume on acceptance of `HQ-TX-0001` to `HQ-TX-0038`;
+- HQ-EA-003: graded for V02 to V38 by
+
+The sign ¦ stands for the border of a table cell.

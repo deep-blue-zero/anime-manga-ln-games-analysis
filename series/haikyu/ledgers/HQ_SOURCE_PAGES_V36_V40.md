@@ -126,3 +126,43 @@ Text of the current view at the end of V37, replaced there under `HQ-TX-0038`, w
 - HQ-SG-004: and for V02 to V37 without exception
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 39
+
+Arguments are in the [volume reading](../readings/HQ_COL_V39_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V39 unless marked V01 to V38.
+
+Witness HQ-WV-0039: identity VERIFIED, admission ADMITTED, SHA-256 `3bd72cca30e78e93e434df51372d29631fcd01d62488843c8876de6b9351e8ad`, 226,864,339 bytes, all 203 images inspected on 2026-12-28 by the principal, the specialist and the reviewer, as 102 composites. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0533 | i0001–i0006 | Cover, notice, title page, cast, story so far, contents | REVIEWED_MATERIAL | Cover: Hoshiumi; title page: Udai. The cast prints the full names of seven players of Kamomedai. The story so far says that Hinata's quick was stopped by Hirugami; the drawn hitter is Tanaka (V38 i0187–i0188) |
+| HQ-PG-0534 | i0007–i0025 | Chapter 341 「蔓」 (“Vines”) | REVIEWED_MATERIAL | First set, to 3–3 |
+| HQ-PG-0535 | i0026, i0046, i0090, i0110, i0130, i0150 | Profiles: Hirugami; Hakuba; Suwa; Bessho; Nozawa; Kanbayashi | REVIEWED_MATERIAL | Editorial paratext; the numbers are not known to the characters |
+| HQ-PG-0536 | i0027–i0045 | Chapter 342 「理性」 (“Reason”) | REVIEWED_MATERIAL | To 7–5 |
+| HQ-PG-0537 | i0047, i0049–i0069 | Chapter 343 「小さな巨人」 (“The Little Giant”), with a colour title page | REVIEWED_MATERIAL | To 9–9; Hoshiumi's childhood |
+| HQ-PG-0538 | i0071–i0089 | Chapter 344 「一里塚」 (“Milestone”) | REVIEWED_MATERIAL | To 12–14 |
+| HQ-PG-0539 | i0091–i0109 | Chapter 345 「犇犇」 (“Pressing Close”) | REVIEWED_MATERIAL | Kamomedai win the first set, 20–25 |
+| HQ-PG-0540 | i0111–i0129 | Chapter 346 「思惑」 (“Calculations”) | REVIEWED_MATERIAL | Between the sets |
+| HQ-PG-0541 | i0131–i0149 | Chapter 347 「風穴」 (“Air Hole”) | REVIEWED_MATERIAL | Second set, to 5–4 |
+| HQ-PG-0542 | i0151, i0153–i0171 | Chapter 348 「攻略の攻略」 (“Solving the Solution”), with a watercolour title page | REVIEWED_MATERIAL | To 10–11 |
+| HQ-PG-0543 | i0173–i0191 | Chapter 349 「低空飛行」 (“Low-Altitude Flight”) | REVIEWED_MATERIAL | To 13–13 |
+| HQ-PG-0544 | i0048, i0152 | Logo pages inside chapters 343 and 348 | NO_MATERIAL_ADDITION | |
+| HQ-PG-0545 | i0070 | Humorous sketch: Hoshiumi's mother | NO_MATERIAL_ADDITION | |
+| HQ-PG-0546 | i0172 | Strip in two panels: Koganegawa and Futakuchi | REVIEWED_MATERIAL | |
+| HQ-PG-0547 | i0192–i0201 | Results of a readers' poll on the best match, credits, colophon, logo, spine and flaps | NO_MATERIAL_ADDITION | Outside the story; no use is made of the poll |
+| HQ-PG-0548 | i0202–i0203 | Covers of the book body: a couple out walking, by their looks Mika and Daishō | REVIEWED_MATERIAL | |
+
+No duplicate, no exclusion, no unreadable page, no legibility debt. HQ-SG-002: the notice i0002 and the colophon i0199 name no page that the author has painted. Slips of the source are listed in section 6 of the reading (i0139, i0183).
+
+### Moved out of the root view
+
+Text of the current view at the end of V38, replaced there under `HQ-TX-0039`, word for word, with links adapted to this folder.
+
+- Inventory: ¦ HQ-COL-V39 ¦ Main colour V39 ¦ Main candidate ¦
+- Witnesses: ¦ HQ-COL-V36 to V38 ¦ HQ-WV-0036 to 0038 ¦ ADMITTED; all images inspected: V36 189 (12-28), V37 195 (12-28), V38 197 (12-28) ¦ ACCEPTED_AT_BOUNDARY (`HQ-TX-0036` to `HQ-TX-0038`) ¦
+- Chapters: V38 332 to 340.
+- HQ-SG-002: HQ-SG-002 is narrowed for V01 to V38.
+- HQ-SG-002, pages: V38 i0002, i0193).
+- HQ-SG-004: and for V02 to V38 without exception
+
+The sign ¦ stands for the border of a table cell.

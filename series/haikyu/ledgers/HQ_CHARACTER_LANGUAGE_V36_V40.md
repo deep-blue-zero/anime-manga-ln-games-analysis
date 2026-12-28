@@ -365,3 +365,120 @@ Text of the current view at the end of V37, replaced there under `HQ-TX-0038`, w
 - HQ-CH-045, HQ-CH-046: ¦ HQ-CH-045, HQ-CH-046 ¦ 2026-12-28 ¦ Volumes 36 and 37 integrated under `HQ-TX-0036` and `HQ-TX-0037` ¦ Rows in the V36–V40 partition; seven new persons in V37 ¦
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 39
+
+Arguments are in the [volume reading](../readings/HQ_COL_V39_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V39 unless marked V01 to V38.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-208 | 星海日朝 | ほしうみ あきとも, i0056 | Hoshiumi Akitomo | i0056 | Elder brother of HQ-SUB-138, in the memory a fourth-year at primary school |
+
+**Name records.** In one piece and with ruby in the cast, i0005: HQ-SUB-202 諏訪愛吉, すわ あいきち (Suwa Aikichi); HQ-SUB-203 野沢出, のざわ いずる (Nozawa Izuru); HQ-SUB-206 別所千源, べっしょ かずよし (Bessho Kazuyoshi); HQ-SUB-207 上林鯨一郎, かんばやし けいいちろう (Kanbayashi Keiichirō). The fair-haired coach of Kamomedai has no name in the volume so far as found.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0520 | Hinata | Wants Hirugami to turn round to him; is a lure that a second jump makes good; finds breadth and scores from it; resents having been the lure; scores with a quick thrown lengthwise and from the back row, i0075, i0105–i0109, i0138–i0143, i0147–i0148, i0157, i0179–i0181, i0189–i0190 | Whether his wish is thereby fulfilled nobody says | ACTION | 3; 4.4–4.9 |
+| HQ-CS-0521 | Kageyama | Repeats in anger the ball that a hitter has asked for; hits the second ball himself where all expect Hinata; throws a quick along the length of the court, i0089–i0092, i0146–i0148, i0179–i0181 | No thought of his says why | ACTION | 4.4; 4.5; 4.7; 4.9 |
+| HQ-CS-0522 | Tsukishima | Leads the block that stops Hoshiumi; is stopped in the middle and asks for the ball again; is used by Hoshiumi because his block is good, and says thanks, i0040–i0045, i0086–i0093, i0160–i0162 | What “don't run away” means he does not say | CONTEXT | 4.2; 4.4; 4.5; 4.8 |
+| HQ-CS-0523 | Azumane | Marked by block and serve; scores from the back and from a poor pass; is stopped twice at least; finds that he looks too hard at the wall, and thinks himself of no use after a point has been won; laughs at Sawamura's refusal to encourage him, i0084, i0101, i0105–i0109, i0165–i0169, i0181–i0186 | He has not said any of it to his team, so far as shown | REVEALED | 3; 4.4; 4.5; 4.8; 4.9 |
+| HQ-CS-0524 | Tanaka | Scores for 2–2 and after the ace; marked in his turn, welcomes the triple block and is stopped; brings up hard balls with his arms, i0015, i0075, i0099–i0100, i0176–i0178 | The judgement on his state comes from the stand | CONTEXT | 4.1; 4.4; 4.5; 4.9 |
+| HQ-CS-0525 | Sawamura, Sugawara | Sawamura thinks the task through, refuses to encourage, and calls a serve out in time; Sugawara keeps a comparison to himself, feels hopelessness without a face, and wishes for another air, i0011, i0025, i0104–i0105, i0131, i0186–i0188 | None | CONTEXT | 4.1; 4.5; 4.7; 4.9 |
+| HQ-CS-0526 | Nishinoya, Kinoshita | Nishinoya digs Hoshiumi twice and sets Azumane in the jump; Kinoshita's serve spoils a pass, but the point is lost, i0102–i0103, i0138, i0145, i0167–i0168 | Once he cannot hold Hoshiumi's ball, i0136 | CONTEXT | 4.5; 4.7; 4.8 |
+| HQ-CS-0527 | Ukai, Takeda | Ukai says what was right and that it must not be repeated, and gives up the two tall blockers side by side for Hinata at the net; Takeda praises him for saying what is right, i0118–i0121, i0126, i0156 | None | ACTION | 4.6; 4.8 |
+| HQ-CS-0528 | Hoshiumi | Stopped by the right moment, he uses the same hands at the next ball; digs, sets and serves as well as he hits; has known since long ago that he is weak, i0042–i0045, i0053, i0061–i0069, i0072, i0162 | He was a reserve all through middle school, i0055 | REVEALED: his childhood and what he thinks of himself | 3; 4.2; 4.3; 4.8 |
+| HQ-CS-0529 | Hirugami | Watches the change of Hinata's tempo; waits, and stops Azumane; knows what Hoshiumi's skill has cost; aims two serves at Azumane, i0012, i0067, i0075, i0169, i0184, i0187 | At i0140 he comes late | CONTEXT | 4.1; 4.3; 4.4; 4.7–4.9 |
+| HQ-CS-0530 | Hakuba and the others of Kamomedai | Hakuba is startled by the lure and stops the ball with a second jump; praises a set with difficulty; Bessho waits and is glad to meet Hinata rarely; Suwa brings back a ball from the net; Nozawa scores from the counter-attack, i0020, i0024, i0065–i0066, i0082, i0107–i0108, i0115, i0160 | None | CONTEXT | 4.1; 4.3–4.6; 4.8 |
+| HQ-CS-0531 | Udai | Once “the little big ace”; had thought himself strong; finds that he would have been caught where Hoshiumi was not, i0050, i0066–i0067, i0119 | He does not say that he stopped for this reason | REVEALED | 3; 4.3; 4.6 |
+| HQ-CS-0532 | Date Tech | Futakuchi, Aone, Sakunami and Koganegawa work out before a screen what Kamomedai's block and both orders are for, i0010, i0081–i0084, i0121–i0129, i0163–i0166 | Their readings of intentions are theirs | CONTEXT | 3; 4.4; 4.6; 4.8 |
+| HQ-CS-0533 | Daishō, Mika, Kenma, Kuroo | Daishō explains the block to Mika, who at the end adds up what an ace has to bear; Kuroo and Kenma name the double use of Hinata, i0028–i0035, i0143, i0148–i0149, i0186, i0191 | Whether Daishō doubts her verdict is open | CONTEXT | 3; 4.2; 4.7; 4.9 |
+
+### Directed ties
+
+| ID | From → to (updates nnnn) | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0538 | Tsukishima ↔ Kageyama (updates 0500) | The hitter asks for the ball that has just been stopped, with the old “Your Majesty”; the setter gives it, his teeth bared | i0089–i0093 | 4.4; 4.5 |
+| HQ-REL-0539 | Kageyama ↔ Hinata (updates 0501, 0531) | “That's exactly why”: he has used the attention that Hinata draws; Hinata grinds his teeth; then the quick lengthwise | i0147–i0148, i0179–i0181 | 4.7; 4.9 |
+| HQ-REL-0540 | Hinata ↔ Hirugami (updates 0533) | He swears in thought to make him turn round; the other notes his tempo, waits for him, and later expects more broad attacks | i0012–i0013, i0075, i0143 | 3; 4.1; 4.4; 4.7 |
+| HQ-REL-0541 | Sawamura → Azumane (updates 0474) | Announces that he will not encourage him, and calls him off a serve that goes out | i0186–i0188 | 4.9; 5 |
+| HQ-REL-0542 | Sugawara → Azumane, Tsukishima (updates 0031, 0374) | Spares the one a comparison; teases the other that he is just like Hinata | i0025, i0114 | 4.1; 4.6 |
+| HQ-REL-0543 | Tsukishima ↔ Tanaka (updates 0414) | Tanaka serves him as the example of a hitter whom even a pupil can stop, and later tells him not to mind | i0042–i0043, i0088 | 4.2 |
+| HQ-REL-0544 | Hirugami, Hakuba ↔ Hoshiumi (updates 0534) | “I know”, of his practice; praise brought out with difficulty, and enjoyed | i0055, i0065–i0069 | 4.3; 5 |
+| HQ-REL-0545 | Hoshiumi ↔ Tsukishima; Kageyama → Hoshiumi (updates 0389) | One who is not surprised by a small man, and whose good block is easy to aim at; told that the time of surprise at him is over | i0044–i0045, i0162 | 4.2; 4.8 |
+| HQ-REL-0546 | His mother, his brother → Hoshiumi | She asks whether there is not one way, and tells him of the ways of growing strong; he calls him a shrimp and hits at the first attempt | i0056–i0060 | 4.3 |
+| HQ-REL-0547 | Udai → Hoshiumi; Udai ↔ Akiteru (updates 0536) | From likeness to distance; the other tells him that everybody had relied on him | i0050, i0066–i0067, i0119 | 4.3; 4.6; 5 |
+| HQ-REL-0548 | Kamomedai → Azumane | Three blockers, one man set apart, and serves; no word to him | i0081–i0084, i0163–i0166, i0184, i0187 | 3; 4.4; 4.8; 4.9 |
+| HQ-REL-0549 | Takeda ↔ Ukai (updates 0393) | Praise for saying what is right; surprise at being praised by a schoolteacher | i0120–i0121 | 4.6 |
+| HQ-REL-0550 | Daishō ↔ Yamaka Mika (updates 0513) | He explains, she sums up, and he returns to her word with a question | i0007, i0028–i0029, i0034–i0035, i0186, i0191 | 3; 4.2; 4.9 |
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0459 | マーク (“mark”) | Letters without a speaker to Azumane and Tanaka; Udai of Tanaka; Ukai of the shift | i0083–i0084, i0094, i0100 | 3; 4.4; 4.5 |
+| HQ-L-0460 | 振り向かす (“make turn round”) | Hinata of a block, aloud, and of Hirugami, in thought | V26 i0037; i0075 | 3; 4.4 |
+| HQ-L-0461 | 損 (“a rotten deal”) | Mika of the ace; Daishō with a question | i0186, i0191 | 3; 4.9 |
+| HQ-L-0462 | 技術 (“skill”), 平等 (“equal”) | Udai: skill belongs to him who has polished it | i0066–i0067 | 4.3 |
+| HQ-L-0463 | 強い, 弱い (“strong”, “weak”) | Udai in the past tense, the mother as something that can be learned, Hoshiumi of himself | i0050, i0060, i0068–i0069 | 3; 4.3 |
+| HQ-L-0464 | 選択, 捨てる (“choice”, “throw away”) | Ukai of what an order strengthens and gives up | i0126, i0156–i0157 | 3; 4.6; 4.8 |
+| HQ-L-0465 | 〝幅〟 (“‘breadth’”), 躱す (“dodge”) | A word of the talk between the sets that returns as Hinata's means | V03 i0146–i0147; i0117, i0138–i0139 | 4.6; 4.7 |
+| HQ-L-0466 | 逃げんなよ (“don't you run away”) | Tsukishima to his setter, with 王様 (“Your Majesty”) | i0089 | 4.4; 6 |
+| HQ-L-0467 | 理性, 理性的 (“reason”, “in a reasoned way”) | Title of chapter 342; of Hinata's block, by an uncertain voice | i0027, i0155 | 4.2; 4.8 |
+| HQ-L-0468 | 〝組織〟, 束 (“‘organisation’”, “bundle”) | Futakuchi, Tsukishima and the boxes, of the block | i0010, i0021–i0023 | 3; 4.1; 6 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0113 | Hoshiumi's family | A basketball held out of reach, volleyball on television, a mother who laughs | Where the word “small” comes from, without a match being at stake | i0056–i0060 |
+| HQ-O-0114 | Karasuno between the sets | Sugawara makes fun of Tsukishima; Takeda and Ukai talk of praise | No reproach for the lost set was found | i0114, i0118–i0121 |
+| HQ-O-0115 | Mika and Daishō | He teaches, she asks simple questions and draws the last conclusion | How the match is seen by one who does not play | i0007, i0028–i0035, i0186 |
+| HQ-O-0116 | Shopkeepers, the groups before screens | They groan, count and hope | The effect of single points far from the court | i0109, i0163 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0111 | Azumane | Thoughts and boxes at the net and after a point, a laugh at a friend's refusal | What he says to others of it; life outside the match | NOT_ASSESSED for modelling |
+| HQ-MC-0112 | Hoshiumi | Childhood with mother and brother, play in every part, a sentence about himself | Middle school in pictures; his talk outside the game | NOT_ASSESSED for modelling |
+| HQ-MC-0113 | Hirugami (extends HQ-MC-0110) | Play through more than a set; a word on Hoshiumi's practice | His reasons; ordinary life | NOT_ASSESSED for modelling |
+| HQ-MC-0114 | Udai (extends HQ-MC-0109) | What he had believed of himself, and what he found | What he does now; why he stopped | NOT_ASSESSED for modelling |
+
+### Moved out of the root view
+
+Text of the current view at the end of V38, replaced there under `HQ-TX-0039`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V38;
+- Persons, Kamomedai, first part: 202 Suwa, captain, setter; 203 Nozawa;
+- Persons, Kamomedai, second part: 206 Bessho; 207 Kanbayashi, libero (V38 i0164–i0165).
+- Hinata → Kageyama: 0469, 0501, 0531) ¦ Sure of his tossing
+- Hinata → Kageyama, state: quarrels with him over the last block (V33 i0072, i0176);
+- Kageyama → Hinata: 0469, 0480, 0501) ¦ Facts
+- Kageyama ↔ Tsukishima: 0444, 0500);
+- Kageyama ↔ Tsukishima, state: and Kageyama owns that he overdid one (V36 i0138);
+- Sugawara: Tsukishima (0374), Hinata (0072, 0104, 0484), Sawamura (0073, 0102), Azumane (0031, 0032)
+- Sawamura: Azumane (0167, 0392, 0474)
+- Sawamura, state: comforts Azumane dryly (V34 i0149–i0150)
+- Tanaka ↔ Tsukishima: Tanaka ↔ Tsukishima (0414);
+- Udai and Akiteru: ↔ Udai 0536)
+- Takeda ↔ Ukai: Takeda ↔ Ukai (0040, 0361, 0393)
+- Hoshiumi: Hoshiumi (0334, 0389; ↔ Hinata 0514, 0535; his team-mates 0390, 0534)
+- Futakuchi → Azumane: Futakuchi → Azumane (0464);
+- Daishō ↔ Mika: Yamaka Mika (0319, 0407, 0513)
+- Hinata ↔ Hirugami: Hakuba and Hirugami (0533)
+- State, heading: **State at the end of V38** (HQ-CS;
+- State of Tanaka: (0449, 0450); in the second he scores, and is blocked in Hinata's place (0464).
+- State of Nishinoya: against Nekoma he finds that his receptions serve them (0463; 0486).
+- State of Sawamura: though no single ball makes him despair (0466, 0490).
+- State of Azumane: is dug again and again, and hits out (0465).
+- State of Tsukishima: is stopped by Kuroo (0468), and scores past him (0483).
+- State of Hinata: and is not much disappointed that the former “Little Giant” has stopped (0514). Kageyama (0515), reaching
+- State of Ukai: and wants strong serves not missed (0475);
+- State of Nekoma: *Nekoma*, beaten. Kenma, who had hindered Hinata by plan and was sad once at his seeming end (0439, 0442, 0460), says that it is fun (0480), does not want it to end, loses the last ball, finds the match interesting and thanks Kuroo (0494). Kuroo (0352, 0393), once the silent one (0482), loses his composure (0495); Kai is glad of three years, and Yaku will not hear it (0496; 0485); Teshiro wants to be on properly (0497; 0489), Lev weeps (0497; 0488), Inuoka faced his fear (0484), Yamamoto is comforted (0493); Nekomata thanks his team (0498; 0433, 0492).
+- State of others: Hoshiumi hits over three (0506, 0517), Hirugami stops a hit (0518). Udai (0519), Yamamoto (0513), the third-years of Karasuno (0516), Daishō (0501).
+- HQ-CA-001: established for V01 to V38 only
+- HQ-CH-045 to HQ-CH-047: ¦ HQ-CH-045 to HQ-CH-047 ¦ 2026-12-28 ¦ Volumes 36 to 38 integrated under `HQ-TX-0036` to `HQ-TX-0038` ¦ Rows in the V36–V40 partition; seven new persons in V37, nine in V38 ¦
+
+The sign ¦ stands for the border of a table cell.

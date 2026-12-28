@@ -164,3 +164,58 @@ Text of the current view at the end of V37, replaced there under `HQ-TX-0038`, w
 - HQ-VA-003: established for V01 to V37;
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 39
+
+Arguments are in the [volume reading](../readings/HQ_COL_V39_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V39 unless marked V01 to V38.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0207 | i0014, i0021–i0024 (V38 i0186–i0187) | Vines run along the arms of blockers; at the words on organisation three pairs of arms become one growth, and a finger is drawn as wood (extends HQ-VF-0205) | The block is seen as one body | The ball of this very picture is hit through | 4.1; 7 |
+| HQ-VF-0208 | i0104–i0105, i0131, i0140–i0141, i0149 | A closed wood with the words of Sugawara, light and wind that break into it at Hinata's run, and roots again behind him | The mood of a set and its change have one picture | After i0149 no plant was found up to the end | 4.5; 4.7; 7 |
+| HQ-VF-0209 | i0009–i0010, i0021 | One sentence on the single blocker and the organisation is divided between Tsukishima in Tokyo and Futakuchi in Miyagi | Two former opponents agree without knowing it | The agreement is made by the page alone | 4.1 |
+| HQ-VF-0210 | i0139–i0141 (V07 i0168–i0169) | “The breadth of the court” before the page turn, “to the full” after it, over the run (extends HQ-VF-0204) | The turn is part of the run | Serial habit | 4.7 |
+| HQ-VF-0211 | i0066–i0069 | Udai's speech in the stand breaks off before its verb; on the court Hoshiumi and Hirugami, who cannot hear it, go on with “I know” and “have known” | The two are heard as one speech | That 「知ってる」 (“I know”) completes the sentence is the reading's view of the arrangement | 4.3 |
+| HQ-VF-0212 | i0191 | One word of two syllables in two balloons, the second over the next panel, beside Azumane's back | The statement becomes a question | Whether it doubts or understands is open | 4.9 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0148 | i0084, i0094 | White letters on black address the marked man in polite form | No voice is given; not Kamomedai's words | 3; 4.4; 4.5; 7 |
+| HQ-VR-0149 | i0021–i0023, i0098, i0117, i0155, i0171, i0174, i0178 | Balloons and boxes without a certain owner (HQ-D-0001) | Open; list in section 6 of the reading | 4.6; 4.8; 4.9; 6 |
+| HQ-VR-0150 | i0029, i0083–i0084, i0117, i0125, i0143, i0148, i0169 | Another word as the reading beside characters: “shift”, “pressure”, “slot”, “block” for “wall”, and “shorty” for Hinata's name (extends HQ-VR-0146) | Such readings occur throughout the series | 6 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0100 | i0027; i0042–i0043, i0113 | Blue for the memory of an earlier match; tinted balloons for words said at another time (compare HQ-VC-0098) | No colour belongs to a person | 4.2; 7 |
+| HQ-VC-0101 | i0084, i0094, i0163, i0166, i0168, i0181 | A dark ground at the marking of Azumane and Tanaka, at the place of Hakuba, at Azumane's glance and his thought of being no use (compare HQ-VC-0099) | Dark also frames other matter, among it i0009 | 4.4; 4.8; 4.9; 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0194 | i0053, i0103, i0160; i0086 | Hands mirrored in Hoshiumi's eye three times, and each time the ball goes off a hand; in Tsukishima's lens before he is stopped (extends HQ-VX-0183) | In the case of Tsukishima the look does not help | 4.3; 4.4; 4.8; 7 |
+| HQ-VX-0195 | i0106, i0140–i0141 | A dark figure where Hinata had stood; three in shadow and one in colour along the net (extends HQ-VX-0186) | It is one runner | 4.5; 4.7; 7 |
+| HQ-VX-0196 | i0027 (V10 i0156), i0083 (V04 i0074–i0075) | Scenes of volumes 10 and 4 return: the black number ten before the boy, and the block moved to one side in the first match with Nekoma | None | 4.2; 4.4 |
+
+No modality debt.
+
+### Moved out of the root view
+
+Text of the current view at the end of V38, replaced there under `HQ-TX-0039`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V38;
+- Pupil, numbers: 0179, 0181, 0183) ¦ In every block
+- Pupil, cases: in V36 a hand, a ball and two raised arms (i0037, i0064, i0160) ¦
+- Gutters, numbers: 0087 to 0099; HQ-VF-0129, 0136)
+- Gutters, cases: and V38 (i0069–i0070, i0076–i0078, i0158–i0159; i0021, i0109, i0186–i0187) ¦
+- Repeated picture, numbers: 0184, 0187, 0190 to 0193; HQ-VF-0111
+- Repeated picture, cases: which V38 i0022 makes a player's impression ¦
+- Sentence at a page turn, numbers: 0193, 0199, 0204) ¦
+- Second figure, numbers: 0161, 0166, 0186; HQ-VF-0190)
+- Second figure, cases: V34 (i0129) and V35 (i0158, i0171);
+- Lettering without tail, numbers: 0145, 0147; HQ-VF-0104, 0182, 0191)
+- Lettering without tail, cases: V33 i0045, V34 i0166, V35 i0152, i0180 ¦
+- Roots: ¦ Roots round the legs, or along the net (HQ-VF-0087, 0123, 0205) ¦ V17 i0093, i0101; V24 i0064; V38 i0186–i0187 ¦ An echo of form; no character speaks of them, and the blocker of V38 refuses the name “immovable” (i0190) ¦
+- Tints: 0086, 0093, 0098).
+- HQ-VA-001: V01 to V38 inspected in full; later volumes not inspected ¦ CLOSED for V01 to V38 (`HQ-TX-0001` to `HQ-TX-0038`);
+- HQ-VA-003: established for V01 to V38;
+
+The sign ¦ stands for the border of a table cell.

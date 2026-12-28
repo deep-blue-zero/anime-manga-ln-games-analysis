@@ -338,3 +338,114 @@ Text of the current view at the end of V37, replaced there under `HQ-TX-0038`, w
 - HQ-AH-045, HQ-AH-046: ¦ HQ-AH-045, HQ-AH-046 ¦ 2026-12-28 ¦ Volumes 36 and 37 integrated under `HQ-TX-0036` and `HQ-TX-0037` ¦
 
 The sign ¦ stands for the border of a table cell.
+
+## Volume 39
+
+Arguments are in the [volume reading](../readings/HQ_COL_V39_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V39 unless marked V01 to V38.
+
+### Action movements
+
+Karasuno's points stand first. “Computed” marks a score that no board or caption shows and that follows from the points before and after.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0697 | i0011–i0015 | Sawamura digs Hoshiumi's serve; the front players and those behind run at once, Hinata among them; Tanaka hits from the right past the outer hand, and the ball flies off Suwa's arms | 2–2 | None | 4.1 |
+| HQ-A-0698 | i0018–i0024 | Tanaka serves into the net; he receives Hirugami's serve, three pairs of arms rise before Hinata, and the ball brushes a finger and comes down behind the block | 2–3; 3–3 | None | 4.1 |
+| HQ-A-0699 | i0031–i0036 | Tsukishima touches a quick after Hinata's serve; Azumane scores against two, Hakuba against two; Sawamura lets Nozawa's serve go by | 4–3, 4–4, 5–4, all computed | None | 4.2 |
+| HQ-A-0700 | i0037–i0043 | Kageyama, Tsukishima and Tanaka jump at the word of a count and stop Hoshiumi | 7–5 | The points between 5–4 and 6–5 | 4.2 |
+| HQ-A-0701 | i0051–i0053 | Hakuba plays Azumane's serve; Nozawa's set drifts from the net; Hoshiumi hits off the block, far out | 7–6 | Whether it was meant: the commentators and Udai think so | 4.3; 9 |
+| HQ-A-0702 | i0061–i0065 | Hoshiumi digs Kageyama's serve, rolls and runs for the attack, Hakuba scores; in the next rally Azumane's reception goes over the net, Kanbayashi digs it, and Hoshiumi sets Hakuba from the corner | 9–8; 9–9 | None | 4.3 |
+| HQ-A-0703 | i0072–i0075 | Hoshiumi's serve lands beside Azumane; after a time-out of Karasuno's Tanaka hits past two pairs of arms and off Kanbayashi's | 9–10; then a point for Karasuno | The score after the second point is not printed | 4.4 |
+| HQ-A-0704 | i0076–i0078 | Nozawa plays a ball that another, probably Hakuba, has claimed; Hoshiumi scores from the back row; Hinata throws himself after the ball with both arms and does not get it up | A point for Kamomedai | The score is not printed; the owner of the claim is by the tail | 8; 9 |
+| HQ-A-0705 | i0081–i0082 | Suwa, Bessho and Hoshiumi stand on one side before Azumane; Sawamura sets him, the ball is touched, Nozawa scores from the counter-attack | 12–13, computed | None | 4.4 |
+| HQ-A-0706 | i0085–i0092 | Kageyama sets Tsukishima in the middle, and three stop him; after a time-out he sets him there again, and the ball goes past three | 12–14; 13–14 | None | 4.4; 4.5 |
+| HQ-A-0707 | i0094–i0097 | The shift stands before Tanaka; Tsukishima's ball is touched, and Hoshiumi sends the next past his arms to the end of the court | 19–22 | The points from 17–19 are not all drawn | 4.5 |
+| HQ-A-0708 | i0099–i0100 | Azumane, Sawamura and Nishinoya meet under a serve; Kageyama, running, names Tanaka, who hits into three | 19–23, computed | None | 4.5; 8 |
+| HQ-A-0709 | i0101–i0104 | Azumane scores from the back; Kinoshita, sent in, serves and spoils the pass; Hoshiumi hits the poor ball off a hand at the edge of the block | 20–23; 20–24 | None | 4.5 |
+| HQ-A-0710 | i0105–i0109 | Tanaka receives; Hinata leaps from before Hirugami to before Hakuba, who jumps with him; Azumane hits from the back row behind him; Hakuba jumps again and stops the ball | Kamomedai win the set, 20–25 | None | 4.5; 4.6 |
+| HQ-A-0711 | i0132–i0136 | Hakuba scores from the back; Karasuno answer with the attack of all, Tanaka hitting; Hoshiumi hits past the block, Nishinoya gets a hand to it | 0–1, computed; 1–1; 1–2 | None | 4.7 |
+| HQ-A-0712 | i0137–i0143 | Nishinoya digs Hoshiumi; Hinata runs along the net to its other end; Hirugami and Hoshiumi lean after him, and he scores | 4–3 | The points from 1–2 to 3–3 are only glimpsed | 4.7 |
+| HQ-A-0713 | i0143–i0147 | Hakuba scores; Nishinoya digs Hoshiumi's serve, Hinata runs to the right, and Kageyama himself puts the second ball over | 4–4, computed; 5–4 | None | 4.7 |
+| HQ-A-0714 | i0153–i0159 | Nozawa scores after Azumane's serve, Hinata and Kageyama late; Hinata scores from a run along the net at its right-hand end; two serves are caught by the net | 5–5; 6–5; 7–6 | The two servers, probably Hinata and Hakuba, by the rotation | 4.8; 8 |
+| HQ-A-0715 | i0159–i0162 | A pass goes long, Suwa brings it back from the net, and Hoshiumi, from the back row, hits off Tsukishima's hand | A point for Kamomedai | The score is not printed; the points to 9–9 | 4.8 |
+| HQ-A-0716 | i0163–i0166 | Hakuba stands alone before Azumane; Tanaka receives Suwa's serve badly, Kageyama brings the ball up on one leg, and Azumane scores; Hirugami evens from the middle | 10–9; 10–10, computed | None | 4.8 |
+| HQ-A-0717 | i0167–i0170 | Sawamura digs with difficulty; Nishinoya sets in the jump; Azumane hits, and Hirugami beside Nozawa stops the ball | 10–11, computed | None | 4.8 |
+| HQ-A-0718 | i0175–i0181 | Hoshiumi's serve drops short off the net, and the setter must take it; Tanaka sets Azumane in a deep lunge; three go up, and the ball comes back off the block; Hakuba hits, Tanaka digs; Kageyama throws a quick forward along the length of the court, and Hinata scores | 11–11 | Who calls 「頼む!」 (“please!”), i0178 | 4.9; 10 |
+| HQ-A-0719 | i0181–i0185 | Azumane's serve hits the tape; Hirugami's serve goes to him, and he cannot control it | 11–12; 11–13 | None | 4.9 |
+| HQ-A-0720 | i0187–i0188 | Hirugami serves at Azumane again; Sawamura calls it out, and he ducks away beneath it | 12–13 | None | 4.9 |
+| HQ-A-0721 | i0188–i0190 | Bessho's hit is slowed by Tsukishima and Kageyama; Hinata plays the ball up and scores from the back on the right | 13–13 | None | 4.9; 9 |
+
+The calls for a ball stand in the table of section 8 of the reading (HQ-C-0048).
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0204 | i0007–i0191 | One match, from 1–2 in the first set to 13–13 in the second; the points left out are listed in section 8 of the reading | High |
+| HQ-T-0205 | i0027 (V10 i0156) | A blue memory of the match in which the boy Tsukishima saw the number ten of Karasuno | High for the match; whose memory it is follows from the face |
+| HQ-T-0206 | i0040, i0042–i0043 | An earlier talk about the moment of the jump, printed in two parts round the block that it explains | High for the order; its date is not given |
+| HQ-T-0207 | i0055–i0060 | Hoshiumi's years at middle school, in words, and his second year at primary school | High |
+| HQ-T-0208 | i0111, i0113 | The quarter-final on the next court ends while Karasuno rest between the sets | High |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0292 | Kamomedai move three blockers to one side, and this has a name | Karasuno, from Takeda and Ukai; Date Tech; the commentators and watchers see it | None named | i0081–i0084 |
+| HQ-K-0293 | Hakuba alone before Azumane is a “release” | Date Tech, from Futakuchi and Sakunami | Karasuno are not shown to have the name | i0163–i0165 |
+| HQ-K-0294 | Karasuno's last attack of the first set had startled Hoshiumi and Hirugami | Kamomedai | Karasuno, so far as shown | i0115–i0116 |
+| HQ-K-0295 | Hoshiumi has known since long ago that he is weak | Hakuba and Hirugami, from him | Udai, who speaks of the same thing, does not hear him | i0066–i0069 |
+| HQ-K-0296 | Both sides have changed the order of their players for the second set | The two coaches; Date Tech, Kuroo and Kenma, by reckoning | None named | i0121–i0129, i0149 |
+| HQ-K-0297 | Tsukishima wants the ball in the middle once more | Kageyama, from him | The commentator, who praises the setter for the choice | i0089–i0092 |
+| HQ-K-0298 | Azumane finds himself of no use | He himself | Whether Sawamura has guessed it is not shown | i0181, i0186 |
+| HQ-K-0299 | Azumane has looked too hard at the wall in front of him | He himself, in boxes | His team, so far as shown | i0169 |
+| HQ-K-0300 | Sugawara keeps from Azumane that Kamomedai's block is like a wall of Aones | Sugawara, by his thought; Yamaguchi and Tsukishima know the comparison | Azumane | i0025 |
+| HQ-K-0301 | How the block of Kamomedai works | Mika, from Daishō | None named | i0028–i0029, i0034–i0035 |
+
+Changed rows: HQ-K-0288, that Hoshiumi is not shown to know of Udai's presence, still holds. HQ-K-0290 is carried further: Karasuno find against this block breadth (i0117), and Ukai calls the thought of having many hitters right (i0118).
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0216 | Kamomedai | The blockers do not guess; they see to whom the ball is set and react, close together, at least two to every side | Boxes with the name “bunch read block”; Daishō to Mika | i0022–i0023, i0028–i0029, i0034–i0035 |
+| HQ-G-0217 | Kamomedai | All blockers are moved to one side when the rotation leaves Karasuno few hitters | Drawn twice; named by Aone, explained by Ukai, Futakuchi and others | i0081–i0084, i0094 |
+| HQ-G-0218 | Kamomedai | One man is set apart to mark a strong hitter | Drawn; named by Futakuchi, explained by Sakunami | i0163–i0165 |
+| HQ-G-0219 | Both sides | The order at the beginning of a set is turned against the opponents' weakest or strongest place | Futakuchi and Sakunami; Ukai in boxes | i0121–i0129, i0156 |
+| HQ-G-0220 | Kamomedai | To break with the serve, make the attack monotonous and finish it with the block | Boxes without a certain owner | i0174 |
+| HQ-G-0221 | Karasuno | Three jump at one count, later than at other hitters, against Hoshiumi | Ukai, as remembered; Tsukishima | i0040–i0043 |
+| HQ-G-0222 | Karasuno | What is right should be said, also to those who do it unsure | Ukai to the team; Takeda to Ukai | i0118–i0121 |
+
+Again in use: the attack of all, i0012, i0135 (HQ-G-0093); that somebody else sets when the setter cannot, Sawamura, Nishinoya and Tanaka, i0082, i0167–i0168, i0176 (HQ-G-0109, there of Fukurōdani).
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0198 | Why is Tanaka stopped at 19–23? | Three men have waited for him, i0094, i0099; he has been too conscious of the block and is in a hurry, Akiteru, i0100; he is as good as marked by name, Udai, i0100 | Joint; no word of his own on it |
+| HQ-CD-0199 | Why is Azumane stopped at 10–11? | He has looked too hard at the wall in front of him, his own finding, i0169; Hirugami has come over from the middle, i0168–i0169 | Joint |
+| HQ-CD-0200 | Why is Hakuba in time for the second jump? | His hands are over the net when he merely stands, the commentator, i0108; attacks out of the same slot come where the hands already are, Kageyama and Azumane, i0117 | Joint |
+| HQ-CD-0201 | Why does Kageyama set Tsukishima in the middle again? | Tsukishima's “don't run away”, i0089–i0092; a bold setter who tries once more, the commentator, i0092 | Open; no thought of Kageyama's decides it |
+| HQ-CD-0202 | What brings Hinata past the block at 4–3? | Breadth, i0138–i0141; a dedicate shift cannot cope with it, Kuroo, i0143; the changed order puts him where the attack was thinnest, i0123–i0129 | Joint |
+| HQ-CD-0203 | Do Kamomedai's arrangements aim at a man or follow the rotation? | At a man: i0084, i0094, i0165, i0166; with the rotation: i0083, i0123, i0173 | Open |
+
+### Moved out of the root view
+
+Text of the current view at the end of V38, replaced there under `HQ-TX-0039`, word for word, with links adapted to this folder.
+
+- Frontier: Frontier: end of V38;
+- Situation: Karasuno are behind Kamomedai 1–2 in the first set (V38 i0188);
+- Defence: a count joins the jump (HQ-G-0100).
+- Kamomedai: strong in the block, where Hirugami waits for the set (V28 i0051–i0057; HQ-G-0213, HQ-G-0214).
+- Karasuno know: that the block is the chief trouble with Kamomedai (0290) ¦
+- Karasuno do not know: the numbers for the zones (0259), and that Kenma is tiring (0263) ¦
+- Kageyama knows: and that a way was made for Yaku (0268) ¦
+- Tokyo's teams know: Daishō: why he dislikes Tsukishima (0252);
+- Other schools know: Kamomedai, from a video, the quick (0291) ¦
+- Open: *The match with Kamomedai*: whether Hirugami goes on passing over Hinata, and what Karasuno do about it.
+- Causes: in V06 to V38 that are not named here are contributory, or inferred from one account (rows HQ-CD-0026 to 0197 in the partitions)
+- HQ-AA-001: CLOSED for V01 to V38 (`HQ-TX-0001` to `HQ-TX-0038`)
+- HQ-AA-002: segmentation verified for V01 to V38;
+- HQ-AH-045 to HQ-AH-047: ¦ HQ-AH-045 to HQ-AH-047 ¦ 2026-12-28 ¦ Volumes 36 to 38 integrated under `HQ-TX-0036` to `HQ-TX-0038` ¦
+
+The sign ¦ stands for the border of a table cell.
