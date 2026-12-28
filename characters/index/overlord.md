@@ -1009,10 +1009,12 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `v04`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 4: one intermission scene.; continuity `japanese-light-novels`
   - `v15`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 15.; continuity `japanese-light-novels`
   - `v16`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 16.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`claim-ledger` — Disclosure and claim ledger: OVL-CLM-0183 on her childhood trauma and conduct toward the Eleventh Seat](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`command-world-ledger` — Command and world ledger: OVL-CHR-0064 with its volume updates and monograph queue watch](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
+  - [`v04-deep-reading` — V04 deep reading: her single intermission scene with the Black Scripture captain (sections B, D, H and the voice register)](../../series/overlord/readings/OVL_V04_DEEP_READING.md)
   - [`v15-deep-reading` — V15 deep reading: abuse recalled in a lucid dream and the waking scene before deployment (sections B, C, E)](../../series/overlord/readings/OVL_V15_DEEP_READING.md)
   - [`v16-deep-reading` — V16 deep reading: confessional to Valerian, patricide of Decem and the duel with Mare (sections B, C, E, G)](../../series/overlord/readings/OVL_V16_DEEP_READING.md)

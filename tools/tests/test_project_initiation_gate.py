@@ -1293,6 +1293,19 @@ class RunAdmissionTests(unittest.TestCase):
         self.assertEqual(self.failures(self.candidate()), [])
         self.assertTrue(any("active authorized run" in e for e in self.failures(self.candidate(new=True))))
 
+    def test_evaluation_readiness_is_required_on_a_new_source_closeout(self):
+        self.publish(self.candidate("active"))
+        candidate = self.candidate()
+        entrypoint = self.fixture.entrypoint
+        errors = validate_project_initiation_gate(candidate, set(), check_evaluation_closeout=True)
+        self.assertTrue(any("evaluation_readiness" in error for error in errors), errors)
+        original = candidate.entries[entrypoint]
+        for state in (b"PENDING_ANALYSIS", b"PENDING_AUDIT", b"ACCEPTED"):
+            candidate.entries[entrypoint] = SnapshotEntry(entrypoint, original.mode, original.data.replace(
+                b"  run_state: completed\n", b"  run_state: completed\n  evaluation_readiness: " + state + b"\n"))
+            self.assertFalse(any("evaluation_readiness" in error for error in validate_project_initiation_gate(
+                candidate, set(), check_evaluation_closeout=True)))
+
     def frozen_publication(self, *, authorize=True):
         from frozen_publication import FIELD
 
