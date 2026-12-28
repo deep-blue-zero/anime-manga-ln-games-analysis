@@ -115,12 +115,12 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-28
-revision: AV-2026-12-28I
+revision: FORM-2026-12-28J
 ---
 
 # A-Hu: Local Heroism, Belief, Myth, and Misrecognition
 
-> **Current reading · AV-2026-12-28I.** [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) supply the current return to the two episodes. Compare U7 and U31–33 for a father's post, a child's voice and a dog's decision, U34–37 and Z48 for two public stories and an explanation in private, Z8, Z17, Z32–33 and Z109–114 for what each party can know and ask of the other. Use §47 for local identifiers.
+> **Current reading · FORM-2026-12-28J.** [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) supply the current return to the two episodes. Compare U7 and U31–33 for a father's post, a child's voice and a dog's decision, U34–37 and Z48 for two public stories and an explanation in private, Z8, Z17, Z32–33 and Z109–114 for what each party can know and ask of the other. For the distinction between visibility and credit in §15 see U21–23 and U34–35. Use §47 for local identifiers.
 
 ## 0. Authority, scope, and reading rule
 
@@ -650,13 +650,13 @@ The episode does not make that claim universally true. X secretly helps.
 
 But the manner of his help confirms part of the diagnosis.
 
-The central apex hero is present only as an anonymous civilian. The neighborhood cannot formally request, coordinate, or hold him publicly accountable. His aid is benevolent contingency rather than accessible public service.
+The customer who comes for a drink has dark hair. A-Hu gets to see a man in white on the paving and on the shutter, already in X's public colors (§19, U21–23). The publicity for the rescue leaves X out (U34–35). The neighborhood has gained neither a way of calling him out on a job nor a way of holding him publicly to account for what he does on it.
 
 Original Nice is also present, but elite hero labor has been captured by the very corporate operation threatening the residents.
 
 Thus the neighborhood experiences two failures of centralized prestige:
 
-- the good apex hero helps privately and unpredictably;
+- X helps unpredictably and gets no public credit here,
 - the famous managed hero appears publicly on the wrong side.
 
 A-Hu's local hero project answers a real problem:
