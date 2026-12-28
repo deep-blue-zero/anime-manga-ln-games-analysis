@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Kodachi Taiga: bounded reconstruction mod
 artifact_id: AFS_TAIGA_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -35,7 +35,7 @@ continuity: "Light novels, Japanese text"
 source_boundary: "Eighth book, AFS-JP-TWILIGHT-W01; he does not occur in the other seven"
 temporal_boundary: "From the age of nine, as told, to the night of May 31, Reimei 21; one report from June"
 basis_commit: "297107e9ed3bba46a18f6d80e9f15373285b0ca2"
-model_version: "1.0"
+model_version: "1.1"
 model_class: MODEL_BOUNDED
 inspection_lanes: ["Japanese text"]
 excluded_evidence: "Hidden scene T10, opened only after the test; the afterword"
@@ -76,7 +76,7 @@ No rule is promoted. R2 to R4 and R8 rest on May 31 alone, on one plan and mostl
 ### R1. When Ichizu threatens the bond, Taiga gives up his objection
 
 - **When:** Taiga objects to something that Ichizu wants, or knows it to be wrong, and she threatens or offers to part. **Stakes:** that she will dislike or leave him. **State:** any attested.
-- **Then:** he drops the objection and looks for a way to do as she wishes. At thirteen he names the risk of being seen; when she says that she will never play with him again, he answers: 「違う！隠れて会えばいいだけで」 (“That's not it! We just have to meet in secret”; TWILIGHT:s029:p0016–0018). At the cliff he refuses at first, and then consents to die with her, which he does not want, so that she will not dislike him (TWILIGHT:s029:p0144–0148, p0212–0217, p0241–0243). After the council she offers to part, and he clings to her and lets her wish for harm grow (TWILIGHT:s029:p0086–0091).
+- **Then:** he drops the objection and looks for a way to do as she wishes. At thirteen he names the risk of being seen; when she says that she will never play with him again, he answers: 「違う！隠れて会えばいいだけで」 (“That's not it! We just have to meet in secret”; TWILIGHT:s029:p0016–0018). At the cliff he refuses at first. When she reproaches him with being unable to die with her, he offers it himself, in tears and against his own wish, so that she will not dislike him (TWILIGHT:s029:p0144–0148, p0168, p0212–0217, p0223, p0241–0243). After the council she offers to part, and he clings to her and lets her wish for harm grow (TWILIGHT:s029:p0086–0091).
 - **Unlikely:** that he holds to his objection and accepts her anger.
 - **Inhibitor:** he does object first, with practical reasons.
 - **Exception:** he does not let go of her person. At the last moment he still holds on to her (TWILIGHT:s029:p0269–0272).

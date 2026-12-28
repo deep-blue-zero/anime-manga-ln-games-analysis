@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Current state and corpus map"
 artifact_id: AFS_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: agents-of-the-four-seasons
-version: "2.4"
+version: "2.5"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -61,7 +61,7 @@ execution_profile:
 
 Canonical root and continuing branch: `series/agents-of-the-four-seasons`. **春夏秋冬代行者** is the Japanese light-novel cycle by 暁佳奈. Available metadata covers the two parts of Spring, Summer and Autumn and the separately titled Archer of Dawn and Archer of Twilight. The Japanese novel editions govern this project independently of translations and adaptations.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized continuous run has reached its terminal boundary, **AFS-JP-TWILIGHT-W01**: all eight books are read and accepted, the sequential run is **completed**, and no further reading is authorized. The closeout that the same authorization covers has begun. The [readiness audit](audits/AFS_CLOSEOUT_READINESS_AUDIT.md), the [qualification register](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md), the three specialist studies, the 44 character monographs and the 26 reconstruction models are finished and have been compared with each other; the documents linked under [Closeout](#closeout) exist, and what is not linked there does not exist yet. The front matter holds the exact start, terminal boundary and high-water mark.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized continuous run has reached its terminal boundary, **AFS-JP-TWILIGHT-W01**: all eight books are read and accepted, the sequential run is **completed**, and no further reading is authorized. The closeout that the same authorization covers has begun. The [readiness audit](audits/AFS_CLOSEOUT_READINESS_AUDIT.md), the [qualification register](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md), the three specialist studies, the 44 character monographs the 26 reconstruction models, the register of unresolved findings and the integrated synthesis are finished; the documents linked under [Closeout](#closeout) exist, and what is not linked there does not exist yet. The front matter holds the exact start, terminal boundary and high-water mark.
 
 The question that motivates this architecture is how a role that carries a season is exercised by a particular person and sustained by other people and institutions. The eight slots are named by book and part. Publisher release, story time, a focalizer's information, and approved admission each require their own mapping; neither directory order nor a familiar seasonal cycle determines them.
 
@@ -85,11 +85,12 @@ The question that motivates this architecture is how a role that carries a seaso
 | [Study of chronology, disclosure and focalization](studies/AFS_CHRONOLOGY_DISCLOSURE_AND_FOCALIZATION_STUDY.md) | Story time, order of telling, who knows what and when, and the crosswalk from release to admission |
 | [44 character monographs](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md#documents) | One self-contained portrait for each person who qualifies; the register links them all |
 | [Acceptance record of the monographs](audits/AFS_PORTRAIT_ACCEPTANCE_RECORD.md) | Results of the reviews for self-containment and fidelity, and what these do not show |
-| [26 reconstruction models](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md#documents) | For each person with enough attested conduct, rules of conduct with their occasions, exceptions and limits; the register links them all. They are ordered records and have not been shown to predict better than a page of facts |
+| [26 reconstruction models](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md#documents) | For each person with enough attested conduct, rules of conduct with their occasions, exceptions and limits; the register links them all. They are ordered records, and no advantage in prediction has been shown |
 | [Validation record of the models](audits/AFS_RECONSTRUCTION_VALIDATION.md) | How each was tested, what failed, and why seven proposed models are not published |
 | [Convergence record](audits/AFS_CONVERGENCE_RECORD.md) | Contradictions between studies, monographs and models, how each was settled in the Japanese text, and what remains open |
-| Register of unresolved findings | To follow |
-| Integrated synthesis, closing report and handoff | To follow |
+| [Register of unresolved findings](audits/AFS_UNRESOLVED_FINDING_REGISTER.md) | The open questions of all eight readings with what later books say about them and what would decide them |
+| [Integrated series synthesis](studies/AFS_INTEGRATED_SERIES_SYNTHESIS.md) | What the eight books, taken together, show and argue about people whose existence is a public service, with the rival overall readings and the limits of each |
+| Evidence manifest, closing report and handoff | To follow |
 
 ## Accepted units
 

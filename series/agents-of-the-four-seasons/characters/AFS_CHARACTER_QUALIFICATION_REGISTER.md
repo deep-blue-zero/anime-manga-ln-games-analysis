@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Character qualification register"
 artifact_id: AFS_CHARACTER_QUALIFICATION_REGISTER
 artifact_type: character_qualification_audit
 series: agents-of-the-four-seasons
-version: "1.4"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -400,7 +400,7 @@ She is polite and happy with Eken at the park, plays the bride in the car, tells
 
 *Largest gaps and what would reopen the question:* Everything lies in one book and, apart from Taiga's memories, within a few days; those memories are his and favor her. Her life under Kaguya's protection, a talk with her father, or a scene without Taiga and Kaguya would reopen the assessment.
 
-*Model:* Published as [reconstruction model](AFS_ICHIZU_RECONSTRUCTION_MODEL.md), bounded. Seven rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
+*Model:* Published as [reconstruction model](AFS_ICHIZU_RECONSTRUCTION_MODEL.md), bounded. Seven rules rest on two or more distinct occasions in every part, two more (R1, R6) in one of their two halves. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 ### Persons with broad evidence on one side
 
@@ -498,7 +498,7 @@ He is shown at the amusement park, in the car, in the palace and at the cliff, a
 
 *Largest gaps and what would reopen the question:* What he feels about the blows, about Nagumo and about Kaya is not told, and after the cliff he is only reported to be in custody. A scene in custody, or with his father, would call for a new assessment.
 
-*Model:* Published as [reconstruction model](AFS_TAIGA_RECONSTRUCTION_MODEL.md), bounded. Six rules rest on two or more distinct occasions. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
+*Model:* Published as [reconstruction model](AFS_TAIGA_RECONSTRUCTION_MODEL.md), bounded. Six rules rest on two or more distinct occasions in every part, one more (R4) in one of its two halves. The reserved scenes, the audit of the rules and what failed are in the [validation record](../audits/AFS_RECONSTRUCTION_VALIDATION.md).
 
 #### 27. Amane Teruyuki
 
