@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Current state and corpus map"
 artifact_id: AFS_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: agents-of-the-four-seasons
-version: "2.5"
+version: "2.6"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -42,7 +42,7 @@ sequential_execution:
   next_candidate_operation: NONE_SEQUENTIAL_RUN_COMPLETE
   confirmation_between_units: false
   run_state: completed
-  evaluation_readiness: PENDING_ANALYSIS
+  evaluation_readiness: ACCEPTED
 source_admission: ACCEPTED_THROUGH_AFS-JP-TWILIGHT-W01
 run_authorization: OWNER_AUTHORIZED_20261228
 execution_profile:
@@ -61,7 +61,7 @@ execution_profile:
 
 Canonical root and continuing branch: `series/agents-of-the-four-seasons`. **春夏秋冬代行者** is the Japanese light-novel cycle by 暁佳奈. Available metadata covers the two parts of Spring, Summer and Autumn and the separately titled Archer of Dawn and Archer of Twilight. The Japanese novel editions govern this project independently of translations and adaptations.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized continuous run has reached its terminal boundary, **AFS-JP-TWILIGHT-W01**: all eight books are read and accepted, the sequential run is **completed**, and no further reading is authorized. The closeout that the same authorization covers has begun. The [readiness audit](audits/AFS_CLOSEOUT_READINESS_AUDIT.md), the [qualification register](characters/AFS_CHARACTER_QUALIFICATION_REGISTER.md), the three specialist studies, the 44 character monographs the 26 reconstruction models, the register of unresolved findings and the integrated synthesis are finished; the documents linked under [Closeout](#closeout) exist, and what is not linked there does not exist yet. The front matter holds the exact start, terminal boundary and high-water mark.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized continuous run has reached its terminal boundary, **AFS-JP-TWILIGHT-W01**: all eight books are read and accepted, the sequential run is **completed**, and no further reading is authorized. The closeout that the same authorization covers is **complete**: every document that it was to produce exists and is linked under [Closeout](#closeout), and every analytical document among them was accepted after review by somebody who had not written it. This is the result of a first pass by one crew and no validation by another. The front matter holds the exact start, terminal boundary and high-water mark.
 
 The question that motivates this architecture is how a role that carries a season is exercised by a particular person and sustained by other people and institutions. The eight slots are named by book and part. Publisher release, story time, a focalizer's information, and approved admission each require their own mapping; neither directory order nor a familiar seasonal cycle determines them.
 
@@ -90,7 +90,10 @@ The question that motivates this architecture is how a role that carries a seaso
 | [Convergence record](audits/AFS_CONVERGENCE_RECORD.md) | Contradictions between studies, monographs and models, how each was settled in the Japanese text, and what remains open |
 | [Register of unresolved findings](audits/AFS_UNRESOLVED_FINDING_REGISTER.md) | The open questions of all eight readings with what later books say about them and what would decide them |
 | [Integrated series synthesis](studies/AFS_INTEGRATED_SERIES_SYNTHESIS.md) | What the eight books, taken together, show and argue about people whose existence is a public service, with the rival overall readings and the limits of each |
-| Evidence manifest, closing report and handoff | To follow |
+| [Evidence manifest](audits/AFS_EVIDENCE_MANIFEST.md) | Digests of the eight source files and of every document at the frozen commit |
+| [First-pass closeout report](audits/AFS_FIRST_PASS_CLOSEOUT_REPORT.md) | What was commissioned, what exists, how it was accepted, on what it depends, and what was not done |
+| [Handoff to the second crew](audits/AFS_SECOND_CREW_HANDOFF.md) | For the owner now, and for the second crew after its own reading is frozen |
+| [Neutral baseline](audits/AFS_BLIND_CREW_BASELINE.md) | The only page of the present state that readers of the second crew may receive before that, together with the earlier commit that it names; it says nothing about the story |
 
 ## Accepted units
 
@@ -105,7 +108,7 @@ The question that motivates this architecture is how a role that carries a seaso
 | AFS-JP-AUT2-W01, 秋の舞 下 | [Dance of Autumn, Part 2](readings/AFS_AUT2_DEEP_READING.md), with [errata](audits/AFS_CLOSEOUT_READINESS_AUDIT.md#errata-to-the-accepted-readings-and-checkpoints) | [Entering state](checkpoints/AFS_AUT2_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_AUT2_CHECKPOINT.md), with [errata and clarifications](checkpoints/AFS_TWILIGHT_CHECKPOINT.md#effect-on-the-earlier-books-record) |
 | AFS-JP-TWILIGHT-W01, 黄昏の射手 | [Archer of Twilight](readings/AFS_TWILIGHT_DEEP_READING.md), with an [erratum](audits/AFS_CLOSEOUT_READINESS_AUDIT.md#errata-to-the-accepted-readings-and-checkpoints) | [Entering state](checkpoints/AFS_TWILIGHT_ENTERING_STATE.md), [checkpoint](checkpoints/AFS_TWILIGHT_CHECKPOINT.md), with an [erratum on AFS-TWILIGHT-F42](audits/AFS_CLOSEOUT_READINESS_AUDIT.md#errata-to-the-accepted-readings-and-checkpoints) |
 
-The two ledgers carry the cumulative state through the accepted boundary. The analysis is a first pass by one crew. A separate crew has not yet read the books independently.
+The two ledgers carry the cumulative state through the accepted boundary. The analysis is a first pass by one crew. A separate crew has not yet read the books independently; until its reading is frozen, its readers may see only the [neutral baseline](audits/AFS_BLIND_CREW_BASELINE.md).
 
 ## Run authorization
 
