@@ -4,9 +4,9 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_PERSON_RELATIONSHIP_LEDGER
 artifact_type: character_relationship_ledger
 generation: HNL-G1
-version: "1.4"
+version: "1.5"
 status: canonical
-authority_scope: "Typed person, state, knowledge, directed-edge and expression records through V03, with their schemas; no qualification or reconstruction finding"
+authority_scope: "Typed person, state, knowledge, directed-edge and expression records through V04, with their schemas; no qualification or reconstruction finding"
 source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01; admission state is owned by the entrypoint"
 canonical_home: series/hiroshi-noharas-lunch/HNL_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
@@ -18,10 +18,10 @@ do_not_use_as_current_authority: false
 
 | Control | Present state |
 |---|---|
-| Admitted / inspected volumes | 3 / 3 (V01, V02, V03) |
-| Established people / state / knowledge events | 10 / 51 / 18 |
-| People with name evidence | 10 of 10 |
-| Directed edges / Japanese or ordinary samples | 34 / 31 |
+| Admitted / inspected volumes | 4 / 4 (V01, V02, V03, V04) |
+| Established people / state / knowledge events | 11 / 63 / 27 |
+| People with name evidence | 11 of 11 |
+| Directed edges / Japanese or ordinary samples | 46 / 44 |
 | Reconstruction | NOT_READY; no model or test |
 
 Each record links full causal prose and exact witness support. Comic rendering, a monologue's self-description, a running gag, or anything remembered from クレヨンしんちゃん or an adaptation cannot substitute for person-level evidence. A person known from the parent work is recorded only from the supplied pages, with names, relations and circumstances as those pages establish them.
@@ -300,6 +300,92 @@ One row for each direction of a recurring pair, with the prior edge in the first
 
 GAP after V03: Hiroshi speaking to a member of his family in this volume; a longer conversation with Misae; a meal at home; a colleague of his own rank; a senior's view of him. Ordinary talk at a shared lunch is now recorded (i0043, i0047).
 
+## V04 records
+
+Witness for every bare locator: HNL-JP-V04-W01. Arguments are in the [V04 deep reading](readings/HNL_V04_DEEP_READING.md). The woman of general affairs, the waitress of Paopao, the mother and コウちゃん (Kō-chan), the waiter of Yumeiro, the visitor マッケンロー (McEnroe), the contact from Kansai, the owner of the soba shop and the remembered senior stay local to their chapters.
+
+### V04 identity and forms of address
+
+| Key | Source name (reading) | Preferred name | Forms of address and disclosure | First paratext | First narrative locator | Confidence |
+|---|---|---|---|---|---|---|
+| HNL-P0011 | 若井 (わかい) | Wakai | 若井 ("Wakai") without a suffix from Hiroshi and a colleague (i0139 P3, i0141 P2); 彼 ("he") in captions (i0140 P6, i0154 P3). Calls himself 僕, in his rap オレ (i0147 P6). Given name not stated | none | i0139 P3 | HIGH (name) |
+
+Additions for people already recorded: Hiroshi is 野原 ("Nohara") to his senior (i0124 P4), 野原くん ("Nohara", to a junior) to his department head (i0102 P1), 野原係長 ("Subsection Chief Nohara") to Wakai (i0141 P1) and あなた ("dear") to his wife (i0036 P4). ヒロシバーグ (Hiroshiberg) is a role name (i0053 P2). The department head, HNL-P0005, is drawn for the first time, if he is the man of V01: INFERENCE MODERATE, by title and address (i0102–i0104). Haruka is named with ruby again, in her own thought (i0127 P5). Kawaguchi is not named in ch. 31 (i0056) or in ch. 36, where he is very probably the round-faced man who praises Wakai (i0139 P3, i0140 P4): INFERENCE HIGH, by face and build.
+
+| Key | Source name | Kana reading and locator | Latin form and basis |
+|---|---|---|---|
+| HNL-P0011 | 若井 | わかい: ruby, i0139 P3 | Wakai: PROJECT_TRANSLITERATION |
+
+### V04 state
+
+| Event | Subject | Horizon; event time | Proposition | Type; change cause | Trigger, stakes, constraints | Evidence and flags | Counterevidence or alternative | Claims; reading |
+|---|---|---|---|---|---|---|---|---|
+| HNL-E-0052 | HNL-P0001 | V04 ch. 36; standing | Is 係長 ("subsection chief"). Prior event HNL-E-0028 | CIRCUMSTANCE; REVEALED_NOT_NEW | a junior's greeting | Reported by Wakai: speech HIGH (i0141 P1) | none seen | none; [section 9](readings/HNL_V04_DEEP_READING.md#9-lunch-as-work) |
+| HNL-E-0053 | HNL-P0001 | V04 ch. 32, 33, 36; standing | Works at 双葉商事 (no reading printed). Prior event HNL-E-0012 | CIRCUMSTANCE; REVEALED_NOT_NEW | returns to, and works in, a building with this sign | INFERENCE HIGH from the sign (i0088 P4, i0139 P2; partly covered i0100 P1) | nobody says the name | none; [section 9](readings/HNL_V04_DEEP_READING.md#9-lunch-as-work) |
+| HNL-E-0054 | HNL-P0001 | V04 ch. 35; about ten years before | Was taken by a senior to a stand-up soba shop at least once a week, copied his order, and at last won a contract | CIRCUMSTANCE; REVEALED_NOT_NEW | a station he has not used since | drawn memory with SELF_REPORT HIGH (i0123 P3–i0125 P1); the contract by the senior, remembered (i0129 P5) | that it was his first contract is only an inference | HNL-C0019; [section 8](readings/HNL_V04_DEEP_READING.md#8-home-and-the-past) |
+| HNL-E-0055 | HNL-P0001 | V04 ch. 29, 31, 32; standing | Has never got past two naan; usually eats side dishes without a thought; has always used one sauce for gyoza | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | an attempt, a buffet, a junior's example | SELF_REPORT HIGH in thought (i0023 P1, i0061 P7, i0085 P1) | all three are named when he departs from them | none; [ch. 32](readings/HNL_V04_DEEP_READING.md#ch32-第32話-餃子定食の流儀-i0073i0088) |
+| HNL-E-0056 | HNL-P0001 | V04 ch. 34; standing | Reads a business book once in a while | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | a bookshop before lunch | SELF_REPORT HIGH; monologue-only flag (i0107 P4) | whether he bought this one is not shown | none; [ch. 34](readings/HNL_V04_DEEP_READING.md#ch34-第34話-蘭州ラーメンの流儀-i0107i0122) |
+| HNL-E-0057 | HNL-P0001 | V04 end; ch. 28, 31, 35, 36 | Gives people in front of him a part in a story of his own; their own words take it away. Compare HNL-E-0002 | candidate DISPOSITION; REVEALED_NOT_NEW | tears, a waiter, a free croquette, a witty junior | INFERENCE MODERATE for V04, LOW as a trait; comic-presentation flag | many people misread one another in V04; ch. 32 | HNL-C0018; [section 4](readings/HNL_V04_DEEP_READING.md#4-thesis-he-writes-parts-for-other-people-and-they-answer) |
+| HNL-E-0058 | HNL-P0001 | V04 end; ch. 32, 35, 36 | Credits people in front of him aloud. Prior event HNL-E-0044 | candidate DISPOSITION; UNRESOLVED | a new sauce (i0077 P5), a contract, remembered (i0129 P5), an egg (i0151 P3) | OBSERVATION HIGH for the acts; INFERENCE LOW as a trait | the best of Wakai's wit and his lesson stay untold (i0148 P2, i0154 P3) | HNL-C0015, HNL-C0016; [section 10](readings/HNL_V04_DEEP_READING.md#10-stated-grounds-and-inherited-claims) |
+| HNL-E-0059 | HNL-P0001 | V04 ch. 33; the week before | Does not remember that his department head spoke of the frozen-food project. Related: HNL-E-0046 | TEMPORARY; CONTEXT | the head builds on that talk | thought HIGH (i0102 P4) | he does not say so | HNL-Q0017; [section 9](readings/HNL_V04_DEEP_READING.md#9-lunch-as-work) |
+| HNL-E-0060 | HNL-P0004 | V04 ch. 32, 33; standing | Eats gyoza with vinegar alone; could not eat takoyaki every day | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | Hiroshi's lesson; Hiroshi's boast | SELF_REPORT HIGH in speech (i0076 P1, i0103 P4) | none seen | none; [ch. 32](readings/HNL_V04_DEEP_READING.md#ch32-第32話-餃子定食の流儀-i0073i0088) |
+| HNL-E-0061 | HNL-P0006 | V04 ch. 35; fourth meeting | Works part-time at the soba shop; on guard, then moved by Hiroshi's speech. Prior event HNL-E-0050 | CIRCUMSTANCE and TEMPORARY; CONTEXT | he turns up wherever she works | SELF_REPORT HIGH in thought (i0127 P4–P5, i0133 P3) | her better opinion of ch. 26 did not last | HNL-C0006, HNL-C0019; [section 7](readings/HNL_V04_DEEP_READING.md#7-people-and-places-that-return) |
+| HNL-E-0062 | HNL-P0011 | V04 ch. 36; since about a month | Came from Osaka, changing employers; well liked in Hiroshi's section; a helper who would like to join a new project | CIRCUMSTANCE; REVEALED_NOT_NEW | asked to rap about his work | caption HIGH (i0140 P1); SELF_REPORT HIGH inside a rap (i0147 P6) | calls himself half-fledged; modesty and rhyme | none; [ch. 36](readings/HNL_V04_DEEP_READING.md#ch36-第36話-おでんの流儀-i0139i0154) |
+| HNL-E-0063 | HNL-P0011 | V04 ch. 36; standing | Lives in a flat in 春日部 (かすかべ, Kasukabe) and wants a family like Hiroshi's | CIRCUMSTANCE; REVEALED_NOT_NEW | saw the family in a park | SELF_REPORT HIGH in speech (i0152 P3, i0153 P1) | no partner or relative of his is mentioned | HNL-C0019; [ch. 36](readings/HNL_V04_DEEP_READING.md#ch36-第36話-おでんの流儀-i0139i0154) |
+
+### V04 knowledge
+
+| Event | Subject | Proposition | State | How acquired | Time; reader horizon | Layer and confidence | Locators; claims |
+|---|---|---|---|---|---|---|---|
+| HNL-K-0019 | the woman of general affairs (no key) | That Hiroshi took her tears for distress and wanted to help | UNAWARE; hears only talk about food | he does not say it, before or after | ch. 28; the reader knows | INFERENCE HIGH from his words | i0018 P1–P3, i0020 P1–P5; HNL-C0018 |
+| HNL-K-0020 | HNL-P0002 | Why he declines dinner | UNAWARE; asks and is answered three times | "naan" sounds to her like her own "why" | ch. 29; the reader sees the script | speech HIGH | i0036 P5–P6; HNL-Q0017 |
+| HNL-K-0021 | HNL-P0004 | What the cheap boxed lunches are for | UNAWARE | asks and is put off | ch. 31; the reader knows | speech HIGH | i0056 P1–P5; HNL-Q0009 |
+| HNL-K-0022 | HNL-P0005, HNL-P0004 | That Hiroshi ate takoyaki for three days as research | both BELIEVE it; it is false | the head infers it, Hiroshi assents and repeats it | ch. 33; the reader knows | speech HIGH | i0102 P5–i0103 P5; HNL-Q0009 |
+| HNL-K-0023 | HNL-P0006 | That Hiroshi seeks her out. Prior event HNL-K-0015 | BELIEVES it on his arrival; not named again after his speech | he looks in, bows and smiles, she thinks at her | ch. 35; the reader knows the cause | thought HIGH | i0127 P2–P5, i0133 P3, i0138 P5; HNL-C0006 |
+| HNL-K-0024 | HNL-P0001 | That the part-timer has met him three times, and what she thinks of him. Prior event HNL-K-0016 | UNAWARE | no disclosure; he takes her for a girl who was told to serve him | ch. 35; the reader knows throughout | INFERENCE HIGH | i0126 P4, i0131 P4, i0132 P6; HNL-C0006, HNL-C0019 |
+| HNL-K-0025 | the owner of the soba shop (no key) | That this guest is the young man for whom a favour was kept | UNAWARE | is not told; does not understand the teasing | ch. 35; the reader knows | speech HIGH | i0138 P1–P5; HNL-C0018 |
+| HNL-K-0026 | HNL-P0011 | That Hiroshi treated the lunch as a contest | UNAWARE | nothing is said or noticed | ch. 36; the reader knows throughout | INFERENCE HIGH | i0141 P7, i0145 P7, i0153 P3; HNL-C0018, HNL-PD0042 |
+| HNL-K-0027 | HNL-P0001 | That Wakai saw him with his family and has made him his model | UNAWARE, then KNOWS | Wakai tells him | ch. 36; the reader learns it with him | speech HIGH | i0152 P2–i0153 P3; HNL-C0019, HNL-Q0016 |
+
+### V04 directed relationships
+
+One row for each direction of a recurring pair, with the prior edge in the first cell. Wakai is entered because he is named, is a colleague and can return.
+
+| Event | From → to | Horizon; setting | Expressed position and shown conduct | Recipient response | Inferred state; confidence | Asymmetry | Counterevidence or alternative | Locators; claims |
+|---|---|---|---|---|---|---|---|---|
+| HNL-D-0035; prior HNL-D-0029 | HNL-P0001 → HNL-P0004 | ch. 31, 32, 33; WORK, MEAL | Evades his question and scorns him in thought; teaches a sauce, yields, credits him, experiments with him; claims a merit before him | asks, protests, joins in, admires | companionship with claims to superiority; HIGH | seniority; the junior has the better idea about vinegar | the lesson of 33 is partly play | i0056 P1–P4, i0074–i0078, i0103 P4–P5; HNL-C0015, HNL-C0016 |
+| HNL-D-0036; prior HNL-D-0030 | HNL-P0004 → HNL-P0001 | ch. 31, 32, 33, very probably 36; WORK, MEAL | Asks about his lunch; defends his own way; asks whether he dislikes it; laughs; admires his discipline; tells him of the laver; praises Wakai and stays blank at his pun | an evasion, an open answer, a boast | trust and growing ease; HIGH | junior | he misreads folded arms (i0077 P4) | i0056 P1, i0076 P2, i0077 P4, i0083 P5, i0103 P4, i0104 P4, i0139 P3, i0140 P4; HNL-K-0021, HNL-K-0022 |
+| HNL-D-0037; prior HNL-D-0012 | HNL-P0001 → HNL-P0005 | ch. 33; WORK, MEAL | Begins with the truth, coughs, assents to a merit he has not earned, accepts a fifth day | delight and a new duty | deference, with a wish to please; MODERATE | superior | assent may be plain embarrassment | i0102 P2–i0103 P3, i0104 P3; HNL-Q0009 |
+| HNL-D-0038; prior HNL-D-0011 | HNL-P0005 → HNL-P0001 | ch. 33, probably 32; WORK | Asks for the lunch break with an apology, notices that he eats slowly, credits him with research, passes on his opinion | assent | goodwill and trust, on a false ground; HIGH | superior | identity with the voice of V01 INFERENCE MODERATE | i0100 P2–P5, i0102 P1–P5, i0104 P1–P4, compare i0088 P5; HNL-K-0022 |
+| HNL-D-0039; no prior row | HNL-P0001 → HNL-P0011 | ch. 36; WORK, MEAL | Envies him, plans a contest, demands a rap, compliments and advises him; ashamed of the rivalry; thanks him only when he has gone | courtesy, wit, a confession | rivalry, then remorse and goodwill; HIGH | rank; the junior does not know of the contest | the compliment is planned as an attack (i0151 P2–P3) | i0140 P6–i0141 P7, i0147 P1–P3, i0151, i0153 P3, i0154 P3; HNL-C0018, HNL-C0019 |
+| HNL-D-0040; no prior row | HNL-P0011 → HNL-P0001 | ch. 36; WORK, MEAL | Greets him by rank, joins gladly, puns on a mishap (i0146 P8), raps on demand, names his wish for the project, calls him his goal | advice; silence on the project | respect and liking; HIGH | junior and newcomer | courtesy towards a superior | i0141 P1–P3, i0147 P5–i0148 P1, i0152 P1–i0153 P2; HNL-Q0017 |
+| HNL-D-0041; prior HNL-D-0033 | HNL-P0001 → HNL-P0006 | ch. 35; MEAL, staff and customer | Hears what she says of the croquette and makes too much of it; asks her to carry a message to the owner | puzzlement, then emotion | friendly inattention to her as a person; HIGH | he does not know that they have met | his speech is meant for the owner | i0126 P4, i0129 P1–P4, i0131 P4, i0132 P6–i0133 P1; HNL-Q0017 |
+| HNL-D-0042; prior HNL-D-0034 | HNL-P0006 → HNL-P0001 | ch. 35; MEAL, staff and customer | Startled, warns herself, serves cheerfully, is moved, decides to report his coin, finds him memorable | he does not perceive it | wariness, then regard; HIGH | customer role; she tells him nothing | such regard was undone in ch. 26 | i0127, i0129 P1, i0133 P3–P4, i0138 P5; HNL-C0006, HNL-C0019 |
+| HNL-D-0043; prior HNL-D-0020 | HNL-P0001 → HNL-P0002 | ch. 29, 36; DOMESTIC | Declines dinner and gives a true reason that she cannot follow; elsewhere jokes about her legs; goes straight home to the family | impatience; none shown in ch. 36 | attachment, careless in words; MODERATE | she does not know what he ate | the joke is wrung out of him by the rhyme | i0036 P5–P6, i0148 P4, i0154 P4; HNL-C0005, HNL-Q0018 |
+| HNL-D-0044; prior HNL-D-0019 | HNL-P0002 → HNL-P0001 | ch. 29, 36; DOMESTIC | Welcomes him, expects him to eat, asks why not; scolds the boy beside him | a word that she takes for her own question | care, then impatience; HIGH | she waits with dinner | unnamed in V04; identity by address and house | i0036 P4–P6, i0152 P5, i0154 P4; HNL-K-0020 |
+| HNL-D-0045; prior HNL-D-0021 | HNL-P0001 → HNL-P0003 | ch. 36; DOMESTIC, partly by report | Scolds him in the park and at home; tells Wakai that this is how it always is | shouts, an excuse | routine sternness, fond in retrospect; MODERATE | father | heard only; speaker INFERENCE HIGH | i0152 P5–P7, i0154 P4; HNL-Q0018 |
+| HNL-D-0046; prior HNL-D-0022 | HNL-P0003 → HNL-P0001 | ch. 36; DOMESTIC, partly by report | Fools about; excuses himself with 「よかれと思って」 ("I meant well") | renewed scolding | playful defiance; MODERATE | child | voices only | i0152 P5–P6, i0154 P4; none |
+
+### V04 ordinary and expression samples
+
+| Sample | Subject | Audience | Horizon; situation | Layer; attribution | Japanese form and gloss | Register or pragmatic feature | Baseline or exception | Locators; claims |
+|---|---|---|---|---|---|---|---|---|
+| HNL-X-0032 | HNL-P0001 | the woman of general affairs | ch. 28; break on the roof | speech; HIGH | 「やぁ 君 おいしそうなお弁当だね」 ("Hello there. That's a tasty-looking lunch you have") | familiar form to a younger colleague | concern stays unspoken | i0018 P1; HNL-C0018 |
+| HNL-X-0033 | HNL-P0002 | Hiroshi | ch. 29; DOMESTIC | speech; HIGH | 「え？なんで？」 ("What? Why?") | hiragana; plain question | his reply sounds the same | i0036 P6; HNL-K-0020 |
+| HNL-X-0034 | HNL-P0001 | his wife | ch. 29; DOMESTIC | speech; HIGH | 「だからナンで」 ("I'm telling you, naan") | katakana; insistent だから | true and useless; compare HNL-X-0014 | i0036 P6; HNL-Q0009 |
+| HNL-X-0035 | HNL-P0001 | Kawaguchi | ch. 31; WORK | speech; HIGH | 「まぁ ちょっとな…」 ("Well, you know…") | stock evasion, trailing off | nearly as to his wife (V02 i0154 P6) | i0056 P1; HNL-Q0009 |
+| HNL-X-0036 | HNL-P0004 | Hiroshi | ch. 32; MEAL | speech; HIGH | 「何つけて食べるかは自由じゃないっすか」 ("Isn't it up to me what I dip them in?") | protest in a junior's casual polite form | bolder than HNL-X-0024 | i0076 P2; none |
+| HNL-X-0037 | HNL-P0001 | Kawaguchi | ch. 32; MEAL | speech; HIGH | 「おまえのおかげで目が覚めた」 ("Thanks to you, my eyes are open") | solemn credit to a junior | exception to HNL-C0016 | i0077 P5; HNL-C0015, HNL-C0016 |
+| HNL-X-0038 | HNL-P0005 | Hiroshi | ch. 33; WORK | speech; HIGH | 「行ってくれるね？」 ("You'll go, won't you?") | request that expects assent | V01 had a shout and an order | i0104 P2; HNL-Q0016 |
+| HNL-X-0039 | HNL-P0001 | Haruka, for the owner | ch. 35; MEAL | speech; HIGH | 「その彼にサービスしてやってください」 ("please treat him in his turn") | polite request inside plain speech | a request on behalf of someone he does not know | i0133 P1; HNL-SP-0044 |
+| HNL-X-0040 | HNL-P0006 | self | ch. 35; WORK | thought; HIGH | 「ちょっと素敵だったかも…」 ("Maybe he was rather wonderful…") | hedged plain form, as HNL-X-0031 | against 「気を許しちゃダメよ！」 ("You mustn't let your guard down!", i0127 P5) | i0133 P3; HNL-C0019 |
+| HNL-X-0041 | the remembered senior | the owner of the soba shop | ch. 35; ten years before | remembered speech; HIGH | 「その時またこいつにサービスしてやってよ」 ("then treat him again") | plain request; こいつ of the junior beside him | Hiroshi repeats it politely | i0130 P4; HNL-X-0039 |
+| HNL-X-0042 | HNL-P0011 | Hiroshi | ch. 36; MEAL | speech; HIGH | 「なので野原係長が僕の目標なんです!!」 ("And that is why you are my goal, sir!!") | polite, by rank and without irony | against his joking manner | i0153 P2; HNL-C0019 |
+| HNL-X-0043 | HNL-P0001 | Wakai | ch. 36; MEAL | speech, a rap; HIGH | 「お…オレの嫁は大根足」 ("M-my wife's got radish legs") | halting; rough word for wife | pressed for a rhyme | i0148 P4; HNL-Q0018 |
+| HNL-X-0044 | HNL-P0001 | nobody | ch. 36; after the meal | SPEECH_ALONE, MODERATE | 「自分にとって何が大切か改めて彼に教えられたな」 ("He has taught me once more what matters to me") | reflective; 彼 for the junior | not said to Wakai | i0154 P3; HNL-C0015, HNL-Q0018 |
+
+GAP after V04: a longer conversation with Misae; a meal at home; a colleague of his own rank; Haruka or Wakai speaking about him to someone else; a senior other than in memory.
+
 ## Updates, corrections and coverage
 
 Append material records with each accepted volume. Stable IDs and first disclosure horizons survive. Current indexes route latest IDs by subject, direction and horizon without replacing history. Correct through `correction_id | prior_record | date | old/new | source_basis | affected_claims`; interpretive changes enter claim history.
@@ -312,3 +398,5 @@ Coverage controls change only with `event_id | date | old/new | unit_scope | evi
 | HNL-PH-002 | 2026-12-28 | People 7 → 9; state events 23 → 37; knowledge 8 → 12; directed edges 18 → 28; samples 11 → 20; no V01 row changed | V02 | accepted V02 reading, page records and the pages reopened at the close | employer, department, home town, budget, the owner's name, any face of Misae or the children | V02 principal |
 | HNL-PH-003 | 2026-12-28 | People 9 → 10; state events 37 → 51; knowledge 12 → 18; directed edges 28 → 34; samples 20 → 31; no earlier row changed | V03 | V03 reading, page records, reviewer observations and the pages reopened at the close | employer, department, home town, budget; the family is absent from V03; Kawaguchi's mistake and his age | V03 principal |
 | HNL-PH-004 | 2026-12-28 | No count changed; HNL-E-0044, HNL-D-0031 and HNL-D-0034 corrected | V03 | closure review of V03 (`V03/K-01`, `V03/K-05`), before acceptance | as in the row above | V03 principal |
+| HNL-PH-005 | 2026-12-28 | People 10 → 11; state events 51 → 63; knowledge 18 → 27; directed edges 34 → 46; samples 31 → 44; no earlier row changed | V04 | V04 reading, page records, specialist and reviewer findings and the pages reopened at the close | department, budget, given names of Kawaguchi and Wakai, any full face of Misae or the children, the content of any work task | V04 principal |
+| HNL-PH-006 | 2026-12-28 | No count changed; HNL-D-0036, HNL-D-0039 and HNL-D-0040 corrected; Kawaguchi identified in ch. 36 | V04 | closure review of V04 (`V04/K-08`, `V04/K-16`), before acceptance | as in the row above | V04 principal |
