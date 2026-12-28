@@ -261,8 +261,9 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 
 - Entity ID: `agents-of-the-four-seasons:fugeki-kaguya`
 - Entity aliases:
+  - Kaguya Fugeki (en, ALTERNATIVE) — Reported as the Yen Press English spelling on the volume 8 listing (https://yenpress.com/titles/9798855443639-agents-of-the-four-seasons-vol-8) by two review readbacks on PR 1204, and shown in a web search summary. The curation agent could not open the listing, so it has not verified the official status itself.
   - 巫覡輝矢 (ja, ORIGINAL_SCRIPT) — Name as given with its reading (ふげき かぐや) in the project's bonds and disclosure ledger, People, from the admitted Japanese Dengeki Bunko witnesses.
-  - Fugeki Kaguya (ja-latn, TRANSLITERATION) — Project transliteration from that reading; provisional. A review comment reports the licensed Yen Press spelling as Kaguya Fugeki (Vol. 8 listing); the curation agent could not reach or find that listing, so no official spelling is asserted.
+  - Fugeki Kaguya (ja-latn, TRANSLITERATION) — Project transliteration from that reading.
 
 #### Subject: Agents of the Four Seasons Japanese light novels
 
