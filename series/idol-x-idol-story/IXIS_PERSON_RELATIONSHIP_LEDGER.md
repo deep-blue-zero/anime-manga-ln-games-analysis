@@ -4,10 +4,10 @@ series: idol-x-idol-story
 artifact_id: IXIS_PERSON_RELATIONSHIP_LEDGER
 artifact_type: character_relationship_ledger
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Typed person, knowledge, directed-edge, persona, expression and qualification schemas; zero findings"
-source_boundary: "Japanese volumes 01-12 metadata verified; no narrative admission or inspection"
+source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
 canonical_home: series/idol-x-idol-story/IXIS_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -27,7 +27,7 @@ Each record links full causal prose and exact witness support. Comic rendering, 
 
 ## Typed schemas
 
-**Identity:** `subject_key | source_name | preferred_name | nicknames/stage_names/unit_names/aliases/disclosure_points | first_locator | confidence`. Immutable IXIS-P0001-style project keys are assigned only after inspection; they are not global discovery IDs. A stage name and a private name of the same person share one key.
+**Identity:** `subject_key | source_name (original script) | kana_reading + basis (page furigana, official listing, unverified) | Latin form + basis (official, project transliteration, unknown) | nicknames/stage_names/unit_names/aliases/disclosure_points | first_locator | confidence`. Immutable IXIS-P0001-style project keys are assigned only after inspection; they are not global discovery IDs. A stage name and a private name of the same person share one key.
 
 **State:** `event_id | subject | unit/strip/horizon | event_time | valid_from/until | prior_event | proposition | disposition/development/temporary_condition | trigger/stakes/constraints | evidence_layer/confidence | comic_presentation_flag | stage_or_offstage | change_cause | supporting_locators | counterevidence/alternative | claims/full_reading_anchor`. Change cause: DISPOSITION, KNOWLEDGE, RELATIONSHIP, CONTEXT, ROLE, CAREER, RESOURCE, REVEALED_NOT_NEW, UNRESOLVED. The comic-presentation flag marks states shown only through exaggerated rendering; stage_or_offstage records whether the state was shown in a public role.
 
@@ -37,7 +37,7 @@ Each record links full causal prose and exact witness support. Comic rendering, 
 
 **Persona:** `persona_id | subject | public_name_or_role | channel (stage, broadcast, event, online, interview, other) | presented_traits_and_speech | audience | offstage_comparison | who_on_page_knows_the_difference | maintained/changed/dropped | unit/horizon | locators/claims`. A persona is a presented role, not direct evidence of private disposition; offstage conduct does not falsify it as a performance. No gap is recorded without page evidence for both sides.
 
-**Ordinary/expression sample:** `sample_id | subject | interlocutor/audience | unit/state/horizon | situation(ORDINARY/SCHOOL/HOME/LESSON/REHEARSAL/WORK/PERFORMANCE/FAN_FACING/MIXED) | opportunity | behavior/inaction | speech/thought/caption/lyric/effect_layer | attribution_confidence | brief_Japanese_form/labeled_gloss_if_needed | register/pragmatic_feature | baseline/exception | claims/reading/locators`. Missing opportunity is GAP. Private thought is not spoken register, and stage speech is not offstage register.
+**Ordinary/expression sample:** `sample_id | subject | interlocutor/audience | unit/state/horizon | situation(ORDINARY/SCHOOL/HOME/LESSON/REHEARSAL/WORK/PERFORMANCE/FAN_FACING/MIXED) | opportunity | behavior/inaction | speech/thought/caption/lyric/effect_layer | attribution_confidence | brief_Japanese_form with immediate English translation | register/pragmatic_feature | baseline/exception | claims/reading/locators`. Missing opportunity is GAP. Private thought is not spoken register, and stage speech is not offstage register.
 
 **Qualification:** `subject_key | assessment_boundary | QUALIFIED_PENDING/COMPLETE_AT_BOUNDARY/DEFERRED_EVIDENCE/REASSESS_AFTER_REVISION | source_grounded_rationale | largest_gaps | next_review_trigger | monograph_path_or_NONE | self_containment_review_ref | fidelity_review_ref | prior_record`. A changed outcome appends a new record; the monograph path is added only once a real document exists.
 
