@@ -38,6 +38,30 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-spec16-s28` — Specialist 16 section 28: X and A-Hu (with sections 11, 15 and 17)](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md#28-x-and-a-hu-adversarial-trust-as-interpersonal-constitutional-prototype)
   - [`tbhx-spec19-s14-a-hu` — 19 sound study §14: A-Hu identifies the snap, is made to speak and answers the reporter](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#a-dog-identifies-the-sound)
 
+<a id="a-sheng"></a>
+
+### A-Sheng
+
+- Entity ID: `to-be-hero-x:a-sheng`
+- Entity aliases:
+  - アーション (ja, TRANSLITERATION) — Japanese witness form, crosswalk NM-060.
+  - 阿生 (zh, ORIGINAL_SCRIPT) — Source familiar name; crosswalk NM-060 (episode-primary). No verified official English spelling.
+  - Āshēng (zh, TRANSLITERATION) — Pinyin, crosswalk NM-060.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:a-sheng@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `a-sheng-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-portrait-a-sheng` — Literary portrait at the end of Season 1: healing, household, recruitment refused and the dying words](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_A_SHENG_CHARACTER_MONOGRAPH.md)
+
 <a id="big-johnny"></a>
 
 ### Big Johnny
@@ -271,6 +295,28 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Reviewed current evidence:
   - [`tbhx-portrait-glimmer-lab-supervisor` — Literary portrait at the end of Season 1: containment, evacuation and refusal under influence during the attack on the lab](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_GLIMMER_LAB_SUPERVISOR_CHARACTER_MONOGRAPH.md)
 
+<a id="granny-wang"></a>
+
+### Granny Wang
+
+- Entity ID: `to-be-hero-x:granny-wang`
+- Entity aliases:
+  - 王奶奶 (zh, ORIGINAL_SCRIPT) — Elder-woman address; no full personal name is established (crosswalk NM-067).
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:granny-wang@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `granny-wang-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-portrait-granny-wang` — Literary portrait at the end of Season 1: the vending machine, the dog, the contract and the street campaign](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_GRANNY_WANG_CHARACTER_MONOGRAPH.md)
+
 <a id="juan-jie"></a>
 
 ### Juān jiě
@@ -316,6 +362,28 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - `ken-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`tbhx-portrait-ken` — Literary portrait at the end of Season 1: the DOS agent's advocacy, recruitment of Qing and dealings with Micky and Queen](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_KEN_CHARACTER_MONOGRAPH.md)
+
+<a id="liang-long-mother"></a>
+
+### Liang Long's mother
+
+- Entity ID: `to-be-hero-x:liang-long-mother`
+- Entity aliases:
+  - 梁龙母亲 (zh, ORIGINAL_SCRIPT) — E22 cast credit at W1416; a relational description, not a personal name.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:liang-long-mother@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `liang-long-mother-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-portrait-liang-long-mother` — Literary portrait at the end of Season 1: the voice above the ice, from encouragement to contempt](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_WOMAN_ABOVE_THE_ICE_CHARACTER_MONOGRAPH.md)
 
 <a id="lin-ling"></a>
 
@@ -712,6 +780,30 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Reviewed current evidence:
   - [`tbhx-portrait-veteran-e-soul-representative-in-pink` — Literary portrait at the end of Season 1: His care for and pressure on the veteran E-Soul and his warning about public belief](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_VETERAN_E_SOULS_REPRESENTATIVE_CHARACTER_MONOGRAPH.md)
 
+<a id="vortex"></a>
+
+### Vortex
+
+- Entity ID: `to-be-hero-x:vortex`
+- Entity aliases:
+  - ボルテックス (ja, TRANSLITERATION) — Japanese witness form, crosswalk NM-061.
+  - 旋涡 (zh, ORIGINAL_SCRIPT) — Hero identity; crosswalk NM-061. No confirmed official English localization.
+  - Xuánwō (zh, TRANSLITERATION) — Pinyin, crosswalk NM-061.
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:vortex@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `vortex-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-portrait-vortex` — Literary portrait at the end of Season 1: the rescue, the negotiation with A-Sheng and the defeat](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_VORTEX_CHARACTER_MONOGRAPH.md)
+
 <a id="wang-nuonuo"></a>
 
 ### Wang Nuonuo
@@ -843,6 +935,28 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`tbhx-spec19-s14-x` — 19 sound study §§14–15: the snap, his delivery to A-Hu and Smile, and the long answer](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#14-what-x-sounds-like)
   - [`tbhx-x-representational-sovereignty-ledger-s4` — X representational and role sovereignty ledger (E20-E24)](../../series/to-be-hero-x/02%20V2%20Longitudinal%20Ledgers/TBHX_X_REPRESENTATIONAL_SOVEREIGNTY_LEDGER.md#4-role-sovereignty-and-power-sovereignty) — **active provisional authority**
 
+<a id="xiao-qiang-mother"></a>
+
+### Xiao Qiang's mother
+
+- Entity ID: `to-be-hero-x:xiao-qiang-mother`
+- Entity aliases:
+  - 小强母亲 (zh, ORIGINAL_SCRIPT) — E17 cast credit; a relational description, not a personal name (crosswalk NM-062).
+
+#### Subject: To Be Hero X animated series
+
+- Analysis subject ID: `to-be-hero-x:xiao-qiang-mother@animated-series`
+- Series: `to-be-hero-x`
+- Continuity: `to-be-hero-x-animated-series`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `xiao-qiang-mother-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
+- Reviewed current evidence:
+  - [`tbhx-portrait-xiao-qiang-mother` — Literary portrait at the end of Season 1: the story of choosing parents, gratitude and the last requests](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_XIAO_QIANGS_MOTHER_CHARACTER_MONOGRAPH.md)
+
 <a id="xiao-yueqing-moon"></a>
 
 ### Xiao Yueqing
@@ -880,12 +994,13 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Analysis subject ID: `to-be-hero-x:xinya@animated-series`
 - Series: `to-be-hero-x`
 - Continuity: `to-be-hero-x-animated-series`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `xinya-e23-direct-av-review`: ANIME EPISODE TBHX-S01E23; continuity `to-be-hero-x-animated-series`
+  - `xinya-portrait`: ANIME EPISODE: Dedicated portrait across the Season 1 boundary (E01-E24, with the E24 credits coda as paratext), bounded by what the source shows of this subject.; continuity `to-be-hero-x-animated-series`
   - `xinya-reviewed-corpus`: ANIME EPISODE: Subject-specific sections of the A-Hu and Xinya monograph over S01E23-E24. Not a dedicated monograph of her alone.; continuity `to-be-hero-x-animated-series`
   - `xinya-uncited-analysis-review`: ANIME EPISODE TBHX-S01E23, TBHX-S01E24; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
@@ -894,6 +1009,7 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - [`14-xinya-receives-a-hu-as-family` — Specialist 14 §7: Xinya receives A-Hu as family](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/14_AHU_LOCAL_HEROISM_BELIEF_MYTH_AND_MISRECOGNITION.md#7-xinya-receives-a-hu-as-family-before-usefulness)
   - [`tbhx-e23-deep-reading-s4` — E23 deep reading section 4: Xinya (with sections 5 and 26)](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E23_DEEP_READING.md#4-xinya--family-before-usefulness)
   - [`tbhx-e23-direct-av-review-u` — E23 direct Mandarin WEB review, U4–U7, U31, U36](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#6-what-a-hu-can-say)
+  - [`tbhx-portrait-xinya` — Literary portrait at the end of Season 1: the street campaign, A-Hu, the decoy and the reunion](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_XINYA_CHARACTER_MONOGRAPH.md)
   - [`tbhx-spec16-s17` — Specialist 16 section 17: mentors who open a future (with sections 11 and 15)](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md#17-smile-shang-chao-and-xinya-mentors-who-open-a-future)
   - [`tbhx-spec17-s33` — Specialist 17 section 33: A-Hu and Xinya address and speech](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md#33-a-hu-and-xinya-from-clown-role-to-relational-telos)
 

@@ -26,8 +26,10 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - _None._
 - Analytical coverage:
   - `monograph`: LIGHT_NOVEL VOLUME 3, 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 3, 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`monograph` — Character monograph: Portrait of Aboshi Tsubame, young attendant of Kayō Zansetsu, as far as the two summer books show him](../../series/agents-of-the-four-seasons/characters/AFS_TSUBAME_MONOGRAPH.md)
+  - [`reconstruction-model` — Bounded reconstruction model: Aboshi Tsubame at state SUM2: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_TSUBAME_RECONSTRUCTION_MODEL.md)
 
 <a id="amane-ichizu"></a>
 
@@ -49,11 +51,13 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - _None._
 - Analytical coverage:
   - `monograph`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `twilight`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`bonds-ledger` — Amane Ichizu: person entry and rows naming the subject, TWILIGHT](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Portrait of Amane Ichizu from the eighth book, the only one of the eight verified Japanese books in which she appears](../../series/agents-of-the-four-seasons/characters/AFS_ICHIZU_MONOGRAPH.md)
   - [`office-ledger` — Amane Ichizu: office and season rows naming the subject, TWILIGHT](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Bounded reconstruction model: Amane Ichizu at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_ICHIZU_RECONSTRUCTION_MODEL.md)
   - [`twilight-reading` — Amane Ichizu: the performed bride, her family's history, the plan to destroy reverence for the Archer, the cliff and the days after (AFS-TWILIGHT-E001, E016–E018, E021–E024, E027, E033–E034)](../../series/agents-of-the-four-seasons/readings/AFS_TWILIGHT_DEEP_READING.md)
 
 <a id="amane-teruyuki"></a>
@@ -104,6 +108,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `aut1`: LIGHT_NOVEL VOLUME 6; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 3, 4, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 3, 4, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `twilight`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
@@ -112,6 +117,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`bonds-ledger` — Aragami Tsukihi: person entry and directed bonds through AUT1; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Portrait of Aragami Tsukihi, close-protection officer of the National Security Organization, across the eight verified books](../../series/agents-of-the-four-seasons/characters/AFS_TSUKIHI_MONOGRAPH.md)
   - [`office-ledger` — Aragami Tsukihi: office and season rows including E037; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Aragami Tsukihi at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_TSUKIHI_RECONSTRUCTION_MODEL.md)
   - [`sum1-reading` — Aragami Tsukihi: her attachment to the household, the threat of replacement and her response to the suspicion of Eken (E013, E016)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
   - [`sum2-reading` — Aragami Tsukihi: her first meeting with Kaguya, her orders, the curtains and her confession (AFS-SUM2 E014-017)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
   - [`twilight-reading` — Aragami Tsukihi: her assignment and her descent, the apology to Nadeshiko, her response to Kaguya's disappearance and her handling of Eken (AFS-TWILIGHT-E007–E009, E025)](../../series/agents-of-the-four-seasons/readings/AFS_TWILIGHT_DEEP_READING.md)
@@ -167,6 +173,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `aut1`: LIGHT_NOVEL VOLUME 6; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `aut2`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 5, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 5, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
@@ -178,6 +185,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`bonds-ledger` — Azami Rindō: person entry and directed bonds through AUT2; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Portrait of Azami Rindō, attendant guard of the Agent of Autumn, in the eight verified Japanese books](../../series/agents-of-the-four-seasons/characters/AFS_RINDO_MONOGRAPH.md)
   - [`office-ledger` — Azami Rindō: office and season rows through AUT2; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Azami Rindō at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_RINDO_RECONSTRUCTION_MODEL.md)
   - [`spr1-reading` — Azami Rindō: the two manners and the care he performs (E015)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Azami Rindō: the retracted contempt, the first killing, the performance Nadeshiko already knew of and the offered life (E005, E017, E019)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Azami Rindō: conduct toward Nadeshiko, the text's own objection to it, and the advice to Sakura (E024, E027)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
@@ -259,11 +267,13 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `dawn`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 5, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`bonds-ledger` — Fugeki Eisen: person entry and directed bonds through DAWN](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`dawn-reading` — Fugeki Eisen: insists on duty, cannot release her from it, then lies so that she can slip away for the night (AFS-DAWN E017, E021, E023)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
   - [`monograph` — Character monograph: Interpretive portrait of Fugeki Eisen from the fifth and eighth books; not a tested model and not a performed voice](../../series/agents-of-the-four-seasons/characters/AFS_EISEN_MONOGRAPH.md)
   - [`office-ledger` — Fugeki Eisen: office and season rows naming the subject through DAWN](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Bounded reconstruction model: Fugeki Eisen at state DAWN: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_EISEN_RECONSTRUCTION_MODEL.md)
 
 <a id="fugeki-eken"></a>
 
@@ -286,6 +296,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `dawn`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 3, 4, 5, 6, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 3, 4, 5, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `twilight`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
@@ -293,6 +304,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`dawn-reading` — Fugeki Eken: his calculation at the conference of the gods and his part in it (AFS-DAWN E019, E022, E025, E028)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
   - [`monograph` — Character monograph: Portrait of Fugeki Eken, keeper of the Archer of Dusk, across the eight verified books](../../series/agents-of-the-four-seasons/characters/AFS_EKEN_MONOGRAPH.md)
   - [`office-ledger` — Fugeki Eken: office and season rows naming the subject through DAWN; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Fugeki Eken at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_EKEN_RECONSTRUCTION_MODEL.md)
   - [`sum2-reading` — Fugeki Eken: his own account of his flight, the illusions, and staying to protect the man who refused to use him (AFS-SUM2 E001, E018-020, E022-025, E029, E036, E037, E042)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
   - [`twilight-reading` — Fugeki Eken: the May move, the day at the park and the call for help, the wolf and its aftermath, and his answer to being asked to be a son (AFS-TWILIGHT-E003, E006, E025, E028–E029, E033–E034)](../../series/agents-of-the-four-seasons/readings/AFS_TWILIGHT_DEEP_READING.md)
 
@@ -318,6 +330,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `dawn`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 3, 4, 5, 6, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 3, 4, 5, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `twilight`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
@@ -326,6 +339,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`dawn-reading` — Fugeki Kaguya: objects to extorting another god, consents knowing it breaks the rule, shoots in Kaya's place (AFS-DAWN E019, E021, E022, E028)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
   - [`monograph` — Character monograph: Portrait of Fugeki Kaguya, Archer of Dusk, across the eight verified books](../../series/agents-of-the-four-seasons/characters/AFS_KAGUYA_MONOGRAPH.md)
   - [`office-ledger` — Fugeki Kaguya: office and season rows through DAWN; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Fugeki Kaguya at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_KAGUYA_RECONSTRUCTION_MODEL.md)
   - [`sum1-reading` — Fugeki Kaguya: the daily duty, his scruple toward Tsukihi, his account of the missing keeper and the confrontation with the wolf (E011–E013, E016, E031)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
   - [`sum2-reading` — Fugeki Kaguya: shelters the twins, declares the alliance, takes in and recalls Eken, and the limits of his protection of Tōko (AFS-SUM2 E002, E003, E014-017, E019-021, E032, E036, E040, E041)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
   - [`twilight-reading` — Fugeki Kaguya: captivity, his estrangement from his family, his selection, the confrontation at Hōtō, the adoptions and his mother's arrival (AFS-TWILIGHT-E001–E004, E015–E024, E033, E035)](../../series/agents-of-the-four-seasons/readings/AFS_TWILIGHT_DEEP_READING.md)
@@ -351,12 +365,14 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `dawn`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 4, 5, 6, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 3, 4, 5, 6, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `twilight`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`bonds-ledger` — Fugeki Kaya: person entry and directed bonds through DAWN; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`dawn-reading` — Fugeki Kaya: doubt about her office, guilt, the claim on the other gods, taking responsibility and asking Yuzuru back (AFS-DAWN E004-006, E008-010, E012, E013, E016-018, E021, E023, E024, E026, E027, E029, E030)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
   - [`monograph` — Character monograph: Interpretive portrait of Fugeki Kaya across the eight verified books; not a tested model and not a performed voice](../../series/agents-of-the-four-seasons/characters/AFS_KAYA_MONOGRAPH.md)
   - [`office-ledger` — Fugeki Kaya: office and season rows naming the subject through DAWN; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Fugeki Kaya at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_KAYA_RECONSTRUCTION_MODEL.md)
   - [`twilight-reading` — Fugeki Kaya: her school day, her quarrel with Yuzuru over risk, the pursuit, hiding her trouble from friends and facing the dusk rite (AFS-TWILIGHT-E010–E014)](../../series/agents-of-the-four-seasons/readings/AFS_TWILIGHT_DEEP_READING.md)
 
 <a id="fugeki-shuri"></a>
@@ -457,12 +473,14 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `dawn`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 5, 6, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 5, 6, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `twilight`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`bonds-ledger` — Fugeki Yuzuru: person entry and directed bonds through DAWN; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`dawn-reading` — Fugeki Yuzuru: devotion against complicity, concealed doubts and the deliberate phantom (AFS-DAWN E002-004, E006, E007, E009, E011-013, E015, E016, E030)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
   - [`monograph` — Character monograph: Interpretive portrait of Fugeki Yuzuru across the eight verified books; not a tested model and not a performed voice](../../series/agents-of-the-four-seasons/characters/AFS_YUZURU_MONOGRAPH.md)
   - [`office-ledger` — Fugeki Yuzuru: office and season rows naming the subject through DAWN; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Fugeki Yuzuru at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_YUZURU_RECONSTRUCTION_MODEL.md)
   - [`twilight-reading` — Fugeki Yuzuru: guarding Kaya, giving in over the mug, explaining the guardians and his shame at having only driven (AFS-TWILIGHT-E010–E012)](../../series/agents-of-the-four-seasons/readings/AFS_TWILIGHT_DEEP_READING.md)
 
 <a id="haoran"></a>
@@ -508,6 +526,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - _None._
 - Analytical coverage:
   - `monograph`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
@@ -516,6 +535,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`bonds-ledger` — Hazakura Ayame: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Portrait of Hazakura Ayame, attendant guard and later second Agent of Summer of Yamato, across the eight books](../../series/agents-of-the-four-seasons/characters/AFS_AYAME_MONOGRAPH.md)
   - [`office-ledger` — Hazakura Ayame: office and season rows through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Hazakura Ayame at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_AYAME_RECONSTRUCTION_MODEL.md)
   - [`spr1-reading` — Hazakura Ayame: managing Ruri, mixed feelings and the wish to leave (E014)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Hazakura Ayame: the order obeyed, selection as Agent beside Ruri's body and the call that brings Ruri back (E016, E018–E019)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Hazakura Ayame: what she conceals behind the summoning sentence, becoming guard, the contract with Renri, the hearing and the dance (E001–E009, E028–E029)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
@@ -544,6 +564,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `aut1`: LIGHT_NOVEL VOLUME 6; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `aut2`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 6, 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
@@ -554,6 +575,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`bonds-ledger` — Hazakura Ruri: person entry and directed bonds through AUT2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Portrait of Hazakura Ruri, Agent of Summer of Yamato, across the eight books](../../series/agents-of-the-four-seasons/characters/AFS_RURI_MONOGRAPH.md)
   - [`office-ledger` — Hazakura Ruri: office and season rows through AUT2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Hazakura Ruri at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_RURI_RECONSTRUCTION_MODEL.md)
   - [`spr1-reading` — Hazakura Ruri: the strike, the impersonation of Ayame and the bond with Ayame (E010, E012, E014)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Hazakura Ruri: the order to Ayame, death and return (E016, E018–E019)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Hazakura Ruri: selection, the wish to have stayed dead, the telephone call and the flight to Ryūgū (E001–E002, E009–E010, E028–E032)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
@@ -581,6 +603,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `aut2`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
@@ -591,6 +614,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`bonds-ledger` — Himedaka Sakura: person entry and directed bonds through SUM2; AUT2 rows naming the subject; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Self-contained portrait of Himedaka Sakura, attendant guard of the Agent of Spring, from the eight Japanese books: work, history, anger, devotion, violence, concealment, speech, directed relations, change and the limits of knowledge](../../series/agents-of-the-four-seasons/characters/AFS_SAKURA_MONOGRAPH.md)
   - [`office-ledger` — Himedaka Sakura: office and season rows through SUM2; AUT2 rows naming the subject; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Himedaka Sakura at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_SAKURA_RECONSTRUCTION_MODEL.md)
   - [`spr1-reading` — Himedaka Sakura: guardianship, concealment, the return and the alliance (E001, E003, E008–E011, E013, E017, E020)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Himedaka Sakura: her ten years, the search, the order obeyed, the window and the bridge (E003–E005, E007, E009, E013, E020, E022, E024, E027)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Himedaka Sakura: anger at the slander, bounded trust, obedience with a condition and the proposal (E017–E019, E025, E027)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
@@ -643,6 +667,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `aut2`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `dawn`: LIGHT_NOVEL VOLUME 5; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 5, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 5, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
@@ -655,6 +680,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`dawn-reading` — Iwaizuki Nadeshiko: turns Kaya's claim into her own debt of gratitude and heals Yuzuru (AFS-DAWN E020, E027)](../../series/agents-of-the-four-seasons/readings/AFS_DAWN_DEEP_READING.md)
   - [`monograph` — Character monograph: Portrait of Iwaizuki Nadeshiko as a child of seven to eight in the eight verified Japanese books](../../series/agents-of-the-four-seasons/characters/AFS_NADESHIKO_MONOGRAPH.md)
   - [`office-ledger` — Iwaizuki Nadeshiko: office and season rows through AUT2; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Iwaizuki Nadeshiko at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_NADESHIKO_RECONSTRUCTION_MODEL.md)
   - [`spr1-reading` — Iwaizuki Nadeshiko: the tea party, her attachment to Rindō and the unconscious use of her power (E015–E016)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Iwaizuki Nadeshiko: captivity, what she knew of Rindō's manner and the revival of Ruri (E008, E017, E019)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Iwaizuki Nadeshiko: attachment to Rindō and her decision that Autumn will go (E024–E025)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
@@ -685,12 +711,14 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `aut1`: LIGHT_NOVEL VOLUME 6; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `aut2`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 6, 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 6, 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`aut1-reading` — Jude: his two manners toward Liam, his apologies and concealed Japanese, his account of the church and the betrayal in the car (AFS-AUT1-E008, E012, E015, E024, E027, E028)](../../series/agents-of-the-four-seasons/readings/AFS_AUT1_DEEP_READING.md)
   - [`aut2-reading` — Jude: his theory of the gods' goodness, his history as Jack Bell, the case for the abduction, the broadcast, his death and return (AFS-AUT2-E001, E002, E004, E010-E012, E016, E017, E021, E025, E030)](../../series/agents-of-the-four-seasons/readings/AFS_AUT2_DEEP_READING.md)
   - [`bonds-ledger` — Jude: person entry and directed bonds through AUT2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Self-contained portrait of Jude (Jack Bell), attendant guard of Liam, as shown in the sixth and seventh books](../../series/agents-of-the-four-seasons/characters/AFS_JUDE_MONOGRAPH.md)
   - [`office-ledger` — Jude: guard of Kashū's Autumn rows including AFS-AUT1-E033; AUT2 rows naming the subject](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Jude at state AUT2: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_JUDE_RECONSTRUCTION_MODEL.md)
 
 <a id="kangetsu-itecho"></a>
 
@@ -716,6 +744,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `aut1`: LIGHT_NOVEL VOLUME 6; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `aut2`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 5, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 5, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
@@ -727,6 +756,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`bonds-ledger` — Kangetsu Itechō: person entry and directed bonds through AUT2; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Self-contained portrait of Kangetsu Itechō, attendant guard of Winter, across all eight books: guilt and care, violence, judgment, speech, conduct toward particular people, ordinary life, change, probable conduct, and limits of knowledge](../../series/agents-of-the-four-seasons/characters/AFS_ITECHO_MONOGRAPH.md)
   - [`office-ledger` — Kangetsu Itechō: office and season rows through AUT2; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Kangetsu Itechō at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_ITECHO_RECONSTRUCTION_MODEL.md)
   - [`spr1-reading` — Kangetsu Itechō: care of Rōsei and the account of the abduction years (E004–E006, E017)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Kangetsu Itechō: the telephone, the decision to kill, the call to Sakura, the reunion and the window (E010–E013, E022, E024)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Kangetsu Itechō: advice to Sakura, the notebook for Nadeshiko and his response to the proposal (E019, E025, E027)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
@@ -756,6 +786,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `aut1`: LIGHT_NOVEL VOLUME 6; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `aut2`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 5, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 5, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
@@ -767,6 +798,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`bonds-ledger` — Kantsubaki Rōsei: person entry and directed bonds through AUT2; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Self-contained portrait of Kantsubaki Rōsei, Agent of Winter, across all eight books: decisions, speech, conduct toward particular people, ordinary life, change, probable conduct, and limits of knowledge](../../series/agents-of-the-four-seasons/characters/AFS_ROSEI_MONOGRAPH.md)
   - [`office-ledger` — Kantsubaki Rōsei: office and season rows through AUT2; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Kantsubaki Rōsei at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_ROSEI_RECONSTRUCTION_MODEL.md)
   - [`spr1-reading` — Kantsubaki Rōsei: the rescue on the road, the forest and the telephone call (E004–E006, E017–E020)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Kantsubaki Rōsei: the expressway, Ishihara, the telephone, the acceptance of Hinagiku and the name (E010–E013, E023, E026)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Kantsubaki Rōsei: the boat with Hinagiku, the decision to go to Ryūgū and his account of the gods (E018, E020, E025–E026)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
@@ -796,6 +828,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
 - Analytical coverage:
   - `aut2`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 1, 2, 3, 4, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
@@ -806,6 +839,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`bonds-ledger` — Kayō Hinagiku: person entry and directed bonds through SUM2; AUT2 rows naming the subject; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Self-contained portrait of Kayō Hinagiku, Agent of Spring, from the eight Japanese books: identity, judgment, decision, speech, directed relations, ordinary life, change and the limits of knowledge](../../series/agents-of-the-four-seasons/characters/AFS_HINAGIKU_MONOGRAPH.md)
   - [`office-ledger` — Kayō Hinagiku: office and season rows through SUM2; AUT2 rows naming the subject; TWILIGHT rows naming the subject](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Kayō Hinagiku at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_HINAGIKU_RECONSTRUCTION_MODEL.md)
   - [`spr1-reading` — Kayō Hinagiku: the graveyard rite, counsel to Ruri, the self-offering, speech and identity (E001–E021)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Kayō Hinagiku: eight years in captivity, the telephone call, the order, the refusal to forgive and the welcome (E002–E004, E006–E007, E010, E015, E020–E021, E023, E025–E027)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
   - [`sum1-reading` — Kayō Hinagiku: concern for Sakura, the boat with Rōsei, the decision for Spring and belief in her own fault (E017, E020, E025–E026)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
@@ -856,12 +890,14 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - _None._
 - Analytical coverage:
   - `monograph`: LIGHT_NOVEL VOLUME 3, 4, 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 3, 4, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`bonds-ledger` — Kayō Zansetsu: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Portrait of Kayō Zansetsu, official of the Spring village and information broker, as far as the eight verified books show him](../../series/agents-of-the-four-seasons/characters/AFS_ZANSETSU_MONOGRAPH.md)
   - [`office-ledger` — Kayō Zansetsu: office and season rows through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Kayō Zansetsu at state SUM2: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_ZANSETSU_RECONSTRUCTION_MODEL.md)
   - [`sum1-reading` — Kayō Zansetsu: the visit to the child, the alliance with the other seasons and the proposal reported to Itechō (E021–E023, E027)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
   - [`sum2-reading` — Kayō Zansetsu: information broker serving both sides, holding Seiran, and his tie to Tsubame (AFS-SUM2 E011, E013, E046)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
@@ -888,6 +924,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `aut1`: LIGHT_NOVEL VOLUME 6; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `aut2`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 3, 4, 6, 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 3, 4, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`aut1-reading` — Kimikage Raichō: now Summer's guard: the surveillance he sets up for Ruri's sake and the warning from the tree (AFS-AUT1-E009, E014, E027)](../../series/agents-of-the-four-seasons/readings/AFS_AUT1_DEEP_READING.md)
@@ -895,6 +932,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - [`bonds-ledger` — Kimikage Raichō: person entry and directed bonds through AUT2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Portrait of Hazakura (formerly Kimikage) Raichō, including his conduct as the False Rindō of the Summer books: origin, love, planning, violence, speech, relations, change, probable conduct and the limits of what is known](../../series/agents-of-the-four-seasons/characters/AFS_RAICHO_MONOGRAPH.md)
   - [`office-ledger` — Kimikage Raichō: office and season rows naming the subject through AUT2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Kimikage Raichō at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_RAICHO_RECONSTRUCTION_MODEL.md)
   - [`sum2-reading` — Kimikage Raichō: courtship and isolation of Ruri, impersonation of Rindō, using the twins as bait, and violence (AFS-SUM2 E004, E026-029, E033, E035, E047)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
 <a id="kodachi-taiga"></a>
@@ -917,11 +955,13 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - _None._
 - Analytical coverage:
   - `monograph`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `twilight`: LIGHT_NOVEL VOLUME 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`bonds-ledger` — Kodachi Taiga: person entry and rows naming the subject, TWILIGHT](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Portrait of Kodachi Taiga from the eighth book, the only one of the eight verified Japanese books in which he appears](../../series/agents-of-the-four-seasons/characters/AFS_TAIGA_MONOGRAPH.md)
   - [`office-ledger` — Kodachi Taiga: office and season rows naming the subject, TWILIGHT](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Bounded reconstruction model: Kodachi Taiga at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_TAIGA_RECONSTRUCTION_MODEL.md)
   - [`twilight-reading` — Kodachi Taiga: approaching and taking Kaguya, turning on his father, his own account of Ichizu and his consent at the cliff (AFS-TWILIGHT-E005, E021–E022, E026–E027)](../../series/agents-of-the-four-seasons/readings/AFS_TWILIGHT_DEEP_READING.md)
 
 <a id="leo"></a>
@@ -974,12 +1014,14 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `aut1`: LIGHT_NOVEL VOLUME 6; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `aut2`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 6, 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 6, 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`aut1-reading` — Liam: his life under Jude, the proposal made under orders, the life he lost as Luka Fox and his apology on his own account (AFS-AUT1-E008, E012, E015, E024, E025, E028)](../../series/agents-of-the-four-seasons/readings/AFS_AUT1_DEEP_READING.md)
   - [`aut2-reading` — Liam: offering his life, the conviction that he is not loved, bringing down the building and taking Jude home (AFS-AUT2-E002, E020, E021, E023, E025, E030)](../../series/agents-of-the-four-seasons/readings/AFS_AUT2_DEEP_READING.md)
   - [`bonds-ledger` — Liam: person entry and directed bonds through AUT2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Self-contained portrait of Liam, Agent of Autumn of Kashū, as shown in the sixth and seventh books](../../series/agents-of-the-four-seasons/characters/AFS_LIAM_MONOGRAPH.md)
   - [`office-ledger` — Liam: Agent of Autumn rows including AFS-AUT1-E032; AUT2 rows naming the subject](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Liam at state AUT2: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_LIAM_RECONSTRUCTION_MODEL.md)
 
 <a id="louise"></a>
 
@@ -1051,8 +1093,10 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - _None._
 - Analytical coverage:
   - `monograph`: LIGHT_NOVEL VOLUME 1, 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 1, 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`monograph` — Character monograph: Self-contained portrait of Mikami, deputy of Misuzu Henderson in the raider organization Kasai: what he says and withholds, his service and its history, conduct toward the abducted children, leadership, speech, probable conduct, and limits of knowledge](../../series/agents-of-the-four-seasons/characters/AFS_MIKAMI_MONOGRAPH.md)
+  - [`reconstruction-model` — Bounded reconstruction model: Mikami at state SPR2: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_MIKAMI_RECONSTRUCTION_MODEL.md)
 
 <a id="misuzu-henderson"></a>
 
@@ -1075,12 +1119,14 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - _None._
 - Analytical coverage:
   - `monograph`: LIGHT_NOVEL VOLUME 1, 2, 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 1, 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr1`: LIGHT_NOVEL VOLUME 1; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `spr2`: LIGHT_NOVEL VOLUME 2; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`bonds-ledger` — Misuzu Henderson: person entry, directed bonds, knowledge and claim rows through SPR2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Self-contained portrait of Misuzu Henderson, head of the raider organization Kasai: what was done to her, what she does to others, her program, judgment, speech, conduct toward Hinagiku, Nadeshiko and Mikami, probable conduct, and limits of knowledge](../../series/agents-of-the-four-seasons/characters/AFS_MISUZU_MONOGRAPH.md)
   - [`office-ledger` — Misuzu Henderson: selection and opposition rows naming Gozen and Misuzu](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Bounded reconstruction model: Misuzu Henderson at state SPR2: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_MISUZU_RECONSTRUCTION_MODEL.md)
   - [`spr1-reading` — Misuzu Henderson: the decision to keep Nadeshiko, as Gozen (E016)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
   - [`spr2-reading` — Misuzu Henderson: mothering by force, her history as Mikami sees it, the captivity, the roof garden and the window (E008, E014–E015, E021, E024)](../../series/agents-of-the-four-seasons/readings/AFS_SPR2_DEEP_READING.md)
 
@@ -1200,12 +1246,14 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - _None._
 - Analytical coverage:
   - `monograph`: LIGHT_NOVEL VOLUME 3, 4, 6, 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 3, 4, 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum1`: LIGHT_NOVEL VOLUME 3; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`bonds-ledger` — Rouo Renri: person entry and directed bonds through SUM2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Portrait of Rōō (later Hazakura) Renri across the eight verified Japanese books: upbringing, motives, speech, relations, abilities, change, probable conduct and the limits of what is known](../../series/agents-of-the-four-seasons/characters/AFS_RENRI_MONOGRAPH.md)
   - [`office-ledger` — Rouo Renri: office and season rows through SUM2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
+  - [`reconstruction-model` — Reconstruction model: Rouo Renri at state TWILIGHT: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_RENRI_RECONSTRUCTION_MODEL.md)
   - [`sum1-reading` — Rouo Renri: the contract with Ayame, the part he plays for his family and the pursuit (E005–E007)](../../series/agents-of-the-four-seasons/readings/AFS_SUM1_DEEP_READING.md)
   - [`sum2-reading` — Rouo Renri: refuses to let a child be used, shields Eken, declines healing, confesses his pretext (AFS-SUM2 E004, E029, E037-039, E047)](../../series/agents-of-the-four-seasons/readings/AFS_SUM2_DEEP_READING.md)
 
@@ -1231,11 +1279,13 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `aut1`: LIGHT_NOVEL VOLUME 6; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `aut2`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 6, 7, 8; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 6, 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`aut1-reading` — Sanekazura Miyabi: her account of leaving the path set for a daughter, her care for Nadeshiko and the question that offers the wrong answer (AFS-AUT1-E004, E016, E018, E022)](../../series/agents-of-the-four-seasons/readings/AFS_AUT1_DEEP_READING.md)
   - [`aut2-reading` — Sanekazura Miyabi: her childhood as a useful good child, how she escaped it and why she cares for Nadeshiko (AFS-AUT2-E003, E005, E006, E031)](../../series/agents-of-the-four-seasons/readings/AFS_AUT2_DEEP_READING.md)
   - [`bonds-ledger` — Sanekazura Miyabi: person entry and directed bonds through AUT2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Portrait of Sanekazura Miyabi, head of maids to the Agent of Autumn, in the eight verified Japanese books](../../series/agents-of-the-four-seasons/characters/AFS_SANEKAZURA_MONOGRAPH.md)
+  - [`reconstruction-model` — Reconstruction model: Sanekazura Miyabi at state AUT2: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_SANEKAZURA_RECONSTRUCTION_MODEL.md)
 
 <a id="shirahagi-koyoi"></a>
 
@@ -1259,11 +1309,13 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `aut1`: LIGHT_NOVEL VOLUME 6; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `aut2`: LIGHT_NOVEL VOLUME 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
   - `monograph`: LIGHT_NOVEL VOLUME 6, 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
+  - `reconstruction-model`: LIGHT_NOVEL VOLUME 6, 7; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`aut1-reading` — Shirahagi Koyoi: why he returned to serve Nadeshiko and the farewell at the car (AFS-AUT1-E004, E028)](../../series/agents-of-the-four-seasons/readings/AFS_AUT1_DEEP_READING.md)
   - [`aut2-reading` — Shirahagi Koyoi: persuading Sanekazura to rest, the violence he does not remember and supporting Rindō (AFS-AUT2-E006, E007, E019, E024)](../../series/agents-of-the-four-seasons/readings/AFS_AUT2_DEEP_READING.md)
   - [`bonds-ledger` — Shirahagi Koyoi: person entry and directed bonds through AUT2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`monograph` — Character monograph: Portrait of Shirahagi Koyoi, guard in the escort of the Agent of Autumn, in the eight verified Japanese books](../../series/agents-of-the-four-seasons/characters/AFS_SHIRAHAGI_MONOGRAPH.md)
+  - [`reconstruction-model` — Reconstruction model: Shirahagi Koyoi at state AUT2: dispositions, states, values, conditional rules with counterevidence, voice, conduct toward particular persons, and limits](../../series/agents-of-the-four-seasons/characters/AFS_SHIRAHAGI_RECONSTRUCTION_MODEL.md)
 
 <a id="yijun"></a>
 
