@@ -4,10 +4,10 @@ series: idol-x-idol-story
 artifact_id: IXIS_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "INITIAL idol-manga method for one source lane; no narrative findings"
-source_boundary: "Japanese volumes 01-12 metadata verified; no narrative admission or inspection"
+source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
 canonical_home: series/idol-x-idol-story/IXIS_ANALYTICAL_METHOD.md
 supersedes: []
 superseded_by: []
@@ -19,11 +19,11 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## Read the supplied edition
 
-The source is the Japanese collected edition of ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！ volumes 1–12 supplied as EPUBs, creator metadata 得能正太郎, publisher metadata 芳文社. [The source inventory](IXIS_SOURCE_INVENTORY.md) separates what is listed from what has been inspected; nothing has been inspected.
+The source is the Japanese collected edition of ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！ volumes 1–12 supplied as EPUBs, creator metadata 得能正太郎, publisher metadata 芳文社. [The source inventory](IXIS_SOURCE_INVENTORY.md) separates what is listed, bound, admitted and inspected.
 
 This method analyzes the supplied collected volumes. It does not import any adaptation, music release, voice drama, translation, serialization variant or web summary, and it does not import the creator's other works. Whether adaptations or recordings exist was not checked; if they do, they are excluded. The corpus holds other idol projects (for example Gakuen Idolmaster, IDOLY PRIDE and the Cinderella Girls roots). Their characters, industry models, unit structures and performance conventions are not evidence for this work. An analyst who has worked on them, or who knows this work from any other route, discloses that exposure before each unit and tests the reading against it as a contamination risk.
 
-The [architecture](IXIS_SYNTHESIS_ARCHITECTURE.md) defines where findings accumulate. This method adapts the [generic manga method](../../governance/analytical-methods/GENERIC_MANGA_ANALYTICAL_METHOD.md). All narrative sources are unadmitted and the lock is CLOSED. A future reading needs owner-defined units, bound witnesses, verified STILL_IMAGE and Japanese TEXT access and consistent OPEN state.
+The [architecture](IXIS_SYNTHESIS_ARCHITECTURE.md) defines where findings accumulate. This method adapts the [generic manga method](../../governance/analytical-methods/GENERIC_MANGA_ANALYTICAL_METHOD.md). The [entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) records the lock, the authorized run and the committed high-water mark. Every reading needs owner-defined units, bound witnesses, verified STILL_IMAGE and Japanese TEXT access and consistent OPEN state.
 
 ## Prospective units and source mapping
 
@@ -41,7 +41,7 @@ Explain each meaningful sequence in connected prose: the entering situation, nam
 
 Treat exaggerated rendering, transformation gags, chibi or abstract figures and visual metaphors as graphic presentation. A rendered collapse, sparkle or aura is not a literal event unless the pages treat it as one, and it is not direct evidence of a clinical or emotional state. Nerves, ambition, rivalry or admiration that the work depicts must be described through the behavior, speech, thought and framing actually shown.
 
-Use source-established names within the disclosure horizon, and preserve nicknames, stage names and unit names as such. Keep actor, observer, thinker, speaker, performer, audience and recipient clear. Role labels such as idol, trainee, manager, producer, fan or senior can explain position but cannot habitually replace known people.
+Use source-established names within the disclosure horizon, and preserve nicknames, stage names and unit names as such. Record each newly named person's original script, kana reading with its page basis, any official Latin-script form and its status under the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) §15.2; without page furigana or an official listing the reading stays unverified and the romanization is labeled project transliteration. Keep actor, observer, thinker, speaker, performer, audience and recipient clear. Role labels such as idol, trainee, manager, producer, fan or senior can explain position but cannot habitually replace known people.
 
 Evidence labels are OBSERVATION, SELF_REPORT, NARRATOR_PRESENTATION, INFERENCE, HYPOTHESIS, EVALUATION and UNRESOLVED, with HIGH/MODERATE/LOW/UNRESOLVED confidence. Distinguish thought, spoken account and shown behavior. Another person's account of a motive is their belief until supported independently.
 
@@ -69,7 +69,7 @@ Record panel count and order, scene transitions, reaction and silent panels, rep
 
 ## Locators, inspection and claim revision
 
-Use `IXIS-JP-V01-W01 / V01 / Ep.<verified label or UNKNOWN> / i0001 / p<visible label or NONE> / strip <n or NONE> / panel <n> / balloon <n>`. One-based image occurrence follows the bound EPUB order, including apparatus. Strip and panel numbers follow inspected reading order, with ambiguity stated. Outside verified strips use the chapter or scene and image span, with strip NONE in locators and strip fields empty in the ledgers. Lyrics and diegetic writing take a balloon or region number in reading order with their layer named. Crops retain the full-page parent and coordinates.
+Use `IXIS-JP-V01-W01 / V01 / Ep.<verified label or UNKNOWN> / i0001 / p<visible label or NONE> / strip <n or NONE> / panel <n> / balloon <n>`. One-based image occurrence follows the bound EPUB order, including apparatus. Strip and panel numbers follow inspected reading order, with ambiguity stated. Outside verified strips use the chapter or scene and image span, with strip NONE in locators and strip fields empty in the ledgers. Lyrics and diegetic writing take a balloon or region number in reading order with their layer named. Crops retain the full-page parent and coordinates. A panel or image that crosses the gutter is cited as one object, `i0010-0011 / spread / panel <n>`. Within a reading, `V01 i0010 P2 B1` is the declared short form of the full locator.
 
 L1 exact image/strip/panel/balloon supports disputed wording or form; L2 bounded sequence; L3 volume navigation; L4 pattern with representative L1 support and declared checked scope. Pending locators cannot support mature claims. OCR or search is retrieval, not inspection.
 

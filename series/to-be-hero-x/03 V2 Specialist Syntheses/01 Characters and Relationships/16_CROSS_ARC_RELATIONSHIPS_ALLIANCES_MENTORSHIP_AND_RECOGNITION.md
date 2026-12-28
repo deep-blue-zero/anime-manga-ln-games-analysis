@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 16
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; canonical Specialists 06-15; targeted audiovisual and episode-specific motion evidence where those layers revise relationship interpretation; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, with E01–04 direct returns in LL4–9 and E11–12 returns in QR2–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, and E19–20 in TBHX-AV-E19-001 R1–30
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; canonical Specialists 06-15; targeted audiovisual and episode-specific motion evidence where those layers revise relationship interpretation; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, with E01–04 direct returns in LL4–9 and E11–12 returns in QR2–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-R01
@@ -127,6 +127,7 @@ governing_artifacts:
 - TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
 - 07_YANG_CHENG_ESOUL_POMELO_AND_INHERITED_HEROISM.md
@@ -142,8 +143,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-27
-revision: AV-2026-12-27G
+last_updated: 2026-12-28
+revision: AV-2026-12-28H
 ---
 
 # Cross-Arc Relationships, Alliances, Mentorship, and Recognition
@@ -153,6 +154,8 @@ revision: AV-2026-12-27G
 This is the final numbered Phase-3 character and relationship specialist synthesis in the *To Be Hero X* V2 corpus. Specialists 06-15 establish the mature individual and cluster-level arguments. This document asks what becomes visible only when those arcs are read **relationally across the season**.
 
 **Revision AV-2026-12-21C.** Read the opening arc with [LL1–11](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) and Specialist 06 revision 1.3, especially §§8–10 there. W counts seconds from Mandarin WEB start.
+
+**Revision AV-2026-12-28H.** [S4, S7–22, S25–29, S36–38 and S49–51](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) distinguish an offer to cultivate a god, a lesson, the private exchange between the veterans and the two photographs. See §§17, 37 and the account of search and shelter in the ruins.
 
 Its subject is not a hidden friendship network in which every important character secretly knows every other character. The source is more structurally interesting. It repeatedly shows that heroes are constituted through relations that may never become intimate:
 
@@ -256,7 +259,7 @@ The later episodes reveal that the isolation is partly formal and partly politic
 
 The cross-arc relation is often not direct friendship. It is causal inheritance.
 
-Smile teaches Original Nice how to understand a genuine smile. Shang De weaponizes Nice's aspiration. Smile's death becomes part of Nice's collapse. Lin later inherits the office without inheriting the friendship. X preserves Smile's pendant. A-Hu witnesses X's counter-history. The tournament then places these heterogeneous causal histories into one ranked space.
+Smile teaches Original Nice how to understand a genuine smile. Shang De weaponizes Nice's aspiration. Smile's death becomes part of Nice's collapse. Lin later inherits the office without inheriting the friendship. X holds a locket linking Smile to his family. A-Hu witnesses X's counter-history. The tournament then places these heterogeneous causal histories into one ranked space.
 
 Likewise, Queen inspires Luo Li without meeting her as mentor in the ordinary sense. Qīng later helps Queen revise her model of solitary authorship. Queen and Qīng then share the work of restraint, search and protection during the E20 catastrophe affecting Luo Li and Big Johnny.
 
@@ -576,7 +579,7 @@ The comparison blocks the generic category “overprotective father.”
 
 Several relationships begin when one party saves another.
 
-Liu Zhen rescues Qīng. The orphanage protects children. A-Sheng protects Da Qiang. Wang Yi rescues Zhang Lan and later tries to protect Nuonuo. Luo Tong manages risk around Luo Li. X intervenes for Nice, Smile, A-Hu, and others. Xinya takes A-Hu into her family.
+Liu Zhen rescues Qīng. The orphanage protects children. A-Sheng protects Da Qiang. Wang Yi rescues Zhang Lan and later tries to protect Nuonuo. Luo Tong manages risk around Luo Li. X intervenes for Nice and A-Hu. By the time the film shows him beside Smile the lethal blow has fallen (E22 S36–37, S42–43, S49). Xinya takes A-Hu into her family.
 
 Rescue creates genuine obligation. It can require material support, medical care, safety planning, or temporary unequal authority.
 
@@ -624,7 +627,7 @@ Smile, Shang Chao, and Xinya differ greatly in maturity and method, but each off
 
 ### Smile and Original Nice
 
-Smile's pedagogy gives young Nice a criterion of affective truth. The later public Smile role becomes extracted labor, yet the original teaching remains genuine. Nice's attachment becomes destructive only when Smile is made the whole foundation of identity and grief is returned through institutional violence.
+Smile asks Nice to find his own reason to smile. Then he leaves. The photographer Wang, who has quite a different reason to want that expression, asks Nice to hold it for the picture. That brief overlap gives the teacher's departure its value. What Nice has learned can serve a public performance even where the performance is only a job (E21 W622–649, S9).
 
 ### Shang Chao and Yang
 
@@ -646,9 +649,9 @@ These mentors or co-authors create a possibility that the learner can inhabit di
 
 The season's destructive mentors are often emotionally sincere and diagnostically accurate.
 
-Shang De understands Original Nice's heroic aspiration, grief, insecurity, and relationship to Smile. He does not need to invent those traits. He narrows their acceptable outcome until Nice's flourishing means becoming the revenge instrument and perfect hero Shang De requires.
+Shang De is an astute reader of Nice’s insecurity about his place. The sight of him lifting Nice’s head to deliver a rebuke makes it hard to separate his knowledge of aspiration from his command of its rewards. Just how much he knows of Nice’s debt to Smile or the grief to come is open (E20 R12, E21 S9–10).
 
-Yan Mo recognizes Liang's extraordinary endurance and pain-bearing capacity. He offers godhood as the answer to humiliation. The recognition is precise and projective: Liang is valuable because his wound can carry Yan Mo's Zero politics.
+Yan Mo recognises extraordinary endurance. Liang asks if becoming Zero will give him authority to clear out everyone he despises. What he receives is a promise to make his name known. Teacher and pupil can have different projects for the same capacity (E21 W245–285, E22 W145–177, S4, S22).
 
 The orphanage director recognizes Qīng's capacity to inspire hope and genuinely values helping children. His care becomes possession when Qīng's refusal threatens his self-concept and institution.
 
@@ -759,7 +762,7 @@ Rescue becomes technical collaboration, testimony, solidarity, and mutual risk. 
 
 ### X and Smile
 
-Smile recognizes X privately, asks for identity change, and can receive refusal. The friendship gives X an existence outside worship and makes the pendant a memorial object rather than generic evidence.
+Smile can ask X to change identities and get a flat refusal. They go on eating. By the time Smile asks his friend to judge his unhappiness the listener appears to have fallen asleep. The refusal of overtime is easy for the friendship to absorb. Finding out just how much the job has cost the visitor proves harder (E21 W920–1085, S12–15).
 
 Friendship is not automatically equal or sufficient. Wreck's derivative dream becomes debt. Shang Chao's death burdens Yang. Nuonuo's future remains uncertain. Smile's recognition cannot prevent catastrophe.
 
@@ -923,16 +926,7 @@ Some of the work crosses these categories. Queen still has a hand on Big Johnny 
 
 A weak coalition narrative reduces everyone to one metric: who delivered the final blow, generated the greatest Trust, or held the highest rank.
 
-A stronger model preserves contribution types:
-
-- containment;
-- protection;
-- restoration;
-- testimony;
-- technical support;
-- route-finding;
-- public exposure;
-- ordinary presence.
+A stronger account distinguishes containment and protection, search and shelter, testimony, technical support, route-finding, public exposure and ordinary presence.
 
 This matters because singular hero narratives repeatedly erase distributed action. FOCUS turns A-Hu's neighborhood victory into one heroic body. Rankings convert heterogeneous labor into one ladder.
 
@@ -991,12 +985,12 @@ Several objects preserve relations when public narrative or death would otherwis
 - Qīng and Luo's guitar/music carry shared work, aspiration, and ordinary life.
 - The crash recorder returns anonymous passengers to particular voices.
 - Ghostblade's notebook gives Nuonuo an authored trace that surveillance alone could not provide.
-- Smile's pendant preserves family provenance beneath public Smile and Fear-Smile.
+- two lockets bring Smile's household into view, first at supper and then in a bargain over rank,
 - Wreck's embodied memory functions almost like a living archive of Original Nice.
 - Photographs preserve family asymmetry and ordinary history.
 - X's coin preserves a remembered origin story that later becomes revisable.
 
-Objects are not inherently truthful. They can be stolen, marketed, edited, or made into evidence for someone else's project. Liang weaponizes the pendant. FOMO turns authentic traits into brand property. The coin can become a false beginning.
+Objects are not inherently truthful. They can be stolen, marketed, edited, or made into evidence for someone else's project. Liang uses the second photograph to make a threat credible (S17). FOMO turns authentic traits into brand property. The coin can become a false beginning.
 
 Their positive function depends on relational interpretation.
 
@@ -1055,7 +1049,7 @@ It preserves:
 - A-Sheng's teaching that sorrow need not be denied;
 - Qīng's musical and testimonial relation to Luo and the passengers;
 - Nice's genuine attachment to Smile;
-- X's recovery of Smile's pendant;
+- the cord and closed disc in X's hand, probably the piece Liang placed on Smile (S50),
 - Luo Li's continuing relation to Luo Tong's science and sacrifice;
 - Yang's memory of Shang Chao.
 
@@ -1080,17 +1074,17 @@ The question is whether the dead remain recognizable or become a command that ca
 
 Nice and Smile form the decisive counterexample to any claim that being truly seen will save the person.
 
-Smile is Nice's `信仰`. The attachment alters Nice's conduct. Nice disobeys Shang De's timing in an attempt to protect Smile. Smile's death produces unmistakable grief.
+Smile tells a boy that even a simple smile can sustain him. The teacher is talking about his own faith. The boy answers with his face. The adult Nice breaks the order to wait and injects Liang, very likely in an attempt to spare his teacher (S8, S25–27).
 
 None of this defeats the surrounding system.
 
-Nice still uses the Fear weapon. Liang redirects it. Smile dies. Grief becomes retaliation. Nice returns to institutional capture and later collapses.
+The weapon remains Shang De’s. The Fear that Liang returns splashes Nice and Smile. The cut hides whether Smile stepped into its path. Liang kills Smile. One spectator reports seeing Nice hit Liang. Another accusation pairs the blow with Nice’s earlier apparent inaction. What can look like revenge to a viewer who knows the history looks like unprovoked violence to someone at the rail (S28–29, S32, S36–39).
 
 The same limit appears elsewhere:
 
 - Luo helps Qīng but cannot remove DOS, public need, or the crash.
 - paternal love motivates Wang Yi but does not provide Nuonuo a father.
-- X's friendship with Smile preserves memorial provenance but cannot restore him.
+- X holds a family object without restoring Smile or answering Nice's grief (S49–50),
 - Xinya's family relation cannot prevent A-Hu's rapid institutional recruitment.
 
 Recognition is therefore a condition of personhood, not an omnipotent rescue technology.
@@ -1309,7 +1303,7 @@ The most destructive relations are not always based on hatred or deception.
 
 ### Shang De / Original Nice
 
-Shang De recognizes aspiration and grief, then defines flourishing as successful revenge labor.
+Shang De takes charge of a career. The use he has for a successful hero is revenge.
 
 ### Director / Qīng
 
@@ -1447,7 +1441,7 @@ Season 1 does not resolve:
 9. Nuonuo's medical and relational status after the ruins;
 10. Luo Li's grief, career, and continuing relation to Nuonuo;
 11. Big Johnny's legal status, self-articulation, and chosen-family recognition;
-12. Smile's surviving family and X's disposition of the pendant;
+12. The fate of Smile's family, the paths of the two lockets and what X does with the one in his possession,
 13. A-Hu's future accountability to Xinya, neighborhood, Commission, and X;
 14. whether X's coworkers learn his identity;
 15. a legitimate reciprocal constitutional relation between X and the Commission;
