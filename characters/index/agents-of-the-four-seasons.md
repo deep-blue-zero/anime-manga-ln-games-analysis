@@ -89,7 +89,7 @@ Reviewed analysis subjects in the `agents-of-the-four-seasons` namespace of the 
   - `sum2`: LIGHT_NOVEL VOLUME 4; continuity `agents-of-the-four-seasons-japanese-light-novels`
 - Reviewed current evidence:
   - [`aut1-reading` — Azami Rindō: how he came to the post and how his manner began, the cross-examination of Liam, the quarrel with his father and the forced kiss on Nadeshiko's cheek (AFS-AUT1-E002-E005, E012, E016-E020, E022, E026-E028)](../../series/agents-of-the-four-seasons/readings/AFS_AUT1_DEEP_READING.md)
-  - [`aut2-reading` — Azami Rindō: the dream confession, asking Shirahagi for support, the killing of a man about to surrender and the possible future with a grown Nadeshiko (AFS-AUT2-E007, E008, E019, E024, E027, E031-E033)](../../series/agents-of-the-four-seasons/readings/AFS_AUT2_DEEP_READING.md)
+  - [`aut2-reading` — Azami Rindō: the dream confession, asking Shirahagi for support, striking down three men, one of them about to surrender, of whom one died, and the possible future with a grown Nadeshiko (AFS-AUT2-E007, E008, E019, E024, E027, E031-E033)](../../series/agents-of-the-four-seasons/readings/AFS_AUT2_DEEP_READING.md)
   - [`bonds-ledger` — Azami Rindō: person entry and directed bonds through AUT2](../../series/agents-of-the-four-seasons/AFS_BONDS_AND_DISCLOSURE_LEDGER.md)
   - [`office-ledger` — Azami Rindō: office and season rows through AUT2](../../series/agents-of-the-four-seasons/AFS_OFFICE_AND_SEASON_LEDGER.md)
   - [`spr1-reading` — Azami Rindō: the two manners and the care he performs (E015)](../../series/agents-of-the-four-seasons/readings/AFS_SPR1_DEEP_READING.md)
