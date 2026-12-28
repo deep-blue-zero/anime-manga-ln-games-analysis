@@ -13,7 +13,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | Namespace | Reviewed subjects |
 | --- | ---: |
 | [`86-eighty-six`](characters/index/86-eighty-six.md) | 16 |
-| [`a-certain`](characters/index/a-certain.md) | 78 |
+| [`a-certain`](characters/index/a-certain.md) | 79 |
 | [`a-sisters-all-you-need`](characters/index/a-sisters-all-you-need.md) | 3 |
 | [`agents-of-the-four-seasons`](characters/index/agents-of-the-four-seasons.md) | 26 |
 | [`ascendance-of-a-bookworm`](characters/index/ascendance-of-a-bookworm.md) | 9 |
@@ -371,6 +371,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hanako](characters/index/blue-archive.md#hanako) | Blue Archive game | `blue-archive:hanako@game` | — |
 | [Hanami Saki](characters/index/the-idolmaster.md#hanami-saki) | Gakuen Idolmaster mobile-game Phase-7 definitive monograph | `the-idolmaster:hanami-saki@mobile-game` | 花海咲季 |
 | [Hanami Ume](characters/index/the-idolmaster.md#hanami-ume) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:hanami-ume@mobile-game-phase-3-core` | 花海佑芽 |
+| [Hanano Chōbi](characters/index/a-certain.md#hanano-chobi) | A Certain Dark Side ITEM Japanese light novels | `a-certain:hanano-chobi@item-japanese-light-novels` | 電話の声; 華野超美; Hanano Chōbi |
 | [Hanatsuyu Kuchikusa](characters/index/a-certain.md#hanatsuyu-kuchikusa) | A Certain Dark Side ITEM Japanese light novels | `a-certain:hanatsuyu-kuchikusa@item-japanese-light-novels` | はなつゆくちくさ; 花露腐草; Hanatsuyu Kuchikusa |
 | [Hanayama Kamitsu](characters/index/a-certain.md#hanayama-kamitsu) | A Certain Dark Side ITEM Japanese light novels | `a-certain:hanayama-kamitsu@item-japanese-light-novels` | はなやまかみつ; 花山過蜜; Hanayama Kamitsu |
 | [Hanekawa Tsubasa](characters/index/monogatari-series.md#hanekawa-tsubasa) | Monogatari Series original light novels | `monogatari-series:hanekawa-tsubasa@original-light-novels` | — |

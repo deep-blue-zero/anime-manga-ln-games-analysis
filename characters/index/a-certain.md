@@ -444,6 +444,53 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-household-serve-the-house` — Hanagai: the reason given for saving both heirs and the alliance with ITEM](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#to-serve-the-house-as-a-whole) — **active provisional authority**
   - [`item-household-substitute-on-line` — Hanagai: taking over the butler's calls and advising on the counterfeit](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#a-substitute-on-the-line) — **active provisional authority**
 
+<a id="hanano-chobi"></a>
+
+### Hanano Chōbi
+
+- Entity ID: `a-certain:hanano-chobi`
+- Entity aliases:
+  - 電話の声 (ja, ALTERNATIVE, ambiguous) — Office she holds (Voice on the Phone); several operators hold it, so the title alone does not identify her.
+  - 華野超美 (ja, ORIGINAL_SCRIPT) — Operating alias with printed ruby はなのちようび (normalized はなのちょうび in the project portrait, ITEM_OPERATOR_MONOGRAPH.md). Her civil name is unknown.
+  - Hanano Chōbi (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order. No official Latin-script form has been verified.
+
+#### Subject: A Certain Dark Side ITEM Japanese light novels
+
+- Analysis subject ID: `a-certain:hanano-chobi@item-japanese-light-novels`
+- Series: `a-certain-dark-side-item`
+- Continuity: `a-certain-dark-side-item-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01-v07`: LIGHT_NOVEL VOLUME 1–7 (inclusive); continuity `a-certain-dark-side-item-japanese-light-novels`
+- Reviewed current evidence:
+  - [`operator-monograph` — The operator using Hanano Chōbi through V07: disguise, the Voice on the Phone office, speech registers, ties to ITEM, the killings and the unsettled limits of identification](../../series/a-certain-dark-side-item/characters/ITEM_OPERATOR_MONOGRAPH.md) — **active provisional authority**
+  - [`reading-v01-debut` — V01: her arrival at ITEM in character and how Mugino assigns her the lesser role](../../series/a-certain-dark-side-item/readings/ITEM_V01.md#the-fifth-place-and-the-manufacture-of-assent)
+  - [`reading-v05-beyond-the-ending` — V05: the calls and the shooting after the ending, and the challenge to her identity](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#the-two-scenes-beyond-the-ending)
+  - [`reading-v06-indispensable` — V06: her wish to be irreplaceable and the killing as theatre for an absent listener](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#an-indispensable-person)
+  - [`reading-v06-occupied-chair` — V06: taking back the chair by killing its occupant](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#an-occupied-chair)
+  - [`reading-v07-after-afterword` — V07: the captive grandfather left alive and her reasons for wanting to win alive](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#what-comes-after-the-afterword)
+  - [`reading-v07-day-off` — V07: the meeting with Frenda, the forecast of death and the offer](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-day-off)
+  - [`reading-v07-name` — V07: the confrontation with the sixth and her argument about proof, survival and substitution](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-name-the-speaker-would-rather-not-use)
+  - [`reading-v07-two-ways` — V07: her aims toward the sixth, the reach of the office and the return call](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#two-ways-to-know-too-much)
+  - [`reading-v07-unheard` — V07: the video call to Mugino, the staged killing and the invitation to hunt her](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#the-thing-nobody-heard)
+  - [`study-capability-forecast` — What her disguise, office and access to prediction allow her to do and not do](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#the-forecast) — **active provisional authority**
+  - [`study-economy-fee` — Her replacement anxieties, substitution and the terms offered to Mugino](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#a-job-without-a-fee) — **active provisional authority**
+  - [`study-economy-yen` — Her calculations as intermediary: reporting to a superior and the value of isolated agents](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#what-one-yen-buys) — **active provisional authority**
+  - [`study-household-precious` — Her exchange with the surviving head and why she leaves him free](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#how-many-things-more-precious-than-life) — **active provisional authority**
+  - [`study-household-trusted` — Her use of the family bond and the rule against traitors against Mugino](../../series/a-certain-dark-side-item/synthesis/ITEM_HOUSEHOLD.md#the-person-trusted-with-his-back) — **active provisional authority**
+  - [`study-interim-intermediary` — Through V03: what her apparent loss bought the intermediary](../../series/a-certain-dark-side-item/synthesis/ITEM_INTERIM_V03.md#what-the-intermediary-buys) — **active provisional authority**
+  - [`study-ordinary-cheap` — Her tastes for cheap food, drink and tobacco across disguises](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#a-taste-for-the-cheap-stuff) — **active provisional authority**
+  - [`study-sisters-proposals` — Her approach to Frenda and the offer made through Fremea](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#two-proposals-for-the-future) — **active provisional authority**
+  - [`study-tasking-contract` — Her placement with ITEM, the trial terms and what the intermediary stands to gain](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md#opening-a-contract) — **active provisional authority**
+  - [`study-tasking-without-client` — Her October proposals and demands as jobs without a client](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md#a-killing-without-a-client) — **active provisional authority**
+  - [`study-team-calls-back` — Her irreplaceability argument, the meeting with Frenda and the reversed call](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-person-who-calls-back) — **active provisional authority**
+  - [`study-team-fifth` — Her placement as fifth member, her work with ITEM and the wish she left behind](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-fifth-member) — **active provisional authority**
+  - [`study-voice-expected` — Her printed speech toward the sixth, Frenda and Mugino](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md#the-person-expected-to-call) — **active provisional authority**
+  - [`study-voice-phone` — Her printed voice: recognisable tags, masked calls and the limits of identifying a speaker](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md#the-reader-who-answers-the-phone) — **active provisional authority**
+
 <a id="hanatsuyu-kuchikusa"></a>
 
 ### Hanatsuyu Kuchikusa
@@ -1947,6 +1994,7 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`model-evidence-v03` — Takitsubo at V03: dated occasions T01-T32 with her conduct, attributable reasons and limits](../../series/a-certain-dark-side-item/models/ITEM_TAKITSUBO_V03_EVIDENCE.md) — **active provisional authority**
   - [`model-v03` — Takitsubo at V03: state changes, conditional decision rules (urgent warning, unspoken obligation, stranded person, missing effect, a junior's discomfort), listener-dependent address and limits](../../series/a-certain-dark-side-item/models/ITEM_TAKITSUBO_V03_MODEL.md) — **active provisional authority**
   - [`monograph` — Takitsubo Rikō: portrait through V03: the targeting specialist's idea of support, her account of the freedom Mugino gave her, names and address, ability and cost, initiative against Mugino and limits of prediction](../../series/a-certain-dark-side-item/characters/ITEM_TAKITSUBO_MONOGRAPH.md) — **active provisional authority**
+  - [`monograph-v07` — Takitsubo Rikō through V07: explaining and persuading, care and coercion, her pupil, defiance of Mugino, voice, ordinary tastes and the unanswered call](../../series/a-certain-dark-side-item/characters/ITEM_TAKITSUBO_V07_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v01` — V01: her account of a wrongful arrest and Mugino's rescue, and the tension between her initiative and her deference](../../series/a-certain-dark-side-item/readings/ITEM_V01.md#four-different-reasons-to-return)
   - [`reading-v02` — V02: the gun at Mugino's back to secure a call for stranded students, and what it does not establish](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#an-intervention-defined-as-support)
   - [`reading-v03` — V03: reading the missing second shot, placing cover and using a high position to study and coordinate](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
