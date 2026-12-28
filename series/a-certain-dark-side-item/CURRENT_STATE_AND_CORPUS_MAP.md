@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.14"
+version: "2.15"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "6d6bb3860b8a39703e821291f92a23766d7c41a6"
+basis_commit: "a52e0d904a73006ae3346d3b63278f8b4615c276"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -102,7 +102,7 @@ Read [A walk home](readings/ITEM_V07.md#a-walk-home) with [the correction about 
 
 See [the four decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#four-specialist-decisions-at-v07) and the evidence and review section of each study. Read the ordinary life study with [the correction about the two shop workers](ITEM_MISSION_AND_PAGE_LEDGER.md#the-two-workers-in-the-car). The earlier essay on voice keeps its V03 horizon.
 
-**Portraits through V07.** The [portrait directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) links 7 of the 63 qualified subjects to accepted provisional monographs and individual checks. Start with a question there or with [the decisions on the portraits](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07). The four V03 portraits below remain available at the earlier boundary.
+**Portraits through V07.** The [portrait directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) links 14 of the 63 qualified subjects to accepted provisional monographs and individual checks. Start with a question there or with [the decisions on the portraits](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-decisions-at-v07). The four V03 portraits below remain available at the earlier boundary.
 
 ### The V03 checkpoint
 

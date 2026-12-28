@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.17"
+version: "2.18"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "6d6bb3860b8a39703e821291f92a23766d7c41a6"
+basis_commit: "a52e0d904a73006ae3346d3b63278f8b4615c276"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -667,13 +667,13 @@ Sixty-three qualified subjects after the terminal review. Fifty-nine first portr
 | [The esthetician](characters/ITEM_ESTHETICIAN_MONOGRAPH.md) | [Q06](#q06--person-decisions-at-v06) | Which demand can still surprise a collector of anatomical models? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_ESTHETICIAN_MONOGRAPH.md#evidence-and-review) |
 | [The temporary occupant of the Voice's chair](characters/ITEM_INCUMBENT_MONOGRAPH.md) | [Q06](#q06--person-decisions-at-v06) | How much of the challenge to a superior belongs to the person speaking? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_INCUMBENT_MONOGRAPH.md#evidence-and-review) |
 | [The Board chairman](characters/ITEM_CHAIR_MONOGRAPH.md) | [Q06](#q06--person-decisions-at-v06) | What changes with the audience if the two distant voices are the same person's? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_CHAIR_MONOGRAPH.md#evidence-and-review) |
-| Yumiya Rakko | [Q07](#q07--person-decisions-at-v07) | What is the difference between staying out of sight and failing to be noticed? | QUALIFIED_PENDING |
-| Morning Call | [Q07](#q07--person-decisions-at-v07) | How does Morning Call respond to the gap between her ideal of Frenda and Frenda herself? | QUALIFIED_PENDING |
-| Rafaeri Ozurendo | [Q07](#q07--person-decisions-at-v07) | Whose dependents trouble his account of a fitting cost? | QUALIFIED_PENDING |
-| Crank Service Ace | [Q07](#q07--person-decisions-at-v07) | How does fear of his own country qualify an appeal to its power? | QUALIFIED_PENDING |
-| Yanagisako Aomi | [Q07a](#q07a--three-earlier-deferrals) | What makes it so hard for the one used to leading the way to go out again? | QUALIFIED_PENDING |
-| Harusawa Meruhen | [Q07a](#q07a--three-earlier-deferrals) | When does her audience begin to cost her more than serving the customer? | QUALIFIED_PENDING |
-| The insurance executive | [Q07a](#q07a--three-earlier-deferrals) | What does the client omit when he hires help, and how does it bear on his threat to complain? | QUALIFIED_PENDING |
+| [Yumiya Rakko](characters/ITEM_YUMIYA_MONOGRAPH.md) | [Q07](#q07--person-decisions-at-v07) | What is the difference between staying out of sight and failing to be noticed? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_YUMIYA_MONOGRAPH.md#evidence-and-review) |
+| [Morning Call](characters/ITEM_MORNING_MONOGRAPH.md) | [Q07](#q07--person-decisions-at-v07) | How does Morning Call respond to the gap between her ideal of Frenda and Frenda herself? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_MORNING_MONOGRAPH.md#evidence-and-review) |
+| [Rafaeri Ozurendo](characters/ITEM_RAFAERI_MONOGRAPH.md) | [Q07](#q07--person-decisions-at-v07) | Whose dependents trouble his account of a fitting cost? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_RAFAERI_MONOGRAPH.md#evidence-and-review) |
+| [Crank Service Ace](characters/ITEM_CRANK_MONOGRAPH.md) | [Q07](#q07--person-decisions-at-v07) | How does fear of his own country qualify an appeal to its power? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_CRANK_MONOGRAPH.md#evidence-and-review) |
+| [Yanagisako Aomi](characters/ITEM_YANAGISAKO_MONOGRAPH.md) | [Q07a](#q07a--three-earlier-deferrals) | What makes it so hard for the one used to leading the way to go out again? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_YANAGISAKO_MONOGRAPH.md#evidence-and-review) |
+| [Harusawa Meruhen](characters/ITEM_HARUSAWA_MONOGRAPH.md) | [Q07a](#q07a--three-earlier-deferrals) | When does her audience begin to cost her more than serving the customer? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_HARUSAWA_MONOGRAPH.md#evidence-and-review) |
+| [The insurance executive](characters/ITEM_EXECUTIVE_MONOGRAPH.md) | [Q07a](#q07a--three-earlier-deferrals) | What does the client omit when he hires help, and how does it bear on his threat to complain? | COMPLETE_AT_BOUNDARY · [Checks](characters/ITEM_EXECUTIVE_MONOGRAPH.md#evidence-and-review) |
 
 ### Review of the transition
 
@@ -759,3 +759,19 @@ For fidelity, the principal compares the answers and the full essay with primary
   The second group turns on access to the other side of a conversation. Who is speaking? What answers can the listener receive? The claims about pictures were checked against the plates themselves. A good question can give a broker’s advantage away. A good answer can be the work of the subordinate who asked for it (V04/08.533–556, V06/07.6–21, V06/08.514–523, V06/08.932–953, V06/11.3–28, V06/11.65).
 
 **Reconstruction.** Carry the broker forward for a decision on a limited model. Her private scene with employees tests what carries across from her talk with enemies. Set the other six aside for now. Sudori’s decisions are tightly bound to a single crisis. Kamigi’s ordinary conduct is mostly filtered through publicity. For the organizer and the woman at the desk even a second secure conversation is missing. The esthetician gives a good account of taste with just one customer. The chairman’s ordinary baseline is unknown and the later voice unauthenticated. A different customer, employee, private witness or unguarded exchange might change those decisions. See each essay for more exact limits.
+
+### Four decisions from Q07 and three from Q07a
+
+**2026-12-28.** The seven first monographs use the same two checks and the same closed basis as the previous seven. Two detached authors developed the V07 pairs after separate Japanese diagnostics. The principal drafted the three reopened portraits with knowledge of the prior readings, disagreements, studies and earlier tests. Those three opening inquiries have no claim to independence. Each of the three groups had a different critic who inspected the Japanese before seeing the essays, challenged the grounds of the account and returned to the revisions. The principal resolved the findings against the text and checked the final local changes. Separate readers had one article apiece. See the individual decisions for the distinctions the readers could make and the limits of the cases put to them. All seven passed both checks at this boundary.
+
+- **Yumiya Rakko · Morning Call**
+
+  The sniper can show how an enemy teaches someone what to expect. The bomber has almost educated herself out of the ability to learn from a living teacher. The critic’s question about where Hanano was held also required the [correction to the search](#hanano-and-the-empty-train). Preserve the gap between a lesson about a deception and evidence of designing it (V07/06.123–144, V07/06.263–273, V07/06.331–335, V07/06.381–398, V07/06.530–575, V07/06.591–607).
+- **Rafaeri Ozurendo · Crank Service Ace**
+
+  Both ask questions while in mortal danger. One can demand exact payment from an enemy and find very little time to reckon the cost of his own mistake. The other has time to work through the cost of an escape his captor has no intention of providing. Keep the boss distinct from those who use the gang’s phone and the employee’s concessions distinct from the uses his captors might make of his death (V07/05.127–147, V07/05.178–181, V07/06.785–808, V07/07.53–65, V07/07.79–92).
+- **Yanagisako Aomi · Harusawa Meruhen · The insurance executive**
+
+  An interruption can bring an old habit of going first into question. A joke about the trouble of making change can hold up a whole queue. A complaint about points can be an attempt at authority by someone with no demonstrated power to deduct them. The corrections concerning Fox and the shop workers apply. The earlier dates of qualification and deferral remain visible (V03/09.6–24, V03/08.789–802, V02/07.8–19, V02/07.170–182, V01/05.608–631, V01/04.20–24).
+
+**Reconstruction.** Retain Yumiya and Morning Call for a decision on whether a restricted account of professional rivalry could bear operational use. An unforced invitation or a trusted teacher would open a different question. Defer the other five. The defeat allows Rafaeri no second command. There is no genuine offer of escape for Crank. Only fragments survive of the executive’s explanation of how he came to ask for help. Aomi’s answer to a fresh appeal is missing. Nothing tests the clerk’s conduct with a customer on an ordinary shift. Reopen on such evidence or on a firmer attribution of the earlier actions discussed in each essay.
