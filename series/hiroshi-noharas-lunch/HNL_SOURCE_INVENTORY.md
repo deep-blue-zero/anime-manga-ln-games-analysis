@@ -4,10 +4,10 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: HNL-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
-source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01 identity-bound; per-volume admission below"
+source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01 identity-bound; V01 inspected; per-volume admission below"
 canonical_home: series/hiroshi-noharas-lunch/HNL_SOURCE_INVENTORY.md
 supersedes: []
 superseded_by: []
@@ -42,15 +42,15 @@ Creator metadata names 塚原洋一 and 臼井儀人 in every package, but the o
 
 On 2026-12-28 a supplied local copy of all fifteen packages was opened for binding. Every digest and byte size equals the import manifest's record, every archive passes its integrity test, every spine document resolves to exactly one distinct page image, page progression is right to left, and each package names 双葉社 as publisher. The first image is declared as a centred single page and the rest alternate right and left, which fixes the facing pairs (i0002–i0003, i0004–i0005 and so on). Page rasters measure 844×1200 pixels in V01–V06 (one V01 page is 843 wide) and 1125×1600 in V07–V15.
 
-The package metadata carries no publication dates. The image counts suggest fixed-layout comic volumes, but page completeness, apparatus, colour pages, chapter structure and reading order are unverified. The step from 162 to 168 images at volume 07 is unexplained: it may reflect pagination, apparatus, colour or a different edition design, and is checked before volume 07 is read. No embedded title carries a digital-bonus or special-edition label.
+The package metadata carries no publication dates. The image counts suggest fixed-layout comic volumes. Page completeness, apparatus, colour pages, chapter structure and reading order are verified for V01 only and remain unverified for V02–V15. The step from 162 to 168 images at volume 07 is unexplained: it may reflect pagination, apparatus, colour or a different edition design, and is checked before volume 07 is read. No embedded title carries a digital-bonus or special-edition label.
 
-The work is understood bibliographically to be a spin-off of クレヨンしんちゃん, built around lunches eaten out by its title character during the working day. That understanding comes from general bibliographic knowledge and from the title's own words, not from the supplied pages; the episodic one-meal-per-chapter format and the weight of inner monologue are expectations for the first inspection to confirm or revise.
+The work is understood bibliographically to be a spin-off of クレヨンしんちゃん, built around lunches eaten out by its title character during the working day. That understanding comes from general bibliographic knowledge and from the title's own words, not from the supplied pages; the episodic one-meal-per-chapter format and the weight of inner monologue were expectations for the first inspection. V01 confirms both for its nine chapters; later volumes are unread.
 
 ## Witness rows
 
 | Source alias | Lane | Unit | Witness class | Present | Admitted / inspected |
 |---|---|---|---|---|---|
-| HNL-JP-V01-W01 | Main | V01 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
+| HNL-JP-V01-W01 | Main | V01 | Japanese collected-volume EPUB | IDENTITY_BOUND | ADMITTED / INSPECTED_FOR_DECLARED_SCOPE, i0001–i0162 |
 | HNL-JP-V02-W01 | Main | V02 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
 | HNL-JP-V03-W01 | Main | V03 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
 | HNL-JP-V04-W01 | Main | V04 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
@@ -66,6 +66,22 @@ The work is understood bibliographically to be a spin-off of クレヨンしん�
 | HNL-JP-V14-W01 | Main | V14 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
 | HNL-JP-V15-W01 | Main | V15 | Japanese collected-volume EPUB | IDENTITY_BOUND | NONE / NONE |
 
+### V01 image map
+
+| Images | Content | Use |
+|---|---|---|
+| i0001–i0003 | Cover and front matter, including the inner title page | Bibliographic only |
+| i0004 | Contents, nine chapter titles with start pages | Bibliographic; exposes titles |
+| i0005–i0148 | Chapters 1–9, sixteen images each; openings at i0005, i0021, i0037, i0053, i0069, i0085, i0101, i0117 and i0133 | Main narrative |
+| i0149 | End card announcing volume 2 | Apparatus |
+| i0150–i0151 | Preview of volume 2 | SPOILER for V02; content not used |
+| i0152 | Divider for the bonus story | Apparatus |
+| i0153–i0156 | Four-page story from 新クレヨンしんちゃん, vol. 110 | EXCLUDED: another series with other credits |
+| i0157–i0161 | Advertisements | Apparatus |
+| i0162 | Colophon | Bibliographic only |
+
+The colophon states first publication in the magazine 月刊まんがタウン, January to September 2016 issues, a first printing of 22 October 2016, 双葉社 as publisher and ISBN 978-4-575-84866-3, with a notice that persons and organisations are fictional. Nine issues for nine chapters suggest one chapter per issue; the page does not map them. Only i0001 is in colour. Image number and printed folio agree on every story page that prints a folio.
+
 Volume 15 is the latest supplied volume, not a claim that the series is complete. Whether later volumes exist or are forthcoming was not checked.
 
 ## Excluded and related material
@@ -80,16 +96,16 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 
 | ID | Present state | Acceptance duty / consequence |
 |---|---|---|
-| HNL-SRC-01 | Fifteen packages listed, content unreviewed | No narrative or completeness claim |
-| HNL-SRC-02 | Digest binding, spine order and right-to-left direction verified for all fifteen packages; chapter maps confirmed at each reading | Confirm each volume's printed chapter boundaries against its pages |
-| HNL-SRC-03 | Episodic one-meal-per-chapter format and the lunch premise are unverified expectations | First-volume architecture review confirms, narrows or retires the meal, venue and stated-principle homes |
+| HNL-SRC-01 | V01 content inspected in full; V02–V15 unreviewed | No narrative or completeness claim beyond V01 |
+| HNL-SRC-02 | Digest binding, spine order and right-to-left direction verified for all fifteen packages; V01 chapter map confirmed from title pages, contents and folios | Confirm each volume's printed chapter boundaries against its pages |
+| HNL-SRC-03 | Episodic one-lunch-per-chapter format and the lunch premise confirmed for V01; unverified for V02–V15 | First-volume architecture review confirms, narrows or retires the meal, venue and stated-principle homes |
 | HNL-SRC-04 | Image count changes from 162 (V01–06) to 168 (V07–15), and page raster size changes at the same volume; cause unresolved | Classify the cause before volume 07 is read; no interpretation in advance |
 | HNL-SRC-05 | Verified from V01 cover and title page: キャラクター原作 臼井儀人 (original characters), 漫画 塚原洋一 (manga), アクションコミックス / ACTION COMICS, 双葉社 | Record any later change of credit |
-| HNL-SRC-06 | Apparatus unclassified | Separate covers, colour inserts, tables of contents, character introductions, printed menus or maps, author's notes, afterwords, bonus pages and previews, with spoiler horizons |
-| HNL-SRC-07 | Reading order and facing pages verified from package page-spread metadata and printed folios; colour recorded per volume | Facing-page claims refer to this digital edition's landscape pairing |
+| HNL-SRC-06 | V01 apparatus classified above; V02–V15 unclassified | Separate covers, colour inserts, tables of contents, character introductions, printed menus or maps, author's notes, afterwords, bonus pages and previews, with spoiler horizons |
+| HNL-SRC-07 | Reading order and facing pages verified from package page-spread metadata and printed folios; V01 has colour on the cover only | Facing-page claims refer to this digital edition's landscape pairing |
 | HNL-SRC-08 | Parent work, adaptations, translations, serialization and outside restaurant information excluded | New witness and comparison scope required; contamination check at every checkpoint |
-| HNL-SRC-09 | Native-resolution route verified on the V01 cover and inner title | Each participant checks dialogue, ruby, handwriting and menu text; illegible regions are recorded as gaps |
-| HNL-SRC-10 | Owner run HNL-RUN-20261228-V01-V15 authorized 2026-12-28; lock OPEN | Admit one volume at a time through V15 |
+| HNL-SRC-09 | Native-resolution route used for every V01 page | Each participant checks dialogue, ruby, handwriting and menu text; illegible regions are recorded as gaps |
+| HNL-SRC-10 | Owner run HNL-RUN-20261228-V01-V15 authorized 2026-12-28; lock OPEN; V01 closed, V02 next | Admit one volume at a time through V15 |
 
 ## Update and history
 
@@ -102,3 +118,4 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | HNL-SRC-E01 | 2026-12-11 | UNRECORDED → METADATA_VERIFIED_CONTENT_UNREVIEWED | 2026-11-17 import record, import manifest, propagation manifest and live folder listings |
 | HNL-SRC-E02 | 2026-12-28 | V01–V15 METADATA_VERIFIED → IDENTITY_BOUND | All fifteen packages re-hashed against the import manifest with matching digests and sizes, archive integrity test passed, single-image spine documents and right-to-left progression confirmed; digests and paths retained in the private evidence plane |
 | HNL-SRC-E03 | 2026-12-28 | Inspection route UNPROBED → VERIFIED | Facing-page composites generated from the bound images without resampling, with a locator strip outside the page area; the V01 cover and inner title were read at native resolution, including the small vertical credits. Each reading session repeats the check on dialogue, ruby and handwriting |
+| HNL-SRC-E04 | 2026-12-28 | HNL-JP-V01-W01 IDENTITY_BOUND → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE | All 162 images opened by the integrating session (i0001–i0003) and the principal analyst (i0004–i0162), in order except that i0004–i0005 followed i0006–i0021; chapter map, apparatus and colour recorded above; participation and exposure in the [V01 checkpoint](checkpoints/HNL_V01_CHECKPOINT.md) |
