@@ -4,13 +4,15 @@ artifact_type: evidence_audit
 generation: V2
 status: canonical
 scope: E05–E07 formal audiovisual construction and Gemini V2 handoff adjudication
-source_boundary: Native Mandarin WEB, original-speed sound with sampled moving image, consecutive original pictures and direct signal tests for the cited intervals in §§15–20. Earlier written, still and attributed witnesses retain their stated limits.
-revision: AV-2026-12-21A
-last_updated: 2026-12-21
+source_boundary: Native Mandarin WEB, original-speed sound with sampled moving image, consecutive original pictures and direct signal tests for the cited intervals in §§15–21. Earlier written, still and attributed witnesses retain their stated limits.
+revision: AV-2026-12-28I
+last_updated: 2026-12-28
 created: 2026-10-24
 ---
 
 # E05–E07 audiovisual form microsequence audit
+
+> **Current reading · AV-2026-12-28I.** Use §21 with §18.7 for Year 36, the 34th anniversary and a problem with the tickets. See §§21.4–8 for the terms of work, all three invited judges, the dismissal, the second job offer and the dossier. [E24 Z66–77](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) connects the memorial, first X billing and evidence of Yan’s access. [Coverage and review](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md).
 
 > **Current amendment AV-2026-12-21A.** Read the formal review, clock corrections and decisions in §§15–20. §§1–14 below record the 2026-10-24 assessment, including its then-current source limits and outstanding requests. Where evidence has changed, the amendment governs.
 
@@ -584,6 +586,8 @@ AM (§18.4) supports a **short** shared element. E13 W186–188 against E08 W850
 
 **Calendar decision.** The transition from the year before the Commission to its inaugural year and on to Year 2 permits 28 elapsed years at Year 28. Retire the inference of a source-designated **Union Year 0**. The explicit dating supersedes subtraction. If E07 publicity is reliable and counts on the same basis, Year 37 would fit the move. There is no direct year card in this argument for the duel. Keep distinct the 34-year name, the 37-year publicity claim, the E16 date question and the absolute year of the 21st tournament. The historical 20th was suspended. Year 39 and Year 41 appear on different newspapers (E24 audit §6.4). A rule about frequency cannot supply a missing tournament date (P2-CR-C01–04/C07–08/C10–11, P10/I05/F11, NM-036/039/071–073).
 
+**Amendment.** §21.9 below brings dated documents back into the comparison. Year 36 now has the strongest case. The number in the publicity about the move still needs explaining.
+
 ### 18.8 Where the new bearer fits
 
 **P2-CR-CH03/C01/C04–05/C08, NM-012/013.** E07 supplies a comparison chart at W815.875, two differently shaped openings for the eyes. For a control compare the last helmet in the tower (W1394.875, W1400.5) with **E19** W1191, 1277.75, 1286 and 1290.458. The pointed centre of the V, converging lines on the cheeks and projecting shoulder tips recur with a matching companion, Yan Mo. More decisively the credits for **杨澄** in E05 W1401.5 and E07 W1421 have the very same name on the right as **魂电** in E19 W1400.5 and W1401.125. The other bearer has a separate credit, **老魂电** with 关帅. A shared performer could voice two different characters. That explanation now requires the same switch in suit and adviser as well, without a scene to establish it.
@@ -710,3 +714,201 @@ The half-second value estimates distance to the nearest sample inside a 1 Hz sur
 | AV-D07 | Joint descent and agency supported (§18.6, Yan §9). Administrative chain OPEN | Order, executor, official's fate, last vital signs or comprehensive plan |
 
 The narrower results can support Documents 18 and 19. Only evidence qualified to the relevant subject, state and situation could subsequently support a rule in 20. Neither the later calendar nor the later account of culpability enters a character's earlier knowledge by default.
+
+## 21. What did Yang leave off the form?
+
+**Current amendment from [E24 §7](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md), Z73–77.** Yang's name can turn up on a form he has to hand in, on a tablet in a private room or on a vast display beside the names of strangers. What a stranger can find out about him in a couple of seconds can take him an entire conversation to work up to saying. Start with the one Xia has to collect for their class.
+
+### 21.1 Return record
+
+Superscript ¹ marks selected CAV sample times between native frames. Use §15.1 for Bilibili WEB identity, W, subtitle hierarchy and the CAV, N and AM distinctions. The following fifteen additions received principal CAV with original-speed Mandarin throughout, sampled picture on grids of .72 to 1.9 Hz, focused returns to 2.5 Hz. **997 s gross, 963 distinct within the set**, 23,928 local frames against as many source presentations, maximum time residual under .334 ms, three distributed mono probes per selection at zero additional lag, minimum r .99606. These times include overlapping returns on earlier review selections. Additional returns on §15.2 records include E05 `p5vip` W856–894 at 1 Hz and E07 `b75` W793–804 at 3.5 Hz, `b76` W800–845 at 1.4 Hz and W840–854 at 1.1 Hz, `b81` W1288–1297 at 4.5 Hz and W1295–1316 at 1 Hz. W precision for observations as in §15. Also E05 `a50` W927–949, `a52` W1095–1115 and E06 `p6conf` W707–727 (1–1.2 Hz). The calendar reader checked the central alternatives separately, on the same sources.
+
+| Record | E | W in–out (s) | Programme in at L0 | SHA-256 of private derivative |
+| --- | --- | --- | --- | --- |
+| `z5class` | 5 | 90–235 | 00:00:31.000 | `538c243f4aaa45e9c8d0b9ee5cadb8feea6ec51675583b8e908f7486cccaa797` |
+| `y5offer` | 5 | 229–255 | 00:02:50.000 | `1a685a1b089c844fe5b54a9723d17b8e401547cbf60c6e0e6dbbef73c26cc5b6` |
+| `y5invite` | 5 | 337–383 | 00:04:38.000 | `642098249d48fbe52082c39fdcfce6349d1779877c1a7ae77a289517168434bc` |
+| `y5pose` | 5 | 380–425 | 00:05:21.000 | `1b38175cd0eb3268eba5f87169cc327e4d972e2e0ef7e1afc2a18719828cc46f` |
+| `y5seat` | 5 | 417–555 | 00:05:58.000 | `0be1e0d0e63e0b27ca2376ad994736c43ac58616da03ec58f5c0c6d561cbde5b` |
+| `y5judges` | 5 | 657–705 | 00:09:58.000 | `d0c1f10d9b34de2eb65467f48edfc76ba198334e5089c3180ce8c9211667397b` |
+| `y5panel` | 5 | 701–778 | 00:10:42.000 | `0758c9de2ae9ee10e59d1672c68e2b591e4076b9b9780433b58a230398f34d5e` |
+| `y5other` | 5 | 771–854 | 00:11:52.000 | `fa2d9d56c448a9f5f62fd109521df0051e238d15793773167d9bcc9f277011d5` |
+| `y5why` | 5 | 889–930 | 00:13:50.000 | `bcd446b0c5f40e0b60953bc1edd972025f0649d5ad2b4fc348f79efd85175927` |
+| `y6tea` | 6 | 291–355 | 00:03:56.500 | `e640d7989df6f576d41f97c6b74b72f28f3706d7e4b79eab3dc9c03479085f71` |
+| `y6hand` | 6 | 353–403 | 00:04:58.500 | `f30ba6862c7444e76f1fe5e5dc0b1bf4561baba2b480c2d96a824b4e1d32a152` |
+| `y6days` | 6 | 399–473 | 00:05:44.500 | `57c8c8e6a83ff54180d89f6daa9e451e8acec9bf9b02f0fb31fa7b535257e9e9` |
+| `y6launch` | 6 | 548–603 | 00:08:13.500 | `e3f47ede87dfd183627bbef31b9dc961d08911963776356360e78a0754f60b9b` |
+| `y6gift` | 6 | 724–789 | 00:11:09.500 | `0abda8ba89910d0dd6732facd3120dc4cf4619ffe03b78dd99be2fa3e5481d07` |
+| `y6terms` | 6 | 938–978 | 00:14:43.500 | `c6ed35cd334cdf02c5eb5db0a0fc3067fa3a48854dec78afea4f785a227621aa` |
+
+For DB Dubtitles (B), additional E05 four-second tests per §15.3, W98 through 242 and 302 through 926 at 12 s steps, also W694, give W − B = 51.25 s, minimum r .99892. These locate the English text. Neither English audio nor Japanese delivery is a source for these decisions. JA cue numbers are on the aligned witness, sometimes appreciably early or late.
+
+| Episode | Chinese cue reconstruction SHA-256 | Japanese witness SHA-256 |
+| --- | --- | --- |
+| 5 | `7d7cfbb5fbe8cc40b24d416f7f4ba55d67c163583293b35e5ee5dc50fd4127b1` | `fa625f86b7c8cd5bbff9ec8b55942d309f159c7495003b0fbe02eb682ae75164` |
+| 6 | `480ae2d8b853946493b3e9d24e9b2ad10c0069fbcc9c6ea461a00657d998d3d0` | `52bb2b64e7fc4d00a1ceae8452482326df109c2f22a036efbe27c3abd50044a6` |
+
+### 21.2 Saying a name · CH03 / R10
+
+**E05 W90–159.** The boy calls for his parents. Heavy steps and mechanical breath, the low `孩子` (“child”) around W99, `你叫什么` around W103. A first syllable, a catch, another syllable. `杨澄` (W106–108). The siren outlasts the scene. JA12–14 begins these turns at 95.25, 98.54 and 101.02. Good verbal correspondence, poor timing. Compare DB SDH 25–30 with the name at B54.55.
+
+A pause, delicate high notes and a card which takes two steps to say how long it has been. **`16年后`**, sixteen years later, legible by W114.000. Both lines at W114.875–119.375, **`联合36年`**, also printed in English as Year 36 after Commission. A voice talking about a hero who never took off the mask in a **34-year career** (W124–130) gives way to someone on the phone who knows what to call the boy.
+
+The adult Yang can say the name of the woman he loves very readily to Uncle Yan (`岩叔`, a form of address). A near miss on the bicycle interrupts `对啊 就是`. He picks right up with `就是夏晴`. He has saved a long time for tickets to hear **her** favourite singer and wants to hand them to her himself (`亲手`, W143–153, compare JA22–26, DB SDH 45–51). The man on the line can give the performance opportunity to someone else.
+
+**W160–203.** In the room with Xia Qing even the first syllable of her name is a problem. Her thanks, the forms, a false start and her question about his blank return. N W176.750–178.125. The personal information is there. The company rows are empty. He says he's found work already and had no time to fill it out (Chinese 31–32). Now she wants to know what he does.
+
+He starts again. `其实我想说` (what I really wanted to say), a space, `就`, all the years together as classmates, graduation so close, finally `你愿不愿意` (would you be willing …). The fingers move on the edges of the tickets behind his back. She comes in with a question about his difficulties. The hand retreats. Denial, low heartbeat-like thumps, `你` and `想` repeated until the question barely starts again. A knock. The **second** interruption brings a young man easy enough with the class monitor to call her `班长大人`. Hear her name him, `就差你的了 / 尚超` (W205–207, DB SDH 78, absent as a name in JA44). Chinese 42 already gives Xia Qing's name. Restore Shang's and the missing dialogue at 43–44 from the voices and hardsubs. W699.500 (§16.1) gives Shang an introduction **to the assembled audience**.
+
+### 21.3 The companies in the middle · I07 / I13 / CH03
+
+**E05 W209–229.** Xia has a good question for Shang, too. If he's starting a business, what are all these companies doing on his sheet? The matter-of-fact `那都是我之前实习的地方` (those are all places where I interned) leads into his ambition to manage heroes well (`运营好英雄`). Compare JA48–49 and DB SDH 82–84 which keep the training but generalize the goal to the business.
+
+N W209.875 and W211.250–211.375, turned to read the page. Twenty lines. Distinguish the two narrow columns, `录用情况` (acceptance) and `实习情况` (internship). For a comparison with the two later offers look only at the top of the list.
+
+| Organization | Position in the return | Columns checked |
+| --- | --- | --- |
+| Hero Affairs Commission | Hero affairs management trainee | Internship |
+| DOS Hero United Group | `幸运青团队运营实习生`, operations intern with Lucky Cyan's team | Both |
+| MG, printed `Mighty Glory` | `魂电团队专项实习生`, special project intern with E-Soul's team | Both |
+| FOMO | Operations management intern | Internship |
+| TREEMAN | Trainee assistant on the `英雄不倒` team | Both |
+
+FOCUS News and OBTV (`Observation Broadcasting & Television`) follow. Some later rows have only the acceptance tick. Below, endorsement of a business plan and a mark for youth enterprise support. Good reason to take Shang seriously as a student of his trade. Too much to certify twenty completed placements, money in the bank from the scheme or personal acquaintance with the principals. The **same** form can put him in the orbit of both stars without making him a company representative at the audition or the source of the tickets.
+
+Listen to Xia's admiring `优秀` turn to concern that he asks too much of himself. Watch Yang look down. N W220.625, a message to Uncle Yan (`岩叔，我现在过去还来得及吗`, can I still make it if I come now?). Xia remembers to ask him what he wanted to say. Restore her `杨澄` across the broken Chinese cue 51 (compare JA51). Yang manages to announce quite loudly that he has to work overtime. Impressive speed in finding a way out of a room. No such speed when he was trying to invite her out of it.
+
+### 21.4 The chance to stand on the same stage · C03 / C04 / I07 / CH16
+
+**E05 W229–255.** Even on a weekend? He raises a finger, opens out the thumb. `加班有钱拿`. Overtime means money. Cut to a finger pointing straight down the page and a much lower voice. `没钱`. No money. The joke survives in DB SDH 94–95. JA55–56 improves the pay on weekends before taking it away. Chinese 54 has the first beat. Put back the refusal before the explanation of tonight's show at 55. The decisive word in the pitch is `万一` (if by chance). MG will send someone. *If* they like him, he could appear on stage with E-Soul himself. Focus passes from Yang to the red stage (`MG CHILDREN'S PARADISE`, W243.875). Children cheer. Over the glove and the helmet comes the best argument of all. Yan knows how long Yang has wanted to see E-Soul again.
+
+**What the finger points at.** N W233.875–235.375. The anniversary benefit. Read down to the exception for the auditions, assessment and rehearsal. They fall outside formal employment. Basic criteria include men 18–35 and a 175 cm threshold. Confidentiality, training, knowledge of the hero's history, the possibility of more work. No Trust minimum in the legible lines. The pointing finger itself hides some of the language. The notice and the joke are specific evidence about this opportunity. They leave the wages for the regular children's show open.
+
+**What the finger leaves in the distance.** The heading above the numbered duties is very soft. Compare W233.875, W233.917, W234.625 and W235.625, using the tilted page and enlarged, perspective-corrected, contrast-adjusted crops. Disregard repeated edges where the text runs out of shot. The corresponding DB page (B182.641, 182.682, 182.766) gives less detail.
+
+| Part of the MG notice | Reading and confidence | Consequence |
+| --- | --- | --- |
+| Opening line | E-Soul, an interval in the thirties, apparently the ending of the Downfall. **Low** on units. The oval favours 30 in the straightened image. A soft 6 is possible. | No exact interval accepted here. A 30-year reading would put the event after the first ascent below, a serious problem against E24. Keep the discrepancy visible. |
+| Second line | `史上第一位获得“X”称号` or very close. **High** in substance. | The promoter bills E-Soul as **the first hero ever to receive the title X**. A title that can pass from one hero to another. No identification with the employee in E24. |
+| Third line | `英雄魂电首次登顶34周年`. High on the number, moderately high on **first reaching the top**. | A specific reason for a 34th anniversary. This can be a different occasion from the earlier defeat of Zero. Compare §21.9. |
+| Numbered programme | A stage reconstruction of the historical battle with **Zero**, replica armour for visitors, `电光斩` in a light show. W234.292 and W235.667. | High for what the production proposes to let other people do in E-Soul's place. No evidence of a live use of his move here. |
+
+Read the `MANNER GROUP` mark again under the anniversary slogan at W724.750. Keep it beside `Mighty Glory` on the student form and on the display at E24 W1076.500. Both expansions circulate in images attached to MG. Preserve the variation without multiplying companies by spelling.
+
+The recruitment office offers to let an actor stand beside E-Soul. It can even stage the victory over Zero, something the actual hero may never be willing to do again. That distinction makes the escalation in §18.3 harsher. The public will want the dangerous act from the living man.
+
+### 21.5 A table for two · CH03 / R10 / CH16
+
+**E05 W337–383.** The boy has just told the actor to go back to doing the classics with his battered suit. A call and a brusque farewell. His sister's come to get him. A thin rising sound, an eye enormously magnified and a breath of a name, `夏晴`. Both hands race to get the helmet back on. Still a mouth showing. The man she meets is wearing it. She addresses him as the **actor** who plays E-Soul (`扮演者`, W354). JA98 keeps this. Compare DB SDH 161, “E-Soul?”. She introduces herself as the sister of `小柚子` (Yòuzi, Chinese 88, DB SDH 161 Pomelo). She hears at home how much he likes the actor's work. Restore the small voice protesting `我没说过哦` (never said that!) between Chinese 89 and 90.
+
+A movement of the hair, eyes down, up again. Does he have time tomorrow? Could they meet, just the two of them? A clang as the visor comes down. A high wavering note. Cut to messages with `SUMMER_夏晴`. She gives her name and proposes ten in the morning at the milk tea shop (W373.000). The reply to her hello has an E-Soul picture beside it. Uncle Yan can already hear a love story. Yang, folded over with the phone above his head, hears an invitation to someone else. `我当时戴着面具`. He was wearing the mask. `她邀请的 / 就根本不是我呀`. The person she invited simply couldn't have been him.
+
+**W383–445.** Yan speaks quite confidently about Yang's lack of confidence. Embarrassed about acting in a children's theatre. Show her the real person. A pat, a point. Two empty red seats (W398). The much fainter figures which resolve over them include a young man in a blue hoodie offering tickets. Keep the scene in the future tense of Yan's pitch. Everyone declaring their love at that table succeeds. Talk about its magic does wonders for business. All it takes is people's willingness to believe.
+
+The door goes. Bells. The two delivery men have come for their pay. With all those complaints? Tomorrow they can stay home. Who will make the deliveries? `人就在这儿`. The man is right here. Yang points at himself. A box thrust into his arms, a palm in his face and a joke at the expense of a man who thinks dressing up makes him a hero. Follow the set of his jaw at W442.250 down to the lowered eyes and the long breath. Good evidence for Yan's casual disposal of someone else's time. No negotiation of pay for the replacement either.
+
+**W450–497.** A quiet wish to enjoy the meal. Back at his desk a different kind of work, a tool in the hand, sparks at the glove, the family photograph and a hero on the wall. Look at the apparatus W474.875 and W479.625. A luminous **0**. `自从父母离开我那天起 / 我就再也没获得过一个信赖值`. Since the day his parents left him, he hasn't gained even one point of Trust again. JA131–132 and DB SDH 213–214 make death and persistence at zero explicit. A break in the thought of becoming a hero like E-Soul. Then another wish in a much more intimate voice. `希望有朝一日 / 我还能和你见面`. To be able to see **you** again one day.
+
+**W497–555.** The bright pink shop. Yesterday's message above his directions to the corner by the window. She's at the door (W500.625). He's in costume. A wave and a `哈喽` between the heart-shaped handles. He stands, turns his palm up towards her place. Two drinks already there. *She* asks whether that's for her (compare DB SDH 227 and JA137). A straw goes in. A wet sucking sound. She wants him to help her talk things through with the boy (`帮我开导开导他`). A splutter, a glove over the visor, a cough or laugh to recover.
+
+He's very solitary, she says. Hardly any friends. But so happy talking with the actor the other day. Listen to the lift and quickening on `特别开心`, the stop after `所以`, the rush to reassure. `费用我会另算的` (I'll pay separately). Both his hands up and open. Little sounds of protest and assent. A nod, her delighted thanks. Hold off deciding whether he accepts any money. DB SDH 239 makes a direct request for friendship. The Mandarin leaves him some choice of how to help.
+
+The helmet fills the picture (W536.125). A trumpeting sound. Almost the same helmet in sunshine (W536.621¹). Yòuzi is in the other seat eating a snack. The person this whole undertaking was meant to benefit has his own answer. His sister must have set it up. The hurried bargain Yang makes with **him** is for an hour of mutual accommodation (`咱们相互给个面子`). He has training later.
+
+Yan can sell the table and Xia can offer a fee. She has already given Yang a professional judgment that the boy, the audition and even Yang himself will find hard to give him. *It matters who plays the part.*
+
+### 21.6 Choosing an actor and commissioning a job · I07 / I13 / CH03 / CH16
+
+**E05 W657–678.** Softly, with great care between syllables, Yang asks if Xia likes Cyan. Watch the words go in under his fingers. A squeak and then a chime. `对呀` (yes). A startled gasp, thumbs at work. `太巧了，我也是` (what a coincidence, so do I). His reply to her is **text only** (Mandarin on screen at W668.200¹, compare DB SDH 321). JA188 asks the question. JA189 gives an exclamation. Important before taking sides over who on the bus ever said what (§21.7). Tools and parts, a wave in the sun, answering wave from a man in a helmet. He has decided to wait for success in the audition before **both** asking her to the concert and disclosing who he is. A very long hesitation between the two even here, when only the audience can hear.
+
+**W678–705, GAV-05.** `欢迎来到MG`, then the English “Welcome to Mighty Glory” with `欢迎来到无上荣耀` below it (W680.875). New projecting voice, hands at the railing. The man in charge (`负责人`) distinguishes himself from the **three invited judges** behind him (W686.500). Read the captions at W691.375, W695.875 and W699.625 against JA192–198 and DB SDH 326–337. `陆阳` (Lu Yang), journalist and commentator. `马丽娜` (Marina in DB), **three** Commission medals for public welfare. Then the young entrepreneur **`尚超`**. The first steps forward beside the speaker. During the second introduction a helmet in profile, nearly still. After the third a turn down and away as the applause builds. Having to wait for a result from that particular young man makes this a very risky way to arrange a date.
+
+**W705–762.** Listen to the presenter's credentials for contestant 4, from `金湾`. **Three consecutive years** playing E-Soul for children in a children's theatre (W711–718, compare JA202–204 and DB SDH 343–345). Those empty rows are striking. Would that work even have belonged under acceptance or internship? Yan attributes embarrassment to Yang. The form alone can't establish concealment. Black intervenes where his performance could have been (W719.750–721.375 samples). The applause on the other side is for a competition with three very good performances.
+
+- Four people sitting at the front (W722.125). Three judges introduced (§16.1). `根据评委的投票`. By the judges' vote numbers 2, 4 and 14 **tie for first**. Restore `并列第一` at Chinese 206. JA207 agrees, DB SDH 348 just has the top three.
+- W731.875–734.250 Shang applauds, puts a hand out towards the stage, leans over to the man with glasses, closes his hand. The man and the woman beyond him turn. JA208 W730.35 supplies a favourable comment about someone else doing well too. In Mandarin the announcer is still talking about deliberation, clapping gives way to a breath and a swallow in a helmet. No secure remark from Shang. Shang's reported internship with the team (§21.3) adds interest to the gesture. It can't settle whom he liked or how he voted.
+- Footsteps. On the big monitor by the bookshelves the fourth chair is **empty** (W738.500). A dark-suited man presents a tablet to the seated man in the pale suit. From the left-hand portrait, 175, low trace and red mark, very likely Yang's record (W740.750–741.375, compare §21.8). The small type is soft. A quiet, dry `信赖值为零的那个 / 我看就算了`. As for the one with zero Trust, I'd say forget it. A wave away, the tablet goes down. Back to the full projecting voice. Two and fourteen advance. A low blow, the light goes off 4 (W748.000–748.750). The helmet bows. The room applauds again.
+- E07 W1290.250–1296.125. Same setting from the other side. Badge on the holder, hands coming apart over a knee, the lift at W1292.250, withdrawal, resolved view of **Yan Mo**. AM on original 48 kHz stereo means, removing the local means. E05 W740.825–743.450 against E07 W1283–1299 peaks at W1290.287875, r .836 versus .090 outside ±150 ms. Six adjacent 430 ms sections beginning at the same E05 start align within a sample of that +549.462875 s offset, r .656–.910.
+
+**Very high** on the same recorded dismissal. **High** on the speaker and influence. The exchange of gestures, the absence of a corresponding turn from the holder and the placement of the result all favour the seated man. Compare DB SDH 355 at B689.48–692.07, `[ROCK]`, and JA209, `総裁`. No formal title in his Mandarin line. No transfer of the ruling to the stage, named fourth judge, written Trust requirement for this role or evidence that the seat was his. Preserve that difference between a dismissal and a rule, especially beside the express minimum in §21.8.
+
+**W770–843.** Shang greets Xia. Look at all the men in blue in the background. From overhead the three civilians are almost alone in a patch of light. Yòuzi shades his eyes looking for someone in that stream of actors. Yang could be right there. There is talking behind the boy that the track doesn't spell out.
+
+A van that won't run. Newly out of work, the brothers have a grievance against the man selling milk tea. One of them takes a call. The voice sounds constricted and very near. `我手里有笔大单子 / 接不接`. A big order. Will he take it? A promise of enough to live on, a gap and a noisy swallow. What goods would he be delivering? A laugh. `不 / 给我送个人`. A person.
+
+Return to E07 W1298–1302 (§18.6). Yan in the flowered shirt with the phone. The same pitch, down to `接不接`, with **`个`** where E05 has **`笔`**. AM E05 W824–827.330 against E07 W1295–1306, same method as above. Best r .050, still below .08 with a 210–4500 or 400–3300 Hz band pass. Unlike the dismissal, no good continuous recording match. High confidence that the account invites identification of the caller, from the offer, response it solicits, people, means of contact and sequence through the threat. The case for a commission is stronger than the case for specifying its target. Keep the two exchanges distinct in [Yan §§9–10](TBHX_V2_E05-E07_YAN_MO_RETROSPECTIVE_AV_EVIDENCE_AUDIT.md).
+
+### 21.7 Pricing a handshake · I07 / I13 / M05 / R10
+
+**The seat with a view.** E06 W291–353. Two cold signature drinks. The question at the till is about the concentration of love. Half sugar. Xia waves from the window. A small boy, unnamed here, makes much the same identification she once did. The big brother who plays E-Soul. Yang bends to meet him. Contact, an arc (W310.250), separation and hair abruptly standing on end (W310.750). After the shock Yang looks down, asks whether the boy's all right. A gasp of wonder, a question about the genuine article (`本尊`) and now he wants everyone to come.
+
+Hear Yan chuckle. Considering that he's brought the couple together, perhaps Yang could do him a favour. `要么你帮我` … Cut straight to the sales pitch over the music. Milk tea first, **then** a handshake. The new E-Soul handshake event gives the price in cups (W328.500). Two for one handshake, three for two. Children everywhere. A request for a new hairstyle. A body falling back. Yan at the phone. By W348.250 **five** for one, **nine** for two, plus a free cool hairstyle. The part of the encounter that made Yang check on the boy has become a selling point. No need to guess takings. Neither the first price nor the second is set by the man doing the touching in any conversation heard here.
+
+**A different partnership.** Same seats at night (W353–403). Yan joins an exhausted-looking Yang. Encourages him to get help managing all the new business. Too expensive, and he hasn't any great plans. A laugh at the expense of money. Yan has already picked someone. The doorbells interrupt him at just the right moment. Shang's answer restores an important subject at Chinese 69, `是我拜托岩叔` (it was **I** who asked Uncle Yan). Yan says Shang has had his eye on Yang since the very day he became famous. Take that as a recommendation. The man with his arms folded beside the chair now has to make his own case. After the older man's retreat, dwindling footsteps, a little nervous laughter and two great efforts over a small courtesy. `你 / 喝点儿啥`. What would you like to drink?
+
+**The other man in armour.** E06 W403–473. His help comes up to him already talking business. Film licence. A toy launch at five tomorrow afternoon. Speech provided. Follow the hand on the bar, the pull with one arm, streaks and a heavy landing. A bare back marked all over and the right arm ending above the elbow (W430.625). Hiss, glints, a mechanism taking the place of the missing limb (W434–437). Evidence for embodiment and equipment. Cause and date of loss open.
+
+A change of slogan based on two years of feedback gets a low `不需要`. A faster concession, then another try. Someone's taking his public away. One per cent of **supporters**, on the man's account. W452–460 with N at W460.250, a pie, the two portraits moving in opposite directions by their arrows, 99 and 1, and Yang's changing Trust figures. A presentation of competition. No conversion between a follower and a Trust point, still less an experiment in conservation.
+
+A proposal for an infringement statement, the lawyer's letter already prepared, just a signature … A barbell crashes down (W461–462). Space to hear a metallic tail, a long breath. `大家分辨得出谁是真正的魂电`. People can tell who the real E-Soul is. The camera has the back of the helmet. Black by W467.000. The very next face is **Yang's**, unmasked (W467.800¹). A small sound of metal. It's Shang working on **his** arm. The incumbent may be utterly confident in the answer. The order of the shots affords a spectator considerable freedom about which man to choose.
+
+**Tickets.** E05 W856–930 with E06 W707–789, §§18.3–5. Xia has already done the inviting that cost Yang so much trouble. Next month, Lucky Cyan. Restore the source that falls out of Chinese 236. A few days ago Shang **told her** that his father gave extra tickets. The Mandarin `前几天` and the father survive in the scene (W873–877, JA241, compare DB SDH 412–416). Shang's reported internship provides an independent reason he might have access. No source here specifies how his father got them.
+
+White, a rush of sound and a more resonant voice (W879–885). Shang, arms open, a VIP place for Xia. Strongly linked to the concert. The account can be coloured by Yang's imagination, especially given the fantasy of having to applaud an extravagant declaration of love in E06 W736–742. The meeting outside the audition is visible. A full independent record of Shang's words to Xia there is missing. So are delivery, seat assignment for the **other** pair and a count of people who went together.
+
+W890.500 a green corner disappears into the pocket. Yang declines, takes several tries at `我`, says `我不听幸运青` (I don't listen to Lucky Cyan) and takes off. The next pair of tickets is in a **glove**. He studies them in the alley. Helmet back on. A sigh. Yòuzi, who supposedly needs help making friends, has been looking for him for two days. `没晋级 / 没脸见你`. Couldn't face him after failing to get through. Even an appointment made by somebody else can leave two people with very different ideas about who owes the next visit.
+
+**The drinks again.** In E06 W707–735 Yang drinks through a straw with his face showing. Xia reports that Shang declared himself yesterday. Another splutter (`p6conf`, W714–717). He denies any objection. Did she agree? `还没` (not yet). Two repeats in his voice, the second a question about what that even means. She wants to think. She gets her bag. Both cups stand on the table when she leaves to see Shang's surprise (W732.750).
+
+On the bus she accuses him of pretending to like Cyan. A startled turn. He looks down, stumbles on the first word and then answers with remarkable speed. `我没撒谎 / 我是真的很喜欢幸运青`. He wasn't lying. He **really likes** her. Then why did he say he doesn't listen to her songs? White and the eye in profile again (W764–767, compare E05 W895–898, JA178–181). The denial of listening returns, shortened and with space ringing round the words. AM E05 W895.225–897.885 against E06 W762–768 peaks at only .050 by the §21.6 test. No secure continuous soundtrack identity. Breath, a quick search and an image of the two tickets left at home substitute for an answer. His savings and his earlier account of **her** taste are consistent with either answer about **his**.
+
+**Listening from outside.** A very light English singing voice comes through the noise of the bus just before Xia challenges him. High confidence in *My Color*. E06 W1456.500 and W1458 credit the insert to `幸运青`, with Shown and DAIKI (AWSM.) as in §19. Compare [QR7 and QR12](TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md), renewed CAV E12 W482–504 (`c122`, 1.25 Hz), Queen looking down at her phone, then the spotlight and the guitar. Same sung opening and bilingual display. At 12 kHz take first differences of the stereo mean and search W474–510 as in §21.6 with a ±125 ms exclusion. All five successive seconds from E06 W748 align to E12 W484.457333 onward. Peaks .249, .375, .130, .258, .312, alternatives below .089. The line of matches breaks under the conversation. A particularly apt accompaniment to a dispute about listening. No identifiable player on the bus or need for both passengers to hear it.
+
+### 21.8 Which qualifications? · I07 / M02 / CH03
+
+**E06 W938–978.** Public accusation darkens into laughter. `他的信赖值是零`. Leave him out of the game. A percussive crack. A light at the right gives the kneeling boy just room to ask where his mother and the others have gone. At the left, a bigger boy holding his wrist. The questions about his score come from outside the light. Mandarin `听说` (they say he's a zero, W955), JA237 a jibe about soliciting pity. Light in the middle (W957.750). A third boy with a tie and a piece of paper.
+
+`不好意思啊 / 我们对实习生的信赖值是有门槛的 / 你还是找别家吧`. The woman's voice gives the apology, the **Trust threshold for interns** and the advice to look elsewhere in one smooth turn. Hear it around W957–962. Ignore the start assigned to Chinese 219. JA239–240 makes the speaker a shop manager and generalizes the hiring. Her Mandarin gives neither her job nor her employer. No number, statutory minimum or evidence all twenty organizations on Shang's form share the requirement.
+
+What comes after is much harder to separate into individual turns. The voices overlap, hardsubs have to use the top and bottom of the picture at once (W966.375), the objections shade into moral certainty. You can tell at a glance that someone with no Trust is no good. See the face and hand working, the rapid play of cyan strokes at the wrist (W971, W973.125–.750, W975.625). Panting, a rising ring, the bang of a door and someone calling him by name. The single upright shape inside that run is very poor evidence of a fresh reading of one. Compare the sustained wrist view in §16.3.
+
+What he hears is a good reason to take the empty lines on his form seriously. It is shaped by his state as he hears it. The circles of light bring ages of his life into the same present. Treat the dismissal as remembered exclusion, the crowd as pressure. Neither supplies a complete employment history.
+
+**N W1030.500–1032.375, turned to read.** This file has a date, `资料时间：联合36年`. The young man in the photograph studies electronics and works part time at a children's theatre. His address in District 38, height and birthday fit both the student and the man on the vast FOMO display in E24 Z75. The record says he lost both parents at six and E-Soul rescued him. Welfare care, primary education, aid through secondary school, ordinary grades, loss of support on admission to university, living expenses earned through work. Both parents named and marked dead.
+
+One more line under the account of the money. `性格档案` (personality file). `自卑，缺乏信心和归属感`. Low self-esteem, lack of confidence and a weak sense of belonging. Compare how little prompting it takes Yan to produce a similar appraisal in §21.5. Yang gives him plenty of material in person. Keep open whether Yan ever needed to read this one. This is a judgment **about** Yang which someone with power over his future can consult. It has no privileged access to his interior life. He has already been able to answer for another person's safety in the absence of just about every guarantee named here.
+
+### 21.9 How many anniversaries? · C03–05 / C08
+
+**REVISE the balance in §18.7.** Place Yang's school story in **Union Year 36** on direct evidence. Prefer **that same year** for the duel by a considerable margin, given the continuity of the campaign. No exact night. Three problems with a calendar deduced from the publicity alone.
+
+**How old is Yang?** The card in §21.2 puts the loss and rescue around **Year 20** by subtraction. The forms (E05 W177.500 and W209.875) give two birthdays in Year 14. November 11 for Yang, March 29 for Shang. Both students in class 1, `电子科技`, both due to graduate in April of Year 36. A spring-to-spring interval of exactly sixteen years would give a child of **five**, turning six in November. The dossier gives six. Its short primary school entry ends in October of Year 20, with no stated cause. The next one appears to begin in September of Year 22. Late Year 20 works with a rounded interval, early Year 21 possible. Even the very plausible 22 on the soft tablet in §21.6 would present a problem beside a completed age of 21 in spring. No claim to know which convention governs all the numbers.
+
+**What happens today?** The boy's question at E05 W929.500 starts `那今天的周年庆` (then today's anniversary celebration …). Chinese 253 drops part of the question. On the stage at W1094.833–1097.375, the one where the veteran acknowledges the common ideal, read **`特级演员选拔赛`**, 'Elite Actor Audition Competition', under a 34th anniversary banner. Actors in costume on **both** sides. Look at the *third* chair from the left, the place in yellow in §21.6. Empty. Someone in the fourth now. Consistent with Shang's search for Yang. Neither proof of his precise whereabouts nor an identification of the fourth person.
+
+- A **toy launch** also belongs to the 34th anniversary (E06 W409–413 and W605). The instruction is for five tomorrow afternoon. Between instruction and event, a broadcast of Yang's exploits, a fan's camera, the same pose on a screen behind the manager and news of an advertiser pulling out (W548–603). The number on the sign behind the manager at W581.500 could be 31, with the top missing. Poor evidence for sixteen days going by in the teeth of 'tomorrow'. The **duel** is for the anniversary too (E07 W402.875). By W797.875 a voice is describing what was originally going to take place at this venue. More than one kind of event and more than one occasion to use that number.
+- E05 W905–906.375 the glove obscures part of the date. Read the two tickets together at E06 W779.250. **`24–26.4 / 联合36`, 20:00–22:00.** April 24–26 in Year 36. The printed run fits Xia's 'next month' very well with the two March recommendations (15 and 21) on Shang's return. Neither ticket in this view picks one evening out of the three.
+- Try counting from March 21. Allow ordinary month lengths and take the papers to have been signed by the time Xia sees them. The countdown clocks read **47** days (E06 W429) and **7** (E07 W479.125). Forty countdown days apart if live and for the same endpoint. Even starting immediately the latter sign would fall around April 30, putting the celebration around **May 7** at the earliest. A day's leeway won't get it back to the concert run.
+- The close cutting in §18 and another pair of slips at E07 W1237.250 support the link to Cyan's show very strongly. They cannot make the dates agree. Leave open a further performance, different times brought together in the edit or an unreliable sign. In particular, avoid using the concert ticket to date a death.
+
+**What is 34 years old?** A career (including the veteran's own `在我34年的英雄生涯中` over Yang's battered face, E05 W1123.875). A name (E07 W375.875). Most specifically, by the publicity in §21.4, the anniversary of **first reaching the top**. Count back 34 from 36 and the result is **Year 2**, exactly when X shows A-Hu the first ranking tournament ([E24 Z68](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md)). This makes E-Soul a strong candidate for its first winner. Treat that as a reconstruction. Even a secure first X billing and a secure first tournament date do not supply a result sheet.
+
+That leaves the **37** on the articles about the long disuse of the move (§18.7). An inclusive count of year labels could take in the year before Union and Years 1 through 36. A count of elapsed years on Queen's model would favour **Year 37**. A change of year on that scale in the duel story would need an unmarked interval or a different relation between the displays. There is also the blurred first line of the recruitment notice. Preserve the competing evidence. The story is very exact about which day a man has to show up. It takes no such care to give every viewer the means of entering it in a diary.
+
+### 21.10 The best place for a demonstration · T019–023 / I05 / I07 / F11 / P10
+
+**E07 W793–814.** What happens at the celebration? The city is lit up for **Lucky Cyan** (W794.250). The man's voice is talking about E-Soul. One clear voice, great difficulty getting to the end of the second sentence. Others are starting the first again, in different pitches, on both sides of him. Cut from the city to a screen **in** the city. Pedestrians look up. One young man crosses in front, looking at his phone the whole way (W796.375–799.750).
+
+**The report on the screen.** `曙光陨落纪念碑广场已封锁`. The **Downfall Memorial Plaza** is closed off. Enlarge the next line at W796.375, W796.750 and W800.625. The Commission (`联合会`) is credited with the closure, including the area around the plaza. Do not approach. Evidence of an institutional response before the report of the merger in §18.6. No order here to fight or power specified to stop the fight.
+
+**What survives the chorus.** `即将成为战场`. About to become a battlefield. Restore the end of Chinese 168. The same two syllables for battlefield trailing off at different rates (compare JA151–153). Towering above the lights an uneven pair of dark slabs with a star cut through them. N W803.958. W804.250, W804.500, W805.875 a tiny flying figure in the space of the star. A hollow rush, the score opens out, huge silver points shoulder to shoulder (W806.875). By W811.500 the memorial is behind the man with the lightning spreading from his shoulders.
+
+**Two more voices.** On FOCUS the first commentator makes an absolute advantage for the veteran out of fighting experience and the work of the team that made his equipment (W815–821, JA155–156). The hands fly apart. Now wait for the reply. The helmet fills the screen. An extraordinary long sigh with a metallic edge to it. Two flying machines come in over the strip of light. Rattling, hissing over a view from below of the exposed joint in his right arm. About **nine seconds** of argument for what the previous speaker left out.
+
+- `但你别忘了` (but don't you forget …). The second commentator addresses the first. Trust Value is still the source of power. Even now the supporters of the new E-Soul show signs of overtaking the veteran's. He qualifies the decisive factor (`很可能`, very likely). The supporters' response to how the two perform here and now can change. Compare the hearts of the audience in JA160. Take Chinese 173–175 as one turn interrupted by effects in the mix (W840–844). The reconstructed lines could never do justice to that tearing noise. See the changes of light and drawing in §18.3.
+- In the space **underneath his words**, W830.250, the name of the memorial again, live coverage, and at W832.500 **`决战结果预测`**. A poll to predict the result. Vote. Visit the station's site. Join by telephone (compare W815.875, W817.750 and W819). FOCUS makes room to answer from a distance. Nothing says the poll chooses the winner or puts a point on either wrist.
+- Gold lettering in tight ranks behind Yang (W841.833–842). By W849.125 a high view holds *both* men and the open star in the same rectangle of light. Then the lights die down. A crowd coming in on the track. What it takes to locate that crowd is the change of venue at W851.208.
+
+**Return to [E24 Z66–68](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md).** The two heights, angled tops and star against the buildings recur at W1035.500 as E-Soul remembers people lost in the Downfall. The inscription on the screen in E07 makes coincidence very unlikely. Strong for the same memorial in the presentation, independent of the age of the scenery in §18.7. A public warning about the danger of **too much Trust** belongs to the very place where people will be invited to take sides, to demand the saving blow again, to see what happens if the figure credited with it **won't** perform it for them.
+
+The man who offered Yang a chance at a place beside that hero offered him an audition. The fine print reckoned without another way he might get there.

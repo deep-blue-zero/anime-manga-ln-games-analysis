@@ -3,8 +3,8 @@ series: TBHX
 artifact_type: evidence_audit
 generation: V2
 status: canonical
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 scope: E08–E10 Gemini handoff acceptance and post-freeze reconciliation
 source_boundary: October intake on still and text evidence, extended by December CY1–9 direct checks of selected Mandarin WEB passages with original-speed sound, ordered picture samples, native presentations, timing, credits and signal comparison
 created: 2026-10-25
@@ -14,6 +14,8 @@ superseded_by: []
 ---
 
 # E08–E10 Gemini handoff audit
+
+> **Current reading · AV-2026-12-28I.** See [E24 Z84–91 and Z97](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Amend CY1. The E08 activist names Division and Vortex in Mandarin (W407.875). The latter appears with an aircraft in E24. Stronger evidence for involvement, responsibility open. Compare the fingertips at Liu’s home, the shift from Luo Li to Luo, the position in the song, the coin settling and the guitar opening into a bow.
 
 **Current route, AV-2026-12-21B.** Use the direct review at the end of this audit (CY1–9) for subsequent decisions and [the checkpoint](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E08-E10_DIRECT_AV_CHECKPOINT.md) for scope. The following receipt through the end of the October intake retains the original inspection limits.
 

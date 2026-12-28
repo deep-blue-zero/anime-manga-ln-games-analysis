@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 4
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters, with LL1–3 and LL8 for the opening arc and QR1–2 and QR5–8 for the DOS cases, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters, with LL1–3 and LL8 for the opening arc and QR1–2 and QR5–8 for the DOS cases, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in formal §21, E23 U1–40, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-I01
@@ -168,6 +168,9 @@ supporting_evidence_artifacts:
 - TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md
+- TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
@@ -179,9 +182,11 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: '2026-08-17'
 last_updated: 2026-12-28
-revision: AV-2026-12-28H
+revision: AV-2026-12-28I
 ---
 # Agencies, Commission, Rankings, Media, Research, and Political Economy
+
+> **Current reading · AV-2026-12-28I.** See [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) for the terms of the audition, the two media organizations, the property papers, explicit lethal notices, party to the experiment, dates on the feed and the end of the production credits.
 
 ## 0. Authority, scope, and reading rule
 
@@ -283,7 +288,7 @@ The full-series institutional map can be organized by principal function.
 | Mighty Glory (MG) | mature hero-IP management and succession strategy | capital, promotion, legal/technical coordination, incumbent reputation | engineered conflict, identity pressure, tactical manipulation |
 | DOS | talent development, image design, stage production, recovery, career infrastructure | professionalization and access | curated authenticity, asymmetric contract power, role capture |
 | FOMO | decentralized discovery, circulation, controversy, recommendation | attention allocation and viral scale | metric pressure, rumor, operational interference, rapid capture |
-| FOCUS / live counter-visibility | public witnessing of covert action | immediate recording and distribution | causal simplification and singular hero myth |
+| FOCUS / public scrutiny | cameras as potential witnesses | publication and an interest in credit | distribution of responsibility can change with each telling |
 | Newsrooms / investigative media | verification, classification, stabilization, circulation | public credibility and narrative archive | stability bias, coerced disclosure, incomplete framing |
 | Glimmer Lab | research, talent routing, technical infrastructure, Fear/alien study | expertise, facilities, controlled materials | secrecy, experimentation, capture, impunity |
 | Project Zero / covert Fear networks | apotheosis, Fear engineering, bearer cultivation, suppression research | classified knowledge, experimental subjects, counter-power | severe consent failure and deliberate crisis manufacture |
@@ -396,6 +401,10 @@ Zero demonstrates that concentrated public Trust can produce a hero whose power 
 The Commission is therefore not merely a villainous bureaucracy jealous of independent heroes. Its constitutional problem is real: X's current personality cannot serve as the only safeguard against X's capacity.
 
 In E21 W760–802 three statements of very different force belong to two different rooms. A member at the meeting says that a high enough Trust Value implies a great majority of believers. That makes divinity possible. He insists X must be kept from the summit a fourth time. The report of an order to kill comes earlier, from Shang De to Nice (S11). The edit takes the viewer into the meeting just after that report and back to Shang De listening. It gives him excellent credentials as an informant without showing who issued the order or with what authority.
+
+Follow the changes of subject in E24. A-Hu proposes assassination across a cut. The audience can't know whether Zac heard the decisive word. Commission lettering starts to show while the dog's denial of disclosure is still on screen. An official credits intelligence, Zac compliments Yan Mo, Yan knows where the target works (Z8, Z17–19). A good lead, no exact route of disclosure.
+
+W495–498 elimination of **risk**, tonight. At W677.500 three screens, DOS, MG and FOMO. `新任务：追杀X` (new mission, hunt down and kill X) three times. Micky, Yan Mo and Zac replace them in turn (Z20, Z37). The arrangement makes the case for joint action exceptionally strong. Keep it separate from Shang De's earlier report to Nice of an order against X, the breach of the apartment and the question of who actually typed each message.
 
 What reaches X at supper is different again. Smile has heard that the Commission wants X unseated in the match. The man who welcomes the news has yet to be told, in this conversation, that anyone wants him dead (W936–957, S13). The difference matters to any account of his consent to the risks of succession.
 
@@ -526,6 +535,8 @@ The crisis tests another asset. God Eye circulates allegations about Wàngzǎi's
 
 The later E24 distinction between Lin Ling and Nice complicates linear succession further. The role can fork, persist, or be re-embodied under unresolved ontology. That makes the office's property claim even less secure. If the hero image can outlive and separate from bearers, institutional control over the image cannot by itself determine who owns the obligations attached to it.
 
+The company's wish for continuity gets a remarkably generous reading from FOCUS (Z106–108). In a quarter of a second the claim that Treeman arranged two qualifications starts to disappear. A comment admiring ‘capitalist Shang’ covers the eyes of Nice. The report of E-Soul's displacement fits his absence from the ten presented. Success in steering two people into the competition is a much stronger claim about management. Keep it attributed.
+
 ---
 
 ## 13. Mighty Glory: mature hero-IP management and engineered succession
@@ -624,11 +635,11 @@ FOMO decentralizes access to visibility. It does not decentralize visibility equ
 
 ## 16. FOCUS and live visibility: counter-power and simplification
 
-FOCUS demonstrates the protective value of live visibility.
+A newsroom can protect people even before it has a finished story.
 
-In the A-Hu neighborhood conflict, covert coercion becomes harder once cameras make the operation publicly observable. Visibility raises the reputational and political cost of continued abuse. It gives local actors a shield they otherwise lack.
+Xinya asks for FOCUS and offers an exclusive. No reply heard. Nice names the drones and withdraws. DB SDH gives FOMO at both ends of this chain. Follow the WEB voices and words (U13 W609.917, U33b W1290.458). The prospect of being seen changes the cost of continuing. The camera through which a public might have seen the axe thrown is missing.
 
-Yet the same coverage compresses distributed action into a singular hero story. The public receives A-Hu as the local savior even though the causal field includes:
+FOCUS later credits a stray with ‘assistance’ and the media with ending the trouble. A different claim has reached the microphones. A single hero wiped out the gang. A-Hu ratifies it. He tells X he wanted to protect Xinya (U34–35, Z48). More than one public institution or speaker would have to restore the full division of labour among
 
 - Xinya;
 - the neighborhood;
@@ -641,7 +652,7 @@ The visibility is protective and reductive at once.
 
 > **To become visible is to become harder to erase and easier to use.**
 
-**SP04-06 — Live visibility functions as counter-power by raising the cost of covert abuse, but the same frame can simplify distributed causality into one marketable hero and thereby begin a new cycle of institutional capture.**
+**SP04-06 — Visibility raises the cost of covert abuse. Competing accounts can distribute credit very unevenly and leave one hero available for institutional use.**
 
 ---
 
@@ -721,7 +732,7 @@ Yet Trust is socially distributed through prior access:
 - recognizable bodies and images;
 - opportunities to perform hero work in public.
 
-Yang's zero-Trust audition captures the contradiction. The metric detects a real operational limitation while reproducing the exclusion that prevents low-status candidates from acquiring the required resource.
+A tied first place for contestant four can coexist with his rejection over a zero. The three invited judges include Shang Chao. The dismissal comes from Yan Mo. Distinguish a remembered threshold for interns from the terms on the page for this audition. Training, assessment, a chance to share the stage, no legible Trust minimum there and no secure promise of wages for this work (formal §§21.4–8). Formal §21.3 also gives Shang placements with DOS's Cyan and MG's E-Soul teams on his own return. No company vote follows.
 
 The same structure affects appearance-based routing, local heroes, non-human bearers, and people whose labor remains invisible.
 
@@ -750,6 +761,8 @@ After Zero, permanent concentration of mass Trust around one apex bearer is dang
 
 The tournament is therefore more than entertainment. It is a constitutional technology designed for a world in which public attention can become godlike power.
 
+In the Year 2 sequence the rule is every two years for the top ten by Trust Value (W1063.042). Even a strong case that the first holder of X was E-Soul doesn't supply a result. The date for the rise of FOMO is Year 19. Neither it nor the founding of DOS in Year 8 fixes the dates of all the achievements in the accompanying accounts (formal §21.9 and Z68–71). Compare the Commission feed in Z18. Year 41 on the eve has better support than any precise extrapolation for contest 21.
+
 Its legitimacy is procedural rather than moral. Winning does not transform the victor into a just person. Rank does not purify the means used to reach the field. The tournament can make authority contestable while remaining embedded in unequal publicity, covert violence, and strategic agenda-setting.
 
 **SP04-08 — The tournament is legitimate in anti-apotheosis purpose because it makes apex authority contestable, yet its procedural value does not morally cleanse the market, violence, or manipulation through which entrants and outcomes are produced.**
@@ -776,7 +789,7 @@ The credits show the difficulty with counting on this result. Wang Yi walks away
 
 Watch Yan and Liang work back from the failure. Public interest in Luo Li and Little Johnny makes it risky to touch them. An attack on Firm Man would alert the Commission. Liang thinks two other contenders are surrounded, and he cannot even locate X. The attractive combination turns out to be a reputation people have held for a very long time and a person they are seldom watching. A move against Smile could have an effect on opinion comparable to the battle in the ruins. The box Yan throws Liang may contain the means. The use of the photograph comes much later (E21 W398–527 and W1159–1211, S5–7 and S17).
 
-The terminal contradiction is the anti-X operation. Institutions that defend the tournament as the proper anti-monopoly procedure attack X before he can enter it. They suspend the rule in order to protect the rule system.
+The coalition attacks X before he can enter the competition. A-Hu reports a Commission prohibition on fighting before the event (Z43). He has tried to get X to withdraw before the attacks began. A particularly good witness to the value of a procedural objection even to someone tempted to disregard it. The publication, exact scope and exceptions to the rule are open.
 
 This does not prove the tournament is fraudulent in every instance. It shows that institutions may sincerely value procedure while denying procedural standing to the person classified as too dangerous to receive it.
 
@@ -943,13 +956,13 @@ The hero system depends on infrastructures that do not look heroic:
 - medical systems;
 - security coordination.
 
-X's ordinary work places the apex hero inside this hidden layer. He participates in infrastructure that supports the public spectacle in which X appears.
+The workplace puts X close enough to preparations for the tournament to be called on to stay late. It supplies little detail on his technical contribution. The watch turns to seven and he can go. On the later feed a person who has finished overtime wants to know how to get home with the roads closed (Z3–4, Z46).
 
 This creates a formal and political reversal. The person publicly treated as a god also belongs to the class of workers whose labor disappears beneath hero visibility.
 
 The point is not that X represents all technical workers. It is that the series refuses the fantasy that spectacular power floats free of ordinary maintenance. Even the tournament requires a network of people whose names, labor limits, and right to stop work are normally excluded from the hero narrative.
 
-The credits overlay on `准点下班` intensifies that relation. It is formal rhyme rather than fourth-wall awareness: bounded labor appears as an anti-apotheosis principle both inside the story and in the visible production credits.
+Keep the credits and `准点下班` (clock off on time) in sequence. The first overlay accompanies a claim about pieces. The last production block fades over Micky and is gone at W1313.750. Only later does the dog put his question and the worker finish his reply (Z93, Z102, Z109–114). The public appearance depends on labour the film has just named.
 
 ---
 
@@ -1024,7 +1037,7 @@ Elsewhere Yan Mo and affiliated actors turn research toward cultivation of futur
 
 Follow the experiment across three sequences. A plea for a light and the prospect of a new task at the end of E14. A man with the same mask design reporting that he expects someone to have been swallowed up by Fear in E16. A face behind rectangular glasses dissolving into the mask in E18. The imagery of the hand and emerging head returns for 108 consecutive matching positions. The next cut lands on a cup. Micky addresses `刘大记者` (“our great reporter Liu”) and credits his companion with the success of an experiment. That gives the visual association institutional weight (RL27–28, G14, J15).
 
-High confidence for Liu Zhen as the masked reporter in E16, probable identification in E14. The person at the other end of the line, the wearer of the yellow glove and the exact relation between the experiments remain separate questions. The visible change at the first apparatus is a fall. Later a silent observer strongly matching Shang De watches violet chambers with a display about fusion. Even a perfect reading of the completion badge would leave open who operates the machine and whether Fear increases. The sequence offers evidence of competition as well as possible connection.
+High confidence now for Liu Zhen as both the masked reporter in E16 and Shindig's interlocutor in E14. A second passage from spectacles to plate gives the man the staff with the green light in the gold rings (Z88). Allow shared insignia and a change of wearer. The person at the other end of the line, the wearer of the yellow glove and the exact relation between the experiments remain separate questions. The visible change at the first apparatus is a fall. Later a silent observer strongly matching Shang De watches violet chambers with a display about fusion. Even a perfect reading of the completion badge would leave open who operates the machine and whether Fear increases. The sequence offers evidence of competition as well as possible connection.
 
 This is not accidental mission drift alone. The same institutional capacities are dual-use:
 
@@ -1141,7 +1154,7 @@ In a world where memory, belief, Trust, and Fear can become causally consequenti
 
 These functions can coexist.
 
-The founding narrative is not wholly false. Zero became tyrannical and killed dissenters. The coalition's victory matters. The falsification lies in removing the causal fact that Zero emerged from hero society's own deepest mechanism.
+X says Zero killed a hero who defied him, then other heroes. The others' conduct is missing. The hero's origin could be suppressed while A-Hu's account remains broadly accurate about a coalition victory. X explicitly charges falsification and says the object was to bury Zero **in** people's memory. He leaves the edits for his listener to infer (Z60–67).
 
 The resulting institution can remember the danger while forgetting its own responsibility for how the danger was socially produced.
 
@@ -1160,6 +1173,8 @@ He possesses or seeks:
 - the ability to cultivate bearers toward strategic ends.
 
 His project is not merely revenge or private villainy. It is political-theological statecraft: an attempt to reorganize hero society around another relation to Zero, godhood, and public will.
+
+The public setting for the duel illustrates the reach and limits of that inference. The Commission gets credit for the closure of Downfall Memorial Plaza and the surrounding area. FOCUS invites predictions. The first report is evidence for control of access, the second for a market in anticipation (formal §21.10). Neither orders the fight. The card for Yang at FOMO and the image of Yan with the successor's armour give him an interest at both ends of this career. Neither dates the beginning of that interest (Z75–76, Z101).
 
 Countermemory does not become legitimate simply because official memory is selective. Yan Mo turns suppressed truth into bearer cultivation and covert violence. He reproduces the logic by which knowledge of a person's origin becomes authority over what that person should become.
 
@@ -1196,6 +1211,8 @@ The neighborhood development operation shows how hero legitimacy can be transfer
 Nice's public credibility is used to make a real-estate project appear inevitable and trustworthy before ownership and consent are fully secured. Development advertising precedes completed control. Security force, contractual complexity, reputation, and public expectation combine to make resistance appear futile.
 
 Nice is therefore more than an endorser. His presence and power participate operationally in coercive acquisition.
+
+Granny Wang reports that others signed and handed over deeds. She wanted to sign but couldn't understand the contract. A filtered voice gives assent on condition no human lives be lost. Parts of that recording recur in the view of Nice on the phone (U12–13, U27). He later steps aside before an axe. Very strong evidence of responsibility for exposing both girl and dog to lethal force, short of an express order to kill. The evidence for pressure is much better than for effective transfer of title. Keep the roll at the bedside unidentified (U28, U36).
 
 The political-economic conversion is:
 
