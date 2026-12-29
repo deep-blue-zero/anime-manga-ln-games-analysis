@@ -20,10 +20,10 @@ Rows for V01 to V05 and for V06 to V10 are in [the first ledger](HNL_PERSON_RELA
 
 | Control | Present state |
 |---|---|
-| Volumes entered | 1 of 5 |
-| Established people / state / knowledge events | 16 / 113 / 76 |
-| Directed edges / Japanese or ordinary samples | 128 / 112 |
-| Qualification | 3 QUALIFIED_PENDING, 13 DEFERRED_EVIDENCE, reassessed at V10; five records appended in V11, three at a named trigger and two for new keys; next after V15 or at a trigger named in a record |
+| Volumes entered | 2 of 5 |
+| Established people / state / knowledge events | 16 / 118 / 83 |
+| Directed edges / Japanese or ordinary samples | 138 / 123 |
+| Qualification | 3 QUALIFIED_PENDING, 13 DEFERRED_EVIDENCE, reassessed at V10; five records appended in V11, three at a named trigger and two for new keys, none in V12; next after V15 or at a trigger named in a record |
 | Reconstruction | NOT_READY; no model or test |
 
 Each record links full causal prose and exact witness support. Comic rendering, a monologue's self-description, a running gag, or anything remembered from クレヨンしんちゃん or an adaptation cannot substitute for person-level evidence. A person known from the parent work is recorded only from the supplied pages, with names, relations and circumstances as those pages establish them.
@@ -156,6 +156,13 @@ These people have no key. A second chapter in which one of them speaks or acts b
 | Moemi (萌美), V11 ch. 97 | Haruka's friend; proposes the dish that Hiroshi then orders (V11 i0110 P3) | low, with Sayaka |
 | The client of M Company, V11 ch. 98 | Moved by a proposal that he can no longer accept (V11 i0138 P2–P5) | low |
 | Ichirō, Jirō and Saburō, V11 ch. 96 | Three brothers at three stalls, who meet over a bowl after about five years (V11 i0102 P4–i0104 P1) | low |
+| Wakimizu (脇水), V12 ch. 101 | Asks for severe opinions, adopts several, thanks for them before others and bars the man in the end through a third person (V12 i0025 P3, i0034 P3–P4, i0036 P4–P5) | next, if the canteen returns |
+| Tamachi (田町), V12 ch. 101 | Partner at N Company in a joint project that succeeds; finds bad news hard to say and says it (V12 i0036 P2–P4) | next, with Wakimizu |
+| Shirogane (白金) and his son Ren (レン), V12 ch. 103 | A president who invites a salesman to a feast for a child's first errand, and the boy who asks how other children play (V12 i0056 P1, i0058 P2–P3, i0069 P6) | next, if the dealings are resumed |
+| The manager of the robot soba, V12 ch. 104 | Trains two robots, Yudeo (ユデオ) and Morimi (モリミ), does the work alone when they fail, remembers a guest (V12 i0081, i0087 P5–i0088 P4) | next, if the kiosk returns |
+| Miura (三浦), V12 ch. 105 | Colleague in the personnel department on equal terms; takes him along, suspects him aloud and trusts him with a pass (V12 i0090–i0091) | next: he may learn the reason |
+| Ō Enko (王園子), V12 ch. 107 | Flatters, cheers and presents the bill in one manner; no thought of hers is shown (V12 i0126–i0138) | low |
+| The three old men next door, V12 ch. 100 | Disturb, apologise with a present that does harm, and judge a song through the wall (V12 i0011 P3, i0012 P3–P6, i0020 P3) | low |
 
 ## Updates, corrections and coverage
 
@@ -167,6 +174,7 @@ Coverage controls change only with `event_id | date | old/new | unit_scope | evi
 |---|---|---|---|---|---|---|
 | HNL-PH-017 | 2026-12-29 | Opened at the semantic checkpoint after V10. Schemas and state in force entered from the checkpoint; no record of V11 | V11 to V15, none entered | [semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md) | the gaps named in the qualification records | semantic checkpoint |
 | HNL-PH-018 | 2026-12-29 | V11 entered: two keys, seven state, seven knowledge, seventeen directed and twelve expression records, five qualification records, seven watch-list rows and one note | V11 | [V11 checkpoint](checkpoints/HNL_V11_CHECKPOINT.md) | thoughts of Misae; home and post at real risk; what the master and his son quarrel about | V11 closing session |
+| HNL-PH-019 | 2026-12-29 | V12 entered: no key, five state, seven knowledge, ten directed and eleven expression records, no qualification record, seven watch-list rows | V12 | [V12 checkpoint](checkpoints/HNL_V12_CHECKPOINT.md) | thoughts of Misae; home and post at real risk; a word of the superior on the lost project | V12 closing session |
 
 ## Volume blocks
 
@@ -275,3 +283,95 @@ One row for each direction of a recurring pair, with the prior edge in the first
 ### V11 qualification triggers
 
 The five records of V11 stand in the [table above](#qualification). The triggers of HNL-P0001, HNL-P0002, HNL-P0003, HNL-P0004, HNL-P0008 and HNL-P0012 are not met. Misae is heard for two panels and refuses nobody's word. Kawaguchi neither leaves nor meets Haruka. The light-haired woman of 99 says that she might bring her own lunch, which is a thought and not a decision (i0153 P5). HNL-P0007, HNL-P0009, HNL-P0010, HNL-P0011 and HNL-P0013 do not appear.
+
+## V12 records
+
+Witness for every bare locator: HNL-JP-V12-W01. Arguments are in the [V12 deep reading](readings/HNL_V12_DEEP_READING.md), dispositions in the [V12 checkpoint](checkpoints/HNL_V12_CHECKPOINT.md). The old men of ch. 100, the staff and guests of ch. 102, the wife and guests of the president in ch. 103, the students of ch. 105, the cook and the man in the car of ch. 106 and the other cheerleaders of ch. 107 stay local to their chapters. Those of whom more may be seen go to the [watch list](#watch-list).
+
+### V12 identity and forms of address
+
+No key is new: nobody met for the first time in V12 speaks in two of its chapters.
+
+| Key | Name and forms of address | First locator | Basis; confidence |
+|---|---|---|---|
+| HNL-P0001 | 野原くん ("Nohara") from the department head, センパイ ("Senpai") from Kawaguchi, おまえ ("you") from Miura, 野原さん ("Mr Nohara") from Tamachi and a student, 若僧 ("youngster") from an old man, ひろし選手 ("Player Hiroshi") in the cafe, あなた ("dear") from Misae | i0009 P1, i0008 P2, i0090 P6, i0036 P2, i0103 P7, i0012 P3, i0130 P1, i0070 P3 | Speech: HIGH |
+| HNL-P0005 | 部長 ("department head"), no name | i0008 P4 | Speech: HIGH |
+| HNL-P0004 | 川口 (Kawaguchi) with ruby かわぐち; calls himself 僕 ("I") | i0009 P6, i0123 P2, i0125 P2 | Speech with ruby: HIGH |
+| HNL-P0006 | 遥 (Haruka) with ruby はるか, from herself; 遥ちゃん from the cook | i0113 P7, i0121 P5 | Thought with ruby: HIGH |
+| HNL-P0002 | みさえ (Misae) from him | i0070 P2, i0139 P2 | Speech, heard and not drawn: HIGH |
+| HNL-P0003 | しんのすけ (Shinnosuke) from his father, しんちゃん from his mother | i0070 P5, i0139 P2 | Speech, heard and not drawn: HIGH |
+
+**Name evidence.** The kana reading is taken from the page alone. PROJECT_TRANSLITERATION has the meaning given in the V11 block; no official Latin form was looked up, and no reading is left unverified.
+
+| Key | Source name | Kana reading and locator | Latin form and basis |
+|---|---|---|---|
+| no key, 101 | 田町 | たまち: ruby, i0021 P3: verified | Tamachi: PROJECT_TRANSLITERATION |
+| no key, 101 | 脇水 | わきみず: ruby, i0023 P3: verified | Wakimizu: PROJECT_TRANSLITERATION |
+| no key, 103 | 白金 | しろがね: ruby, i0055 P2: verified | Shirogane: PROJECT_TRANSLITERATION |
+| no key, 103 | レン | printed in katakana, i0058 P2–P3: verified | Ren: PROJECT_TRANSLITERATION |
+| no key, 104, two robots | ユデオ, モリミ | printed in katakana, i0077 P1, i0079 P1–P2: verified | Yudeo, Morimi: PROJECT_TRANSLITERATION |
+| no key, 105 | 三浦 | みうら: ruby, i0090 P1: verified | Miura: PROJECT_TRANSLITERATION |
+| no key, 107 | 王園子 | おうえんこ: ruby, i0129 P2; えんこ for the given name, i0126 P2: verified. It sounds like 応援 ("cheering") with 子 and is probably a working name: INFERENCE MODERATE | Ō Enko: PROJECT_TRANSLITERATION |
+
+Women with a dark bob appear in five other places (i0053 P1, i0086 P2, i0103 P5, i0136 P1, and among the guests of 103). None shows a sign of knowing Hiroshi, and no identification with Haruka is made.
+
+### V12 state
+
+| Event | Subject | Horizon; event time | Proposition | Type; change cause | Trigger, stakes, constraints | Evidence and flags | Counterevidence or alternative | Claims; reading |
+|---|---|---|---|---|---|---|---|---|
+| HNL-E-0114 | HNL-P0001 | V12 ch. 100; one afternoon | Loses a project to another firm by a telephone call, says that he understands, and sings alone in the time that has fallen free | TEMPORARY; CONTEXT | the first of three meetings, cancelled just before it | speech and OBSERVATION HIGH (i0019 P3–P5, i0020 P1–P4) | that the song answers the loss is INFERENCE MODERATE; what he tells the office is not shown | HNL-K-0077, HNL-Q0015; [section 4](readings/HNL_V12_DEEP_READING.md#4-an-answer-about-work) |
+| HNL-E-0115 | HNL-P0001 | V12 ch. 105, 107 | Holds that work done with a whole heart lets one grow and be happy, with money for the family as the obvious ground; and says that he is never normally cheered on aloud | DISPOSITION, by his own account; REVEALED_NOT_NEW | a student's question; a cheer by name | speech HIGH (i0104 P1, i0136 P3) | said to students, before whom a firm's man could hardly say less; the two remarks are joined by the reader. In 78 the family came last and as the answer (V09 i0104 P4) | HNL-SP-0067, HNL-Q0004; [section 4](readings/HNL_V12_DEEP_READING.md#4-an-answer-about-work) |
+| HNL-E-0116 | HNL-P0006 | V12 ch. 106; twelfth meeting | Works at a motorway service area and has got used to it; passes from alarm to regret and back. Prior event HNL-E-0111 | TEMPORARY; CONTEXT | a man who grins at the shop, tests the size of a fish, comes back for sauce, and later looks into white cars | thought HIGH (i0113 P2–P7, i0116 P5, i0120 P3–P5, i0121 P4, i0122 P6) | the hope of 97, to be scouted, is not mentioned; a frightened stranger shares her alarm at the last scene, without her knowledge (i0122 P4) | HNL-C0022, HNL-C0023; [section 9](readings/HNL_V12_DEEP_READING.md#9-haruka) |
+| HNL-E-0117 | HNL-P0004 | V12 ch. 107; present, a habit | Goes regularly to a cafe where waitresses cheer, for his energy, has a favourite there and defends the place to his superior | PREFERENCE_OR_HABIT; REVEALED_NOT_NEW | an objection at the door | speech HIGH (i0125 P2, i0126 P5, i0132 P5) | the words are close to the shop's own (i0129 P4). In 90 he had paid for the kindness of a waitress in another way (V10 i0145 P3, i0153 P3) | HNL-D-0130, HNL-Q0016; [section 6](readings/HNL_V12_DEEP_READING.md#6-kawaguchi-and-hiroshi) |
+| HNL-E-0118 | HNL-P0001 | V12 ch. 108; one Sunday | Leaves home alone to think up a plan due the next day, enjoys sauna, meal, sleep, manga and golf, and has no plan in the evening | TEMPORARY; CONTEXT | a wish for this sauna, older than the plan; two clocks that startle him | thought, speech alone and caption HIGH (i0139 P3, i0142 P2–P5, i0153 P2–P7, i0154) | he means to plan each time and does not say that he puts it off; an idea may come unforced (i0147 P4) | HNL-C0017, HNL-SP-0041; [section 10](readings/HNL_V12_DEEP_READING.md#10-reasons-that-sound-like-work) |
+
+### V12 knowledge
+
+People without a key are entered where a belief about them, or a silence towards them, outlives the chapter.
+
+| Event | Subject | Proposition | State | How acquired | Time; reader horizon | Layer and confidence | Locators; claims |
+|---|---|---|---|---|---|---|---|
+| HNL-K-0077 | HNL-P0005 and HNL-P0004 | That a client has cancelled a project | UNKNOWN whether they learn it; no report is shown | a call to Hiroshi alone | ch. 100; the reader knows | OBSERVATION HIGH that nobody is told on the pages | i0019 P3–P5, i0020 P4; HNL-Q0015 |
+| HNL-K-0078 | HNL-P0005 | That three drunken strangers caused the noise and the light of the meeting | told of the first intrusion; whether the second was explained is not shown | Hiroshi's words, cut off by his fall | ch. 100; the reader knows | speech HIGH | i0012 P2, P7, i0013 P1–P6, i0014 P2; HNL-Q0009 |
+| HNL-K-0079 | 脇水 (Wakimizu), no key | That Hiroshi had believed him to be pleased with every proposal | not told; hears an apology for the advice | the apology at the counter | ch. 101; the reader knows | thought and speech HIGH | i0034 P5, i0035 P6–P7, i0036 P5; HNL-C0003 |
+| HNL-K-0080 | HNL-P0002 | That her hand-rolled sushi follows a president's party at noon | UNAWARE; she asks and is put off | her question and his half sentence | ch. 103; the reader knows | speech HIGH | i0070 P2–P4; HNL-C0005, HNL-Q0009 |
+| HNL-K-0081 | 三浦 (Miura), no key | That Hiroshi came to the university for its cafeteria | UNAWARE of it; SUSPECTS an interest in female students, which is denied | a pretext | ch. 105; the reader knows | speech HIGH | i0090 P3–P6, i0091 P2, i0092 P1; HNL-Q0009 |
+| HNL-K-0082 | HNL-P0006 | Who the man is and why he comes. Prior event HNL-K-0074 | BELIEVES in a pursuit; doubts it when he leaves; BELIEVES again | his gestures at table; his search in the car park | ch. 106; the reader knows every cause | thought HIGH | i0113 P4–P6, i0120 P5, i0121 P4, i0122 P6; HNL-C0022, HNL-C0023 |
+| HNL-K-0083 | HNL-P0004 | What turned Hiroshi round at the door of the cafe | not told; hears later that Hiroshi now understands him | a plain "No" to his question | ch. 107; the reader knows | thought and speech HIGH | i0127 P2–P4, i0137 P7; HNL-Q0009 |
+
+### V12 directed relationships
+
+One row for each direction of a recurring pair, with the prior edge in the first cell. The pairs of one chapter, Hiroshi with the chef, with the manager of the soba kiosk and with Miura, are argued in both directions in [section 7](readings/HNL_V12_DEEP_READING.md#7-the-chef-and-the-station-manager) and [section 8](readings/HNL_V12_DEEP_READING.md#8-asked-for-the-reason) and have no row, since none of the three has a key. Himawari is heard once (i0070 P5).
+
+| Event | From → to | Horizon; setting | Expressed position and shown conduct | Recipient response | Inferred state; confidence | Asymmetry | Counterevidence or alternative | Locators; claims |
+|---|---|---|---|---|---|---|---|---|
+| HNL-D-0129; prior HNL-D-0112 | HNL-P0001 → HNL-P0004 | ch. 100, 107; WORK, MEAL | Answers his suspicion of alcohol with a shout; objects to his cafe, goes in for a reason that he hides, weeps beside him, tells him why and that he now understands him | a prompt; an open mouth, then a further offer | trust in a junior's company, with one motive kept back; HIGH | seniority | in 32 he had thanked him more fully (V04 i0077 P5) | i0009 P5–P6, i0125 P1, i0127 P2–P4, i0136 P3–P4, i0137 P7; HNL-C0003, HNL-C0004 |
+| HNL-D-0130; prior HNL-D-0113 | HNL-P0004 → HNL-P0001 | ch. 100, 107; WORK, MEAL | Was worried by his absence; suspects alcohol; asks him to a place that he likes and says little about it beforehand; calls his view a prejudice; wins the wager and lets him pay | goes along; pays | wish to share, with open contradiction and a sense of his own advantage; HIGH for the words, MODERATE for the advantage | junior | he might have lost the wager; a plan is not proved | i0008 P3, i0009 P5, i0123 P2–P3, i0125 P2, i0135 P5–P8, i0138 P4; HNL-Q0016 |
+| HNL-D-0131; prior HNL-D-0114 | HNL-P0001 → HNL-P0002 | ch. 103, 106, 108; DOMESTIC | Asks for a dish without giving the reason, apologises for the trouble, thinks her table the best; buys bread for home; spends a Sunday alone | complaint, then a call to table | attachment that stays in thought; HIGH | she cooks | that the bread is for her is said of the family and not of her (i0110 P1) | i0070 P2–P4, i0110 P1, i0122 P2, i0139 P2–P3; HNL-C0005 |
+| HNL-D-0132; prior HNL-D-0115 | HNL-P0002 → HNL-P0001 | ch. 103, 108; DOMESTIC | Makes the dish on demand and says what trouble it was; asks why and does not insist; sees him off without a question | an apology without a reason | readiness with an open complaint; HIGH for the words | she does the work of the evening | on the Sunday she may know of the plan; it is not shown | i0070 P2–P3, i0139 P2; HNL-C0005 |
+| HNL-D-0133; prior HNL-D-0116 | HNL-P0001 → HNL-P0006 | ch. 106; MEAL, guest and server | Orders with a plain face, takes his bowl from her, shows no sign that he knows her | correct service | no interest in her person; HIGH | she knows him, he does not know her | what he does before her eyes looks strange without her as well (i0122 P4) | i0114–i0115, i0120 P5, i0121 P3; HNL-Q0016 |
+| HNL-D-0134; prior HNL-D-0117 | HNL-P0006 → HNL-P0001 | ch. 106; MEAL, server and guest | Reads five of his acts as meant for her, serves him properly all the same, is sorry to have thought him odd, and takes it back | none; he notices nothing | dread, with fairness while he eats; HIGH | as above | she corrects herself twice by watching (i0120 P5, i0121 P4) | i0113 P4–P7, i0116 P5, i0117 P2, i0120 P3–P5, i0121 P4, i0122 P6; HNL-C0022, HNL-C0023 |
+| HNL-D-0135; prior HNL-D-0122 | HNL-P0001 → HNL-P0005 | ch. 100; WORK | Defends himself before a charge is made, gives a true account at once, apologises when it is cut off | a joke, leave, a suspicion, a rebuke, then instructions | anxious correctness; HIGH | superior | the documents are ready and the meeting ends in order (i0014 P2) | i0008 P5, i0012 P2, i0013 P1–P6, i0014 P2; HNL-Q0009 |
+| HNL-D-0136; prior HNL-D-0123 | HNL-P0005 → HNL-P0001 | ch. 100; WORK | Allows any place where work is properly done, jokes about singing, asks whether he is fooling around, then gives him his task | defence, apology | a condition rather than distrust; MODERATE | superior | his doubts have a cause on the screen | i0009 P1–P3, i0012 P1, P7, i0013 P6, i0014 P2; HNL-Q0004 |
+| HNL-D-0137; prior HNL-D-0126 | HNL-P0001 → HNL-P0003 | ch. 103; DOMESTIC, and as a story to a child | Shows the boy's dance to a president's son as a game, is ashamed of it before the parents, tells his son in the evening to eat cucumber as well | a playful assent | easy authority; shame that concerns the hosts and not the boy; MODERATE | father | he lets the boy sleep on the Sunday without a word (i0139 P2) | i0068–i0069, i0070 P5; none |
+| HNL-D-0138; prior HNL-D-0111 | HNL-P0003 → HNL-P0001 | ch. 103; DOMESTIC | Answers the order with a pun | none shown | good humour; HIGH for the tone, no more | child | whether he obeys is not shown | i0070 P5; none |
+
+### V12 ordinary and expression samples
+
+| Sample | Subject | Audience | Horizon; situation | Layer; attribution | Japanese form and gloss | Register or pragmatic feature | Baseline or exception | Locators; claims |
+|---|---|---|---|---|---|---|---|---|
+| HNL-X-0113 | HNL-P0001 | a client | ch. 100; WORK | speech by telephone; HIGH | 「わかりました」 ("I understand") | the same words with which he had accepted his task from his superior (i0014 P2) | his answer to a loss is no longer than to an order | i0019 P4; HNL-E-0114 |
+| HNL-X-0114 | HNL-P0005 | Hiroshi | ch. 100; WORK | speech; HIGH | 「ちゃんと仕事しているのなら場所はどこでも構わんよ」 ("as long as you are working properly, I don't mind where you are") | leave with a condition; んよ of an older superior | the drunken man uses ちゃんと ("properly") of singing (i0011 P3) | i0009 P3; HNL-D-0136 |
+| HNL-X-0115 | 脇水 (Wakimizu), no key | Hiroshi | ch. 101; WORK | speech; HIGH | 「ただ度を超すとねぇ…」 ("only, when they go beyond measure, well…") | a reproach left unfinished after thanks for his opinions | before the first meal he had called severe opinions most welcome (i0025 P3) | i0036 P5; HNL-SP-0066 |
+| HNL-X-0116 | HNL-P0002 | Hiroshi | ch. 103; DOMESTIC | speech; HIGH | 「大変だったのよ〜」 ("It was a lot of trouble") | のよ sets the fact before him; the drawn end softens it | she does not repeat her question | i0070 P2; HNL-D-0132 |
+| HNL-X-0117 | HNL-P0001 | the manager of the robot soba | ch. 104; MEAL | speech; HIGH | 「店長 お一人で大変ですね〜〜」 ("Manager, it must be hard, all by yourself") | sympathy with お一人 ("by yourself", honorific) | he waits until the man has a hand free | i0088 P1; HNL-Q0009 |
+| HNL-X-0118 | HNL-P0001 | Miura | ch. 105; WORK | speech; HIGH | 「後学のためってやつだ」 ("it's what they call for future learning") | a set phrase held at a distance by ってやつ ("what they call") | the stammer before it is the one with which he met Misae in 80 (V09 i0138 P6) | i0090 P4; HNL-K-0081 |
+| HNL-X-0119 | HNL-P0001 | a student | ch. 105; WORK | speech; HIGH | 「一生懸命なんでも仕事をやってみると自分が成長できて幸せを感じられるんだ」 ("when you put your whole heart into any work at all, you can grow yourself and feel happiness") | explaining んだ, plain form to a younger man; heavy, formal type | at the session of the morning he had only sat (i0091 P1) | i0104 P1; HNL-SP-0067 |
+| HNL-X-0120 | HNL-P0006 | self | ch. 106; WORK | thought; HIGH | 「変な人扱いして悪かったかも」 ("Maybe it was wrong of me to treat him as a weirdo") | かも ("maybe") hedges the regret | in 97 she had ended with a cry that she did not know (V11 i0122 P5) | i0121 P4; HNL-K-0082 |
+| HNL-X-0121 | HNL-P0004 | Hiroshi | ch. 107; MEAL | speech; HIGH | 「それは偏見ってもんですセンパイ」 ("That's what you call prejudice, Senpai") | a flat contradiction with the title of respect | a personal ground follows at once (P2–P3) | i0125 P2; HNL-D-0130 |
+| HNL-X-0122 | HNL-P0001 | Kawaguchi | ch. 107; MEAL | speech; HIGH | 「川口 おまえの言ってた「元気をもらう」って意味がわかったよ」 ("Kawaguchi, now I understand what you meant by 'getting energy'") | quotes the junior's word back to him | the judgement at the door is not mentioned | i0137 P7; HNL-D-0129 |
+| HNL-X-0123 | HNL-P0001 | self | ch. 108; OTHER | speech alone or thought; HIGH | 「オレの仕事はまったく整ってないぜ」 ("my work is not in order at all") | the sauna word for well-being, written in its ordinary form for work | in the bath he had let the matter rest (i0147 P4) | i0154 P1; HNL-E-0118 |
+
+### V12 qualification triggers
+
+No named trigger is met, and no record is appended. Hiroshi loses a project and neither his post nor his home is at risk; nobody shown at work hears of it. Misae is heard in two chapters; he gives her no word about himself that she could take or refuse. Shinnosuke answers with one pun, and Himawari is heard once. Kawaguchi neither leaves nor meets Haruka. The department head appears on a screen, without a decision about Hiroshi. Haruka speaks no word to Hiroshi beyond her service and learns nothing about him. The light-haired woman, the master of the Okinawan shop, his son and Sayaka do not appear, nor do HNL-P0007, HNL-P0009, HNL-P0010, HNL-P0011 and HNL-P0013.

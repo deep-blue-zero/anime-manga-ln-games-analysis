@@ -23,7 +23,7 @@ Rows for V01 to V05 and for V06 to V10 are in [the first ledger](HNL_CLAIM_REVIS
 | Claims | 25, five of them tested in every volume |
 | Questions | 18, three open and three parked |
 | Forecasts | 43, closed; none is written in the sequential reading |
-| Volumes entered | 1 of 5 |
+| Volumes entered | 2 of 5 |
 | Intertext claims accepted | 0 |
 | Parent-work, adaptation or outside restaurant claims | OUT_OF_SCOPE |
 
@@ -153,6 +153,7 @@ Append material changes with the accepted volume, never automatic confirmations.
 |---|---|---|---|
 | HNL-CH-018 | 2026-12-29 | Opened at the semantic checkpoint after V10 | Schemas and state in force entered from the checkpoint; no record of V11 |
 | HNL-CH-019 | 2026-12-29 | V11 reconciliation | Test rows for HNL-C0003, HNL-C0004, HNL-C0015 and HNL-C0017; HNL-R0073 to HNL-R0076; HNL-Q0009, HNL-Q0015 and HNL-Q0016 gain; no new claim. Tested by the closure review, which took 95 out of the occasions of HNL-R0075 (`V11/C-62`) |
+| HNL-CH-020 | 2026-12-29 | V12 reconciliation | Test rows for HNL-C0003, HNL-C0004, HNL-C0005 and HNL-C0017; HNL-R0077 to HNL-R0080; HNL-Q0009, HNL-Q0015 and HNL-Q0016 gain; HNL-C0017 receives a limit; no new claim. Tested by the closure review, which corrected the list of admissions in HNL-R0077 and the page description in the test row of HNL-C0017, and added a second line on HNL-Q0013 (`V12/C-72`, `V12/C-73`, `V12/C-82`) |
 
 ## Volume blocks
 
@@ -200,3 +201,47 @@ Status and confidence of all claims are unchanged. The falsifiers stand as print
 | HNL-Q0009, whether he says that a kindness or a mistake concerns somebody present, and what that person makes of it | Mistake: 92, unknown to the two; 93, spoken to the master and corrected by him, without a word from Hiroshi that he was wrong (i0052 P6–P7). Kindness: 94, understood by the announcer, who bows (i0069 P1–P2); 96, for which he is thanked and which he disclaims (i0103 P4–i0104 P1); 98, thanks for a photograph (i0136 P2); 99, a treat called out as an order, without its reason (i0154 P6) | OPEN. Gains. Where he helps strangers they thank him. Where he was wrong about somebody he does not say so |
 | HNL-Q0015, promises and unfinished matters | The soba is missed again (i0045 P2, i0054 P4). New: the false story of 92, the second quarrel of the shop, the document of 95, the two fathers in his house, the spoon, the end of the packed lunches | OPEN. Gains; no older matter is settled |
 | HNL-Q0016, what has changed on each side | 93: both refer to earlier visits; the master now confides in him, the shop has got a new look, new prices and the word DINING on its board, and has given them up a month later, and Hiroshi has changed least (i0039 P2–P3, i0042 P4–P6, i0051 P1–P2). 97: Haruka remembers, and he does not. 99 presupposes the convenience store of 92 (i0146 P1) | OPEN. Gains. Against it: Kawaguchi, in three chapters, never refers to 84 or 90, and in 99 not to the story of 92 |
+
+## V12 records
+
+Witness for bare locators in this section: HNL-JP-V12-W01. Locators of other volumes are written out. Dispositions are in the [V12 checkpoint](checkpoints/HNL_V12_CHECKPOINT.md), arguments in the [V12 deep reading](readings/HNL_V12_DEEP_READING.md). V12 enters no new claim.
+
+### V12 tests
+
+| Claim | For, in V12 | Best counterexample in V12 | Decision |
+|---|---|---|---|
+| HNL-C0003 | 101, firm: he sees himself making the chef happy (i0034 P5), goes on (i0035), learns that he is barred (i0036 P4) and apologises for what he did, not for what he had thought of the man (P5) | 107: 「川口 おまえの言ってた「元気をもらう」って意味がわかったよ」 ("Kawaguchi, now I understand what you meant by 'getting energy'", i0137 P7). He had misjudged a shop and not a person, and the judgement itself he reverses only in thought (i0138 P1) | REVISE, count and one phrase (HNL-R0077). Falsifier not met. Not counted: 103, where his belief that nobody can roll sushi is never corrected (i0061 P6, i0063 P1), and Haruka's error in 106, which is hers |
+| HNL-C0004 | 107, less clearly: 「サラリーマンが昼メシを食うのに適切な場所とは思えないな」 ("I can't see this as a suitable place for a salaried worker to eat lunch", i0125 P1), unasked, to Kawaguchi; a judgement on one shop by a general standard | 105: two general sentences to students whom he does not know (i0103 P4, i0104 P1). Both answer questions | REVISE, totals and one verb (HNL-R0078). Falsifier not met. Looked at: the order to eat cucumber as well (i0070 P5), which concerns one meal |
+| HNL-C0005 | 103: he asks for the dish of the noon, and when she wants to know why, he says 「すまんなみさえちょっとな」 ("Sorry, Misae. It's just... you know", i0070 P2) | 105 and 107, outside the marriage: a colleague is put off in the same way (i0090 P3–P4), and Kawaguchi, who asks, is told exactly why he weeps (i0136 P2–P3). Evasion does not belong to the marriage alone | REVISE, one chapter added to both halves (HNL-R0079). In 108 she asks nothing (i0139 P2) |
+| HNL-C0017 | 108, in part: startled by the hour he stops reading at once and leaves (i0153 P7, i0154 P1) | 108: after waking he takes up manga, which might give him a hint (i0153 P4–P5); in the evening he names the plan and goes to a golf range, where he forgets it (i0154 P1–P4) | REVISE by a limit (HNL-R0080). The best counterexample so far. Falsifier not met: the meal is over, and he does not mean to put the plan off |
+
+HNL-C0015 has no firm case, in the second volume of the five. The menu of 101, the president's party, the melon bread of 106 and the treat of 107, which is a lost wager, were looked at; in none does a printed line give the food an effect on somebody that he keeps from that person. An old man in 100 does the opposite and names his present and its purpose (i0012 P4).
+
+Case row for HNL-C0003, in continuation of the [table above](#cases):
+
+| Chapter | What he believed | How he learns | What he says or does then |
+|---|---|---|---|
+| 101 | the chef is pleased with every proposal | Tamachi tells him that the chef has barred him (i0036 P3–P4) | 「本当に申し訳ありませんでした!!」 ("I am truly sorry!!", P5), for the advice; nothing about his belief |
+
+Of the claims closed to routine testing none is reopened. For HNL-C0001 one sentence is noted: he states a habit, tempura before soba, and sets it aside in order to compare the soba (i0083 P2), beside the manner that he announced in 91 (V11 i0016 P1). Neither shows a rule deciding a choice.
+
+### V12 revisions
+
+| Revision | Claim | Date | Predecessor | Old formulation | Transition | New formulation | Horizon | Reason | Affected | Live alternative |
+|---|---|---|---|---|---|---|---|---|---|---|
+| HNL-R0077 | HNL-C0003, with HNL-C0018 | 2026-12-29 | HNL-R0073 | fourteen chapters; "He does admit a fixed idea about food (32), that he had not read a paper to the end (41) and that he had failed to notice something that does the other person credit (61)" | REVISE; one chapter added; apologies for his own conduct named beside the admissions | Through V12 this happens with somebody whom he could tell in fifteen chapters (21, 28, 35, 36, 61, 65, 68, 74, 75, 82, 84, 86, 89, 93, 101; less clearly 31, 73, 79, 83 and 92), and he says so in none. He does admit a fixed idea about food (32), that he had not read a paper to the end (41) and that he had failed to notice something that does the other person credit (61), and he apologises for faults in his own conduct, as in 80, 85, 101 and 103. The first sentence stands | V01 to V12 | `V12/C-03`, `V12/C-46`, `V12/C-47`: an apology for an act is not an admission of a belief; 107 joins V07 i0111 P7 as counterevidence. `V12/C-72`: apologies for his own conduct are older than V12 (V09 i0138 P5, V10 i0069 P4) | HNL-K-0079, HNL-K-0083 | Politeness, and a comic page that ends on the shock |
+| HNL-R0078 | HNL-C0004 | 2026-12-29 | HNL-R0074 | twelve of nineteen chapters with a junior, eleven of them with Kawaguchi; about eighteen with somebody else; "To staff, strangers and his family he states none" | REVISE; totals, and "states" becomes "volunteers" | Of his own accord Hiroshi voices a general norm mostly to juniors at work: in thirteen of the twenty chapters with a junior in extended company (7, 20, 32, 33, 36, 37, 41, 45, 58, 72, 84, 95; less clearly 107; not in 13, 21, 47, 69, 76, 78 and 90). In twelve of the thirteen the junior is Kawaguchi. In about twenty chapters, 101 and 105 among them, he spends a meal or a longer talk with somebody else, and he volunteers a norm in one of them, 85. Dared or asked, he states one in 69 and 105 and, less clearly, in 68 and 78. To staff, strangers and his family he volunteers none | V01 to V12 | `V12/C-58`: the students are strangers, and he states two norms to them when they ask | HNL-SP-0067, HNL-D-0129 | Ordinary manners between ranks; before the students, the part of a firm's representative |
+| HNL-R0079 | HNL-C0005 | 2026-12-29 | wording in force [above](#claims-tested-in-every-volume) | "what a lunch has woken in him, but not what woke it (6, 18, 45)"; "he stammers in 3 and 80, evades in 18" | REVISE; one chapter added to both sentences | The marriage shows attachment on both sides. Hiroshi lets Misae share what a lunch has woken in him, but not what woke it (6, 18, 45, 103). When she asks what he is doing or what is the matter with him, he is not shown telling her the true reason: he stammers in 3 and 80, evades in 18 and 103, is not shown answering in 40, uses a word that she cannot follow in 29 and tells an untruth in 66 | V01 to V12 | `V12/C-14`; the wish for the dish is the lunch come home, and her question asks for its reason | HNL-K-0080, HNL-D-0131 | Consideration, since the truth would set her table beside a president's; a habit that he has with colleagues as well |
+| HNL-R0080 | HNL-C0017 | 2026-12-29 | HNL-R0076 | "When something recalls to Hiroshi a person or a duty that has slipped his mind over a lunch or an outing, he turns to it at once and does not first draw out his pleasure" | REVISE; a limit added | When something recalls to Hiroshi a person, or a duty that a single act can settle, that has slipped his mind over a lunch or an outing, he turns to it at once and does not first draw out his pleasure (4, 26, 41, 64, 80, 82 and 97; in 19 after emptying his bowl at full speed; 40 ends before any answer is shown). A task that asks for thought he takes up in word and loses again in the next pastime (108). That he forgets, or that he keeps such things in mind, is no rule: both occur | V01 to V12 | `V12/C-07`, `V12/C-55`: 108 is the first chapter in which the duty cannot be done by one act, and he turns to another pleasure in its name, twice | HNL-E-0118, HNL-M-0108 | He believes that ideas come unforced (i0147 P4), so that manga and golf are honest attempts |
+
+Status and confidence of the four claims are unchanged. The falsifiers of HNL-C0003 and HNL-C0005 stand as printed, as does that of HNL-C0004, whose last clause already asked for a norm that is volunteered. That of HNL-C0017 applies to the matters named in the new wording.
+
+### V12 questions
+
+| Question | What V12 adds | Disposition |
+|---|---|---|
+| HNL-Q0009, whether he says that a kindness or a mistake concerns somebody present, and what that person makes of it | Mistake: 101, an apology for the advice, accepted with reserve (i0036 P5); 103, a fault named at once before the hosts, whose answer is not shown (i0069 P6); 106, a stranger startled without an apology (i0122 P4). Kindness: 104, sympathy spoken to the manager, who answers with the whole story (i0088 P1–P4). Motives kept back: 103 (i0070 P2), 105 (i0090 P4), 107 (i0127 P2–P4). The song of 100 is praised by men whom he does not hear (i0020 P3) | OPEN. Gains. Where he has done something wrong and it is put to him he says so aloud; what he had thought, or what moved him, he keeps back more often |
+| HNL-Q0015, promises and unfinished matters | 104: he keeps the resolve to come again (i0086 P5, i0087 P2). New: the lost project of 100, the ban of 101, the president's opinion, the second bowl of 104, the pass and the ordering mistake of 105, the twelve thousand yen, the plan of 108 | OPEN. Gains. Of the older matters none is settled, among them the two fathers of 96 and the packed lunches of 99 |
+| HNL-Q0016, what has changed on each side | 101 presupposes 65, by a printed note (i0033 P1). 104: the manager remembers a guest of the trial days (i0088 P2). 106: Haruka speaks of a man who "always" turns up (i0113 P4), and he knows nothing | OPEN. Gains. Against it: Kawaguchi refers to no earlier lunch in 100 or 107, although the latter resembles 90 |
+
+HNL-Q0013, whether his standards are framed by gender, stays parked and receives two lines. In 104 Hiroshi himself thinks that ribbon and voice make the robot look like a girl (i0079 P3), a remark on appearance and no standard. In 100 an old man says of the song through the wall 「男だね〜」 ("What a man!", i0020 P3). The standard there is the listener's and not Hiroshi's.
