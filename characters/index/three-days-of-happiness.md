@@ -24,10 +24,18 @@ Reviewed analysis subjects in the `three-days-of-happiness` namespace of the [Ch
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `chapter-character-sections`: LIGHT_NOVEL CHAPTER: Character sections of the accepted readings for chapters 1, 3, 7, 9, 10 of TDH-JP-01. Chapters not listed are not claimed by this entry.; continuity `three-days-of-happiness-original-novel`
   - `monograph-scope`: LIGHT_NOVEL CHAPTER: Bounded to her depicted existence in TDH-JP-01 chapters 1–15: the childhood chapter at ten, traces and testimony in chapters 3–9, the festival-night encounter and dinner (Ch09 P0136–Ch10 P0154) and her letter at twenty (Ch10 P0190–P0200). Her life between ten and twenty and her fate are not narrated. No other edition, translation or adaptation is claimed.; continuity `three-days-of-happiness-original-novel`
+  - `synthesis-scope`: LIGHT_NOVEL CHAPTER: Whole-novel synthesis over native chapters 1–15 of TDH-JP-01, confined to this subject's cited sections. No other edition, translation or adaptation is claimed.; continuity `three-days-of-happiness-original-novel`
 - Reviewed current evidence:
   - [`novel-monograph` — Himeno novel monograph: bounded person-level portrait across U01–U15](../../series/three-days-of-happiness/studies/TDH_HIMENO_NOVEL_MONOGRAPH.md)
-  - [`synthesis-section-8` — Himeno: the frames she supplies, the retracted promise, both letters, the prophecy and her unnarrated fate](../../series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md#8-himeno-the-promise-the-letters-and-the-prophecy)
+  - [`novel-synthesis` — Integrated novel synthesis, section 8: Himeno](../../series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md#8-himeno-the-promise-the-letters-and-the-prophecy)
+  - [`synthesis-register` — Integrated novel synthesis, section 10.3: register and address](../../series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md#103-register-and-address)
+  - [`u01-reading` — U01 accepted deep reading, section 7: Himeno](../../series/three-days-of-happiness/readings/TDH_U01_DEEP_READING.md#7-characters)
+  - [`u03-reading` — U03 accepted deep reading, section 7: Himeno](../../series/three-days-of-happiness/readings/TDH_U03_DEEP_READING.md#7-characters)
+  - [`u07-reading` — U07 accepted deep reading, section 7: Himeno](../../series/three-days-of-happiness/readings/TDH_U07_DEEP_READING.md#7-characters)
+  - [`u09-reading` — U09 accepted deep reading, section 7: Himeno](../../series/three-days-of-happiness/readings/TDH_U09_DEEP_READING.md#7-characters)
+  - [`u10-reading` — U10 accepted deep reading, section 7: Himeno](../../series/three-days-of-happiness/readings/TDH_U10_DEEP_READING.md#7-characters)
 
 <a id="kusunoki"></a>
 
@@ -47,13 +55,29 @@ Reviewed analysis subjects in the `three-days-of-happiness` namespace of the [Ch
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `chapter-character-sections`: LIGHT_NOVEL CHAPTER: Character sections of the accepted readings for chapters 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 of TDH-JP-01. Chapters not listed are not claimed by this entry.; continuity `three-days-of-happiness-original-novel`
+  - `synthesis-scope`: LIGHT_NOVEL CHAPTER: Whole-novel synthesis over native chapters 1–15 of TDH-JP-01, confined to this subject's cited sections. No other edition, translation or adaptation is claimed.; continuity `three-days-of-happiness-original-novel`
   - `u01-u02`: LIGHT_NOVEL CHAPTER: Distributed analysis in the accepted readings of U01 (front matter and chapter 1) and U02 (chapter 2) of the single Japanese witness TDH-JP-01, run TDH-RUN-20261116-U01-U15. Each reading keeps its own knowledge boundary. This entry claims no U03–U15 coverage; the monograph entry covers the whole novel. No other edition, translation or adaptation is claimed.; continuity `three-days-of-happiness-original-novel`
   - `u01-u15-monograph`: LIGHT_NOVEL CHAPTER: Native chapters 1–15 of the single Japanese witness TDH-JP-01 (front matter and chapters; end paratext excluded), through the ending of chapter 15, which narrates the first morning, reunion and present happiness and projects the remaining days without narrating the deaths. No other edition, translation or adaptation is claimed.; continuity `three-days-of-happiness-original-novel`
 - Reviewed current evidence:
   - [`novel-monograph` — Kusunoki novel monograph: self-contained person-level portrait across U01–U15](../../series/three-days-of-happiness/studies/TDH_KUSUNOKI_NOVEL_MONOGRAPH.md)
-  - [`synthesis-section-6` — Kusunoki: entering disposition, staged development, attested changes and their limits, and ordinary life](../../series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md#6-kusunoki-development-and-its-limits)
+  - [`novel-synthesis` — Integrated novel synthesis, section 6: Kusunoki](../../series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md#6-kusunoki-development-and-its-limits)
+  - [`synthesis-register` — Integrated novel synthesis, section 10.3: register and address](../../series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md#103-register-and-address)
   - [`u01-reading` — U01 accepted multi-agent deep reading: the unnamed narrator as a boy and at about twenty](../../series/three-days-of-happiness/readings/TDH_U01_DEEP_READING.md#7-characters)
   - [`u02-reading` — U02 accepted multi-agent deep reading: Kusunoki at twenty and the lifespan sale](../../series/three-days-of-happiness/readings/TDH_U02_DEEP_READING.md#7-characters)
+  - [`u03-reading` — U03 accepted deep reading, section 7: Kusunoki](../../series/three-days-of-happiness/readings/TDH_U03_DEEP_READING.md#7-characters)
+  - [`u04-reading` — U04 accepted deep reading, section 7: Kusunoki](../../series/three-days-of-happiness/readings/TDH_U04_DEEP_READING.md#7-characters)
+  - [`u05-reading` — U05 accepted deep reading, section 7: Kusunoki](../../series/three-days-of-happiness/readings/TDH_U05_DEEP_READING.md#7-characters)
+  - [`u06-reading` — U06 accepted deep reading, section 7: Kusunoki](../../series/three-days-of-happiness/readings/TDH_U06_DEEP_READING.md#7-characters)
+  - [`u07-reading` — U07 accepted deep reading, section 7: Kusunoki](../../series/three-days-of-happiness/readings/TDH_U07_DEEP_READING.md#7-characters)
+  - [`u08-reading` — U08 accepted deep reading, section 7: Kusunoki](../../series/three-days-of-happiness/readings/TDH_U08_DEEP_READING.md#7-characters)
+  - [`u09-reading` — U09 accepted deep reading, section 7: Kusunoki](../../series/three-days-of-happiness/readings/TDH_U09_DEEP_READING.md#7-characters)
+  - [`u10-reading` — U10 accepted deep reading, section 7: Kusunoki](../../series/three-days-of-happiness/readings/TDH_U10_DEEP_READING.md#7-characters)
+  - [`u11-reading` — U11 accepted deep reading, section 7: Kusunoki](../../series/three-days-of-happiness/readings/TDH_U11_DEEP_READING.md#7-characters)
+  - [`u12-reading` — U12 accepted deep reading, section 7: Kusunoki](../../series/three-days-of-happiness/readings/TDH_U12_DEEP_READING.md#7-characters)
+  - [`u13-reading` — U13 accepted deep reading, section 7: Kusunoki](../../series/three-days-of-happiness/readings/TDH_U13_DEEP_READING.md#7-characters)
+  - [`u14-reading` — U14 accepted deep reading, section 7: Kusunoki](../../series/three-days-of-happiness/readings/TDH_U14_DEEP_READING.md#7-characters)
+  - [`u15-reading` — U15 accepted deep reading, section 7: Kusunoki](../../series/three-days-of-happiness/readings/TDH_U15_DEEP_READING.md#7-characters)
 
 <a id="miyagi"></a>
 
@@ -73,10 +97,27 @@ Reviewed analysis subjects in the `three-days-of-happiness` namespace of the [Ch
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `chapter-character-sections`: LIGHT_NOVEL CHAPTER: Character sections of the accepted readings for chapters 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 of TDH-JP-01. Chapters not listed are not claimed by this entry.; continuity `three-days-of-happiness-original-novel`
   - `monograph-scope`: LIGHT_NOVEL CHAPTER: Native chapters 2–15 of TDH-JP-01 (she does not appear in chapter 1; end paratext excluded): the unnamed shop clerk of chapter 2, the watcher of chapters 3–14 and her return in chapter 15, whose remaining days are projected, not narrated. No other edition, translation or adaptation is claimed.; continuity `three-days-of-happiness-original-novel`
+  - `synthesis-scope`: LIGHT_NOVEL CHAPTER: Whole-novel synthesis over native chapters 1–15 of TDH-JP-01, confined to this subject's cited sections. No other edition, translation or adaptation is claimed.; continuity `three-days-of-happiness-original-novel`
 - Reviewed current evidence:
   - [`novel-monograph` — Miyagi novel monograph: self-contained person-level portrait across U02–U15](../../series/three-days-of-happiness/studies/TDH_MIYAGI_NOVEL_MONOGRAPH.md)
-  - [`synthesis-section-7` — Miyagi: status of her testimony and lies, shown conduct, verdicts and their reversal, stated horizon and directional relationships](../../series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md#7-miyagi-a-figure-known-through-testimony-and-lies)
+  - [`novel-synthesis` — Integrated novel synthesis, section 7: Miyagi](../../series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md#7-miyagi-a-figure-known-through-testimony-and-lies)
+  - [`synthesis-register` — Integrated novel synthesis, section 10.3: register and address](../../series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md#103-register-and-address)
+  - [`u02-reading` — U02 accepted deep reading, section 7: Miyagi](../../series/three-days-of-happiness/readings/TDH_U02_DEEP_READING.md#7-characters)
+  - [`u03-reading` — U03 accepted deep reading, section 7: Miyagi](../../series/three-days-of-happiness/readings/TDH_U03_DEEP_READING.md#7-characters)
+  - [`u04-reading` — U04 accepted deep reading, section 7: Miyagi](../../series/three-days-of-happiness/readings/TDH_U04_DEEP_READING.md#7-characters)
+  - [`u05-reading` — U05 accepted deep reading, section 7: Miyagi](../../series/three-days-of-happiness/readings/TDH_U05_DEEP_READING.md#7-characters)
+  - [`u06-reading` — U06 accepted deep reading, section 7: Miyagi](../../series/three-days-of-happiness/readings/TDH_U06_DEEP_READING.md#7-characters)
+  - [`u07-reading` — U07 accepted deep reading, section 7: Miyagi](../../series/three-days-of-happiness/readings/TDH_U07_DEEP_READING.md#7-characters)
+  - [`u08-reading` — U08 accepted deep reading, section 7: Miyagi](../../series/three-days-of-happiness/readings/TDH_U08_DEEP_READING.md#7-characters)
+  - [`u09-reading` — U09 accepted deep reading, section 7: Miyagi](../../series/three-days-of-happiness/readings/TDH_U09_DEEP_READING.md#7-characters)
+  - [`u10-reading` — U10 accepted deep reading, section 7: Miyagi](../../series/three-days-of-happiness/readings/TDH_U10_DEEP_READING.md#7-characters)
+  - [`u11-reading` — U11 accepted deep reading, section 7: Miyagi](../../series/three-days-of-happiness/readings/TDH_U11_DEEP_READING.md#7-characters)
+  - [`u12-reading` — U12 accepted deep reading, section 7: Miyagi](../../series/three-days-of-happiness/readings/TDH_U12_DEEP_READING.md#7-characters)
+  - [`u13-reading` — U13 accepted deep reading, section 7: Miyagi](../../series/three-days-of-happiness/readings/TDH_U13_DEEP_READING.md#7-characters)
+  - [`u14-reading` — U14 accepted deep reading, section 7: Miyagi](../../series/three-days-of-happiness/readings/TDH_U14_DEEP_READING.md#7-characters)
+  - [`u15-reading` — U15 accepted deep reading, section 7: Miyagi](../../series/three-days-of-happiness/readings/TDH_U15_DEEP_READING.md#7-characters)
 
 <a id="shinbashi"></a>
 
