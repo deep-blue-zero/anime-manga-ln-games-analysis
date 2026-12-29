@@ -14,7 +14,7 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
 
 #### Assessment `three-days-of-happiness-himeno-original-novel-monograph-20261119-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `three-days-of-happiness:himeno`
 - Scope: continuity `three-days-of-happiness-original-novel`
 - Source boundary: Only three-days-of-happiness:himeno@original-novel\#novel-monograph \(the canonical v1.0 Himeno novel monograph, qualified COMPLETE\_AT\_BOUNDARY \(bounded\), accepted with corrections and passed on receiving review against the Japanese EPUB\) at basis\_commit, read in full as reviewed repository analysis of the single Japanese witness TDH-JP-01, native chapters 1-15, end paratext excluded. Himeno speaks in person only in Ch01, Ch09 P0147 and Ch10; the rest is traces, Kusunoki's constructions and Miyagi's testimony, which the monograph separates from her own words and which this assessment does not treat as evidence of her. The readings, the longitudinal notebook, the novel synthesis, the completion audit, the release-decision record and the other monographs are not cited, and nothing is borrowed from them. The audit's readiness table, its RETROSPECTIVE\_CONSISTENCY\_TEST caution and the project's statement that no reconstruction operation is authorized were read as method inputs, not conclusions. No translation, adaptation or other edition is assessed, and the evaluator inspected no primary source.
@@ -22,7 +22,7 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
 - Basis commit: `92f1c00e429f2da8672403dd3afd8187d375381a`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `e024ab13dd598a2a9b5c83e42d7ac92623acf29ef98911575f1c6061d5c07108`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Overall tier: historical `D` — substantial distributed evidence without a strong operational model
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
   - `DIALOGUE` condition: Illustrative textual Japanese only, never quotation, and only toward Kusunoki in a situation closely resembling one shown: V10 private talk \(plain declaratives, soft endings, 私 and 私たち, no names or second-person pronouns\) or V20 sociable talk at the dinner \(casual, quick, teasing; クスノキ and 君; そっか; apologetic preambles before frank content\).
   - `DIALOGUE` condition: Polite register only where the evidence places it: a classroom answer, or a marked moment of exposure followed by retraction; no letter text is generated.
@@ -40,6 +40,7 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
   - `two-sequences-one-document` (evidence-backed limitation): In her own person Himeno is shown in two concentrated sequences \(Ch01; Ch09 P0136 to Ch10 P0200\), one classroom answer and one letter; her decade between ten and twenty is never shown.
 - Evidence at basis commit:
   - [`three-days-of-happiness:himeno@original-novel#novel-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/92f1c00e429f2da8672403dd3afd8187d375381a/series/three-days-of-happiness/studies/TDH_HIMENO_NOVEL_MONOGRAPH.md)
+- Stale reason: reconstruction\_status.py work-queue at main 5617b81b44d0aadb6c5008ceebb44492b3c7ed8f reports EFFECTIVELY\_STALE with reason EVIDENCE\_BYTES\_CHANGED. PR \#1233 \(series/three-days-of-happiness, merged at 50ca6ebe4b65a698ed6c936348b0130a8ca9e465\) changed the cited evidence item novel-monograph \(series/three-days-of-happiness/studies/TDH\_HIMENO\_NOVEL\_MONOGRAPH.md\) of three-days-of-happiness:himeno@original-novel. The only changed line is do\_not\_use\_as\_literary\_evidence, from true to false; the analysis is unchanged, but the committed bytes no longer match those hashed into this assessment's evidence set. The claims remain historical at basis\_commit, and the subject returns for reassessment.
 
 ### Subject `three-days-of-happiness:kusunoki@original-novel`
 
@@ -49,7 +50,7 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
 
 #### Assessment `three-days-of-happiness-kusunoki-original-novel-monograph-20261119-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `three-days-of-happiness:kusunoki`
 - Scope: continuity `three-days-of-happiness-original-novel`
 - Source boundary: Only three-days-of-happiness:kusunoki@original-novel\#novel-monograph \(the canonical v1.0 Kusunoki novel monograph, qualified COMPLETE\_AT\_BOUNDARY, accepted with corrections and passed on receiving review against the Japanese EPUB\) at basis\_commit, read in full as reviewed repository analysis of the single Japanese witness TDH-JP-01, native chapters 1-15, end paratext excluded. The row's U01 and U02 readings are curated evidence on this subject but were not relied on and are not cited. The fifteen readings, the longitudinal notebook, the novel synthesis, the completion audit, the release-decision record and the Miyagi, Himeno, Shinbashi and substitute-watcher monographs are not cited, and nothing is borrowed from them. The audit's reconstruction-readiness table, its RETROSPECTIVE\_CONSISTENCY\_TEST caution and the project's statement that no reconstruction operation is authorized were read as method inputs, not conclusions. No translation, adaptation or other edition is assessed, and the evaluator inspected no primary source.
@@ -57,7 +58,7 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
 - Basis commit: `92f1c00e429f2da8672403dd3afd8187d375381a`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `d9877683d6653c3f1e671afef4ed3fe6c11bcfa515bef46d2af9d5c45c8d1e05`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` CONDITIONAL; `PROFESSIONAL_CONTEXT` NOT_READY
   - `DIALOGUE` condition: Illustrative textual Japanese only, never quotation: 俺 in all present-day speech; polite です/ます to elders, shopkeepers and service figures \(the old bookseller, the old woman, the photo-shop owner, the appraiser\); plain speech and あんた to peers, rivals and men met as equals even when they are polite to him \(Shinbashi\).
   - `DIALOGUE` condition: Toward Miyagi: plain speech from Ch03; あんた before Ch13 and her name without a second-person pronoun from Ch13; no keigo to her after the shop.
@@ -90,6 +91,7 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
   - `testimony-of-others` (evidence-backed limitation): What Kusunoki believes about the shop's rules, his forfeited future and Miyagi's feelings rests on testimony, much of it later admitted by Miyagi to be lies \(Ch12 P0193\); his acceptance of a claim is not evidence that it is true.
 - Evidence at basis commit:
   - [`three-days-of-happiness:kusunoki@original-novel#novel-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/92f1c00e429f2da8672403dd3afd8187d375381a/series/three-days-of-happiness/studies/TDH_KUSUNOKI_NOVEL_MONOGRAPH.md)
+- Stale reason: reconstruction\_status.py work-queue at main 5617b81b44d0aadb6c5008ceebb44492b3c7ed8f reports EFFECTIVELY\_STALE with reason EVIDENCE\_BYTES\_CHANGED. PR \#1233 \(series/three-days-of-happiness, merged at 50ca6ebe4b65a698ed6c936348b0130a8ca9e465\) changed the cited evidence item novel-monograph \(series/three-days-of-happiness/studies/TDH\_KUSUNOKI\_NOVEL\_MONOGRAPH.md\) of three-days-of-happiness:kusunoki@original-novel. The only changed line is do\_not\_use\_as\_literary\_evidence, from true to false; the analysis is unchanged, but the committed bytes no longer match those hashed into this assessment's evidence set. The claims remain historical at basis\_commit, and the subject returns for reassessment.
 
 ### Subject `three-days-of-happiness:miyagi@original-novel`
 
@@ -99,7 +101,7 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
 
 #### Assessment `three-days-of-happiness-miyagi-original-novel-monograph-20261119-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `three-days-of-happiness:miyagi`
 - Scope: continuity `three-days-of-happiness-original-novel`
 - Source boundary: Only three-days-of-happiness:miyagi@original-novel\#novel-monograph \(the canonical v1.0 Miyagi novel monograph, qualified COMPLETE\_AT\_BOUNDARY, accepted with corrections and passed on receiving review against the Japanese EPUB\) at basis\_commit, read in full as reviewed repository analysis of the single Japanese witness TDH-JP-01, native chapters 2-15 \(she does not appear in chapter 1\), end paratext excluded. The readings, the longitudinal notebook, the novel synthesis, the completion audit, the release-decision record and the Kusunoki, Himeno, Shinbashi and substitute-watcher monographs are not cited, and nothing is borrowed from them. The audit's readiness table, its RETROSPECTIVE\_CONSISTENCY\_TEST caution and the project's statement that no reconstruction operation is authorized were read as method inputs, not conclusions. No translation, adaptation or other edition is assessed, and the evaluator inspected no primary source.
@@ -107,7 +109,7 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
 - Basis commit: `92f1c00e429f2da8672403dd3afd8187d375381a`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `c51326746776068f41aa5b1fc797b66a7b0ddbd684f767bfb2fb225e1ea288b1`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` CONDITIONAL; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative textual Japanese only, never quotation, and only toward Kusunoki: polite main clauses as the strong default under pressure, with only the narrow attested own-voice exceptions \(the plain disclosure 「…知りたくなかった。」 at Ch11 P0205 and the plain exclamation 「こういうの、好きだなあ」 at Ch13 P0059\); her imitation of Himeno at Ch10 P0062 is role speech, not her register; あなた or クスノキさん, never あんた or his bare name; 私; さん for others.
   - `DIALOGUE` condition: Register follows the selected phase \(shop keigo in Ch02, cool colloquial-polite with sentence-final から in Ch03-Ch07, playful polite from Ch09, rude content in polite form in Ch12-Ch13, pleading in Ch14\); plain trailing clauses \(〜から, 〜のに, 〜ので\) only in emotional disclosure.
@@ -138,6 +140,7 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
   - `testimony-standing` (evidence-backed limitation): Almost every load-bearing fact about Miyagi's past, motives and the system rests on her word. At Ch12 P0193 she says she has told many lies, naming two by way of example; earlier testimony is uncertain item by item and later testimony cannot rest on her word alone.
 - Evidence at basis commit:
   - [`three-days-of-happiness:miyagi@original-novel#novel-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/92f1c00e429f2da8672403dd3afd8187d375381a/series/three-days-of-happiness/studies/TDH_MIYAGI_NOVEL_MONOGRAPH.md)
+- Stale reason: reconstruction\_status.py work-queue at main 5617b81b44d0aadb6c5008ceebb44492b3c7ed8f reports EFFECTIVELY\_STALE with reason EVIDENCE\_BYTES\_CHANGED. PR \#1233 \(series/three-days-of-happiness, merged at 50ca6ebe4b65a698ed6c936348b0130a8ca9e465\) changed the cited evidence item novel-monograph \(series/three-days-of-happiness/studies/TDH\_MIYAGI\_NOVEL\_MONOGRAPH.md\) of three-days-of-happiness:miyagi@original-novel. The only changed line is do\_not\_use\_as\_literary\_evidence, from true to false; the analysis is unchanged, but the committed bytes no longer match those hashed into this assessment's evidence set. The claims remain historical at basis\_commit, and the subject returns for reassessment.
 
 ### Subject `three-days-of-happiness:shinbashi@original-novel`
 
@@ -147,7 +150,7 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
 
 #### Assessment `three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `three-days-of-happiness:shinbashi`
 - Scope: continuity `three-days-of-happiness-original-novel`
 - Source boundary: Only three-days-of-happiness:shinbashi@original-novel\#novel-monograph \(the canonical v1.0 Shinbashi novel monograph, qualified COMPLETE\_AT\_BOUNDARY \(bounded\) with standalone self-containment PASS and sampled primary-source fidelity PASS and no material correction, according to the discovery row\) at basis\_commit, read in full as reviewed repository analysis of the single Japanese witness TDH-JP-01; its close evidence is Ch14 P0010-P0077, with the Ch15 reunion used only as a comparison from which Shinbashi is absent. The monograph's marker do\_not\_use\_as\_literary\_evidence and its statement that it is a literary portrait, not a behavioral reconstruction, were read as method inputs, as were the completion audit's original gate-2 row \(minor figures, one to three scenes, no differentiated portrait\), its later bounded qualification and its statement that no reconstruction operation is authorized. The readings, the longitudinal notebook, the synthesis, the audit and the Kusunoki, Miyagi, Himeno and substitute-watcher monographs are not cited, and nothing is borrowed from them. No translation, adaptation or other edition is assessed, and the evaluator inspected no primary source.
@@ -155,7 +158,7 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
 - Basis commit: `92f1c00e429f2da8672403dd3afd8187d375381a`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `abb0837f53687b2ccd64b9ea52b368af95e11c94e541343f3249c98863290b39`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Overall tier: historical `E` — limited/local evidence suitable for bounded canon questions only
 - Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
   - `CROSS_SCENARIO` bounds: chronology Ch14 P0010-P0077 only: the pub intervention, the same-night gathering and the car loan a few days later; nothing after Ch14 P0077.; interlocutor Kusunoki as his neighbor, Miyagi only through Kusunoki's mediation, the pub harasser once, and his friends Suzumi, Asakura and Riko as the gathering's company.; settings The novel's world before the Ch15 reunion, with Miyagi imperceptible to Shinbashi; The pub, his gathering and his door as located; no home life, work or other setting; No primary-source reading beyond the cited monograph
 - Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` E; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
@@ -168,16 +171,45 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
   - `single-chapter` (evidence-backed limitation): Shinbashi acts only in Ch14 P0010-P0077 \(three scenes over a few days\); his life elsewhere, his family history and his response to either final sale are not given.
 - Evidence at basis commit:
   - [`three-days-of-happiness:shinbashi@original-novel#novel-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/92f1c00e429f2da8672403dd3afd8187d375381a/series/three-days-of-happiness/studies/TDH_SHINBASHI_NOVEL_MONOGRAPH.md)
+- Stale reason: reconstruction\_status.py work-queue at main 5617b81b44d0aadb6c5008ceebb44492b3c7ed8f reports EFFECTIVELY\_STALE with reason EVIDENCE\_BYTES\_CHANGED. PR \#1233 \(series/three-days-of-happiness, merged at 50ca6ebe4b65a698ed6c936348b0130a8ca9e465\) changed the cited evidence item novel-monograph \(series/three-days-of-happiness/studies/TDH\_SHINBASHI\_NOVEL\_MONOGRAPH.md\) of three-days-of-happiness:shinbashi@original-novel. The only changed line is do\_not\_use\_as\_literary\_evidence, from true to false; the analysis is unchanged, but the committed bytes no longer match those hashed into this assessment's evidence set. The claims remain historical at basis\_commit, and the subject returns for reassessment.
 
 ### Subject `three-days-of-happiness:substitute-watcher@original-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/three-days-of-happiness/substitute-watcher@original-novel.jsonl`](../reconstruction_capabilities/three-days-of-happiness/substitute-watcher@original-novel.jsonl)
 
+<a id="three-days-of-happiness-substitute-watcher-original-novel-monograph-20261229-01"></a>
+
+#### Assessment `three-days-of-happiness-substitute-watcher-original-novel-monograph-20261229-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `three-days-of-happiness:substitute-watcher`
+- Scope: continuity `three-days-of-happiness-original-novel`
+- Source boundary: Only the canonical v1.0 substitute-watcher monograph \(TDH\_SUBSTITUTE\_WATCHER\_NOVEL\_MONOGRAPH.md\) at basis\_commit, read in full: reviewed repository analysis of the single Japanese witness TDH-JP-01. Its close evidence is Ch12 P0004-P0173, Ch14 P0155-P0168 and Miyagi's report at Ch15 P0089-P0105. Since the predecessor's basis its only changed line is do\_not\_use\_as\_literary\_evidence, from true to false \(PR \#1233\). The subject is the unnamed man who replaces Miyagi as Kusunoki's watcher, distinct from the woman who appraises Kusunoki's second sale. The monograph calls itself a literary portrait and not a behavioral reconstruction. The passages on him in the U12, U14 and U15 readings were read only to look for contradictions; the readings, the notebook, the synthesis, the audit and the other monographs are not cited. No other edition, translation or adaptation is assessed, and the evaluator inspected no primary source.
+- Temporal boundary: The two days of substitution in Ch12 \(arrival and antagonism P0004-P0023; questions about Miyagi and her records P0025-P0041; Kusunoki's confession and the notebook P0042-P0049; the night walk and stated motive P0061-P0070; the spending question and withheld price P0080-P0103, with Kusunoki's later recollections at P0147-P0157 and P0163-P0173\), the accompaniment to Kusunoki's second sale \(Ch14 P0155-P0168\), and Miyagi's report of his relay and procedure \(Ch15 P0089-P0105\) as her testimony. His handling of the purchase of Miyagi's time when she was ten is his own statement \(Ch12 P0025-P0041\). States are split at the softening after he skims the notebook \(Ch12 P0042-P0049, P0080-P0083\). Nothing about him after Ch15 P0105 is established.
+- Basis commit: `5617b81b44d0aadb6c5008ceebb44492b3c7ed8f`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `7e94c293a9b15800f6d0720006426943bbb74117a253775d85e7a64aa735c0ff`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards, romantic and relationship readiness by source-supported behavior\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology The two days of substitution in Ch12 \(split at the softening after the notebook\), the shop in Ch14 P0155-P0168, and Miyagi's report at Ch15 P0089-P0105 as her testimony; nothing after Ch15 P0105.; interlocutor Kusunoki as the subject he watches in Miyagi's absence; Miyagi only as a remote colleague known through records, his statements and her report; the woman appraiser only as present at the second sale.; settings The novel's world, with him on duty as a watcher; Kusunoki's apartment, the walks and the shop as located; no off-duty life, other subjects or institutional offices; No primary-source reading beyond the cited monograph
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` E; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `no-model-or-evaluation` (evidence gap): The cited evidence contains no reconstruction model, probe or evaluation of him; the monograph describes itself as a literary portrait, not a behavioral reconstruction.
+  - `procedure-by-report` (evidence-backed limitation): The substitute watcher's relay to Miyagi and his handling of her sale are her report, not a witnessed scene; his knowledge of her plan before she decided is not exposed.
+  - `sale-approval-unknown` (evidence-backed limitation): Whether the substitute watcher approved either final sale is not shown; he judges Miyagi's first sale harshly yet is reported to handle her last, and the text gives no conversion, sanction or private endorsement.
+  - `single-addressee-register` (evidence-backed limitation): The substitute watcher's speech is sampled only toward Kusunoki; his register to Miyagi and toward other subjects is not evidenced.
+  - `softening-cause-open` (evidence-backed limitation): Why the substitute watcher softens toward Kusunoki is open: the notebook's contents are never revealed, and he says he did not read it in detail.
+  - `uncited-readings` (evidence gap): His passages in the U12, U14 and U15 readings and in the longitudinal notebook are not curated on his row. The readings grade the identity of the man in Ch14 and Ch15 with the Ch12 substitute as a strong or moderate inference, while the monograph states it as fact; the record follows the monograph. evidence-gaps at basis\_commit lists no file dedicated to him.
+  - `unnamed-few-scenes` (evidence-backed limitation): The substitute watcher is unnamed and appears in two days of Ch12, briefly in Ch14 and in Miyagi's report in Ch15; the novel gives no employment history or independent view of the deaths he says he wants to encounter.
+- Evidence at basis commit:
+  - [`three-days-of-happiness:substitute-watcher@original-novel#novel-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5617b81b44d0aadb6c5008ceebb44492b3c7ed8f/series/three-days-of-happiness/studies/TDH_SUBSTITUTE_WATCHER_NOVEL_MONOGRAPH.md)
+- Supersedes: `three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01`
+
 <a id="three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01"></a>
 
 #### Assessment `three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `SUPERSEDED` — historical record; replaced by a successor assessment
 - Entity: `three-days-of-happiness:substitute-watcher`
 - Scope: continuity `three-days-of-happiness-original-novel`
 - Source boundary: Only three-days-of-happiness:substitute-watcher@original-novel\#novel-monograph \(the canonical v1.0 substitute-watcher novel monograph, qualified COMPLETE\_AT\_BOUNDARY \(bounded\) with standalone self-containment PASS and sampled primary-source fidelity PASS and no material correction, according to the discovery row\) at basis\_commit, read in full as reviewed repository analysis of the single Japanese witness TDH-JP-01; its close evidence is Ch12 P0004-P0173, Ch14 P0155-P0168 and Miyagi's report at Ch15 P0089-P0105. The subject is the unnamed man who substitutes for Miyagi, distinct from the woman who appraises Kusunoki's second sale. The monograph's marker do\_not\_use\_as\_literary\_evidence and its statement that it is a literary portrait, not a behavioral reconstruction, were read as method inputs, as were the completion audit's original gate-2 row \(minor figures, one to three scenes, no differentiated portrait\), its later bounded qualification and its statement that no reconstruction operation is authorized. The readings, the longitudinal notebook, the synthesis, the audit and the Kusunoki, Miyagi, Himeno and Shinbashi monographs are not cited, and nothing is borrowed from them. No translation, adaptation or other edition is assessed, and the evaluator inspected no primary source.
@@ -185,7 +217,7 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
 - Basis commit: `92f1c00e429f2da8672403dd3afd8187d375381a`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `313b7bb857c95157791865ce7499189fd0274cd3d7677b88d62aef2cc9108fd4`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Overall tier: historical `E` — limited/local evidence suitable for bounded canon questions only
 - Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
   - `CROSS_SCENARIO` bounds: chronology The two days of substitution in Ch12 \(split at the softening after the notebook\), the shop in Ch14 P0155-P0168, and Miyagi's report at Ch15 P0089-P0105 as her testimony; nothing after Ch15 P0105.; interlocutor Kusunoki as the subject he watches in Miyagi's absence; Miyagi only as a remote colleague known through records, his statements and her report; the woman appraiser only as present at the second sale.; settings The novel's world, with him on duty as a watcher; Kusunoki's apartment, the walks and the shop as located; no off-duty life, other subjects or institutional offices; No primary-source reading beyond the cited monograph
 - Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` E; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
@@ -198,3 +230,4 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
   - `unnamed-few-scenes` (evidence-backed limitation): The substitute watcher is unnamed and appears in two days of Ch12, briefly in Ch14 and in Miyagi's report in Ch15; the novel gives no employment history or independent view of the deaths he says he wants to encounter.
 - Evidence at basis commit:
   - [`three-days-of-happiness:substitute-watcher@original-novel#novel-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/92f1c00e429f2da8672403dd3afd8187d375381a/series/three-days-of-happiness/studies/TDH_SUBSTITUTE_WATCHER_NOVEL_MONOGRAPH.md)
+- Superseded by: `three-days-of-happiness-substitute-watcher-original-novel-monograph-20261229-01`

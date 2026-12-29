@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 395; `STALE` 30; `SUPERSEDED` 72
+- Recorded totals: `CANDIDATE` 392; `STALE` 34; `SUPERSEDED` 73
 
 ## Namespaces
 
@@ -35,7 +35,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`days-with-my-stepsister`](reconstruction_index/days-with-my-stepsister.md) | 6 | 6 |
 | [`delicious-in-dungeon`](reconstruction_index/delicious-in-dungeon.md) | 1 | 1 |
 | [`fx-fighter-kurumi-chan`](reconstruction_index/fx-fighter-kurumi-chan.md) | 8 | 9 |
-| [`genocidal-organ`](reconstruction_index/genocidal-organ.md) | 1 | 2 |
+| [`genocidal-organ`](reconstruction_index/genocidal-organ.md) | 2 | 3 |
 | [`genshin-impact`](reconstruction_index/genshin-impact.md) | 1 | 1 |
 | [`girls-band-cry`](reconstruction_index/girls-band-cry.md) | 3 | 3 |
 | [`harmony`](reconstruction_index/harmony.md) | 1 | 1 |
@@ -70,7 +70,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`solo-leveling`](reconstruction_index/solo-leveling.md) | 4 | 5 |
 | [`sound-euphonium`](reconstruction_index/sound-euphonium.md) | 2 | 2 |
 | [`the-idolmaster`](reconstruction_index/the-idolmaster.md) | 19 | 20 |
-| [`three-days-of-happiness`](reconstruction_index/three-days-of-happiness.md) | 5 | 5 |
+| [`three-days-of-happiness`](reconstruction_index/three-days-of-happiness.md) | 5 | 6 |
 | [`to-be-hero-x`](reconstruction_index/to-be-hero-x.md) | 4 | 5 |
 | [`tokyo-7th-sisters`](reconstruction_index/tokyo-7th-sisters.md) | 9 | 19 |
 | [`tomozaki`](reconstruction_index/tomozaki.md) | 18 | 22 |
@@ -182,6 +182,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `fx-fighter-kurumi-chan:zenba-nana@manga` | [`fx-fighter-kurumi-chan-zenba-nana-manga-v01-v10-monograph-20261126-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-zenba-nana-manga-v01-v10-monograph-20261126-01) | `CANDIDATE` | `B` | `411012e3bd227ffc2d6771a5391e7193a0a16bab` |
 | `genocidal-organ:lucia-schkroup@original-novel` | [`genocidal-organ-lucia-schkroup-original-novel-g3-g5-20261227-01`](reconstruction_index/genocidal-organ.md#genocidal-organ-lucia-schkroup-original-novel-g3-g5-20261227-01) | `CANDIDATE` | `B` | `c01325aa6351d9d06ffa52df81a01188ed13aeef` |
 | `genocidal-organ:lucia-schkroup@original-novel` | [`genocidal-organ-lucia-schkroup-original-novel-g3-g5-20261226-02`](reconstruction_index/genocidal-organ.md#genocidal-organ-lucia-schkroup-original-novel-g3-g5-20261226-02) | `SUPERSEDED` | `B` | `77d525b738d486e834e9d4acd8fd16f513195578` |
+| `genocidal-organ:williams@original-novel` | [`genocidal-organ-williams-original-novel-g3-g5-20261229-01`](reconstruction_index/genocidal-organ.md#genocidal-organ-williams-original-novel-g3-g5-20261229-01) | `CANDIDATE` | `B` | `5617b81b44d0aadb6c5008ceebb44492b3c7ed8f` |
 | `genshin-impact:furina@game` | [`genshin-impact-furina-game-furina-monograph-20261114-01`](reconstruction_index/genshin-impact.md#genshin-impact-furina-game-furina-monograph-20261114-01) | `CANDIDATE` | `B` | `cc2fc3f09157521688c863b1dfd65ef310d61dc4` |
 | `girls-band-cry:hayashi@television-anime` | [`girls-band-cry-hayashi-television-anime-v2-monograph-audit-20261227-01`](reconstruction_index/girls-band-cry.md#girls-band-cry-hayashi-television-anime-v2-monograph-audit-20261227-01) | `CANDIDATE` | `C` | `c01325aa6351d9d06ffa52df81a01188ed13aeef` |
 | `girls-band-cry:iseri-nina@television-anime` | [`girls-band-cry-iseri-nina-television-anime-v2-ledgers-20261122-01`](reconstruction_index/girls-band-cry.md#girls-band-cry-iseri-nina-television-anime-v2-ledgers-20261122-01) | `STALE` | `B` | `3923b6cd184b114ee42d15a2dce158a9d8c57e78` |
@@ -519,11 +520,12 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `the-idolmaster:nitta-minami@cinderella-girls-mobile-games` | [`the-idolmaster-nitta-minami-cinderella-girls-mobile-games-monograph-audit-20261209-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-nitta-minami-cinderella-girls-mobile-games-monograph-audit-20261209-01) | `CANDIDATE` | `B` | `d5090abec3bf1a941abf2bbd109bf1039760f2f3` |
 | `the-idolmaster:takagaki-kaede@cinderella-girls-mobile-games` | [`the-idolmaster-takagaki-kaede-cinderella-girls-mobile-games-monograph-audit-av-20261208-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-takagaki-kaede-cinderella-girls-mobile-games-monograph-audit-av-20261208-01) | `CANDIDATE` | `B` | `d5090abec3bf1a941abf2bbd109bf1039760f2f3` |
 | `the-idolmaster:yonai-p@u149-anime` | [`the-idolmaster-yonai-p-u149-anime-20261023-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-yonai-p-u149-anime-20261023-01) | `CANDIDATE` | `D` | `dd7112797976a61f5e85517b86a233f597ecbb1d` |
-| `three-days-of-happiness:himeno@original-novel` | [`three-days-of-happiness-himeno-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-himeno-original-novel-monograph-20261119-01) | `CANDIDATE` | `D` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
-| `three-days-of-happiness:kusunoki@original-novel` | [`three-days-of-happiness-kusunoki-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-kusunoki-original-novel-monograph-20261119-01) | `CANDIDATE` | `B` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
-| `three-days-of-happiness:miyagi@original-novel` | [`three-days-of-happiness-miyagi-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-miyagi-original-novel-monograph-20261119-01) | `CANDIDATE` | `C` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
-| `three-days-of-happiness:shinbashi@original-novel` | [`three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01) | `CANDIDATE` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
-| `three-days-of-happiness:substitute-watcher@original-novel` | [`three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01) | `CANDIDATE` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
+| `three-days-of-happiness:himeno@original-novel` | [`three-days-of-happiness-himeno-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-himeno-original-novel-monograph-20261119-01) | `STALE` | `D` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
+| `three-days-of-happiness:kusunoki@original-novel` | [`three-days-of-happiness-kusunoki-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-kusunoki-original-novel-monograph-20261119-01) | `STALE` | `B` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
+| `three-days-of-happiness:miyagi@original-novel` | [`three-days-of-happiness-miyagi-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-miyagi-original-novel-monograph-20261119-01) | `STALE` | `C` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
+| `three-days-of-happiness:shinbashi@original-novel` | [`three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01) | `STALE` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
+| `three-days-of-happiness:substitute-watcher@original-novel` | [`three-days-of-happiness-substitute-watcher-original-novel-monograph-20261229-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-substitute-watcher-original-novel-monograph-20261229-01) | `CANDIDATE` | `E` | `5617b81b44d0aadb6c5008ceebb44492b3c7ed8f` |
+| `three-days-of-happiness:substitute-watcher@original-novel` | [`three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01) | `SUPERSEDED` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
 | `to-be-hero-x:dragon-boy@animated-series` | [`to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01) | `STALE` | `C` | `7b816be6bcb46277895c1b32064d951527bc2313` |
 | `to-be-hero-x:ghostblade@animated-series` | [`to-be-hero-x-ghostblade-animated-series-specialist-11-readings-20261205-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-ghostblade-animated-series-specialist-11-readings-20261205-01) | `STALE` | `C` | `d141989da13162e13d53a68b87a405e82837dfde` |
 | `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-qr-20261222-02`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-qr-20261222-02) | `STALE` | `C` | `c85de982b7720ddee8a34a5d0b83caad6bb57282` |
