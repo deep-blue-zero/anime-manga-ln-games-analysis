@@ -2,12 +2,12 @@
 series: TBHX
 artifact_type: specialist_synthesis
 artifact_role: character_monograph
-scope: Liang Long / Dragon Boy, Smile, Original Nice as relational hinge, Yan Mo, Shang De, X, public spectators, Commission arbitration, pain, damage-return, Fear corruption, punitive heroism, affective labor, and memorial provenance across S01E20-E24
+scope: Liang Long / Dragon Boy, Smile, Original Nice as relational hinge, Yan Mo, Shang De, X, public spectators, Commission arbitration, pain, damage-return, Fear corruption, punitive heroism, affective labor, and memorial provenance across S01E20-E24 with reports in E02 and E11
 generation: V2
 phase: 3
 specialist_number: 13
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E21-E22 with E21 retrospective and E22 full-motion evidence; E20 prehistory and E23-E24 consequence layers, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–54. Current Mandarin WEB amendments in E23 U1–40, E24 Z1–125.
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E21-E22 with E21 retrospective and E22 full-motion evidence; E20 prehistory and E23-E24 consequence layers, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–54. Current Mandarin WEB amendments in E23 U1–40, E24 Z1–125. Early reports in E01–04 LL13 and the targeted AV ledger, with E11 QR4.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH10
@@ -78,10 +78,14 @@ primary_episode_artifacts:
 - TBHX_V2_E21_DEEP_READING.md
 - TBHX_V2_E22_DEEP_READING.md
 supporting_episode_artifacts:
+- TBHX_V2_E02_DEEP_READING.md
+- TBHX_V2_E11_DEEP_READING.md
 - TBHX_V2_E20_DEEP_READING.md
 - TBHX_V2_E23_DEEP_READING.md
 - TBHX_V2_E24_DEEP_READING.md
 supporting_evidence_artifacts:
+- TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E21_VISUAL_MICROSEQUENCE_LEDGER.md
 - TBHX_V2_E21_RETROSPECTIVE_MOTION_AUDIT.md
 - TBHX_V2_E22_VISUAL_MICROSEQUENCE_LEDGER.md
@@ -96,13 +100,15 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-28
-revision: PORTRAITS-2026-12-28M
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 ---
 
 # Dragon Boy and Smile: Pain, Fear, and Punitive Heroism
 
-> **Current reading · PORTRAITS-2026-12-28M.** The E22 cast identifies the role in §7 ([S54](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s54--a-role-above-the-ice)). Compare [Liang Long’s mother](TBHX_V2_WOMAN_ABOVE_THE_ICE_CHARACTER_MONOGRAPH.md) on the two listeners. Preserve the distinctions below between two acts with the same insult and between two exposures.
+> **Current reading · NAMES-2026-12-29Q.** §3 and SP13-02 distinguish the order of two reports from the order of judgment. Compare [LL13](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items) and [Z3](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#z3--the-people-who-read-the-papers).
+
+> **Earlier reading · PORTRAITS-2026-12-28M.** The E22 cast identifies the role in §7 ([S54](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s54--a-role-above-the-ice)). Compare [Liang Long’s mother](TBHX_V2_WOMAN_ABOVE_THE_ICE_CHARACTER_MONOGRAPH.md) on the two listeners. Preserve the distinctions below between two acts with the same insult and between two exposures.
 
 > **Earlier revision · AV-2026-12-28I.** See [E23 U27–39](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [E24 Z11, Z79 and Z100–101](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with S29–30 and S37 for two exposures, a comparison, a possible memory and the public presentation of the winner of the arbitration.
 
@@ -122,8 +128,10 @@ The paired arc asks several questions at once:
 
 The source spine is concentrated.
 
+- **E02 and E11** supply two early reports. One presumes the survival of Nice. The other assumes its hearers have already heard of Liang.
+
 - **E20** establishes Shang De's claim to have produced perfection with Fear, the Commission's interest in regulating Trust Value and Yan Mo's project for Zero (R12, R14, R20).
-- **E21** introduces Liang through platform spectatorship, group violence, Yan Mo's god-cultivation offer, and a deliberate attack on Smile's private family relation. It also establishes Smile's authentic pedagogy, compulsory smiling, family asymmetry, local power condition, and private friendship with X.
+- **E21** returns to Liang’s recruitment through platform spectatorship, group violence, Yan Mo's god-cultivation offer, and a deliberate attack on Smile's private family relation. It also establishes Smile's authentic pedagogy, compulsory smiling, family asymmetry, local power condition, and private friendship with X.
 - **E22** gives Liang's account of doubled return and shows Nice and Smile splashed. It joins a boy’s ordeal to Smile's corruption and death, Nice's compromised attempt to spare him, his apparent retaliation and X's interruption of the violence.
 - **E23** gives good reason to hear a fear of dying as Smile did in Nice's panic. No name given (U33b).
 - **E24** converts the crisis into institutional continuity: Smile is publicly described as a hero swallowed by Fear, Liang passes Commission arbitration, enters at rank three, and is made administratively usable as a top hero.
@@ -136,7 +144,7 @@ The document also distinguishes **Liang Long** as the Mandarin-primary person/so
 
 The governing thesis is:
 
-> **Liang Long becomes Dragon Boy by learning that pain proves worth, that failed endurance makes a person trash, and that injury authorizes doubled return. Yan Mo cultivates this punitive grammar toward godhood, while hero society later converts its most catastrophic public expression into ranked legitimacy. Smile represents the inverse tragedy: an authentic gift of affect becomes public infrastructure, family wound, power condition, and Fear attack surface until the sign survives more legibly than the person. Their collision produces punitive heroism—a form of herohood in which the visible defeat of a publicly monstrous target is real, but the violence is morally laundered because the system suppresses who engineered the crisis, who weaponized private grief, and how the apparent rescuer helped make the victim killable.**
+> **Liang Long learns that pain proves worth, that failed endurance makes a person trash, and that injury authorizes doubled return. Yan Mo recruits him with the promise of godhood. Smile’s gift for giving others heart becomes an obligation at home and at work, a condition of his power and a way of hurting him. Liang helps make Smile dangerous and then stops him. A public can recognize a hero in the man who ends the threat without asking what he did to the father in order to produce it. The distance between those judgments is what makes punitive heroism possible.**
 
 A second formulation is:
 
@@ -177,7 +185,7 @@ But the complete causal field is different:
 - public spectators interpret the cropped sequence through what they can see;
 - E24 later converts the killing into Commission-approved rank three.
 
-The public story is not fabricated from nothing. Smile really becomes dangerous. Liang really stops him. The story is nevertheless ethically insufficient because it suppresses Liang's causal authorship of the crisis and the private person destroyed inside the monster-image.
+Smile really becomes dangerous. The account of Liang as his conqueror can be accurate and ethically insufficient. It leaves out Liang's part in making the crisis and the private person destroyed inside the monster-image.
 
 > **Punitive heroism is therefore not false heroism in the simple sense. It is real protective efficacy whose legitimacy is inflated by causal amputation.**
 
@@ -227,45 +235,29 @@ The mature reading must hold biography, culpability, danger, protection, and ins
 
 ---
 
-## 3. Broadcast order makes the hero before it restores the wound
+<a id="3-broadcast-order-makes-the-hero-before-it-restores-the-wound"></a>
 
-The audience encounters the consequences of the Smile/Liang crisis before it receives the full cause.
+## 3. Who gets the news first?
+
+The viewer hears of a recovery before learning of the wound. FOCUS says that Nice has come out from under the shadow of the Smile incident (E02 W55.500–61.500). Someone has died. The audience already knows that much, and that the Nice now being acclaimed is Lin. Almost the whole season will pass before the weight of *Smile* in that sentence can be felt. A recovery has been credited to a dead man on the strength of a living man’s performance.
+
+In E11, after the final with Bowa, a bulletin brings MG's Liang Long into a household as someone who has been in the news a great deal lately. Criticism has started by the time the fire takes over the report (W1058.500–1065.875). Two items of common knowledge, neither of which yet explains the other. There is no reason to make the second broadcast a report of the fight with Smile ([LL13](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items), [QR4](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md#qr4--who-offers-luck-e11)).
 
 The name Liang gives in the snow and the markings on his chest resolve an earlier error. The word Spotlight at the door belongs to a song caption. The low question, steps and lighter answer first heard when the door opens in E20 W1475–1480 come back with music at E21 W378–386. The intervals differ slightly. The continuation through W399 explains Liang Long's dissatisfaction. He expected to take Ghostblade's place and has seen the opposite movement in rank. Count one approach. A lost prospect for Liang helps explain his grievance. The suggestion that Ghostblade should die comes from Yang in a different conversation ([R8, R25 and R29](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
 
-E20 establishes the ruins, conspiracies, and the part Shang De claims for Fear in producing perfection. E20 ends with Liang walking in. E21 introduces his history as a candidate for cultivation and Smile as a veteran target. E22 reveals the decisive confrontation. E23 shows how Smile's death becomes part of Original Nice's breakdown. E24 begins with institutional processing rather than private mourning.
+The order changes once these histories meet. By the time spectators at the rail identify a monster and a hero (E22 W768.750–776.750), the viewer has seen the two photographs put to work, the early injection and the splash on both men. The viewer has also heard Liang’s account of what happens when he gets hurt. Some witnesses are already in the vicinity in E21. What any one of them has seen is uncertain. The voices at the rail get as far as correcting the impression that Liang is winning. They have given him the title before he can claim the victory (E21 [S17](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s17--the-second-locket)–18, E22 [S27](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s27--a-decision-before-the-result)–29, [S32](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s32--who-is-fighting-whom), [S37](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s37--what-breaks)–39).
 
-This order matters because the series repeatedly places viewers in the same epistemic position as its public institutions.
+The arbitration result comes **after** the killing. In E24 questions about Liang’s methods give way to a glimpse of Lin and Treeman before the report of approval and third place. Criticism survives even where Smile’s danger is conceded (W90–121, W136–147, [§6.3](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#63-who-is-being-cleaned-up), [Z3](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#z3--the-people-who-read-the-papers)). Much later the mark on Nice’s face gains another context ([Z79](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#z79--a-place-for-what-the-other-episode-hid)). The viewer has grounds to question the scope of the judgment without having either the Commission’s file or the last piece of evidence.
 
-We first see:
+[C11](../../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#72-broadcast-order-chronology-and-retrospective-structure) helps explain the first two bulletins. [N07](../../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#74-public-narrative-media-evidence-and-history) helps explain the difficulty of hearing the verdict with the knowledge the season has since supplied. One form of delay invites curiosity about a damaged man. The other tests how little of the damage has to figure in deciding who gets to compete.
 
-- a powerful new hero;
-- a dead/corrupted veteran;
-- an arbitration result;
-- a rank-three tournament entrant.
-
-Only the earlier-later structure reveals:
-
-- the two family photographs and the bargain Liang offers,
-- the family wound;
-- Yan Mo's cultivation;
-- Shang De's sabotage;
-- Nice's selective disobedience;
-- Liang's hidden return mechanic;
-- the progressive occupation of Smile's face;
-- the retaliation chain.
-
-`P2-CR-C11` identifies this as a full-series method: public classification precedes provenance; consequence precedes cause; institutional fact precedes private history.
-
-The Dragon Boy/Smile cluster is one of its strongest examples because **the late public judgment is not simply incorrect**. It is a stable answer to a deliberately truncated causal record.
-
-**SP13-02 — Broadcast delay makes the viewer experience punitive heroism first as public fact and only later as a contested causal construction.**
+**SP13-02 — The Smile incident and MG’s Liang are news separately before their histories meet. The viewer sees Liang’s part in making the danger before the spectators name their hero and before the Commission clears him for third place.**
 
 ---
 
 ## 4. Liang before Dragon Boy: a body turned into content before it becomes a name
 
-Other people’s phone footage supplies the viewer’s first image of Liang. A timer is already running when the men on the bank start commenting. They propose putting the swimmer on FOMO and supplying a hero name, `冬泳英雄` (“winter swimming hero”, E21 W85.667). The order matters. The recording precedes their invention. The joke gives a viewer a role to recognize in a distant swimmer before he gives his own name. There is no assurance that the image ever reaches the platform (S2).
+The recruitment memory opens on other people’s phone footage of Liang. The visitor at the door has already been visible in E20 (W1479.125, R29). A timer is already running when the men on the bank start commenting. They propose putting the swimmer on FOMO and supplying a hero name, `冬泳英雄` (“winter swimming hero”, E21 W85.667). The order matters. The recording precedes their invention. The joke gives a viewer a role to recognize in a distant swimmer before he gives his own name. There is no assurance that the image ever reaches the platform (S2).
 
 The scene also refuses to make the spectators harmless. They mock, objectify, demand an apology after Liang knocks away a phone, and escalate into group violence.
 
@@ -893,7 +885,7 @@ The adult evaluator therefore lives inside his moral language:
 → `I may classify you`
 → `I may remove you`.
 
-Punitive heroism depends on this interpretive step. Public applause and later Commission arbitration then supply external confirmation that the returned violence was not only effective but socially admissible.
+The cheers and then the arbitration give Liang two kinds of confirmation. Violence has won him supporters and he can compete. Neither entails agreement even among the people who witnessed the fight.
 
 ---
 
@@ -1007,14 +999,14 @@ The public formulation is that Smile was swallowed by Fear and Liang defeated hi
 
 That formulation is not wholly false.
 
-It is administratively sufficient because it converts a causally distributed catastrophe into a reviewable event:
+The public can follow the decision with very little information.
 
 - dangerous Fear-bearing hero;
 - combatant who stops him;
 - conduct evaluated;
 - rank assigned.
 
-The excluded chain includes:
+What goes missing from that summary?
 
 - Yan Mo's cultivation;
 - Shang De's sabotage order;
@@ -1024,7 +1016,7 @@ The excluded chain includes:
 - deliberate killing;
 - Nice's grief.
 
-This is institutional laundering, but `P2-CR-I13` prevents a one-conspiracy simplification. The Commission is not shown as secretly directing every preceding act. It inherits a crisis produced by intersecting actors and makes it governable through a narrower record.
+The effect is institutional laundering. The report can make a contested act a credential. `P2-CR-I13` limits the inference. The interests that converge on this crisis are different. The report cannot establish what the Commission investigated, what it chose to omit or whether it could have prevented the killing.
 
 The problem is therefore structural rather than merely conspiratorial:
 
@@ -1040,17 +1032,17 @@ What the source does establish is the result: Smile's death becomes compatible w
 
 ## 29. Rank three: endurance becomes elite authority
 
-Smile places Liang twelfth during the confrontation in E21 (S19). The opening gives no such rank.
+Smile places Liang twelfth during the confrontation in E21 (S19). Neither the E11 news item nor the recruitment footage supplies that placement.
 
-He enters E24 at rank three.
+E24 announces his entry at rank three.
 
 In front of the microphones that result needed defending. At the entrance it can look effortless. One bare foot over the knee, hands behind his head, stretching even as he rises. The audience can find him taking his ease on either side of 128 pictures in which the sound of the crowd falls away. Yan bends before a disc of light. E-Soul behind him. The interruption brings Liang's sponsor back to his triumph in a position of supplication, without dating the act or giving E-Soul a place in the welcome (Z100–101).
 
 The rise is extraordinary not only numerically but symbolically.
 
-Yan Mo promised to make everyone remember Liang's name. The system fulfills that promise through the very event Yan Mo helped engineer.
+Yan Mo promised to make everyone remember Liang's name. The prominence of this decision serves Yan's ambition. Even the public arguments against the decision keep the name in circulation.
 
-The sequence visible to the viewer runs across several audiences.
+Selected stages in that career, seen by different audiences, suggest how far the role has travelled.
 
 `stranger filmed for a proposed post`
 → `god candidate`
@@ -1542,7 +1534,7 @@ V2's strongest grammar change is therefore:
 | ID | Mature specialist claim | Evidence class | Confidence / limit |
 |---|---|---|---|
 | `SP13-01` | Punitive heroism joins pain-worth, retaliation-as-repayment, causally cropped visibility, and institutional authority. | `INT/F-DLG/F-INST` | High interpretive model |
-| `SP13-02` | Broadcast delay makes public qualification precede restored provenance. | `SRC/INT` | High |
+| `SP13-02` | Separate reports precede the history. Judgment at the rail and approval in third place follow the viewer’s encounter with Liang’s provocation. | `SRC/INT` | High |
 | `SP13-03` | Men with a phone propose a name for the swimmer. Yan Mo promises to make the name Liang gives him famous. | `F-DLG/F-VIS` | High, actual posting open (S2–4) |
 | `SP13-04` | Liang takes up the position of his childhood judge, repeating her insult against the man he is about to kill. | `F-DLG/F-MOTION/INT` | Strong echo. E22 cast plus DB SDH support his mother in the memory. In Mandarin he supplies the command and the noun at the fist (S34–36, S54). |
 | `SP13-05` | Yan Mo mistakes pain endurance for fitness to hold godlike sovereignty. | `F-DLG/INT` | High interpretation; final project open |
@@ -1627,6 +1619,7 @@ X solves this immediate exchange by exiting its representational ontology. His u
 
 | Claim / sequence | Primary locator | Evidence routed |
 |---|---|---|
+| Prior publicity, separate stories | E02 W55.500–61.500, E11 W1058.500–1065.875, [LL13](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items) | The Smile incident and MG’s new hero |
 | Proposed identity on FOMO | E21 W47–101, S2 | Name proposed before the swimmer identifies himself |
 | Assault and wrist | E21 W99–218, S2–4 | Two advances between blows, likely Trust |
 | Offer and reply | E21 W229–284, S4 | Cultivation and the desired authority to remove |
@@ -1647,7 +1640,7 @@ X solves this immediate exchange by exiting its representational ontology. His u
 | Audience dispute and X | E22 W1050–1284, S39–48 | Competing voices and the grip on the image |
 | Pendant and grief | E22 W1292–1397, S49–51 | Paired gestures and surveillance |
 | Nice may fear a death like Smile’s | E22 S29, S37, E23 U33–33b, U36b–38 and E24 Z79 | Two exposures. A template for a later fear. |
-| Smile’s death in Liang’s qualification | E24 opening, motion audit §3.3 | Arbitration and rank three |
+| Smile’s death in Liang’s qualification | E24 W90–121, W136–147, [§6.3](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#63-who-is-being-cleaned-up) and [Z3](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#z3--the-people-who-read-the-papers) | Approval, third place and continuing objections |
 
 ---
 
