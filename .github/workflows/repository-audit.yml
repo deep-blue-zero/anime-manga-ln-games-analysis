@@ -81,9 +81,25 @@ jobs:
           if [[ "${AUDIT_BRANCH}" = "character-registry" && "${AUDIT_EVENT}" != "repository_dispatch" ]]; then
             audit_args+=(--discovery-branch-confinement)
           fi
-          python tools/validate_repository.py "${audit_args[@]}"
           mkdir -p "${MANGA_ANIME_TEST_TMP}"
-          python tools/audit_execution.py --snapshot commit --commit "${AUDIT_COMMIT}" --report-json "${RUNNER_TEMP}/test-timings.json"
+          run_tests() {
+            python tools/audit_execution.py --snapshot commit --commit "${AUDIT_COMMIT}" --scope auto --report-json "${RUNNER_TEMP}/test-timings.json"
+          }
+          scope="$(python tools/audit_execution.py --commit "${AUDIT_COMMIT}" --print-scope)"
+          if [[ "${scope}" = "content" ]]; then
+            # Neither check writes to the checkout, so they run side by side. Both must pass.
+            run_tests > "${RUNNER_TEMP}/tests.log" 2>&1 &
+            tests_pid=$!
+            python tools/validate_repository.py "${audit_args[@]}"
+            tests=0
+            wait "${tests_pid}" || tests=$?
+            cat "${RUNNER_TEMP}/tests.log"
+            test "${tests}" -eq 0
+          else
+            # The slow tests start validators of their own; beside this one they could exhaust the runner's memory.
+            python tools/validate_repository.py "${audit_args[@]}"
+            run_tests
+          fi
           # Markdown uses two trailing spaces as an intentional hard line break.
           git show --check --format= "${AUDIT_COMMIT}" -- . \
             ':(top,glob,exclude)**/*.md' \
@@ -113,9 +129,9 @@ jobs:
           import json
           import os
           from pathlib import Path
-          lines = ["### Audit execution", "", "All discovered regression tests remain mandatory.", ""]
+          lines = ["### Audit execution", "", "Tests deferred by a content-only change run in main's audit; all others are mandatory here.", ""]
           count_fields = ("tests_run", "failures", "errors", "skipped")
-          summary_count_fields = (*count_fields, "expected_failures", "unexpected_successes")
+          summary_count_fields = (*count_fields, "deferred", "expected_failures", "unexpected_successes")
           counts = {}
           for filename, label in (("audit-timings.json", "Archive validation"), ("test-timings.json", "Regression execution")):
               path = Path(os.environ["RUNNER_TEMP"]) / filename
@@ -135,7 +151,7 @@ jobs:
               if filename == "test-timings.json":
                   counts = {key: valid_counts[key] for key in count_fields if key in valid_counts}
                   if "tests_run" in counts and "skipped" in counts:
-                      lines.append(f"- Tests executed: {counts['tests_run']}; skipped: {counts['skipped']}.")
+                      lines.append(f"- Tests executed: {counts['tests_run']}; skipped: {counts['skipped']}; deferred: {valid_counts.get('deferred', 0)}.")
               rendered = json.dumps(report, sort_keys=True, indent=2)
               lines.extend([
                   "", f"<details><summary>{label} report ({filename}, {len(rendered.encode('utf-8'))} bytes)</summary>",

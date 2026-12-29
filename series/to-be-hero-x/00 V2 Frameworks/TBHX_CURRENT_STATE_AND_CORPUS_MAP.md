@@ -2,7 +2,7 @@
 series: TBHX
 artifact_type: corpus_map
 scope: E01-E24
-phase: 7
+phase: 9
 generation: V2
 status: canonical
 source_boundary: Chinese-original audiovisual Season 1, Episodes 1–24, prospectively frozen; canonical E24 credits-coda paratext audit included
@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-29
-revision: HISTORY-2026-12-29S
+revision: ARCHIVE-2026-12-29U
 character_evaluation:
   state: HOLD
   reason: The Season 1 V2 audiovisual review, synthesis and reconstruction are still revising the evidence for character assessments.
@@ -21,37 +21,39 @@ character_evaluation:
 
 ## 1. First-read status
 
-This is the canonical first-read routing surface for the active *To Be Hero X* V2 corpus.
+**Season 1 · Chinese original · E01–24.** This is the sole current map for the completed V2 analysis. To follow the original order of disclosure, go directly to [the episode route](#following-the-revelations). For a shorter route and examples of how to check a claim see [the reading order](#reading-order). The full argument and parts of this map disclose the ending.
 
 - **Generation:** V2 Chinese-original audiovisual reread.
 - **Primary evidence:** Mandarin dialogue/audio and visual form.
-- **Secondary witness:** aligned Japanese subtitles/dialogue.
-- **Governing frameworks.** [Analytical method](TBHX_V2_ANALYTICAL_METHOD.md), [synthesis architecture v1.6](TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md) (`STABILIZED`) and [character reconstruction method v1.0](TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md) (`STABILIZED` at the close of Phase 5). This is the sole current entrypoint under architecture §10.2. Any reader guide remains subordinate.
+- **Secondary witnesses.** Aligned Japanese captions, English Blu-ray subtitles including available SDH for the dub, and official naming sources. Check the edition and scene before transferring a time or a speaker label.
+- **Governing frameworks.** [Analytical method](TBHX_V2_ANALYTICAL_METHOD.md), [synthesis architecture v1.6](TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md) (`STABILIZED`) and [character reconstruction method v1.0](TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md) (`STABILIZED` at the close of Phase 5). This is the sole current entrypoint under architecture §10.2. Reader orientation is part of this map.
 - **Future authorized episode readings:** [Architecture §10.8](TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md#standing-team-for-a-future-episode-reading) assigns independent episode work and review. [Method §7](TBHX_V2_ANALYTICAL_METHOD.md#7-canonical-episode-document-structure) records their evidence and the principal’s reconciliation.
 - **Sequential readings:** **E01–E24 canonical / prospectively frozen**.
 - **Phase 5.** Four of four studies canonical. [Closure authorized](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md) at the stated evidence limits. Integrated on main through [#1219](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1219). The [audit on main](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52411415956) passed.
 - **Phase 6.** The unnumbered [comparative matrices](../04%20V2%20Evidence%20and%20Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md) connect 01–20 with the 145 current claims. The [closure checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE6_CLOSURE_CHECKPOINT.md) accepts the comparison at the limits in §15. Integrated on main in [#1223](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1223) with a successful [main audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52422311152).
-- **Phase 7.** The [second naming audit](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md#phase-7-evidence-routing-audit) is complete across E01–24. Integrated on main in [#1226](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1226) with a successful [main audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52435142029). See §15.2 for the [source and revision record](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_NAMES_AND_ORDER_CHECKPOINT.md). The crosswalk stays provisional until Phase 9.
-- **Document 21.** The [primary source locator and claim revision ledger](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#ways-in) connects all 145 master judgments to Season 1 passages. See §15.3 and the [checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_PRIMARY_LOCATORS_CHECKPOINT.md) for the route and its limits.
-- **Document 22 and Phase 7 closure.** [The history of the readings](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md) distinguishes the essay from the forty imports and the later tests. See §15.4 for the [closure decision and review of responsibilities](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_CLOSURE_CHECKPOINT.md).
+- **Phase 7.** The [second naming audit](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md#phase-7-evidence-routing-audit) is complete across E01–24. Integrated on main in [#1226](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1226) with a successful [main audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52435142029). See §15.2 for the [source and revision record](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_NAMES_AND_ORDER_CHECKPOINT.md). The [release audit](../99%20V2%20Archive%20and%20Delivery/DELIVERY_AUDIT.md) records the subsequent freeze.
+- **Document 21.** The [primary source locator and claim revision ledger](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#ways-in) connects all 145 master judgments to Season 1 passages. See §15.3 and the [checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_PRIMARY_LOCATORS_CHECKPOINT.md) for the route and its limits. Integrated on main through [#1231](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1231) with a successful [main audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52453234000).
+- **Document 22 and Phase 7 closure.** [The history of the readings](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md) distinguishes the essay from the forty imports and the later tests. See §15.4 for the [closure decision and review of responsibilities](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_CLOSURE_CHECKPOINT.md). Integrated on main through [#1234](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1234) with a successful [main audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52455269345).
+- **Phase 8.** [What a rescue leaves behind](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md) is the continuous Season 1 synthesis. [Closure authorized](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE8_CLOSURE_CHECKPOINT.md) at the stated source limits. See §15.5 for the argument, scope and evidence notes. Integrated on main through [#1241](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1241) with a successful [main audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52476274395).
+- **Phase 9.** [Closure authorized](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE9_CLOSURE_CHECKPOINT.md) for the retrospective study at its recorded limits. The Season 1 analysis and [name crosswalk v3.1](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md) are frozen for this edition. See the [inventory and word counts](../99%20V2%20Archive%20and%20Delivery/CORPUS_MANIFEST.md), [checks and exclusions](../99%20V2%20Archive%20and%20Delivery/DELIVERY_AUDIT.md) and [checksums](../99%20V2%20Archive%20and%20Delivery/SHA256SUMS.txt). §17 explains how to identify a published copy.
 - **Evidence for 17–20.** Original-speed listening, timed picture samples and native frame returns support the E01–E24 decisions in §14. The [114 tests](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md#disposition-of-the-evidence-questions) yielded 171 decisions across 49 groups of questions. Five decisions are `OPEN`. See the individual rows for the additional limits on otherwise supported claims. The character reference inherits those limits. See [the speaker and state corrections](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_SPEAKERS_AND_STATE_BOUNDARIES_CHECKPOINT.md) for E01, E03, E14 and the watcher in E21.
 - **Completed in Phase 5.** [17 on Mandarin wording, address and Japanese reference](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md), [18 on visual form](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/18_VISUAL_FORM_ANIMATION_MODES_COLOR_EDITING_SCREENS_AND_SPECTACLE.md) and [19 on music, sound and delivery](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md). See also [20 on behavior and speech in different situations](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md), the [evidence](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md) and the [retrospective challenges](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md). For intervals and exclusions see 19 §16 and [the acceptance record](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_18_19_VISUAL_AND_ACOUSTIC_FORM_CHECKPOINT.md).
 - **Phase-4 progress:** **5/5 complete / formally closed**.
 - **Completed Phase-4 systems/thematic syntheses:** **Documents 01–05 canonical** — narrative architecture; Trust/Fear social ontology; heroism/legitimacy/dignity/coercion; institutions/political economy; and public narrative/branding/celebrity/myth/collective belief.
-- **Phase-3 specialist progress:** **11/11 complete / formally closed**. The additional literary review in §14 records 27 of 27 [individual portraits complete at the Season 1 boundary](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md). The next role review can reopen a decision.
+- **Phase-3 specialist progress:** **11/11 complete / formally closed**. The additional literary review in §14 records 27 of 27 [individual portraits complete at the Season 1 boundary](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md). The final review is in the [Phase 9 checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE9_CLOSURE_CHECKPOINT.md#responsibilities).
 - **Phase 2:** **closed** after all longitudinal ledgers, claim-confidence stabilization, the dispositions of the forty imports, and the canonical closure checkpoint.
 - **Phase 3:** **closed** under `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`; all eleven architecture-defined character/relationship specialists are canonical, totaling 157,330 current whitespace-delimited words.
 - **Phase 4:** **closed** under `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md`; all five architecture-defined system/thematic syntheses are canonical, totaling 64,300 current whitespace-delimited words.
 - **Current claim authority:** Part I of `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`, containing 145 canonical `P2-CR-*` keys.
 - **Completed Phase-3 specialists:** **06 revision 1.7 + 07 + 08 + 09 + 10 + 11 + 12 + 13 + 14 + 15 + 16**. Specialist 06 separates Lin’s cooperation, the reports of two deaths and the E24 dual entry; 07–15 stabilize the individual and paired character clusters; Specialist 16 closes the sequence by establishing **answerable interdependence** as the cross-arc relational standard across testimony, kinship, mentorship, care, rivalry, alliance, public recognition, and survivable separation.
-- **Next permitted work.** Phase 8, the continuous Season 1 argument. Use the claim and source routes below. Check the current branch audit before further publication. Integration is a separate decision. Character evaluation remains on hold.
-- **Active evidence intake:** `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` under `04 V2 Evidence and Revision` now indexes 16 permanent packets: existing E11-001 and four E05–E07 entries, ten remaining-arc entries, and the paired E09/E24 coin-donor entry `TBHX-AV-E09-001`. The [remaining-arcs checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md) records ten matrices, seven supplemental reports, exact inputs, current revisions and outstanding source debts; the [E05–E07 checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_GEMINI_AV_INTEGRATION_CHECKPOINT.md) retains its historical tranche receipt.
+- **Next permitted work.** Verify the published revision and deliver or retrieve the matching analysis archive. No further analytical phase is scheduled. Preserve the release. A correction needs an authorized, separately recorded revision. The original reason for the character hold remains in the header. The hold continues pending owner closeout. This freeze grants no capability grade, discovery change, new reading or extension of the source boundary.
+- **Targeted evidence.** `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` under `04 V2 Evidence and Revision` now indexes 16 permanent packets: existing E11-001 and four E05–E07 entries, ten remaining-arc entries, and the paired E09/E24 coin-donor entry `TBHX-AV-E09-001`. The [remaining-arcs checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md) records ten matrices, seven supplemental reports, exact inputs, current revisions and the debts at that date. The [E05–E07 checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_GEMINI_AV_INTEGRATION_CHECKPOINT.md) retains its historical receipt. Read both with the subsequent decisions in §14.
 - **V1 status.** Historical. See [the disposition ledger](../02%20V2%20Longitudinal%20Ledgers/V1_TO_V2_REVISION_LEDGER.md) and [22 by import](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md#the-forty-imports).
 - **Later TV source:** none inside the currently supplied 24-episode Season-1 corpus.
 
 Phase-1 episode bodies remain immutable prospective readings. Later knowledge routes through longitudinal ledgers, claim-revision surfaces, specialist synthesis, and evidence indexes rather than silently rewriting what each episode established at its original boundary.
 
-**Repository authority.** The current study and reference metrics in §§12–15 use the Git files in this revision, including front matter. Older completion receipts and Drive identifiers retain their historical meaning. The [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) receipt describes the analysis at its own revision. For the subsequent corrections see §14. A change on a series branch has branch authority. Integrated authority requires verification on main. For publication, require a successful Repository integration audit on the exact head and, after merge, verify the change and audit on main.
+**Repository authority.** Current measurements in §§12–15 include front matter. Dated totals describe the named revision. The release manifest gives the figures for this edition. Older completion receipts and Drive identifiers retain their historical meaning. The [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) receipt describes the analysis at its own revision. For the subsequent corrections see §14. A change on a series branch has branch authority. Integrated authority requires verification on main. For publication, require a successful Repository integration audit on the exact head and, after merge, verify the change and audit on main.
 
 ## 2. Authority hierarchy
 
@@ -66,19 +68,24 @@ Use sources in this order:
 7. **Phase-4 system/institution/thematic syntheses** for mature cross-system argument, subordinate to the same evidence, ledger, and claim authorities.
 8. **Phase-5 language/audio/visual-form/character-modeling syntheses** for formal, linguistic, performance, and evidence-bounded reconstruction integration within their stated audition/source boundaries.
 9. [22](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md), the [V1 revision ledger](../02%20V2%20Longitudinal%20Ledgers/V1_TO_V2_REVISION_LEDGER.md) and the earlier essay for intellectual history.
+10. [Full series synthesis](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md) for the retrospective argument. Use its [numbered notes](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md#evidence-by-section) to recover evidence and competing interpretations.
 
 Dates, filenames such as “definitive,” and upload recency do not override explicit authority metadata.
 
-## 3. Canonical Drive architecture
+<a id="3-canonical-drive-architecture"></a>
+
+## 3. Corpus directories
+
+The directory names go back to Drive. Git governs the analysis. Older fields labeled “Drive URL” now contain repository-relative paths from this map. Drive IDs are historical references. The Drive copy of a manuscript or an early intake record can predate substantial corrections.
 
 - `00 V2 Frameworks` — method, character reconstruction method, source profile, synthesis architecture, bundle catalog, this corpus map.
 - `01 V2 Episode Deep Readings` — frozen E01–E24 readings and phase handoffs.
-- `02 V2 Longitudinal Ledgers` — stabilized Phase-2 topical and revision authority; mutable only through explicit evidence-backed updates.
+- `02 V2 Longitudinal Ledgers` contains the topical and claim records at the close of the analysis.
 - `03 V2 Specialist Syntheses` contains the character, relationship, system, thematic, language, visual, acoustic and behavioral studies for Phases 3–5. See §§12–14 for scope and receipts.
-- `04 V2 Evidence and Revision` holds the motion and targeted AV audits, the claim transitions, the live name crosswalk, the reconstruction evidence and validation records and the unnumbered comparative reference.
-- `05 V2 Full Series Synthesis` — final continuous argument after specialist stabilization.
+- `04 V2 Evidence and Revision` holds the motion and targeted AV audits, the claim transitions, the frozen name crosswalk, the reconstruction evidence and validation records and the unnumbered comparative reference.
+- `05 V2 Full Series Synthesis` holds [the continuous argument](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md).
 - `90 V1 Historical Analysis` — superseded/historical V1 corpus.
-- `99 V2 Archive and Delivery` — checkpoints, manifests, checksums, immutable release packages.
+- `99 V2 Archive and Delivery` holds text receipts, the manifest, the delivery audit and checksums. The release ZIP belongs in the corresponding Drive archive.
 
 ## 4. Phase 1 closure
 
@@ -196,7 +203,9 @@ The joint Tranche-02A ethical test is:
 Checkpoint:
 - `TBHX_V2_PHASE2_T02A_PERSONHOOD_PUBLIC_NARRATIVE_CHECKPOINT.md`
 
-## 6. Current live longitudinal infrastructure
+<a id="6-current-live-longitudinal-infrastructure"></a>
+
+## 6. Longitudinal records
 
 ### Phase-2 stabilized through current tranche
 
@@ -207,8 +216,8 @@ Checkpoint:
 - `INSTITUTIONS_MEDIA_RANKINGS_AND_POLITICAL_ECONOMY_LEDGER.md`
 - `CHARACTER_RELATIONSHIP_AND_RECOGNITION_LEDGER.md`
 - `CHINESE_LANGUAGE_VOICE_AND_NAMING_LEDGER.md`
-- [Name and localization crosswalk](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md) v3.0, both E01–24 audits complete, `active_provisional` until Phase 9
-- `VISUAL_AUDIO_MOTIF_AND_FORM_LEDGER.md` — T03B stabilized; remains mutable and now includes post-T03B targeted AV proposition `P2-VF-21` for Queen's post-X collapse
+- [Name and localization crosswalk](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md) v3.1, canonical and frozen after two E01–24 audits
+- `VISUAL_AUDIO_MOTIF_AND_FORM_LEDGER.md` — T03B with later revisions, including post-T03B targeted AV proposition `P2-VF-21` for Queen's post-X collapse
 - `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md` — current V2 claim authority; 145 `P2-CR-*` master claims plus preserved episode-local claim history
 - [The V1 revision ledger](../02%20V2%20Longitudinal%20Ledgers/V1_TO_V2_REVISION_LEDGER.md) gives the forty primary decisions. Part II preserves the earlier working notes. [22](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md) checks their attribution.
 
@@ -219,14 +228,16 @@ Checkpoint:
 - `TBHX_V2_PHASE2_CLOSURE_CHECKPOINT.md` is canonical;
 - Phase 2 is closed and Phase 3 is authorized under the closure checkpoint's entry conditions.
 
-### Specialist/supporting live artifacts
+<a id="specialistsupporting-live-artifacts"></a>
+
+### Specialist and supporting records
 
 - `06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md` — first canonical Phase-3 character monograph; Lin Ling / Original Nice / Nice office / Xiao Yueqing–Moon
 - `TBHX_X_REPRESENTATIONAL_SOVEREIGNTY_LEDGER.md`
 - `TBHX_V2_E18-E24_CLAIM_REVISION_LEDGER.md`
 - episode-specific visual and motion audits
 - `TBHX_V2_LIBRARY_BUNDLE_CATALOG.md`
-- `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` — active post-freeze targeted clip/still intake and revision-routing surface
+- `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` records the targeted clips and stills received after the prospective freeze, with the routes to subsequent revisions.
 - `Targeted AV Evidence/TBHX_E11_QUEEN_X_AFTERMATH/` — first preserved media packet; Queen vs X and immediate aftermath
 ## 7. Phase 2 Tranche 02B — institutions + relationships — complete
 
@@ -305,7 +316,7 @@ The first systematic E01–E24 crosswalk audit is complete. Current high-impact 
 - FOMO representative source addresses → official English **Zac**, while the source legal name remains open;
 - `大小强` → duo identity **The Johnnies**.
 
-The crosswalk governs current name resolution. Its second audit precedes the Phase 9 archival freeze. The prospective episode bodies retain their earlier terminology.
+The crosswalk governs current name resolution. Phase 9 preserves the findings of the second audit. The prospective episode bodies retain their earlier terminology.
 
 Checkpoint:
 - `TBHX_V2_PHASE2_T03A_LANGUAGE_NAMING_CHECKPOINT.md`
@@ -347,7 +358,9 @@ T03B recorded a limited set of sound and performance findings. The subsequent [s
 Checkpoint:
 - `TBHX_V2_PHASE2_T03B_VISUAL_AUDIO_FORM_CHECKPOINT.md`
 
-### Post-T03B targeted audiovisual evidence layer — active
+<a id="post-t03b-targeted-audiovisual-evidence-layer--active"></a>
+
+### Post-T03B targeted audiovisual evidence
 
 The [targeted AV ledger](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md) routes evidence supplied after the prospective freeze. `04 V2 Evidence and Revision/Targeted AV Evidence/` identifies the packets. Git holds analytical records and references. Use the external evidence collection for the clips, stills and derived images. Retain the frozen episode body when a later return changes a reading.
 
@@ -1096,7 +1109,7 @@ Phase 4 establishes:
 
 ## 14. Phase 5 status — language, audio, visual-form, and character-modeling synthesis
 
-[Phase 5 closure](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md) records the four canonical studies, **167,933 words** in 17–20, and the [claim limits by debt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md#disposition-of-the-evidence-questions) for the 171 decisions. The 27 additional portraits and the supporting records for 20 are counted separately. The [review of responsibilities](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md#review-of-responsibilities-at-closure) includes the literary reassessment. Earlier receipts retain what was available at each review. The last table gives the scope and limits of each person’s profile.
+[Phase 5 closure](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md) records the four canonical studies, **167,933 words** in 17–20 at that date, and the [claim limits by debt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md#disposition-of-the-evidence-questions) for the 171 decisions. After the Phase 7 changes to 17 the four contain **168,557 words**. All twenty numbered studies together contain **390,187 words**. The 27 additional portraits and the supporting records for 20 are counted separately. The [review of responsibilities](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md#review-of-responsibilities-at-closure) includes the literary reassessment. Earlier receipts retain what was available at each review. The last table gives the scope and limits of each person’s profile.
 
 | Text | Bytes | Words | SHA-256 |
 | --- | --- | --- | --- |
@@ -1168,17 +1181,21 @@ Begin with the answer a television gives for Lin. For song returns and voices lo
 - **Current length:** 22,675 whitespace-delimited words
 - **Claim routing:** 104 resolved `P2-CR-*` keys
 
-### Naming/localization crosswalk — Phase-5 pass complete, not frozen
+<a id="naminglocalization-crosswalk--phase-5-pass-complete-not-frozen"></a>
 
-The [crosswalk](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md) reached **v3.0** in Phase 7.
+### Naming and localization crosswalk · frozen at v3.1
 
-- **Drive ID:** `1XU_L2r5wsDW9g-lWboaFlw3GvgbKmzb5`
-- **Status:** `active_provisional`
-- **Size** 126,829 bytes, 16,629 words
+The [crosswalk](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md) reached **v3.0** in Phase 7. Phase 9 freezes the same findings as **v3.1**.
+
+- **Earlier Drive copy.** `1XU_L2r5wsDW9g-lWboaFlw3GvgbKmzb5`
+- **Status** `canonical`, frozen for this edition
+- **Size** 127,886 bytes, 16,730 words
 - **Rows** 107
-- **SHA-256:** `47da49dda93ead06b3a1cc6ae4c7e180576d5e10cc06100b0273d335f413296a`
+- **SHA-256** `e1f057d4715be1c7fc5fe9b04dd5dfea5532648980da05eadecb4c457e580ed0`
 
-The Phase 5 pass distinguished semantic completion, interpretive sharpening, independent localization and changes of emphasis in Japanese. Phase 7 checks the English DB SDH separately and links each episode to the Mandarin record, the relevant studies and the differences between editions. Preserve the open forms until new evidence permits a decision. The archival freeze belongs to Phase 9.
+The Phase 5 pass distinguished semantic completion, interpretive sharpening, independent localization and changes of emphasis in Japanese. Phase 7 checks the English DB SDH separately and links each episode to the Mandarin record, the relevant studies and the differences between editions. Preserve the open forms until new evidence permits a decision. A spelling left open in this release requires evidence and a subsequent revision to change.
+
+The freeze fulfills the condition recorded in [P2-CR-L07](../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#77-mandarin-language-naming-and-register). [Part I §12](../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#name-authority-at-release) records the change of status. Read the provisional language in [17 §41](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md#41-the-crosswalk-audit-and-its-additions) and the E13–14 evidence notes as the state at those earlier passes. The open names stay open.
 
 ### Evidence for the Phase 5 comparisons
 
@@ -1197,7 +1214,7 @@ Full-season Gemini handoff receipt: **COMPLETE — eleven supplied arc bundles**
 
 For a worked example follow the personal name in [P04](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p04-yang-cheng--e-soul) from the rescue to the car and compare [P19](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p19-shang-chao). Then change who knows the identity under the helmet. The model gives a reason to expect a different answer without turning the new situation into an event. Keep the [literary study](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/07_YANG_CHENG_ESOUL_POMELO_AND_INHERITED_HEROISM.md) for the longer history of that name.
 
-Use the revision lines in §§12–14 for current metrics. Original completion checkpoints retain their historical metrics. The E09/E24 paired-source donor question remains settled for identity. The remaining gates are in architecture §§10.3–5.
+Use the revision lines in §§12–14 for current metrics. Original completion checkpoints retain their historical metrics. The E09/E24 paired-source donor question remains settled for identity. For the dependencies and decisions see architecture §§10.3–5.
 
 ### Architecture v1.5 and the character reconstruction method (2026-10-25)
 
@@ -1208,7 +1225,7 @@ The October amendment established the following identities and dependencies at v
 - **Governing method for Document 20:** [`TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md`](TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md) v1.0, adapted from the opt-in generic reconstruction method. It binds models to `Subject@State` with knowledge-state tables, separates subject/office/presentation/attribution, keeps Mandarin text evidence apart from lane-bounded performance evidence, requires ordinary-life sampling, types negative constraints, and labels validation as retrospective unless a blind or prospective design applies. Phase-3 monographs remain the literary authority; Document 20 is a derived reference; predictions are never canon. Neither the method nor Document 20 assigns the global evaluator's tiers or edits the capability or discovery registries.
 - **Evidence and authority states:** acquired, producer-reported, independently verified, accepted claim, synthesis complete, closure authorized and integrated are distinct (architecture §10.4). Possession of the Gemini bundles is acquisition, not certified audiovisual coverage.
 - **Completion gates:** Documents 18–20 need source-appropriate evidence for their load-bearing claims, not a fresh uninterrupted audition of all twenty-four episodes; each named debt blocks only the claim classes it names; protected metaphysical questions are not closure blockers (architecture §10.5).
-- **Phase 9:** no second status-bearing map. Phase 9 either adds reading order to this file or writes an optional subordinate `05 V2 Full Series Synthesis/00_READER_GUIDE_AND_READING_ORDER.md` that carries no status.
+- **Phase 9.** Reading order in §17 of this map. The release records have no independent status authority.
 
 No Document 18–20 drafting, Phase-5 closure or Phase 6–9 work is initiated by this amendment.
 
@@ -1326,7 +1343,7 @@ In [J21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2
 
 At the specialist review of 28 December 2026 the question for each person was whether an account of **their own choices** would do more than describe a job, a power or an effect on a lead. Compare what they do with different people or when an expectation fails. Look for an instance that would embarrass a plausible first account. One encounter can suffice. A second edit of it supplies another view, never a second occasion.
 
-This is the mutable record for the project under the repository's self-contained monograph standard (§5.5.1 and §10). It covers the admitted Mandarin season at the retrospective boundary of 18–19. Numbers after names omit the NM- prefix in the [provisional crosswalk](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md). Numbers in the first column link to the existing works in §12. LL through Z use the source routes above, including FM in the E01–04 audit. S followed by a number in the evidence column means an E21–22 return. Read with the latest amendments in Part I of the claim register.
+This section records the final review for this edition under the repository's self-contained monograph standard (§5.5.1 and §10). It covers the admitted Mandarin season at the retrospective boundary of 18–19. Numbers after names omit the NM- prefix in the [crosswalk](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md). Numbers in the first column link to the existing works in §12. LL through Z use the source routes above, including FM in the E01–04 audit. S followed by a number in the evidence column means an E21–22 return. Read with the latest amendments in Part I of the claim register.
 
 **Reassessment.** The last column identifies the largest uncertainty and the specific evidence that would call for another look. In every group, reopen a decision if a material correction changes a person's identity, agency, history, relationships or speech. Carry the earlier finding as `REASSESS_AFTER_REVISION` until resolved. Recheck for newly differentiated people at the role reviews. A person absent from the review has no implied result.
 
@@ -1570,13 +1587,23 @@ For X's finger snap in the E22 rescue, try [19:24.397](../04%20V2%20Evidence%20a
 
 Start in [22](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md#the-object-of-a-correction) for the argument or [the comparison](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md#the-forty-imports) for a V1 line. For example, [027](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md#hyp-027) distinguishes the boast about double repayment from what can be measured. [028](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md#hyp-028) distinguishes a grievance about missing photographs from the loss of family time. [029](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md#hyp-029) names FOCUS at the call, the drones and the report. Follow the links in each row for evidence. For editorial history consult [the versions](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md#what-the-revisions-actually-changed), [the revised ledger](../02%20V2%20Longitudinal%20Ledgers/V1_TO_V2_REVISION_LEDGER.md#reading-the-ledger-after-the-source-checks) and [the change to §8](../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#revisions-to-the-history-of-claims). All 145 master entries remain in force.
 
-The [Phase 7 receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_CLOSURE_CHECKPOINT.md) records the distinct functions of the crosswalk, 21 and 22, the limits inherited from the AV and character work and the review before the final argument. The [branch audit for 21](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52446765961) passed at `cfacc50f1e097db66536e86b21de5e0a8b62c587`. The receipt records acceptance of 22 at its stated scope. Consult Git for the subsequent integration record.
+The [Phase 7 receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_CLOSURE_CHECKPOINT.md) records the distinct functions of the crosswalk, 21 and 22, the limits inherited from the AV and character work and the review before the final argument. The [branch audit for 21](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52446765961) passed at `cfacc50f1e097db66536e86b21de5e0a8b62c587`. The [final branch audit for 21](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52451951994) and [branch audit for 22](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52453557899) passed. See §1 for the two integrations.
 
 | Text | Bytes | Words | SHA-256 |
 | --- | --- | --- | --- |
 | [22 · Revision and confidence audit](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md) | 105,559 | 8,117 | `3d0ec20c3fc33c8338042453709011ef907241367db1c4317243a381a8e26d0b` |
 | [V1 revision ledger](../02%20V2%20Longitudinal%20Ledgers/V1_TO_V2_REVISION_LEDGER.md) | 140,051 | 18,995 | `5acfd723cf89ef8d33e8b9bd3ca694d4cda8a84cbf5613c4c90de386ebae2ed0` |
-| [Claim register](../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md) | 216,262 | 31,320 | `107a05dfad042aaaaf4595e00413a4bc4a85704c80a6bca192ef626e7293353d` |
+| [Claim register · release status in L07](../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md) | 217,187 | 31,405 | `144a247dd5fad9a7630df2ecb5d2d17cb933ae1d4a8209bcff600192ea84a5b3` |
+
+### 15.5 What survives a rescue
+
+The [Season 1 argument](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md) starts with Xiao’s suitcase and a question Lin cannot finish answering. It asks what happens when one person takes over another’s work. Compare [Firm Man’s farewell](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md#part-3), [Yang’s victory](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md#part-5), [Little Johnny’s choice](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md#part-14) and [X’s answer](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md#part-22). The chance to leave and the chance to get an answer from a particular person can depend on very different arrangements.
+
+This is retrospective criticism. The [notes](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md#evidence-by-section) follow [21](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md) to the individual records, with the claim register retaining authority. The motion and sound limits in §14 and the questions above still apply. The [Phase 8 receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE8_CLOSURE_CHECKPOINT.md) records the independent readings, corrections and decision. The coda remains paratext. See §17 for the release.
+
+| Text | Bytes | Words | SHA-256 |
+| --- | --- | --- | --- |
+| [Season 1 synthesis](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md) | 283,383 | 28,484 | `70f90bc8066222d26ada460de3d583d90f9e29607a24023cf0a23fcc253da592` |
 
 ## 16. Retrieval route
 
@@ -1604,6 +1631,38 @@ For current analysis:
 19. for a comparison across cases, use the [matrices](../04%20V2%20Evidence%20and%20Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md) and §15, then return to the linked specialist and the individual claim before transferring an interpretation.
 20. to check a judgment in a particular scene, follow [Document 21](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md) to the episode, any later evidence and the primary source.
 21. to check a claim attributed to V1, consult [22](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md), then follow its line references to the original essay.
+22. for the continuous season argument, start at [the suitcase](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md) and use a numbered note to return to the relevant studies.
 
 `To Be Hero X Understanding.txt` is historical provenance only. Do not use V1 as current authority merely because it offers a convenient full-series summary. Do not let a specialist or comparison override a narrower evidence or ledger classification.
 
+<a id="reading-order"></a>
+
+## 17. How to read this edition
+
+### A short route through the argument
+
+Begin with [Xiao Yueqing at the door](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md#part-1). Lin Ling has taken on someone else’s work. Where does that leave her? Read on through [Firm Man’s farewell](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md#part-3), [Yang Cheng’s victory](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md#part-5) and [Little Johnny’s offer to cover Ghostblade](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md#part-14). Each puts a different price on letting one person stand in for another. At [the end of X’s working day](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md#part-22), return to the suitcase. Who has had a chance to leave, and who is still waiting for an answer?
+
+Each raised number leads to [notes for that section](../05%20V2%20Full%20Series%20Synthesis/TBHX_FULL_SERIES_SYNTHESIS.md#evidence-by-section). The return link takes the reader back to the argument. For a shorter comparison try [the matrices](../04%20V2%20Evidence%20and%20Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md) and then the [questions that remain open](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#open-questions).
+
+### Following the revelations
+
+For the order in which information first becomes available, read the episode bodies from [E01](../01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E01_DEEP_READING.md) to [E24](../01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E24_DEEP_READING.md) alongside the corresponding episodes. Stop before any retrospective addendum. The [chronology](../02%20V2%20Longitudinal%20Ledgers/BROADCAST_ORDER_AND_DIEGETIC_CHRONOLOGY_LEDGER.md), [study of perspective](../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/01_NARRATIVE_ARCHITECTURE_CHRONOLOGY_PERSPECTIVE_AND_RECONTEXTUALIZATION.md) and [relationships](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md) make most sense afterwards. The [credits sequence](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_E24_CREDITS_CODA_MOTION_AUDIT.md) has its own evidentiary limits. An image there need not record an event in the story.
+
+To follow one character, start with the literary studies in §12 or the [index of people](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#people). Compare [how someone addresses another person](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md), [where they stand](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/18_VISUAL_FORM_ANIMATION_MODES_COLOR_EDITING_SCREENS_AND_SPECTACLE.md) and [what can be heard](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md). For a possible response in a new situation, read [the profile](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md) alongside its [evidence](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md) and [tests](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md). Check what the person could know at that moment. A behavior seen once may be a choice that the situation made possible.
+
+### Checking a claim
+
+**A name.** In [E05 at 11:39.500 WEB](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-05f) the announcer introduces Shang Chao as the third invited judge. Try NM-015 in the [crosswalk](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md#5-audited-crosswalk-through-e24), then check [the panel](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-05g) and [the later return to the decision](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-07n). The return identifies Yan Mo’s intervention. Shang Chao’s individual vote remains unknown.
+
+**A sound.** Compare [Nice disappearing](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-22t) and [X upside down](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-22v). In the first view the hand is hidden. In the second the fingers flick. [The two clocks](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#how-to-read-a-point) and [the sound comparison](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#six-matches-to-a-finger-snap) explain what the resemblance can establish. [M16](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#judgment-m16) gives the limit on any general rule.
+
+**An omission.** Follow [Xinya’s call](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-23i), [the news crawl](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-23x), [the exchange at the podium](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#u35--who-did-it) and [A-Hu’s first answer](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-23z), then read [the history of that claim](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md#what-passes-for-a-report). In Mandarin, who puts the rumour of a single-handed victory to A-Hu? What does he confirm? Check whether the crawl has already left out Xinya’s name.
+
+The short keys in the notes open [21](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#master-judgments). Follow the link from a key to the relevant family in [Part I](../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md). Search there for the full key, for example `P2-CR-M16`, to find the governing formulation. Follow a scene number for an edition, a time and a return to the evidence. The [packet ledger](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md) records targeted returns. A nearby still helps locate the passage. Check timing and delivery in the specified stream.
+
+### Identifying the edition
+
+**ARCHIVE-2026-12-29U.** Read [the inventory](../99%20V2%20Archive%20and%20Delivery/CORPUS_MANIFEST.md) with the [delivery audit](../99%20V2%20Archive%20and%20Delivery/DELIVERY_AUDIT.md) and [closure record](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE9_CLOSURE_CHECKPOINT.md). Verify [the file list](../99%20V2%20Archive%20and%20Delivery/SHA256SUMS.txt) from the title directory. The external delivery receipt identifies the release commit, its audit and the archive hash. That receipt travels separately to avoid making a file certify its own bytes.
+
+This page states the editorial decision at the revision shown. For integration require the same title tree on main and a successful repository audit there. Later administrative action and any authorized successor must remain distinguishable from this edition. In particular, the character assessment hold recorded above is for the owner to resolve.
