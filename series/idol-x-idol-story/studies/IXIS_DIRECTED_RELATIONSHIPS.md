@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_DIRECTED_RELATIONSHIPS
 artifact_type: specialist_study
 generation: IXIS-G1
-version: "1.3"
+version: "1.4"
 status: canonical
 authority_scope: "What one person holds about another, to whom she says it, and what follows, in seven principal relationships at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -261,7 +261,7 @@ Anon has supplied a kindly ground: they sang with me because we wanted to. It ha
 
 If acts were enough, the star match should have freed Hitoe from her measure. In V12, shortly before the fourth assessment, she tells Suzu what frightens her: however hard she works, she may never become an idol 「律やミミ助みたいな」 / 「人から愛されるような」 ("like Ritsu or Mimisuke, / whom people love", V12 i0181 P1). What Ritsu said by the hedge would answer at least half of this, if she heard it (EVALUATION). Suzu gives an answer from the seat of the fan: the idol should look at the hundred who support her and not at the other's thousand (V12 i0182). Hitoe hears for once an answer to the fear itself. What becomes of it the volumes do not show.
 
-Ritsu too tells somebody else. To her team she admits that she had not believed in Monaka's trio, 「全然信じてなかったんだなー」 ("I didn't believe in them one bit, did I", V12 i0160 P3), and that she had "muted", without saying what, because she could not bear to see juniors vanish again (P5). That she closed herself against that pain is INFERENCE, MODERATE. Hitoe is in the room and learns something about her. That Ritsu has been her goal since her first day, and is now the measure of her fear, Hitoe does not say to her on that evening either.
+Ritsu too tells somebody else. To her team she admits that she had not believed in Monaka's trio, 「全然信じてなかったんだなー」 ("I didn't believe in them one bit, did I", V12 i0160 P3), and that she had "muted", without saying what, because she could not bear to see juniors vanish again (P5). That the word means an inner act, and that she closed herself against such a sight, is INFERENCE, LOW to MODERATE. Hitoe is in the room and learns something about her. That Ritsu has been her goal since her first day, and is now the measure of her fear, Hitoe does not say to her on that evening either.
 
 ## 9. Aria, Tsubasa and their father
 

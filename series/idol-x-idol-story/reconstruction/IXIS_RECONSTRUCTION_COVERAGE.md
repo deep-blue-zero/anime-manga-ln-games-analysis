@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_RECONSTRUCTION_COVERAGE
 artifact_type: reconstruction_readiness_record
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "What the character models at V12 cover, how they were tested and where they end; no findings about the work and no grade of any model"
 subject: "Eighteen persons with a model, three with a portrait and no model, seventeen with neither"
@@ -126,7 +126,9 @@ Each tester accepted a model in a certain wording. The following places were edi
 
 The testers also proposed corrections of the portraits. The same integrator checked them against page notes, in one case against the page itself. They were entered in eleven portraits and in one row of the person ledger (IXIS-PCR-0125). Differences of weight or forecast in which no page speaks against the portrait were left as they are. An independent reader has since compared these changes with the page notes, opened one page (V11 i0016) and found no error.
 
-**At the final validation** these places were edited: **Hitoe** and **Koyuki**, relation to the portrait, two expectations each that differ and had not been declared; **Koyuki**, one locator and the words on the orders of rank; **Aria**, section 4, and evidence map, row E48, the sender of the letter as an inference; **Ritsu**, sections 9 and 12, what Aria promised her and the missing object of "muted"; **Urara**, front matter, the first day of the festival in place of its eve; **Kaede**, evidence map, row KD35, and **Koyuki**, evidence map, row C04, what the page shows. No rule, outcome or verdict was touched. No reader has seen these edits.
+**At the final validation** these places were edited: **Hitoe** and **Koyuki**, relation to the portrait, two expectations each that differ and had not been declared; **Koyuki**, one locator and the words on the orders of rank; **Aria**, section 4, and evidence map, row E48, the sender of the letter as an inference; **Ritsu**, sections 9 and 12, what Aria promised her and the missing object of "muted"; **Urara**, front matter, the first day of the festival in place of its eve; **Kaede**, evidence map, row KD35, and **Koyuki**, evidence map, row C04, what the page shows. No rule, outcome or verdict was touched. One independent reader has since compared these edits with the page notes and found no error.
+
+The rest of this section was added after that reading, and nobody has read it independently. One place was left as it is: the [validation record of Aria](IXIS_ARIA_VALIDATION.md), row A2, still calls the name on the letter her mother's without a limit, because it is the record of a test; what holds is the wording of the model and the map, INFERENCE.
 
 ## 6. Agreement between the models
 
