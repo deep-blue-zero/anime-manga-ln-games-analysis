@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.33"
+version: "2.34"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,8 +13,8 @@ authority_scope: "Directed team state, authority and effects, whose knowledge is
 source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen terminal."
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
-last_updated: 2026-12-28
-basis_commit: "589c1a05145a8adc4d97232b3e23ec53eb4d765a"
+last_updated: 2026-12-29
+basis_commit: "fd8a867bdd57e0e5bacc287764a9b0c90f1a7d3a"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -1520,3 +1520,131 @@ Each of the six readers returned to the revisions. The rechecks retained the dec
 The [common procedure](#scope-of-the-new-work) applies at model version 1.0. The source and approved literary basis remains `953248b16177824f14783eba00a615948aaddcb3` through the Japanese V07. The [guide to these accounts](models/ITEM_V07_MODELS_CITY.md#reading-the-sixteen-accounts) gives prior exposure and the limits on use in each entry. Earlier reviews and examples visible after independent selection carry no predictive credit. For the two jobs involving Hanatsuyu the editor prepared the account from Japanese and a contributor’s reading. The contributor lacked the portrait. The separate source examiner worked without it or the comparison sketch.
 
 The two common documents advance to 1.2 from the versions at `6bff9ed6eb6a4210593d30d5bf785bd58babf567`. Keep the speaker limits with the short accounts when checking them. Only the prose before the source note goes forward for the comparison. No change of roster follows. Fifteen further proposals remain in preparation. The editor has not opened the new questions or their supporting records. No evidence of predictive performance follows from the source checks.
+
+## Work and its price
+
+At the festival B got the others to divide up the work. She got the last choice. The narrator called the exchange routine. Whether B could be counted on to start it is a different matter. What she wanted of Kinuhata also changed. For a while she wanted her guessing. Near the end B was asking the questions (V05/07.28–35, V05/07.164–192, V05/07.195–225, V05/07.376–405).
+
+### Decisions on the fifteen
+
+The [guide to these accounts](models/ITEM_V07_MODELS_WORK.md#reading-the-fifteen-accounts) puts the readers’ earlier access, principal corrections and opportunities for comparison beside each case. The links here reach the review of the individual rules.
+
+| Account and review | Candidates | Observations | What the distinction protects |
+| --- | ---: | ---: | --- |
+| [A](models/ITEM_ALAB_V07_MODEL.md#review-of-the-rules) | 2 | 2 | A argued for the match with Mugino. B and C had already died when A still counted on four. Her grasp of the loss is a separate question. |
+| [B](models/ITEM_BLAB_V07_MODEL.md#review-of-the-rules) | 0 | 4 | The playful invitation to guess gives way to questions of her own. Two setbacks in one fight give no second opportunity to choose between persistence and escape. |
+| [C](models/ITEM_CLAB_V07_MODEL.md#review-of-the-rules) | 1 | 3 | C can explain a method to Frenda without accepting the premise of Frenda’s question about the crowd. Deliberate movement after the convulsion remains uncertain. |
+| [Uikawa](models/ITEM_UIKAWA_V07_MODEL.md#review-of-the-rules) | 1 | 3 | He admitted a limit to his craft while contesting responsibility for how his materials were obtained. The account book records no conversation with his customers. |
+| [Megu](models/ITEM_MEGU_V07_MODEL.md#review-of-the-rules) | 1 | 3 | A question about the wait has already been answered. A further objection to the value of trying might elicit another defense of the band. |
+| [Norushitoro](models/ITEM_BROKER_V07_MODEL.md#review-of-the-rules) | 2 | 3 | Distinguish a prediction that Mugino will learn the truth from a threat to disclose it and from how Mugino might respond. |
+| [Sudori](models/ITEM_SUDORI_V07_MODEL.md#review-of-the-rules) | 2 | 3 | An objection to a mistaken arrest survives in the call. A free choice between protecting her parents and protecting someone else is missing. |
+| [Esthetician](models/ITEM_ESTHETICIAN_V07_MODEL.md#review-of-the-rules) | 1 | 2 | The hesitation comes when Mugino mentions getting slimmer. A correction then cannot establish an early diagnosis of what the customer expected. |
+| [Choreographer](models/ITEM_CHOREOGRAPHER_V07_MODEL.md#review-of-the-rules) | 1 | 3 | A judgment about the motion that will convince an audience is much firmer than the suggestion for inferring an affiliation from a gesture or a line of dialogue. |
+| [Taku](models/ITEM_TAKU_V07_MODEL.md#review-of-the-rules) | 1 | 3 | Two expressions of concern for his rescuer, one concrete precaution, no evacuation. A man who knows the exits can still know very little about his guest. |
+| [Yumiya](models/ITEM_YUMIYA_V07_MODEL.md#review-of-the-rules) | 3 | 2 | The invitation precedes the effort to disappear. A polite excuse after that effort fails gives no choice under ordinary conditions. |
+| [Morning Call](models/ITEM_MORNING_V07_MODEL.md#review-of-the-rules) | 3 | 2 | The admirer’s evidence comes from the work. The actual Frenda can answer back. A commercial connection alone establishes no commission to kill her. |
+| [Harusawa](models/ITEM_HARUSAWA_V07_MODEL.md#review-of-the-rules) | 0 | 3 | Harusawa turns a request for a refund into a joke about paying in coins. She asks about recording before the explanation about the camera. Putting her name to the joke could change its appeal. |
+| [Nōkan](models/ITEM_NOKAN_V07_MODEL.md#review-of-the-rules) | 1 | 3 | A preference for cigars might bear on another choice of tobacco. The offer of a light after a disagreement shows courtesy once. |
+| [Physician](models/ITEM_PHYSICIAN_V07_MODEL.md#review-of-the-rules) | 2 | 2 | Her two comments about money reach different listeners. Trust comes up at her initiative. Kinuhata declines the extra time. There is no test of waiving a fee. |
+
+The fifteen accounts contain 62 numbered rules. **21 are candidates and 41 remain observations.** B’s duel and Harusawa’s dispute each show changes of approach within one encounter. Neither has an established rule for a new encounter. B turned her weapon away from Kinuhata. The nearby cylinder and the blast suggest a target. What B hoped to achieve remains uncertain. In Harusawa’s case it matters that the patron who changed the stakes had just kicked someone in the queue. How much the cashier saw remains unresolved (V05/07.405–434, V02/07.16–30).
+
+### What the first examinations changed
+
+**What could B still do?** The narrator’s suggestion that curiosity outweighed pain has to be read beside the attempt to defend herself. She jumped back. She put both hands up when Kinuhata began to make a fist. The defense failed against a shoulder charge. The proposed extension to another opportunity to fight or flee was withdrawn. The direction of B’s weapon tells little about what she would have done had she been able to withdraw safely (V05/07.376–410, V05/07.419–434).
+
+**Who could tell what was wrong?** The transaction list supports Uikawa’s account of dealing in the goods. His claim about what the client demanded still has to stand on his word. At the salon, the practitioner could correct a misunderstanding about weight once Mugino put it into words. At the studio, the specialist was certain he could tell a colleague where a movement went wrong. He did see signs of alteration in the customers’ recording. He offered no comparable verdict on a faulty movement there. A review of professional competence needs the particular question each person was in a position to answer (V05/04.611–628, V05/05.237–245, V06/04.273–299, V03/06.301–305, V03/06.309–329).
+
+**How much danger was acknowledged?** Norushitoro said Mugino would find out. She put the possibility of being killed to Kinuhata as a risk it would pay to remove. Kinuhata switched off her armor herself. Takitsubo showed Mugino false readings. Kinuhata later admitted helping Sudori and lying about it. Only afterward did the physician joke that someone able to arrange such a wound could make money from staged accidents. The joke supplies no independent knowledge of what Kinuhata had done or how much control she had over the wound (V06/06.226–242, V06/08.614–625, V06/08.650–653, V06/08.864–880, V06/09.14–16).
+
+**Who had to be listening?** C explained to Frenda how the steel could give way. She dismissed Frenda’s question about the crowd without accepting its premise. The final approach gives no certain attribution for every call. Yumiya lost a chance to slip out of Takitsubo’s sight before she gave Sazanami the excuse. Sazanami proposes another outing. Yumiya later talks about mahjong with Takitsubo. The model keeps the difficulty of finding company to play mahjong with apart from the question of what Yumiya would tell a classmate about it (V05/07.295–319, V05/07.321–339, V05/07.438–461, V07/06.205–248, V07/06.263–272).
+
+### Reading the rules against the Japanese
+
+B has a good question for Kinuhata. It comes too late to explain why she missed a chance to dodge. The narrator has already given surprise as the reason. After the blow B wants to know how Kinuhata bent the light. Kinuhata offers an explanation. B then proposes a way to reconcile it with what she knows of Kinuhata’s power. Here the answer stops. Kinuhata sees no advantage in telling her whether she has worked it out. B’s defeat cannot supply that missing answer (V05/07.376–390, V05/07.398–405).
+
+Each proposal had a separate reading and a return to the Japanese before the change of presentation. The guide records the limits on independence. Fifteen editors each took one proposal with its evidence and guide entry. They brought the text into the form specified by the [editorial standard](../../governance/analytical-methods/CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md) at `589c1a05145a8adc4d97232b3e23ec53eb4d765a`. The decisions on the individual rules accompany §13. The principal checked one application for each account against the Japanese, including a rival reading or a reason to limit the inference. The checks below used known outcomes. A source correction can improve a rule without testing it on a new occasion.
+
+| Account | From the occasion to the limit of the rule |
+| --- | --- |
+| [A](models/ITEM_ALAB_V07_MODEL.md#7-behavioral-decision-rules) | R4 · A claimed that winning gave her rights over Takitsubo, then insisted she had held those rights all along. The narrator rejects the claim. A again insisted they could make four after Mugino reported the victories. She seems to miss what the deaths mean for her count. How much she understood about the deaths themselves remains open (V05/07.557–567, V05/07.577–590). |
+| [B](models/ITEM_BLAB_V07_MODEL.md#7-behavioral-decision-rules) | R3 · B asked why, jumped back during Kinuhata’s explanation and proposed a way the light could have bent. When Kinuhata refused to confirm it and began to make a fist, B raised both hands. Surprise accounts for the missed dodge. The comparison with pain is qualified (V05/07.174–178, V05/07.376–390, V05/07.393–405). |
+| [C](models/ITEM_CLAB_V07_MODEL.md#7-behavioral-decision-rules) | R3 · C objected to the advice about leaving traces and let Frenda talk before disputing that simple adhesion could earn the rating. Frenda’s question about the crowd drew a refusal. What C would tell Takitsubo remains open (V05/07.281–295, V05/07.335–339). |
+| [Uikawa](models/ITEM_UIKAWA_V07_MODEL.md#7-behavioral-decision-rules) | R1 · Uikawa twice distinguished buying people from kidnapping them. The accounts list purchases, products and customers. They give his answer a basis in ordinary practice while leaving his denial and his attribution of intent to a client unverified (V05/04.611–622, V05/04.627–628, V05/05.237–245). |
+| [Megu](models/ITEM_MEGU_V07_MODEL.md#7-behavioral-decision-rules) | R1 · On her way out Megu invited opponents to help a release in the rankings. At work she explained how a band could take time to catch on and need wages in the meantime. A taunt and a conscientious reply to customers might have little in common. Her calculation stays off the page (V03/02.214–218, V03/04.401–409). |
+| [Norushitoro](models/ITEM_BROKER_V07_MODEL.md#7-behavioral-decision-rules) | R2 · Norushitoro said spending her one secret would cost her control. She wanted Kinuhata in a different position before repayment. She presented discovery as certain and death as a risk. Kinuhata’s greater certainty belongs to her own fears (V06/06.234–242, V06/06.257). |
+| [Sudori](models/ITEM_SUDORI_V07_MODEL.md#7-behavioral-decision-rules) | R2 · Sudori promised to comply and begged the caller to leave her parents alone. Near home she objected to the rescuers giving her parents cause for worry. Later she asked what to do and warned that retaliation could put both parents in danger. The repeated concern leaves the remedy dependent on the hearer (V06/02.101–104, V06/03.68–74, V06/03.325–332). |
+| [Esthetician](models/ITEM_ESTHETICIAN_V07_MODEL.md#7-behavioral-decision-rules) | R3 · The esthetician first told Mugino the effect would be temporary. Only when Mugino named the result worth paying for did the practitioner distinguish a slimmer appearance from a lower weight. Two qualifications in one exchange offer no history of candid selling (V06/04.291–299). |
+| [Choreographer](models/ITEM_CHOREOGRAPHER_V07_MODEL.md#7-behavioral-decision-rules) | R2 · Borrowing a console, the choreographer interrupted himself to explain why the spine mattered. What counts is whether the spectator feels weight. He dismissed the expense of building the figure as an answer to that objection. How he would put the point to a different colleague remains open (V03/06.303–308). |
+| [Taku](models/ITEM_TAKU_V07_MODEL.md#7-behavioral-decision-rules) | R2 · Taku asked whether helping him might have caused Frenda trouble. In the park he told her to keep two exits in mind. He intended to get her out first if trouble came, though he could promise only so much. The repeated concern leaves a particular instruction much less secure (V04/05.141–144, V04/05.218–222). |
+| [Yumiya](models/ITEM_YUMIYA_V07_MODEL.md#7-behavioral-decision-rules) | R3 · Yumiya had failed to get out of sight before she turned to Sazanami. Her polite lie let the girl propose another occasion. The loss of the outing seems to weigh on Yumiya, but the need for cover alone could explain the lie (V07/06.224–245). |
+| [Morning Call](models/ITEM_MORNING_V07_MODEL.md#7-behavioral-decision-rules) | R4 · An apparent victory dissolved in a correction by the narrator. Frenda contested the claim to mastery. Morning Call changed her approach, insulted Frenda and dismissed the need for fine calculation. The failures and the insult to her judgment came together (V07/06.530, V07/06.552–558, V07/06.588–607). |
+| [Harusawa](models/ITEM_HARUSAWA_V07_MODEL.md#7-behavioral-decision-rules) | R3 · Caroline used Harusawa’s name and invited her to repeat the joke. The cashier asked about recording before Caroline claimed the equipment already captured sound. Even then Harusawa began an insult. Only after Caroline’s next threat did Harusawa flinch and stop moving (V02/07.14–19, V02/07.23–30). |
+| [Nōkan](models/ITEM_NOKAN_V07_MODEL.md#7-behavioral-decision-rules) | R1 · Nōkan warned Hanano of the strength and expense of cigars, claimed pleasure in a fellow enthusiast and later helped light her cigarette. He himself mentioned someone averse even to the smell. Enjoyment and an easy opening for business can coexist (V03/10.15–25, V03/10.64–65). |
+| [Physician](models/ITEM_PHYSICIAN_V07_MODEL.md#7-behavioral-decision-rules) | R4 · The doctor spoke of the waste of losing a life just saved before saying a longer stay would cost extra. Kinuhata took the same danger as a reason to get back to the team. A fee and an interest in the patient could both matter (V06/09.33–43). |
+
+### Which words belong to whom?
+
+At his first appearance Uikawa has his arms full of groceries. Would the intruders mind giving him their opinions? When his last defenses have fallen he says he would like to hear their views to help him improve. The first of three joint readers challenged the description of this second remark as another request. A listener might take it as an invitation to reply. There is scarcely time to find out. Mugino asks if he has any last words. He threatens her (V05/04.526–530, V05/04.729–741).
+
+That correction changes the [comparison with Megu](models/ITEM_V07_MODELS_WORK.md#who-gets-the-last-choice). Both speakers look ahead. How much future either can count on is another matter. The month is Megu’s estimate of the time it will take to reach the band’s target. She never shows the calculation or says when she could give up her shifts. At the slight tremor of Megu’s shoulders all five are still alive, already split three to two. The bassist’s death appears to leave the drummer isolated (V03/04.401–408, V03/04.493–501, V03/04.502–528).
+
+A distinctive pronoun helps identify C as the speaker who picks Frenda and the one who picks the name Okano. Only the match with Frenda is also borne out by the encounter itself. The name comes with a reading and no speaker tag. For two other turns the pauses are the chief reason to hear C. Someone reminds B that she has used the name Yamakawa before. Someone mentions a fortune. Either remark might be A’s (V05/07.28–35, V05/07.41–50, V05/07.247–251, V05/07.288–293).
+
+The reader rechecked the framing and amended accounts. An English gloss no longer suggests that Kinuhata is operating B’s device. The closing comparison gives the visitor time to finish a question before the physician demands silence (V05/07.204–211, V02/06.125–126).
+
+### Who can still keep the secret?
+
+The second reader challenged the account of how much of Norushitoro’s demand reached Frenda. Kinuhata finds her behind the thin wall. Frenda denies listening. In what Frenda calls three lines, Takitsubo lets her in on the secret. Takitsubo mentions the lie, the rescue and a second organizer behind the crime. She says nothing there about killing or replacing Mugino (V06/06.268–284).
+
+At the training facility Frenda tells Mugino that Norushitoro intended to take over ITEM. On the phone Norushitoro had told Kinuhata to kill Mugino and become leader. The reader pressed a further distinction on the return to these passages. Control through Kinuhata would fit both accounts. Frenda seems intent on giving Mugino a particular impression of the enemy. To establish that she knowingly suppressed the order one would first have to establish what she had heard (V06/06.240–242, V06/08.635–637).
+
+Norushitoro can still threaten to tell Mugino. Will Mugino listen? The three who misled Mugino have reason to doubt that Mugino will believe an accusation from someone who just injured Kinuhata. Norushitoro’s own estimate remains uncertain. When Kinuhata herself describes the lie, the chance to speak first disappears altogether. Kinuhata still thinks the rescue was right. The continuing deception is what she cannot excuse. The account of Norushitoro’s knowledge, its evidence and the review of R2 now distinguish all three occasions (V06/08.669–680, V06/08.864–880, V06/08.916–921).
+
+In the bank, Sudori’s quiet question trails off inside its closing quotation mark. Compare the abrupt end of her protest a little later. Another distinction matters near her home. Takitsubo speaks of a cost her parents might have to bear. The threat from the people who put her up to the robbery still matters to Sudori. Takitsubo has made no such threat (V06/02.99–104, V06/02.140, V06/03.74–94, V06/03.325–332).
+
+The reader also pressed for care with four offers of service or help. The esthetician buys anatomical models every season. Nothing fixes how much she would spend. She can answer a complaint about heat. The scene ends before any response to the blow from the towel. Explaining his own job would be compatible with naming the performer. The choreographer does only the first. Taku expresses an intention and limits what he can guarantee. A physician who speaks of the waste of losing a life just saved has yet to say who saved it. The later attribution is to a transfusion (V06/04.281–303, V03/06.295–301, V04/05.218–222, V06/09.32–36, V06/09.52).
+
+### Who can answer back?
+
+Yumiya has already told Takitsubo how to commission a killing when Takitsubo makes the distinction that matters. She wants the use of Yumiya’s mind. Taking a life is printed with a reading about using one’s hands. Yumiya doubts that she can rely on the distinction. By the time she asks for details she appears to have accepted at least that much. The third reader asked for a narrower account of that assurance. It applies to what Yumiya would have to do. Takitsubo soon explains why ITEM wants to strike first (V07/06.197–202, V07/06.248–255).
+
+In the comparison with Morning Call the first draft had put the answer too late. The Frenda whom Morning Call has put together from the evidence of her own investigations is quite ready to answer her questions. Mugino has just spoken by phone to the living Frenda when the voice comes from the tablet. Whether Frenda could hear the imitation remains open. Morning Call sees Frenda at the window before their first face-to-face conversation. In that conversation Frenda objects to being cast as an idol. Morning Call’s angry change of address comes just before Frenda’s name carries the reading *me* (V07/06.331–334, V07/02.267–296, V07/06.342–358, V07/06.398, V07/06.463–474, V07/06.594–599).
+
+Nōkan can hear a refusal and try again. Hanano can hear a repeated word in his plea. How much of the added sense carried by the print reaches her is a different question. By contrast the physician has no further line after Kinuhata declines. She has said the bed will cost extra without naming a sum. Harusawa’s alarm also depends on the order of events. Caroline reads the name aloud. The cashier asks about recording. Only then does Caroline tell her what the machine can do (V03/10.22, V03/10.48–51, V06/09.33–47, V02/07.21–29).
+
+### How much can a paragraph hold?
+
+Give the short account of the physician one more exchange and something has to go. The doctor speaks about money at both bedsides. A sentence pointing that out does much less for the reader than the detail that the doctor herself raises the possibility that Kinuhata distrusts doctors. She can laugh and agree when Kinuhata brings up profiteering. Then the examination resumes (V02/06.123–128, V06/09.20–32).
+
+Three readers examined five sketches apiece, including their source notes, without the models. In the first group the radio exchange gives A a part in settling when to attack. Her later account of the danger at the laboratory assigns responsibility to Takitsubo. Mugino reports two victories and the narrator confirms two deaths. Uikawa has a reason to try to mechanize expert marksmanship. Megu has a view of how often an audience has to hear about a band (V05/07.16–24, V05/07.561, V05/07.582–590, V05/04.558–560, V03/04.401–407).
+
+For the second group, listen to where Sudori stammers. She stumbles over her name. Her later announcement goes on at length. The familiar pronoun is there even when she holds the bank at gunpoint. Norushitoro’s taunts about the drones and her attack on Mugino’s pledge do different work. The choreographer moves a young colleague aside and announces that he is borrowing the console. Describing that as a request made his assumption of authority hard to hear (V06/03.35–36, V06/03.74–80, V06/02.38–48, V06/08.944–951, V03/06.302–304).
+
+In the third group the drone that takes ITEM by surprise is aimed at a decoy they have already put in place. Morning Call can think in quick succession about directing the authorities against the survivors and about a new teacher. She is still dangerous after Takitsubo strikes her. The two apparent distances of Yumiya’s voice, the sounds Harusawa takes for encouragement and Nōkan’s appeal to a fellow smoker give the shorter accounts something quite specific to work with (V07/06.291–319, V07/06.323–341, V07/06.371–398, V07/06.611–629, V07/02.137–154, V02/07.16–19, V03/10.19–24, V03/10.48–51).
+
+All three readers checked the revised passages again. They found no further repair necessary. These are readings of known scenes. The aim is to give either kind of account a fair chance in a new situation.
+
+### Limits of the examinations
+
+The three readers of the longer accounts saw the evidence records and the questions raised about the drafts. They returned to the Japanese before the new bodies, then read the earlier versions, their assigned scope decisions, the guide and the reviews of the rules. The third reader also saw other entries in the directory after reaching the assigned decisions. Their findings apply to the accounts each examined. No reader of the short accounts saw the longer ones for this check.
+
+For §15.6 the principal checked the openings, disputed inferences, applications, closing claims, locators and the wording of the rule decisions. SOURCE_REQUIRED_ANONYMITY covers the laboratory letters and the unnamed practitioners. JUSTIFIED_ROLE_REFERENCE covers the visitor whose speech lacks a tag. AMBIGUOUS_REFERENT remains necessary for some turns at the festival. KNOWLEDGE_BOUNDARY_REQUIRED applies to Frenda at the wall and on the phone, to Hanano’s access to Nōkan’s words and to the physician’s access to the circumstances of the wound. Names use working romanizations. Glosses are local readings of the passages in the [registered editions](ITEM_SOURCE_REGISTER.md).
+
+### The last checks before comparison
+
+An independent reader went from the Japanese to the decision record for these fifteen, without the models or sketches. The reader challenged the suggestion of a bargain in Sudori’s plea and the order of B’s questions and defense. The revisions above also distinguish the help Taku intends to give from the precaution he actually recommends. The reader checked the revisions against the Japanese and confirmed the counts within the fifteen. The final wording follows the reader’s further suggestions about Taku’s intention and the drummer’s isolation. The principal checked the totals across the four groups.
+
+A separate reader checked four changes to the preceding group against the Japanese. Sobasaka tells the rookie that the rookie was taken hostage. The question about the Mugino family suggests who was responsible. Sobasaka’s answer leaves that part unsaid. The earlier passage about whom Frenda can rely on in mortal danger precedes the errand about the eggs. Fremea takes the hint as a request and gets on the bus. Whether Fremea understands the danger or gets the eggs remains open (V04/08.950–957, V07/06.759–766, V07/08.99–103).
+
+That reader also challenged the degree of caution in the two passages about Hanatsuyu. The distinction concerns the last instant. The first man disappears outside. The others are still inside the van when they fire. The mass shields Hanatsuyu. She speaks and the van is crushed, very likely with those men still inside. There is no individual accounting at impact. The caution in the [evidence](models/ITEM_HANATSUYU_V07_EVIDENCE.md) and the [account](models/ITEM_HANATSUYU_V07_MODEL.md) applies there. The intervention has already begun before anyone fires from the van (V04/06.332–339, V04/06.350–358).
+
+Both readers checked the wording under §15.6. The principal returned to the disputed passages and retained the four changes with the qualification about the van. None alters a rule decision or the eligibility of a subject.
+
+### Evidence and decision
+
+Keep the fifteen accounts with the stated limits at model version 1.0. The [common procedure](#scope-of-the-new-work) applies. The approved basis for the literary readings remains `953248b16177824f14783eba00a615948aaddcb3` through the Japanese V07. The sketches and eligibility record advance to 1.3 from the versions at `fd8a867bdd57e0e5bacc287764a9b0c90f1a7d3a`. The short comparison text ends before the source note. No change in eligibility follows.
+
+Across the four groups there are **45 accounts, 135 candidate rules and 108 observations** counted once by numbered rule. All four rules for B and all three for Harusawa remain observations. They allow a comparison of what two readers can do with the same limited evidence. Neither case supplies a tested expectation about conduct on a new occasion. Forty-four accounts permit some inquiry about speech. The account of Rōzeki covers visible responses only. The [eighteen deferrals](models/ITEM_V07_ELIGIBILITY.md) stand. The earlier four accounts through V03 keep their own dates, questions and spent tests.
+
+This is the point at which to fix the two sets of accounts for comparison. The editor has kept the new questions and their supporting records unopened through these decisions. Known scenes, illustrations, later disclosures, critical objections and returns to the Japanese have informed construction. None counts as a successful prediction.

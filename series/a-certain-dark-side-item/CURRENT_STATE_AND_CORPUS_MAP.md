@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.31"
+version: "2.32"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,8 +13,8 @@ authority_scope: "Japanese LN routing, admission and transaction checkpoint"
 source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen terminal."
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
-last_updated: 2026-12-28
-basis_commit: "589c1a05145a8adc4d97232b3e23ec53eb4d765a"
+last_updated: 2026-12-29
+basis_commit: "fd8a867bdd57e0e5bacc287764a9b0c90f1a7d3a"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -142,7 +142,9 @@ The filename gives the end of the analyst's evidence. For what a character can k
 
 In [Rivals and the house](models/ITEM_V07_MODELS_HOUSE.md) the four who compete for the name ITEM vote to keep their enterprise going. How many of those votes are independent? Follow [the captive](models/ITEM_V07_MODELS_HOUSE.md#operator) to the other side of a question in [the Mugino household](models/ITEM_V07_MODELS_HOUSE.md#the-mugino-household). The [ten decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#rivals-and-the-house) include the changes to the accounts of the two guards.
 
-In [Who can expect protection?](models/ITEM_V07_MODELS_CITY.md) the question changes hands. Start with the last word [Mary](models/ITEM_V07_MODELS_CITY.md#mary) gets to say or [the two passengers](models/ITEM_V07_MODELS_CITY.md#the-responsibilities-of-a-passenger) and the reasons they are given for stopping or going. The [sixteen decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#who-can-expect-protection) include a nonverbal account of [Rōzeki](models/ITEM_V07_MODELS_CITY.md#rozeki). Fifteen further decisions and the independent comparisons remain open.
+In [Who can expect protection?](models/ITEM_V07_MODELS_CITY.md) the question changes hands. Start with the last word [Mary](models/ITEM_V07_MODELS_CITY.md#mary) gets to say or [the two passengers](models/ITEM_V07_MODELS_CITY.md#the-responsibilities-of-a-passenger) and the reasons they are given for stopping or going. The [sixteen decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#who-can-expect-protection) include a nonverbal account of [Rōzeki](models/ITEM_V07_MODELS_CITY.md#rozeki).
+
+In [Work and its price](models/ITEM_V07_MODELS_WORK.md), B starts the division of work and gets the last choice. Follow [what a threat is worth](models/ITEM_V07_MODELS_WORK.md#the-value-of-letting-someone-finish) or [the offer of a longer stay](models/ITEM_V07_MODELS_WORK.md#the-price-of-another-day). The [fifteen decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#work-and-its-price) bring the total to 45 individual accounts. Each has a review against known sources. The independent comparison with shorter descriptions remains open.
 
 ### The V03 checkpoint
 
