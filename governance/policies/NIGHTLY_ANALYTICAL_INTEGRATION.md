@@ -14,7 +14,7 @@ The owner delegates routine integration to the CI agent. Each scheduled run it:
 1. reviews every open, owner-authored, same-repository PR against `main`: the complete diff, its audit result and any CI failure evidence, including any routing `catalog_note` that records progress instead of describing the project;
 2. reconciles a PR that is behind `main` by merging `main` into its branch, and fixes regressions in analysis, character data or code with ordinary commits on that branch. A broken character reference that needs curation judgment gets the `character-repair` label and a comment naming the record, and the discovery agent repairs it;
 3. merges only by running the gate from a fresh checkout of current `main`, once per reviewed PR with `--branch` and `--expect-head`, so a commit pushed after the review waits for the next one;
-4. checks `main`'s own audits, because the gate does not wait for them: it reports any that failed, including the audit its previous run's last merge started, and opens a repair PR for the owner to merge.
+4. follows `main`'s own full audit of its last merge (the receipt's `integration_sha`) to a result, because the gate does not wait for it. The merge does not count as verified on `main` until that audit passes, and a housekeeping run is not a substitute. If the run has to end first, the next run starts there. It reports any failed audit of `main` and opens a repair PR for the owner to merge.
 
 Candidates come from `series/`, `studies/` and `agent/` branches (including the continuing `agent/tooling` and `agent/governance`), the `codex/`, `chatgpt/` and `claude/` branches tools create, and the `character-registry` and `character-reconstruction` branches. The CI agent puts a repair that is not on a PR's own branch on the matching maintenance branch. If that branch already has an open PR, the repair joins it only when it shares that PR's purpose; otherwise it goes on a temporary `agent/<purpose>` branch.
 
@@ -58,11 +58,11 @@ Before any write, an apply run confirms that the gate's bytes match current `mai
 
 A bulk-merge run also confirms that the repository has no other collaborator, pending invitation or write-enabled deploy key. The CI agent's runs skip that check, because the GitHub proxy in its cloud environment refuses those reads. Instead, the owner confirms owner-only access whenever changing repository settings.
 
-If `main` moves during a run, the remaining candidates wait for the next run. If a merge's tree is not the audited one, the change is integrated but unverified, and the run stops. Never revert, force-push or rewrite `main`.
+If `main` moves during a run, the remaining candidates wait for the next run. If a merge's tree is not the audited one, the receipt says `integrated_unverified` and the run stops. Never revert, force-push or rewrite `main`.
 
 ### `main`'s own audit
 
-Every merge starts a full audit of `main`. The merge has exactly the tree that passed on the PR head, so the gate merges the next PR while that audit runs. It refuses to merge while the newest finished audit of `main` is a failure, so the owner merges the repair. It waits when more than five merges in a row are unaudited, or when a commit on `main` did not come from an audited, up-to-date PR head.
+Every merge starts a full audit of `main`. The merge has exactly the tree that passed on the PR head, so the gate merges the next PR while that audit runs. Its receipt says `merged_audit_pending`: the tree is confirmed, the full audit is not. The gate refuses to merge while the newest finished audit of `main` is a failure, including one that ended without reporting a status, so the owner merges the repair. It waits when more than five merges in a row are unaudited, when a commit on `main` has no audit run, or when it did not come from an audited, up-to-date PR head.
 
 A PR that changes only analytical content leaves six slow tests to `main`'s audit (see `REPOSITORY_CONTROLS.md`). A failure can therefore surface on `main` first, with up to five later merges on top of it.
 

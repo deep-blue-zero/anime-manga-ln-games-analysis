@@ -528,21 +528,34 @@ class Integrator:
         merge whose own audit is still running counts on that head's audit.
         """
         for _ in range(UNAUDITED_MERGES + 1):
-            status = self.api.status(sha)
-            if status:
-                run = self.api.audit_run(sha, status, require_success=False)
-                if status["state"] != "success" or not run or run.get("conclusion") not in {None, "success"}:
-                    raise Halt(f"main's audit failed or is untrusted at {sha}; further merges stopped")
-                if run.get("conclusion") == "success":
-                    return True
+            audit = self.main_audit(sha)
+            if audit == "failed":
+                raise Halt(f"main's audit failed or is untrusted at {sha}; further merges stopped")
+            if audit != "running":
+                return audit == "passed"
             parents = self.graph.parents(sha)
-            if len(parents) != 2 or self.graph.tree(sha) != self.graph.tree(parents[1]):
+            if (len(parents) != 2 or not self.graph.ancestor(*parents)
+                    or self.graph.tree(sha) != self.graph.tree(parents[1])):
                 return False
             status = self.api.status(parents[1])
             if not status or status["state"] != "success" or not self.api.audit_run(parents[1], status):
                 return False
             sha = parents[0]
         return False
+
+    def main_audit(self, sha: str) -> str:
+        """Main's own audit of a commit: passed, failed, running or missing."""
+        status = self.api.status(sha)
+        if status:
+            run = self.api.audit_run(sha, status, require_success=False)
+            if status["state"] != "success" or not run:
+                return "failed"
+        else:
+            # The reporter publishes a status last, so an audit can end without one.
+            run = self.api.source_audit("main", sha)
+        if not run or (run.get("conclusion") == "success" and not status):
+            return "missing"
+        return {None: "running", "success": "passed"}.get(run.get("conclusion"), "failed")
 
     def access_check(self) -> None:
         # Owner-only write access: no other collaborator, no pending invitation, no write-enabled deploy key.
@@ -679,8 +692,8 @@ class Integrator:
         self.graph.fetch(merged)
         if self.graph.tree(merged) != self.graph.tree(final):
             raise Halt("Already integrated, but the resulting tree differs from the audited source")
-        row.update(outcome="merged_verified",
-                   detail="main has exactly the audited tree; its own audit is still running and the next merge checks it")
+        row.update(outcome="merged_audit_pending",
+                   detail="main has exactly the audited tree; its own full audit of integration_sha has not passed yet")
         self.save()
         return merged
 

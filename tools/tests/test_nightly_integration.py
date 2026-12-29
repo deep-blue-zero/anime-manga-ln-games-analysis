@@ -125,8 +125,8 @@ class ControllerTests(unittest.TestCase):
         row = {}
         with mock.patch('nightly_integration.time.sleep', side_effect=AssertionError('unexpected wait')):
             self.assertEqual(worker.process('series/a', S, B, row), M)
-        self.assertEqual(row['outcome'], 'merged_verified')
-        self.assertIn('own audit is still running', row['detail'])
+        self.assertEqual(row['outcome'], 'merged_audit_pending')
+        self.assertIn('has not passed yet', row['detail'])
         self.assertEqual(worker.api.writes, [('PUT', 'pulls/8/merge', {'sha': S, 'merge_method': 'merge'})])
 
     def test_merge_waits_for_github_to_recompute_mergeability(self):
@@ -145,7 +145,7 @@ class ControllerTests(unittest.TestCase):
         row = {}
         with mock.patch('nightly_integration.time.sleep') as sleep:
             self.assertEqual(worker.process('series/a', S, B, row), M)
-        self.assertEqual(row['outcome'], 'merged_verified')
+        self.assertEqual(row['outcome'], 'merged_audit_pending')
         self.assertGreaterEqual(sleep.call_count, 2)
         self.assertEqual(api.writes, [('PUT', 'pulls/8/merge', {'sha': S, 'merge_method': 'merge'})])
 
@@ -581,11 +581,13 @@ class ControllerTests(unittest.TestCase):
 class MainAuditTests(unittest.TestCase):
     """Merges may outrun main's audits, but never a failed, unproven or distant one."""
 
-    def worker(self, *audits, head_audits=None, squashed=(), retreed=()):
-        """Build main from its own audit states, newest first; None is unfinished.
+    def worker(self, *audits, head_audits=None, push_runs=None, squashed=(), stale=(), retreed=()):
+        """Build main from its own audit states, newest first; None has no status.
 
-        Each commit merges one PR head. head_audits overrides a head's state;
-        squashed commits lost their second parent and retreed ones their tree.
+        Each commit merges one PR head. head_audits overrides a head's state and
+        push_runs changes the running audit found for a commit without a status.
+        Squashed commits lost their second parent, stale ones merged a head that
+        was behind main, and retreed ones have another tree.
         """
         main = [f'{index:040x}' for index in range(1, len(audits) + 2)]
         heads = {sha: f'{index + 100:040x}' for index, sha in enumerate(main)}
@@ -600,6 +602,13 @@ class MainAuditTests(unittest.TestCase):
                 'target_url': f'https://github.com/{REPOSITORY}/actions/runs/{int(sha, 16)}'}]
 
         def run(method, path):
+            if '/runs?' in path:
+                sha = urllib.parse.parse_qs(path.split('?')[1])['head_sha'][0]
+                change = (push_runs or {}).get(main.index(sha), {})
+                return {'workflow_runs': [] if change is None else [{
+                    'path': AUDIT_WORKFLOW, 'event': 'push', 'head_sha': sha, 'head_branch': 'main',
+                    'actor': {'login': OWNER}, 'triggering_actor': {'login': OWNER}, 'status': 'in_progress',
+                    'conclusion': None, 'head_repository': {'full_name': REPOSITORY}, **change}]}
             sha = f"{int(path.rsplit('/', 1)[1]):040x}"
             return {'path': AUDIT_WORKFLOW, 'event': 'push', 'head_sha': sha, 'actor': {'login': OWNER},
                     'conclusion': states[sha], 'workflow_id': 347147204, 'head_repository': {'full_name': REPOSITORY}}
@@ -608,6 +617,8 @@ class MainAuditTests(unittest.TestCase):
         graph = mock.Mock()
         graph.parents.side_effect = lambda sha: (
             [main[main.index(sha) + 1]] + ([] if main.index(sha) in squashed else [heads[sha]]))
+        graph.ancestor.side_effect = lambda base, head: (base, head) in {
+            (main[index + 1], heads[main[index]]) for index in range(len(audits)) if index not in stale}
         graph.tree.side_effect = lambda sha: 'e' * 40 if sha in main and main.index(sha) in retreed else 'f' * 40
         worker = Integrator(api, graph, preview=False)
         worker.states, worker.tip = states, main[0]
@@ -646,6 +657,18 @@ class MainAuditTests(unittest.TestCase):
             with self.subTest(audits=audits), self.assertRaisesRegex(Halt, "main's audit failed"):
                 self.verify(self.worker(*audits))
 
+    def test_audit_that_ended_without_a_status_halts(self):
+        # A failed reporting job leaves no status on a commit whose audit is over.
+        for conclusion in ('failure', 'cancelled', 'timed_out', 'startup_failure'):
+            for index in (0, 1):
+                ended = {index: {'status': 'completed', 'conclusion': conclusion}}
+                with self.subTest(conclusion=conclusion, index=index), \
+                        self.assertRaisesRegex(Halt, "main's audit failed"):
+                    self.verify(self.worker(None, None, 'success', push_runs=ended))
+
+    def test_queued_audit_does_not_wait(self):
+        self.verify(self.worker(None, 'success', push_runs={0: {'status': 'queued'}}))
+
     def test_later_success_covers_an_earlier_failure(self):
         self.verify(self.worker(None, 'success', 'failure', 'success'))
 
@@ -657,9 +680,12 @@ class MainAuditTests(unittest.TestCase):
             self.verify(self.worker(*audits), waits=120)
 
     def test_unproven_commit_waits_for_its_own_audit(self):
-        cases = {'squashed': {'squashed': (0,)}, 'different_tree': {'retreed': (0,)},
+        cases = {'squashed': {'squashed': (0,)}, 'stale_head': {'stale': (0,)}, 'different_tree': {'retreed': (0,)},
                  'head_failed': {'head_audits': {0: 'failure'}}, 'head_pending': {'head_audits': {0: 'pending'}},
-                 'head_unaudited': {'head_audits': {0: None}}}
+                 'head_unaudited': {'head_audits': {0: None}},
+                 'no_audit_run': {'push_runs': {0: None}},
+                 'untrusted_audit_run': {'push_runs': {0: {'triggering_actor': {'login': 'someone-else'}}}},
+                 'success_not_reported': {'push_runs': {0: {'status': 'completed', 'conclusion': 'success'}}}}
         for case, change in cases.items():
             with self.subTest(case=case):
                 worker = self.worker(None, 'success', **change)
@@ -1065,7 +1091,7 @@ class CleanupTests(unittest.TestCase):
         self.assertEqual(len(report['branches']), 1)
         row = report['branches'][0]
         self.assertEqual((row['outcome'], row['pr'], row['final_source_sha'], row['integration_sha']),
-                         ('merged_verified', 8, G, M))
+                         ('merged_audit_pending', 8, G, M))
         self.assert_single_integration(worker)
 
     def test_persistent_cleanup_fails_after_bounded_attempts_without_losing_receipts(self):
@@ -1074,7 +1100,7 @@ class CleanupTests(unittest.TestCase):
         self.assertIsNone(result)
         self.assertIs(failure, error)
         self.assertEqual((attempts, sleeps), (3, [mock.call(1), mock.call(1)]))
-        self.assertEqual(report['branches'][0]['outcome'], 'merged_verified')
+        self.assertEqual(report['branches'][0]['outcome'], 'merged_audit_pending')
         self.assertEqual(report['branches'][0]['integration_sha'], M)
         self.assert_single_integration(worker)
 
@@ -1089,7 +1115,7 @@ class CleanupTests(unittest.TestCase):
                     self.assertIs(failure, error)
                     self.assertEqual(attempts, len(errors))
                     self.assertEqual(sleeps, [mock.call(1)] if transient_first else [])
-                    self.assertEqual(report['branches'][0]['outcome'], 'merged_verified')
+                    self.assertEqual(report['branches'][0]['outcome'], 'merged_audit_pending')
                     self.assert_single_integration(worker)
 
     def test_transient_cleanup_does_not_turn_failed_operations_into_success(self):
