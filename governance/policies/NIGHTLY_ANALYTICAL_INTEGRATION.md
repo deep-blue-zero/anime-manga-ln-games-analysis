@@ -26,6 +26,7 @@ The gate refuses any PR that touches a guardrail path:
 - `.github/`, the gate itself, this document and `AGENTS.md`;
 - owner authorization records: `governance/repository-controls/` (publication grants, sealed-reading releases, the reconstruction phase gate, identities and tracked-file limits), and the archived migration records in `governance/archive/`;
 - `crosswalk/`, `provenance/`, `LICENSE.md` and `THIRD_PARTY_NOTICES.md`;
+- what GitHub Pages publishes: `PAGES_PUBLICATION.md` and `tools/stage_pages_site.py` (the allowlist and workflow are covered above);
 - in `studies/pactrih-ethical-topology/`, anything that carries or defines an ethical score: `data/`, `interactive/`, `methodology/`, `scripts/`, `audits/release_manifest.json`, `maintenance/assessments/`, `maintenance/baseline_profiles.jsonl` and `maintenance/calibration/anchor_bank.json`; and `tools/pactrih_scale.py`, which lists the permitted scores. Eligibility screenings, calibration exercises and the checkpoint carry no accepted score and integrate normally.
 
 The owner merges those personally, and that merge is what makes an authorization record count.

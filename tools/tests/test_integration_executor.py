@@ -197,9 +197,11 @@ class ExecutorTests(unittest.TestCase):
         self.assertEqual(worker.rows[-1]['outcome'], 'merged_verified')
 
     def test_guardrail_paths_are_owner_merged_on_every_branch(self):
-        """Workflows, the merge gate, the CI agent's rules, owner authorization records, provenance and legal files stay owner-merged."""
+        """Workflows, the merge gate, the CI agent's rules, Pages publication, owner authorization records, provenance and legal files stay owner-merged."""
         for path in ('.github/workflows/a.yml', '.github/CODEOWNERS', 'tools/nightly_integration.py',
                      'governance/policies/NIGHTLY_ANALYTICAL_INTEGRATION.md', 'crosswalk/a.json',
+                     'governance/policies/PAGES_PUBLICATION.md', 'tools/stage_pages_site.py',
+                     'governance/repository-controls/pages-publication.json',
                      'provenance/a.md', 'AGENTS.md', 'LICENSE.md', 'THIRD_PARTY_NOTICES.md',
                      'governance/repository-controls/project-initiation-gate.json',
                      'governance/repository-controls/reconstruction-capability-policy.json',

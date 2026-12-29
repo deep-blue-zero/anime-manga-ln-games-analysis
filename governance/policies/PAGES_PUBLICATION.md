@@ -30,9 +30,42 @@ The workflow runs after `main`'s audit succeeds, so a merged release reaches the
 
 This policy does not authorize an agent to change repository settings.
 
-## Taking effect
+## Activation
 
-Merging this policy approves the workflow but does not start it. The validator keeps refusing the file until a second owner-merged change adds, together, the workflow, its entry in `allowed_workflows` and the validator contract that enforces the conditions above. Deployment begins only once that change is on `main` and the owner has enabled Pages.
+The owner does this once, before or after merging the workflow. Until Pages is on, the deploy job fails with a message saying so and nothing else is affected.
+
+1. **Settings → Pages → Build and deployment → Source:** choose **GitHub Actions**.
+2. **Settings → Environments → `github-pages` → Deployment branches and tags:** confirm that only `main` is allowed. GitHub normally sets this when Pages is turned on.
+3. **Actions → Publish GitHub Pages → Run workflow** on `main`, or wait for the next merge.
+
+Adding required reviewers to the environment is optional. It would hold every deployment until the owner approves it.
+
+## How a run works
+
+`tools/validate_repository.py` binds this shape, so a pull request that widens it fails its audit. The same check stages the site from every audited snapshot, so a release that could not be deployed fails before it merges.
+
+| Job | What it does | Token |
+| --- | --- | --- |
+| `build` | Checks out the exact commit and requires its successful audit. Runs the [PACTRIH build, validation and tests](../../studies/pactrih-ethical-topology/scripts/README.md) and requires an unchanged checkout. `tools/stage_pages_site.py` then writes the allowlisted files into a new directory, which alone is uploaded | `contents: read`, `statuses: read` |
+| `deploy` | Confirms the commit is still the head of `main`, then deploys the uploaded directory | `pages: write`, `id-token: write` |
+| `verify` | Fetches each public page without credentials and compares its SHA-256 with the staged file | none |
+
+The staged directory holds three files:
+
+| Published path | Content |
+| --- | --- |
+| `pactrih/index.html` | The exact bytes of `studies/pactrih-ethical-topology/interactive/atlas.html` |
+| `index.html` | Links to the atlas, its source, manifest, license and commit |
+| `release.json` | Source commit, dataset and atlas versions, release date, size and SHA-256 |
+
+To reproduce the site locally, run `python tools/stage_pages_site.py --commit <full SHA> --output <new directory>`. Serve it only on `127.0.0.1`. A browser also asks the domain root for `/favicon.ico` and logs a 404; the atlas itself requests nothing.
+
+## Adding a surface
+
+1. Get the owner's approval for the exact file and its published path.
+2. Add one entry to `surfaces`. Its release manifest must record the file's size and SHA-256, the dataset and atlas versions, and the release date.
+3. Add that surface's own release checks to the `build` job and to the commands the validator requires.
+4. Update the tests that pin the approved surfaces, and check the page in a real browser under the project path.
 
 ## Failure and removal
 

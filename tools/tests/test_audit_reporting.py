@@ -21,6 +21,8 @@ from validate_repository import validate_audit_workflow
 
 AUDIT = ".github/workflows/repository-audit.yml"
 HOUSEKEEPING = ".github/workflows/global-index-housekeeping.yml"
+NIGHTLY = ".github/workflows/nightly-integration.yml"
+PAGES = ".github/workflows/pages.yml"
 
 
 def with_stubs(script: str, directory: Path, names: tuple[str, ...]) -> str:
@@ -144,7 +146,7 @@ class AuditReportingTests(unittest.TestCase):
             path: SnapshotEntry(path, "100644", (ROOT / path).read_bytes())
             for path in (AUDIT,)
         }
-        policy = {"allowed_workflows": [AUDIT, HOUSEKEEPING, ".github/workflows/nightly-integration.yml"]}
+        policy = {"allowed_workflows": [AUDIT, HOUSEKEEPING, NIGHTLY, PAGES]}
         self.assertEqual(validate_audit_workflow(GitSnapshot(ROOT, "TEST", entries), policy), [])
         variants = (
             original.replace("permissions:\n  contents: read", "permissions:\n  contents: read\n  statuses: write", 1),
@@ -167,7 +169,7 @@ class AuditReportingTests(unittest.TestCase):
     def test_all_workflow_shell_steps_parse(self) -> None:
         if not shutil.which("bash"):
             self.skipTest("bash is unavailable")
-        for path in (AUDIT, HOUSEKEEPING, ".github/workflows/nightly-integration.yml"):
+        for path in (AUDIT, HOUSEKEEPING, NIGHTLY, PAGES):
             for job in workflow(path)["jobs"].values():
                 for step in job.get("steps", []):
                     if step.get("shell") == "bash":
