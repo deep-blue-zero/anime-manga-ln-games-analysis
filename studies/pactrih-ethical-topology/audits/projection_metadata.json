@@ -2,7 +2,7 @@
   "schema": "pactrih/projection/v1",
   "generator_version": 1,
   "dataset_version": "v38",
-  "atlas_version": "v4",
+  "atlas_version": "v5",
   "subjects": 167,
   "pca": {
     "method": "sample covariance eigendecomposition; deterministic maximum-pivot Jacobi",
