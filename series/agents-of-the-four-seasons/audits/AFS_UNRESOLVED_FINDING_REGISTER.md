@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Register of unresolved findings"
 artifact_id: AFS_UNRESOLVED_FINDING_REGISTER
 artifact_type: audit
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 t
 basis_commit: "20fcbe90ceb841c2db730f3e5d4f3e9d48afb8f0"
 canonical_home: series/agents-of-the-four-seasons/audits/AFS_UNRESOLVED_FINDING_REGISTER.md
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -351,6 +351,7 @@ The following index gives every question of the readings with its state and its 
 
 - *Sources:* AUT1 no. 12 (open); AUT2 no. 13 (open); TWILIGHT no. 14 (open).
 - *Known:* After Kyōkoku the narration near Rindō says that the awkwardness between them has gone (AUT2:s050:p0084). The seventh book tells how he learns it in a later dream, but only under the condition that such dreams are real (AUT2:s050:p0147–0150, p0230–0236). In May of Reimei 21 the narration names the conversation as the source of her fear of being disliked, and Rindō does not understand her embarrassment (TWILIGHT:s016:p0319–0339). In June she remembers it while Rōsei speaks with her; Rōsei is not told, and both answer Rindō that it is a secret (TWILIGHT:s033:p0330–0334, p0402–0403).
+- *Cross-crew correction, 2026-12-29.* Nadeshiko already chose Rōsei as a confidant about one problem and says the exchange helped (TWILIGHT:s033:p0217–0232, p0330–0333, p0386–0403). Whether that contact lasts and whether she tells waking Rindō what she heard remain open. [Finding X36](AFS_CROSS_CREW_FINDINGS.md#x36--what-remains-open-in-nadeshikos-confidences)
 - *Would decide:* Nadeshiko telling him, or Rindō asking about that night.
 - *Concerns:* AFS-C015, AFS-C019; Nadeshiko, Rindō, Rōsei; [AFS-U069](#afs-u069).
 

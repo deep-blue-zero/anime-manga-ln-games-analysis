@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Fugeki Eken: Being Needed"
 artifact_id: AFS_EKEN_MONOGRAPH
 artifact_type: character_monograph
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 t
 basis_commit: "b7567f8e11098dc678c5e16354fe747a72eb4b16"
 canonical_home: series/agents-of-the-four-seasons/characters/AFS_EKEN_MONOGRAPH.md
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -108,7 +108,7 @@ Toward Tōko, when she lived with them, he had felt a certain reserve, because s
 
 Renri is his hero, and he tells him so when Renri calls himself pitiful (SUM2:s049:p0038–0044). Kojirō lets himself be served beer by him and teases him, and is later stopped by him at the door of the house with a severity that he finds hard to bear (TWILIGHT:s014:p0311–0315, p0399–0412; TWILIGHT:s033:p0406–0431). The clan's elders remain people whom he does not trust (TWILIGHT:s016:p0482–0483).
 
-Of friends of his own age he has none. The thought comes to him in the parking lot, where he counts acquaintances and finds no friend (TWILIGHT:s014:p0962). In October Kaguya and Kojirō's mother had suspected a liking for a girl who helped at the shrine, and Kaguya had added that it might be mere friendship (SUM2:s053:p0027–0036); nothing further is told about it. The text shows no romantic attachment.
+Of friends of his own age he has none. The thought comes to him in the parking lot, where he counts acquaintances and finds no friend (TWILIGHT:s014:p0962). In October Kaguya wondered whether Eken liked a girl at the shrine, then allowed that the two might simply be friends. Kojirō’s mother Sawa identified her as a relative who helped with office work and said only that the two got on well. Neither speaker had the girl’s account (SUM2:s053:p0027–0036). The text shows no romantic attachment.
 
 With Ichizu he begins, against his will, something that might become a relation. She had delayed him at the park by running into him, so that his food fell to the ground, and buying him more, and for a few minutes they had been two enthusiasts talking about the same story (TWILIGHT:s014:p0805–0849). In Kaguya's house he looks away from her, says that she frightens him and that he does not want to live with her (TWILIGHT:s033:p0505–0507, p0676). Then, while Kaguya is trying in vain to feed her, he offers her sweets and a children's curry with a sticker of the character they both like. He keeps a claim on any glittering sticker (TWILIGHT:s033:p0672–0701). She says that she will eat the curry if he gives it to her, and the narration supposes that she wants to answer his sincerity (TWILIGHT:s033:p0685–0693). It is a small act, and it is among the few in which he gives something to a person who has harmed Kaguya.
 

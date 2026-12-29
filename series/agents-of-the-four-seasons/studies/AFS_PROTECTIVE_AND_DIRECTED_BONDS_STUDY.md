@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Protective and Other Directed Bonds"
 artifact_id: AFS_PROTECTIVE_AND_DIRECTED_BONDS_STUDY
 artifact_type: specialist_synthesis
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Eight verified Japanese Dengeki Bunko books, AFS-JP-SPR1-W01 t
 basis_commit: "b7567f8e11098dc678c5e16354fe747a72eb4b16"
 canonical_home: series/agents-of-the-four-seasons/studies/AFS_PROTECTIVE_AND_DIRECTED_BONDS_STUDY.md
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -306,3 +306,11 @@ The claims are those of the [bonds and disclosure ledger](../AFS_BONDS_AND_DISCL
 | Gods whose work cannot be done without are heard more readily when they ask for others | AFS-C020 | Supports the second half of the claim; inference |
 | Asking somebody outside the chain of command helps more often than asking superiors, with exceptions both ways | None | New as a comparison of cases |
 | The reading from the office explains why such bonds arise so regularly, the reading from persons why they turn out so differently | AFS-C017 | Leaves AFS-C017 open and names the evidence on each side |
+
+## The person addressed and the person who answers
+
+In the Summer hearing the daughters expect their parents, who have posts in the administration, to defer. Their father protests the condemnation of an effort to save a life. Their mother objects to the chief saying this in Ruri’s presence and making Ayame hear it too. The twins then look at the parents differently. Ayame also signals them to stop. Care runs in more than two directions here. The father addresses the official who is judging the girls, the mother names both girls as hearers, and a daughter tries to protect her parents from further professional exposure. Their childhood memory of being put in the car for training after the parents had won permission for Ruri to commute explains why such public defiance surprises them. (SUM1:s012:p0166–0185, s034:p0062–0094.)
+
+Robert’s tact has two demonstrably different results. To Chloe he supplies thanks that Daphne never uttered. Later, when Hinagiku asks Daphne to help her clear the rubble, Robert explains the difference in their experience, suggests letting Daphne follow Hinagiku’s demonstration, brings the child forward and encourages her. Daphne answers for herself. An observer can see the difference without knowing whether she forgave Chloe, or whether shyness alone accounts for her earlier silence. Murata’s conversation with Kaya in the school corridor gives a third possibility. The teacher reports arrangements already made, admits where her authority ends, and offers academic work. Kaya is free to dislike the homework while receiving the accommodation as care. (AUT2:s044:p0101–0122, p0218–0235, TWILIGHT:s018:p0036–0060.)
+
+Rōsei offers a contrary case against treating permission as a stable trait of a good protector. In Kyōkoku he embraces both Hinagiku and Sakura without first asking, lets go, and apologizes. In a later walk he checks Nadeshiko’s assent before lifting her. She keeps something from her own guardian in that encounter. One scene reaches a question and an answer. The other reaches an apology. Both matter to how Rōsei’s care is received, and neither licenses a forecast of physical contact without regard to the recipient and occasion. (AUT2:s044:p0163–0169, TWILIGHT:s033:p0188–0207, p0388–0403.)
