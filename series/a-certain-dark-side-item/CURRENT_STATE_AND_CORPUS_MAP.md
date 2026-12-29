@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.33"
+version: "2.34"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-29
-basis_commit: "a332bfdd2f086ca4c53eb5a01a77798cc58f9f1b"
+basis_commit: "5b0ac02989d1685c1a9bb7f31c46fdb59f4b5d4c"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -147,6 +147,8 @@ In [Who can expect protection?](models/ITEM_V07_MODELS_CITY.md) the question cha
 In [Work and its price](models/ITEM_V07_MODELS_WORK.md), B starts the division of work and gets the last choice. Follow [what a threat is worth](models/ITEM_V07_MODELS_WORK.md#the-value-of-letting-someone-finish) or [the offer of a longer stay](models/ITEM_V07_MODELS_WORK.md#the-price-of-another-day). The [fifteen decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#work-and-its-price) bring the total to 45 individual accounts. Each has a review against known sources. The questions for the comparison now have a separate record.
 
 Start with [the offer at the pastry counter](models/ITEM_V07_QUESTIONS.md#a5--all). Would the same choice count against an account of what distinguishes the four? The [forty-six questions](models/ITEM_V07_QUESTIONS.md#where-to-begin) and the [decision on their use](ITEM_MISSION_AND_PAGE_LEDGER.md#before-anyone-answers) precede the responses and judgments.
+
+The [register](models/ITEM_V07_ANSWERS.md) gives two answers to each question, with a separate pair for each of the four at the counter. Read the [conditions](ITEM_MISSION_AND_PAGE_LEDGER.md#what-the-readers-received) before comparing them. The answers are hypothetical. They supply no evidence about the story.
 
 ### The V03 checkpoint
 
