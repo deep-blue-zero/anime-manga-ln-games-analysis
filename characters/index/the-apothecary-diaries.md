@@ -173,6 +173,7 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - `volume-06`: LIGHT_NOVEL VOLUME: Volume 06: administration, crisis and courtship.; continuity `japanese-light-novels`
   - `volume-07`: LIGHT_NOVEL VOLUME: Volume 07: proposal and diplomacy.; continuity `japanese-light-novels`
   - `volume-08`: LIGHT_NOVEL VOLUME: Volume 08: the Go contest and self-branding.; continuity `japanese-light-novels`
+  - `volume-09`: LIGHT_NOVEL VOLUME: Volume 09: the burn aftermath, the voyage decoy and the balcony scene.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`v01-character-ledger` — Character ledger: AP-SUB-002, states AP-CS-0002, 0014 and 0026, directed ties and register rows (V01-V03); V04 state AP-CS-0034 and V04 directed rows naming the subject](../../series/the-apothecary-diaries/CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md)
   - [`v01-claim-ledger` — Claim ledger: AP-C-0003 with later revisions and AP-D-0001 and other claims naming this subject (V01-V04)](../../series/the-apothecary-diaries/CLAIM_EVIDENCE_AND_REVISION_LEDGER.md)
@@ -185,6 +186,7 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - [`v06-deep-reading` — V06 deep reading: brooding and farce, administration, crisis leadership, proposal pressure, vocative avoidance (sections 2, 4-6)](../../series/the-apothecary-diaries/readings/AP_JP_V06_READING.md)
   - [`v07-deep-reading` — V07 deep reading: self-restraint, exhaustion, direct proposal and vocative, plain declaration, aid deal (sections 2.4, 5.2, 6.1)](../../series/the-apothecary-diaries/readings/AP_JP_V07_READING.md)
   - [`v08-deep-reading` — V08 deep reading: strategy against Lakan, self-branding, vocative habit (sections 2.4, 3.1, 4, 5.2, 6.1)](../../series/the-apothecary-diaries/readings/AP_JP_V08_READING.md)
+  - [`v09-deep-reading` — V09 deep reading: wound and plea, decoy scheme, self-erasure and vocative habit (sections 2.2, 2.4, 2.5, 5.2, 6.1-6.2)](../../series/the-apothecary-diaries/readings/AP_JP_V09_READING.md)
 
 <a id="lakan"></a>
 
@@ -210,6 +212,7 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - `v04`: LIGHT_NOVEL VOLUME: Volume 04: investigation, the night raid and his deference to Luomen. Volume 03 appearances are offstage and not claimed.; continuity `japanese-light-novels`
   - `volume-06`: LIGHT_NOVEL VOLUME: Volume 06: bereavement and the unfinished game.; continuity `japanese-light-novels`
   - `volume-08`: LIGHT_NOVEL VOLUME: Volume 08: the Go contest.; continuity `japanese-light-novels`
+  - `volume-09`: LIGHT_NOVEL VOLUME: Volume 09: one inquiry on Anan.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`character-ledger` — Character ledger: AP-SUB-024, state AP-CS-0015, ties AP-REL-0017 to 0021, 0024 and 0031, register row AP-L-0016; V04 state AP-CS-0042 and V04 directed rows naming the subject](../../series/the-apothecary-diaries/CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md)
   - [`claim-ledger` — Claim ledger: AP-C-0014, AP-C-0015 and AP-D-0011; V04 entries naming the subject](../../series/the-apothecary-diaries/CLAIM_EVIDENCE_AND_REVISION_LEDGER.md)
@@ -218,6 +221,7 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - [`v04-deep-reading` — V04 deep reading: Go with Fengxian, the colour trap on Shishou, the raid and deference to Luomen (sections 4-5, where the subject is named)](../../series/the-apothecary-diaries/readings/AP_JP_V04_READING.md)
   - [`v06-deep-reading` — V06 deep reading: loss of purpose, Fengxian's unfinished Go game, bereavement, calling her his wife (sections 2.2, 3.1, 4, 5.2)](../../series/the-apothecary-diaries/readings/AP_JP_V06_READING.md)
   - [`v08-deep-reading` — V08 deep reading: the Go contest: blunder, resumed win, review and repayment by troop moves (sections 2.4, 3.2, 4.6)](../../series/the-apothecary-diaries/readings/AP_JP_V08_READING.md)
+  - [`v09-deep-reading` — V09 deep reading: sensory detection of the tobacco smoker on Anan (sections 2.4, 4)](../../series/the-apothecary-diaries/readings/AP_JP_V09_READING.md)
 
 <a id="lihaku"></a>
 
@@ -365,6 +369,7 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - `volume-04`: LIGHT_NOVEL VOLUME: Volume 04: recall for the breech case, public-health work and permanent court service. Volume 03 references are offstage and not claimed.; continuity `japanese-light-novels`
   - `volume-07`: LIGHT_NOVEL VOLUME: Volume 07: court physician work during the poisoning affair.; continuity `japanese-light-novels`
   - `volume-08`: LIGHT_NOVEL VOLUME: Volume 08: one forensic deduction.; continuity `japanese-light-novels`
+  - `volume-09`: LIGHT_NOVEL VOLUME: Volume 09: the dissection book and his account of his past.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`character-ledger` — Character ledger: AP-SUB-021, states AP-CS-0010 and 0023, ties AP-REL-0011 and 0031; V04 state AP-CS-0041 and V04 directed rows naming the subject](../../series/the-apothecary-diaries/CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md)
   - [`claim-ledger` — Claim ledger: AP-C-0006, and AP-C-0002 on the discipline he taught Maomao; V04 entries naming the subject](../../series/the-apothecary-diaries/CLAIM_EVIDENCE_AND_REVISION_LEDGER.md)
@@ -374,6 +379,7 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - [`v04-deep-reading` — V04 deep reading: recall, health leaflets, tracing the kitten and court post (section 4, Movement II)](../../series/the-apothecary-diaries/readings/AP_JP_V04_READING.md)
   - [`v07-deep-reading` — V07 deep reading: imposed silence for safety, diagnosis, reluctant co-signature, friction with Maomao (sections 2.3-2.4, 3.1, 4, 5.2)](../../series/the-apothecary-diaries/readings/AP_JP_V07_READING.md)
   - [`v08-deep-reading` — V08 deep reading: sound-delay deduction in the military inquiry (sections 2.2, 4)](../../series/the-apothecary-diaries/readings/AP_JP_V08_READING.md)
+  - [`v09-deep-reading` — V09 deep reading: condition set for reading the dissection book, his mentor's history and the dissection ban (sections 2.2, 4)](../../series/the-apothecary-diaries/readings/AP_JP_V09_READING.md)
 
 <a id="maomao"></a>
 
@@ -403,6 +409,7 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - `volume-06`: LIGHT_NOVEL VOLUME: Volume 06: investigations and her position between Jinshi and the Empress faction.; continuity `japanese-light-novels`
   - `volume-07`: LIGHT_NOVEL VOLUME: Volume 07: medical-assistant work and the poisoning affair.; continuity `japanese-light-novels`
   - `volume-08`: LIGHT_NOVEL VOLUME: Volume 08: casework and her relation with Jinshi.; continuity `japanese-light-novels`
+  - `volume-09`: LIGHT_NOVEL VOLUME: Volume 09: burn care, surgical training and her relation with Jinshi.; continuity `japanese-light-novels`
 - Reviewed current evidence:
   - [`v01-character-ledger` — Character ledger: AP-SUB-001, states AP-CS-0001, 0013 and 0025, directed ties and register rows (V01-V03); V04 state AP-CS-0033 and V04 directed rows naming the subject](../../series/the-apothecary-diaries/CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md)
   - [`v01-claim-ledger` — Claim ledger: AP-C-0002 with later revisions and other claims naming this subject (V01-V04)](../../series/the-apothecary-diaries/CLAIM_EVIDENCE_AND_REVISION_LEDGER.md)
@@ -415,3 +422,4 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - [`v06-deep-reading` — V06 deep reading: lingering fear, refusal to claim knowledge, defence of Luomen, refusal to oppose Gyokuyou (sections 2, 4-5)](../../series/the-apothecary-diaries/readings/AP_JP_V06_READING.md)
   - [`v07-deep-reading` — V07 deep reading: refusal of martyr suicide and staged death, grief, friction with Luomen, restraint (sections 2.4, 4-5)](../../series/the-apothecary-diaries/readings/AP_JP_V07_READING.md)
   - [`v08-deep-reading` — V08 deep reading: deductions, halting Yao's self-cutting, anger at Jinshi, withheld consent (sections 4-5)](../../series/the-apothecary-diaries/readings/AP_JP_V08_READING.md)
+  - [`v09-deep-reading` — V09 deep reading: burn care, puzzle of Luomen's book, surgical training, rebukes and consolation of Jinshi (sections 2, 4, 5.2)](../../series/the-apothecary-diaries/readings/AP_JP_V09_READING.md)
