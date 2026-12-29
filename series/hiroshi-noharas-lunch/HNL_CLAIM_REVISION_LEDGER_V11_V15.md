@@ -23,7 +23,7 @@ Rows for V01 to V05 and for V06 to V10 are in [the first ledger](HNL_CLAIM_REVIS
 | Claims | 25, five of them tested in every volume |
 | Questions | 18, three open and three parked |
 | Forecasts | 43, closed; none is written in the sequential reading |
-| Volumes entered | 2 of 5 |
+| Volumes entered | 3 of 5 |
 | Intertext claims accepted | 0 |
 | Parent-work, adaptation or outside restaurant claims | OUT_OF_SCOPE |
 
@@ -154,6 +154,7 @@ Append material changes with the accepted volume, never automatic confirmations.
 | HNL-CH-018 | 2026-12-29 | Opened at the semantic checkpoint after V10 | Schemas and state in force entered from the checkpoint; no record of V11 |
 | HNL-CH-019 | 2026-12-29 | V11 reconciliation | Test rows for HNL-C0003, HNL-C0004, HNL-C0015 and HNL-C0017; HNL-R0073 to HNL-R0076; HNL-Q0009, HNL-Q0015 and HNL-Q0016 gain; no new claim. Tested by the closure review, which took 95 out of the occasions of HNL-R0075 (`V11/C-62`) |
 | HNL-CH-020 | 2026-12-29 | V12 reconciliation | Test rows for HNL-C0003, HNL-C0004, HNL-C0005 and HNL-C0017; HNL-R0077 to HNL-R0080; HNL-Q0009, HNL-Q0015 and HNL-Q0016 gain; HNL-C0017 receives a limit; no new claim. Tested by the closure review, which corrected the list of admissions in HNL-R0077 and the page description in the test row of HNL-C0017, and added a second line on HNL-Q0013 (`V12/C-72`, `V12/C-73`, `V12/C-82`) |
+| HNL-CH-021 | 2026-12-29 | V13 reconciliation | Test rows for HNL-C0003, HNL-C0004, HNL-C0015 and HNL-C0017; HNL-R0081 to HNL-R0084; the falsifier of HNL-C0003 is met by 112 and the claim is restated as a tendency with a new falsifier; the result of chapter 61 in the case table of HNL-C0015 is corrected; HNL-Q0009, HNL-Q0015 and HNL-Q0016 gain; no new claim. Tested by the closure review, which added a sentence to the falsifier in HNL-R0081 and corrected the test row and the case row of 115 (`V13/C-70`, `V13/C-79`) |
 
 ## Volume blocks
 
@@ -245,3 +246,51 @@ Status and confidence of the four claims are unchanged. The falsifiers of HNL-C0
 | HNL-Q0016, what has changed on each side | 101 presupposes 65, by a printed note (i0033 P1). 104: the manager remembers a guest of the trial days (i0088 P2). 106: Haruka speaks of a man who "always" turns up (i0113 P4), and he knows nothing | OPEN. Gains. Against it: Kawaguchi refers to no earlier lunch in 100 or 107, although the latter resembles 90 |
 
 HNL-Q0013, whether his standards are framed by gender, stays parked and receives two lines. In 104 Hiroshi himself thinks that ribbon and voice make the robot look like a girl (i0079 P3), a remark on appearance and no standard. In 100 an old man says of the song through the wall 「男だね〜」 ("What a man!", i0020 P3). The standard there is the listener's and not Hiroshi's.
+
+## V13 records
+
+Witness for bare locators in this section: HNL-JP-V13-W01. Locators of other volumes are written out. Dispositions are in the [V13 checkpoint](checkpoints/HNL_V13_CHECKPOINT.md), arguments in the [V13 deep reading](readings/HNL_V13_DEEP_READING.md). V13 enters no new claim.
+
+### V13 tests
+
+| Claim | For, in V13 | Best counterexample in V13 | Decision |
+|---|---|---|---|
+| HNL-C0003 | 115, firm: he thinks Mao's challenge reckless for "so slight a woman" (i0113 P1); she guesses it, does not wait for an answer, and her photograph refutes him (P2–P6); he shows surprise and praises her (i0114 P1–P2). 117, firm: he believes that the owner is watching for an offence (i0146 P3), learns why the man looks (i0154 P3) and gives thanks for the meal (P5) | 112: he takes the driver's wife for a small daughter and his mother for a wife (i0059 P2, P5), asks after the daughter, is corrected twice and says aloud 「いやぁ〜〜〜勘違いしてましたぁ〜〜〜!!」 ("Well, I had it all wrong!!", i0070 P6) | **Falsifier met.** REVISE to a tendency, with a new falsifier (HNL-R0081). Not counted: 109, where his fear of the guests is first called unfounded after he has left (i0020 P3–P4); the four men of 112, whom he never addresses; the driver's face (i0056 P4), on which nothing corrects him; 116, where the error is Haruka's |
+| HNL-C0004 | none: Kawaguchi is seen in 110 for one unanswered sentence, too briefly for the base | 112: to ring one's family is 「とてもいいこと」 ("a very good thing", i0060 P2). He praises what the driver does and states no rule | PRESERVE with new totals (HNL-R0082). Falsifier not met. 112, 113 and 115 join the chapters with somebody else; he volunteers no norm in them |
+| HNL-C0015 | none firm | 111, looked at: by the caption he humours Misae with the offer to buy eggs (i0054 P6). The thing offered replaces what he has eaten, and he has just said so | PRESERVE (HNL-R0084), the third volume of the five without a firm case. 113 is the sequel of 61: thanked for that lunch, he does not say what it was for (i0083 P3) |
+| HNL-C0017 | 115, less clear: the business has slipped his mind; Mao takes it up, he thinks so (i0116 P3–P4), and it is settled in two panels (P5–P6) | the same: no food had come yet, so that he had no pleasure to give up, and it is Mao who keeps to the subject | REVISE, one less clear chapter added (HNL-R0083). Falsifier not met |
+
+HNL-C0005 has no case. In 111 Misae asks nothing, and he names himself as the cause unasked (i0054 P6).
+
+Case rows for HNL-C0003, in continuation of the [table above](#cases):
+
+| Chapter | What he believed | How he learns | What he says or does then |
+|---|---|---|---|
+| 112 | the driver was talking to a small daughter and a wife (i0059 P2, P5) | Ōgata laughs and names his wife and his mother (i0070 P4, P6) | first 「あ…そうだったんですか」 ("Oh... so that's how it was", P5), then the admission (P6); his dismay at the baby talk stays a thought |
+| 115 | the challenge is impossible for Mao (i0113 P1) | she guesses the thought (P2), says at once that it is all right and shows her photograph (P3–P6) | surprise and praise (i0114 P1–P2); not that he had thought it of her |
+| 117 | the owner is watching him for some offence (i0146 P3) | he says that he likes to see his guests' happy faces (i0154 P3) | understands in thought (P4); aloud thanks for the meal (P5) |
+
+Correction to the case row of 61 for HNL-C0015 [above](#cases). The result given there, "helped by something else", is too narrow. The wrestler himself says in 113 that meeting Hiroshi let him go on (i0082 P2), and names the discovery about intervals besides (P3). The result now reads: helped, by his own later account through the meeting, and by a discovery about eating that was no part of the plan.
+
+Of the claims closed to routine testing none is reopened. For HNL-C0010 the thanks of 113 were looked at: no printed thought had asked for them. The description of HNL-C0022 holds in all three cases of HNL-C0003, since each time the other person says or shows the thing itself.
+
+### V13 revisions
+
+| Revision | Claim | Date | Predecessor | Old formulation | Transition | New formulation | Horizon | Reason | Affected | Live alternative |
+|---|---|---|---|---|---|---|---|---|---|---|
+| HNL-R0081 | HNL-C0003, with HNL-C0018 | 2026-12-29 | HNL-R0077 | "he does not tell that person that he was mistaken. Through V12 this happens with somebody whom he could tell in fifteen chapters ... and he says so in none". Falsifier: "One page on which he tells a person that a belief about him or her, printed before or acted on, was wrong" | REVISE; the falsifier is met (i0070 P6), and a rule without exception becomes a tendency; three chapters added | When Hiroshi has taken somebody for something that he or she is not, or has misjudged what that person feels or intends, and finds it out, he mostly does not tell that person that he was mistaken. Through V13 this happens with somebody whom he could tell in eighteen chapters (21, 28, 35, 36, 61, 65, 68, 74, 75, 82, 84, 86, 89, 93, 101, 112, 115 and 117; less clearly 31, 73, 79, 83 and 92). He says so in one, 112, about the family of a driver, after the driver has corrected him twice. He does admit a fixed idea about food (32), that he had not read a paper to the end (41) and that he had failed to notice something that does the other person credit (61), and he apologises for faults in his own conduct, as in 80, 85, 101 and 103. New falsifier: a volume in which he tells the person in at least as many such chapters as he does not, with at least two in which he does. One further page on which he tells such a person does not meet this falsifier, but it ends the statement that he does so only in 112, and the count is then restated | V01 to V13 | `V13/C-04`, `V13/C-05`, `V13/C-06`: the supposition was printed and acted on, and he owns it to the man concerned. The restated claim is weaker than the old one and is not the same claim preserved | HNL-E-0120, HNL-K-0086, HNL-K-0088, HNL-K-0090 | Politeness, and a comic page that ends on the shock; for 112, that the driver's laugh had left little to confess |
+| HNL-R0082 | HNL-C0004 | 2026-12-29 | HNL-R0078 | "In about twenty chapters, 101 and 105 among them, he spends a meal or a longer talk with somebody else" | PRESERVE; totals and horizon | Of his own accord Hiroshi voices a general norm mostly to juniors at work: in thirteen of the twenty chapters with a junior in extended company (7, 20, 32, 33, 36, 37, 41, 45, 58, 72, 84, 95; less clearly 107; not in 13, 21, 47, 69, 76, 78 and 90). In twelve of the thirteen the junior is Kawaguchi, the exception being Wakai in 36, so that rank and this one bond cannot be separated. In about twenty-three chapters he spends a meal or a longer talk with somebody else (22, 47, 57, 61, 65, 68, 69, 70, 74, 75, 77, 79, 83, 85, 86, 87, 89, 93, 101, 105, 112, 113, 115; 103 stands at the edge), and he volunteers a norm in one of them, 85, where he excuses himself for his talk. Dared or asked, he states one in 69 and 105 and, less clearly, in 68 and 78. To staff, strangers and his family he volunteers none | V01 to V13 | `V13/C-07`; `V13/C-46` | HNL-SP-0067 | Ordinary manners between ranks |
+| HNL-R0083 | HNL-C0017 | 2026-12-29 | HNL-R0080 | "(4, 26, 41, 64, 80, 82 and 97; in 19 after emptying his bowl at full speed; 40 ends before any answer is shown)" | REVISE; one less clear chapter added | When something recalls to Hiroshi a person, or a duty that a single act can settle, that has slipped his mind over a lunch or an outing, he turns to it at once and does not first draw out his pleasure (4, 26, 41, 64, 80, 82 and 97; less clearly 115; in 19 after emptying his bowl at full speed; 40 ends before any answer is shown). A task that asks for thought he takes up in word and loses again in the next pastime (108). That he forgets, or that he keeps such things in mind, is no rule: both occur | V01 to V13 | `V13/C-46`: the matter is settled at once, but another person keeps to it and nothing has to be given up | HNL-M-0115 | He follows the partner's lead, as at every step of that lunch |
+| HNL-R0084 | HNL-C0015, with HNL-C0021 | 2026-12-29 | HNL-R0075 | case row of 61: "helped by something else" | PRESERVE; the wording of the claim stands; one result corrected | Unchanged. No firm case in V11, V12 or V13 | V01 to V13 | `V13/C-12`: the wrestler's own account, in a chapter whose printed note refers to 61 | HNL-E-0121, HNL-K-0087 | Gratitude enlarges the share of one lunch: 「すべて」 ("all", i0083 P3) |
+
+HNL-C0003 is SUPPORTED as a tendency; the observation is HIGH, the trait MODERATE. Status and confidence of the other claims are unchanged, and their falsifiers stand as printed.
+
+### V13 questions
+
+| Question | What V13 adds | Disposition |
+|---|---|---|
+| HNL-Q0009, whether he says that a kindness or a mistake concerns somebody present, and what that person makes of it | Mistake: 112, admitted to the driver (i0070 P6), whose answer is not shown; 111, admitted at once and made good (i0054 P6); 115 and 117, passed over. Kindness: 113, thanked for the lunch of 61 he disclaims it (i0083 P3); 110, an apology that is only thought (i0022 P6) | OPEN. Gains. The first misjudgement of a person that he owns to that person. Mao and Akushion draw false or partial conclusions from what he leaves out |
+| HNL-Q0015, promises and unfinished matters | 113: the crisis of 61 returns as settled. New: a second lunch with Mao that he did not take in, the weekend visit to the dinosaur restaurant, the Mongolian restaurant not reached, the eggs, two resolves to come again (109, 117) | OPEN. Gains. Of the older matters only that of 61 is settled |
+| HNL-Q0016, what has changed on each side | 113 presupposes 61 by a printed note (i0073 P3): the wrestler has a career behind him, a shop and a wife, and Hiroshi has changed least (i0079 P7, i0082–i0083). 116: Haruka knows him at once (i0127 P5), and he does not know her. 111 recalls the scolding of 80 and acts on it (i0053 P5) | OPEN. Gains. Against it: nothing in 110 refers to an earlier lunch with Kawaguchi, and nothing in 116 to Haruka's hope or regret |
+
+HNL-Q0013, whether his standards are framed by gender, stays parked and receives one line. In 115 he finds that Mao 「若いのにしっかりした印象で」 ("gives an impression of steadiness though she is young", i0107 P2), and he measures the challenge by the slightness of a woman (i0113 P1).
