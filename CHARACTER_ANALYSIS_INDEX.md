@@ -1223,7 +1223,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Zereschilt](characters/index/konosuba.md#zereschilt) | Original light-novel continuity, scoped current monograph | `konosuba:zereschilt@original-light-novel` | 残虐公; ゼーレシルト |
 | [Zesshi](characters/index/overlord.md#zesshi) | Japanese light novels | `overlord:zesshi@japanese-light-novels` | Zesshi; Zesshi Zetsumei; 絶死絶命 |
 | [Zesta](characters/index/konosuba.md#zesta) | Original light-novel continuity, bounded character study | `konosuba:zesta@original-light-novel` | ゼスタ |
-| [Zhang Lan](characters/index/to-be-hero-x.md#zhang-lan) | To Be Hero X animated series | `to-be-hero-x:zhang-lan@animated-series` | ジャン・ラン; 张兰; Zhāng Lán |
+| [Zhang Lan](characters/index/to-be-hero-x.md#zhang-lan) | To Be Hero X animated series | `to-be-hero-x:zhang-lan@animated-series` | チャン・ラン; 张兰; Zhāng Lán |
 | [Ōgaki Chiaki](characters/index/yuru-camp.md#ogaki-chiaki) | Japanese manga | `yuru-camp:ogaki-chiaki@manga` | 大垣千明 |
 | [Ōgigumo](characters/index/a-certain.md#ogigumo) | A Certain Dark Side ITEM Japanese light novels | `a-certain:ogigumo@item-japanese-light-novels` | おうぎぐも; 扇蜘蛛; Ōgigumo |
 | [シャオ・ヘイフォン](characters/index/tokyo-7th-sisters.md#xiao-heifeng) | Tokyo 7th Sisters game | `tokyo-7th-sisters:xiao-heifeng@game` | — |
