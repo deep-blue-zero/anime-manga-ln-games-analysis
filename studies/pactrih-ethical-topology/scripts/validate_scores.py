@@ -31,9 +31,9 @@ AXES = list("PACTRIH")
 COLUMNS = ["Character", *AXES, "Type", "Humane Regard", "Moral Structure", "Unit"]
 UNIT_CODES = {0: "Character", 1: "Faction", 2: "Historical Agent"}
 # publish_release.py updates DATASET_VERSION, COUNTS and PINS together.
-DATASET_VERSION = "v37"
-ATLAS_VERSION = "v4"
-COUNTS = {"Character": 144, "Faction": 7, "Historical Agent": 8}
+DATASET_VERSION = "v38"
+ATLAS_VERSION = "v5"
+COUNTS = {"Character": 152, "Faction": 7, "Historical Agent": 8}
 BASELINE_COUNTS = {"Character": 85, "Faction": 7, "Historical Agent": 8}
 BASELINE_ROWS = 100
 EXPECTED_ROWS = sum(COUNTS.values())
@@ -44,10 +44,11 @@ BASELINE_PINS = {
 }
 PINS = {
     "data/inherited_successors.json": (7279, "ba6b75181fc8b82e8b7ea6378805876496f92b255a734bb67523d1ac5b155fb3"),
-    "data/pactrih_scores.csv": (25251, "e049b662e155c9032ffc1e1ae7a89e578c8a39f5dab8e012edfa7b7da3e25200"),
-    "interactive/atlas.html": (56579, "e30dd00afaab500138c92d32d8c28569860abaf5828c824c18b3b21fa6306295"),
-    "audits/projection_metadata.json": (30885, "165cced945e75232c3aa0c5c3a0e9242e3290c00dba08953182e5b1b9beed97e"),
+    "data/pactrih_scores.csv": (27708, "ba76dd2be0f242c456f46f8f6b7f9c42b40acb4178158c5de03443e9edd48506"),
+    "interactive/atlas.html": (67104, "23444c7b03a95982bdf6da286c85f60d95bb90f33eecade57f04cba77282e297"),
+    "audits/projection_metadata.json": (32760, "d9720122948bf443da41fd255c68dc37b085c311c7177e45e0dc84f49bac29f3"),
     "data/atlas_reference.json": (10689, "f408ee7eb38a4b4660963b4bf762a46f3c6ea5b08c2318cd454aab85a3b5e7f7"),
+    "data/series_index.json": (5426, "fafab3183b1afb3ee3601b05536deb7c9fa9f01f34d1de4420bf35b47da42004"),
 }
 SOURCE_CSV_PIN = (12658, "32d23e61134df1336af482e976e2006bb7a1321415b8b01cd13fdcf785d73f59")
 RAW_PATTERN = re.compile(r"const raw\s*=\s*(\[.*?\])\s*;\s*const data\s*=", re.S)
@@ -237,7 +238,7 @@ def validate_snapshot(root: Path, *, javascript: bool = True) -> dict:
     check((root / "audits/projection_metadata.json").read_bytes() == rebuilt_metadata,
           "Projection metadata differs from deterministic rebuild")
     check(set(PINS) == {"data/pactrih_scores.csv", successors.OVERLAY_PATH, "interactive/atlas.html",
-                        "audits/projection_metadata.json", "data/atlas_reference.json"},
+                        "audits/projection_metadata.json", "data/atlas_reference.json", build_atlas.SERIES_FILE},
           "Successor release pins have not been reviewed")
     fingerprints = {}
     for path, (size, digest) in PINS.items():
