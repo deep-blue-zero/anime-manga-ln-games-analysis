@@ -3,14 +3,14 @@ title: Generic Multi-Document Synthesis Architecture Template
 artifact_id: GENERIC_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_TEMPLATE
 artifact_type: generic_synthesis_architecture_template
 artifact_role: reusable_corpus_level_architecture_template
-version: "1.2"
+version: "1.3"
 status: canonical
 scope: bootstrap template for a project's synthesis/corpus architecture in any medium
 authority_scope: this_reusable_reference_only
 adoption: opt_in
 project_local_authority: false
 created: 2026-10-24
-last_updated: 2026-11-15
+last_updated: 2026-12-28
 maintainer: Claude + user
 source_boundary: "Architectural reference only; no series findings or primary-source evidence"
 do_not_use_as_current_authority: false
@@ -211,6 +211,8 @@ If reconstruction is in scope, adapt the [generic character reconstruction metho
 - **placement**: reconstruction is a derived-use layer that routes to the literary corpus. It is not a parallel canon and not the master interpretive layer;
 - **timing**: evidence capture is prospective, during sequential reading; model building may run incrementally, mid-pipeline, or after literary release, as the dependency graph states;
 - **artifact split**: per subject and state, an evidence ledger, an operational model, and (separately) the character's monograph when the character qualifies for one. A monograph, including its compact operational profile, does not certify a model; a model does not replace a qualified character's monograph.
+
+For standalone models, identify where the [standard model sections and decision rules](CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md) will appear and how they link to the project’s evidence and validation records. This applies when producing a model and adds no initiation prerequisite.
 
 The project produces analysis and models. The reconstruction evaluator alone grades capability in the capability registry partitions `characters/reconstruction_capabilities/<namespace>/<subject>.jsonl`; the architecture never assigns those grades.
 
@@ -460,6 +462,8 @@ Hazards in architecture text itself:
 - [Change-integration checklist](../policies/CHANGE_INTEGRATION_CHECKLIST.md): authorized paths, validation, and publication.
 
 # Revision history
+
+- **1.3 — 2026-12-28** • Section 8 routes standalone operational models to the shared presentation standard.
 
 - **1.2 — 2026-11-15:** Section 15, the sequential-reading contract and the initialization checklist name the project's multi-agent reading configuration under topology Section 4.1. Adds no mandatory folder or per-agent file.
 - **1.1 — 2026-11-14:** Aligned Section 8, the sequential-reading contract, the initialization checklist and the common failures with the self-contained character monograph standard (initiation Section 5.5.1). Adds no mandatory folder, ledger or monograph.

@@ -7,7 +7,7 @@ generation: V2
 phase: 5
 specialist_number: 17
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; selected original-speed Mandarin WEB returns and native text checks under TBHX-AV-E01-001 LL1–12 and TBHX-AV-E08-001 CY1–10 and TBHX-AV-E11-002 QR1–12, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–54. Current Mandarin WEB amendments in formal §21, E17–18 J21, E23 U1–41, E24 Z1–125.
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; selected original-speed Mandarin WEB returns and native text checks under TBHX-AV-E01-001 LL1–12 and TBHX-AV-E08-001 CY1–10 and TBHX-AV-E11-002 QR1–12, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–54. Current Mandarin WEB amendments in formal §21, E17–18 J21, E23 U1–41, E24 Z1–125. Second systematic naming audit with individual WEB frames, LL13, official character and campaign labels and separately identified DB English SDH.
 canonical_home: 03 V2 Specialist Syntheses/03 Language Audio and Visual Form
 acoustic_scope: Lexical/discourse voice is canonical; pitch, timbre, breath, tempo, vocal placement, laughter, singing technique, and complete character-acoustic profiles remain outside this document unless directly auditioned in a cited local evidence artifact
 primary_claim_keys:
@@ -162,13 +162,15 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-18
-last_updated: 2026-12-28
-revision: READBACK-2026-12-28N4
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 ---
 
 # Mandarin Dialogue, Voice, Naming, Register, and Japanese Reference Audit
 
-> **Current reading · PORTRAITS-2026-12-28M.** Read the sections on family and address with [J21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#j21--who-was-fooled), [S54](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s54--a-role-above-the-ice) and [U41](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#u41--how-often-does-a-neighbour-have-to-ask). Use the cast credit with the words at the ice, then attend to the change of speaker at the fist. Retain the readings on address and professional figures below.
+> **Current reading · NAMES-2026-12-29Q.** For order of disclosure, edition differences and changes of address, see §§38–43 and the [second naming audit](../../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md#phase-7-evidence-routing-audit). Keep the source limits of §46.
+
+> **Earlier reading · PORTRAITS-2026-12-28M.** Read the sections on family and address with [J21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#j21--who-was-fooled), [S54](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s54--a-role-above-the-ice) and [U41](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#u41--how-often-does-a-neighbour-have-to-ask). Use the cast credit with the words at the ice, then attend to the change of speaker at the fist. Retain the readings on address and professional figures below.
 
 > **Earlier revision · PORTRAITS-2026-12-28L.** See [CY10](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs) for naming and address in §§27–28, [J20](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#j20--what-the-man-in-pink-calls-it) for the correction to an executive’s term and §41 for the provisional crosswalk.
 
@@ -1076,6 +1078,8 @@ A current English-facing synthesis should use the official English surface while
 
 **NM-008 resolved here.** At E21 W443.75 the Mandarin name of the hero currently in tenth place is `不倒`. His status as a symbol makes targeting him likely to alert (`惊动`) the Commission. Japanese cue 73 `ミスター・スタンド` is Firm Man in that discussion. The stronger language of making an enemy of the Commission in the following cue should stay with that witness. At E03 W523.875 the source art itself plays FIRM MAN against an inverted FALL MAN. The opposing titles make vulnerability readable without changing the working name of the person ([E01–04 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) FM1–3).
 
+A small correction with a large cost to retrieval. Search E15 in Japanese for `チャン・ラン` (Zhang Lan). The same spelling occurs eight times, from JA86 to JA209. The English and Japanese Ghostblade cards confirm the pairing (NM-059). In the same episode the invitation to open two shops has one name in JA60 and 138, two spellings in DB93 and 208. The Mandarin caption reads `王一` (Wang Yi, W273). Treat Wong Yi in the first DB line as a variant within that edition. A repeated offer gives a better test of this than phonetic resemblance between two names.
+
 ---
 
 ## 39. Japanese reference function IV: source flattening or shift
@@ -1097,6 +1101,8 @@ None of these makes the Japanese “wrong.” Each is a translation decision wit
 The audit’s central discipline is to preserve the difference rather than harmonize it away.
 
 **SP17-14 — Japanese localization often preserves dramatic function while shifting metaphor, ontology, or agency; those shifts are comparative evidence, not grounds for silently normalizing the Mandarin source.**
+
+At E10 W47.750 Qīng describes getting carried away in conversation with Queen and the others. The word for senior survives into the call directed at Queen herself at W661.750 (CN6, 144, JA3, 164). E11 gives a finer distinction. Qīng greets `小强前辈` (Xiao Qiang as a senior, W1112.875), then addresses `小强哥哥` (big brother Xiao Qiang, W1154.750). At first she bows to a professional senior. Later she wants to hold his son. JA250 and 263 both use `リトルジョニーさん` (Little Johnny with a polite suffix). The name survives intact and the change of register from greeting to request is harder to hear. Compare [QR4](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md#qr4--who-offers-luck-e11) and [R17](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#r17--a-call-comes-back) with Little Johnny speaking to Ghostblade. The younger man drops the senior title for a familiar address in E20. JA110 and 204 still have the polite suffix used in E19 JA263 and 286.
 
 ---
 
@@ -1123,43 +1129,39 @@ E01 cue 134 shows interval collapse. E16's masked reporter shows why even a susp
 
 A confident audit records the mismatch. It does not hide it for the sake of a smoother bilingual transcript.
 
+The English captions can be most useful just where a literal transcription would prove least reliable. In E08, DB212 tags a worker Qian and DB219 reports the departure. W636.250 repairs the verb in CN124 and gives the familiar name A-Qian. The same Latin spelling serves the surname of Teacher Qian in E05 DB59. Mandarin W168.125 gives the teacher a different character. A speaker label can distinguish two people in a room, yet a search by that label can join two people in different stories. The pairing of the two Deans (NM-022, 040) poses the same problem for a title.
+
+English names can even create a choice the speaker has reason to doubt. In E07 DB195 the veteran appears to have a safer technique called Double Edge to fall back on. Compare A135–142 and the Mandarin return at W578.875–598 ([§18.2](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md#182-two-invitations-to-decide--t020)). Yan sees an opening when the veteran attacks. Yang’s `双刃剑` (double-edged sword) is a reason the veteran himself would know to avoid using Lightning Slash. Japanese 111 retains the figure. Turning this warning into the name of an alternative technique changes the point of Yang’s objection. See [07](../01%20Characters%20and%20Relationships/07_YANG_CHENG_ESOUL_POMELO_AND_INHERITED_HEROISM.md) and NM-013.
+
 ---
 
 ## 41. The crosswalk audit and its additions
 
-The initial Phase-5 pass reviewed **77** keys. Version 2.7 adds NM-078 for Yan Feng, making **78**. Version 2.8 retains the set. These counts distinguish the recorded category labels even when their meanings are close.
+The first Phase 5 pass reviewed **77** keys. Yan Feng brought the number to **78**. The [second pass](../../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md#phase-7-evidence-routing-audit) reviews the same 78 and adds **29**. The **107** rows include a phone contact, a pair of fighters and the name of a flower. Neither the number of people in the season nor the size of the cast can be read off this table.
 
-The largest categories are:
+| Exact class or translation type | Count | Why keep the distinction |
+| --- | ---: | --- |
+| Personal name | 22 | Private identity can outlast a title. |
+| Hero identity | 11 | A title can outlast its bearer. Mixed roles have their own rows. |
+| Organization | 6 | A local association and its office have a separate joint entry. |
+| Address or relational surface | 21 | Intimacy and dependence can travel together. |
+| Adapted or semantic localization | 30 | Blankster and the name of an opponent in a performance require scene evidence. |
+| Direct or phonetic carryover | 21 | A stable sound need not give a stable spelling. |
+| Institution, event or item translation | 13 | The name of a flower and the name of a project each need their own source. |
 
-- 22 adapted or semantic localizations;
-- 17 direct/phonetic carryovers in the joint category,
-- 13 address or relational surfaces including NM-076,
-- 12 institution/event/item translations;
-- several identity-state, group, historical-category, and external-alias cases.
-
-The distribution matters. The project is not dealing with a cast in which most names can be romanized once and forgotten. A large part of the corpus uses hero rebranding, semantic translation, relational address, and role/person splitting.
-
-The most recurrent semantic responsibilities are similarly heterogeneous:
-
-| Crosswalk responsibility | Current count or scale | Analytical consequence |
-|---|---:|---|
-| personal names | 18 direct personal-name rows, plus several mixed person/hero rows | private personhood cannot be inferred from the hero surface alone |
-| hero identities | 8 dedicated rows, plus mixed and continuity-state rows | title continuity may outlive or fork from bearer continuity |
-| organizations / platforms / institutions | at least 6 dedicated organizations plus translated event/item/institution rows | stable English house style is needed for institutional retrieval |
-| relational and professional addresses | 13 address-type localization rows plus additional mixed title rows | one referent may require several socially distinct lookup keys |
-| adapted or semantic localizations | 22 rows | official English or Japanese can legitimately re-author the surface rather than transliterate it |
-| direct or phonetic carryovers | 17 rows | romanization remains relatively stable, though person/role distinctions still matter |
-| institution/event/item translations | 12 rows | translation concerns world-model categories, not only character names |
-
-Twenty-one current English fields remain intentionally unresolved, pending, or inapplicable, mostly around minor persons, historical identities, addresses, items, and organizations. Japanese coverage is broader in some of those cases, but external Japanese aliases cannot manufacture absent Mandarin legal names.
+The first three counts concern the class column, the last four the localization column. Each counts only rows with the corresponding label. In the English column, **51** rows use a site form, **9** a marked display or episode form, **30** keep an English site equivalent unresolved and **17** need none. A dub spelling can be recorded in any of these cases without deciding which form a character page would use.
 
 The Phase-5 synthesis pass took the crosswalk to **v2.1** without a row merger. **v2.2** keeps the 77 keys, advances source bounds and resolves the E21 reference at NM-008 (§38). **v2.3** keeps those keys and updates the E08–10 evidence, including Ken and `小青` (Xiao Qing, a familiar address). **v2.4** separates the FOMO handle and the later addresses, as well as two Japanese witnesses to Qishi’s designations. **v2.5** distinguishes E14 Japanese 45 `ジャー代表` (Zac with an executive title) from 69 `アージャー` (Zac without the title), and corrects the E13 caller in NM-050. **v2.6** verifies the familiar designation `六哥` (“Brother Six”) and moves NM-076 into the relational class. The crosswalk remains `active_provisional` pending the Phase-7 claim-to-source audit and Phase-9 freeze.
 
 **v2.7.** E20 W779.250 gives `岩风` (Yan Feng). Compare the phonetic form in Japanese caption 122 and the English dub caption **Yan Fung** at B714.789. The dub spelling stays with its witness. An official character-page spelling is unresolved. The father's name and the familiar address used for his son elsewhere require separate lookups even when the translation loses a distinction. See the crosswalk for the editorial forms.
 
-**v2.8.** Earlier naming for Division and Vortex in the activist's answer and for the opponents in the proposed reconstruction of the historical battle. Retain FOCUS on Xinya's call to the editor and in the identification of the drones (U13, U33b). FOMO in DB SDH 252 and 487 gives a different company a part in this story. The working equivalences remain open to the second audit.
+**v2.8.** Earlier naming for Division and Vortex in the activist's answer and for the opponents in the proposed reconstruction of the historical battle. Retain FOCUS on Xinya's call to the editor and in the identification of the drones (U13, U33b). FOMO in DB SDH 252 and 487 gives a different company a part in this story. The second audit retains the Mandarin distinction.
 
 **v2.9.** Use [CY10](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs) for NM-019, 023–024, 029 and 043. E08 W992.458 gives Luo’s name in writing. The question to Liu Zhen at W417.375 already names Glimmer Lab. Keep the Japanese witness for Zhao apart from official name fields. The 78 identities and their distinctions stand.
+
+**v3.0.** The order of naming matters as much as the result. In E02 a report of recovery has already named Smile. In E11 an interrupted item has already named Liang. A report of a rescue elsewhere plays in the same room a moment later. Japanese and the abbreviated Chinese text make it much easier to miss Liang’s name than the DB line does. The WEB itself settles the question at W1060.750. That order changes the account of when a viewer is in a position to question a judgment ([LL13](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items), [13 §3](../01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#3-who-gets-the-news-first)). In contrast, the DB tag Queen in E08 and the Japanese tag for Little Johnny ahead of his introduction in E11 can make a connection *sooner* than a Mandarin viewer can put it into words. Keep the information offered by each edition distinct.
+
+The new [frame readings](../../04%20V2%20Evidence%20and%20Revision/TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md#names-across-broadcasts) supplement the earlier acoustic work. Use the [language ledger](../../02%20V2%20Longitudinal%20Ledgers/CHINESE_LANGUAGE_VOICE_AND_NAMING_LEDGER.md#what-a-name-can-date) for the first hearing or appearance actually supported and the [episode comparisons](../../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md#tags-and-forms-that-need-their-scene) for labels that need their surrounding turns. These are applications of SP17-07, 13–15. The test for a translation is what a listener would now be in a position to ask about the person.
 
 ---
 
@@ -1211,7 +1213,7 @@ Use:
 - FOCUS;
 - Spotlight as a working analytical translation pending an official English surface.
 
-A lexical trap at E20 W1472. The song caption uses `聚光灯` (“spotlight”). The organization provisionally called Spotlight in English is `探照灯` (“searchlight”). The visitor at W1479–1480 is Liang Long. His name comes from E21 W277.250. Luo Tong has already suggested a possible link with the organization in E19 W244–249. This later exchange leaves the possibility open (R2, R29, NM-064 and NM-074).
+A lexical trap at E20 W1472. The song caption uses `聚光灯` (“spotlight”). The organization provisionally called Spotlight in English is `探照灯` (“searchlight”). The visitor at W1479–1480 is Liang Long. E21 W277.250 supplies his self-identification for this comparison. E11 W1060.750 has already given the name. Luo Tong has already suggested a possible link with the organization in E19 W244–249. This later exchange leaves the possibility open (R2, R29, NM-064 and NM-074).
 
 A first combined mention may make the mapping explicit: “Liang Long / Dragon Boy,” “A-Hu / Ahu,” “Luo Li / Loli,” “Wang Yi / Ghostblade.” Do not alternate randomly after that.
 
