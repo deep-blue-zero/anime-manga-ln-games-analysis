@@ -27,6 +27,7 @@ Reviewed analysis subjects in the `three-days-of-happiness` namespace of the [Ch
   - `monograph-scope`: LIGHT_NOVEL CHAPTER: Bounded to her depicted existence in TDH-JP-01 chapters 1–15: the childhood chapter at ten, traces and testimony in chapters 3–9, the festival-night encounter and dinner (Ch09 P0136–Ch10 P0154) and her letter at twenty (Ch10 P0190–P0200). Her life between ten and twenty and her fate are not narrated. No other edition, translation or adaptation is claimed.; continuity `three-days-of-happiness-original-novel`
 - Reviewed current evidence:
   - [`novel-monograph` — Himeno novel monograph: bounded person-level portrait across U01–U15](../../series/three-days-of-happiness/studies/TDH_HIMENO_NOVEL_MONOGRAPH.md)
+  - [`synthesis-section-8` — Himeno: the frames she supplies, the retracted promise, both letters, the prophecy and her unnarrated fate](../../series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md#8-himeno-the-promise-the-letters-and-the-prophecy)
 
 <a id="kusunoki"></a>
 
@@ -50,6 +51,7 @@ Reviewed analysis subjects in the `three-days-of-happiness` namespace of the [Ch
   - `u01-u15-monograph`: LIGHT_NOVEL CHAPTER: Native chapters 1–15 of the single Japanese witness TDH-JP-01 (front matter and chapters; end paratext excluded), through the ending of chapter 15, which narrates the first morning, reunion and present happiness and projects the remaining days without narrating the deaths. No other edition, translation or adaptation is claimed.; continuity `three-days-of-happiness-original-novel`
 - Reviewed current evidence:
   - [`novel-monograph` — Kusunoki novel monograph: self-contained person-level portrait across U01–U15](../../series/three-days-of-happiness/studies/TDH_KUSUNOKI_NOVEL_MONOGRAPH.md)
+  - [`synthesis-section-6` — Kusunoki: entering disposition, staged development, attested changes and their limits, and ordinary life](../../series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md#6-kusunoki-development-and-its-limits)
   - [`u01-reading` — U01 accepted multi-agent deep reading: the unnamed narrator as a boy and at about twenty](../../series/three-days-of-happiness/readings/TDH_U01_DEEP_READING.md#7-characters)
   - [`u02-reading` — U02 accepted multi-agent deep reading: Kusunoki at twenty and the lifespan sale](../../series/three-days-of-happiness/readings/TDH_U02_DEEP_READING.md#7-characters)
 
@@ -74,6 +76,7 @@ Reviewed analysis subjects in the `three-days-of-happiness` namespace of the [Ch
   - `monograph-scope`: LIGHT_NOVEL CHAPTER: Native chapters 2–15 of TDH-JP-01 (she does not appear in chapter 1; end paratext excluded): the unnamed shop clerk of chapter 2, the watcher of chapters 3–14 and her return in chapter 15, whose remaining days are projected, not narrated. No other edition, translation or adaptation is claimed.; continuity `three-days-of-happiness-original-novel`
 - Reviewed current evidence:
   - [`novel-monograph` — Miyagi novel monograph: self-contained person-level portrait across U02–U15](../../series/three-days-of-happiness/studies/TDH_MIYAGI_NOVEL_MONOGRAPH.md)
+  - [`synthesis-section-7` — Miyagi: status of her testimony and lies, shown conduct, verdicts and their reversal, stated horizon and directional relationships](../../series/three-days-of-happiness/synthesis/TDH_NOVEL_SYNTHESIS.md#7-miyagi-a-figure-known-through-testimony-and-lies)
 
 <a id="shinbashi"></a>
 

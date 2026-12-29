@@ -125,6 +125,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-ordinary-second-mary` — Caroline: the attack on Mary, the replaceable experiment and the unresolved question about her own conviction](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#what-a-second-mary-could-replace) — **active provisional authority**
   - [`item-v02-solving-the-puzzle` — Caroline: the staged solution, her claimed foresight, the researcher's privilege she asserts and her death](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#solving-the-puzzle-on-the-enemys-schedule)
   - [`item-v02-what-counts-as-good` — Caroline: the attack on Mary, her definition of a person and the question of her sister's goodness](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#what-would-count-as-doing-good)
+  - [`model-evidence-v07` — Caroline@V02: C-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_CAROLINE_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Caroline@V02: rules on directing an opponent's attention, encouraging and directing Mary, meals, redress for a slight, Terejia, judging subjects by the work left in them, Mary's death and the last charge, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_CAROLINE_V07_MODEL.md) — **active provisional authority**
 
 <a id="item-experimental-subject-b"></a>
 
@@ -337,6 +339,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-sisters-interest` — Fremea's hopes for a school contest, her rivalry with Azumi and her sister's stake in it](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#an-interest-in-the-result) — **active provisional authority**
   - [`item-sisters-proposals` — Fremea's constellation offer, dinner wishes and the errand she takes on](../../series/a-certain-dark-side-item/synthesis/ITEM_SISTERS.md#two-proposals-for-the-future) — **active provisional authority**
   - [`item-v07-job-for-fremea` — Fremea's declarations at the festival and the task her sister gives her](../../series/a-certain-dark-side-item/readings/ITEM_V07.md#a-job-for-fremea)
+  - [`model-evidence-v07` — Fremea Seiverun@V07: FRM-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_SISTER_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Fremea Seiverun@V07: rules on recruiting help that leaves her a part, seeking recognition, aiming to come first, asking after Frenda, offering facts and accepting responsibility for supper, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_SISTER_V07_MODEL.md) — **active provisional authority**
 
 <a id="frenda-seiverun"></a>
 
@@ -534,6 +538,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-hanatsuyu-monograph` — Hanatsuyu Kuchikusa: portrait of the body-disposal specialist and parent, the DJ pastime, the household visit and the protection of Fremea](../../series/a-certain-dark-side-item/characters/ITEM_HANATSUYU_MONOGRAPH.md) — **active provisional authority**
   - [`item-v02-home-from-outside` — Hanatsuyu: recognition by her mask, pride in the twin apprentices, the open question of parental role and the disposal](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#a-home-read-from-the-outside)
   - [`item-v04-protection-chain` — Hanatsuyu: the intervention against the Army Ants, her remark on family and the prearranged paid commission](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#how-far-down-the-chain-can-protection-travel)
+  - [`model-evidence-v07` — Hanatsuyu Kuchikusa@V04: HT-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_HANATSUYU_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Hanatsuyu Kuchikusa@V04: rules on giving a family reason for work, answering a lingering concern, leaving a family question open and intervening with the customer absent, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_HANATSUYU_V07_MODEL.md) — **active provisional authority**
 
 <a id="hanayama-kamitsu"></a>
 
@@ -679,6 +685,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-team-the-choice-of-a-hostage` — Fox: the unit's combined attack and the choice she puts to Kinuhata with a blade at Takitsubo's throat](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#the-choice-of-a-hostage) — **active provisional authority**
   - [`item-v03-two-ways-of-fighting` — Inoue Fox: the warehouse fight and the four officers' combined attack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
   - [`item-v03-what-kinuhata-cannot-choose` — Inoue Fox: her argument about law and promises while holding the hostage](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#what-kinuhata-cannot-choose)
+  - [`model-evidence-v07` — Inoue Fox@V03: F-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_FOX_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Inoue Fox@V03: rules on directing the team, answering objections, public duty against hired violence, judging a refusal and a conditional debt, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_FOX_V07_MODEL.md) — **active provisional authority**
 
 <a id="inoue-rasupetsia"></a>
 
@@ -783,6 +791,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-tasking-family-declines` — Kagiyama Sasuke: the information commission, its excess and the reconstruction of a father's refusal as authorization](../../series/a-certain-dark-side-item/synthesis/ITEM_TASKING.md#a-family-declines-a-service) — **active provisional authority**
   - [`item-v03-investigators` — Kagiyama Sasuke: the buried knife, Freeze's refused mandate, his ability, the café encounter and the failed inference](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#the-investigators-who-cannot-afford-an-investigation)
   - [`item-voice-v07-without-mouth` — Kagiyama Sasuke: finger-written exchange with Saetani and the reading of the recorded refusal](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md#a-voice-without-a-mouth) — **active provisional authority**
+  - [`model-evidence-v07` — Kagiyama@V03: KG-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_KAGIYAMA_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Kagiyama@V03: rules on giving a listener a usable answer, defending photography, claiming a family's permission, turning the camera on an available subject and keeping an ambush in reserve, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_KAGIYAMA_V07_MODEL.md) — **active provisional authority**
 
 <a id="kagyu"></a>
 
@@ -902,6 +912,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Reviewed current evidence:
   - [`item-kawazakana-monograph` — Kawazakana: portrait of the casino adviser, his interview of a recruit, his use of disposable staff and his armed interception](../../series/a-certain-dark-side-item/characters/ITEM_KAWAZAKANA_MONOGRAPH.md) — **active provisional authority**
   - [`item-v02-casino-employment` — Kawazakana: the hiring interview, the invitation to be accomplices, the new working name and the order to dispose of a captive](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#employment-inside-the-casino)
+  - [`model-evidence-v07` — Kawazakana@V02: KA-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_KAWAZAKANA_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Kawazakana@V02: rules on testing a recruit, instructing on her side of a transaction, shifting a loss onto one person, calling the assistant out and confronting Frenda, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_KAWAZAKANA_V07_MODEL.md) — **active provisional authority**
 
 <a id="kihara-gensei"></a>
 
@@ -1673,6 +1685,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-v03-detective-hearing` — Rōzeki: inheritance, life in Shiratori's office, recall by whistle and disarming a debtor](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#how-the-detective-secures-a-hearing)
   - [`item-v03-two-releases` — Rōzeki: offering the key, resisting the order to go free and leaving](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-releases)
   - [`item-v03-uncounted-assistant` — Rōzeki: attacks on Mugino and Kinuhata, being driven off and directing the mechanical pack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#the-uncounted-assistant)
+  - [`model-evidence-v07` — Rōzeki@V03: Z-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_ROZEKI_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Rōzeki@V03: rules on approaching Shiratori, escaping insistent handling, the doorway interruption, pursuit on a cue and access to the collar; nonverbal, with no speech model, and limits](../../series/a-certain-dark-side-item/models/ITEM_ROZEKI_V07_MODEL.md) — **active provisional authority**
 
 <a id="saetani-meryujinu"></a>
 
@@ -1702,6 +1716,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-v03-clue-inference` — Saetani: using the pace of an overheard conversation to delay the investigation](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#a-good-clue-and-a-bad-inference)
   - [`item-v03-reading-bodies` — Saetani: her ability, the finger-written exchange and her coaching of Kagiyama's body](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#reading-each-others-bodies)
   - [`item-voice-v07-without-mouth` — Saetani: the silent finger conversation and the reporters' reading of a father's refusal](../../series/a-certain-dark-side-item/synthesis/ITEM_VOICE_V07.md#a-voice-without-a-mouth) — **active provisional authority**
+  - [`model-evidence-v07` — Saetani@V03: SA-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_SAETANI_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Saetani@V03: rules on pressing Kagiyama on a missing part, letting investigators supply the dangerous fact, giving a usable correction and making room for kindness, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_SAETANI_V07_MODEL.md) — **active provisional authority**
 
 <a id="saten-ruiko"></a>
 
@@ -1771,6 +1787,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-groups-the-second-shot` — Rikaon's comparison of the two teams, need for recovery and support of Fox](../../series/a-certain-dark-side-item/synthesis/ITEM_GROUPS.md#the-second-shot) — **active provisional authority**
   - [`item-rikaon-monograph` — Satō Rikaon: portrait of her information-minded pursuit, excitation-bomb attacks, courteous threats and reach to catch Fox](../../series/a-certain-dark-side-item/characters/ITEM_RIKAON_MONOGRAPH.md) — **active provisional authority**
   - [`item-v03-two-ways-of-fighting` — Satō Rikaon: the warehouse fight and the four officers' combined attack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
+  - [`model-evidence-v07` — Satō Rikaon@V03: A-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_RIKAON_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Satō Rikaon@V03: rules on seeking an estimate from the group, making an advantage conspicuous, asking for cover, responding to danger to Fox and separating a good act from acquittal, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_RIKAON_V07_MODEL.md) — **active provisional authority**
 
 <a id="item-shinjuku-truck-driver"></a>
 
@@ -1882,6 +1900,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-v03-detective-hearing` — Shiratori: her office, her wolf assistant and the debtor she returns to coercion](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#how-the-detective-secures-a-hearing)
   - [`item-v03-solving-a-case` — Shiratori: her case for seizing control of a crime, the permissible victim and the conditions of Trick Lab](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#what-counts-as-solving-a-case)
   - [`item-v03-two-releases` — Shiratori: the assurance she leaves unverifiable, the release of the wolf, her envy of Mugino and her last request](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-releases)
+  - [`model-evidence-v07` — Shiratori@V03: S-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_SHIRATORI_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Shiratori@V03: rules on drawing Mugino in, pursuing a discrepancy, securing a hearing, giving an opponent certainty, noticing Rōzeki's distress and giving survivors tasks, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_SHIRATORI_V07_MODEL.md) — **active provisional authority**
 
 <a id="shokuhou-misaki"></a>
 
@@ -1943,6 +1963,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-groups-who-can-afford-a-refusal` — Sobasaka's refusal to betray and the junior officer taken hostage](../../series/a-certain-dark-side-item/synthesis/ITEM_GROUPS.md#who-can-afford-a-refusal) — **active provisional authority**
   - [`item-sobasaka-michio-monograph` — Sobasaka Michio: portrait of the detective, his lost friend and the arrest](../../series/a-certain-dark-side-item/characters/ITEM_SOBASAKA_MONOGRAPH.md) — **active provisional authority**
   - [`item-v04-policeman` — Sobasaka: the wreck, the talk with the head and the arrest request](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#what-a-policeman-can-still-do)
+  - [`model-evidence-v07` — Sobasaka Michio@V04: SB-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_SOBASAKA_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Sobasaka Michio@V04: rules on keeping a vanishing lead in police hands, assuming the junior's participation, reconsidering when ordinary means fail, recalling a missing friend, acting on a criminal leader's proposal and explaining the halt, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_SOBASAKA_V07_MODEL.md) — **active provisional authority**
 
 <a id="sudori-sayu"></a>
 
@@ -2017,6 +2039,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Reviewed current evidence:
   - [`item-economy-finishing-a-sentence-for-a-dead-man` — Mary: the store confrontation, what Caroline gave her and the bounds of what is known about her loyalty](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#finishing-a-sentence-for-a-dead-man) — **active provisional authority**
   - [`item-groups-someone-has-to-volunteer` — Mary's say in Honey Queen, gratitude to Caroline, volunteering and last question](../../series/a-certain-dark-side-item/synthesis/ITEM_GROUPS.md#someone-has-to-volunteer) — **active provisional authority**
+  - [`model-evidence-v07` — Mary@V02: M-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_MARY_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Mary@V02: rules on pressing a refund, controlling what others see, intervening for Caroline, asserting fitness to fight, improvised weapons, attention in the last fight and her last question, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_MARY_V07_MODEL.md) — **active provisional authority**
   - [`monograph` — Tachiuo Mary: school exclusion, the Honey Queen household, bodily alteration, loyalty, speech and her last fight](../../series/a-certain-dark-side-item/characters/ITEM_MARY_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v02` — Tachiuo Mary: the shop dispute, household with Caroline, the laboratory fight and her death](../../series/a-certain-dark-side-item/readings/ITEM_V02.md)
   - [`study-capability` — Tachiuo Mary: her account of disrupting Mugino and the shot that went straight](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md) — **active provisional authority**
@@ -2128,6 +2152,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-capability-interval-between-shots` — Tanaka Jackal: the defender's observed role on the girders and the shield in the combined shot](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md#the-interval-between-shots) — **active provisional authority**
   - [`item-jackal-monograph` — Tanaka Jackal: portrait of the unit's defender, her wish for an individual score, the fight with Frenda and her part in the combined attack](../../series/a-certain-dark-side-item/characters/ITEM_JACKAL_MONOGRAPH.md) — **active provisional authority**
   - [`item-v03-two-ways-of-fighting` — Tanaka Jackal: the warehouse fight and the four officers' combined attack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
+  - [`model-evidence-v07` — Tanaka Jackal@V03: JA-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_JACKAL_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Tanaka Jackal@V03: rules on claiming a share of the result, voicing a discrepancy, turning a ranking into a challenge and shielding after losing Frenda, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_JACKAL_V07_MODEL.md) — **active provisional authority**
 
 <a id="item-voice-chair-occupant"></a>
 
@@ -2330,6 +2356,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-coyote-monograph` — Yamada Coyote: portrait of the unit's driver and aiming specialist, her pity for bystanders and enemies, the duel on the girders and the glance toward the exit](../../series/a-certain-dark-side-item/characters/ITEM_COYOTE_MONOGRAPH.md) — **active provisional authority**
   - [`item-v03-two-ways-of-fighting` — Yamada Coyote: the warehouse fight and the four officers' combined attack](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#two-ways-of-fighting-as-four)
   - [`item-v03-what-kinuhata-cannot-choose` — Yamada Coyote: the freedom to desert she offers Kinuhata and the choice left to her at the end](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#what-kinuhata-cannot-choose)
+  - [`model-evidence-v07` — Yamada Coyote@V03: CY-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_COYOTE_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Yamada Coyote@V03: rules on explaining a lead, objecting to involving outsiders, estimating endurance from protection and pressing a disadvantaged opponent, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_COYOTE_V07_MODEL.md) — **active provisional authority**
 
 <a id="yamagami-erina"></a>
 
@@ -2358,6 +2386,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-v02-casino-employment` — Yamagami Erina: her captivity, the tax inquiry, the copied data and the violent price of the rescue](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#employment-inside-the-casino)
   - [`item-v03-file-puts-back` — Yamagami Erina: Sarusa's argument from her example and Erina's refusal to treat a blank prediction as assurance](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#what-the-file-puts-back-into-view)
   - [`item-yamagami-monograph` — Yamagami Erina: portrait of the student officer, her investigation and captivity, the limits of her precognition and her friend's use of her answer](../../series/a-certain-dark-side-item/characters/ITEM_YAMAGAMI_MONOGRAPH.md) — **active provisional authority**
+  - [`model-evidence-v07` — Yamagami Erina@V03: YE-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_YAMAGAMI_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Yamagami Erina@V03: rules on limiting an assurance, contributing checkable information, objecting to a friend's reasons for risk and changing a question by audience, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_YAMAGAMI_V07_MODEL.md) — **active provisional authority**
 
 <a id="yanagisako-aomi"></a>
 
@@ -2381,6 +2411,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - `v03`: LIGHT_NOVEL VOLUME 3–3 (inclusive); continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
   - [`item-groups-the-second-shot` — Aomi hesitates at the summons after the officers' defeat and speaks of quitting](../../series/a-certain-dark-side-item/synthesis/ITEM_GROUPS.md#the-second-shot) — **active provisional authority**
+  - [`model-evidence-v07` — Yanagisako Aomi@V03: YA-numbered occasions with conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_YANAGISAKO_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Yanagisako Aomi@V03: rules on returning a slight between peers, contributing to a practical check and declaring a personal limit to Mii, with written voice by listener, and limits](../../series/a-certain-dark-side-item/models/ITEM_YANAGISAKO_V07_MODEL.md) — **active provisional authority**
   - [`monograph` — Yanagisako Aomi: usual initiative on patrol, the news of fallen colleagues and her announced withdrawal](../../series/a-certain-dark-side-item/characters/ITEM_YANAGISAKO_MONOGRAPH.md) — **active provisional authority**
 
 <a id="yumiya-rakko"></a>
