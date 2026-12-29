@@ -2,15 +2,15 @@
 series: TBHX
 artifact_type: corpus_map
 scope: E01-E24
-phase: 5
+phase: 7
 generation: V2
 status: canonical
 source_boundary: Chinese-original audiovisual Season 1, Episodes 1–24, prospectively frozen; canonical E24 credits-coda paratext audit included
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: 2026-12-28
-revision: READBACK-2026-12-28N3
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 character_evaluation:
   state: HOLD
   reason: The Season 1 V2 audiovisual review, synthesis and reconstruction are still revising the evidence for character assessments.
@@ -26,28 +26,30 @@ This is the canonical first-read routing surface for the active *To Be Hero X* V
 - **Generation:** V2 Chinese-original audiovisual reread.
 - **Primary evidence:** Mandarin dialogue/audio and visual form.
 - **Secondary witness:** aligned Japanese subtitles/dialogue.
-- **Governing frameworks:** `TBHX_V2_ANALYTICAL_METHOD.md` (reading method); `TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md` **v1.6** (architecture, `STABILIZED`); `TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md` **v1.0** (governs Document 20 and any later subject models). This file is the project's **sole current entrypoint** (architecture §10.2); any Phase-9 reader guide is subordinate and carries no status.
+- **Governing frameworks.** [Analytical method](TBHX_V2_ANALYTICAL_METHOD.md), [synthesis architecture v1.6](TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md) (`STABILIZED`) and [character reconstruction method v1.0](TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md) (`STABILIZED` at the close of Phase 5). This is the sole current entrypoint under architecture §10.2. Any reader guide remains subordinate.
 - **Future authorized episode readings:** [Architecture §10.8](TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md#standing-team-for-a-future-episode-reading) assigns independent episode work and review. [Method §7](TBHX_V2_ANALYTICAL_METHOD.md#7-canonical-episode-document-structure) records their evidence and the principal’s reconciliation.
 - **Sequential readings:** **E01–E24 canonical / prospectively frozen**.
-- **Phase 5 has four canonical studies.** Closure review remains due. The map separates the acceptance of these studies from the decision to proceed to comparison.
-- **Evidence for 17–20.** Original-speed listening, timed picture samples and native frame returns support the E01–E24 decisions in §14. All 171 selected questions have dispositions, including open limits. The character reference inherits those limits.
-- **Completed in Phase 5.** Document 17 on Mandarin wording, address and Japanese reference, [18 on visual form](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/18_VISUAL_FORM_ANIMATION_MODES_COLOR_EDITING_SCREENS_AND_SPECTACLE.md) and [19 on music, sound and delivery](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md). See also [20 on behavior and speech in different situations](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md), the [evidence](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md) and the [retrospective challenges](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md). For intervals and exclusions see 19 §16 and [the acceptance record](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_18_19_VISUAL_AND_ACOUSTIC_FORM_CHECKPOINT.md).
+- **Phase 5.** Four of four studies canonical. [Closure authorized](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md) at the stated evidence limits. Integrated on main through [#1219](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1219). The [audit on main](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52411415956) passed.
+- **Phase 6.** The unnumbered [comparative matrices](../04%20V2%20Evidence%20and%20Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md) connect 01–20 with the 145 current claims. The [closure checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE6_CLOSURE_CHECKPOINT.md) accepts the comparison at the limits in §15. Integrated on main in [#1223](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1223) with a successful [main audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52422311152).
+- **Phase 7 underway.** The [second naming audit](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md#phase-7-evidence-routing-audit) is complete across E01–24. See §15.2 for the [source and revision record](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_NAMES_AND_ORDER_CHECKPOINT.md). The crosswalk stays provisional until Phase 9.
+- **Evidence for 17–20.** Original-speed listening, timed picture samples and native frame returns support the E01–E24 decisions in §14. The [114 tests](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md#disposition-of-the-evidence-questions) yielded 171 decisions across 49 groups of questions. Five decisions are `OPEN`. See the individual rows for the additional limits on otherwise supported claims. The character reference inherits those limits. See [the speaker and state corrections](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_SPEAKERS_AND_STATE_BOUNDARIES_CHECKPOINT.md) for E01, E03, E14 and the watcher in E21.
+- **Completed in Phase 5.** [17 on Mandarin wording, address and Japanese reference](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md), [18 on visual form](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/18_VISUAL_FORM_ANIMATION_MODES_COLOR_EDITING_SCREENS_AND_SPECTACLE.md) and [19 on music, sound and delivery](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md). See also [20 on behavior and speech in different situations](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md), the [evidence](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md) and the [retrospective challenges](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md). For intervals and exclusions see 19 §16 and [the acceptance record](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_18_19_VISUAL_AND_ACOUSTIC_FORM_CHECKPOINT.md).
 - **Phase-4 progress:** **5/5 complete / formally closed**.
 - **Completed Phase-4 systems/thematic syntheses:** **Documents 01–05 canonical** — narrative architecture; Trust/Fear social ontology; heroism/legitimacy/dignity/coercion; institutions/political economy; and public narrative/branding/celebrity/myth/collective belief.
 - **Phase-3 specialist progress:** **11/11 complete / formally closed**. The additional literary review in §14 records 27 of 27 [individual portraits complete at the Season 1 boundary](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md). The next role review can reopen a decision.
 - **Phase 2:** **closed** after all longitudinal ledgers, claim-confidence stabilization, the V1→V2 audit, and the canonical closure checkpoint.
-- **Phase 3:** **closed** under `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`; all eleven architecture-defined character/relationship specialists are canonical, totaling 156,860 current whitespace-delimited words.
-- **Phase 4:** **closed** under `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md`; all five architecture-defined system/thematic syntheses are canonical, totaling 63,981 current whitespace-delimited words.
+- **Phase 3:** **closed** under `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`; all eleven architecture-defined character/relationship specialists are canonical, totaling 157,330 current whitespace-delimited words.
+- **Phase 4:** **closed** under `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md`; all five architecture-defined system/thematic syntheses are canonical, totaling 64,300 current whitespace-delimited words.
 - **Current claim authority:** Part I of `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`, containing 145 canonical `P2-CR-*` keys.
-- **Completed Phase-3 specialists:** **06 revision 1.6 + 07 + 08 + 09 + 10 + 11 + 12 + 13 + 14 + 15 + 16**. Specialist 06 separates Lin’s cooperation, the reports of two deaths and the E24 dual entry; 07–15 stabilize the individual and paired character clusters; Specialist 16 closes the sequence by establishing **answerable interdependence** as the cross-arc relational standard across testimony, kinship, mentorship, care, rivalry, alliance, public recognition, and survivable separation.
-- **Next permitted work.** Verify integration of [Document 20 and its supporting records](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_CHARACTER_MODELING_CHECKPOINT.md). For Phase 5 closure review the reconstruction method again, repeat the role audit in [§10.11](TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md) and record the evidence, limits and dispositions for 17–20. Require the §10.5 closure and integration checks before Phase 6. Character evaluation stays on hold.
+- **Completed Phase-3 specialists:** **06 revision 1.7 + 07 + 08 + 09 + 10 + 11 + 12 + 13 + 14 + 15 + 16**. Specialist 06 separates Lin’s cooperation, the reports of two deaths and the E24 dual entry; 07–15 stabilize the individual and paired character clusters; Specialist 16 closes the sequence by establishing **answerable interdependence** as the cross-arc relational standard across testimony, kinship, mentorship, care, rivalry, alliance, public recognition, and survivable separation.
+- **Next permitted work.** Complete the Phase 7 routes in 21 and the V1 revision and confidence audit in 22. Check the previous publication before the next one. Complete the role review and Phase 7 closure before the continuous argument. Character evaluation remains on hold.
 - **Active evidence intake:** `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` under `04 V2 Evidence and Revision` now indexes 16 permanent packets: existing E11-001 and four E05–E07 entries, ten remaining-arc entries, and the paired E09/E24 coin-donor entry `TBHX-AV-E09-001`. The [remaining-arcs checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md) records ten matrices, seven supplemental reports, exact inputs, current revisions and outstanding source debts; the [E05–E07 checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_GEMINI_AV_INTEGRATION_CHECKPOINT.md) retains its historical tranche receipt.
 - **V1 status:** `historical_legacy`; all forty imported hypotheses have final dispositions in `V1_TO_V2_REVISION_LEDGER.md`.
 - **Later TV source:** none inside the currently supplied 24-episode Season-1 corpus.
 
 Phase-1 episode bodies remain immutable prospective readings. Later knowledge routes through longitudinal ledgers, claim-revision surfaces, specialist synthesis, and evidence indexes rather than silently rewriting what each episode established at its original boundary.
 
-**Repository authority.** The current specialist metrics in §§12–14 use the Git files in this revision, including front matter. Older completion receipts and Drive identifiers retain their historical meaning. The [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) receipt describes the analysis at its own revision. For the subsequent corrections see §14. A change on a series branch has branch authority. Integrated authority requires verification on main. For publication, require a successful Repository integration audit on the exact head and, after merge, verify the change and audit on main.
+**Repository authority.** The current study and reference metrics in §§12–15 use the Git files in this revision, including front matter. Older completion receipts and Drive identifiers retain their historical meaning. The [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) receipt describes the analysis at its own revision. For the subsequent corrections see §14. A change on a series branch has branch authority. Integrated authority requires verification on main. For publication, require a successful Repository integration audit on the exact head and, after merge, verify the change and audit on main.
 
 ## 2. Authority hierarchy
 
@@ -70,8 +72,8 @@ Dates, filenames such as “definitive,” and upload recency do not override ex
 - `00 V2 Frameworks` — method, character reconstruction method, source profile, synthesis architecture, bundle catalog, this corpus map.
 - `01 V2 Episode Deep Readings` — frozen E01–E24 readings and phase handoffs.
 - `02 V2 Longitudinal Ledgers` — stabilized Phase-2 topical and revision authority; mutable only through explicit evidence-backed updates.
-- `03 V2 Specialist Syntheses` — Phase-3 character/relationship and Phase-4 system/institution/thematic syntheses closed; Phase 5 includes the four studies of language, form, sound and character modeling. Closure pending.
-- `04 V2 Evidence and Revision` holds the motion and targeted AV audits, the claim transitions, the live name crosswalk and the reconstruction evidence and validation records.
+- `03 V2 Specialist Syntheses` contains the character, relationship, system, thematic, language, visual, acoustic and behavioral studies for Phases 3–5. See §§12–14 for scope and receipts.
+- `04 V2 Evidence and Revision` holds the motion and targeted AV audits, the claim transitions, the live name crosswalk, the reconstruction evidence and validation records and the unnumbered comparative reference.
 - `05 V2 Full Series Synthesis` — final continuous argument after specialist stabilization.
 - `90 V1 Historical Analysis` — superseded/historical V1 corpus.
 - `99 V2 Archive and Delivery` — checkpoints, manifests, checksums, immutable release packages.
@@ -203,7 +205,7 @@ Checkpoint:
 - `INSTITUTIONS_MEDIA_RANKINGS_AND_POLITICAL_ECONOMY_LEDGER.md`
 - `CHARACTER_RELATIONSHIP_AND_RECOGNITION_LEDGER.md`
 - `CHINESE_LANGUAGE_VOICE_AND_NAMING_LEDGER.md`
-- `TBHX_NAME_LOCALIZATION_CROSSWALK.md` — first systematic E01–E24 audit complete; remains `active_provisional` pending Phase 7/9
+- [Name and localization crosswalk](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md) v3.0, both E01–24 audits complete, `active_provisional` until Phase 9
 - `VISUAL_AUDIO_MOTIF_AND_FORM_LEDGER.md` — T03B stabilized; remains mutable and now includes post-T03B targeted AV proposition `P2-VF-21` for Queen's post-X collapse
 - `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md` — current V2 claim authority; 145 `P2-CR-*` master claims plus preserved episode-local claim history
 - `V1_TO_V2_REVISION_LEDGER.md` — canonical final audit of 40 imported V1 hypotheses; 21 strengthened, 16 revised, 2 downgraded, 1 preserved; historical hypothesis/import body preserved
@@ -287,7 +289,7 @@ Current governing proposition:
 
 The ledger now contains the full-series identity-equation chain, becoming-versus-fixed-identity grammar, production/property vocabulary, Trust/Fear and apotheosis terminology, relational address system, governance/violence register, ordinary labor as anti-totalization language, causal/fate grammar, and bounded character-register profiles.
 
-The `voice` scope is explicit: lexical/register evidence is stabilized; no season-wide acoustic audit is claimed. Pitch, timbre, breath, tempo, song technique, and systematic vocal-performance comparison remain later specialist work.
+Here `voice` means lexical choice and register. Use [17](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md) for words, address and discourse. For the sound of a line, including pitch, breath and pace, check the relevant passage of [19](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md) against its listening intervals in §16.
 
 ### Naming/localization authority
 
@@ -301,7 +303,7 @@ The first systematic E01–E24 crosswalk audit is complete. Current high-impact 
 - FOMO representative source addresses → official English **Zac**, while the source legal name remains open;
 - `大小强` → duo identity **The Johnnies**.
 
-The crosswalk is current authority but remains `active_provisional` until the Phase-7 evidence-routing audit and Phase-9 archival freeze. Frozen episode bodies are not normalized retroactively.
+The crosswalk governs current name resolution. Its second audit precedes the Phase 9 archival freeze. The prospective episode bodies retain their earlier terminology.
 
 Checkpoint:
 - `TBHX_V2_PHASE2_T03A_LANGUAGE_NAMING_CHECKPOINT.md`
@@ -338,14 +340,14 @@ It also stabilizes:
 
 ### Audio boundary
 
-T03B stabilizes only securely supported sound/performance form. It does not claim a fresh full-season acoustic audition. Full leitmotif, instrumentation, mix, vocal-performance, silence, and song analysis remains later specialist work.
+T03B recorded a limited set of sound and performance findings. The subsequent [study of music, silence and vocal performance](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md) compares selected passages across the season. The [coverage review](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md#the-channels-actually-used) distinguishes what was heard from signal measurements and music credits. No claim of a complete audition.
 
 Checkpoint:
 - `TBHX_V2_PHASE2_T03B_VISUAL_AUDIO_FORM_CHECKPOINT.md`
 
 ### Post-T03B targeted audiovisual evidence layer — active
 
-`TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` is now the canonical intake/routing surface for short clips, stills, and derived navigation images supplied **after** an episode's prospective freeze. Raw/derived media are preserved under `04 V2 Evidence and Revision/Targeted AV Evidence/`; the frozen episode body is never rewritten merely because later direct video review sharpens the interpretation.
+The [targeted AV ledger](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md) routes evidence supplied after the prospective freeze. `04 V2 Evidence and Revision/Targeted AV Evidence/` identifies the packets. Git holds analytical records and references. Use the external evidence collection for the clips, stills and derived images. Retain the frozen episode body when a later return changes a reading.
 
 First entry:
 
@@ -437,22 +439,24 @@ Closure controls:
 - `TBHX_V2_PHASE2_V1_TO_V2_REVISION_CHECKPOINT.md`
 - `TBHX_V2_PHASE2_CLOSURE_CHECKPOINT.md`
 
-Phases 2, 3, and 4 are closed. Phase 5 is authorized.
+The closures through Phase 4 authorized Phase 5. See the [Phase 5 decision](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md) for the later review of the music and the other outstanding questions.
 
 ## 12. Phase 3 status — character and relationship specialist synthesis
 
-### Specialist 06 — Lin Ling / Original Nice / Xiao Yueqing (Moon) — complete, revision 1.6 current
+<a id="specialist-06--lin-ling--original-nice--xiao-yueqing-moon--complete-revision-16-current"></a>
+
+### Specialist 06 — Lin Ling / Original Nice / Xiao Yueqing (Moon) — complete, revision 1.7 current
 
 Canonical artifact:
 
 - `06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md`
 - **Drive ID:** `1KQVaxq9vsJIVdhXy_ImfCFUIB63L8_nG`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
-- **Current revision** `1.6` · [AV-2026-12-28I](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md) for Document 06. Previous revision `1.5` · [AV-2026-12-28H](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E21-E22_DIRECT_AV_CHECKPOINT.md) for Document 06
-- **Current SHA-256:** `c7079476616e4c28f5973cae19bf1728d411477a044d512906d0a31f1c181228`
-- **Bytes:** 145,868
+- **Current revision** `1.7` [NAMES-2026-12-29Q](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_NAMES_AND_ORDER_CHECKPOINT.md) for Document 06. Previous revision `1.6` · [AV-2026-12-28I](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md).
+- **Current SHA-256:** `1c5439cf3d9d846ebc34dd08d97301dc46095f3c8e324b376baa17825dcc5ca9`
+- **Bytes:** 147,218
 - **Revision 1.0 SHA-256:** `1e9fe87829c5880c1e3c73d034e5d0b7a5ff8295cede91ebb149803436ef4cc3`
-- **Current length:** 22,177 whitespace-delimited words
+- **Current length:** 22,332 whitespace-delimited words
 
 Canonical home:
 
@@ -632,9 +636,9 @@ Canonical artifact:
 - `11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md`
 - **Drive ID:** `1_PelyDAPsHSbCz0o6aTLL0OxWdnTvg3n`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md
-- **Current revision** [AV-2026-12-28I](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md) for Document 11. Previous revision [AV-2026-12-27G](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E19-E20_DIRECT_AV_CHECKPOINT.md) for Document 11
-- **SHA-256:** `059d43f0dafce9f2935ff94071102d8fd8613279192c2b14531c1635e63777c9`
-- **Bytes:** 87,939
+- **Current revision** [NAMES-2026-12-29Q](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_NAMES_AND_ORDER_CHECKPOINT.md) for Document 11. Previous revision [AV-2026-12-28I](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md).
+- **SHA-256:** `62042abf502f1cfc0e4f18f386778689d674f345d5a70c04aa1486acf24e2035`
+- **Bytes:** 87,941
 - **Current length:** 13,685 whitespace-delimited words
 
 Governing proposition in brief
@@ -661,10 +665,10 @@ Canonical artifact:
 - `12_LITTLE_JOHNNY_BIG_JOHNNY_FAMILY_MONSTERHOOD_AND_RECOGNITION.md`
 - **Drive ID:** `1Vq5mBHt9fJT7yBeXCVe_uqaSwm2Od9ha`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/12_LITTLE_JOHNNY_BIG_JOHNNY_FAMILY_MONSTERHOOD_AND_RECOGNITION.md
-- **Current revision** [PORTRAITS-2026-12-28M](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md) for Document 12. Previous revision [AV-2026-12-28I](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md) for Document 12
-- **SHA-256:** `43a00167c3fb44f86a1d1b6e5495dbce874384b248ad7c8e7f49947c673d3345`
-- **Bytes:** 71,707
-- **Current length:** 10,618 whitespace-delimited words
+- **Current revision** [NAMES-2026-12-29Q](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_NAMES_AND_ORDER_CHECKPOINT.md) for Document 12. Previous revision [PORTRAITS-2026-12-28M](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md).
+- **SHA-256:** `036b83911161bc3cd6ac559994a4e253eb93b34da629c2b394da0e7fcbfe106c`
+- **Bytes:** 71,690
+- **Current length:** 10,617 whitespace-delimited words
 
 Current governing proposition:
 
@@ -703,10 +707,10 @@ Canonical artifact:
 - `13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md`
 - **Drive ID:** `1IfP0iN7F2UtUz2wAlKXWf71WfYsmjLWJ`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md
-- **Current revision** [PORTRAITS-2026-12-28M](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md) for Document 13. Previous revision [AV-2026-12-28I](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md) for Document 13
-- **SHA-256:** `562fecb7af539a1be078efe47b50a79ae90910af7143ae5814a6d72372d3d956`
-- **Bytes:** 94,374
-- **Current length:** 14,601 whitespace-delimited words
+- **Current revision** [NAMES-2026-12-29Q](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_NAMES_AND_ORDER_CHECKPOINT.md) for Document 13. Previous revision [PORTRAITS-2026-12-28M](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md).
+- **SHA-256:** `c301e03fc97aeab193e551d37bd57a6dae0d3800d0e23fd2705f259e4aa3785a`
+- **Bytes:** 98,209
+- **Current length:** 14,917 whitespace-delimited words
 
 Current governing proposition:
 
@@ -715,6 +719,7 @@ Current governing proposition:
 Major conclusions:
 
 - E22 W1416 credits Liang Long’s mother. High confidence in her voice in the memory. Liang himself shouts both halves of the command before he kills Smile (S34–37 and S54).
+- Separate headlines precede the history. The rail judgment and clearance in third place follow the viewer’s encounter with the provocation. Keep the scope of the arbitration file open ([13 §3](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#3-who-gets-the-news-first)).
 - Liang says he can repay harm double. Fear qualifies. Both Nice and Smile are splashed. Choice of destination remains open. No measured doubling (S28–29).
 - The provocation with a photograph, demand for more blows and satisfaction in the change in Smile stand even if the spray was involuntary (S17–19, S29).
 - Yan Mo treats pain endurance as fitness for godlike sovereignty, confusing survival of coercion with capacity for legitimate rule.
@@ -851,7 +856,7 @@ Canonical closure:
 - `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`
 - **Drive ID:** `1m5DrG9PMDsJWd8qNy3W3m8RSBSGsuGd8`
 - **Drive URL:** ../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md
-- **Closed specialist corpus:** 11/11 architecture-defined artifacts, 156,860 current whitespace-delimited words.
+- **Closed specialist corpus:** 11/11 architecture-defined artifacts, 157,330 current whitespace-delimited words.
 
 Phase 3 establishes:
 
@@ -871,10 +876,10 @@ Canonical artifact:
 - **Drive ID:** `10CPoAoLbaC5RSPquqzPRW-6cAhu2BANc`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/01_NARRATIVE_ARCHITECTURE_CHRONOLOGY_PERSPECTIVE_AND_RECONTEXTUALIZATION.md
 - **Canonical home:** `03 V2 Specialist Syntheses/02 Systems Institutions and Themes`
-- **Current revision** [AV-2026-12-28I](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md) for Document 01. Previous revision [AV-2026-12-28H](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E21-E22_DIRECT_AV_CHECKPOINT.md) for Document 01
-- **SHA-256:** `40e314e2841b6af8cbff3843b458392da1b3a794ed052ada4fe77f1588b5008b`
-- **Bytes:** 87,658
-- **Current length:** 12,839 whitespace-delimited words
+- **Current revision** [NAMES-2026-12-29Q](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_NAMES_AND_ORDER_CHECKPOINT.md) for Document 01. Previous revision [AV-2026-12-28I](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E23-E24_DIRECT_AV_CHECKPOINT.md).
+- **SHA-256:** `d11675974f379fc2857657b560a2bc6904694100d58585ff1d659f4259a63a26`
+- **Bytes:** 90,041
+- **Current length:** 13,158 whitespace-delimited words
 
 Current governing proposition:
 
@@ -883,6 +888,7 @@ Current governing proposition:
 Major conclusions:
 
 - broadcast order and diegetic chronology are coequal authorities serving different analytical functions;
+- [§18](../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/01_NARRATIVE_ARCHITECTURE_CHRONOLOGY_PERSPECTIVE_AND_RECONTEXTUALIZATION.md#18-when-is-the-viewer-in-a-position-to-judge) compares the early reports in E02 and E11 with the decisions the viewer can already question in E22–24.
 - the apparent anthology is partly an institutional and public-narrative effect that separates causally entangled lives into usable hero identities;
 - the season repeatedly supplies public classification, visible consequence, or institutional fact before restoring private provenance;
 - later knowledge revises judgment without erasing the material consequences of earlier misrecognition;
@@ -1076,7 +1082,7 @@ Canonical closure artifact:
 - `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md`
 - **Drive ID:** `1GwhBN5PBKPO1gZZgKWLhH0yPkb4hP6wC`
 - **Drive URL:** ../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md
-- **Closed system/thematic corpus:** 5/5 architecture-defined artifacts, 63,981 current whitespace-delimited words.
+- **Closed system/thematic corpus:** 5/5 architecture-defined artifacts, 64,300 current whitespace-delimited words.
 
 Phase 4 establishes:
 
@@ -1088,7 +1094,11 @@ Phase 4 establishes:
 
 ## 14. Phase 5 status — language, audio, visual-form, and character-modeling synthesis
 
-All four Phase 5 specialists are canonical in this revision. The receipts below record what was available at each successive review. The last table gives the scope and limits of each person’s profile.
+[Phase 5 closure](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md) records the four canonical studies, **167,933 words** in 17–20, and the [claim limits by debt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md#disposition-of-the-evidence-questions) for the 171 decisions. The 27 additional portraits and the supporting records for 20 are counted separately. The [review of responsibilities](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md#review-of-responsibilities-at-closure) includes the literary reassessment. Earlier receipts retain what was available at each review. The last table gives the scope and limits of each person’s profile.
+
+| Text | Bytes | Words | SHA-256 |
+| --- | --- | --- | --- |
+| [Reconstruction method v1.0 · lifecycle review](TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md) | 43,919 | 6,205 | `2aba671c1b6b61aa88d1d3ab217e7f70a188fc81e580be58463d769455c2c578` |
 
 ### Document 17 — Mandarin dialogue, voice, naming, register, and Japanese reference — complete
 
@@ -1098,10 +1108,10 @@ Canonical artifact:
 - **Drive ID:** `13z_uNfrjV7GBcO6XaZ5ivn01fdjC6jA7`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md
 - **Canonical home:** `03 V2 Specialist Syntheses/03 Language Audio and Visual Form`
-- **Current revision** [PORTRAITS-2026-12-28M](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_OF_CARE_COMPETITION_AND_THE_NEIGHBORHOOD_CHECKPOINT.md) for Document 17. Previous revision [PORTRAITS-2026-12-28L](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_FROM_DOS_GLIMMER_AND_FOMO_CHECKPOINT.md) for Document 17
-- **SHA-256:** `b02513227e8b775de7d110dbfa14f347befc9765d11c7ea905761a298963dc96`
-- **Bytes:** 123,709
-- **Current length:** 17,683 whitespace-delimited words
+- **Current revision** [NAMES-2026-12-29Q](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_NAMES_AND_ORDER_CHECKPOINT.md) for Document 17. Previous revision [READBACK-2026-12-28N4](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_SPEAKERS_AND_STATE_BOUNDARIES_CHECKPOINT.md).
+- **SHA-256:** `dc4625dfe1ba7de2a67f2368830bd3d39ed8ae1ff5a167859bd98b2cd9d13931`
+- **Bytes:** 128,918
+- **Current length:** 18,388 whitespace-delimited words
 - **Claim routing:** 108 resolved `P2-CR-*` keys
 
 Current governing proposition:
@@ -1158,14 +1168,15 @@ Begin with the answer a television gives for Lin. For song returns and voices lo
 
 ### Naming/localization crosswalk — Phase-5 pass complete, not frozen
 
-`TBHX_NAME_LOCALIZATION_CROSSWALK.md` was updated in place to **v2.9**.
+The [crosswalk](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md) reached **v3.0** in Phase 7.
 
 - **Drive ID:** `1XU_L2r5wsDW9g-lWboaFlw3GvgbKmzb5`
 - **Status:** `active_provisional`
-- **Rows:** 78
-- **SHA-256:** `ab0bdb9be1f7d6e468c87aa09e8ebfe4990dd22e95f104c6469db9427648b080`
+- **Size** 126,829 bytes, 16,629 words
+- **Rows** 107
+- **SHA-256:** `47da49dda93ead06b3a1cc6ae4c7e180576d5e10cc06100b0273d335f413296a`
 
-The Phase-5 pass preserves all row-level identity separations while formalizing four Japanese-reference functions: semantic completion, interpretive sharpening, independent localization, and source flattening/shift. Japanese remains a secondary semantic/timing witness, not Mandarin lexical authority. Phase 7 must still perform the second claim-to-source/locator audit; Phase 9 alone may freeze the crosswalk as archival `canonical` authority.
+The Phase 5 pass distinguished semantic completion, interpretive sharpening, independent localization and changes of emphasis in Japanese. Phase 7 checks the English DB SDH separately and links each episode to the Mandarin record, the relevant studies and the differences between editions. Preserve the open forms until new evidence permits a decision. The archival freeze belongs to Phase 9.
 
 ### Evidence for the Phase 5 comparisons
 
@@ -1188,7 +1199,7 @@ Use the revision lines in §§12–14 for current metrics. Original completion c
 
 ### Architecture v1.5 and the character reconstruction method (2026-10-25)
 
-The synthesis architecture is amended to **v1.5** (§10 there). Current identities and dependencies:
+The October amendment established the following identities and dependencies at v1.5. See §1 above for the governing versions.
 
 - **Document 20** remains `20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md`. The older Phase-6 assignment of the same number is retired; the Phase-6 artifact is the unnumbered `04 V2 Evidence and Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md`. Documents 17, 18, 19, 21 and 22 keep their numbers; 21 and 22 are homed in `04 V2 Evidence and Revision/`.
 - **Dependency order:** Phase-3 specialists → Phase-4 syntheses → Document 17 → Documents 18 and 19 (parallel) → Document 20 → Phase-5 closure → Phase 6 → Phase 7 → Phase 8 → Phase 9.
@@ -1303,7 +1314,7 @@ The earlier winner is Vortex. The assertion that he cannot beat Division without
 
 ### The choice at the gate and the argument about openness
 
-In [CY10](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs) the director reads Liu Zhen’s distraction. He refuses the money Zhao took after granting a minute with Qīng. Five years later a visitor hears that blessings are free, very probably from Zhao. Keep the extent of the change open. In E09 it is Micky who already knows the story of the rescue. In [J20](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#j20--what-the-man-in-pink-calls-it) it is Zac who answers Yan Mo. Use [08](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/08_LUCKY_CYAN_HOPE_SURVIVORHOOD_AND_PUBLIC_NEED.md) and [17](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md) with the provisional naming crosswalk v2.9 and [the second portrait review](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_FROM_DOS_GLIMMER_AND_FOMO_CHECKPOINT.md). The scope of the 18 and 19 reviews remains as recorded there.
+In [CY10](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs) the director reads Liu Zhen’s distraction. He refuses the money Zhao took after granting a minute with Qīng. Five years later a visitor hears that blessings are free, very probably from Zhao. Keep the extent of the change open. In E09 it is Micky who already knows the story of the rescue. In [J20](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#j20--what-the-man-in-pink-calls-it) it is Zac who answers Yan Mo. Use [08](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/08_LUCKY_CYAN_HOPE_SURVIVORHOOD_AND_PUBLIC_NEED.md) and [17](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md) with the current naming crosswalk and [the second portrait review](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_FROM_DOS_GLIMMER_AND_FOMO_CHECKPOINT.md). The scope of the 18 and 19 reviews remains as recorded there.
 
 ### A place in a family and a voice in public
 
@@ -1353,19 +1364,19 @@ These additional Season 1 works carry their own evidence and limits. Count them 
 
 ##### The first two arcs and their later disclosures
 
-See [PORTRAITS-2026-12-28K · individual tests and source corrections](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_FROM_THE_FIRST_TWO_ARCS_CHECKPOINT.md). 11 portraits, 26,855 words.
+See [PORTRAITS-2026-12-28K · individual tests and source corrections](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PORTRAITS_FROM_THE_FIRST_TWO_ARCS_CHECKPOINT.md). 11 portraits, 26,937 words after [the return to the studio and the lift](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_SPEAKERS_AND_STATE_BOUNDARIES_CHECKPOINT.md).
 
 | Person and portrait | Bytes | Words | SHA-256 | Why a separate account | Limit and trigger |
 |---|---:|---:|---|---|---|
 | [Juān jiě / Miss J · 004](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_JUAN_JIE_CHARACTER_MONOGRAPH.md) | 17,616 | 2,699 | `277adf1c43ee610378ea00b667034fbddd1d22409c9f030613a8e13cde7e9a39` | She complains about vague direction, translates a witness's outburst for a superior and puts the witness to work. She can hear a proposal in an objection and contemplate erasing its author’s companion (LL1–2, 5–6, 8, S7, 9). | How much the organization directs and what risks she takes herself. |
-| [Qishi / God Eye · 005–006](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_QISHI_AND_GOD_EYE_CHARACTER_MONOGRAPH.md) | 16,456 | 2,435 | `b364d8d1f66ffae9c7f1896ac53e77113338bf677d09ea471842077e415d442d` | A defender of an outsider at a hearing can force a confession with counterfeit evidence and seek solidarity in hating deceit (formal §§17–18, LL3–4, 8). | Identification of the caller, recruitment and his knowledge of the terms. |
+| [Qishi / God Eye · 005–006](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_QISHI_AND_GOD_EYE_CHARACTER_MONOGRAPH.md) | 16,774 | 2,472 | `8f8c9ddefe08dda3d6fcde43444451bdd261e02630de83bb4461d4174bb79c19` | A defender of an outsider at a hearing can force a confession with counterfeit evidence and seek solidarity in hating deceit (formal §§17–18, LL3–4, 8, 12). | Identification of the caller, recruitment and his knowledge of the terms. |
 | [Wreck · 007](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_WRECK_CHARACTER_MONOGRAPH.md) | 12,644 | 1,843 | `f017dee716cce236461cfad1a8276a6da9ec5ade762fa28329471678fe141a0b` | Practice, a joke about a friend's smile, shared work and coercion of a third person in a bid for recognition. Grief leaves real victims (S8, LL6). | The arrangement with Nice and when he suspected substitution. |
-| [Firm Man · 008](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_FIRM_MAN_CHARACTER_MONOGRAPH.md) | 12,141 | 1,806 | `0be374b90237369e6d0f93509068c4f280e85e566051c79106098c00c7c4305a` | He reassures a child, credits her and jokes after displacement about the very restriction that makes rest difficult. He makes space for a younger man's admission (FM1–3, LL7–8, S5). | His account of retirement and his private limits. |
+| [Firm Man · 008](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_FIRM_MAN_CHARACTER_MONOGRAPH.md) | 12,425 | 1,832 | `5e543d49a979e794cc4e5b4412110091f4a349c89291b833bedd74926b48ea72` | He reassures a child, credits her and jokes after displacement about the very restriction that makes rest difficult. He makes space for a younger man's admission (FM1–3, LL7–8, 12, S5). | His account of retirement and his private limits. |
 | [Wolf Girl · 009](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_WOLF_GIRL_CHARACTER_MONOGRAPH.md) | 10,916 | 1,615 | `4a06df6670e1f4ab7f4377f8efc871696c6ecd8324a50787d491421265d1d609` | The child who draws a man allowed to cry risks another child to let him fall and then runs to help. The change in means needs explanation (LL7, CRR-016–019). | Precautions, intent and what follows the collapse. |
-| [Boss · 077](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_BOSS_CHARACTER_MONOGRAPH.md) | 12,000 | 1,720 | `4600e7a31860628940500e6e2350a05598d252a5af9eb12a9649a394719b603c` | Compliance with a client and deference to a photographer give way to punishment of a worker. His grievance over unpaid work can have merit even as he weaponizes dismissal (LL1–4, S7, 9, R26). | Responsibility for the revisions. No dependence on the E20 office resemblance. |
+| [Boss · 077](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_BOSS_CHARACTER_MONOGRAPH.md) | 12,188 | 1,739 | `aae35c273e303842ba9b4b36ad59e318773309a3e80d8abc3c3285a393740408` | Compliance with a client and deference to a photographer give way to punishment of a worker. His grievance over unpaid work can have merit even as he weaponizes dismissal (LL1–4, 12, S7, 9, R26). | Responsibility for the revisions. No dependence on the E20 office resemblance. |
 | [Shang De · 010–011](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_SHANG_DE_CHARACTER_MONOGRAPH.md) | 24,833 | 3,802 | `c9191b43e1e6ed5d423808c977b79cec69471d86ff338432860e370805a0ecf9` | Recruitment, the difference between the two addresses over his son's death, tactical waiting and the refusal of help to Nice complicate any explanation by bereavement alone (G4, formal §18.1, R16–20, S9–11, U36–39). | Origins of the orders and his own knowledge of the research. |
 | [Yan Mo · 017–018](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_YAN_MO_CHARACTER_MONOGRAPH.md) | 31,166 | 4,941 | `5410c052172f384c3c8af48c7d9103954f434027e1ba716ce4471892c4e78bc0` | He can recognize an actor's embarrassment, discard him, make a brother's survival conditional, lose control of a call and speak as a believer himself (formal §§17–18, Yan §§9–10, RL12–13, R8, S21–22, Z64–78). | Scope of his design, access to the past and object of the pledge. |
-| [Da Hu / 大虎 · older brother](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_DA_HU_CHARACTER_MONOGRAPH.md) | 12,473 | 1,899 | `95cf4ce6793cf00598762ed15bf998c93470646ed9db12908db6db6513157853` | A delivery grievance, abduction as one of a pair and a plea to see his own brother through glass. The earlier aggressor can later be coerced (formal §§16–18, 21.5–6, Yan §9). | Identification as the gunman remains contextual. Recheck attribution and terms of release. |
+| [Da Hu / 大虎 · 083](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_DA_HU_CHARACTER_MONOGRAPH.md) | 12,473 | 1,899 | `95cf4ce6793cf00598762ed15bf998c93470646ed9db12908db6db6513157853` | A delivery grievance, abduction as one of a pair and a plea to see his own brother through glass. The earlier aggressor can later be coerced (formal §§16–18, 21.5–6, Yan §9). | Identification as the gunman remains contextual. Recheck attribution and terms of release. |
 | [Veteran's representative in pink · E06–07](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_VETERAN_E_SOULS_REPRESENTATIVE_CHARACTER_MONOGRAPH.md) | 14,900 | 2,199 | `714e7d008f21aef76e2c4ccfead4063eb38fa5cdc88fa574e743d63a724fe9d6` | He concedes wording, offers a legal remedy, disputes testimony and switches from the advantage of winning to the threat of losing a name with his own client (formal §§17.2, 18.1, 18.3, 21.7). | Continuity by appearance and function. Test his mandate and his freedom to concede. |
 | [Woman in purple with tablet and green hair in buns · E04](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_WOMAN_WITH_THE_TABLET_CHARACTER_MONOGRAPH.md) | 12,395 | 1,896 | `3e86c23fa0cf567df1d7038330d785b4f050ea560746fe0ee736e5dd3d1ce586` | She asks who could have cried, needs help with a name and calls it out. The likely earlier appeal to keep quiet for Nice makes her public reversal especially sharp (LL8 W71–74, 764, 905–912, 1058–1112). | An assignment of the earlier loudhailer or later group lines that changes her part in the inference. |
 
@@ -1395,7 +1406,7 @@ See [PORTRAITS-2026-12-28M · individual tests and source corrections](../99%20V
 | [A-Sheng · 060](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_A_SHENG_CHARACTER_MONOGRAPH.md) | 28,783 | 4,600 | `f3121cc07149bdea8a0d6b819e2b48810d54dbffe760d2ac4e59cb321ea2e9ba` | A family future, a rescued stranger, a refusal to resume practice and an offer to treat the hand that has just broken a cup. He has his own criterion for being able to help (G1, 5, J1–6, 14, 17). | Actual capacity, earlier professional obligations and the allegations in the file. |
 | [Vortex · 061](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_VORTEX_CHARACTER_MONOGRAPH.md) | 26,793 | 4,114 | `d95084abfad9de63e4a6b1b3158e8bee6382606aeb4bd2389f871ea902bd2172` | He argues both for a limit on healing and for what one memory could sustain. He does protect strangers, loses command and turns on a child who names his need (J3, 6–9, 12, Z84–85). | The rival and method of the earlier win, cause of the crash and responsibility for the death. |
 | [Xiao Qiang's mother · 062](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_XIAO_QIANGS_MOTHER_CHARACTER_MONOGRAPH.md) | 15,618 | 2,381 | `5a04b2267b94858281afe8304edd8057d41f27e230a5ef6b372dc59017c09169` | She makes her child the chooser in a story and uses scarce breath to have him taken away. Her wish for a future excludes herself before her husband can accept the exclusion (J1–4, 10). | Her own words about grief and the limits of the surviving father's lesson. |
-| [Woman above the ice · E22](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_WOMAN_ABOVE_THE_ICE_CHARACTER_MONOGRAPH.md) | 14,554 | 2,225 | `d95e0f77c9e637547b7b3fec4962cde4c5b154b058b48f39b97674ba33e5e2cc` | Liang Long’s mother claims vindication, sets the limit for the boy, presses him on and turns disappointment into condemnation. Two audiences and a failed test in one memory suffice (S34 W884–916, S36). | E22 W1416 credits Liang Long’s mother. Retain face and setting limits (S54). The first return of the insult reuses the sound. Liang then says it himself. |
+| [Liang Long’s mother · 098](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_WOMAN_ABOVE_THE_ICE_CHARACTER_MONOGRAPH.md) | 14,554 | 2,225 | `d95e0f77c9e637547b7b3fec4962cde4c5b154b058b48f39b97674ba33e5e2cc` | Liang Long’s mother claims vindication, sets the limit for the boy, presses him on and turns disappointment into condemnation. Two audiences and a failed test in one memory suffice (S34 W884–916, S36). | E22 W1416 credits Liang Long’s mother. Retain face and setting limits (S54). The first return of the insult reuses the sound. Liang then says it himself. |
 | [Xinya · 066](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_XINYA_CHARACTER_MONOGRAPH.md) | 34,001 | 5,516 | `f8cb3e55dc737ffa070b3f7330ec5ab9958048fda8ecadeaf131fcd389001dff` | 14 explains her faith in a dog. Her choices as a neighbor need their own account. She solves a customer's problem, challenges an elder, seeks publicity, delegates protection and discovers what her interpreter’s role has missed (U5–17, 23–34). | What she knows of the papers, the rescue and A-Hu’s answers. |
 | [Granny Wang · 067](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/TBHX_V2_GRANNY_WANG_CHARACTER_MONOGRAPH.md) | 18,367 | 2,775 | `14db2012cb06d7fad0624255c0f2fe4ac6353fce3fc12f132c9bfe792c5ec22d` | She apologizes over a failed repair, would sign yet balks at unreadable terms, carefully limits a report about a deadline and later tells a sweeping story on camera (U5, 8, 10–13, 34, 36). | What she saw herself and how much of the story came from Xinya. |
 
@@ -1408,29 +1419,29 @@ Read a shared row separately for each person. Similar clothing, a credit, a repe
 | Historical E-Soul · 073 | A final blow and a voice mourning its cost make a strong contrast at the level of the title. Resolve personal continuity and attribution before combining them (formal §18.7, Z59–68). |
 | Yan Feng · 078 and the hero who defied Zero | A father probably credited with creation and a victim credited with refusal. Seek a decision in the father's own terms and grounds for the victim's opposition (R19–20, Z60). |
 | Division · 063 | An accusation and a claim about beating the second-ranked hero. Establish Division’s own conduct in either event. The win cited at tea leaves the opponent unnamed (J6, 12, Z84–85). |
-| Er Hu / 二虎 | An abducting partner becomes a captive. Need his own choice under pressure or secure allocation of the brothers' defenses (formal §§16–18, 21). |
-| Wàngzǎi / 忘仔 and 魔影 | Boxing allegations and a plan for memory give little access to the fighter’s judgment. A dossier leaves responsibility for technology unsettled for the other man (LL8, FM1, 17 §11). |
+| Er Hu · 084 | An abducting partner becomes a captive. Need his own choice under pressure or secure allocation of the brothers' defenses (formal §§16–18, 21). |
+| Wàngzǎi and Mo Ying · 080, 079 | Boxing allegations and a plan for memory give little access to the fighter’s judgment. A dossier leaves responsibility for technology unsettled for the other man (LL8, FM1, 17 §11). |
 | Spotlight recruiter addressing Qishi | Flattery and insight serve a single offer. Establish who speaks and how the speaker handles refusal or risk (LL3, 8, R2, 29). |
 | Woman with tie and ponytail at E04 protest | Her hesitation over a name has several possible causes. Isolate her own judgment of the tears (LL8). |
-| Lu Yang and 马丽娜 | Different credentials at the E05 table. Neither a gesture nor a seat assigns either person's vote or reason (formal §21.6). |
+| Lu Yang and Ma Lina · 085–086 | Different credentials at the E05 table. Neither a gesture nor a seat assigns either person's vote or reason (formal §21.6). |
 | Boy at the shop and older dissenter at the counter | A surprised reaction and a surviving objection. Seek what the boy did with recognition or the dissenter with rival evidence (formal §§17.2, 21.7). |
 | E08 editor and young crash campaigner | A consequences test and reassignment leave the editor's pressures uncertain. The youth's persistence does little to explain his access or response to new evidence (IMR-031, Z85). |
 | Sleeping driver and concert driver | A belated attempt to steer warrants no general habit. Curiosity and a detour give a second driver one exception. Seek action on responsibility or a competing request (CY3, 7). |
 | Luo’s parents and Qīng's parents | A song, comfort offered to a child and farewells carry personal history. Attribute distinct choices within each family beyond the shared emergency (CY6, 8). |
 | Luo Li's mother | Replay, praise and recognition of talent can all express parental pride. Test how she handles a wish contrary to her own account of her daughter (RL2, 6, 10). |
-| Boy in yellow · 虎子 / 胖虎 | The letter supports interest. The change of address in a forced bow cannot distinguish an established courtship strategy from a defense invented on the spot (RL3). |
+| Pang Hu, the boy in yellow · 093 | The letter supports interest. The change of address in a forced bow cannot distinguish an established courtship strategy from a defense invented on the spot (RL3). |
 | Glimmer guards, other researchers and hiring staff | Teasing, class grievances, recognition and commands. Resolve who chose what, especially during induced behavior (RL8–16, 19, G17). |
 | Unidentified follower · 052 | Nuonuo's fear, a rabbit silhouette, a silent call and an accusation do not identify one actor. Seek attributable pursuit and a response to discovery (RL5, 9–11, G9–11, 15, J16). |
 | Wang Yi’s father and uncle | A teaching position remembered by a son and a claim of family pride. Seek the teacher's response to error and the uncle's own approach to the family vocation (G2–3, 8–9). |
 | Fair-haired Commission official and other council speakers | Even crediting continuity across a guarded call, a private aside and public decisions, there is little purchase on a choice against mandate or at personal cost. Keep the DB tag distinct (RL14, 18, 26–27, J13–14, R14, S11, Z19). |
 | Liù gē · 076 | The manager's appeal to first purposes and correction of Yan’s description could be solicitude or ways to get a performance. Seek a conflict between the two (J12–13). |
-| Photographer Wang | The demand for a natural smile to be held is revealing about the work. Test it against another demand or a response to the cost for the sitter (S7, 9). |
+| Photographer Wang · 096 | The demand for a natural smile to be held is revealing about the work. Test it against another demand or a response to the cost for the sitter (S7, 9). |
 | Smile's wife and daughter | The gifts and reproach preserve a dispute. Seek the wife's own explanation and the child's response beyond photographs and a father's account of distance (S15–17). |
 | Second watcher above the ice | A body supplies an audience. Resolve any independent command, assent or intervention (S34). |
 | Xinya's father and the other adult in the photograph | A father can turn a contest into a question and qualify his encouragement. Seek his handling of disagreement. The other adult requires identification and a choice (U3, 7, 31). |
 | Circus trainer and the two men in the clinic | A dream, a feared animal and an ingenious act come through A-Hu’s story. Test the trainer's response to danger. Attribute any decision beyond prognosis or distress to each man at the clinic (U1–7). |
 | E24 amplified speakers | A restriction on disclosure and an argument from refusal to fight warrant separate positions. Seek identity across turns and a personal choice beyond enforcement (Z18–20, 37, 44). |
-| Ruby and Sapphire fighters, spiked helmet fighter and BUG | An attack renewed after a bite, a change of tactics and persistence in pursuit are distinguishable. Seek individual priorities beyond a common goal and the cost somebody would decline (Z21–32, 50–53). |
+| Ruby-Sapphire Masters, spiked helmet fighter and BUG · 103, 102, 104 | An attack renewed after a bite, a change of tactics and persistence in pursuit are distinguishable. Seek individual priorities beyond a common goal and the cost somebody would decline (Z21–32, 50–53). |
 
 For the following people a recorded action or reported fact still leaves the choice that would distinguish an individual account missing. Reconsider each on identifiable conduct in conflict with the apparent assignment, on a different relationship or on evidence assigning a disputed turn.
 
@@ -1440,26 +1451,28 @@ For the following people a recorded action or reported fact still leaves the cho
 
 ### Document 20 and its evidence
 
-Under the [reconstruction method](TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md) v1.0, retained at opening, each profile names what the person could know and when that became available to the viewer. Start with the ordinary control or its gap. Read the evidence in the direction given. In P16, for example, the audible voice is X’s and the missing answer would be Zero’s. Every extension beyond an observation is an inference. See the [acceptance record](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_CHARACTER_MODELING_CHECKPOINT.md) for the challenge to the draft and the rules for counting.
+Under the [reconstruction method](TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md) v1.0, retained at opening and stabilized after the first application, each profile names what the person could know and when that became available to the viewer. Start with the ordinary control or its gap. Read the evidence in the direction given. In P16, for example, the audible voice is X’s and the missing answer would be Zero’s. Every extension beyond an observation is an inference. See the [acceptance record](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_CHARACTER_MODELING_CHECKPOINT.md) for the challenge to the draft and the rules for counting.
+
+**[Speaker and state corrections · N4](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_SPEAKERS_AND_STATE_BOUNDARIES_CHECKPOINT.md).** Read the [E01 studio dispute and E03 leave-taking](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll12--the-bill-and-the-appointment) with the three revised portraits. At the [E14 alarm](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md#rl18--the-busy-signal-e14) Micky looks down at his phone. Shang De puts his to his ear. Use [the first broadcast of each situation](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#when-a-state-first-appears) for `first_shown`. [P02-C8](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p02-c) adds the E21 watch to the record for Original Nice. E22 explains the order. That brings the evidence to 1,094 uses. Trial results stand.
 
 | Text | Bytes | Words | SHA-256 |
 | --- | --- | --- | --- |
-| [20 · Behavioral reference](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md) | 721,555 | 109,040 | `b7f25711e0022232d4afdfaad195c237c7daf19dceb51d2559296d2259377d7e` |
-| [Reconstruction evidence](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md) | 456,403 | 81,387 | `3fa332bb585861e4895879bd0891af8475e7d449356629dbbbf70d0b31830d98` |
-| [Retrospective validation](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md) | 234,045 | 30,900 | `b912a45ea39395b5f4b1125d584eaefb407d20bf1bd7e2d66ead9154372ae64a` |
+| [20 · Behavioral reference](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md) | 726,109 | 109,768 | `625b269ad95f0fda059e17e9719e93fbc58a93c6768da3c860998e4d126f4baf` |
+| [Reconstruction evidence](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md) | 458,235 | 81,585 | `2a554f0615a69550760090ce3f16c088c8bcc0e97713c32ffa59b5e713f174b3` |
+| [Retrospective validation](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md) | 234,272 | 30,939 | `275f6e38695e007ce3121ac047a76c1813562619c74f03650e7c138d44bb9e9f` |
 
-**Integration readback, `READBACK-2026-12-28N3`.** Wording corrected in seven places against the existing records. In [P15](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p15-x--present-bearer) the entrant Queen expected is Bowa, a woman (E11 reading). In the [P15 tests](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p15-x--present-bearer) the listener at F10 who had threatened X is the dog, A-Hu. In [P06](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p06-qīng--lucky-cyan) and [P06-D8](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p06-qīng--lucky-cyan) the injured speaker is the adult Little Johnny (12 §16, E20 R23). [P50-R2](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p50-r2) and its test take their trigger from Xinya’s question at E23 U41. The [P49](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p49-xinya) negative control no longer gives the exchange with Zac at E24 Z7–8 a location the record lacks. No row, rule or test was added or removed, and no claim route, count, state, grade or test result changed. The table gives the current digests. The two checkpoints keep those of their own revisions.
+**Integration readback, `READBACK-2026-12-28N3`.** Wording corrected in seven places against the existing records. In [P15](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p15-x--present-bearer) the entrant Queen expected is Bowa, a woman (E11 reading). In the [P15 tests](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p15-x--present-bearer) the listener at F10 who had threatened X is the dog, A-Hu. In [P06](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p06-qīng--lucky-cyan) and [P06-D8](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p06-qīng--lucky-cyan) the injured speaker is the adult Little Johnny (12 §16, E20 R23). [P50-R2](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p50-r2) and its test take their trigger from Xinya’s question at E23 U41. The [P49](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p49-xinya) negative control no longer gives the exchange with Zac at E24 Z7–8 a location the record lacks. No row, rule or test was added or removed, and no claim route, count, state, grade or test result changed. The two earlier checkpoints keep the digests of their own revisions. The N4 record preserves the N3 digests.
 
 [Correction to P41-B8 and B9](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_TELEPHONE_EVIDENCE_CHECKPOINT.md). E13 cuts to the guard. The breathing at Nuonuo’s end is audible on the E14 return. Read the two rows together for [her accusation](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p41-r3) and the [test of it](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p41-v3).
 
-**50 subjects** across 176 states. P01–16 start with the dedicated studies. P17–23 extend those relations. P24–50 also have individual portraits. The 35 full and 14 bounded profiles have differing reach even within each group. Only Zero remains underdetermined. The 41 identifiers in the headers link to existing discovery entries. For P05, P16–23 the identifier is empty at this revision. No enrollment or assessment follows.
+**50 subjects** across 176 states. P01–16 start with the dedicated studies. P17–23 extend those relations. P24–50 also have individual portraits. The 35 full and 14 bounded profiles have differing reach even within each group. Only Zero remains underdetermined. The headers in 20 link 49 people to their existing discovery entries. P16 has no identifier. See [the eight added links at CLOSE-2026-12-28O](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md#the-lookup-in-a-profile) for the distinction between Yòuzi and the spelling used to find him. The evaluation hold continues.
 
 **Reading the table.** Directions count entries in Address, including groups or the subject’s address to self. Rows count local uses of evidence. The last pair of figures links to the tests and gives supported · partly supported, respectively. Together 86 and 79, all 165 with bounds on transfer. The final column names limits on evidence or use. For the ordinary sample, specific exclusions on performance and limits on each proposed decision follow the subject and test links. These are retrospective findings about Season 1.
 
 | Subject | Coverage | States | Directions | Rows | Tests | What to leave open or exclude |
 | --- | --- | --- | --- | --- | --- | --- |
 | [P01 Lin Ling](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p01-lin-ling) | FULL_PROFILE | 3 | 7 | [21](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p01-lin-ling) | [2 · 2](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p01-lin-ling) | No authorship of the agency’s death plot, proof that Xiao heard the answer Lin gives a decoy on the roof, restored unmarked body or post-island policy. |
-| [P02 Original Nice](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p02-original-nice) | FULL_PROFILE | 5 | 6 | [24](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p02-original-nice) | [3 · 3](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p02-original-nice) | No transfer from Lin under the same name, from commercial copy or the picture made at an editor’s desk to private intent, or from the last entrant back to the man. No account of an unobserved interval before the fall. |
+| [P02 Original Nice](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p02-original-nice) | FULL_PROFILE | 5 | 6 | [25](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p02-original-nice) | [3 · 3](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p02-original-nice) | No transfer from Lin under the same name, from commercial copy or the picture made at an editor’s desk to private intent, or from the last entrant back to the man. No account of an unobserved interval before the fall. |
 | [P03 Xiao Yueqing / Moon](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p03-xiao-yueqing--moon) | FULL_PROFILE | 3 | 6 | [17](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p03-xiao-yueqing--moon) | [2 · 1](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p03-xiao-yueqing--moon) | No unseen private history with Original Nice supplied from romantic publicity. No answer to Lin reconstructed from his memory, the viewer’s cheer or the later news. |
 | [P04 Yang Cheng / E-Soul](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p04-yang-cheng--e-soul) | FULL_PROFILE | 4 | 6 | [34](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p04-yang-cheng--e-soul) | [3 · 2](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p04-yang-cheng--e-soul) | No personal inheritance of the whole history of the armor. Neither a publicity archive nor the audience’s sight of Yan Mo’s arrangements is a memory of Yang’s. No assignment of intent from the unsighted shot or the island. |
 | [P05 Veteran E-Soul](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md#p05-veteran-e-soul) | FULL_PROFILE | 2 | 4 | [13](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md#p05-veteran-e-soul) | [1 · 2](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md#p05-veteran-e-soul) | No continuous personal history from the Downfall, cause of limb loss, claimed signature on a legal document, diagnosis from the rasp, interior monologue in the helmet or retrospective ownership of the successor’s acts. |
@@ -1525,6 +1538,22 @@ Do not smooth over:
 - whether later seasons generalize render-state ontology beyond X;
 - whether every E24 coda image is literal preview, symbolic anticipation, or opening-specific montage.
 
+### 15.1 Comparing the cases
+
+For the change in purpose between pursuing and rescuing, see [Lin and Yang](../04%20V2%20Evidence%20and%20Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md#persons-and-roles). For the competing accounts of A-Hu’s victory see [the institutions](../04%20V2%20Evidence%20and%20Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md#institutions). For the difference between a rule stated by a combatant and a measured effect see [Liang and the return of harm](../04%20V2%20Evidence%20and%20Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md#power). For X’s finger snap when Nice disappears in E22 see [the return of a cue](../04%20V2%20Evidence%20and%20Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md#evidence-across-viewpoints).
+
+The [36 questions](../04%20V2%20Evidence%20and%20Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md#what-would-distinguish-the-alternatives) retain the order of the [master list](../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#9-protected-full-series-claims-and-mandatory-uncertainty). The [last comparison](../04%20V2%20Evidence%20and%20Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md#comparing-the-limits) brings in all eleven concerns above, including a life after hero work and the public fate of a disputed image. No change to claim confidence, the [source limits in Phase 5](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md#disposition-of-the-evidence-questions) or the role of the coda. See [the Phase 6 record](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE6_CLOSURE_CHECKPOINT.md) for the reading and review limits.
+
+| Unnumbered reference | Bytes | Words | SHA-256 |
+| --- | --- | --- | --- |
+| [Comparative matrices and open questions](../04%20V2%20Evidence%20and%20Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md) | 88,254 | 6,483 | `ef59eee6e6c8d6f9fb411fe781e6ff6257f4d0803bc758b4ed9ab5269114362d` |
+
+### 15.2 How soon can a viewer tell?
+
+A reader looking for **Smile** can start in [E02](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items), with the story that Nice has got over the incident. A reader looking for **Liang Long** will find him already named in the news in E11. Both reports address people who are expected to know more than the viewer. By the time of the E22 fight that position has changed. Read [01 §§18–19](../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/01_NARRATIVE_ARCHITECTURE_CHRONOLOGY_PERSPECTIVE_AND_RECONTEXTUALIZATION.md#18-when-is-the-viewer-in-a-position-to-judge), [06 §2.3](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md#23-nice-brand-body-office-and-relational-system) and [13 §3](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#3-who-gets-the-news-first) with [the Part I qualification](../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#what-can-be-known-at-the-time-of-a-report) to C11.
+
+For a spelling or a name that looks different in a translation, start in the [107 entries](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md#5-audited-crosswalk-through-e24), then try [the scene index](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md#tags-and-forms-that-need-their-scene) for titles, speaker labels and appearances under more than one name. The [Japanese readings](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md#readings-printed-with-a-name) give access to names printed in kanji. Follow the [new picture checks](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md#names-across-broadcasts), [language entries](../02%20V2%20Longitudinal%20Ledgers/CHINESE_LANGUAGE_VOICE_AND_NAMING_LEDGER.md#what-a-name-can-date) and [17 §41](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md#41-the-crosswalk-audit-and-its-additions) for evidence of the different relationships a term can convey. The [second audit record](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE7_NAMES_AND_ORDER_CHECKPOINT.md) gives the scope, unconfirmed names and measurements. It carries forward the evidence limits in §§14–15.
+
 ## 16. Retrieval route
 
 For current analysis:
@@ -1538,9 +1567,9 @@ For current analysis:
 7. for Mandarin identity grammar, lexical/discourse voice, address, naming, register, translation discipline, or Japanese-reference comparison, read `17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md`;
    For composition, gesture, editing, screens and the arena go to [18](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/18_VISUAL_FORM_ANIMATION_MODES_COLOR_EDITING_SCREENS_AND_SPECTACLE.md). For performance, sound, music, credits and the limits of hearing go to [19](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md). For literary portraits by person see §14 and the specialist entries in §12.
 8. for situational decisions and speech, use the [reconstruction method](TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md), [20](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md), the [source routes](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_CHARACTER_RECONSTRUCTION_EVIDENCE_LEDGER.md) and the [challenges](../04%20V2%20Evidence%20and%20Revision/Character%20Reconstruction%20Validation/TBHX_V2_DOCUMENT_20_SEASON_1_RETROSPECTIVE_VALIDATION.md). Check 17–19 and direct evidence for wording, movement, timing or sound, and the character studies for literary interpretation.
-9. for identity resolution across Mandarin, canonical V2 forms, official English, and Japanese surfaces, use `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.9;
+9. for identity and address in each language, use the [crosswalk](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md) and the edition-specific routes in §15.2.
 10. for cross-arc relationship, alliance, mentorship, testimony, or recognition questions, read `16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md`;
-11. use the Phase 4 closure checkpoint, the original Document 17 checkpoint and [the 18–19 checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_18_19_VISUAL_AND_ACOUSTIC_FORM_CHECKPOINT.md) to trace the transition to modeling. See [the acceptance record for 20](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_CHARACTER_MODELING_CHECKPOINT.md).
+11. use the Phase 4 closure checkpoint, the original Document 17 checkpoint and [the 18–19 checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_18_19_VISUAL_AND_ACOUSTIC_FORM_CHECKPOINT.md) to trace the transition to modeling. See [the acceptance record for 20](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_CHARACTER_MODELING_CHECKPOINT.md). For the [telephone correction](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_TELEPHONE_EVIDENCE_CHECKPOINT.md), [speakers and state boundaries](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_20_SPEAKERS_AND_STATE_BOUNDARIES_CHECKPOINT.md), [method review](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md#reconstruction-after-its-first-application) and [source limits](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE5_CLOSURE_CHECKPOINT.md#disposition-of-the-evidence-questions) use the later receipts.
 12. use `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md` Part I to identify current claim wording and topical home;
 13. read the relevant stabilized Phase-2 topical ledger;
 14. check `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` when post-freeze clip/still review has affected the claim;
@@ -1548,6 +1577,7 @@ For current analysis:
 16. use episode-specific visual/motion audits for disputed choreography, duration, representation, visibility, sound, or object continuity;
 17. use `V1_TO_V2_REVISION_LEDGER.md` only when the intellectual history of an earlier claim matters;
 18. return to the referenced raw media packet or primary Mandarin audiovisual evidence where exact wording, sound, motion, or image sequence matters.
+19. for a comparison across cases, use the [matrices](../04%20V2%20Evidence%20and%20Revision/TBHX_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md) and §15, then return to the linked specialist and the individual claim before transferring an interpretation.
 
-`To Be Hero X Understanding.txt` is historical provenance only. Do not use V1 as current authority merely because it offers a convenient full-series summary. Do not let a Phase-3, Phase-4, or Phase-5 synthesis override a narrower evidence or ledger classification.
+`To Be Hero X Understanding.txt` is historical provenance only. Do not use V1 as current authority merely because it offers a convenient full-series summary. Do not let a specialist or comparison override a narrower evidence or ledger classification.
 

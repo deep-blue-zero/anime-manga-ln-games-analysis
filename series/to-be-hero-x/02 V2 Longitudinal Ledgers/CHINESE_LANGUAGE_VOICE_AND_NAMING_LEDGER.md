@@ -9,16 +9,17 @@ phase: 2
 tranche: 03A
 status: canonical
 source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; targeted WEB listening and native caption checks in §14, including E01 and E10 under TBHX-AV-E01-001 and TBHX-AV-E08-001
+secondary_checks: DB English SDH as a localization witness where available
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
-revision: PORTRAITS-2026-12-28M
-targeted_revision: PORTRAITS-2026-12-28M adds J21, S54 and U41. PORTRAITS-2026-12-28L adds CY10 and J20. FORM-2026-12-28J links the comparisons in 19 to Mandarin WEB listening and native text checks in AV-2026-12-21A through AV-2026-12-28I
+revision: NAMES-2026-12-29Q
+targeted_revision: NAMES-2026-12-29Q adds LL13, the second audit and the names across broadcasts. READBACK-2026-12-28N4 adds LL12 for E01 and E03. PORTRAITS-2026-12-28M adds J21, S54 and U41. PORTRAITS-2026-12-28L adds CY10 and J20. FORM-2026-12-28J links the comparisons in 19 to Mandarin WEB listening and native text checks in AV-2026-12-21A through AV-2026-12-28I
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
-naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
+naming_policy_revision: NAMES-2026-12-29Q
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 ---
 
 # Chinese Language, Voice, and Naming Ledger
@@ -281,9 +282,11 @@ A-Hu moves from `我不愿当小丑` (“I don't want to be a clown”) to `我�
 
 X is the person accused of wanting to stand above everything (W482.625–485.375). The threat of absolute power is articulated by an institution as well as its opponents. The speaker who gives an end to his own working day puts himself among the pieces played by fate (Z20, Z93, Z114).
 
-## 11. Naming and localization policy after the first full audit
+<a id="11-naming-and-localization-policy-after-the-first-full-audit"></a>
 
-Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.9.
+## 11. Naming and localization policy
+
+The current [name crosswalk](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md#phase-7-evidence-routing-audit) v3.0 gives the uses, points of verification and status of the English and Japanese witnesses. See [the corrections below](#what-a-name-can-date) before using §15.
 
 Use one form per semantic responsibility rather than one form per character regardless of context:
 
@@ -291,7 +294,7 @@ Use one form per semantic responsibility rather than one form per character rega
 - **Qīng** personally; **Lucky Cyan** as hero identity.
 - **Liu Yuwei** personally; **Queen** as hero identity.
 - **Wang Yi** privately; **Ghostblade** publicly.
-- **Luo Li** personally/source-sensitively; **Loli** as official English hero surface.
+- **Luo Li** for the personal name, **Loli** for the official English hero name. The Japanese card retains both.
 - **Liang Long** in Mandarin-primary/person-sensitive prose; **Dragon Boy** for official-English hero headings and the planned specialist filename.
 - **A-Hu** in Mandarin-sensitive prose; **Ahu** for official-English hero headings. Japanese `トラ` is a localization witness, not the project’s primary name.
 - **Commission** in current English-facing institutional prose; `联合会` where source wording matters.
@@ -397,6 +400,8 @@ Apply these corrections to the preserved entries below and to the October limits
 
 Use [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) with Document 17 §§4–5, 19–20, 23–25 and 38–40. W counts seconds from WEB start. This extends the October erratum where indicated.
 
+**Speaker correction · [LL12](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll12--the-bill-and-the-appointment).** E01 CN256–259, 266–268 belong to Qishi’s accusation. Restore the second half of CN256 and Juān jiě’s challenge after the demand in CN263. Keep the Boss’s claim for additional payment in CN264–265 apart from the host's words about cheap labor. E03 CN264 is a different cue. Firm Man has arranged to meet someone for a meal. The two starts by Lin on either side of the leave-taking matter to the reading of the answer. For the pronoun on the return see LL8.
+
 - **CL-002, 004–005, 010 and ALE-001.** Restore the passive `我怎么就被自杀了` (E01 W424.792–426.500). Japanese 119 loses the passive. LL2 gives ten native displays in the cue 117 region and six around 134, including the turn back to Lin. Separate men commenting on the voice from the manager warning about Trust. Exact male speakers uncertain. The car equation is at W1271.167.
 - **ALE-002/003.** `潇月卿成了我生活中不可缺少的一部分` belongs to Lin before the laptop encouragement (W812–823). Repair cue 319 to `你看看你有什么可以被大家瞩目的地方` (W1150.500). Also recover `我真的能行吗` and `没有可能` before it, `认清现实` after the repeated `普通人` (LL4). Keep public address distinct from the name at W1172.708.
 - **CL-011, 018–021.** Breakfast denial, name at home, the work behind the ads and the proposal belong to distinct turns. A month and later a week intervene (E02 W552.917 and W663.708). The fist confirms what Wreck says conversation has already told him. Restore `他的拳` (W1028.458). The question of direction first gets a television answer. Keep the recruiter's `敬畏` (W1369.083) beside Fear. Apply NM-005–006 to the Qishi change.
@@ -464,6 +469,22 @@ Use [formal §21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidenc
 - **Promises and answers.** Keep conditional `无限的可能` (limitless possibilities), the girl's change from `能` to `会` (can to will), A-Hu's `深信不疑` (believed without a doubt) and his declaration of purpose distinct. Japanese loses Xinya's name in the declaration. `没错` (that's right) first interprets a bark, later ratifies the reporter's version of the victory. His defence to X names Xinya, his answer to her names Granny Wang and the neighbourhood. `磁性` (magnetic quality) leaves bass to DB SDH. In place of the Japanese question quoted in the preserved E23 entry, use JA293 for mature appeal. Xinya answers him. How early she could understand him remains open. `好像` (it seems) qualifies Nice's claim of infection (U8, U31–37, Z48).
 - **E24.** `老莫` (Lao Mo) is Yan Mo here W454.750, `老默` (Lao Mo) is Ghostblade earlier. Retain `人性` in two senses. Smile allegedly lost his humanity, a reason for suspecting X is that human nature tends to greed. JA121 makes the second about fear. `消灭`, `消亡`, `被打败了`, `从未泯灭` give destruction, demise, defeat and never having been extinguished to the same figure. Keep the simile `就像` (just as) linking the last of them to Fear after a break of about 51 s in X's narration (Z3, Z19–20, Z63–72, Z82).
 - **The work of a little word.** `一枚` (one, with a classifier for small objects) before the name of a piece repeats the classifier for the coin. `信赖` (trust) in the welcome drops the `值` (value) of the historical criterion. `可能` (possibly) before Fear in an expert explanation is absent from a reply citing an interview. `当然是` (why, of course) can make another drink or defiance of fate sound equally inevitable. A man's answer to the question of what he plans to do concludes with four syllables about getting off work (Z45, Z49, Z68, Z91–94, Z106–109, Z112–114).
+
+### What a name can date
+
+**NAMES-2026-12-29Q.** Apply the [second audit for all 24 episodes](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md#phase-7-evidence-routing-audit) and [Mandarin picture checks](../04%20V2%20Evidence%20and%20Revision/TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md#names-across-broadcasts) to the prospective entries below. The numbered entries here are the crosswalk’s NM keys. JA, CN and DB count the Japanese captions, Chinese extraction and English dub subtitles separately from one. A is the reviewed Chinese text for E05–07. [L04 L07 L08](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#77-mandarin-language-naming-and-register)
+
+**A name can get there first.** The office interruption in E01 W91.625 and W92.125 has four calls to stop in the Chinese caption. JA7 adds Lin Ling, already a speaker label in JA1. DB20 supplies his name too. The pitch already makes X both a title and a way to talk about the nameless (W114.250–119.750). At W172.500 Lin’s name is readable. The divergence matters to the order of information, even though the eventual referent of Lin’s name is secure. Compare E13 W206.250–207.250, where the request to repeat for the camera already has Lili in JA25. The home video can characterize the child before an adult in the room calls her that (W220.250). Use 001, 041 and 045.
+
+**A report can outlive a bearer.** Correct E02 §4.1 and qualify the E11 report as described in [LL13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items). The attack on the show supplies the occasion, the Smile incident the distress from which Nice is said to have recovered. MG’s new hero Liang Long has already had considerable coverage in the account interrupted by the fire report. In E21 the film of a swimmer invites a name, the man supplies his own, and the E20 visitor becomes easier to recognize. Read 038, 064 and 097 with [13 §3](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#3-who-gets-the-news-first). Do not backdate a registration or a completed upload.
+
+**An occupation can take the place of a name.** The professional title for the photographer Wang, the surname in Teacher Qian and the familiar A-Qian in the report of a resignation survive at E21 W553.875, E05 W168.125 and E08 W636.250. The last repairs CN124. Keep 096 apart from 058, and 081 apart from 087. A title for the boss applies to different employers. DB can call both a school head and the director of the home Dean. The owner of a platform can answer to an executive title, a handle or a familiar form. Follow 022, 037, 040, 054, 077 and E18 J20. The Commission remains one under 042, separate from A-Hu’s local association and office (101).
+
+**A changed address changes what a person can ask.** E08 W538.125 and W541.000, `小青` (little Qīng) in the search and the request to draw again. W653.125 `福星` (lucky star). W667.125 `小青姐姐` (big sister Qīng), with a request to have her stroke a head. W696.250 `小青大人` (Lady Qīng), in a claim of rebirth. It is possible to sound more deferential while asking more of her. Compare the putative sacred office at W969 with the relation Qīng offers Little Johnny, from senior at E11 W1112.875 to big brother at W1154.750. Use 019, 032, 034 and 090. Preserve the independent forms of address for Da Xiong (048), Ghostblade (053), Yan Mo (017–018) and Granny Wang (067), even when the Japanese keeps the same level of courtesy.
+
+**A shared word does not prove identity.** The three names called in E06 (107), the men in the abduction (083–084), the boy carrying a letter (093) and A-Hu (065, 099–100) need different searches even though several names include `虎` (“tiger”). In E15 restore `张兰` (Zhang Lan, W503.500) with the correct kana in 059. For the flower in E16 W263.250 and W585.250 use 095. For the son, manager, reporter and mother in E17–18 keep the kinship claim, job and credited roles distinct (021, 034–035, 062, 076). Use 098 for the mother above the ice and [S36](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s36--a-different-voice-says-trash) for the separate cry before Smile’s death.
+
+**A word can tell people what to see.** The act in E05 borrows the names of opponents (079, 082). The E08 report has two names for a couple (088–089), even when the Japanese discussion in E11 keeps only one. Luo’s joking title (091), NINE on a board (092), the saved phone contact (106), the labels for Lin and A-Hu (094, 069) and the late FOMO and agency cards (102–105) make different demands on a reader. A name can be invented, abbreviated, advertised or used in private. None of those acts by itself answers a question of recognized status. See [17 §41](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md#41-the-crosswalk-audit-and-its-additions).
 
 ## 15. Prospective episode ledger — preserved
 

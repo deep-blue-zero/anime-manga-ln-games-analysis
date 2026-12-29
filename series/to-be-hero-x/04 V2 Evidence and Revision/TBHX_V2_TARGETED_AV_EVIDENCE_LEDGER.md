@@ -16,8 +16,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-16
-last_updated: 2026-12-28
-revision: PORTRAITS-2026-12-28M
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 ---
 
 # To Be Hero X V2 — Targeted Audiovisual Evidence Ledger
@@ -348,10 +348,10 @@ The ten V1 bundles covering E01–E04 and E08–E24, together with seven separat
 
 | Permanent entry | Evidence packet / full matrix | Current transition | Accepted result / limits | Actual propagation / retrieval |
 |---|---|---|---|---|
-| `TBHX-AV-E01-001` | [E01–04 audit](Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) | `REVISE / STRENGTHEN` | LL1–11 restore E01 117/134, separate witnessed and public acts, revise the E04 attribution, poster and offer. Keep the 21st tournament and the limits on the attack. Z80–81 strengthen attribution to the wearer of the successor's armour. Compare U39 for the rooftop overlap. | P2-CR-CH01, CH02, L09, P09, R09, C08 and LL11 |
+| `TBHX-AV-E01-001` | [E01–04 audit](Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) | `REVISE / STRENGTHEN` | LL1–13 restore E01 117/134, separate witnessed and public acts, revise the E04 attribution, poster and offer. Keep the 21st tournament and the limits on the attack. Z80–81 strengthen attribution to the wearer of the successor's armour. Compare U39 for the rooftop overlap. [LL12](Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll12--the-bill-and-the-appointment) separates the accusations from the demand for payment and restores the meal appointment. | P2-CR-CH01, CH02, L09, P09, R09, C08, I08, N04, P04, L02, C11, N07, L07 and LL11–13 |
 | `TBHX-AV-E08-001` | [E08–10 audit CY1–10](Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) | `REVISE / STRENGTHEN / OPEN` | A coming concert, the director's accusation heard on return, family performance and two distinct messages. Commission names Fear. Z85 restores Division and Vortex at E08 W407.875. E09 words and shielding remain open. Civilian X and counter limits under `TBHX-AV-E09-001`. | Claim §12 C04/CH04/R11/P11/F06/F09/F16/N09 and I13/I14/R04/L04/L07/M08/M09/N05 in CY9–10 → topical corrections, 08, 17 and portraits. Keep earlier routes to 18–19 |
-| `TBHX-AV-E11-002` | [E11-E12 audit](Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) | `REVISE / STRENGTHEN / REJECT` | QR1–13 separate the rooms, calls, voices and attacks, restore Bowa's recognition and distinguish two songs. | P2-CR-CH05/06, C04, R16 and F17–18 in Part I §12 and QR13. Corrects §6 above. |
-| `TBHX-AV-E13-001` | [E13-E14 audit](Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) | `STRENGTHEN / REVISE` | RL1–29 correct the gym sequence, design credit, lab actions, two replies and limits of the briefing. Compare E08 CY1. | P2-CR-M04/05/10/11, CH07, P13, F06/16 and Part I §12 |
+| `TBHX-AV-E11-002` | [E11-E12 audit](Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) | `REVISE / STRENGTHEN / REJECT` | QR1–13 separate the rooms, calls, voices and attacks, restore Bowa's recognition and distinguish two songs. At W1060.750 the news already names Liang Long. | P2-CR-CH05/06, C04, R16 and F17–18 in Part I §12 and QR13. Corrects §6 above. See [LL13](Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items) for C11, N07 and L07. |
+| `TBHX-AV-E13-001` | [E13-E14 audit](Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) | `STRENGTHEN / REVISE` | RL1–29 correct the gym sequence, design credit, lab actions, two replies and limits of the briefing. Compare E08 CY1. [RL18](Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md#rl18--the-busy-signal-e14) revises the phones by comparison with E11 and E18. Micky looks down, Shang De raises his to his ear. | P2-CR-M04/05/10/11, CH07, I10/13, P13, F06/16 and Part I §12 |
 | `TBHX-AV-E15-001` | [E15-E16 audit](Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) | `PRESERVE / REVISE / STRENGTHEN` | E15 names Ah Sheng. His family biography remains a delayed disclosure. Reject invented late order, Year 37 and curated combat/conspiracy quotations. G1–23 restore a charge of disclosure, the two calls and the identities of the daughters in the dinner exchange. G22 corrects the authorship of *Because of you* ([SUB-01/02](Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-01)). | C04/07, P14, R05/13, M04/08/09, N05, I13, CH08, F06/08/09/16, L07 and Part I §12 |
 | `TBHX-AV-E17-001` | [E17-E18 audit](Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) | `PRESERVE / REVISE / STRENGTHEN / OPEN` | Preserve family recognition and local Vortex failure. J21 returns to the smile, the visitors and the claim of foresight. J20 identifies Zac’s reply to Yan Mo. J1–19 distinguish the organ readings, warning, bulletin, research devices and likely placement of *growL*. Withdraw 30 to 78. Correct the speaker in TF-E17-01 ([SUB-03–06/09](Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-03)). | C04, M03/05/11, I10/13, N05, R07/12, P08, F04/06/08/16, CH08/09, I09/L04, CH09/R12/F05 and Part I §12 |
 | `TBHX-AV-E19-001` | [E19-E20 audit](Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) | `REVISE / STRENGTHEN / PRESERVE / OPEN` | R1–30. Correct the clocks, the direction of instruction and protection, the claim of promotion and the identification at the door. Attribute the account, vow and bulletin separately. | Part I §12, especially CH03/08/16, I02/13, C05/08, R05/12/16, M10/11/16/18 and F04/08/16 |
@@ -410,6 +410,94 @@ The [integration checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAI
 **Scope.** The working review now records dispositions for all 171 questions about claims and channels. An open extension is a restriction on use, including gaps in hearing, attribution, contact, disclosure, count or causation. This is a route to comparative work in 18 and 19. Only those syntheses can make the comparative decisions.
 
 **FORM-2026-12-28J.** See [18](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/18_VISUAL_FORM_ANIMATION_MODES_COLOR_EDITING_SCREENS_AND_SPECTACLE.md) and [19](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md) for the comparisons. In `TBHX-AV-E17-001`, the check on J6 (T082) corrects the winner in the older E17 account. A-Sheng points to Vortex's victory at W1002. Keep the rival unnamed there, Division in J12. See Part I §12 in the claim register, PE-E17-04 and C-V1-116 as corrected. The return stays inside the earlier listening interval.
+
+### Names across broadcasts
+
+**NAMES-2026-12-29Q.** The second name audit asks when an identity is actually available to a viewer. Return to the admitted Bilibili Season 1 WEB masters in the existing packets below. No new hosted packet. Source hashes checked against the intake records for all 24 files. This table covers the eighteen used for new image checks. W is seconds from the start of the file including the lead-in. The programme column subtracts the episode bundle origin, including W48.000 for E23 (U1). Each point gives the nominal sampled presentation time, rounded to milliseconds. It is neither a caption boundary nor a time on the Blu-ray.
+
+| Episode | Packet | Programme zero W | Mandarin WEB SHA-256 |
+| --- | --- | --- | --- |
+| E01 | `TBHX-AV-E01-001` | 53.500 | `5bee34a3a1cab6d637369f8fe00e5394caab13059fe89b66845283beee36bfa1` |
+| E02 | `TBHX-AV-E01-001` | 53.250 | `a2a878e54d66568e7dbad3d97a4db0fe8ee9754aadb8dfd7c2672f68c0b8fe43` |
+| E03 | `TBHX-AV-E01-001` | 54.500 | `98fa30d57568f77ef83426a3de085cd011f2e52c3f93f16c2cdbaf5aa1a1f838` |
+| E05 | `TBHX-AV-E05-001` | 59.000 | `329064b784b0fa88a2183ea8c846e5c54232ebaa2319654b0352e527008cb2b2` |
+| E06 | `TBHX-AV-E06-001` | 54.500 | `18323c187b38f8fd582ba1d5bd66af2a94efd3dce4f7759f54a5179ae60a3413` |
+| E07 | `TBHX-AV-E07-001` | 39.375 | `b035c30efe5acdd63c2072dbab19910bd758b8efdc11e328f0e243b8800f30f5` |
+| E08 | `TBHX-AV-E08-001` | 37.500 | `4fdc93a8e84a5894d75b66576e0a3047c570db67aba2c5463a179bb5afcfcec9` |
+| E09 | `TBHX-AV-E08-001` | 38.250 | `5eb8703aedb7d86de76c0e3d34db1e9f45f6a19e0f17f34fc6978509c7cfe46e` |
+| E10 | `TBHX-AV-E08-001` | 38.000 | `d132b4b022a54450a38ef92b185d2d40e42ee5504e205af821af6cd9ccd315b3` |
+| E11 | `TBHX-AV-E11-002` | 47.000 | `f111a496240b6a4770f3131e57703a309e0d61811d5b7d0897a35e4e9fcd2d67` |
+| E13 | `TBHX-AV-E13-001` | 32.250 | `4fcee07e54c5c9f3257a385657419a42b9c358e5ce78630c4eb65f5a281c3494` |
+| E14 | `TBHX-AV-E13-001` | 34.000 | `24d1f7c7833d85ae531f37381e58627dd46bc3260b8bdeeb9d48e4e28ea669f1` |
+| E15 | `TBHX-AV-E15-001` | 41.750 | `f00729f4fc05c26b4a9e132bfcfb6e223e45ee84f1b37eaa64a11eea7077bf4a` |
+| E16 | `TBHX-AV-E15-001` | 33.500 | `cbd0f5ce7f1a7ec174d5025400a67ff2324e99f71d21786207fcab8c85316c41` |
+| E17 | `TBHX-AV-E17-001` | 46.750 | `9053ff96740f7f0bf8be56899fae1b0dbb30f36dde93f40eda40501ec38cd802` |
+| E19 | `TBHX-AV-E19-001` | 32.250 | `684545ee44fa2d5a4511916f5a26ef11dea6cc0baf0c5a7b89946baa49812bb9` |
+| E20 | `TBHX-AV-E19-001` | 47.000 | `19cf770a83dda84289412c072c6a92299dbfdf1cb1416b739b2403853f05973c` |
+| E23 | `TBHX-AV-E23-001` | 48.000 | `016c8c70599de9fa34ffed6ad14ed2c673edb61b21f2bf310b890d8728019cef` |
+
+**`FRAME_CONFIRMED`** for visible forms, **`INTERPRETIVE`** for their scope. Individual pictures and lower-band details, 125 inspections including repeated points, empty controls and neighbouring captions. No new continuous motion or sound claim. Use CN as a one-based search aid in the reconstructed Chinese, A in the E05–07 reviewed text, JA in the Japanese reference. Compare DB in the [crosswalk](TBHX_NAME_LOCALIZATION_CROSSWALK.md#phase-7-evidence-routing-audit) only as a separately numbered English dub witness. A control showing other words can disprove a purported caption at that particular point. It cannot rule out a sound or a name elsewhere.
+
+| S01 | W | Source | Programme | Control | Observation and limit |
+| --- | --- | --- | --- | --- | --- |
+| E01 | 91.625 | 00:01:31.625 | +00:00:38.125 | CN8, JA7 | The repeated call to stop, also at W92.125. JA7 supplies Lin Ling as well. W97.125 perfect hero, JA9 adds Nice. |
+| E01 | 101.625 | 00:01:41.625 | +00:00:48.125 | CN12 | Nice is the name to stress. |
+| E01 | 114.250 | 00:01:54.250 | +00:01:00.750 | CN17 | Title. W117 X denotes the first hero in rank. At W119.750 the pitch also makes room for a nobody. Neither use identifies a given officeholder. |
+| E01 | 154.625 | 00:02:34.625 | +00:01:41.125 | CN30 | Juān jiě, an address. |
+| E01 | 172.500 | 00:02:52.500 | +00:01:59.000 | CN37 | Lin Ling in full, well before the caption over Xiao. |
+| E01 | 229.375 | 00:03:49.375 | +00:02:55.875 | CN54 | Treeman Group. Compare the designation of Nice at W282.833. |
+| E01 | 379.375 | 00:06:19.375 | +00:05:25.875 | CN104 | An answer to a boss. The job title here cannot identify Lin’s employer. |
+| E01 | 522.500 | 00:08:42.500 | +00:07:49.000 | name | Xiao Yueqing in full. |
+| E01 | 611.625 | 00:10:11.625 | +00:09:18.125 | institution | Commission, NM-042. Retire the competing editorial name in 11 and 12. |
+| E01 | 878.000 | 00:14:38.000 | +00:13:44.500 | title | Boss in the confrontation. Compare the belt in the full picture. No personal name in the address. |
+| E02 | 55.500 | 00:00:55.500 | +00:00:02.250 | CN1–2 damaged | Attack on the live show. W57.000 shadow of the Smile incident. At W59.750 popularity and Trust, W61.500 the couple. See [LL13](Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items). |
+| E02 | 685.875 | 00:11:25.875 | +00:10:32.625 | CN133 | Wreck as the enemy of Nice. |
+| E03 | 185.250 | 00:03:05.250 | +00:02:10.750 | CN4 | Firm Man named in the search for his enemy. |
+| E03 | 215.375 | 00:03:35.375 | +00:02:40.875 | near CN14–16 | Firm Man as the mark to surpass. At W218.750 Wolf Girl as a means. CN16 starts too early for that caption here. |
+| E05 | 106.750 | 00:01:46.750 | +00:00:47.750 | A9 | Yang Cheng named in the rescue. |
+| E05 | 132.250 | 00:02:12.250 | +00:01:13.250 | A13 | Uncle Yan as an address. No genealogy. |
+| E05 | 138.250 | 00:02:18.250 | +00:01:19.250 | A16 | Xia Qing named before the school conversation. |
+| E05 | 168.125 | 00:02:48.125 | +00:01:49.125 | A34 | Teacher Qian, surname. Keep apart from the familiar name at E08 W636.250. |
+| E05 | 268.125 | 00:04:28.125 | +00:03:29.125 | CN65, A89 | The part of Mo Ying. Recognition of a part gives no identity to the player beyond this performance. |
+| E05 | 290.250 | 00:04:50.250 | +00:03:51.250 | A97 | Rat King as an example for the act. |
+| E05 | 342.250 | 00:05:42.250 | +00:04:43.250 | A120 | Yòuzi with the diminutive. |
+| E06 | 321.500 | 00:05:21.500 | +00:04:27.000 | A70 | Three familiar names, then Yang Cheng at W323.000. Do not assign all three to individual faces from this line. JA58–60 lack these names. |
+| E07 | 420.625 | 00:07:00.625 | +00:06:21.250 | compare JA65–67 | An excellent chance. No name in this line. Keep David with the dub. |
+| E08 | 225.250 | 00:03:45.250 | +00:03:07.750 | CN10 | Liu Zhen. |
+| E08 | 538.125 | 00:08:58.125 | +00:08:20.625 | CN97–98 | Little Qīng in a search and at W541 in a request to draw again. |
+| E08 | 636.250 | 00:10:36.250 | +00:09:58.750 | CN124 damaged | `阿倩突然就不干了` (“A-Qian suddenly quit”). This fixes the verb. A proposed reason remains hearsay. |
+| E08 | 653.125 | 00:10:53.125 | +00:10:15.625 | CN128 | Lucky star. W667.125 `小青姐姐` (“big sister Qīng”) and a request for a pat on the head, restoring CN132. W696.250, an honorific added to little Qīng and a claim of rebirth. |
+| E08 | 931.750 | 00:15:31.750 | +00:14:54.250 | JA204 | A preliminary deal with DOS. The group is named before E09. |
+| E08 | 942.125 | 00:15:42.125 | +00:15:04.625 | CN187 | Pair of heroes. Compare W944 and E11 QR1. |
+| E08 | 969.000 | 00:16:09.000 | +00:15:31.500 | CN191 | Sacred Maiden as a name used behind someone’s back. |
+| E08 | 1007.875 | 00:16:47.875 | +00:16:10.375 | CN200 | Director, with W1097.500 and W1192.625 (CN227, 249). Office at the home. A school head can share the dub’s title. |
+| E09 | 655.000 | 00:10:55.000 | +00:10:16.750 | CN113 | The playful designation Shameless Hero is coupled with Luo’s name. Compare the luck motif at W1118.250. Use CY5 to place Lucky Cyan on the radio. |
+| E10 | 47.750 | 00:00:47.750 | +00:00:09.750 | CN6 | Queen as senior in a report of a chat. Direct address at W661.750 (CN144). |
+| E11 | 258.625 | 00:04:18.625 | +00:03:31.625 | CN15 | The head of the school. Compare NM-022 and NM-040. |
+| E11 | 425.750 | 00:07:05.750 | +00:06:18.750 | CN67 | Union National University. No administrative tie proved by the dub acronym. |
+| E11 | 430.750 | 00:07:10.750 | +00:06:23.750 | CN69 | Hero Queen. Compare the name at W237.333 in QR1. |
+| E11 | 455.750 | 00:07:35.750 | +00:06:48.750 | CN76 | Bowa. |
+| E11 | 521.250 | 00:08:41.250 | +00:07:54.250 | near CN83 | Da Qiang called, also W875.875 (CN138). |
+| E11 | 559.250 | 00:09:19.250 | +00:08:32.250 | CN90 | Hero Smile. Compare the earlier E02 report. |
+| E11 | 909.625 | 00:15:09.625 | +00:14:22.625 | JA187 | Xiao Qiang introduces himself. At W927.375 and W928.250 he gives Da Qiang’s name and calls him his son. Kinship avowed, origin open. |
+| E11 | 1028.875 | 00:17:08.875 | +00:16:21.875 | CN189–190 | Mr Zac as addressee. At W1030.000 Mr Yan Mo as the person leaving the ranks of FOMO shareholders. |
+| E11 | 1060.750 | 00:17:40.750 | +00:16:53.750 | CN196 damaged | Liang Long printed, still present W1062.250. Compare W1058.500, W1064.625, [LL13](Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items) and [QR4](Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md#qr4--who-offers-luck-e11). |
+| E13 | 206.250 | 00:03:26.250 | +00:02:54.000 | CN22–23, JA25 | Encouragement and a request to repeat to camera (W207.250). Japanese already has Lili. |
+| E13 | 220.250 | 00:03:40.250 | +00:03:08.000 | CN26 | Lili. Compare the name Luo Li claimed as a hero at W272.500 (CN33). |
+| E13 | 299.750 | 00:04:59.750 | +00:04:27.500 | CN37 | An invention named for the action of kowtowing. |
+| E13 | 458.250 | 00:07:38.250 | +00:07:06.000 | CN75 early | Strength and beauty, no name in this line. Use RL3 at W461–469 for Shindig. |
+| E14 | 442.250 | 00:07:22.250 | +00:06:48.250 | CN72 | Research Project Zero means a project begun last year in this account. |
+| E14 | 759.125 | 00:12:39.125 | +00:12:05.125 | CN158 | Ghostblade in the offer to call. W760.375 supplies the next clause, requesting a visit. See RL18. |
+| E15 | 273.000 | 00:04:33.000 | +00:03:51.250 | CN60 | Wang Yi. The two DB spellings need one entry. |
+| E15 | 503.500 | 00:08:23.500 | +00:07:41.750 | CN89 | Zhang Lan. At W501.500 a request for words, at W502.500 the lower band clear. Use W503.500 for the name. Repeats at W992.750 and W1117.750 (CN180, 207). |
+| E16 | 263.250 | 00:04:23.250 | +00:03:49.750 | JA40 | Whisper Flower and senior address to Ghostblade. W585.250 (CN96) another reference to the flower. |
+| E17 | 265.125 | 00:04:25.125 | +00:03:38.375 | CN19 | Xiao Qiang as address in the family scene. His mother’s name remains open in Mandarin. |
+| E19 | 245.250 | 00:04:05.250 | +00:03:33.000 | CN50 | Spotlight as a possible connection. The qualifier matters. |
+| E20 | 1479.125 | 00:24:39.125 | +00:23:52.125 | picture | Marked chest and open patterned shirt. The earlier image of the visitor is enough to limit the claim about the phone. Use [R29](Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#r29--an-announcement-and-a-reply) and [S5](Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s5--two-fish-two-fingers) for identification. |
+| E23 | 192.750 | 00:03:12.750 | +00:02:24.750 | CN39 | Granny Wang, also W559.500 and W1400.750 (CN104, 229). Address alone is no genealogy. |
+| E23 | 1324.875 | 00:22:04.875 | +00:21:16.875 | picture | FOCUS and the emergence of another hero. Compare the A-Hu display in [U34](Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#u34--who-saved-the-neighborhood). |
+
+**`REVISE`** the single-incident reading in E02, the delayed name in E11, the order of judgment in Document 13 and the caption equivalences specified in the crosswalk. **`STRENGTHEN`** the other written forms above. **`OPEN`** on unshown names, family relations inferred from address, an exact date for the broadcast and the Commission’s information. Applied to the [language ledger](../02%20V2%20Longitudinal%20Ledgers/CHINESE_LANGUAGE_VOICE_AND_NAMING_LEDGER.md#what-a-name-can-date), chronology and public accounts, current claim register (C11, N07, L07) and Specialists 01, 06, 11–13 and 17 as applicable. Read the older packet summaries through these findings. No change to a prospective text or to the 171 earlier channel decisions.
 
 ## TBHX-AV-E09-001 — E09 nighttime coin donor and the E24 retrospective coin montage (2026-10-25)
 

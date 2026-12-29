@@ -4,8 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-last_updated: 2026-12-28
-revision: AV-2026-12-28I
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 ---
 
 # Public Narrative / Private Event Ledger
@@ -23,7 +23,7 @@ Track the difference among what happened, what institutions say happened, what m
 | PN-003 | The figure publicly seen is Nice. | Lin is abducted, trained, styled, and transformed through public Trust. | Public belief helps make the substitution physically real. | High |
 | PN-004 | Nice and Xiao Yueqing are a perfect couple. | Lin truthfully says she is not his girlfriend; he sincerely admires her as an inspirational public figure. | Audience rewrites truth into “Nice became hero to protect her.” | High |
 | PN-005 | Nice knows Xiao Yueqing's career intimately. | Lin knows 134 ads / 285m48s because he worked on the advertising. | Invisible labor authenticates the false public identity. | High |
-| PN-006 | Former boss is a ruined attacker blaming Nice. | His company has credible unpaid-revision/subcontracting grievances; he had also scapegoated Lin and later terrorizes workers. | Public story compresses distributed responsibility. | High |
+| PN-006 | Qishi blames Nice for the supplier's bankruptcy, the reported suicide of Lin and the exploitation of cheap labor. | Lin is in front of him. The Boss claims losses and unpaid compensation for changes. Juān jiě disputes a balance. His dismissal of Lin and his threats to workers stand. | Publicity gives a disputed account an audience and the living man a part in a story of his death. E01 [LL12](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll12--the-bill-and-the-appointment) corrects §4.7 and E01-E012. | High on attribution, liability open |
 | PN-007 | Live incident is organized terrorism. | Fear amplifier linked to `探照灯` is real; local labor grievance and boss's personal choices also remain causal. | Security frame is true but incomplete. | High |
 | PN-008 | Nice makes a spectacular comeback/new battle performance. | Lin is a novice replacement who nearly fails and recovers through personal conviction. | Authentic action is absorbed into brand continuity. | High |
 | PN-009 | Lin Ling has died by suicide (story used around former employer). | Lin is alive as Nice; his supposed death has almost no public attention. | Shows asymmetry between value of person and hero brand. | High |
@@ -804,6 +804,12 @@ Apply [formal §21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evide
 - **A real victory.** Three claims at the end of E23. The dog beat the people trying to cheat the residents. Exposure by the media brought the property abuse to an end. The dog wiped out an entire organization on his own. He ratifies the last. He says later it was to protect Xinya. X goes unnamed as well. The dog endorses dog food on a billboard behind him. Shang De can use the dog's rank to reject Nice (U34–37, Z8, Z48, Z109). No measure of how much either depends on the lie.
 - **A dangerous victory.** A-Hu's history and the report in the square share a name for Zero. X himself can speak of demise even as he denies extinction. Keep the Commission's falsification as an accusation, the loss of the god's heroic origin as a very strong reading of its scope. Leave the particular decisions and the ultimate survival of the enemy open (Z59–72, Z82–83).
 - **Six clear pictures.** FOCUS has space enough for three assertions in a post. Six pictures later a reaction begins to cover the one which credits Treeman with arranging two entrants. A reader appeals to an interview and asserts a possible cause as certain. A joke about dying three times can put the personal name of Xiao Yueqing at the service of disbelief. Two comments under the same wording for a handle can go in different directions. No headcount or direct reading of collective belief (Z106–108).
+
+### Which recovery belongs to Nice?
+
+**NAMES-2026-12-29Q · REVISE PN-010 and qualify PN-057–058, PN-E21-01 and P2-PN-05.** In E02 the attack on the live programme marks the turn in Nice’s fortunes. The shadow he is said to have emerged from belongs to the Smile incident. FOCUS can enlist Lin and Xiao’s performance of a couple to suggest another person has recovered. E11 makes the same viewer a latecomer to a controversy. MG’s new hero Liang Long has been in the news repeatedly. The mention of aggressive conduct gives way to news of a fire before the report can tell the viewer much more ([LL13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items)). Retain the proposed winter swimming title within the recruitment story, with publication open. A camera supplies one possible audience. A bulletin already presumes another.
+
+**PRESERVE** the disagreement visible in PN-E22 and PN-E24. Neither the rail’s enthusiasm nor a decision on eligibility measures opinion at large. E24 W136–147 even lets readers accept the danger and dispute the remedy. The viewer can recover missing causes without knowing what the Commission considered. See [S32](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s32--who-is-fighting-whom), [S39](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s39--what-can-the-stream-show)–41, [Z3](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#z3--the-people-who-read-the-papers), [06 §2.3](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md#23-nice-brand-body-office-and-relational-system) and [13 §28](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#28-e24-arbitration-institutional-laundering-without-a-single-mastermind) under [C11](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#72-broadcast-order-chronology-and-retrospective-structure) · [N07](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#74-public-narrative-media-evidence-and-history).
 
 ### Current source qualification — E24 public replacement account
 

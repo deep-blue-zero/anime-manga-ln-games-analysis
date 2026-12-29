@@ -74,8 +74,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-28
-revision: AV-2026-12-28I
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 ---
 
 # Ghostblade: Silence, Violence, Fatherhood, and Refusal
@@ -1681,7 +1681,7 @@ Specialist 11 does not resolve:
 15. the exact fate of DJ Shindig after Ghostblade 'deals with' him;
 16. the complete proportionality rules governing Ghostblade's lethal ability;
 17. whether E-Soul's attack becomes publicly known;
-18. whether the Association or MG recognizes Ghostblade's disobedience as ethical rather than merely disloyal;
+18. whether the Commission or MG recognizes Ghostblade's disobedience as ethical rather than merely disloyal;
 19. whether later seasons allow Wang Yi to communicate through modalities beyond notebook, objects, and action;
 20. a complete acoustic analysis of his silence, narration, breath, and vocal performance.
 
