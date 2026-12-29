@@ -23,6 +23,7 @@ from validate_repository import (  # noqa: E402
     _is_substantive_sequential_artifact,
     _load_project_initiation_gate,
     _validate_legacy_architecture_route,
+    initiation_comparison_commit,
     project_initiation_baseline_paths,
     validate_project_initiation_gate,
     worktree_paths,
@@ -994,6 +995,23 @@ class ProjectInitiationGateTests(unittest.TestCase):
         finally:
             self.set_main(self.completion_commit)
 
+    def test_seals_bind_a_branch_from_the_main_it_contains(self) -> None:
+        stop = self.run_closure_snapshot()
+        record = stop.entries[self.run_closure].data
+        unsealed = self.snapshot()
+        try:
+            sealed_main = self.main_with_run_closure(record)
+            self.set_main(sealed_main)
+            # Main sealed the reading after this branch last incorporated it.
+            self.assertEqual(validate_project_initiation_gate(
+                unsealed, set(), comparison=self.completion_commit), [])
+            self.assert_failure_contains(
+                validate_project_initiation_gate(unsealed, set(), comparison=sealed_main),
+                "was dropped or re-sealed relative to main's run closure",
+            )
+        finally:
+            self.set_main(self.completion_commit)
+
     def test_run_closure_seals_persist_relative_to_main(self) -> None:
         stop = self.run_closure_snapshot()
         record_bytes = stop.entries[self.run_closure].data
@@ -1220,9 +1238,56 @@ class ProjectInitiationGateTests(unittest.TestCase):
         # Existing reviewed terminal closures must remain valid under this gate.
         self.assertIn("series/ntr-netsuzou-trap/", control.get("terminal_closures", {}))
         failures = validate_project_initiation_gate(
-            snapshot, project_initiation_baseline_paths(ROOT, control), control
+            snapshot, project_initiation_baseline_paths(ROOT, control), control,
+            comparison=initiation_comparison_commit(ROOT, "worktree", None),
         )
         self.assertEqual(failures, [])
+
+
+class ComparisonCommitTests(unittest.TestCase):
+    def setUp(self) -> None:
+        directory = tempfile.TemporaryDirectory(prefix="comparison-commit-")
+        self.addCleanup(directory.cleanup)
+        self.root = Path(directory.name)
+        self.git("init", "--quiet", "--initial-branch=main")
+        self.git("config", "user.name", "Comparison fixture")
+        self.git("config", "user.email", "fixture@example.invalid")
+        self.first = self.commit("main-1")
+        self.second = self.commit("main-2")
+        self.git("checkout", "--quiet", "-b", "branch")
+        self.branch = self.commit("branch-1")
+        self.git("checkout", "--quiet", "main")
+        self.third = self.commit("main-3")
+        self.git("checkout", "--quiet", "branch")
+        self.git("update-ref", "refs/remotes/origin/main", self.third)
+
+    def git(self, *args: str) -> str:
+        return run_git(self.root, *args).decode().strip()
+
+    def commit(self, name: str) -> str:
+        (self.root / name).write_text(name + "\n", encoding="utf-8")
+        self.git("add", "--", name)
+        self.git("commit", "--quiet", "-m", name)
+        return self.git("rev-parse", "HEAD")
+
+    def test_branch_uses_the_main_it_contains(self) -> None:
+        self.assertEqual(initiation_comparison_commit(self.root, "commit", self.branch), self.second)
+        self.assertEqual(initiation_comparison_commit(self.root, "index", None), self.second)
+        self.git("merge", "--quiet", "--no-edit", self.third)
+        self.assertEqual(initiation_comparison_commit(self.root, "commit", self.git("rev-parse", "HEAD")), self.third)
+
+    def test_merge_in_progress_uses_the_main_it_merges(self) -> None:
+        self.git("merge", "--quiet", "--no-commit", "--no-ff", self.third)
+        for kind in ("index", "worktree"):
+            self.assertEqual(initiation_comparison_commit(self.root, kind, None), self.third)
+
+    def test_commit_on_main_uses_its_first_parent_wherever_main_is(self) -> None:
+        self.assertEqual(initiation_comparison_commit(self.root, "commit", self.third), self.second)
+        self.assertEqual(initiation_comparison_commit(self.root, "commit", self.second), self.first)
+
+    def test_missing_main_has_no_comparison(self) -> None:
+        self.git("update-ref", "-d", "refs/remotes/origin/main")
+        self.assertIsNone(initiation_comparison_commit(self.root, "commit", self.branch))
 
 
 class RunAdmissionTests(unittest.TestCase):
@@ -1305,6 +1370,25 @@ class RunAdmissionTests(unittest.TestCase):
                 b"  run_state: completed\n", b"  run_state: completed\n  evaluation_readiness: " + state + b"\n"))
             self.assertFalse(any("evaluation_readiness" in error for error in validate_project_initiation_gate(
                 candidate, set(), check_evaluation_closeout=True)))
+
+    def test_later_main_history_fails_neither_a_branch_nor_an_earlier_main_commit(self):
+        before = self.main
+        cut = self.publish(self.candidate())
+        self.publish(self.candidate("active", new=True))
+
+        def errors(snapshot, comparison=None):
+            return validate_project_initiation_gate(
+                snapshot, set(), check_evaluation_closeout=True, comparison=comparison)
+
+        # Main started another run after ``cut``. Judged by that newer tip, the
+        # older completed state looks like an undeclared closeout of the new run.
+        snapshot = GitSnapshot.from_commit(self.root, cut)
+        self.assertTrue(any("evaluation_readiness" in error for error in errors(snapshot)))
+        # A branch cut there compares with ``cut``; main's own audit of it with its parent.
+        self.assertEqual(errors(snapshot, cut), [])
+        self.assertEqual(errors(snapshot, before), [])
+        # The branch's own inadmissible reading still fails.
+        self.assertTrue(any("active authorized run" in error for error in errors(self.candidate(new=True), cut)))
 
     def frozen_publication(self, *, authorize=True):
         from frozen_publication import FIELD

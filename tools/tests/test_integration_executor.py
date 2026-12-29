@@ -48,10 +48,10 @@ class ExecutorTests(unittest.TestCase):
             self.assertEqual((row['outcome'], row['pr'], row['final_source_sha'], row['integration_sha']),
                              ('merged_verified', 8, S, M))
 
-    def test_post_merge_failure_stops_the_run_and_keeps_the_integration_sha(self):
-        """A failed main audit reports integrated-but-unverified and stops further merges."""
+    def test_unexpected_merge_tree_stops_the_run_and_keeps_the_integration_sha(self):
+        """A merge whose tree is not the audited one is integrated-but-unverified and stops further merges."""
         worker = self.worker()
-        worker.api.post_failure = True
+        worker.graph.tree.side_effect = lambda sha: 'e' * 40 if sha == S else 'f' * 40
         with self.assertRaises(Halt):
             worker.run('series/a')
         self.assertEqual(worker.rows[-1]['integration_sha'], M)

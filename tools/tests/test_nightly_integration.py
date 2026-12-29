@@ -17,8 +17,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'tools'))
 from nightly_integration import (
     AUDIT, AUDIT_INTEGRATION_ID, AUDIT_WORKFLOW, AUTHOR, COMMITTER, GENERATED, MAIN_RULESET_ID, OWNER, REPOSITORY,
-    ApiError, Blocked, Deferred, GitError, GitHub, Graph, Halt, Integrator, main, protection_method, scoped_paths,
-    temporary_graph_directory,
+    UNAUDITED_MERGES, ApiError, Blocked, Deferred, GitError, GitHub, Graph, Halt, Integrator, main, protection_method,
+    scoped_paths, temporary_graph_directory,
 )
 from character_index_core import GitSnapshot, SnapshotEntry
 from validate_repository import validate_nightly_integration
@@ -52,8 +52,8 @@ class FakeAPI:
         self.main = B
         self.source = S
         self.writes = []
+        self.main_status = 'success'
         self.source_status = 'success'
-        self.post_failure = False
         self.merge_error = False
         self.pr = pull()
         self.ruleset = copy.deepcopy(RULESET)
@@ -73,19 +73,17 @@ class FakeAPI:
         return [self.pr]
 
     def status(self, sha):
-        # main's push audit reports on the merge commit only once it exists.
-        if sha == M and self.main != M:
+        # main's own audit of a new merge is still running when the gate moves on.
+        if sha == M:
             return None
-        state = ('failure' if self.post_failure else 'success') if sha == M else self.source_status
-        return {'id': 12 if sha == M else 1, 'state': state}
+        return {'id': 1, 'state': self.main_status if sha == B else self.source_status}
 
     def audit_statuses(self, sha):
         status = self.status(sha)
         return [status] if status else []
 
     def audit_run(self, sha, status, *, require_success=True):
-        return {'event': 'push' if sha == M else 'repository_dispatch', 'conclusion': 'success',
-                'actor': {'login': OWNER if sha == M else 'github-actions[bot]'}}
+        return {'event': 'repository_dispatch', 'conclusion': 'success', 'actor': {'login': 'github-actions[bot]'}}
 
     def request(self, method, path, payload=None):
         self.requests.append((method, path, payload))
@@ -122,11 +120,13 @@ class ControllerTests(unittest.TestCase):
         worker.save = mock.Mock()
         return worker
 
-    def test_merge_binds_head_and_verifies_main_audit_of_the_merge_commit(self):
+    def test_merge_binds_head_and_does_not_wait_for_main_audit_of_the_merge_commit(self):
         worker = self.worker()
         row = {}
-        self.assertEqual(worker.process('series/a', S, B, row), M)
+        with mock.patch('nightly_integration.time.sleep', side_effect=AssertionError('unexpected wait')):
+            self.assertEqual(worker.process('series/a', S, B, row), M)
         self.assertEqual(row['outcome'], 'merged_verified')
+        self.assertIn('own audit is still running', row['detail'])
         self.assertEqual(worker.api.writes, [('PUT', 'pulls/8/merge', {'sha': S, 'merge_method': 'merge'})])
 
     def test_merge_waits_for_github_to_recompute_mergeability(self):
@@ -149,57 +149,21 @@ class ControllerTests(unittest.TestCase):
         self.assertGreaterEqual(sleep.call_count, 2)
         self.assertEqual(api.writes, [('PUT', 'pulls/8/merge', {'sha': S, 'merge_method': 'merge'})])
 
-    def test_readiness_wait_that_spends_the_verification_budget_sends_no_merge(self):
+    def test_main_audit_that_fails_during_the_readiness_wait_sends_no_merge(self):
         api = FakeAPI()
-        reads = {'count': 0}
         clean = api.request
 
         def request(method, path, payload=None):
             if method == 'GET' and path == 'pulls/8':
-                reads['count'] += 1
-                state = 'clean' if reads['count'] >= 8 else 'blocked'
-                api.pr = dict(pull(), mergeable_state=state)
+                # The first check passed; main's audit fails while GitHub recomputes.
+                api.main_status = 'failure'
             return clean(method, path, payload)
 
         api.request = request
-        clock = [1000.0]
-
-        def sleep(seconds):
-            clock[0] += seconds
-
-        with mock.patch('nightly_integration.time.monotonic', side_effect=lambda: clock[0]), \
-                mock.patch('nightly_integration.time.sleep', side_effect=sleep):
-            worker = self.worker(api)
-            # The early check passes with 1,900 seconds left; seven 15-second
-            # readiness waits leave 1,795 when the PR turns clean.
-            worker.deadline = clock[0] + 1900
-            row = {}
-            with self.assertRaisesRegex(Deferred, 'Too little time remains'):
-                worker.process('series/a', S, B, row)
-        self.assertEqual(reads['count'], 8)
-        self.assertEqual(row['outcome'], 'merge_requested')
-        self.assertEqual(api.writes, [])
-
-    def test_final_reads_that_spend_the_verification_budget_send_no_merge(self):
-        api = FakeAPI()
-        clock = [1000.0]
-        clean = api.request
-
-        def request(method, path, payload=None):
-            if method == 'GET' and path == f'rulesets/{MAIN_RULESET_ID}':
-                # The final protection read is slow enough to cross the threshold.
-                clock[0] += 150
-            return clean(method, path, payload)
-
-        api.request = request
-        with mock.patch('nightly_integration.time.monotonic', side_effect=lambda: clock[0]), \
-                mock.patch('nightly_integration.time.sleep') as sleep:
-            worker = self.worker(api)
-            worker.deadline = clock[0] + 1900
-            row = {}
-            with self.assertRaisesRegex(Deferred, 'Too little time remains'):
-                worker.process('series/a', S, B, row)
-        sleep.assert_not_called()
+        worker = self.worker(api)
+        row = {}
+        with self.assertRaisesRegex(Halt, "main's audit failed"):
+            worker.process('series/a', S, B, row)
         self.assertEqual(row['outcome'], 'merge_requested')
         self.assertEqual(api.writes, [])
 
@@ -264,7 +228,7 @@ class ControllerTests(unittest.TestCase):
                 elif case == 'ruleset':
                     api.ruleset['enforcement'] = 'disabled'
                 else:
-                    api.source_status = 'failure'
+                    api.main_status = 'failure'
                 with self.assertRaises(Halt):
                     self.worker(api).preflight()
                 self.assertEqual(api.writes, [])
@@ -347,9 +311,9 @@ class ControllerTests(unittest.TestCase):
                 worker.wait_final('series/a', S, B)
         self.assertEqual(worker.api.writes, [])
 
-    def test_post_merge_failure_retains_integrated_receipt_and_halts(self):
+    def test_unexpected_merge_tree_retains_integrated_receipt_and_halts(self):
         worker = self.worker()
-        worker.api.post_failure = True
+        worker.graph.tree.side_effect = lambda sha: 'e' * 40 if sha == S else 'f' * 40
         row = {}
         with self.assertRaisesRegex(Halt, 'Already integrated'):
             worker.process('series/a', S, B, row)
@@ -606,57 +570,128 @@ class ControllerTests(unittest.TestCase):
         self.assertEqual(row['outcome'], 'no_content_change')
         self.assertEqual(worker.api.writes, [])
 
-    def test_post_merge_timeout_halts_without_a_main_audit_result(self):
+    def test_failed_main_audit_stops_the_next_merge(self):
         worker = self.worker()
-        clock = [0]
-        with mock.patch('nightly_integration.time.monotonic', side_effect=lambda: clock[0]), mock.patch('nightly_integration.time.sleep', side_effect=lambda _: clock.__setitem__(0, 1801)):
-            with self.assertRaisesRegex(Halt, 'did not finish'):
-                worker.wait_post_merge(M)
-
-    def test_merge_requires_time_for_post_merge_validation(self):
-        worker = self.worker()
-        worker.deadline = __import__('time').monotonic() + 60
-        with self.assertRaisesRegex(Deferred, 'Too little time'):
+        worker.api.main_status = 'failure'
+        with self.assertRaisesRegex(Halt, "main's audit failed"):
             worker.process('series/a', S, B, {})
         self.assertEqual(worker.api.writes, [])
 
-    def test_post_merge_requires_trusted_success_on_the_merge_commit(self):
-        worker = self.worker()
+
+class MainAuditTests(unittest.TestCase):
+    """Merges may outrun main's audits, but never a failed, unproven or distant one."""
+
+    def worker(self, *audits, head_audits=None, squashed=(), retreed=()):
+        """Build main from its own audit states, newest first; None is unfinished.
+
+        Each commit merges one PR head. head_audits overrides a head's state;
+        squashed commits lost their second parent and retreed ones their tree.
+        """
+        main = [f'{index:040x}' for index in range(1, len(audits) + 2)]
+        heads = {sha: f'{index + 100:040x}' for index, sha in enumerate(main)}
+        head_audits = {heads[main[index]]: state for index, state in (head_audits or {}).items()}
+        states = {**{head: 'success' for head in heads.values()}, **head_audits, **dict(zip(main, audits))}
         api = GitHub('test')
-        worker.api = api
-        trusted = {'id': 14, 'context': AUDIT, 'state': 'success',
-                   'creator': {'login': 'github-actions[bot]', 'id': 41898282},
-                   'target_url': f'https://github.com/{REPOSITORY}/actions/runs/41'}
-        run = {'path': AUDIT_WORKFLOW, 'event': 'push', 'head_sha': M, 'actor': {'login': OWNER},
-               'conclusion': 'success', 'workflow_id': 347147204, 'head_repository': {'full_name': REPOSITORY}}
-        api.pages = mock.Mock(return_value=[trusted])
-        api.request = mock.Mock(return_value=run)
-        with mock.patch('nightly_integration.time.sleep', side_effect=AssertionError('unexpected wait')):
-            worker.wait_post_merge(M)
-        api.pages.assert_called_once_with(f'commits/{M}/statuses')
-        for state in ('failure', 'error'):
-            with self.subTest(state=state):
-                api.pages.return_value = [dict(trusted, state=state)]
-                with self.assertRaisesRegex(Halt, "main's audit failed"):
-                    worker.wait_post_merge(M)
-        for case in ('pending', 'wrong_reporter', 'wrong_workflow', 'other_commit'):
+
+        def pages(path):
+            sha = path.split('/')[1]
+            return [] if states.get(sha) is None else [{
+                'context': AUDIT, 'state': states[sha], 'creator': {'login': 'github-actions[bot]', 'id': 41898282},
+                'target_url': f'https://github.com/{REPOSITORY}/actions/runs/{int(sha, 16)}'}]
+
+        def run(method, path):
+            sha = f"{int(path.rsplit('/', 1)[1]):040x}"
+            return {'path': AUDIT_WORKFLOW, 'event': 'push', 'head_sha': sha, 'actor': {'login': OWNER},
+                    'conclusion': states[sha], 'workflow_id': 347147204, 'head_repository': {'full_name': REPOSITORY}}
+
+        api.pages, api.request = mock.Mock(side_effect=pages), mock.Mock(side_effect=run)
+        graph = mock.Mock()
+        graph.parents.side_effect = lambda sha: (
+            [main[main.index(sha) + 1]] + ([] if main.index(sha) in squashed else [heads[sha]]))
+        graph.tree.side_effect = lambda sha: 'e' * 40 if sha in main and main.index(sha) in retreed else 'f' * 40
+        worker = Integrator(api, graph, preview=False)
+        worker.states, worker.tip = states, main[0]
+        return worker
+
+    def verify(self, worker, *, waits=0, during=None):
+        """Verify main on a fake clock; ``during`` runs in the first wait."""
+        clock, sleeps = [1000.0], []
+
+        def sleep(seconds):
+            sleeps.append(seconds)
+            clock[0] += seconds
+            if during and len(sleeps) == 1:
+                during()
+
+        with mock.patch('nightly_integration.time.monotonic', side_effect=lambda: clock[0]), \
+                mock.patch('nightly_integration.time.sleep', side_effect=sleep):
+            worker.deadline = clock[0] + 9900
+            try:
+                worker.verify_main(worker.tip)
+            finally:
+                self.assertEqual(len(sleeps), waits)
+
+    def test_finished_audit_needs_one_read(self):
+        worker = self.worker('success', 'failure')
+        self.verify(worker)
+        worker.api.pages.assert_called_once_with(f'commits/{worker.tip}/statuses')
+
+    def test_unfinished_audits_of_proven_merges_do_not_wait(self):
+        for unfinished in range(1, UNAUDITED_MERGES + 1):
+            with self.subTest(unfinished=unfinished):
+                self.verify(self.worker(*[None] * unfinished, 'success'))
+
+    def test_failure_halts_at_once_even_below_unfinished_merges(self):
+        for audits in (('failure', 'success'), ('error', 'success'), (None, None, 'failure', 'success')):
+            with self.subTest(audits=audits), self.assertRaisesRegex(Halt, "main's audit failed"):
+                self.verify(self.worker(*audits))
+
+    def test_later_success_covers_an_earlier_failure(self):
+        self.verify(self.worker(None, 'success', 'failure', 'success'))
+
+    def test_too_many_unfinished_audits_wait_for_one_and_then_halt(self):
+        audits = [None] * (UNAUDITED_MERGES + 1) + ['success']
+        worker = self.worker(*audits)
+        self.verify(worker, waits=1, during=lambda: worker.states.update({worker.tip: 'success'}))
+        with self.assertRaisesRegex(Halt, 'did not finish'):
+            self.verify(self.worker(*audits), waits=120)
+
+    def test_unproven_commit_waits_for_its_own_audit(self):
+        cases = {'squashed': {'squashed': (0,)}, 'different_tree': {'retreed': (0,)},
+                 'head_failed': {'head_audits': {0: 'failure'}}, 'head_pending': {'head_audits': {0: 'pending'}},
+                 'head_unaudited': {'head_audits': {0: None}}}
+        for case, change in cases.items():
             with self.subTest(case=case):
-                status, observed = dict(trusted), dict(run)
-                if case == 'pending':
-                    status['state'] = 'pending'
-                elif case == 'wrong_reporter':
-                    status['creator'] = {'login': 'someone-else', 'id': 1}
-                elif case == 'wrong_workflow':
-                    observed['path'] = '.github/workflows/other.yml'
-                else:
-                    observed['head_sha'] = B
-                api.pages.return_value = [status]
-                api.request.return_value = observed
-                clock = [0]
-                with mock.patch('nightly_integration.time.monotonic', side_effect=lambda: clock[0]), \
-                        mock.patch('nightly_integration.time.sleep', side_effect=lambda _: clock.__setitem__(0, 1801)):
-                    with self.assertRaisesRegex(Halt, 'did not finish'):
-                        worker.wait_post_merge(M)
+                worker = self.worker(None, 'success', **change)
+                self.verify(worker, waits=1, during=lambda: worker.states.update({worker.tip: 'success'}))
+                with self.assertRaisesRegex(Halt, 'did not finish'):
+                    self.verify(self.worker(None, 'success', **change), waits=120)
+
+    def test_only_a_trusted_success_counts(self):
+        for case, status, run in (
+            ('pending', {'state': 'pending'}, {}),
+            ('wrong_reporter', {'creator': {'login': 'someone-else', 'id': 1}}, {}),
+            ('wrong_workflow', {}, {'path': '.github/workflows/other.yml'}),
+            ('other_commit', {}, {'head_sha': B}),
+            ('failed_run', {}, {'conclusion': 'failure'}),
+        ):
+            with self.subTest(case=case):
+                worker = self.worker('success', 'success')
+                pages, request = worker.api.pages.side_effect, worker.api.request.side_effect
+                worker.api.pages.side_effect = lambda path: [dict(row, **status) for row in pages(path)]
+                worker.api.request.side_effect = lambda method, path: dict(request(method, path), **run)
+                with self.assertRaisesRegex(Halt, 'untrusted'):
+                    self.verify(worker)
+
+    def test_run_that_is_still_closing_counts_as_unfinished(self):
+        # The reporter posts success moments before its own run concludes.
+        for squashed, waits in (((), 0), ((0,), 1)):
+            with self.subTest(squashed=squashed):
+                worker = self.worker('success', 'success', squashed=squashed)
+                request, closing = worker.api.request.side_effect, {worker.tip}
+                worker.api.request.side_effect = lambda method, path: (
+                    lambda run: dict(run, conclusion=None) if run['head_sha'] in closing else run)(request(method, path))
+                self.verify(worker, waits=waits, during=closing.clear)
 
 
 class SquashRecognitionTests(unittest.TestCase):
@@ -969,8 +1004,8 @@ class CleanupTests(unittest.TestCase):
         if outcome == 'blocked':
             status = worker.api.status
             worker.api.status = lambda sha: {'id': 1, 'state': 'failure'} if sha == S else status(sha)
-        elif outcome == 'post_failure':
-            worker.api.post_failure = True
+        elif outcome == 'unexpected_tree':
+            worker.graph.tree.side_effect = lambda sha: 'e' * 40 if sha == G else 'f' * 40
         if original is not None:
             worker.run = mock.Mock(side_effect=original)
 
@@ -1058,7 +1093,7 @@ class CleanupTests(unittest.TestCase):
                     self.assert_single_integration(worker)
 
     def test_transient_cleanup_does_not_turn_failed_operations_into_success(self):
-        for outcome in ('blocked', 'post_failure'):
+        for outcome in ('blocked', 'unexpected_tree'):
             with self.subTest(outcome=outcome):
                 result, failure, report, worker, attempts, sleeps = self.invoke(
                     [OSError(errno.ENOTEMPTY, 'race')], outcome=outcome)
@@ -1071,17 +1106,17 @@ class CleanupTests(unittest.TestCase):
                     self.assertEqual(report['branches'][0]['outcome'], 'integrated_unverified')
                     self.assertEqual(report['branches'][0]['integration_sha'], M)
                     self.assertEqual(report['branches'][-1]['outcome'], 'halted')
-                    self.assertIn("main's audit failed", report['branches'][-1]['detail'])
+                    self.assertIn('resulting tree differs', report['branches'][-1]['detail'])
                     self.assert_single_integration(worker)
 
     def test_persistent_cleanup_keeps_original_operation_failure_in_report(self):
         error = OSError(errno.ENOTEMPTY, 'race')
-        _, failure, report, worker, attempts, _ = self.invoke([error] * 3, outcome='post_failure')
+        _, failure, report, worker, attempts, _ = self.invoke([error] * 3, outcome='unexpected_tree')
         self.assertIs(failure, error)
         self.assertEqual(attempts, 3)
         self.assertEqual(report['branches'][0]['outcome'], 'integrated_unverified')
         self.assertEqual(report['branches'][0]['integration_sha'], M)
-        self.assertIn("main's audit failed", report['branches'][-1]['detail'])
+        self.assertIn('resulting tree differs', report['branches'][-1]['detail'])
         self.assert_single_integration(worker)
 
     def test_unhandled_original_exception_survives_successful_cleanup_retry(self):
