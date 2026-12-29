@@ -31,7 +31,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`fx-fighter-kurumi-chan`](characters/index/fx-fighter-kurumi-chan.md) | 8 |
 | [`genocidal-organ`](characters/index/genocidal-organ.md) | 8 |
 | [`genshin-impact`](characters/index/genshin-impact.md) | 1 |
-| [`girl-meets-rock`](characters/index/girl-meets-rock.md) | 7 |
+| [`girl-meets-rock`](characters/index/girl-meets-rock.md) | 11 |
 | [`girls-band-cry`](characters/index/girls-band-cry.md) | 16 |
 | [`haikyu`](characters/index/haikyu.md) | 23 |
 | [`harmony`](characters/index/harmony.md) | 6 |
@@ -164,6 +164,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Arue](characters/index/konosuba.md#arue) | Original light-novel continuity, scoped current monograph | `konosuba:arue@original-light-novel` | あるえ |
 | [Asa Mitaka](characters/index/chainsaw-man.md#asa-mitaka) | Japanese main manga | `chainsaw-man:asa-mitaka@japanese-manga` | 三鷹アサ; Mitaka Asa |
 | [Asagumo Chihaya](characters/index/makeine.md#asagumo-chihaya) | Makeine light novel | `makeine:asagumo-chihaya@light-novel` | 朝雲 千早 |
+| [Asaka Tsuru](characters/index/girl-meets-rock.md#asaka-tsuru) | Japanese collected manga | `girl-meets-rock:asaka-tsuru@japanese-manga` | 鶴亜沙加; つる あさか; Tsuru Asaka |
 | [Asamura Taichi](characters/index/days-with-my-stepsister.md#asamura-taichi) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:asamura-taichi@original-light-novels` | 浅村太一; Asamura Taichi |
 | [Ashigaru](characters/index/tomozaki.md#ashigaru) | Bottom-Tier Character Tomozaki light novel | `tomozaki:ashigaru@light-novel` | 足軽 |
 | [Assassin (Yorimichi 4)](characters/index/konosuba.md#yorimichi04-retired-assassin) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi04-retired-assassin@original-light-novel` | — |
@@ -374,6 +375,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Garfiel Tinsel](characters/index/re-zero.md#garfiel-tinsel) | Re:Zero main light novel | `re-zero:garfiel-tinsel@light-novel` | ガーフィール・ティンゼル |
 | [Garou](characters/index/one-punch-man.md#garou) | One Punch Man manga | `one-punch-man:garou@manga` | — |
 | [Gazef Stronoff](characters/index/overlord.md#gazef-stronoff) | Japanese light novels | `overlord:gazef-stronoff@japanese-light-novels` | ガゼフ・ストロノーフ |
+| [Gen Tōno](characters/index/girl-meets-rock.md#gen-tono) | Japanese collected manga | `girl-meets-rock:gen-tono@japanese-manga` | 遠野元; とおの げん; Tōno Gen |
 | [General-store owner (Dust)](characters/index/konosuba.md#dust-general-store-owner) | Original light-novel continuity, bounded character study | `konosuba:dust-general-store-owner@original-light-novel` | — |
 | [Genos](characters/index/one-punch-man.md#genos) | One Punch Man manga | `one-punch-man:genos@manga` | — |
 | [Gentle Criminal](characters/index/my-hero-academia.md#gentle-criminal) | My Hero Academia manga | `my-hero-academia:gentle-criminal@manga` | — |
@@ -413,7 +415,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Haoran](characters/index/agents-of-the-four-seasons.md#haoran) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:haoran@japanese-light-novels` | Haoran; ハオラン |
 | [Haru](characters/index/kimishinu.md#haru) | KimiShinu manga through Volume 9 and side stories | `kimishinu:haru@manga-v09-side-stories` | ハル |
 | [Haru Aomi](characters/index/chiramune.md#haru-aomi) | Chiramune light novel | `chiramune:haru-aomi@light-novel` | — |
-| [Haruichi Mizuo](characters/index/girl-meets-rock.md#haruichi-mizuo) | Japanese collected manga | `girl-meets-rock:haruichi-mizuo@japanese-manga` | 水尾春一; みずお はるいち; Mizuo Haruichi; ハル |
+| [Haruichi Mizuo](characters/index/girl-meets-rock.md#haruichi-mizuo) | Japanese collected manga | `girl-meets-rock:haruichi-mizuo@japanese-manga` | ハルくん; 水尾春一; みずお はるいち; Mizuo Haruichi; ハル |
 | [Haruka](characters/index/blue-archive.md#haruka) | Blue Archive game | `blue-archive:haruka@game` | — |
 | [Haruka](characters/index/project-sekai.md#haruka) | Project SEKAI game — MORE MORE JUMP! | `project-sekai:haruka@game` | — |
 | [Harukawa Fuki](characters/index/lycoris-recoil.md#harukawa-fuki) | Lycoris Recoil television anime | `lycoris-recoil:harukawa-fuki@television-anime` | — |
@@ -562,6 +564,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kageyama Tobio](characters/index/haikyu.md#kageyama-tobio) | Japanese main manga (colour edition) | `haikyu:kageyama-tobio@japanese-manga` | 影山飛雄; かげやま とびお |
 | [Kagiyama Sasuke](characters/index/a-certain.md#kagiyama-sasuke) | A Certain Dark Side ITEM Japanese light novels | `a-certain:kagiyama-sasuke@item-japanese-light-novels` | かぎやまさすけ; 鉤山佐助; Kagiyama Sasuke |
 | [Kagyū](characters/index/a-certain.md#kagyu) | A Certain Dark Side ITEM Japanese light novels | `a-certain:kagyu@item-japanese-light-novels` | かぎゆう; 火牛; Kagyū |
+| [Kaho Sakaguchi](characters/index/girl-meets-rock.md#kaho-sakaguchi) | Japanese collected manga | `girl-meets-rock:kaho-sakaguchi@japanese-manga` | 坂口夏帆; さかぐち かほ; Sakaguchi Kaho |
 | [Kairi Okayasu](characters/index/peach-girl.md#okayasu-kairi) | Japanese manga | `peach-girl:okayasu-kairi@manga` | 岡安浬; Okayasu Kairi |
 | [Kaiser director](characters/index/blue-archive.md#kaiser-director) | Blue Archive game | `blue-archive:kaiser-director@game` | — |
 | [Kamigi Ryōichi](characters/index/a-certain.md#kamigi-ryoichi) | A Certain Dark Side ITEM Japanese light novels | `a-certain:kamigi-ryoichi@item-japanese-light-novels` | 紙喜諒一; Kamigi Ryōichi |
@@ -949,6 +952,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Regulus Corneas](characters/index/re-zero.md#regulus-corneas) | Re:Zero main light novel | `re-zero:regulus-corneas@light-novel` | — |
 | [Rei](characters/index/tokyo-7th-sisters.md#first-spirit-rei) | Tokyo 7th Sisters game | `tokyo-7th-sisters:first-spirit-rei@game` | — |
 | [Reid Astrea](characters/index/re-zero.md#reid-astrea) | Re:Zero main light novel | `re-zero:reid-astrea@light-novel` | — |
+| [Reiha Tatsumi](characters/index/girl-meets-rock.md#reiha-tatsumi) | Japanese collected manga | `girl-meets-rock:reiha-tatsumi@japanese-manga` | レイハ; 巽玲羽; たつみ れいは; Tatsumi Reiha |
 | [Reika Shikishima](characters/index/birdie-wing.md#reika-shikishima) | Birdie Wing television anime | `birdie-wing:reika-shikishima@television-anime` | 敷島零華 |
 | [Reina Kousaka](characters/index/sound-euphonium.md#reina-kousaka) | Sound! Euphonium original novels | `sound-euphonium:reina-kousaka@original-novels` | 高坂麗奈 |
 | [Reiner Braun](characters/index/attack-on-titan.md#reiner-braun) | Attack on Titan manga | `attack-on-titan:reiner-braun@manga` | — |
