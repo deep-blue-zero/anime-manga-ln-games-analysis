@@ -1182,7 +1182,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Wolfgang Mittermeyer](characters/index/legend-of-the-galactic-heroes.md#wolfgang-mittermeyer) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:wolfgang-mittermeyer@original-novels` | — |
 | [Woo Jinchul](characters/index/solo-leveling.md#woo-jinchul) | Solo Leveling original Korean novel | `solo-leveling:woo-jinchul@original-korean-novel` | — |
 | [Wreck](characters/index/to-be-hero-x.md#wreck) | To Be Hero X animated series | `to-be-hero-x:wreck@animated-series` | King Destruction; 破坏王 |
-| [Wustemann](characters/index/youjo-senki.md#wustemann) | Japanese light novels | `youjo-senki:wustemann@japanese-light-novels` | — |
+| [Wustemann](characters/index/youjo-senki.md#wustemann) | Japanese light novels | `youjo-senki:wustemann@japanese-light-novels` | Theobald Wustemann |
 | [X](characters/index/to-be-hero-x.md#x) | To Be Hero X first season | `to-be-hero-x:x@animated-series` | — |
 | [Xia Qing](characters/index/to-be-hero-x.md#xia-qing) | To Be Hero X animated series | `to-be-hero-x:xia-qing@animated-series` | シア・チン; 夏晴; Xià Qíng |
 | [Xiao Qiang's mother](characters/index/to-be-hero-x.md#xiao-qiang-mother) | To Be Hero X animated series | `to-be-hero-x:xiao-qiang-mother@animated-series` | 小强母亲 |

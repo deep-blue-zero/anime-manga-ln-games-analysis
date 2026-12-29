@@ -553,7 +553,7 @@ Reviewed analysis subjects in the `youjo-senki` namespace of the [Character Anal
 
 - Entity ID: `youjo-senki:wustemann`
 - Entity aliases:
-  - _None._
+  - Theobald Wustemann (en, TRANSLITERATION) — Project rendering of the full name, from the CMR model (V05 identification); no original-script form recorded.
 
 #### Subject: Japanese light novels
 

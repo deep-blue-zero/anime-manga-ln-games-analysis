@@ -164,7 +164,7 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
   - [`v01-deep-reading` — V01 deep reading: officer and guarantor (section 5 and the movements that name the subject)](../../series/the-apothecary-diaries/readings/AP_JP_V01_READING.md)
   - [`v02-deep-reading` — V02 deep reading: refusal of Jinshi's silver and suit to Pairin (section 5 and the movements that name the subject)](../../series/the-apothecary-diaries/readings/AP_JP_V02_READING.md)
   - [`v03-deep-reading` — V03 deep reading: ostracism and combat capture (section 5 and the movements that name the subject)](../../series/the-apothecary-diaries/readings/AP_JP_V03_READING.md)
-  - [`v04-deep-reading` — V04 deep reading: his focalized segment and the covert evacuation of the children (sections 4-5, where the subject is named)](../../series/the-apothecary-diaries/readings/AP_JP_V04_READING.md)
+  - [`v04-deep-reading` — V04 deep reading: agreeing to evacuate the children secretly (section 4, one clause)](../../series/the-apothecary-diaries/readings/AP_JP_V04_READING.md)
 
 <a id="lihua"></a>
 
