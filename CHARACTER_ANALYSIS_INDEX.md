@@ -51,6 +51,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`my-hero-academia`](characters/index/my-hero-academia.md) | 30 |
 | [`ntr-netsuzou-trap`](characters/index/ntr-netsuzou-trap.md) | 4 |
 | [`one-punch-man`](characters/index/one-punch-man.md) | 5 |
+| [`oregairu`](characters/index/oregairu.md) | 21 |
 | [`oreimo`](characters/index/oreimo.md) | 8 |
 | [`overlord`](characters/index/overlord.md) | 34 |
 | [`peach-girl`](characters/index/peach-girl.md) | 6 |
@@ -297,6 +298,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Dust 7 Dullahan commander](characters/index/konosuba.md#dust07-dullahan-commander) | Original light-novel continuity, scoped current monograph | `konosuba:dust07-dullahan-commander@original-light-novel` | — |
 | [Dusty Attenborough](characters/index/legend-of-the-galactic-heroes.md#dusty-attenborough) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:dusty-attenborough@original-novels` | — |
 | [Dwight Greenhill](characters/index/legend-of-the-galactic-heroes.md#dwight-greenhill) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:dwight-greenhill@original-novels` | — |
+| [Ebina Hina](characters/index/oregairu.md#ebina-hina) | Original Japanese light novels, mainline | `oregairu:ebina-hina@original-light-novels` | 海老名姫菜 |
 | [Ebizuka Tomo](characters/index/girls-band-cry.md#ebizuka-tomo) | Girls Band Cry television anime | `girls-band-cry:ebizuka-tomo@television-anime` | — |
 | [Effa](characters/index/ascendance-of-a-bookworm.md#effa) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:effa@light-novel` | — |
 | [Eibram](characters/index/konosuba.md#eibram) | Original light-novel continuity, bounded expanded cohort | `konosuba:eibram@original-light-novel` | トランザム・ルッソ・エイブラム |
@@ -424,6 +426,8 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hataya Misuzu](characters/index/the-idolmaster.md#hataya-misuzu) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:hataya-misuzu@mobile-game-phase-3-core` | 秦谷美鈴 |
 | [Hawks](characters/index/my-hero-academia.md#hawks) | My Hero Academia manga | `my-hero-academia:hawks@manga` | — |
 | [Hayama Akira](characters/index/shokugeki-no-soma.md#hayama-akira) | Shokugeki no Soma manga | `shokugeki-no-soma:hayama-akira@manga` | — |
+| [Hayama Hayato](characters/index/oregairu.md#hayama-hayato) | Ketsu light novels (結, volumes 1-3; alternate continuity) | `oregairu:hayama-hayato@ketsu-light-novels` | 葉山隼人; はやま はやと |
+| [Hayama Hayato](characters/index/oregairu.md#hayama-hayato) | Original Japanese light novels, mainline | `oregairu:hayama-hayato@original-light-novels` | 葉山隼人; はやま はやと |
 | [Hayami Kanade](characters/index/the-idolmaster.md#hayami-kanade) | Cinderella Girls mobile games | `the-idolmaster:hayami-kanade@cinderella-girls-mobile-games` | — |
 | [Hayasaka Mei](characters/index/idoly-pride.md#hayasaka-mei) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:hayasaka-mei@v2-cross-media` | — |
 | [Hayashi](characters/index/girls-band-cry.md#hayashi) | Girls Band Cry television anime | `girls-band-cry:hayashi@television-anime` | — |
@@ -444,6 +448,10 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hifumi](characters/index/blue-archive.md#hifumi) | Blue Archive game | `blue-archive:hifumi@game` | — |
 | [Hiiragi Mao](characters/index/love-live-superstar.md#hiiragi-mao) | Love Live! Superstar!! television anime | `love-live-superstar:hiiragi-mao@television-anime` | 柊摩央 |
 | [Hijirisawa Yuna](characters/index/love-live-superstar.md#hijirisawa-yuna) | Love Live! Superstar!! television anime | `love-live-superstar:hijirisawa-yuna@television-anime` | Hijirisawa Yuuna; Hijirisawa Yūna; 聖澤悠奈 |
+| [Hikigaya Hachiman](characters/index/oregairu.md#hikigaya-hachiman) | Ketsu light novels (結, volumes 1-3; alternate continuity) | `oregairu:hikigaya-hachiman@ketsu-light-novels` | 比企谷八幡; ひきがや はちまん |
+| [Hikigaya Hachiman](characters/index/oregairu.md#hikigaya-hachiman) | Original Japanese light novels, mainline | `oregairu:hikigaya-hachiman@original-light-novels` | 比企谷八幡; ひきがや はちまん |
+| [Hikigaya Komachi](characters/index/oregairu.md#hikigaya-komachi) | Ketsu light novels (結, volumes 1-3; alternate continuity) | `oregairu:hikigaya-komachi@ketsu-light-novels` | 比企谷小町; ひきがや こまち |
+| [Hikigaya Komachi](characters/index/oregairu.md#hikigaya-komachi) | Original Japanese light novels, mainline | `oregairu:hikigaya-komachi@original-light-novels` | 比企谷小町; ひきがや こまち |
 | [Hildegard von Mariendorf](characters/index/legend-of-the-galactic-heroes.md#hildegard-von-mariendorf) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:hildegard-von-mariendorf@original-novels` | Empress Hildegard; Hilda |
 | [Hilma Cygnaeus](characters/index/overlord.md#hilma-cygnaeus) | Japanese light novels | `overlord:hilma-cygnaeus@japanese-light-novels` | Hilma Cygnaeus; ヒルマ・シュグネウス |
 | [Himari](characters/index/blue-archive.md#himari) | Blue Archive game | `blue-archive:himari@game` | 明星ヒマリ |
@@ -464,6 +472,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hinase Yuki](characters/index/shine-post.md#hinase-yuki) | SHINE POST television anime | `shine-post:hinase-yuki@television-anime` | — |
 | [Hinata Shōyō](characters/index/haikyu.md#hinata-shoyo) | Japanese main manga (colour edition) | `haikyu:hinata-shoyo@japanese-manga` | 日向翔陽; ひなた しょうよう |
 | [Hirata Yōsuke](characters/index/classroom-of-the-elite.md#hirata-yosuke) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:hirata-yosuke@original-light-novels-through-year-3` | 平田洋介; Hirata Yōsuke |
+| [Hiratsuka Shizuka](characters/index/oregairu.md#hiratsuka-shizuka) | Original Japanese light novels, mainline | `oregairu:hiratsuka-shizuka@original-light-novels` | 平塚静 |
 | [Hirofumi Yoshida](characters/index/chainsaw-man.md#hirofumi-yoshida) | Japanese main manga | `chainsaw-man:hirofumi-yoshida@japanese-manga` | 吉田ヒロフミ; Yoshida Hirofumi |
 | [Hisakawa Hayate](characters/index/the-idolmaster.md#hisakawa-hayate) | Cinderella Girls mobile games | `the-idolmaster:hisakawa-hayate@cinderella-girls-mobile-games` | — |
 | [Hisakawa Nagi](characters/index/the-idolmaster.md#hisakawa-nagi) | Cinderella Girls mobile games | `the-idolmaster:hisakawa-nagi@cinderella-girls-mobile-games` | — |
@@ -516,6 +525,8 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Ishigami Kyō](characters/index/classroom-of-the-elite.md#ishigami-kyo) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:ishigami-kyo@original-light-novels-through-year-3` | 石上京; Ishigami Kyō |
 | [Ishihara](characters/index/agents-of-the-four-seasons.md#ishihara) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:ishihara@japanese-light-novels` | 石原; Ishihara |
 | [Ishizaki Daichi](characters/index/classroom-of-the-elite.md#ishizaki-daichi) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:ishizaki-daichi@original-light-novels-through-year-3` | 石崎大地; Ishizaki Daichi |
+| [Isshiki Iroha](characters/index/oregairu.md#isshiki-iroha) | Ketsu light novels (結, volumes 1-3; alternate continuity) | `oregairu:isshiki-iroha@ketsu-light-novels` | 一色いろは; いっしき いろは |
+| [Isshiki Iroha](characters/index/oregairu.md#isshiki-iroha) | Original Japanese light novels, mainline | `oregairu:isshiki-iroha@original-light-novels` | 一色いろは; いっしき いろは |
 | [Ito Momiji](characters/index/shine-post.md#ito-momiji) | SHINE POST television anime | `shine-post:ito-momiji@television-anime` | — |
 | [Itsuki Hashima](characters/index/a-sisters-all-you-need.md#itsuki-hashima) | A Sister's All You Need original light novels through Volume 14 | `a-sisters-all-you-need:itsuki-hashima@original-light-novels` | 羽島伊月 |
 | [Itō](characters/index/lycoris-recoil.md#ito) | Lycoris Recoil novels (Asaura) | `lycoris-recoil:ito@novels` | 伊藤 |
@@ -582,6 +593,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Katsuragi Kōhei](characters/index/classroom-of-the-elite.md#katsuragi-kohei) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:katsuragi-kohei@original-light-novels-through-year-3` | 葛城康平; Katsuragi Kōhei |
 | [Katsuragi Lilja](characters/index/the-idolmaster.md#katsuragi-lilja) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:katsuragi-lilja@mobile-game-phase-3-core` | 葛城リーリヤ |
 | [Kawaragi Momoka](characters/index/girls-band-cry.md#kawaragi-momoka) | Girls Band Cry television anime | `girls-band-cry:kawaragi-momoka@television-anime` | — |
+| [Kawasaki Saki](characters/index/oregairu.md#kawasaki-saki) | Original Japanese light novels, mainline | `oregairu:kawasaki-saki@original-light-novels` | 川崎沙希 |
 | [Kawasaki Sakura](characters/index/idoly-pride.md#kawasaki-sakura) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:kawasaki-sakura@v2-cross-media` | — |
 | [Kawasumi Shisara](characters/index/tokyo-7th-sisters.md#kawasumi-shisara) | Tokyo 7th Sisters game | `tokyo-7th-sisters:kawasumi-shisara@game` | — |
 | [Kawazakana](characters/index/a-certain.md#kawazakana) | A Certain Dark Side ITEM Japanese light novels | `a-certain:kawazakana@item-japanese-light-novels` | かわざかな; 川魚; Kawazakana |
@@ -791,6 +803,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Mitsuari Ayu](characters/index/a-certain.md#mitsuari-ayu) | A Certain Dark Side ITEM Japanese light novels | `a-certain:mitsuari-ayu@item-japanese-light-novels` | みつありあゆ; 蜜蟻愛愉; Mitsuari Ayu |
 | [Mitsurugi Kyouya](characters/index/konosuba.md#mitsurugi-kyouya) | Original light-novel continuity, scoped current monograph | `konosuba:mitsurugi-kyouya@original-light-novel` | ミツルギ・キョウヤ; 御剣響夜 |
 | [Miura Shiomi](characters/index/girls-band-cry.md#miura-shiomi) | Girls Band Cry television anime | `girls-band-cry:miura-shiomi@television-anime` | — |
+| [Miura Yumiko](characters/index/oregairu.md#miura-yumiko) | Original Japanese light novels, mainline | `oregairu:miura-yumiko@original-light-novels` | 三浦優美子 |
 | [Miyagi](characters/index/three-days-of-happiness.md#miyagi) | Three Days of Happiness original novel | `three-days-of-happiness:miyagi@original-novel` | ミヤギ |
 | [Miyake Akito](characters/index/classroom-of-the-elite.md#miyake-akito) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:miyake-akito@original-light-novels-through-year-3` | 三宅明人; Miyake Akito |
 | [Miyako](characters/index/blue-archive.md#miyako) | Blue Archive game | `blue-archive:miyako@game` | — |
@@ -981,6 +994,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Saeki Haruko](characters/index/idoly-pride.md#saeki-haruko) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:saeki-haruko@v2-cross-media` | — |
 | [Saeki Hina](characters/index/tokyo-7th-sisters.md#saeki-hina) | Tokyo 7th Sisters game | `tokyo-7th-sisters:saeki-hina@game` | — |
 | [Saetani Meryujīnu](characters/index/a-certain.md#saetani-meryujinu) | A Certain Dark Side ITEM Japanese light novels | `a-certain:saetani-meryujinu@item-japanese-light-novels` | さえたにメリュジーヌ; 冴谷メリュジーヌ; Saetani Meryujīnu |
+| [Sagami Minami](characters/index/oregairu.md#sagami-minami) | Original Japanese light novels, mainline | `oregairu:sagami-minami@original-light-novels` | — |
 | [Saiba Asahi](characters/index/shokugeki-no-soma.md#saiba-asahi) | Shokugeki no Soma manga | `shokugeki-no-soma:saiba-asahi@manga` | — |
 | [Saitama](characters/index/one-punch-man.md#saitama) | One Punch Man manga | `one-punch-man:saitama@manga` | — |
 | [Saitō Ena](characters/index/yuru-camp.md#saito-ena) | Japanese manga | `yuru-camp:saito-ena@manga` | 斉藤恵那 |
@@ -1138,6 +1152,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Tokuda Kazuhiko](characters/index/lycoris-recoil.md#tokuda-kazuhiko) | Lycoris Recoil novels (Asaura) | `lycoris-recoil:tokuda-kazuhiko@novels` | Kazuhiko Tokuda; Toku-san |
 | [Tokyo flower-shop proprietor](characters/index/maebashi-witches.md#tokyo-witch) | Maebashi Witches anime | `maebashi-witches:tokyo-witch@anime` | 悟りの魔女 |
 | [Tomozaki](characters/index/tomozaki.md#tomozaki) | Bottom-Tier Character Tomozaki light novel | `tomozaki:tomozaki@light-novel` | — |
+| [Totsuka Saika](characters/index/oregairu.md#totsuka-saika) | Original Japanese light novels, mainline | `oregairu:totsuka-saika@original-light-novels` | 戸塚彩加 |
 | [Totsuki Sheena](characters/index/kimishinu.md#totsuki-sheena) | KimiShinu manga through Volume 9 and side stories | `kimishinu:totsuki-sheena@manga-v09-side-stories` | トツキ・シーナ |
 | [Toya](characters/index/project-sekai.md#toya) | Project SEKAI game — Vivid BAD SQUAD | `project-sekai:toya@game` | — |
 | [Tsaindorcus Vaision](characters/index/overlord.md#tsaindorcus-vaision) | Japanese light novels | `overlord:tsaindorcus-vaision@japanese-light-novels` | Tsa; Tsaindorcus Vaision; ツァインドルクス゠ヴァイシオン; ツアー |
@@ -1250,6 +1265,8 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Yoshimatsu Shinji](characters/index/lycoris-recoil.md#yoshimatsu-shinji) | Lycoris Recoil television anime | `lycoris-recoil:yoshimatsu-shinji@television-anime` | Shinji Yoshimatsu; 吉松シンジ; ヨシさん |
 | [Yua](characters/index/maebashi-witches.md#yua) | Maebashi Witches anime | `maebashi-witches:yua@anime` | 保坂優愛; Hosaka Yua |
 | [Yua Uchida](characters/index/chiramune.md#yua-uchida) | Chiramune light novel | `chiramune:yua-uchida@light-novel` | — |
+| [Yuigahama Yui](characters/index/oregairu.md#yuigahama-yui) | Ketsu light novels (結, volumes 1-3; alternate continuity) | `oregairu:yuigahama-yui@ketsu-light-novels` | 由比ヶ浜結衣; ゆいがはま ゆい |
+| [Yuigahama Yui](characters/index/oregairu.md#yuigahama-yui) | Original Japanese light novels, mainline | `oregairu:yuigahama-yui@original-light-novels` | 由比ヶ浜結衣; ゆいがはま ゆい |
 | [Yuigaoka chair](characters/index/love-live-superstar.md#yuigaoka-chair) | Love Live! Superstar!! television anime | `love-live-superstar:yuigaoka-chair@television-anime` | Headmistress; 理事長 |
 | [Yuina](characters/index/maebashi-witches.md#yuina) | Maebashi Witches anime | `maebashi-witches:yuina@anime` | 赤城ユイナ; Akagi Yuina |
 | [Yuina's mother](characters/index/maebashi-witches.md#yuina-mother) | Maebashi Witches anime | `maebashi-witches:yuina-mother@anime` | ユイナの母 |
@@ -1257,6 +1274,10 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Yukihira Jōichirō](characters/index/shokugeki-no-soma.md#yukihira-joichiro) | Shokugeki no Soma manga | `shokugeki-no-soma:yukihira-joichiro@manga` | — |
 | [Yukihira Soma](characters/index/shokugeki-no-soma.md#yukihira-soma) | Shokugeki no Soma manga | `shokugeki-no-soma:yukihira-soma@manga` | Soma Yukihira; 幸平創真 |
 | [Yukimura Teruhiko](characters/index/classroom-of-the-elite.md#yukimura-teruhiko) | Classroom of the Elite original light novels, cumulative through Year 3 | `classroom-of-the-elite:yukimura-teruhiko@original-light-novels-through-year-3` | ゆきむー; 啓誠; 幸村輝彦; Keisei; Yukimura Teruhiko |
+| [Yukinoshita Haruno](characters/index/oregairu.md#yukinoshita-haruno) | Ketsu light novels (結, volumes 1-3; alternate continuity) | `oregairu:yukinoshita-haruno@ketsu-light-novels` | 雪ノ下陽乃; ゆきのした はるの |
+| [Yukinoshita Haruno](characters/index/oregairu.md#yukinoshita-haruno) | Original Japanese light novels, mainline | `oregairu:yukinoshita-haruno@original-light-novels` | 雪ノ下陽乃; ゆきのした はるの |
+| [Yukinoshita Yukino](characters/index/oregairu.md#yukinoshita-yukino) | Ketsu light novels (結, volumes 1-3; alternate continuity) | `oregairu:yukinoshita-yukino@ketsu-light-novels` | 雪ノ下雪乃; ゆきのした ゆきの |
+| [Yukinoshita Yukino](characters/index/oregairu.md#yukinoshita-yukino) | Original Japanese light novels, mainline | `oregairu:yukinoshita-yukino@original-light-novels` | 雪ノ下雪乃; ゆきのした ゆきの |
 | [Yukiyanagi Kōbai](characters/index/agents-of-the-four-seasons.md#yukiyanagi-kobai) | Agents of the Four Seasons Japanese light novels | `agents-of-the-four-seasons:yukiyanagi-kobai@japanese-light-novels` | 雪柳紅梅; Yukiyanagi Kōbai |
 | [Yuko Hiiragi](characters/index/chiramune.md#yuko-hiiragi) | Chiramune light novel | `chiramune:yuko-hiiragi@light-novel` | — |
 | [Yukuhashi Ei](characters/index/tokyo-7th-sisters.md#yukuhashi-ei) | Tokyo 7th Sisters game | `tokyo-7th-sisters:yukuhashi-ei@game` | — |
@@ -1270,6 +1291,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Yūki](characters/index/shiboyugi.md#yuuki) | Japanese light-novel continuity | `shiboyugi:yuuki@light-novel` | 反町友樹; 幽鬼; Sorimachi Yūki |
 | [Yūko](characters/index/chainsaw-man.md#yuko) | Japanese main manga | `chainsaw-man:yuko@japanese-manga` | ユウコ |
 | [Zac](characters/index/to-be-hero-x.md#zac) | To Be Hero X animated series | `to-be-hero-x:zac@animated-series` | 扎总; 阿扎先生; 阿扎 |
+| [Zaimokuza Yoshiteru](characters/index/oregairu.md#zaimokuza-yoshiteru) | Original Japanese light novels, mainline | `oregairu:zaimokuza-yoshiteru@original-light-novels` | 材木座義輝 |
 | [Zanac Valleon Igana Ryle Vaiself](characters/index/overlord.md#zanac) | Japanese light novels | `overlord:zanac@japanese-light-novels` | Zanac Valleon Igana Ryle Vaiself; ザナック・ヴァルレオン・イガナ・ライル・ヴァイセルフ |
 | [Zani](characters/index/wuthering-waves.md#zani) | Wuthering Waves game | `wuthering-waves:zani@game` | — |
 | [Zanoba](characters/index/mushoku-tensei.md#zanoba) | Japanese light-novel continuity | `mushoku-tensei:zanoba@light-novel` | — |
