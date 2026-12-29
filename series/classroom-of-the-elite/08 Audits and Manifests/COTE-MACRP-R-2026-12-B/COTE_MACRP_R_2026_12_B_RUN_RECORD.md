@@ -43,8 +43,8 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/classroom-of-the-elite
   pull_request: https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1124
-  last_audited_head: 18fa7b749b5f88b200cd90cc2b31b14940df80c1
-  last_verified_checkpoint: "2E \xB7 Seven model reviews, exclusions and targeted checks on 18fa7b749b5f88b200cd90cc2b31b14940df80c1"
+  last_audited_head: 2006dc293281c9711f64146b6716cb0930d75834
+  last_verified_checkpoint: "2F \xB7 Character evidence, later exclusions and class history on 2006dc293281c9711f64146b6716cb0930d75834"
   evaluation_readiness: PENDING_ANALYSIS
 ```
 
@@ -285,6 +285,72 @@ The run opened under MACRP 1.1. Main `589c1a05145a8adc4d97232b3e23ec53eb4d765a` 
 
 New full models and full revisions use the numbered guide and a single statement of each rule linked to the local structured record. A targeted revision can map just the affected sections. Review covers the opening, a substantial middle section, the exit state, relationships, ambiguous actors and translations where present. It also traces an applicable rule or a limit from the evidence to the test record. Prior accepted work keeps its standing. Preserved signed returns are observation records, with provenance and provisional wording subject to the integration check. The historical inventory and commitments refer to their original versions.
 
+## Independent work · 2G
+
+These are proposals from separate examinations of the same locked comparison set. The Japanese observations preceded disclosure of earlier claims to each C, Q, S and G participant. Details in the receipts limit those claims of independence. Cumulative specialist agreement on one event does not add corroboration. No disposition or authority change at this point.
+
+- [Paired character reports](RECEIPTS_C_2G.md) · C15 through C21, 28 analytical files and 9,167 lines. [Rule and citation matrix](CHARACTER_CHECKS_2G.md) · 492 of 492 structured entries with direct tests, including all 103 rules, motives and written speech entries in this group. The reader's reported checks, complete display ranges and unresolved references are distinguished.
+- [Qualification](RECEIPTS_Q_2G.md) · Q10 through Q14, 20 labels including 0 earlier deferrals. 10 provisional positive rows. Identity and evidence limits require adjudication.
+- [Synthesis and dependency](RECEIPTS_S_2G.md) · S12 through S17, 13 analytical files and 14,896 lines. [Combined survey](REVIEW_SURVEY_2G.md) gives the component counts, with pointers to adverse evidence and controls.
+- [Earlier disputed points](RECEIPTS_G_2G.md) · G04 through G05, 20 original items with separate Japanese examination.
+- [Principal witness checks](PRINCIPAL_REVIEW_2G.md) examine contested and retained points after the independent returns.
+
+The additional tests for potential subjects were prepared independently before changes to the portraits or models. These commitments can include subjects later deferred. They do not qualify anyone. Custody and exposure follow the earlier D records.
+
+| Design packet | Detached custodian | Declared items | SHA-256 commitment |
+|---|---|---|---|
+| D10 | design10 | 48 | 1358a6c72555e4c3a05a7eaafa7f1e1f5d5fccb95469558309f67c10d29f3236 |
+
+### When the account becomes available
+
+A speaker may have enough information to act without having witnessed the whole event. The [principal checks](PRINCIPAL_REVIEW_2G.md) distinguish several cases.
+
+- **Ishizaki knows the outcome.** The question in PC17-03 is what else he can say. He goes down before the last fight and regains consciousness after Karuizawa has left. He then hears Ryūen acknowledge defeat and give the cover story. A simple eyewitness label in K01 obscures this gap.
+- **Kamuro can accept a risk and still be taken by surprise.** When the two first meet, Sakayanagi anticipates suspension. The response to expulsion comes much later. PC18-01 and PC18-07 separate Kamuro’s account of what she had been prepared to accept from her surprise at what happened on this particular day.
+- **An apparent omission has two different thresholds.** Horikita’s model at line 429 asks for a scene in which Kiyotaka is mistaken and she sees it. She teases him about one wrong answer, then questions his knowledge of everyday life after another. PS14-02 checks the exchange and the later private lookup in the guide’s fiction. A mistake witnessed in a quiz says little about how she would respond to his loss of strategic control. The locked question and tally keep their historical wording.
+- **An offer to do something and the right to refuse it can reach different audiences.** Kiyotaka tells Shiina that he wanted to invite her and wanted to thank her for the book. His acknowledgment of her right to decline is internal. Shiina tells him who wrote the book on the return walk (PS14-03). Gratitude can explain the invitation without prior access to her disclosure.
+- **Effects of the same device belong together.** S14-01 independently returns four missing characters in names already under P18c. The corruption affects the literal anchors. The surrounding text recovers the intended person. PQ13-03 locates a different problem. Kōenji’s oral answer comes after the endpoints of both Y1V11-E116 and E117. His sheet is entirely blank. This distinction matters when the question is what he could do, what he submitted or how he affected the score.
+
+### Four surveys of the earlier models
+
+1. [Time and evidence](PRINCIPAL_WITNESS_TESTS_15.md) compares 3,443 entries with the dates of their support. Two entries contain citations past their declared cutoffs. Watanabe’s friendly contact with Kiyotaka has support in Year 2, even though his later description of the friendship is unavailable then. Other entries may need a reader to separate early and late evidence within the same claim.
+2. [Repeated use of an occasion](PRINCIPAL_WITNESS_TESTS_16.md) checks all 359 rules and 494 ordinary and negative entries. A broad window can span more than one occasion without supporting the same inference twice. Nineteen entries claiming repeated choices lead to just one group of scenes on their evidence side. Some contain reports of repetition. The individual checks distinguish these from independent observations.
+3. [Beliefs marked as mistaken](PRINCIPAL_WITNESS_TESTS_17.md) reads all 35 entries carrying that positive flag. Thirteen have support within the stated bounds, twelve support narrower readings, six remain uncertain and four raise a question about the proposition, speaker or direction. Missing knowledge, insistence for an audience and a mistaken private expectation would lead to different answers. These counts describe this field, without a judgment on the remaining 235 entries.
+4. [Both directions of a relationship](PRINCIPAL_WITNESS_TESTS_18.md) identifies 96 pairs of people linked in both directions. Ten comparisons in which the overlap consists of only a few paragraphs in one group receive a closer reading. P87-10 shows Sakura explicitly correcting Yukimura’s assumption about why she wants to join. Her own model describes disclosure to him as limited to test worries.
+
+### Names and opportunities outside the old inventory
+
+A search label can lead to two students. Chiyo and Masashi Sonoda appear on different rosters and have different opportunities to speak. PQ11-02 separates their evidence. The D10 route sheet (SHA-256 `c32ed952fd43a9776399bf04961ea904e73b3e3cb38af08ef7c845d236d507e9`) distinguished both before dispatch. PQ13-02 separates the two Minamis, one of whom raises a suspicion that another boy develops. PQ14-03 distinguishes two students named Ninomiya.
+
+A familiar pattern in an exchange can help identify a speaker, but using the pattern to prove both speaker and recurrence would be circular. PQ14-01 compares Tsube’s explicitly attributed defense of Ishizaki with an untagged exchange involving an enlarged group. The narrator’s identification of a pair and the rhythm of the reply both matter. Keep the later attribution conditional.
+
+### Two stages of a ballot and two directions on the radio
+
+Kiyotaka’s hesitation is real. So is his choice to vote for expulsion in the twelfth round of the class decision in Year 2, Volume 5. The numbered sequence at lines 403–409 puts a final attempt at rejection first. His last chance to secure rejection takes effect much later, after he has helped move the class, when Horikita asks for the fifteenth ballot. At that point she lacks his private acknowledgment of when he changed his vote (PS15-01).
+
+After the sixteenth ballot the class cannot withdraw its decision to choose a student. It can still let time expire and lose 300 class points. This makes the claim that another student must bear the cost at line 256 of the Year 2 architecture conditional on completing the question. The price of failure explains the pressure to finish (PS15-02). PG05-03 rejects a proposed discrepancy in the earlier class’s score. The 50 points for completing the exam account for the apparent difference.
+
+In a different class, Kanzaki means to force debate by prolonging the vote. He also says he wants unanimous approval, then names himself. In a later dispute he wants the class to be ready to give up a rescue to save points. The caution against assuming he would nominate a weak peer survives a stronger reading of the cost he will contemplate (PC19-03).
+
+G05-17 overlaps V19-25. Utomiya switches channels, reports Kitō’s departure and asks about Tsubaki’s plan. His interlocutor attributes the wish for failure to Utomiya. The earlier local reading reverses the direction. PG05-01 checks the scene and the later support for identifying Yagami. The Utomiya portrait gives an important control on propagation. Agreement about the goal can survive even when the evidence offered for the direction is wrong.
+
+### When a broader inference changes what someone would do
+
+**Katsuragi’s warning.** The most serious proposal in this group concerns a belief at the center of the model. In Year 1, Volume 10, Katsuragi publicly accepts blame. He also tells Yahiko to follow Sakayanagi after his departure lest Yahiko become the next target. The Japanese narration supports an attempt to protect him. The proposal in C21-01 challenges the claim in R02 that Katsuragi believes accepting blame ends the danger. His shock on hearing Yahiko’s name makes sense if he has missed who is at risk *in this ballot*. In Year 3 he himself detects the decoy (PC21-01 and PC21-06). These are separate tests of the claim that he will miss a real target.
+
+**Kei’s initiative.** She passes on urgent news about a developing vote under threat. Kiyotaka has already asked her to report when votes start concentrating. She also volunteers information to Horikita later, catching herself over the personal name. PC20-03 and PC20-08 give a way to test responsiveness, independent judgment and privacy separately. PC20-02 checks what her private account allows one to say about the harm she recalls.
+
+**Kiyotaka’s reasons for changing classes.** PS16-03 distinguishes the authority he invokes, the objective he discloses to Morishita, the agreement to pay and the information withheld from Shiraishi. Some participants hear the aim. Participation in the financing gives no general warrant for attributing the same understanding to every contributor.
+
+**Suzune’s answer after defeat.** PS17-03 confirms an unequal starting allocation of lives in the contest against Ichinose. PS17-04 follows the public account of Maezono’s expulsion. Sudō suspects another way to win. Kiyotaka privately concedes a possibility at lower odds. Suzune, speaking from her experience of the contest, persuades Sudō to accept the expulsion as necessary. Her response can steady the class and close off a well-founded question at the same time.
+
+### Limits of independence
+
+Q13 and Q14 share one reader. Both initial returns were sealed before comparison. Searches of older analytical material sometimes returned fragments of neighboring documents, including old validation or amendment references. See especially Q11, G04 and the C and S receipts for the specific exposures. These returns count as independent of the proposed revisions. The later comparisons have no claim to blindness to the old analysis. No fresh evaluation material informed these findings.
+
+The C specialists saw 1,274 of 1,284 citation intervals in full. Principal follow-up completes display coverage of the other ten. The totals across C01–C21 are 1,521 indexed entries, including 332 rules, motives and voice entries, and 3,989 intervals. A reader may dispute what a fully displayed interval supports. Older readings, linked entries and repeated views of one scene remain one source of evidence.
+
+
 ## Checkpoints
 
 | Tranche | State | Checkpoint and next action |
@@ -295,8 +361,9 @@ New full models and full revisions use the numbered guide and a single statement
 | 2C · Further independent records | VERIFIED | `6d327e9de76c54645c7c62049f39e91798ea6789`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52087010920) successful at 09:32:40 UTC. Year 2 and all 281 comparisons of 259 candidates. |
 | 2D · Volume and attachment boundary | VERIFIED | `82eb2e86f29a42dc164284520f6c7f807b41463e`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52089611701) successful at 09:53:02 UTC. 27 December 2026. All 37 volume readings and 22 companion artifacts, 1,366 tests. |
 | 2E · Seven model reviews, exclusions and targeted checks | VERIFIED | `18fa7b749b5f88b200cd90cc2b31b14940df80c1`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52418243771) successful at 00:51:08 UTC. 29 December 2026. Seven model pairs, sixteen prior deferrals, the first synthesis and dispute groups, and two paired targeted examinations. |
-| 2F · Character evidence, later exclusions and class history | FROZEN_LOCAL | Verify this head. The linked records give coverage and exposure. |
-| 2G · Further independent findings | IN_PROGRESS | Check all outstanding assignments and retain earlier authorities. |
+| 2F · Character evidence, later exclusions and class history | VERIFIED | `2006dc293281c9711f64146b6716cb0930d75834`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52433918275) successful at 02:44:37 UTC. 29 December 2026. Seven further pairs, additional candidate labels, Year 1 and Year 2 publications and earlier disputes. New editorial guidance in force. |
+| 2G · Time-specific judgments, ordinary behavior and omissions | FROZEN_LOCAL | Verify this head. The linked records give coverage and exposure. |
+| 2H · Further independent findings | IN_PROGRESS | Check all outstanding assignments and retain earlier authorities. |
 | 3 · Reconciliation | PLANNED | Occurrences, dispositions, transitions, eligibility, any named targeted records and material draft successors. |
 | 4 · Review and handoff | PLANNED | Release packets after draft freeze, judge, retest, report leads and limitations, check authority and deliver to owner. |
 
