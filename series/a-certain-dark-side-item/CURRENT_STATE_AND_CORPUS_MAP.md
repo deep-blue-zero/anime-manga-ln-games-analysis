@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.28"
+version: "2.30"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-28
-basis_commit: "953248b16177824f14783eba00a615948aaddcb3"
+basis_commit: "933bda172a9744cf23c303d72f9700f8718dcba0"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -133,6 +133,14 @@ See [the six pairs within ITEM](ITEM_MISSION_AND_PAGE_LEDGER.md#the-six-pairs) f
 | [Takitsubo Rikō](characters/ITEM_TAKITSUBO_V07_MONOGRAPH.md) | Who gets to learn the cost of her help? |
 | [Frenda Seiverun](characters/ITEM_FRENDA_V07_MONOGRAPH.md) | How long can she wait before she has to explain? |
 | [Kinuhata Saiai](characters/ITEM_KINUHATA_V07_MONOGRAPH.md) | How much can the girl assigned to be the shield choose for herself? |
+
+### Reconstruction through V07
+
+Why does a reason to listen fail as a reason to stop shooting? Start with [One more shot](models/ITEM_V07_MODELS.md#one-more-shot) and the [four dated models](models/ITEM_V07_MODELS.md#the-four-members). Read the proposed rules alongside their source evidence and the **Review of the rules** in each file. The [eligibility decisions](models/ITEM_V07_ELIGIBILITY.md) cover all 63 portraits, including 18 deferrals. The [short comparison accounts](models/ITEM_V07_SKETCHES.md) are for a separate test. None of this material supplies literary evidence.
+
+The filename gives the end of the analyst's evidence. For what a character can know and do, use the dates **inside** the model. The [record of the first group](ITEM_MISSION_AND_PAGE_LEDGER.md#the-four-members-at-v07) distinguishes the older, spent comparisons from the new work. These are provisional research versions.
+
+In [Rivals and the house](models/ITEM_V07_MODELS_HOUSE.md) the four who compete for the name ITEM vote to keep their enterprise going. How many of those votes are independent? Follow [the captive](models/ITEM_V07_MODELS_HOUSE.md#operator) to the other side of a question in [the Mugino household](models/ITEM_V07_MODELS_HOUSE.md#the-mugino-household). The [ten decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#rivals-and-the-house) include the changes to the accounts of the two guards. Further decisions and independent comparisons remain open.
 
 ### The V03 checkpoint
 
