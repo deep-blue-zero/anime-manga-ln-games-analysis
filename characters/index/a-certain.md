@@ -33,6 +33,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-v05-a-returns-a-stone` — A: the ambush behind the stage and the failed reliance on a reflex](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#a-returns-a-stone)
   - [`item-v05-girl-dressed-as-suzunaka` — The three former subjects' diversion plan, allocation of opponents and borrowed names](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#a-girl-dressed-as-suzunaka)
   - [`item-v05-odds-of-surviving` — A: her camera, victory claim and claim to Takitsubo](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#the-odds-of-surviving-a-victory)
+  - [`model-evidence-v07` — A@V05: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_ALAB_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — A@V05: rules on dividing the work and picking an opponent, wearing a temporary identity, discovery and interference, a place claimed in advance, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_ALAB_V07_MODEL.md) — **active provisional authority**
 
 <a id="accelerator"></a>
 
@@ -154,6 +156,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-groups-the-four-of-us` — B's choice of opponent and name, fight with Kinuhata and death](../../series/a-certain-dark-side-item/synthesis/ITEM_GROUPS.md#the-four-of-us) — **active provisional authority**
   - [`item-v05-b-asks` — B: the confrontation with Kinuhata, her riddle and her boast about the light weapon](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#b-asks-what-it-could-be)
   - [`item-v05-girl-dressed-as-suzunaka` — The three former subjects' diversion plan, allocation of opponents and borrowed names](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#a-girl-dressed-as-suzunaka)
+  - [`model-evidence-v07` — B@V05: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_BLAB_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — B@V05: rules on taking a turn and dropping a name, keeping Kinuhata guessing, pursuing a question, what remains of the weapon, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_BLAB_V07_MODEL.md) — **active provisional authority**
 
 <a id="baba"></a>
 
@@ -234,6 +238,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-groups-the-four-of-us` — C's memory of B and her fight with Frenda](../../series/a-certain-dark-side-item/synthesis/ITEM_GROUPS.md#the-four-of-us) — **active provisional authority**
   - [`item-v05-c-asks` — C: the bridge confrontation with Frenda, her method and her refusal to explain](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#c-asks-what-sort-of-power-would-merit-the-rating)
   - [`item-v05-girl-dressed-as-suzunaka` — The three former subjects' diversion plan, allocation of opponents and borrowed names](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#a-girl-dressed-as-suzunaka)
+  - [`model-evidence-v07` — C@V05: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_CLAB_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — C@V05: rules on taking a turn in the division of work, denying Frenda preparation time, choosing which point to answer, the last approach, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_CLAB_V07_MODEL.md) — **active provisional authority**
 
 <a id="crank-service-ace"></a>
 
@@ -282,6 +288,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Reviewed current evidence:
   - [`item-esthetician-monograph` — Unnamed District 5 esthetician: portrait of her professional manner, her enthusiasm for anatomical models and her hesitation over what the service can do](../../series/a-certain-dark-side-item/characters/ITEM_ESTHETICIAN_MONOGRAPH.md) — **active provisional authority**
   - [`item-v06-customer-and-collector` — District 5 esthetician: her professional curiosity, her account of beauty and the mismatch over weight](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#the-customer-and-the-collector)
+  - [`model-evidence-v07` — Esthetician@V06: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_ESTHETICIAN_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Esthetician@V06: rules on answering a concrete complaint, explaining a convincing surface, separating the advertised effect from a stronger result, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_ESTHETICIAN_V07_MODEL.md) — **active provisional authority**
 
 <a id="dolly"></a>
 
@@ -592,6 +600,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Reviewed current evidence:
   - [`item-harusawa-monograph` — Harusawa Meruhen: portrait of the store clerk, her refusal and ridicule of a customer, her alarm at exposure and her death as strongly implied](../../series/a-certain-dark-side-item/characters/ITEM_HARUSAWA_MONOGRAPH.md) — **active provisional authority**
   - [`item-ordinary-other-household` — Harusawa Meruhen: the refund quarrel, the reversal under threat of publicity and the strong implication of her killing](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#the-other-household) — **active provisional authority**
+  - [`model-evidence-v07` — Harusawa@V02: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_HARUSAWA_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Harusawa@V02: rules on declining a correction, enlarging a joke, trying to stop a repeat under her own name, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_HARUSAWA_V07_MODEL.md) — **active provisional authority**
 
 <a id="item-mugino-house-head"></a>
 
@@ -967,6 +977,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - `item-nokan-v03`: LIGHT_NOVEL VOLUME 3; continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
   - [`item-nokan-monograph` — Kihara Nōkan: portrait of the talking retriever's shared smoke, offers of protection and pursuit of a quarry](../../series/a-certain-dark-side-item/characters/ITEM_NOKAN_MONOGRAPH.md) — **active provisional authority**
+  - [`model-evidence-v07` — Nōkan@V03: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_NOKAN_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Nōkan@V03: rules on difference within a shared pleasure, limited assurance, asking after direction fails, correcting a proposed cause, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_NOKAN_V07_MODEL.md) — **active provisional authority**
 
 <a id="kinuhata-saiai"></a>
 
@@ -1187,6 +1199,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-megu-monograph` — Megu: portrait of the guitarist and contract killer, her band, her café job, her courtesy to customers, her orders in the kitchen fight and her death](../../series/a-certain-dark-side-item/characters/ITEM_MEGU_MONOGRAPH.md) — **active provisional authority**
   - [`item-ordinary-buying-an-hour` — Megu: the recognition at the café, her estimate of time to success and the work that pays her way](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#buying-an-hour) — **active provisional authority**
   - [`item-v03-what-the-band-shares` — Megu: her leadership in the band, her living costs and estimate of a month, her doubt about being classed as good and her request for cover](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#what-the-band-actually-shares)
+  - [`model-evidence-v07` — Megu@V03: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_MEGU_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Megu@V03: rules on giving hostile listeners a stake in the band, keeping a customer title after recognition, moving a fight, asking for space and protection, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_MEGU_V07_MODEL.md) — **active provisional authority**
 
 <a id="minokasago-ryosuke"></a>
 
@@ -1390,6 +1404,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-economy-a-job-without-a-fee` — Morning Call: her interest in Frenda rather than the fee, the possible payment from Quarterback and her contingency plans](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#a-job-without-a-fee) — **active provisional authority**
   - [`item-groups-a-rule-in-the-wrong-hands` — Morning Call's imagined teacher, pursuit of Frenda and conversion of hobby into work](../../series/a-certain-dark-side-item/synthesis/ITEM_GROUPS.md#a-rule-in-the-wrong-hands) — **active provisional authority**
   - [`item-team-wearing-frendas-clothes` — Morning Call: the duel with Frenda, her disregard of the other three and her death](../../series/a-certain-dark-side-item/synthesis/ITEM_TEAM.md#wearing-frendas-clothes) — **active provisional authority**
+  - [`model-evidence-v07` — Morning Call@V07: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_MORNING_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Morning Call@V07: rules on working on a missing part, leaving room to recover, seeking contact on her own terms, revising a performance, separating a second look from a new question, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_MORNING_V07_MODEL.md) — **active provisional authority**
   - [`monograph` — Morning Call: self-taught imitation of Frenda, decisions under attack, written voice, admiration and the fight](../../series/a-certain-dark-side-item/characters/ITEM_MORNING_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v07` — Morning Call: the bomber hunt, her apprenticeship account, the deception and the duel](../../series/a-certain-dark-side-item/readings/ITEM_V07.md)
   - [`study-capability` — Morning Call: accumulation of technique, predictable habits, errors of calculation and the duel with Frenda](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md) — **active provisional authority**
@@ -1580,6 +1596,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-v06-counting-the-opposition` — Information Broker: her account of the swarm and her demonstration of how she would blackmail parents](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#counting-the-opposition)
   - [`item-v06-enemy-who-answers` — Information Broker: the answer she cannot withhold during the fight and what it gives her opponent](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#an-enemy-who-answers)
   - [`item-v06-one-death-required` — Information Broker: her recollection of being made expendable and the conduct it is offered to explain](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#one-death-required)
+  - [`model-evidence-v07` — Norushitoro@V06: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_BROKER_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Norushitoro@V06: rules on explaining danger to a listener, keeping a threat usable, direction with a joke, the two interruptions on the phone, demanding a demonstration, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_BROKER_V07_MODEL.md) — **active provisional authority**
 
 <a id="nunotaba-shinobu"></a>
 
@@ -1988,6 +2006,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - `v06`: LIGHT_NOVEL VOLUME 6–6 (inclusive); continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
   - [`item-economy-the-agreement-button` — Sudori: the bank robbery, her family's debts, how she was recruited and whether she chose it](../../series/a-certain-dark-side-item/synthesis/ITEM_ECONOMY.md#the-agreement-button) — **active provisional authority**
+  - [`model-evidence-v07` — Sudori@V06: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_SUDORI_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Sudori@V06: rules on objecting to a wrongful arrest, stating the family cost, testing an explanation while dependent, resisting blame on her parents, clinging to her father, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_SUDORI_V07_MODEL.md) — **active provisional authority**
   - [`monograph` — Sudori Sayu: the forced bank robbery, family concern, concern for strangers, speech registers and accepting help](../../series/a-certain-dark-side-item/characters/ITEM_SUDORI_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v06` — Sudori Sayu: recruitment by threat, her family's money, the rescue and return home](../../series/a-certain-dark-side-item/readings/ITEM_V06.md)
 
@@ -2127,6 +2147,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-ordinary-buying-an-hour` — Taku: the return he offers for Frenda's intervention](../../series/a-certain-dark-side-item/synthesis/ITEM_ORDINARY.md#buying-an-hour) — **active provisional authority**
   - [`item-taku-monograph` — Taku: portrait of the homeless man who shelters Frenda, his warnings, radio and sense of debt](../../series/a-certain-dark-side-item/characters/ITEM_TAKU_MONOGRAPH.md) — **active provisional authority**
   - [`item-v04-guest-can-accept` — Taku: shelter, escape advice and shared radio](../../series/a-certain-dark-side-item/readings/ITEM_V04.md#what-a-guest-can-accept)
+  - [`model-evidence-v07` — Taku@V04: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_TAKU_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Taku@V04: rules on keeping the rescue in view, raising a concern, offering comfort on a guess, asking about the hour, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_TAKU_V07_MODEL.md) — **active provisional authority**
 
 <a id="tanaka-jackal"></a>
 
@@ -2251,6 +2273,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-uikawa-kyusaku-monograph` — Uikawa Kyūsaku (DIY Garage): portrait of the maker, his explanations and the people built into his weapons](../../series/a-certain-dark-side-item/characters/ITEM_UIKAWA_MONOGRAPH.md) — **active provisional authority**
   - [`item-v05-uikawa-people` — Uikawa: the last request for feedback, the beating and the sniper's shot](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#the-people-who-cannot-answer)
   - [`item-v05-uikawa-questions` — Uikawa: the request for criticism, the account of the sniper units and the denial of abduction](../../series/a-certain-dark-side-item/readings/ITEM_V05.md#questions-one-can-answer)
+  - [`model-evidence-v07` — Uikawa@V05: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_UIKAWA_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Uikawa@V05: rules on defining the maker's part, turning an accusation elsewhere, asking survivors what went wrong, courtesy introducing resistance, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_UIKAWA_V07_MODEL.md) — **active provisional authority**
 
 <a id="item-underground-physician"></a>
 
@@ -2277,6 +2301,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - [`item-physician-monograph` — Unnamed underground physician: portrait of her airborne practice, her treatment of ITEM's driver and of Kinuhata, and her offer to extend a stay](../../series/a-certain-dark-side-item/characters/ITEM_PHYSICIAN_MONOGRAPH.md) — **active provisional authority**
   - [`item-v02-defeated-next-morning` — Underground physician: her fee, lost capacity and reading of Mugino's obligation](../../series/a-certain-dark-side-item/readings/ITEM_V02.md#what-the-defeated-know-next-morning)
   - [`item-v06-where-the-patient-wants-to-go` — Underground physician: her care of Kinuhata and the paid offer to keep her longer](../../series/a-certain-dark-side-item/readings/ITEM_V06.md#where-the-patient-wants-to-go)
+  - [`model-evidence-v07` — Physician@V06: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_PHYSICIAN_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Physician@V06: rules on explaining what a listener can act on, profit within care, ranking options for the driver, offering paid time away from danger, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_PHYSICIAN_V07_MODEL.md) — **active provisional authority**
 
 <a id="item-video-searcher-choreographer"></a>
 
@@ -2301,6 +2327,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
 - Reviewed current evidence:
   - [`item-choreographer-monograph` — Unnamed video searcher and choreographer: portrait of his two trades, his correction of a junior, his identification attempt and his change of approach](../../series/a-certain-dark-side-item/characters/ITEM_CHOREOGRAPHER_MONOGRAPH.md) — **active provisional authority**
   - [`item-v03-expertise-for-sale` — Unnamed choreographer: his studio work, its use for identification by gait and bone structure and his report on the footage](../../series/a-certain-dark-side-item/readings/ITEM_V03.md#expertise-for-sale)
+  - [`model-evidence-v07` — Choreographer@V03: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_CHOREOGRAPHER_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Choreographer@V03: rules on addressing a visitor, judging motion by its effect on spectators, a rebuke in a handover, continuing after a failed comparison, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_CHOREOGRAPHER_V07_MODEL.md) — **active provisional authority**
 
 <a id="waniguchi-nokoba"></a>
 
@@ -2437,6 +2465,8 @@ Reviewed analysis subjects in the `a-certain` namespace of the [Character Analys
   - `v07`: LIGHT_NOVEL VOLUME 7–7 (inclusive); continuity `a-certain-dark-side-item-japanese-light-novels`
 - Reviewed current evidence:
   - [`item-groups-can-you-get-four-people-together` — Yumiya's consultation under pressure: advice, isolation and resentment of friendship](../../series/a-certain-dark-side-item/synthesis/ITEM_GROUPS.md#can-you-get-four-people-together) — **active provisional authority**
+  - [`model-evidence-v07` — Yumiya@V07: occasion ledger with Japanese locators, conduct, address and limits](../../series/a-certain-dark-side-item/models/ITEM_YUMIYA_V07_EVIDENCE.md) — **active provisional authority**
+  - [`model-v07` — Yumiya@V07: rules on recovering concealment, declining a risky bluff, keeping another invitation open, questioning who chose evidence, defending a solitary pastime, with written voice, and limits](../../series/a-certain-dark-side-item/models/ITEM_YUMIYA_V07_MODEL.md) — **active provisional authority**
   - [`monograph` — Yumiya Rakko: professional sniper, school loneliness, decisions under threat, registers of speech and her advice](../../series/a-certain-dark-side-item/characters/ITEM_YUMIYA_MONOGRAPH.md) — **active provisional authority**
   - [`reading-v07` — Yumiya Rakko: the night attack, the walk home and the consultation at school](../../series/a-certain-dark-side-item/readings/ITEM_V07.md)
   - [`study-capability` — Yumiya Rakko: staged nearness, the bottle threat, self-discovered information and advice on the bomber](../../series/a-certain-dark-side-item/synthesis/ITEM_CAPABILITY.md) — **active provisional authority**
