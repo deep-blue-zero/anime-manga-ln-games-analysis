@@ -12,7 +12,7 @@ run_id: COTE-MACRP-R-2026-12-B
 source_boundary: Y3V05
 created_at: '2026-12-27'
 artifact_id: COTE-MACRP-R-2026-12-B
-macrp_protocol_version: '1.1'
+macrp_protocol_version: '1.2'
 ---
 
 # Classroom of the Elite • Independent reconstruction audit B
@@ -43,8 +43,8 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/classroom-of-the-elite
   pull_request: https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1124
-  last_audited_head: 82eb2e86f29a42dc164284520f6c7f807b41463e
-  last_verified_checkpoint: "2D \xB7 Volume and attachment boundary on 82eb2e86f29a42dc164284520f6c7f807b41463e"
+  last_audited_head: 18fa7b749b5f88b200cd90cc2b31b14940df80c1
+  last_verified_checkpoint: "2E \xB7 Seven model reviews, exclusions and targeted checks on 18fa7b749b5f88b200cd90cc2b31b14940df80c1"
   evaluation_readiness: PENDING_ANALYSIS
 ```
 
@@ -231,6 +231,60 @@ G01-02 and PC07-05 meet at the same café discussion. Kanzaki’s projected vote
 [Resumption and subject IDs](RESUMPTION_AND_SUBJECT_LINKS.md) records the intervening main changes, unfinished assignments without credit, and the distinction between discovery coverage and authority. The existing hold continues. None of these checks contributes an external character score.
 
 
+## Independent work · 2F
+
+These are proposals from separate examinations of the same locked comparison set. The Japanese observations preceded disclosure of earlier claims to each C, Q, S and G participant. Details in the receipts limit those claims of independence. Cumulative specialist agreement on one event does not add corroboration. No disposition or authority change at this point.
+
+- [Paired character reports](RECEIPTS_C_2F.md) · C08 through C14, 28 analytical files and 9,210 lines. [Rule and citation matrix](CHARACTER_CHECKS_2F.md) · 516 of 516 structured entries with direct tests, including all 112 rules, motives and written speech entries in this group. The reader's reported checks, complete display ranges and unresolved references are distinguished.
+- [Qualification](RECEIPTS_Q_2F.md) · Q05 through Q09, 20 labels including 20 earlier deferrals. 17 provisional positive rows. Identity and evidence limits require adjudication.
+- [Synthesis and dependency](RECEIPTS_S_2F.md) · S06 through S11, 8 analytical files and 15,282 lines. [Combined survey](REVIEW_SURVEY_2F.md) gives the component counts, with pointers to adverse evidence and controls.
+- [Earlier disputed points](RECEIPTS_G_2F.md) · G02 through G03, 19 original items with separate Japanese examination.
+- [Principal witness checks](PRINCIPAL_REVIEW_2F.md) examine contested and retained points after the independent returns.
+
+The additional tests for potential subjects were prepared independently before changes to the portraits or models. These commitments can include subjects later deferred. They do not qualify anyone. Custody and exposure follow the earlier D records.
+
+| Design packet | Detached custodian | Declared items | SHA-256 commitment |
+|---|---|---|---|
+| D7 | design7 | 43 | dc11ca91990c3c0e9cd66851704528c1cc0aa841a86236687fcb6d6cba9d37dc |
+| D8 | design8 | 43 | 27bc993b707212d8bba50f5274e7cdb6238cd99042f67a3ebc498bc325eee897 |
+| D9 | design9 | 54 | 82aa80d88aa43aaf6937833ebdcd4221b4307150de9c63ce223dac8d4527bd60 |
+
+### Where the distinctions affect action
+
+The [principal checks](PRINCIPAL_REVIEW_2F.md) give Japanese intervals and competing readings. The following cases identify the questions for reconciliation.
+
+- **A misplaced entry can conceal another decision.** The Year 1 reading and ledger for Y1V10-E067 direct a claim about Sudō’s growing perspective to a conversation with Hirata. PC08 finds the judgment at spine 16, paragraphs 445–446. At the bench, Hirata wants to turn the class over to Kiyotaka. The request, refusal and exchange about three possible nominees precede Hirata’s public offer to leave. PS11-01 also finds him initiating a private change of address and using it before the Year 1 boundary, within an interval cited in his own V02.
+- **Terms can change during an exchange.** Sudō specifies what taking his hand will mean. Suzune declines, then takes it on different terms (PC10-11). The same hand movement, taken alone, could reverse the answer. PC10-05 finds a council decision with a stated preventive purpose, useful for deciding which part of a question about principles needs to stay open.
+- **Who has the information?** PS10-01 separates Satō’s observation about a smile from Kiyotaka’s explanation of his enjoyment. PC13-02 separates the token count displayed to observers, the size of the gift described to Ibuki, and a rescue route explained later to Suzune. Her next-day objection gives a latest date for Ibuki’s awareness of the deception. The manner of learning and the exact size of the gift remain in question.
+- **A witness can disagree with itself.** PC12-03 preserves the wording at Y2V05, spine 14, paragraph 131. The reported totals before and after the sentence, what the class asks of Kanzaki, and the subsequent change all support a single holdout. PC11-01 instead locates an English pronoun error in a portrait. The Japanese points to Nanase.
+- **Repetition across publications.** PS06-02 and PS09-03 concern the same conditional draw. Equal standing in a lottery could coexist with unequal chances of expulsion after praise votes. PS09-04 and PS10-03 test the same embrace. E136’s chronology travels into two syntheses. The observation about Kei’s own answer to the proposal survives that challenge.
+- **What she says and what she knows.** Ichinose asks for a bench on one outing, then sits in a café. PC14-04 tests P04’s standing preference. PC14-10 tests K03’s false belief flag. Her interior explains what she stands to gain from a bluff even if the guessed connection fails. The earlier volume record Y3V01-E020 already contains the distinction. At the Year 1 boundary the embedded fiction in Y1FF adds her own account of maintaining a friendship while withholding a worry (PC14-03).
+
+C08–C14 return 224 proposed findings and controls, including 106 major, 76 minor, one editorial and 41 without a proposed defect. The 520 item tests cover 516 distinct structured entries, including 112 rules, motives and voice items. The readers’ displays include 1,366 of 1,379 citation intervals in full. PC10, PC11 and PC14 complete the 13 partial displays. A displayed interval can still fail to support the claim.
+
+S06–S11 return 72 checks, including 20 major, 33 minor, seven editorial and 12 without a proposed defect. G02–G03 cover 19 earlier questions in 31 checks, including one major, 13 minor, six editorial and 11 without a proposed defect. These totals describe review work. A single causal error can appear across all three sets.
+
+After the initial seal a C14 ledger search incidentally surfaced fragments of historical validation commentary and scores. C14 reports no further use. The exposure precludes a claim of blindness to that commentary during comparison. The new tests remain separate.
+
+### Identification and selection
+
+Q01–Q09 together reconsider all 36 earlier deferral labels. The returns contain 41 person or identification rows including 32 provisional positives and nine proposals to defer. Five extra rows arise in resolving possible matches. They do not add five established subjects. The evidence behind a hypothesis about identity needs separate review before evidence from distinct names can be combined. PQ05-01 keeps Amikura and the early Asakura references apart. PQ09-04 preserves the different readings of Okiya’s surname. PQ06-02 separates Nishikawa from Nishimura and identifies a probable conflict in the speaker sequence.
+
+The first character of Nishikawa Ryōko’s given name is U+4EAE in the witnesses checked. The D8 routing sheet used this spelling before delivery (sheet SHA-256 `87feb3b53e7af35728b0e7960f69252008891c5eafaeb14dda395e5259314900`). This concerns the name supplied to the designer. The older inventory and signed observations remain intact.
+
+A high number of positive proposals could reflect recovery of evidence beyond the earlier selection. It could also reflect a more permissive reading of diagnostic breadth. In particular, an introduction, an objection and a change of tone in the same conversation can support an account of that conversation without establishing a recurring policy. The additional searches beginning with Q10 ask about people beyond the old list, with some expected overlap.
+
+### Rechecking the routes
+
+[Grouped evidence routes](GROUPED_EVIDENCE_ROUTES.md) connects the 141 late Year 2 groups to explicit uses of 448 evidence IDs in 15 other documents. The router stops one paragraph short in all 24 references in Y2V11, affecting 17 groups. Restoring the last paragraph may still leave a decision outside the range. The checks of refusal, transmission and the wager in PG02 illustrate why the claim determines the window. PG03-03 separately tests the earlier targeted account of who doubted a proposed motive for a parcel. The later account preserves Miyake’s disagreement.
+
+
+### Governing version at this checkpoint
+
+The run opened under MACRP 1.1. Main `589c1a05145a8adc4d97232b3e23ec53eb4d765a` adopted MACRP 1.2, the analytical handoff contract 1.7, generic reconstruction method 1.4 and the [standalone model editorial standard 1.0](../../../../governance/analytical-methods/CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md). The synchronization at `8b94247f4cad0596eb4e0c55bbbc9fd17637894f` preserved the staged series patch byte for byte. The new rules apply to work awaiting initial acceptance. They change presentation and the scope of the editorial sample. The evidence, testing, release and authority gates continue.
+
+New full models and full revisions use the numbered guide and a single statement of each rule linked to the local structured record. A targeted revision can map just the affected sections. Review covers the opening, a substantial middle section, the exit state, relationships, ambiguous actors and translations where present. It also traces an applicable rule or a limit from the evidence to the test record. Prior accepted work keeps its standing. Preserved signed returns are observation records, with provenance and provisional wording subject to the integration check. The historical inventory and commitments refer to their original versions.
+
 ## Checkpoints
 
 | Tranche | State | Checkpoint and next action |
@@ -240,8 +294,9 @@ G01-02 and PC07-05 meet at the same café discussion. Kanzaki’s projected vote
 | 2B · First volume and comparison records | VERIFIED | `b8b2c9b7c272c24e5e9dc13d3b614d599c4f46d5`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52071043396) successful at 06:58:55 UTC. Year 1, 604 volume tests and 122 comparison rows. |
 | 2C · Further independent records | VERIFIED | `6d327e9de76c54645c7c62049f39e91798ea6789`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52087010920) successful at 09:32:40 UTC. Year 2 and all 281 comparisons of 259 candidates. |
 | 2D · Volume and attachment boundary | VERIFIED | `82eb2e86f29a42dc164284520f6c7f807b41463e`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52089611701) successful at 09:53:02 UTC. 27 December 2026. All 37 volume readings and 22 companion artifacts, 1,366 tests. |
-| 2E · Seven model reviews, exclusions and targeted checks | FROZEN_LOCAL | Verify this head. The linked records give coverage and exposure. |
-| 2F · Further independent findings | IN_PROGRESS | Check all outstanding assignments and retain earlier authorities. |
+| 2E · Seven model reviews, exclusions and targeted checks | VERIFIED | `18fa7b749b5f88b200cd90cc2b31b14940df80c1`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52418243771) successful at 00:51:08 UTC. 29 December 2026. Seven model pairs, sixteen prior deferrals, the first synthesis and dispute groups, and two paired targeted examinations. |
+| 2F · Character evidence, later exclusions and class history | FROZEN_LOCAL | Verify this head. The linked records give coverage and exposure. |
+| 2G · Further independent findings | IN_PROGRESS | Check all outstanding assignments and retain earlier authorities. |
 | 3 · Reconciliation | PLANNED | Occurrences, dispositions, transitions, eligibility, any named targeted records and material draft successors. |
 | 4 · Review and handoff | PLANNED | Release packets after draft freeze, judge, retest, report leads and limitations, check authority and deliver to owner. |
 
