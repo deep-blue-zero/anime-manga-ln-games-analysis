@@ -45,6 +45,8 @@ On the study branch, in the PR that adds the assessment:
 4. Check the atlas in a real browser and record exactly what was tested. Headless Chromium through Playwright counts, if someone looks at the screenshots. jsdom does not.
 5. Run `check-delta --mode release`, `validate`, the study commands and the author preflight.
 
+Once [GitHub Pages](PAGES_PUBLICATION.md) is active, the merged release also replaces the hosted atlas after `main`'s audit passes. Nothing extra is needed.
+
 ### Correct an inherited v12 character
 
 1. Look up the identity in `maintenance/baseline_profiles.jsonl`. Use the last published assessment for that baseline in `data/inherited_successors.json`, or the baseline ID for a first correction. Stop and report an unresolved identity. A different period or continuity needs its own profile.
