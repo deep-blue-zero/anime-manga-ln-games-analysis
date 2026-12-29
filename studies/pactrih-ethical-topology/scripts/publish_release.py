@@ -140,7 +140,8 @@ def refresh_manifest(root: Path, **changes: object) -> None:
     path = root / MANIFEST_FILE
     manifest = json.loads(path.read_text(encoding="utf-8"))
     manifest.update(changes)
-    manifest["artifacts"].setdefault(validator.successors.OVERLAY_PATH, {})
+    for name in (validator.successors.OVERLAY_PATH, build_atlas.SERIES_FILE):
+        manifest["artifacts"].setdefault(name, {})
     for name, pin in manifest["artifacts"].items():
         data = (root / name).read_bytes()
         pin.update(bytes=len(data), sha256=validator.sha256(data))
@@ -246,6 +247,17 @@ def publish(root: Path, types: dict[str, str], date: str, *, rebuild_pending: bo
     return published
 
 
+def republish_atlas(root: Path, date: str) -> None:
+    """Release a reviewed template, builder or series change. Scores and the dataset version stay as they are."""
+    html, metadata = build_atlas.build(root)
+    (root / HTML_FILE).write_bytes(html)
+    (root / "audits/projection_metadata.json").write_bytes(metadata)
+    source = (root / VALIDATOR_FILE).read_text(encoding="utf-8")
+    write(root / VALIDATOR_FILE, set_pins(source, root))
+    Path(importlib.util.cache_from_source(str(root / VALIDATOR_FILE))).unlink(missing_ok=True)
+    refresh_manifest(root, atlas_version=validator.ATLAS_VERSION, release_date=date)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--type", action="append", default=[], metavar="NAME=DESCRIPTION",
@@ -256,6 +268,8 @@ def main() -> int:
                       help="only update the manifest's file fingerprints, after editing a study document")
     mode.add_argument("--rebuild-pending", action="store_true",
                       help="regenerate all unmerged reviews from fetched origin/main after a score changes")
+    mode.add_argument("--atlas-only", action="store_true",
+                      help="rebuild and repin the atlas after a reviewed display change; publishes no score")
     args = parser.parse_args()
     try:
         if args.refresh:
@@ -263,6 +277,11 @@ def main() -> int:
             print("PASS: manifest fingerprints updated")
             return 0
         check(bool(args.date) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", args.date) is not None, "--date is required")
+        if args.atlas_only:
+            check(not args.type, "--atlas-only publishes no score")
+            republish_atlas(ROOT, args.date)
+            print("NEXT: describe the change in CHANGELOG.md, check the atlas in a real browser, record it, then run --refresh.")
+            return 0
         check(all("=" in item for item in args.type), "--type needs NAME=DESCRIPTION")
         published = publish(ROOT, dict(item.split("=", 1) for item in args.type), args.date,
                             rebuild_pending=args.rebuild_pending)
