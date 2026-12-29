@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: IXIS-G1
-version: "2.0"
+version: "2.1"
 status: canonical
 authority_scope: "Single one-lane manga route, source admission and execution state"
 source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
@@ -27,28 +27,28 @@ project_initialization:
     - IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md
     - IXIS_CLAIM_REVISION_LEDGER.md
   sequential_analysis_lock: open
-  next_permitted_operation: V09
+  next_permitted_operation: V10
 sequential_execution:
   run_id: IXIS-RUN-20261228-V01-V12
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V12
-  committed_high_water_mark: V08
-  next_candidate_operation: V09
+  committed_high_water_mark: V09
+  next_candidate_operation: V10
   confirmation_between_units: false
   run_state: active
 ---
 
 # IDOL x IDOL STORY! — current state
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner's 2026-12-28 instruction authorizes run **IXIS-RUN-20261228-V01-V12**: one `continuous_sequential` run over the Japanese collected volumes, authorized start V01, terminal boundary V12, one collected volume per atomic unit, no confirmation between ordinary units, followed by first-pass closeout (specialist studies, monographs, synthesis and evidence-bounded models). Committed high-water mark: **V08**. Next candidate operation: **V09**. The first-volume gate of architecture §8 is passed ([V01 checkpoint](checkpoints/IXIS_V01_CHECKPOINT.md#first-volume-gate)). The first test of the camp ends in V04, and the state at that boundary is summed up in a [semantic checkpoint](checkpoints/IXIS_V04_CHECKPOINT.md#semantic-checkpoint). The second assessment is prepared in V05, begins in V06 and ends in V07, and the state at that boundary is summed up in a second [semantic checkpoint](checkpoints/IXIS_V07_CHECKPOINT.md#semantic-checkpoint). The third assessment, in mixed teams, is announced and begun in V07; V08 holds its interim and the first broadcast, and ends before its final.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner's 2026-12-28 instruction authorizes run **IXIS-RUN-20261228-V01-V12**: one `continuous_sequential` run over the Japanese collected volumes, authorized start V01, terminal boundary V12, one collected volume per atomic unit, no confirmation between ordinary units, followed by first-pass closeout (specialist studies, monographs, synthesis and evidence-bounded models). Committed high-water mark: **V09**. Next candidate operation: **V10**. The first-volume gate of architecture §8 is passed ([V01 checkpoint](checkpoints/IXIS_V01_CHECKPOINT.md#first-volume-gate)). The first test of the camp ends in V04, and the state at that boundary is summed up in a [semantic checkpoint](checkpoints/IXIS_V04_CHECKPOINT.md#semantic-checkpoint). The second assessment is prepared in V05, begins in V06 and ends in V07, and the state at that boundary is summed up in a second [semantic checkpoint](checkpoints/IXIS_V07_CHECKPOINT.md#semantic-checkpoint). The third assessment, in mixed teams, is announced and begun in V07; V08 holds its interim and the first broadcast. V09 opens its final and breaks off in the third of five songs, so that its result is still to come.
 
 Canonical root `series/idol-x-idol-story/`; identity IDOL x IDOL STORY! / ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！, creator metadata 得能正太郎, publisher metadata 芳文社. One source lane exists. The foundation passed an independent review on 2026-12-28 (READY_WITH_LISTED_CHANGES); its required changes are applied in the transaction that opened the lock and are listed in architecture §8. Canonical metadata is not literary analysis.
 
 This is a separate work with its own root. The corpus's other idol projects (for example Gakuen Idolmaster, IDOLY PRIDE and the Cinderella Girls roots) are neither sources nor templates for it; any comparison belongs in a study under `studies/`.
 
-Twelve Japanese EPUBs (volumes 01–12) are bound to private digests with verified right-to-left spine order. Volumes are admitted one at a time at the run's frontier; a bound volume is not an inspected one. V01 to V08 are inspected and V09 is admitted; V10–V12 are bound only. Volume 02's higher image count is due to digital-only character sheets, which are held as paratext ([IXIS-SRC-04](IXIS_SOURCE_INVENTORY.md)). The latest supplied volume is not a claim of series completion.
+Twelve Japanese EPUBs (volumes 01–12) are bound to private digests with verified right-to-left spine order. Volumes are admitted one at a time at the run's frontier; a bound volume is not an inspected one. V01 to V09 are inspected and V10 is admitted; V11–V12 are bound only. Volume 02's higher image count is due to digital-only character sheets, which are held as paratext ([IXIS-SRC-04](IXIS_SOURCE_INVENTORY.md)). The latest supplied volume is not a claim of series completion.
 
 | Home | Responsibility |
 |---|---|
@@ -74,6 +74,8 @@ Twelve Japanese EPUBs (volumes 01–12) are bound to private digests with verifi
 | [V07 checkpoint](checkpoints/IXIS_V07_CHECKPOINT.md) | Participation, context history, review dispositions, recheck of the repairs, semantic checkpoint for the second assessment, acceptance and exit freeze |
 | [V08 deep reading](readings/IXIS_V08_DEEP_READING.md) | Full argument for volume 08, with synopsis, rivals and exit state |
 | [V08 checkpoint](checkpoints/IXIS_V08_CHECKPOINT.md) | Participation, context history, review dispositions, recheck of the repairs, acceptance and exit freeze |
+| [V09 deep reading](readings/IXIS_V09_DEEP_READING.md) | Full argument for volume 09, with synopsis, rivals and exit state |
+| [V09 checkpoint](checkpoints/IXIS_V09_CHECKPOINT.md) | Participation, context history, review dispositions, recheck of the repairs, acceptance and exit freeze |
 | [Producer review](IXIS_BOOTSTRAP_REVIEW.md) | Bootstrap transfer record (historical) |
 | [Entering freezes](checkpoints/IXIS_ENTERING_FREEZES.md) | What the principal knew and expected before each volume |
 
