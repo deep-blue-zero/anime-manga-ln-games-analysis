@@ -2,11 +2,11 @@
 title: Manga / Anime Analytical Stage Handoff Template
 artifact_id: MANGA_ANIME_ANALYTICAL_STAGE_HANDOFF_TEMPLATE
 artifact_type: analytical_handoff_template
-version: "1.2"
+version: "1.3"
 status: canonical
 scope: reusable operational template; not a populated analytical handoff
 created: 2026-09-13
-last_updated: 2026-12-23
+last_updated: 2026-12-28
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 canonical_home: governance/source-policies/templates/MANGA_ANIME_ANALYTICAL_STAGE_HANDOFF_TEMPLATE.md
@@ -150,7 +150,7 @@ Write a substantive orientation to established conclusions, important competing 
 
 **Editorial check sampled scope:** <Artifact IDs/paths and the actual sections sampled under section 15.6, including any extended relationship or actor-confusion review.>
 
-**Language, quotation and register review:** <Identify sampled quotations and translations where applicable, any authorized exception, material findings and disposition. Record any pending correction.>
+**Language, quotation and register review:** <Identify the sampled argument or record, applicable quotation and translation checks, and any authorized exception. For standalone models include the sections and rule or limit reviewed. Record material findings, disposition and pending corrections.>
 
 **Material name-and-reference findings:** <For each material finding, record its section/locator, section 15.6 classification (including nonblocking classifications such as `JUSTIFIED_ROLE_REFERENCE`), and supported repair or retained-use explanation. Record `none` when there are no material findings.>
 
