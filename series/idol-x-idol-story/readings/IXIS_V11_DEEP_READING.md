@@ -250,7 +250,7 @@ The page uses the memory as a motive. The picture of the screen fades from black
 
 ### 8.1 "To be doing something, for then one need not think"
 
-The chapter after the parting opens with a narrator, by every sign Mimi (HIGH: the captions lie over her and end in her balloon at i0056 P3). The ones who are left practise as ever. 「真面目？違う」 ("Diligent? No") (i0055 P2). The order of the viewers' vote hangs on a screen, an order in which luck, ability and the mood of the hour are tangled, and which stirs them up whether they will or not. 「何かしていた方が考えなくて済むからラクなんだ」 ("It is easier to be doing something, for then one need not think") (i0055 P7). She is first in that vote. She takes out of her own practice in advance the virtue that a reader would put into it. The solemn sentence that follows, "and now we are...", ends in tears over onions.
+The chapter after the parting opens with a narrator, by every sign Mimi (HIGH: the captions lie over her and end in a spiked balloon without a tail at i0056 P3). The ones who are left practise as ever. 「真面目？違う」 ("Diligent? No") (i0055 P2). The order of the viewers' vote hangs on a screen, an order in which luck, ability and the mood of the hour are tangled, and which stirs them up whether they will or not. 「何かしていた方が考えなくて済むからラクなんだ」 ("It is easier to be doing something, for then one need not think") (i0055 P7). She is first in that vote. She takes out of her own practice in advance the virtue that a reader would put into it. The solemn sentence that follows, "and now we are...", ends in tears over onions.
 
 Aria has set a task without victory or defeat, to be used for a restful episode: within two hours each group has to make a dish that will please the *other* group (i0057 P1, P3). The rule takes up the ground of the first place at the final, to have the guest in mind (i0007 P2), and names the rival as the guest. That it is a lesson nobody says. Aria, asked by nobody, also draws none at the end.
 
@@ -304,7 +304,7 @@ For IXIS-C0095 the design is a turning round. In the third assessment judges ran
 
 ### 10.1 A flat for those who are about to begin
 
-The White Stars are taken to a stylish house with a gate, and it is Hitoe, by the wording, who says what it is (no tail; HIGH): 「ここは私達」「ＯＭの練習生が住んでる寮なんだ」 ("This is the dormitory / where we trainees of OM live") (i0114 P4). She still says "we". The flat numbered 401 is on the highest floor. The higher a trainee ranks, the higher she may live, and this flat is meant for a group from just before its debut until it sells (i0116 P2–P3). For Hitoe, who lives on the same floor in a shared room, it is the first time inside. Four of the six who now move in come from outside the firm.
+The White Stars are taken to a stylish house with a gate, and it is Hitoe, by the wording, who says what it is (no tail; HIGH): 「ここは私達」「ＯＭの練習生が住んでる寮なんだ」 ("This is the dormitory / where we trainees of OM live") (i0114 P4). She still says "we". The flat numbered 401 is on the highest floor. The higher a trainee ranks, the higher she may live, says Ritsu, and this flat should be the one in which a group lives from just before its debut until it sells (はず, "should be"; i0116 P2–P3). For Hitoe, who lives on the same floor in a shared room, it is the first time inside. Four of the six who now move in come from outside the firm.
 
 On the night after the final the rooms had been free to all (i0009 P2). Here they follow the individual list, 1 with 2, 3 with 4, 5 with 6 (i0118). Ibuki, who had thought at the sixth place 「今度こそミミ助と…！」 ("This time, with Mimisuke...!") (i0020 P6), and who has posted on the public account that she matches Mimi at last (i0078), sees Mimi go to Shuri, and is reduced to a thought: 「ミミ助ちょろすぎない!?」 ("Isn't Mimisuke far too easy?!") (i0119 P2). The comedy has a serious edge in one exchange. When the White Stars discuss the kind of idol they want to be, Mimi remarks half to herself that she also likes girls who are clumsy or have a weak spot (i0137 P4), and Ibuki thinks: 「不器用な方がいいんだ…」 ("So clumsy is what she likes...") (i0138 P1). An "also" has been taken in as a "rather" (S2). Ibuki, who has grown by taking in the good sides of others (i0021 P2), measures herself for a moment by a preference that was not stated. Romance is neither shown nor excluded by it (IXIS-C0040).
 
@@ -334,7 +334,7 @@ What she does say in V11 she says readily. Asked with the others what sort of id
 
 ### 10.4 Monaka
 
-A room at the head office is reserved for the White Stars. That it is thereby taken from others is shown at once, by a girl who is practising in it and is sent out (i0125–i0126). Six people look at her. Mimi finds it good that she gives it her all. Ibuki sees something else: 「…でも」「どこか苦しそう」 ("...But / somehow she seems to be in pain") (i0126 P5). The girl is Himukai Monaka (日向萌夏, ひむかいもなか), in her first year of middle school. She knows the names of all six, and asks to be allowed to learn from the seniors who were chosen (i0127–i0128). She sits by the wall. When Ritsu is chosen and all laugh, her smile has gone (i0131 P6). Then she is no longer there.
+A room at the head office is reserved for the White Stars. That it is thereby taken from others is shown at once, by a girl who is practising in it and is told to leave, since trainees are barred from it for a while (i0126 P6, i0127 P2). Six people look at her. Mimi finds it good that she gives it her all. Ibuki sees something else: 「…でも」「どこか苦しそう」 ("...But / somehow she seems to be in pain") (i0126 P5). The girl is Himukai Monaka (日向萌夏, ひむかいもなか), in her first year of middle school. She knows the names of all six, and asks to be allowed to learn from the seniors who were chosen (i0127–i0128). Nekota leaves the answer to the group: 「白星の好きに使っていいルールにゃ」 ("The rule is that the White Stars may use it as they like") (i0128 P7). Mimi and Ibuki agree first. Ritsu, not yet leader, agrees last and sets the one condition: 「ここで見聞きしたことは口外禁止だよ？」 ("What you see and hear here isn't to be told to anyone, all right?") (i0129 P1–P6). Monaka sits by the wall. When Ritsu is chosen and the others smile, the smile with which she had sat down (i0129 P8) has gone (i0131 P6). Then she is no longer there.
 
 Ritsu supposes that she had wanted to see dancing and that they had only talked, and she puts the fault on 私達 ("us") (i0139 P2). The reader sees a harder face. In another room Monaka dances alone. The laughing circle is set over her in the coarse grain that V11 uses for what is past, so that it is in her mind (i0139 P4; INFERENCE, HIGH). To two companions, older by their look, who come late from the train, one with a cup in her hand, she says: 「でもコーヒー買う暇はあるんですね」 ("But you had time to buy coffee, I see") (i0140 P4). In the evening she weeps on the bench, says 「大丈夫ですから」 ("I'm all right"), smiles and goes (i0145). The straight mouth after the smile only the reader sees.
 
@@ -354,7 +354,7 @@ The page lets this be known by degrees. An elderly woman calls her 「亜璃愛�
 
 What is new must be stated narrowly (IXIS-C0135). That Aria comes from a children's home was known to the reader and, from printed interviews, to several of those present (V04 i0059–i0060). She had told Anon of it herself (V06 i0033–i0036). New are the place and the act: she tells the whole group, unasked, on the spot. She tells the children the same at supper (i0142 P1). Over her soup she says in plain form, to nobody in particular: 「昔と変わらない」「葛念さんの味だ」 ("It hasn't changed. / It's Katsunen-san's taste") (i0141 P5). Before entrants and guests she speaks polite forms. The sentence without them belongs to the taste of her childhood.
 
-Why she takes the lower group there and why just now is not said. The simplest ground is practical, a hall and people whom she trusts; the woman has heard from Aria that she trusts these seven, too (i0134 P5). The chapter adds an arrangement. The upper group gets the flat of those who are about to begin, the lower the house from which Aria herself began. That this is meant as an honour, or as a lesson, is INFERENCE, LOW to MODERATE.
+Why she takes the lower group there and why just now is not said. The simplest ground is practical, a hall and people whom she trusts; the woman has heard from Aria that she trusts these seven, too (i0134 P5). One gain is worded, and it is the children's: 「あの子達にとっても良い刺激になります」 ("It will be a good stimulus for those children, too") (i0134 P5; Aria's by the tail, the temple woman's by the drawn mouths and the run of the sentence, UNRESOLVED). The chapter adds an arrangement. The upper group gets the flat of those who are about to begin, the lower the house from which Aria herself began. That this is meant as an honour, or as a lesson, is INFERENCE, LOW to MODERATE.
 
 <a id="s11-2"></a>
 
@@ -454,7 +454,7 @@ The second test concerns skill. Idols mime, says An, and asks Anon and Tsumugi f
 
 After each failure the charge changes. To help somebody who is falling is a matter of course (i0182 P1). To sing is their job, so they are idiots who can do nothing else (i0185 P1). When that falls too, nothing remains but the cry of what is the matter with them (i0187 P3). The tests are fair, and only the results are not accepted.
 
-Momoko, who comes along against her will, has seen from the start what counts. The filming was over, and the Black Stars still ran up the stairs: 「カメラがなくても走ってる」 ("They're running without a camera too") (i0177 P3). This plain sentence answers An's thesis before the first plan is carried out.
+Momoko, who comes along against her will, has seen from the start what counts. The filming was over, and the Black Stars still ran up the stairs: 「カメラがなくても走ってる」 ("They're running without a camera too") (i0177 P3). This plain sentence answers An's thesis before the first plan is carried out. An hears it and discounts it on the spot: 「体力つけるなんて基本のきでしょ？」 ("Building stamina is the most basic of basics, isn't it?") (i0177 P3). It is the first of her excuses, and it comes before any test.
 
 <a id="s13-3"></a>
 
@@ -537,7 +537,7 @@ Romance is neither shown nor needed for any of these lines. For Ibuki's towards 
 
 The new White group brings Mimi and Ibuki into one colour. It chooses its leader by acclamation and puts off its concept; it lives by the individual list even in its bedrooms. Its talk is easy, and what it makes of Ritsu's confession is not shown. The new Black group has what the White group lacks, a rule about its own dealings, and lacks what the White group has, the rank and the rooms.
 
-It would be too neat to say that the lower group is the truer one. Among the Black Stars Koyuki weeps alone; among the White Stars Mimi says to Ritsu what she had kept back at table. Ritsu tells four of her five companions what weighs on her, Mimi tells one, Koyuki none. At the side of each group stands an outsider. Monaka had come to learn from the chosen and leaves without a word. An comes to unmask them, and leaves with an answer that she does not admit.
+It would be too neat to say that the lower group is the truer one. Among the Black Stars Koyuki weeps alone; among the White Stars Mimi says to Ritsu what she had kept back at table. Ritsu tells four of her five companions what weighs on her, Mimi tells one, Koyuki none. At the side of each group stands an outsider. Monaka had asked to stay and learn from the chosen, and leaves without a word. An comes to unmask them, and leaves with an answer that she does not admit.
 
 <a id="s17"></a>
 
@@ -604,7 +604,7 @@ The one song that is drawn is sung for two children, out of a school book, witho
 
 S1's rival is adopted as a half: the streaks and stars are also the blow that falls on a child who had meant to expose somebody. Comedy and ability do not exclude each other.
 
-Monaka's dance is the opposite figure. She breaks off when six people see her, and dances on alone, small and without a face, with three notes drawn round her (i0126, i0139 P3). Ibuki sees pain in it and Mimi zeal. Neither speaks of whether she dances well.
+Monaka's dance is the opposite figure. She breaks off when Nekota calls out that trainees are barred from the room (i0126 P6), and later dances on alone, small and without a face, with three notes drawn round her (i0126, i0139 P3). Ibuki sees pain in it and Mimi zeal. Neither speaks of whether she dances well.
 
 <a id="s20"></a>
 
@@ -718,4 +718,4 @@ Open above all are the letter (IXIS-Q0098), Koyuki's tears (IXIS-Q0090), Monaka'
 
 ## 27. Ledger updates
 
-The [claim ledger](../IXIS_CLAIM_REVISION_LEDGER.md) receives claims IXIS-C0129 to IXIS-C0136, revisions IXIS-CR-0271 to IXIS-CR-0311, questions IXIS-Q0091 to IXIS-Q0101 and adjudications of earlier ones, predictions IXIS-PR-0128 to IXIS-PR-0134, and the adjudications of IXIS-PR-0122 to IXIS-PR-0128. Of these revisions IXIS-CR-0310 and IXIS-CR-0311 correct wordings of V07. Persons, directed edges, knowledge, forms and performances of V11 are recorded in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md) and the [form and performance ledger](../IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md).
+The [claim ledger](../IXIS_CLAIM_REVISION_LEDGER.md) receives claims IXIS-C0129 to IXIS-C0136, revisions IXIS-CR-0271 to IXIS-CR-0311, questions IXIS-Q0091 to IXIS-Q0101 and adjudications of earlier ones, predictions IXIS-PR-0128 to IXIS-PR-0134, and the adjudications of IXIS-PR-0122 to IXIS-PR-0128. Of these revisions IXIS-CR-0310 and IXIS-CR-0311 correct wordings of V07. An independent page check made at the V12 horizon corrected some wordings of this reading (IXIS-CR-0337 to IXIS-CR-0339). Persons, directed edges, knowledge, forms and performances of V11 are recorded in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md) and the [form and performance ledger](../IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md).
