@@ -1,6 +1,6 @@
 # Interactive
 
-[atlas.html](atlas.html) is the self-contained Interactive Ethical Atlas v4, generated from the [published dataset](../data/README.md). Download it and open the downloaded HTML file directly in a modern browser. No network fetch or local server is required; viewing its source on GitHub does not execute it. The same file will also be hosted at `https://deep-blue-zero.github.io/anime-manga-ln-games-analysis/pactrih/`, pending its first verified deployment.
+[atlas.html](atlas.html) is the self-contained Interactive Ethical Atlas v4, generated from the [published dataset](../data/README.md). Download it and open the downloaded HTML file directly in a modern browser. No network fetch or local server is required; viewing its source on GitHub does not execute it. The same file is also [hosted on GitHub Pages](https://deep-blue-zero.github.io/anime-manga-ln-games-analysis/pactrih/).
 
 It retains the ethics map, PCA projection, Ward k=8/10/12 color views, seven-axis Euclidean nearest neighbors, up to four selected-subject radar profiles, labels/search, unit filter, and circle/diamond/triangle markers for characters, factions, and historical agents. Long source/era labels wrap in the radar legend. Whole scores show as `5` and half points as `5.5`. The atlas has no filter, sort or histogram by score.
 
