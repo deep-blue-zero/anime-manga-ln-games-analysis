@@ -4,7 +4,7 @@ artifact_type: longitudinal_relationship_state_ledger
 scope: JP_LIGHT_NOVEL_V01-V12_PLUS_STORY_LOCAL_V06_5_AND_V08_5
 source_boundary: "Historical audited Japanese main V01-V11 plus story-local V06.5/V08.5; additive owner-approved V12 local witness dated 2026-10-22"
 analytical_generation: V2_REMEDIATION
-generation: V1.8_PERFORMED_WRITTEN_SEQUENCE
+generation: V1.9_V09_APOLOGY_PRECISION
 status: canonical
 release_state: mutable_active
 supersedes: []
@@ -205,6 +205,8 @@ V08.5 Unit 2 revises **reader knowledge**, not contemporaneous actor knowledge: 
 Hinami admits that she expected Tomozaki and Kikuchi's first conflict to be easy and allowed it as relationship practice. Tomozaki refuses the instrumentalization and suspends the regular sewing-room meetings. The pause costs him; therefore it is not evidence that the relation was merely imposed. It is an owned boundary precisely because the bond matters.
 
 Tomozaki then identifies the coaching project as a reproducibility experiment: Hinami shifted the player-controlled character from herself to a weak starting character in order to test whether her life method generalizes. Hinami does not deny the account and recognizes nanashi's insight. This **revises**, rather than cancels, earlier motive claims. Reproducibility is a central initiating structure; later competition, care, amusement, and attachment remain separately evidenced and need not be retroactively declared fake.
+
+After Tomozaki objects to the use of his life as proof, Hinami averts her gaze, recognizes his likely anger, and explicitly apologizes before leaving the sewing room. Tomozaki calls the apology unusual and remains hurt. This is a recipient-facing acknowledgment, not a completed repair, a demonstrated change of her method, or an apology for the separate V05 revenge. V09 `text/part0034.html` P283–298; [CRI §27](TOMOZAKI_CLAIM_REVISION_AND_EVIDENCE_INDEX.md#27-post-release-erratum--hinamis-v09-apology) records the retrospective correction to the frozen movement map.
 
 The Found-to-Jack change also exposes a shared-link dependency. Hinami reacts as if Tomozaki's character change threatens part of their relation and uses the released coaching time to practice. She says she can tolerate loneliness and does not want him to change her. Tomozaki's desire to reach her becomes his own goal, while the former teacher refuses that goal's jurisdiction.
 
@@ -1019,3 +1021,7 @@ R07 review returned to V11 `item/xhtml/p-0028.xhtml` P210–258. Section 6's ear
 ### V1.8 — 2026-11-04 — performed/written sequence clarification
 
 PRA-L01 clarifies the ambiguous §17.1 phrase “tries an Alcia/Sharif role-play and takes its challenge seriously.” The initial role-play supports the star remedy; the later written manuscript challenges it before Kikuchi requests suspension. See [CRI §26](TOMOZAKI_CLAIM_REVISION_AND_EVIDENCE_INDEX.md#26-post-release-erratum--performed-dialogue-and-later-written-critique) for fresh primary evidence, beforeimage and independent review. This is a bounded propagation clarification, with no new relationship, claim ID, model-core mechanism or source-facing edit.
+
+### V1.9 — 2026-12-29 — V09 apology coverage correction
+
+Section 5.1 Phase E now restores Hinami's direct apology to Tomozaki following his objection to instrumental coaching. V09 `text/part0034.html` P285–292 establishes the act; P295–298 establishes his continuing hurt. See [CRI §27](TOMOZAKI_CLAIM_REVISION_AND_EVIDENCE_INDEX.md#27-post-release-erratum--hinamis-v09-apology) for the locked witness, prior omission and interpretive limits. Preserve the historical V09 reading, all sixteen REL identities, prior release instances and the distinction between acknowledgment and complete repair.

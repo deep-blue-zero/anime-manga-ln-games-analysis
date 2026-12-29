@@ -5,7 +5,7 @@ scope: JP_LIGHT_NOVEL_V01-V12_PLUS_ROUTED_V06_5_AND_V08_5
 source_boundary: "Audited Japanese light-novel EPUB corpus: numbered main Volumes 01-12 plus story-locally routed Volumes 06.5 and 08.5"
 analytical_boundary: V12_PLUS_ROUTED_SUPPLEMENTS
 analytical_generation: V2_REMEDIATION
-generation: V1.6_POST_RELEASE_CHANNEL_PRECISION
+generation: V1.7_POST_RELEASE_V09_APOLOGY_PRECISION
 status: canonical
 release_state: mutable_active
 governing_method: ../00 Frameworks and Methods/TOMOZAKI_ANALYTICAL_METHOD.md
@@ -20,7 +20,7 @@ do_not_use_as_current_authority: false
 
 # Tomozaki — claim revision and evidence index through Volume 12
 
-Latest cumulative state: **V12** in §18, with dated retrospective precision in §§19–26. Section 26 overrides the performed/written shorthand in the preserved V12-C08 row; that row retains the frozen reading’s earlier formulation, not the current channel adjudication. The accepted V11/R01-R05 family, open-question, locator and gate records in §§5-17 remain historical; their earlier current labels do not override these amendments.
+Latest cumulative state: **V12** in §18, with dated retrospective precision in §§19–27. Section 26 overrides the performed/written shorthand in the preserved V12-C08 row; that row retains the frozen reading’s earlier formulation, not the current channel adjudication. Section 27 restores the directly attested V09 apology omitted by the frozen movement map; it does not change V09-C23’s inference class. The accepted V11/R01-R05 family, open-question, locator and gate records in §§5-17 remain historical; their earlier current labels do not override these amendments.
 
 ## 1. Responsibility and authority
 
@@ -1204,3 +1204,22 @@ The admitted V12 `item/xhtml/p-0013.xhtml` distinguishes the stages. P250–277 
 The current [Fumiya–Hinami dyad §11](../06%20Specialist%20Synthesis/TOMOZAKI_HINAMI_RELATIONSHIP_SYNTHESIS.md#11-v12-changes-the-offered-support-not-the-pasts-permissions) now replaces “Kikuchi's performed Alcia then challenges the author” with the two-stage account. REL §17.1 likewise clarifies “its challenge” as the later written Alcia's challenge. The accepted integrated §13/FS-C20/FS-L16, Kikuchi dyad §9, effort §80.1 and other checked thematic owners already distinguish the stages; no thesis rewrite follows. Current Kikuchi model KM10 refers to the simulation/method stop without assigning it to the earlier performance, so this finding establishes no model-core defect.
 
 The [post-release report](../08%20Audits%20and%20Manifests/TOMOZAKI_POST_RELEASE_AUDIT_REPORT.md) and [independent review](../08%20Audits%20and%20Manifests/TOMOZAKI_POST_RELEASE_AUDIT_REVIEW.md) retain the exact beforeimages, alternative reading, dependent-owner check and acceptance. This is a current-version erratum to the relevant fixed Edition 1 passage, not alteration or silent replacement of that released path-at-commit. No successor edition is recommended for this bounded residual propagation error. All prior §1–25 body bytes, source-facing records, prior failures and R10/R11 acceptance evidence remain preserved.
+
+## 27. Post-release erratum — Hinami's V09 apology
+
+**2026-12-29 — REVISE coverage; STRENGTHEN recipient-facing acknowledgment; PRESERVE the V09-C23 inference class, motive limits and incomplete repair.** [PACTRIH PR #1243](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1243) identified an apparent discrepancy between [the Hinami monograph §3.17](../04%20Character%20Analysis/Hinami%20Aoi/HINAMI_AOI_CHARACTER_MONOGRAPH.md#317-v09-efficient-repair-is-not-authority-over-the-people-being-repaired), which reports an apology, and [DR09 §4](../02%20Sequential%20Readings/TOMOZAKI_V09_DEEP_READING.md#4-v09-movement-and-evidence-map), whose coaching-motive row reports non-denial and recognition of nanashi's insight without mentioning the apology. These are not contradictory affirmative and negative claims. The sequential reading omitted an observed act, and several cumulative accounts inherited that omission.
+
+**Primary verification.** ChatGPT independently retrieved the admitted Japanese V09 EPUB, Drive witness `16LTaamXaorLJSXLyz_-TyFanr0KDOfIM`, and verified its SHA-256 as `5740b7a68999f70daee42fd9235d88d68d9911a73dc7c02e59658de49bcf334d`, matching the source lock. Member `text/part0034.html` SHA-256: `07082ca18e8cd0252acc348ed444803d7b2b720298da1a2f9e368aa1d16025e5`. Locators count every HTML `p` element (including empty/image paragraphs), reset per member; the member contains 344 paragraphs. The reviewed P225–305 window includes P239–280 (Tomozaki's inference and Hinami's response) and P283–298 (the confrontation, apology and immediate aftermath). The witness and member hashes were rechecked during correction preparation. No new narrative source, image, or translation witness is admitted.
+
+| Locator | Evidentiary finding |
+|---|---|
+| P279–280 | Hinami credits nanashi's insight; Tomozaki explicitly narrates her non-denial. This corroborates the inference, not every exclusive attribution of motive in his preceding speech. |
+| P285–287 | Tomozaki asks her to stop using his life to prove her method. Hinami looks away and down; she recognizes his likely anger. His suggestion of guilt is focalized interpretation, not direct access to her interior. |
+| P288–292 | The bell rings. Hinami says 「ごめんなさい」 (“I'm sorry”) before saying she will go ahead; Tomozaki explicitly calls it her apology and remarks how rarely he has heard her apologize. The adjacency to her departure does not support reducing the act to a mere leave-taking formula. |
+| P295–298 | Tomozaki experiences the shared room and memories as losing their meaning; his subsequent remark indicates that anger would have been easier. An apology occurred, but the scene does not show completed reconciliation or his acceptance of it as adequate repair. |
+
+**Current proposition and limit.** Hinami can acknowledge a recipient-facing interpersonal injury while retaining the broader proof system. The actual apology is direct conduct, distinguishable from her inferred guilt, the earlier V06 admission of revenge against Konno, and later voluntary disclosure. The act supports a bounded capacity for acknowledgment; it establishes neither comprehensive remorse, restitution, abandonment of the coaching method, a new shared rule, nor an apology to Tama or Konno for the V05 retaliation. A central reproducibility motive remains strongly corroborated but not an exhaustive reconstruction of Hinami's motives.
+
+**Propagation and preserved history.** The affected current routing is `CRI-HIN-002`, `CRI-REL-001`, `CRI-REL-004`, CS §7.3, REL §5.1 Phase E, the Fumiya–Hinami dyad's current disclosure and repair rows, and the current corpus map. The monograph §3.17/HA-E20/HA-P15 already reports the act and remains unchanged. The effort ledger §60 records the central motive within its narrower effort-regime responsibility; its inference, goal ownership and stopping-condition account remain valid. DR09 §4/§8, its prospective freezes and the fixed Edition 1 instances remain unchanged; the pre-erratum working versions are recoverable at `5102abc4b831cb586a64d80c52d9e1a809310d37`. The erratum adds no stable claim or question ID and does not change the 359/154 universe or the admitted V12 boundary. It provides source evidence for the PACTRIH assessor's separate review; it neither assigns a grade nor reopens a score.
+
+**Verification scope.** The bounded editorial review checks the new passage and affected current-state entries for named speaker, addressee, scene chronology, direct action versus focalized inference, and the limit on ethical repair. The brief Japanese quotation was inspected in the locked witness and translated here. No whole-volume reread, second independent primary-source review of this erratum, or new model validation is claimed. Author validation and integration remain separate.
