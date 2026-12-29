@@ -31,7 +31,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`fx-fighter-kurumi-chan`](characters/index/fx-fighter-kurumi-chan.md) | 8 |
 | [`genocidal-organ`](characters/index/genocidal-organ.md) | 8 |
 | [`genshin-impact`](characters/index/genshin-impact.md) | 1 |
-| [`girl-meets-rock`](characters/index/girl-meets-rock.md) | 11 |
+| [`girl-meets-rock`](characters/index/girl-meets-rock.md) | 14 |
 | [`girls-band-cry`](characters/index/girls-band-cry.md) | 16 |
 | [`haikyu`](characters/index/haikyu.md) | 23 |
 | [`harmony`](characters/index/harmony.md) | 6 |
@@ -173,6 +173,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Asuka Nishino](characters/index/chiramune.md#asuka-nishino) | Chiramune light novel | `chiramune:asuka-nishino@light-novel` | — |
 | [Asuka Tanaka](characters/index/sound-euphonium.md#asuka-tanaka) | Sound! Euphonium original novels | `sound-euphonium:asuka-tanaka@original-novels` | 田中あすか |
 | [Asumi Ogasawara](characters/index/kamakura-sho.md#asumi-ogasawara) | Original Japanese novel continuity | `kamakura-sho:asumi-ogasawara@original-novel` | おがさわら あすみ; 小笠原亜澄 |
+| [Ataru Noro](characters/index/girl-meets-rock.md#ataru-noro) | Japanese collected manga | `girl-meets-rock:ataru-noro@japanese-manga` | 野呂あたる; のろ あたる; Ataru Noro |
 | [Atsuko](characters/index/blue-archive.md#atsuko) | Blue Archive game | `blue-archive:atsuko@game` | — |
 | [August Samuel Wahlen](characters/index/legend-of-the-galactic-heroes.md#august-samuel-wahlen) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:august-samuel-wahlen@original-novels` | — |
 | [Augusta](characters/index/wuthering-waves.md#augusta) | Wuthering Waves game | `wuthering-waves:augusta@game` | — |
@@ -612,6 +613,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kazuhiko Hodaka](characters/index/birdie-wing.md#kazuhiko-hodaka) | Birdie Wing television anime | `birdie-wing:kazuhiko-hodaka@television-anime` | Kazuhiko Amawashi; カズヒコ・ホダカ; 天鷲一彦; 穂鷹一彦 |
 | [Kazuya Kinoshita](characters/index/rent-a-girlfriend.md#kazuya-kinoshita) | Main manga continuity | `rent-a-girlfriend:kazuya-kinoshita@manga` | — |
 | [Keele](characters/index/konosuba.md#keele) | Original light-novel continuity, scoped cohort monograph | `konosuba:keele@original-light-novel` | — |
+| [Keiichi Sashikawa](characters/index/girl-meets-rock.md#keiichi-sashikawa) | Japanese collected manga | `girl-meets-rock:keiichi-sashikawa@japanese-manga` | 指川啓一; さしかわ けいいち; Keiichi Sashikawa |
 | [Keith](characters/index/konosuba.md#keith) | Original light-novel continuity, bounded character study | `konosuba:keith@original-light-novel` | キース |
 | [Ken](characters/index/to-be-hero-x.md#ken) | To Be Hero X animated series | `to-be-hero-x:ken@animated-series` | 肯; Kěn |
 | [Kenjiro Toki](characters/index/a-sisters-all-you-need.md#kenjiro-toki) | A Sister's All You Need original light novels through Volume 6 | `a-sisters-all-you-need:kenjiro-toki@original-light-novels-v01-v06` | 土岐健次郎 |
@@ -1297,6 +1299,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Yuzu](characters/index/blue-archive.md#yuzu) | Blue Archive game | `blue-archive:yuzu@game` | — |
 | [Yuzuki Nanase](characters/index/chiramune.md#yuzuki-nanase) | Chiramune light novel | `chiramune:yuzuki-nanase@light-novel` | — |
 | [Yūki](characters/index/shiboyugi.md#yuuki) | Japanese light-novel continuity | `shiboyugi:yuuki@light-novel` | 反町友樹; 幽鬼; Sorimachi Yūki |
+| [Yūki Ōmichi](characters/index/girl-meets-rock.md#yuki-omichi) | Japanese collected manga | `girl-meets-rock:yuki-omichi@japanese-manga` | 大道優希; おおみち ゆうき; Yūki Ōmichi |
 | [Yūko](characters/index/chainsaw-man.md#yuko) | Japanese main manga | `chainsaw-man:yuko@japanese-manga` | ユウコ |
 | [Zac](characters/index/to-be-hero-x.md#zac) | To Be Hero X animated series | `to-be-hero-x:zac@animated-series` | 扎总; 阿扎先生; 阿扎 |
 | [Zaimokuza Yoshiteru](characters/index/oregairu.md#zaimokuza-yoshiteru) | Original Japanese light novels, mainline | `oregairu:zaimokuza-yoshiteru@original-light-novels` | 材木座義輝; ざいもくざ よしてる |
