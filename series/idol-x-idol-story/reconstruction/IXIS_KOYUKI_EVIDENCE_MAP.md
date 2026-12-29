@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_KOYUKI_EVIDENCE_MAP
 artifact_type: character_evidence_map
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Retrieval map of the observations that ground the model of Koyuki; no new findings"
 source_boundary: "Japanese collected volumes V01-V12"
@@ -76,7 +76,7 @@ The map lists the occasions on which the [model](IXIS_KOYUKI_MODEL_V12.md) rests
 | E39 | V09 i0162 | Karin takes the marks on herself | Karin | K3 J | 「ううん」 ("No"); the best stage so far | DS | R10 | – |
 | E40 | V11 i0025–i0026 | Tenth; praised; then: her look seems turned on herself | Aria, all | K4 J | Small smile; to the diagnosis a drop and silence; "yes" to the task | DB, DS | R01 | – |
 | E41 | V11 i0162–i0164 | Shall they look at the vote? | Urara, Karin, Hibana | K4 W | Eyes down, hand at the sleeve; then 「最下位でも受け止める覚悟はあるつもり」 ("I mean to be ready to take it, even if I'm last"); thanks Urara | DB, DS | R06, R07, R03, R02 | Hears a rule for all as one for her |
-| E42 | V11 i0191 | The dance does not come together | Karin, Urara, Hibana | K4 W | 「ごめん」 ("Sorry"), forced smile, goes out; weeps, as she believes alone | DS, DB | R02, R03 | No ground given |
+| E42 | V11 i0191 | The dance does not come together | Karin, Urara, Hibana | K4 W | 「ごめん」 ("Sorry"), forced smile, goes out; weeps, as she believes alone | DS, DB | R02, R03 | She names only a breath of fresh air; the ground of the tears is not given |
 | E43 | V12 i0033–i0035 | Fourteenth, read out in the group | the six | K4 J | A drop, a glance at Hibana, silence | DB | R01, R06 | – |
 | E44 | V12 i0036–i0038 | Hibana asks for her faults | Hibana | K4 O | Agrees that one of them will go; cannot tell a fault, praises; her smile fades when it is taken for an answer | DS, DB | R10, R02 | What the fading means: INF, MODERATE |
 | E45 | V12 i0038 P7–i0040 P2 | The same talk | Hibana | K4 O | 「私も教えて欲しい」 ("I want to be told too"); bars praise; told 「暗い」 ("You're gloomy"): no defence | DS, DB | R13, R01 | One occasion |

@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: IXIS-G1
-version: "1.7"
+version: "1.8"
 status: canonical
 authority_scope: "One-lane idol-manga longitudinal architecture and derived-use contract, stabilized at sequential completion"
 source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
@@ -143,7 +143,7 @@ At V12 the gates up to and including specialist readiness are passed: [sequentia
 
 ## 7. Reconstruction pathway and evaluation
 
-The [generic reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) §§9–12 and 14–18 are adopted for model structure, dimension crosswalk and validation. Local constraints below are additional. Eighteen persons have a [prediction register](reconstruction/IXIS_MIMI_PREDICTION_REGISTER_V10.md) at the horizon of V10, written from a packet without V11 and V12 and committed before the test. Each of these persons now has an evidence map, a bounded model at V12 and a validation record, which holds the outcome of that test and an audit of every rule. Rules changed after the test are untested in their present wording. No capability is graded here.
+The [generic reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) §§9–12 and 14–18 are adopted for model structure, dimension crosswalk and validation. Local constraints below are additional. Eighteen persons have a [prediction register](reconstruction/IXIS_MIMI_PREDICTION_REGISTER_V10.md) at the horizon of V10, written from a packet without V11 and V12 and committed before the test. Each of these persons now has an evidence map, a bounded model at V12 and a validation record, which holds the outcome of that test and an audit of every rule. Rules changed after the test are untested in their present wording. The [coverage record](reconstruction/IXIS_RECONSTRUCTION_COVERAGE.md) brings the eighteen results together, names the limits of the test and the changes made after it, and says for whom and for what no model exists: three persons with a portrait, seventeen with a deferred qualification, and sound, song, dance, romance and unshown life for everybody. No capability is graded here.
 
 Capture per subject and state: volume/witness/scene or strip horizon, situation and stakes, interlocutor or audience, stage or offstage context, speech, behavior, inner presentation, report, observer role and inference, knowledge state, locator, reading and claim route, Japanese status, counterevidence and limits. Comic rendering and stage presentation are observation channels, not direct mind access. Ordinary contexts, negative-evidence opportunity and directional conditioning are represented or identified as gaps.
 
@@ -175,6 +175,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 1.5 | 2026-12-29 | State of production only: ten portraits and Studies 2 and 3 accepted and linked, the acceptance record placed under `audits/`. No duty, dimension, study or gate changed. |
 | 1.6 | 2026-12-29 | State of production only: the eleven other portraits and Studies 1 and 4 accepted and linked, the gate of studies passed. The person ledger divided into two files for its size; no row was lost, and wording changed only where the table of corrections (IXIS-PCR) says so. No duty, dimension, study or gate changed. |
 | 1.7 | 2026-12-29 | State of production only: the portraits and studies compared with one another, with the reconciliation and with the entries of the ledgers; gate of convergence passed ([record](audits/IXIS_CONVERGENCE_RECORD.md)). The sentence of §4 on thin homes brought up to date. No duty, dimension, study or gate changed. |
+| 1.8 | 2026-12-29 | State of production only: §7 names the eighteen tested models and links the [coverage record](reconstruction/IXIS_RECONSTRUCTION_COVERAGE.md). Synthesis stays the next gate. No duty, dimension, study or gate changed. |
 
 ## 9. Execution and retrieval
 

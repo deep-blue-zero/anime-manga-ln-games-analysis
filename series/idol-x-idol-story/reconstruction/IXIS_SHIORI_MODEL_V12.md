@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SHIORI_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-model_version: "1.0"
+model_version: "1.1"
 status: canonical
 authority_scope: "Bounded operational model; no new findings on the work"
 subject: "宝龍紫織 (Horyu Shiori), IXIS-P0022"
@@ -37,7 +37,7 @@ The largest uncertainty lies behind the calm: V11 and V12 give no thought of her
 
 The class is **bounded** because the work shows her from outside. She is still in the contest, seventh in the judges' last list (V11 i0022) and third in the viewers' last count (V12 i0178).
 
-The [evidence map](IXIS_SHIORI_EVIDENCE_MAP.md) holds rows SH01–SH63. Eleven pages were inspected directly; the rest relies on page notes and readings. Interpretation belongs to the [portrait](../studies/IXIS_SHIORI_MONOGRAPH.md).
+The [evidence map](IXIS_SHIORI_EVIDENCE_MAP.md) holds rows SH01–SH66. Eleven pages were inspected directly; the rest relies on page notes and readings. Interpretation belongs to the [portrait](../studies/IXIS_SHIORI_MONOGRAPH.md).
 
 Headings 3, 5, 6 and 10 are omitted: the rules carry what the evidence allows on them, the map (section 5) ordinary life.
 
@@ -99,7 +99,7 @@ The bout changed what she names as the aim of a performance (INFERENCE, MODERATE
 - **Applicability and trigger.** S0 and, at small cost, S1; success would require ignoring the music or the spectators. **Appraisal.** A performance has to do what the music asks (stated, V06 i0105).
 - **Expected.** A mild apology or none, the position held, the loss accepted.
 - **Overrides.** None is shown. Her parents' burden (V06 i0107 P1) ends what she asks of them, not the measure.
-- **Evidence and alternatives.** SH05, SH24–SH25, SH61 (votes against the majority). Limit: SH62, a planned effect that suits the song. Rival: a principle found once she had begun to lose (SH15).
+- **Evidence and alternatives.** SH05, SH24–SH25, SH61, SH64 (votes against the majority). Limit: SH62, a planned effect that suits the song. Rival: a principle found once she had begun to lose (SH15).
 - **Disconfirmation.** She spoils the mood of a song for a mark she could do without.
 - **Status.** T03 kept, untested; V12 i0186 is a judgment on the old event, not a second one. CANDIDATE_POLICY; MODERATE for the skater, LOW to MODERATE for the idol, D2.
 
@@ -146,7 +146,7 @@ The bout changed what she names as the aim of a performance (INFERENCE, MODERATE
 
 The strongest rival needs no principle: she is easy because winning never mattered to her (so a friend, V06 i0106 P5). It explains R03 as well as this model, but less well a promise broken for the music and a month of hard learning. For the idol it is undecided: the contest has not yet asked her to choose.
 
-The model departs from the portrait in one point. The latter has her admire and thank when placed low. She thanks in S0 and S1 (V06 i0106 P3; V05 i0108 P3), but in V11 only assents; admiration in defeat is shown at the lost bout and, as applause, at her last competition (V06 i0104). R03 is therefore narrower. The portrait's thesis is no premise of any rule.
+On conduct when placed low the model and the corrected portrait agree. She thanks in S0 and S1 (V06 i0106 P3; V05 i0108 P3), and in V11 only assents; admiration in defeat is shown at the lost bout and, as applause, at her last competition (V06 i0104). R03 is kept as narrow as that. The portrait's thesis is no premise of any rule.
 
 ## 12. Known Limits and Abstention Conditions
 
@@ -156,4 +156,4 @@ The model departs from the portrait in one point. The latter has her admire and 
 
 ## 13. Validation and Revision History
 
-The [register at V10](IXIS_SHIORI_PREDICTION_REGISTER_V10.md) was frozen before its author opened V11 and V12; by instruction, checked by log, not technically sealed. The [validation record](IXIS_SHIORI_VALIDATION.md) finds four of six predictions with an opportunity: P02 and P06 supported, on one broadcast; P01 and P03 partly; none contradicted. Each change to T01–T05 stands under its rule; R06 is new. "Untested" means changed after the test or without occasion in it.
+The [register at V10](IXIS_SHIORI_PREDICTION_REGISTER_V10.md) was frozen before its author opened V11 and V12; by instruction, checked by log, not technically sealed. The [validation record](IXIS_SHIORI_VALIDATION.md) finds four of six predictions with an opportunity: P02 and P06 supported, on one broadcast; P01 and P03 partly; none contradicted. Each change to T01–T05 stands under its rule; R06 is new. Version 1.1 changes no rule. "Untested" means changed after the test or without occasion in it.

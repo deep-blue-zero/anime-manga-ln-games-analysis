@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_KAEDE_VALIDATION
 artifact_type: model_validation_record
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Test of one frozen prediction register against V11–V12; no literary findings"
 source_boundary: "Japanese collected edition: V11 and V12 for the test, page notes of V01–V12 for the fidelity audit"
@@ -136,3 +136,5 @@ No rule stands at NEEDS_TARGETED_SOURCE_REVIEW or INSUFFICIENT_EVIDENCE. Rules t
 **Editorial check.** Sampled: sections 1, 3, 7 and 11 to 13. The thirteen headings are present and in order, quotations are glossed, persons are named, and the class limit is kept: no rule claims an inner appraisal. No rule conflicts with the [portrait](../studies/IXIS_KAEDE_MONOGRAPH.md).
 
 **Open.** Whether the pact of V08 was meant, what Kaede now thinks of Karin's singing, and how she would meet a harsh rule announced to her after V07 remain untested. The audit shows that the model follows its sources. It does not validate its forecasts.
+
+**After acceptance.** Section 11 of the model now says that Kaede lets Karin's debut stand *as part of the return*, in agreement with V08 i0012 P5 and row KD43, and the line on T07 in section 13 calls the trigger of R08 reworded. These edits were read by the integrator of the project and not by the tester. No outcome and no verdict of this record is changed.

@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_MIMI_EVIDENCE_MAP
 artifact_type: character_evidence_map
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 subject: "Nagisa Mimi (渚美海), IXIS-P0001"
 analysis_subject_id: null
@@ -39,7 +39,7 @@ This map lists the occasions on which the [operational model](IXIS_MIMI_MODEL_V1
 | E07 | V01 i0195 P1, i0197 P1 | Sixteen must rank themselves; whoever judges will be hated | All entrants | S2 | Proposes one judge, hears what a losing part that is, 「私がやる」 ("I'll do it") | SPEECH | R04, R12 | The stake is hers, not a companion's |
 | E08 | V02 i0077 P2–i0078 P2 | Asked how she came to singing | Koyuki | S2 | Liking since childhood; 「これしか頑張れるものがなかったんだ」 ("This was the only thing I could work hard at") | SELF_REPORT | R08 | Koyuki's hurt at the talk escapes her (C02) |
 | E09 | V02 i0090 P5–i0091 P1 | Black is to be split and has no goal | Three team-mates, all | S2 | 「絶対に1位を取ってみせる!」 ("We will take first place, you'll see!"), nobody asked before | SPEECH | R04* | Under the clock and provoked |
-| E10 | V02 i0136–i0140 | Suzu, seventeen, sits exhausted and apart after a low rank | Suzu | S2 | Sits down, tells of her own giving up: 「でもそれで納得できる?」「私はできなかった」 ("But can you be content with that? / I couldn't") | SPEECH, ACT | R01 | Her reading of the cause is partly wrong |
+| E10 | V02 i0136–i0140 | Suzu, sixteen, sits exhausted and apart after a low rank | Suzu | S2 | Sits down, tells of her own giving up: 「でもそれで納得できる?」「私はできなかった」 ("But can you be content with that? / I couldn't") | SPEECH, ACT | R01 | Her reading of the cause is partly wrong |
 | E11 | V03 i0036–i0039 | Ibuki hears how well Mimi's team does, and looks away | Ibuki | S2 | 「どうかした?」「なんでも聞くよ」 ("Is something the matter? / I'll listen to anything"); later 「依吹ならなんて言ってもらいたかった?」 ("What would you have wanted to be told, Ibuki?") | SPEECH | R02, R01 | No crisis; the one she knows best |
 | E12 | V03 i0058, i0061, i0118–i0119 | Overhears Karin at odds with her mother just before the stage | Karin and team; later her own | S2 | Runs after them with a comic 「がんばー!」 ("Go for iiit!"); nobody is told what she heard | SPEECH, ACT | R10 | That anyone asks her is not shown |
 | E13 | V03 i0126 P1, i0134 P2, i0140 | Tsumugi's voice may fail in the final song | Koyuki; then Tsumugi | S2 | Prepares a version without her and proposes 「3人で歌おう」 ("Let's sing as three"); Tsumugi refuses and is let sing | SPEECH, ACT | R03 | Over the other's head |

@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SHURI_VALIDATION
 artifact_type: model_validation_record
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Outcomes of the predictions frozen for Toma Shuri at V10, tested on V11-V12, and the later audit of her model; no literary authority"
 source_boundary: "Readings, page notes and native pages of V11-V12; the frozen register of V10"
@@ -147,3 +147,5 @@ A third change, V08 i0116 without Aria's order, now ends in an abstention instea
 **Portrait.** No contradiction in fact. The model divides differently what the portrait joins as cases of a friend who is low, and says so in its section 11.
 
 **What stays open.** R01, R04 and the objection in R02 met no opportunity; R03, R06, R09, R10 and the clauses added elsewhere were shaped with V11-V12 in view. All of them need material after V12 for a real test. The model describes a small, quiet share of the page; where it is silent, the evidence is silent too.
+
+**After acceptance.** The two references are complete: section 1 of the model names V12 i0004, and section 9 cites occasion E37. The rule column of the map was brought into line with the model. The portrait now says that she introduces herself in a live broadcast and no longer that she opens it. These edits were read by the integrator of the project and not by the tester. No outcome and no verdict of this record is changed.

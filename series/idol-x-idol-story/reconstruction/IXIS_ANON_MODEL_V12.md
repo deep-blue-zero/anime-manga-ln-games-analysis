@@ -4,8 +4,8 @@ series: idol-x-idol-story
 artifact_id: IXIS_ANON_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-version: "1.2"
-model_version: "1.2"
+version: "1.3"
+model_version: "1.3"
 status: canonical
 subject: "Kotomori Anon (琴森愛音)"
 subject_key: IXIS-P0023
@@ -492,7 +492,7 @@ What others feel is named only where a page shows it.
 
 **Adverse cases.** C1 stands against R08, C4 against privacy in R04, C7 against R11. C11 shows that company is no constant need. Because of C6, R03 and R09 except Aria and an exact order.
 
-**Relation to the portrait.** The model contradicts it on no event. It divides what the portrait's section 13 calls one constant response to authority: a shouted rule is played with (R09), a duty without ground argued with (R10), Aria's reproof taken (R03). Where the portrait says that Hitoe had doubted her, the model follows the reading of V03: the words themselves were most probably a self-reproach (E26).
+**Relation to the portrait.** The model contradicts it on no event. It divides what the portrait's section 13 calls one constant response to authority: a shouted rule is played with (R09), a duty without ground argued with (R10), Aria's reproof taken (R03). Both take Hitoe's words in V03 as most probably a self-reproach (E26).
 
 ## 12. Known Limits and Abstention Conditions
 
@@ -542,3 +542,4 @@ What others feel is named only where a page shows it.
 | 1.0 | 2026-12-29 | Built from V01–V12 after the held-out test |
 | 1.1 | 2026-12-29 | After the fidelity audit: cue of R12 corrected; adverse cases added to R06 to R08 and R14; confidence lowered in R04, R07 to R10, R14 |
 | 1.2 | 2026-12-29 | Wording only: R07 in section 11, L13 in section 2 |
+| 1.3 | 2026-12-29 | One sentence on the portrait in section 11 |

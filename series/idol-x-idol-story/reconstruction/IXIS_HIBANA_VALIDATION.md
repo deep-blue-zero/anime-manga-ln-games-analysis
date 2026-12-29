@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_HIBANA_VALIDATION
 artifact_type: model_validation_record
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 subject: "Akagiri Hibana (赤桐火花)"
 state: "Hibana@V10, tested on V11–V12"
@@ -140,3 +140,5 @@ Three rules pass and ten pass with a bound. None was left for further source rev
 **Quotations, form and portrait.** All quotations of model and map were found in the page notes at a cited page. The thirteen headings and the rule labels are complete. The model declares where it departs from the portrait, in separating the hand from the question.
 
 **Limits of this audit.** Several mended sentences follow wording proposed by the auditor; for these the recheck is no independent judgement. A fifteenth native page, V11 i0191, was opened for the audit; other locators were checked against the page notes. During the audit the reason given under P04 and the rows T03 and T05 in section 5 were made more exact, and point 2 in section 4 was completed. No outcome changed.
+
+**After acceptance.** After the last look of the tester six wordings in sections 1 to 3, 10 and 13 of the model were shortened, to keep it within its size. No rule, status or locator was touched. These edits were read by the integrator of the project and not by the tester. No outcome and no verdict of this record is changed.

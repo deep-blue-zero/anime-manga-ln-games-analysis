@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_MIMI_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Portrait of Nagisa Mimi (IXIS-P0001) from the complete Japanese collected volumes V01 to V12, at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -94,7 +94,7 @@ Is she simply right about herself? This portrait cannot decide it. Aria had felt
 
 ### 3.4 Why politeness is not enough
 
-The view that this is manners has good evidence. Mimi is a Japanese woman of twenty-two among colleagues, juniors and employers; "it's only for now" is what one says; and several of her disclaimers come with a laugh. Three facts stand against it as the main account. The discount stands in thought, where there is nobody to be polite to (V01 i0044 P2, i0118 P4, i0179 P2). It appears where good manners would ask for something else: before Ibuki, who has asked whether she is unhappy, the courteous answer would be that nothing is wrong; she has just given that answer (V12 i0071 P4) and now takes it back (i0073 P2). And it costs her something even in hiding. In a cubicle she reads a page of fond comments on a photograph of herself, one of which praises her for keeping herself inconspicuous, and puts a fist to her breast: 「ズキ…」 (the sound of a pang, V12 i0063 P5). Politeness shapes how the estimate is spoken. It does not account for its being there.
+The view that this is manners has good evidence. Mimi is a Japanese woman of twenty-two among colleagues, juniors and employers; "it's only for now" is what one says; and several of her disclaimers come with a laugh. Three facts stand against it as the main account. The discount stands in thought, where there is nobody to be polite to (V01 i0044 P2–P4, i0179 P2). It appears where good manners would ask for something else: before Ibuki, who has asked whether she is unhappy, the courteous answer would be that nothing is wrong; she has just given that answer (V12 i0071 P4) and now takes it back (i0073 P2). And it costs her something even in hiding. In a cubicle she reads a page of fond comments on a photograph of herself, one of which praises her for keeping herself inconspicuous, and puts a fist to her breast: 「ズキ…」 (the sound of a pang, V12 i0063 P5). Politeness shapes how the estimate is spoken. It does not account for its being there.
 
 <a id="s4"></a>
 
@@ -312,7 +312,7 @@ Three kinds of page would decide more than any argument: Mimi speaking of the ph
 
 ## 13. What she would probably do
 
-The profile holds for Mimi near the end of V12: a White Star, first in the vote, living with five team-mates and without a performance since V10. It extrapolates from shown conduct; no model of her exists or is claimed.
+The profile holds for Mimi near the end of V12: a White Star, first in the vote, living with five team-mates and without a performance since V10. It extrapolates from shown conduct. The [operational model](../reconstruction/IXIS_MIMI_MODEL_V12.md) is a separate document and does not certify it.
 
 | Situation | What she is likely to see in it | Likely conduct | What would change it | Support |
 | --- | --- | --- | --- | --- |

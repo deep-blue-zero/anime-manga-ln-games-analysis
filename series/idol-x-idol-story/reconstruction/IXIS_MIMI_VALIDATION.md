@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_MIMI_VALIDATION
 artifact_type: model_validation_record
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Outcome of one held-out test of the V10 register and audit of the model built after it; no findings about the work"
 source_boundary: "Predictions from V01–V10; test on V11–V12"
@@ -123,3 +123,5 @@ The tester of sections 1 to 5 read the [model](IXIS_MIMI_MODEL_V12.md) and its [
 **Form, portrait, quotations.** The thirteen headings, the eight labels of every rule, the front matter and the crosswalk are complete, and the profile can be read without record numbers. No dialogue is invented, and no romance or sound is modeled. Departures from the portrait are named in the model's section 11. All Japanese quotations of model and map were found by script on the pages cited.
 
 **Open.** One sentence of the model's section 3 gives the liking since childhood as her account of why she *keeps going*; at V02 i0077–i0078 she was asked why she had wanted to become an idol. The limits of a single tester (§4) hold for this audit, too.
+
+**After acceptance.** The sentence left open above now says that Mimi, asked why she had wanted to be an idol, names a liking since childhood. In the model's section 5 the clause on listeners now speaks of the companions concerned. These edits were read by the integrator of the project and not by the tester. No outcome and no verdict of this record is changed.

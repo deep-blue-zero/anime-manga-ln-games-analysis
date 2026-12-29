@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SHURI_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Portrait of Toma Shuri at V12 i0197, for later synthesis and for the assessment of her reconstruction"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -174,7 +174,7 @@ Shuri has no second character for the public. The sheet, the film and the stage 
 
 Five posts on the programme's account are signed by her. She is for a Japanese breakfast (V02 i0144). She reports Ibuki's excitement over Mimi's performance (V03 i0168) and shows Ibuki's glasses (V04 i0170). In V09 she writes of Suzu that 「中間審査の後からマルちゃん少し凛々しくなった気がします」 ("since the interim I feel Maru-chan has become a little more gallant") (V09 i0028). Before the last stage of the third assessment she notes that everybody is kind and behaves as usual, and vows: 「マルと２人で絶対良いステージにしてみせます」 ("Together with Maru I'll make it a good stage, no matter what") (V10 i0146). Four of the five are mainly about others. The post on Suzu comes from one who had read the letter and very likely answered it, and who therefore knew of the want of confidence. In practice Suzu is still frightened. Whether Shuri saw the fright of that hour is not shown; she proposes a rest and hesitates before she agrees to go on (V09 i0008 P3–i0009 P2).
 
-As public material she is a difficulty. The editors of the programme find too little that they can cut (V11 i0016 P4). When Aria tells her so, together with a first place, Shuri answers with a flush that she will work at talking too. From then on she does speak up a little more. She is the first to propose a leader, gives verdicts on a dance unasked and opens a live broadcast with 「シュリです」 ("I'm Shuri") (V12 i0132 P1). To call this an answer to Aria is INFERENCE, MODERATE. A simpler ground is that she now lives in a small settled group. Her places are unlike in the separate orders: first on the judges' list (V11 i0015), tenth of sixteen in the viewers' vote on the camp (V11 i0053), tenth of sixteen and later fifth of thirteen in the live vote (V12 i0034, i0178). They measure different things and are not joined here. She says nothing of any of them on a page read.
+As public material she is a difficulty. The editors of the programme find too little that they can cut (V11 i0016 P4). When Aria tells her so, together with a first place, Shuri answers with a flush that she will work at talking too. From then on she does speak up a little more. She is the first to propose a leader, gives verdicts on a dance unasked and introduces herself in a live broadcast with 「シュリです」 ("I'm Shuri") (V12 i0132 P1). To call this an answer to Aria is INFERENCE, MODERATE. A simpler ground is that she now lives in a small settled group. Her places are unlike in the separate orders: first on the judges' list (V11 i0015), tenth of sixteen in the viewers' vote on the camp (V11 i0053), tenth of sixteen and later fifth of thirteen in the live vote (V12 i0034, i0178). They measure different things and are not joined here. She says nothing of any of them on a page read.
 
 <a id="s11"></a>
 

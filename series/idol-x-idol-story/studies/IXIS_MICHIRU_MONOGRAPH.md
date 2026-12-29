@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_MICHIRU_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Portrait of Aoi Michiru at the boundary V12 i0197: circumstances, history, judgement, relationships, speech, ordinary life, abilities, public roles, change, knowledge, conditional conduct and the limits of each"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -280,7 +280,7 @@ V12 brings her back in talk. On a golf course Nishiki tells the head of the firm
 
 ## 13. Likely conduct in given situations
 
-What follows is reasoned expectation from the pages. It is no operational model, and none is claimed to exist. Unless a row says otherwise it holds for Michiru after the beach, with people who have some acquaintance with her.
+What follows is reasoned expectation from the pages. It is no operational model; that is a [separate document](../reconstruction/IXIS_MICHIRU_MODEL_V12.md), which does not certify it. Unless a row says otherwise it holds for Michiru after the beach, with people who have some acquaintance with her.
 
 | Situation | What she is likely to see in it | Likely conduct | What would change it | Support |
 |---|---|---|---|---|

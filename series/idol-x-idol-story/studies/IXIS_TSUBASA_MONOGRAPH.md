@@ -5,7 +5,7 @@ artifact_id: IXIS_TSUBASA_MONOGRAPH
 artifact_type: character_monograph
 subject_key: IXIS-P0034
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Independently usable portrait of Otoboshi Tsubasa within V01 to V12"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -202,7 +202,7 @@ In V05 he goes on: 「アイドルを目指すような自尊心の高い子供�
 
 In V12 Karasu brings the result for which he has been paid. Aria's mother, he says, was Tendō Ai, the star who made the firm; and when Tsubasa asks what he is driving at, he adds that Tendō's manager was Otoboshi Tetsurō (V12 i0018–i0024). The hint is that the father is Aria's father by blood.
 
-He had wanted something against her birth, and here is a scandal, if he cares to use it. He is on his feet before he can have weighed it: 「おまえ！」「それは父への侮辱だぞ!!」 ("You! / That is an insult to my father!!", V12 i0024 P2). He attacks the evidence, with an argument from Aria's memory of the star's face that refutes nothing (i0025 P1), says that the matter is closed, promises the man his pay and throws him out (i0025 P4–P5).
+He had wanted something against her birth, and here is a scandal, if he cares to use it. When the manager is named he is on his feet at once: 「おまえ！」「それは父への侮辱だぞ!!」 ("You! / That is an insult to my father!!", V12 i0024 P2). How far he had seen it coming is open. Karasu's word that one wonders about the father has made him ask what the man is driving at (V12 i0023 P5–P6), and Karasu says afterwards that the thought of his father had already crossed his face (i0026 P4). He attacks the evidence, with an argument from Aria's memory of the star's face that refutes nothing (i0025 P1), says that the matter is closed, promises the man his pay and throws him out (i0025 P4–P5).
 
 Until then he has been unusually exact. He has asked for proof beyond 「ありふれた名前の一致」 ("the coincidence of a commonplace name", V12 i0019 P2) and for an explanation of the surname (i0023 P1), against his own advantage. His doubt is fair: Karasu admits to his colleague that no convincing proof has ever come out (i0027 P1).
 

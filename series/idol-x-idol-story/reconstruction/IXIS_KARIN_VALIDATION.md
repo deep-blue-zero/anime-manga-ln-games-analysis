@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_KARIN_VALIDATION
 artifact_type: model_validation_record
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Adjudication of the V10 prediction register for Karin against V11 and V12, and audit of the model built afterwards; no literary findings"
 subject: "Kokonoe Karin (九重華鈴), IXIS-P0016"
@@ -142,3 +142,5 @@ No rule is left at NEEDS_TARGETED_SOURCE_REVIEW or INSUFFICIENT_EVIDENCE. R14 st
 **Form.** Thirteen headings, eight labelled paragraphs in each of fourteen rules, all cited E, C and O numbers present in the map. A script found every Japanese quotation of model and map in the page notes or readings, and none on a page other than those cited. The model differs from the portrait on plain thanks and on あなた, and says so.
 
 **Open.** Whether the release of V09 lasts, a private talk with Kaede, plain thanks from an equal, conduct on a stage as leader, and every rule marked untested need pages after V12.
+
+**After acceptance.** The portrait has been corrected on あなた and now calls it her ordinary word. The model (version 1.1) differs from it on plain thanks alone. No outcome and no verdict of this record is changed.

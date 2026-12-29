@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SHIORI_EVIDENCE_MAP
 artifact_type: character_evidence_map
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Observations that ground the bounded operational model of Shiori; interpretation stays with the readings, ledgers and portrait"
 subject: "宝龍紫織 (Horyu Shiori), IXIS-P0022"
@@ -84,7 +84,8 @@ One row is one occasion. A post or a later talk about the same occasion does not
 | SH38 † | V11 i0191 P7, i0192 P2–P6, i0193 P1–P2 | Koyuki weeps alone; An watches | An, Momoko | S2 | Covers An's eyes, 「見ちゃダメ〜」 ("No looking~"); 「だって嫌いになる理由を探してるように見えるんだもん」 ("But you look as if you were hunting for a reason to dislike"); 「小雪ちゃんのこと嫌ってほしくないもん〜」 ("I don't want you to dislike Koyuki-chan~") | DS, DB | R06, R02, R01 | Holds on though An cries 「はなして！」 ("Let go!"); does not go to Koyuki |
 | SH39 † | V12 i0189 P3–P4 | Hibana weeps on the air | Hibana, viewers | S2 | Lips part, she leans over, hand on Hibana's back: 「ううん大丈夫だよ」 ("No, it's all right") | DS, DB | R05 | Plain comfort, no joke |
 | SH40 † | V12 i0191 P1–P3 | Hibana is ashamed that tears brought viewers | Hibana | S2 | Reads out support; 「そんなこと誰も思ってないよ〜」 ("Nobody thinks that~") | DS | R05, R01 | General reassurance; the council's rule is not discussed |
-| SH61 | V04 i0157 P1; V05 i0061 P3 | Shows of hands: Mimi or Yuri for the fourth song | White Stars, both singers | S1 | Alone for Mimi in V04, with Suzu against four in V05 | DB | R04 | Read by the side of the arm, MODERATE to HIGH; a vote costs her little |
+| SH61 | V04 i0157 P1 | First show of hands: Mimi or Yuri for the fourth song | White Stars, both singers | S1 | Raises her arm for Mimi, alone against five | DB | R04 | Read by the side of the arm, MODERATE to HIGH; a vote costs her little |
+| SH64 | V05 i0061 P3 | A later show of hands on the same question | White Stars, both singers | S1 | Raises her arm for Mimi, with Suzu against four | DB | R04 | As for SH61; her reason is given afterwards, SH05 |
 | SH62 | V09 i0111 P2–P5, i0112 | Final of the third assessment, her last shown stage | Jury, crew | S2 | A turning jump, planned as play and approved by the trainer Takeyama; open smile at the landing | DB, OS | R04, R05 | The team had wondered whether it was too calculated: an effect that suits the song is no breach of her measure |
 | SH63 | V05 i0071 P4, i0073 P4 | Night; Hibana fears a run of losses and sighs that it is hard | Hibana | S1 | First tells of her own flight, unasked; later only 「うん」 ("Yes") | DS | R05 | Same talk as SH08; no counsel given |
 
@@ -118,7 +119,9 @@ These rows come from moments without a jury or a decision. They show whether eas
 | SH57 † | V11 i0068 P1 | Sits smiling on a stool while others cook; Nekota wonders whether she cannot | DB, OS |
 | SH58 † | V11 i0111 P8 | Where will they lodge? Others guess at poor places, she says 「アリアさんのお家〜」 ("Aria-san's home~") | DS |
 | SH59 † | V11 i0156 P4 | Tells the White Stars cheerfully of cleaning duty: 「自分達で掃除しなさいって〜」 ("we're told to clean them ourselves~") | DS |
-| SH60 † | V11 i0170; V12 i0144, i0196 | Arms round Tsumugi in a class photograph; asleep upright in class; holds a visitor's hand in a rehearsal picture | DB |
+| SH60 † | V11 i0170 | Arms round Tsumugi in a class photograph | DB |
+| SH65 † | V12 i0144 | A small picture among scenes of everyday life: asleep upright at her desk, in spectacles | DB |
+| SH66 † | V12 i0196 | A picture from the rehearsal for the handshakes: smiles into the lens, both hands round the hand held out to her | DB |
 
 In these rows the drawl and the good humor are the same as before the camera. No row shows her irritable, boastful or in a quarrel.
 

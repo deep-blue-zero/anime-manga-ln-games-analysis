@@ -4,9 +4,9 @@ series: idol-x-idol-story
 artifact_id: IXIS_HIBANA_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
-authority_scope: "Portrait of one person, Hibana (IXIS-P0019), as far as the supplied volumes V01-V12 show her; no statement on the end of the work and no claim that an operational model exists"
+authority_scope: "Portrait of one person, Hibana (IXIS-P0019), as far as the supplied volumes V01-V12 show her; no statement on the end of the work; the operational model is a separate document"
 subject_key: IXIS-P0019
 run_id: IXIS-RUN-20261228-V01-V12
 witness_alias: IXIS-JP-V01-W01 to IXIS-JP-V12-W01
@@ -253,7 +253,7 @@ The gap that matters most runs the other way. Hibana has told her fear to Shiori
 
 ## 17. What she would probably do
 
-The table states expectations about conduct at the end of V12, in situations that resemble depicted ones. It is a reading aid; no model of her is claimed to exist or to have been tested.
+The table states expectations about conduct at the end of V12, in situations that resemble depicted ones. It is a reading aid. An [operational model](../reconstruction/IXIS_HIBANA_MODEL_V12.md) has since been built and tested as a separate document; it does not certify this table.
 
 | Situation | What she would see in it | Likely conduct | What would change it | Support, and where to abstain |
 | --- | --- | --- | --- | --- |

@@ -4,8 +4,8 @@ series: idol-x-idol-story
 artifact_id: IXIS_KARIN_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-version: "1.0"
-model_version: "1.0"
+version: "1.1"
+model_version: "1.1"
 status: canonical
 authority_scope: "Operational model of Kokonoe Karin for reconstruction use; no literary findings and no capability grade"
 subject: "Kokonoe Karin (九重華鈴), IXIS-P0016"
@@ -449,7 +449,7 @@ Each row states Karin's side; a claim about the other side is marked.
 
 **The release at V09.** Three accounts remain (R05). The model follows the portrait in choosing none.
 
-**Relation to the portrait.** The model agrees with its theses. It differs on two points. It is more cautious on one line of its table of expectations: for plain thanks from equals it holds MODERATE where the portrait has HIGH, because only two direct cases and one near case (E44) were found and the test gave no occasion. On あなた, which the portrait lets appear where Karin becomes serious, the model follows the page records and calls it her normal pronoun. The portrait's remark that no model exists was true when it was written.
+**Relation to the portrait.** The model agrees with its theses. It is more cautious on one line of its table of expectations: for plain thanks from equals it holds MODERATE where the portrait has HIGH, because only two direct cases and one near case (E44) were found and the test gave no occasion.
 
 ## 12. Known Limits and Abstention Conditions
 
@@ -480,4 +480,4 @@ Each row states Karin's side; a claim about the other side is marked.
 
 **Untested.** R07, R10(b), R11, R12, and every changed clause named above. They were drawn wholly or partly from the material of the test and need new pages.
 
-**Versions.** 1.0, first model at V12, built on the register of V10, the validation record and the [evidence map](IXIS_KARIN_EVIDENCE_MAP.md). The fidelity audit of this version is recorded in the validation record.
+**Versions.** 1.1 differs from 1.0 only in the relation to the portrait, which has been corrected on あなた. 1.0, first model at V12, was built on the register of V10, the validation record and the [evidence map](IXIS_KARIN_EVIDENCE_MAP.md). The fidelity audit of 1.0 is recorded in the validation record.

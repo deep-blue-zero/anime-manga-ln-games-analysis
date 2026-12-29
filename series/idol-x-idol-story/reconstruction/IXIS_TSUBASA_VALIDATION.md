@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_TSUBASA_VALIDATION
 artifact_type: model_validation_record
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Outcome of the held-out test of the V10 prediction register on Otoboshi Tsubasa; no findings about the work"
 source_boundary: "Volumes 11-12, Japanese collected edition, as test material for forecasts frozen at V10"
@@ -147,3 +147,5 @@ Five rules pass, eight pass with a bound; none lacks evidence for what it now sa
 **Trace.** R10: two short answers (V05 i0030, V06 i0153), training rule T10, forecast P08, contradiction (V11 i0081–i0084), rewriting by hearer. The chain is whole.
 
 **Portrait.** No conflict of fact. Two narrower readings, on the outcry and on the later use of a find, are declared in section 13 of the model.
+
+**After acceptance.** The portrait no longer says that the outcry comes before he can have weighed the claim; how far he had foreseen it is left open there as well. The model (version 1.1) names one narrower reading in place of two. No outcome and no verdict of this record is changed.

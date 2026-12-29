@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_YURI_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Portrait of IXIS-P0025 Futaba Yuri as evidenced by the Japanese collected volumes V01 to V12"
 subject_key: IXIS-P0025
@@ -241,7 +241,7 @@ Her thoughts are as a rule blunter than her speech. They run in plain endings, w
 
 Aria tells her that she dances at a professional level, and no page draws a dance of hers as a number of its own. What a reader has are judgements, a schoolgirl's smile while dancing, and later the results in her pupils. Her voice is strong enough to beat Mimi day after day. Its limit is shown when Aria joins in. Hibana, who had voted for her, finds that she may still be the more skilful singer and that beside the two others she sounds 「わめいてるだけ」 ("as if she were only yelling") (V05 i0129 P4). Ritsu remarks that Aria is holding out a hand to her as well, and, by the sequence, that she does not see it (V05 i0129 P5–i0130 P1). Yuri supplies the reason later: she can sing for one hearer (V07 i0075 P1). This is an account of her voice and no modesty, and it fits both what is heard beside Aria and what is heard opposite Tsumugi (INFERENCE, MODERATE).
 
-Her judgement is good where she can count and look. In the middle of a duel she reckons that this is Aria's seventh song and that she must be tired (V05 i0120 P2). What she concludes, that in loudness at least she might win, leaves out what is being measured. Something like it happens with people. She is quick to notice, a cough at night, a tired opponent, a new firmness in her sister, and she reads what she notices by the one question that occupies her, whether she is still needed and who is taking Tsumugi from her. Under that question a compliment becomes a complaint, a comrade a thief, and a day at the zoo changes its lost child. Where the question falls silent she judges soundly and even drily, of her chances, of Mimi's need, of her own singing (INFERENCE, MODERATE to HIGH). She decides late and then altogether. Once she has turned to the microphone she does not waver, though Mimi protests and Aria has offered her the choice.
+Her judgement is good where she can count and look. In the middle of a duel she reckons that this is Aria's seventh song and that she must be tired (V05 i0120 P2). What she concludes, that in loudness at least she might win, leaves out what is being measured. Something like it happens with people. She is quick to notice, a cough at night, a tired opponent, a new firmness in her sister, and she reads what she notices by the one question that occupies her, whether she is still needed and who is taking Tsumugi from her. Under that question she hears a complaint coming before anything has been said (V04 i0125 P2), a comrade becomes a thief, and a day at the zoo changes its lost child. Where the question falls silent she judges soundly and even drily, of her chances, of Mimi's need, of her own singing (INFERENCE, MODERATE to HIGH). She decides late and then altogether. Once she has turned to the microphone she does not waver, though Mimi protests and Aria has offered her the choice.
 
 Her ordinary life is better known than that of several companions, and all of it lies at the edge of scenes about something else. She carries trays in the family's eating-house to an old regular who laughs with her, and teaches dance beside it (V02 i0173–i0175). The sisters have one room, she the lower bed, and know each other's nights. They went to the zoo many times, once at least with both parents, so that this childhood has more in it than an illness (V07 i0086–i0087). She likes penguins with a constancy that nothing else in her life has: on a child's shirt and quilt, as the mascot Pentarō of whom she speaks when she cannot speak of parting, on a telephone, on the top in which she comes to teach (V02 i0168; V04 i0145; V07 i0085; V08 i0148; V11 i0168). It is the one liking for which she gives no reason, and Tsumugi teases her for it. At Ibuki's birthday she sits beside Ritsu with cake and laughs with her eyes shut (V12 i0099 P1; identity by face, HIGH). She is good company when nothing depends on her.
 
@@ -261,7 +261,7 @@ The story pages tell nothing of a university, of friends in Hokkaido, of her lod
 
 ## 15. What she would probably do
 
-The table says how far each expectation is carried. It helps to judge new scenes; no operational model of Yuri exists, and none is claimed.
+The table says how far each expectation is carried. It helps to judge new scenes; the [operational model](../reconstruction/IXIS_YURI_MODEL_V12.md) of Yuri is a separate document and does not certify it.
 
 | Situation | What she would see in it | Likely conduct | What would change it | Support; where to abstain |
 |---|---|---|---|---|

@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_KOYUKI_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Portrait of Hiiragi Koyuki from the Japanese narrative and its classified apparatus at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -23,7 +23,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 # Hiiragi Koyuki: liking a thing, and looking as if one liked it
 
-**Status.** This is an interpretive portrait. It is no operational model of a person, and the conditional profile in §14 claims none. V12 is the end of the available volumes and not of the work; nothing is said here about how Koyuki's story ends or how the whole was designed.
+**Status.** This is an interpretive portrait. It is no operational model; that is a [separate document](../reconstruction/IXIS_KOYUKI_MODEL_V12.md), which does not certify the portrait or the conditional profile in §14. V12 is the end of the available volumes and not of the work; nothing is said here about how Koyuki's story ends or how the whole was designed.
 
 **Translations and names.** The English renderings are the analyst's working translations. Line breaks in the Japanese are normalised, and a slash in a gloss marks the boundary between two pieces of Japanese text. Koyuki is 柊小雪 (Hiiragi Koyuki), コユキ on her numbered bib and in her signed posts, and ユッキー (Yukkī) to most of the others. *The audition* is Super Star Ship!, a filmed contest from which five singers are to debut together. *Posts* are the entrants' short signed texts on the programme's public account.
 

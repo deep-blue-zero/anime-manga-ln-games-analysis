@@ -4,9 +4,9 @@ series: idol-x-idol-story
 artifact_id: IXIS_KARIN_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
-authority_scope: "Portrait of one person, Karin (IXIS-P0016), as far as the supplied volumes V01-V12 show her; no statement on the end of the work and no claim that an operational model exists"
+authority_scope: "Portrait of one person, Karin (IXIS-P0016), as far as the supplied volumes V01-V12 show her; no statement on the end of the work; the operational model is a separate document"
 subject_key: IXIS-P0016
 run_id: IXIS-RUN-20261228-V01-V12
 witness_alias: IXIS-JP-V01-W01 to IXIS-JP-V12-W01
@@ -178,7 +178,7 @@ Karin calls herself 私 and speaks a plain, short, finished Japanese with the en
 
 *Names.* She shortens other people's names readily (ヒバ, マル, トド, ツム, ユッキー, ミミ助) and asks to be called by her bare name herself (V04 i0090 P3, V07 i0165 P3). The one pet name that belongs to her, ココちゃん ("Koko-chan"), made from her surname, meets with a blush and a 「は？」 when Suzu hits on it by chance, and she forbids it to Michiru (V04 i0090 P6, i0096 P6). At V10 Michiru uses it in the dark unrebuked, at V11 Shiori has it too (V11 i0069 P6), and at V12 Urara gives it away on the air, and Karin can only cry out 「トド!?」 (V12 i0136 P4–P5).
 
-*Orders and address.* To frightened people she uses the elder's imperative in なさい; to equals, statements that work as orders, such as 「走るわよ」 ("We're going for a run", V04 i0181 P2), with which she takes Mimi out of Yuri's stare and explains only outside. あなた ("you") appears where she becomes serious with somebody, in anger, promise or comfort. The rough あんた is recorded only as the opening of a scolding.
+*Orders and address.* To frightened people she uses the elder's imperative in なさい; to equals, statements that work as orders, such as 「走るわよ」 ("We're going for a run", V04 i0181 P2), with which she takes Mimi out of Yuri's stare and explains only outside. あなた ("you") is her ordinary word, when she asks Hibana about her training or Suzu about her skin (V02 i0100 P3, V04 i0087 P4) as well as in anger, promise or comfort. The rough あんた is recorded only as the opening of a scolding.
 
 *Speech against thought.* In thought she is louder than in speech. The strong words くそ and イヤ and the exclamations belong mostly to her thoughts on the stage and to a few moments without composure; aloud she says 別に ("not particularly"), and says it when the opposite is the case.
 
@@ -235,7 +235,7 @@ Further things she is not shown to know: that the first judges missed being look
 
 ## 17. What she would probably do
 
-The table states expectations about conduct at the end of V12, in situations that resemble depicted ones. It is a reading aid; no model of her is claimed to exist or to have been tested.
+The table states expectations about conduct at the end of V12, in situations that resemble depicted ones. It is a reading aid. An [operational model](../reconstruction/IXIS_KARIN_MODEL_V12.md) has since been built and tested as a separate document; it does not certify this table.
 
 | Situation | What she would see in it | Likely conduct | What would change it | Support, and where to abstain |
 | --- | --- | --- | --- | --- |

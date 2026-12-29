@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_URARA_VALIDATION
 artifact_type: model_validation_record
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Outcome of the test of the V10 prediction register and fidelity audit of the V12 model; no findings about the work"
 subject: "Todoroki Urara (IXIS-P0015)"
@@ -142,3 +142,5 @@ After the test the same tester compared the [model](IXIS_URARA_MODEL_V12.md) and
 **Form.** Headings, rule fields, abstentions and glosses follow the editorial standard. A script found the Japanese quotations of model and map in the page notes.
 
 **Open.** A second attack while she leads, Mio's nearness, and whether the conduct of S5 belongs to Urara or to the group under Karin.
+
+**After acceptance.** The portrait has been corrected: Urara speaks up in V05 before the rebuke, not after it. Version 1.1 of the model drops a remark on the portrait and changes no rule. No outcome and no verdict of this record is changed.

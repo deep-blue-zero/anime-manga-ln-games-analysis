@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_IBUKI_VALIDATION
 artifact_type: model_validation_record
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Adjudication of the frozen V10 register against V11 and V12, and audit of the V12 model; no new literary findings"
 source_boundary: "Tested material: IXIS-JP-V11-W01 and V12-W01"
@@ -145,3 +145,5 @@ The same tester audited the [operational model at V12](IXIS_IBUKI_MODEL_V12.md) 
 **Form.** All thirteen headings and the eight labels of every rule are present. The quotations of model and map agree with the page notes at their locators, by script.
 
 **Result.** No rule fails. None is promoted, and no confidence was raised by the audit. It rests on page notes for all but thirteen pages, and a protest that the notes do not attribute to Ibuki would have escaped it.
+
+**After acceptance.** The portrait has been corrected on this point: polite forms open what she says to the public but do not hold throughout. The model (version 1.1) no longer lists it as a difference. No outcome and no verdict of this record is changed.

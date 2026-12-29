@@ -4,8 +4,8 @@ series: idol-x-idol-story
 artifact_id: IXIS_IBUKI_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-version: "1.0"
-model_version: "1.0"
+version: "1.1"
+model_version: "1.1"
 status: canonical
 authority_scope: "Operational model for constrained forecasts of conduct and speech; derived from accepted claims, no source of literary findings"
 subject: "Nanakusa Ibuki (七種依吹), IXIS-P0002"
@@ -42,7 +42,7 @@ One circumstance changes most of this: a judge's presence. Since the first volum
 
 **Exclusions.** Singing and dancing are known by the verdicts of others and by drawn poses. The kind of her attachment to Mimi is not modeled. Ibuki is a minor for most or all of the story, and the model covers conduct, speech and relationships only.
 
-**Difference from the portrait.** The portrait expects open objection when a friend is ranked below her work. The model limits this to talk among entrants (R01), because after V01 she is present at several hard verdicts before judges and no objection is shown (C02). The portrait also gives polite forms to the public without the exception made in R13. The portrait explains frankness and reserve by one measure, what people have earned and given. The model needs no single cause: R01 and R03 hold whether the ground of her reserve is debt or shame.
+**Difference from the portrait.** The portrait expects open objection when a friend is ranked below her work. The model limits this to talk among entrants (R01), because after V01 she is present at several hard verdicts before judges and no objection is shown (C02). The portrait explains frankness and reserve by one measure, what people have earned and given. The model needs no single cause: R01 and R03 hold whether the ground of her reserve is debt or shame.
 
 **Crosswalk** to the [generic method](../../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md), section 12. It shows where a matter is treated and gives no grade.
 
@@ -498,4 +498,4 @@ No training rule was dropped, because none was contradicted as a whole. The cont
 
 **Why nothing is promoted.** R07 and R11 come through nearly unchanged, and each rests on one supported forecast judged by one tester. Promotion would need further held-out occasions.
 
-**Versions.** 1.0, first model of this state. A later volume calls for a new register before it is read, and for a new model version.
+**Versions.** 1.0, first model of this state. 1.1 drops a difference from the portrait that has since been corrected there; no rule is changed. A later volume calls for a new register before it is read, and for a new model version.

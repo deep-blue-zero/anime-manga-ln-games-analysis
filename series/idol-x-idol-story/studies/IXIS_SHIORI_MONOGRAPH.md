@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SHIORI_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Portrait of Hōryū Shiori at V12 i0197, on a narrow basis"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -95,7 +95,7 @@ On the air she changes little; the drawl stands on polite forms: 「リッちゃ
 
 **Karin, Koyuki and An.** Her care for the Black Stars of V11 is small and practical. She calls the stiff Karin ココちゃん ("Koko-chan"), Michiru's pet name for her since childhood. She makes a game of the apple and at table shares the credit (V11 i0069–i0070, i0092 P4). With An she is teasing. Afterwards she is not shown telling anybody that Koyuki wept, that the children are searching, or that they have found an old letter addressed to one Kimura Aria (V11 i0195 P5).
 
-**Aria.** Shiori was won for this work by Aria on a screen, and Aria by a dancer who 「まるでダンスが生き甲斐かのように踊るんです」 ("dances as though dancing were what she lives for") (V06 i0103 P4). Neither is shown to learn it of the other. Besides plain praise Aria gives her words that need interpreting, such as the aloof impression, its friendlier counterpart that she does not forget her own colour (V08 i0106 P4), and 「不思議な魅力」 ("a strange charm") (V11 i0022 P5). Shiori thanks her and asks nothing.
+**Aria.** Shiori was won for this work by Aria on a screen, and Aria by a dancer who 「まるでダンスが生き甲斐かのように踊るんです」 ("dances as though dancing were what she lives for") (V06 i0103 P4). Neither is shown to learn it of the other. Besides plain praise Aria gives her words that need interpreting, such as the aloof impression, its friendlier counterpart that she does not forget her own colour (V08 i0106 P4), and 「不思議な魅力」 ("a strange charm") (V11 i0022 P5). Shiori thanks her for the first two (V05 i0108 P3, V08 i0106 P7), answers the last, given with a seventh place, with yes and a promise to work (V11 i0023 P2), and asks about none of them.
 
 **Before the contest.** The coach says only on leaving that she had thought highly of her; Shiori is silent. Of a bad conscience she speaks with a view to her parents; the "sorry" of V12 names nobody. Romance or attraction is not evidenced in any direction.
 
@@ -130,7 +130,7 @@ A second alternative is that the ease covers strain which she keeps back. Twice 
 | A partner fails before an audience | A moment that can be made light | Speaks at once, with a truth that raises a laugh | A grave matter; untested | MODERATE; one occasion, V08 |
 | A friend tells her a fear | Someone not to be left alone with it | Listens; a short yes, a touch, something of her own, or a flat contradiction; no advice | A direct question about herself, answered truly and incompletely | MODERATE to HIGH: V05, V12 |
 | Partners argue about marks or tactics | A simple question | Names the pleasure of the watchers | A debate on strategy in a larger group, where no word of hers is given (V12 i0174–i0177) | MODERATE; one occasion, V09 |
-| She loses or is placed low | What the other could do | Admires, thanks, looks for the lesson | A loss that ends the work itself; unknown | MODERATE: V06, V11 |
+| She loses or is placed low | What the other could do | Takes it evenly; where another was better, admires her and looks for the lesson; a low place from the judges gets a short yes | A loss that ends the work itself; unknown | MODERATE: V06; for the short yes V11, one occasion |
 | Somebody pries into a fellow's weakness | A search for a reason to dislike | Plays along, offers trifles, covers what hurts, keeps it to herself | Danger to that person; untested | LOW to MODERATE; one occasion, V11 |
 
 Judgement should be withheld on her conduct if Hibana or she herself dropped out, if she were asked about the letter to Kimura Aria, in a family quarrel, and in love.

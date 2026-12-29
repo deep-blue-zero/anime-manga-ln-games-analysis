@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SUZU_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Portrait of Koinumaru Suzu (IXIS-P0021) at V12 i0197, for later synthesis and for the assessment of her reconstruction"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -282,7 +282,7 @@ The samples come from eight volumes. There is no sample of Suzu in anger at a pe
 <a id="s17"></a>
 ## 17. What she would probably do
 
-The table states conditional expectations for the person as she stands at V12 i0197. It is an inference from the pages cited in the sections named. It is no model of her, and no claim is made that one exists.
+The table states conditional expectations for the person as she stands at V12 i0197. It is an inference from the pages cited in the sections named. It is no model of her; the [operational model](../reconstruction/IXIS_SUZU_MODEL_V12.md) is a separate document and does not certify it.
 
 | Situation | What she is likely to see in it | Likely conduct | What would change it | Support |
 | --- | --- | --- | --- | --- |
@@ -291,7 +291,7 @@ The table states conditional expectations for the person as she stands at V12 i0
 | A companion is unwell or in tears | A need, before any thought of herself | Acts at once: fetches help, takes hold, proposes a task | Her own body failing, or a companion who shuts herself off, as Karin did; then silence nearby | HIGH, MODERATE for the exception (§6, §10) |
 | Someone older is low and says so | A case she knows from the audience's side | Waits, then speaks from her experience as a fan, in full sentences | Others speaking first; then she seconds them | MODERATE to HIGH (§7) |
 | She disagrees in a group | A risk of making things worse | Raises her hand accordingly, says little, explains later to one person | Something that seems to her unkind or frightening; then she says it aloud | MODERATE (§4, §9) |
-| A partner is better than she is | Defeat | Admires aloud, assents, hides the discouragement, practises more | A direct question about herself, best in writing | HIGH towards Shuri; for others LOW (§8) |
+| A partner is better than she is | Defeat | Admires aloud, assents, hides the discouragement, practises more | A direct question about herself, best in writing. Work that is finished: when Aria puts Shuri first and praises her singing, Suzu smiles beside her (V11 i0016 P3) | HIGH towards Shuri while a common piece is being made; for others LOW (§8) |
 | A rehearsed mistake happens on the stage | The case she has prepared | Breathes, waits for the moment, goes on | Exhaustion, or being alone | MODERATE, one evening (§7, §16) |
 | An unforeseen mishap happens | Spectators who must be put at ease, or her own exposure | With a partner: calls out something reassuring and asks what to do. Alone: open | Shuri present or absent | MODERATE with Shuri; abstain without her |
 | She is asked whether she is all right | An occasion not to be a burden | Says yes; the truth comes later, shortened, to one person or on paper | The other coming back to it, as Shuri did | HIGH (§6) |

@@ -4,8 +4,8 @@ series: idol-x-idol-story
 artifact_id: IXIS_URARA_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-version: "1.0"
-model_version: "1.0"
+version: "1.1"
+model_version: "1.1"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -455,7 +455,7 @@ The renderings are working translations.
 
 **The group, and not Urara, has changed.** In S5 she has a sober leader, company and fixed hours. No scene separates this from a change in her; R04, R05 and R14 are therefore bound to the setting.
 
-**Difference from the portrait.** The [portrait](../studies/IXIS_URARA_MONOGRAPH.md) says that in V12 those who stand to lose get the last word from her. The page has her address everybody, 「みんなが」 ("if you all"), and Koyuki and Hibana take the word themselves (V12 i0176 P2–i0177 P5). R14 forecasts the general offer only. The remark in its §16 that no model exists is overtaken. Its thesis, that she asks something outside herself what she is worth, is not used as a rule, because it forecasts no single response.
+**Difference from the portrait.** The [portrait](../studies/IXIS_URARA_MONOGRAPH.md) says that in V12 those who stand to lose get the last word from her. The page has her address everybody, 「みんなが」 ("if you all"), and Koyuki and Hibana take the word themselves (V12 i0176 P2–i0177 P5). R14 forecasts the general offer only. Its thesis, that she asks something outside herself what she is worth, is not used as a rule, because it forecasts no single response.
 
 **Silence.** Several rules rest on something not said (E33, E44, R07), which is weaker evidence than a refusal.
 
@@ -497,4 +497,4 @@ P05, the coming near of Mio, stays UNRESOLVED: she searched unprompted, against 
 
 **Untested wordings.** Every change in the table was made after the outcome was known and needs a new case, which this corpus does not hold, before it can be promoted.
 
-**Version.** 1.0, first model; sources and gaps in the [evidence map](IXIS_URARA_EVIDENCE_MAP.md).
+**Version.** 1.0, first model; 1.1 changes one sentence on the portrait and no rule; sources and gaps in the [evidence map](IXIS_URARA_EVIDENCE_MAP.md).

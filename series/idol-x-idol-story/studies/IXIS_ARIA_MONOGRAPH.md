@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_ARIA_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Portrait of Otoboshi Aria from the Japanese narrative and its classified apparatus at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -23,7 +23,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 # Otoboshi Aria: the judge who asks what others want
 
-**Status.** This is an interpretive portrait of one person, written to be understood without the readings on which it rests. It asserts no operational model and no readiness for one. V12 is where the supply of volumes ends and is not presented as the end of the work; how the audition or any stake in it turns out is unknown here.
+**Status.** This is an interpretive portrait of one person, written to be understood without the readings on which it rests. An [operational model](../reconstruction/IXIS_ARIA_MODEL_V12.md) of her conduct and speech is a separate document; it does not certify this portrait. V12 is where the supply of volumes ends and is not presented as the end of the work; how the audition or any stake in it turns out is unknown here.
 
 **Translations and names.** All English renderings are the analyst's working translations. Line breaks and punctuation width are normalised, and a slash in an English gloss marks the boundary between two bracketed pieces of Japanese. *The father* is Otoboshi Tetsurō, who adopted Aria; Tsubasa is his son by blood and, like Kaede, a managing director of his firm. OM is Otoboshi Music. *White* and *Black* are the two halves of the entrants, whose membership was changed at V04 i0023, V07 i0080 and V11 i0014.
 

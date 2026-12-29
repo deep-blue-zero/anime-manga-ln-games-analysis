@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SHIORI_VALIDATION
 artifact_type: model_validation_record
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Adjudication of the frozen V10 predictions against V11 and V12; no literary findings"
 subject: "宝龍紫織 (Horyu Shiori), IXIS-P0022"
@@ -145,3 +145,5 @@ The [model at V12](IXIS_SHIORI_MODEL_V12.md) and its [evidence map](IXIS_SHIORI_
 **Portrait.** One departure is declared and grounded: the portrait expects thanks when she is placed low, and V11 shows assent only. No undeclared conflict remains.
 
 **Open, without effect on a rule.** Two rows of the map (SH60, SH61) gather more than one occasion, although the map announces one per row. No rule has been tested in the form in which it was changed. That needs new material.
+
+**After acceptance.** The two rows of the map have been divided. SH61 is the vote of V04 and SH64 that of V05; SH60, SH65 and SH66 are the three pictures. The portrait has been corrected and no longer expects thanks as a rule when she is placed low, so that the departure noted above is gone. These edits were read by the integrator of the project and not by the tester. No outcome and no verdict of this record is changed.

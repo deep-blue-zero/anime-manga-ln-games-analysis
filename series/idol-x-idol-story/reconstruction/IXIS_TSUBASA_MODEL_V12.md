@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_TSUBASA_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Conditional expectations of the conduct and written speech of Otoboshi Tsubasa at V12; no literary finding and no capability grade"
 canonical_home: series/idol-x-idol-story/reconstruction/IXIS_TSUBASA_MODEL_V12.md
@@ -19,7 +19,7 @@ continuity: "Manga, Japanese collected edition"
 source_boundary: "Volumes 01-12, Japanese, to V12 i0197"
 temporal_boundary: "Story present from V04 to V12; boyhood and idol years as told in V10 and V11"
 basis_commit: b111c0f564f3d5158a80ee32f4eb43c2870968c5
-model_version: "1.0"
+model_version: "1.1"
 inspection_lanes: [page_notes, native_pages_sampled, written_japanese]
 excluded_evidence: "Later volumes, adaptations, translations and other works, because they lie outside the source boundary; generated text of any kind"
 ---
@@ -42,7 +42,7 @@ What he will do if he finds that Aria is his father's child by blood is the most
 
 ## 2. Scope, Evidence Basis and Model Boundaries
 
-**Records.** The occasions behind every rule stand in the [evidence map](IXIS_TSUBASA_EVIDENCE_MAP.md) (E, C and N numbers). The literary interpretation belongs to the [portrait](../studies/IXIS_TSUBASA_MONOGRAPH.md), which this model follows; [§13](#s13) names the points where it is narrower. Forecasts made at V10 stand in the [prediction register](IXIS_TSUBASA_PREDICTION_REGISTER_V10.md) and their outcome in the [validation record](IXIS_TSUBASA_VALIDATION.md). No discovery subject exists for him yet, so that `analysis_subject_id` is null.
+**Records.** The occasions behind every rule stand in the [evidence map](IXIS_TSUBASA_EVIDENCE_MAP.md) (E, C and N numbers). The literary interpretation belongs to the [portrait](../studies/IXIS_TSUBASA_MONOGRAPH.md), which this model follows; [§13](#s13) names the point where it is narrower. Forecasts made at V10 stand in the [prediction register](IXIS_TSUBASA_PREDICTION_REGISTER_V10.md) and their outcome in the [validation record](IXIS_TSUBASA_VALIDATION.md). No discovery subject exists for him yet, so that `analysis_subject_id` is null.
 
 **Inspection.** Eleven pages, listed in the map, were seen natively. The rest stands on the project's page notes and accepted readings. English renderings are working translations.
 
@@ -475,7 +475,7 @@ Only his side is modeled.
 
 ## 13. Validation and Revision History
 
-**Version 1.0** is the first model. It was written after the test by the author of the register, who had by then read the validation record, V11, V12 and the portrait. Its rules are fitted to all twelve volumes, and changed and new rules count as untested.
+**Version 1.0** is the first model; 1.1 changes only the relation to the corrected portrait. The first was written after the test by the author of the register, who had by then read the validation record, V11, V12 and the portrait. Its rules are fitted to all twelve volumes, and changed and new rules count as untested.
 
 **What was tested.** The register at commit `b111c0f56` held ten rules and sixteen forecasts, made without V11 and V12; an independent tester adjudicated them. Two were supported (P05, P14), one partly (P02), one contradicted (P08), one confounded (P04), and eleven had no diagnostic opportunity. The separation was one of instruction and log; whether the underlying language model met the work in training cannot be known.
 
@@ -497,6 +497,6 @@ Only his side is modeled.
 
 **Failures that should stay visible.** The register expected one line about his failure, and to Takeyama he gave a full account: the lack of a fitting hearer had been taken for a trait. No rule had been made of the boy's pride in his father (V10 i0100 P3), so that the strongest scene of V12 had no forecast.
 
-**Relation to the portrait.** The model accepts its interpretation and is narrower at two points. First, it does not adopt that he shouts before he can have weighed the claim (portrait §5.7). Second, the portrait expects, with MODERATE support, that he would use through a third person something that damages Aria and spares their father ([§15](../studies/IXIS_TSUBASA_MONOGRAPH.md#s15)). R11 puts the asking for proof and the silence first, because P05 was supported on these, and grades the later use lower, because the page never reaches it. No conflict of fact is known.
+**Relation to the portrait.** The model accepts its interpretation and is narrower at one point. The portrait expects, with MODERATE support, that he would use through a third person something that damages Aria and spares their father ([§15](../studies/IXIS_TSUBASA_MONOGRAPH.md#s15)). R11 puts the asking for proof and the silence first, because P05 was supported on these, and grades the later use lower, because the page never reaches it. No conflict of fact is known.
 
 **What would test it next.** A scene with his father; a refusal by a contestant other than Michiru; a question about his group from another person; the result of the search. The fidelity audit ([validation record](IXIS_TSUBASA_VALIDATION.md)) narrowed the trigger of R02 by C14.

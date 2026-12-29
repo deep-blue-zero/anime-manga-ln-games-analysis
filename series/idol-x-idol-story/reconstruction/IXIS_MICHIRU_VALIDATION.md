@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_MICHIRU_VALIDATION
 artifact_type: model_validation_record
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Adjudication of the V10 prediction register of Aoi Michiru against V11 and V12, by a tester other than its author; no literary findings"
 source_boundary: "IXIS-JP-V11-W01 and V12-W01 as held-out material; register frozen at the horizon of V10"
@@ -142,7 +142,7 @@ The tester audited the [model at V12](IXIS_MICHIRU_MODEL_V12.md), version 1.0, a
 | R12 Speech | PASS_WITH_BOUND | Length before a public rests on one speech | From T10; address supported with little weight (P14), corrections untested |
 | R13 Found out | PASS_WITH_BOUND | Shares three occasions with R06 | New; untested |
 
-Five rules pass, eight pass with a bound, none lacks evidence for what it now says.
+Four rules pass, nine pass with a bound, none lacks evidence for what it now says.
 
 **Repairs.** Ten findings were made and all were adopted. Three were necessary. The history of R01 had called the refusal tested, although only the relief was. R02 had promised a later answer within a day. R07 and R08 gave opposite answers for a friend who blames herself for Michiru's gain. The other seven concerned a missing scene (V11 i0009 P1), maturity labels, shared occasions, wording and praise.
 
@@ -153,3 +153,5 @@ Five rules pass, eight pass with a bound, none lacks evidence for what it now sa
 **Portrait.** One difference is declared with its reason: the portrait expects that Michiru would tell those who were wronged by the bought votes, the model abstains. No undeclared conflict was found.
 
 **Standing.** Rules that differ from the tested ones are untested. V11 and V12 were used to write them and cannot test them. No rule is promoted, and no capability is graded.
+
+**After acceptance.** The sentence after the table had counted five and eight verdicts; the table has four and nine. Section 4 of the model now marks the influence of Karin's shout as possible only; the integrator of the project read this, the tester did not. No outcome and no verdict is changed.

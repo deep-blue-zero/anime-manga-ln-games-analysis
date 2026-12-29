@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SUZU_VALIDATION
 artifact_type: model_validation_record
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Test of the V10 rules and predictions for Koinumaru Suzu on V11-V12, and fidelity audit of the later model"
 source_boundary: "Register: V01-V10. Test material: V11-V12, Japanese collected volumes"
@@ -130,3 +130,5 @@ After the test the author wrote the [V12 model](IXIS_SUZU_MODEL_V12.md) and its 
 **Portrait.** The one departure, no hidden sting at V11 i0016, is stated and rests on the page.
 
 **Tested and untested.** Close to their tested wording are R01, R05, R10 and R16, of which only R16 has a SUPPORTED prediction behind it. R09, R11 and R15 keep their wording and met no opportunity. R02, R03, R06, R07 and R14 were changed after the test, and R04, R08, R12 and R13 are new: these nine are **untested** in their present form. The closing list of the model names seven of them; R03 and R14 fall under its general sentence at the head of section 7.
+
+**After acceptance.** The portrait now lists the smile at V11 i0016 as a counter-case and limits its strongest expectation to a common piece that is still being made. The page was opened once more for this. The model (version 1.1) says so. No outcome and no verdict of this record is changed.

@@ -4,8 +4,8 @@ series: idol-x-idol-story
 artifact_id: IXIS_SUZU_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-version: "1.0"
-model_version: "1.0"
+version: "1.1"
+model_version: "1.1"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -398,7 +398,7 @@ Nearness makes her bolder in subject; the forms changed for Shuri alone. Trust i
 
 **She has already changed more than the model says.** Praise accepted, a stage judged good, fan's knowledge offered, confession made: together these may be the start of a new view of herself. The apologies of V12 i0180 speak against it. The model keeps the older reading and marks it MODERATE.
 
-**Difference from the portrait.** The [portrait](../studies/IXIS_SUZU_MONOGRAPH.md#s17) expects hidden defeat whenever a partner is better, with HIGH support towards Shuri. The model limits this to unfinished work because of the smile at V11 i0016, on which the portrait does not comment. On the other points the two agree in direction; the model grades R03 and R08 a little lower.
+**Difference from the portrait.** The [portrait](../studies/IXIS_SUZU_MONOGRAPH.md#s17) expects hidden defeat whenever a partner is better, with HIGH support towards Shuri. The model limits this to unfinished work because of the smile at V11 i0016, which the portrait now lists as a counter-case. On the other points the two agree in direction; the model grades R03 and R08 a little lower.
 
 ## 12. Known Limits and Abstention Conditions
 
@@ -420,7 +420,7 @@ Nearness makes her bolder in subject; the forms changed for Shuri alone. Trust i
 
 ## 13. Validation and Revision History
 
-**Version 1.0**, first model, at V12. Evidence was read at commit `b111c0f56`.
+**Version 1.0**, first model, at V12; 1.1 changes only the relation to the portrait. Evidence was read at commit `b111c0f56`.
 
 **Test.** The [register](IXIS_SUZU_PREDICTION_REGISTER_V10.md) fixed rules T01–T11, sixteen predictions, four abstentions and four decoys from V01–V10 before V11–V12 were opened to its author. An independent tester applied it to V11–V12; the [validation record](IXIS_SUZU_VALIDATION.md) calls this a held-out test with clean exposure. One prediction was SUPPORTED (P13), seven PARTLY_SUPPORTED (P01, P02, P03, P07, P08, P10, P14), two CONTRADICTED (P04, P05), six without diagnostic opportunity (P06, P09, P11, P12, P15, P16). These counts are not rates.
 

@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_IBUKI_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Portrait of Nanakusa Ibuki (IXIS-P0002) at the V12 horizon, with sections on Shinobu (IXIS-P0006) and Hinari (IXIS-P0007) as far as they bear on her"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -249,7 +249,7 @@ Ibuki's Japanese is standard, unmarked by region or by rough pronouns. What iden
 
 **Thought** is shorter and lower than talk. She judges herself there without comic exaggeration: 「やっぱり私は」「ミミ助みたいに上手くできない」 ("After all I / can't do it as well as Mimisuke does", V02 i0109 P3). Sulky thoughts about rivals have a form of their own, with じゃん, すぎない and pushed-out lips. Aloud they come out, if at all, as 「わ 私も行く！」 ("I, I'll go too!", V09 i0013 P4).
 
-**Four regularities.** Polite forms go to Mimi until V01 i0104, to judges and to the public. The former group hears plain speech from the beginning (V01 i0090), so that です towards Mimi is a stance and no general habit. Doubt breaks off and will does not: 「私は…」 (V03 i0022 P5) against 「私は勝ちたい」 (V03 i0044 P4). Two auxiliaries separate two kinds of resolve. みせる says what she will be seen to achieve, from 「私だって受かってみせます」 ("I'll pass too, you'll see", V01 i0078 P2) to the thousandfold of V12. やる carries defiance, what she will do in spite of those who let her go or to them, and a search finds it in no word of hers after V01. And the childlike ending もん comes mostly when she is sure of her ground: her liking for Mimi, 「だって私好きだもん」 ("'cause I'm so fond of her", to Urara, V05 i0057 P2), a guest's comfort, her own leaving, Mimi's work (V05 i0186 P3, V12 i0089 P1, i0092 P2).
+**Four regularities.** Polite forms go to Mimi until V01 i0104 and to judges, and they open what she says to the public. They do not hold there throughout: alone before her viewers in V12 she asks 「ずっと家にいた？」 ("At home the whole time?", V12 i0146 P5), and her gravest answer to them is plain from beginning to end (V12 i0152 P1–P2). The former group hears plain speech from the beginning (V01 i0090), so that です towards Mimi is a stance and no general habit. Doubt breaks off and will does not: 「私は…」 (V03 i0022 P5) against 「私は勝ちたい」 (V03 i0044 P4). Two auxiliaries separate two kinds of resolve. みせる says what she will be seen to achieve, from 「私だって受かってみせます」 ("I'll pass too, you'll see", V01 i0078 P2) to the thousandfold of V12. やる carries defiance, what she will do in spite of those who let her go or to them, and a search finds it in no word of hers after V01. And the childlike ending もん comes mostly when she is sure of her ground: her liking for Mimi, 「だって私好きだもん」 ("'cause I'm so fond of her", to Urara, V05 i0057 P2), a guest's comfort, her own leaving, Mimi's work (V05 i0186 P3, V12 i0089 P1, i0092 P2).
 
 ## 11. On the stage, on the air, on the programme's account
 
@@ -303,7 +303,7 @@ Aria asked her in V11 to find another drive than the wish to show others, and Ib
 
 ### 14.2 If this, then probably that
 
-The table states what the evidence would lead one to expect of her as she is at the end of V12. No model of her has been built or tested.
+The table states what the evidence would lead one to expect of her as she is at the end of V12. An [operational model](../reconstruction/IXIS_IBUKI_MODEL_V12.md) has since been built and tested as a separate document; it does not certify this table.
 
 | Situation | What she would see in it | Likely conduct | What would change it | Support |
 | --- | --- | --- | --- | --- |

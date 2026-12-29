@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_ANON_VALIDATION
 artifact_type: model_validation_record
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 subject: "Kotomori Anon (琴森愛音)"
 state: "Anon@V10, tested on V11–V12"
@@ -142,3 +142,5 @@ This section examines whether the [operational model](IXIS_ANON_MODEL_V12.md) sa
 **Form.** All rules carry their eight parts, every record number exists in the map, and all Japanese quotations of the model and the map were found by script in the page notes and carry a gloss. No scene, line or lyric is invented, and love, health and sound are left out.
 
 **Left open at version 1.1.** Section 11 of the model still gives R07 as MODERATE without naming the state; the rule itself says MODERATE for S4 and LOW to MODERATE for S5, and the rule governs. The rules most in need of a fresh test are R04, R10, R12 and R14.
+
+**After acceptance.** Version 1.2 of the model gives the confidence of R07 by state in its section 11 and counts the pictures of row L13 among the small occasions, as this record had asked. The portrait has since been corrected: on V03 i0012 it now reads Hitoe's words as most probably a self-reproach. Version 1.3 drops the difference. These edits were read by the integrator of the project and not by the tester. No outcome and no verdict of this record is changed.
