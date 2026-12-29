@@ -4,6 +4,8 @@ artifact_type: audit
 scope: E24_credits_coda
 generation: V2
 status: canonical
+last_updated: 2026-12-28
+revision: AV-2026-12-28I
 source_boundary: Episode 24 credits montage, approximately 00:23:16.131–00:24:46.481
 supersedes: []
 superseded_by: []
@@ -14,6 +16,8 @@ title: To Be Hero X V2 — Episode 24 Credits Coda Motion Audit
 ---
 
 # To Be Hero X V2 — Episode 24 Credits Coda Motion Audit
+
+> **Current reading · AV-2026-12-28I.** See [E24 Z1–2 and Z117–124](Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). The distinct voting list includes E-Soul and Nice and omits Lin Ling. Add THE CHARIOT, WHEEL of FORTUNE and THE DEVIL to the Fool. There is a particularly good visual example of X’s hand gesture across the change of costume, without a separate audible snap. INERTIA here carries a duet credit. The last smile survives the voices. These remain paratextual findings. No power test, tournament outcome or prediction.
 
 ## 0. Authority and scope
 

@@ -2,11 +2,11 @@
 title: Manga / Anime MACRP Adoption and Run Record Template
 artifact_id: MANGA_ANIME_MACRP_RUN_RECORD_TEMPLATE
 artifact_type: macrp_run_record_template
-version: "1.1"
+version: "1.2"
 status: canonical
 scope: reusable operational template for one Multi-Agent Character Reconstruction Pass run; not a populated run record
 created: 2026-11-24
-last_updated: 2026-12-20
+last_updated: 2026-12-28
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 canonical_home: governance/source-policies/templates/MANGA_ANIME_MACRP_RUN_RECORD_TEMPLATE.md
@@ -33,7 +33,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: true
 do_not_use_as_literary_evidence: true
-macrp_protocol_version: "1.1"
+macrp_protocol_version: "1.2"
 ```
 
 # <Project> MACRP run <run ID>
@@ -249,7 +249,7 @@ Generated responses are noncanonical and never evidence.
 | 15 Leads | | |
 | Run-specific criteria | | |
 
-**Name-and-reference check (handoff Section 15.6):** sampled scope and material findings.
+**Editorial check (handoff Section 15.6)** — Give the sample, name and reference findings, language, quotation and register findings, and disposition. For standalone models include the sections and rule or limit checked. Link an existing review where available.
 
 **Per-subject acceptance (Protocol Section 12.2):**
 

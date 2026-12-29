@@ -4,9 +4,9 @@ series: the-rose-of-versailles
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: ROV-G1
-version: "1.0"
+version: "1.1"
 status: canonical
-authority_scope: "Single INITIAL one-lane manga route; no narrative or run authority"
+authority_scope: "Single INITIAL one-lane manga route and state of the authorized V01-V09 run"
 source_boundary: "Japanese volumes 01-09 metadata verified; no narrative admission or inspection"
 canonical_home: series/the-rose-of-versailles/CURRENT_STATE_AND_CORPUS_MAP.md
 supersedes: []
@@ -26,17 +26,27 @@ project_initialization:
     - ROV_PERSON_RELATIONSHIP_LEDGER.md
     - ROV_HISTORY_FRAMING_AND_PAGE_FORM_LEDGER.md
     - ROV_CLAIM_REVISION_LEDGER.md
-  sequential_analysis_lock: closed
-  next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
+  sequential_analysis_lock: open
+  next_permitted_operation: V01
+sequential_execution:
+  run_id: ROV-RUN-20261228-V01-V09
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V01
+  terminal_boundary: V09
+  committed_high_water_mark: NONE
+  next_candidate_operation: V01
+  confirmation_between_units: false
+  run_state: active
 ---
 
 # The Rose of Versailles — current state
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** No run exists or is authorized; next narrative operation **NONE_AWAITING_RUN_AUTHORIZATION**. No sequential-execution block exists.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run `ROV-RUN-20261228-V01-V09` is active in `continuous_sequential` mode from V01 to V09, with no confirmation between ordinary units. No volume is closed yet; the next operation is V01. The [run authorization](ROV_SOURCE_INVENTORY.md#run-authorization) records the owner's scope.
 
-Canonical root `series/the-rose-of-versailles/`; identity The Rose of Versailles / ベルサイユのばら, creator metadata 池田理代子, publisher metadata フェアベル, import medium `manga`. One source lane exists. ROV-G1 is INITIAL procedural authority only; independent foundation review remains required. Canonical metadata is not owner approval or literary analysis.
+Canonical root `series/the-rose-of-versailles/`; identity The Rose of Versailles / ベルサイユのばら, creator metadata 池田理代子, publisher metadata フェアベル, import medium `manga`. One source lane exists. ROV-G1 is an INITIAL foundation. An [independent foundation review](audits/ROV_FOUNDATION_REVIEW_20261228.md) accepted it with repairs before the lock opened. Canonical metadata is not owner approval or literary analysis.
 
-Nine Japanese EPUBs (volumes 01–09) are metadata-verified and all unadmitted and uninspected. They fall into two packaging groups (volumes 01, 02 and 09 against 03–08) by embedded-title form and byte size, so edition identity and volume-break continuity are open witness questions. That the work is set at the French royal court before and during the Revolution, portrays real and fictional people together, uses historical narration and is centrally concerned with gender role is outside knowledge, recorded as expectations for the pages to confirm. What ばら names in the work, the chapter structure, any side stories inside the set, colour pages, reading order and why volume 06 holds fewer images are unverified. Witness binding, image and chapter mapping, layout and Japanese inspection capability remain pending. Nine supplied volumes are not by themselves a claim that the work is complete.
+Nine Japanese EPUBs (volumes 01–09) are bound to immutable packages. None is admitted yet. They fall into two packaging groups (volumes 01, 02 and 09 against 03–08) by embedded-title form and byte size, but their colophons number them as one publisher edition (`ROV-ED-01`). Continuity across the volume breaks is checked as each volume is admitted. That the work is set at the French royal court before and during the Revolution, portrays real and fictional people together, uses historical narration and is centrally concerned with gender role is outside knowledge, recorded as expectations for the pages to confirm. What ばら names in the work, the chapter structure, any side stories inside the set, colour pages, reading order and why volume 06 holds fewer images are unverified. Chapter mapping and apparatus classification follow each volume's entering freeze. Nine supplied volumes are not by themselves a claim that the work is complete.
 
 | Home | Responsibility |
 |---|---|
@@ -52,8 +62,8 @@ Real history, institutions, places, events and people named on the page are page
 
 The television anime, the films, the stage productions, translations, separately published side-story collections and other editions are not supplied and are excluded; the widely known adaptations are the main contamination risk, with general history, popular anecdotes about real people, reception and outside summaries. Each is disclosed and tested at every unit and checkpoint. `series/dear-brother/` is a related project with the same creator metadata; no evidence crosses between the two roots. No readings, dossiers, models, syntheses or simulations exist; reconstruction is NOT_READY.
 
-Next work is independent foundation review and repository validation. A narrative run needs owner-defined units, verified sources and gates, and consistent OPEN fields. Publication does not authorize it.
+## Execution profile
 
-For future authorized readings, the [standing configuration](ROV_SYNTHESIS_ARCHITECTURE.md#independent-history-and-page-reading) assigns independent specialist work, critical review and reconciliation within one transaction record.
+The run is local and multi-agent. The principal reads every page of each volume and integrates; a specialist and a critical reviewer work in separate contexts with their own access to the pages, under the [standing configuration](ROV_SYNTHESIS_ARCHITECTURE.md#independent-history-and-page-reading). Further specialists join when a volume needs them. Page images are inspected directly by a vision-capable model; OCR is not evidence. Every participant is a Claude model with prior general knowledge of this work, its adaptations and the period, so no forecast in this run earns prospective credit for an outcome the model could have known. Each transaction record states what its participants opened and disclosed.
 
-Resume through the method and architecture pair, source controls, the relevant ledgers and live governance. Future inspection requires verified STILL_IMAGE plus Japanese TEXT for each packaging group; only metadata access was used at bootstrap. Reasoning classes and execution ownership are in the architecture.
+Resume through the method and architecture pair, source controls, the relevant ledgers and live governance. Reasoning classes and execution ownership are in the architecture.
