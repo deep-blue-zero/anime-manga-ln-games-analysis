@@ -9,6 +9,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 
 TOOLS = Path(__file__).resolve().parents[1]
@@ -23,6 +24,7 @@ from validate_repository import (  # noqa: E402
     _is_substantive_sequential_artifact,
     _load_project_initiation_gate,
     _validate_legacy_architecture_route,
+    initiation_comparison_commit,
     project_initiation_baseline_paths,
     validate_project_initiation_gate,
     worktree_paths,
@@ -994,6 +996,23 @@ class ProjectInitiationGateTests(unittest.TestCase):
         finally:
             self.set_main(self.completion_commit)
 
+    def test_seals_bind_a_branch_from_the_main_it_contains(self) -> None:
+        stop = self.run_closure_snapshot()
+        record = stop.entries[self.run_closure].data
+        unsealed = self.snapshot()
+        try:
+            sealed_main = self.main_with_run_closure(record)
+            self.set_main(sealed_main)
+            # Main sealed the reading after this branch last incorporated it.
+            self.assertEqual(validate_project_initiation_gate(
+                unsealed, set(), comparison=self.completion_commit), [])
+            self.assert_failure_contains(
+                validate_project_initiation_gate(unsealed, set(), comparison=sealed_main),
+                "was dropped or re-sealed relative to main's run closure",
+            )
+        finally:
+            self.set_main(self.completion_commit)
+
     def test_run_closure_seals_persist_relative_to_main(self) -> None:
         stop = self.run_closure_snapshot()
         record_bytes = stop.entries[self.run_closure].data
@@ -1220,9 +1239,56 @@ class ProjectInitiationGateTests(unittest.TestCase):
         # Existing reviewed terminal closures must remain valid under this gate.
         self.assertIn("series/ntr-netsuzou-trap/", control.get("terminal_closures", {}))
         failures = validate_project_initiation_gate(
-            snapshot, project_initiation_baseline_paths(ROOT, control), control
+            snapshot, project_initiation_baseline_paths(ROOT, control), control,
+            comparison=initiation_comparison_commit(ROOT, "worktree", None),
         )
         self.assertEqual(failures, [])
+
+
+class ComparisonCommitTests(unittest.TestCase):
+    def setUp(self) -> None:
+        directory = tempfile.TemporaryDirectory(prefix="comparison-commit-")
+        self.addCleanup(directory.cleanup)
+        self.root = Path(directory.name)
+        self.git("init", "--quiet", "--initial-branch=main")
+        self.git("config", "user.name", "Comparison fixture")
+        self.git("config", "user.email", "fixture@example.invalid")
+        self.first = self.commit("main-1")
+        self.second = self.commit("main-2")
+        self.git("checkout", "--quiet", "-b", "branch")
+        self.branch = self.commit("branch-1")
+        self.git("checkout", "--quiet", "main")
+        self.third = self.commit("main-3")
+        self.git("checkout", "--quiet", "branch")
+        self.git("update-ref", "refs/remotes/origin/main", self.third)
+
+    def git(self, *args: str) -> str:
+        return run_git(self.root, *args).decode().strip()
+
+    def commit(self, name: str) -> str:
+        (self.root / name).write_text(name + "\n", encoding="utf-8")
+        self.git("add", "--", name)
+        self.git("commit", "--quiet", "-m", name)
+        return self.git("rev-parse", "HEAD")
+
+    def test_branch_uses_the_main_it_contains(self) -> None:
+        self.assertEqual(initiation_comparison_commit(self.root, "commit", self.branch), self.second)
+        self.assertEqual(initiation_comparison_commit(self.root, "index", None), self.second)
+        self.git("merge", "--quiet", "--no-edit", self.third)
+        self.assertEqual(initiation_comparison_commit(self.root, "commit", self.git("rev-parse", "HEAD")), self.third)
+
+    def test_merge_in_progress_uses_the_main_it_merges(self) -> None:
+        self.git("merge", "--quiet", "--no-commit", "--no-ff", self.third)
+        for kind in ("index", "worktree"):
+            self.assertEqual(initiation_comparison_commit(self.root, kind, None), self.third)
+
+    def test_commit_on_main_uses_its_first_parent_wherever_main_is(self) -> None:
+        self.assertEqual(initiation_comparison_commit(self.root, "commit", self.third), self.second)
+        self.assertEqual(initiation_comparison_commit(self.root, "commit", self.second), self.first)
+
+    def test_missing_main_has_no_comparison(self) -> None:
+        self.git("update-ref", "-d", "refs/remotes/origin/main")
+        self.assertIsNone(initiation_comparison_commit(self.root, "commit", self.branch))
 
 
 class RunAdmissionTests(unittest.TestCase):
@@ -1305,6 +1371,25 @@ class RunAdmissionTests(unittest.TestCase):
                 b"  run_state: completed\n", b"  run_state: completed\n  evaluation_readiness: " + state + b"\n"))
             self.assertFalse(any("evaluation_readiness" in error for error in validate_project_initiation_gate(
                 candidate, set(), check_evaluation_closeout=True)))
+
+    def test_later_main_history_fails_neither_a_branch_nor_an_earlier_main_commit(self):
+        before = self.main
+        cut = self.publish(self.candidate())
+        self.publish(self.candidate("active", new=True))
+
+        def errors(snapshot, comparison=None):
+            return validate_project_initiation_gate(
+                snapshot, set(), check_evaluation_closeout=True, comparison=comparison)
+
+        # Main started another run after ``cut``. Judged by that newer tip, the
+        # older completed state looks like an undeclared closeout of the new run.
+        snapshot = GitSnapshot.from_commit(self.root, cut)
+        self.assertTrue(any("evaluation_readiness" in error for error in errors(snapshot)))
+        # A branch cut there compares with ``cut``; main's own audit of it with its parent.
+        self.assertEqual(errors(snapshot, cut), [])
+        self.assertEqual(errors(snapshot, before), [])
+        # The branch's own inadmissible reading still fails.
+        self.assertTrue(any("active authorized run" in error for error in errors(self.candidate(new=True), cut)))
 
     def frozen_publication(self, *, authorize=True):
         from frozen_publication import FIELD
@@ -1801,6 +1886,87 @@ class RunAdmissionTests(unittest.TestCase):
                 run_git(root, "cat-file", "-e", completion)
             self.assertEqual(self.failures(GitSnapshot.from_commit(root, squash)), [])
         self.assertEqual(self.failures(GitSnapshot.from_commit(self.root, squash)), [])
+
+    def legacy_batch(self, *, activation_entry, main_entry, reading):
+        # Real fixture trees stand in for activation and the pinned admission base.
+        def publish_prior(entry):
+            prior = self.fixture.snapshot(marker=False, migration_scope="G5_FINAL_AGGREGATE")
+            if entry is not None:
+                prior.entries[entry.path] = entry
+            return self.publish(prior)
+
+        activation = publish_prior(activation_entry)
+        publish_prior(main_entry)
+        active, completed = self.candidate("active"), self.candidate(new=True)
+        for view in (active, completed):
+            view.entries[reading.path] = reading
+        candidate, completion = self.completed_batch(active=active, completed=completed)
+        return activation, candidate, completion
+
+    def legacy_errors(self, activation, candidate):
+        control = self.fixture.control()
+        control["activation_baseline_commit"] = activation
+        with patch("validate_repository.PROJECT_INITIATION_BASELINE", activation):
+            paths = project_initiation_baseline_paths(candidate.root, control)
+            return validate_project_initiation_gate(candidate, paths, control)
+
+    def test_portable_completion_preserves_untyped_activation_reading(self):
+        path = self.fixture.prefix + "03 Volume Deep Readings/OLD.md"
+        old = SnapshotEntry(path, "100644", b"---\ntitle: Old\n---\nFrozen\n")
+        activation, candidate, completion = self.legacy_batch(
+            activation_entry=old, main_entry=old, reading=old,
+        )
+        self.assertEqual(self.legacy_errors(activation, candidate), [])
+
+        # Re-export with the original blob available. The fallback must still
+        # participate in the completed/current reading-set comparison.
+        for replacement in (None, authority_markdown("ledger"), old.data + b"edit"):
+            with self.subTest(replacement=replacement):
+                altered = GitSnapshot(self.root, "ALTERED", candidate.entries)
+                if replacement is None:
+                    del altered.entries[path]
+                else:
+                    altered.entries[path] = SnapshotEntry(path, "100644", replacement)
+                self.bind_completion(altered, completion)
+                errors = self.legacy_errors(activation, altered)
+                self.assertTrue(any("reading set or bytes differ" in e for e in errors), errors)
+
+        squash = self.publish(candidate)
+        self.assertEqual(self.legacy_errors(activation, GitSnapshot.from_commit(self.root, squash)), [])
+
+    def test_portable_completion_rejects_unproven_or_invalid_fallback(self):
+        path = self.fixture.prefix + "03 Volume Deep Readings/OLD.md"
+        old = SnapshotEntry(path, "100644", b"---\ntitle: Old\n---\nFrozen\n")
+        changed = SnapshotEntry(path, "100644", old.data + b"edit")
+        link = SnapshotEntry(path, "120000", old.data)
+        moved = SnapshotEntry(path.replace("OLD.md", "MOVED.md"), "100644", old.data)
+        bare = SnapshotEntry(path, "100644", b"# No front matter\n")
+        wrong = SnapshotEntry(path, "100644", b"---\nartifact_type: false\n---\n")
+        null = SnapshotEntry(path, "100644", b"---\nartifact_type: null\n---\n")
+        malformed = SnapshotEntry(path, "100644", b"---\ntitle: Old\n")
+        for case, baseline, main, reading in (
+            ("new", None, None, old),
+            ("post-activation", None, old, old),
+            ("renamed", old, moved, moved),
+            ("changed since activation", old, changed, changed),
+            ("missing on main", old, None, old),
+            ("different on main", old, changed, old),
+            ("changed in batch", old, old, changed),
+            ("activation mode", link, old, old),
+            ("main mode", old, link, old),
+            ("proof mode", old, old, link),
+            ("no front matter", bare, bare, bare),
+            ("wrong type", wrong, wrong, wrong),
+            ("explicit null", null, null, null),
+            ("invalid YAML", malformed, malformed, malformed),
+        ):
+            with self.subTest(case=case):
+                activation, candidate, _ = self.legacy_batch(
+                    activation_entry=baseline, main_entry=main, reading=reading,
+                )
+                errors = self.legacy_errors(activation, candidate)
+                self.assertTrue(any("invalid completed-run publication proof" in e
+                                    and reading.path in e for e in errors), errors)
 
     def test_completion_proof_rejects_missing_or_corrupt_historical_objects(self):
         candidate, _ = self.completed_batch()
