@@ -1,5 +1,13 @@
 # PACTRIH Study Changelog
 
+## 2026-12-29 — CSV v38 / Interactive Atlas v4
+
+- Publish Kyoichi Otomo (The Cornered Mouse Dreams of Cheese manga, U01–S01) with P6 A4 C4 T1 R6 I5 H4.
+- Publish Fujinami Kaho (Days with My Stepsister LN, V03–V14) with P8 A6 C6 T5 R7 I2 H1.
+- Publish Yomiuri Shiori (Days with My Stepsister LN, April 2019–October 2022) with P7 A6 C5 T2 R6 I3 H1.
+- Publish Hinami Aoi (Bottom-Tier Character Tomozaki LN, V01–V11) with P6 A4 C7 T3 R6 I7 H5.
+- Refit the PCA and Ward projection over 163 profiles. Among profiles already published, the cluster changes for 56 at k=8, 44 at k=10 and 42 at k=12.
+
 ## 2026-12-28 — CSV v37 / Interactive Atlas v4
 
 - Publish Narasaka Maaya (Days with My Stepsister LN, V01–V18) with P8 A6 C6 T2 R5 I3 H1.
