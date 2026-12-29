@@ -16,7 +16,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-29
-revision: NAMES-2026-12-29Q
+revision: HISTORY-2026-12-29S
 ---
 
 # To Be Hero X V2 — Claim Revision and Confidence Ledger
@@ -31,7 +31,7 @@ It is distinct from three neighboring artifact classes:
 
 1. **Frozen episode deep readings** preserve what a careful viewer could responsibly infer at each original broadcast boundary.
 2. **Topical longitudinal ledgers** remain the detailed current authorities for mechanics, chronology, personhood, public narrative, institutions, relationships, language, and form.
-3. **`V1_TO_V2_REVISION_LEDGER.md`** evaluates the earlier V1 corpus and will be stabilized separately after this document.
+3. The [Phase 2 V1 ledger](V1_TO_V2_REVISION_LEDGER.md) records the transitions assigned to imports. [22](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md) checks their attribution against the essay and distinguishes them from the tests in §8.
 
 This document does not replace those homes. It reconciles them.
 
@@ -437,7 +437,7 @@ This table records the most consequential changes from the prospective V2 claim 
 | X's current personality is enough to solve the constitutional problem. | `DOWNGRADE / REJECT` as guarantee | His private-role ethic is meaningful but not a reciprocal institutional settlement. |
 | Original Nice's hero aspiration was manufactured by Shang De. | `REVISE` | The aspiration was genuine; Shang De colonized and weaponized it. |
 | Original Nice's suicide is caused simply by the perfection ability. | `REJECT / REVISE` | The source supports a multicausal chain involving Shang De's demands, Smile, grief, exposure and likely contamination, perfection pressure, totalization, and prior history. |
-| Nice did not genuinely care for Smile because he later becomes violent. | `REJECT` | Smile is a private moral anchor; Nice's disobedience and grief demonstrate genuine attachment. |
+| Nice did not genuinely care for Smile because he later becomes violent. | `REJECT` | The childhood attachment, timing of the intervention and later grief support genuine care. Acting before a winner is known fits disobedience. Timing alone leaves other motives possible (S25–27, S49–50). |
 | Veteran E-Soul is merely a false corporate incumbent. | `REJECT` | His covenant and public role are sincere even as succession becomes coercively engineered. |
 | Yang's public coronation alone proves formal E-Soul succession. | `DOWNGRADE / OPEN` | Social succession is secure; legal/metaphysical bearer continuity remains open. |
 | Qīng's luck is perfectly deterministic. | `REJECT` | Recurrent effects and public association are real; exact mechanics and determinism remain unresolved. |
@@ -447,7 +447,7 @@ This table records the most consequential changes from the prospective V2 claim 
 | Queen's defeat is only strategic surprise. | `STRENGTHEN / REVISE` | Targeted AV evidence establishes a sustained embodied private crisis of control. |
 | Queen drinks to cope with losing. | `REJECT` as an established action or strong inference | E11 remote, E12 bottles, no confirmed use. See F18. |
 | Luo Li's heroic growth requires masculinization or aesthetic rejection. | `REJECT` | Her authored suit preserves cuteness, color, expressiveness, and technical competence. |
-| Ghostblade's silence is entirely natural. | `REJECT / REVISE` | Preexisting processing difficulty is hardened into public/relational constraint. |
+| Ghostblade's silence is entirely natural. | `REJECT / REVISE` | Wang Yi already likes quiet. He describes the effect of Trust on speech. His difficulty recognizing feelings is a separate report with an uncertain onset. See P14 and CH08. |
 | Ghostblade's protection of Nuonuo resolves abandonment. | `REJECT` | Protection changes his trajectory but does not retrospectively supply presence or consent. |
 | Big Johnny's transformation is proven Trust-caused or Fear-caused. | `OPEN` | Crisis adjacency and later mechanics do not settle the causal substrate. |
 | A-Hu's hero role is only Xinya's projection. | `REJECT` | The role becomes reciprocal when A-Hu recognizes and chooses its telos. |
@@ -773,6 +773,12 @@ Use [formal §21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidenc
 **Current use of the 2026-10-25 substrate follow-up** (existing E15/E17/E21/E24 packets). The [bounded static/text audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md) supplies nine source-qualified corrections. SUB-01/02 locate the depicted recruiter and written E16 credit (apply G22 to authorship). SUB-03/04 recover the E17 Year-18 card and correct the HUD to heart80/lungs30/stomach50/kidneys10. SUB-05/06 recover the anonymous `未知联系人 / 别做多余的事` (“Unknown contact / Don’t do anything extra”) notification and real tank scene. SUB-07/08 correct the E22 displayed clauses and qualify the E24 FOCUS report. SUB-09 resolves growL’s written credit. These narrow results supersede earlier failed-locator and title-source negatives, whose original receipts remain traceable. Declared window start plus local PTS yields nominal WEB coordinates. G, J, S and Z supply the later native checks. Source presence does not settle clinical meaning, named sender/owner, 30/78 progression, continuous action, heard performance or synchronization. The existing C04, F16 and I13 routes are qualified. The 145 keys and Part-II history remain intact. For the later listening and picture decisions use G23, J19, S53, U40 and Z125 above. This follow-up does not complete Phase 5 or Documents 18–20.
 
 The 145 master keys and Part-II history are preserved. Other secure local observations strengthen source retrieval without widening current claims into universal power laws, settled identity continuity, clinical diagnosis, complete acoustic profiles or solved chronology. Model outputs and English subtitles are secondary witnesses; repeated frozen bodies are not independent confirmation. Rejected findings include fabricated exact UI/quotes, mismatched cue IDs, global release offsets, an incorrect injector target and E24 resurrection/reverse-luck certainty. The E24 historical FAIL and remediated current payload are different versions. Full-season handoff receipt is complete; U40 and Z125 complete the first set of direct returns on the consequential obligations. The limits travel with each finding. Phase 5 stays 1/4. Next, comparative synthesis and acceptance of 18–19 before modeling in 20.
+
+### Revisions to the history of claims
+
+**HISTORY-2026-12-29S.** [22](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md) compares the essay with the forty later formulations. Apply [the revised Part I](V1_TO_V2_REVISION_LEDGER.md#reading-the-ledger-after-the-source-checks) when taking a claim from the import history. The propositions tested in [§8](#8-major-claim-transitions-resolved-in-phase-2) include stronger alternatives posed during V2. In particular the unit of Trust per believer and a necessary snap are tests of a reading. The essay advances neither the equation nor the requirement. [05n](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-05n) · [22t](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-22t) · [22v](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-22v) · [23r](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-23r) · [23s](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-23s) · [23ae](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-23ae) · [24aa](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-24aa)
+
+Two changes to the summary in §8 align it with the existing judgments. Nice acts before the result of a fight in which he has a personal stake. Timing bears on a protective reading without isolating a motive. Wang Yi's preference for quiet has an earlier history than his public role. The report about feelings supplies no such date. [21g](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-21g) · [22e](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-22e) · [22f](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-22f) · [15c](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-15c) · [15h](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-15h) · [15i](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-15i) · [CH10](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#judgment-ch10) · [P14](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#judgment-p14) · [CH08](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#judgment-ch08). No master decision or protected question changes here.
 
 ---
 
