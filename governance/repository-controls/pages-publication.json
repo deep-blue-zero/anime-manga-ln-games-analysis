@@ -1,0 +1,19 @@
+{
+  "schema": "anime-manga-ln-games-analysis/pages-publication/v1",
+  "workflow": ".github/workflows/pages.yml",
+  "production_branch": "main",
+  "surfaces": [
+    {
+      "id": "pactrih-atlas",
+      "title": "PACTRIH Interactive Ethical Atlas",
+      "source": "studies/pactrih-ethical-topology/interactive/atlas.html",
+      "release_manifest": "studies/pactrih-ethical-topology/audits/release_manifest.json",
+      "manifest_artifact": "interactive/atlas.html",
+      "published_path": "pactrih/index.html"
+    }
+  ],
+  "generated_files": [
+    "index.html",
+    "release.json"
+  ]
+}

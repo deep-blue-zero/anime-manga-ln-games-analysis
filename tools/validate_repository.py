@@ -337,7 +337,13 @@ def validate_audit_workflow(
         "audit_args+=(--discovery-branch-confinement)",
         'steps.validate.outputs.integration_state',
         'mkdir -p "${MANGA_ANIME_TEST_TMP}"',
-        'python tools/audit_execution.py --snapshot commit --commit "${AUDIT_COMMIT}" --report-json "${RUNNER_TEMP}/test-timings.json"',
+        'python tools/audit_execution.py --snapshot commit --commit "${AUDIT_COMMIT}" --scope auto --report-json "${RUNNER_TEMP}/test-timings.json"',
+        '            python tools/validate_repository.py "${audit_args[@]}"\n'
+        "            tests=0\n"
+        '            wait "${tests_pid}" || tests=$?\n'
+        '            cat "${RUNNER_TEMP}/tests.log"\n'
+        '            test "${tests}" -eq 0\n',
+        '            python tools/validate_repository.py "${audit_args[@]}"\n            run_tests\n          fi\n',
         '--timings-json "${RUNNER_TEMP}/audit-timings.json"',
     )
     for fragment in required_fragments:
@@ -2394,8 +2400,14 @@ def validate_project_initiation_gate(
     authority: AuthorityGraph | None = None,
     *,
     check_evaluation_closeout: bool = False,
+    comparison: str | None = None,
 ) -> list[str]:
-    """Enforce the prospective project-initiation gate without rewriting legacy roots."""
+    """Enforce the prospective project-initiation gate without rewriting legacy roots.
+
+    ``comparison`` is the main commit that admissions, seals and releases are
+    judged against; see ``initiation_comparison_commit``. Without it they use
+    main's tip, or its first parent when the snapshot is that tip.
+    """
 
     errors: list[str] = []
     if control is None:
@@ -2426,9 +2438,10 @@ def validate_project_initiation_gate(
         )
         base_seals: dict[str, tuple[str, dict[str, str]]] = {}
         releases: dict[str, tuple[str, dict[str, str]]] = {}
+        comparison = None
     else:
-        base_seals = _base_run_closure_seals(snapshot.root, base_commit)
-        releases = _base_run_closure_releases(snapshot.root, base_commit)
+        base_seals = _base_run_closure_seals(snapshot.root, comparison or base_commit)
+        releases = _base_run_closure_releases(snapshot.root, comparison or base_commit)
     current_seals_by_prefix: dict[str, Mapping[str, Any]] = {}
 
     rows: list[tuple[str, Mapping[str, Any]]] = []
@@ -2459,13 +2472,13 @@ def validate_project_initiation_gate(
     admission_tree: dict[str, tuple[str, str]] = {}
     prior_rows: dict[str, list[Mapping[str, Any]]] = {}
     history = None
-    comparison = None
     if base_commit is not None:
         try:
-            comparison = (
-                run_git(snapshot.root, "rev-parse", base_commit + "^1").decode().strip()
-                if snapshot.identity == base_commit else base_commit
-            )
+            if comparison is None:
+                comparison = (
+                    run_git(snapshot.root, "rev-parse", base_commit + "^1").decode().strip()
+                    if snapshot.identity == base_commit else base_commit
+                )
             raw = run_git(snapshot.root, "ls-tree", "-r", "-z", "--full-tree", comparison)
             for item in raw.split(b"\0"):
                 if item:
@@ -4279,6 +4292,28 @@ def _reconstruction_integration_base(root: Path, target: str | None, kind: str) 
     return base
 
 
+def initiation_comparison_commit(root: Path, kind: str, commit: str | None) -> str | None:
+    """Return the main commit that a snapshot's run state and seals are judged against.
+
+    A branch is compared with the main it already contains, so another project's
+    newer history on main cannot fail it. A commit already on main is compared
+    with its first parent, however far main has advanced since. Protected main
+    accepts only an up-to-date head, for which this is main's tip.
+    """
+
+    target = _reconstruction_target_commit(root, kind, commit)
+    main_commit = _run_closure_base_commit(root)
+    if kind != "commit" and target is not None and main_commit is not None:
+        try:
+            merging = run_git(root, "rev-parse", "--verify", "-q", "MERGE_HEAD^{commit}").decode("ascii").strip()
+        except DomainError:
+            merging = None
+        if merging is not None:
+            # A merge being prepared already contains the main it is merging.
+            return run_git(root, "merge-base", main_commit, target, merging).decode("ascii").strip()
+    return _reconstruction_integration_base(root, target, kind)
+
+
 def _reconstruction_delta_paths(root: Path, kind: str, base: str, commit: str | None) -> set[str]:
     if kind == "commit":
         args = ["diff", "--name-only", "--no-renames", "-z", base, str(commit), "--"]
@@ -4677,6 +4712,7 @@ def main() -> int:
                             project_gate_control,
                             authority,
                             check_evaluation_closeout=args.phase == "current",
+                            comparison=initiation_comparison_commit(root, kind, commit),
                         )
                     )
                 except DomainError as exc:
