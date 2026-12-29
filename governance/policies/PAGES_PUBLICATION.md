@@ -8,7 +8,7 @@ The intended address is `https://deep-blue-zero.github.io/anime-manga-ln-games-a
 
 [`pages-publication.json`](../repository-controls/pages-publication.json) is the complete allowlist. Each entry under `surfaces` names one tracked file, the release manifest that records its accepted size and SHA-256, and its published path. The file is published byte for byte. `generated_files` lists the only other output: a navigation page and a provenance record, both written during the run and never committed.
 
-Nothing else may be published: no dataset, assessment record, source media, other repository file or directory. The first and only surface is the PACTRIH atlas.
+Nothing else may be published: no separate dataset, assessment record, source media, other repository file or directory. The first and only surface is the PACTRIH atlas, which already contains the scores it displays.
 
 ## Conditions for every deployment
 
@@ -69,6 +69,8 @@ To reproduce the site locally, run `python tools/stage_pages_site.py --commit <f
 
 ## Failure and removal
 
-A failed or skipped run leaves the last successful deployment in place, so the site can lag `main` but does not break. The provenance record shows which commit is live.
+- **A run that fails or is skipped before the deploy step** publishes nothing. The last deployment stays up, so the site can lag `main`.
+- **A failed `verify` job** means the public pages did not match the staged files. The new files may already be live. Open the site's `release.json` to see which commit it serves before deciding anything.
+- **A run of quick merges** can delay an update. Merges may land before `main`'s own audit of the previous one finishes, and only the current head is deployed. The last merge in the run publishes everything once its audit passes.
 
 Repair forward. To correct a published release, merge a corrected one. To take the site down, the owner unpublishes it in the Pages settings and disables the workflow.
