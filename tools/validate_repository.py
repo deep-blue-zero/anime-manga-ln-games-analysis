@@ -11,7 +11,7 @@ import re
 import shlex
 import unicodedata
 from pathlib import Path, PurePosixPath
-from typing import Any, Mapping
+from typing import Any, Callable, Mapping
 from urllib.parse import unquote_to_bytes
 
 from character_index_core import (
@@ -2100,7 +2100,8 @@ def _validate_run_admission(
 
 
 def _completed_publication_previous(
-    snapshot: GitSnapshot, prefix: str, entrypoint: str, classification: Mapping[str, Any]
+    snapshot: GitSnapshot, prefix: str, entrypoint: str, classification: Mapping[str, Any],
+    unchanged_on_main: Callable[[str, Any], bool],
 ) -> tuple[Any, list[str]]:
     """Recover an exact historical completion without trusting a mutable label."""
     path = prefix + PROOF_NAME
@@ -2127,6 +2128,8 @@ def _completed_publication_previous(
         if transition:
             raise DomainError("completion proof has no valid active-to-completed transition: " + "; ".join(transition))
 
+        legacy_paths: set[str] = set()
+
         def readings(view: GitSnapshot) -> dict[str, bytes]:
             result = {}
             for name, entry in view.entries.items():
@@ -2134,17 +2137,32 @@ def _completed_publication_previous(
                     classified, fallback, failures = _is_substantive_sequential_artifact(
                         name, entry, classification,
                     )
-                    if failures or fallback:
+                    if failures:
                         raise DomainError("completion proof cannot classify historical/current Markdown: " + name)
                     if classified:
                         if not entry.qualifies_as_evidence:
                             raise DomainError("completion proof reading is not a regular blob: " + name)
+                        if fallback:
+                            legacy_paths.add(name)
                         result[name] = entry.data
             return result
 
         frozen, candidate = readings(completed), readings(snapshot)
         if not frozen or frozen != candidate:
             raise DomainError("completion proof reading set or bytes differ from the completed snapshot")
+
+        # Sections 3.9.3–4: keep untyped readings in both sets. Only an
+        # omitted field on the exact activation and admission-base blob is safe.
+        if legacy_paths:
+            activation = GitSnapshot.from_commit(
+                snapshot.root, PROJECT_INITIATION_BASELINE, paths=legacy_paths,
+            )
+            for name in sorted(legacy_paths):
+                entry = snapshot.entries[name]
+                front = _yaml_front_matter(entry.data, name)
+                if (front is None or "artifact_type" in front
+                        or activation.get(name) != entry or not unchanged_on_main(name, entry)):
+                    raise DomainError("unverified legacy reading in completion proof: " + name)
         return active, []
     except (DomainError, UnicodeError, ValueError, TypeError) as exc:
         return None, [f"{path}: invalid completed-run publication proof: {exc}"]
@@ -2620,7 +2638,7 @@ def validate_project_initiation_gate(
                         and ("run_state" not in prior_state or (
                             isinstance(prior_run, str) and prior_run in TERMINAL_RUN_STATES))):
                     proved_previous, proof_errors = _completed_publication_previous(
-                        snapshot, project_prefix, entrypoint, classification,
+                        snapshot, project_prefix, entrypoint, classification, unchanged_on_main,
                     )
                     errors.extend(proof_errors)
                     if proved_previous is not None:
