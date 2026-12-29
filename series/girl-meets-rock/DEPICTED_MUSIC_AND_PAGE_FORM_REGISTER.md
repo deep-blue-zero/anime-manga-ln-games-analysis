@@ -2,13 +2,13 @@
 title: "Girl meets Rock! — Depicted Music and Page Form Register"
 artifact_id: GMR_FORM_REGISTER
 artifact_type: depicted_music_page_form_register
-version: "2.1"
+version: "2.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "Cumulative depicted-music, page-form, expressive-economy, and Japanese graphic-voice records through closed Volume 09 (GMR-JP-V01..V09 / GMR-TX-0001..0009) and longitudinal checkpoints GMR_CP01 and GMR_CP02; next operation GMR_CP03 (scheduled longitudinal checkpoint at V09); permanent absent-audio boundary enforced"
+authority_scope: "Cumulative depicted-music, page-form, expressive-economy, and Japanese graphic-voice records through closed Volume 09 (GMR-JP-V01..V09 / GMR-TX-0001..0009) and longitudinal checkpoints GMR_CP01, GMR_CP02, and GMR_CP03; next operation V10 (GMR-JP-V10 / GMR-WV-0010); permanent absent-audio boundary enforced"
 source_boundary: "Japanese collected manga V01–V09 admitted and closed (GMR-WV-0001..0009; 1,849/1,849 admitted occurrences inspected; V01 i0206–i0207 & V02 i0198–i0199 previews excluded; V03–V09 0 preview pages); V10–V12 unadmitted; no audio or audiovisual witness supplied"
 created: 2026-11-07
 last_updated: 2026-12-29
@@ -340,8 +340,8 @@ Every row binds strictly one-to-one; passages without an external listening audi
 
 | Administrative ID | Initial condition | State | Closure/limit |
 |---|---|---|---|
-| GMR-FA-001 | No pages/lettering/depicted instruments inspected | **IN_PROGRESS (`V01`–`V09` & `GMR_CP01`–`CP02` closed)** | `GMR-DA`/`L`/`PA`/`AR`/`V`/`J` populated 1-to-1 through `V09` (`GMR-TX-0001`–`0009`); next: `GMR_CP03` |
-| GMR-FA-002 | No on-page song/reference or audience argument established | **IN_PROGRESS (`V01`–`V09` & `GMR_CP01`–`CP02` closed)** | `126` V01–V09 musical environments (`84` `GMR-AR`, `130` `GMR-CH`, `62` `GMR-RD`) closed with `0` audio violations; next longitudinal audit at `GMR_CP03` (`V01`–`V09`) |
+| GMR-FA-001 | No pages/lettering/depicted instruments inspected | **IN_PROGRESS (`V01`–`V09` & `GMR_CP01`–`CP03` closed)** | `GMR-DA`/`L`/`PA`/`AR`/`V`/`J` populated 1-to-1 through `V09` (`GMR-TX-0001`–`0009`) and audited at `GMR_CP03`; next: `V10` |
+| GMR-FA-002 | No on-page song/reference or audience argument established | **IN_PROGRESS (`V01`–`V09` & `GMR_CP01`–`CP03` closed)** | `126` V01–V09 musical environments (`84` `GMR-AR`, `130` `GMR-CH`, `62` `GMR-RD`) reconciled at `GMR_CP03` with `0` audio violations; next: `V10` |
 | GMR-FA-003 | Audio/AV not supplied | **SOURCE_SCOPE_LIMIT** | Permanently enforced in V01–V09; zero heard-performance claims |
 
 | History ID | Date | Operation | Result |
@@ -358,3 +358,4 @@ Every row binds strictly one-to-one; passages without an external listening audi
 | GMR-FH-010 | 2026-12-29 | Atomic V07 closeout (`GMR-TX-0007`) | Added 1-to-1 `GMR-DA`/`L`/`PA`-`0069`–`0088`, `GMR-AR-0050`–`0064` (20-row Passage ID map; `i0059` P2/`i0095` P5/`i0148` P4 extents verified), `GMR-V-0032`–`0036` (`1` asymmetric continuous narrative spread `i0058`–`i0059`, empirical falsification of V06's `100%` gradient-exit rule via `2/10` hard exits `i0075`→`i0076`/`i0109`→`i0110`, `12` dialogue-free pages incl. `i0135`, `i0139` P2 tuner, `i0063` P5 `田中` slippers, `8/8` folios `offset = -2`), re-tested `GMR-V-0006` (`GMR-R-0057`: 5 V07 falsifier classes), `GMR-J-0033`–`0038`, `GMR-RD-0035`–`0043`; zero audio inference; next `V08` |
 | GMR-FH-011 | 2026-12-29 | Atomic V08 closeout (`GMR-TX-0008`) | Added 1-to-1 `GMR-DA`/`L`/`PA`-`0089`–`0106`, `GMR-AR-0065`–`0077` (18-row Passage ID map; `0` non-clinical slips), `GMR-V-0037`–`0041` (`1` sole continuous cross-gutter narrative spread `i0180`–`i0181` with Page 12 delayed Ch. 75 title, `9×20` parity, `5/7` = `71.4%` gradient exits vs. `2/7` = `28.6%` hard cuts across `7` black/gradient episodes + `3` hard-entry cuts + `3` white-gutter blocks incl. `i0143` P2–P3 & `i0145` P3–P4, cutaway acoustic pickup/bird inlays `i0064` P4 `2x`, `10`-panel silent run `i0079`, `1/1` folio `i0077`=`75` `offset = -2`), re-tested `GMR-V-0006` (`GMR-R-0067`: 6 V08 falsifier classes), `GMR-J-0039`–`0045` (`2x` `o o` tails, `生態系（けいおんぶ）` (“ecosystem [Light Music Club]”), Sashikawa Kansai/Standard split), `GMR-RD-0044`–`0050`; zero audio inference; next `V09` |
 | GMR-FH-012 | 2026-12-29 | Atomic V09 closeout (`GMR-TX-0009`) | Added 1-to-1 `GMR-DA`/`L`/`PA`-`0107`–`0126`, `GMR-AR-0078`–`0084` (20-row Passage ID map; `0125`–`0126` `POST_FREEZE_BONUS`), `GMR-V-0042`–`0047` (`0` main continuous spreads, `1` paratext spread, `19+1` odd-parity chapters, four-volume gradient-exit decline extended to `25.0%` [`1/4`] gradient vs. `75.0%` [`3/4`] hard-cut across `M1`–`M4` + `5`-panel white-gutter `i0054`–`i0055`, `3` Tier-A zero-text pages `i0129`/`i0139`/`i0181`, `0/215` marginal folios & `11/11` TOC at `offset = -2`), re-tested `GMR-V-0006` (`GMR-R-0077`: Mizuo deadpan symmetry & Noro `「ボケる雰囲気が全然無いからわかりにくいねん」` (“You have zero joking atmosphere, so it is hard to tell”) meta-falsification), `GMR-J-0046`–`0057` (`i0012` P1 `o o` cue, `i0015` P1–P3 triple stratification, `i0143` P5 pointed-tail spoken mutter, `i0187` P1 `2x` Kazushi/Tōno & P3 tailless voice-over), `GMR-RD-0051`–`0062`; zero audio inference; next `GMR_CP03` (`V01`–`V09`) |
+| GMR-FH-013 | 2026-12-29 | Longitudinal checkpoint `GMR_CP03` (`V01`–`V09`) absent-audio, visual-form & Japanese graphic-voice audit | Verified `0` `GMR-SG-003` absent-audio violations across all `126` musical environments (`GMR-DA`/`L`/`PA`-`0001`–`0126`), `84` `GMR-AR`, `130` `GMR-CH`, `41` `GMR-SD` (`0029` resolved), and `62` `GMR-RD`; reconciled `GMR-V-0001`–`0047`, four-volume black-gutter gradient-exit decay curve (`V06 100.0% → V07 80.0% → V08 71.4% → V09 25.0%`), nine-volume `GMR-V-0006` verdict (`PARTIALLY FALSIFIED AS A STANDALONE LINEWORK CLAIM; CONFIRMED ONLY AS A CONTEXT-COUPLED RELATIONAL SYSTEM`), and `GMR-J-0001`–`0057`; authorized next `V10` |

@@ -2,13 +2,13 @@
 title: "Girl meets Rock! — Group, Relationship and Routine Ledger"
 artifact_id: GMR_GROUP_LEDGER
 artifact_type: group_relationship_routine_ledger
-version: "2.2"
+version: "2.3"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "Cumulative subject, group, directed-relationship, knowledge, ordinary-life, and state-change records through closed Volume 09 (GMR-JP-V01..V09 / GMR-TX-0001..0009) and longitudinal checkpoints GMR_CP01 and GMR_CP02; next operation GMR_CP03 (scheduled longitudinal checkpoint at V09); no audio witness supplied"
+authority_scope: "Cumulative subject, group, directed-relationship, knowledge, ordinary-life, and state-change records through closed Volume 09 (GMR-JP-V01..V09 / GMR-TX-0001..0009) and longitudinal checkpoints GMR_CP01, GMR_CP02, and GMR_CP03; next operation V10 (GMR-JP-V10 / GMR-WV-0010); no audio witness supplied"
 source_boundary: "Japanese collected manga V01–V09 admitted and closed (GMR-WV-0001..0009; 1,849/1,849 admitted occurrences inspected; V01 i0206–i0207 & V02 i0198–i0199 previews excluded; V03–V09 0 preview pages); V10–V12 unadmitted; no audio witness supplied"
 created: 2026-11-07
 last_updated: 2026-12-29
@@ -440,7 +440,7 @@ Every ID binds strictly one-to-one to a single directed edge (matching [GMR_JP_V
 | `GMR-REL-0163` | San Kameya (`0059`) → Rin Kōyama (`0003`) | S | Tamaki-endorsed alliance mixed with wary awe at Rin's `「悪い顔……」` (“evil face……”, `i0120` P4) & eerie efficacy (`i0144` P1) |
 | `GMR-REL-0164` | Rin Kōyama (`0003`) → San Kameya (`0059`) | S | Strategic patronage positioning herself as loyal aide (`i0144` P2) to build presidential leverage (`i0144` P3–`i0145` P1) |
 | `GMR-REL-0165` | Kazushi Kameya (`0058`) → Rin Kōyama (`0003`) | S | Wholehearted gratitude and unguarded trust (`i0121` P2, `i0144` P1) |
-| `GMR-REL-0166` | Rin Kōyama (`0003`) → Kazushi Kameya (`0058`) | S | Instrumental coalition-building securing backing for 2026 presidential bid (`i0144` P3) |
+| `GMR-REL-0166` | Rin Kōyama (`0003`) → Kazushi Kameya (`0058`) | S | Instrumental coalition-building securing backing for next-year (`「1年後…」` (“in one year”), 2025 on the weekday-aligned calendar) Club Presidency bid (`i0144` P3, aligned per `GMR-R-0086` Item B) |
 | `GMR-REL-0167` | San Kameya (`0059`) → Ryūya Taguchi (`0040`) | S | Tamaki-endorsed inclusion & continued reliance (`i0121` P3) |
 | `GMR-REL-0168` | Ryūya Taguchi (`0040`) → San Kameya (`0059`) | S | Courteous, modest cooperation (`「俺はなんもしてないっす」` (“I didn't do anything”), `i0121` P3) |
 | `GMR-REL-0169` | Asaka Tsuru (`0057`) → Mei (`0088`) | S | Covertly provoked Mei's grievances to engineer breakup, blithely noting Mei didn't need to quit (`i0115` P4 `2x`) |
@@ -586,9 +586,9 @@ Full character, group, directed-tie, chronological, and ordinary-life prose anal
 
 | Administrative ID | Initial gap | State | Closure |
 |---|---|---|---|
-| GMR-GA-001 | No subjects/groups/ties admitted | **IN_PROGRESS (`V01`–`V09` & `GMR_CP01`–`CP02` closed)** | `159` active distinct 1-to-1 subjects (`163` allocated IDs `0001`–`0016`, `0026`–`0038`, `0040`–`0173` minus `4` merged aliases `0034`→`0026`, `0048`→`0006`, `0087`→`0060`, `0082`→`0012`; `0017`–`0025` & `0039` reserved unassigned; `0` new merges in V09), `GMR-G-0001`–`0048`, and `337` recorded 1-to-1 directed-tie IDs (`333` active distinct edges; `POST_FREEZE_*`/`PARATEXT_*` strictly segregated) closed at `GMR-TX-0001`–`0009`; next: `GMR_CP03` |
-| GMR-GA-002 | Ordinary/context/knowledge/relationship coverage unknown | **IN_PROGRESS (`V01`–`V09` & `GMR_CP01`–`CP02` closed)** | `GMR-O-0001`–`0074` and `GMR-K-0001`–`0115` closed through `V09`; next longitudinal audit at `GMR_CP03` (`V01`–`V09`) |
-| GMR-GA-003 | No role, capability or development pattern established | **IN_PROGRESS (`V01`–`V09` & `GMR_CP01`–`CP02` closed)** | `GMR-CG-0001`–`0080` closed through `V09` with rivals and zero imagined performance; audited next at `GMR_CP03` before `V10`–`V12` |
+| GMR-GA-001 | No subjects/groups/ties admitted | **IN_PROGRESS (`V01`–`V09` & `GMR_CP01`–`CP03` closed)** | `159` active distinct 1-to-1 subjects (`163` allocated IDs `0001`–`0016`, `0026`–`0038`, `0040`–`0173` minus `4` merged aliases `0034`→`0026`, `0048`→`0006`, `0087`→`0060`, `0082`→`0012`; `0017`–`0025` & `0039` reserved unassigned; `0` new merges in V09), `GMR-G-0001`–`0048`, and `337` recorded 1-to-1 directed-tie IDs (`333` active distinct edges; `POST_FREEZE_*`/`PARATEXT_*` strictly segregated) closed at `GMR-TX-0001`–`0009` & reconciled at `GMR_CP03`; next: `V10` |
+| GMR-GA-002 | Ordinary/context/knowledge/relationship coverage unknown | **IN_PROGRESS (`V01`–`V09` & `GMR_CP01`–`CP03` closed)** | `GMR-O-0001`–`0074` and `GMR-K-0001`–`0115` closed through `V09` and reconciled at `GMR_CP03`; next: `V10` |
+| GMR-GA-003 | No role, capability or development pattern established | **IN_PROGRESS (`V01`–`V09` & `GMR_CP01`–`CP03` closed)** | `GMR-CG-0001`–`0080` closed through `V09` and audited at `GMR_CP03` with rivals and zero imagined performance; next: `V10` |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -605,3 +605,4 @@ Full character, group, directed-tie, chronological, and ordinary-life prose anal
 | GMR-GH-011 | 2026-12-29 | Atomic V07 closeout (`GMR-TX-0007`) | Merged `0087`→`0060` (unifying `0160`–`0161` into `0093`–`0094`), resolved `0064`→`鷹見竜季` (`たかみ りゅうき`), verified `0003` (`i0014` P3–P6 `2x`) & `0011` (`i0068` P2 `2x`); added `18` 1-to-1 subjects `GMR-S-0109`–`0126` (`0123`–`0126` `POST_FREEZE_BONUS`), `GMR-G-0029`–`0033`, `45` 1-to-1 directed ties `GMR-REL-0189`–`0233` (`0224`–`0233` `POST_FREEZE_*`), `GMR-K-0071`–`0082`, `GMR-O-0045`–`0052`, `GMR-CG-0050`–`0058`; `0` Vol. 8 preview exclusions; next `V08` |
 | GMR-GH-012 | 2026-12-29 | Atomic V08 closeout (`GMR-TX-0008`) | Executed 4th retired alias merge `0082`→`0012` (`須田陸人`), resolved `GMR-G-0029` in place (`Aerial Stem`), upgraded `0014`/`0040`/`0050`/`0052`–`0056`/`0058`/`0077`/`0081`/`0092`/`0094`–`0096`/`0114`–`0116` in place; added `18` 1-to-1 subjects `GMR-S-0127`–`0144` (`130` active subjects; `0144` `POST_FREEZE_EXTRA`), `GMR-G-0034`–`0039` (`0039` `POST_FREEZE_BONUS`), `48` 1-to-1 directed ties `GMR-REL-0234`–`0281` (`277` active edges), `GMR-K-0083`–`0097`, `GMR-O-0053`–`0062`, `GMR-CG-0059`–`0068`; `0` Vol. 9 preview exclusions; next `V09` |
 | GMR-GH-013 | 2026-12-29 | Atomic V09 closeout (`GMR-TX-0009`) | `0` new merges; resolved/upgraded in place `0113`→`川上純` (`かわかみ じゅん`), `0086`→`生田心春` (`いくた こはる`), `0054`→`色川亜由美` (`あゆみ`), `0053`→`古旗柚葉` (main graduation resolving `GMR-SD-0029`), `0079` Misato Nakatsu, & `0076` Ochiai (`i0187` P1 `2x` Kazushi/Tōno lock); added `29` 1-to-1 subjects `GMR-S-0145`–`0173` (`159` active distinct subjects; `0166` `PARATEXT_COMMENTARY`, `0167`–`0173` `POST_FREEZE_BONUS`), `GMR-G-0040`–`0048`, `56` 1-to-1 directed ties `GMR-REL-0282`–`0337` (`333` active edges), `GMR-K-0098`–`0115`, `GMR-O-0063`–`0074`, `GMR-CG-0069`–`0080`; `0` Vol. 10 preview exclusions; next `GMR_CP03` (`V01`–`V09`) |
+| GMR-GH-014 | 2026-12-29 | Longitudinal checkpoint `GMR_CP03` (`V01`–`V09`) cast, group, tie, chronology & anti-compression audit | Audited `159` active distinct 1-to-1 subjects (`163` allocated minus `4` merges `0034`→`0026`, `0048`→`0006`, `0087`→`0060`, `0082`→`0012`; `0017`–`0025` & `0039` reserved), `GMR-G-0001`–`0048`, `337` directed-tie IDs (`333` active distinct edges), `GMR-K-0001`–`0115`, `GMR-O-0001`–`0074`, and `GMR-CG-0001`–`0080`; directly repaired row `GMR-REL-0166` (`next-year (「1年後…」 (“in one year”), 2025 on the weekday-aligned calendar) Club Presidency bid`) per `GMR-R-0086` Item B; authorized next `V10` |
