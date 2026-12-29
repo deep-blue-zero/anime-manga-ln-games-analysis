@@ -2,7 +2,8 @@
 title: "Haikyu!! — Checkpoint 03, Colour Edition Volumes 11–15"
 artifact_id: HQ_CP03
 artifact_type: checkpoint
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2026-12-29: two plain slips corrected, the score in section 2.6 (HQ-R-0589) and the day and subject of Yamaguchi's talk with Yachi in section 3.4 (HQ-R-0590); nothing else changed"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +12,7 @@ authority_generation: HQ-INITIAL
 authority_scope: "Reconciliation of the accepted readings and registers of HQ-COL-V11 to HQ-COL-V15 with the state reconciled in checkpoints 01 and 02, at the end of V15; interim synthesis, not a source reading"
 source_boundary: "HQ-COL-V01 to HQ-COL-V15 (HQ-WV-0001 to HQ-WV-0015), 3,017 page images, of which 1,037 belong to the block V11 to V15; no later volume or companion publication admitted"
 created: 2026-12-27
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
@@ -114,7 +115,7 @@ A clearer pattern concerns arrangements made in talk on the court. Their content
 
 Checkpoint 02 found the responses to error divided. The block adds three distinctions.
 
-One concerns intention. In V11 Ukai says of Azumane's timid serve that a serve can go in and still be a fault, and that nobody wants to end a match by his own error (V11 `i0134–i0135`). V14 seems to prove this, since Yamaguchi's safe serve wins the point and shames him. The later pages complicate it. At 21–23 Azumane's hard serve goes out, and in the next rally Matsushima of Wakutani sends a cautious one out as well (V14 `i0136–i0137`). The volume respects the attacking serve and does not reward it. Hinata's own hard serve at match point in V06 had met the same two responses, a captain who tells him to regret it for a moment and no longer, and Kageyama's insults (V06 `i0038–i0039`), so that the case is less new than the V14 record suggests.
+One concerns intention. In V11 Ukai says of Azumane's timid serve that a serve can go in and still be a fault, and that nobody wants to end a match by his own error (V11 `i0134–i0135`). V14 seems to prove this, since Yamaguchi's safe serve wins the point and shames him. The later pages complicate it. At 23–21 Azumane's hard serve goes out, and in the next rally Matsushima of Wakutani sends a cautious one out as well (V14 `i0136–i0137`). The volume respects the attacking serve and does not reward it. Hinata's own hard serve at match point in V06 had met the same two responses, a captain who tells him to regret it for a moment and no longer, and Kageyama's insults (V06 `i0038–i0039`), so that the case is less new than the V14 record suggests.
 
 The second concerns the direction of apology. After the collision Tanaka, unhurt, is ready to feel guilty. Sawamura, hurt, apologises first: he had seen that Tanaka was covering, and his body moved by itself (V14 `i0012–i0013`). A little later Ennoshita asks Tanaka what his “sorry” is for (V14 `i0018`). The question is directed against an apology that would occupy the players with blame.
 
@@ -168,7 +169,7 @@ Checkpoint 02 asked whether Tsukishima would name a reason of his own. He does n
 
 Akiteru is now seen from his own side. He says that he had shown his brother something pitiful, avoids the word lie, guesses the question before it is asked, and answers with a wish to play well that his failure at school has left behind. In V12 he sees that his brother takes defeat by the best for granted, and invites him.
 
-Yamaguchi's sequence is the one in which the block is strictest. His jump serve drops over off the net, he chooses safety for the next, Karasuno profit, and he cannot forgive it (V14 `i0051–i0061`). He leaves with an excuse, and Tsukishima remarks that he does not believe in it (V14 `i0163`). The next morning he tells Yachi why he is afraid: 「俺が決めてたら勝ててたかもしれない」 (“if I'd made it we might have won”) (V15 `i0063`). He does not tell Tsukishima. The friend from whom he had demanded earnestness in V10 is now the one before whom he is ashamed, though Tsukishima has guessed the matter. At the end he asks the coach to send him in (V15 `i0211`). The volume ends before the serve.
+Yamaguchi's sequence is the one in which the block is strictest. His jump serve drops over off the net, he chooses safety for the next, Karasuno profit, and he cannot forgive it (V14 `i0051–i0061`). He leaves with an excuse, and Tsukishima remarks that he does not believe in it (V14 `i0163`). Later the same day, before the semi-final, he tells Yachi why he is afraid: 「俺が決めてたら勝ててたかもしれない」 (“if I'd made it we might have won”) (V15 `i0063`). He means the serve that he missed in the summer; the safe serve is not mentioned. He does not tell Tsukishima. The friend from whom he had demanded earnestness in V10 is now the one before whom he is ashamed, though Tsukishima has guessed the matter. At the end he asks the coach to send him in (V15 `i0211`). The volume ends before the serve.
 
 ### 3.5 Sugawara, Azumane, Tanaka, Nishinoya and the adults
 

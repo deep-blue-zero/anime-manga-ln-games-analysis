@@ -451,13 +451,13 @@ Evidence rows were checked against the image on 2026-12-27. They add places that
 | HQ-E-0347 | V14 i0111–i0115 | SELF_REPORT | Before the rebound Hinata thinks —打てば捕まる (“— if I hit it I'll be caught”), weighs a feint and a shot off the block, and decides to rebuild. Sugawara asks whether it was meant, Tsukishima credits the camp and calls it luck, Kageyama asks where he picked it up | 2.1, 6.2 |
 | HQ-E-0348 | V15 i0064–i0066 | SELF_REPORT | Kageyama explains Iwaizumi's sentence on the six as multiplication and says that Oikawa draws more from hitters than he does in any team; Hinata: except at Karasuno | 3.1 |
 | HQ-E-0349 | V06 i0038–i0039 | OBSERVATION | At match point Hinata's hard serve goes out. Sawamura allows him a moment of regret and no more, Kageyama abuses him | 2.6 |
-| HQ-E-0350 | V14 i0136–i0137 | OBSERVATION | At 21–23 Azumane's hard serve goes out, and then a cautious serve of Matsushima's goes out as well | 2.6 |
+| HQ-E-0350 | V14 i0136–i0137 | OBSERVATION | At 23–21 Azumane's hard serve goes out, and then a cautious serve of Matsushima's goes out as well | 2.6 |
 | HQ-E-0351 | V14 i0012–i0014, i0018 | OBSERVATION | The hurt Sawamura apologises first to Tanaka, whom he had seen covering, and gives his charge to Azumane; Ennoshita asks Tanaka what his “sorry” is | 2.6, 3.2 |
 | HQ-E-0352 | V12 i0098–i0099; V13 i0107–i0109; V14 i0100–i0101; V15 i0033 | SELF_REPORT | Statements on the contribution of one who cannot do the whole: 百沢を活かす為の仕事 (“the work that brings Hyakuzawa into play”); 〝土台〟なら作ってやれる (“a ‘foundation’ I can make for you”); Ennoshita's division of the back; the coach's reduced task for Koganegawa | 2.3 |
 | HQ-E-0353 | V15 i0134–i0137 | OBSERVATION | After Kyōtani's snatched ball Iwaizumi speaks first of danger; Oikawa permits him his way on a condition; he answers only Iwaizumi, to whom he has lost every contest | 2.6, 3.6 |
 | HQ-E-0354 | V14 i0028–i0035, i0160–i0162 | SELF_REPORT | Ennoshita: he ran away, came back because not playing was harder, and leaves open for whom which is better; he judges himself without guts for the captaincy. After the match Sawamura praises his last receive, and alone he condemns his relief | 3.3 |
 | HQ-E-0355 | V13 i0168–i0169 | OBSERVATION | While Tanaka and Hinata sleep Sawamura sits at a desk with books; a row of dots and no word | 3.2 |
-| HQ-E-0356 | V14 i0163; V15 i0062–i0064 | SELF_REPORT | Yamaguchi leaves with an excuse that Tsukishima does not believe; on the next morning he tells Yachi, and not Tsukishima, that they might have won if he had made the serve | 3.4 |
+| HQ-E-0356 | V14 i0163; V15 i0062–i0064 | SELF_REPORT | Yamaguchi leaves with an excuse that Tsukishima does not believe; later the same day, before the semi-final, he tells Yachi, and not Tsukishima, that they might have won if he had made the serve that he missed in the summer | 3.4 |
 
 ### Claims
 
