@@ -205,9 +205,9 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
 
 - Registry file: [`characters/reconstruction_capabilities/three-days-of-happiness/substitute-watcher@original-novel.jsonl`](../reconstruction_capabilities/three-days-of-happiness/substitute-watcher@original-novel.jsonl)
 
-<a id="three-days-of-happiness-substitute-watcher-original-novel-monograph-20261229-02"></a>
+<a id="three-days-of-happiness-substitute-watcher-original-novel-monograph-20261229-03"></a>
 
-#### Assessment `three-days-of-happiness-substitute-watcher-original-novel-monograph-20261229-02`
+#### Assessment `three-days-of-happiness-substitute-watcher-original-novel-monograph-20261229-03`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `three-days-of-happiness:substitute-watcher`
@@ -224,7 +224,7 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
 - Known limits:
   - `later-identity-inferred` (evidence gap): That the Ch12 substitute is the man who accompanies Kusunoki in Ch14 and the man Miyagi mentions in Ch15 is not settled by the cited monograph, which states it without a grade. The uncurated U14 reading \(P0155\) notes that Ch14 gives no description and grades the identity as a strong inference in one reading and a moderate one in another; the U15 reading keeps that grade. Every use of Ch14 or Ch15 in this record is conditional on it, and no grade or readiness state depends on it.
   - `no-model-or-evaluation` (evidence gap): The cited evidence contains no reconstruction model, probe or evaluation of him; the monograph describes itself as a literary portrait, not a behavioral reconstruction.
-  - `procedure-by-report` (evidence-backed limitation): The substitute watcher's relay to Miyagi and his handling of her sale are her report about 'the substitute', not a witnessed scene; his knowledge of her plan before she decided is not exposed.
+  - `procedure-by-report` (evidence-backed limitation): The relay to Miyagi and the handling of her sale are what she reports about 'the substitute', not a witnessed scene. That the man in her report is the Ch12 substitute is inferred, not confirmed; whether he knew of her plan before she decided is not exposed.
   - `sale-approval-unknown` (evidence-backed limitation): Whether the substitute watcher approved either final sale is not shown; he judges Miyagi's first sale harshly yet, if he is the man in her report, handles her last, and the text gives no conversion, sanction or private endorsement.
   - `single-addressee-register` (evidence-backed limitation): The substitute watcher's speech is sampled only toward Kusunoki; his register to Miyagi and toward other subjects is not evidenced.
   - `softening-cause-open` (evidence-backed limitation): Why the substitute watcher softens toward Kusunoki is open: the notebook's contents are never revealed, and he says he did not read it in detail.
@@ -259,4 +259,4 @@ Recorded assessments of subjects in the `three-days-of-happiness` namespace of t
   - `unnamed-few-scenes` (evidence-backed limitation): The substitute watcher is unnamed and appears in two days of Ch12, briefly in Ch14 and in Miyagi's report in Ch15; the novel gives no employment history or independent view of the deaths he says he wants to encounter.
 - Evidence at basis commit:
   - [`three-days-of-happiness:substitute-watcher@original-novel#novel-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/92f1c00e429f2da8672403dd3afd8187d375381a/series/three-days-of-happiness/studies/TDH_SUBSTITUTE_WATCHER_NOVEL_MONOGRAPH.md)
-- Superseded by: `three-days-of-happiness-substitute-watcher-original-novel-monograph-20261229-02`
+- Superseded by: `three-days-of-happiness-substitute-watcher-original-novel-monograph-20261229-03`

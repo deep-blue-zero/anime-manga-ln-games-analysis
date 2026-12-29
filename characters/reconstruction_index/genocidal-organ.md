@@ -10,9 +10,9 @@ Recorded assessments of subjects in the `genocidal-organ` namespace of the [Char
 
 - Registry file: [`characters/reconstruction_capabilities/genocidal-organ/john-paul@original-novel.jsonl`](../reconstruction_capabilities/genocidal-organ/john-paul@original-novel.jsonl)
 
-<a id="genocidal-organ-john-paul-original-novel-g3-g5-20261229-01"></a>
+<a id="genocidal-organ-john-paul-original-novel-g3-g5-20261229-02"></a>
 
-#### Assessment `genocidal-organ-john-paul-original-novel-g3-g5-20261229-01`
+#### Assessment `genocidal-organ-john-paul-original-novel-g3-g5-20261229-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `genocidal-organ:john-paul`
@@ -46,7 +46,7 @@ Recorded assessments of subjects in the `genocidal-organ` namespace of the [Char
   - `curated-subset-gap` (evidence gap): The unit readings with his scenes \(above all GO\_U016, GO\_U021, GO\_U022, GO\_U026 and GO\_U027, with GO\_U013 and GO\_U028\), the knowledge and claims ledgers and the integrated novel synthesis are not curated on his row. evidence-gaps at basis\_commit lists no file dedicated to him. Some hold conduct the curated items leave out or only point to, such as his near-deterministic claims about genes beside a defense of social equality \(GO\_U016, E004\) and his mockery of propaganda art \(GO\_U022, E006\). The grades rest on the eight curated items alone.
   - `disarmament-cause-open` (evidence-backed limitation): He lowers the gun when Lucia both threatens him and demands it. The evidence cannot separate coercion from attachment, so it does not predict compliance with a request alone.
   - `motive-origin-open` (evidence-backed limitation): Protection of the people he loves is ranked above the wish to prove humanity cruel, but private shame, mixed origins and strategic concession remain possible. When he formed the plan, and whether his bereavement led to it, are not established.
-  - `priority-order-open` (evidence-backed limitation): He gives up seeding and accepts exposure for Lucia's wish while still defending the original choice. This happens once, after her death and shortly before his own, while he depends on Clavis. The evidence does not show which claim, hers or the protection he defends, would win in any other situation.
+  - `priority-order-open` (evidence-backed limitation): He says that he will stop seeding and accept exposure, as Lucia wished, while still defending the original choice. His death leaves this an intention, not observed conduct. This happens once, after her death and shortly before his own, while he depends on Clavis. The evidence does not show which claim, hers or the protection he defends, would win in any other situation.
   - `protected-group-wording` (evidence-backed limitation): The comparative studies call the people he protects Americans; the monograph describes an affluent world of consumers. The record says only that he protects the world he identifies with.
   - `single-line-of-evidence` (evidence-backed limitation): All eight items rest on one reading of one Japanese EPUB. The model derives from the same findings as the monograph, and the two comparative studies cite the same unit readings. Agreement among them is not corroboration.
   - `testimony-unfulfilled` (evidence-backed limitation): His promise to testify is cut off by his death at the pickup. Whether he would have kept it is unknown, and giving Clavis the notebook does not show that he wanted an English-language attack.
