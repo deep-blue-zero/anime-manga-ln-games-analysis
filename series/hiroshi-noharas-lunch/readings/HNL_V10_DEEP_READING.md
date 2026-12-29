@@ -20,6 +20,8 @@ recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 
 # Style of Hiroshi Nohara's Lunch V10 — What lunch does to work
 
+**Erratum, 2026-12-29.** Section 4 says that Kawaguchi is ready to stay with Futaba Trading after two refusals. Two guests refuse him; he then runs to a third table, and the answer there is not shown (i0054 P1–P2). The corrected row is HNL-PC-0009 in the [person ledger](../HNL_PERSON_RELATIONSHIP_LEDGER_V06_V10.md#semantic-checkpoint-records-after-v10), and the text below is unchanged.
+
 **Status.** This is the principal analyst's reading after reconciliation. The [V10 checkpoint](../checkpoints/HNL_V10_CHECKPOINT.md) records who inspected what, every disposition and the open obligations.
 
 **What review changed.** The draft argued that Hiroshi's words move people where they meet something already in their minds. Only 87 fits that sentence (`V10/C-01`); section 4 has a new thesis. HNL-C0023, which the draft called supported, is not decided by V10 (section 11, `V10/C-08`).

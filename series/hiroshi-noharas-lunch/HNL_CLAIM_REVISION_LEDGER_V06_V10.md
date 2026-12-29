@@ -4,9 +4,9 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_CLAIM_REVISION_LEDGER_V06_V10
 artifact_type: claim_revision_ledger
 generation: HNL-G1
-version: "1.5"
+version: "1.6"
 status: canonical
-authority_scope: "Claims, revisions, questions and forecasts for V06 to V10, with the schemas and the state in force at the end of V05"
+authority_scope: "Claims, revisions, questions and forecasts for V06 to V10, with the schemas and the state in force at the end of V05; closed to later volumes"
 source_boundary: "HNL-JP-V06-W01 through HNL-JP-V10-W01; admission state is owned by the entrypoint"
 canonical_home: series/hiroshi-noharas-lunch/HNL_CLAIM_REVISION_LEDGER_V06_V10.md
 supersedes: []
@@ -16,14 +16,16 @@ do_not_use_as_current_authority: false
 
 # Claims and revisions, V06 to V10
 
+The wording in force from V11 and all later rows are in [the ledger for V11 to V15](HNL_CLAIM_REVISION_LEDGER_V11_V15.md). After the records of the [semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md) this file changes no further; a correction to one of its rows is entered there under the row's ID.
+
 Rows for V01 to V05 are in [the earlier ledger](HNL_CLAIM_REVISION_LEDGER.md). This file begins with the schemas and the state in force after the [semantic checkpoint after V05](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md). The tables headed "at the end of V05" are not edited after opening; a change stands in the block of its volume. A correction to an earlier row is entered here under that row's ID. Chapter numbers run through (1–9 V01, 10–18 V02, 19–27 V03, 28–36 V04, 37–45 V05), so that a cumulative table can be cut at the end of any volume.
 
 | Control | Current value |
 |---|---|
-| Claims | 25, six of them tested in every volume |
-| Questions | 18, twelve open |
-| Forecasts | 43, none open |
-| Volumes entered | 5 of 5 (V06 to V10); review by the semantic checkpoint after V10 is still to come |
+| Claims | 25, five of them tested in every volume from V11 |
+| Questions | 18, three open and three parked from V11 |
+| Forecasts | 43, closed |
+| Volumes entered | 5 of 5 (V06 to V10); reviewed by the semantic checkpoint after V10; closed |
 | Intertext claims accepted | 0 |
 | Parent-work, adaptation or outside restaurant claims | OUT_OF_SCOPE |
 
@@ -543,7 +545,7 @@ No forecast was open in V09 and none is frozen for V10. HNL-C0024 and its strong
 
 ## V10 records
 
-Witness for bare locators in this section: HNL-JP-V10-W01. Locators of other volumes are written out. Dispositions are in the [V10 checkpoint](checkpoints/HNL_V10_CHECKPOINT.md), arguments in the [V10 deep reading](readings/HNL_V10_DEEP_READING.md). The semantic checkpoint after V10 reviews every row of this section; the ledger is complete for V10 and is not closed.
+Witness for bare locators in this section: HNL-JP-V10-W01. Locators of other volumes are written out. Dispositions are in the [V10 checkpoint](checkpoints/HNL_V10_CHECKPOINT.md), arguments in the [V10 deep reading](readings/HNL_V10_DEEP_READING.md). The semantic checkpoint after V10 has reviewed every row of this section; its records stand [below](#semantic-checkpoint-records-after-v10).
 
 ### V10 new claim
 
@@ -686,6 +688,41 @@ Only answers that gain or lose are entered. The other open questions stand uncha
 
 No forecast was open in V10 and none is frozen for V11. HNL-C0025 and its strongest rival, the need of a closing page for a result, expect nearly the same chapters, and they part only over a change that falls on somebody else's work and is brought about by a person; nothing known makes such an event likely or unlikely in the next volume. For the other claims the reasons given after V08 and V09 stand.
 
+## Semantic checkpoint records after V10
+
+Wording in force, cases, questions and reasons are in the [semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#3-claims).
+
+| Revision | Claim | Date | Predecessor | Old formulation | Transition | New formulation | Horizon | Reason | Affected | Live alternative |
+|---|---|---|---|---|---|---|---|---|---|---|
+| HNL-R0060 | HNL-C0003 | 2026-12-29 | HNL-R0053 | the row of HNL-R0053 [above](#v10-revisions) | REVISE; reduced to its last clause | When Hiroshi has taken somebody for something that he or she is not, or has misjudged what that person feels or intends, and finds it out, he does not tell that person that he was mistaken. Through V10 this happens with somebody whom he could tell in thirteen chapters (21, 28, 35, 36, 61, 65, 68, 74, 75, 82, 84, 86, 89; less clearly 31, 73, 79 and 83), and he says so in none. He does admit a fixed idea about food (32), that he had not read a paper to the end (41) and that he had failed to notice something that does the other person credit (61) | V01 to V10 | Whether he guesses right about people has no rule in ten volumes, nor has untasted food; both sentences become closed description. 61 is firm (V07 i0110 P3–P5); 68 and 84 are added; 62 and 88 fall out, since he never learns of the mistake | HNL-C0022, HNL-C0023, HNL-Q0009 | Politeness, and a comic page that ends on the shock |
+| HNL-R0061 | HNL-C0004 | 2026-12-29 | HNL-R0054 | the row of HNL-R0054 [above](#v10-revisions) | PRESERVE; comparison base and the share of Kawaguchi added | Of his own accord Hiroshi voices a general norm mostly to juniors at work: in eleven of the eighteen chapters with a junior in extended company (7, 20, 32, 33, 36, 37, 41, 45, 58, 72, 84; not in 13, 21, 47, 69, 76, 78 and 90). In ten of the eleven the junior is Kawaguchi, the exception being Wakai in 36, so that rank and this one bond cannot be separated. In about seventeen chapters he spends a meal or a longer talk with somebody else (22, 47, 57, 61, 65, 68, 69, 70, 74, 75, 77, 79, 83, 85, 86, 87, 89), and he volunteers a norm in one of them, 85, where he excuses himself for his talk. Dared or asked, he states one in 69 and, less clearly, in 68 and 78. To staff, strangers and his family he states none | V01 to V10 | Eleven of eighteen against one of about seventeen | HNL-Q0009 | Ordinary manners between ranks |
+| HNL-R0062 | HNL-C0005 | 2026-12-29 | HNL-R0032 | the row of HNL-R0032 in the [earlier ledger](HNL_CLAIM_REVISION_LEDGER.md#semantic-checkpoint-records-after-v05) | REVISE; last clause | The marriage shows attachment on both sides. Hiroshi lets Misae share what a lunch has woken in him, but not what woke it (6, 18, 45). When she asks what he is doing or what is the matter with him, he is not shown telling her the true reason: he stammers in 3 and 80, evades in 18, is not shown answering in 40, uses a word that she cannot follow in 29 and tells an untruth in 66 | V01 to V10 | "No answer that she could use" left the test to the reader; 66 and 80 are added | HNL-Q0009 | Messages and dinners are closing devices |
+| HNL-R0063 | HNL-C0015 | 2026-12-29 | HNL-R0056 | the row of HNL-R0056 [above](#v10-revisions) | REVISE; limited to the aim of a meal or gift | When Hiroshi gives somebody food, or takes him or her to a meal, in order to change how that person feels or what that person thinks of him, he does not say so to that person: 21, 28, 61, 72 and 78, of which the last two are one situation told twice; less clearly 7, 10, 36 and 69. In 61 he gives another reason. What a meal is for he does say when it is a reward, a reprimand, a lesson, a promise or a dish to be shared (13, 20, 45, 86, 90) | V01 to V10 | The old standard decided the result in advance; five firm cases, three of them tested on the pages by the writer and two by the claims analyst | HNL-C0021, HNL-Q0009 | Tact, since a kindness announced is half spoiled; second, the form |
+| HNL-R0064 | HNL-C0017 | 2026-12-29 | HNL-R0057 | the row of HNL-R0057 [above](#v10-revisions) | REVISE; reduced to the half that can fail | When something recalls to Hiroshi a person or a duty that has slipped his mind over a lunch or an outing, he turns to it at once and does not first draw out his pleasure (4, 26, 41, 64, 80 and 82; in 19 after emptying his bowl at full speed; 40 ends before any answer is shown). That he forgets, or that he keeps such things in mind, is no rule: both occur | V01 to V10 | He forgets and he remembers, so that this half says nothing; 64 is added | HNL-C0024 | The telephone as a stock closing device; it does not cover 64 and 82. Only 19 and 80 set the duty against food that is still before him, which is why the trait stays low |
+| HNL-R0065 | HNL-C0010 | 2026-12-29 | HNL-R0055 | the row of HNL-R0055 [above](#v10-revisions) | PRESERVE as a description; closed | How other people see him: a threat in 1, 3, 7, 8, 13, 19, 23, 25, 44, 48, 65 and 74, a hope in 2, 6, 21, 35, 36, 43 and 63, nineteen of ninety chapters, fifteen of them in V01 to V05. Recognition that a thought asks of a particular person does not come (2, 21, 35, 36, 63); recognition that he did not look for comes in fifteen chapters | V01 to V10 | See [section 3.3 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#33-claims-closed-to-routine-testing) | none | as in the predecessor |
+| HNL-R0066 | HNL-C0021 | 2026-12-29 | HNL-R0045 | the row of HNL-R0045 [above](#v08-revisions) | PRESERVE as a description; merged into HNL-C0015 | Merged into HNL-C0015. A printed ground of silence that names another person occurs in 47, 48, for a time in 58, and in 72 | V06 | See [section 3.3 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#33-claims-closed-to-routine-testing) | HNL-C0015 | as in the predecessor |
+| HNL-R0067 | HNL-C0022 | 2026-12-29 | HNL-R0058 | the row of HNL-R0058 [above](#v10-revisions) | PRESERVE as a description; closed | Mistakes about people mostly end when somebody says the thing itself; wording of HNL-R0058 | V07 to V10 | See [section 3.3 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#33-claims-closed-to-routine-testing) | HNL-C0003 | as in the predecessor |
+| HNL-R0068 | HNL-C0023 | 2026-12-29 | none; row of V08 | the row of HNL-C0023 [above](#v08-new-claim) | DOWNGRADE to a description of V08; closed | Moods seen, purposes missed | V08 | See [section 3.3 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#33-claims-closed-to-routine-testing) | HNL-C0003 | as in the predecessor |
+| HNL-R0069 | HNL-C0024 | 2026-12-29 | HNL-R0059 | the row of HNL-R0059 [above](#v10-revisions) | PRESERVE as a description of V09; closed | Absorption that somebody else pays for | V09 | See [section 3.3 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#33-claims-closed-to-routine-testing) | HNL-C0017 | as in the predecessor |
+| HNL-R0070 | HNL-C0025 | 2026-12-29 | none; row of V10 | the row of HNL-C0025 [above](#v10-new-claim) | DOWNGRADE to a description of V10; closed | A lunch that makes a difference to somebody's work | V10 | See [section 3.3 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#33-claims-closed-to-routine-testing) | HNL-Q0004 | as in the predecessor |
+| HNL-R0071 | HNL-C0001 | 2026-12-29 | HNL-R0025 | the row of HNL-R0025 in the [earlier ledger](HNL_CLAIM_REVISION_LEDGER.md#semantic-checkpoint-records-after-v05) | REVISE; stays closed | Through V10, Hiroshi gives reasons for his lunches, but no rule of conduct that he has stated at one lunch is mentioned at a later one as a rule that he already holds. Three rules come back as if they were new: to leave nothing (1, 12, 29), to take on what is new (11, 84), and that everyone may eat in his or her own way (20, 32, 35, 47, 72). The last he reaches three times against his first reaction, each time through Kawaguchi (20, 32, 72). What returns as his own is a title, a trick for eating quickly, tastes, a budget, places and people | V01 to V10 | Three rules return as if new; the third had been spread over four rows of the register | HNL-Q0006 | as in the predecessor |
+| HNL-R0072 | HNL-C0013 | 2026-12-29 | HNL-R0026 | the row of HNL-R0026 in the [earlier ledger](HNL_CLAIM_REVISION_LEDGER.md#semantic-checkpoint-records-after-v05) | REVISE in horizon; stays closed | Through V10, a lunch of Hiroshi's mostly passes the test that he has named for it before ordering. Of sixty-eight chapters with such a test, seven miss it clearly (2, 19, 36, 38, 65, 68, 75). A sound reading of appetite, money, crowd, clock or place is not claimed as the cause. To this belongs the description of [section 7.3 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#73-what-a-lunch-is-meant-to-do) | V01 to V10 | Sixty-eight chapters with a named test, seven clear misses | HNL-C0025 | as in the predecessor |
+
+| Question | Disposition | Issue in force, or reason |
+|---|---|---|
+| HNL-Q0009 | OPEN, main question, reworded | "When a kindness or a mistake of Hiroshi's concerns somebody who is present, does he say so, and what does that person make of it?" |
+| HNL-Q0015 | OPEN, kept as a list for the closing synthesis | Do promises and unfinished matters return? Open are the soba shop, the seafood bowl, the family weekend and the slip of V02, a business with Akasaka (68), Shinagawa (74) and Ginga (75), the event of the shopping street (89), five sandwiches and a film (90). Kept: the promise of 90 |
+| HNL-Q0016 | OPEN | When a person or a place returns, what has changed on each side, and does the later chapter presuppose the earlier one? |
+| HNL-Q0011 | PARKED | Voice of the closing captions; bears on no claim about a person |
+| HNL-Q0013 | PARKED | Standards framed by gender; no entry since V05 |
+| HNL-Q0018 | PARKED | What makes him say what his family is worth; one near case in five volumes (86) |
+| HNL-Q0004 | CLOSED as answered | Work surrounds most lunches; a lunch alters somebody's work firmly in fourteen chapters of ninety |
+| HNL-Q0006 | CLOSED as a duplicate | Identical with the reopening event of HNL-C0001, which remains a watch |
+| HNL-Q0008 | CLOSED as answered | Another person begins the lunch in sixteen chapters and settles the dish in nineteen ([section 7.2 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#72-who-begins-a-lunch)) |
+| HNL-Q0010 | CLOSED as answered | Those who cook or serve hear praise or thanks beyond formula in 5, 22, 42, 43, 45, 62, 65, 67, 70, 71, 79, 81, 83, 85, 86 and 87; in V10 always after a question |
+| HNL-Q0014 | CLOSED as answered | Neither lack nor choice as a rule: solitude is welcome in 28 and 47, company is sought when he has something to give |
+| HNL-Q0017 | CLOSED as answered in part | He takes in at once how a thing is made (57, 67, 70, 73, 85), late or not at all what concerns a person (21, 62, 79) |
+
 ## Safeguards
 
 A form, food or principle inference names the witness and links the ledger records plus the full argument. Comic exaggeration is not direct state or quality evidence, and monologue is self-presentation; keep alternatives. Parent-work, adaptation or outside restaurant knowledge cannot silently enter any claim.
@@ -702,3 +739,4 @@ Append material changes with the accepted volume, never automatic confirmations.
 | HNL-CH-014 | 2026-12-29 | V08 entered | HNL-C0023 added (22 to 23 claims); HNL-R0041 to HNL-R0046, of which HNL-R0041 and HNL-R0042 narrow HNL-C0003 and HNL-C0004 after their conditions of failure were met, and HNL-R0045 ends the count for HNL-C0021; six test rows and the tests of HNL-C0021 and HNL-C0022; dispositions of nine questions, still 18 with twelve open; no forecast judged or frozen |
 | HNL-CH-015 | 2026-12-29 | V09 entered | HNL-C0024 added (23 to 24 claims); HNL-R0047 to HNL-R0052, of which HNL-R0051 rewords HNL-C0017 after its condition of failure was met and HNL-R0047 drops a hypothesis of HNL-R0041; six test rows and the tests of HNL-C0022 and HNL-C0023; dispositions of ten questions, still 18 with twelve open; no forecast judged or frozen |
 | HNL-CH-016 | 2026-12-29 | V10 entered; the ledger is not closed | HNL-C0025 added (24 to 25 claims), tested by the closure review; HNL-R0053 to HNL-R0059, of which HNL-R0054 rewords HNL-C0004 and HNL-R0059 limits HNL-C0024 to V09 after their conditions of failure were met; six test rows and the tests of HNL-C0022, HNL-C0023 and HNL-C0024; dispositions of eleven questions, still 18 with twelve open; no forecast judged or frozen |
+| HNL-CH-017 | 2026-12-29 | Semantic checkpoint after V10; ledger closed | HNL-R0060 to HNL-R0072 added; claims in every volume six → five, closed twenty; questions open twelve → three, parked three; no ID, row or earlier wording removed |

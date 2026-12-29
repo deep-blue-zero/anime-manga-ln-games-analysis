@@ -4,9 +4,9 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER_V06_V10
 artifact_type: meal_venue_and_visual_form_ledger
 generation: HNL-G1
-version: "1.6"
+version: "1.7"
 status: canonical
-authority_scope: "Meal, comparison, venue, principle, page-form and pattern records for V06 to V10, with the schemas in force and the cumulative tables"
+authority_scope: "Meal, comparison, venue, principle, page-form and pattern records for V06 to V10, with the schemas in force and the cumulative tables; closed to later volumes"
 source_boundary: "HNL-JP-V06-W01 through HNL-JP-V10-W01; admission state is owned by the entrypoint"
 canonical_home: series/hiroshi-noharas-lunch/HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER_V06_V10.md
 supersedes: []
@@ -15,6 +15,8 @@ do_not_use_as_current_authority: false
 ---
 
 # Meals, venues and page form, V06 to V10
+
+The schemas in force from V11 and all later rows are in [the ledger for V11 to V15](HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER_V11_V15.md). After the records of the [semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md) this file changes no further; a correction to one of its rows is entered there under the row's ID.
 
 Rows for V01 to V05 are in [the earlier ledger](HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER.md). This file begins with the schemas and the state in force after the [semantic checkpoint after V05](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md). The tables headed "at the end of V05" are not edited after opening; a change stands in the block of its volume. A correction to an earlier row is entered here under that row's ID. Chapter numbers run through (1–9 V01, 10–18 V02, 19–27 V03, 28–36 V04, 37–45 V05), so that a cumulative table can be cut at the end of any volume.
 
@@ -25,7 +27,7 @@ Rows for V01 to V05 are in [the earlier ledger](HNL_MEAL_VENUE_AND_PAGE_FORM_LED
 | Venue records | 26 | As named or shown; no real-world verification by rule |
 | Form records | 39 | This digital edition only |
 | Patterns | 10 | Four of them closed at the semantic checkpoint after V05 |
-| Volumes entered | 5 of 5 | V06 to V10; review by the semantic checkpoint after V10 is still to come |
+| Volumes entered | 5 of 5 | V06 to V10; reviewed by the semantic checkpoint after V10; closed |
 | Parent-work, adaptation or outside restaurant comparison | OUT_OF_SCOPE | No external fact, taste or venue claim |
 
 ## Record schemas
@@ -336,7 +338,7 @@ A near case is the pair of 75, whose welcome and whose new plans stand before th
 
 ## V10 records
 
-Witness for every bare locator: HNL-JP-V10-W01. Japanese forms are EXACT_VERIFIED unless a row says otherwise; principles and assertions in English are PARAPHRASE. Venues are recorded as drawn. The arguments are in the [V10 deep reading](readings/HNL_V10_DEEP_READING.md). Names and prices stand together in [section 15](readings/HNL_V10_DEEP_READING.md#15-depicted-venues-prices-and-credit). One place returns, the coffee shop of 6 and 18. The semantic checkpoint after V10 reviews these records; the ledger is complete for V10 and is not closed.
+Witness for every bare locator: HNL-JP-V10-W01. Japanese forms are EXACT_VERIFIED unless a row says otherwise; principles and assertions in English are PARAPHRASE. Venues are recorded as drawn. The arguments are in the [V10 deep reading](readings/HNL_V10_DEEP_READING.md). Names and prices stand together in [section 15](readings/HNL_V10_DEEP_READING.md#15-depicted-venues-prices-and-credit). One place returns, the coffee shop of 6 and 18. The semantic checkpoint after V10 has reviewed these records; its rows stand [below](#semantic-checkpoint-records-after-v10).
 
 ### V10 meals
 
@@ -460,6 +462,25 @@ Each pattern has one rule.
 
 Closed without new instances are HNL-FP-0002 (Misae announces dinner, 1, 3 and 6) and HNL-FP-0006 (self-praise and later ぴったり, "just right", 15 and 16). HNL-FP-0004 duplicates HNL-C0010, and HNL-FP-0009 is a selection by its own statement. All four rows stay as history.
 
+## Semantic checkpoint records after V10
+
+Reclassification rows, dated 2026-12-29.
+
+| Revision | Prior record | Old → new | Basis | Affected |
+|---|---|---|---|---|
+| HNL-MR-007 | Comparison row of HNL-M-0078 | First cause OTHER_PERSON → OCCASION, a lunch before an apology | One rule for 13, 20, 21, 72 and 78; V09 i0091 P2 | HNL-Q0008 |
+| HNL-MR-008 | HNL-M-0080, meal and comparison rows | "Noodles are probably left (i0138 P4, MODERATE)" → "Noodles and other half-eaten food are left (i0138 P4, P6, HIGH)"; Finish INTERRUPTED → INTERRUPTED and LEFT, without a decision to leave it | V09 i0138 P4, the bowl; P6, Misae: 「いろいろ食べかけだし!!」 ("And all sorts of things are half-eaten!!") | HNL-SP-0003 |
+| HNL-MR-009 | HNL-SP-0035 | OPEN, no later occasion → SUPPORTED, MODERATE; 58, 69 (after an evasion), 72 and 78 APPLIED_UNSTATED | V07 i0059 P2; V08 i0092 P1–P3, i0101 P4; V08 i0141 P2; V09 i0091 P2 | HNL-C0001 |
+| HNL-MR-010 | HNL-SP-0022, HNL-SP-0039, HNL-SP-0053 | separate lines or none → one line; SUPPORTED as a taste | One occasion meets all three | HNL-C0001 |
+| HNL-MR-011 | HNL-SP-0030, HNL-SP-0038, HNL-SP-0043, HNL-SP-0056 | one line, for HNL-SP-0056 only → one line for the four; first occasion 20 | V03 i0036 P1–P3; V04 i0076 P2, i0077 P5; V04 i0134 P2; V06 i0026 P3; V08 i0149 P4, i0153 P4; V09 i0101 P2–P4 | HNL-C0001 |
+| HNL-MR-012 | HNL-SP-0032, HNL-SP-0059 | two lines → one; SUPPORTED for alcohol, CONTESTED for alcohol-free beer | V03 i0101 P4, i0102 P3; V07 i0096 P3 | none |
+| HNL-MR-013 | HNL-SP-0029, HNL-SP-0051 | no line → one; withdrawn in 20, advised again in similar words in 41 | V03 i0036 P3–P4; V05 i0074 P4 | HNL-C0004 |
+| HNL-MR-014 | HNL-SP-0006, HNL-SP-0007, HNL-SP-0026, HNL-SP-0034; HNL-SP-0036, HNL-SP-0050, HNL-SP-0055 | in the register, or listed as waiting for an occasion → row only | No conduct could go against the first four; no occasion can come for the last three | none |
+| HNL-MR-015 | HNL-FP-0001, HNL-FP-0007, HNL-FP-0008, HNL-FP-0010; count of HNL-F-0003 | continued → closed at chapter 90 | No claim depends on them | HNL-C0012 |
+| HNL-MR-016 | HNL-F-0037 | first seen in V07 → already in 35 | V04 i0134 P1 | none |
+
+The cumulative tables above stand at chapter 90 and are continued in the ledger for V11 to V15.
+
 ## Channel and update rules
 
 Every claim separates what the page shows, what a participant asserts and what the analyst infers. No record can certify how a dish tastes, whether it is good value or how it is made. A real establishment or product named on the page is recorded in its exact on-page form; it is not looked up, verified, compared with the real business, reviewed or recommended. A stated principle is that person's account; it becomes a demonstrated pattern only when checked conduct supports it, and exceptions stay attached. Patterns start only after recurrence; a familiar food-manga device may be routine design rather than meaning specific to this work.
@@ -488,3 +509,4 @@ The rows HNL-MA-001 to HNL-MA-006 are carried forward in the wording of the earl
 | HNL-MH-019 | 2026-12-29 | V08 entered | Meals and comparisons HNL-M-0064 to HNL-M-0072; HNL-SP-0060; HNL-F-0038; occasions and pattern chapters 64 to 72 added to the cumulative tables, with counter-instances for HNL-FP-0007 and HNL-FP-0010 in 64; HNL-MA-003: CLASSIFIED FOR V07 → CLASSIFIED FOR V07 AND V08. No depicted-food row and no venue row |
 | HNL-MH-020 | 2026-12-29 | V09 entered | Meals and comparisons HNL-M-0073 to HNL-M-0081; HNL-SP-0061; HNL-F-0039; occasions and pattern chapters 73 to 81 added to the cumulative tables, with a first later occasion for HNL-SP-0060; HNL-MA-003: CLASSIFIED FOR V07 AND V08 → CLASSIFIED FOR V07 TO V09. No depicted-food row and no venue row |
 | HNL-MH-021 | 2026-12-29 | V10 entered; the ledger is not closed | Meals and comparisons HNL-M-0082 to HNL-M-0090; HNL-SP-0062; HNL-V-0007/V10, the third visit to one coffee shop; no form row, with recurrences of HNL-F-0004, HNL-F-0036, HNL-F-0037 and HNL-F-0039; occasions and pattern chapters 82 to 90 added to the cumulative tables; HNL-MA-003: CLASSIFIED FOR V07 TO V09 → CLASSIFIED FOR V07 TO V10. No depicted-food row |
+| HNL-MH-022 | 2026-12-29 | Semantic checkpoint after V10; ledger closed | HNL-MR-007 to HNL-MR-016 added; no earlier row changed |

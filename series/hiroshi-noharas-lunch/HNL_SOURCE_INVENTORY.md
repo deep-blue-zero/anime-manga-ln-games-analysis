@@ -4,7 +4,7 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: HNL-G1
-version: "1.13"
+version: "1.14"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
 source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01 identity-bound; V01 to V10 inspected; per-volume admission below"
@@ -181,7 +181,7 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 | HNL-SRC-07 | Reading order and facing pages verified from package page-spread metadata and printed folios; V01 to V06 have colour on the cover only, V07 to V10 on the cover and in the gallery i0162–i0167 | Facing-page claims refer to this digital edition's landscape pairing |
 | HNL-SRC-08 | Parent work, adaptations, translations, serialization and outside restaurant information excluded | New witness and comparison scope required; contamination check at every checkpoint |
 | HNL-SRC-09 | Native-resolution route used for every page of V01 to V10 | Each participant checks dialogue, ruby, handwriting and menu text; illegible regions are recorded as gaps |
-| HNL-SRC-10 | Owner run HNL-RUN-20261228-V01-V15 authorized 2026-12-28; lock OPEN; V01 to V09 closed; V10 read and entered; the semantic checkpoint after V10 next, V11 locked until it has passed | Admit one volume at a time through V15 |
+| HNL-SRC-10 | Owner run HNL-RUN-20261228-V01-V15 authorized 2026-12-28; lock OPEN; V01 to V10 closed; the semantic checkpoint after V10 passed with amendments on 2026-12-29; V11 next | Admit one volume at a time through V15 |
 
 ## Update and history
 
@@ -206,3 +206,4 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | HNL-SRC-E13 | 2026-12-29 | HNL-JP-V08-W01 IDENTITY_BOUND → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE; HNL-SRC-04: CLASSIFIED FOR V07 → CLASSIFIED FOR V07 AND V08 | All 168 images opened by successive sessions of the principal analyst: i0001–i0005 by the mapping session, i0005–i0154 in chapter order, i0155–i0168 by a session that takes no part in V09; image map, apparatus, colour and the credits of the gallery recorded above; participation and exposure in the [V08 checkpoint](checkpoints/HNL_V08_CHECKPOINT.md) |
 | HNL-SRC-E14 | 2026-12-29 | HNL-JP-V09-W01 IDENTITY_BOUND → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE; HNL-SRC-04: CLASSIFIED FOR V07 AND V08 → CLASSIFIED FOR V07 TO V09 | All 168 images opened by successive sessions of the principal analyst: i0001–i0005 by the mapping session, i0005–i0154 in chapter order, i0155–i0168 by a session that takes no part in V10; image map, apparatus, colour and the credits of the gallery recorded above; participation and exposure in the [V09 checkpoint](checkpoints/HNL_V09_CHECKPOINT.md) |
 | HNL-SRC-E15 | 2026-12-29 | HNL-JP-V10-W01 IDENTITY_BOUND → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE; HNL-SRC-04: CLASSIFIED FOR V07 TO V09 → CLASSIFIED FOR V07 TO V10 | All 168 images opened by successive sessions of the principal analyst: i0001–i0005 by the mapping session, i0005–i0154 in chapter order, i0155–i0168 by a session that takes no part in V11; image map, apparatus, colour and the credits of the gallery recorded above; participation and exposure in the [V10 checkpoint](checkpoints/HNL_V10_CHECKPOINT.md) |
+| HNL-SRC-E16 | 2026-12-29 | HNL-SRC-10: semantic checkpoint after V10 due → passed; V11 may be admitted | [Semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md); wording of the control only, with no change of witness or evidence |

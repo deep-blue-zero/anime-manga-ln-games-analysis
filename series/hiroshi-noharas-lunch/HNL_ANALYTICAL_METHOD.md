@@ -4,9 +4,9 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: HNL-G1
-version: "1.3"
+version: "1.4"
 status: canonical
-authority_scope: "Episodic food-manga method for one source lane, amended after the first-volume architecture review and the semantic checkpoint after V05; no narrative findings"
+authority_scope: "Episodic food-manga method for one source lane, amended after the first-volume architecture review and the semantic checkpoints after V05 and V10; no narrative findings"
 source_boundary: "HNL-JP-V01-W01 through HNL-JP-V15-W01; admission state is owned by the entrypoint"
 canonical_home: series/hiroshi-noharas-lunch/HNL_ANALYTICAL_METHOD.md
 supersedes: []
@@ -85,13 +85,15 @@ L1 exact image/panel/balloon supports disputed wording or form; L2 bounded seque
 
 Raw pages, derivatives and private access data stay in the evidence plane. Git carries safe aliases, actual coverage and exclusions, limits and brief quotations only.
 
-Each major thesis records support, inferential warrant, strongest counterreading and falsifier. A falsifier names evidence that is still to come. A chapter reading closes on its strongest counterreading and on what the pages offer for and against it; a condition already known to be unmet is not a test. No forecast is frozen as a routine. One is written only when two live explanations of the same evidence predict different things about an event that the coming volume is likely to contain. It names the volume at whose end it lapses and is frozen before any page that could decide it is opened. A volume without a new forecast says so in its exit freeze, with the reason. Revisions use PRESERVE/STRENGTHEN/REVISE/DOWNGRADE/REJECT/OPEN, keeping earlier formulations and freezes.
+Each major thesis records support, inferential warrant, strongest counterreading and falsifier. A falsifier names evidence that is still to come. A chapter reading closes on its strongest counterreading and on what the pages offer for and against it; a condition already known to be unmet is not a test. The sequential reading writes no forecasts, and an exit freeze need not explain their absence. A claim is tested by its falsifier. Prediction on withheld evidence belongs to the reconstruction stage. Revisions use PRESERVE/STRENGTHEN/REVISE/DOWNGRADE/REJECT/OPEN, keeping earlier formulations and freezes.
+
+A new claim row is earned and never expected. It is entered only if it says something about a person, a bond or the working of the series that the claims in force would not lead a reader to expect; if it has been tried, before acceptance, on at least two earlier volumes, of which at least one contains a case that the row names; and if a single later page or volume could show it to be wrong. A finding that limits a claim in force is entered as a revision of that claim. Anything else stays in the reading as an argument about its volume and is not tested again. A counting rule serves a claim: where the claim cannot be understood without the rule, or where the standard decides the result in advance, the claim is reworded or withdrawn.
 
 ## Complete volume and acceptance
 
-Apply the [standing source-reading configuration](HNL_SYNTHESIS_ARCHITECTURE.md#independent-meal-and-page-reading) at the authorized frontier. Its transaction records the independent findings and the principal's adjudication alongside coverage, claim revisions and remaining gaps.
+Apply the [standing source-reading configuration](HNL_SYNTHESIS_ARCHITECTURE.md#independent-meal-and-page-reading) at the authorized frontier. Its transaction records the independent findings and the principal's adjudication alongside coverage, claim revisions and remaining gaps. The specialist's question is also answered by the principal, for every chapter and in writing, before the specialist's notes are opened. Both rows of answers stand in the volume's checkpoint. An answer that rests on pages not opened is marked as such.
 
-A future `readings/HNL_VNN_DEEP_READING.md` carries `artifact_type: deep_reading` only under an authorized run. It contains witness/admission/coverage, exposure and entering state, the current-unit story synopsis, governing and rival theses, connected causal prose for consequential sequences, named character and directed relationship changes, ordinary and working life, stated principles against conduct, depicted food and venues, Japanese expression and monologue, page form, counterreadings, claim and forecast changes and exit uncertainty. After V01, the sections on the whole volume argue what is new, changed or contradicted; constants are stated once, with their exceptions, and are not described again. Its checkpoint carries participation, page coverage, the adjudication of independent findings and the exact ledger-update manifest.
+A future `readings/HNL_VNN_DEEP_READING.md` carries `artifact_type: deep_reading` only under an authorized run. It contains witness/admission/coverage, exposure and entering state, the current-unit story synopsis, the argument of the volume with its strongest rival, or a plain statement that the volume has no thesis beyond the claims in force, connected causal prose for consequential sequences, named character and directed relationship changes, ordinary and working life, stated principles against conduct, depicted food and venues, Japanese expression and monologue, page form, counterreadings, claim changes and exit uncertainty. After V01, the sections on the whole volume argue what is new, changed or contradicted; constants are stated once, with their exceptions, and are not described again. Its checkpoint carries participation, page coverage, the adjudication of independent findings and the exact ledger-update manifest.
 
 Update source, person/relationship, meal/venue/page-form and claim records and the current state together with acceptance. A justified "no material change" stays in the checkpoint manifest rather than filler rows.
 
@@ -112,3 +114,5 @@ The synopsis is unit-end, spoiler-bearing orientation. Compose it after the pros
 Version 1.2 (2026-12-28) follows the first-volume architecture review: V01 grammar as a baseline, narrower stated principles, named evidence layers, volume-prefixed locators, falsifiers and forecasts limited to evidence still to come. The paired history is in the [architecture](HNL_SYNTHESIS_ARCHITECTURE.md#8-lifecycle-and-preserved-history).
 
 Version 1.3 (2026-12-28) follows the [semantic checkpoint after V05](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md): no routine forecasts, restated rules told apart from recalled ones, form rows tied to an argument in the reading.
+
+Version 1.4 (2026-12-29) follows the [semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md): no forecasts in the sequential reading, a volume may have no thesis, conditions for a new claim, the principal answers the specialist's question first.

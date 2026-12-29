@@ -1,0 +1,158 @@
+---
+title: "Style of Hiroshi Nohara's Lunch — claims and revisions, V11 to V15"
+series: hiroshi-noharas-lunch
+artifact_id: HNL_CLAIM_REVISION_LEDGER_V11_V15
+artifact_type: claim_revision_ledger
+generation: HNL-G1
+version: "1.0"
+status: canonical
+authority_scope: "Claims, revisions and questions for V11 to V15, with the schemas and the state in force at the end of V10"
+source_boundary: "HNL-JP-V11-W01 through HNL-JP-V15-W01; admission state is owned by the entrypoint"
+canonical_home: series/hiroshi-noharas-lunch/HNL_CLAIM_REVISION_LEDGER_V11_V15.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
+# Claims and revisions, V11 to V15
+
+Rows for V01 to V05 and for V06 to V10 are in [the first ledger](HNL_CLAIM_REVISION_LEDGER.md) and [the second](HNL_CLAIM_REVISION_LEDGER_V06_V10.md). This file begins with the schemas and the state in force after the [semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md). The tables headed "at the end of V10" are not edited after opening. A correction to an earlier row is entered here under that row's ID. Chapter numbers run through (82–90 V10, 91–99 V11, 100–108 V12, 109–117 V13, 118–126 V14, 127–135 V15). The block of V15 stands last. After the commit that closes V14 nothing above it changes except the front matter, and every row, count, correction, history row and addition of V15 is entered below its heading.
+
+| Control | Current value |
+|---|---|
+| Claims | 25, five of them tested in every volume |
+| Questions | 18, three open and three parked |
+| Forecasts | 43, closed; none is written in the sequential reading |
+| Volumes entered | 0 of 5 |
+| Intertext claims accepted | 0 |
+| Parent-work, adaptation or outside restaurant claims | OUT_OF_SCOPE |
+
+## Schemas
+
+Claim: `claim_id | proposition | domain | witness | unit/chapter/horizon | evidence_label/confidence | warrant_summary | supporting_locators/ledger_ids | counterevidence | strongest_alternative | falsifier | full_reading_anchor | status | latest_revision`. Use HNL-C0001 onward; domains CHARACTER, KNOWLEDGE, RELATIONSHIP, REGISTER, FORM, FOOD, VENUE, PRINCIPLE, CONTEXT, ETHICS, INTERTEXT. Status applies to the claim's stated horizon and to nothing later: SUPPORTED, when the claim has survived independent review and explains more than its strongest rival; PROVISIONAL, when a live rival explains comparable evidence; OPEN, when the evidence does not decide; CONTRADICTED. CONTESTABLE is retired because it was never distinguished from PROVISIONAL. Confidence is stated separately.
+
+A row is for a proposition that a later volume can test or that later synthesis must cite. An interpretation confined to one chapter stays in the reading. A falsifier names evidence still to come. Identifiers keep their printed form: claims, revisions, questions, predictions and people have no hyphen before the number, and all other records have one. Numbers local to a checkpoint carry the volume when cited here, as in `V01/C-01`. A new row meets the conditions of the [method](HNL_ANALYTICAL_METHOD.md#locators-inspection-and-claim-revision).
+
+An INTERTEXT claim states what a supplied page itself marks as a reference to another work (a printed title, a credit, a visible quotation) and what it does within this work, with its locator. A person who acts in a chapter is a person of this work and needs no INTERTEXT claim; deciding otherwise would require knowledge of the parent work. The parent work itself is not evidence: no INTERTEXT claim asserts consistency or divergence with the parent work, and no parent-work fact enters any other claim, unless a parent-work witness lane is admitted under an owner-defined comparison scope.
+
+A FOOD or VENUE claim rests on page evidence alone. It cannot assert how a real dish tastes, whether a real establishment exists or matches the page, or what anything costs outside the depicted situation.
+
+Revision: `revision_id | claim_id | date | predecessor | old_formulation | transition | new_formulation | new_horizon | support/counterevidence | reason | affected_claims/artifacts | live_alternative`. Use PRESERVE/STRENGTHEN/REVISE/DOWNGRADE/REJECT/OPEN. Earlier formulations and prospective freezes remain intact.
+
+Question: `question_id | opened_horizon | issue | competing_answers | diagnostic_requirement | affected_claims | disposition/adjudications`. An evidence obligation that passes from one volume to a later one is entered here, so that it does not remain only in a frozen checkpoint.
+
+Forecasts HNL-PD0001 to HNL-PD0043 and their schema stand in the earlier ledgers.
+
+## Claims in force at the end of V10
+
+Carried forward from the [semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#3-claims); no row of this section is a new claim. Earlier wordings and the revisions HNL-R0060 to HNL-R0072 are in the [ledger for V06 to V10](HNL_CLAIM_REVISION_LEDGER_V06_V10.md#semantic-checkpoint-records-after-v10).
+
+### Claims tested in every volume
+
+A volume enters a test row for each of these five claims only on the chapters that offer a case. A volume without a case decides nothing.
+
+| Claim | Wording in force | Domain; status; confidence | Rule and warrant | Counterevidence | Strongest alternative | Falsifier |
+|---|---|---|---|---|---|---|
+| HNL-C0003, with the description of HNL-C0018 | When Hiroshi has taken somebody for something that he or she is not, or has misjudged what that person feels or intends, and finds it out, he does not tell that person that he was mistaken. Through V10 this happens with somebody whom he could tell in thirteen chapters (21, 28, 35, 36, 61, 65, 68, 74, 75, 82, 84, 86, 89; less clearly 31, 73, 79 and 83), and he says so in none. He does admit a fixed idea about food (32), that he had not read a paper to the end (41) and that he had failed to notice something that does the other person credit (61) | CHARACTER; SUPPORTED; OBSERVATION HIGH, MODERATE as a trait | The belief is printed or acted on, the pages show him learning that it is wrong, and he could speak to that person afterwards. Not counted: people whom he never addresses (2, 23, 27) and mistakes that he never discovers (62, 88, 90). [Cases](#cases) | V07 i0111 P7, the nearest: he tells the wrestler that he had not noticed his origin; no belief had been printed. V04 i0077 P5 and V05 i0088 P4 concern a dish and a paper | Politeness, and a comic page that ends on the shock | One page on which he tells a person that a belief about him or her, printed before or acted on, was wrong |
+| HNL-C0004 | Of his own accord Hiroshi voices a general norm mostly to juniors at work: in eleven of the eighteen chapters with a junior in extended company (7, 20, 32, 33, 36, 37, 41, 45, 58, 72, 84; not in 13, 21, 47, 69, 76, 78 and 90). In ten of the eleven the junior is Kawaguchi, the exception being Wakai in 36, so that rank and this one bond cannot be separated. In about seventeen chapters he spends a meal or a longer talk with somebody else (22, 47, 57, 61, 65, 68, 69, 70, 74, 75, 77, 79, 83, 85, 86, 87, 89), and he volunteers a norm in one of them, 85, where he excuses himself for his talk. Dared or asked, he states one in 69 and, less clearly, in 68 and 78. To staff, strangers and his family he states none | REGISTER; SUPPORTED; OBSERVATION HIGH, INFERENCE MODERATE as a tendency | A norm is a general statement of what one should do, spoken to somebody. 47 and 69 stand in both lists, since juniors and others are present. The base of seventeen is new and rough at its edges (57, 70, 77, 87) | 85 (V10 i0069 P1), with an apology (P4); 13, where he decides against a lecture (V02 i0058 P3–P4) | Ordinary manners between ranks | A volume in which he volunteers a general norm to other people in as many chapters as to juniors, with at least two such chapters; for the last sentence, one general norm volunteered to staff, a stranger or his family |
+| HNL-C0005 | The marriage shows attachment on both sides. Hiroshi lets Misae share what a lunch has woken in him, but not what woke it (6, 18, 45). When she asks what he is doing or what is the matter with him, he is not shown telling her the true reason: he stammers in 3 and 80, evades in 18, is not shown answering in 40, uses a word that she cannot follow in 29 and tells an untruth in 66 | RELATIONSHIP; SUPPORTED; HIGH for attachment, MODERATE for the rest | V01 i0020 P5–P8, i0100 P3–P7; V02 i0154 P2–P6; V04 i0036 P6; V05 i0070 P5, i0154 P5–P6; V08 i0054 P2–P4; V09 i0138 P6. No cases: 59, where she asks about a promise, and 86, where she asks about a dish. The questions of 6 and 45 are half play | 80, where a part of the stammered answer is true; her displeasure in 3, his forgetting her in 40 | Messages and dinners are closing devices | One page on which she asks for the reason of his conduct or mood and he tells her the true one; or indifference or habitual fear between them in ordinary time |
+| HNL-C0015, with HNL-C0021 | When Hiroshi gives somebody food, or takes him or her to a meal, in order to change how that person feels or what that person thinks of him, he does not say so to that person: 21, 28, 61, 72 and 78, of which the last two are one situation told twice; less clearly 7, 10, 36 and 69. In 61 he gives another reason. What a meal is for he does say when it is a reward, a reprimand, a lesson, a promise or a dish to be shared (13, 20, 45, 86, 90) | CHARACTER; PROVISIONAL; OBSERVATION MODERATE, LOW as a disposition | A thought, a caption or words not addressed to the person state the effect that the food is to have on him or her. [Cases](#cases). The rule was written after ten volumes by one coder; the writer has tested it on the pages of 7, 21, 28, 72 and 84 | 84: 「まあそう言うなよ ここはオレがおごるから」 ("Come on, don't say that. This one's on me", V10 i0043 P6) offers a treat that is openly meant to appease. No thought states the aim, so that it is no case, but it is what a counterexample would look like. In 69 the superior sees through the flattery | Tact, since a kindness announced is half spoiled; second, the form | One page on which he tells somebody that a meal or a present is meant to cheer, calm, impress or win him or her, before that person has named the matter. If V11 to V15 bring no firm case, the claim enters the synthesis as a hypothesis |
+| HNL-C0017 | When something recalls to Hiroshi a person or a duty that has slipped his mind over a lunch or an outing, he turns to it at once and does not first draw out his pleasure (4, 26, 41, 64, 80 and 82; in 19 after emptying his bowl at full speed; 40 ends before any answer is shown). That he forgets, or that he keeps such things in mind, is no rule: both occur | CHARACTER; SUPPORTED as an observation, HIGH; LOW to MODERATE as a trait | A sign on the page shows that the matter had left his mind, and a call, a message, a look at the time or a thought recalls it. 64 is new: a present remembered at the airport and bought at once (V08 i0020 P2–P3) | 19, where he finishes the bowl first (V03 i0017 P6) | The telephone as a stock closing device; it does not cover 64 and 82. Only 19 and 80 set the duty against food that is still before him, which is why the trait stays low | Once reminded, he puts the matter off in order to go on enjoying his meal |
+
+### Cases
+
+Chapters in which he learns that he was wrong about somebody whom he could tell (HNL-C0003).
+
+| Chapter | What he believed | How he learns | What he says or does then |
+|---|---|---|---|
+| 21 | Takagiri is bored and spoilt by good restaurants | his post, shown by Kawaguchi (V03 i0054 P6) | nothing more is shown; Takagiri is absent at that moment |
+| 28 | the woman on the roof is in distress | she shouts at him and explains (V04 i0018 P6–i0019) | asks about the drama; his fear stays unsaid |
+| 35 | the owner is keeping an old promise | a notice (V04 i0138 P4) | shame in thought; pays and is silent |
+| 36 | Wakai is a rival | his praise (V04 i0153 P2) | 「変な対抗心」 ("silly rivalry", P3), in thought |
+| 61 | the wrestler holds a higher rank | he says so (V07 i0110 P3) | drops the title and goes on (P5) |
+| 65 | the cook owns the shop | he says so (V08 i0026 P1) | 「あ そーなんですね」 ("Oh, is that so", P2) |
+| 68 | Akasaka is a man of the city | his talk of home (V08 i0079 P6); his confession (V08 i0088 P1) | 「それは知りませんでした」 ("I didn't know that") to what he is told; about the man only in thought; later applause |
+| 74 | the client is angry | his own words (V09 i0035 P2) | relief in thought; aloud that a new door has opened |
+| 75 | the two hosts know nothing of the cancellation | they say so (V09 i0054 P1) | 「そうだったんですか」 ("So that was how it was", P2, probably his) |
+| 82 | the client comes from the country Georgia and speaks English | he answers in Japanese (V10 i0020 P6) | dismay in thought |
+| 84 | Kawaguchi has risen to make a sales pitch: 「そうか!営業かける気か!!」 ("I see! He's going to pitch to him!!", V10 i0053 P2) | Kawaguchi begs for a post (P3) | dismay in thought (P4); later asks whether he meant it (V10 i0054 P6), not what he had supposed |
+| 86 | the owner is deaf or forgetful, Sofia an employee | they say so (V10 i0075, i0076) | goes on with the order |
+| 89 | the chairman is a gangster | the cook says so (V10 i0138 P3) | 「思いっ切り勘違いしてた〜〜〜っ!!」 ("I got it completely wrong!!", P4), in thought; aloud thanks (P5) |
+
+Food given in order to change a feeling or an opinion (HNL-C0015).
+
+| Chapter | For whom, what | Effect intended, and its layer | What the person is told | Result |
+|---|---|---|---|---|
+| 21, firm | Takagiri, udon hotpot | respect; thought (V03 i0040 P5) | that Hiroshi pays (P1) | gladness; no respect is mentioned |
+| 28, firm | a colleague on the roof, a fried shrimp | relief through a chat; thought (V04 i0017 P2–P4) | an exchange of side dishes (V04 i0018 P1) | refused |
+| 61, firm | the wrestler, a Mongolian lunch | cheer, and perhaps a discount; thought (V07 i0114 P1, P3) | that Hiroshi wants to learn about the food (V07 i0113 P7) | helped by something else |
+| 72, firm | Kawaguchi, eel | ease; thought (V08 i0141 P2, i0149 P3) | "we're going to eat"; "this is the place" (V08 i0143 P2, P5) | eased, then carried away |
+| 78, firm | Kawaguchi, miso-stewed noodles | ease; spoken in the third person (V09 i0091 P2) | nothing | eased beyond measure |
+| 7, less clear | Kawaguchi, pancakes | cheer; thought (V01 i0103 P2, i0109 P3) | that lunch is on Hiroshi (V01 i0103 P3); his trouble had been named before | cheered |
+| 10, less clear | Misae, bread | to be loved anew; a thought after the purchase (V02 i0020 P3) | nothing | thanks, and a refusal |
+| 36, less clear | Wakai, oden | to win a private contest (V04 i0142 P5); whether this prompts the invitation is not settled | nothing | lost, and admired |
+| 69, less clear | the superior Maruuchi, sake | to flatter (V08 i0101 P5) | nothing; he sees through it (V08 i0102 P4) | asleep |
+
+Looked at and not admitted: 13, 20, 45, 86 and 90, where the purpose is said; 37, a treat that is not given; 52, a dish not bought; 64, a present without a printed aim; 68, an aim of business, which is not told either; 75, a meal used to gain a hearing; 84; and 54, 57, 70, 85 and 89, where others give or invite.
+
+### Claims closed to routine testing
+
+A later volume enters a row for one of these claims only when the event of the last column occurs. "Unchanged" means that the wording in force is that of the [first ledger](HNL_CLAIM_REVISION_LEDGER.md), and "as before" that the cell of the [ledger for V06 to V10](HNL_CLAIM_REVISION_LEDGER_V06_V10.md#claims-closed-to-routine-testing) still applies. Of the counts to which the rows of HNL-C0009 and HNL-C0012 refer, that of the last page is continued in the [meal ledger for V11 to V15](HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER_V11_V15.md#patterns), and that of the blacked-out eyes is closed at chapter 90 in the [one for V06 to V10](HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER_V06_V10.md#patterns).
+
+| Claim | Standing | Status and confidence | Why closed | What reopens it |
+|---|---|---|---|---|
+| HNL-C0001 | Reworded: "Through V10, Hiroshi gives reasons for his lunches, but no rule of conduct that he has stated at one lunch is mentioned at a later one as a rule that he already holds. Three rules come back as if they were new: to leave nothing (1, 12, 29), to take on what is new (11, 84), and that everyone may eat in his or her own way (20, 32, 35, 47, 72). The last he reaches three times against his first reaction, each time through Kawaguchi (20, 32, 72). What returns as his own is a title, a trick for eating quickly, tastes, a budget, places and people" | SUPPORTED; HIGH as an observation, MODERATE that no standing rules guide him | The negative half needs only a watch; the specialist of V11 tests the rest | A general rule mentioned as already his which settles a choice or is weighed in one |
+| HNL-C0010 | How other people see him: a threat in 1, 3, 7, 8, 13, 19, 23, 25, 44, 48, 65 and 74, a hope in 2, 6, 21, 35, 36, 43 and 63, nineteen of ninety chapters, fifteen of them in V01 to V05. Recognition that a thought asks of a particular person does not come (2, 21, 35, 36, 63); recognition that he did not look for comes in fifteen chapters | Description; OBSERVATION MODERATE | "No constant of a volume" is a sentence that no volume can overturn. The outcome goes into the synthesis | A chapter in which the person in mind gives him what a printed thought asked for |
+| HNL-C0013 | Reworded: "Through V10, a lunch of Hiroshi's mostly passes the test that he has named for it before ordering. Of sixty-eight chapters with such a test, seven miss it clearly (2, 19, 36, 38, 65, 68, 75). A sound reading of appetite, money, crowd, clock or place is not claimed as the cause." To this belongs the description of [section 7.3 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#73-what-a-lunch-is-meant-to-do) | SUPPORTED as a description, MODERATE | As before | Over two successive volumes, clear misses in a third or more of the chapters with a named test |
+| HNL-C0021 | Merged into HNL-C0015. A printed ground of silence that names another person occurs in 47, 48, for a time in 58, and in 72 | Description of V06, MODERATE | Its conduct belongs to V06, and its reason is one motive among others for the silence of HNL-C0015 | None; HNL-C0015 carries it |
+| HNL-C0022 | Mistakes about people mostly end when somebody says the thing itself; wording of HNL-R0058 | Description of V07 to V10, MODERATE | True and thin: the older volumes show the same (13, 21, 28, 31, 32, 35, 36), and a comedy told in dialogue can hardly do otherwise. Worth keeping is that others also know better and are silent (13, 33, 62, 66, 68, 71, 74, 88) | A volume in which most such mistakes end by looking alone |
+| HNL-C0023 | Moods seen, purposes missed | Description of V08, LOW to MODERATE | V09 and V10 gave no test that did not turn on single rows | None |
+| HNL-C0024 | Absorption that somebody else pays for | Description of V09, MODERATE | Failed at its first test. Hiroshi's own cases belong to HNL-C0017 | None |
+| HNL-C0025 | A lunch that makes a difference to somebody's work | Description of V10, MODERATE | Coded over V01 to V09 for this checkpoint, no older volume reaches three firm chapters. Fourteen firm chapters in ninety (11, 20, 33, 41, 54, 61, 63, 67, 72, 82, 83, 84, 85, 87) answer HNL-Q0004 | None |
+| HNL-C0002 | V01 description of eleven matters, nine kept and two broken; unchanged | PROVISIONAL | It concerns V01 alone | A page that reverses one of its gradings |
+| HNL-C0006 | Haruka's first meeting; unchanged. Her later meetings belong to her person record | SUPPORTED, HIGH | One chapter; the pair continues under HNL-Q0016 | He learns her side, or she names a true cause of his conduct |
+| HNL-C0007 | The junior of 9 is Kawaguchi; confirmed on the pages, also for 17, 21, 31, 36 and 44 | SUPPORTED, HIGH | An identity fact, now in the person ledger | A page that names one of these men otherwise |
+| HNL-C0008 | Repeated service and silence join the dry curry to a loss in 6; unchanged | PROVISIONAL | One chapter; the shop returns in 18 without the features | A routine service elsewhere with the same set of features |
+| HNL-C0009 | V01 description: the last pages of 1 to 4 spoil his lunch, those of 5 to 9 do not; unchanged. The counts for all volumes stand in the pattern table of [section 7 of the checkpoint](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md#7-meals-page-form-and-expression) | SUPPORTED as a description | The split has no sequel; what continues is a count of page form and no proposition about a person | A corrected reading of one of the nine last pages |
+| HNL-C0011 | In 8 he lacks a place more than company; unchanged | SUPPORTED, HIGH | One chapter | The noodles or that lunch are recalled with another reason |
+| HNL-C0012 | Blacked-out eyes serve grave and trivial events alike and so show disproportion; unchanged. The count stands in the pattern table | SUPPORTED as a description | Every volume confirms it, and its falsifier, a device kept for one degree of event, cannot be met after V01 | Two successive volumes that keep the device for grave events, or a use that is not dismay |
+| HNL-C0014 | The coffee shop of 18 is that of 6; unchanged | SUPPORTED, HIGH | An identity fact, now a venue record | Another name, place or owner |
+| HNL-C0016 | Credit not told in V03; description stands, no further test | PROVISIONAL as a description | It is the V03 part of one observation. Over five volumes credit is mixed: told in 5, 22, 32, 35 in memory, 36, 43 and 45 | A page on which he tells one of the five people of V03 what he credits them with |
+| HNL-C0018 | Parts written for others in V04; description stands, further test under HNL-C0003. HNL-R0023 stays on record: by the falsifier it had set itself, the separate trait failed in V05. That falsifier was unfit, since an empty volume decides nothing, and the trait is not claimed again as a separate one | PROVISIONAL as a description | It is HNL-C0003 with an act added, and it began before V04 (21, probably 2) | A page on which he tells one of the four people of V04 what he had got wrong |
+| HNL-C0019 | Recognition from another side in 35 and 36; description stands, no further test | PROVISIONAL as a description | It is HNL-C0010 with the outcome added | The owner, Wakai or the section gives him the recognition named |
+| HNL-C0020 | Words prompted by a lunch in V05; description stands, no further test | PROVISIONAL as a description | It is the V05 part of one observation. By its own rule V01 to V04 already have firm cases (5, 6, 15, 20, 35), partial ones (17, 33, 36) and a doubtful one (13), so that it was never peculiar to V05. The "receiver" of HNL-Q0008 is no rival, because it concerns what he takes in and not what he gives out | A later page showing that Kawaguchi or Misae already knew the untold thing |
+
+## Questions in force at the end of V10
+
+Carried forward from the [semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#34-questions-and-forecasts). A disposition is written in a volume only for an open question, or when a page bears on a parked one. Competing answers and earlier dispositions stand in the earlier ledgers. HNL-Q0001, HNL-Q0002, HNL-Q0003, HNL-Q0005, HNL-Q0007 and HNL-Q0012 were [closed after V05](HNL_CLAIM_REVISION_LEDGER_V06_V10.md#closed-questions).
+
+| Question | Disposition | Issue in force, or reason |
+|---|---|---|
+| HNL-Q0009 | OPEN, main question, reworded | "When a kindness or a mistake of Hiroshi's concerns somebody who is present, does he say so, and what does that person make of it?" |
+| HNL-Q0015 | OPEN, kept as a list for the closing synthesis | Do promises and unfinished matters return? Open are the soba shop, the seafood bowl, the family weekend and the slip of V02, a business with Akasaka (68), Shinagawa (74) and Ginga (75), the event of the shopping street (89), five sandwiches and a film (90). Kept: the promise of 90 |
+| HNL-Q0016 | OPEN | When a person or a place returns, what has changed on each side, and does the later chapter presuppose the earlier one? |
+| HNL-Q0011 | PARKED | Voice of the closing captions; bears on no claim about a person |
+| HNL-Q0013 | PARKED | Standards framed by gender; no entry since V05 |
+| HNL-Q0018 | PARKED | What makes him say what his family is worth; one near case in five volumes (86) |
+| HNL-Q0004 | CLOSED as answered | Work surrounds most lunches; a lunch alters somebody's work firmly in fourteen chapters of ninety |
+| HNL-Q0006 | CLOSED as a duplicate | Identical with the reopening event of HNL-C0001, which remains a watch |
+| HNL-Q0008 | CLOSED as answered | Another person begins the lunch in sixteen chapters and settles the dish in nineteen ([section 7.2 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#72-who-begins-a-lunch)) |
+| HNL-Q0010 | CLOSED as answered | Those who cook or serve hear praise or thanks beyond formula in 5, 22, 42, 43, 45, 62, 65, 67, 70, 71, 79, 81, 83, 85, 86 and 87; in V10 always after a question |
+| HNL-Q0014 | CLOSED as answered | Neither lack nor choice as a rule: solitude is welcome in 28 and 47, company is sought when he has something to give |
+| HNL-Q0017 | CLOSED as answered in part | He takes in at once how a thing is made (57, 67, 70, 73, 85), late or not at all what concerns a person (21, 62, 79) |
+
+## Safeguards
+
+A form, food or principle inference names the witness and links the ledger records plus the full argument. Comic exaggeration is not direct state or quality evidence, and monologue is self-presentation; keep alternatives. Parent-work, adaptation or outside restaurant knowledge cannot silently enter any claim.
+
+Append material changes with the accepted volume, never automatic confirmations. A warrant summary is retrieval, not replacement prose. Before synthesis, reconcile names, knowledge, directionality, stated principles against conduct, and counterexamples. A changed central premise triggers review of dependent arguments, while earlier freezes keep their historical scope.
+
+## History
+
+| History ID | Date | Operation | Result |
+|---|---|---|---|
+| HNL-CH-018 | 2026-12-29 | Opened at the semantic checkpoint after V10 | Schemas and state in force entered from the checkpoint; no record of V11 |
+
+## Volume blocks
+
+The block of each volume, headed `## VNN records`, is inserted below when the volume is entered, in the order of the volumes and with its witness stated once.

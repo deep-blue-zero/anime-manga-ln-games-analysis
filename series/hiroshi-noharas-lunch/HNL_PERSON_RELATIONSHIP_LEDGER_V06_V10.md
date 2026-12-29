@@ -4,9 +4,9 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_PERSON_RELATIONSHIP_LEDGER_V06_V10
 artifact_type: character_relationship_ledger
 generation: HNL-G1
-version: "1.5"
+version: "1.6"
 status: canonical
-authority_scope: "Person, state, knowledge, directed-edge, expression and qualification records for V06 to V10, with the schemas and the state in force at the end of V05; no reconstruction finding"
+authority_scope: "Person, state, knowledge, directed-edge, expression and qualification records for V06 to V10, with the schemas and the state in force at the end of V05; no reconstruction finding; closed to later volumes"
 source_boundary: "HNL-JP-V06-W01 through HNL-JP-V10-W01; admission state is owned by the entrypoint"
 canonical_home: series/hiroshi-noharas-lunch/HNL_PERSON_RELATIONSHIP_LEDGER_V06_V10.md
 supersedes: []
@@ -16,14 +16,16 @@ do_not_use_as_current_authority: false
 
 # People, relationships and expression, V06 to V10
 
+The state in force from V11 and all later rows are in [the ledger for V11 to V15](HNL_PERSON_RELATIONSHIP_LEDGER_V11_V15.md). After the records of the [semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md) this file changes no further; a correction to one of its rows is entered there under the row's ID.
+
 Rows for V01 to V05 are in [the earlier ledger](HNL_PERSON_RELATIONSHIP_LEDGER.md). This file begins with the schemas and the state in force after the [semantic checkpoint after V05](checkpoints/HNL_SEMANTIC_CHECKPOINT_V05.md). The tables headed "at the end of V05" are not edited after opening; a change stands in the block of its volume. A correction to an earlier row is entered here under that row's ID. Chapter numbers run through (1–9 V01, 10–18 V02, 19–27 V03, 28–36 V04, 37–45 V05), so that a cumulative table can be cut at the end of any volume.
 
 | Control | Present state |
 |---|---|
-| Volumes entered | 5 of 5 (V06 to V10); review by the semantic checkpoint after V10 is still to come |
+| Volumes entered | 5 of 5 (V06 to V10); reviewed by the semantic checkpoint after V10; closed |
 | Established people / state / knowledge events | 14 / 106 / 69 |
-| Directed edges / Japanese or ordinary samples | 109 / 100 |
-| Qualification | 3 QUALIFIED_PENDING, 11 DEFERRED_EVIDENCE; reassessment due at the semantic checkpoint after V10 |
+| Directed edges / Japanese or ordinary samples | 111 / 100 |
+| Qualification | 3 QUALIFIED_PENDING, 11 DEFERRED_EVIDENCE, reassessed at V10; next after V15 or at a trigger named in a record |
 | Reconstruction | NOT_READY; no model or test |
 
 Each record links full causal prose and exact witness support. Comic rendering, a monologue's self-description, a running gag, or anything remembered from クレヨンしんちゃん or an adaptation cannot substitute for person-level evidence. A person known from the parent work is recorded only from the supplied pages, with names, relations and circumstances as those pages establish them.
@@ -42,7 +44,7 @@ The schemas are those of the earlier ledger, in the form amended by the [first-v
 
 **Ordinary/expression sample:** `sample_id | subject | interlocutor/audience | unit/state/horizon | situation (ORDINARY/WORK/MEAL/DOMESTIC/MIXED) | opportunity | behavior/inaction | layer | attribution_confidence | brief_Japanese_form/labeled_gloss_if_needed | register/pragmatic_feature | baseline/exception | claims/reading/locators`. Layers follow the [method](HNL_ANALYTICAL_METHOD.md#monologue-japanese-register-and-page-form), including WRITTEN_MESSAGE and SPEECH_ALONE. Missing opportunity is GAP. Private thought and monologue are not spoken register.
 
-**Qualification:** `subject_key | assessment_boundary | QUALIFIED_PENDING/COMPLETE_AT_BOUNDARY/DEFERRED_EVIDENCE/REASSESS_AFTER_REVISION | source_grounded_rationale | largest_gaps | next_review_trigger | monograph_path_or_NONE | self_containment_review_ref | fidelity_review_ref | prior_record`. A changed outcome appends a new record; the monograph path is added only once a real document exists. The first assessment was made at the semantic checkpoint after V05; the next is made at V10 or at a trigger named in a record.
+**Qualification:** `subject_key | assessment_boundary | QUALIFIED_PENDING/COMPLETE_AT_BOUNDARY/DEFERRED_EVIDENCE/REASSESS_AFTER_REVISION | source_grounded_rationale | largest_gaps | next_review_trigger | monograph_path_or_NONE | self_containment_review_ref | fidelity_review_ref | prior_record`. A changed outcome appends a new record; the monograph path is added only once a real document exists. The first assessment was made at the semantic checkpoint after V05, the second at the one after V10.
 
 ## People in force at the end of V05
 
@@ -414,7 +416,7 @@ One row for each direction of a recurring pair, with the prior edge in the first
 
 ## V10 records
 
-Witness for every bare locator: HNL-JP-V10-W01. Arguments are in the [V10 deep reading](readings/HNL_V10_DEEP_READING.md). The librarian and the client of ch. 82, the hostess and 島さん (Shima-san) of ch. 83, the owner 印土株伶男 (Indo Kabureo) and his guests in ch. 84, 桜井咲子 (Sakurai Sakiko), サトシ (Satoshi) and the other staff of ch. 85, ソフィア (Sofia) of ch. 86, the man inside the mascot of ch. 87, the five brothers of ch. 88 and the chairman, the assistant and the cook of ch. 89 stay local to their chapters. Seven entries go to the [watch list](#watch-list). The semantic checkpoint after V10 reviews these records; the ledger is complete for V10 and is not closed.
+Witness for every bare locator: HNL-JP-V10-W01. Arguments are in the [V10 deep reading](readings/HNL_V10_DEEP_READING.md). The librarian and the client of ch. 82, the hostess and 島さん (Shima-san) of ch. 83, the owner 印土株伶男 (Indo Kabureo) and his guests in ch. 84, 桜井咲子 (Sakurai Sakiko), サトシ (Satoshi) and the other staff of ch. 85, ソフィア (Sofia) of ch. 86, the man inside the mascot of ch. 87, the five brothers of ch. 88 and the chairman, the assistant and the cook of ch. 89 stay local to their chapters. Seven entries go to the [watch list](#watch-list). The semantic checkpoint after V10 has reviewed these records; its rows stand [below](#semantic-checkpoint-records-after-v10).
 
 ### V10 identity and forms of address
 
@@ -508,6 +510,55 @@ No qualification record is written here. The assessment after V10 belongs to the
 | HNL-P0009 the owner of the coffee shop | a third visit in which he says more than an order requires; a name | i0075 P6, i0077 P1, i0078 P1–P3; the additions are few |
 | HNL-P0012 Kusaka, HNL-P0013 Akushion, HNL-P0014 the former soba owner | term "at the latest V10" | none of them appears in V10 |
 
+## Semantic checkpoint records after V10
+
+Identities, the state in force and the reasons are in the [semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#4-people-and-qualification). No earlier row is altered.
+
+### Qualification records after V10
+
+| subject_key | assessment_boundary | Outcome | Source-grounded rationale | Largest gaps | Next review trigger | Monograph path | Self-containment ref | Fidelity ref | Prior record |
+|---|---|---|---|---|---|---|---|---|---|
+| HNL-P0001 Hiroshi Nohara, fifth record | V01–V10, ch. 1–90 | QUALIFIED_PENDING | The V10 term is reached. Conduct before juniors, superiors, clients, staff, strangers, wife and children is documented in ninety chapters, and later volumes went on correcting the picture: he takes a junior's blame (V09 i0102 P4), volunteers a principle to a business partner and apologises for it (V10 i0069 P1–P4), keeps a promise that shames him (V10 i0154 P4) and leaves his approval unspoken (V10 i0045 P4, i0054 P3, i0141 P5). These exclude the boastful eater as well as the kindly superior | Why approval and mistakes stay unspoken; parents and friends; a long talk with Misae; conduct when home or post is really at risk | Closing synthesis after V15; or a volume in which he explains his silence, or a lasting change of work or home | NONE | NONE | NONE | fourth record |
+| HNL-P0002 Misae, second record | V01–V10, ch. 1–90 | DEFERRED_EVIDENCE | The V10 term is reached, and none of the four triggers of the first record is met. Fifteen chapters show convergent evidence, and the manner varies more than it did: warning, delight, correction, trust, itemised reproach, doubt after praise (V07 i0074 P5; V08 i0020 P5–P6, i0041 P1–P2, i0054 P4; V09 i0138 P4–P6; V10 i0088 P2–P3). Almost everything is still one to three lines at the edge of a chapter. What would exclude the sketch of a warm, exact and scolding wife is a stable difference between how she judges things and how she judges him. V08 i0054 P4 shows it, V07 i0074 P5 points the other way. Missing face, missing thought and a small part are no reasons for the outcome | Conduct towards anybody outside the family; an aim or decision of her own beyond the household; whether she suspects what she is not told | One further page on which she takes, or refuses to take, his word about himself; a scene of more than a page that she carries; a meeting with somebody from his work; in any case V15, where the question is closed for or against her | NONE | NONE | NONE | first record |
+| HNL-P0003 Shinnosuke, second record | V01–V10, ch. 1–90 | DEFERRED_EVIDENCE | A greeting, two scoldings by name and two reports are added (V09 i0138 P2; V07 i0088 P5; V08 i0041 P1; V09 i0124 P4, V10 i0108 P3). The first record stands | As in the first record | A chapter in which he is present and speaks through several panels | NONE | NONE | NONE | first record |
+| HNL-P0004 Kawaguchi, fourth record | V01–V10, ch. 1–90 | QUALIFIED_PENDING | Three triggers are met: printed thoughts, a scene without Hiroshi (V10 i0153 P2–i0154 P2) and a result of his work (V10 i0141 P5). He is seen before his superior, by report before a recruit, before Kusaka, a host, strangers in high posts and a woman who pleases him. Constraints: blunt about small things and silent about large ones (V10 i0042 P4 against i0052 P5; V08 i0092 P3; V10 i0152 P6–i0153 P2); indifferent to an appeal from Hiroshi and carried away by the same appeal from successful men (V10 i0043 P3–P4, i0045 P2); failures with clients (V01 i0102 P3, V08 i0154 P4–P5, V09 i0103 P4) beside two large contracts (V02 i0055 P2–P3, V10 i0141 P5) | Given name, age, home; what he did in Nagoya; how seriously he meant to leave; whether he has learned from the apology that he was told to watch | Closing synthesis after V15; or his leaving the firm, a second meeting with Haruka, or an open talk about 84 | NONE | NONE | NONE | third record |
+| HNL-P0005 the department head, third record | V01–V10, ch. 1–90 | DEFERRED_EVIDENCE | The trigger "he judges Hiroshi's work" is met (V10 i0020 P2; V09 i0137 P6–P7). Eleven chapters show him at the telephone, at a tasting, as host, as teller and on a screen; all of it fits a benevolent superior in general. That his credit rests on incomplete knowledge (33, 82) is a fact about what he is told and not about him | Name; an aim; a decision against somebody; any thought; conduct when he learns that he was wrong | He learns the truth about the takoyaki or the librarian; he decides against Hiroshi or Kawaguchi; at the latest V15 | NONE | NONE | NONE | second record |
+| HNL-P0006 Haruka, fifth record | V01–V10, ch. 1–90 | QUALIFIED_PENDING | The triggers "a new job" and "a scene without him" are met. The first record limited her to one situation repeated; this no longer holds. She is seen with a friend (V06 ch. 54), with a manager whom she keeps from a mistake (V08 i0135 P6), before another man (V10 i0153 P3–i0154 P1) and alone in charge (V10 i0144 P1–P2). Constraints: pity and dread in one lunch (V08 i0126 P2, i0138 P5), fondness and dread in another (V09 i0148 P7, i0154 P4), exact observation with a wrong conclusion, duty held against fear on three successive grounds (V05 i0093 P2, V08 i0126 P5, V10 i0145 P3) | Surname, age, home, studies; why she changes jobs; why no better opinion of him outlives a chapter; what she would say to him | Closing synthesis after V15; or his recognising her, a talk about him, or a second meeting with Kawaguchi | NONE | NONE | NONE | fourth record |
+| HNL-P0007 the waitress of the school-days coffee shop, second record | V01–V10, ch. 1–90 | DEFERRED_EVIDENCE | Does not appear in V06 to V10. The first record stands in full | As in the first record | A return with speech or act; no term is set | NONE | NONE | NONE | first record |
+| HNL-P0008 Himawari, second record | V01–V10, ch. 1–90 | DEFERRED_EVIDENCE | Two further infant sounds, one of them after a scolding by name (V08 i0041 P1–P2; V09 i0138 P2) | As in the first record | An act or preference of her own | NONE | NONE | NONE | first record |
+| HNL-P0009 Yūtarō, second record | V01–V10, ch. 1–90 | DEFERRED_EVIDENCE | The trigger "a third visit in which he says more than an order requires" is met. Marriage, kitchen and dish are a DEVELOPMENT, and a hand that trembles with the glass is steady at the stove (V10 i0075 P1, i0079 P1). But his wife speaks for him, his lines correct an order or finish her sentence (V10 i0075 P6, i0078 P3), and the change happened between the chapters | Whether he knows his guest; a feeling or reason of his own | A fourth visit in which he speaks for himself | NONE | NONE | NONE | first record |
+| HNL-P0010 Takagiri, second record | V01–V10, ch. 1–90 | DEFERRED_EVIDENCE | Does not appear in V06 to V10. The first record stands in full | As in the first record | A return with speech or act; no term is set | NONE | NONE | NONE | first record |
+| HNL-P0011 Wakai, second record | V01–V10, ch. 1–90 | DEFERRED_EVIDENCE | Does not appear in V06 to V10. The first record stands in full | As in the first record | A return with speech or act; no term is set | NONE | NONE | NONE | first record |
+| HNL-P0012 Kusaka, fourth record | V01–V10, ch. 1–90 | DEFERRED_EVIDENCE | The V10 term is reached without a new page. What is shown converges: willing, candid, warm towards Kawaguchi (47, 48, 73, 76, 79, 80). In 69, the one scene in which she could have wanted something, the wish is Hiroshi's guess (V08 i0099 P3–P4, i0101 P4). Nothing excludes the sketch of a friendly younger colleague | Rank, aims, conduct without Hiroshi, what she made of 69 | A decision or refusal of her own, or a scene without Hiroshi; at the latest V15 | NONE | NONE | NONE | third record |
+| HNL-P0013 Akushion, second record | V01–V10, ch. 1–90 | DEFERRED_EVIDENCE | The V10 term is reached; he does not return. His chapter differentiates him more than most single ones, but it is one noon, one listener and mostly his own report | As in the first record | A second chapter with speech, or news of his career; no term is set | NONE | NONE | NONE | first record |
+| HNL-P0014 the former soba owner, second record | V01–V10, ch. 1–90 | DEFERRED_EVIDENCE | The V10 term is reached; he does not return. A host towards one guest in both chapters | As in the first record | A third chapter with speech, or the soup passing to the son; no term is set | NONE | NONE | NONE | first record |
+
+### Corrections after V10
+
+Correction rows, dated 2026-12-29.
+
+| Correction | Prior record | Old → new | Source basis | Affected claims |
+|---|---|---|---|---|
+| HNL-PC-0009 | HNL-E-0100 | "Applies for a post with two executives in front of his superior, is refused and stays with Futaba Trading" → "Applies for a post in front of his superior, is refused by two guests, runs to a third table, where the answer is not shown, and stays with Futaba Trading" | V10 i0053 P3–i0054 P2, P6 | none in substance |
+| HNL-PC-0010 | V10 qualification triggers, row HNL-P0004 | "seven panels at the truck alone (i0153 P2–i0154 P2)" → "six panels at the truck without Hiroshi (i0153 P2–i0154 P2)" | V10 i0153 has five panels | none |
+| HNL-PC-0011 | Watch list, the woman of general affairs, V04 ch. 28 | add: "Not Kusaka: wavy hair to the shoulders, a fringe over the eyes, no plaits; the same vest and ribbon, which are office dress. INFERENCE HIGH" | V04 i0018 beside V06 i0053 and V08 i0099 | none |
+| HNL-PC-0012 | V08 and V09 identity rows of HNL-P0012 | V08: ", vest and ribbon tie" is struck from the signs; V09: "plaits, vest and ribbon" → "and plaits". Grades unchanged | as HNL-PC-0011 | none |
+| HNL-PC-0013 | V07 identity note on HNL-P0012 | "stands silent in the group of 63 (i0139 P3, i0140 P2)" → "has no line of her own in the group of 63; she stands under a shared 「はい!!」 ("Yes!!", i0140 P2)" | V07 i0140 P2 | none |
+| HNL-PC-0014 | V07 identity note on the department head | "INFERENCE MODERATE to HIGH" → "INFERENCE HIGH" | [section 4.1 of the semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md#41-identities) | none |
+| HNL-PC-0015 | V09 identity note on ch. 80 | add: "Two more voices follow in the same panel, Shinnosuke's 「父ちゃん帰ったゾ」 ("Dad, I'm back") and an infant's 「たーい」 ("'ome!", a babbled greeting), Himawari's (INFERENCE HIGH)" | V09 i0138 P2 | none |
+| HNL-PC-0016 | V08 identity note on ch. 66 | add: "She scolds both children by name for scribbling, and two whoops answer, 「うほーい」 ("Woo-hoo!") and 「たーい」 (a babbled shout); the second is Himawari's (INFERENCE HIGH)" | V08 i0041 P1–P2 | none |
+
+### Directed rows after V10
+
+| Event | From → to | Horizon; setting | Expressed position and shown conduct | Recipient response | Inferred state; confidence | Asymmetry | Counterevidence or alternative | Locators; claims |
+|---|---|---|---|---|---|---|---|---|
+| HNL-D-0110; prior HNL-D-0053 | HNL-P0002 → HNL-P0003, with HNL-P0008 | V08 ch. 66, V09 ch. 80; DOMESTIC | Breaks off her own search to scold both children by name: 「そんなところに落書きしちゃダメでしょ!!」 ("You mustn't scribble in a place like that!!"); takes the younger one along to another house | running steps and two whoops in 66; none in 80 | care that corrects, in the middle of other work; MODERATE | mother | she is heard, and only her feet are drawn; who scolds Shinnosuke in 59 is not said (V07 i0088 P5) | V08 i0041 P1–P2, V09 i0124 P4; none |
+| HNL-D-0111; prior HNL-D-0046 | HNL-P0003 → HNL-P0001 | V09 ch. 80, probably V10 ch. 86; DOMESTIC | Announces himself on coming home; a child praises, with the mother, the dish that his father has cooked | none shown | ease; LOW to MODERATE | child | which child speaks in 86 is not said | V09 i0138 P2, V10 i0088 P2; none |
+
+### Watch list after V10
+
+Changes to the watch list, beside HNL-PC-0011: the kebab vendor of 22 goes from "next" to "low", since he has not returned in sixty-eight chapters; the owner of the Okinawa soba shop leaves the list, since he has a key; the row of the light-haired woman and the man with curled hair and glasses names the man alone.
+
 ## Updates, corrections and coverage
 
 Append material records with each accepted volume. Stable IDs and first disclosure horizons survive. Current indexes route latest IDs by subject, direction and horizon without replacing history. Correct through `correction_id | prior_record | date | old/new | source_basis | affected_claims`; interpretive changes enter claim history.
@@ -522,3 +573,4 @@ Coverage controls change only with `event_id | date | old/new | unit_scope | evi
 | HNL-PH-013 | 2026-12-29 | V08 entered: people 13 → 14, state events 85 → 92, knowledge 44 → 50, directed edges 72 → 84, samples 70 → 78; HNL-P0012 has a name; four qualification records and four entries of the watch list appended, and one entry marked as returned. No earlier record changed | V08, ch. 64–72 | [V08 checkpoint](checkpoints/HNL_V08_CHECKPOINT.md) | what Kusaka wished; what Kawaguchi did at the client's | principal, closing session |
 | HNL-PH-014 | 2026-12-29 | V09 entered: people 14, none new, state events 92 → 99, knowledge 50 → 58, directed edges 84 → 96, samples 78 → 89; four qualification records and four entries of the watch list appended. Knowledge rows for people without a key are admitted where a belief or a silence outlives the chapter. No earlier record changed | V09, ch. 73–81 | [V09 checkpoint](checkpoints/HNL_V09_CHECKPOINT.md) | whether Kawaguchi watched the apology of 78; who retorts in 73 | principal, closing session |
 | HNL-PH-015 | 2026-12-29 | V10 entered; the ledger is not closed: people 14, none new, state events 99 → 106, knowledge 58 → 69, directed edges 96 → 109, samples 89 → 100; HNL-P0009 has a name; seven entries of the watch list appended and two supplemented; triggers of qualification listed, no record written. No earlier record changed | V10, ch. 82–90 | [V10 checkpoint](checkpoints/HNL_V10_CHECKPOINT.md) | whether Kawaguchi meant to leave; whether Sofia speaks at i0075 P8; who set Haruka's target | principal, closing session |
+| HNL-PH-016 | 2026-12-29 | Semantic checkpoint after V10: directed edges 109 → 111; people 14, state events 106, knowledge 69 and samples 100 unchanged; fourteen qualification records and HNL-PC-0009 to HNL-PC-0016 entered; ledger closed | V01 to V10 | [semantic checkpoint after V10](checkpoints/HNL_SEMANTIC_CHECKPOINT_V10.md) | the gaps named in the qualification records | semantic checkpoint |
