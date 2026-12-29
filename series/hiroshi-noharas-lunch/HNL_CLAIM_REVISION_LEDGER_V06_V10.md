@@ -4,7 +4,7 @@ series: hiroshi-noharas-lunch
 artifact_id: HNL_CLAIM_REVISION_LEDGER_V06_V10
 artifact_type: claim_revision_ledger
 generation: HNL-G1
-version: "1.4"
+version: "1.5"
 status: canonical
 authority_scope: "Claims, revisions, questions and forecasts for V06 to V10, with the schemas and the state in force at the end of V05"
 source_boundary: "HNL-JP-V06-W01 through HNL-JP-V10-W01; admission state is owned by the entrypoint"
@@ -20,10 +20,10 @@ Rows for V01 to V05 are in [the earlier ledger](HNL_CLAIM_REVISION_LEDGER.md). T
 
 | Control | Current value |
 |---|---|
-| Claims | 24, six of them tested in every volume |
+| Claims | 25, six of them tested in every volume |
 | Questions | 18, twelve open |
 | Forecasts | 43, none open |
-| Volumes entered | 4 of 5 (V06, V07, V08, V09) |
+| Volumes entered | 5 of 5 (V06 to V10); review by the semantic checkpoint after V10 is still to come |
 | Intertext claims accepted | 0 |
 | Parent-work, adaptation or outside restaurant claims | OUT_OF_SCOPE |
 
@@ -541,6 +541,151 @@ Only answers that gain or lose are entered. The other open questions stand uncha
 
 No forecast was open in V09 and none is frozen for V10. HNL-C0024 and its strongest rival, excess, would part over a person who is absorbed without doing anything too much and still costs somebody something; the forgotten things of 77 come near it, beside a talk that is too long by the manager's own word, and nothing known makes such an event likely in the next volume. For the other claims the reason given after V08 stands.
 
+## V10 records
+
+Witness for bare locators in this section: HNL-JP-V10-W01. Locators of other volumes are written out. Dispositions are in the [V10 checkpoint](checkpoints/HNL_V10_CHECKPOINT.md), arguments in the [V10 deep reading](readings/HNL_V10_DEEP_READING.md). The semantic checkpoint after V10 reviews every row of this section; the ledger is complete for V10 and is not closed.
+
+### V10 new claim
+
+The draft held that what Hiroshi says to other people moves them where it meets something they already had in mind, and that what they then do is their own idea. It fits 87 alone. Kawaguchi is moved in 84 by another man's story, in 90 he does what the promise allows, and in 85 the argument is new to Sakurai (`V10/C-01` to `V10/C-05`, `V10/C-25`). It also repeats, without naming it, the withdrawn draft of V08, that help given over a lunch works and goes its own way ([above](#v08-new-claim)). It is withdrawn without a row. The claim that follows was held in reserve by the draft, and a reviewer found it better grounded. Its rule was written after the nine chapters had been read, so that only a later volume can test it. The closure review tested the wording, the rule, the rows and the falsifier on the pages and narrowed them (`V10/C-80` to `V10/C-86`).
+
+| Claim | Proposition | Domain | Unit; horizon | Label; confidence | Warrant and locators | Counterevidence | Strongest alternative | Falsifier | Reading | Status; latest revision |
+|---|---|---|---|---|---|---|---|---|---|---|
+| HNL-C0025 | In five of the nine chapters of V10 a lunch makes a difference to somebody's work: it delays and then saves a report in 82, shortens the way to a client in 83, sets Kawaguchi applying for another post in 84, leads to a new product in 85 and brings a crowd to a stall in 87. In 82 the dish starts this, in 83 and 84 the person who serves, in 85 and 87 Hiroshi himself, by what he says. In three of the five the work is somebody else's, and none of these lunches was arranged for that | CONTEXT, RELATIONSHIP | V10; volume end | INFERENCE; MODERATE for V10, LOW beyond it | the [cases below](#cases-of-hnl-c0025); Sakurai's own words, 「野原さんのおかげです」 ("it is thanks to you, Nohara-san", i0070 P3) | 86 changes nobody's work. 88, 89 and 90 are weak: the man at the till calls the praise an encouragement (i0121 P6), the chairman wanted the firm's support before the meal (i0131 P2), and Haruka's target is met by the sale of food (i0154 P3). 82: he forgets over a book, and the desk may lie on his way back. 85: she had thought of new flavours before (i0056 P4), and the month is not shown | Form: a closing page needs a result, and work supplies one in an office worker's life. It accounts for 82 and 83, less well for changes in other people's work. Second: people act on their own needs and on the standing of the speaker. It fits 84 and largely 87. Between them the two leave only 85, where i0070 P3 speaks for the lunch | From V11: a volume in which fewer than three chapters show such a change; or in which at least half of the changes shown are brought about by the food or the hour alone; or in which at least half of them fall on Hiroshi's own work only | [section 4](readings/HNL_V10_DEEP_READING.md#4-thesis-what-lunch-does-to-work) | PROVISIONAL |
+
+**Relation to older claims.** HNL-C0024 concerns what another person loses by somebody's absorption, HNL-C0022 and HNL-C0023 concern beliefs, HNL-C0017 concerns the person who waits elsewhere. HNL-C0025 concerns tasks, posts, products and trade. It answers a part of HNL-Q0004.
+
+#### Cases of HNL-C0025
+
+**Rule of admission.** Every chapter of the volume is looked at, so that nothing is selected. CHANGE: after the order a later panel shows or states that a task, a business journey, a post, a product or the trade of a particular person is begun, helped, hindered, altered or put at risk, and the pages show what brings it about, namely something eaten, heard, said, given or arranged at the lunch or by a person met at it. A mere possibility is no change. WEAK: it is stated only in polite words, was settled before the lunch, or consists only in the sale of food. NONE: nothing of the kind is shown. Two further codes are given for a CHANGE. SOURCE: FOOD, when the dish or the hour brings it about, or PERSON. WHOSE: HIROSHI or OTHER.
+
+| Chapter | Code | Whose work, and what changes | What brings it about | Locators | Limit |
+|---|---|---|---|---|---|
+| 82 | CHANGE | HIROSHI: the report is first forgotten, then finished in time | FOOD: curiosity about the country of the dish leads him to the research desk | i0016 P2–P6, i0018 P6, i0019 P2–P6 | he forgets it over a book, after the meal |
+| 83 | CHANGE | HIROSHI: a lift spares him the rest of the way to the client | PERSON: the hostess, who asks a guest | i0036 P2–P4 | small; the visit would have taken place |
+| 84 | CHANGE | OTHER: Kawaguchi applies for another post in front of his superior, is refused and stays | PERSON: the owner's story and his list of guests | i0044 P4–P5, i0047 P2–P5, i0052 P5–P6, i0053 P3, i0054 P1–P6 | how far he meant it is open |
+| 85 | CHANGE | OTHER: Sakurai's works makes a new sweet | PERSON, with FOOD: the guest's argument and the flavour of the bowl | i0068 P3–i0069 P1, i0070 P1–P3 | the month between is not shown |
+| 86 | NONE | the dinner at home is no work of the kind | | i0087 P4–i0088 P5 | |
+| 87 | CHANGE | OTHER: the stall draws a crowd and is said to sell | PERSON: Hiroshi's contradiction restores the wearer's spirits | i0103 P1–P3, i0104 P2–P6 | the idea is the wearer's own; the sales are hearsay |
+| 88 | WEAK | the man at the till calls the praise an encouragement | Hiroshi's praise of the show | i0121 P5–P6 | a polite formula; behind the leaf one brother would like to close for the day (i0122 P3) |
+| 89 | WEAK | the chairman trusts Hiroshi's character as well | the shared meal | i0131 P2, i0138 P5 | the wish for support is older than the lunch |
+| 90 | WEAK | Haruka reaches her sales target | the sale of food | i0154 P3 | |
+
+Five of nine CHANGE; one of the five by FOOD, four by PERSON, of which 85 has both; two on Hiroshi's own work, three on that of others. The older volumes have not been coded by this rule. By accepted readings 67 (V08 i0069 P4) and 72 (V08 i0154 P2–P5) are earlier cases and 68 perhaps (V08 i0088 P1, P6); 74 is weak, since the trust is stated in polite words (V09 i0036 P2). The row of V09 on HNL-Q0004 says that in none of its chapters the meal causes the result.
+
+### V10 tests of the six standing claims
+
+| Claim | For, in V10 | Best counterexample in V10 | Decision |
+|---|---|---|---|
+| HNL-C0003, dependable about the body; tells nobody that he misjudged him | acts on a wrong guess in 82 (i0020 P4–P6), 86 (i0075 P5), 88 (i0121 P5) and 89 (i0132 P5–P7, i0134 P5); less clearly 83 (i0033 P8). Tells none of them | 89: the cook makes it easy (i0138 P3–P5), and he keeps silent. Right about others: 85 (i0060 P3, i0065 P6), 87 (i0101 P2) | REVISE (HNL-R0053). Firm: wrong 82, 84 (i0053 P2), 86, 88, 89, 90 (i0145 P7); right 85, 87. Untasted food: wrong 83, 86, 89, half 84, right 83 and, politely, 89 |
+| HNL-C0004, general norms unasked only to juniors | 84, to Kawaguchi (i0043 P3) | 85, to Sakurai, unasked and undared: 「伝統の味を守るのも大事です」 ("It is important to protect a traditional taste, too", i0069 P1). 90: a junior and no norm | Condition of failure MET; REVISE (HNL-R0054) |
+| HNL-C0005, attachment on both sides of the marriage | 86: the wish to share, the dinner, the praise (i0087 P4–P5, i0088 P2); weakly 87, a thought without a purchase (i0090 P3) | her question of 86 concerns the dish and not what has moved him (i0088 P3); it is no case for the last clause | PRESERVE; the list of unanswered questions gains nothing |
+| HNL-C0010, how others see him | none firm; 84 weak (i0045 P4, 「見せて」 ("showing") may be idiom) | the first volume without a case. Unsought recognition in 82 (i0020 P2), 85 (i0070 P3), 86 (i0088 P2) and 89 (i0138 P5) | PRESERVE; nineteen of ninety (HNL-R0055). The show, not he, is praised in 88 |
+| HNL-C0015, the upshot and seldom the whole ground | NONE 82 (i0020 P6), 83 (i0033 P8), 86 (i0088 P4), 89 (i0134 P4, i0137 P2). PART 84, 85, 87, 88, 90. A lack plain in 82 (i0020 P6) and 86 (i0088 P3) | single remarks with their whole ground: 84 (i0042 P3–P4), 87 (i0092 P2), 90 (i0151 P5, i0152 P3, P5) | PRESERVE; sixty-three chapters (HNL-R0056). None firmly in full; 90 perhaps |
+| HNL-C0017, someone elsewhere who counts on him | 82, less clearly: the report, over a book after the meal; recalled by his own look at the watch, he acts at once (i0018 P5–i0019 P3) | kept in mind, less clearly: 83 (i0036 P2) and 84 (i0046 P3) | PRESERVE; one of three forgotten (HNL-R0057) |
+
+**HNL-C0015, values.** A chapter takes the value of the item on which its turn or its close rests; single remarks beside it are named and do not set it. 82 is NONE to the client and PART to the librarian (i0016 P6). 83 is NONE on leaving; the hostess answers with a ground of her own (i0034 P1), which is counted as a possible lack. 84 is PART, because 「そうしてくれ」 ("Please do", i0054 P6) tells the wish and not what he admires (P3); that he pardons Kawaguchi is not told (i0045 P4). 85 is PART: he tells his regret and not the weight of the errand (i0056 P1, P5), and the speech says that the dish felt new and not what in it did (i0066 P3, i0068 P3). 86 is NONE to Misae and PART to the cooks (i0087 P2). 87 is PART for Yamaguchi (i0102 P5–i0103 P1) and NONE for the taste (i0100 P2). 88 is PART, since the pity stays unsaid (i0121 P4–P5). 89 is NONE for the refusal and the remark on Italy; the start of the chairman (i0137 P3) is counted as a possible lack. 90 is entered as PART by the answer about the taste (i0150 P1, P4), and is NONE for the price (i0143 P5). By the rule the quarrel over the number, on which the chapter turns, would make it FULL (i0152 P3, P5); the limits in HNL-R0056 allow for both. None of the nine is weak.
+
+Questions about himself, by chapter, twenty-six in all: complete 32, 58, 76, 80 and 83 (i0036 P2); incomplete 19, 29, 33, 57, 63, 71, 74; evasive 3, 18, 31, 41, 47, 59, 69, 78 and, to Misae, 80; false 66; left without an answer 67, 83 twice (i0026 P6, i0036 P5) and 85 (i0058 P7). Not counted, because it asks him to confirm a promise: 90 (i0140 P2, i0152 P6). Not counted, because they are about the food: 85, 86, 87, 89 and 90.
+
+No reopening event of a closed claim occurs. The coffee shop of 86 is that of 6 and 18, and the cup and the memory of HNL-C0014 play no part in it.
+
+### V10 tests of HNL-C0022, HNL-C0023 and HNL-C0024
+
+| Claim and condition | Evidence in V10 | Result |
+|---|---|---|
+| HNL-C0022, first condition: three cases or more, half or more of the ended ones ended by looking alone | seven end; five by words, one by words, face and light together, one by light alone | NOT MET |
+| HNL-C0022, second condition: half or more of those said to the mistaken person go on | five are said to the mistaken person; at most one goes on (90, i0152 P6) | NOT MET |
+| HNL-C0023: three cases or more on each side, shares of mistakes less than a third apart | four purposes are firmly judged, all wrong; no feeling is firm | NOT TESTED |
+| HNL-C0024, first condition: three cases or more, half or more cost nobody else anything | four of five cost nobody else anything | MET |
+| HNL-C0024, second condition: half or more of those shown coming to themselves do so with nothing from outside | one of three, in 85 | NOT MET |
+
+| Chapter | Mistake or sign (HNL-C0022) | Locators | How it ends |
+|---|---|---|---|
+| 82 | Hiroshi takes the client for a man from the country Georgia and addresses him in English | i0020 P4–P7 | said, by the client |
+| 83 | The guests seem eerie; doubtful, since he knows the cause from the start | i0027 P3, i0034 P3–i0035 P1 | light alone; an exception |
+| 83 | The hostess seems threatening; doubtful for the same reason | i0026 P1, i0034 P1–P2, i0035 P3–P4 | light, face, tray and words together |
+| 84 | Hiroshi believes that Kawaguchi will make a sales pitch | i0053 P2–P3 | words meant for the executive, which he overhears; an exception |
+| 86 | Hiroshi takes the owner for deaf, then forgetful; one belief | i0075 P5–P8 | said, by the owner and a voice, very probably Sofia's |
+| 86 | Hiroshi takes Sofia for an employee | i0076 P2–P3 | said, by Sofia |
+| 89 | Hiroshi takes the chairman and his men for gangsters; the bad mood, the pistol and the burial feed one belief | i0125 P4–i0138 P3 | said, by the cook |
+| 88 | Hiroshi believes that one man runs the house | i0110 P4–i0122 P5 | lasts; the brothers say it among themselves (i0122 P2) |
+| 90 | Haruka believes that he has traced her | i0144 P5 | lasts |
+| 90 | Haruka believes that he has sent Kawaguchi | i0154 P3 | lasts |
+| 90 | Hiroshi takes Kawaguchi's order for a connoisseur's pose | i0145 P7 | lasts |
+| 90 | Hiroshi suspects greed; half right | i0152 P5–i0153 P2 | denied to him, truly of the greed and falsely of the forcing; what he then believes is not shown |
+
+Not admitted: the wearer of 87 on people in Tokyo (only Hiroshi's reservation touches it, i0103 P1); 「非公認なのかーい！」 ("So it's unofficial!", i0102 P3), since no belief had been printed before; the chairman's 「ここは私の顔を立てて」 ("let me keep face here", i0134 P4), a formula that prints no belief about the ground of the refusal; Haruka, who is told that the food was delicious (i0153 P3); and mistakes about dishes and things.
+
+| Chapter | Who about whom (HNL-C0023) | Feeling or purpose | Locators | Result |
+|---|---|---|---|---|
+| 84 | Hiroshi about Kawaguchi: satisfied | feeling | i0051 P6 | RIGHT; hedged |
+| 87 | Hiroshi about the wearer: in a bad temper | feeling | i0101 P2 | RIGHT; weak, since his words nearly say it (P1) |
+| 89 | Hiroshi about the chairman: displeased | feeling | i0137 P4 | WRONG; a question |
+| 90 | Hiroshi about Kawaguchi: forces himself to eat | state | i0152 P5, i0153 P2 | RIGHT; a question |
+| 84 | Hiroshi about Kawaguchi: motivated for the firm, about to sell; one chain | purpose | i0052 P6–i0053 P3 | WRONG |
+| 86 | Hiroshi about Sofia: explains in order to fill the time | purpose | i0082 P5 | not decided by the page |
+| 87 | Hiroshi about the mascot: makes its appeal in earnest | purpose | i0091 P1, i0101 P3 | RIGHT; weak |
+| 88 | Hiroshi about the man: the announcement covers the changing | purpose | i0119 P5 | not decided by the page |
+| 89 | Hiroshi about the chairman: means to have him buried | purpose | i0137 P6 | WRONG |
+| 90 | Haruka about Hiroshi: has traced her | purpose | i0144 P5 | WRONG |
+| 90 | Haruka about Hiroshi: perhaps nothing strange today | purpose | i0145 P1 | RIGHT; hedged |
+| 90 | Hiroshi about Kawaguchi: plays the connoisseur | purpose | i0145 P7 | WRONG; MODERATE |
+| 90 | Haruka about Hiroshi: has sent Kawaguchi | purpose | i0154 P3 | WRONG |
+| 90 | Hiroshi about Kawaguchi: eats out of greed | purpose | i0152 P5 | WRONG; a question |
+
+Four outcomes are possible. The firm rows alone have no feeling, and nothing is tested. Counted whole, six of eight purposes and one of four feelings are wrong, and the claim would hold. Without the questions about eating, five of seven purposes and one of three feelings are wrong, and it would hold as well. If then the guess of 86 is taken as right, five of eight stand against one of three, and the condition of failure would be met. The outcome turns on single rows, and V10 is no support for the claim (`V10/C-08`, `V10/C-26`, `V10/C-89`).
+
+| Chapter | Who, with what (HNL-C0024) | Locators | Cost to another person | What brings him to himself |
+|---|---|---|---|---|
+| 84 | Kawaguchi, with his applications; weak | i0052 P4–i0054 P2 | COST: guests are disturbed, Hiroshi is left aghast | CALLED, by the refusals |
+| 85 | Hiroshi, with his speech | i0067 P5–i0069 P4 | NO_COST; she thanks him (i0070 P3) | BY_HIMSELF, unless the silent table counts as a signal (i0069 P3) |
+| 86 | Sofia and the owner, with the lesson | i0079 P1–i0082 P4 | NO_COST: the dish comes hot (i0083 P2) | NOT_SHOWN; she keeps returning to the guest |
+| 86 | Hiroshi, with the dinner | i0087 P7–i0088 P5 | NO_COST: the family praises it (i0088 P2) | CALLED, by Misae's question |
+| 87 | The wearer, with his show | i0103 P3–i0104 P6 | NO_COST; that Hiroshi's lunch is broken off belongs to the unzipping before it (i0100 P1–P5) | NOT_SHOWN |
+
+Not admitted: Hiroshi over the book (82), a reader; the hostess with her cards (83), held for one panel; the owner with his tale (84), who asks leave and stops when the food is ready; the drill and the tricks of 88, which are a part played for a paying guest; the chairman (89), who is not shown making anything; Kawaguchi over the sandwiches (90), who takes and does not make.
+
+HNL-C0021 is not counted. The one new printed ground for silence, 「心の広さを見せて許してやろう」 ("I'll show breadth of mind and forgive him", i0045 P4), names his own image and is no support for it.
+
+### V10 revisions
+
+| Revision | Claim | Date | Predecessor | Old formulation | Transition | New formulation | Horizon | Reason | Affected | Live alternative |
+|---|---|---|---|---|---|---|---|---|---|---|
+| HNL-R0053 | HNL-C0003 | 2026-12-29 | HNL-R0047 | the row of HNL-R0047 [above](#v09-revisions) | REVISE; four chapters added, one clause on V10 | Hiroshi's monologue is dependable about hunger, pain and delight. His firm assertions about other people were mostly wrong in V01 to V07, right at least as often as wrong in V08 and V09, and wrong in six of eight cases in V10, so that no general rule about them is stated. About food not yet tasted he is wrong about as often as right. In twelve chapters he speaks or acts on a wrong guess about someone present (21, 28, 35, 36, 62, 65, 74, 75, 82, 86, 88, 89; less clearly 2, 31, 61, 73, 79 and 83), and in none of them does he tell the person what he had got wrong | V01 to V10 | the test row; `V10/C-09` | HNL-C0022; HNL-K-0062, HNL-K-0065, HNL-K-0066 | Pages test a guess mainly in order to refute it, and other people misread as well |
+| HNL-R0054 | HNL-C0004 | 2026-12-29 | HNL-R0048 | the row of HNL-R0048 [above](#v09-revisions) | REVISE; "only" becomes "mostly" | Of his own accord Hiroshi voices a general norm mostly downwards, to juniors at work: in eleven of the eighteen chapters with a junior in extended company (7, 20, 32, 33, 36, 37, 41, 45, 58, 72, 84; not in 13, 21, 47, 69, 76, 78 and 90). To others he has volunteered one once, in 85, to the head of another firm whom he treats as a client, and he apologises for his talk. When dared or asked he has stated one to a superior in 69 and, less clearly, to a client in 68 and an unseen questioner in 78. To staff, strangers and his family he states none in ninety chapters. The boy at home hears blunt replies and reproofs. With staff he is brief and polite | V01 to V10 | `V10/C-13`; i0069 P1, P4. "Every tradition is new at first" (i0068 P5) is a statement about traditions and no norm | HNL-K-0063, HNL-E-0104 | Ordinary manners between ranks; the parting guest of 85 has nothing more to lose |
+| HNL-R0055 | HNL-C0010 | 2026-12-29 | HNL-R0049 | the row of HNL-R0049 [above](#v09-revisions) | PRESERVE; totals and horizon | How other people see him enters Hiroshi's thoughts in nineteen of ninety chapters, twelve times as a threat (1, 3, 7, 8, 13, 19, 23, 25, 44, 48, 65, 74) and seven times as a hope (2, 6, 21, 35, 36, 43, 63). It is no constant of a volume: V02, V06, V07, V08 and V09 have one case each and V10 has none. Where a thought asks recognition of a particular person, that person has not given it by the end of the chapter (2, 21, 35, 36, 63). Recognition that he did not look for comes in 26, 33, 35, 36, 43, 48, 61, 65, 67, 68, 79, 82, 85, 86 and 89, not always to his knowledge | V01 to V10 | no firm case; 84 refused (i0045 P4) | none | Comic self-consciousness |
+| HNL-R0056 | HNL-C0015 | 2026-12-29 | HNL-R0050 | the row of HNL-R0050 [above](#v09-revisions) | PRESERVE; totals and horizon | When Hiroshi says something to another person that a printed thought or panel has prepared, he usually gives the upshot, a pleasure, a wish, a decision, praise or an excuse, and seldom the whole of what led him to it. Of sixty-three such chapters (fifty-two without eleven weak ones) he gives the whole ground in two to six, part of it in twenty-five to thirty-six and none in twenty-five to thirty-two. In nineteen, at most thirty-two, the other person's reply, question or thought shows that something is missing | V01 to V10 | nine chapters, a lack plain in 82 and 86, possible in 83 and 89; `V10/C-10`, `V10/C-28`, `V10/C-61`, `V10/C-90` | HNL-Q0009; HNL-K-0059 to HNL-K-0069 | The format; the closing joke; ordinary reserve |
+| HNL-R0057 | HNL-C0017 | 2026-12-29 | HNL-R0051 | the row of HNL-R0051 [above](#v09-revisions) | PRESERVE; chapters and horizon | While a lunch absorbs Hiroshi, someone elsewhere who counts on him can go out of his mind (4, 19, 26, 80; less clearly 40, 41 and 82). At least as often he keeps the person or duty in mind over the lunch, before, during or after the food (15, 24, 33, 77, 78; less clearly 27, 74, 83 and 84). Once a call, a message or a thought of his own recalls the person, he acts at once in 4, 19, 26, 41, 80 and 82; 40 ends before any answer | V01 to V10 | `V10/C-14`: in 82 a book read after the meal absorbs him, and his own look at the watch recalls the report | HNL-C0025 | The telephone is a stock device |
+| HNL-R0058 | HNL-C0022 | 2026-12-29 | HNL-R0052 | the row of HNL-R0052 [above](#v09-revisions) | STRENGTHEN; horizon, two exceptions added | In V07 to V10 people misjudge one another while they go by a look, a sign or what they take for granted, and the mistake mostly ends when somebody says the thing itself to the person who is mistaken. Where nobody says it to that person, it lasts to the end of the chapter, with six exceptions: Hiroshi sees for himself (62; less clearly 83, when the light returns), a laughing face, a gesture and a tone free him of a fear (65), he overhears words not meant for him (70, 84), and a stare misread comes true (72) | V07 to V10 | `V10/C-12`, `V10/C-46`: in 88 the thing is said, but not to him; `V10/C-29`, `V10/C-84`: in 90 a denial is partly untrue, and what he then believes is not shown | HNL-C0023 | The form of the comedy, which needs errors and somebody to clear them up |
+| HNL-R0059 | HNL-C0024 | 2026-12-29 | none; row in force since V09 | the row of HNL-C0024 [above](#v09-new-claim) | DOWNGRADE; from an expectation for later volumes to a description of V09 | In V09 a person who is taken up with making or showing something loses sight of another person whom it concerns, and the other one pays for it (76, 77, 80; told and not shown in 79). In V10 the same absorption mostly costs nobody else anything (85, 86, 87). The sentence describes V09 and states no regularity | V09 | first condition of failure met at the first test, four of five without a cost; `V10/C-15`, `V10/C-30` | HNL-C0017 | Excess; comedy |
+
+Status after V10. HNL-C0004: SUPPORTED; OBSERVATION HIGH, INFERENCE MODERATE as a tendency. HNL-C0022: PROVISIONAL; MODERATE for V07 to V10, LOW beyond. HNL-C0023: PROVISIONAL, as after V08; V09 and V10 decide nothing. HNL-C0024: PROVISIONAL as a description of V09, MODERATE; nothing is claimed beyond it, and it is not tested again unless the semantic checkpoint decides otherwise. HNL-C0025: PROVISIONAL. The other claims keep status and confidence.
+
+Falsifiers from V11. For HNL-C0004: a volume in which he volunteers a general norm to other people in as many chapters as to juniors, with at least two such chapters; and, for the sentence on staff, strangers and family, one general norm volunteered to any of them. For HNL-C0025: as printed in its row. The others stand as printed. The semantic checkpoint after V10 may reword any of them.
+
+### V10 questions
+
+Only answers that gain or lose are entered. The other open questions stand unchanged.
+
+| Question | What V10 adds | Disposition |
+|---|---|---|
+| HNL-Q0004, the working day around the meal | Work brings him near eight lunches; 86 mentions none. A business partner causes the meal itself in 85 and 89. The meal acts back on somebody's work in five chapters (HNL-C0025) | OPEN. Gains. 67 and 72 are earlier cases; the older volumes are still to be coded by the rule of HNL-C0025 |
+| HNL-Q0006, a stated standard that returns by name | 84: 「新しい物に挑戦することは大切だぞ」 ("It's important to take on new things, you know", i0043 P3) repeats a maxim of 11 (V02 i0036 P4) without saying so | OPEN. The wording is close, and nothing marks it as already held |
+| HNL-Q0008, appetite supplied by others | Another person causes the lunch in 85, 89 and 90 and settles the dish in 83, 85 and 89. A sign or a card starts 82 and 86, the hour 84 and 87, the end of work 88, a storm 83 | OPEN. Both lists gain three chapters |
+| HNL-Q0009, which ground he gives when he speaks or is asked | He gives the most to Sakurai (i0068 P1–i0069 P3) and gives Kawaguchi single remarks with their ground (i0042 P3–P4, i0152 P3). Misae hears nothing of the forgotten sauce | OPEN. "Part" keeps the lead. In V09 the juniors had the fullest answers; here a business partner has |
+| HNL-Q0010, credit to those who cook and serve | Heard, each time after a question: 83 (i0033 P2), 85 (i0067 P2–P3), 86 (i0087 P2) and, by the mascot, 87 (i0100 P2). In thought only in 84 (i0051 P7) and 88. The librarian is not named to the superior (i0020 P2) | OPEN. 83, 85, 86 and 87 join the list of heard praise |
+| HNL-Q0011, voice of the captions | オレ ("I"): i0005 P2, i0007 P1, i0022 P4. ひろし: i0070 P5, i0122 P5, i0138 P5; that of 88 knows what Hiroshi does not. The boxes of 84 are the owner's tale | OPEN for the boxes without a name |
+| HNL-Q0014, eating alone | In 87 a stranger joins him at the counter and breaks off his lunch without a complaint (i0100 P1–P8); in 86 he takes the pleasure home | OPEN. Unchanged |
+| HNL-Q0015, promises and unfinished matters | 90 keeps a promise to Kawaguchi, filmed and dated. In V08 one to speak up for him was evaded (V08 i0092 P1–P3). 87 recalls the lunch with Akasaka, with a printed note (i0090 P4), and says nothing of the business. New: the terms of the event in 89, the sandwiches and the film in 90 | OPEN |
+| HNL-Q0016, what has changed on each side | The owner of 6 and 18 has a wife, a new dish and an open kitchen, and Hiroshi guesses at decline (i0075 P5–P7, i0076 P3). Haruka has a new job, a sales target and a theory of how he finds her (i0144 P1–P5, i0154 P3). Kawaguchi tries to leave and stays (84), then wins a contract (90) | OPEN |
+| HNL-Q0017, whether he takes in what he is told | He uses the cookery book (i0014 P3), Sakurai's history of the dish (i0068 P2) and the cook's instruction (i0116 P4). He misses the receptionist's sentence on the ninja of each room (i0110 P1) and forgets the sauce that he has repeated (i0087 P4, P7) | OPEN. Gains for how a thing is made |
+| HNL-Q0018, what makes him say what his family is worth | 86: the taste of a dish makes him wish to share it, with no outsider's word (i0087 P4). He says nothing of what the family is worth | OPEN. A near case, not a counterexample |
+
+### V10 predictions
+
+No forecast was open in V10 and none is frozen for V11. HNL-C0025 and its strongest rival, the need of a closing page for a result, expect nearly the same chapters, and they part only over a change that falls on somebody else's work and is brought about by a person; nothing known makes such an event likely or unlikely in the next volume. For the other claims the reasons given after V08 and V09 stand.
+
 ## Safeguards
 
 A form, food or principle inference names the witness and links the ledger records plus the full argument. Comic exaggeration is not direct state or quality evidence, and monologue is self-presentation; keep alternatives. Parent-work, adaptation or outside restaurant knowledge cannot silently enter any claim.
@@ -556,3 +701,4 @@ Append material changes with the accepted volume, never automatic confirmations.
 | HNL-CH-013 | 2026-12-29 | V07 entered | HNL-C0022 added (21 to 22 claims); HNL-R0036 to HNL-R0040, of which HNL-R0040 limits the conduct of HNL-C0021 to V06; six test rows and the test of HNL-C0021; dispositions of nine questions, still 18 with twelve open; no forecast judged or frozen |
 | HNL-CH-014 | 2026-12-29 | V08 entered | HNL-C0023 added (22 to 23 claims); HNL-R0041 to HNL-R0046, of which HNL-R0041 and HNL-R0042 narrow HNL-C0003 and HNL-C0004 after their conditions of failure were met, and HNL-R0045 ends the count for HNL-C0021; six test rows and the tests of HNL-C0021 and HNL-C0022; dispositions of nine questions, still 18 with twelve open; no forecast judged or frozen |
 | HNL-CH-015 | 2026-12-29 | V09 entered | HNL-C0024 added (23 to 24 claims); HNL-R0047 to HNL-R0052, of which HNL-R0051 rewords HNL-C0017 after its condition of failure was met and HNL-R0047 drops a hypothesis of HNL-R0041; six test rows and the tests of HNL-C0022 and HNL-C0023; dispositions of ten questions, still 18 with twelve open; no forecast judged or frozen |
+| HNL-CH-016 | 2026-12-29 | V10 entered; the ledger is not closed | HNL-C0025 added (24 to 25 claims), tested by the closure review; HNL-R0053 to HNL-R0059, of which HNL-R0054 rewords HNL-C0004 and HNL-R0059 limits HNL-C0024 to V09 after their conditions of failure were met; six test rows and the tests of HNL-C0022, HNL-C0023 and HNL-C0024; dispositions of eleven questions, still 18 with twelve open; no forecast judged or frozen |
