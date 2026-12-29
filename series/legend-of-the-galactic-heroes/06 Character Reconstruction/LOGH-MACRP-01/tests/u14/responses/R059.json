@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Benemünde",
+      "answer": "Her suspicion gives her reason to probe, but little assurance she understands him. Furious over the pregnancy rumour, she presses Gläser to acknowledge what he knows. He works for pay and feels no sympathy for her. That warrants caution without proving betrayal. She has already tried to remove Annerose’s brother and believes eliminating her rival will restore imperial favour. She would likely seize on anything in his advice that sounds like encouragement to pursue that end. His precise intention and what she thinks he has agreed to do remain unclear.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent with automatic general operating and workspace instructions and a respondent assignment. No other analytical context was used.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_BENEMUNDE.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched for name variants and read the entire supplied analysis closely, distinguishing earlier conduct and the call from later events.",
+    "recall": "Recognized the title and character names. No unprovided episode details or answer came to mind or influenced the response.",
+    "runtime": "Codex identified as based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "The substance of the advice and her response to it are unspecified. No access problems."
+  }
+}

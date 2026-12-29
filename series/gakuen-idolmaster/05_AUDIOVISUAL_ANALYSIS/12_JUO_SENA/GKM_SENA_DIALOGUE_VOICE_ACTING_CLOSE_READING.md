@@ -5,7 +5,7 @@ status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-16'
+last_updated: "2026-08-16; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 artifact_type: specialist_synthesis
 scope: CHARACTER_JUO_SENA_DIALOGUE_VOICE_ACTING
 character: Juo Sena / 十王星南
@@ -14,6 +14,10 @@ parent_authority: GKM_SENA_COMPLETE_AUDIOVISUAL_BASELINE.md
 ---
 
 # JUO SENA — DIALOGUE AND VOICE-ACTING CLOSE READING
+
+> **Current scoped addition — 2026-12-03.** Q765 distinguishes Sena’s unsettled appraisal, being moved by Hiro’s singing, her judgment of Hiro as appealing, tentative support and a developmental standard. The reported earlier live is not inspected here. Read the [three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) and [component-level reconciliation](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md) with the historical specialist below. The dated Manifest 41 section gives this character’s accepted scope; no September inspection is retrospectively attributed to a listener.
+
+**Manifest 49, scoped dialogue — 2026-12-03.** Measured festival address gives way to a quick gasp and eager questioning. The guarded SR park exchange shows practical recovery before a sharper stammer and privacy request after an addressed compliment. The corridor gives surprisal and congratulations, then slower musing and theatrical mock indignation with a more invested reading still possible. Each comparison keeps its addressee and cap. [Guarded Manifest 49 adjudication](../GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md) · [Sena’s recording index](GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json)
 
 ## 0. Evidence boundary
 
@@ -182,3 +186,19 @@ This is the strongest ordinary-femininity and playful-affection control. The per
 ## 13. Final voice formulation
 
 > **Sena's performed voice is an architecture of controlled return. Publicly, she speaks as though the room should settle around her interpretation. Privately, the most important growth is not louder confession but permission for other people to affect timing, pitch, posture, and emotional ownership of the scene. The queen register projects; the diva register attracts; the apprentice/fan register receives. Her mature authority depends on all three.**
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+**STRENGTHEN**, Sena’s own Q765 scope in support 3-0066 part 03. Sena reports seeing an earlier live and says her evaluation is unsettled. She calls the performance barely viable as a live, separately says Hiro’s singing moved her, and says she felt Hiro was an appealing idol. These are Sena’s reported judgments, not a newly inspected singing baseline. Tentative consideration of council support, explicit refusal of Hiro’s scouting label and the demand that ability match popularity remain distinct.
+
+Hiro’s first possible dismissal is Hiro’s own L35 proposal after Sena’s L29 uncertainty; Sena rejects it at L45. The actual L98 phrase and Hiro’s L108 borrowing occur later. **PRESERVE** speaker/viewpoint distinctions; **OPEN** Hiro’s motive, the correctness of Sena’s hedged complacency diagnosis, any official rating or finalized support/recruitment. Native hearing reports a musical pause and new backing, not measured absolute silence. Q788/Q789 already have their bounded separate answers. Q516/Q517 and Q793 retain individual receiving. In a subsequent, separately adopted local transaction, Q798 part 01’s own Sena interview was received and part 02 was retired as a duplicate Sena-delivery requirement while retaining its Tsubame/Yu comparison and zero Sena own voice. That later status correction adds no M41 answer or count.
+
+[Exact source/recording guards and native component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). These qualitative native returns add no voice-isolated measurements, continuous motion or whole-character Gate E closure.
+
+## Public, peer and producer voices in further received scenes — 2026-12-05
+
+The interview Q798 part 01 differentiates Sena’s relish for challengers, representative responsibility and renewed assurance to fans within one public address. Q596 makes her concession to Tsubame’s academic authority audible alongside her resistance to a childhood nickname. In Q652 the technical explanation has three distinct receptions: Rinami’s praise reading, Mao’s provocation reading and Tsubame’s immediate grievance. Keep Sena’s motive open across them. [Received scenes](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05).
+
+Q516’s poised but vulnerable corridor speech is recalled, followed by Mao’s present appraisal. The earlier childhood-idol question was answered; the final invitation was not answered then. Q517 first addresses Tsubame, then shifts after her departure to player-heard fear. The later shrine challenge and inward conditional hope are separate turns. Q793’s thanks and reminder of Saki’s promise and Q750’s agreement-without-yielding compare competitive intimacy with local restraint. Q474’s throat-clear is a pivot that leaves the privilege challenge unrebutted.
+
+Q723 combines direct inquiry with a choice to stop pressing for now; patience and saving face remain alternatives. Q746 keeps frustration and professional commitment in the same address to Rinami, with recalled Misuzu distinct from the room. The disputed score gap was resolved through capped hearing, rather than inferred from the cue alone. Q775 supplies gratitude, startled yelp/stammer and teasing, with exact PTS rebuttals of the historical late-picture reads. None supplies speaker-isolated acoustics, a uniquely intended private feeling or a sung-performance result. [Exact guards and retained dispositions](GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json).

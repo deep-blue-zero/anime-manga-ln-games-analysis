@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Kesselring’s judgment of the complaints is unclear. He understood covert personnel well enough to distinguish usefulness from obedience. Konev’s independent contacts could make him valuable even if mission officials found him difficult to direct. Without knowing what they faulted or how Kesselring assessed his results, we cannot tell whether he saw resentment of Konev’s independence or a genuine failure to do the job.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "No recipient can be identified. Kesselring enlisted Dominique to investigate Degsby’s vulnerabilities and wanted the bishop under his control. The claim alone could put pressure on Degsby. Hearing it does not establish that Degsby saw a recording, and helping with the inquiry does not establish that Dominique received one. Whether Kesselring showed or sent anything to anyone remains open.",
+      "confidence": "high",
+      "distance": "moderate",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic instructions included general workspace and tool guidance. Only the assigned packet, question and enclosed analyses informed the findings.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analyses for name variants, roles, complaints, recordings and related terms. Closely read the accounts of Kesselring, Dominique, Degsby, Fezzani intermediaries and Boris Konev in the third-forces and republican ensemble discussions. Distinguished other people with similar names.",
+    "recall": "Recognized the title and character names. No unprovided episode details or answers came to mind or informed the findings.",
+    "runtime": "Codex identified as based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

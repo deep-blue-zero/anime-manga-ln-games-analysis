@@ -1,0 +1,28 @@
+{"batch": "REVISED-1-B1", "agent_id": "a8d3f9c768bbb0436", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "REVISED-1-B2", "agent_id": "a9ea2705175e25ea2", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "REVISED-1-B3", "agent_id": "ae3c4903cfd72b351", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "REVISED-1-B4", "agent_id": "aee3d10f3464bce8c", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "REVISED-1-B5", "agent_id": "aaa581fcaafb05b40", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "BASELINE-1-B1", "agent_id": "aada4f681102e0857", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "BASELINE-1-B2", "agent_id": "a354872d1e1dac015", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "BASELINE-1-B3", "agent_id": "a9d057ad5c350c11a", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "BASELINE-1-B4", "agent_id": "a85ad9975b53a96ce", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "BASELINE-1-B5", "agent_id": "a6f917e79793bbc3e", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "CONTROL-1-C1", "agent_id": "a4b382cbae327995a", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "CONTROL-1-C2", "agent_id": "a5aba9dfef69f717e", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "CONTROL-1-C3", "agent_id": "ae20c058d93aac824", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "REVISED-2-B1", "agent_id": "ad8803ab23b78cc5a", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "REVISED-2-B2", "agent_id": "aa6695025139fd9bf", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "REVISED-2-B3", "agent_id": "a8693645b74468569", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "REVISED-2-B4", "agent_id": "a7d0075576a1f4e9c", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "BASELINE-2-B1", "agent_id": "a72dbce050f445447", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "BASELINE-2-B2", "agent_id": "a41b59f2df64f8743", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"batch": "BASELINE-2-B3", "agent_id": "ab3b9d17af5e26cca", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:24:57Z"}
+{"note": "BASELINE-2-B4, CONTROL-2-C1 and CONTROL-2-C2 were refused at launch by the session's limit of 20 concurrent subagents; each is launched when a slot frees", "utc": "2026-12-08T01:24:57Z"}
+{"batch": "BASELINE-2-B4", "agent_id": "aec9ebf69eaa6f397", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:25:55Z", "note": "launched when a slot freed"}
+{"batch": "CONTROL-2-C1", "agent_id": "a8d67b67b16a705c4", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:25:55Z", "note": "launched when a slot freed"}
+{"batch": "CONTROL-2-C2", "agent_id": "a36044473a2ab421a", "model": "sonnet", "effort": "medium", "launched_utc": "2026-12-08T01:25:55Z", "note": "launched when a slot freed"}
+{"judge": "U9-J1", "agent_id": "a63fb65507090e15b", "model": "opus", "effort": "high", "launched_utc": "2026-12-08T01:30:09Z"}
+{"judge": "U9-J2", "agent_id": "ac8d3144e5a73b3e3", "model": "opus", "effort": "high", "launched_utc": "2026-12-08T01:30:09Z"}
+{"judge": "U9-J3", "agent_id": "a467708d3c3bb9237", "model": "opus", "effort": "high", "launched_utc": "2026-12-08T01:30:09Z"}
+{"judge": "U9-J4", "agent_id": "ab77aa7ca3e07bce4", "model": "opus", "effort": "high", "launched_utc": "2026-12-08T01:30:09Z"}

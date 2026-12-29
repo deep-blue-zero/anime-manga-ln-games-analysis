@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "slot": "Attenborough",
+      "answer": "He’d probably ask the officer privately to draw up a mixed watch and run it. After Yang’s death he backed Julian’s authority from behind the scenes. Both crews taking direction from the same officer could build confidence that survives his temporary command. He can afford a poor mark. He might be wry about its value, turning stern if either crew actually defied orders. Delegation is less certain. If a botched handover could deepen the split, he might stay to help.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    },
+    {
+      "slot": "Mittermeyer",
+      "answer": "He’d likely order a mixed roster, making clear who hands over to whom. He values fairness to his men and often checks proposals by explaining their practical consequences. Excluding qualified hands from their only practice could confirm suspicions of favoritism for no consequential gain. Expect a brisk, plain instruction in private. A suggestion about scoring hardly warrants the anger he reserves for abuse of the powerless. He might supervise if mistrust threatened a proper handover, though personal attendance is harder to predict.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. Automatic exposure included general operating and workspace instructions and the isolated assignment. No other responses or evaluation materials were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_ATTENBOROUGH.md",
+      "material/LOGH_MACRP_01_MODEL_MITTERMEYER.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched both supplied analyses for first names, surname variants and epithets, then read both in full, including state changes, command behavior, relationships, speech and counterexamples.",
+    "recall": "Recognized the title and character names. No unprovided episode or answer came to mind or influenced the response.",
+    "runtime": "Identified as Codex based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

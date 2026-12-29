@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Kesselring",
+      "answer": "Kesselring can protect Fezzan even if he grants for argument’s sake that its advice was malicious. The Alliance was free to reject it. Its leaders already feared Yang’s popularity, chose to summon him and bear responsibility for leaving Iserlohn without him. Turning their own motives against them fits Kesselring’s way of exerting pressure. He could then press Henslow to consider what the Alliance can do now that it needs Yang back. The precise next question he actually puts to Henslow is uncertain.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind respondent. Automatic general instructions, workspace guidance and the assignment were visible. Only the packet, question and local materials informed the answer.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question fully. Searched all thirteen supplied analyses for name variants, the inquiry, advice, responsibility and the fortress attack. Read the pertinent Fezzan and Kesselring sections closely along with passages on the recall, political motives and attack in the chronology, Yang, statecraft, military and ethics analyses.",
+    "recall": "Recognized the title and character names. No unprovided episode or reply came to mind or affected the answer.",
+    "runtime": "Codex based on GPT-6 as identified in the instructions. Exact runtime model and reasoning effort unknown.",
+    "limits": "No access issues. The exchange with Henslow is not directly described, so the reply is inferred and its precise follow-up remains uncertain."
+  }
+}

@@ -6,10 +6,10 @@ scope: Lin Ling, Original Nice, Nice as role/brand/office, and Xiao Yueqing/Moon
 generation: V2
 phase: 3
 status: canonical
-revision: '1.1'
-revision_reason: 'E24 tournament entrant correction: Lin Ling and Nice are separately foregrounded; the Nice entrant is treated as an apparent cracked Original-Nice return while the return mechanism and continuity of personhood remain open.'
-revision_supersedes_sha256: 1e9fe87829c5880c1e3c73d034e5d0b7a5ff8295cede91ebb149803436ef4cc3
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; completed E20 and E22-E24 audiovisual/motion audits; E24 visual microsequence ledger; supplemental direct-view observation of the cracked Nice entrant
+revision: '1.7'
+revision_reason: 'NAMES-2026-12-29Q restores the scope of the E02 recovery report after checking the Mandarin image.'
+revision_supersedes_sha256: c7079476616e4c28f5973cae19bf1728d411477a044d512906d0a31f1c181228
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; completed E20 and E22-E24 audiovisual/motion audits; E24 visual microsequence ledger; native E24-C10, C11 with SUB-08 and E24 opening audio and picture, targeted E01–04 Mandarin WEB returns LL1–13, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in formal §21, E23 U1–40, E24 Z1–125.
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH01
@@ -66,15 +66,26 @@ primary_episode_artifacts:
 supporting_evidence_artifacts:
 - TBHX_V2_E24_VISUAL_MICROSEQUENCE_LEDGER.md
 - TBHX_V2_E24_VIDEO_EVIDENCE_AUDIT.md
-e24_return_evidence_status: Separate Lin Ling/Nice entrant presence is frame-secure; cracked Original-Nice-like morphology is supplemental direct-view evidence pending a targeted AV packet; resurrection/reincarnation mechanism and personal continuity are unresolved.
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md
+- TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md
+- TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md
+e24_return_evidence_status: E24-D02 supports ten units presented including Lin and Nice. Fissures visible from more than one viewpoint. Exact positions, mechanism and personal continuity open.
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-08-17
+last_updated: 2026-12-29
 ---
 
 # Lin Ling, Nice, Moon, and the Replacement Hero
+
+> **Current reading · NAMES-2026-12-29Q.** Revision 1.7. Compare [LL13](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items) with §2.3. The report treats two performances as one man’s emotional history.
+
+> **Earlier reading · AV-2026-12-28I.** Revision 1.6. Read [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with §§4.5, 6 and 9.5–6 below. Use [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) with §5 for Shang Chao. Distinguish his own reported placements from his father's interests. Use U39 to locate the join with E01 and Z116 for the scope of the ten.
 
 ## 0. Authority, scope, and reading rule
 
@@ -83,24 +94,30 @@ This is the first numbered Phase-3 specialist synthesis in the *To Be Hero X* V2
 Its central subjects are four analytically distinct entities that should never be collapsed merely because public hero society tries to make them interchangeable:
 
 1. **Lin Ling (林凌)** — the anonymous advertising worker coercively installed as Nice, who gradually regains the ability to name, judge, and direct himself;
-2. **Original Nice** — the first bearer encountered by the story, whose genuine heroic aspiration is colonized by Shang De's revenge project, Fear-engineered perfection, and an increasingly uninhabitable public identity;
+2. **Original Nice** — the first bearer encountered by the story, whose genuine heroic aspiration is colonized by Shang De's revenge project, his claim to have engineered perfection with Fear, and an increasingly uninhabitable public identity;
 3. **Nice** — not only a costume or alias, but a transferable brand, social office, bodily template, relationship system, and institutional asset;
 4. **Xiao Yueqing / Moon (潇月卿)** — the public “goddess” and branded partner made into Nice's relational accessory, who becomes Lin's most important intimate counter-recognizer while insisting that affection must not erase freedom.
 
 The document follows two orders at once.
 
 - **Broadcast order:** E01-E04 first gives the viewer Lin's replacement story while Original Nice remains an absent and morally ambiguous center.
-- **Diegetic order:** E21-E23 later reveals the longer pre-E01 chain through Smile, Shang De, Liang Long, A-Hu, Fear contamination, and Original Nice's identity collapse.
+- **Story order.** E21–23 recover the chain through Smile, Shang De, Liang Long, A-Hu, exposure to Fear and Original Nice's identity collapse. The last shot reaches the rooftop action of E01 (§6.6).
 
 These orders must not be flattened. The series deliberately asks the viewer to judge a replacement before understanding the person replaced, then forces that judgment to be revised without undoing the coercion inflicted on Lin.
 
 ### 0.1 Provenance and source routing
 
-The source spine is deliberately narrow. E01-E04 govern Lin's replacement, Moon's role, Wreck/Firm Man/God Eye recognition, and Lin's public confession. E21-E23 govern Original Nice's recovered prehistory through Smile, Shang De, Liang Long, Fear contamination, and identity collapse. E24 governs the later public/administrative regularization of Lin's status, the tournament convergence, and a late visual bifurcation in which **Lin Ling and Nice are separately foregrounded as entrants**.
+The source spine is deliberately narrow. E01-E04 govern Lin's replacement, Moon's role, Wreck/Firm Man/God Eye recognition, and Lin's public confession. E21-E23 govern Original Nice's recovered prehistory through Smile, Shang De, Liang Long, suspected Fear infection, and identity collapse. E24 governs the later news of Lin’s formal cooperation with Treeman, the tournament convergence, and a late visual bifurcation in which **Lin Ling and Nice are separately foregrounded as entrants**.
 
-The dual-entry distinction is already frame-secure in `TBHX_V2_E24_VISUAL_MICROSEQUENCE_LEDGER.md`, whose tournament sequence names Lin Ling and Nice separately. A supplemental direct-view observation supplied after this specialist's first freeze identifies the Nice entrant as visually matching Original Nice while marked by conspicuous crack-like lines across the face/body. Until that exact entrant sequence is preserved in the targeted AV evidence layer, the cracked morphology is treated as high-confidence provisional visual evidence. The document therefore uses **apparent Original Nice reappearance** or **cracked Nice entrant**, not “reincarnation” or “resurrection” as settled mechanism.
+**Revision 1.2.** The [E24 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6 supplies the Mandarin news check (W in seconds from WEB start). C10 confirms the visible fissures of the earlier supplemental observation in the tournament itself. C11 and [SUB-08](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md) preserve a report of Nice replacing tenth-ranked E-Soul to qualify and of Treeman arranging the two entries. Use VM-E24-13 and C10 for the separate presentations, the post for the public explanation and neither for the return of a specific consciousness. The post’s own conjecture about Fear deserves its conditional.
 
-Current wording and confidence route through Part I of `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`. Detailed claims about identity, recognition, public narrative, institutions, Mandarin wording, and form route to their respective Phase-2 topical ledgers. Exact episode-local interpretation remains subordinate to the frozen deep readings, and motion-dependent E22-E23 claims route to their completed video audits.
+**Revision 1.3.** Read the opening arc with [the Mandarin WEB review, LL1–11](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md). W counts seconds from file start. The distinction between a sentence and its speaker changes who gets to decide what a life after Nice might be. The distinction between an offer and its completion changes what we can say about Xiao's exit. See especially §§8–10 and 26.
+
+**Revision 1.4.** [R10–13 and R26](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) return to the bearer at the ruins and to work on the hero image. Compare §17 with the earlier chronology inference from E20. The advertising job supplies no proof that the transfer had taken place.
+
+**Revision 1.5 · AV-2026-12-28H.** [S7–11, S15, S20, S23–41 and S49–51](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) revise the relation to Smile, the order of the two choices, the exposure and the grief in §§5–6. Read the E22 motion account with these corrections. English dub wording is cited from DB SDH. Other parenthetical translations are analytical.
+
+Current wording and confidence route through Part I of `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`. Detailed claims about identity, recognition, public narrative, institutions, Mandarin wording, and form route to their respective Phase-2 topical ledgers. The frozen readings preserve each episode’s first horizon. Use the cited amendments for corrected particulars, with S, U and Z governing the current returns to E22–24.
 
 The document does not claim a new full-season acoustic audition. Vocal-performance, music, mix, and silence claims remain bounded to what the cited episode/audit sources already establish.
 
@@ -137,15 +154,15 @@ The later arc does not simply reveal that “Lin was always the real hero.” In
 → `public self-naming and confession`
 → `heroic action without guaranteed recognition`
 → `public reattribution`
-→ `formal institutional regularization`
+→ `news of formal cooperation`
 → `public separation of Lin Ling from Nice`
 → `apparent posthumous coexistence of Lin Ling and the prior Nice figure`.
 
-The moral high point occurs before the last step. In E04, Lin rejects Nice while doing so costs him status, body, power, and protection. He publicly names himself as an ordinary person, admits his enjoyment and complicity, and acts without knowing that the public will accept him. Only afterward does Trust return around Lin Ling rather than rewriting him into Original Nice's morphology.
+The moral high point occurs before the last step. In E04, Lin risks his standing, appearance, power and protection. He publicly names himself as an ordinary person, admits his enjoyment and complicity, and acts without knowing how the public will answer. Only later do we hear the crowd take up his name and Juān jiě report Trust back at its former level. He still looks recognizably like Lin (LL8).
 
-E24 then supplies **two** complications that prevent a clean emancipation ending. Its opening formally contracts Lin, clears the substitution scandal, and preserves the public Nice office. What began as identity fraud becomes institutionally authorized succession because the organization now controls the contract and the story.
+E24 then supplies **two** complications that prevent a clean emancipation ending. First, the opening gives Treeman a stake in Lin’s restored name. News of their cooperation can brighten the company’s image precisely because the man whose life the company appropriated has become independently credible.
 
-The tournament entrance then breaks the assumption that this succession remains linear. The E24 visual ledger separately foregrounds **Lin Ling** and **Nice** among the entrants. Supplemental direct viewing identifies the latter as an Original-Nice-like figure with a cracked face/body. At minimum, the public field now distinguishes Lin Ling from Nice strongly enough to present them side by side. If the cracked figure is personally continuous with Original Nice, succession has become coexistence; if he is a reconstruction, copy, reconstituted body, or other role-product, the same scene still proves that Nice can persist independently of Lin after having been transferred through him.
+The tournament entrance then breaks the assumption that this succession remains linear. The E24 visual ledger separately foregrounds **Lin Ling** and **Nice** among the entrants. C10 shows an Original-Nice-like figure with fissures on face, neck and torso. At minimum, the public field now distinguishes Lin Ling from Nice strongly enough to give each an entrance. If the cracked figure is personally continuous with Original Nice, succession has become coexistence; if he is a reconstruction, copy, reconstituted body, or other role-product, the same scene still proves that Nice can persist independently of Lin after having been transferred through him.
 
 The difference between replacement and legitimate succession can therefore be stated precisely:
 
@@ -154,7 +171,7 @@ The difference between replacement and legitimate succession can therefore be st
 
 Lin moves toward the second without fully arriving there. His self-authorship becomes real, but the institutional structure that first consumed him remains capable of regularizing and recapturing it. E24 also shows that **succession is no longer an adequate final model**: a legitimate system would need rules for provenance, rights, rank, memory, and consent when predecessor and successor can apparently occupy the same social field.
 
-Original Nice provides the tragic counter-history. Later episodes establish that his desire to become heroic was not fabricated. Smile was his childhood hero. He wanted the kind of smile that emerged from real joy and could carry that joy to others. Shang De did not invent that aspiration; he colonized it. He built a Fear-engineered perfect persona around a genuine desire, denied Nice's own heroic telos, and defined him as a weapon for revenge.
+Original Nice admired Smile as a child. He wanted his own pleasure in smiling to reach someone else. Shang De claims a different kind of authorship, the production of a perfected public persona through Fear. What he wants that image to carry is a grievance (§5).
 
 Original Nice's final collapse is therefore not proof that there was never a person beneath the role. It is what happens when the role absorbs every available answer to the question of who the person is.
 
@@ -173,7 +190,7 @@ Xiao Yueqing/Moon is indispensable to this contrast because she prevents Lin's a
 - the person publicly assigned as Nice's partner;
 - the worker whose intimacy is contractualized as content;
 - the bearer of a power made less free by fan expectations of inseparability;
-- the first person to detect that Lin is not Original Nice;
+- the first partner we hear tell Lin plainly that he is a different person,
 - the person who asks his real name and uses it;
 - a source of genuine inspiration and later genuine attachment;
 - and a person whose departure must remain valid even after affection becomes real.
@@ -212,13 +229,13 @@ E21-E23 later recover several layers concealed by the opening:
 
 - a genuine childhood admiration for Smile;
 - a desire to make others happy through a radiant, contagious smile;
-- a public body engineered through Fear and perfection pressure;
-- an instrumental relationship with Shang De, who values him as revenge weapon or ornament;
+- Shang De's claim to have manufactured perfection through Fear,
+- the choice offered by an employer who wants a weapon and dismisses beauty alone as useless,
 - selective resistance when ordered to exploit Smile and Liang;
-- catastrophic ignorance of Liang's return mechanic;
-- grief-driven retaliation after Smile's death;
+- apparent miscalculation of the consequences of Liang's return,
+- an answering attack that the ensuing grief helps to explain,
 - return to morally compromised Treeman work because grief alone supplies no exit;
-- Fear infection that attacks the identity Shang De built;
+- likely Fear infection threatening the image Shang De claims to have built,
 - terror of no longer being a hero;
 - and final inability to identify a self outside Nice.
 
@@ -227,6 +244,8 @@ Original Nice is thus neither “the true Nice” in a morally privileged sense 
 ### 2.3 Nice: brand, body, office, and relational system
 
 Nice is larger than either bearer.
+
+In E02 even the wound passes to the next bearer. Since the attack on the dating show, says FOCUS, Nice has left the shadow of the Smile incident behind. Rising Trust and the sight of a perfect couple can serve as evidence of this recovery. Consider what the audience would have to know in order to dispute it. Lin can tell the truth about his own part in the show and still have little idea what Smile meant to the man whose face he wears. Only much later will the viewer be in a position to grieve for the person who might actually have needed to hear that he could recover ([LL13](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items), [13 §3](13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#3-who-gets-the-news-first)).
 
 Juān jiě's E02 definition is explicit:
 
@@ -276,14 +295,14 @@ In the first movement, the viewer experiences:
 
 At this stage, the “fake becomes real” reversal is emotionally available because Lin's personhood is visible while Original Nice's is not.
 
-The later prehistory does not reverse the fact that Lin was coerced or that Original Nice's office was transferred without consent. It changes the moral meaning of the vacancy. The role Lin inherits was not simply occupied by a cynical celebrity. It was the terminal point of another young man's colonized aspiration, constrained agency, grief, complicity, Fear contamination, and identity collapse.
+The later prehistory does not reverse the fact that Lin was coerced or that Original Nice's office was transferred without consent. It changes the moral meaning of the vacancy. The role Lin inherits was not simply occupied by a cynical celebrity. It was the terminal point of another young man's colonized aspiration, constrained agency, grief, complicity, suspected Fear infection, and identity collapse.
 
 This delayed recovery creates two ethical obligations for the synthesis:
 
 1. **Do not use Original Nice's victimization to erase Lin's coercion.** Lin was still abducted, transformed, publicly substituted, and told his own life did not matter.
 2. **Do not use Lin's later heroism to erase Original Nice's personhood.** Lin's legitimacy does not require the predecessor to have been morally empty.
 
-E24 then adds a third complication. Public institutions absorb death and succession into administrative continuity: Original Nice's collapse becomes material for Treeman's public moral posture, and Lin's fraud becomes a formal contract. But the late tournament sequence adds a **fourth** complication by separately foregrounding Lin Ling and Nice as entrants. The office that appeared to move from one dead bearer into one living successor is no longer representable as a simple one-body chain.
+E24 then adds a third complication. Nice’s suicide becomes news. Xiao Yueqing’s reported death gives Treeman a public cause to champion with Lin. His cooperation in turn becomes an asset for Treeman in the fraud scandal. But the late tournament sequence adds a **fourth** complication by separately foregrounding Lin Ling and Nice as entrants. The office that appeared to move from one dead bearer into one living successor is no longer representable as a simple one-body chain.
 
 Broadcast order therefore produces a progression in how the viewer understands succession:
 
@@ -291,7 +310,7 @@ Broadcast order therefore produces a progression in how the viewer understands s
 → `coerced replacement`
 → `self-authored heroism`
 → `recovered predecessor history`
-→ `institutional legalization of the succession`
+→ `corporate recovery through alliance with the former substitute`
 → `public bifurcation: Lin Ling and Nice coexist as distinct entrant identities`.
 
 The result is not a clean transfer of moral legitimacy from one bearer to another. It is a critique of how institutions make offices appear continuous by withholding discontinuities—and then, at the season endpoint, a complication of continuity itself. The story visually separates the person Lin fought to recover from the Nice identity he had once been forced to embody.
@@ -339,30 +358,29 @@ That social efficacy does not settle moral legitimacy. The same causal effective
 
 Nice cannot exist as an isolated hero image.
 
-Moon's public partnership supplies romance, domestic continuity, and emotional legitimacy. Wreck's assigned nemesis role supplies opposition and drama. Hidden advertising workers supply image production. Juān jiě supplies behavioral and narrative management. God Eye/True Eye supplies media challenge. Fans supply Trust and expectations. Rivals and rankings supply trajectory.
+Moon's public partnership supplies romance, domestic continuity, and emotional legitimacy. Wreck's assigned nemesis role supplies opposition and drama. Hidden advertising workers supply image production. Juān jiě supplies behavioral and narrative management. Qishi, later God Eye, supplies the media challenge. Fans supply Trust and expectations. Rivals and rankings supply trajectory.
 
 The role therefore distributes identity labor outward.
 
-Wreck is the clearest early example. He was once Original Nice's friend and fellow hero aspirant. He accepted the “nemesis” role to support Nice's rise and treated that sacrifice as a displaced form of his own hero dream. When Nice later withdrew, Wreck lost not only a friendship but the derivative life project organized around it.
+Wreck is the clearest early example. He was once Original Nice's friend and fellow hero aspirant. He accepted the “nemesis” role to support Nice's rise and treated that sacrifice as a displaced form of his own hero dream. In his account, when Nice stopped answering, the friendship and the life he had built around it were both in jeopardy (E02 W680–742, W1026–1086, LL6).
 
 Moon's capture is more intimate and more extensive. Her mobility power is rewritten so that her public inseparability becomes literal spatial constraint. The office determines where she can go.
 
 A mature critique of Nice must therefore ask not only whether the bearer is free, but whether the surrounding people remain able to define relationships outside the office.
 
-### 4.4 E24: fraud becomes succession legitimacy
+### 4.4 Whose reputation recovers?
 
-E24's public opening reports that Treeman has formally contracted Lin and cleared the earlier substitution scandal. The institution does not restore the predecessor, undo the deception, or dissolve the brand. It regularizes the new bearer.
+The news names Lin Ling, the ordinary-person hero. Paper hands join. A cloth polishes the Treeman emblem. The agency can borrow credibility from a man it once counted on keeping invisible (E24 W104–112.5). For the satire to work the public has to know who Lin is.
 
-This is a decisive distinction between **public authorization** and **ethical repair**.
+`正式和树人集团合作` gives the alliance official standing in the report. Japanese `正式契約` supplies a stronger reading. Even on that reading the parties could cooperate on an investigation, work under a new hero contract or have several arrangements. The reporter gives no terms and shows no act of licensing Lin as Nice.
 
-The formal contract can:
+The announcement can change three things at once.
 
-- clarify who is presently authorized to act as Nice;
-- stabilize ranking and business relations;
-- reduce public uncertainty;
-- convert an unauthorized replacement into recognized succession.
+- Lin becomes a named party to a relationship Treeman used to conceal.
+- A company under suspicion acquires a public ally.
+- An investigation can be advertised as a joint undertaking before its results are known.
 
-It cannot by itself:
+Even a genuine change in their relationship leaves the central injuries intact. Cooperation cannot by itself do any of the following.
 
 - supply Original Nice's unavailable consent;
 - undo Lin's initial coercion;
@@ -371,7 +389,7 @@ It cannot by itself:
 - guarantee Lin a future right to exit;
 - prevent the role from totalizing again.
 
-The office becomes legal before it becomes fully answerable.
+A damaged reputation can recover in the time it takes to clean a logo. We have no such measure for the restitution owed to any of the people who made it valuable.
 
 ### 4.5 E24: linear succession breaks into forked continuity
 
@@ -379,11 +397,13 @@ The tournament entrance requires a correction to the first version of this speci
 
 `TBHX_V2_E24_VISUAL_MICROSEQUENCE_LEDGER.md` records the convergence sequence as separately foregrounding **Lin Ling** and **Nice** among the entrants. That is enough to reject a model in which E24 merely ratifies Lin as the sole present bearer of a vacated Nice identity.
 
-A supplemental direct-view observation identifies the Nice entrant as resembling Original Nice and carrying crack-like lines across the face/body. Because the exact entrant frames have not yet been ingested into the targeted AV evidence layer, three evidence levels must remain distinct:
+The evidence now supports three distinct judgments.
 
-1. **Frame-secure:** Lin Ling and Nice are presented separately in the E24 tournament convergence.
-2. **High-confidence supplemental visual observation:** the Nice entrant visually reads as the returned Original Nice, with conspicuous cracking/fracture marks.
+1. **Two entrances in one presentation.** W1267.625–1270.958. Watch Lin's fingers come to the buckle and the first light there before a loop takes in the whole body (Z96). The cheer is for `林凌` (Lin Ling), and that name stays visible as he changes. A strong case for a change he initiates. He can do it in public on his own name. Compare the coercion of the first transformation.
+2. **Visible damage.** At W1334, 1335.5 and 1336.5, C10 follows the entrance through to a recognizable Nice with dark fissures. The resemblance to Original Nice is strong.
 3. **Open mechanism:** Season 1 does not explain whether this is literal resurrection, reincarnation, Trust/Fear-mediated reconstitution, institutional reconstruction, duplication, image-body persistence, or another process.
+
+Z104–106, Z116. The cracks move with the man's face. The little polygon by the eye survives a different angle in the photograph on the FOCUS report. Three calls of the hero name and a mouth that doesn't open. Across the cut Lin's mouth closes, brows coming down. A likely reaction, short of mutual recognition. Two sweeps across the platforms and a last look from above help place both men in a presentation of ten competitive units. E-Soul is the one FOCUS says lost his place. The tenth rank in the post goes with him. Leave the new order open.
 
 The safe analytical consequence is nevertheless large:
 
@@ -393,7 +413,7 @@ This is almost a literal externalization of Lin's E04 achievement. The equation 
 
 `Lin Ling ≠ Nice`.
 
-The scene therefore validates Lin's differentiation more strongly than a mere contract ever could. He does not need to erase Nice in order to count as Lin.
+The scene gives Lin’s differentiation a practical test. He can count as Lin even when Nice is in the competition.
 
 At the same time, the cracked return makes the ethics of exit more severe. If the entrant is personally continuous with Original Nice, then even bodily death did not guarantee release from the Nice identity. If it is instead a reconstruction or image-body continuation, the problem changes but does not disappear: the social office can apparently generate or preserve an embodied Nice after the original bearer's death and after Lin's differentiation from the role.
 
@@ -403,45 +423,35 @@ The monograph must therefore distinguish **death**, **role persistence**, and **
 
 ## 5. Original Nice: authentic aspiration colonized
 
-### 5.1 Smile as pre-institutional heroic lineage
+### 5.1 Smile as a teacher
 
-E21's most important correction is that Original Nice's heroic desire precedes Shang De's instrumental project.
+On the set of a commercial, the photographer Wang wants Nice to smile more naturally. Juān jiě has a reasonable objection to a direction so hard to act on. The veteran who comes to help has a public face famous enough to be an instruction in itself. Smile asks what makes Nice genuinely happy. Nice lets the smile go (E21 W529–587, S7).
 
-During a commercial photoshoot Nice cannot produce a convincing smile. Smile intervenes and explains that a genuine smile begins as inner happiness, acts on the face, and can carry the same emotion to others. Do not use a commercial smile; remember something that truly makes you happy.
+A magazine, a toothbrush cup, a mirror and a friend give the question its answer. Wreck laughs at the expression. Asked where he learned to do it, Nice names the hero he has admired since childhood. He wants a smile as infectious as Smile’s (W595–619, S8). In the scene of Smile posing with children, a boy very likely to be Nice is already responding with a grin of his own (W1055–1060, S15).
 
-Nice remembers practicing a smile when younger and says he learned it from his hero, Smile.
-
-This matters because the system did not implant a fully artificial ambition into an empty person. Nice wanted to embody a form of affective generosity: inward joy made publicly transmissible.
+That is good evidence for a source of aspiration with some independence from Shang De. The film places the remembered practice before the demand for revenge at this shoot. It leaves the date of Shang De’s first intervention open.
 
 Smile offers a lineage in which performance and authenticity are not opposites. A face can be consciously used, photographed, and publicly circulated while still answering to a real inner relation. The public sign becomes legitimate when it preserves rather than replaces the person who gives it meaning.
 
 ### 5.2 Shang De's rival lineage: weapon or ornament
 
-Shang De immediately rejects the smile as `廉价`—cheap, low-value—and tells Nice that he needs a weapon for revenge, not a useless vase. The Japanese witness varies the objects—revenge machine rather than useless doll—but the denied personhood is the same.
+One hand settles on a shoulder. Nice finds a small smile of his own. The teacher leaves. The photographer wants to keep what he has just seen. A second interruption costs him that expression in a fraction of a second. Now **two** hands lift Nice's face. Shang De rejects the cheap smile. He needs a weapon for revenge. The alternative in Mandarin is a pale, useless vase. The Japanese witness contrasts a machine and a doll (E21 W622–693, S9).
 
-The crucial line is:
+`不会真的以为是让你去当英雄的吧` (“you didn't really think it was to have you be a hero?”, W711.750). Between the ornaments and the question there has been a body in the rain, almost certainly Shang Chao's, his eyes coming into register with Nice's. The edit gives the viewer an image for substitution. It cannot say who is remembering that face. Shang De tells Nice to take out E-Soul and bring down Yan Mo. Nice must replace Smile whether the veteran lives or dies (S10).
 
-> `不会真的以为是让你去当英雄的吧`
->
-> **You did not really think I was doing this to make you a hero, did you?**
-
-This abolishes Nice's self-authored telos. His rank, body, face, and power are valuable only insofar as they advance someone else's grievance.
+The E05 form and the audition provide a check on reducing Shang Chao to a grievance. A reported placement with MG's E-Soul team and one with DOS's Cyan team are particularly interesting beside his position on the panel. Neither gives him the authority to speak for a company. Yan Mo dismisses Yang Cheng. How Shang voted remains open (formal §§21.3, 21.6).
 
 The relation is not ordinary exploitative management. Shang De claims authority over what Nice's aspiration means. Heroism is tolerated as a motivational surface around revenge labor.
 
-### 5.3 Fear-engineered perfection and public love as command
+### 5.3 A claim to perfection and a command to keep it
 
-Shang De later states that Nice's perfect persona is a false appearance constructed through Fear. “False” here cannot mean socially ineffective. The persona is materially powerful and publicly convincing. It means the image's perfection is technically engineered and not answerable to the bearer's full life.
+The charge that the perfect persona is an illusion made with Fear occurs already at E20 W132.417. Its return in E22 W440.500–443.875 is part of an ordeal in the spotlight (S26). The repeated claim carries the authority of a man who can threaten to withdraw his support. No independent account of manufacture follows from hearing it twice.
 
-Public fan voices intensify the capture:
+Compare the two halves of the encounter. The broken lift display and the fresh smile at the bell suggest some practice in getting a face ready. In the meeting Nice promises a result sooner than he had meant to. Shang De claims the perfect image as his own work and identifies the means as Fear (E20 W54–150, R12). The account serves the man reminding an employee how replaceable he is. Even an entirely truthful boast would leave the details of production open.
 
-- Nice is handsome;
-- every movement is perfect;
-- they will support him forever;
-- they love him;
-- he must always remain perfect.
+The requirement to do the job flawlessly reaches the audience only on the return to the gates (W217–222). It provides a standard of performance with remarkably little specification of the work. Compare the two approaches to the researchers. In E19 Nice has time to ask about their companions. Nuonuo wonders whether the Commission sent help. His smile lasts into a threat to kill. In E20 almost the entire conversation disappears on the way to the clash (E19 W1342–1371 and E20 W227–251, R10–13). His own formulation of the threat is much more explicit than the instruction his superior is heard giving. The difference leaves room for agency inside considerable pressure.
 
-Love becomes imperative grammar.
+In E22 the hands that lift Nice into view seem to choreograph his every movement. The calls of love compete with short irregular catches of breath. `你要一直完美下去` (“you have to keep being perfect”, W465.250). From above, the movements could pass for dancing. Close up, the boy is coming apart. Wadding comes out of his mouth. A scream with a ripping sound and the cut back to a breathing adult leave a command where a compliment might have been (S26).
 
 The coercion is strongest because it is not experienced only as hostility. The bearer is rewarded for remaining recognizable and threatened with fraudulence, abandonment, or uselessness if he changes. Trust supplies power and narrows the right to fail.
 
@@ -472,58 +482,43 @@ The public later treats the resulting surface as evidence of who Nice essentiall
 
 E22 forces Nice to act between Smile's and Shang De's incompatible claims.
 
-Liang Long offers rank advancement if Nice helps remove Smile. Smile does not answer with a threat or a tactical argument. He says:
+Liang offers a chance at the top ten for killing Smile. Smile has already asked Nice to help. Now he says `我不信你会做出这种事` (“I don't believe you'd do such a thing”, W379.375). He asks whether Nice remembers what matters most to a hero (S23–25).
 
-> `我不信你会做出这种事`
->
-> **I do not believe you would do such a thing.**
+**Whose faith?** Smile's open glove becomes a bare hand. A little boy runs to him. The hero other people believe in must remember what he believes in himself. Even a simple smile can sustain him. The last clause is in the first person. The voice belongs to **Smile**, the answering smile to the child (W386–409). To attribute both to Nice would lose the act of teaching. His identification of a childhood idol in E21 makes it very plausible that the lesson can sustain the pupil too.
 
-He asks whether Nice remembers what matters about being a hero.
+Nice has two possible ways of looking at the hands now locked together. They put Smile at risk. They give him access to a fighter who has neither hand free. Shang De had instructed him to wait for a winner, inject the victor with Fear and then eliminate him. The cylinder is already in Nice's hand before the lesson returns. He activates it while the contest is still undecided. The points go out of sight. The device is at Liang’s flank. A startled question, very likely Smile’s, asks what Nice injected Liang with (W327–359, W475–563, S24–27).
 
-This is recognition used as intervention. Smile addresses a prior commitment rather than the current office. He assumes that the person who admired him still exists and can answer.
-
-That appeal matters precisely because Nice is not an automaton. Shang De orders him to wait for Smile and Liang to produce a winner, inject Fear into the victor, and then eliminate that weakened survivor as a stepping stone. Continuous motion shows Nice acting before a clean winner exists and choosing Liang rather than directly targeting Smile.
-
-The safest mature formulation is not “Nice fully rebels” and not “Nice simply obeys.” It is:
-
-> **Nice selectively disobeys the timing and target logic of Shang De's order in a high-confidence attempt to spare Smile, while remaining trapped inside the sabotage architecture Shang De supplied.**
-
-The choice proves agency. It does not prove omniscience or moral success.
+**The action breaks the instruction on timing and spares the teacher the direct attack.** Protection is a strong reading even with a tactical opportunity also in view. The weapon, the willingness to use it covertly and the injury to Liang all survive the departure from Shang De's plan.
 
 ### 6.2 Agency without omniscience
 
-Nice does not know Liang's full return mechanic. Fear injected into Liang can be redirected toward a third party. Liang returns it into Smile, progressively occupying the existing smile-sign until the grin remains more legible than the person who once gave it meaning.
+Liang says he can return harm double. The word Fear comes over a view of Nice with his arms crossed. His cape, chest and boot take the spray. He examines his hands. When he looks up, Smile is in front of him, already stained. The stain starts to spread up Smile’s neck before Liang tells him it is his turn (W623–661, S28–29). The edit hides the relative order of the impacts. The advantage of being in front in the fight may have become the danger of being in the way of something coming back at Nice. Deliberate aim and broad spray remain possible too.
 
 Nice is responsible for using Fear as a covert weapon. He is not the omniscient author of the mechanism by which it corrupts Smile.
 
-This distinction is essential. Constrained agency does not erase responsibility, but causal responsibility must not be inflated into total authorship. The tragedy depends on both facts:
+His use of the weapon after the demonstration on the dog gives reason to credit him with knowledge of danger. His inspection of his hands, his gasp and his urgent appeal to Smile give reason to doubt that he expected this consequence. Neither specifies how much he knew of the power to return harm.
 
-- Nice makes a compromised choice inside Shang De's plan;
-- the unforeseen consequence injures the person he was plausibly trying to protect.
+### 6.3 What the first blow can mean
 
-### 6.3 Faith collapses into vengeance
+Changed Smile attacks Nice first. He then turns towards the man who has begun to applaud and laugh. When a man at the rail asks why Nice does nothing to help, Nice has only just got up. The spectators know where a second hero is standing. The distance to the fight tells them very little about what it would cost him to join it (S31–33).
 
-Liang kills Smile. The motion audit confirms catastrophic bodily destruction rather than uncertain incapacitation. Nice witnesses the remains, enters prolonged shock, and initiates the subsequent attack on Liang.
+Liang kills Smile. The edit pairs the breaking of the grin with the breaking of ice in the boy's ordeal. Dark masses come down. Later a recognisable body is still there. Nice stares. Liang advances. Against a red field, a fist. In the next wide view there is still space between them. Nice crosses it and hits him. Pre-emption is possible. The cut from the fallen figure and the grief that follows give retaliation great weight. Liang immediately thanks Nice for a reason to hit back (W954–1040, S36–38).
 
-The attack is grief-driven retaliation.
+The return in E24 changes the case for exposure. At W1136.750 the cheek is clear. At W1137 a purple mark is on it, more at the brow and hair (Z79). The cut ties them to the breaking up of Smile. In E22 itself the streaks pass the eye, matter comes down by the boots and the white suit has already been struck earlier (S29, S37). The new angle can't date a first infection. It does make an exclusive explanation in terms of the next job much less persuasive.
 
-This produces the arc's bitterest reversal. Smile's authentic heroic lineage helped Nice resist Shang De's literal instruction. When that resistance fails and Smile dies, Nice answers through the very revenge grammar Shang De installed:
+The risk of answering his teacher's death this way lies in the use a third person already had in mind for him. Shang De wanted a weapon for revenge. Nice has found an injury of his own. His employer need never issue that second order.
 
-> `我需要一把能复仇的武器`
->
-> **I need a weapon for revenge.**
-
-Shang De need not repeat the command. Grief makes the imposed identity available from within.
-
-That is not evidence that Nice's faith was shallow. It is evidence that deep attachment can become the channel through which a coercive script reasserts itself. Nice tries to honor the person who taught him an anti-commercial smile by entering a retaliatory loop that Smile's pedagogy cannot survive.
-
-After X ends the escalation and retrieves Smile's pendant from the remains, Nice collapses into open grief. The pendant outlives the public smile and the body as intimate provenance. X preserves the object; he does not supply Nice with a new identity or exit.
+After X stops the fight, the dark material slides back to disclose Smile's teeth and the raised corners of his mouth. Nice's tears and collapse precede X's reach. English DB SDH 320–321 supplies an apology. The Mandarin track gives gasps, sobs and a wail. Guilt would make sense even without words. The evidence for grief is stronger. X has a closed locket, likely the one Liang showed Smile, in his fist. Nice has his own fists against the ground. Nothing passes from one man to the other that could give Nice a way out (W1320–1378, S49–50).
 
 ### 6.4 Grief does not create an exit structure
 
 E23 shows Original Nice returning to work under Shang De.
 
-The mission is a Treeman property-dispossession operation in which hero credibility lowers civilians' defenses. Nice is operationally complicit. He prioritizes documents tied to the land operation over A-Hu and Xinya when they need help, while saying he cannot allow another mission to fail.
+Granny Wang says the salesmen claimed Treeman backing and the guarantee of a famous hero. She leaves him unnamed. The advertisement, the call, the fight for the documents and the reckoning with Shang De point strongly to Nice (U6, U12, U27–28, U37). The risk to residents giving up their deeds is real even with the legal effect of the signatures in doubt. Nice is operationally complicit. He prioritizes documents tied to the land operation over A-Hu and Xinya when they need help, while saying he cannot allow another mission to fail.
+
+He starts by sounding like help. A bright question, the dog's barks, an offer, the **two** stresses on the importance of the papers. He keeps smiling with both thumbs up. When that voice comes back filtered through the telephone the question of responsibility becomes acute. Parts of the earlier conversation recur with a new view of Nice on the line (U13, U26–28 W674–676, W1077–1114). He had put a condition on getting the rest of the signatures. No human lives lost. Protection for a dog is already doubtful.
+
+A much lower apology, then the little lift that brings the smile back with the threat. `赶紧结束吧` (get it over with quickly). He folds his arms and the man with the axe comes forward. No object in that command, no explicit revocation of the condition. His decision to make way for lethal force is clear enough to judge even without certainty he wants anyone dead.
 
 This is not proof that Smile meant nothing. It shows the opposite limitation:
 
@@ -540,9 +535,9 @@ Original Nice has:
 
 He therefore returns to morally compromised labor even after the relationship that once supplied his heroic meaning has been destroyed.
 
-### 6.5 Fear manufactures and attacks the same identity
+### 6.5 The threat to a perfect image
 
-E23 supplies a visible Fear-residue contact event immediately followed by symptoms. Nice insists:
+The arms he folds are precisely what the next burst reaches. A-Hu gets his jaws round the shaft and turns the weapon back. Cut from the man breaking up to **both arms** of Nice (E23 W1262.958–1264.333, U33). A spot on cloth and one on a glove dwindle. A stripe on armour persists. His face is out of shot at contact. The voice, the assault on his own arms and the changes at the eyes make exposure to Fear particularly likely. No way to separate a physical course from the images of a man's terror at what is happening to him. He insists
 
 > `我是奈斯`
 >
@@ -552,13 +547,17 @@ E23 supplies a visible Fear-residue contact event immediately followed by sympto
 >
 > **Fear cannot erode me.**
 
-He then panics that he does not want to become like Smile and die. His deeper fear is eventually named:
+He says he doesn't want to turn into **that** and die. Smile is a compelling referent. No spoken name. After the struggle with his arms he sees the drones, swears and leaves (U33b). His deeper fear is eventually named
 
 > `害怕不再是英雄`
 >
 > **afraid of no longer being a hero.**
 
-Fear now attacks the axis through which Fear originally helped construct him. Shang De used Fear to build the perfect hero persona; contamination becomes terror that the persona will disappear.
+The substance Shang De claims to have used to create the perfect image now threatens Nice with its disappearance (§5.3).
+
+Listen to the difference between certainties. `我好像被恐惧感染了` (I **seem** to have been infected by Fear, W1423). He is quite sure his employer can help. Shang De points to a campaign already out and land still unsecured. Nice offers a top-ten place as his last chance. Shang De accuses him of having done the publicity for his rival. At W1450 eighth place belongs to the dog (U36b–37). A ranking sounds conclusive in a way the supplicant's own diagnosis never could.
+
+By W1465.917 it is Nice who says fear has made him weaker. What does he actually fear? Losing the right to be a hero. Then why did he become one in the first place? By the time he has to ask his name he has lost a great deal more. Keep the progression even if the reduction in strength he reports can't be independently measured (U38).
 
 This recursive structure explains why the final identity reversal is so devastating:
 
@@ -575,25 +574,29 @@ The current source-grounded causal chain includes:
 
 - a genuine heroic aspiration centered on Smile;
 - Shang De's explicit denial of that aspiration;
-- Fear-engineered perfection;
+- the threat implicit in Shang De's claim to have engineered perfection,
 - public demand for permanent flawlessness;
 - instrumental use as revenge weapon;
 - selective but compromised resistance;
-- accidental contribution to Smile's corruption;
+- an apparently unintended contribution to Smile's corruption,
 - Smile's death;
-- grief-driven vengeance;
+- a blow very plausibly driven by grief,
 - failure of grief to produce exit;
 - return to coercive Treeman work;
-- Fear contamination;
+- two episodes of exposure and his own suspicion of Fear infection,
 - humiliation and conditional worth under Shang De;
 - terror of no longer being a hero;
 - collapse from `我是奈斯` to `我是谁`.
 
 The exact final weighting remains open. The source does not permit a clinical diagnosis, a single decisive cause, or a claim that every preceding event mechanically determines suicide.
 
+**The last shot reaches the roof.** Through a scream the colour and drawing change several times. A sound that matches X's snap at W1476.802 accompanies the final passage into depth. No X or performing hand in view. Now the quiet `我是谁` (who am I?) and `为什么会在这里` (why am I here?). Most likely Nice. The second question starts over him and reaches Lin Ling across the dissolve. The advertisement for housing has already asked Lin whether he has a house. Lin has answered. When he shouts at Nice it will be the salesman he thinks he is addressing. No sign of either man hearing the other.
+
+The airship spot Lin claims to have written is the one with Moon. The housing pitch on the building is the one Xinya saw (U6, U39). Even the gaps in the stutter match between E23 W1481–1485.5 and E01 W231.126–235.626. In the E23 view a third Nice can be seen at W1482.458. The dissolving face, the salesman on the building, a tiny man in white on its rim. The cape and the descent in E01 make the identification very likely. The screen was going wrong before Nice came down to meet Lin. The fatal step comes later still. Leave the interval from the refusal to the roof open. Neither a signature sound nor Lin's protest gives anyone the agency to send him to his death.
+
 The strongest claim is narrower and more serious:
 
-> **Original Nice's death is the endpoint of a multicausal process in which authentic aspiration, coercive production, public perfection, relational loss, compromised agency, Fear contamination, and lack of a survivable non-Nice identity converge.**
+> **Original Nice's death is the endpoint of a multicausal process in which authentic aspiration, coercive production, public perfection, relational loss, compromised agency, suspected Fear infection, and lack of a survivable non-Nice identity converge.**
 
 E24's apparent cracked reappearance does not undo that death event or retroactively make the suicide less consequential. It changes a different proposition: **death can no longer be assumed to equal permanent absence of the bearer/image complex**. Until the return mechanism is explained, this synthesis distinguishes the secure fact of E01 death from the open ontology of E24 return.
 
@@ -630,6 +633,8 @@ This pattern continues through his moral development. Lin's heroism does not eme
 
 Lin does not volunteer to inherit Nice. He is abducted after witnessing Original Nice's death, told that his identity is unimportant, styled and trained, and placed into public exposure before he has a meaningful exit.
 
+It takes very little to remove his claim to his old life. A week on, the FOCUS story of a fatal accident, the jump headline and his manager's story of pressure from a boss need agree only on the outcome. Lin sees his own face. `我怎么就被自杀了` makes even taking his own life something done to him. Juān jiě's figure of one view serves her argument that nobody cares. It cannot give us an independent readership count. The men have to hold his arms out. Across white cloth the same posture can greet an audience (E01 W412–445, LL1–2).
+
 Original Nice likewise cannot consent to the transfer after death.
 
 The first succession is therefore nonconsensual in both directions:
@@ -649,7 +654,9 @@ E01's final formula deserves to remain genuinely double-coded.
 
 **Capture reading:** the institution succeeds when the person whose life was declared irrelevant learns to express value through the office that replaced him.
 
-Both are true enough to remain active. The sentence's `现在的我`—the present me—suggests temporal self-interpretation rather than an eternal essence. Yet the emphatic `就是` equates him with the role at precisely the moment he moves into Nice's residence, rank hierarchy, and domestic arrangement.
+Both readings have a claim on him. The `现在的我` of the sentence gives him a present self. The emphatic `就是` equates that self with the role even before he reaches Nice's residence.
+
+The line comes in the car, with a pause after he concedes his manager is right. A dark-haired face in apparent reflection survives the equation (E01 W1266–1275, LL4). The role has given him standing to do something he wanted as a worker. It has so far given that worker very little standing to speak.
 
 The episode ends with more agency and deeper captivity.
 
@@ -657,7 +664,7 @@ The episode ends with more agency and deeper captivity.
 
 Lin's first major victory is real. He recovers the conviction that an unknown person can protect someone worth protecting and acts against a Fear-amplified threat. The fact that Juān jiě and Treeman benefit does not make his action fake.
 
-At the same time, success raises Trust, stabilizes substitution, and materially transforms him further into Nice. Heroism and institutional capture coexist.
+Success can shore up a substitution that took styling, training and a cheering public to establish. We saw the pale hair, the pose and the first responses of the wrist well before this victory (LL2). Heroism and institutional capture coexist.
 
 This is a recurring rule for the series:
 
@@ -671,41 +678,43 @@ Public Trust can reproduce a body and role. It cannot automatically reproduce re
 
 ### 8.1 Moon: intimate counter-recognition
 
-Moon immediately says:
+At breakfast Moon calls time on the performance (E02 W270–272, LL5).
 
 > `我们都别演了 / 你并不是奈斯`
 >
 > **Let us stop acting. You are not Nice.**
 
-Her recognition is grounded in proximity and relationship rather than public evidence. She does not need God Eye's data to know that the person is different.
+She has been close enough to the first Nice to have grounds for comparison. How she knows remains open. She recognizes the difference before Qishi traces it on his screens (LL3, LL5).
 
-More important, she does not stop at negation. She asks Lin's real name, says it sounds better than Nice, and addresses him as `林凌` before sleep. The name creates a private channel in which he can be known without serving the brand.
+More important, she asks his real name, prefers its sound and uses it across the gap between their rooms. The aperture that could bring the couple together can close. She can still address him (E02 W464–552, LL6). In E01 the name was already audible over her image in the fight (W1172.708). The earlier words on his laptop addressed dreamers at large. The fight makes them personal. It leaves her actual knowledge of his name in the venue uncertain (LL4).
 
 This is not magical restoration. Moon's recognition cannot return his body, dissolve the contract, or publicly repair attribution. It supplies relational evidence that a person remains available beneath the office.
 
 ### 8.2 Wreck: embodied relational memory
 
-Wreck recognizes the wrong person through combat familiarity. The body may look like Nice, but the history of movement, response, and relationship does not match.
+Wreck says the conversation has already told him this is not the Nice he knows (E02 W882–887). They have already traded blows. Lin then tells him of the suicide. Only after more fighting do we hear `果然` and the claim to know the other man's fist best (W1026–1032, LL6). The punch gives a friend confirmation. It cannot establish when suspicion first turned to certainty.
 
 His testimony is especially important because his own identity has been organized around Nice. He was assigned the nemesis role to strengthen the hero and invested his displaced hero dream in that supporting function. The replacement therefore inherits an operational obligation without inheriting the friendship that made the obligation meaningful.
 
 Lin accepts responsibility for confronting Wreck because the office has made the unresolved harm his problem. This is ethically significant but should not be confused with identity equivalence. One can inherit obligations created by an office without becoming the person who created them.
 
+Xiao gets in first, insisting on being the target. That could help the staging and endanger her at once. Later she reminds Lin that he still has her, and goes on the attack. He can put himself between her and Wreck. He cannot claim the whole task of keeping the two of them safe (LL6 W680–763, W900–1009).
+
 ### 8.3 Firm Man: recognition without forensic certainty
 
-After experiencing his own image liberation, Firm Man tells Lin:
+Firm Man offers him a way to live with the uncertainty (E03 W1316.125, LL7).
 
 > `不管是谁 / 做自己就好`
 >
 > **Whoever you are, be yourself.**
 
-The scene does not prove Firm Man understands the literal substitution scheme. Its force is practical rather than forensic. He accepts that a person may not be exhausted by the public hero identity and gives Lin permission to stop treating role continuity as the only meaningful future.
+The firefighter who credits a little girl with keeping him upright can now joke about bending. As a child she braced his thigh while he held the beam. In the present he goes down on one knee and she runs to him. The freedom to lie down is still something he looks forward to. When he takes Lin's denial seriously in the lift he knows something about living inside other people's demands (E03 W923–944, W1044–1096, W1200–1320, LL7). How much he understands of this particular substitution remains open.
 
-That recognition becomes causally important in E04 when Lin accepts becoming ordinary again.
+E04 recalls the advice as Lin weighs becoming ordinary again. Now `做你自己就好` gives the addressee an extra syllable of his own (`你`, W700.667, LL8).
 
 ### 8.4 God Eye: exposure without recognition
 
-God Eye detects discontinuity through data and publicizes the constructed Nice. His facts matter. Treeman's substitution is real; image cleanup includes memory destruction; the public has reason to know.
+God Eye detects a discontinuity and publicizes the constructed Nice. The heartbeat question, juxtaposed reports and `原来是你` give us a moment of recognition (E02 W1295–1313, LL3). Treeman's substitution is real. The public has reason to know. Even the proposed cleanup would take knowledge of Lin away from God Eye and Xiao (E04 W314–375, LL8). Successful erasure of either remains unproved.
 
 Yet God Eye treats contradiction as disqualification. A flawed, complicit, ordinary person cannot count as a hero within his perfectionist epistemology. He sees the fraud but not the person trying to answer it.
 
@@ -720,7 +729,7 @@ God Eye supplies truth as attack. Lin later supplies confession as answer.
 
 The public first recognizes Nice, then Lin-as-Nice, then Lin Ling. It misattributes, mythologizes, withdraws, and corrects.
 
-Mass recognition is not omniscient. It is also not incapable of epistemic repair. In E04, viewers reattribute prior acts from the brand to the disclosed person and begin cheering `林凌`.
+The woman with two green buns who called through a loudhailer for Nice to stay silent seems to be the very one turning to her friends with a conditional question (W71–74, W614.708, W764, W905.667). Someone has already scoffed at the idea that Lin has anything to do with Xiao. The woman asks who cried at the wedding if Nice was already dead. Taunts about playing hero without power follow. The woman with the tablet needs help with his name before she can cry `加油啊林凌`. Only after the fight do we get the much firmer `的确是他` from the trio (E04 W899–937, W1058–1112, W1263, LL8). They have learned who wept. They can still be wrong about what he knew of the staging.
 
 The public remains volatile and marketable. Its correction can immediately become a new archetype—ordinary hero, commoner, another valuable image. Still, the ability to correct attribution matters. Social authorship becomes less coercive when it follows a self-disclosed person rather than erasing one.
 
@@ -772,6 +781,8 @@ Her relation with Lin develops differently. He knows her first through public wo
 
 Genuine attachment grows inside imposed proximity. Moon says the days with Lin were happier than the preceding years. Lin asks whether they might continue some version of the relation voluntarily.
 
+Their respective contributions to the ads make it possible to thank each other. The edit turns the next `所以` into a reason for a proposal, with a week lost between cushion and bouquet (E02 W612–676, LL4). Later the wedding lets her thank him for having listened, in a voice close to us even as they recede. The outside spectators have a man carrying a bloodied woman. We have also heard her brisk correction about the prop blood bag. His distress has started before that correction. His knowledge of a plan leaves the extent of the surprise open (W1090–1160, LL6).
+
 The episode refuses to use that affection as retroactive justification for confinement, forced engagement content, or Juān jiě's belief that chemistry can be manufactured by locking people together.
 
 > **Real feeling can emerge under coercive conditions without making the coercion morally necessary or acceptable.**
@@ -790,23 +801,29 @@ Her strongest autonomy statement is:
 
 She does not owe the story a complete replacement destiny before refusal becomes legitimate. Negative freedom is sufficient to invalidate a role.
 
-Lin then uses a false public death narrative to solicit collective wishes that Moon be able to travel wherever she wants. The same social mechanism that constrained her is redirected toward a desire she owns. Her power becomes open movement again.
+By the time of that conversation Lin has already used the false story of her death to ask people to wish her free to travel. She can show him a different destination through the opening. The interview, his explanation and her demonstration support a change in where she can go (E02 W1188–1239, LL6). The island will test the difference between having that power and having the means at hand to use it.
 
 This is morally mixed. The strategy uses deception and public emotion. It also restores a material capacity for exit. The ethical difference lies less in factual purity than in whether narrative power follows or suppresses the affected person's direction.
 
-### 9.5 The island epilogue: returning mobility rather than claiming reward
+### 9.5 The island epilogue and an unfinished offer
 
-E04 ends in a warm, ordinary relational space after the city-scale confession. Moon narrates in the first person. Lin arrives and returns the spatial-transfer device she forgot.
+E04 gives Xiao a first-person introduction under the credits. Soon the traveler who wanted to be alone is writing for help. She regrets leaving the transmitter behind. Lin steps through with it, asks about the holiday and lets her have the whole absurd complaint. His hand is out. There is room between them (W1344–1449, LL9).
 
-The object matters. A weaker ending would use Moon as the reward proving Lin's authentic heroism. Instead, Lin hands her back the means to decide where she goes.
+A bright cyan trace, red spray and the crack of the report break into the exchange. The overhead view still leaves the pink device with Lin (W1450.583–1455). A crested figure stands by the water. The passage withholds the launch, the wearer's face and the outcome. It can make the first bedroom shock newly terrible without turning the nightmare into proof of foreknowledge (LL5, LL9).
 
-His protective orientation remains potentially dangerous if it becomes possession. The epilogue supplies the best available counterevidence: protection is made compatible with autonomy by restoring movement.
+**What the later beach adds.** In Z80 Lin's hand misses the falling man, then another hand catches his. Lin in his T-shirt, Lin in white, Lin seen again past the hair with the blue band. The changes keep the clasp in view long enough for the empty hand at the island to hurt. The bracelet helps identify it as Xiao's. Red on Lin at W1145.833. One frame later the raised palm and blue flash, the crest, gold arm and the edge of the water. Compare E07 W1373–1400.125. The case for the successor's E-Soul armour is very strong (Z81). Its wearer is now the likeliest assailant. The hand comes after the injury in this telling. It could still be a response. No complete path of the blow, exposed face, order, motive or confirmation of death.
+
+A blade meets the armour. For a moment the surf is still there. The very cut that put Moon on a roof makes it dangerous to put Ghostblade on the island as a witness. A fight there is possible. A transition to the fight in the wreck would do as much for this account of lives impinging on one another (Z81, R7 and R17–19).
+
+His offer respects a choice that might take her away from him again. That is good evidence for what he is willing to do, much less for what she will be free to do. An argument for her autonomy cannot finish the transfer on her behalf.
 
 The formal romance label remains unresolved. Mutual affection and strong romantic coding are well supported. Permanent partnership, marriage, and Moon's later private fate are not.
 
 ### 9.6 E24's reported death remains public narrative
 
-E24's opening public discourse reports Moon's death and Treeman promises justice. The current corpus does not independently verify her private fate or the full circumstances.
+The opening distinguishes the exposure of Nice’s suicide from the news of Moon’s death after an island attack. Shang De names Xiao Yueqing as the person owed justice (W63–89). That public use of her name must be kept apart from her exercise of it in E04. Her fate and the circumstances of the attack remain unresolved.
+
+That name reaches a very different public by W1348.583 (Z108). One of the replies about Nice calls the whole thing scripted. `潇月卿` (Xiao Yueqing) has supposedly died three times. How about a fourth? A devastating comment on the cost of using a woman's death to give her a future. Another public death becomes almost impossible for this reader to take seriously. Count no deaths from the joke.
 
 A specialist synthesis must preserve this source boundary. The public report is a consequential in-world fact; it is not license to convert Moon into a dead motivator for Lin or to close her autonomy arc around an unverified institutional story.
 
@@ -821,29 +838,29 @@ Lin's identity formulas change in a disciplined sequence:
 - E01: `现在的我就是奈斯` — the present me is Nice;
 - E02: Moon says `你并不是奈斯` and names Lin privately;
 - E03: Lin says `我其实不是奈斯` in private;
-- E04: Lin confronts Juān jiě with `我並不是奈斯`;
+- E04: Lin confronts Juān jiě with `我并不是奈斯`;
 - E04: Lin publicly states `我叫林凌 / 是一个普通人`.
 
 The sequence matters. Lin does not leap directly from coercion to complete self-knowledge. He first receives recognition, then produces negation, then establishes a boundary, then names himself publicly.
 
 ### 10.2 Negative self-authorship before positive destiny
 
-When Juān jiě insists that he is Nice, Lin says he still does not know exactly what he wants. He knows what he does not want.
+When Juān jiě insists that he is Nice, Lin denies it. In the lift the voice that knows what to refuse while the future is still uncertain is **Xiao's**. Two parts of her speech from E02 recur with different spacing here and in E03. Lin's own voice rebukes him for a mistake and names what he wants, to become a real hero (LL6–8, especially E04 W599–640).
 
-This is not indecision as failure. It is a refusal to let the institution demand a complete replacement plan before respecting his boundary.
+Hearing one person's decision in the interval before another's gives them a relation more demanding than agreement. A bulletin once took over his answer as he hesitated. The glimpse of her on her pillow (E04 W645.208) recalls the night she preferred his own name (E02 W524.875). Can he now do as she did, and decide for himself?
 
-He knows:
+I read the following commitments in his conduct and subsequent account.
 
-- he does not want Nice as exhaustive identity;
-- he does not want top-ten ambition to speak before his own heart;
-- he does not want a perfect appearance purchased by erasure;
-- he does want to become a genuine hero, although the content is still emerging.
+- He does not want Nice as exhaustive identity.
+- He does not want top-ten ambition to speak before his own heart.
+- He does not want a perfect appearance purchased by erasure.
+- He does want to become a genuine hero, although the content is still emerging.
 
 Self-authorship begins as the right to stop.
 
 ### 10.3 The body loses grandeur as agency increases
 
-As Lin rejects Nice, the public Trust sustaining the perfect morphology collapses. His body returns toward ordinary Lin: less luminous, less iconic, less powerful.
+The loss of the Nice look takes time. Mixed hair precedes his denial. We still see white across his back in the lift, then a dark shirt in front of the crowd. We miss the exit. The light lock and belt remain. Light is still visible at his wrist as he commits to fighting for Xiao (E04 W586–665, W870.625, LL8). Neither a visible change nor the talk of lost power gives a secure reading of zero.
 
 The conventional superhero movement is downward. The agency movement is upward.
 
@@ -855,11 +872,11 @@ Lin accepts the possibility that reclaiming himself will make him weak, ordinary
 
 ### 10.4 Confession includes complicity
 
-Lin does not present himself as a pure victim.
+Lin does not present himself as a pure victim. He names himself before he calls himself ordinary. That pair of clauses reaches us four times across the broadcast. The death disclosure is distinct. Even four presentations cannot tell us how many times he had to find the breath to introduce himself (W765–800, LL8).
 
 He admits:
 
-- becoming Nice by accident and coercion;
+- becoming Nice by accident (the evidence of coercion comes from E01, LL1–2),
 - inheriting Trust that was not his;
 - imitating the role;
 - enjoying heroic achievement;
@@ -871,7 +888,7 @@ A personhood analysis that erased his complicity would replace one totalizing st
 
 ### 10.5 Action before recognition
 
-Lin's decisive ethical claim is:
+The WEB caption at W991.125 gives the following line. The strained voice sounds closer to `给` than printed `为` before `我叫好`. Keep the two witnesses separate (LL8).
 
 > `我不需要谁为我叫好`
 >
@@ -879,13 +896,13 @@ Lin's decisive ethical claim is:
 
 In a Trust world, the line does not deny social causality. It refuses to make public approval the reason for action.
 
-The sequence becomes:
+Read this as an order of moral dependence. Viewers have already begun arguing over the facts.
 
 `person`
 → `chosen commitment`
 → `action`
 → `recognition`
-→ `Trust and power`.
+→ `renewed support and reported Trust`.
 
 This reverses the replacement sequence:
 
@@ -894,15 +911,15 @@ This reverses the replacement sequence:
 → `role obligation`
 → `compelled action`.
 
-The public later amplifies the act, but it did not author the initial decision.
+Before the named cheer he is already lunging at God Eye, and the warning about openings in the target has begun. The cheer leads into a flare at the wrist and a fresh exchange of blows. It is possible to help someone do what he has already chosen to do. The cut cannot tell us how much power any one supporter gives him (W1024–1117, LL8).
 
 ### 10.6 The direction of the heart
 
-Lin answers Moon's earlier question about the direction of his heart. His heroic direction is not the moment he became Nice and not the achievement of top-ten rank. It is the emergence of a person in his heart whom he would protect at any cost.
+He gives God Eye the substance of his answer to Moon. The decisive moment came when there was someone in his heart whom he would protect at any cost. He rules out becoming Nice and reaching the top ten. When he finally says he has found his direction, the figure he takes for Xiao turns out to be a dummy (E04 W1000–1024, W1272–1290, LL8).
 
 The wording `我心里真正有了一个人` is strongly intimate. The subsequent protection language converts inward attachment into outward commitment.
 
-This is more ethically concrete than abstract ambition. It also carries a danger. Defining Moon as “the one I protect” could become another role imposed on her. The island epilogue partially answers that danger by returning her means of movement rather than fixing her beside him.
+Defining Moon as “the one I protect” could become another role imposed on her. The best test of that danger comes when he offers her the means to leave again (§9.5).
 
 The claim should therefore remain:
 
@@ -910,16 +927,16 @@ The claim should therefore remain:
 
 ### 10.7 Public reattribution and new capture
 
-The public begins cheering Lin's name. Trust rises to the prior Nice level without restoring Original Nice's morphology. This is the first strong case in the arc where social recognition amplifies a self-disclosed person rather than substituting one.
+Juān jiě reports to Shang De that Trust is back at the previous Nice level and proposes putting the blame on Qishi (W1266–1277). The crowd has been shouting Lin's name. The face it sees still carries the streak (LL8). Even if she is right about the level, a correction of the hero's identity need cost the agency very little.
 
 Yet the same media field immediately creates new capture risks:
 
-- agencies want to sign him;
-- Rank 10 persists;
-- public graphics render him as ordinary/commoner hero;
-- Juān jiě remains inside the apparatus that can monetize the rebound;
-- E24 formally contracts him as Nice;
-- E24 later separately foregrounds **Lin Ling** and **Nice** in the tournament, proving that institutional authorization does not collapse their identities into one body.
+- Zac wants to sign him (`阿扎-Zac`, E04 W1187.250). The question about a hero name is likely Micky’s (W1202–1210, Japanese 287–291). Yan Mo is probably watching in the library (compare E07 W1351–1361). He makes no audible offer there.
+- The report credits the victory with retaining tenth place.
+- On the shelter display No. 10 moves from lower left to upper right as `英雄奈斯` gives way to `普通人`. Keep the episode title `THE COMMONER` separate from any official alias (W1329–1339).
+- Juān jiě remains inside the apparatus that can monetize the rebound.
+- E24 uses news of Lin’s cooperation to rehabilitate Treeman’s image.
+- E24 later separately foregrounds **Lin Ling** and **Nice** in the tournament. That public distinction can itself become part of the company’s offer.
 
 Lin's victory is therefore partial. He wins the right to answer the image. He does not end the economy that produces images around valuable acts.
 
@@ -933,7 +950,7 @@ Original Nice must be held in a morally double position.
 
 He is:
 
-- a victim of cultivation, Fear engineering, conditional worth, and identity totalization;
+- a person subjected to cultivation, an employer's claim to have made him through Fear and a public demand for perfection,
 - a person with genuine aspiration and real attachment;
 - an operational participant in coercive and violent institutional projects;
 - a bearer whose compromised attempts at agency cause real harm;
@@ -981,7 +998,7 @@ But the structure of his choices matters:
 - information is incomplete;
 - dissent appears as tactical deviation rather than safe refusal;
 - failure threatens both career and identity;
-- grief returns him to retaliation rather than exit.
+- grief can give him a reason to retaliate without giving him a way out.
 
 His agency is real but structurally narrowed.
 
@@ -1014,9 +1031,11 @@ E24's apparent reappearance does not retroactively supply consent to what happen
 
 ### 11.8 E24's cracked Nice: continuity without a settled mechanism
 
-The season endpoint adds a state that the initial specialist draft omitted. Lin Ling enters the tournament as Lin Ling while a distinct Nice is also foregrounded. Supplemental direct viewing identifies the latter as an Original-Nice-like body visibly marked by cracks.
+The season endpoint adds a state that the initial specialist draft omitted. Lin Ling enters the tournament as Lin Ling while a distinct Nice is also foregrounded. Native frames confirm the latter’s resemblance to Original Nice and the visible cracks (C10).
 
 The visual choice is important even before mechanism is known. The returned figure does not look like an untouched reset. Fracture is written onto the body that had previously been the surface of enforced perfection.
+
+Six clear frames of FOCUS on FOMO before a reaction begins to cover the story (Z106–108 W1346.417–1351.125). Experts offer Fear as a **possible** explanation. A user invoking an interview drops `可能` (may). Others see the little cracks, love them or doubt the expression. A card admiring ‘capitalist Shang’ lands right over the eyes. A reader can make a revival sound certain, a cause obvious and a crisis profitable in the time it takes the reader to find the qualifier. Hold both Treeman's orchestration and the origin in Fear at the level of the accounts that offer them.
 
 That permits a bounded formal interpretation:
 
@@ -1104,7 +1123,7 @@ Once the hero is a brand:
 - bearer replacement becomes succession management;
 - Xiao becomes relational content;
 - Wreck becomes antagonistic labor;
-- memory erasure becomes image protection;
+- a proposal to erase memories becomes image protection (LL8),
 - confinement becomes chemistry production;
 - tragedy becomes engagement;
 - sincerity becomes valuable raw material.
@@ -1149,13 +1168,13 @@ The central cluster becomes clearer through characters who each test a different
 
 ### 14.1 Wreck — embodied memory against institutional continuity
 
-Wreck knows Original Nice through shared aspiration, friendship, assigned opposition, abandonment, and combat history. His body recognizes that Lin is not the same opponent.
+For Wreck, knowing how his friend talks, how he throws a punch and what it feels like to be left waiting for his call are inseparable. What he claims to have heard comes before his appeal to the fist (§8.2).
 
 He therefore exposes the limit of Trust transformation: appearance and power can be reproduced without reproducing relational history.
 
 Wreck is also a casualty of the brand. His own hero dream is redirected into supporting Nice through antagonism. The public sees a nemesis; the private history contains friendship and derivative vocation.
 
-For Lin, Wreck is the first proof that inheriting Nice means inheriting harm that cannot be solved by performing the role more accurately.
+For Lin, Wreck is painful proof that inheriting Nice means inheriting harm that cannot be solved by performing the role more accurately.
 
 ### 14.2 Firm Man — release through non-forensic acceptance
 
@@ -1175,7 +1194,7 @@ Lin's confession becomes ethically stronger because he speaks for himself, admit
 
 ### 14.4 The public — volatile but not incapable of recognition
 
-The public first misrecognizes Lin as Nice. It romanticizes his truthful denial. It rewards the brand. It later withdraws Trust and then chants Lin's name.
+The public reads a romance into Lin’s truthful denial of the relationship. In E04, spectators disagree even as some begin to give him credit. The eventual chant of his name has a history in questions, ridicule and a woman’s trouble remembering the name the episode has let us hear four times (§8.5).
 
 The public is neither a moral oracle nor a uniformly irrational mob. It is capable of revising attribution when new evidence becomes legible. Its recognition remains volatile and commodifiable.
 
@@ -1201,7 +1220,7 @@ Xiao's wormhole direction is rewritten by couple expectation. Original Nice and 
 
 ### 15.3 Trust can be reattributed
 
-E04 shows Trust moving toward Lin after public self-naming. He retains his visible ordinary body while regaining heroic capacity.
+E04 gives us a reported return to the earlier Trust level, renewed force in combat and a visibly mixed appearance. The evidence supports reattribution without measuring either the low point or the contribution of any single believer (LL8).
 
 This is crucial evidence that role-image morphology is not the only possible endpoint of public recognition.
 
@@ -1215,9 +1234,9 @@ The safe model is:
 - public Trust later amplifies the action;
 - bearer receptivity and identity alignment affect how the power is inhabited.
 
-### 15.5 Fear can manufacture and contaminate identity
+### 15.5 Fear in Shang De's account and Nice's experience
 
-Original Nice's perfection is Fear-engineered. Later contamination attacks the role axis already made psychologically central. Fear does not invent an unrelated wound; it occupies a structure built through aspiration, public demand, grief, and conditional worth.
+In Shang De's account Fear is an instrument of perfection. In Nice’s later panic it threatens the hero's very existence. The force of that reversal depends on an identity made central by aspiration, public demand, grief and conditional worth (§§5–6).
 
 ### 15.6 Social efficacy and moral legitimacy remain separate
 
@@ -1246,7 +1265,7 @@ The full-season language ledger identifies a chain of identity formulas:
 1. `你是谁不重要` — who you are is not important;
 2. `现在的我就是奈斯` — the present me is Nice;
 3. `你并不是奈斯` — you are not Nice;
-4. `我其实不是奈斯` / `我并不是奈斯` — I am actually not Nice;
+4. `我其实不是奈斯` / `我并不是奈斯` — I’m actually not Nice / I’m not Nice.
 5. `我叫林凌 / 是一个普通人` — my name is Lin Ling / I am an ordinary person;
 6. `我是奈斯` — I am Nice;
 7. `我是谁` — who am I?
@@ -1283,7 +1302,7 @@ When it collapses into `我是谁`, the source shows not that Nice discovers the
 
 ### 16.6 `内心的方向`
 
-Xiao's question and Lin's later answer use direction rather than destination. The language supports a model of self-authorship as orientation, not exhaustive self-knowledge.
+Xiao asks about direction. A television supplies an ambition while Lin falters. He eventually has his own answer, without evidence that she hears it (E02 W1244–1276, E04 W1272–1290, LL6, LL8).
 
 One can know what to refuse and where to move before possessing a complete identity blueprint.
 
@@ -1303,9 +1322,15 @@ This does not make heroism fake. It makes production part of hero reality.
 
 After Lin is fired, Nice/Xiao advertisements surround him. The public image becomes architecture. The worker who helped make the image is dwarfed by its circulation.
 
+There is a good chance the viewer sees Lin doing exactly that kind of work in E20. The young man at the workstation has the hair, the pale shirt and the yellow cord. A supervisor points. The pointer on the image itself has been moving a defeated enemy into contact with Nice's hand. The woman with Shang De at the tablet is very probably Miss J. Lin is a less certain identification and his boss less certain still. The tablet already resembles the result. The montage need not proceed in order of production (W1404–1418, R26).
+
+What if these are the same two workers? At E01 W150–191 Lin's boss is already having to explain a submission. At W895–934 the argument over payment and repeated revisions makes the earlier supply of advertising virtually certain. A young man who has yet to become Nice has excellent reason to be at that desk. Nor does the separate image among microphones settle the bearer on the airship. The person shaping the image, the person in it and the person currently occupying the role could all be different.
+
 ### 17.3 Original Nice's signature pose at death
 
 Original Nice performs the recognizable hero gesture immediately before falling. The public sign remains legible at the edge of private annihilation.
+
+The two pointing hands have a little ping. The endorsement that survives on the display sticks on a syllable. The man who has just seen the fall stammers too (LL1). One failure of continuity is public, the other in the voice of a witness about to be removed.
 
 The image can survive the person because its repeatability is part of its value.
 
@@ -1336,19 +1361,19 @@ The medium is dual-use. The question is which narrative becomes visible and whet
 
 ### 17.6 Falling and rising
 
-Original Nice falls from the tower. Lin rises through ranking architecture. Firm Man's monument falls and Lin catches it. Lin later risks losing the Nice body and rank before public recognition returns.
+Original Nice falls. Lin rises through ranking architecture. In between, Firm Man goes to one knee and Lin joins him under the load. Later we see Lin bracing alone. Dust and a cut prevent an exact accounting of the handover. The news can give Nice the credit while showing Wolf Girl supporting the other man (E03 W1074–1193, LL7).
 
 Verticality links rank, prestige, burden, exposure, and collapse. Rising is not automatically liberation; falling is not automatically failure.
 
 ### 17.7 Luggage and the wormhole device
 
-Xiao's departure is represented through practical movement objects rather than romantic closure. Luggage and the returned device make freedom material.
+Luggage moves with Xiao. The transmitter stays behind. Its reappearance in Lin's hand on the beach makes the possibility of further travel visible. He still has it when she falls (LL6, LL9).
 
 The role's legitimacy is tested by whether it permits the person to go somewhere not already chosen by the story.
 
 ### 17.8 Ordinary embodiment after spectacle
 
-E04's strongest ethical claim occurs when Lin is visually ordinary. The crowd's Trust does not need to restore the perfect Nice morphology.
+Lin stakes his claim to be ordinary while still carrying visible traces of Nice. The crowd can cheer him and his blows can gain force without a full return to the perfect exterior (LL8).
 
 The form therefore makes ordinariness compatible with heroic efficacy.
 
@@ -1438,8 +1463,8 @@ The replacement arc is also the series' first systematic study of recognition. I
 | **Mass public recognition** | audience recognizes Nice | stable image, public deeds, role expectations, Trust allocation | bearer identity, private motive, relational history |
 | **Professional recognition** | Lin knows Xiao's advertising history | production provenance, media detail, hidden labor | reciprocal intimacy or private desire |
 | **Intimate counter-recognition** | Xiao identifies Lin as not Original Nice | discontinuity beneath bodily image; private person-name | complete moral knowledge of either bearer |
-| **Embodied relational memory** | Wreck recognizes the wrong opponent | history carried in movement, habit, timing, interaction | public proof or fair judgment of the substitute |
-| **Forensic/media recognition** | True Eye/God Eye identifies anomaly | recorded discontinuity, factual inconsistency | ethical authorship of disclosure |
+| **Embodied relational memory** | Wreck appeals first to conversation and later to the fist | a break in familiar interaction (LL6) | a precise instant of discovery, public proof or fair judgment |
+| **Forensic/media recognition** | Qishi identifies the anomaly | recorded discontinuity, factual inconsistency | ethical authorship of disclosure |
 | **Self-recognition** | Lin names himself; Original Nice asks who he is | capacity to answer or failure of answer | social survivability without external support |
 
 ### 19.1 Public recognition is constitutive but shallow
@@ -1460,7 +1485,7 @@ The value of intimate recognition lies not in mystical access to truth but in pr
 
 ### 19.3 Forensics can expose without recognizing
 
-True Eye proves that technical investigation can identify the substitution. God Eye's later hostility shows that factual accuracy is not sufficient for personhood-preserving recognition.
+Qishi proves that technical investigation can identify the substitution. God Eye's later hostility shows that factual accuracy is not sufficient for personhood-preserving recognition.
 
 To recognize a person is not merely to classify the fraud correctly. It is to allow the affected person standing in the meaning of disclosure.
 
@@ -1499,11 +1524,11 @@ Personhood is relationally constituted but should not be relationally owned.
 |---|---|---:|---|---|
 | **Young admirer** | wants Smile-like heroism | meaningful aspirational agency | private/relational | aspiration becomes leverage |
 | **Cultivated hero** | Shang De directs path and value | narrowed but active | public rise; conditional manager recognition | instrumentality hidden inside success |
-| **Fear-engineered perfection** | public image becomes technical condition | operational agency | intense Trust | failure becomes identity threat |
-| **Ruins operative** | protects institutional production system | morally compromised | recognized as perfect Nice | violence becomes self-reproduction of capture |
-| **Selective dissenter** | chooses Liang before winner state | real but constrained | private Smile attachment governs deviation | uses coercive tool without full knowledge |
-| **Bereaved retaliator** | grief reorients violence | intense affective agency | public sees aggression; private cause obscured | injury becomes retaliation cycle |
-| **Contaminated bearer** | Fear attacks hero axis | declining | brand remains visible | public sign outlives control of person |
+| **Manufactured perfection** | Shang De claims authorship through Fear | operational agency | intense Trust | failure becomes identity threat |
+| **Ruins operative** | threatens researchers while under pressure from Shang De | responsible for his own threat | taken for possible assistance | his words go beyond the instruction heard |
+| **Selective dissenter** | chooses Liang before the result | real but constrained | attachment probably influences timing | anticipation of return unclear |
+| **Bereaved fighter** | retaliation likely, pre-emption possible | initiates this exchange | spectators challenge the blow | a reason to hit back |
+| **Exposed bearer** | He blames fear | reports weakening | brand remains visible | public sign outlives control of person |
 | **Defensive identity** | `我是奈斯` | increasingly foreclosed | manager/public conditionality | no viable outside self |
 | **Identity collapse** | `我是谁` | severely impaired | institutional answer absent | totalization reaches failure point |
 | **E01 suicide** | exact final interior weighting open | final act cannot be reduced to one meaning | death concealed; role continues | person disappears while brand survives |
@@ -1518,7 +1543,7 @@ Personhood is relationally constituted but should not be relationally owned.
 | **Nice's partner** | relationship becomes labor and power constraint | materially narrowed | recognized through couple | accessory status |
 | **Private counter-recognizer** | distinguishes Lin from Nice | high relational agency | recognizes and is recognized by Lin | institution ignores refusal |
 | **Strategic performer** | uses staged injury/death | tactical agency | public accepts fiction | strategy can be recaptured as content |
-| **Exited traveler** | movement restored toward chosen direction | materially improved | private attachment persists | later status and safety unresolved |
+| **Exited traveler** | a changed destination, then stranded without the transmitter | real exit, interrupted offer | private attachment persists | LL9 leaves agency of the attack and outcome open |
 
 ### 20.4 Nice as non-personal continuity
 
@@ -1599,19 +1624,19 @@ The sequence proves that a false story can restore agency, but only under narrow
 
 ### 21.5 Lin names himself
 
-**Event:** Lin publicly claims his name, ordinary status, coercion, complicity, and intention.
+**Event.** Lin claims his name, ordinary status, accidental entry and complicity. We saw the coercion in E01.
 
 **Circulation:** screens and phones spread the fight and confession.
 
-**Uptake:** the crowd begins recognizing Lin.
+**Uptake.** A conditional attribution of the wedding tears precedes further ridicule, a named cheer and much later a more confident attribution (LL8).
 
-**Material feedback:** Trust returns to Lin without reinstating Nice morphology.
+**Material feedback.** Renewed force, a visible streak and the report of a return to the previous Trust level.
 
 **Recontextualization:** authenticity becomes a new recruitable image, keeping capture risk open.
 
-### 21.6 Original Nice's death becomes justice narrative
+### 21.6 Two death reports give one company a speaking part
 
-Later institutional/public uses of Original Nice's death convert a concealed person-level collapse into claims that can support corporate identity, grievance, or continuity. The exact public attribution remains partly unresolved.
+The fact withheld at the start of this chapter becomes news. The report calls Nice's death suicide. Shang De promises to seek justice for Xiao Yueqing. The news gives Treeman the advantage of speaking on the second story even as the first might seem to make it answerable. The shift also brings Lin onside in public before the viewer knows what either party has conceded (E24 §6.2–3).
 
 ### 21.7 The tournament separates Lin Ling from Nice
 
@@ -1619,7 +1644,7 @@ Later institutional/public uses of Original Nice's death convert a concealed per
 
 **Public implication:** the same society that once required Lin to disappear into Nice can now recognize Lin and Nice simultaneously.
 
-**Supplemental visual implication:** the Nice entrant appears cracked and Original-Nice-like rather than as a clean duplicate of Lin's earlier transformed body.
+**Native visual evidence and interpretation:** the Nice entrant appears cracked and Original-Nice-like rather than as a clean duplicate of Lin's earlier transformed body.
 
 **Material/ethical consequence:** the succession story forks. Lin's public individuation is strengthened, while the Nice identity acquires renewed embodied presence independent of him.
 
@@ -1700,12 +1725,12 @@ The historical V1 synthesis identified the cluster's central direction accuratel
 |---|---|---|
 | Lin becomes real by admitting he is Lin Ling. | `REVISE` | Public self-naming restores answerability, but Lin was already acting through genuine private commitments inside Nice; the arc is developmental, not a hidden authentic self suddenly revealed. |
 | Original Nice is morally fake or empty. | `REJECT` subordinate claim | His aspiration and Smile attachment are genuine; perfection and violence represent colonization of existing desire, not absence of desire. |
-| Original Nice dies because the perfect image is unbearable. | `REVISE` | Perfection burden is one factor in a multicausal chain including Shang De, Fear engineering, Smile's death, contamination, complicity, humiliation, and identity foreclosure. |
+| Original Nice dies because the perfect image is unbearable. | `REVISE` | Perfection burden is one factor in a multicausal chain including Shang De's claim to have engineered perfection, Smile's death, suspected infection, complicity, humiliation, and identity foreclosure. |
 | Public image is false; private person is true. | `REVISE` | Public and private accounts can both be partial. The governing distinction is answerability, provenance, and capacity to revise. |
 | Performance is opposed to authenticity. | `REJECT` | Performance can be coerced, protective, relational, or self-authored. Artifice does not settle legitimacy. |
 | Xiao's arc is freedom from the fake relationship. | `STRENGTHEN/REVISE` | She reclaims material exit and ability direction; real affection survives without validating the coercive contract; negative freedom is sufficient standing. |
 | Lin and Xiao form the “real” romance replacing the branded one. | `DOWNGRADE` as closure claim | Strong mutual attachment and romantic coding are supported; final relationship status and Xiao's later fate remain unresolved. |
-| Wreck reveals the impostor. | `STRENGTHEN` | His embodied recognition also exposes antagonism as sacrificial labor and succession as inheritance of unresolved harm. |
+| Wreck reveals the impostor. | `STRENGTHEN` | His account of earlier suspicion and later bodily confirmation also exposes antagonism as sacrificial labor and succession as inheritance of unresolved harm. |
 | The public merely believes lies. | `REVISE` | Public narrative can absorb truth, revise attribution, restore agency, and create real mechanics; it is a causal institution rather than a simple deception field. |
 | Lin escapes the system by becoming himself. | `REJECT` as complete endpoint | He establishes a more legitimate order of action and recognition, but rank, contracts, agencies, and brand continuity remain capable of recapture. |
 
@@ -1740,11 +1765,11 @@ The second question better explains why:
 | `P2-CR-CH01` | Lin's heroism becomes more legitimate as he can name himself, reject total equivalence, act from chosen relation, and inhabit public herohood without surrendering all private authorship. | High | dialogue + cross-episode interpretation | continuing institutional capture and formal Nice status remain unresolved |
 | `P2-CR-CH02` | Xiao's boundary-based autonomy and real affection coexist; affection does not legitimate the coercive couple system. | High | dialogue + mechanics + relationship evidence | later fate and final relationship status open |
 | `P2-CR-CH10` | Original Nice's genuine aspiration is colonized into an uninhabitable perfect/revenge persona. | High | dialogue + motion + chronology | exact suicide weighting open |
-| `SP06-E24-01` | E24 separately foregrounds Lin Ling and Nice as tournament entrants; supplemental direct viewing identifies the Nice figure as cracked and Original-Nice-like, requiring a forked-continuity model rather than simple linear succession. | High for dual-entry; provisional-high for cracked morphology | E24 visual microsequence ledger + supplemental direct view | do not claim reincarnation/resurrection mechanism or continuous consciousness |
+| `SP06-E24-01` | E24 separately foregrounds Lin Ling and Nice as tournament entrants; C10 shows the Nice figure as cracked and Original-Nice-like, requiring a forked-continuity model rather than simple linear succession. | High for separate presentation and fissures | VM-E24-13, C10–11, Z96, Z104–108 and Z116 | do not claim reincarnation/resurrection mechanism or continuous consciousness |
 | `P2-CR-P01` | Representation can be real and meaningful without owning the represented person. | High | full-series interpretation | no claim that every representation is coercive |
 | `P2-CR-P02` | Answerability is the positive personhood criterion. | High | cross-case normative synthesis | framework, not explicit in-world doctrine |
 | `P2-CR-P09` | Lin does not recover an untouched essence; he develops answerable role-inhabitation. | High | dialogue + trajectory | not completed emancipation |
-| `P2-CR-C05` | E21–E23 precede E01; the suicide ends a longer chain. | High | chronology revision | exact interval open |
+| `P2-CR-C05` | E21–23 recover a longer prehistory. E23 reaches the E01 rooftop pitch. | High | U6, U38–39, LL1 and Z80 | interval from refusal to rooftop open |
 | `P2-CR-C06` | Original Nice's collapse is multicausal. | High direction / Open weighting | inference from convergent evidence | do not rank causes beyond source support |
 | `P2-CR-N04` | Exposure becomes personhood-restoring only when attribution and standing return to the affected person. | High | public-narrative synthesis | factual exposure can still have public value |
 | `P2-CR-F05` | Faces, smiles, poses, costumes, and bodies are contested signs of jurisdiction. | High | visual/form evidence | no one-sign/one-meaning rule |
@@ -1781,7 +1806,7 @@ Later documents may not use this cluster to assert that:
 
 ### 25.1 “Lin simply becomes a better brand”
 
-This counterreading is strong. Public circulation restores his power; agencies want him; Rank 10 remains; E24 contracts him as Nice.
+This counterreading is strong. Public circulation restores his power. Agencies want him. Rank 10 persists at the E04 boundary. Treeman profits in public even from news of his cooperation.
 
 It does not erase self-authorship because Lin rejects Nice before knowing that ordinary Lin will succeed. The later brand recaptures an act it did not initially author.
 
@@ -1797,7 +1822,7 @@ Original Nice participates in sabotage, uses Fear, retaliates violently, and lat
 
 ### 25.3 “Original Nice was always fake because Fear built perfection”
 
-E21 directly counterpressures this. His admiration for Smile and heroic aspiration predate the engineered persona.
+The magazine, the conversation with Wreck and the memory of Smile establish a positive ambition for which the employer's account is insufficient. The precise chronology of manufacture is open (S8, S25–26).
 
 **Disposition:** reject. The mature model is authentic aspiration colonized by manufactured perfection.
 
@@ -1815,7 +1840,7 @@ This would reproduce her accessory status. Moon's autonomy, departure, and mobil
 
 ### 25.6 “Protection is automatically ethical”
 
-Lin's protection language can become possessive if Moon's direction ceases to matter. The device-return epilogue supplies partial evidence against possession, not permanent proof.
+Lin's protection language can become possessive if Moon's direction ceases to matter. Offering the transmitter counts in his favor. Whether she could accept or use it remains open (§9.5).
 
 **Disposition:** preserve as open relational test.
 
@@ -1825,15 +1850,15 @@ God Eye's evidence is often accurate, and public scrutiny of substitution is leg
 
 **Disposition:** revise from anti-truth to anti-totalizing exposure.
 
-### 25.8 “E24's contract completes ethical succession”
+### 25.8 “E24 completes ethical succession”
 
-Contract resolves institutional authorization, not original coercion, prior-bearer dignity, relational repair, or future exit.
+The opening withholds the terms of Lin’s cooperation. Original coercion, prior-bearer dignity, relational repair and future exit would still matter even if the parties had agreed on succession.
 
 **Disposition:** reject complete-legitimation claim.
 
 ### 25.9 “Original Nice's suicide has one identifiable cause”
 
-Perfection pressure, Smile's death, Shang De, Fear contamination, grief, coercive labor, and identity collapse all matter. Exact weighting remains unresolvable from Season 1.
+Perfection pressure, Smile's death, Shang De, suspected Fear infection, grief, coercive labor, and identity collapse all matter. Exact weighting remains unresolvable from Season 1.
 
 **Disposition:** reject single-cause explanation; preserve multicausality and open final weighting.
 
@@ -1845,7 +1870,7 @@ Lin's mature self includes experience inside Nice, enjoyment of the role, inheri
 
 ### 25.11 “The cracked Nice proves reincarnation”
 
-The tournament securely separates Lin Ling and Nice as entrant identities, and supplemental direct viewing supports an Original-Nice-like cracked morphology. That does not establish what process produced the body, whether consciousness/memory are continuous, or whether the metaphysics are resurrection, reconstitution, reconstruction, duplication, or something else.
+The tournament securely separates Lin Ling and Nice as entrant identities, and C10 supports an Original-Nice-like cracked morphology. That does not establish what process produced the body, whether consciousness/memory are continuous, or whether the metaphysics are resurrection, reconstitution, reconstruction, duplication, or something else.
 
 **Disposition:** reject mechanism inflation. Preserve **apparent Original Nice reappearance** as the current bounded formulation.
 
@@ -1855,49 +1880,53 @@ The tournament securely separates Lin Ling and Nice as entrant identities, and s
 
 The following are high-value locators, not an exhaustive episode index. Program-relative time is included where the frozen episode reading supplies it. E21-E23 entries sometimes route through verified cue ranges or motion-audit source clips because those late episodes used supplemental video adjudication.
 
+Use LL1–11 for corrected attributions, the order of events and the native WEB clock (W). CN numbers refer to the local index and can span more than one utterance.
+
 | Topic | Locator | Evidence |
 |---|---|---|
-| Universal hero proposition / hidden labor context | `S01E01 | source 00:01:21.120–00:01:28.380 | program +00:00:27.620–+00:00:34.880 | CN 5–7` | Trust-era manifesto; everyone makes/can become heroes. |
-| Lin socially closed as ordinary | `S01E01 | source 00:02:15.750 | program +00:01:22.250 | CN 25` | boss defines Lin as unremarkable ordinary person. |
-| Original Nice suicide | `S01E01 | source approx. 00:04:10–00:05:20 | contact sheets 009–011` | signature-image bearer exits life; motive unresolved at E01. |
-| Institutional identity erasure | `S01E01 | source 00:05:34.500 | program +00:04:41.000 | CN 88` | `你是谁不重要`. |
-| Nice assignment | `S01E01 | source 00:06:37.880 | program +00:05:44.380 | CN 111` | `你就是奈斯了`. |
-| Lin's dispensability | `S01E01 | source 00:07:09.750 | program +00:06:16.250 | CN 119` | nobody cares whether Lin Ling lives or dies. |
-| Trust changes body | `S01E01 | source 00:07:21.120–00:07:53.000 | program +00:06:27.620–+00:06:59.500 | CN 124–132` | public identification becomes bodily substitution. |
-| Lin's factual denial / sincere admiration | `S01E01 | source 00:13:07.880–00:14:07.120 | program +00:12:14.380–+00:13:13.620 | CN 227–245` | truth becomes stronger romantic myth. |
-| Pre-role protective conviction | `S01E01 | source 00:18:59.250–00:20:04.620 | program +00:18:05.750–+00:19:11.120 | CN 317–337` | Lin recovers ordinary dream and protective intent. |
-| E01 Nice adoption | `S01E01 | source 00:21:11.120 | program +00:20:17.620 | CN 348` | `现在的我就是奈斯`. |
-| Moon detects substitution | `S01E02 | source 00:04:30.500 | program +00:03:37.250 | CN 25` | `你并不是奈斯`. |
-| Nice defined as brand | `S01E02 | source 00:04:57.000–00:05:02.250 | program +00:04:03.750–+00:04:09.000 | CN 33–35` | person becomes company's top brand, maintained at any cost. |
-| Moon rejects goddess/marriage role | `S01E02 | source 00:06:01.380–00:06:12.880 | program +00:05:08.130–+00:05:19.630 | CN 56–60` | private register and demand for freedom. |
-| “Why become him?” | `S01E02 | source 00:07:13.500 | program +00:06:20.250 | CN 77` | Moon questions total imitation. |
-| Moon as accessory | `S01E02 | source 00:08:13.000–00:08:16.380 | program +00:07:19.750–+00:07:23.130 | CN 92–93` | Trust and relationship role constrain movement. |
-| Private name exchange | `S01E02 | source 00:08:39.620–00:08:46.750 | program +00:07:46.370–+00:07:53.500 | CN 101–103` | Lin names himself; Moon values and uses the name. |
-| Hidden labor becomes recognition | `S01E02 | source 00:10:42.120–00:10:56.250 | program +00:09:48.870–+00:10:03.000 | CN 119–124` | Lin made Moon's advertisements; her public presence encouraged him. |
-| Wreck's displaced hero dream | `S01E02 | source approx. 00:17:20–00:18:00 | CN 209–225` | friendship/nemesis labor and embodied recognition of wrong bearer. |
-| Attachment plus farewell | `S01E02 | source 00:18:33.750–00:19:00.620 | program +00:17:40.500–+00:18:07.370 | CN 235–244` | happier days with Lin, but departure remains necessary. |
-| Restored mobility | `S01E02 | source 00:19:49.880–00:20:24.380 | program +00:18:56.630–+00:19:31.130 | CN 253–262` | public wishes redirected toward travel freedom. |
-| Negative freedom / heart direction | `S01E02 | source 00:20:36.750–00:20:47.000 | program +00:19:43.500–+00:19:53.750 | CN 265–267` | Moon knows what she refuses and asks Lin's direction. |
-| Firm Man gives practical permission | `S01E03 | source 00:21:30.250–00:21:55.750 | program +00:20:35.750–+00:21:01.250 | CN 258–270` | Lin says he is not Nice; Firm Man says be yourself. |
-| Herohood named as shackle | `S01E04 | source 00:04:49.620–00:04:59.880 | program +00:03:56.620–+00:04:06.880 | CN 37–42` | believers created appearance/power; Nice is a fetter one must bear. |
-| Managerial refusal | `S01E04 | source 00:09:58.500 | program +00:09:05.500 | CN 103` | `我並不是奈斯`. |
-| Boundary before complete self-knowledge | `S01E04 | source 00:10:18.250–00:10:38.620 | program +00:09:25.250–+00:09:45.620 | CN 105–111` | knows what he does not want; seeks genuine heroism. |
-| Public self-naming | `S01E04 | source 00:13:08.620–00:13:10.000 | program +00:12:15.620–+00:12:17.000 | CN 139–140` | `是一个普通人 / 我叫林凌`. |
-| Confession of complicity | `S01E04 | source 00:13:39.620–00:13:58.000 | program +00:12:46.620–+00:13:05.000 | CN 151–159` | inherited Trust, imitation, enjoyment, clinging, abandonment. |
-| Action before applause | `S01E04 | source 00:16:29.620–00:16:35.380 | program +00:15:36.620–+00:15:42.380 | CN 194–196` | no need for cheers; everyone can be hero. |
-| Positive relational direction | `S01E04 | source 00:16:48.250–00:17:01.250 | program +00:15:55.250–+00:16:08.250 | CN 200–204` | herohood not Nice/rank; person he would protect. |
-| Public reattribution | `S01E04 | source 00:18:29.380 | program +00:17:36.380 | CN 218` | first explicit public `加油啊林凌`. |
-| Trust returns around Lin | `S01E04 | source 00:20:05.750–00:21:25.500 | program +00:19:12.750–+00:20:32.500 | CN 231–245` | no formal alias needed; Lin reaches prior Nice Trust level and finds direction. |
-| Moon regains first-person space | `S01E04 | source 00:22:33.250 | program +00:21:40.250 | CN 257` | `我叫潇月卿`; island epilogue. |
-| Original Nice's authentic Smile lineage | `S01E21 | CN 109–118; commercial photoshoot sequence` | Smile teaches genuine smile; Nice identifies Smile as his hero. |
-| Shang De denies heroic telos | `S01E21 | post-photoshoot confrontation; Mandarin lines including 廉价的笑容 / 武器` | Nice defined as revenge instrument rather than hero. |
-| Nice's compromised protective choice | `S01E22 | motion audit clip source 00:05:40.368–00:11:25.378` | acts before clean winner; injects Liang, high-confidence protective motive, lacks omniscience. |
-| Smile death / Nice revenge | `S01E22 | motion audit clip source 00:13:56.885–00:18:43.324` | Liang kills Smile; Nice initiates grief-driven retaliation. |
-| Nice's bereavement / pendant | `S01E22 | motion audit clip source 00:21:33.532–00:22:56.199` | X retrieves pendant; Nice collapses into open grief. |
-| Fear infection and identity collapse | `S01E23 | motion audit clip source 00:18:55.712–00:23:31.042` | visible residue, `我是奈斯`, fear of Smile-like death, `害怕不再是英雄`, later `我是谁`. |
-| Fraud becomes authorized succession | `S01E24 | opening public-administration sequence, Movement I / §3.2` | Treeman formally contracts Lin and clears substitution scandal. |
-| Lin Ling / Nice dual entry | `S01E24 | VM-E24-13, tournament convergence` | E24 visual microsequence ledger separately foregrounds Lin Ling and Nice among entrants; linear succession model is insufficient. |
-| Cracked Original-Nice-like morphology | `S01E24 | tournament entrant sequence; supplemental direct-view observation, targeted AV packet pending` | apparent returned Nice body bears conspicuous crack-like marks; exact identity continuity and mechanism remain open. |
+| Universal hero proposition / hidden labor context | `S01E01 · source 00:01:21.120–00:01:28.380 · program +00:00:27.620–+00:00:34.880 · CN 5–7` | Trust-era manifesto; everyone makes/can become heroes. |
+| Lin socially closed as ordinary | `S01E01 · source 00:02:15.750 · program +00:01:22.250 · CN 25` | boss defines Lin as unremarkable ordinary person. |
+| Original Nice suicide | E01 W268–317, LL1 | Signature pose, step, fall and failure of the endorsement. Motive unresolved at E01. |
+| Institutional identity erasure | `S01E01 · source 00:05:34.500 · program +00:04:41.000 · CN 88` | `你是谁不重要`. |
+| Nice assignment | `S01E01 · source 00:06:37.880 · program +00:05:44.380 · CN 111` | `你就是奈斯了`. |
+| Lin's dispensability | E01 W412–432, LL2, CN 117–119 region | The passive `我怎么就被自杀了` and his manager's inference from a single reported view. |
+| Trust changes body | `S01E01 · source 00:07:21.120–00:07:53.000 · program +00:06:27.620–+00:06:59.500 · CN 124–132` | public identification becomes bodily substitution. |
+| Lin's factual denial / sincere admiration | `S01E01 · source 00:13:07.880–00:14:07.120 · program +00:12:14.380–+00:13:13.620 · CN 227–245` | truth becomes stronger romantic myth. |
+| Pre-role protective conviction | `S01E01 · source 00:18:59.250–00:20:04.620 · program +00:18:05.750–+00:19:11.120 · CN 317–337` | Lin recovers ordinary dream and protective intent. |
+| E01 Nice adoption | `S01E01 · source 00:21:11.120 · program +00:20:17.620 · CN 348` | `现在的我就是奈斯`. |
+| A recovery for Nice | E02 WEB W55.500, 57.000, 59.750, 61.500, [LL13](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items) | Two incidents. The public name carries the account across the substitution. |
+| Moon detects substitution | `S01E02 · source 00:04:30.500 · program +00:03:37.250 · CN 25` | `你并不是奈斯`. |
+| Nice defined as brand | `S01E02 · source 00:04:57.000–00:05:02.250 · program +00:04:03.750–+00:04:09.000 · CN 33–35` | person becomes company's top brand, maintained at any cost. |
+| Moon rejects goddess/marriage role | `S01E02 · source 00:06:01.380–00:06:12.880 · program +00:05:08.130–+00:05:19.630 · CN 56–60` | private register and demand for freedom. |
+| “Why become him?” | `S01E02 · source 00:07:13.500 · program +00:06:20.250 · CN 77` | Moon questions total imitation. |
+| Moon as accessory | `S01E02 · source 00:08:13.000–00:08:16.380 · program +00:07:19.750–+00:07:23.130 · CN 92–93` | Trust and relationship role constrain movement. |
+| Private name exchange | E02 W518–552, LL6 | Lin supplies his name. Moon prefers and uses it. |
+| Hidden labor becomes recognition | `S01E02 · source 00:10:42.120–00:10:56.250 · program +00:09:48.870–+00:10:03.000 · CN 119–124` | Lin made Moon's advertisements; her public presence encouraged him. |
+| Wreck's displaced hero dream | E02 W882–887, W917–921, W1026–1086, LL6 | Conversation, news of the death, then the fist and the friendship. |
+| Attachment plus farewell | `S01E02 · source 00:18:33.750–00:19:00.620 · program +00:17:40.500–+00:18:07.370 · CN 235–244` | happier days with Lin, but departure remains necessary. |
+| Restored mobility | `S01E02 · source 00:19:49.880–00:20:24.380 · program +00:18:56.630–+00:19:31.130 · CN 253–262` | public wishes redirected toward travel freedom. |
+| Negative freedom / heart direction | `S01E02 · source 00:20:36.750–00:20:47.000 · program +00:19:43.500–+00:19:53.750 · CN 265–267` | Moon knows what she refuses and asks Lin's direction. |
+| Firm Man gives practical permission | `S01E03 · source 00:21:30.250–00:21:55.750 · program +00:20:35.750–+00:21:01.250 · CN 258–270` | Lin says he is not Nice; Firm Man says be yourself. |
+| Herohood named as shackle | `S01E04 · source 00:04:49.620–00:04:59.880 · program +00:03:56.620–+00:04:06.880 · CN 37–42` | believers created appearance/power; Nice is a fetter one must bear. |
+| Managerial refusal | E04 W599.375, LL8 | `我并不是奈斯`. |
+| Two voices in the lift | E02 W1232–1239, E03 W1323–1333, E04 W618–640, LL6–8 | Xiao's boundary, then in E04 Lin's wish to be a real hero. |
+| Public self-naming | E04 W783–797, LL8 | `我叫林凌 / 是一个普通人`. Old CN 139–140 crosses a repetition. |
+| Confession of complicity | `S01E04 · source 00:13:39.620–00:13:58.000 · program +00:12:46.620–+00:13:05.000 · CN 151–159` | inherited Trust, imitation, enjoyment, clinging, abandonment. |
+| Action before applause | E04 W989–996, LL8 | No need for cheers. Written `为`, likely heard `给`. The shorter slogan. |
+| Positive relational direction | `S01E04 · source 00:16:48.250–00:17:01.250 · program +00:15:55.250–+00:16:08.250 · CN 200–204` | herohood not Nice/rank; person he would protect. |
+| Public reattribution | E04 W905–937, W1058–1113, W1263, LL8 | The question about the wedding, `加油啊林凌` from the tablet holder and later assent. |
+| Trust and direction | E04 W1202–1210, W1265–1290, LL8 | Name without hero title. Recovery reported. Answer to a dummy. |
+| Moon regains first-person space | E04 W1354, W1376–1470, LL9 | `我叫潇月卿`, a stranded traveler. The offer is interrupted. |
+| Original Nice names his idol | E21 W560–650, S7–9 | Smile teaches, Wreck questions, Nice names a childhood model |
+| Shang De claims his purpose | E21 W672–731, S9–10 | Grievance, two targets and replacement |
+| Lesson and intervention | E22 W327–564, S24–27 | Smile's first person, Nice's expression and premature injection |
+| Return and killing | E22 W623–661, W954–1040, S28–29, S36–38 | Two exposures, Liang's killing blow, Nice’s answer |
+| Bereavement and locket | E22 W1320–1378, S49–50 | Collapse before X's reach, apology specific to English SDH |
+| Exposure, identity and rooftop | E23 W1077–1114, W1254–1294, W1412–1485.917 and E24 W1135–1141. U27–28, U33, U36b–39, Z79–80 | Arms here, cheek after Smile's death. Denial, suspicion, appeal, collapse, pitch. |
+| Island return | E24 W1142–1147.542. Z80–81 and E04 LL9 | Very strong armour match. Probable assailant. Outcome open. |
+| News and corporate recovery | S01E24 WEB W63–89, 104–112.5. See C02 §6 | Separate death reports, justice promised to Xiao Yueqing and formal cooperation with Lin. No specified Nice contract. |
+| Lin Ling / Nice dual entry | `S01E24 · VM-E24-13, tournament convergence` | E24 visual microsequence ledger separately foregrounds Lin Ling and Nice among entrants; linear succession model is insufficient. |
+| Cracked Original-Nice-like morphology | S01E24 WEB W1334–1336.5 (C10). Compare the later FOCUS report (C11, SUB-08). | Visible fissures. Identity continuity and mechanism remain open. |
 
 ---
 
@@ -1925,7 +1954,7 @@ The following remain open after Season 1 and must not be resolved by specialist 
 
 ### Original Nice
 
-13. What is the exact interval from E23 to E01?
+13. How long between Shang De's refusal and the rooftop scene shared by E23 and E01?
 14. What final events occur between identity collapse and suicide?
 15. How did Xiao, Wreck, Juān jiě, and Shang De understand his condition during that interval?
 16. What was the unnamed “incident” as E01 understood it, and how does it map onto the later chain?
@@ -1960,7 +1989,7 @@ Lin Ling proves that an ordinary person can act with courage, interpret another 
 
 But the route through which he becomes visible is profoundly unjust. The institution responds to one bearer's death by declaring bearer identity irrelevant. It makes Lin valuable by replacing him, makes Xiao relationally useful by constraining her, makes Wreck productive by assigning antagonism, and makes public truth useful by converting it into romance or crisis content.
 
-Original Nice reveals the endpoint of that logic. He is not a hollow celebrity exposed by the existence of a more authentic substitute. He is a person whose genuine desire to become heroic is used to build the perfect hero image that later denies him any life outside it. He attempts compromised resistance, causes harm, grieves deeply, remains institutionally trapped, becomes contaminated by Fear, and finally loses the ability to answer the name that once gave him purpose.
+Original Nice reveals the endpoint of that logic. He is not a hollow celebrity exposed by the existence of a more authentic substitute. He is a person whose genuine desire to become heroic is used to build the perfect hero image that later denies him any life outside it. He attempts compromised resistance, causes harm, grieves deeply, remains institutionally trapped, thinks Fear has infected him, and finally loses the ability to answer the name that once gave him purpose.
 
 Lin and Original Nice therefore do not establish that one bearer is real and the other fake. They show two outcomes of socially authored identity:
 

@@ -1,0 +1,17 @@
+{
+  "series_id": "all-you-need-is-kill",
+  "stable_slug": "all-you-need-is-kill",
+  "canonical_title": "All You Need Is Kill",
+  "media": [
+    "LIGHT_NOVEL",
+    "MANGA"
+  ],
+  "repository_path": "series/all-you-need-is-kill/",
+  "canonical_entrypoint": "series/all-you-need-is-kill/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_ALL_YOU_NEED_IS_KILL_BOOTSTRAP_20261211",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese light-novel project for All You Need Is Kill, with its manga adaptation held as a separately gated lane, analyzing character development and directed relationships, any repetition of events through death and reset as the text establishes it, memory, foreknowledge and skill carried across repetitions, divergence, battle, war and military institutions, narration, Latin-script, loanword and military-term typography, and Japanese register as edition evidence without importing the live-action film or any other adaptation, translation or fan reference material."
+}

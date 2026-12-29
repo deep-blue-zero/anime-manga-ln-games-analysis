@@ -13,6 +13,10 @@ do_not_use_as_literary_evidence: true
 created: "2026-09-25"
 adoption_basis_commit: "a2a1ab9a5ecd0512a5ac460c1b79655af1bca0bd"
 source_boundary: "Japanese LN V01–V15 inspected; V01–V14 published/audited at preparation, V01–V06 verified on main; V15 content/publication separate; terminal authorized source."
+character_evaluation:
+  state: HOLD
+  reason: 'Analysis still in progress, as the owner confirmed on 2026-12-27'
+  release_when: 'The project records its analysis as complete, and the character files it revises are integrated'
 ---
 
 # Mushoku Tensei — current state and corpus map
@@ -91,6 +95,8 @@ Start with this entrypoint, then the governing [analytical method](00%20Framewor
 - [MT_VOLUME_READING_TEMPLATE](00%20Frameworks%20and%20Methods/MT_VOLUME_READING_TEMPLATE.md)
 
 The volume-reading and bootstrap documents are templates. The V01–V15 readings own their respective source observations; V01 owner approval and later execution under the continuing authorization remain distinct. Textual-history and discourse lanes remain unopened.
+
+For a newly authorized LN unit, use architecture §7, method §12 and template section M for the reading assignments, source review and contribution record. Architecture §10 routes portrait qualification to the character state and readiness ledger. V15 remains the terminal volume of the completed grant.
 
 ## Required day-one ledgers
 

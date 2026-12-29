@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 1
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 chronology, public-narrative, formal, personhood, institution, and claim authorities; canonical Phase-3 Specialists 06-16; motion audits and targeted audiovisual evidence where sequence or continuity matters
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 chronology, public-narrative, formal, personhood, institution, and claim authorities; canonical Phase-3 Specialists 06-16; motion audits and targeted audiovisual evidence where sequence or continuity matters, including E11–12 WEB QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001, E19–20 in TBHX-AV-E19-001 R1–30, and E21–22 in TBHX-AV-E21-001 S1–53. Current Mandarin WEB amendments in formal §21, E23 U1–40, E24 Z1–125. Early bulletins reviewed in LL13.
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-C01
@@ -84,6 +84,16 @@ governing_artifacts:
 - TRUST_FEAR_AND_POWER_MECHANICS_LEDGER.md
 - CHINESE_LANGUAGE_VOICE_AND_NAMING_LEDGER.md
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
+- TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md
+- TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md
 - TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md
 supporting_specialists:
@@ -102,12 +112,19 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-08-17
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 ---
 
 # Narrative Architecture, Chronology, Perspective, and Recontextualization
 
+> **Current reading · NAMES-2026-12-29Q.** Read §§18–19 and 45 with [the two news items](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items) and [13 §3](../01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#3-who-gets-the-news-first). The viewer can know more than the next audience to pass judgment.
+
+> **Earlier reading · AV-2026-12-28I.** Compare [formal §21](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Amend §§6, 13–14, 25–26 and 34–35 for Year 36, the overlapping rooftops, the date on the Commission feed and the position of the credits.
+
 ## 0. Authority, scope, and reading rule
+
+**Revision AV-2026-12-28H.** [S15–17, S20, S25–29, S32, S38–39 and S49–50](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) revise the order of disclosure, the two photographs and the limits of an inference about motive.
 
 This is the first Phase-4 system and thematic synthesis in the *To Be Hero X* V2 corpus. It asks how the season tells its story, not merely what happens in the reconstructed timeline.
 
@@ -119,6 +136,16 @@ Its governing rule is that two orders remain simultaneously authoritative:
 2. **Diegetic causal order** governs the best current reconstruction of when events occurred and how causes accumulated.
 
 A chronological rearrangement can be useful for causal study. It cannot replace the season's broadcast form without destroying part of the argument. The delayed disclosures, repeated events, changing focal positions, credits structures, and final causal montage are not packaging around the story. They are how the story makes viewers experience the same epistemic conditions that govern hero society.
+
+**Post-freeze revision (2026-10-25; `REVISE` tournament ordinal):** The latest present-line tournament is the **twenty-first**, correcting this synthesis's earlier twentieth-tournament references. The E04 native WEB countdown at `00:24:28.000` explicitly names `第21届` / `21ST HEROES TOURNAMENT`; E20's suspended twentieth tournament belongs to an earlier historical layer. The [E01–E04 handoff audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) and current chronology ledger carry the evidence route. This ordinal correction does not supply an exact Union-year date, change the argument about tournament commensuration, or alter any frozen episode reading or original completion checkpoint.
+
+**Post-freeze revision (2026-10-25; `REVISE` E15 naming and later provenance):** A-Sheng is already named in E15's opening mission account. The native WEB frame at `00:01:33.000` reads `阿生是我完成的第175项任务` (A-Sheng was Ghostblade's 175th completed assignment). The [E15–E16 handoff audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) records that witness. The sentence below therefore replaces “anonymous mission target” with the distinction between an early named target and his later, fuller family biography; E17 does not disclose his name for the first time.
+
+**Revision AV-2026-12-21A.** The two successions have a probable order (§6). Read the calendars against their bearers and the news against its sources (§§14, 17, 25–26). W denotes seconds from Mandarin WEB start. Use the [formal audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§16–18, E01–04 audit FM1–3, [E24 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6 and P2-CH-01–05 with `P2-CR-C01–08/C11`. These results revise current use of the prospective accounts.
+
+**Revision AV-2026-12-21A.1.** Qīng (`青`, Lucky Cyan) and Xia Qing (`夏晴`) are distinct. The naming crosswalk also governs the Commission and Treeman Group in this reading (NM-014, 019–020, 042, 068).
+
+**Revision AV-2026-12-21D.** For the missing years in Queen’s story read [QR1–2, 5–8 and 11](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) and P2-CR-C04/C08. In particular, E12 tells us the year of a past tournament through a viewer's question about the loser.
 
 The governing thesis is:
 
@@ -141,7 +168,7 @@ The recurring sequence is:
 -> `causal revision`
 -> `material consequences that cannot be undone by better knowledge`.
 
-Original Nice appears first as a perfect hero whose unexplained collapse initiates Lin's substitution. Only near the end does the season disclose Smile's importance, Shang De's Fear engineering, Liang's role, the A-Hu incident, and the short pre-E01 chain leading into the suicide. A-Sheng appears first as Ghostblade's anonymous mission target and only later as father, retired hero, caregiver, and center of a chosen family. A-Hu appears publicly as a singular local savior even though Xinya, the neighborhood, X, FOCUS, inherited Trust knowledge, and A-Hu himself all contribute.
+Original Nice appears first as a perfect hero whose unexplained collapse initiates Lin's substitution. Only near the end does the season disclose Smile's importance, Shang De's claim to have fashioned perfection with Fear, Liang's role, the A-Hu incident, and the return to the roof where Nice dies. A-Sheng is named in Ghostblade's E15 mission account before the E17 return supplies his fuller family biography as father, retired hero, caregiver, and center of a chosen family. A-Hu appears publicly as a singular local savior even though he has help from Xinya, the neighborhood and X. FOCUS claims a victory for the media.
 
 These are not three versions of the same twist. They are three demonstrations that **classification tends to arrive before provenance because institutions need usable categories faster than persons can be fully known**.
 
@@ -157,7 +184,7 @@ The season operates with at least two clocks.
 
 The first is the **broadcast clock**: E01 through E24 as encountered by the viewer. This clock controls mystery, sympathy, suspicion, thematic escalation, and the order in which institutions become intelligible.
 
-The second is the **diegetic clock**: Zero's pre-Association catastrophe; early institutional development; Union Years 16-39; the historical Lucky Cyan, Queen, Ghostblade, Luo Li, and Johnnies layers; the E21-E23 Original Nice/Smile/Liang/A-Hu chain; E01-E07 successor material; and the E24 tournament convergence.
+The second is the **diegetic clock**. The Downfall precedes the Commission. Decades of institutional history and overlapping lives intervene. Yang's succession probably precedes the ruins. The E21–23 Smile, Liang Long and A-Hu chain precedes the E01 suicide, Lin's succession and the E24 tournament convergence. One block of consecutive broadcasts, E01–07, thus contains two widely separated places in the story (§6).
 
 Neither clock is subordinate to the other. Diegetic order answers, "What happened before what?" Broadcast order answers, "What was the viewer permitted to think when judgment first became necessary?"
 
@@ -170,7 +197,7 @@ Four authorities then operate across those clocks:
 | Current claim authority | Mature wording, confidence, revisions, and protected unknowns | claim-revision ledger Part I |
 | Formal/narrative authority | How editing, montage, credits, screens, and perspective create meaning | formal and public-narrative ledgers |
 
-This architecture prevents a common retrospective error: using later knowledge to make early ambiguity look careless or obvious. E01's "unnamed prior incident" is not rewritten as though the viewer already knew Smile, Shang De's complete project, or the E23 contamination sequence. The later material revises the causal model while the frozen reading preserves the original epistemic situation.
+This architecture prevents a common retrospective error: using later knowledge to make early ambiguity look careless or obvious. E01's "unnamed prior incident" is not rewritten as though the viewer already knew Smile, Shang De's complete project, or the E23 exposure. The later material revises the causal model while the frozen reading preserves the original epistemic situation.
 
 **SP01-02 - Broadcast order and diegetic order are coequal analytical authorities because one reconstructs causation while the other reconstructs the conditions under which judgment became socially and narratively possible.**
 
@@ -184,9 +211,9 @@ The viewer first meets Lin while he is being forced into another man's public id
 
 The viewer first encounters God Eye as someone exposing a genuine fraud. The episode then shows that accurate exposure can still seize authorship from the person whose identity is at stake. The truth of the facts does not settle the ethics of disclosure.
 
-The viewer first sees Ghostblade's 175th mission through professional silence and target abstraction. E17 later restores the biography that the assassin's code excluded. The audience experiences how easily a completed mission becomes morally manageable when the target is not allowed to appear as father, caregiver, and relational center.
+The viewer first sees Ghostblade's 175th mission through A-Sheng’s broken appeal, Wang Yi’s assured account and a file accusing A-Sheng of disclosure. E17 later restores the biography that the assassin's code excluded. The audience experiences how easily a completed mission becomes morally manageable when the target is not allowed to appear as father, caregiver, and relational center.
 
-The viewer first sees Liang confront a corrupted Smile through a public emergency frame. Later and adjacent evidence restores the provocation, the Fear injection, the damage-return rule, the family wound, and the causal participation of multiple agents. Liang really stops a danger. The visible hero story is still ethically incomplete.
+E22 lets the viewer get ahead of the witnesses. The provocation with the photograph, the injection, Liang's account of his power and the sight of the Fear on both Nice and Smile all precede the first cries at the rail. It takes a spectator only seconds to sort hero from monster. For the viewer there is the harder question of how either came to occupy the part (E21 W1179–1211, E22 W510–661 and W765–777, S17, S27–29, S32).
 
 The season thus makes information distribution part of moral form. A viewer's judgment may be reasonable at one boundary and inadequate at a later one. Mature interpretation requires the ability to say both.
 
@@ -219,7 +246,7 @@ E01 begins with a heroic manifesto and spectacular action before revealing that 
 
 E02 then changes focal depth. Xiao Yueqing recognizes the discontinuity. Her private relation exposes what the public couple image conceals, while her own "goddess" role proves that supporting persons can also be captured by the central brand.
 
-E03 shifts to Firm Man and Mad Wolf. A situational act of courage becomes monumentalized into an ontology: the hero who never falls. The red scarf and Wolf Girl preserve a relational origin excluded by the statue and slogan.
+E03 shifts to Firm Man and Wolf Girl. A situational act of courage becomes monumentalized into an ontology: the hero who never falls. The red scarf and Wolf Girl preserve a relational origin excluded by the statue and slogan.
 
 E04 makes exposure itself the problem. God Eye reveals true facts, but Lin's confession is ethically different because Lin supplies chronology, complicity, refusal, and subsequent action. Public attribution begins moving from Nice to Lin.
 
@@ -240,19 +267,25 @@ Later arcs vary the template rather than repeat it mechanically.
 
 The E-Soul arc changes the temporal problem from substitution to succession.
 
-Yang Cheng performs heroism before he possesses public Trust. Pomelo/Youzi recognizes conduct before rank. Xia Qing and Shang Chao provide two different channels of legibility: personal testimony and socio-technical support. The veteran E-Soul remains sincere, which prevents the succession from becoming a simple false-old/true-new reversal.
+Yang Cheng performs heroism before he possesses public Trust. Yòuzi (Pomelo) recognizes conduct before rank. Xia Qing and Shang Chao provide two different channels of legibility: personal testimony and socio-technical support. The veteran E-Soul remains sincere, which prevents the succession from becoming a simple false-old/true-new reversal.
 
-The narrative then converts inheritance into public contest. MG, True Eye, staged conflict, scandal, equipment, and audience judgment all participate. The visible duel is real, but the conditions under which it becomes necessary are engineered.
+The narrative then converts inheritance into public contest. MG, Qishi, an allegation of staging, scandal, equipment, and audience judgment all participate. The visible duel is real, but the conditions under which it becomes necessary are engineered.
 
 This matters for chronology because the hero office carries history across bearers. E24 later places E-Soul inside the founding memory of Zero's defeat. The role therefore exists on at least three temporal levels:
 
-- ancient or founding heroic memory;
+- founding heroic memory;
 - the veteran bearer before Yang;
 - Yang's current succession.
 
+The third level has a consequence for the order of the first two arcs. Compare Yang's suit in the tower and his adviser with E19. The credit for 魂电 at E19 W1400.5 matches 杨澄 in E05 and E07. The voice offering to bury Ghostblade with the others at E19 W1277–1283 belongs very probably to the successor. Original Nice is still operating at the ruins. If we took the E07 victory to follow Lin's confession, we would have to posit a further change of bearer or abandon this identification. The series first shows us a succession someone tries to hide. Only later do we see an earlier one staged for maximum exposure (formal §18.8).
+
 The source does not resolve every bearer identity. It uses the recurrence to ask whether a role can preserve practice and provenance without claiming that every bearer is interchangeable.
 
-Broadcast order makes Yang's inheritance legible before the founding history arrives. The late revelation strengthens the role's historical weight without retroactively proving that institutional continuity is automatically legitimate.
+Apply the same caution to a memory. The lowered eyes, confession account and offer of seats recur inside Yang's experience of the duel (E07 W1192–1203). He can remember a scene already imagined in E05 W869–885 on the basis of what Xia said. The attribution of a remembered voice to Shang by comparison with the earlier sound does not put Yang at the original offer. The reprise permits shame or jealousy. It cannot measure how long he had to save his friend (formal §§17.4, 18.4).
+
+The viewer has more of the founding account at the duel than may first be apparent. At W985.708 the promotion credits the Downfall blow against Zero to E-Soul. A threat from the past becomes an invitation to insist on a repeat performance. E24 gives this pitch an official history. The name's reported 34 years and the advertised 37 years of disuse of the move need not track a single career.
+
+The recruitment notice goes further (formal §21.4). E-Soul is billed as the first to claim X and the anniversary marks his first ascent. The publicity can put his rise in the year of the first tournament without supplying its result. Even the venue joins the events. Look at the opening in the star at W849 in E07 and W1035.500 in E24. The place where the public can be asked to predict a winner is the place where a warning against excess trust is heard (formal §21.10 and Z67).
 
 ---
 
@@ -260,18 +293,20 @@ Broadcast order makes Yang's inheritance legible before the founding history arr
 
 Lucky Cyan's arc uses a different relation between chronology and public story.
 
-The air disaster comes first as traumatic origin and suppressed report. Liu Zhen hides the surviving child. The orphanage transforms Qings gift into a sacred public function. Luo helps create an escape and a musical relation. DOS later turns the self-authored musical life into a viable public career.
+The air disaster comes first as traumatic origin and suppressed report. Liu Zhen hides the surviving child. The orphanage transforms Qīng’s gift into a sacred public function. Luo helps create an escape and a musical relation. DOS later turns the self-authored musical life into a viable public career.
 
-The crisis in E10 depends on a false causal connection built from real fragments. Qing survived. Others died. Misfortune appears around her. The rumor does not invent every fact; it organizes correlation into a moral law. Fear then helps make the law self-confirming.
+The chronological consequence of a few frames down in a corner is considerable. E08 names Division and Vortex in an accusation (W407.875). E18 reports the latter's death. Only E24 puts a whole aircraft in the picture with him, W1167.750–.833. This goes well beyond a cut from one story to another while leaving the cause of the damage open. The passengers and the hands that raise Qīng then appear in the reverse of the order at the end of E10 (Z84–86).
 
-The flight recorder reverses the public trajectory not by revealing that the crash never happened, but by restoring the passengers as active persons who urged Qing to live. It changes the causal and relational meaning of survival.
+The crisis in E10 depends on a false causal connection built from real fragments. Qīng survived. Others died. Misfortune appears around her. The rumor does not invent every fact; it organizes correlation into a moral law. Fear then helps make the law self-confirming.
+
+The flight recorder reverses the public trajectory not by revealing that the crash never happened, but by restoring the passengers as active persons who urged Qīng to live. It changes the causal and relational meaning of survival.
 
 This is a model of recontextualization rather than simple correction:
 
 - the visible event remains;
 - the earlier public story produced real Fear and violence;
 - the recovered evidence restores agency to the dead;
-- Qing can answer inherited hope rather than merely serve it.
+- Qīng can answer inherited hope rather than merely serve it.
 
 The arc makes material objects into temporal witnesses. The recorder carries a past relation into a public present where the original speakers can no longer defend themselves.
 
@@ -285,11 +320,13 @@ Queen's arc is structured as long history before immediate crisis.
 
 E11 moves through education, public doctrine, hero-system entry, FOMO development, Bowa's precedent, and the eighteenth tournament. It is not one present-tense episode. It shows how a political theory emerges from biography and institutional change.
 
-The unknown challenger then defeats Queen and becomes X before the system can explain who the bearer is. E12 begins with the media storm and Bowa's causally overconfident interpretation. Queen's private collapse follows, then Liu Zhen's confession, Qing's song, and Queen's return to action.
+But the pledge is visible earlier. At E08 W885.75, while attending to a child, a viewer can read what Queen plans for the Trust system. At E11 W357.5 an audience gets to hear it clearly. At E13 W172.75 it is the opening of that address, the date card and a child's response that matter. The order here is one of changing emphasis, with a viewer's missed discovery built in as a possibility (formal §18.7).
 
-The architecture matters because Queen's recovery does not restore the earlier self. The later relation with Qing creates internal plurality after the narrative has shown the failure of solitary mastery.
+Queen expects Bowa and gets a stranger. The name X circulates even as Micky reports that he cannot find a civil identity. An arm comes up in a dark room. Queen is trying to do something about television. In E12 the same defeat has caught up with her on her phone. There is a date in a question at her expense. E11 calls the fight the eighteenth final. The post that questions her preparation puts the stranger’s victory in Year 36 (E11 W1180.750, E12 W67.500). Queen will have to live with a story about a moment out of which the decisive act itself has gone missing.
 
-The E11 targeted audiovisual evidence adds duration and bodily contraction to the defeat's significance. It does not prove Queen's political diagnosis false. It shows that the encounter reaches beneath doctrine into the survival strategy by which competence had become safety.
+At the end of E11 Bowa has found out whose daughter Queen is. It takes E12 for us to see what she does with this discovery. The cut from a dossier to Bowa’s certainty about a plot makes a striking contrast with Queen lifting her head in stages as people come to her door. The cut leaves the time it took Bowa to reach that conviction open. Liu Zhen tells his daughter about the crash. Then Queen visits Qīng. We can put the conversation at the office in this sequence. The earlier hearing of the song is harder to place.
+
+There is a second piece of bad timing. Year 38, a printed eve, a friend talking about a couple of days, the attack. Queen wakes in hospital anxious to compete. She repeats her intention to go. The newsreader is talking about **last week**. She lifts her face, then moves toward the television as he reports the result. Take the pairing of the earlier defeat with a post and the later injury with this news bulletin seriously. The edit twice sets an audience’s ready account against Queen’s difficulty taking it in. Which words she hears in the ward remains open (QR8 and QR11).
 
 Chronology and perspective therefore converge: the long historical account explains why an apparently brief tournament loss has such disproportionate force.
 
@@ -299,11 +336,11 @@ Chronology and perspective therefore converge: the long historical account expla
 
 Luo Li's introduction makes evidentiary sequence explicit.
 
-Her appearance is repeatedly read before her engineering, strength, or intent. The almost-haircut dramatizes the demand that she erase something she likes in order to become legible as competent. Her self-designed hero persona changes the order of public reading: action and technical capability can arrive before facial stereotype.
+It is quite possible for the evidence to come first and still lose. At the gym four spectators have had time to see her exercise. Only after the hair comes down do we get the question of whether she could do it and the insert of the falling number. The film makes the same demand of us a little later. Which of two declarations did her mother keep? It sounds like the one made at her request (E13 W42–70, W194–241, [RL1–2](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)). We have just seen a child declare an ambition and a mother discover a way to replay it as often as she likes.
 
-E14 then tests the counter-image in practice. The suit does not simply reveal a hidden authentic self. It is a designed interface that allows Luo Li to contest the evidentiary order imposed upon her.
+There are productive returns too. At the mirror Luo Li claims both strength and beauty. At the bench the second version is a thank you to Nuonuo. In the warehouse, a challenge to one man in a bar comes back as a challenge to everyone prejudiced against them. The challenge in storage actually plays again in E14 (W197). Its echoes are harder to place. Listen as Nuonuo goes through a door alone and then makes the argument for her friend's heroism. To whom do those words now belong? (RL3, 7, 9, 11, 14, 25.)
 
-The arc also introduces Project Zero, DJ Shindig, Glimmer Lab, and extraterrestrial material. A personal question of gendered legibility becomes connected to research institutions and the broader Trust/Fear system.
+Compare the fate of a piece of scrap. By E14 W1291 a scientist can tell a small group of officials about an alien ship. The sequence that permits us to connect the two also lets us notice how much has dropped out on the way. Where is the work of either girl in the account of the discovery? Where in the exchange over the glove did we see proof of its full reach? The audience of the second report has institutional standing to approve a survey and strikingly little opportunity to see the evidence we have seen (RL7, 24–27).
 
 The narrative lesson is formal as well as thematic:
 
@@ -321,7 +358,9 @@ E13-E14 introduce the watcher, Glimmer Lab, and the current crisis largely throu
 
 The second perspective does not reveal that the first was false. It changes what the same movements mean.
 
-- Surveillance that looked like unknown threat becomes paternal observation without participation.
+At the end of E15 Wang Yi interrupts. A hand on Yan Mo's shoulder takes the offer away from him before he has had time to make it. At the beginning of the next expedition account some of the very same sound joins the constraint on personnel almost directly to acceptance. Without that hand there would still be good grounds to call Wang Yi discreet. There would be much less reason to credit him with volunteering (E15 W1355–1376, E16 W198–215, [G12](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md)).
+
+- Wang Yi is one watcher and the probable caller. The shape at E15 W899.458 may already belong to the rabbit suit. Leave the question of additional watchers open (G9–11).
 - The notebook becomes a trace that differs from hidden watching because it can be encountered and interpreted.
 - Ghostblade's silence shifts from cool professional image to childhood refuge, marketable persona, ethical non-knowledge, failed family communication, and eventually bounded refusal.
 - The expedition is both legitimate research and an environment that creates assassination opportunities.
@@ -334,11 +373,11 @@ This repeated-event form is not a contest among equally incompatible memories. I
 
 ## 11. E17-E18: kinship before classification
 
-A-Sheng's death is first presented as a completed mission. E17 then travels backward and outward to reveal the household that the mission destroyed.
+E15 supplied the plea, the name, the number of the assignment and the accusation. E17 delays the revelation of who is in the case. The choice of a parent follows, the naming of a child, the attempt to get him to do chores. Then Little Johnny, full of suspicions, puts his hand on the face Wang Yi held still (E15 W69–94 and W328–331, E17 W359–481 and W1199–1201, G1, G5, [J3–4, J7](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md)).
 
 The episode gives Big Johnny ordinary family life before giving institutions a stable scientific category for him. Little Johnny calls him son before species, legality, mechanics, or public safety are resolved. The village later encounters real danger, but the earlier domestic chronology prevents danger from becoming the whole ontology.
 
-E18 returns to the transformed body and public response. Vortex's rank-one force fails. Little Johnny reaches Big Johnny through shared family grief. The public immediately translates the relation into a possible summoning or control ability, and FOMO converts the event into a career route.
+Vortex can stop the falling stones. His attempt to make Big Johnny disappear leaves him facing the creature again. Little Johnny reaches Big Johnny with a lesson in grief that sounds in two voices. On the news, viewers have to infer the nature of the victory from an excerpt that leaves out the lesson. They have a potential summoner on their hands. The boy has found a route back to the man who may know something about his father's death (J8–12).
 
 The sequence demonstrates a recurring narrative movement:
 
@@ -349,15 +388,17 @@ The sequence demonstrates a recurring narrative movement:
 
 The public account is not wholly fabricated. Little Johnny does de-escalate Big Johnny. The error is to make a relational history disappear into a power label.
 
+The two tellings of the telephone call test the spectator’s readiness to supply an explanation. The walk to the door and the acknowledgment come before the audience hears what Micky has to tell the official. When the office comes into view, pieces of the very same speech have been spaced differently. To fill in the earlier pause with all the later words would give Luo Tong a quite unwarranted chance to overhear them (E18 W664–696 and W896–944, J14).
+
 ---
 
 ## 12. E19-E20: convergence without homogenization
 
-E19 and E20 draw multiple arcs into the same causal zone: Queen and Qing, Ghostblade and the Johnnies, Luo Li and Luo Tong, Yan Mo, the research team, Original Nice, and the ruins.
+E19 and E20 draw multiple arcs into the same causal zone: Queen and Qīng, Ghostblade and the Johnnies, Luo Li and Luo Tong, Yan Mo, the research team, Original Nice, and the ruins.
 
-Crosscutting makes simultaneous or adjacent pressures comparable without proving identical mechanisms. Luo Li and Big Johnny enter formally parallel rage escalations, but the source does not establish one shared transformation equation. Queen and Qing later provide differentiated containment and restoration rather than one singular rescue.
+Crosscutting makes simultaneous or adjacent pressures comparable without proving identical mechanisms. Luo Li and Big Johnny enter formally parallel rage escalations, but the source does not establish one shared transformation equation. Queen's restraint of the fighters overlaps Qīng's search and work of shelter (R22–23).
 
-E20's credits extend the convergence across time. The sequence includes mourning, hospital care, career withdrawal, public reassurance, merchandise, ranking changes, tournament delay, X continuity, and hidden conspiracy. These images do not occur on one uninterrupted evening.
+E20's credits extend the convergence across time. The sequence includes mourning, hospital care, withdrawal from MG, public reassurance, merchandise, ranking changes, a report of suspension, X continuity, and hidden conspiracy. These images do not occur on one uninterrupted evening.
 
 The formal achievement is that the season can produce system-level consequence without erasing local histories. Each arc enters the shared crisis with different wounds, institutions, bodies, and relations. Convergence means causal contact, not thematic identity.
 
@@ -369,23 +410,25 @@ The formal achievement is that the season can produce system-level consequence w
 
 The most consequential chronological revision occurs near the end.
 
-E21-E23 belong causally before E01 even though they are broadcast after most of the season. They reveal:
+E21–23 recover the causes of the E01 opening. They reach as far as the roof itself. The disclosures include
 
 - X and Smile's private friendship;
-- Smile's family wound and pendant;
+- Smile's family wound and the paired lockets,
 - Liang's recruitment and punitive formation;
 - Shang De's weaponization of Original Nice;
 - the Smile/Liang/Nice confrontation;
 - Smile's corruption and death;
-- Nice's retaliation;
+- Nice's apparent retaliation,
 - X's intervention;
 - A-Hu's local hero formation;
-- Tree Man coercion;
-- visible Fear contamination and Nice's accelerating identity collapse.
+- coercion by Treeman Group;
+- material on Nice's arms, his suspicion of infection and his accelerating identity collapse.
 
 E01 is therefore not the beginning of Original Nice's tragedy. It is the point at which the tragedy becomes publicly and institutionally actionable through death and substitution.
 
 The delayed placement has an ethical effect. The viewer spends most of the season treating Original Nice as absent predecessor, failed ideal, and cause of Lin's coercion. The late episodes restore him as a person with friendship, aspiration, fear, compromised agency, and cumulative wounds without erasing the harm done through the Nice system.
+
+U38–39 locate the join beyond the last words of the appeal to Shang De. A final passage into depth accompanied by X's signature sound. No visible operator. Probably Nice's question over Lin's face. The stutter of a pitch about housing matches E01 at a fixed delay through ten successive sound tests. In E23 W1482.458 the face dissolving above the city leaves room for the likeness on the screen and a tiny caped figure on the rim **at once**. High confidence that it is Nice up there. His first descent brings him to Lin. The fatal step is still to come. The dissolve withholds the journey from the refusal to the roof.
 
 This is the season's strongest demonstration that retrospective sympathy need not become absolution.
 
@@ -397,9 +440,9 @@ This is the season's strongest demonstration that retrospective sympathy need no
 
 E24 is not another trip backward. It is the latest secure Season-1 diegetic point.
 
-The episode begins by showing public society metabolize the preceding tragedies. Original Nice's death becomes Tree Man's moral asset. Lin's substitution becomes legalized succession. Smile's death and Liang's violence become an arbitration and rank result. The top ten are finalized.
+Two faces suffer the same graphic treatment in the opening. They have different reports. Nice's suicide and Xiao Yueqing's reported death after an island attack arrive in quick succession. Shang De promises justice for her. A shift in the fraud story accompanies Lin's formal cooperation with Treeman. The image of a hand rubbing a logo clean is wonderfully precise about the immediate beneficiary while leaving legal status open. Approval of Liang in third place follows doubt about the killing. Ten entrants are announced, with news of replacement still to come (E24 W62–132 and W1346.417, E24 audit §6 and SUB-08).
 
-Civilian X then appears inside ordinary labor, helping maintain the infrastructure of the spectacle in which public X will compete. A-Hu enters the anti-X logic, the institutions attempt preventive murder, and X responds by exposing the managed hero order and the forbidden Zero history.
+Civilian X appears among workers preparing for the spectacle. No precise division of labour given. The alarm at seven frees him to go home. The pursuit by night crowds people out of the streets just as some of them want to go home too (Z3–5, Z46). A-Hu enters a campaign against X. Three notices to hunt X down and kill him reach three devices. One phone lies beside a sleeping woman (Z37). X takes the dog into an argument about where hero government began.
 
 The final movements do three things at once:
 
@@ -407,7 +450,7 @@ The final movements do three things at once:
 2. reveal the founding history behind the institutions governing every arc;
 3. convert the apparent anthology into an explicit causal network through dominoes, seeds, Trust, and Fear.
 
-The night-before-to-tournament transition contains a temporal/spatial discontinuity. Season 1 does not prove conventional time travel. The tournament opening remains the latest secure point.
+A post at 23:03 calls the competition tomorrow. Replies at the tournament show 07:59 and the watch then shows 08:00 (Z46, Z107, Z111). A day boundary is a very good reading of the passage from pursuit to competition. How they crossed it is open. A falling dog, a crack and nineteen pictures of graphic transit give physical continuity over what could have been hours (Z92).
 
 ---
 
@@ -463,38 +506,44 @@ A late disclosure can be compatible with earlier evidence, can narrow an earlier
 
 The principal late revelations generally operate through omitted context:
 
-- E15 gives A-Sheng as mission 175; E17 restores the family biography.
+- E15 gives A-Sheng as mission 175 under a charge of disclosure. E17 restores the family biography.
 - E11 gives a mysterious X; E21-E24 reveal the private worker, friendship, power, and political conflict.
 - E01 gives Nice's death and an unnamed prior incident; E21-E23 restore the pre-E01 causal chain.
 - public history gives Demon King Zero; E24 restores Zero as first hero without denying the tyranny.
 
 The earlier statements remain locally true at a narrower level. The problem was their totalization.
 
-Where the corpus does identify correction, it says so explicitly. The E24 coda is no longer treated as a settled later epilogue. The night-to-tournament discontinuity is no longer promoted as conventional time travel. Nice's E22 wound and E23 visible contamination are separated rather than compressed into one infection moment.
+Where the corpus does identify correction, it says so explicitly. The E24 coda is no longer treated as a settled later epilogue. The night-to-tournament discontinuity is no longer promoted as conventional time travel. E22 and E23 show different exposures for Nice. Whether or when Fear infects him remains open.
+
+Consider a genuine difficulty. The résumé at E03 W292.5 locates the rescue in District 27. E11 W1066.5–1073 has the words and television text for District 41 over the familiar sight of a man under a beam with a little girl. The conflicting readings survive source review. We may have two fires or an error in one of the accounts of the same rescue. The latter is more likely. Nor does a contradiction on the screen by itself tell us that someone in the story is lying (FM1–2).
 
 **SP01-08 - The mature distinction is not reveal versus retcon, but preserve, strengthen, revise, downgrade, reject, or leave open according to whether later evidence supplements, narrows, or contradicts the earlier source-secure claim.**
 
 ---
 
-## 18. Public classification before provenance
+<a id="18-public-classification-before-provenance"></a>
 
-`P2-CR-C11` names the most recurrent broadcast pattern: the viewer encounters public classification before provenance.
+## 18. When is the viewer in a position to judge?
 
-Representative cases include:
+[C11](../../02%20V2%20Longitudinal%20Ledgers/CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#72-broadcast-order-chronology-and-retrospective-structure) describes a recurrent experience of being given a classification and having to wait for its grounds. Consider the FOCUS report in E02. The name Smile should mean something to anyone who cares about Nice. The viewer can miss it. E11 likewise assumes an interest in a new hero from MG whose name will mean far more in E21. This is one way of making a public world feel inhabited. It has its own news even when the viewer has no way of knowing why it matters ([E02 W55.500–61.500 and E11 W1058.500–1065.875](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items)).
 
-| First classification | Later provenance | Result of revision |
+The same newscast can reverse the advantage. Anyone who saw Lin take the part in E01 has excellent grounds for doubting the recovery the public is invited to celebrate in E02. The question shifts from what the news has left out to how so many people can go on acting on it. In E22 and E23 the series gives that advantage to the viewer again.
+
+Read each pair across. The order in the episode varies.
+
+| Public account or image | Evidence bearing on it | What the order changes |
 |---|---|---|
-| Nice continues | Original Nice died; Lin was coerced into substitution | office continuity becomes identity violence and later contested succession |
+| Nice has recovered | Lin has already taken the role. The part played by Smile in the dead man’s distress is largely still to come. | Ahead of the report on identity, behind on the history of the loss. |
 | Firm Man never falls | one situational rescue, a girl's contribution, and a man who wants rest | heroic fact remains; total ontology fails |
 | E-Soul is a brand contested by two bearers | acting, equipment, testimony, death, institutional pressure, and historical role | inheritance becomes covenant rather than essence |
 | Lucky Cyan is sacred luck or dangerous jinx | childhood play, exploitation, Luo, crash testimony, and public rumor | utility and personhood are separated |
 | Ghostblade is silent lethal mastery | sensory refuge, market capture, non-knowledge, failed family communication | professional image becomes morally and relationally ambivalent |
-| Big Johnny is monster/summon/research object | ordinary family life and reciprocal protection | danger remains; category ceases to exhaust personhood |
-| Dragon Boy defeated a Fear monster | provocation, Fear injection, damage return, family wound, public crop | protection remains real; heroic legitimacy becomes contested |
-| A-Hu saved the neighborhood alone | distributed neighborhood action and anonymous X | rank rests on protective misattribution |
-| Demon King Zero was external evil | first hero made god through Trust | institutional origin myth becomes selective causal falsification |
+| hero duo, father and son | household, reciprocal protection, public speculation about summoning and research interest | danger persists alongside an obligation to recognize kinship |
+| Liang stops a monster | E02 and E11 supply separate names. E21–22 supply the provocation and the return of harm before the verdict at the rail or clearance in E24. | The viewer knows enough to question the reward even while recognizing the danger. |
+| A-Hu gets sole credit | Xinya, the neighbours and X have already helped by the time the reporter asks. A-Hu’s knowledge of X gains further definition in E24. | The hard question is why a witness with better information might defend this version ([U34](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md#u34--who-saved-the-neighborhood)–36). |
+| Demon King Zero as founding enemy | E24 sets the first hero and the making of a god beside the defeat ([Z59](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#z59--the-first-hero)–67). | Earlier invocations of the victory can be tested against what the founding account itself discloses. |
 
-The architecture trains the viewer to ask not only "Is the label true?" but "What history had to disappear for the label to become sufficient?"
+What could a given listener correct at the time? Even a viewer who knows whose face Lin is wearing can spend much of the season taking the job of Nice for a chance someone else was lucky to have.
 
 ---
 
@@ -502,7 +551,7 @@ The architecture trains the viewer to ask not only "Is the label true?" but "Wha
 
 The season frequently presents irreversible consequence before disclosing the antecedent chain.
 
-Original Nice is dead before the viewer knows Smile's relation to him. A-Sheng is already dead before the household history appears. Qings public identity is already powerful before the crash recorder restores the passengers' agency. Liang is already positioned as a top hero before the full moral architecture of Smile's death is administratively resolved. The Commission already exists before the source reveals the catastrophe it was built to contain.
+Original Nice is dead before the viewer knows Smile's relation to him. A-Sheng is already dead before the household history appears. Qīng’s public identity is already powerful before the crash recorder restores the passengers' agency. Liang is already in the news before his recruitment is shown. His clearance for third place comes later still. The Commission already exists before the source reveals the catastrophe it was built to contain.
 
 This sequence does more than create mystery. It blocks the fantasy that better knowledge always arrives in time to prevent harm.
 
@@ -510,7 +559,7 @@ By the time provenance returns:
 
 - the person may be dead;
 - the brand may have moved to a successor;
-- the institution may have legalized the outcome;
+- the institution may have endorsed the outcome;
 - the public may have generated Trust or Fear;
 - the relationship may no longer be repairable;
 - the historical narrative may have become constitutional common sense.
@@ -528,9 +577,9 @@ Hero ranks, contracts, mission numbers, arbitration outcomes, office identities,
 Examples:
 
 - "mission 175" is administratively complete before A-Sheng becomes legible as father and caregiver;
-- Lin's contract clears the fraud scandal without undoing the coercive substitution;
+- the report of Lin's cooperation gives Treeman a public recovery without undoing the substitution,
 - Liang's rank-three approval turns a distributed catastrophe into a usable tournament fact;
-- A-Hu's rank-eight status stabilizes a causal story that omits most contributors;
+- Shang De can use A-Hu's eighth place against Nice without ever accounting for the work that made it possible,
 - Demon King Zero gives the Commission a clean founding enemy while hiding that hero worship produced him.
 
 The narrative does not say administrative facts are fake. It shows that they are **low-resolution forms of collective action**. They become unjust when their usability depends on excluding the people capable of answering them.
@@ -552,7 +601,7 @@ A perspective determines:
 
 The Luo Li/Ghostblade overlap demonstrates this. A research-space perspective emphasizes technical hazard, surveillance, and institutional experiment. The family perspective emphasizes paternal absence, observation without participation, and the same incident as a test of communication. Neither can replace the other.
 
-The public Smile/Liang view captures a real emergency. The private and retrospective view captures the hidden production of that emergency. The public view is not useless because it is incomplete; the private view is not omniscient because it is intimate.
+The public view catches a real emergency. The people asking what is keeping Nice from helping are seeing someone they have only just noticed. The viewer has already seen him hurt and has reason to believe that he tried to help before they saw him. Even the film withholds the instant the spray reached Smile (E22 S29, S32).
 
 **SP01-09 - Perspective is a causal evidence filter: what a character, public, or institution can see determines not only interpretation but which actions become available and socially legitimate.**
 
@@ -564,7 +613,7 @@ The season resists a simple hierarchy in which private memory always defeats pub
 
 Private accounts may preserve intimacy and provenance. They may also be mistaken, projective, self-protective, or coercive.
 
-Bowa interprets unresolved evidence through a grievance structure and converts suspicion into certainty. Shang De knows private causes that the public does not, but uses that knowledge to engineer Original Nice. Yan Mo possesses suppressed historical knowledge and turns it into a restoration/cultivation project. X's history-space is powerful testimony, yet it is authored through X's world-state capacity and does not become a neutral archive merely because the Commission lied.
+Bowa interprets unresolved evidence through a grievance structure and converts suspicion into certainty. Shang De knows private causes that the public does not, but uses that knowledge to direct Original Nice. Yan Mo possesses suppressed historical knowledge and turns it into a restoration/cultivation project. X's history-space is powerful testimony, yet it is authored through X's world-state capacity and does not become a neutral archive merely because the Commission lied.
 
 The mature hierarchy is therefore evidentiary rather than spatial:
 
@@ -582,7 +631,7 @@ The strongest accounts are provenance-rich, answerable, and open to correction b
 
 The season often moves history through objects rather than omniscient exposition.
 
-The red scarf reconnects Firm Man's public myth to the rescued girl and the situational origin of courage. Qings guitar carries Luo, work, music, and relational self-authorship into later public life. The flight recorder restores the passengers' voices. Ghostblade's notebook gives Nuonuo a trace different from surveillance. Smile's pendant passes from family object to coercive leverage to memorial provenance. Photographs preserve family asymmetry against public abundance. The coin becomes a remembered origin later displaced inside a larger causal chain.
+The red scarf reconnects Firm Man's public myth to the rescued girl and the situational origin of courage. Qīng’s guitar carries Luo, work, music, and relational self-authorship into later public life. The flight recorder restores the passengers' voices. Ghostblade's notebook gives Nuonuo a trace different from surveillance. Smile's photograph of his daughter brings out the cost of all those smiling children in the crowd. Then Liang turns up with a picture of a smiling child who is very likely the same girl. The closed locket in X's hand can recall both images without showing either one again (S15–17, S50). The coin becomes a remembered origin later displaced inside a larger causal chain.
 
 Objects are not automatically truthful. They require interpreters and can be appropriated, marketed, or strategically displayed. Their narrative strength is different: they preserve a material trace that resists total dependence on institutional memory.
 
@@ -602,7 +651,7 @@ They create temporal bridges among:
 
 Screens do not merely display information. They allocate who becomes visible, at what scale, under which label, and before which audience.
 
-E01's advertising surfaces introduce Nice as a repeatable public image before the private crisis becomes legible. Ranking displays turn heterogeneous lives into comparable positions. Phones create immediate witness and immediate misinterpretation. FOMO amplifies emergent identity and converts it into competitive labor. FOCUS can make coercion costly while simplifying distributed causality. Association screens and chronology cards make official history administrable.
+E01's advertising surfaces introduce Nice as a repeatable public image before the private crisis becomes legible. Ranking displays turn heterogeneous lives into comparable positions. Phones create immediate witness and immediate misinterpretation. FOMO amplifies emergent identity and converts it into competitive labor. FOCUS can make coercion costly while simplifying distributed causality. Commission screens and chronology cards make official history administrable.
 
 The same medium can therefore perform opposite functions:
 
@@ -619,7 +668,9 @@ The correct formal claim is not that screens lie. It is that screens **select a 
 
 Printed years and chronology cards become increasingly important as the season expands its historical scale.
 
-Source-secure anchors include Union Years 16, 19, 20, 22, 26, 28, 34, 36, and 39. These anchors let the viewer reconstruct institutional development across decades: Glimmer Lab, FOMO, Ghostblade, Queen, Lucky Cyan, Luo Li, and Project Zero.
+See P2-CH-01 for the distinction between dated cards, print and inference. E24 W1021–1088 moves through the year before the Commission, inaugural year, Year 2, Year 8 and Year 19. The middle arcs supply Years 16, 18, 19, 20, 22, 26, 28, 34, 36 and 39. The final news takes the sequence as far as a Year 41 clipping. In E03 the file dates the rescue and signing to Year 34. The monument scene carries Year 36. The distance between rescue and civic commemoration is measurable. E11 W973–1075 turns one part of that history into a channel choice at home. At E24 W1048.125 the image of that monument is already doing service beside the founding date. This is a reason to trust the cards for the events named on them and to test the surrounding scenery separately (formal §18.7).
+
+A speaker may already be telling a different story before the heading changes. DOS founded in Year 8 against a boast of **another** victory. Other agencies and the rise of FOMO in Year 19. Neither a date for the repeat win nor the date on which a young theatre actor's file was consulted (Z68–76).
 
 Administrative time is necessary. Without it, the history could not be collectively compared or governed. But the clean card does not carry the same information as the remembered object, bodily wound, family account, or repeated scene.
 
@@ -628,7 +679,7 @@ The season therefore contrasts two temporal forms:
 - **calendar time**, which coordinates events across institutions;
 - **affective/relational time**, which explains why an old event remains active in a present body or decision.
 
-Queen's political formation spans years, but X's incomprehensible victory activates the childhood structure of solitary self-reliance in one moment. Smile's pendant carries a family history that public chronology cannot summarize. Original Nice's E01 death is temporally brief and causally long.
+Queen's political formation spans years, but X's incomprehensible victory activates the childhood structure of solitary self-reliance in one moment. The pair of lockets carries a family history that public chronology cannot summarize. Original Nice's E01 death is temporally brief and causally long.
 
 ---
 
@@ -636,14 +687,20 @@ Queen's political formation spans years, but X's incomprehensible victory activa
 
 The chronology ledger establishes a strong macro-order while preserving important uncertainty.
 
-Union Year 28 says the Downfall occurred twenty-eight years earlier, strongly implying a Union-Year-0 epoch. E24 places the Zero catastrophe before the Commission and shows that the Association's public history recodes it. The source does not fully define every calendar convention or prove that "Downfall," the Zero catastrophe, and Union Year 0 are perfectly coextensive labels.
+The E24 papers put the ruins in Year 39 and the Smile controversy in Year 41 (W48–50 and W93.917–94). Add Year 41 behind the adoption in E23 W121 and on the Commission feed at E24 W453.250 and W481.250. High confidence in Year 41 on the eve of the contest. The night could still cross a year boundary. A rigid biennial progression from Year 2 gives Year 42 for the twenty-first. Keep the problem even alongside X's mention of a year out (E21 W948).
+
+Retire the inferred Year 0. The first two cards in the public history carry `联合前1年` (the year before Union). From there through the inaugural year, 28 elapsed years can fit Year 28. Read strictly by elapsed years the claim of 37 years since the Downfall blow would suggest Year 37 at the duel. An inclusive count could reach 37 earlier. The clearer evidence supports **Year 36** by a considerable margin (formal §21.9).
+
+- Sixteen years after Yang's rescue the card reads Year 36. The dossier gives him six at the rescue. A November birthday in Year 14 leaves him five in spring of Year 20. Roughly Year 20 for the rescue, no precise month.
+- The forms give April of Year 36 for expected graduation. The tickets give April 24–26 in that year. Starting the 47-day countdown no earlier than the March 21 recommendation would put the event around May 7 at the earliest. The cut to Cyan's show makes excellent sense. The dates on the evidence don't quite fit.
+- Counting back the 34th anniversary from Year 36 reaches Year 2. Distinguish the first X billing, the name, the career and the disuse of a move. Keep the blurred number higher on the notice out of any exact calculation.
 
 Other protected unknowns include:
 
-- the exact year of the eighteenth ranking tournament;
-- the exact Union-year placement of E01-E07;
-- the interval between E23's Nice collapse and E01's suicide;
-- the exact date of the twentieth tournament;
+- the exact day of the eighteenth tournament and the interval from victory to the post reporting Year 36,
+- the precise placement of Lin's succession and the night of Yang's duel,
+- the interval between Shang De's refusal and the roof,
+- the exact date of the twenty-first tournament;
 - some E20 credits fragments;
 - the night-before-to-tournament discontinuity;
 - the later chronology of the E24 coda.
@@ -660,7 +717,7 @@ The formal ledger identifies several high-pressure examples:
 
 - public anniversary spectacle against ordinary rescue;
 - Luo Li and Big Johnny's parallel rage;
-- Queen's containment alongside Qings restoration;
+- Queen's containment alongside Qīng's search and shelter,
 - the E20 social-afterlife montage;
 - the E24 domino sequence.
 
@@ -690,6 +747,8 @@ The E24 domino montage is the clearest point at which the season explains its ow
 
 Panels carry images of relationships, injuries, mentorship, exploitation, childhood encounters, and decisions. Trust and Fear are described as forces that move people into one another's worlds. The panels fall in sequence, but the montage crosses historical periods and does not map one exclusive edge between each adjacent image.
 
+The speech itself is discontinuous. Between Zero's survival and the comparison with Fear lie about 51 seconds of other people's lives. Between the Johnnies and the coin comes over a minute without X's explanation. The audience has time to try out relations the narrator never states, including a meeting of two little girls at home. The face of Liu Zhen turns into a plate, the cloak clears to reveal Queen at her lectern. The girl watching that speech is Luo Li. A cut to Qīng with Luo takes the audience to another child altogether (Z72–91).
+
 Its function is to make three claims:
 
 1. no hero begins at the moment of public emergence;
@@ -710,7 +769,7 @@ A seed is an antecedent condition. It can grow, fail, be redirected, or encounte
 
 - Original Nice and Lin respond differently to the Nice office;
 - Yang can inherit E-Soul and later remain accountable for new conduct;
-- Qing can carry entrusted hopes without returning to sacred captivity;
+- Qīng can carry entrusted hopes without returning to sacred captivity;
 - Luo Li can inherit science without inheriting Luo Tong's theory of control;
 - A-Hu can be socially authored without remaining the circus substitute;
 - X can inherit the apex office without repeating Zero, at least so far.
@@ -725,7 +784,7 @@ X's declaration that he will defy fate's arrangement does not mean he stands out
 
 The coin condenses the difference between subjective origin and causal origin.
 
-X once understands the coin as the invitation or beginning of his hero path. E24 places that remembered threshold inside a much larger field of prior causes. The coin remains meaningful because it marks the point at which X experienced a choice. It is not proven to be the ultimate source of his power or path.
+X once placed the start of his hero path at the gift to Qīng. The triangle rests uppermost a little over two seconds. The man has already turned away. The crack that accompanies the change to the public appearance comes some distance after the two pings. The correction concerns where to begin the account of his life (Z90–91).
 
 The source does not establish:
 
@@ -750,7 +809,7 @@ The V2 corpus distinguishes at least four credits functions.
 |---|---:|---|
 | Continuing diegesis under credits | E01 | immediate consequences continue; the apparent victory does not close the crisis |
 | Multi-time epilogue | E20 | later consequences across several time gaps; not one same-day sequence |
-| Season-synthesis credits | E24 | public administration, hero-introduction machinery, causal montage, tournament convergence, and labor boundary |
+| Production overlay | E24 W1246.208–1313.708 in groups | A sentence about pieces and the work of presenting heroes. The last exchange follows. |
 | Prospective opening-form coda | E24 post-freeze montage | canonical supplemental paratext; future-facing motif witness; not settled chronology |
 
 Credits placement therefore requires source classification. "After the credits" does not automatically mean "later in the timeline." Nor does a credits image become noncanonical merely because staff names are present.
@@ -777,7 +836,7 @@ The episode therefore begins and ends by refusing clean boundaries between spect
 
 E20 uses credits as a bridge through the social afterlife of catastrophe.
 
-The sequence includes mourning, hospital care, platform capture, career withdrawal, public reassurance, merchandise, ranking movement, tournament cancellation, X continuity, and hidden plotting. These are not one uninterrupted temporal block.
+The sequence includes mourning, hospital care, platform capture, withdrawal from MG, public reassurance, merchandise, ranking movement, tournament suspension, X continuity, and hidden plotting. These are not one uninterrupted temporal block.
 
 The sequence demonstrates how institutions metabolize crisis at different speeds:
 
@@ -790,23 +849,29 @@ The sequence demonstrates how institutions metabolize crisis at different speeds
 
 This is narrative compression, but not causal simplification. The credits keep multiple consequence channels visible at once.
 
+One limit matters to the story of the first episode. The worker adjusting Nice's opponent on screen looks very much like Lin Ling. Even a certain identification could place this in his life as the man who worked on the brand before being fired. The image of Nice among microphones on the airship has its own uncertain date and bearer. Withdraw the inference from the office to an interval after Lin takes over (E20 W1404–1422 against E01 W150–191 and W895–934, [R26](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md)).
+
+The news offers a different kind of bridge. A song is already joining the work on the image to the stand, the coin and the gesture. A second voice comes in over the change of scene. It reports suspension of the twentieth contest and another title for X through year-end standing. An official can count a reign without a contest. Across the break into E21 an exchange about another contender returns with music and an extended answer. It gives Liang Long a grievance, without requiring him to have approached Yan Mo twice (W1422–1480, E21 W378–399, R27–29).
+
 ---
 
 ## 34. E24 credits: production, causality, and commensuration
 
 E24 overlays actual production credits with fictional hero production.
 
-The episode moves among public-news absorption, the office infrastructure supporting the tournament, X's forbidden history, causal dominoes, top-ten introductions, and the transition into a common tournament arena. Real production workers' names remain visible while the story asks who produces heroes and who receives credit.
+The episode moves among news, office labour, forbidden history, dominoes and the arena. The first white production names at W1246.208 share the screen with X finishing his thought about pieces. Further groups appear during introductions. The last fades over Micky at W1313.708 and is gone by W1313.750 (Z93–103).
 
 The formal rhyme should not be promoted into fourth-wall awareness. X is not shown perceiving staff credits. The effect belongs to authorial form.
 
-It is nevertheless analytically strong. The season's final joke - clocking out on time - occurs while the labor required to create the episode is literally named on screen. Hero production and anime production briefly share one surface. The line becomes both character ethic and formal acknowledgment that no role should claim infinite labor.
+The work of making the episode has already been credited when the most conspicuously punctual man in it tells A-Hu when he means to stop. Both parts of his reply belong to the story (Z109–114). And both come conspicuously late for the dog who asked. The joke costs two waits of about eleven seconds each.
 
 ---
 
 ## 35. The E24 coda: prospective paratext, not epilogue
 
 The final coda montage uses opening-form grammar: rapid motifs, crowds, media surfaces, unstable faces, masks, eyes, graphic transitions, ordinary urban space, and spectacle.
+
+Take the first list on its own terms (Z117). E-Soul and Nice together, no Lin, A-Hu sixth. Ten choices, with a different membership from the ten presentations that precede it (Z116). Even a number that fits can belong to another world.
 
 Its canonical status is secure as supplemental paratext. Its chronology is not.
 
@@ -853,7 +918,7 @@ The narrative architecture depends on keeping those levels separate. Otherwise e
 
 X's E24 history-space is a major narrative escalation because exposition becomes a shared environment.
 
-A-Hu is not simply told that the Commission lied. He is brought into a stylized historical world where Zero's origin, apotheosis, tyranny, defeat, and recoding can be witnessed.
+A-Hu enters a representation he can question. X accuses the Commission of falsification. The account the dog brings to him could be substantially right about the defeat and silent about the origin of the man defeated. The reports within the display have their own speakers. Keep open how much of that detail A-Hu can hear (Z58–71).
 
 The method gives testimony unusual force. It also makes authorship impossible to ignore. X controls or mediates the representational conditions through which the history appears.
 
@@ -873,7 +938,7 @@ This is a model of counter-history that increases answerability without claiming
 
 ## 38. The tournament as narrative technology
 
-The twentieth tournament is not merely the next event after the causal revelations. It is the narrative machine into which the season deposits its heterogeneous histories.
+The twenty-first tournament is not merely the next event after the causal revelations. It is the narrative machine into which the season deposits its heterogeneous histories.
 
 The participants arrive from different arcs, institutions, species categories, visual regimes, and temporal depths. The tournament makes them comparable through rank and contest.
 
@@ -937,7 +1002,7 @@ The season repeats several operations:
 
 These repetitions do not mean every arc says the same thing.
 
-Lin's substitution differs from Yang's inheritance. Qings sacred captivity differs from Smile's affective labor. Big Johnny's danger differs from X's catastrophic risk. A-Hu's answerable myth differs from Original Nice's totalized perfection.
+Lin's substitution differs from Yang's inheritance. Qīng’s sacred captivity differs from Smile's affective labor. Big Johnny's danger differs from X's catastrophic risk. A-Hu's answerable myth differs from Original Nice's totalized perfection.
 
 The repeated structures create comparative pressure. They let the season ask which variables change the ethical result:
 
@@ -978,7 +1043,7 @@ This is not accusation for its own sake. The series demonstrates why compression
 
 Better interpretation cannot restore every loss.
 
-The recorder cannot undo the crash. A-Sheng's biography cannot reverse the assassination. Smile's pendant cannot bring him back or repair Original Nice. X's counter-history cannot resurrect those killed by Zero. Lin's confession cannot make the substitution unhappen. Queen's new relational openness cannot eliminate the system's volatility.
+The recorder cannot undo the crash. A-Sheng's biography cannot reverse the assassination. The locket cannot bring Smile back or repair Original Nice. X's counter-history cannot resurrect those killed by Zero. Lin's confession cannot make the substitution unhappen. Queen's new relational openness cannot eliminate the system's volatility.
 
 The narrative therefore refuses a hermeneutic fantasy in which understanding is equivalent to repair.
 
@@ -1028,7 +1093,7 @@ This is especially clear in repeated events. The Glimmer crisis, A-Sheng's death
 | What do credits establish? | classified credits audit | automatic epilogue assumption |
 | What does a private memory establish? | source-bounded testimony and corroboration | private equals omniscient truth |
 | What does an official history establish? | institutional fact plus public-narrative audit | official equals neutral |
-| What is the latest secure Season-1 point? | twentieth tournament opening | E24 coda images |
+| What is the latest secure Season-1 point? | twenty-first tournament opening | E24 coda images |
 
 This matrix is also a retrieval protocol. It prevents the largest or latest document from automatically overriding the narrowest relevant evidence layer.
 
@@ -1036,18 +1101,18 @@ This matrix is also a retrieval protocol. It prevents the largest or latest docu
 
 ## 45. Major recontextualization matrix
 
-| Initial broadcast understanding | Later evidence | Mature formulation |
+| Provisional reading or account | Complicating evidence, in some cases given first | Mature formulation |
 |---|---|---|
-| Original Nice collapses under perfection pressure | Smile, Shang De, Liang, Fear engineering, A-Hu, E23 contamination | multicausal pre-E01 chain; exact final weighting open |
+| Original Nice collapses under perfection pressure | Smile, Shang De's claim about Fear, Liang, A-Hu, E23 exposure and suspected infection | several causes before E01, relative weight open |
 | Lin is merely fake Nice | coercion, enjoyment, confession, action, public reattribution, E24 forked continuity | Lin becomes answerable without inheriting all of Original Nice |
 | E-Soul is a winner-take-all identity | testimony, equipment, veteran sincerity, founding memory | role can transmit practice while remaining bearer-contestable |
-| Qing's luck cost others their lives | flight recorder and passenger wishes | public causal overconnection revised; survival remains traumatic |
+| Qīng’s luck cost others their lives | flight recorder and passenger wishes | public causal overconnection revised; survival remains traumatic |
 | Queen's defeat disproves her politics | X's incomprehensibility and later bounded rule | diagnosis survives; sovereign mastery is destabilized |
-| Ghostblade's target is a mission number | A-Sheng family history | professional abstraction is exposed as excluded biography |
-| Big Johnny is monster/summon | family history and reciprocal protection | danger and personhood coexist |
-| Liang heroically stops Smile | full causal chain | real protection plus substantial authorship of the crisis |
-| A-Hu saves neighborhood alone | Xinya, community, X, FOCUS, Trust knowledge | protective lie creates real rank from distributed action |
-| Zero was external Demon King | first hero made god through Trust | founding myth preserves catastrophe and falsifies causal origin |
+| Ghostblade's target has a name, a number and an accusation | A-Sheng family history | professional abstraction is exposed as excluded biography |
+| hero duo, advertised control and a father's claim (E11–16) | family history, reciprocal protection and the summoner hypothesis (E17–18) | danger and personhood coexist |
+| Liang’s victory warrants a place in the tournament | his provocation and intervention, both seen before clearance | real protection plus substantial authorship of the crisis |
+| A-Hu saves the neighborhood alone | earlier help, disputed credit at FOCUS, later evidence of what A-Hu knows | a lie defended in Xinya's name and a real rise to eighth |
+| Zero as an enemy external to hero society | the first hero made god through Trust | the victory can be celebrated without facing who helped make the enemy |
 | E24 montage is later epilogue | motion/form audit | prospective opening-form coda, not chronology |
 
 ---
@@ -1058,7 +1123,7 @@ This matrix is also a retrieval protocol. It prevents the largest or latest docu
 
 **Disposition:** REJECT.
 
-Chronological order clarifies causation but erases the viewer's experience of classification before provenance. Both orders are necessary.
+Chronological order clarifies causation. Broadcast order shows how often the viewer has too little information and how uncomfortable it can be to have more than the people who must decide.
 
 ### "Later context proves the early public account was fake"
 
@@ -1114,11 +1179,11 @@ It is a subjective threshold inside prior causes; power-trigger and selector fun
 
 The current source does not resolve:
 
-1. the exact absolute date of the Zero catastrophe;
-2. perfect equivalence among Union Year 0, Downfall, and Zero's fall;
-3. the exact date of the eighteenth tournament;
+1. the precise chronology within the catastrophe before the Commission,
+2. the full span of the Downfall around the credited blow and the meaning of the different intervals for move and name,
+3. the day of the eighteenth tournament within the reported Year 36 and its distance from the events on the phone,
 4. the exact Union-year placement of E01-E07;
-5. the precise interval between E23 and Original Nice's E01 suicide;
+5. the precise delay between Shang De's refusal and Nice's arrival on the roof in the E23 ending,
 6. the exact chronology of every E20 credits fragment;
 7. whether every historical E-Soul image represents one continuous bearer line;
 8. whether all extraterrestrial wreck/material references identify one incident or substrate;

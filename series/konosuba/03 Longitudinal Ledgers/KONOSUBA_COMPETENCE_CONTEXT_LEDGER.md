@@ -1301,3 +1301,397 @@ All17new textual resources129P and28unique native images actually received and u
 | ID | Subjects / native route | Observation | Implication | Limit |
 |---|---|---|---|---|
 | M13EX-LD08 | Kazuma/Aqua/Megumin/Darkness and separately unnamed merchant/familiar adventurer/untagged audience in new bonus; retained Wiz/Vanir/Duke/Zereschilt/Sylphina/Yunyun/Chomusuke/EmperorZel/new Anraku girl and unnamed succubus keep exact actor/access planes; Luna specifically excluded from disguised tavern art; creator/promotion separate; MAIN13U021P30-51/60;Q12-Q18/Q34-Q41 | A finite outside item paralyzes once, the attempted Steal recapture returns the wrong object, and equipping a dexterity bandana does not stop reported misses. | Technique generation, target effect, retrieval, remaining bodily recovery and statistical reliability are separate. Retained Wiz competence does not imply market infallibility or Vanir omniscience. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 14 excluded-component received observations — 2026-10-19T19:19:44.536714+00:00
+
+All18new textual resources129P and29unique native images actually received and uncoded-sealed. Eight accepted principal members2691P remain exact with zero new principal-pass credit. New57P electronic bonus『少女の苗は無邪気に嗤う』,22P creator afterword and50other wrapper/contents/heading/credit slots. Cover/profile/montage/banners/decorative vacation art, Nerimaki's imagined contributor comic and NEXT15 keep separate planes. All2691retained principal base-textP across8complete units were actually re-received for current image/identity/agency/chronology precision; no fresh retained ruby/residual, whole-EPUB or independent validation claim. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;17selectedpremises/41shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M14EX-LD09 | Kazuma/Aqua/Megumin/Darkness/Yunyun/Komekko and the named humanoid seedling in new bonus; retained Nerimaki/Aigis/Mitsurugi/Serena-Celesdina/Wiz/Vanir/Dust/Bukkorori/Soketto/Funifura/Dodonko/Yuiyui/unnamed current chief and guild staff retain separate access/agency; Luna not identified by unlabelled art; creator/promotion separate; MAIN14U023P6-9/14/19/25/27-33/42 | Aqua actually provides a fitted care input; Darkness reports a practical inquiry. Their competence coexists with mistaken goodness/biology claims; Kazuma's hearing is independently true. | Credit actual local provision and identify epistemic errors without granting healing, omniscience, survival guarantees or a full transplant. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 15 excluded-component received observations — 2026-10-19T20:16:57.387976+00:00
+
+All19new textual resources108P/ruby/residuals and27unique native images actually received and uncoded-sealed. Seven accepted principal members3013P remain exact with zero new principal-pass credit. New57P electronic bonus『貴族スタイル』,14P creator afterword and37other notice/contents/heading/colophon/use slots. Current retained native precision recheck1088unique BASE-TEXTP across6of7units, with onlyPr44/Ep65complete; no fresh retained ruby/residual/C3whole-unit/whole-EPUB/independent reading claim. Cover/montage/main illustrations, anniversary composition, editorial profile, illustrator's note-drafting vignette, jacket biographies and NEXT16 retain distinct planes. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;12selectedpremises/36shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M15EX-LD08 | Kazuma/Darkness and unnamed noblewoman in new bonus; Aqua/Megumin/Yunyun/Iris have no new bonus choices. Retained Eris/Wiz/Vanir/Serena/Zereschilt/Aloerina/Claire/Rain/Chomusuke retain separate source phases and information; unjoined nun art stays unnamed; creator/contributor/promotion separate; MAIN15U021P4-17/52-56;retained1088P receipt;Q17/Q25-Q32 | Darkness's known noble/household repertoire can support a bounded food offer while her actual etiquette teaching is false and harmful. Accepted-main rechecks identify real distinct Yunyun/Aqua/Wiz/Eris contributions. | Do not turn rank into honesty or basic cooking into chef mastery; provider ownership, task fit, execution and global success stay separate. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 16 excluded-component received observations — 2026-10-19T21:08:48.472817+00:00
+
+All18new textual resources121P/ruby/residuals and28unique native images actually received and uncoded-sealed. Ten accepted principal members2844P retain exact authority and zero new principal-pass credit. New60P electronic bonus『アクセルの街の名物女神』,21Pcreator afterword and40other notice/contents/heading/colophon/use slots. Current retained precision1395unique BASE-TEXTP acrossall10units: fourinterludes179P/final515P/epilogue29Pcomplete at base-text scope, four main chapters bounded. No fresh retained ruby/residual, full2844P/wholeEPUB/newprincipalpass or independent-reading claim. Cover/crop, contents, two montages, banners/profile, dependent contributor closet art, jacket biographies and NEXT17 keep their own planes. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;12selectedpremises/36shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M16EX-LD08 | New bonus Kazuma/Pierre/unknownmother/unnamedhelper/children/adultaudience/police/untaggedhouseholdvoice; Aqua/Darkness/Megumin/Iris/Yunyun have no directly identified new bonus choices. Retained Aqua/Anna/Chomusuke/Zel/Cecily/Mitsurugi/unnamedcompanions/Wiz/Vanir/unnamedvampire/minions/Serena/Zesta/D/M/Irisletter retain actual distinct source phases, knowledge and agency; creator/promotion separate.; MAIN16U023P27-50;retainedC1/C2/Final;Q14/Q28/Q30-Q39 | Pierre achieves visual disappearance with a later Teleport explanation but fails audience/legal coordination. Retained technical healing/support, finite skill acquisition, class-limited equipment and owned mana stones resist global competence labels. | Actual effect does not certify every means/role guard. Basic status/rank, spare skill points or gifted equipment cannot grant unlearned expertise or universal safety. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 17 excluded-component received observations — 2026-10-19T21:47:19.613697+00:00
+
+All15 new textual resources71P/ruby/residuals and25 unique native images actually received and uncoded-sealed. Five accepted principal members2,608P retain exact authority and zero new principal-pass credit. There is no separate prose bonus:37Pcreator afterword includes a modal parallel-campaign synopsis and future threads;34other notice/contents/colophon/use slots. Current retained precision1,517unique BASE-TEXTP acrossallfiveunits: completeC1=591P/Ep=93P;C2=342P/C3=141P/final=350Pbounded. No fresh retainedruby/residual/all2,608P/wholeEPUB/newprincipalpass/independent claim. Cover/crop, two color compositions, promotional role montage, profiles/banners, closing contributor dedication, jacket biographies/blurb and edition text keep distinct source planes. These counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;9selectedpremises/27shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M17EX-LD08 | Creator/illustrator/readers/contributors and attributed parallel Iris/Aigis/Crimson-Demon/Axis/Axel actors; known retained Kazuma/Aqua/Megumin/Darkness/Yunyun/Eris/Mitsurugi/two unnamed companions/Pain/Nos/Logia/Mammon/unnamedgatekeeper/DemonKing/daughter, and externally supplied Wiz/Vanir/Dust/Assassin/DarkStalker resources. No direct new excluded bonus choices for Iris or Yunyun.; C1P153–195/330–331/378/480;C2P76–79;C3P324–402;finalP730–759 | Finite stones, real overload, purchased stock, lent sword, taught skills, potion, blessings and teleport capacity are distinct provider/resource edges. Correct phase attribution does not prove whole-operation safety. | Keep both actual competence and failures. Exceptionally reconstructed body is not ordinary repeatable capability; no world-changing skill or missing provider is invented. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## VN-C01 — foresight, inference and execution
+MAIN07C5P227explicitly disclaims seeing everything; failed affectivejokeP234–236 and Aqua interruptionP238–269 remain contrary cases. MASKU013P261–270/U015P229blocked sight differs from U021P491–492available but deliberately unused sight and U023P17reported use. Finite funds/materials/providers and subordinate complaints constrain orchestration. Bodily reconstruction is not unlimited life or ability to supply every needed material. Powerful commercial and planning skill remains compatible with chosen bad methods.
+
+
+## WZ-C01 — a strong specialist with finite means
+MAIN04C5P416–455 shows actual freezing; P502–504 selective pipe cutting; P522/P565/P588 state mana limits. P611–648 separates authorized casting supply from later vitality support, and P663 loss of expected Teleport. MASK scroll/barrier function does not validate target assumptions. MAIN02's synchronized Explosion/transport routes are currently derivative. No new whole-source pass, unobserved technical domain or unlimited healing is granted.
+
+
+## CE-C01 — skill survives local failure and resource limits
+MAIN12 FinalP131/P136–141 shows a strength failure and accepted physical help; P169–182 preserves a failed door attempt and face-saving error. Actual sensing/stealth P194–200 does not avert capture P209. P334/P344 shows wing/nail work while P347–350 cannot cut mithril. MAIN17 C3P209/216/221/271 shows distinct buffs and P397–402 voice/last blessing without a newly shown body transformation. Specialization is useful without universal capacity.
+
+
+## DUST-COHORT06-C01 — real skill requires actual means and other providers
+
+Dust can change geometry, materials, information and provider arrangement; DUST02 Final's stop depends on distinct rope/shield/cut/spear/Lightning contributions. DUST07 and DUST-CONT preserve real partner roles, class/body/equipment limits, failed recovery and chance. The DUST-CONT shared-sense mechanism first disclosed at U013P294 is not an earlier accessible ignored cue. A physical penetration, successful deception or chosen attack does not itself prove completed rescue/recovery. Technical capacity does not certify permission or ethical treatment. No modern expertise or solo remote-victory knowledge is imported.
+
+
+## Komekko cohort07 source-informed consolidation — 2026-10-20T03:13:02.170207+00:00
+
+Source-known admitted EXP01/02 and MAIN05/11/14; eighteen actual image-prose pages and1,602bounded BASE member slots, not new whole-source/ruby/independent credit. The [Komekko index](../08%20Evidence%20and%20Indexes/KONOSUBA_KOMEKKO_EVIDENCE_INDEX.md) owns exact ranges/event joins; older entries remain historical at their original scopes.
+
+| Record | Acting subject and exact route | Current uptake | Limits |
+|---|---|---|---|
+| K07-CC01 | Komekko with Hoost/Megumin/Kazuma/Yunyun; EXP01IMG026-039/U043P364-366;MAIN05U027P677-697;MAIN11F55/Ep96 | Specific puzzle skill, vocabulary/reading questions, harmful attempted carrying help and poor causal explanation coexist. Kazuma understands/aims, Megumin charges and Komekko notices/pulls the trigger. | No measuredIQ, sole weapon authorship, universal strategist or demonstrated controlled devil summoning. Adult future talent appraisal remains testimony. |
+
+
+## Hoost cohort08 source-informed consolidation — 2026-10-20T04:07:47.235077+00:00
+
+Source-known admitted EXP01/03: prior eighteen actually read integral image-prose pages reused,1,172unique EXP03 BASE slots/five members newly received, thirteen selected ledger rows/seven files. No fresh EXP01 pixel pass, whole-source/ruby/image/independent credit. [Hoost index](../08%20Evidence%20and%20Indexes/KONOSUBA_HOOST_EVIDENCE_INDEX.md) owns event joins and exact return scopes; previous entries remain historical.
+
+| Record | Acting subject and exact route | Current uptake | Limits |
+|---|---|---|---|
+| H08-CC01 | Hoost with Komekko/Yunyun/Rex crew; EXP01IMG027-039;EXP03U026P539-598/U034P315-388 | Great physical capacity coexists with puzzle dependence and incomplete inscription. Close scent and local correction work; mana-backed fighting, cancelled Inferno and real enhanced-Paralysis defeat show condition-dependent competence. | Flash outcome and actor virtual-body explanation are local, not universal immunity. Exact initial knockdown technique unknown to Megumin; full-strength Explosion survival only a counterfactual claim. |
+
+
+## Cohort09 — task-specific competence and perceived control — 2026-10-20T06:09:56.297297+00:00
+
+| ID | Source/context | Competence actually supported | Limit |
+|---|---|---|---|
+| L09-CC01 | MAIN10C3P529–578/C4P139–197/247–284;DUST04U014P124–131/223–264/339–418 | Levi understands some reciprocal stakes, identifies a new political exposure, can refuse provocation and recognizes exceptional collateral value. | Advisers supply identity knowledge; coin scope and maximum-card exception defeat his appraisal. Cheating admission confirms no exact inferred marking method or universal honest expertise. |
+| L09-CC02 | EXP03U013P148–265/362–498 | Raizu shields, Raina throws knives/warns, Ain adjusts geography, Rod fights/revises, Tomas heals/detects scale, Jack supplies ranged kills. | One underlying trial sequence is not six tests of a shared persona; refusal can concern practical fit after real recognized talent. |
+
+Known admitted-source retrospective consolidation; no new source admission, whole-source/ruby/image/independent-test credit. Exact earlier ledger bytes remain the prefix. Frozen forecasts, failures, scores and blank/null fields remain unchanged.
+
+
+## Cohort10 — skill, information and exported danger — 2026-10-20T06:58:02.053067+00:00
+
+| ID | Source | Supported capability and limit |
+|---|---|---|
+| N10-CC01 | MAIN17U011P403–591;DUST07U013P205–260 | Nos's strong guard/attack and actual trap inference coexist with voice deception and failed expected resistance. Missing armor changes defense; exact enchantment mechanism remains Aqua hypothesis. Lightning briefly affects him without deciding combat. |
+| N10-CC02 | MAIN17U011P560–586 → DUST07U013P205–254 | Kazuma removes the immediate opponent and states a police destination; later actual injured police require Dust intervention. Institutional title is no proof of safe adequate handoff; later jailing remains unshown. |
+| N10-CC03 | MAIN03U017P566/630–633;MAIN16U023P14–50 | Reported impressive Aqua performance affects livelihood/crowd expectations; Pierre actual act and attempted correction have local costs. No independent career ranking, permanent career collapse or verified helper destination. |
+
+Retrospective known-source consolidation; exact previous ledger bytes remain the prefix. No new whole-source/ruby/image/admission/independent-test credit or changed historical forecast, score or blank/null field.
+
+
+## Cohort11 — capacity, condition and safe execution — 2026-10-20T08:11:12.082088+00:00
+
+| ID | Source return | Supported distinction |
+|---|---|---|
+| R11-CC01 | MAIN06 C2P120–138; MAIN10 C2P116–124 | Claire rapid alarm response and actual levitation coexist with office limits. Later suppression announcement supplies no solo-victory certificate. |
+| R11-CC02 | DUST03 U013P208–248/319–348 | Claire uses a class proxy without armor; Rain hesitates to avoid hitting her and later lacks equipment. No failed Rain cast or global low competence. Yunyun actually rescues; Dust deliberately blocks earlier available aid. |
+| R11-CC03 | MASK U015P288–360; MAIN11 C1P535–544/603–620; DUST03 U014P270–339 | Protective waiting, actual encirclement/transfer preparation and direction correction are useful work. Disguise success depends on cues, means and distraction; no omniscient or uniformly incompetent retainer. |
+
+Known admitted-source consolidation; prior ledger bytes remain the exact prefix. No new whole-source/ruby/image/admission/independent trial or changed frozen forecast, score, first body or blank/null field.
+
+
+## Luna cohort12 — own work, relief, pressure and boundaries — 2026-10-20T08:58:31.797980+00:00
+
+Luna's skill is discriminating and finite. MASK U017P10 requests actionable location information, P13 prevents a false penalty, P93 separates institutional remains disposal from a personal preference, and P172/P178 delegates concrete remedies. Instructions are not observed completion. P316 describes force and suspension limits without proving every alternative exhausted.
+
+MAIN11U015P131 explicitly recognizes Kazuma frontal weakness while insisting on particular suitability. P515 says the original assignment was investigation, not every later killing. DUST07U013P114-126 actual guild-vault ten-million commitment obtains assent and attack; no unlimited private budget follows. YORI04U014P488-516 task-specific night capacity and retirement acknowledgment differ from a universal obligation to serve. Local accurate selection can coexist with imposing costs; helpfulness is not ethical reliability or a generative capability grade.
+
+
+## Cecily and Zesta cohort13 — scoped receiving; containing publication pending
+
+Zesta actual Reflect EXP02U038323-326, Dispel CONTEXP02U018381-382, sacred/undead clearing DUST04U013336-378, Heal417-418 and useful spear supply430-434 coexist with cell-suppressed antidote assurance217-248, dangerous throw432 and failed goal control during harassment375. Dust owns the vault/head-letter defeat439-441. MAIN16 first manticore flees without new cast; another is Mitsurugi/Aqua kill; horse and Teleport limits remain finite. Cecily actual stock sold CONTEXP01U015253, correct holy-water change CONTEXP02U018171-176 and actual Blessing393-394 do not certify product safety, reliable threat appraisal or broad consent. K cooking/negotiation, Yunyun combat and clerical reporter initiative are independent contributions.
+
+
+## Cohort14 clergy and merchant bounded returns — 2026-10-20T11:12:02.861945+00:00
+
+Arcanretia Eris priest actually casts Powered and throws Cecily/punches Zesta to escape restraint(CONTEXP02U016P464–467). This is usable local capacity, not universal readiness or proof she could anticipate the ambush. Axel priest's healing/food work is an own report, not fresh performed healing(CONTEXP01U015P331). Chair's unavailable fireworks caster is a reported practical constraint(MAIN08U014P282–299); Darkness grants later permits. Guide gives useful directions/horse information while road-clearing kills remain absent actors' reported work. Capability, access, actor and deployment stay separate; twenty models exact. See [event index](../08%20Evidence%20and%20Indexes/KONOSUBA_CLERGY_AND_MERCHANT_EVIDENCE_INDEX.md).
+
+
+## Cohort15 Leen, Keith and Taylor — 2026-10-20T13:11:28.160162+00:00
+
+MAIN02 Leen Wind Curtain is performed, while Kazuma owns water/freezing and final escape; her scouting advice is ignored. Keith sees the returning threat before Enemy Sense, without a printed Farsight cast there. Taylor sword/cover is real and finite. DUST07U012P771–790 gives a damaged shield, four blocked arrows and a performed Fireball that hits without finishing. Feit/Dust own saving flame and apparent decapitation; Leen later public saving-cast claim is a cover, not another cast. Freeze GustU013P609–616 actually slows a different red-dragon target, with surprising effect; Dust weakening hypothesis is not Leen prior plan. CONTU014P438–440 gives spear/staff delivery, with staff procurement unknown. Capacity, access, attempt, effect and readiness stay separate.
+
+[Leen event index](../08%20Evidence%20and%20Indexes/KONOSUBA_LEEN_EVIDENCE_INDEX.md), [Keith event index](../08%20Evidence%20and%20Indexes/KONOSUBA_KEITH_EVIDENCE_INDEX.md), [Taylor event index](../08%20Evidence%20and%20Indexes/KONOSUBA_TAYLOR_EVIDENCE_INDEX.md). These are actor-specific retrievals of shared known episodes, not new independent observations or a completed global census.
+
+
+## Cohort16 Lolisa, Rionor and Feit — 2026-10-20T14:52:18.145824+00:00
+
+Lolisa’s actual Sleep aid DUST02C02P642-647,keys/arrival DUST04U013255/294-298 and later information work are bounded skills; Paralyze summary or a successful lure is not a newly watched named cast or universal control. Her confident Duke appraisal fails DUST05U010395-410. Rionor’s reported magic on Leen does not become a watched named Sleep; Dust infers that name CONTU01438. Her later bracelet intervention is actual,with collateral cost. Feit’s specific low-flight nod CONTU014P476 and actual turnP485 differ from detailed plan knowledgeP479; familiar flame cooperationP496-500 is not adult strategic autonomy.
+
+Individual retrieval: [Lolisa](../08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_EVIDENCE_INDEX.md),[Rionor](../08%20Evidence%20and%20Indexes/KONOSUBA_RIONOR_EVIDENCE_INDEX.md),[Feit](../08%20Evidence%20and%20Indexes/KONOSUBA_FEIT_EVIDENCE_INDEX.md). Shared [native provenance](../08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_ROYAL_DRAGON_NATIVE_PROVENANCE_01.json). Exact containing publication remains pending; full program continues.
+
+
+## Cohort17 Wolbach and Chomusuke — 2026-10-20T16:06:56.617701+00:00
+
+Wolbach’s actual early Explosion/draining,reported repeat siege tactic and directly printed Teleports have different access. Her finite method is defeated by Aqua/helpers’ actual wall repair MAIN09F54-99 and copied raids. A faded hand502 is visible; full absorption mechanics504 remain her account. Chomusuke’s escape EXP02U044555 does not prove safe controlled flight: Yunyun catches559. MAIN15Pr29 explicitly averts Kazuma’s gaze during Aqua’s present fire report30; preserve earlier separately accessed capabilities without inventing this as a watched cast. Head contact/claws/fish-taking are actual small-body means,not complete divinity proof.
+
+Individual [Wolbach](../08%20Evidence%20and%20Indexes/KONOSUBA_WOLBACH_EVIDENCE_INDEX.md) and [Chomusuke](../08%20Evidence%20and%20Indexes/KONOSUBA_CHOMUSUKE_EVIDENCE_INDEX.md) indices; [shared provenance](../08%20Evidence%20and%20Indexes/KONOSUBA_WOLBACH_CHOMUSUKE_NATIVE_PROVENANCE_01.json). Exact containing publication pending; full program active.
+
+
+## Cohort18 Sena and Arnes — 2026-10-20T17:14:33.263380+00:00
+
+Sena’s notes,adventurer coordination,seal supply and awards differ from personal combat. She protests civilian bait MAIN03C2P160; the seal is intended for a circle C4P100-103. Kazuma himself applies it to an occupied mask425; Sena later objects514. Arnes actually pays finite money,catches the creature,casts and disables guards,then is defeated at manifested-body scope; her right depletion inference EXP02U044P387 coexists with wrong inability inference397/435/440. MAIN03C2P50 separately supplies a directly watched Chomusuke fish-roasting flame; unlike MAIN15PrP29-30,not averted gaze/present report. This later receipt does not repair frozenC17cores or backdate its preparation.
+
+
+## Cohort19 Rex, Sophie and Terry — attributable update
+
+Rex greatsword charge/warning,Sophie spear support and Terry’s actual interception/time buying combine with Yunyun’s Sleep (R09-R10/S05/T03); none owns the whole capture. Hoost’s sudden defeat does not erase that earlier work. Limited healing/apparent fracture,left-handed sword throw,finite magical items and self-including paralysis separate capacity,access,readiness,deployment and result (R11-R16). The capital offer explicitly finds a setting for one daily shot (R19),not unlimited magic.
+
+Known EXP03/CONTEXP02 BASE returns only:1,556 distinct context slots/six members/two native objects,including blanks,other actors,reports and hypotheses; no fresh whole-source,ruby/image,admission,independent decision,accuracy or confidence credit. Current claims route to `CR-SECONDARY-COHORT19-001` and the shared crew index/provenance; exact containing publication remains pending.
+
+
+## Cohort20 — individual village peers and attributed writer correction
+
+MAIN11 C3 P69/93–95 shows a performed child escort. P153 is Funifura's actual task-fit exclusion; P155–156 is Dodonko's report that both learned upper magic and were called. Qualification/call-up, readiness, actual casting and battle outcome stay distinct. Village practice and favorable later news do not supply new individual feats. EXP01 U023 weapons are light props, while Arue actually strikes the lizard.
+
+EXP02 U023 P414–440 separates Funifura's actual staff handover, Arue-reported father manufacture/material collection and Dodonko-reported medicine work; no fresh cure or workshop is watched. Nerimaki supplies food and milk, but publication/pay/novelist work belongs to Arue. Collateral C02 retains actual finite spells, manual harvest/wages and denied employment access without equating these states. [village-peer index](../08%20Evidence%20and%20Indexes/KONOSUBA_VILLAGE_PEERS_EVIDENCE_INDEX.md) owns the bounded locators; no frozen model is revised here.
+
+
+## C20-CR04 — apparent potion effect and actor attribution
+
+REVISE the reading of Dodonko-reported medicine work in the cohort20 tail: EXP02 U023 P433 reports that the potion Megumin made apparently worked very well. This is a participant report of effect, not Dodonko production, ingredient labor, patient treatment or occupational competence. EXP01 U037 P93–98/P113–122 actually assigns preparation assistance to Arue with Megumin. P433 speaking identity is a contextual join in the Funifura/Dodonko exchange; the line lacks a narrator name-tag. The [medicine-attribution erratum](../08%20Evidence%20and%20Indexes/KONOSUBA_VILLAGE_PEERS_MEDICINE_ATTRIBUTION_ERRATUM_01.md) preserves the prior wording as history and qualifies current retrieval. No independently watched cure or new ability trial follows.
+
+
+## Cohort21 — separate agency, conditional models and attributed revision
+
+Arue's large sword is a light prop, not a newly demonstrated strengthening feat. Her actual strike finishes against an already immobilized lizard; the card number is not watched. Her recipe assistance, Megumin's potion production and participant testimony of apparent effect remain separate. Her later upper-magic learning is reported, not a new performed cast. A05-A09 in the [individual A/S/B/I index](../08%20Evidence%20and%20Indexes/KONOSUBA_ARUE_SOKETTO_BUKKORORI_EVIDENCE_INDEX.md) preserve the boundaries.
+
+Soketto actually supplies wind-assisted landing, Lightning Strike and water protection. Bukkorori's concealment, saber, unsafe fire, intrusive Tornado and real Teleport retain their own effects and limits; collective MAIN05 disappearance is not his solo Teleport feat. Useful kills/escape do not certify a safe operation. The [bandaging erratum](../08%20Evidence%20and%20Indexes/KONOSUBA_SOKETTO_BANDAGING_ATTRIBUTION_ERRATUM_01.md) assigns current bandaging to Yunyun and does not establish a healing spell. A father's care promise and a departure operator's claimed four-person local capacity are not the son's skill or a universal magic law.
+
+
+## Cohort22 — Mitsurugi and separately bounded companions
+
+The [cohort22 M-series](../08%20Evidence%20and%20Indexes/KONOSUBA_MITSURUGI_COMPANIONS_EVIDENCE_INDEX.md) qualifies Mitsurugi's real force rather than treating repeated comic losses as a global capacity judgment. MAIN01's parry and Gram-assisted strength, MAIN16's manticore kill after Aqua support and MAIN17's direct attacks/Rune of Saber have different supporting conditions. Rune of Saber is not Yunyun's Light of Saber. Newspaper rank is capital-active and limited; Eris's dungeon comparison is counterfactual, not a completed comparative trial.
+
+MAIN06's decoys address a known Steal risk, while a frozen scabbard and water/Freeze exploit a different gap. Specific preparation is not immunity or successful general transfer. Gram loss changes access, a hostage changes deployment costs, enemy Teleport changes reach, and exhaustion changes readiness. FD's Ancient Dragon claim is his report; missed strike/ground collapse/exhausted return are actual novelization action, not unqualified new main feats. Dust's orc aftermath supports contextual attribution without a watched full stroke sequence. Earlier healing, later injury, urgent transport and unshown final treatment cannot be collapsed into one recovery state. The two companions' equipment/group roles supply no complete individual skill tree or solo kill count.
+
+
+## Cohort23: finite household control, reported craft and performed teaching
+
+[cohort23 individual index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_PARENTS_TEACHER_EVIDENCE_INDEX.md) YY05-YY12 separates actual Sleep/AnkleSnare, heard Lock and later attribution from unshown repeated casts. MAIN14 Darkness withstands Sleep and Paralyze; Yuiyui is surprised and changes means, while Darkness later reports being neutralized by an unnamed method. Failure and later finite success both remain. The drinking challenge ends with Yuiyui also asleep; no winner, kept promise or accomplished arrangement is shown. Household alarm unlocking and reported fetching help are not a watched solo rescue. A material-gathering invitation and reported overnight absence are not an observed haul.
+
+HY06-HY10 distinguish Megumin's craft/cost reports, Chekera's comparison, Wiz's favorable report and editorial synopsis from a watched workshop inventory, completed sale, cash receipt or later device purchase. Poor practical fit is not absence of magical power; hypothetical alternate uses do not prove commercial success. PC03-PC14 retain actual rank rewards, practical teaching, weather display, frozen targets and CursedLightning intervention. Props exposed as plated wood do not prove giant-metal strength. Arue kills the immobilized lizard; the teacher's attributed restraint is not his kill. No watched joint-principal repair cast, precise rescue delay, individual reserve spell or comprehensive safety control is added. Capacity, access, readiness, deployment, cost and aftermath remain distinct.
+
+
+## Cohort24 — Crimson village work and staff, source-known scope
+
+Chekera performs infusion/two freezes and changes a failed trial; control advice is not verified training success or a safe-process guarantee. Blacksmith furnace/quality/client claims are reports, not observed manufacturing/test/delivery. School measurement is not independent clinical validation; potion ingredient planning/lure offer is not completed hunt/tasting. Farm plowing, seed scattering and weather are three separate performed abilities; handed wages and finite resource/season limits remain distinct (CC02-CC03,BS01-BS03,ST01-ST02,PO01-PO02,FA01-FA03).
+
+Exact locators and access: [cohort24 index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_TRADES_STAFF_EVIDENCE_INDEX.md). The shared known-source union is 1,149 BASE slots/7 text members/4 text objects, including context, blanks, other actors and rejected joins; no fresh whole-source, ruby, residual, image-set, admission or independent validation credit. Earlier models, scores, firsts and prospective missingness remain unchanged. Canonical receiving is complete for this candidate only; exact containing publication/full program remain pending.
+
+
+## Cohort25 — chief, Sylvia, trial machine and castle courier
+
+Sylvia catches an ordinary weapon and later improves movement after fusion,but prepared barrier equipment fails at a nonmagical lock. Holy attack causes a pain response in the earlier body; later resistance is not universal immunity. A failed tail shield is still a defense. Megumin supplies Explosion energy,Kazuma aims and Komekko pulls the trigger. The chief actually casts then fails against one armor; Moguninnin remains mobile after component theft. Capacity,access,activation,delivery and observed outcome stay separate.
+
+Exact locators and access: [cohort25 index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_CHIEF_SYLVIA_MOGUNINNIN_EVIDENCE_INDEX.md). This source-known scope adds no new whole-source,ruby,residual,image-set,admission or independent validation credit. Earlier models,first bodies,scores and prospective missingness remain unchanged. Canonical receiving/publication is pending for this candidate; the full KonoSuba program continues.
+
+
+## Cohort26 — Aigis, the contest announcer and flower-giving sisters
+
+Actual dragging and escape, two failed Bind attempts, failed Freeze cooling and deflected Lightning coexist with successful netting, hazardous heat and an enclosed caster unable to deploy outward magic. Universal immunity, automatic healing, material value and impossible disassembly remain broader claims. The forest-trial limit on useful offense does not erase earlier physical harm. Protected rest and later offense are reported as alternating, with strategy authorship unassigned. Milk inability is Kazuma statement, supported by nonconsumption rather than a watched failed drinking trial (AG26-07–08,17–18,20,25,27–28).
+
+Locators and source planes: [Aigis cohort26 index](../08%20Evidence%20and%20Indexes/KONOSUBA_AIGIS_EVIDENCE_INDEX.md). The source-known scope adds no blind-source accuracy, independent confidence gain or evaluator grade. Exact containing publication is pending at authorship.
+
+
+## Cohort 27 — generals, police officers and a distinct commander
+
+Beldia survives painful purification while questioning Aqua’s apparent beginner status; partial resistance is neither a failed cast nor holy invulnerability. Water, head theft, armor break and purification interact. Hans is actually frozen, then sacrifices/regrows material and uses fragments; enlargement changes the resource problem. Final distributed cleanup is reported after Kazuma’s blackout. Serena’s real healing and control coexist with local failures, finite allocation and retained reflection at level 1. Aqua’s actual failed TurnUndead on later-admitted puppets is preserved without a general anti-undead ranking. The distinct commander survives Leen’s Fireball but is hurt by Feit’s fire; the different conditions do not yield a universal threshold. Capacity, access, willingness and ethical permission remain separate (BE27-02–04; HA27-02–07; SE27-01–09, 13; DU27-02–03).
+
+Locators and source planes: [cohort 27 evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_BELDIA_HANS_SERENA_COHORT27_EVIDENCE_INDEX.md). All sources are known; no blind accuracy, independent grade or confidence gain. Exact containing publication is pending at authorship.
+
+
+## Cohort 28 source-bound receiving — 2026-10-24T02:34:13.712112+00:00
+
+Alderp's rank, money and artifact access have actual defeats; delegated influence is not his omnipotent direct power. Maxwell states location/seal/church/light limits without performed failed retrieval casts. Ragcraft can administer, disguise and confine but misidentifies, overdiscloses and loses captives; his career is an attributed account. Ignis allocates work and physically anchors with short wire/strain, while illness and distraction remain. Balter wins technically before voluntarily ceasing blows. No capacity stipulation in the exercises earns behavioral-success credit.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ALDERP_MAXWELL_RAGCRAFT_COHORT28_EVIDENCE_INDEX.md). Exact containing publication is pending; full program remains open.
+
+
+## Cohort 29 bounded receiving — 2026-10-24T04:01:04.559905+00:00
+
+Barton knows useful ecology but can answer the wrong practical question; exact den inference is explicitly refused. Material discovery, weather causation and tactical execution are separate. Zereschilt's nail pain and holy vulnerability coexist with actual shop defense; Vanir's immediate nearby life sharing is another agent's costly intervention. Sylphina's greeting, play and requests demonstrate bounded social competence without adult judgment or medical independence. No exercise's stipulated capacity earns a skill grade.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_BARTON_BARBERA_ZERESCHILT_COHORT29_EVIDENCE_INDEX.md). Exact containing publication is pending; full program remains active.
+
+
+## Cohort 30 bounded receiving — 2026-10-24T05:35:03.079134+00:00
+
+Lia contributes spear skill, a missing-plan question and costume-rule knowledge; keyboard range and mana remain finite, and Aqua supplies her resurrection. Cielo's strength is directly demonstrated, while healing is offered by her and credited by Megumin after the quest (FD-U012 P163/P388-390); apologies P404/P422 are not separate casts. Erika's trap lapse coexists with speed, rehearsal and a correct quiz answer. Charlie reads the manual and later gives a correct warning despite disclosure errors. Daniel learns barehand cost, acquires gloves and later fails to attend to their loss. Stipulated hypothetical skills earn no canonical competence.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_FANTASTIC_DAYS_COHORT30_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 31 bounded receiving — 2026-10-24T07:16:33.598838+00:00
+
+Gilbert Heal/Shield aid coexists with failed exorcism and need for a scroll user. Chiho actual attack and real vulnerability coexist with harmful health claims. Otohime protection depends on defense, allies, resources and applicable Covering doubling; final 41→82 survival uses no Death Return. Temiren identification/scroll successes do not erase cost or failed evasion.21 trap detection 15 does not cover GM event lightning; statue recovery explicitly includes undead as facility data, not Heal/miracle. Stipulated hypothetical arithmetic and eligibility earn no canonical competence.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_TRPG_REPLAY_COHORT31_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 32 individual receiving — 2026-10-24T09:20:49.568045+00:00
+
+Brad coordinates complementary spells and actual recovery but misdescribes an interrupted seal and initially accepts the scroll category mistake. Rosary recognition and barrier objection coexist with actual failed exorcism and possession. The leader attempts Charm on a mistaken target; group defense is not her uniquely observed cast. The small worker fetches help and offers delay without a performed victory. Aigis chooses departure; household security, reported acquisition and noble complaint are separate competence planes. No new skill is imported into Lolisa or a principal model.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MASK_CLIENTS_COHORT32_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 33 individual receiving — 2026-10-24T10:43:54.974512+00:00
+
+Karen arranges work and pays for one kill, but two item uses are prevented and guards arrive behind bars. Her claimed high level does not demonstrate a spell or successful delay. Megumin identifies the manufactured random-summon item; Kazuma supplies the broader business inference. Beat's village experience and Clarice's claimed equipment safety are self-reports, not witnessed combat successes. Guard warnings, duty, capture and later response retain their own role scope and unresolved memberships.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_CONTEXP_CAST_COHORT33_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 34 individual receiving — 2026-10-24T12:23:53.695527+00:00
+
+Lucy’s persistence and resistance are locally represented; follower counts and Regina’s interventions remain attributed. The Princess’s selective detector-compatible speech is not proof of total innocence or unlimited competence. Money, praise and intimate offers fail; rooted dependence limits relocation. Upper-body destruction leaves roots requiring disposal. Biflantz’s recent battle is a report, not a measured feat. Serena’s divine-mechanics explanation, Kazuma’s conjecture and Aqua’s theory remain distinct from an observed Regina decision.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN11_CAST_COHORT34_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 35 bounded reported-cast receiving — 2026-10-24T13:11:58.197962+00:00
+
+MAIN07 reports Maris breaking Keith’s nose; DUST05 assigns the associated blow to Maris without newly certifying that injury. Selis’s reported joint violence and the current unnamed assailant’s punch are not a measured stable combat ability or certain personal join. The church visit does not complete the intended curse consultation.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN07_REPORTED_CAST_COHORT35_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 36 animal agency and reported sale — 2026-10-24T14:05:41.973035+00:00
+
+Megumin’s early high-mana testimony and rejected spell/flight/breath expectations retain their source-world authority. MAIN15 growth is observed while potion administration is reported. Neither an exact level,measured zero mana,unchanged later high mana,dragon transformation nor watched Zel combat follows. Paw training is attempted,without successful paw performance.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ZEL_COHORT36_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort37 Main13 cast and qualified neighboring agents — 2026-10-24T15:26:24.755654+00:00
+
+Duke actual knife/fire/holy capacities differ from judgment and usable advantage. His claimed lie-aura theory is not calibrated omniscience;lich power creates an adverse holy/drain matchup. The seller finite stock/caveat is useful input,while Kazuma retrieval fails. Plant speech is actually represented despite adult infant-language assumptions;no nutritional or developmental universal follows.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN13_CAST_COHORT37_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort38 Perie and selected Dust06 roles — 2026-10-24T17:10:38.125614+00:00
+
+Perie actual speed,claws,reach and accurate aerial withdrawal from danger qualify a blanket mindless-brute reading. Wings/horns are shown;Rionor explains the open-backed costume practicality without disproving her liking it. The planted-spear encounter defeats her approach locally,not on a universal power scale. Cure is her report and severe aftermath is not an independent death examination. The guard reasons from likeness,prior escapes and an instruction while wrongly identifying the outside princess.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_PERIE_COHORT38_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort39 Rouzeri,store owner and helmeted noble — 2026-10-24T19:06:19.622893+00:00
+
+Rouzeri actual transformation,flight,breath and scale vulnerability differ from her threat appraisal and attributed aura lore;team assistance matters. Owner trade,meal defense,recognition and spear provision coexist with overstock error and provocation. Tip failureP832/neglect allegationP834/repair account have distinct warrants. Noble actual riding,spear work and trap assistance do not make noisy-device flooding planned or horses universally language-fluent.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ROUZERI_STORE_NOBLE_COHORT39_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort40 Doreck, Gaibil, Bridol king and head butler — 2026-10-24T21:08:27.831290+00:00
+
+Gaibil public cookie/weak-grip/pen-callus/knighthood performance is not real Doreck bodily biography. Doreck revised own-strength request is not achieved cure. Butler useful teaching and coordination coexist with Feit identity surprise and missed hanging. Rival/junior fight and salary turns stay separately attributed or pair-level;magical assistance and careful dragon descent oppose universal incompetence or a death claim.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CONT_CAST_COHORT40_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort41 — documentary makers, plants and encounter partners — 2026-10-24T22:38:34.409784+00:00
+
+MAIN02/05scientist has real reported creative work and present game artifacts alongside misread dog drawing,battery failure,non-electromagnetic railgun naming,makeshift limited-life parts and others implementation of Destroyer. Project responsibility is not every manufacturing act. Dust02orb resemblance/settings are separately attributed;first activator history,not inherent idleness,explains Dust resistance. Actual shared combat and Leen Lightning remain;lake fruit transfer does not test promised week-long durability.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_LAKE_DIARY_DINNER_COHORT41_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort42 — criminal trio and supporting roles — 2026-10-25T00:36:03.269045+00:00
+
+Small worker actual rehearsal/performance coexists with failed cover and an aborted dream attempt; the alleged Charm is Dust lie. Chief does not know every rendezvous detail, and the warning reader is not assigned by one colloquial ending. Party carrying, shields and rope work are real shared contributions. Contracted attacker is struck by spear butt end, not a blade; bath attendant actual boundary and old couple practical shelter retain separate owners.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CRIMINAL_TRIO_COHORT42_EVIDENCE_INDEX.md). Exact containing publication remains pending;the full program continues.
+
+
+## Cohort43 — Yorimichi 1 visitors and supporting cast — 2026-10-25T02:36:22.720524+00:00
+
+Ozuma’s actual water assistance and timely wolf warning coexist with mistaken injury and credibility appraisals. Crow’s P281 metric critique is valid despite status defense and harmful intent. Akyua’s heal and Rakuresu’s protective offer are preempted, not performed failures. Megumi proposes reinforcement without carrying it out. The veteran’s nominal odds exploit stats; no rigged die or performed failed Blessing is invented. Recruiter report comparison does not give him the narrator’s private knowledge.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI01_VISITORS_COHORT43_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort44 — Yorimichi 2 cast and supporting roles — 2026-10-25T04:08:32.596571+00:00
+
+The dryad helps against deer but does not have unlimited boss-deer control; remote weed control remains Kazuma’s inference. The follower changes hostages and leverage but has no demonstrated completed escape or final spell impact. The storm spirit takes intermediate spells, thins after three actual Explosions and bows; Aqua’s explanation and Kazuma’s annual-purpose inference retain their warrants. Cub meows, approach, garment play and sleep do not prove trained tactical obedience. Japan travel is actual despite later memory loss; skill use does not establish general competence with every device.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI02_CAST_COHORT44_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort45 — Yorimichi 3 individuals and supporting roles — 2026-10-25T07:34:24.234913+00:00
+
+Actual capabilities have finite contexts: Shumel casts a dangerous spellU014375 but Darkness intercepts381 and uses the event383; guards cut Bind and remember tactics463/471–472; Melvirei balances water and healsU018345–346/408–410 while learning/comprehension remain hypotheses. Prototype sweeping/alarm/explosionU01690–111 does not demonstrate a humanlike mind and is not the sold later stock368. The EXP03 returnU034492–515/U04513–54 ties the Hoost aftermath and capital invitation specifically to existing routes, with an unnamed probable Rex counterpart and a broader coalition rather than automatic Sophie/Terry voices.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI03_CAST_COHORT45_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort46 — Yorimichi 4 individuals and source roles — 2026-10-25T10:26:04.006105+00:00
+
+Angie actual Sharpness/mineral techniqueU018471-484 and kobold kills510 coexist with uncertainty, resource dependence and a dangerous pursuit whose onset is elided. Her attempted Sigil Burst is not completed before Megumin Explosion609. The weather inquiryU012500-506 is compressed; no extra preliminary escort casting is explicitly narrated. Ignis actually uses spear/wire interceptionU020333-347, while archer group credit402 does not assign each earlier shot to one speaker. Dark Stalker/Assassin prepare weapons and poisonU014415-449 without a performed rescue attack; reported later teaching/potion use remain separate from the unseen original lesson/transfer.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI04_CAST_COHORT46_EVIDENCE_INDEX.md); [current post-freeze qualifications](../09%20Audits%20and%20Manifests/KONOSUBA_COHORT46_POST_FREEZE_SOURCE_QUALIFICATIONS_01.json). Exact containing publication is pending; the full program continues.
+
+
+## Cohort47 — Keele, early royal roles and supporting encounters — 2026-10-25T12:57:39.814894+00:00
+
+The Beginner Killer sniffs/passes the concealed party MAIN02U014517/522 and later targets Taylor668 before eye obstruction681 and escape686. Species hunting explanations530/534-535 do not prove deliberate goblin herding in this instance; no kill is shown. Castle guards contribute real restraint MAIN11U012581/584/599 while some earlier blockers are disabled; four initial action roles and a larger later contingent cannot be summed as unique people. Barrier users assist the gatekeeper MAIN17U011117/132 and repair149, but the barrier fails155; his own infinite-mana claim142 is not every crew member's resource or proof of invulnerability.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT47_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort48 — MAIN16 dungeon cast and source-qualified supporting encounters — 2026-10-25T15:05:58.178067+00:00
+
+Gil interrupted magic instruction186-189 is not a Stella cast. Ogre status32 is Kazuma inference; actual last-ogre restraint and killing41 remain. Dragon breath preparation88 is Vanir warning; Wiz feared bite89 is hypothetical,whereas Vanir arm loss93 and lightning kill98 are actual. Same-corpse necromancy117-122 changes state without adding another individual. Kazuma shallow minotaur slash445 does not win the encounter. Vampire class-limit answer528 fits armor failure524 but his market generalization532 is not exhaustive expertise. Human murder-ray fatality406-408 remains hypothetical. No universal species hierarchy,unlimited body repair or independent capability grade follows.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT48_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort49 — final castle defenders and source-qualified command — 2026-10-25T16:49:44.123736+00:00
+
+Pain’s alternate perception survives Flash424,but Aqua contact and magic weapons qualify immunity. The gatekeeper regenerates and recognizes range disadvantage142;claimed infinite mana does not establish infinite throughput or survival. The king takes an ordinary leg wound157,conserves resources and actually fields a buffed smaller golem263;no automatic on-sight spell learning. Retainers cast the opening lightningU013122–124;nine retainers plus king make ten. Seal effects,local ally enhancement and global monster weakening are separate. Mammon’s initial skill-versus-poison collapse371 and exact fatal transition stay unresolved.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT49_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort50 — incidental roles and supporting castle actors — 2026-10-25T18:26:58.080611+00:00
+
+The tea-server rebrews and denies blame; Kazuma attributes the water to Aqua. Mammon actually strikes once and a later attempt is interrupted. Three interceptors become two free plus one bound; two arrivals make four free and release restores five. Coordination, imitation detection, Decoy redirection and defeat coexist. Nine retainers plus king make ten; the initial lightning belongs to subordinates, without exact allocation to every figure. Skeleton detection/strike is direct, precise beheading and Aqua finishing are inferred. Downed bodies do not certify every death.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT50_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## C51/C52 — competence, enabling conditions and control loss
+
+**Source class/admission phase:** already admitted artbook/fanbook fiction and TRPG guide/reference/scenario material; source-known retrospective consolidation. [C51](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT51_ART_REFERENCE_EVIDENCE_INDEX.md) and [C52](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT52_TRPG_REFERENCE_GUIDE_SCENARIO_EVIDENCE_INDEX.md) provide the precise routes. Supplied scenario capacities and branches remain unplayed.
+
+The fanbook Medusa owner has a functioning venture, recruits advice and demonstrably learns incentive and resource-conservation ideas. She also misjudges the strength available in Axel and is surprised by the toilet question. Those are separable strengths and knowledge gaps; her false level claim supplies no replacement true level. Kazuma's suggestions, her notes, represented attacks and installed defenses must not be combined into one completed implementation. The crystal mediates particular viewed invasions, with no unlimited surveillance capacity established. (FAN-MEM S097–099, printed95–97.)
+
+The water supplier performs Create Water in the reprinted story. His reported history and the woman's gratitude cannot enlarge that one displayed capacity into unlimited magical power or a universal altruist policy. In Blessing, the high-level Archwizard employee and weather arrangements are reported institutional claims. Greed's rank and changed reception of Darkness are social resources, not proof of personal combat ability. (FAN-MEM S110–111; ART-BLESSING S142–148.)
+
+| C52 subject | Enabling resource or demonstrated/scripted capacity | Boundary retained |
+| --- | --- | --- |
+| Guide newcomer, CORE S252–262 | Survives the narrated arrival, acquires money, learns registration and revises immediate appraisals; possesses a goddess-given sword. | Sword possession does not identify its name, the newcomer's class or exact combat proficiency. Megumin's eyepatch is explained as decoration rather than a sealed power. |
+| Okina, CORE S303–305/S312 | Harvest timing, warning signs, loaned tools, transport and a protected grove support domain-specific expertise. | Back trouble limits labor; forgotten traps create a hazard despite experience. The tools' described effects do not establish a performed Sleep spell or successful PC harvest. |
+| Boren, ADV S298–301/S307–310 | Excavation/repair and the strengthening work history have authorial support. He protects the control device and uses specified attacks. | Army candidacy, divine-supremacy boasts and controlled invincibility are different claims. His surviving order fails after device loss; skill does not imply effective command in the changed state. |
+| Four captives, ADV S305–306/S310 | Separate information and equipment-dependent offers can support an escape/diversion branch. | The party's confiscated gear constrains action. Exclusion from round combat does not erase their agency or prove inability in other conditions. |
+| Metal Mōrā, ADV S301–309 | Internal control device, external barrier, detection, drill and emergency ejection have separately specified functions. | Device HP100/defense10 is not the vehicle's stat line. General HP500 and encounter HP100×PC count have different scopes; after barrier loss the encounter specifies zero defenses. No exhaustive balance audit follows. |
+
+Core optional divine armor gives physical defense CL×3 and magical defense CL; Fate Advance's afterplay threshold includes equality with negative Luck (CORE S202/S204). These attributable precision qualifications retain the old annotations and do not import optional mechanics into main-novel bodies. Across these cases, capacity, resources, permission, information, execution and achieved outcome remain separate dimensions.

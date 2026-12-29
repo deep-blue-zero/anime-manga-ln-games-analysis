@@ -4,7 +4,9 @@ artifact_type: evidence_audit
 scope: E24
 generation: V2
 status: canonical
-source_boundary: Episode 24 supplemental motion evidence only; no post-E24 source
+last_updated: 2026-12-28
+revision: FORM-2026-12-28J
+source_boundary: Episode 24 supplemental motion evidence with E24 Mandarin WEB corrections on picture order, sound and testimony; no post-E24 source
 supersedes:
 - series/to-be-hero-x/04 V2 Evidence and Revision/TBHX_V2_E24_VIDEO_AUDIT_PLAN.md
 superseded_by: []
@@ -13,6 +15,8 @@ title: To Be Hero X V2 — Episode 24 Video Evidence Audit
 ---
 
 # To Be Hero X V2 — Episode 24 Video Evidence Audit
+
+> **Current reading · FORM-2026-12-28J.** See [E24 §§6–7](Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md). Use Z9–16 with §1.2. X changes his clothes **before** the opening kicks. Read the Commission discussion with three notices to hunt him down (Z17–20, Z37). Amend §2.2. They land outside. The pursuit resumes inside (Z41–43, Z50). For the car in §§2.2–3 use Z34–35. The billboard already has a projecting car. X is behind the windscreen before the second crack. For §3 use Z56–58. Distinguish three bursts of lettering and two clear snaps. For the history compare Z60 and Z63–67. Read §§5.2–3 with Z72, Z82–83 and Z90–91. About 51 seconds separate X's claim of persistence and the comparison with Fear. There is another long pause before he speaks about the coin. See Z94–116 for ten units presented, the FOCUS report and the limits of the configuration. Correct §§4.2–4.3. The production overlay ends at W1313.708–1313.750 before the final exchange. Both parts of X’s answer belong to the story.
 
 # 1. Clip 01 — home-phase anti-X assault
 
@@ -68,7 +72,7 @@ This makes the old epigram `I am not your God. I am going home.` more precise:
 1. The anti-X battle expands from the domestic phase into public urban space.
 2. X continues to answer escalation through world-state manipulation rather than a conventional exchange of greater destructive attacks.
 3. X discontinuously relocates to a skyscraper rooftop.
-4. X causes a usable car to become present and uses it in the escape.
+4. X drives off in a car which appears to come off a billboard (Z34).
 5. The exact car mechanism remains open: creation, relocation, representational extraction, or broader world-state substitution.
 6. The pursuit continues at city scale.
 7. X ultimately uses another discontinuous relocation to escape into a bar.
@@ -80,7 +84,7 @@ This makes the old epigram `I am not your God. I am going home.` more precise:
 |---|---|---|---|
 | X authority primarily concerns representational dimensionality. | Rooftop relocation, car appearance, and bar relocation expand the observable effect space. | `STRENGTHEN / EXPAND` | Use **representational/world-state sovereignty** as current umbrella. |
 | Rooftop/bar movement can be described as teleportation. | Discontinuous location changes are visible. | `CONFIRM PHENOMENOLOGY / KEEP MECHANISM OPEN` | `spatial transposition` preferred for specialist analysis. |
-| X may only alter persons/self. | A large ordinary vehicle becomes present for use. | `EXPAND` | X can affect object presence/state at large scale. |
+| X may only alter persons/self. | The car projects beyond the lettering at W655.458. Underside visible by W657.833. X inside at W660.125, ahead of the change at W660.792 (Z34–35). | `EXPAND` | He escapes in a working vehicle. The sign could supply the car, its model or cover for an exchange. |
 | X's fight objective is victory through superior force. | He repeatedly redirects the conflict toward escape and finally leaves it. | `REJECT / REVISE` | His operational success condition is often **termination/exit**, not domination. |
 
 ## 2.4 Character/philosophy implication
@@ -98,7 +102,7 @@ His world-state authority is extensive; his chosen ends remain deliberately fini
 ## 2.5 Still open
 
 - exact mechanism of rooftop relocation;
-- exact mechanism/provenance of the summoned/instantiated car;
+- what the sign supplies and which change requires a new gesture,
 - exact mechanism of bar relocation;
 - whether coin/snap cues are required in each operation;
 - whether the city-scale transitions use one power or several related subroutines;
@@ -121,12 +125,12 @@ His world-state authority is extensive; his chosen ends remain deliberately fini
 3. A-Hu explicitly asks `这是哪儿` — **Where is this?**
 4. X answers by inviting him to `来看看` the truth.
 5. This confirms a **shared diegetic history-space / authored world-state**.
-6. The beverage can remains visually coherent across several transformation regimes, demonstrating continuity of a selected ordinary object.
+6. The can turns through several treatments before it drops from view at the last burst of lettering. Its fate stays open (Z56).
 7. X presents Zero's hidden history inside this environment.
 8. X calls Zero the world's first `恶龙` — evil dragon — while revealing that he began as the first hero.
-9. The source therefore rejects both:
-   - the Association's external-Demon-King simplification; and
-   - any reading that X is merely exonerating Zero.
+9. X's accusation invites two distinctions (Z60, Z63–67).
+   - A-Hu can remember the defeat of Demon King Zero accurately even if the record lost the story of how a hero became a tyrant.
+   - X holds Zero responsible for killing one defiant hero and then many more heroes. He leaves the actions of the later victims unstated.
 10. A-Hu explicitly repeats the familiar public history that heroes united through Trust to destroy `魔王Zero`.
 11. X frames the alternative account as truth forbidden from discussion by the Association.
 12. The episode explicitly links the historical suppression to burying Zero in collective memory.
@@ -139,7 +143,7 @@ His world-state authority is extensive; his chosen ends remain deliberately fini
 |---|---|---|---|
 | Zero sequence may be an extradiegetic flashback/projection. | A-Hu asks where they are after a shared transport sequence; X invites him to look at the truth. | `REJECT / REVISE` | Shared diegetic history-space / authored world-state. |
 | X may simply teleport A-Hu into a location. | Transition passes through multiple graphic, grid, vortex, and crystalline states. | `STRENGTHEN WORLD-STATE MODEL` | Transport itself is representationally layered; exact cosmology open. |
-| Snap may be necessary for major X transitions. | No clearly visible snap is the sole activation cue; the can/gesture and scene re-encoding dominate the transition. | `DOWNGRADE NECESSITY MODEL` | Snap remains recurrent cue, not proven prerequisite. |
+| Snap may be necessary for major X transitions. | Over the table there are distinct snaps with changes at the hand at W915.833–916.042 and W921.792–921.958. An explosion dominates the intervening burst of lettering at W918.042–918.250. Likely shared sound component, weaker evidence for a third snap (Z56–58). | `DOWNGRADE NECESSITY MODEL` | Strong association. Changes continue with the arm already up. No requirement of one snap per change established. |
 | X's counter-history might rehabilitate Zero. | X explicitly calls Zero the first evil dragon and shows his murders after apotheosis. | `REJECT` | X condemns Zero's tyranny while restoring hero-origin causality. |
 | Association's founding myth is only political propaganda. | X explicitly links suppression to burying Zero in people's memory. | `STRENGTHEN / EXPAND` | Historical control is also plausible Trust/Fear containment. |
 | History-space proves objective past access. | X controls the representational environment; provenance is unstated. | `PROTECT BOUNDARY` | Treat as X's narrated/shown forbidden history, not proven time travel. |

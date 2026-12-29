@@ -1,0 +1,1110 @@
+{
+  "schema": "uma-musume/codex-observation-freeze-inventory/v1",
+  "artifact_id": "UM_RTTT_CX_PARTICIPANT_EXPOSURE_AND_OBSERVATION_FREEZE_MANIFEST",
+  "artifact_type": "participant_exposure_and_observation_freeze_manifest",
+  "series": "uma-musume",
+  "installment": "road-to-the-top",
+  "generation": "V1",
+  "status": "draft_noncurrent",
+  "supersedes": [],
+  "superseded_by": [],
+  "do_not_use_as_current_authority": true,
+  "do_not_use_as_literary_evidence": true,
+  "recorded_date": "2026-12-04",
+  "team_owner": "codex",
+  "source_unit": "RTTT_FILM_BD",
+  "source_id": "UM-RTTT-2024-FILM-BD-W01",
+  "source_sha256": "6c4a9bae6c515790f3ce00b95b982d82700a7749d5f31c289825a0fcccf0bd5f",
+  "analytical_basis_commit": "d0a35726dd0662b13cb68d8efc002166bec87afd",
+  "basis_main_audit_run": "47283654381",
+  "basis_main_audit_result": "SUCCESS_BEFORE_SOURCE_START",
+  "stage_state": "ORIGINAL_OBSERVATION_FREEZES_RECORDED_INTERNAL_RECONCILIATION_NOT_CERTIFIED",
+  "scope": "Metadata-only inventory; no analytical findings or source payloads",
+  "principal_original_freeze": {
+    "path": "UM_RTTT_CX_P_OBSERVATION_FREEZE.json",
+    "bytes": 5148,
+    "sha256": "85235fc1dd4cc20e4b6173589124810a594f4a858ee63d8dd768167580ea45e9",
+    "source_cutoff_utc": "2026-12-04T07:55:17Z",
+    "final_capture_file_close_utc": "2026-12-04T07:56:13.7887624Z",
+    "manifest_created_utc": "2026-12-04T07:56:44.6628675Z",
+    "peer_findings_unread_at_freeze": true,
+    "cross_model_findings_unread_at_freeze": true
+  },
+  "participants": [
+    {
+      "key": "CX-P",
+      "role": "principal analyst and integrator",
+      "context": "root Codex execution",
+      "source_scope": "complete film through declared supported routes",
+      "freeze_status": "WHOLE_UNIT_SUPPORTED_ROUTE_OBSERVATIONS_FROZEN",
+      "source_cutoff_utc": "2026-12-04T07:55:17Z",
+      "prior_exposure": "Common architecture/research responsibilities; sparse Phase A Japanese anchors, production/credit stills and glyph diagnostics; title/racing-name familiarity and possible learned historical-result associations quarantined; architecture-only Gemini authorization objection, no Gemini analytical findings",
+      "prospective_limit": "No wholly unexposed or outcome-naive credit for disclosed material or learned associations",
+      "peer_findings_before_original_freeze": "NONE per original manifest",
+      "coverage_basis": "17 capture opening coverage sections and immutable principal manifest",
+      "coverage": {
+        "ocr_rows": 1664,
+        "overview_sheets": 170,
+        "retained_tile_appearances": 3390,
+        "native_jpeg_refs_distinct": 84,
+        "checked_pgs_cue_indices_distinct": 256,
+        "extra_tail_pngs": 4,
+        "audio_perception": false,
+        "continuous_av_perception": false
+      }
+    },
+    {
+      "key": "CX-L",
+      "role": "independent Japanese-language and character specialist",
+      "context": "fresh native context /root/cx_language_character; no conversation fork",
+      "freeze_status": "PARTICIPANT_REPORTED_FROZEN_ORIGINAL_HASHES_VERIFIED",
+      "reported_observation_freeze_utc": "2026-12-04T07:05:13Z",
+      "reported_contribution_freeze_utc": "2026-12-04T07:10:25Z",
+      "exposure": "Neutral source/basis assignment before independent source observations; principal findings withheld; unrecorded learned familiarity remains unknown",
+      "coverage_basis": "original neutral participant receipts in checkpoint; analytical bodies not opened by compiler",
+      "coverage": {
+        "ocr_rows_reported": 1664,
+        "original_pgs_appearances_reported": 120,
+        "native_stills_reported": 35,
+        "overview_sheets_reported": null,
+        "audio_perception_reported": false,
+        "continuous_av_perception_reported": false
+      }
+    },
+    {
+      "key": "CX-V",
+      "role": "independent cinematic-form and racing specialist",
+      "context": "fresh native context /root/cx_form_racing; no conversation fork",
+      "freeze_status": "PARTICIPANT_REPORTED_FROZEN_ORIGINAL_HASHES_VERIFIED",
+      "reported_final_freeze_utc": null,
+      "freeze_time_limit": "No precise final analytical freeze instant supplied in neutral receipt; filesystem write times recorded separately, not substituted",
+      "exposure": "Neutral source/basis assignment; own chronological source inspection before principal findings; unrecorded learned familiarity remains unknown",
+      "coverage_basis": "original neutral participant receipt; analytical bodies not opened",
+      "coverage": {
+        "ocr_rows_reported": 1664,
+        "overview_sheets_reported": 170,
+        "retained_pictures_reported": 3390,
+        "native_jpeg_checks_reported": 137,
+        "original_pgs_crops_reported": 58,
+        "observation_count_reported": 83,
+        "audio_perception_reported": false,
+        "continuous_av_perception_reported": false
+      },
+      "historical_header_limit": "Notes header retains ENTERING_STATE_RECORDED_BEFORE_SOURCE; later participant freeze receipt binds completed original bytes without header rewrite"
+    },
+    {
+      "key": "CX-R",
+      "role": "distinct independent critical reviewer",
+      "context": "fresh native context /root/cx_independent_critic; no conversation fork",
+      "freeze_status": "INDEPENDENT_DIAGNOSTIC_OBSERVATIONS_FROZEN",
+      "declared_frozen_at_utc": "2026-12-04T07:07:39Z",
+      "original_manifest_ref": "../04_Contributions/UM_RTTT_CX_R_INDEPENDENT_FREEZE.json",
+      "exposure": "Frozen manifest reports no principal claims, other contributions, cross-model findings or external/historical source access before source-observation freeze; later candidate review is separate",
+      "coverage_basis": "frozen reviewer manifest and source-coverage metadata, not observation body",
+      "coverage": {
+        "lexical_navigation_cues": 1664,
+        "lexical_status": "MACHINE_OCR_UNVERIFIED",
+        "overview_sheets": 35,
+        "overview_source_frames": 690,
+        "full_size_jpeg_stills": 14,
+        "original_pgs_images": 62
+      }
+    }
+  ],
+  "principal_capture_coverage": [
+    {
+      "capture": "0001",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0001.md",
+      "ocr_range": [
+        1,
+        47
+      ],
+      "ocr_count": 47,
+      "ocr_tail_ms": 180722,
+      "sheet_range": [
+        1,
+        6
+      ],
+      "overview_tiles": 120,
+      "overview_tail_nominal_ms": 168000,
+      "native_jpeg_refs": [
+        "RAW-000030",
+        "RAW-000067",
+        "RAW-000084",
+        "RAW-000116"
+      ],
+      "native_jpeg_count": 4,
+      "checked_pgs_cue_indices": [
+        6,
+        7,
+        20,
+        25
+      ],
+      "checked_pgs_count": 4,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0002",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0002.md",
+      "ocr_range": [
+        48,
+        136
+      ],
+      "ocr_count": 89,
+      "ocr_tail_ms": 436728,
+      "sheet_range": [
+        7,
+        16
+      ],
+      "overview_tiles": 200,
+      "overview_tail_nominal_ms": 435440,
+      "native_jpeg_refs": [
+        "RAW-000370",
+        "RAW-000387"
+      ],
+      "native_jpeg_count": 2,
+      "checked_pgs_cue_indices": [
+        89,
+        90,
+        93,
+        109,
+        112,
+        113,
+        122,
+        125
+      ],
+      "checked_pgs_count": 8,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0003",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0003.md",
+      "ocr_range": [
+        137,
+        251
+      ],
+      "ocr_count": 115,
+      "ocr_tail_ms": 812645,
+      "sheet_range": [
+        17,
+        24
+      ],
+      "overview_tiles": 160,
+      "overview_tail_nominal_ms": 812729,
+      "native_jpeg_refs": [
+        "RAW-000424",
+        "RAW-000445",
+        "RAW-000545",
+        "RAW-000626",
+        "RAW-000652"
+      ],
+      "native_jpeg_count": 5,
+      "checked_pgs_cue_indices": [
+        73,
+        140,
+        146,
+        152,
+        155,
+        157,
+        173,
+        203,
+        208
+      ],
+      "checked_pgs_count": 9,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0004",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0004.md",
+      "ocr_range": [
+        252,
+        331
+      ],
+      "ocr_count": 80,
+      "ocr_tail_ms": 1129837,
+      "sheet_range": [
+        25,
+        31
+      ],
+      "overview_tiles": 140,
+      "overview_tail_nominal_ms": 1119848,
+      "native_jpeg_refs": [
+        "RAW-000770",
+        "RAW-000836",
+        "RAW-000854"
+      ],
+      "native_jpeg_count": 3,
+      "checked_pgs_cue_indices": [
+        255,
+        268,
+        273,
+        277,
+        289,
+        291,
+        297,
+        307,
+        318,
+        320
+      ],
+      "checked_pgs_count": 10,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0005",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0005.md",
+      "ocr_range": [
+        332,
+        434
+      ],
+      "ocr_count": 103,
+      "ocr_tail_ms": 1490239,
+      "sheet_range": [
+        32,
+        43
+      ],
+      "overview_tiles": 240,
+      "overview_tail_nominal_ms": 1496490,
+      "native_jpeg_refs": [
+        "RAW-001104",
+        "RAW-001107",
+        "RAW-001122",
+        "RAW-001127",
+        "RAW-001146",
+        "RAW-001155",
+        "RAW-001177",
+        "RAW-001217"
+      ],
+      "native_jpeg_count": 8,
+      "checked_pgs_cue_indices": [
+        340,
+        342,
+        344,
+        376,
+        377,
+        390,
+        392,
+        406,
+        407,
+        408,
+        416,
+        419,
+        421,
+        425,
+        431,
+        432
+      ],
+      "checked_pgs_count": 16,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0006",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0006.md",
+      "ocr_range": [
+        435,
+        517
+      ],
+      "ocr_count": 83,
+      "ocr_tail_ms": 1784199,
+      "sheet_range": [
+        44,
+        51
+      ],
+      "overview_tiles": 160,
+      "overview_tail_nominal_ms": 1795418,
+      "native_jpeg_refs": [
+        "RAW-001302",
+        "RAW-001409",
+        "RAW-001434",
+        "RAW-001435",
+        "RAW-001436",
+        "RAW-001438",
+        "RAW-001440"
+      ],
+      "native_jpeg_count": 7,
+      "checked_pgs_cue_indices": [
+        437,
+        454,
+        462,
+        463,
+        465,
+        477,
+        480,
+        494,
+        504,
+        506,
+        507,
+        515,
+        517
+      ],
+      "checked_pgs_count": 13,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0007",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0007.md",
+      "ocr_range": [
+        518,
+        600
+      ],
+      "ocr_count": 83,
+      "ocr_tail_ms": 2167707,
+      "sheet_range": [
+        52,
+        60
+      ],
+      "overview_tiles": 180,
+      "overview_tail_nominal_ms": 2166580,
+      "native_jpeg_refs": [
+        "RAW-001560",
+        "RAW-001561",
+        "RAW-001569",
+        "RAW-001633",
+        "RAW-001643",
+        "RAW-001711",
+        "RAW-001734",
+        "RAW-001738"
+      ],
+      "native_jpeg_count": 8,
+      "checked_pgs_cue_indices": [
+        518,
+        519,
+        520,
+        524,
+        525,
+        528,
+        529,
+        531,
+        532,
+        533,
+        535,
+        536,
+        539,
+        549,
+        550,
+        551,
+        555,
+        557,
+        559,
+        562,
+        567,
+        574,
+        577,
+        579,
+        584,
+        597
+      ],
+      "checked_pgs_count": 26,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0008",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0008.md",
+      "ocr_range": [
+        601,
+        673
+      ],
+      "ocr_count": 73,
+      "ocr_tail_ms": 2444567,
+      "sheet_range": [
+        61,
+        67
+      ],
+      "overview_tiles": 140,
+      "overview_tail_nominal_ms": 2437435,
+      "native_jpeg_refs": [
+        "RAW-001787",
+        "RAW-001822",
+        "RAW-001886",
+        "RAW-001919"
+      ],
+      "native_jpeg_count": 4,
+      "checked_pgs_cue_indices": [
+        601,
+        609,
+        610,
+        628,
+        638,
+        639,
+        644,
+        655,
+        657,
+        658,
+        659,
+        673
+      ],
+      "checked_pgs_count": 12,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0009",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0009.md",
+      "ocr_range": [
+        674,
+        766
+      ],
+      "ocr_count": 93,
+      "ocr_tail_ms": 2801590,
+      "sheet_range": [
+        68,
+        82
+      ],
+      "overview_tiles": 300,
+      "overview_tail_nominal_ms": 2793019,
+      "native_jpeg_refs": [
+        "RAW-002226",
+        "RAW-002266",
+        "RAW-002310",
+        "RAW-002352"
+      ],
+      "native_jpeg_count": 4,
+      "checked_pgs_cue_indices": [
+        675,
+        676,
+        685,
+        718,
+        719,
+        720,
+        729,
+        730,
+        731,
+        732,
+        733,
+        735,
+        737,
+        745,
+        748,
+        756,
+        761,
+        762,
+        765
+      ],
+      "checked_pgs_count": 19,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0010",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0010.md",
+      "ocr_range": [
+        767,
+        862
+      ],
+      "ocr_count": 96,
+      "ocr_tail_ms": 3199029,
+      "sheet_range": [
+        83,
+        92
+      ],
+      "overview_tiles": 200,
+      "overview_tail_nominal_ms": 3200113,
+      "native_jpeg_refs": [
+        "RAW-002394",
+        "RAW-002417",
+        "RAW-002446",
+        "RAW-002582",
+        "RAW-002670"
+      ],
+      "native_jpeg_count": 5,
+      "checked_pgs_cue_indices": [
+        768,
+        769,
+        772,
+        774,
+        776,
+        778,
+        780,
+        781,
+        788,
+        789,
+        791,
+        803,
+        814,
+        834,
+        838,
+        848,
+        849,
+        852,
+        853,
+        856
+      ],
+      "checked_pgs_count": 20,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0011",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0011.md",
+      "ocr_range": [
+        863,
+        970
+      ],
+      "ocr_count": 108,
+      "ocr_tail_ms": 3609272,
+      "sheet_range": [
+        93,
+        102
+      ],
+      "overview_tiles": 200,
+      "overview_tail_nominal_ms": 3604059,
+      "native_jpeg_refs": [
+        "RAW-002718",
+        "RAW-002777",
+        "RAW-002798",
+        "RAW-002928",
+        "RAW-002944"
+      ],
+      "native_jpeg_count": 5,
+      "checked_pgs_cue_indices": [
+        866,
+        868,
+        884,
+        885,
+        888,
+        899,
+        902,
+        906,
+        909,
+        913,
+        916,
+        918,
+        928,
+        939,
+        940,
+        942,
+        960,
+        964
+      ],
+      "checked_pgs_count": 18,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0012",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0012.md",
+      "ocr_range": [
+        971,
+        1093
+      ],
+      "ocr_count": 123,
+      "ocr_tail_ms": 4011799,
+      "sheet_range": [
+        103,
+        111
+      ],
+      "overview_tiles": 180,
+      "overview_tail_nominal_ms": 4012383,
+      "native_jpeg_refs": [
+        "RAW-003017",
+        "RAW-003084",
+        "RAW-003223",
+        "RAW-003279"
+      ],
+      "native_jpeg_count": 4,
+      "checked_pgs_cue_indices": [
+        979,
+        989,
+        992,
+        993,
+        1006,
+        1008,
+        1015,
+        1020,
+        1021,
+        1022,
+        1031,
+        1066,
+        1067,
+        1071,
+        1074,
+        1085,
+        1086,
+        1089
+      ],
+      "checked_pgs_count": 18,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0013",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0013.md",
+      "ocr_range": [
+        1094,
+        1212
+      ],
+      "ocr_count": 119,
+      "ocr_tail_ms": 4449654,
+      "sheet_range": [
+        112,
+        122
+      ],
+      "overview_tiles": 220,
+      "overview_tail_nominal_ms": 4448486,
+      "native_jpeg_refs": [
+        "RAW-003295",
+        "RAW-003360",
+        "RAW-003412",
+        "RAW-003524"
+      ],
+      "native_jpeg_count": 4,
+      "checked_pgs_cue_indices": [
+        1096,
+        1097,
+        1099,
+        1118,
+        1119,
+        1127,
+        1134,
+        1138,
+        1143,
+        1156,
+        1162,
+        1166,
+        1176,
+        1177,
+        1178,
+        1179,
+        1180
+      ],
+      "checked_pgs_count": 17,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0014",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0014.md",
+      "ocr_range": [
+        1213,
+        1316
+      ],
+      "ocr_count": 104,
+      "ocr_tail_ms": 4844256,
+      "sheet_range": [
+        123,
+        131
+      ],
+      "overview_tiles": 180,
+      "overview_tail_nominal_ms": 4842715,
+      "native_jpeg_refs": [
+        "RAW-003701",
+        "RAW-003735",
+        "RAW-003775",
+        "RAW-003802",
+        "RAW-003892"
+      ],
+      "native_jpeg_count": 5,
+      "checked_pgs_cue_indices": [
+        1214,
+        1218,
+        1235,
+        1252,
+        1255,
+        1260,
+        1261,
+        1263,
+        1267,
+        1269,
+        1277,
+        1280,
+        1281,
+        1282,
+        1283,
+        1291,
+        1301,
+        1305
+      ],
+      "checked_pgs_count": 18,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0015",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0015.md",
+      "ocr_range": [
+        1317,
+        1427
+      ],
+      "ocr_count": 111,
+      "ocr_tail_ms": 5221842,
+      "sheet_range": [
+        132,
+        147
+      ],
+      "overview_tiles": 320,
+      "overview_tail_nominal_ms": 5219720,
+      "native_jpeg_refs": [
+        "RAW-004072",
+        "RAW-004193",
+        "RAW-004268",
+        "RAW-004295",
+        "RAW-004315"
+      ],
+      "native_jpeg_count": 5,
+      "checked_pgs_cue_indices": [
+        1320,
+        1321,
+        1338,
+        1339,
+        1342,
+        1350,
+        1357,
+        1363,
+        1387,
+        1392,
+        1397,
+        1402,
+        1410,
+        1413,
+        1416,
+        1420,
+        1421
+      ],
+      "checked_pgs_count": 17,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0016",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0016.md",
+      "ocr_range": [
+        1428,
+        1524
+      ],
+      "ocr_count": 97,
+      "ocr_tail_ms": 5578281,
+      "sheet_range": [
+        148,
+        157
+      ],
+      "overview_tiles": 200,
+      "overview_tail_nominal_ms": 5558000,
+      "native_jpeg_refs": [
+        "RAW-004323",
+        "RAW-004371",
+        "RAW-004440",
+        "RAW-004509",
+        "RAW-004529",
+        "RAW-004561"
+      ],
+      "native_jpeg_count": 6,
+      "checked_pgs_cue_indices": [
+        1429,
+        1430,
+        1431,
+        1461,
+        1465,
+        1466,
+        1468,
+        1472,
+        1484,
+        1486,
+        1488,
+        1489,
+        1494,
+        1498,
+        1500,
+        1503,
+        1510,
+        1513,
+        1517,
+        1518
+      ],
+      "checked_pgs_count": 20,
+      "extra_tail_pngs": 0
+    },
+    {
+      "capture": "0017",
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0017.md",
+      "ocr_range": [
+        1525,
+        1664
+      ],
+      "ocr_count": 140,
+      "ocr_tail_ms": 5939183,
+      "sheet_range": [
+        158,
+        170
+      ],
+      "overview_tiles": 250,
+      "overview_tail_nominal_ms": 5942430,
+      "native_jpeg_refs": [
+        "RAW-004608",
+        "RAW-004658",
+        "RAW-004699",
+        "RAW-004739",
+        "RAW-004847"
+      ],
+      "native_jpeg_count": 5,
+      "checked_pgs_cue_indices": [
+        1525,
+        1527,
+        1530,
+        1531,
+        1533,
+        1539,
+        1544,
+        1567,
+        1580,
+        1624,
+        1664
+      ],
+      "checked_pgs_count": 11,
+      "extra_tail_pngs": 4
+    }
+  ],
+  "original_artifacts_verified": [
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0001.md",
+      "bytes": 9221,
+      "file_close_utc": "2026-12-04T06:57:01.5587605Z",
+      "sha256": "87e43bea88c56995f8868faca4f837a37c23bc2f6b36e1616bffd20eab509878",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0002.md",
+      "bytes": 8927,
+      "file_close_utc": "2026-12-04T07:00:19.9632173Z",
+      "sha256": "cd1d817c3bf62797d04950d3e3a76f15cad93a99e206290665873b8f55a0b502",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0003.md",
+      "bytes": 10296,
+      "file_close_utc": "2026-12-04T07:04:32.7693840Z",
+      "sha256": "046f6108b3d94738fe8dac6cacda1550739a55fbe2a59fc0e7215fb32f19ad88",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0004.md",
+      "bytes": 7819,
+      "file_close_utc": "2026-12-04T07:08:03.9946441Z",
+      "sha256": "7128ec666cb1d895ddcfd75ef36066897a22c915f2dae66fe637257585fd1409",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0005.md",
+      "bytes": 9439,
+      "file_close_utc": "2026-12-04T07:13:07.0694501Z",
+      "sha256": "3fffe66051730990ffd31aab59b5dfbed01e2657840fc06c74b8c1ca379e8778",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0006.md",
+      "bytes": 7782,
+      "file_close_utc": "2026-12-04T07:17:45.6573877Z",
+      "sha256": "6e151fe0a23f39bb129de650f4736f4bb1e8b678bad11a192ebc6bb67b28b13f",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0007.md",
+      "bytes": 10708,
+      "file_close_utc": "2026-12-04T07:26:02.5718644Z",
+      "sha256": "262cd8407974bbb579039b5187348c0884095ce4a273c60ce23a45b71bca10ec",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0008.md",
+      "bytes": 8375,
+      "file_close_utc": "2026-12-04T07:32:06.5631547Z",
+      "sha256": "40a3618700c94cdfaa5f034604153be2d6fe4d757939a18fbc07005f653e0fa1",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0009.md",
+      "bytes": 7106,
+      "file_close_utc": "2026-12-04T07:41:35.7642992Z",
+      "sha256": "eb2124ad74832fc97fa4bc1118ac93f614e70bf0cfb0e17e5c93af7e374251b4",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0010.md",
+      "bytes": 7205,
+      "file_close_utc": "2026-12-04T07:43:30.3884896Z",
+      "sha256": "bd43f3fdab333bcae50aed305d2af3c58194309fe3b62b3fd722b5e4db6ff3ec",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0011.md",
+      "bytes": 6749,
+      "file_close_utc": "2026-12-04T07:45:15.8051711Z",
+      "sha256": "0ac4865a31d3d68e2cf9ac960a03c8f2a640326123cb1e554e10920966460049",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0012.md",
+      "bytes": 7448,
+      "file_close_utc": "2026-12-04T07:46:58.2687598Z",
+      "sha256": "06b1d1fb718757731c1791d3f01367def9b599d412d386e544d33f8a8edbc234",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0013.md",
+      "bytes": 6949,
+      "file_close_utc": "2026-12-04T07:48:39.8914257Z",
+      "sha256": "2a65d5e4e1b91d312e88cd18985b16cf396d091dee17b37f6e1485b59b635e66",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0014.md",
+      "bytes": 6806,
+      "file_close_utc": "2026-12-04T07:50:28.1275752Z",
+      "sha256": "bd3c3fd5bf94fc022184cb32cfeabaa3e370bb86274af7ca1e48a32b2c75aad0",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0015.md",
+      "bytes": 6707,
+      "file_close_utc": "2026-12-04T07:52:26.6818739Z",
+      "sha256": "ab78ae98e0548d9713f3b7003f89791e261a12ef4f546e52eee3034ce48900e1",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0016.md",
+      "bytes": 7464,
+      "file_close_utc": "2026-12-04T07:54:18.9731631Z",
+      "sha256": "a351f762fa69503671584d22ab3c966bad0c414a0b3e984ff90ad580b9e9e4ce",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0017.md",
+      "bytes": 8846,
+      "file_close_utc": "2026-12-04T07:56:13.7887624Z",
+      "sha256": "c5b5efd079613343dd318396aee8a9fc488973597eb538e2246972c8e7c3626d",
+      "artifact_role": "principal_source_observation_checkpoint"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_L_OBSERVATION_JOURNAL.md",
+      "bytes": 46987,
+      "sha256": "e49ad451492c0c25737cf559871cdf589c9c7f430b1e37927f3a9ec5f298e21d",
+      "filesystem_last_write_utc": "2026-12-04T07:05:12.5111785Z",
+      "artifact_role": "frozen_independent_peer_original",
+      "identity_check": "MATCHES_PRIOR_PARTICIPANT_RECEIPT"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_L_LANGUAGE_CHARACTER_CONTRIBUTION.md",
+      "bytes": 25928,
+      "sha256": "42837bf6d25b43f885f1d9d3cc570cb2bad3f08d15ec27513966e6de7c6877da",
+      "filesystem_last_write_utc": "2026-12-04T07:10:24.5578543Z",
+      "artifact_role": "frozen_independent_peer_original",
+      "identity_check": "MATCHES_PRIOR_PARTICIPANT_RECEIPT"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_V_CHRONOLOGICAL_NOTES.md",
+      "bytes": 101032,
+      "sha256": "c51b97f348d8cddc66ea050f50eb006eb3031d106fb31a7f5030f15a854328c9",
+      "filesystem_last_write_utc": "2026-12-04T07:18:27.0615416Z",
+      "artifact_role": "frozen_independent_peer_original",
+      "identity_check": "MATCHES_PRIOR_PARTICIPANT_RECEIPT"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_V_FORM_RACING_CONTRIBUTION.md",
+      "bytes": 30761,
+      "sha256": "29f4991fca4dadf59fa5ee08215d7c39b891f661e4af1cc5406eb86d4795e666",
+      "filesystem_last_write_utc": "2026-12-04T07:21:35.2449359Z",
+      "artifact_role": "frozen_independent_peer_original",
+      "identity_check": "MATCHES_PRIOR_PARTICIPANT_RECEIPT"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_R_INDEPENDENT_FREEZE.json",
+      "bytes": 3582,
+      "sha256": "cb428fb6fb830a7f0a9c20d5113a10d16dcc5529523527a7a0740469248c1e8b",
+      "filesystem_last_write_utc": "2026-12-04T07:08:10.0293205Z",
+      "artifact_role": "frozen_independent_peer_original",
+      "identity_check": "MATCHES_PRIOR_PARTICIPANT_RECEIPT"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_R_EXPOSURE_AND_COVERAGE.md",
+      "bytes": 6123,
+      "sha256": "23bae6a256a2a9ce9692f1200c8dfb22502c94e0106a4db2f659ad765bb44d62",
+      "filesystem_last_write_utc": "2026-12-04T07:06:38.7055399Z",
+      "artifact_role": "frozen_independent_peer_original",
+      "identity_check": "MATCHES_PRIOR_PARTICIPANT_RECEIPT"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_R_INDEPENDENT_OBSERVATIONS.md",
+      "bytes": 33182,
+      "sha256": "0cae1e622d0a4d24b9489898acb4912c0e6f14fd9eef7df7cd631a39ad56853e",
+      "filesystem_last_write_utc": "2026-12-04T07:06:38.7040353Z",
+      "artifact_role": "frozen_independent_peer_original",
+      "identity_check": "MATCHES_PRIOR_PARTICIPANT_RECEIPT"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_R_SOURCE_COVERAGE.json",
+      "bytes": 37948,
+      "sha256": "f9e39b2369a272343123ed09fcfeb431c2fc400f79b082cc8c6704dc6ea3fe8c",
+      "filesystem_last_write_utc": "2026-12-04T07:07:38.9413712Z",
+      "artifact_role": "frozen_independent_peer_original",
+      "identity_check": "MATCHES_PRIOR_PARTICIPANT_RECEIPT"
+    },
+    {
+      "path": "05_Run_State/UM_RTTT_CX_P_OBSERVATION_FREEZE.json",
+      "bytes": 5148,
+      "sha256": "85235fc1dd4cc20e4b6173589124810a594f4a858ee63d8dd768167580ea45e9",
+      "filesystem_last_write_utc": "2026-12-04T07:56:44.6802811Z",
+      "artifact_role": "original_principal_whole_unit_observation_freeze"
+    }
+  ],
+  "external_technical_receipts_verified": [
+    {
+      "external_workspace_relative_route": "validation/20261204-rttt-film-source-verification/original-pts-frame-index-metadata-only/original-pts-index-receipt.json",
+      "bytes": 8009,
+      "sha256": "6a1539cb2393b3d94e52527d73237cd6243855475b976a237fc00848d0eae22e"
+    },
+    {
+      "external_workspace_relative_route": "validation/20261204-rttt-film-source-verification/literal-pgs-text-projection/projection-receipt.json",
+      "bytes": 868,
+      "sha256": "15048eb852f10b91c82a011da0c1b5d760184fbba1137514653464fb19e2fb64"
+    },
+    {
+      "external_workspace_relative_route": "validation/20261204-rttt-film-source-verification/tail-stills-color-managed-v1/tail-stills-receipt.json",
+      "bytes": 13712,
+      "sha256": "50e4131bd52ae4e2cf786c14746bed2ea320381471b19166bb57f90cce618dc2"
+    },
+    {
+      "external_workspace_relative_route": "validation/20261204-rttt-film-source-verification/japanese-clock-anchors/japanese-clock-anchor-qa-receipt.json",
+      "bytes": 20629,
+      "sha256": "58547b768a67ac6221d40bf6729150e264ebb56a4544356f487184ae7c121ca0"
+    },
+    {
+      "external_workspace_relative_route": "validation/20261204-rttt-film-source-verification/japanese-clock-anchors/japanese-clock-anchor-qa-formatting-addendum.json",
+      "bytes": 2271,
+      "sha256": "25725abd07f54f4d25508d8dd2ab3f9b1f8bae3d5af0e36845255e74430eaa08"
+    }
+  ],
+  "verification": {
+    "all_17_principal_bytes_match_original_manifest": true,
+    "all_prior_L_V_R_original_receipt_bytes_match": true,
+    "original_files_modified": false,
+    "analytical_bodies_reviewed": false,
+    "principal_coverage_sections_read_only_for_counters_and_locators": true,
+    "peer_or_Gemini_findings_opened": false,
+    "new_source_media_inspection": false,
+    "new_api_calls": 0,
+    "git_or_index_mutations": false
+  },
+  "authority_boundary": {
+    "canonical_accepted_high_water": "NONE",
+    "canonical_accepted_readings": 0,
+    "canonical_accepted_observations": 0,
+    "shared_project_run": "unchanged; active single film operation",
+    "final_independent_package_freeze": "NOT_CERTIFIED_BY_THIS_INVENTORY",
+    "internal_candidate_review": "separate from original source-observation freeze",
+    "cross_model_reconciliation": "NOT_AUTHORIZED_IN_THIS_PHASE"
+  },
+  "limitations": [
+    "Counts are inspection declarations with byte identity verified; compiler did not repeat source perception",
+    "Overview tile appearances are not continuous video or cross-participant unique-frame counts",
+    "PGS cue-index checks do not establish all unique bitmap images or all spoken wording verified",
+    "JPEG pixel/color fidelity is not globally authenticated by ordinal mapping",
+    "Audio and synchronized continuous AV remain uninspected at original participant observation freezes"
+  ],
+  "internal_reconciliation_close": {
+    "recorded_at_utc": "2026-12-04T08:33:38.292771+00:00",
+    "principal_read_full_material_contributions_after_original_freeze": true,
+    "larger_L_V_journals_not_reread_word_for_word": true,
+    "L_read_all17P_captures_after_own_freezes": true,
+    "V_read_all17P_captures_after_own_freezes": true,
+    "L_reconciliation_close_utc": "2026-12-04T08:17:28.539Z",
+    "V_initial_reconciliation_close_utc": "2026-12-04T08:16:44Z",
+    "V_R05_correction_close_utc": "2026-12-04T08:30:35.932588Z",
+    "R_distinct_review_path": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md",
+    "R_review_sha256": "58e86fb7a443399328ced96408420e924175c68de4d9fa992c01d4626dc85952",
+    "R_verdict": "QUALIFIED_SUPPORTED_TEXT_STILL; REQUIRED_AV_GAPS_OPEN",
+    "root_disposition_path": "06_Review/UM_RTTT_CX_INTERNAL_RECONCILIATION.md",
+    "cross_model_findings_exposure": "NONE",
+    "new_source_checks": "Dependent later L/V/R checks remain separately enumerated in addenda/review; do not sum into independent totals",
+    "publication_serialization": "Any declared LF/portable-locator copies require transport bridge; original identities retained."
+  }
+}

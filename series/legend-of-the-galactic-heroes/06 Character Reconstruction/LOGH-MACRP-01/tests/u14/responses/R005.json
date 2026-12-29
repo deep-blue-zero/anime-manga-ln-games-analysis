@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Patrichev",
+      "answer": "Treating Patrichev’s usual willingness to let people leave as an absolute rule would predict the wrong response here. While Fischer is ill, Patrichev and Sur use force to stop the would-be defectors. Anyone who gets away could reveal the fleet’s position. Until they rejoin Yang, that risk to the rest of the fleet outweighs his preference for letting people go.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. General operating and workspace instructions were automatically visible. Only the assigned packet supplied analytical context.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_PATRICHEV.md"
+    ],
+    "inspection": "Read both instruction and question files in full. Searched the supplied analysis for name variants and incident terms, read it in full, and closely examined the staff officer account and the exception concerning fleet security.",
+    "recall": "Recognized the title and character names. No independent recollection of the incident or answer came to mind, and no unprovided events informed the response.",
+    "runtime": "GPT-6-based Codex. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

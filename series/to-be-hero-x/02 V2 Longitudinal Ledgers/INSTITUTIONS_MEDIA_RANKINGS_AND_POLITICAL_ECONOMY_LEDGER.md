@@ -4,6 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
+last_updated: 2026-12-28
+revision: PORTRAITS-2026-12-28L
 ---
 
 # Institutions, Media, Rankings, and Political Economy Ledger
@@ -576,6 +578,8 @@ Vortex says he will capture Da Qiang and take him back to `联合会研究`. Thi
 
 ## PE-E17-04 — Vortex uses rank authority and strategic recruitment
 
+> **Current correction · PORTRAITS-2026-12-28K · PE-E17-04.** Vortex won. The rank holder seeks help. His past win supplies A-Sheng with a reason for declining it. Withdraw the claim about specialized knowledge. The earlier wording below is preserved as history. See [J6 and J12](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) and [Part I §12](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#a-reason-to-decline--form-2026-12-28j).
+
 Vortex, current X, seeks A-Sheng's return because A-Sheng defeated an unnamed opponent in a previous ranking tournament. Hero rank therefore produces not only prestige but strategic demand for specialized embodied knowledge.
 
 ## PE-E17-05 — public hero media absolutizes abilities
@@ -900,6 +904,105 @@ This section is the current **Phase-2 authority** for full-series institutional 
 
 The earlier episode-by-episode entries remain part of the project's prospective record. They preserve what each episode made legible at the time. When a later revelation changes the interpretation of an earlier institution, this section governs full-series retrieval while the earlier entry remains intact as historical analysis.
 
+### Who can commit whom? · AV-2026-12-21A
+
+Current decisions on the historical entries. W denotes seconds on the Mandarin WEB. See [E01–04 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) FM1–3, [formal audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§15–20, [Yan Mo audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_YAN_MO_RETROSPECTIVE_AV_EVIDENCE_AUDIT.md) §9 and [E24 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6. “Association” in the earlier analysis of 联合会 refers to the Commission (`P2-CR-L08`).
+
+- **IM-010–014, E21 visibility, P2-IN-03.** E03 W292.5 expressly records the rescue and signing with Treeman in Year 34. At W362 the number 10 and monument have the force of a public pledge in Year 36. At E21 W443–450 Yan names the tenth-ranked hero as Firm Man and treats targeting him as a way to alert the Commission. The rank attached to the monument, a best rank in the file and a present rank in a conversation answer different questions. The later retirement item matters. The same body deprived of ordinary rest can be an exceptionally expensive body to attack.
+- **IN-025–031, IP-022–026.** At E05 W694–704 Shang Chao is already on the panel. His personal recognition of Yang after the rescue should be distinguished from the institution's earlier knowledge of a highly rated performer with no Trust. The circuit mentioned at W635–637 and the later one Xia credits at E07 W510–519 give technical work a material role on both sides of recognition. A workplace collapsing, an offer and a later crime license a strong inference of paid recruitment. The acceptance itself is elided.
+- **IP-027–032.** The transfer is reported. The disappearance is conjectural (E07 W306–355). The sales pitch is at least **twenty percentage points** if the veteran wins (W428.625). Yang himself asks the cost of promotion (W996–1000). Yan makes winning the condition. Keep the coordinated pressure and probable expense. Neither an invoice nor a sale of the café is legible. The view that includes both bound men (W1331.625) goes further on the use of force than any evidence for who authorized the transfer. The Commission is cited for merger. The reporter makes the death inference.
+- **IP-041/045–047, P2-IN-09/17.** E24 W1021–1088 dates defeat, founding, tournament, DOS and agency growth separately (P2-CH-01). E08 W885.75 already makes Queen's proposed overthrow of the Trust system legible. E11 W973–1057 credits the new opportunity, gives the **14.7%** figure in a publicity context and distinguishes Shang De's departure from MG to start Treeman from Yan leaving FOMO to run MG. `放弃FOMO股东身份` leaves the form of divestment open. FOCUS can report on FOMO (compare E07 W1104.75). No ownership chart follows.
+- **E19 secrecy and P2-IN-14.** At W1277–1283 E-Soul adds a ranking reason for killing Ghostblade. Yan listens. A proposed killing can serve the planner and the prospective killer without requiring the same priorities. See formal §18.8 for the attribution to the later bearer.
+
+The weight of evidence differs across these examples. Read them under `P2-CR-I02–09/I13/CH03`. For the revision to IN-E24-07 see P2-IN-16 below.
+
+### Current source qualification — E10 official naming
+
+Post-freeze naming erratum (2026-10-25; `TBHX-AV-E08-001`): the accepted native-frame checks at E10 WEB `00:23:49.000` and `00:23:50.200` show `联合会正式把它命名为`, followed by `恐惧`. The displayed official name in this scene is therefore **Fear (`恐惧`)**. This supersedes only the “names Fear Particles” wording in historical `IP-E10-06`; that row remains preserved as episode-local history. It does not settle particle terminology or imagery in other scenes. The institutional argument that public official naming lags Liu Zhen and Micky’s private strategic knowledge remains unchanged. See the [E08–E10 handoff audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md), native-observation table and `E08A-06c`.
+
+### AV-2026-12-21B · What the agency offers
+
+Read IM-032–037 and IP-E10-01–07 under [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md). W counts Mandarin WEB seconds. The Commission's naming of Fear is also heard at W1429–1430.25.
+
+- In E09 Luo reports a plan to raise heroes on hearsay. He also says the director once became a hero. Public visibility was brief (W161–186). The cover and dissolve in E09 and the fractured portrait in E10 support that career. Founding rationale, end of service and formal rank remain open.
+- Petitioners have found the singer before the agent steps in. At W1042–1088 Ken points to the wrist and presents a card after Qīng says she cannot bestow luck. The request to help find someone is in Mandarin. Ken agrees. Keep bargaining leverage separate from a signed contract and evidence of staff actually searching. On stage Qīng credits a friend, leaving him unnamed.
+- Ken is the one selling independence as desirable to an audience (E10 W93–108). She also reports a Trust low, the risk of dropping off the rankings and ticket refunds (W576–594). No secure exact rank on the tablet. The risk of seeming guilty counts against cancellation for Micky. He tests what a press conference could prove. Ken proposes sending someone else. Micky endorses the trip and sees an opening for recovery (W725–744). Keep their positions distinct from Qīng's purpose in making it.
+- An earlier request for discretion gives the director power over what he tells Luo. The return to the private approach at W361–387 is the best source for the charge. The radio scene alone supplies no words at the mouth close-up. After the crisis Micky's warning carries across a cut. Comparison with E03, E11 and E24 identifies Shang De at the warehouse. The pictured visitor neither delivers the warning nor discloses the extent of his interest. Keep any specific operation open.
+
+- **PORTRAITS-2026-12-28L · IMR-033 and IM-035.** At the gate Zhao takes a parcel. Banknotes scatter when the director intervenes. Five years later the speaker offering free blessings is very likely Zhao herself. Treat the sale as his accusation about a particular act. Micky’s expression “selling luck” makes Qīng responsible in language for an economy adults have built around her. Micky already knows the rescue story when he sounds Liu out. No proof Liu arranged the recruitment. Compare the journalist’s direct knowledge of Glimmer Lab by name with what his friend thinks about the complexity of his story ([CY10](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs), E08 W417–455, W686–806, E09 W929–957, E10 W624).
+
+### AV-2026-12-21C · Who is in a position to act?
+
+Read IN-019–024 with [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md), especially LL8. W counts seconds on the Mandarin WEB clock.
+
+- E01 W316–431. On a call to `尚总`, news of one man's death can become a remark about fans missing him. Later the manager can tell a living man how he died. Keep the distant party's knowledge and the reach of the second account open.
+- E04 W314–376, W411–486. Juān jiě proposes to erase God Eye's and Xiao's knowledge. Neither erasure is demonstrated. `忘仔` is Wàngzǎi, famous for `铁拳`, also a sobriquet and the cast designation (W1360.500). Keep the Japanese names in their own witness. Shang De orders interception of the broadcast about the boxer. The reply comes over the phone. His forecast of depletion depends on the spread of the allegations. The defeat makes it persuasive without verifying the precise loss or the charges.
+- W529–546. The agency uses an advertisement from the mailbox. `最新` on screen, probably `最先` in the reply. Leave its order in the queue open. Compare Juān jiě's later undertaking to blame Qishi while attention is elsewhere (W1273–1277).
+- W1187–1210. Zac wants to sign Lin. The line carries into another room. Current comparison with E07 supports Yan Mo as the library viewer. The question about the name sounds different again, likely Micky's. No acquisition by FOMO follows from that attention. The return to the old Trust level is a report to Shang De. Tenth place is retained according to the news. Separate the poster from the episode title at W1331–1339.
+
+### AV-2026-12-21D · What can the institution know?
+
+Use [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) for the following amendments. W counts Mandarin WEB seconds.
+
+- **IP-041–047.** E11 W325–410. The charge against the Commission includes damage from heroes' disputes and a remedy likened to poison. The right kind of guidance remains a condition of improvement. Ken warns about a scandal. Micky sees the prospect of many women. He can still remind one individual of the debt he thinks she owes him (W772–782). Keep the reading of pressure open to the fact that both women reject a gift. No verified instruction to concede (QR1–2).
+- **048–049.** The announcer's report concerns entry. Public use of X after his victory coexists with Micky’s report about city records. **Micky** goes to the top of the tower. Liu Zhen receives his call. No further check of the tournament register follows. Compare the E12 display, SSS despite the unknowns, a bad relationship with Yan Mo, NINE suspected of association, an encounter recorded and another identity under investigation (QR5, QR8). Leave sponsorship, location of the winner and depth of official knowledge open.
+- **050–052, 056.** The former reporter in the dossier is 48. Queen is listed as 23. A shared surname and a named father are very different evidence from a meeting to fix a result. Liu's story that he made a copy of cabin sound through connections has no filmed transfer here. Queen identifies a custodian. Bowa can claim a place in the Commission's history by a different route. Her premeditation statement leaves the planner unnamed (QR6–7).
+- **053–055, 057.** The opponents debate who has standing to speak before Queen tells Bowa she is ineligible. Treat loss of a place among the ten as Queen’s assertion at W1182–1185. The printed nineteenth eve precedes the fight. The tournament is over by the time she awakens. Preserve the tension between reported absence through injury and a desire to compete (QR8–11).
+
+### AV-2026-12-21E · Whose findings?
+
+Use [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) to qualify PE-E13-01–04 and PE-E14-01–07.
+
+- **Admission.** Luo Tong proposes a special application, visit and temporary storage. Da Xiong dates the lab's activity to Union Year 16. The reception decision is legible in the cut from table to desk. Preserve `有时候` and the roles of the different speakers in Nuonuo's account. In the lab even a temporary card can leave someone stranded (RL6–8, 14).
+- **Circulation.** The platform's first hero and an unbeaten record according to Zac, title graphic at E14 W363.375. Yan Mo and Zac put the ending of cooperation two ways. No legal terms or definite initiator. Retain strict management and control in Yan Mo's prescription and their separation in Zac's retort. Objection to an appeal on FOMO is audible. No verified blanket ban. Use Zac and mark the form of address separately (`扎总`, W301.208, JA45, NM-054, RL12–13, 18).
+- **Custody.** Nine occupied seats for the announcement. Three for the report on suppression. A much earlier collection by Luo Tong is consistent with an unanticipated application. Leave credit for discovering the property open. Keep the application to medicine conditional. The official voices agreement to inspect the wreck. A different voice says there is a way, then requires more work. The sequence supports a parallel. No verified identity of employer, coordination, ownership or contract (RL14, 24–28).
+
+### AV-2026-12-27F · A mandate to act
+
+Use [G1–23](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J1–19](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) with the E15 additions, PE-E16 and PE-E17 and the E18 research entries.
+
+**PORTRAITS-2026-12-28L · [J20](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md#j20--what-the-man-in-pink-calls-it).** Keep Zac as the speaker for “openness” (E18 W727). His response to Yan Mo has a history in their disagreement about selection and control (E14 W388–424, W753–772). An executive’s preference for one account of the firm does not establish its actual conduct.
+
+- **Employment and discretion.** FOMO emerges in Wang Yi's account in Year 19. The invitation to join MG comes from Shang De. A plate and the sound of cutlery take the place of a reply. Departure in Year 20. Mission 175 in Year 22 comes with a charge of disclosure and an urgent instruction. No recoverable commissioning principal. Later Wang Yi volunteers within a conversation restricting knowledge. Distinguish his offer from Yan Mo's proposal and the later account of the decision (G1, G3–5, G11–13).
+- **Research and protection.** A-Sheng is asked to investigate. He fears what other people might do to the living creature. He can hide him. Vortex can stop debris above the village, propose to take Big Johnny to the Commission for research and fail to take him. Little Johnny can still treat the experience as a way into public employment. Compare the warning, press response, invitation, game and contract work (J1–3, J5–6, J8–13). Retain the distinction between a legitimate safety problem and a right of custody.
+- **Who profits?** Approval to survey follows claims of suppression and an official's question about powers. The list of Little Johnny and Ghostblade on a tablet is evidence about assignment, limited by the lock. Micky's call to an official invokes a past investigation and hearsay about missing results. Distinguish his acknowledgment of an opportunity from Liu Zhen’s account of the conflict and from the consent Micky later needs from Liu. No guarantee that Queen knows the plan when she asks where they might go (J12–14, J16).
+- **PE-E16-01–03.** High retrospective confidence in Liu as the masked reporter. Probable at the end of E14. The man on the phone, the yellow glove by a falling readout, the workers he later credits and the unknown party hearing the report are different evidential problems. No recorded completion of the further trials. The claim for the stability of Fear Value is Liu's. J15 supports Shang De as observer at a different apparatus. Even a confirmed completion percentage would not say who operates it, who invested, what is being made or what relation this has to the research over which the men joke (G14, J15).
+
+**FORM-2026-12-28J · PE-E17-04.** Preserve the recruitment. Withdraw the proposed reason. A-Sheng cites his visitor's victory as a reason why Vortex can manage without him (J6, E17 W1002 and W1004.250). Little Johnny argues the opposite where Division is concerned (J12, E18 W411.125). A champion can want help even after a win. There is no proof of two different contests or of a single opponent across the conversations.
+
+### AV-2026-12-27G · Making MG answer for an escort's failure
+
+For current use of the E19 and E20 entries see [R4–9, R12, R14–20 and R24–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md).
+
+- **MG.** No audible reply to the call about the earlier night. Yan Mo's account of a controlled creature sits beside two portraits marked for killing. An accident may be arranged. Who will clean up remains implicit. Yang proposes the additional death and sees a competitive benefit. The man he wants removed survives and announces departure from MG. Further retirement remains a question.
+- **Commission.** The room asks for suppression research on Trust Value in addition to the work on Fear Value. An average, no fixed figure, an additional purpose. The request supplies no order for a massacre.
+- **Corporate rivals.** Micky makes the failure of Ghostblade's mission the premise of a possible double gain. The other companies' power over media could help put responsibility on MG. Shang De disputes the ease of that last step. Keep **monetization** as a hypothesis, the plan as talk and the killing of researchers as an event. Neither the masked faces nor the view of the chambers supplies a complete command chain.
+- **Aftermath.** The magazine and toy can circulate a giant as a threat to be fought or a desirable possession. The E-Soul display carries nine and a downward marker. The spoken title defence is X's on year-end standing. Keep the later E24 report of a tenth-ranked E-Soul separate. At E20 W1475–1480 Yan Mo's visitor is Liang Long. Withdraw this ending as evidence of collaboration with Spotlight. The grievance about a place in the ten belongs to the continuation in E21.
+
+### AV-2026-12-28H · Three accounts of the threat to X
+
+Use [S4–13, S21–24, S27–29, S32–41 and S48–51](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) for the E21 doctrine and IN-E22-01–05.
+
+- **Three speakers.** Shang De tells Nice of an order to kill. Japanese 158 gives encirclement. The Commission member whose speech follows describes the risk of godhood and insists X must be kept from the summit a fourth time. Smile tells X he has heard the Commission wants to unseat him at the match. Claim of a means, demand for a result and hearsay about competition all have different recipients. The wording of the first in Mandarin is secure. The procedure and the speaker's interests require separate treatment (S11–13).
+- **Two projects.** In Liang's account the rise of Ghostblade has cost him an opening. In Yan's, frenzy may consume two newcomers, an attack on Firm Man could alert the Commission and a challenge to Smile might have an impact like the ruins. The teacher who treats the Downfall as a lesson in the value of endurance can offer a box and a chance. Shang De can offer another aspirant a weapon. He requires Nice to inject the winner and then eliminate him. Nice moves earlier (S4–7, S10, S21–24, S27).
+- **Several audiences.** A man at the rail knows Liang by name as a hero before the victory. No measured increase in Trust follows from the cheers. Nice is still being defended while others demand his punishment. One voice calls X a god. The range of responses strengthens the institutional argument for risk while limiting any estimate of its size. The monitors give Yan a wide view, the edit gives the audience a close one. Leave his precise discovery open here (S32, S35, S39–41, S48, S51).
+
+### AV-2026-12-28I · A message in three house styles
+
+For the present use of IN-E23-01–08, IN-E24-01–09, the ranking qualification and comparisons see [formal §21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md).
+
+- **Access.** An intern threshold, an audition notice and an act of gatekeeping in a theatre. No Trust minimum in the legible terms of this audition. Distinguish the three invited judges, the office of the announcer, Yan's intervention and the different kinds of power Shang has access to through his internships. Xia offers money to help her brother. The man at the audition is offering an opportunity to work on a show. Keep a potential fee separate from payment (formal §§21.3–8). The later dossier contains an assessment of self-esteem. The FOMO display is excellent evidence of access for Yan, poor evidence for the date of his first approach to Yang (Z75–76).
+- **Land.** Granny Wang reports others have handed over deeds. She can't understand the terms she herself would have to sign. The condition on the telephone concerns human life. The later instruction is for speed. Strong evidence for Nice's complicity, no express permission to kill or proof of final transfer of title. Shang De points to a campaign already running and an acquisition still outstanding. Nice proposes the contest as a way back. Shang tells him the dog is eighth (U12–14, U27–28, U37).
+- **Cameras.** Xinya calls FOCUS, Nice names its drones and leaves. No footage from them establishes what the editors have seen. A news crawl names a stray as helping and credits exposure through the media. The question on acting alone tests a **circulating claim**. Different distributions of power even among the witnesses (U13, U33b–35).
+- **Hunt.** Zac wants to stop X becoming a god. The words about assassination are A-Hu's. The breach, the Commission's demand to eliminate risk that night and the orders on three devices carry different kinds of authority. `追杀X` (hunt down and kill X) on DOS, MG and FOMO screens W677.500. The viewer sees lethal instructions before several further attacks in the pursuit. The breach is already past on screen. No specific issuer verified for each. Keep the earlier report by Shang De separate (Z7–8, Z17–20, Z37). The dog reports a rule against pre-contest fighting. Neither ignorance of the rule nor permission to break it established for a particular fighter (Z43–44).
+- **Historical jurisdiction.** Year 2, top ten by Trust Value every two years. Year 8 for a founding, Year 19 for new agencies and the rise of FOMO. No common date of winners, incorporation or agreement with Yan. The historical speaker warns against excessive Trust at what becomes the place for the duel. The later closure of the plaza and surrounding area is attributed to the Commission. The FOCUS ballot is a prediction. No need for the Commission to have invented the enemy to shape public memory (formal §§21.9–10, Z63–76).
+
+### Current source qualifications — E18 research display and E24 public ranking account
+
+The 2026-10-25 review in [SUB-06](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-06) located the following image. The supplied E18 frame at nominal WEB **17:20** shows a humanoid in a purple tank with `FUSION IN PROGRESS`, `LOADING` and experimental-data/completion-rate UI. This strengthens the visible research/engineering context. The image alone leaves operator, institutional ownership, production scale and the complete clone-production chain open. Adjacency to another character or project cannot assign those responsibilities. Withdraw the 30/78 sequence. See J15 for the uncertain completion badge, three visible chambers and high-confidence observer identification.
+
+At E24's live tournament presentation, the **FOCUS post reports** that Nice replaces **tenth-ranked E-Soul** to qualify and that **Treeman arranged Nice and Lin Ling's dual entry**. The retained full-resolution screenshot at **WEB 00:22:26.417** resolves the small rank glyph as `第十`; the supplied 1fps window gives nominal WEB 22:26. This is an attributed public account of eligibility and management, with the post's Fear explanation explicitly marked `可能` and attributed to expert analysis. Literal resurrection, continuous Original Nice personhood and the full ranking order remain open. See [SUB-08](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-08) and Z106–116. `E24-D02` is satisfied for ten presented units. The account sharpens `P2-IN-08`'s media-classification and `P2-IN-16`'s administrative-recoding examples without replacing the existing E22 causal findings.
+
 The stabilized model distinguishes:
 
 - **institutional function** — what an organization, platform, ranking, office, or procedure does;
@@ -919,7 +1022,7 @@ This matters because the field can contain real checks and still produce coordin
 
 | Institution / layer | Confirmed full-series function | Principal assets or powers | Principal risks / limits |
 |---|---|---|---|
-| **Hero Association / 联合会** | Ranking governance, tournament administration, investigation, mediation, detention, crisis response, anti-apotheosis order, and public historical legitimacy | Ranking authority; Hero Tower; security jurisdiction; institutional memory; ability to certify or sanction hero status | Bureaucratic opacity; selective history; rule suspension; preemptive violence; conflation of unowned autonomy with sovereign threat |
+| **Commission / 联合会** | Ranking governance, tournament administration, investigation, mediation, detention, crisis response, anti-apotheosis order, and public historical legitimacy | Ranking authority; Hero Tower; security jurisdiction; institutional memory; ability to certify or sanction hero status | Bureaucratic opacity; selective history; rule suspension; preemptive violence; conflation of unowned autonomy with sovereign threat |
 | **Hero Tower** | Materializes ranking as residence, access, visibility, and status | Vertical allocation of prestige and living space | Converts public recognition into material hierarchy; exact universal residency rules remain open |
 | **Ranking system** | Makes heterogeneous heroes comparable; distributes status, office value, visibility, opportunity, and anti-monopoly succession | Quantified Trust-linked position; commercial and political legibility | Encourages rival elimination, career capture, spectacle, and false scalar interpretations |
 | **Ranking tournament** | Competitive spectacle, public Trust redistribution, succession procedure, and anti-apotheosis mechanism | Mass attention; ceremonial legitimacy; entry into top-ten order | Also becomes assassination market, agenda-setting environment, and trigger for preventive intervention |
@@ -928,7 +1031,7 @@ This matters because the field can contain real checks and still produce coordin
 | **Mighty Glory / MG** | Mature hero-IP management, recruitment, succession strategy, combat/publicity coordination | Incumbent reputation, capital, promotional infrastructure, tactical information | Converts identity conflict into market pressure and engineered succession; actor-specific responsibility varies |
 | **DOS** | Talent development, image design, performance production, recovery management, and career infrastructure | Stage production, image curation, contracts, access to high-profile performance | Authenticity can be curated while provenance is suppressed; aligned interest does not erase asymmetric control |
 | **FOMO** | Platformizes hero visibility, circulation, recommendation, controversy, and decentralized discovery | Attention allocation, livestreaming, viral amplification, public agenda | Causal compression, rumor acceleration, metric incentives, operational involvement in coercive campaigns |
-| **FOCUS / live counter-visibility** | Makes covert action publicly observable; can raise reputational cost of continued abuse | Immediate recording and distribution | Protects through visibility while also simplifying distributed causality into singular hero stories |
+| **FOCUS / public scrutiny** | May make covert action visible | Drones, interviews and posts | Can protect by its presence and claim credit by its selection of evidence (U33b–35) |
 | **Newsrooms / broadcast media** | Investigate, classify, stabilize, and circulate public events | Legibility, institutional trust, archival narratives | Stability incentives can suppress system-level investigation; truth may be filtered through institutional risk |
 | **Glimmer Laboratory** | Scientific research, talent routing, Fear/alien-material study, and technical hero infrastructure | Specialized knowledge, controlled materials, research facilities | Secrecy enables legitimate safety work and possible capture, experimentation, or impunity |
 | **Project Zero / clandestine Fear research** | Treats Fear, apotheosis, bearer conditioning, and counter-power as governable research problems | Classified knowledge, experimental subjects, Fear technologies, suppressor materials | Severe consent failures; cultivation of godhood; crisis manufacture; exact organizational boundaries remain partly open |
@@ -1016,7 +1119,7 @@ The tournament packages constitutional succession and market competition as publ
 
 ### Strategic-violence function
 
-Yan Mo, Shang De, and earlier E-Soul actors treat rival removal as ranking mobility.
+E-Soul volunteers ranking advantage to Yan Mo as another reason for disposing of Ghostblade (E19 W1277–1283). Compare Yan seeking a way into the ten for Liang Long (E21 W420–471, FM3) and Shang De’s attempt to exploit the contest between Liang and Smile (IN-E22-02). The three can recognize similar opportunities from different positions.
 
 ### Stabilized conclusion
 
@@ -1043,7 +1146,7 @@ Its corruption risks include:
 - pre-tournament elimination;
 - and rule suspension by institutions claiming to protect the rules.
 
-E24's anti-X operation is the terminal contradiction. The Association and offices fear that X's continued tenure undermines the anti-monopoly order, yet they attack him **before** the tournament through a coalition that breaks the system's own public procedure.
+The anti-X coalition resorts to violence before the contest. That course is particularly damaging on A-Hu's account of the Commission's own rule against such fighting (Z37, Z43–44).
 
 The institutional problem is therefore not that rules are fake. It is:
 
@@ -1110,9 +1213,9 @@ A system responsible for public safety cannot treat X's personality as a suffici
 
 The anti-X coalition:
 
-- identifies his private identity and residence;
+- shows a private identity on an internal screen and reaches a residence,
 - attacks before he commits the feared wrong;
-- suspends tournament procedure;
+- acts in apparent conflict with the rule A-Hu reports,
 - accepts extensive property damage;
 - and treats concealment/non-affiliation as evidence of sovereign intent.
 
@@ -1167,17 +1270,17 @@ Across the series, media performs at least six institutional functions.
 | Function | Examples | Political consequence |
 |---|---|---|
 | **Hero production** | advertising, relationship content, stage events, costume/image design | makes a person legible as a Trust-bearing role |
-| **Agenda setting** | Yan Mo's publicity spending; FOMO recommendation | makes some expectations salient enough to become tactical facts |
-| **Verification / exposure** | God Eye, True Eye, dashcam evidence, FOCUS | can disrupt false simple stories and constrain covert violence |
+| **Agenda setting** | Yan Mo's promotion campaign; FOMO recommendation | makes some expectations salient enough to become tactical facts |
+| **Verification / exposure** | Qishi and his later God Eye persona, dashcam evidence, FOCUS | can disrupt false simple stories and constrain covert violence |
 | **Causal compression** | A-Hu singular hero story; Nice comeback; Firm Man myth | hides distributed labor and causality |
 | **Reputation repricing** | live spectator reactions, scandals, viral rescue | changes legitimacy and possibly power during events |
 | **Historical memory** | Demon King Zero account, memorials, institutional chronology | stabilizes constitutional legitimacy and possibly contains dangerous affect |
 
 Media therefore cannot be classified globally as emancipatory or corrupt.
 
-The same live visibility that protects Xinya's neighborhood can later convert distributed action into a singular A-Hu hero myth.
+A single phone call seeks an audience for an allegation of abuse. The media's own claim to credit is stronger in the small print than in the account the reporter proposes to A-Hu. No proof of a live feed of the throw (U13, U33–35).
 
-The same investigative exposure that returns authorship to Lin can become coercive if the exposer seizes control over the subject's disclosure.
+God Eye can force the occasion of disclosure and lie about a hostage. Lin claims his part in the deceit in words of his own. Other people have to work out which of his deeds to credit to him (E04 LL8).
 
 The institutional test is:
 
@@ -1342,7 +1445,7 @@ It also enables:
 
 - witness removal;
 - staged accidents;
-- covert detention transfers;
+- reported covert detention transfers;
 - research abuse;
 - bearer replacement;
 - historical falsification;
@@ -1369,7 +1472,7 @@ Several actors do not merely respond to crisis; they shape or exploit it.
 - Micky discusses redirecting suspicion and profiting from conflict.
 - Shang De uses fights and Fear to create ranking mobility.
 - development advertising creates inevitability before property control.
-- institutions metabolize death and scandal into arbitration, contracts, and stable ranking.
+- institutions metabolize death and scandal into arbitration, cooperation and interim ranking.
 
 The political-economy conclusion is not that every crisis is fabricated.
 
@@ -1381,11 +1484,11 @@ It is:
 
 E24 explicitly shows moral catastrophe becoming administratively legible.
 
-- Original Nice's suicide becomes succession procedure and a justice claim.
-- Lin's substitution becomes a formal contract.
-- Smile's death becomes Liang's arbitration and rank-3 entry.
+- The suicide report concerns Original Nice. Shang De promises justice for Xiao Yueqing, separately reported dead in an island attack (E24 W62–89). The unresolved investigation gives Treeman a public role alongside Lin.
+- Formal cooperation with Lin and a reported reversal of the fraud scandal accompany a polished Treeman logo (W105–112). Terms, signing as Nice, complete exoneration and Xiao Yueqing's private fate remain open.
+- Smile's death becomes Liang's approved entry at rank 3 (W112–121). The bulletin about ten entrants precedes the replacement report above. Neither the merits of the killing nor the ultimate order follows from the announcement.
 - X's apotheosis risk becomes intelligence, coalition planning, and preventive action.
-- Zero's catastrophe becomes the Association, Tower, ranking, tournament, offices, and official history.
+- Zero's catastrophe becomes the Commission, Tower, ranking, tournament, offices, and official history.
 
 Administration is necessary. Without it, no durable response to catastrophe exists.
 
@@ -1403,15 +1506,11 @@ The stabilized warning is:
 
 ## P2-IN-17 — the Association's founding lie is both legitimation and containment
 
-The official account transforms:
+Compare X's indictment with the history known to A-Hu. The case for a change of subject is especially strong (Z59–67).
 
-`first hero becomes god and tyrant through concentrated Trust`
+The story of a first hero raised to godhood through concentrated Trust can disappear from a history that remembers how the heroes defeated Demon King Zero together.
 
-into:
-
-`external Demon King Zero is defeated by righteous heroes`.
-
-This accomplishes two things.
+The shift can serve at least two purposes.
 
 ### Political legitimation
 
@@ -1429,7 +1528,7 @@ The Phase-2 judgment is:
 
 > **The Association may have had a defensible containment objective while choosing a form of historical control that made institutional self-critique structurally difficult.**
 
-Yan Mo's project exploits exactly what the founding myth cannot process publicly: Zero was not an external monster but the product of hero society's own deepest mechanism.
+Yan Mo's project exploits the difficulty of admitting in public that a hero can generate the very danger the order was built to contain (Z64–73, Z101).
 
 ## P2-IN-18 — institutional failure is usually distributed rather than singular
 
@@ -1547,17 +1646,19 @@ The 24-episode corpus does not resolve:
 2. the exact governance and ownership of Hero Tower;
 3. the ranking algorithm, weighting, auditability, and appeal process;
 4. the full legal structure of hero offices and employment contracts;
-5. the precise institutional relationship among Association, Commission-like bodies, FOMO, FOCUS, MG, DOS, Treeman, Glimmer, and Spotlight;
+5. the precise institutional relationship among the Commission, FOMO, FOCUS, MG, DOS, Treeman, Glimmer, and Spotlight;
 6. who formally authorized each anti-X measure and what dissent existed inside the coalition;
-7. whether a formal kill order existed before E24;
-8. the exact accountability process for Original Nice's death, Lin's abduction, Xiao's confinement, or the Tree Man acquisition operation;
+7. independent confirmation of the order Shang De reports and the responsibility for each assignment in E24 (S11, Z20, Z37),
+8. the exact accountability process for Original Nice's death, Lin's abduction, Xiao's confinement, or the Treeman acquisition operation;
 9. the legal status of non-human heroes such as A-Hu and extraterrestrial persons such as Da Qiang;
 10. the full subject-protection regime for alien/Fear research;
 11. the exact economic benefits attached to each rank;
 12. whether public Trust is taxable, ownable, contractually assignable, or legally treated as a property-like asset;
 13. the exact mechanism by which Association memory suppression affects Zero-related Trust/Fear;
 14. the legitimate constitutional design capable of constraining X without eliminating his private person;
-15. whether later seasons will reveal institutional reform, fragmentation, or further cartelization after the twentieth tournament.
+15. whether later seasons will reveal institutional reform, fragmentation, or further cartelization after the twenty-first tournament.
+
+Post-freeze ordinal correction (2026-10-25; `TBHX-AV-E24-001`): the current Season-1 convergence opens the **twenty-first** tournament. The native E04 WEB frame at `00:24:28.000` explicitly counts down fifteen days to the 21st tournament; the native E20 WEB frame at `00:23:56.000` separately announces that the **twentieth** tournament was suspended. This corrects the current retrieval label above while preserving the historical episode entries and the open institutional-future question. See the [E24 handoff audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md).
 
 ## P2 institutional synthesis
 

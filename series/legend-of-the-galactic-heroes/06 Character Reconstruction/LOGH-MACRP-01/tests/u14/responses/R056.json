@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "I cannot determine when Lebello said the Charter protections would resume. His fear of concentrated power and his earlier objections to sacrificing citizens for political ends give him reasons to limit a suspension. Neither tells us whether he set a deadline, made restoration conditional on a particular event, or left the timing open.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "Lebello’s concern over deficits and pension obligations and his refusal to finance them by printing money make spending cuts understandable. They give no measure of the burden he took on personally. I cannot tell whether he took the standard cut, gave up more of his salary, or received more favorable treatment.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent detached respondent. Automatic general operating and workspace instructions and the assignment were visible. No other analytical context was consulted.",
+    "access": ["PACKET.md", "question.json", "material/LOGH_MACRP_01_COMPACT_LEBELLO.md"],
+    "inspection": "Read the packet and both questions in full. Searched the sole analytical file for surname variants and constitutional and compensation terms and closely read the entire file, including its chronology and limits.",
+    "recall": "Recognized the title and character names. No unprovided events or answers came to mind or influenced the response.",
+    "runtime": "Codex described as based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

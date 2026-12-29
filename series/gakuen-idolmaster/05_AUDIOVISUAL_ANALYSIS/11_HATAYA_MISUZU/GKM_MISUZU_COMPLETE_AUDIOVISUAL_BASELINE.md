@@ -6,13 +6,14 @@ supersedes:
 - series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_AUDIOVISUAL_BASELINE_AND_REQUESTS.md
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-09-10'
+last_updated: "2026-12-05 — guarded event/support write-through"
 artifact_type: audiovisual_baseline
 scope: CHARACTER_HATAYA_MISUZU_PHASE3_COMPLETE_AV
 character: Hataya Misuzu / 秦谷美鈴
 source_boundary: "AVE-FULL-20260910: 27 source recordings computationally processed; 565 sampled still points reviewed; no fresh direct listening or continuous-motion review. Earlier evidence generations retain their stated provenance."
 textual_authority: GKM_CORE_11_HATAYA_MISUZU.md
 source_manifest: GKM_PHASE3_MISUZU_AUDIOVISUAL_SOURCE_MANIFEST_REBUILD.md
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
 ---
 
 > **Repository adoption — 2026-09-10.** This is the owner-requested branch revision of the exported rebuild. Pre-import candidate labels and repository-state statements in preserved records describe their original execution. Current analytical use remains bounded by the stated evidence modalities. The [import record](../../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_AVE_FULL_REBUILD_IMPORT_20260910.md) identifies export hashes and repository transformations.
@@ -331,3 +332,11 @@ Fresh inspection and locked A1 alignment now locate the early care/dependence/an
 Dense0.5s sequences also document varied gestures and forms in Tsuki no Kame, Howling, Gamushara, Hajime, Miracle Nanau and both Star-mine versions. Misuzu receives local foreground attention in the rendered trio before attention redistributes; the authored MV uses individual portraits, rotating masks and a combined graphic composition. Neither sparse stills nor these denser excerpts measure complete-song blocking, line allocation, dance competence or an actor's acoustic signature. All original45 qualitative propositions and confidence remain preserved; fresh dispositions are facet-specific and the six OPEN/UNRESOLVED outcomes remain explicit.
 
 The exact frame schedules, current source hashes, locked-text raw lines and interpretation limits are in [the execution extension](SUPPORTING_DATA/EXECUTION_EXTENSION_20260910.md). All27 source slots were freshly hash/probe verified in [the current source record](SUPPORTING_DATA/EXECUTION_SOURCE_VERIFICATION.md). The37-row chapter table distinguishes17 inherited marker intervals from20 fresh label-cycle measurements in [the new technical record](SUPPORTING_DATA/EXECUTION_MEASUREMENTS.md); no metric is an isolated Misuzu voice measurement.
+
+## Guarded event/support receiving — 2026-12-05
+
+Misuzu’s three received support answers broaden the account of chosen pace with ordinary enjoyment and her own competitive aim. In Q762 she accepts reciprocal nostalgia and proposes searching for another ramen shop; teasing and earnest anticipation remain possible together. In Q706 she chooses her own route toward an unnamed shared destination and jokes about arriving first. These are reasons to preserve the pleasure of company and ambition beside the wish to care. Q710 gives her a private resolve to do a little more, distinct from Temari’s private resolve to do less. Neither decision is an observed exertion result or a spoken mutual agreement.
+
+Q764 remains a reported-care comparison through Kotone, with zero Misuzu voice or own answer. The written initiative in part 02, Temari’s thanks conveyed through Kotone and Misuzu’s absent response keep separate witnesses. The earlier Q577 council response and Q573 retirement retain their existing public and source-applicability scopes.
+
+[Full character-local adjudication](GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md) · [Exact guard and clause index](GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json). P0 Q595/Q650/Q795 and P1 Q575/Q803 remain open. Individual Gate E and corpus Gates F/G remain open. Historical source manifests, acoustic measurements and completion records retain their original dates and evidence boundaries.

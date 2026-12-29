@@ -2,13 +2,36 @@
 title: "Gakuen Idolmaster V2 - Support and Event Participant Index"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.0"
-source_lock: "GAKUMAS V2 Source Lock 1.0"
+version: "2.2"
+source_lock: "GAKUMAS V2 Source Locks1.0–1.3; audiovisual editions remain separate"
 initialized: "2026-08-13"
-status: "seeded; cumulative"
+last_updated: "2026-12-07"
+status: "active; cumulative; historical source, phase and recording scopes preserved"
 ---
 
 # SUPPORT AND EVENT PARTICIPANT INDEX
+
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Actual speakers in the April classroom and skipped class
+
+In Event 024 the February promise is Misuzu’s, the title and invitation are Ume’s, and the inward appraisal is Sena’s. In April the early class chorus belongs to Ume and China while Misuzu is absent. In support 3-0083 Lilja starts the outing and describes relief. Misuzu gives the advice and closing reply. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+<a id="mao-school-film-and-fever"></a>
+
+## The speakers in two Mao events
+
+Q530 features Mao, Rinami as narrator, and a younger general-course student whose objection is printed. Q571 distinguishes Mao and Kotone’s present conversation from the gathered residents whom Kotone remembers. Mao is absent from their meeting. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
+<a id="rinami-four-supports"></a>
+
+## Himesaki Rinami with Mao and China
+
+Mao quotes the poem and proposes trying the routine in 2-0003 part 02. She pictures a short, glorious career in 2-0013 part 02. In 2-0020 part 01 Mao voices the first warning and the protest. In 3-0030 part 03 Rinami recounts the senior and China proposes the pinky promise. Each part advances one Rinami P1 answer. [Sources and speaker-level findings](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
+## Five support performances · Who speaks for whom
+
+Mao owns Q651 with Temari (2-0045 part 02) and Q709 with Lilja (3-0007 part 03). Misuzu owns Q595 (1-0010 part 01, planned aid for Temari), Q650 (2-0042 part 02, speaking with Sena about absent recipients) and Q795 (3-0096 part 01, traveling with Temari). A reference to Kotone or Rinha supplies no speaking turn or answer for either in these reviewed passages. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
 
@@ -35,7 +58,7 @@ No substantive entries are asserted at Phase 0. The schema is intentionally init
 | source_story_id | source_family | speakers / principal participants | mentioned characters | relationship pairs_or_groups | continuity_class | themes | notes |
 |---|---|---|---|---|---|---|---|
 | Event 001 | numbered event | Lilja, Sumika, Temari, Saki, Kotone | Class 1-1 | Saki↔Temari; Lilja↔Temari; Saki↔Kotone; Class 1-1 | early first-year C1/C2 | competitive recognition; class cohesion; care | five scripts / 314 messages |
-| Event 002 | numbered event | China, Hiro, Ume, Misuzu | Class 1-1; unnamed Class 1-1 friend | China↔Hiro↔Ume; Misuzu↔Class 1-2; Misuzu↔unnamed friend | early first-year; latter half post-E001 | Worst Three; inclusion; adversity ethics; jealousy | five scripts / 289 messages; unnamed friend likely Temari but inference-labeled |
+| Event 002 | numbered event | China, Hiro, Ume, Misuzu | Class 1-1; unnamed friend discussed after Class 1 news | China↔Hiro↔Ume; Misuzu↔Class 1-2; Misuzu↔unnamed friend | early first-year; latter half post-E001 | Worst Three; inclusion; adversity ethics; jealousy | five scripts / 289 messages; unnamed friend likely Temari but inference-labeled |
 | Event 003 | numbered event | Mao, Rinami, Sumika; Kotone opening | Sena | Mao↔Rinami; Mao↔Sumika | summer modular C2/C4 | professionalism/pleasure; care vs jurisdiction; public labor ecology | five scripts / 404 messages |
 | Event 004 | numbered event | Saki, Temari, Kotone, Sumika, Lilja | Ume | Saki↔Lilja; Sumika↔Lilja; Lilja↔Temari; Class 1-1 | post-E001 summer C1/C2 | rivalry-as-pedagogy; play; cultural learning | five scripts / 326 messages |
 | Event 005 | numbered event | Sena, Tsubame, Rinami, China, Misuzu, Saki, Ume | Kotone, Rinha, Temari, SyngUp | Sena↔Tsubame/Rinami/China/Kotone/Misuzu/Saki/Ume; Tsubame↔Kotone | early first-year pre-summer-H.I.F. | succession; producer jurisdiction; talent epistemology | five scripts / 317 messages |
@@ -175,7 +198,7 @@ Participant names are scene-presence indexes, not official card-owner metadata.
 | S2-0040 | support_series_2 `story_0040` | vocal trainer; Tsukimura Temari | 2 | 40 |
 | S2-0041 | support_series_2 `story_0041` | Hanami Saki; Himesaki Rinami | 2 | 40 |
 | S2-0042 | support_series_2 `story_0042` | Juo Sena; Hataya Misuzu; Fujita Kotone | 2 | 38 |
-| S2-0043 | support_series_2 `story_0043` | Katsuragi Lilja; Hanami Ume | 2 | 40 |
+| S2-0043 | support_series_2 `story_0043` · [Part 01, Lilja Q658](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) | Katsuragi Lilja; Hanami Ume | 2 | 40 |
 | S2-0044 | support_series_2 `story_0044` | Kuramoto China; Tsukimura Temari; Hataya Misuzu | 2 | 40 |
 | S2-0045 | support_series_2 `story_0045` | Tsukimura Temari; Arimura Mao | 2 | 40 |
 | S2-0046 | support_series_2 `story_0046` | Hanami Ume; Shinosawa Hiro; Kuramoto China | 2 | 39 |
@@ -195,7 +218,7 @@ Participant names are scene-presence indexes, not official card-owner metadata.
 | key | support story | participants | scripts | messages |
 | --- | --- | --- | ---: | ---: |
 | S2-0051 | support_series_2 `story_0051` | Kuramoto China; Hataya Misuzu; Amaya Tsubame | 2 | 40 |
-| S2-0052 | support_series_2 `story_0052` | Kuramoto China; Shiun Sumika | 2 | 39 |
+| S2-0052 | support_series_2 `story_0052` · [Part 02, Q674](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md) | Kuramoto China; Shiun Sumika | 2 | 39 |
 | S2-0053 | support_series_2 `story_0053` | Katsuragi Lilja; Shinosawa Hiro | 2 | 40 |
 | S2-0054 | support_series_2 `story_0054` | Shiun Sumika; Arimura Mao | 2 | 40 |
 | S2-0056 | support_series_2 `story_0056` | Shinosawa Hiro; Amaya Tsubame | 2 | 40 |
@@ -369,3 +392,128 @@ Participant names are scene-presence indexes; references/incidental figures are 
 Participant names are scene-presence indexes; references/incidental figures are labeled in the participants field.
 
 **Phase-5 support participant/source coverage is COMPLETE: 498/498 scripts / 9,777/9,777 messages.**
+
+
+## Source Lock 1.1 — transcript refresh, 2026-11-12
+
+| source_story_id | source_family | speakers / principal participants | mentioned characters | relationship pairs_or_groups | continuity_class | themes | notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| E027 | numbered event | Temari, Misuzu, Sena, studio staff | Saki as pace comparison, Sena's childhood friend | trio, Temari–Misuzu | C1 local / C2 globally | advertising, sponsorship, childhood and professional practice | 5 objects and 278 messages. See GKM-R86-05. |
+| E028 | numbered event | Rinami, Tsubame, Sena, Mao, first-year students, President Juo, families and visitors | owl, Shuka, former unit leader | senior cohort, incoming council | C1 local with exam and H.I.F. anchors | selection, work, succession, vocational risk | 5 objects and 329 messages. See GKM-R86-05. |
+| E030 | numbered event | Lilja, Saki, Ume, Sena, Sumika and staff | Sumika in later discussion, unidentified imagined addressee resolved as Saki's remembered role | Lilja–Hanamis, sibling rivalry | C1 local / C2 globally | creative direction, cooperation and performance adaptation | 5 objects and 342 messages. See GKM-R86-06. |
+
+The 16 newly read support families, including direct speakers, reported figures and internal ordering, are indexed by family in the [revision 86 support reading](../03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING.md#source-family-readings). Its 42 A1 objects and 841 messages supplement the 498-object Phase 5 register. For per-part paths and checksums use the [source delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261112.tsv).
+
+## Source Lock 1.2 — transcript refresh, 2026-11-15
+
+| source_story_id | source family | speakers or principal participants | mentioned characters | relationship | continuity | themes | notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1-0013 | support | Kuramoto China, Hiwatari Kanae | — | China ↔ Kanae | C4 | parallel runs and preparation for school | 2 files / 40 messages. `_01` L29–143, `_02` L69–161. GKM-R88-05 |
+| 2-0084 | support | Kuramoto China, Hiwatari Kanae | — | China ↔ Kanae | C4 | gratitude, fallible service, understanding fans | 2 files / 40 messages. `_01` L8–46 and L188–216, `_02` L73–144. GKM-R88-05 |
+| 3-0115 | support | Kuramoto China, Hiwatari Kanae, Hataya Misuzu in part 03 | Hiro is a stated example in part 01 | China ↔ Kanae; both ↔ Misuzu | C4 | supplies, eating, being served and knowing what to choose | 3 files / 59 messages. `_01` L7–21 and L100–128, `_02` L74–172, `_03` L15–47. GKM-R88-05 |
+| hkne P1 school | Produce event | Kanae, Producer, Asari, homeroom / Japanese / English teachers | China, Kuramoto and Juo families in scoped scenes | Kanae ↔ Producer ↔ Asari | C2 module / C3 outcomes | transfer, trust, professional knowledge, dual production | 11 files / 233 messages. `001–011` and exact A1 in GKM-R88-03. |
+| hkne P1 activity | Produce event | Kanae and Producer; optional remembered or passing figures as scripted | recurrent China references, separately named peers in individual branches | Kanae ↔ Producer, frequently mediated by China | C2 module / C3 choices and conditions | leisure, long habits of work, access and anticipation | 22 files / 497 messages including split 017/018. GKM-R88-03. |
+
+## Source-to-analysis audit corrections — 2026-11-15
+
+These rows apply the schema's `mentioned_characters` field to support rows where an absent figure carries the scene (GKM-SAA-276), and mirror corrected event and support readings. A row that names an earlier row governs it; earlier rows stay as issued. Locators resolve in the [locator ledger](GKM_PRIMARY_SOURCE_LOCATOR_LEDGER.md#source-to-analysis-audit-corrections--2026-11-15).
+
+### Mentioned or referenced figures, named or unnamed (Source Lock 1.0 support)
+
+| key | mentioned/referenced figure | named? | status | locator | notes |
+| --- | --- | --- | --- | --- | --- |
+| S3-0011 | Misuzu's important estranged friend in class 1-1 (probably Temari) and in class 1-3 (probably Kaya Rinha) | unnamed | inference; the Rinha identification carries the HSCA-119 dissent | `LOC-SAA-276A` | GKM-SAA-158, GKM-SAA-276 (S03a §13) |
+| S3-0033 | Misuzu's remaining person to reconcile with (possibly Rinha) | unnamed | OPEN | `LOC-SAA-276B` | GKM-SAA-158, GKM-SAA-276 |
+| S3-0041 | Saki (Ume wishes she could show her the illumination); `あの子` (Misuzu, probably Temari); Kotone (Sena thinks of sending her a photo) | Saki and Kotone named; `あの子` unnamed | Saki and Kotone remote addressees; `あの子` inference | `LOC-SAA-276C` | GKM-SAA-159 (DOWNGRADE in S03b §17), GKM-SAA-276 |
+| S3-0069 | the friend with whom Misuzu shares festival food, not promised this year | unnamed | referent unassigned | `LOC-SAA-276D` | GKM-SAA-276 |
+| S2-0042 | Kotone: her only voiced lines (part 01 L89, L95) belong to Sena's imagined chocolate-Kotone scene | named | imagined, not scene presence; revises her listing as a participant in the S2-0042 row | `LOC-SAA-276E` | HSCA-147, folded into GKM-SAA-276 |
+
+### Row corrections and annotations
+
+| row | earlier entry | correction | locator | audit ID |
+| --- | --- | --- | --- | --- |
+| Event 002 | "unnamed friend likely Temari but inference-labeled" | Temari: strongly supported by cross-event evidence (E005, E008, E010, E014, E023); unnamed in E002 | `adv_event_002_main-05.txt` L85–L101 | GKM-SAA-106 |
+| Event 029 | "branch-gated novelty" | continuity-gated: no player-choice divergence (E029-01 choice groups are empty) | `adv_event_029_main-01.txt` L97–L110 | GKM-SAA-273 |
+| S3-0045 | participants listed without a cohort label | a Class 1-2 ensemble (Ume, China, Hiro, Misuzu) with Rinami, not a second-year group | `adv_csprt-3-0045_02.txt` L52, L115 | GKM-SAA-160 |
+| S3-0038 | "vice president" | the unvoiced vice president is identifiable as Tsubame (inference) | `adv_csprt-3-0038_01.txt` L63; `adv_csprt-3-0046_01.txt` L19, L41 | HSCA-109 |
+| S2-0033; S3-0036 | participants listed without role | Sumika photographs or films ahead of the subject's consent (Mao; Temari), with later acceptance (delta, V4) | `adv_csprt-2-0033_01.txt` L93–L129; `adv_csprt-3-0036_01.txt` L132–L139; `adv_csprt-3-0036_03.txt` L91–L150 | GKM-SAA-108 |
+
+### Revision-86 support families routed to the cores (Source Lock 1.1)
+
+The [revision 86 support reading](../03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING.md#source-family-readings) remains the participant index for these families; its rows for 2-0082 and 3-0112 include Saki. These rows record the routing completed on this date (GKM-SAA-108, owner decision 1 as amended).
+
+| source_story_id | speakers or principal participants | mentioned characters | routed to | locator |
+| --- | --- | --- | --- | --- |
+| 2-0055, 2-0057 | Misuzu and partners as indexed in the R86 reading | — | CORE-Misuzu (MISUZU-R86-C01, C02); CORE-Sena (2-0057) | `adv_csprt-2-0055_01.txt` L93–L121; `adv_csprt-2-0057_02.txt` L115–L158 |
+| 2-0078 | Mao, Temari | Rinha invoked, no utterance | CORE-Temari §9.4 (TMR-R86-C05) | `adv_csprt-2-0078_01.txt` L155 |
+| 2-0082 | Saki (as indexed in the R86 reading) | — | CORE-Saki §9.3 | `adv_csprt-2-0082_01.txt` L55 |
+| 3-0106 | Rinami, Temari | unnamed `仲間` in Temari's self-account | CORE-Temari §3.4.3 (TMR-R86-C03) | `LOC-SAA-275A` |
+| 3-0111 | Saki, Lilja, Sumika | — | CORE-Sumika (craft collaborator in makeup and photography; Lilja's public use prospective) | `adv_csprt-3-0111_02.txt` L72–L148; `_03` L116–L166 |
+| 3-0112 | Saki, Temari | Misuzu, Kotone | CORE-Temari §12.1, §5.1 (TMR-R86-C04); CORE-Saki §3.4.6 | `LOC-SAA-108T2` |
+| 3-0113 | Kotone, Sena | — | CORE-Kotone §2.4; CORE-Sena | `LOC-SAA-108K` |
+| 3-0114 | Misuzu (report) | Temari, absent | CORE-Temari §7.2 (TMR-R86-C06) | `adv_csprt-3-0114_03.txt` L35–L48 |
+| 3-0122 | China, Kanae | Kuramoto household | CORE-China §19 | `adv_csprt-3-0122_01.txt`–`_03.txt` |
+
+### Host-track Dear appearances of Temari
+
+| source_story_id | source family | appearance | continuity | locator |
+| --- | --- | --- | --- | --- |
+| D-MISUZU 017, 028, 033 | Dear (host track) | Temari participates in Misuzu's route, including temporary production | C1 @ D-MISUZU | `adv_dear_hmsz_028.txt` L39–L110 |
+| D-CHINA 031 | Dear (host track) | Temari participates | C1 @ D-CHINA | `adv_dear_kcna_031.txt` L505–L616 |
+| D-MAO 030 | Dear (host track) | Temari participates | C1 @ D-MAO | `adv_dear_amao_030.txt` |
+| D-SUMIKA 025 | Dear (host track) | Temari participates | C1 @ D-SUMIKA | `adv_dear_ssmk_025.txt` L416–L432 |
+| D-TSUBAME 033 (SL1.1) | Dear (host track) | Temari and Misuzu have skipped the winter H.I.F. for the dissolution live (delta, verifier fix V1) | C1 @ D-TSUBAME | `adv_dear_atbm_033.txt` L66–L196 |
+| D-SENA 034 (SL1.1) | Dear (host track) | Temari regrets missing the H.I.F. (delta, verifier fix V1) | C1 @ D-SENA | `adv_dear_jsna_034.txt` L79–L493 (L457) |
+
+These rows record host-track states only (GKM-SAA-048); they do not merge tracks.
+
+## Guarded China and Misuzu participation keys — 2026-12-03
+
+| Person, priority and question | Source part and guards | Current scope and remaining limit |
+| --- | --- | --- |
+| Kuramoto China P1 Q466 | `adv_event_002_main-01` · 43/RA | China speaks anxiety aloud, jokes about last place and resolves to continue. China/Hiro carry L233 and Ume/Hiro carry L342. Later standing and exact decay stay open. |
+| Kuramoto China P0 Q485 | `adv_event_007_main-03` · 26/H01 | China’s spoken tact, player-facing L431 and turn toward Temari’s singing. L469 is a hypothetical reaction. |
+| Kuramoto China P1 Q486 | `adv_event_007_main-04` · 26/H02 | China and Temari separately answer why they wanted to be idols. China protests teasing evasion, then asks what Temari said at L468. Full uptake is open at the cut. |
+| Kuramoto China P0 Q487 | `adv_event_007_main-05` · 26/H03, 26/H04, 26/H05 | China acts practically in a blackout and admits stage fear. Temari’s short backed English solo and the later spoken group cue are distinct. |
+| Kuramoto China P0 Q497 | `adv_event_011_main-04` · 26/H08 | China offers a conditional casting reversal and says she will ask the organizers. China is absent from H07. The existing H08 recording also supports Mao separately. |
+| Kuramoto China P1 Q577 | `adv_event_025_main-03` · 45/CX1 | China proposes the juniors’ earned funds, labor and gratitude. Misuzu separately offers the menu and states her reasons. Payment and Ume’s following report plan remain outside the answer. |
+| Kuramoto China P1 Q578 | `adv_event_025_main-04` · 45/CX2 | China recalls tastes and answers Tsubame’s praise. Three juniors contribute. Misuzu’s idea and China’s earlier work report are written elsewhere. No office is conveyed. |
+| Kuramoto China P0 Q679 | `adv_csprt-2-0068_01` · 37/A | China applies the proverb, reacts with alarm and agrees to a pretend tiff between close friends. No enacted quarrel follows in the cap. |
+| Kuramoto China P1 Q779 | `adv_csprt-3-0075_02` · 45/CX3 | China recalls the past, reassures Kotone and invites her and her younger sisters. The unnamed close-in-age family reference and future outing remain bounded. |
+| Kuramoto China P0 Q792 | `adv_csprt-3-0088_03` · 37/B | China imagines Hiro enjoying difficult practice. Hiro performs her own two imagined China quotes. China and Ume are carried by the paired L67 voice assets. |
+| Hataya Misuzu P1 Q577 | `adv_event_025_main-03` · 45/CX1 | Misuzu asks why, gives the time-sparing rationale, volunteers for the menu and names her own and others’ interests. L345 is outside. |
+
+Zero extra credit applies to comparison-only participants. Misuzu Q577 is independent; her CX2 offers are context. Neither any H07 presence for China nor Q779 own-person credit for Kotone is entered. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Hiro’s guarded participation keys — 2026-12-03
+
+| Exact part | Active and referenced roles within these guards |
+| --- | --- |
+| Event 002 part 01 | Hiro, China and Ume have distinct turns. L233 China/Hiro, L342 Ume/Hiro. |
+| Support 2-0068 part 01 | Hiro proposes and China responds. The Hanami sisters’ relation supplies a comparison. |
+| Support 3-0088 part 03 | Hiro voices the imagined China. China gives a separate real answer. L67 is China and Ume. |
+| Support 2-0021 part 01 | Hiro and Temari speak. The aid is reported by Hiro. |
+| Support 3-0050 part 03 | Hiro and China are discernible in the selected mix. Ume’s six outward turns remain authored and captioned. |
+| Event 006 part 04 | Hiro answers, Ume and China respond and share L284. Rinami is recalled by China in the guard. |
+| Support 3-0010 part 01 | China hosts, Ume answers, and Hiro seeks clarity. A maid is mentioned. |
+| Support 3-0016 part 02 | Hiro and Misuzu speak and have identifiable nonlexical cues. China’s following part is outside. |
+
+Only Hiro gains own-person credit in this transaction. Publicly received China parts retain their separate identity. [Recording and person-part index](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)
+
+
+## Source Lock 1.3 — bounded thematic, side-actor and participant additions (2026-12-06)
+
+These rows use the accepted [communication/arcade reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md), [Event031/support reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [inherited-edition readback](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md). The [31-row delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) supplies exact original-name/commit/blob/raw-hash/A1 bindings; [the integration receipt](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md) distinguishes accepted source arguments from pending distributed maintenance. Earlier rows, corpus counts, portrait boundaries, gate decisions and recording editions remain intact. No new AV perception, native dispatch or hearing credit follows. Retrieval groups do not add evidence objects.
+
+| source_story_id | source_family | speakers / principal participants | mentioned characters | relationship pairs_or_groups | continuity_class | themes | notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| M-MAO023 | communication; bounded cross-family participant routing | Mao, Tsubame, Producer; Temari/Kotone/Rinami; staff; historical Rinami/Kana/older students A/B | Former child-actor rival and childhood commercial history; Tsubame in Mao’s account; reported anger remains Mao’s attribution | Mao–Tsubame; Mao–Producer; historical peers–room claimants | C1 internal with explicit two-years-earlier insert; C2 outside | role experiment, reciprocal expertise, booked rights, present vocation | GKM-R93-01: three scripts/139 messages. Part02 L117 moves earlier and L316–321 returns. Original keys/paths in the delta. |
+| M-TSUBAME020 | communication; bounded cross-family participant routing | Tsubame, Producer, Mao, Amaya kendo deputy instructor | Mao as intended expert in part01; no automatically named relative from a title alone | Tsubame–Producer–Mao; instructional role | C1 internal; C2 to Mao023/Event031 | finite time, admitted makeshift preparation, criticism, labor adjustment | GKM-R93-02: three scripts/116 messages. Dramatic role lines and ordinary address remain distinct. |
+| Support2-0085 | support | Tsubame, Ume; Sena initially under monster label; Rinami narrator/observer | Children/audience and relayed adult appraisal; no individual audience identities | Tsubame–Ume; pair–costumed Sena; Rinami’s separate view | Local preparation/show order; C4 externally | audience pace, heroic pleasure, role constraint | GKM-R93-03: two scripts/40 messages. Sena’s costume explanation qualifies the apparent weakness; no combat hierarchy or independently measured reception. |
+| Support3-0116 | support | Mao, Tsubame | Sena-led arcade visits; Tsubame’s reported photo-booth activity, Saki’s reported rank, unidentified rumored expert | Mao–Tsubame | Local game progression; C4 externally | cooperation, rivalry, ordinary leisure, stopping | GKM-R93-04: three scripts/60 messages. Reported players/rumor are not present speakers; search remains future. |
+| Support3-0117 | support | Saki, Mao, Ume; Rinami in part01; collective labels kept role-scoped | Unnamed imagined recipient in part02; childhood remembered setting | Saki–Mao; Saki–Ume; cooks–distinct evaluators | C4 across scenes/families; recalls distinguished | recipient pleasure, survey feedback, sister play, office register | GKM-R93-05: three scripts/60 messages. Survey and advice are independent witnesses; recipient not identified as Ume by proof. |
+| E031-MAO parts01–03 | numbered event, Mao-Producer/dorm construction | Mao, Tsubame, local Producer; Sena, Rinami, Kotone, Sumika, Lilja; dawn Saki by script voice/actor tag behind question-mark display | Previous dorm seniors; career/film and fictional-duo references remain their own kind of mention | Mao–Tsubame; pair–juniors; principal idol–local Producer | C1 internal; C3-like affiliation separation, selector OPEN | privacy, household routines, fallible senior care, disclosure | GKM-R93-06: three scripts/164 messages. Saki attribution at main-02 L49–50 is textual, not recognized listening. Not a confirmed predecessor stay to parts04–06. |
+| E031-TSUBAME parts04–06 | numbered event, Tsubame-Producer/Amaya-home construction | Tsubame, Mao, local Producer, Tsubame’s mother, Amaya kendo deputy/uncle; generic question-mark and bear-costume speakers retain their source distinctions | Reported father, grandfather, Sena’s childhood trial and unnamed Juo pupil | Mao–Tsubame; family/instruction; principal idol–local Producer | C1 internal; C3-like separation, selector OPEN | family roles, staged skill, consultation, naming, rumor | GKM-R93-06: three scripts/179 messages. Two narrations retain the next-day rumor distinction; reports are not independent present speakers. |
+| Separate unit-activity introduction | system/event introduction | Asari, Producer | No members or named unit | Teacher–Producer | C4/system; no Event031 prerequisite established | planning and membership inquiry | GKM-R93-07: one script/four messages. Does not select either Event031 affiliation. |
+
+The remaining edition spelling/address changes preserve the earlier narrative/psychological interpretation. Misuzu’s revised entrustment identifies Ume but not actual delivery; that state is handled in the separate state/relationship write-through. No further participants or new motive are invented from it.

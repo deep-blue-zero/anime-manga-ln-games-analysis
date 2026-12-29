@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Attenborough",
+      "answer": "I’d expect him to interrupt the routine with a straight-faced counterquestion, perhaps asking which answer would spare him a scolding. He likes improvising at the expense of self-important people. His priority would be to turn the joke back on Dawson while conceding the mark. In class he could do that in a cadet’s most punctiliously polite tone. With Julian he’d sound casual and amused, letting the boy in on the trick and laughing at himself too. The exact dodge is uncertain.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind respondent. Automatic session and workspace instructions and the launch assignment were visible. No outside analytical context was used.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analyses for name variants, Dawson, academy details, dates and the diary. Closely read the character and voice sections, improvisation assessment, and contextual passages about fleet informality and Julian as observer.",
+    "recall": "Recognized the title and character. No unprovided episode or answer came to mind or informed the prediction.",
+    "runtime": "GPT-6 per session instructions. Specific model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

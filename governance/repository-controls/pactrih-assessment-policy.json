@@ -1,0 +1,11 @@
+{
+  "schema": "anime-manga-ln-games-analysis/pactrih-assessment-policy/v2",
+  "operating_phase": "ROUTINE",
+  "pilot_acceptance_record": "governance/reports/PACTRIH_PILOT_ACCEPTANCE_2026-12-14.md",
+  "workload": {
+    "new_screenings_per_run": 8,
+    "new_assessments_per_run": 4,
+    "new_assessments_per_pr": 8,
+    "calibration_interval_days": 7
+  }
+}

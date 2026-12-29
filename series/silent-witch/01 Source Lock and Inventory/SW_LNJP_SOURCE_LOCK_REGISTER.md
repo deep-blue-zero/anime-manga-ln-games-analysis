@@ -5,8 +5,8 @@ artifact_type: technical_source_lock
 series: "Silent Witch: Secrets of the Silent Witch"
 series_id: silent-witch
 generation: V1
-version: "1.29"
-last_updated: "2026-10-14"
+version: "1.31"
+last_updated: "2026-12-05"
 status: canonical
 scope: "Exact supplied witness, usable resources, admission classes and local derivative seals for each Japanese LN unit locked after V01"
 source_boundary: "Technical source validation only; literary findings live in the deep readings and the master ledger."
@@ -17,7 +17,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 evidence_retention: LOCAL_ONLY_OWNER_REQUEST
-locked_units: [V02, V03, V04, AFTER04, V05, V06, V07, V08, V09, EXTRA09, SW-LNJP-V10, SW-LNJP-V11, V12, ANOTHER-UPPER, ANOTHER-LOWER]
+locked_units: [V02, V03, V04, AFTER04, V05, V06, V07, V08, V09, EXTRA09, SW-LNJP-V10, SW-LNJP-V11, V12, ANOTHER-UPPER, ANOTHER-LOWER, V13]
 literary_inspection: "V02 COMPLETE_CLOSED_2026-10-14; V03 COMPLETE_CLOSED_2026-10-14; V04 COMPLETE_CLOSED_2026-10-14; AFTER04 COMPLETE_CLOSED_2026-10-14; V05 COMPLETE_CLOSED_2026-10-14; V06 COMPLETE_CLOSED_2026-10-14; V07 COMPLETE_CLOSED_2026-10-14; V08 COMPLETE_CLOSED_2026-10-14; V09 COMPLETE_CLOSED_2026-10-14; EXTRA09 COMPLETE_CLOSED_2026-10-14; V10 COMPLETE_CLOSED_2026-10-14; V11 COMPLETE_CLOSED_2026-10-14; V12 COMPLETE_CLOSED_2026-10-14; ANOTHER-UPPER COMPLETE_CLOSED_2026-10-14; ANOTHER-LOWER COMPLETE_CLOSED_2026-10-14"
 ---
 
@@ -995,3 +995,107 @@ The technical-sample receipt and the retained audit's stored samples were not di
 | validation.json | `320347daa7e1febf85ab3d70afb4882f8c119d34b4c910de11ce46c0c77983ee` |
 
 **Use in the -another- (lower) reading.** Twenty-five of the thirty-three image resources were viewed, including the colour frontispieces, the twelve narrative illustrations, the secret-episode heading, the character list, the illustrated contents and, after the narrative, the full jacket. The cover, title page, an inline glyph, the letters notice, the three preview images and the store image were not viewed. No member was reclassified. The [-another- (lower) reading](../02%20Sequential%20Readings/SW_ANOTHER_LOWER_DEEP_READING.md) cites 208 distinct locators (207 at version 1.0; one added by the 1.1 correction), all present in the element map, and quotes 10 short fragments, each verified in the base text of a cited block.
+
+## V13 — `SW-LNJP-V13`
+
+*Locked 2026-12-05 by a technical lock operator in a separate context; its inspection printed no narrative text.* The principal analyst wrote the entering record without access to V13, and it was fixed by hash in the lock commit before the principal was given V13 access. Independent specialists began source reading in their own contexts earlier the same day, under the same lock; their exposure does not touch the principal's entering freeze. The integrator saw the prologue's heading line once while testing the reading render.
+
+The inspection did the following:
+
+- It suppressed the opening text of narrative-length members. Narrative members were measured by markup only: counts of paragraphs, elements, ruby and characters, and the tag shape of three paragraphs with the text elided.
+- It printed the navigation labels and the in-book contents. These give the prologue, thirteen chapters with an interlude after the tenth, the epilogue, the secret episode, a character list and the afterword; the entry freeze discloses them.
+- It printed the publisher-preview boundary: the preview's title page, its title in the navigation and the linked contents, and the full blurb on its blurb page (S41). The preview is an unrelated work.
+- It printed the publisher notices in full: the reading notice, which also announces the preview, the letters-address page and the rights notice. It also printed the credits page and the colophon.
+
+The technical-sample receipt was not displayed. No retained audit sample exists for this witness.
+
+| Field | Verified value |
+|---|---|
+| Collection filename | Secrets of the Silent Witch - Volume 13 [Japanese].epub |
+| Bytes / SHA-256 | 20,623,089 / `2f02f73eafecafec642118fd4d0dce28d92e49ecc36fc7565c2a3ac8db5bfb31`. This equals the 2026-11-11 Calibre import record (Calibre ID 362; source, destination and outcome `copied_and_sha256_verified`). The retained audit manifest has no V13 row. The evidence copy is byte-identical to the collection file. |
+| Import record cross-checks | The record's entry count (96), image count (32), image multiset digest `a7c20dad…` and spine image sequence digest `8501f358…` were all reproduced from the witness. Both digests are SHA-256 over compact JSON lists of image SHA-256 values: sorted for the multiset, spine order for the sequence. The record's `content_excluding_package_sha256` was not reproduced, because its algorithm is undocumented; it is not used. |
+| OPF title / creators | サイレント・ウィッチ XIII　沈黙の魔女の隠しごと / 依空　まつり, 藤実　なんな |
+| Publisher / imprint | 株式会社ＫＡＤＯＫＡＷＡ / カドカワBOOKS |
+| Identifier | The OPF has a `urn:uuid` identifier appended at the end of the metadata, and the publisher's file-id slot is empty. The Kobo-added NCX keeps the store e-code `04076620A26734400000` as its uid. There is no ISBN. |
+| Electronic publication / revision | Colophon: electronic edition 2026-11-10, ver.001, based on the first print edition of 2026-11-10. The OPF modification date is 2026-11-10. Credits page: frontispiece and text illustrations by 藤実なんな; design by 百足屋ユウコ＋モンマ蚕（ムシカゴグラフィクス）. Colophon publisher-person line: 山下直久. |
+| Package form | Publisher layout, EPUB 3: `item/standard.opf`, a navigation document and an in-book linked contents. The `mimetype` member is first, uncompressed and correct. The witness was delivered through Kobo: see the next row. |
+| Delivery processing | The witness carries Kobo store processing. Three members were added: `rights.xml` (kdrm timestamp 2026-11-03), `js/kobo.js` and `item/toc.ncx`, the last two listed in the manifest. Every XHTML head has an injected `kobo.js` script and a `koboSpan` style. In the body, text runs are wrapped in `span.koboSpan` elements with `kobo.N.M` ids, 8,374 in all. Every ZIP member has the timestamp 2026-11-11 22:35:00, the import date, so the container is not the store-delivered container. No Calibre metadata element and no `calibre_bookmarks.txt` member is present; Calibre did not alter the OPF or add a member. The CSS files, the store image and one gaiji image are byte-identical to V12's same-named members. |
+| Archive | 96 members, CRC pass. 92 manifest resources; 50 XHTML documents; 8 CSS files; 32 image uses decoded; 178 local references resolved (the count includes the injected script references), none external. |
+| Navigation | Navigation document with 23 labels and 3 landmarks; NCX with 23 entries; in-book linked contents (p-toc-001) and text contents (p-toc-003, 19 entries). |
+| Publisher preview | S39–S45, an electronic special trial edition of an unrelated title, 剣と魔法と学歴社会, announced in the reading notice. It is excluded by class `publisher_preview`, 293 blocks. No retained audit section exists to match. The classification comes from the navigation label at S39 and the run of members up to the full jacket. |
+
+**Spine and admission classes.** Paths share the prefix `item/xhtml/`.
+
+| Spine | Member(s) | Class / admission |
+|---|---|---|
+| 1 | p-cover | Source-identifying cover. |
+| 2–4 | p-fmatter-001 to 003 | Colour frontispieces; visual channel. Three images, one of them a two-page spread. |
+| 5 | p-caution | Publisher notice; excluded. |
+| 6 | p-toc-001 | Linked contents; source-identifying. |
+| 7 | p-titlepage | Source-identifying title page. |
+| 8 | p-001 | Credits; source-identifying. |
+| 9 | p-toc-002 | Illustrated contents image; source-identifying. |
+| 10 | p-toc-003 | Text contents; source-identifying. |
+| 11 | p-002 | Prologue. |
+| 12 | p-003 | Image-only page; narrative illustration. |
+| 13–22 | p-004 to p-013 | Chapters one to ten. |
+| 23 | p-014 | Interlude. |
+| 24–26 | p-015 to p-017 | Chapters eleven to thirteen. |
+| 27 | p-018 | Epilogue. |
+| 28 | p-019 | Image-only secret-episode heading; narrative illustration. |
+| 29 | p-020 | In-volume supplemental narrative, the secret episode. |
+| 30–36 | p-021 to p-027 | Image-only character list; in-volume reference paratext. |
+| 37 | p-028 | Afterword. |
+| 38 | p-029 | Letters-address notice; excluded. |
+| 39–45 | p-030 to p-036 | Unrelated publisher preview; excluded. |
+| 46 | p-allcover-001 | Full jacket; not viewed before reading. |
+| 47 | p-colophon | Edition paratext. |
+| 48–49 | p-colophon2, p-bookwalker | Rights notice and store image; excluded. |
+
+Class counts: source-identifying paratext 8; illustration 12 (3 frontispieces, 2 narrative image-only pages, 7 character-list pages); advertisement notice 4; narrative 16; in-volume supplemental narrative 1; author commentary 1; publisher preview 7.
+
+**Images.** There are 32 resources, each used once:
+
+- 3 frontispieces.
+- 13 narrative illustrations: 11 inline in narrative members and 2 image-only pages, S12 and S28. One inline image, `p332.jpg` in S27, is a narrow strip of 364 × 2048 pixels; it should be confirmed on viewing.
+- 7 character-list pages.
+- 5 source-identifying images: the cover, the title page, the contents image, the full jacket and a gaiji numeral XIII.
+- 3 preview images: the preview cover, a preview illustration and a gaiji.
+- 1 store image.
+
+No image was viewed.
+
+**Normalization.** The second revision of the generalized driver was used with a minimal V13 adapter, because no retained audit row exists. The adapter does three things:
+
+- It binds identity to the Calibre import record: hash, size, entry count, image count, image multiset digest and spine image sequence digest.
+- It takes the spine from the witness OPF.
+- It takes publisher-preview members from the explicit classification. It records `retained_comparison: CALIBRE_IMPORT_RECORD_HASH_SIZE_ENTRY_IMAGE_MATCH; SPINE_FROM_WITNESS` and appends three volume-specific limitations from the configuration.
+
+No locator, base-text, fidelity-tree, block or projection rule changed. The diff against the V12 driver is 29 changed lines.
+
+- 17,371 body elements and 4,765 blocks round-tripped. The element count includes the 8,374 `koboSpan` elements.
+- The narrative projection holds 4,360 blocks and 167,448 characters, excluding line delimiters. Of the blocks, 4,302 are narrative, 56 are supplemental and 2 are visual pages.
+- 1,483 ruby elements are retained, 1,403 of them in the projection.
+- Five technical samples passed.
+- A second build in a fresh directory reproduced the package SHA-256.
+
+| Local object | SHA-256 |
+|---|---|
+| SW-LNJP-V13_FIDELITY_LOCATORS_V1.zip; 22,064,204 bytes | `d77e6a86628c331885ad30c817ea55720477b355c6dfbd33885c79566ca98450` |
+| package-manifest.json | `dcd6bb662f3e5baea5e0c26ec88bfac8e5bc7d0228cd74a37d6cc3b2543547f3` |
+| normalizer.py (generalized driver, second revision, V13 Calibre-import-record adapter) | `1447fefd9e65c79c1455b5d5c38b84df43a4c48056d6508f54a2f7c4d8dd25d3` |
+| volume-config.json | `c179c3aafaa78e834b0052219fd72984f44709bd30dc6e4be4d149500f2962c3` |
+| narrative-base.txt | `5c8069b47f581b9b49e79f0d2d6101370b1cfad3fe578ee4949059f5220679de` |
+| block-map.jsonl | `e7933d79873839f2cedc7560e27826269e22cda79e492c0ef60aa4d242310e58` |
+| element-locators.jsonl | `dafdef5357f09ada4bfcef826a8dddd2677a583a6a5af5c3360d2ca6dabe2eb3` |
+| validation.json | `adf16b1a504f864a69801bce2345a90a719d282daf3693767c738eb7a724d676` |
+
+**Limitations specific to V13.** These apply in addition to the common limitations.
+
+- Identity rests on the Calibre import record, not on the retained audit manifest named in step 1 of the shared procedure. The two-way preview assertion of step 3 is replaced by the explicit classification.
+- Because of the Kobo processing, element ordinals and locators count `koboSpan` elements. V13 element counts are therefore about twice those of a store layout without spans, and are not comparable with V01–V12 counts. Base text and block boundaries are unaffected by the spans.
+- The ZIP container was rewritten at import time. Equivalence of the XHTML members with the publisher's file, before Kobo processing, is unverified.
+
+**Entry record.** The V13 entering record is the principal's sections 2 and 4, joined by one blank line, in a scratch file of 56,835 bytes with SHA-256 `d018cd4ddabfe397c591784a11ce8100672fbf35d27a96d3e57ca84349c92681`. That hash is written into the message of the lock commit. Before hashing, the integrator made only mechanical changes to the principal's work files: line endings normalized to LF, section headings set to the reading's levels, and the draft notices removed.
+
+**Use in the V13 reading.** The principal viewed 25 of the 32 image resources: the three frontispieces, all thirteen narrative illustrations, the seven character-list pages and the contents and jacket images. With the visual-channel specialist's viewing, only the store image, two gaiji and the excluded preview images remain unviewed. `p332.jpg` is a narrow tail vignette after the line where Monica bites her tongue, a comic counterpoint to the preceding full image. No member was reclassified. The [V13 reading](../02%20Sequential%20Readings/SW_V13_DEEP_READING.md) cites 578 distinct block locators outside its entering-record sections, all present in the element map, and quotes 229 short fragments, each verified in the base text of a cited block; sections 2 and 4 are the hashed entering record and cite earlier units.

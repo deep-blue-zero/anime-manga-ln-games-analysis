@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "I can infer his manner with moderate confidence, but I cannot establish what odds he actually gave Reinhard. Mittermeyer usually speaks briefly and decisively in command, and he can be candid with his superior. His speed would give him reason for confidence against the poorly coordinated nobles. That general advantage says little about how he rated Staden individually or whether he qualified his answer out of respect for a former teacher.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "I cannot establish whether Mittermeyer had received that assignment by the end of Reinhard's reign in 801. Reinhard trusted him with independent fleet operations, and he bore considerable responsibility as the succession approached. Neither role identifies who was to oversee construction. Iserlohn Fortress already served as a fleet base. A separate project at the corridor's Imperial entrance would need its own confirmation, including an order or account naming the officer responsible.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent detached respondent. Automatic session and workspace instructions were visible at launch. No other analytical context was consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read PACKET.md and question.json in full. Searched all thirteen analytical files for name and spelling variants, epithets, Staden, teaching, the civil war, the corridor, bases, construction and 801. Closely read selected passages on command, speech, relationships, the Lippstadt campaign, Iserlohn, administration and the succession.",
+    "recall": "Recognized the title and character names. Neither specific answer nor any unprovided event came to mind or informed the judgments.",
+    "runtime": "GPT-6 family identified in session instructions. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

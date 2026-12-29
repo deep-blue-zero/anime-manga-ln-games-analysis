@@ -13,6 +13,10 @@ date: '2026-08-26'
 current_phase: Phase 7 continuous full-series synthesis canonical; D22 evidence/index infrastructure authorized
 current_deep_reading_boundary: V30 + SUPP_HYAKUMONOGATARI + SUPP_MIJIKANAMONOGATARI
 next_artifact: 22_ODDITY_CASE_INDEX.md
+character_evaluation:
+  state: HOLD
+  reason: 'Retrospective audit of the V2 readings and character reconstruction tests, draft PR #1122'
+  release_when: 'The audit is integrated or closed, and the character files it revises are settled'
 ---
 
 # 〈物語〉シリーズ V2 — Current State and Corpus Map

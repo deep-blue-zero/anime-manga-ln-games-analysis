@@ -2,14 +2,36 @@
 title: "Gakuen Idolmaster V2 - Institution and Idol-System Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.5"
-source_lock: "GAKUMAS V2 Source Lock 1.0"
+version: "2.10"
+source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-08-24 - Phase 6 side-character synthesis institutional routing integrated"
-status: "active; cumulative through Phase 6 side-character synthesis"
+last_updated: "2026-12-06 — Event031 permission and requested dorm-duty substitution qualified; 2026-12-06 — Source Lock1.3 bounded state and institution findings; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — scoped Sena appraisal and considered support; 2026-11-25 — Event 024 reported repertoire reception"
+status: "active; cumulative through Phase 6 side-character synthesis; dated1.3 textual additions"
 ---
 
 # INSTITUTION AND IDOL-SYSTEM LEDGER
+
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## When independence conflicts with school expectations
+
+In April Sena already announced class. Misuzu says that was why she tried to evade it, and Ume had to retrieve her. In February Sena can act as her Producer and receive a professional assurance. The two points distinguish individual discretion from reliability to the group. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+<a id="mao-school-film-and-fever"></a>
+
+## Daily schedules and the course boundary
+
+Mao recommends an attainable schedule and daily practice, yet interrupts the school film to help a general-course student. Her view that a course does not change someone’s need is explicit. In the fever story she holds herself responsible as a third-year for ignoring the trainer. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
+<a id="rinami-four-supports"></a>
+
+## How a council senior’s example travels
+
+Volunteering supplies the circumstance for a senior’s kindness and subsequent graduation separates the generations. Rinami herself infers the senior’s motive. Her present request lets China decide whether to guide another junior if the occasion arises. The narrated encounter and China’s promise give no evidence of a council rule or of a completed succession. [The riverbank conversation](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#riverbank).
+
+## Dorm work, senior counsel and delegated expertise
+
+Mao’s dorm role can give her a reason both to begin the search herself and to accept a junior’s practical offer once it improves the search. Her counsel to Lilja also makes room for an admission of third-year pressure. In the chocolate support Misuzu describes a personally managed diet, while Sena chooses to seek professional nutritional advice for Kotone. The recording shows a distinction in how authority is exercised and gives no outcome for either recipient. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
 
 | system ID | English label | Japanese | scope | explicit rule/fact | continuity role |
 | --- | --- | --- | --- | --- | --- |
@@ -273,7 +295,7 @@ Status: **canonical provisional finding through Phase 3 Hiro AV; adversarial Pha
 - **Student-council pseudo-agency — PROMOTE.** Sena receives permission to make the student council function as a restricted `疑似的なアイドル事務所` and produce freshmen.
 - **Producer Course jurisdiction — STRENGTHEN/PROMOTE.** In conflict with Sena's cross-role production, Producer Course students have priority; Sena cannot contractually bind idols, has reduced institutional benefits, and faces facility restrictions. Producer authority therefore includes concrete contract/resource/facility dimensions.
 - **Cross-role safeguards — PROMOTE.** Hatsuboshi permits experimentation but recognizes conflict-of-interest risks when an elite idol/student-council president accumulates production authority.
-- **Succession doctrine — PROMOTE.** Sena explicitly frames recruitment as cultivating a successor to `一番星` and a future guide for Hatsuboshi. Event 005 simultaneously exposes the limit of vertical succession when Saki and Ume resist or escape the successor model.
+- **Succession doctrine — PROMOTE.** Sena explicitly frames recruitment as cultivating a successor to `一番星` and a future guide for Hatsuboshi. Event 005 distinguishes two decisions. Saki challenges the present Sena as a model, and Sena declines Tsubame’s suggestion to recruit Saki and calls Saki an enemy (main-04 L367–L416, L474–L487). Sena invites Ume into the council after reporting an unsettled assessment of her talent (main-05 L401–L427, L534–L574).
 
 <!-- PHASE4_EVENTS_006_012_2026-08-23 -->
 ## Phase 4 — Events 006–012 institutional additions
@@ -348,7 +370,7 @@ This strengthens an institutional pattern seen elsewhere: Hatsuboshi's hierarchy
 - **China succession (E025):** Kuramoto China is explicitly named the **next student-council president**.
 - **Next-council cohort (E025):** Ume and Misuzu are established current junior council members; Hiro is explicitly a next-council officer candidate. Do not infer final titles beyond China's presidency.
 - **Workflow redesign (E025):** juniors propose an idol-specific scheduling application from Ume's parents' company to reduce coordination failures and enable shared progress visibility. Event does not prove final school-wide adoption.
-- **Living repertoire (E024):** `ENDLESS DANCE` is described as a Hatsuboshi song socially monopolized by association with Sena; Ume/Misuzu/Sena's live visibly reopens it to other performers, including Temari's later setlist request.
+- **Living repertoire (E024, wording REVISED 2026-11-25):** Sena describes `ENDLESS DANCE`, the victory-live number, as school repertoire that fell out of use after its association with her. Misuzu's quiz and Ume's answer put `Choo Choo Choo` in the main competition. After Shibuya, Sena reports other versions, Misuzu relays the request from Tsukimura to put the song in a future live, and Sena chooses to retain it in her own repertoire. The script supplies the characters' accounts of renewed participation (`adv_event_024_main-04` L99, L136–L158, L232–L260; `adv_event_024_main-05` L275–L323, L340–L359, L410–L414).
 - **Producer-project maturation (E024):** Sena's approximately year-long student-council production project ends with explicit recognition that she learned from her idols and that succession need not require her withdrawal.
 - **External representative selection (E026):** an outside cover-live operator can request Hatsuboshi idols; headmaster and Sena participate in recommending representatives based on respect, ability, and reliability.
 - **Event-029 branch possibility:** Producer Course student producing Asari-sensei as idol is internally coherent but continuity-gated; do not promote to baseline institutional history.
@@ -441,7 +463,7 @@ Asari's profession model: modern producers are both generalists and specialists,
 
 ### Hardship support
 
-`story_0024` explicitly names a `苦学生救済の制度`. Rinami offers to investigate it with Kotone after identifying that excessive paid work is undermining school performance. Exact eligibility, payment, or benefit type is not stated.
+`story_0024` part 03 L102–113 names a possible route through Rinami. She asks whether work left Kotone without time to study, recalls that a hardship program should exist and offers to look into it together. Work as the cause, the kind of work, the program terms, application and receipt remain open. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#two-answers-in-the-same-corridor)
 
 ### Dormitory as developmental infrastructure
 
@@ -489,7 +511,7 @@ Institutional repertoire therefore survives through **peer/senior pedagogy**, no
 
 ### Student council as coordination layer
 
-Support stories `0056`, `0061`, `0062`, `0066`, `0069`, and `0070` strengthen the council as a router between **commercial schedule, school welfare, junior development, civic duty, and personal knowledge**. Tsubame absorbs council load from overworked Sena; mentors China; evaluates first-year civic disposition; the council considers support for Hiro's popularity/readiness mismatch; it conducts festival patrol; and Kotone already receives work-related accommodations.
+Support stories `0056`, `0061`, `0062`, `0066`, `0069`, and `0070` strengthen the council as a router between **commercial schedule, school welfare, junior development, civic duty, and personal knowledge**. Tsubame absorbs council load from overworked Sena; mentors China; evaluates first-year civic disposition; Sena says she is considering student-council support for Hiro (2026-12-03 attribution qualification; no collective council decision is established); it conducts festival patrol; and Kotone already receives work-related accommodations.
 
 ### Ordinary-course contact
 
@@ -497,7 +519,7 @@ Support stories `0056`, `0061`, `0062`, `0066`, `0069`, and `0070` strengthen th
 
 ### Popularity can outrun technical readiness
 
-`story_0066` makes Hiro an institutional problem case: performance is technically marginal by Sena's standard while affective appeal and popularity are real. Support infrastructure must sometimes manage **demand generated before the performer can safely sustain it**.
+**REVISE / DOWNGRADE — 2026-12-03, Q765.** In `story_0066` part 03, Sena describes Hiro’s performance as barely sufficient for a live, says she was moved by Hiro’s singing and calls Hiro an appealing idol. Sena also reports rising popularity. These are Sena’s judgments and account of the earlier live. Sena says she is considering student-council support and distinguishes that possibility from scouting. Her admonition that an idol should develop ability commensurate with popularity is her stated norm here. The exchange establishes no completed council decision, delivered intervention, independently measured performance threshold or demonstrated inability to sustain the attention safely. Institutional support for uneven development remains a question to test across actual decisions and outcomes. [Pinned source](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0066_03.txt#L9-L137) · [Recorded scope](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
 
 ### Work/school time poverty
 
@@ -603,3 +625,101 @@ This is a synthesis-only institutional update; it introduces no new Source Lock 
 Phase-8 institutional synthesis should therefore evaluate systems through the people who administer and contest them, not only through stated rules.
 
 **Next Phase-6 operation:** `GKM_KAYA_RINHA_SOURCE_CROSSWALK.md`.
+
+## Historical source corrections — 2026-11-12
+
+| State | Evidence | Institutional consequence and limit |
+| --- | --- | --- |
+| C1 @ D-UME | Saki reports President Juo's scouting and 100 Pro's willingness to support self-production. She intends family management and declines a dedicated Producer (`LOC-HSCA-002E`). Ume later names 100 Pro her first preference (`LOC-HSCA-003A`). | Agency-supported self-production is possible for Saki in this track. Ume has a preference; the compensation comparator is branch-gated and does not establish a hiring rule. |
+| C1 @ U1 | Sena leads and produces Begrazia, plans to leave idol work, then reverses herself after the unit result. Ume reminds her that graduates cannot enter school events (`LOC-HSCA-004A`, `004D`). | Unit member, producer and student eligibility have separate conditions. Sena does not disclose a plan that resolves the future roster. |
+
+
+## Source Lock 1.1 — transcript refresh, 2026-11-12
+
+| system ID | English label | Japanese | scope | explicit rule/fact | primary evidence | continuity role |
+| --- | --- | --- | --- | --- | --- | --- |
+| SYS-R86-100P-INTAKE | 100 Pro intake | 本所属 / 仮所属 | E028 | Rinami describes September and January full-affiliation opportunities and continued lessons under provisional affiliation. Tsubame separately reports direct scouting can occur at the festival. | E028/01 M004–008, /04 M027–030 | The relationship between direct scouting and the exam stays open. |
+| SYS-R86-EXTERNAL | Six Major Auditions | 六大オーディション / 完全制覇 | D-KOTONE, D-SENA | Asari distinguishes external tests from Hatsuboshi's title. Winning all six is `完全制覇` read `グランドスラム`, for which Asari says fans confer a special title. | D-KOTONE 029 M074–078 and D-SENA 029 L240–251 | Count wins separately by route. Neither five aggregate school wins nor one Triple Crown equals a Grand Slam. |
+| SYS-R86-DUAL | Active performer and producer | プロデューサー兼トップアイドル | D-SENA | President Juo expressly accepts Sena's dual role after her external results. | D-SENA 028 L428–530 and 033 L010–023 | Before winter outcome, individual institutional concession. |
+| SYS-R86-WINTER | Winter H.I.F. evaluation | 選抜試験 / ガラクタロード | P3-SENA explanatory fragments | Asari describes tightened three-test selection, unified solo/unit entrance and the final's prescribed/free rounds and combined judgment. | `adv_pstory_003_jsna_world-explanation-selection.txt` L007–111, `world-explanation-final.txt` L007–100 | Described P3 procedure. Keep individual result states scoped. |
+| SYS-R86-COUNCIL | Student council handover | 次期生徒会長 | E028, Kanae 000, M-CHINA 018, D-TSUBAME | Sena and Tsubame discuss China receiving work, China wins an election and explicitly distinguishes president-elect from incumbent, and Tsubame arranges rehearsal access. | GKM-R86-03, 04, 05, 08 | Stages of handover and separate witnesses. |
+| SYS-R86-PRODUCTION | Student and sponsor co-production | 大型タイアップ / コンセプト | E027→E030 | Sponsor requests student perspective. Sena includes a nonmember, then delegates concept and recruitment to Lilja. | E027/01 M007–020 and /04 M039–050, E030/01 M014–034 | Specific campaign. |
+| SYS-R86-ASARI | Producer Course mentorship | 先生 / 卒業 | support 3-0099 | Asari states teaching purpose and continued responsibility until graduation. Producer reports past 100 Pro employment. | 3-0099_01 L019–087 and _03 L019–030 | Prior professional name remains unverified. |
+
+## Source Lock 1.2 — transcript refresh, 2026-11-15
+
+| system ID | English label | Japanese | scope | explicit rule or statement | principal evidence | continuity use |
+| --- | --- | --- | --- | --- | --- | --- |
+| SYS-R88-TRANSFER | Idol Department transfer | アイドル科への転入・転入試験 | Kanae Dear 001 and P1 school | Producer says anyone may attempt and passing is rare, for those who show potential for progress. Kanae must pass herself, then enters third term. | `adv_dear_hkne_001.txt` L322–329, L496–501, L572–583; `school_004` L7–17 | distinguish family sponsorship from examination and the later advancement test |
+| SYS-R88-ADVANCE | Year-end advancement | 学年末考査・進級 | Kanae Dear 002–009 | Practical benchmark in `初`; Producer says failure to reach it means repeating the year. Headmaster allows scheduling change on request. Kanae reports a pass. | 002 L345–370, 008 L558–568, 009 L311–322 | does not pick a P1 result branch |
+| SYS-R88-DUAL | Simultaneous production | 同時プロデュース | Kanae Dear 010, separate P1 school_010 | Producer reports China's consent and cites Sena. Asari flags the workload. Kanae asks to divide supporter tasks, including fan newsletter work. | 010 L16–31 and L212–235; `school_010` L8–25 and L74–90 | actual dual assignment in these scenes; no general policy or realized synergy inferred |
+| SYS-R88-CARE | Hiwatari service and training | 近侍・従者 | Kanae Dear and Produce | China describes family service as a path chosen freely. Kanae chose a training school and says she willingly performs the tasks. | 001 L344–350 and L508–547; `activity_014` L33–109 | voluntary attachment is compatible with inherited expectations and disciplined labor |
+
+## Source-to-analysis audit corrections — 2026-11-15
+
+These rows mirror the corrected [side-character synthesis](../06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES.md), cores and readings. A row that names an earlier row governs it; the earlier row stays as issued. Claim transitions are in the [claim-revision ledger](GKM_LEGACY_CLAIM_REVISION_LEDGER.md#source-to-analysis-audit-claim-revisions--2026-11-15).
+
+| system ID | English label | Japanese | scope | explicit rule or statement | principal evidence | continuity use |
+| --- | --- | --- | --- | --- | --- | --- |
+| `INST-NIA` (annotation) | N.I.A. as gateway | 出場権を獲得するための登竜門 | D-RINAMI | N.I.A. is described as the gateway to H.I.F. entry | `adv_dear_hrnm_011.txt` L15 | annotates the base `INST-NIA` rule (GKM-SAA-225) |
+| `INST-NIA` (origin) | N.I.A. planning | — | D-SENA; D-MAO | the headmaster says N.I.A. was co-planned (not co-founded) by Kuroi and his son, outside his own control; that the son is `十王社長` is an inference; in D-MAO Gekka names 961 Pro as organiser. *Delta (verifier fix V5):* the headmaster says only `わしら4人` (L49); the Producer lists `十王社長` among the four (L51), and the headmaster does not correct him (L52) | `adv_dear_jsna_012.txt` L15–L19, L49–L52; `adv_dear_amao_018.txt` L250, L284 | route-scoped attributions, not one institutional history (GKM-SAA-033) |
+| `INST-NIA` (convention) | top-idol abstention | 暗黙の了解 | D routes | top idols abstain from N.I.A. by tacit understanding, breached in D-SENA and absent in P2[SENA]; class-3 exclusion is one Producer's expectation | `adv_dear_jsna_011.txt` L18–L26; `adv_dear_hume_012.txt` L75 | an unwritten convention, not a rule (GKM-SAA-034) |
+| `INST-CLASS3` | class 3 of each idol-course year | 3組 | D-TEMARI | each idol-course year's class 3 gathers students with special circumstances: active idols, idols of agencies other than 100 Pro, scouted special students; Rinha is the one non-active special student | `adv_dear_ttmr_011.txt` L5–L34 | C1 @ D-TEMARI (GKM-SAA-034) |
+| `INST-100PRO-NETWORK` (update) | 100 Pro identity | 100プロ (じゅうおうプロ) | cross-route | 100 Pro is read `じゅうおうプロ`; its president `十王龍正` is Sena's father and the headmaster's son; `ガラクタロード` is called 100 Pro's signature song | `adv_dear_atbm_003.txt` L196; `adv_dear_ttmr_011.txt` L22; `adv_cidol-kllj-3-018_03.txt` L45 | the earlier "exact role is not specified" holds for contracts, judging and H.I.F. authority (GKM-SAA-033; NPC entity merge) |
+| `INST-961` / `INST-GOKUGETSU` | 961 Pro and 極月学園 | 961プロ / 極月学園 | D routes | funding or founding of Gokugetsu by 961 is attributed and varies by track; 961 does not employ producers (the Producer's line, C3); Hatsuboshi teaches a course on 961-style production (D-CHINA); Kuroi is `理事長` of Gokugetsu and recruits for 961 Pro | `adv_dear_atbm_012.txt` L125; `adv_dear_amao_013.txt` L180; `adv_dear_hume_016.txt` L38; `adv_dear_kcna_010-01.txt` L83, L112 | external-institution rows; "961" was absent from this ledger before this date (GKM-SAA-035) |
+| Kotone institutional/labor update (revision) | formal support before Producer intervention | 奨学金 / 支援金 | D-KOTONE; U1 | producer assignment eases scholarship and support-fund conditions; refinancing combines academy systems and an expert; P-course grades depend on the idol's success | `adv_dear_fktn_003.txt` L102–L104; `011` L182–L187; `001` L102–L103 | partly answers the Phase 3 Kotone open question "what scholarships/formal support were institutionally available before Producer intervention?" (GKM-SAA-191) |
+| Hiro deltas: crisis as production technology (revision) | stakes in the H.I.F. crisis | — | D-HIRO | the stakes the Producer sets are career and dream/hobby stakes; the relationship stake is Hiro's inference, tacitly accepted; Dear 037 proposes the method only this time | `adv_dear_shro_028.txt` L204–L248; `037` L194–L209 | replaces "credible reputational/relationship stakes"; normative status stays OPEN (GKM-SAA-017) |
+| Hiro deltas: measurable ability vs charisma (revision) | conventional skill and `神格` | 神格 | D-HIRO | low conventional skill rests on the Producer's fitness data and 0% odds; `神格` is coined by fans and the Producer before Sena converges; Sena's 4→400 is a comic personal `特技`, not an institutional verdict | `adv_dear_shro_021.txt` L263–L364; `022` L257–L409; `023` L412–L463 | replaces "Sena low current rating plus `スター性/カリスマ/オーラ/神格`" (GKM-SAA-018) |
+| `SYS-SUMIKA-04` (revision) | developmental distance control | — | D-SUMIKA | the Producer's authority works through controlled distance and through stage-managed crises (withheld live notice, re-armed expectation, conceded sudden live, pre-arranged Lilja); counterevidence: he denies foresight and gives a consent assurance | `adv_dear_ssmk_009.txt` L25–L41; `024` L104; `026` L121–L126; `027` L37–L138, L263; `031` L523 | extends the CIDOL 012-only basis (GKM-SAA-077) |
+| Senior escort program (annotation) | concurrent installments | — | E018 | program installments can run concurrently, not strictly in series | `adv_event_018_main-01.txt` L186–L209 | annotates Events 013–020 §13.1 (GKM-SAA-269) |
+| `INST-PLURAL-MERIT` / `LOC-INST-020` (scope) | lesson variant | 技術が高いアイドルはいますが | P3-C[SENA] lesson variant | `LOC-INST-020` is a lesson variant for Sena's Producer (`school_1-006-02` L13); the SL1.0 `-02` variants presuppose a P3-C[SENA] run | `adv_pevent_003_cmmn_school_1-006-02.txt` L5, L13, L54–L64 | the plural-merit doctrine keeps its other evidence; this locator is scoped (GKM-SAA-116) |
+| staging-level curriculum (pointer) | lesson and rest staging | — | P3 lessons; Tsubame rest step | AV-C staging items are routed to the Carbon queue; no institutional rule is promoted before observation | `produce_lesson` star objects; `adv_pstep_001_cmmn_before-rest-01-atbm` L1 | deferred (GKM-SAA-289) |
+
+## Accountability, designation and future office — Event 025
+
+China accepts responsibility for the paperwork lapse and explains Ume’s assistance. She later asks the seniors for a chance for all three juniors to answer their concerns. The two guarded scenes distinguish her earlier apology from the later request. Tsubame directs Ume to finish collecting the paperwork. Her recorded recollection of entrusting the school to the juniors differs from her present questions about their readiness. Her concern leaves the graduation decision outside this exchange. China promises to become a dependable president by spring and then asks Ume and Misuzu for continued help. The proposal to widen their group and invite Hiro is prospective. [Guarded Event 025 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_025_COUNCIL_SUCCESSION_PERCEPTUAL_ADJUDICATION_20261125.md) The stated designation is in part 03. The pledge and proposed gathering do not establish a completed change of office or an enacted ritual.
+
+## Appraisal and delegated work — Events 005 and 024
+
+Two kinds of decision have separate evidence in Event 005. Tsubame recommends recruiting Saki and Sena refuses. Later, Sena acknowledges her difficulty assessing Ume, praises Ume’s reported athletic display and makes a conditional invitation to the council. Ume accepts. Neither the initial reserve admission criterion nor the cause of Sena’s earlier excitement has a settled answer. In Event 024 part 02 Sena voices how her earlier self would have taken charge, then delegates the actual planning to Ume and Misuzu. Both contribute to the plan and choose to work together. The episode gives one local test of delegation with further work still ahead.
+
+[Guarded Event 005 and 024 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+## Competition, authorization and who represents Hatsuboshi — 2026-12-03
+
+Event 005 part 01 Q474 distinguishes Tsubame's personal challenge to Sena's ability to do both jobs from her pointed objection to a special exception for a relative of the headmaster. Rinami's procedural question addresses dual role legitimacy. Sena states conditions on conflicts, contracts, facilities and benefits. Their actual future enforcement remains outside R05. Q750 has Tsubame frame a representative's *Campus mode!!* performance as evidence of a generation's quality. In Q798 B she needs fans' strength to be an effective challenger. These are directed claims about the obligations and identity of a representative, with the awards and final outcomes separately evidenced. [Guarded Tsubame adjudication](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+<a id="m41-q765-institutional-attribution"></a>
+## Sena’s reported appraisal and considered council support — 2026-12-03
+
+These revisions govern the two `story_0066` statements in the Phase 5 section above at Source Lock 1.2 revision 88. They preserve the historical formulations and their source boundary here. [Three-support adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Pinned part 03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0066_03.txt#L9-L137)
+
+| Claim key | Earlier formulation | Current transition and bounded finding |
+| --- | --- | --- |
+| `INST-M41-Q765-ACTOR` | “the council considers support for Hiro’s popularity/readiness mismatch” | **REVISE.** At L82 Sena says she is considering support through the student council. At L88 Hiro asks whether this means scouting, and Sena answers no at L98. A collective council decision, a final offer and actual delivery of support remain **OPEN**. |
+| `INST-M41-Q765-JUDGMENT` | Performance was treated as marginal while appeal and popularity were stated as facts; the summary inferred demand beyond safe capacity. | **REVISE / DOWNGRADE.** L50/L57 and L98–124 give Sena’s performance assessment, response to Hiro’s singing, appraisal of Hiro and account of popularity. They do not supply an independent performance or safety measurement, a general school rule, or a witnessed council remedy. Those extensions remain **OPEN**. |
+
+**PRESERVE** the broader source-bounded questions about plural merit, health and authority. This correction does not invalidate other routes’ evidence or decide the school’s usual policy. Hiro’s L35 joke is her own contribution, which Sena rejects at L45; Hiro later borrows Sena’s wording at L108. Hiro’s L136 request for a later consultation is prospective. Native observers heard the guarded conversation and sampled its pictures; the earlier live is reported rather than performed in this window. No new listening or measurement is claimed by this ledger revision.
+
+## Junior work, appraisal and prospective authority — 2026-12-03
+
+Event 025 part 01’s accountability request and part 05’s spring pledge have their own prior guards. Part 03 CX1 supports China proposing shared idol-earned funding for food and Misuzu proposing menu work. Part 04 CX2 shows three juniors coordinating attention to the seniors’ preferences and receiving verbal appraisal. At L84–201 the earlier work report remains written in this transaction. Appreciation and demonstrated cooperation matter to trust, with current office, final succession and later administrative competence left at their own sources. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+
+## Source Lock 1.3 — bounded state and institutional additions (admitted 2026-12-05; integration 2026-12-06)
+
+These additions use the accepted revision93 textual readings: [Mao/Tsubame communications and arcade](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md), [Event031 and other supports](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md), and [ten inherited revisions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md). The [31-row delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) binds original source identities, raw hashes, Git blobs and exact A1 routes; [the integration receipt](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md) records acceptance and remaining propagation obligations. Group IDs are retrieval routes, not additional source objects. These are authored message/staging observations and attributed reports, with inference bounded in each row. No new listening, rendered motion, native dispatch or Gate E/F/G credit is claimed. Historical rows, source locks, corpus counts and guarded AV editions remain intact.
+
+| system ID | English label | Japanese | scope | explicit rule or statement | principal evidence | continuity use |
+| --- | --- | --- | --- | --- | --- | --- |
+| SYS-R93-ROOM-RIGHT | Booked room and coercive senior pressure | 予約 / 平等 | Mao023 part02, explicitly two years earlier | Mao defends equal booked-room use and fan stakes against older students’ attempt to displace Rinami’s rehearsal; Tsubame backs the claim through formal address and an intimidating training offer; the older students leave | GKM-R93-01; `adv_cidol-amao-3-023_02.txt` L117–286, L316–321; communication reading | STRENGTHEN historical institutional counterevidence: a stated right does not enforce itself. No current office, formal complaint/remedy, universal senior behavior or ethical equivalence of means. |
+| SYS-R93-AMAYA-ROLES | Kinship and instruction in the Amaya school | 母君 / 叔父君 / 師範代 / 書道 / 剣道 | E031-TSUBAME family-home construction | Tsubame explains that family members are also teachers, distinguishes uncle from deputy-instructor address and describes calligraphy/kendo facilities; reports father’s idol-discipline proposal and family contact, then a grandfather’s ethical rebuke after her technical childhood victory | GKM-R93-06; `adv_event_031_main-05.txt` L64–134, L144–246, L312 | STRENGTHEN differentiated family/institution roles. Reports remain reports; no quantified wealth, identified unnamed Juo pupil, Juo Kunio merge or universal moral endorsement of family authority. |
+| SYS-R93-P-LABOR | Finite Producer labor and bounded technical advice | 時間 / 休み / 演技指導 | Tsubame020 local communication sequence | Tsubame states a wish to spare Mao’s finite time; Producer supplies researched but admitted makeshift preparation and recommends Mao; later he describes exhaustion, Tsubame apologizes and the peers arrange reciprocal instruction | GKM-R93-02; `adv_cidol-atbm-3-020_01.txt` L62–179; `_03.txt` L194–280 | STRENGTHEN / COMPLICATES production-as-coordination: actual labor cost and changed allocation are explicit. Planned day off is not shown recovery or proof sustainable workloads are institutionally secured. |
+| SYS-R93-P-CONSULT | Effective arrangements and consultation order | 共同生活 / 許可 | Event031 two separately retained Producer affiliations | In the family-home version the Producer reports receiving Tsubame’s mother’s permission for Mao to stay and asking someone else to handle Mao’s dorm duties. The request’s acceptance and the work’s completion are unconfirmed. Tsubame objects to the order of consultation, and the mother’s later welcome and the pair’s useful cooperation are separately shown | GKM-R93-06; `adv_event_031_main-01.txt` L85–120, L263–285; `main-04.txt` L182–213, L275–344 (L292/L302/L322/L333); `main-05.txt` L19–56; Event reading | REVISE dorm staffing status and PRESERVE enabling capacity and the process objection. No general policy, universal simultaneous assignment, blanket consent, surveillance or staged crime follows. |
+| SYS-R93-DORM-SERVICE | Concrete senior service and fallible responsibility | 寮長 / スタンプ | E031-MAO dorm construction | Mao offers a sleep-stamp reward redeemable for specified help, Kotone says it is too precious to use, and Mao later recalls failures while trying to guide juniors as seniors guided her; Tsubame acknowledges comparable dependence in council duty | GKM-R93-06; `adv_event_031_main-03.txt` L94–160, L327–396 | STRENGTHEN dorm/council care as learned labor with recipient choice, not effortless maternal essence, proved reward redemption or a formal universal school entitlement. |
+| SYS-R93-MENU-FEEDBACK | Nutrition governance and recipient enjoyment | 栄養 / アンケート | Support3-0117, separately modular scenes | A council nutrition commission prompts Saki to seek a method for imagining recipient pleasure; separately she attributes flavor improvement to survey requests and receives situated tasting judgments | GKM-R93-05; `adv_csprt-3-0117_02.txt` L31–144; `_01.txt` L12–33, L43–174 | STRENGTHEN existing student-input/recipient-calibration propositions; no advice-caused survey outcome, measured health effect, named imagined recipient or universal cafeteria policy. |
+| SYS-R93-AUDIENCE-PACE | Child-audience work and performance constraints | ヒーローショー / 着ぐるみ | Support2-0085 hero show | Tsubame recognizes that children cannot follow the competitive practice; the act nevertheless finishes nearly instantly, Ume admits excess, and Sena says her monster costume prevented normal movement; other appraisals are voiced by distinct participants | GKM-R93-03; `adv_csprt-2-0085_01.txt` L166–193; `_02.txt` L27–76, L95–191 | STRENGTHEN / COMPLICATES audience-directed training: intent, recognizability and enjoyable performance are separate tests. No general combat verdict or independently measured audience outcome. |
+
+**Version-only preservation.** The two removed address suffixes, six revised first-person spellings and Rinha’s added `gkgt` presentation command correct version-specific language/source provenance, not a psychological or institutional event. Preserve their earlier scene readings and actual recording editions; no new personality, romance, in-world narrator identity or observed outfit is established. The separate Misuzu→Ume entrustment revision names the reported recipient but does not prove delivery. [Complete inherited revision controls](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md)
+
+**Continuity and refusal limits.** Event031 parts01–03 and04–06 retain their distinct Producer affiliations, recruitments and stays. No explicit A1 selector, complete interleaving with the communications or join from the separate generic unit introduction is established. Mao023’s two-years-earlier scene, current preparation, C4 supports, recollections and future undertakings stay distinct. A practical benefit does not erase a consultation objection, and one stopping or apology instance does not certify global resolution. Nonassigned ledgers and monographs retain their own outstanding write-through obligations.

@@ -4,6 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
+last_updated: 2026-12-29
+revision: NAMES-2026-12-29Q
 ---
 
 # Broadcast Order and Diegetic Chronology Ledger
@@ -804,17 +806,25 @@ This replaces any working chronology that treated E22 as the confirmed material 
 
 ### CH-E24-01 — E24 is the post-rewind convergence point
 
-Secure relative order:
+**AV-2026-12-21A.2 · `REVISE`.** The secure order begins with events. The E24 news then establishes the order of the reports. See [E24 §§6.2–3](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) and P2-CH-02 H for the evidence and limits.
 
 `E20 ruins sabotage`
 → `E21–E22 Smile/Liang/Nice crisis`
 → `E23 A-Hu incident and Nice Fear/identity collapse`
-→ `Original Nice / Xiao Yueqing dies by suicide in the already-broadcast E01 succession event`
-→ `Lin Ling succeeds him as Nice`
-→ `Tree Man formally contracts Lin`
-→ `Liang passes Association arbitration and enters rank 3`
-→ `top ten finalizes one day before the tournament`
-→ `E24 anti-X operation and tournament opening`.
+→ `Original Nice dies by suicide in E01, witnessed by Lin Ling`
+→ `Lin Ling succeeds him as Nice`.
+
+On the eve of the tournament the bulletin moves from one story to the next.
+
+`The suicide of Original Nice becomes news (WEB seconds 62–66)`
+→ `Xiao Yueqing is reported dead after an island attack (67–89)`
+→ `the report on Liang Long’s methods gives way to news of Lin Ling’s formal cooperation with Treeman Group (90–112)`
+→ `Yan Mo welcomes Liang Long’s approval by the Commission and third place (112–121)`
+→ `the news puts the field at ten (122–132)`.
+
+Shang De promises justice for Xiao Yueqing while the Commission’s findings are still unpublished. Her private fate remains open. The report supplies neither the terms of Lin Ling’s cooperation nor a final roster. See E24-C11 for the later report that Nice replaces E-Soul.
+
+The anti-X operation precedes the opening of the 21st tournament.
 
 E24 is therefore not another rewind arc. It reconnects the nonlinear season to its latest known diegetic point.
 
@@ -890,7 +900,96 @@ The montage explains causal interconnectedness, not a new linear timeline.
 
 This section is the **current Phase-2 routing authority** for chronology.
 
+**REV AV-2026-12-21A.** W denotes seconds on the Mandarin WEB clock. Current causal use follows this section, including the corrections to E05 items 11–14, E07 items 4, 13–16 and `CH-E07-D`, E11's company news and `CH-E24-01`. The receipts are the [formal audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§16.1–3, 17.4 and 18.1–8, [E01–04 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) FM1–3 and [E24 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6. See `P2-CR-C01–11/CH01–03/I05`. The corrections below supplement the two October notes.
+
+**Post-freeze ordinal correction (2026-10-25; `TBHX-AV-E01-001`):** the final present-line convergence is the **21st ranking tournament**. This supersedes "twentieth" in the preserved `CH-E24-05` formulation above; the earlier episode records remain historical evidence. An independently decoded native Bilibili E04 frame at **source 00:24:28.000** displays `距离第21届排位赛还剩15天` and the English `15 DAYS LEFT UNTIL THE 21ST HEROES TOURNAMENT`, confirming E04 item 16. The native E20 frame at **source 00:23:55.580** instead displays `第20届排位赛暂停`: that suspension belongs to the earlier ruins-history point and must not be substituted for the later tournament's ordinal. These source locators use the distinct Bilibili WEB-DL clock, not the DB Blu-ray clock. The ordinal correction does not establish an absolute Union year or settle the full E01–E07 inter-arc order. The [E01–E04 handoff audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) records the received report's separate evidence limits.
+
+**Post-freeze E10 naming correction (2026-10-25; `TBHX-AV-E08-001`):** the current wording of the E10 naming event is that the Association formally names the energy **`恐惧` / Fear**. This supersedes only the `恐惧粒子` / Fear Particles wording in preserved E10 sequence item 13 above; the episode-local record remains historical evidence. Independently decoded native Bilibili E10 stills at **WEB source 00:23:49.000** and **00:23:50.200** display `联合会正式把它命名为`, then `恐惧`. This is a correction to the displayed Chinese name in that scene, not an independent Mandarin-audio transcription or a claim that no other passage or adaptation uses particle terminology. The [E08–E10 handoff audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md), findings `E08A-06c` and `E08A-19`, preserves the source and verification limits. These locators use the Bilibili WEB-DL clock, not the DB Blu-ray clock.
+
 The earlier episode sections remain valuable because they preserve what could be known at each prospective broadcast boundary. They are not rewritten away when later episodes reveal that an event occurred earlier.
+
+**Terminology today.** Read “Association” in the dated E10 correction as the Commission (`联合会`, NM-042). The naming of Fear stands.
+
+### When the audience is told · AV-2026-12-21B
+
+Use [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) for these corrections to the earlier episode records. The October naming erratum stands, with speech now also checked.
+
+**PORTRAITS-2026-12-28L · [CY10](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md#cy10--what-a-good-deed-costs).** E08 items 4–9 compress the director’s conversation with Liu across the reporter’s story. Give the estimate of complexity at W434 to the director. The activist says “Glimmer Lab” to Liu at W417.375. In the home, guessing game with closed fists, luck or misfortune, naming and then the card game. The director intervenes over the money before `5年后` (five years later, W756.500). The rejection of payment at the counter follows. Another interval, six years at W1170.625, follows Luo’s proposal below. Keep the director’s estimate separate from Liu’s plans and both intervals separate from the count since the Downfall.
+
+- **E08 items 12–19, CH-E08-A/C/D.** Keep the childhood comparison qualitative. The proposal to break the spell precedes `6年后` (W1170.625). Performance follows. The outcome of the game comes back into view during the escape. The director’s threat falls *under* the credits (W1431–1455). Use the Mandarin dates in P2-CH-01 below over the Japanese-only caution.
+- **E09 items 5–18.** The driver startles awake before Luo invokes his own bad luck. During her first street performance the warm room interrupts Qīng's solitude. Use the paired E09/E24 audit for civilian X's coin. Qīng asks Ken to help find someone in Mandarin (W1080.875). Ken agrees (W1081.5–1083). The year card follows their discussion. **Withdraw item 18.** The radio introduces Lucky Cyan's music before her first concert (W1129–1131). It cannot establish that Luo hears the arena or the address. Between radio and arena the director leans in. Reserve the words at W1174.250–1177.042. The courtyard begins at W1329.667 with two further arena inserts. The red-eyed man at W1365.750 is the director.
+- **E10 items 1–4.** Broadcast first supplies DOS's pitch. The driver recalls the performance before the visit (W238–297). Leave the date of the pitch open. Qīng reports what she was told about Luo and disputes his death. Luo is inside (W325–362). The cut from him by the door to the director leaning in most likely **returns to the earlier E09 disclosure**. The matching room, mouth, eye and sound leading in outweigh the apparent order after the gate closes. The accusation reaches the viewer here. No exact account of what Luo heard then. Separate Liu Zhen’s earlier placement of the child from his later request for continued discretion.
+- **E10 items 8–14 and cautions.** The disc and search precede the console attempt. The stand comes down before Qīng uses the game. Water and renewed light precede the rush of cabin sounds, the family song and the return of the E09 room (W1091–1365). The room can explain familiarity without a proved memory. The clasp comes before the report of release and seventh place. The report names Fear. Micky’s warning carries into the warehouse. Shang De is identified there retrospectively by appearance. A glimpse of him does not date a research programme.
+
+### The time it takes to answer · AV-2026-12-21C
+
+Use [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) for these qualifications, in Mandarin WEB seconds. Keep the early records as evidence of disclosure order.
+
+- **E01 items 5–12, CH-E01-A.** The fall and witness removal precede the new assignment. `一周后` (W412.875) accompanies the question about Nice and the discovery of the employee story. The laptop address to dreamers precedes the more personal soundtrack of the fight. Lin adopts Nice in the car. The bloody bedroom comes after the tower tour (LL1–5).
+- **E02 items 2 and 6–13.** The disputed wake comes at W224–246, well past the credits. The name exchange precedes `ONE MONTH LATER` (W552.917). The talk of making advertisements passes into the proposal with `一周后` (W663.708). At the wedding `一周前` takes us back to the planning (W763.750). These markers improve on “multiple days” without dating every scene or measuring uninterrupted confinement. Wreck claims recognition from conversation **before** the memory of the friendship. Lin discloses the suicide before the later appeal to the fist. Staged injury, prop disclosure, thanks, memorial request and demonstration of a changed destination precede the question of direction (LL4–6).
+- **CH-013 and 018–021.** Use FM1–2 for Year 34. The crisis gets Nice into the ten. The bulletin that says last week and the display give tenth place. The lift makes the change of tenant audible. Xiao's words return after the doors close. Public talk of her survival answers an apparent hostage image. E04 W98.375 already includes doubt about its authenticity (LL7–8).
+- **E04 items 5–16.** Depletion is a conditional forecast. Item 7 combines speakers. Xiao’s words recur after Lin’s denial. The change in appearance has already begun. Exposure precedes the four presentations of the name and ordinary status. One conditional reattribution of the wedding precedes further ridicule. The named cheer comes after Lin has begun to reverse the fight. Report of recovery, answer to the dummy and disclosure of the trap follow the decisive lunge. The capture and rank report precedes Xiao’s own introduction. Add the interrupted offer and the attack before the fifteen-day card at W1468.500 (LL8–9).
+
+### Dates on other people’s screens · AV-2026-12-21D
+
+See [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) for current use of the earlier records. W counts seconds from WEB start.
+
+- **CH-E11-01–04.** Year 26 W49.542, Year 28 W247.417, fourteen W343.917. The sixteenth final is Bowa against Smile. The victory announcement crosses another rescue. Keep its ordinal separate from the unknown year, Queen's age of eighteen on entering the ten and the later Year 34 montage (QR1–2).
+- **CH-E11-08–09 and CH-E12-01–02.** The eighteenth final (W1180.750) and the stranger's victory over Queen in `联合36年排位赛` (E12 W67.500) identify the same event with high confidence. No need to assign that year to every reaction. The dossier gives her age as 23 (W142.167), a separate assertion. Bowa speaks in both accounts of the discovery. The apparent match in delivery has little signal support for an identical take. Keep the shooting inside her retrospect (QR5–6).
+- **CH-E12-03–05.** The story of an earlier disclosure comes out as Queen starts responding. Liu's location answer is missing. At the office she gives Qīng a lead on surviving cabin audio. Keep the identity of the recording heard in E10 open. The performance insert does not locate the earlier listening precisely. The Year 38 comeback is explicit (QR7–8).
+- **CH-E12-06–09.** W693.417 gives Year 38 and eve of the nineteenth, W702.875 `过两天`. Preserve the tension. By W1233.708 Queen is awake and the news concerns **last week's** event. Correct the claim that it is beginning. The link to the nineteenth is strong from sequence, injury and consecutive victory. The bulletin supplies no ordinal of its own. Year 39 begins for us at W1270.250. Do not date the hit on the quay or identify the figure on the road by counting back from her possible birthday (QR8–11).
+
+### Two interrupted conversations · AV-2026-12-21E
+
+For CH-E13-01 and the following two local sequences use [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md). W denotes WEB seconds.
+
+- E13 W34.875 Year 39, W172.750 Year 28, W225 Year 39 and W228–231 sixteen. Two performances of the child's wish, a likely replay of the second. The street demonstration is inset at the mirror. Leave its exact date open. W464.500 fifteen years from Shindig's ascent, not necessarily his absence. W843–861 commercial break, change in local DB difference 18 s. No confirmed calendar year on the bench phone (RL1–3, 6–7).
+- E13 W1322–1382, E14 W34–84, W182–235. The call plays again from the far end and in a new arrangement around the women. Compare the lobby blast. The relative durations and positions of sound matches rule out transplanting the first edit to the second. No general synchronization by phone counter (RL10–11).
+- E14 sequence 4–10. Project Zero begun last year by report. Retain the inference of approximately Year 38. Pressure to control movement and speech precedes discovery of the leak. Ghostblade appears before Luo Tong's second report. The interior is empty where Shindig lay. No picture of departure. W1368.250–.292 and W1375.167–.208 switch petitions. Withdraw a proven simultaneous assignment. The survey gets approval. Luo Tong declares his intention to depart. Another instruction reaches the masked exchange, no content or location specified. Keep preview outside narrative even where it already appears by W1469 (RL14, 24–28).
+
+### Four stories told twice · AV-2026-12-27F
+
+Current corrections for E15–18 including CH-E18-01. Use [G1–23](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J1–19](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md).
+
+- **Killing and discovery.** E15 W90.917 and W93.583. Union Year 22, mission 175 names A-Sheng. W328.833–330.667 adds `泄密者` (“person who divulged a secret”). Withdraw *anonymous* in the earlier E17 chronology. E17 opens on the wreck before going back to the family story. Date the city card and the separate report on MG's dispatch to Year 18 (J1, J14). Three years since a meeting need not measure the stay in the country. The growth sequence cannot tie the move to the last meeting. Leave the exact date of retirement open. Little Johnny finds the body. He misses the killing. His discovery returns in a changed order in E18 (J5–8, J17).
+- **Marriage and separation.** E15 W489–493 dates the room with Zhang Lan. A return to the rescue, 176 days to marriage, the fallen phone showing Saturday August 22 and the discussion of a present at eighteen have different evidential limits. No exact birth year for Nuonuo. Distinguish what each side of a call makes audible, the separate interruption by work, the escort offer and the version which skips it (G6–12).
+- **Expedition.** Year 39 at E16 W37–41. On the drive the music, the introduction of a son and the later selections recur in E18 at different displacements. At camp the answer to the accusations and Luo Li's envy get two presentations each. Wang Yi's account of March 17, May 21 and June 18 supplies no absolute year. Correct the unidentified call in the E16 chronology. Qīng has `女王前辈` (“Queen”, marked as a senior) on her screen, W1353.833. The question after Little Johnny at camp is in another exchange. Destination still uncertain at the cut (G13–17, G20–22, J13, J16–17).
+- **Family and career.** E17 into E18. Repeated encounter with Vortex, brief warning, the bulletin. Residents place the incident at about 18:20. A phone probably reads 19:08 on July 13. No year or secure elapsed time from the two displays. Hospital confrontation, **seventeen years later** at W464.667, game in the room, return to earlier news of Vortex's death. Use Year 23 for that reported disaster. Preserve the two edits of Micky's call. The longer account gives no secure alignment between individual words and Luo Tong’s departure (J8–14).
+
+### A year, a job and a title · AV-2026-12-27G
+
+Use [R1, R6–13 and R24–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) with CH-E19-01, CH-E20-01–02 and CH-E21-01–02. W gives WEB seconds, including inserts.
+
+- E19. Separate the targeting display and the raised weapon, the blast and the later return to defend the family. The insert in the car interrupts the fight. It does not date itself. Preserve the identity limit at the threat and use Original Nice retrospectively. Compare E20's shorter approach and the extra words on the return to the gates.
+- E20. Graves, the Year 39 item at W1305.875, departure from MG and bedside. Withdraw **visit** as established action. Two hands place flowers only at the grave. The FOMO item cannot fix every following image to the same year. Nine with a downward marker is evidence about a ranking display, the subsequent bulletin about a suspension and the basis for a title.
+- **Correct CH-E20-02.** R26. A worker moves an opponent towards Nice's hand. Very likely Miss J at the tablet, plausibly Lin Ling at work, less securely his boss standing over him. Work on Nice preceded the dismissal in E01. No lower bound after the transfer. The airship panel reveals neither the date of the image nor the identity of its bearer. A distinct magazine reader leads into X.
+- The last exchange is with **Liang Long**. Replace the identification of Spotlight at this cut. A door opens, Yan Mo questions, Liang answers. The question and answer return at different relative offsets in E21. Use the continuation for the reason he gives. No independent second visit (R29).
+- Read the earlier Yan Feng chronology through R19. Micky's attribution of creation precedes the viewer's access to the history shown by X. These are separate claims to knowledge.
+
+### Before the name, after the attack · AV-2026-12-28H
+
+Use [S1–53](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md) for the following corrections to CH-E21-01–05, CH-E22-01–03 and the object and awareness entry. WEB seconds W include both insertions in their respective files. S1 gives different steps at E21 W819–838 and E22 W593–611.
+
+- Keep the boy's ordeal distinct from the later assault in the snow. A proposed post precedes Yan's approach. No elapsed time or ranking on the day of recruitment. The meeting at the end of E20 continues with the consequences of the ruins. By the bridge Smile can already place Liang twelfth. X says the incident in the ruins led to a year's suspension. The spaceship is explicit in Japanese 196 (S2–5, S13, S16, S19, S33–36).
+- The edit brings two plans together without requiring simultaneous instructions. Shang De's report of a lethal order precedes the Commission speech. Smile reports a plan to unseat X at supper. Keep prior visits and the family memories undated (S9–15).
+- **Withdraw a single locked object history.** Serious girl in the photograph at supper, check for witnesses before taking off the helmet, second picture in a different case. Liang lifts a loop. A purple disc settles on Smile's jacket. Its absence from several later views leaves an interval of uncertain custody. X's fingers already have a cord across them when the camera changes position. The case probably matches the second. Nice is already in tears (S15–18, S49–50).
+- **Before a winner.** Pale hair behind the tree, the name Nice spoken by Liang, a better view, the device. In E22 the cylinder is in hand before the cut to the boy's lesson. Nice injects Liang. After the insert, Fear on Nice's costume before the first view of a stain on Smile. The relative order of impacts is missing. Liang's taunt follows the expulsion. His later attack kills Smile. Nice strikes Liang, very likely in retaliation, though pre-emption remains possible (S20, S23–29, S36–39).
+- **CH-E24-04.** Separate what the later report credits to Yan from what he has proved to have discovered at the desk. The viewer has a closer view of the locket than the wide shot on his screens. X is turning before Yan finishes the boast. Keep the act of discovery distinct from the moment, route and full content of any identification (S51).
+
+### Dating an audition and overlapping a beginning · AV-2026-12-28I
+
+Use [formal §21](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), [U1–40](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E23_GEMINI_AV_HANDOFF_AUDIT.md) and [Z1–125](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) with the calendar below. Current readings for CH-E23-01–05, the motion refinement and CH-E24-01–05, F01–02. W is absolute Mandarin WEB seconds.
+
+- The boy's name comes across a sixteen-year gap into an explicit Year 36. A witness to the Year 2 tournament **result** is still missing. First ascent 34 years ago would take the veteran there. Keep separate the proposed reconstruction of his fight with Zero and the advertisement for a move lying dormant 37 years. The memory of an internship refusal, the dates at the foot of the forms, the countdown signs and the three dates on the tickets have different uses. Pairing music never equates two performances (formal §§21.2–10, Z68, Z76).
+- The trainer named A-Hu. The child is Xinya. A-Hu places her father in Commission service before his death. The pink tie supplies no date. At the clinic a Year 41 inscription (U2–7, U31). The fighter already protects the girl before he can see to the bottom of his commitment. A question about authorship, a reply, waking in hospital and an appeal for help from Nice. Elapsed time even from the podium to the visit remains open. Then shared space and sound with the rooftop of E01 (U29–39).
+- The meeting shares its first image with the dog's denial. It runs over the blast. No exact order between a demand for action tonight and the start of the breach. The later dispatches have three distinct company marks (Z17–21, Z37). The advertisement promises a broadcast tonight. Office talk, X on the road, a post and the meeting all place the competition the next day. A watch moves from the end of a countdown to another display (Z4, Z19, Z36–38, Z46, Z109–114). No safe clock conversion for the history lesson.
+- The last dated heading before Yan takes the place of the child is Year 19. That won't date a file about Yang's university career. The greatest risk of misdating in the subsequent sequence is to follow the progress of a single hand through shots separated by years. Look again at the child and the boy in the robe, then the older girl at the guitar (Z70–76, Z87–91).
+
+### News before history and news after it
+
+**NAMES-2026-12-29Q · REVISE the order used for comparison** (CH-E02-C, CH-E11-06/07, P2-CH-03). Cross-check [LL13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md#ll13--two-news-items) with [QR4](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md#qr4--who-offers-luck-e11). The viewer knows about the substitution before the E02 claim of recovery, but hears of the Smile incident (W55.500–61.500) before seeing the crisis. In E11 the MG item naming new hero Liang Long comes between the news of Yan’s departure from FOMO and the report on the fire (W1028.875–1075). Keep its place in the Year 34 montage. The sequence of reports does not supply exact dates for the acts described. In particular the adjacency of these two hero stories cannot date Liang’s recruitment to the day of the rescue or decide which district burned.
+
+E20 W1479.125 already supplies a view of the visitor. E21 W47–94 supplies the view through the phone in the earlier recruitment story, W277.250 the name and W378–399 the return to the doorway ([R29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#r29--an-announcement-and-a-reply), [S2](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s2--who-gets-to-name-the-swimmer)–5). The Smile affair will have consequences for Original Nice before the E01 fall. During the telling, the E22 assignment of roles at the rail precedes the death, the E24 clearance in third follows it, and much of the causal history is available to the viewer before either judgment ([S32](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md#s32--who-is-fighting-whom)–39, [§6.3](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#63-who-is-being-cleaned-up), [Z3](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md#z3--the-people-who-read-the-papers)). Retain [C07 C11](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#72-broadcast-order-chronology-and-retrospective-structure) with [01 §§18–19](../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/01_NARRATIVE_ARCHITECTURE_CHRONOLOGY_PERSPECTIVE_AND_RECONTEXTUALIZATION.md#18-when-is-the-viewer-in-a-position-to-judge) and [13 §3](../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md#3-who-gets-the-news-first).
 
 Phase 2 therefore preserves two distinct maps:
 
@@ -899,30 +998,40 @@ Phase 2 therefore preserves two distinct maps:
 
 Where absolute dates remain unsupported, this section deliberately uses relative placement rather than inventing a year.
 
-## P2-CH-01 — calendar anchors that are source-secure
+## P2-CH-01 — calendar anchors and marked inferences
 
 | Anchor | Current authority |
 |---|---|
+| Year before the Commission | `联合前1年`, Downfall and memorial. The account of E-Soul defeating Zero runs across the first card (E24 W1021–1034). |
+| Inaugural year | `联合元年`, Commission founded (E24 W1048.125). Firm Man’s ring-bearing monument in the picture resembles the one unveiled in Year 36. Date the founding independently of the scenery (formal §18.7). |
+| Union Year 2 | First ranking tournament (E24 W1057). The announcer gives the biennial rule and the criterion of the top ten by Trust Value. E-Soul a plausible first winner. See formal §§21.4 and 21.9. |
+| Union Year 8 | DOS founding (E24 W1067). |
 | Union Year 16 | Glimmer Lab is already operating as a major multi-field research institution. |
-| Union Year 19 | FOMO appears/emerges as a platform; A-Sheng's retirement/alien-discovery period is plausibly near this year but remains inferred. |
-| Union Year 20 | Wang Yi leaves the crowded family setting and adopts Ghostblade / `默杀` after MG recruitment. |
-| Union Year 22 | A-Sheng is Ghostblade's 175th completed mission; Ghostblade kills him. |
+| Union Year 18 | E17 explicitly displays `联合18年` (“Union Year 18”, *YEAR18 AFTER COMMISSION* on screen) over the city and Hero Tower. The card anchors that framing (W213.958). Compare Micky on the dispatch of the investigator (E18 W916–935). |
+| Union Year 19 | Wang Yi dates the appearance of the FOMO app (E15 W203.750–206.792, G3). Establishment of agencies and rise of FOMO in the presentation (E24 W1076–1088). DOS already exists. No general date of first incorporation follows. |
+| Union Year 20 | Wang Yi leaves the crowded family setting and adopts Ghostblade / `默杀` after MG recruitment. Approximate date of the rescue of Yang Cheng by E-Soul, allowing rounding at the change of age (formal §21.9). |
+| Union Year 22 | Ghostblade identifies the killing of A-Sheng (阿生, NM-060) as his 175th completed mission. A charge of disclosure already accompanies the assignment (G1, G5). |
+| Union Year 23 | The crash is reported for that morning at 9:26 (E08 W50.750–57.500). An activist names Division and Vortex. The latter is seen with an aircraft. Cause and responsibility open (Z84–85). See also E10 W398.875 and E18 W571–575 (J12). The room with Wang Yi and Zhang Lan is dated to the same year (G6). |
 | Union Year 26 | Liu Yuwei/Queen is attempting university entrance. |
-| Union Year 28 | Liu Yuwei graduates at age fourteen; her public order/hero-society speech belongs here; child Luo Li watches; the Downfall is stated to have occurred twenty-eight years earlier. |
-| Union Year 34 | FOMO has become a major hero/media environment; hero-agency proliferation is visible; Yan Mo sells his FOMO stake and moves to MG. |
-| Union Year 36 | Lucky Cyan is a rapidly rising singer/hero and sells out the District-20 Union Arena concert. |
+| Union Year 28 | Liu Yuwei graduates at fourteen. Queen's speech marks 28 years since the Downfall. Chinese upper captions already give the count in E08 W844.5 and the pledge W885.75, before E11 W315.75 and W357.5. E13 W172.75 sets the count against Year 28 in child Luo Li's story. |
+| Union Year 34 | FOMO and agencies are well established. News covers Shang De leaving MG to start Treeman and Yan Mo leaving FOMO for MG. Giving up shareholder status is reported, terms of divestment unknown (E11 W973–1057). E03 W231–233 and W292.5 place Firm Man's rescue and signing with Treeman in this year. The résumé gives District 27, the bulletin on what looks like that rescue gives 41 (E11 W1066.5–1073). His origin and fire service are in 29. |
+| Union Year 36 | The radio reports that Lucky Cyan’s coming first concert in District 20 has sold out (E09 W1088, W1129.500–1131). Firm Man monument and Shang De on the platform, E03 W362. A post about Queen’s preparation dates her loss in the eighteenth final to this year (E12 W67.500, QR6). Add Yang and Shang at school (E05 W114.875, W177.500, W209.875), the audition and probably the duel. Shared year alone cannot order these events. |
+| Union Year 38 | Queen returns (`联合38年 女王复出`, E12 W572.750, CY7). The nineteenth eve carries the same year (QR8). |
 | Approx. Union Year 38 | Project Zero begins “last year” relative to the Year-39 Luo Li/Glimmer sequence. This is a strong inference, not a printed year. |
-| Union Year 39 | Luo Li is sixteen; later Queen recovery/vacation material is also explicitly anchored to Year 39. |
+| Union Year 39 | Luo Li is sixteen. E16 W37–41 opens the expedition in this year (G13). The later Queen recovery/vacation material is also explicitly anchored to Year 39. |
+| Union Year 41 | Smile clipping E24 W93.917–94 (corresponding DB frames at 50.968–51.009 s). Clinic at E23 W121.458. Strong evidence for the eve from the Commission display E24 W453.250 and W481.250 (Z18–19). |
+
+Post-freeze source qualification (2026-10-25; [SUB-03](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-03)): the supplied E17 1fps window places the printed Year-18 city card at **nominal WEB 00:03:34** (window-local PTS 89 seconds). This recovers the actual card after the earlier failed 03:45/03:05 locators. The source position is a derivative mapping, not a new native-frame onset or a DB Blu-ray offset. The card alone does not date A-Sheng's retirement, the alien discovery, Nuonuo's birth or every adjacent/intercut event. E18 separately reports MG's Year-18 dispatch of A-Sheng to investigate the crash. The earlier near-Year19 estimate depends on the later three-year Vortex interval and cannot jointly date mission, alien recovery and retirement; the exact discovery-to-retirement interval remains open.
 
 ### Calendar protection
 
-Union Year 28 explicitly says the Downfall was twenty-eight years earlier, strongly implying a Union-Year-0/Downfall epoch.
+The founding presentation moves from the prior year to an inaugural year and Year 2. That progression permits the stated elapsed interval in Year 28. **Withdraw Year 0** as an inferred source designation. The public history in the E07 campaign W985.708 already links the Downfall to the defeat of Zero. E24 explicitly presents them together. The duration of the crisis and boundaries of each account remain open.
 
-**Do not over-promote:** the source does not formally define every calendar convention, and the exact identity relation between the Zero catastrophe and the event named “Downfall” should remain source-bounded unless explicitly equated.
+E24 W48 and W50 give Year 39 for the ruins paper. The speaker distinguishes the previous edition from events this year. The Japanese last-year wording is weaker for this purpose. The Commission display and the talk in the room make a Year 41 eve highly likely. A screen can carry an old date and a calendar can turn. Projecting a strict series from Year 2 would give Year 42 for the 21st. Keep the interval problem visible. X describes a year of suspension (E21 W948). That alone cannot supply the next contest date.
 
 ## P2-CH-02 — stabilized diegetic macro-order
 
-### A. Foundational pre-Association history
+### A. Foundational pre-Commission history
 
 `Zero becomes the first hero`
 → `mass Trust concentrates around Zero`
@@ -932,49 +1041,50 @@ Union Year 28 explicitly says the Downfall was twenty-eight years earlier, stron
 → `public Trust rapidly becomes Fear`
 → `heroes defeat / Zero disappears`
 → `the event is recoded into the Demon King Zero public story`
-→ `Hero Association / Tower / ranking / tournament anti-apotheosis architecture develops`.
+→ `Commission, Tower, ranking and tournament architecture develops`.
 
-**Protected boundary:** E24 securely makes the Zero sequence earlier than the Association. It does not fully solve every absolute date inside the founding era.
+The founding account places the defeat in the year before the Commission. The speaker in the square can call Zero the Demon King even then. The Commission's alleged changes need not include the invention of the enemy (Z63–68).
 
 ### B. Early institutional / media development
 
 `Glimmer Lab operating by Y16`
-→ `FOMO emerges Y19`
+→ `FOMO rises Y19`
 → `Ghostblade adopts hero identity Y20`
 → `A-Sheng killed Y22`
 → `Queen education/political formation Y26–Y28`
-→ `FOMO/agency expansion and Yan Mo→MG Y34`.
+→ `FOMO and agency expansion, Shang De to Treeman, Yan Mo to MG, Firm Man rescue and recruitment Y34`.
 
 ### C. Lucky Cyan historical arc
 
-`aircraft disaster / child Qing survives`
+`aircraft disaster in Year 23 / child Qīng survives`
 → `Liu Zhen removes and hides her`
 → `orphanage / sacred-symbol development`
 → `Luo arrives`
-→ `Qing rejects imposed sacred-hero role`
+→ `Qīng rejects imposed sacred-hero role`
+→ `proposal and play of the game / six-year advance / performance and flight, with the game recalled`
 → `escape / street survival / busking`
-→ `DOS recruitment`
+→ `Ken's offer and conditional negotiations, entry date open`
 → `Lucky Cyan public rise`
-→ `Union Year 36 arena concert`
-→ `later crash-recording recovery / Fear outbreak / public narrative reversal`
+→ `Year 36 radio report and private approach to Luo / first arena concert / visit to the home`
+→ `District 70 crisis / recovery and playback of cabin audio / public reversal`
 → `Lucky Cyan reaches rank 7`.
 
-The exact interval between the crash and Y36 is not fully quantified in the source.
+The labels are thirteen year numbers apart. They leave the exact elapsed time, the duration of the negotiations and the calendar dates of the concert and crisis open.
 
 ### D. Queen / FOMO / Bowa historical arc
 
 `Queen education and public order doctrine Y26–Y28`
 → `entry into hero system / top-ten rise`
-→ `Bowa becomes second female X`
+→ `Bowa beats Smile in the sixteenth final, second woman to attain X`
 → `FOMO visibility transforms hero-production conditions`
-→ `Queen is defeated by an unknown challenger at the 18th tournament`
+→ `Queen is defeated by an unknown challenger at the 18th tournament, Year 36 according to the post`
 → `mysterious challenger becomes X`
-→ `Queen later confronts Bowa`
-→ `Queen is hospitalized and misses another X tournament`
+→ `Bowa attacks Queen before the nineteenth, Year 38`
+→ `Queen is hospitalized and misses the tournament`
 → `mysterious X retains the crown`
 → `Union Year 39 recovery/vacation stage`.
 
-Absolute year of the 18th tournament remains open.
+This is the order of the account. QR2 does not synchronize the three successes or date Bowa's victory to the later company news.
 
 ### E. Luo Li / Ghostblade / Glimmer / spacecraft convergence
 
@@ -985,58 +1095,65 @@ Absolute year of the 18th tournament remains open.
 → `DJ Shindig returns / Fear experimentation`
 → `Ghostblade/Nuonuo perspective overlaps the same Glimmer crisis`
 → `secret spacecraft survey`
+→ `the escort assignment and Little Johnny on the expedition with his son (E15–16, E18)`
 → `Shindig Fear experiment collides with expedition`
-→ `A-Sheng/Big Johnny history is retrospectively supplied`
-→ `adult Little Johnny/Big Johnny material lies roughly seventeen years after the A-Sheng family period`
 → `ruins/research-team crisis`
 → `Original Nice, Luo Li, Big Johnny and Fear-network material converge`.
 
-### F. Original Nice / Smile / A-Hu pre-E01 chain
+The disclosure of A-Sheng's family life in E17 enters between these blocks in broadcast order. His name as the victim in the 175th mission is already available in E15. Keep the life and death earlier (NM-060).
 
-`post-ruins strategic state`
-→ `Liang Long recruited/cultivated`
-→ `X and Smile are already private friends`
-→ `Smile family-pendant history predates the current confrontation`
-→ `Nice/Smile childhood and Shang De weaponization history`
+### F. Original Nice, Smile, A-Hu and the return to E01
+
+In the aftermath of the ruins Yan and Liang discuss a new target. The earlier recruitment, Smile's family history and Nice's admiration for Smile all have retrospective support. The first involvement of Shang De with Nice is hard to date, as is the beginning of X's friendship with Smile (S2–8, S12–15, S21–26).
+
+`Liang seeks a place in the ten. Yan cites Firm Man’s political protection (E21 W443–450)`
 → `E21–E22 Liang/Smile/Nice confrontation`
 → `Liang kills Smile`
-→ `Nice retaliates`
-→ `X defeats Liang and recovers Smile's pendant`
-→ `E23 A-Hu / Tree Man incident`
-→ `Nice receives visible Fear contamination`
-→ `Nice's identity collapse intensifies`
-→ **short but unquantified interval**
+→ `Nice strikes Liang`
+→ `X defeats Liang and holds a locket, probably the second`
+→ `E23 A-Hu / Treeman incident`
+→ `Nice finds material on both arms and later reports possible infection`
+→ `Shang De cites the lost chance and the dog's eighth place as he refuses help`
+→ `questions of identity, interval to the rooftop unknown, overlap with Lin below`
 → `Original Nice suicide in E01`
 → `Lin Ling replacement/succession`.
 
-This is now the strongest full-series placement of E20–E23: **causally before E01 despite being broadcast near the end of the season.**
+Follow the earlier chain **into** E01. The E23 ending reaches the stuttering housing advertisement on the building just before Lin protests. Lin claims authorship of a different film, on the airship. See U37–39 for the agreement of the soundtrack and the unequal heights of the two men.
 
-### G. Lin Ling / Nice and E-Soul present-line consequences
+### G. Two successions in reverse order
+
+**AV-2026-12-21A.1 · `REVISE`.** The prior G placed Lin’s public disclosure before the E-Soul contest. The claim ledger §7.2 records the change to the likely event order and its dependence on the E19 identification (formal §18.8).
+
+**Yang Cheng.** Adult student and audition in Year 36. Prefer that year for the duel. An elapsed 37 years since the move against Zero would suit Year 37, forcing a further gap. The 34th anniversary is of reaching the top. Keep those competing clocks and the several appearances of Lucky Cyan separate (formal §21.9).
+
+1. Yang starts after Yòuzi before the abduction. His decision to keep going after the blow (E05 W962–966) acquires a different object. Contacts and arcs precede the child's appeal. The 1 in the graphic follows.
+2. The rescue and the exposure of the alleged staging lead into the assault and its aftermath. The coercion shown late in E07 bears on the earlier attack. Qishi is the probable source of the transfer report. Disappearance of the official remains conjectural. Time available to intervene in the shooting cannot be read from a retrospective hesitation.
+3. At the duel, Xia's account of a confession returns in **Yang's** sequence. “Yesterday” belongs to the earlier telling. A remembered representation can include a scene he did not witness (E07 W1192–1203). The cost question set inside the contest also reaches back. The briefing, threat, immersion and campaign disclosed around the result do not all happen afterwards. No exact place for the seat conversation.
+4. The broadcast attributes merger to the Commission and infers a death. The survivor, the mask in the tower and the performer credited in E19 support the veteran's death and **Yang** as the subsequent bearer. The proposal in the car at E19 W1277–1283, directed to Yan, concerns Ghostblade in the ruins operation. See formal §18.8 for suit, cast and alternative.
+
+**Lin Ling.** That operation still has Original Nice. Very probably, then, the duel already lies behind the succession that opens the season. Qishi's apparent availability in E07 fits too. A further switch of bearer could change this finding. The date of the duel and personal continuity back to the Downfall remain separate questions.
 
 `Original Nice dies`
 → `Miss J conceals death`
 → `Lin is manufactured into Nice`
-→ `Lin/Xiao Yueqing relationship and inherited role conflict`
-→ `Lin eventually rejects/re-authors Nice`
-→ `public disclosure/reallocation of Trust`
-→ `E-Soul succession crisis`
-→ `Yang Cheng/Pomelo relational recognition`
-→ `E-Soul identity resolves through public conflict and inherited heroism`.
-
-The source does not provide a single absolute Union-year stamp for all E01–E07 present-line events.
+→ `Lin and Xiao Yueqing negotiate the inherited roles`
+→ `Lin rejects and reworks Nice`
+→ `public disclosure, contested reception and reported return of Trust`
+→ `island reunion and attack / 15 days to tournament 21 (LL9)`.
 
 ### H. Final convergence
 
-`all major prehistory / successor / rewind revelations now known`
-→ `Lin Ling formally signed as Nice`
-→ `Liang passes arbitration and enters rank 3`
-→ `top ten finalizes`
-→ `Yan Mo identifies X's civilian identity/workplace`
-→ `anti-X coalition operation`
+**REV to `CH-E24-01`.** Public disclosure order can differ from event order even within one bulletin. The suicide report concerns Original Nice. Xiao Yueqing is separately reported dead in an island attack (E24 W62–89). Shang De promises justice for **her**. Her private fate remains open.
+
+`Eve news reports formal cooperation between Lin Ling and Treeman (W107.625), with no stated terms or signing as Nice`
+→ `Liang passes review and is reported at rank 3`
+→ `ten announced before a later replacement report`
+→ `Yan Mo knows where X works, discovery route open`
+→ `attack on home and meeting intercut, then messages to hunt down and kill X`
 → `X escapes and shows A-Hu forbidden Zero history`
 → `Trust/Fear domino explanation`
 → `night-before-tournament sequence crosses temporal/spatial discontinuity`
-→ `20th ranking tournament opening`.
+→ `21st ranking tournament opening`.
 
 The tournament opening is the latest secure Season-1 diegetic point.
 
@@ -1046,19 +1163,19 @@ The E24 credits-coda montage is **prospective paratext**, not later diegetic chr
 
 | Event / node | First meaningful broadcast presentation | Later recontextualization | Phase-2 stabilized significance |
 |---|---|---|---|
-| Original Nice's destabilization and death | E01: unnamed prior incident; suicide occurs with motive/history largely unknown | E20–E23: Smile as sustaining faith, Shang De weaponization, Fear engineering, Smile's death, Nice contamination/identity collapse | E01 is the endpoint of a long pre-E01 causal chain, not an isolated perfection breakdown. |
+| Original Nice's destabilization and death | E01: unnamed prior incident; suicide occurs with motive/history largely unknown | E20–E23: Smile as sustaining faith, Shang De's demands and claim of producing perfection with Fear, Smile's death, Nice's exposures and loss of certainty | E23 overlaps the E01 pitch before the fall. The intervening decision is missing. |
 | Lin/Nice identity manufacture | E01–E04 | Later institutional/Trust cases across whole season | Becomes the prototype for the broader rule that public images can be materially real while ethically/personally contested. |
-| E-Soul succession | E05–E07 | E24 founding history credits historical E-Soul with Zero's final blow | “E-Soul” is both a current contested inheritance and part of institutional heroic memory; bearer continuity remains open. |
-| Lucky Cyan crash / orphanage | E08–E10 | Later Trust/Fear institutional findings | The crash is simultaneously personal origin, suppressed public history, and later Fear/Trust evidence. |
-| Queen's rise / rule doctrine | E08–E12 | E24 anti-X/Zero problem | Queen's early faith in order becomes one local response to the same governance problem the Association confronts at system scale. |
+| E-Soul succession | E05–07, publicity already invokes the defeat of Zero | E19 bearer comparison, E24 history names E-Soul | Very likely Yang at the ruins and thus an earlier succession than Lin's. Identity at the Downfall OPEN. |
+| Lucky Cyan crash / orphanage | E08–E10 | E08 W407.875 Division and Vortex, E24 W1167.750 aircraft with Vortex | The crash is simultaneously personal origin, suppressed public history, and later Fear/Trust evidence. |
+| Queen's rise and rule doctrine | E08 upper caption amidst other conversation | E11 foreground pledge, E13 date and effect on Luo Li, E24 governance crisis | The words are accessible before the conditions that make them persuasive. |
 | Unknown challenger becoming X | E11–E12 | E21–E24 explicit X focus | Earlier “mysterious challenger” remains prospectively unknown in frozen bodies, while Phase-2 chronology routes it to current X authority. |
 | Glimmer Lab crisis | E13–E14 | E15 replays overlapping material from Ghostblade/Nuonuo side | One incident is deliberately split across institutional/science and family/assassin perspectives. |
 | A-Sheng death | E15: Ghostblade's 175th target, biography withheld | E17: family life, retirement, alien child, village aftermath | Recontextualizes a completed “mission” into destruction of a chosen-family center. |
 | Spacecraft/alien material | E14–E16 science expedition | E17–E18 Big Johnny family origin | Science/institution and kinship perspectives remain connected but not fully collapsed into one solved material ontology. |
 | Ruins/Fear research crisis | E18–E20 | E20–E23 links to Original Nice/Smile/Liang chain | Institutional experimentation, family grief, and hero-brand trauma converge in one pre-E01 causal zone. |
-| Smile pendant | E21 family/private story | E22 X retrieves it after Smile's death | Object changes from family/private token → coercive leverage → memorial object of X's dead friend. |
+| Family lockets | E21 supper and threat | E22 X holds a closed locket | Two gifts reported, two photographs, likely retrieval of the piece Liang used (S15–18, S50). |
 | X's identity and power | E11–E12 mysterious challenger | E21 private life; E22–E24 representational/world-state authority | Reveal order deliberately moves from illegible opponent → private person → near-authorial world-state actor. |
-| Hero Association founding myth | Earlier references to governance/rankings | E20 Zero lore; E24 forbidden history | Institution is revealed as a response to a real apotheosis catastrophe that also falsifies the catastrophe's causal classification. |
+| Commission founding history | E05 reconstruction notice, E07 publicity on Zero, E08 address on the Downfall | E20 Zero lore, E24 public calendar and suppressed history | A response to a catastrophe can itself falsify the origin of the danger. |
 | Trust/Fear as arc-linking forces | Mechanics learned case by case | E24 domino explanation | The season's anthology structure becomes an explicit in-world causal network. |
 
 ## P2-CH-04 — chronology claims resolved in Phase 2
@@ -1067,7 +1184,7 @@ The E24 credits-coda montage is **prospective paratext**, not later diegetic chr
 
 **Disposition:** `REJECT`.
 
-They belong to the pre-E01 Original-Nice causal chain.
+The late disclosure includes a chain of events leading up to Lin's first meeting with Nice and reaches the same roof (U39).
 
 ### “E24 is another rewind”
 
@@ -1085,28 +1202,28 @@ The audited coda is prospective/opening-form paratext and has no secure post-tou
 
 **Disposition:** `REJECT`.
 
-The credits bridge multiple later points and should not be flattened into one same-day chronology.
+The montage connects different consequences. The FOMO item has a year. The advertising job does not require Lin to have become Nice. Keep the intervals and the endpoint of the office material open (R24–29).
 
 ### “E22 is Nice's confirmed material Fear-infection event”
 
 **Disposition:** `REVISE`.
 
-E22 supplies the psychological wound/template. E23 provides the visible contamination sequence immediately preceding Nice's symptom cascade.
+S29, S37, U33 and Z79 distinguish deposits on clothing, arms and face. The most explicit image of a marked cheek belongs to the latest telling of the death of Smile. The qualifying words about infection are Nice's (U36b).
 
 ## P2-CH-05 — protected chronology unknowns
 
 The 24-episode source still leaves these unresolved:
 
-1. exact absolute year/date of the Zero catastrophe and Association founding;
-2. formal calendar-definition relation among Union Year 0, Downfall, and the Zero catastrophe;
-3. exact absolute year of the 18th ranking tournament;
-4. exact interval between E23's Nice collapse and E01's suicide;
-5. exact Union-year placement of E01–E07;
-6. exact year of the twentieth tournament if not explicitly printed elsewhere;
+1. dates within Zero's career and the duration of the catastrophe, beyond the explicit year before the Commission, founding in its first year and later markers,
+2. exact limits of the Downfall relative to the defeat, the bearer and the advertised years of disuse,
+3. precise day of the eighteenth ranking tournament, reliability of the report and time of its reception,
+4. interval from rejection by Shang De to the roof and Nice's decision,
+5. precise dating within the replacement story, the night of the duel and the three dates on the tickets (formal §21.9),
+6. date of the 21st, reconciling the Year 41 eve with the earlier rule and suspension,
 7. exact placement of some E20 credit-montage fragments;
 8. identity of every historical E-Soul bearer and whether final-blow imagery implies bearer continuity;
 9. whether the E14–E16 wreckage and Big Johnny's crash are literally the same extraterrestrial incident/material source;
-10. exact date/status of Xinya's father;
+10. date and circumstances of death of the man A-Hu describes as a Commission special representative, Xinya's father (U7),
 11. literal mechanism of the night-before → tournament temporal discontinuity;
 12. later chronology of the E24 prospective credits coda.
 

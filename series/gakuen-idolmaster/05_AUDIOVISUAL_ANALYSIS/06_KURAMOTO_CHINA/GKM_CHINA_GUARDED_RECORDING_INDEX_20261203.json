@@ -1,0 +1,440 @@
+{
+  "series": "GKM",
+  "artifact_type": "audiovisual_adjudication",
+  "status": "canonical",
+  "generation": "V2",
+  "source_revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+  "scope": "CHARACTER_KURAMOTO_CHINA_WITH_SEPARATE_MISUZU_Q577",
+  "parent_child_clocks": "Half-open endpoints; compare authored source clocks separately from observed responses.",
+  "analytical_base": "00c4aa0ac283557ee56948ff2a71363562a2c345",
+  "dated_accounting": {
+    "dated_predecessor_public_guards": 120,
+    "dated_predecessor_public_own_person_parts": 144,
+    "proposal_adds_physical_guards": 11,
+    "proposal_adds_own_person_parts": 11,
+    "public_guards_if_exact_transaction_accepted": 131,
+    "public_own_person_parts_if_exact_transaction_accepted": 155,
+    "local_received_guards_at_manifest45": 148,
+    "local_received_own_person_parts_at_manifest45": 192
+  },
+  "guards": [
+    {
+      "id": "26/H01",
+      "A1_source": "Resource/adv_event_007_main-03.txt",
+      "source_blob_oid": "1cc46f9ededb3b49f2cbe2d8fb3ab35b9f41a472",
+      "source_sha256": "744733c4432d2a0580652ad5d04ec57357ba016d9fc83e290b9c5d20211f4e7e",
+      "provider_id": "q7vJGR6y1eA",
+      "format_id": "299+251",
+      "parent_sha256": "9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9",
+      "child_sha256": "ea0f2c1698a73bbe4fba25d759f0f9f754188edf19bda7410e95a36712f8abdb",
+      "parent_half_open_seconds": [
+        686.0,
+        826.94
+      ],
+      "child_half_open_seconds": [
+        4.95,
+        145.89
+      ],
+      "Japanese_retrieval_title": "ハロウィン狂想曲",
+      "incremental_public_physical_guard": true,
+      "part_id": "adv_event_007_main-03",
+      "parent_url": "https://www.youtube.com/watch?v=q7vJGR6y1eA"
+    },
+    {
+      "id": "26/H02",
+      "A1_source": "Resource/adv_event_007_main-04.txt",
+      "source_blob_oid": "a228bd778b97be3ef7451b0ab1bc218db8e40433",
+      "source_sha256": "81a43ac948cfbc3f9fead08f79fad65283a8576072dcc54362eb10fef0522fbf",
+      "provider_id": "q7vJGR6y1eA",
+      "format_id": "299+251",
+      "parent_sha256": "9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9",
+      "child_sha256": "51259df13c7ead48c9be42e9c064c5f8feef1df7a2df5092f0390494d43aa81b",
+      "parent_half_open_seconds": [
+        984.0,
+        1096.7
+      ],
+      "child_half_open_seconds": [
+        6.417,
+        119.117
+      ],
+      "Japanese_retrieval_title": "ハロウィン狂想曲",
+      "incremental_public_physical_guard": true,
+      "part_id": "adv_event_007_main-04",
+      "parent_url": "https://www.youtube.com/watch?v=q7vJGR6y1eA"
+    },
+    {
+      "id": "26/H03",
+      "A1_source": "Resource/adv_event_007_main-05.txt",
+      "source_blob_oid": "df6f7f1c139264589438274facdbd1eb76e37927",
+      "source_sha256": "92357a9bd1b6c31510f7ace4ce03c901e5665eca66bccd7ee02e6370ae53b707",
+      "provider_id": "q7vJGR6y1eA",
+      "format_id": "299+251",
+      "parent_sha256": "9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9",
+      "child_sha256": "0cf2f1ec83a95bad9215d0bf8ebbe4579f606092faf355232a307289b3cc10ab",
+      "parent_half_open_seconds": [
+        1097.5,
+        1143.0
+      ],
+      "child_half_open_seconds": [
+        4.417,
+        49.917
+      ],
+      "Japanese_retrieval_title": "ハロウィン狂想曲",
+      "incremental_public_physical_guard": true,
+      "part_id": "adv_event_007_main-05",
+      "parent_url": "https://www.youtube.com/watch?v=q7vJGR6y1eA"
+    },
+    {
+      "id": "26/H04",
+      "A1_source": "Resource/adv_event_007_main-05.txt",
+      "source_blob_oid": "df6f7f1c139264589438274facdbd1eb76e37927",
+      "source_sha256": "92357a9bd1b6c31510f7ace4ce03c901e5665eca66bccd7ee02e6370ae53b707",
+      "provider_id": "q7vJGR6y1eA",
+      "format_id": "299+251",
+      "parent_sha256": "9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9",
+      "child_sha256": "abfd4ada1d564f4f1230ed9fb4b74819c0999ce0eb2ae13089f3b92aa191f4f2",
+      "parent_half_open_seconds": [
+        1178.0,
+        1347.0
+      ],
+      "child_half_open_seconds": [
+        7.25,
+        176.25
+      ],
+      "Japanese_retrieval_title": "ハロウィン狂想曲",
+      "incremental_public_physical_guard": true,
+      "part_id": "adv_event_007_main-05",
+      "parent_url": "https://www.youtube.com/watch?v=q7vJGR6y1eA"
+    },
+    {
+      "id": "26/H05",
+      "A1_source": "Resource/adv_event_007_main-05.txt",
+      "source_blob_oid": "df6f7f1c139264589438274facdbd1eb76e37927",
+      "source_sha256": "92357a9bd1b6c31510f7ace4ce03c901e5665eca66bccd7ee02e6370ae53b707",
+      "provider_id": "q7vJGR6y1eA",
+      "format_id": "299+251",
+      "parent_sha256": "9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9",
+      "child_sha256": "1250d26db8289ca235acaa4c18c9f9bd521d3b8a3fcc265db1236549b0af4460",
+      "parent_half_open_seconds": [
+        1352.0,
+        1422.6
+      ],
+      "child_half_open_seconds": [
+        5.917,
+        76.517
+      ],
+      "Japanese_retrieval_title": "ハロウィン狂想曲",
+      "incremental_public_physical_guard": true,
+      "part_id": "adv_event_007_main-05",
+      "parent_url": "https://www.youtube.com/watch?v=q7vJGR6y1eA"
+    },
+    {
+      "id": "26/H08",
+      "A1_source": "Resource/adv_event_011_main-04.txt",
+      "source_blob_oid": "1c6fcead70750388eb3eee39f2c87aaeaa2bd456",
+      "source_sha256": "bcb2cdd665fd23ea68461e2281790f8ce045af31359d38e3def17fea9a91a414",
+      "provider_id": "3P0x3La8i2c",
+      "format_id": "299+251",
+      "parent_sha256": "cfb37e1425f59c588d47f4fb5c84ec9a111ce55873bfdcec24d09cb0c1d5abf0",
+      "child_sha256": "1b0ab74d20ceaf5a89ec254966b8afd5227a2d3d1f7660863add1ef2176a9d5e",
+      "parent_half_open_seconds": [
+        969.0,
+        1107.0
+      ],
+      "child_half_open_seconds": [
+        6.923,
+        144.923
+      ],
+      "Japanese_retrieval_title": "とりかえばや ひな祭り",
+      "incremental_public_physical_guard": false,
+      "part_id": "adv_event_011_main-04",
+      "parent_url": "https://www.youtube.com/watch?v=3P0x3La8i2c"
+    },
+    {
+      "id": "37/A",
+      "A1_source": "Resource/adv_csprt-2-0068_01.txt",
+      "source_blob_oid": "923f5ff99d914b2390cb6271e855d6a1d4aa0c69",
+      "source_sha256": "32d149f558917f53f20c37836bac01afd6e2b110f36d593c92e303d2da897790",
+      "provider_id": "qq4HwabOWLs",
+      "format_id": "135+140",
+      "parent_sha256": "822a49ea9d5c889b37bd7e425c7a2f3ed214182dfbcd411aac204281d264d1dc",
+      "child_sha256": "c51865b1019ec3116a7c0362f9ed9f94e82ee0681a22c1b132ee380fc085e391",
+      "parent_half_open_seconds": [
+        0.15,
+        82.7
+      ],
+      "child_half_open_seconds": [
+        0.184,
+        82.732
+      ],
+      "Japanese_retrieval_title": "仲良しの証",
+      "incremental_public_physical_guard": true,
+      "part_id": "adv_csprt-2-0068_01",
+      "parent_url": "https://www.youtube.com/watch?v=qq4HwabOWLs"
+    },
+    {
+      "id": "37/B",
+      "A1_source": "Resource/adv_csprt-3-0088_03.txt",
+      "source_blob_oid": "16cae3a547ed2d59fe5b542eeae5944f976bea0a",
+      "source_sha256": "31faa00b70afc7c8c2950a27b6dd7086e6b2e08d9af920deab764c05711db6ad",
+      "provider_id": "SMpB6riQzGM",
+      "format_id": "135+140",
+      "parent_sha256": "4c45b15bb896ac6f104da53d72067996e1910fa3ec5a544c9abe1d13c6873231",
+      "child_sha256": "6593f380b989b99d899eb2447040248f368b9186487b3cbf7c028bb8ccdb240d",
+      "parent_half_open_seconds": [
+        187.4,
+        289.4
+      ],
+      "child_half_open_seconds": [
+        5.434,
+        107.432
+      ],
+      "Japanese_retrieval_title": "思い出の宝箱だ、ね",
+      "incremental_public_physical_guard": true,
+      "part_id": "adv_csprt-3-0088_03",
+      "parent_url": "https://www.youtube.com/watch?v=SMpB6riQzGM"
+    },
+    {
+      "id": "43/RA",
+      "A1_source": "Resource/adv_event_002_main-01.txt",
+      "source_blob_oid": "59d057deef10992f4c3a3330c6a14bc82a79e934",
+      "source_sha256": "f54335ce5915310b94f0c59207326f79614627e9f9803926e3eda26f473203ab",
+      "provider_id": "usIfiHFGTcE",
+      "format_id": "243+251",
+      "parent_sha256": "8f84cdf030bc07a11e620a1e6a466aefa67198db16a1ac1f18387190351020bc",
+      "child_sha256": "8b786d1dec95e9faef8e96b2c0f34263f1aaa037b79153c1d0fb7ab5484a7290",
+      "parent_half_open_seconds": [
+        32.667,
+        204.68
+      ],
+      "child_half_open_seconds": [
+        10.645,
+        182.658
+      ],
+      "Japanese_retrieval_title": "1年2組のアイドルたち",
+      "incremental_public_physical_guard": true,
+      "part_id": "adv_event_002_main-01",
+      "parent_url": "https://www.youtube.com/watch?v=usIfiHFGTcE"
+    },
+    {
+      "id": "45/CX1",
+      "A1_source": "Resource/adv_event_025_main-03.txt",
+      "source_blob_oid": "686876f826b076bb6ddf157c2dccaedcbe54aa0b",
+      "source_sha256": "331faf586130dafa8e164d9524c57cb7004109fa36f8545b1fcceba894a13401",
+      "provider_id": "6OOnsdReyTM",
+      "format_id": "136+251",
+      "parent_sha256": "aafe9b2e0675d700bd1ffed72822d8c610d12eacd45d881e1cabc696a5196f15",
+      "child_sha256": "eb088e5d3fb4df66624de7b4f19c6733526a437ee74eeedcfa2dd733878d6dbc",
+      "parent_half_open_seconds": [
+        728.4,
+        831.35
+      ],
+      "child_half_open_seconds": [
+        8.433,
+        111.383
+      ],
+      "Japanese_retrieval_title": "生徒会1年組の日常",
+      "incremental_public_physical_guard": true,
+      "part_id": "adv_event_025_main-03",
+      "parent_url": "https://www.youtube.com/watch?v=6OOnsdReyTM"
+    },
+    {
+      "id": "45/CX2",
+      "A1_source": "Resource/adv_event_025_main-04.txt",
+      "source_blob_oid": "a1942dceeb1831de235737b3a711169934938483",
+      "source_sha256": "91c25b0b433004ef5dece3d16c383396a9313dff8362b24b0cf0dd387bfbf9a7",
+      "provider_id": "6OOnsdReyTM",
+      "format_id": "136+251",
+      "parent_sha256": "aafe9b2e0675d700bd1ffed72822d8c610d12eacd45d881e1cabc696a5196f15",
+      "child_sha256": "74e4252b9bc3ca92da07257f554147a8c00daa0a519b6ae4393631df8431db31",
+      "parent_half_open_seconds": [
+        1098.6,
+        1207.22
+      ],
+      "child_half_open_seconds": [
+        6.633,
+        115.253
+      ],
+      "Japanese_retrieval_title": "生徒会1年組の日常",
+      "incremental_public_physical_guard": true,
+      "part_id": "adv_event_025_main-04",
+      "parent_url": "https://www.youtube.com/watch?v=6OOnsdReyTM"
+    },
+    {
+      "id": "45/CX3",
+      "A1_source": "Resource/adv_csprt-3-0075_02.txt",
+      "source_blob_oid": "2823dc76802c39e9d98f5efff3e95fd35cbc5209",
+      "source_sha256": "7be9f7b73c7639f348d6e92c7c2b6f7c9bb69ac17eb7184c3e51d00948c38f82",
+      "provider_id": "DVlEHNxsRAw",
+      "format_id": "247+251-1",
+      "parent_sha256": "de27bf423f6388ed649f96d9854d713cc8c78c94d47f071ffa8a5e01e20751fb",
+      "child_sha256": "8d4efbf79c4937d390dc2d220902fd1bc7bc42ca23cad7211d4a7892b14106d5",
+      "parent_half_open_seconds": [
+        142.25,
+        223.7
+      ],
+      "child_half_open_seconds": [
+        10.217,
+        91.667
+      ],
+      "Japanese_retrieval_title": "これは――お城ッ！！",
+      "incremental_public_physical_guard": true,
+      "part_id": "adv_csprt-3-0075_02",
+      "parent_url": "https://www.youtube.com/watch?v=DVlEHNxsRAw"
+    }
+  ],
+  "person_specific_received_answers": [
+    {
+      "person": "Kuramoto China",
+      "priority": "P1",
+      "Q": 466,
+      "part": "adv_event_002_main-01",
+      "guards": [
+        "43/RA"
+      ]
+    },
+    {
+      "person": "Kuramoto China",
+      "priority": "P0",
+      "Q": 485,
+      "part": "adv_event_007_main-03",
+      "guards": [
+        "26/H01"
+      ]
+    },
+    {
+      "person": "Kuramoto China",
+      "priority": "P1",
+      "Q": 486,
+      "part": "adv_event_007_main-04",
+      "guards": [
+        "26/H02"
+      ]
+    },
+    {
+      "person": "Kuramoto China",
+      "priority": "P0",
+      "Q": 487,
+      "part": "adv_event_007_main-05",
+      "guards": [
+        "26/H03",
+        "26/H04",
+        "26/H05"
+      ]
+    },
+    {
+      "person": "Kuramoto China",
+      "priority": "P0",
+      "Q": 497,
+      "part": "adv_event_011_main-04",
+      "guards": [
+        "26/H08"
+      ]
+    },
+    {
+      "person": "Kuramoto China",
+      "priority": "P1",
+      "Q": 577,
+      "part": "adv_event_025_main-03",
+      "guards": [
+        "45/CX1"
+      ]
+    },
+    {
+      "person": "Kuramoto China",
+      "priority": "P1",
+      "Q": 578,
+      "part": "adv_event_025_main-04",
+      "guards": [
+        "45/CX2"
+      ]
+    },
+    {
+      "person": "Kuramoto China",
+      "priority": "P0",
+      "Q": 679,
+      "part": "adv_csprt-2-0068_01",
+      "guards": [
+        "37/A"
+      ]
+    },
+    {
+      "person": "Kuramoto China",
+      "priority": "P1",
+      "Q": 779,
+      "part": "adv_csprt-3-0075_02",
+      "guards": [
+        "45/CX3"
+      ]
+    },
+    {
+      "person": "Kuramoto China",
+      "priority": "P0",
+      "Q": 792,
+      "part": "adv_csprt-3-0088_03",
+      "guards": [
+        "37/B"
+      ]
+    },
+    {
+      "person": "Hataya Misuzu",
+      "priority": "P1",
+      "Q": 577,
+      "part": "adv_event_025_main-03",
+      "guards": [
+        "45/CX1"
+      ]
+    }
+  ],
+  "older_China_own_answers_preserved": [
+    520,
+    521,
+    562,
+    563,
+    645,
+    708
+  ],
+  "public_reused_guard": {
+    "id": "26/H08",
+    "A1_source": "Resource/adv_event_011_main-04.txt",
+    "source_blob_oid": "1c6fcead70750388eb3eee39f2c87aaeaa2bd456",
+    "source_sha256": "bcb2cdd665fd23ea68461e2281790f8ce045af31359d38e3def17fea9a91a414",
+    "provider_id": "3P0x3La8i2c",
+    "format_id": "299+251",
+    "parent_sha256": "cfb37e1425f59c588d47f4fb5c84ec9a111ce55873bfdcec24d09cb0c1d5abf0",
+    "child_sha256": "1b0ab74d20ceaf5a89ec254966b8afd5227a2d3d1f7660863add1ef2176a9d5e",
+    "parent_half_open_seconds": [
+      969.0,
+      1107.0
+    ],
+    "child_half_open_seconds": [
+      6.923,
+      144.923
+    ],
+    "Japanese_retrieval_title": "とりかえばや ひな祭り",
+    "incremental_public_physical_guard": false,
+    "part_id": "adv_event_011_main-04",
+    "parent_url": "https://www.youtube.com/watch?v=3P0x3La8i2c"
+  },
+  "publication_receipt_hashes": {
+    "body": "f3363e59b4557a60170731709b6c65649e70a4d13a74c3ab7881d186cf5cfd77",
+    "independent_fidelity_standalone_and_gate_review": "66b6560ea64f9f0135cb51a0cf584318c5e1898cffacb2c1b14aa8e576dc98af",
+    "independent_proof": "eb346923d40578d4f51d1c410d2374421d95e40216d8c831848afded29cb0316",
+    "source_sonic_audit": "2a35cecb3dbd0c8d84b5bfa534db2271421a1e033c3d6a4a47eb4e5d5fd54ffc",
+    "exact_claim_source_map": "fafba547d42e97d0492bccad1620b5adc43dee5a1ff1aeafa0670e2b4a62c1ce",
+    "received_native_authority": "47aa374ce71dd81cedc7d9d27b72399b2e237df0e05dde220546a74bae823397"
+  },
+  "current_R5_and_gate_receipt_sha256": "2c601d4710d9a3b184252810f51fc42c255ecad7bf743acda8d854e692767831",
+  "negative_or_open": {
+    "26/H02": "Temari L468 uptake unconfirmed. Earlier omitted songs and next part outside.",
+    "26/H03-H05": "Entry H03 clips a syllable. Visual hand contact not continuous. H04 Temari English backed solo. H05 final spoken cue. Later team live excluded.",
+    "26/H08": "H07 Mao comparison only. Mid-L423 cap starts, no theatrical performance or organizer approval here.",
+    "37/A": "No pursued quarrel or romance within guard.",
+    "37/B": "L70/L73 lay out China and Ume. The L74/L75 voice rows carry their kcna-003 and hume-004 assets with actorId=shro on both. The L67 voices are China and Ume. Hiro separately voices her imagined China quotations at L85/L92.",
+    "43/RA": "China/Hiro L233, Ume/Hiro L342. L112 outward. Rankings/tap not visibly or acoustically proved. RA-C7 exact decay open.",
+    "45/CX1": "China and Misuzu own separately. Ume L202 held caption no carry and L345 excluded. No payment, no final menu.",
+    "45/CX2": "Authored +0.100 s voices after BGM, no measured acoustic equality. Tsubame decals empty distinct from motion or visible shading. China explicit cheek cue. L382 held, L605 complete, L609 excluded.",
+    "45/CX3": "10 U+2026, 30 rendered dots, no terminal period. Two reported Kotone nonlexical sounds. No named family member or accomplished trip. Exclusive 223.700 parent cap before blend."
+  },
+  "native_scope_custody": "No new playback. Retained blind playback and separately capped listening with sampled images. Manifest 45 archived aborted first report and original log, plus sealed corrected derivative with independent pass."
+}

@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Kesselring saw the complaints as a predictable consequence of putting Konev in the wrong job. He told Rubinsky that conscripting Konev was like forcing a nomad to take up farming. An independent merchant accustomed to setting his own course could hardly be expected to settle easily into mission routine. That leaves the merits of individual complaints open.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": false
+    },
+    {
+      "slot": "2",
+      "answer": "No recipient can be identified. Degsby was the target of the threat. The blackmail worked after an appeal to his ambition failed, but the threat alone could have achieved that result. It remains unclear whether Kesselring actually possessed the recordings, showed them even to Degsby, or sent them to anyone.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic operating and workspace instructions and the isolated assignment were visible. Only the assigned packet informed the answers.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_KESSELRING.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched for Kesselring and Rupert, spelling variants, the other principals and relevant terms. Read the sole analytical file in full, including the personnel judgment and the distinctions between the approaches to Degsby.",
+    "recall": "Recognized the title and character names. No unprovided episode or answer came to mind or influenced the findings.",
+    "runtime": "Codex described as based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

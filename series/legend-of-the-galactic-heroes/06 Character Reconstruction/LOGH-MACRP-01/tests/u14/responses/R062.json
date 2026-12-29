@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Jessica Edwards",
+      "answer": "That reading catches her concern for the young but leaves the war itself beyond question. Edwards has challenged politicians who praise sacrifices they ask others to make. She would likely ask why the Alliance keeps drawing on the young to replace its losses and what political purpose justifies that cost. Better supervision would leave that demand intact. Pursuing peace could save lives by reducing the need for recruits. I can infer that practical logic, but cannot establish the specific proposal she made on air.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent detached response. Automatic general operating and workspace instructions were visible. Only the assigned question and supplied analyses informed the answer.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analyses for name variants, the accident, youth, staffing, mobilization and peace. Read the relevant passages in context in 01, 04, 06, 08 and 12, especially the account of Edwards and the discussion of wartime recruitment.",
+    "recall": "Recognized the title and character name. No unprovided events or remembered account of this broadcast came to mind or informed the response.",
+    "runtime": "GPT-6 as identified in the instructions. Reasoning effort unknown.",
+    "limits": "No access issues. The specific broadcast and its proposed remedy were not described in the passages located."
+  }
+}

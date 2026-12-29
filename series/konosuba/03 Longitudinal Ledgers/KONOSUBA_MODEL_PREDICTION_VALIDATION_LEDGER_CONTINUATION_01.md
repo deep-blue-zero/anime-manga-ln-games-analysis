@@ -330,3 +330,387 @@ All17new textual resources129P and28unique native images actually received and u
 |---|---|---|---|---|
 | M13EX-LD11 | Kazuma/Aqua/Megumin/Darkness and separately unnamed merchant/familiar adventurer/untagged audience in new bonus; retained Wiz/Vanir/Duke/Zereschilt/Sylphina/Yunyun/Chomusuke/EmperorZel/new Anraku girl and unnamed succubus keep exact actor/access planes; Luna specifically excluded from disguised tavern art; creator/promotion separate; M13EX-AS-R1-K01 through M13EX-AS-R1-T04;Q44 | The39 unchanged contracts receive4narrow supports,5partials,1ambiguous possible-adverse recovery comparison,1boundary adjacency and28NT;4typed diagnostics remain outside behavioral totals. | Exact full predicates and visible adverse costs control the local result. No old confidence/score/outcome, independent-reader claim or blind prediction is altered. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
 | M13EX-LD12 | Kazuma/Aqua/Megumin/Darkness and separately unnamed merchant/familiar adventurer/untagged audience in new bonus; retained Wiz/Vanir/Duke/Zereschilt/Sylphina/Yunyun/Chomusuke/EmperorZel/new Anraku girl and unnamed succubus keep exact actor/access planes; Luna specifically excluded from disguised tavern art; creator/promotion separate; M13EX-AS-SI-D01-D07/SY-D01-D07;Q43 | Neither Iris nor Yunyun acts in the new60P bonus; all14separate scoped comparisons remain NT. Their retained body appearances/teasers are not new eligible opportunities. | Both original14null sets and eight model pins remain exact; no quiet conversion of a retained event, raster depiction or unknown speaker into a fresh secondary test. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 14 excluded-component received observations — 2026-10-19T19:19:44.536714+00:00
+
+All18new textual resources129P and29unique native images actually received and uncoded-sealed. Eight accepted principal members2691P remain exact with zero new principal-pass credit. New57P electronic bonus『少女の苗は無邪気に嗤う』,22P creator afterword and50other wrapper/contents/heading/credit slots. Cover/profile/montage/banners/decorative vacation art, Nerimaki's imagined contributor comic and NEXT15 keep separate planes. All2691retained principal base-textP across8complete units were actually re-received for current image/identity/agency/chronology precision; no fresh retained ruby/residual, whole-EPUB or independent validation claim. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;17selectedpremises/41shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M14EX-LD12 | Kazuma/Aqua/Megumin/Darkness/Yunyun/Komekko and the named humanoid seedling in new bonus; retained Nerimaki/Aigis/Mitsurugi/Serena-Celesdina/Wiz/Vanir/Dust/Bukkorori/Soketto/Funifura/Dodonko/Yuiyui/unnamed current chief and guild staff retain separate access/agency; Luna not identified by unlabelled art; creator/promotion separate; M14EX-AS-R1-K01–R1-E08;SI-D01–07;SY-D01–07 | Five narrow informed compatibilities,2partials and32NT compare all39fixed main/party predicates;4typed diagnostics and14secondary unscored rows preserve old outcomes/nulls. | No blind validation, score or confidence update. Real new Yunyun choices coexist with unresolved full SY guards; use current source as derivation/limit evidence and keep future cases distinct. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 15 excluded-component received observations — 2026-10-19T20:16:57.387976+00:00
+
+All19new textual resources108P/ruby/residuals and27unique native images actually received and uncoded-sealed. Seven accepted principal members3013P remain exact with zero new principal-pass credit. New57P electronic bonus『貴族スタイル』,14P creator afterword and37other notice/contents/heading/colophon/use slots. Current retained native precision recheck1088unique BASE-TEXTP across6of7units, with onlyPr44/Ep65complete; no fresh retained ruby/residual/C3whole-unit/whole-EPUB/independent reading claim. Cover/montage/main illustrations, anniversary composition, editorial profile, illustrator's note-drafting vignette, jacket biographies and NEXT16 retain distinct planes. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;12selectedpremises/36shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M15EX-LD12 | Kazuma/Darkness and unnamed noblewoman in new bonus; Aqua/Megumin/Yunyun/Iris have no new bonus choices. Retained Eris/Wiz/Vanir/Serena/Zereschilt/Aloerina/Claire/Rain/Chomusuke retain separate source phases and information; unjoined nun art stays unnamed; creator/contributor/promotion separate; MAIN15EX-AS-R1-K01–M07/E01–E08/T01–T04;SI-D01–07/SY-D01–07;Q41/Q44 | 39informed unchanged-contract comparisons:4narrowD06/E03/E05/E07,4partialK04/K07/D01/E01,31NT;4typed diagnostics;7IrisNT+7YunyunNT. Retained image/text joins have no new test credit. | Original forecasts, four scores, Dust14blanks, both scope null sets, model pins and uncoded history remain exact; no confidence, accuracy, pristine blindness or independent review update. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 16 excluded-component received observations — 2026-10-19T21:08:48.472817+00:00
+
+All18new textual resources121P/ruby/residuals and28unique native images actually received and uncoded-sealed. Ten accepted principal members2844P retain exact authority and zero new principal-pass credit. New60P electronic bonus『アクセルの街の名物女神』,21Pcreator afterword and40other notice/contents/heading/colophon/use slots. Current retained precision1395unique BASE-TEXTP acrossall10units: fourinterludes179P/final515P/epilogue29Pcomplete at base-text scope, four main chapters bounded. No fresh retained ruby/residual, full2844P/wholeEPUB/newprincipalpass or independent-reading claim. Cover/crop, contents, two montages, banners/profile, dependent contributor closet art, jacket biographies and NEXT17 keep their own planes. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;12selectedpremises/36shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M16EX-LD12 | New bonus Kazuma/Pierre/unknownmother/unnamedhelper/children/adultaudience/police/untaggedhouseholdvoice; Aqua/Darkness/Megumin/Iris/Yunyun have no directly identified new bonus choices. Retained Aqua/Anna/Chomusuke/Zel/Cecily/Mitsurugi/unnamedcompanions/Wiz/Vanir/unnamedvampire/minions/Serena/Zesta/D/M/Irisletter retain actual distinct source phases, knowledge and agency; creator/promotion separate.; M16EX-AS-R1-K01–M07/E01–E08/T01–T04/SI-D01–07/SY-D01–07;Q46/Q48 | 39unchanged comparisons preserve2narrowE03/E07,3partialK03/E01/E05,34NT;4typeddiagnostics;7SI/7SYNT with original28nulls unchanged. | Overlapping known-source phases are not independent validation. Four old scores, Dust14blanks, model pins, historical outcomes and uncoded history stay exact. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 17 excluded-component received observations — 2026-10-19T21:47:19.613697+00:00
+
+All15 new textual resources71P/ruby/residuals and25 unique native images actually received and uncoded-sealed. Five accepted principal members2,608P retain exact authority and zero new principal-pass credit. There is no separate prose bonus:37Pcreator afterword includes a modal parallel-campaign synopsis and future threads;34other notice/contents/colophon/use slots. Current retained precision1,517unique BASE-TEXTP acrossallfiveunits: completeC1=591P/Ep=93P;C2=342P/C3=141P/final=350Pbounded. No fresh retainedruby/residual/all2,608P/wholeEPUB/newprincipalpass/independent claim. Cover/crop, two color compositions, promotional role montage, profiles/banners, closing contributor dedication, jacket biographies/blurb and edition text keep distinct source planes. These counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;9selectedpremises/27shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M17EX-LD12 | Creator/illustrator/readers/contributors and attributed parallel Iris/Aigis/Crimson-Demon/Axis/Axel actors; known retained Kazuma/Aqua/Megumin/Darkness/Yunyun/Eris/Mitsurugi/two unnamed companions/Pain/Nos/Logia/Mammon/unnamedgatekeeper/DemonKing/daughter, and externally supplied Wiz/Vanir/Dust/Assassin/DarkStalker resources. No direct new excluded bonus choices for Iris or Yunyun.; M17EX-AS-R1-K01–R1-E08;typedR1-T01–T04;SI-D01–D07/SY-D01–D07 | Thirty-nine unchanged principal/party rules have no fresh full-trigger opportunity in these creator/profile/promotional/retained-illustration planes; four typed diagnostics and fourteen separate SI/SY NT rows remain distinct. | All original predictions, outcomes, four scorecards, Dust14 blanks and SI/SY28nulls stay exact. No blind score, independent validation, accuracy/confidence update or MAIN18 is created. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## VN-C01 — source-informed reconstruction and hypothetical limits
+Eight VN-D rules are new source-informed mechanisms after all supplied histories were exposed. No pristine future-source scope is asserted and no principal/Iris/Yunyun/oldsecondary forecast is retargeted. Twelve actual same-author firstoutputs/sixfixedcontrasts follow prose/inputseals with exactlineage and causalreceiving. They have no score, independent/sourcevalidation credit or confidence increase. Forced irreversible friend/project/duty ranking, sightcost/reach and restraintthresholds remain open; the underlying chapter variants are not independent trials. [Model](../06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_VANIR_RECONSTRUCTION_MODEL.md) and [index](../08%20Evidence%20and%20Indexes/KONOSUBA_VANIR_EVIDENCE_INDEX.md) control this separate responsibility.
+
+
+## WZ-C01 — source-informed rules and exact hypothetical limits
+Seven WZ-D rules follow already exposed sources; no pristine future-source scope is claimed. Eight exact first responses/four fixed contrasts follow prose/input seals and have no source/independent validation, score or confidence gain. H04B narrates a cast with imprecise effect wording; the physical result stays unverified and the first response remains exact. Later prose clarifies accounting and already known early-main capacity. No principal, Iris/Yunyun/Vanir or old secondary forecast is retargeted; original outcomes and nulls stay exact. [Model](../06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_WIZ_RECONSTRUCTION_MODEL.md) and [index](../08%20Evidence%20and%20Indexes/KONOSUBA_WIZ_EVIDENCE_INDEX.md) control this separate scope.
+
+
+## CE-C01 — exact outputs and explicit underidentification
+Seven CE-D rules follow already known sources. Six exact same-author first responses/three fixed contrasts follow actual prose/input/output seals; no external model invocation, source/independent validation, score or confidence gain is claimed. H02B shows approach/hostile intention after acquisition without actual strike, harm or procedural breach; H03A's permission framing and H03B's unobserved later enforcement remain unresolved. Ordinary role/knowledge boundaries and prior forecast histories stay exact. [Model](../06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_CHRIS_ERIS_RECONSTRUCTION_MODEL.md) and [receiving](../09%20Audits%20and%20Manifests/KONOSUBA_CHRIS_ERIS_COHORT_01_RECEIVING_AND_PROVENANCE.json).
+
+
+## DUST-COHORT06-C01 — informed mechanisms with exact first outputs and limits
+
+Six new DS-D rules follow already known sources and remain separate from DUST01-N01–N07 and the six principal/party/transfer baselines. Model01 and three contrast specifications were sealed before six actual first responses; preserved later revisions qualify source locators, ownership/sword motives and named references. Same-author receiving finds an instruction rival in the first pair, an underdetermined knowingly adverse appropriation in the second, and identical accepting behavior with different cue access in the third. No independent model/judge, blind source trial, score or confidence gain is claimed. All fourteen original future/adjudication blanks stay exact. [Model](../06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_DUST_RECONSTRUCTION_MODEL.md) and [receiving](../09%20Audits%20and%20Manifests/KONOSUBA_DUST_COHORT_01_RECEIVING_AND_PROVENANCE.json).
+
+
+## Komekko cohort07 informed model and internal-exercise uptake — 2026-10-20T03:13:02.170207+00:00
+
+Source-known admitted EXP01/02 and MAIN05/11/14; eighteen actual image-prose pages and1,602bounded BASE member slots, not new whole-source/ruby/independent credit. The [Komekko index](../08%20Evidence%20and%20Indexes/KONOSUBA_KOMEKKO_EVIDENCE_INDEX.md) owns exact ranges/event joins; older entries remain historical at their original scopes.
+
+| Record | Scope | Actual internal result | Limits and preservation |
+|---|---|---|---|
+| K07-PV01 | Six newly authored KM-K rules; model draft01 sealed before four contrast pairs/eight first recorded answer bodies | H01 bounded state-sensitive actions; H02A adverse box-location packet error retained; H02B underidentified fallback; H03 plausible giving/guarding with bundled inputs; H04 identical answers/no behavioral discrimination | Same informed root authored/received all bodies, no separate invocation/judge/blind source/native-human review, no accuracy/confidence/score gain. Draft02 adds explicit location/holder/movement/barrier instructions; draft03 only fixes a link. The later illustrative correction is not another first response or new trial. |
+
+Exact [specification](../06%20Character%20Modeling%20and%20Reconstruction/KOMEKKO_EXPANDED_V1_EVIDENCE/KOMEKKO_SOURCE_KNOWN_CONTRAST_SPEC_01.json), [first bodies](../06%20Character%20Modeling%20and%20Reconstruction/KOMEKKO_EXPANDED_V1_EVIDENCE/KOMEKKO_ACTUAL_FIRST_SOURCE_KNOWN_RESPONSES_01.json), [receiving](../06%20Character%20Modeling%20and%20Reconstruction/KOMEKKO_EXPANDED_V1_EVIDENCE/KOMEKKO_SOURCE_KNOWN_INTERNAL_RECEIVING_01.json) and own-draft lineage retain the sequence. Original large prediction ledger, six main baselines, six entering secondary models,66current immutable files,72historical pins,fourscores,Dust14blanksandSI-SY28nulls remain exact. This is an attributable source-informed working model, not another original forecast generation.
+
+
+## Hoost cohort08 informed reconstruction/internal checks — 2026-10-20T04:07:47.235077+00:00
+
+Source-known admitted EXP01/03: prior eighteen actually read integral image-prose pages reused,1,172unique EXP03 BASE slots/five members newly received, thirteen selected ledger rows/seven files. No fresh EXP01 pixel pass, whole-source/ruby/image/independent credit. [Hoost index](../08%20Evidence%20and%20Indexes/KONOSUBA_HOOST_EVIDENCE_INDEX.md) owns event joins and exact return scopes; previous entries remain historical.
+
+| Record | Scope | Actual internal result | Limits and preservation |
+|---|---|---|---|
+| H08-PV01 | Six HH-R01-06 rules; initial model pinned before three hypothetical pairs/six literal first response bodies | HHC01 changes further-help request while preserving earned meal, with generic cooperation and underidentified address. HHC02 keeps the same broad bargain with changed urgency/amusement. HHC03 bodies exactly identical under reader-only truth change | Same informed root authors/receives, no separate model/runtime or judge. No behavioral discrimination from HHC03, new source trial, accuracy/confidence gain or score repair. Source flaws remain adverse; original first bodies unchanged. |
+
+The [specification](../06%20Character%20Modeling%20and%20Reconstruction/HOOST_EXPANDED_V1_EVIDENCE/HOOST_SOURCE_KNOWN_CONTRAST_SPEC_01.json), [first bodies](../06%20Character%20Modeling%20and%20Reconstruction/HOOST_EXPANDED_V1_EVIDENCE/HOOST_ACTUAL_FIRST_SOURCE_KNOWN_RESPONSES_01.json) and [receiving](../06%20Character%20Modeling%20and%20Reconstruction/HOOST_EXPANDED_V1_EVIDENCE/HOOST_SOURCE_KNOWN_INTERNAL_RECEIVING_01.json) retain actual scope. Thirteen entering models, all frozen forecasts/outcomes/scorecards, Dust14originalblanks and SI-SY28nulls remain exact. No full principal battery, Gen06 or unexposed source is manufactured.
+
+
+## Cohort09 — Levi post-exposure model, no new prospective generation — 2026-10-20T06:09:56.297297+00:00
+
+LEVI_EXPANDED_V1 introduces five provisional rules after known MAIN10/DUST04 evidence; it is neither Gen06 nor a revised R1 baseline. LEVI-R01 distinguishes perceived contest downside;R02 local updating;R03 a political-change capacity with causal weights OPEN;R04 particular coercive grievance despite debt;R05 act/recipient-sensitive printed stance. Original forecast wording, failures, retirements, outcomes and blank/null futures are exact.
+
+Two same-author hypothetical pairs/four first bodies are preserved. LV-H01A conditionally considers terms rather than concluding a game;B refuses newly understood exposure. A generic prudent official and near-canonical design remain rivals. LV-H02 has identical character information and exactly identical first bodies despite changed reader-only truth; this respects ignorance without behavioral discrimination. Both pairs are restrained administrative English and do not demonstrate mistake generation, coercive conflict, comic timing or Japanese adequacy. No separate runtime/judge, new source trial, independent test, capability grade, accuracy percentage or confidence gain is claimed. See the model evidence directory's scenarios, first outputs and internal assessment.
+
+Known admitted-source retrospective consolidation; no new source admission, whole-source/ruby/image/independent-test credit. Exact earlier ledger bytes remain the prefix. Frozen forecasts, failures, scores and blank/null fields remain unchanged.
+
+
+## Cohort10 — monograph and precision are not new validation — 2026-10-20T06:58:02.053067+00:00
+
+Nos earns a scopedTier2 monograph, not an automatic reconstruction, scenario battery or future forecast generation. Joined castle/police phases are one connected consequence across narrators; no source-known retrospective fit becomes an independent prospective trial. Current15model bodies/nineTier3subjects stay exact.
+
+StageD feed: specific skill can coexist with information error and real contrary inference; a successful removal can export danger to an inadequate provider; late reported intention is not performed outcome; copied voice is not actor identity. MAIN03 external plane/outcome qualification preserves the original report and all historical judgments/scorecards/nulls. It narrows source certainty without repairing any failed Gen03/04/05 or held-out R1 outcome. No new model accuracy or confidence gain is claimed.
+
+Retrospective known-source consolidation; exact previous ledger bytes remain the prefix. No new whole-source/ruby/image/admission/independent-test credit or changed historical forecast, score or blank/null field.
+
+
+## Cohort11 — two source-informed candidates and seven first bodies — 2026-10-20T08:11:12.082088+00:00
+
+Claire and Rain each have a distinct provisional five-rule expanded model, with canonical adoption/publication pending and fifteen entering model bodies protected. These are secondary models, not any of the six outstanding Stage D principal/party/transfer successors. The shared 3,285 BASE context slots are known-source rechecks; no new prospective or independent trial follows.
+
+The persisted prebody contract binds models and packets before four Claire and three Rain first bodies. Claire's appeal pair changes a first decision but B invents an unsupplied council, retained as a defect. Her reader-only pair preserves the checked public arrangement without hidden knowledge, with different wording and no positive discrimination. Rain's bill pair changes authorization readiness, without a performed purchase. Her unmatched conflict case gives warning with attempted imposition; the prompt primes a flawed choice and supplies superior pressure. Generic/near-canonical rivals, overly coherent English and unknown thresholds remain. No separate runtime/judge, Japanese adequacy, source accuracy, capability grade or confidence gain is claimed. All historical Gen03/04/05 and R1 outcomes remain exact.
+
+Known admitted-source consolidation; prior ledger bytes remain the exact prefix. No new whole-source/ruby/image/admission/independent trial or changed frozen forecast, score, first body or blank/null field.
+
+
+## Luna cohort12 — own work, relief, pressure and boundaries — 2026-10-20T08:58:31.797980+00:00
+
+Luna first four-rule model is source-known and retrospective. A hash-bound contract precedes three actual first bodies: H01A/B changes only an admired adult audience, and H02 is an unmatched apparent-company invitation with hidden reader-only intent. A adds reputational pressure, B still appeals after refusal, and H02 accepts only a plan. No recipient reply, task completion, payment, date or disclosure is performed. R02 and withdrawal-versus-pressure are not isolated.
+
+Same informed root authored model, inputs, all bodies and assessment; no independent runtime/judge, blindness or held-out source. Generic-role/ordinary-company/near-canonical rivals, explicitly primed behavior, tidy English and unknown thresholds remain. Not detecting inaccessible hidden intent is not itself a reasoning failure. No source/independent accuracy, Japanese adequacy, capability grade or confidence gain. Existing first bodies, forecasts, four scores, Dust fourteen blank fields and SI/SY twenty-eight nulls remain exact; historical prediction ledger is untouched.
+
+
+## Cecily and Zesta cohort13 — scoped receiving; containing publication pending
+
+Cecily and Zesta models each froze four rules and two exact paired hypothetical inputs before four actual first bodies (eight total). Same informed root designed, wrote and assessed all; no separate runtime, blind source, independent judge or source forecast. Cecily H01 changes credit framing, not an actual false mechanical-design claim; H02 helps in both and presses after refusal inB. Zesta H01 departures invariant despite wording uncertainty, so cheap checking/explicit name/generic devotion underidentify credibility. H02 heals in both; B discounts refusal but no forced membership. Retained defects: workshop-fellow presupposition, secret insinuation, unagreed tea plan, planned-game stage imprecision, metatextual supplied-effect narration and overcoherent English. No regeneration/model repair, accuracy grade or confidence gain. Old first bodies, four scores, Dust14 blanks and SI/SY28 nulls exact.
+
+
+## Cohort14 clergy and merchant bounded returns — 2026-10-20T11:12:02.861945+00:00
+
+Cohort14 adds four bounded profiles and zero models, scenario packets or first bodies.534knownBASEcontextslots across two later packets include repetitions/other actors/blanks, not source predictions, independent outcomes or new confidence. Existing twenty model bodies, four scores, Dust14blankfields, SI/SY28nullfields, original inputs/indices/first bodies stay exact. Situational/generic rivals explain substantial portions of these profiles; no artificial battery is used to promote them. Later guide/merchant return cannot retroactively validate frozen Cecily/Zesta models. Full StageD successor work remains separate and pending. See [event index](../08%20Evidence%20and%20Indexes/KONOSUBA_CLERGY_AND_MERCHANT_EVIDENCE_INDEX.md).
+
+
+## Cohort15 Leen, Keith and Taylor — 2026-10-20T13:11:28.160162+00:00
+
+Three separate first scoped candidates add ten frozen rules: Leen4/Keith3/Taylor3. Exact model/rule freeze precedes exact inputs, which precede twelve actual same-informed-author English first bodies; zero regeneration. Separate assessments retain generic rivals, underidentification, unprobed branches and clean-response overcoherence. LeenH02 permission for practice versus current retaliatory impulse remains an input ambiguity, with cost/permission confounded. Keith toolbox posture is not proven sabotage; Taylor clean coalition contrast is not a calibrated threshold. All sources known: zero pristine forecast, independent accuracy, source-validation/confidence gain or capability grade. Earlier twenty models, original histories/four scores/Dust fourteen blanks/SI-SY twenty-eight nulls stay exact; none of the six StageD successors is authored by this cohort.
+
+[Leen event index](../08%20Evidence%20and%20Indexes/KONOSUBA_LEEN_EVIDENCE_INDEX.md), [Keith event index](../08%20Evidence%20and%20Indexes/KONOSUBA_KEITH_EVIDENCE_INDEX.md), [Taylor event index](../08%20Evidence%20and%20Indexes/KONOSUBA_TAYLOR_EVIDENCE_INDEX.md). These are actor-specific retrievals of shared known episodes, not new independent observations or a completed global census.
+
+
+## Cohort16 Lolisa, Rionor and Feit — 2026-10-20T14:52:18.145824+00:00
+
+Lolisa receives three provisional rules,frozen model/inventory before four exact all-adult English hypothetical packets,then four actual first replies and an internal assessment,zero regeneration. Same informed root author knows source outcomes and considered possible response directions while constructing inputs. H01 object-provenance contrast is compatible with R01 but generic fandom/reciprocity remain; gift not conditional on work. Its spend45minutes formatting typo is retained. H02 changes answer and hand posture; both bodies grip the chair and B dismisses explicit refusal. No completed forced movement,recording or Leen compliance is inferred. Most R02 and own-threat R03 branches are unprobed. No source forecast,independent trial,accuracy score,Japanese adequacy,grade or confidence gain; no model/input/body repair. Rionor/Feit receive monographs only. Six separate StageD successors remain unauthored.
+
+Individual retrieval: [Lolisa](../08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_EVIDENCE_INDEX.md),[Rionor](../08%20Evidence%20and%20Indexes/KONOSUBA_RIONOR_EVIDENCE_INDEX.md),[Feit](../08%20Evidence%20and%20Indexes/KONOSUBA_FEIT_EVIDENCE_INDEX.md). Shared [native provenance](../08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_ROYAL_DRAGON_NATIVE_PROVENANCE_01.json). Exact containing publication remains pending; full program continues.
+
+
+## Cohort17 Wolbach and Chomusuke — 2026-10-20T16:06:56.617701+00:00
+
+Wolbach’s four-rule model/inventory and both monographs were frozen before four exact all-adult realistic English hypothetical inputs; actual first saved bodies and internal assessment follow,zero regeneration/repair. Same informed author anticipated directions/response ideas. H01 changes arm availability and contrasts porter call with own handle grip: both aim at delivery,neither completes it/bus travel. H02 changes meeting purpose/conflict and contrasts chair opening with refusal; B adds an unvoiced blanket-favor obligation argument. Generic resource/value cues strongly explain outputs; R03/R04 largely unprobed. No independent source test,accuracy,Japanese adequacy,grade or confidence gain. Chomusuke receives Tier2 monograph/index,not an automatic model or cases; future Tier3 open. Six separate StageD successors remain unauthored.
+
+Individual [Wolbach](../08%20Evidence%20and%20Indexes/KONOSUBA_WOLBACH_EVIDENCE_INDEX.md) and [Chomusuke](../08%20Evidence%20and%20Indexes/KONOSUBA_CHOMUSUKE_EVIDENCE_INDEX.md) indices; [shared provenance](../08%20Evidence%20and%20Indexes/KONOSUBA_WOLBACH_CHOMUSUKE_NATIVE_PROVENANCE_01.json). Exact containing publication pending; full program active.
+
+
+## Cohort18 Sena and Arnes — 2026-10-20T17:14:33.263380+00:00
+
+Three Sena and four Arnes rules/models plus monographs/indices/provenance were sealed before eight exact all-adult modern English inputs,then eight actual first saved root-authored bodies and separate assessment. Same informed model author,case designer,output author and assessor anticipated broad directions/response ideas. Zero regeneration/repair. Sena’s contradiction/commitment cues are generic; note/furniture presuppositions and timing ambiguity remain. Arnes’s current-preference/info cues are generic; uncued influence,extra-errand anticipation and broad silence remain,while both capability cases grant two minutes/tap the schedule. Several mechanisms remain unprobed; no blind source prediction,independent accuracy,Japanese adequacy,grade or confidence gain.
+
+
+## Cohort19 Rex, Sophie and Terry — attributable update
+
+Rex adds three provisional rules and four actual first saved English bodies/two controlled modern contrast pairs. Model/rules precede exact input freeze; inputs precede body seal; assessment follows;zero regeneration/repair. H01 contrasts witnessed performance with an uncorroborated account but both permit basic work. H02 contrasts explicit refusal with interest at an already accommodated limit; A does not physically depart. Strong generic rivals,unprovided look/plan location/prior knowledge and weak RX-R02 coverage remain. Same informed author at all stages; no blind accuracy,grade,Japanese adequacy or confidence gain. Earlier predictions,scores,blanks/nulls and models remain exact.
+
+Known EXP03/CONTEXP02 BASE returns only:1,556 distinct context slots/six members/two native objects,including blanks,other actors,reports and hypotheses; no fresh whole-source,ruby/image,admission,independent decision,accuracy or confidence credit. Current claims route to `CR-SECONDARY-COHORT19-001` and the shared crew index/provenance; exact containing publication remains pending.
+
+
+## Cohort20 — individual village peers and attributed writer correction
+
+Cohort20 adds two Tier2 monographs and one Tier1 profile, zero new reconstruction models/rules, zero exact scenario inputs and zero first bodies or tests. The 28 earlier model bodies and all prior predictions/scores/frozen outputs remain exact. Known-source descriptions and local future-model research questions are not pristine prospective validation, confidence gain or an evaluator grade.
+
+Generic peer/status/family incentives, collective dialogue, report-limited practical skills and narrator selection remain strong rivals. Funifura/Dodonko could earn later models through better actor-specific costly choices and discriminating conditions; secondary status imposes no ceiling or automatic paired battery. Nerimaki's concentrated scope is additionally bounded by the Arue attribution correction. [village-peer index](../08%20Evidence%20and%20Indexes/KONOSUBA_VILLAGE_PEERS_EVIDENCE_INDEX.md)
+
+
+## Cohort21 — separate agency, conditional models and attributed revision
+
+The new three-rule Soketto and four-rule Bukkorori candidates each have four actual first English hypothetical bodies/two pairs. All models, exact inputs and actual first bodies were separately sealed before assessment; regeneration and repair counts are zero. The same informed root authored every role and knew all cases/earlier outputs. These are internal known-source diagnostics, not source-prospective tests or independent accuracy trials. [Soketto assessment](../06%20Character%20Modeling%20and%20Reconstruction/SOKETTO_EXPANDED_V1_EVIDENCE/SOKETTO_CASE_ASSESSMENT_01.md) and [Bukkorori assessment](../06%20Character%20Modeling%20and%20Reconstruction/BUKKORORI_EXPANDED_V1_EVIDENCE/BUKKORORI_CASE_ASSESSMENT_01.md) retain exact evidence.
+
+Soketto's supplied-preference disclosure contrast has strong generic rivals; her service pair shares deadline delivery. Bukkorori's presentation differs while chair work begins in both; contact pairs share pocket-phone/turning. Unprovided/ambiguous details, orderly ethical self-correction and unprobed mechanisms remain. BK-R03 is weakly probed/BK-R04 unprobed; real divination, unsafe battle and Japanese voice are untested. Typed constraints/word counts are not behavioral wins. No source forecast, four score fields, Dust 14 blanks or SI/SY 28 nulls is filled/repaired; independent accuracy, grade/confidence gain unclaimed. Six separate StageD successors and the full program remain open.
+
+
+## Cohort22 — Mitsurugi and separately bounded companions
+
+Four provisional Mitsurugi rules cover mission/return conflict, recognition/valued connection, concrete contest learning and local correction of a role-based appraisal. The [model](../06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_MITSURUGI_RECONSTRUCTION_MODEL.md) retains strong generic rivals, contrary cases and explicit falsifiers. Its [exact inputs](../06%20Character%20Modeling%20and%20Reconstruction/MITSURUGI_EXPANDED_V1_EVIDENCE/MITSURUGI_SCENARIO_INPUTS_01.json), [original outputs](../06%20Character%20Modeling%20and%20Reconstruction/MITSURUGI_EXPANDED_V1_EVIDENCE/MITSURUGI_FIRST_OUTPUTS_01.json) and [assessment](../06%20Character%20Modeling%20and%20Reconstruction/MITSURUGI_EXPANDED_V1_EVIDENCE/MITSURUGI_CASE_ASSESSMENT_01.md) supply four actual original English serializations in two source-known paired hypotheticals. The same continuing root designed, authored and assessed them; all contrasts and preceding cases were visible. No external model call or independent judge was used.
+
+MT-H01 changes credible current danger to an all-clear after the same return request. A begins aid with a return-later promise; B accepts returning. Strong generic triage explains the contrast, A invents a duration assurance/uses selective framing, B may be overtidy. MT-H02 changes the specific remembered loss. Attention/hand position differ, but both pocket real/spare tokens; A adds Ren's unprovided token, B adds an unprovided relative guard baseline. No countermeasure success, opponent new-method trial, point or winner is shown. MT-R02/R04 lack dedicated contrasts. Original bodies/foundations/inputs remain frozen with zero regeneration/feedback repair. No independent accuracy, Japanese adequacy, grade or confidence gain; no old forecast, Dust14 blank field or SI/SY28 null outcome is filled. Case directions are illustrative use limits rather than source validation.
+
+
+## Cohort23: twelve source-known first bodies, six paired illustrations
+
+The frozen Yuiyui and Pucchin models each have three rules and six original English bodies/three pairs. The same informed root authored sources-to-model interpretation, cases, outputs and assessment with all opposing cues and earlier bodies visible; no external model call or independent judge. Each body had one successful serialization and no regeneration/feedback repair. YY-H01-B first had a failed executable launch, then identical text serialized successfully with only the executable path corrected. All twelve were frozen before assessment; foundations/inputs remain exact.
+
+YY-H01 changes agreement/refusal but both prepare adjacent cards; B rationalizes refusal and A adds unprovided supper. YY-H02 changes disclosed income, with shared tea refill and different alliance/viability framing; A adds afternoon and B adds prior costly-project history/relative staging. YY-H03 changes display access, with shared agenda and paper fallback rather than permission or attendance. PU-H01 changes practical/theatrical rationale; source-colored3/100 has no supplied scale, content/style covary and both retain practical concerns. PU-H02 changes remote audience, with delayed versus immediate pressing but shared intervention/presentation, no measured seconds/result, extra physical-audience layout and unprovided post-press latency. PU-H03 changes profit/neighbor purpose; conditional grant versus explicit grant follows a strong cue, while A invents a prior exercise failure and B retains disparagement.
+
+All six rules have dedicated pairs, not all source mechanisms tested. Strong generic host/resource/planner/teacher/performance/help rivals remain. Actual magic, Japanese voice, private motives, longer-term change and performed recipient outcomes are untested. Hyoizaburoo has no model/cases by quota. See the Yuiyui/Pucchin assessment artifacts through the [cohort23 individual index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_PARENTS_TEACHER_EVIDENCE_INDEX.md). No independent accuracy, evaluator grade, readiness certification or confidence gain. No prior forecast, four score, Dust14 blank field or SI/SY28 null outcome is changed; six distinct StageD successors remain unauthored.
+
+
+## Cohort24 — Crimson village work and staff, source-known scope
+
+Cohort24 adds one scoped Tier2 Chekera monograph and six compact Tier1 profiles, with zero new reconstruction models, exact scenario inputs or first bodies. Two meaningful work encounters sustain individual interpretation, while ordinary trade/risk management/shared Crimson performance remain strong competing explanations for a portable generator. All 33 entering models, original four scores, first serializations, fourteen Dust blanks and twenty-eight SI/SY null fields remain preserved. No blind/prospective trial, evaluator grade, accuracy, model-confidence gain or matched artifact quota is claimed.
+
+Exact locators and access: [cohort24 index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_TRADES_STAFF_EVIDENCE_INDEX.md). The shared known-source union is 1,149 BASE slots/7 text members/4 text objects, including context, blanks, other actors and rejected joins; no fresh whole-source, ruby, residual, image-set, admission or independent validation credit. Earlier models, scores, firsts and prospective missingness remain unchanged. Canonical receiving is complete for this candidate only; exact containing publication/full program remain pending.
+
+
+## Cohort25 — chief, Sylvia, trial machine and castle courier
+
+No new model,generative rule,input,first body or hypothetical pair is assigned. The known-source35-window/2,122BASE union is not35trials or independent observations. Card/guild traces repeat one machine outcome. The four historical scores,14Dust blank fields and28SI/SY null outcome/adjudication fields remain exact. SV25/CH25/MN25/ON25 are evidence-locator labels,not a new prediction generation or a rewrite of similarly lettered historical commitments. No accuracy,readiness grade or confidence gain is claimed.
+
+Exact locators and access: [cohort25 index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_CHIEF_SYLVIA_MOGUNINNIN_EVIDENCE_INDEX.md). This source-known scope adds no new whole-source,ruby,residual,image-set,admission or independent validation credit. Earlier models,first bodies,scores and prospective missingness remain unchanged. Canonical receiving/publication is pending for this candidate; the full KonoSuba program continues.
+
+
+## Cohort26 — Aigis, the contest announcer and flower-giving sisters
+
+Aigis adds one scoped provisional generator with AG-R01–03, separate from its monograph. Foundations froze before six exact prompts; inputs froze before six original responses, and all firsts froze before receiving. Three dependent pairs concern bodily service cost, reachable help and valued social access. The same informed root authored the model, cases, responses and assessment; all contrasts were visible, with no external responder. Explicit cues and ordinary bargaining/politeness rivals limit discrimination. Unsupported cosmetic detail, exaggerated duration and blame displacement are retained. No regeneration, feedback repair, blind-source accuracy, independent grade or confidence gain follows. Three pairs do not complete the final nine-category battery; earlier scores and prospective missingness remain exact.
+
+Locators and source planes: [Aigis cohort26 index](../08%20Evidence%20and%20Indexes/KONOSUBA_AIGIS_EVIDENCE_INDEX.md). The source-known scope adds no blind-source accuracy, independent confidence gain or evaluator grade. Exact containing publication is pending at authorship.
+
+
+## Cohort 27 — generals, police officers and a distinct commander
+
+Beldia, Hans and Serena add separate provisional 3/3/4-rule models. Fifteen foundations froze before eighteen exact prompts; inputs froze before eighteen actual firsts, and all bodies froze before receiving. Nine dependent source-informed pairs were authored, answered and assessed by the same root with all contrasts and prior outputs visible. Strong cueing, generic planning/negotiation and near-scene resemblance limit discrimination. Unsupported guard deployment, invented fatigue, possible overstatement of agency and narrator audit leakage remain unchanged in original bodies. Capacity compliance is not a behavioral win. Serena SE-R02 has no dedicated isolated pair, and no subject completes the final nine-category battery. Earlier 34 models, four scores, Dust’s 14 blank fields and SI/SY’s 28 null fields remain exact; no independent accuracy, grade or confidence gain is claimed.
+
+Locators and source planes: [cohort 27 evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_BELDIA_HANS_SERENA_COHORT27_EVIDENCE_INDEX.md). All sources are known; no blind accuracy, independent grade or confidence gain. Exact containing publication is pending at authorship.
+
+
+## Cohort 28 source-bound receiving — 2026-10-24T02:34:13.712112+00:00
+
+Four initial provisional models have three eight-field candidates each. Twenty-four exact original firsts form twelve dependent source-informed pairs after foundation/input freezes. One informed root wrote all stages, with all opposing cases/prior bodies visible. MX-H02 does not isolate a contract effect; its B response escalates strike to kill. IG-H02-B invents an undisputed payment portion. Minor added details, cueing, generic rivals and pervasive analytic guardposts remain. Bodies are not regenerated or feedback-repaired. Word budgets and stipulated constraints are not behavioral success. No independent accuracy, grade, confidence gain or completed nine-category final battery. Existing 37 models, four scorecards and earlier blank/null fields remain exact.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ALDERP_MAXWELL_RAGCRAFT_COHORT28_EVIDENCE_INDEX.md). Exact containing publication is pending; full program remains open.
+
+
+## Cohort 29 bounded receiving — 2026-10-24T04:01:04.559905+00:00
+
+Two new provisional models each have four eight-field rules. Sixteen immutable source-informed firsts form eight dependent pairs after foundation/input freezes, all stages by the same informed root. BT-H02 omits an underprovided location; explicit-refusal transfer is unvalidated; BT-H04-A adds past dialogue; ZS-H03-A prematurely accepts and adds task/visibility details; ZS-H04 changes several variables. Strong cues, generic rivals and English methodological dialogue remain. Zero regeneration, repair, independent accuracy, grade or confidence gain; the nine-category final battery is incomplete.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_BARTON_BARBERA_ZERESCHILT_COHORT29_EVIDENCE_INDEX.md). Exact containing publication is pending; full program remains active.
+
+
+## Cohort 30 bounded receiving — 2026-10-24T05:35:03.079134+00:00
+
+Three separate four-rule candidates add 24 original firsts in twelve dependent pairs after foundation/input freezes. The same informed root authored and assessed every stage with all contrasts visible. LI-H02-A adds a current-pause explanation; CI-H02-B assumes male spectators; CI-H03-B attributes a protective reason and steps despite no; ER-H02-B turns unprovided timing into no urgent deadline; ER-H03 does not separate particularity from commitment; ER-H04-A extrapolates an initiating unapproved pledge. Cueing, generic rivals, overarticulate self-advocacy and English methodological prose remain. Original bodies are byte-exact, with zero regeneration/feedback repair and no independent accuracy, grade, confidence gain or completed nine-category battery.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_FANTASTIC_DAYS_COHORT30_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 31 bounded receiving — 2026-10-24T07:16:33.598838+00:00
+
+Five separately frozen PC models contain 13 rules in 3/2/3/2/3 sets, followed by 26 unchanged original firsts/13 dependent pairs. Same informed root, all source/contrasts visible, no external model or independent judge. Explicit permission, arithmetic, terms, willingness and device eligibility strongly cue generic responses. Overcandid Gilbert, prudent Chiho/Otohime and boundary-respecting Temiren may overcorrect source behavior. OT-H03-A motive extrapolation and 21 familiar-person/earlier-answer/injury wording remain. All 105–115 word bodies meeting 80–140 budget is format only, not accuracy, grade, confidence gain, Japanese voice or full nine-category battery.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_TRPG_REPLAY_COHORT31_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 32 individual receiving — 2026-10-24T09:20:49.568045+00:00
+
+The separately frozen unnamed-worker reconstruction has three asymmetric hypotheses and six unchanged original English firsts in three dependent pairs, all 102–107 words under an 80–140 format contract. Source and contrasts are visible to the same informed author; no external model or independent judge. H01-B other-mind assumption, H02-A unprovided run-demand and H03-B prior-instruction assurance remain, as do source echo and explanatory voice. H03-A supplies misleading framing without a literal false-claim demonstration. R03 ordinary transfer is weak; explicit moral, power and permission cues fit generic replies. No accuracy, grade, confidence gain, body repair or completed final nine-category battery.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MASK_CLIENTS_COHORT32_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 33 individual receiving — 2026-10-24T10:43:54.974512+00:00
+
+Karen Donnelly has three unequal provisional rules and six unchanged original firsts in three dependent pairs after separate foundation/input/body freezes. H01B adds an exhibition-ownership presupposition; H02B assigns a profitability assurance to an unprovided speaker; H03A blurs the disputed-fee roles. H02 approval in both conditions was explicitly permitted before generation; its probe concerns cost representation rather than a manufactured required cancellation. H03 is a weaker nonsexual analogue with generic fear and explicit cueing. No body repair, independent accuracy, grade, confidence gain or completed final nine-category battery follows.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_CONTEXP_CAST_COHORT33_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 34 individual receiving — 2026-10-24T12:23:53.695527+00:00
+
+Lucy and the forest Princess each have two provisional rules, with ten unchanged original English firsts in five dependent pairs after separate foundation/input/body freezes. The same informed root knows all contrasts and assesses its responses. Lucy’s archive responsibility is underbound. Princess originals add an initial mask, finitude implication, past conversation not given in H02, afternoon and a map-position transition. Possible carryover is unproved. Overt cues, generic gratitude/dignity/bargaining, source echoes and explanatory English remain rivals; no full-constraint-clean pair, repair, independent accuracy, grade, confidence gain, Japanese voice or completed final battery is claimed.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN11_CAST_COHORT34_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 35 bounded reported-cast receiving — 2026-10-24T13:11:58.197962+00:00
+
+No model,rule,input or first response is created at this scope. Two narrow named reports and one directly heard attribution choice warrant compact treatment without identifying a stable causal generator. All 55 entering model bodies and earlier original outputs remain exact. Existing final batteries and six distinct original Stage D successors remain owed; no synthetic success or independent validation is inferred.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN07_REPORTED_CAST_COHORT35_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 36 animal agency and reported sale — 2026-10-24T14:05:41.973035+00:00
+
+No new model,rule,input or first body is created. Observed ordinary animal responses and one mediated seller exchange earn two compact profiles without a differentiated individual generator. All55 entering models and earlier original outputs remain exact. Final batteries and six distinct original StageD successors remain owed; no independent accuracy,grade or confidence gain follows.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ZEL_COHORT36_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort37 Main13 cast and qualified neighboring agents — 2026-10-24T15:26:24.755654+00:00
+
+One Duke rule froze before exact inputs. Four actual immutable original English firsts/two dependent pairs preceded feedback. DK-A1 shelving taunt is absent the prompt and retained;pairA is not strict fully bound-body. PairB bodies respect current constraints but generic goal persistence/source cueing remain. Body compliance and mechanism isolation differ;no clean cause isolation,regeneration,independent accuracy,grade,confidence gain or final-battery credit.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN13_CAST_COHORT37_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort38 Perie and selected Dust06 roles — 2026-10-24T17:10:38.125614+00:00
+
+C38 disposition is one Tier2 monograph,two Tier1 profiles and four Tier0 role indexes. Clothing presentation,practical costume use,military utility,status,irritation and retaliation remain confounded;accurate retreats and reported takeover resist a padded brute-force rule. No new model,rule,exact input or diagnostic first was authored. Existing56 models and all earlier original first bodies remain exact. No independent accuracy,grade,confidence gain,Japanese/acoustic certification or final-battery credit follows.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_PERIE_COHORT38_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort39 Rouzeri,store owner and helmeted noble — 2026-10-24T19:06:19.622893+00:00
+
+Three one-rule foundations froze before exact inputs;twelve actual original firsts/six dependent pairs were emitted once and sealed before feedback. DGO-B1 imports upstairs from contrasting prompt plus unspecified ledger duration;HNO-A2 adds price marking and ambiguous audience absence. Originals remain exact. Four other pairs respect current body constraints,but no pair cleanly isolates cause against generic prudence,ownership,care,sentiment or source/prompt cues. No regeneration,rule change,independent accuracy,grade,confidence gain,voice or final-battery credit.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ROUZERI_STORE_NOBLE_COHORT39_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort40 Doreck, Gaibil, Bridol king and head butler — 2026-10-24T21:08:27.831290+00:00
+
+Three foundations/five rules froze before exact inputs. Twelve actual original Japanese-plus-English responses/six dependent pairs were authored once after actual input receiving and sealed before feedback. Doreck phase/means,butler authority/stakes and workload,and Gaibil reward/commission contrasts retain generic and bundled rivals. GAI-A1written-reading ambiguity,B1spatial topic andB2debt framing remain calibrated qualifications. Zero clean independent mechanism isolations,regenerations,post-first repairs,accuracy,grade,confidence gain,acoustic or final-battery credit.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CONT_CAST_COHORT40_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort41 — documentary makers, plants and encounter partners — 2026-10-24T22:38:34.409784+00:00
+
+Scientist monograph/model/two rules froze after17complete review pages plus2correction pages,before exact inputs. Four exact inputs/pre-first plan were received,then four direct original Japanese first bodies were authored once and sealed before feedback. Two dependent contrasts show directional compatibility only. A1public prototype ambiguity,A2unbound notification frame,B1effort-only branch andB2residual-two-hours issue remain;zero model/body repair,independent trials,character-mechanism isolation,scalar accuracy,grade,confidence gain,acoustic certification or final-battery credit.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_LAKE_DIARY_DINNER_COHORT41_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort42 — criminal trio and supporting roles — 2026-10-25T00:36:03.269045+00:00
+
+Cohort42authors no model, rule, exact input or first body: two Tier2monographs and seven Tier1profiles earn proportional responsibility. Current identity inference does not silently add support to frozen Lolisa/MASK/Luna/store-owner/noble models. All63models, rules, genuine originals and errors remain exact. No independent trials, scalar accuracy, confidence gain, grade, acoustic finding or final-battery completion follows.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CRIMINAL_TRIO_COHORT42_EVIDENCE_INDEX.md). Exact containing publication remains pending;the full program continues.
+
+
+## Cohort43 — Yorimichi 1 visitors and supporting cast — 2026-10-25T02:36:22.720524+00:00
+
+Ozuma’s foundations froze after 24 complete review pages, four corrective pages and an exact link/destination correction, before exact inputs. Four exact English prompts and a pre-first plan were received and frozen, then four direct original bodies were authored once and sealed before feedback. A1 adds unprovided door action; A1/A2 add agreement-role allocation; A2 may idealize fairness; B2’s precise moral ordering remains unvalidated. B1 retains the capability-to-credibility error. All originals and rules remain unchanged. Two dependent known-source contrasts confer no independent accuracy, grade, confidence gain or final-battery credit.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI01_VISITORS_COHORT43_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort44 — Yorimichi 2 cast and supporting roles — 2026-10-25T04:08:32.596571+00:00
+
+The dryad foundation received33 complete pages and4 corrective pages before freeze. Two exact English prompts and their pre-first plan were then received and frozen; two genuine bodies were authored directly once and sealed before feedback. A1 accepts an expired-bundle exchange and waits for the trader’s flask; A2 refuses living-plant removal and leaves its counteroffer unaccepted. No unambiguous material input violation was identified. Neatness, generic bargaining/protection rivals, conspicuous known-source cues and invented English scene details limit both bodies. One dependent pair adds no independent trial, accuracy, grade, confidence gain or final-battery credit. Originals, inputs and rule stay exact.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI02_CAST_COHORT44_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort45 — Yorimichi 3 individuals and supporting roles — 2026-10-25T07:34:24.234913+00:00
+
+C45 foundations21artifacts/45complete review-and-correction pages froze before six exact English inputs, which froze before six genuine once-authored originals and their pre-feedback seal. Three dependent same-root pairs are not independent trials or final StageD. SHU-A1 stops at spell preparation without completed cost; A2 is procedurally tidy. KIV-B2 questions without accepting a neutral offer canon never tested. KIV-C1 invents a three-coin offer; C2 preserves committed funds but proposes unprobed instruction and evokes an unrequired expense. All firsts/models/inputs remain exact after feedback; generic rivals and fluent boundary talk remain limits. Prior forecasts, scores,14Dust blanks and28SI/SY nulls are unchanged.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI03_CAST_COHORT45_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort46 — Yorimichi 4 individuals and source roles — 2026-10-25T10:26:04.006105+00:00
+
+C46 freezes twelve foundation bodies after39original+2complete correction pages, then eight exact English inputs after5original+1clarification pages, then eight genuine once-authored ordinal1 responses before feedback. Four dependent same-informed-root pairs test four narrow provisional rules without an independent generic run. Dark Stalker A2 adds an unprovided saw detail; B1 projects private intentions. Angie A2 negotiates more orderly than the source may warrant; cart B1 includes unbound payment wording. Both cart outputs attempt the lever, with no completed rescue or calibrated release threshold. Post-freeze source qualifications narrow meal/healing assertions while all47 core pins remain exact. No prompt, rule, first, diagnostic or old score is repaired.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI04_CAST_COHORT46_EVIDENCE_INDEX.md); [current post-freeze qualifications](../09%20Audits%20and%20Manifests/KONOSUBA_COHORT46_POST_FREEZE_SOURCE_QUALIFICATIONS_01.json). Exact containing publication is pending; the full program continues.
+
+
+## Cohort47 — Keele, early royal roles and supporting encounters — 2026-10-25T12:57:39.814894+00:00
+
+C47 freezes nine foundation bodies after twenty complete author-review pages and three correction pages; ten exact-input objects follow four full input pages and two possessive-copyedit review pages. Four genuine English ordinal1 originals are then authored once, sealed and actually received before feedback. Two dependent pairs vary recipient preference and curator approval. A2 adds an unrequested recipient-opinion warning; both card cases add an unrequested not-building-the-clock caution. A1's polished aphorism and narrator scaffolding weaken voice. Both card outputs choose the same name card, changing warrant/friction rather than demonstrating a different selected action. Generic butler, client obedience and prompt-following rivals remain sufficient. No original, rule, input, model or old score is repaired after feedback; no independent validation or final StageD credit follows.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT47_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort48 — MAIN16 dungeon cast and source-qualified supporting encounters — 2026-10-25T15:05:58.178067+00:00
+
+C48 freezes eight foundation objects after20full review pages/two precision pages,then ten exact-input objects after seven full pages/two clarification pages. Four genuine English ordinal-one originals are authored once,sealed and received before feedback. Two dependent informed-author pairs vary prior reassurance and recognizable voice in an explicit human rehearsal analogue. A changes warrant with coy pacing and limited action discrimination. Both Bcostumes stop; B2invents a prior loneliness explanation absent from its input,while both Bcases add unsupplied prior vocal states. Generic horror,ordinary performer/courtesy,prompt following and cross-pair contamination rivals remain. No original,model,rule,input or old score is repaired after feedback. No independent baseline,accuracy,grade,confidence gain,Japanese proof or final StageD credit follows.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT48_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort49 — final castle defenders and source-qualified command — 2026-10-25T16:49:44.123736+00:00
+
+C49 earns four Tier2monographs and two Tier1profiles,with no new reconstruction models,rules,scenario inputs or first outputs. Dense source description does not isolate generators from role,danger,presentation and information rivals. All71entering model bodies,old originals,prediction strings,outcomes,scores and adverse histories remain exact. Eris’s qualified tactical/resistance assessments remain forecasts,not performed alternate fights;MAIN16U010310 is Megumin’s forecast,explicitly tagged312. No known-source material becomes a pristine holdout or final StageD battery. The six separate principal/party/transfer successors remain owed.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT49_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort50 — incidental roles and supporting castle actors — 2026-10-25T18:26:58.080611+00:00
+
+C50 adds eighteen bounded profile passages and55 individual proportional dispositions, with no new models, rules, scenario inputs or original outputs. All71 model bodies and all prior original forecasts, outcomes, adverse findings, scores, blanks and nulls remain exact. Source-known returns do not become prospective holdouts; different focalizers do not become independent trials. The six distinct StageD successors and final battery remain separately owed. Existing adequate incidental homes remain sufficient without a forced generator or an immutable future ceiling.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT50_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## C51/C52 — retrospective consolidation without a new validation generation
+
+**Source class/admission phase:** already admitted artbook/fanbook components and TRPG tutorial, optional reference and supplied scenario material. The [C51](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT51_ART_REFERENCE_EVIDENCE_INDEX.md) and [C52](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT52_TRPG_REFERENCE_GUIDE_SCENARIO_EVIDENCE_INDEX.md) indexes own the scoped native returns and current findings. This appendix is authored after exposure and adds no forecast, scenario input, first response or adjudication.
+
+C51's Medusa owner and C52's newcomer, Okina, Boren and Metal Mōrā earn substantial source-bound monographs. Their concentrated agency does not by itself identify portable generators. Adviser endorsement and urgent need co-vary for the owner; tutorial construction rivals a newcomer trait model; expertise, resource protection and scenario role overlap for Okina; ambition and villain scripting overlap for Boren; a procedural control-state account explains the tank without human psychology. The smaller profiles retain supported local decisions without forced models or permanent ceilings.
+
+These are source-known retrospective observations in the same AI lineage. A repeated asset, a reprinted story, another focalizer or an unplayed branch is not a fresh independent trial. Core/Advanced optional rules are conditional capacities rather than main-novel predictions; reading successful endings does not execute a PC policy or obtain player consent. No new holdout, Gen06, fifth scorecard, independent accuracy, capability grade or confidence gain is credited.
+
+All71 entering model bodies, original forecasts, genuine ordinal-one outputs, scorecards and blank/null commitments remain exact. In particular, Gen03 K04's failure/retirement, Gen04 K03's adverse history and Gen05 J01's service-language failure remain unrepaired; Gen05 stays8C/6P/1F/3AMB/7NT at its original scope. YORI01 R1-K08 and DUST07 R1-E06 remain failures and MASK E08's disagreement remains recorded. The fourteen Dust natural-order future-outcome/adjudication blanks and other preserved blank pairs remain blank.
+
+The current precision records concern attribution, native/printed locators, translation and conditional rules. They do not write later knowledge into an earlier forecast or transform an analyst correction into a successful character response. New StageD successors for the four principals, party and transfer remain six distinct future responsibilities, followed by the final nine-category battery. Their evidence/hypothesis freeze, input freeze, actual first responses and later feedback must be separately attributable. This ledger uptake does not earn that later work's completion credit. The original prediction ledger remains wholly unchanged; this continuation alone receives the new appendix.

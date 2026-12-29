@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Annerose",
+      "answer": "Annerose would likely feel his forehead, ask softly how he feels and let him rest, checking on him again during the morning. Even if she suspects he wants her hand there a little longer, she seldom scolds him over things he tries to hide. At lunchtime I’d expect her to offer him something she’s made, bringing it to him if he still feels ill. Her concern is that he recover and eat. She’d speak to Reinhard by name, gently and affectionately.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic instructions included general operating guidance and workspace rules. Only the assigned packet, question and supplied character analysis informed the response.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_ANNEROSE.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched the supplied analysis for name variants, kinship and illness terms and read it in full, including household correction, food, nursing and address.",
+    "recall": "Recognized the title and names. No independent recollection of this episode or other unprovided events came to mind or informed the answer.",
+    "runtime": "Codex based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

@@ -10,7 +10,12 @@ source_lock: "GAKUMAS V2 Source Lock 1.0 + Saki AV registry 2026-08-14"
 governing_method: "GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md"
 governing_character_reading: "GKM_CORE_01_HANAMI_SAKI.md"
 created: "2026-08-14"
-status: "canonical completed Phase-3 Saki audiovisual baseline"
+status: canonical
+authority_note: "Authority quartet completed 2026-12-03 from this file's earlier free-text status: canonical completed Phase-3 Saki audiovisual baseline"
+supersedes:
+- series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_SAKI_AUDIOVISUAL_BASELINE_AND_REQUESTS.md
+superseded_by: []
+do_not_use_as_current_authority: false
 evidence_boundary: "direct inspection of supplied audio/video, exact Japanese ADV scripts, rendered staging, and derived signal metrics; no isolated vocal stems"
 ---
 

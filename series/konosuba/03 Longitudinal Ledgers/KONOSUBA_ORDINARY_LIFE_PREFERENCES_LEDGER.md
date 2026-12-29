@@ -1178,3 +1178,387 @@ All17new textual resources129P and28unique native images actually received and u
 | ID | Subjects / native route | Observation | Implication | Limit |
 |---|---|---|---|---|
 | M13EX-LD07 | Kazuma/Aqua/Megumin/Darkness and separately unnamed merchant/familiar adventurer/untagged audience in new bonus; retained Wiz/Vanir/Duke/Zereschilt/Sylphina/Yunyun/Chomusuke/EmperorZel/new Anraku girl and unnamed succubus keep exact actor/access planes; Luna specifically excluded from disguised tavern art; creator/promotion separate; MAIN13U021P11-38/57/60;Q08-Q15 | Shopping, cleaning, recreation, resource allocation, borrowed versus gifted money and Darkness's chosen configuration have explanatory value outside battle; the stone alone has an explicit cash transfer. | No funded potion, delivered cleaner, bandana price, refund settlement or other-person labor is invented from a request or coda. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 14 excluded-component received observations — 2026-10-19T19:19:44.536714+00:00
+
+All18new textual resources129P and29unique native images actually received and uncoded-sealed. Eight accepted principal members2691P remain exact with zero new principal-pass credit. New57P electronic bonus『少女の苗は無邪気に嗤う』,22P creator afterword and50other wrapper/contents/heading/credit slots. Cover/profile/montage/banners/decorative vacation art, Nerimaki's imagined contributor comic and NEXT15 keep separate planes. All2691retained principal base-textP across8complete units were actually re-received for current image/identity/agency/chronology precision; no fresh retained ruby/residual, whole-EPUB or independent validation claim. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;17selectedpremises/41shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M14EX-LD08 | Kazuma/Aqua/Megumin/Darkness/Yunyun/Komekko and the named humanoid seedling in new bonus; retained Nerimaki/Aigis/Mitsurugi/Serena-Celesdina/Wiz/Vanir/Dust/Bukkorori/Soketto/Funifura/Dodonko/Yuiyui/unnamed current chief and guild staff retain separate access/agency; Luna not identified by unlabelled art; creator/promotion separate; MAIN14U023P6/13-18/27/36/42/55;C4P624-631 | Watering, leftover fertilizer, safe-site inquiry and child food interest organize the bonus; the later garden planting is an attributed principal report. | Everyday care is substantive behavior; proposed adoption/name/office, safe habitat and eating remain uncompleted/unverified. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 15 excluded-component received observations — 2026-10-19T20:16:57.387976+00:00
+
+All19new textual resources108P/ruby/residuals and27unique native images actually received and uncoded-sealed. Seven accepted principal members3013P remain exact with zero new principal-pass credit. New57P electronic bonus『貴族スタイル』,14P creator afterword and37other notice/contents/heading/colophon/use slots. Current retained native precision recheck1088unique BASE-TEXTP across6of7units, with onlyPr44/Ep65complete; no fresh retained ruby/residual/C3whole-unit/whole-EPUB/independent reading claim. Cover/montage/main illustrations, anniversary composition, editorial profile, illustrator's note-drafting vignette, jacket biographies and NEXT16 retain distinct planes. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;12selectedpremises/36shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M15EX-LD07 | Kazuma/Darkness and unnamed noblewoman in new bonus; Aqua/Megumin/Yunyun/Iris have no new bonus choices. Retained Eris/Wiz/Vanir/Serena/Zereschilt/Aloerina/Claire/Rain/Chomusuke retain separate source phases and information; unjoined nun art stays unnamed; creator/contributor/promotion separate; MAIN15U021P19-29/49-57;Q16-Q18 | Kazuma anticipates a refined encounter and missed restaurant food. Darkness offers home cooking with costly ingredients and pouring; an ordinary shared-meal appeal matters after the prank. | Record actual preferences and future offers at their observed scale; no completed dinner, ingredient purchase, forgiveness or romance. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 16 excluded-component received observations — 2026-10-19T21:08:48.472817+00:00
+
+All18new textual resources121P/ruby/residuals and28unique native images actually received and uncoded-sealed. Ten accepted principal members2844P retain exact authority and zero new principal-pass credit. New60P electronic bonus『アクセルの街の名物女神』,21Pcreator afterword and40other notice/contents/heading/colophon/use slots. Current retained precision1395unique BASE-TEXTP acrossall10units: fourinterludes179P/final515P/epilogue29Pcomplete at base-text scope, four main chapters bounded. No fresh retained ruby/residual, full2844P/wholeEPUB/newprincipalpass or independent-reading claim. Cover/crop, contents, two montages, banners/profile, dependent contributor closet art, jacket biographies and NEXT17 keep their own planes. Counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;12selectedpremises/36shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M16EX-LD07 | New bonus Kazuma/Pierre/unknownmother/unnamedhelper/children/adultaudience/police/untaggedhouseholdvoice; Aqua/Darkness/Megumin/Iris/Yunyun have no directly identified new bonus choices. Retained Aqua/Anna/Chomusuke/Zel/Cecily/Mitsurugi/unnamedcompanions/Wiz/Vanir/unnamedvampire/minions/Serena/Zesta/D/M/Irisletter retain actual distinct source phases, knowledge and agency; creator/promotion separate.; MAIN16U023P1-60;retainedFinalP190-236;Q07/Q11/Q21 | Cooking water, childcare concern, dinner shopping, candy, public entertainment, tips and unpaid bar tab shape ordinary choices. Reported household benefit is not an observed treatment trial or completed financial remedy. | Keep reports, actual shopping, offered sweets, actual effect, future watching and unpaid liability separate; no invented amount or payment. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## Main 17 excluded-component received observations — 2026-10-19T21:47:19.613697+00:00
+
+All15 new textual resources71P/ruby/residuals and25 unique native images actually received and uncoded-sealed. Five accepted principal members2,608P retain exact authority and zero new principal-pass credit. There is no separate prose bonus:37Pcreator afterword includes a modal parallel-campaign synopsis and future threads;34other notice/contents/colophon/use slots. Current retained precision1,517unique BASE-TEXTP acrossallfiveunits: completeC1=591P/Ep=93P;C2=342P/C3=141P/final=350Pbounded. No fresh retainedruby/residual/all2,608P/wholeEPUB/newprincipalpass/independent claim. Cover/crop, two color compositions, promotional role montage, profiles/banners, closing contributor dedication, jacket biographies/blurb and edition text keep distinct source planes. These counts are not a global narrative denominator. Containing publication/full gate pending. [Reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_DEEP_READING.md), [decisions](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_LEDGER_APPEND_DECISIONS.json), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern uptake. Same informed root;9selectedpremises/27shortwrittenfragments are not a census, independent experiment or blind score. Original66/72/fourscores/Dust14blanks/SI-C01/SY-C01original28nulls exact.
+
+| ID | Subjects / native route | Observation | Implication | Limit |
+|---|---|---|---|---|
+| M17EX-LD07 | Creator/illustrator/readers/contributors and attributed parallel Iris/Aigis/Crimson-Demon/Axis/Axel actors; known retained Kazuma/Aqua/Megumin/Darkness/Yunyun/Eris/Mitsurugi/two unnamed companions/Pain/Nos/Logia/Mammon/unnamedgatekeeper/DemonKing/daughter, and externally supplied Wiz/Vanir/Dust/Assassin/DarkStalker resources. No direct new excluded bonus choices for Iris or Yunyun.; U016P23–27;EpP3–63/82–90 | Creator asks for the protagonist's rest; actual epilogue instead shows Kazuma seeking a comfortable escape and Eris defending her workplace, then choosing a particular gift. Ordinary routines, ongoing trips and future ceremony remain different. | A wished-for rest is not observed permanent peace. A place's physical accessibility does not supply another person's invitation or unrestricted visiting permission. | New bonus and separately typed profile/creator/promotion/edition images and paratext. Retained principal checks have zero new pass/event credit. Existing ledger prefixes, old forecasts and scorecards remain exact; partial and missing conditions preserved. |
+
+
+## VN-C01 — a shop, a project and an available exit
+Work, stock, market fit, capital, fees and rest shape Vanir's ordinary choices. MASKU011P23–43continuedcompany defeats paidexclusion; U015P456–475declinescourtjobwhile retainingfallback, thenP506–518newloss→departure to seek it. No acceptedappointment or completed dungeon is shown. Actual fees, private feeideas, offeredrewards and laterrevenue remain separate. Emotional appetite does not justify invented human domestic needs or an inexhaustible workforce.
+
+
+## WZ-C01 — stock, company and a later actual repurchase
+Wiz's shop effort is real despite recurrent loss. Useful function, market fit, sale, later stock loss and wanted shared work remain separate; ordinary money does not fully replace company. MAIN04C5P582–585 shows contested sacrifice and a replacement/help promise, while P635–636 explicitly shows Darkness holding repurchased gifts. Repurchase is actual by that later phase; the shopping scene, Kazuma's promised participation and final recipient handoff/approval remain unshown. This current precision does not rewrite frozen reports or scores.
+
+
+## CE-C01 — wanted company, charity and particular pleasures
+MAIN12 FinalP10's charity/drinking is her account; P13/P16–23 joins ordinary company, payment and lodging choices without making charity costless. Excitement about rare party work, curiosity and professional pride coexist with formal divine duties. CONTEXP01 U026 records actual leaflet pressure and a one-day recommitment, not a full hidden preference ranking. MAIN17 C3P355's desired heroic scene is her expressed taste. These preferences remain individual and context-sensitive.
+
+
+## DUST-COHORT06-C01 — wanted home, pleasures and exact resource directions
+
+Dust values ordinary Axel company, leisure and situated quiet without needing one constant noise preference. Particular care costs time, money, privacy and risk; mixed benefit remains. DUST07 U011P1092–1093 performs the sword loan and return request; U014P119 explicitly cancels defense debt while the separate guild payment is reported later. No sword/book return, final romance or universal debt settlement is shown. Merchant gift, entrusted allowance, provider fees, food for Faitifore and Leen-directed labor are distinct owner/payer/recipient states; gifts to others cannot be relabeled a clean Leen-specific transfer.
+
+
+## Komekko cohort07 source-informed consolidation — 2026-10-20T03:13:02.170207+00:00
+
+Source-known admitted EXP01/02 and MAIN05/11/14; eighteen actual image-prose pages and1,602bounded BASE member slots, not new whole-source/ruby/independent credit. The [Komekko index](../08%20Evidence%20and%20Indexes/KONOSUBA_KOMEKKO_EVIDENCE_INDEX.md) owns exact ranges/event joins; older entries remain historical at their original scopes.
+
+| Record | Acting subject and exact route | Current uptake | Limits |
+|---|---|---|---|
+| K07-OL01 | Komekko play/resources/care; EXP01IMG026-043/U018P435-439;EXP02U013/U023P565-620;MAIN05U020P230-241;MAIN14C1P272-284/C4P90-94 | Novel puzzles/riding, boredom, food scarcity anticipation, two distinct food offers, lunch/book giving, bedtime affection, tea service and rejected carrying task make ordinary life substantive. | Current plenty need not erase anticipation, fullness can reduce effort and particular generosity does not guarantee obedience. Reference song/appetite description is not a new dated hug, meal or trip. |
+
+
+## Hoost cohort08 source-informed consolidation — 2026-10-20T04:07:47.235077+00:00
+
+Source-known admitted EXP01/03: prior eighteen actually read integral image-prose pages reused,1,172unique EXP03 BASE slots/five members newly received, thirteen selected ledger rows/seven files. No fresh EXP01 pixel pass, whole-source/ruby/image/independent credit. [Hoost index](../08%20Evidence%20and%20Indexes/KONOSUBA_HOOST_EVIDENCE_INDEX.md) owns event joins and exact return scopes; previous entries remain historical.
+
+| Record | Acting subject and exact route | Current uptake | Limits |
+|---|---|---|---|
+| H08-OL01 | Hoost task-adjacent company/provision; EXP01IMG028-043 | Hunting, limits on shopping openly, food delivery before complete work, waiting, carried outing, irritation, company, relaxed formality and a finite farewell give ordinary interaction more than opponent function. | No invented favorite food, wealth, household schedule, romance or general employment pattern. Instrumental recruitment and particular care remain mixed; actual birds are removed, not consumed on-page. |
+
+
+## Cohort09 — entertainment has value without a full palace biography — 2026-10-20T06:09:56.297297+00:00
+
+Levi directly values entertainment/games and uses them to frame requests and commitment. Enjoyment, pride, national policy and particular attachment can coexist; neither pure statecraft nor unstoppable gambling compulsion accounts for refusal of new offensive exposure. His food, domestic work, private friendships and broader routine remain poorly observed. EXP03 siblings' seasonal-food/meat-income/crop concerns are source-local work preferences, not universal diets; Rod's actual juice gift differs from an enduring gift habit. MAIN10C4P25–98/139–197/247–284/C5P454–476;DUST04U014P119–131/223–264;EXP03U013P169–225/258–265/477–498.
+
+Known admitted-source retrospective consolidation; no new source admission, whole-source/ruby/image/independent-test credit. Exact earlier ledger bytes remain the prefix. Frozen forecasts, failures, scores and blank/null fields remain unchanged.
+
+
+## Cohort10 — work, family care and unsupported biography — 2026-10-20T06:58:02.053067+00:00
+
+Pierre's advertised paid act, finite sweets, prestige claim and attempted explanation provide a bounded occupational profile (MAIN16U023P14–50). The mother's specific resource request, stated child-care purpose and response to an absent seller give a narrow ordinary-life choice (P1–11); reported benefit is not an independently verified clinical mechanism. MAIN03 performer's farm succession is a relayed intention, not a completed job transition (U017P630–633). No favorite food, lasting gift habit, wealth or domestic mastery is invented.
+
+Nos's combat self-regulatory script does not supply a broader household routine or complete ordinary preference set. That asymmetry limits the Tier2 account and any future model; it does not erase the dense evidence in his observed encounter.
+
+Retrospective known-source consolidation; exact previous ledger bytes remain the prefix. No new whole-source/ruby/image/admission/independent-test credit or changed historical forecast, score or blank/null field.
+
+
+## Cohort11 — particular company and perceived real cost — 2026-10-20T08:11:12.082088+00:00
+
+Claire values Iris-related talk, shared company and indulgence, with observed low alcohol tolerance in distinct settings and self-acknowledged nightly attention. Those facts do not establish a universal physiological law, romantic assent or complete routine. Rain helps make tea, makes local taste/price comments and explicitly minds being overlooked; no enduring favorite or complete domestic expertise follows. MAIN11 C1P30–44/86–92; DUST03 U013P6–40/458–467/503–504/641–645; MASK U015P443–449.
+
+Rain's fee accountability, family means, salary penalty, reward interest and actual product purchase differ. MASK anticipated finance criticism and DUST03 recognized memory projection return to one episode. The dream-party expenditure costs Dust and is reported under Rain's unreal-cost belief; it is not an equal gift from her own purse or proved knowing appropriation. Seller safety/dependency claims are not independently verified product efficacy. MASK U015P118–137; DUST03 U013P367–377/501–513/667–739/898–913/U014P12–34; CONTEXP02 U013P141.
+
+Known admitted-source consolidation; prior ledger bytes remain the exact prefix. No new whole-source/ruby/image/admission/independent trial or changed frozen forecast, score, first body or blank/null field.
+
+
+## Luna cohort12 — own work, relief, pressure and boundaries — 2026-10-20T08:58:31.797980+00:00
+
+MASKU017P316-330 supplies Luna's own unpaid-overtime/no-leave account, sleep and household backlog, wish for time off and respectful adult company. Her exact duration is self-report. Her job buying remains is not a private hobby. Late drinking is a state, not proof of an invariant consumption pattern, favorite drink, private wealth or complete biography.
+
+P450-451 actual gratitude for cover work, P519 stated future paid cover, P523-541 company, embarrassment, curiosity and forecast opt-out retain different action stages. Continued company neither erases grievance nor proves consent to humiliation. YORI04U014P516 proposes post-work conversation without showing it completed. Guild-vault money remains institutional; a finite banquet does not become limitless hospitality. The monograph preserves these ordinary wants alongside public competence and coercion.
+
+
+## Cecily and Zesta cohort13 — scoped receiving; containing publication pending
+
+Cecily own food purchases/salary/hunger and longing for missed company appear in EXP02 image interludes; shared work, leisure play and product improvement matter independently of combat. She can acknowledge moral/image cost for one contemplated scheme and still take others bread. Zesta actual desire for casino play, food, entertainment, wanted company and escape coexist with particular devotional concern; dessert excuse DUST04U013224 obtains no food. No single choice fixes universal taste, private wealth, kinship or global goal weights. Profitable stock, offered commission, actual coach-fare bag, alleged refund and paid settlement remain different stages.
+
+
+## Cohort14 clergy and merchant bounded returns — 2026-10-20T11:12:02.861945+00:00
+
+Guide's guard duty, unwanted stay-behind outcome, own market-loss account and warmer response to a cash offer(MAIN16U016P92/113–122) give ordinary costs alongside devotional pleasure. Axel priest reports healing/meals; Arcanretia priest reports sole occupancy and strained subsistence(CONTEXP01U015P331;CONTEXP02U016P479). Chair negotiates funding, hosts workers/adviser and reportedly delivers the reward(MAIN08U013P231–239,U014P645–673,U016P503–509). Offers, reported delivery, visible money and acceptance stay distinct. No stable universal taste or ethical repair follows from one payment/meal/social occasion. See [event index](../08%20Evidence%20and%20Indexes/KONOSUBA_CLERGY_AND_MERCHANT_EVIDENCE_INDEX.md).
+
+
+## Cohort15 Leen, Keith and Taylor — 2026-10-20T13:11:28.160162+00:00
+
+Leen one continuing vegetable-stick snack is not a universal diet; MASK loan refusal/old debt is supported without exact repayment. DUST06P430–432 personal damage cost inhibits a throw. YORI04U014P371–385/P461–474 actual theater outing has Dust-treat condition and later fright/missed-benefit complaints, not a printed ticket bill or stable genre preference. Keith offers future drinks without an observed settlement; Taylor and Keith share worry about friend distance. CONTU012P1–16/U014P193 gives luxury/ceremony discomfort, not exact wealth or a diagnosis. Ordinary company, money, embarrassment and useful work matter without an invented complete taste hierarchy.
+
+[Leen event index](../08%20Evidence%20and%20Indexes/KONOSUBA_LEEN_EVIDENCE_INDEX.md), [Keith event index](../08%20Evidence%20and%20Indexes/KONOSUBA_KEITH_EVIDENCE_INDEX.md), [Taylor event index](../08%20Evidence%20and%20Indexes/KONOSUBA_TAYLOR_EVIDENCE_INDEX.md). These are actor-specific retrievals of shared known episodes, not new independent observations or a completed global census.
+
+
+## Cohort16 Lolisa, Rionor and Feit — 2026-10-20T14:52:18.145824+00:00
+
+Lolisa seeks customers,professional learning,chosen travel and a planned Elroad branch DUST04U012227; the branch is not already opened. Rionor wants company,experience and freedom; actual travel CONTU01528 differs from proposed registration/priesthood41 and conditional marriage51. Feit chooses grooming/lap contact CONTU01072-81,ground-level walking U011461-466,a picture book actually bought496,and shares the smaller cookie435-437. These finite ordinary choices matter alongside exceptional feats. A planned career,current gift or offered payment is not a completed life outcome or settled account.
+
+Individual retrieval: [Lolisa](../08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_EVIDENCE_INDEX.md),[Rionor](../08%20Evidence%20and%20Indexes/KONOSUBA_RIONOR_EVIDENCE_INDEX.md),[Feit](../08%20Evidence%20and%20Indexes/KONOSUBA_FEIT_EVIDENCE_INDEX.md). Shared [native provenance](../08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_ROYAL_DRAGON_NATIVE_PROVENANCE_01.json). Exact containing publication remains pending; full program continues.
+
+
+## Cohort17 Wolbach and Chomusuke — 2026-10-20T16:06:56.617701+00:00
+
+Wolbach values hot-spring treatment/reward,conversation,company and finite help. EXP03IMG033-035 actual gift/eating differ from an offered permanent role; her invitation is declined at destination and actual separation follows. IMG035 subordinate separation is qualified at036 as temporary. Chomusuke’s food,rest,touch and warm-basin entry MAIN09F852-854 deserve attention alongside power lore. MAIN16I1 headbutt18 and belly refusal23 coexist. EXP03U020610-611 limp-creature report/food-water question remains unanswered and does not alone diagnose neglect,illness or magical drain.
+
+Individual [Wolbach](../08%20Evidence%20and%20Indexes/KONOSUBA_WOLBACH_EVIDENCE_INDEX.md) and [Chomusuke](../08%20Evidence%20and%20Indexes/KONOSUBA_CHOMUSUKE_EVIDENCE_INDEX.md) indices; [shared provenance](../08%20Evidence%20and%20Indexes/KONOSUBA_WOLBACH_CHOMUSUKE_NATIVE_PROVENANCE_01.json). Exact containing publication pending; full program active.
+
+
+## Cohort18 Sena and Arnes — 2026-10-20T17:14:33.263380+00:00
+
+Sena makes/brings tea,closes a cold door MAIN04C1P96,offers a useful tool and publicly thanks others; sparse leisure/history stays unknown. Her partner-question limit MAIN03C1P255 is not a romantic invitation or exact age. Arnes’s visit,waiting,naming,finite300kactual payment EXP02U023P68-76 and later refund grievance matter alongside combat. No personal loan is printed. Megumin’s retaining the bag343 is not a fulfilled transfer,refund or Arnes’s gift. Sparse recreation outside pursuit is a gap rather than an appearance-based ceiling.
+
+
+## Cohort19 Rex, Sophie and Terry — attributable update
+
+Information gathering,cage driving,work/recruitment,planned celebration,travel preparation,familiar guild drinks and a name correction earn ordinary-life attention (R06-R10/R18-R22,T02). Half-bounty and celebration proposals are not completed transfers/membership. Megumin reports giving the eventual bounty and remaining funds; no exact counted shares. Her unasked wish for a meal does not become Rex’s refusal. Private biography,tastes,finances and all teammates’ reasons remain open.
+
+Known EXP03/CONTEXP02 BASE returns only:1,556 distinct context slots/six members/two native objects,including blanks,other actors,reports and hypotheses; no fresh whole-source,ruby/image,admission,independent decision,accuracy or confidence credit. Current claims route to `CR-SECONDARY-COHORT19-001` and the shared crew index/provenance; exact containing publication remains pending.
+
+
+## Cohort20 — individual village peers and attributed writer correction
+
+Funifura's reported hair-tie gift, current replacement offer, lunch/walk invitations and actual staff handover distinguish offered, valued and completed stages. Dodonko's conversational initiative, reported sword-hero aspiration and medicine work supply different ordinary concerns. Untagged restaurant orders do not fix either girl's enduring food preference; birthday promise is not a completed later gathering.
+
+Nerimaki's actual service/news bargain and future-proprietor claim support work and aspiration, not current ownership or novel authorship. Aigis requests milk and labels a fragment payment; Nerimaki returns with milk, and Kazuma eventually receives it. Provider/requester/payer/recipient and claimed price/account settlement remain distinct. No complete household budget or hidden service is inferred. [village-peer index](../08%20Evidence%20and%20Indexes/KONOSUBA_VILLAGE_PEERS_EVIDENCE_INDEX.md)
+
+
+## C20-CR04 — apparent potion effect and actor attribution
+
+The earlier medicine work phrase must not be read as Dodonko household/occupational medical labor. The farewell exchange reports apparent efficacy of Megumin-made potion, with a contextual speaker assignment; it does not show Dodonko making it. Arue/Megumin ingredient work, Funifura family concern, the patient report and later gifts remain different activities. The [medicine-attribution erratum](../08%20Evidence%20and%20Indexes/KONOSUBA_VILLAGE_PEERS_MEDICINE_ATTRIBUTION_ERRATUM_01.md) supplies the current qualification. No career or unshown treatment is added.
+
+
+## Cohort21 — separate agency, conditional models and attributed revision
+
+Arue values writing, presentation and a particular gift; her reported week of work and actual distress differ from an independently audited schedule or quality judgment. Soketto's wooden-sword purchase is a particular preference, while Bukkorori's claimed routine remains surveillance testimony. His imposed cafe bill, later own lunch offer, scarce funds, no-money-help clause, sleeping and proposed ice-watching are different stages; no whole budget or performed leisure day is supplied. The [individual A/S/B/I index](../08%20Evidence%20and%20Indexes/KONOSUBA_ARUE_SOKETTO_BUKKORORI_EVIDENCE_INDEX.md) retains ordinary life alongside battle and coercion.
+
+The shoe-shop father has a bounded profile in the character-state ledger: his own welcome/work role and care promise are distinct from the sleeping son and from later unobserved care. Only one shop qualifies its foremost status. The transfer operator actually receives a silver bag and casts, while prior price explanation and full settlement remain different access. Arue's grandfather buying a childhood fashion patch is her report, not a watched magical gift. These three occurrence/profile records do not establish three final unique-person increments.
+
+
+## Cohort22 — Mitsurugi and separately bounded companions
+
+Mitsurugi's [ordinary-life evidence](../08%20Evidence%20and%20Indexes/KONOSUBA_MITSURUGI_COMPANIONS_EVIDENCE_INDEX.md) includes shopping manners reported by a shopkeeper, actual Gram-related payment, ring offering, a received crafted gift, recognition needs and limited lodging accounts. DUST01 has a five-million demand, agreement, bag received/estimated over five million, map/key handover and a goddess-connection rationale. It does not show an audited fortune, every recurring expense or the completed sword retrieval. A high sentimental value for a unique gift is not automatically financial ignorance.
+
+MAIN06 Aqua gives elaborate napkin origami as thanks for the ring; both men visibly admire the craft and Mitsurugi states an intention to treasure it. This is real artistic competence and a reciprocal gift, not returning his object or a worthless-scrap test. It does not establish engagement or long-term preservation. Shared seating competition, praise, head pats and adjacent noisy lodging cannot be divided into individual companion tastes by alternating dialogue. The attempted hostile dream is never delivered; apparent drunken deep sleep gives no assent to a night visit. Favorite food, broad recreation and continuing income remain unknown. Two compact profiles retain the women's own commitment and later relief without inventing a daily-life biography.
+
+
+## Cohort23: household resources, craft work and concrete pupil use
+
+[cohort23 individual index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_PARENTS_TEACHER_EVIDENCE_INDEX.md) YY03/YY04/YY10/YY13 and HY03-HY09 keep scarce table money, one available tea variety, shared gifts, debt/remittances, reported craft work and the mother's material-gathering plan distinct. A request for best tea is not a rich tea inventory or stable favorite. A future300million claim is not received cash; a mansion is not disposable funds. Megumin's prediction about extra money is not a watched purchase, and no complete family accounts establish one exclusive cause of debt.
+
+Pucchin's practical magic/economic teaching, actual potion rewards, confiscated pudding and concrete recipe/material help coexist with theatrical preference. A potion promised for an answer is not receipt in the same window; the stated patient need is not a watched patient or completed cure. Chekera's clothing work, the cafe menu, blacksmith trade, potion interview and diner work are separately indexed discovery leads with identity and later-outcome gaps. No payment, final employment result, extra family connection, stable food taste or new compact profile is inferred from the occurrence alone.
+
+
+## Cohort24 — Crimson village work and staff, source-known scope
+
+Robe stock, dyeing, mana-fiber production, inherited durable clothesline, menus, rush service and paid seasonal harvest retain practical work outside battles. The artisan taste for dramatic large weapons coexists with reported smallware/niche armor adaptation; no observed purchase or measured private wealth. Farm Megumin own 4,000 Eris differs from exact Yunyun pay, future rehire and permanent income. Commercial presentation is not proof every proprietor shares customers private taste (CC01-CC07,BS01-BS03,CA01-CA02,DI01-FA03).
+
+Exact locators and access: [cohort24 index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_TRADES_STAFF_EVIDENCE_INDEX.md). The shared known-source union is 1,149 BASE slots/7 text members/4 text objects, including context, blanks, other actors and rejected joins; no fresh whole-source, ruby, residual, image-set, admission or independent validation credit. Earlier models, scores, firsts and prospective missingness remain unchanged. Canonical receiving is complete for this candidate only; exact containing publication/full program remain pending.
+
+
+## Cohort25 — chief, Sylvia, trial machine and castle courier
+
+Chief family-letter/reception evidence does not supply routine administrative choices or a taste inventory. Sylvia's dress,body modification and personal interest appear during an operation; no household budget or leisure distribution is established. Moguninnin maintenance/waiting states are not unprovided human preferences. The courier's reviewed choices remain operational. Sparse ordinary-life dimensions are recorded as gaps rather than filled by commander,scientist,parent,robot or guard stereotypes.
+
+Exact locators and access: [cohort25 index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_CHIEF_SYLVIA_MOGUNINNIN_EVIDENCE_INDEX.md). This source-known scope adds no new whole-source,ruby,residual,image-set,admission or independent validation credit. Earlier models,first bodies,scores and prospective missingness remain unchanged. Canonical receiving/publication is pending for this candidate; the full KonoSuba program continues.
+
+
+## Cohort26 — Aigis, the contest announcer and flower-giving sisters
+
+Aigis recalls daily waxing, offers milk it does not consume, transfers a body fragment, objects to scraping and chooses continued spectatorship after net release. Composition, price and prepaid lodging remain self-reports; no unlimited budget or blanket body-access permission follows. The lake-freezing/fishing story concerns another reported villager rather than Aigis own hobby. The sisters report pooled allowance and a purchase, while only the elder own gift is directly transferred. No checkout or altar delivery is watched (AG26-09–10,20,33–35).
+
+Locators and source planes: [Aigis cohort26 index](../08%20Evidence%20and%20Indexes/KONOSUBA_AIGIS_EVIDENCE_INDEX.md). The source-known scope adds no blind-source accuracy, independent confidence gain or evaluator grade. Exact containing publication is pending at authorship.
+
+
+## Cohort 27 — generals, police officers and a distinct commander
+
+Beldia’s household upkeep comes through a projected past; head-forgetting in a bath is the Demon King’s report. Hans’s appetite and contaminated stores are attributed conduct, not a full leisure profile. Serena’s tobacco, hotel/meal costs, piecework and digging challenge a generic inability-to-work account; some work is diary report and some directly narrated. Aloerina states a specific domestic ideal without an actual partner or pregnancy; Lolierina’s source shows connection-seeking rather than those same preferences. The commander reports former dog ownership and bodily losses. Shared trade, bandages or a helmet do not join unidentified actors, and later reimbursement does not erase earlier debt (BE27-07–09; HA27-11–12; SE27-02, 05–07; AO27-02; LO27-02–03; DU27-01–02).
+
+Locators and source planes: [cohort 27 evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_BELDIA_HANS_SERENA_COHORT27_EVIDENCE_INDEX.md). All sources are known; no blind accuracy, independent grade or confidence gain. Exact containing publication is pending at authorship.
+
+
+## Cohort 28 source-bound receiving — 2026-10-24T02:34:13.712112+00:00
+
+Ordinary evidence includes Alderp's hosted consumption/mirror maintenance/resented guest costs, Maxwell's work-and-reward seeking, Ragcraft's attributed applications/promotions/work grievance, and Ignis's bereavement, night disturbance, family mementos and camera wish. Hagen's staffing complaint and practical scheduling are his own work. Guard childhood play is Darkness recollection/reinterpretation. Unevidenced preferences remain unknown: no invented hobbies, home or food preferences pad these subjects. Marines's competitive self-presentation does not override her stopping request.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ALDERP_MAXWELL_RAGCRAFT_COHORT28_EVIDENCE_INDEX.md). Exact containing publication is pending; full program remains open.
+
+
+## Cohort 29 bounded receiving — 2026-10-24T04:01:04.559905+00:00
+
+Barton has fieldwork, books, public reception, preferred creatures and a particular hoped-for relationship, with no complete household or university job invented. Zereschilt sweeps, prepares tea, minds the shop, seeks mediation and wants an outing; volunteered watch and imposed replacement differ. Sylphina's play, blanket, picnic, food-sharing, gifts and reported school routine matter independently of rescue. Barbera's own daily routine remains sparsely accessible through others' accounts.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_BARTON_BARBERA_ZERESCHILT_COHORT29_EVIDENCE_INDEX.md). Exact containing publication is pending; full program remains active.
+
+
+## Cohort 30 bounded receiving — 2026-10-24T05:35:03.079134+00:00
+
+Lia's singing joy, particular plush and chosen company coexist with repeated room neglect and an unapproved donation promise. Cielo mediates, prepares and clears rubble, enjoys performing and objects to a masculine label without denying strength. Erika wants visibility, offers a free favor, seeks costume resources and remains attached to the actual trio. Charlie's hallway sleep and fan interest and Daniel's castle, images and reemployment wish do not supply complete independent routines. Their Tier2 monographs leave that ordinary-life breadth open rather than inventing it.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_FANTASTIC_DAYS_COHORT30_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 31 bounded receiving — 2026-10-24T07:16:33.598838+00:00
+
+Replay ordinary evidence includes money, upkeep, comfort, bedding, drinking intentions, milk, odor and a wanted home.2700 KE Chiho→Otohime transfer and 800 KE communication scrolls are actual; continued borrowing/doubt remain. Gilbert/Chiho Economy versus Otohime/Temiren Suite is bounded; 21 individual comfort level is not separately certified. Powerless jewels become decorations, not actual powered baths. Welcome/bath pleasure is narrated; future Banquet, hunt and completed dragon memorial are not performed.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_TRPG_REPLAY_COHORT31_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 32 individual receiving — 2026-10-24T09:20:49.568045+00:00
+
+Brad wants the visible chest and needs rest; Vanir retirement/marriage claim is attributed rather than a completed life plan. Rosary long-prayed necklace and offered loan matter without a shown transfer or household budget. The leader values a costly gift and cast-off skin, while the small worker owns a photo book and welcomes a signature. Their wages, profit shares and domestic routines are not supplied. MAIN02 checkout requests a stated fee and shows a wallet, not a literal separate transfer receipt; later revenue sharing is a reported arrangement.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MASK_CLIENTS_COHORT32_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 33 individual receiving — 2026-10-24T10:43:54.974512+00:00
+
+Reception, tea/snacks, clothing, finance work and piece-rate pay give Karen material interests outside combat, without a complete household routine or balance sheet. Darkness's attachment to her mother's dress defeats a simple poverty inference. The inn woman values a saved snack and business reputation while seeking extra labor. Beat and Clarice seek a practical first party; the wanted opportunity belongs also to Yunyun. Crane's unilateral money note does not establish the young wife's assent. Reported employee refusal is not personally witnessed Karen policy.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_CONTEXP_CAST_COHORT33_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 34 individual receiving — 2026-10-24T12:23:53.695527+00:00
+
+Lucy’s credited gratitude extends to a wish that Regina remain available to other unfairly treated people. Her gift/rejection grievance and brother’s alleged loss stay testimony without a fabricated romance or exact accounts. The Princess invokes companionship, remembered possessions and care, alongside nutrient dependence and self-preserving offers; these claims neither prove universal kindness nor erase agency. A separate banquet noble’s favorite mushroom-stuffed dish is an ordinary preference, with no join to the count. The modern archive exercise underbinds administrative responsibility.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN11_CAST_COHORT34_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 35 bounded reported-cast receiving — 2026-10-24T13:11:58.197962+00:00
+
+The correction speaker’s local choice is to distinguish the actor of a reported blow and ask for continued recall. This does not establish a general preference, temperament or routine. Dust’s claim that he sought patronage from an older Eris believer shows an attempt; no accepted arrangement, payment or elder’s own preference is supplied.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN07_REPORTED_CAST_COHORT35_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 36 animal agency and reported sale — 2026-10-24T14:05:41.973035+00:00
+
+Zel’s actual approach to Vanir,curling sleep and proximity to Chomusuke support bounded relations without certified humanlike motives. Warmth remains a hedged cause. Early coop requests and helper reports differ from the later visible finished coop. A feeding assignment or souvenir offer is not its completed performance.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ZEL_COHORT36_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort37 Main13 cast and qualified neighboring agents — 2026-10-24T15:26:24.755654+00:00
+
+Duke alone drinking and actual paid drinks coexist with ambition;gambling/trivia settlement is Aqua report. Garden watering,grasp,smiles and private reply retain dependent own agency without invented inner plan. Seller stock,terms,sale interest and cash transfer are finite;return request has no printed acceptance. No whole lifestyle or durable sales policy is supplied.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN13_CAST_COHORT37_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort38 Perie and selected Dust06 roles — 2026-10-24T17:10:38.125614+00:00
+
+Perie explicitly likes the dress;doubt about taste,anger and narrated discouragement do not license a private embarrassment motive. Returning with a jacket is actual,but its cause is Rionor/Dust explanation. Guild patrons force alcohol before her later barrel demand/shared drinking;reported Cure and quoted rebuke remain reported. Waitress recommends a large popular meal/dessert and acknowledges price before actual plate service;no printed payment,commission motive or independently verified popularity is added.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_PERIE_COHORT38_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort39 Rouzeri,store owner and helmeted noble — 2026-10-24T19:06:19.622893+00:00
+
+Owner late-wife/shared-work account explains a valued store without inventing her private wishes. Helmet trade,actual sales,necklace provision and explicit free spear use/disposal keep their different terms. Noble associated-object value is explicit in own viewpoint;one-day loan proposed by Dust is accepted with no-cleaning request and substitute face cover. Rouzeri tolerable army life and outsider concern are her reasons,without a salary claim or complete biography.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ROUZERI_STORE_NOBLE_COHORT39_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort40 Doreck, Gaibil, Bridol king and head butler — 2026-10-24T21:08:27.831290+00:00
+
+Doreck own marriage preference, jealous reward and changed request coexist with care for Gaibil. Gaibil reminders about rest/medicine and professional pride do not erase instrumental envy or coercion. King paperwork/hospitality and butler breaks/desired work relief have direct versus inferred warrants. Older driver,bookseller,food guard and maids retain bounded individual choices without invented households or completed futures.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CONT_CAST_COHORT40_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort41 — documentary makers, plants and encounter partners — 2026-10-24T22:38:34.409784+00:00
+
+Scientist games,toys,bonus preference,alcohol and clothesline repurposing distinguish actual interests from universal inability to work. Dust02writer selectively protects games/reading and plans a break without an observed completed holiday. Roadside plant private appetite and proposed photosynthesis have bounded warrants;lake resource control is not a complete private biography. Dinner guest story request and conversational repair do not become a verified financial or romantic project.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_LAKE_DIARY_DINNER_COHORT41_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort42 — criminal trio and supporting roles — 2026-10-25T00:36:03.269045+00:00
+
+Child birthday gift is actually returned; chief printed collection and money, road maker craft pride, worker cleaning/occupational aspiration, Luna unrealized spa wish, store owner lunch/stock and couple hospitality retain ordinary life. Necklace adjustment offered/refused and deferred payment are distinct. Craft does not establish paid bakery identity; barn does not establish farming; no complete private routine manufactured.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CRIMINAL_TRIO_COHORT42_EVIDENCE_INDEX.md). Exact containing publication remains pending;the full program continues.
+
+
+## Cohort43 — Yorimichi 1 visitors and supporting cast — 2026-10-25T02:36:22.720524+00:00
+
+Ozuma protects a paid informant’s unhurried meal and helps before a bargain; Megumi refuses one frog dish and explains her name. Akyua supplies hospitality and prayer without borrowing Aqua’s biography. The veteran wants quiet beer/snacks and gives peanuts before accepting a contest. Pickles’s guitar, garden and drink preferences are mediated/corroborated reports, not newly watched past activity. Eibram’s staff suspicion, diary privacy and family question matter alongside the haunting.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI01_VISITORS_COHORT43_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort44 — Yorimichi 2 cast and supporting roles — 2026-10-25T04:08:32.596571+00:00
+
+Siegwald’s recovery, offered milk, play with Chomusuke, sleep, garment bedding and separation behavior receive an individual account with state/comfort rivals. The mother waits and carries Aqua despite protest; final care arrangements remain open. The dryad wants usable water and rejects damage to dependents. At dinner the waiter gives actual tickets, a male noble supplies food and an unjoined woman permits take-home; these acts do not all belong to the host. Ice-cream service, cake-worker conversation and poultry/egg supply retain their separate ordinary-life roles.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI02_CAST_COHORT44_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort45 — Yorimichi 3 individuals and supporting roles — 2026-10-25T07:34:24.234913+00:00
+
+Liliantine's preferred teacher, volcano question, notes/applause and narrated academic gainsU018118–127/210–217/316–318 give ordinary learning agency without a fight or royal function. Enjoying fiction and copying poses coexist; no private dismissal interview is shown. The veteran wants to test restored mobilityU020665 and expands the practical exchange671–679, with no unlimited purse or prior consent. The foreman actually recognizes useful work and increases pay528–539. Melvirei's growth outstrips successive containersU018274/327/348–350; human reluctance and information suppression contribute to confinement.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI03_CAST_COHORT45_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort46 — Yorimichi 4 individuals and source roles — 2026-10-25T10:26:04.006105+00:00
+
+The retired professionals actually eat togetherU01474-89/151-156 and value a peaceful morning. U014121 compares restaurant price with a week pension, without an itemized paid bill, payer, exact pension debit or balance. Dark Stalker later pressured bottle-takingU018342-350 is contrary evidence to universal noninterference. The familiar worker combines wages/business, fandom, fear, failed recruitment and promised reward. Anna mediated adventure/doll/story interests and the printed author creditU018675 support ordinary agency without witnessing writing. The YORI01 doll customer asks for sleep; an alleged apology intention does not remove disturbance or prove a remedy.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_YORIMICHI04_CAST_COHORT46_EVIDENCE_INDEX.md); [current post-freeze qualifications](../09%20Audits%20and%20Manifests/KONOSUBA_COHORT46_POST_FREEZE_SOURCE_QUALIFICATIONS_01.json). Exact containing publication is pending; the full program continues.
+
+
+## Cohort47 — Keele, early royal roles and supporting encounters — 2026-10-25T12:57:39.814894+00:00
+
+Keele's sparse room, arranged remains and reported property do not establish a full personal diet or monetary valuation MAIN02U015. Heidel actually brings coffee MAIN11U012154/182 and tea/door service412, while future transactions156-160 and proposed vase/clothing changes148/152 remain unperformed. Aqua's one retained snow sprite MAIN02U014346-366 has a reportedly assigned but unsupplied name; refrigeration/shaved-ice hopes are not achieved business and its diet remains unknown. Family hospital laughter is Aqua's report MAIN01U01363, not a complete relative roster or verified private feelings.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT47_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort48 — MAIN16 dungeon cast and source-qualified supporting encounters — 2026-10-25T15:05:58.178067+00:00
+
+Tea is actually drunk in the vampire room496/503. Tomato farming498/502 is proposed,not performed; the personally worn ring is offered537-538,declined539,and only then described as precious since life540. Its donor and history remain unknown. Stella remembers patient mapping149 and lost food/barrier means170-174; party supplies are actually bought227,without an itemized fivefold bill or witnessed safe return. Vanir clothes-giver story73 remains a reported gift/bereavement,not verified romance. Summoned devils complain about work/domain duties456-458; those offstage routines are testimony. Amaryllis fear preference328 and pet-search account325 are attributed,not quantitative diet or witnessed care.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT48_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort49 — final castle defenders and source-qualified command — 2026-10-25T16:49:44.123736+00:00
+
+Pain’s conditional drain-talk affinity493 is not a performed social routine. Mammon’s ordered last tea is coercive hospitality,not an independently shown taste;his bonus246 is promised,not paid. The king cherishes a handkerchief reportedly made by his daughter103 and recounts managerial trouble277–279,but no domestic scene or full financial ethic is supplied. The daughter’s reported craft and military reputation do not reveal her own everyday goals. Missing ordinary-life evidence limits all six;no fabricated leisure,household,age or family history fills it.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT49_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort50 — incidental roles and supporting castle actors — 2026-10-25T18:26:58.080611+00:00
+
+The unseen guard's safe-job expectation, reported pet and unperformed leave request supply ordinary concerns without a watched feeding routine. The farmer wants to water his field but participates in an inducement pretext. The festival child names foregone spending; the butcher defends business reputation. Refrigerator use is Cecily report, principal tulips a student report and family craft/potion outcomes participant accounts. No name, age, gender, exact budget, private household or stable habit is invented where the source does not supply it.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT50_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## C51/C52 — work, food, money and situated everyday wishes
+
+**Source class/phase:** retrospective consolidation of admitted art-reference fiction, tutorial guide and unplayed TRPG scenarios. [C51](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT51_ART_REFERENCE_EVIDENCE_INDEX.md) and [C52](../08%20Evidence%20and%20Indexes/KONOSUBA_COHORT52_TRPG_REFERENCE_GUIDE_SCENARIO_EVIDENCE_INDEX.md) preserve component and branch boundaries.
+
+| Subject | Ordinary-life evidence | What remains unearned |
+| --- | --- | --- |
+| Medusa owner, FAN-MEM S097–099 | A dungeon enterprise, resource conservation, recruitment of advice, note-taking and a surprising sanitation question make work and infrastructure visible. | The ending supplies a frightened wish to quit, not an enacted retirement or settled future home. Family, routine pleasures and a secure venture's spending priorities remain unknown. |
+| Water supplier and restaurant woman, FAN-MEM S110–111 | A jar-filling service, a request, thanks and an attributed career account occur in an ordinary work setting. | The report is not a full employment history; usefulness does not establish every motive, payment or a universal generosity preference. No restaurant-family join is made. |
+| Core newcomer, S255–262 | The text separates a500-Eris guide offer,1000-Eris registration cost and3000Eris possessed. Shared lunch is not subsidized; the newcomer enjoys the new card and sword and accepts novice cooperation. | No paid guide fee, precise food preference, romance, later earnings or completed quest is shown. The card's in-world fields do not reveal their values to the reader. |
+| Okina, CORE S303–305/S312 | Three-a.m. work, a secret productive grove, loaned tools, a reported failed tourism offer, tasting deducted from settlement and a later breakfast offer reveal different transaction terms. | The offered breakfast at his cost is distinct from chargeable tasting. Neither meal nor final payment is completed by reading the script. Back trouble and apparent age do not supply a diagnosis. |
+| Boren, ADV S298–310 | Years of excavation, desired recognition, claimed future office and unwanted marriage proposals are supplied. | Labor is not evidence of considerate partnership; desired marriage does not establish consent. Family, leisure and conduct toward freely consenting equals remain largely unavailable. |
+| Four captive women, ADV S305–306 | Their own refusal, equipment need, questions and conditional aid survive the imposed setting. | The scene does not provide their usual hobbies, a chosen domestic arrangement or permission to treat them as rewards. |
+
+Main04's illustrated wishes and their Cheers recomposition remain attributed imagined preferences. Megumin's thousand-floor dungeon is inside that wish, not an existing building or performed expedition. A static fantasy image does not by itself establish a stable daily routine. Optional sample lifepaths and unselected origin-table relatives remain prompts rather than new family biographies; class labels cannot fill personal blanks. The autonomous tank has functional history and conditions, without supplied food, leisure, affect or friendship preferences. Missing material stays missing instead of being completed by human analogy.

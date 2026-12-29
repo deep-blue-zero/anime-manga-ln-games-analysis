@@ -1,0 +1,610 @@
+{
+  "source_code": "Y3V05",
+  "source_language": "Japanese",
+  "source_filename": "Classroom of the Elite - Year 3 - Volume 05 [Japanese].epub",
+  "source_boundary": "Y3V05",
+  "status": "complete_local_read",
+  "extraction": {
+    "extractor_version": "COTE-Y3-EPUB-1.5-V05",
+    "source_sha256": "752a9c73c8ff981936506fcad46c904ae0bcd6c153bf4f20afd6d84dfaee9678",
+    "source_bytes": 11772999,
+    "normalized_sha256": "6c16d3e461962ad42aab95d268953c9864d98d473ec77f7f907ca4dad0514fe5",
+    "normalization": "UTF-8 LF; nonempty p/h1-h4/li/figcaption in OPF spine order; trim boundary whitespace; replace CR/LF/tab runs with one space; ruby rt/rp excluded from base text; rb and ruby base retained; one inline gaiji restored from a visually verified image-name mapping because its alt attribute is empty (Kushida first character); glyph occurrences excluded from illustration numbering; original XHTML retained in EPUB; no invented print page numbers",
+    "paragraphs": 3793,
+    "characters": 145547,
+    "spines": [
+      {
+        "spine": 1,
+        "member": "item/xhtml/p-cover.xhtml",
+        "raw_sha256": "e94a0071de739bf5c9138a4857b0400def9feaba9010b6d99a6fc95633e500c5",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 2,
+        "member": "item/xhtml/p-fmatter-001.xhtml",
+        "raw_sha256": "598b65f2f7790806e862340d8fe8b559219b126ab510ea539851a9c2400ac9f8",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 3,
+        "member": "item/xhtml/p-fmatter-002.xhtml",
+        "raw_sha256": "452926437dc1d33592a844c5d41b8ceecd5497f9c3574ae432d6f39ad1246ec2",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 4,
+        "member": "item/xhtml/p-fmatter-003.xhtml",
+        "raw_sha256": "56c257b4e2664053de28602a37971873537c9ce2a71a8d2b964c8c88adb1be85",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 5,
+        "member": "item/xhtml/p-fmatter-004.xhtml",
+        "raw_sha256": "3bbdff0db5ce84c7e34f9f5a3d641a9e26a550c4628c30fb6c2b61f70d02bca5",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 6,
+        "member": "item/xhtml/p-fmatter-005.xhtml",
+        "raw_sha256": "889e9d2050d9d4bfd569a6804b77bdcd0be25cebf6eacbfe52df5dfe18ef80cb",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 7,
+        "member": "item/xhtml/p-titlepage.xhtml",
+        "raw_sha256": "8488e6b0d15584ccedd48f46cd5ca4f2b3bc5d61f35c30bd57d22f741ccffb13",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 8,
+        "member": "item/xhtml/p-caution.xhtml",
+        "raw_sha256": "366ec6261e0cb5668d44f7f02d25615d9ad59d7e84d49bae7fa78d41f12f51e8",
+        "paragraphs": 3,
+        "characters": 112
+      },
+      {
+        "spine": 9,
+        "member": "item/xhtml/p-toc-001.xhtml",
+        "raw_sha256": "585277963e6535779382e00b1b40cab54a30e1cce73970f3306bdc0a2218f30e",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 10,
+        "member": "item/xhtml/p-toc-002.xhtml",
+        "raw_sha256": "1adb79cc9296a05591f5c0d6d986023035e9e499ef7da8ce24675b9a4ac5f27e",
+        "paragraphs": 9,
+        "characters": 67
+      },
+      {
+        "spine": 11,
+        "member": "item/xhtml/p-001.xhtml",
+        "raw_sha256": "417531d16a495130b80766db74d2272ec065397f4ca826d615b64dbad9c1e14a",
+        "paragraphs": 60,
+        "characters": 1840
+      },
+      {
+        "spine": 12,
+        "member": "item/xhtml/p-002.xhtml",
+        "raw_sha256": "b35be474d8d9352ad2a18c39efe226844cae9cea56ad5589a7a0da5087389578",
+        "paragraphs": 1012,
+        "characters": 36489
+      },
+      {
+        "spine": 13,
+        "member": "item/xhtml/p-003.xhtml",
+        "raw_sha256": "d0cf73ff92c1db85fd5222391354b4b3dc8215cc95a176aa3558430cba7d8cca",
+        "paragraphs": 396,
+        "characters": 15388
+      },
+      {
+        "spine": 14,
+        "member": "item/xhtml/p-004.xhtml",
+        "raw_sha256": "994652eb3af8628c68fda960a75b495c331415e0cbcc892a1b970ce8f1218505",
+        "paragraphs": 320,
+        "characters": 11227
+      },
+      {
+        "spine": 15,
+        "member": "item/xhtml/p-005.xhtml",
+        "raw_sha256": "c962b9d3133cd9b7367116168fa3352a4ed1f713436c9e68535610737e58713c",
+        "paragraphs": 529,
+        "characters": 22863
+      },
+      {
+        "spine": 16,
+        "member": "item/xhtml/p-006.xhtml",
+        "raw_sha256": "1c3445bba458913ace10cbeadbad1cbb434f24aa72c54ed2c7b05e590c08c3b2",
+        "paragraphs": 923,
+        "characters": 32097
+      },
+      {
+        "spine": 17,
+        "member": "item/xhtml/p-007.xhtml",
+        "raw_sha256": "66b00cf012d2582a9792a8d643de845ea89c6c252cf744f761ae141fff389886",
+        "paragraphs": 294,
+        "characters": 15073
+      },
+      {
+        "spine": 18,
+        "member": "item/xhtml/p-008.xhtml",
+        "raw_sha256": "b732caf64daacad4f7d6c816f9195a0a1f33ec5b1666df221a8f66e899ba0edf",
+        "paragraphs": 215,
+        "characters": 9066
+      },
+      {
+        "spine": 19,
+        "member": "item/xhtml/p-009.xhtml",
+        "raw_sha256": "0cb8b26550eb47e491cfeaac9e207544b3e2408295e3ebdf64ffbf8ffdcdbbc3",
+        "paragraphs": 11,
+        "characters": 874
+      },
+      {
+        "spine": 20,
+        "member": "item/xhtml/p-010.xhtml",
+        "raw_sha256": "a4214a36263594e10f54a1fc3142d6f05c524f102cd42981f838e05a00542cf7",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 21,
+        "member": "item/xhtml/p-011.xhtml",
+        "raw_sha256": "604b4c53f70777d8202179e477d65915ac83bdf0c45333f7d93499f1d0e4c11f",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 22,
+        "member": "item/xhtml/p-012.xhtml",
+        "raw_sha256": "d49d7932b6ae1a4f5e22cd0aba5fe78adf3938834b0bad3d2e2a0e378babdc17",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 23,
+        "member": "item/xhtml/p-013.xhtml",
+        "raw_sha256": "e106ad2773ea5c0ccea42b47803d10231e6c8b36992bc2e6e5ce0bf0ed23dd15",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 24,
+        "member": "item/xhtml/p-014.xhtml",
+        "raw_sha256": "fdd321ff60fd87915dec666c7b40ae4253ddf76cbd5abf81179d0c318cf6f72c",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 25,
+        "member": "item/xhtml/p-015.xhtml",
+        "raw_sha256": "b71dfd78472dabdaf7df4e8a0ca7060b03c637b9e5786f620a411544af1f0fc3",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 26,
+        "member": "item/xhtml/p-allcover-001.xhtml",
+        "raw_sha256": "99037d724d9651b76402ac9bd5883c1880c7a40a7c8940b2b23c4d252d8211f6",
+        "paragraphs": 0,
+        "characters": 0
+      },
+      {
+        "spine": 27,
+        "member": "item/xhtml/p-colophon.xhtml",
+        "raw_sha256": "7ac6572d12704385eb3d379d91f2fa64cf66baf78e90f6b4a246bbc7a29c1593",
+        "paragraphs": 18,
+        "characters": 274
+      },
+      {
+        "spine": 28,
+        "member": "item/xhtml/p-colophon2.xhtml",
+        "raw_sha256": "03b4d3cf82b9ffd7b32454cf231f198ba4825ff7b87e1e6ea673cf0e4eb1e0f8",
+        "paragraphs": 3,
+        "characters": 177
+      },
+      {
+        "spine": 29,
+        "member": "item/xhtml/p-bookwalker.xhtml",
+        "raw_sha256": "12ce2faa0b241d25f0e74460a97709c2d03e6d1cc595f0f9cd5487c6295baf09",
+        "paragraphs": 0,
+        "characters": 0
+      }
+    ],
+    "images": [
+      {
+        "locator": "COTE:Y3V05:ill-01",
+        "spine": 1,
+        "after_paragraph": 0,
+        "member": "item/image/cover.jpg",
+        "bytes": 835577,
+        "sha256": "07c0570ea612b89185b37b00904751ddb6ffe4fdc1b3a0bcbfe8087f44e3b6e9",
+        "local_file": "image-cover.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-02",
+        "spine": 2,
+        "after_paragraph": 0,
+        "member": "item/image/kuchie-001.jpg",
+        "bytes": 820173,
+        "sha256": "64f42884deb2b1b90c2468ed5f591bf6314fd391d53748be8b4fb77b977a36d8",
+        "local_file": "image-kuchie-001.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-03",
+        "spine": 3,
+        "after_paragraph": 0,
+        "member": "item/image/kuchie-002.jpg",
+        "bytes": 772465,
+        "sha256": "4cc5d2cee32f1ac66f0a368d4a52305a968c97d16f4ded64031f52458d38f366",
+        "local_file": "image-kuchie-002.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-04",
+        "spine": 4,
+        "after_paragraph": 0,
+        "member": "item/image/kuchie-003.jpg",
+        "bytes": 658078,
+        "sha256": "1e7338aac7e7c321e6add690d6b57e3c8d68747e1a779fccd3ef84e74e7d28a1",
+        "local_file": "image-kuchie-003.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-05",
+        "spine": 5,
+        "after_paragraph": 0,
+        "member": "item/image/kuchie-004.jpg",
+        "bytes": 690645,
+        "sha256": "5bb7cba9f1519561ccd01f8a709cc870d64af771b5003523d3ae8774de6d6359",
+        "local_file": "image-kuchie-004.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-06",
+        "spine": 6,
+        "after_paragraph": 0,
+        "member": "item/image/kuchie-005.jpg",
+        "bytes": 320520,
+        "sha256": "89b40fe712892db3cd9d1ba706266553bc4717e8e88324c274334c9c0cecc241",
+        "local_file": "image-kuchie-005.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-07",
+        "spine": 7,
+        "after_paragraph": 0,
+        "member": "item/image/titlepage.jpg",
+        "bytes": 174389,
+        "sha256": "27973e3b71d1373dcb1100c5fb682ce8ac0d652e85f7369704559700dae7bd8d",
+        "local_file": "image-titlepage.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-08",
+        "spine": 9,
+        "after_paragraph": 0,
+        "member": "item/image/toc-001.jpg",
+        "bytes": 321484,
+        "sha256": "eaf2edf8ecb66a03718882a2ce4344f3d0bce3ed240b0bdabca31f7d20884254",
+        "local_file": "image-toc-001.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-09",
+        "spine": 12,
+        "after_paragraph": 272,
+        "member": "item/image/p037.jpg",
+        "bytes": 327818,
+        "sha256": "e4a0b208950c0e082e8d2e3ed0905f0cdab11ce61ecf6b06293900facb6ee749",
+        "local_file": "image-p037.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-10",
+        "spine": 12,
+        "after_paragraph": 688,
+        "member": "item/image/p068.jpg",
+        "bytes": 459333,
+        "sha256": "c5716dd385a3f1bd84b4be5482c18c33c25bb957a314fc02ae0732dbddc49f92",
+        "local_file": "image-p068.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-11",
+        "spine": 13,
+        "after_paragraph": 306,
+        "member": "item/image/p119.jpg",
+        "bytes": 384229,
+        "sha256": "a6576ae0acc0a1f1e95ee6b0b2562d17e015de333dcb9730a174ded4b1eafa59",
+        "local_file": "image-p119.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-12",
+        "spine": 14,
+        "after_paragraph": 86,
+        "member": "item/image/p134.jpg",
+        "bytes": 403066,
+        "sha256": "8ef695d3a353e498acaf382bf31b7066d163535c3acc171b53d848e1ebb2c17c",
+        "local_file": "image-p134.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-13",
+        "spine": 14,
+        "after_paragraph": 214,
+        "member": "item/image/p145.jpg",
+        "bytes": 490265,
+        "sha256": "97d7c9ceb50e466bcd4134c613092c88783e44069b7e0ed7e3d26530fb308654",
+        "local_file": "image-p145.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-14",
+        "spine": 15,
+        "after_paragraph": 146,
+        "member": "item/image/p167.jpg",
+        "bytes": 480667,
+        "sha256": "889f393a9c24286b93afde1b87e21598e8e7cb4cb7e41b99fb6cec9e774f60aa",
+        "local_file": "image-p167.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-15",
+        "spine": 15,
+        "after_paragraph": 276,
+        "member": "item/image/p179.jpg",
+        "bytes": 418029,
+        "sha256": "4a37002678058c978db646c014c3d5478c10da4d6a41249fd9431ca39fdd40f2",
+        "local_file": "image-p179.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-16",
+        "spine": 16,
+        "after_paragraph": 167,
+        "member": "item/image/p215.jpg",
+        "bytes": 409180,
+        "sha256": "7cf9aab794e5051577064e989938ec580f4c41ae06f242807ef156da67bba9dc",
+        "local_file": "image-p215.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-17",
+        "spine": 16,
+        "after_paragraph": 680,
+        "member": "item/image/p253.jpg",
+        "bytes": 385743,
+        "sha256": "bf259d7365fbb8dda252b909db9804c3a6dad7870f31c8143762bcc4f1adbef4",
+        "local_file": "image-p253.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-18",
+        "spine": 18,
+        "after_paragraph": 115,
+        "member": "item/image/p311.jpg",
+        "bytes": 416229,
+        "sha256": "0f1168fe79d8ad7d6775e3897915e3c632677cce00fdbf51d1ccaa01e03ff742",
+        "local_file": "image-p311.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-19",
+        "spine": 20,
+        "after_paragraph": 0,
+        "member": "item/image/p324.jpg",
+        "bytes": 696213,
+        "sha256": "f622dd9cd67aecb573a7385b4e1384e3a01027fc7edc11c9e82c335e5d82c5ea",
+        "local_file": "image-p324.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-20",
+        "spine": 21,
+        "after_paragraph": 0,
+        "member": "item/image/p325.jpg",
+        "bytes": 653685,
+        "sha256": "768c74007916c6036013ef4bd27ec7fa00f6222729dd9be64c1236d3a9f79725",
+        "local_file": "image-p325.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-21",
+        "spine": 22,
+        "after_paragraph": 0,
+        "member": "item/image/p326.jpg",
+        "bytes": 597803,
+        "sha256": "0a90050f86b68cdeac731a75152a434d5685d33a11ecc73f04772f2b97068fb3",
+        "local_file": "image-p326.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-22",
+        "spine": 23,
+        "after_paragraph": 0,
+        "member": "item/image/p327.jpg",
+        "bytes": 549029,
+        "sha256": "a55b65bc74b3f34139f8c738df97423aac7524f4d052da85766446f5ee168bf9",
+        "local_file": "image-p327.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-23",
+        "spine": 24,
+        "after_paragraph": 0,
+        "member": "item/image/obi01.jpg",
+        "bytes": 330262,
+        "sha256": "a7d3ecd01f725075fe7fb380a594c3af79a8f841aba41a5ff4a1e29b8f3028f0",
+        "local_file": "image-obi01.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-24",
+        "spine": 25,
+        "after_paragraph": 0,
+        "member": "item/image/obi02.jpg",
+        "bytes": 406309,
+        "sha256": "3d6ef497da3670dec13f8bd4b9aa7fe36c032c42ce89d2655a0e6efb318dfaaf",
+        "local_file": "image-obi02.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-25",
+        "spine": 26,
+        "after_paragraph": 0,
+        "member": "item/image/allcover-001.jpg",
+        "bytes": 421926,
+        "sha256": "e099113a92503645210dcdddf66ab2d9895a5b015fdf002a4a6587fe059de921",
+        "local_file": "image-allcover-001.jpg"
+      },
+      {
+        "locator": "COTE:Y3V05:ill-26",
+        "spine": 29,
+        "after_paragraph": 0,
+        "member": "item/image/i-bookwalker.jpg",
+        "bytes": 342205,
+        "sha256": "7cd722f5a19b77ac2c3b9e336a39ecc9803b7a4263dd236f4e8253f15adf2a4a",
+        "local_file": "image-i-bookwalker.jpg"
+      }
+    ],
+    "glyphs": [
+      {
+        "spine": 12,
+        "paragraph": 545,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 12,
+        "paragraph": 545,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 12,
+        "paragraph": 561,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 13,
+        "paragraph": 13,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 13,
+        "paragraph": 15,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 13,
+        "paragraph": 74,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 13,
+        "paragraph": 79,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 13,
+        "paragraph": 82,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 13,
+        "paragraph": 95,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 13,
+        "paragraph": 100,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 13,
+        "paragraph": 121,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 13,
+        "paragraph": 131,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 13,
+        "paragraph": 132,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 13,
+        "paragraph": 253,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 13,
+        "paragraph": 255,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      },
+      {
+        "spine": 13,
+        "paragraph": 255,
+        "member": "item/image/gaiji-0001.png",
+        "source_alt": "",
+        "visual_transcription": "櫛",
+        "sha256": "012d2b8672ffac3f3b9f5f6f8461c3701bd3373f2a424083444bf219d3934128"
+      }
+    ],
+    "anomalies": [],
+    "extraction_script_sha256": "68538e6645200333d1a0eb40f140a74102ed9299563015de810d61b752811050"
+  },
+  "read_chunks": 12,
+  "all_chunks_read": true,
+  "read_chunk_sha256": [
+    "b92e5992b4325aa081798d1accef4a0c0d223e44fb7f14600acc2034576aedd2",
+    "a561f8da578740736ff645404790911b36aef5159a79a43f109bb27447911e0d",
+    "21e553cab3a923c35596628ce79b703e9161b381676b166af8de161a5c7f7d76",
+    "ed0d358dfaafa5ef8ece509a7a4b8dff18e546b1b04ebcf53a2dfd5eb6e946ed",
+    "9aa4169365822ed61d0cbcf1e9c770d29bc6e3dfe1ab204925077062d06d94e6",
+    "0b4ba5319e963e0525d162f5203e67ea3560ea6644e82e1bc665c0c70ba8fa1f",
+    "f75dff505fb2a06bdd3379cfb938e53cbe8c439a9f79afee803507106fc1157d",
+    "946c7910b0529abcca57239702f90dad9288bb7ec04081bb42ae0e264cb0deb8",
+    "c3a08c2e5a72773ed02065ecdbaf56a7cd91b66bd98a5a6110c19c7903604942",
+    "030801d762335f5110f58cd55eed3ff4b4027aa76743bd6bb7d9b47798710b5d",
+    "a22fa3153cc66b5c4d96faf1747699d3d005c9a05d5c0de2165343efda03aeb6",
+    "1e970c1eee49c79b4004a2960d2419a09469e19695726a6bc8948c19686d1c6e"
+  ],
+  "artwork_occurrences": 26,
+  "glyph_occurrences": 16,
+  "distinct_glyph_assets": 1,
+  "source_media_included": false,
+  "next_source_read": false
+}

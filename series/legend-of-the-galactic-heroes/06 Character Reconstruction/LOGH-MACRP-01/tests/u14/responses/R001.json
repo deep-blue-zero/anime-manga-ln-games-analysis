@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Andrew Fork",
+      "answer": "That reading explains little. Although Cazellnu addresses Lobos, Fork himself restates the concern that supplies could reach Iserlohn and still fail to reach those who need them farther on. He understands the objection and dismisses the risk as too slight to change course, consistent with his treatment of other challenges to the offensive. His private confidence is harder to judge. I cannot establish what specific precaution he proposes or whether he offers one at all.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent detached respondent. General operating and workspace instructions were automatically visible. Only the assigned packet informed the analysis.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_FORK.md"
+    ],
+    "inspection": "Read both instructions and question in full. Searched the single supplied analysis for the subject, name variants, interlocutors and location, and closely read it in full, including the invasion conduct and attribution limits.",
+    "recall": "Recognized the work and names. No independent recollection of the exchange or unprovided events came to mind or informed the answer.",
+    "runtime": "Codex based on GPT-6 as identified in session instructions. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

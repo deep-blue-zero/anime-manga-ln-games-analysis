@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "Annerose",
+      "answer": "Annerose would likely commend standing by a smaller friend, then gently but plainly withhold approval for what followed the apology. When Kircheis offered his life for Reinhard, she insisted that both come home and care for each other. She might ask what the friend actually needed once the taunting stopped. Making another child cry for an audience was a hurt inflicted in the friend’s name. She might encourage a quiet apology and a visit to the friend. The exact remedy is less certain than her concern for both children.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    },
+    {
+      "slot": "Yang",
+      "answer": "Yang would likely credit the intervention and ask, mildly, what the last imitation accomplished. He often lets Julian think through a question, and he himself stopped short of taking power after defeating the coup. Once the taunts ended, the teenager had no further claim to punish anyone. By then the pupil facing a laughing crowd needed someone to step in. Yang might leave the teenager to work out how to stop classmates repeating the joke, perhaps suggesting a private apology. He’d be firmer about stopping than about prescribing amends.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind respondent. General operating instructions, workspace instructions and the isolated assignment were visible automatically. Only the question and supplied analyses informed the judgments.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analyses for names and variants, humiliation, teasing, protection and related conduct. Read selected passages closely on Annerose’s family counsel and withdrawal, Yang’s relationship with Julian, his speech, humor and restraint, and the comparative character assessments. Did not read every analysis in full.",
+    "recall": "I recognized the title and character names. No separate memory of this incident or an answer came to mind. No unprovided events informed the judgments.",
+    "runtime": "Codex, described as based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "basis": "f53a5702b7db74d860274797366ea22f5317ebcc",
+  "files": {
+    "A1": [
+      "series/yuru-camp/05 Full-Series Synthesis/02_SHIMA_RIN_CHARACTER_VOICE_SOLITUDE_AND_RELATIONSHIPS.md"
+    ],
+    "A2": [
+      "series/attack-on-titan/04 Specialist Synthesis/AOT_08_LEVI_ERWIN_HANGE_COMMAND_SACRIFICE_AND_SUCCESSION.md",
+      "series/attack-on-titan/02 Sequential Readings/AOT_V20_DEEP_READING.md"
+    ],
+    "A3": [
+      "series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_CHOKO_GRANDMOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md"
+    ],
+    "B1": [
+      "series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_YUINA_TV_E01-E12_CHARACTER_MONOGRAPH.md"
+    ],
+    "B2": [
+      "series/attack-on-titan/04 Specialist Synthesis/AOT_08_LEVI_ERWIN_HANGE_COMMAND_SACRIFICE_AND_SUCCESSION.md",
+      "series/attack-on-titan/02 Sequential Readings/AOT_V32_DEEP_READING.md",
+      "series/attack-on-titan/02 Sequential Readings/AOT_V33_DEEP_READING.md"
+    ],
+    "C2": [
+      "series/86-eighty-six/V2 Analysis/04 Evidence and Indexes/Character Modeling Reference/86_FIDO_CHARACTER_REFERENCE_PROFILE.md"
+    ],
+    "C3": [
+      "series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE_ORDINARY_LIFE_DRAFT.md"
+    ],
+    "D2": [
+      "series/blue-archive/04 Specialist Synthesis/Character Monographs/BLUE_ARCHIVE_UI_CHARACTER_MONOGRAPH.md"
+    ],
+    "S": [
+      "series/blue-archive/03 Longitudinal Ledgers/BLUE_ARCHIVE_SENSEI_ROLE_AND_ETHICS_LEDGER.md",
+      "series/blue-archive/02 Sequential Readings/MAIN/VOLUME_001_対策委員会編/BLUE_ARCHIVE_MAIN_V001_C001_E005_DEEP_READING.md",
+      "series/blue-archive/02 Sequential Readings/MAIN/VOLUME_003_エデン条約編/BLUE_ARCHIVE_MAIN_V003_C004_E007_DEEP_READING.md",
+      "series/blue-archive/02 Sequential Readings/MAIN/VOLUME_003_エデン条約編/BLUE_ARCHIVE_MAIN_V003_C004_E019_DEEP_READING.md"
+    ]
+  },
+  "schema": "pactrih/eligibility-replication/v1",
+  "purpose": "Nonnumerical sufficiency comparison only. No assessment or publication authority.",
+  "rule_paths": {
+    "path": "studies/pactrih-ethical-topology/methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md",
+    "Indigo": "f53a5702b7db74d860274797366ea22f5317ebcc",
+    "Silver and Teal": "df72643376be1759050a56876c50c598aa5b6162",
+    "Elm and Ash (SHA-256)": "8d3b27101217c2a4cc50cd2cae78b97364afb6f47e90e9953c64e5296d524b52"
+  },
+  "sha256": {
+    "series/86-eighty-six/V2 Analysis/04 Evidence and Indexes/Character Modeling Reference/86_FIDO_CHARACTER_REFERENCE_PROFILE.md": "541d2a5828cd0108dca254bc6ecdc9e25c31b9ad6e06ad80f2a3f032d8869643",
+    "series/attack-on-titan/02 Sequential Readings/AOT_V20_DEEP_READING.md": "50298fcae1d82b29ebe76d140d5a81d02d7edf51c42d0b5b2e09f8402fb70841",
+    "series/attack-on-titan/02 Sequential Readings/AOT_V32_DEEP_READING.md": "12166cda88f65df55608d7eb0eaa7d332b9c80e8d26dc643ecdb4381579b269a",
+    "series/attack-on-titan/02 Sequential Readings/AOT_V33_DEEP_READING.md": "fa72a548031b811b6ded1ad9bf17009d479440b0d30b237b9a2cbfb4931f591b",
+    "series/attack-on-titan/04 Specialist Synthesis/AOT_08_LEVI_ERWIN_HANGE_COMMAND_SACRIFICE_AND_SUCCESSION.md": "7c5616dfb9503e50d84d64720d1aeb7d2b6e6b9e4d7369c7ab7ed4d6470ca73d",
+    "series/blue-archive/02 Sequential Readings/MAIN/VOLUME_001_対策委員会編/BLUE_ARCHIVE_MAIN_V001_C001_E005_DEEP_READING.md": "757aa2c0f7163a4262bdf7243e9ebae79660acf3541fb1c9aad46b796f9cf7c8",
+    "series/blue-archive/02 Sequential Readings/MAIN/VOLUME_003_エデン条約編/BLUE_ARCHIVE_MAIN_V003_C004_E007_DEEP_READING.md": "dea7f9c0f09ad6dbf0102122cf5780513b3cdc1d6c3b8a707493acb8685c62c6",
+    "series/blue-archive/02 Sequential Readings/MAIN/VOLUME_003_エデン条約編/BLUE_ARCHIVE_MAIN_V003_C004_E019_DEEP_READING.md": "3725608c44c59f4e8137e8dbcb2354caeb155a6a371a5601e38668d6830a37a3",
+    "series/blue-archive/03 Longitudinal Ledgers/BLUE_ARCHIVE_SENSEI_ROLE_AND_ETHICS_LEDGER.md": "99dd00dd3e978dadd4f175df27649c04e40079f3a8ff08b8d0855690bf5ca6f2",
+    "series/blue-archive/04 Specialist Synthesis/Character Monographs/BLUE_ARCHIVE_UI_CHARACTER_MONOGRAPH.md": "47d9e9a4033de8d0a2213bd5ff49dc604a8a96e9668a523be7f68970c8e38919",
+    "series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE_ORDINARY_LIFE_DRAFT.md": "4b15a4f6c4d842c5bce54ca7c4cd9cadf8d0f08795217188a8fc9f72cef1e86d",
+    "series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_CHOKO_GRANDMOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md": "db1d1ce385dac2d3f4ef1410e447f9f08e85f7f60ad52ccd2cade59465375bda",
+    "series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_YUINA_TV_E01-E12_CHARACTER_MONOGRAPH.md": "f0862123cf03462202655c4ea2c7a16f70b0d755554cefbf25d6083af26b8612",
+    "series/yuru-camp/05 Full-Series Synthesis/02_SHIMA_RIN_CHARACTER_VOICE_SOLITUDE_AND_RELATIONSHIPS.md": "7e7ecd3041937eab3f486a3225a8bb17d09a43e9efc6711149206c9d35d25447"
+  },
+  "subjects": {
+    "A1": "Shima Rin, manga through V19",
+    "A2": "Erwin Smith, Survey Corps command",
+    "A3": "Choko’s grandmother, at home E07–10",
+    "B1": "Akagi Yuina, TV apprentice E01–12",
+    "B2": "Hange Zoë, command arc",
+    "C2": "Fido, reference scope",
+    "C3": "Fujita Kotone, own Dear through 037",
+    "D2": "Ui, monograph textual routes",
+    "S": "Sensei, authored MAIN"
+  }
+}

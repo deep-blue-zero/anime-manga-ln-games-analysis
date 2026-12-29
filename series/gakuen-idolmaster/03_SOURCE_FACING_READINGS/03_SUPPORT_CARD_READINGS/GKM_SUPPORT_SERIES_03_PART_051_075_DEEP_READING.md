@@ -3,7 +3,7 @@ series: GKM
 artifact_type: deep_reading
 scope: SUPPORT_SERIES_03_PART_051_075
 generation: V2
-status: canonical
+status: superseded
 source_boundary: GAKUMAS V2 Source Lock 1.0 — analysis bundle support_series_3_part_051-075.dialogue.txt; 75 unique support-card scripts / 1,494 messages, covering story_0051 through story_0075 inclusive (25 three-part support stories)
 source_lock: GAKUMAS V2 Source Lock 1.0
 source_commit: 00d150a069a3ffa723a1ff264752ba242024caad
@@ -12,12 +12,17 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-24'
+version: '1.2'
+revised: '2026-12-03 — Manifest 41 scoped support reception'
+revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao with a pronoun method note (GKM-SAA-013/031); REVISE (qualified) of the §26 'age-near family' reading (GKM-SAA-161); REVISE by narrowing of the §31 Lilja register model (GKM-SAA-107); locator and provenance REVISE in §22 (HSCA-123) and §15 (HSCA-168, to inference). 2026-12-03 Manifest 41: Q765 adds separate Sena and Hiro answers, distinguishes the reported live from the guarded appraisal, and keeps council support prospective."
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/GKM_SUPPORT_SERIES_03_PART_051_075_DEEP_READING_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 ---
 
 # GKM SUPPORT SERIES 03 PART 051–075 DEEP READING
+
+> **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** (1) REVISE, wording only, GKM-SAA-013 / GKM-SAA-031: all 15 masculine pronouns for Mao, on 10 lines in §2, §4, §12, §22, §23 and §27.2, now read she/her, or name Mao or the other participant where a pronoun would be ambiguous; a pronoun method note is added to §0. (2) REVISE (qualified), GKM-SAA-161: §26 notes the emphasis-tagged `家族` (`adv_csprt-3-0075_02` L108) and Kotone's silence (L117), anchors the household-member reading on `adv_cidol-kcna-3-009_02` L122, L236, and keeps Kanae's name as inference; the earlier sentence is kept. (3) REVISE by narrowing, GKM-SAA-107 (P2, A1 re-read): §31 adds an addressee speech-level note for Lilja. (4) REVISE, HSCA-123: the reader-section illustration detail in §22 is tagged to `adv_csprt-3-0074_01` L133. (5) REVISE, HSCA-168: §15 marks the injury cause of Sumika's fear as an off-page summary and an inference (`adv_csprt-3-0064_03` L62).
 
 ## 0. Scope, method, and principal finding
 
@@ -28,6 +33,8 @@ The source boundary is the complete `support_series_3_part_051-075.dialogue.txt`
 As throughout Phase 5, story numbering is not promoted into a single global chronology. Three parts under one story ID are treated as related evidence surfaces, while stronger temporal placement requires an explicit school-year, seasonal, institutional, remembered-history, relationship-state, or other internal anchor. Retrospective and dream material can establish remembered relational grammar without forcing the modular present-day support scene into one fixed branch calendar.
 
 The A2 dialogue extraction is the reading surface. A1 raw scripts remain wording authority. No card art, facial animation, camera emphasis, costume detail, or vocal-performance claim is inferred from text alone. Performance-sensitive distinctions are routed to the audiovisual verification queue.
+
+**Pronoun convention for Mao (GKM-SAA-013 / GKM-SAA-031, 2026-11-15).** Mao's ボク and prince register are not grounds for masculine English pronouns; pronouns follow the character, not the persona (see MAO-C14). Mao describes herself as a girl (`adv_dear_amao_003` L81; `adv_cidol-amao-3-015_02` L147). This reading therefore uses she/her for Mao, and names Mao where a pronoun could be confused with another person in the scene. Quoted Japanese is unchanged.
 
 ### Principal tranche thesis — care travels through translation and brokerage
 
@@ -49,7 +56,7 @@ This brokerage is visible repeatedly:
 - Kotone refuses to become a passive front for Misuzu's cooking, then turns the proposal into shared labor and lets Temari receive Misuzu's care without pretending the estrangement has already ended.
 - Rinami sees through Sumika's joking request for comfort, identifies the prosocial motive underneath it, and later gives Sumika language for stage fear by disclosing her own post-unit fear.
 - Mao converts China's attempt to imitate the Hanami sisters' stair-running into a safer, recipient-appropriate training route rather than praising imitation for its own sake.
-- Sena cannot classify Hiro through her normal talent-reading model, but she keeps gathering testimony, watches the live, and eventually tries to translate Hiro's unconventional appeal into institutional support and professional responsibility.
+- Sena says she cannot see conventional idol talent in Hiro in 0066 part 2. She asks China about Hiro’s development, reports seeing Hiro’s live in part 3 and considers council support. Hiro’s own response links the discussion to professional responsibility.
 - Tsubame translates severe standards into labor-intensive mentoring for China and practical concern for Kotone, even when the surface register remains harsh.
 - Lilja mirrors a care method once used by Sumika: when Sumika is trapped in injury-related distress, Lilja takes her out of the ordinary routine rather than demanding an immediate verbal explanation.
 - Saki, Temari, and Kotone turn friendship into a distributed skill exchange: physical conditioning and recovery, vocal instruction, dance, fanservice, cooking correction, and mundane monitoring move among all three.
@@ -129,11 +136,11 @@ No retrospective is used to impose chronology beyond what its own wording suppor
 
 # 2. `story_0051` — Rinami and Mao: early peerhood beneath the future senior roles
 
-The first part strips both characters back to a point before their later senior identities feel inevitable. Rinami is a new student unpacking a large care package from home: rice, soy sauce, canned food, instant noodles, and especially ten kilograms of rice. Mao appears as the dependable classmate who already behaves enough like an upperclassman that Rinami previously mistook him for one.
+The first part strips both characters back to a point before their later senior identities feel inevitable. Rinami is a new student unpacking a large care package from home: rice, soy sauce, canned food, instant noodles, and especially ten kilograms of rice. Mao appears as the dependable classmate who already behaves enough like an upperclassman that Rinami previously mistook Mao for one.
 
-Mao's competence has a practical history. He knows how to carry heavy things because his theatre work involved moving equipment. That detail matters because it keeps “prince-like reliability” from becoming a purely aesthetic trait: some of the role's credibility is backed by embodied labor learned in another institution.
+Mao's competence has a practical history. She knows how to carry heavy things because her theatre work involved moving equipment. That detail matters because it keeps “prince-like reliability” from becoming a purely aesthetic trait: some of the role's credibility is backed by embodied labor learned in another institution.
 
-Part 2 makes the role permeable. Mao admits to child acting, including local commercials and an embarrassing squirrel-costume performance. Rinami's curiosity destabilizes his composed image. The black-coffee sequence is even cleaner: Mao chooses black coffee because it looks adult, coughs from the bitterness, and still tries to describe the suffering as connoisseurship. The scene does not expose the prince persona as fraudulent; it shows a young person actively rehearsing one version of adulthood.
+Part 2 makes the role permeable. Mao admits to child acting, including local commercials and an embarrassing squirrel-costume performance. Rinami's curiosity destabilizes Mao's composed image. The black-coffee sequence is even cleaner: Mao chooses black coffee because it looks adult, coughs from the bitterness, and still tries to describe the suffering as connoisseurship. The scene does not expose the prince persona as fraudulent; it shows a young person actively rehearsing one version of adulthood.
 
 Part 3 provides a strong early peer anchor. Rinami is intimidated by the gap between ordinary middle-school music class and Hatsuboshi training, especially by Sena. Mao is also awed, but converts awe into competitive orientation: they are only at the starting line, and by the next cherry-blossom season both should have begun to bloom.
 
@@ -156,6 +163,8 @@ Ume supplies one of the clearest individuation statements in the support corpus.
 
 Saki responds correctly: she guarantees that the current Ume is a real idol, but does not supply the missing answer for her. This strengthens the distinction between Saki's body/training authority in domains where Ume welcomes it and Ume's increasing authorship over identity.
 
+Ume’s support part 01 recollection distinguishes following Saki from dreaming specifically of idolhood. Ume affirms her trust and says she wants to find her own answer. The onset of that aspiration remains undated. The guarded comparison reaches only the start of the next room and a separate Saki call. Its later recovery dialogue has its own source. [Guarded Event 026 and support comparison](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_HANAMI_SISTERS_EVENT_026_AND_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md#the-question-ume-wants-to-answer-on-her-own)
+
 Part 2 adds a recovery correction to Saki. Her schedule has become overloaded, and she recognizes that prioritizing routine while neglecting recovery defeats the purpose of being the person who always maintains best condition. Ume pushes further: rest should not reduce to sleep when companionship can restore a different kind of fatigue. Saki accepts that talking with Ume may repair emotional exhaustion better than more sleep.
 
 Part 3 preserves sibling possessiveness without making it the whole relationship. Ume has identified the idol who originally inspired Saki and immediately reclassifies that person as an enemy because she wants to be Saki's number one. Saki answers that Ume has been her number-one idol since the day they met. The source does **not** identify the unnamed inspiration here; that identity remains routed elsewhere or OPEN in this artifact.
@@ -174,7 +183,7 @@ A mature Ume can still ask what Saki would do while refusing to let Saki answer 
 
 # 4. `story_0053` — the third-year quartet: personality through play and the finitude of school time
 
-A board-game night makes Sena's producer observation concrete in low-stakes form. Mao's preference for a stylish comeback makes his strategy legible; Tsubame's thoughts are written on her face to the childhood friend who knows her best; Rinami's orthodox play contains a possible reluctance to beat Sena directly. The game functions as a miniature behavioral laboratory.
+A board-game night makes Sena's producer observation concrete in low-stakes form. Mao's preference for a stylish comeback makes her strategy legible; Tsubame's thoughts are written on her face to the childhood friend who knows her best; Rinami's orthodox play contains a possible reluctance to beat Sena directly. The game functions as a miniature behavioral laboratory.
 
 The travel-food scene then levels the hierarchy. Sena admits that a chance visit to Kotone's workplace led to discovering hamburgers, briefly overeating them, and gaining weight. Rinami, Mao, and Tsubame all have their own appetite/discipline negotiations. The No.1 idol is not exempt from ordinary appetitive error.
 
@@ -214,7 +223,7 @@ The entrance-day memory is simple but important. Lilja is overwhelmed by Hatsubo
 
 Part 2 shows domestic asymmetry without resentment. Lilja can lecture enthusiastically about a favorite robot anime, rewind scenes, and articulate character relationships while Sumika—exhausted from moving—falls asleep. Lilja's annoyance is affectionate rather than catastrophic; shared life does not require identical enthusiasm.
 
-Part 3 reverses the care direction. Sumika has a recurring nightmare in which the remembered knee injury is visually exaggerated. She recognizes it as a dream because the real injury was less grotesque, but the psychological residue is obvious. Lilja notices the aftermath and, instead of demanding an explanation, proposes skipping school and going to the sea. She explicitly says she is copying what Sumika used to do when Lilja was suffering: take her somewhere else. Sumika briefly frames the earlier self as a “hero”; Lilja corrects the tense—Sumika still is one.
+Part 03 reverses the care direction. Sumika narrates a recurring dream that exaggerates the remembered movement of her knee. The guard shows darkness in the central viewport, supplies spatial color on the voiced narration and gives no depiction of a knee. Sumika wakes and rushes back to school preparations. Lilja proposes skipping, presses past Sumika’s voiced objection and, after the scene changes to the shore, separately invites her to play. Lilja says she is copying earlier outings Sumika arranged when she was hurting. Sumika briefly casts her former self as a hero and Lilja answers in the present tense. The changed location is part of the scene. The transit, water entry, attendance and durable effects remain open. [Lilja’s scope](../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#going-to-the-shore) · [Sumika’s scope](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#the-dream-the-waking-voice-and-the-shore)
 
 ### Claim transitions
 
@@ -319,11 +328,11 @@ The third part shows the student-council room from another outsider angle. Misuz
 
 # 12. `story_0061` — third-year mentorship: seeing juniors accurately without flattening them
 
-Rinami and Mao browse accessories while Sena and Tsubame independently decide what would best suit Mao, turning aesthetic judgment into another competitive arena. The important element is not which hairpin is “correct,” but that both seniors interpret Mao through different models of his appeal while Rinami anticipates the rivalry before it fully erupts.
+Rinami and Mao browse accessories while Sena and Tsubame independently decide what would best suit Mao, turning aesthetic judgment into another competitive arena. The important element is not which hairpin is “correct,” but that both seniors interpret Mao through different models of her appeal while Rinami anticipates the rivalry before it fully erupts.
 
 Part 2 is stronger institutionally. Tsubame criticizes the first-year council members' work but then gives a remarkably precise positive evaluation: China and Ume are slow but persist until completion; Misuzu appears lazy yet reliably supports the surrounding people; all three possess the basic orientation of doing what they can for the student body. Tsubame is therefore not merely a severity machine. She distinguishes execution quality from underlying civic disposition.
 
-Part 3 gives Mao another ordinary preference and a privacy boundary. Sena accompanies him on dorm errands and is explicitly warned not to turn the outing into investigation of Kotone's private dorm life. Mao then becomes visibly excited by a takoyaki shop, describing himself as particular about flour-based foods. Sena joins rather than mocking the break in his usual cool image.
+Part 3 gives Mao another ordinary preference and a privacy boundary. Sena accompanies Mao on dorm errands and is explicitly warned not to turn the outing into investigation of Kotone's private dorm life. Mao then becomes visibly excited by a takoyaki shop, describing herself as particular about flour-based foods. Sena joins rather than mocking the break in Mao's usual cool image.
 
 ### Claim transitions
 
@@ -337,9 +346,11 @@ Part 3 gives Mao another ordinary preference and a privacy boundary. Sena accomp
 
 Tsubame teaches China across three domains: council paperwork, idol performance, and academics. In each case, the surface register is severe. She catches errors immediately, demands repetition, and refuses to let enthusiasm substitute for accuracy.
 
-What makes the evidence important is the amount of labor underneath the severity. When China struggles with council work, Tsubame re-explains the process rather than simply dismissing her. In idol training, China asks for another attempt after a poor run; Tsubame privately recognizes the persistence that Sena values and continues. In academics, Tsubame has prepared custom worksheets specifically for China and apparently stayed late making them. Sena and Rinami expose that effort, embarrassing her.
+What makes the evidence important is the amount of labor underneath the severity. When China struggles with council work, Tsubame re-explains the process rather than simply dismissing her. In idol training, China asks for another attempt after a poor run; Tsubame privately recognizes the persistence that Sena values and continues. In part 3, Tsubame says she brought a worksheet prepared for China. Sena says Tsubame appears to have made it herself until late and recalls her pacing in the council room on an earlier occasion. China calls the instruction kind. Tsubame objects that she can hear them and tells China to return to her seat. It is Rinami who privately interprets her reaction as embarrassment.
 
 China also supplies a socioeconomic correction. Asked how a Kuramoto heiress can be weak in academics, she cheerfully answers that she was probably spoiled. The more important formulation follows: she may lack confidence in herself, but she is confident that she has been loved. Wealth has created unusual skills and deficits; it has not created emotional neglect by default.
+
+In SRC-0090 (260.0–380.55 s), China answers Tsubame brightly, accepts the lesson, and later tells the others how she experiences it. Tsubame sighs before introducing the worksheet. Both listeners hear her stammered protests. Her cheeks appear flushed in the samples of Tsubame after she hears the doorway conversation. Neither earlier episode that Sena describes appears in this exchange. [Part 03 recording and speaker attributions](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_FOUR_SUPPORT_SCENE_PERCEPTUAL_ADJUDICATION_20261125.md)
 
 ### Claim transitions
 
@@ -369,11 +380,14 @@ The third part confirms that the interest persists outside the original visit. C
 
 # 15. `story_0064` — Rinami and Sumika: comfort becomes credible when the helper can disclose a different wound
 
+**Manifest 51, guarded part 03.** Rinami’s conditional invitation and refusal to claim equivalent experience precede her own account of removal and stage fear. Her appraisal about crying belongs to her. Sumika’s own current fear, weak laugh and later retraction are different acts. The retraction most naturally answers nearby role and comfort talk, with its precise object implicit. Both omitted conversations and actual fictional duration stay open. Sumika’s changed manner supplies no cure, and Rinami’s warm answer is no formal persona adoption. [Full adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160)
+
+
 Sumika arrives jokingly asking Rinami to comfort her because a teacher scolded her for distributing sweets. Rinami takes the request more seriously than Sumika expected. She identifies the prosocial motive—Sumika wants people around her smiling—and gives direct physical and verbal reassurance. Sumika becomes embarrassed precisely because the care lands deeper than the joke framing intended.
 
 The food scene adds body pluralism. Rinami enjoys sweets but actively manages weight and uses the idea of a cheat day. Sumika says she has not needed the same kind of restriction. The contrast should remain body-specific rather than generalized into discipline versus irresponsibility.
 
-Part 3 is the major promotion. Sumika admits that dancing has become frightening after her injury history. Rinami does not claim perfect equivalence. Instead she discloses a different stage wound: after being removed from her first-year unit, she became afraid of performing. She identifies this as the `Love☆しすたぁず` period and reveals that her old marketed role was more little-sister-coded than the older-sister identity Sumika now instinctively sees in her.
+In part 3 Sumika says dancing now frightens her. A presentation elision leaves the explanation she gave off-screen unspecified. (Provenance, HSCA-168, 2026-11-15: the scene summarizes the cause off-page with `――そんな感じで、今は踊るのが、ちょっと怖くなっちゃって` (`adv_csprt-3-0064_03` L62); no line names the injury, and `今は` marks a current state. The injury link is an inference, most plausibly continuous with the knee-injury fear in the Sumika core and the `story_0055` nightmare in §6, not text of this scene.) Rinami does not claim perfect equivalence. Instead she discloses a different stage wound: after being removed from her first-year unit, she became afraid of performing. She identifies this as the `Love☆しすたぁず` period and reveals that her old marketed role was more little-sister-coded than the older-sister identity Sumika now instinctively sees in her.
 
 ### Claim transitions
 
@@ -414,24 +428,28 @@ Sena does not dismiss her. She becomes interested.
 
 The second part shows Sena gathering relational evidence through China. China can speak at length about Hiro as a friend, while Sena asks a narrower producer question: how is Hiro developing as an idol? China's claim that Hiro is now roughly at her own level is technically alarming, but Sena's attention persists because she finds both girls strongly attractive in a broader sense. The internal difficulty is explicit: Sena cannot *see* conventional idol talent in Hiro, yet Hiro remains compelling.
 
-After watching a live, Sena gives the cleanest formulation. Hiro's performance is barely viable on conventional technical terms, and nevertheless it reaches Sena emotionally. Rather than resolving the contradiction rhetorically, Sena treats it as a real anomaly. She considers student-council support because Hiro's popularity is rising faster than her ability, creating a professional risk. Hiro, prompted in part by China's language of responsibility, agrees that popularity creates obligations and asks to consult further.
+In part 3 Sena reports having seen Hiro’s live and says her own appraisal is unsettled (L9/L29). Hiro herself asks, with audible pleasure in the native accounts, whether the show was beneath discussion (L35). Sena rejects that suggestion (L45), says the performance barely constituted a live (L50), and then gives two personal judgments (L57): Hiro’s singing moved her and Hiro struck her as an appealing idol. Sena wants to see more (L67).
+
+Sena says she is considering student-council support (L82) and rejects Hiro’s scouting analogy (L88/L98). Her formulation that Hiro is barely managing as an idol and that popularity is rising (L98/L102) gives Hiro the actual words she later borrows with pleasure (L108). Sena hedges her reading that Hiro seems satisfied with her current situation, then says an idol needs ability commensurate with popularity (L118/L124). Hiro invokes China’s account of responsibility and asks to consult Sena again (L130/L136).
+
+**Q765 guarded answers, 2026-12-03.** Pinned wording keeps Hiro’s pleased question about whether the live was beneath discussion separate from her later pleasure in Sena’s actual phrasing. Humor, challenge and deflection remain possible. China speaks in part 2 and is quoted by Hiro in part 3. China and Ume are absent from the guarded conversation. The native return gives both speakers’ outward delivery and an audible drop in the score near the support discussion. The earlier performance lies outside the guard. Its vocal technique, Hiro’s private motives and the outcome of the support proposal remain open. Hiro’s final request is lexically intelligible at the cap, with the exact vowel or breath endpoint open. [Pinned part 3](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0066_03.txt#L9-L137) · [Guarded Sena and Hiro adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
 
 ### Claim transitions
 
 - **Sena ↔ Hiro — PROMOTE:** Hiro is a serious stress test for Sena's talent ontology and producer judgment.
 - **Sena — REVISE/STRENGTHEN:** immediate talent perception is powerful but incomplete. She can recognize that her existing model fails and continue gathering evidence rather than forcing Hiro into a familiar category.
-- **Hiro — STRENGTHEN:** delight in difficulty does not eliminate professional responsibility; when popularity creates obligations, she can accept the need to improve.
-- **China → Hiro/Sena bridge — STRENGTHEN:** China's friendship testimony becomes part of Sena's attempt to understand Hiro rather than a substitute for direct observation.
+- **Hiro — STRENGTHEN:** Hiro takes pleasure in the exchange and separately says she must take her responsibility seriously and ask for more advice. The record does not determine what drives the pleased responses or what she does after the request.
+- **China → Hiro/Sena bridge — STRENGTHEN:** China speaks as a friend in the written part 2. In the guarded part 3 Hiro draws on China’s account of responsibility and speaks the quotation herself.
 
 ### Phase-8 implication
 
-Hiro provides evidence that Hatsuboshi's idol economy contains forms of appeal not reducible to conventional technical readiness. The institution must eventually decide how to support charisma that arrives before the body can safely sustain its demand.
+Sena’s appraisal and Hiro’s answer show why a school may need to assess appeal and readiness separately. Sena voices a possible route for help and Hiro asks to talk again. The earlier live’s technical profile and whatever support the council may have given require their own evidence.
 
 ---
 
 # 18. `story_0067` — sports festival: collective performance without unit formation
 
-The first part deepens the Hiro–Misuzu relation through physical play. Misuzu admits that the sports festival was genuinely fun even though she initially frames participation as uncharacteristic. Hiro rejects the contradiction: this also looks like Misuzu to her. Temari's arrival turns the scene into affectionate jealousy. She already knows that Misuzu will work hard under particular relational conditions and tells Hiro, in effect, to keep producing those conditions.
+The first part deepens the Hiro–Misuzu relation through their accounts of the sports festival. Misuzu frames the exercise as uncharacteristic and admits enjoying it; Hiro says it seems characteristic of her. Temari asks about Misuzu trying hard with Hiro, Misuzu asks Hiro to help explain, and Hiro instead declares how close they are. Temari says she already knew when Misuzu would make an effort, then addresses Hiro: `今後も、その調子でよろしく`. The closing words invite that role. They do not establish Hiro’s receipt or acceptance after the preceding departure cues.
 
 This is useful because it differentiates motivation from global laziness. Misuzu is not equally willing under every demand. Specific relational structures can mobilize effort that generic exhortation cannot.
 
@@ -442,10 +460,14 @@ Part 3 gives Sumika athletic recognition from Ume. Sumika had built an insurmoun
 ### Claim transitions
 
 - **Hiro ↔ Misuzu — STRENGTHEN:** Hiro can draw effort from Misuzu without reproducing Temari's old dynamic.
-- **Temari ↔ Misuzu ↔ Hiro — PROMOTE:** the triangle contains jealousy, recognition, and delegated trust rather than simple rivalry over affection.
+- **Temari ↔ Misuzu ↔ Hiro — PROMOTE:** Temari’s stated prior understanding and addressed request coexist with Hiro and Misuzu’s friendship. Jealousy is one possible interpretation; received or enacted delegation remains open.
 - **Ume — PROMOTE/STRENGTHEN:** she can conceptualize idol performance as collective production even without unit membership.
 - **Sumika — STRENGTHEN:** high athletic ability remains an active competence after the ballet rupture.
 - **Ume ↔ Sumika — PROMOTE:** athletic respect can become a bridge into idol rivalry.
+
+**Written-source precision (2026-11-26; Source Lock 1.2 revision 88).** In `adv_csprt-3-0067_01.txt`, L97 is Misuzu’s request for Hiro’s help, L123 is Hiro’s declaration of friendship, and L156–162 is Temari’s statement and address. Authored departure cues at L120–129 and the absence of Hiro’s reply leave receipt and subsequent compliance open. Earlier Phase-5 transition labels remain; jealousy is an interpretation to test, not an independently resolved written motive.
+
+Misuzu says she also had fun and Hiro describes the effort in her own terms. Hiro’s voiced claim of friendship is her own contribution. Temari later addresses a request to Hiro. The reply, acceptance of a continuing duty and precise motive remain open. [Guarded SyngUp adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#enjoyment-and-the-request-to-hiro).
 
 ---
 
@@ -491,9 +513,9 @@ Kotone's workplace competence is on full display. During an understaffed rush sh
 
 Tsubame's concern appears first as criticism of management: if one illness creates this much strain, the people in charge have failed to staff properly. Kotone recognizes the concern beneath the severity and openly teases her about it. This is an important interactional skill on Kotone's side—she can translate Tsubame's armored language into its practical intent without demanding softer wording.
 
-Kotone also predicts Tsubame's preference well enough to recommend a matcha dessert. After the shift, Tsubame waits, gives her a sweet drink, checks the state of her academics, and notes that other people are worried too. Kotone acknowledges that the council has already arranged accommodations around her employment. When she asks for help with a retest, Tsubame immediately schedules tutoring.
+Kotone also predicts Tsubame's preference well enough to recommend a matcha dessert. Tsubame is there when the shift ends. She asks whether Kotone has finally finished. Kotone asks whether she waited, and Tsubame says it was a coincidence and offers a drink. Tsubame says she has heard about the failed midterm, others worry too, and she can help if anything is troubling Kotone. Kotone mentions the help she has already had with her job before asking for tutoring for a retest.
 
-The gift that seals the exchange is not money. Kotone has saved a collaboration item from `天威無峰シルヴェスタ` because she correctly predicted Tsubame would like it. Tsubame accepts while trying to preserve dignity.
+Kotone then offers a collaboration item a customer gave her. Tsubame recognizes it, accepts and specifies the next day’s library meeting. Kotone’s closing thought tells us she had wanted to give it to the vice-president because she thought she would like it. Tsubame's concern and offer to listen precede the gift. The scene leaves open whether it influenced the particular appointment. In SRC-0087 (190.0–311.5 s), Tsubame’s quick, breathy recognition gives way to a formal reply. The sampled caption at 287.550 s spells the title `天衣無縫シルヴェスタ`, while the revision 88 script (L165) spells it `天威無峰シルヴェスタ`. [Part 03 recording and edition readback](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_FOUR_SUPPORT_SCENE_PERCEPTUAL_ADJUDICATION_20261125.md)
 
 ### Claim transitions
 
@@ -508,14 +530,14 @@ The gift that seals the exchange is not money. Kotone has saved a collaboration 
 
 The quartet's karaoke trip reveals several mundane preference layers. Rinami regularly goes to karaoke alone. Mao treats karaoke as a different pleasure from vocal lessons. Sena still follows contemporary idols closely and chooses a GEKKA song because she remains an idol fan even after becoming Hatsuboshi's No.1. Tsubame turns karaoke scoring into another direct contest with Sena.
 
-Rinami's anime song creates a family-history anchor. Her parents were often away for work, so she and her younger sister watched anime together in the evenings. They even submitted illustrations to reader sections. Mao has heard the song enough during repeated karaoke outings with Rinami to know it himself. This gives mature peer friendship a texture of repeated hobby exposure rather than only high-stakes mutual support.
+Rinami's anime song creates a family-history anchor. Her parents were often away for work, so she and her younger sister watched anime together in the evenings. They even submitted illustrations to reader sections (this detail comes from `adv_csprt-3-0074_01` L133, not from `story_0071`, whose anime line is `adv_csprt-3-0071_02` L33; locator tagged 2026-11-15, HSCA-123; see §25). Mao has heard the song enough during repeated karaoke outings with Rinami to know it herself. This gives mature peer friendship a texture of repeated hobby exposure rather than only high-stakes mutual support.
 
-The arcade scene addresses public hierarchy. Tsubame beats Sena at a dance game but suspects Sena was not fully serious. Then strangers immediately recognize Sena and ask for an autograph, reinforcing the visibility gap between No.1 and No.2. Tsubame uses the familiar “second-highest mountain” analogy to describe the asymmetry. A different student then recognizes **Tsubame** specifically and praises the dance she just performed. Mao's response is the correct reconstruction cue: people are watching Tsubame too.
+The arcade scene tests Tsubame's sense of public hierarchy. Tsubame says she won the dance game and suspects Sena held back. The recording omits the live match and score. In the first encounter, one student identifies Sena and another asks her for an autograph. Tsubame uses the second-highest mountain analogy to express her sense of the difference. A third student recognizes Tsubame and praises her dance with Sena. The student turns appear as unvoiced captions in this edition. Tsubame's hesitant thanks and Mao's final response support recognition in this encounter.
 
 ### Claim transitions
 
 - **Sena — STRENGTHEN:** current idol fandom remains active; professional status does not displace fan pleasure.
-- **Tsubame — PROMOTE/STRENGTHEN:** No.2 insecurity includes public-recognition asymmetry, not only competitive score difference. Recognition from an individual observer matters.
+- **Tsubame — STRENGTHEN:** her second-place concern includes whether people see her contribution. A student's particular recognition matters to her; broader relative visibility remains open.
 - **Rinami — STRENGTHEN:** anime/fanart history is a real childhood hobby layer connected to younger-sister companionship.
 - **Third-year quartet — STRENGTHEN:** repeated private leisure has enough history that tastes and songs migrate between members.
 
@@ -527,9 +549,9 @@ China attempts stair sprints because she heard the Hanami sisters trained that w
 
 Mao joins her for a safer run rather than merely prohibiting the attempt. This matters for care modeling. Correction works better when it preserves the underlying intention—China wants to build stamina—while changing the means.
 
-At lunch Mao discovers China and Hiro in the courtyard and slips easily into theatrical butler play when Hiro suggests the image suits him. The ability to improvise role is recreational, not only professional armor.
+At lunch Mao discovers China and Hiro in the courtyard and slips easily into theatrical butler play when Hiro suggests the image suits Mao. The ability to improvise role is recreational, not only professional armor.
 
-The final part gives another small role-image contradiction. China is searching for a mobile melon-bread vendor after Rinami's recommendation, apparently intending to bring the food to Kanae. Mao knows how the local shop works and helps search. After succeeding, he asks China to keep his own liking for melon bread secret because he thinks a cool person should prefer a more sophisticated pastry.
+The final part gives another small role-image contradiction. China is searching for a mobile melon-bread vendor after Rinami's recommendation, apparently intending to bring the food to Kanae. Mao knows how the local shop works and helps search. After succeeding, Mao asks China to keep Mao's own liking for melon bread secret because Mao thinks a cool person should prefer a more sophisticated pastry.
 
 ### Claim transitions
 
@@ -561,6 +583,9 @@ By the end Hiro has collected a set of surface markers—peace-sign photos, roll
 
 # 25. `story_0074` — Rinami and Lilja: older-sister care rests on shared distance from home
 
+**Manifest 51, guarded part 03.** The heard sigh, warm remembered home account and quieter longing are Lilja’s. Earlier lake, skating and gratin are reported. Rinami’s suggestion about the parents’ feelings is her inference from the photo sending. Her own loneliness and daily calls are narrated. Lilja says she is willing to ask and offers a simile; Rinami answers hypothetically. The phone back gives no visible photo. No call, change of frequency or new kinship is enacted here. [Full adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
+
 At a bookstore Rinami catches Lilja buying an anime magazine. Lilja initially minimizes the hobby as “art-related,” but Rinami recognizes the publication because she watched anime in middle school and submitted illustrations with her younger sister. Lilja's embarrassment quickly converts into excited invitation once she realizes Rinami can genuinely participate.
 
 The fashion discussion adds another reciprocal skill exchange. Rinami describes the hairstyles she wore during her unit period, including a late-stage phase of constant image experimentation. Lilja explains the ribbon-braid technique she now does herself after learning it from her mother and offers to teach Rinami.
@@ -583,6 +608,8 @@ Lilja then describes Rinami as older-sister-like. Rinami accepts the possibility
 Kotone visits the Kuramoto estate and is overwhelmed by its scale. China prepares an elaborate afternoon tea as thanks for a small act of school help. Kotone, aware of the resource asymmetry, becomes embarrassed by her own modest gift—handmade cookies. The scene immediately rejects price as the relevant measure. China is delighted because Kotone shaped the cookies after China's hair ornament.
 
 Part 2 complicates China's wealthy childhood. She had many lessons, rarely visited friends' houses, got lost inside the estate, and sometimes cried because her life felt different from other children's. She says that phase passed and emphasizes that she now has age-near family and a lively home. The source therefore supports **childhood social restriction**, not a blanket claim of emotional deprivation.
+
+**The marked `家族` (GKM-SAA-161; REVISE, qualified).** The word is emphasis-tagged in the script, `歳の近い<em=>家族</em>もおりますし` (`adv_csprt-3-0075_02` L108), and Kotone answers with a long silence (L117). Read with China's rank-3 communication, where a same-age maid apprentice comforted the young China and the day she became one of the family is told as `大切な家族が、増えた日` (`adv_cidol-kcna-3-009_02` L122, L236), the marked word plausibly refers to a household member treated as family rather than to a blood relative. Naming that person as Kanae remains an inference from other homes; the China core §19 and the side-character synthesis already carry the Kanae-as-family frame. Kotone's silence is not interpreted here beyond its textual length; its meaning is an AV-C staging question. The sentence above (“age-near family”) is kept, with this qualification.
 
 China then invites Kotone and her younger siblings to the Kuramoto family's chestnut-picking tradition and explicitly wants to befriend the siblings. This extends cross-class friendship into family networks just as Kotone's Saki/Temari friendship has already done.
 
@@ -628,7 +655,7 @@ The support corpus now strongly rejects any simple hierarchy in which the highes
 - Sumika retains serious athletic speed and dance literacy despite her avoidance history.
 - Kotone is a high-functioning worker and social-service expert while remaining academically endangered by time poverty.
 - Tsubame is unusually effective at fundamentals, paperwork, and custom tutoring.
-- Mao has practical stagehand skills and local knowledge that his polished image does not advertise.
+- Mao has practical stagehand skills and local knowledge that her polished image does not advertise.
 - China can be socially open, culturally knowledgeable, and deeply persistent while weak in academics and ordinary bureaucracy.
 - Rinami can provide sophisticated emotional containment while needing her own body/food management and carrying past stage fear.
 - Sena can read many people extremely quickly while remaining unable to classify Hiro through her normal talent model.
@@ -770,8 +797,8 @@ Lilja can miss her parents intensely while choosing life in Japan. Kotone can le
 ## Juo Sena — REVISE/STRENGTHEN
 
 - Producer observation remains strong in games, training, and ordinary life.
-- Hiro demonstrates a real blind spot in conventional talent perception.
-- Sena can hold technical skepticism and emotional attraction simultaneously instead of collapsing one into the other.
+- Sena’s early appraisal of Hiro’s talent exposes a blind spot in her criteria. Hiro remains appealing to Sena even when those criteria give her little to go on.
+- Sena reports technical reservations about the live, a personal response to Hiro’s singing and a separate judgment of Hiro’s appeal as an idol (§17, Q765).
 - Public No.1 status coexists with fandom, food lapses, sentimental school attachment, and reliance on Tsubame/Rinami for infrastructure.
 
 ## Amaya Tsubame — PROMOTE/STRENGTHEN
@@ -804,7 +831,7 @@ Highest-priority Phase-6 dossiers after this tranche:
 8. **Rinami ↔ Sumika** — credible vulnerable disclosure grounded in different but analogous stage fear.
 9. **Rinami ↔ Lilja** — migration/homesickness, fandom, hair skill, and older-sister-coded care.
 10. **China ↔ Lilja** — fandom-based cross-class friendship and cultural exchange.
-11. **Hiro ↔ Misuzu ↔ Temari** — effort conditions, jealousy, and delegated trust.
+11. **Hiro ↔ Misuzu ↔ Temari** — effort conditions and Temari’s request to Hiro. Motive and acknowledgment stay open.
 12. **Third-year quartet** — leisure, rank asymmetry, childhood familiarity, graduation finitude, and repeated off-duty intimacy.
 13. **Kotone ↔ family ↔ peers** — Saki/Temari enter the sibling-care perimeter; China begins extending the reverse invitation toward Kotone's siblings.
 
@@ -819,7 +846,7 @@ This tranche strengthens the council's function as more than an administrative b
 - workload away from overextended Sena;
 - first-year training toward Tsubame;
 - academic/work accommodations toward Kotone;
-- developmental support toward Hiro;
+- Sena’s proposed developmental support for Hiro, with its implementation open;
 - civic participation through festival patrol;
 - high-effort mentoring toward China.
 
@@ -864,6 +891,7 @@ This tranche supplies several high-value register distinctions for downstream sp
 ### Lilja
 - Shy hesitations remain in ordinary approach behavior, but fandom/expertise can accelerate her into long, confident explanatory runs.
 - Embarrassment spikes around public exposure of elite gaming status or cosplay, not around the interests themselves when the listener is safe.
+- **Addressee speech level (GKM-SAA-107; REVISE by narrowing, 2026-11-15; A1 re-read).** In this tranche Lilja speaks plainly to Saki (`adv_csprt-3-0054_01` L65), to Saki and Kotone together (`adv_csprt-3-0059_02` L22) and to China (`adv_csprt-3-0063_01` L125). Elsewhere in the support corpus she is plain with Sumika (`adv_csprt-3-0042_01` L17), but keeps です/ます with Temari even after her address moves from `月村さん` (`adv_csprt-3-0031_02` L30, L73) to `手毬ちゃん` (`adv_csprt-3-0049_01` L52, L76; `_03` L84), with Mao (`adv_csprt-3-0040_02` L95, L101) and with Hiro (`adv_csprt-2-0053_02` L81). Her polite わたし-based register is therefore addressee-dependent rather than a uniform baseline: it holds for seniors and some same-year peers, while with Sumika, Saki, Kotone and China she uses plain speech. This narrows the existing model without reversing it; politeness persists where the voice ledger says it does, including with Temari after the two grow closer. The full addressee map belongs to the Japanese voice-and-register ledger.
 
 ### Sumika
 - Uses joking, casual, and teasing framing even when approaching a real wound.
@@ -909,8 +937,10 @@ This tranche supplies several high-value register distinctions for downstream sp
 4. `adv_csprt-3-0064_03` — Sumika's fear of dancing and Rinami's `Love☆しすたぁず` disclosure.
 5. `adv_csprt-3-0065_03` — Temari's reverse jealousy, recognition of Misuzu's cooking, and Kotone's brokerage.
 6. `adv_csprt-3-0066_03` — Sena saying Hiro's barely viable live nevertheless reached her emotionally.
-7. `adv_csprt-3-0067_01` — Hiro/Misuzu closeness, Misuzu's panic, and Temari's jealous/delegating response.
-8. `adv_csprt-3-0070_03` — Tsubame waiting for Kotone, academic concern, and the `シルヴェスタ` gift reveal.
+
+   **2026-12-03 bounded answers — Sena and Hiro Q765.** The original commissioning summary compresses Sena’s separate statements. The approved parent guard [214.400, 320.100) s and child [9.334, 115.032) s match their conversation, including Hiro’s two distinct replies. [Received scope and vocal-edge limit](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md).
+7. `adv_csprt-3-0067_01` — Hiro/Misuzu closeness, Misuzu’s appeal for help, and Temari’s closing address to Hiro, with motive and receipt open.
+8. `adv_csprt-3-0070_03` — Kotone asking whether Tsubame waited, Tsubame’s stated concern, and the `シルヴェスタ` gift reveal.
 9. `adv_csprt-3-0071_03` — Tsubame's No.2 recognition anxiety followed by direct recognition from a student.
 10. `adv_csprt-3-0074_03` — Lilja's homesickness and Rinami's older-sister-coded response.
 
@@ -921,7 +951,7 @@ This tranche supplies several high-value register distinctions for downstream sp
 13. `adv_csprt-3-0054_03` — reveal of Lilja's extreme fighting-game rank and social embarrassment.
 14. `adv_csprt-3-0056_01` — Sena explicitly naming Tsubame as childhood friend and council support.
 15. `adv_csprt-3-0057_02` — Saki/Temari/Kotone disagreement over whether reciprocal utility counts as friendship.
-16. `adv_csprt-3-0062_03` — Tsubame's custom worksheets and embarrassment when the preparation is exposed.
+16. `adv_csprt-3-0062_03` — Tsubame's worksheet, her protest after overhearing Sena and Rinami, and Rinami's private reading of that protest.
 17. `adv_csprt-3-0063_03` — China identifying Lilja's cosplay and Lilja's panic over volume/publicity.
 18. `adv_csprt-3-0075_02` — China's childhood account of wealth, lessons, social difference, and present family belonging.
 
@@ -1060,3 +1090,19 @@ For Phase 7 character modeling, the tranche also substantially improves **domain
 For Phase 8, the institutional implications are increasingly strong: student council, dorm life, family networks, local commerce, ordinary-course clubs, employment, and peer mentorship all function as connected support infrastructure. Hatsuboshi's social system works not because every relationship is harmonious, but because multiple routes remain available when one route is blocked.
 
 The next architecture-defined support boundary is `support_series_3_part_076-102.dialogue.txt` → `GKM_SUPPORT_SERIES_03_PART_076_102_DEEP_READING.md`.
+
+## Later Source Lock 1.2 reading of the arcade recognition — 2026-11-25
+
+In `adv_csprt-3-0071_03`, Tsubame reports winning and asks whether Sena held back. The native extent leaves the game and score display outside the shown evidence. After separate students identify Sena and request her autograph, another student recognizes Tsubame and praises their dance. The student recognitions are printed. Tsubame’s own thanks is audible. The result qualifies a categorical reading of invisibility while leaving general public recognition and Sena’s intent open. [Five support-card adjudications](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Guarded China source correction and reception — 2026-12-03
+
+**STRENGTHEN** — Support 3-0075 part 02, CX3/Q779. China recalls daily lessons, isolation from visits and childhood tears. Her present reassurance and reported contentment can coexist. L108’s emphasized family is unnamed. China invites Kotone and the younger sisters to chestnut picking; Kotone accepts and the outing stays future. Held pre-cap text and artwork identify no relative or in-guard maid. Kotone’s two reported nonlexical sounds do not disclose her thoughts.
+
+[Exact guarded evidence](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Temari and Misuzu guarded write-through — 2026-12-05
+
+3-0058 part03 Q762/U01 strengthens reciprocal nostalgia and a conditional future meal. The polite spoken self-talk convention lets Temari and Misuzu speak while acknowledging the quarrel. Misuzu’s next-morning proposal is a prospective shop search, with teasing and earnest anticipation both possible. Faint outside-001 remains audible with footsteps before the later L130 stop and pretty-001 entry. L25 is an opening visual overhang, not in-guard hearing. Earlier ramen enthusiasm, Rinha in the remembered queue and Misuzu’s flyer plan retain separately written parts01/02; bottle transfer and continuous walking are unestablished.
+
+3-0065 part03 Q764/U02 is a direct Temari/Kotone encounter. Temari’s questioning shifts toward recognition and a request that Kotone convey her thanks. Kotone supplies the cook’s name at L156 and gives the peeking report; Temari’s L142 trails before the acknowledgment at L165. Kotone’s opening L43 is caption overhang. The part has no Misuzu actor, assigned/heard voice or central presence. Her P0 expectation is retired source-inapplicable with zero own answer. Part02’s written initiative and jointly cooked alternative are separate witnesses, not a replacement voice credit. [Temari guarded scope](../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#ordinary-company-appetite-and-choices) · [Misuzu’s own and indirect scope](../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md).

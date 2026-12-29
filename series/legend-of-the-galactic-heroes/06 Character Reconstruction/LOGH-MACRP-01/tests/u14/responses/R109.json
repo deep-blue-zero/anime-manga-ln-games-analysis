@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Poplin",
+      "answer": "The sneer belittles the regiment’s assignment. It tells us little about Poplin’s willingness to help. He can tease Julian while taking his instruction seriously. Julian finds him quick to approach women, and Konev notices how sharply his manner changes with them. I’d expect him to take a personal interest even while mocking the patrol. But those are two men’s impressions. They don’t establish how the women saw him, whether he intervened that day or what explanation he gave.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent with automatic operating and workspace instructions and an isolated assignment. No other respondents’ work was available or consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_POPLIN.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched for name variants, location, date and incident terms, then closely read the entire supplied analysis, including the early state, conduct, relationships and gaps.",
+    "recall": "Recognized the title and character name. No unprovided event or answer came to mind or informed the response.",
+    "runtime": "Codex based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

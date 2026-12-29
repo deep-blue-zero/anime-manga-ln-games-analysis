@@ -12,12 +12,21 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-23'
+version: "1.2"
+revised: "2026-12-03"
+revision_note: "Source-to-analysis audit 2026-11-15: STRENGTHEN of §6.1 with an inference-labelled identification of the trainer's 'circumstances' as Rinami's assigned Love☆しすたぁず little-sister persona, and a wording REVISE of the §6.1 Rinami transition (GKM-SAA-274). 2026-12-03: Receive Q596 K01 for Tsubame's own delivery and study habit, with part 01 outside the guard."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 ---
 
 # GKM SUPPORT SERIES 01 DEEP READING
+
+## Support 1-0010 part 01 · Misuzu’s revised offer
+
+L52–92 follow supplies already made ready through a sigh to Misuzu’s proposal to leave them by the belongings. Her final warning can be heard, within a disputed clip-edge release. This is evidence that Misuzu has found a way to act without a direct exchange. It leaves Temari’s receipt and response unobserved. Q595 belongs to Misuzu. [Misuzu’s supplies, chocolate and train journey](../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
+> **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** GKM-SAA-274: §6.1 gains an inference-labelled paragraph identifying the trainer's `あなたの事情` (`adv_csprt-1-0004_01` L65) as most probably Rinami's assigned Love☆しすたぁず little-sister persona (`adv_csprt-3-0064_03` L115, L123; `adv_csprt-2-0004_02` L71). The §6.1 Rinami REVISE is reworded (STRENGTHEN, wording REVISE) so that “little-sister” names an assigned persona, not an identity; the earlier wording is kept in the transition line. No other claim changes.
 
 ## 0. Scope, method, and principal finding
 
@@ -310,11 +319,13 @@ Kotone's `だいしゅきぃ♪`, `サンキュ～`, elongated vowels, and rapid
 
 ## 5.1 “Cute” is difficult because Mao understands performance, not because she cannot perform
 
-The visual trainer praises Mao's physical control, then asks her to pose with maximal deliberate cuteness.
+The visual trainer praises Mao’s physical control after the first pose is elided, then asks her to pose with maximal deliberate cuteness.
 
 Mao resists. Importantly, she does not say she cannot understand acting. The trainer explicitly reminds her that idol work requires range and that Mao knows this. Mao agrees and says she practices; what she wants is **more time before showing that mode to other people**.
 
 Then she names the concern directly: too much visible cute practice may interfere with her image strategy.
+
+**Q600 — 2026-12-03.** The listening comparison follows Mao’s composed answers, her flustered discussion of range and her voiced L125/L127 final question. The trainer treats the lesson as a place where imperfection is allowed. Both the awkwardness and the comedy are locally plausible. Neither the first pose’s mechanics nor a completed second pose is shown. [Mao’s exact scope](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#coffee-practice-and-a-new-demand)
 
 This sharply supports the Phase-3 refractive-role model.
 
@@ -368,17 +379,19 @@ Rinami rehearses a grateful acting scene. The visual trainer says it is slightly
 
 The trainer knows Rinami's circumstances but asks her to temporarily remove them from the task and imagine someone close to her instead.
 
-Rinami repeats the same lines. The trainer immediately says the result is much better and that Rinami's own strengths are visible.
+**The trainer's “circumstances” (GKM-SAA-274; inference).** The scene does not say what `あなたの事情` refers to (`adv_csprt-1-0004_01` L65). The most probable referent is the little-sister idol persona Rinami was assigned in her first-year unit, Love☆しすたぁず. The trainer has just named `妹っぽさ` as the problem (L51), and Rinami repeats the word (L57). In Series 3, Rinami calls that period `『Love☆しすたぁず』時代の私`, and Sumika answers that she cannot picture Rinami as a `妹キャラ` (`adv_csprt-3-0064_03` L115, L123; Series 3 parts 051–075 reading §15). In Series 2, Rinami says of the little-sister manner, `私はうまくできなかったから` (`adv_csprt-2-0004_02` L71; Series 2 parts 001–025 reading §6). The trainer never names the unit, so this identification is an inference from cross-support evidence, not a line of this scene.
+
+Rinami repeats the acting task under the new direction. The second take varies the phrasing and divides the final statements into separate boxes. The heard phrasing is softer and smoother, and the score and framing change. The trainer says the result is better and that Rinami's strengths are visible.
 
 This is a compact but very important role-authorship scene.
 
-A preexisting “little sister” story about Rinami is not automatically the route to authentic performance. She becomes more convincing when she stops chasing a category and draws on an actual relational feeling.
+In this exercise the trainer moves Rinami away from deliberate little-sister styling and asks her to imagine someone close. The guided retry sounds different and earns the trainer's approval. The person's identity, what she actually imagined, and how much of the change comes from delivery, direction, or presentation remain open.
 
 ### Claim transitions
 
-- **Rinami — STRENGTHEN:** authentic-feeling performance emerges through relational memory rather than fixed archetype imitation.
-- **Rinami — REVISE:** “little-sister identity” is not sufficient as an explanatory master key. It can itself become an artificial performance constraint.
-- **Rinami — STRENGTHEN:** she can transform private relational feeling into professional acting without the relation being literally reenacted.
+- **Rinami — STRENGTHEN:** changing the acting prompt from a prescribed type to imagining someone close accompanies an audible and trainer-recognized change in this exercise.
+- **Rinami — REVISE (wording revised 2026-11-15, GKM-SAA-274):** the assigned “little-sister” persona is not sufficient as an explanatory master key. It is a persona Rinami was given, not an identity, and it can itself become an artificial performance constraint. Earlier wording: “little-sister identity” is not sufficient as an explanatory master key.
+- **Rinami — OPEN:** the scene leaves the imagined person and any particular memory or feeling unstated.
 
 ## 6.2 Rinami as actual older sister is stricter than the soft stereotype
 
@@ -663,16 +676,16 @@ She says she **no longer needs to prepare those things**. After a pause, she cha
 
 This is exceptionally dense relational evidence.
 
-A rupture has occurred strongly enough that Misuzu is trying to respect a changed boundary. But embodied care habit persists before conscious decision. Her solution is not to erase the care; it is to **reroute it through lower-contact delivery**.
+**Source clarification, 2026-12-07 (REVISE).** Misuzu already has the supplies when she catches herself. She considers what she may do with them. The wider SyngUp! history gives that hesitation a context; this conversation gives no instruction from Temari to stop helping. Misuzu’s plan could accommodate the distance between them or allow her to continue a role that still matters to her. [Japanese support 1-0010-01 L52–98](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-1-0010_01.txt#L52-L98)
 
 This should become a major input to Phase-6 SyngUp synthesis.
 
 ### Claim transitions
 
 - **Misuzu — STRENGTHEN:** care can be habitual/automatic before it becomes deliberate.
-- **Misuzu — STRENGTHEN:** she is capable of modifying contact behavior after relational rupture rather than insisting that good intentions entitle her to closeness.
+- **Misuzu — STRENGTHEN:** she can reconsider a familiar mode of contact and propose helping at a distance.
 - **Misuzu ↔ Temari — PROMOTE:** post-rupture care residue is direct evidence; separation does not equal emotional extinction.
-- **Temari — OPEN:** Temari does not know about the indirect delivery in this scene; do not infer her reaction.
+- **Temari — OPEN:** whether Temari later sees, accepts or wants the supplies is unknown.
 
 ## 12.2 Baking is a generalized care practice, not Temari-exclusive behavior
 
@@ -779,6 +792,8 @@ Tsubame ranks first again academically. Sena loses to her. Rinami performs aroun
 Tsubame gives a simple prescription: study the planned material at the planned time every day. Mao says the difficulty is actually doing that consistently. Rinami identifies that consistency itself as one of Tsubame's strengths.
 
 Sena proposes a group study session so they can absorb Tsubame's knowledge and beat her next time. Tsubame agrees, warns she will be strict—especially with Mao—and finally needles Sena with the childhood nickname **“crybaby Sena-chan.”**
+
+**Guarded part 02, 2026-12-03.** Tsubame says she prepares and reviews every day (L44), asks what is difficult about doing the scheduled work (L61), and speaks more sharply when she promises strict instruction for Mao (L125). The listeners distinguish her comic surprise from the slower familiar nickname at L152. Mao’s difficulty reflects her own account of balancing lessons. Literal puzzlement and an insensitive boast are both possible. Sena’s reply belongs to Sena, with earlier council business and academic scores beyond the reported placement outside this scope. [Guarded Tsubame adjudication](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 The scene gives the senior quartet a very useful mundane topology:
 
@@ -1042,7 +1057,7 @@ Support-card AV is lower priority than the already identified major story/dialog
 
 1. **`adv_csprt-1-0001_02` — Temari/Saki volunteer collision.** Distinguish irritation, genuine competitive animation, and the moment Saki becomes interesting.
 2. **`adv_csprt-1-0004_01` — Rinami visual acting before/after relational reframing.** Verify whether delivery materially changes when the trainer removes “little-sister” imitation.
-3. **`adv_csprt-1-0010_01` — Misuzu leaves Temari's drink/towel indirectly.** Delivery and pauses are central to whether the scene reads primarily as grief, restraint, possessiveness, habit, or a mixture.
+3. **`adv_csprt-1-0010_01` — Misuzu proposes leaving the drink and towel near Temari’s things.** Delivery and pauses are central to whether the scene reads primarily as grief, restraint, possessiveness, habit, or a mixture.
 4. **`adv_csprt-1-0012_02` — senior quartet study scene / `泣き虫星南ちゃん`.** Useful for Tsubame–Sena private-rival register and Mao/Rinami group rhythm.
 
 ## P1
@@ -1121,3 +1136,15 @@ This tranche particularly strengthens later simulation/reconstruction work becau
 `GKM_SUPPORT_SERIES_02_PART_001_025_DEEP_READING.md`
 
 Use `support_series_2_part_001-025.dialogue.txt` as the complete next source boundary. Preserve source-story grouping, do not assume support-story number is diegetic chronology, update `GKM_SUPPORT_AND_EVENT_PARTICIPANT_INDEX` for every story, and continue routing durable findings into character/relationship/continuity/institution/theme/register/NPC/source-locator/AV infrastructure.
+
+## Later Source Lock 1.2 reading of Rinami’s rehearsal — 2026-11-25
+
+The paired support `adv_csprt-1-0004_01` recording supports a difference between the two acted handkerchief offers. The trainer’s prompts and situational approval stand. The retry has smoother reported phrasing together with a change in scoring and presentation. The scene leaves the content of Rinami's circumstances and the person she pictures open. Do not use this exercise to infer an innate older-sister register or a measured change in speaking speed. [Five support-card adjudications](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Support 1-0005 part 01 recorded follow-up — 2026-11-26
+
+In support 1-0005 part 01 Hiro asks Temari for advice more severe than the feedback Temari gives China. Temari’s hesitant outward answer and her inward alarm have separate audience roles. Hiro says she would welcome criticism. This guard supplies no actual harsh criticism or outcome. The delivery of L55 and L98 differs from the player-audible inner lines L70, L78, L117 and L124. Part 02 and its separate participants retain their source scope. [Support 1-0005 part 01 recording](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md#hiro-asks-temari-for-sharper-advice).
+
+## Temari and Misuzu guarded write-through — 2026-12-05
+
+For 1-0001 part02, Temari’s separate Q593/B answer preserves her initiative, the interrupted concession to Saki, her claim to the next turn and her protests when Saki wants to go first again. L66/L137 are Temari’s player-only appraisals; neither is spoken to Saki. The Trainer’s mediation makes the competing desires practicable, with no exercise, song or independently established affection in the guard. L137 completes before the tightened82.566s child cap; the older82.579s edge remains superseded. Saki’s earlier accepted answer retains its own scope. [Guarded Temari disposition](../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#peer-limits-defense-and-opportunity).

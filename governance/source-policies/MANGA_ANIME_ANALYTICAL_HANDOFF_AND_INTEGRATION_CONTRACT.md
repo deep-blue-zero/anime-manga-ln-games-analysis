@@ -2,16 +2,16 @@
 title: Manga / Anime Analytical Handoff and Integration Contract
 artifact_id: MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT
 artifact_type: analytical_handoff_integration_contract
-version: "1.1"
+version: "1.7"
 status: canonical
-scope: cross-session analytical transfer, evidence-state preservation, receipt, integration acceptance, and the named-subject and referential-clarity standard for analytical prose
+scope: cross-session analytical transfer, evidence-state preservation, receipt, integration acceptance, and analytical language, quotation, register and referential clarity
 created: 2026-09-13
-last_updated: 2026-10-14
+last_updated: 2026-12-28
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 canonical_home: governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md
-drafted_against_commit: b331a3b746622760db394ac1a79367263236336f
+drafted_against_commit: 3b16421dec2d0f8dc91088c981791eb87b348dc9
 supersedes: null
 superseded_by: null
 ---
@@ -26,9 +26,11 @@ The reusable [stage handoff template](templates/MANGA_ANIME_ANALYTICAL_STAGE_HAN
 
 ## 1. When a handoff is required
 
-Use this contract when responsibility moves to a different session/environment and the receiving operation could otherwise lose scope, source provenance, analytical substance, unresolved evidence needs, or concurrency state. Important examples are architecture-to-local integration, local-to-cloud synthesis, cloud-to-local AV completion, and interrupted long-run recovery.
+Use this contract when responsibility moves to a different session/environment and the receiving operation could otherwise lose scope, source provenance, analytical substance, unresolved evidence needs, or concurrency state. Important examples are architecture-to-local integration, local-to-cloud synthesis, cloud-to-local AV completion, and interrupted long-run recovery. The [audiovisual reconciliation protocol](MANGA_ANIME_AUDIOVISUAL_RECONCILIATION_PROTOCOL.md) specializes this contract for the relay between bundle-mediated reading and continuous audiovisual review.
 
 A trivial internal action need not create a new artifact. For substantial transfers, use one operational packet with one start-here surface. This packet does not become another current series entrypoint.
+
+Specialist and reviewer contributions inside one source-unit transaction ([topology Section 4.1](MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading)) are preserved in that unit's transaction record under topology Section 4.1.5. They need a packet under this contract only when a responsibility, rather than a contribution, changes hands, or when substantial work would otherwise be lost.
 
 ## 2. Identity, scope, and authority
 
@@ -133,7 +135,7 @@ The receiving analyst may revise supported conclusions, but must identify a reas
 
 Before handoff, the producer verifies that delivered files exist, their identities and target paths are explicit, scope and limitations match actual work, output hashes/counts match the package, and pending obligations have a next owner.
 
-Read back the final delivered documents. Check for truncation, broken tables, missing sections, unresolved placeholders, corrupted names, unsupported locators, and accidental inclusion of internal operational material. Perform the name-and-reference check in section 15.6 on substantial analytical prose. Record known defects rather than passing them off as completed work.
+Read back the final delivered documents. Check for truncation, broken tables, missing sections, unresolved placeholders, corrupted names, unsupported locators, and accidental inclusion of internal operational material. Perform the editorial check in section 15.6 on substantial analytical prose. Record known defects rather than passing them off as completed work.
 
 A brief synopsis is useful as navigation, but must accompany rather than replace substantive outputs. The packet should say what must not be redone and what must still be tested.
 
@@ -159,11 +161,13 @@ The exact-head check required for publication is separate from a file hash. A ma
 
 ## 11. Semantic acceptance criteria
 
-Acceptance must evaluate the artifact's actual responsibility, not only syntax or length. At minimum check source-boundary accuracy, traceable consequential claims, epistemic distinctions, state/relationship specificity where relevant, counterevidence, required-channel closure, consistency with current eligible corpus state, preservation of incoming analytical substance, and, for substantial analytical prose, the named-subject and referential-clarity standard in section 15.
+Acceptance must evaluate the artifact's actual responsibility, not only syntax or length. At minimum check source-boundary accuracy, traceable consequential claims, epistemic distinctions, state/relationship specificity where relevant, counterevidence, required-channel closure, consistency with current eligible corpus state, preservation of incoming analytical substance, and, for substantial analytical prose, the complete writing standard in section 15.
 
 A full raw-source reread is not universally required. Verify the sources needed for high-impact new claims, quotations, contested conclusions, suspect locators, and representative checks appropriate to the artifact. Record the review scope; do not imply exhaustive verification when only a bounded audit was performed.
 
 For AV integration, verify the actual inspection route and whether new findings change interpretation. For mature synthesis, check that it makes an argument rather than restates headings. For reconstruction, check its behavior/state constraints and prediction responsibilities separately from literary prose.
+
+For a substantive sequential source reading, acceptance also establishes the criteria of topology Section 4.1.6. A multi-agent review receipt is evidence of process, not of correctness.
 
 Passing a repository validator is necessary where required, but it is not a literary-quality certificate.
 
@@ -191,11 +195,13 @@ A handoff is inadequate when it supplies only a summary of a substantial monogra
 
 Repair the missing component or deliver truthfully bounded work. Do not solve a transfer defect by inventing evidence or flattening the analysis until it fits a convenient payload.
 
-## 15. Named subjects and referential clarity in analytical prose
+<a id="15-named-subjects-and-referential-clarity-in-analytical-prose"></a>
+
+## 15. Analytical language, quotations, register and referential clarity
 
 > **Analyze characters as identifiable individuals, not interchangeable narrative functions. Keep a role when it explains the story; keep anonymity when the source requires it.**
 
-This section applies to all substantial analytical prose in the corpus, whether or not the work crosses sessions: sequential readings and synopses, character monographs, relationship studies, specialist and integrated syntheses, causal analyses and event reconstructions, and longitudinal or retrospective commentary, for manga, anime, light novels, visual novels, game scripts and comparable sources. It is a writing and acceptance standard. It does not prescribe document structure, and project methods apply it through their existing authority without restructuring.
+This section applies to all substantial analytical prose in the corpus, whether or not the work crosses sessions: sequential readings and synopses, character monographs, operational reconstruction models, relationship and comparative studies, specialist and integrated syntheses, causal analyses and event reconstructions, and longitudinal or retrospective commentary, for manga, anime, light novels, visual novels, game scripts and comparable sources. It is a writing and acceptance standard. Project methods retain their document structures except for the presentation of standalone operational character models specified in section 15.9.
 
 ### 15.1 Named-subject default
 
@@ -217,6 +223,12 @@ A source-facing reconstruction may keep an initially unnamed figure unnamed when
 
 Do not resolve an identity the evidence treats as inference; keep it marked as inference. Do not invent names for unnamed characters. Do not replace an alias before the identity relationship is established at the relevant boundary. Do not expose a secret identity in a passage meant to preserve first-encounter knowledge. Do not conflate characters who occupy similar roles. Preserve meaningful changes of name, title or persona. Do not give a character, or an earlier passage, knowledge that arrives only later. Intentional anonymity, mistaken identity and concealment are narrative phenomena, not prose defects.
 
+**Japanese name readings and official spellings.** Treat the written name, its Japanese reading, and its official Latin-script or English spelling as separate, evidence-bearing facts. For each newly introduced or substantively revised name, preserve the original script exactly as attested; verify the kana reading using source furigana/ruby, an attributable official Japanese name/profile listing, or an unambiguous spoken identification of that same person in authorized material. An ordinary kanji reading, dictionary, automated transcription, fan database, or model inference is not proof of a personal-name reading. A spoken witness establishes only what can actually be heard and attributed, not the spelling by itself.
+
+Prefer an official English or Latin-script spelling verified for the applicable work, medium, continuity and edition (for example, the licensed light-novel spelling for that light-novel subject). An approved verified kana reading may be romanized consistently when no official spelling is verified; label it as project transliteration, not official localization. Record the forms, whether each is verified, transliterated, disputed or unknown, and an exact source locator or attributable official metadata reference in the existing project name/identity ledger, reading or acceptance record. Official naming metadata establishes only the named form, not narrative admission, identity across adaptations or any new character fact. Do not acquire otherwise unauthorized sources, consult future narrative material to settle a prospective name, or silently resolve conflicting readings/spellings. Preserve disagreements with source/continuity qualifiers and use the source-script name or an unambiguous descriptive reference while unresolved. A descriptive reference is not an invented name.
+
+Keep established identities and their identifiers stable; apply the registry-specific rules in [Character discovery: name evidence](../../characters/README.md#name-evidence-and-stable-identifiers). If a spelling or reading correction changes identity or attribution, use the substantive correction route rather than an editorial substitution.
+
 ### 15.3 Attribution
 
 A reader should be able to tell which named person acted, who observed it, who formed a belief or inference, who spoke and who received the communication, who was affected by a decision, and whether an invoked title matters to the interpretation. Avoid sequences in which one descriptor, such as the girl, the teacher or the prince, could refer to different people without an explicit transition. A causal sentence must keep its actual agent.
@@ -227,22 +239,114 @@ Use a role label when it carries analytical work the name alone would not: a rep
 
 ### 15.5 Frozen and historical artifacts
 
-Reference repairs in frozen or historical analytical material remain subject to existing edit authority, the archive policy, and the [frozen-release protections in routing section 8.4](../CHATGPT_AUTHORITY_AND_ROUTING.md#84-frozen-release-administrative-maintenance). This section grants no new edit authority. Do not edit artifacts declared byte-immutable, hash-locked or archival-locked, or assigned `NONE_FROZEN`; keep those artifacts unchanged and direct the repair to an already authorized separate erratum, wrapper or successor, as applicable. Incrementing a version does not waive any authority restriction or lock.
+Reference repairs in frozen or historical analytical material remain subject to existing edit authority, the archive policy, and the [frozen-release protections in routing section 8.2](../AGENT_ROUTING.md#84-frozen-release-administrative-maintenance). This section grants no new edit authority. Do not edit artifacts declared byte-immutable, hash-locked or archival-locked, or assigned `NONE_FROZEN`; keep those artifacts unchanged and direct the repair to an already authorized separate erratum, wrapper or successor, as applicable. Incrementing a version does not waive any authority restriction or lock.
 
 Where existing authority and protections permit the edit, a repair that only restores names or resolves ambiguity, leaving attribution, focalization, historical knowledge, claims, observations, locators and arguments unchanged, may be applied as a recorded editorial repair: increment the artifact's version and keep a record of what changed and why. A change that alters attribution, focalization, knowledge state or claim meaning is a substantive correction and uses the archive policy's revision vocabulary and a visible erratum; it is never folded silently into an editorial pass.
 
 ### 15.6 Editorial verification before semantic acceptance, authority promotion, or integration
 
-Before semantic acceptance, authority promotion, or integration of substantial analytical prose, perform a bounded name-and-reference check:
+Before semantic acceptance, authority promotion, or integration of substantial analytical prose, perform a bounded editorial check. Include the following name-and-reference check and review the same sample against sections 15.7–15.10.
 
 1. Sample the introduction or synopsis, at least one substantial middle section, and the concluding synthesis or exit state. For long, character-intensive documents, extend the sample to every major relationship and any section where actors could be confused.
-2. Ask: are known people consistently identifiable; are titles serving a purpose; is anyone reduced to a recurring archetype or functional label; are pronouns unambiguous; is concealment preserved where the source requires it; are speaker, thinker and recipient correctly attributed; does each description respect its knowledge boundary?
-3. Classify material findings as `JUSTIFIED_ROLE_REFERENCE`, `SOURCE_REQUIRED_ANONYMITY`, `KNOWLEDGE_BOUNDARY_REQUIRED`, `UNNECESSARY_GENERICIZATION`, `AMBIGUOUS_REFERENT` or `INCORRECT_IDENTITY_OR_ATTRIBUTION`, and repair only supported defects.
-4. Record the sampled scope and material findings in the producer closeout, acceptance or integration record.
+2. Ask: are known people consistently identifiable; are titles serving a purpose; is anyone reduced to a recurring archetype or functional label; are pronouns unambiguous; is concealment preserved where the source requires it; are speaker, thinker and recipient correctly attributed; does each description respect its knowledge boundary? For newly introduced or substantively revised Japanese names, check the recorded original form, reading, official spelling or labeled transliteration, source locator, and unresolved status against section 15.2; a name is not verified merely by repeated use.
+3. Classify material name and reference findings as `JUSTIFIED_ROLE_REFERENCE`, `SOURCE_REQUIRED_ANONYMITY`, `KNOWLEDGE_BOUNDARY_REQUIRED`, `UNNECESSARY_GENERICIZATION`, `AMBIGUOUS_REFERENT` or `INCORRECT_IDENTITY_OR_ATTRIBUTION`, and repair only supported defects.
+4. Check the language of exposition and the register appropriate to the artifact, including the prohibition on first-person analytical narration in section 15.9. Distinguish analyst self-reference from attributed quotations and necessary operational provenance; verify that any editorial conversion preserves the strength and basis of the claim. Can a reader identify the evidence for each consequential inference in the sample? Include a quotation and its English rendering if present, extending the sample as needed. Check accuracy, attribution and any ambiguity that affects the argument. Section 11's source verification requirements still apply.
+5. For sustained argument, trace a central judgment through a concrete detail to its implications and strongest material qualification. For shorter records, check that the wording preserves attribution, uncertainty and limits. For standalone operational character models, include the [model review](../analytical-methods/CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md#editorial-review) in this same sample, within the scope of the work.
+6. Record the sampled scope, material findings and their disposition in the existing producer closeout, acceptance or integration record. Use the classifications in step 3 for name and reference findings only. Describe other issues in plain language. Correct material departures before acceptance or record the affected work as pending.
 
 A mechanical scanner may list candidate labels for review. It must not certify correctness by frequency counts, and it must not perform automatic substitution. The check requires human-readable semantic judgment.
 
+### 15.7 Language of analysis
+
+Write analytical exposition in English, including descriptive headings, summaries, arguments, conclusions and analytical commentary in tables and ledgers. Inspect sources directly in the languages and editions the project admits. The publication language imposes no translation step on source inspection. Retain canonical names, original titles, locators, identifiers and controlled vocabulary. Gloss significant foreign terms in English on first use.
+
+### 15.8 Quotations and translation
+
+Quote the verified wording of the source actually inspected. Follow each non-English direct quotation immediately with a parenthetical English translation. For example, an illustrative Japanese phrase is 「仕方がない」 (“It can't be helped”). English quotations need no duplicate rendering. Keep quotations brief, attributable and traceable under the project's citation and publication rules.
+
+Distinguish verbatim evidence from paraphrase and reconstruction. Identify a borrowed translation by edition or track. A single document-level note may identify analyst translations throughout. If only a localization is available, identify it and limit the claim accordingly. Never back-translate to supply an unattested original or silently substitute subtitles for spoken dialogue.
+
+Where an interpretation turns on register, wordplay, forms of address or an omitted subject, explain what the English rendering loses. Preserve plausible alternatives when the wording leaves a consequential question open. A choice made in translation cannot independently establish the interpretation it assumes.
+
+### 15.9 Register by analytical purpose
+
+Use clear academic prose in episode, chapter, volume and equivalent sequential readings. Identify what the source shows, who perceives or reports it, and how the evidence supports the interpretation. Qualify uncertain motives and address credible alternatives when they affect the conclusion. A useful test is whether a later reader could identify what evidence would change the judgment.
+
+For example, if a scene shows a speaker pausing before an answer, describe the timing and context. Explain what supports an inference of reluctance and whether another explanation remains plausible. Avoid narrating an inferred private struggle as an observed event.
+
+**Analytical voice and grammatical person.** Use an impersonal, third-person academic voice in all substantial analytical exposition covered by this section, including sequential readings, character reconstructions, relationship studies, monographs and syntheses. Do not use first-person singular or plural analyst narration (for example, "I argue," "I read this as," "my interpretation," or the editorial "we"). Present arguments through the evidence, the analysis or explicitly identified analytical judgments, not the rhetorical identity of an authoring model. Preserve attribution of observations, inferences, hypotheses, competing interpretations, uncertainty and confidence. Impersonal prose does not require passive voice or imply that an inference is an established fact.
+
+This prohibition does not apply to attributed source quotations, character dialogue, narrator speech or their faithful translations, or to clearly demarcated methodological and operational records where first-person attribution is necessary to document actual inspection, actions, independent contributions or analytical provenance. Prefer precise, objective descriptions of those procedures and retain relevant distinctions between observers. Do not remove or obscure necessary provenance to satisfy the voice standard.
+
+For example, replace "I interpret the pause as reluctance" with "The pause supports an inference of reluctance," retaining the evidence and any alternative explanations. Replace "I did not find an earlier occurrence" with "A search of the admitted earlier material did not identify an occurrence," retaining the actual search scope and limitations. Do not convert a bounded negative finding into proof of absence. Editorial conversion must preserve the claim, evidentiary basis, locators, knowledge boundary, uncertainty, counterarguments and substantive reasoning. Apply section 15.10; no retrospective rewrite or new edit authority is implied.
+
+#### Analytical Monograph Register
+
+Write substantial analysis across the corpus in an impersonal, thesis-driven scholarly voice. Give the reader an interpretation worth testing and the means to judge it. A synthesis should state its governing thesis early, identify the question it answers and let the evidence determine how far the answer holds. If the evidence leaves the central question open, explain what can still be established and where the alternatives diverge.
+
+**Develop the argument.** Start from something specific that a person says, does, perceives or fails to notice, or from a choice of language, framing, sequence or form. Explain why that detail bears on the claim. A description such as *self-sacrificing* leaves several questions open. Who chose the cost? Who else incurred it? What happened when the same choice was available at someone else's expense? Pursue the distinctions that change the reading. Use an abstract term only when its meaning is clear in the conduct or form it explains.
+
+**Test the explanation.** Give a credible competing reading its strongest evidence. Identify what it explains well, where it fails and what would distinguish the accounts if the evidence cannot. Follow changes across occasions when the scope permits. A character may recognize a mistake long before gaining the capacity to act differently. Preserve such uneven development, genuine contradictions and disagreement between observers. Avoid inventing a motive, a rival or a developmental arc to complete an argument.
+
+**Write with a discernible judgment.** Name the actor and use direct verbs. State supported conclusions plainly and place uncertainty beside the proposition it qualifies. Give headings enough substance to orient the reader. A precise contrast, a change of pace or a brief concluding sentence can make a difficult inference memorable. The preceding analysis must earn that emphasis. Avoid conversational asides, repeated declarations of importance, stock reversals and strings of abstract labels. A strong conclusion tells the reader what the evidence changes about the opening claim.
+
+#### Stylistic exemplar
+
+The reference is [*Hikigaya Hachiman — Narration, Self-Deception, and Growth*, V2](../../series/oregairu/V2%20Analysis/05%20Specialist%20Synthesis/02_HIKIGAYA_HACHIMAN_NARRATION_SELF_DECEPTION_AND_GROWTH.md) (full-series spoilers). Section 2 distinguishes detecting possible interest, judging how likely it is and allowing it to guide action. Section 7 shows how a familiar explanation can retain its force within a narrower range. Section 12 tracks two related capacities developing at different rates. Section 23 turns the argument's own assumptions into questions that could weaken it. Section 25 returns to the opening problem with a more precise answer.
+
+These passages illustrate how to reason in prose. Follow this contract for names, translations, attribution and evidence. The exemplar supplies no findings for another work and prescribes no jargon, cadence, paragraph length or quota of rhetorical contrasts. Consulting it is optional. Keep it outside blind and restricted reading assignments unless expressly within scope.
+
+#### Application by artifact
+
+| Artifact | What the register requires |
+|---|---|
+| Sequential reading or synopsis | Preserve the events, viewpoint and knowledge available at the unit. Keep the synopsis intelligible as a sequence of events. Develop local interpretations in the analysis and leave later outcomes open. |
+| Monograph, relationship study, specialist or integrated synthesis | Sustain a thesis across the most informative cases. Explain ordinary conduct as well as exceptional decisions. Account for changes of perspective, form and relationship where they affect the argument. |
+| Comparative study | Establish the basis for comparison. Explain which differences in context, medium or evidence could account for the apparent contrast and qualify the conclusion accordingly. |
+| Ledger, table or audiovisual observation | Keep the entry concise and attributable. Preserve locators, the channel inspected and the distinction between observation and inference. A short record need not contain an essay. |
+| Operational reconstruction model | State the conditions, expected conduct and limits in concise prose. Use the [character reconstruction editorial standard and model template](../analytical-methods/CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md) for standalone models, including those built under project-specific methods. |
+
+**Illustration with invented evidence.** At two rehearsals, Nell volunteered to play first. At the public recital she asked to go second. A ledger can stop with those observations and their locators. A synthesis might continue as follows.
+
+> At rehearsal, the other players had been waiting for someone to begin. Nell broke the silence both times. At the recital the order was already settled when she asked to exchange places. The contrast suggests that Nell is willing to end a delay even if she has little preference for the opening spot. Yet she may simply enjoy playing first in private. What would she do at a rehearsal where another player was already scheduled to open?
+
+The same distinction matters in a model. A stalled rehearsal supports a conditional expectation that Nell might volunteer again. Whether she would volunteer to open a public performance remains uncertain. The [model template](../analytical-methods/CHARACTER_RECONSTRUCTION_EDITORIAL_STANDARD.md#worked-rule) shows how to preserve that limit.
+
+Other artifacts retain the outline, evidence labels, coverage and review standards their methods require.
+
+### 15.10 Applicability and preservation
+
+Apply these conventions to new analytical prose and substantive revisions, including work still awaiting initial acceptance. Limit review of previously accepted work to the revised scope. An explicit owner instruction may specify an exception for a named output. Record its scope in the existing project or acceptance record. The language of a source or earlier reading alone creates no exception.
+
+Source transcripts, raw evidence fields, machine syntax and creative passages retain their own conventions. The surrounding analysis follows this standard. Existing restrictions on source publication remain in force.
+
+This amendment requires no retrospective conversion and grants no edit authority. Respect section 15.5 and all existing freezes. In separately authorized translations, preserve claims, uncertainty, dissent, evidence locators and the original knowledge boundary. Record substantive reinterpretation separately under section 7 and the applicable correction procedure.
+
 ## Changelog
+
+### v1.7 - 2026-12-28 - Analytical Monograph Register
+
+Sections 15.6 and 15.9 apply the register by analytical purpose, identify the Hachiman synthesis as a stylistic exemplar and include standalone model presentation in the existing editorial review. Section 15.10 continues to govern revisions and exceptions.
+
+### v1.6 - 2026-12-24 - Japanese name evidence
+
+Adds source-bound verification of Japanese names, readings and official spellings to section 15.2 and its existing editorial acceptance check. Preserves stable IDs, knowledge boundaries, disputed forms and frozen artifacts; no retrospective conversion or source admission is authorized.
+
+### v1.5 - 2026-12-23 - Impersonal analytical voice
+
+Specifies third-person analytical exposition in section 15.9 and checks it in section 15.6. Preserves source quotations, necessary methodological and operational provenance, epistemic distinctions, and existing applicability and freeze protections. No retrospective conversion is required.
+
+### v1.4 - 2026-12-23 - Analytical writing conventions
+
+Extends section 15 and its existing editorial review to cover exposition, translation fidelity and register. Preserves sections 15.1–15.5 and the prior section 15 anchor.
+
+### v1.3 - 2026-11-15 - Multi-agent source reading
+
+Section 1 keeps intra-unit specialist and reviewer contributions in the unit's transaction record under topology Section 4.1 rather than requiring a packet for each, and Section 11 adds that section's acceptance criteria for substantive source readings. Transfer, receipt and publication requirements are unchanged.
+
+### v1.2 - 2026-10-24 - Audiovisual reconciliation link
+
+Points the bundle-mediated to continuous-AV relay to the audiovisual reconciliation protocol, which specializes this contract. No requirement here changes.
 
 ### v1.1 - 2026-10-14 - Named subjects and referential clarity
 

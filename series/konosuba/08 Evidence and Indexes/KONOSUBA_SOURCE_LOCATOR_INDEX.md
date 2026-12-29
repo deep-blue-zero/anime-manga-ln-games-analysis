@@ -1660,3 +1660,475 @@ The [Yunyun index](KONOSUBA_YUNYUN_EVIDENCE_INDEX.md) routes18families with four
 | MAIN-13-U022 | text/part0020.html / 5 | ILLUSTRATION_AND_DESIGN_CREDITS;newprincipalcredit0 |
 | MAIN-13-U023 | text/part0021.html / 16 | COLOPHON_AND_IMPRINT;newprincipalcredit0 |
 | MAIN-13-U024 | text/part0022.html / 0 | BOOKWALKER_RETAILER_WRAPPER;newprincipalcredit0 |
+
+
+## MAIN-14 excluded-component accepted routes — 2026-10-19T19:19:44.536714+00:00
+
+[Register](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_COMPONENT_REGISTER.json), [reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_DEEP_READING.md), [voice](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_VOICE_REGISTER.md), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V14_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern new/inherited boundaries. All18new textual resources129P and29unique native images actually received and uncoded-sealed. Eight accepted principal members2691P remain exact with zero new principal-pass credit. New57P electronic bonus『少女の苗は無邪気に嗤う』,22P creator afterword and50other wrapper/contents/heading/credit slots. Cover/profile/montage/banners/decorative vacation art, Nerimaki's imagined contributor comic and NEXT15 keep separate planes. All2691retained principal base-textP across8complete units were actually re-received for current image/identity/agency/chronology precision; no fresh retained ruby/residual, whole-EPUB or independent validation claim. Counts are not a global narrative denominator. Selected17premises/41writtenfragments;31principal+8party individualcomparisons/fourtypeddiagnostics/seven Iris NT and seven Yunyun unscored rows including two explicit near cases. 39explicit informed comparisons:5narrowA01-D01-D06-E05-E07compatibilities/2partialK07-E01/32full-guardNT;4typeddiagnostics;7IrisNT/7Yunyununscored including2explicit nearcases preserve original fields. Yunyun makes actual new bonus choices;0full SY guards are established. Retained context is not a fresh trial; no blind score, accuracy or confidence update. 12appends across tenledgers/44qualifications. Supplemental19/mixed5 andMAIN01-MAIN13fullgates plusIris/Yunyuncohorts remainclosed; MAIN-14analysis accepted/publicationpending;other3mainexcluded programs remain;globalcomponentpercentage null.
+
+| Unit | Native member / slots | Disposition |
+|---|---|---|
+| MAIN-14-U001 | OEBPS/Text/cover_page.xhtml / 0 | COVER_WRAPPER_YUNYUN_MEGUMIN_KAZUMA;newprincipalcredit0 |
+| MAIN-14-U002 | OEBPS/Text/part0000.xhtml / 0 | CROPPED_COVER_FRONTMATTER;newprincipalcredit0 |
+| MAIN-14-U003 | OEBPS/Text/part0001.xhtml / 0 | COLOR_PARTY_YUNYUN_MONTAGE_RETAINED_QUOTES;newprincipalcredit0 |
+| MAIN-14-U004 | OEBPS/Text/part0002.xhtml / 0 | RASTER_CONTENTS_UNJOINED_MAID_CHIBI;newprincipalcredit0 |
+| MAIN-14-U005 | OEBPS/Text/part0003.xhtml / 0 | DARKNESS_SUMMER_VACATION_DECORATIVE_ART;newprincipalcredit0 |
+| MAIN-14-U006 | OEBPS/Text/part0004.xhtml / 0 | MEGUMIN_SUMMER_VACATION_DECORATIVE_ART;newprincipalcredit0 |
+| MAIN-14-U007 | OEBPS/Text/part0005.xhtml / 6 | TITLE_IMPRINT;newprincipalcredit0 |
+| MAIN-14-U008 | OEBPS/Text/part0006.xhtml / 7 | RIGHTS_AND_ELECTRONIC_NOTICE;newprincipalcredit0 |
+| MAIN-14-U009 | OEBPS/Text/part0007.xhtml / 13 | TEXTUAL_CONTENTS;newprincipalcredit0 |
+| MAIN-14-U010 | OEBPS/Text/part0008.xhtml / 0 | RASTER_EDITORIAL_CHARACTER_PROFILE;newprincipalcredit0 |
+| MAIN-14-U011 | OEBPS/Text/part0009.xhtml / 15 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-14-U012 | OEBPS/Text/part0010.xhtml / 418 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-14-U013 | OEBPS/Text/part0011.xhtml / 573 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-14-U014 | OEBPS/Text/part0012.xhtml / 404 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-14-U015 | OEBPS/Text/part0013.xhtml / 85 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-14-U016 | OEBPS/Text/part0014.xhtml / 681 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-14-U017 | OEBPS/Text/part0015.xhtml / 384 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-14-U018 | OEBPS/Text/part0016.xhtml / 131 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-14-U019 | OEBPS/Text/part0017.xhtml / 22 | CREATOR_AFTERWORD_NOT_NEW_FICTION;newprincipalcredit0 |
+| MAIN-14-U020 | OEBPS/Text/part0018.xhtml / 0 | ILLUSTRATOR_NERIMAKI_IMAGINED_MEGUMIN_YUNYUN_COMIC;newprincipalcredit0 |
+| MAIN-14-U021 | OEBPS/Text/part0019.xhtml / 0 | FUTURE_VOLUME15_PROMOTIONAL_STAGED_SCRIPT;newprincipalcredit0 |
+| MAIN-14-U022 | OEBPS/Text/part0020.xhtml / 4 | SEPARATE_ELECTRONIC_BONUS_HEADING;newprincipalcredit0 |
+| MAIN-14-U023 | OEBPS/Text/part0021.xhtml / 57 | SEPARATE_ELECTRONIC_BONUS_FICTION;newprincipalcredit0 |
+| MAIN-14-U024 | OEBPS/Text/part0022.xhtml / 5 | ILLUSTRATION_AND_DESIGN_CREDITS;newprincipalcredit0 |
+| MAIN-14-U025 | OEBPS/Text/part0023.xhtml / 15 | COLOPHON_AND_IMPRINT;newprincipalcredit0 |
+| MAIN-14-U026 | OEBPS/Text/part0024.xhtml / 0 | BOOKWALKER_RETAILER_WRAPPER;newprincipalcredit0 |
+
+
+## MAIN-15 excluded-component accepted routes — 2026-10-19T20:16:57.387976+00:00
+
+[Register](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_COMPONENT_REGISTER.json), [reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_DEEP_READING.md), [voice](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_VOICE_REGISTER.md), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V15_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern new/inherited boundaries. All19new textual resources108P/ruby/residuals and27unique native images actually received and uncoded-sealed. Seven accepted principal members3013P remain exact with zero new principal-pass credit. New57P electronic bonus『貴族スタイル』,14P creator afterword and37other notice/contents/heading/colophon/use slots. Current retained native precision recheck1088unique BASE-TEXTP across6of7units, with onlyPr44/Ep65complete; no fresh retained ruby/residual/C3whole-unit/whole-EPUB/independent reading claim. Cover/montage/main illustrations, anniversary composition, editorial profile, illustrator's note-drafting vignette, jacket biographies and NEXT16 retain distinct planes. Counts are not a global narrative denominator. Selected12premises/36writtenfragments;31principal+8party individualcomparisons/fourtypeddiagnostics/seven Iris NT and seven Yunyun full-predicate NT rows. 39explicit informed comparisons:4narrowD06/E03/E05/E07compatibilities,4partialK04/K07/D01/E01,31full-trigger-absent. Four typeddiagnostics;7IrisNT/7YunyunNT preserve original fields. Neither actor chooses in the new bonus; retained context is not a fresh trial; overlapping source-local matches are not independent validation, accuracy or confidence updates. 12appends across tenledgers/44qualifications. Supplemental19/mixed5 andMAIN01-MAIN14fullgates plusIris/Yunyuncohorts remainclosed; MAIN-15analysis accepted/publicationpending;other2mainexcluded programs remain;globalcomponentpercentage null.
+
+| Unit | Native member / slots | Disposition |
+|---|---|---|
+| MAIN-15-U001 | OEBPS/Text/cover_page.xhtml / 0 | FULL_COVER_WRAPPER_AQUA_KAZUMA;newprincipalcredit0 |
+| MAIN-15-U002 | OEBPS/Text/part0000.xhtml / 0 | DEPENDENT_CROPPED_COVER_FRONTMATTER;newprincipalcredit0 |
+| MAIN-15-U003 | OEBPS/Text/part0001.xhtml / 0 | COLOR_MONTAGE_ACCEPTED_MAIN_QUOTES;newprincipalcredit0 |
+| MAIN-15-U004 | OEBPS/Text/part0002.xhtml / 0 | COLOR_NIGHT_BALCONY_ACCEPTED_MAIN_SCENE;newprincipalcredit0 |
+| MAIN-15-U005 | OEBPS/Text/part0003.xhtml / 0 | FIFTH_ANNIVERSARY_COMMEMORATIVE_COMPOSITION;newprincipalcredit0 |
+| MAIN-15-U006 | OEBPS/Text/part0004.xhtml / 0 | RASTER_CONTENTS_ERIS_LEFT_UNJOINED_NUN_RIGHT;newprincipalcredit0 |
+| MAIN-15-U007 | OEBPS/Text/part0005.xhtml / 0 | RASTER_TITLE_IMPRINT;newprincipalcredit0 |
+| MAIN-15-U008 | OEBPS/Text/part0006.xhtml / 4 | ELECTRONIC_NOTICE_AND_RIGHTS;newprincipalcredit0 |
+| MAIN-15-U009 | OEBPS/Text/part0007.xhtml / 13 | TEXTUAL_CONTENTS;newprincipalcredit0 |
+| MAIN-15-U010 | OEBPS/Text/part0008.xhtml / 0 | RASTER_EDITORIAL_CHARACTER_PROFILE;newprincipalcredit0 |
+| MAIN-15-U011 | OEBPS/Text/part0009.xhtml / 44 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-15-U012 | OEBPS/Text/part0010.xhtml / 505 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-15-U013 | OEBPS/Text/part0011.xhtml / 958 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-15-U014 | OEBPS/Text/part0012.xhtml / 548 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-15-U015 | OEBPS/Text/part0013.xhtml / 520 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-15-U016 | OEBPS/Text/part0014.xhtml / 373 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-15-U017 | OEBPS/Text/part0015.xhtml / 65 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-15-U018 | OEBPS/Text/part0016.xhtml / 14 | CREATOR_AFTERWORD_AND_ILLUSTRATOR_NOTE_DRAFTING_VIGNETTE;newprincipalcredit0 |
+| MAIN-15-U019 | OEBPS/Text/part0017.xhtml / 0 | NEXT16_PROMOTIONAL_STAGED_HOUSEHOLD_SCRIPT;newprincipalcredit0 |
+| MAIN-15-U020 | OEBPS/Text/part0018.xhtml / 2 | SEPARATE_ELECTRONIC_BONUS_HEADING;newprincipalcredit0 |
+| MAIN-15-U021 | OEBPS/Text/part0019.xhtml / 57 | SEPARATE_ELECTRONIC_BONUS_FICTION;newprincipalcredit0 |
+| MAIN-15-U022 | OEBPS/Text/part0020.xhtml / 0 | FULL_WRAP_JACKET_BIOGRAPHIES_AND_BLURB;newprincipalcredit0 |
+| MAIN-15-U023 | OEBPS/Text/part0021.xhtml / 15 | COLOPHON_AND_IMPRINT;newprincipalcredit0 |
+| MAIN-15-U024 | OEBPS/Text/part0022.xhtml / 3 | USE_AND_RIGHTS_NOTICE;newprincipalcredit0 |
+| MAIN-15-U025 | OEBPS/Text/part0023.xhtml / 0 | BOOKWALKER_RETAILER_WRAPPER;newprincipalcredit0 |
+| MAIN-15-U026 | OEBPS/Text/nav.xhtml / 0 | NONSPINE_NAVIGATION_RESOURCE_WITH_16_NON_P_STRINGS;newprincipalcredit0 |
+
+
+## MAIN-16 excluded-component accepted routes — 2026-10-19T21:08:48.472817+00:00
+
+[Register](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_COMPONENT_REGISTER.json), [reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_DEEP_READING.md), [voice](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_VOICE_REGISTER.md), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V16_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern new/inherited boundaries. All18new textual resources121P/ruby/residuals and28unique native images actually received and uncoded-sealed. Ten accepted principal members2844P retain exact authority and zero new principal-pass credit. New60P electronic bonus『アクセルの街の名物女神』,21Pcreator afterword and40other notice/contents/heading/colophon/use slots. Current retained precision1395unique BASE-TEXTP acrossall10units: fourinterludes179P/final515P/epilogue29Pcomplete at base-text scope, four main chapters bounded. No fresh retained ruby/residual, full2844P/wholeEPUB/newprincipalpass or independent-reading claim. Cover/crop, contents, two montages, banners/profile, dependent contributor closet art, jacket biographies and NEXT17 keep their own planes. Counts are not a global narrative denominator. Selected12premises/36writtenfragments;31principal+8party individualcomparisons/fourtypeddiagnostics/seven Iris NT and seven Yunyun full-predicate NT rows. 39 explicit informed comparisons: 2 narrow E03/E07 compatibilities, 3 partial K03/E01/E05 cases and 34 full-trigger-absent cases. Four typeddiagnostics;7IrisNT/7YunyunNT preserve original fields. Neither actor chooses in the new bonus; retained context is not a fresh trial; overlapping source-local matches are not independent validation, accuracy or confidence updates. 12appends across tenledgers/48qualifications. Supplemental19/mixed5 andMAIN01-MAIN15fullgates plusIris/Yunyuncohorts remainclosed; MAIN-16analysis accepted/publicationpending;other1mainexcluded programs remain;globalcomponentpercentage null.
+
+| Unit | Native member / slots | Disposition |
+|---|---|---|
+| MAIN-16-U001 | item/xhtml/p-cover.xhtml / 0 | FULL_COVER_KAZUMA_MEGUMIN_DARKNESS;newprincipalcredit0 |
+| MAIN-16-U002 | item/xhtml/p-fmatter-001.xhtml / 0 | DEPENDENT_KAZUMA_COVER_CROP;newprincipalcredit0 |
+| MAIN-16-U003 | item/xhtml/p-fmatter-002.xhtml / 0 | RASTER_CONTENTS_CHIBI_SEARCH_BOX_AND_CREDITS;newprincipalcredit0 |
+| MAIN-16-U004 | item/xhtml/p-fmatter-003.xhtml / 0 | COLOR_MONTAGE_PRINCIPAL_QUOTES_KAZUMA_MEGUMIN_DARKNESS_WIZ_VANIR;newprincipalcredit0 |
+| MAIN-16-U005 | item/xhtml/p-fmatter-004.xhtml / 0 | COLOR_AQUA_YUNYUN_CECILY_MONTAGE_ACCEPTED_SCENES;newprincipalcredit0 |
+| MAIN-16-U006 | item/xhtml/p-titlepage.xhtml / 0 | RASTER_TITLE_AND_IMPRINT;newprincipalcredit0 |
+| MAIN-16-U007 | item/xhtml/p-caution.xhtml / 4 | ELECTRONIC_THUMBNAIL_LAYOUT_NOTICE;newprincipalcredit0 |
+| MAIN-16-U008 | item/xhtml/p-toc-001.xhtml / 16 | TEXTUAL_CONTENTS;newprincipalcredit0 |
+| MAIN-16-U009 | item/xhtml/p-001.xhtml / 0 | RASTER_EDITORIAL_CHARACTER_PROFILE;newprincipalcredit0 |
+| MAIN-16-U010 | item/xhtml/p-002.xhtml / 513 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-16-U011 | item/xhtml/p-003.xhtml / 45 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-16-U012 | item/xhtml/p-004.xhtml / 578 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-16-U013 | item/xhtml/p-005.xhtml / 47 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-16-U014 | item/xhtml/p-006.xhtml / 538 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-16-U015 | item/xhtml/p-007.xhtml / 46 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-16-U016 | item/xhtml/p-008.xhtml / 492 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-16-U017 | item/xhtml/p-009.xhtml / 41 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-16-U018 | item/xhtml/p-010.xhtml / 515 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-16-U019 | item/xhtml/p-011.xhtml / 29 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-16-U020 | item/xhtml/p-012.xhtml / 21 | CREATOR_AFTERWORD_AND_DEPENDENT_ILLUSTRATOR_CLOSET_VIGNETTE;newprincipalcredit0 |
+| MAIN-16-U021 | item/xhtml/p-013.xhtml / 0 | NEXT17_PROMOTIONAL_STAGED_SCRIPT;newprincipalcredit0 |
+| MAIN-16-U022 | item/xhtml/p-014.xhtml / 2 | SEPARATE_ELECTRONIC_BONUS_HEADING;newprincipalcredit0 |
+| MAIN-16-U023 | item/xhtml/p-015.xhtml / 60 | SEPARATE_ELECTRONIC_BONUS_FICTION;newprincipalcredit0 |
+| MAIN-16-U024 | item/xhtml/p-allcover-001.xhtml / 0 | FULL_WRAP_BIOGRAPHIES_MARKETING_AND_DESIGN_CREDITS;newprincipalcredit0 |
+| MAIN-16-U025 | item/xhtml/p-colophon.xhtml / 15 | COLOPHON_IMPRINT_AND_SUPPORT;newprincipalcredit0 |
+| MAIN-16-U026 | item/xhtml/p-colophon2.xhtml / 3 | USE_AND_RIGHTS_NOTICE;newprincipalcredit0 |
+| MAIN-16-U027 | item/xhtml/p-bookwalker.xhtml / 0 | BOOKWALKER_RETAILER_WRAPPER;newprincipalcredit0 |
+| MAIN-16-U028 | item/navigation-documents.xhtml / 0 | NONSPINE_NAVIGATION_WITH_20_NON_P_STRINGS;newprincipalcredit0 |
+
+
+## MAIN-17 excluded-component accepted routes — 2026-10-19T21:47:19.613697+00:00
+
+[Register](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_COMPONENT_REGISTER.json), [reading](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_DEEP_READING.md), [voice](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_VOICE_REGISTER.md), [comparisons](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_EXPLORATORY_LOCAL_ASSESSMENTS.json) and [qualifications](../10%20Expanded%20Corpus/Main%20Edition%20Components/KONOSUBA_MAIN_V17_EXCLUDED_CURRENT_PRECISION_QUALIFICATIONS.json) govern new/inherited boundaries. All15 new textual resources71P/ruby/residuals and25 unique native images actually received and uncoded-sealed. Five accepted principal members2,608P retain exact authority and zero new principal-pass credit. There is no separate prose bonus:37Pcreator afterword includes a modal parallel-campaign synopsis and future threads;34other notice/contents/colophon/use slots. Current retained precision1,517unique BASE-TEXTP acrossallfiveunits: completeC1=591P/Ep=93P;C2=342P/C3=141P/final=350Pbounded. No fresh retainedruby/residual/all2,608P/wholeEPUB/newprincipalpass/independent claim. Cover/crop, two color compositions, promotional role montage, profiles/banners, closing contributor dedication, jacket biographies/blurb and edition text keep distinct source planes. These counts are not a global narrative denominator. Selected9premises/27writtenfragments;31principal+8party individualNTcomparisons/fourtypeddiagnostics/sevenIrisNT/sevenYunyunNT. 39explicit informed full-trigger-absent comparisons for creator/profile/promotion/retained-image planes. Four typeddiagnostics;7IrisNT/7YunyunNT preserve original fields. No separate bonus fiction; creator synopsis is useful attributed information but explicitly outside scoped eligibility. Retained actual choices do not become fresh trials. No independent validation, accuracy or confidence updates. 12appends across tenledgers/40qualifications. Supplemental19/mixed5 andMAIN01-MAIN16fullgates plusIris/Yunyuncohorts remainclosed;MAIN17analysis accepted/publicationpending. Terminalmainexcludedsource;globalcomponentpercentage null;fullsecondary/synthesis/versionedmodels/curation/integration/release continues.
+
+| Unit | Native member / slots | Disposition |
+|---|---|---|
+| MAIN-17-U001 | titlepage.xhtml / 0 | FULL_COVER_GROUP_TITLE_WRAPPER;newprincipalcredit0 |
+| MAIN-17-U002 | text/part0000.html / 0 | DEPENDENT_AQUA_COVER_CROP;newprincipalcredit0 |
+| MAIN-17-U003 | text/part0001.html / 0 | COLOR_RETAINED_EXPLOSION_MONTAGE_AND_NAMED_QUOTES;newprincipalcredit0 |
+| MAIN-17-U004 | text/part0002.html / 0 | COLOR_RETAINED_AQUA_RECOGNITION_DODGE_MONTAGE;newprincipalcredit0 |
+| MAIN-17-U005 | text/part0003.html / 0 | PROMOTIONAL_SAME_VOLUME_PARTY_ROLE_COMPOSITE;newprincipalcredit0 |
+| MAIN-17-U006 | text/part0004.html / 0 | RASTER_CONTENTS_CHIBIS_AND_DESIGN_CREDITS;newprincipalcredit0 |
+| MAIN-17-U007 | text/part0005.html / 0 | RASTER_TITLE_AUTHOR_IMPRINT;newprincipalcredit0 |
+| MAIN-17-U008 | text/part0006.html / 4 | ELECTRONIC_LAYOUT_THUMBNAIL_NOTICE;newprincipalcredit0 |
+| MAIN-17-U009 | text/part0007.html / 9 | TEXTUAL_CONTENTS;newprincipalcredit0 |
+| MAIN-17-U010 | text/part0008.html / 0 | FOUR_PRINCIPAL_RASTER_EDITORIAL_PROFILE;newprincipalcredit0 |
+| MAIN-17-U011 | text/part0009.html / 591 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-17-U012 | text/part0010.html / 575 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-17-U013 | text/part0011.html / 560 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-17-U014 | text/part0012.html / 789 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-17-U015 | text/part0013.html / 93 | RETAINED_ACCEPTED_PRINCIPAL_NO_NEW_PASS_CREDIT;newprincipalcredit0 |
+| MAIN-17-U016 | text/part0014.html / 37 | CREATOR_AFTERWORD_MODAL_PARALLEL_CAMPAIGN_SYNOPSIS_FUTURE_THREADS_AND_CLOSING_ART;newprincipalcredit0 |
+| MAIN-17-U017 | text/part0015.html / 0 | FULL_WRAP_BIOGRAPHIES_MARKETING_AND_DESIGN_CREDITS;newprincipalcredit0 |
+| MAIN-17-U018 | text/part0016.html / 18 | COLOPHON_IMPRINT_SUPPORT;newprincipalcredit0 |
+| MAIN-17-U019 | text/part0017.html / 3 | RIGHTS_TRANSFER_SOURCE_DATE_NOTICE;newprincipalcredit0 |
+| MAIN-17-U020 | text/part0018.html / 0 | BOOKWALKER_RETAILER_WRAPPER;newprincipalcredit0 |
+
+
+## Vanir cohort03 evidence routes
+
+The [Vanir index](KONOSUBA_VANIR_EVIDENCE_INDEX.md) separates core native routes, inherited/derivative boundaries and hypothetical exercises. SevencompleteMASKBASE-TEXT members2862P plus327MAIN07P/twomembers are nine declared member scopes, not independent observations or a fresh source pass. [Receiving](../09%20Audits%20and%20Manifests/KONOSUBA_VANIR_COHORT_01_RECEIVING_AND_PROVENANCE.json) binds new prose, exactdraftlineage,12actualfirstoutputs/sixfixedcontrasts and full source-safe provenance. The [incremental census](KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) preserves150qualifiedrows with open identity/group/tier responsibilities and globalnulls. No curator-owned global registry or generated index is authored here.
+
+
+## Wiz cohort04 evidence routes
+
+The [Wiz index](KONOSUBA_WIZ_EVIDENCE_INDEX.md) separates human/lich states, core native paths, early derivative routes and hypothetical receiving. Shared MASK2,862slots/seven complete units plus current MAIN04439slots/one partial member total3,301declared slots, not independent observations or another source reading. [Receiving](../09%20Audits%20and%20Manifests/KONOSUBA_WIZ_COHORT_01_RECEIVING_AND_PROVENANCE.json) binds exact drafts, eight first outputs/four contrasts, adverse effect ambiguity and source-safe provenance. The maintained [census](KONOSUBA_SECONDARY_CHARACTER_INCREMENTAL_CENSUS.json) keeps150qualified rows and open identity/incidental/final-tier responsibilities. Global registry/index enrollment remains curator-owned.
+
+
+## Chris/Eris cohort05 evidence routes
+
+The [Chris/Eris index](KONOSUBA_CHRIS_ERIS_EVIDENCE_INDEX.md) separates identity continuity, ordinary/divine roles, current native units, inherited reception, derivatives and hypothetical receiving. MAIN12 Final438 plus MAIN17 Ep93/C3 bounded203 gives734current BASE P; inherited CONTEXP01 U021279/U02650 adds329prior slots. The1,063-slot/five-member total is not an independent observation count or another whole-source pass. [Receiving](../09%20Audits%20and%20Manifests/KONOSUBA_CHRIS_ERIS_COHORT_01_RECEIVING_AND_PROVENANCE.json) binds exact drafts, seven rules, six first outputs/three contrasts and underidentified attack/enforcement branches. Census151qualified rows includes newHeidel and25targeted updates with125old rows exact; final individual/event/incidental dispositions remain open. Global discovery and reconstruction outputs stay with their designated writers.
+
+
+## Dust cohort06 evidence and attributable correction routes
+
+The [Dust index](KONOSUBA_DUST_EVIDENCE_INDEX.md) separates23retrieval groups/five shared-event groups from independent observations, current bounded native joins from inherited source traversals, and actual choices from reports/private viewpoints. MAIN02 swap, two distinct MAIN13 bar events, MAIN14/Dust service and MAIN16/Dust07 loan are deduplicated; MAIN17 use/nonreturn are later states. Exact MAIN07 retelling joins remain open. Six informed rules/six exact first hypothetical outputs/three contrasts provide no new reliability score; third pair does not discriminate behavior. Current census157qualifiedrows has29targeted updates/six narrow MAIN16 subjects/122prior rows exact, not a final individual denominator. [Receiving](../09%20Audits%20and%20Manifests/KONOSUBA_DUST_COHORT_01_RECEIVING_AND_PROVENANCE.json) pins scope.
+
+[CR-SECONDARY-MAIN15-PV29-001](../09%20Audits%20and%20Manifests/KONOSUBA_MAIN15_PV29_ACTOR_ATTRIBUTION_ERRATUM_01.json) externally corrects the independent original PV29 accuser to Aqua, with Darkness replying at C4P350. Exact C4P333-352 BASE-TEXT recheck and unchanged report/cell/code/window preserve the original disagreement; no new D02 trial or score. Global discovery/reconstruction outputs remain with their designated writers.
+
+
+## Komekko cohort07 evidence-return routes — 2026-10-20T03:13:02.170207+00:00
+
+The [Komekko index](KONOSUBA_KOMEKKO_EVIDENCE_INDEX.md) joins EXP01 five first-person image-prose groups/IMG026–043 with fifteen actually received text units/1,602unique BASE member slots across EXP01/02 and MAIN05/11/14. Current79selected ledger entries span eleven physical files/ten responsibilities; headings/actor-list matches add no behavioral evidence. Mechanical6EPUB/20prepared-unit identity checks do not expand the actual receiving count. The [provenance](../06%20Character%20Modeling%20and%20Reconstruction/KOMEKKO_EXPANDED_V1_EVIDENCE/KOMEKKO_NATIVE_AND_DERIVATIVE_PROVENANCE_01.json) binds native/member hashes, accepted canonical registers, exact ranges and own findings without source media/raw text.
+
+Keep one beast/capture/kitten chain, one seal-history/retelling chain and one treasured-book object. Komekko image narration, actual memo writing, mother-read quotation, embedded fable, reader-song, promotional script, reference description and game novelization retain different planes. Native ホースト at EXP01 IMG027/029 resolves the existing Horst/Hoost name lead; no new actor or broad Hoost model is created. [Cohort receiving](../09%20Audits%20and%20Manifests/KONOSUBA_KOMEKKO_COHORT_01_RECEIVING_AND_PROVENANCE.json) records two census-row changes/155unaffected exact, provisional scope and preserved H02A adverse first answer. Full individual/event census remains open.
+
+
+## Hoost cohort08 evidence-return route — 2026-10-20T04:07:47.235077+00:00
+
+The [Hoost index](KONOSUBA_HOOST_EVIDENCE_INDEX.md) joins five EXP01 interludes/IMG026–043, reused from prior actual eighteen-page visual receiving, with1,172unique source-known EXP03 BASE slots in U020P430–611/U026P400–627/U032P1–97/U034P1–561/U045P1–104. The five prepared EXP03members/2000slots do not receive that much reading credit. Thirteen selected ledger rows in seven files retain ten-responsibility routing without closing full bodies. [Provenance](../06%20Character%20Modeling%20and%20Reconstruction/HOOST_EXPANDED_V1_EVIDENCE/HOOST_NATIVE_AND_DERIVATIVE_PROVENANCE_01.json) binds exact source/member identities and own findings without source text/artwork.
+
+Native ホースト joins historical Horst/Hoost variants. Hoost's initial mistaken Wolbach recognition/attack and later ordinary-prey correction are one encounter with two stages; EXP03report161 stays exact. Komekko friendship is not Megumin knowledge or a recognized bonded-opponent target. Contract/life claims, offscreen attacks and future service remain attributed/conditional; U045 is principal epilogue, not afterword. [Cohort receiving](../09%20Audits%20and%20Manifests/KONOSUBA_HOOST_COHORT_01_RECEIVING_AND_PROVENANCE.json) records one census-row change/156unchanged, six defeasible rules and three source-known pairs with no independent score/confidence gain.
+
+
+## Hoost first-forest voice qualification — CR-SECONDARY-HOOST-003
+
+Use the [attributable erratum](../09%20Audits%20and%20Manifests/KONOSUBA_HOOST_FIRST_FOREST_VOICE_ATTRIBUTION_ERRATUM_01.json) with the [original Hoost index](KONOSUBA_HOOST_EVIDENCE_INDEX.md). EXP03 U020 `item/xhtml/p-011.xhtml` P476–487/493–500/502/509–511 joins the heard voice to Hoost’s later visible self-identification. Megumin’s earlier unknown identity is not another actor. P488 only wonders about protection before waking; that action remains unconfirmed. The36-slot recheck is wholly inside earlier actual U020P430–611 receiving and adds zero unique source/ruby/image or independent-test credit. Original index SHA256 `3f48020328633867eb0a90c285ad66d3b4f3464e9cbdb0cc1d5d69f9d0c88fe2`, model, monograph and prior gate stay exact.
+
+
+## Levi cohort09 and individual trial/replay return routes — 2026-10-20T06:09:56.297297+00:00
+
+The [Levi index](KONOSUBA_LEVI_EVIDENCE_INDEX.md) maps MAIN10C3/C4/C5 to nativeU014/U015/U016 and DUST04U014, with1,048source-known BASE recheck slots and seven organizational clusters that are not independent trials. Exact native/member hashes, actual ranges, narrator/report/inference/false-account distinctions and the recovered omitted DUST04 display are preserved. Aid459–476 precedes the assassin aftermath715–758; DUST04P430 later intention cannot backdate consent. No raw source text, native artwork or private filesystem path is published.
+
+The [Character State profiles](../03%20Longitudinal%20Ledgers/KONOSUBA_CHARACTER_STATE_LEDGER.md) own six scoped EXP03U013 trial-party profiles: ライズ/ライナ and アイン/ロッド/トマス/ジャック. Current BASE140–280/342–505 binds305slots, not another whole-member pass. Warrior/thief siblings and four separate trial actors replace no historical group record. Five separate TRPG replay PC candidates preserve Core/Advanced continuity, source plane and player distinction; no new native-page pass or final tier is implied. The structured census retains168working rows, three expressly historical aggregates and an open discovery bucket; no final population denominator follows.
+
+Full current ten rolling responsibilities were received before this cohort in eleven physical files. The original prediction-history and its continuation remain distinct physical parts; exact prior-semantic reuse in that receiving is disclosed, not another literal or native reading.
+
+
+## Nos handoff and performer outcome-plane return routes — 2026-10-20T06:58:02.053067+00:00
+
+The [Nos index](KONOSUBA_NOS_EVIDENCE_INDEX.md) maps MAIN17U011/C1P403–591 andU012/C2P1–130 toDUST07U013P205–260, with375source-known BASEcontextslots, the high-confidence inferred identity join and distinct narrator/impersonation/hypothesis/outcome planes. Two episode routes are not two people or independent trials. Actual later injured police and Dust intervention qualify the harmless-provider assumption; no watched jailing is added.
+
+The [MAIN03 external qualification](../09%20Audits%20and%20Manifests/KONOSUBA_MAIN03_PERFORMER_OUTCOME_AND_SOURCE_PLANE_QUALIFICATION_01.json) binds U017`item/xhtml/p-007.xhtml`P566/630–633 and the exact preserved report163/167/382. Megumin report, Aqua gift/intention account, visible props and Kazuma inference remain separate; completed farming/permanent career collapse unshown. MAIN16U023`item/xhtml/p-015.xhtml`P1–60 supports Pierre, helper and mother dispositions; no personal alias to the earlier performer is demonstrated. New actual context ranges across five members total526slots within the current receipt only, with no new global unique-primary/full/ruby/image or independent credit.
+
+
+## Royal cohort11 return routes — 2026-10-20T08:11:12.082088+00:00
+
+The [Claire index](KONOSUBA_CLAIRE_EVIDENCE_INDEX.md) and [Rain index](KONOSUBA_RAIN_EVIDENCE_INDEX.md) bind individual agency and different model responsibilities. Shared [provenance](KONOSUBA_CLAIRE_RAIN_NATIVE_AND_DERIVATIVE_PROVENANCE_01.json) receives eleven members/eight admitted native objects and 3,285 known-source BASE context slots once. Actor/controller, direct act/report/projection, proposed/performed outcome, fee-event returns and local chronology remain typed. No global primary/full/ruby/image/admission/independent credit is added.
+
+MAIN06 C1/U012P655–676 and C2/U013P18–47; MAIN10 C2/U013P41–166; MAIN11 C1/U012P431–633 and C2/U013P6–118; MAIN15 C2/U013P429–446; MASK U015; DUST03 U013/U014; CONTEXP01/02 U013 have precise member/hash/range returns in the indexes. The source reports and original annotations remain exact. The seven hypothetical outputs are author products with disclosed defects, rather than primary-source passages or future validation.
+
+
+## Luna cohort12 — own work, relief, pressure and boundaries — 2026-10-20T08:58:31.797980+00:00
+
+[Luna monograph](../05%20Specialist%20Synthesis/KONOSUBA_LUNA_CHARACTER_MONOGRAPH.md), [four-rule model](../06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_LUNA_RECONSTRUCTION_MODEL.md), [evidence returns](KONOSUBA_LUNA_EVIDENCE_INDEX.md) and [native provenance](KONOSUBA_LUNA_NATIVE_AND_DERIVATIVE_PROVENANCE_01.json) distinguish routine service, role classification, audience leverage, limits, hoped-for company and contrary withdrawal. MASKU017P1-357/426-587; MAIN11U014P390-520,U015P60-136/495-535,U016P1-55; DUST07U011P900-930,U013P90-138,U014P110-130; YORI04U014P450-558. Shared within-receipt1033known BASEcontextslots/eight members/four objects, not independent observations or new global source credit. Bulk source text is not included.
+
+
+## Cecily and Zesta cohort13 — scoped receiving; containing publication pending
+
+Shared receiving11 hash287cf3e60b4d6c786501c8a2ef573df9ed1ee1364f98e9816beadcdaedc04f33 binds3702knownBASEcontexts/fifteen members/seven objects plus20alreadyknown EXP02 image-prose pages. Exact native/member/current-register pins are in [provenance](KONOSUBA_CECILY_ZESTA_NATIVE_AND_DERIVATIVE_PROVENANCE_01.json); current per-character events in [Cecily index](KONOSUBA_CECILY_EVIDENCE_INDEX.md) and [Zesta index](KONOSUBA_ZESTA_EVIDENCE_INDEX.md). Important returns: EXP02 U038 P1–534 and the five image interludes; MAIN04 U025 P1–94; MAIN08 U013 P130–230, U014 P370–560, U016 P1–65/P500–559, U018 P1–53; MAIN16 U013 P1–47, U015 P1–46, U016 P1–492, U017 P1–41, U018 P1–90/P290–340; CONTEXP01 U015 P96–497; CONTEXP02 U016 P1–485, U018 P1–470; DUST04 U013 P1–480. Slots include blanks/other actors, not independent trials. Further source/report routes retain earlier scopes; no new native/admission/full/ruby/image/independent credit. Individual incidental returns and unjoined roles are in the [cohort index](KONOSUBA_CECILY_ZESTA_COHORT13_CENSUS_RETURN_INDEX.md).
+
+
+## Cohort14 clergy and merchant return routes — 2026-10-20T11:12:02.861945+00:00
+
+[Event index](KONOSUBA_CLERGY_AND_MERCHANT_EVIDENCE_INDEX.md) and [native provenance](KONOSUBA_CLERGY_AND_MERCHANT_NATIVE_PROVENANCE_01.json) pin MAIN04U016P570–635/U019P1–65,P265–330; MAIN16U016P76–122; MAIN08U013P231–265/U014P245–310,P640–673/U016P485–515; CONTEXP01U015P320–355; CONTEXP02U016P430–485/U018P1–32. Earlier qualified MAIN08U013P183–230/later MAIN16 horse context are reused at unchanged scopes.534laterknownBASEcontextslots/ninemembers/fiveobjects include other actors/blanks/repetitions; zero new full/ruby/image/admission/globalunique/independent credit. Four existing records170/171/172/177 receive bounded profiles; unnamed caravan/lodging/child/workers remain adjacent return responsibilities, not hidden joins or extra profiles.
+
+
+## Cohort15 individual event access — 2026-10-20T13:11:28.160162+00:00
+
+The [Leen](KONOSUBA_LEEN_EVIDENCE_INDEX.md), [Keith](KONOSUBA_KEITH_EVIDENCE_INDEX.md) and [Taylor](KONOSUBA_TAYLOR_EVIDENCE_INDEX.md) indices join shared LP episode keys while preserving each actor. MAIN02C1 means accepted item/xhtml/p-004.xhtml; Dust05–07/continuation U identifiers, MASK and YORI04 keep their own registers and source planes. The [source-safe provenance](KONOSUBA_LEEN_PARTY_NATIVE_PROVENANCE_01.json) binds seven later receipts/2394knownBASEcontextslots/13members/7objects, including repetitions and other actors, not new unique/full/ruby/image/admission/independent coverage. Earlier DUST05 search passages use earlier qualified receiving. No final observation denominator or percentage.
+
+
+## Cohort16 Lolisa, Rionor and Feit — 2026-10-20T14:52:18.145824+00:00
+
+[Lolisa](KONOSUBA_LOLISA_EVIDENCE_INDEX.md),[Rionor](KONOSUBA_RIONOR_EVIDENCE_INDEX.md) and [Feit](KONOSUBA_FEIT_EVIDENCE_INDEX.md) own the bounded scene retrieval. [Shared provenance](KONOSUBA_LOLISA_ROYAL_DRAGON_NATIVE_PROVENANCE_01.json) binds seven pre-case receipts/2902knownBASEcontextslots/18members/7objects and a separately dated post-case20Pprecision check:2922totalcontexts/19members/7objects. Counts include other actors,blanks,reports and earlier qualified contexts,not independent observations or new global full/ruby/image/admission credit. The later check confirms DUST07U012289 contains Leen pouring,Lolisa offering food and Feit sharing; it changes no frozen model/input/body/monograph and is not backdated validation. Source-safe summaries only; no EPUB,image or full transcript bytes.
+
+
+## Cohort17 Wolbach and Chomusuke — 2026-10-20T16:06:56.617701+00:00
+
+[Wolbach](KONOSUBA_WOLBACH_EVIDENCE_INDEX.md) and [Chomusuke](KONOSUBA_CHOMUSUKE_EVIDENCE_INDEX.md) index the separate actors and access planes. [Shared provenance](KONOSUBA_WOLBACH_CHOMUSUKE_NATIVE_PROVENANCE_01.json) binds six actual known text receipts:3093distinctBASEcontextslots/twenty members/seven native objects,plus eight separately inspected EXP03 integral prose images with visible ruby. Images/text share the same EXP03object. Counts include other actors,blanks,reports and hypotheses; no new admission,globalunique/full-principal/ruby or independent source-test credit. No source media or complete transcript is published.
+
+
+## Cohort18 Sena and Arnes — 2026-10-20T17:14:33.263380+00:00
+
+[Sena index](KONOSUBA_SENA_EVIDENCE_INDEX.md) and [Arnes index](KONOSUBA_ARNES_EVIDENCE_INDEX.md),twenty-six attributable rows each,route exact MAIN03/04principal aliases and EXP02/03component windows. [Shared provenance](KONOSUBA_SENA_ARNES_NATIVE_PROVENANCE_01.json) verifies3,275knownBASEcontextslots/fifteen members/four native objects; includes collateral/blanks/reports,not independent decisions or a new whole-source/ruby/image/admission pass. Truncated MAIN03C1P161-240attempt has zero credit; only actual complete replacement windows count. No raw EPUBs,images or full transcripts enter Git.
+
+
+## Cohort19 individual crew locators
+
+The [crew index](KONOSUBA_REX_SOPHIE_TERRY_EVIDENCE_INDEX.md) has 22 Rex,nine Sophie and eight Terry rows. [Native provenance](KONOSUBA_REX_SOPHIE_TERRY_NATIVE_PROVENANCE_01.json) binds EXP03U026/U032/U034/U045 and partial CONTEXP02U013/U023 by exact native/member/register/admission hashes and actual receiving intervals. Direct names and recalled events anchor continuity; the later adjacent woman/axeman join remains qualified. Search-only absence in CONTEXP01 is not all-source absence. Known EXP03/CONTEXP02 BASE returns only:1,556 distinct context slots/six members/two native objects,including blanks,other actors,reports and hypotheses; no fresh whole-source,ruby/image,admission,independent decision,accuracy or confidence credit.
+
+
+## Cohort20 — individual village peers and attributed writer correction
+
+Cohort20 retrieval is owned by the [village-peer individual index](KONOSUBA_VILLAGE_PEERS_EVIDENCE_INDEX.md), with 42 overlapping retrieval rows and [native provenance](KONOSUBA_VILLAGE_PEERS_NATIVE_PROVENANCE_01.json). Direct/report/imagined/conditional stages remain typed. Fifteen members/eight objects/2,535 unique known BASE slots plus one actual image are shared context, not a new full-source pass or independent-event denominator.
+
+[Funifura](../05%20Specialist%20Synthesis/KONOSUBA_FUNIFURA_CHARACTER_MONOGRAPH.md) and [Dodonko](../05%20Specialist%20Synthesis/KONOSUBA_DODONKO_CHARACTER_MONOGRAPH.md) have separate monographs; [Nerimaki](../05%20Specialist%20Synthesis/KONOSUBA_COHORT20_NERIMAKI_BOUNDED_PROFILE.md) has a bounded profile. MAIN14 C3 P166–192 is Arue writer evidence; C1 P358/370 and IMG026 are Nerimaki service/imagination evidence. Three Tier0 family/operator occurrence records retain exact report/identity limits.
+
+
+## C20-CR04 — apparent potion effect and actor attribution
+
+Current retrieval for cohort20 F08/D08 and repeated medicine wording includes the [external erratum](KONOSUBA_VILLAGE_PEERS_MEDICINE_ATTRIBUTION_ERRATUM_01.md). EXP02 U023 P433: apparent effect of Megumin-made potion; contextual peer speaker assignment, no direct narrator tag. EXP01 U037 P93–98/P113–122: Arue/Megumin actual preparation roles. Reuse of already received P90–125/P431–490 windows is 96 shared known BASE context slots/two members/two objects, not an additional event or new pass. All five sealed cohort20 cores retain their hashes.
+
+
+## Cohort21 — separate agency, conditional models and attributed revision
+
+Cohort21 retrieval is owned by the [individual A/S/B/I index](KONOSUBA_ARUE_SOKETTO_BUKKORORI_EVIDENCE_INDEX.md) and [native provenance](KONOSUBA_ARUE_SOKETTO_BUKKORORI_NATIVE_PROVENANCE_01.json). Twenty members/five local native objects bind 3,154 unique known BASE contexts plus three actual earlier images; source/register/member pins and twelve actual receipt hashes retain the access chain. The 43 overlapping retrieval rows are not independent events. MAIN17 false hit contributes no Arue person evidence; two speech images remain B testimony and IMG019 a portrait.
+
+C21-CR01 [bandaging erratum](KONOSUBA_SOKETTO_BANDAGING_ATTRIBUTION_ERRATUM_01.md): EXP01 U028 P427 explicitly Yunyun, not Soketto; shop location and fortune service are separate. A04/A09 retain patch-memory contradiction/retraction. I01-I03 separately retain father promise, actual departure service and reported grandfather gift. No new whole-source/ruby/residual/image-set/admission or independent source-validation credit.
+
+
+## Cohort22 — Mitsurugi and separately bounded companions
+
+The [cohort22 individual index](KONOSUBA_MITSURUGI_COMPANIONS_EVIDENCE_INDEX.md) adds forty-seven M01-M36/S01-S04/T01-T04/I01-I03 retrieval rows. The [native provenance](KONOSUBA_MITSURUGI_COMPANIONS_NATIVE_PROVENANCE.json) records the recomputed union of 5,026 actually received known BASE slots/thirty-five text members/seventeen text objects and five actually viewed reference images in two more objects: nineteen objects total. This includes blanks/other actors and is not a new whole-source/ruby/residual/image-set/admission pass, an event denominator or independent validation.
+
+Exact member/edition routes remain distinct for MAIN01-06/09/11/14/16/17, FD, DUST01/02/03/07, YORI03 and FAN-MEM/TRPG-ADV. MAIN17C3P54 names フィオ/クレメア and P57 explicitly leaves role assignment unknown. Four fanbook images and one advanced-rulebook image do not resolve it. Literal-name retrieval over canonical objects does not exhaust images, aliases or anonymous speech. No `_duplicates`, unadmitted MAIN18, external fandom mapping or raw EPUB/image/full-text transcript is promoted into Git.
+
+
+## Cohort23: bounded Crimson parents/teacher native routes
+
+The [individual evidence index](KONOSUBA_CRIMSON_PARENTS_TEACHER_EVIDENCE_INDEX.md) and [native provenance](KONOSUBA_CRIMSON_PARENTS_TEACHER_NATIVE_PROVENANCE.json) bind49retrieval rows and70actually received windows. The actual known union is3,992 BASE context slots in22text members across MAIN01/05/11/14, EXP01/02 and CONTEXP01, plus one actual FAN-MEM S036 image in an eighth native object. The last text object is a contextual false-name hit, not new Pucchin evidence. All8native objects and current extraction-register pins were checked.
+
+MAIN14 uses OEBPS/Text/part00xx.xhtml; MAIN11 C1 fan letters are not the mother's Ep appearance or C2/C3 remittance references. EXP source-unit and native-member routes remain explicit. FAN-MEM printed34 profiles022-025 are editorial; the Wiz skilled label there differs from the novel's renowned wording, and the image is no independent trial. Truncated EXP01U023P611-675 delivery has no full-range credit; complete611-645 and646-675 replacements own that range. Corrected failed member lookup likewise has no read credit. No new whole-source/ruby/residual/image-set/admission/independent validation is claimed. No raw EPUB, image or full-text transcript enters Git; MAIN18 and duplicates remain excluded.
+
+
+## Cohort24 — Crimson village work and staff, source-known scope
+
+EXP01U018=item/xhtml/p-008.xhtml; EXP01U028=item/xhtml/p-018.xhtml; EXP02U015=item/xhtml/p-006.xhtml; EXP02U029=item/xhtml/p-020.xhtml. MAIN05 p-014/p-018 are item/xhtml/ members; MAIN14part0016=OEBPS/Text/part0016.xhtml, retained accepted principal Ep/start. P is one-based BASE order excluding ruby readings. Thirty-two complete actually received windows form the seven-member union; only EXP02U015 is complete at BASE-member scope here. Native provenance binds exact native/member/register/delivery hashes without raw source text. Source-known metadata search across 41 objects adds zero semantic credit; no source absence or anonymous identity join follows.
+
+Exact locators and access: [cohort24 index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_TRADES_STAFF_EVIDENCE_INDEX.md). The shared known-source union is 1,149 BASE slots/7 text members/4 text objects, including context, blanks, other actors and rejected joins; no fresh whole-source, ruby, residual, image-set, admission or independent validation credit. Earlier models, scores, firsts and prospective missingness remain unchanged. Canonical receiving is complete for this candidate only; exact containing publication/full program remain pending.
+
+
+## Cohort25 — chief, Sylvia, trial machine and castle courier
+
+The cohort25 index owns31source-bound rows:SV25-01–14,CH25-01–08,MN25-01–08 andON25-01. Native provenance binds35actually received complete windows,2,122knownBASE slots,19members and9native text objects. MAIN05p-017 andMAIN14I13 alone have completeBASE-member receiving here. No new whole-source,ruby,residual,image-set,source admission or independent pass follows; the41-object literal search supplies retrieval leads only.
+
+Exact locators and access: [cohort25 index](../08%20Evidence%20and%20Indexes/KONOSUBA_CRIMSON_CHIEF_SYLVIA_MOGUNINNIN_EVIDENCE_INDEX.md). This source-known scope adds no new whole-source,ruby,residual,image-set,admission or independent validation credit. Earlier models,first bodies,scores and prospective missingness remain unchanged. Canonical receiving/publication is pending for this candidate; the full KonoSuba program continues.
+
+
+## Cohort26 — Aigis, the contest announcer and flower-giving sisters
+
+AG26-01–35 bind direct actions, self-reports, other-character reports, narrator inferences and unperformed offers to native paragraph locators. Twenty-eight complete delivered windows bind 1,427 known BASE slots across eleven members and three local Japanese EPUBs. MAIN08 C5 and MAIN14 I13 alone are complete BASE member projections here. All 146 literal hits in substantive members are covered; two TOC hits are unreceived. This is not exhaustive alias/anonymous-appearance coverage. Accepted MAIN17 C3 controls the retained private delivery filename mistakenly labeled C4. No new whole-source, ruby, residual, image-set or source-admission credit follows.
+
+Locators and source planes: [Aigis cohort26 index](../08%20Evidence%20and%20Indexes/KONOSUBA_AIGIS_EVIDENCE_INDEX.md). The source-known scope adds no blind-source accuracy, independent confidence gain or evaluator grade. Exact containing publication is pending at authorship.
+
+
+## Cohort 27 — generals, police officers and a distinct commander
+
+BE27, HA27, SE27, AO27, LO27, DU27 and RM27 provide 58 retrieval rows with direct/report/projection/intent/inference/fiction/creator distinctions. 195 complete known-source deliveries bind 9685 unique BASE slots in 68 members across 29 local EPUB objects; all 1,114 routed general-name/title hits and the separate officer/returned-men name hits have received contexts. Twelve complete BASE members include an afterword, without new whole/ruby/residual/image-set/admission credit. These are not independent observations or exhaustive anonymous/alias absence. MAIN16 p010 and MAIN17 part0012 are accepted F/start contracts. Serena/Celesdina alias is admitted; Sena and the two officers remain distinct. The DUST07 Dullahan is a former subordinate, not Beldia returned.
+
+Locators and source planes: [cohort 27 evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_BELDIA_HANS_SERENA_COHORT27_EVIDENCE_INDEX.md). All sources are known; no blind accuracy, independent grade or confidence gain. Exact containing publication is pending at authorship.
+
+
+## Cohort 28 source-bound receiving — 2026-10-24T02:34:13.712112+00:00
+
+The cohort 28 index/provenance bind 89 actual complete source-known windows to 12,655 unique BASE slots in 43 members/18 local EPUB objects; 24 complete BASE members include an afterword. All 560 routed literal hit paragraphs/591 term hits across 43 resources lie inside received intervals. This is not exhaustive alias/anonymous/image coverage or an independent-event denominator. MAIN16 p004 is accepted C2/start; DUST-CONT p004 is U012 despite a shorthand U004 raw filename. Native/member/register/window hashes are retained. No new whole-source, ruby, residual, image-set, admission or independent credit.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ALDERP_MAXWELL_RAGCRAFT_COHORT28_EVIDENCE_INDEX.md). Exact containing publication is pending; full program remains open.
+
+
+## Cohort 29 bounded receiving — 2026-10-24T04:01:04.559905+00:00
+
+Cohort29 index/provenance bind 68 complete source-known windows to 6,730 unique BASE slots across forty members in eighteen local EPUB objects. Fourteen complete BASE members include fifteen bibliographic slots and a 37-slot creator afterword. All name/title/costume literal-hit contexts are reconciled within received intervals, without exhaustive unnamed/image-only/alias absence or new whole-source/ruby/residual/image-set/admission credit. MAIN17U016 is creator afterword, not principal epilogue; DUST07 defense is the performed scene.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_BARTON_BARBERA_ZERESCHILT_COHORT29_EVIDENCE_INDEX.md). Exact containing publication is pending; full program remains active.
+
+
+## Cohort 30 bounded receiving — 2026-10-24T05:35:03.079134+00:00
+
+The cohort30 index/provenance binds 33 complete current FD native deliveries to all 3,707 unique positive-member BASE slots: nine principal bodies/3,645 and six nonfiction/62 across fifteen members in one local object. This adds no fresh whole-edition, ruby, residual, image-set or admission credit. Original source gate retains ten zero-P resources and fifteen images. Eighty-one outside-FD literal リア-hit paragraphs are longer words or another name, not Lia joins; the fixed forty-one-object query does not certify alias/image/anonymous-role absence. Member hashes and private raw receipt lineage are explicit without publishing source text.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_FANTASTIC_DAYS_COHORT30_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 31 bounded receiving — 2026-10-24T07:16:33.598838+00:00
+
+Cohort 31 index/provenance binds 56 complete current Japanese native images, 25 Core/31 Advanced, at original 1441 x 2048 detail.170 complete source-order replay-note records and 3 whole current derivatives are separate readings.664 image/wrapper technical joins verify identity, not viewing. Original 333 Core/331 Advanced source admissions retain individual scopes. A truncated ADV092/099/100 combined attempt earned zero; the same originals were later individually received, without regeneration. No new whole-source, ruby, residual, image-set, OCR, audio, human or independent credit.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_TRPG_REPLAY_COHORT31_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 32 individual receiving — 2026-10-24T09:20:49.568045+00:00
+
+Cohort 32 provenance binds 2360 unique current Japanese native P/base/ruby slots, including blanks:2320 context plus 40 nonoverlapping lexical paragraphs, across six objects with any P and four main contextual objects. MASK U021/U019/U023 are complete P scopes, U017 bounded; MAIN02/MAIN08/CONTEXP01 intervals explicit. MAIN09 bloodfang and YORI03 bloodstone are false Brad matches. All 41 EPUB identity/retrieval checks are technical, not reading or absence proof. No new non-P residual, image-set, whole-source, OCR, audio, human or independent admission.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MASK_CLIENTS_COHORT32_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program remains active.
+
+
+## Cohort 33 individual receiving — 2026-10-24T10:43:54.974512+00:00
+
+Cohort 33 native provenance binds 1,151 actual contextual P/base/ruby slots plus three complete MASK paragraph rechecks, 1,154 unique current slots in all. CONTEXP01 U021P1–518 and U023P1–45 are complete paragraph scopes, U019P283–540 bounded; CONTEXP02 U020P1–145, U013P1–85, U018P1–100 are bounded. Prior C32 complete MASK context is reused exact. All 41 EPUB byte/name retrieval is technical and not alias absence proof. The two complete derivative reports total 149,462 characters; no new image, residual, whole-source, audio, human or independent admission.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_CONTEXP_CAST_COHORT33_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 34 individual receiving — 2026-10-24T12:23:53.695527+00:00
+
+Cohort 34 provenance binds 1,538 complete current contextual P slots with 1,396 inline ruby occurrences across thirteen members of six known EPUBs and 34 actual displays, plus one fully viewed known EXP01 coda image. Complete MAIN11 principal/excluded reports and MAIN15 erratum, alongside bounded MAIN15 principal sections, total 207,952 derivative characters in 26 displays. All 41 byte/name retrieval is technical, not alias absence or new complete-corpus reading. No new whole-source, globally unique paragraph, OCR, audio, human or independent credit follows.
+
+[Individual evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN11_CAST_COHORT34_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 35 bounded reported-cast receiving — 2026-10-24T13:11:58.197962+00:00
+
+Current scope is MAIN07U013/C2 P1–130 and DUST05U011 item/xhtml/p-003.xhtml P800–970: 301 complete P slots with 240 inline ruby occurrences,two known EPUBs,two members and seven actual displays. Complete MAIN07 principal/excluded analytical reports total 74,791 characters in ten displays. DUST05 is bounded native review only. All 41 byte/name retrieval is technical; no new whole-source,globally unique,image,OCR,audio,human or independent credit follows.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN07_REPORTED_CAST_COHORT35_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort 36 animal agency and reported sale — 2026-10-24T14:05:41.973035+00:00
+
+Current native union:2382complete P/2389inline ruby,40members/13knownEPUBs,61planned plus2adaptive displays,8full members/32bounded members and2knownMAIN16 image rechecks. Four complete reports plus6bounded analytical contexts total206874characters/26displays. Exact ranges,source bindings and Ep1 precision are in provenance. No new source object,whole-source,globally unique,OCR,audio,human or independent credit.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ZEL_COHORT36_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort37 Main13 cast and qualified neighboring agents — 2026-10-24T15:26:24.755654+00:00
+
+C37 actual known-source recheck:2128P/1965inline ruby,15members7EPUBs,49complete displays,7full members8bounded and4known images. Four complete reports plus1boundedMAIN14principal context total452129characters61displays. MAIN15/17 analytical surfaces were byte pins only;later native windows separately received. All41literal retrieval is technical,not unnamed/alias/image/nonparagraph absence proof or a new whole-source read.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_MAIN13_CAST_COHORT37_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort38 Perie and selected Dust06 roles — 2026-10-24T17:10:38.125614+00:00
+
+C38 actual native recheck:622P/548inline ruby,4members2known EPUBs,12complete displays;one full member and three bounded ranges,no current images. DUST06U012P275-426,U013P1-302,U014fullP1-67 andDUST07U011P470-570 govern coverage. Two full Dust06 reports total48135characters/8displays;all34 precision qualifications received separately. All41fresh object hashes/literal-name retrieval produce18paragraph leads inside these contexts;retrieval adds no unnamed,alias,image,nonparagraph absence or new whole-book reading credit.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_PERIE_COHORT38_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort39 Rouzeri,store owner and helmeted noble — 2026-10-24T19:06:19.622893+00:00
+
+C39actual selected native coverage4192P/4128inline ruby,23members7knownEPUBs84complete displays;4167fictionP and25Dust05author-afterwordP. Nine complete paragraph projections/fourteen bounded members,zero current images/nonparagraph residuals. D1-D4analytical contexts actually received;prior fullD5/D6analytical surfaces reused with exact receipts. All41literal retrieval is technical,not unnamed/alias/image absence proof or another whole-edition read.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_ROUZERI_STORE_NOBLE_COHORT39_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort40 Doreck, Gaibil, Bridol king and head butler — 2026-10-24T21:08:27.831290+00:00
+
+C40actual2826selectedP/1219inline ruby,11members3knownEPUBs58complete native displays. Seven complete paragraph/ruby projections andfour bounded members give zero current image,nonparagraph residual or whole-edition credit. Continuation is an unnumbered title,not Dust08. Complete continuation analytical context/component/45qualifications and all357census labels were actually received;all41literal name/role retrieval is technical,not an unnamed/image absence proof.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CONT_CAST_COHORT40_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort41 — documentary makers, plants and encounter partners — 2026-10-24T22:38:34.409784+00:00
+
+C41receives2130unique current P/1954ruby in44displays across10members8localEPUBs,four complete P projections/six bounded;zero new images,residuals or whole-edition reading. Main02scientistU01870-105/440-600;Main05labU027240-360andplantU014310-523;Dust03U011complete813;Dust02U015555/U01668;Main15bonusU02157;boundedDust05/06/Yori03references retain exact scopes in provenance.41-source literal retrieval485leads is technical,not absence or identity proof.
+
+[Evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_LAKE_DIARY_DINNER_COHORT41_EVIDENCE_INDEX.md). Exact containing publication is pending;the full program continues.
+
+
+## Cohort42 — criminal trio and supporting roles — 2026-10-25T00:36:03.269045+00:00
+
+CoreC42reading3461unique currentP/3426ruby/10members/5DustEPUBs/50prepared pages: six fullparagraph projections andfour bounded,zeroimages/nonparagraph/whole-edition. DUST01U013411/U014575/U015583/U017801/U01879full;DUST02U01668full,U015295-555bounded;DUST03U011580-750;DUST05U011270-470/860-915/1310-1344;DUST06U011280-405/940-1033. Separate259previously receivedMAIN02/MASKPreturned; no extra core/globalreading.
+
+[Current evidence index](../08%20Evidence%20and%20Indexes/KONOSUBA_DUST_CRIMINAL_TRIO_COHORT42_EVIDENCE_INDEX.md). Exact containing publication remains pending;the full program continues.
+
+
+## Cohort43 — Yorimichi 1 visitors and supporting cast — 2026-10-25T02:36:22.720524+00:00
+
+C43 receives 2,116 current P / 2,017 ruby across seven members/two local EPUB objects/47 prepared-page displays: six complete YORI01 paragraph projections (U012336, U014353, U018398, U020312, U024472, U026208) and YORI02U018P209–245 only. Zero current image, nonparagraph-residual or whole-edition credit. Fixed-41 literal retrieval gives 196 leads, with 195 in the full current YORI01 scope and the sole outer cub-name lead inside the bounded YORI02 window. Retrieval is not absence, identity or independent-reading proof.
+
+[Current evidence index](KONOSUBA_YORIMICHI01_VISITORS_COHORT43_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort44 — Yorimichi 2 cast and supporting roles — 2026-10-25T04:08:32.596571+00:00
+
+C44 receives2675 current paragraph slots/2530ruby in ten complete YORI02 paragraph projections: U012283,U014282,U016390,U018331,U020393,U022423,U024367,U02667,U02762,U02877, across57 actual page deliveries in one verified local EPUB. The C43 U018P209–245 window repeats explicitly. Zero current images, nonparagraph residuals, whole-edition or new global source-first credit. Earlier full-edition receipts retain their own dated scope. Derivative13-page and identity16-page context were fully received; all456 labels were routing only.
+
+[Current evidence index](KONOSUBA_YORIMICHI02_CAST_COHORT44_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort45 — Yorimichi 3 individuals and supporting roles — 2026-10-25T07:34:24.234913+00:00
+
+C45 actual current native union is3187P/2896ruby: YORI03 five complete paragraph/ruby projectionsU012P1–517,U014P1–629,U016P1–517,U018P1–461,U020P1–882 (3006P/2745ruby,66pages); EXP03 known returnU034P485–561 andU045P1–104 (181P/151ruby,4pages). These are two already-known local EPUB objects, with fresh hash/CRC/OPF/member correspondence. No current image, residual, whole-edition or new global source-first credit. All earlier81 YORI03 precision qualifications were received and remain governing. The additional return answers a specific Hoost/Rex identity question and is not a new independent battle observation.
+
+[Current evidence index](KONOSUBA_YORIMICHI03_CAST_COHORT45_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort46 — Yorimichi 4 individuals and source roles — 2026-10-25T10:26:04.006105+00:00
+
+C46 current native union is3986P/1559ruby across seven known source objects and sixteen members, eight complete at paragraph/ruby scope. YORI04 five complete fiction bodiesU012546P/U014558P/U016573P/U018682P/U020541P total2900P/595ruby and62actual review pages. Adaptive01 is729P/745ruby/17pages, adaptive02 is276P/204ruby/6pages and DUST-CONT95-175 is81P/15ruby/2pages. MAIN02/13/16/17 and YORI01 supply bounded prior-event identity/context; MAIN16U0121-28 was an initially mistaken coach lookup, and actual coach confirmation is U01334. No current image, residual, whole-edition, new global-source-first or independent credit follows. Object/CRC/OPF hashes verify correspondence, not interpretation.
+
+[Current evidence index](KONOSUBA_YORIMICHI04_CAST_COHORT46_EVIDENCE_INDEX.md); [current post-freeze qualifications](../09%20Audits%20and%20Manifests/KONOSUBA_COHORT46_POST_FREEZE_SOURCE_QUALIFICATIONS_01.json). Exact containing publication is pending; the full program continues.
+
+
+## Cohort47 — Keele, early royal roles and supporting encounters — 2026-10-25T12:57:39.814894+00:00
+
+C47 receives3160unique structural paragraphs/3010ruby in72bounded actual deliveries across24already-known EPUBs and43unique members, six complete at paragraph/ruby narrative scope. The base50pages supply2215P/2125ruby and adaptive22pages add945P/885ruby. Complete MAIN01U013, MAIN02U014/U015, MAIN06U011/U020 and MAIN11U012 are narrative members; MAIN06U020's original preparation label is explicitly corrected to fictional interlude. All41edition exact-name locator retrievals are technical inquiries, not whole-corpus absence proof. MAIN17U0111-180 is now known for the later cohort; no new holdout is invented. Zero current image, residual, whole-edition, new global-source-first or independent credit follows.
+
+[Current evidence index](KONOSUBA_COHORT47_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort48 — MAIN16 dungeon cast and source-qualified supporting encounters — 2026-10-25T15:05:58.178067+00:00
+
+C48 receives1895unique structural paragraphs/1862ruby in46actual source review pages across14known EPUBs/20members. MAIN16U010-U013 are four complete narrative paragraph/ruby members. MAIN11U018 is a distinct complete30Pauthor afterword. Adaptive exact-name retrieval verifies41known source objects but supplies positions only,no whole-corpus absence or semantic credit. Five complete related current rows are derivative receiving,not new primary paragraphs. Zero current images,residuals,whole-edition,new-global-first or independent credit follows. MAIN17U0141-113 is now known before C49; later source exposure cannot be reset to a pristine holdout.
+
+[Current evidence index](KONOSUBA_COHORT48_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort49 — final castle defenders and source-qualified command — 2026-10-25T16:49:44.123736+00:00
+
+C49 actual scope is2784unique structuralP/2397ruby in61complete native review pages across3known EPUBs/9text members. Five complete narrative members differ from one creator afterword and one colophon;two bounded comparisons total121P/62ruby. Eighteen further pages are complete existing-authority review,not primary pages. Main17U015 is Eris focalization,U016 creator prose,U018 publication metadata. No additional images,residuals,whole-edition,global-first or independent credit. All prior report/ruby/image exposure remains known;preparation and truncated attempts are not credited as receiving.
+
+[Current evidence index](KONOSUBA_COHORT49_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## Cohort50 — incidental roles and supporting castle actors — 2026-10-25T18:26:58.080611+00:00
+
+C50 current receiving is2,026 structural paragraphs/1,707 ruby occurrences in48 complete bounded deliveries across15 text members/seven known editions, plus four actually viewed EXP02 printed-text images. EXP02U029is the sole complete text member in this return. MAIN17 current633P explicitly re-inspects a subset of the prior complete C49 context. The images form a fictional Cecily-focalized interlude, not creator paratext; decorative portrait/layout adds no performed scene. Blank slots, other actors, reports and creator prose are included. No new whole-edition, admission, global-first, residual-set or independent credit follows.
+
+[Current evidence index](KONOSUBA_COHORT50_EVIDENCE_INDEX.md). Exact containing publication is pending; the full program continues.
+
+
+## C51 — artbook/fanbook individual returns — 2026-10-25T20:53:24.750950+00:00
+
+C51 adds one source-bound Medusa dungeon-owner monograph, three compact profiles and28 incidental typed routes. The32 new records retain nested wishes, game tokens, reports, unmapped group phases and uninstantiated roles as different access types. Greed is the viscount; Megumin supposes1000 floors within an illustrated wish. Original annotations remain preserved under attributable corrections. The supplier and restaurant woman have separate voices and actions; Aqua makes the donation demands. No final Medusa fate, actual tower blast, executed Leen experiment, personal identity join or new rule is invented.
+
+[Source distribution and native identities](KONOSUBA_COHORT51_ART_REFERENCE_EVIDENCE_INDEX.md). Four source EPUBs,46 complete native images/complete before-records and24 complete census neighbors were received. Sixteen earlier selected duplicate-branding/blank representatives bring current selected unique views to62; no all-image reread is claimed.
+
+
+## C52 — bounded TRPG reference/guide/scenario return — 2026-10-25T23:11:09.495270+00:00
+
+C52 adds four substantial monographs for the guide newcomer, Okina, Boren and the autonomous tank; fifteen bounded profiles cover nine optional samples, two guide counterparts and four captive women. Twenty-two incidental routes preserve source-local groups, optional branches, casualties, reference roles and nonperson equipment provenance. All41 complete twelve-dimension dispositions retain source boundaries, agency, counterevidence and unresolved identity. Eight attributable precision findings correct derivative labels/translations/locators or qualify interpretation, editorial claims and sequential ownership without rewriting original notes.
+
+[Native distribution and all routes](KONOSUBA_COHORT52_TRPG_REFERENCE_GUIDE_SCENARIO_EVIDENCE_INDEX.md). Core scenario nativeS300–313 equals printed298–311; Advanced section nativeS297–311 equals printed295–309, with bodyS298/296. Frozen C31 index remains unchanged under attributable current errata. Actual scope:82complete native images/before-records,21census neighbors in both planes and8current owners. No new whole-edition or independent credit.
