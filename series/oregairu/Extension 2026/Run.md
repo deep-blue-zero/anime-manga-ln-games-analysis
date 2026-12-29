@@ -19,26 +19,29 @@ macrp_run:
   modes:
     main: MACRP-R
     main_diagnostics: MACRP-T
+    extension: MACRP-R
   pass_state: active
+  evaluation_readiness: PENDING_ANALYSIS
   accepted_subjects: []
-  next_stage: collect independent R and bounded T findings
+  next_stage: reconcile expansion evidence and prepare bounded analytical successors
   project_root: series/oregairu
   canonical_entrypoint: series/oregairu/V2 Analysis/07 Archive and Manifests/OREGAIRU_V2_DRIVE_CORPUS_MAP.md
   run_record_path: series/oregairu/Extension 2026/Run.md
-  held_artifacts: ["series/oregairu/Extension 2026", "series/oregairu/V2 Analysis/07 Archive and Manifests/OREGAIRU_V2_DRIVE_CORPUS_MAP.md", "series/oregairu/.repository/completed-run-publication.json"]
+  held_artifacts: ["series/oregairu/Extension 2026", "series/oregairu/V2 Analysis/07 Archive and Manifests/OREGAIRU_V2_DRIVE_CORPUS_MAP.md"]
   governing_method: OREGAIRU_V2_ANALYTICAL_METHOD.md 2.1
   governing_architecture: OREGAIRU_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md 2.3 with Method.md 1.0
-  reconstruction_method: GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md 1.3 and V2 Phase 8.5
+  reconstruction_method: GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md 1.4 and V2 Phase 8.5
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
-  pull_request: 1114
-  last_audited_head: 46127ca0cbc32b92e53257b5daf9b17e1d67bcca
-  last_verified_checkpoint: 46127ca0cbc32b92e53257b5daf9b17e1d67bcca
+  previous_pull_request: 1114
+  pull_request: null
+  last_audited_head: 6e84bedf5d7261e7b6ab98eed507ab11676f3103
+  last_verified_checkpoint: 4c598d161caf2861ce26217ed65bf3404b0da2d8
 ```
 
 ## Mandate, holds and eligibility
 
-The owner’s 2026-12-26 Oregairu volume audit and MACRP execution brief requests a retrospective audit of every V2 reading, synthesis and model, MACRP-R for every eligible subject, bounded T for independently diagnosed gaps, and separate sequential expansion. No F, new adaptation work, registry updates, grading or merger. The integrator alone holds the paths above. Only the operational addition to the mutable map and X26's portable publication proof may change outside this directory. The original checkout had staged deletions. An isolated worktree reconciled the preserved PR 195 tip with main, yielding the exact main tree. Five open PRs at acquisition (1112, 1110, 1109, 1083, 1059) showed no competing series operation. No active prior series MACRP was located.
+The owner’s 2026-12-26 Oregairu volume audit and MACRP execution brief requests a retrospective audit of every V2 reading, synthesis and model, MACRP-R for every eligible subject, bounded T for independently diagnosed gaps, and separate sequential expansion. No F, new adaptation work, registry updates, grading or merger. The integrator alone holds the paths above. Only the operational addition to the mutable map changes outside this directory. The earlier portable proof remains local. The original checkout had staged deletions. An isolated worktree reconciled the preserved PR 195 tip with main, yielding the exact main tree. Five open PRs at acquisition (1112, 1110, 1109, 1083, 1059) showed no competing series operation. No active prior series MACRP was located.
 
 **ELIGIBLE_WITH_LIMITS.** The registry entry is PRESENT_VERIFIED, imported G5, GIT_PRIMARY. The map, [edition and release findings](Admission.md), canonical method and architecture establish a mature legacy route. The separate owner-authorized X transaction uses the existing route under initiation §3.9. No series run closure or terminal seal is registered. The immutable ZIP and analytically frozen release require draft successors under MACRP §9.5. No supersession is effective. A successor promotion needs owner-reviewed atomic routing, with reciprocal changes only where permitted. Byte locks require an external route. Stop the affected work on authority ambiguity, unavailable evidence, conflicting ownership, material baseline drift, missing independent context or any unmet required review. Preserve open work in the record.
 
@@ -294,3 +297,98 @@ The integrator reviewed the three accounts in full. The decisions at T include l
 **Scope amendment under initiation §3.9.** The owner requested a source-branch publication for this separate extension. Main does not yet hold an active X26. Reserve the project-local `.repository/completed-run-publication.json` solely for the portable proof of this transition. The candidate for proof generation is the staged snapshot. The active first parent must preserve the preceding frontier A04. Reconstruct the entire project Markdown snapshot at completion, accepting only an identical reading set and bytes. This integrity evidence grants no authorization or terminal seal. The earlier V2 release and its separate sequential history remain fixed. No other path is added.
 
 **Recovery.** A runtime change interrupted local helpers during the comparative check and two main specialist assignments. The saved contributions and their distinct contexts survived. Before resumption the active map, branch, earlier files and partial receipts were checked. The third part of the mook review resumed with 821 lines, 257,442 bytes, SHA-256 `c783256716a838c2dfa94df0db41adc31c0e375a98b78cccb396a4c38d738a66`. This is a recovery observation. The final wording of L693 describes the comparison numbering and differs from the working checkpoint, outside both frozen prefixes. The two earlier hashes above still resolve as literal prefixes. The final 977-line, 312,940-byte review and both complete readings are recoverable by dropping the first eleven lines of the corresponding Git documents. No probe was opened, no lost source observation was inferred from a hash and no second inspection was counted as a new leaf.
+
+### Transfer from X26 to OR26
+
+X26 closed at `4f5d15b926663c955df1e4755b22d2bc0319f938` from active first parent `d3cbb5244eb336372770cfb39ee7eccd812b16d0`. All eight authorized units reached a reviewed reading with a cumulative record and no next unit. The legacy freeze and anthology exclusions at the legacy horizon stand. The numbered R/T diagnostic work continues separately. The first local admission check on the terminal reading alone found the expected absence of an active run on main. The check must also run on the assembled candidate with portable publication evidence before remote publication. The proof must reconstruct the exact Git Markdown snapshot at completion, the active map in its first parent and the same reading set in the candidate. Never infer source or rule approval from that proof.
+
+**Derivative scope.** OR26 adds MACRP-R on exactly the eight reviewed publications in that commit. For the three Ketsu books test each continuing named character independently for qualification, transfer and limits. For the four collections test each already delimited contribution in its own evidence class. Include duplicate-witness checks, plausible analogies and attribution traps. For the anniversary use each section only at its reviewed ceiling. No new source class or chronology, no further targeted diagnostic, no carried-over assumed outcome. The same roster responsibilities, separate primary and critical contexts, assessment and promotion constraints apply. A second independent designer holds new comparison tests under the same custody conditions, with all tested drafts still to be frozen. For main, two independent critical returns have been commissioned against the original T1 and T2 exchanges, RA1 and RB1, plus separately selected R samples for all eleven frozen models. Revised rules and new portraits will receive independent reviews separately. No subject has been accepted.
+
+### Model baseline and independent main findings
+
+[Leads](Leads.md), [Care](Care.md) and [Peers](Peers.md) dispose of all 137 audit questions across the eleven inputs, using the original claims and inspections in MA26, MB26 and MC26. The three registers carry one critical, 70 major, 46 minor and 20 retained assessments. The critical issue concerns a behavioral application of Hayama's admission of responsibility. No authority to act for another follows. The subsequent passage is evidence against imposing an absolute behavioral restriction. Neither these decisions nor earlier tests settle how often the issue would affect an application. The findings concern the legacy evidence, without additions from the new continuity.
+
+[CO27](CO27.md) records the coordinator's additional Japanese inspection. Its checks fall inside existing inspected areas. The last four main R specialist returns are preserved below alongside the first main A and B critical results for the T questions and R samples. The reports have their original body digests below a repository header. The pre-comparison observations, scope, analysis seen, limitations and subsequent comparisons are in the individual records. Final principal reconciliation follows the freeze. The two critics are distinct from the independent workstream participants with corresponding letters. Their assessments concern the two assigned diagnostic exchanges and samples against the eleven historical inputs. They cannot accept an unwritten successor.
+
+| Record | Books | Spine entries | Raw | With text | Union raw | Union with text | SHA-256 |
+|---|---:|---:|---:|---:|---:|---:|---|
+| [RA5](RA5.md) | 13 | 80 | 7,473 | 7,369 | 52,207 | 51,228 | `4068b2e199c1a3e6dcc9dc34b1b2556dfaaee28f6b356d4ac4450cf5b08f0ef3` |
+| [RB5](RB5.md) | 13 | 64 | 4,202 | 4,169 | 52,310 | 51,331 | `2377e6d01e83c842ff6f7b229bb1422d3d9abc50f6a15880790c2d569f6dfe61` |
+| [RA6](RA6.md) | 14 | 49 | 4,363 | 4,298 | 53,141 | 52,143 | `3a6a7623720ee24b423529d88c131ea1e843ed1785acb10c6814dca779c91f3a` |
+| [RB6](RB6.md) | 13 | 63 | 4,763 | 4,694 | 53,450 | 52,445 | `4d7d126bc7cfa6c128853b6a1ee3137832c95dcb8da256ca4b49ce837ff1810d` |
+| [Fid26](Fid26.md) | 5 | 9 | 1,181 | 1,155 | 53,510 | 52,505 | `6c4b0494406de62847c7a879bd2c07bf6c4c14b40bc3a79319586ab1515a3fee` |
+| [Rival26](Rival26.md) | 11 | 20 | 3,141 | 3,081 | 53,786 | 52,780 | `7e8eaf26d4f29771773d40de077902349f27ecbc7d4fab9d2db4da1aefba782b` |
+
+All 257 fully specified V/S/P expressions in RA5 and RB6 resolved, as did 278 compact intervals in RB5 and 264 in RA6, including repeated expressions and the coverage lists. The two critics supplied 64 fully specified V/S/P expressions, all in bounds. Structural checks also passed on 149 such expressions in the three decisions and 113 in CO27. After the unions, 328 of 763 numbered spines contribute positions. The complements are **10,965 raw and 10,594 text positions**. This R/T coverage is selective. The eight new publications have independent complete reading receipts.
+
+### Expansion reconstruction intake and blind custody
+
+The frozen source-facing comparison snapshot consists of the eight principal records and the relevant state, witness, correspondence, attribution, inspection and method records as of X26 completion. Working copies of these records were delivered outside the worktree with SHA-256 checks against that commit. A and B specialist responsibilities continue as in the main assignments. K1 covers Hachiman, Yui, Yukino and Iroha. K2 covers Hayama, Haruno, Komachi, Miura, Tobe and Ebina. K3 covers the remaining candidates and limits on individual qualification. A covers contribution-level use and comparison. T here denotes the anniversary mook. All of these are R, including work on Toki. Start from Japanese evidence in a separate context before consulting the assigned analysis. Use the numbered books only for bounded comparisons in these assignments.
+
+An independent second designer received access to the eight authorized publications, the historical A02 image witness, numbered main originals, broad chronology, intended subject coverage, class limits and test-method excerpts. No working interpretation or model was provided. This designer returned only counts and digests. The custodian's working-plane Q, F and R for this set remain separate from the earlier main set and from revised artifacts. Binary checks confirmed both sets including the raw concatenations before any model revision. No respondent has yet seen a case. The independent probe count does not establish subject or family coverage until unsealing.
+
+| Expansion object | Cases | SHA-256 |
+|---|---:|---|
+| Q | 61 | `bcedba0f7a36d2da869aacc355b201f41e95342bfe675bf02ce2f5ffe1b31d36` |
+| F | 9 | `f78a83a1e53543ec59847c1eee0b1365d7d5068b5eb056f463587d48e0f2f64a` |
+| R | 70 | `b7023357eb3c7fc30c3d914fbf07075f9a7af166f4fa0579d2404dcde154ffcd` |
+| Raw concatenation Q, F, R | 70 | `d8e052c3a048cdd2f1380d3de85870534103f3e95c216f649950cafcb64b0e70` |
+
+### Publication conflict · initiation §3.9.4
+
+The last successful remote audit remains 52066258478 at `46127ca0cbc32b92e53257b5daf9b17e1d67bcca`. [Gate21](Gate21.md) is the separate exact-revision interim review. Its signed first-person process attestation is preserved as received, body SHA-256 `d5b5c5265e573d7bbe43495d3591990dad5fc5d5520edeaa70bf59a32a281158`. It accepts only the checkpoint through A04. Its objection concerning missing remote evidence within that snapshot was checked directly on the provider. The run finished successfully on 27 December at 06:17:03 UTC. The kit reference in the receipt concerns Totsuka's **speech**. Ownership remains open. These tests are retrospective and the reviewer's selection is independent of the critical pair. No credit is taken here for additional source positions in this acceptance sample.
+
+The initial proof commit `137e51e9b856e7086f23b38f01dc04a3b88829d4` retained the historical map twice and the completion-time Run as three textual blobs. At `cdd648b52c15f7a34a39404250ada7e480d35d53` the unrelated integration of `eb3d4edf7fccef13d73bd48855b2ee44d498083f` preserved the series tree. The full author preflight identified two distinct blockers and the resulting unsatisfied terminal admission.
+
+1. The encoded line break immediately after a historical heading ending with the letter C and a colon was misclassified as a drive path in the two maps. The original decoded blobs contain no such path. The regenerated export agreed with the first object exactly. Standard JSON encoding of the two label colons removes the false match. Both decoded records compare equal and reconstitute all 163 historical Markdown files. Secret and publication hazard checks apply to decoded text as well as the serialized file.
+2. The ordinary historical transition and exact reading equality succeed on direct checks. The portable proof function rejects classification by directory fallback on eleven of the 27 reading candidates. These are V01–09 with V06.5 main prose and V07.5. They have no explicit artifact type. All eleven are byte-identical on activation `2eec12ae1200d3aaaff3f754fd535808161226f8`, main, X26 completion and the candidate. The other sixteen are typed. The original activation rule leaves unchanged historical files alone. The proof classifier scans the entire project, stopping first at V01. The absence of an active X26 on main then prevents ordinary final admission.
+
+Leave the historical files, root, classifications, operational completion, reference baseline and global controls intact. The owner may accept the independently reviewed **already published** interim head through A04 in its own right. Direct testing of that exact entrypoint as prior state accepts the ordinary transition to completion. This is a diagnostic only. Repeat the full author check against actual fetched main after any such integration. An alternative is separate owner review of the validator's treatment of unchanged, pre-activation untyped readings, preserving full reading-set and byte checks, with negative tests for additions, substitutions, retyping and altered fallback paths. No such change is part of this work. Publication of the completed reading set is held pending resolution. There is no permission to reopen X26 or to merge either candidate here.
+
+### Interim preservation of the returned material
+
+While the publication conflict remains open, local Git object `85de8e8868a2c4c20d38cbc4a9a085f5bc10e93d` fixes the seven draft returns RA5–RB6, Fid26, Rival26 and Gate21 before reconciliation. This is a detached preservation step on `163f918d26f853d283331d91b41045cc96ba868e` with only these seven new files. The current index routing preflight passed at 16,602 paths and the author check passed. The draft records at the same paths in this candidate preserve the same bytes. Neither the preservation step nor the earlier successful checks constitute acceptance of X26 completion. The PR discloses the publication conflict.
+
+### Main adjudication and the two closed diagnostics
+
+[Audit](Audit.md) gives the integrated findings, corrections, dependencies, competing explanations and migration exceptions. The 898 V2 assessments include **one critical**, the forecast at MC26-25. Retain the authority limit. The acknowledgment of a further imposition follows the attempt to pressure Hachiman. It cannot prove what Hayama would or would not do after that acknowledgment.
+
+[Hearing](Hearing.md) closes T1 and T2 within the original selections. All 439 positions were inspected. A listener hears an objection to ambiguous answers and easy mutual accommodation. The narrator’s settling of accounts with his own reliance remains private. An initial challenge concerning missing parties precedes the actual specification of a wish. Neither sequence supplies the absent or interrupted person’s consent. The specialist and critic findings, joins, qualification and adverse readings remain recoverable in the eight registers linked from Audit. In all, 293 questions in fourteen returns yielded 386 decisions. These overlap the V2 assessments. [Occurrences](Occurrences.md) assigns 896 local labels through 985 links to 468 main events and adds 29 further events. Retrieval by position alone supplies no speaker or further corroboration. The [numbered union at this step](CO28.md) is 52,781 of 63,374 positions with text.
+
+Two further independent returns examined the proposed treatment before revision. [Check28](Check28.md) used the 74-file packet with manifest SHA-256 `e755101088754344c1468747e9003e64a0bb197fddde750c770127850b6f11dc`. Its recount, joins and examination of the draft against the analytical record bear on the specified version. [Hearing28](Hearing28.md) inspected both Japanese selections in full with ruby before seeing Hearing and the D10 and D12 rows alone. This participant reported general familiarity with the franchise and main cast, no identifiable recall of the wording or order, and unknown training exposure. Its automatic context included machine and tool instructions, permissions, workspace and general Codex collaboration information. Its assignment disclosed the two exchanges, questions, terminal status and comparison targets. It received no earlier owner discussion, proposed answer, baseline or linked report before inspecting the Japanese. The system identified Codex based on GPT-6. Exact variant, effort and tier were unavailable. The desk reviewer gives separate exposure information in its return.
+
+Adopt the requested changes in both returns. The most consequential distinguish expressing an objection from privately rejecting an obligation, assigning credit from invoking terms, permission to post from informed agreement to immediate use, release of a wrist from later renewed contact, and a demonstrated defect from a safeguard for retrieval. Describing Yukino as claiming victory remains possible shorthand for invoking its consequences. It loses the first distribution of credit. The source order near V13 S34 P250 matters in its own right. The lowering of the arm precedes her fuller account of reliance. The unsupported attribution of an alias to Parties has also been removed. After these changes the SHA-256 values of Audit, Hearing and Occurrences are respectively `47fb248b74ed083267212513dcee7deb0a0a6df0d40831f90929b30b6a784845`, `213b3c5000a1f066f4a287c6fbc4e76cfa759b56082a0889ec25c263f5a45bd2` and `f4dfb5da93b39efebe09dd2403e1c08142854329e90ddaba9f00dc8e585cd033`. These are local decisions subject to further review.
+
+### Additional independent returns preserved before integration
+
+The same detached preservation procedure continued. All four author checks passed. Each row gives the additions and the successful **detached** index preflight. These checks do not admit the combined reading transaction or make these returns authoritative.
+
+| Local object | Additions | Paths |
+|---|---|---:|
+| `978ec2e4cd20159b6bf34f6f613d9f9e3216a8a9` | XAK1, XBK1, XAK2 | 16,605 |
+| `18e31d35b1e564a9fab6248dca2f409398cede04` | XBK2, XAK3, XBK3 | 16,608 |
+| `203733a1f09bc708300df1f41e5ce38169b8d2b8` | XAA, XBA | 16,610 |
+| `5f900332d0ae2a0f1e015a78b425363cb0751320` | XAT, XBT, Check28, Hearing28 | 16,614 |
+
+| Return | Body SHA-256 below the repository header |
+|---|---|
+| [XAK1](XAK1.md) | `63eda6a0d1528e63fdb768b460f17078bc17422dea72a83c5cbb21f682b88b98` |
+| [XBK1](XBK1.md) | `4c27ed9b80c56eefaa36933cdf4b2468505197be83ff1886cbf5b707a8ff2fa6` |
+| [XAK2](XAK2.md) | `ed19a404730556a875bfdacf4c10ff18ac93146d29215d1e3a4cd6a906d4a8a6` |
+| [XBK2](XBK2.md) | `79fc7a18869f72a3188583be0a1f80427900a2860dceb0db8aa8b9daedb3feaa` |
+| [XAK3](XAK3.md) | `a96f21ce92975afd6e72c74eb4229cb43e8a8b6b1b5f4aa8e4b35c903fc961a3` |
+| [XBK3](XBK3.md) | `d2884324693ae7f4086118a8ff079dc7d963dc313c6ec3288439986d59ec55e8` |
+| [XAA](XAA.md) | `fb24b8f333dd6d24dd57a798afdb4d92cc7f29f4b45e2ffcb594e51990750992` |
+| [XBA](XBA.md) | `79ab30cd2b5fcc2692c6e06ee8ad055ae8f140ac28f7a5a0caf4fcfca5ce7575` |
+| [XAT](XAT.md) | `ab993b0c4784653b8f3333003ae91e14c7f378b635b0bf12af0232fcdb464eec` |
+| [XBT](XBT.md) | `d3bac6004efb2848181c5aa98ad381815f8c45b67b90483d92a965de069cb454` |
+| [Check28](Check28.md) | `e437c777c62a2d2bcbc1c50231f79e1b34d1429f582f59da6523b3d80036e218` |
+| [Hearing28](Hearing28.md) | `d025a78c1044812f27ec913af3cbb4e1a69fa52161aa4e424a20dfa137556076` |
+
+A later separate read-only process review of the hold found the historical reading tree identical across activation, updated main `5d26c91d482469471faeaf3159d2b61d08d7df84`, the published checkpoint, the active parent, completion and the local integration head. Its scope included the proof, validator and history. For the eleven individual classifications it relied on this record. It endorsed the hold. If the owner elects the checkpoint route, reconcile intervening main changes while preserving the exact series tree. Repeat author checks, independent review and remote verification, then confirm protected owner integration and the main audit before relying on the actual prior state. The earlier PR audit alone cannot stand for the reconciled result. This process review examined no cases or character claims. Both sets of tests remain sealed.
+
+### T24 publication after PR #1114 · 29 December 2026
+
+The successful [branch audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52489684112) covers `6e84bedf5d7261e7b6ab98eed507ab11676f3103`. The repository owner account merged [the interim PR](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1114) at 09:33:44 UTC. The integration commit `4c598d161caf2861ce26217ed65bf3404b0da2d8` and T21 have the identical series tree `aa604d027f4079975a60d01272db9402536b4c0d`. The active run on main reaches A04 with T next. This changes the publication route. Under initiation §3.9.4 the completed transition can now be tested against the actual active predecessor. The earlier hold and proof attempt above document the previous conditions. No portable evidence is submitted. The original terminal reading commit `4f5d15b926663c955df1e4755b22d2bc0319f938` is an ancestor. Its project tree `82f98509ff9e7971ff90e62bbe98d096f3549280` is unchanged through `f8c1e03473f113bc886f3fbd3d0b34435cd791a7`. The nineteen separate review records through `5f900332d0ae2a0f1e015a78b425363cb0751320` were integrated at `342b08b81719ae3e722b486e6831902a435b4ed5` before applying the T23–T24 decisions.
+
+The series delta at this cut comprises the Toki reading, cumulative and coverage records, critical returns, integrated V2 audit and two diagnostic decisions, with the mutable map and this run record. The candidate uses continuation 1.6, handoff 1.7 and MACRP 1.2 at publication. Historical version statements remain dated. Both evaluation declarations read PENDING_ANALYSIS. The X26 completion and OR26 work in progress concern separate operations. No new reading, reconstruction acceptance, promotion or merge by the analyst is authorized here. Subsequent decisions, including any additional corrections, require their own review. The clean publication checkout uses the original V2 ledger from Git. The uncommitted reviewer suffix described above remains isolated from every proposed change.

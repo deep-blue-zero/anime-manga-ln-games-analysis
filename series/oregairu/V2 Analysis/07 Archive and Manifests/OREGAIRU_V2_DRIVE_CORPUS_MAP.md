@@ -21,9 +21,17 @@ next_artifact: OREGAIRU_V2_COMPLETION_AND_EXPANSION_STATUS.md
 
 The [release and edition register](../../Extension%202026/Admission.md) records the completed PR 195 receipt. Older release and acquisition notes below retain their dated scope. The original V2 analytical boundary and checkpoints remain fixed.
 
-**OR26** · MACRP-R and bounded MACRP-T · `pass_state: active`. The [run record](../../Extension%202026/Run.md) holds the assignments and acceptance conditions. The integrator owns this routing section and `series/oregairu/Extension 2026/`. Next collect independent R/T findings. No successor is current.
+**OR26** · MACRP-R and bounded MACRP-T · `pass_state: active`. The [run record](../../Extension%202026/Run.md) holds the assignments and acceptance conditions. The integrator owns this routing section and `series/oregairu/Extension 2026/`. The [main audit](../../Extension%202026/Audit.md) and [targeted decisions](../../Extension%202026/Hearing.md) are available for review. Next reconcile expansion evidence and prepare bounded analytical successors. The run record distinguishes the earlier publication hold from the ordinary admission route following PR #1114. No successor is current.
 
-**X26** is the separately authorized sequential extension under the existing V2 analytical method 2.1 and synthesis architecture 2.3 with the [extension amendment](../../Extension%202026/Method.md) and [state index](../../Extension%202026/State.md). Its scope is K01–03, A01–04 and the anniversary mook T only. All new continuity decisions remain confined to the corresponding lane. X26 reached [T](../../Extension%202026/T.md). No further reading is authorized. The X26 integrator holds `series/oregairu/.repository/completed-run-publication.json` solely for the portable proof under initiation §3.9. The next work uses the reviewed evidence for synthesis and separate reconstruction.
+```yaml
+macrp_run:
+  run_id: OR26
+  pass_state: active
+  evaluation_readiness: PENDING_ANALYSIS
+  run_record_path: series/oregairu/Extension 2026/Run.md
+```
+
+**X26** is the separately authorized sequential extension under the existing V2 analytical method 2.1 and synthesis architecture 2.3 with the [extension amendment](../../Extension%202026/Method.md) and [state index](../../Extension%202026/State.md). Its scope is K01–03, A01–04 and the anniversary mook T only. All new continuity decisions remain confined to the corresponding lane. X26 reached [T](../../Extension%202026/T.md). No further reading is authorized. PR #1114 established the active A04 frontier on main before this final admission under initiation §3.9.4. The next work uses the reviewed evidence for synthesis and separate reconstruction.
 
 `SEQUENTIAL_ANALYSIS_LOCK = OPEN`
 
@@ -40,6 +48,7 @@ sequential_execution:
   next_candidate_operation: NONE
   confirmation_between_units: false
   run_state: completed
+  evaluation_readiness: PENDING_ANALYSIS
 ```
 
 ## First-read status and authority
