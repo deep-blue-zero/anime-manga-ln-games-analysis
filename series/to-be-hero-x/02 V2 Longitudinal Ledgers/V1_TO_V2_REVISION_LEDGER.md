@@ -1,5 +1,5 @@
 ---
-title: To Be Hero X V2 — V1 to V2 Revision and Confidence Audit
+title: To Be Hero X V2 — V1 to V2 Revision Ledger
 series: TBHX
 artifact_type: claim_revision_ledger
 artifact_role: v1_to_v2_revision_ledger
@@ -7,9 +7,9 @@ scope: V1 full-series synthesis against Mandarin-primary V2 E01-E24
 generation: V2
 phase: 2
 status: canonical
-last_updated: 2026-12-28
-revision: PORTRAITS-2026-12-28K
-source_boundary: Historical V1 synthesis `To Be Hero X Understanding.txt`; frozen Mandarin-primary E01-E24 deep readings; stabilized Phase-2 ledgers; 145-key V2 claim register; motion audits and targeted AV evidence through TBHX-AV-E11-001 at audit, with QR amendment in TBHX-AV-E11-002 and later targeted reviews including G1–23 and J1–19 in TBHX-AV-E15-001 and TBHX-AV-E17-001, with S, U and Z amendments and formal §21
+last_updated: 2026-12-29
+revision: HISTORY-2026-12-29S
+source_boundary: Earlier essay, preserved hypothesis bank and working notes, prospective E01–24 readings and admitted retrospective Mandarin WEB studies through Documents 21 and 22. Credits coda as paratext only. No fresh screening.
 v1_source_file: To Be Hero X Understanding.txt
 v1_source_sha256: ab35123ddeab7a222d561c438441f56fa07ea845e0c91f93ca7efcf9fc8e527a
 v1_source_word_count: 4750
@@ -24,12 +24,12 @@ superseded_by: []
 do_not_use_as_current_authority: false
 completed: 2026-08-17
 phase_2_closed: true
-next_artifact: 06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
+next_artifact_at_phase_2_close: 06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
 legacy_supersession_notes:
 - 'legacy supersedes: V1_TO_V2_REVISION_LEDGER.md version 2.0 active_hypothesis_bank_through_e17'
 ---
 
-# To Be Hero X V2 — V1 to V2 Revision and Confidence Audit
+# To Be Hero X V2 — V1 to V2 Revision Ledger
 
 # Part I — Canonical V1→V2 disposition
 
@@ -45,15 +45,21 @@ The V1 source is preserved under `90 V1 Historical Analysis/To Be Hero X Underst
 
 This audit does not rewrite V1 to make it appear retrospectively source-perfect. It preserves the old formulation, routes it to a current disposition, and records the narrower V2 claim that now carries authority.
 
+## Reading the ledger after the source checks
+
+**HISTORY-2026-12-29S.** This is the Phase 2 disposition ledger. [Document 22](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md) gives the intellectual history, with a [comparison by essay line and import number](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md#the-forty-imports) and [corrections to the attribution of earlier claims](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md#who-made-the-earlier-claim). For the current judgment use the [claim register](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md), then [21](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md) for the scene, edition, targeted evidence and any conflicts. The original comparisons, dates, next title and fingerprints at stabilization describe that earlier operation. Only the [current map](../00%20V2%20Frameworks/TBHX_CURRENT_STATE_AND_CORPUS_MAP.md) directs further work.
+
+Read **HYP** as an import. Read **C-V1** as an earlier test, some of whose premises originated in V2 itself. A verbatim comparison requires the [essay](../90%20V1%20Historical%20Analysis/To%20Be%20Hero%20X%20Understanding.txt). The policy on the names in §12 applies to current use, leaving the historical text intact. The primary dispositions in §4 retain their original counts. The wording beside them carries later limits. In particular the pairing in 021 survives with different verbs. The two downgrades, 006 and 037, still allow strong findings about particular utterances and songs.
+
 ## 2. Source identity and authority boundary
 
 | Source | Role | Identity / state |
 |---|---|---|
 | `To Be Hero X Understanding.txt` | historical V1 full-series synthesis | SHA-256 `ab35123ddeab7a222d561c438441f56fa07ea845e0c91f93ca7efcf9fc8e527a`; 29,286 bytes; approximately 4,750 words; `historical_legacy` |
-| pre-stabilization `V1_TO_V2_REVISION_LEDGER.md` | Phase-0/1 hypothesis bank and transition history through E17 | SHA-256 `96505903db20cab646efbb3fde55c97a21af68fb41e14544fa7c0fbf3a5529f3`; preserved in Part II below |
-| `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md` | current V2 corpus-wide claim authority | 145 unique `P2-CR-*` claims; SHA-256 `a4d593adf2b03f2f2fc0f7a6fccee3fd5154199570ade35fac2017c9bfa85fdb` at this audit |
+| Earlier `V1_TO_V2_REVISION_LEDGER.md` | Phase 0/1 bank and working history through E17 | Earlier file fingerprint on record `96505903db20cab646efbb3fde55c97a21af68fb41e14544fa7c0fbf3a5529f3`. The preserved text from *Purpose* in Part II has its own fingerprint above. |
+| `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md` | current V2 corpus-wide claim authority | 145 unique `P2-CR-*` claims; SHA-256 `a4d593adf2b03f2f2fc0f7a6fccee3fd5154199570ade35fac2017c9bfa85fdb` at Phase 2 stabilization |
 | stabilized topical ledgers | detailed current authority by mechanics, chronology, personhood, narrative, institutions, relationships, language, and form | canonical Phase-2 state |
-| `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` | targeted picture, sound and text checks | scope for this return includes `TBHX-AV-E15-001` and `TBHX-AV-E17-001` |
+| `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` | Targeted picture, sound and text checks | Follow the finding numbers through [21](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md) for the revised use of these checks. |
 
 V1 used full-series hindsight and already contained many mature thematic conclusions. V2 adds a different evidentiary discipline:
 
@@ -68,16 +74,16 @@ V1 used full-series hindsight and already contained many mature thematic conclus
 
 ## 3. Executive verdict
 
-V1 was **substantively strong**. None of its forty imported top-level hypotheses requires a primary `REJECT` disposition. That does not mean every sentence or subordinate mechanism survived. It means the first synthesis had already identified the work's major ethical and formal pressures with unusual accuracy.
+V1 already located the pressure on a person behind a public identity. The imported hypotheses select and sometimes modify its best suggestions. No import was rejected in full. A wrong act, speaker, premise or inference can survive unnoticed inside a broadly sound comparison.
 
-The final primary-disposition count is:
+The primary counts for the forty imports at stabilization remain reproducible.
 
 | Disposition | Count | Meaning here |
 |---|---:|---|
 | `STRENGTHEN` | 21 | V1's direction survives and gains direct source support, cross-arc recurrence, or sharper magnitude. |
 | `REVISE` | 16 | The insight survives, but its mechanism, scope, chronology, terminology, or ethical grammar changes materially. |
-| `DOWNGRADE` | 2 | The claim remains plausible/useful but lacks the direct comparative or acoustic evidence V1's confidence implied. |
-| `PRESERVE` | 1 | The formulation survives at its proper bounded scope without major change. |
+| `DOWNGRADE` | 2 | Selected findings are stronger than the generalization about comparative advantage or musical function. |
+| `PRESERVE` | 1 | The pairing survives at the scale of the rescue. Its exact description has changed. |
 | `REJECT` | 0 | No imported *top-level* hypothesis is wholly discarded, although many subordinate claims are rejected. |
 | `OPEN` | 0 primary | Open questions are embedded inside revised/strengthened hypotheses rather than replacing their entire direction. |
 
@@ -99,27 +105,27 @@ The most important V2 corrections were not reversals of theme. They were changes
 - from **public lie versus private truth** to a causal narrative ecology in which both public and private accounts may be partial;
 - from **institutional conspiracy** to a polycentric constitutional market that performs necessary functions while structurally incentivizing capture;
 - from **X edits reality** to motion-grounded representational sovereignty with protected limits;
-- from broad music claims to a clearly deferred acoustic specialist problem.
+- from an early deferral of the music question to the particular passages tested in [19](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md).
 
 ## 4. Canonical disposition matrix for the forty imported hypotheses
 
 The disposition listed here is the **primary** transition. A row may contain secondary limits such as an open mechanism or a rejected subordinate clause. Route notation is family-relative after the first full `P2-CR-*` key—for example, `P2-CR-M01, M05` means `P2-CR-M01` and `P2-CR-M05`.
 
-| ID | V1 hypothesis | Final disposition | Current V2 formulation | Canonical V2 route |
+| ID | Imported hypothesis | Final disposition | Current V2 formulation | Canonical V2 route |
 |---|---|---|---|---|
 | `HYP-001` | **Series thesis** | `REVISE` | V1 correctly identified socially produced power, institutional capture, and person-level damage, but V2 replaces the one-directional model with a conditional one: representation may empower, coordinate, and carry genuine heroism while becoming dehumanizing when the bearer cannot answer, revise, fail, or leave it. | `P2-CR-M01, M05; P01-P03; I01-I04; N12` |
 | `HYP-002` | **Hero ontology** | `REVISE` | Heroes are socially authored, but not solely authored by public belief. Equipment, inherited covenant, self-authored performance, extraterrestrial material, private relation, and institutional infrastructure also shape efficacy and identity. There is no evidence that social authorship exhausts these causes. | `P2-CR-M10-M11; P01, P05, P10; I08` |
 | `HYP-003` | **Narrative epistemology** | `STRENGTHEN` | Broadcast order repeatedly places classification before provenance and consequence before cause. The mature lesson is not simply to distrust the first story: public stories are partial causal institutions whose effects remain real even after later correction. | `P2-CR-C01, C07, C11; N01-N03` |
-| `HYP-004` | **Public/private split** | `REVISE` | V1's buried-private-story insight survives, but V2 rejects a binary in which private memory automatically equals truth. Event, selection, narration, circulation, uptake, feedback, and recontextualization form the operative chain; private accounts can also be partial, projective, or coercive. | `P2-CR-N01-N06; C07` |
+| `HYP-004` | **Public/private split** | `REVISE` | An event can be selected, described, circulated, used and revised with very different consequences. V1 already suspects the violence of a truthful report. The automatic authority of a private version is a further possibility tested and rejected by V2. | `P2-CR-N01-N06; C07` |
 | `HYP-005` | **Trust/Fear politics** | `REVISE` | Trust and Fear are socially generated and materially consequential, but Trust does not morally create heroes while Fear morally creates monsters. Either force can empower, constrain, contaminate, coexist, or be institutionally mediated without certifying goodness or erasing personhood. | `P2-CR-M01-M09; I01-I06` |
-| `HYP-006` | **Fear asymmetry** | `DOWNGRADE` | Some arcs support the local claim that negative affect is highly contagious and institutionally weaponizable, especially Shindig and the later Fear field. Season 1 does not establish the universal comparative law that Fear always spreads faster or is intrinsically easier to create than Trust. | `P2-CR-M03, M08, M19; F16` |
+| `HYP-006` | **Fear asymmetry** | `DOWNGRADE` | V1 compares speed of spread and ease of weaponization. Micky stresses speed and reach in his account of Zero (E20 R19). Shindig speaks of strength and contagion (E16 G17). Neither gives a general comparison of the effort of turning belief into a weapon. The first table also asked whether Fear is easier to create. | `P2-CR-M03, M08, M18, M19` |
 | `HYP-007` | **Biopolitical turn** | `REVISE` | V2 confirms secret research, suppression efforts, dangerous custody, and a strong case for a local exception which Luo Tong attributes to alien material. It does not justify treating all technology, Project Zero, or every research program as control of one fully understood substrate. | `P2-CR-M10-M11; I10, I14; C04` |
 | `HYP-008` | **Zero as founding wound** | `STRENGTHEN` | X's history in E24 identifies Zero as first hero, mass-Trust god, sovereign tyrant, and the historical catastrophe preceding Commission anti-apotheosis architecture. Exact limits of the crisis around the defeat a year before the Commission and the ontology of Zero's persistence remain open. | `P2-CR-C02-C03; M18; X01-X03; CH15` |
 | `HYP-009` | **Commission rationality** | `REVISE` | The Commission's fear of another Zero is historically rational rather than fabricated. V2 nevertheless judges its anti-X procedure illegitimate: it treats unowned autonomy as proof of domination, relies on preemption, and attacks the private boundary through which X currently resists role totalization. | `P2-CR-I01-I04, I11-I12, I15; X10-X11` |
-| `HYP-010` | **System contradiction** | `REVISE` | The ranking/tournament order both produces and distributes hero legitimacy while trying to prevent another apotheosis. V2 strengthens the concentration-risk contradiction but does not prove that hero society universally requires maximum concentration or that one numerical threshold explains godhood. | `P2-CR-M18-M19; I05-I06, I11` |
-| `HYP-011` | **X as anti-god** | `STRENGTHEN` | X's ordinary work, friendship, privacy, refusal of overtime, and role exit are constitutive ethical practices rather than disposable jokes. They oppose Zero-like totalization, but they are not a permanent constitutional guarantee of benevolence or restraint. | `P2-CR-P16; CH14; X07-X08, X11; I12` |
+| `HYP-010` | **System contradiction** | `REVISE` | V1 identifies the public need for Trust and the danger the authorities see in its concentration. A requirement for concentrated Trust enters with the import. The tournament rewards pre-eminence while limiting consecutive victories. Whether concentration is necessary, let alone how much would make a god, remains open. | `P2-CR-M18-M19; I05-I06, I11` |
+| `HYP-011` | **X as anti-god** | `STRENGTHEN` | Ordinary work, friendship with Smile, privacy and the claim to an end of the working day make a life outside the heroic role conceivable. X can leave it for a time. His treatment of A-Hu tests the value of that limit as a guarantee to anyone else. | `P2-CR-P16; CH14; X07-X08, X11; I12` |
 | `HYP-012` | **X formal grammar** | `REVISE` | The broad intuition that X behaves like scene editing is strongly vindicated, but the canonical term is representational sovereignty: image-object, planar, spatial, object-state, multi-subject, and shared-history operations. Authorial style change, media representation, mechanic visualization, and X manipulation must remain separate levels. | `P2-CR-M15-M17; F01-F03, F13-F14` |
-| `HYP-013` | **Lin/Nice reversal** | `REVISE` | The fake/real reversal remains rhetorically useful but morally compressive. Original Nice's aspiration and attachment to Smile have strong support independent of the employer’s account; Lin becomes more legitimate through self-naming, chosen relation, responsibility, and action, while continuing institutional capture prevents a clean emancipation ending. | `P2-CR-C05-C06; P09; CH01, CH10` |
+| `HYP-013` | **Lin/Nice reversal** | `REVISE` | The reversal obscures Nice's early aspiration and his attachment to Smile. Lin's public self-naming, chosen relations and actions give him a greater say in what he does. E24 reports cooperation with Treeman. Its terms and any continuing capture remain open. | `P2-CR-C05-C06; P09; CH01, CH10` |
 | `HYP-014` | **Lin confession** | `STRENGTHEN` | Lin's public self-naming is a decisive restoration of answerability and attribution. V2 specifies that confession is not sufficient by itself: its force depends on prior action, relational commitment, acceptance of responsibility, and the public's capacity to reassign authorship. | `P2-CR-P02, P09; N04; CH01` |
 | `HYP-015` | **Masks** | `STRENGTHEN` | V2 strongly confirms the moral ambivalence of masks and inherited identities. Performance can erase, mediate, protect, transmit covenant, or become self-authored; the decisive standards are provenance, consent, revision, responsibility, relation, and exit rather than bare unmasking. | `P2-CR-P04-P05, P10; F05-F06; CH03` |
 | `HYP-016` | **Yan Mo / Rock** | `STRENGTHEN` | Yan Mo repeatedly designs conditions, incentives, publicity, and apparent choice rather than issuing only direct commands. V2 also expands him beyond the social-engineer model into a historically motivated cultivator of a Zero-like future, while refusing to make him the sole author of every outcome. The E20 visitor is Liang Long. Withdraw this meeting as evidence of an alliance with Spotlight (R29). Yan Mo offers a path to divinity and promises recognition. Liang raises the prospect of becoming Zero (S4). | `P2-CR-I13; CH16; X04-X05` |
@@ -127,26 +133,26 @@ The disposition listed here is the **primary** transition. A row may contain sec
 | `HYP-018` | **Qīng / Lucky Cyan** | `STRENGTHEN` | Qīng is indeed unusually resistant to treating others as instruments. V2 replaces the purity formulation with contested re-authoring: fallibility, material exit, musical provenance, public mythology, care, and institutional recapture coexist, and she gains greater capacity to answer the role rather than escaping social authorship entirely. | `P2-CR-P11; CH04; R01-R07; N09` |
 | `HYP-019` | **Qīng songs** | `REVISE` | The songs and guitar securely function as provenance, memory, self-articulation, and relational transmission, especially around Qīng and Luo. Use 19 §§6–9 for the evidence of return, changes of accompaniment and the limits of the credit cards. Open questions include the division of voices, exact insert boundaries and recording identity. | `P2-CR-F06, F09, F16; CH04` |
 | `HYP-020` | **Queen** | `STRENGTHEN` | Queen's diagnosis of volatile socially authored power is serious, and her development does not require abandoning ambition. V2 sharpens the danger: self-authorship can scale into sovereign authorship. X destabilizes her confidence in total legibility, while later relation and self-applicable rule move her toward revisable, de-escalatory power. | `P2-CR-P12; CH05-CH06; F17-F18` |
-| `HYP-021` | **Queen + Qīng complementarity** | `PRESERVE` | The sequence in which Queen interrupts attacks that can resume and Qīng locates and shelters people remains a strong local ethical and formal pairing of constraint and care. V2 does not yet promote it into a universal or repeatedly proven two-person constitutional model. Keep healing and the distribution of force at the break open (R22–23). Stronger evidence for an earlier meeting, no assurance of later recollection (Z87). | `P2-CR-CH04-CH06; F08; R06` |
+| `HYP-021` | **Queen + Qīng complementarity** | `PRESERVE` | Queen interrupts attacks that can resume. She asks Qīng to help Little Johnny while she still has a hand on Big Johnny. Keep the local pairing of restraint and care. The search and shelter are better supported than healing. Leave the distribution of force at the break open (R22–23). An earlier meeting need not entail later recognition (Z87). | `P2-CR-CH04–CH06, F08, R16` |
 | `HYP-022` | **Luo Li** | `STRENGTHEN` | Luo Li's conflict is not femininity versus strength but evidentiary override by a reductive cute/young image. Her suit and the design she credits to Nuonuo preserve her chosen aesthetics and give her work a hearing. V2 adds grief, institutional research, and later violence so that 'cute strength' does not become another flattening slogan. | `P2-CR-P13; CH07; F05-F06` |
 | `HYP-023` | **Luo Li technology** | `REVISE` | Two apparent exceptions fit Luo Tong's material explanation. He extends his claim even to Trust. Luo Li predicts reduction and uses the armour by parts. Other powers still operate in the wreck (R13, R17–21). No controlled test, general technological independence or established scope for the claim. | `P2-CR-M10-M11` and CH07, RL20–26 |
 | `HYP-024` | **Ghostblade silence** | `STRENGTHEN` | A taste for quiet and reserve precedes the role. Trust hardens silence into a constraint in his account. Take his difficulty recognizing feelings seriously without dating it by the childhood sequence alone. V2 therefore rejects both pure-natural-essence and pure-Trust-origin accounts. | `P2-CR-P14; CH08; F07` |
-| `HYP-025` | **Ghostblade refusal** | `STRENGTHEN` | V2 directly exposes the ethical cost of refusing target knowledge and later gives Wang Yi opportunities to protect people whose stories can no longer remain abstract. His renewed interposition after raising a blade behind Little Johnny changes his trajectory (R6–9) but does not complete accountability, speech, comfort, or reciprocal reconciliation with Nuonuo. | `P2-CR-CH08; R05-R07; F08` |
-| `HYP-026` | **The Johnnies** | `STRENGTHEN` | Chosen kinship precedes public category: Little Johnny names and integrates Big Johnny as family before monster, mascot, research subject, or asset classifications take control. V2 also preserves the genuine public-safety problem posed by Big Johnny's dangerous transformation; dignity does not require denying risk. | `P2-CR-P08; CH09; R01-R04` |
-| `HYP-027` | **Liang Long / Dragon Boy** | `REVISE` | Liang says he can pay harm back double. The return reaches Nice and Smile. Choice of destination and multiplier as measurement remain open. He takes up a childhood judge's language, which helps to explain his exercise of violence without absolving him. The contrast with Qīng remains interpretive. | `P2-CR-M12, CH12, N01-N04` |
-| `HYP-028` | **Smile** | `STRENGTHEN` | Smile's public gift is indeed taken from private life, and the smile becomes simultaneously power condition, public sign, family wound, and Fear-corrupted surface. V2 adds two lockets and family history as private provenance while leaving surviving family status and object disposition open. | `P2-CR-M13; P15; CH11; N09` |
-| `HYP-029` | **A-Hu / Ahu** | `REVISE` | Local need, reciprocal belief, and chosen protection produce A-Hu's hero telos before rank, but `01` is not proof that one believer mechanically equals one Trust point. Later singularized publicity, protective lying, and preventive-assassination reasoning complicate rather than erase the local origin. | `P2-CR-M14; CH13; X09; N01-N03` |
+| `HYP-025` | **Ghostblade refusal** | `STRENGTHEN` | Wang Yi declines to learn about a target. Later he holds up a blade behind Little Johnny until interrupted. Protection comes into view when Wang Yi puts his body between others and danger (R6–9). Withdraw a prior decision to spare as fact. Accountability and reconciliation with Nuonuo remain open. | `P2-CR-CH08, R05, R13, F08` |
+| `HYP-026` | **The Johnnies** | `STRENGTHEN` | Little Johnny treats Big Johnny as his son before others can make a public classification decisive. V1 already insists that kinship and genuine danger can coexist. Care and the problem of safety both survive the change in public role. | `P2-CR-P08, CH09, R12, C04` |
+| `HYP-027` | **Liang Long / Dragon Boy** | `REVISE` | Liang says he can repay double, including Fear. He gives his mother's insult a punitive use. Spectators can see him as a hero before he kills Smile. The spray reaches Nice and Smile. Neither the choice of destinations nor an exact multiplier is established. The comparison with Qīng remains interpretive. | `P2-CR-M12, CH12, N01–N04` |
+| `HYP-028` | **Smile** | `STRENGTHEN` | The grin conditions full power. Smile reports his wife's reproach about the lack of a photograph in which their daughter smiles. A second photograph very likely shows her smiling broadly beside him. Both pictures bear on the cost of the public role. Their dates, the fate of the daughter and the eventual paths of the two probable lockets remain open. | `P2-CR-M13; P15; CH11; N09` |
+| `HYP-029` | **A-Hu / Ahu** | `REVISE` | A-Hu protects before the digits change. V1's sum ends in a hero. Converting one believer into one point would be a further unsupported step. Xinya contacts FOCUS. Nice identifies its drones. Keep FOCUS news apart from FOMO, the name in DB SDH 252 and 487 for those exchanges. The reporter suggests sole credit, A-Hu assents and later defends the omission. | `P2-CR-M14, CH13, X09, N06–N07` |
 | `HYP-030` | **Protective lies** | `STRENGTHEN` | X compares A-Hu's plea of protecting Xinya to the founding intention to protect everyone (Z48). V2 preserves the non-equivalence: scale, authority, contestability, proportionality, and survivable exit distinguish local protective opacity from sovereign historical control. | `P2-CR-N03-N05, N10-N12; I15; X09-X10` |
 | `HYP-031` | **Adult instrumentalizers** | `REVISE` | Shang De, Yan Mo, Micky, Juān jiě, and other operators repeatedly convert people into brands, candidates, weapons, leverage, or continuity. V2 rejects a homogeneous bloc: motives, methods, institutional locations, historical knowledge, and degrees of direct coercion differ, and no single mastermind controls the field. | `P2-CR-I01-I04, I13; CH16` |
 | `HYP-032` | **Truth / lie ethic** | `STRENGTHEN` | Truth can expose abuse or become coercive de-authoring; concealment can protect or become a leash. V2 makes the test more precise: provenance, consent, answerability, proportionality, and future options matter, while neither public nor private narrative is automatically complete. | `P2-CR-N01-N12; P02; I15` |
 | `HYP-033` | **Nonlinear form** | `STRENGTHEN` | The complete chronology audit strongly confirms mixed chronology as moral and epistemic method. The viewer experiences public classification before provenance and consequence before cause, while later recontextualization changes responsibility without nullifying the original story's causal effects. | `P2-CR-C01, C04-C07, C11; X12` |
 | `HYP-034` | **Fight as argument** | `STRENGTHEN` | Many major confrontations are structured through opposed forms of inheritance, authorship, pain, performance, protection, or sovereignty. V2 adds a source-control limit: crosscutting and choreography can establish comparison without proving identical mechanics or a one-to-one allegorical equation. | `P2-CR-F06, F08, F11; X05` |
-| `HYP-035` | **Color system** | `STRENGTHEN` | V1's own non-fixed caveat was correct. White/gold, violet/black, cyan/green, pink/magenta, red/fire, blue, and warm amber form recurrent local affective/political fields, but ethically opposed scenes reuse the same colors and defeat any universal mechanics or morality legend. | `P2-CR-F10` |
-| `HYP-036` | **Mediating apparatus** | `STRENGTHEN` | Screens, stages, masks, rankings, cameras, cards, circles, spotlights, platforms, and interfaces form causal infrastructure for manufacture, measurement, circulation, exposure, protection, governance, and public history. The group is now differentiated by function rather than treated as one undivided symbol. | `P2-CR-N06-N08; F01, F04-F06` |
-| `HYP-037` | **Music as blocked speech** | `DOWNGRADE` | The broad interpretation survives as a useful canonical inference in several arcs, especially Qīng/Luo and Ghostblade, but V2 has not yet completed the season-wide lyric, voice, instrumentation, mix, silence, and leitmotif audit required to call it a fully stabilized audiovisual law. | `P2-CR-F06, F09, F16; CH04, CH08` |
+| `HYP-035` | **Color system** | `STRENGTHEN` | V1 qualifies three of five pairings by frequency. The bank makes that caution general. The recurrence of colour across ethically opposed scenes defeats a universal code. A local use can still be quite exact, as with pink in Luo Li's design. | `P2-CR-F10` |
+| `HYP-036` | **Mediating apparatus** | `STRENGTHEN` | A camera can affect the action before it transmits anything. The screen at the end of E20 shows work on an image. Its release and its referent remain uncertain. Separate the visible notice of suspension, the claimed credit and the different functions of stage, display, press and platform. | `P2-CR-N06-N08; F01, F04-F06` |
+| `HYP-037` | **Music as blocked speech** | `DOWNGRADE` | Selected listening in 19 supports particular returns and changes of accompaniment. The title and notebook placement of *Because of you* support a reading of delegated speech. Who can hear which voice remains a separate question. Keep the general reach of the interpretation downgraded. | `P2-CR-F06, F09, F16; CH04, CH08` |
 | `HYP-038` | **Hero image thesis** | `REVISE` | 'Heroism is real, but no hero image is innocent' remains an effective warning but is too absolute. V2's mature formulation is that representation may be real, necessary, empowering, and meaningful without acquiring ownership of the bearer; legitimacy turns on answerability rather than innocence. | `P2-CR-P01-P05; N12` |
 | `HYP-039` | **Person/image traps** | `REVISE` | Every major arc does involve pressure from a role or public image, but 'trapped' flattens chosen vocation, inherited covenant, self-authored performance, and revisable public identity into cages. V2 differentiates totalization, contested re-authoring, person-compatible role, and survivable exit. | `P2-CR-P02-P03, P07, P09-P17` |
-| `HYP-040` | **Residual heroism** | `STRENGTHEN` | The season repeatedly privileges small acts of truth, belief, care, refusal, testimony, healing, family recognition, protection, and ordinary exit. V2 adds that these acts are rarely pure or final: their ethical value lies in restoring answerability and relation under conditions that remain vulnerable to recapture. | `P2-CR-P01-P02; R01-R07, R16; CH01-CH14` |
+| `HYP-040` | **Residual heroism** | `STRENGTHEN` | Small acts preserve a claim on another person's attention. Qualify the rescue as help and shelter, the change in Wang Yi's conduct as interposition and the end of the working day as a limit X claims. A cure, a prior decision to spare and permanent escape from a role would each require more evidence. | `P2-CR-P01-P02; R01-R07, R16; CH01-CH14` |
 
 ## 5. What V1 got right at the series level
 
@@ -168,9 +174,9 @@ V2 therefore preserves V1's residual-heroism thesis but makes its ethical criter
 
 ### 5.2 Social authorship is literal, not merely metaphorical
 
-V1 correctly saw that hero identity is socially authored. V2 strengthens this from theme into setting ontology: public expectation can alter bodies, ability semantics, posture, affective direction, constraints, market value, ranking, and institutional action.
+V1 already gives public beliefs physical effects. V2 distinguishes their bearing on bodies, abilities, posture and feeling from their effects on price, rank and institutional action.
 
-The important revision is that social authorship is not the only cause in the setting. Engineering, inherited covenant, private relation, alien material, research infrastructure, bearer receptivity, and self-authored practice all matter. The mature model is interactive rather than monocausal.
+V1 also gives technology and alien matter a part. The further work is to tell what each demonstration warrants about the equipment, the bearer, private relations and institutional support.
 
 ### 5.3 The anthology becomes a system without ceasing to be an anthology
 
@@ -199,12 +205,12 @@ The necessary correction is that hero society is not one omnipotent conspiracy. 
 
 ## 6. The central conceptual revision: from authenticity to answerability
 
-V1 often used elegant authenticity reversals:
+V1 offers three memorable contrasts. The last item below is an extension tested in V2.
 
-- the real hero becomes fake;
-- the fake hero becomes real;
-- one mask erases while another carries a promise;
-- public image is false while private personhood survives underneath.
+- the real hero was fake (line 150)
+- the fake hero becomes real (151)
+- a mask can erase or carry a promise
+- **V2 test** · can the private person safely be assumed to carry the whole truth?
 
 These formulations remain useful entry points, but V2 replaces authenticity as the governing test.
 
@@ -229,7 +235,7 @@ This revision strengthens rather than abandons V1's person/image thesis. It expl
 
 ### 7.1 What survives
 
-V1 correctly established that Trust is not reputation flavoring but causal power. V2 adds Fear as equally material and traces both through bodies, institutions, narratives, transformations, and history.
+V1 gives both Trust and Fear material force. V2 follows distinct changes through bodies, institutions, accounts of history and acts of transformation.
 
 V1 also correctly connected these forces to media and political economy. Advertising, ranking, performance, rumor, memorialization, research, and public testimony can all become inputs into capability and legitimacy.
 
@@ -250,7 +256,7 @@ Current V2 authority holds that:
 - no universal zero-sum equation is shown;
 - exact thresholds, persistence curves, conversion rates, and audience weights remain unknown.
 
-V1's universal Fear-speed claim also loses confidence. Shindig and later Fear sequences support high contagion and weaponizability in specific contexts, not a full comparative law of the setting.
+V1 compares the speed at which Fear spreads and the ease of weaponizing it (line 76). In [R19](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#r19--the-tense-of-a-history-lesson), between W800.583 and W829.292, Micky stresses speed and reach. In [G17](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md#g17--how-late-the-lamp-changes) Shindig compares strength and speaks of contagion. The tears precede the change at the lamp. Keep those claims and observations distinct from a general law and from any controlled comparison of effort. Compare [16h](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-16h) · [20j1](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-20j1) · [24ak](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-24ak).
 
 ### 7.3 Technology and extraterrestrial exception
 
@@ -278,7 +284,7 @@ This is why the Commission can be historically rational about Zero and procedura
 
 ## 9. Public narrative: beyond first-story distrust
 
-V1 repeatedly instructed the viewer to distrust the first public story. That was productive, but V2 reveals a more difficult structure.
+V1 already asks whose standpoint is missing and who benefits. V2 examines how even a true report can serve a person who did not supply it.
 
 The mature sequence is:
 
@@ -302,11 +308,13 @@ This revision affects several V1 formulations:
 
 V1's reversal remains powerful, but V2 refuses to call Original Nice simply morally fake. His aspiration and attachment to Smile were genuine. Shang De colonized rather than invented them. His collapse is multicausal: grief, coercion, Shang De's account of manufacturing perfection, exposure and probable contamination, perfection pressure, role totalization, and prior history.
 
-Lin's confession remains decisive, but its meaning is not 'the true self defeats the mask.' It restores answerability and attribution while leaving Lin inside continuing public and institutional structures.
+Lin can name himself before the audience grants him credit. He acts in the interval. E24 reports cooperation, leaving the terms and any subsequent capture open. See [04f](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-04f) · [04g1](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-04g1) · [04h](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-04h) · [24e](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-24e) and [CH01](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#judgment-ch01).
 
 ### 10.2 Yang Cheng and E-Soul
 
 V1 correctly saw the E-Soul mask as covenant rather than mere concealment. V2 strengthens the distinction between social succession and still-open legal/metaphysical bearer continuity. Veteran E-Soul is not a disposable false incumbent; his commitment is real even as the succession event is engineered.
+
+Line 168 separates the loss of Shang Chao from the pressure on the veteran. Retire the alleged conflation in Part II. Distinguish both men from Yan Mo. Compare [05f](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-05f) · [05g](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-05g) · [06f](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-06f) · [07a](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-07a) · [07h](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-07h) · [07n](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-07n) · [07o](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-07o) · [07p](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-07p) · [07q](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-07q) · [07r](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-07r).
 
 ### 10.3 Qīng
 
@@ -336,7 +344,7 @@ The silence thesis stands. **AV-2026-12-27F.** Read C-V1-87–106 through [G1–
 
 ### 10.7 The Johnnies
 
-V1's chosen-family thesis is among the most strongly confirmed. V2 improves it by refusing the false choice between dignity and safety: Big Johnny is genuinely family and genuinely dangerous under some conditions. Legitimate governance must preserve both facts.
+V1 already makes the claims of kinship and public safety together at line 268. V2 traces their bearers. Little Johnny can call Big Johnny his son before others get to control the public meaning of their relation. He wants a hero in the family before the public does.
 
 **AV-2026-12-27F.** Read the remaining historical rows through [J1–19](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md).
 
@@ -351,14 +359,14 @@ V1's chosen-family thesis is among the most strongly confirmed. V2 improves it b
 
 **AV-2026-12-28H.** For HYP-013, 016 and 027–028 use [S2–4, S8–19, S24–29, S32–39 and S49–51](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E21-E22_GEMINI_AV_HANDOFF_AUDIT.md). A name for the swimmer is proposed for a post. The adult is already a hero to people at the rail. Smile makes a first-person claim about the power of a smile to sustain him. Nice is the pupil. Liang uses the picture of a smiling child and her likely father. X probably holds the same case. Keep the earlier gift to Smile distinct. Neither the attack nor the discovery at the desk discloses the family's fate. See claim register Part I §12 for the present force of these corrections.
 
-Liang's punitive pain logic is supported, but his local mechanic remains bounded and his abuse history does not settle adult responsibility. Smile's public gift/private deprivation thesis is strengthened by two different family photographs. A-Hu's local hero birth survives, while the numeric 'one believer' formula and later moral innocence do not.
+Liang's account of repayment has a history in abuse. He remains responsible for what he does. Keep the doubling attributed. Two photographs bear on Smile's family grievance. The smiling child in one qualifies the reported absence of such a photograph. It can do little to recover lost time. Line 310 in V1 gives a sum ending in a hero, with no unit of Trust. A-Hu faces a moral problem in V1 as early as the next line of prose.
 
 ### 10.9 X and Zero
 
 V1 anticipated the ethical opposition accurately. V2 gives it a stronger formal and political basis:
 
 - Zero totalizes hero image, public will, divine status, personal justice, and sovereignty;
-- X maintains multiple presentations, ordinary work, friendship, privacy, and exit;
+- X maintains multiple presentations, ordinary work, friendship, privacy and the practice of leaving a role for a time,
 - X's representational sovereignty makes the danger real enough that personality alone cannot solve the constitutional problem.
 
 The Season-1 ending does not settle X/Commission legitimacy, Zero's literal persistence, the coin, or conventional time travel.
@@ -382,21 +390,21 @@ The fight-as-argument reading survives across inheritance, authorship, pain, pro
 
 ### 11.3 Color and media surfaces
 
-V1 was already careful to call color associations non-fixed. V2 vindicates that caution and rejects any universal legend. It also strengthens the apparatus thesis: screens and interfaces allocate visibility before they explain reality.
+V1 uses *often* three times in lines 394–398. The import adds an explicit caution about the list as a whole. Test the choice of pink, the tears before the change of light and the red that precedes the naming of Fear separately. Colour alone settles neither responsibility nor mechanics. A working image on a screen can also be evidence of a power to edit without evidence of publication. [13d](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-13d) · [16h](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-16h) · [20v](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-20v) · [24ak](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-24ak)
 
 ### 11.4 Music
 
-Music is the principal area where V1's literary confidence exceeds the completed V2 evidence tier. Scene placement, visible lyrics, performance function, and several relational uses are secure. A season-wide analysis of voice, instrumentation, harmony, mix, silence, leitmotif, and song migration remains explicitly deferred.
+Direct listening now supports particular comparisons. [19 §3](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#3-the-part-of-a-song-that-stays-put) follows the music associated with Nice. [§6](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#6-where-is-the-concert) tests the concert. V1's placement of *PARAGON* does not extend securely to E-Soul. *Twilight* is likely on entry in E07. Leave the later fighting passage after the break open. *My Color* has strong support later. Compare [§8](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#8-who-gave-qīng-a-song) and [§9](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#9-a-voice-returned-to-its-owner) on a song's ownership and a change in how Queen describes another voice.
 
-V1 music claims should therefore be reused as hypotheses or bounded interpretations, not publication-grade acoustic conclusions, until Phase 5 closes.
+At the notebook the sung address and the father's precise account can be heard together. The reading of delegated speech is productive. V1 says *often*. Keep the downgrade on its reach, the singer's precise addressee and what Nuonuo herself hears separate from the strong case for placement. See [19 §11](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#11-a-man-who-has-a-great-deal-to-say), [the listening sample](../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/19_MUSIC_SOUND_SILENCE_PERFORMANCE_AND_THE_PUBLIC_VOICE.md#16-what-the-listener-can-check) and [F16](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#judgment-f16).
 
 ## 12. Naming and terminology corrections
 
 V2 uses Mandarin-primary identity resolution rather than allowing English/Japanese surfaces to alternate freely.
 
-| V1 surface | Current V2 usage | Rule |
+| Earlier form or localization | Current V2 usage | Rule |
 |---|---|---|
-| Rock | **Yan Mo** in Mandarin-primary/person-sensitive prose; **Rock** only as official-English localization | preserve source identity and address forms such as `Yán-shū` |
+| Rock and Yan Mo in V1 | **Yan Mo** for the person, **Rock** in an English localization context | Line 328 already gives both. Keep forms of address distinct. |
 | Shand | **Shang De** in Mandarin-primary prose; **Shand** as official-English surface | do not confuse `Shàng zǒng` with a personal name |
 | Miss J | **Juān jiě** in source-sensitive prose; **Miss J** as localization reference | `姐` carries relational register |
 | Cyan | **Qīng** for personal/source-sensitive identity; **Lucky Cyan** for hero identity | do not collapse person and hero label |
@@ -404,10 +412,10 @@ V2 uses Mandarin-primary identity resolution rather than allowing English/Japane
 | Ghostblade | **Wang Yi** for person; **Ghostblade** for hero role | avoid role/person free alternation |
 | Dragon Boy | **Liang Long** for person/source-sensitive prose; **Dragon Boy** for official-English hero identity | keep local mechanic bounded to bearer |
 | Ahu | **A-Hu** in Mandarin-sensitive prose; **Ahu** official-English; Japanese `トラ` only as localization witness | do not infer one phonetic master form from another localization |
-| Tree Man | **Treeman Group** | current official-English organizational surface |
-| Association | **Commission** in current English-facing prose for `联合会` | frozen episodes retain their historical wording |
+| Tree Man in earlier V2 usage | **Treeman Group** | V1 already uses Treeman at lines 136 and 306. |
+| Association in earlier V2 usage | **Commission** for 联合会 (Commission) | V1 uses Commission at lines 26, 98 and 314. Retain the episode witnesses. |
 
-These corrections do not retroactively make V1 irrational. They prevent later comparative analysis from mistaking localization choices for source-language characterization or institutional identity.
+A localization can identify the person and lose the terms of address. Conversely a different name can change the actor. Xinya calls FOCUS and Nice recognizes its drones. The DB SDH gives FOMO in both places. A FOCUS item can appear on FOMO. Distinguish desk and platform. [23i](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-23i) · [23v1](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-23v1) · [23x](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-23x) · [24bt](../04%20V2%20Evidence%20and%20Revision/21_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#scene-24bt) · [The crosswalk](../04%20V2%20Evidence%20and%20Revision/TBHX_NAME_LOCALIZATION_CROSSWALK.md)
 
 ## 13. V1 formulations permitted in later synthesis
 
@@ -419,30 +427,30 @@ These corrections do not retroactively make V1 irrational. They prevent later co
 - masks and performance are morally ambivalent;
 - Queen's ambition is political rather than merely personal;
 - Ghostblade's silence is wound, brand, and relational constraint;
-- the Johnnies place chosen family before classification;
+- the Johnnies establish a family before the public gains control of the story
 - public emotional gifts can be extracted from private life;
 - residual heroism appears in small acts of truth, care, refusal, and recognition.
 
-### Must be rewritten through current V2 terminology
+### Distinguish V1 formulations from later tests
 
-- Trust creates heroes / Fear creates monsters;
-- public lie versus private truth;
-- real hero versus fake hero;
-- X as generic reality editor;
-- institutions as one ownership conspiracy;
-- Luo Li as simply outside Trust/Fear through technology;
-- all characters as trapped by images;
-- no hero image is innocent.
+- V1 places heroes and monsters on opposite sides of a formula. Its own examples complicate the classification.
+- V2 tests whether a private account is necessarily truer than a public one. V1 already distrusts a simple opposition.
+- The reversal of real and fake is V1’s. The evidence of care for Smile changes what the comparison can mean.
+- Treat scene editing in V1 as a comparison. Attribute particular changes to X only where the evidence permits.
+- The risk of ownership comes from the essay. A single conspiracy controlling everything is a stronger test.
+- Distinguish the use of a suit from a comprehensive account of what could resist Trust or Fear.
+- The ten traps of lines 444–455 invite distinctions among vocation, inheritance, coercion and freedom to leave.
+- The danger in an image at line 465 is a warning. Its context includes a tentative introduction at line 463.
 
-### Historical only unless later evidence changes
+### Limits on stronger claims
 
-- Fear universally spreads faster than Trust;
-- one believer equals one Trust point;
-- exact Project Zero/alien-material substrate control beyond demonstrated cases;
-- conventional time travel;
-- snap necessity or coin-selector mechanics;
-- coda images as settled future chronology;
-- fully audited song-title/lyric/acoustic claims.
+- V1 asserts greater speed of spread and ease of weaponization. Retain the named comparisons in §7. A universal rule of production or speed goes further.
+- The one-point equation belongs to a V2 test. It cannot be read from the digits on their own.
+- V1 treats some applications of research as possibilities. Complete control of the material remains unproved.
+- Conventional time travel is an open V2 question.
+- V1 describes a snap and a transition. Necessity and a coin that selects outcomes are extra premises.
+- The status of each image in the E24 credits coda is a V2 question about paratext. It gives no settled future chronology.
+- Neither a general rule of blocked speech nor a complete catalogue of placements follows from the selected passages in 19.
 
 ## 14. Controlled open questions carried forward
 
@@ -485,6 +493,8 @@ That formulation preserves V1's central warning while allowing for self-authored
 The V1 corpus therefore moves to `historical_legacy` status. It remains available for provenance and comparative intellectual history, but current claims route through the stabilized V2 ledgers and the 145-key claim register.
 
 > **Before consulting Part II · PORTRAITS-2026-12-28K.** The historical row **C-V1-116** in the E17 tranche gives a superseded reason for bringing A-Sheng back. Vortex was the winner. The healer makes that victory an argument for staying home. The rival is unnamed. See [the current disposition in §10.7](#107-the-johnnies), [J6 and J12](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) and [Part I §12](CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md#a-reason-to-decline--form-2026-12-28j). The later proposal to study Big Johnny is a separate matter.
+
+> **HISTORY-2026-12-29S.** The preserved trials contain proposed alternatives and superseded attributions. Distinguish C-V1-18 in E05 and E06. For the purported mistake about Shang Chao, the identity of the speaker in C-V1-60, the allegations against Shindig, the claims about Wang Yi and the questions about Vortex, use [22 on who claimed what](../04%20V2%20Evidence%20and%20Revision/22_V1_TO_V2_REVISION_AND_CONFIDENCE_AUDIT.md#who-made-the-earlier-claim).
 
 ---
 
