@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: IXIS-G1
-version: "1.4"
+version: "1.5"
 status: canonical
 authority_scope: "One-lane idol-manga longitudinal architecture and derived-use contract, stabilized at sequential completion"
 source_boundary: "Run IXIS-RUN-20261228-V01-V12: Japanese collected volumes V01-V12; each volume admitted at its own frontier; see the entrypoint for the committed high-water mark"
@@ -33,7 +33,7 @@ The [source inventory](IXIS_SOURCE_INVENTORY.md) owns twelve witness aliases in 
 
 Day-one homes: method, architecture, source inventory, [person/relationship ledger](IXIS_PERSON_RELATIONSHIP_LEDGER.md), [strip-form and performance ledger](IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md), [claim ledger](IXIS_CLAIM_REVISION_LEDGER.md), entrypoint, [producer review](IXIS_BOOTSTRAP_REVIEW.md) and routing descriptor. The person ledger holds typed identity, state, knowledge, directed-edge, persona, expression and qualification schemas; persona records exist because the title makes idol work the declared subject and a public role distinct from private conduct is expected to recur. The form/performance ledger tracks page composition, depicted performance and idol-work events where present. If inspection shows no strip format, the ledger continues as a page-form ledger. Neither ledger replaces full prose.
 
-`readings/` holds each volume's full argument. `checkpoints/` freezes actual tranches and holds the [longitudinal reconciliation](checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md) at V12, whose §12 lists the errata to readings and checkpoints. `studies/` holds the earned studies of §5, one `IXIS_<subject>_MONOGRAPH.md` for each qualified person and, last, the integrated synthesis `studies/IXIS_SERIES_SYNTHESIS.md`. `reconstruction/` holds evidence maps, models and tests. `audits/` holds real reviews: the [source-completion audit](audits/IXIS_SOURCE_COMPLETION_AUDIT.md), the [readiness audit](audits/IXIS_SPECIALIST_READINESS_AUDIT.md), and later the acceptance, convergence and validation records. Create each folder with its first artifact.
+`readings/` holds each volume's full argument. `checkpoints/` freezes actual tranches and holds the [longitudinal reconciliation](checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md) at V12, whose §12 lists the errata to readings and checkpoints. `studies/` holds the earned studies of §5, one `IXIS_<subject>_MONOGRAPH.md` for each qualified person and, last, the integrated synthesis `studies/IXIS_SERIES_SYNTHESIS.md`. `reconstruction/` holds evidence maps, models and tests. `audits/` holds real reviews: the [source-completion audit](audits/IXIS_SOURCE_COMPLETION_AUDIT.md), the [readiness audit](audits/IXIS_SPECIALIST_READINESS_AUDIT.md), the [acceptance record](audits/IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE.md) of portraits and studies, and later the convergence and validation records. Create each folder with its first artifact.
 
 ## 3. Sixteen-duty contract
 
@@ -103,8 +103,8 @@ The mature corpus must account for character and causality, directed relationshi
 | Study | Carries |
 |---|---|
 | 1. `studies/IXIS_DIRECTED_RELATIONSHIPS.md` | Directed relationships and rivalries, in chapters for the pairs that pass the test |
-| 2. `studies/IXIS_AUDITION_INSTITUTION_AND_KNOWLEDGE.md` | Idol work and its rules, orders, colours and teams, money and contracts as shown, contexts of ethics, knowledge and chronology |
-| 3. `studies/IXIS_PAGE_FORM_AND_DEPICTED_PERFORMANCE.md` | Page composition and pacing, comic timing, gags and motifs, depicted songs, lettering, lyrics and audience |
+| 2. [`studies/IXIS_AUDITION_INSTITUTION_AND_KNOWLEDGE.md`](studies/IXIS_AUDITION_INSTITUTION_AND_KNOWLEDGE.md), accepted | Idol work and its rules, orders, colours and teams, money and contracts as shown, contexts of ethics, knowledge and chronology |
+| 3. [`studies/IXIS_PAGE_FORM_AND_DEPICTED_PERFORMANCE.md`](studies/IXIS_PAGE_FORM_AND_DEPICTED_PERFORMANCE.md), accepted | Page composition and pacing, comic timing, gags and motifs, depicted songs, lettering, lyrics and audience |
 | 4. `studies/IXIS_EXPRESSION_PERSONA_AND_ORDINARY_LIFE.md` | Japanese register across people, public role and private conduct, ordinary, school and working life |
 
 No group or unit study, no study of a single pair and no separate study of ethics, chronology or the industry is earned. Decisions and development belong to the portraits. Each portrait brings its own Japanese and ordinary-life samples from V04 to V12, and Study 3 owes the account of comic timing. An addition to this list needs a review under §8.
@@ -113,7 +113,7 @@ The character argument retains self-report versus conduct, stage presentation ve
 
 No universal word cap applies. Depth is judged by preserved causal mechanisms, warrants, significant evidence, competing explanations, names, directionality, temporal and knowledge state and limits. Ledgers are retrieval apparatus, not miniature substitutes for prose.
 
-At V12 thirty-eight people are assessed: twenty-one QUALIFIED_PENDING and seventeen DEFERRED_EVIDENCE ([list](audits/IXIS_SPECIALIST_READINESS_AUDIT.md#s5)). The character layer is open until every qualified person has an accepted portrait.
+At V12 thirty-eight people are assessed: twenty-one were found QUALIFIED_PENDING and seventeen DEFERRED_EVIDENCE ([list](audits/IXIS_SPECIALIST_READINESS_AUDIT.md#s5)). Ten of the twenty-one have an accepted portrait and are COMPLETE_AT_BOUNDARY: [Mimi](studies/IXIS_MIMI_MONOGRAPH.md), [Ibuki](studies/IXIS_IBUKI_MONOGRAPH.md), [Aria](studies/IXIS_ARIA_MONOGRAPH.md), [Karin](studies/IXIS_KARIN_MONOGRAPH.md), [Kaede](studies/IXIS_KAEDE_MONOGRAPH.md), [Michiru](studies/IXIS_MICHIRU_MONOGRAPH.md), [Tsubasa](studies/IXIS_TSUBASA_MONOGRAPH.md), [Tsumugi](studies/IXIS_TSUMUGI_MONOGRAPH.md), [Yuri](studies/IXIS_YURI_MONOGRAPH.md) and [Anon](studies/IXIS_ANON_MONOGRAPH.md). Eleven are [outstanding](audits/IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE.md#s5). The character layer is open until every qualified person has an accepted portrait.
 
 At character and specialist readiness, record each assessed person as a Qualification record in the person/relationship ledger, including supporting characters. Record identity and source boundary, outcome, rationale, gaps, next review trigger and the portrait path once it exists. A qualified subject earns a standalone `studies/IXIS_<subject>_MONOGRAPH.md`. Carry outstanding portraits through synthesis and release reviews, and reassess on material evidence changes. Check the portrait alone for a usable account of the person, then test fidelity separately against diagnostic source evidence, and reference both results from the qualification record. [Individual monograph standard](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard)
 
@@ -125,7 +125,7 @@ Production order: source binding and authorized OPEN run → ordered volume read
 
 Within the stage of studies the order is this. Missing rows are entered before a text that rests on them is accepted. Portraits and Studies 2 and 3 depend on nothing further and may run side by side. Studies 1 and 4 may be drafted beside the portraits and are accepted only after comparison with the portraits of the people they treat. Convergence needs all four studies and all portraits, or a recorded reason for each that is missing; synthesis needs convergence; a reconstruction needs the accepted portrait of its person and stands outside the literary synthesis.
 
-At V12 the gates up to and including specialist readiness are passed: [sequential completion](audits/IXIS_SOURCE_COMPLETION_AUDIT.md), [reconciliation](checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md), [readiness](audits/IXIS_SPECIALIST_READINESS_AUDIT.md). The later gates are open.
+At V12 the gates up to and including specialist readiness are passed: [sequential completion](audits/IXIS_SOURCE_COMPLETION_AUDIT.md), [reconciliation](checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md), [readiness](audits/IXIS_SPECIALIST_READINESS_AUDIT.md). The stage of studies has begun: ten portraits and Studies 2 and 3 are accepted. Its gate and the later ones are open.
 
 | Gate | Acceptance condition |
 |---|---|
@@ -172,6 +172,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | 1.2 | 2026-12-28 | Opening transaction after an independent foundation review (READY_WITH_LISTED_CHANGES): run state moved to the entrypoint; name-evidence fields, mandatory quotation translation, a spread locator and contributor writing requirements added; checkpoint home named. No duty changed. |
 | 1.3 | 2026-12-28 | First-volume gate passed ([V01 checkpoint](checkpoints/IXIS_V01_CHECKPOINT.md#first-volume-gate)). Volume 01 is continuous-page manga: strip fields stay empty and the form ledger continues as a page-form ledger; locators and schemas need no change. For the rest of the run, two specialists (form/performance; character/register) and two critical reviewers work on each volume, participants return no findings by message, and quoted arguments are checked balloon by balloon on the cited page and the pages beside it. No duty changed. |
 | 1.4 | 2026-12-29 | Review at sequential completion ([readiness audit](audits/IXIS_SPECIALIST_READINESS_AUDIT.md)). Lifecycle INITIAL to STABILIZED. All sixteen duties and the dimensions of §4 assessed; none MISROUTED. Four consolidated studies earned and named, twenty-one portraits due, homes and file names fixed, order of portraits, studies and convergence added to §6. Gags and motifs activated; contexts of ethics assigned to Study 2. Thin homes named with their repair owners. No duty removed and no ledger added. |
+| 1.5 | 2026-12-29 | State of production only: ten portraits and Studies 2 and 3 accepted and linked, the acceptance record placed under `audits/`. No duty, dimension, study or gate changed. |
 
 ## 9. Execution and retrieval
 
