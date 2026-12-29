@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Reconstruction specification"
 artifact_id: AFS_RECONSTRUCTION_SPECIFICATION
 artifact_type: character_reconstruction_specification
 series: agents-of-the-four-seasons
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -35,7 +35,7 @@ A model is built only for a person with a monograph. It is built when the eviden
 
 ## State binding
 
-Each model is bound to the last book in which the person acts, written `Name@Unit`, for instance `Rōsei@TWILIGHT`. Earlier states appear in a table of states with the book from which and to which each is valid. The cause of each change carries one of the tags `DISPOSITION`, `KNOWLEDGE`, `RELATIONSHIP`, `CONTEXT`, `ROLE`, `RESOURCE`, `REVEALED_NOT_NEW`, `UNRESOLVED`. This series often tells a childhood late. A trait shown for the first time in the fourth book and already present at the age of six is `REVEALED_NOT_NEW`.
+Each model is bound to the last book in which the person acts, written `Name@Unit`, for instance `Rōsei@TWILIGHT`. A model may stop earlier where the person's part in the later book is too small to carry a state, or where the scene in question was withheld; the register then names both states and the reason, as it does for Sanekazura, Shirahagi and Eisen. Earlier states appear in a table of states with the book from which and to which each is valid. The cause of each change carries one of the tags `DISPOSITION`, `KNOWLEDGE`, `RELATIONSHIP`, `CONTEXT`, `ROLE`, `RESOURCE`, `REVEALED_NOT_NEW`, `UNRESOLVED`. This series often tells a childhood late. A trait shown for the first time in the fourth book and already present at the age of six is `REVEALED_NOT_NEW`.
 
 ## Evidence classes
 
@@ -52,7 +52,7 @@ There is no performed voice. The narration enters several heads in one scene and
 
 ## Required parts of a model
 
-1. **Header** with the fields of section 9 of the generic method, in a fenced block. `subject` gives the person's name and the stable project identifier; the discovery identifier stays `null` until the discovery role has assigned one.
+1. **Header** with the fields of section 9 of the generic method, in a fenced block. `subject` gives the person's name and the stable project identifier; the discovery identifier stays `null` until the discovery role has assigned one. `model_version` counts changes to a rule; `version` in the front matter counts every change to the document.
 2. **Access to the inner life:** which routes exist for this person and which do not.
 3. **Stable dispositions,** each with the occasions on which it recurs.
 4. **States and changes,** with causes.
@@ -104,4 +104,5 @@ A prediction states how far it goes from the text: D0 for a situation that is sh
 
 - 1.0, 2026-12-28: first version, made at the third architecture and ledger review after the last book of the run.
 - 1.1, 2026-12-28: the held-out test is described step by step, after a pilot with two models in which the author was kept from the reserved scenes and separate readers answered questions with and without the model. Neither model predicted better than its control. The rule for promotion is narrowed, and publication without a demonstrated gain is regulated.
-- 1.2, 2026-12-28: after the audits, what counts toward the four rules is stated: no rule that almost anybody would follow, and a reported occasion only if it is named as one. One finished model was not published for the first reason.
+- 1.2, 2026-12-28: after the audits, what counts toward the four rules is stated: no rule that almost anybody would follow, and a reported occasion only if it is named as one. One finished model was not published for the first reason. The fourth rule of Isurugi Eisen's model depends on the second of these points: one of its two occasions is reported.
+- 1.3, 2026-12-28: the exception for a model that stops before the person's last book is stated, and the two version fields are told apart.

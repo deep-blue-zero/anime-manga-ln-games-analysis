@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Office and season ledger"
 artifact_id: AFS_OFFICE_AND_SEASON_LEDGER
 artifact_type: longitudinal_ledger
 series: agents-of-the-four-seasons
-version: "2.3"
+version: "2.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -376,7 +376,7 @@ The raiders (賊) are of two currents: reformists (改革派), who want the powe
 - *Who telephones as Rindō, and for whom:* Raichō, for his own plan and with the broker's help (SUM2:s042:p0260–0348). Whether he knew that the wolf could not be tamed is not told.
 - *Whether anyone planned to kill the twins:* Seiran did (AFS-SUM2-E061).
 - *Who decided which calls reached the twins:* Raichō (SUM2:s042:p0251).
-- *Who advised the keeper to leave, and where Tōko is:* the elders of the clan; a hospital (AFS-SUM2-E059). Who hunted him afterward is not told.
+- *Who advised the keeper to leave, and where Tōko is:* the elders of the clan; a hospital (AFS-SUM2-E059). By his own account in the fifth book the clan hunted him after his escape, and he feared to be killed (DAWN:s028:p0048).
 - *Who marked the Archer's path, and how many presences the animals meant:* not told outright. Raichō knew the path through a connection, evidently the broker, and had climbed it several times since the wolf appeared (SUM2:s042:p0503–0507), so that he may be the source of some of the signs.
 
 **Open about the opponents at the end of `SUM2`.**

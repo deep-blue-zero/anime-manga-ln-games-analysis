@@ -220,10 +220,15 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `maebashi-v2-ledger-entries`: ANIME EPISODE: Ledger entries for her E06 and E07 conversations; not continuous per-episode coverage.; continuity `maebashi-witches-anime`
   - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on E06–E08. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
 - Reviewed current evidence:
+  - [`kyouka-mother-v2-behavior-ledger` — Behavior and decision ledger: shared entry BEH-E06_0009–0012](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
   - [`kyouka-mother-v2-character-monograph` — Kyoka's mother — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_KYOKA_MOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md)
   - [`kyouka-mother-v2-reconstruction-model` — Kyoka's mother — v0.2 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_KYOKA_MOTHER_RECONSTRUCTION_MODEL.md)
+  - [`kyouka-mother-v2-relationship-matrix` — Directed relationship matrix: REL-0025](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`kyouka-mother-v2-state-ledger` — Character state ledger: STATE-E06_0009 and STATE-E07_0009](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
+  - [`kyouka-mother-v2-voice-ledger` — Japanese voice and register ledger: VOI-E06_0002, VOI-E07_0002 and SPCH-0008](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
 
 <a id="kyouka"></a>
 

@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Closeout readiness audit"
 artifact_id: AFS_CLOSEOUT_READINESS_AUDIT
 artifact_type: audit
 series: agents-of-the-four-seasons
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -118,6 +118,7 @@ Accepted readings and checkpoints are not rewritten. The ledgers have been corre
 | [TWILIGHT](../readings/AFS_TWILIGHT_DEEP_READING.md), AFS-TWILIGHT-E001 | “The later chapters give … to Kodachi Taiga the money”, cited to TWILIGHT:s033:p0120–0131 | The passage tells of loans to Nagumo and of a sum promised for success. That Taiga paid for the abduction of Kaguya is what Teruyuki supposes (TWILIGHT:s024:p0133–0136) |
 | TWILIGHT, on what Kaguya does about Ichizu in the end | “Her aim is still spoken of on June 5” | The narration names the aim as Taiga's, for Ichizu's sake: 「彼の目的は天音一鶴の為に射手の権威を貶めること」 (“His aim is to degrade the authority of the Archers for the sake of Amane Ichizu”, TWILIGHT:s033:p0120). Her own reason is not discussed again |
 | TWILIGHT, AFS-TWILIGHT-E026 | Taiga “turns out to be someone who tied a girl's shoelaces” | The girl asks him to, and he objects (TWILIGHT:s029:p0007–0011). That he does it is not told |
+| TWILIGHT, “Limits and open questions”, no. 5 | Kaguya and Tōko “had been married for about ten years by the summer of Reimei 20”, and Taiga and Ichizu “would have been children of about seven at the wedding” | By the summer of Reimei 19 (SUM2:s029:p0296–0303, p0404), so that the two would have been about six |
 
 ### What had been read by the principal alone
 

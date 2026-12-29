@@ -3,7 +3,7 @@ title: "Agents of the Four Seasons — Azami Rindō: reconstruction model"
 artifact_id: AFS_RINDO_RECONSTRUCTION_MODEL
 artifact_type: character_reconstruction_model
 series: agents-of-the-four-seasons
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -137,7 +137,9 @@ He is an adult and she is a child in his charge. The narration says that he sees
 
 The strongest passage against a purely devoted reading is his talk on the day of the attack: he turns the Agent "in the palm of his hand" (`SPR1:s041:p0102`). A rival model, in which office and pride explain everything, fits occ. 6 and parts of R4 and R10; it fits less well when he lies down beside the feverish child after a report on her sleep (`AUT1:s032:p0491–0515`).
 
-The model abstains on what he would do if he learned what she overheard on April 6; on his feelings for her in later years; on whether he would kill again; on any scene after `TWILIGHT:s033:p0403`.
+Buried in the ruins, his fingers on her still hand, he believes her dead and thinks that he will follow her: 「俺も連れていけ」 ("take me with you", `AUT2:s040:p0319–0329`). It is a thought of that moment, when he is injured and unable to move, and no rule is drawn from it. The model does not say what he would do if he outlived her.
+
+It also abstains on what he would do if he learned what she overheard on April 6; on his feelings for her in later years; on whether he would kill again; on any scene after `TWILIGHT:s033:p0403`.
 
 ## 11. Limits
 
