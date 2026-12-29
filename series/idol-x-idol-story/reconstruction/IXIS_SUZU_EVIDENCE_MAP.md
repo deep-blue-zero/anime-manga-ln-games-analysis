@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SUZU_EVIDENCE_MAP
 artifact_type: character_evidence_map
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 subject: "Koinumaru Suzu (小犬丸鈴)"
 analysis_subject_id: IXIS-P0021
@@ -71,7 +71,7 @@ This map lists the occasions on which the [operational model](IXIS_SUZU_MODEL_V1
 | E37 | V12 i0072 P5 | Ibuki asks Mimi whether the first place weighs on her | Mimi, Whites | S6 | 「わ 私も気になってました！」「もし悩んでたら相談してください」 ("I-I'd been wondering too! / If something's troubling you, please talk to us") | SPEECH | R06 | Her earlier silence is SELF_REPORT |
 | E38 | V12 i0130–i0132 | First live broadcast | viewers, Whites | S6 | Stiff; 「マ…スズです！」 ("Ma... Suzu here!"), corrected in the same breath | ACT, SPEECH | R01 | No thought shown |
 | E39 | V11 i0103; V12 i0157–i0158 | The next stage, then a scene event, is new to others | Aria; Ibuki and the Whites | S6 | 「し 知ってます！」 ("I-I know it!"); 「まさに地下アイドルの登竜門」 ("It's the very gateway for underground idols") | SPEECH | R12, R16 | Knowledge, not counsel |
-| E40 | V12 i0161 P2 | Ibuki cannot say why she was glad | Ibuki, all the Whites | S6 | First to answer: 「好きだったんですよ」「ブッキーさんはシュガスマのこと！」 ("You loved them, / Bukky-san. Sugasuma, I mean!") | SPEECH | R13 | Ibuki assents |
+| E40 | V12 i0161 P2 | Ibuki cannot say why she was glad | Ibuki, all the Whites | S6 | First to answer: 「好きだったんですよ」「ブッキーさんはシュガスマのこと！」 ("You loved them, / Bukkie-san. Sugasuma, I mean!") | SPEECH | R13 | Ibuki assents |
 | E41 | V12 i0179–i0180 | Day of the last count | Hitoe | S6 | 「それも今日で最後かもしれないですけど…」 ("though today may be the last of that, too..."), then 「…ごめんなさい」「弱気なこと言って」 ("...I'm sorry / for saying such faint-hearted things") | SPEECH | R03, R07 | Asked nothing; reassured without asking |
 | E42 | V12 i0181–i0183 | Hitoe speaks of the few who support her | Hitoe | S6 | 「でも私は応援してる100人を見て欲しいんです！」 ("But I want her to look at the hundred who are cheering!"), because 「私はその100人の中にいることの方が多かったから」 ("I was more often among those hundred") | SPEECH, SELF_REPORT | R12, R14 | One situation; told that she will be safe she starts: 「ええ!?」 ("What!?", i0183) |
 | E43 | V09 i0008 | Fright returns in the middle of practice; Shuri proposes a rest | Shuri | S5 | 「ううん平気」「このままもう一回いいかな？」 ("No, I'm fine. / Would it be all right to go once more, straight on?") | SPEECH, ACT | R03, R07, R09 | The cause is not said; that it is fear of the slip is INFERENCE, MODERATE to HIGH |

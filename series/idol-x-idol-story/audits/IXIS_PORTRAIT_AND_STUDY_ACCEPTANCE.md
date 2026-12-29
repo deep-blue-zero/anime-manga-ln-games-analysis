@@ -4,9 +4,9 @@ series: idol-x-idol-story
 artifact_id: IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE
 artifact_type: portrait_and_study_acceptance
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
-authority_scope: "Record of who wrote and who tested each portrait and specialist study, with which pages, with what two results, corrections, limits and open points; no literary finding of its own"
+authority_scope: "Record of who wrote and who tested each portrait and specialist study and the integrated synthesis, with which pages, with what results, corrections, limits and open points; no literary finding of its own"
 run_id: IXIS-RUN-20261228-V01-V12
 source_boundary: "Japanese collected volumes V01 to V12 (IXIS-JP-V01-W01 to IXIS-JP-V12-W01), the assigned corpus; the end of the supply and not of the work"
 canonical_home: series/idol-x-idol-story/audits/IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE.md
@@ -20,13 +20,13 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 # IDOL x IDOL STORY! — Acceptance of portraits and specialist studies
 
-**Result.** The portraits of all twenty-one people whom the [readiness audit](IXIS_SPECIALIST_READINESS_AUDIT.md) found ready, and all four specialist studies, are accepted at the horizon V12. They were made in two rounds: first Mimi, Ibuki, Aria, Karin, Kaede, Michiru, Tsubasa, Tsumugi, Yuri and Anon, with the studies of the audition and of page form; then Urara, Hibana, Koyuki, Suzu, Shuri, Hitoe, Ritsu, Shiori, Monaka, Mei and Otoboshi Tetsurō, with the studies of directed relationships and of expression, public role and ordinary life. Each passes self-containment and passes fidelity with limits that are named below. The character layer is complete at V12. That says nothing about later volumes, and nothing about readiness for reconstruction.
+**Result.** The portraits of all twenty-one people whom the [readiness audit](IXIS_SPECIALIST_READINESS_AUDIT.md) found ready, and all four specialist studies, are accepted at the horizon V12. They were made in two rounds: first Mimi, Ibuki, Aria, Karin, Kaede, Michiru, Tsubasa, Tsumugi, Yuri and Anon, with the studies of the audition and of page form; then Urara, Hibana, Koyuki, Suzu, Shuri, Hitoe, Ritsu, Shiori, Monaka, Mei and Otoboshi Tetsurō, with the studies of directed relationships and of expression, public role and ordinary life. Each passes self-containment and passes fidelity with limits that are named below. The character layer is complete at V12. That says nothing about later volumes, and nothing about readiness for reconstruction. The [integrated synthesis](#synthesis) was written afterwards and is accepted too, its argument and its fidelity with limits.
 
 ## Contents
 
 1. [How the documents were tested](#s1)
 2. [Portraits](#s2): [Mimi](#mimi), [Ibuki](#ibuki), [Aria](#aria), [Karin](#karin), [Kaede](#kaede), [Michiru](#michiru), [Tsubasa](#tsubasa), [Tsumugi](#tsumugi), [Yuri](#yuri), [Anon](#anon); second round: [Urara](#urara), [Hibana](#hibana), [Koyuki](#koyuki), [Suzu](#suzu), [Shuri](#shuri), [Hitoe](#hitoe), [Ritsu](#ritsu), [Shiori](#shiori), [Monaka](#monaka), [Mei](#mei), [Otoboshi Tetsurō](#tetsuro)
-3. [Studies](#s3): [the audition](#audition), [page form](#form), [directed relationships](#relationships), [expression and ordinary life](#expression)
+3. [Studies](#s3): [the audition](#audition), [page form](#form), [directed relationships](#relationships), [expression and ordinary life](#expression); then [the integrated synthesis](#synthesis)
 4. [What the integration changed](#s4)
 5. [What is outstanding](#s5)
 
@@ -283,6 +283,23 @@ For a study the first test asks whether the argument stands without the ledgers 
 - **Repaired at integration.** The films of V08 i0156 to i0163 had been called application films here and in four portraits. The captions and the numbers worn show that they were made at the regional screenings of the second round (V08 i0155 P3, i0158 to i0160).
 - **Limits.** The counts of films, posts and "I'm all right" were made by one reader from the page notes and checked by a second from the same notes; two or three films, several posts and the purposes could be sorted otherwise. The thirty-two tellings are a list found by search and no rate. That a public statement is contradicted nowhere rests on a search.
 
+<a id="synthesis"></a>
+
+### [The integrated synthesis: two questions](../studies/IXIS_SERIES_SYNTHESIS.md)
+
+The synthesis had one author and two reviewers, in three separate contexts. The author had written and reviewed none of the portraits and studies. The first reviewer tested the argument, the self-containment and the prose, the second the fidelity to the source. The first wrote down the answers to a list of questions from the synthesis alone, before opening anything else; the second formed all findings before reading those of the first.
+
+- **Pages.** Author 12: V02 i0182; V04 i0044, i0186; V08 i0153, i0192; V09 i0073; V10 i0017; V11 i0041, i0047; V12 i0073, i0097, i0188. First reviewer none; the page notes of about forty-five cited pages were read instead. Second reviewer 14: V01 i0065; V03 i0039, i0194; V04 i0157; V06 i0156, i0160; V09 i0072; V10 i0167, i0192; V11 i0040, i0053; V12 i0044, i0049, i0188. Compactions of the author 4, of the reviewers not reported.
+- **Evidence base.** The state of the convergence, commit `2dc594852`. The character models, their tests and the corrections that these brought to eleven portraits are later. The author did not use them, and the text says so. The portraits of Monaka and Tetsurō were not read for it, those of the entrants chiefly in their sections on change.
+- **Argument: PASS_WITH_LIMITS. Self-containment: PASS. Editorial standard: PASS** (first reviewer; findings 10, 20, 4 and in a second round 2, 2, 0 with one cut; all adopted but two: one fell with its sentence, and a note asking for a calendar is left to the study of the audition).
+- **Fidelity: PASS_WITH_LIMITS** (second reviewer; well over 100 statements and 146 quotations, 147 in the final text; findings 16, 31, 6 by single places and in a second round 3, 5, 1; none rejected, one giving way to the wording of the first reviewer, one falling with its passage). Three quotations, all from V04 i0186, stand without a locator beside them and are correct.
+- **Main corrections.** Mimi does tell Ibuki that she can (V03 i0039 P4), which the draft had denied; it is now the first of the cases that come near to refuting the thesis. Of the calls in the count, a judge's is followed by an owned wish in five cases of six and that of anybody else in four of twelve, so that the fourth falsifier is met in part, and the text says it. The steps are lettered: a wish in twenty-four, a fault or fear in thirteen, a deed in seven. Three of them were assigned anew, and thirty-three of the forty-four are prompted by another person. Shiori and the group from which one is taken had been missing and have their places. The relationships are counted by the table of the first study, nine matters of thirty-six in which one measures herself by the other, and the claim built on them was lowered to LOW to MODERATE. Ritsu had expected Monaka to be moved up alone and had not believed in the three together (V12 i0160 P1–P3). Kaede begins a denial and breaks off (V03 i0058 P1). The bouts against Aria belong to V05.
+- **Limits of the argument.** The thesis was found after a first one had failed, in the same forty-four steps, and cannot count as tested by them. One person coded. The steps were chosen by their outcome, as the portraits name them; calls after which nothing happened were not collected. The fourth falsifier is met in part. For Karin, Tsubasa, Anon, Tsumugi and Mimi's first song the rival, that all of them want to be found worthy by somebody, is as strong as the thesis. What is said of the friend as a measure (§7.1) rests on a small difference.
+- **Limits of self-containment.** The steps in the table of §5.1 are bare locators, explained only where the prose takes them up; the calendar is left to the study of the audition. The second reading was no longer a blind one.
+- **Limits of fidelity.** Outside the fourteen pages the statements were tested against the page notes. The figures move with the assignment of the steps, and six of these could be placed otherwise (§14 of the synthesis). "Never", "nobody" and "not shown" mean that a search of ledgers and notes found nothing. The speakers at V01 i0065 are known by inference, and the sense of V06 i0156 P3 is UNRESOLVED; both are marked.
+- **Changed after these verdicts.** Four statements of fact were narrowed at integration, after the check of the convergence that [§4](#s4) describes: the vote that runs from V11 on is called the live vote, which leaves room for two others before it (§2); Karin had heard of the arranged debut from a reporter (V05 i0025) before Michiru spoke of it, and learns of its end from Aria (§10.3); Hibana's question on the air is set beside the wish without a tie to winning, INFERENCE, LOW to MODERATE (§11.3); and one term of the entrants' contract, silence about the audition, is known (V05 i0024 P3, §11.4). The argument was not touched. Neither reviewer has seen these four places.
+- **Open points.** Whether the count would come out the same with another coder; what a collection of calls without effect would show; whether Mimi, on later pages, becomes free by at last believing in her gift, which would do the thesis real damage.
+
 <a id="s4"></a>
 
 ## 4. What the integration changed
@@ -307,10 +324,14 @@ The reader did not compare one event of the audition (IXIS-W-0132) and the two c
 
 At the [convergence](IXIS_CONVERGENCE_RECORD.md) an independent reader who had written none of them compared the entries of the second round with the page notes and opened six pages. The result was eight corrections and six small points. An integrator compared each with the page note before entering it, and all held. They stand as IXIS-PCR-0117 to IXIS-PCR-0124 and IXIS-CR-0460, in the index of the person ledger and in the [reconciliation](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md). Three things were not covered: the total of posts in IXIS-PP-0058; some fifty-five of eighty new samples (IXIS-XS) beyond quotation, speaker, hearer, place and gloss; and the coding of single statements behind IXIS-CR-0458. The portraits and studies themselves were compared with one another at the same time, volume by volume. What changed in them stands in the convergence record.
 
+### The check of the convergence's entries
+
+The entries made at the convergence were themselves read afterwards by an independent reader, who compared the [convergence record](IXIS_CONVERGENCE_RECORD.md), its rows in the ledgers and its places in the documents with the page notes and opened four pages (named there, §8). The result was one finding that had to be repaired, eight that should be, and five notes. An integrator tested each and opened four pages, V05 i0024, V10 i0074, V12 i0160 and i0188. Ten were adopted, three adopted with a limit or in another form, one needed no change where it had been noted, and none was rejected. They stand as IXIS-PCR-0126 to IXIS-PCR-0128 and IXIS-CR-0461, in six new and two extended rows of the [reconciliation](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md), §12, in five portraits and two studies, and in the synthesis. The readings that had been corrected in place after their acceptance, V04 to V10 and V12, now say so in an erratum.
+
 <a id="s5"></a>
 
 ## 5. What is outstanding
 
 - **Portraits and studies.** None. Seventeen people stay deferred; their next triggers stand in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md).
-- **Unread by a second reader.** The three things named at the end of [§4](#s4), and the corrections entered at the convergence.
-- **Later gates.** [Convergence](IXIS_CONVERGENCE_RECORD.md) is passed; synthesis and validation are open. Reconstruction stays NOT_READY.
+- **Unread by a second reader.** The three things named under the check of the second round's entries in [§4](#s4); the corrections entered after the check of the convergence's entries, with the four places in the synthesis and the errata in the readings; and the corrections that followed the tests of the models ([coverage record](../reconstruction/IXIS_RECONSTRUCTION_COVERAGE.md), §5).
+- **Later gates.** [Convergence](IXIS_CONVERGENCE_RECORD.md) and synthesis are passed; the final validation and the freeze are open. Reconstruction stays NOT_READY as a capability: eighteen models exist and are tested, and nobody has graded them.

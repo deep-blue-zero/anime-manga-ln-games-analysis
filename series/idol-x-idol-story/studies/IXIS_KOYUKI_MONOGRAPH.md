@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_KOYUKI_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Portrait of Hiiragi Koyuki from the Japanese narrative and its classified apparatus at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -29,7 +29,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 **White and Black.** From the camp on, the entrants are divided into White Stars and Black Stars, with separate quarters and privileges. The membership is redrawn at V04 i0023, V07 i0080 and V11 i0014. Koyuki is Black, Black again, White, and Black.
 
-**Four orders.** The judges' lists, the marks of teams, the vote of the camp's viewers (published in V11) and the live vote of V12 have different voters and different objects. They are named each time and never joined into one curve.
+**Five orders.** The judges' lists, the marks of teams, the guests' vote of V04 that exempted her team (V04 i0035), the vote of the camp's viewers (published in V11) and the live vote from V11 on have different voters and different objects. They are named each time and never joined into one curve.
 
 **Locators.** `V06 i0020 P3` is short for `IXIS-JP-V06-W01 / V06 / i0020 / panel 3`. Labels such as OBSERVATION, SELF_REPORT and INFERENCE, with HIGH, MODERATE or LOW, stand where the standing of a sentence is not plain from its wording.
 

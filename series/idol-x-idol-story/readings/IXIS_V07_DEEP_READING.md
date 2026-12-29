@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_V07_DEEP_READING
 artifact_type: deep_reading
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Complete sequential reading of the V07 Japanese narrative and its classified apparatus at the V07 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -607,4 +607,4 @@ Open above all are whether Ibuki or Mimi learns what she gave the other in the s
 
 ## 26. Ledger updates
 
-The [claim ledger](../IXIS_CLAIM_REVISION_LEDGER.md) receives claims IXIS-C0089 to IXIS-C0097, revisions IXIS-CR-0142 to IXIS-CR-0170 (from IXIS-CR-0160 on, changes made by independent review), questions IXIS-Q0059 to IXIS-Q0065 and adjudications of eleven earlier ones, predictions IXIS-PR-0100 to IXIS-PR-0106, and the adjudications of IXIS-PR-0094 to IXIS-PR-0100. An independent page check of 14 pages, made after V12 was accepted, corrected some wordings of this reading and of its rows (IXIS-CR-0388 to IXIS-CR-0392). Persons, directed edges, knowledge, forms and performances of V07 are recorded in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md) and the [form and performance ledger](../IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md).
+The [claim ledger](../IXIS_CLAIM_REVISION_LEDGER.md) receives claims IXIS-C0089 to IXIS-C0097, revisions IXIS-CR-0142 to IXIS-CR-0170 (from IXIS-CR-0160 on, changes made by independent review), questions IXIS-Q0059 to IXIS-Q0065 and adjudications of eleven earlier ones, predictions IXIS-PR-0100 to IXIS-PR-0106, and the adjudications of IXIS-PR-0094 to IXIS-PR-0100. An independent page check of 14 pages, made after V12 was accepted, corrected some wordings of this reading and of its rows (IXIS-CR-0388 to IXIS-CR-0392). **Erratum.** One statement of the accepted text was corrected in place afterwards, when the portraits and studies were compared (version 1.2). It had said that Tsumugi is not told of the school trip. She had seen it given up as a child (V04 i0149; IXIS-CR-0459); it is not named here, and what she is not told is the smile that had to be Yuri's alone. The old wording and the ground stand in the [reconciliation, §12](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md#12-corrections-and-debts). Persons, directed edges, knowledge, forms and performances of V07 are recorded in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md) and the [form and performance ledger](../IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md).

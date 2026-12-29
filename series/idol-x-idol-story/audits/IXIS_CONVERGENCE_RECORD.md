@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_CONVERGENCE_RECORD
 artifact_type: convergence_record
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Comparison of the portraits and specialist studies with one another, the reconciliation and the ledgers at V12: contradictions settled or open, general findings as tested, count of the thirteen, review of duties, bounds of a synthesis"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -20,7 +20,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 # IDOL x IDOL STORY! — Convergence of the portraits and studies
 
-**Result.** The gate of convergence is passed. The twenty-one portraits and four studies can be used together at the horizon V12 i0197. Where they told one scene in two ways, a page or its note decided, but for the few cases named in [§2.2](#s2) with the readings between which nobody can choose. No thesis of a portrait or study fell. Two sentences that reach over the whole corpus had to be changed: what somebody feels about another is *not* as a rule told to others first, only strain is mostly not said to the person; and it may *not* be said that few of the thirteen who remain have moved, though most are not shown to have left the difficulty with which they came. A synthesis may begin, within the bounds of [§7](#s7).
+**Result.** The gate of convergence is passed. The twenty-one portraits and four studies can be used together at the horizon V12 i0197. Where they told one scene in two ways, a page or its note decided, but for the few cases named in [§2.2](#s2) with the readings between which nobody can choose. No thesis of a portrait or study fell. Two sentences that reach over the whole corpus had to be changed: what somebody feels about another is *not* as a rule told to others first, only strain is mostly not said to the person; and it may *not* be said that few of the thirteen who remain have moved, though nine are not shown to have left the difficulty with which they came, three of them having moved in part. A synthesis may begin, within the bounds of [§7](#s7).
 
 ## Contents
 
@@ -51,7 +51,7 @@ Six readers who had written or reviewed none of the documents and entered none o
 
 One more finding came from an author at work on Kaede. "In agreement" means that the sentences are compatible with one another and with the page note. For V10 to V12 only 136 of the 378 pages were set against the note as well as against one another. An error that note and documents share would not have been seen.
 
-**Decisions.** Eighty-two of the eighty-four findings and all six small ones were adopted as proposed. Two were adopted with a narrower wording: the formulation of the claim on telling (IXIS-C0072) and the fifth statement of the reconciliation. None was rejected. The corrections stand in twenty-one of the twenty-five documents (not the portraits of Mei, Monaka, Shiori and Tetsurō), in the readings of V04 to V10 and V12, in the reconciliation and in the ledgers. Rows that changed are IXIS-PCR-0113 to IXIS-PCR-0124, IXIS-FRV-0071, IXIS-CR-0459 and IXIS-CR-0460; errata to readings stand in the reconciliation, §12, from "The school trip" on. Four names are now spelt in one way (Bukkie, Ricchan, Koko-chan, Pentarō), but for "Bukky" in the reading of V02, by an earlier decision.
+**Decisions.** Eighty-two of the eighty-four findings and all six small ones were adopted as proposed. Two were adopted with a narrower wording: the formulation of the claim on telling (IXIS-C0072) and the fifth statement of the reconciliation. None was rejected. The corrections stand in twenty-one of the twenty-five documents (not the portraits of Mei, Monaka, Shiori and Tetsurō), in the readings of V04 to V10 and V12, in the reconciliation and in the ledgers. Rows that changed are IXIS-PCR-0113 to IXIS-PCR-0124, IXIS-FRV-0071, IXIS-CR-0459 and IXIS-CR-0460, and in fourteen further rows only the spelling of a name (listed in the person ledger before its table of corrections); errata to readings stand in the reconciliation, §12, from "The school trip" on. Four names are now spelt in one way (Bukkie, Ricchan, Koko-chan, Pentarō), but for "Bukky" in the reading of V02, by an earlier decision. The models of character, which were written at the same time, had two of them otherwise and have since been brought into line.
 
 <a id="s2"></a>
 
@@ -69,7 +69,7 @@ These are the ones on which something else had been built; the smaller are repai
 | Nagisa Mimi is recognised, V01 i0014 | Two strangers recognise her and she runs from them | Ibuki recognises her and she runs from Ibuki; the two strangers speak afterwards | The beginning of their relationship |
 | Yuri in the dressing room, V03 i0123–i0124 | She fears to be surpassed | Her eyes darken at Ritsu's word that a brother changed | The fear of being surpassed belongs to V04 and later |
 | Senba Ritsu loses the first place, V06 i0076 | She had minded it | She notices, as something amiss, that it does not vex her | The portrait of Ritsu rests on this |
-| Aoi Michiru tells of the settled debut, V06 i0129–i0130 | Karin had guessed and so it could be told | Michiru says it unasked; that Karin had noticed is Michiru's word, which Karin does not deny | Why a rival is told |
+| Aoi Michiru tells of the settled debut, V06 i0129–i0130 | Karin had guessed and so it could be told | Michiru says it unasked; that Karin had noticed is Michiru's word, which Karin does not deny; a reporter had told her of the rumour (V05 i0025 P1–i0026 P4), and she passes it on (V06 i0131 P3) | Why a rival is told |
 | Kotomori Anon on Tsumugi's voice, V11 i0184 P4 | A remark about Tsumugi | A question to her: 「ツムの声いつもより透き通ってない？」 ("Isn't your voice clearer than usual, Tsumu?") | Tsumugi names the forgotten dose first (V12 i0110 P3); Anon's word at most confirmed what she had noticed |
 | Aria's descent, V12 i0018–i0027 | The reporter has told Tsubasa who both her parents are | He names a woman as the mother, hints at a father, and takes the hint back when Tsubasa protests | Her birth: one man's word |
 | Kokonoe Kaede's speech to Aria | Polite as a rule, plain only at V10 i0124 | Plain since V01; one polite 「話をつけにいきましょう」 ("let us go and settle it", V10 i0124 P7) | No change of relationship in V10 |
@@ -165,7 +165,7 @@ Full text: reconciliation, [§11](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATIO
 | Finding | State | What may be written |
 | --- | --- | --- |
 | 1. An open procedure beside hidden interests | Stands, made narrower | Interests that press on the result stay closed, but for the settled debut, of which Michiru and Karin know. No flag, mark or bought vote changed a result that can be recounted; what is wanting is knowledge. Acts OBSERVATION, HIGH; that it is owed EVALUATION, MODERATE. It would fall if a page told an entrant of the votes or the stake, or showed a place changed |
-| 2. Told elsewhere than to the person | Fails for feelings in general; stands for strained words | Of 125 statements of attitude 58 are said to the face, 6 before her, 10 in public, 23 to others in her absence, 27 only thought, one not decided. Of the 38 strained ones 11 are said to the face, 9 told to others in her absence, 16 only thought. Strain is mostly *not said to her*; that a third person hears it first is not shown. Of thirty-six holds thirteen are told to the person. INFERENCE, MODERATE (IXIS-CR-0460) |
+| 2. Told elsewhere than to the person | Fails for feelings in general; stands for strained words | Of 125 statements of attitude 58 are said to the face, 6 before her, 10 in public, 23 to others in her absence, 27 only thought, one not decided. Of the 38 strained ones 11 are said to the face, one before her, one in public, 9 told to others in her absence, 16 only thought. Strain is mostly *not said to her*; that a third person hears it first is not shown. Of thirty-six holds thirteen are told to the person. INFERENCE, MODERATE (IXIS-CR-0460) |
 | 3. On what being valued is thought to depend | Has passed the test named for it; CONTESTABLE as one matter | Six of seven sentences name something that others do towards the speaker; for at least five the ground is older than the contest or lies outside it. A likeness of form. Shiori, Michiru and in part Ibuki place the measure in themselves |
 | 4. For whom one sings | Stands as a question, apart from finding 3 | For one hearer (Karin, half borne out; Yuri), with companions (Anon), for those who watch (Shiori), as one's own freedom (Michiru). The narration prefers none |
 | 5. Few have left their difficulty, and mostly the hearer or the purpose has moved | Does not stand as worded | §5 |
@@ -179,7 +179,7 @@ Full text: reconciliation, [§11](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATIO
 | Person | Difficulty of entry | What decides | Class | By the other reading |
 | --- | --- | --- | --- | --- |
 | Ibuki | Slighted in her effort, she accuses | Rebuffed by Hinari she owns that 「楽しみにしてるなんて上から目線だった」 ("to say I was looking forward to it was looking down on you"), and challenges her calmly (V12 i0168) | CHANGED | In part: companions who will not practise have not recurred |
-| Hibana | Not best at a thing, she calls it uncool and leaves | Thinks that she may have given up on everything too soon (V10 i0089); second to last and last in the vote, she asks for her faults and stays (V12 i0034–i0038, i0177) | CHANGED | Not shown: the fear that liking depends on winning is still there (V12 i0188) |
+| Hibana | Not best at a thing, she calls it uncool and leaves | Thinks that she may have given up on everything too soon (V10 i0089); second to last and last in the vote, she asks for her faults and stays (V12 i0034–i0038, i0177) | CHANGED | Not shown: whether, when it is over, she will be able to say that she loves idols, she asks and leaves open (V12 i0188 P4) |
 | Shuri | Weak at singing, she wishes for it only when asked | Asks (V07), offers unasked (V10 to V12); makes herself think that what she lacks is practice (V10 i0163 P1) | CHANGED | In part: no second meeting with Anon's voice |
 | Anon | Alone with her singing, which makes people look at her | Names her wish for company (V10 i0027–i0028); tells the old belief as past (V12 i0118 P1–P2) | CHANGED | In part: eased, not shown gone; no stage yet without Mimi |
 | Koyuki | Stands beside her feelings and settles her matters alone | Understands her own false smile (V12 i0039–i0051); argues for her own line (V12 i0177) | IN PART | Not shown |
@@ -188,7 +188,7 @@ Full text: reconciliation, [§11](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATIO
 | Mimi | Praised or placed high, she discounts herself | Says that she thinks as Monaka does, who had called it luck (V12 i0073 P2) | NOT SHOWN | Changed, if it is that she withdraws her wish; but that turn lies before the contest |
 | Karin | Wanting her mother's acknowledgement, she sings stiffly, and covers the wish | 「やっぱりお母さんの前だと私は…！」 ("so in front of Mother I am, after all...!", V09 i0138 P4) | NOT SHOWN | In part: the cover falls twice |
 | Urara | Without a judgement on herself; cannot go on without praise | Has no regrets, having sung what she feels (V11 i0034 P6); in V12 again a plan for being chosen | NOT SHOWN | In part |
-| Ritsu | Expecting the loss, she makes the stake small | Finds that up to that evening she had put her hope on mute (V12 i0160) | NOT SHOWN | In part: she catches herself |
+| Ritsu | Expecting the loss, she makes the stake small | Finds that she had not believed in Monaka and her two partners at all, and says 「ミュートしてた」 ("I'd muted it") without an object (V12 i0160 P3, P5); that she means her own hope is possible, INFERENCE, LOW to MODERATE | NOT SHOWN | In part: she catches herself |
 | Shiori | Has settled alone what a performance is for; tells results and not costs | V10 to V12 test nothing | NOT SHOWN | Undetermined |
 | Tsumugi | Hides what might cost her the place that needs her | Hides the missed medicine (V12 i0110); then wonders whether she had only frightened herself (V12 i0121 P1) | NOT SHOWN | In part: no test follows |
 
@@ -202,7 +202,7 @@ Full text: reconciliation, [§11](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATIO
 
 **Duties.** All sixteen duties of the architecture have a home. Fifteen are SATISFIED; that of the gates is PARTIALLY_SATISFIED, since synthesis, validation and freeze are open. Many pages have been read by one reader only, and what leans on one should be checked on the page.
 
-**Dimensions.** None is missing. Comic timing, which had been too thin, is carried by Study 3; the samples of Japanese and of ordinary life, thin after V03, now number 266, of which two thirds first occur after V03. Three places stay thin, as the pages are: school before V05, a whole day in the household, and the staff off duty. Appearance and the pressure it brings have no paragraph of their own in Study 2. On pay, hours and consent the pages are silent.
+**Dimensions.** None is missing. Comic timing, which had been too thin, is carried by Study 3; the samples of Japanese and of ordinary life, thin after V03, now number 266, of which two thirds first occur after V03. Three places stay thin, as the pages are: school before V05, a whole day in the household, and the staff off duty. Appearance and the pressure it brings have no paragraph of their own in Study 2. On the entrants' pay and hours and on the legal side of their consent the pages are silent; of their contract they name one term, silence about the audition (V05 i0024 P3).
 
 **Conditional themes.**
 
@@ -247,7 +247,7 @@ The eleven points of the reconciliation, [§13](../checkpoints/IXIS_LONGITUDINAL
 
 | Word | Senses in the documents | In a synthesis |
 | --- | --- | --- |
-| Vote | The guests at the first show (V04); the viewers of the third assessment (V11); the running count of V12 | *guests' vote*, *camp vote*, *live vote* |
+| Vote | The guests at the first show (V04); the viewers of the third assessment (V11); the running count on the telephones from V11 i0150 on | *guests' vote*, *camp vote*, *live vote* |
 | List | The one that three entrants drew up; the judges' lists | *own list*; *judges' list* with its volume |
 | Hold | In Study 1 what a person is to somebody; elsewhere a plain verb | Define it or avoid it |
 | Act, answer | A performance and its reception (Study 3); a deed and a reply (Study 1); playing a part (Koyuki) | Use these plain words |
@@ -267,7 +267,7 @@ The eleven points of the reconciliation, [§13](../checkpoints/IXIS_LONGITUDINAL
 
 **Independence.** Readers, authors, reviewers and integrator are agents of one and the same model family, so that a shared bias is not excluded. The coding of the 125 statements in Study 1 was recounted and not repeated; that of the thirteen has not been repeated either.
 
-**Without an independent reader.** The corrections entered in the portraits, studies, readings, ledgers and reconciliation at this stage, their new rows, and this record. The three things that the check of the second round did not cover are named in the [acceptance record](IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE.md#s4).
+**The check of these entries.** The corrections entered in the portraits, studies, readings, ledgers and reconciliation at this stage, their new rows, and this record were at first without an independent reader. One who had written none of them has since compared them with the page notes, recounted the figures and opened four native pages: V05 i0193, V10 i0074, V12 i0004 and i0160. The result was one grave finding, eight others and five notes. The grave one lay in §5 of this record, which had given Ritsu's word 「ミュートしてた」 ("I'd muted it") an object that the page does not have. An integrator tested each finding on the page note and opened V05 i0024, V10 i0074, V12 i0160 and i0188; all held, one was entered with a more cautious wording, and none changes a class in §5, an argument in §7.1 or a thesis. What changed stands in the [reconciliation, §12](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md#12-corrections-and-debts), from "Ritsu's mute" on. These last corrections have had no independent reader. The three things that the check of the second round did not cover are named in the [acceptance record](IXIS_PORTRAIT_AND_STUDY_ACCEPTANCE.md#s4).
 
 **Horizon.** V12 i0197. "Not shown" means that no page consulted shows it.
 

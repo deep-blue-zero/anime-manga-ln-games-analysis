@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SHIORI_EVIDENCE_MAP
 artifact_type: character_evidence_map
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Observations that ground the bounded operational model of Shiori; interpretation stays with the readings, ledgers and portrait"
 subject: "宝龍紫織 (Horyu Shiori), IXIS-P0022"
@@ -51,7 +51,7 @@ One row is one occasion. A post or a later talk about the same occasion does not
 | SH10 | V05 i0084 P2 | Aria announces a "bout" with each of them | Aria, White Stars | S1 | 「授業でしか柔道したことないんですけど〜」 ("I've only done judo in class, though~") | DS | R01 | Polite form and drawl together: rank alone does not remove the drawl |
 | SH11 | V05 i0107 P4, i0108 P1–P3 | Aria assesses her and finds her slightly 孤高 ("aloof") | Aria, Nekota | S1 | 「夏からなので…」「８カ月ほどです」 ("Since summer, so... / about eight months"); 「はい」「ありがとうございました」 ("Yes. / Thank you very much") | DS | R01, R03 | What the word means to her is never said |
 | SH12 | V05 i0074 | Post after the night talk | Public | S1 | Tells of ballet and a supple back in です/ます; nothing of flight or fear | DS | R01 | The post answers no question about leaving |
-| SH13 | V07 i0157 P4–P5, i0158 P2 | First meeting of a new team of three | Ritsu, Ibuki | S2 | 「ホウちゃんってよく呼ばれてる〜」 ("I'm often called Hō-chan~"); 「ブッキーちゃん」 ("Bukky-chan") | DS | R01 | – |
+| SH13 | V07 i0157 P4–P5, i0158 P2 | First meeting of a new team of three | Ritsu, Ibuki | S2 | 「ホウちゃんってよく呼ばれてる〜」 ("I'm often called Hō-chan~"); 「ブッキーちゃん」 ("Bukkie-chan") | DS | R01 | – |
 | SH14 | V08 i0023 P3, i0024 P4 | Making a song together | Ritsu, Ibuki | S2 | 「わかって楽しい〜」 ("seeing how it's made is fun~"); 「私も好き〜」 ("I like it too~") | DS | R01 | Assent, no proposal |
 | SH15 | V08 i0160 P2 | Film of her audition, shown on the air | Public | S1, recorded before the camp | 「勝てなくなってきて」 ("came to be unable to win") and so chose a new goal; です/ます | DS | R01, R04 | Counts against R04 as the whole reason |
 | SH16 | V09 i0103 P2–P4 | Three in one team cannot say with what feeling to stand on the stage | Ibuki, Ritsu | S2 | 「見てくれる人に楽しんでもらいたいからじゃダメなの〜？」 ("Can't it just be because we want those who watch to enjoy it~?"); 「そういう気持ちでステージに立ってるよ？」 ("[I always] stand on the stage with that feeling, you know?") | DS | R01, R02, R04 | A team of three; the two others then agree with each other |

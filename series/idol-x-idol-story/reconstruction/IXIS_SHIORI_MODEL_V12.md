@@ -4,6 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SHIORI_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
+version: "1.1"
 model_version: "1.1"
 status: canonical
 authority_scope: "Bounded operational model; no new findings on the work"

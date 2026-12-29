@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_IBUKI_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.3"
+version: "1.4"
 status: canonical
 authority_scope: "Portrait of Nanakusa Ibuki (IXIS-P0002) at the V12 horizon, with sections on Shinobu (IXIS-P0006) and Hinari (IXIS-P0007) as far as they bear on her"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -35,7 +35,7 @@ This portrait argues that reading, sets it against its rivals (§2, §15) and sa
 
 When Ibuki (七種依吹, ruby ななくさ いぶき, V02 i0198) stands before the judges she gives her name and her age, seventeen (V01 i0120 P1). She goes to high school, comes to practice in its uniform with an animal charm on her bag, and cuts the admiration of it short (V01 i0085 P1–P4). She has been an idol for about a year, in the underground group シュガースマイル (Sugar Smile), and it did not go well (V01 i0133 P2–P3, V06 i0195 P2). The charts printed at the head of the volumes add that she taught herself from thirteen to fifteen and then practised for half a year at an agency (V07 i0005, V12 i0004). They still give her seventeen years in her third and last year at school. The profile sheet of the second volume, an apparatus page and no scene, prints 20 April as her birthday (V02 i0198), and in V12 it is celebrated shortly before Golden Week (V12 i0095, i0146 P5). By that reckoning she turns eighteen inside V12 (INFERENCE, MODERATE to HIGH); no scene says so.
 
-She has a pale bob with one hair that stands up, and she wears dark-rimmed spectacles at night and off duty. In the pictures from the time before the group in which her hair is dark she is a child or young girl, twice in glasses (V05 i0183 P5, V07 i0018 P5) and once without them (V07 i0020 P5; that this girl is Ibuki is INFERENCE, HIGH). What made her change her hair is not told, beyond a wish, recounted in thought, to become prettier (V07 i0019 P1).
+She has a pale bob with one hair that stands up, and she wears dark-rimmed spectacles at night and off duty. In the pictures from the time before the group in which her hair is dark she is a child or young girl, nearly always in glasses (V05 i0183 P5, i0190 P1, i0193 P1, V07 i0018 P5, among others); one picture shows her without them (V07 i0020 P5; that this girl is Ibuki is INFERENCE, HIGH). What made her change her hair is not told, beyond a wish, recounted in thought, to become prettier (V07 i0019 P1).
 
 Home is the top floor of a block of flats in Tokyo that Mimi admires. Ibuki answers the compliment with 「たいしたことないよ」 ("It's nothing special", V05 i0181 P2–P3). Her mother is warm, runs to the door, thanks Mimi, and tells her things that Ibuki would have kept to herself (V05 i0181 P5–i0184). Her father is away on business on the one night on which the home is shown, and sorry, by her mother's word, to miss the guest (V05 i0182 P1). No friend of hers from school appears by name, and she calls making even one friend hard work (V05 i0172 P3).
 

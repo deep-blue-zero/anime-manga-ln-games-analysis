@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_RECONSTRUCTION_COVERAGE
 artifact_type: reconstruction_readiness_record
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "What the character models at V12 cover, how they were tested and where they end; no findings about the work and no grade of any model"
 subject: "Eighteen persons with a model, three with a portrait and no model, seventeen with neither"
@@ -120,6 +120,7 @@ Each tester accepted a model in a certain wording. The following places were edi
 - **Anon**, sections 2 and 11 (versions 1.2 and 1.3).
 - **Ibuki, Karin, Urara, Suzu, Tsubasa, Shiori**: only the sentences on the relation to the portrait, after the portrait had been corrected (version 1.1). No rule was changed.
 - **Shiori**, evidence map: rows SH60 and SH61, which had joined five scenes, are divided. **Koyuki**, evidence map, row E42: what she gives as her reason is stated more exactly.
+- **Mimi, Suzu, Shiori**: the spelling of two nicknames (Bukkie, Ricchan) in the model of Mimi and in maps and validation records. **Koyuki, Urara**: the note on orders of rank names the guests' vote of V04 as a fifth. **Kaede, Shiori**: the front matter gives `version` beside `model_version`. No rule, outcome or verdict was touched.
 
 The testers also proposed corrections of the portraits. The same integrator checked them against page notes, in one case against the page itself. They were entered in eleven portraits and in one row of the person ledger (IXIS-PCR-0125). Differences of weight or forecast in which no page speaks against the portrait were left as they are. No independent reader has seen these changes.
 
@@ -185,3 +186,4 @@ A new volume would be the first material that can test the models at V12. It sho
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-29 | First record, after the test and audit of the eighteen registers and models. Written by the integrator of this stage; no independent reader yet |
+| 1.1 | 2026-12-29 | Later changes of wording in five models, three maps and two validation records added to section 5. No count, outcome or use changed |

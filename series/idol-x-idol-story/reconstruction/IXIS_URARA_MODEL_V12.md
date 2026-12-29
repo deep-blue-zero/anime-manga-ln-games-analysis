@@ -4,8 +4,8 @@ series: idol-x-idol-story
 artifact_id: IXIS_URARA_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-version: "1.1"
-model_version: "1.1"
+version: "1.2"
+model_version: "1.2"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -44,7 +44,7 @@ The most consequential uncertainty is whether the later conduct would hold under
 
 **Outside the model.** The sound of her voice, her singing, her movement, her looks and any romantic life are not modeled, and no future of the audition is assumed. Several persons around her are minors; only conduct, speech and relationships are described.
 
-**Groups and orders.** "White" and "Black" changed members at V04 i0023, V07 i0080 and V11 i0014. She was Black up to V07 i0079, White from V07 i0080 to V11 i0014, Black after that. Judges' lists, team places, the camp vote and the running vote are four different orders. No line is drawn through them.
+**Groups and orders.** "White" and "Black" changed members at V04 i0023, V07 i0080 and V11 i0014. She was Black up to V07 i0079, White from V07 i0080 to V11 i0014, Black after that. Judges' lists, team places, the guests' vote of V04, the camp vote and the running vote are five different orders. No line is drawn through them.
 
 **Conventions.** Distance runs from D0, an attested scene restated, to D3, a new world. `PROMOTED_POLICY` is used only for the part of a rule that survived the held-out test in the wording that was tested.
 
@@ -497,4 +497,4 @@ P05, the coming near of Mio, stays UNRESOLVED: she searched unprompted, against 
 
 **Untested wordings.** Every change in the table was made after the outcome was known and needs a new case, which this corpus does not hold, before it can be promoted.
 
-**Version.** 1.0, first model; 1.1 changes one sentence on the portrait and no rule; sources and gaps in the [evidence map](IXIS_URARA_EVIDENCE_MAP.md).
+**Version.** 1.0, first model; 1.1 changes one sentence on the portrait, 1.2 the note on orders of rank, neither a rule; sources and gaps in the [evidence map](IXIS_URARA_EVIDENCE_MAP.md).

@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_DIRECTED_RELATIONSHIPS
 artifact_type: specialist_study
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "What one person holds about another, to whom she says it, and what follows, in seven principal relationships at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -356,7 +356,7 @@ From this follows the second part of the thesis: an act alters the standing, an 
 
 *Irony for the reader* is right about the means. Many of these matters are given in thought balloons and night scenes so that the reader has them and the person has not. It would refute the thesis if the reticence existed only between page and reader. It is, however, a matter among the persons themselves. Ritsu tells Hitoe to trust the voice of her heart. Michiru praises Karin's honesty and calls herself a liar. Yuri hears herself say what must not be said. And in one place the irony runs the other way: what Shuri whispers to Suzu, the reader does not hear.
 
-*The contest* is the rival that has gained most from the examination. Yuri says that she is lonely when she is out of it. Ibuki's confession is made to somebody who does not compete with her, and the first one was made before there was any contest. The settled debut is told to a Karin who, by Michiru's word, had noticed it, so that little may have remained to be gained by hiding it (INFERENCE, LOW to MODERATE; the reason that Michiru gives is fairness, V06 i0131 P1). Yet rivals tell each other to the face that they mean to win, and the Otoboshi house and the relationship of Kaede and Karin, both older than the audition, show the pattern most severely. The contest raises the price of telling. It does not create the reticence.
+*The contest* is the rival that has gained most from the examination. Yuri says that she is lonely when she is out of it. Ibuki's confession is made to somebody who does not compete with her, and the first one was made before there was any contest. The settled debut is told to a Karin who, by Michiru's word, had noticed it, and to whom a reporter had spoken of such a debut (V05 i0025 P1–i0026 P4), so that little may have remained to be gained by hiding it (INFERENCE, LOW to MODERATE; the reason that Michiru gives is fairness, V06 i0131 P1). Yet rivals tell each other to the face that they mean to win, and the Otoboshi house and the relationship of Kaede and Karin, both older than the audition, show the pattern most severely. The contest raises the price of telling. It does not create the reticence.
 
 *Avowal goes past the person* fails as a general statement (§3.2) and survives in a narrower one: strain goes past the person. The finding of the longitudinal reconciliation should be read with this restriction.
 

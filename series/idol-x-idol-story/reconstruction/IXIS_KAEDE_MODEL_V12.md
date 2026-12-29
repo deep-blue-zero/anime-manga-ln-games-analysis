@@ -4,6 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_KAEDE_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
+version: "1.1"
 status: canonical
 authority_scope: "Rules of conduct and speech for one subject at one state; no literary findings, no grade"
 canonical_home: series/idol-x-idol-story/reconstruction/IXIS_KAEDE_MODEL_V12.md

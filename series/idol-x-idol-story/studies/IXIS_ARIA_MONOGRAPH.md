@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_ARIA_MONOGRAPH
 artifact_type: character_monograph
 generation: IXIS-G1
-version: "1.3"
+version: "1.4"
 status: canonical
 authority_scope: "Portrait of Otoboshi Aria from the Japanese narrative and its classified apparatus at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -27,7 +27,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 **Translations and names.** All English renderings are the analyst's working translations. Line breaks and punctuation width are normalised, and a slash in an English gloss marks the boundary between two bracketed pieces of Japanese. *The father* is Otoboshi Tetsurō, who adopted Aria; Tsubasa is his son by blood and, like Kaede, a managing director of his firm. OM is Otoboshi Music. *White* and *Black* are the two halves of the entrants, whose membership was changed at V04 i0023, V07 i0080 and V11 i0014.
 
-**Four orders.** The *individual list* is made by the judges; *team places* and the marks behind them belong to a performance; the *guests' vote* was cast by the audience of the first show; the *live vote* runs on telephones. They measure different things and are never joined here into one line.
+**Five orders.** The *individual list* is made by the judges; *team places* and the marks behind them belong to a performance; the *guests' vote* was cast by the audience of the first show; the *camp vote* is the viewers' vote of the third assessment (V11 i0037, i0053); the *live vote* runs on telephones from V11 i0150 on. They measure different things and are never joined here into one line.
 
 **Locators.** `V06 i0035 P4` is the declared short form of `IXIS-JP-V06-W01 / V06 / i0035 / panel 4`. The words OBSERVATION, SELF_REPORT and INFERENCE are used where the kind of support matters; HIGH, MODERATE and LOW give its strength.
 

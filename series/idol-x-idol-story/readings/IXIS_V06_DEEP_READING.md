@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_V06_DEEP_READING
 artifact_type: deep_reading
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Complete sequential reading of the V06 Japanese narrative and its classified apparatus at the V06 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -576,4 +576,4 @@ Open above all are whether the sisters talk, and what becomes of ずっと ("alw
 
 ## 26. Ledger updates
 
-The [claim ledger](../IXIS_CLAIM_REVISION_LEDGER.md) receives claims IXIS-C0081 to IXIS-C0088, revisions IXIS-CR-0112 to IXIS-CR-0131 at drafting and IXIS-CR-0132 to IXIS-CR-0141 after review, questions IXIS-Q0053 to IXIS-Q0058 and adjudications of thirteen earlier ones, predictions IXIS-PR-0093 to IXIS-PR-0099, and the adjudications of IXIS-PR-0087 to IXIS-PR-0093. An independent page check of 28 pages, made after V12 was accepted, corrected some wordings of this reading and of its rows (IXIS-CR-0384 to IXIS-CR-0387). Persons, directed edges, knowledge, forms and performances of V06 are recorded in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md) and the [form and performance ledger](../IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md).
+The [claim ledger](../IXIS_CLAIM_REVISION_LEDGER.md) receives claims IXIS-C0081 to IXIS-C0088, revisions IXIS-CR-0112 to IXIS-CR-0131 at drafting and IXIS-CR-0132 to IXIS-CR-0141 after review, questions IXIS-Q0053 to IXIS-Q0058 and adjudications of thirteen earlier ones, predictions IXIS-PR-0093 to IXIS-PR-0099, and the adjudications of IXIS-PR-0087 to IXIS-PR-0093. An independent page check of 28 pages, made after V12 was accepted, corrected some wordings of this reading and of its rows (IXIS-CR-0384 to IXIS-CR-0387). **Erratum.** One statement of the accepted text was corrected in place afterwards, when the portraits and studies were compared (version 1.2). In two places the school trip had stood among the things of which Tsumugi does not know. She had been present as a child when Yuri gave it up (V04 i0148 P6–i0149 P6; IXIS-CR-0459); in V06 it is not named, and what stays unknown to her is the smile that was to be Yuri's alone and that Mimi is blamed for its loss. The old wording and the ground stand in the [reconciliation, §12](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md#12-corrections-and-debts). Persons, directed edges, knowledge, forms and performances of V06 are recorded in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md) and the [form and performance ledger](../IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md).

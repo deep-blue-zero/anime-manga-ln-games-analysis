@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_KOYUKI_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Conditional model of Koyuki's conduct and speech at the V12 horizon; no literary findings"
 do_not_use_as_current_authority: false
@@ -19,7 +19,7 @@ continuity: "Manga, Japanese collected volumes; no adaptation"
 source_boundary: "V01-V12, Japanese; to V12 i0197"
 temporal_boundary: "V01 i0112 to V12 i0194; earlier life as remembered in V02, V03 and V06"
 basis_commit: b111c0f564f3d5158a80ee32f4eb43c2870968c5
-model_version: "1.0"
+model_version: "1.1"
 inspection_lanes: ["native page images (11, listed in the evidence map)", "page notes and accepted readings"]
 excluded_evidence: "Later volumes, translations, adaptations, other works; singing, dance and sound, which are not modelled"
 canonical_home: series/idol-x-idol-story/reconstruction/IXIS_KOYUKI_MODEL_V12.md
@@ -45,7 +45,7 @@ In the last volume two things are new. She asks a rival to tell her what is wron
 
 **Access to her mind.** Her thoughts are given on the page in V02, V03, V04, V06, V09 and V12, always to the reader alone. They are viewpoint-bound: what she thinks of herself is harsher than what others see. Between these places her motives are inference and are marked so. Her signed posts are public speech and select what they tell.
 
-**Boundary.** V12 is the end of the supply and not of the work. Four orders of rank occur (judges' lists, marks of teams, the camp's vote, the live vote); they have different voters and are never treated as one curve.
+**Boundary.** V12 is the end of the supply and not of the work. Five orders of rank occur (judges' lists, marks of teams, the guests' vote of V04, the camp's vote, the live vote); they have different voters and are never treated as one curve.
 
 **Where the dimensions are treated.**
 
@@ -504,4 +504,4 @@ If a question touches the earlier, concealed distress, the model says that it ex
 
 **Misses.** The register foresaw neither the performed brightness nor the request for criticism, which are the larger part of her V12.
 
-**History.** 1.0: first model, built after the test and repaired after an independent fidelity audit, whose result stands in the validation record.
+**History.** 1.0: first model, built after the test and repaired after an independent fidelity audit, whose result stands in the validation record. 1.1: the boundary note names the guests' vote of V04 as well; no rule changed.

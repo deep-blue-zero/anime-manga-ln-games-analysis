@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_V09_DEEP_READING
 artifact_type: deep_reading
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Complete sequential reading of the V09 Japanese narrative and its classified apparatus at the V09 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -669,4 +669,4 @@ Open above all are what Hitoe decides and for what reason (IXIS-Q0076), whether 
 
 ## 25. Ledger updates
 
-The [claim ledger](../IXIS_CLAIM_REVISION_LEDGER.md) receives claims IXIS-C0109 to IXIS-C0119, revisions IXIS-CR-0202 to IXIS-CR-0235 (from IXIS-CR-0221 on those made after independent review), questions IXIS-Q0076 to IXIS-Q0083 and adjudications of earlier ones, predictions IXIS-PR-0114 to IXIS-PR-0120, and the adjudications of IXIS-PR-0108 to IXIS-PR-0114. An independent page check of 14 pages, made after V12 was accepted, corrected some wordings of this reading and of its rows (IXIS-CR-0398 to IXIS-CR-0402). Persons, directed edges, knowledge, forms and performances of V09 are recorded in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md) and the [form and performance ledger](../IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md).
+The [claim ledger](../IXIS_CLAIM_REVISION_LEDGER.md) receives claims IXIS-C0109 to IXIS-C0119, revisions IXIS-CR-0202 to IXIS-CR-0235 (from IXIS-CR-0221 on those made after independent review), questions IXIS-Q0076 to IXIS-Q0083 and adjudications of earlier ones, predictions IXIS-PR-0114 to IXIS-PR-0120, and the adjudications of IXIS-PR-0108 to IXIS-PR-0114. An independent page check of 14 pages, made after V12 was accepted, corrected some wordings of this reading and of its rows (IXIS-CR-0398 to IXIS-CR-0402). **Erratum.** After that one spelling was changed in two places, when the portraits and studies were compared (version 1.2): Ibuki's nickname is Bukkie throughout, as in V03. No statement was changed. Persons, directed edges, knowledge, forms and performances of V09 are recorded in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md) and the [form and performance ledger](../IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md).

@@ -4,8 +4,8 @@ series: idol-x-idol-story
 artifact_id: IXIS_MIMI_MODEL_V12
 artifact_type: character_reconstruction_model
 generation: IXIS-G1
-version: "1.0"
-model_version: "1.0"
+version: "1.1"
+model_version: "1.1"
 status: canonical
 subject: "Nagisa Mimi (渚美海), IXIS-P0001"
 analysis_subject_id: null
@@ -138,7 +138,7 @@ S5 is the default. It shows no performance of hers; her present dancing is known
 **Appraisal.** Something is wrong; whether to tell it is the other's affair.
 **Expected behavior.** Mimi says what she sees in one light sentence or asks. A denial is accepted. When the matter comes near again, she asks once more and offers the ground herself, so that a "yes" is enough.
 **Inhibitors and exceptions.** She perceives nothing when the trouble leaves conduct unchanged or she does not know the usual conduct: Koyuki (V02 i0077–i0079), Suzu (V07 i0117, i0124), a strange girl in whose dancing Mimi sees only effort (V11 i0126 P3). Before a team at work she let Anon's half-spoken despair pass (V08 i0090).
-**Evidence and alternatives.** V03 i0036–i0039; V11 i0116–i0117, i0130, i0146: 「リッちゃんなんだかいつもと違うね」 ("Rit-chan, you're somehow different from usual"), at night 「だからリッちゃんは寮に住んでないの？」 ("Is that why you don't live in the dormitory, Rit-chan?"). Rivals: closeness, since Ritsu had shared her cabin and confidences; or learning between V07 and V11. The pages do not decide between these.
+**Evidence and alternatives.** V03 i0036–i0039; V11 i0116–i0117, i0130, i0146: 「リッちゃんなんだかいつもと違うね」 ("Ricchan, you're somehow different from usual"), at night 「だからリッちゃんは寮に住んでないの？」 ("Is that why you don't live in the dormitory, Ricchan?"). Rivals: closeness, since Ritsu had shared her cabin and confidences; or learning between V07 and V11. The pages do not decide between these.
 **Disconfirmation.** A known companion acts strangely in front of her and she remarks nothing; or she presses after a denial.
 **Status and limits.** `CANDIDATE_POLICY`, D1, LOW to MODERATE, untested. It replaces the clause of T01 that hidden trouble escapes her until others tell her. The forecast on that clause, P04, was contradicted.
 
@@ -279,7 +279,7 @@ S5 is the default. It shows no performance of hers; her present dancing is known
 | Hearer | Form | Address | Attested sample |
 |---|---|---|---|
 | Aria, judges, staff | です/ます; to a charge a bare 「はい！」 ("Yes!") (V11 i0017 P5) | アリアさん ("Aria-san"), えびちり先生 ("Ebichiri-sensei") | 「えびちり先生もここまでなんですか？」 ("Is this as far as you go, too, Ebichiri-sensei?") (V11 i0048 P4) |
-| Entrants, daily | Plain, elastic, drawn-out endings | ブッキー (Bukkie), ツム (Tsumu), マル (Maru), リッちゃん (Rit-chan), ヒトヒト (Hitohito), ノン (Non), シュリッペ (Shurippe) | 「やっぱりシュリッペかわいい!!」 ("Shurippe is so cute after all!!") (V11 i0119) |
+| Entrants, daily | Plain, elastic, drawn-out endings | ブッキー (Bukkie), ツム (Tsumu), マル (Maru), リッちゃん (Ricchan), ヒトヒト (Hitohito), ノン (Non), シュリッペ (Shurippe) | 「やっぱりシュリッペかわいい!!」 ("Shurippe is so cute after all!!") (V11 i0119) |
 | Entrants, earnest | Plain; question, then bare form | The same names | 「でもさ いいの？」 ("But is that all right?") (V09 i0171 P2) |
 | Rival, roused | Rough, playful | 優梨 (Yuri) | 「かかってこいよ」 ("Come and get me") (V06 i0053) |
 | Younger mate who misbehaves | Scolding, then teasing | ノン | 「…頑張って書いてきてくれたんでしょ？」 ("...You worked hard to write it for me, didn't you?") (V08 i0021 P1) |
@@ -373,4 +373,4 @@ The rules of the training horizon and sixteen forecasts were fixed in the [predi
 
 **Untested.** Everything marked so above, in particular R02 and R13, made from the volumes that would have tested them. A defeat, a talk alone with Ibuki, or a team-mate questioned by a judge would test R05, R11 and R03 after V12.
 
-**Revisions.** Version 1.0: first model, with its [evidence map](IXIS_MIMI_EVIDENCE_MAP.md); no earlier version.
+**Revisions.** Version 1.0: first model, with its [evidence map](IXIS_MIMI_EVIDENCE_MAP.md); no earlier version. Version 1.1 changes the spelling of one nickname and no rule.

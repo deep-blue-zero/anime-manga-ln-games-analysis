@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_AUDITION_INSTITUTION_AND_KNOWLEDGE
 artifact_type: specialist_study
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Rules, orders, interests and distribution of knowledge in the audition Super Star Ship! at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -26,7 +26,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## 1. Question, basis and rules of counting
 
-The question is by what rules, orders and hidden interests people stay in the audition Super Star Ship! or leave it, and what is owed to them in knowledge. It is a question about an institution. Persons appear here as judges, candidates, payers or bearers of a decision; who they are beyond that belongs to the portraits. The study does not deal with pay, consent, hours or law, on which the pages are silent, and it makes no comparison with real programmes or firms.
+The question is by what rules, orders and hidden interests people stay in the audition Super Star Ship! or leave it, and what is owed to them in knowledge. It is a question about an institution. Persons appear here as judges, candidates, payers or bearers of a decision; who they are beyond that belongs to the portraits. The study does not deal with the entrants' pay and hours or with the legal side of their consent, on which the pages are silent, and it makes no comparison with real programmes or firms.
 
 **Boundary.** V12 is the end of the supplied volumes and not the end of the work. The fourth assessment has been announced and has not begun. Nothing below says who will debut, by whom the five will be chosen in the end, or where the design tends.
 
@@ -345,7 +345,7 @@ The audition houses girls and young women, several of them minors, films them, a
 
 **Protection.** On the other side stand measures that nobody had to ask for. Leave is ordered for everyone in the season of graduations, so that no one need feel guilty for going (V04 i0111 P1–P2). Lessons are arranged for those who are at school (V11 i0110 P1). The death of Anon's mother is kept out of the programme by the family's wish (V07 i0195 P1). Karin's own reproach to her mother reaches further than any of these: whether she could say the same to the eleven who are going to fall (V03 i0057 P6). It asks for an answer to those who will not be chosen. An adult's answer has not been found.
 
-Two limits apply. The pages say nothing about pay, hours, guardians or consent, and nothing follows from that silence. And the comic tone in which some of this is told is evidence of tone. It neither excuses an act nor accuses it.
+Two limits apply. The pages say nothing about the entrants' pay and hours or about the legal side of their consent, guardians included, and nothing follows from that silence. And the comic tone in which some of this is told is evidence of tone. It neither excuses an act nor accuses it.
 
 ## 13. What is owed
 

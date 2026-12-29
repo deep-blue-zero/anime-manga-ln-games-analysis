@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_V08_DEEP_READING
 artifact_type: deep_reading
 generation: IXIS-G1
-version: "1.3"
+version: "1.4"
 status: canonical
 authority_scope: "Complete sequential reading of the V08 Japanese narrative and its classified apparatus at the V08 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -608,4 +608,4 @@ Open above all are whether Anon sings at the final, and for whom (IXIS-Q0066), w
 
 ## 23. Ledger updates
 
-The [claim ledger](../IXIS_CLAIM_REVISION_LEDGER.md) receives claims IXIS-C0098 to IXIS-C0108, revisions IXIS-CR-0171 to IXIS-CR-0201 (from IXIS-CR-0191 on after independent review), questions IXIS-Q0066 to IXIS-Q0075 and adjudications of earlier ones, predictions IXIS-PR-0107 to IXIS-PR-0113, and the adjudications of IXIS-PR-0101 to IXIS-PR-0107. An independent page check of 14 pages, made after V12 was accepted, corrected some wordings of this reading and of its rows (IXIS-CR-0393 to IXIS-CR-0397). Persons, directed edges, knowledge, forms and performances of V08 are recorded in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md) and the [form and performance ledger](../IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md).
+The [claim ledger](../IXIS_CLAIM_REVISION_LEDGER.md) receives claims IXIS-C0098 to IXIS-C0108, revisions IXIS-CR-0171 to IXIS-CR-0201 (from IXIS-CR-0191 on after independent review), questions IXIS-Q0066 to IXIS-Q0075 and adjudications of earlier ones, predictions IXIS-PR-0107 to IXIS-PR-0113, and the adjudications of IXIS-PR-0101 to IXIS-PR-0107. An independent page check of 14 pages, made after V12 was accepted, corrected some wordings of this reading and of its rows (IXIS-CR-0393 to IXIS-CR-0397). **Erratum.** Two statements of the accepted text were corrected in place afterwards, when the portraits were accepted and compared (versions 1.2 and 1.3). At Sendai Urara was most probably sitting in the front row when Suzu froze (V02 i0123 P2, P6); the text had her standing by. That Shiori forgot the line agreed for her introduction and did not leave it out by choice (i0143 P3–P5) is INFERENCE, MODERATE to HIGH, and only that the lines had been agreed is HIGH; the text had one grade for both. The first stands in the [reconciliation, §12](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md#12-corrections-and-debts). Persons, directed edges, knowledge, forms and performances of V08 are recorded in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md) and the [form and performance ledger](../IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md).

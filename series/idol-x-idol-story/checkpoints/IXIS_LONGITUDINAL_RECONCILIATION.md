@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_LONGITUDINAL_RECONCILIATION
 artifact_type: checkpoint
 generation: IXIS-G1
-version: "1.4"
+version: "1.5"
 status: canonical
 authority_scope: "Reconciled state of people, directed relationships, knowledge, stages, orders, persona, register, performance patterns and general findings at V12 i0197, and the limits of what a synthesis may say; routes to the ledgers and does not replace them"
 source_boundary: "Japanese collected volumes V01 to V12 (IXIS-JP-V01-W01 to IXIS-JP-V12-W01), the assigned corpus; the end of the supply and not of the work"
@@ -327,7 +327,7 @@ The theses on single volumes (IXIS-C0081, 0089, 0098, 0109, 0120, 0129, 0137, 01
 
 ## 12. Corrections and debts
 
-The dossiers found statements that had been carried from volume to volume without a page. Those in the person and form ledgers are corrected there (IXIS-PCR-0072 to 0086, IXIS-FRV-0061 to 0066). The first ten portraits and two studies found more; what they corrected in the ledgers is IXIS-PCR-0087 to 0095 and IXIS-FRV-0067 and 0068, and the twelve rows from "The telephone with the flying saucer" to "Aria's plain forms" are theirs. The rows after these come from the eleven later portraits and the two later studies; what these and an independent check of the first ten corrected in the ledgers is IXIS-PCR-0096 to 0112 and IXIS-FRV-0069 and 0070. The last rows, from "The school trip" on, come from the [convergence](../audits/IXIS_CONVERGENCE_RECORD.md); what it corrected in the ledgers is IXIS-PCR-0113 to 0124 and IXIS-FRV-0071. Accepted readings and checkpoints keep their wording, except where a row says "Corrected in place"; the list says what in them no longer holds.
+The dossiers found statements that had been carried from volume to volume without a page. Those in the person and form ledgers are corrected there (IXIS-PCR-0072 to 0086, IXIS-FRV-0061 to 0066). The first ten portraits and two studies found more; what they corrected in the ledgers is IXIS-PCR-0087 to 0095 and IXIS-FRV-0067 and 0068, and the twelve rows from "The telephone with the flying saucer" to "Aria's plain forms" are theirs. The rows after these come from the eleven later portraits and the two later studies; what these and an independent check of the first ten corrected in the ledgers is IXIS-PCR-0096 to 0112 and IXIS-FRV-0069 and 0070. The rows from "The school trip" on come from the [convergence](../audits/IXIS_CONVERGENCE_RECORD.md); what it corrected in the ledgers is IXIS-PCR-0113 to 0124 and IXIS-FRV-0071. The last six, from "Ritsu's mute" on, come from an independent reading of the entries of the convergence, with IXIS-PCR-0126 to 0128 and IXIS-CR-0461. Accepted readings and checkpoints keep their wording, except where a row says "Corrected in place"; the readings so corrected (V04 to V10 and V12) say it themselves in an erratum beside their list of ledger rows. The list says what in them no longer holds.
 
 | Matter | Old wording, and where it stands | What holds |
 |---|---|---|
@@ -368,9 +368,15 @@ The dossiers found statements that had been carried from volume to volume withou
 | The school trip | Kept from Tsumugi, who does not know that Yuri gave it up for her: V05 reading on her post, V06 and V07 readings on the talks of the sisters, this document, §4, up to version 1.3 | As a child she was awake at the bedside when Yuri gave it up, and tried to send her (V04 i0148 P6–i0149 P6; native view; IXIS-CR-0459). Kept from her are what it had meant and the smile that was to be Yuri's alone. Corrected in place |
 | The staff's silence about Anon's examination | Kept on purpose, as part of the test: V05 reading, on Anon at home | Said is only that the way in which the team gets over it counts (V03 i0024 P1; native view). Aria calls the silence unfair herself; that it was meant as a test is INFERENCE, MODERATE. Corrected in place |
 | Kaede's speech to Aria | Polite as a rule and plain only at V10 i0124: V10 reading §9.1, §17 | Plain since V01 (V01 i0191, V02 i0018, V03 i0024, V05 i0168, V07 i0152); one polite ましょう at V10 i0124 P7. Corrected in place |
-| Sweets at night | "Under one quilt": V05 reading, on V05 i0148 | Side by side, each under covers; one shared quilt cannot be made out (native view). Corrected in place |
-| The votes | "Two public votes": this document, §6.3, up to version 1.3 | Three; the guests of the first show ordered the teams and exempted one (V04 i0035). Corrected in place |
+| Sweets at night | "Under one quilt": V05 reading, on V05 i0148, and again in its section on ordinary life up to version 1.2 | Side by side, each under covers; one shared quilt cannot be made out (native view). Corrected in place |
+| The votes | "Two public votes": this document, §6.3, up to version 1.3; "four orders", without the guests' vote or without the camp vote: portraits of Aria and Koyuki, the introduction to the claims at V12 | Three; the guests of the first show ordered the teams and exempted one (V04 i0035). With the judges' lists and the places of the teams there are five kinds of order. The V11 reading names the four of its own volume, rightly. Corrected in place |
 | The thirteen and their difficulty | Few have left it, and mostly the hearer or the purpose has moved: this document, §11, up to version 1.3 | Counted: four have changed it, three in part, six are not shown to; the second half is not strong enough for use. Corrected in place |
+| Ritsu's "mute" | Her hope: convergence record, §5, version 1.0; the juniors, "kept them muted": rows IXIS-SE-0243 and IXIS-XS-0233, portrait of Ritsu up to version 1.1 | 「ミュートしてた」 ("I'd muted it") has no object (V12 i0160 P5; native view). She names the sight of juniors who vanish; that her own hope or feeling is meant is INFERENCE, LOW to MODERATE (IXIS-C0145). Corrected in place |
+| Shuri's age beside Mimi | Six years younger: IXIS-RE-0333 | Six on the sheets of V02, five on the chart of V12 (V12 i0004), both PARATEXT. Corrected in place |
+| Karin and the arranged debut | That she had noticed it is known from Michiru alone: convergence record, §2.1, study of directed relationships, §11 | A reporter had spoken to her of such a rumour (V05 i0025 P1–i0026 P4), and she passes it on to Michiru (V06 i0131 P3). Corrected in place |
+| Pay, hours and consent | "The pages are silent": this document, §13, up to version 1.4, readiness audit, §3, convergence record, §6, study of the audition, §§1 and 12 | Silent on the entrants' pay and hours and on the legal side of their consent. Karin objects that not everybody has agreed to the procedure (V02 i0009 P2), the contract forbids the entrants to speak of the audition (V05 i0024 P3; native view), and Michiru wants to decide on work and pay herself (V12 i0009 P3). Corrected in place |
+| Hibana's question on the air | A fear that liking depends on winning: convergence record, §5, version 1.0 | She asks whether she will be able to say, when it is over, that she loves idols; the condition breaks off, and winning is not named (V12 i0188 P3–P4; native view). The tie to winning is V05 i0073 P1. Corrected in place |
+| Pictures of the young Ibuki | Twice in glasses, once without: portrait of Ibuki up to version 1.3 | Nearly always in glasses; one picture without (V07 i0020 P5). Corrected in place |
 
 No row that was listed here is still wanting after the twenty-one portraits and four studies. Supplied are: states for Shuri, Suzu, Ritsu, Otoboshi Tetsurō, Mio and Hinari (IXIS-SE-0242, 0240, 0243, 0247, 0236, 0248), a persona row for Shuri (IXIS-PP-0051), Japanese samples for Urara, Otoboshi Tetsurō and Hinari (IXIS-XS-0187 to 0196, 0254 to 0263), and the directions named in §4. The debts had been set out in the [readiness audit](../audits/IXIS_SPECIALIST_READINESS_AUDIT.md#s8).
 
@@ -385,7 +391,7 @@ No row that was listed here is still wanting after the twenty-one portraits and 
 7. *Knowledge.* That a person does not know something is no motive of hers. "Not shown" is not "never".
 8. *Reconciliation, cure, mask.* Karin and Kaede, Ibuki and Hinari are not reconciled; Suzu is not cured; Koyuki's insight has met no audience; no private face is truer by being private.
 9. *Paratext.* The sheets of V02 name dispositions before the story does and may not confirm them.
-10. *Pay, consent, contract, hours.* The pages are silent, and nothing follows from it.
+10. *Pay, hours, the legal side of consent.* For the entrants the pages are silent, and nothing follows from it. Of their contract one term is named, silence about the audition (V05 i0024 P3).
 11. *One motive for what is left unsaid.* The form recurs; whether it spares the speaker, spares the hearer or serves an interest differs from case to case or is not shown ([convergence record](../audits/IXIS_CONVERGENCE_RECORD.md#s3)).
 
 ## 14. Independent review and editorial check

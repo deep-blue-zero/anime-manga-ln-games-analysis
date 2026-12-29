@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_SPECIALIST_READINESS_AUDIT
 artifact_type: specialist_readiness_audit
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Role-gap review of the architecture at sequential completion, list of qualified and deferred people, decision on the specialist studies, their homes, order and debts; no literary finding of its own"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -87,7 +87,7 @@ The statuses are those of architecture §8: SATISFIED, PARTIALLY_SATISFIED, MISS
 | Depicted performance, lyrics, audience | SATISFIED as evidence | 70 performance, 154 lettering, 104 assertion and 56 audience rows; LR §9 | Study 3. No sentence on sound (LR §9.4) |
 | Idol work and its institutions | SATISFIED as evidence | 144 idol-work rows, 16 INSTITUTION claims; LR §6 | Study 2 |
 | Running gags and motifs | PARTIALLY_SATISFIED; the deferral is ended, since recurrence has come | 28 patterns with counterexamples | Motifs are recorded, gags as gags are not. Study 3, with comic timing |
-| Workload, appearance, contracts, money, fan conduct and other contexts of ethics | PARTIALLY_SATISFIED | Two ETHICS claims (IXIS-C0028, IXIS-C0034); LR §§5, 6.4 and 13 | A section of Study 2: what is shown, who bears it, who objects. No study of its own; the pages are silent on pay, hours and consent |
+| Workload, appearance, contracts, money, fan conduct and other contexts of ethics | PARTIALLY_SATISFIED | Two ETHICS claims (IXIS-C0028, IXIS-C0034); LR §§5, 6.4 and 13 | A section of Study 2: what is shown, who bears it, who objects. No study of its own; the pages are silent on the entrants' pay and hours and on the legal side of their consent |
 | Real-world idol industry, genre | NOT_APPLICABLE | No CONTEXT claim exists | No external basis was collected, so that no text may compare |
 | Reconstruction | NOT_READY, as intended | Architecture §7 | After accepted portraits; §7 below |
 | Adaptation, recording, translation, other franchises | NOT_APPLICABLE | Excluded | Contamination check at each acceptance |

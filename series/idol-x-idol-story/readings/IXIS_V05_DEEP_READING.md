@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_V05_DEEP_READING
 artifact_type: deep_reading
 generation: IXIS-G1
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_scope: "Complete sequential reading of the V05 Japanese narrative and its classified apparatus at the V05 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -506,7 +506,7 @@ In V04 the difference between strength and expression had been told from the opp
 
 ## 22. Ordinary life
 
-Leaving school gives the volume its first third. There are buttons torn from a blazer for admirers, a certificate left leaning under a photograph, two brothers who come because of the television and because of her (i0014–i0023). Food carries attention: Hibana's rice crackers for Ritsu, who does not like bean paste (i0028), sweets under a quilt (i0148), one glass of beer (i0195), morning coffee (i0194). Kageya, who frightens Suzu with a hundred twists, has a wife who writes to him every day and a daughter who has just started school (i0080–i0081). Ibuki plays down her family's wealth in a lift to the top floor, and Mimi's sister envies her the cruise on the telephone (i0179–i0181). The bed for the White Star and the mat for the Black one are half a joke (i0186). And two graduates who are to finish university the next morning, Mimi and Koyuki, hardly mention it. Its ceremony is not shown.
+Leaving school gives the volume its first third. There are buttons torn from a blazer for admirers, a certificate left leaning under a photograph, two brothers who come because of the television and because of her (i0014–i0023). Food carries attention: Hibana's rice crackers for Ritsu, who does not like bean paste (i0028), sweets at night, side by side under quilts (i0148), one glass of beer (i0195), morning coffee (i0194). Kageya, who frightens Suzu with a hundred twists, has a wife who writes to him every day and a daughter who has just started school (i0080–i0081). Ibuki plays down her family's wealth in a lift to the top floor, and Mimi's sister envies her the cruise on the telephone (i0179–i0181). The bed for the White Star and the mat for the Black one are half a joke (i0186). And two graduates who are to finish university the next morning, Mimi and Koyuki, hardly mention it. Its ceremony is not shown.
 
 <a id="s23"></a>
 
@@ -578,4 +578,4 @@ Fifteen contestants are left, on the eve or the morning of Mimi's and Koyuki's g
 
 ## 28. Ledger updates
 
-The [claim ledger](../IXIS_CLAIM_REVISION_LEDGER.md) receives claims IXIS-C0071 to IXIS-C0080, revisions IXIS-CR-0085 to IXIS-CR-0111 (from IXIS-CR-0102 on made at review), questions IXIS-Q0047 to IXIS-Q0052 and adjudications of eleven earlier ones, predictions IXIS-PR-0086 to IXIS-PR-0092, and the adjudications of IXIS-PR-0080 to IXIS-PR-0086. An independent page check of 28 pages, made after V12 was accepted, corrected some wordings of this reading and of its rows (IXIS-CR-0375 to IXIS-CR-0383). Persons, directed edges, knowledge, forms and performances of V05 are recorded in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md) and the [form and performance ledger](../IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md).
+The [claim ledger](../IXIS_CLAIM_REVISION_LEDGER.md) receives claims IXIS-C0071 to IXIS-C0080, revisions IXIS-CR-0085 to IXIS-CR-0111 (from IXIS-CR-0102 on made at review), questions IXIS-Q0047 to IXIS-Q0052 and adjudications of eleven earlier ones, predictions IXIS-PR-0086 to IXIS-PR-0092, and the adjudications of IXIS-PR-0080 to IXIS-PR-0086. An independent page check of 28 pages, made after V12 was accepted, corrected some wordings of this reading and of its rows (IXIS-CR-0375 to IXIS-CR-0383). **Erratum.** Some statements of the accepted text were corrected in place afterwards, when the portraits and studies were compared (versions 1.2 and 1.3). Tsumugi had been present as a child when Yuri gave up the school trip (V04 i0148 P6–i0149 P6; IXIS-CR-0459); the text had said that she is not shown to know of it. Of the staff's silence about Anon's examination it is said only that the way in which the team got over the matter counts (V03 i0024 P1); that they kept silent on purpose, as a part of the test, had been said too firmly. Tsumugi and Anon lie side by side under quilts (V05 i0148), in two places where the text had one quilt. A nickname is spelt Koko-chan. The old wording and the ground stand in the [reconciliation, §12](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md#12-corrections-and-debts). Persons, directed edges, knowledge, forms and performances of V05 are recorded in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md) and the [form and performance ledger](../IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md).

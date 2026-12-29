@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_V04_DEEP_READING
 artifact_type: deep_reading
 generation: IXIS-G1
-version: "1.3"
+version: "1.4"
 status: canonical
 authority_scope: "Complete sequential reading of the V04 Japanese narrative and its classified apparatus at the V04 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -553,4 +553,4 @@ Fifteen contestants are left. The second assessment is to follow within two week
 
 ## 26. Ledger updates
 
-The [claim ledger](../IXIS_CLAIM_REVISION_LEDGER.md) receives claims IXIS-C0061 to IXIS-C0070, revisions IXIS-CR-0062 to IXIS-CR-0084, the last six of them after independent review, questions IXIS-Q0040 to IXIS-Q0046, predictions IXIS-PR-0079 to IXIS-PR-0085, and the adjudications of IXIS-PR-0070 to IXIS-PR-0079 and of eight questions. An independent page check of 28 pages, made after V12 was accepted, corrected some wordings of this reading and of its rows (IXIS-CR-0368 to IXIS-CR-0374). Persons, directed edges, knowledge, forms and performances of V04 are recorded in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md) and the [form and performance ledger](../IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md).
+The [claim ledger](../IXIS_CLAIM_REVISION_LEDGER.md) receives claims IXIS-C0061 to IXIS-C0070, revisions IXIS-CR-0062 to IXIS-CR-0084, the last six of them after independent review, questions IXIS-Q0040 to IXIS-Q0046, predictions IXIS-PR-0079 to IXIS-PR-0085, and the adjudications of IXIS-PR-0070 to IXIS-PR-0079 and of eight questions. An independent page check of 28 pages, made after V12 was accepted, corrected some wordings of this reading and of its rows (IXIS-CR-0368 to IXIS-CR-0374). **Erratum.** Three statements of the accepted text were corrected in place afterwards, when the portraits were accepted and compared (versions 1.2 and 1.3). At the first vote on the fourth song five of the six listeners raise the hand for Yuri and Shiori alone for Mimi, by the side of the arm (V04 i0157 P1; INFERENCE, MODERATE to HIGH); the synopsis and the scene had all six for Yuri. The girl who weeps in her sleep (V04 i0094) is Hibana or Anon, not "probably Hibana". Two nicknames are spelt Koko-chan and Ricchan. The old wording and the ground stand in the [reconciliation, §12](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md#12-corrections-and-debts), and in IXIS-PCR-0110 to IXIS-PCR-0112. Persons, directed edges, knowledge, forms and performances of V04 are recorded in the [person ledger](../IXIS_PERSON_RELATIONSHIP_LEDGER.md) and the [form and performance ledger](../IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md).

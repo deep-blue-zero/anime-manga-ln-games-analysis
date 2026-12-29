@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_V12_DEEP_READING
 artifact_type: deep_reading
 generation: IXIS-G1
-version: "1.3"
+version: "1.4"
 status: canonical
 authority_scope: "Complete sequential reading of the V12 Japanese narrative and its classified apparatus at the V12 horizon"
 run_id: IXIS-RUN-20261228-V01-V12
@@ -598,4 +598,4 @@ The assigned volumes thus end within an assessment and not after one. No stateme
 
 ## 25. Records
 
-The [claim and revision ledger](../IXIS_CLAIM_REVISION_LEDGER.md) takes from this reading the claims from IXIS-C0137, the revisions from IXIS-CR-0312, of which IXIS-CR-0332 to IXIS-CR-0336 record what independent review changed in this text, the questions from IXIS-Q0102 with the adjudications of the older ones, and the results of §23. The disposition of every specialist finding is kept with the working notes. Persons, relationships, scenes and forms are entered in their own ledgers. An independent page check of 14 pages, made after V12 was accepted, corrected some wordings of this reading and of its rows (IXIS-CR-0409 to IXIS-CR-0413). Independent review and acceptance are recorded in the V12 checkpoint.
+The [claim and revision ledger](../IXIS_CLAIM_REVISION_LEDGER.md) takes from this reading the claims from IXIS-C0137, the revisions from IXIS-CR-0312, of which IXIS-CR-0332 to IXIS-CR-0336 record what independent review changed in this text, the questions from IXIS-Q0102 with the adjudications of the older ones, and the results of §23. The disposition of every specialist finding is kept with the working notes. Persons, relationships, scenes and forms are entered in their own ledgers. An independent page check of 14 pages, made after V12 was accepted, corrected some wordings of this reading and of its rows (IXIS-CR-0409 to IXIS-CR-0413). **Erratum.** Two statements of the accepted text were corrected in place afterwards, when the portraits were accepted and compared (versions 1.2 and 1.3). The picture of the weeping girl (V12 i0088 P3) stands before Monaka's question and not between question and answer; and what Tsumugi repeats at V12 i0107 P2 is a question that Anon had put to herself, about "your" voice (V11 i0184 P4; IXIS-PCR-0115). The spelling of Bukkie and one word for Urara's office on that day ("host") were changed as well. The first stands in the [reconciliation, §12](../checkpoints/IXIS_LONGITUDINAL_RECONCILIATION.md#12-corrections-and-debts). Independent review and acceptance are recorded in the V12 checkpoint.

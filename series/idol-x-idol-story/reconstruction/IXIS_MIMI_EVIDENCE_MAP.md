@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: IXIS_MIMI_EVIDENCE_MAP
 artifact_type: character_evidence_map
 generation: IXIS-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 subject: "Nagisa Mimi (渚美海), IXIS-P0001"
 analysis_subject_id: null
@@ -70,7 +70,7 @@ This map lists the occasions on which the [operational model](IXIS_MIMI_MODEL_V1
 | E38 H | V11 i0011–i0013 | On the night of the result Suzu sits alone and condemns her relief | Suzu | S4 | Joins her with a word on the stars, names a loneliness of her own, 「そりゃそうだよ」「私だってそう思うよ」 ("Of course. / I think so, too") | SPEECH, ACT | R01 | Mimi's team is itself in no danger |
 | E39 H | V11 i0017 P1–P5 | Praise, a fear confessed and a ban on leading | Aria, all | S5 | 「はい！」 ("Yes!") | SPEECH | R04, R12 | What she feels at the ban is not shown |
 | E40 | V11 i0055 P7 | Practice after the parting | Reader only | S5 | 「何かしていた方が考えなくて済むからラクなんだ」 ("It's easier to be doing something, since then one needn't think") | THOUGHT | §6 | Narrator Mimi by the layout, HIGH |
-| E41 H | V11 i0116–i0117, i0130 P1, i0146 P4 | Ritsu evades questions about the dormitory | Ritsu, the Whites | S5 | 「リッちゃんなんだかいつもと違うね」 ("Rit-chan, you're somehow different from usual"); is told she imagines it; that night 「だからリッちゃんは寮に住んでないの？」 ("Is that why you don't live in the dormitory, Rit-chan?") | SPEECH | R02 | The one scene that contradicted the register |
+| E41 H | V11 i0116–i0117, i0130 P1, i0146 P4 | Ritsu evades questions about the dormitory | Ritsu, the Whites | S5 | 「リッちゃんなんだかいつもと違うね」 ("Ricchan, you're somehow different from usual"); is told she imagines it; that night 「だからリッちゃんは寮に住んでないの？」 ("Is that why you don't live in the dormitory, Ricchan?") | SPEECH | R02 | The one scene that contradicted the register |
 | E42 H | V11 i0131, i0136–i0138 | White chooses Ritsu and its concept | The Whites | S5 | 「もう少し考えを整理する時間を作ろうか」 ("Shall we take a little more time to sort out our thoughts?"); at Ritsu's joke 「そうだった！ごめん」 ("So it is! Sorry") | SPEECH | R04 | A slip under a ban |
 | E43 H | V11 i0150–i0155 | First in the live vote; Ibuki praises | Five team-mates; Ritsu | S5 | Burns the egg; 「コケた反響がまだ残ってるだけ…」 ("It's just that the stir about my tumble hasn't died down..."); to Ritsu 「…まだ浮かれる時じゃないよ」 ("...It's not the time to be over the moon yet") | ACT, SPEECH | R06 | What holds her there is not said |
 | E44 H | V11 i0167 P4–P5 | A comment that she did not fall behind Hitoe and Anon | Ritsu | S5 | 「やっぱり悔しいもん」「私」「もっともっと上手くなりたい！」 ("Still, it does gall me. / I / want to get much, much better!") | SPEECH | R08, R07 | Said with an open smile |
