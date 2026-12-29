@@ -8,16 +8,38 @@ source_boundary: Locked Japanese numbered corpus V01-V30 fully audited/read; Hya
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-version: '1.42'
-date: '2026-08-26'
+version: '1.43'
+date: '2026-12-27'
 current_phase: Phase 7 continuous full-series synthesis canonical; D22 evidence/index infrastructure authorized
 current_deep_reading_boundary: V30 + SUPP_HYAKUMONOGATARI + SUPP_MIJIKANAMONOGATARI
 next_artifact: 22_ODDITY_CASE_INDEX.md
+character_evaluation:
+  state: HOLD
+  reason: 'Retrospective audit of the V2 readings and character reconstruction tests, draft PR #1122'
+  release_when: 'The audit is integrated or closed, and the character files it revises are settled'
 ---
 
 # 〈物語〉シリーズ V2 — Current State and Corpus Map
 
 ## 1. Read this first
+
+### Retrospective audit and character reconstruction
+
+The Git tree controls current retrieval. Drive identifiers and historical package hashes below document provenance. Read current L01–L09 in Git. The V19 handoff and earlier next-step statements are local to their original boundaries. The method's proposal label predates its use under the active architecture and this map. This mature route governs retrospective work only.
+
+```yaml
+macrp_run:
+  run_id: MO27
+  modes: [MACRP-R, MACRP-T]
+  pass_state: active
+  run_record_path: series/monogatari-series/V2 Analysis/06 Archive and Manifests/MO27/RUN.md
+  held_artifacts:
+    - series/monogatari-series/V2 Analysis/CURRENT_STATE_AND_CORPUS_MAP.md
+    - series/monogatari-series/V2 Analysis/06 Archive and Manifests/MO27/
+  next_stage: Resolve source review exceptions, integrate evidence and test adverse cases. Record occurrence, coverage, dependency and subject decisions.
+```
+
+The local Codex principal owns integration and publication on `series/monogatari-series`. Detached participants inspect assigned Japanese sources and return separate findings. [Run record](06%20Archive%20and%20Manifests/MO27/RUN.md) and [baseline](06%20Archive%20and%20Manifests/MO27/BASE.md) document scope and exclusions. D22–D25 candidates remain outside current authority until accepted. This operation leaves the five checkpoints and all historical readings intact.
 
 This is the canonical first-read routing document for the active **Monogatari V2 second-pass project**.
 
@@ -95,7 +117,7 @@ This satisfies the synthesis architecture's **Phase 3 evidence-routing gate**. T
 - SHA-256: `e63abfd1494b12f3c76f100446f91f418fa6c4133053fb6db7ad187c23c4cd2a`
 - function: reader-facing macro synthesis of publication order, season progression, internal chronology, narrator redistribution, genre/scale expansion, Araragi structural centrality, side-story placement, retrospective revision, and the supplied ending boundary.
 
-The `04 Specialist Synthesis` branch now contains the evidence-routing appendix plus canonical Documents 01–14.
+The `04 Specialist Synthesis` directory contains canonical Documents 01–20 and the D21 evidence-routing appendix.
 
 `02_NARRATION_FOCALIZATION_SELF_STORY_AND_READER_MISRECOGNITION.md`
 
@@ -777,7 +799,7 @@ The following are compact routing formulations, not substitutes for the underlyi
 18. Nadeko's parental relationship remains incomplete and must not be backfilled as reconciled.
 19. The manga prize's exact external referent is intentionally withheld in the supplied text; do not substitute an outside identification.
 20. Final Season and Off Season checkpoints remain immutable.
-21. The specialist branch now contains `21_VOLUME_AND_ARC_EVIDENCE_LEDGER.md` plus canonical reader-facing Documents 01–02; Documents 03–20 and the continuous full-series synthesis have not yet begun.
+21. Routing correction MO27-R1. Sections 35–54 and the Git tree establish that D03–D20 and the continuous synthesis are present. The earlier two-document count described an intermediate stage.
 22. Monster Season's jurisdiction/sovereignty macro remains frozen in `MONOGATARI_V2_V24-V29_MONSTER_SEASON_CHECKPOINT.md`.
 23. V30 `戦物語` is now canonical Family Season authority at the supplied numbered boundary.
 24. V30's age-twenty-four marriage/FBI-linked state must not be back-projected into V23 or earlier.
