@@ -17,7 +17,7 @@ macrp_protocol_version: '1.1'
 
 # Classroom of the Elite • Independent reconstruction audit B
 
-**Stage 2 · Independent findings.** All thirty-seven analytical volume assignments have receipts. The [series map](../../COTE_CURRENT_STATE_AND_CORPUS_MAP.md) retains routing authority.
+**Stage 2 · Independent findings.** Reviewers are testing the earlier models, exclusions and dependencies. The [series map](../../COTE_CURRENT_STATE_AND_CORPUS_MAP.md) retains routing authority.
 
 ```yaml
 macrp_run:
@@ -32,7 +32,7 @@ macrp_run:
   - 08 Audits and Manifests/COTE-MACRP-R-2026-12-B/
   - 05 Character Monographs/ (B drafts only)
   - 06 Character Reconstruction/Operational Models/ (B drafts only)
-  next_action: Finish independent character, qualification, dispute and synthesis reviews. Verify the complete findings head before reconciliation.
+  next_action: Continue the remaining independent examinations. Check the full findings head before reconciliation.
   accepted_subjects: []
   project_root: series/classroom-of-the-elite
   canonical_entrypoint: series/classroom-of-the-elite/COTE_CURRENT_STATE_AND_CORPUS_MAP.md
@@ -43,8 +43,9 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/classroom-of-the-elite
   pull_request: https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1124
-  last_audited_head: 6d327e9de76c54645c7c62049f39e91798ea6789
-  last_verified_checkpoint: "2C \xB7 Further independent records on 6d327e9de76c54645c7c62049f39e91798ea6789"
+  last_audited_head: 82eb2e86f29a42dc164284520f6c7f807b41463e
+  last_verified_checkpoint: "2D \xB7 Volume and attachment boundary on 82eb2e86f29a42dc164284520f6c7f807b41463e"
+  evaluation_readiness: PENDING_ANALYSIS
 ```
 
 ## Mandate and scope
@@ -197,6 +198,39 @@ All thirty-seven existing volume readings and their assigned companions have ind
 The specialist returns and the principal's checks are observations for reconciliation. This checkpoint makes no subject disposition or authority change. All evaluation definitions and keys remain withheld from revisers.
 
 
+## Independent work · 2E
+
+These are proposals from separate examinations of the same locked comparison set. The Japanese observations preceded disclosure of earlier claims to each C, Q, S and G participant. Details in the receipts limit those claims of independence. Cumulative specialist agreement on one event does not add corroboration. No disposition or authority change at this point.
+
+- [Paired character reports](RECEIPTS_C_2E.md) · C01 through C07, 30 analytical files and 7,962 lines. [Rule and citation matrix](CHARACTER_CHECKS_2E.md) · 513 of 513 structured entries with direct tests, including all 117 rules, motives and written speech entries in this group. The reader's reported checks, complete display ranges and unresolved references are distinguished.
+- [Qualification](RECEIPTS_Q_2E.md) · Q01 through Q04, 16 labels including 16 earlier deferrals. 15 provisional positive rows. Identity and evidence limits require adjudication.
+- [Synthesis and dependency](RECEIPTS_S_2E.md) · S01 through S05, 12 analytical files and 13,018 lines. [Combined survey](REVIEW_SURVEY_2E.md) gives the component counts, with pointers to adverse evidence and controls.
+- [Earlier disputed points](RECEIPTS_G_2E.md) · G01, 8 original items with separate Japanese examination.
+- [Bounded T questions](TARGETED_2E.md) and [independent checks](RECEIPTS_T_2E.md) address specified deficits in the admitted material.
+- [Principal witness checks](PRINCIPAL_REVIEW_2E.md) examine contested and retained points after the independent returns.
+
+The additional tests for potential subjects were prepared independently before changes to the portraits or models. These commitments can include subjects later deferred. They do not qualify anyone. Custody and exposure follow the earlier D records.
+
+| Design packet | Detached custodian | Declared items | SHA-256 commitment |
+|---|---|---|---|
+| D6 | design6b | 43 | 240007c2e1fa88635b637e09dc3308bfa98176e02c62ee937fb05c32c9f462b1 |
+
+### What changes a reconstruction question
+
+- **An inferred cost and a stated one.** In the [principal checks](PRINCIPAL_REVIEW_2E.md), PC03-02 distinguishes the risk to Nanase from Kiyotaka’s explicit appraisal of walking around with two phones. The revised model can avoid a false statement even where the reason given for the amendment remains questionable. PC03-03 asks whether accepting a blow in childhood competes with remaining in the facility when he thinks removal for the breach unavailable. These tests concern different limits on the use of a first-person account.
+- **Knowledge at the time.** PC06-01 follows a recording, a competing attribution and a later evaluation of strength. Distinct speakers can disagree about the meaning of an angry response without disagreeing that it happened. PC06-09 separates hearing one side of a phone call from identifying the person at the other end.
+- **A favorable control on the portrait.** PC07-01 tests how far the backward reference in Himeno’s account extends. The portrait preserves a qualification lost in structured dates. PC07-02 retains the open question about speaking without a prompt. A separate scene tests whether she may volunteer a proposal.
+- **Selection and the risk of overcorrection.** The sixteen earlier exclusions in this group generate seventeen proposals once a second Tokitō is separated. The concentration of positive proposals is reason to examine the search method and the possibility of a more permissive threshold here. It supplies no estimate for the remaining exclusions. PQ04-04 finds social variation even where the specialist favors keeping a deferral.
+
+### Citation limits and overlapping testimony
+
+Nine citation fields in the first seven models had only partial coverage in the assigned character reader’s complete display set. These occur in Amasawa R01, D05 and A01, Kiyotaka S-Y1 and H05, and Chabashira D04, D06, A04 and X03. The last group uses one interval twice. The principal checked the outstanding portions in PC01-11 through 13, PC03-09 through 10 and PC04-06 through 07. The combined displays cover the full text ranges of all 1,326 fields. The [matrix](CHARACTER_CHECKS_2E.md) preserves the original reviewer gaps. Range coverage does not certify every proposition or give independent credit for each use of a range.
+
+G01-02 and PC07-05 meet at the same café discussion. Kanzaki’s projected vote count, the limits two classmates put on their agreement and a group decision to wait must remain distinguishable. Both readers address a single occasion.
+
+[Resumption and subject IDs](RESUMPTION_AND_SUBJECT_LINKS.md) records the intervening main changes, unfinished assignments without credit, and the distinction between discovery coverage and authority. The existing hold continues. None of these checks contributes an external character score.
+
+
 ## Checkpoints
 
 | Tranche | State | Checkpoint and next action |
@@ -205,8 +239,9 @@ The specialist returns and the principal's checks are observations for reconcili
 | 2A · Source-only and archival checks | VERIFIED | `d78db7d83ae7bdd186e94cff6f6580d4b9a7e042`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52059748073) successful at 05:07:43 UTC. The 216 source-first candidates, five test commitments and initial diagnostics are preserved. |
 | 2B · First volume and comparison records | VERIFIED | `b8b2c9b7c272c24e5e9dc13d3b614d599c4f46d5`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52071043396) successful at 06:58:55 UTC. Year 1, 604 volume tests and 122 comparison rows. |
 | 2C · Further independent records | VERIFIED | `6d327e9de76c54645c7c62049f39e91798ea6789`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52087010920) successful at 09:32:40 UTC. Year 2 and all 281 comparisons of 259 candidates. |
-| 2D · Volume and attachment boundary | FROZEN_LOCAL | Five Year 3 returns. All 1,366 volume tests and 59 analytical files accounted for. Verify this head. |
-| 2E · Character, qualification and synthesis reviews | IN_PROGRESS | Verify the remaining individual findings and their chronological and evidentiary bounds. No reconciliation before the findings gate. |
+| 2D · Volume and attachment boundary | VERIFIED | `82eb2e86f29a42dc164284520f6c7f807b41463e`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52089611701) successful at 09:53:02 UTC. 27 December 2026. All 37 volume readings and 22 companion artifacts, 1,366 tests. |
+| 2E · Seven model reviews, exclusions and targeted checks | FROZEN_LOCAL | Verify this head. The linked records give coverage and exposure. |
+| 2F · Further independent findings | IN_PROGRESS | Check all outstanding assignments and retain earlier authorities. |
 | 3 · Reconciliation | PLANNED | Occurrences, dispositions, transitions, eligibility, any named targeted records and material draft successors. |
 | 4 · Review and handoff | PLANNED | Release packets after draft freeze, judge, retest, report leads and limitations, check authority and deliver to owner. |
 

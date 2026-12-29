@@ -42,14 +42,15 @@ macrp_run:
     all_qualifying_subjects: MACRP-R
     named_diagnostics_only: MACRP-T
   pass_state: active
+  evaluation_readiness: PENDING_ANALYSIS
   run_record: 08 Audits and Manifests/COTE-MACRP-R-2026-12-B/COTE_MACRP_R_2026_12_B_RUN_RECORD.md
   held_artifacts:
   - COTE_CURRENT_STATE_AND_CORPUS_MAP.md
   - 08 Audits and Manifests/COTE-MACRP-R-2026-12-B/
   - 05 Character Monographs/ (B drafts only)
   - 06 Character Reconstruction/Operational Models/ (B drafts only)
-  next_action: Finish independent character, qualification, dispute and synthesis reviews. Verify the complete findings head before reconciliation.
-updated_at: '2026-12-27'
+  next_action: Continue the remaining independent examinations. Check the full findings head before reconciliation.
+updated_at: '2026-12-29'
 ---
 
 # Classroom of the Elite — Current series state and corpus map
