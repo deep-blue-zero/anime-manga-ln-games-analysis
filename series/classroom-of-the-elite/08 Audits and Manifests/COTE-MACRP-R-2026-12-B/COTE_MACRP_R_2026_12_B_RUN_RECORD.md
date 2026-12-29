@@ -43,8 +43,8 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/classroom-of-the-elite
   pull_request: https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1124
-  last_audited_head: 2006dc293281c9711f64146b6716cb0930d75834
-  last_verified_checkpoint: "2F \xB7 Character evidence, later exclusions and class history on 2006dc293281c9711f64146b6716cb0930d75834"
+  last_audited_head: e72caa369608ce61bfca0779ccc9a0f5df7d39ed
+  last_verified_checkpoint: "2G \xB7 Time-specific judgments, ordinary behavior and omissions on e72caa369608ce61bfca0779ccc9a0f5df7d39ed"
   evaluation_readiness: PENDING_ANALYSIS
 ```
 
@@ -351,6 +351,131 @@ Q13 and Q14 share one reader. Both initial returns were sealed before comparison
 The C specialists saw 1,274 of 1,284 citation intervals in full. Principal follow-up completes display coverage of the other ten. The totals across C01–C21 are 1,521 indexed entries, including 332 rules, motives and voice entries, and 3,989 intervals. A reader may dispute what a fully displayed interval supports. Older readings, linked entries and repeated views of one scene remain one source of evidence.
 
 
+## Independent work · 2H
+
+These are proposals from separate examinations of the same locked comparison set. The Japanese observations preceded disclosure of earlier claims to each C, Q, S and G participant. Details in the receipts limit those claims of independence. Cumulative specialist agreement on one event does not add corroboration. No disposition or authority change at this point.
+
+- [Paired character reports](RECEIPTS_C_2H.md) · C22 through C28, 28 analytical files and 8,494 lines. [Rule and citation matrix](CHARACTER_CHECKS_2H.md) · 477 of 477 structured entries with direct tests, including all 102 rules, motives and written speech entries in this group. The reader's reported checks, complete display ranges and unresolved references are distinguished.
+- [Qualification](RECEIPTS_Q_2H.md) · Q15 through Q22, 32 labels including 0 earlier deferrals. 11 provisional positive rows. Identity and evidence limits require adjudication.
+- [Synthesis and dependency](RECEIPTS_S_2H.md) · S18 through S23, 9 analytical files and 21,284 lines. [Combined survey](REVIEW_SURVEY_2H.md) gives the component counts, with pointers to adverse evidence and controls.
+- [Earlier disputed points](RECEIPTS_G_2H.md) · G06 through G07, 14 original items with separate Japanese examination.
+- [Principal witness checks](PRINCIPAL_REVIEW_2H.md) examine contested and retained points after the independent returns.
+
+The additional tests for potential subjects were prepared independently before changes to the portraits or models. These commitments can include subjects later deferred. They do not qualify anyone. Custody and exposure follow the earlier D records.
+
+| Design packet | Detached custodian | Declared items | SHA-256 commitment |
+|---|---|---|---|
+| D11 | design11 | 48 | e942eb3a71f350cb72f44997cd5c0e06a953a5ab2b36bb1db9371d45bcd98904 |
+| D12 | design12 | 54 | c42b6995d93debcdc71238764e90967f29ab7fd4017aef7014be655dd47c3415 |
+
+### When a change of speaker matters
+
+The [speech survey](PRINCIPAL_WITNESS_TESTS_19.md) covers all 178 written speech entries. Seventy-seven of 648 forms in the fields tested have no literal match in the entry’s own evidence intervals. All have a match nearby or in other evidence for the same character. Those matches raise questions of attribution. The survey gives 27 contextual checks.
+
+- **An apology in the next two paragraphs** supports Ichinose’s speech entry. A locator that stops early can leave a valid reading needlessly difficult to verify.
+- **An apparent familiar suffix** in a Hashimoto search belongs to an adverb used by Kiyotaka. Even perfect character matching can return the wrong word and speaker.
+- **An interruption in a name** catches Ike changing how he addresses Kushida. He uses Shinohara’s given name within the same exchange. The repair and its audience matter as much as the spellings.
+- **Using a title while teasing** poses a direct problem for Kiryūin V01 at line 433. She addresses Nagumo by office while commenting on his hair and popularity. She also uses the office to the new president. The old entry rules the form out. The address does little to soften her tone (PC23-08).
+
+### Who has been told
+
+Tsubaki calls a meeting. Takahashi leaves with a stomach complaint and returns as Yagami finishes talking. Hōsen never arrives. Later Kushida recalls Yagami naming both as interrogators. The meeting tells the reader something different from what the later report tells Kushida. Neither establishes subsequent access by the absent students. Y2V03-E057 points to a climb with Nanase. PQ17-03 identifies the meeting and the later report.
+
+Kiryūin’s access changes in two ways. Kiyotaka initially thinks she is ignorant of Ichinose’s past. He then thinks she has probably worked out part of it. Nagumo says it aloud later. At the inquiry Kiryūin deliberately acts surprised by information she already has, while Kiyotaka has held back a critical part of his findings from both her and Suzune (PC23-01 and PC23-02). A single judgment about how well informed Kiryūin is would lose both distinctions.
+
+A promise to Satō is conditional on her inability to protect Kei. Kiyotaka considers the chance that she might have no way to check his compliance. Satō later helps Kei after the breakup. The breakup itself supplies no test of performance on that condition. Her earlier resistance to Tsubaki and the friends’ outing also matter when explaining the help she gives (PS18-01 and PS18-02).
+
+### How much the evidence can carry
+
+The older Ishikura objects to wagering for a group, apologizes for asking about a points gap with other classes present and checks Kiriyama by asking how the treatment of the juniors could look. He also publicly refuses to entrust his class to Nagumo. Later he secures relief for Ikari. Kiyotaka offers an explanation for the funding. The explanation and the confirmed rescue have different evidentiary status. Kayoko Ishikura belongs to a younger cohort. Her mathematics result and her practical help for Kei remain separate (PQ18-03 through PQ18-05).
+
+In that same rescue sequence, Fujimaki celebrates before all the results are in, reacts to the threat before the second student is named and later appeals to his class for assent. Manabu directs the expenditure. PQ20-03 and PQ20-04 compare the warning to Nagumo with how Fujimaki instructs the red team. A case for reconstructing a public intervention can be much stronger than the case for projecting impartiality toward a rival.
+
+Other contacts are harder to extend. Satonaka allows an invited classmate to decline. Fukuyama objects to an irrelevant provocation before other students take action. Yamashita voices anger. Each is an individual turn. Shared circumstances do little to answer how they would react to opposition from their friends (PQ19-01, PQ20-01 and PQ20-02).
+
+Two descriptions of Year 2 evidence need particular care. Y2V10-E118 labels Kushida’s answer about how she gets information with a group description about Ryūen and Ichinose. Y2V04-E057 names Ichinose in a hypothetical where Kiyotaka asks about Kobashi. The first case concerns the reach of a shared label. The second changes who is imagined to be missing (PQ19-01 and PQ18-06).
+
+The additional D11 and D12 routing sheets had SHA-256 commitments `613a046f6e38392ace904afa26e1e02899e054ef0c7924e5e222aac4e6c00346` and `d04afc5115da74ca7c46526e011d885950d138465e917cd365d5344c670ca87c`. D12 separates the two Ishikuras. Each sheet includes possible controls. Neither the list nor test preparation determines eligibility.
+
+### Consent to a course of action
+
+The group on the school trip wants an easier day. Kitō has already agreed when Ryūen intervenes. The hypothetical majority that Kitō says he will resist comprises students forced into line. In his model R01, the supposed error in invoking a majority while being willing to defy one depends on losing that condition. What Kitō would do if the others freely changed their minds remains open. What he risks is also specific. Fewer than six sites costs a free day. A high score earns private points. Neither tests surrendering his ambition to graduate in A for the sake of a quarrel (PC24-01 and PC24-02).
+
+Sudō’s study history illustrates a different kind of choice. Suzune already reports independent work between checks. He has already told Kiyotaka of his resolve to improve. Readers of the twelve rows Y2V08-E089–100 might see too much change or miss a genuine declaration, depending on which part they consult. Three point to an exchange with Kei. The strongest statement of personal purpose falls between two other anchors, at paragraph 822. The published portrait distinguishes practice from the later declaration (PG06-02).
+
+### What Ibuki wants
+
+Ibuki wants a chance to hit Kiyotaka before leaving. She says so in her own opening and is prepared for a refusal. By the finish the reader has seen the demand twice. In the second account Kiyotaka uses the delay for his own purposes. Ibuki tells Shinohara she has given up after the blow. By the next day she knows she was used and denies the blow counted.
+
+The earlier T18a reviewer has good reason to connect the opening with the single regret left unnamed on the beach. There remains room to question that identification. The harder error is to treat an interior statement of the aim as evidence still to come. Ibuki’s model at lines 34, 69, 372–382 and 412 loses both the viewpoint and a striking change of private register. Compare PC13-01, G06-04, G06-11, G06-12 and PG06-01. They offer different tests of the same encounter.
+
+### The value of a correct answer
+
+Sudō’s first-year academic rating was E+. Suzune estimates D to D+ in spring. His figure for the December 22 exam is C+, in the band that earns three points a correct answer. The rule fixes ratings on December 1. Growth has made him likelier to solve a problem and reduced his return for doing so. He expresses mixed feelings.
+
+At lines 607–613 and 1731, the Year 2 ability ledger makes an old rating do explanatory work. The general claim that even a middling pupil can earn more per correct answer than a stronger one survives. The ledger never actually credits Sudō with five points. Carrying the earlier E band forward would create that error. The volume reading at line 306 preserves another important part of the result. Yukimura solves the minimum two and uses spare time to identify suitable problems. Suzune has checked that the pupils can signal question numbers during the changeover. Her class takes fifty class points despite lower accuracy (PS20-02 and PS20-03).
+
+The school’s publication of individual results gives students access the reader lacks. A similar limit applies at the study group. Ike and Shinohara hear a credible answer about why Sudō keeps studying. Kiyotaka thinks they were especially affected. The claim that Sudō’s impact is visible in their performance calls for a further observation of what they did with that advice (PS20-04). S20 reports a search of the later Year 2 books for evidence of help, with stated limits.
+
+### A price put on a vote
+
+Kōenji helps Suzune get protection at a cost to himself. In the expulsion decision he agrees to a proposed monthly payment if the class unites against expulsion. He acknowledges two ways to lose the payment. The teacher has already excluded a binding vote. The class eventually votes unanimously in favor. Recording a monthly income, even from the day he accepts the offer, would give him something he did not earn. The switches and the reasons for waiting also need a speaker. They belong to Kiyotaka’s reconstruction (PC25-01 and PC25-02).
+
+When Suzune later seeks a week of disciplined conduct, Kōenji does bargain up the price and secures payment even if the expected exam fails to materialize. In the earlier vote he gives Suzune a reason for leaving money on the table. The later demand supplies a revealing contrast within a single relationship (PC25-04).
+
+### Who can answer for whom
+
+The open assignment at line 255 in the earlier targeted record has now had a separate source check. G07 knew the subject of the challenge. The reviewer sealed the initial observations before reading the old analysis. The principal then inspected the disputed passage, its lead-up and the two portraits.
+
+The Year 2 closing volume shows Ichinose rejecting both alternatives offered by Kiyotaka. She proposes a different way of managing relations among the classes. In the exchange about his methods, he concedes her right to reciprocity. Neither act decides the later question of his freedom to refuse. Asked about escape, he answers aloud in terms of the greater risk of forcing an exit. In private he considers a possible struggle and sanctions. He feels trapped and also acknowledges attraction. She has mentioned possible discovery. She denies an intention to threaten him.
+
+At line 158 Ichinose’s portrait broadens his words to cover refusal. At line 405 the volume reading describes mutual choice without giving the pressure that he perceives. Kiyotaka’s own portrait keeps his sense of entrapment. The reconstruction can retain Ichinose’s initiative and the force of her criticism while leaving the extent of his freedom unresolved. The information she receives about Kei also changes within this exchange, before the interval proposed for review. G07-11 through G07-13 and PG07-01 through PG07-02 give the sequence. The restriction on reconstruction at line 495 of Ichinose’s model remains essential.
+
+### Supporting cast and arithmetic
+
+Sumida challenges the use of time, then raises and limits a doubt about the instructions. Moriyama asks the room to calm down when the dispute gets personal. The older voice ledger rightly reserves the untagged proposal for compromise. Both students have other evidence that remains useful without it. The six allocations earning forty tokens check out, as do the final class totals. Even a unique winning destination fails to disclose either boy’s vote (PQ21-03, PQ21-04 and PQ22-04).
+
+Morishige’s silence outlasts the patience of the spokesman for silence. His visible interest under other exam conditions gives Katsuragi a useful clue. These observations can stand without an answer to who sent the wrong name in the Rabbit group. The earlier reading already cautions against inventing the chain of transmission. Its ledger entry E058 needs later paragraphs to support even Kiyotaka’s statement of the sender’s class (PQ22-02 and PQ22-03).
+
+### A choice after a lie
+
+Year 2 ethics at line 841 makes Maezono’s lie the terminal act. The exam gives the representative the next choice. There is an even later decision. The school offers to start again from her declaration. Kiyotaka has her sit back down and learns more. Privately he entertains the possibility of improvement. He then declines the restart and reaffirms his designation. Only then does the school announce expulsion. The case for responsibility is stronger than a reading confined to his control of the conditions in which she speaks (PS22-04).
+
+The case against Matsushita requires different evidence. She corroborates a meeting and privately asks who told him. He declines to name the source. She also asks the examiner what the representatives need to do to win and gets no answer. When he later discloses their cooperation to rivals he mentions her help with Maezono. That does not establish her foresight of the expulsion. Her own position has already been compromised before Year 3 in a different way. In Year 1 Kiyotaka tells Kei that Matsushita conceals her own ability while questioning his (PC28-02 and PC28-04 through PC28-05).
+
+The festival leak is a useful check in the opposite direction. Chiaki asks about the breach and worries about sabotage. The two reassuring her know the betrayal is staged. Only three of the four founders hear Suzune’s apology. Chiaki is absent through illness. The request that the others pass it on leaves her receipt and response open (PC28-08).
+
+### Who has the last word
+
+In the island rescue the Year 2 Volume 3 reading reverses a sequence at line 64. Ike has already said why he wants to help Shinohara when Sudō asks for a plan. Kiyotaka acknowledges its existence and chooses to withhold details lest their effort slacken. That choice cannot explain words already spoken (PS22-01). The more detailed discussion at lines 94–96 has the order right.
+
+In the case of Arisu and Yamamura, Kiyotaka privately marks the limit of his involvement and acts on it. Arisu has by then detected the pressure on her. Yamamura’s wait in the cold has lasted more than twice as long as their own conversation. He has acknowledged the tactic. The timing is deliberate, the access unequal and the restraint real (PS22-03).
+
+### What an invitation conveys
+
+Kiyotaka tells Hiyori that he wanted to invite her. He privately recognizes her right to decline. In the passage under discussion she has come early, the invitation is past and the terms in which he originally put it are unavailable. The Year 2 Volume 9.5 reading at line 379 credits him with saying that she could refuse. At lines 206–208, the weaker claim of ownership of his wish holds. A later invitation from Hiyori and Ishizaki is actually refused and the three continue to talk. The same account of low pressure cannot be inferred from politeness alone when Hiyori encourages Yamamura to join the card game (PS23-01).
+
+An ordinary preference is also worth preserving. Kiyotaka expects the yogurt maker to fail a test based solely on savings. He interrupts his calculation, misses the sale, resists a more expensive machine and, with help from Kiryūin, finds a simpler solution. The portrait gets the desire and sequel right. Its opening places a Christmas sale in spring (PS23-03).
+
+### When a debt is acknowledged
+
+The purpose and terms of Kikyō’s contract come apart in the class vote. Kiyotaka asks about other students’ secrets. Kikyō challenges the risks and verifies the terms. It is Kiyotaka who offers half his income. He also thinks privately of expelling her. She asks whether the condition really is just that she refrain from acting against him, produces the second recorder and warns him about betrayal. Later he describes coercion to his classmates while privately recalling his offer. She first explains the receipts as safekeeping. He can repeat her words. No playback is required for the effect on her.
+
+When she asks why he betrayed her, she has grounds for expecting reciprocal restraint. Whether she can date his original design is another matter. During the visit to her room she tells Suzune of a plan to use her supposed advantage against her. On a subsequent school trip Ryūen recounts a much more recent statement which also bears on when she could know of the decision to abandon that aim. Neither establishes what she knew in Year 1 (PC26-03 through PC26-05 and PC26-07).
+
+Two literal checks illustrate the danger of inferring too much from a loss. A06 stops at 614. Three paragraphs later Kikyō attacks Amasawa from behind. Losing that fight tells more about their relative abilities than about limits on her willingness. And the girl who concludes that she cannot read Kiyotaka catches him looking away deliberately in that very conversation. After Maezono’s expulsion she can defend him before the class and then privately suggest a calculation which he recognizes without confirming it to her (PC26-02 and PC26-08).
+
+### A report before the examination
+
+Katsuragi’s earlier transfer already supplies a precedent for collective financing. Who covers how much of the shortfall matters in the later transfer (PS21-02). Equally, a voluntary wager made in front of two teachers before an exam has a different basis from a penalty imposed under exam rules. Chairman Sakayanagi dates Mashima’s report to before the exam when he explains his own decision to stay out. The portrait and H07 preserve the distinction which the model’s second stress entry loses (PC27-02).
+
+Mashima wants time precisely because he doubts that the teachers can resolve their quarrel now. Later Chie keeps her competitive aim and explicitly gives up her dishonest means. The volume reading makes room for both statements. The closer question for a reconstruction of Mashima is how far the later conversation reached him (PC27-01).
+
+### Review status
+
+On 29 December at 05:05 UTC the hosting account changed the draft designation while several other pull requests were also changing status. The coordinator restored draft at 05:11 UTC after checking that the submitted head and description still matched. This was a review status change only. Neither that change nor an outside reading of the interim material constitutes acceptance of the analysis or authorization to change the release.
+
+
 ## Checkpoints
 
 | Tranche | State | Checkpoint and next action |
@@ -362,8 +487,9 @@ The C specialists saw 1,274 of 1,284 citation intervals in full. Principal follo
 | 2D · Volume and attachment boundary | VERIFIED | `82eb2e86f29a42dc164284520f6c7f807b41463e`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52089611701) successful at 09:53:02 UTC. 27 December 2026. All 37 volume readings and 22 companion artifacts, 1,366 tests. |
 | 2E · Seven model reviews, exclusions and targeted checks | VERIFIED | `18fa7b749b5f88b200cd90cc2b31b14940df80c1`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52418243771) successful at 00:51:08 UTC. 29 December 2026. Seven model pairs, sixteen prior deferrals, the first synthesis and dispute groups, and two paired targeted examinations. |
 | 2F · Character evidence, later exclusions and class history | VERIFIED | `2006dc293281c9711f64146b6716cb0930d75834`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52433918275) successful at 02:44:37 UTC. 29 December 2026. Seven further pairs, additional candidate labels, Year 1 and Year 2 publications and earlier disputes. New editorial guidance in force. |
-| 2G · Time-specific judgments, ordinary behavior and omissions | FROZEN_LOCAL | Verify this head. The linked records give coverage and exposure. |
-| 2H · Further independent findings | IN_PROGRESS | Check all outstanding assignments and retain earlier authorities. |
+| 2G · Time-specific judgments, ordinary behavior and omissions | VERIFIED | `e72caa369608ce61bfca0779ccc9a0f5df7d39ed`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52449809540) successful at 04:44:21 UTC. 29 December 2026. Seven further pairs, additional candidate labels, Year 2 publications and earlier disputes. Examination of speech evidence across all prior models. |
+| 2H · Address, consent and independent action | FROZEN_LOCAL | Verify this head. The linked records give coverage and exposure. |
+| 2I · Further independent findings | IN_PROGRESS | Check all outstanding assignments and retain earlier authorities. |
 | 3 · Reconciliation | PLANNED | Occurrences, dispositions, transitions, eligibility, any named targeted records and material draft successors. |
 | 4 · Review and handoff | PLANNED | Release packets after draft freeze, judge, retest, report leads and limitations, check authority and deliver to owner. |
 
