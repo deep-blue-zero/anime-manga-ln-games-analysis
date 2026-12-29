@@ -2,16 +2,16 @@
 title: "Haikyu!! — Analytical Method"
 artifact_id: HQ_ANALYTICAL_METHOD
 artifact_type: analytical_method
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: HQ-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed metadata only; no narrative findings"
-source_boundary: "Metadata only: Japanese colour-edition main V01–45 plus separate 10th Chronicle and Final Guidebook; no narrative admitted"
+authority_scope: "INITIAL-generation rules for reading and synthesis; contains no narrative findings"
+source_boundary: "Japanese colour-edition main V01–V45 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. 10th Chronicle and Final Guidebook are a separately admitted lane"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-26
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -19,7 +19,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## 1. Scope and responsibilities
 
-This source-bounded method adapts the [generic manga method](../../governance/analytical-methods/GENERIC_MANGA_ANALYTICAL_METHOD.md) to a 45-volume supplied colour-edition sequence and two separate companion publications. The [architecture](HQ_SYNTHESIS_ARCHITECTURE.md) assigns cumulative and synthesis duties. No narrative is admitted now, and no character or plot knowledge may be imported from familiarity or an adaptation.
+This source-bounded method adapts the [generic manga method](../../governance/analytical-methods/GENERIC_MANGA_ANALYTICAL_METHOD.md) to a 45-volume supplied colour-edition sequence and two separate companion publications. The [architecture](HQ_SYNTHESIS_ARCHITECTURE.md) assigns cumulative and synthesis duties. The [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) records what is admitted. No character or plot knowledge may be imported from familiarity or an adaptation.
 
 The method is designed to preserve individual and collective action, causal learning, relationships and visual timing where the source establishes them. It must remain capable of reading low-stakes routine, humor, language and institutional pressure in equal depth. A result, group label or character adjective cannot substitute for the sequence of perceptions, decisions and graphic presentation that supports it.
 
@@ -118,3 +118,5 @@ _Prospective amendment — 2026-11-13, method v1.1: implements initiation policy
 A later monograph and conditional reconstruction model are different responsibilities. The architecture requires source-bounded time/context/relationship states, ordinary controls, exceptions, uncertainty and independently evaluated tests. No cast model or readiness grade exists now.
 
 Freeze genuinely held-out predictions before source exposure; use RETROSPECTIVE_CONSISTENCY_TEST after exposure. Synthetic output remains a derived test and cannot enter primary evidence or canonical characterization. Preserve full readings, state histories and counterarguments during [handoff](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md). Frozen readings are corrected through linked revisions/errata under [archive authority](../../governance/source-policies/ARCHIVE_AUTHORITY_AND_SUPERSESSION_POLICY.md), never rewritten to match later knowledge.
+
+_Amendment — 2026-12-26, method v1.3: status sentences now route to the entrypoint; no analytical rule changed (`HQ-GR-0001`)._

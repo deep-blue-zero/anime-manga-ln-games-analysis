@@ -31,7 +31,7 @@ The final G7 materialization and sealed epoch-1 migration scope contain these se
 - [`oregairu/`](oregairu/) — Oregairu
 - [`oreimo/`](oreimo/) — Oreimo
 - [`project-sekai/`](project-sekai/) — Project SEKAI — Previously omitted Drive analytical corpus; 58 documents and original folder hierarchy imported. External source and media evidence remain outside Git.
-- [`redo-of-healer/`](redo-of-healer/) — Redo of Healer
+- [`redo-of-healer/`](redo-of-healer/) — Redo of Healer — Japanese light novels, volumes 1–10. The frozen V2 synthesis and separate sequential audit cover narration, personhood, power and institutions.
 - [`revue-starlight/`](revue-starlight/) — Revue Starlight
 - [`shine-post/`](shine-post/) — SHINE POST — Japanese-anime analysis with character, directed-relationship, music and performance responsibilities; preserves the earlier V1 corpus.
 - [`shokugeki-no-soma/`](shokugeki-no-soma/) — Shokugeki no Soma

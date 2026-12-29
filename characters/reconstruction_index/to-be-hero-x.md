@@ -14,7 +14,7 @@ Recorded assessments of subjects in the `to-be-hero-x` namespace of the [Charact
 
 #### Assessment `to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `to-be-hero-x:dragon-boy`
 - Scope: continuity `to-be-hero-x-animated-series`
 - Source boundary: Only the subject's single curated REVIEWED item at basis\_commit, read in full with its front matter: the canonical V2 Phase-3 specialist synthesis 13\_DRAGON\_BOY\_SMILE\_PAIN\_FEAR\_AND\_PUNITIVE\_HEROISM.md, which treats Liang Long / Dragon Boy and Smile as co-primary subjects over the frozen Mandarin-primary audiovisual Season 1 \(E01-E24\), with its direct evidence in E21-E22 and consequence layers in E20 and E23-E24, located by episode, timestamp and cue \(section 47\). Only its Liang Long / Dragon Boy material is used; its Smile, Original Nice, X and institutional analysis is read as context for his conduct. The Specialist 13 completion checkpoint in 99 V2 Archive and Delivery was read only as method context: it restates the synthesis's findings and adds none. The E21 and E22 deep readings, the E21 retrospective motion audit, the E22 video evidence audit and visual microsequence ledgers, and the topical ledgers are not curated on this subject, and no claim rests on them. No primary source was inspected.
@@ -22,7 +22,7 @@ Recorded assessments of subjects in the `to-be-hero-x` namespace of the [Charact
 - Basis commit: `7b816be6bcb46277895c1b32064d951527bc2313`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `169fe6d57faecc312900e718f0706600733ca01f0fa5177785b754ee715420fa`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
   - `CROSS_SCENARIO` condition: Liang as of E21-E22: after accepting Yan Mo's offer, before X's interruption.
   - `CROSS_SCENARIO` condition: An interlocutor who mocks, attacks or obstructs him in public, or a target whose attack he can use; this is the relation the evidence samples.
@@ -43,6 +43,7 @@ Recorded assessments of subjects in the `to-be-hero-x` namespace of the [Charact
   - `revision-open` (evidence-backed limitation): Remorse, self-revision, his view of the official account, his knowledge of Zero and his relation to Yan Mo after rank three are protected open questions.
 - Evidence at basis commit:
   - [`to-be-hero-x:dragon-boy@animated-series#13-dragon-boy-smile-pain-fear-and-punitive-heroism`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/7b816be6bcb46277895c1b32064d951527bc2313/series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md)
+- Stale reason: reconstruction\_status.py work-queue and currentness at main bb2f4ab684b238f1066bab119567ff268a611179 report EFFECTIVELY\_STALE with reason EVIDENCE\_BYTES\_CHANGED. PR \#1143 \(series/to-be-hero-x, merged at bc7fc94ca1e9ecf0fae2e5a007822601bc407928\) revised the cited evidence item 13-dragon-boy-smile-pain-fear-and-punitive-heroism, series/to-be-hero-x/03 V2 Specialist Syntheses/01 Characters and Relationships/13\_DRAGON\_BOY\_SMILE\_PAIN\_FEAR\_AND\_PUNITIVE\_HEROISM.md \(the name and marks that identify Liang at the door, his lost prospect of Ghostblade's place, and Yan Mo's promise in E20\). The claims are unchanged and remain historical at basis\_commit; the subject returns for reassessment.
 
 ### Subject `to-be-hero-x:ghostblade@animated-series`
 
@@ -111,7 +112,7 @@ Recorded assessments of subjects in the `to-be-hero-x` namespace of the [Charact
 
 #### Assessment `to-be-hero-x-queen-animated-series-specialist-09-qr-20261222-02`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `to-be-hero-x:queen`
 - Scope: continuity `to-be-hero-x-animated-series`
 - Source boundary: Only the two items curated on to-be-hero-x:queen@animated-series at basis\_commit, read as reviewed repository analysis: Specialist 09 \(series/to-be-hero-x/03 V2 Specialist Syntheses/01 Characters and Relationships/09\_QUEEN\_ORDER\_GOVERNANCE\_SOLITUDE\_AND\_REFORM.md, rev AV-2026-12-21E\) in full, and the QR1-13 Mandarin WEB review section of series/to-be-hero-x/04 V2 Evidence and Revision/Targeted AV Evidence/TBHX\_V2\_E11-E12\_GEMINI\_AV\_HANDOFF\_AUDIT.md \(anchor what-queen-can-stop--mandarin-web-review-2026-12-21, rev AV-2026-12-21D\), which governs current reuse of E11-E12 evidence over the intake sections above it. The episode deep readings, ledgers, checkpoints, other specialists and the E20 video audit are not curated on this subject, and nothing is borrowed from them. The evaluator inspected no primary source.
@@ -119,7 +120,7 @@ Recorded assessments of subjects in the `to-be-hero-x` namespace of the [Charact
 - Basis commit: `c85de982b7720ddee8a34a5d0b83caad6bb57282`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `c9d9f9eb35ea1fe9cfae6a73b1fab0e6d5429b845ad87ec0c0e8670764ecb70b`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Short illustrative Mandarin-anchored lines in one located state of the CROSS\_SCENARIO chronology, addressed to Bowa, Qīng \(小青\), Little Johnny \(小强\), Micky, Liu Zhen or a public audience.
   - `DIALOGUE` condition: Registers limited to those sampled: the amplified juridical address, curt refusal \(不需要\), combat command, the eligibility retort, quiet gratitude, and short private fragments.
@@ -152,6 +153,7 @@ Recorded assessments of subjects in the `to-be-hero-x` namespace of the [Charact
   - [`to-be-hero-x:queen@animated-series#09-queen-order-governance-solitude-and-reform`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c85de982b7720ddee8a34a5d0b83caad6bb57282/series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md)
   - [`to-be-hero-x:queen@animated-series#tbhx-e11-e12-direct-av-review-qr`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c85de982b7720ddee8a34a5d0b83caad6bb57282/series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md#what-queen-can-stop--mandarin-web-review-2026-12-21)
 - Supersedes: `to-be-hero-x-queen-animated-series-specialist-09-20261122-01`
+- Stale reason: reconstruction\_status.py work-queue at main 6829aaf1e0628b613320632fca0d57d23b3bfae0 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_BYTES\_CHANGED, EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. Series/to-be-hero-x work integrated since basis\_commit \(PRs \#1135, \#1143 and \#1196\) revised the cited evidence item 09-queen-order-governance-solitude-and-reform \(series/to-be-hero-x/03 V2 Specialist Syntheses/01 Characters and Relationships/09\_QUEEN\_ORDER\_GOVERNANCE\_SOLITUDE\_AND\_REFORM.md\) of to-be-hero-x:queen@animated-series, and discovery added reviewed evidence and coverage to the subject's row. The project is on an evaluation hold, so no successor is prepared; the subject returns for reassessment when the hold ends.
 
 <a id="to-be-hero-x-queen-animated-series-specialist-09-20261122-01"></a>
 
