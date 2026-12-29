@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.35"
+version: "2.36"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-29
-basis_commit: "a332bfdd2f086ca4c53eb5a01a77798cc58f9f1b"
+basis_commit: "5b0ac02989d1685c1a9bb7f31c46fdb59f4b5d4c"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -1686,3 +1686,53 @@ Three further readers examined the opening, method, closing claims and decision 
 ### Decision before use
 
 Keep all 46 questions with the printed limits. Two of them, [Hanagai’s](models/ITEM_V07_QUESTIONS.md#c4--hanagai) and [Kagyū’s](models/ITEM_V07_QUESTIONS.md#c5--kagyu), concern intervals between the scenes specified in those models. Exclude any claim that these two test a choice inside one of those windows. The limit is part of the comparison. The original wording remains available where the objections bear on it. These are provisional instruments within the closed Japanese V01–V07. No source event, unit status, rule or literary judgment changes on the strength of a synthetic answer.
+
+## What the readers received
+
+The clerk can tell a customer whether the clockwork stage goes home with the pastry box. There is no one at the counter who can tell the reader how much the sight of four toy waiters bowing matters to Mugino. When Takitsubo announces a trip into space as the first prize in a lottery, the offer comes in for ridicule. Two minutes in space and a fall back to Earth hardly count as a journey, runs the objection. Mugino wonders whether the chance to boast about it could be worth the exposure to radiation (V07/04.164–168). Which objection would still hold in the shop? A reader who expects Mugino to keep the plain box on the evidence of the trip has to say.
+
+[The register](models/ITEM_V07_ANSWERS.md) gives each of the four customers two readers. Each considers a single customer, with the other three present and the customer able to pay. All eight see both moments in advance. A reader can show how the clerk’s clarification would affect a choice. The same reader is free to make the opening move look good in retrospect.
+
+There are two readers for each of the 45 individual situations. All 98 assignments went to fresh contexts with no inherited discussion of the books. The task was to use a single account, ordinary language knowledge and a problem about one person. Even an answer that takes nothing from the account has the benefit of the problem itself. Several of the suggested lines tell a reader a good deal about the circumstances in which a speaker might use them.
+
+### A line on the page
+
+The word a reader sees in Yumiya’s question at V07/06.197 is 「狙撃手」 (sniper). The reading printed over it is 「わたくし」 (me). That difference survives inspection of the original markup. The same pronoun appears on its own in an excuse to Sazanami and in a question to Takitsubo (V07/06.240, V07/06.248). Anyone listening to the first question could have other reasons to suspect what Yumiya does. The writing gives the trade away. The pronoun alone would hardly suffice.
+
+In [J1](models/ITEM_V07_QUESTIONS.md#j1--yumiya) the suggested line goes a step further. In the second version, calling herself a professional aloud would put a claim within earshot of two other pupils. The reader has to consider the risk of saying even that much. The suggested line is part of the question. It has no standing as an utterance from V07.
+
+### How much a reader could bring to the question
+
+Each reader was asked to note the basis of the answer, including a short piece of wording from the assigned text, a missing premise and any prior association. A note can show that a premise was available. It cannot show what caused a reader to use it. RECOGNIZED includes reports of recognizing the wider work without remembering a particular scene. CANNOT_BE_EXCLUDED includes readers who found a title or a name familiar and reported no definite recognition. Take each reader’s own description seriously. The descriptions of familiarity in the two groups overlap. Neither excludes an influence the reader failed to notice.
+
+Each respondent worked in a separate Codex context within a shared working environment, with instructions to read only the assigned text. A single file held the instructions, problem and account. The editor could see the replies and the private notes as they came in. The independent judges receive the two answers under neutral labels, after examining the problem against the Japanese. They receive no private notes. Separation depended on instructions in a shared workspace. The assignments cannot establish statistical independence. Different readers can give the same short Japanese answer even where the question supplies none.
+
+The editor checked all 98 assignments against the committed accounts and situations. The 98 answers ran from 178 to 195 words. All had the four parts requested. Each came with a separate note identifying the assigned text. All 98 notes give wording present in the account. A phrase presented as exact in one note is a close paraphrase. Seven other pieces of wording in the same note match. That discrepancy concerns the private record of use. The reader’s argument remains available for judgment.
+
+The readers reported RECOGNIZED in 19 cases and CANNOT_BE_EXCLUDED in 79. One reader mentioned an association with another continuity, without a specific incident. Two others reported setting aside associations, one with a preference, one with an event beyond the assigned text. The examples these readers actually use appear in the respective accounts. Whether familiarity influenced their selection remains open. Some readers issued a procedural update before they read the instructions or had to recover part of a long display. No reader reported seeing another answer or using an outside incident. These reports and checks on the assigned material cannot prove the absence of such an influence.
+
+All 49 pairs go forward. Each paragraph stays with the response as first submitted, including any uncertainty, mistakes or missing distinctions. The case qualifications already on record apply to both readings. A defect confined to part of a comparison can still narrow what it shows.
+
+### Editorial decision
+
+The editor’s §15.6 review covers the introduction, both responses to each of the 49 cases, the closing account, links and conditions of use. It includes each speaker and recipient, the other participants on whom an inference depends, dated knowledge, titles, forms of address, Japanese and adjacent glosses. The prose in each answer represents the reader’s judgment. Errors of interpretation stay in view for the judges.
+
+SOURCE_REQUIRED_ANONYMITY applies to the laboratory designations in G. Temporary identities there are part of the story (V05/07.41–48). JUSTIFIED_ROLE_REFERENCE covers the District 5 esthetician and the video searcher who calls himself a choreographer (V06/04.291–299, V03/06.297–301). KNOWLEDGE_BOUNDARY_REQUIRED applies to the difference between what the reader sees and the listener hears in J1. AMBIGUOUS_REFERENT applies to the listener in B5, already restricted by the [qualification](models/ITEM_V07_QUESTIONS.md#qualifications-for-set-b), and to a shorthand in G3. In G3 one response omits the word “version” despite the instructions. “Would strengthen A” can momentarily suggest another participant. C faces both versions alone with Frenda. The introduction gives the intended reference, leaving the first submission intact. V02/07.8–9 names Tachiuo Mary as she asks about a boxed meal. In the invented J3 transaction Mary asks for a straw. The customer in a hurry remains unnamed. Exclude any advantage from recognizing Mary by joining her surname and given name.
+
+AMBIGUOUS_REFERENT also applies in J2. At V07/06.331–334 Morning Call finds a teacher to consult within herself. She can dismiss the need for further lessons from Frenda and still acknowledge a debt to her (V07/06.473, V07/06.499). Both a change in her opinion of Frenda and a change in her own confidence are conceivable. The first answer leaves the owner of the skill unclear. Keep the question of credit and leave that clause out of the comparison.
+
+In [A3](models/ITEM_V07_QUESTIONS.md#a3--frenda) the two sisters can exchange a title without exchanging an obligation. When Frenda divides the homework, 「お姉ちゃんが計算問題やっちゃうから」 (I’ll take care of the arithmetic, so…) gives the sums to “big sister,” Frenda herself (V03/06.194). The proposed line in the game makes “big sister” the person to consult. That could be Fremea for the next five minutes. Whether Frenda asks her how to apologize is a further question. Even a real request for advice on interrupting someone could leave Fremea in the dark about the conversation.
+
+### What the three editors challenged
+
+The three editors divided the nine sets between them. Each examined Japanese passages before checking the proofs, the questions with their qualifications, the common instructions and the proposed decision. The editors could check the printed order and presentation, including the thirty-six answers in A–C, thirty-two in D–F and thirty in G–J. They could not check the allocation, private notes or exact transmission from the original files. Those checks remain the principal’s responsibility. The three reviews give no reason to infer freedom from prior familiarity.
+
+A reader can draw on words from the novels that the problem never mentions. In C3 the remark on the pen is invented. Sakuya does say 「お願いね」 (I’ll leave it to you) to Mujinayama (V04/05.587). In A5 the rough 「テメェ」 (you) occurs in both a threat and reassurance from Mugino (V06/08.801, V06/08.916). Citing that pronoun leaves the question of how Mugino would speak to the clerk open.
+
+In D5 a reference to boasting to a friend prompted a further check. Fremea talks big about the dance in front of Azumi (V02/13.41–44). In September she urges Azumi to practice, talks of first place and victory for their school, then counts Azumi a rival (V04/05.203–208). She also boasts to Frenda that she will win (V05/03.19–25). Only this last exchange shows the child’s reaction to being called cute.
+
+KNOWLEDGE_BOUNDARY_REQUIRED applies to Haruka, the name given to Kinuhata for the floor (V02/06.454, V02/06.472), and to what Yamagami can know at the appeal (V03/06.273, V03/06.541–544, V03/06.1282–1285). AMBIGUOUS_REFERENT applies to the two early bids in F4. The remarks about scoring at V03/08.71 and V03/08.91 have no speaker tags. Jackal’s later claim at V03/08.408 is a better guide to her speech. The invented question specifies who can hear the challenge. Whether a reply carries is open.
+
+The same editors returned to the revised register and its conditions of use. The added links lead to the restrictions for all nine sets. The account of what the readers saw now distinguishes the file headers, the source note and the linked evidence from the material supplied. The editor adopted the further distinctions between accepting the attribution and asking for the name, between a meal and the invented request for a straw and between announcing a victory and boasting of a future one. The 49 pairs retain their original wording and order. All go forward to independent judgment subject to the stated limits. The reason to keep both responses in full is that a judgment can turn on the relation of one claim to another in the same response. An edited extract could remove the very qualification or inconsistency a judge needs to weigh.
+
+The accounts were fixed at [the end of their review](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/a332bfdd2f086ca4c53eb5a01a77798cc58f9f1b). [The question record](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/ccbfc762bfd14e1738e443e2825b66cfb50acf36) fixed the limits of the comparison before the first response. Keep all three records at their dates. Defer any decision on the value of either kind of account until the independent judgments and the comparison across the four are complete. This work creates no new source event, admission, literary correction or capability grade.
