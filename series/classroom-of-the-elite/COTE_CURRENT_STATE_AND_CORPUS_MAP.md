@@ -50,7 +50,7 @@ macrp_run:
   - 04 Year 3 Rolling Second Pass/03 Rolling Ledgers/ (B claim revision drafts only)
   - 05 Character Monographs/ (B drafts only)
   - 06 Character Reconstruction/Operational Models/ (B drafts only)
-  next_action: Continue the remaining independent examinations. Check the full findings head before reconciliation.
+  next_action: Verify the full independent findings head before reconciliation. Keep all fresh test definitions and keys sealed.
 updated_at: '2026-12-29'
 ---
 
