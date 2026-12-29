@@ -4,7 +4,7 @@ The binding forms of these controls are `tools/validate_repository.py` and `../r
 
 ## Ownership and automation
 
-`deep-blue-zero` is the sole upstream writer; see `PUBLICATION_AND_CONTRIBUTION_POLICY.md` for upstream authority, provider controls and the three approved workflows. Agents act through owner identities, merge only through the gate in `NIGHTLY_ANALYTICAL_INTEGRATION.md`, and leave guardrail paths to the owner.
+`deep-blue-zero` is the sole upstream writer; see `PUBLICATION_AND_CONTRIBUTION_POLICY.md` for upstream authority, provider controls and the approved workflows. Agents act through owner identities, merge only through the gate in `NIGHTLY_ANALYTICAL_INTEGRATION.md`, and leave guardrail paths to the owner.
 
 ## What every audit checks
 
@@ -15,6 +15,7 @@ The binding forms of these controls are `tools/validate_repository.py` and `../r
 - Closure across the frozen migration ledgers (`crosswalk/drive-to-git.jsonl`, `materialization-results.jsonl`, `path-plan.jsonl`), bound to the archived migration baseline.
 - Native-sheet structure manifests: Draft 2020-12 schema validation plus contiguous ordinals, unique names, declared shapes, exact `.tabs/` containment, rectangular UTF-8/LF TSVs and committed-byte hashes.
 - Workflow permissions and triggers.
+- The regression tests in `tools/tests/`. A commit whose whole change against `main` is in `series/`, `studies/`, `characters/` or their generated indexes leaves six slow tests to `main`'s audit of the merge; `tools/audit_execution.py` names them and the audit summary lists them. Every other commit, and every commit on `main`, runs all tests.
 
 The Git tree or staged index is the only live path inventory; there is no separate path list.
 
